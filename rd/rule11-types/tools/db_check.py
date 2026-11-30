@@ -84,8 +84,8 @@ class Doc:
         return [(p.get("data-type"), spans_of(p)) for p in para.findall("h:p", NS)]
 
     def heading(self, node):
-        h = node.find("h:h1|h:h2|h:h3|h:h4|h:h5", NS)
-        return h
+        found = node.xpath("h:h1|h:h2|h:h3|h:h4|h:h5", namespaces=NS)
+        return found[0] if found else None
 
 
 # ---------------------------------------------------------------------------------------------- the database
