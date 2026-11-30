@@ -18,7 +18,7 @@ merely strict. It writes its report to target/mutation-report.txt.
 EXTENSION POINT (a later wave): the third oracle is the cross-check of a document against the database it was made from, tools/db_check.py. It needs a SQLite
 file and a paper id, which the controls do not have, so it is not run here. A mutation of the record, rather than of the document (a changed contention text
 in an unsigned paper, which no structural oracle can see), is listed under DEFERRED and is reported as such; when the database oracle is wired in, add it to
-ORACLES below, give it a run(...) like the others, and move the deferred mutations into MUTATIONS with rejects={"db"}.
+ORACLES in structure_check.py, give it a run(...) like the others, and move the deferred mutations into MUTATIONS with rejects={"db"}.
 """
 import argparse
 import copy
@@ -1107,9 +1107,9 @@ def run(args):
                                                                                 len([m for m in VALID if m.name in applied_mutations]), cases))
     if len(MUTATIONS) < 30:
         failures.append("fewer than 30 mutations are defined")
-    lines.append("RESULT: %s" % ("PASS" if not failures else "FAIL (%d)" % len(failures)))
+    lines.append("RESULT: %s" % ("every declaration holds" if not failures else "%d declaration(s) do not hold" % len(failures)))
     for f in failures:
-        lines.append("  FAILURE: " + f)
+        lines.append("  PROBLEM: " + f)
     return (0 if not failures else 1), failures, lines
 
 
@@ -1143,7 +1143,7 @@ def main(argv=None):
         print("report written to %s" % os.path.relpath(args.report, ROOT))
     else:
         for f in failures:
-            print("FAILURE: " + f, file=sys.stderr)
+            print("PROBLEM: " + f, file=sys.stderr)
     return status
 
 

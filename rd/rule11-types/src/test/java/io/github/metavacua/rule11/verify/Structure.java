@@ -9,13 +9,14 @@ import java.util.Objects;
 import java.util.Set;
 
 import io.github.metavacua.rule11.document.Level;
+import io.github.metavacua.rule11.shared.NonEmpty;
 
 /**
  * The structure of the document's types, as the exporter read it: every node, sentence, group and choice reachable from the root record, in the order
  * in which a walk of the types meets them (the parent before its children, the components in the order they are declared), and the variants of the
  * root, one for each state that its type parameter allows.
  */
-record Structure(Class<?> root, List<RootVariant> variants, List<Definition> definitions) {
+record Structure(Class<?> root, NonEmpty<RootVariant> variants, List<Definition> definitions) {
 
   /** The root for one value of its type parameter: {@code Document<UnsignedPart>} is the variant "unsigned" with the content that has the unsigned part. */
   record RootVariant(String state, Class<?> argument, Shape content) {
@@ -28,7 +29,7 @@ record Structure(Class<?> root, List<RootVariant> variants, List<Definition> def
 
   Structure {
     Objects.requireNonNull(root, "root");
-    variants = List.copyOf(variants);
+    Objects.requireNonNull(variants, "variants");
     definitions = List.copyOf(definitions);
   }
 
@@ -100,10 +101,6 @@ record Structure(Class<?> root, List<RootVariant> variants, List<Definition> def
       }
       case Shape.Sequence s -> {
         for (Shape item : s.items()) collect(item, context, wanted, out, path);
-      }
-      case Shape.Alternatives a -> {
-        Multiplicity inChoice = a.options().size() > 1 ? context.then(Multiplicity.OPTIONAL) : context;
-        for (Shape option : a.options()) collect(option, inChoice, wanted, out, path);
       }
       case Shape.Repeat rep -> collect(rep.body(), context.then(rep.multiplicity()), wanted, out, path);
     }

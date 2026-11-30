@@ -43,7 +43,7 @@ final class StructureExporter {
     Walk walk = new Walk();
     walk.visit(root);
     List<Structure.RootVariant> variants = walk.variants(root);
-    Structure structure = new Structure(root, variants, walk.definitions);
+    Structure structure = new Structure(root, NonEmpty.from(variants).orElseThrow(), walk.definitions);
     validate(structure);
     return structure;
   }
@@ -146,7 +146,7 @@ final class StructureExporter {
             throw new IllegalArgumentException(nestedName(alternative) + ", an alternative of " + nestedName(type) + ", is neither a record nor a sealed interface");
           }
         }
-        return new Definition.ChoiceDef(type, alternatives, provisions);
+        return new Definition.ChoiceDef(type, NonEmpty.<Class<?>>from(alternatives).orElseThrow(), provisions);
       }
       List<Definition.Component> components = components(type);
       if (Node.class.isAssignableFrom(type)) return new Definition.NodeDef(type, levelOf(type), components, provisions);
@@ -173,7 +173,9 @@ final class StructureExporter {
         case Definition.NodeDef n -> n.components().forEach(c -> refs(c.shape(), out));
         case Definition.GroupDef g -> g.components().forEach(c -> refs(c.shape(), out));
         case Definition.SentenceDef s -> { }
-        case Definition.ChoiceDef c -> out.addAll(c.alternatives());
+        case Definition.ChoiceDef c -> {
+          for (Class<?> alternative : c.alternatives()) out.add(alternative);
+        }
       }
       return new ArrayList<>(out);
     }
@@ -182,7 +184,6 @@ final class StructureExporter {
       switch (shape) {
         case Shape.Ref r -> out.add(r.type());
         case Shape.Sequence s -> s.items().forEach(i -> refs(i, out));
-        case Shape.Alternatives a -> a.options().forEach(o -> refs(o, out));
         case Shape.Repeat rep -> refs(rep.body(), out);
       }
     }
@@ -192,7 +193,6 @@ final class StructureExporter {
         case Shape.Ref r -> Node.class.isAssignableFrom(r.type()) ? Role.CHILD : Sentence.class.isAssignableFrom(r.type()) ? Role.SENTENCE : Role.GROUP;
         case Shape.Repeat rep -> roleOf(rep.body());
         case Shape.Sequence s -> Role.GROUP;
-        case Shape.Alternatives a -> Role.GROUP;
       };
     }
 

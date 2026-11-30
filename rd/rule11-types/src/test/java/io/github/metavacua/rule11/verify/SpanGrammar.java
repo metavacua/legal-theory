@@ -29,7 +29,8 @@ import io.github.metavacua.rule11.render.xml.XmlNode;
  */
 final class SpanGrammar {
 
-  private static final String IDENTIFIER = "[A-Za-z0-9][A-Za-z0-9._-]*";
+  /** An identifier: letters, digits, '.', '_' and '-', starting with a letter or digit. The hyphen is escaped, as XML Schema's regular expressions require inside a class. */
+  private static final String IDENTIFIER = "[A-Za-z0-9][A-Za-z0-9._\\-]*";
 
   /** The pattern of an origin, {@code owner/path}: an identifier, a slash, and a path that has a visible character. */
   static final String ORIGIN = IDENTIFIER + "/.*[^ \\t\\n\\r].*";

@@ -17,6 +17,7 @@ import io.github.metavacua.rule11.render.xml.XmlElement;
 import io.github.metavacua.rule11.render.xml.XmlNode;
 import io.github.metavacua.rule11.render.xml.XmlWriter;
 import io.github.metavacua.rule11.rule.ProvisionId;
+import io.github.metavacua.rule11.shared.NonEmpty;
 
 /**
  * Writes the structure of the document's types as a RELAX NG grammar (ISO/IEC 19757-2, XML syntax) for the XHTML that {@code spec/xhtml-format.md}
@@ -97,8 +98,8 @@ final class RelaxNgWriter {
   private List<RngDefine> rootDefines(Structure structure) {
     String root = defineName(structure.root());
     List<RngDefine> out = new ArrayList<>();
-    List<Structure.RootVariant> variants = structure.variants();
-    boolean stateful = !(variants.size() == 1 && variants.get(0).state().isEmpty());
+    NonEmpty<Structure.RootVariant> variants = structure.variants();
+    boolean stateful = !(variants.size() == 1 && variants.head().state().isEmpty());
     List<XmlNode> refs = new ArrayList<>();
     for (Structure.RootVariant v : variants) {
       String name = stateful ? root + "." + v.state() : root;
@@ -157,11 +158,6 @@ final class RelaxNgWriter {
         List<XmlNode> out = new ArrayList<>();
         for (Shape item : q.items()) out.addAll(patterns(item));
         yield out;
-      }
-      case Shape.Alternatives a -> {
-        List<XmlNode> options = new ArrayList<>();
-        for (Shape option : a.options()) options.add(RngPatterns.group(patterns(option)));
-        yield List.of(RngPatterns.choice(options));
       }
       case Shape.Repeat rep -> List.of(RngPatterns.wrap(tagOf(rep.multiplicity()), RngPatterns.group(patterns(rep.body()))));
     };

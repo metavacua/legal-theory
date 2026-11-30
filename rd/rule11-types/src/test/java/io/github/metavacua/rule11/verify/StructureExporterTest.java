@@ -156,7 +156,7 @@ class StructureExporterTest {
   void aSealedInterfaceIsAChoiceOfItsPermittedRecordsInTheOrderOfTheirNames() {
     Structure s = exporter.export(Sec.class);
     Definition.ChoiceDef choice = (Definition.ChoiceDef) s.definition(Warrant.class);
-    assertEquals(List.of(Argument.class, Existing.class), choice.alternatives());
+    assertEquals(List.of(Argument.class, Existing.class), choice.alternatives().toList());
     assertEquals(Kind.GROUP, s.kindOf(Existing.class));
     assertEquals(Kind.CHOICE, s.kindOf(Warrant.class));
     assertEquals(Kind.SENTENCE, s.kindOf(SentA.class));
@@ -183,8 +183,8 @@ class StructureExporterTest {
   void aTypeParameterGivesOneVariantOfTheRootForEachPermittedRecordOfItsBound() {
     Structure s = exporter.export(Root.class);
     assertEquals(List.of("siga", "sigb"), s.variants().stream().map(Structure.RootVariant::state).toList());
-    assertEquals(new Shape.Sequence(List.of(ref(Sec.class), ref(SigA.class))), s.variants().get(0).content());
-    assertEquals(new Shape.Sequence(List.of(ref(Sec.class), ref(SigB.class))), s.variants().get(1).content());
+    assertEquals(new Shape.Sequence(List.of(ref(Sec.class), ref(SigA.class))), s.variants().toList().get(0).content());
+    assertEquals(new Shape.Sequence(List.of(ref(Sec.class), ref(SigB.class))), s.variants().toList().get(1).content());
     assertEquals(Kind.CHOICE, s.kindOf(Sig.class));
   }
 

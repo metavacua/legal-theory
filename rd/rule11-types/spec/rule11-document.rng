@@ -32,7 +32,7 @@
   </define>
   <define name="identifier">
     <data type="string">
-      <param name="pattern">[A-Za-z0-9][A-Za-z0-9._-]*</param>
+      <param name="pattern">[A-Za-z0-9][A-Za-z0-9._\-]*</param>
     </data>
   </define>
   <define name="Document">
@@ -1291,7 +1291,7 @@
   </define>
   <define name="origin">
     <data type="string">
-      <param name="pattern">[A-Za-z0-9][A-Za-z0-9._-]*/.*[^ \t\n\r].*</param>
+      <param name="pattern">[A-Za-z0-9][A-Za-z0-9._\-]*/.*[^ \t\n\r].*</param>
     </data>
   </define>
 </grammar>

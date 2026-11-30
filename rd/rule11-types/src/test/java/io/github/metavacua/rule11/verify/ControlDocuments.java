@@ -3,6 +3,7 @@ package io.github.metavacua.rule11.verify;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
@@ -70,9 +71,16 @@ final class ControlDocuments {
   void write(Path directory) throws IOException {
     Files.createDirectories(directory);
     for (Control c : all()) {
-      Files.writeString(directory.resolve(c.name() + ".xhtml"), xhtml.render(c.document()));
-      Files.writeString(directory.resolve(c.name() + ".md"), markdown.render(c.document()));
+      writeAtomically(directory.resolve(c.name() + ".xhtml"), xhtml.render(c.document()));
+      writeAtomically(directory.resolve(c.name() + ".md"), markdown.render(c.document()));
     }
+  }
+
+  /** The tests that write the controls may run in the same build; a reader sees a whole file or the one before it. */
+  private static void writeAtomically(Path file, String content) throws IOException {
+    Path temporary = Files.createTempFile(file.getParent(), file.getFileName().toString(), ".tmp");
+    Files.writeString(temporary, content);
+    Files.move(temporary, file, StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING);
   }
 
   /** A motion with one legal contention warranted by existing law, no factual contention, and the statement that it denies none. */

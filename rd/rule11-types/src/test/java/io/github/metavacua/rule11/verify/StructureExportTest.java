@@ -56,8 +56,8 @@ class StructureExportTest {
   void theDocumentHasOneVariantForEachStateOfItsSignaturePart() {
     List<String> states = structure.variants().stream().map(Structure.RootVariant::state).toList();
     assertEquals(List.of("signed", "unsigned"), states);
-    assertEquals(SignedPart.class, structure.variants().get(0).argument());
-    assertEquals(UnsignedPart.class, structure.variants().get(1).argument());
+    assertEquals(SignedPart.class, structure.variants().toList().get(0).argument());
+    assertEquals(UnsignedPart.class, structure.variants().toList().get(1).argument());
   }
 
   @Test

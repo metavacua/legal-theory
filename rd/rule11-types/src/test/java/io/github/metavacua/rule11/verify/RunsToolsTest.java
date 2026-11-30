@@ -112,6 +112,17 @@ class RunsToolsTest {
   }
 
   @Test
+  void theMutationHarnessFailsWhenAControlIsRejected() throws Exception {
+    needPython();
+    Path controls = BROKEN.resolve("controls");
+    Files.createDirectories(controls);
+    Files.writeString(controls.resolve("broken-control.xhtml"), Files.readString(CONTROLS.resolve("fixture-unsigned.xhtml")).replace(">Warranted by<", ">Justified by<"));
+    Tool.Result r = tool.run(List.of("python3", "-I", "tools/mutate.py", "--controls", controls.toString(), "--only", "delete-b4", "--report", BROKEN.resolve("report.txt").toString()));
+    assertEquals(1, r.exit(), "a harness whose control is rejected by an oracle reports it and fails:\n" + r.output());
+    assertTrue(r.output().contains("PROBLEM: the control broken-control is rejected by"), r.output());
+  }
+
+  @Test
   void theMutationHarnessShowsThatEachOracleRejectsWhatItShouldAndAcceptsTheControls() throws Exception {
     needPython();
     Files.deleteIfExists(REPORT);
@@ -119,7 +130,7 @@ class RunsToolsTest {
     assertEquals(0, r.exit(), r.output());
     assertTrue(Files.exists(REPORT), "the harness writes " + REPORT);
     String report = Files.readString(REPORT);
-    assertTrue(report.contains("RESULT: PASS"), report);
+    assertTrue(report.contains("RESULT: every declaration holds"), report);
     assertTrue(report.contains("accepted by all"), "the controls are accepted: " + report);
     long mutations = report.lines().filter(l -> l.startsWith("  ") && l.contains("REJ") && !l.contains("valid: ")).map(l -> l.trim().split("\\s+")[0]).distinct().count();
     assertTrue(mutations >= 30, "at least thirty distinct mutations were applied: " + mutations);
