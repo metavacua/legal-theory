@@ -1,0 +1,60 @@
+package io.github.metavacua.rule11.architecture.bad.domain;
+
+import io.github.metavacua.rule11.architecture.bad.render.BadRenderTypes;
+
+/** Deliberately bad classes of the {@code domain} package; see {@link io.github.metavacua.rule11.architecture.bad.shared.BadSharedTypes}. */
+public final class BadDomainTypes {
+
+  private BadDomainTypes() { }
+
+  /** A fine domain type, for the others to point at. */
+  public record Marker() { }
+
+  /** domain must not import a renderer. */
+  public record ImportsRender(BadRenderTypes.Marker renderer) { }
+
+  /** Only persistence may use java.sql. */
+  public record UsesSql(java.sql.Connection connection) { }
+
+  /** A public mutable field. */
+  public static final class PublicMutableField {
+    public int count;
+  }
+
+  /** A plain class in domain, where records, enums and interfaces belong. */
+  public static final class PlainClass {
+    public String name() { return "plain"; }
+  }
+
+  /** Mutable static state. */
+  public static final class MutableStatic {
+    static int counter;
+
+    int next() { return counter++; }
+  }
+
+  /** A namespace of static methods. */
+  public static final class Statics {
+    private Statics() { }
+
+    public static int one() { return 1; }
+  }
+
+  /** A name that ends in Util. */
+  public record StringUtil() { }
+
+  /** A name that ends in Helper. */
+  public record JobHelper() { }
+
+  /** A name that ends in Manager. */
+  public record TaskManager() { }
+
+  /** A name that ends in Impl. */
+  public record PaperRepositoryImpl() { }
+
+  /** A sealed interface whose alternative is a class and not a record. */
+  public sealed interface Shape permits Circle { }
+
+  /** The alternative of {@link Shape}: a class. */
+  public static final class Circle implements Shape { }
+}
