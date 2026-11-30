@@ -38,7 +38,7 @@ class ChecksTest {
   }
 
   @ParameterizedTest
-  @ValueSource(strings = {"", " ", "   ", "\t", "\n", " \t\r\n ", " ", "\u000B", "\u001C"})
+  @ValueSource(strings = {"", " ", "   ", "\t", "\n", " \r\n\t ", "\u000B", "\u001C", "\u00A0", "\u2007", "\u202F", " \u00A0 ", "\u00A0\u00A0", "\u2003", "\u3000", "\u2028"})
   void aNameWithoutAVisibleCharacterIsBlank(String blank) {
     IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> Checks.nonBlank(blank, "a name"));
     assertEquals("a name must not be blank", e.getMessage());

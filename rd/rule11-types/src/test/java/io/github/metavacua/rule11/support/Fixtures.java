@@ -91,7 +91,7 @@ public final class Fixtures {
 
     Denial d1 = new Denial(new DenialId("FX-D1"), s("The fixture denies the first fixture allegation."), new WarrantedOnEvidence(List.of(EvidenceLink.of(PAGE))));
     Denial d2 = new Denial(new DenialId("FX-D2"), s("The fixture denies the second fixture allegation."),
-        new BeliefOrLackOfInformation(Identification.of(s("the second fixture allegation is outside what the fixture can know"))));
+        new BeliefOrLackOfInformation(s("the second fixture allegation is outside what the fixture can know")));
 
     Body body = new Body(new PurposeStatement(s("This paper is a test fixture. It makes no representation about any real matter.")), List.of(c1, c2), List.of(f1, f2, f3),
         new Denials.Some(List.of(d1, d2)), List.of(), new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a test fixture."))));

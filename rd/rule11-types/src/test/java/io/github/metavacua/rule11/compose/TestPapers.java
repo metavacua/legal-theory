@@ -78,14 +78,14 @@ public final class TestPapers {
   /** One denial, on belief: only the second subsection of (b)(4). */
   public static UnsignedPaper<Frcp11> denialsOnBeliefOnly() {
     return Samples.pleading(Samples.bodyOfDenials(
-        Samples.denial("D1", "The denial is a placeholder.", new BeliefOrLackOfInformation(Identification.of(s("a lack of information (a placeholder)"))))));
+        Samples.denial("D1", "The denial is a placeholder.", new BeliefOrLackOfInformation(s("a lack of information (a placeholder)")))));
   }
 
   /** Three denials in the order belief, evidence, belief: the numbers follow the order of the denials across both subsections. */
   public static UnsignedPaper<Frcp11> denialsOnBothInTheOrderBeliefEvidenceBelief() {
-    Denial d1 = Samples.denial("D1", "The first denial is a placeholder.", new BeliefOrLackOfInformation(Identification.of(s("a first belief (a placeholder)"))));
+    Denial d1 = Samples.denial("D1", "The first denial is a placeholder.", new BeliefOrLackOfInformation(s("a first belief (a placeholder)")));
     Denial d2 = Samples.denial("D2", "The second denial is a placeholder.", new WarrantedOnEvidence(List.of(EvidenceLink.of(item("EV2", "a second item (a placeholder)")))));
-    Denial d3 = Samples.denial("D3", "The third denial is a placeholder.", new BeliefOrLackOfInformation(Identification.of(s("a third belief (a placeholder)"))));
+    Denial d3 = Samples.denial("D3", "The third denial is a placeholder.", new BeliefOrLackOfInformation(s("a third belief (a placeholder)")));
     return Samples.pleading(Samples.bodyOfDenials(d1, d2, d3));
   }
 

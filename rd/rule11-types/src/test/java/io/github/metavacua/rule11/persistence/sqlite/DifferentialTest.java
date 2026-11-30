@@ -348,7 +348,7 @@ class DifferentialTest {
           "INSERT INTO denial_evidence (denial_id, evidence_id, derivation) VALUES ('U1-D2', 'EV-PF1', '')"),
       reported("a denial warranted on the evidence has an identification as well", EnumSet.of(Theme.WARRANTED_DENIAL), BaseStore.UNSIGNED, "v_denial_with_both_bases",
           unsayable("a DenialBasis is one of two alternatives: WarrantedOnEvidence has no identification"),
-          "INSERT INTO denial_identification (denial_id, what, why_likely, plan) VALUES ('U1-D1', 'a thing', 'a reason', 'a plan')"),
+          "INSERT INTO denial_identification (denial_id, what) VALUES ('U1-D1', 'a thing')"),
       refused("a denial whose basis is neither of the two", EnumSet.of(Theme.WARRANTED_DENIAL, Theme.BELIEF_DENIAL), "CHECK constraint failed: basis IN",
           unsayable("DenialBasis is sealed: WarrantedOnEvidence or BeliefOrLackOfInformation"),
           "UPDATE denial SET basis = 'GUESS' WHERE id = 'U1-D1'"),

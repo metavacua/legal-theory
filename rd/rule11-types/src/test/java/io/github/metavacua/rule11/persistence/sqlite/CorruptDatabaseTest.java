@@ -141,7 +141,7 @@ class CorruptDatabaseTest {
   @Test
   void aStoreThatHoldsATextTheModelRefusesRefusesItAtTheRowThatHasIt() throws SQLException {
     TestStore store = base.copyIn(shared);
-    withoutConstraints(store, "UPDATE identification SET what = '   ' WHERE fact_id = 'U1-F3'", "UPDATE denial_identification SET why_likely = '' WHERE denial_id = 'U1-D2'");
+    withoutConstraints(store, "UPDATE identification SET what = '   ' WHERE fact_id = 'U1-F3'", "UPDATE denial_identification SET what = '' WHERE denial_id = 'U1-D2'");
     String message = refusedLoading(store, "U1").getMessage();
     assertTrue(message.startsWith("paper U1: "), message);
     assertTrue(message.contains("identification.what"), message);

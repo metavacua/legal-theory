@@ -134,10 +134,9 @@ class SqlitePaperRepositoryTest {
     Denial derived = new Denial(new DenialId("DK-D1"), s("The first denial rests on evidence that a query derives."),
         new WarrantedOnEvidence(List.of(new EvidenceLink(item, Optional.of(s("SELECT 1 (a placeholder query)"))))));
     Denial stated = new Denial(new DenialId("DK-D2"), s("The second denial rests on belief, and says why and how."),
-        new BeliefOrLackOfInformation(new Identification(s("what the signer cannot know"), new Detail.Stated(s("it is outside the signer's records")),
-            new Detail.Stated(s("the records will be asked for")))));
+        new BeliefOrLackOfInformation(s("what the signer cannot know")));
     Denial planOnly = new Denial(new DenialId("DK-D3"), s("The third denial rests on belief, and says how only."),
-        new BeliefOrLackOfInformation(new Identification(s("something else that the signer cannot know"), new Detail.NotStated(), new Detail.Stated(s("a plan, and no reason")))));
+        new BeliefOrLackOfInformation(s("something else that the signer cannot know")));
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("DK"), s("A paper")),
         new Body(small.body().purpose(), List.of(), List.of(), new Denials.Some(List.of(derived, stated, planOnly)), List.of(), small.body().verification()));

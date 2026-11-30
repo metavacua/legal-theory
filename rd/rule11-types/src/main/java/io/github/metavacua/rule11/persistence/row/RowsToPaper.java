@@ -360,8 +360,7 @@ public final class RowsToPaper {
           if (!evidence.isEmpty()) throw corrupt("a denial based on belief or a lack of information cites evidence as well");
           if (identification.size() != 1) throw corrupt("a denial based on belief or a lack of information has " + identification.size() + " identifications, not one");
           DenialIdentificationRow i = identification.get(0);
-          yield new BeliefOrLackOfInformation(new Identification(statement("denial_identification.what", i.what()),
-              StoredDetail.read("denial_identification.why_likely", i.whyLikely()), StoredDetail.read("denial_identification.plan", i.plan())));
+          yield new BeliefOrLackOfInformation(statement("denial_identification.what", i.what()));
         }
         default -> throw corrupt("denial.basis is '" + r.basis() + "', which is neither WARRANTED_ON_EVIDENCE nor BELIEF_OR_LACK_OF_INFORMATION");
       };

@@ -237,7 +237,7 @@ class SchemaConstraintsTest {
 
       Defect.of("denial", "id", "'a b'"), Defect.of("denial", "denies", BLANK), Defect.of("denial", "basis", "'GUESS'"),
       Defect.of("denial_evidence", "derivation", "'  '"),
-      Defect.of("denial_identification", "what", BLANK), Defect.of("denial_identification", "why_likely", BLANK), Defect.of("denial_identification", "plan", BLANK));
+      Defect.of("denial_identification", "what", BLANK));
 
   @Test
   void everyCheckConstraintRefusesARowThatBreaksItAndNoneIsLeftUntested() throws SQLException {
@@ -262,7 +262,7 @@ class SchemaConstraintsTest {
     Set<String> unknown = new LinkedHashSet<>(fired);
     unknown.removeAll(declared);
     assertEquals(Set.of(), unknown, "failures that name a CHECK constraint the DDL does not declare: the test reads the DDL or the message wrongly");
-    assertTrue(declared.size() >= 60, "the schema has about sixty CHECK constraints; this test found " + declared.size());
+    assertTrue(declared.size() >= 58, "the schema has fifty-eight CHECK constraints; this test found " + declared.size());
   }
 
   // ------------------------------------------------------------------------------------------------ triggers

@@ -34,7 +34,7 @@ class StatementTest {
   }
 
   @ParameterizedTest
-  @ValueSource(strings = {"", " ", "   ", "\t", "\n", " \r\n\t ", " ", "\u000B", "\u001C"})
+  @ValueSource(strings = {"", " ", "   ", "\t", "\n", " \r\n\t ", "\u000B", "\u001C", "\u00A0", "\u2007", "\u202F", " \u00A0 ", "\u00A0\u00A0", "\u2003", "\u3000", "\u2028"})
   void aBlankTextIsRefused(String blank) {
     IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> Statement.of(blank));
     assertTrue(e.getMessage().contains("blank"), e.getMessage());
@@ -47,6 +47,14 @@ class StatementTest {
   void aStatementKeepsAnyCharacterWhereverItIsIncludingOnesThatXmlForbids(String character) {
     String text = "The claim " + character + " is made.";
     assertEquals(text, Statement.of(text).text());
+  }
+
+  /** What is left of an identification that is only a full stop is nothing, and every text contains nothing: it must not be taken as stated by every text. */
+  @ParameterizedTest
+  @ValueSource(strings = {".", " . ", "\u00A0."})
+  void anIdentificationThatIsOnlyAFullStopIsNotAlreadyStatedByAnyStatement(String identification) {
+    assertFalse(Statement.of("anything at all").alreadyStates(Statement.of(identification)));
+    assertFalse(Statement.of("A statement that ends with a full stop.").alreadyStates(Statement.of(identification)));
   }
 
   @Test

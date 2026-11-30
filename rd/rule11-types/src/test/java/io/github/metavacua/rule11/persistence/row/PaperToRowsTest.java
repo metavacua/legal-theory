@@ -68,8 +68,7 @@ class PaperToRowsTest {
     assertEquals("an expert is retained", report.whyLikely());
     assertEquals("a report is requested", report.plan());
     DenialIdentificationRow belief = rows.denialIdentifications().get(0);
-    assertEquals("it is outside the fixture's records", belief.whyLikely());
-    assertEquals("not stated in the source", belief.plan());
+    assertEquals("the fixture cannot know the second allegation", belief.what());
   }
 
   @Test

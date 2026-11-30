@@ -17,10 +17,13 @@ public final class Checks {
     return value;
   }
 
-  /** Returns {@code value} if it has a visible character, and throws otherwise. */
+  /**
+   * Returns {@code value} if it has a visible character, and throws otherwise. A character is not visible if it is white space ({@link Character#isWhitespace})
+   * or a space separator ({@link Character#isSpaceChar}), which is what {@link String#isBlank} leaves out: the no-break spaces U+00A0, U+2007 and U+202F.
+   */
   public static String nonBlank(String value, String what) {
     Objects.requireNonNull(value, what);
-    if (value.isBlank()) throw new IllegalArgumentException(what + " must not be blank");
+    if (value.codePoints().allMatch(c -> Character.isWhitespace(c) || Character.isSpaceChar(c))) throw new IllegalArgumentException(what + " must not be blank");
     return value;
   }
 }

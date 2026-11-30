@@ -6,14 +6,19 @@ import java.util.Objects;
 public record Statement(String text) {
 
   public Statement {
-    Objects.requireNonNull(text, "text");
-    if (text.isBlank()) throw new IllegalArgumentException("a statement must not be blank");
+    Checks.nonBlank(text, "a statement");
   }
 
   public static Statement of(String text) { return new Statement(text); }
 
-  /** Whether this statement already says what {@code other} says: {@code other}, without a final full stop, occurs in this text. */
-  public boolean alreadyStates(Statement other) { return text.contains(other.text().strip().replaceAll("\\.$", "")); }
+  /**
+   * Whether this statement already says what {@code other} says: {@code other}, without a final full stop, occurs in this text. What is left of {@code other}
+   * when its full stop is taken away may be nothing (it was only a full stop), and nothing is not said by every text: that is not already stated.
+   */
+  public boolean alreadyStates(Statement other) {
+    String said = other.text().strip().replaceAll("\\.$", "");
+    return !said.isEmpty() && text.contains(said);
+  }
 
   @Override
   public String toString() { return text; }

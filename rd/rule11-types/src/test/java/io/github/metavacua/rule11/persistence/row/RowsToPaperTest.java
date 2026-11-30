@@ -113,11 +113,11 @@ class RowsToPaperTest {
   }
 
   @Test
-  void theSentinelOfADenialIdentificationIsADetailThatIsNotStated() {
+  void aDenialIdentificationIsReadAsTheStatementOfWhatTheDenialIsBasedOn() {
     Paper<? extends Regime> loaded = toPaper.paper(unsigned().rows());
     Denials.Some denials = (Denials.Some) loaded.body().denials();
     BeliefOrLackOfInformation belief = (BeliefOrLackOfInformation) denials.denials().get(1).basis();
-    assertEquals(new Detail.NotStated(), belief.identification().plan());
+    assertEquals(io.github.metavacua.rule11.shared.Statement.of("the fixture cannot know the second allegation"), belief.identification());
   }
 
   // ------------------------------------------------------------------------------------------------ a column that names an alternative names none
@@ -236,7 +236,7 @@ class RowsToPaperTest {
 
   @Test
   void aWarrantedDenialThatHasAnIdentificationAsWellIsRefused() {
-    refusedUnsigned(e -> e.denialIdentifications.add(new DenialIdentificationRow("RA-D1", "something", "a reason", "a plan")), "has an identification as well");
+    refusedUnsigned(e -> e.denialIdentifications.add(new DenialIdentificationRow("RA-D1", "something")), "has an identification as well");
   }
 
   @Test

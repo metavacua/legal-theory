@@ -73,7 +73,7 @@ class SchemaViewsTest {
       new Scenario("v_denial_with_both_bases", "a denial based on belief cites evidence as well",
           "INSERT INTO denial_evidence (denial_id, evidence_id, derivation) VALUES ('U1-D2', 'EV-PF1', '')"),
       new Scenario("v_denial_with_both_bases", "a denial warranted on the evidence has an identification as well",
-          "INSERT INTO denial_identification (denial_id, what, why_likely, plan) VALUES ('U1-D1', 'a thing', 'a reason', 'a plan')"),
+          "INSERT INTO denial_identification (denial_id, what) VALUES ('U1-D1', 'a thing')"),
       new Scenario("v_denials_ambiguous", "a paper that lists denials states that it denies nothing",
           "UPDATE paper SET denials_statement = 'This paper denies no factual contention.' WHERE id = 'U1'"),
       new Scenario("v_signed_without_signature", "a signed paper loses its signature",

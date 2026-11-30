@@ -323,7 +323,7 @@ public final class Rule11Composer {
             case WarrantedOnEvidence w -> warranted.add(new WarrantedDenialParagraph(denial.id().value(), n, text,
                 new WarrantedOnEvidenceSentence(w.evidence().stream().map(l -> evidence(Origin.of(denial.id(), "support/" + l.item().id()), l.item())).toList())));
             case BeliefOrLackOfInformation b -> belief.add(new BeliefDenialParagraph(denial.id().value(), n, text,
-                new BeliefSentence(new Content(b.identification().what(), Origin.of(denial.id(), "identification/what")))));
+                new BeliefSentence(new Content(b.identification(), Origin.of(denial.id(), "identification/what")))));
           }
         }
         yield new DenialsBody.Listed(Optional.of(warranted).filter(l -> !l.isEmpty()).map(WarrantedDenialsSubsection::new),

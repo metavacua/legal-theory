@@ -312,12 +312,10 @@ final class InsertRows {
   }
 
   private void denialIdentifications(List<DenialIdentificationRow> rows) throws SQLException {
-    try (PreparedStatement statement = connection.prepareStatement("INSERT INTO denial_identification (denial_id, what, why_likely, plan) VALUES (?, ?, ?, ?)")) {
+    try (PreparedStatement statement = connection.prepareStatement("INSERT INTO denial_identification (denial_id, what) VALUES (?, ?)")) {
       for (DenialIdentificationRow row : rows) {
         statement.setString(1, row.denialId());
         statement.setString(2, row.what());
-        statement.setString(3, row.whyLikely());
-        statement.setString(4, row.plan());
         statement.executeUpdate();
       }
     }

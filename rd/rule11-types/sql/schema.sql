@@ -173,9 +173,7 @@ CREATE TABLE denial_evidence (                               -- [b.4.warranted] 
 );
 CREATE TABLE denial_identification (                         -- [b.4.identified; b.4.belief] BELIEF_OR_LACK_OF_INFORMATION: exactly one row per denial (see views)
   denial_id  TEXT NOT NULL PRIMARY KEY REFERENCES denial (id),
-  what       TEXT NOT NULL CHECK (length(trim(what)) > 0),
-  why_likely TEXT NOT NULL CHECK (length(trim(why_likely)) > 0),   -- 'not stated in the source' is the sentinel of Detail.NotStated
-  plan       TEXT NOT NULL CHECK (length(trim(plan)) > 0)          -- 'not stated in the source' is the sentinel of Detail.NotStated
+  what       TEXT NOT NULL CHECK (length(trim(what)) > 0)
 );
 
 -- ------------------------------------------------------------------------------------------------

@@ -21,14 +21,14 @@ import io.github.metavacua.rule11.shared.Statement;
 class DenialsTest {
 
   private static final DenialBasis ON_EVIDENCE = new WarrantedOnEvidence(List.of(EvidenceLink.of(Samples.evidence("EV1", "an item (a placeholder)"))));
-  private static final DenialBasis ON_BELIEF = new BeliefOrLackOfInformation(Identification.of(Statement.of("a belief (a placeholder)")));
+  private static final DenialBasis ON_BELIEF = new BeliefOrLackOfInformation(Statement.of("a belief (a placeholder)"));
 
   @Test
   void aDenialIsWarrantedOnTheEvidenceOrReasonablyBasedOnBeliefAndThereIsNoThird() {
     assertEquals(Set.of(WarrantedOnEvidence.class, BeliefOrLackOfInformation.class), Set.of(DenialBasis.class.getPermittedSubclasses()));
     List<String> kinds = Stream.of(ON_EVIDENCE, ON_BELIEF).map(b -> switch (b) {
       case WarrantedOnEvidence w -> "evidence " + w.evidence().size();
-      case BeliefOrLackOfInformation l -> "belief " + l.identification().what().text();
+      case BeliefOrLackOfInformation l -> "belief " + l.identification().text();
     }).toList();
     assertEquals(List.of("evidence 1", "belief a belief (a placeholder)"), kinds);
   }

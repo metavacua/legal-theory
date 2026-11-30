@@ -167,7 +167,7 @@ public final class PaperRecipe {
     EvidenceItem denying = new EvidenceItem(new EvidenceId("RC-EV2"), EvidenceKind.DOCUMENT_EXCERPTS, s(Field.DENIAL_EVIDENCE_DESCRIPTION), "https://example.invalid/ev2", "",
         Optional.empty(), Optional.empty(), false);
     Denial onEvidence = new Denial(new DenialId("RC-D1"), s(Field.DENIAL_WARRANTED_TEXT), new WarrantedOnEvidence(List.of(EvidenceLink.of(denying))));
-    Denial onBelief = new Denial(new DenialId("RC-D2"), s(Field.DENIAL_BELIEF_TEXT), new BeliefOrLackOfInformation(Identification.of(s(Field.BELIEF_WHAT))));
+    Denial onBelief = new Denial(new DenialId("RC-D2"), s(Field.DENIAL_BELIEF_TEXT), new BeliefOrLackOfInformation(s(Field.BELIEF_WHAT)));
 
     Body body = new Body(new PurposeStatement(s(Field.PURPOSE)), List.of(legal), List.of(supported, anticipated), new Denials.Some(List.of(onEvidence, onBelief)), List.of(),
         new Verified(new Affidavit(get(Field.AFFIDAVIT_DECLARANT), s(Field.AFFIDAVIT_TEXT))));

@@ -69,7 +69,7 @@ final class SelectRows {
   private static final String DENIALS = "SELECT id, paper_id, denies, basis FROM denial WHERE paper_id = ? ORDER BY rowid";
   private static final String DENIAL_EVIDENCE = "SELECT e.denial_id, e.evidence_id, e.derivation FROM denial_evidence e "
       + "JOIN denial d ON d.id = e.denial_id WHERE d.paper_id = ? ORDER BY e.rowid";
-  private static final String DENIAL_IDENTIFICATIONS = "SELECT i.denial_id, i.what, i.why_likely, i.plan FROM denial_identification i "
+  private static final String DENIAL_IDENTIFICATIONS = "SELECT i.denial_id, i.what FROM denial_identification i "
       + "JOIN denial d ON d.id = i.denial_id WHERE d.paper_id = ? ORDER BY i.rowid";
 
   // what the store holds under an id: the regime and the rows that papers share, which a paper to be saved is compared with, and the paper itself
@@ -259,7 +259,7 @@ final class SelectRows {
   }
 
   private static DenialIdentificationRow denialIdentificationRow(ResultSet r) throws SQLException {
-    return new DenialIdentificationRow(r.getString("denial_id"), r.getString("what"), r.getString("why_likely"), r.getString("plan"));
+    return new DenialIdentificationRow(r.getString("denial_id"), r.getString("what"));
   }
 
   private static RegimeRow regimeRow(ResultSet r) throws SQLException {

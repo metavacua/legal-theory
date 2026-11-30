@@ -151,7 +151,7 @@ public final class PersistenceFixtures {
   private static Denials denials(String id) {
     Denial d1 = new Denial(new DenialId(id + "-D1"), s("The first fixture denial is warranted."), new WarrantedOnEvidence(List.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.empty()))));
     Denial d2 = new Denial(new DenialId(id + "-D2"), s("The second fixture denial rests on belief."),
-        new BeliefOrLackOfInformation(new Identification(s("the fixture cannot know the second allegation"), new Detail.Stated(s("it is outside the fixture's records")), new Detail.NotStated())));
+        new BeliefOrLackOfInformation(s("the fixture cannot know the second allegation")));
     return new Denials.Some(List.of(d1, d2));
   }
 }

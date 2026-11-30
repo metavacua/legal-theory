@@ -294,10 +294,7 @@ public final class PaperToRows {
         }
         case BeliefOrLackOfInformation belief -> {
           denials.add(new DenialRow(id, paperId, denial.denies().text(), "BELIEF_OR_LACK_OF_INFORMATION"));
-          Identification identification = belief.identification();
-          denialIdentifications.add(new DenialIdentificationRow(id, identification.what().text(),
-              StoredDetail.write("denial_identification.why_likely", identification.whyLikely()),
-              StoredDetail.write("denial_identification.plan", identification.plan())));
+          denialIdentifications.add(new DenialIdentificationRow(id, belief.identification().text()));
         }
       }
     }

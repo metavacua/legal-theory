@@ -124,7 +124,7 @@ class UnsignedPaperTest {
    */
   private static UnsignedPaper<Frcp11> paperWithLinks() {
     Body body = Samples.body(List.of(legal("L1", 1), legal("L2", 2), legal("L3", 3)), List.of(fact("F1", 1), fact("F2", 2), fact("F3", 3), fact("F4", 4)),
-        new Denials.Some(List.of(Samples.denial("D1", "A denial (a placeholder).", new BeliefOrLackOfInformation(Identification.of(Samples.s("belief")))))),
+        new Denials.Some(List.of(Samples.denial("D1", "A denial (a placeholder).", new BeliefOrLackOfInformation(Samples.s("belief"))))),
         List.of(Samples.link("L1", "F1"), Samples.link("L1", "F2"), Samples.link("L2", "F3")),
         new Verified(new Affidavit("A. Declarant (a placeholder)", Samples.s("A declaration (a placeholder)."))));
     return Samples.pleading(body);

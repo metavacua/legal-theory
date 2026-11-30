@@ -33,7 +33,7 @@ class BodyTest {
   }
 
   private static Denial denial(String id) {
-    return Samples.denial(id, "A denial " + id + " (a placeholder).", new BeliefOrLackOfInformation(Identification.of(Samples.s("belief " + id))));
+    return Samples.denial(id, "A denial " + id + " (a placeholder).", new BeliefOrLackOfInformation(Samples.s("belief " + id)));
   }
 
   private static Body body(List<LegalContention> legal, List<FactualContention> facts, Denials denials, List<SupportsLink> links) {

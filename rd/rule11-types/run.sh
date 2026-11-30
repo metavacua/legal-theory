@@ -35,7 +35,7 @@ rm -f "$DB"
 (cd "$ROOT" && python3 -I "$HERE/tools/lift.py" "$MATTER/rule-11-certification.akn.xml" "$HERE/sql/schema.sql" "$DB" "$ROOT")
 
 step "4. read the paper from the database and write it, and two selections of it"
-"$MVN" -B -q dependency:build-classpath -Dmdep.outputFile=target/runtime-classpath.txt -Dmdep.includeScope=runtime
+"$MVN" -B -q dependency:build-classpath -Dmdep.outputFile=target/runtime-classpath.txt -DincludeScope=runtime
 rm -rf "$GEN"
 mkdir -p "$GEN"
 java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -cp "target/classes:$(cat target/runtime-classpath.txt)" io.github.metavacua.rule11.app.Main \
