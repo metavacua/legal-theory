@@ -236,6 +236,29 @@ class SqlitePaperRepositoryTest {
   }
 
   @Test
+  void aStoredRegimeThatIsNotTheRegimeThePaperNamesIsRefusedWhole() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    store.execute("INSERT INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES ('FRCP 11', 'ANY', 14, 'PRIMARY_TEXT')");   // 14 days, not 21
+    UnstorablePaperException refused = assertThrows(UnstorablePaperException.class, () -> store.repository().save(Fixtures.smallest()));
+    assertTrue(refused.getMessage().contains("FRCP 11"), refused.getMessage());
+    assertEquals(1, rowsInAllTables(store), "only the regime that was there");
+
+    TestStore withoutScope = TestStore.in(dir);
+    withoutScope.execute("INSERT INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES ('FRCP 11', 'ANY', 21, 'PRIMARY_TEXT')");   // the rule's scope is missing
+    assertThrows(UnstorablePaperException.class, () -> withoutScope.repository().save(Fixtures.smallest()));
+    assertEquals(1, rowsInAllTables(withoutScope));
+  }
+
+  @Test
+  void aStoredRegimeThatIsThePaperRegimeIsReusedNotWrittenAgain() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    store.repository().save(Fixtures.smallest());
+    store.repository().save(PersistenceFixtures.smallest("RB"));
+    assertEquals(1, store.count("SELECT count(*) FROM regime"));
+    assertEquals(5, store.count("SELECT count(*) FROM regime_excluded_category"));
+  }
+
+  @Test
   void aSecondPaperThatReusesAContentionIdIsRefusedWhole() throws SQLException {
     TestStore store = TestStore.in(dir);
     SqlitePaperRepository repository = store.repository();

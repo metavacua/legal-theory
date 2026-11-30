@@ -26,7 +26,7 @@ import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
 
 /**
  * The relational adapter of {@link PaperRepository}: papers kept in a SQLite database whose schema is {@code sql/schema.sql}, read and written through JDBI.
- * This is the only class of the model's project that talks to a database; the rest of the persistence code is pure.
+ * Its package is the only one of the project that talks to a database; the rows and the mapping between rows and the model, in {@code persistence.row}, are pure.
  *
  * <p>A paper is saved whole, in the state it is in, in one transaction, and a paper that is already stored is never overwritten. A paper is loaded by calling
  * the constructors of the model, so a database that holds rows the model forbids does not yield a paper: it yields a {@link CorruptStoreException}.
