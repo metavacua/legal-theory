@@ -12,7 +12,7 @@ The checks are independent of the code that built the document: not the composer
 | `../spec/document-structure.tsv` | The same structure as a table: for each record, each component, its role, its multiplicity, and the provisions of the rule named by `@Provision`. Generated. |
 | `rule11-xhtml.sch` | **Oracle 2, first implementation.** ISO Schematron (XPath 1.0), written by hand from the text of the rule. |
 | `structure_check.py` | **Oracle 2, second implementation**, in Python with lxml; also runs the other oracles (`--all`). |
-| `mutate.py` | The mutation harness: 77 seeded mutations and 6 valid changes; writes `target/mutation-report.txt`. |
+| `mutate.py` | The mutation harness: 78 seeded mutations and 6 valid changes; writes `target/mutation-report.txt`. |
 | `check_outline.py` | Checks that every phrase of `spec/rule11-outline.tsv` is verbatim, in order, in `sources/frcp11.txt`. |
 | `vnu_check.sh`, `jing_check.sh` | Optional: the W3C Nu HTML Checker, and jing (a RELAX NG implementation that is not libxml2). They download a pinned jar into `lib/`. |
 
@@ -40,7 +40,7 @@ have. The rule's words are read from the constants of `RuleWords` (each with its
 a change to the grammar breaks the build. To accept a change: `mvn -Dtest=StructureExportTest -Drule11.update=true test`, read the difference, commit it.
 
 The grammar is checked by three implementations: `lxml` (libxml2 2.14), `xmllint` (libxml2 2.9) and, optionally, jing. They agree on every verdict
-(`tools/jing_check.sh`; and on all 354 cases of the harness, in an experiment that is not part of the build). Jing found a defect that both libxml2 builds had
+(`tools/jing_check.sh`; and, in an experiment that is not part of the build, on all 354 cases that the harness then had). Jing found a defect that both libxml2 builds had
 accepted (an unescaped hyphen in an XML Schema character class), which is why the third implementation is worth having.
 
 **What the grammar cannot see**, and the oracles that do: white space between elements (RELAX NG ignores it); that identifiers are unique; that the owner of an
