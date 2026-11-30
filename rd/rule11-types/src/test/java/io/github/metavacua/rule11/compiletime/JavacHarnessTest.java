@@ -20,22 +20,22 @@ class JavacHarnessTest {
   private final JavacHarness javac = JavacHarness.overMainClasses();
 
   private static final String CLEAN = """
-      import io.github.metavacua.rule11.shared.NonEmpty;
+      import io.github.metavacua.rule11.shared.Statement;
 
       class Clean {
-        NonEmpty<String> one() {
-          return NonEmpty.of("one");
+        Statement one() {
+          return Statement.of("one");
         }
       }
       """;
 
   /** The same call with a typo in the name of the method: one error, on line 5. */
   private static final String TYPO = """
-      import io.github.metavacua.rule11.shared.NonEmpty;
+      import io.github.metavacua.rule11.shared.Statement;
 
       class Typo {
-        NonEmpty<String> one() {
-          return NonEmpty.off("one");
+        Statement one() {
+          return Statement.off("one");
         }
       }
       """;
@@ -79,11 +79,11 @@ class JavacHarnessTest {
   @Test
   void twoViolationsInOneSourceAreNotAcceptedAsOne() {
     String two = """
-        import io.github.metavacua.rule11.shared.NonEmpty;
+        import io.github.metavacua.rule11.shared.Statement;
 
         class Two {
-          NonEmpty<String> a() { return NonEmpty.off("a"); }
-          NonEmpty<String> b() { return NonEmpty.off("b"); }
+          Statement a() { return Statement.off("a"); }
+          Statement b() { return Statement.off("b"); }
         }
         """;
     assertEquals(2, javac.analyse("Two", two).size());

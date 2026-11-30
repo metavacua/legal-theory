@@ -107,7 +107,7 @@ class RowsToPaperTest {
 
     change(edit.identifications, edit.identifications.indexOf(stated), row -> with(with(row, "whyLikely", "because it was seen"), "plan", StoredDetail.NOT_STATED));
     Anticipated anticipated = (Anticipated) toPaper.paper(edit.rows()).body().facts().get(1).support();
-    var identification = anticipated.identifications().toList().get(1);
+    var identification = anticipated.identifications().get(1);
     assertEquals(new Detail.Stated(io.github.metavacua.rule11.shared.Statement.of("because it was seen")), identification.whyLikely());
     assertEquals(new Detail.NotStated(), identification.plan());
   }
@@ -116,7 +116,7 @@ class RowsToPaperTest {
   void theSentinelOfADenialIdentificationIsADetailThatIsNotStated() {
     Paper<? extends Regime> loaded = toPaper.paper(unsigned().rows());
     Denials.Some denials = (Denials.Some) loaded.body().denials();
-    BeliefOrLackOfInformation belief = (BeliefOrLackOfInformation) denials.denials().toList().get(1).basis();
+    BeliefOrLackOfInformation belief = (BeliefOrLackOfInformation) denials.denials().get(1).basis();
     assertEquals(new Detail.NotStated(), belief.identification().plan());
   }
 

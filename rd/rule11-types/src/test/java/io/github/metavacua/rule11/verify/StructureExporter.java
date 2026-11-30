@@ -21,14 +21,14 @@ import io.github.metavacua.rule11.document.Part;
 import io.github.metavacua.rule11.document.Section;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Subsection;
+import io.github.metavacua.rule11.domain.RecordSampler;
 import io.github.metavacua.rule11.rule.Provision;
 import io.github.metavacua.rule11.rule.ProvisionId;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /**
  * Reads the structure of the document from the Java types, by reflection and nothing else: no instance is made and no renderer or composer is
  * consulted. From a root record it walks the components of every record it meets. A component that is a node record is exactly one child; an
- * {@code Optional<T>} is zero or one; a {@code List<T>} is zero or more; a {@code NonEmpty<T>} is one or more; a sealed interface is a choice of its
+ * {@code Optional<T>} is zero or one; a {@code List<T>} is zero or more; a {@code List<T>} is one or more; a sealed interface is a choice of its
  * permitted records; a record that holds nodes or sentences without being one is a group, whose content is inlined where it stands. Anything else (an
  * identifier, a number, a span) is data and adds no structure.
  *
@@ -43,19 +43,43 @@ final class StructureExporter {
     Walk walk = new Walk();
     walk.visit(root);
     List<Structure.RootVariant> variants = walk.variants(root);
-    Structure structure = new Structure(root, NonEmpty.from(variants).orElseThrow(), walk.definitions);
+    Structure structure = new Structure(root, variants, walk.definitions);
     validate(structure);
     return structure;
   }
 
-  /** How many times a component occurs, from the wrapper that its type is written in: {@code Optional}, {@code List}, {@code NonEmpty}, or none. */
-  static Multiplicity outerMultiplicity(Type type) {
-    if (type instanceof ParameterizedType p && p.getRawType() instanceof Class<?> raw) {
+  private static final RecordSampler SAMPLER = new RecordSampler();
+
+  /**
+   * How many times a component occurs, from the wrapper that its type is written in: {@code Optional}, {@code List}, or none. A list holds one or more
+   * when the constructor of its record refuses an empty list in that place, and zero or more when it accepts one: the type {@code List} cannot say
+   * which, so the constructor is asked.
+   */
+  static Multiplicity outerMultiplicity(RecordComponent component) {
+    if (component.getGenericType() instanceof ParameterizedType p && p.getRawType() instanceof Class<?> raw) {
       if (raw == Optional.class) return Multiplicity.OPTIONAL;
-      if (raw == List.class) return Multiplicity.MANY;
-      if (raw == NonEmpty.class) return Multiplicity.ONE_OR_MORE;
+      if (raw == List.class) return refusesAnEmptyList(component) ? Multiplicity.ONE_OR_MORE : Multiplicity.MANY;
     }
     return Multiplicity.ONE;
+  }
+
+  /** Whether the canonical constructor of the record that declares {@code component} throws {@link IllegalArgumentException} when that component is an empty list and every other component is valid. */
+  private static boolean refusesAnEmptyList(RecordComponent component) {
+    Class<?> record = component.getDeclaringRecord();
+    RecordComponent[] all = record.getRecordComponents();
+    int index = 0;
+    while (!all[index].getName().equals(component.getName())) index++;
+    try {
+      SAMPLER.sampleRecordWith(record, index, List.of());
+      return false;
+    } catch (IllegalArgumentException refused) {
+      return true;
+    }
+  }
+
+  /** A list that stands outermost in a component is one or more, where the constructor says so; the shape read from the type alone says zero or more. */
+  private static Shape withOuter(Shape shape, Multiplicity outer) {
+    return shape instanceof Shape.Repeat r && r.multiplicity() == Multiplicity.MANY && outer == Multiplicity.ONE_OR_MORE ? new Shape.Repeat(r.body(), outer) : shape;
   }
 
   /** Every node holds nodes or sentences according to its level, and every heading level is determined by where the node stands. */
@@ -105,7 +129,7 @@ final class StructureExporter {
 
     private Shape contentOf(Class<?> root, Map<TypeVariable<?>, Class<?>> binding) {
       List<Shape> items = new ArrayList<>();
-      for (RecordComponent rc : root.getRecordComponents()) structural(rc.getGenericType(), binding).ifPresent(items::add);
+      for (RecordComponent rc : root.getRecordComponents()) structural(rc.getGenericType(), binding).map(s -> withOuter(s, outerMultiplicity(rc))).ifPresent(items::add);
       return new Shape.Sequence(items);
     }
 
@@ -146,7 +170,7 @@ final class StructureExporter {
             throw new IllegalArgumentException(nestedName(alternative) + ", an alternative of " + nestedName(type) + ", is neither a record nor a sealed interface");
           }
         }
-        return new Definition.ChoiceDef(type, NonEmpty.<Class<?>>from(alternatives).orElseThrow(), provisions);
+        return new Definition.ChoiceDef(type, alternatives, provisions);
       }
       List<Definition.Component> components = components(type);
       if (Node.class.isAssignableFrom(type)) return new Definition.NodeDef(type, levelOf(type), components, provisions);
@@ -160,9 +184,10 @@ final class StructureExporter {
       for (RecordComponent rc : record.getRecordComponents()) {
         position++;
         Type generic = rc.getGenericType();
-        Optional<Shape> shape = structural(generic, Map.of());
+        Multiplicity outer = outerMultiplicity(rc);
+        Optional<Shape> shape = structural(generic, Map.of()).map(s -> withOuter(s, outer));
         Role role = shape.map(Walk::roleOf).orElse(Role.DATA);
-        out.add(new Definition.Component(position, rc.getName(), typeText(generic), role, outerMultiplicity(generic), shape.orElseGet(() -> new Shape.Sequence(List.of()))));
+        out.add(new Definition.Component(position, rc.getName(), typeText(generic), role, outer, shape.orElseGet(() -> new Shape.Sequence(List.of()))));
       }
       return out;
     }
@@ -266,8 +291,7 @@ final class StructureExporter {
     private static Multiplicity wrapper(Class<?> raw) {
       if (raw == Optional.class) return Multiplicity.OPTIONAL;
       if (raw == List.class) return Multiplicity.MANY;
-      if (raw == NonEmpty.class) return Multiplicity.ONE_OR_MORE;
-      throw new IllegalArgumentException("a record of the document holds structure in " + raw.getName() + "; only Optional, List and NonEmpty are read");
+      throw new IllegalArgumentException("a record of the document holds structure in " + raw.getName() + "; only Optional and List are read");
     }
 
     private static String typeText(Type type) {

@@ -17,7 +17,6 @@ import java.util.Set;
 
 import io.github.metavacua.rule11.document.Numeral;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Sha256;
 
 /**
@@ -50,7 +49,6 @@ public final class RecordSampler {
       if (raw == Optional.class) return Optional.of(sample(first));
       if (raw == List.class) return List.of(sample(first));
       if (raw == Set.class) return Set.of(sample(first));
-      if (raw == NonEmpty.class) return NonEmpty.of(sample(first));
       return sampleClass(raw);
     }
     if (type instanceof TypeVariable<?> v) return sample(v.getBounds()[0]);

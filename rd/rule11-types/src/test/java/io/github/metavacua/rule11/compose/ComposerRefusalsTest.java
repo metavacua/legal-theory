@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
 import java.time.LocalDate;
+import java.util.List;
 import java.util.Optional;
 import java.util.function.Supplier;
 import java.util.stream.Stream;
@@ -30,7 +31,6 @@ import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
 import io.github.metavacua.rule11.domain.signature.ContactDetails;
 import io.github.metavacua.rule11.domain.signature.Signature;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.support.Fixtures;
 
@@ -97,11 +97,11 @@ class ComposerRefusalsTest {
         new Case("the name of the court", () -> UnsignedPaper.draft(new Frcp11(),
             new Header(header.id(), header.category(), header.title(), new Court(bad), header.matter(), header.proponent(), header.date()), Samples.emptyBody())),
         new Case("the citation of an authority", () -> Samples.pleading(Samples.bodyOfLegal(Samples.legal("L1", 1, "One (a placeholder).",
-            new ExistingLaw(NonEmpty.of(Samples.authority("AU1", bad))))))),
+            new ExistingLaw(List.of(Samples.authority("AU1", bad))))))),
         new Case("the name of a signer", () -> Fixtures.smallest().sign(new Signature(
-            NonEmpty.of(new AttorneyOfRecord(bad, Samples.contact("A"))), LocalDate.of(2000, 1, 3), Sha256.of("x")))),
+            List.of(new AttorneyOfRecord(bad, Samples.contact("A"))), LocalDate.of(2000, 1, 3), Sha256.of("x")))),
         new Case("the address of a signer", () -> Fixtures.smallest().sign(new Signature(
-            NonEmpty.of(new AttorneyOfRecord("A. Signer", new ContactDetails(bad, "a@example.invalid", "+0"))), LocalDate.of(2000, 1, 3), Sha256.of("x")))))
+            List.of(new AttorneyOfRecord("A. Signer", new ContactDetails(bad, "a@example.invalid", "+0"))), LocalDate.of(2000, 1, 3), Sha256.of("x")))))
         .map(c -> dynamicTest(c.where(), () -> {
           Paper<Frcp11> paper = assertDoesNotThrow(() -> c.paper().get(), "the domain accepts " + c.where());
           IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> composeWhicheverTheState(paper));

@@ -38,11 +38,10 @@ class CompileTimeCasesTest {
       "08-switch-over-signature-part-misses-an-alternative",
       "09-signers-of-an-unsigned-part",
       "10-new-implementor-of-a-sealed-interface",
-      "11-nonempty-of-nothing",
-      "12-sanctions-motion-over-an-unsigned-paper",
-      "13-sanctions-motion-for-a-regime-without-a-safe-harbor",
-      "14-paper-of-a-type-that-is-not-a-regime",
-      "15-compose-a-paper-whose-regime-is-not-known-to-be-rule-11");
+      "11-sanctions-motion-over-an-unsigned-paper",
+      "12-sanctions-motion-for-a-regime-without-a-safe-harbor",
+      "13-paper-of-a-type-that-is-not-a-regime",
+      "14-compose-a-paper-whose-regime-is-not-known-to-be-rule-11");
 
   private final JavacHarness javac = JavacHarness.overMainClasses();
 
@@ -105,9 +104,9 @@ class CompileTimeCasesTest {
   @Test
   void theCasesCoverEveryClaimTheDesignMakesAboutWhatMustNotCompile() {
     // One case per claim of the design: signing twice; composing for a regime without Rule 11's words; a signed document required; a non-exhaustive switch
-    // over each of the five sealed types; signers of an unsigned part; a third alternative; an empty NonEmpty; a motion over an unsigned paper; a motion
+    // over each of the five sealed types; signers of an unsigned part; a third alternative; a motion over an unsigned paper; a motion
     // without a safe harbor. The numbers are the names of the directories, so a case cannot be dropped without this list changing.
-    assertEquals(15, CASES.size());
+    assertEquals(14, CASES.size());
     assertEquals(5, CASES.stream().filter(c -> c.contains("-switch-over-")).count());
   }
 }

@@ -10,20 +10,21 @@ import java.util.Optional;
 
 import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.rule.Provision;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /** The signature part of a signed paper: a paragraph for each signer (at least one), and the paragraph that says it is signed, when, and over what content. */
 @Provision({A_S1_SIGNED, A_S1_UNREP})
-public record SignedPart(NonEmpty<SignerParagraph> signers, SignedParagraph signed, Optional<VerificationParagraph> verification) implements SignaturePart {
+public record SignedPart(List<SignerParagraph> signers, SignedParagraph signed, Optional<VerificationParagraph> verification) implements SignaturePart {
 
   public SignedPart {
     Objects.requireNonNull(signers, "signers");
+    signers = List.copyOf(signers);
+    if (signers.isEmpty()) throw new IllegalArgumentException("a signed paper has at least one signer");
     Objects.requireNonNull(signed, "signed");
     Objects.requireNonNull(verification, "verification");
   }
 
   @Override public List<Node> children() {
-    List<Node> l = new ArrayList<>(signers.toList());
+    List<Node> l = new ArrayList<>(signers);
     l.add(signed);
     verification.ifPresent(l::add);
     return List.copyOf(l);

@@ -1,8 +1,10 @@
 package io.github.metavacua.rule11.verify;
 
+import java.util.List;
+
 /**
  * How many times a component occurs where it stands in a record: exactly once, zero or one ({@code Optional<T>}), zero or more ({@code List<T>}), or one
- * or more ({@code NonEmpty<T>}). These are the four multiplicities of a grammar, and they are all that the document's records use.
+ * or more ({@code List<T>}). These are the four multiplicities of a grammar, and they are all that the document's records use.
  */
 enum Multiplicity {
   ONE("one"), OPTIONAL("optional"), MANY("many"), ONE_OR_MORE("one-or-more");

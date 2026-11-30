@@ -10,7 +10,6 @@ import io.github.metavacua.rule11.document.Content;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Span;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /** What is identified: {@code Specifically so identified: ...}, as the signer states it. */
 public record SpecificSentence(Content what) implements Sentence {
@@ -19,9 +18,9 @@ public record SpecificSentence(Content what) implements Sentence {
     Objects.requireNonNull(what, "what");
   }
 
-  @Override public NonEmpty<Clause> clauses() {
+  @Override public List<Clause> clauses() {
     List<Span> value = new ArrayList<>(List.of(what));
     value.addAll(Clauses.stopUnlessEnded(what.text()));
-    return NonEmpty.of(Clauses.label(RuleWords.SPECIFICALLY_SO_IDENTIFIED), Clauses.value(value));
+    return List.of(Clauses.label(RuleWords.SPECIFICALLY_SO_IDENTIFIED), Clauses.value(value));
   }
 }

@@ -27,7 +27,6 @@ import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 import io.github.metavacua.rule11.support.Fixtures;
@@ -61,7 +60,7 @@ public final class TestPapers {
   /** One anticipated fact with no source: only the second subsection of (b)(3), and no sentence for where the identification is made. */
   public static UnsignedPaper<Frcp11> onlyAnticipatedFacts() {
     return Samples.pleading(Samples.bodyOfFacts(
-        Samples.fact("F1", 1, "The expected fact is a placeholder.", new Anticipated(NonEmpty.of(Identification.of(s("the log"))), Optional.empty()))));
+        Samples.fact("F1", 1, "The expected fact is a placeholder.", new Anticipated(List.of(Identification.of(s("the log"))), Optional.empty()))));
   }
 
   /** The paper says that it denies no factual contention. */
@@ -72,8 +71,8 @@ public final class TestPapers {
   /** Two denials, both on the evidence: only the first subsection of (b)(4). */
   public static UnsignedPaper<Frcp11> denialsOnTheEvidenceOnly() {
     return Samples.pleading(Samples.bodyOfDenials(
-        Samples.denial("D1", "The first denial is a placeholder.", new WarrantedOnEvidence(NonEmpty.of(EvidenceLink.of(item("EV1", "a first item (a placeholder)"))))),
-        Samples.denial("D2", "The second denial is a placeholder.", new WarrantedOnEvidence(NonEmpty.of(EvidenceLink.of(item("EV2", "a second item (a placeholder)")))))));
+        Samples.denial("D1", "The first denial is a placeholder.", new WarrantedOnEvidence(List.of(EvidenceLink.of(item("EV1", "a first item (a placeholder)"))))),
+        Samples.denial("D2", "The second denial is a placeholder.", new WarrantedOnEvidence(List.of(EvidenceLink.of(item("EV2", "a second item (a placeholder)")))))));
   }
 
   /** One denial, on belief: only the second subsection of (b)(4). */
@@ -85,18 +84,18 @@ public final class TestPapers {
   /** Three denials in the order belief, evidence, belief: the numbers follow the order of the denials across both subsections. */
   public static UnsignedPaper<Frcp11> denialsOnBothInTheOrderBeliefEvidenceBelief() {
     Denial d1 = Samples.denial("D1", "The first denial is a placeholder.", new BeliefOrLackOfInformation(Identification.of(s("a first belief (a placeholder)"))));
-    Denial d2 = Samples.denial("D2", "The second denial is a placeholder.", new WarrantedOnEvidence(NonEmpty.of(EvidenceLink.of(item("EV2", "a second item (a placeholder)")))));
+    Denial d2 = Samples.denial("D2", "The second denial is a placeholder.", new WarrantedOnEvidence(List.of(EvidenceLink.of(item("EV2", "a second item (a placeholder)")))));
     Denial d3 = Samples.denial("D3", "The third denial is a placeholder.", new BeliefOrLackOfInformation(Identification.of(s("a third belief (a placeholder)"))));
     return Samples.pleading(Samples.bodyOfDenials(d1, d2, d3));
   }
 
   /** Legal contentions numbered 2 and 1, listed in that order; facts numbered 3 (evidenced), 1 (anticipated) and 2 (evidenced): the document puts each in the order of its number. */
   public static UnsignedPaper<Frcp11> contentionsListedOutOfOrder() {
-    ExistingLaw law = new ExistingLaw(NonEmpty.of(Samples.authority("AU1", "A statute (a placeholder)")));
+    ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
     return Samples.pleading(Samples.body(
         List.of(Samples.legal("L2", 2, "The second legal contention is a placeholder.", law), Samples.legal("L1", 1, "The first legal contention is a placeholder.", law)),
         List.of(Samples.fact("F3", 3, "The third fact is a placeholder.", evidencedBy("EV3")),
-            Samples.fact("F1", 1, "The first fact is a placeholder.", new Anticipated(NonEmpty.of(Identification.of(s("a record (a placeholder)"))), Optional.empty())),
+            Samples.fact("F1", 1, "The first fact is a placeholder.", new Anticipated(List.of(Identification.of(s("a record (a placeholder)"))), Optional.empty())),
             Samples.fact("F2", 2, "The second fact is a placeholder.", evidencedBy("EV2"))),
         new Denials.None(), List.of(), new io.github.metavacua.rule11.domain.signature.NotRequired()));
   }
@@ -107,10 +106,10 @@ public final class TestPapers {
    */
   public static UnsignedPaper<Frcp11> evidencedFactsWhoseFurtherIdentificationTheContentionAlreadyStates() {
     FactualContention f1 = Samples.fact("F1", 1, "The record says that the transcript exists.",
-        new Evidenced(NonEmpty.of(EvidenceLink.of(item("EV1", "a transcript (a placeholder)"))),
+        new Evidenced(List.of(EvidenceLink.of(item("EV1", "a transcript (a placeholder)"))),
             List.of(new Identification(s("that the transcript exists"), NOT_STATED, NOT_STATED))));
     FactualContention f2 = Samples.fact("F2", 2, "The record says that the log exists.",
-        new Evidenced(NonEmpty.of(EvidenceLink.of(item("EV2", "a log (a placeholder)"))),
+        new Evidenced(List.of(EvidenceLink.of(item("EV2", "a log (a placeholder)"))),
             List.of(new Identification(s("that the log exists."), stated("the log was kept"), stated("a subpoena is served")))));
     return Samples.pleading(Samples.bodyOfFacts(f1, f2));
   }
@@ -120,7 +119,7 @@ public final class TestPapers {
    * fact, with nothing else stated (no group at all); what and the plan, and not why.
    */
   public static UnsignedPaper<Frcp11> identificationsWhoseDetailsAreNotStated() {
-    FactualContention f1 = Samples.fact("F1", 1, "The record is expected to say that the memo exists.", new Anticipated(NonEmpty.of(
+    FactualContention f1 = Samples.fact("F1", 1, "The record is expected to say that the memo exists.", new Anticipated(List.of(
         new Identification(s("the report"), NOT_STATED, NOT_STATED),
         new Identification(s("the log"), stated("it was kept"), NOT_STATED),
         new Identification(s("that the memo exists"), NOT_STATED, NOT_STATED),
@@ -147,10 +146,10 @@ public final class TestPapers {
     var caseLaw = Samples.linkedAuthority("AU2", "A case (a placeholder)", "https://example.invalid/case");
     LegalContention extend = new LegalContention(new io.github.metavacua.rule11.domain.legal.ContentionId("L1"), 1, io.github.metavacua.rule11.domain.legal.ContentionKind.CLAIM,
         Optional.of(s("A heading (a placeholder)")), s("Extend (a placeholder)."),
-        NonEmpty.of(new NonfrivolousArgument(ArgumentMode.EXTEND, s("an argument for extending the statute"), List.of(statute, caseLaw))));
+        List.of(new NonfrivolousArgument(ArgumentMode.EXTEND, s("an argument for extending the statute"), List.of(statute, caseLaw))));
     LegalContention modify = Samples.legal("L2", 2, "Modify (a placeholder).", new NonfrivolousArgument(ArgumentMode.MODIFY, s("an argument for modifying the statute."), List.of()));
     LegalContention reverse = Samples.legal("L3", 3, "Reverse (a placeholder).", new NonfrivolousArgument(ArgumentMode.REVERSE, s("an argument for reversing the case"), List.of(caseLaw)));
-    LegalContention establish = Samples.legal("L4", 4, "Establish (a placeholder).", new ExistingLaw(NonEmpty.of(statute, caseLaw)),
+    LegalContention establish = Samples.legal("L4", 4, "Establish (a placeholder).", new ExistingLaw(List.of(statute, caseLaw)),
         new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("an argument for establishing new law"), List.of()));
     return Samples.pleading(Samples.bodyOfLegal(extend, modify, reverse, establish));
   }
@@ -158,8 +157,8 @@ public final class TestPapers {
   /** One anticipated fact with a source that links, and one with a source that does not. */
   public static UnsignedPaper<Frcp11> sourcesOfIdentifications() {
     return Samples.pleading(Samples.bodyOfFacts(
-        Samples.fact("F1", 1, "The first expected fact is a placeholder.", new Anticipated(NonEmpty.of(Identification.of(s("a first record"))), Optional.of(new SourceRef("position 6", Optional.of("evidence/position-6.md"))))),
-        Samples.fact("F2", 2, "The second expected fact is a placeholder.", new Anticipated(NonEmpty.of(Identification.of(s("a second record"))), Optional.of(new SourceRef("position 7", Optional.empty()))))));
+        Samples.fact("F1", 1, "The first expected fact is a placeholder.", new Anticipated(List.of(Identification.of(s("a first record"))), Optional.of(new SourceRef("position 6", Optional.of("evidence/position-6.md"))))),
+        Samples.fact("F2", 2, "The second expected fact is a placeholder.", new Anticipated(List.of(Identification.of(s("a second record"))), Optional.of(new SourceRef("position 7", Optional.empty()))))));
   }
 
   /** Every paper above, and the fixtures, by name, in a fixed order. */

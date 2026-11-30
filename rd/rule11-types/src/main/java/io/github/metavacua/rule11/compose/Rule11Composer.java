@@ -97,7 +97,6 @@ import io.github.metavacua.rule11.domain.signature.Signer;
 import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verification;
 import io.github.metavacua.rule11.domain.signature.Verified;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /**
  * Composes the document of a paper from the paper's typed objects. The document has the structure of Rule 11: identity, subdivision (a) in the
@@ -190,7 +189,7 @@ public final class Rule11Composer {
     }
     SignedParagraph signed = new SignedParagraph(new SignedSentence(Datum.of(DATE.format(signature.date()), Origin.of(id, "signature/date")),
         Datum.of("sha256:" + signature.contentDigest().hex(), Origin.of(id, "signature/digest"))));
-    return new SignedPart(NonEmpty.from(signers).orElseThrow(), signed, verification(id, verification));
+    return new SignedPart(signers, signed, verification(id, verification));
   }
 
   private Capacity capacity(Signer s) {
@@ -228,14 +227,14 @@ public final class Rule11Composer {
       i++;
       String at = "warrant[" + i + "]";
       warrants.add(switch (w) {
-        case ExistingLaw e -> new ExistingLawWarrant(new ExistingLawSentence(e.authorities().map(a -> citation(a, Origin.of(c.id(), at + "/authorities/" + a.id())))));
+        case ExistingLaw e -> new ExistingLawWarrant(new ExistingLawSentence(e.authorities().stream().map(a -> citation(a, Origin.of(c.id(), at + "/authorities/" + a.id()))).toList()));
         case NonfrivolousArgument n -> new ArgumentWarrant(mode(n.mode()),
             new ArgumentSentence(new Content(n.argument(), Origin.of(c.id(), at + "/argument"))),
-            NonEmpty.from(n.anchors().stream().map(a -> citation(a, Origin.of(c.id(), at + "/anchors/" + a.id()))).toList()).map(AnchorsSentence::new));
+            Optional.of(n.anchors().stream().map(a -> citation(a, Origin.of(c.id(), at + "/anchors/" + a.id()))).toList()).filter(l -> !l.isEmpty()).map(AnchorsSentence::new));
       });
     }
     return new LegalContentionParagraph(c.id().value(), c.number(), c.heading().map(h -> new Content(h, Origin.of(c.id(), "heading"))),
-        new StatementSentence(new Content(c.text(), Origin.of(c.id(), "text"))), NonEmpty.from(warrants).orElseThrow());
+        new StatementSentence(new Content(c.text(), Origin.of(c.id(), "text"))), warrants);
   }
 
   private Mode mode(ArgumentMode m) {
@@ -260,13 +259,14 @@ public final class Rule11Composer {
       StatementSentence contention = new StatementSentence(new Content(f.text(), Origin.of(f.id(), "text")));
       switch (f.support()) {
         case Evidenced e -> supported.add(new SupportedParagraph(f.id().value(), f.number(), contention,
-            new SupportSentence(e.evidence().map(l -> evidence(Origin.of(f.id(), "support/" + l.item().id()), l.item()))),
+            new SupportSentence(e.evidence().stream().map(l -> evidence(Origin.of(f.id(), "support/" + l.item().id()), l.item())).toList()),
             groups(f, e.furtherIdentified())));
-        case Anticipated a -> identified.add(new IdentifiedParagraph(f.id().value(), f.number(), contention, groups(f, a.identifications().toList()),
+        case Anticipated a -> identified.add(new IdentifiedParagraph(f.id().value(), f.number(), contention, groups(f, a.identifications()),
             a.source().map(s -> source(f, s)).map(IdentifiedAtSentence::new)));
       }
     }
-    return new FactualContentionsSection(NonEmpty.from(supported).map(SupportedSubsection::new), NonEmpty.from(identified).map(IdentifiedSubsection::new));
+    return new FactualContentionsSection(Optional.of(supported).filter(l -> !l.isEmpty()).map(SupportedSubsection::new),
+        Optional.of(identified).filter(l -> !l.isEmpty()).map(IdentifiedSubsection::new));
   }
 
   /** The sentences of the identifications. What the contention's own text already states is not said again. What the signer does not state is not said. */
@@ -321,12 +321,13 @@ public final class Rule11Composer {
           StatementSentence text = new StatementSentence(new Content(denial.denies(), Origin.of(denial.id(), "denies")));
           switch (denial.basis()) {
             case WarrantedOnEvidence w -> warranted.add(new WarrantedDenialParagraph(denial.id().value(), n, text,
-                new WarrantedOnEvidenceSentence(w.evidence().map(l -> evidence(Origin.of(denial.id(), "support/" + l.item().id()), l.item())))));
+                new WarrantedOnEvidenceSentence(w.evidence().stream().map(l -> evidence(Origin.of(denial.id(), "support/" + l.item().id()), l.item())).toList())));
             case BeliefOrLackOfInformation b -> belief.add(new BeliefDenialParagraph(denial.id().value(), n, text,
                 new BeliefSentence(new Content(b.identification().what(), Origin.of(denial.id(), "identification/what")))));
           }
         }
-        yield new DenialsBody.Listed(NonEmpty.from(warranted).map(WarrantedDenialsSubsection::new), NonEmpty.from(belief).map(BeliefDenialsSubsection::new));
+        yield new DenialsBody.Listed(Optional.of(warranted).filter(l -> !l.isEmpty()).map(WarrantedDenialsSubsection::new),
+            Optional.of(belief).filter(l -> !l.isEmpty()).map(BeliefDenialsSubsection::new));
       }
     };
   }

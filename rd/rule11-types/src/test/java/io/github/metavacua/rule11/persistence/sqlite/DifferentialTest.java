@@ -61,7 +61,6 @@ import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verified;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
 import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 
@@ -194,7 +193,7 @@ class DifferentialTest {
   }
 
   private static Denial firstDenial() {
-    return ((Denials.Some) U.body().denials()).denials().head();
+    return ((Denials.Some) U.body().denials()).denials().getFirst();
   }
 
   // ------------------------------------------------------------------------------------------------ the defects
@@ -205,7 +204,7 @@ class DifferentialTest {
           forbids(NullPointerException.class, () -> new SignedPaper<>(S.content(), null)),
           "DELETE FROM signature WHERE paper_id = 'S1'"),
       reported("a signed paper loses all its signers", EnumSet.of(Theme.SIGNED, Theme.EMPTY_LIST), BaseStore.SIGNED, "v_signed_without_signature",
-          forbids(NoSuchElementException.class, () -> NonEmpty.from(List.<Signer>of()).orElseThrow()),
+          forbids(IllegalArgumentException.class, () -> new Signature(List.of(), S.signature().date(), S.signature().contentDigest())),
           "DELETE FROM signer WHERE paper_id = 'S1'"),
       reported("an unsigned paper has a signature", EnumSet.of(Theme.UNSIGNED), BaseStore.SMALLEST, "v_unsigned_with_signature",
           unsayable("an UnsignedPaper has no signature: signing makes a SignedPaper"),
@@ -221,9 +220,9 @@ class DifferentialTest {
           "UPDATE paper SET state = 'PENDING' WHERE id = 'N1'"),
       accepted("a signed paper gets a further signer", EnumSet.of(Theme.SIGNED), BaseStore.SIGNED,
           allows(() -> {
-            List<Signer> three = new ArrayList<>(S.signature().signers().toList());
+            List<Signer> three = new ArrayList<>(S.signature().signers());
             three.add(new UnrepresentedParty("C. Fixture (a placeholder)", CONTACT));
-            new Signature(NonEmpty.from(three).orElseThrow(), S.signature().date(), S.signature().contentDigest());
+            new Signature(three, S.signature().date(), S.signature().contentDigest());
           }),
           "INSERT INTO signer (paper_id, kind, name, address, email, telephone) VALUES ('S1', 'UNREPRESENTED_PARTY', 'C. Fixture', 'an address', 'c@example.invalid', '1')"),
       refused("an attorney of record with no name", EnumSet.of(Theme.ATTORNEY), "CHECK constraint failed: length(trim(name)) > 0",
@@ -249,10 +248,10 @@ class DifferentialTest {
 
       // ---- Rule 11(b)(2): legal contentions and their warrants, in both alternatives
       reported("a legal contention loses its only warrant", EnumSet.of(Theme.EMPTY_LIST, Theme.ARGUMENT), BaseStore.UNSIGNED, "v_unwarranted_legal",
-          forbids(NoSuchElementException.class, () -> NonEmpty.from(List.<Warrant>of()).orElseThrow()),
+          forbids(IllegalArgumentException.class, () -> new LegalContention(legal(1).id(), legal(1).number(), legal(1).kind(), legal(1).heading(), legal(1).text(), List.of())),
           "DELETE FROM warrant WHERE legal_contention_id = 'U1-L2'"),
       reported("a warrant of existing law loses its authorities", EnumSet.of(Theme.EMPTY_LIST, Theme.EXISTING_LAW), BaseStore.UNSIGNED, "v_existing_law_without_authority",
-          forbids(NoSuchElementException.class, () -> new ExistingLaw(NonEmpty.from(List.<Authority>of()).orElseThrow())),
+          forbids(IllegalArgumentException.class, () -> new ExistingLaw(List.of())),
           "DELETE FROM warrant_authority WHERE warrant_id = (SELECT id FROM warrant WHERE legal_contention_id = 'U1-L1' AND kind = 'EXISTING_LAW')"),
       refused("a warrant that is an argument and states none", EnumSet.of(Theme.ARGUMENT), "CHECK constraint failed: (kind = 'EXISTING_LAW'",
           forbids(NullPointerException.class, () -> new NonfrivolousArgument(ArgumentMode.EXTEND, null, List.of())),
@@ -278,10 +277,10 @@ class DifferentialTest {
 
       // ---- Rule 11(b)(3): factual contentions, in both alternatives
       reported("a factual contention with neither evidence nor identification", EnumSet.of(Theme.EMPTY_LIST, Theme.ANTICIPATED), BaseStore.UNSIGNED, "v_unsupported_fact",
-          forbids(NoSuchElementException.class, () -> new Anticipated(NonEmpty.from(List.<Identification>of()).orElseThrow(), Optional.empty())),
+          forbids(IllegalArgumentException.class, () -> new Anticipated(List.of(), Optional.empty())),
           "INSERT INTO factual_contention (id, paper_id, seq, topic, text) VALUES ('U1-F4', 'U1', 4, '', 'A bare assertion.')"),
       reported("an identified contention loses its identification", EnumSet.of(Theme.EMPTY_LIST, Theme.ANTICIPATED), BaseStore.UNSIGNED, "v_unsupported_fact",
-          forbids(NoSuchElementException.class, () -> new Anticipated(NonEmpty.from(List.<Identification>of()).orElseThrow(), Optional.empty())),
+          forbids(IllegalArgumentException.class, () -> new Anticipated(List.of(), Optional.empty())),
           "DELETE FROM identification WHERE fact_id = 'U1-F3'"),
       reported("the identifications of one contention name different sources", EnumSet.of(Theme.ANTICIPATED), BaseStore.UNSIGNED, "v_source_disagreement",
           unsayable("an Anticipated contention has one SourceRef"),
@@ -339,7 +338,7 @@ class DifferentialTest {
 
       // ---- Rule 11(b)(4): denials, in both alternatives of the basis and in the three alternatives of a paper
       reported("a denial warranted on the evidence loses its evidence", EnumSet.of(Theme.WARRANTED_DENIAL, Theme.EMPTY_LIST), BaseStore.UNSIGNED, "v_warranted_denial_without_evidence",
-          forbids(NoSuchElementException.class, () -> new WarrantedOnEvidence(NonEmpty.from(List.<EvidenceLink>of()).orElseThrow())),
+          forbids(IllegalArgumentException.class, () -> new WarrantedOnEvidence(List.of())),
           "DELETE FROM denial_evidence WHERE denial_id = 'U1-D1'"),
       reported("a denial based on belief loses its identification", EnumSet.of(Theme.BELIEF_DENIAL), BaseStore.UNSIGNED, "v_belief_denial_without_identification",
           forbids(NullPointerException.class, () -> new BeliefOrLackOfInformation(null)),

@@ -51,8 +51,8 @@ final class SpanGrammar {
   /** The content of a sentence: the clauses, with the multiplicity of {@code Sentence.clauses()}. */
   XmlElement sentenceContent() {
     try {
-      Type returned = Sentence.class.getMethod("clauses").getGenericReturnType();
-      return repeated(StructureExporter.outerMultiplicity(returned), RngPatterns.ref("clause"));
+      Sentence.class.getMethod("clauses");   // the contract of Sentence.clauses() is one or more clauses; SentencesTest checks it for every kind of sentence
+      return repeated(Multiplicity.ONE_OR_MORE, RngPatterns.ref("clause"));
     } catch (NoSuchMethodException e) {
       throw new IllegalStateException("Sentence has no method clauses()", e);
     }
@@ -65,7 +65,7 @@ final class SpanGrammar {
   List<String> classNames() { return permittedSpans().stream().map(SpanGrammar::className).toList(); }
 
   private static Multiplicity componentMultiplicity(Class<?> record, String name) {
-    for (RecordComponent rc : record.getRecordComponents()) if (rc.getName().equals(name)) return StructureExporter.outerMultiplicity(rc.getGenericType());
+    for (RecordComponent rc : record.getRecordComponents()) if (rc.getName().equals(name)) return StructureExporter.outerMultiplicity(rc);
     throw new IllegalStateException(record.getSimpleName() + " has no component " + name);
   }
 
@@ -103,7 +103,7 @@ final class SpanGrammar {
     } else if (span == Datum.class) {
       out.add(originAttribute(Datum.class));
       for (RecordComponent rc : Datum.class.getRecordComponents()) {
-        if (rc.getName().equals("link") && StructureExporter.outerMultiplicity(rc.getGenericType()) == Multiplicity.OPTIONAL) {
+        if (rc.getName().equals("link") && StructureExporter.outerMultiplicity(rc) == Multiplicity.OPTIONAL) {
           out.add(RngPatterns.wrap(RngTag.OPTIONAL, RngPatterns.attribute("data-link", RngPatterns.text())));
         }
       }

@@ -6,7 +6,6 @@ import java.util.Objects;
 
 import io.github.metavacua.rule11.document.Level;
 import io.github.metavacua.rule11.rule.ProvisionId;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /**
  * What the exporter read from one named structure of the document's types: a node record, a sentence record, a group record, or a sealed interface
@@ -67,9 +66,10 @@ sealed interface Definition permits Definition.NodeDef, Definition.SentenceDef, 
   }
 
   /** A sealed interface: exactly one of its permitted records or interfaces, in the alphabetical order of their names. */
-  record ChoiceDef(Class<?> type, NonEmpty<Class<?>> alternatives, List<ProvisionId> provisions) implements Definition {
+  record ChoiceDef(Class<?> type, List<Class<?>> alternatives, List<ProvisionId> provisions) implements Definition {
     public ChoiceDef {
-      Objects.requireNonNull(alternatives, "alternatives");
+      alternatives = List.copyOf(alternatives);
+      if (alternatives.isEmpty()) throw new IllegalArgumentException("a choice has at least one alternative");
       provisions = List.copyOf(provisions);
     }
 

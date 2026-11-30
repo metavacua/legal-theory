@@ -1,6 +1,6 @@
 package io.github.metavacua.rule11.document;
 
-import io.github.metavacua.rule11.shared.NonEmpty;
+import java.util.List;
 
 /**
  * A sentence of a document. Each kind of sentence is a record whose components are what the sentence is made of and whose {@link #clauses()}
@@ -10,7 +10,7 @@ import io.github.metavacua.rule11.shared.NonEmpty;
 public interface Sentence {
 
   /** The clauses of the sentence, in order. */
-  NonEmpty<Clause> clauses();
+  List<Clause> clauses();
 
   /** The sentence as running text. */
   default String text() {

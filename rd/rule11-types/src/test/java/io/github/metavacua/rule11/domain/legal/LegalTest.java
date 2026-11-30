@@ -17,7 +17,6 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.TestFactory;
 
 import io.github.metavacua.rule11.domain.Samples;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 
 /**
@@ -27,11 +26,11 @@ import io.github.metavacua.rule11.shared.Statement;
 class LegalTest {
 
   private static final Authority STATUTE = Samples.authority("AU1", "A statute (a placeholder)");
-  private static final Warrant EXISTING = new ExistingLaw(NonEmpty.of(STATUTE));
+  private static final Warrant EXISTING = new ExistingLaw(List.of(STATUTE));
   private static final Warrant ARGUMENT = new NonfrivolousArgument(ArgumentMode.MODIFY, Statement.of("a nonfrivolous argument (a placeholder)"), List.of());
 
   private static LegalContention contention(int number) {
-    return new LegalContention(new ContentionId("L1"), number, ContentionKind.DEFENSE, Optional.empty(), Statement.of("A contention (a placeholder)."), NonEmpty.of(EXISTING));
+    return new LegalContention(new ContentionId("L1"), number, ContentionKind.DEFENSE, Optional.empty(), Statement.of("A contention (a placeholder)."), List.of(EXISTING));
   }
 
   @TestFactory
@@ -51,10 +50,11 @@ class LegalTest {
   @Test
   void aLegalContentionNeedsAtLeastOneWarrantAndKeepsThemInOrder() {
     LegalContention both = new LegalContention(new ContentionId("L1"), 1, ContentionKind.CLAIM, Optional.of(Statement.of("A heading (a placeholder)")),
-        Statement.of("A claim (a placeholder)."), NonEmpty.of(ARGUMENT, EXISTING));
-    assertEquals(List.of(ARGUMENT, EXISTING), both.warrants().toList());
+        Statement.of("A claim (a placeholder)."), List.of(ARGUMENT, EXISTING));
+    assertEquals(List.of(ARGUMENT, EXISTING), both.warrants());
     assertEquals(Optional.of(Statement.of("A heading (a placeholder)")), both.heading());
-    assertEquals(NonEmpty.class, LegalContention.class.getRecordComponents()[5].getType(), "the warrants are a NonEmpty: a contention with no warrant cannot be built");
+    assertThrows(IllegalArgumentException.class, () -> new LegalContention(new ContentionId("L1"), 1, ContentionKind.CLAIM, Optional.empty(), Statement.of("A claim (a placeholder)."), List.of()),
+        "a contention with no warrant cannot be built");
   }
 
   @Test
@@ -72,7 +72,7 @@ class LegalTest {
 
   @Test
   void existingLawNeedsAtLeastOneAuthorityAndAnArgumentMayHaveNoAnchors() {
-    assertEquals(2, new ExistingLaw(NonEmpty.of(STATUTE, Samples.authority("AU2", "Another statute (a placeholder)"))).authorities().size());
+    assertEquals(2, new ExistingLaw(List.of(STATUTE, Samples.authority("AU2", "Another statute (a placeholder)"))).authorities().size());
     assertThrows(NullPointerException.class, () -> new ExistingLaw(null));
     assertEquals(List.of(), ((NonfrivolousArgument) ARGUMENT).anchors());
     NonfrivolousArgument anchored = new NonfrivolousArgument(ArgumentMode.REVERSE, Statement.of("an argument (a placeholder)"), List.of(STATUTE));

@@ -20,7 +20,6 @@ import io.github.metavacua.rule11.domain.factual.Anticipated;
 import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
 import io.github.metavacua.rule11.domain.signature.NotRequired;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 
 /**
@@ -38,11 +37,11 @@ class KnownDefectsTest {
   @Disabled("known defect: a legal and a factual contention with the same id, or a contention whose id is one of the document's own, give two nodes of one id")
   @Test
   void theNodeIdsOfADocumentAreUniqueWhateverIdsTheContentionsHave() {
-    ExistingLaw law = new ExistingLaw(NonEmpty.of(Samples.authority("AU1", "A statute (a placeholder)")));
+    ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
     for (String id : List.of("X1", "identity", "b_2", "S1")) {
       var body = Samples.body(
           List.of(Samples.legal(id, 1, "A legal contention (a placeholder).", law)),
-          List.of(Samples.fact(id, 1, "A fact (a placeholder).", new Anticipated(NonEmpty.of(Identification.of(Statement.of("a record"))), Optional.empty()))),
+          List.of(Samples.fact(id, 1, "A fact (a placeholder).", new Anticipated(List.of(Identification.of(Statement.of("a record"))), Optional.empty()))),
           new Denials.None(), List.of(), new NotRequired());
       Set<String> seen = new HashSet<>();
       for (Node n : new DocumentWalk(new Rule11Composer().compose(Samples.pleading(body))).nodes()) {

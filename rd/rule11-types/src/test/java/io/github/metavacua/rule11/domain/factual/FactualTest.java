@@ -16,7 +16,6 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.TestFactory;
 
 import io.github.metavacua.rule11.domain.Samples;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 
 /**
@@ -28,7 +27,7 @@ class FactualTest {
   private static final EvidenceItem ITEM = Samples.evidence("EV1", "an item of evidence (a placeholder)");
 
   private static FactualContention contention(int number) {
-    return new FactualContention(new FactId("F1"), number, Statement.of("A fact (a placeholder)."), Evidenced.by(NonEmpty.of(EvidenceLink.of(ITEM))));
+    return new FactualContention(new FactId("F1"), number, Statement.of("A fact (a placeholder)."), Evidenced.by(List.of(EvidenceLink.of(ITEM))));
   }
 
   @TestFactory
@@ -47,8 +46,8 @@ class FactualTest {
   @Test
   void supportIsEvidencedOrAnticipatedAndThereIsNoThird() {
     assertEquals(Set.of(Evidenced.class, Anticipated.class), Set.of(FactSupport.class.getPermittedSubclasses()));
-    FactSupport evidenced = Evidenced.by(NonEmpty.of(EvidenceLink.of(ITEM)));
-    FactSupport anticipated = new Anticipated(NonEmpty.of(Identification.of(Statement.of("the report"))), Optional.empty());
+    FactSupport evidenced = Evidenced.by(List.of(EvidenceLink.of(ITEM)));
+    FactSupport anticipated = new Anticipated(List.of(Identification.of(Statement.of("the report"))), Optional.empty());
     List<String> kinds = Stream.of(evidenced, anticipated).map(s -> switch (s) {
       case Evidenced e -> "evidenced by " + e.evidence().size();
       case Anticipated a -> "anticipated, identified " + a.identifications().size();
@@ -58,7 +57,7 @@ class FactualTest {
 
   @Test
   void evidencedByHasNoFurtherIdentificationAndTheConstructorMayAddSome() {
-    NonEmpty<EvidenceLink> links = NonEmpty.of(EvidenceLink.of(ITEM));
+    List<EvidenceLink> links = List.of(EvidenceLink.of(ITEM));
     assertEquals(List.of(), Evidenced.by(links).furtherIdentified());
     Identification more = Identification.of(Statement.of("more"));
     assertEquals(List.of(more), new Evidenced(links, List.of(more)).furtherIdentified());
@@ -84,7 +83,7 @@ class FactualTest {
   void anAnticipatedContentionNeedsAtLeastOneIdentificationAndMayNameWhereItIsMade() {
     Identification id = Identification.of(Statement.of("the report"));
     SourceRef source = new SourceRef("position 6", Optional.of("evidence/position-6.md"));
-    Anticipated anticipated = new Anticipated(NonEmpty.of(id, Identification.of(Statement.of("the log"))), Optional.of(source));
+    Anticipated anticipated = new Anticipated(List.of(id, Identification.of(Statement.of("the log"))), Optional.of(source));
     assertEquals(2, anticipated.identifications().size());
     assertEquals(Optional.of(source), anticipated.source());
     assertEquals("position 6", source.label());

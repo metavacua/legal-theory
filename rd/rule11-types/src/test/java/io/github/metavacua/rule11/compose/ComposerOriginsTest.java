@@ -38,7 +38,6 @@ import io.github.metavacua.rule11.document.representations.WarrantedDenialParagr
 import io.github.metavacua.rule11.document.signature.SignaturePart;
 import io.github.metavacua.rule11.domain.Samples;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /**
  * Where each piece of text comes from. Every span that is the author's text or a value formatted from the record has an origin, an owner and a path, and
@@ -212,7 +211,7 @@ class ComposerOriginsTest {
   @Test
   void theOriginOfAnAuthorityIsTheWarrantThatCitesItSoTheSameAuthorityCitedTwiceHasTwoOrigins() {
     var statute = Samples.authority("AU1", "A statute (a placeholder)");
-    var law = new ExistingLaw(NonEmpty.of(statute));
+    var law = new ExistingLaw(List.of(statute));
     var paper = Samples.pleading(Samples.bodyOfLegal(Samples.legal("L1", 1, "One (a placeholder).", law, law), Samples.legal("L2", 2, "Two (a placeholder).", law)));
     List<String> origins = originsOf(new Rule11Composer().compose(paper)).stream().map(Origin::toString).filter(o -> o.contains("authorities")).toList();
     assertEquals(List.of("L1/warrant[1]/authorities/AU1", "L1/warrant[2]/authorities/AU1", "L2/warrant[1]/authorities/AU1"), origins);

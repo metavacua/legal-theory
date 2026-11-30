@@ -187,7 +187,7 @@ public final class AknRenderer implements Renderer {
 
   /** A heading that begins with a numeral is a {@code num}, the numeral, and a {@code heading}, the rest without the space that separates them. */
   private void numberAndHeading(Heading heading, XmlElement.Builder element) {
-    List<Span> spans = heading.spans().toList();
+    List<Span> spans = heading.spans();
     int words = 0;
     if (heading.numeral().isPresent()) {
       element.child(XmlElement.of(AknTag.NUM).text(heading.numeral().orElseThrow().text()).build());

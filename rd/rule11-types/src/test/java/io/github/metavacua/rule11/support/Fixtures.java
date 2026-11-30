@@ -48,7 +48,6 @@ import io.github.metavacua.rule11.domain.signature.Signature;
 import io.github.metavacua.rule11.domain.signature.Signer;
 import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verified;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 
@@ -74,28 +73,28 @@ public final class Fixtures {
   public static UnsignedPaper<Frcp11> everyKind() {
     LegalContention c1 = new LegalContention(new ContentionId("FX-L1"), 1, ContentionKind.CLAIM, Optional.of(s("The fixture claim is warranted.")),
         s("The fixture claim is a claim that exists only to be typed."),
-        NonEmpty.of(new ExistingLaw(NonEmpty.of(STATUTE)),
+        List.of(new ExistingLaw(List.of(STATUTE)),
             new NonfrivolousArgument(ArgumentMode.EXTEND, s("a nonfrivolous argument for extending the fixture statute to the fixture facts."), List.of(CASE))));
     LegalContention c2 = new LegalContention(new ContentionId("FX-L2"), 2, ContentionKind.DEFENSE, Optional.empty(),
         s("The fixture defense is a defense that exists only to be typed."),
-        NonEmpty.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law in the fixture jurisdiction"), List.of())));
+        List.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law in the fixture jurisdiction"), List.of())));
 
     FactualContention f1 = new FactualContention(new FactId("FX-F1"), 1, s("The fixture fact is a fact that exists only to be typed."),
-        new Evidenced(NonEmpty.of(EvidenceLink.of(PAGE), EvidenceLink.of(EXCERPTS)),
+        new Evidenced(List.of(EvidenceLink.of(PAGE), EvidenceLink.of(EXCERPTS)),
             List.of(new Identification(s("the fixture transcript"), new Detail.Stated(s("the fixture witness is available")), new Detail.Stated(s("a fixture deposition"))))));
     FactualContention f2 = new FactualContention(new FactId("FX-F2"), 2, s("The fixture expectation is expected to have support."),
-        new Anticipated(NonEmpty.of(
+        new Anticipated(List.of(
             new Identification(s("the fixture report"), new Detail.Stated(s("the fixture expert has been retained")), new Detail.Stated(s("a fixture report is requested"))),
             Identification.of(s("the fixture log"))), Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))));
     FactualContention f3 = new FactualContention(new FactId("FX-F3"), 3, s("That the fixture states its own identification."),
-        new Anticipated(NonEmpty.of(Identification.of(s("That the fixture states its own identification"))), Optional.empty()));
+        new Anticipated(List.of(Identification.of(s("That the fixture states its own identification"))), Optional.empty()));
 
-    Denial d1 = new Denial(new DenialId("FX-D1"), s("The fixture denies the first fixture allegation."), new WarrantedOnEvidence(NonEmpty.of(EvidenceLink.of(PAGE))));
+    Denial d1 = new Denial(new DenialId("FX-D1"), s("The fixture denies the first fixture allegation."), new WarrantedOnEvidence(List.of(EvidenceLink.of(PAGE))));
     Denial d2 = new Denial(new DenialId("FX-D2"), s("The fixture denies the second fixture allegation."),
         new BeliefOrLackOfInformation(Identification.of(s("the second fixture allegation is outside what the fixture can know"))));
 
     Body body = new Body(new PurposeStatement(s("This paper is a test fixture. It makes no representation about any real matter.")), List.of(c1, c2), List.of(f1, f2, f3),
-        new Denials.Some(NonEmpty.of(d1, d2)), List.of(), new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a test fixture."))));
+        new Denials.Some(List.of(d1, d2)), List.of(), new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a test fixture."))));
     Header header = new Header(new PaperId("FX1"), PaperCategory.PLEADING, s("A fixture answer in a matter that does not exist"), new Court("The fixture court (a placeholder)"),
         s("Example v. Example (a placeholder)"), s("A. Fixture, attorney of record (a placeholder)"), LocalDate.of(2000, 1, 1));
     return UnsignedPaper.draft(new Frcp11(), header, body);
@@ -110,8 +109,8 @@ public final class Fixtures {
   }
 
   /** The two placeholder signers: an attorney of record and an unrepresented party. */
-  public static NonEmpty<Signer> signers() {
-    return NonEmpty.of(
+  public static List<Signer> signers() {
+    return List.of(
         new AttorneyOfRecord("A. Fixture (a placeholder)", new ContactDetails("1 Fixture Way, Fixtureville (not an address)", "attorney@example.invalid", "+0 000 000 0001")),
         new UnrepresentedParty("B. Fixture (a placeholder)", new ContactDetails("2 Fixture Way, Fixtureville (not an address)", "party@example.invalid", "+0 000 000 0002")));
   }

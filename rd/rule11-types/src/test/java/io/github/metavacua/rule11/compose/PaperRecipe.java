@@ -45,7 +45,6 @@ import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
 import io.github.metavacua.rule11.domain.signature.ContactDetails;
 import io.github.metavacua.rule11.domain.signature.Signature;
 import io.github.metavacua.rule11.domain.signature.Verified;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 
@@ -154,30 +153,30 @@ public final class PaperRecipe {
     Authority caseLaw = new Authority(new AuthorityId("RC-AU2"), AuthorityKind.CASE, get(Field.CASE_CITATION), Optional.of("https://example.invalid/case"));
     Authority anchor = new Authority(new AuthorityId("RC-AU3"), AuthorityKind.CASE, get(Field.ANCHOR_CITATION), Optional.empty());
     LegalContention legal = new LegalContention(new ContentionId("RC-L1"), 1, ContentionKind.CLAIM, Optional.of(s(Field.LEGAL_HEADING)), s(Field.LEGAL_TEXT),
-        NonEmpty.of(new ExistingLaw(NonEmpty.of(statute, caseLaw)),
+        List.of(new ExistingLaw(List.of(statute, caseLaw)),
             new NonfrivolousArgument(ArgumentMode.valueOf(get(Field.ARGUMENT_MODE)), s(Field.ARGUMENT_TEXT), List.of(anchor))));
 
     EvidenceItem evidence = new EvidenceItem(new EvidenceId("RC-EV1"), EvidenceKind.WEB_PAGE, s(Field.EVIDENCE_DESCRIPTION), get(Field.EVIDENCE_SOURCE), "",
         Optional.of(LocalDate.parse(get(Field.EVIDENCE_RETRIEVED))), Optional.of(new Sha256(get(Field.EVIDENCE_DIGEST).repeat(8))), false);
-    FactualContention supported = new FactualContention(new FactId("RC-F1"), 1, s(Field.FACT_TEXT), new Evidenced(NonEmpty.of(EvidenceLink.of(evidence)),
+    FactualContention supported = new FactualContention(new FactId("RC-F1"), 1, s(Field.FACT_TEXT), new Evidenced(List.of(EvidenceLink.of(evidence)),
         List.of(new Identification(s(Field.FURTHER_WHAT), new Detail.Stated(s(Field.FURTHER_WHY)), new Detail.Stated(s(Field.FURTHER_PLAN))))));
-    FactualContention anticipated = new FactualContention(new FactId("RC-F2"), 2, s(Field.ANTICIPATED_TEXT), new Anticipated(NonEmpty.of(
+    FactualContention anticipated = new FactualContention(new FactId("RC-F2"), 2, s(Field.ANTICIPATED_TEXT), new Anticipated(List.of(
         new Identification(s(Field.ANTICIPATED_WHAT), new Detail.Stated(s(Field.ANTICIPATED_WHY)), new Detail.Stated(s(Field.ANTICIPATED_PLAN)))),
         Optional.of(new SourceRef(get(Field.SOURCE_LABEL), Optional.of("evidence/source.md")))));
 
     EvidenceItem denying = new EvidenceItem(new EvidenceId("RC-EV2"), EvidenceKind.DOCUMENT_EXCERPTS, s(Field.DENIAL_EVIDENCE_DESCRIPTION), "https://example.invalid/ev2", "",
         Optional.empty(), Optional.empty(), false);
-    Denial onEvidence = new Denial(new DenialId("RC-D1"), s(Field.DENIAL_WARRANTED_TEXT), new WarrantedOnEvidence(NonEmpty.of(EvidenceLink.of(denying))));
+    Denial onEvidence = new Denial(new DenialId("RC-D1"), s(Field.DENIAL_WARRANTED_TEXT), new WarrantedOnEvidence(List.of(EvidenceLink.of(denying))));
     Denial onBelief = new Denial(new DenialId("RC-D2"), s(Field.DENIAL_BELIEF_TEXT), new BeliefOrLackOfInformation(Identification.of(s(Field.BELIEF_WHAT))));
 
-    Body body = new Body(new PurposeStatement(s(Field.PURPOSE)), List.of(legal), List.of(supported, anticipated), new Denials.Some(NonEmpty.of(onEvidence, onBelief)), List.of(),
+    Body body = new Body(new PurposeStatement(s(Field.PURPOSE)), List.of(legal), List.of(supported, anticipated), new Denials.Some(List.of(onEvidence, onBelief)), List.of(),
         new Verified(new Affidavit(get(Field.AFFIDAVIT_DECLARANT), s(Field.AFFIDAVIT_TEXT))));
     return UnsignedPaper.draft(new Frcp11(), header, body);
   }
 
   /** The signature of this paper's one signer, over this digest, on the date of the recipe. */
   public Signature signatureOver(Sha256 digest) {
-    return new Signature(NonEmpty.of(new AttorneyOfRecord(get(Field.SIGNER_NAME), new ContactDetails(get(Field.SIGNER_ADDRESS), get(Field.SIGNER_EMAIL), get(Field.SIGNER_TELEPHONE)))),
+    return new Signature(List.of(new AttorneyOfRecord(get(Field.SIGNER_NAME), new ContactDetails(get(Field.SIGNER_ADDRESS), get(Field.SIGNER_EMAIL), get(Field.SIGNER_TELEPHONE)))),
         LocalDate.parse(get(Field.SIGNATURE_DATE)), digest);
   }
 

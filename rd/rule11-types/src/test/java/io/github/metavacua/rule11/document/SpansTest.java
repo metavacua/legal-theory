@@ -20,7 +20,6 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.EnumSource;
 import org.junit.jupiter.params.provider.ValueSource;
 
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 
 /** The five kinds of span, and the clauses, headings and punctuation that are made of them. A document has no text that is not one of the five. */
@@ -171,7 +170,7 @@ class SpansTest {
     assertEquals("Warranted by: A citation.", c.text());
     assertEquals(5, c.spans().size());
     assertEquals("Signed", Clause.of(RuleSpan.capitalised(RuleWords.SIGNED)).text());
-    assertEquals(new Clause(NonEmpty.of(Punctuation.STOP)), Clause.of(Punctuation.STOP));
+    assertEquals(new Clause(List.of(Punctuation.STOP)), Clause.of(Punctuation.STOP));
     assertThrows(NullPointerException.class, () -> new Clause(null));
   }
 
@@ -181,7 +180,7 @@ class SpansTest {
   void aLabelIsTheRulesWordsCapitalisedAndAColon() {
     Clause label = Clauses.label(RuleWords.WARRANTED_BY);
     assertEquals("Warranted by:", label.text());
-    assertEquals(List.of(RuleSpan.capitalised(RuleWords.WARRANTED_BY), Punctuation.COLON), label.spans().toList());
+    assertEquals(List.of(RuleSpan.capitalised(RuleWords.WARRANTED_BY), Punctuation.COLON), label.spans());
   }
 
   @Test
@@ -190,7 +189,7 @@ class SpansTest {
     assertEquals(" a; b.", Clauses.value(Datum.of("a", ORIGIN), Punctuation.SEMICOLON_SPACE, Datum.of("b", ORIGIN), Punctuation.STOP).text());
     assertEquals(" a", Clauses.value(List.of(Datum.of("a", ORIGIN))).text());
     assertEquals(" ", Clauses.value(List.of()).text(), "no value is just the space");
-    assertEquals(Punctuation.SPACE, Clauses.value(Datum.of("a", ORIGIN)).spans().head());
+    assertEquals(Punctuation.SPACE, Clauses.value(Datum.of("a", ORIGIN)).spans().getFirst());
   }
 
   @Test
@@ -200,7 +199,7 @@ class SpansTest {
     Datum c = Datum.of("C", ORIGIN);
     assertEquals(List.of(a, Punctuation.STOP), Clauses.semicolonList(List.of(a)));
     assertEquals(List.of(a, Punctuation.SEMICOLON_SPACE, b, Punctuation.STOP), Clauses.semicolonList(List.of(a, b)));
-    assertEquals(List.of(a, Punctuation.SEMICOLON_SPACE, b, Punctuation.SEMICOLON_SPACE, c, Punctuation.STOP), Clauses.semicolonList(NonEmpty.of(a, b, c)));
+    assertEquals(List.of(a, Punctuation.SEMICOLON_SPACE, b, Punctuation.SEMICOLON_SPACE, c, Punctuation.STOP), Clauses.semicolonList(List.of(a, b, c)));
     assertEquals(List.of(Punctuation.STOP), Clauses.semicolonList(List.<Span>of()));
   }
 

@@ -16,7 +16,7 @@ public final class Clauses {
     List<Span> all = new ArrayList<>();
     all.add(Punctuation.SPACE);
     all.addAll(spans);
-    return new Clause(io.github.metavacua.rule11.shared.NonEmpty.from(all).orElseThrow());
+    return new Clause(all);
   }
 
   public static Clause value(Span first, Span... rest) {

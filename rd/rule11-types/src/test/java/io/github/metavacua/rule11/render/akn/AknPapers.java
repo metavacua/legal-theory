@@ -31,7 +31,6 @@ import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.domain.regime.PaperCategory;
 import io.github.metavacua.rule11.domain.signature.NotRequired;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 import io.github.metavacua.rule11.support.Fixtures;
 
@@ -51,8 +50,8 @@ final class AknPapers {
     return new Body(new PurposeStatement(s("This paper is a test fixture.")), legal, List.of(), denials, List.of(), new NotRequired());
   }
 
-  private static LegalContention contention(String id, int number, Warrant first, Warrant... more) {
-    return new LegalContention(new ContentionId(id), number, ContentionKind.OTHER, Optional.empty(), s("The fixture contention " + id + " exists only to be typed."), NonEmpty.of(first, more));
+  private static LegalContention contention(String id, int number, Warrant... warrants) {
+    return new LegalContention(new ContentionId(id), number, ContentionKind.OTHER, Optional.empty(), s("The fixture contention " + id + " exists only to be typed."), List.of(warrants));
   }
 
   private static NonfrivolousArgument argument(ArgumentMode mode) {
@@ -69,7 +68,7 @@ final class AknPapers {
 
   /** A paper whose evidence is in the matter's directory, at a content-addressed name, and elsewhere in the repository: the first of the three is linked relative to the matter. */
   static UnsignedPaper<Frcp11> evidenceInTheMatter() {
-    return withFact("FX5", new FactualContention(new FactId("FX-V1"), 1, s("The fixture fact has three kinds of evidence."), Evidenced.by(NonEmpty.of(
+    return withFact("FX5", new FactualContention(new FactId("FX-V1"), 1, s("The fixture fact has three kinds of evidence."), Evidenced.by(List.of(
         EvidenceLink.of(evidence("EV-V1", AknSupport.MATTER_DIRECTORY + "evidence/fixture-findings.md")),
         EvidenceLink.of(evidence("EV-V2", "ni:///sha-256;f4OxZX_x_FO5LcGBSKHWXfwtSx-j1ncoSt3SABJtkGk")),
         EvidenceLink.of(evidence("EV-V3", "docs/other/fixture.md"))))));
@@ -78,7 +77,7 @@ final class AknPapers {
   /** A paper whose text has the characters that XML escapes, a character outside the Basic Multilingual Plane, and a link with a query. */
   static UnsignedPaper<Frcp11> specialCharacters() {
     return withFact("FX6", new FactualContention(new FactId("FX-V2"), 1, s("A fact with <angle brackets> & \"double quotes\" and 'single quotes', an em dash — and a character outside the BMP: 😀."),
-        Evidenced.by(NonEmpty.of(EvidenceLink.of(evidence("EV-V4", "https://example.invalid/search?a=1&b=<2>&c=\"3\""))))));
+        Evidenced.by(List.of(EvidenceLink.of(evidence("EV-V4", "https://example.invalid/search?a=1&b=<2>&c=\"3\""))))));
   }
 
   /**
@@ -90,19 +89,19 @@ final class AknPapers {
   static UnsignedPaper<Frcp11> certificationShape() {
     LegalContention first = new LegalContention(new ContentionId("rule11b2_para_1"), 1, ContentionKind.CLAIM, Optional.of(s("The fixture rule extends.")),
         s("A fixture rule governs fixture conduct. The fixture conduct is within it."),
-        NonEmpty.of(new ExistingLaw(NonEmpty.of(Fixtures.STATUTE)),
+        List.of(new ExistingLaw(List.of(Fixtures.STATUTE)),
             new NonfrivolousArgument(ArgumentMode.EXTEND, s("a nonfrivolous argument for extending the fixture rule to automated fixtures."), List.of(Fixtures.CASE))));
     LegalContention second = new LegalContention(new ContentionId("rule11b2_para_2"), 2, ContentionKind.OTHER, Optional.of(s("The fixture law is new.")),
         s("The fixture law has no precedent."),
-        NonEmpty.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law."), List.of())));
+        List.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law."), List.of())));
     EvidenceItem findings = new EvidenceItem(new EvidenceId("EV-C1"), EvidenceKind.COMPILED_FINDINGS, s("the matter's findings 1 and 2"), AknSupport.MATTER_DIRECTORY + "evidence/fixture-findings.md",
         "findings 1 and 2", Optional.empty(), Optional.empty(), true);
     EvidenceItem terms = new EvidenceItem(new EvidenceId("EV-C2"), EvidenceKind.WEB_PAGE, s("the fixture terms"), "https://example.invalid/terms", "", Optional.empty(), Optional.empty(), false);
     FactualContention evidenced = new FactualContention(new FactId("rule11b3_para_1"), 1, s("The fixture fact is stated in the fixture terms."),
-        Evidenced.by(NonEmpty.of(EvidenceLink.of(findings), EvidenceLink.of(terms))));
+        Evidenced.by(List.of(EvidenceLink.of(findings), EvidenceLink.of(terms))));
     String what = "That the fixture log exists is specifically identified as likely to have evidentiary support after a reasonable opportunity for further investigation or discovery";
     FactualContention anticipated = new FactualContention(new FactId("rule11b3_para_2"), 2, s(what + "."),
-        new Anticipated(NonEmpty.of(Identification.of(s(what))), Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture-findings.md")))));
+        new Anticipated(List.of(Identification.of(s(what))), Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture-findings.md")))));
     Body body = new Body(new PurposeStatement(s("This paper is arranged after Rule 11(b). It is a test fixture and makes no representation about any real matter.")), List.of(first, second),
         List.of(evidenced, anticipated), new Denials.NoneStated(s("No pleading to which this paper responds has been served, and it denies no factual contention of any party.")), List.of(), new NotRequired());
     Header header = new Header(new PaperId("FX7"), PaperCategory.OTHER_PAPER, s("A fixture certification under Rule 11(b)"), new Court("The fixture court (a placeholder)"),
@@ -117,7 +116,7 @@ final class AknPapers {
 
   /** A paper whose only legal contention is warranted by existing law alone. */
   static UnsignedPaper<Frcp11> existingLawOnly() {
-    return UnsignedPaper.draft(new Frcp11(), header("FX3"), body(List.of(contention("FX-E1", 1, new ExistingLaw(NonEmpty.of(Fixtures.STATUTE, Fixtures.CASE)))), new Denials.None()));
+    return UnsignedPaper.draft(new Frcp11(), header("FX3"), body(List.of(contention("FX-E1", 1, new ExistingLaw(List.of(Fixtures.STATUTE, Fixtures.CASE)))), new Denials.None()));
   }
 
   /** A paper with a legal contention for each way the rule has of warranting one by argument, and one that combines an argument for extending with one for new law. */
@@ -128,6 +127,6 @@ final class AknPapers {
         contention("FX-M3", 3, argument(ArgumentMode.REVERSE)),
         contention("FX-M4", 4, argument(ArgumentMode.ESTABLISH_NEW_LAW)),
         contention("FX-M5", 5, argument(ArgumentMode.EXTEND), argument(ArgumentMode.ESTABLISH_NEW_LAW)),
-        contention("FX-M6", 6, new ExistingLaw(NonEmpty.of(Fixtures.STATUTE)), argument(ArgumentMode.MODIFY))), new Denials.None()));
+        contention("FX-M6", 6, new ExistingLaw(List.of(Fixtures.STATUTE)), argument(ArgumentMode.MODIFY))), new Denials.None()));
   }
 }

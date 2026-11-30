@@ -43,7 +43,6 @@ import io.github.metavacua.rule11.domain.signature.Signature;
 import io.github.metavacua.rule11.domain.signature.Signer;
 import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verified;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 
 /**
@@ -201,7 +200,7 @@ public final class PaperToRows {
         switch (warrant) {
           case ExistingLaw existing -> {
             warrants.add(new WarrantRow(number, id, "EXISTING_LAW", Optional.empty(), Optional.empty()));
-            authorities(number, "the existing-law warrant of the legal contention " + id, existing.authorities().toList());
+            authorities(number, "the existing-law warrant of the legal contention " + id, existing.authorities());
           }
           case NonfrivolousArgument argument -> {
             warrants.add(new WarrantRow(number, id, "ARGUMENT", Optional.of(argument.mode().name()), Optional.of(argument.argument().text())));
@@ -256,7 +255,7 @@ public final class PaperToRows {
     }
 
     /** The rows for the items of evidence that a contention or a denial cites, each made from the id of the item and the derivation that the link states. */
-    private <R> List<R> links(String where, NonEmpty<EvidenceLink> cited, BiFunction<String, String, R> row) {
+    private <R> List<R> links(String where, List<EvidenceLink> cited, BiFunction<String, String, R> row) {
       Set<String> seen = new HashSet<>();
       List<R> out = new ArrayList<>();
       for (EvidenceLink link : cited) {

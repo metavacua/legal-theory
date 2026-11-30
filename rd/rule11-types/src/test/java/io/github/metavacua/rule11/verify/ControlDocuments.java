@@ -31,7 +31,6 @@ import io.github.metavacua.rule11.domain.signature.Signature;
 import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.render.MarkdownRenderer;
 import io.github.metavacua.rule11.render.XhtmlRenderer;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 import io.github.metavacua.rule11.support.Fixtures;
 
@@ -86,7 +85,7 @@ final class ControlDocuments {
   /** A motion with one legal contention warranted by existing law, no factual contention, and the statement that it denies none. */
   private static UnsignedPaper<Frcp11> noneStated() {
     LegalContention only = new LegalContention(new ContentionId("FX-L9"), 1, ContentionKind.OTHER, Optional.empty(),
-        Statement.of("The fixture contention is warranted by a statute that exists only to be typed."), NonEmpty.of(new ExistingLaw(NonEmpty.of(Fixtures.STATUTE))));
+        Statement.of("The fixture contention is warranted by a statute that exists only to be typed."), List.of(new ExistingLaw(List.of(Fixtures.STATUTE))));
     Body body = new Body(new PurposeStatement(Statement.of("This paper is a test fixture.")), List.of(only), List.of(),
         new Denials.NoneStated(Statement.of("This paper denies no factual contention.")), List.of(), new NotRequired());
     Header header = new Header(new PaperId("FX2"), PaperCategory.WRITTEN_MOTION, Statement.of("A fixture motion that denies nothing"), new Court("The fixture court (a placeholder)"),
@@ -98,6 +97,6 @@ final class ControlDocuments {
   private SignedPaper<Frcp11> signedByOneParty(UnsignedPaper<Frcp11> paper) {
     UnrepresentedParty party = new UnrepresentedParty("C. Fixture (a placeholder)",
         new ContactDetails("3 Fixture Way, Fixtureville (not an address)", "party@example.invalid", "+0 000 000 0003"));
-    return paper.sign(new Signature(NonEmpty.of(party), LocalDate.of(2000, 1, 3), composer.compose(paper).contentDigest()));
+    return paper.sign(new Signature(List.of(party), LocalDate.of(2000, 1, 3), composer.compose(paper).contentDigest()));
   }
 }

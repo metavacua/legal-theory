@@ -39,7 +39,6 @@ import io.github.metavacua.rule11.domain.signature.ContactDetails;
 import io.github.metavacua.rule11.domain.signature.NotRequired;
 import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verification;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 
@@ -74,12 +73,12 @@ public final class Samples {
     return new EvidenceItem(new EvidenceId(id), EvidenceKind.WEB_PAGE, s(description), "https://example.invalid/" + id, "", retrieved, digest, false);
   }
 
-  public static Evidenced evidenced(EvidenceItem first, EvidenceItem... more) {
-    return Evidenced.by(NonEmpty.of(EvidenceLink.of(first), java.util.Arrays.stream(more).map(EvidenceLink::of).toArray(EvidenceLink[]::new)));
+  public static Evidenced evidenced(EvidenceItem... items) {
+    return Evidenced.by(java.util.Arrays.stream(items).map(EvidenceLink::of).toList());
   }
 
-  public static LegalContention legal(String id, int number, String text, Warrant first, Warrant... more) {
-    return new LegalContention(new ContentionId(id), number, ContentionKind.CLAIM, Optional.empty(), s(text), NonEmpty.of(first, more));
+  public static LegalContention legal(String id, int number, String text, Warrant... warrants) {
+    return new LegalContention(new ContentionId(id), number, ContentionKind.CLAIM, Optional.empty(), s(text), List.of(warrants));
   }
 
   public static FactualContention fact(String id, int number, String text, FactSupport support) { return new FactualContention(new FactId(id), number, s(text), support); }
@@ -104,7 +103,7 @@ public final class Samples {
   public static Body bodyOfFacts(FactualContention... facts) { return body(List.of(), List.of(facts), new Denials.None(), List.of(), new NotRequired()); }
 
   /** A body with these denials and nothing else. */
-  public static Body bodyOfDenials(Denial first, Denial... more) { return body(List.of(), List.of(), new Denials.Some(NonEmpty.of(first, more)), List.of(), new NotRequired()); }
+  public static Body bodyOfDenials(Denial... denials) { return body(List.of(), List.of(), new Denials.Some(List.of(denials)), List.of(), new NotRequired()); }
 
   /** A body with these legal contentions and nothing else. */
   public static Body bodyOfLegal(LegalContention... legal) { return body(List.of(legal), List.of(), new Denials.None(), List.of(), new NotRequired()); }

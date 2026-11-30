@@ -12,16 +12,17 @@ import io.github.metavacua.rule11.document.RuleSpan;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Span;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /** "Warranted by existing law": {@code Warranted by: existing law (citation; citation).} */
-public record ExistingLawSentence(NonEmpty<Datum> authorities) implements Sentence {
+public record ExistingLawSentence(List<Datum> authorities) implements Sentence {
 
   public ExistingLawSentence {
     Objects.requireNonNull(authorities, "authorities");
+    authorities = List.copyOf(authorities);
+    if (authorities.isEmpty()) throw new IllegalArgumentException("a warrant of existing law cites at least one authority");
   }
 
-  @Override public NonEmpty<Clause> clauses() {
+  @Override public List<Clause> clauses() {
     List<Span> value = new ArrayList<>(List.of(RuleSpan.inline(RuleWords.EXISTING_LAW), Punctuation.SPACE_OPEN));
     boolean first = true;
     for (Datum a : authorities) {
@@ -30,6 +31,6 @@ public record ExistingLawSentence(NonEmpty<Datum> authorities) implements Senten
       value.add(a);
     }
     value.add(Punctuation.CLOSE_STOP);
-    return NonEmpty.of(Clauses.label(RuleWords.WARRANTED_BY), Clauses.value(value));
+    return List.of(Clauses.label(RuleWords.WARRANTED_BY), Clauses.value(value));
   }
 }

@@ -20,7 +20,7 @@ DateSentence	sentence		2	value	LocalDate	data	one
 MatterSentence	sentence		1	matter	Content	data	one	
 SignaturePart	choice		1		SignedPart	alternative	alternative	a.caption;a.s1.signed;a.s3;a.s4.unsigned
 SignaturePart	choice		2		UnsignedPart	alternative	alternative	a.caption;a.s1.signed;a.s3;a.s4.unsigned
-SignedPart	node	part	1	signers	NonEmpty<SignerParagraph>	child	one-or-more	a.s1.signed;a.s1.unrep
+SignedPart	node	part	1	signers	List<SignerParagraph>	child	one-or-more	a.s1.signed;a.s1.unrep
 SignedPart	node	part	2	signed	SignedParagraph	child	one	a.s1.signed;a.s1.unrep
 SignedPart	node	part	3	verification	Optional<VerificationParagraph>	child	optional	a.s1.signed;a.s1.unrep
 SignerParagraph	node	paragraph	1	id	String	data	one	
@@ -55,32 +55,32 @@ LegalContentionParagraph	node	paragraph	1	id	String	data	one	b.2.contentions
 LegalContentionParagraph	node	paragraph	2	number	int	data	one	b.2.contentions
 LegalContentionParagraph	node	paragraph	3	title	Optional<Content>	data	optional	b.2.contentions
 LegalContentionParagraph	node	paragraph	4	contention	StatementSentence	sentence	one	b.2.contentions
-LegalContentionParagraph	node	paragraph	5	warrants	NonEmpty<WarrantPart>	group	one-or-more	b.2.contentions
+LegalContentionParagraph	node	paragraph	5	warrants	List<WarrantPart>	group	one-or-more	b.2.contentions
 WarrantPart	choice		1		ArgumentWarrant	alternative	alternative	b.2.existing;b.2.argument
 WarrantPart	choice		2		ExistingLawWarrant	alternative	alternative	b.2.existing;b.2.argument
 ArgumentWarrant	group		1	mode	Mode	data	one	
 ArgumentWarrant	group		2	argument	ArgumentSentence	sentence	one	
 ArgumentWarrant	group		3	anchors	Optional<AnchorsSentence>	sentence	optional	
 ArgumentSentence	sentence		1	argument	Content	data	one	
-AnchorsSentence	sentence		1	authorities	NonEmpty<Datum>	data	one-or-more	
+AnchorsSentence	sentence		1	authorities	List<Datum>	data	one-or-more	
 ExistingLawWarrant	group		1	existing	ExistingLawSentence	sentence	one	
-ExistingLawSentence	sentence		1	authorities	NonEmpty<Datum>	data	one-or-more	
+ExistingLawSentence	sentence		1	authorities	List<Datum>	data	one-or-more	
 FactualContentionsSection	node	section	1	supported	Optional<SupportedSubsection>	child	optional	b.3.contentions
 FactualContentionsSection	node	section	2	identified	Optional<IdentifiedSubsection>	child	optional	b.3.contentions
-SupportedSubsection	node	subsection	1	paragraphs	NonEmpty<SupportedParagraph>	child	one-or-more	b.3.support
+SupportedSubsection	node	subsection	1	paragraphs	List<SupportedParagraph>	child	one-or-more	b.3.support
 SupportedParagraph	node	paragraph	1	id	String	data	one	b.3.support
 SupportedParagraph	node	paragraph	2	number	int	data	one	b.3.support
 SupportedParagraph	node	paragraph	3	contention	StatementSentence	sentence	one	b.3.support
 SupportedParagraph	node	paragraph	4	support	SupportSentence	sentence	one	b.3.support
 SupportedParagraph	node	paragraph	5	identifications	List<IdentificationGroup>	group	many	b.3.support
-SupportSentence	sentence		1	evidence	NonEmpty<Datum>	data	one-or-more	
+SupportSentence	sentence		1	evidence	List<Datum>	data	one-or-more	
 IdentificationGroup	group		1	specific	Optional<SpecificSentence>	sentence	optional	
 IdentificationGroup	group		2	likely	Optional<LikelySentence>	sentence	optional	
 IdentificationGroup	group		3	plan	Optional<PlanSentence>	sentence	optional	
 SpecificSentence	sentence		1	what	Content	data	one	
 LikelySentence	sentence		1	why	Content	data	one	
 PlanSentence	sentence		1	plan	Content	data	one	
-IdentifiedSubsection	node	subsection	1	paragraphs	NonEmpty<IdentifiedParagraph>	child	one-or-more	b.3.identified;b.3.anticipated
+IdentifiedSubsection	node	subsection	1	paragraphs	List<IdentifiedParagraph>	child	one-or-more	b.3.identified;b.3.anticipated
 IdentifiedParagraph	node	paragraph	1	id	String	data	one	b.3.identified;b.3.anticipated
 IdentifiedParagraph	node	paragraph	2	number	int	data	one	b.3.identified;b.3.anticipated
 IdentifiedParagraph	node	paragraph	3	contention	StatementSentence	sentence	one	b.3.identified;b.3.anticipated
@@ -94,13 +94,13 @@ DenialsBody	choice		3		DenialsBody.Stated	alternative	alternative
 DenialsBody.Empty	group					empty		
 DenialsBody.Listed	group		1	warranted	Optional<WarrantedDenialsSubsection>	child	optional	
 DenialsBody.Listed	group		2	belief	Optional<BeliefDenialsSubsection>	child	optional	
-WarrantedDenialsSubsection	node	subsection	1	paragraphs	NonEmpty<WarrantedDenialParagraph>	child	one-or-more	b.4.warranted
+WarrantedDenialsSubsection	node	subsection	1	paragraphs	List<WarrantedDenialParagraph>	child	one-or-more	b.4.warranted
 WarrantedDenialParagraph	node	paragraph	1	id	String	data	one	
 WarrantedDenialParagraph	node	paragraph	2	number	int	data	one	
 WarrantedDenialParagraph	node	paragraph	3	denial	StatementSentence	sentence	one	
 WarrantedDenialParagraph	node	paragraph	4	basis	WarrantedOnEvidenceSentence	sentence	one	
-WarrantedOnEvidenceSentence	sentence		1	evidence	NonEmpty<Datum>	data	one-or-more	
-BeliefDenialsSubsection	node	subsection	1	paragraphs	NonEmpty<BeliefDenialParagraph>	child	one-or-more	b.4.identified;b.4.belief
+WarrantedOnEvidenceSentence	sentence		1	evidence	List<Datum>	data	one-or-more	
+BeliefDenialsSubsection	node	subsection	1	paragraphs	List<BeliefDenialParagraph>	child	one-or-more	b.4.identified;b.4.belief
 BeliefDenialParagraph	node	paragraph	1	id	String	data	one	
 BeliefDenialParagraph	node	paragraph	2	number	int	data	one	
 BeliefDenialParagraph	node	paragraph	3	denial	StatementSentence	sentence	one	

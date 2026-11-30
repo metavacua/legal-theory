@@ -8,6 +8,6 @@ import java.util.List;
 
 class Violation {
   List<SignerParagraph> signersOf(UnsignedPart part) {
-    return part.signers().toList();
+    return part.signers();
   }
 }

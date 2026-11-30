@@ -9,7 +9,6 @@ import io.github.metavacua.rule11.document.Clauses;
 import io.github.metavacua.rule11.document.Content;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Span;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /** The matter in which the paper is presented, as the author names it. */
 public record MatterSentence(Content matter) implements Sentence {
@@ -18,9 +17,9 @@ public record MatterSentence(Content matter) implements Sentence {
     Objects.requireNonNull(matter, "matter");
   }
 
-  @Override public NonEmpty<Clause> clauses() {
+  @Override public List<Clause> clauses() {
     List<Span> spans = new ArrayList<>(List.of(matter));
     spans.addAll(Clauses.stopUnlessEnded(matter.text()));
-    return NonEmpty.of(new Clause(NonEmpty.from(spans).orElseThrow()));
+    return List.of(new Clause(spans));
   }
 }

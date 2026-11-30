@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
 import java.time.LocalDate;
 import java.util.Arrays;
+import java.util.List;
 import java.util.stream.Stream;
 
 import org.junit.jupiter.api.DynamicTest;
@@ -35,7 +36,6 @@ import io.github.metavacua.rule11.document.signature.SignedSentence;
 import io.github.metavacua.rule11.document.signature.SignerSentence;
 import io.github.metavacua.rule11.document.signature.UnsignedSentence;
 import io.github.metavacua.rule11.document.signature.VerificationSentence;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 
 /**
@@ -50,7 +50,7 @@ class SentencesTest {
 
   private static Datum datum(String text) { return Datum.of(text, ORIGIN); }
 
-  private static NonEmpty<Datum> data(String first, String... more) { return NonEmpty.of(datum(first), Arrays.stream(more).map(SentencesTest::datum).toArray(Datum[]::new)); }
+  private static List<Datum> data(String... texts) { return Arrays.stream(texts).map(SentencesTest::datum).toList(); }
 
   // ------------------------------------------------------------------------------------------------ the identity
 
@@ -72,7 +72,7 @@ class SentencesTest {
     assertEquals("The court: The Placeholder Court.", new CourtSentence(datum("The Placeholder Court")).text());
     assertEquals("The court: The Placeholder Court.", new CourtSentence(datum("The Placeholder Court.")).text());
     assertEquals(2, new CourtSentence(datum("c")).clauses().size());
-    assertEquals("The court:", new CourtSentence(datum("c")).clauses().head().text());
+    assertEquals("The court:", new CourtSentence(datum("c")).clauses().getFirst().text());
   }
 
   @Test

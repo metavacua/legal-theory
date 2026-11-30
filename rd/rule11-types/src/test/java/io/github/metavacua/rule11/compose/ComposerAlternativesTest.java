@@ -100,10 +100,10 @@ class ComposerAlternativesTest {
     assertEquals(List.of("a_signer_1", "a_signer_2", "a_signed"), ids);
     assertEquals(List.of("A. Fixture (a placeholder), attorney of record.",
         "Address, e-mail address, and telephone number: 1 Fixture Way, Fixtureville (not an address); attorney@example.invalid; +0 000 000 0001."),
-        texts(d.signature().signers().head()));
+        texts(d.signature().signers().getFirst()));
     assertEquals(List.of("B. Fixture (a placeholder), unrepresented party.",
         "Address, e-mail address, and telephone number: 2 Fixture Way, Fixtureville (not an address); party@example.invalid; +0 000 000 0002."),
-        texts(d.signature().signers().tail().get(0)));
+        texts(d.signature().signers().get(1)));
   }
 
   @Test
@@ -177,8 +177,8 @@ class ComposerAlternativesTest {
     assertEquals(List.of("Establish (a placeholder).",
         "Warranted by: existing law (A statute (a placeholder); A case (a placeholder)).",
         "Warranted by: an argument for establishing new law."), texts(l4));
-    assertInstanceOf(ExistingLawWarrant.class, l4.warrants().head());
-    assertInstanceOf(ArgumentWarrant.class, l4.warrants().tail().get(0));
+    assertInstanceOf(ExistingLawWarrant.class, l4.warrants().getFirst());
+    assertInstanceOf(ArgumentWarrant.class, l4.warrants().get(1));
   }
 
   @TestFactory
@@ -190,7 +190,7 @@ class ComposerAlternativesTest {
         new Case(ArgumentMode.EXTEND, Mode.EXTENDING, 0, 0), new Case(ArgumentMode.MODIFY, Mode.MODIFYING, 1, 0),
         new Case(ArgumentMode.REVERSE, Mode.REVERSING, 2, 0), new Case(ArgumentMode.ESTABLISH_NEW_LAW, Mode.ESTABLISHING_NEW_LAW, 3, 1))
         .map(c -> dynamicTest(c.mode().name(), () -> {
-          ArgumentWarrant warrant = (ArgumentWarrant) paragraphs.get(c.contention()).warrants().toList().get(c.warrant());
+          ArgumentWarrant warrant = (ArgumentWarrant) paragraphs.get(c.contention()).warrants().get(c.warrant());
           assertEquals(c.expected(), warrant.mode());
         }));
   }
@@ -204,11 +204,11 @@ class ComposerAlternativesTest {
   @Test
   void anAuthorityThatHasALinkIsADatumThatLinksAndOneThatHasNoneDoesNot() {
     List<LegalContentionParagraph> paragraphs = legalParagraphsOf(TestPapers.warrantsInEveryMode());
-    ExistingLawSentence existing = ((ExistingLawWarrant) paragraphs.get(3).warrants().head()).existing();
-    assertEquals(Optional.empty(), existing.authorities().head().link());
-    assertEquals(Optional.of("https://example.invalid/case"), existing.authorities().tail().get(0).link());
-    AnchorsSentence anchors = ((ArgumentWarrant) paragraphs.get(2).warrants().head()).anchors().orElseThrow();
-    assertEquals(Optional.of("https://example.invalid/case"), anchors.authorities().head().link());
+    ExistingLawSentence existing = ((ExistingLawWarrant) paragraphs.get(3).warrants().getFirst()).existing();
+    assertEquals(Optional.empty(), existing.authorities().getFirst().link());
+    assertEquals(Optional.of("https://example.invalid/case"), existing.authorities().get(1).link());
+    AnchorsSentence anchors = ((ArgumentWarrant) paragraphs.get(2).warrants().getFirst()).anchors().orElseThrow();
+    assertEquals(Optional.of("https://example.invalid/case"), anchors.authorities().getFirst().link());
   }
 
   @Test
@@ -258,12 +258,12 @@ class ComposerAlternativesTest {
 
   @Test
   void anItemOfEvidenceIsItsDescriptionThenItsDateUnlessTheDescriptionHasItThenTheStartOfItsDigestAndLinksToItsSource() {
-    SupportedParagraph p = composer.compose(TestPapers.evidenceInEveryForm()).representations().factual().supported().orElseThrow().paragraphs().head();
+    SupportedParagraph p = composer.compose(TestPapers.evidenceInEveryForm()).representations().factual().supported().orElseThrow().paragraphs().getFirst();
     assertEquals(List.of("The fact is a placeholder.",
         "Evidentiary support: a plain item (a placeholder); an item with a date (a placeholder) (2000-01-02); an item read on 2000-01-02 (a placeholder); "
             + "an item with a digest (a placeholder) (SHA-256 abcdef01…); an item with both (a placeholder) (2000-01-02, SHA-256 abcdef01…)."),
         texts(p));
-    List<Datum> items = p.support().evidence().toList();
+    List<Datum> items = p.support().evidence();
     assertEquals(5, items.size());
     for (int i = 0; i < 5; i++) assertEquals(Optional.of("https://example.invalid/EV" + (i + 1)), items.get(i).link(), "item " + (i + 1));
   }
@@ -271,10 +271,10 @@ class ComposerAlternativesTest {
   @Test
   void whatTheContentionsOwnTextAlreadyStatesOfAFurtherIdentificationIsNotSaidAgainAndWhatTheSignerDoesNotStateIsNotSaid() {
     var paragraphs = composer.compose(TestPapers.evidencedFactsWhoseFurtherIdentificationTheContentionAlreadyStates()).representations().factual().supported().orElseThrow().paragraphs();
-    SupportedParagraph noGroup = paragraphs.head();
+    SupportedParagraph noGroup = paragraphs.getFirst();
     assertEquals(List.of("The record says that the transcript exists.", "Evidentiary support: a transcript (a placeholder)."), texts(noGroup));
     assertEquals(List.of(), noGroup.identifications(), "an identification of which nothing is left to say is not a group");
-    SupportedParagraph detailsOnly = paragraphs.tail().get(0);
+    SupportedParagraph detailsOnly = paragraphs.get(1);
     assertEquals(List.of("The record says that the log exists.", "Evidentiary support: a log (a placeholder).",
         "Will likely have evidentiary support: the log was kept.", "Further investigation or discovery: a subpoena is served."), texts(detailsOnly));
     assertEquals(1, detailsOnly.identifications().size());
@@ -283,7 +283,7 @@ class ComposerAlternativesTest {
 
   @Test
   void anIdentificationWhoseDetailsAreNotStatedHasNoLikelySentenceAndNoPlanSentence() {
-    IdentifiedParagraph p = composer.compose(TestPapers.identificationsWhoseDetailsAreNotStated()).representations().factual().identified().orElseThrow().paragraphs().head();
+    IdentifiedParagraph p = composer.compose(TestPapers.identificationsWhoseDetailsAreNotStated()).representations().factual().identified().orElseThrow().paragraphs().getFirst();
     assertEquals(List.of("The record is expected to say that the memo exists.",
         "Specifically so identified: the report.",
         "Specifically so identified: the log.", "Will likely have evidentiary support: it was kept.",
@@ -297,13 +297,13 @@ class ComposerAlternativesTest {
   @Test
   void theSourceOfAnIdentificationIsASentenceThatLinksIfTheSourceHasAFileAndThereIsNoneIfThereIsNoSource() {
     var paragraphs = composer.compose(TestPapers.sourcesOfIdentifications()).representations().factual().identified().orElseThrow().paragraphs();
-    IdentifiedParagraph first = paragraphs.head();
-    IdentifiedParagraph second = paragraphs.tail().get(0);
+    IdentifiedParagraph first = paragraphs.getFirst();
+    IdentifiedParagraph second = paragraphs.get(1);
     assertEquals("Specifically so identified: position 6.", first.source().orElseThrow().text());
     assertEquals(Optional.of("evidence/position-6.md"), first.source().orElseThrow().source().link());
     assertEquals("Specifically so identified: position 7.", second.source().orElseThrow().text());
     assertEquals(Optional.empty(), second.source().orElseThrow().source().link());
-    var noSource = composer.compose(TestPapers.onlyAnticipatedFacts()).representations().factual().identified().orElseThrow().paragraphs().head();
+    var noSource = composer.compose(TestPapers.onlyAnticipatedFacts()).representations().factual().identified().orElseThrow().paragraphs().getFirst();
     assertEquals(Optional.empty(), noSource.source());
     assertEquals(List.of("The expected fact is a placeholder.", "Specifically so identified: the log."), texts(noSource));
   }
@@ -332,7 +332,7 @@ class ComposerAlternativesTest {
     var denials = composer.compose(TestPapers.denialsOnTheEvidenceOnly()).representations().denials();
     DenialsBody.Listed listed = assertInstanceOf(DenialsBody.Listed.class, denials.body());
     assertEquals(Optional.empty(), listed.belief());
-    List<WarrantedDenialParagraph> paragraphs = listed.warranted().orElseThrow().paragraphs().toList();
+    List<WarrantedDenialParagraph> paragraphs = listed.warranted().orElseThrow().paragraphs();
     assertEquals(List.of("D1", "D2"), paragraphs.stream().map(WarrantedDenialParagraph::id).toList());
     assertEquals(List.of(1, 2), paragraphs.stream().map(WarrantedDenialParagraph::number).toList());
     assertEquals(List.of("The first denial is a placeholder.", "Warranted on the evidence: a first item (a placeholder)."), texts(paragraphs.get(0)));
@@ -344,7 +344,7 @@ class ComposerAlternativesTest {
     var denials = composer.compose(TestPapers.denialsOnBeliefOnly()).representations().denials();
     DenialsBody.Listed listed = assertInstanceOf(DenialsBody.Listed.class, denials.body());
     assertEquals(Optional.empty(), listed.warranted());
-    BeliefDenialParagraph paragraph = listed.belief().orElseThrow().paragraphs().head();
+    BeliefDenialParagraph paragraph = listed.belief().orElseThrow().paragraphs().getFirst();
     assertEquals(List.of("The denial is a placeholder.",
         "Reasonably based on belief or a lack of information, specifically so identified: a lack of information (a placeholder)."), texts(paragraph));
   }

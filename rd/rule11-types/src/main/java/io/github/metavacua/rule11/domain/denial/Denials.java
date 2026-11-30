@@ -2,10 +2,10 @@ package io.github.metavacua.rule11.domain.denial;
 
 import static io.github.metavacua.rule11.rule.ProvisionId.B_4_DENIALS;
 
+import java.util.List;
 import java.util.Objects;
 
 import io.github.metavacua.rule11.rule.Provision;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 
 /**
@@ -27,9 +27,11 @@ public sealed interface Denials permits Denials.None, Denials.NoneStated, Denial
   }
 
   /** The paper denies at least one factual contention. */
-  record Some(NonEmpty<Denial> denials) implements Denials {
+  record Some(List<Denial> denials) implements Denials {
     public Some {
       Objects.requireNonNull(denials, "denials");
+      denials = List.copyOf(denials);
+      if (denials.isEmpty()) throw new IllegalArgumentException("a paper that denies factual contentions lists at least one denial");
     }
   }
 }

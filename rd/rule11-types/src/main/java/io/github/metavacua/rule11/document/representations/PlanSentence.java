@@ -10,7 +10,6 @@ import io.github.metavacua.rule11.document.Content;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Span;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /** The further investigation or discovery: {@code Further investigation or discovery: ...}, as the signer states it. */
 public record PlanSentence(Content plan) implements Sentence {
@@ -19,9 +18,9 @@ public record PlanSentence(Content plan) implements Sentence {
     Objects.requireNonNull(plan, "plan");
   }
 
-  @Override public NonEmpty<Clause> clauses() {
+  @Override public List<Clause> clauses() {
     List<Span> value = new ArrayList<>(List.of(plan));
     value.addAll(Clauses.stopUnlessEnded(plan.text()));
-    return NonEmpty.of(Clauses.label(RuleWords.FURTHER_INVESTIGATION_OR_DISCOVERY), Clauses.value(value));
+    return List.of(Clauses.label(RuleWords.FURTHER_INVESTIGATION_OR_DISCOVERY), Clauses.value(value));
   }
 }

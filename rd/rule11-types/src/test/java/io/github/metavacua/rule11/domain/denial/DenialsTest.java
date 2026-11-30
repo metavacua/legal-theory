@@ -12,7 +12,6 @@ import org.junit.jupiter.api.Test;
 import io.github.metavacua.rule11.domain.Samples;
 import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.domain.factual.Identification;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 
 /**
@@ -21,7 +20,7 @@ import io.github.metavacua.rule11.shared.Statement;
  */
 class DenialsTest {
 
-  private static final DenialBasis ON_EVIDENCE = new WarrantedOnEvidence(NonEmpty.of(EvidenceLink.of(Samples.evidence("EV1", "an item (a placeholder)"))));
+  private static final DenialBasis ON_EVIDENCE = new WarrantedOnEvidence(List.of(EvidenceLink.of(Samples.evidence("EV1", "an item (a placeholder)"))));
   private static final DenialBasis ON_BELIEF = new BeliefOrLackOfInformation(Identification.of(Statement.of("a belief (a placeholder)")));
 
   @Test
@@ -48,7 +47,7 @@ class DenialsTest {
     assertEquals(Set.of(Denials.None.class, Denials.NoneStated.class, Denials.Some.class), Set.of(Denials.class.getPermittedSubclasses()));
     Denials none = new Denials.None();
     Denials noneStated = new Denials.NoneStated(Statement.of("The paper denies no contention (a placeholder)."));
-    Denials some = new Denials.Some(NonEmpty.of(Samples.denial("D1", "A denial (a placeholder).", ON_EVIDENCE)));
+    Denials some = new Denials.Some(List.of(Samples.denial("D1", "A denial (a placeholder).", ON_EVIDENCE)));
     List<String> kinds = Stream.of(none, noneStated, some).map(d -> switch (d) {
       case Denials.None n -> "none";
       case Denials.NoneStated s -> "none stated: " + s.statement().text();
@@ -61,7 +60,7 @@ class DenialsTest {
   void aPaperThatListsDenialsListsAtLeastOneAndKeepsTheirOrder() {
     Denial first = Samples.denial("D1", "First (a placeholder).", ON_EVIDENCE);
     Denial second = Samples.denial("D2", "Second (a placeholder).", ON_BELIEF);
-    assertEquals(List.of(second, first), new Denials.Some(NonEmpty.of(second, first)).denials().toList());
+    assertEquals(List.of(second, first), new Denials.Some(List.of(second, first)).denials());
     assertThrows(NullPointerException.class, () -> new Denials.Some(null));
     assertThrows(NullPointerException.class, () -> new Denials.NoneStated(null));
   }

@@ -9,14 +9,13 @@ import java.util.Objects;
 import java.util.Set;
 
 import io.github.metavacua.rule11.document.Level;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /**
  * The structure of the document's types, as the exporter read it: every node, sentence, group and choice reachable from the root record, in the order
  * in which a walk of the types meets them (the parent before its children, the components in the order they are declared), and the variants of the
  * root, one for each state that its type parameter allows.
  */
-record Structure(Class<?> root, NonEmpty<RootVariant> variants, List<Definition> definitions) {
+record Structure(Class<?> root, List<RootVariant> variants, List<Definition> definitions) {
 
   /** The root for one value of its type parameter: {@code Document<UnsignedPart>} is the variant "unsigned" with the content that has the unsigned part. */
   record RootVariant(String state, Class<?> argument, Shape content) {
@@ -30,6 +29,8 @@ record Structure(Class<?> root, NonEmpty<RootVariant> variants, List<Definition>
   Structure {
     Objects.requireNonNull(root, "root");
     Objects.requireNonNull(variants, "variants");
+    variants = List.copyOf(variants);
+    if (variants.isEmpty()) throw new IllegalArgumentException("the root has at least one variant");
     definitions = List.copyOf(definitions);
   }
 

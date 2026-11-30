@@ -17,7 +17,6 @@ import io.github.metavacua.rule11.render.xml.XmlElement;
 import io.github.metavacua.rule11.render.xml.XmlNode;
 import io.github.metavacua.rule11.render.xml.XmlWriter;
 import io.github.metavacua.rule11.rule.ProvisionId;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /**
  * Writes the structure of the document's types as a RELAX NG grammar (ISO/IEC 19757-2, XML syntax) for the XHTML that {@code spec/xhtml-format.md}
@@ -98,8 +97,8 @@ final class RelaxNgWriter {
   private List<RngDefine> rootDefines(Structure structure) {
     String root = defineName(structure.root());
     List<RngDefine> out = new ArrayList<>();
-    NonEmpty<Structure.RootVariant> variants = structure.variants();
-    boolean stateful = !(variants.size() == 1 && variants.head().state().isEmpty());
+    List<Structure.RootVariant> variants = structure.variants();
+    boolean stateful = !(variants.size() == 1 && variants.getFirst().state().isEmpty());
     List<XmlNode> refs = new ArrayList<>();
     for (Structure.RootVariant v : variants) {
       String name = stateful ? root + "." + v.state() : root;

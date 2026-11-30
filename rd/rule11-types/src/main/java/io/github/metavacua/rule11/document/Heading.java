@@ -1,17 +1,19 @@
 package io.github.metavacua.rule11.document;
 
+import java.util.List;
 import java.util.Objects;
-
-import io.github.metavacua.rule11.shared.NonEmpty;
+import java.util.Optional;
 
 /** The heading of a part, section, subsection or paragraph: its numeral and its words. */
-public record Heading(NonEmpty<Span> spans) {
+public record Heading(List<Span> spans) {
 
   public Heading {
     Objects.requireNonNull(spans, "spans");
+    spans = List.copyOf(spans);
+    if (spans.isEmpty()) throw new IllegalArgumentException("a heading has at least one span");
   }
 
-  public static Heading of(Span first, Span... rest) { return new Heading(NonEmpty.of(first, rest)); }
+  public static Heading of(Span... spans) { return new Heading(List.of(spans)); }
 
   /** A numbered heading in the rule's words: {@code (b)(2) Claims, defenses, and other legal contentions}. */
   public static Heading labelled(String label, RuleWords words) { return of(Numeral.label(label), Punctuation.SPACE, RuleSpan.capitalised(words)); }
@@ -26,5 +28,5 @@ public record Heading(NonEmpty<Span> spans) {
   }
 
   /** The numeral at the start of the heading, if it starts with one. */
-  public java.util.Optional<Numeral> numeral() { return spans.head() instanceof Numeral n ? java.util.Optional.of(n) : java.util.Optional.empty(); }
+  public Optional<Numeral> numeral() { return spans.getFirst() instanceof Numeral n ? Optional.of(n) : Optional.empty(); }
 }

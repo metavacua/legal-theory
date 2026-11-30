@@ -20,17 +20,16 @@ import io.github.metavacua.rule11.domain.legal.ExistingLaw;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.signature.NotRequired;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /** {@link Body}: identifiers and numbers are unique within the body, and a link refers to contentions that the body has. */
 class BodyTest {
 
   private static LegalContention legal(String id, int number) {
-    return Samples.legal(id, number, "A legal contention " + id + " (a placeholder).", new ExistingLaw(NonEmpty.of(Samples.authority("AU-" + id, "A statute for " + id))));
+    return Samples.legal(id, number, "A legal contention " + id + " (a placeholder).", new ExistingLaw(List.of(Samples.authority("AU-" + id, "A statute for " + id))));
   }
 
   private static FactualContention fact(String id, int number) {
-    return Samples.fact(id, number, "A factual contention " + id + " (a placeholder).", new Anticipated(NonEmpty.of(Identification.of(Samples.s("what " + id))), java.util.Optional.empty()));
+    return Samples.fact(id, number, "A factual contention " + id + " (a placeholder).", new Anticipated(List.of(Identification.of(Samples.s("what " + id))), java.util.Optional.empty()));
   }
 
   private static Denial denial(String id) {
@@ -44,7 +43,7 @@ class BodyTest {
   @Test
   void aBodyWithDistinctIdsAndNumbersAndLinksToItsOwnContentionsIsBuilt() {
     Body b = assertDoesNotThrow(() -> body(List.of(legal("L1", 1), legal("L2", 2)), List.of(fact("F1", 1), fact("F2", 2)),
-        new Denials.Some(NonEmpty.of(denial("D1"), denial("D2"))), List.of(Samples.link("L1", "F1"), Samples.link("L1", "F2"), Samples.link("L2", "F2"))));
+        new Denials.Some(List.of(denial("D1"), denial("D2"))), List.of(Samples.link("L1", "F1"), Samples.link("L1", "F2"), Samples.link("L2", "F2"))));
     assertEquals(2, b.legal().size());
     assertEquals(2, b.facts().size());
     assertEquals(3, b.links().size());
@@ -82,7 +81,7 @@ class BodyTest {
   @Test
   void twoDenialsWithTheSameIdAreRefused() {
     IllegalArgumentException e = assertThrows(IllegalArgumentException.class,
-        () -> body(List.of(), List.of(), new Denials.Some(NonEmpty.of(denial("D1"), denial("D2"), denial("D1"))), List.of()));
+        () -> body(List.of(), List.of(), new Denials.Some(List.of(denial("D1"), denial("D2"), denial("D1"))), List.of()));
     assertTrue(e.getMessage().contains("two denials have the id D1"), e.getMessage());
   }
 

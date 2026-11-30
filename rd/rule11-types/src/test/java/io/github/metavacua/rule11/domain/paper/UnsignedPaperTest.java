@@ -29,7 +29,6 @@ import io.github.metavacua.rule11.domain.regime.PaperCategory;
 import io.github.metavacua.rule11.domain.signature.Affidavit;
 import io.github.metavacua.rule11.domain.signature.Signature;
 import io.github.metavacua.rule11.domain.signature.Verified;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 import io.github.metavacua.rule11.support.Fixtures;
@@ -112,11 +111,11 @@ class UnsignedPaperTest {
   // ------------------------------------------------------------------------------------------------ restrictedTo
 
   private static LegalContention legal(String id, int number) {
-    return Samples.legal(id, number, "Legal contention " + id + " (a placeholder).", new ExistingLaw(NonEmpty.of(Samples.authority("AU-" + id, "A statute for " + id))));
+    return Samples.legal(id, number, "Legal contention " + id + " (a placeholder).", new ExistingLaw(List.of(Samples.authority("AU-" + id, "A statute for " + id))));
   }
 
   private static FactualContention fact(String id, int number) {
-    return Samples.fact(id, number, "Factual contention " + id + " (a placeholder).", new Anticipated(NonEmpty.of(Identification.of(Samples.s("what " + id))), Optional.empty()));
+    return Samples.fact(id, number, "Factual contention " + id + " (a placeholder).", new Anticipated(List.of(Identification.of(Samples.s("what " + id))), Optional.empty()));
   }
 
   /**
@@ -125,7 +124,7 @@ class UnsignedPaperTest {
    */
   private static UnsignedPaper<Frcp11> paperWithLinks() {
     Body body = Samples.body(List.of(legal("L1", 1), legal("L2", 2), legal("L3", 3)), List.of(fact("F1", 1), fact("F2", 2), fact("F3", 3), fact("F4", 4)),
-        new Denials.Some(NonEmpty.of(Samples.denial("D1", "A denial (a placeholder).", new BeliefOrLackOfInformation(Identification.of(Samples.s("belief")))))),
+        new Denials.Some(List.of(Samples.denial("D1", "A denial (a placeholder).", new BeliefOrLackOfInformation(Identification.of(Samples.s("belief")))))),
         List.of(Samples.link("L1", "F1"), Samples.link("L1", "F2"), Samples.link("L2", "F3")),
         new Verified(new Affidavit("A. Declarant (a placeholder)", Samples.s("A declaration (a placeholder)."))));
     return Samples.pleading(body);

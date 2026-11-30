@@ -11,7 +11,6 @@ import java.util.Set;
 
 import org.junit.jupiter.api.Test;
 
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 
@@ -67,17 +66,17 @@ class SignatureTest {
   void aSignatureHasAtLeastOneSignerInTheOrderGivenTheDateAndTheDigestOfWhatWasSigned() {
     Signer attorney = new AttorneyOfRecord("A. Attorney (a placeholder)", CONTACT);
     Signer party = new UnrepresentedParty("B. Party (a placeholder)", CONTACT);
-    Signature both = new Signature(NonEmpty.of(party, attorney), LocalDate.of(2000, 1, 3), Sha256.of("content"));
-    assertEquals(List.of(party, attorney), both.signers().toList());
+    Signature both = new Signature(List.of(party, attorney), LocalDate.of(2000, 1, 3), Sha256.of("content"));
+    assertEquals(List.of(party, attorney), both.signers());
     assertEquals(LocalDate.of(2000, 1, 3), both.date());
     assertEquals(Sha256.of("content"), both.contentDigest());
-    assertEquals(1, new Signature(NonEmpty.of(attorney), LocalDate.of(2000, 1, 3), Sha256.of("x")).signers().size());
-    assertEquals(Signature.class.getRecordComponents()[0].getType(), NonEmpty.class, "the signers are a NonEmpty: a signature with no signer cannot be built");
+    assertEquals(1, new Signature(List.of(attorney), LocalDate.of(2000, 1, 3), Sha256.of("x")).signers().size());
+    assertThrows(IllegalArgumentException.class, () -> new Signature(List.of(), LocalDate.of(2000, 1, 3), Sha256.of("x")), "a signature with no signer cannot be built");
   }
 
   @Test
   void aSignatureNeedsItsThreeComponents() {
-    NonEmpty<Signer> signers = NonEmpty.of(new AttorneyOfRecord("A. Attorney", CONTACT));
+    List<Signer> signers = List.of(new AttorneyOfRecord("A. Attorney", CONTACT));
     assertThrows(NullPointerException.class, () -> new Signature(null, LocalDate.of(2000, 1, 3), Sha256.of("x")));
     assertThrows(NullPointerException.class, () -> new Signature(signers, null, Sha256.of("x")));
     assertThrows(NullPointerException.class, () -> new Signature(signers, LocalDate.of(2000, 1, 3), null));

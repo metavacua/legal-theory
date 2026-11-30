@@ -16,17 +16,18 @@ import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.StatementSentence;
 import io.github.metavacua.rule11.rule.Provision;
 import io.github.metavacua.rule11.shared.Checks;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /** One legal contention, then at least one warrant. The contention comes first and the warrants after it, because the components are in that order. */
 @Provision(B_2_CONTENTIONS)
-public record LegalContentionParagraph(String id, int number, Optional<Content> title, StatementSentence contention, NonEmpty<WarrantPart> warrants) implements Paragraph {
+public record LegalContentionParagraph(String id, int number, Optional<Content> title, StatementSentence contention, List<WarrantPart> warrants) implements Paragraph {
 
   public LegalContentionParagraph {
     Checks.identifier(id, "a paragraph id");
     Objects.requireNonNull(title, "title");
     Objects.requireNonNull(contention, "contention");
     Objects.requireNonNull(warrants, "warrants");
+    warrants = List.copyOf(warrants);
+    if (warrants.isEmpty()) throw new IllegalArgumentException("a legal contention is warranted by at least one existing-law citation or argument");
   }
 
   @Override public Optional<Heading> heading() {

@@ -66,7 +66,6 @@ import io.github.metavacua.rule11.domain.signature.Signer;
 import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verification;
 import io.github.metavacua.rule11.domain.signature.Verified;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 
@@ -207,8 +206,8 @@ public final class RowsToPaper {
 
     private Signature signature() {
       SignatureRow s = rows.signature().orElseThrow(() -> corrupt("the paper is SIGNED and has no signature"));
-      NonEmpty<Signer> signers = NonEmpty.from(rows.signers().stream().map(this::signer).toList())
-          .orElseThrow(() -> corrupt("the paper is SIGNED and has no signer"));
+      List<Signer> signers = rows.signers().stream().map(this::signer).toList();
+      if (signers.isEmpty()) throw corrupt("the paper is SIGNED and has no signer");
       return at("signature", () -> new Signature(signers, date("signature.signed_on", s.signedOn()), digest("signature.content_sha256", s.contentSha256())));
     }
 
@@ -236,11 +235,13 @@ public final class RowsToPaper {
       Map<Long, List<WarrantAuthorityRow>> authoritiesOf = group(rows.warrantAuthorities(), WarrantAuthorityRow::warrantId);
       List<LegalContention> out = new ArrayList<>();
       for (LegalContentionRow r : rows.legal()) {
-        out.add(at("legal contention " + r.id(), () -> new LegalContention(new ContentionId(r.id()), r.seq(),
-            enumOf(ContentionKind.class, "legal_contention.kind", r.kind()), optionalStatement("legal_contention.heading", r.heading()),
-            statement("legal_contention.text", r.text()),
-            NonEmpty.from(warrantsOf.getOrDefault(r.id(), List.of()).stream().map(w -> warrant(w, authoritiesOf)).toList())
-                .orElseThrow(() -> corrupt("it has no warrant")))));
+        out.add(at("legal contention " + r.id(), () -> {
+          ContentionId id = new ContentionId(r.id());
+          List<Warrant> warrants = warrantsOf.getOrDefault(r.id(), List.of()).stream().map(w -> warrant(w, authoritiesOf)).toList();
+          if (warrants.isEmpty()) throw corrupt("it has no warrant");
+          return new LegalContention(id, r.seq(), enumOf(ContentionKind.class, "legal_contention.kind", r.kind()),
+              optionalStatement("legal_contention.heading", r.heading()), statement("legal_contention.text", r.text()), warrants);
+        }));
       }
       return out;
     }
@@ -253,7 +254,8 @@ public final class RowsToPaper {
       return switch (w.kind()) {
         case "EXISTING_LAW" -> {
           if (w.mode().isPresent() || w.argument().isPresent()) throw corrupt("a warrant of existing law has a mode or an argument");
-          yield new ExistingLaw(NonEmpty.from(cited).orElseThrow(() -> corrupt("a warrant of existing law cites no authority")));
+          if (cited.isEmpty()) throw corrupt("a warrant of existing law cites no authority");
+          yield new ExistingLaw(cited);
         }
         case "ARGUMENT" -> new NonfrivolousArgument(
             enumOf(ArgumentMode.class, "warrant.mode", w.mode().orElseThrow(() -> corrupt("an argument has no mode"))),
@@ -295,15 +297,14 @@ public final class RowsToPaper {
     /** A contention with rows of evidence is evidenced, and its identifications are further identifications; one without is anticipated. */
     private FactSupport support(List<FactEvidenceRow> evidence, List<IdentificationRow> identifications) {
       if (evidence.isEmpty()) {
-        NonEmpty<Identification> identified = NonEmpty.from(identifications.stream().map(this::identification).toList())
-            .orElseThrow(() -> corrupt("it has neither evidence nor an identification"));
+        List<Identification> identified = identifications.stream().map(this::identification).toList();
+        if (identified.isEmpty()) throw corrupt("it has neither evidence nor an identification");
         return new Anticipated(identified, source(identifications));
       }
       for (IdentificationRow i : identifications)
         if (!i.sourceRef().isEmpty() || !i.sourceHref().isEmpty())
           throw corrupt("it has evidence and an identification of it names the source '" + i.sourceRef() + "'; the model keeps a source for a contention that is only identified");
-      NonEmpty<EvidenceLink> links = NonEmpty.from(evidence.stream().map(e -> link(e.evidenceId(), e.derivation(), "fact_evidence.derivation")).toList())
-          .orElseThrow(() -> corrupt("it has no evidence"));
+      List<EvidenceLink> links = evidence.stream().map(e -> link(e.evidenceId(), e.derivation(), "fact_evidence.derivation")).toList();
       return new Evidenced(links, identifications.stream().map(this::identification).toList());
     }
 
@@ -345,15 +346,15 @@ public final class RowsToPaper {
         out.add(at("denial " + r.id(), () -> new Denial(new DenialId(r.id()), statement("denial.denies", r.denies()),
             basis(r, evidenceOf.getOrDefault(r.id(), List.of()), identificationOf.getOrDefault(r.id(), List.of())))));
       }
-      return new Denials.Some(NonEmpty.from(out).orElseThrow(() -> corrupt("the paper lists no denial")));
+      return new Denials.Some(out);
     }
 
     private DenialBasis basis(DenialRow r, List<DenialEvidenceRow> evidence, List<DenialIdentificationRow> identification) {
       return switch (r.basis()) {
         case "WARRANTED_ON_EVIDENCE" -> {
           if (!identification.isEmpty()) throw corrupt("a denial warranted on the evidence has an identification as well");
-          yield new WarrantedOnEvidence(NonEmpty.from(evidence.stream().map(e -> link(e.evidenceId(), e.derivation(), "denial_evidence.derivation")).toList())
-              .orElseThrow(() -> corrupt("a denial warranted on the evidence cites no evidence")));
+          if (evidence.isEmpty()) throw corrupt("a denial warranted on the evidence cites no evidence");
+          yield new WarrantedOnEvidence(evidence.stream().map(e -> link(e.evidenceId(), e.derivation(), "denial_evidence.derivation")).toList());
         }
         case "BELIEF_OR_LACK_OF_INFORMATION" -> {
           if (!evidence.isEmpty()) throw corrupt("a denial based on belief or a lack of information cites evidence as well");

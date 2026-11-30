@@ -30,23 +30,22 @@ import io.github.metavacua.rule11.document.Punctuation;
 import io.github.metavacua.rule11.document.Section;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Subsection;
-import io.github.metavacua.rule11.shared.NonEmpty;
 
 /**
- * The exporter and the writers, on small types of their own, so that what they do with {@code Optional}, {@code List}, {@code NonEmpty}, a sealed interface,
+ * The exporter and the writers, on small types of their own, so that what they do with {@code Optional}, {@code List} (zero or more, or one or more where the constructor says so), a sealed interface,
  * a group and a type parameter is tested apart from the committed grammar (which a defect in the exporter would change along with the types it is read from).
  */
 class StructureExporterTest {
 
   // ---------------------------------------------------------------------------------------------------- the toy types
 
-  record SentA() implements Sentence { @Override public NonEmpty<Clause> clauses() { return NonEmpty.of(Clause.of(Punctuation.STOP)); } }
-  record SentB() implements Sentence { @Override public NonEmpty<Clause> clauses() { return NonEmpty.of(Clause.of(Punctuation.STOP)); } }
-  record SentC() implements Sentence { @Override public NonEmpty<Clause> clauses() { return NonEmpty.of(Clause.of(Punctuation.STOP)); } }
-  record SentD() implements Sentence { @Override public NonEmpty<Clause> clauses() { return NonEmpty.of(Clause.of(Punctuation.STOP)); } }
-  record SentE() implements Sentence { @Override public NonEmpty<Clause> clauses() { return NonEmpty.of(Clause.of(Punctuation.STOP)); } }
-  record SentF() implements Sentence { @Override public NonEmpty<Clause> clauses() { return NonEmpty.of(Clause.of(Punctuation.STOP)); } }
-  record SentG() implements Sentence { @Override public NonEmpty<Clause> clauses() { return NonEmpty.of(Clause.of(Punctuation.STOP)); } }
+  record SentA() implements Sentence { @Override public List<Clause> clauses() { return List.of(Clause.of(Punctuation.STOP)); } }
+  record SentB() implements Sentence { @Override public List<Clause> clauses() { return List.of(Clause.of(Punctuation.STOP)); } }
+  record SentC() implements Sentence { @Override public List<Clause> clauses() { return List.of(Clause.of(Punctuation.STOP)); } }
+  record SentD() implements Sentence { @Override public List<Clause> clauses() { return List.of(Clause.of(Punctuation.STOP)); } }
+  record SentE() implements Sentence { @Override public List<Clause> clauses() { return List.of(Clause.of(Punctuation.STOP)); } }
+  record SentF() implements Sentence { @Override public List<Clause> clauses() { return List.of(Clause.of(Punctuation.STOP)); } }
+  record SentG() implements Sentence { @Override public List<Clause> clauses() { return List.of(Clause.of(Punctuation.STOP)); } }
 
   /** A choice of groups: exactly one of two things that a paragraph may hold. */
   sealed interface Warrant permits Existing, Argument { }
@@ -56,12 +55,18 @@ class StructureExporterTest {
   /** A group that is not a choice. */
   record Pair(SentG g) { }
 
-  record Para(String id, int number, SentA first, Optional<SentB> maybe, List<SentC> many, NonEmpty<Warrant> warrants, NonEmpty<Pair> pairs) implements Paragraph {
+  record Para(String id, int number, SentA first, Optional<SentB> maybe, List<SentC> many, List<Warrant> warrants, List<Pair> pairs) implements Paragraph {
+    Para {
+      if (warrants.isEmpty() || pairs.isEmpty()) throw new IllegalArgumentException("the warrants and the pairs are one or more");
+    }
     @Override public Optional<Heading> heading() { return Optional.empty(); }
     @Override public List<Sentence> sentences() { return List.of(); }
   }
 
-  record Sec(String id, Para one, Optional<Para> maybe, List<Para> many, NonEmpty<Para> some) implements Section {
+  record Sec(String id, Para one, Optional<Para> maybe, List<Para> many, List<Para> some) implements Section {
+    Sec {
+      if (some.isEmpty()) throw new IllegalArgumentException("some is one or more");
+    }
     @Override public Optional<Heading> heading() { return Optional.empty(); }
     @Override public List<io.github.metavacua.rule11.document.Node> children() { return List.of(); }
   }
@@ -156,7 +161,7 @@ class StructureExporterTest {
   void aSealedInterfaceIsAChoiceOfItsPermittedRecordsInTheOrderOfTheirNames() {
     Structure s = exporter.export(Sec.class);
     Definition.ChoiceDef choice = (Definition.ChoiceDef) s.definition(Warrant.class);
-    assertEquals(List.of(Argument.class, Existing.class), choice.alternatives().toList());
+    assertEquals(List.of(Argument.class, Existing.class), choice.alternatives());
     assertEquals(Kind.GROUP, s.kindOf(Existing.class));
     assertEquals(Kind.CHOICE, s.kindOf(Warrant.class));
     assertEquals(Kind.SENTENCE, s.kindOf(SentA.class));
@@ -183,8 +188,8 @@ class StructureExporterTest {
   void aTypeParameterGivesOneVariantOfTheRootForEachPermittedRecordOfItsBound() {
     Structure s = exporter.export(Root.class);
     assertEquals(List.of("siga", "sigb"), s.variants().stream().map(Structure.RootVariant::state).toList());
-    assertEquals(new Shape.Sequence(List.of(ref(Sec.class), ref(SigA.class))), s.variants().toList().get(0).content());
-    assertEquals(new Shape.Sequence(List.of(ref(Sec.class), ref(SigB.class))), s.variants().toList().get(1).content());
+    assertEquals(new Shape.Sequence(List.of(ref(Sec.class), ref(SigA.class))), s.variants().get(0).content());
+    assertEquals(new Shape.Sequence(List.of(ref(Sec.class), ref(SigB.class))), s.variants().get(1).content());
     assertEquals(Kind.CHOICE, s.kindOf(Sig.class));
   }
 
@@ -213,9 +218,9 @@ class StructureExporterTest {
   }
 
   @Test
-  void onlyOptionalListAndNonEmptyAreReadAsMultiplicities() {
+  void onlyOptionalAndListAreReadAsMultiplicities() {
     IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> exporter.export(SetOfSentences.class));
-    assertTrue(e.getMessage().contains("Optional, List and NonEmpty"), e.getMessage());
+    assertTrue(e.getMessage().contains("Optional and List"), e.getMessage());
   }
 
   @Test
@@ -287,7 +292,7 @@ class StructureExporterTest {
     List<String> lines = tsv.lines().toList();
     assertEquals("type\tkind\tlevel\tposition\tcomponent\tjava_type\trole\tmultiplicity\tprovisions", lines.get(0));
     assertTrue(lines.contains("StructureExporterTest.Sec\tnode\tsection\t3\tmaybe\tOptional<StructureExporterTest.Para>\tchild\toptional\t"), tsv);
-    assertTrue(lines.contains("StructureExporterTest.Sec\tnode\tsection\t5\tsome\tNonEmpty<StructureExporterTest.Para>\tchild\tone-or-more\t"), tsv);
+    assertTrue(lines.contains("StructureExporterTest.Sec\tnode\tsection\t5\tsome\tList<StructureExporterTest.Para>\tchild\tone-or-more\t"), tsv);
     assertTrue(lines.contains("StructureExporterTest.Para\tnode\tparagraph\t1\tid\tString\tdata\tone\t"), tsv);
     assertTrue(lines.contains("StructureExporterTest.Warrant\tchoice\t\t1\t\tStructureExporterTest.Argument\talternative\talternative\t"), tsv);
     assertTrue(lines.contains("StructureExporterTest.SentD\tplace\tparagraph\t6\twarrants\tStructureExporterTest.Para\tsentence\tmany\t"), tsv);

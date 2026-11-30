@@ -32,7 +32,6 @@ import io.github.metavacua.rule11.document.representations.ExistingLawWarrant;
 import io.github.metavacua.rule11.document.representations.ArgumentSentence;
 import io.github.metavacua.rule11.document.representations.ArgumentWarrant;
 import io.github.metavacua.rule11.document.representations.Mode;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 
 /**
@@ -111,8 +110,8 @@ class NodesTest {
 
   @Test
   void aPaperThatListsDenialsListsAtLeastOneSubsectionAndPutsTheOnesOnTheEvidenceFirst() {
-    WarrantedDenialsSubsection warranted = new WarrantedDenialsSubsection(NonEmpty.of(new WarrantedDenialParagraph("D1", 1, statement("d"), new WarrantedOnEvidenceSentence(NonEmpty.of(datum("e"))))));
-    BeliefDenialsSubsection belief = new BeliefDenialsSubsection(NonEmpty.of(new BeliefDenialParagraph("D2", 2, statement("d"), new BeliefSentence(content("b")))));
+    WarrantedDenialsSubsection warranted = new WarrantedDenialsSubsection(List.of(new WarrantedDenialParagraph("D1", 1, statement("d"), new WarrantedOnEvidenceSentence(List.of(datum("e"))))));
+    BeliefDenialsSubsection belief = new BeliefDenialsSubsection(List.of(new BeliefDenialParagraph("D2", 2, statement("d"), new BeliefSentence(content("b")))));
     assertEquals(List.of(warranted, belief), new DenialsBody.Listed(Optional.of(warranted), Optional.of(belief)).children());
     assertEquals(List.of(warranted), new DenialsBody.Listed(Optional.of(warranted), Optional.empty()).children());
     assertEquals(List.of(belief), new DenialsBody.Listed(Optional.empty(), Optional.of(belief)).children());
@@ -133,33 +132,33 @@ class NodesTest {
 
   @Test
   void aNumberedParagraphsHeadingIsItsNumberAndAFullStopAndTheLegalOneAddsItsTitle() {
-    LegalContentionParagraph legal = new LegalContentionParagraph("L1", 3, Optional.of(content("A title")), statement("c"), NonEmpty.of(new ExistingLawWarrant(new ExistingLawSentence(NonEmpty.of(datum("a"))))));
+    LegalContentionParagraph legal = new LegalContentionParagraph("L1", 3, Optional.of(content("A title")), statement("c"), List.of(new ExistingLawWarrant(new ExistingLawSentence(List.of(datum("a"))))));
     assertEquals("3. A title", legal.heading().orElseThrow().text());
     assertEquals("3.", new LegalContentionParagraph("L1", 3, Optional.empty(), statement("c"), legal.warrants()).heading().orElseThrow().text());
-    assertEquals("7.", new SupportedParagraph("F1", 7, statement("c"), new SupportSentence(NonEmpty.of(datum("e"))), List.of()).heading().orElseThrow().text());
+    assertEquals("7.", new SupportedParagraph("F1", 7, statement("c"), new SupportSentence(List.of(datum("e"))), List.of()).heading().orElseThrow().text());
     assertEquals("8.", new IdentifiedParagraph("F2", 8, statement("c"), List.of(), Optional.empty()).heading().orElseThrow().text());
-    assertEquals("9.", new WarrantedDenialParagraph("D1", 9, statement("c"), new WarrantedOnEvidenceSentence(NonEmpty.of(datum("e")))).heading().orElseThrow().text());
+    assertEquals("9.", new WarrantedDenialParagraph("D1", 9, statement("c"), new WarrantedOnEvidenceSentence(List.of(datum("e")))).heading().orElseThrow().text());
     assertEquals("10.", new BeliefDenialParagraph("D2", 10, statement("c"), new BeliefSentence(content("b"))).heading().orElseThrow().text());
   }
 
   @Test
   void aNumberedParagraphIsNumberedFromOneAtTheLatestWhenItsHeadingIsRead() {
     // The number of a paragraph is checked where it is turned into a heading (Numeral.item). Each of these must fail by then; a later version may fail earlier.
-    var legal = NonEmpty.<WarrantPart>of(new ExistingLawWarrant(new ExistingLawSentence(NonEmpty.of(datum("a")))));
+    var legal = List.<WarrantPart>of(new ExistingLawWarrant(new ExistingLawSentence(List.of(datum("a")))));
     for (int bad : new int[] {0, -1}) {
       assertThrows(IllegalArgumentException.class, () -> new LegalContentionParagraph("L1", bad, Optional.empty(), statement("c"), legal).heading());
-      assertThrows(IllegalArgumentException.class, () -> new SupportedParagraph("F1", bad, statement("c"), new SupportSentence(NonEmpty.of(datum("e"))), List.of()).heading());
+      assertThrows(IllegalArgumentException.class, () -> new SupportedParagraph("F1", bad, statement("c"), new SupportSentence(List.of(datum("e"))), List.of()).heading());
       assertThrows(IllegalArgumentException.class, () -> new IdentifiedParagraph("F1", bad, statement("c"), List.of(), Optional.empty()).heading());
-      assertThrows(IllegalArgumentException.class, () -> new WarrantedDenialParagraph("D1", bad, statement("c"), new WarrantedOnEvidenceSentence(NonEmpty.of(datum("e")))).heading());
+      assertThrows(IllegalArgumentException.class, () -> new WarrantedDenialParagraph("D1", bad, statement("c"), new WarrantedOnEvidenceSentence(List.of(datum("e")))).heading());
       assertThrows(IllegalArgumentException.class, () -> new BeliefDenialParagraph("D1", bad, statement("c"), new BeliefSentence(content("b"))).heading());
     }
   }
 
   @Test
   void theIdOfAParagraphIsAnIdentifier() {
-    assertThrows(IllegalArgumentException.class, () -> new SupportedParagraph("a b", 1, statement("c"), new SupportSentence(NonEmpty.of(datum("e"))), List.of()));
+    assertThrows(IllegalArgumentException.class, () -> new SupportedParagraph("a b", 1, statement("c"), new SupportSentence(List.of(datum("e"))), List.of()));
     assertThrows(IllegalArgumentException.class, () -> new IdentifiedParagraph("", 1, statement("c"), List.of(), Optional.empty()));
-    assertThrows(IllegalArgumentException.class, () -> new WarrantedDenialParagraph("-D", 1, statement("c"), new WarrantedOnEvidenceSentence(NonEmpty.of(datum("e")))));
+    assertThrows(IllegalArgumentException.class, () -> new WarrantedDenialParagraph("-D", 1, statement("c"), new WarrantedOnEvidenceSentence(List.of(datum("e")))));
     assertThrows(IllegalArgumentException.class, () -> new BeliefDenialParagraph("D 1", 1, statement("c"), new BeliefSentence(content("b"))));
     assertThrows(IllegalArgumentException.class, () -> new Document<>("a b", null, null, null));
   }
@@ -168,23 +167,23 @@ class NodesTest {
 
   @Test
   void aWarrantPartHoldsTheSentencesInWhichThePaperStatesIt() {
-    ExistingLawSentence existing = new ExistingLawSentence(NonEmpty.of(datum("a")));
+    ExistingLawSentence existing = new ExistingLawSentence(List.of(datum("a")));
     assertEquals(List.of(existing), new ExistingLawWarrant(existing).sentences());
     ArgumentSentence argument = new ArgumentSentence(content("an argument"));
-    var anchors = new io.github.metavacua.rule11.document.representations.AnchorsSentence(NonEmpty.of(datum("b")));
+    var anchors = new io.github.metavacua.rule11.document.representations.AnchorsSentence(List.of(datum("b")));
     assertEquals(List.of(argument), new ArgumentWarrant(Mode.EXTENDING, argument, Optional.empty()).sentences());
     assertEquals(List.of(argument, anchors), new ArgumentWarrant(Mode.REVERSING, argument, Optional.of(anchors)).sentences());
   }
 
   @Test
   void aLegalContentionParagraphHoldsItsContentionThenTheSentencesOfEachWarrantInOrder() {
-    ExistingLawSentence existing = new ExistingLawSentence(NonEmpty.of(datum("a")));
+    ExistingLawSentence existing = new ExistingLawSentence(List.of(datum("a")));
     ArgumentSentence argument = new ArgumentSentence(content("an argument"));
     LegalContentionParagraph p = new LegalContentionParagraph("L1", 1, Optional.empty(), statement("the contention"),
-        NonEmpty.of(new ExistingLawWarrant(existing), new ArgumentWarrant(Mode.MODIFYING, argument, Optional.empty())));
+        List.of(new ExistingLawWarrant(existing), new ArgumentWarrant(Mode.MODIFYING, argument, Optional.empty())));
     assertEquals(List.of(statement("the contention"), existing, argument), p.sentences());
     assertTrue(!p.establishesNewLaw());
     assertTrue(new LegalContentionParagraph("L1", 1, Optional.empty(), statement("c"),
-        NonEmpty.of(new ArgumentWarrant(Mode.ESTABLISHING_NEW_LAW, argument, Optional.empty()))).establishesNewLaw());
+        List.of(new ArgumentWarrant(Mode.ESTABLISHING_NEW_LAW, argument, Optional.empty()))).establishesNewLaw());
   }
 }

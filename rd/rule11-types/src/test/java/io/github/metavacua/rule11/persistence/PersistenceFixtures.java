@@ -48,7 +48,6 @@ import io.github.metavacua.rule11.domain.signature.Signature;
 import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verification;
 import io.github.metavacua.rule11.domain.signature.Verified;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 
@@ -82,7 +81,7 @@ public final class PersistenceFixtures {
   public static SignedPaper<Frcp11> signed(String id) {
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.PLEADING),
         body(id, new NotRequired(), new Denials.NoneStated(s("This fixture denies no factual contention."))));
-    return paper.sign(new Signature(NonEmpty.of(
+    return paper.sign(new Signature(List.of(
         new AttorneyOfRecord("A. Fixture (a placeholder)", new ContactDetails("1 Fixture Way (not an address)", "attorney@example.invalid", "+0 000 000 0001")),
         new UnrepresentedParty("B. Fixture (a placeholder)", new ContactDetails("2 Fixture Way (not an address)", "party@example.invalid", "+0 000 000 0002"))),
         LocalDate.of(2000, 1, 3), Sha256.of(id)));
@@ -109,15 +108,15 @@ public final class PersistenceFixtures {
         Optional.of(LocalDate.of(1999, 12, 31)), Optional.of(new Sha256("0123456789abcdef".repeat(4))), true);
 
     LegalContention c1 = new LegalContention(new ContentionId("RICH-L1"), 1, ContentionKind.OTHER, Optional.of(s("An other legal contention.")), s("The other legal contention exists only to be stored."),
-        NonEmpty.of(new NonfrivolousArgument(ArgumentMode.MODIFY, s("a nonfrivolous argument for modifying the fixture rule"), List.of(constitution, rule, secondary))));
+        List.of(new NonfrivolousArgument(ArgumentMode.MODIFY, s("a nonfrivolous argument for modifying the fixture rule"), List.of(constitution, rule, secondary))));
     LegalContention c2 = new LegalContention(new ContentionId("RICH-L2"), 2, ContentionKind.CLAIM, Optional.empty(), s("The second legal contention exists only to be stored."),
-        NonEmpty.of(new NonfrivolousArgument(ArgumentMode.REVERSE, s("a nonfrivolous argument for reversing the fixture case"), List.of(CASE)), new ExistingLaw(NonEmpty.of(constitution))));
+        List.of(new NonfrivolousArgument(ArgumentMode.REVERSE, s("a nonfrivolous argument for reversing the fixture case"), List.of(CASE)), new ExistingLaw(List.of(constitution))));
     FactualContention f1 = new FactualContention(new FactId("RICH-F1"), 1, s("The first rich fact has four items of evidence."),
-        Evidenced.by(NonEmpty.of(new EvidenceLink(findings, Optional.of(s("findings 1 and 2, read as stated"))), EvidenceLink.of(position), EvidenceLink.of(statement), EvidenceLink.of(excerpts))));
+        Evidenced.by(List.of(new EvidenceLink(findings, Optional.of(s("findings 1 and 2, read as stated"))), EvidenceLink.of(position), EvidenceLink.of(statement), EvidenceLink.of(excerpts))));
     FactualContention f2 = new FactualContention(new FactId("RICH-F2"), 2, s("The second rich fact is identified, and its source has no link."),
-        new Anticipated(NonEmpty.of(Identification.of(s("the rich fixture identification"))), Optional.of(new SourceRef("the evidence to be gathered", Optional.empty()))));
+        new Anticipated(List.of(Identification.of(s("the rich fixture identification"))), Optional.of(new SourceRef("the evidence to be gathered", Optional.empty()))));
     FactualContention f3 = new FactualContention(new FactId("RICH-F3"), 3, s("The third rich fact has evidence and is identified further."),
-        new Evidenced(NonEmpty.of(EvidenceLink.of(PAGE)), List.of(Identification.of(s("more of the same")), new Identification(s("and more"), new Detail.NotStated(), new Detail.Stated(s("by a subpoena"))))));
+        new Evidenced(List.of(EvidenceLink.of(PAGE)), List.of(Identification.of(s("more of the same")), new Identification(s("and more"), new Detail.NotStated(), new Detail.Stated(s("by a subpoena"))))));
     Body body = new Body(new PurposeStatement(s("A rich fixture paper.")), List.of(c1, c2), List.of(f1, f2, f3), new Denials.NoneStated(s("This rich fixture denies no factual contention.")),
         List.of(new SupportsLink(c1.id(), f1.id(), LinkBasis.SHARED_SOURCE), new SupportsLink(c1.id(), f3.id(), LinkBasis.AUTHOR_STATED), new SupportsLink(c2.id(), f2.id(), LinkBasis.PROPOSED),
             new SupportsLink(c2.id(), f1.id(), LinkBasis.PROPOSED)), new NotRequired());
@@ -131,28 +130,28 @@ public final class PersistenceFixtures {
 
   private static Body body(String id, Verification verification, Denials denials) {
     LegalContention l1 = new LegalContention(new ContentionId(id + "-L1"), 1, ContentionKind.CLAIM, Optional.of(s("The first fixture claim.")), s("The first fixture claim exists only to be stored."),
-        NonEmpty.of(new ExistingLaw(NonEmpty.of(STATUTE, CASE)),
+        List.of(new ExistingLaw(List.of(STATUTE, CASE)),
             new NonfrivolousArgument(ArgumentMode.EXTEND, s("a nonfrivolous argument for extending the fixture statute to the fixture facts"), List.of(CASE))));
     LegalContention l2 = new LegalContention(new ContentionId(id + "-L2"), 2, ContentionKind.DEFENSE, Optional.empty(), s("The second fixture defense exists only to be stored."),
-        NonEmpty.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law in the fixture court"), List.of())));
+        List.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law in the fixture court"), List.of())));
     FactualContention f1 = new FactualContention(new FactId(id + "-F1"), 1, s("The first fixture fact has evidence."),
-        new Evidenced(NonEmpty.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.of(s("SELECT 1 (a placeholder query)")))),
+        new Evidenced(List.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.of(s("SELECT 1 (a placeholder query)")))),
             List.of(new Identification(s("the fixture transcript"), new Detail.Stated(s("the witness is available")), new Detail.NotStated()))));
     FactualContention f2 = new FactualContention(new FactId(id + "-F2"), 2, s("The second fixture fact is identified."),
-        new Anticipated(NonEmpty.of(
+        new Anticipated(List.of(
             new Identification(s("the fixture report"), new Detail.Stated(s("an expert is retained")), new Detail.Stated(s("a report is requested"))),
             Identification.of(s("the fixture log"))), Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))));
     FactualContention f3 = new FactualContention(new FactId(id + "-F3"), 3, s("The third fixture fact is identified, with no source."),
-        new Anticipated(NonEmpty.of(Identification.of(s("the third fixture identification"))), Optional.empty()));
+        new Anticipated(List.of(Identification.of(s("the third fixture identification"))), Optional.empty()));
     List<SupportsLink> links = List.of(new SupportsLink(l1.id(), f1.id(), LinkBasis.SHARED_SOURCE), new SupportsLink(l1.id(), f2.id(), LinkBasis.AUTHOR_STATED),
         new SupportsLink(l2.id(), f3.id(), LinkBasis.PROPOSED));
     return new Body(new PurposeStatement(s("A fixture paper.")), List.of(l1, l2), List.of(f1, f2, f3), denials, links, verification);
   }
 
   private static Denials denials(String id) {
-    Denial d1 = new Denial(new DenialId(id + "-D1"), s("The first fixture denial is warranted."), new WarrantedOnEvidence(NonEmpty.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.empty()))));
+    Denial d1 = new Denial(new DenialId(id + "-D1"), s("The first fixture denial is warranted."), new WarrantedOnEvidence(List.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.empty()))));
     Denial d2 = new Denial(new DenialId(id + "-D2"), s("The second fixture denial rests on belief."),
         new BeliefOrLackOfInformation(new Identification(s("the fixture cannot know the second allegation"), new Detail.Stated(s("it is outside the fixture's records")), new Detail.NotStated())));
-    return new Denials.Some(NonEmpty.of(d1, d2));
+    return new Denials.Some(List.of(d1, d2));
   }
 }

@@ -7,6 +7,6 @@ import java.util.List;
 
 class Twin {
   List<SignerParagraph> signersOf(SignedPart part) {
-    return part.signers().toList();
+    return part.signers();
   }
 }

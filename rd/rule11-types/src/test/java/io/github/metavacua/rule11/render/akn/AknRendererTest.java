@@ -42,7 +42,6 @@ import io.github.metavacua.rule11.document.signature.UnsignedPart;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.render.xml.XmlElement;
-import io.github.metavacua.rule11.shared.NonEmpty;
 import io.github.metavacua.rule11.shared.Statement;
 import io.github.metavacua.rule11.support.Fixtures;
 
@@ -481,7 +480,7 @@ class AknRendererTest {
     var d = document(AknPapers.specialCharacters());
     Document dom = AknSupport.parse(renderer.render(d));
     Element paragraph = byEId(dom, "FX-V2");
-    assertEquals(d.representations().factual().supported().orElseThrow().paragraphs().head().sentences().stream().map(Sentence::text).toList(), sentenceTexts(paragraph));
+    assertEquals(d.representations().factual().supported().orElseThrow().paragraphs().getFirst().sentences().stream().map(Sentence::text).toList(), sentenceTexts(paragraph));
     assertTrue(sentenceTexts(paragraph).get(0).contains("<angle brackets> & \"double quotes\" and 'single quotes'"));
     assertTrue(sentenceTexts(paragraph).get(0).contains("😀"));
     assertEquals(List.of("https://example.invalid/search?a=1&b=<2>&c=\"3\""), hrefs(paragraph));
@@ -532,7 +531,7 @@ class AknRendererTest {
   private static LegalContentionParagraph contention(String id) {
     Origin origin = new Origin("o", "p");
     return new LegalContentionParagraph(id, 1, Optional.empty(), new StatementSentence(new Content(Statement.of("A contention."), origin)),
-        NonEmpty.of(new ExistingLawWarrant(new ExistingLawSentence(NonEmpty.of(Datum.of("a citation", origin))))));
+        List.of(new ExistingLawWarrant(new ExistingLawSentence(List.of(Datum.of("a citation", origin))))));
   }
 
   @Test
