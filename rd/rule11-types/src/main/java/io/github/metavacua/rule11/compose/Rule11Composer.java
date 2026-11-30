@@ -143,7 +143,7 @@ public final class Rule11Composer {
         new IdentityParagraph(new CategorySentence(category(h.category())),
             new CourtSentence(Datum.of(h.court().name(), Origin.of(id, "court"))),
             new ProponentSentence(new Content(h.proponent(), Origin.of(id, "proponent"))),
-            new DateSentence(Datum.of(DATE.format(h.date()), Origin.of(id, "date"))),
+            new DateSentence(Datum.of(DATE.format(h.date()), Origin.of(id, "date")), h.date()),
             new MatterSentence(new Content(h.matter(), Origin.of(id, "matter")))));
   }
 
