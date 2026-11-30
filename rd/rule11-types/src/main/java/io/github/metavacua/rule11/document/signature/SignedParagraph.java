@@ -1,0 +1,21 @@
+package io.github.metavacua.rule11.document.signature;
+
+import java.util.List;
+import java.util.Objects;
+import java.util.Optional;
+
+import io.github.metavacua.rule11.document.Heading;
+import io.github.metavacua.rule11.document.Paragraph;
+import io.github.metavacua.rule11.document.Sentence;
+
+/** The paragraph that says the paper is signed. */
+public record SignedParagraph(SignedSentence signed) implements Paragraph {
+
+  public SignedParagraph {
+    Objects.requireNonNull(signed, "signed");
+  }
+
+  @Override public String id() { return "a_signed"; }
+  @Override public Optional<Heading> heading() { return Optional.empty(); }
+  @Override public List<Sentence> sentences() { return List.of(signed); }
+}

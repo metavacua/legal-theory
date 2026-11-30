@@ -1,0 +1,61 @@
+package io.github.metavacua.rule11.domain.paper;
+
+import static io.github.metavacua.rule11.rule.ProvisionId.A_S3;
+import static io.github.metavacua.rule11.rule.ProvisionId.B_1_PURPOSE;
+import static io.github.metavacua.rule11.rule.ProvisionId.B_2_CONTENTIONS;
+import static io.github.metavacua.rule11.rule.ProvisionId.B_3_CONTENTIONS;
+import static io.github.metavacua.rule11.rule.ProvisionId.B_4_DENIALS;
+
+import java.util.HashSet;
+import java.util.List;
+import java.util.Objects;
+import java.util.Set;
+
+import io.github.metavacua.rule11.domain.denial.Denial;
+import io.github.metavacua.rule11.domain.denial.DenialId;
+import io.github.metavacua.rule11.domain.denial.Denials;
+import io.github.metavacua.rule11.domain.factual.FactId;
+import io.github.metavacua.rule11.domain.factual.FactualContention;
+import io.github.metavacua.rule11.domain.legal.ContentionId;
+import io.github.metavacua.rule11.domain.legal.LegalContention;
+import io.github.metavacua.rule11.domain.signature.Verification;
+import io.github.metavacua.rule11.rule.Provision;
+
+/**
+ * What a paper represents to the court, under Rule 11(b): its purpose, its legal contentions, its factual contentions, its denials; and whether
+ * it is verified. Identifiers and numbers are unique within the body, and a link refers to contentions that the body has.
+ */
+@Provision({B_1_PURPOSE, B_2_CONTENTIONS, B_3_CONTENTIONS, B_4_DENIALS, A_S3})
+public record Body(PurposeStatement purpose, List<LegalContention> legal, List<FactualContention> facts, Denials denials,
+                   List<SupportsLink> links, Verification verification) {
+
+  public Body {
+    Objects.requireNonNull(purpose, "purpose");
+    legal = List.copyOf(legal);
+    facts = List.copyOf(facts);
+    Objects.requireNonNull(denials, "denials");
+    links = List.copyOf(links);
+    Objects.requireNonNull(verification, "verification");
+
+    Set<ContentionId> legalIds = new HashSet<>();
+    Set<Integer> legalNumbers = new HashSet<>();
+    for (LegalContention c : legal) {
+      if (!legalIds.add(c.id())) throw new IllegalArgumentException("two legal contentions have the id " + c.id());
+      if (!legalNumbers.add(c.number())) throw new IllegalArgumentException("two legal contentions are numbered " + c.number());
+    }
+    Set<FactId> factIds = new HashSet<>();
+    Set<Integer> factNumbers = new HashSet<>();
+    for (FactualContention f : facts) {
+      if (!factIds.add(f.id())) throw new IllegalArgumentException("two factual contentions have the id " + f.id());
+      if (!factNumbers.add(f.number())) throw new IllegalArgumentException("two factual contentions are numbered " + f.number());
+    }
+    if (denials instanceof Denials.Some some) {
+      Set<DenialId> denialIds = new HashSet<>();
+      for (Denial d : some.denials()) if (!denialIds.add(d.id())) throw new IllegalArgumentException("two denials have the id " + d.id());
+    }
+    for (SupportsLink l : links) {
+      if (!legalIds.contains(l.legal())) throw new IllegalArgumentException("a link refers to the legal contention " + l.legal() + ", which the paper does not have");
+      if (!factIds.contains(l.fact())) throw new IllegalArgumentException("a link refers to the factual contention " + l.fact() + ", which the paper does not have");
+    }
+  }
+}
