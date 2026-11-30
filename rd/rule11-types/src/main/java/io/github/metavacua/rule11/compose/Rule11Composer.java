@@ -69,7 +69,6 @@ import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.factual.EvidenceItem;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
@@ -279,18 +278,11 @@ public final class Rule11Composer {
       String at = "identification[" + j + "]";
       Optional<SpecificSentence> specific = f.text().alreadyStates(i.what()) ? Optional.empty()
           : Optional.of(new SpecificSentence(new Content(i.what(), Origin.of(f.id(), at + "/what"))));
-      Optional<LikelySentence> likely = stated(i.whyLikely()).map(s -> new LikelySentence(new Content(s, Origin.of(f.id(), at + "/why"))));
-      Optional<PlanSentence> plan = stated(i.plan()).map(s -> new PlanSentence(new Content(s, Origin.of(f.id(), at + "/plan"))));
+      Optional<LikelySentence> likely = i.whyLikely().map(s -> new LikelySentence(new Content(s, Origin.of(f.id(), at + "/why"))));
+      Optional<PlanSentence> plan = i.plan().map(s -> new PlanSentence(new Content(s, Origin.of(f.id(), at + "/plan"))));
       if (specific.isPresent() || likely.isPresent() || plan.isPresent()) out.add(new IdentificationGroup(specific, likely, plan));
     }
     return out;
-  }
-
-  private Optional<io.github.metavacua.rule11.shared.Statement> stated(Detail d) {
-    return switch (d) {
-      case Detail.Stated s -> Optional.of(s.text());
-      case Detail.NotStated n -> Optional.empty();
-    };
   }
 
   private Datum source(FactualContention f, SourceRef s) {

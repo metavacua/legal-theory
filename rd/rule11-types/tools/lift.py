@@ -156,19 +156,19 @@ for cat in ("DISCLOSURE", "DISCOVERY_REQUEST", "DISCOVERY_RESPONSE", "DISCOVERY_
 title = flat(tree.xpath("//a:preface//a:docTitle", namespaces=NS)[0])
 proponent = flat(tree.xpath("//a:preface//a:docProponent", namespaces=NS)[0])
 docdate = tree.xpath("//a:preface//a:docDate/@date", namespaces=NS)[0]
-last_p = flat(tree.xpath("//a:preface/a:p", namespaces=NS)[-1])
-mm = re.match(r"Matter: (.*?)\. (Drafted at .*)$", last_p)
-matter, provenance = mm.group(1), mm.group(2)
+# the paragraph of the preface that begins "Matter:" is the paper's matter, whole and as the author wrote it: it carries the author's disclosure of who drafted the paper
+matter = flat(next(p for p in tree.xpath("//a:preface/a:p", namespaces=NS) if flat(p).startswith("Matter:")))
 purpose, _ = split_tail(paras["rule11b1_para_1"], " \u0000")
 denials, _ = split_tail(paras["rule11b4_para_1"], " \u0000")
-con.execute("INSERT INTO paper VALUES ('P1', 'FRCP 11', 'OTHER_PAPER', ?, 'not yet specified', ?, ?, ?, ?, ?, ?, 'NOT_REQUIRED', 'UNSIGNED')",
-            (title, matter, proponent, docdate, provenance, purpose, denials))
+con.execute("INSERT INTO paper (id, regime_id, category, title, court, matter, proponent, doc_date, purpose_text, denials_statement, verification, state) "
+            "VALUES ('P1', 'FRCP 11', 'OTHER_PAPER', ?, 'not yet specified', ?, ?, ?, ?, ?, 'NOT_REQUIRED', 'UNSIGNED')",
+            (title, matter, proponent, docdate, purpose, denials or None))
 
 for aid, (kind, cite, url) in AUTHORITIES.items():
     con.execute("INSERT INTO authority VALUES (?, ?, ?, ?)", (aid, kind, cite, url))
 for eid, (kind, desc, source, locator, retrieved, sha, verify) in EVIDENCE.items():
     held = 1 if (source.startswith("docs/") and os.path.exists(os.path.join(REPO, source))) else 0
-    con.execute("INSERT INTO evidence VALUES (?, ?, ?, ?, ?, ?, ?, ?)", (eid, kind, desc, source, locator, retrieved, sha, held))
+    con.execute("INSERT INTO evidence VALUES (?, ?, ?, ?, ?, ?, ?, ?)", (eid, kind, desc, source, locator or None, retrieved, sha, held))
 
 # legal contentions and warrants
 MODE = {"#extension-of-law": "EXTEND", "#new-law": "ESTABLISH_NEW_LAW"}
@@ -180,7 +180,7 @@ for n in range(1, 7):
     heading = flat(par.xpath("a:heading", namespaces=NS)[0])
     assert tail.startswith("Warrant:")
     sentence = tail[len("Warrant:"):].strip()
-    con.execute("INSERT INTO legal_contention VALUES (?, 'P1', ?, ?, ?, ?)", (eid, n, LEGAL_KIND.get(eid, "OTHER"), heading, text))
+    con.execute("INSERT INTO legal_contention VALUES (?, 'P1', ?, ?, ?, ?)", (eid, n, LEGAL_KIND.get(eid, "OTHER"), heading or None, text))
     mode = MODE[par.get("refersTo")]
     if eid == "rule11b2_para_2":
         a_part, b_part = sentence.split(", and ", 1)          # 'existing law' + 'a nonfrivolous argument for ...'
@@ -203,22 +203,22 @@ for n in range(1, 12):
     blocks = ["".join(b.itertext()).strip() for b in par.xpath("a:content/a:block", namespaces=NS)]
     if eid in FACT_EVIDENCE:
         for k, ev in enumerate(FACT_EVIDENCE[eid]):
-            derivation = ""
+            derivation = None
             if blocks and ev == ("EV-ARCHIVE-RESPONSES" if eid in ("rule11b3_para_4", "rule11b3_para_5") else "EV-ARCHIVE-RECORD"):
                 derivation = "\n".join(TARGET_DB_NOT_STATED + b for b in blocks)
             con.execute("INSERT INTO fact_evidence VALUES (?, ?, ?)", (eid, ev, derivation))
     else:
-        srcref = tail[len("Source:"):].strip().rstrip(".") if tail.startswith("Source:") else ""
-        srchref = next((r.get("href") for r in par.xpath(".//a:ref", namespaces=NS) if flat(r) in srcref and srcref), "")
+        srcref = (tail[len("Source:"):].strip().rstrip(".") if tail.startswith("Source:") else "") or None
+        srchref = next((r.get("href") for r in par.xpath(".//a:ref", namespaces=NS) if srcref and flat(r) in srcref), None)
         if eid == "rule11b3_para_9":
             body = text.split(": ", 1)[1].rstrip(".")
             items = [re.sub(r"^and ", "", x.strip()) for x in body.split("; ")]
             assert len(items) == 5, items
             for it in items:
-                con.execute("INSERT INTO identification (fact_id, what, why_likely, plan, source_ref, source_href) VALUES (?, ?, 'not stated in the source', 'not stated in the source', ?, ?)", (eid, it, srcref, srchref))
+                con.execute("INSERT INTO identification (fact_id, what, source_ref, source_href) VALUES (?, ?, ?, ?)", (eid, it, srcref, srchref))
         else:
             what = text.split(" is specifically identified")[0]
-            con.execute("INSERT INTO identification (fact_id, what, why_likely, plan, source_ref, source_href) VALUES (?, ?, 'not stated in the source', 'not stated in the source', ?, ?)", (eid, what, srcref, srchref))
+            con.execute("INSERT INTO identification (fact_id, what, source_ref, source_href) VALUES (?, ?, ?, ?)", (eid, what, srcref, srchref))
 
 # edges: shared sources (mechanical) and proposals (flagged)
 def targets(par):

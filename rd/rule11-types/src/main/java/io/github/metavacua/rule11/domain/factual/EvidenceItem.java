@@ -16,11 +16,11 @@ import io.github.metavacua.rule11.shared.Statement;
  * what the item is, where it is, when it was read, and the digest of its content if there is one.
  *
  * @param source where the item is: a path within the repository, a URL, or a content-addressed name
- * @param locator where in the source the evidence is, if the author says; empty when the author does not
+ * @param locator where in the source the evidence is, if the author says; absent when the author does not, and never blank text
  * @param heldInRepository whether the repository holds a copy of the item
  */
 @Provision(B_3_SUPPORT)
-public record EvidenceItem(EvidenceId id, EvidenceKind kind, Statement description, String source, String locator,
+public record EvidenceItem(EvidenceId id, EvidenceKind kind, Statement description, String source, Optional<String> locator,
                            Optional<LocalDate> retrieved, Optional<Sha256> digest, boolean heldInRepository) {
 
   public EvidenceItem {
@@ -29,6 +29,7 @@ public record EvidenceItem(EvidenceId id, EvidenceKind kind, Statement descripti
     Objects.requireNonNull(description, "description");
     Checks.nonBlank(source, "source");
     Objects.requireNonNull(locator, "locator");
+    locator.ifPresent(l -> Checks.nonBlank(l, "locator"));
     Objects.requireNonNull(retrieved, "retrieved");
     Objects.requireNonNull(digest, "digest");
   }

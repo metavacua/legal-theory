@@ -20,7 +20,6 @@ import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.DenialId;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
-import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.factual.EvidenceId;
 import io.github.metavacua.rule11.domain.factual.EvidenceItem;
 import io.github.metavacua.rule11.domain.factual.EvidenceKind;
@@ -115,7 +114,7 @@ class SqlitePaperRepositoryTest {
   @Test
   void aDenialThatCitesEvidenceThatNoContentionCitesIsFoundAgainWithIt() {
     // the evidence of a paper is what its contentions cite and what its denials cite; the other fixtures have no item that only a denial cites
-    EvidenceItem only = new EvidenceItem(new EvidenceId("EV-DEN1"), EvidenceKind.COMPILED_FINDINGS, s("the evidence that only a denial cites"), "evidence/fixture-denial.md", "",
+    EvidenceItem only = new EvidenceItem(new EvidenceId("EV-DEN1"), EvidenceKind.COMPILED_FINDINGS, s("the evidence that only a denial cites"), "evidence/fixture-denial.md", Optional.empty(),
         Optional.empty(), Optional.empty(), true);
     Denial denial = new Denial(new DenialId("DN-D1"), s("The only denial rests on evidence that no contention cites."), new WarrantedOnEvidence(List.of(EvidenceLink.of(only))));
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
@@ -129,7 +128,7 @@ class SqlitePaperRepositoryTest {
   @Test
   void aDenialKeepsTheDerivationOfItsEvidenceAndEveryDetailThatTheSignerStates() {
     // in the other fixtures no denial derives its evidence, and every denial that rests on belief leaves its plan unstated: nothing else would show these columns
-    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-DEN2"), EvidenceKind.WEB_PAGE, s("the page that a denial derives"), "https://example.invalid/denial-page", "section 2",
+    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-DEN2"), EvidenceKind.WEB_PAGE, s("the page that a denial derives"), "https://example.invalid/denial-page", Optional.of("section 2"),
         Optional.of(LocalDate.of(2000, 3, 4)), Optional.empty(), false);
     Denial derived = new Denial(new DenialId("DK-D1"), s("The first denial rests on evidence that a query derives."),
         new WarrantedOnEvidence(List.of(new EvidenceLink(item, Optional.of(s("SELECT 1 (a placeholder query)"))))));
@@ -247,7 +246,7 @@ class SqlitePaperRepositoryTest {
     int rows = rowsInAllTables(store);
 
     EvidenceItem changed = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("the same id, another description"),
-        PersistenceFixtures.PAGE.source(), "", PersistenceFixtures.PAGE.retrieved(), PersistenceFixtures.PAGE.digest(), false);
+        PersistenceFixtures.PAGE.source(), Optional.empty(), PersistenceFixtures.PAGE.retrieved(), PersistenceFixtures.PAGE.digest(), false);
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
     FactualContention fact = new FactualContention(new FactId("PG-F1"), 1, s("A fact."), Evidenced.by(List.of(EvidenceLink.of(changed))));
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("PG"), s("A paper")),
@@ -344,7 +343,7 @@ class SqlitePaperRepositoryTest {
 
   @Test
   void twoDifferentItemsOfEvidenceWithOneIdInOnePaperAreRefused() throws SQLException {
-    EvidenceItem other = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("another"), "https://example.invalid/other", "", Optional.empty(), Optional.empty(), false);
+    EvidenceItem other = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("another"), "https://example.invalid/other", Optional.empty(), Optional.empty(), Optional.empty(), false);
     FactualContention a = new FactualContention(new FactId("UA-F1"), 1, s("A."), Evidenced.by(List.of(EvidenceLink.of(PersistenceFixtures.PAGE))));
     FactualContention b = new FactualContention(new FactId("UA-F2"), 2, s("B."), Evidenced.by(List.of(EvidenceLink.of(other))));
     assertUnstorable(withBody("UA", bodyWith(List.of(), List.of(a, b), List.of())), "EV-PF1");
@@ -385,18 +384,33 @@ class SqlitePaperRepositoryTest {
   }
 
   @Test
-  void aDetailThatStatesTheStoresSentinelIsRefusedBecauseItWouldComeBackNotStated() throws SQLException {
-    Identification sentinel = new Identification(s("a thing"), new Detail.Stated(s("not stated in the source")), new Detail.NotStated());
+  void whateverTheSignerWritesIsStoredAndNoTextIsASentinelForADetailThatIsAbsent() throws SQLException {
+    // no text stands for "not stated": the words that the store once used for it are an ordinary statement, and a detail that is absent is NULL
+    Identification words = new Identification(s("a thing"), Optional.of(s("not stated in the source")), Optional.of(s("not stated in the source")));
+    Identification absent = Identification.of(s("another thing"));
     FactualContention fact = new FactualContention(new FactId("UF-F1"), 1, s("A."),
-        new io.github.metavacua.rule11.domain.factual.Anticipated(List.of(sentinel), Optional.empty()));
-    assertUnstorable(withBody("UF", bodyWith(List.of(), List.of(fact), List.of())), "not stated in the source");
+        new io.github.metavacua.rule11.domain.factual.Anticipated(List.of(words, absent), Optional.empty()));
+    UnsignedPaper<Frcp11> paper = withBody("UF", bodyWith(List.of(), List.of(fact), List.of()));
+    TestStore store = TestStore.in(dir);
+    store.repository().save(paper);
+    assertEquals(paper, store.repository().find(paper.id()).orElseThrow());
+    assertEquals(List.of(List.of("a thing", "not stated in the source", "not stated in the source"), List.of("another thing", "NULL", "NULL")),
+        store.rows("SELECT what, coalesce(why_likely, 'NULL'), coalesce(plan, 'NULL') FROM identification ORDER BY id"));
   }
 
   @Test
-  void aSourceWhoseLinkIsEmptyIsRefusedBecauseItWouldComeBackWithoutALink() throws SQLException {
-    FactualContention fact = new FactualContention(new FactId("UG-F1"), 1, s("A."), new io.github.metavacua.rule11.domain.factual.Anticipated(
-        List.of(Identification.of(s("a thing"))), Optional.of(new SourceRef("a label", Optional.of("")))));
-    assertUnstorable(withBody("UG", bodyWith(List.of(), List.of(fact), List.of())), "empty link");
+  void everyColumnThatMayBeAbsentIsNullWhenItIsAbsentAndNeverTheEmptyString() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    store.repository().save(Fixtures.smallest());
+    store.repository().save(PersistenceFixtures.unsigned("EA"));
+    assertEquals(List.of("NULL"), store.rows("SELECT coalesce(denials_statement, 'NULL') FROM paper WHERE id = 'FX0'").stream().map(r -> r.get(0)).toList());
+    for (String column : List.of("paper.denials_statement", "evidence.locator", "legal_contention.heading", "fact_evidence.derivation", "denial_evidence.derivation",
+        "identification.why_likely", "identification.plan", "identification.source_ref", "identification.source_href")) {
+      String[] at = column.split("\\.");
+      assertEquals(0, store.count("SELECT count(*) FROM " + at[0] + " WHERE " + at[1] + " = ''"), at[0] + " holds the empty string for " + at[1]);
+    }
+    assertEquals(1, store.count("SELECT count(*) FROM identification WHERE source_ref IS NULL AND source_href IS NULL AND why_likely IS NULL AND plan IS NULL"),
+        "the one identification that states only what it identifies, and has no source");
   }
 
   @Test
@@ -482,7 +496,7 @@ class SqlitePaperRepositoryTest {
   @Test
   void datesAtTheEdgesOfTheRangeThatTheStoreHoldsAreKept() {
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
-    EvidenceItem oldest = new EvidenceItem(new EvidenceId("EV-DA"), EvidenceKind.WEB_PAGE, s("an item"), "https://example.invalid/da", "",
+    EvidenceItem oldest = new EvidenceItem(new EvidenceId("EV-DA"), EvidenceKind.WEB_PAGE, s("an item"), "https://example.invalid/da", Optional.empty(),
         Optional.of(LocalDate.of(0, 1, 1)), Optional.empty(), false);
     FactualContention fact = new FactualContention(new FactId("DA-F1"), 1, s("A."), Evidenced.by(List.of(EvidenceLink.of(oldest))));
     Header header = new Header(new PaperId("DA"), small.header().category(), small.header().title(), small.header().court(), small.header().matter(),

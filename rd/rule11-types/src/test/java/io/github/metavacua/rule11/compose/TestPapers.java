@@ -14,7 +14,6 @@ import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.factual.EvidenceItem;
 import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
@@ -46,9 +45,9 @@ public final class TestPapers {
 
   private static Evidenced evidencedBy(String id) { return Samples.evidenced(item(id, "item " + id + " (a placeholder)")); }
 
-  private static final Detail NOT_STATED = new Detail.NotStated();
+  private static final Optional<Statement> NOT_STATED = Optional.empty();
 
-  private static Detail stated(String text) { return new Detail.Stated(s(text)); }
+  private static Optional<Statement> stated(String text) { return Optional.of(s(text)); }
 
   /** Two evidenced facts, and nothing under (b)(2) and (b)(4): only the first subsection of (b)(3). */
   public static UnsignedPaper<Frcp11> onlySupportedFacts() {

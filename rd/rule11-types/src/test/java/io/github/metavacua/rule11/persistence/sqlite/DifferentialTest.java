@@ -30,11 +30,14 @@ import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Detail;
+import io.github.metavacua.rule11.domain.factual.EvidenceId;
+import io.github.metavacua.rule11.domain.factual.EvidenceItem;
+import io.github.metavacua.rule11.domain.factual.EvidenceKind;
 import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
 import io.github.metavacua.rule11.domain.factual.Identification;
+import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
 import io.github.metavacua.rule11.domain.legal.Authority;
 import io.github.metavacua.rule11.domain.legal.ContentionId;
@@ -270,10 +273,16 @@ class DifferentialTest {
           "UPDATE legal_contention SET seq = 1 WHERE id = 'U1-L2'"),
       refused("two legal contentions with one id", EnumSet.of(Theme.DUPLICATE_ID), "UNIQUE constraint failed: legal_contention.id",
           forbids(IllegalArgumentException.class, () -> bodyWith(List.of(legal(0), legal(1), renamed(legal(1), legal(0).id().value(), 3)), U.body().facts(), List.of())),
-          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-L1', 'U1', 3, 'CLAIM', '', 'A third.')"),
+          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-L1', 'U1', 3, 'CLAIM', NULL, 'A third.')"),
       refused("a legal contention with no text", EnumSet.of(Theme.VALUE), "CHECK constraint failed: length(trim(text)) > 0",
           forbids(IllegalArgumentException.class, () -> s("   ")),
           "UPDATE legal_contention SET text = '   ' WHERE id = 'U1-L1'"),
+      refused("a legal contention with a heading that says nothing", EnumSet.of(Theme.VALUE), "CHECK constraint failed: heading IS NULL OR length(trim(heading)) > 0",
+          forbids(IllegalArgumentException.class, () -> new LegalContention(legal(0).id(), legal(0).number(), legal(0).kind(), Optional.of(s("   ")), legal(0).text(), legal(0).warrants())),
+          "UPDATE legal_contention SET heading = '   ' WHERE id = 'U1-L1'"),
+      accepted("a legal contention that has no heading", EnumSet.of(Theme.VALUE), BaseStore.UNSIGNED,
+          allows(() -> new LegalContention(legal(0).id(), legal(0).number(), legal(0).kind(), Optional.empty(), legal(0).text(), legal(0).warrants())),
+          "UPDATE legal_contention SET heading = NULL WHERE id = 'U1-L1'"),
 
       // ---- Rule 11(b)(3): factual contentions, in both alternatives
       reported("a factual contention with neither evidence nor identification", EnumSet.of(Theme.EMPTY_LIST, Theme.ANTICIPATED), BaseStore.UNSIGNED, "v_unsupported_fact",
@@ -292,8 +301,35 @@ class DifferentialTest {
           unsayable("an Evidenced contention's further identifications have no SourceRef"),
           "UPDATE identification SET source_ref = 'position 6' WHERE fact_id = 'U1-F1'"),
       refused("an identification that says nothing of what it identifies", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: length(trim(what)) > 0",
-          forbids(IllegalArgumentException.class, () -> new Identification(s(" "), new Detail.NotStated(), new Detail.NotStated())),
+          forbids(IllegalArgumentException.class, () -> new Identification(s(" "), Optional.empty(), Optional.empty())),
           "UPDATE identification SET what = ' ' WHERE fact_id = 'U1-F3'"),
+      refused("an identification that says why support is likely and says nothing", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: why_likely IS NULL OR",
+          forbids(IllegalArgumentException.class, () -> new Identification(s("a thing"), Optional.of(s(" ")), Optional.empty())),
+          "UPDATE identification SET why_likely = ' ' WHERE fact_id = 'U1-F3'"),
+      refused("an identification that states a plan and says nothing", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: plan IS NULL OR",
+          forbids(IllegalArgumentException.class, () -> new Identification(s("a thing"), Optional.empty(), Optional.of(s(" ")))),
+          "UPDATE identification SET plan = ' ' WHERE fact_id = 'U1-F3'"),
+      refused("an identification whose source has a label that says nothing", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: source_ref IS NULL OR",
+          forbids(IllegalArgumentException.class, () -> new SourceRef(" ", Optional.empty())),
+          "UPDATE identification SET source_ref = ' ' WHERE fact_id = 'U1-F2'"),
+      refused("an identification whose source has a link that says nothing", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: source_href IS NULL OR",
+          forbids(IllegalArgumentException.class, () -> new SourceRef("a label", Optional.of(" "))),
+          "UPDATE identification SET source_href = ' ' WHERE fact_id = 'U1-F2'"),
+      refused("an identification whose source has a link and no label", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: source_href IS NULL OR source_ref IS NOT NULL",
+          unsayable("a SourceRef has a label, and its link is the optional part"),
+          "UPDATE identification SET source_href = 'evidence/x.md' WHERE fact_id = 'U1-F3'"),
+      accepted("an identification that states only what it identifies", EnumSet.of(Theme.ANTICIPATED), BaseStore.UNSIGNED,
+          allows(() -> Identification.of(s("a thing"))),
+          "UPDATE identification SET why_likely = NULL, plan = NULL WHERE fact_id = 'U1-F2' AND what = 'the fixture report'"),
+      refused("evidence whose locator says nothing", EnumSet.of(Theme.EVIDENCED, Theme.VALUE), "CHECK constraint failed: locator IS NULL OR length(trim(locator)) > 0",
+          forbids(IllegalArgumentException.class, () -> new EvidenceItem(new EvidenceId("EV-X"), EvidenceKind.WEB_PAGE, s("an item"), "a source", Optional.of(" "), Optional.empty(), Optional.empty(), false)),
+          "UPDATE evidence SET locator = ' ' WHERE id = 'EV-PF2'"),
+      accepted("evidence that has no locator", EnumSet.of(Theme.EVIDENCED), BaseStore.UNSIGNED,
+          allows(() -> new EvidenceItem(new EvidenceId("EV-X"), EvidenceKind.WEB_PAGE, s("an item"), "a source", Optional.empty(), Optional.empty(), Optional.empty(), false)),
+          "UPDATE evidence SET locator = NULL WHERE id = 'EV-PF2'"),
+      refused("a derivation of evidence that says nothing", EnumSet.of(Theme.EVIDENCED, Theme.VALUE), "CHECK constraint failed: derivation IS NULL OR length(trim(derivation)) > 0",
+          forbids(IllegalArgumentException.class, () -> new EvidenceLink(PersistenceFixtures.PAGE, Optional.of(s(" ")))),
+          "UPDATE fact_evidence SET derivation = ' ' WHERE fact_id = 'U1-F1' AND evidence_id = 'EV-PF2'"),
       refused("a factual contention numbered 0", EnumSet.of(Theme.VALUE), "CHECK constraint failed: typeof(seq) = 'integer' AND seq >= 1",
           forbids(IllegalArgumentException.class, () -> numbered(fact(0), 0)),
           "UPDATE factual_contention SET seq = 0 WHERE id = 'U1-F1'"),
@@ -314,7 +350,7 @@ class DifferentialTest {
           "UPDATE evidence SET retrieved = '2000-02-30' WHERE id = 'EV-PF1'"),
       refused("evidence that a contention cites and the store does not have", EnumSet.of(Theme.EVIDENCED, Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",
           unsayable("an EvidenceLink holds the item itself, so it cannot refer to one that does not exist"),
-          "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-NOPE', '')"),
+          "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-NOPE', NULL)"),
 
       // ---- the links between a legal and a factual contention
       refused("a link to a factual contention that does not exist", EnumSet.of(Theme.DANGLING_LINK, Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",
@@ -345,7 +381,7 @@ class DifferentialTest {
           "DELETE FROM denial_identification WHERE denial_id = 'U1-D2'"),
       reported("a denial based on belief cites evidence as well", EnumSet.of(Theme.BELIEF_DENIAL), BaseStore.UNSIGNED, "v_denial_with_both_bases",
           unsayable("a DenialBasis is one of two alternatives: BeliefOrLackOfInformation has no evidence"),
-          "INSERT INTO denial_evidence (denial_id, evidence_id, derivation) VALUES ('U1-D2', 'EV-PF1', '')"),
+          "INSERT INTO denial_evidence (denial_id, evidence_id, derivation) VALUES ('U1-D2', 'EV-PF1', NULL)"),
       reported("a denial warranted on the evidence has an identification as well", EnumSet.of(Theme.WARRANTED_DENIAL), BaseStore.UNSIGNED, "v_denial_with_both_bases",
           unsayable("a DenialBasis is one of two alternatives: WarrantedOnEvidence has no identification"),
           "INSERT INTO denial_identification (denial_id, what) VALUES ('U1-D1', 'a thing')"),
@@ -358,6 +394,9 @@ class DifferentialTest {
       reported("a paper that lists denials states that it denies none", EnumSet.of(Theme.NO_DENIALS_STATED), BaseStore.UNSIGNED, "v_denials_ambiguous",
           unsayable("Denials is one of None, NoneStated and Some"),
           "UPDATE paper SET denials_statement = 'This paper denies no factual contention.' WHERE id = 'U1'"),
+      refused("a paper that states that it denies none and says nothing", EnumSet.of(Theme.NO_DENIALS_STATED, Theme.VALUE), "CHECK constraint failed: denials_statement IS NULL OR",
+          forbids(IllegalArgumentException.class, () -> new Denials.NoneStated(s("  "))),
+          "UPDATE paper SET denials_statement = '  ' WHERE id = 'N1'"),
       accepted("a paper states that it denies none once its denials are gone", EnumSet.of(Theme.NO_DENIALS_STATED), BaseStore.UNSIGNED,
           allows(() -> new Body(U.body().purpose(), U.body().legal(), U.body().facts(), new Denials.NoneStated(s("This paper denies no factual contention.")), U.body().links(),
               U.body().verification())),

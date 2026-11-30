@@ -220,6 +220,7 @@ class SchemaConstraintsTest {
       Defect.of("evidence", "retrieved", NOT_A_DATE), Defect.of("evidence", "retrieved", "''"),
       Defect.of("evidence", "sha256", "'abc'"), Defect.of("evidence", "sha256", UPPER_CASE_DIGEST), Defect.of("evidence", "sha256", "''"),
       Defect.of("evidence", "held_in_repository", "2"), Defect.of("evidence", "held_in_repository", "'yes'"),
+      Defect.of("evidence", "locator", "'  '"), Defect.of("evidence", "locator", "''"),
 
       Defect.of("legal_contention", "id", "'a b'"),
       Defect.of("legal_contention", "seq", "0"), Defect.of("legal_contention", "seq", "-1"), Defect.of("legal_contention", "seq", "'abc'"), Defect.of("legal_contention", "seq", "1.5"),
@@ -233,6 +234,7 @@ class SchemaConstraintsTest {
       Defect.of("fact_evidence", "derivation", "'  '"),
       Defect.of("identification", "what", BLANK), Defect.of("identification", "why_likely", BLANK), Defect.of("identification", "plan", BLANK),
       Defect.of("identification", "source_ref", "'  '"), Defect.of("identification", "source_href", "'evidence/x.md'"),   // a link with no label
+      Defect.of("identification", "source_href", "'  '", "source_ref", "'a source'"),   // a link that says nothing, for a source that has a label
       Defect.of("supports_edge", "basis", "'HUNCH'"),
 
       Defect.of("denial", "id", "'a b'"), Defect.of("denial", "denies", BLANK), Defect.of("denial", "basis", "'GUESS'"),
@@ -262,7 +264,7 @@ class SchemaConstraintsTest {
     Set<String> unknown = new LinkedHashSet<>(fired);
     unknown.removeAll(declared);
     assertEquals(Set.of(), unknown, "failures that name a CHECK constraint the DDL does not declare: the test reads the DDL or the message wrongly");
-    assertTrue(declared.size() >= 58, "the schema has fifty-eight CHECK constraints; this test found " + declared.size());
+    assertTrue(declared.size() >= 60, "the schema has sixty CHECK constraints; this test found " + declared.size());
   }
 
   // ------------------------------------------------------------------------------------------------ triggers

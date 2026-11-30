@@ -49,8 +49,8 @@ import io.github.metavacua.rule11.shared.Statement;
  * The way out: the rows of the store that hold a paper in the state it is in. It does not check the paper, since a paper that exists has passed the
  * constructors of the model. It checks what the store cannot hold and refuses it with {@link UnstorablePaperException}, because the store never changes a
  * paper to make it fit: an authority or an item of evidence that two parts of the paper give different content under one id (the store has one row per id),
- * the same authority or item cited twice by one warrant or contention, the same link twice, a detail that states the store's sentinel, a regime the catalogue
- * does not know or whose safe harbor is not a number of days, a date outside the years 0000 to 9999.
+ * the same authority or item cited twice by one warrant or contention, the same link twice, a regime the catalogue does not know or whose safe harbor is not
+ * a number of days, a date outside the years 0000 to 9999.
  *
  * <p>Every switch over a sealed type of the model is exhaustive and has no {@code default}.
  */
@@ -155,12 +155,12 @@ public final class PaperToRows {
         }
       }
 
-      String denialsStatement;
+      Optional<String> denialsStatement;
       switch (body.denials()) {
-        case Denials.None none -> denialsStatement = "";
-        case Denials.NoneStated stated -> denialsStatement = stated.statement().text();
+        case Denials.None none -> denialsStatement = Optional.empty();
+        case Denials.NoneStated stated -> denialsStatement = Optional.of(stated.statement().text());
         case Denials.Some some -> {
-          denialsStatement = "";
+          denialsStatement = Optional.empty();
           for (Denial denial : some.denials()) denial(denial);
         }
       }
@@ -170,7 +170,7 @@ public final class PaperToRows {
       for (SupportsLink link : body.links()) link(link);
 
       PaperRow row = new PaperRow(paperId, regimeId(paper.regime()), header.category().name(), header.title().text(), header.court().name(),
-          header.matter().text(), header.proponent().text(), date("paper.doc_date", header.date()), "", body.purpose().text().text(), denialsStatement,
+          header.matter().text(), header.proponent().text(), date("paper.doc_date", header.date()), body.purpose().text().text(), denialsStatement,
           verification, state);
       return new PaperRows(row, signers, signature, affidavit, List.copyOf(authorities.values()), List.copyOf(evidence.values()), legal, warrants,
           warrantAuthorities, facts, factEvidence, identifications, edges, denials, denialEvidence, denialIdentifications);
@@ -193,7 +193,7 @@ public final class PaperToRows {
 
     private void legal(LegalContention contention) {
       String id = contention.id().value();
-      legal.add(new LegalContentionRow(id, paperId, contention.number(), contention.kind().name(), contention.heading().map(Statement::text).orElse(""),
+      legal.add(new LegalContentionRow(id, paperId, contention.number(), contention.kind().name(), contention.heading().map(Statement::text),
           contention.text().text()));
       for (Warrant warrant : contention.warrants()) {
         long number = ++warrantNumber;
@@ -236,33 +236,31 @@ public final class PaperToRows {
       switch (fact.support()) {
         case Evidenced evidenced -> {
           factEvidence.addAll(links("the factual contention " + id, evidenced.evidence(), (evidenceId, derivation) -> new FactEvidenceRow(id, evidenceId, derivation)));
-          for (Identification identification : evidenced.furtherIdentified()) identifications.add(identification(id, identification, "", ""));
+          for (Identification identification : evidenced.furtherIdentified()) identifications.add(identification(id, identification, Optional.empty(), Optional.empty()));
         }
         case Anticipated anticipated -> {
           Optional<SourceRef> source = anticipated.source();
-          String label = source.map(SourceRef::label).orElse("");
-          String href = source.flatMap(SourceRef::href).orElse("");
-          if (source.flatMap(SourceRef::href).isPresent() && href.isEmpty())
-            throw new UnstorablePaperException("the source of the factual contention " + id + " has an empty link, which the store cannot tell from none");
+          Optional<String> label = source.map(SourceRef::label);
+          Optional<String> href = source.flatMap(SourceRef::href);
           for (Identification identification : anticipated.identifications()) identifications.add(identification(id, identification, label, href));
         }
       }
     }
 
-    private IdentificationRow identification(String factId, Identification identification, String sourceRef, String sourceHref) {
-      return new IdentificationRow(0, factId, identification.what().text(), StoredDetail.write("identification.why_likely", identification.whyLikely()),
-          StoredDetail.write("identification.plan", identification.plan()), sourceRef, sourceHref);
+    private IdentificationRow identification(String factId, Identification identification, Optional<String> sourceRef, Optional<String> sourceHref) {
+      return new IdentificationRow(0, factId, identification.what().text(), identification.whyLikely().map(Statement::text), identification.plan().map(Statement::text),
+          sourceRef, sourceHref);
     }
 
     /** The rows for the items of evidence that a contention or a denial cites, each made from the id of the item and the derivation that the link states. */
-    private <R> List<R> links(String where, List<EvidenceLink> cited, BiFunction<String, String, R> row) {
+    private <R> List<R> links(String where, List<EvidenceLink> cited, BiFunction<String, Optional<String>, R> row) {
       Set<String> seen = new HashSet<>();
       List<R> out = new ArrayList<>();
       for (EvidenceLink link : cited) {
         EvidenceRow item = evidence(link.item());
         if (!seen.add(item.id()))
           throw new UnstorablePaperException(where + " cites the evidence " + item.id() + " twice, and the store holds each item of evidence of a contention once");
-        out.add(row.apply(item.id(), link.derivation().map(Statement::text).orElse("")));
+        out.add(row.apply(item.id(), link.derivation().map(Statement::text)));
       }
       return out;
     }

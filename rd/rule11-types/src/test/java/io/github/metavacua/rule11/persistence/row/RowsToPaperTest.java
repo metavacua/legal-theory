@@ -18,7 +18,6 @@ import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
 import io.github.metavacua.rule11.domain.TestRegimes;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
@@ -90,28 +89,27 @@ class RowsToPaperTest {
   }
 
   @Test
-  void theNoteOfProvenanceAndTheTopicsAreNotInTheModelAndAreIgnored() {
+  void theTopicsAreNotInTheModelYetAndAreIgnored() {
     RowsEdit edit = unsigned();
-    edit.paper = with(edit.paper, "provenanceNote", "Drafted at the author's direction.");
     change(edit.facts, 0, row -> with(row, "topic", "restraint"));
     assertEquals(PersistenceFixtures.unsigned("RA"), toPaper.paper(edit.rows()));
   }
 
-  // ------------------------------------------------------------------------------------------------ the sentinel
+  // ------------------------------------------------------------------------------------------------ what is absent is absent
 
   @Test
-  void theSentinelIsADetailThatIsNotStatedAndAnyOtherTextIsStated() {
+  void aDetailThatTheRowsDoNotHaveIsAbsentAndAnyTextIsStatedAndNoTextIsASentinel() {
     RowsEdit edit = unsigned();
     // the second identification of the second contention is the one the fixture states nothing for
     IdentificationRow stated = edit.identifications.stream().filter(r -> r.factId().equals("RA-F2") && r.what().equals("the fixture log")).findFirst().orElseThrow();
-    assertEquals(StoredDetail.NOT_STATED, stated.whyLikely());
-    assertEquals(StoredDetail.NOT_STATED, stated.plan());
+    assertEquals(Optional.empty(), stated.whyLikely());
+    assertEquals(Optional.empty(), stated.plan());
 
-    change(edit.identifications, edit.identifications.indexOf(stated), row -> with(with(row, "whyLikely", "because it was seen"), "plan", StoredDetail.NOT_STATED));
+    change(edit.identifications, edit.identifications.indexOf(stated), row -> with(with(row, "whyLikely", Optional.of("because it was seen")), "plan", Optional.of("not stated in the source")));
     Anticipated anticipated = (Anticipated) toPaper.paper(edit.rows()).body().facts().get(1).support();
     var identification = anticipated.identifications().get(1);
-    assertEquals(new Detail.Stated(io.github.metavacua.rule11.shared.Statement.of("because it was seen")), identification.whyLikely());
-    assertEquals(new Detail.NotStated(), identification.plan());
+    assertEquals(Optional.of(io.github.metavacua.rule11.shared.Statement.of("because it was seen")), identification.whyLikely());
+    assertEquals(Optional.of(io.github.metavacua.rule11.shared.Statement.of("not stated in the source")), identification.plan(), "those words are a statement like any other");
   }
 
   @Test
@@ -198,7 +196,7 @@ class RowsToPaperTest {
 
   @Test
   void aPaperThatStatesThatItDeniesNothingAndListsDenialsIsRefused() {
-    refusedUnsigned(e -> e.paper = with(e.paper, "denialsStatement", "This paper denies nothing."), "states that it denies nothing and also lists denials");
+    refusedUnsigned(e -> e.paper = with(e.paper, "denialsStatement", Optional.of("This paper denies nothing.")), "states that it denies nothing and also lists denials");
   }
 
   // ------------------------------------------------------------------------------------------------ Rule 11(b): at least one, exactly one
@@ -248,25 +246,25 @@ class RowsToPaperTest {
 
   @Test
   void aDenialBasedOnBeliefThatCitesEvidenceAsWellIsRefused() {
-    refusedUnsigned(e -> e.denialEvidence.add(new DenialEvidenceRow("RA-D2", "EV-PF1", "")), "cites evidence as well");
+    refusedUnsigned(e -> e.denialEvidence.add(new DenialEvidenceRow("RA-D2", "EV-PF1", Optional.empty())), "cites evidence as well");
   }
 
   // ------------------------------------------------------------------------------------------------ the model has one source for an anticipated contention
 
   @Test
   void identificationRowsOfOneContentionThatNameDifferentSourcesAreRefused() {
-    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F2", 1), r -> with(r, "sourceRef", "position 7")), "its identifications name different sources");
-    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F2", 1), r -> with(r, "sourceHref", "evidence/other.md")), "its identifications name different sources");
+    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F2", 1), r -> with(r, "sourceRef", Optional.of("position 7"))), "its identifications name different sources");
+    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F2", 1), r -> with(r, "sourceHref", Optional.of("evidence/other.md"))), "its identifications name different sources");
   }
 
   @Test
   void aSourceForTheIdentificationOfAContentionThatHasEvidenceIsRefusedNotDropped() {
-    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F1", 0), r -> with(r, "sourceRef", "position 6")), "the model keeps a source for a contention that is only identified");
+    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F1", 0), r -> with(r, "sourceRef", Optional.of("position 6"))), "the model keeps a source for a contention that is only identified");
   }
 
   @Test
   void aLinkWithoutTheLabelOfItsSourceIsRefused() {
-    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F3", 0), r -> with(r, "sourceHref", "evidence/x.md")), "have a link and no source");
+    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F3", 0), r -> with(r, "sourceHref", Optional.of("evidence/x.md"))), "have a link and no source");
   }
 
   private static int indexOfFact(RowsEdit edit, String factId, int nth) {
@@ -312,7 +310,7 @@ class RowsToPaperTest {
   @Test
   void blankTextIsRefusedWithTheColumnItIsIn() {
     refusedUnsigned(e -> change(e.legal, 0, r -> with(r, "text", "   ")), "legal_contention.text");
-    refusedUnsigned(e -> change(e.legal, 0, r -> with(r, "heading", "  ")), "legal_contention.heading");
+    refusedUnsigned(e -> change(e.legal, 0, r -> with(r, "heading", Optional.of("  "))), "legal_contention.heading");
     refusedUnsigned(e -> change(e.facts, 0, r -> with(r, "text", "")), "factual_contention.text");
     refusedUnsigned(e -> e.paper = with(e.paper, "title", " "), "paper.title");
     refusedUnsigned(e -> change(e.denials, 0, r -> with(r, "denies", " ")), "denial.denies");

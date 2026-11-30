@@ -35,7 +35,7 @@ class PaperToRowsTest {
     assertEquals(List.of("ATTORNEY_OF_RECORD", "UNREPRESENTED_PARTY"), rows.signers().stream().map(SignerRow::kind).toList());
     assertEquals("2000-01-03", rows.signature().orElseThrow().signedOn());
     assertEquals("FRCP 11", rows.paper().regimeId());
-    assertEquals("This fixture denies no factual contention.", rows.paper().denialsStatement());
+    assertEquals(Optional.of("This fixture denies no factual contention."), rows.paper().denialsStatement());
     assertEquals(List.of(), rows.denials());
   }
 
@@ -47,26 +47,25 @@ class PaperToRowsTest {
     assertEquals(List.of(), rows.signers());
     assertEquals("VERIFIED", rows.paper().verification());
     assertEquals("A. Declarant (a placeholder)", rows.affidavit().orElseThrow().declarant());
-    assertEquals("", rows.paper().denialsStatement());
+    assertEquals(Optional.empty(), rows.paper().denialsStatement());
     assertEquals(List.of("WARRANTED_ON_EVIDENCE", "BELIEF_OR_LACK_OF_INFORMATION"), rows.denials().stream().map(DenialRow::basis).toList());
   }
 
   @Test
-  void theNoteOfProvenanceAndTheTopicsAreWrittenEmpty() {
+  void theTopicsAreWrittenEmpty() {
     PaperRows rows = toRows.paper(PersistenceFixtures.unsigned("WN"));
-    assertEquals("", rows.paper().provenanceNote());
     assertEquals(Set.of(""), Set.copyOf(rows.facts().stream().map(FactualContentionRow::topic).toList()));
   }
 
   @Test
-  void aDetailThatIsNotStatedIsWrittenAsTheSentinelAndAStatedOneAsItIs() {
+  void aDetailThatIsNotStatedIsAbsentAndAStatedOneIsItsText() {
     PaperRows rows = toRows.paper(PersistenceFixtures.unsigned("WD"));
     IdentificationRow log = rows.identifications().stream().filter(i -> i.what().equals("the fixture log")).findFirst().orElseThrow();
-    assertEquals("not stated in the source", log.whyLikely());
-    assertEquals("not stated in the source", log.plan());
+    assertEquals(Optional.empty(), log.whyLikely());
+    assertEquals(Optional.empty(), log.plan());
     IdentificationRow report = rows.identifications().stream().filter(i -> i.what().equals("the fixture report")).findFirst().orElseThrow();
-    assertEquals("an expert is retained", report.whyLikely());
-    assertEquals("a report is requested", report.plan());
+    assertEquals(Optional.of("an expert is retained"), report.whyLikely());
+    assertEquals(Optional.of("a report is requested"), report.plan());
     DenialIdentificationRow belief = rows.denialIdentifications().get(0);
     assertEquals("the fixture cannot know the second allegation", belief.what());
   }
@@ -77,13 +76,13 @@ class PaperToRowsTest {
     List<IdentificationRow> anticipated = rows.identifications().stream().filter(i -> i.factId().equals("WA-F2")).toList();
     assertEquals(2, anticipated.size());
     for (IdentificationRow row : anticipated) {
-      assertEquals("position 6", row.sourceRef());
-      assertEquals("evidence/fixture.md", row.sourceHref());
+      assertEquals(Optional.of("position 6"), row.sourceRef());
+      assertEquals(Optional.of("evidence/fixture.md"), row.sourceHref());
     }
     assertEquals(2, rows.identifications().stream().filter(i -> !i.factId().equals("WA-F2")).count(), "the evidenced contention has one, and the other anticipated contention one");
     for (IdentificationRow row : rows.identifications().stream().filter(i -> !i.factId().equals("WA-F2")).toList()) {
-      assertEquals("", row.sourceRef());
-      assertEquals("", row.sourceHref());
+      assertEquals(Optional.empty(), row.sourceRef());
+      assertEquals(Optional.empty(), row.sourceHref());
     }
   }
 
@@ -92,8 +91,9 @@ class PaperToRowsTest {
     PaperRows rows = toRows.paper(PersistenceFixtures.unsigned("WA"));
     assertEquals(2, rows.evidence().size());
     assertEquals(2, rows.authorities().size());
-    assertEquals(List.of("", "SELECT 1 (a placeholder query)"), rows.factEvidence().stream().map(FactEvidenceRow::derivation).toList());
-    assertEquals(List.of("", ""), rows.denialEvidence().stream().map(DenialEvidenceRow::derivation).toList());
+    assertEquals(List.of(Optional.empty(), Optional.of("SELECT 1 (a placeholder query)")), rows.factEvidence().stream().map(FactEvidenceRow::derivation).toList());
+    assertEquals(List.of(Optional.empty(), Optional.empty()), rows.denialEvidence().stream().map(DenialEvidenceRow::derivation).toList());
+    assertEquals(List.of(Optional.empty(), Optional.of("table responses")), rows.evidence().stream().map(EvidenceRow::locator).toList());
     assertEquals(Optional.of("a".repeat(64)), rows.evidence().get(1).sha256());
     assertEquals(1, rows.evidence().get(1).heldInRepository());
     assertEquals(0, rows.evidence().get(0).heldInRepository());

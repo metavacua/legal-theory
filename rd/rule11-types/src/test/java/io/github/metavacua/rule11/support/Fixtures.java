@@ -12,7 +12,6 @@ import io.github.metavacua.rule11.domain.denial.DenialId;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.factual.EvidenceId;
 import io.github.metavacua.rule11.domain.factual.EvidenceItem;
 import io.github.metavacua.rule11.domain.factual.EvidenceKind;
@@ -64,9 +63,9 @@ public final class Fixtures {
 
   public static final Authority STATUTE = new Authority(new AuthorityId("AU-FX1"), AuthorityKind.STATUTE, "Fixture Code section 1 (a placeholder)", Optional.empty());
   public static final Authority CASE = new Authority(new AuthorityId("AU-FX2"), AuthorityKind.CASE, "Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)", Optional.of("https://example.invalid/fixture-v-fixture"));
-  public static final EvidenceItem PAGE = new EvidenceItem(new EvidenceId("EV-FX1"), EvidenceKind.WEB_PAGE, s("the fixture web page"), "https://example.invalid/page", "",
+  public static final EvidenceItem PAGE = new EvidenceItem(new EvidenceId("EV-FX1"), EvidenceKind.WEB_PAGE, s("the fixture web page"), "https://example.invalid/page", Optional.empty(),
       Optional.of(LocalDate.of(2000, 1, 2)), Optional.empty(), false);
-  public static final EvidenceItem EXCERPTS = new EvidenceItem(new EvidenceId("EV-FX2"), EvidenceKind.DOCUMENT_EXCERPTS, s("the fixture excerpts"), "https://example.invalid/excerpts", "",
+  public static final EvidenceItem EXCERPTS = new EvidenceItem(new EvidenceId("EV-FX2"), EvidenceKind.DOCUMENT_EXCERPTS, s("the fixture excerpts"), "https://example.invalid/excerpts", Optional.empty(),
       Optional.empty(), Optional.of(new Sha256("f".repeat(64))), false);
 
   /** An answer with a verification, two legal contentions, three factual contentions and two denials. */
@@ -81,10 +80,10 @@ public final class Fixtures {
 
     FactualContention f1 = new FactualContention(new FactId("FX-F1"), 1, s("The fixture fact is a fact that exists only to be typed."),
         new Evidenced(List.of(EvidenceLink.of(PAGE), EvidenceLink.of(EXCERPTS)),
-            List.of(new Identification(s("the fixture transcript"), new Detail.Stated(s("the fixture witness is available")), new Detail.Stated(s("a fixture deposition"))))));
+            List.of(new Identification(s("the fixture transcript"), Optional.of(s("the fixture witness is available")), Optional.of(s("a fixture deposition"))))));
     FactualContention f2 = new FactualContention(new FactId("FX-F2"), 2, s("The fixture expectation is expected to have support."),
         new Anticipated(List.of(
-            new Identification(s("the fixture report"), new Detail.Stated(s("the fixture expert has been retained")), new Detail.Stated(s("a fixture report is requested"))),
+            new Identification(s("the fixture report"), Optional.of(s("the fixture expert has been retained")), Optional.of(s("a fixture report is requested"))),
             Identification.of(s("the fixture log"))), Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))));
     FactualContention f3 = new FactualContention(new FactId("FX-F3"), 3, s("That the fixture states its own identification."),
         new Anticipated(List.of(Identification.of(s("That the fixture states its own identification"))), Optional.empty()));
@@ -113,7 +112,7 @@ public final class Fixtures {
 
   /** The smallest paper, with one factual contention whose one item of evidence is at this source, whatever characters it holds: the link of a datum. */
   public static UnsignedPaper<Frcp11> withEvidenceAt(String source) {
-    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-FX3"), EvidenceKind.WEB_PAGE, s("the fixture item"), source, "", Optional.empty(), Optional.empty(), false);
+    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-FX3"), EvidenceKind.WEB_PAGE, s("the fixture item"), source, Optional.empty(), Optional.empty(), Optional.empty(), false);
     FactualContention fact = new FactualContention(new FactId("FX-F4"), 1, s("The fixture fact is a fact that exists only to be typed."), new Evidenced(List.of(EvidenceLink.of(item)), List.of()));
     Body body = new Body(new PurposeStatement(s("This paper is a test fixture.")), List.of(), List.of(fact), new Denials.None(), List.of(), new NotRequired());
     return UnsignedPaper.draft(new Frcp11(), smallest().header(), body);

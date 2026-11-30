@@ -3,11 +3,9 @@
 -- constraint cannot express (a non-empty list, exactly one of several alternatives). A well-formed database has an empty v_violation.
 --
 -- Conventions that tools/lift.py and the adapter persistence.sqlite rely on:
---  * a text column that may be absent holds '' for absent and never blank text (heading, derivation, locator, source_ref, source_href,
---    denials_statement); a date, a digest or a URL that may be absent is NULL;
+--  * a value that may be absent is NULL, and a text column that may be absent holds NULL or text that is not blank (CHECK (x IS NULL OR
+--    length(trim(x)) > 0)); no column holds the empty string or a sentinel text for absent, and the model holds an absent value as Optional;
 --  * rows that have an order are read in the order of their rowid, which is the order they were inserted in;
---  * 'not stated in the source' in why_likely and plan is the database's sentinel for a detail that the signer did not state
---    (Detail.NotStated in the model): at the boundary it is not text;
 --  * the discriminator columns (state, verification, kind, basis, mode) hold the names of the alternatives of the model, one of
 --    its records or enum constants each. An alternative is a record, so the columns that belong to one alternative only are NULL
 --    for the others, and a row set that does not have exactly one alternative's rows is reported by a view.
@@ -43,11 +41,10 @@ CREATE TABLE paper (                                         -- [a.s1.paper; b.l
   matter            TEXT NOT NULL CHECK (length(trim(matter)) > 0),
   proponent         TEXT NOT NULL CHECK (length(trim(proponent)) > 0),
   doc_date          TEXT NOT NULL CHECK (date(doc_date) IS doc_date),
-  provenance_note   TEXT NOT NULL DEFAULT '',                               -- not in the model: ignored on load, written empty
   purpose_text      TEXT NOT NULL CHECK (length(trim(purpose_text)) > 0),   -- [b.1.purpose] the signer's declared purpose
-  denials_statement TEXT NOT NULL DEFAULT '' CHECK (denials_statement = '' OR length(trim(denials_statement)) > 0),
-                                                                            -- [b.4.denials] non-empty: the paper states that it denies none (Denials.NoneStated);
-                                                                            -- empty with no denial rows: it says nothing about denials (Denials.None);
+  denials_statement TEXT CHECK (denials_statement IS NULL OR length(trim(denials_statement)) > 0),
+                                                                            -- [b.4.denials] not NULL: the paper states that it denies none (Denials.NoneStated);
+                                                                            -- NULL with no denial rows: it says nothing about denials (Denials.None);
                                                                             -- denial rows: Denials.Some (a statement and rows together are reported by a view)
   verification      TEXT NOT NULL DEFAULT 'NOT_REQUIRED' CHECK (verification IN ('NOT_REQUIRED', 'VERIFIED')),  -- [a.s3] VERIFIED has an affidavit row
   state             TEXT NOT NULL CHECK (state IN ('UNSIGNED', 'SIGNED'))   -- [a.s4.unsigned; a.s1.signed] SIGNED has a signature row and a signer row
@@ -91,7 +88,7 @@ CREATE TABLE evidence (                                      -- [b.3.support] on
   kind               TEXT NOT NULL CHECK (kind IN ('WEB_PAGE', 'DOCUMENT_EXCERPTS', 'RECORD_ARCHIVE', 'COMPILED_FINDINGS', 'AUTHOR_POSITION', 'SECONDARY_STATEMENT')),
   description        TEXT NOT NULL CHECK (length(trim(description)) > 0),
   source             TEXT NOT NULL CHECK (length(trim(source)) > 0),
-  locator            TEXT NOT NULL DEFAULT '',
+  locator            TEXT CHECK (locator IS NULL OR length(trim(locator)) > 0),
   retrieved          TEXT CHECK (retrieved IS NULL OR date(retrieved) IS retrieved),
   sha256             TEXT CHECK (sha256 IS NULL OR (length(sha256) = 64 AND sha256 NOT GLOB '*[^0-9a-f]*')),
   held_in_repository INTEGER NOT NULL CHECK (held_in_repository IN (0, 1))
@@ -102,7 +99,7 @@ CREATE TABLE legal_contention (                              -- [b.2.contentions
   paper_id TEXT NOT NULL REFERENCES paper (id),
   seq      INTEGER NOT NULL CHECK (typeof(seq) = 'integer' AND seq >= 1),
   kind     TEXT NOT NULL CHECK (kind IN ('CLAIM', 'DEFENSE', 'OTHER')),
-  heading  TEXT NOT NULL DEFAULT '' CHECK (heading = '' OR length(trim(heading)) > 0),
+  heading  TEXT CHECK (heading IS NULL OR length(trim(heading)) > 0),
   text     TEXT NOT NULL CHECK (length(trim(text)) > 0),
   UNIQUE (paper_id, seq)
 );
@@ -132,18 +129,18 @@ CREATE TABLE factual_contention (                            -- [b.3.contentions
 CREATE TABLE fact_evidence (                                 -- Evidenced: at least one row per supported contention (see views)
   fact_id     TEXT NOT NULL REFERENCES factual_contention (id),
   evidence_id TEXT NOT NULL REFERENCES evidence (id),
-  derivation  TEXT NOT NULL DEFAULT '' CHECK (derivation = '' OR length(trim(derivation)) > 0),
+  derivation  TEXT CHECK (derivation IS NULL OR length(trim(derivation)) > 0),
   PRIMARY KEY (fact_id, evidence_id)
 );
 CREATE TABLE identification (                                -- [b.3.identified; b.3.anticipated] 'specifically so identified'
   id         INTEGER PRIMARY KEY,
   fact_id    TEXT NOT NULL REFERENCES factual_contention (id),
   what       TEXT NOT NULL CHECK (length(trim(what)) > 0),
-  why_likely TEXT NOT NULL CHECK (length(trim(why_likely)) > 0),   -- 'not stated in the source' is the sentinel of Detail.NotStated
-  plan       TEXT NOT NULL CHECK (length(trim(plan)) > 0),         -- 'not stated in the source' is the sentinel of Detail.NotStated
-  source_ref  TEXT NOT NULL DEFAULT '' CHECK (source_ref = '' OR length(trim(source_ref)) > 0),
-  source_href TEXT NOT NULL DEFAULT '',
-  CHECK (source_href = '' OR source_ref <> '')                     -- a link needs the label of the source it links to
+  why_likely  TEXT CHECK (why_likely IS NULL OR length(trim(why_likely)) > 0),     -- NULL: the signer does not state it (Identification.whyLikely is empty)
+  plan        TEXT CHECK (plan IS NULL OR length(trim(plan)) > 0),                 -- NULL: the signer does not state it (Identification.plan is empty)
+  source_ref  TEXT CHECK (source_ref IS NULL OR length(trim(source_ref)) > 0),
+  source_href TEXT CHECK (source_href IS NULL OR length(trim(source_href)) > 0),
+  CHECK (source_href IS NULL OR source_ref IS NOT NULL)            -- a link needs the label of the source it links to
 );
 CREATE TABLE supports_edge (                                 -- a model link, not from the rule text
   legal_id TEXT NOT NULL REFERENCES legal_contention (id),
@@ -168,7 +165,7 @@ CREATE TABLE denial (                                        -- [b.4.denials] th
 CREATE TABLE denial_evidence (                               -- [b.4.warranted] WARRANTED_ON_EVIDENCE: at least one row per denial (see views)
   denial_id   TEXT NOT NULL REFERENCES denial (id),
   evidence_id TEXT NOT NULL REFERENCES evidence (id),
-  derivation  TEXT NOT NULL DEFAULT '' CHECK (derivation = '' OR length(trim(derivation)) > 0),
+  derivation  TEXT CHECK (derivation IS NULL OR length(trim(derivation)) > 0),
   PRIMARY KEY (denial_id, evidence_id)
 );
 CREATE TABLE denial_identification (                         -- [b.4.identified; b.4.belief] BELIEF_OR_LACK_OF_INFORMATION: exactly one row per denial (see views)
@@ -193,14 +190,13 @@ SELECT f.id AS object FROM factual_contention f
 WHERE NOT EXISTS (SELECT 1 FROM fact_evidence e WHERE e.fact_id = f.id)
   AND NOT EXISTS (SELECT 1 FROM identification i WHERE i.fact_id = f.id);
 
-CREATE VIEW v_source_disagreement AS                         -- the model has one source reference per anticipated fact: its identification rows must agree
-SELECT i.fact_id AS object FROM identification i
-GROUP BY i.fact_id
-HAVING count(DISTINCT i.source_ref) > 1 OR count(DISTINCT i.source_href) > 1;
+CREATE VIEW v_source_disagreement AS                         -- the model has one source reference per anticipated fact: its identification rows must agree (NULL agrees with NULL only)
+SELECT DISTINCT a.fact_id AS object FROM identification a
+JOIN identification b ON b.fact_id = a.fact_id AND (a.source_ref IS NOT b.source_ref OR a.source_href IS NOT b.source_href);
 
 CREATE VIEW v_evidenced_identification_with_source AS        -- the model keeps a source reference for an anticipated fact only
 SELECT DISTINCT i.fact_id AS object FROM identification i
-WHERE (i.source_ref <> '' OR i.source_href <> '')
+WHERE (i.source_ref IS NOT NULL OR i.source_href IS NOT NULL)
   AND EXISTS (SELECT 1 FROM fact_evidence e WHERE e.fact_id = i.fact_id);
 
 CREATE VIEW v_warranted_denial_without_evidence AS           -- (b)(4): 'warranted on the evidence' needs at least one item of evidence
@@ -218,7 +214,7 @@ WHERE (d.basis = 'WARRANTED_ON_EVIDENCE' AND EXISTS (SELECT 1 FROM denial_identi
 
 CREATE VIEW v_denials_ambiguous AS                           -- (b)(4): a paper states that it denies none, or lists denials: not both
 SELECT p.id AS object FROM paper p
-WHERE p.denials_statement <> '' AND EXISTS (SELECT 1 FROM denial d WHERE d.paper_id = p.id);
+WHERE p.denials_statement IS NOT NULL AND EXISTS (SELECT 1 FROM denial d WHERE d.paper_id = p.id);
 
 CREATE VIEW v_signed_without_signature AS                    -- (a): a signed paper has a signature and at least one signer
 SELECT p.id AS object FROM paper p

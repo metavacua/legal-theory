@@ -80,7 +80,7 @@ class CorruptDatabaseTest {
   @Test
   void aReferenceToARowThatIsNotThereIsRefusedNotSkipped() throws SQLException {
     TestStore store = base.copyIn(shared);
-    withoutConstraints(store, "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-NOPE', '')");
+    withoutConstraints(store, "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-NOPE', NULL)");
     assertTrue(refusedLoading(store, "U1").getMessage().contains("the evidence 'EV-NOPE', which the store does not have"));
   }
 

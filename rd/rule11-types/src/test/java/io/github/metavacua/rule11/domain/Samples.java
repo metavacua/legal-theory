@@ -70,7 +70,7 @@ public final class Samples {
   public static EvidenceItem evidence(String id, String description) { return evidence(id, description, Optional.empty(), Optional.empty()); }
 
   public static EvidenceItem evidence(String id, String description, Optional<LocalDate> retrieved, Optional<Sha256> digest) {
-    return new EvidenceItem(new EvidenceId(id), EvidenceKind.WEB_PAGE, s(description), "https://example.invalid/" + id, "", retrieved, digest, false);
+    return new EvidenceItem(new EvidenceId(id), EvidenceKind.WEB_PAGE, s(description), "https://example.invalid/" + id, Optional.empty(), retrieved, digest, false);
   }
 
   public static Evidenced evidenced(EvidenceItem... items) {

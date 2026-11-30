@@ -41,7 +41,7 @@ import io.github.metavacua.rule11.persistence.row.WarrantRow;
  */
 final class SelectRows {
 
-  private static final String PAPER = "SELECT id, regime_id, category, title, court, matter, proponent, doc_date, provenance_note, purpose_text, "
+  private static final String PAPER = "SELECT id, regime_id, category, title, court, matter, proponent, doc_date, purpose_text, "
       + "denials_statement, verification, state FROM paper WHERE id = ?";
   private static final String SIGNERS = "SELECT id, paper_id, kind, name, address, email, telephone FROM signer WHERE paper_id = ? ORDER BY id";
   private static final String SIGNATURE = "SELECT paper_id, signed_on, content_sha256 FROM signature WHERE paper_id = ?";
@@ -194,7 +194,7 @@ final class SelectRows {
 
   private static PaperRow paperRow(ResultSet r) throws SQLException {
     return new PaperRow(r.getString("id"), r.getString("regime_id"), r.getString("category"), r.getString("title"), r.getString("court"), r.getString("matter"),
-        r.getString("proponent"), r.getString("doc_date"), r.getString("provenance_note"), r.getString("purpose_text"), r.getString("denials_statement"),
+        r.getString("proponent"), r.getString("doc_date"), r.getString("purpose_text"), Optional.ofNullable(r.getString("denials_statement")),
         r.getString("verification"), r.getString("state"));
   }
 
@@ -216,12 +216,13 @@ final class SelectRows {
   }
 
   private static EvidenceRow evidenceRow(ResultSet r) throws SQLException {
-    return new EvidenceRow(r.getString("id"), r.getString("kind"), r.getString("description"), r.getString("source"), r.getString("locator"),
+    return new EvidenceRow(r.getString("id"), r.getString("kind"), r.getString("description"), r.getString("source"), Optional.ofNullable(r.getString("locator")),
         Optional.ofNullable(r.getString("retrieved")), Optional.ofNullable(r.getString("sha256")), r.getInt("held_in_repository"));
   }
 
   private static LegalContentionRow legalRow(ResultSet r) throws SQLException {
-    return new LegalContentionRow(r.getString("id"), r.getString("paper_id"), r.getInt("seq"), r.getString("kind"), r.getString("heading"), r.getString("text"));
+    return new LegalContentionRow(r.getString("id"), r.getString("paper_id"), r.getInt("seq"), r.getString("kind"), Optional.ofNullable(r.getString("heading")),
+        r.getString("text"));
   }
 
   private static WarrantRow warrantRow(ResultSet r) throws SQLException {
@@ -238,12 +239,12 @@ final class SelectRows {
   }
 
   private static FactEvidenceRow factEvidenceRow(ResultSet r) throws SQLException {
-    return new FactEvidenceRow(r.getString("fact_id"), r.getString("evidence_id"), r.getString("derivation"));
+    return new FactEvidenceRow(r.getString("fact_id"), r.getString("evidence_id"), Optional.ofNullable(r.getString("derivation")));
   }
 
   private static IdentificationRow identificationRow(ResultSet r) throws SQLException {
-    return new IdentificationRow(r.getLong("id"), r.getString("fact_id"), r.getString("what"), r.getString("why_likely"), r.getString("plan"),
-        r.getString("source_ref"), r.getString("source_href"));
+    return new IdentificationRow(r.getLong("id"), r.getString("fact_id"), r.getString("what"), Optional.ofNullable(r.getString("why_likely")),
+        Optional.ofNullable(r.getString("plan")), Optional.ofNullable(r.getString("source_ref")), Optional.ofNullable(r.getString("source_href")));
   }
 
   private static SupportsEdgeRow edgeRow(ResultSet r) throws SQLException {
@@ -255,7 +256,7 @@ final class SelectRows {
   }
 
   private static DenialEvidenceRow denialEvidenceRow(ResultSet r) throws SQLException {
-    return new DenialEvidenceRow(r.getString("denial_id"), r.getString("evidence_id"), r.getString("derivation"));
+    return new DenialEvidenceRow(r.getString("denial_id"), r.getString("evidence_id"), Optional.ofNullable(r.getString("derivation")));
   }
 
   private static DenialIdentificationRow denialIdentificationRow(ResultSet r) throws SQLException {

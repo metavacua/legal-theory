@@ -53,7 +53,7 @@ class SchemaViewsTest {
       new Scenario("v_unwarranted_legal", "a legal contention loses its only warrant",
           "DELETE FROM warrant WHERE legal_contention_id = 'U1-L2'"),
       new Scenario("v_unwarranted_legal", "a legal contention is added with no warrant",
-          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('N1-L1', 'N1', 1, 'CLAIM', '', 'A claim with nothing to warrant it.')"),
+          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('N1-L1', 'N1', 1, 'CLAIM', NULL, 'A claim with nothing to warrant it.')"),
       new Scenario("v_existing_law_without_authority", "an existing-law warrant loses its authorities",
           "DELETE FROM warrant_authority WHERE warrant_id = (SELECT id FROM warrant WHERE legal_contention_id = 'U1-L1' AND kind = 'EXISTING_LAW')"),
       new Scenario("v_unsupported_fact", "a factual contention is added with neither evidence nor identification",
@@ -71,7 +71,7 @@ class SchemaViewsTest {
       new Scenario("v_belief_denial_without_identification", "a denial based on belief loses its identification",
           "DELETE FROM denial_identification WHERE denial_id = 'U1-D2'"),
       new Scenario("v_denial_with_both_bases", "a denial based on belief cites evidence as well",
-          "INSERT INTO denial_evidence (denial_id, evidence_id, derivation) VALUES ('U1-D2', 'EV-PF1', '')"),
+          "INSERT INTO denial_evidence (denial_id, evidence_id, derivation) VALUES ('U1-D2', 'EV-PF1', NULL)"),
       new Scenario("v_denial_with_both_bases", "a denial warranted on the evidence has an identification as well",
           "INSERT INTO denial_identification (denial_id, what) VALUES ('U1-D1', 'a thing')"),
       new Scenario("v_denials_ambiguous", "a paper that lists denials states that it denies nothing",
@@ -106,14 +106,14 @@ class SchemaViewsTest {
       new Scenario("-", "an evidenced contention loses its evidence and stays identified: it is anticipated now",
           "DELETE FROM fact_evidence WHERE fact_id = 'U1-F1'"),
       new Scenario("-", "an anticipated contention gains evidence and keeps its identification: it is evidenced and further identified",
-          "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-PF1', '')"),
+          "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-PF1', NULL)"),
       new Scenario("-", "every identification of a contention is given the same new source",
           "UPDATE identification SET source_ref = 'position 7', source_href = 'evidence/other.md' WHERE fact_id = 'U1-F2'"),
       new Scenario("-", "a contention with a warrant and a contention with evidence are added",
-          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('N1-L1', 'N1', 1, 'CLAIM', '', 'A claim.')",
+          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('N1-L1', 'N1', 1, 'CLAIM', NULL, 'A claim.')",
           "INSERT INTO warrant (legal_contention_id, kind, mode, argument) VALUES ('N1-L1', 'ARGUMENT', 'EXTEND', 'an argument')",
           "INSERT INTO factual_contention (id, paper_id, seq, topic, text) VALUES ('N1-F1', 'N1', 1, 'a topic', 'A fact.')",
-          "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('N1-F1', 'EV-PF1', '')"),
+          "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('N1-F1', 'EV-PF1', NULL)"),
       new Scenario("-", "a paper becomes verified together with its affidavit",
           "UPDATE paper SET verification = 'VERIFIED' WHERE id = 'N1'",
           "INSERT INTO affidavit (paper_id, declarant, text) VALUES ('N1', 'a declarant', 'a declaration')"),
@@ -122,8 +122,8 @@ class SchemaViewsTest {
           "DELETE FROM denial WHERE paper_id = 'U1'", "UPDATE paper SET denials_statement = 'This paper denies no factual contention.' WHERE id = 'U1'"),
       new Scenario("-", "a paper changes category within the scope of the rule",
           "UPDATE paper SET category = 'PLEADING' WHERE id = 'N1'"),
-      new Scenario("-", "a topic and a note of provenance are written",
-          "UPDATE factual_contention SET topic = 'restraint' WHERE id = 'U1-F1'", "UPDATE paper SET provenance_note = 'a note' WHERE id = 'U1'"));
+      new Scenario("-", "a topic is written",
+          "UPDATE factual_contention SET topic = 'restraint' WHERE id = 'U1-F1'"));
 
   private static List<String> reporting(TestStore store) throws SQLException {
     return store.violatingViews();

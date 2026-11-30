@@ -1,16 +1,18 @@
 package io.github.metavacua.rule11.persistence.row;
 
 import java.util.Objects;
+import java.util.Optional;
 
 /**
  * A row of the table {@code paper}: what identifies a paper (Rule 11(a), "every pleading, written motion, and other paper") and the columns that say which
  * alternatives it has ({@code state}, {@code verification}, {@code denials_statement}). A row mirrors its table and states no rule: {@link RowsToPaper} turns
  * it into the model through the model's constructors.
  *
- * @param provenanceNote not in the model: ignored on the way in, written empty on the way out
+ * @param denialsStatement the paper's statement that it denies no factual contention, if it makes one (Rule 11(b)(4)); absent when the paper lists denials or
+ *                         says nothing about them
  */
 public record PaperRow(String id, String regimeId, String category, String title, String court, String matter, String proponent, String docDate,
-                       String provenanceNote, String purposeText, String denialsStatement, String verification, String state) {
+                       String purposeText, Optional<String> denialsStatement, String verification, String state) {
 
   public PaperRow {
     Objects.requireNonNull(id, "id");
@@ -21,7 +23,6 @@ public record PaperRow(String id, String regimeId, String category, String title
     Objects.requireNonNull(matter, "matter");
     Objects.requireNonNull(proponent, "proponent");
     Objects.requireNonNull(docDate, "docDate");
-    Objects.requireNonNull(provenanceNote, "provenanceNote");
     Objects.requireNonNull(purposeText, "purposeText");
     Objects.requireNonNull(denialsStatement, "denialsStatement");
     Objects.requireNonNull(verification, "verification");

@@ -21,7 +21,6 @@ from lxml import etree
 
 XH = "http://www.w3.org/1999/xhtml"
 NS = {"h": XH}
-SENTINEL = "not stated in the source"
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 CATEGORY_WORDS = {"PLEADING": "Pleading", "WRITTEN_MOTION": "Written motion", "OTHER_PAPER": "Other paper"}
 
@@ -129,7 +128,7 @@ class Db:
 def expected_legal(db, c):
     cid = c["id"]
     heading = []
-    if c["heading"].strip():
+    if c["heading"] is not None:
         heading = [("content", f"{cid}/heading", c["heading"], None)]
     sentences = [("StatementSentence", [("content", f"{cid}/text", c["text"], None)])]
     for i, w in enumerate(db.warrants(cid), 1):
@@ -149,9 +148,9 @@ def identification_sentences(fid, text, rows):
         at = f"{fid}/identification[{j}]"
         if not states_already(text, r["what"]):
             out.append(("SpecificSentence", [("content", at + "/what", r["what"], None)]))
-        if r["why_likely"] != SENTINEL:
+        if r["why_likely"] is not None:
             out.append(("LikelySentence", [("content", at + "/why", r["why_likely"], None)]))
-        if r["plan"] != SENTINEL:
+        if r["plan"] is not None:
             out.append(("PlanSentence", [("content", at + "/plan", r["plan"], None)]))
     return out
 
@@ -166,10 +165,10 @@ def expected_fact(db, f):
         sentences += identification_sentences(fid, f["text"], ids)
         return "SupportedParagraph", f"{f['seq']}.", sentences
     sentences += identification_sentences(fid, f["text"], ids)
-    refs = {(r["source_ref"], r["source_href"]) for r in ids if r["source_ref"]}
+    refs = {(r["source_ref"], r["source_href"]) for r in ids if r["source_ref"] is not None}
     if len(refs) == 1:
         label, href = next(iter(refs))
-        sentences.append(("IdentifiedAtSentence", [("datum", f"{fid}/source", label, href or None)]))
+        sentences.append(("IdentifiedAtSentence", [("datum", f"{fid}/source", label, href)]))
     return "IdentifiedParagraph", f"{f['seq']}.", sentences
 
 
@@ -264,7 +263,7 @@ def check(doc_path, db_path, paper_id, subset):
     none = doc.paragraphs_in("b_4_none")
     if denial_rows:
         problems.append("the database has denial rows; this check does not yet compare them (extension point)")
-    elif p["denials_statement"].strip():
+    elif p["denials_statement"] is not None:
         compare(problems, "(b)(4) statement that there are no denials", [doc.sentences(x) for x in none], [[("StatementSentence", [("content", f"{owner}/denials", p["denials_statement"], None)])]])
     else:
         compare(problems, "(b)(4) says nothing about denials", len(none), 0)

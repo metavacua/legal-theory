@@ -9,13 +9,13 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.sql.SQLException;
 import java.util.List;
+import java.util.Optional;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
@@ -42,8 +42,10 @@ class RealDataTest {
     Path copy = dir.resolve("lifted.sqlite");
     Files.copy(DATA, copy);
     TestStore store = TestStore.at(copy);
-    assumeTrue(store.count("SELECT count(*) FROM sqlite_master WHERE type = 'table' AND name = 'affidavit'") == 1,
-        "data.sqlite was made by an earlier schema (it has no table affidavit); run tools/lift.py again to run this test");
+    // what lift.py made is a database of the schema that is on the class path now, or this test has nothing to say about it
+    String objects = "SELECT type, name, sql FROM sqlite_master ORDER BY type, name";
+    assumeTrue(store.rows(objects).equals(TestStore.in(dir).rows(objects)),
+        "data.sqlite was made by another schema than sql/schema.sql; run tools/lift.py again (run.sh does, in step 3) to run this test");
     return store;
   }
 
@@ -101,8 +103,8 @@ class RealDataTest {
     assertEquals(5, fifth.identifications().size());
     assertEquals("the evidence to be gathered", fifth.source().orElseThrow().label());
     for (var identification : fifth.identifications()) {
-      assertEquals(new Detail.NotStated(), identification.whyLikely());
-      assertEquals(new Detail.NotStated(), identification.plan());
+      assertEquals(Optional.empty(), identification.whyLikely());
+      assertEquals(Optional.empty(), identification.plan());
     }
     assertEquals(14, store.count("SELECT count(*) FROM supports_edge"));
   }
