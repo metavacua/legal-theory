@@ -13,6 +13,7 @@ import java.util.Optional;
 
 import io.github.metavacua.rule11.persistence.row.AffidavitRow;
 import io.github.metavacua.rule11.persistence.row.AuthorityRow;
+import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
 import io.github.metavacua.rule11.persistence.row.DenialEvidenceRow;
 import io.github.metavacua.rule11.persistence.row.DenialIdentificationRow;
 import io.github.metavacua.rule11.persistence.row.DenialRow;
@@ -28,6 +29,7 @@ import io.github.metavacua.rule11.persistence.row.RegimeExcludedCategoryRow;
 import io.github.metavacua.rule11.persistence.row.RegimeRow;
 import io.github.metavacua.rule11.persistence.row.RegimeRows;
 import io.github.metavacua.rule11.persistence.row.SignatureRow;
+import io.github.metavacua.rule11.persistence.row.SigningRows;
 import io.github.metavacua.rule11.persistence.row.SignerRow;
 import io.github.metavacua.rule11.persistence.row.SupportsEdgeRow;
 import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
@@ -75,6 +77,26 @@ final class InsertRows {
     denials(rows.denials());
     denialEvidence(rows.denialEvidence());
     denialIdentifications(rows.denialIdentifications());
+  }
+
+  /**
+   * Records the signing of a paper that is stored unsigned: its state becomes SIGNED, and its signers and its signature are written, and nothing else is touched. The
+   * first statement is the write of the state, which takes the write lock before anything is read, and which only a paper that is UNSIGNED takes: a paper that is
+   * not stored, or is signed already, is found out by the statement that changed no row.
+   */
+  void signing(SigningRows rows) throws SQLException {
+    int changed;
+    try (PreparedStatement statement = connection.prepareStatement("UPDATE paper SET state = 'SIGNED' WHERE id = ? AND state = 'UNSIGNED'")) {
+      statement.setString(1, rows.paperId());
+      changed = statement.executeUpdate();
+    }
+    if (changed == 0) {
+      String state = stored.storedState(rows.paperId()).orElseThrow(() -> new PaperNotStoredException("no paper with the id " + rows.paperId() + " is stored, so there is none to sign"));
+      if (state.equals("SIGNED")) throw new AlreadySignedException("the paper " + rows.paperId() + " is signed already: a signing is recorded once");
+      throw new CorruptStoreException("paper.state of the paper " + rows.paperId() + " is '" + state + "', which is neither UNSIGNED nor SIGNED");
+    }
+    signers(rows.signers());
+    signatureRow(rows.signature());
   }
 
   /** Writes the regime if the store has none with this id, and otherwise requires the stored regime to be the one the paper names. */

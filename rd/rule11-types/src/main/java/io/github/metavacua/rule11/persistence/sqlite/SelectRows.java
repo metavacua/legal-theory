@@ -74,6 +74,7 @@ final class SelectRows {
 
   // what the store holds under an id: the regime and the rows that papers share, which a paper to be saved is compared with, and the paper itself
   private static final String STORED_PAPER = "SELECT id FROM paper WHERE id = ?";
+  private static final String STORED_STATE = "SELECT state FROM paper WHERE id = ?";
   private static final String STORED_REGIME = "SELECT id, improper_purpose_scope, safe_harbor_days, source_status FROM regime WHERE id = ?";
   private static final String STORED_EXCLUDED = "SELECT regime_id, category FROM regime_excluded_category WHERE regime_id = ? ORDER BY category";
   private static final String STORED_AUTHORITY = "SELECT id, kind, citation, url FROM authority WHERE id = ?";
@@ -124,6 +125,16 @@ final class SelectRows {
       statement.setString(1, paperId);
       try (ResultSet result = statement.executeQuery()) {
         return result.next();
+      }
+    }
+  }
+
+  /** The state that the store holds for a paper, or nothing if it holds no such paper. */
+  Optional<String> storedState(String paperId) throws SQLException {
+    try (PreparedStatement statement = connection.prepareStatement(STORED_STATE)) {
+      statement.setString(1, paperId);
+      try (ResultSet result = statement.executeQuery()) {
+        return result.next() ? Optional.ofNullable(result.getString("state")) : Optional.empty();
       }
     }
   }

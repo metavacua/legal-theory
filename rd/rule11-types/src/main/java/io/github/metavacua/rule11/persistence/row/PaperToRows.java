@@ -32,6 +32,7 @@ import io.github.metavacua.rule11.domain.legal.Warrant;
 import io.github.metavacua.rule11.domain.paper.Body;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.Paper;
+import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.SupportsLink;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
@@ -67,6 +68,15 @@ public final class PaperToRows {
   public PaperRows paper(Paper<? extends Regime> paper) {
     Objects.requireNonNull(paper, "paper");
     return new Writing(paper.id().value()).rows(paper);
+  }
+
+  /** The rows that record the signing of the paper with this id: the signers of the signature, in order, and the signature. */
+  public SigningRows signing(PaperId id, Signature signature) {
+    Objects.requireNonNull(id, "id");
+    Objects.requireNonNull(signature, "signature");
+    Writing writing = new Writing(id.value());
+    SignatureRow row = writing.signature(signature);
+    return new SigningRows(id.value(), writing.signers, row);
   }
 
   /** The rows of the regime a paper is presented under, which the catalogue names: what the scope triggers of the schema read. */
