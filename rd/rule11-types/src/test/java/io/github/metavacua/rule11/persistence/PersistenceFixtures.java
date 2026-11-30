@@ -1,0 +1,158 @@
+package io.github.metavacua.rule11.persistence;
+
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Optional;
+
+import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
+import io.github.metavacua.rule11.domain.denial.Denial;
+import io.github.metavacua.rule11.domain.denial.DenialId;
+import io.github.metavacua.rule11.domain.denial.Denials;
+import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
+import io.github.metavacua.rule11.domain.factual.Anticipated;
+import io.github.metavacua.rule11.domain.factual.Detail;
+import io.github.metavacua.rule11.domain.factual.EvidenceId;
+import io.github.metavacua.rule11.domain.factual.EvidenceItem;
+import io.github.metavacua.rule11.domain.factual.EvidenceKind;
+import io.github.metavacua.rule11.domain.factual.EvidenceLink;
+import io.github.metavacua.rule11.domain.factual.Evidenced;
+import io.github.metavacua.rule11.domain.factual.FactId;
+import io.github.metavacua.rule11.domain.factual.FactualContention;
+import io.github.metavacua.rule11.domain.factual.Identification;
+import io.github.metavacua.rule11.domain.factual.SourceRef;
+import io.github.metavacua.rule11.domain.legal.ArgumentMode;
+import io.github.metavacua.rule11.domain.legal.Authority;
+import io.github.metavacua.rule11.domain.legal.AuthorityId;
+import io.github.metavacua.rule11.domain.legal.AuthorityKind;
+import io.github.metavacua.rule11.domain.legal.ContentionId;
+import io.github.metavacua.rule11.domain.legal.ContentionKind;
+import io.github.metavacua.rule11.domain.legal.ExistingLaw;
+import io.github.metavacua.rule11.domain.legal.LegalContention;
+import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
+import io.github.metavacua.rule11.domain.paper.Body;
+import io.github.metavacua.rule11.domain.paper.Court;
+import io.github.metavacua.rule11.domain.paper.Header;
+import io.github.metavacua.rule11.domain.paper.LinkBasis;
+import io.github.metavacua.rule11.domain.paper.PaperId;
+import io.github.metavacua.rule11.domain.paper.PurposeStatement;
+import io.github.metavacua.rule11.domain.paper.SignedPaper;
+import io.github.metavacua.rule11.domain.paper.SupportsLink;
+import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
+import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.domain.regime.PaperCategory;
+import io.github.metavacua.rule11.domain.signature.Affidavit;
+import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
+import io.github.metavacua.rule11.domain.signature.ContactDetails;
+import io.github.metavacua.rule11.domain.signature.NotRequired;
+import io.github.metavacua.rule11.domain.signature.Signature;
+import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
+import io.github.metavacua.rule11.domain.signature.Verification;
+import io.github.metavacua.rule11.domain.signature.Verified;
+import io.github.metavacua.rule11.shared.NonEmpty;
+import io.github.metavacua.rule11.shared.Sha256;
+import io.github.metavacua.rule11.shared.Statement;
+
+/**
+ * Papers for the persistence tests, which are not any real matter: every text says that it is a fixture. They use what the shared {@code Fixtures} do not:
+ * links of all three bases, a statement of no denials, every other value of the vocabularies, a locator, a derivation, a copy held in the repository. A paper
+ * made by {@link #unsigned(String)} gives every row an id that starts with the paper's id, so that several papers can be in one database. The authorities and
+ * the items of evidence have the same ids in every paper, as the store shares them.
+ */
+public final class PersistenceFixtures {
+
+  private PersistenceFixtures() { }
+
+  private static Statement s(String text) { return Statement.of(text); }
+
+  public static final Authority STATUTE = new Authority(new AuthorityId("AU-PF1"), AuthorityKind.STATUTE, "Persistence Fixture Code section 1 (a placeholder)", Optional.empty());
+  public static final Authority CASE = new Authority(new AuthorityId("AU-PF2"), AuthorityKind.CASE, "Persistence v. Fixture, 2 F. Supp. 2 (a placeholder)",
+      Optional.of("https://example.invalid/persistence-v-fixture"));
+  public static final EvidenceItem PAGE = new EvidenceItem(new EvidenceId("EV-PF1"), EvidenceKind.WEB_PAGE, s("the persistence fixture page"), "https://example.invalid/pf-page", "",
+      Optional.of(LocalDate.of(2000, 1, 2)), Optional.empty(), false);
+  public static final EvidenceItem ARCHIVE = new EvidenceItem(new EvidenceId("EV-PF2"), EvidenceKind.RECORD_ARCHIVE, s("the persistence fixture archive"),
+      "ni:///sha-256;persistence-fixture", "table responses", Optional.empty(), Optional.of(new Sha256("a".repeat(64))), true);
+
+  /** An unsigned pleading with every part of Rule 11(b): both warrants, both supports, both bases of denial, a verification and three links. */
+  public static UnsignedPaper<Frcp11> unsigned(String id) {
+    return UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.PLEADING), body(id, new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a fixture."))),
+        denials(id)));
+  }
+
+  /** The same paper, not verified, with a statement that it denies nothing, signed by an attorney of record and an unrepresented party. */
+  public static SignedPaper<Frcp11> signed(String id) {
+    UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.PLEADING),
+        body(id, new NotRequired(), new Denials.NoneStated(s("This fixture denies no factual contention."))));
+    return paper.sign(new Signature(NonEmpty.of(
+        new AttorneyOfRecord("A. Fixture (a placeholder)", new ContactDetails("1 Fixture Way (not an address)", "attorney@example.invalid", "+0 000 000 0001")),
+        new UnrepresentedParty("B. Fixture (a placeholder)", new ContactDetails("2 Fixture Way (not an address)", "party@example.invalid", "+0 000 000 0002"))),
+        LocalDate.of(2000, 1, 3), Sha256.of(id)));
+  }
+
+  /** A paper with nothing under (b)(2), (b)(3) and (b)(4), not verified, with no statement about denials. */
+  public static UnsignedPaper<Frcp11> smallest(String id) {
+    return UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.OTHER_PAPER),
+        new Body(new PurposeStatement(s("A fixture paper.")), List.of(), List.of(), new Denials.None(), List.of(), new NotRequired()));
+  }
+
+  /** A written motion that uses the values the other fixtures do not: the other kind of contention, other modes, other kinds of authority and evidence. */
+  public static UnsignedPaper<Frcp11> rich() {
+    Authority constitution = new Authority(new AuthorityId("AU-PF3"), AuthorityKind.CONSTITUTION, "The Fixture Constitution article 1 (a placeholder)", Optional.empty());
+    Authority rule = new Authority(new AuthorityId("AU-PF4"), AuthorityKind.RULE, "Fixture Rule 4 (a placeholder)", Optional.of("https://example.invalid/rule-4"));
+    Authority secondary = new Authority(new AuthorityId("AU-PF5"), AuthorityKind.SECONDARY, "A Fixture Treatise (a placeholder)", Optional.empty());
+    EvidenceItem findings = new EvidenceItem(new EvidenceId("EV-PF3"), EvidenceKind.COMPILED_FINDINGS, s("the fixture findings"), "evidence/fixture-findings.md", "findings 1 and 2",
+        Optional.empty(), Optional.empty(), true);
+    EvidenceItem position = new EvidenceItem(new EvidenceId("EV-PF4"), EvidenceKind.AUTHOR_POSITION, s("the fixture position"), "evidence/fixture-position.md", "",
+        Optional.of(LocalDate.of(2000, 2, 29)), Optional.empty(), true);
+    EvidenceItem statement = new EvidenceItem(new EvidenceId("EV-PF5"), EvidenceKind.SECONDARY_STATEMENT, s("the fixture statement"), "https://example.invalid/statement", "",
+        Optional.empty(), Optional.empty(), false);
+    EvidenceItem excerpts = new EvidenceItem(new EvidenceId("EV-PF6"), EvidenceKind.DOCUMENT_EXCERPTS, s("the fixture excerpts"), "evidence/fixture-excerpts.md", "page 3",
+        Optional.of(LocalDate.of(1999, 12, 31)), Optional.of(new Sha256("0123456789abcdef".repeat(4))), true);
+
+    LegalContention c1 = new LegalContention(new ContentionId("RICH-L1"), 1, ContentionKind.OTHER, Optional.of(s("An other legal contention.")), s("The other legal contention exists only to be stored."),
+        NonEmpty.of(new NonfrivolousArgument(ArgumentMode.MODIFY, s("a nonfrivolous argument for modifying the fixture rule"), List.of(constitution, rule, secondary))));
+    LegalContention c2 = new LegalContention(new ContentionId("RICH-L2"), 2, ContentionKind.CLAIM, Optional.empty(), s("The second legal contention exists only to be stored."),
+        NonEmpty.of(new NonfrivolousArgument(ArgumentMode.REVERSE, s("a nonfrivolous argument for reversing the fixture case"), List.of(CASE)), new ExistingLaw(NonEmpty.of(constitution))));
+    FactualContention f1 = new FactualContention(new FactId("RICH-F1"), 1, s("The first rich fact has four items of evidence."),
+        Evidenced.by(NonEmpty.of(new EvidenceLink(findings, Optional.of(s("findings 1 and 2, read as stated"))), EvidenceLink.of(position), EvidenceLink.of(statement), EvidenceLink.of(excerpts))));
+    FactualContention f2 = new FactualContention(new FactId("RICH-F2"), 2, s("The second rich fact is identified, and its source has no link."),
+        new Anticipated(NonEmpty.of(Identification.of(s("the rich fixture identification"))), Optional.of(new SourceRef("the evidence to be gathered", Optional.empty()))));
+    FactualContention f3 = new FactualContention(new FactId("RICH-F3"), 3, s("The third rich fact has evidence and is identified further."),
+        new Evidenced(NonEmpty.of(EvidenceLink.of(PAGE)), List.of(Identification.of(s("more of the same")), new Identification(s("and more"), new Detail.NotStated(), new Detail.Stated(s("by a subpoena"))))));
+    Body body = new Body(new PurposeStatement(s("A rich fixture paper.")), List.of(c1, c2), List.of(f1, f2, f3), new Denials.NoneStated(s("This rich fixture denies no factual contention.")),
+        List.of(new SupportsLink(c1.id(), f1.id(), LinkBasis.SHARED_SOURCE), new SupportsLink(c1.id(), f3.id(), LinkBasis.AUTHOR_STATED), new SupportsLink(c2.id(), f2.id(), LinkBasis.PROPOSED),
+            new SupportsLink(c2.id(), f1.id(), LinkBasis.PROPOSED)), new NotRequired());
+    return UnsignedPaper.draft(new Frcp11(), header("RICH", PaperCategory.WRITTEN_MOTION), body);
+  }
+
+  private static Header header(String id, PaperCategory category) {
+    return new Header(new PaperId(id), category, s("A persistence fixture in a matter that does not exist"), new Court("The fixture court (a placeholder)"),
+        s("Example v. Example (a placeholder)"), s("A. Fixture, attorney of record (a placeholder)"), LocalDate.of(2000, 1, 1));
+  }
+
+  private static Body body(String id, Verification verification, Denials denials) {
+    LegalContention l1 = new LegalContention(new ContentionId(id + "-L1"), 1, ContentionKind.CLAIM, Optional.of(s("The first fixture claim.")), s("The first fixture claim exists only to be stored."),
+        NonEmpty.of(new ExistingLaw(NonEmpty.of(STATUTE, CASE)),
+            new NonfrivolousArgument(ArgumentMode.EXTEND, s("a nonfrivolous argument for extending the fixture statute to the fixture facts"), List.of(CASE))));
+    LegalContention l2 = new LegalContention(new ContentionId(id + "-L2"), 2, ContentionKind.DEFENSE, Optional.empty(), s("The second fixture defense exists only to be stored."),
+        NonEmpty.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law in the fixture court"), List.of())));
+    FactualContention f1 = new FactualContention(new FactId(id + "-F1"), 1, s("The first fixture fact has evidence."),
+        new Evidenced(NonEmpty.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.of(s("SELECT 1 (a placeholder query)")))),
+            List.of(new Identification(s("the fixture transcript"), new Detail.Stated(s("the witness is available")), new Detail.NotStated()))));
+    FactualContention f2 = new FactualContention(new FactId(id + "-F2"), 2, s("The second fixture fact is identified."),
+        new Anticipated(NonEmpty.of(
+            new Identification(s("the fixture report"), new Detail.Stated(s("an expert is retained")), new Detail.Stated(s("a report is requested"))),
+            Identification.of(s("the fixture log"))), Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))));
+    FactualContention f3 = new FactualContention(new FactId(id + "-F3"), 3, s("The third fixture fact is identified, with no source."),
+        new Anticipated(NonEmpty.of(Identification.of(s("the third fixture identification"))), Optional.empty()));
+    List<SupportsLink> links = List.of(new SupportsLink(l1.id(), f1.id(), LinkBasis.SHARED_SOURCE), new SupportsLink(l1.id(), f2.id(), LinkBasis.AUTHOR_STATED),
+        new SupportsLink(l2.id(), f3.id(), LinkBasis.PROPOSED));
+    return new Body(new PurposeStatement(s("A fixture paper.")), List.of(l1, l2), List.of(f1, f2, f3), denials, links, verification);
+  }
+
+  private static Denials denials(String id) {
+    Denial d1 = new Denial(new DenialId(id + "-D1"), s("The first fixture denial is warranted."), new WarrantedOnEvidence(NonEmpty.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.empty()))));
+    Denial d2 = new Denial(new DenialId(id + "-D2"), s("The second fixture denial rests on belief."),
+        new BeliefOrLackOfInformation(new Identification(s("the fixture cannot know the second allegation"), new Detail.Stated(s("it is outside the fixture's records")), new Detail.NotStated())));
+    return new Denials.Some(NonEmpty.of(d1, d2));
+  }
+}
