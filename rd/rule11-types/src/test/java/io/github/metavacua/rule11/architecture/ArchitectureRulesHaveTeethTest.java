@@ -86,8 +86,10 @@ class ArchitectureRulesHaveTeethTest {
   }
 
   @Test
-  void staxOutsideTheXmlWriterPackageIsCaught() {
-    assertViolatedBy(rules.xmlStreamIsUsedOnlyByTheXmlWriter(), BAD_RENDER + "UsesStax");
+  void staxOutsideTheXmlWriterPackageIsCaughtUnlessTheClassIsListed() {
+    assertViolatedBy(rules.xmlStreamIsUsedOnlyByTheXmlWriter(List.of()), BAD_RENDER + "UsesStax");
+    // UsesStax is the only class of the samples that uses StAX outside render.xml, so once it is listed nothing is left to violate the rule.
+    rules.xmlStreamIsUsedOnlyByTheXmlWriter(List.of(BAD_RENDER + "UsesStax")).check(BAD);
   }
 
   @Test

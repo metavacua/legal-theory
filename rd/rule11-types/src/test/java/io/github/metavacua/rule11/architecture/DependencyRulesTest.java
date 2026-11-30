@@ -3,6 +3,8 @@ package io.github.metavacua.rule11.architecture;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.util.List;
+
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
@@ -70,6 +72,12 @@ class DependencyRulesTest {
   @Test
   void onlyPersistenceMayUseJdbc() { rules.onlyPersistenceMayUseJdbc().check(main); }
 
+  /**
+   * No class outside {@code render.xml} is allowed to import {@code javax.xml.stream}. If one has a reason (the Akoma Ntoso renderer reads the metadata of
+   * the original certification with StAX's reader), the decision is to move it into {@code render.xml} or to list its qualified name here with the reason.
+   */
+  private static final List<String> ALLOWED_TO_USE_STAX_OUTSIDE_RENDER_XML = List.of();
+
   @Test
-  void onlyTheXmlWriterPackageMayUseStax() { rules.xmlStreamIsUsedOnlyByTheXmlWriter().check(main); }
+  void onlyTheXmlWriterPackageMayUseStax() { rules.xmlStreamIsUsedOnlyByTheXmlWriter(ALLOWED_TO_USE_STAX_OUTSIDE_RENDER_XML).check(main); }
 }

@@ -115,8 +115,16 @@ final class ArchitectureRules {
         .as("only the persistence package imports java.sql or JDBI");
   }
 
-  ArchRule xmlStreamIsUsedOnlyByTheXmlWriter() {
-    return noClasses().that().resideOutsideOfPackage(pkg("render.xml")).should().dependOnClassesThat().resideInAPackage("javax.xml.stream..")
+  /**
+   * Only {@code render.xml} imports {@code javax.xml.stream}: XML is written by the one writer there. A class outside it that has a reason to use StAX
+   * (to read, say) is listed in {@code allowedOutsideRenderXml} by the test that lists it, with the reason.
+   */
+  ArchRule xmlStreamIsUsedOnlyByTheXmlWriter(List<String> allowedOutsideRenderXml) {
+    return noClasses().that().resideOutsideOfPackage(pkg("render.xml"))
+        .and(new com.tngtech.archunit.base.DescribedPredicate<JavaClass>("are not among the classes allowed to use StAX " + allowedOutsideRenderXml) {
+          @Override public boolean test(JavaClass c) { return !allowedOutsideRenderXml.contains(c.getName()); }
+        })
+        .should().dependOnClassesThat().resideInAPackage("javax.xml.stream..")
         .as("only render.xml imports javax.xml.stream");
   }
 
