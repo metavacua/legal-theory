@@ -16,11 +16,9 @@ import java.util.Set;
 import java.util.stream.Collectors;
 
 import io.github.metavacua.rule11.domain.denial.Denial;
-import io.github.metavacua.rule11.domain.denial.DenialId;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
-import io.github.metavacua.rule11.domain.legal.ContentionId;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.signature.Verification;
 import io.github.metavacua.rule11.rule.Provision;
@@ -28,7 +26,8 @@ import io.github.metavacua.rule11.shared.Statement;
 
 /**
  * What a paper represents to the court, under Rule 11(b): its purpose, its legal contentions, its factual contentions, its denials; and whether
- * it is verified. Identifiers and numbers are unique within the body, and a link refers to contentions that the body has.
+ * it is verified. An identifier names one thing in a body, whether that thing is a legal contention, a factual contention or a denial (the document
+ * has a node for each, and a node has one id); the numbers of the contentions of one kind are distinct; and a link refers to contentions that the body has.
  *
  * @param inquiry the signer's own account of the inquiry that was made before the paper was presented, if the signer gives one: the certification is "formed
  *                after an inquiry reasonable under the circumstances". The model holds the account and does not weigh it; whether the inquiry was reasonable is for a reader
@@ -54,26 +53,37 @@ public record Body(PurposeStatement purpose, List<LegalContention> legal, List<F
     Objects.requireNonNull(verification, "verification");
     Objects.requireNonNull(inquiry, "inquiry");
 
-    Set<ContentionId> legalIds = new HashSet<>();
+    // the ids of the three kinds, as text: they are one namespace
+    Set<String> legalIds = new HashSet<>();
     Set<Integer> legalNumbers = new HashSet<>();
     for (LegalContention c : legal) {
-      if (!legalIds.add(c.id())) throw new IllegalArgumentException("two legal contentions have the id " + c.id());
+      if (!legalIds.add(c.id().value())) throw new IllegalArgumentException("two legal contentions have the id " + c.id());
       if (!legalNumbers.add(c.number())) throw new IllegalArgumentException("two legal contentions are numbered " + c.number());
     }
-    Set<FactId> factIds = new HashSet<>();
+    Set<String> factIds = new HashSet<>();
     Set<Integer> factNumbers = new HashSet<>();
     for (FactualContention f : facts) {
-      if (!factIds.add(f.id())) throw new IllegalArgumentException("two factual contentions have the id " + f.id());
+      if (!factIds.add(f.id().value())) throw new IllegalArgumentException("two factual contentions have the id " + f.id());
       if (!factNumbers.add(f.number())) throw new IllegalArgumentException("two factual contentions are numbered " + f.number());
     }
+    Set<String> denialIds = new HashSet<>();
     if (denials instanceof Denials.Some some) {
-      Set<DenialId> denialIds = new HashSet<>();
-      for (Denial d : some.denials()) if (!denialIds.add(d.id())) throw new IllegalArgumentException("two denials have the id " + d.id());
+      for (Denial d : some.denials()) if (!denialIds.add(d.id().value())) throw new IllegalArgumentException("two denials have the id " + d.id());
     }
+    sharedId(legalIds, "a legal contention", factIds, "a factual contention");
+    sharedId(legalIds, "a legal contention", denialIds, "a denial");
+    sharedId(factIds, "a factual contention", denialIds, "a denial");
     for (SupportsLink l : links) {
-      if (!legalIds.contains(l.legal())) throw new IllegalArgumentException("a link refers to the legal contention " + l.legal() + ", which the paper does not have");
-      if (!factIds.contains(l.fact())) throw new IllegalArgumentException("a link refers to the factual contention " + l.fact() + ", which the paper does not have");
+      if (!legalIds.contains(l.legal().value())) throw new IllegalArgumentException("a link refers to the legal contention " + l.legal() + ", which the paper does not have");
+      if (!factIds.contains(l.fact().value())) throw new IllegalArgumentException("a link refers to the factual contention " + l.fact() + ", which the paper does not have");
     }
+  }
+
+  /** Refuses an id that two kinds of thing in the body both use, and names it: the smallest such id, so that the message does not depend on the order of a set. */
+  private static void sharedId(Set<String> first, String firstKind, Set<String> second, String secondKind) {
+    first.stream().filter(second::contains).sorted().findFirst().ifPresent(id -> {
+      throw new IllegalArgumentException("the id " + id + " is used by " + firstKind + " and by " + secondKind + ": an id names one thing in a paper");
+    });
   }
 
   /**

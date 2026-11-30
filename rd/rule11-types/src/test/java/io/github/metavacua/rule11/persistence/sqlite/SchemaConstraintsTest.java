@@ -289,6 +289,25 @@ class SchemaConstraintsTest {
         "INSERT INTO supports_edge (legal_id, fact_id, basis) VALUES ('U1-L2', 'S1-F1', 'PROPOSED')"));
     statementsFor.put("supports_edge_same_paper_update", List.of(
         "UPDATE supports_edge SET fact_id = 'S1-F2' WHERE legal_id = 'U1-L1' AND fact_id = 'U1-F1'"));
+    // an id names one thing in a paper: each kind refuses the id of each of the other two, on insert and on update
+    statementsFor.put("legal_contention_id_unique", List.of(
+        "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-F1', 'U1', 9, 'CLAIM', NULL, 'x')",
+        "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-D1', 'U1', 9, 'CLAIM', NULL, 'x')"));
+    statementsFor.put("legal_contention_id_unique_update", List.of(
+        "UPDATE legal_contention SET id = 'U1-F1' WHERE id = 'U1-L2'",
+        "UPDATE legal_contention SET id = 'U1-D1' WHERE id = 'U1-L2'"));
+    statementsFor.put("factual_contention_id_unique", List.of(
+        "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'U1', 9, 'x')",
+        "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-D1', 'U1', 9, 'x')"));
+    statementsFor.put("factual_contention_id_unique_update", List.of(
+        "UPDATE factual_contention SET id = 'U1-L1' WHERE id = 'U1-F3'",
+        "UPDATE factual_contention SET id = 'U1-D1' WHERE id = 'U1-F3'"));
+    statementsFor.put("denial_id_unique", List.of(
+        "INSERT INTO denial (id, paper_id, denies, basis) VALUES ('U1-L1', 'U1', 'x', 'BELIEF_OR_LACK_OF_INFORMATION')",
+        "INSERT INTO denial (id, paper_id, denies, basis) VALUES ('U1-F1', 'U1', 'x', 'BELIEF_OR_LACK_OF_INFORMATION')"));
+    statementsFor.put("denial_id_unique_update", List.of(
+        "UPDATE denial SET id = 'U1-L1' WHERE id = 'U1-D2'",
+        "UPDATE denial SET id = 'U1-F1' WHERE id = 'U1-D2'"));
 
     Set<String> exercised = new LinkedHashSet<>();
     for (String category : List.of("DISCLOSURE", "DISCOVERY_REQUEST", "DISCOVERY_RESPONSE", "DISCOVERY_OBJECTION", "DISCOVERY_MOTION")) {
@@ -309,6 +328,10 @@ class SchemaConstraintsTest {
         exercised.add(trigger.getKey());
       }
     }
+    // moving a contention into a paper that has another kind of thing under its id is refused as well: it is accepted in the paper that it comes from
+    String moved2 = refusal(fresh(), "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'S1', 9, 'x')",
+        "UPDATE factual_contention SET paper_id = 'U1', seq = 10 WHERE id = 'U1-L1'");
+    assertTrue(moved2.contains(messages.get("factual_contention_id_unique_update")), moved2);
     assertEquals(messages.keySet(), exercised, "every trigger of the schema is exercised");
   }
 
@@ -317,6 +340,7 @@ class SchemaConstraintsTest {
     assertAll(
         () -> assertDoesNotThrow(() -> fresh().execute("UPDATE paper SET category = 'PLEADING' WHERE id = 'N1'")),
         () -> assertDoesNotThrow(() -> fresh().execute("UPDATE supports_edge SET fact_id = 'U1-F3' WHERE legal_id = 'U1-L1' AND fact_id = 'U1-F1'")),
-        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO supports_edge (legal_id, fact_id, basis) VALUES ('U1-L2', 'U1-F1', 'PROPOSED')")));
+        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO supports_edge (legal_id, fact_id, basis) VALUES ('U1-L2', 'U1-F1', 'PROPOSED')")),
+        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'S1', 9, 'x')")));
   }
 }

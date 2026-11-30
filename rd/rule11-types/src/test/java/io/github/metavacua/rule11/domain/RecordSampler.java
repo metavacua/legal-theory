@@ -27,8 +27,8 @@ import io.github.metavacua.rule11.shared.Sha256;
  * without anyone remembering to list it.
  *
  * <p>Every identifier and every text is {@code X1}, which every identifier check and every non-blank check accepts; the few types with a stricter form
- * (a numeral, a digest) and the open interfaces (a regime) are given by hand. All ids being equal is harmless: a paper whose legal contention, factual
- * contention and denial share the id {@code X1} is valid, because ids are checked within each kind.
+ * (a numeral, a digest) and the open interfaces (a regime) are given by hand. An id names one thing in a paper, so the ids of a fact and of a denial are
+ * {@code F1} and {@code D1}, and a body made of samples does not use one id for two kinds of thing; a link that is a sample refers to the legal contention {@code X1} and the fact {@code F1}.
  */
 public final class RecordSampler {
 
@@ -75,7 +75,9 @@ public final class RecordSampler {
   /** The text components whose form is stricter than an identifier or a text, and a valid text for each. */
   private static final Map<String, String> TEXT_OF_A_STRICT_FORM = Map.of(
       "Numeral.text", "(a)",
-      "Sha256.hex", "0".repeat(64));
+      "Sha256.hex", "0".repeat(64),
+      "FactId.value", "F1",
+      "DenialId.value", "D1");
 
   /**
    * A document has unique node ids, which a sample made of samples cannot have (every identifier of a sample is {@code X1}), so the sample of a

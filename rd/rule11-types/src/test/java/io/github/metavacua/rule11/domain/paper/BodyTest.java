@@ -95,6 +95,35 @@ class BodyTest {
   }
 
   @Test
+  void anIdNamesOneThingInABodyWhateverKindOfThingItIs() {
+    IllegalArgumentException legalAndFact = assertThrows(IllegalArgumentException.class,
+        () -> body(List.of(legal("X", 1)), List.of(fact("X", 1)), new Denials.None(), List.of()));
+    assertTrue(legalAndFact.getMessage().contains("the id X is used by a legal contention and by a factual contention"), legalAndFact.getMessage());
+
+    IllegalArgumentException legalAndDenial = assertThrows(IllegalArgumentException.class,
+        () -> body(List.of(legal("X", 1)), List.of(), new Denials.Some(List.of(denial("X"))), List.of()));
+    assertTrue(legalAndDenial.getMessage().contains("the id X is used by a legal contention and by a denial"), legalAndDenial.getMessage());
+
+    IllegalArgumentException factAndDenial = assertThrows(IllegalArgumentException.class,
+        () -> body(List.of(), List.of(fact("X", 1)), new Denials.Some(List.of(denial("X"))), List.of()));
+    assertTrue(factAndDenial.getMessage().contains("the id X is used by a factual contention and by a denial"), factAndDenial.getMessage());
+  }
+
+  @Test
+  void theRefusalOfAnIdOfTwoKindsNamesTheSmallestSuchIdWhateverTheOrderOfTheContentions() {
+    IllegalArgumentException e = assertThrows(IllegalArgumentException.class,
+        () -> body(List.of(legal("Z", 1), legal("B", 2)), List.of(fact("B", 1), fact("Z", 2)), new Denials.None(), List.of()));
+    assertTrue(e.getMessage().contains("the id B is used by"), e.getMessage());
+  }
+
+  @Test
+  void theSameIdsOfDifferentKindsInDifferentBodiesAreDifferentThings() {
+    assertDoesNotThrow(() -> body(List.of(legal("X", 1)), List.of(), new Denials.None(), List.of()));
+    assertDoesNotThrow(() -> body(List.of(), List.of(fact("X", 1)), new Denials.None(), List.of()));
+    assertDoesNotThrow(() -> body(List.of(), List.of(), new Denials.Some(List.of(denial("X"))), List.of()));
+  }
+
+  @Test
   void aLinkToALegalContentionThatThePaperDoesNotHaveIsRefused() {
     IllegalArgumentException e = assertThrows(IllegalArgumentException.class,
         () -> body(List.of(legal("L1", 1)), List.of(fact("F1", 1)), new Denials.None(), List.of(Samples.link("L9", "F1"))));

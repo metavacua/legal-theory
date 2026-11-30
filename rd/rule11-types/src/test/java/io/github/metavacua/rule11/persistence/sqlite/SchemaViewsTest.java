@@ -97,7 +97,15 @@ class SchemaViewsTest {
       new Scenario("v_affidavit_without_verification", "a verified paper is marked not verified",
           "UPDATE paper SET verification = 'NOT_REQUIRED' WHERE id = 'U1'"),
       new Scenario("v_cross_paper_link", "a contention moves to another paper and its links now cross",
-          "UPDATE legal_contention SET paper_id = 'S1', seq = 9 WHERE id = 'U1-L2'"));
+          "UPDATE legal_contention SET paper_id = 'S1', seq = 9 WHERE id = 'U1-L2'"),
+      new Scenario("v_id_in_two_kinds", "a factual contention has the id of a legal contention of its paper, the trigger that refuses it being gone",
+          "DROP TRIGGER factual_contention_id_unique",
+          "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'U1', 4, 'A fact with the id of a legal contention.')",
+          "INSERT INTO identification (fact_id, what) VALUES ('U1-L1', 'a thing')"),
+      new Scenario("v_id_in_two_kinds", "a denial has the id of a factual contention of its paper, the trigger that refuses it being gone",
+          "DROP TRIGGER denial_id_unique",
+          "INSERT INTO denial (id, paper_id, denies, basis) VALUES ('U1-F1', 'U1', 'A denial with the id of a fact.', 'BELIEF_OR_LACK_OF_INFORMATION')",
+          "INSERT INTO denial_identification (denial_id, what) VALUES ('U1-F1', 'a thing')"));
 
   /** Changes that are accepted, and look like a violation until the rule is read exactly; every view stays silent. */
   private static final List<Scenario> NOT_VIOLATIONS = List.of(
@@ -122,6 +130,9 @@ class SchemaViewsTest {
           "DELETE FROM denial WHERE paper_id = 'U1'", "UPDATE paper SET denials_statement = 'This paper denies no factual contention.' WHERE id = 'U1'"),
       new Scenario("-", "a paper changes category within the scope of the rule",
           "UPDATE paper SET category = 'PLEADING' WHERE id = 'N1'"),
+      new Scenario("-", "a contention of another paper has the id of a factual contention of this paper",
+          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-F1', 'N1', 1, 'CLAIM', NULL, 'A claim.')",
+          "INSERT INTO warrant (legal_contention_id, kind, mode, argument) VALUES ('U1-F1', 'ARGUMENT', 'EXTEND', 'an argument')"),
       new Scenario("-", "a topic is written",
           "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F3', 'a further topic')"));
 

@@ -178,6 +178,39 @@ CREATE TABLE denial_identification (                         -- [b.4.identified;
   what       TEXT NOT NULL CHECK (length(trim(what)) > 0)
 );
 
+-- An id names one thing in a paper, whether it is a legal contention, a factual contention or a denial (Body): the document has a node for each, and a node has one
+-- id. Each of the three tables has its own primary key; what a key cannot say, these triggers say, for the rows of one paper (another paper may use the id for another
+-- kind of thing: the model's rule is the paper's).
+CREATE TRIGGER legal_contention_id_unique BEFORE INSERT ON legal_contention
+WHEN EXISTS (SELECT 1 FROM factual_contention f WHERE f.id = NEW.id AND f.paper_id = NEW.paper_id)
+  OR EXISTS (SELECT 1 FROM denial d WHERE d.id = NEW.id AND d.paper_id = NEW.paper_id)
+BEGIN SELECT RAISE(ABORT, 'an id names one thing in a paper: it is used by a legal contention and by a factual contention or a denial'); END;
+
+CREATE TRIGGER legal_contention_id_unique_update BEFORE UPDATE OF id, paper_id ON legal_contention
+WHEN EXISTS (SELECT 1 FROM factual_contention f WHERE f.id = NEW.id AND f.paper_id = NEW.paper_id)
+  OR EXISTS (SELECT 1 FROM denial d WHERE d.id = NEW.id AND d.paper_id = NEW.paper_id)
+BEGIN SELECT RAISE(ABORT, 'an id names one thing in a paper: it is used by a legal contention and by a factual contention or a denial'); END;
+
+CREATE TRIGGER factual_contention_id_unique BEFORE INSERT ON factual_contention
+WHEN EXISTS (SELECT 1 FROM legal_contention l WHERE l.id = NEW.id AND l.paper_id = NEW.paper_id)
+  OR EXISTS (SELECT 1 FROM denial d WHERE d.id = NEW.id AND d.paper_id = NEW.paper_id)
+BEGIN SELECT RAISE(ABORT, 'an id names one thing in a paper: it is used by a factual contention and by a legal contention or a denial'); END;
+
+CREATE TRIGGER factual_contention_id_unique_update BEFORE UPDATE OF id, paper_id ON factual_contention
+WHEN EXISTS (SELECT 1 FROM legal_contention l WHERE l.id = NEW.id AND l.paper_id = NEW.paper_id)
+  OR EXISTS (SELECT 1 FROM denial d WHERE d.id = NEW.id AND d.paper_id = NEW.paper_id)
+BEGIN SELECT RAISE(ABORT, 'an id names one thing in a paper: it is used by a factual contention and by a legal contention or a denial'); END;
+
+CREATE TRIGGER denial_id_unique BEFORE INSERT ON denial
+WHEN EXISTS (SELECT 1 FROM legal_contention l WHERE l.id = NEW.id AND l.paper_id = NEW.paper_id)
+  OR EXISTS (SELECT 1 FROM factual_contention f WHERE f.id = NEW.id AND f.paper_id = NEW.paper_id)
+BEGIN SELECT RAISE(ABORT, 'an id names one thing in a paper: it is used by a denial and by a legal contention or a factual contention'); END;
+
+CREATE TRIGGER denial_id_unique_update BEFORE UPDATE OF id, paper_id ON denial
+WHEN EXISTS (SELECT 1 FROM legal_contention l WHERE l.id = NEW.id AND l.paper_id = NEW.paper_id)
+  OR EXISTS (SELECT 1 FROM factual_contention f WHERE f.id = NEW.id AND f.paper_id = NEW.paper_id)
+BEGIN SELECT RAISE(ABORT, 'an id names one thing in a paper: it is used by a denial and by a legal contention or a factual contention'); END;
+
 -- ------------------------------------------------------------------------------------------------
 -- Violation views: each returns the rows that break a structural requirement of Rule 11 as modelled.
 -- A well-formed database returns no rows from v_violation.
@@ -245,6 +278,11 @@ JOIN legal_contention l ON l.id = e.legal_id
 JOIN factual_contention f ON f.id = e.fact_id
 WHERE l.paper_id <> f.paper_id;
 
+CREATE VIEW v_id_in_two_kinds AS                             -- the model (Body): an id names one thing in a paper, whether a legal contention, a factual contention or a denial
+SELECT l.id AS object FROM legal_contention l JOIN factual_contention f ON f.id = l.id AND f.paper_id = l.paper_id
+UNION SELECT l.id FROM legal_contention l JOIN denial d ON d.id = l.id AND d.paper_id = l.paper_id
+UNION SELECT f.id FROM factual_contention f JOIN denial d ON d.id = f.id AND d.paper_id = f.paper_id;
+
 CREATE VIEW v_violation AS
 SELECT '11(b)(2)' AS provision, 'legal contention without a warrant' AS problem, object FROM v_unwarranted_legal
 UNION ALL SELECT '11(b)(2)', 'existing-law warrant without an authority', object FROM v_existing_law_without_authority
@@ -259,4 +297,5 @@ UNION ALL SELECT '11(a)', 'signed paper without a signature or a signer', object
 UNION ALL SELECT '11(a)', 'unsigned paper with a signature or a signer', object FROM v_unsigned_with_signature
 UNION ALL SELECT '11(a)', 'verified paper without an affidavit', object FROM v_verified_without_affidavit
 UNION ALL SELECT '11(a)', 'affidavit for a paper that is not verified', object FROM v_affidavit_without_verification
-UNION ALL SELECT 'model', 'link joins contentions of two papers', object FROM v_cross_paper_link;
+UNION ALL SELECT 'model', 'link joins contentions of two papers', object FROM v_cross_paper_link
+UNION ALL SELECT 'model', 'an id is used by two kinds of contention or denial of one paper', object FROM v_id_in_two_kinds;

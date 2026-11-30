@@ -27,6 +27,7 @@ import org.junit.jupiter.api.io.TempDir;
 
 import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
 import io.github.metavacua.rule11.domain.denial.Denial;
+import io.github.metavacua.rule11.domain.denial.DenialId;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
@@ -41,6 +42,7 @@ import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
 import io.github.metavacua.rule11.domain.legal.Authority;
 import io.github.metavacua.rule11.domain.legal.ContentionId;
+import io.github.metavacua.rule11.domain.legal.ContentionKind;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
@@ -197,6 +199,14 @@ class DifferentialTest {
 
   private static Denial firstDenial() {
     return ((Denials.Some) U.body().denials()).denials().getFirst();
+  }
+
+  /** The body of the unsigned paper with one more denial. */
+  private static Body withDenial(Denial extra) {
+    List<Denial> denials = new ArrayList<>(((Denials.Some) U.body().denials()).denials());
+    denials.add(extra);
+    Body b = U.body();
+    return new Body(b.purpose(), b.legal(), b.facts(), new Denials.Some(denials), b.links(), b.verification());
   }
 
   // ------------------------------------------------------------------------------------------------ the defects
@@ -364,6 +374,40 @@ class DifferentialTest {
       accepted("a contention gains a topic", EnumSet.of(Theme.VALUE), BaseStore.UNSIGNED,
           allows(() -> new FactualContention(fact(2).id(), fact(2).number(), fact(2).text(), fact(2).support(), Set.of("a subject"))),
           "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F3', 'a subject')"),
+
+      // ---- an id names one thing in a paper: a legal contention, a factual contention and a denial have no id in common (the document has a node for each)
+      refused("a legal contention with the id of a factual contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(List.of(legal(0), legal(1), renamed(legal(1), fact(0).id().value(), 3)), U.body().facts(), List.of())),
+          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-F1', 'U1', 3, 'CLAIM', NULL, 'A third.')"),
+      refused("a legal contention with the id of a denial of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(List.of(legal(0), legal(1), renamed(legal(1), firstDenial().id().value(), 3)), U.body().facts(), List.of())),
+          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-D1', 'U1', 3, 'CLAIM', NULL, 'A third.')"),
+      refused("a factual contention with the id of a legal contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(U.body().legal(), List.of(fact(0), fact(1), fact(2), renamed(fact(2), legal(0).id().value(), 4)), List.of())),
+          "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'U1', 4, 'A fourth.')"),
+      refused("a factual contention with the id of a denial of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(U.body().legal(), List.of(fact(0), fact(1), fact(2), renamed(fact(2), firstDenial().id().value(), 4)), List.of())),
+          "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-D1', 'U1', 4, 'A fourth.')"),
+      refused("a denial with the id of a legal contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> withDenial(new Denial(new DenialId(legal(0).id().value()), s("A third denial."), firstDenial().basis()))),
+          "INSERT INTO denial (id, paper_id, denies, basis) VALUES ('U1-L1', 'U1', 'A third denial.', 'BELIEF_OR_LACK_OF_INFORMATION')"),
+      refused("a denial with the id of a factual contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> withDenial(new Denial(new DenialId(fact(0).id().value()), s("A third denial."), firstDenial().basis()))),
+          "INSERT INTO denial (id, paper_id, denies, basis) VALUES ('U1-F1', 'U1', 'A third denial.', 'BELIEF_OR_LACK_OF_INFORMATION')"),
+      refused("a legal contention is given the id of a factual contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(List.of(legal(0), renamed(legal(1), fact(0).id().value(), 2)), U.body().facts(), List.of())),
+          "UPDATE legal_contention SET id = 'U1-F1' WHERE id = 'U1-L2'"),
+      refused("a factual contention is given the id of a denial of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(U.body().legal(), List.of(fact(0), fact(1), renamed(fact(2), firstDenial().id().value(), 3)), List.of())),
+          "UPDATE factual_contention SET id = 'U1-D1' WHERE id = 'U1-F3'"),
+      refused("a denial is given the id of a legal contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> withDenial(new Denial(new DenialId(legal(0).id().value()), s("A third denial."), firstDenial().basis()))),
+          "UPDATE denial SET id = 'U1-L1' WHERE id = 'U1-D2'"),
+      accepted("a contention of another paper has the id that a factual contention of this paper has", EnumSet.of(Theme.DUPLICATE_ID), BaseStore.SMALLEST,
+          allows(() -> new Body(N.body().purpose(), List.of(new LegalContention(new ContentionId(fact(0).id().value()), 1, ContentionKind.CLAIM, Optional.empty(),
+              s("A claim of another paper."), List.of(new NonfrivolousArgument(ArgumentMode.EXTEND, s("an argument"), List.of())))), List.of(), N.body().denials(), List.of(), N.body().verification())),
+          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-F1', 'N1', 1, 'CLAIM', NULL, 'A claim of another paper.')",
+          "INSERT INTO warrant (legal_contention_id, kind, mode, argument) VALUES ('U1-F1', 'ARGUMENT', 'EXTEND', 'an argument')"),
 
       // ---- the links between a legal and a factual contention
       refused("a link to a factual contention that does not exist", EnumSet.of(Theme.DANGLING_LINK, Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",

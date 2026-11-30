@@ -59,21 +59,28 @@ class ComposerRefusalsTest {
   private final Rule11Composer composer = new Rule11Composer();
 
   /**
-   * {@code Node.id()} is unique within a document, and so is the {@code data-id} that a format writes. A legal and a factual contention may have one id in
-   * the domain (ids are checked within each kind), and a contention may be called {@code identity} or {@code b_2} or have the id of the paper; such a paper
-   * has no document, because the document would have two nodes of one id.
+   * {@code Node.id()} is unique within a document, and so is the {@code data-id} that a format writes. A legal and a factual contention cannot share an id
+   * (the body refuses it: see {@code BodyTest}), but a contention may be called {@code identity} or {@code b_2}, which the structure of the document uses, or have the
+   * id of the paper; such a paper has no document, because the document would have two nodes of one id. The document's own check is the backstop of the body's.
    */
   @TestFactory
-  Stream<DynamicTest> aPaperWhoseContentionsShareAnIdWithEachOtherOrWithTheDocumentHasNoDocument() {
+  Stream<DynamicTest> aPaperWhoseContentionHasAnIdThatTheDocumentUsesAlreadyHasNoDocument() {
     ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
-    return Stream.of("X1", "identity", "b_2", "S1").map(id -> dynamicTest(id, () -> {
-      Body body = Samples.body(
-          List.of(Samples.legal(id, 1, "A legal contention (a placeholder).", law)),
-          List.of(Samples.fact(id, 1, "A fact (a placeholder).", new Anticipated(List.of(Identification.of(Statement.of("a record"))), Optional.empty()))),
-          new Denials.None(), List.of(), new NotRequired());
+    return Stream.of("identity", "b_2", "S1").map(id -> dynamicTest(id, () -> {
+      Body body = Samples.body(List.of(Samples.legal(id, 1, "A legal contention (a placeholder).", law)), List.of(), new Denials.None(), List.of(), new NotRequired());
       IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> composer.compose(Samples.pleading(body)));
       assertTrue(e.getMessage().contains("two nodes of the document have the id"), e.getMessage());
     }));
+  }
+
+  @Test
+  void aLegalAndAFactualContentionThatShareAnIdAreNotAPaperAtAll() {
+    ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
+    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> Samples.body(
+        List.of(Samples.legal("X1", 1, "A legal contention (a placeholder).", law)),
+        List.of(Samples.fact("X1", 1, "A fact (a placeholder).", new Anticipated(List.of(Identification.of(Statement.of("a record"))), Optional.empty()))),
+        new Denials.None(), List.of(), new NotRequired()));
+    assertTrue(e.getMessage().contains("the id X1 is used by a legal contention and by a factual contention"), e.getMessage());
   }
 
   @Test
