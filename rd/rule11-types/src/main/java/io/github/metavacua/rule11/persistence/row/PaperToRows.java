@@ -116,6 +116,7 @@ public final class PaperToRows {
     private final List<FactEvidenceRow> factEvidence = new ArrayList<>();
     private final List<IdentificationRow> identifications = new ArrayList<>();
     private final List<SupportsEdgeRow> edges = new ArrayList<>();
+    private final Set<List<String>> linked = new HashSet<>();
     private final List<DenialRow> denials = new ArrayList<>();
     private final List<DenialEvidenceRow> denialEvidence = new ArrayList<>();
     private final List<DenialIdentificationRow> denialIdentifications = new ArrayList<>();
@@ -278,9 +279,8 @@ public final class PaperToRows {
 
     private void link(SupportsLink link) {
       SupportsEdgeRow row = new SupportsEdgeRow(link.legal().value(), link.fact().value(), link.basis().name());
-      for (SupportsEdgeRow other : edges)
-        if (other.legalId().equals(row.legalId()) && other.factId().equals(row.factId()))
-          throw new UnstorablePaperException("the paper links " + row.legalId() + " to " + row.factId() + " twice, and the store holds one link for a pair");
+      if (!linked.add(List.of(row.legalId(), row.factId())))
+        throw new UnstorablePaperException("the paper links " + row.legalId() + " to " + row.factId() + " twice, and the store holds one link for a pair");
       edges.add(row);
     }
 
