@@ -24,7 +24,7 @@ import com.tngtech.archunit.library.dependencies.SliceIdentifier;
  * they must hold, and over deliberately bad sample classes under another root, where each must fail: a rule that cannot fail proves nothing.
  *
  * <p>The packages are those of the design: {@code shared} and {@code rule} (value types and the vocabulary of the rule), {@code domain}, {@code document},
- * {@code compose}, {@code render} (with {@code render.xml}) and {@code persistence}. Dependencies point inward.
+ * {@code compose}, {@code render} and {@code persistence}. Dependencies point inward.
  */
 final class ArchitectureRules {
 
@@ -71,10 +71,10 @@ final class ArchitectureRules {
   }
 
   ArchRule renderImportsOnlyDocumentSharedAndRule() {
-    // The JDK's XML API (javax.xml) is allowed here; StAX in particular is restricted to render.xml by xmlStreamIsUsedOnlyByTheXmlWriter().
+    // The JDK's XML (javax.xml, the DOM and SAX) is what the renderers write with; xmlIsUsedOnlyByRender() keeps it out of everything else.
     return classes().that().resideInAPackage(pkg("render")).should().onlyDependOnClassesThat()
-        .resideInAnyPackage(plus(any("render", "document", "shared", "rule"), "java..", "javax.xml.."))
-        .as("render imports only document, shared and rule (besides java.* and the JDK's javax.xml)");
+        .resideInAnyPackage(plus(any("render", "document", "shared", "rule"), "java..", "javax.xml..", "org.w3c.dom..", "org.xml.sax.."))
+        .as("render imports only document, shared and rule (besides java.* and the JDK's XML: javax.xml, org.w3c.dom, org.xml.sax)");
   }
 
   ArchRule renderDoesNotKnowTheDomainOrPersistence() {
@@ -115,17 +115,11 @@ final class ArchitectureRules {
         .as("only the persistence package imports java.sql");
   }
 
-  /**
-   * Only {@code render.xml} imports {@code javax.xml.stream}: XML is written by the one writer there. A class outside it that has a reason to use StAX
-   * (to read, say) is listed in {@code allowedOutsideRenderXml} by the test that lists it, with the reason.
-   */
-  ArchRule xmlStreamIsUsedOnlyByTheXmlWriter(List<String> allowedOutsideRenderXml) {
-    return noClasses().that().resideOutsideOfPackage(pkg("render.xml"))
-        .and(new com.tngtech.archunit.base.DescribedPredicate<JavaClass>("are not among the classes allowed to use StAX " + allowedOutsideRenderXml) {
-          @Override public boolean test(JavaClass c) { return !allowedOutsideRenderXml.contains(c.getName()); }
-        })
-        .should().dependOnClassesThat().resideInAPackage("javax.xml.stream..")
-        .as("only render.xml imports javax.xml.stream");
+  /** The JDK's XML ({@code javax.xml}, the DOM in {@code org.w3c.dom} and SAX in {@code org.xml.sax}) is used only by the render packages. */
+  ArchRule xmlIsUsedOnlyByRender() {
+    return noClasses().that().resideOutsideOfPackage(pkg("render")).should().dependOnClassesThat()
+        .resideInAnyPackage("javax.xml..", "org.w3c.dom..", "org.xml.sax..")
+        .as("only render imports the JDK's XML (javax.xml, org.w3c.dom, org.xml.sax)");
   }
 
   // ------------------------------------------------------------------------------------------------ the shape of the types

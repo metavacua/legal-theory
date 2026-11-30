@@ -1,57 +1,87 @@
 package io.github.metavacua.rule11.verify;
 
 import java.util.List;
+import java.util.Objects;
 
-import io.github.metavacua.rule11.render.xml.XmlElement;
-import io.github.metavacua.rule11.render.xml.XmlNode;
+import org.w3c.dom.Document;
+import org.w3c.dom.Element;
+import org.w3c.dom.Node;
 
 /**
- * Builders for the patterns of RELAX NG, as {@link XmlElement} trees. They hold no state; they exist so that the grammar is built as a tree of elements
- * and written by the one XML writer of the project, and never put together as text.
+ * Builders for the patterns of RELAX NG, as elements of one DOM of the JDK, which {@link io.github.metavacua.rule11.render.DomWriter} writes. They hold no
+ * state but the document that the elements belong to, and they exist so that the grammar is built as a tree of elements and never put together as text.
  */
 final class RngPatterns {
 
-  private RngPatterns() { }
+  /** The namespace of RELAX NG (ISO/IEC 19757-2). */
+  static final String NAMESPACE = "http://relaxng.org/ns/structure/1.0";
 
-  static XmlElement define(String name, XmlNode... content) { return XmlElement.of(RngTag.DEFINE).attr("name", name).children(List.of(content)).build(); }
+  /** The namespace of the annotations that RELAX NG allows anywhere (a foreign element is ignored by validators). */
+  static final String ANNOTATIONS = "http://relaxng.org/ns/compatibility/annotations/1.0";
 
-  static XmlElement element(String name, XmlNode... content) { return XmlElement.of(RngTag.ELEMENT).attr("name", name).children(List.of(content)).build(); }
+  private final Document dom;
 
-  static XmlElement attribute(String name, XmlNode... content) { return XmlElement.of(RngTag.ATTRIBUTE).attr("name", name).children(List.of(content)).build(); }
+  RngPatterns(Document dom) { this.dom = Objects.requireNonNull(dom, "dom"); }
+
+  /** An element of RELAX NG with the attributes given as names and values in turn, and the content. */
+  Element pattern(String local, List<? extends Node> content, String... attributes) { return create(NAMESPACE, local, content, attributes); }
+
+  private Element create(String namespace, String local, List<? extends Node> content, String... attributes) {
+    Element e = dom.createElementNS(namespace, local);
+    for (int i = 0; i < attributes.length; i += 2) e.setAttributeNS(null, attributes[i], attributes[i + 1]);
+    for (Node child : content) e.appendChild(child);
+    return e;
+  }
+
+  Element define(String name, Node... content) { return pattern("define", List.of(content), "name", name); }
+
+  Element element(String name, Node... content) { return pattern("element", List.of(content), "name", name); }
+
+  Element attribute(String name, Node... content) { return pattern("attribute", List.of(content), "name", name); }
 
   /** An attribute whose value is exactly the given text (an XML Schema {@code string}: white space is not normalised). */
-  static XmlElement attributeValue(String name, String value) { return attribute(name, value(value)); }
+  Element attributeValue(String name, String value) { return attribute(name, value(value)); }
 
   /** A value that is exactly the given text. */
-  static XmlElement value(String text) { return XmlElement.of(RngTag.VALUE).attr("type", "string").text(text).build(); }
+  Element value(String text) {
+    Element value = pattern("value", List.of(), "type", "string");
+    value.setTextContent(text);
+    return value;
+  }
 
-  static XmlElement text() { return XmlElement.of(RngTag.TEXT).build(); }
+  Element text() { return pattern("text", List.of()); }
 
-  static XmlElement empty() { return XmlElement.of(RngTag.EMPTY).build(); }
+  Element empty() { return pattern("empty", List.of()); }
 
-  static XmlElement ref(String name) { return XmlElement.of(RngTag.REF).attr("name", name).build(); }
+  Element ref(String name) { return pattern("ref", List.of(), "name", name); }
 
   /** A string that matches a regular expression of XML Schema, exactly: white space is not normalised first. */
-  static XmlElement stringPattern(String regex) {
-    return XmlElement.of(RngTag.DATA).attr("type", "string").child(XmlElement.of(RngTag.PARAM).attr("name", "pattern").text(regex).build()).build();
+  Element stringPattern(String regex) {
+    Element param = pattern("param", List.of(), "name", "pattern");
+    param.setTextContent(regex);
+    return pattern("data", List.of(param), "type", "string");
   }
 
   /** One of the options; the empty list of options is not a choice and is refused. */
-  static XmlElement choice(List<? extends XmlNode> options) {
+  Element choice(List<? extends Node> options) {
     if (options.isEmpty()) throw new IllegalArgumentException("a choice has at least one option");
-    return XmlElement.of(RngTag.CHOICE).children(options).build();
+    return pattern("choice", options);
   }
 
   /** The items one after the other; a single item stands for itself and no item is the empty pattern. */
-  static XmlElement group(List<? extends XmlNode> items) {
+  Element group(List<? extends Node> items) {
     if (items.isEmpty()) return empty();
-    if (items.size() == 1 && items.get(0) instanceof XmlElement only) return only;
-    return XmlElement.of(RngTag.GROUP).children(items).build();
+    if (items.size() == 1 && items.get(0) instanceof Element only) return only;
+    return pattern("group", items);
   }
 
-  /** The body, made optional, repeated or repeated at least once, according to the tag. */
-  static XmlElement wrap(RngTag tag, XmlNode... body) { return XmlElement.of(tag).children(List.of(body)).build(); }
+  /** The body, made optional ({@code optional}), repeated ({@code zeroOrMore}) or repeated at least once ({@code oneOrMore}), according to the name. */
+  Element wrap(String local, Node... body) { return pattern(local, List.of(body)); }
 
   /** A note for the reader of the grammar, in the annotation namespace of RELAX NG, which validators ignore. */
-  static XmlElement documentation(String text) { return XmlElement.of(RngTag.DOCUMENTATION).text(text).build(); }
+  Element documentation(String text) {
+    Element note = create(ANNOTATIONS, "documentation", List.of());
+    note.setTextContent(text);
+    return note;
+  }
 }

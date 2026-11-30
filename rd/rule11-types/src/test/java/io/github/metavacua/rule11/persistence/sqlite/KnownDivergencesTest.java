@@ -44,8 +44,9 @@ import io.github.metavacua.rule11.shared.Statement;
  * <p>The store is stricter than the model where it keys a row by what the row is about: the model lets a contention cite one item of evidence twice, or a
  * warrant one authority, or two papers give one id to two different items; the store has one row for each, and the adapter refuses such a paper with an
  * {@link UnstorablePaperException} instead of changing it. The schema is looser than the model where a CHECK constraint cannot say what the model says:
- * XML 1.0 characters, and white space other than the space; there the loader refuses the rows with a {@link CorruptStoreException}. {@code Body} would be the
- * place to forbid the first kind, and then these cases would be defects of both.
+ * white space other than the space; there the loader refuses the rows with a {@link CorruptStoreException}. (A character that XML 1.0 forbids is not one of
+ * these any more: the model keeps any text, and the XML renderers refuse it when they write.) {@code Body} would be the place to forbid the first kind, and
+ * then these cases would be defects of both.
  */
 class KnownDivergencesTest {
 
@@ -139,16 +140,16 @@ class KnownDivergencesTest {
 
   // ------------------------------------------------------------------------------------------------ the schema is looser than the model
 
+  /** Not a divergence now: text is text, so the database, the model and the loader keep a character that XML 1.0 forbids, and the XML renderers refuse it when they write. */
   @Test
-  void aCharacterThatXmlCannotCarryIsInTheDatabaseAndRefusedByTheLoader() throws SQLException {
+  void aCharacterThatXmlCannotCarryIsInTheDatabaseAndInTheModelAndTheLoaderKeepsIt() throws SQLException {
     TestStore store = base.copyIn(shared);
     assertDoesNotThrow(() -> store.execute("UPDATE legal_contention SET text = 'a claim' || char(1) WHERE id = 'U1-L1'"));
     assertEquals(List.of(), store.violatingViews());
 
-    assertThrows(IllegalArgumentException.class, () -> s("a claim\u0001"));   // the model refuses it
-    CorruptStoreException refused = assertThrows(CorruptStoreException.class, () -> store.repository().find(new PaperId("U1")));
-    assertTrue(refused.getMessage().contains("U+0001"), refused.getMessage());
-    assertEquals(PersistenceFixtures.signed("S1"), store.repository().find(new PaperId("S1")).orElseThrow(), "the other papers still load");
+    assertEquals("a claim\u0001", s("a claim\u0001").text());   // the model keeps it
+    assertEquals("a claim\u0001", store.repository().find(new PaperId("U1")).orElseThrow().body().legal().get(0).text().text());
+    assertEquals(PersistenceFixtures.signed("S1"), store.repository().find(new PaperId("S1")).orElseThrow(), "the other papers load as they did");
   }
 
   @Test

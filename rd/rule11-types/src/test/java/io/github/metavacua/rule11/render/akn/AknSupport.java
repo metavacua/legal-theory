@@ -3,6 +3,7 @@ package io.github.metavacua.rule11.render.akn;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.io.StringWriter;
 import java.io.UncheckedIOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -14,6 +15,12 @@ import java.util.Optional;
 import javax.xml.XMLConstants;
 import javax.xml.parsers.DocumentBuilderFactory;
 import javax.xml.parsers.ParserConfigurationException;
+import javax.xml.transform.OutputKeys;
+import javax.xml.transform.Transformer;
+import javax.xml.transform.TransformerException;
+import javax.xml.transform.TransformerFactory;
+import javax.xml.transform.dom.DOMSource;
+import javax.xml.transform.stream.StreamResult;
 
 import org.w3c.dom.Document;
 import org.w3c.dom.Element;
@@ -79,6 +86,20 @@ final class AknSupport {
       throw new IllegalStateException("the XML is not well-formed: " + e.getMessage(), e);
     } catch (IOException e) {
       throw new UncheckedIOException(e);
+    }
+  }
+
+  /** The node as XML text, written by the JDK's identity transform, with no declaration: for a message that shows a tree, and for a file that a tool reads. */
+  static String xml(Node node) {
+    try {
+      Transformer identity = TransformerFactory.newDefaultInstance().newTransformer();
+      identity.setOutputProperty(OutputKeys.METHOD, "xml");
+      identity.setOutputProperty(OutputKeys.OMIT_XML_DECLARATION, "yes");
+      StringWriter out = new StringWriter();
+      identity.transform(new DOMSource(node), new StreamResult(out));
+      return out.toString();
+    } catch (TransformerException e) {
+      throw new IllegalStateException("the node cannot be written: " + e.getMessage(), e);
     }
   }
 

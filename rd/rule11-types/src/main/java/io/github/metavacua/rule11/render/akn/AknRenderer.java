@@ -1,25 +1,28 @@
 package io.github.metavacua.rule11.render.akn;
 
 import java.io.IOException;
-import java.io.StringWriter;
 import java.time.format.DateTimeFormatter;
+import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Objects;
 import java.util.Set;
 
+import org.w3c.dom.Element;
+
+import io.github.metavacua.rule11.document.Clause;
+import io.github.metavacua.rule11.document.Datum;
 import io.github.metavacua.rule11.document.Heading;
+import io.github.metavacua.rule11.document.Level;
 import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.Paragraph;
 import io.github.metavacua.rule11.document.Punctuation;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Span;
-import io.github.metavacua.rule11.document.paper.DateSentence;
 import io.github.metavacua.rule11.document.paper.Document;
 import io.github.metavacua.rule11.document.paper.Identity;
 import io.github.metavacua.rule11.document.paper.IdentityParagraph;
-import io.github.metavacua.rule11.document.paper.ProponentSentence;
 import io.github.metavacua.rule11.document.representations.ArgumentWarrant;
 import io.github.metavacua.rule11.document.representations.BeliefDenialParagraph;
 import io.github.metavacua.rule11.document.representations.ExistingLawWarrant;
@@ -34,10 +37,9 @@ import io.github.metavacua.rule11.document.signature.SignedParagraph;
 import io.github.metavacua.rule11.document.signature.SignerParagraph;
 import io.github.metavacua.rule11.document.signature.UnsignedParagraph;
 import io.github.metavacua.rule11.document.signature.VerificationParagraph;
+import io.github.metavacua.rule11.render.DomWriter;
 import io.github.metavacua.rule11.render.Renderer;
-import io.github.metavacua.rule11.render.xml.XmlElement;
-import io.github.metavacua.rule11.render.xml.XmlNode;
-import io.github.metavacua.rule11.render.xml.XmlWriter;
+import io.github.metavacua.rule11.shared.Checks;
 
 /**
  * Akoma Ntoso 3.0 (OASIS LegalDocML, namespace {@code http://docs.oasis-open.org/legaldocml/ns/akn/3.0}). The document is {@code akomaNtoso/doc}, and it holds,
@@ -59,7 +61,7 @@ import io.github.metavacua.rule11.render.xml.XmlWriter;
  * {@code signer}. The other paragraphs are known by their fixed ids ({@code a_unsigned}, {@code a_signed}, {@code a_verification}, {@code b_1_1},
  * {@code b_4_none}).
  *
- * <p>The tree is built from {@link XmlElement}s and written by {@link XmlWriter}. No white space is added inside any element that has text. The format is
+ * <p>The document is built as a DOM of the JDK and written by {@link DomWriter}. No white space is added inside any element that has text. The format is
  * specified in {@code spec/akn-format.md}, and {@code spec/rule11-akn.sch} states what the Akoma Ntoso schema cannot. For the repository's certification:
  *
  * <pre>{@code
@@ -74,13 +76,16 @@ public final class AknRenderer implements Renderer {
   /** The name of the {@code doc}: the kind of document it is. */
   private static final String DOCUMENT_NAME = "rule-11-certification";
 
+  /** The elements that this renderer writes with inline content: white space inside them is part of the text, so none is added there. */
+  private static final Set<String> INLINE = Set.of("p", "num", "heading", "docTitle", "docProponent", "docDate", "ref");
+
   private static final MetaReference EXISTING_LAW = new MetaReference("existing-law");
   private static final MetaReference EXTENSION_OF_LAW = new MetaReference("extension-of-law");
   private static final MetaReference NEW_LAW = new MetaReference("new-law");
 
   private final AknMeta meta;
   private final AknOptions options;
-  private final Inline inline;
+  private final DomWriter xml = new DomWriter();
 
   /**
    * @throws IllegalArgumentException if the options name a proponent that the metadata does not describe
@@ -93,7 +98,6 @@ public final class AknRenderer implements Renderer {
         throw new IllegalArgumentException("the proponent refers to " + proponent.refersTo() + ", but no element of the metadata has the eId " + proponent.eId());
       }
     });
-    this.inline = new Inline(options.links());
   }
 
   /** A renderer whose metadata is read from XML text: a {@code meta} element, or a whole Akoma Ntoso document whose {@code meta} is taken. See {@link AknMeta#parse}. */
@@ -103,25 +107,31 @@ public final class AknRenderer implements Renderer {
 
   @Override public String extension() { return "akn.xml"; }
 
+  /**
+   * @throws IllegalArgumentException if two nodes of the document have the same id, or a node has the id of an element of the metadata (the eId of every
+   *                                  element of an Akoma Ntoso document is unique), or the document holds a character that XML cannot hold
+   */
   @Override public void render(Document<? extends SignaturePart> document, Appendable out) throws IOException {
-    StringWriter sw = new StringWriter();
-    new XmlWriter().write(tree(document), sw);
-    out.append(sw.toString());
+    requireUniqueIds(document);
+    org.w3c.dom.Document dom = xml.newDocument();
+    Element root = dom.createElementNS(AknMeta.NAMESPACE, "akomaNtoso");
+    dom.appendChild(root);
+    Element doc = add(root, "doc", "name", DOCUMENT_NAME);
+    doc.appendChild(dom.importNode(meta.element(), true));
+    preface(add(doc, "preface"), document.identity());
+    Element mainBody = add(doc, "mainBody");
+    for (Node node : document.children()) {
+      if (!(node instanceof Identity)) node(mainBody, node);
+    }
+    xml.write(dom, INLINE, out);
   }
 
-  /**
-   * The document as an XML tree, before it is written.
-   *
-   * @throws IllegalArgumentException if two nodes of the document have the same id, or a node has the id of an element of the metadata: the eId of every
-   *                                  element of an Akoma Ntoso document is unique
-   */
-  XmlElement tree(Document<? extends SignaturePart> document) {
-    requireUniqueIds(document);
-    XmlElement doc = XmlElement.of(AknTag.DOC).attr("name", DOCUMENT_NAME)
-        .child(meta.element())
-        .child(preface(document.identity()))
-        .child(mainBody(document)).build();
-    return XmlElement.of(AknTag.AKOMA_NTOSO).child(doc).build();
+  /** A new element of Akoma Ntoso, the last child of the parent, with the attributes given as names and values in turn. */
+  private static Element add(Element parent, String name, String... attributes) {
+    Element child = parent.getOwnerDocument().createElementNS(AknMeta.NAMESPACE, name);
+    for (int i = 0; i < attributes.length; i += 2) child.setAttributeNS(null, attributes[i], attributes[i + 1]);
+    parent.appendChild(child);
+    return child;
   }
 
   // ------------------------------------------------------------------------------------------------ identifiers
@@ -141,65 +151,75 @@ public final class AknRenderer implements Renderer {
 
   // ------------------------------------------------------------------------------------------------ preface
 
-  private XmlElement preface(Identity identity) {
+  private void preface(Element preface, Identity identity) {
     IdentityParagraph facts = identity.paragraph();
-    return XmlElement.of(AknTag.PREFACE)
-        .child(p(List.of(XmlElement.of(AknTag.DOC_TITLE).text(identity.title().text()).build())))
-        .child(p(inline.of(facts.category())))
-        .child(p(inline.of(facts.court())))
-        .child(p(List.of(proponent(facts.proponent()))))
-        .child(p(List.of(date(facts.date()))))
-        .child(p(inline.of(facts.matter()))).build();
-  }
-
-  private XmlElement proponent(ProponentSentence sentence) {
-    XmlElement.Builder proponent = XmlElement.of(AknTag.DOC_PROPONENT);
-    options.proponent().ifPresent(reference -> proponent.attr("refersTo", reference.refersTo()));
-    return proponent.children(inline.of(sentence)).build();
-  }
-
-  private XmlElement date(DateSentence sentence) {
-    return XmlElement.of(AknTag.DOC_DATE).attr("date", DateTimeFormatter.ISO_LOCAL_DATE.format(sentence.value())).children(inline.of(sentence)).build();
-  }
-
-  private static XmlElement p(List<? extends XmlNode> content) {
-    return XmlElement.of(AknTag.P).children(content).build();
+    add(add(preface, "p"), "docTitle").setTextContent(identity.title().text());
+    inline(add(preface, "p"), spans(facts.category()));
+    inline(add(preface, "p"), spans(facts.court()));
+    Element proponent = add(add(preface, "p"), "docProponent");
+    options.proponent().ifPresent(reference -> proponent.setAttributeNS(null, "refersTo", reference.refersTo()));
+    inline(proponent, spans(facts.proponent()));
+    inline(add(add(preface, "p"), "docDate", "date", DateTimeFormatter.ISO_LOCAL_DATE.format(facts.date().value())), spans(facts.date()));
+    inline(add(preface, "p"), spans(facts.matter()));
   }
 
   // ------------------------------------------------------------------------------------------------ main body
 
-  private XmlElement mainBody(Document<? extends SignaturePart> document) {
-    XmlElement.Builder body = XmlElement.of(AknTag.MAIN_BODY);
-    for (Node node : document.children()) {
-      if (!(node instanceof Identity)) body.child(node(node));
-    }
-    return body.build();
+  /** The element for a level of the document. The document itself is the {@code doc} element, not a level of its own. */
+  static String elementOf(Level level) {
+    return switch (level) {
+      case DOCUMENT -> throw new IllegalArgumentException("the document is the doc element, and no node of a document is a document");
+      case PART -> "part";
+      case SECTION -> "section";
+      case SUBSECTION -> "subsection";
+      case PARAGRAPH -> "paragraph";
+    };
   }
 
-  private XmlElement node(Node node) {
-    XmlElement.Builder element = XmlElement.of(AknTag.of(node.level())).attr("eId", node.id());
+  private void node(Element parent, Node node) {
+    Element element = add(parent, elementOf(node.level()), "eId", node.id());
     if (node instanceof Paragraph paragraph) kind(paragraph, element);
     node.heading().ifPresent(heading -> numberAndHeading(heading, element));
-    if (!node.sentences().isEmpty()) element.child(content(node.sentences()));
-    for (Node child : node.children()) element.child(node(child));
-    return element.build();
+    if (!node.sentences().isEmpty()) {
+      Element content = add(element, "content");
+      for (Sentence sentence : node.sentences()) inline(add(content, "p"), spans(sentence));
+    }
+    for (Node child : node.children()) node(element, child);
   }
 
   /** A heading that begins with a numeral is a {@code num}, the numeral, and a {@code heading}, the rest without the space that separates them. */
-  private void numberAndHeading(Heading heading, XmlElement.Builder element) {
+  private void numberAndHeading(Heading heading, Element element) {
     List<Span> spans = heading.spans();
     int words = 0;
     if (heading.numeral().isPresent()) {
-      element.child(XmlElement.of(AknTag.NUM).text(heading.numeral().orElseThrow().text()).build());
+      add(element, "num").setTextContent(heading.numeral().orElseThrow().text());
       words = spans.size() > 1 && spans.get(1) == Punctuation.SPACE ? 2 : 1;
     }
-    if (words < spans.size()) element.child(XmlElement.of(AknTag.HEADING).children(inline.of(spans.subList(words, spans.size()))).build());
+    if (words < spans.size()) inline(add(element, "heading"), spans.subList(words, spans.size()));
   }
 
-  private XmlElement content(List<? extends Sentence> sentences) {
-    XmlElement.Builder content = XmlElement.of(AknTag.CONTENT);
-    for (Sentence sentence : sentences) content.child(p(inline.of(sentence)));
-    return content.build();
+  // ------------------------------------------------------------------------------------------------ the text of an element
+
+  /** The spans of a sentence, clause after clause. */
+  private static List<Span> spans(Sentence sentence) {
+    List<Span> spans = new ArrayList<>();
+    for (Clause clause : sentence.clauses()) spans.addAll(clause.spans());
+    return spans;
+  }
+
+  /**
+   * The content of an element that holds text: the text of each span exactly as it is, so that the text of a {@code p} is the text of the sentence it was made
+   * from, with nothing added and nothing left out (the DOM's normalisation joins the adjacent text nodes); and a {@code ref} for each datum that links to its
+   * source, whose href the link policy gives.
+   */
+  private void inline(Element parent, List<? extends Span> spans) {
+    for (Span span : spans) {
+      if (span instanceof Datum datum && datum.link().isPresent()) {
+        add(parent, "ref", "href", Checks.nonBlank(options.links().href(datum.link().orElseThrow()), "the href of a link")).setTextContent(datum.text());
+      } else {
+        parent.appendChild(parent.getOwnerDocument().createTextNode(span.text()));
+      }
+    }
   }
 
   // ------------------------------------------------------------------------------------------------ the kinds of paragraph
@@ -208,14 +228,17 @@ public final class AknRenderer implements Renderer {
    * Marks a paragraph with its kind where its id does not give it. The paragraphs are an open set (the interface is not sealed), so a paragraph of a kind that
    * this method does not know is refused rather than written without a mark.
    */
-  void kind(Paragraph paragraph, XmlElement.Builder element) {
+  void kind(Paragraph paragraph, Element element) {
     switch (paragraph) {
-      case LegalContentionParagraph contention -> element.attr("class", "legal-contention").attr("refersTo", warrantKind(contention).refersTo());
-      case SupportedParagraph supported -> element.attr("class", "factual-contention");
-      case IdentifiedParagraph identified -> element.attr("class", "likely-evidentiary-support");
-      case WarrantedDenialParagraph denial -> element.attr("class", "warranted-denial");
-      case BeliefDenialParagraph denial -> element.attr("class", "belief-denial");
-      case SignerParagraph signer -> element.attr("class", "signer");
+      case LegalContentionParagraph contention -> {
+        element.setAttributeNS(null, "class", "legal-contention");
+        element.setAttributeNS(null, "refersTo", warrantKind(contention).refersTo());
+      }
+      case SupportedParagraph supported -> element.setAttributeNS(null, "class", "factual-contention");
+      case IdentifiedParagraph identified -> element.setAttributeNS(null, "class", "likely-evidentiary-support");
+      case WarrantedDenialParagraph denial -> element.setAttributeNS(null, "class", "warranted-denial");
+      case BeliefDenialParagraph denial -> element.setAttributeNS(null, "class", "belief-denial");
+      case SignerParagraph signer -> element.setAttributeNS(null, "class", "signer");
       case UnsignedParagraph unsigned -> { }
       case SignedParagraph signed -> { }
       case VerificationParagraph verification -> { }

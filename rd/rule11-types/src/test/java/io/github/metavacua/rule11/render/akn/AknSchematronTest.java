@@ -10,10 +10,10 @@ import static io.github.metavacua.rule11.render.akn.DomEdit.setText;
 import static io.github.metavacua.rule11.render.akn.DomEdit.unwrap;
 import static io.github.metavacua.rule11.render.akn.DomEdit.unwrapRefs;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assumptions.assumeTrue;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
-import java.io.InputStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
@@ -38,7 +38,8 @@ import io.github.metavacua.rule11.support.Fixtures;
 /**
  * The Schematron rules of {@code spec/rule11-akn.sch}, which say what the Akoma Ntoso schema cannot. A document that is right passes every rule. For each rule
  * there is a document that is made wrong in one way, as an edit of the DOM of a right one, and the test says which rules it breaks, exactly; and whether the
- * schema would have accepted it, which for most of the edits it would: those are the defects that only these rules find.
+ * schema would have accepted it, which for most of the edits it would: those are the defects that only these rules find. The rules are run by lxml (see
+ * {@link AknSchematron}: the JDK has no Schematron), so these tests are skipped where {@code python3} with lxml is not.
  */
 class AknSchematronTest {
 
@@ -50,22 +51,32 @@ class AknSchematronTest {
 
   private Document akn(Paper<Frcp11> paper) { return AknSupport.parse(renderer.render(composer.compose(paper))); }
 
+  private static void needPython() { assumeTrue(Python.hasLxml(), "python3 with lxml is not available here, so the rules of spec/rule11-akn.sch are not run"); }
+
   // ------------------------------------------------------------------------------------------------ the documents that are right
 
   @Test
-  void theUnsignedFixturePassesEveryRule() { assertEquals(List.of(), schematron.failures(akn(Fixtures.everyKind()))); }
+  void theUnsignedFixturePassesEveryRule() {
+    needPython();
+    assertEquals(List.of(), schematron.failures(akn(Fixtures.everyKind())));
+  }
 
   @Test
-  void theSignedFixturePassesEveryRule() { assertEquals(List.of(), schematron.failures(akn(Fixtures.signed(Fixtures.everyKind())))); }
+  void theSignedFixturePassesEveryRule() {
+    needPython();
+    assertEquals(List.of(), schematron.failures(akn(Fixtures.signed(Fixtures.everyKind()))));
+  }
 
   @Test
   void theSmallestPaperPassesEveryRuleUnsignedAndSigned() {
+    needPython();
     assertEquals(List.of(), schematron.failures(akn(Fixtures.smallest())));
     assertEquals(List.of(), schematron.failures(akn(Fixtures.signed(Fixtures.smallest()))));
   }
 
   @Test
   void thePapersThatFillTheOtherAlternativesPassEveryRule() {
+    needPython();
     assertEquals(List.of(), schematron.failures(akn(AknPapers.noDenialsStated())));
     assertEquals(List.of(), schematron.failures(akn(AknPapers.existingLawOnly())));
     assertEquals(List.of(), schematron.failures(akn(AknPapers.everyMode())));
@@ -73,6 +84,7 @@ class AknSchematronTest {
 
   @Test
   void theDocumentPassesEveryRuleWithTheMetadataOfTheRepositorysOwnCertification() throws IOException {
+    needPython();
     AknRenderer real = AknSupport.renderer(AknSupport.originalMeta());
     assertEquals(List.of(), schematron.failures(AknSupport.parse(real.render(composer.compose(Fixtures.signed(Fixtures.everyKind()))))));
   }
@@ -174,16 +186,16 @@ class AknSchematronTest {
   @ParameterizedTest(name = "{0}")
   @MethodSource("defects")
   void aDefectIsRejectedByTheRuleThatStatesIt(Defect defect) throws IOException {
+    needPython();
     Document d = akn(defect.signed ? Fixtures.signed(Fixtures.everyKind()) : Fixtures.everyKind());
-    assertEquals(List.of(), schematron.failures(d), "the document is right before the edit");
     defect.edit.accept(d);
-    writeForReading(defect, d);
-    assertEquals(defect.failures, new TreeSet<>(schematron.failures(d)), "the asserts that fail");
+    Path file = writeForReading(defect, d);
+    assertEquals(defect.failures, new TreeSet<>(schematron.failures(file)), "the asserts that fail (the document is right before the edit: see the tests above)");
     assertEquals(defect.schemaAccepts, AknXsd.errors(d).isEmpty(), "whether the Akoma Ntoso schema accepts the document: " + AknXsd.errors(d));
   }
 
-  /** The document with the defect, and the asserts that it must fail, in {@code target/test-output/defects}, for a reader or another Schematron engine. */
-  private static void writeForReading(Defect defect, Document d) throws IOException {
+  /** The document with the defect, and the asserts that it must fail, in {@code target/test-output/defects}, for a reader or another Schematron engine. Returns the file of the document. */
+  private static Path writeForReading(Defect defect, Document d) throws IOException {
     Path dir = Path.of("target", "test-output", "defects");
     Files.createDirectories(dir);
     String slug = defect.name.toLowerCase(java.util.Locale.ROOT).replaceAll("[^a-z0-9]+", "-").replaceAll("^-|-$", "");
@@ -193,18 +205,17 @@ class AknSchematronTest {
     out.setEncoding("UTF-8");
     out.setByteStream(bytes);
     ls.createLSSerializer().write(d, out);
-    Files.write(dir.resolve(slug + ".akn.xml"), bytes.toByteArray());
+    Path file = Files.write(dir.resolve(slug + ".akn.xml"), bytes.toByteArray());
     Files.writeString(dir.resolve(slug + ".fails"), String.join("\n", new TreeSet<>(defect.failures)) + "\n");
+    return file;
   }
 
   @Test
   void everyRuleIsBrokenByADefectOfTheTable() throws Exception {
     Set<String> rules = new TreeSet<>();
-    try (InputStream in = AknSchematronTest.class.getResourceAsStream("/" + AknSchematron.RULES)) {
-      Document sch = AknSupport.parse(new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8));
-      var asserts = sch.getElementsByTagNameNS(SCH, "assert");
-      for (int i = 0; i < asserts.getLength(); i++) rules.add(((Element) asserts.item(i)).getAttribute("id"));
-    }
+    Document sch = AknSupport.parse(Files.readString(AknSchematron.RULES));
+    var asserts = sch.getElementsByTagNameNS(SCH, "assert");
+    for (int i = 0; i < asserts.getLength(); i++) rules.add(((Element) asserts.item(i)).getAttribute("id"));
     Set<String> broken = new TreeSet<>();
     defects().forEach(defect -> broken.addAll(defect.failures));
     assertEquals(rules, broken, "a rule that no defect of the table breaks is a rule that no test would miss");

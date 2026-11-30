@@ -8,7 +8,6 @@ public record Statement(String text) {
   public Statement {
     Objects.requireNonNull(text, "text");
     if (text.isBlank()) throw new IllegalArgumentException("a statement must not be blank");
-    XmlChars.requireLegal(text);
   }
 
   public static Statement of(String text) { return new Statement(text); }

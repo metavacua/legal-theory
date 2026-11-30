@@ -16,6 +16,15 @@ public final class BadDomainTypes {
   /** Only persistence may use java.sql. */
   public record UsesSql(java.sql.Connection connection) { }
 
+  /** Only render may use the JDK's XML: the DOM... */
+  public record UsesDom(org.w3c.dom.Node node) { }
+
+  /** ...javax.xml... */
+  public record UsesJaxp(javax.xml.parsers.DocumentBuilder builder) { }
+
+  /** ...and SAX. */
+  public record UsesSax(org.xml.sax.InputSource source) { }
+
   /** A public mutable field. */
   public static final class PublicMutableField {
     public int count;

@@ -13,8 +13,8 @@ public final class BadRenderTypes {
   /** render must not import domain. */
   public record ImportsDomain(BadDomainTypes.Marker domain) { }
 
-  /** Only render.xml may use javax.xml.stream. */
-  public record UsesStax(javax.xml.stream.XMLStreamWriter writer) { }
+  /** The render packages may use the JDK's XML: this is the sample that no rule about XML may report. */
+  public record UsesXml(org.w3c.dom.Document document) { }
 
   /** An implementation of Renderer that can be extended. */
   public static class LooseRenderer implements Renderer { }

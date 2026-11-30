@@ -1,6 +1,7 @@
 package io.github.metavacua.rule11.render;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.ByteArrayInputStream;
@@ -8,6 +9,8 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.List;
 
 import javax.xml.XMLConstants;
 import javax.xml.parsers.DocumentBuilderFactory;
@@ -19,9 +22,12 @@ import org.w3c.dom.NodeList;
 import io.github.metavacua.rule11.compose.Rule11Composer;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.support.Fixtures;
 
 class XhtmlRendererTest {
+
+  private static final String XHTML = "http://www.w3.org/1999/xhtml";
 
   private final Rule11Composer composer = new Rule11Composer();
   private final XhtmlRenderer xhtml = new XhtmlRenderer();
@@ -38,11 +44,20 @@ class XhtmlRendererTest {
     UnsignedPaper<Frcp11> u = Fixtures.everyKind();
     Element unsigned = parse(xhtml.render(composer.compose(u))).getDocumentElement();
     assertEquals("html", unsigned.getLocalName());
-    assertEquals("http://www.w3.org/1999/xhtml", unsigned.getNamespaceURI());
+    assertEquals(XHTML, unsigned.getNamespaceURI());
     Element article = (Element) unsigned.getElementsByTagNameNS("*", "article").item(0);
     assertEquals("unsigned", article.getAttribute("data-state"));
     Element signed = (Element) parse(xhtml.render(composer.compose(Fixtures.signed(u)))).getElementsByTagNameNS("*", "article").item(0);
     assertEquals("signed", signed.getAttribute("data-state"));
+  }
+
+  @Test
+  void theFileIsXmlInUtf8WithTheNamespaceDeclaredOnTheRootAndNowhereElseAndEveryElementIsClosed() throws Exception {
+    String xml = xhtml.render(composer.compose(Fixtures.everyKind()));
+    assertTrue(xml.startsWith("<?xml version=\"1.0\" encoding=\"UTF-8\"?><html xmlns=\"" + XHTML + "\" "), xml.substring(0, 120));
+    assertEquals(1, xml.split("xmlns", -1).length - 1);
+    assertTrue(xml.contains("<meta charset=\"utf-8\"/>"), "the JDK writes a document whose root is named html as HTML unless it is told that this is XML, and then <meta> is not closed");
+    assertEquals("xhtml", xhtml.extension());
   }
 
   @Test
@@ -74,11 +89,105 @@ class XhtmlRendererTest {
   }
 
   @Test
+  void theBlocksAreOnLinesOfTheirOwnIndentedByTwoSpacesAndNoInlineElementIsBrokenOrIndented() throws Exception {
+    String xml = xhtml.render(composer.compose(Fixtures.signed(Fixtures.smallest())));
+    List<String> lines = xml.lines().toList();
+    assertTrue(lines.get(0).startsWith("<?xml version=\"1.0\" encoding=\"UTF-8\"?><html "), lines.get(0));
+    assertEquals("  <head>", lines.get(1));
+    assertEquals("    <meta charset=\"utf-8\"/>", lines.get(2));
+    assertTrue(lines.contains("  </head>") && lines.contains("  <body>") && lines.contains("  </body>"), xml);
+    assertTrue(lines.stream().anyMatch(l -> l.matches("    <article [^>]*>")), "the article is one level inside the body: " + xml);
+    assertEquals("</html>", lines.get(lines.size() - 1));
+    for (String line : lines) {
+      String tag = line.stripLeading();
+      if (tag.startsWith("<p ") || tag.matches("<h[1-5]>.*")) assertTrue(tag.matches("<(p|h[1-5])\\b.*</(p|h[1-5])>"), "a sentence or a heading is on one line: " + line);
+    }
+    assertEquals(lines.stream().filter(l -> l.stripLeading().startsWith("<section")).count(), lines.stream().filter(l -> l.stripLeading().equals("</section>")).count(),
+        "every section starts on a line of its own and ends on one");
+  }
+
+  @Test
   void writesTheFixtureForReading() throws IOException {
     Path dir = Path.of("target", "test-output");
     Files.createDirectories(dir);
     UnsignedPaper<Frcp11> u = Fixtures.everyKind();
     Files.writeString(dir.resolve("fixture-unsigned.xhtml"), xhtml.render(composer.compose(u)));
     Files.writeString(dir.resolve("fixture-signed.xhtml"), xhtml.render(composer.compose(Fixtures.signed(u))));
+  }
+
+  // ------------------------------------------------------------------------------------------------ what the JDK's DOM and Transformer do with the text
+
+  private static List<Element> children(Element parent, String local) {
+    List<Element> out = new ArrayList<>();
+    for (org.w3c.dom.Node n = parent.getFirstChild(); n != null; n = n.getNextSibling()) if (n instanceof Element e && local.equals(e.getLocalName())) out.add(e);
+    return out;
+  }
+
+  /** The text of the span with the origin, which must be there exactly once. */
+  private static String spanOf(org.w3c.dom.Document d, String origin) {
+    List<String> found = new ArrayList<>();
+    NodeList spans = d.getElementsByTagNameNS(XHTML, "span");
+    for (int i = 0; i < spans.getLength(); i++) if (origin.equals(((Element) spans.item(i)).getAttribute("data-origin"))) found.add(spans.item(i).getTextContent());
+    assertEquals(1, found.size(), origin);
+    return found.get(0);
+  }
+
+  /** What a signature binds, as {@code spec/xhtml-format.md} defines it, read from the parsed file and not from the document that the file was made from. */
+  private static String signedContentOf(org.w3c.dom.Document d) {
+    StringBuilder out = new StringBuilder();
+    Element article = (Element) d.getElementsByTagNameNS(XHTML, "article").item(0);
+    for (Element section : children(article, "section")) {
+      if (section.getAttribute("data-id").equals("identity") || section.getAttribute("data-id").equals("b")) appendContent(section, out);
+    }
+    return out.toString();
+  }
+
+  private static void appendContent(Element node, StringBuilder out) {
+    for (org.w3c.dom.Node n = node.getFirstChild(); n != null; n = n.getNextSibling()) {
+      if (n instanceof Element e && e.getLocalName().matches("h[1-5]")) out.append(e.getTextContent()).append('\n');
+    }
+    for (Element p : children(node, "p")) out.append(p.getTextContent()).append('\n');
+    for (Element section : children(node, "section")) appendContent(section, out);
+  }
+
+  @Test
+  void aCarriageReturnALineFeedAndATabInTextAndInAnAttributeAreReadBackUnchanged() throws Exception {
+    String purpose = "line one\r\nline two\tend\rlast\n";
+    String source = "https://example.invalid/a\r\nb\tc\rd\ne";
+    String xml = xhtml.render(composer.compose(Fixtures.withPurpose(purpose)));
+    assertTrue(xml.contains("line one&#13;\nline two"), "the carriage return is a character reference, for a parser would read a raw one as a line feed: " + xml);
+    assertEquals(purpose, spanOf(parse(xml), "FX0/purpose"));
+    org.w3c.dom.Document withLink = parse(xhtml.render(composer.compose(Fixtures.withEvidenceAt(source))));
+    NodeList spans = withLink.getElementsByTagNameNS(XHTML, "span");
+    List<String> links = new ArrayList<>();
+    for (int i = 0; i < spans.getLength(); i++) if (((Element) spans.item(i)).hasAttribute("data-link")) links.add(((Element) spans.item(i)).getAttribute("data-link"));
+    assertEquals(List.of(source), links, "an attribute value keeps them too: a parser turns an unescaped one into a space");
+  }
+
+  @Test
+  void theDigestThatASignatureBindsIsTheDigestOfTheTextOfTheParsedFileWhateverTheTextHolds() throws Exception {
+    for (String purpose : List.of("line one\r\nline two", "tab\tseparated", "a\rb", "<b>&amp;</b> \"x\" 'y' ]]>", "café 😀 —", "  padded  ")) {
+      var document = composer.compose(Fixtures.signed(Fixtures.withPurpose(purpose)));
+      org.w3c.dom.Document parsed = parse(xhtml.render(document));
+      assertEquals(document.signedContent(), signedContentOf(parsed), "the text that the file holds is the text that was signed: " + purpose);
+      assertEquals(document.contentDigest(), Sha256.of(signedContentOf(parsed)), purpose);
+      assertEquals("sha256:" + document.contentDigest().hex(), spanOf(parsed, "FX0/signature/digest"), "and the digest in the signed sentence is the digest of that text");
+    }
+  }
+
+  @Test
+  void theCharactersThatXmlEscapesAreWrittenAsEntitiesAndReadBackUnchanged() throws Exception {
+    String purpose = "a<b & c>d \"double\" and 'single' ]]> end";
+    String source = "https://example.invalid/search?a=1&b=<2>&c=\"3\"";
+    String text = xhtml.render(composer.compose(Fixtures.withPurpose(purpose)));
+    assertTrue(text.contains("a&lt;b &amp; c&gt;d \"double\" and 'single' ]]&gt; end"), text);
+    assertFalse(text.contains("a<b"), "no markup of the text is left to be read as markup");
+    assertEquals(purpose, spanOf(parse(text), "FX0/purpose"));
+    String attribute = xhtml.render(composer.compose(Fixtures.withEvidenceAt(source)));
+    assertTrue(attribute.contains("&amp;b=&lt;2&gt;&amp;c=&quot;3&quot;"), attribute);
+    NodeList spans = parse(attribute).getElementsByTagNameNS(XHTML, "span");
+    List<String> links = new ArrayList<>();
+    for (int i = 0; i < spans.getLength(); i++) if (((Element) spans.item(i)).hasAttribute("data-link")) links.add(((Element) spans.item(i)).getAttribute("data-link"));
+    assertEquals(List.of(source), links);
   }
 }

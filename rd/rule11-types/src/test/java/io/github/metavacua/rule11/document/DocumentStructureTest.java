@@ -22,7 +22,6 @@ import io.github.metavacua.rule11.compose.TestPapers;
 import io.github.metavacua.rule11.document.DocumentWalk.Placed;
 import io.github.metavacua.rule11.document.paper.Document;
 import io.github.metavacua.rule11.document.signature.SignaturePart;
-import io.github.metavacua.rule11.shared.XmlChars;
 
 /**
  * The structure that every composed document has, whatever the paper: its parts, sections, subsections and paragraphs are at levels that nest as the
@@ -163,7 +162,7 @@ class DocumentStructureTest {
   }
 
   @TestFactory
-  Stream<DynamicTest> everySentenceHasClausesEveryClauseHasSpansAndEverySpanHasTextThatXmlAllows() {
+  Stream<DynamicTest> everySentenceHasClausesEveryClauseHasSpansAndEverySpanHasText() {
     return forEachDocument("spans", d -> {
       DocumentWalk walk = new DocumentWalk(d);
       assertFalse(walk.sentences().isEmpty());
@@ -171,7 +170,6 @@ class DocumentStructureTest {
         assertTrue(s.clauses().size() >= 1);
         for (Clause c : s.clauses()) assertTrue(c.spans().size() >= 1);
         assertFalse(s.text().isEmpty());
-        assertEquals(s.text(), XmlChars.requireLegal(s.text()));
       }
       for (Span span : walk.spans()) assertFalse(span.text().isEmpty(), "an empty span");
     });

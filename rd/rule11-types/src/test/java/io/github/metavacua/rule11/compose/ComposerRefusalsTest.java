@@ -16,6 +16,8 @@ import org.junit.jupiter.api.DynamicTest;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.TestFactory;
 
+import io.github.metavacua.rule11.document.paper.Document;
+import io.github.metavacua.rule11.document.signature.SignaturePart;
 import io.github.metavacua.rule11.domain.Samples;
 import io.github.metavacua.rule11.domain.TestRegimes;
 import io.github.metavacua.rule11.domain.denial.Denials;
@@ -35,6 +37,11 @@ import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
 import io.github.metavacua.rule11.domain.signature.ContactDetails;
 import io.github.metavacua.rule11.domain.signature.NotRequired;
 import io.github.metavacua.rule11.domain.signature.Signature;
+import io.github.metavacua.rule11.render.MarkdownRenderer;
+import io.github.metavacua.rule11.render.Renderer;
+import io.github.metavacua.rule11.render.XhtmlRenderer;
+import io.github.metavacua.rule11.render.akn.AknOptions;
+import io.github.metavacua.rule11.render.akn.AknRenderer;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 import io.github.metavacua.rule11.support.Fixtures;
@@ -42,9 +49,12 @@ import io.github.metavacua.rule11.support.Fixtures;
 /**
  * What the composer will not do. It composes the document only of a paper under a Rule 11 regime, and the compiler says so (see the compile-time cases);
  * a paper that arrives from a store with a regime that is only a regime has a document only if the regime is a Rule 11 one. A paper whose category the
- * rule excludes has none. And a text that XML cannot carry is refused when the document is made, and not written.
+ * rule excludes has none. A text that XML cannot carry is a text like any other until it is written as XML, and then it is refused.
  */
 class ComposerRefusalsTest {
+
+  /** A text with a character that XML 1.0 forbids. */
+  private static final String BAD = "A\u0001B";
 
   private final Rule11Composer composer = new Rule11Composer();
 
@@ -120,11 +130,14 @@ class ComposerRefusalsTest {
     assertEquals(composer.compose(Fixtures.signed(paper)), composer.composeIfRule11(Fixtures.signed(paper)).orElseThrow());
   }
 
-  /** The domain keeps these as plain text, and accepts a control character in each; the document refuses it when the paper is composed. */
+  /**
+   * The domain keeps these as plain text, and accepts a control character in each; so does the composer, and the Markdown renderer writes it. A format that
+   * cannot hold it refuses it when it writes: the XHTML and the Akoma Ntoso renderers, with the message of the JDK's DOM, whichever of these places the text is in.
+   */
   @TestFactory
-  Stream<DynamicTest> aTextThatXmlCannotCarryIsAcceptedByTheDomainAndRefusedWhenTheDocumentIsComposed() {
+  Stream<DynamicTest> aTextThatXmlCannotCarryIsAcceptedByTheDomainAndTheComposerAndRefusedWhenTheDocumentIsWrittenAsXml() {
     record Case(String where, Supplier<Paper<Frcp11>> paper) { }
-    String bad = "A\u0001B";
+    String bad = BAD;
     Header header = Samples.header("S1", PaperCategory.PLEADING);
     return Stream.<Case>of(
         new Case("the name of the court", () -> UnsignedPaper.draft(new Frcp11(),
@@ -137,10 +150,14 @@ class ComposerRefusalsTest {
             List.of(new AttorneyOfRecord("A. Signer", new ContactDetails(bad, "a@example.invalid", "+0"))), LocalDate.of(2000, 1, 3), Sha256.of("x")))))
         .map(c -> dynamicTest(c.where(), () -> {
           Paper<Frcp11> paper = assertDoesNotThrow(() -> c.paper().get(), "the domain accepts " + c.where());
-          IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> composeWhicheverTheState(paper));
-          assertTrue(e.getMessage().contains("XML 1.0") && e.getMessage().contains("U+0001"), e.getMessage());
+          Document<? extends SignaturePart> document = assertDoesNotThrow(() -> composeWhicheverTheState(paper), "the composer accepts " + c.where());
+          assertTrue(new MarkdownRenderer().render(document).contains(BAD), "Markdown can write it");
+          for (Renderer xml : List.of(new XhtmlRenderer(), new AknRenderer("<meta xmlns=\"http://docs.oasis-open.org/legaldocml/ns/akn/3.0\"/>", new AknOptions(link -> link)))) {
+            IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> xml.render(document), xml.getClass().getSimpleName());
+            assertTrue(e.getMessage().contains("InvalidXMLCharInDOM") && e.getMessage().contains("0x1"), e.getMessage());
+          }
         }));
   }
 
-  private void composeWhicheverTheState(Paper<Frcp11> paper) { composer.compose(paper); }
+  private Document<? extends SignaturePart> composeWhicheverTheState(Paper<Frcp11> paper) { return composer.compose(paper); }
 }

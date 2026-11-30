@@ -9,7 +9,7 @@ import org.junit.jupiter.api.Test;
 
 import io.github.metavacua.rule11.document.Level;
 
-/** The small types around the renderer: the options, the reference to the metadata, the names of the elements. */
+/** The small types around the renderer: the options, the reference to the metadata, the element of each level. */
 class AknOptionsTest {
 
   private static final LinkPolicy LINKS = link -> link;
@@ -45,31 +45,11 @@ class AknOptionsTest {
   }
 
   @Test
-  void theElementsTheRendererWritesAreClosedAndAllInTheAkomaNtosoNamespace() {
-    for (AknTag tag : AknTag.values()) assertEquals("http://docs.oasis-open.org/legaldocml/ns/akn/3.0", tag.namespace(), tag.name());
-    assertEquals(AknTag.values().length, java.util.Arrays.stream(AknTag.values()).map(AknTag::local).distinct().count(), "every element has its own name");
-  }
-
-  @Test
-  void anElementThatHoldsTextIsInlineAndOneThatHoldsOnlyElementsIsNot() {
-    for (AknTag tag : new AknTag[] { AknTag.P, AknTag.NUM, AknTag.HEADING, AknTag.DOC_TITLE, AknTag.DOC_PROPONENT, AknTag.DOC_DATE, AknTag.REF }) assertEquals(true, tag.inline(), tag.name());
-    for (AknTag tag : new AknTag[] { AknTag.AKOMA_NTOSO, AknTag.DOC, AknTag.PREFACE, AknTag.MAIN_BODY, AknTag.PART, AknTag.SECTION, AknTag.SUBSECTION, AknTag.PARAGRAPH, AknTag.CONTENT }) {
-      assertEquals(false, tag.inline(), tag.name());
-    }
-  }
-
-  @Test
   void everyLevelBelowTheDocumentHasItsElementAndTheDocumentHasNone() {
-    assertEquals(AknTag.PART, AknTag.of(Level.PART));
-    assertEquals(AknTag.SECTION, AknTag.of(Level.SECTION));
-    assertEquals(AknTag.SUBSECTION, AknTag.of(Level.SUBSECTION));
-    assertEquals(AknTag.PARAGRAPH, AknTag.of(Level.PARAGRAPH));
-    assertThrows(IllegalArgumentException.class, () -> AknTag.of(Level.DOCUMENT));
-  }
-
-  @Test
-  void aGenericTagNeedsALocalName() {
-    assertThrows(IllegalArgumentException.class, () -> new GenericTag("", " ", false));
-    assertThrows(NullPointerException.class, () -> new GenericTag(null, "x", false));
+    assertEquals("part", AknRenderer.elementOf(Level.PART));
+    assertEquals("section", AknRenderer.elementOf(Level.SECTION));
+    assertEquals("subsection", AknRenderer.elementOf(Level.SUBSECTION));
+    assertEquals("paragraph", AknRenderer.elementOf(Level.PARAGRAPH));
+    assertThrows(IllegalArgumentException.class, () -> AknRenderer.elementOf(Level.DOCUMENT));
   }
 }

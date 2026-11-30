@@ -318,8 +318,12 @@ class RowsToPaperTest {
   }
 
   @Test
-  void textThatXmlCannotCarryIsRefused() {
-    refusedUnsigned(e -> change(e.legal, 0, r -> with(r, "text", "a claim\u0001")), "U+0001");
+  void textThatXmlCannotCarryIsKeptLikeAnyText() {
+    // Text is text: the model does not refuse a character that XML 1.0 forbids, and the XML renderers refuse it when they write (see XmlCharactersTest).
+    RowsEdit edit = unsigned();
+    change(edit.legal, 0, r -> with(r, "text", "a claim\u0001"));
+    Paper<? extends Regime> loaded = toPaper.paper(edit.rows());
+    assertEquals("a claim\u0001", loaded.body().legal().get(0).text().text());
   }
 
   @Test

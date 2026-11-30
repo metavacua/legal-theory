@@ -1,6 +1,7 @@
 package io.github.metavacua.rule11.render.akn;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assumptions.assumeTrue;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -34,10 +35,14 @@ class HandMadePairTest {
   }
 
   @Test
-  void theRegeneratedFileIsValidAkomaNtosoAndSatisfiesTheRulesOfRule11() throws IOException {
-    String regenerated = resource("roundtrip-regenerated.akn.xml");
-    assertEquals(List.of(), AknXsd.errors(regenerated));
-    assertEquals(List.of(), new AknSchematron().failures(AknSupport.parse(regenerated)));
+  void theRegeneratedFileIsValidAkomaNtoso() throws IOException {
+    assertEquals(List.of(), AknXsd.errors(resource("roundtrip-regenerated.akn.xml")));
+  }
+
+  @Test
+  void theRegeneratedFileSatisfiesTheRulesOfRule11() throws IOException {
+    assumeTrue(Python.hasLxml(), "python3 with lxml is not available here, so the rules of spec/rule11-akn.sch are not run");
+    assertEquals(List.of(), new AknSchematron().failures(AknSupport.parse(resource("roundtrip-regenerated.akn.xml"))));
   }
 
   @Test
