@@ -5,6 +5,7 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.io.UncheckedIOException;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
@@ -32,6 +33,21 @@ final class AknSupport {
   static final Path ORIGINAL_CERTIFICATION = Path.of("..", "..", "docs", "court-record", "matters", "platform-tos-constitutional-limits", "rule-11-certification.akn.xml");
 
   private AknSupport() { }
+
+  /** The text of the repository's own certification, which must be where the Maven project's directory puts it. */
+  static String originalXml() throws IOException {
+    if (!Files.isRegularFile(ORIGINAL_CERTIFICATION)) {
+      throw new AssertionError("the repository's certification is expected at " + ORIGINAL_CERTIFICATION.toAbsolutePath().normalize()
+          + ", two directories above the Maven project's; the tests that read it run with the project's directory as the working directory");
+    }
+    return Files.readString(ORIGINAL_CERTIFICATION, StandardCharsets.UTF_8);
+  }
+
+  /** The metadata block of the repository's own certification. */
+  static AknMeta originalMeta() throws IOException { return AknMeta.parse(originalXml()); }
+
+  /** The renderer made with the metadata of the repository's own certification, whose proponent is the person it describes as {@code #mclean}. */
+  static AknRenderer renderer(AknMeta meta) { return new AknRenderer(meta, options().withProponent(new MetaReference("mclean"))); }
 
   /** The metadata of the fixtures: a minimal valid {@code meta}, with the structure of the original certification's. */
   static String metaXml() {

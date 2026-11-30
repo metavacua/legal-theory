@@ -60,8 +60,9 @@ public record AknMeta(XmlElement element) {
   }
 
   private static void collect(XmlElement e, Set<String> ids) {
-    String id = e.attributes().get("eId");
-    if (id != null && !ids.add(id)) throw new IllegalArgumentException("two elements of the metadata have the eId '" + id + "'");
+    if (e.attributes().containsKey("eId") && !ids.add(e.attributes().get("eId"))) {
+      throw new IllegalArgumentException("two elements of the metadata have the eId '" + e.attributes().get("eId") + "'");
+    }
     for (XmlNode child : e.children()) {
       switch (child) {
         case XmlElement element -> collect(element, ids);

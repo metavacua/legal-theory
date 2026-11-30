@@ -6,7 +6,6 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.IOException;
-import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 
@@ -55,7 +54,7 @@ class AknXsdTest {
 
   @Test
   void theDocumentIsValidWithTheMetadataOfTheRepositorysOwnCertification() throws IOException {
-    AknRenderer real = new AknRenderer(AknMeta.read(AknSupport.ORIGINAL_CERTIFICATION), AknSupport.options().withProponent(new MetaReference("mclean")));
+    AknRenderer real = AknSupport.renderer(AknSupport.originalMeta());
     assertValid(real.render(composer.compose(Fixtures.everyKind())));
     assertValid(real.render(composer.compose(Fixtures.signed(Fixtures.everyKind()))));
   }
@@ -64,7 +63,7 @@ class AknXsdTest {
 
   @Test
   void theRepositorysOwnCertificationIsValid() throws IOException {
-    assertValid(Files.readString(AknSupport.ORIGINAL_CERTIFICATION));
+    assertValid(AknSupport.originalXml());
   }
 
   private Document fixture() { return AknSupport.parse(akn(Fixtures.everyKind())); }

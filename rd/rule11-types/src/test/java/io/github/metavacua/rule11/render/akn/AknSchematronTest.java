@@ -73,7 +73,7 @@ class AknSchematronTest {
 
   @Test
   void theDocumentPassesEveryRuleWithTheMetadataOfTheRepositorysOwnCertification() throws IOException {
-    AknRenderer real = new AknRenderer(AknMeta.read(AknSupport.ORIGINAL_CERTIFICATION), AknSupport.options().withProponent(new MetaReference("mclean")));
+    AknRenderer real = AknSupport.renderer(AknSupport.originalMeta());
     assertEquals(List.of(), schematron.failures(AknSupport.parse(real.render(composer.compose(Fixtures.signed(Fixtures.everyKind()))))));
   }
 

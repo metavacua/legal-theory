@@ -186,6 +186,7 @@ class AknMetaTest {
   @Test
   void theRepositorysOwnCertificationHasAMetaElementThatIsCarriedWithItsWholeReferencesBlock() throws IOException {
     AknMeta original = AknMeta.read(AknSupport.ORIGINAL_CERTIFICATION);
+    assertEquals(AknSupport.originalMeta(), original, "reading the file and reading its text give the same metadata");
     assertEquals(Set.of("mclean", "author", "matter", "existing-law", "extension-of-law", "new-law"), original.eIds());
     XmlElement references = original.element().children().stream().map(c -> (XmlElement) c).filter(c -> c.tag().local().equals("references")).findFirst().orElseThrow();
     assertEquals(6, references.children().size());

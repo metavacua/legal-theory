@@ -118,8 +118,8 @@ class AknRendererTest {
 
   @Test
   void theMetadataOfTheRepositorysOwnCertificationIsCarriedUnchanged() throws Exception {
-    AknMeta original = AknMeta.read(AknSupport.ORIGINAL_CERTIFICATION);
-    AknRenderer real = new AknRenderer(original, AknSupport.options().withProponent(new MetaReference("mclean")));
+    AknMeta original = AknSupport.originalMeta();
+    AknRenderer real = AknSupport.renderer(original);
     assertSameTree(original.element(), AknMeta.parse(real.render(document(Fixtures.signed(Fixtures.everyKind())))).element(), "meta");
     assertTrue(original.eIds().containsAll(Set.of("mclean", "author", "matter", "existing-law", "extension-of-law", "new-law")), original.eIds().toString());
   }

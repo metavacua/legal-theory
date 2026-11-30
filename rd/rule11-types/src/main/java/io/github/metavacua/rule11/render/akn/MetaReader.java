@@ -106,9 +106,9 @@ final class MetaReader {
   private static Map<String, String> attributes(XMLStreamReader r) {
     Map<String, String> attributes = new LinkedHashMap<>();
     for (int i = 0; i < r.getAttributeCount(); i++) {
-      String namespace = r.getAttributeNamespace(i);
+      String namespace = Objects.requireNonNullElse(r.getAttributeNamespace(i), "");  // the reader gives null for an attribute in no namespace
       String name = r.getAttributeLocalName(i);
-      if (namespace == null || namespace.isEmpty()) attributes.put(name, r.getAttributeValue(i));
+      if (namespace.isEmpty()) attributes.put(name, r.getAttributeValue(i));
       else if (namespace.equals(XMLConstants.XML_NS_URI)) attributes.put("xml:" + name, r.getAttributeValue(i));
       else throw new IllegalArgumentException("the attribute " + name + " in the namespace " + namespace + " cannot be carried");
     }
