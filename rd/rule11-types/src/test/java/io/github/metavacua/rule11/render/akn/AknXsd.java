@@ -1,6 +1,6 @@
 package io.github.metavacua.rule11.render.akn;
 
-import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.fail;
 
 import java.io.IOException;
@@ -61,7 +61,7 @@ final class AknXsd {
     }
     try {
       SchemaFactory factory = SchemaFactory.newInstance(XMLConstants.W3C_XML_SCHEMA_NS_URI);
-      assertTrue(factory.getClass().getName().startsWith("com.sun.org.apache.xerces.internal."),
+      assertEquals("java.xml", factory.getClass().getModule().getName(),
           "the schema is to be run by the JDK's own validator, not by another that the class path provides: " + factory.getClass().getName());
       factory.setFeature(XMLConstants.FEATURE_SECURE_PROCESSING, true);
       factory.setProperty(XMLConstants.ACCESS_EXTERNAL_DTD, "file");

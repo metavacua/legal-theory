@@ -30,6 +30,10 @@ WHAT IS COMPARED, for each pair (a difference in any makes the exit status 1):
 NOT COMPARED, and reported (they are not differences): the refs inside the contention's own text, which the typed model does not carry (the text is carried);
 the sql blocks of the original, which the typed model does not carry; the preface and the metadata block, which are not paragraphs.
 
+WHAT THE COMPARISON CANNOT FIND. A warrant is compared as a multiset of content words, so a change that only reorders its words, or only changes a function
+word (of for to), is not found; and a warrant whose words are moved between two of the same contention's sentences is not either. Everything else about a
+contention's text is compared exactly.
+
 The last line is a summary. Exit status: 0 if there is no difference, 1 if there is one, 2 if the files cannot be read.
 """
 import re
