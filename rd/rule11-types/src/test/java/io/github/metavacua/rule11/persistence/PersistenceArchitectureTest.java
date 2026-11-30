@@ -13,7 +13,8 @@ import com.tngtech.archunit.core.importer.ImportOption;
 
 /**
  * The dependency rule for persistence: the model does not know the adapter; the pure part of persistence (rows, and the mappers between rows and the model)
- * does not know a database; and only {@code persistence.sqlite} imports {@code java.sql} and JDBI.
+ * does not know a database; only {@code persistence.sqlite} imports {@code java.sql} and {@code javax.sql}; and persistence imports no library that is not
+ * the JDK's (the JDBC driver is loaded at run time and never imported).
  */
 class PersistenceArchitectureTest {
 
@@ -21,7 +22,7 @@ class PersistenceArchitectureTest {
   private static final String PERSISTENCE = ROOT + ".persistence..";
   private static final String SQLITE = ROOT + ".persistence.sqlite..";
   private static final String ROW = ROOT + ".persistence.row..";
-  private static final String[] DATABASE_LIBRARIES = {"java.sql..", "javax.sql..", "org.jdbi..", "org.sqlite.."};
+  private static final String[] DATABASE_LIBRARIES = {"java.sql..", "javax.sql..", "org.sqlite.."};
 
   private static JavaClasses classes;
 
@@ -38,15 +39,15 @@ class PersistenceArchitectureTest {
   }
 
   @Test
-  void onlyThePackageOfTheSqliteAdapterImportsJavaSqlAndJdbi() {
+  void onlyThePackageOfTheSqliteAdapterImportsJavaSql() {
     noClasses().that().resideOutsideOfPackage(SQLITE).should().dependOnClassesThat().resideInAnyPackage(DATABASE_LIBRARIES).check(classes);
   }
 
   @Test
   void theAdapterDoesImportThemSoTheRuleAboveIsAboutSomething() {
     var repository = classes.get(io.github.metavacua.rule11.persistence.sqlite.SqlitePaperRepository.class);
-    assertTrue(repository.getDirectDependenciesFromSelf().stream().anyMatch(d -> d.getTargetClass().getPackageName().startsWith("org.jdbi")), "JDBI");
-    assertTrue(repository.getDirectDependenciesFromSelf().stream().anyMatch(d -> d.getTargetClass().getPackageName().startsWith("java.sql")), "java.sql");
+    assertTrue(repository.getDirectDependenciesFromSelf().stream().anyMatch(d -> d.getTargetClass().getPackageName().equals("javax.sql")), "javax.sql");
+    assertTrue(repository.getDirectDependenciesFromSelf().stream().anyMatch(d -> d.getTargetClass().getPackageName().equals("java.sql")), "java.sql");
   }
 
   @Test
@@ -57,7 +58,7 @@ class PersistenceArchitectureTest {
   @Test
   void persistenceDependsOnTheModelAndOnNothingThatIsAboveIt() {
     classes().that().resideInAPackage(PERSISTENCE).should().onlyDependOnClassesThat()
-        .resideInAnyPackage("java..", "javax.sql..", "org.jdbi..", PERSISTENCE, ROOT + ".domain..", ROOT + ".shared..", ROOT + ".rule..")
+        .resideInAnyPackage("java..", "javax.sql..", PERSISTENCE, ROOT + ".domain..", ROOT + ".shared..", ROOT + ".rule..")
         .check(classes);
   }
 

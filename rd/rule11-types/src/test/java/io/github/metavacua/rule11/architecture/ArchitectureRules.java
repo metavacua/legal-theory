@@ -90,9 +90,9 @@ final class ArchitectureRules {
 
   ArchRule persistenceImportsOnlyDomainAndSharedAndTheirDrivers() {
     return classes().that().resideInAPackage(pkg("persistence")).should().onlyDependOnClassesThat()
-        .resideInAnyPackage(plus(any("persistence", "domain", "shared", "rule"), "java..", "javax.sql..", "org.jdbi.."))
+        .resideInAnyPackage(plus(any("persistence", "domain", "shared", "rule"), "java..", "javax.sql.."))
         .allowEmptyShould(true)
-        .as("persistence imports only domain and shared (and rule, java.sql and JDBI)");
+        .as("persistence imports only domain and shared (and rule, java.* and javax.sql)");
   }
 
   ArchRule nothingInTheModelKnowsARendererAnAdapterOrTheWiring() {
@@ -111,8 +111,8 @@ final class ArchitectureRules {
 
   ArchRule onlyPersistenceMayUseJdbc() {
     return noClasses().that().resideOutsideOfPackage(pkg("persistence")).should().dependOnClassesThat()
-        .resideInAnyPackage("java.sql..", "javax.sql..", "org.jdbi..", "org.sqlite..")
-        .as("only the persistence package imports java.sql or JDBI");
+        .resideInAnyPackage("java.sql..", "javax.sql..", "org.sqlite..")
+        .as("only the persistence package imports java.sql");
   }
 
   /**

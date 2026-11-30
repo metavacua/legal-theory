@@ -9,11 +9,13 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.sql.Statement;
+import java.util.Set;
 
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
+import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
 import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
@@ -108,6 +110,32 @@ class CorruptDatabaseTest {
     store.execute("UPDATE paper SET title = NULL WHERE id = 'NA'");
     CorruptStoreException refused = refusedLoading(store, "NA");
     assertTrue(refused.getMessage().contains("PaperRow") && refused.getMessage().contains("'title'"), refused.getMessage());
+  }
+
+  @Test
+  void twoRowsWhereTheSchemaAllowsOneAreRowsThatCannotBeRead() throws SQLException {
+    // a database made by a schema whose affidavit has no primary key: the paper has two affidavits, and the loader does not choose between them
+    String schema = TestStore.schema().replace("paper_id  TEXT NOT NULL PRIMARY KEY REFERENCES paper (id),\n  declarant", "paper_id  TEXT NOT NULL REFERENCES paper (id),\n  declarant");
+    assertTrue(!schema.equals(TestStore.schema()), "the schema text has the line this test changes");
+    TestStore store = TestStore.in(shared, schema);
+    store.repository().save(PersistenceFixtures.unsigned("DU"));
+    store.execute("INSERT INTO affidavit (paper_id, declarant, text) SELECT paper_id, declarant, text FROM affidavit");
+    CorruptStoreException refused = refusedLoading(store, "DU");
+    assertTrue(refused.getMessage().contains("2 rows") && refused.getMessage().contains("AffidavitRow"), refused.getMessage());
+  }
+
+  @Test
+  void aTopicThatIsNullNamesNothingAndIsNotAValueThatARowCanHold() throws SQLException {
+    // a database made by a schema whose topic may be null: a null names no topic when the contentions are selected, and a row record has no null to hold
+    String schema = TestStore.schema().replace("topic    TEXT NOT NULL DEFAULT '',", "topic    TEXT,");
+    assertTrue(!schema.equals(TestStore.schema()), "the schema text has the line this test changes");
+    TestStore store = TestStore.in(shared, schema);
+    SqlitePaperRepository repository = store.repository();
+    repository.save(PersistenceFixtures.unsigned("NT"));
+    store.execute("UPDATE factual_contention SET topic = 'restraint' WHERE id = 'NT-F1'", "UPDATE factual_contention SET topic = NULL WHERE id = 'NT-F2'");
+    assertEquals(Set.of(new FactId("NT-F1")), repository.factsOnTopics(new PaperId("NT"), Set.of("restraint", "")));
+    CorruptStoreException refused = refusedLoading(store, "NT");
+    assertTrue(refused.getMessage().contains("FactualContentionRow") && refused.getMessage().contains("'topic'"), refused.getMessage());
   }
 
   @Test

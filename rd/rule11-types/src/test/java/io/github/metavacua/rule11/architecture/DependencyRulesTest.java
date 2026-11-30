@@ -15,7 +15,7 @@ import com.tngtech.archunit.core.domain.JavaClasses;
  * Dependencies point inward. {@code shared} and {@code rule} import nothing of the project's other packages (a value type may carry a {@code @Provision});
  * {@code domain} imports only {@code shared} and {@code rule}; {@code document} imports only those two, and does not know the domain; {@code compose}
  * is the bridge between domain and document; {@code render} sees only the document; the model knows no renderer and no adapter; only {@code persistence}
- * touches {@code java.sql} and JDBI; only {@code render.xml} touches StAX; and the packages are free of cycles. The rules that mention {@code persistence}
+ * touches {@code java.sql} and {@code javax.sql}; only {@code render.xml} touches StAX; and the packages are free of cycles. The rules that mention {@code persistence}
  * hold when that package is absent.
  */
 class DependencyRulesTest {

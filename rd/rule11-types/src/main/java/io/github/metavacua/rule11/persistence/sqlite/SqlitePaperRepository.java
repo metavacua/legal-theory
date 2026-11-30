@@ -1,15 +1,12 @@
 package io.github.metavacua.rule11.persistence.sqlite;
 
+import java.sql.Connection;
 import java.sql.SQLException;
 import java.util.Objects;
 import java.util.Optional;
 import java.util.Set;
 
 import javax.sql.DataSource;
-
-import org.jdbi.v3.core.Jdbi;
-import org.jdbi.v3.core.JdbiException;
-import org.jdbi.v3.core.mapper.MappingException;
 
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.paper.Paper;
@@ -25,23 +22,24 @@ import io.github.metavacua.rule11.persistence.row.RowsToPaper;
 import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
 
 /**
- * The relational adapter of {@link PaperRepository}: papers kept in a SQLite database whose schema is {@code sql/schema.sql}, read and written through JDBI.
- * Its package is the only one of the project that talks to a database; the rows and the mapping between rows and the model, in {@code persistence.row}, are pure.
+ * The relational adapter of {@link PaperRepository}: papers kept in a SQLite database whose schema is {@code sql/schema.sql}, read and written with plain JDBC
+ * ({@code java.sql}). Its package is the only one of the project that talks to a database; the rows and the mapping between rows and the model, in
+ * {@code persistence.row}, are pure.
  *
  * <p>A paper is saved whole, in the state it is in, in one transaction, and a paper that is already stored is never overwritten. A paper is loaded by calling
  * the constructors of the model, so a database that holds rows the model forbids does not yield a paper: it yields a {@link CorruptStoreException}.
  * Foreign keys are enforced on every connection. The store holds one row per authority id and per evidence id, shared by every paper, and one row per
  * contention and denial id: a second paper that gives the same id other content is refused with an {@link UnstorablePaperException}.
  *
- * <p>The database must already have the schema; this class does not create it. It opens a connection for each operation, so a URL of a private in-memory
- * database is refused.
+ * <p>The database must already have the schema; this class does not create it. It opens a connection for each operation, and closes it, so a URL of a private
+ * in-memory database is refused.
  */
 public final class SqlitePaperRepository implements PaperRepository {
 
   /** The primary result code of every constraint failure in SQLite ({@code SQLITE_CONSTRAINT}). */
   private static final int SQLITE_CONSTRAINT = 19;
 
-  private final Jdbi jdbi;
+  private final SqliteConnections connections;
   private final PaperToRows toRows;
   private final RowsToPaper toPaper;
 
@@ -57,60 +55,76 @@ public final class SqlitePaperRepository implements PaperRepository {
 
   private SqlitePaperRepository(SqliteConnections connections, RegimeCatalogue regimes) {
     Objects.requireNonNull(regimes, "regimes");
-    this.jdbi = Jdbi.create(connections);
+    this.connections = connections;
     this.toRows = new PaperToRows(regimes);
     this.toPaper = new RowsToPaper(regimes);
   }
 
+  /** Reads the paper in one transaction, so that its rows are those of one moment. A row that cannot be read is a corrupt store, a failing database a store that failed. */
   @Override
   public Optional<Paper<? extends Regime>> find(PaperId id) {
     Objects.requireNonNull(id, "id");
-    Optional<PaperRows> rows = reading(() -> jdbi.inTransaction(handle -> new SelectRows(handle).paper(id)));
+    Optional<PaperRows> rows;
+    try (Connection connection = connections.openConnection()) {
+      connection.setAutoCommit(false);
+      try {
+        rows = new SelectRows(connection).paper(id);
+        connection.commit();
+      } catch (SQLException | RuntimeException e) {
+        rollback(connection, e);
+        throw e;
+      }
+    } catch (SQLException e) {
+      throw new PaperStoreException("the store could not be read: " + e.getMessage(), e);
+    }
     return rows.map(toPaper::paper);
   }
 
+  /** Reads the topics of the paper's contentions with one statement, which sees one moment of the store by itself, so there is no transaction to begin. */
   @Override
   public Set<FactId> factsOnTopics(PaperId id, Set<String> topics) {
     Objects.requireNonNull(id, "id");
     Set<String> requested = Set.copyOf(topics);
-    try {
-      return reading(() -> jdbi.inTransaction(handle -> new SelectRows(handle).factsOnTopics(id, requested)));
+    try (Connection connection = connections.openConnection()) {
+      return new SelectRows(connection).factsOnTopics(id, requested);
+    } catch (SQLException e) {
+      throw new PaperStoreException("the store could not be read: " + e.getMessage(), e);
     } catch (IllegalArgumentException e) {
       throw new CorruptStoreException("a factual contention of the paper " + id + " has an id that is not one: " + e.getMessage(), e);
     }
   }
 
+  /** Writes the paper in one transaction: all of it is stored, or none of it. */
   @Override
   public void save(Paper<? extends Regime> paper) {
     Objects.requireNonNull(paper, "paper");
     PaperRows rows = toRows.paper(paper);
     RegimeRows regime = toRows.regime(paper.regime());
-    try {
-      jdbi.useTransaction(handle -> new InsertRows(handle).paper(rows, regime));
-    } catch (JdbiException e) {
+    try (Connection connection = connections.openConnection()) {
+      connection.setAutoCommit(false);
+      try {
+        new InsertRows(connection).paper(rows, regime);
+        connection.commit();
+      } catch (SQLException | RuntimeException e) {
+        rollback(connection, e);
+        throw e;
+      }
+    } catch (SQLException e) {
       throw refused(paper.id(), e);
     }
   }
 
-  /** Runs a read, and says what went wrong in terms of the store: a row that cannot be mapped is a corrupt store, anything else a store that failed. */
-  private <T> T reading(Read<T> read) {
+  /** Ends the transaction without keeping anything it did. If that fails too, the failure is attached to the one that made the rollback necessary. */
+  private static void rollback(Connection connection, Exception failure) {
     try {
-      return read.run();
-    } catch (MappingException e) {
-      throw new CorruptStoreException("a row of the store cannot be read: " + e.getMessage(), e);
-    } catch (JdbiException e) {
-      throw new PaperStoreException("the store could not be read: " + e.getMessage(), e);
+      connection.rollback();
+    } catch (SQLException e) {
+      failure.addSuppressed(e);
     }
   }
 
-  private static RuntimeException refused(PaperId id, JdbiException e) {
-    if (e.getCause() instanceof SQLException sql && (sql.getErrorCode() & 0xFF) == SQLITE_CONSTRAINT)
-      return new UnstorablePaperException("the store refuses the paper " + id + ": " + sql.getMessage(), e);
+  private static RuntimeException refused(PaperId id, SQLException e) {
+    if ((e.getErrorCode() & 0xFF) == SQLITE_CONSTRAINT) return new UnstorablePaperException("the store refuses the paper " + id + ": " + e.getMessage(), e);
     return new PaperStoreException("the paper " + id + " could not be stored: " + e.getMessage(), e);
-  }
-
-  @FunctionalInterface
-  private interface Read<T> {
-    T run();
   }
 }
