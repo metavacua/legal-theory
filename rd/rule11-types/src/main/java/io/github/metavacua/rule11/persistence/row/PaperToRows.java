@@ -171,7 +171,7 @@ public final class PaperToRows {
       for (SupportsLink link : body.links()) link(link);
 
       PaperRow row = new PaperRow(paperId, regimeId(paper.regime()), header.category().name(), header.title().text(), header.court().name(),
-          header.matter().text(), header.proponent().text(), date("paper.doc_date", header.date()), body.purpose().text().text(), denialsStatement,
+          header.matter().text(), header.proponent().text(), date("paper.doc_date", header.date()), body.purpose().text().text(), body.inquiry().map(Statement::text), denialsStatement,
           verification, state);
       return new PaperRows(row, signers, signature, affidavit, List.copyOf(authorities.values()), List.copyOf(evidence.values()), legal, warrants,
           warrantAuthorities, facts, factTopics, factEvidence, identifications, edges, denials, denialEvidence, denialIdentifications);

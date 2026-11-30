@@ -71,16 +71,19 @@ public final class PersistenceFixtures {
   public static final EvidenceItem ARCHIVE = new EvidenceItem(new EvidenceId("EV-PF2"), EvidenceKind.RECORD_ARCHIVE, s("the persistence fixture archive"),
       "ni:///sha-256;persistence-fixture", Optional.of("table responses"), Optional.empty(), Optional.of(new Sha256("a".repeat(64))), true);
 
-  /** An unsigned pleading with every part of Rule 11(b): both warrants, both supports, both bases of denial, a verification and three links. */
+  /** The signer's account of the inquiry, as the unsigned fixture gives it. */
+  public static final Statement INQUIRY = s("The signer read the fixture record and asked the fixture witness before presenting this paper (a placeholder).");
+
+  /** An unsigned pleading with every part of Rule 11(b): both warrants, both supports, both bases of denial, a verification, the signer's account of the inquiry and three links. */
   public static UnsignedPaper<Frcp11> unsigned(String id) {
     return UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.PLEADING), body(id, new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a fixture."))),
-        denials(id)));
+        denials(id), Optional.of(INQUIRY)));
   }
 
-  /** The same paper, not verified, with a statement that it denies nothing, signed by an attorney of record and an unrepresented party. */
+  /** The same paper, not verified, with a statement that it denies nothing and no account of the inquiry, signed by an attorney of record and an unrepresented party. */
   public static SignedPaper<Frcp11> signed(String id) {
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.PLEADING),
-        body(id, new NotRequired(), new Denials.NoneStated(s("This fixture denies no factual contention."))));
+        body(id, new NotRequired(), new Denials.NoneStated(s("This fixture denies no factual contention.")), Optional.empty()));
     return paper.sign(new Signature(List.of(
         new AttorneyOfRecord("A. Fixture (a placeholder)", new ContactDetails("1 Fixture Way (not an address)", "attorney@example.invalid", "+0 000 000 0001")),
         new UnrepresentedParty("B. Fixture (a placeholder)", new ContactDetails("2 Fixture Way (not an address)", "party@example.invalid", "+0 000 000 0002"))),
@@ -128,7 +131,7 @@ public final class PersistenceFixtures {
         s("Example v. Example (a placeholder)"), s("A. Fixture, attorney of record (a placeholder)"), LocalDate.of(2000, 1, 1));
   }
 
-  private static Body body(String id, Verification verification, Denials denials) {
+  private static Body body(String id, Verification verification, Denials denials, Optional<Statement> inquiry) {
     LegalContention l1 = new LegalContention(new ContentionId(id + "-L1"), 1, ContentionKind.CLAIM, Optional.of(s("The first fixture claim.")), s("The first fixture claim exists only to be stored."),
         List.of(new ExistingLaw(List.of(STATUTE, CASE)),
             new NonfrivolousArgument(ArgumentMode.EXTEND, s("a nonfrivolous argument for extending the fixture statute to the fixture facts"), List.of(CASE))));
@@ -145,7 +148,7 @@ public final class PersistenceFixtures {
         new Anticipated(List.of(Identification.of(s("the third fixture identification"))), Optional.empty()));
     List<SupportsLink> links = List.of(new SupportsLink(l1.id(), f1.id(), LinkBasis.SHARED_SOURCE), new SupportsLink(l1.id(), f2.id(), LinkBasis.AUTHOR_STATED),
         new SupportsLink(l2.id(), f3.id(), LinkBasis.PROPOSED));
-    return new Body(new PurposeStatement(s("A fixture paper.")), List.of(l1, l2), List.of(f1, f2, f3), denials, links, verification);
+    return new Body(new PurposeStatement(s("A fixture paper.")), List.of(l1, l2), List.of(f1, f2, f3), denials, links, verification, inquiry);
   }
 
   private static Denials denials(String id) {

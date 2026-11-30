@@ -40,7 +40,7 @@ import io.github.metavacua.rule11.persistence.row.WarrantRow;
 final class SelectRows {
 
   private static final String PAPER = "SELECT id, regime_id, category, title, court, matter, proponent, doc_date, purpose_text, "
-      + "denials_statement, verification, state FROM paper WHERE id = ?";
+      + "inquiry_text, denials_statement, verification, state FROM paper WHERE id = ?";
   private static final String SIGNERS = "SELECT id, paper_id, kind, name, address, email, telephone FROM signer WHERE paper_id = ? ORDER BY id";
   private static final String SIGNATURE = "SELECT paper_id, signed_on, content_sha256 FROM signature WHERE paper_id = ?";
   private static final String AFFIDAVIT = "SELECT paper_id, declarant, text FROM affidavit WHERE paper_id = ?";
@@ -178,7 +178,8 @@ final class SelectRows {
 
   private static PaperRow paperRow(ResultSet r) throws SQLException {
     return new PaperRow(r.getString("id"), r.getString("regime_id"), r.getString("category"), r.getString("title"), r.getString("court"), r.getString("matter"),
-        r.getString("proponent"), r.getString("doc_date"), r.getString("purpose_text"), Optional.ofNullable(r.getString("denials_statement")),
+        r.getString("proponent"), r.getString("doc_date"), r.getString("purpose_text"), Optional.ofNullable(r.getString("inquiry_text")),
+        Optional.ofNullable(r.getString("denials_statement")),
         r.getString("verification"), r.getString("state"));
   }
 

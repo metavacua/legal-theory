@@ -47,6 +47,6 @@ public record UnsignedPaper<R extends Regime>(PaperContent<R> content) implement
     List<LegalContention> legal = b.legal().stream().filter(c -> keptLegal.contains(c.id())).toList();
     List<SupportsLink> links = b.links().stream().filter(l -> keptLegal.contains(l.legal()) && keptFacts.contains(l.fact())).toList();
     Denials denials = b.denials();
-    return draft(content.regime(), content.header().retitled(newId, newTitle), new Body(b.purpose(), legal, facts, denials, links, b.verification()));
+    return draft(content.regime(), content.header().retitled(newId, newTitle), new Body(b.purpose(), legal, facts, denials, links, b.verification(), b.inquiry()));
   }
 }

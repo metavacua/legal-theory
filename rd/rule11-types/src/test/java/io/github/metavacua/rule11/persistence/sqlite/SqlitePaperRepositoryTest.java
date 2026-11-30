@@ -424,6 +424,18 @@ class SqlitePaperRepositoryTest {
   // ------------------------------------------------------------------------------------------------ (b) the topics of factual contentions
 
   @Test
+  void theSignersAccountOfTheInquiryIsStoredAsWrittenAndFoundAgainAndNoAccountIsNull() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    UnsignedPaper<Frcp11> with = PersistenceFixtures.unsigned("IA");
+    SignedPaper<Frcp11> without = PersistenceFixtures.signed("IB");
+    store.repository().save(with);
+    store.repository().save(without);
+    assertEquals(Optional.of(PersistenceFixtures.INQUIRY), store.repository().find(with.id()).orElseThrow().body().inquiry());
+    assertEquals(Optional.empty(), store.repository().find(without.id()).orElseThrow().body().inquiry());
+    assertEquals(List.of(List.of("IA", PersistenceFixtures.INQUIRY.text()), List.of("IB", "NULL")), store.rows("SELECT id, coalesce(inquiry_text, 'NULL') FROM paper ORDER BY id"));
+  }
+
+  @Test
   void aPaperIsFoundAgainWithTheTopicsOfItsFactualContentions() throws SQLException {
     TestStore store = TestStore.in(dir);
     UnsignedPaper<Frcp11> paper = PersistenceFixtures.unsigned("TA");

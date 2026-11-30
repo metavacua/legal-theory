@@ -5,11 +5,13 @@ import static io.github.metavacua.rule11.rule.ProvisionId.B_1_PURPOSE;
 import static io.github.metavacua.rule11.rule.ProvisionId.B_2_CONTENTIONS;
 import static io.github.metavacua.rule11.rule.ProvisionId.B_3_CONTENTIONS;
 import static io.github.metavacua.rule11.rule.ProvisionId.B_4_DENIALS;
+import static io.github.metavacua.rule11.rule.ProvisionId.B_LEAD_INQUIRY;
 
 import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Objects;
+import java.util.Optional;
 import java.util.Set;
 import java.util.stream.Collectors;
 
@@ -22,14 +24,23 @@ import io.github.metavacua.rule11.domain.legal.ContentionId;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.signature.Verification;
 import io.github.metavacua.rule11.rule.Provision;
+import io.github.metavacua.rule11.shared.Statement;
 
 /**
  * What a paper represents to the court, under Rule 11(b): its purpose, its legal contentions, its factual contentions, its denials; and whether
  * it is verified. Identifiers and numbers are unique within the body, and a link refers to contentions that the body has.
+ *
+ * @param inquiry the signer's own account of the inquiry that was made before the paper was presented, if the signer gives one: the certification is "formed
+ *                after an inquiry reasonable under the circumstances". The model holds the account and does not weigh it; whether the inquiry was reasonable is for a reader
  */
-@Provision({B_1_PURPOSE, B_2_CONTENTIONS, B_3_CONTENTIONS, B_4_DENIALS, A_S3})
+@Provision({B_1_PURPOSE, B_2_CONTENTIONS, B_3_CONTENTIONS, B_4_DENIALS, A_S3, B_LEAD_INQUIRY})
 public record Body(PurposeStatement purpose, List<LegalContention> legal, List<FactualContention> facts, Denials denials,
-                   List<SupportsLink> links, Verification verification) {
+                   List<SupportsLink> links, Verification verification, Optional<Statement> inquiry) {
+
+  /** A body whose signer gives no account of the inquiry. */
+  public Body(PurposeStatement purpose, List<LegalContention> legal, List<FactualContention> facts, Denials denials, List<SupportsLink> links, Verification verification) {
+    this(purpose, legal, facts, denials, links, verification, Optional.empty());
+  }
 
   public Body {
     Objects.requireNonNull(purpose, "purpose");
@@ -41,6 +52,7 @@ public record Body(PurposeStatement purpose, List<LegalContention> legal, List<F
     Objects.requireNonNull(links, "links");
     links = List.copyOf(links);
     Objects.requireNonNull(verification, "verification");
+    Objects.requireNonNull(inquiry, "inquiry");
 
     Set<ContentionId> legalIds = new HashSet<>();
     Set<Integer> legalNumbers = new HashSet<>();

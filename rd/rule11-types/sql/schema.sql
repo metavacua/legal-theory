@@ -42,6 +42,7 @@ CREATE TABLE paper (                                         -- [a.s1.paper; b.l
   proponent         TEXT NOT NULL CHECK (length(trim(proponent)) > 0),
   doc_date          TEXT NOT NULL CHECK (date(doc_date) IS doc_date),
   purpose_text      TEXT NOT NULL CHECK (length(trim(purpose_text)) > 0),   -- [b.1.purpose] the signer's declared purpose
+  inquiry_text      TEXT CHECK (inquiry_text IS NULL OR length(trim(inquiry_text)) > 0),   -- [b.lead.inquiry] the signer's own account of the inquiry made; NULL: the signer gives none
   denials_statement TEXT CHECK (denials_statement IS NULL OR length(trim(denials_statement)) > 0),
                                                                             -- [b.4.denials] not NULL: the paper states that it denies none (Denials.NoneStated);
                                                                             -- NULL with no denial rows: it says nothing about denials (Denials.None);

@@ -2,11 +2,13 @@ package io.github.metavacua.rule11.domain.paper;
 
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 import java.util.Set;
 
 import org.junit.jupiter.api.Test;
@@ -129,6 +131,18 @@ class BodyTest {
     assertEquals(Set.of(), body(List.of(), List.of(), new Denials.None(), List.of()).factsOnTopics(Set.of("restraint")));
     assertThrows(NullPointerException.class, () -> b.factsOnTopics(null));
     assertThrows(UnsupportedOperationException.class, () -> b.factsOnTopics(Set.of("restraint")).clear());
+  }
+
+  @Test
+  void theSignersAccountOfTheInquiryIsOptionalAndTheConstructorWithoutItGivesNone() {
+    Body without = body(List.of(), List.of(), new Denials.None(), List.of());
+    assertEquals(Optional.empty(), without.inquiry());
+    Body with = new Body(without.purpose(), without.legal(), without.facts(), without.denials(), without.links(), without.verification(),
+        Optional.of(Samples.s("The signer read the record and asked the witness (a placeholder).")));
+    assertEquals(Optional.of(Samples.s("The signer read the record and asked the witness (a placeholder).")), with.inquiry());
+    assertNotEquals(without, with, "the account is part of what a body is");
+    assertThrows(NullPointerException.class, () -> new Body(without.purpose(), without.legal(), without.facts(), without.denials(), without.links(), without.verification(), null));
+    assertThrows(IllegalArgumentException.class, () -> Samples.s("   "), "an account that says nothing is not an account: the statement refuses it");
   }
 
   @Test

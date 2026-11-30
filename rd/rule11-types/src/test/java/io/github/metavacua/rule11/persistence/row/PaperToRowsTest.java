@@ -52,6 +52,12 @@ class PaperToRowsTest {
   }
 
   @Test
+  void theSignersAccountOfTheInquiryIsWrittenAsItIsAndItsAbsenceIsAbsent() {
+    assertEquals(Optional.of(PersistenceFixtures.INQUIRY.text()), toRows.paper(PersistenceFixtures.unsigned("WI")).paper().inquiryText());
+    assertEquals(Optional.empty(), toRows.paper(PersistenceFixtures.signed("WJ")).paper().inquiryText());
+  }
+
+  @Test
   void theTopicsOfAContentionAreRowsOfTheirOwnInAFixedOrderAndAContentionWithNoneHasNoRow() {
     PaperRows rows = toRows.paper(PersistenceFixtures.unsigned("WN"));
     assertEquals(List.of(new FactTopicRow("WN-F1", "restraint"), new FactTopicRow("WN-F2", "disclosure"), new FactTopicRow("WN-F2", "evidence")), rows.factTopics());

@@ -416,6 +416,19 @@ class DifferentialTest {
           "DELETE FROM denial_evidence WHERE denial_id = 'U1-D1'", "DELETE FROM denial_identification WHERE denial_id = 'U1-D2'",
           "DELETE FROM denial WHERE paper_id = 'U1'", "UPDATE paper SET denials_statement = 'This paper denies no factual contention.' WHERE id = 'U1'"),
 
+      // ---- Rule 11(b), lead-in: the signer's account of the inquiry
+      refused("a paper whose account of the inquiry says nothing", EnumSet.of(Theme.VALUE), "CHECK constraint failed: inquiry_text IS NULL OR length(trim(inquiry_text)) > 0",
+          forbids(IllegalArgumentException.class, () -> new Body(N.body().purpose(), N.body().legal(), N.body().facts(), N.body().denials(), N.body().links(), N.body().verification(),
+              Optional.of(s("  ")))),
+          "UPDATE paper SET inquiry_text = '  ' WHERE id = 'N1'"),
+      accepted("a paper that gives an account of the inquiry", EnumSet.of(Theme.VALUE), BaseStore.SMALLEST,
+          allows(() -> new Body(N.body().purpose(), N.body().legal(), N.body().facts(), N.body().denials(), N.body().links(), N.body().verification(),
+              Optional.of(s("The signer read the record.")))),
+          "UPDATE paper SET inquiry_text = 'The signer read the record.' WHERE id = 'N1'"),
+      accepted("a paper that gives no account of the inquiry", EnumSet.of(Theme.VALUE), BaseStore.UNSIGNED,
+          allows(() -> new Body(U.body().purpose(), U.body().legal(), U.body().facts(), U.body().denials(), U.body().links(), U.body().verification(), Optional.empty())),
+          "UPDATE paper SET inquiry_text = NULL WHERE id = 'U1'"),
+
       // ---- Rule 11(d): the scope, and the header of a paper
       refused("a paper recategorised as a discovery request", EnumSet.of(Theme.SCOPE), "outside the scope of the regime (Rule 11(d))",
           forbids(IllegalArgumentException.class, () -> UnsignedPaper.draft(new Frcp11(), headerOf(N, PaperCategory.DISCOVERY_REQUEST), N.body())),

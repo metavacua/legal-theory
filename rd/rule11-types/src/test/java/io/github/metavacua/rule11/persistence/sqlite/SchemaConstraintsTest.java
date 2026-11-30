@@ -204,7 +204,7 @@ class SchemaConstraintsTest {
       Defect.of("paper", "id", "'a b'"), Defect.of("paper", "id", "'-a'"), Defect.of("paper", "id", "''"),
       Defect.of("paper", "category", "'PLAIDING'"),
       Defect.of("paper", "title", BLANK), Defect.of("paper", "court", BLANK), Defect.of("paper", "matter", BLANK), Defect.of("paper", "proponent", BLANK),
-      Defect.of("paper", "title", "''"), Defect.of("paper", "purpose_text", BLANK),
+      Defect.of("paper", "title", "''"), Defect.of("paper", "purpose_text", BLANK), Defect.of("paper", "inquiry_text", "'  '"), Defect.of("paper", "inquiry_text", "''"),
       Defect.of("paper", "doc_date", NOT_A_DATE), Defect.of("paper", "doc_date", "'2000-13-01'"), Defect.of("paper", "doc_date", "'2000-1-1'"),
       Defect.of("paper", "doc_date", "'2000-01-01 00:00'"), Defect.of("paper", "doc_date", "''"),
       Defect.of("paper", "denials_statement", "'  '"), Defect.of("paper", "verification", "'MAYBE'"), Defect.of("paper", "state", "'PENDING'"),
@@ -265,7 +265,7 @@ class SchemaConstraintsTest {
     Set<String> unknown = new LinkedHashSet<>(fired);
     unknown.removeAll(declared);
     assertEquals(Set.of(), unknown, "failures that name a CHECK constraint the DDL does not declare: the test reads the DDL or the message wrongly");
-    assertTrue(declared.size() >= 61, "the schema has sixty-one CHECK constraints; this test found " + declared.size());
+    assertTrue(declared.size() >= 62, "the schema has sixty-two CHECK constraints; this test found " + declared.size());
   }
 
   // ------------------------------------------------------------------------------------------------ triggers

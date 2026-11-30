@@ -101,6 +101,21 @@ class RowsToPaperTest {
   }
 
   @Test
+  void theInquiryTextIsTheSignersAccountOfTheInquiryAndAnAbsentOneIsNone() {
+    assertEquals(Optional.of(PersistenceFixtures.INQUIRY), toPaper.paper(unsigned().rows()).body().inquiry());
+    assertEquals(Optional.empty(), toPaper.paper(signed().rows()).body().inquiry());
+    RowsEdit edit = unsigned();
+    edit.paper = with(edit.paper, "inquiryText", Optional.empty());
+    assertEquals(Optional.empty(), toPaper.paper(edit.rows()).body().inquiry());
+  }
+
+  @Test
+  void anInquiryThatSaysNothingIsRefused() {
+    refusedUnsigned(e -> e.paper = with(e.paper, "inquiryText", Optional.of("  ")), "paper.inquiry_text");
+    refusedUnsigned(e -> e.paper = with(e.paper, "inquiryText", Optional.of("")), "paper.inquiry_text");
+  }
+
+  @Test
   void aTopicThatSaysNothingIsRefusedAtTheContentionThatHasIt() {
     refusedUnsigned(e -> change(e.factTopics, 0, r -> with(r, "topic", "  ")), "factual contention RA-F1");
     refusedUnsigned(e -> change(e.factTopics, 0, r -> with(r, "topic", "")), "a topic must not be blank");

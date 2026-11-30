@@ -204,6 +204,21 @@ class UnsignedPaperTest {
   }
 
   @Test
+  void aSelectionKeepsTheSignersAccountOfTheInquiryAndTheTopicsOfTheFactsItKeeps() {
+    Body base = paperWithLinks().body();
+    Statement account = Samples.s("The signer read the record before presenting this paper (a placeholder).");
+    FactualContention onTopics = new FactualContention(new FactId("F5"), 5, Samples.s("A fact with topics (a placeholder)."),
+        new Anticipated(List.of(Identification.of(Samples.s("what F5"))), Optional.empty()), Set.of("record", "testing"));
+    List<FactualContention> facts = new java.util.ArrayList<>(base.facts());
+    facts.add(onTopics);
+    UnsignedPaper<Frcp11> original = Samples.pleading(new Body(base.purpose(), base.legal(), facts, base.denials(), base.links(), base.verification(), Optional.of(account)));
+    UnsignedPaper<Frcp11> selection = original.restrictedTo(NEW_ID, NEW_TITLE, original.body().factsOnTopics(Set.of("testing")));
+    assertEquals(Optional.of(account), selection.body().inquiry());
+    assertEquals(List.of("F5"), factIds(selection));
+    assertEquals(Set.of("record", "testing"), selection.body().facts().get(0).topics());
+  }
+
+  @Test
   void aSelectionKeepsThePurposeTheDenialsAndTheVerificationWhole() {
     UnsignedPaper<Frcp11> original = paperWithLinks();
     UnsignedPaper<Frcp11> selection = original.restrictedTo(NEW_ID, NEW_TITLE, facts("F4"));

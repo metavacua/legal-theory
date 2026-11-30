@@ -150,7 +150,7 @@ final class InsertRows {
 
   private void paperRow(PaperRow row) throws SQLException {
     try (PreparedStatement statement = connection.prepareStatement("INSERT INTO paper (id, regime_id, category, title, court, matter, proponent, doc_date, "
-        + "purpose_text, denials_statement, verification, state) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")) {
+        + "purpose_text, inquiry_text, denials_statement, verification, state) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")) {
       statement.setString(1, row.id());
       statement.setString(2, row.regimeId());
       statement.setString(3, row.category());
@@ -160,9 +160,10 @@ final class InsertRows {
       statement.setString(7, row.proponent());
       statement.setString(8, row.docDate());
       statement.setString(9, row.purposeText());
-      statement.setString(10, row.denialsStatement().orElse(null));
-      statement.setString(11, row.verification());
-      statement.setString(12, row.state());
+      statement.setString(10, row.inquiryText().orElse(null));
+      statement.setString(11, row.denialsStatement().orElse(null));
+      statement.setString(12, row.verification());
+      statement.setString(13, row.state());
       statement.executeUpdate();
     }
   }

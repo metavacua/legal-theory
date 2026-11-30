@@ -16,7 +16,7 @@ final class Templates {
     add("regime", "id", "'R2'", "improper_purpose_scope", "'ANY'", "safe_harbor_days", "21", "source_status", "'PRIMARY_TEXT'");
     add("regime_excluded_category", "regime_id", "'FRCP 11'", "category", "'PLEADING'");
     add("paper", "id", "'T1'", "regime_id", "'FRCP 11'", "category", "'OTHER_PAPER'", "title", "'a title'", "court", "'a court'", "matter", "'a matter'",
-        "proponent", "'a proponent'", "doc_date", "'2000-01-01'", "purpose_text", "'a purpose'", "denials_statement", "NULL",
+        "proponent", "'a proponent'", "doc_date", "'2000-01-01'", "purpose_text", "'a purpose'", "inquiry_text", "NULL", "denials_statement", "NULL",
         "verification", "'NOT_REQUIRED'", "state", "'UNSIGNED'");
     add("signer", "paper_id", "'U1'", "kind", "'ATTORNEY_OF_RECORD'", "name", "'a name'", "address", "'an address'", "email", "'someone@example.invalid'",
         "telephone", "'+0 000'");
