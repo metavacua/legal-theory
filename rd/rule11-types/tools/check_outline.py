@@ -1,6 +1,7 @@
 """Verify the Rule 11 outline against the cached rule text and report what the outline does not cover.
 
-Usage: python3 -I check_outline.py <rule-text.txt> <outline.tsv>
+Usage: python3 -I check_outline.py [<rule-text.txt> <outline.tsv>]
+       (without arguments: sources/frcp11.txt and spec/rule11-outline.tsv of this project)
 
 1. Every phrase in the outline must occur VERBATIM (after normalising whitespace, case, typographic
    quotes and dashes) in the rule text, in document order (a cursor moves forward; the same phrase may
@@ -8,6 +9,7 @@ Usage: python3 -I check_outline.py <rule-text.txt> <outline.tsv>
 2. After consuming every phrase, the residue (what the outline does not mention) is printed, with
    subdivision labels such as (a), (1), (A) removed, so that nothing substantive can be skipped silently.
 """
+import os
 import re
 import sys
 import unicodedata
@@ -55,4 +57,6 @@ def main(rule_path, outline_path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    main(sys.argv[1] if len(sys.argv) > 1 else os.path.join(root, "sources", "frcp11.txt"),
+         sys.argv[2] if len(sys.argv) > 2 else os.path.join(root, "spec", "rule11-outline.tsv"))
