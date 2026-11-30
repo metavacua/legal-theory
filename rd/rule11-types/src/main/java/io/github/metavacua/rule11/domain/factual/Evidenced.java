@@ -15,6 +15,7 @@ public record Evidenced(List<EvidenceLink> evidence, List<Identification> furthe
     Objects.requireNonNull(evidence, "evidence");
     evidence = List.copyOf(evidence);
     if (evidence.isEmpty()) throw new IllegalArgumentException("a factual contention with evidentiary support has at least one item of evidence");
+    Objects.requireNonNull(furtherIdentified, "furtherIdentified");
     furtherIdentified = List.copyOf(furtherIdentified);
   }
 

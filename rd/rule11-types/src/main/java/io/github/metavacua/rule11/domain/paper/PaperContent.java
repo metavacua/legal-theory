@@ -8,14 +8,15 @@ import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.rule.Provision;
 
 /**
- * Everything about a paper that does not depend on whether it is signed: the regime it is presented under, its header and its body. The
+ * The paper without its signature: everything about a paper that does not depend on whether it is signed, which is the regime it is presented under, its
+ * header and its body. (The name is not {@code Content}, because the document has a {@code Content} of its own, the author's span of text.) The
  * invariant that depends on the regime lives here, once. Rule 11(d): "This rule does not apply to disclosures and discovery requests,
  * responses, objections, and motions", so a paper of such a category cannot be built under a regime that excludes it.
  */
 @Provision(D_S1)
-public record Content<R extends Regime>(R regime, Header header, Body body) {
+public record PaperContent<R extends Regime>(R regime, Header header, Body body) {
 
-  public Content {
+  public PaperContent {
     Objects.requireNonNull(regime, "regime");
     Objects.requireNonNull(header, "header");
     Objects.requireNonNull(body, "body");

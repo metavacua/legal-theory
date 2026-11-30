@@ -44,7 +44,7 @@ import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
 import io.github.metavacua.rule11.domain.legal.Warrant;
 import io.github.metavacua.rule11.domain.paper.Body;
-import io.github.metavacua.rule11.domain.paper.Content;
+import io.github.metavacua.rule11.domain.paper.PaperContent;
 import io.github.metavacua.rule11.domain.paper.Court;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.LinkBasis;
@@ -94,11 +94,14 @@ public final class RowsToPaper {
 
   // ------------------------------------------------------------------------------------------------ small helpers
 
-  /** Runs a construction and says which row it was for if the model refuses it. */
+  /**
+   * Runs a construction and says which row it was for if the model refuses it: a constructor of the model refuses with an {@link IllegalArgumentException}, and this
+   * class refuses with a {@link CorruptStoreException}. Any other exception is a mistake in the program, not a fact about the store, and passes through as it is.
+   */
   private static <T> T at(String what, Supplier<T> build) {
     try {
       return build.get();
-    } catch (RuntimeException e) {
+    } catch (IllegalArgumentException | CorruptStoreException e) {
       throw new CorruptStoreException(what + ": " + e.getMessage(), e);
     }
   }
@@ -176,7 +179,7 @@ public final class RowsToPaper {
       Header header = new Header(new PaperId(p.id()), enumOf(PaperCategory.class, "paper.category", p.category()), statement("paper.title", p.title()),
           new Court(p.court()), statement("paper.matter", p.matter()), statement("paper.proponent", p.proponent()), date("paper.doc_date", p.docDate()));
       Body body = new Body(new PurposeStatement(statement("paper.purpose_text", p.purposeText())), legal(), facts(), denials(), links(), verification());
-      Content<Regime> content = new Content<>(regime, header, body);
+      PaperContent<Regime> content = new PaperContent<>(regime, header, body);
       return switch (p.state()) {
         case "UNSIGNED" -> {
           if (rows.signature().isPresent() || !rows.signers().isEmpty()) throw corrupt("the paper is UNSIGNED and has a signature or a signer");

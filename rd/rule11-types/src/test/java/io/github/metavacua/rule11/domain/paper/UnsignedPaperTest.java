@@ -97,7 +97,7 @@ class UnsignedPaperTest {
   @Test
   void draftBuildsTheSamePaperAsTheConstructorsDo() {
     UnsignedPaper<Frcp11> paper = Fixtures.smallest();
-    assertEquals(paper, new UnsignedPaper<>(new Content<>(new Frcp11(), paper.header(), paper.body())));
+    assertEquals(paper, new UnsignedPaper<>(new PaperContent<>(new Frcp11(), paper.header(), paper.body())));
     assertEquals(paper, UnsignedPaper.draft(new Frcp11(), paper.header(), paper.body()));
   }
 

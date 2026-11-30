@@ -5,6 +5,7 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 import java.util.Optional;
 import java.util.Set;
@@ -73,7 +74,7 @@ public final class Main {
         System.out.println("not written: " + selection[0] + " (only an unsigned paper has selections: a selection is another paper, and the signature belongs to the one it was made from)");
         continue;
       }
-      Set<FactId> facts = papers.factsOnTopics(id, Set.of(selection[1].split(",")));
+      Set<FactId> facts = papers.factsOnTopics(id, Set.copyOf(Arrays.asList(selection[1].split(","))));
       UnsignedPaper<? extends Regime> selected = unsigned.restrictedTo(new PaperId(id + "-" + selection[0]), Statement.of(selection[2]), facts);
       write(out, name + "-" + selection[0], renderers, composer, selected);
     }

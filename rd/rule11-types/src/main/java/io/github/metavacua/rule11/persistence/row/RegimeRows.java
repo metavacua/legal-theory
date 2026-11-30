@@ -8,6 +8,7 @@ public record RegimeRows(RegimeRow regime, List<RegimeExcludedCategoryRow> exclu
 
   public RegimeRows {
     Objects.requireNonNull(regime, "regime");
+    Objects.requireNonNull(excluded, "excluded");
     excluded = List.copyOf(excluded);
   }
 }

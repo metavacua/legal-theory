@@ -19,7 +19,7 @@ import io.github.metavacua.rule11.shared.Statement;
 
 /** An unsigned paper. It can be signed, and only an unsigned paper can be: signing a signed paper does not compile. */
 @Provision(A_S4_UNSIGNED)
-public record UnsignedPaper<R extends Regime>(Content<R> content) implements Paper<R> {
+public record UnsignedPaper<R extends Regime>(PaperContent<R> content) implements Paper<R> {
 
   public UnsignedPaper {
     Objects.requireNonNull(content, "content");
@@ -27,7 +27,7 @@ public record UnsignedPaper<R extends Regime>(Content<R> content) implements Pap
 
   /** A new unsigned paper. */
   public static <R extends Regime> UnsignedPaper<R> draft(R regime, Header header, Body body) {
-    return new UnsignedPaper<>(new Content<>(regime, header, body));
+    return new UnsignedPaper<>(new PaperContent<>(regime, header, body));
   }
 
   /** Binds the paper to a signature that a person supplied. The model never produces a signature. */

@@ -19,7 +19,7 @@ public interface Regime {
   /** How the regime is cited, for example {@code Fed. R. Civ. P. 11}. */
   String citation();
 
-  /** Whether an improper purpose must be the paper's only purpose, its main one, or any one. */
+  /** Whether any improper purpose counts ({@link ImproperPurposeScope#ANY}), or only a main one ({@link ImproperPurposeScope#PRIMARILY}). */
   ImproperPurposeScope improperPurposeScope();
 
   /** The categories of paper that the regime does not govern. A paper of such a category cannot be built under the regime. */

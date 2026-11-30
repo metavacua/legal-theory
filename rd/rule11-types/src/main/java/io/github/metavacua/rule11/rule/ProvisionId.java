@@ -3,8 +3,8 @@ package io.github.metavacua.rule11.rule;
 /**
  * Every clause and phrase of Federal Rule of Civil Procedure 11 that the outline of the rule records, by id.
  *
- * <p>The constants are generated from {@code spec/rule11-outline.tsv}; {@code ProvisionIdTest} checks that they and the file
- * agree row for row, and that every phrase is verbatim in the text of the rule. The Javadoc of each constant is the
+ * <p>The constants are written by hand, one for each row of {@code spec/rule11-outline.tsv}; nothing generates them. {@code ProvisionIdTest}
+ * checks that they and the file agree row for row, and that every phrase is verbatim in the text of the rule. The Javadoc of each constant is the
  * rule's own wording, so that a type annotated {@code @Provision(A_S2)} can be read against the rule from the IDE.
  * Using an enum rather than strings means that an id that is not in the outline cannot be written.
  */

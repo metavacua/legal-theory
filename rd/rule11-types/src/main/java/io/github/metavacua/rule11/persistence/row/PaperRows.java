@@ -18,20 +18,33 @@ public record PaperRows(PaperRow paper, List<SignerRow> signers, Optional<Signat
 
   public PaperRows {
     Objects.requireNonNull(paper, "paper");
+    Objects.requireNonNull(signers, "signers");
     signers = List.copyOf(signers);
     Objects.requireNonNull(signature, "signature");
     Objects.requireNonNull(affidavit, "affidavit");
+    Objects.requireNonNull(authorities, "authorities");
     authorities = List.copyOf(authorities);
+    Objects.requireNonNull(evidence, "evidence");
     evidence = List.copyOf(evidence);
+    Objects.requireNonNull(legal, "legal");
     legal = List.copyOf(legal);
+    Objects.requireNonNull(warrants, "warrants");
     warrants = List.copyOf(warrants);
+    Objects.requireNonNull(warrantAuthorities, "warrantAuthorities");
     warrantAuthorities = List.copyOf(warrantAuthorities);
+    Objects.requireNonNull(facts, "facts");
     facts = List.copyOf(facts);
+    Objects.requireNonNull(factEvidence, "factEvidence");
     factEvidence = List.copyOf(factEvidence);
+    Objects.requireNonNull(identifications, "identifications");
     identifications = List.copyOf(identifications);
+    Objects.requireNonNull(edges, "edges");
     edges = List.copyOf(edges);
+    Objects.requireNonNull(denials, "denials");
     denials = List.copyOf(denials);
+    Objects.requireNonNull(denialEvidence, "denialEvidence");
     denialEvidence = List.copyOf(denialEvidence);
+    Objects.requireNonNull(denialIdentifications, "denialIdentifications");
     denialIdentifications = List.copyOf(denialIdentifications);
   }
 }

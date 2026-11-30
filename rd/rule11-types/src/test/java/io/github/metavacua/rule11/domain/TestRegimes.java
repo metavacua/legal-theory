@@ -45,6 +45,14 @@ public final class TestRegimes {
     @Override public Period safeHarbor() { return Period.ofDays(14); }
   }
 
+  /** A regime with a mistake in it: the set of categories it excludes cannot be read. It stands for a bug in a program, which is not a fact about any paper. */
+  public record ExcludesFails() implements Regime {
+    @Override public String citation() { return "A test regime whose exclusions cannot be read"; }
+    @Override public ImproperPurposeScope improperPurposeScope() { return ImproperPurposeScope.ANY; }
+    @Override public Set<PaperCategory> excludedCategories() { throw new UnsupportedOperationException("a mistake in the regime"); }
+    @Override public SourceStatus sourceStatus() { return SourceStatus.PRIMARY_TEXT; }
+  }
+
   /** A regime that is a Regime and nothing else: no safe harbor, not Rule 11. */
   public record Plain() implements Regime {
     @Override public String citation() { return "A plain test regime"; }

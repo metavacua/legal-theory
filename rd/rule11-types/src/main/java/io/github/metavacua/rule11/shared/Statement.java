@@ -1,7 +1,5 @@
 package io.github.metavacua.rule11.shared;
 
-import java.util.Objects;
-
 /** Text that an author supplied, kept exactly as supplied: a contention, an argument, a purpose, a title. It is never empty. */
 public record Statement(String text) {
 

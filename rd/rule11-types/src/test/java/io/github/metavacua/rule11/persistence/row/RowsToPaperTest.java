@@ -8,12 +8,14 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 import java.util.function.Consumer;
 
 import org.junit.jupiter.api.Test;
 
 import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
+import io.github.metavacua.rule11.domain.TestRegimes;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
 import io.github.metavacua.rule11.domain.factual.Detail;
@@ -357,6 +359,16 @@ class RowsToPaperTest {
   @Test
   void aSignerWithoutContactDetailsIsRefused() {
     refusedSigned(e -> change(e.signers, 0, r -> with(r, "email", " ")), "e-mail address must not be blank");
+  }
+
+  @Test
+  void aMistakeInTheProgramIsNotReportedAsACorruptStore() {
+    // the regime is the one the rows name, and it fails when the model asks it what it excludes: that is a bug in the regime, and the rows are as they were
+    RegimeCatalogue broken = RegimeCatalogue.of(Map.of("FRCP 11", new TestRegimes.ExcludesFails()));
+    UnsupportedOperationException e = assertThrows(UnsupportedOperationException.class, () -> new RowsToPaper(broken).paper(unsigned().rows()));
+    assertEquals("a mistake in the regime", e.getMessage());
+    // the model's own refusal of the same rows, by a constructor, is a corrupt store
+    refusedUnsigned(row -> row.paper = with(row.paper, "title", " "), "paper.title");
   }
 
   @Test

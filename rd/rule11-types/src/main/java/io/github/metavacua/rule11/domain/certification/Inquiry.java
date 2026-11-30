@@ -17,6 +17,7 @@ import io.github.metavacua.rule11.shared.Statement;
 public record Inquiry(List<Statement> sourcesConsulted, Statement timeAvailable, Statement relianceOnOthers, LocalDate date) {
 
   public Inquiry {
+    Objects.requireNonNull(sourcesConsulted, "sourcesConsulted");
     sourcesConsulted = List.copyOf(sourcesConsulted);
     Objects.requireNonNull(timeAvailable, "timeAvailable");
     Objects.requireNonNull(relianceOnOthers, "relianceOnOthers");

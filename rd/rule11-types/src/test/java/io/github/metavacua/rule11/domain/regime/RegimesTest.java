@@ -10,6 +10,8 @@ import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
 import java.time.Period;
 import java.util.EnumSet;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
 import java.util.stream.Stream;
@@ -145,6 +147,35 @@ class RegimesTest {
   Stream<DynamicTest> findAndIdOfAreInverseForEveryRegimeThatTheCatalogueKnows() {
     RegimeCatalogue catalogue = RegimeCatalogue.standard();
     return Stream.of(new Frcp11(), new Ccp1287()).map(r -> dynamicTest(r.citation(), () -> assertEquals(Optional.of(r), catalogue.find(catalogue.idOf(r)))));
+  }
+
+  @Test
+  void aCatalogueCanBeMadeOfAnyRegimesSoAStoreCanNameThem() {
+    RegimeCatalogue catalogue = RegimeCatalogue.of(Map.of("PLAIN", new TestRegimes.Plain(), "FORTNIGHT", new TestRegimes.FortnightHarbor()));
+    assertEquals(Optional.of(new TestRegimes.Plain()), catalogue.find("PLAIN"));
+    assertEquals("FORTNIGHT", catalogue.idOf(new TestRegimes.FortnightHarbor()));
+    assertEquals(Optional.empty(), catalogue.find("FRCP 11"), "only the regimes it was made of");
+    assertThrows(IllegalArgumentException.class, () -> catalogue.idOf(new Frcp11()));
+  }
+
+  @Test
+  void twoIdsForOneRegimeAreRefusedBecauseTheIdOfTheRegimeWouldBeAmbiguous() {
+    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> RegimeCatalogue.of(Map.of("A", new Frcp11(), "B", new Frcp11())));
+    assertTrue(e.getMessage().contains("two ids name one regime"), e.getMessage());
+  }
+
+  @Test
+  void aCatalogueRefusesNullsAndDoesNotFollowTheMapItWasMadeFrom() {
+    assertThrows(NullPointerException.class, () -> RegimeCatalogue.of(null));
+    Map<String, Regime> withNull = new HashMap<>();
+    withNull.put("NONE", null);
+    assertThrows(NullPointerException.class, () -> RegimeCatalogue.of(withNull));
+
+    Map<String, Regime> given = new HashMap<>(Map.of("FRCP 11", new Frcp11()));
+    RegimeCatalogue catalogue = RegimeCatalogue.of(given);
+    given.put("CCP 128.7", new Ccp1287());
+    assertEquals(Optional.empty(), catalogue.find("CCP 128.7"));
+    assertThrows(NullPointerException.class, () -> catalogue.idOf(null));
   }
 
   @Test

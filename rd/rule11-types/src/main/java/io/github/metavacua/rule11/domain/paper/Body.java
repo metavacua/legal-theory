@@ -31,9 +31,12 @@ public record Body(PurposeStatement purpose, List<LegalContention> legal, List<F
 
   public Body {
     Objects.requireNonNull(purpose, "purpose");
+    Objects.requireNonNull(legal, "legal");
     legal = List.copyOf(legal);
+    Objects.requireNonNull(facts, "facts");
     facts = List.copyOf(facts);
     Objects.requireNonNull(denials, "denials");
+    Objects.requireNonNull(links, "links");
     links = List.copyOf(links);
     Objects.requireNonNull(verification, "verification");
 

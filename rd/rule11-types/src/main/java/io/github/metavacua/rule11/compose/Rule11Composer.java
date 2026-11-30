@@ -84,6 +84,7 @@ import io.github.metavacua.rule11.domain.legal.Warrant;
 import io.github.metavacua.rule11.domain.paper.Body;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.Paper;
+import io.github.metavacua.rule11.domain.paper.PaperContent;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
@@ -141,7 +142,7 @@ public final class Rule11Composer {
       case UnsignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> u when u.regime() instanceof Rule11 r ->
           Optional.<Document<? extends SignaturePart>>of(compose(UnsignedPaper.draft(r, u.header(), u.body())));
       case SignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> s when s.regime() instanceof Rule11 r ->
-          Optional.<Document<? extends SignaturePart>>of(compose(new SignedPaper<>(new io.github.metavacua.rule11.domain.paper.Content<>(r, s.header(), s.body()), s.signature())));
+          Optional.<Document<? extends SignaturePart>>of(compose(new SignedPaper<>(new PaperContent<>(r, s.header(), s.body()), s.signature())));
       case UnsignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> u -> Optional.empty();
       case SignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> s -> Optional.empty();
     };

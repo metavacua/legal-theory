@@ -59,7 +59,7 @@ class EveryRecordTest {
   @Test
   void theModelRecordsAreFound() {
     assertTrue(RECORDS.size() >= 100, "found " + RECORDS.size() + " records");
-    for (String known : List.of("shared.Statement", "shared.Sha256", "domain.paper.Body", "domain.paper.Content", "document.Datum", "document.Content",
+    for (String known : List.of("shared.Statement", "shared.Sha256", "domain.paper.Body", "domain.paper.PaperContent", "document.Datum", "document.Content",
         "document.paper.Document", "domain.factual.Detail$Stated", "domain.denial.Denials$Some")) {
       assertTrue(RECORDS.stream().anyMatch(r -> name(r).equals(known)), known + " is not among the records found");
     }
@@ -94,6 +94,24 @@ class EveryRecordTest {
         .filter(i -> !r.getRecordComponents()[i].getType().isPrimitive())
         .mapToObj(i -> dynamicTest(name(r, r.getRecordComponents()[i]) + " refuses null", () ->
             assertThrows(NullPointerException.class, () -> SAMPLER.sampleRecordWith(r, i, null), name(r, r.getRecordComponents()[i]) + " accepted null"))));
+  }
+
+  /**
+   * The packages whose records say which component was null. A null that reaches the JDK's own check, such as {@code List.copyOf(null)}, says only 'Cannot
+   * invoke "java.util.Collection.toArray()" because "coll" is null', which names no component of the record; a named {@code Objects.requireNonNull} says which.
+   */
+  private static final List<String> NAMES_THE_NULL = List.of("shared.", "domain.");
+
+  @TestFactory
+  Stream<DynamicTest> everyReferenceComponentOfTheSharedAndDomainRecordsSaysWhichComponentWasNull() {
+    return RECORDS.stream().filter(r -> NAMES_THE_NULL.stream().anyMatch(p -> name(r).startsWith(p)))
+        .flatMap(r -> IntStream.range(0, r.getRecordComponents().length)
+            .filter(i -> !r.getRecordComponents()[i].getType().isPrimitive())
+            .mapToObj(i -> dynamicTest(name(r, r.getRecordComponents()[i]) + " names itself when it is null", () -> {
+              NullPointerException e = assertThrows(NullPointerException.class, () -> SAMPLER.sampleRecordWith(r, i, null));
+              assertTrue(e.getMessage() != null && !e.getMessage().startsWith("Cannot "),
+                  name(r, r.getRecordComponents()[i]) + " refused null with the JDK's own message, which names no component: " + e.getMessage());
+            })));
   }
 
   @TestFactory
