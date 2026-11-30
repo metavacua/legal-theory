@@ -57,8 +57,10 @@ mkdir -p "$GEN/fixtures"
 cp target/fixture-documents/* "$GEN/fixtures/"
 
 {
-  step "5a. the structure that Rule 11 specifies, and the state of the paper, in every XHTML document (RELAX NG by lxml and libxml2, Schematron, a structure check)"
+  step "5a. the structure that Rule 11 specifies, and the state of the paper, in every XHTML document (RELAX NG by lxml and libxml2, Schematron on two XSLT engines, a structure check)"
   python3 -I tools/structure_check.py --all "$GEN"/*.xhtml "$GEN"/fixtures/*.xhtml
+  echo "-- the Schematron rules of the XHTML (tools/rule11-xhtml.sch) on the JDK's own XSLT engine; lxml's, which is libxslt, has just run the same ISO skeleton on them"
+  java tools/Schematron.java tools/rule11-xhtml.sch "$GEN"/*.xhtml "$GEN"/fixtures/*.xhtml 2>&1 | grep -v 'Picked up'
 
   step "5b. the documents against the database they were made from"
   python3 -I tools/db_check.py "$GEN/certification.xhtml" "$DB" P1
@@ -68,12 +70,13 @@ cp target/fixture-documents/* "$GEN/fixtures/"
   step "5c. the checks themselves: seeded defects must be rejected by the oracles that should see them"
   python3 -I tools/mutate.py --seed 7 | tail -4
 
-  step "5d. Akoma Ntoso: the OASIS schema (libxml2 and the JDK), the rules the schema cannot state (Schematron), references, content preserved"
+  step "5d. Akoma Ntoso: the OASIS schema (libxml2 and the JDK), the rules the schema cannot state (Schematron, on two XSLT engines), references, content preserved"
   for f in "$GEN"/*.akn.xml; do
     echo "-- $(basename "$f")"
     echo -n "schema, libxml2: "; xmllint --noout --schema "$XSD" "$f" 2>&1 | tail -1
     echo -n "schema, JDK:     "; java tools/ValidateXsd.java "$XSD" "$f" 2>&1 | grep -v 'Picked up' | head -1
-    echo -n "Schematron, lxml: "; python3 -I tools/schematron_check.py spec/rule11-akn.sch "$f" | head -1
+    echo -n "Schematron, lxml (libxslt): "; python3 -I tools/schematron_check.py spec/rule11-akn.sch "$f" | head -1
+    echo -n "Schematron, JDK (XSLTC):     "; java tools/Schematron.java spec/rule11-akn.sch "$f" 2>&1 | grep -v 'Picked up' | head -1
     echo -n "references: "; python3 -I tools/resolve_refs.py "$f" "$MATTER_DIR"
   done
   python3 -I tools/roundtrip.py "$ORIGINAL" "$GEN/certification.akn.xml"

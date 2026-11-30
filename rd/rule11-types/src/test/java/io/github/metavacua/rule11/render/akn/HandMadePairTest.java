@@ -10,10 +10,10 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 
 import io.github.metavacua.rule11.compose.Rule11Composer;
-import io.github.metavacua.rule11.verify.Tool;
 
 /**
- * The hand-made pair of files on which {@code tools/roundtrip.py} is tested: that the files are what they claim to be. The original is in the layout of the repository's certification and the regenerated file is in the layout of the renderer.
+ * The hand-made pair of files on which {@code tools/roundtrip.py} is tested: that the files are what they claim to be. The original is in the layout of the
+ * repository's certification and the regenerated file is in the layout of the renderer.
  */
 class HandMadePairTest {
 
@@ -40,7 +40,6 @@ class HandMadePairTest {
 
   @Test
   void theRegeneratedFileSatisfiesTheRulesOfRule11() throws IOException {
-    Tool.require(Tool.PYTHON);
     assertEquals(List.of(), new AknSchematron().failures(AknSupport.parse(resource("roundtrip-regenerated.akn.xml"))));
   }
 

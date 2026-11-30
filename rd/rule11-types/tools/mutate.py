@@ -1,6 +1,6 @@
 """Mutation harness for the oracles that check a generated Rule 11 document.
 
-Usage: python3 -I tools/mutate.py [--controls DIR] [--report FILE] [--seed N] [--per-mutation N | --all-controls] [--only NAME] [--list] [--require-all-oracles]
+Usage: python3 -I tools/mutate.py [--controls DIR] [--report FILE] [--seed N] [--per-mutation N | --all-controls] [--only NAME] [--list] [--require-all-oracles] [--write-mutants DIR]
 
 The oracles are four implementations of two ideas (see tools/README.md): Oracle 1, the RELAX NG grammar generated from the Java types, read by lxml and by
 xmllint; and Oracle 2, assertions written by hand from the text of the rule, as ISO Schematron and as Python. The harness shows that they can see what they
@@ -996,6 +996,35 @@ def reason(key):
     return WHY[key]
 
 
+def choose(m, controls, args):
+    """The controls that the mutation is applied to: those it applies to, in an order that the seed fixes, as many as the arguments say."""
+    pool = [c for c in controls if m.state in ("any", c.state)]
+    random.Random("%s|%s|pool" % (args.seed, m.name)).shuffle(pool)
+    usable = [c for c in pool if m.apply(Case(c, random.Random("%s|%s|%s" % (args.seed, m.name, c.name))))]
+    return usable if args.all_controls else usable[:args.per_mutation]
+
+
+def write_mutants(args):
+    """Writes every mutated document (and every valid change) as DIR/<mutation>__<control>.xhtml, and runs no oracle: for the tests that run other tools on them."""
+    controls = load_controls(args.controls)
+    if not controls:
+        print("no control documents in %s: run the JUnit test FixtureDocumentsTest first" % args.controls, file=sys.stderr)
+        return 2
+    os.makedirs(args.write_mutants, exist_ok=True)
+    written = 0
+    for m in MUTATIONS + VALID:
+        if args.only and m.name != args.only:
+            continue
+        for control in choose(m, controls, args):
+            case = Case(control, random.Random("%s|%s|%s" % (args.seed, m.name, control.name)))
+            m.apply(case)
+            with open(os.path.join(args.write_mutants, "%s__%s.xhtml" % (m.name, control.name)), "wb") as f:
+                f.write(case.data())
+            written += 1
+    print("%d mutated documents written to %s" % (written, args.write_mutants))
+    return 0
+
+
 def run(args):
     oracles = sc.Oracles()
     available = set(oracles.want)
@@ -1036,15 +1065,7 @@ def run(args):
         is_valid = m in VALID
         if args.only and m.name != args.only:
             continue
-        pool = [c for c in controls if m.state in ("any", c.state)]
-        order = random.Random("%s|%s|pool" % (args.seed, m.name))
-        order.shuffle(pool)
-        usable = []
-        for control in pool:
-            probe = Case(control, random.Random("%s|%s|%s" % (args.seed, m.name, control.name)))
-            if m.apply(probe):
-                usable.append(control)
-        chosen = usable if args.all_controls else usable[:args.per_mutation]
+        chosen = choose(m, controls, args)
         if not chosen:
             failures.append("the mutation %s applies to none of the controls" % m.name)
             lines.append("  %-62s %-20s NOT APPLICABLE TO ANY CONTROL" % (m.name, "-"))
@@ -1131,7 +1152,10 @@ def main(argv=None):
     ap.add_argument("--only", help="run one mutation, by name")
     ap.add_argument("--list", action="store_true", help="list the mutations and what each declares, and stop")
     ap.add_argument("--require-all-oracles", action="store_true", help="fail if an oracle (xmllint) is not available")
+    ap.add_argument("--write-mutants", metavar="DIR", help="write the mutated documents into DIR, and run no oracle")
     args = ap.parse_args(argv)
+    if args.write_mutants:
+        return write_mutants(args)
     if args.list:
         for m in MUTATIONS:
             print("%-62s must be rejected by %-48s blind: %s" % (m.name, ",".join(sorted(m.rejects)), ",".join(sorted({o for s, _ in m.blind for o in s})) or "-"))

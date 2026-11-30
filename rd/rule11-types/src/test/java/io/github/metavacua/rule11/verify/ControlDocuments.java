@@ -40,17 +40,17 @@ import io.github.metavacua.rule11.support.Fixtures;
  * unsigned and signed, which the fixtures do not cover (it is the one alternative of (b)(4) that they lack). Each is written as XHTML and as Markdown,
  * for the Python tools to read.
  */
-final class ControlDocuments {
+public final class ControlDocuments {
 
   /** A control: the name of its files, and its document. */
-  record Control(String name, Document<? extends SignaturePart> document) { }
+  public record Control(String name, Document<? extends SignaturePart> document) { }
 
   private final Rule11Composer composer = new Rule11Composer();
   private final XhtmlRenderer xhtml = new XhtmlRenderer();
   private final MarkdownRenderer markdown = new MarkdownRenderer();
 
   /** The controls, in a fixed order. */
-  List<Control> all() {
+  public List<Control> all() {
     UnsignedPaper<Frcp11> everyKind = Fixtures.everyKind();
     UnsignedPaper<Frcp11> smallest = Fixtures.smallest();
     UnsignedPaper<Frcp11> noneStated = noneStated();
@@ -64,10 +64,10 @@ final class ControlDocuments {
   }
 
   /** The names of the controls, in the order of {@link #all()}. */
-  List<String> names() { return all().stream().map(Control::name).toList(); }
+  public List<String> names() { return all().stream().map(Control::name).toList(); }
 
   /** Writes {@code <name>.xhtml} and {@code <name>.md} for each control into the directory, which it creates. */
-  void write(Path directory) throws IOException {
+  public void write(Path directory) throws IOException {
     Files.createDirectories(directory);
     for (Control c : all()) {
       writeAtomically(directory.resolve(c.name() + ".xhtml"), xhtml.render(c.document()));

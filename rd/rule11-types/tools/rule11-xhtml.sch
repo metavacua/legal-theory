@@ -7,6 +7,10 @@
   the code that built a document is not repeated here. Every message begins with the provision of Rule 11 that it is a violation of, and every assertion
   has a role, the code that structure_check.py gives the same finding.
 
+  The nearest ancestor or preceding sibling that has some property is written (axis::step[property])[last()], and not axis::step[property][1]: the two are the
+  same in XPath 1.0 (a position on a reverse axis counts from the nearest), but the JDK's XSLT processor takes the farthest for the second form when another
+  predicate comes before the position, which the comparison of the two engines found (tools/Schematron.java against tools/schematron_check.py).
+
   What XPath 1.0 cannot do, this file does not do, and says so: it cannot compute the SHA-256 digest that a signature binds (it checks the digest's form;
   structure_check.py recomputes it), and it cannot read a file (it holds a copy of the rule's text and of the outline's phrases, which
   tools/structure_check.py, run with the option check-schematron, checks against sources/frcp11.txt and spec/rule11-outline.tsv).
@@ -198,7 +202,7 @@
       <sch:assert id="origin-present" role="origin" test="@data-origin and $owner != '' and $path != ''">Rule 11 [t.title]: a content or datum span has a data-origin, owner/path</sch:assert>
       <sch:assert id="origin-form" role="origin" test="not(@data-origin) or $ofPaper or $ofParagraph">Rule 11 [t.title]: the origin '<sch:value-of select="@data-origin"/>' is not one of the forms in spec/xhtml-format.md</sch:assert>
       <sch:assert id="origin-owner-paper" role="origin" test="not($ofPaper) or $owner = ancestor::h:article/@data-id">Rule 11 [t.title]: the origin '<sch:value-of select="@data-origin"/>' belongs to the paper, and its owner is not the id of the document</sch:assert>
-      <sch:assert id="origin-owner-paragraph" role="origin" test="$ofPaper or not($ofParagraph) or $owner = ancestor::h:section[@data-level='paragraph'][1]/@data-id">Rule 11 [t.title]: the origin '<sch:value-of select="@data-origin"/>' belongs to a paragraph, and its owner is not the id of the paragraph it stands in</sch:assert>
+      <sch:assert id="origin-owner-paragraph" role="origin" test="$ofPaper or not($ofParagraph) or $owner = (ancestor::h:section[@data-level='paragraph'])[last()]/@data-id">Rule 11 [t.title]: the origin '<sch:value-of select="@data-origin"/>' belongs to a paragraph, and its owner is not the id of the paragraph it stands in</sch:assert>
     </sch:rule>
   </sch:pattern>
   <sch:pattern id="pattern-digest">
@@ -279,7 +283,7 @@
     <!-- Item numbers within a section ascend -->
     <sch:rule context="h:section[@data-level='paragraph'][*[self::h:h4 or self::h:h5]/h:span[1][@class='numeral']]">
       <sch:let name="n" value="number(substring-before(*[self::h:h4 or self::h:h5]/h:span[1], '.'))"/>
-      <sch:let name="previous" value="preceding-sibling::h:section[@data-level='paragraph'][*[self::h:h4 or self::h:h5]/h:span[1][@class='numeral']][1]"/>
+      <sch:let name="previous" value="(preceding-sibling::h:section[@data-level='paragraph'][*[self::h:h4 or self::h:h5]/h:span[1][@class='numeral']])[last()]"/>
       <sch:assert id="items-ascend" role="item-numbers" test="not($previous) or number(substring-before($previous/*[self::h:h4 or self::h:h5]/h:span[1], '.')) &lt; $n">Rule 11(b) [b.caption]: item numbers ascend within a section, and <sch:value-of select="$n"/> does not follow a smaller number</sch:assert>
       <sch:assert id="items-unique" role="item-numbers" test="count(ancestor::h:section[@data-id='b_3' or @data-id='b_4']//h:section[@data-level='paragraph'][*[self::h:h4 or self::h:h5]/h:span[1]=current()/*[self::h:h4 or self::h:h5]/h:span[1]]) &lt;= 1">Rule 11(b) [b.caption]: item number <sch:value-of select="$n"/> is used twice in the section</sch:assert>
     </sch:rule>

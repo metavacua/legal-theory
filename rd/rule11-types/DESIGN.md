@@ -73,9 +73,12 @@ below was **checked by compiling on JDK 21** rather than taken from a source.
   check and writes. `INDENT` is never used: the JDK indents inline content too, putting each span of a sentence on its own line, which changes the text. The model keeps any text; an XML format refuses what XML cannot
   carry when it writes, with the DOM's own message.
 * **Validation.** The JDK validates against the Akoma Ntoso XSD (`javax.xml.validation`), and libxml2 (`xmllint`) is the second implementation. The XSD does not require anything to be non-empty, so what it cannot say is said in
-  Schematron (ISO/IEC 19757-3), run by lxml (the ISO skeleton). The JDK has no Schematron and libxml2's own cannot compile these rules (it has no `let` and takes no predicate or axis in a context), so the Akoma Ntoso
-  rules have one Schematron implementation; the same kind of assertions on the XHTML are also written out in Python, and the RELAX NG grammar is run by lxml, `xmllint` and, optionally, jing. The W3C Nu HTML Checker, also
-  optional, checks the XHTML5.
+  Schematron (ISO/IEC 19757-3). The claim that the JDK has no Schematron was false: ISO Schematron is defined as a pipeline of XSLT 1.0 stylesheets (include, expand abstract patterns, compile to a stylesheet that writes SVRL, run
+  that), and the JDK ships an XSLT 1.0 processor. `tools/Schematron.java` runs the reference stylesheets, vendored unchanged in `spec/iso-schematron/` and used as data, on the JDK's XSLTC with `javax.xml.transform` and nothing
+  else, and `tools/schematron_check.py` runs the same stylesheets on libxslt through lxml. Two independent XSLT engines run one skeleton: what is independent is the engine, not the Schematron compiler. Comparing them was
+  useful at once: the JDK's processor reads `ancestor::x[p][1]` as the farthest ancestor that satisfies `p`, where XPath 1.0 and libxslt read it as the nearest, so the two rules of `tools/rule11-xhtml.sch` that took the nearest node
+  of a reverse axis are written `(ancestor::x[p])[last()]`, which both read alike. libxml2's own Schematron cannot compile these rules (it has no `let` and takes no predicate or axis in a context). The same kind of
+  assertions on the XHTML are also written out in Python, and the RELAX NG grammar is run by lxml, `xmllint` and, optionally, jing. The W3C Nu HTML Checker, also optional, checks the XHTML5.
 * **Testing "this must not compile".** `javax.tools.JavaCompiler` inside a JUnit test, asserting the javac diagnostic key and line, with a positive twin for each negative case; a shell loop that only checks that javac fails
   also passes on a typo.
 

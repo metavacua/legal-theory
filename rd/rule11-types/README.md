@@ -53,8 +53,11 @@ The project depends on the Java platform and on two things that the platform doe
   the text of the rule, which also verify that every word of the rule used in a document is a verbatim fragment of the rule, that every span says where its text came from, that the state of the paper (unsigned, signed) is the
   state its parts show, and that the SHA-256 that a signature binds can be recomputed from the XHTML; and a cross-check against the database. A mutation harness applies 78 seeded defects and 6 valid changes to the controls and
   requires each oracle to reject, or accept, as declared.
-* **Akoma Ntoso against the OASIS schema in two implementations** (the JDK and libxml2), the Schematron rules that the schema cannot state, that every reference resolves, and that what the repository's original certification
+* **Akoma Ntoso against the OASIS schema in two implementations** (the JDK and libxml2), the Schematron rules that the schema cannot state (on two XSLT engines, below), that every reference resolves, and that what the repository's original certification
   says is what the regenerated file says.
+* **Schematron on two XSLT engines.** ISO Schematron is a pipeline of XSLT 1.0 stylesheets, and the JDK has an XSLT 1.0 processor: `tools/Schematron.java` runs the pipeline (the reference implementation, vendored unchanged in
+  `spec/iso-schematron/` and used as data) on the JDK's own XSLTC, and `tools/schematron_check.py` runs the same stylesheets on libxslt through lxml. They are independent XSLT engines; they are not independent Schematron compilers,
+  since both run one skeleton. A test requires them to print the same thing for every control document, every mutant and every defect that the tests make.
 
 ## What is deliberately not modelled
 
@@ -67,5 +70,5 @@ is for a reader. The mode of a nonfrivolous argument is typed, but the document 
 * The paper has no denials, so the denial tables are tested but not exercised by the real data, and `tools/db_check.py` does not yet compare them.
 * A selection is another paper with the same contention ids; it can be written, but it cannot be stored beside the paper it was made from, because the store keys a contention by its id.
 * The second regime (California Code of Civil Procedure section 128.7) is present only as a regime whose wording is not loaded: no primary text of it was read, so no document can be composed from it, and the compiler says so.
-* The Schematron rules for the Akoma Ntoso are run by one implementation (lxml). libxml2's own Schematron cannot compile them, and the JDK has none.
+* libxml2's own Schematron (`xmllint --schematron`) cannot compile these rules (it has no `let`, and takes no predicate or axis in a context), so the two Schematron engines are the JDK's XSLT processor and libxslt, both running the one ISO skeleton.
 * Several items of evidence are not held in this repository (session-archive snapshots, web pages); the record says so. Inline links inside a contention's text are not carried into the Akoma Ntoso (the text is).
