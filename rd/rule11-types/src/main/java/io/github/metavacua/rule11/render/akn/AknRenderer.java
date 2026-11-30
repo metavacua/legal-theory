@@ -5,6 +5,7 @@ import java.io.StringWriter;
 import java.time.format.DateTimeFormatter;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Locale;
 import java.util.Objects;
 import java.util.Set;
 
@@ -58,13 +59,20 @@ import io.github.metavacua.rule11.render.xml.XmlWriter;
  * {@code signer}. The other paragraphs are known by their fixed ids ({@code a_unsigned}, {@code a_signed}, {@code a_verification}, {@code b_1_1},
  * {@code b_4_none}).
  *
- * <p>The tree is built from {@link XmlElement}s and written by {@link XmlWriter}. No white space is added inside any element that has text.
- * The spec for a checker of the output is {@code spec/rule11-akn.sch}.
+ * <p>The tree is built from {@link XmlElement}s and written by {@link XmlWriter}. No white space is added inside any element that has text. The format is
+ * specified in {@code spec/akn-format.md}, and {@code spec/rule11-akn.sch} states what the Akoma Ntoso schema cannot. For the repository's certification:
+ *
+ * <pre>{@code
+ * AknOptions options = new AknOptions(new MatterRelativeLinks("docs/court-record/matters/platform-tos-constitutional-limits"))
+ *     .withProponent(MetaReference.parse("#mclean"));
+ * AknRenderer akn = new AknRenderer(AknMeta.read(Path.of("docs/court-record/matters/platform-tos-constitutional-limits/rule-11-certification.akn.xml")), options);
+ * String xml = akn.render(new Rule11Composer().compose(paper));
+ * }</pre>
  */
 public final class AknRenderer implements Renderer {
 
   /** The name of the {@code doc}: the kind of document it is. */
-  static final String DOCUMENT_NAME = "rule-11-certification";
+  private static final String DOCUMENT_NAME = "rule-11-certification";
 
   private static final MetaReference EXISTING_LAW = new MetaReference("existing-law");
   private static final MetaReference EXTENSION_OF_LAW = new MetaReference("extension-of-law");
@@ -125,7 +133,7 @@ public final class AknRenderer implements Renderer {
 
   private static void collectIds(Node node, Set<String> seen) {
     if (!seen.add(node.id())) {
-      throw new IllegalArgumentException("the id '" + node.id() + "' of a " + node.level().name().toLowerCase(java.util.Locale.ROOT)
+      throw new IllegalArgumentException("the id '" + node.id() + "' of a " + node.level().name().toLowerCase(Locale.ROOT)
           + " is the id of another node or of an element of the metadata, and the eId of every element of an Akoma Ntoso document is unique");
     }
     for (Node child : node.children()) collectIds(child, seen);

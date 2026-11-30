@@ -135,6 +135,18 @@ class AknRendererTest {
   }
 
   @Test
+  void elementsOfOtherNamespacesAreWrittenInTheirNamespacesAndReadBackAsTheyWere() {
+    String meta = "<meta xmlns=\"" + AKN + "\" xmlns:x=\"urn:example:x\"><proprietary source=\"#proponent\"><x:thing a=\"1\">text</x:thing><bare xmlns=\"\" b=\"2\"/></proprietary></meta>";
+    AknRenderer other = new AknRenderer(meta, new AknOptions(new MatterRelativeLinks(AknSupport.MATTER_DIRECTORY)));
+    String xml = other.render(document(Fixtures.smallest()));
+    assertTrue(xml.contains("<thing xmlns=\"urn:example:x\" a=\"1\">text</thing>"), xml);
+    assertTrue(xml.contains("<bare xmlns=\"\" b=\"2\"/>"), xml);
+    assertSameTree(AknMeta.parse(meta).element(), AknMeta.parse(xml).element(), "meta");
+    XmlElement proprietary = (XmlElement) AknMeta.parse(xml).element().children().get(0);
+    assertEquals(List.of("urn:example:x", ""), proprietary.children().stream().map(c -> ((XmlElement) c).tag().namespace()).toList());
+  }
+
+  @Test
   void aProponentThatTheMetadataDoesNotDescribeIsRefused() {
     String meta = "<meta xmlns=\"" + AKN + "\"><identification source=\"#x\"/></meta>";
     IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> new AknRenderer(meta, AknSupport.options()));

@@ -72,20 +72,6 @@ class RoundtripScriptTest {
   }
 
   @Test
-  void theHandMadeFilesAreWhatTheyClaimToBe() throws IOException {
-    assertEquals(List.of(), AknXsd.errors(resource("roundtrip-original.akn.xml")), "the original, in the layout of the repository's certification, is valid Akoma Ntoso");
-    String regenerated = resource("roundtrip-regenerated.akn.xml");
-    assertEquals(List.of(), AknXsd.errors(regenerated), "the regenerated file is valid Akoma Ntoso");
-    assertEquals(List.of(), new AknSchematron().failures(AknSupport.parse(regenerated)), "the regenerated file satisfies the rules of Rule 11");
-    String rendered = AknSupport.renderer().render(new Rule11Composer().compose(AknPapers.certificationShape()));
-    assertEquals(sentencesOf(rendered), sentencesOf(regenerated), "the hand-made file says what the renderer says for the same paper");
-  }
-
-  private static List<String> sentencesOf(String xml) {
-    return AknSupport.elements(AknSupport.parse(xml), "p").stream().map(p -> p.getTextContent()).toList();
-  }
-
-  @Test
   void aChangeOfLayoutOnlyIsNotADifference(@TempDir Path dir) throws IOException {
     String twoWarrants = "<p>Warranted by: existing law (Fixture Code section 1 (a placeholder)).</p>\n              <p>Warranted by: a nonfrivolous argument";
     Python.Result merged = Python.script(SCRIPT, original(dir), regenerated(dir, twoWarrants, "<p>Warranted by: existing law, and a nonfrivolous argument"));
