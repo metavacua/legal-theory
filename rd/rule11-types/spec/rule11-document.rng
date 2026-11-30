@@ -1,0 +1,1297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<grammar xmlns="http://relaxng.org/ns/structure/1.0" ns="http://www.w3.org/1999/xhtml" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
+  <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">Generated from the Java types of the document by StructureExporter, by reflection (test scope). Do not edit: run mvn -Dtest=StructureExportTest -Drule11.update=true test to regenerate it. The XHTML it describes is specified in spec/xhtml-format.md.</documentation>
+  <start>
+    <ref name="html"/>
+  </start>
+  <define name="html">
+    <element name="html">
+      <attribute name="lang">
+        <data type="language"/>
+      </attribute>
+      <attribute name="lang" ns="http://www.w3.org/XML/1998/namespace">
+        <data type="language"/>
+      </attribute>
+      <element name="head">
+        <element name="meta">
+          <attribute name="charset">
+            <value type="string">utf-8</value>
+          </attribute>
+        </element>
+        <element name="title">
+          <text/>
+        </element>
+        <element name="style">
+          <text/>
+        </element>
+      </element>
+      <element name="body">
+        <ref name="Document"/>
+      </element>
+    </element>
+  </define>
+  <define name="identifier">
+    <data type="string">
+      <param name="pattern">[A-Za-z0-9][A-Za-z0-9._-]*</param>
+    </data>
+  </define>
+  <define name="Document">
+    <choice>
+      <ref name="Document.signed"/>
+      <ref name="Document.unsigned"/>
+    </choice>
+  </define>
+  <define name="Document.signed">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.Document (state signed, the signature part is SignedPart); provisions t.title</documentation>
+    <element name="article">
+      <attribute name="data-type">
+        <value type="string">Document</value>
+      </attribute>
+      <attribute name="data-state">
+        <value type="string">signed</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <ref name="Identity"/>
+      <ref name="SignedPart"/>
+      <ref name="RepresentationsPart"/>
+    </element>
+  </define>
+  <define name="Document.unsigned">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.Document (state unsigned, the signature part is UnsignedPart); provisions t.title</documentation>
+    <element name="article">
+      <attribute name="data-type">
+        <value type="string">Document</value>
+      </attribute>
+      <attribute name="data-state">
+        <value type="string">unsigned</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <ref name="Identity"/>
+      <ref name="UnsignedPart"/>
+      <ref name="RepresentationsPart"/>
+    </element>
+  </define>
+  <define name="Identity">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.Identity (level section); provisions a.s1.paper b.lead.presenting</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">section</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">Identity</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h1"/>
+      </optional>
+      <ref name="IdentityParagraph"/>
+    </element>
+  </define>
+  <define name="IdentityParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.IdentityParagraph (level paragraph)</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">IdentityParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <ref name="CategorySentence"/>
+      <ref name="CourtSentence"/>
+      <ref name="ProponentSentence"/>
+      <ref name="DateSentence"/>
+      <ref name="MatterSentence"/>
+    </element>
+  </define>
+  <define name="CategorySentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.CategorySentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">CategorySentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="CourtSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.CourtSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">CourtSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="ProponentSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.ProponentSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">ProponentSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="DateSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.DateSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">DateSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="MatterSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.MatterSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">MatterSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="SignedPart">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.SignedPart (level part); provisions a.s1.signed a.s1.unrep</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">part</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">SignedPart</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h2"/>
+      </optional>
+      <oneOrMore>
+        <ref name="SignerParagraph"/>
+      </oneOrMore>
+      <ref name="SignedParagraph"/>
+      <optional>
+        <ref name="VerificationParagraph"/>
+      </optional>
+    </element>
+  </define>
+  <define name="SignerParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.SignerParagraph (level paragraph)</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">SignerParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <ref name="SignerSentence"/>
+      <ref name="ContactSentence"/>
+    </element>
+  </define>
+  <define name="SignerSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.SignerSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">SignerSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="ContactSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.ContactSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">ContactSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="SignedParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.SignedParagraph (level paragraph)</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">SignedParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <ref name="SignedSentence"/>
+    </element>
+  </define>
+  <define name="SignedSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.SignedSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">SignedSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="VerificationParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.VerificationParagraph (level paragraph)</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">VerificationParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <ref name="VerificationSentence"/>
+    </element>
+  </define>
+  <define name="VerificationSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.VerificationSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">VerificationSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="UnsignedPart">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.UnsignedPart (level part); provisions a.s4.unsigned</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">part</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">UnsignedPart</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h2"/>
+      </optional>
+      <ref name="UnsignedParagraph"/>
+      <optional>
+        <ref name="VerificationParagraph"/>
+      </optional>
+    </element>
+  </define>
+  <define name="UnsignedParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.UnsignedParagraph (level paragraph)</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">UnsignedParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <ref name="UnsignedSentence"/>
+      <ref name="EmptyContactSentence"/>
+    </element>
+  </define>
+  <define name="UnsignedSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.UnsignedSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">UnsignedSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="EmptyContactSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.EmptyContactSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">EmptyContactSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="RepresentationsPart">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.RepresentationsPart (level part); provisions b.caption</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">part</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">RepresentationsPart</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h2"/>
+      </optional>
+      <ref name="PurposeSection"/>
+      <ref name="LegalContentionsSection"/>
+      <ref name="FactualContentionsSection"/>
+      <ref name="DenialsSection"/>
+    </element>
+  </define>
+  <define name="PurposeSection">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.PurposeSection (level section); provisions b.1.purpose</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">section</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">PurposeSection</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h3"/>
+      </optional>
+      <ref name="PurposeParagraph"/>
+    </element>
+  </define>
+  <define name="PurposeParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.PurposeParagraph (level paragraph)</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">PurposeParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <ref name="StatementSentence"/>
+    </element>
+  </define>
+  <define name="StatementSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.StatementSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">StatementSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="LegalContentionsSection">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.LegalContentionsSection (level section); provisions b.2.contentions</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">section</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">LegalContentionsSection</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h3"/>
+      </optional>
+      <zeroOrMore>
+        <ref name="LegalContentionParagraph"/>
+      </zeroOrMore>
+    </element>
+  </define>
+  <define name="LegalContentionParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.LegalContentionParagraph (level paragraph); provisions b.2.contentions</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">LegalContentionParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <ref name="StatementSentence"/>
+      <oneOrMore>
+        <ref name="WarrantPart"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="WarrantPart">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.WarrantPart (choice); provisions b.2.existing b.2.argument</documentation>
+    <choice>
+      <ref name="ArgumentWarrant"/>
+      <ref name="ExistingLawWarrant"/>
+    </choice>
+  </define>
+  <define name="ArgumentWarrant">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ArgumentWarrant (group)</documentation>
+    <ref name="ArgumentSentence"/>
+    <optional>
+      <ref name="AnchorsSentence"/>
+    </optional>
+  </define>
+  <define name="ArgumentSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ArgumentSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">ArgumentSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="AnchorsSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.AnchorsSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">AnchorsSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="ExistingLawWarrant">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ExistingLawWarrant (group)</documentation>
+    <ref name="ExistingLawSentence"/>
+  </define>
+  <define name="ExistingLawSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ExistingLawSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">ExistingLawSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="FactualContentionsSection">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.FactualContentionsSection (level section); provisions b.3.contentions</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">section</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">FactualContentionsSection</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h3"/>
+      </optional>
+      <optional>
+        <ref name="SupportedSubsection"/>
+      </optional>
+      <optional>
+        <ref name="IdentifiedSubsection"/>
+      </optional>
+    </element>
+  </define>
+  <define name="SupportedSubsection">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.SupportedSubsection (level subsection); provisions b.3.support</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">subsection</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">SupportedSubsection</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <oneOrMore>
+        <ref name="SupportedParagraph"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="SupportedParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.SupportedParagraph (level paragraph); provisions b.3.support</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">SupportedParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h5"/>
+      </optional>
+      <ref name="StatementSentence"/>
+      <ref name="SupportSentence"/>
+      <zeroOrMore>
+        <ref name="IdentificationGroup"/>
+      </zeroOrMore>
+    </element>
+  </define>
+  <define name="SupportSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.SupportSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">SupportSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="IdentificationGroup">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.IdentificationGroup (group)</documentation>
+    <optional>
+      <ref name="SpecificSentence"/>
+    </optional>
+    <optional>
+      <ref name="LikelySentence"/>
+    </optional>
+    <optional>
+      <ref name="PlanSentence"/>
+    </optional>
+  </define>
+  <define name="SpecificSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.SpecificSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">SpecificSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="LikelySentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.LikelySentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">LikelySentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="PlanSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.PlanSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">PlanSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="IdentifiedSubsection">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.IdentifiedSubsection (level subsection); provisions b.3.identified b.3.anticipated</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">subsection</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">IdentifiedSubsection</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <oneOrMore>
+        <ref name="IdentifiedParagraph"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="IdentifiedParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.IdentifiedParagraph (level paragraph); provisions b.3.identified b.3.anticipated</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">IdentifiedParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h5"/>
+      </optional>
+      <ref name="StatementSentence"/>
+      <zeroOrMore>
+        <ref name="IdentificationGroup"/>
+      </zeroOrMore>
+      <optional>
+        <ref name="IdentifiedAtSentence"/>
+      </optional>
+    </element>
+  </define>
+  <define name="IdentifiedAtSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.IdentifiedAtSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">IdentifiedAtSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="DenialsSection">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.DenialsSection (level section); provisions b.4.denials</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">section</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">DenialsSection</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h3"/>
+      </optional>
+      <ref name="DenialsBody"/>
+    </element>
+  </define>
+  <define name="DenialsBody">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.DenialsBody (choice)</documentation>
+    <choice>
+      <ref name="DenialsBody.Empty"/>
+      <ref name="DenialsBody.Listed"/>
+      <ref name="DenialsBody.Stated"/>
+    </choice>
+  </define>
+  <define name="DenialsBody.Empty">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.DenialsBody$Empty (group)</documentation>
+    <empty/>
+  </define>
+  <define name="DenialsBody.Listed">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.DenialsBody$Listed (group)</documentation>
+    <optional>
+      <ref name="WarrantedDenialsSubsection"/>
+    </optional>
+    <optional>
+      <ref name="BeliefDenialsSubsection"/>
+    </optional>
+  </define>
+  <define name="WarrantedDenialsSubsection">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.WarrantedDenialsSubsection (level subsection); provisions b.4.warranted</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">subsection</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">WarrantedDenialsSubsection</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <oneOrMore>
+        <ref name="WarrantedDenialParagraph"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="WarrantedDenialParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.WarrantedDenialParagraph (level paragraph)</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">WarrantedDenialParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h5"/>
+      </optional>
+      <ref name="StatementSentence"/>
+      <ref name="WarrantedOnEvidenceSentence"/>
+    </element>
+  </define>
+  <define name="WarrantedOnEvidenceSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.WarrantedOnEvidenceSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">WarrantedOnEvidenceSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="BeliefDenialsSubsection">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.BeliefDenialsSubsection (level subsection); provisions b.4.identified b.4.belief</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">subsection</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">BeliefDenialsSubsection</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <oneOrMore>
+        <ref name="BeliefDenialParagraph"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="BeliefDenialParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.BeliefDenialParagraph (level paragraph)</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">BeliefDenialParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h5"/>
+      </optional>
+      <ref name="StatementSentence"/>
+      <ref name="BeliefSentence"/>
+    </element>
+  </define>
+  <define name="BeliefSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.BeliefSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">BeliefSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="DenialsBody.Stated">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.DenialsBody$Stated (group)</documentation>
+    <ref name="NoDenialsParagraph"/>
+  </define>
+  <define name="NoDenialsParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.NoDenialsParagraph (level paragraph)</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">NoDenialsParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <ref name="StatementSentence"/>
+    </element>
+  </define>
+  <define name="heading-h1">
+    <element name="h1">
+      <oneOrMore>
+        <ref name="span"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="heading-h2">
+    <element name="h2">
+      <oneOrMore>
+        <ref name="span"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="heading-h3">
+    <element name="h3">
+      <oneOrMore>
+        <ref name="span"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="heading-h4">
+    <element name="h4">
+      <oneOrMore>
+        <ref name="span"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="heading-h5">
+    <element name="h5">
+      <oneOrMore>
+        <ref name="span"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="clause">
+    <element name="span">
+      <attribute name="data-level">
+        <value type="string">clause</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="span"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="span">
+    <element name="span">
+      <choice>
+        <group>
+          <attribute name="class">
+            <value type="string">content</value>
+          </attribute>
+          <attribute name="data-origin">
+            <ref name="origin"/>
+          </attribute>
+          <text/>
+        </group>
+        <group>
+          <attribute name="class">
+            <value type="string">datum</value>
+          </attribute>
+          <attribute name="data-origin">
+            <ref name="origin"/>
+          </attribute>
+          <optional>
+            <attribute name="data-link">
+              <text/>
+            </attribute>
+          </optional>
+          <text/>
+        </group>
+        <group>
+          <attribute name="class">
+            <value type="string">numeral</value>
+          </attribute>
+          <text/>
+        </group>
+        <group>
+          <attribute name="class">
+            <value type="string">punctuation</value>
+          </attribute>
+          <choice>
+            <value type="string"> </value>
+            <value type="string">.</value>
+            <value type="string">:</value>
+            <value type="string">: </value>
+            <value type="string">, </value>
+            <value type="string">; </value>
+            <value type="string"> (</value>
+            <value type="string">).</value>
+            <value type="string"> —</value>
+          </choice>
+        </group>
+        <group>
+          <attribute name="class">
+            <value type="string">rule</value>
+          </attribute>
+          <choice>
+            <group>
+              <attribute name="data-words">
+                <value type="string">SIGNATURE</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">a.caption</value>
+              </attribute>
+              <choice>
+                <value type="string">Signature</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">REPRESENTATIONS_TO_THE_COURT</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.caption</value>
+              </attribute>
+              <choice>
+                <value type="string">Representations to the Court</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">PLEADING</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">a.s1.paper</value>
+              </attribute>
+              <choice>
+                <value type="string">pleading</value>
+                <value type="string">Pleading</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">WRITTEN_MOTION</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">a.s1.paper</value>
+              </attribute>
+              <choice>
+                <value type="string">written motion</value>
+                <value type="string">Written motion</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">OTHER_PAPER</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">a.s1.paper</value>
+              </attribute>
+              <choice>
+                <value type="string">other paper</value>
+                <value type="string">Other paper</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">THE_COURT</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.lead.presenting</value>
+              </attribute>
+              <choice>
+                <value type="string">the court</value>
+                <value type="string">The court</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">ATTORNEY_OF_RECORD</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">a.s1.signed</value>
+              </attribute>
+              <choice>
+                <value type="string">attorney of record</value>
+                <value type="string">Attorney of record</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">UNREPRESENTED_PARTY</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.lead.certifier</value>
+              </attribute>
+              <choice>
+                <value type="string">unrepresented party</value>
+                <value type="string">Unrepresented party</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">ADDRESS_EMAIL_AND_TELEPHONE</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">a.s2</value>
+              </attribute>
+              <choice>
+                <value type="string">address, e-mail address, and telephone number</value>
+                <value type="string">Address, e-mail address, and telephone number</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">SIGNED</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">a.s1.signed</value>
+              </attribute>
+              <choice>
+                <value type="string">signed</value>
+                <value type="string">Signed</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">UNSIGNED</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">a.s4.unsigned</value>
+              </attribute>
+              <choice>
+                <value type="string">unsigned</value>
+                <value type="string">Unsigned</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">AFFIDAVIT</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">a.s3</value>
+              </attribute>
+              <choice>
+                <value type="string">affidavit</value>
+                <value type="string">Affidavit</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">IMPROPER_PURPOSE</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.1.purpose</value>
+              </attribute>
+              <choice>
+                <value type="string">improper purpose</value>
+                <value type="string">Improper purpose</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">LEGAL_CONTENTIONS</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.2.contentions</value>
+              </attribute>
+              <choice>
+                <value type="string">claims, defenses, and other legal contentions</value>
+                <value type="string">Claims, defenses, and other legal contentions</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">EXTENDING</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.2.modes</value>
+              </attribute>
+              <choice>
+                <value type="string">extending</value>
+                <value type="string">Extending</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">MODIFYING</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.2.modes</value>
+              </attribute>
+              <choice>
+                <value type="string">modifying</value>
+                <value type="string">Modifying</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">REVERSING</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.2.modes</value>
+              </attribute>
+              <choice>
+                <value type="string">reversing</value>
+                <value type="string">Reversing</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">ESTABLISHING_NEW_LAW</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.2.modes</value>
+              </attribute>
+              <choice>
+                <value type="string">establishing new law</value>
+                <value type="string">Establishing new law</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">WARRANTED_BY</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.2.existing</value>
+              </attribute>
+              <choice>
+                <value type="string">warranted by</value>
+                <value type="string">Warranted by</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">EXISTING_LAW</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.2.existing</value>
+              </attribute>
+              <choice>
+                <value type="string">existing law</value>
+                <value type="string">Existing law</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">FACTUAL_CONTENTIONS</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.3.contentions</value>
+              </attribute>
+              <choice>
+                <value type="string">factual contentions</value>
+                <value type="string">Factual contentions</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">EVIDENTIARY_SUPPORT</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.3.support</value>
+              </attribute>
+              <choice>
+                <value type="string">evidentiary support</value>
+                <value type="string">Evidentiary support</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">SPECIFICALLY_SO_IDENTIFIED</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.3.identified</value>
+              </attribute>
+              <choice>
+                <value type="string">specifically so identified</value>
+                <value type="string">Specifically so identified</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">WILL_LIKELY_HAVE_EVIDENTIARY_SUPPORT</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.3.anticipated</value>
+              </attribute>
+              <choice>
+                <value type="string">will likely have evidentiary support</value>
+                <value type="string">Will likely have evidentiary support</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">FURTHER_INVESTIGATION_OR_DISCOVERY</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.3.anticipated</value>
+              </attribute>
+              <choice>
+                <value type="string">further investigation or discovery</value>
+                <value type="string">Further investigation or discovery</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">DENIALS_OF_FACTUAL_CONTENTIONS</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.4.denials</value>
+              </attribute>
+              <choice>
+                <value type="string">denials of factual contentions</value>
+                <value type="string">Denials of factual contentions</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">WARRANTED_ON_THE_EVIDENCE</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.4.warranted</value>
+              </attribute>
+              <choice>
+                <value type="string">warranted on the evidence</value>
+                <value type="string">Warranted on the evidence</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">BELIEF_OR_LACK_OF_INFORMATION</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.4.belief</value>
+              </attribute>
+              <choice>
+                <value type="string">reasonably based on belief or a lack of information</value>
+                <value type="string">Reasonably based on belief or a lack of information</value>
+              </choice>
+            </group>
+          </choice>
+        </group>
+      </choice>
+    </element>
+  </define>
+  <define name="origin">
+    <data type="string">
+      <param name="pattern">[A-Za-z0-9][A-Za-z0-9._-]*/.*[^ \t\n\r].*</param>
+    </data>
+  </define>
+</grammar>

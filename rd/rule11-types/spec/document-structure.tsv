@@ -1,0 +1,141 @@
+type	kind	level	position	component	java_type	role	multiplicity	provisions
+Document	node	document	1	id	String	data	one	t.title
+Document	node	document	2	identity	Identity	child	one	t.title
+Document	node	document	3	signature	P extends SignaturePart	child	one	t.title
+Document	node	document	4	representations	RepresentationsPart	child	one	t.title
+Document	state	document	1	signed	SignedPart	signature	one	t.title
+Document	state	document	2	unsigned	UnsignedPart	signature	one	t.title
+Identity	node	section	1	title	Content	data	one	a.s1.paper;b.lead.presenting
+Identity	node	section	2	paragraph	IdentityParagraph	child	one	a.s1.paper;b.lead.presenting
+IdentityParagraph	node	paragraph	1	category	CategorySentence	sentence	one	
+IdentityParagraph	node	paragraph	2	court	CourtSentence	sentence	one	
+IdentityParagraph	node	paragraph	3	proponent	ProponentSentence	sentence	one	
+IdentityParagraph	node	paragraph	4	date	DateSentence	sentence	one	
+IdentityParagraph	node	paragraph	5	matter	MatterSentence	sentence	one	
+CategorySentence	sentence		1	category	Category	data	one	
+CourtSentence	sentence		1	court	Datum	data	one	
+ProponentSentence	sentence		1	proponent	Content	data	one	
+DateSentence	sentence		1	date	Datum	data	one	
+DateSentence	sentence		2	value	LocalDate	data	one	
+MatterSentence	sentence		1	matter	Content	data	one	
+SignaturePart	choice		1		SignedPart	alternative	alternative	a.caption;a.s1.signed;a.s3;a.s4.unsigned
+SignaturePart	choice		2		UnsignedPart	alternative	alternative	a.caption;a.s1.signed;a.s3;a.s4.unsigned
+SignedPart	node	part	1	signers	NonEmpty<SignerParagraph>	child	one-or-more	a.s1.signed;a.s1.unrep
+SignedPart	node	part	2	signed	SignedParagraph	child	one	a.s1.signed;a.s1.unrep
+SignedPart	node	part	3	verification	Optional<VerificationParagraph>	child	optional	a.s1.signed;a.s1.unrep
+SignerParagraph	node	paragraph	1	id	String	data	one	
+SignerParagraph	node	paragraph	2	signer	SignerSentence	sentence	one	
+SignerParagraph	node	paragraph	3	contact	ContactSentence	sentence	one	
+SignerSentence	sentence		1	name	Datum	data	one	
+SignerSentence	sentence		2	capacity	Capacity	data	one	
+ContactSentence	sentence		1	address	Datum	data	one	
+ContactSentence	sentence		2	email	Datum	data	one	
+ContactSentence	sentence		3	telephone	Datum	data	one	
+SignedParagraph	node	paragraph	1	signed	SignedSentence	sentence	one	
+SignedSentence	sentence		1	date	Datum	data	one	
+SignedSentence	sentence		2	digest	Datum	data	one	
+VerificationParagraph	node	paragraph	1	verification	VerificationSentence	sentence	one	
+VerificationSentence	sentence		1	declarant	Datum	data	one	
+VerificationSentence	sentence		2	declaration	Content	data	one	
+UnsignedPart	node	part	1	unsigned	UnsignedParagraph	child	one	a.s4.unsigned
+UnsignedPart	node	part	2	verification	Optional<VerificationParagraph>	child	optional	a.s4.unsigned
+UnsignedParagraph	node	paragraph	1	status	UnsignedSentence	sentence	one	
+UnsignedParagraph	node	paragraph	2	contact	EmptyContactSentence	sentence	one	
+UnsignedSentence	sentence					empty		
+EmptyContactSentence	sentence					empty		
+RepresentationsPart	node	part	1	purpose	PurposeSection	child	one	b.caption
+RepresentationsPart	node	part	2	legal	LegalContentionsSection	child	one	b.caption
+RepresentationsPart	node	part	3	factual	FactualContentionsSection	child	one	b.caption
+RepresentationsPart	node	part	4	denials	DenialsSection	child	one	b.caption
+PurposeSection	node	section	1	paragraph	PurposeParagraph	child	one	b.1.purpose
+PurposeParagraph	node	paragraph	1	purpose	StatementSentence	sentence	one	
+StatementSentence	sentence		1	statement	Content	data	one	
+LegalContentionsSection	node	section	1	paragraphs	List<LegalContentionParagraph>	child	many	b.2.contentions
+LegalContentionParagraph	node	paragraph	1	id	String	data	one	b.2.contentions
+LegalContentionParagraph	node	paragraph	2	number	int	data	one	b.2.contentions
+LegalContentionParagraph	node	paragraph	3	title	Optional<Content>	data	optional	b.2.contentions
+LegalContentionParagraph	node	paragraph	4	contention	StatementSentence	sentence	one	b.2.contentions
+LegalContentionParagraph	node	paragraph	5	warrants	NonEmpty<WarrantPart>	group	one-or-more	b.2.contentions
+WarrantPart	choice		1		ArgumentWarrant	alternative	alternative	b.2.existing;b.2.argument
+WarrantPart	choice		2		ExistingLawWarrant	alternative	alternative	b.2.existing;b.2.argument
+ArgumentWarrant	group		1	mode	Mode	data	one	
+ArgumentWarrant	group		2	argument	ArgumentSentence	sentence	one	
+ArgumentWarrant	group		3	anchors	Optional<AnchorsSentence>	sentence	optional	
+ArgumentSentence	sentence		1	argument	Content	data	one	
+AnchorsSentence	sentence		1	authorities	NonEmpty<Datum>	data	one-or-more	
+ExistingLawWarrant	group		1	existing	ExistingLawSentence	sentence	one	
+ExistingLawSentence	sentence		1	authorities	NonEmpty<Datum>	data	one-or-more	
+FactualContentionsSection	node	section	1	supported	Optional<SupportedSubsection>	child	optional	b.3.contentions
+FactualContentionsSection	node	section	2	identified	Optional<IdentifiedSubsection>	child	optional	b.3.contentions
+SupportedSubsection	node	subsection	1	paragraphs	NonEmpty<SupportedParagraph>	child	one-or-more	b.3.support
+SupportedParagraph	node	paragraph	1	id	String	data	one	b.3.support
+SupportedParagraph	node	paragraph	2	number	int	data	one	b.3.support
+SupportedParagraph	node	paragraph	3	contention	StatementSentence	sentence	one	b.3.support
+SupportedParagraph	node	paragraph	4	support	SupportSentence	sentence	one	b.3.support
+SupportedParagraph	node	paragraph	5	identifications	List<IdentificationGroup>	group	many	b.3.support
+SupportSentence	sentence		1	evidence	NonEmpty<Datum>	data	one-or-more	
+IdentificationGroup	group		1	specific	Optional<SpecificSentence>	sentence	optional	
+IdentificationGroup	group		2	likely	Optional<LikelySentence>	sentence	optional	
+IdentificationGroup	group		3	plan	Optional<PlanSentence>	sentence	optional	
+SpecificSentence	sentence		1	what	Content	data	one	
+LikelySentence	sentence		1	why	Content	data	one	
+PlanSentence	sentence		1	plan	Content	data	one	
+IdentifiedSubsection	node	subsection	1	paragraphs	NonEmpty<IdentifiedParagraph>	child	one-or-more	b.3.identified;b.3.anticipated
+IdentifiedParagraph	node	paragraph	1	id	String	data	one	b.3.identified;b.3.anticipated
+IdentifiedParagraph	node	paragraph	2	number	int	data	one	b.3.identified;b.3.anticipated
+IdentifiedParagraph	node	paragraph	3	contention	StatementSentence	sentence	one	b.3.identified;b.3.anticipated
+IdentifiedParagraph	node	paragraph	4	identifications	List<IdentificationGroup>	group	many	b.3.identified;b.3.anticipated
+IdentifiedParagraph	node	paragraph	5	source	Optional<IdentifiedAtSentence>	sentence	optional	b.3.identified;b.3.anticipated
+IdentifiedAtSentence	sentence		1	source	Datum	data	one	
+DenialsSection	node	section	1	body	DenialsBody	group	one	b.4.denials
+DenialsBody	choice		1		DenialsBody.Empty	alternative	alternative	
+DenialsBody	choice		2		DenialsBody.Listed	alternative	alternative	
+DenialsBody	choice		3		DenialsBody.Stated	alternative	alternative	
+DenialsBody.Empty	group					empty		
+DenialsBody.Listed	group		1	warranted	Optional<WarrantedDenialsSubsection>	child	optional	
+DenialsBody.Listed	group		2	belief	Optional<BeliefDenialsSubsection>	child	optional	
+WarrantedDenialsSubsection	node	subsection	1	paragraphs	NonEmpty<WarrantedDenialParagraph>	child	one-or-more	b.4.warranted
+WarrantedDenialParagraph	node	paragraph	1	id	String	data	one	
+WarrantedDenialParagraph	node	paragraph	2	number	int	data	one	
+WarrantedDenialParagraph	node	paragraph	3	denial	StatementSentence	sentence	one	
+WarrantedDenialParagraph	node	paragraph	4	basis	WarrantedOnEvidenceSentence	sentence	one	
+WarrantedOnEvidenceSentence	sentence		1	evidence	NonEmpty<Datum>	data	one-or-more	
+BeliefDenialsSubsection	node	subsection	1	paragraphs	NonEmpty<BeliefDenialParagraph>	child	one-or-more	b.4.identified;b.4.belief
+BeliefDenialParagraph	node	paragraph	1	id	String	data	one	
+BeliefDenialParagraph	node	paragraph	2	number	int	data	one	
+BeliefDenialParagraph	node	paragraph	3	denial	StatementSentence	sentence	one	
+BeliefDenialParagraph	node	paragraph	4	belief	BeliefSentence	sentence	one	
+BeliefSentence	sentence		1	what	Content	data	one	
+DenialsBody.Stated	group		1	paragraph	NoDenialsParagraph	child	one	
+NoDenialsParagraph	node	paragraph	1	statement	StatementSentence	sentence	one	
+CategorySentence	place	paragraph	1	category	IdentityParagraph	sentence	one	
+CourtSentence	place	paragraph	2	court	IdentityParagraph	sentence	one	
+ProponentSentence	place	paragraph	3	proponent	IdentityParagraph	sentence	one	
+DateSentence	place	paragraph	4	date	IdentityParagraph	sentence	one	
+MatterSentence	place	paragraph	5	matter	IdentityParagraph	sentence	one	
+SignerSentence	place	paragraph	2	signer	SignerParagraph	sentence	one	
+ContactSentence	place	paragraph	3	contact	SignerParagraph	sentence	one	
+SignedSentence	place	paragraph	1	signed	SignedParagraph	sentence	one	
+VerificationSentence	place	paragraph	1	verification	VerificationParagraph	sentence	one	
+UnsignedSentence	place	paragraph	1	status	UnsignedParagraph	sentence	one	
+EmptyContactSentence	place	paragraph	2	contact	UnsignedParagraph	sentence	one	
+StatementSentence	place	paragraph	1	purpose	PurposeParagraph	sentence	one	
+StatementSentence	place	paragraph	4	contention	LegalContentionParagraph	sentence	one	
+StatementSentence	place	paragraph	3	contention	SupportedParagraph	sentence	one	
+StatementSentence	place	paragraph	3	contention	IdentifiedParagraph	sentence	one	
+StatementSentence	place	paragraph	3	denial	WarrantedDenialParagraph	sentence	one	
+StatementSentence	place	paragraph	3	denial	BeliefDenialParagraph	sentence	one	
+StatementSentence	place	paragraph	1	statement	NoDenialsParagraph	sentence	one	
+ArgumentSentence	place	paragraph	5	warrants	LegalContentionParagraph	sentence	many	
+AnchorsSentence	place	paragraph	5	warrants	LegalContentionParagraph	sentence	many	
+ExistingLawSentence	place	paragraph	5	warrants	LegalContentionParagraph	sentence	many	
+SupportSentence	place	paragraph	4	support	SupportedParagraph	sentence	one	
+SpecificSentence	place	paragraph	5	identifications	SupportedParagraph	sentence	many	
+SpecificSentence	place	paragraph	4	identifications	IdentifiedParagraph	sentence	many	
+LikelySentence	place	paragraph	5	identifications	SupportedParagraph	sentence	many	
+LikelySentence	place	paragraph	4	identifications	IdentifiedParagraph	sentence	many	
+PlanSentence	place	paragraph	5	identifications	SupportedParagraph	sentence	many	
+PlanSentence	place	paragraph	4	identifications	IdentifiedParagraph	sentence	many	
+IdentifiedAtSentence	place	paragraph	5	source	IdentifiedParagraph	sentence	optional	
+WarrantedOnEvidenceSentence	place	paragraph	4	basis	WarrantedDenialParagraph	sentence	one	
+BeliefSentence	place	paragraph	4	belief	BeliefDenialParagraph	sentence	one	
