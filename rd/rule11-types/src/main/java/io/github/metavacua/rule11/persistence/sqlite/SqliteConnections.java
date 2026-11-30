@@ -9,8 +9,6 @@ import java.util.Objects;
 
 import javax.sql.DataSource;
 
-import org.jdbi.v3.core.ConnectionFactory;
-
 /**
  * Opens the connections of the store, and makes SQLite enforce foreign keys on every one of them: SQLite does not unless each connection asks, and the schema
  * relies on them. The pragma is checked, because it is silently ignored inside a transaction and by a database that is not SQLite.
@@ -18,11 +16,11 @@ import org.jdbi.v3.core.ConnectionFactory;
  * <p>A URL for a private in-memory database ({@code :memory:}) is refused. Such a database exists only as long as the connection that made it, this store
  * opens a connection for each operation, and the second operation would find an empty database with no tables.
  */
-final class SqliteConnections implements ConnectionFactory {
+final class SqliteConnections {
 
   private static final String PREFIX = "jdbc:sqlite:";
 
-  /** Where a raw connection comes from. */
+  /** Where a raw connection comes from: a data source, or the driver manager for a URL. */
   @FunctionalInterface
   interface Source {
     Connection open() throws SQLException;
@@ -49,7 +47,7 @@ final class SqliteConnections implements ConnectionFactory {
     return new SqliteConnections(() -> DriverManager.getConnection(jdbcUrl));
   }
 
-  @Override
+  /** A new connection that enforces foreign keys, or an {@link SQLException} that says it could not be made to. The caller closes the connection. */
   public Connection openConnection() throws SQLException {
     Connection connection = source.open();
     try {

@@ -15,7 +15,11 @@ import java.util.Set;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
+import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
+import io.github.metavacua.rule11.domain.denial.Denial;
+import io.github.metavacua.rule11.domain.denial.DenialId;
 import io.github.metavacua.rule11.domain.denial.Denials;
+import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
 import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.factual.EvidenceId;
 import io.github.metavacua.rule11.domain.factual.EvidenceItem;
@@ -106,6 +110,40 @@ class SqlitePaperRepositoryTest {
     List<Paper<Frcp11>> papers = List.of(PersistenceFixtures.rich(), PersistenceFixtures.unsigned("PU"), PersistenceFixtures.signed("PS"), PersistenceFixtures.smallest("PN"));
     for (Paper<Frcp11> paper : papers) repository.save(paper);
     for (Paper<Frcp11> paper : papers) assertEquals(paper, repository.find(paper.id()).orElseThrow(), "paper " + paper.id());
+  }
+
+  @Test
+  void aDenialThatCitesEvidenceThatNoContentionCitesIsFoundAgainWithIt() {
+    // the evidence of a paper is what its contentions cite and what its denials cite; the other fixtures have no item that only a denial cites
+    EvidenceItem only = new EvidenceItem(new EvidenceId("EV-DEN1"), EvidenceKind.COMPILED_FINDINGS, s("the evidence that only a denial cites"), "evidence/fixture-denial.md", "",
+        Optional.empty(), Optional.empty(), true);
+    Denial denial = new Denial(new DenialId("DN-D1"), s("The only denial rests on evidence that no contention cites."), new WarrantedOnEvidence(List.of(EvidenceLink.of(only))));
+    UnsignedPaper<Frcp11> small = Fixtures.smallest();
+    UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("DN"), s("A paper")),
+        new Body(small.body().purpose(), List.of(), List.of(), new Denials.Some(List.of(denial)), List.of(), small.body().verification()));
+    SqlitePaperRepository repository = TestStore.in(dir).repository();
+    repository.save(paper);
+    assertEquals(paper, repository.find(paper.id()).orElseThrow());
+  }
+
+  @Test
+  void aDenialKeepsTheDerivationOfItsEvidenceAndEveryDetailThatTheSignerStates() {
+    // in the other fixtures no denial derives its evidence, and every denial that rests on belief leaves its plan unstated: nothing else would show these columns
+    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-DEN2"), EvidenceKind.WEB_PAGE, s("the page that a denial derives"), "https://example.invalid/denial-page", "section 2",
+        Optional.of(LocalDate.of(2000, 3, 4)), Optional.empty(), false);
+    Denial derived = new Denial(new DenialId("DK-D1"), s("The first denial rests on evidence that a query derives."),
+        new WarrantedOnEvidence(List.of(new EvidenceLink(item, Optional.of(s("SELECT 1 (a placeholder query)"))))));
+    Denial stated = new Denial(new DenialId("DK-D2"), s("The second denial rests on belief, and says why and how."),
+        new BeliefOrLackOfInformation(new Identification(s("what the signer cannot know"), new Detail.Stated(s("it is outside the signer's records")),
+            new Detail.Stated(s("the records will be asked for")))));
+    Denial planOnly = new Denial(new DenialId("DK-D3"), s("The third denial rests on belief, and says how only."),
+        new BeliefOrLackOfInformation(new Identification(s("something else that the signer cannot know"), new Detail.NotStated(), new Detail.Stated(s("a plan, and no reason")))));
+    UnsignedPaper<Frcp11> small = Fixtures.smallest();
+    UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("DK"), s("A paper")),
+        new Body(small.body().purpose(), List.of(), List.of(), new Denials.Some(List.of(derived, stated, planOnly)), List.of(), small.body().verification()));
+    SqlitePaperRepository repository = TestStore.in(dir).repository();
+    repository.save(paper);
+    assertEquals(paper, repository.find(paper.id()).orElseThrow());
   }
 
   @Test
@@ -254,6 +292,17 @@ class SqlitePaperRepositoryTest {
   }
 
   @Test
+  void aRegimeThatTheStoreSilentlyDeclinesToTakeIsRefusedNotIgnored() throws SQLException {
+    // INSERT OR IGNORE skips a row that breaks a CHECK without a word: a schema that does not allow 21 days has none of the regime, and the paper must not go on without it
+    String schema = TestStore.schema().replace("safe_harbor_days > 0", "safe_harbor_days > 100");
+    assertTrue(!schema.equals(TestStore.schema()), "the schema text has the condition this test changes");
+    TestStore store = TestStore.in(dir, schema);
+    UnstorablePaperException refused = assertThrows(UnstorablePaperException.class, () -> store.repository().save(Fixtures.smallest()));
+    assertTrue(refused.getMessage().contains("FRCP 11"), refused.getMessage());
+    assertEquals(0, rowsInAllTables(store));
+  }
+
+  @Test
   void aStoredRegimeThatIsThePaperRegimeIsReusedNotWrittenAgain() throws SQLException {
     TestStore store = TestStore.in(dir);
     store.repository().save(Fixtures.smallest());
@@ -385,6 +434,7 @@ class SqlitePaperRepositoryTest {
     repository.save(PersistenceFixtures.unsigned("TC"));
     assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TC"), Set.of()));
     assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TC"), Set.of("")), "a contention with no topic carries none, so the empty topic names nothing");
+    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TC"), Set.of("", "nothing")), "not even when it is asked for with a topic that names nothing either");
     assertEquals(Set.of(), repository.factsOnTopics(new PaperId("NOPE"), Set.of("restraint")), "a paper that is not stored has no contentions");
     assertThrows(NullPointerException.class, () -> repository.factsOnTopics(new PaperId("TC"), null));
   }
