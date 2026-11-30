@@ -513,8 +513,6 @@ class Checker:
             return
         if level != LEVELS[kind]:
             self.fail("order", NODE_PROVISION.get(kind, "t.title"), "a %s is at the level %r, not %r" % (kind, level, LEVELS[kind]), el)
-        if el.get("data-id") in LABELLED_IDS or el.get("data-id") == "identity":
-            pass
         children, sentences = kids(el, "section"), kids(el, "p")
         if level == "paragraph":
             if children:
@@ -692,9 +690,6 @@ class Checker:
         rx = re.compile(form + r"\Z")
         return [s for s in p.iter(q("span")) if s.get("class") == cls and rx.match((s.get("data-origin") or "").partition("/")[2])]
 
-    def sentences_of(self, paragraph):
-        return kids(paragraph, "p")
-
     # ------------------------------------------------------------------ subdivision (a)
 
     def subdivision_a(self, article):
@@ -782,10 +777,9 @@ class Checker:
                 self.fail("signed", "a.s2", "the paper must state the signer's %s, once" % {"email": "e-mail address"}.get(what, what), contact[0])
             elif what == "email" and "@" not in found[0].text:
                 self.fail("signed", "a.s2", "the signer's e-mail address %r is not an e-mail address" % found[0].text, found[0])
-        for what in ("name",):
-            for s in names:
-                if not re.search(r"signer\[%d\]/" % index, s.get("data-origin")):
-                    self.fail("signed", "a.s1.signed", "signers are numbered in order: this is signer %d and the origin is %r" % (index, s.get("data-origin")), s)
+        for s in names:
+            if not re.search(r"signer\[%d\]/" % index, s.get("data-origin")):
+                self.fail("signed", "a.s1.signed", "signers are numbered in order: this is signer %d and the origin is %r" % (index, s.get("data-origin")), s)
 
     def verification(self, para):
         sentences = kids(para, "p")
@@ -1089,6 +1083,10 @@ def check_schematron_data(rule, sch_path):
     for pid in held:
         if pid not in rule.phrases:
             problems.append("the Schematron holds a provision that the outline does not have: %s" % pid)
+    for assertion in doc.xpath("//sch:assert", namespaces=ns):
+        message = "".join(assertion.itertext()).strip()
+        if not (message.startswith("Rule 11") or message.startswith("$citation")):
+            problems.append("the message of the assertion %s does not begin by citing a provision of Rule 11: %s" % (assertion.get("id") or "(abstract)", message[:50]))
     return problems
 
 
