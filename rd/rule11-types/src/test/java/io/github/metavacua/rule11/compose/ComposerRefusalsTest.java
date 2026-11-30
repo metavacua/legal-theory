@@ -18,6 +18,9 @@ import org.junit.jupiter.api.TestFactory;
 
 import io.github.metavacua.rule11.domain.Samples;
 import io.github.metavacua.rule11.domain.TestRegimes;
+import io.github.metavacua.rule11.domain.denial.Denials;
+import io.github.metavacua.rule11.domain.factual.Anticipated;
+import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
 import io.github.metavacua.rule11.domain.paper.Body;
 import io.github.metavacua.rule11.domain.paper.Court;
@@ -30,8 +33,10 @@ import io.github.metavacua.rule11.domain.regime.PaperCategory;
 import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
 import io.github.metavacua.rule11.domain.signature.ContactDetails;
+import io.github.metavacua.rule11.domain.signature.NotRequired;
 import io.github.metavacua.rule11.domain.signature.Signature;
 import io.github.metavacua.rule11.shared.Sha256;
+import io.github.metavacua.rule11.shared.Statement;
 import io.github.metavacua.rule11.support.Fixtures;
 
 /**
@@ -42,6 +47,34 @@ import io.github.metavacua.rule11.support.Fixtures;
 class ComposerRefusalsTest {
 
   private final Rule11Composer composer = new Rule11Composer();
+
+  /**
+   * {@code Node.id()} is unique within a document, and so is the {@code data-id} that a format writes. A legal and a factual contention may have one id in
+   * the domain (ids are checked within each kind), and a contention may be called {@code identity} or {@code b_2} or have the id of the paper; such a paper
+   * has no document, because the document would have two nodes of one id.
+   */
+  @TestFactory
+  Stream<DynamicTest> aPaperWhoseContentionsShareAnIdWithEachOtherOrWithTheDocumentHasNoDocument() {
+    ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
+    return Stream.of("X1", "identity", "b_2", "S1").map(id -> dynamicTest(id, () -> {
+      Body body = Samples.body(
+          List.of(Samples.legal(id, 1, "A legal contention (a placeholder).", law)),
+          List.of(Samples.fact(id, 1, "A fact (a placeholder).", new Anticipated(List.of(Identification.of(Statement.of("a record"))), Optional.empty()))),
+          new Denials.None(), List.of(), new NotRequired());
+      IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> composer.compose(Samples.pleading(body)));
+      assertTrue(e.getMessage().contains("two nodes of the document have the id"), e.getMessage());
+    }));
+  }
+
+  @Test
+  void theSamePaperWithDistinctIdsHasADocument() {
+    ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
+    Body body = Samples.body(
+        List.of(Samples.legal("L1", 1, "A legal contention (a placeholder).", law)),
+        List.of(Samples.fact("F1", 1, "A fact (a placeholder).", new Anticipated(List.of(Identification.of(Statement.of("a record"))), Optional.empty()))),
+        new Denials.None(), List.of(), new NotRequired());
+    assertDoesNotThrow(() -> composer.compose(Samples.pleading(body)));
+  }
 
   @TestFactory
   Stream<DynamicTest> aRule11RegimeThatDoesNotExcludeDiscoveryStillHasNoDocumentOfADiscoveryPaper() {

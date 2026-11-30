@@ -2,24 +2,11 @@ package io.github.metavacua.rule11.compose;
 
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
-import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import java.util.HashSet;
-import java.util.List;
-import java.util.Optional;
-import java.util.Set;
 
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
-import io.github.metavacua.rule11.document.DocumentWalk;
-import io.github.metavacua.rule11.document.Node;
-import io.github.metavacua.rule11.domain.Samples;
-import io.github.metavacua.rule11.domain.denial.Denials;
-import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Identification;
-import io.github.metavacua.rule11.domain.legal.ExistingLaw;
-import io.github.metavacua.rule11.domain.signature.NotRequired;
 import io.github.metavacua.rule11.shared.Statement;
 
 /**
@@ -27,28 +14,6 @@ import io.github.metavacua.rule11.shared.Statement;
  * hold, so that the suite stays green and the gap stays written down in code and in the report of the run. Enable a test when its defect is fixed.
  */
 class KnownDefectsTest {
-
-  /**
-   * {@code Node.id()} promises "a name for the node that is unique within its document", and {@code spec/xhtml-format.md} says that {@code data-id} is
-   * unique within the document. {@code Body} checks that ids are unique among the legal contentions, among the factual contentions and among the denials,
-   * but not across them, and nothing keeps a contention's id from being one of the document's own ids ({@code identity}, {@code a}, {@code b},
-   * {@code b_2}, the paper's id). Such a paper is built, and composed to a document with two nodes of one id.
-   */
-  @Disabled("known defect: a legal and a factual contention with the same id, or a contention whose id is one of the document's own, give two nodes of one id")
-  @Test
-  void theNodeIdsOfADocumentAreUniqueWhateverIdsTheContentionsHave() {
-    ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
-    for (String id : List.of("X1", "identity", "b_2", "S1")) {
-      var body = Samples.body(
-          List.of(Samples.legal(id, 1, "A legal contention (a placeholder).", law)),
-          List.of(Samples.fact(id, 1, "A fact (a placeholder).", new Anticipated(List.of(Identification.of(Statement.of("a record"))), Optional.empty()))),
-          new Denials.None(), List.of(), new NotRequired());
-      Set<String> seen = new HashSet<>();
-      for (Node n : new DocumentWalk(new Rule11Composer().compose(Samples.pleading(body))).nodes()) {
-        assertTrue(seen.add(n.id()), "two nodes have the id " + n.id() + " when a legal and a factual contention are both called " + id);
-      }
-    }
-  }
 
   /**
    * {@code Checks.nonBlank} says that it returns its argument "if it has a visible character", and a statement is "never empty". {@code String.isBlank}

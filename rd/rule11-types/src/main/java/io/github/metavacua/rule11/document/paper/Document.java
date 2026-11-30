@@ -1,8 +1,12 @@
 package io.github.metavacua.rule11.document.paper;
 
+import java.util.ArrayDeque;
+import java.util.Deque;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
+import java.util.Set;
 
 import io.github.metavacua.rule11.document.Heading;
 import io.github.metavacua.rule11.document.Level;
@@ -28,6 +32,20 @@ public record Document<P extends SignaturePart>(String id, Identity identity, P 
     Objects.requireNonNull(identity, "identity");
     Objects.requireNonNull(signature, "signature");
     Objects.requireNonNull(representations, "representations");
+    requireDistinctNodeIds(id, List.of(identity, signature, representations));
+  }
+
+  /** {@link Node#id()} is unique within a document, and so is the {@code data-id} that a format writes: two nodes of one id are refused. */
+  private static void requireDistinctNodeIds(String documentId, List<? extends Node> topLevel) {
+    Set<String> seen = new HashSet<>(Set.of(documentId));
+    Deque<Node> pending = new ArrayDeque<>();
+    for (int i = topLevel.size() - 1; i >= 0; i--) pending.push(topLevel.get(i));
+    while (!pending.isEmpty()) {
+      Node node = pending.pop();
+      if (!seen.add(node.id())) throw new IllegalArgumentException("two nodes of the document have the id '" + node.id() + "'");
+      List<? extends Node> children = node.children();
+      for (int i = children.size() - 1; i >= 0; i--) pending.push(children.get(i));
+    }
   }
 
   @Override public Level level() { return Level.DOCUMENT; }

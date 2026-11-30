@@ -15,7 +15,9 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
 
+import io.github.metavacua.rule11.compose.Rule11Composer;
 import io.github.metavacua.rule11.document.Numeral;
+import io.github.metavacua.rule11.document.paper.Document;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.shared.Sha256;
 
@@ -63,6 +65,7 @@ public final class RecordSampler {
     Object byHand = BY_HAND.get(c);
     if (byHand != null) return byHand;
     if (c.isEnum()) return c.getEnumConstants()[0];
+    if (c == Document.class) return composedDocument();
     if (c.isRecord()) return construct(c, samplesOfComponents(c));
     if (c.isInterface() && c.isSealed()) return sampleClass(c.getPermittedSubclasses()[0]);
     if (c.isInterface() && c.isAssignableFrom(Frcp11.class)) return BY_HAND.get(Frcp11.class);
@@ -74,8 +77,18 @@ public final class RecordSampler {
       "Numeral.text", "(a)",
       "Sha256.hex", "0".repeat(64));
 
+  /**
+   * A document has unique node ids, which a sample made of samples cannot have (every identifier of a sample is {@code X1}), so the sample of a
+   * document is one that the composer made from a paper.
+   */
+  private static Document<?> composedDocument() { return new Rule11Composer().compose(Samples.pleading(Samples.emptyBody())); }
+
   /** A valid instance of each component of a record, in order. */
   public Object[] samplesOfComponents(Class<?> record) {
+    if (record == Document.class) {
+      Document<?> document = composedDocument();
+      return Arrays.stream(record.getRecordComponents()).map(rc -> read(document, rc)).toArray();
+    }
     return Arrays.stream(record.getRecordComponents())
         .map(rc -> TEXT_OF_A_STRICT_FORM.containsKey(record.getSimpleName() + "." + rc.getName())
             ? TEXT_OF_A_STRICT_FORM.get(record.getSimpleName() + "." + rc.getName())

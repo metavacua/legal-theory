@@ -13,14 +13,42 @@ for sixty types; static utility classes (`Document`, `AknWriter`, `Store`) with 
 `String` identifiers and sentinel texts; a phantom state parameter `Paper<R, S>` that the document builder threw away by testing `signature() != null`; `PASS` and `FAIL`
 printed by a `main`; a shell script instead of a build; no unit tests.
 
+The second version, which fixed that, repeated the mistake at a smaller scale. It wrote its own `NonEmpty<T>` collection (a head and a tail, with `of`, `from`, `map`, `stream`
+and `iterator`) where Java says "at least one" with a `List` and `isEmpty()`; its own XML tree and writer where the JDK has DOM and `Transformer`; its own checks, its own
+hex and digest helper wrappers; a third-party row-mapping library (JDBI) where the JDK has JDBC; and a Schematron library that put a second XSLT engine on the test classpath.
+Each of those was a re-implementation of something the Java platform already provides.
+
+## The rule for code
+
+By default the code uses only the Java platform's own library. Custom code is the last resort: it is written only where the JDK has nothing, it is the smallest thing that
+works, and it sits where it is needed. A third-party library is not the platform's library; the project has the ones listed here, each for something the JDK does not have.
+
+| Need | What is used |
+|---|---|
+| Immutable data, alternatives, exhaustive checks | records, sealed interfaces, `switch` patterns without `default` (the language) |
+| "At least one" | `java.util.List`, copied with `List.copyOf` and checked with `isEmpty()` in the record's compact constructor, so no instance without the element can exist |
+| Absent values | `java.util.Optional` |
+| Dates | `java.time` |
+| Digest and hexadecimal text | `java.security.MessageDigest`, `java.util.HexFormat` |
+| Relational storage | `java.sql` (JDBC) |
+| XML, XHTML, Akoma Ntoso | `javax.xml` (DOM, `Transformer`, XSD validation) |
+| Tests | JUnit (the JDK has no test framework), `javax.tools` for the compile-time tests |
+| A database driver | `sqlite-jdbc`, loaded by `DriverManager` at run time (the JDK ships no database) |
+| Layering test | ArchUnit, test scope only |
+
+A type for "non-empty" was measured against what exists. The Checker Framework's Non-Empty Checker (4.4.0) runs on JDK 21 over all 163 files of the first version of this model in
+about nine seconds, accepts `List.of(x)`, accepts a list after an `isEmpty()` test, and rejects `List.of()` and an unknown list at compile time. Bean Validation's `@NotEmpty`
+(Hibernate Validator 9.2.0) declares the same constraint, but it validates after construction: a contention with no warrants was constructed without complaint and reported only
+when a validator was asked. Neither is the platform's library, so neither is used, and the constructor check is what guarantees the invariant at run time.
+
 ## What the research found
 
 Three agents researched, in parallel, how this is done properly (notes in the session scratchpad: `A-types.md`, `B-generics.md`, `C-persistence-xml.md`). They could
 not read the Oracle tutorials, the JLS or the JEP texts (the proxy refused `docs.oracle.com` and `openjdk.org`); what they used instead is named, and every rule
 below was **checked by compiling on JDK 21** rather than taken from a source.
 
-* **Structure belongs in the types.** A grammar's sequence is a record; its choice is a sealed interface with one record per alternative; `+` is a `NonEmpty<T>` record; `*` is a
-  `List<T>` copied in the compact constructor; `?` is a named alternative or `Optional`. Operations over a closed hierarchy are exhaustive pattern-matching switches with no `default`:
+* **Structure belongs in the types.** A grammar's sequence is a record; its choice is a sealed interface with one record per alternative; `+` is a `List<T>` that the compact
+  constructor refuses to leave empty; `*` is a `List<T>` copied in the compact constructor; `?` is a named alternative or `Optional`. Operations over a closed hierarchy are exhaustive pattern-matching switches with no `default`:
   adding or deleting an alternative then breaks the build at every switch (verified, exact javac output kept in the notes). Sources read: the Amber design notes by Goetz and Bierman
   on records, sealed classes and exhaustiveness ("an exhaustive switch without a match-all clause is better than an exhaustive switch with one"); the JDK 21 Javadoc of `Record` and `Optional`.
 * **JAXB and ANTLR are not models to copy.** `xjc` on the OASIS Akoma Ntoso schema fails without a binding file; with one it generates 172 mutable classes in which every hierarchical element is the same
@@ -48,7 +76,7 @@ below was **checked by compiling on JDK 21** rather than taken from a source.
 ### Layers and the dependency rule
 
 ```
-shared  rule          value types (NonEmpty, Statement, Sha256, ids) and the vocabulary of the rule (ProvisionId, @Provision)
+shared  rule          value types (Statement, Sha256, ids) and the vocabulary of the rule (ProvisionId, @Provision)
 domain.*              what Rule 11 talks about: regimes, signature, paper, legal and factual contentions, denials, events
 document.*            the document that Rule 11 specifies, as types: parts, sections, subsections, paragraphs, sentences, clauses, spans
 compose               the only place that turns domain objects into the document
@@ -65,7 +93,7 @@ An ArchUnit test fails the build when a dependency points the wrong way.
 * `Paper<R extends Regime>` is sealed: `UnsignedPaper<R>` and `SignedPaper<R>`. What differs between them is a `Signature`; what does not is `Content<R>(regime, header, body)`, whose constructor holds the invariant that depends on the
   regime (Rule 11(d): a paper of a discovery category is outside the rule). Signing is a method of `UnsignedPaper`, so signing a signed paper does not compile. The system never produces a `Signature`: it records one that a person supplied.
 * The choices of Rule 11(b) are sealed interfaces with the rule's own two alternatives and no third: `Warrant = ExistingLaw | NonfrivolousArgument`; `FactSupport = Evidenced | Anticipated`; `DenialBasis = WarrantedOnEvidence |
-  BeliefOrLackOfInformation`; `Denials = None | NoneStated | Some`; `Verification = NotRequired | Verified`; `Signer = AttorneyOfRecord | UnrepresentedParty`. "At least one" is `NonEmpty`: a legal contention with no warrant, a factual contention with neither
+  BeliefOrLackOfInformation`; `Denials = None | NoneStated | Some`; `Verification = NotRequired | Verified`; `Signer = AttorneyOfRecord | UnrepresentedParty`. "At least one" is a list that the constructor will not leave empty: a legal contention with no warrant, a factual contention with neither
   evidence nor identification, a signature with no signer cannot be built.
 * Acts of a court, a movant or a signer are not behaviour of the model. Eleven phrases of the outline are classed `EXTERNAL_ACT`; a test fails if any Java element is derived from one. Their consequences appear only as inert records of events
   and as the content that a sanctions motion or an order must carry.
@@ -73,7 +101,7 @@ An ArchUnit test fails the build when a dependency points the wrong way.
 ### The document
 
 * One record per kind of part, section, subsection, paragraph and sentence of the document. `RepresentationsPart` is a record of `PurposeSection`, `LegalContentionsSection`, `FactualContentionsSection` and `DenialsSection`, in that order, because the
-  components are in that order. A `LegalContentionParagraph` has a contention sentence and a `NonEmpty<WarrantPart>`. The signature part is `SignaturePart = UnsignedPart | SignedPart`, and the document's type argument says which.
+  components are in that order. A `LegalContentionParagraph` has a contention sentence and a list of at least one `WarrantPart`. The signature part is `SignaturePart = UnsignedPart | SignedPart`, and the document's type argument says which.
 * Every span of text has exactly one of five sources and there is no other text: `RuleSpan` (words of the rule, from the closed vocabulary `RuleWords`, each constant verified against the rule's text by a test), `Content` (the author's text, unchanged),
   `Datum` (a value formatted from a typed object), `Numeral`, `Punctuation` (a closed set). A document says what the rule says and what the record holds, and nothing about itself.
 * `Node` is the read-only view that renderers use (`level`, `id`, `heading`, `children`, `sentences`); the structure is not in it, it is in the records that implement `Part`, `Section`, `Subsection` and `Paragraph`.
