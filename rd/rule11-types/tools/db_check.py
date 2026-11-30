@@ -15,7 +15,6 @@ its factual contentions are exactly those that carry any of the topics, and its 
 Exit status 0 if the document is what the database says, 1 otherwise; the violations are printed, one per line.
 """
 import argparse
-import re
 import sqlite3
 import sys
 
@@ -41,8 +40,15 @@ def evidence_text(description, retrieved, sha256):
     return description if not bits else description + " (" + ", ".join(bits) + ")"
 
 
-def states_already(text, what):
-    return re.sub(r"\.$", "", what.strip()) in text
+def sentence(text):
+    """A text as a sentence: white space is one space, there is none at either end, and one final full stop is left out."""
+    said = " ".join(text.split())
+    return said[:-1].rstrip() if said.endswith(".") else said
+
+
+def same_sentence(text, what):
+    """Whether two texts are the same sentence as a whole (not one a part of the other); a text that is only a full stop is the same as none."""
+    return sentence(text) != "" and sentence(text) == sentence(what)
 
 
 # ---------------------------------------------------------------------------------------------- the document
@@ -148,7 +154,7 @@ def identification_sentences(fid, text, rows):
     out = []
     for j, r in enumerate(rows, 1):
         at = f"{fid}/identification[{j}]"
-        if not states_already(text, r["what"]):
+        if not same_sentence(text, r["what"]):
             out.append(("SpecificSentence", [("content", at + "/what", r["what"], None)]))
         if r["why_likely"] is not None:
             out.append(("LikelySentence", [("content", at + "/why", r["why_likely"], None)]))

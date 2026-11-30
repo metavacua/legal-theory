@@ -269,14 +269,14 @@ public final class Rule11Composer {
         Optional.of(identified).filter(l -> !l.isEmpty()).map(IdentifiedSubsection::new));
   }
 
-  /** The sentences of the identifications. What the contention's own text already states is not said again. What the signer does not state is not said. */
+  /** The sentences of the identifications. What is the contention's own sentence is not said again. What the signer does not state is not said. */
   private List<IdentificationGroup> groups(FactualContention f, List<Identification> identifications) {
     List<IdentificationGroup> out = new ArrayList<>();
     int j = 0;
     for (Identification i : identifications) {
       j++;
       String at = "identification[" + j + "]";
-      Optional<SpecificSentence> specific = f.text().alreadyStates(i.what()) ? Optional.empty()
+      Optional<SpecificSentence> specific = f.text().sameSentenceAs(i.what()) ? Optional.empty()
           : Optional.of(new SpecificSentence(new Content(i.what(), Origin.of(f.id(), at + "/what"))));
       Optional<LikelySentence> likely = i.whyLikely().map(s -> new LikelySentence(new Content(s, Origin.of(f.id(), at + "/why"))));
       Optional<PlanSentence> plan = i.plan().map(s -> new PlanSentence(new Content(s, Origin.of(f.id(), at + "/plan"))));
