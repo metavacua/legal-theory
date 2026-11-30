@@ -85,11 +85,9 @@ class ComposerOriginsTest {
   private static Pattern regex(String form) {
     StringBuilder sb = new StringBuilder();
     for (String part : form.split("(?=\\[i\\]|<authority>|<evidence>)|(?<=\\[i\\]|<authority>|<evidence>)")) {
-      switch (part) {
-        case "[i]" -> sb.append("\\[\\d+\\]");
-        case "<authority>", "<evidence>" -> sb.append("[A-Za-z0-9][A-Za-z0-9._-]*");
-        default -> sb.append(Pattern.quote(part));
-      }
+      if (part.equals("[i]")) sb.append("\\[\\d+\\]");
+      else if (part.equals("<authority>") || part.equals("<evidence>")) sb.append("[A-Za-z0-9][A-Za-z0-9._-]*");
+      else sb.append(Pattern.quote(part));
     }
     return Pattern.compile(sb.toString());
   }

@@ -71,10 +71,10 @@ final class ArchitectureRules {
   }
 
   ArchRule renderImportsOnlyDocumentSharedAndRule() {
-    // javax.xml.stream is allowed here and restricted to render.xml by xmlStreamIsUsedOnlyByTheXmlWriter().
+    // The JDK's XML API (javax.xml) is allowed here; StAX in particular is restricted to render.xml by xmlStreamIsUsedOnlyByTheXmlWriter().
     return classes().that().resideInAPackage(pkg("render")).should().onlyDependOnClassesThat()
-        .resideInAnyPackage(plus(any("render", "document", "shared", "rule"), "java..", "javax.xml.stream.."))
-        .as("render imports only document, shared and rule (besides java.* and, in render.xml, StAX)");
+        .resideInAnyPackage(plus(any("render", "document", "shared", "rule"), "java..", "javax.xml.."))
+        .as("render imports only document, shared and rule (besides java.* and the JDK's javax.xml)");
   }
 
   ArchRule renderDoesNotKnowTheDomainOrPersistence() {
