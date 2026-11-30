@@ -324,7 +324,7 @@ def _delete_unsigned(c):
     return True
 
 
-@mutation("turn-unsigned-into-signed-words", ALL, state="unsigned", codes={"unsigned"})
+@mutation("turn-unsigned-into-signed-words", ALL, state="unsigned", codes={"unsigned", "rule-span"})  # "signed" is in "an unsigned paper", but not at a word boundary
 def _unsigned_words(c):
     s = c.pick("//h:span[@class='rule'][@data-words='UNSIGNED']")
     if s is None:
@@ -613,6 +613,15 @@ def _change_level(c):
 def _nonrule_word(c):
     s = c.pick("//h:span[@class='rule']")
     s.text = "banana"
+    return True
+
+
+@mutation("misquote-the-rule-with-a-hyphen-for-a-space", ALL, codes={"rule-span"})
+def _hyphen_for_space(c):
+    s = c.pick("//h:span[@class='rule'][contains(., ' ')]")
+    if s is None:
+        return False
+    s.text = s.text.replace(" ", "-", 1)
     return True
 
 
