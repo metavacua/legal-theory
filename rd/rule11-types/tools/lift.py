@@ -45,9 +45,9 @@ def need(s):
 # ---------------------------------------------------------------------------------------------
 EVIDENCE = {
     "EV-E1-F1-2": ("COMPILED_FINDINGS", "the matter's evidence essay, findings 1 and 2", E1, "findings 1 and 2", None, None, ["findings 1 and 2"]),
-    "EV-CONSUMER-TERMS": ("WEB_PAGE", "Anthropic's Consumer Terms of Service", "https://www.anthropic.com/legal/consumer-terms", "", "2026-11-11", None,
+    "EV-CONSUMER-TERMS": ("WEB_PAGE", "Anthropic's Consumer Terms of Service", "https://www.anthropic.com/legal/consumer-terms", None, "2026-11-11", None,
                           ["https://www.anthropic.com/legal/consumer-terms", "read on 2026-11-11"]),
-    "EV-COMMERCIAL-TERMS": ("WEB_PAGE", "Anthropic's Commercial Terms of Service", "https://www.anthropic.com/legal/commercial-terms", "", "2026-11-11", None,
+    "EV-COMMERCIAL-TERMS": ("WEB_PAGE", "Anthropic's Commercial Terms of Service", "https://www.anthropic.com/legal/commercial-terms", None, "2026-11-11", None,
                             ["https://www.anthropic.com/legal/commercial-terms", "read on 2026-11-11"]),
     "EV-SYSCARD-PASSAGES": ("DOCUMENT_EXCERPTS", "the matter's essay quoting the passages of the Claude Fable 5 and Claude Mythos 5 system card",
                             E2, "the passages quoted from the PDF with its SHA-256, page numbers and extraction method", "2026-11-14",
@@ -175,7 +175,7 @@ for aid, (kind, cite, url) in AUTHORITIES.items():
     con.execute("INSERT INTO authority VALUES (?, ?, ?, ?)", (aid, kind, cite, url))
 for eid, (kind, desc, source, locator, retrieved, sha, verify) in EVIDENCE.items():
     held = 1 if (source.startswith("docs/") and os.path.exists(os.path.join(REPO, source))) else 0
-    con.execute("INSERT INTO evidence VALUES (?, ?, ?, ?, ?, ?, ?, ?)", (eid, kind, desc, source, locator or None, retrieved, sha, held))
+    con.execute("INSERT INTO evidence VALUES (?, ?, ?, ?, ?, ?, ?, ?)", (eid, kind, desc, source, locator, retrieved, sha, held))
 
 # legal contentions and warrants
 MODE = {"#extension-of-law": "EXTEND", "#new-law": "ESTABLISH_NEW_LAW"}
