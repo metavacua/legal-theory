@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
+import java.util.OptionalInt;
 import java.util.Set;
 import java.util.function.BiFunction;
 
@@ -74,17 +75,19 @@ public final class PaperToRows {
     return regime(regimeId(regime), regime);
   }
 
-  /** The rows of a regime that is stored under an id. The store records a safe harbor as a number of days, for every regime. */
+  /** The rows of a regime that is stored under an id. The store records a safe harbor, as a number of days, for a regime that has one, and none for a regime that has none. */
   public RegimeRows regime(String id, Regime regime) {
     Objects.requireNonNull(id, "id");
     Objects.requireNonNull(regime, "regime");
-    if (!(regime instanceof HasSafeHarbor harbor))
-      throw new UnstorablePaperException("the regime " + id + " has no safe harbor, and the store records one for every regime");
-    Period period = harbor.safeHarbor();
+    OptionalInt days = regime instanceof HasSafeHarbor harbor ? OptionalInt.of(days(id, harbor.safeHarbor())) : OptionalInt.empty();
+    return new RegimeRows(new RegimeRow(id, regime.improperPurposeScope().name(), days, regime.sourceStatus().name()),
+        regime.excludedCategories().stream().map(Enum::name).sorted().map(category -> new RegimeExcludedCategoryRow(id, category)).toList());
+  }
+
+  private static int days(String id, Period period) {
     if (period.getYears() != 0 || period.getMonths() != 0 || period.getDays() < 1)
       throw new UnstorablePaperException("the safe harbor of the regime " + id + " is " + period + ", which is not a number of days");
-    return new RegimeRows(new RegimeRow(id, regime.improperPurposeScope().name(), period.getDays(), regime.sourceStatus().name()),
-        regime.excludedCategories().stream().map(Enum::name).sorted().map(category -> new RegimeExcludedCategoryRow(id, category)).toList());
+    return period.getDays();
   }
 
   private String regimeId(Regime regime) {

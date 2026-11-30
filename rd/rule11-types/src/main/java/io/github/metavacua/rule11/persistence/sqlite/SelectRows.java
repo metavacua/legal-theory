@@ -7,6 +7,7 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
+import java.util.OptionalInt;
 
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.persistence.row.AffidavitRow;
@@ -253,7 +254,8 @@ final class SelectRows {
   }
 
   private static RegimeRow regimeRow(ResultSet r) throws SQLException {
-    return new RegimeRow(r.getString("id"), r.getString("improper_purpose_scope"), r.getInt("safe_harbor_days"), r.getString("source_status"));
+    int days = r.getInt("safe_harbor_days");
+    return new RegimeRow(r.getString("id"), r.getString("improper_purpose_scope"), r.wasNull() ? OptionalInt.empty() : OptionalInt.of(days), r.getString("source_status"));
   }
 
   private static RegimeExcludedCategoryRow excludedRow(ResultSet r) throws SQLException {

@@ -5,6 +5,7 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
+import java.sql.Types;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -84,7 +85,8 @@ final class InsertRows {
         "INSERT OR IGNORE INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES (?, ?, ?, ?)")) {
       statement.setString(1, row.id());
       statement.setString(2, row.improperPurposeScope());
-      statement.setInt(3, row.safeHarborDays());
+      if (row.safeHarborDays().isPresent()) statement.setInt(3, row.safeHarborDays().getAsInt());
+      else statement.setNull(3, Types.INTEGER);
       statement.setString(4, row.sourceStatus());
       written = statement.executeUpdate();
     }

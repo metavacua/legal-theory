@@ -41,7 +41,8 @@ class CompileTimeCasesTest {
       "11-sanctions-motion-over-an-unsigned-paper",
       "12-sanctions-motion-for-a-regime-without-a-safe-harbor",
       "13-paper-of-a-type-that-is-not-a-regime",
-      "14-compose-a-paper-whose-regime-is-not-known-to-be-rule-11");
+      "14-compose-a-paper-whose-regime-is-not-known-to-be-rule-11",
+      "15-a-paper-under-one-rule-where-two-are-demanded");
 
   private final JavacHarness javac = JavacHarness.overMainClasses();
 
@@ -105,8 +106,9 @@ class CompileTimeCasesTest {
   void theCasesCoverEveryClaimTheDesignMakesAboutWhatMustNotCompile() {
     // One case per claim of the design: signing twice; composing for a regime without Rule 11's words; a signed document required; a non-exhaustive switch
     // over each of the five sealed types; signers of an unsigned part; a third alternative; a motion over an unsigned paper; a motion
-    // without a safe harbor. The numbers are the names of the directories, so a case cannot be dropped without this list changing.
-    assertEquals(14, CASES.size());
+    // without a safe harbor; a paper under one rule where a method demands two. The numbers are the names of the directories, so a case cannot be dropped without
+    // this list changing.
+    assertEquals(15, CASES.size());
     assertEquals(5, CASES.stream().filter(c -> c.contains("-switch-over-")).count());
   }
 }

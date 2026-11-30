@@ -17,11 +17,11 @@
 -- connection that runs this script); ':memory:' is a different database per connection.
 PRAGMA foreign_keys = ON;
 
--- Regimes are DATA (rows): non-exclusive; Rule 11 is one row.   [t.title; b.1.purpose; c.2.s2.period; d.s1]
+-- Regimes are DATA (rows): non-exclusive; Rule 11 is one row, and so is a regime that binds a paper with another.   [t.title; b.1.purpose; c.2.s2.period; d.s1]
 CREATE TABLE regime (
   id                     TEXT NOT NULL PRIMARY KEY CHECK (length(trim(id)) > 0),
   improper_purpose_scope TEXT NOT NULL CHECK (improper_purpose_scope IN ('ANY', 'PRIMARILY')),
-  safe_harbor_days       INTEGER NOT NULL CHECK (typeof(safe_harbor_days) = 'integer' AND safe_harbor_days > 0),
+  safe_harbor_days       INTEGER CHECK (safe_harbor_days IS NULL OR (typeof(safe_harbor_days) = 'integer' AND safe_harbor_days > 0)),   -- NULL: the regime has no safe harbor (it is not a HasSafeHarbor)
   source_status          TEXT NOT NULL CHECK (source_status IN ('PRIMARY_TEXT', 'SECONDARY_ONLY'))
 );
 CREATE TABLE regime_excluded_category (                      -- [d.s1] "Inapplicability to Discovery"

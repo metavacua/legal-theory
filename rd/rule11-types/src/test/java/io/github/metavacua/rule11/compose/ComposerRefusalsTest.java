@@ -31,6 +31,7 @@ import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Ccp1287;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.domain.regime.Frcp11AndCcp1287;
 import io.github.metavacua.rule11.domain.regime.PaperCategory;
 import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
@@ -108,6 +109,8 @@ class ComposerRefusalsTest {
     return Stream.of(PaperCategory.PLEADING, PaperCategory.WRITTEN_MOTION, PaperCategory.OTHER_PAPER).map(category -> dynamicTest(category.name(), () -> {
       Body body = Fixtures.everyKind().body();
       assertEquals(composer.compose(Samples.paperOf(new Frcp11(), category, body)), composer.compose(Samples.paperOf(new TestRegimes.ExcludesNothing(), category, body)));
+      assertEquals(composer.compose(Samples.paperOf(new Frcp11(), category, body)), composer.compose(Samples.paperOf(new Frcp11AndCcp1287(), category, body)),
+          "a paper that section 128.7 binds as well has the words of Rule 11, which is a Rule 11 regime");
     }));
   }
 
@@ -120,6 +123,8 @@ class ComposerRefusalsTest {
 
     Paper<? extends Regime> another = Samples.paperOf(new TestRegimes.ExcludesNothing(), PaperCategory.PLEADING, Samples.emptyBody());
     assertTrue(composer.composeIfRule11(another).isPresent(), "any Rule 11 regime has the words of Rule 11");
+    Paper<? extends Regime> both = Samples.paperOf(new Frcp11AndCcp1287(), PaperCategory.PLEADING, Samples.emptyBody());
+    assertTrue(composer.composeIfRule11(both).isPresent(), "a regime that is Rule 11 and section 128.7 is a Rule 11 regime");
 
     UnsignedPaper<Ccp1287> california = Samples.paperOf(new Ccp1287(), PaperCategory.PLEADING, Samples.emptyBody());
     assertEquals(Optional.empty(), composer.composeIfRule11(california));

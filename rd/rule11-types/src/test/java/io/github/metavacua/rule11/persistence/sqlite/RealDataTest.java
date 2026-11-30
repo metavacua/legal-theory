@@ -8,6 +8,8 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
 import java.util.Optional;
 
@@ -24,6 +26,9 @@ import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.domain.regime.Regime;
+import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
+import io.github.metavacua.rule11.persistence.row.PaperToRows;
+import io.github.metavacua.rule11.persistence.row.RegimeRows;
 
 /**
  * The repository's own certification, as {@code tools/lift.py} loads it into the schema: paper P1. The file {@code data.sqlite} is made by running that tool and
@@ -107,6 +112,24 @@ class RealDataTest {
       assertEquals(Optional.empty(), identification.plan());
     }
     assertEquals(14, store.count("SELECT count(*) FROM supports_edge"));
+  }
+
+  @Test
+  void theRegimesThatLiftPyWritesAreTheRowsThatTheAdapterWritesForTheRegimesOfTheCatalogue() throws IOException, SQLException {
+    TestStore store = copyOfTheLiftedData();
+    RegimeCatalogue catalogue = RegimeCatalogue.standard();
+    PaperToRows toRows = new PaperToRows(catalogue);
+    List<List<String>> regimes = new ArrayList<>();
+    List<List<String>> excluded = new ArrayList<>();
+    for (String id : List.of("CCP 128.7", "FRCP 11", "FRCP 11 + CCP 128.7")) {
+      RegimeRows rows = toRows.regime(id, catalogue.find(id).orElseThrow());
+      regimes.add(List.of(id, rows.regime().improperPurposeScope(), rows.regime().safeHarborDays().isPresent() ? String.valueOf(rows.regime().safeHarborDays().getAsInt()) : "NULL",
+          rows.regime().sourceStatus()));
+      rows.excluded().forEach(e -> excluded.add(List.of(e.regimeId(), e.category())));
+    }
+    assertEquals(regimes, store.rows("SELECT id, improper_purpose_scope, coalesce(safe_harbor_days, 'NULL'), source_status FROM regime ORDER BY id"));
+    assertEquals(excluded.stream().sorted(Comparator.comparing((List<String> r) -> r.get(0)).thenComparing(r -> r.get(1))).toList(),
+        store.rows("SELECT regime_id, category FROM regime_excluded_category ORDER BY regime_id, category"));
   }
 
   @Test

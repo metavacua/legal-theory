@@ -19,13 +19,12 @@ public final class TestRegimes {
 
   private TestRegimes() { }
 
-  /** A Rule 11 regime that excludes no category of paper: not Rule 11(d), so a paper of a discovery category can be built under it. */
+  /** A Rule 11 regime that excludes no category of paper: not Rule 11(d), so a paper of a discovery category can be built under it. It has no safe harbor: that the wording is loaded does not imply one. */
   public record ExcludesNothing() implements Rule11 {
     @Override public String citation() { return "A test regime that excludes nothing"; }
     @Override public ImproperPurposeScope improperPurposeScope() { return ImproperPurposeScope.ANY; }
     @Override public Set<PaperCategory> excludedCategories() { return Set.of(); }
     @Override public SourceStatus sourceStatus() { return SourceStatus.PRIMARY_TEXT; }
-    @Override public Period safeHarbor() { return Period.ofDays(21); }
   }
 
   /** A regime that excludes disclosures only. */
@@ -51,6 +50,15 @@ public final class TestRegimes {
     @Override public ImproperPurposeScope improperPurposeScope() { return ImproperPurposeScope.ANY; }
     @Override public Set<PaperCategory> excludedCategories() { throw new UnsupportedOperationException("a mistake in the regime"); }
     @Override public SourceStatus sourceStatus() { return SourceStatus.PRIMARY_TEXT; }
+  }
+
+  /** A regime whose safe harbor is no days at all: the model can say it, and the store cannot hold it. */
+  public record NoDaysHarbor() implements HasSafeHarbor {
+    @Override public String citation() { return "A test regime with a safe harbor of no days"; }
+    @Override public ImproperPurposeScope improperPurposeScope() { return ImproperPurposeScope.ANY; }
+    @Override public Set<PaperCategory> excludedCategories() { return PaperCategory.DISCOVERY; }
+    @Override public SourceStatus sourceStatus() { return SourceStatus.SECONDARY_ONLY; }
+    @Override public Period safeHarbor() { return Period.ZERO; }
   }
 
   /** A regime that is a Regime and nothing else: no safe harbor, not Rule 11. */

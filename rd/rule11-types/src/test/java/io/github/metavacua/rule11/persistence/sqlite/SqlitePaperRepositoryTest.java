@@ -9,6 +9,7 @@ import java.nio.file.Path;
 import java.sql.SQLException;
 import java.time.LocalDate;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
 
@@ -46,9 +47,14 @@ import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.SupportsLink;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
+import io.github.metavacua.rule11.domain.TestRegimes;
+import io.github.metavacua.rule11.domain.regime.Ccp1287;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.domain.regime.Frcp11AndCcp1287;
+import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
 import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
+import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
 import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
 import io.github.metavacua.rule11.shared.Statement;
 import io.github.metavacua.rule11.support.Fixtures;
@@ -322,6 +328,75 @@ class SqlitePaperRepositoryTest {
     UnstorablePaperException refused = assertThrows(UnstorablePaperException.class, () -> repository.save(essay));
     assertTrue(refused.getMessage().contains("UNIQUE"), refused.getMessage());
     assertEquals(rows, rowsInAllTables(store));
+  }
+
+  // ------------------------------------------------------------------------------------------------ regimes: several may bind one paper, and a capability is optional
+
+  private static <R extends Regime> UnsignedPaper<R> under(R regime, String id) {
+    UnsignedPaper<Frcp11> basis = PersistenceFixtures.unsigned(id);
+    return UnsignedPaper.draft(regime, basis.header(), basis.body());
+  }
+
+  @Test
+  void aPaperUnderEachOfTheStandardRegimesIsFoundAgainEqualUnderThatRegime() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    SqlitePaperRepository repository = store.repository();
+    UnsignedPaper<Frcp11> rule = under(new Frcp11(), "RG1");
+    UnsignedPaper<Ccp1287> california = under(new Ccp1287(), "RG2");
+    UnsignedPaper<Frcp11AndCcp1287> both = under(new Frcp11AndCcp1287(), "RG3");
+    SignedPaper<Frcp11AndCcp1287> bothSigned = under(new Frcp11AndCcp1287(), "RG4").sign(PersistenceFixtures.signed("RG4X").signature());
+    for (Paper<? extends Regime> paper : List.of(rule, california, both, bothSigned)) repository.save(paper);
+
+    assertEquals(rule, repository.find(rule.id()).orElseThrow());
+    assertEquals(california, repository.find(california.id()).orElseThrow());
+    assertEquals(both, repository.find(both.id()).orElseThrow());
+    assertEquals(bothSigned, repository.find(bothSigned.id()).orElseThrow());
+    assertEquals(new Frcp11AndCcp1287(), repository.find(both.id()).orElseThrow().regime(), "the regime that both rules bind is a regime of its own, a row");
+    assertEquals(List.of(List.of("CCP 128.7", "PRIMARILY", "21", "SECONDARY_ONLY"), List.of("FRCP 11", "ANY", "21", "PRIMARY_TEXT"),
+        List.of("FRCP 11 + CCP 128.7", "ANY", "21", "SECONDARY_ONLY")), store.rows("SELECT id, improper_purpose_scope, safe_harbor_days, source_status FROM regime ORDER BY id"));
+    assertEquals(15, store.count("SELECT count(*) FROM regime_excluded_category"), "five categories for each of the three regimes");
+    assertEquals(List.of(), store.violatingViews());
+  }
+
+  @Test
+  void aPaperUnderARegimeThatHasNoSafeHarborIsStoredWithNullAndFoundAgain() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    RegimeCatalogue catalogue = RegimeCatalogue.of(Map.of("PLAIN", new TestRegimes.Plain(), "RULE WITHOUT HARBOR", new TestRegimes.ExcludesNothing(),
+        "FORTNIGHT", new TestRegimes.FortnightHarbor()));
+    SqlitePaperRepository repository = new SqlitePaperRepository(store.url(), catalogue);
+    UnsignedPaper<TestRegimes.Plain> plain = under(new TestRegimes.Plain(), "RH1");
+    UnsignedPaper<TestRegimes.ExcludesNothing> rule = under(new TestRegimes.ExcludesNothing(), "RH2");
+    UnsignedPaper<TestRegimes.FortnightHarbor> fortnight = under(new TestRegimes.FortnightHarbor(), "RH3");
+    repository.save(plain);
+    repository.save(rule);
+    repository.save(fortnight);
+
+    assertEquals(plain, repository.find(plain.id()).orElseThrow());
+    assertEquals(rule, repository.find(rule.id()).orElseThrow());
+    assertEquals(fortnight, repository.find(fortnight.id()).orElseThrow());
+    assertEquals(List.of(List.of("FORTNIGHT", "14"), List.of("PLAIN", "NULL"), List.of("RULE WITHOUT HARBOR", "NULL")),
+        store.rows("SELECT id, coalesce(safe_harbor_days, 'NULL') FROM regime ORDER BY id"), "a capability that a regime lacks is NULL, and a regime that has it is not refused for it");
+  }
+
+  @Test
+  void aRegimeThatTheCatalogueDoesNotKnowCannotBeStoredAndAMapMakesAnyRegimeKnown() {
+    TestStore store = TestStore.in(dir);
+    UnstorablePaperException refused = assertThrows(UnstorablePaperException.class, () -> store.repository().save(under(new TestRegimes.Plain(), "RI1")));
+    assertTrue(refused.getMessage().contains("does not know"), refused.getMessage());
+    SqlitePaperRepository known = new SqlitePaperRepository(store.url(), RegimeCatalogue.of(Map.of("PLAIN", new TestRegimes.Plain())));
+    known.save(under(new TestRegimes.Plain(), "RI2"));
+    assertEquals(new TestRegimes.Plain(), known.find(new PaperId("RI2")).orElseThrow().regime());
+    assertThrows(CorruptStoreException.class, () -> store.repository().find(new PaperId("RI2")), "a store whose catalogue does not know the regime refuses the paper it holds");
+  }
+
+  @Test
+  void aStoredRegimeThatHasASafeHarborWhereThePapersRegimeHasNoneIsRefusedWhole() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    store.execute("INSERT INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES ('PLAIN', 'ANY', 21, 'SECONDARY_ONLY')");
+    SqlitePaperRepository repository = new SqlitePaperRepository(store.url(), RegimeCatalogue.of(Map.of("PLAIN", new TestRegimes.Plain())));
+    UnstorablePaperException refused = assertThrows(UnstorablePaperException.class, () -> repository.save(under(new TestRegimes.Plain(), "RJ1")));
+    assertTrue(refused.getMessage().contains("PLAIN"), refused.getMessage());
+    assertEquals(1, rowsInAllTables(store), "only the regime that was there");
   }
 
   // ------------------------------------------------------------------------------------------------ what the store cannot hold

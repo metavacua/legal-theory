@@ -54,6 +54,7 @@ class RegimesTest {
   @Test
   void californiaSection1287IsARegimeWithASafeHarborAndNoLoadedWording() {
     Ccp1287 california = new Ccp1287();
+    assertInstanceOf(Section1287.class, california);
     assertEquals("Cal. Code Civ. Proc. 128.7", california.citation());
     assertEquals(ImproperPurposeScope.PRIMARILY, california.improperPurposeScope());
     assertEquals(SourceStatus.SECONDARY_ONLY, california.sourceStatus());
@@ -64,12 +65,15 @@ class RegimesTest {
   }
 
   @Test
-  void rule11IsARule11RegimeWithASafeHarborAndARegime() {
+  void rule11IsARule11RegimeWithASafeHarborAndARegimeAndBeingARule11RegimeDoesNotImplyTheSafeHarbor() {
     Frcp11 rule = new Frcp11();
     assertInstanceOf(Rule11.class, rule);
     assertInstanceOf(HasSafeHarbor.class, rule);
     assertInstanceOf(Regime.class, rule);
-    assertTrue(HasSafeHarbor.class.isAssignableFrom(Rule11.class), "Rule11 extends HasSafeHarbor");
+    assertFalse(HasSafeHarbor.class.isAssignableFrom(Rule11.class), "the wording is loaded, and a safe harbor is another capability");
+    assertTrue(Regime.class.isAssignableFrom(Rule11.class));
+    assertTrue(Regime.class.isAssignableFrom(Section1287.class));
+    assertTrue(Regime.class.isAssignableFrom(HasSafeHarbor.class));
   }
 
   @Test
@@ -77,6 +81,8 @@ class RegimesTest {
     assertEquals(new Frcp11(), new Frcp11());
     assertEquals(new Frcp11().hashCode(), new Frcp11().hashCode());
     assertNotEquals(new Frcp11(), new Ccp1287());
+    assertNotEquals(new Frcp11(), new Frcp11AndCcp1287());
+    assertNotEquals(new Ccp1287(), new Frcp11AndCcp1287());
   }
 
   @Test
@@ -120,12 +126,14 @@ class RegimesTest {
   // ------------------------------------------------------------------------------------------------ the catalogue
 
   @Test
-  void theStandardCatalogueKnowsTheTwoRegimesByTheIdsUnderWhichTheyAreStored() {
+  void theStandardCatalogueKnowsTheThreeRegimesByTheIdsUnderWhichTheyAreStored() {
     RegimeCatalogue catalogue = RegimeCatalogue.standard();
     assertEquals(Optional.of(new Frcp11()), catalogue.find("FRCP 11"));
     assertEquals(Optional.of(new Ccp1287()), catalogue.find("CCP 128.7"));
+    assertEquals(Optional.of(new Frcp11AndCcp1287()), catalogue.find("FRCP 11 + CCP 128.7"));
     assertEquals("FRCP 11", catalogue.idOf(new Frcp11()));
     assertEquals("CCP 128.7", catalogue.idOf(new Ccp1287()));
+    assertEquals("FRCP 11 + CCP 128.7", catalogue.idOf(new Frcp11AndCcp1287()));
   }
 
   @Test
@@ -146,7 +154,7 @@ class RegimesTest {
   @TestFactory
   Stream<DynamicTest> findAndIdOfAreInverseForEveryRegimeThatTheCatalogueKnows() {
     RegimeCatalogue catalogue = RegimeCatalogue.standard();
-    return Stream.of(new Frcp11(), new Ccp1287()).map(r -> dynamicTest(r.citation(), () -> assertEquals(Optional.of(r), catalogue.find(catalogue.idOf(r)))));
+    return Stream.of(new Frcp11(), new Ccp1287(), new Frcp11AndCcp1287()).map(r -> dynamicTest(r.citation(), () -> assertEquals(Optional.of(r), catalogue.find(catalogue.idOf(r)))));
   }
 
   @Test

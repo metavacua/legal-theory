@@ -67,5 +67,7 @@ is for a reader. The mode of a nonfrivolous argument is typed, but the document 
 * The paper has no denials, so the denial tables are tested but not exercised by the real data, and `tools/db_check.py` does not yet compare them.
 * A selection is another paper with the same contention ids; it can be written, but it cannot be stored beside the paper it was made from, because the store keys a contention by its id.
 * The second regime (California Code of Civil Procedure section 128.7) is present only as a regime whose wording is not loaded: no primary text of it was read, so no document can be composed from it, and the compiler says so.
+  Its values (twenty-one days, "primarily", five excluded categories) are not read from the statute, whose text is not in this repository, and no claim is made that they are right; the regime that both Rule 11 and section 128.7
+  bind, which is there to show that several regimes may bind one paper, inherits that.
 * The Schematron rules for the Akoma Ntoso are run by one implementation (lxml). libxml2's own Schematron cannot compile them, and the JDK has none.
 * Several items of evidence are not held in this repository (session-archive snapshots, web pages); the record says so. Inline links inside a contention's text are not carried into the Akoma Ntoso (the text is).

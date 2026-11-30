@@ -3,6 +3,7 @@ package io.github.metavacua.rule11.persistence.sqlite;
 import static org.junit.jupiter.api.Assertions.assertAll;
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
@@ -98,6 +99,12 @@ class SchemaConstraintsTest {
       }
     }
     return tests.stream();
+  }
+
+  @Test
+  void aCapabilityIsOptionalARegimeMayHaveNoSafeHarbor() throws SQLException {
+    assertDoesNotThrow(() -> fresh().execute(Templates.of("regime").insert(Map.of("safe_harbor_days", "NULL"))));
+    assertFalse(notNullColumns("regime").contains("safe_harbor_days"), "the days of a safe harbor may be absent");
   }
 
   @Test

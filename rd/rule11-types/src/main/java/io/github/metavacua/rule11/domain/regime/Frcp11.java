@@ -10,9 +10,9 @@ import java.util.Set;
 
 import io.github.metavacua.rule11.rule.Provision;
 
-/** The Federal Rules of Civil Procedure, Rule 11. Its wording was read from the rule's own text. */
+/** The Federal Rules of Civil Procedure, Rule 11. Its wording was read from the rule's own text. It is a {@link Rule11} and has a safe harbor ({@link HasSafeHarbor}). */
 @Provision({T_TITLE, B_1_PURPOSE, C_2_S2_PERIOD, D_S1})
-public record Frcp11() implements Rule11 {
+public record Frcp11() implements Rule11, HasSafeHarbor {
 
   /** "Rules 26 through 37": disclosures and discovery are outside Rule 11. */
   @Provision(D_S1)

@@ -58,9 +58,16 @@ below was **checked by compiling on JDK 21** rather than taken from a source.
   them two records of a sealed interface. What the compiler can then enforce about the document is carried by a type argument: `Document<P extends SignaturePart>` is `Document<UnsignedPart>` for an
   unsigned paper and `Document<SignedPart>` for a signed one. javac 21 accepts exhaustive switches over such hierarchies and uses the type arguments in the exhaustiveness check; it has a known soundness
   hole for F-bounded generic sealed hierarchies (reproduced on 21.0.13.1), so no F-bounds are used here.
-* **Regimes are generic and non-exclusive, as capabilities.** `Paper<R extends Regime>` keeps the regime's value; what a regime can do is an interface (`HasSafeHarbor`, `Rule11 extends HasSafeHarbor`) and a method demands exactly
-  what it needs with a bound such as `<R extends HasSafeHarbor>`. Intersection bounds are legal only on type parameters and casts, never as type arguments or wildcard bounds, and capabilities do not propagate through a
-  combinator type, so the bounds sit on the methods that need them and never on `Paper` itself.
+* **Regimes are generic and non-exclusive: bounded type parameters, and several regimes may bind one paper.** `Paper<R extends Regime>` keeps the regime's value. Each rule is an interface that extends
+  `Regime` (`Rule11`, `Section1287`), and each thing that a regime can do is another (the capability `HasSafeHarbor`); a regime is a record that implements the interfaces that it is bound by, so `Frcp11` is a `Rule11` and has a
+  safe harbor, and `Ccp1287` is a `Section1287` and has one. A paper that two rules bind has a regime that is both: `Frcp11AndCcp1287 implements Rule11, Section1287, HasSafeHarbor`, whose methods settle where the rules differ
+  (the stricter improper-purpose test, the union of the excluded categories, the wording as well read as the less well read of the two, the longer safe harbor). A method demands exactly what it needs with a bound:
+  `<R extends Rule11 & Section1287>` accepts a paper under `Frcp11AndCcp1287` and does not accept one under `Frcp11` (compile-time case 15); `compose` demands `Rule11` and nothing else, so it composes for the
+  combined regime and not for `Ccp1287`; `SanctionsMotion` and `Service` demand `HasSafeHarbor`; and that a regime has its wording loaded does not imply that it has a safe harbor (`Rule11` does not extend `HasSafeHarbor`).
+  An intersection bound is legal only on a type parameter or a cast, never as a type argument or a wildcard bound, and every bound after the first must be an interface (the record `Ccp1287` cannot be the second bound of
+  `<R extends Rule11 & Ccp1287>`: javac says `intf.expected.here`), which is why each rule is an interface that a regime's record implements. Capabilities do not propagate through a combinator type such as `Both<A, B>`, so the regime that two rules bind is one type that implements them, and the bounds sit on the methods that need them and
+  never on `Paper` itself. In the store a regime is data, a row of `regime` with the categories that it excludes: the combination is a row of its own, a paper names the one it is under by `regime_id`, the days of a safe harbor
+  are NULL for a regime that has none, and `RegimeCatalogue.of(map)` lets a store name any regime.
 * **Persistence.** JPA is a poor fit: the specification forbids records as entities, a sealed entity root fails at Hibernate bootstrap, and `@NotEmpty` fires on save and never on load. Plain JDBC, JDBI 3 and jOOQ
   were implemented side by side against one schema and gave identical results. The adapter is plain JDBC (`java.sql`): one prepared statement per table, one method per row record, explicit `setAutoCommit(false)`,
   `commit` and `rollback`. The JDK has no mapper from a `ResultSet` to a record (the column-to-component mapping is the content) and no unit of work beyond those three calls, so that, and the SQLite pragma that turns
@@ -98,7 +105,7 @@ An ArchUnit test fails the build when a dependency points the wrong way.
 
 ### The model
 
-* `Paper<R extends Regime>` is sealed: `UnsignedPaper<R>` and `SignedPaper<R>`. What differs between them is a `Signature`; what does not is `Content<R>(regime, header, body)`, whose constructor holds the invariant that depends on the
+* `Paper<R extends Regime>` is sealed: `UnsignedPaper<R>` and `SignedPaper<R>`. What differs between them is a `Signature`; what does not is `PaperContent<R>(regime, header, body)`, whose constructor holds the invariant that depends on the
   regime (Rule 11(d): a paper of a discovery category is outside the rule). Signing is a method of `UnsignedPaper`, so signing a signed paper does not compile. The system never produces a `Signature`: it records one that a person supplied.
 * The choices of Rule 11(b) are sealed interfaces with the rule's own two alternatives and no third: `Warrant = ExistingLaw | NonfrivolousArgument`; `FactSupport = Evidenced | Anticipated`; `DenialBasis = WarrantedOnEvidence |
   BeliefOrLackOfInformation`; `Denials = None | NoneStated | Some`; `Verification = NotRequired | Verified`; `Signer = AttorneyOfRecord | UnrepresentedParty`. "At least one" is a list that the constructor will not leave empty: a legal contention with no warrant, a factual contention with neither
@@ -135,5 +142,6 @@ An ArchUnit test fails the build when a dependency points the wrong way.
 
 * Nothing judges, scores or predicts how any body would decide, and nothing depends on whether any body would accept a product. Whether an authority is good law, or a cited source says what is claimed, or an inquiry was reasonable, is for a reader.
 * The mode of a nonfrivolous argument is typed (four modes), but the document shows the author's own statement of the argument, which names it.
-* California section 128.7 is present only as a regime whose wording is not loaded: no primary text of it was read, so no document can be composed from it, and the compiler says so.
+* California section 128.7 is present only as a regime whose wording is not loaded: no primary text of it was read, so no document can be composed from it, and the compiler says so. Its values (twenty-one days,
+  "primarily", five excluded categories) are not read from the statute, whose text is not in the repository, and no claim is made that they are right; the regime that both Rule 11 and section 128.7 bind inherits that caveat.
 * The links between a legal and a factual contention (`SupportsLink`) decide what a selection contains and assert nothing in a document.

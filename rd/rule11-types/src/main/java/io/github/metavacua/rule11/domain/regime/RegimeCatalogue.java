@@ -27,9 +27,9 @@ public final class RegimeCatalogue {
     return new RegimeCatalogue(Map.copyOf(regimes));
   }
 
-  /** The regimes of this build: Rule 11, and California section 128.7 whose wording is not loaded. */
+  /** The regimes of this build: Rule 11, California section 128.7 whose wording is not loaded, and the regime of a paper that both bind. */
   public static RegimeCatalogue standard() {
-    return of(Map.of("FRCP 11", new Frcp11(), "CCP 128.7", new Ccp1287()));
+    return of(Map.of("FRCP 11", new Frcp11(), "CCP 128.7", new Ccp1287(), "FRCP 11 + CCP 128.7", new Frcp11AndCcp1287()));
   }
 
   public Optional<Regime> find(String id) { return Optional.ofNullable(byId.get(Objects.requireNonNull(id, "id"))); }

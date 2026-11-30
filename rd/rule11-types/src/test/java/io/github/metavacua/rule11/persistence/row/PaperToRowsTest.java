@@ -7,12 +7,15 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.Period;
 import java.util.List;
 import java.util.Optional;
+import java.util.OptionalInt;
 import java.util.Set;
 
 import org.junit.jupiter.api.Test;
 
+import io.github.metavacua.rule11.domain.TestRegimes;
 import io.github.metavacua.rule11.domain.regime.Ccp1287;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.domain.regime.Frcp11AndCcp1287;
 import io.github.metavacua.rule11.domain.regime.HasSafeHarbor;
 import io.github.metavacua.rule11.domain.regime.ImproperPurposeScope;
 import io.github.metavacua.rule11.domain.regime.PaperCategory;
@@ -129,14 +132,22 @@ class PaperToRowsTest {
   @Test
   void theRowsOfRule11AreTheRowsTheScopeTriggersRead() {
     RegimeRows rows = toRows.regime(new Frcp11());
-    assertEquals(new RegimeRow("FRCP 11", "ANY", 21, "PRIMARY_TEXT"), rows.regime());
+    assertEquals(new RegimeRow("FRCP 11", "ANY", OptionalInt.of(21), "PRIMARY_TEXT"), rows.regime());
     assertEquals(List.of("DISCLOSURE", "DISCOVERY_MOTION", "DISCOVERY_OBJECTION", "DISCOVERY_REQUEST", "DISCOVERY_RESPONSE"),
         rows.excluded().stream().map(RegimeExcludedCategoryRow::category).toList());
   }
 
   @Test
   void theRowsOfTheCalifornianRegimeSayThatItsWordingWasNotRead() {
-    assertEquals(new RegimeRow("CCP 128.7", "PRIMARILY", 21, "SECONDARY_ONLY"), toRows.regime(new Ccp1287()).regime());
+    assertEquals(new RegimeRow("CCP 128.7", "PRIMARILY", OptionalInt.of(21), "SECONDARY_ONLY"), toRows.regime(new Ccp1287()).regime());
+  }
+
+  @Test
+  void theRowsOfTheRegimeThatBothRulesBindAreTheStricterScopeTheUnionOfTheExclusionsTheLessReadWordingAndTheLongerHarbor() {
+    RegimeRows rows = toRows.regime(new Frcp11AndCcp1287());
+    assertEquals(new RegimeRow("FRCP 11 + CCP 128.7", "ANY", OptionalInt.of(21), "SECONDARY_ONLY"), rows.regime());
+    assertEquals(List.of("DISCLOSURE", "DISCOVERY_MOTION", "DISCOVERY_OBJECTION", "DISCOVERY_REQUEST", "DISCOVERY_RESPONSE"),
+        rows.excluded().stream().map(RegimeExcludedCategoryRow::category).toList());
   }
 
   private record NoSafeHarbor() implements Regime {
@@ -154,14 +165,17 @@ class PaperToRowsTest {
   }
 
   @Test
-  void aRegimeWithoutASafeHarborIsRefusedBecauseTheStoreRecordsOneForEveryRegime() {
-    UnstorablePaperException e = assertThrows(UnstorablePaperException.class, () -> toRows.regime("OTHER", new NoSafeHarbor()));
-    assertTrue(e.getMessage().contains("has no safe harbor"), e.getMessage());
+  void aRegimeWithoutASafeHarborIsStoredWithoutOneAndItsOtherValuesAreItsOwn() {
+    RegimeRows rows = toRows.regime("OTHER", new NoSafeHarbor());
+    assertEquals(new RegimeRow("OTHER", "ANY", OptionalInt.empty(), "SECONDARY_ONLY"), rows.regime());
+    assertEquals(List.of(), rows.excluded());
+    assertEquals(OptionalInt.empty(), toRows.regime("PLAIN", new TestRegimes.Plain()).regime().safeHarborDays());
+    assertEquals(OptionalInt.empty(), toRows.regime("RULE", new TestRegimes.ExcludesNothing()).regime().safeHarborDays(), "a Rule 11 regime may lack a safe harbor");
   }
 
   @Test
   void aSafeHarborThatIsNotANumberOfDaysIsRefused() {
-    assertEquals(3 * 7, toRows.regime("OTHER", new SafeHarbor(Period.ofWeeks(3))).regime().safeHarborDays());
+    assertEquals(OptionalInt.of(3 * 7), toRows.regime("OTHER", new SafeHarbor(Period.ofWeeks(3))).regime().safeHarborDays());
     for (Period period : List.of(Period.ofMonths(1), Period.ofYears(1), Period.ZERO, Period.ofDays(-1))) {
       UnstorablePaperException e = assertThrows(UnstorablePaperException.class, () -> toRows.regime("OTHER", new SafeHarbor(period)));
       assertTrue(e.getMessage().contains("not a number of days"), e.getMessage());

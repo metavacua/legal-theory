@@ -16,6 +16,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.NoSuchElementException;
 import java.util.Optional;
+import java.util.OptionalInt;
 import java.util.Set;
 import java.util.stream.Stream;
 
@@ -54,8 +55,11 @@ import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.SupportsLink;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
+import io.github.metavacua.rule11.domain.TestRegimes;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.domain.regime.Frcp11AndCcp1287;
 import io.github.metavacua.rule11.domain.regime.PaperCategory;
+import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
 import io.github.metavacua.rule11.domain.signature.Affidavit;
 import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
@@ -66,6 +70,10 @@ import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verified;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
 import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
+import io.github.metavacua.rule11.persistence.row.PaperToRows;
+import io.github.metavacua.rule11.persistence.row.RegimeExcludedCategoryRow;
+import io.github.metavacua.rule11.persistence.row.RegimeRows;
+import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 
@@ -86,7 +94,7 @@ class DifferentialTest {
   /** What a case is about, so that the suite can show that it covers the cases the project needs. */
   private enum Theme {
     SIGNED, UNSIGNED, VERIFIED, NOT_VERIFIED, EXISTING_LAW, ARGUMENT, EVIDENCED, ANTICIPATED, WARRANTED_DENIAL, BELIEF_DENIAL, NO_DENIALS_STATED,
-    ATTORNEY, UNREPRESENTED_PARTY, EMPTY_LIST, FOREIGN_KEY, SCOPE, DUPLICATE_NUMBER, DUPLICATE_ID, DANGLING_LINK, VALUE
+    ATTORNEY, UNREPRESENTED_PARTY, EMPTY_LIST, FOREIGN_KEY, SCOPE, DUPLICATE_NUMBER, DUPLICATE_ID, DANGLING_LINK, VALUE, REGIME
   }
 
   private enum Database { REFUSES, REPORTS, ACCEPTS }
@@ -184,6 +192,27 @@ class DifferentialTest {
   private static Body bodyWith(List<LegalContention> legal, List<FactualContention> facts, List<SupportsLink> links) {
     Body b = U.body();
     return new Body(b.purpose(), legal, facts, b.denials(), links, b.verification());
+  }
+
+  /** The id under which the store names the regime that Rule 11 and section 128.7 both bind. */
+  private static final String BOTH = "FRCP 11 + CCP 128.7";
+
+  /** The statements that put a regime in the database as the adapter would: the regime, and the categories that it excludes. */
+  private static List<String> regimeSql(String id, Regime regime) {
+    RegimeRows rows = new PaperToRows(RegimeCatalogue.standard()).regime(id, regime);
+    List<String> sql = new ArrayList<>();
+    sql.add("INSERT INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES ('" + rows.regime().id() + "', '" + rows.regime().improperPurposeScope() + "', "
+        + (rows.regime().safeHarborDays().isPresent() ? String.valueOf(rows.regime().safeHarborDays().getAsInt()) : "NULL") + ", '" + rows.regime().sourceStatus() + "')");
+    for (RegimeExcludedCategoryRow excluded : rows.excluded())
+      sql.add("INSERT INTO regime_excluded_category (regime_id, category) VALUES ('" + excluded.regimeId() + "', '" + excluded.category() + "')");
+    return sql;
+  }
+
+  /** The statements of a list, and then these. */
+  private static String[] then(List<String> first, String... more) {
+    List<String> all = new ArrayList<>(first);
+    all.addAll(List.of(more));
+    return all.toArray(String[]::new);
   }
 
   private static Header headerOf(UnsignedPaper<Frcp11> paper, PaperCategory category) {
@@ -486,6 +515,26 @@ class DifferentialTest {
       refused("a paper presented under a regime that does not exist", EnumSet.of(Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",
           forbids(NoSuchElementException.class, () -> RegimeCatalogue.standard().find("FRCP 12").orElseThrow()),
           "UPDATE paper SET regime_id = 'FRCP 12' WHERE id = 'N1'"),
+      // ---- regimes are data, several may bind one paper, and a capability is optional
+      accepted("a regime that has no safe harbor", EnumSet.of(Theme.REGIME), BaseStore.UNSIGNED,
+          allows(() -> assertEquals(OptionalInt.empty(), new PaperToRows(RegimeCatalogue.standard()).regime("R9", new TestRegimes.Plain()).regime().safeHarborDays())),
+          "INSERT INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES ('R9', 'ANY', NULL, 'SECONDARY_ONLY')"),
+      refused("a regime whose safe harbor is no days", EnumSet.of(Theme.REGIME, Theme.VALUE), "CHECK constraint failed: safe_harbor_days IS NULL OR",
+          forbids(UnstorablePaperException.class, () -> new PaperToRows(RegimeCatalogue.standard()).regime("R9", new TestRegimes.NoDaysHarbor())),
+          "INSERT INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES ('R9', 'ANY', 0, 'SECONDARY_ONLY')"),
+      refused("a paper of a discovery category under the regime that both rules bind", EnumSet.of(Theme.REGIME, Theme.SCOPE), "outside the scope of the regime (Rule 11(d))",
+          forbids(IllegalArgumentException.class, () -> UnsignedPaper.draft(new Frcp11AndCcp1287(), headerOf(N, PaperCategory.DISCOVERY_MOTION), N.body())),
+          then(regimeSql(BOTH, new Frcp11AndCcp1287()), Templates.of("paper").insert(Map.of("regime_id", "'" + BOTH + "'", "category", "'DISCOVERY_MOTION'")))),
+      refused("a paper of a category that only one of the two rules excludes, under the regime that both rules bind", EnumSet.of(Theme.REGIME, Theme.SCOPE),
+          "outside the scope of the regime (Rule 11(d))",
+          forbids(IllegalArgumentException.class, () -> UnsignedPaper.draft(new Frcp11AndCcp1287(), headerOf(N, PaperCategory.DISCLOSURE), N.body())),
+          then(regimeSql(BOTH, new Frcp11AndCcp1287()), Templates.of("paper").insert(Map.of("regime_id", "'" + BOTH + "'", "category", "'DISCLOSURE'")))),
+      accepted("a paper of a governed category under the regime that both rules bind", EnumSet.of(Theme.REGIME, Theme.SCOPE), BaseStore.SMALLEST,
+          allows(() -> UnsignedPaper.draft(new Frcp11AndCcp1287(), headerOf(N, PaperCategory.PLEADING), N.body())),
+          then(regimeSql(BOTH, new Frcp11AndCcp1287()), "UPDATE paper SET regime_id = '" + BOTH + "', category = 'PLEADING' WHERE id = 'N1'")),
+      refused("a paper moved to the regime that both rules bind, in a category that it excludes", EnumSet.of(Theme.REGIME, Theme.SCOPE), "outside the scope of the regime (Rule 11(d))",
+          forbids(IllegalArgumentException.class, () -> UnsignedPaper.draft(new Frcp11AndCcp1287(), headerOf(N, PaperCategory.DISCOVERY_REQUEST), N.body())),
+          then(regimeSql(BOTH, new Frcp11AndCcp1287()), "UPDATE paper SET category = 'DISCOVERY_REQUEST', regime_id = '" + BOTH + "' WHERE id = 'N1'")),
       refused("a paper dated on a month that does not exist", EnumSet.of(Theme.VALUE), "CHECK constraint failed: date(doc_date) IS doc_date",
           forbids(DateTimeException.class, () -> LocalDate.of(2000, 13, 1)),
           "UPDATE paper SET doc_date = '2000-13-01' WHERE id = 'N1'"),

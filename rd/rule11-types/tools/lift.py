@@ -149,11 +149,15 @@ for eid, (kind, desc, source, locator, retrieved, sha, verify) in EVIDENCE.items
 con = sqlite3.connect(OUT)
 con.executescript(open(SCHEMA, encoding="utf-8").read())
 
-con.execute("INSERT INTO regime VALUES ('FRCP 11', 'ANY', 21, 'PRIMARY_TEXT')")
-con.execute("INSERT INTO regime VALUES ('CCP 128.7', 'PRIMARILY', 21, 'SECONDARY_ONLY')")
-for cat in ("DISCLOSURE", "DISCOVERY_REQUEST", "DISCOVERY_RESPONSE", "DISCOVERY_OBJECTION", "DISCOVERY_MOTION"):
-    con.execute("INSERT INTO regime_excluded_category VALUES ('FRCP 11', ?)", (cat,))
-    con.execute("INSERT INTO regime_excluded_category VALUES ('CCP 128.7', ?)", (cat,))
+# the regimes that the catalogue of the Java model names (RegimeCatalogue.standard()): Rule 11, California section 128.7 (whose values are not read from the statute),
+# and the regime of a paper that both bind, in which the improper-purpose test is the stricter one, the excluded categories are the union, the wording is as well read as
+# the less well read of the two, and the safe harbor is the longer of the two periods (Frcp11AndCcp1287)
+REGIMES = [('FRCP 11', 'ANY', 21, 'PRIMARY_TEXT'), ('CCP 128.7', 'PRIMARILY', 21, 'SECONDARY_ONLY'), ('FRCP 11 + CCP 128.7', 'ANY', 21, 'SECONDARY_ONLY')]
+DISCOVERY = ("DISCLOSURE", "DISCOVERY_REQUEST", "DISCOVERY_RESPONSE", "DISCOVERY_OBJECTION", "DISCOVERY_MOTION")
+for regime in REGIMES:
+    con.execute("INSERT INTO regime VALUES (?, ?, ?, ?)", regime)
+    for cat in DISCOVERY:
+        con.execute("INSERT INTO regime_excluded_category VALUES (?, ?)", (regime[0], cat))
 
 # preface
 title = flat(tree.xpath("//a:preface//a:docTitle", namespaces=NS)[0])
