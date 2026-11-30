@@ -1,0 +1,113 @@
+package io.github.metavacua.rule11.compose;
+
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.junit.jupiter.api.DynamicTest.dynamicTest;
+
+import java.time.LocalDate;
+import java.util.Optional;
+import java.util.function.Supplier;
+import java.util.stream.Stream;
+
+import org.junit.jupiter.api.DynamicTest;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.TestFactory;
+
+import io.github.metavacua.rule11.domain.Samples;
+import io.github.metavacua.rule11.domain.TestRegimes;
+import io.github.metavacua.rule11.domain.legal.ExistingLaw;
+import io.github.metavacua.rule11.domain.paper.Body;
+import io.github.metavacua.rule11.domain.paper.Court;
+import io.github.metavacua.rule11.domain.paper.Header;
+import io.github.metavacua.rule11.domain.paper.Paper;
+import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
+import io.github.metavacua.rule11.domain.regime.Ccp1287;
+import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.domain.regime.PaperCategory;
+import io.github.metavacua.rule11.domain.regime.Regime;
+import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
+import io.github.metavacua.rule11.domain.signature.ContactDetails;
+import io.github.metavacua.rule11.domain.signature.Signature;
+import io.github.metavacua.rule11.shared.NonEmpty;
+import io.github.metavacua.rule11.shared.Sha256;
+import io.github.metavacua.rule11.support.Fixtures;
+
+/**
+ * What the composer will not do. It composes the document only of a paper under a Rule 11 regime, and the compiler says so (see the compile-time cases);
+ * a paper that arrives from a store with a regime that is only a regime has a document only if the regime is a Rule 11 one. A paper whose category the
+ * rule excludes has none. And a text that XML cannot carry is refused when the document is made, and not written.
+ */
+class ComposerRefusalsTest {
+
+  private final Rule11Composer composer = new Rule11Composer();
+
+  @TestFactory
+  Stream<DynamicTest> aRule11RegimeThatDoesNotExcludeDiscoveryStillHasNoDocumentOfADiscoveryPaper() {
+    // The domain admits the paper (the regime does not exclude it) and the composer, which has only the words of Rule 11(a), cannot say what category it is.
+    return PaperCategory.DISCOVERY.stream().map(category -> dynamicTest(category.name(), () -> {
+      UnsignedPaper<TestRegimes.ExcludesNothing> paper = Samples.paperOf(new TestRegimes.ExcludesNothing(), category, Samples.emptyBody());
+      IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> composer.compose(paper));
+      assertTrue(e.getMessage().contains("outside Rule 11(d)") && e.getMessage().contains(category.name()), e.getMessage());
+    }));
+  }
+
+  @TestFactory
+  Stream<DynamicTest> theDocumentOfAPaperDoesNotDependOnWhichRule11RegimeItIsUnder() {
+    return Stream.of(PaperCategory.PLEADING, PaperCategory.WRITTEN_MOTION, PaperCategory.OTHER_PAPER).map(category -> dynamicTest(category.name(), () -> {
+      Body body = Fixtures.everyKind().body();
+      assertEquals(composer.compose(Samples.paperOf(new Frcp11(), category, body)), composer.compose(Samples.paperOf(new TestRegimes.ExcludesNothing(), category, body)));
+    }));
+  }
+
+  @Test
+  void aPaperFromAStoreHasADocumentIfItsRegimeIsARule11RegimeInEitherStateAndNotOtherwise() {
+    UnsignedPaper<Frcp11> rule11 = Fixtures.everyKind();
+    Paper<? extends Regime> fromStore = rule11;
+    assertTrue(composer.composeIfRule11(fromStore).isPresent());
+    assertTrue(composer.composeIfRule11(Fixtures.signed(rule11)).isPresent());
+
+    Paper<? extends Regime> another = Samples.paperOf(new TestRegimes.ExcludesNothing(), PaperCategory.PLEADING, Samples.emptyBody());
+    assertTrue(composer.composeIfRule11(another).isPresent(), "any Rule 11 regime has the words of Rule 11");
+
+    UnsignedPaper<Ccp1287> california = Samples.paperOf(new Ccp1287(), PaperCategory.PLEADING, Samples.emptyBody());
+    assertEquals(Optional.empty(), composer.composeIfRule11(california));
+    assertEquals(Optional.empty(), composer.composeIfRule11(california.sign(new Signature(Fixtures.signers(), LocalDate.of(2000, 1, 3), Sha256.of("x")))));
+
+    UnsignedPaper<TestRegimes.Plain> plain = Samples.paperOf(new TestRegimes.Plain(), PaperCategory.OTHER_PAPER, Samples.emptyBody());
+    assertEquals(Optional.empty(), composer.composeIfRule11(plain), "a regime that is only a Regime has no words");
+  }
+
+  @Test
+  void theDocumentOfAPaperFromAStoreIsTheDocumentOfThePaperBuiltAtItsNarrowerType() {
+    UnsignedPaper<Frcp11> paper = Fixtures.everyKind();
+    Paper<? extends Regime> fromStore = paper;
+    assertEquals(composer.compose(paper), composer.composeIfRule11(fromStore).orElseThrow());
+    assertEquals(composer.compose(Fixtures.signed(paper)), composer.composeIfRule11(Fixtures.signed(paper)).orElseThrow());
+  }
+
+  /** The domain keeps these as plain text, and accepts a control character in each; the document refuses it when the paper is composed. */
+  @TestFactory
+  Stream<DynamicTest> aTextThatXmlCannotCarryIsAcceptedByTheDomainAndRefusedWhenTheDocumentIsComposed() {
+    record Case(String where, Supplier<Paper<Frcp11>> paper) { }
+    String bad = "A\u0001B";
+    Header header = Samples.header("S1", PaperCategory.PLEADING);
+    return Stream.<Case>of(
+        new Case("the name of the court", () -> UnsignedPaper.draft(new Frcp11(),
+            new Header(header.id(), header.category(), header.title(), new Court(bad), header.matter(), header.proponent(), header.date()), Samples.emptyBody())),
+        new Case("the citation of an authority", () -> Samples.pleading(Samples.bodyOfLegal(Samples.legal("L1", 1, "One (a placeholder).",
+            new ExistingLaw(NonEmpty.of(Samples.authority("AU1", bad))))))),
+        new Case("the name of a signer", () -> Fixtures.smallest().sign(new Signature(
+            NonEmpty.of(new AttorneyOfRecord(bad, Samples.contact("A"))), LocalDate.of(2000, 1, 3), Sha256.of("x")))),
+        new Case("the address of a signer", () -> Fixtures.smallest().sign(new Signature(
+            NonEmpty.of(new AttorneyOfRecord("A. Signer", new ContactDetails(bad, "a@example.invalid", "+0"))), LocalDate.of(2000, 1, 3), Sha256.of("x")))))
+        .map(c -> dynamicTest(c.where(), () -> {
+          Paper<Frcp11> paper = assertDoesNotThrow(() -> c.paper().get(), "the domain accepts " + c.where());
+          IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> composeWhicheverTheState(paper));
+          assertTrue(e.getMessage().contains("XML 1.0") && e.getMessage().contains("U+0001"), e.getMessage());
+        }));
+  }
+
+  private void composeWhicheverTheState(Paper<Frcp11> paper) { composer.compose(paper); }
+}
