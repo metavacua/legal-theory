@@ -4,8 +4,6 @@ import java.util.List;
 
 import org.junit.jupiter.api.Test;
 
-import com.tngtech.archunit.core.domain.JavaClasses;
-
 /**
  * The shape of the types: data is records; a closed set of alternatives is a sealed interface of records; no public mutable field and no mutable static
  * state; no namespace of static methods except a few stateless helpers; no class named for what it is not (a Util, a Helper, a Manager, an Impl); and a
@@ -31,7 +29,7 @@ class StructureRulesTest {
       MainClasses.ROOT + ".document.Clauses");
 
   private final ArchitectureRules rules = new ArchitectureRules(MainClasses.ROOT);
-  private final JavaClasses main = MainClasses.all();
+  private final Classes main = MainClasses.all();
 
   @Test
   void noClassHasAPublicMutableField() { rules.noPublicMutableField().check(main); }
@@ -47,8 +45,9 @@ class StructureRulesTest {
   @Test
   void theListedPlainClassesExist() {
     // A listed class that does not exist is a stale exception, and would let a class of that name through if one came back.
-    for (String name : PLAIN_CLASSES_OF_DOMAIN_AND_DOCUMENT) org.junit.jupiter.api.Assertions.assertTrue(main.contain(name), name + " is listed as allowed and is not there");
-    for (String name : STATELESS_HELPERS) org.junit.jupiter.api.Assertions.assertTrue(main.contain(name), name + " is listed as allowed and is not there");
+    List<String> names = main.all().stream().map(Class::getName).toList();
+    for (String name : PLAIN_CLASSES_OF_DOMAIN_AND_DOCUMENT) org.junit.jupiter.api.Assertions.assertTrue(names.contains(name), name + " is listed as allowed and is not there");
+    for (String name : STATELESS_HELPERS) org.junit.jupiter.api.Assertions.assertTrue(names.contains(name), name + " is listed as allowed and is not there");
   }
 
   @Test

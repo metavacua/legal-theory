@@ -42,12 +42,12 @@ It needs Java 21 and Maven (`MVN=/path/to/mvn` if it is not on the PATH), Python
 It checks the outline against the rule's text, builds with compiler warnings as errors and runs every test, lifts the repository's certification into SQLite (`tools/lift.py`), writes the paper and two selections from
 the database (`app.Main`), and runs the independent checks listed below. `RULE11_OPTIONAL=1 ./run.sh` adds jing (a RELAX NG implementation that is not libxml2) and the W3C Nu HTML Checker, each a pinned download.
 
-The project depends on the Java platform and on three things that the platform does not have: `sqlite-jdbc`, which is loaded as a JDBC driver at run time (the JDK ships no database), and JUnit and ArchUnit, for tests.
+The project depends on the Java platform and on two things that the platform does not have: `sqlite-jdbc`, which is loaded as a JDBC driver at run time (the JDK ships no database), and JUnit, for tests (the JDK has no test framework).
 
 ## What is checked
 
 * **The compiler**, with `-Xlint:all -Werror`: the structure is in the types, and the switches over the sealed alternatives have no `default`.
-* **2524 tests**: every invariant of every record; each "this must not compile" claim, by javac's diagnostic key and line, with a twin that compiles; the dependency rule (ArchUnit); the mapping of the rule to Java; the database
+* **2524 tests**: every invariant of every record; each "this must not compile" claim, by javac's diagnostic key and line, with a twin that compiles; the dependency rule and the shape of the types (read from the bytecode by the JDK's own `jdeps`, and by reflection), and two rules about the source (read by javac's own parser); the mapping of the rule to Java; the database
   against the model (each seeded defect must be refused, or accepted, by both).
 * **The generated documents, by checks that do not use the code that wrote them**: a RELAX NG grammar generated from the Java types (lxml, libxml2, and jing if asked); Schematron and a structure check written by hand from
   the text of the rule, which also verify that every word of the rule used in a document is a verbatim fragment of the rule, that every span says where its text came from, that the state of the paper (unsigned, signed) is the

@@ -24,9 +24,7 @@ import org.junit.jupiter.api.DynamicTest;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.TestFactory;
 
-import com.tngtech.archunit.core.domain.JavaClass;
-import com.tngtech.archunit.core.importer.ClassFileImporter;
-import com.tngtech.archunit.core.importer.ImportOption;
+import io.github.metavacua.rule11.architecture.MainClasses;
 
 /**
  * The compact-constructor invariants of every record of the model, tried on every record: found by reflection among the main classes of {@code shared},
@@ -40,10 +38,8 @@ class EveryRecordTest {
 
   private static final RecordSampler SAMPLER = new RecordSampler();
 
-  private static final List<Class<?>> RECORDS = new ClassFileImporter()
-      .withImportOption(ImportOption.Predefined.DO_NOT_INCLUDE_TESTS)
-      .importPackages(ROOT + "shared", ROOT + "domain", ROOT + "document")
-      .stream().map(JavaClass::reflect).filter(Class::isRecord).sorted(Comparator.comparing(Class::getName)).toList();
+  private static final List<Class<?>> RECORDS = MainClasses.in(ROOT + "shared", ROOT + "domain", ROOT + "document")
+      .stream().filter(Class::isRecord).sorted(Comparator.comparing(Class::getName)).toList();
 
   /**
    * The text components that may be empty, and why. Everything else that is a String is an identifier, a name or a text, and is refused when blank.
@@ -138,8 +134,7 @@ class EveryRecordTest {
 
   @Test
   void everySealedTypeOfTheModelIsAChoiceBetweenRecordsAndEnums() {
-    List<Class<?>> sealed = new ClassFileImporter().withImportOption(ImportOption.Predefined.DO_NOT_INCLUDE_TESTS)
-        .importPackages(ROOT + "shared", ROOT + "domain", ROOT + "document").stream().map(JavaClass::reflect).filter(Class::isSealed).toList();
+    List<Class<?>> sealed = MainClasses.in(ROOT + "shared", ROOT + "domain", ROOT + "document").stream().filter(Class::isSealed).toList();
     assertTrue(sealed.size() >= 12, "found " + sealed.size() + " sealed types");
     for (Class<?> s : sealed) {
       for (Class<?> alternative : s.getPermittedSubclasses()) {

@@ -16,9 +16,6 @@ import java.util.Objects;
 import java.util.Set;
 import java.util.stream.Collectors;
 
-import com.tngtech.archunit.core.domain.JavaClass;
-import com.tngtech.archunit.core.domain.JavaClasses;
-
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.rule.Disposition;
 import io.github.metavacua.rule11.rule.Outline;
@@ -98,17 +95,16 @@ public final class MappingReport {
   /**
    * Reads the mapping from the classes of the project.
    *
-   * @param classes the main classes of the project
+   * @param classes the main classes of the project (see {@code MainClasses})
    * @param outline the outline of the rule, as the file states it
    * @param captionsUsedByDocuments the captions of the rule that the headings of the composed documents use
    */
-  public static MappingReport of(JavaClasses classes, Outline outline, Set<ProvisionId> captionsUsedByDocuments) {
+  public static MappingReport of(List<Class<?>> classes, Outline outline, Set<ProvisionId> captionsUsedByDocuments) {
     List<Element> carriers = new ArrayList<>();
     List<Element> bare = new ArrayList<>();
     List<String> problems = new ArrayList<>();
-    for (JavaClass jc : classes) {
-      if (jc.isAnonymousClass()) continue;
-      Class<?> c = jc.reflect();
+    for (Class<?> c : classes) {
+      if (c.isAnonymousClass()) continue;
       Provision p = c.getAnnotation(Provision.class);
       if (p != null) carriers.add(element(c, List.of(p.value())));
       else if (inModel(c)) bare.add(element(c, List.of()));

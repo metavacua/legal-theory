@@ -32,9 +32,9 @@ works, and it sits where it is needed. A third-party library is not the platform
 | Digest and hexadecimal text | `java.security.MessageDigest`, `java.util.HexFormat` |
 | Relational storage | `java.sql` (JDBC) |
 | XML, XHTML, Akoma Ntoso | `javax.xml` (DOM, `Transformer`, XSD validation) |
-| Tests | JUnit (the JDK has no test framework), `javax.tools` for the compile-time tests |
+| Tests | JUnit (the JDK has no test framework); `javax.tools` for the compile-time tests and, with `com.sun.source`, for the two rules about the source |
 | A database driver | `sqlite-jdbc`, loaded by `DriverManager` at run time (the JDK ships no database) |
-| Layering test | ArchUnit, test scope only |
+| Layering test | `jdeps` (through `java.util.spi.ToolProvider`), which reads the dependencies of each class from its bytecode, and `java.lang.Class` for the shape of the types |
 
 A type for "non-empty" was measured against what exists. The Checker Framework's Non-Empty Checker (4.4.0) runs on JDK 21 over all 163 files of the first version of this model in
 about nine seconds, accepts `List.of(x)`, accepts a list after an `isEmpty()` test, and rejects `List.of()` and an unknown list at compile time. Bean Validation's `@NotEmpty`
@@ -94,7 +94,7 @@ app                   wiring
 ```
 
 Dependencies point inward. `domain` imports nothing but `shared` and `rule`; `document` does not know the domain; `compose` is the bridge; nothing in the model knows a renderer or an adapter.
-An ArchUnit test fails the build when a dependency points the wrong way.
+A test reads the dependencies of every class from the bytecode, with the JDK's `jdeps`, and fails the build when a dependency points the wrong way.
 
 ### The model
 
@@ -123,7 +123,7 @@ An ArchUnit test fails the build when a dependency points the wrong way.
 
 1. **The compiler.** The structure is in the types; `-Xlint:all -Werror`; exhaustive switches without `default`.
 2. **Unit tests and compile-time tests.** Every invariant; every "must not compile" claim, by key and line, each with a positive twin.
-3. **Architecture tests.** The dependency rule; no cycles; only the persistence package touches `java.sql`; only the render packages touch the JDK's XML.
+3. **Architecture tests.** The dependency rule; no cycles; only the persistence package, and within it only the SQLite adapter, touches `java.sql`; only the render packages touch the JDK's XML; the shape of the types, by reflection; no `default` in a switch over a sealed type and no `null` in the model, read by javac's own parser. Each rule is run over deliberately bad sample classes and sources and must fail there.
 4. **Mapping.** `mapping.md` enumerates, for each phrase of the rule, the interfaces, classes, records, enums and constants that carry it; a test checks that every modelled phrase is carried and no external act is.
 5. **Independent structure checks of the generated document**, not by the code that built it: a RELAX NG grammar generated from the Java types (a list is one-or-more where the record's constructor refuses an empty one; checked by libxml2 and by lxml);
    assertions written by hand from the text of the rule (ISO Schematron and Python); each rule word verified against the rule's text; every origin of every span; the digest that a signature binds, recomputed from the XHTML; and a cross-check

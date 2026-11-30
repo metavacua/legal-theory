@@ -8,6 +8,9 @@ public final class BadPersistenceTypes {
 
   private BadPersistenceTypes() { }
 
+  /** A fine persistence type, for the others to point at. */
+  public record Marker() { }
+
   /** persistence must not import the document package. */
   public record ImportsDocument(BadDocumentTypes.ImportsDomain document) { }
 

@@ -25,6 +25,40 @@ public final class BadDomainTypes {
   /** ...and SAX. */
   public record UsesSax(org.xml.sax.InputSource source) { }
 
+  /** domain must not import a renderer, however the reference is written: in the body of a method (a new)... */
+  public record NewInBody() {
+    Object make() { return new BadRenderTypes.Marker(); }
+  }
+
+  /** ...a cast... */
+  public record CastInBody() {
+    Object cast(Object o) { return (BadRenderTypes.Marker) o; }
+  }
+
+  /** ...a type argument... */
+  public record GenericArgument() {
+    java.util.List<BadRenderTypes.Marker> none() { return java.util.List.of(); }
+  }
+
+  /** ...a lambda... */
+  public record LambdaInBody() {
+    Runnable run() { return () -> new BadRenderTypes.Marker(); }
+  }
+
+  /** ...a throws clause... */
+  public record ThrowsClause() {
+    void run() throws BadRenderTypes.Failure { }
+  }
+
+  /** ...a class literal... */
+  public record ClassLiteral() {
+    Class<?> type() { return BadRenderTypes.Marker.class; }
+  }
+
+  /** ...and an annotation. */
+  @BadRenderTypes.Mark
+  public record Annotated() { }
+
   /** A public mutable field. */
   public static final class PublicMutableField {
     public int count;

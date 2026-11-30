@@ -16,9 +16,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.Test;
 
-import com.tngtech.archunit.core.importer.ClassFileImporter;
-import com.tngtech.archunit.core.importer.ImportOption;
-
+import io.github.metavacua.rule11.architecture.MainClasses;
 import io.github.metavacua.rule11.compose.Rule11Composer;
 import io.github.metavacua.rule11.document.DocumentWalk;
 import io.github.metavacua.rule11.document.Heading;
@@ -44,8 +42,7 @@ class MappingReportTest {
   private static final Outline OUTLINE = Outline.load();
   private static final String ROOT = "io.github.metavacua.rule11";
 
-  private static final com.tngtech.archunit.core.domain.JavaClasses MAIN =
-      new ClassFileImporter().withImportOption(ImportOption.Predefined.DO_NOT_INCLUDE_TESTS).importPackages(ROOT);
+  private static final List<Class<?>> MAIN = MainClasses.in(ROOT);
 
   private static final MappingReport REPORT = MappingReport.of(MAIN, OUTLINE, captionsUsedByTheComposedDocuments());
 
