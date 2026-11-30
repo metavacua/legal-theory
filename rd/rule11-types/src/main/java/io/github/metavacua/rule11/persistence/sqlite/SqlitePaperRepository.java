@@ -4,11 +4,9 @@ import java.sql.Connection;
 import java.sql.SQLException;
 import java.util.Objects;
 import java.util.Optional;
-import java.util.Set;
 
 import javax.sql.DataSource;
 
-import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.PaperRepository;
@@ -78,20 +76,6 @@ public final class SqlitePaperRepository implements PaperRepository {
       throw new PaperStoreException("the store could not be read: " + e.getMessage(), e);
     }
     return rows.map(toPaper::paper);
-  }
-
-  /** Reads the topics of the paper's contentions with one statement, which sees one moment of the store by itself, so there is no transaction to begin. */
-  @Override
-  public Set<FactId> factsOnTopics(PaperId id, Set<String> topics) {
-    Objects.requireNonNull(id, "id");
-    Set<String> requested = Set.copyOf(topics);
-    try (Connection connection = connections.openConnection()) {
-      return new SelectRows(connection).factsOnTopics(id, requested);
-    } catch (SQLException e) {
-      throw new PaperStoreException("the store could not be read: " + e.getMessage(), e);
-    } catch (IllegalArgumentException e) {
-      throw new CorruptStoreException("a factual contention of the paper " + id + " has an id that is not one: " + e.getMessage(), e);
-    }
   }
 
   /** Writes the paper in one transaction: all of it is stored, or none of it. */

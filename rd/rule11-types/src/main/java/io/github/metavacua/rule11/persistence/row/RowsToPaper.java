@@ -289,10 +289,12 @@ public final class RowsToPaper {
     private List<FactualContention> facts() {
       Map<String, List<FactEvidenceRow>> evidenceOf = group(rows.factEvidence(), FactEvidenceRow::factId);
       Map<String, List<IdentificationRow>> identificationsOf = group(rows.identifications(), IdentificationRow::factId);
+      Map<String, List<FactTopicRow>> topicsOf = group(rows.factTopics(), FactTopicRow::factId);
       List<FactualContention> out = new ArrayList<>();
       for (FactualContentionRow r : rows.facts()) {
         out.add(at("factual contention " + r.id(), () -> new FactualContention(new FactId(r.id()), r.seq(), statement("factual_contention.text", r.text()),
-            support(evidenceOf.getOrDefault(r.id(), List.of()), identificationsOf.getOrDefault(r.id(), List.of())))));
+            support(evidenceOf.getOrDefault(r.id(), List.of()), identificationsOf.getOrDefault(r.id(), List.of())),
+            topicsOf.getOrDefault(r.id(), List.of()).stream().map(FactTopicRow::topic).collect(Collectors.toSet()))));
       }
       return out;
     }

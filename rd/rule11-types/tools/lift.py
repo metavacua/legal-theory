@@ -85,10 +85,13 @@ FACT_EVIDENCE = {
     "rule11b3_para_7": ["EV-E1-F3-17"],
     "rule11b3_para_8": ["EV-E1-P5"],
 }
-TOPIC = {"rule11b3_para_1": "restraint", "rule11b3_para_2": "disclosure", "rule11b3_para_3": "disclosure",
-         "rule11b3_para_4": "record", "rule11b3_para_5": "record", "rule11b3_para_6": "record",
-         "rule11b3_para_7": "testing", "rule11b3_para_8": "relationship",
-         "rule11b3_para_9": "to-be-established", "rule11b3_para_10": "to-be-established", "rule11b3_para_11": "to-be-established"}
+# the topics that label a factual contention, by which a selection of the paper is made (a typing decision, by the subject of the contention); a contention may have several
+TOPICS = {"rule11b3_para_1": ["restraint"], "rule11b3_para_2": ["disclosure"], "rule11b3_para_3": ["disclosure"],
+          "rule11b3_para_4": ["record"], "rule11b3_para_5": ["record"], "rule11b3_para_6": ["record"],
+          "rule11b3_para_7": ["testing"], "rule11b3_para_8": ["relationship"],
+          "rule11b3_para_9": ["to-be-established"], "rule11b3_para_10": ["to-be-established"],
+          # that nothing was disclosed to the author is a contention about disclosure, as well as one that is to be established
+          "rule11b3_para_11": ["disclosure", "to-be-established"]}
 TARGET_DB_NOT_STATED = "Query (the source does not state which database it runs against): "
 
 # authorities named in the legal contentions' own text
@@ -199,7 +202,9 @@ for n in range(1, 12):
     eid = f"rule11b3_para_{n}"
     par = paras[eid]
     text, tail = split_tail(par, " Source:")
-    con.execute("INSERT INTO factual_contention VALUES (?, 'P1', ?, ?, ?)", (eid, n, TOPIC[eid], text))
+    con.execute("INSERT INTO factual_contention (id, paper_id, seq, text) VALUES (?, 'P1', ?, ?)", (eid, n, text))
+    for topic in TOPICS[eid]:
+        con.execute("INSERT INTO fact_topic (fact_id, topic) VALUES (?, ?)", (eid, topic))
     blocks = ["".join(b.itertext()).strip() for b in par.xpath("a:content/a:block", namespaces=NS)]
     if eid in FACT_EVIDENCE:
         for k, ev in enumerate(FACT_EVIDENCE[eid]):
@@ -247,7 +252,7 @@ for (eid, text) in con.execute("SELECT id, text FROM legal_contention UNION ALL 
     assert text in orig_texts[eid], f"{eid}: lifted text is not a verbatim prefix of the source paragraph"
 n_violations = con.execute("SELECT count(*) FROM v_violation").fetchone()[0]
 print("lifted:", {t: con.execute(f"SELECT count(*) FROM {t}").fetchone()[0] for t in
-      ("paper", "legal_contention", "warrant", "authority", "factual_contention", "evidence", "fact_evidence", "identification", "supports_edge")})
+      ("paper", "legal_contention", "warrant", "authority", "factual_contention", "fact_topic", "evidence", "fact_evidence", "identification", "supports_edge")})
 print("edges by basis:", dict(con.execute("SELECT basis, count(*) FROM supports_edge GROUP BY basis").fetchall()))
 print("evidence held in the repository:", dict(con.execute("SELECT held_in_repository, count(*) FROM evidence GROUP BY 1").fetchall()))
 print("structural violations in the lifted data (v_violation):", n_violations)

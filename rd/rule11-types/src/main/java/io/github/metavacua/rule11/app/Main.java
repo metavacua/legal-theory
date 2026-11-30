@@ -74,7 +74,7 @@ public final class Main {
         System.out.println("not written: " + selection[0] + " (only an unsigned paper has selections: a selection is another paper, and the signature belongs to the one it was made from)");
         continue;
       }
-      Set<FactId> facts = papers.factsOnTopics(id, Set.copyOf(Arrays.asList(selection[1].split(","))));
+      Set<FactId> facts = unsigned.body().factsOnTopics(Set.copyOf(Arrays.asList(selection[1].split(","))));
       UnsignedPaper<? extends Regime> selected = unsigned.restrictedTo(new PaperId(id + "-" + selection[0]), Statement.of(selection[2]), facts);
       write(out, name + "-" + selection[0], renderers, composer, selected);
     }

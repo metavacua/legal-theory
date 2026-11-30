@@ -287,7 +287,7 @@ class DifferentialTest {
       // ---- Rule 11(b)(3): factual contentions, in both alternatives
       reported("a factual contention with neither evidence nor identification", EnumSet.of(Theme.EMPTY_LIST, Theme.ANTICIPATED), BaseStore.UNSIGNED, "v_unsupported_fact",
           forbids(IllegalArgumentException.class, () -> new Anticipated(List.of(), Optional.empty())),
-          "INSERT INTO factual_contention (id, paper_id, seq, topic, text) VALUES ('U1-F4', 'U1', 4, '', 'A bare assertion.')"),
+          "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-F4', 'U1', 4, 'A bare assertion.')"),
       reported("an identified contention loses its identification", EnumSet.of(Theme.EMPTY_LIST, Theme.ANTICIPATED), BaseStore.UNSIGNED, "v_unsupported_fact",
           forbids(IllegalArgumentException.class, () -> new Anticipated(List.of(), Optional.empty())),
           "DELETE FROM identification WHERE fact_id = 'U1-F3'"),
@@ -338,7 +338,7 @@ class DifferentialTest {
           "UPDATE factual_contention SET seq = 1 WHERE id = 'U1-F2'"),
       refused("two factual contentions with one id", EnumSet.of(Theme.DUPLICATE_ID), "UNIQUE constraint failed: factual_contention.id",
           forbids(IllegalArgumentException.class, () -> bodyWith(U.body().legal(), List.of(fact(0), fact(1), fact(2), renamed(fact(2), fact(0).id().value(), 4)), List.of())),
-          "INSERT INTO factual_contention (id, paper_id, seq, topic, text) VALUES ('U1-F1', 'U1', 4, '', 'A fourth.')"),
+          "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-F1', 'U1', 4, 'A fourth.')"),
       refused("evidence whose digest has the wrong length", EnumSet.of(Theme.EVIDENCED, Theme.VALUE), "CHECK constraint failed: sha256 IS NULL OR",
           forbids(IllegalArgumentException.class, () -> new Sha256("abc")),
           "UPDATE evidence SET sha256 = 'abc' WHERE id = 'EV-PF1'"),
@@ -351,6 +351,19 @@ class DifferentialTest {
       refused("evidence that a contention cites and the store does not have", EnumSet.of(Theme.EVIDENCED, Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",
           unsayable("an EvidenceLink holds the item itself, so it cannot refer to one that does not exist"),
           "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-NOPE', NULL)"),
+
+      refused("a topic that says nothing", EnumSet.of(Theme.VALUE), "CHECK constraint failed: length(trim(topic)) > 0",
+          forbids(IllegalArgumentException.class, () -> new FactualContention(fact(0).id(), fact(0).number(), fact(0).text(), fact(0).support(), Set.of("   "))),
+          "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F3', '   ')"),
+      refused("a topic of a contention that does not exist", EnumSet.of(Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",
+          unsayable("a topic is a component of the factual contention that carries it: there is no topic without one"),
+          "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F9', 'restraint')"),
+      refused("the same topic twice for one contention", EnumSet.of(Theme.DUPLICATE_ID), "UNIQUE constraint failed: fact_topic.fact_id, fact_topic.topic",
+          unsayable("the topics of a contention are a Set: a topic is in it once"),
+          "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F1', 'restraint')"),
+      accepted("a contention gains a topic", EnumSet.of(Theme.VALUE), BaseStore.UNSIGNED,
+          allows(() -> new FactualContention(fact(2).id(), fact(2).number(), fact(2).text(), fact(2).support(), Set.of("a subject"))),
+          "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F3', 'a subject')"),
 
       // ---- the links between a legal and a factual contention
       refused("a link to a factual contention that does not exist", EnumSet.of(Theme.DANGLING_LINK, Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",

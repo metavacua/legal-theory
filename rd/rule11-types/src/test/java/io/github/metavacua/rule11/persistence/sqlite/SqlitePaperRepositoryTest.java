@@ -424,43 +424,54 @@ class SqlitePaperRepositoryTest {
   // ------------------------------------------------------------------------------------------------ (b) the topics of factual contentions
 
   @Test
-  void factsOnTopicsSelectsTheContentionsOfThePaperThatCarryAnyOfTheTopics() throws SQLException {
+  void aPaperIsFoundAgainWithTheTopicsOfItsFactualContentions() throws SQLException {
     TestStore store = TestStore.in(dir);
-    SqlitePaperRepository repository = store.repository();
-    repository.save(PersistenceFixtures.unsigned("TA"));
-    repository.save(PersistenceFixtures.signed("TB"));
-    // the model has no topics: they are labels in the store, put there by whoever selects, as tools/lift.py does
-    store.execute("UPDATE factual_contention SET topic = 'restraint' WHERE id IN ('TA-F1', 'TB-F1')", "UPDATE factual_contention SET topic = 'disclosure' WHERE id IN ('TA-F2', 'TB-F2')");
-    PaperId paper = new PaperId("TA");
+    UnsignedPaper<Frcp11> paper = PersistenceFixtures.unsigned("TA");
+    store.repository().save(paper);
+    Paper<? extends Regime> found = store.repository().find(paper.id()).orElseThrow();
+    assertEquals(paper, found);
+    assertEquals(Set.of("restraint"), found.body().facts().get(0).topics());
+    assertEquals(Set.of("disclosure", "evidence"), found.body().facts().get(1).topics());
+    assertEquals(Set.of(), found.body().facts().get(2).topics());
+    assertEquals(List.of(List.of("TA-F1", "restraint"), List.of("TA-F2", "disclosure"), List.of("TA-F2", "evidence")),
+        store.rows("SELECT fact_id, topic FROM fact_topic ORDER BY rowid"), "the topics are written in a fixed order, and a contention that has none has no row");
+  }
 
-    assertEquals(Set.of(new FactId("TA-F1")), repository.factsOnTopics(paper, Set.of("restraint")));
-    assertEquals(Set.of(new FactId("TA-F2")), repository.factsOnTopics(paper, Set.of("disclosure", "nothing")));
-    assertEquals(Set.of(new FactId("TA-F1"), new FactId("TA-F2")), repository.factsOnTopics(paper, Set.of("restraint", "disclosure")));
-    assertEquals(Set.of(), repository.factsOnTopics(paper, Set.of("nothing")));
-    assertEquals(Set.of(new FactId("TB-F1")), repository.factsOnTopics(new PaperId("TB"), Set.of("restraint")), "the contentions of another paper are not the paper's");
+  private static UnsignedPaper<? extends Regime> unsigned(Paper<? extends Regime> paper) {
+    if (paper instanceof UnsignedPaper<? extends Regime> unsigned) return unsigned;
+    throw new AssertionError("the paper " + paper.id() + " is not unsigned");
   }
 
   @Test
-  void factsOnTopicsAsksForNothingWhenThereIsNoTopicToAskFor() throws SQLException {
-    TestStore store = TestStore.in(dir);
-    SqlitePaperRepository repository = store.repository();
-    repository.save(PersistenceFixtures.unsigned("TC"));
-    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TC"), Set.of()));
-    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TC"), Set.of("")), "a contention with no topic carries none, so the empty topic names nothing");
-    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TC"), Set.of("", "nothing")), "not even when it is asked for with a topic that names nothing either");
-    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("NOPE"), Set.of("restraint")), "a paper that is not stored has no contentions");
-    assertThrows(NullPointerException.class, () -> repository.factsOnTopics(new PaperId("TC"), null));
+  void aSelectionMadeFromThePaperThatWasFoundIsTheSelectionMadeFromTheOriginal() {
+    // a paper copied through the port keeps its topics, so a selection (an essay on demand) still selects: the topics were once a column that the model did not have,
+    // and a copy of a paper selected nothing, in silence
+    UnsignedPaper<Frcp11> original = PersistenceFixtures.unsigned("TB");
+    SqlitePaperRepository repository = TestStore.in(dir).repository();
+    repository.save(original);
+    UnsignedPaper<? extends Regime> found = unsigned(repository.find(original.id()).orElseThrow());
+
+    Set<String> topics = Set.of("restraint", "disclosure");
+    Set<FactId> fromOriginal = original.body().factsOnTopics(topics);
+    assertEquals(Set.of(new FactId("TB-F1"), new FactId("TB-F2")), fromOriginal);
+    assertEquals(fromOriginal, found.body().factsOnTopics(topics));
+    assertEquals(Set.of(new FactId("TB-F2")), found.body().factsOnTopics(Set.of("evidence", "nothing")));
+    assertEquals(Set.of(), found.body().factsOnTopics(Set.of("nothing")));
+
+    PaperId essay = new PaperId("TB-essay");
+    assertEquals(original.restrictedTo(essay, s("An essay"), fromOriginal), found.restrictedTo(essay, s("An essay"), found.body().factsOnTopics(topics)));
   }
 
   @Test
-  void aTopicIsBoundAndNeverRead() throws SQLException {
+  void aTopicWithQuotesAndSqlInItIsKeptAsItIs() throws SQLException {
+    FactualContention fact = new FactualContention(new FactId("TD-F1"), 1, s("A."), Evidenced.by(List.of(EvidenceLink.of(PersistenceFixtures.PAGE))),
+        Set.of("it's", "x') OR ('1' = '1", "\u65E5\u672C\u8A9E; DROP TABLE paper; --"));
+    UnsignedPaper<Frcp11> paper = withBody("TD", bodyWith(List.of(), List.of(fact), List.of()));
     TestStore store = TestStore.in(dir);
-    SqlitePaperRepository repository = store.repository();
-    repository.save(PersistenceFixtures.unsigned("TD"));
-    store.execute("UPDATE factual_contention SET topic = 'it''s' WHERE id = 'TD-F1'");
-    assertEquals(Set.of(new FactId("TD-F1")), repository.factsOnTopics(new PaperId("TD"), Set.of("it's")));
-    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TD"), Set.of("x') OR ('1' = '1")));
-    assertEquals(3, store.count("SELECT count(*) FROM factual_contention"));
+    store.repository().save(paper);
+    assertEquals(paper, store.repository().find(paper.id()).orElseThrow());
+    assertEquals(3, store.count("SELECT count(*) FROM fact_topic"));
+    assertEquals(1, store.count("SELECT count(*) FROM paper"));
   }
 
   // ------------------------------------------------------------------------------------------------ text is kept as it is

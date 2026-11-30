@@ -112,6 +112,7 @@ public final class PaperToRows {
     private final List<WarrantRow> warrants = new ArrayList<>();
     private final List<WarrantAuthorityRow> warrantAuthorities = new ArrayList<>();
     private final List<FactualContentionRow> facts = new ArrayList<>();
+    private final List<FactTopicRow> factTopics = new ArrayList<>();
     private final List<FactEvidenceRow> factEvidence = new ArrayList<>();
     private final List<IdentificationRow> identifications = new ArrayList<>();
     private final List<SupportsEdgeRow> edges = new ArrayList<>();
@@ -173,7 +174,7 @@ public final class PaperToRows {
           header.matter().text(), header.proponent().text(), date("paper.doc_date", header.date()), body.purpose().text().text(), denialsStatement,
           verification, state);
       return new PaperRows(row, signers, signature, affidavit, List.copyOf(authorities.values()), List.copyOf(evidence.values()), legal, warrants,
-          warrantAuthorities, facts, factEvidence, identifications, edges, denials, denialEvidence, denialIdentifications);
+          warrantAuthorities, facts, factTopics, factEvidence, identifications, edges, denials, denialEvidence, denialIdentifications);
     }
 
     // ---- the signature
@@ -232,7 +233,8 @@ public final class PaperToRows {
 
     private void fact(FactualContention fact) {
       String id = fact.id().value();
-      facts.add(new FactualContentionRow(id, paperId, fact.number(), "", fact.text().text()));
+      facts.add(new FactualContentionRow(id, paperId, fact.number(), fact.text().text()));
+      for (String topic : fact.topics().stream().sorted().toList()) factTopics.add(new FactTopicRow(id, topic));
       switch (fact.support()) {
         case Evidenced evidenced -> {
           factEvidence.addAll(links("the factual contention " + id, evidenced.evidence(), (evidenceId, derivation) -> new FactEvidenceRow(id, evidenceId, derivation)));

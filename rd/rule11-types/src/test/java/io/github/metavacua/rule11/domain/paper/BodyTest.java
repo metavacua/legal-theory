@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
 
 import org.junit.jupiter.api.Test;
 
@@ -14,6 +15,7 @@ import io.github.metavacua.rule11.domain.Samples;
 import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
 import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.Denials;
+import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
 import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
@@ -30,6 +32,11 @@ class BodyTest {
 
   private static FactualContention fact(String id, int number) {
     return Samples.fact(id, number, "A factual contention " + id + " (a placeholder).", new Anticipated(List.of(Identification.of(Samples.s("what " + id))), java.util.Optional.empty()));
+  }
+
+  private static FactualContention fact(String id, int number, String... topics) {
+    return new FactualContention(new FactId(id), number, Samples.s("A factual contention " + id + " (a placeholder)."),
+        new Anticipated(List.of(Identification.of(Samples.s("what " + id))), java.util.Optional.empty()), Set.of(topics));
   }
 
   private static Denial denial(String id) {
@@ -108,6 +115,20 @@ class BodyTest {
   void denialsThatAreNotListedAreNotCheckedForIds() {
     assertDoesNotThrow(() -> body(List.of(), List.of(), new Denials.None(), List.of()));
     assertDoesNotThrow(() -> body(List.of(), List.of(), new Denials.NoneStated(Samples.s("The paper denies nothing (a placeholder).")), List.of()));
+  }
+
+  @Test
+  void factsOnTopicsAreTheIdsOfTheFactsThatCarryAnyOfTheTopicsAndNoTopicSelectsAFactThatHasNone() {
+    Body b = body(List.of(), List.of(fact("F1", 1, "restraint"), fact("F2", 2, "disclosure", "record"), fact("F3", 3)), new Denials.None(), List.of());
+    assertEquals(Set.of(new FactId("F1")), b.factsOnTopics(Set.of("restraint")));
+    assertEquals(Set.of(new FactId("F2")), b.factsOnTopics(Set.of("record", "nothing")));
+    assertEquals(Set.of(new FactId("F1"), new FactId("F2")), b.factsOnTopics(Set.of("restraint", "disclosure")));
+    assertEquals(Set.of(new FactId("F1"), new FactId("F2")), b.factsOnTopics(Set.of("restraint", "disclosure", "record")), "a fact that carries two of the topics is in once");
+    assertEquals(Set.of(), b.factsOnTopics(Set.of("nothing")));
+    assertEquals(Set.of(), b.factsOnTopics(Set.of()));
+    assertEquals(Set.of(), body(List.of(), List.of(), new Denials.None(), List.of()).factsOnTopics(Set.of("restraint")));
+    assertThrows(NullPointerException.class, () -> b.factsOnTopics(null));
+    assertThrows(UnsupportedOperationException.class, () -> b.factsOnTopics(Set.of("restraint")).clear());
   }
 
   @Test

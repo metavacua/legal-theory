@@ -57,7 +57,7 @@ class SchemaViewsTest {
       new Scenario("v_existing_law_without_authority", "an existing-law warrant loses its authorities",
           "DELETE FROM warrant_authority WHERE warrant_id = (SELECT id FROM warrant WHERE legal_contention_id = 'U1-L1' AND kind = 'EXISTING_LAW')"),
       new Scenario("v_unsupported_fact", "a factual contention is added with neither evidence nor identification",
-          "INSERT INTO factual_contention (id, paper_id, seq, topic, text) VALUES ('U1-F4', 'U1', 4, '', 'A bare assertion.')"),
+          "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-F4', 'U1', 4, 'A bare assertion.')"),
       new Scenario("v_unsupported_fact", "an identified contention loses its identification",
           "DELETE FROM identification WHERE fact_id = 'U1-F3'"),
       new Scenario("v_source_disagreement", "two identifications of one contention name different sources",
@@ -112,7 +112,7 @@ class SchemaViewsTest {
       new Scenario("-", "a contention with a warrant and a contention with evidence are added",
           "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('N1-L1', 'N1', 1, 'CLAIM', NULL, 'A claim.')",
           "INSERT INTO warrant (legal_contention_id, kind, mode, argument) VALUES ('N1-L1', 'ARGUMENT', 'EXTEND', 'an argument')",
-          "INSERT INTO factual_contention (id, paper_id, seq, topic, text) VALUES ('N1-F1', 'N1', 1, 'a topic', 'A fact.')",
+          "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('N1-F1', 'N1', 1, 'A fact.')",
           "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('N1-F1', 'EV-PF1', NULL)"),
       new Scenario("-", "a paper becomes verified together with its affidavit",
           "UPDATE paper SET verification = 'VERIFIED' WHERE id = 'N1'",
@@ -123,7 +123,7 @@ class SchemaViewsTest {
       new Scenario("-", "a paper changes category within the scope of the rule",
           "UPDATE paper SET category = 'PLEADING' WHERE id = 'N1'"),
       new Scenario("-", "a topic is written",
-          "UPDATE factual_contention SET topic = 'restraint' WHERE id = 'U1-F1'"));
+          "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F3', 'a further topic')"));
 
   private static List<String> reporting(TestStore store) throws SQLException {
     return store.violatingViews();

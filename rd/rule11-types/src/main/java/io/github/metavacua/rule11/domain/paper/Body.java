@@ -6,10 +6,12 @@ import static io.github.metavacua.rule11.rule.ProvisionId.B_2_CONTENTIONS;
 import static io.github.metavacua.rule11.rule.ProvisionId.B_3_CONTENTIONS;
 import static io.github.metavacua.rule11.rule.ProvisionId.B_4_DENIALS;
 
+import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Objects;
 import java.util.Set;
+import java.util.stream.Collectors;
 
 import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.DenialId;
@@ -60,5 +62,14 @@ public record Body(PurposeStatement purpose, List<LegalContention> legal, List<F
       if (!legalIds.contains(l.legal())) throw new IllegalArgumentException("a link refers to the legal contention " + l.legal() + ", which the paper does not have");
       if (!factIds.contains(l.fact())) throw new IllegalArgumentException("a link refers to the factual contention " + l.fact() + ", which the paper does not have");
     }
+  }
+
+  /**
+   * The ids of the factual contentions that carry any of these topics: what a selection of the paper (an essay on demand) is made from. A contention that has
+   * no topic carries none, so no topic selects it. It is a function of the body and of the topics, and of nothing else: it asks no store.
+   */
+  public Set<FactId> factsOnTopics(Set<String> topics) {
+    Objects.requireNonNull(topics, "topics");
+    return facts.stream().filter(f -> !Collections.disjoint(f.topics(), topics)).map(FactualContention::id).collect(Collectors.toUnmodifiableSet());
   }
 }

@@ -52,9 +52,10 @@ class PaperToRowsTest {
   }
 
   @Test
-  void theTopicsAreWrittenEmpty() {
+  void theTopicsOfAContentionAreRowsOfTheirOwnInAFixedOrderAndAContentionWithNoneHasNoRow() {
     PaperRows rows = toRows.paper(PersistenceFixtures.unsigned("WN"));
-    assertEquals(Set.of(""), Set.copyOf(rows.facts().stream().map(FactualContentionRow::topic).toList()));
+    assertEquals(List.of(new FactTopicRow("WN-F1", "restraint"), new FactTopicRow("WN-F2", "disclosure"), new FactTopicRow("WN-F2", "evidence")), rows.factTopics());
+    assertEquals(List.of(), toRows.paper(PersistenceFixtures.smallest("WM")).factTopics());
   }
 
   @Test

@@ -12,7 +12,7 @@ import java.util.Optional;
 public record PaperRows(PaperRow paper, List<SignerRow> signers, Optional<SignatureRow> signature, Optional<AffidavitRow> affidavit,
                         List<AuthorityRow> authorities, List<EvidenceRow> evidence,
                         List<LegalContentionRow> legal, List<WarrantRow> warrants, List<WarrantAuthorityRow> warrantAuthorities,
-                        List<FactualContentionRow> facts, List<FactEvidenceRow> factEvidence, List<IdentificationRow> identifications,
+                        List<FactualContentionRow> facts, List<FactTopicRow> factTopics, List<FactEvidenceRow> factEvidence, List<IdentificationRow> identifications,
                         List<SupportsEdgeRow> edges,
                         List<DenialRow> denials, List<DenialEvidenceRow> denialEvidence, List<DenialIdentificationRow> denialIdentifications) {
 
@@ -34,6 +34,8 @@ public record PaperRows(PaperRow paper, List<SignerRow> signers, Optional<Signat
     warrantAuthorities = List.copyOf(warrantAuthorities);
     Objects.requireNonNull(facts, "facts");
     facts = List.copyOf(facts);
+    Objects.requireNonNull(factTopics, "factTopics");
+    factTopics = List.copyOf(factTopics);
     Objects.requireNonNull(factEvidence, "factEvidence");
     factEvidence = List.copyOf(factEvidence);
     Objects.requireNonNull(identifications, "identifications");

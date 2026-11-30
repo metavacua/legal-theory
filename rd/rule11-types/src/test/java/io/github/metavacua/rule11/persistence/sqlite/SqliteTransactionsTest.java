@@ -14,7 +14,6 @@ import java.util.Set;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
-import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
@@ -182,27 +181,7 @@ class SqliteTransactionsTest {
     assertEquals(Set.of(), source.stillOpen());
   }
 
-  // ------------------------------------------------------------------------------------------------ the topics, and a connection that is refused
-
-  @Test
-  void aSelectionOfFactsByTopicIsOneStatementAndClosesEverythingWhetherItWorksOrNot() {
-    TestStore store = TestStore.in(dir);
-    store.repository().save(PersistenceFixtures.unsigned("TI"));
-    RecordingDataSource source = new RecordingDataSource(store.url(), false);
-    assertEquals(Set.<FactId>of(), over(source).factsOnTopics(new PaperId("TI"), Set.of("nothing")));
-    List<String> events = source.events();
-    assertEquals(1, events.stream().filter(e -> e.startsWith("prepare ")).count(), events.toString());
-    assertEquals(Set.of(), source.stillOpen());
-
-    RecordingDataSource nothingAsked = new RecordingDataSource(store.url(), false);
-    assertEquals(Set.<FactId>of(), over(nothingAsked).factsOnTopics(new PaperId("TI"), Set.of("")));
-    assertEquals(0, nothingAsked.events().stream().filter(e -> e.startsWith("prepare ")).count(), "asked for no topic, the store is asked nothing");
-    assertEquals(Set.of(), nothingAsked.stillOpen());
-
-    RecordingDataSource without = new RecordingDataSource("jdbc:sqlite:" + dir.resolve("empty.sqlite"), false);
-    assertThrows(PaperStoreException.class, () -> over(without).factsOnTopics(new PaperId("TI"), Set.of("nothing")));
-    assertEquals(Set.of(), without.stillOpen());
-  }
+  // ------------------------------------------------------------------------------------------------ a connection that is refused
 
   @Test
   void aConnectionThatIsRefusedBecauseItCannotEnforceForeignKeysIsClosed() {

@@ -2,10 +2,12 @@ package io.github.metavacua.rule11.domain.factual;
 
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
+import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
 import java.util.Set;
@@ -41,6 +43,24 @@ class FactualTest {
   @TestFactory
   Stream<DynamicTest> anyNumberFromOneUpIsAccepted() {
     return Stream.of(1, 2, Integer.MAX_VALUE).map(n -> dynamicTest("number " + n, () -> assertEquals(n, assertDoesNotThrow(() -> contention(n)).number())));
+  }
+
+  @Test
+  void aFactualContentionHasTopicsOfItsOwnThatAreCopiedAndNeverBlank() {
+    FactualContention plain = contention(1);
+    assertEquals(Set.of(), plain.topics());
+    assertEquals(plain, new FactualContention(plain.id(), 1, plain.text(), plain.support(), Set.of()), "the constructor without topics is the one with none");
+
+    Set<String> given = new HashSet<>(Set.of("restraint", "disclosure"));
+    FactualContention on = new FactualContention(plain.id(), 1, plain.text(), plain.support(), given);
+    given.add("record");
+    assertEquals(Set.of("restraint", "disclosure"), on.topics(), "the topics are copied");
+    assertThrows(UnsupportedOperationException.class, () -> on.topics().add("record"));
+
+    assertThrows(NullPointerException.class, () -> new FactualContention(plain.id(), 1, plain.text(), plain.support(), null));
+    for (String blank : List.of("", " ", " \t\n", " "))
+      assertThrows(IllegalArgumentException.class, () -> new FactualContention(plain.id(), 1, plain.text(), plain.support(), Set.of(blank)), "topic '" + blank + "'");
+    assertNotEquals(plain, on, "the topics are part of what a contention is");
   }
 
   @Test

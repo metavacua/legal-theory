@@ -29,8 +29,9 @@ final class Templates {
     alternate("legal_contention", "id", "'N1-L2'", "seq", "2");
     add("warrant", "legal_contention_id", "'U1-L1'", "kind", "'ARGUMENT'", "mode", "'EXTEND'", "argument", "'an argument'");
     add("warrant_authority", "warrant_id", "(SELECT id FROM warrant WHERE legal_contention_id = 'U1-L2')", "authority_id", "'AU-PF1'");
-    add("factual_contention", "id", "'N1-F1'", "paper_id", "'N1'", "seq", "1", "topic", "''", "text", "'a contention'");
+    add("factual_contention", "id", "'N1-F1'", "paper_id", "'N1'", "seq", "1", "text", "'a contention'");
     alternate("factual_contention", "id", "'N1-F2'", "seq", "2");
+    add("fact_topic", "fact_id", "'U1-F3'", "topic", "'a topic'");
     add("fact_evidence", "fact_id", "'U1-F3'", "evidence_id", "'EV-PF1'", "derivation", "NULL");
     add("identification", "fact_id", "'U1-F3'", "what", "'a thing'", "why_likely", "'a reason'", "plan", "'a plan'", "source_ref", "NULL", "source_href", "NULL");
     add("supports_edge", "legal_id", "'U1-L2'", "fact_id", "'U1-F1'", "basis", "'PROPOSED'");

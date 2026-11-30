@@ -122,9 +122,13 @@ CREATE TABLE factual_contention (                            -- [b.3.contentions
   id       TEXT NOT NULL PRIMARY KEY CHECK (id GLOB '[A-Za-z0-9]*' AND id NOT GLOB '*[^A-Za-z0-9._-]*'),
   paper_id TEXT NOT NULL REFERENCES paper (id),
   seq      INTEGER NOT NULL CHECK (typeof(seq) = 'integer' AND seq >= 1),
-  topic    TEXT NOT NULL DEFAULT '',                           -- not in the model: it labels a contention for selection (PaperRepository.factsOnTopics)
   text     TEXT NOT NULL CHECK (length(trim(text)) > 0),
   UNIQUE (paper_id, seq)
+);
+CREATE TABLE fact_topic (                                    -- a topic that a factual contention carries, by which a selection of the paper is made (FactualContention.topics); the rule does not have them
+  fact_id TEXT NOT NULL REFERENCES factual_contention (id),
+  topic   TEXT NOT NULL CHECK (length(trim(topic)) > 0),
+  PRIMARY KEY (fact_id, topic)
 );
 CREATE TABLE fact_evidence (                                 -- Evidenced: at least one row per supported contention (see views)
   fact_id     TEXT NOT NULL REFERENCES factual_contention (id),

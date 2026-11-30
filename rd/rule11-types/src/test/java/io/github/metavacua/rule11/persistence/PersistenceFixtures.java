@@ -3,6 +3,7 @@ package io.github.metavacua.rule11.persistence;
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 
 import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
 import io.github.metavacua.rule11.domain.denial.Denial;
@@ -52,7 +53,7 @@ import io.github.metavacua.rule11.shared.Statement;
 
 /**
  * Papers for the persistence tests, which are not any real matter: every text says that it is a fixture. They use what the shared {@code Fixtures} do not:
- * links of all three bases, a statement of no denials, every other value of the vocabularies, a locator, a derivation, a copy held in the repository. A paper
+ * links of all three bases, a statement of no denials, every other value of the vocabularies, a locator, a derivation, topics, a copy held in the repository. A paper
  * made by {@link #unsigned(String)} gives every row an id that starts with the paper's id, so that several papers can be in one database. The authorities and
  * the items of evidence have the same ids in every paper, as the store shares them.
  */
@@ -135,11 +136,11 @@ public final class PersistenceFixtures {
         List.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law in the fixture court"), List.of())));
     FactualContention f1 = new FactualContention(new FactId(id + "-F1"), 1, s("The first fixture fact has evidence."),
         new Evidenced(List.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.of(s("SELECT 1 (a placeholder query)")))),
-            List.of(new Identification(s("the fixture transcript"), Optional.of(s("the witness is available")), Optional.empty()))));
+            List.of(new Identification(s("the fixture transcript"), Optional.of(s("the witness is available")), Optional.empty()))), Set.of("restraint"));
     FactualContention f2 = new FactualContention(new FactId(id + "-F2"), 2, s("The second fixture fact is identified."),
         new Anticipated(List.of(
             new Identification(s("the fixture report"), Optional.of(s("an expert is retained")), Optional.of(s("a report is requested"))),
-            Identification.of(s("the fixture log"))), Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))));
+            Identification.of(s("the fixture log"))), Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))), Set.of("disclosure", "evidence"));
     FactualContention f3 = new FactualContention(new FactId(id + "-F3"), 3, s("The third fixture fact is identified, with no source."),
         new Anticipated(List.of(Identification.of(s("the third fixture identification"))), Optional.empty()));
     List<SupportsLink> links = List.of(new SupportsLink(l1.id(), f1.id(), LinkBasis.SHARED_SOURCE), new SupportsLink(l1.id(), f2.id(), LinkBasis.AUTHOR_STATED),

@@ -5,12 +5,9 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
-import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
-import java.util.Set;
 
-import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.persistence.row.AffidavitRow;
 import io.github.metavacua.rule11.persistence.row.AuthorityRow;
@@ -20,6 +17,7 @@ import io.github.metavacua.rule11.persistence.row.DenialIdentificationRow;
 import io.github.metavacua.rule11.persistence.row.DenialRow;
 import io.github.metavacua.rule11.persistence.row.EvidenceRow;
 import io.github.metavacua.rule11.persistence.row.FactEvidenceRow;
+import io.github.metavacua.rule11.persistence.row.FactTopicRow;
 import io.github.metavacua.rule11.persistence.row.FactualContentionRow;
 import io.github.metavacua.rule11.persistence.row.IdentificationRow;
 import io.github.metavacua.rule11.persistence.row.LegalContentionRow;
@@ -54,7 +52,8 @@ final class SelectRows {
   private static final String AUTHORITIES = "SELECT id, kind, citation, url FROM authority WHERE id IN ("
       + "SELECT a.authority_id FROM warrant_authority a JOIN warrant w ON w.id = a.warrant_id JOIN legal_contention c ON c.id = w.legal_contention_id "
       + "WHERE c.paper_id = ?) ORDER BY id";
-  private static final String FACTS = "SELECT id, paper_id, seq, topic, text FROM factual_contention WHERE paper_id = ? ORDER BY rowid";
+  private static final String FACTS = "SELECT id, paper_id, seq, text FROM factual_contention WHERE paper_id = ? ORDER BY rowid";
+  private static final String FACT_TOPICS = "SELECT t.fact_id, t.topic FROM fact_topic t JOIN factual_contention f ON f.id = t.fact_id WHERE f.paper_id = ? ORDER BY t.rowid";
   private static final String FACT_EVIDENCE = "SELECT e.fact_id, e.evidence_id, e.derivation FROM fact_evidence e "
       + "JOIN factual_contention f ON f.id = e.fact_id WHERE f.paper_id = ? ORDER BY e.rowid";
   private static final String IDENTIFICATIONS = "SELECT i.id, i.fact_id, i.what, i.why_likely, i.plan, i.source_ref, i.source_href FROM identification i "
@@ -78,9 +77,6 @@ final class SelectRows {
   private static final String STORED_EXCLUDED = "SELECT regime_id, category FROM regime_excluded_category WHERE regime_id = ? ORDER BY category";
   private static final String STORED_AUTHORITY = "SELECT id, kind, citation, url FROM authority WHERE id = ?";
   private static final String STORED_EVIDENCE = "SELECT id, kind, description, source, locator, retrieved, sha256, held_in_repository FROM evidence WHERE id = ?";
-
-  // the contentions of a paper that have a topic, with it: a selection by topic reads nothing else of them, and the topics asked for are not part of the statement
-  private static final String TOPICS = "SELECT id, topic FROM factual_contention WHERE paper_id = ? AND topic <> ''";
 
   /** Reads the row that a result set is on into its record. */
   @FunctionalInterface
@@ -111,25 +107,13 @@ final class SelectRows {
         list(WarrantRow.class, WARRANTS, SelectRows::warrantRow, paper),
         list(WarrantAuthorityRow.class, WARRANT_AUTHORITIES, SelectRows::warrantAuthorityRow, paper),
         list(FactualContentionRow.class, FACTS, SelectRows::factRow, paper),
+        list(FactTopicRow.class, FACT_TOPICS, SelectRows::factTopicRow, paper),
         list(FactEvidenceRow.class, FACT_EVIDENCE, SelectRows::factEvidenceRow, paper),
         list(IdentificationRow.class, IDENTIFICATIONS, SelectRows::identificationRow, paper),
         list(SupportsEdgeRow.class, EDGES, SelectRows::edgeRow, paper, paper),
         list(DenialRow.class, DENIALS, SelectRows::denialRow, paper),
         list(DenialEvidenceRow.class, DENIAL_EVIDENCE, SelectRows::denialEvidenceRow, paper),
         list(DenialIdentificationRow.class, DENIAL_IDENTIFICATIONS, SelectRows::denialIdentificationRow, paper)));
-  }
-
-  /** The ids of the factual contentions of the paper that carry any of the topics. A contention without a topic carries none, so the empty topic names nothing. */
-  Set<FactId> factsOnTopics(PaperId id, Set<String> topics) throws SQLException {
-    if (topics.stream().allMatch(String::isEmpty)) return Set.of();   // no topic is asked for, so there is nothing to ask the store
-    Set<FactId> found = new HashSet<>();
-    try (PreparedStatement statement = connection.prepareStatement(TOPICS)) {
-      statement.setString(1, id.value());
-      try (ResultSet result = statement.executeQuery()) {
-        while (result.next()) if (topics.contains(result.getString("topic"))) found.add(new FactId(result.getString("id")));
-      }
-    }
-    return Set.copyOf(found);
   }
 
   // ------------------------------------------------------------------------------------------------ what the store holds under an id
@@ -235,7 +219,11 @@ final class SelectRows {
   }
 
   private static FactualContentionRow factRow(ResultSet r) throws SQLException {
-    return new FactualContentionRow(r.getString("id"), r.getString("paper_id"), r.getInt("seq"), r.getString("topic"), r.getString("text"));
+    return new FactualContentionRow(r.getString("id"), r.getString("paper_id"), r.getInt("seq"), r.getString("text"));
+  }
+
+  private static FactTopicRow factTopicRow(ResultSet r) throws SQLException {
+    return new FactTopicRow(r.getString("fact_id"), r.getString("topic"));
   }
 
   private static FactEvidenceRow factEvidenceRow(ResultSet r) throws SQLException {

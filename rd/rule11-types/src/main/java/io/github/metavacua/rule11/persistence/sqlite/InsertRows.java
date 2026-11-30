@@ -17,6 +17,7 @@ import io.github.metavacua.rule11.persistence.row.DenialIdentificationRow;
 import io.github.metavacua.rule11.persistence.row.DenialRow;
 import io.github.metavacua.rule11.persistence.row.EvidenceRow;
 import io.github.metavacua.rule11.persistence.row.FactEvidenceRow;
+import io.github.metavacua.rule11.persistence.row.FactTopicRow;
 import io.github.metavacua.rule11.persistence.row.FactualContentionRow;
 import io.github.metavacua.rule11.persistence.row.IdentificationRow;
 import io.github.metavacua.rule11.persistence.row.LegalContentionRow;
@@ -65,6 +66,7 @@ final class InsertRows {
     warrants(rows.warrants(), rows.warrantAuthorities());
 
     facts(rows.facts());
+    factTopics(rows.factTopics());
     factEvidence(rows.factEvidence());
     identifications(rows.identifications());
     edges(rows.edges());
@@ -238,13 +240,22 @@ final class InsertRows {
   }
 
   private void facts(List<FactualContentionRow> rows) throws SQLException {
-    try (PreparedStatement statement = connection.prepareStatement("INSERT INTO factual_contention (id, paper_id, seq, topic, text) VALUES (?, ?, ?, ?, ?)")) {
+    try (PreparedStatement statement = connection.prepareStatement("INSERT INTO factual_contention (id, paper_id, seq, text) VALUES (?, ?, ?, ?)")) {
       for (FactualContentionRow row : rows) {
         statement.setString(1, row.id());
         statement.setString(2, row.paperId());
         statement.setInt(3, row.seq());
-        statement.setString(4, row.topic());
-        statement.setString(5, row.text());
+        statement.setString(4, row.text());
+        statement.executeUpdate();
+      }
+    }
+  }
+
+  private void factTopics(List<FactTopicRow> rows) throws SQLException {
+    try (PreparedStatement statement = connection.prepareStatement("INSERT INTO fact_topic (fact_id, topic) VALUES (?, ?)")) {
+      for (FactTopicRow row : rows) {
+        statement.setString(1, row.factId());
+        statement.setString(2, row.topic());
         statement.executeUpdate();
       }
     }

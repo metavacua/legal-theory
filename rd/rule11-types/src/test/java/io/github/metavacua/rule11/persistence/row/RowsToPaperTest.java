@@ -10,6 +10,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
 import java.util.function.Consumer;
 
 import org.junit.jupiter.api.Test;
@@ -89,10 +90,20 @@ class RowsToPaperTest {
   }
 
   @Test
-  void theTopicsAreNotInTheModelYetAndAreIgnored() {
+  void theTopicRowsOfAContentionAreItsTopics() {
     RowsEdit edit = unsigned();
-    change(edit.facts, 0, row -> with(row, "topic", "restraint"));
-    assertEquals(PersistenceFixtures.unsigned("RA"), toPaper.paper(edit.rows()));
+    assertEquals(List.of("restraint", "disclosure", "evidence"), edit.factTopics.stream().map(FactTopicRow::topic).toList());
+    edit.factTopics.add(new FactTopicRow("RA-F3", "a third subject"));
+    Paper<? extends Regime> loaded = toPaper.paper(edit.rows());
+    assertEquals(Set.of("restraint"), loaded.body().facts().get(0).topics());
+    assertEquals(Set.of("disclosure", "evidence"), loaded.body().facts().get(1).topics());
+    assertEquals(Set.of("a third subject"), loaded.body().facts().get(2).topics());
+  }
+
+  @Test
+  void aTopicThatSaysNothingIsRefusedAtTheContentionThatHasIt() {
+    refusedUnsigned(e -> change(e.factTopics, 0, r -> with(r, "topic", "  ")), "factual contention RA-F1");
+    refusedUnsigned(e -> change(e.factTopics, 0, r -> with(r, "topic", "")), "a topic must not be blank");
   }
 
   // ------------------------------------------------------------------------------------------------ what is absent is absent

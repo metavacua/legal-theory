@@ -231,6 +231,7 @@ class SchemaConstraintsTest {
       Defect.of("warrant", "kind", "'EXISTING_LAW'", "mode", "NULL"),                  // existing law with an argument
       Defect.of("factual_contention", "id", "'a b'"),
       Defect.of("factual_contention", "seq", "0"), Defect.of("factual_contention", "seq", "'abc'"), Defect.of("factual_contention", "text", BLANK),
+      Defect.of("fact_topic", "topic", BLANK), Defect.of("fact_topic", "topic", "''"),
       Defect.of("fact_evidence", "derivation", "'  '"),
       Defect.of("identification", "what", BLANK), Defect.of("identification", "why_likely", BLANK), Defect.of("identification", "plan", BLANK),
       Defect.of("identification", "source_ref", "'  '"), Defect.of("identification", "source_href", "'evidence/x.md'"),   // a link with no label
@@ -264,7 +265,7 @@ class SchemaConstraintsTest {
     Set<String> unknown = new LinkedHashSet<>(fired);
     unknown.removeAll(declared);
     assertEquals(Set.of(), unknown, "failures that name a CHECK constraint the DDL does not declare: the test reads the DDL or the message wrongly");
-    assertTrue(declared.size() >= 60, "the schema has sixty CHECK constraints; this test found " + declared.size());
+    assertTrue(declared.size() >= 61, "the schema has sixty-one CHECK constraints; this test found " + declared.size());
   }
 
   // ------------------------------------------------------------------------------------------------ triggers

@@ -1,9 +1,7 @@
 package io.github.metavacua.rule11.domain.paper;
 
 import java.util.Optional;
-import java.util.Set;
 
-import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.regime.Regime;
 
 /**
@@ -26,9 +24,6 @@ public interface PaperRepository {
    * @throws RuntimeException if the store could not be read
    */
   Optional<Paper<? extends Regime>> find(PaperId id);
-
-  /** The ids of the factual contentions of a paper that carry any of the given topics. Topics label contentions for selection; the rule does not have them. */
-  Set<FactId> factsOnTopics(PaperId id, Set<String> topics);
 
   /**
    * Stores a paper in the state it is in, the whole aggregate in one transaction: all of it is stored or none of it. A paper that is stored can be found
