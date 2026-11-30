@@ -15,7 +15,6 @@ import io.github.metavacua.rule11.rule.Disposition;
 import io.github.metavacua.rule11.rule.Outline;
 import io.github.metavacua.rule11.rule.OutlineRow;
 import io.github.metavacua.rule11.rule.RuleText;
-import io.github.metavacua.rule11.shared.XmlChars;
 
 /**
  * {@link RuleWords} is the only way a document can speak in the rule's own words. Each constant must be a verbatim fragment, whole words, of the phrase
@@ -51,7 +50,6 @@ class RuleWordsTest {
   void theFragmentIsAlreadyInTheNormalFormItIsComparedIn(RuleWords words) {
     String fragment = words.fragment();
     assertEquals(RuleText.normaliseKeepingCase(fragment), fragment, "no stray white space, typographic quote or dash, in " + words);
-    assertEquals(fragment, XmlChars.requireLegal(fragment));
   }
 
   @ParameterizedTest

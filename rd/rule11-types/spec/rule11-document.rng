@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<grammar xmlns="http://relaxng.org/ns/structure/1.0" ns="http://www.w3.org/1999/xhtml" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
+<?xml version="1.0" encoding="UTF-8"?><grammar xmlns="http://relaxng.org/ns/structure/1.0" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes" ns="http://www.w3.org/1999/xhtml">
   <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">Generated from the Java types of the document by StructureExporter, by reflection (test scope). Do not edit: run mvn -Dtest=StructureExportTest -Drule11.update=true test to regenerate it. The XHTML it describes is specified in spec/xhtml-format.md.</documentation>
   <start>
     <ref name="html"/>

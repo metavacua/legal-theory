@@ -95,11 +95,11 @@ class SpansTest {
   }
 
   @Test
-  void aDatumsTextIsNotBlankAndIsWritableAsXml() {
+  void aDatumsTextIsNotBlankAndIsKeptWhateverItHolds() {
     assertThrows(IllegalArgumentException.class, () -> Datum.of("", ORIGIN));
     assertThrows(IllegalArgumentException.class, () -> Datum.of("   ", ORIGIN));
-    assertThrows(IllegalArgumentException.class, () -> Datum.of("a\u0001b", ORIGIN));
-    assertThrows(IllegalArgumentException.class, () -> Datum.of("a\uD800b", ORIGIN));
+    assertEquals("a\u0001b", Datum.of("a\u0001b", ORIGIN).text(), "whether a format can write a control character is for the format");
+    assertEquals("a\uD800b", Datum.of("a\uD800b", ORIGIN).text());
     assertThrows(NullPointerException.class, () -> Datum.of(null, ORIGIN));
     assertThrows(NullPointerException.class, () -> Datum.of("x", null));
     assertThrows(NullPointerException.class, () -> new Datum("x", ORIGIN, null));

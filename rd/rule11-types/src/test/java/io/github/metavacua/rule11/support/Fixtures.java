@@ -101,11 +101,22 @@ public final class Fixtures {
   }
 
   /** A paper with nothing under (b)(2), (b)(3) and (b)(4): the smallest paper there is. */
-  public static UnsignedPaper<Frcp11> smallest() {
-    Body body = new Body(new PurposeStatement(s("This paper is a test fixture.")), List.of(), List.of(), new Denials.None(), List.of(), new NotRequired());
+  public static UnsignedPaper<Frcp11> smallest() { return withPurpose("This paper is a test fixture."); }
+
+  /** The smallest paper, with this text, whatever characters it holds, as its purpose. */
+  public static UnsignedPaper<Frcp11> withPurpose(String purpose) {
+    Body body = new Body(new PurposeStatement(s(purpose)), List.of(), List.of(), new Denials.None(), List.of(), new NotRequired());
     Header header = new Header(new PaperId("FX0"), PaperCategory.OTHER_PAPER, s("The smallest fixture"), new Court("The fixture court (a placeholder)"),
         s("Example v. Example (a placeholder)"), s("An unrepresented fixture (a placeholder)"), LocalDate.of(2000, 1, 1));
     return UnsignedPaper.draft(new Frcp11(), header, body);
+  }
+
+  /** The smallest paper, with one factual contention whose one item of evidence is at this source, whatever characters it holds: the link of a datum. */
+  public static UnsignedPaper<Frcp11> withEvidenceAt(String source) {
+    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-FX3"), EvidenceKind.WEB_PAGE, s("the fixture item"), source, "", Optional.empty(), Optional.empty(), false);
+    FactualContention fact = new FactualContention(new FactId("FX-F4"), 1, s("The fixture fact is a fact that exists only to be typed."), new Evidenced(List.of(EvidenceLink.of(item)), List.of()));
+    Body body = new Body(new PurposeStatement(s("This paper is a test fixture.")), List.of(), List.of(fact), new Denials.None(), List.of(), new NotRequired());
+    return UnsignedPaper.draft(new Frcp11(), smallest().header(), body);
   }
 
   /** The two placeholder signers: an attorney of record and an unrepresented party. */

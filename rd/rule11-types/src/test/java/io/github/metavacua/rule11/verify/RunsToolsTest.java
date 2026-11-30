@@ -13,6 +13,10 @@ import java.util.List;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
+import io.github.metavacua.rule11.compose.Rule11Composer;
+import io.github.metavacua.rule11.render.XhtmlRenderer;
+import io.github.metavacua.rule11.support.Fixtures;
+
 /**
  * Runs the independent oracles on the control documents: the RELAX NG grammar generated from the Java types (read by lxml and by xmllint), the Schematron
  * and the Python assertions written from the text of the rule, and the mutation harness that shows each of them rejects what it should. A test fails if a
@@ -94,6 +98,29 @@ class RunsToolsTest {
     List<String> messages = r.output().lines().filter(l -> l.startsWith("  structure: ")).toList();
     assertTrue(messages.size() >= 2, "a document that says it is unsigned over the signature part of a signed paper has several violations:\n" + r.output());
     for (String m : messages) assertTrue(m.matches("  structure: Rule 11(\\([a-d0-9]+\\))* \\[[a-z0-9.A-Z]+\\] .*"), "a message begins with the provision it violates: " + m);
+  }
+
+  /**
+   * A signed paper whose purpose has a carriage return and a line feed, a tab and a lone carriage return, written by the XHTML renderer: the file keeps the
+   * carriage returns as character references, so that every parser reads the text that was signed. A file with a raw carriage return, which is what a writer
+   * that does not escape it gives, is read with a line feed instead, and the digest that the paper carries is not the digest of what is then read.
+   */
+  @Test
+  void theDigestOfAPurposeThatHasACarriageReturnIsRecomputedByThePythonOracleFromTheFileAndAFileThatLosesTheCarriageReturnIsRejected() throws Exception {
+    needPython();
+    Path directory = Path.of("target", "carriage-return-documents");
+    Files.createDirectories(directory);
+    var document = new Rule11Composer().compose(Fixtures.signed(Fixtures.withPurpose("line one\r\nline two\tend\rlast")));
+    String xhtml = new XhtmlRenderer().render(document);
+    assertTrue(xhtml.contains("line one&#13;\nline two\tend&#13;last"), xhtml);
+    Path kept = Files.writeString(directory.resolve("carriage-return-signed.xhtml"), xhtml);
+    Tool.Result accepted = tool.run(List.of("python3", "-I", "tools/structure_check.py", "--all", kept.toString()));
+    assertEquals(0, accepted.exit(), accepted.output());
+    assertTrue(accepted.output().contains("0 rejected"), accepted.output());
+    Path lost = Files.writeString(directory.resolve("carriage-return-lost.xhtml"), xhtml.replace("&#13;", "\r"));
+    Tool.Result rejected = tool.run(List.of("python3", "-I", "tools/structure_check.py", lost.toString()));
+    assertEquals(1, rejected.exit(), "a file that a parser reads without the carriage returns does not have the digest that was signed:\n" + rejected.output());
+    assertTrue(rejected.output().contains("digest"), rejected.output());
   }
 
   @Test

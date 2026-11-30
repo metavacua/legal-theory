@@ -29,7 +29,7 @@ class AknOutputTest {
     Files.writeString(dir.resolve("smallest.akn.xml"), akn.render(composer.compose(Fixtures.smallest())));
     Files.writeString(dir.resolve("certification-shape.akn.xml"), akn.render(composer.compose(AknPapers.certificationShape())));
     for (String name : List.of("fixture-unsigned", "fixture-signed", "smallest", "certification-shape")) {
-      assertTrue(Files.readString(dir.resolve(name + ".akn.xml")).startsWith("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<akomaNtoso xmlns="), name);
+      assertTrue(Files.readString(dir.resolve(name + ".akn.xml")).startsWith("<?xml version=\"1.0\" encoding=\"UTF-8\"?><akomaNtoso xmlns="), name);
     }
   }
 }

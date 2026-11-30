@@ -1,11 +1,13 @@
 package io.github.metavacua.rule11.verify;
 
 import java.lang.reflect.RecordComponent;
-import java.lang.reflect.Type;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
+
+import org.w3c.dom.Element;
+import org.w3c.dom.Node;
 
 import io.github.metavacua.rule11.document.Clause;
 import io.github.metavacua.rule11.document.Content;
@@ -18,8 +20,6 @@ import io.github.metavacua.rule11.document.RuleSpan;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Span;
-import io.github.metavacua.rule11.render.xml.XmlElement;
-import io.github.metavacua.rule11.render.xml.XmlNode;
 
 /**
  * The part of the grammar that is the same for every sentence and every heading: a sentence is clauses, a clause is spans, and a span is of one of the
@@ -28,6 +28,10 @@ import io.github.metavacua.rule11.render.xml.XmlNode;
  * does not read is how a record is named in XHTML, which {@code spec/xhtml-format.md} fixes: the record {@code RuleSpan} is the class "rule".
  */
 final class SpanGrammar {
+
+  private final RngPatterns rng;
+
+  SpanGrammar(RngPatterns rng) { this.rng = rng; }
 
   /** An identifier: letters, digits, '.', '_' and '-', starting with a letter or digit. The hyphen is escaped, as XML Schema's regular expressions require inside a class. */
   private static final String IDENTIFIER = "[A-Za-z0-9][A-Za-z0-9._\\-]*";
@@ -41,25 +45,25 @@ final class SpanGrammar {
   /** The definitions that every sentence and heading shares: {@code clause}, {@code span}, and the {@code origin} datatype. */
   List<RngDefine> defines() {
     List<RngDefine> out = new ArrayList<>();
-    out.add(new RngDefine("clause", RngPatterns.define("clause", RngPatterns.element("span", RngPatterns.attributeValue("data-level", "clause"),
-        repeated(componentMultiplicity(Clause.class, "spans"), RngPatterns.ref("span"))))));
-    out.add(new RngDefine("span", RngPatterns.define("span", RngPatterns.element("span", spanChoice()))));
-    out.add(new RngDefine("origin", RngPatterns.define("origin", RngPatterns.stringPattern(ORIGIN))));
+    out.add(new RngDefine("clause", rng.define("clause", rng.element("span", rng.attributeValue("data-level", "clause"),
+        repeated(componentMultiplicity(Clause.class, "spans"), rng.ref("span"))))));
+    out.add(new RngDefine("span", rng.define("span", rng.element("span", spanChoice()))));
+    out.add(new RngDefine("origin", rng.define("origin", rng.stringPattern(ORIGIN))));
     return out;
   }
 
   /** The content of a sentence: the clauses, with the multiplicity of {@code Sentence.clauses()}. */
-  XmlElement sentenceContent() {
+  Element sentenceContent() {
     try {
       Sentence.class.getMethod("clauses");   // the contract of Sentence.clauses() is one or more clauses; SentencesTest checks it for every kind of sentence
-      return repeated(Multiplicity.ONE_OR_MORE, RngPatterns.ref("clause"));
+      return repeated(Multiplicity.ONE_OR_MORE, rng.ref("clause"));
     } catch (NoSuchMethodException e) {
       throw new IllegalStateException("Sentence has no method clauses()", e);
     }
   }
 
   /** The content of a heading: the spans, with the multiplicity of the components of {@code Heading}. */
-  XmlElement headingContent() { return repeated(componentMultiplicity(Heading.class, "spans"), RngPatterns.ref("span")); }
+  Element headingContent() { return repeated(componentMultiplicity(Heading.class, "spans"), rng.ref("span")); }
 
   /** The classes of span that the grammar defines, in the order of the grammar. */
   List<String> classNames() { return permittedSpans().stream().map(SpanGrammar::className).toList(); }
@@ -69,12 +73,12 @@ final class SpanGrammar {
     throw new IllegalStateException(record.getSimpleName() + " has no component " + name);
   }
 
-  private static XmlElement repeated(Multiplicity m, XmlElement body) {
+  private Element repeated(Multiplicity m, Element body) {
     return switch (m) {
       case ONE -> body;
-      case OPTIONAL -> RngPatterns.wrap(RngTag.OPTIONAL, body);
-      case MANY -> RngPatterns.wrap(RngTag.ZERO_OR_MORE, body);
-      case ONE_OR_MORE -> RngPatterns.wrap(RngTag.ONE_OR_MORE, body);
+      case OPTIONAL -> rng.wrap("optional", body);
+      case MANY -> rng.wrap("zeroOrMore", body);
+      case ONE_OR_MORE -> rng.wrap("oneOrMore", body);
     };
   }
 
@@ -86,34 +90,34 @@ final class SpanGrammar {
     return permitted;
   }
 
-  private XmlElement spanChoice() {
-    List<XmlNode> alternatives = new ArrayList<>();
-    for (Class<?> span : permittedSpans()) alternatives.add(RngPatterns.group(pattern(span)));
-    return RngPatterns.choice(alternatives);
+  private Element spanChoice() {
+    List<Node> alternatives = new ArrayList<>();
+    for (Class<?> span : permittedSpans()) alternatives.add(rng.group(pattern(span)));
+    return rng.choice(alternatives);
   }
 
-  private List<XmlNode> pattern(Class<?> span) {
-    List<XmlNode> out = new ArrayList<>();
-    out.add(RngPatterns.attributeValue("class", className(span)));
+  private List<Node> pattern(Class<?> span) {
+    List<Node> out = new ArrayList<>();
+    out.add(rng.attributeValue("class", className(span)));
     if (span == RuleSpan.class) {
       out.add(ruleWords());
     } else if (span == Content.class) {
       out.add(originAttribute(Content.class));
-      out.add(RngPatterns.text());
+      out.add(rng.text());
     } else if (span == Datum.class) {
       out.add(originAttribute(Datum.class));
       for (RecordComponent rc : Datum.class.getRecordComponents()) {
         if (rc.getName().equals("link") && StructureExporter.outerMultiplicity(rc) == Multiplicity.OPTIONAL) {
-          out.add(RngPatterns.wrap(RngTag.OPTIONAL, RngPatterns.attribute("data-link", RngPatterns.text())));
+          out.add(rng.wrap("optional", rng.attribute("data-link", rng.text())));
         }
       }
-      out.add(RngPatterns.text());
+      out.add(rng.text());
     } else if (span == Numeral.class) {
-      out.add(RngPatterns.text());
+      out.add(rng.text());
     } else if (span == Punctuation.class) {
-      List<XmlNode> values = new ArrayList<>();
-      for (Punctuation p : Punctuation.values()) values.add(RngPatterns.value(p.text()));
-      out.add(RngPatterns.choice(values));
+      List<Node> values = new ArrayList<>();
+      for (Punctuation p : Punctuation.values()) values.add(rng.value(p.text()));
+      out.add(rng.choice(values));
     } else {
       throw new IllegalStateException("the XHTML format has no class of span for " + span.getName() + ": extend spec/xhtml-format.md and SpanGrammar");
     }
@@ -121,8 +125,8 @@ final class SpanGrammar {
   }
 
   /** A span with an origin names it in {@code data-origin}; its record says so by having a component of type {@link Origin}. */
-  private static XmlElement originAttribute(Class<?> span) {
-    for (RecordComponent rc : span.getRecordComponents()) if (rc.getType() == Origin.class) return RngPatterns.attribute("data-origin", RngPatterns.ref("origin"));
+  private Element originAttribute(Class<?> span) {
+    for (RecordComponent rc : span.getRecordComponents()) if (rc.getType() == Origin.class) return rng.attribute("data-origin", rng.ref("origin"));
     throw new IllegalStateException(span.getSimpleName() + " has no component of type Origin");
   }
 
@@ -130,16 +134,15 @@ final class SpanGrammar {
    * Each constant of {@link RuleWords} is a rule span with its own {@code data-words} (the constant's name), the {@code data-provision} of the provision
    * it comes from, and the words of its fragment, as they stand in the rule or with a capital letter: whichever the span carries.
    */
-  private static XmlElement ruleWords() {
-    List<XmlNode> constants = new ArrayList<>();
+  private Element ruleWords() {
+    List<Node> constants = new ArrayList<>();
     for (RuleWords w : RuleWords.values()) {
-      List<XmlNode> forms = new ArrayList<>();
-      forms.add(RngPatterns.value(w.fragment()));
-      if (!w.capitalised().equals(w.fragment())) forms.add(RngPatterns.value(w.capitalised()));
-      constants.add(RngPatterns.group(List.of(RngPatterns.attributeValue("data-words", w.name()), RngPatterns.attributeValue("data-provision", w.provision().id()),
-          RngPatterns.choice(forms))));
+      List<Node> forms = new ArrayList<>();
+      forms.add(rng.value(w.fragment()));
+      if (!w.capitalised().equals(w.fragment())) forms.add(rng.value(w.capitalised()));
+      constants.add(rng.group(List.of(rng.attributeValue("data-words", w.name()), rng.attributeValue("data-provision", w.provision().id()), rng.choice(forms))));
     }
-    return RngPatterns.choice(constants);
+    return rng.choice(constants);
   }
 
   /** The class of a span in XHTML: the simple name of its type without the suffix "Span", in lower case ({@code RuleSpan} is "rule"). */

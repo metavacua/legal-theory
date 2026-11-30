@@ -23,12 +23,11 @@ class StructureRulesTest {
       MainClasses.ROOT + ".document.Clauses");
 
   /**
-   * The stateless helpers that are namespaces of static methods, and why. {@code Checks} and {@code XmlChars} are the checks that value types share
-   * in their compact constructors; {@code Clauses} is the layout of clauses. Nothing else is a namespace.
+   * The stateless helpers that are namespaces of static methods, and why. {@code Checks} is the checks that value types share in their compact
+   * constructors; {@code Clauses} is the layout of clauses. Nothing else is a namespace.
    */
   private static final List<String> STATELESS_HELPERS = List.of(
       MainClasses.ROOT + ".shared.Checks",
-      MainClasses.ROOT + ".shared.XmlChars",
       MainClasses.ROOT + ".document.Clauses");
 
   private final ArchitectureRules rules = new ArchitectureRules(MainClasses.ROOT);

@@ -17,6 +17,8 @@ import java.util.List;
 import java.util.Optional;
 import java.util.Set;
 
+import javax.xml.XMLConstants;
+
 import org.junit.jupiter.api.Test;
 import org.w3c.dom.Document;
 import org.w3c.dom.Element;
@@ -41,7 +43,6 @@ import io.github.metavacua.rule11.document.representations.RepresentationsPart;
 import io.github.metavacua.rule11.document.signature.UnsignedPart;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
-import io.github.metavacua.rule11.render.xml.XmlElement;
 import io.github.metavacua.rule11.shared.Statement;
 import io.github.metavacua.rule11.support.Fixtures;
 
@@ -78,7 +79,7 @@ class AknRendererTest {
   void theNamespaceIsDeclaredOnTheRootAndOnNoOtherElement() {
     String xml = akn(Fixtures.signed(Fixtures.everyKind()));
     assertEquals(1, xml.split("xmlns", -1).length - 1);
-    assertTrue(xml.startsWith("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<akomaNtoso xmlns=\"" + AKN + "\">"), xml.substring(0, 120));
+    assertTrue(xml.startsWith("<?xml version=\"1.0\" encoding=\"UTF-8\"?><akomaNtoso xmlns=\"" + AKN + "\">"), xml.substring(0, 120));
   }
 
   @Test
@@ -96,22 +97,14 @@ class AknRendererTest {
 
   // ------------------------------------------------------------------------------------------------ the metadata
 
-  /** Whether two trees are the same: the same names, the same attributes in the same order, the same text. */
-  private static void assertSameTree(XmlElement expected, XmlElement actual, String where) {
-    assertEquals(expected.tag(), actual.tag(), where);
-    assertEquals(List.copyOf(expected.attributes().entrySet()), List.copyOf(actual.attributes().entrySet()), "attributes of " + where);
-    assertEquals(expected.children().size(), actual.children().size(), "children of " + where);
-    for (int i = 0; i < expected.children().size(); i++) {
-      var e = expected.children().get(i);
-      var a = actual.children().get(i);
-      if (e instanceof XmlElement ee && a instanceof XmlElement aa) assertSameTree(ee, aa, where + "/" + ee.tag().local());
-      else assertEquals(e, a, where);
-    }
+  /** Whether two trees are the same: the same names and namespaces, the same attributes, the same text, by the JDK's own comparison of nodes. */
+  private static void assertSameTree(Element expected, Element actual, String where) {
+    assertTrue(expected.isEqualNode(actual), () -> where + ": the trees differ.\nexpected: " + AknSupport.xml(expected) + "\nactual:   " + AknSupport.xml(actual));
   }
 
   @Test
   void theMetadataIsCarriedUnchanged() {
-    XmlElement carried = AknMeta.parse(akn(Fixtures.everyKind())).element();
+    Element carried = AknMeta.parse(akn(Fixtures.everyKind())).element();
     assertSameTree(AknMeta.parse(AknSupport.metaXml()).element(), carried, "meta");
   }
 
@@ -134,15 +127,20 @@ class AknRendererTest {
   }
 
   @Test
-  void elementsOfOtherNamespacesAreWrittenInTheirNamespacesAndReadBackAsTheyWere() {
-    String meta = "<meta xmlns=\"" + AKN + "\" xmlns:x=\"urn:example:x\"><proprietary source=\"#proponent\"><x:thing a=\"1\">text</x:thing><bare xmlns=\"\" b=\"2\"/></proprietary></meta>";
+  void elementsAndAttributesOfOtherNamespacesAreWrittenInTheirNamespacesAndReadBackAsTheyWere() {
+    String meta = "<meta xmlns=\"" + AKN + "\" xmlns:x=\"urn:example:x\"><proprietary source=\"#proponent\" x:flag=\"1\"><x:thing a=\"1\" xml:lang=\"fr\">text</x:thing><bare xmlns=\"\" b=\"2\"/></proprietary></meta>";
     AknRenderer other = new AknRenderer(meta, new AknOptions(new MatterRelativeLinks(AknSupport.MATTER_DIRECTORY)));
     String xml = other.render(document(Fixtures.smallest()));
-    assertTrue(xml.contains("<thing xmlns=\"urn:example:x\" a=\"1\">text</thing>"), xml);
-    assertTrue(xml.contains("<bare xmlns=\"\" b=\"2\"/>"), xml);
+    Document dom = AknSupport.parse(xml);
+    Element thing = (Element) dom.getElementsByTagNameNS("urn:example:x", "thing").item(0);
+    assertEquals("text", thing.getTextContent());
+    assertEquals("1", thing.getAttribute("a"));
+    assertEquals("fr", thing.getAttributeNS(XMLConstants.XML_NS_URI, "lang"));
+    Element bare = (Element) dom.getElementsByTagName("bare").item(0);
+    assertEquals(null, bare.getNamespaceURI(), "an element that is in no namespace is written in none: " + xml);
+    assertEquals("2", bare.getAttribute("b"));
+    assertEquals("1", ((Element) thing.getParentNode()).getAttributeNS("urn:example:x", "flag"), "an attribute of another namespace is written in it: " + xml);
     assertSameTree(AknMeta.parse(meta).element(), AknMeta.parse(xml).element(), "meta");
-    XmlElement proprietary = (XmlElement) AknMeta.parse(xml).element().children().get(0);
-    assertEquals(List.of("urn:example:x", ""), proprietary.children().stream().map(c -> ((XmlElement) c).tag().namespace()).toList());
   }
 
   @Test
@@ -423,6 +421,8 @@ class AknRendererTest {
         "Existing law: Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)."), sentenceTexts(byEId(dom, "FX-L1")));
   }
 
+  private static Element paragraphElement() { return AknSupport.parse("<paragraph xmlns=\"" + AKN + "\"/>").getDocumentElement(); }
+
   @Test
   void aParagraphOfAKindThatTheRendererDoesNotKnowIsRefusedRatherThanWrittenWithoutAMark() {
     Paragraph strange = new Paragraph() {
@@ -430,10 +430,10 @@ class AknRendererTest {
       @Override public Optional<Heading> heading() { return Optional.empty(); }
       @Override public List<? extends Sentence> sentences() { return List.of(); }
     };
-    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> renderer.kind(strange, XmlElement.of(AknTag.PARAGRAPH)));
+    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> renderer.kind(strange, paragraphElement()));
     assertTrue(e.getMessage().contains("no mapping"), e.getMessage());
     IdentityParagraph identity = composer.compose(Fixtures.smallest()).identity().paragraph();
-    IllegalArgumentException preface = assertThrows(IllegalArgumentException.class, () -> renderer.kind(identity, XmlElement.of(AknTag.PARAGRAPH)));
+    IllegalArgumentException preface = assertThrows(IllegalArgumentException.class, () -> renderer.kind(identity, paragraphElement()));
     assertTrue(preface.getMessage().contains("preface"), preface.getMessage());
   }
 
@@ -485,6 +485,55 @@ class AknRendererTest {
     assertTrue(sentenceTexts(paragraph).get(0).contains("😀"));
     assertEquals(List.of("https://example.invalid/search?a=1&b=<2>&c=\"3\""), hrefs(paragraph));
     assertTrue(AknXsd.errors(renderer.render(d)).isEmpty());
+  }
+
+  @Test
+  void aCarriageReturnALineFeedAndATabInASentenceAndInAnHrefAreReadBackUnchanged() {
+    String purpose = "line one\r\nline two\tend\rlast\n";
+    String source = "https://example.invalid/a\r\nb\tc\rd\ne";
+    String xml = akn(Fixtures.withPurpose(purpose));
+    assertTrue(xml.contains("line one&#13;\nline two"), "the carriage return is a character reference, for a parser would read a raw one as a line feed: " + xml);
+    assertEquals(List.of(purpose), sentenceTexts(byEId(AknSupport.parse(xml), "b_1_1")));
+    assertEquals(List.of(source), hrefs(byEId(dom(Fixtures.withEvidenceAt(source)), "FX-F4")), "an attribute value keeps them too: a parser turns an unescaped one into a space");
+  }
+
+  @Test
+  void everyElementThatTheRendererWritesIsOneOfAClosedSetInTheAkomaNtosoNamespace() {
+    Set<String> names = Set.of("akomaNtoso", "doc", "preface", "mainBody", "part", "section", "subsection", "paragraph", "num", "heading", "content", "p", "docTitle", "docProponent",
+        "docDate", "ref");
+    for (Paper<Frcp11> paper : papers()) {
+      Document dom = dom(paper);
+      var all = dom.getElementsByTagNameNS("*", "*");
+      for (int i = 0; i < all.getLength(); i++) {
+        Element e = (Element) all.item(i);
+        boolean inMeta = false;
+        for (org.w3c.dom.Node n = e; n != null && !inMeta; n = n.getParentNode()) inMeta = n instanceof Element a && a.getLocalName().equals("meta");
+        if (inMeta) continue;
+        assertEquals(AKN, e.getNamespaceURI(), e.getLocalName());
+        assertTrue(names.contains(e.getLocalName()) || e.getLocalName().equals("meta"), e.getLocalName());
+      }
+    }
+  }
+
+  @Test
+  void theBlocksAreOnLinesOfTheirOwnIndentedByTwoSpacesAndNothingThatHoldsTextIsBroken() {
+    String xml = akn(Fixtures.signed(Fixtures.everyKind()));
+    List<String> lines = xml.lines().toList();
+    assertTrue(lines.get(0).startsWith("<?xml version=\"1.0\" encoding=\"UTF-8\"?><akomaNtoso xmlns=\""), lines.get(0));
+    assertEquals("  <doc name=\"rule-11-certification\">", lines.get(1));
+    assertEquals("    <meta>", lines.get(2));
+    assertEquals("      <identification source=\"#proponent\">", lines.get(3));
+    assertEquals("</akomaNtoso>", lines.get(lines.size() - 1));
+    for (String block : List.of("preface", "mainBody", "part", "section", "subsection", "paragraph", "content")) {
+      long starts = lines.stream().filter(l -> l.stripLeading().startsWith("<" + block + " ") || l.stripLeading().equals("<" + block + ">")).count();
+      long ends = lines.stream().filter(l -> l.stripLeading().equals("</" + block + ">")).count();
+      assertTrue(starts > 0, "the signed fixture has a " + block);
+      assertEquals(starts, ends, "every " + block + " starts on a line of its own and ends on one");
+    }
+    for (String line : lines) {
+      String tag = line.stripLeading();
+      if (tag.startsWith("<p>") || tag.startsWith("<num>") || tag.startsWith("<heading>")) assertTrue(tag.matches("<(p|num|heading)>.*</(p|num|heading)>"), "a sentence, a number and a heading are on one line: " + line);
+    }
   }
 
   // ------------------------------------------------------------------------------------------------ the state of the paper

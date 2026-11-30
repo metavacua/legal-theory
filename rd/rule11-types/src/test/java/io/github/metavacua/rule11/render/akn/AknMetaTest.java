@@ -3,6 +3,7 @@ package io.github.metavacua.rule11.render.akn;
 import static io.github.metavacua.rule11.render.akn.AknSupport.AKN;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -10,111 +11,129 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
 import java.util.Set;
+
+import javax.xml.XMLConstants;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
+import org.w3c.dom.Element;
+import org.w3c.dom.Node;
 
-import io.github.metavacua.rule11.render.xml.XmlElement;
-import io.github.metavacua.rule11.render.xml.XmlNode;
-import io.github.metavacua.rule11.render.xml.XmlText;
-
-/** The metadata block: read from XML into {@link XmlElement}s with {@link GenericTag}s, exactly as far as the elements, namespaces, attributes and text go. */
+/** The metadata block: read from XML into an element of the JDK's DOM, exactly as far as the elements, namespaces, attributes and text go. */
 class AknMetaTest {
 
-  private static XmlElement parse(String xml) { return AknMeta.parse(xml).element(); }
-
-  private static XmlElement child(XmlElement parent, int index) { return (XmlElement) parent.children().get(index); }
+  private static Element parse(String xml) { return AknMeta.parse(xml).element(); }
 
   private static String meta(String inside) { return "<meta xmlns=\"" + AKN + "\">" + inside + "</meta>"; }
+
+  /** The child elements of an element, in order. */
+  private static List<Element> elements(Element parent) {
+    List<Element> out = new ArrayList<>();
+    for (Node n = parent.getFirstChild(); n != null; n = n.getNextSibling()) if (n instanceof Element e) out.add(e);
+    return out;
+  }
+
+  private static Element child(Element parent, int index) { return elements(parent).get(index); }
+
+  /** The children of an element, all of them, as short descriptions: the text of a text node, the name of an element. */
+  private static List<String> content(Element parent) {
+    List<String> out = new ArrayList<>();
+    for (Node n = parent.getFirstChild(); n != null; n = n.getNextSibling()) out.add(n instanceof Element e ? "<" + e.getLocalName() + ">" : n.getNodeName() + ":" + n.getNodeValue());
+    return out;
+  }
 
   // ------------------------------------------------------------------------------------------------ what is read
 
   @Test
-  void aMetaElementIsReadWithItsNamespaceItsAttributesInTheOrderWrittenAndItsChildren() {
-    XmlElement meta = parse(AknSupport.metaXml());
-    assertEquals(new GenericTag(AKN, "meta", false), meta.tag());
-    assertEquals(List.of("identification", "classification", "references"), meta.children().stream().map(c -> ((XmlElement) c).tag().local()).toList());
-    XmlElement identification = child(meta, 0);
-    assertEquals(Map.of("source", "#proponent"), identification.attributes());
-    XmlElement work = child(identification, 0);
-    XmlElement author = child(work, 3);
-    assertEquals("FRBRauthor", author.tag().local());
-    assertEquals(List.of("href", "as"), List.copyOf(author.attributes().keySet()), "the attributes are in the order they were written, not in alphabetical order");
-    assertEquals(List.of("#proponent", "#author"), List.copyOf(author.attributes().values()));
-    assertEquals(List.of(), author.children());
+  void aMetaElementIsReadWithItsNamespaceItsAttributesAndItsChildren() {
+    Element meta = parse(AknSupport.metaXml());
+    assertEquals(AKN, meta.getNamespaceURI());
+    assertEquals("meta", meta.getLocalName());
+    assertEquals(List.of("identification", "classification", "references"), elements(meta).stream().map(Element::getLocalName).toList());
+    Element identification = child(meta, 0);
+    assertEquals("#proponent", identification.getAttribute("source"));
+    assertEquals(1, identification.getAttributes().getLength(), "the declaration of the namespace is not an attribute that is carried");
+    Element author = child(child(identification, 0), 3);
+    assertEquals("FRBRauthor", author.getLocalName());
+    assertEquals(2, author.getAttributes().getLength());
+    assertEquals("#proponent", author.getAttribute("href"));
+    assertEquals("#author", author.getAttribute("as"));
+    assertEquals(0, author.getChildNodes().getLength());
   }
 
   @Test
   void aWholeAkomaNtosoDocumentGivesItsMetaElement() {
     String document = "<?xml version=\"1.0\"?><akomaNtoso xmlns=\"" + AKN + "\"><doc name=\"x\"><meta><identification source=\"#a\"/></meta><mainBody/></doc></akomaNtoso>";
-    XmlElement meta = parse(document);
-    assertEquals(new GenericTag(AKN, "meta", false), meta.tag());
-    assertEquals(1, meta.children().size());
+    Element meta = parse(document);
+    assertEquals(AKN, meta.getNamespaceURI());
+    assertEquals("meta", meta.getLocalName());
+    assertEquals(1, elements(meta).size());
   }
 
   @Test
-  void theWhiteSpaceThatOnlyLaysOutAFileBetweenElementsIsNotCarriedAndTheElementIsNotInline() {
-    XmlElement meta = parse("<meta xmlns=\"" + AKN + "\">\n  <references source=\"#a\">\n    <TLCPerson eId=\"a\" href=\"/p\" showAs=\"A\"/>\n    <TLCRole eId=\"r\" href=\"/r\" showAs=\"R\"/>\n  </references>\n</meta>");
-    assertFalse(meta.tag().inline());
-    XmlElement references = child(meta, 0);
-    assertFalse(references.tag().inline());
-    assertEquals(2, references.children().size());
-    assertTrue(references.children().stream().allMatch(c -> c instanceof XmlElement));
+  void theWhiteSpaceThatOnlyLaysOutAFileBetweenElementsIsNotCarried() {
+    Element meta = parse("<meta xmlns=\"" + AKN + "\">\n  <references source=\"#a\">\n    <TLCPerson eId=\"a\" href=\"/p\" showAs=\"A\"/>\n    <TLCRole eId=\"r\" href=\"/r\" showAs=\"R\"/>\n  </references>\n</meta>");
+    assertEquals(List.of("<references>"), content(meta));
+    assertEquals(List.of("<TLCPerson>", "<TLCRole>"), content(child(meta, 0)));
   }
 
   @Test
-  void anElementWithTextIsInlineAndKeepsItsTextExactly() {
-    XmlElement note = child(child(parse(meta("<notes source=\"#a\"><note eId=\"n\"><p>  padded  text &amp; more </p></note></notes>")), 0), 0);
-    XmlElement p = child(note, 0);
-    assertTrue(p.tag().inline());
-    assertEquals(List.of(new XmlText("  padded  text & more ")), p.children());
-    assertFalse(note.tag().inline(), "the note holds elements only");
+  void anElementWithTextKeepsItsTextExactly() {
+    Element note = child(child(parse(meta("<notes source=\"#a\"><note eId=\"n\"><p>  padded  text &amp; more </p></note></notes>")), 0), 0);
+    assertEquals(List.of("#text:  padded  text & more "), content(child(note, 0)));
+    assertEquals(List.of("<p>"), content(note), "the note holds elements only");
   }
 
   @Test
-  void anElementWithMixedContentIsInlineAndKeepsAllItsTextIncludingWhiteSpaceBetweenElements() {
-    XmlElement p = child(child(child(parse(meta("<notes><note eId=\"n\"><p>one <b>two</b> <i>three</i> four</p></note></notes>")), 0), 0), 0);
-    assertTrue(p.tag().inline());
-    List<XmlNode> children = p.children();
-    assertEquals(new XmlText("one "), children.get(0));
-    assertEquals("b", ((XmlElement) children.get(1)).tag().local());
-    assertEquals(new XmlText(" "), children.get(2));
-    assertEquals("i", ((XmlElement) children.get(3)).tag().local());
-    assertEquals(new XmlText(" four"), children.get(4));
+  void anElementWithMixedContentKeepsAllItsTextIncludingWhiteSpaceBetweenElements() {
+    Element p = child(child(child(parse(meta("<notes><note eId=\"n\"><p>one <b>two</b> <i>three</i> four</p></note></notes>")), 0), 0), 0);
+    assertEquals(List.of("#text:one ", "<b>", "#text: ", "<i>", "#text: four"), content(p));
+  }
+
+  @Test
+  void anElementWithOnlyWhiteSpaceAndNoElementKeepsIt() {
+    Element p = child(child(child(parse(meta("<notes><note eId=\"n\"><p> </p></note></notes>")), 0), 0), 0);
+    assertEquals(List.of("#text: "), content(p));
   }
 
   @Test
   void commentsAndProcessingInstructionsAreNotCarriedAndCdataIsText() {
-    XmlElement p = child(child(child(parse(meta("<notes><!-- a comment --><note eId=\"n\"><?target data?><p>a<!-- c -->b<![CDATA[ <c> ]]>d</p></note></notes>")), 0), 0), 0);
-    assertEquals(List.of(new XmlText("ab <c> d")), p.children());
+    Element p = child(child(child(parse(meta("<notes><!-- a comment --><note eId=\"n\"><?target data?><p>a<!-- c -->b<![CDATA[ <c> ]]>d</p></note></notes>")), 0), 0), 0);
+    assertEquals(List.of("#text:ab <c> d"), content(p), "one text node");
+    assertEquals(List.of("<note>"), content(child(parse(meta("<notes><!-- a comment --><note eId=\"n\"><?target data?><p>x</p></note></notes>")), 0)));
+    assertEquals(List.of("<p>"), content(child(child(parse(meta("<notes><note eId=\"n\"><?target data?><p>x</p></note></notes>")), 0), 0)), "no processing instruction");
   }
 
   @Test
-  void anAttributeInTheXmlNamespaceKeepsItsPrefix() {
-    XmlElement p = child(child(child(parse(meta("<notes><note eId=\"n\"><p xml:lang=\"fr\" class=\"c\">oui</p></note></notes>")), 0), 0), 0);
-    assertEquals(List.of("xml:lang", "class"), List.copyOf(p.attributes().keySet()));
-    assertEquals("fr", p.attributes().get("xml:lang"));
+  void anAttributeInTheXmlNamespaceKeepsItsPrefixAndItsNamespace() {
+    Element p = child(child(child(parse(meta("<notes><note eId=\"n\"><p xml:lang=\"fr\" class=\"c\">oui</p></note></notes>")), 0), 0), 0);
+    assertEquals(2, p.getAttributes().getLength());
+    assertEquals("fr", p.getAttributeNS(XMLConstants.XML_NS_URI, "lang"));
+    assertEquals("fr", p.getAttribute("xml:lang"));
+    assertEquals("c", p.getAttribute("class"));
   }
 
   @Test
   void anElementOfAnotherNamespaceKeepsItsNamespaceAndAnElementInNoNamespaceKeepsThat() {
-    XmlElement meta = parse("<meta xmlns=\"" + AKN + "\" xmlns:x=\"urn:example:x\"><proprietary source=\"#a\"><x:thing/></proprietary></meta>");
-    XmlElement thing = child(child(meta, 0), 0);
-    assertEquals("urn:example:x", thing.tag().namespace());
-    assertEquals("thing", thing.tag().local());
-    XmlElement proprietary = child(parse("<meta xmlns=\"" + AKN + "\"><proprietary><bare xmlns=\"\"/></proprietary></meta>"), 0);
-    assertEquals(new GenericTag(AKN, "proprietary", false), proprietary.tag());
-    assertEquals(new GenericTag("", "bare", false), child(proprietary, 0).tag());
+    Element meta = parse("<meta xmlns=\"" + AKN + "\" xmlns:x=\"urn:example:x\"><proprietary source=\"#a\"><x:thing/></proprietary></meta>");
+    Element thing = child(child(meta, 0), 0);
+    assertEquals("urn:example:x", thing.getNamespaceURI());
+    assertEquals("thing", thing.getLocalName());
+    Element proprietary = child(parse("<meta xmlns=\"" + AKN + "\"><proprietary><bare xmlns=\"\"/></proprietary></meta>"), 0);
+    assertEquals(AKN, proprietary.getNamespaceURI());
+    assertNull(child(proprietary, 0).getNamespaceURI());
+    assertEquals("bare", child(proprietary, 0).getLocalName());
   }
 
   @Test
-  void anAttributeInAnotherNamespaceCannotBeCarriedAndSaysSo() {
-    IllegalArgumentException e = assertThrows(IllegalArgumentException.class,
-        () -> parse("<meta xmlns=\"" + AKN + "\" xmlns:x=\"urn:example:x\"><proprietary x:flag=\"1\"/></meta>"));
-    assertTrue(e.getMessage().contains("urn:example:x") && e.getMessage().contains("flag"), e.getMessage());
+  void anAttributeInAnotherNamespaceIsCarriedWithItsNamespace() {
+    Element proprietary = child(parse("<meta xmlns=\"" + AKN + "\" xmlns:x=\"urn:example:x\"><proprietary x:flag=\"1\" plain=\"2\"/></meta>"), 0);
+    assertEquals("1", proprietary.getAttributeNS("urn:example:x", "flag"));
+    assertEquals("2", proprietary.getAttribute("plain"));
+    assertEquals(2, proprietary.getAttributes().getLength(), "and the declaration of the namespace is not an attribute that is carried: the writer declares what the names need");
   }
 
   @Test
@@ -146,9 +165,11 @@ class AknMetaTest {
 
   @Test
   void theRecordRefusesAnElementThatIsNotTheMetaElement() {
-    assertThrows(IllegalArgumentException.class, () -> new AknMeta(XmlElement.of(AknTag.PREFACE).build()));
-    assertThrows(IllegalArgumentException.class, () -> new AknMeta(XmlElement.of(new GenericTag("urn:example:other", "meta", false)).build()));
-    new AknMeta(XmlElement.of(new GenericTag(AKN, "meta", false)).build());
+    org.w3c.dom.Document dom = AknSupport.parse("<a/>");
+    assertThrows(IllegalArgumentException.class, () -> new AknMeta(dom.createElementNS(AKN, "preface")));
+    assertThrows(IllegalArgumentException.class, () -> new AknMeta(dom.createElementNS("urn:example:other", "meta")));
+    assertThrows(NullPointerException.class, () -> new AknMeta(null));
+    new AknMeta(dom.createElementNS(AKN, "meta"));
   }
 
   @Test
@@ -157,11 +178,24 @@ class AknMetaTest {
     Files.writeString(secret, "THE-SECRET");
     String xml = "<?xml version=\"1.0\"?><!DOCTYPE meta [<!ENTITY leak SYSTEM \"" + secret.toUri() + "\">]><meta xmlns=\"" + AKN + "\"><notes><note eId=\"n\"><p>&leak;</p></note></notes></meta>";
     try {
-      String text = child(child(child(parse(xml), 0), 0), 0).children().toString();
+      String text = child(child(child(parse(xml), 0), 0), 0).getTextContent();
       assertFalse(text.contains("THE-SECRET"), text);
     } catch (IllegalArgumentException refused) {
       assertFalse(String.valueOf(refused.getMessage()).contains("THE-SECRET"));
     }
+  }
+
+  @Test
+  void anErrorOfTheParserIsThrownAndNotAlsoPrintedToTheStandardErrorStream() {
+    java.io.PrintStream original = System.err;
+    java.io.ByteArrayOutputStream captured = new java.io.ByteArrayOutputStream();
+    System.setErr(new java.io.PrintStream(captured, true, StandardCharsets.UTF_8));
+    try {
+      assertThrows(IllegalArgumentException.class, () -> AknMeta.parse("<meta xmlns=\"" + AKN + "\"><references></meta>"));
+    } finally {
+      System.setErr(original);
+    }
+    assertEquals("", captured.toString(StandardCharsets.UTF_8));
   }
 
   // ------------------------------------------------------------------------------------------------ files
@@ -171,11 +205,10 @@ class AknMetaTest {
     String xml = "<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?><meta xmlns=\"" + AKN + "\"><notes><note eId=\"n\"><p>café</p></note></notes></meta>";
     Path file = dir.resolve("latin1.xml");
     Files.write(file, xml.getBytes(StandardCharsets.ISO_8859_1));
-    XmlElement p = child(child(child(AknMeta.read(file).element(), 0), 0), 0);
-    assertEquals(List.of(new XmlText("café")), p.children());
+    assertEquals("café", child(child(child(AknMeta.read(file).element(), 0), 0), 0).getTextContent());
     Path utf8 = dir.resolve("utf8.xml");
     Files.writeString(utf8, "<meta xmlns=\"" + AKN + "\"><notes><note eId=\"n\"><p>— 😀</p></note></notes></meta>");
-    assertEquals(List.of(new XmlText("— 😀")), child(child(child(AknMeta.read(utf8).element(), 0), 0), 0).children());
+    assertEquals("— 😀", child(child(child(AknMeta.read(utf8).element(), 0), 0), 0).getTextContent());
   }
 
   @Test
@@ -186,9 +219,9 @@ class AknMetaTest {
   @Test
   void theRepositorysOwnCertificationHasAMetaElementThatIsCarriedWithItsWholeReferencesBlock() throws IOException {
     AknMeta original = AknMeta.read(AknSupport.ORIGINAL_CERTIFICATION);
-    assertEquals(AknSupport.originalMeta(), original, "reading the file and reading its text give the same metadata");
+    assertTrue(AknSupport.originalMeta().element().isEqualNode(original.element()), "reading the file and reading its text give the same metadata");
     assertTrue(original.eIds().containsAll(Set.of("mclean", "author", "matter", "existing-law", "extension-of-law", "new-law")), "the references the renderer's marks point to: " + original.eIds());
-    XmlElement references = original.element().children().stream().map(c -> (XmlElement) c).filter(c -> c.tag().local().equals("references")).findFirst().orElseThrow();
-    assertEquals(original.eIds().size(), references.children().size(), "every element of the metadata that has an eId is in the references block");
+    Element references = elements(original.element()).stream().filter(c -> c.getLocalName().equals("references")).findFirst().orElseThrow();
+    assertEquals(original.eIds().size(), elements(references).size(), "every element of the metadata that has an eId is in the references block");
   }
 }

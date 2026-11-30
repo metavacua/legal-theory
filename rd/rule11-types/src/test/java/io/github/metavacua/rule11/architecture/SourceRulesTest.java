@@ -32,15 +32,9 @@ class SourceRulesTest {
    * must be the one described, and it must still have one.
    */
   private static final Map<String, String> DEFAULTS_OVER_AN_OPEN_SELECTOR = Map.of(
-      BASE + "render/XhtmlTag.java",
-      "heading(int level) switches over an int, which is an open selector and not an enum or a sealed type; its default throws IllegalArgumentException "
-          + "for a heading level that has no tag",
       BASE + "render/akn/AknRenderer.java",
       "kind(Paragraph) switches over Paragraph, an interface that is not sealed (its implementors are the records of the document, and a renderer cannot know "
-          + "a future one); its default throws IllegalArgumentException for a paragraph that it has no mapping for, instead of writing it without a mark",
-      BASE + "render/akn/MetaReader.java",
-      "element(XMLStreamReader) switches over the int type of a StAX event, which is an open selector; its default throws IllegalArgumentException for an "
-          + "event that cannot be carried");
+          + "a future one); its default throws IllegalArgumentException for a paragraph that it has no mapping for, instead of writing it without a mark");
 
   private static List<JavaSource> sources(String... packages) {
     return JavaSource.under(SOURCE_ROOT, java.util.Arrays.stream(packages).map(p -> BASE + p).toList());

@@ -1,5 +1,6 @@
 package io.github.metavacua.rule11.architecture;
 
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -86,10 +87,12 @@ class ArchitectureRulesHaveTeethTest {
   }
 
   @Test
-  void staxOutsideTheXmlWriterPackageIsCaughtUnlessTheClassIsListed() {
-    assertViolatedBy(rules.xmlStreamIsUsedOnlyByTheXmlWriter(List.of()), BAD_RENDER + "UsesStax");
-    // UsesStax is the only class of the samples that uses StAX outside render.xml, so once it is listed nothing is left to violate the rule.
-    rules.xmlStreamIsUsedOnlyByTheXmlWriter(List.of(BAD_RENDER + "UsesStax")).check(BAD);
+  void xmlOutsideRenderIsCaughtWhicheverWayItIsUsedAndXmlInRenderIsNot() {
+    AssertionError error = assertThrows(AssertionError.class, () -> rules.xmlIsUsedOnlyByRender().check(BAD));
+    for (String offender : List.of("UsesDom", "UsesJaxp", "UsesSax")) {
+      assertTrue(error.getMessage().contains(BAD_DOMAIN + offender), "the rule failed, but not because of " + offender + ":\n" + error.getMessage());
+    }
+    assertFalse(error.getMessage().contains(BAD_RENDER + "UsesXml"), "the render packages may use XML:\n" + error.getMessage());
   }
 
   @Test

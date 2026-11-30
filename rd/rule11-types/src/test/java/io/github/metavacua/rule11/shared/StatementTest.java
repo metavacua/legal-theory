@@ -10,7 +10,7 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
 
-/** {@link Statement}: text that an author supplied, kept exactly, never empty, and always writable as XML. */
+/** {@link Statement}: text that an author supplied, kept exactly, never blank. Whether a format can write it is for the format: see XmlCharactersTest. */
 class StatementTest {
 
   @Test
@@ -40,25 +40,19 @@ class StatementTest {
     assertTrue(e.getMessage().contains("blank"), e.getMessage());
   }
 
+  /** Text is text: the model keeps a character that XML 1.0 forbids as it keeps any other, and the XML formats refuse it when they write (see XmlCharactersTest). */
   @ParameterizedTest
-  @ValueSource(strings = {"\u0000", "a\u0000b", "\u0001", "\u0008", "\u000B", "\u000C", "\u000E", "\u001F", "\uD800", "a\uDC00", "￾", "￿"})
-  void aCharacterThatXmlForbidsIsRefusedWhereverItIs(String illegal) {
-    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> Statement.of("The claim " + illegal + " is bad."));
-    assertTrue(e.getMessage().contains("XML 1.0"), e.getMessage());
-  }
-
-  @ParameterizedTest
-  @ValueSource(strings = {"\t", "a\nb", "a\rb", "a b", "é", "—", "퟿", "", "�", "😀", "𐀀"})
-  void aCharacterThatXmlAllowsIsAccepted(String legal) {
-    String text = "x" + legal + "y";
+  @ValueSource(strings = {"\u0000", "a\u0000b", "\u0001", "\u0008", "\u000B", "\u000C", "\u000E", "\u001F", "\uD800", "a\uDC00", "\uFFFE", "\uFFFF",
+      "\t", "a\nb", "a\rb", "a\r\nb", "a\u00A0b", "\u00E9", "\u2014", "\uD7FF", "\uE000", "\uFFFD", "\uD83D\uDE00", "\uD800\uDC00"})
+  void aStatementKeepsAnyCharacterWhereverItIsIncludingOnesThatXmlForbids(String character) {
+    String text = "The claim " + character + " is made.";
     assertEquals(text, Statement.of(text).text());
   }
 
   @Test
-  void aStatementThatIsOnlyAnIllegalCharacterIsRefusedAsIllegalNotAsBlank() {
-    // U+0001 is not white space, so the statement is not blank; it is refused for being illegal.
-    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> Statement.of("\u0001"));
-    assertTrue(e.getMessage().contains("U+0001"), e.getMessage());
+  void aStatementThatIsOnlyAControlCharacterIsNotBlankAndIsKept() {
+    // U+0001 is not white space, so the statement is not blank.
+    assertEquals("\u0001", Statement.of("\u0001").text());
   }
 
   @Test
