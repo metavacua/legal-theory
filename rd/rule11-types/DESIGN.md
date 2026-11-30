@@ -14,9 +14,9 @@ for sixty types; static utility classes (`Document`, `AknWriter`, `Store`) with 
 printed by a `main`; a shell script instead of a build; no unit tests.
 
 The second version, which fixed that, repeated the mistake at a smaller scale. It wrote its own `NonEmpty<T>` collection (a head and a tail, with `of`, `from`, `map`, `stream`
-and `iterator`) where Java says "at least one" with a `List` and `isEmpty()`; its own XML tree and writer where the JDK has DOM and `Transformer`; its own checks, its own
-hex and digest helper wrappers; a third-party row-mapping library (JDBI) where the JDK has JDBC; and a Schematron library that put a second XSLT engine on the test classpath.
-Each of those was a re-implementation of something the Java platform already provides.
+and `iterator`) where Java says "at least one" with a `List` and `isEmpty()`; its own XML tree and writer where the JDK has DOM and `Transformer`; a third-party row-mapping
+library (JDBI) where the JDK has JDBC; and a Schematron library that put a second XSLT engine on the test classpath. Each of those was a re-implementation of something the Java
+platform already provides, and each has been removed.
 
 ## The rule for code
 
@@ -62,12 +62,20 @@ below was **checked by compiling on JDK 21** rather than taken from a source.
   what it needs with a bound such as `<R extends HasSafeHarbor>`. Intersection bounds are legal only on type parameters and casts, never as type arguments or wildcard bounds, and capabilities do not propagate through a
   combinator type, so the bounds sit on the methods that need them and never on `Paper` itself.
 * **Persistence.** JPA is a poor fit: the specification forbids records as entities, a sealed entity root fails at Hibernate bootstrap, and `@NotEmpty` fires on save and never on load. Plain JDBC, JDBI 3 and jOOQ
-  were implemented side by side against one schema and gave identical results; JDBI 3 is the smallest dependency (three jars, 1.2 MB) that maps rows to records without getting in the way. The SQL schema stays the source of truth
-  (it has CHECK constraints, triggers and violation views); SQLite traps found: a CHECK that evaluates to NULL passes, foreign keys default to OFF, `:memory:` is per connection.
-* **XML is written with a library.** String concatenation produced ill-formed XML in 6 of 7 hostile cases. The JDK's StAX writer escapes and declares namespaces correctly, but it writes characters that XML 1.0 forbids
-  (U+0001, lone surrogates), so the model's text types refuse them when they are made (`Statement`, `Datum`, `XmlText`). Mixed content must never be pretty-printed: white space inside a paragraph is part of its text.
-* **Validation.** The JDK validates against the Akoma Ntoso XSD, but the XSD does not require anything to be non-empty, so what it cannot say is said in Schematron (ISO/IEC 19757-3), run in Java with ph-schematron and in
-  Python with lxml. The W3C Nu HTML Checker runs here and checks the XHTML5.
+  were implemented side by side against one schema and gave identical results. The adapter is plain JDBC (`java.sql`): one prepared statement per table, one method per row record, explicit `setAutoCommit(false)`,
+  `commit` and `rollback`. The JDK has no mapper from a `ResultSet` to a record (the column-to-component mapping is the content) and no unit of work beyond those three calls, so that, and the SQLite pragma that turns
+  foreign keys on, is the adapter's whole custom code. An earlier version used JDBI; run over the 56 seeded-defect databases, that adapter and this one gave the same 729 lines of output. The SQL schema stays the source
+  of truth (it has CHECK constraints, triggers and violation views); SQLite traps found: a CHECK that evaluates to NULL passes, foreign keys default to OFF, `:memory:` is per connection.
+* **XML is the JDK's DOM, written by the JDK's `Transformer`.** String concatenation produced ill-formed XML in 6 of 7 hostile cases. The StAX writer is not enough, measured on JDK 21.0.13: it writes carriage return,
+  line feed and tab raw, so a parser reads them back changed (CRLF becomes LF, and in an attribute they all become spaces), which would make the digest that a signature binds impossible to recompute from the file; and it
+  writes U+0001, U+FFFE and lone surrogates without complaint. A DOM serialised by the identity `Transformer` writes carriage return as `&#13;` and the three in attributes as references, so text round-trips exactly, and
+  it refuses U+0001 and a lone surrogate; it does not refuse U+FFFE and U+FFFF, which `Document.normalizeDocument()` with the `well-formed` parameter and an error handler does, for all four. `render.DomWriter` makes that
+  check and writes. `INDENT` is never used: the JDK indents inline content too, putting each span of a sentence on its own line, which changes the text. The model keeps any text; an XML format refuses what XML cannot
+  carry when it writes, with the DOM's own message.
+* **Validation.** The JDK validates against the Akoma Ntoso XSD (`javax.xml.validation`), and libxml2 (`xmllint`) is the second implementation. The XSD does not require anything to be non-empty, so what it cannot say is said in
+  Schematron (ISO/IEC 19757-3), run by lxml (the ISO skeleton). The JDK has no Schematron and libxml2's own cannot compile these rules (it has no `let` and takes no predicate or axis in a context), so the Akoma Ntoso
+  rules have one Schematron implementation; the same kind of assertions on the XHTML are also written out in Python, and the RELAX NG grammar is run by lxml, `xmllint` and, optionally, jing. The W3C Nu HTML Checker, also
+  optional, checks the XHTML5.
 * **Testing "this must not compile".** `javax.tools.JavaCompiler` inside a JUnit test, asserting the javac diagnostic key and line, with a positive twin for each negative case; a shell loop that only checks that javac fails
   also passes on a typo.
 
@@ -80,8 +88,8 @@ shared  rule          value types (Statement, Sha256, ids) and the vocabulary of
 domain.*              what Rule 11 talks about: regimes, signature, paper, legal and factual contentions, denials, events
 document.*            the document that Rule 11 specifies, as types: parts, sections, subsections, paragraphs, sentences, clauses, spans
 compose               the only place that turns domain objects into the document
-render                Renderer port; Markdown, XHTML5, Akoma Ntoso; a small typed XML tree and one StAX writer
-persistence.sqlite    the only package that imports java.sql and JDBI; implements the PaperRepository port declared in the domain
+render                Renderer port; Markdown, XHTML5, Akoma Ntoso; the XML formats build a DOM and one small class checks and writes it
+persistence.sqlite    the only package that imports java.sql; implements the PaperRepository port declared in the domain
 app                   wiring
 ```
 
@@ -108,18 +116,18 @@ An ArchUnit test fails the build when a dependency points the wrong way.
 
 ### Rendering and storage
 
-* `Renderer` is the output port; each format is one small final class. XML formats build `XmlElement` trees (closed `Tag` enums per vocabulary) and write them with one StAX `XmlWriter`.
+* `Renderer` is the output port; each format is one small final class. The XML formats build an `org.w3c.dom.Document`, and `DomWriter` (35 lines of JDK calls) checks its characters and serialises it with the JDK's `Transformer`.
 * `PaperRepository` is declared in `domain.paper`; `SqlitePaperRepository` implements it in `persistence.sqlite`, with pure functions from rows to domain objects that call the domain constructors, so that every invariant is checked on the way in.
 
 ## How it is verified
 
 1. **The compiler.** The structure is in the types; `-Xlint:all -Werror`; exhaustive switches without `default`.
 2. **Unit tests and compile-time tests.** Every invariant; every "must not compile" claim, by key and line, each with a positive twin.
-3. **Architecture tests.** The dependency rule; no cycles; only the persistence package touches `java.sql`.
+3. **Architecture tests.** The dependency rule; no cycles; only the persistence package touches `java.sql`; only the render packages touch the JDK's XML.
 4. **Mapping.** `mapping.md` enumerates, for each phrase of the rule, the interfaces, classes, records, enums and constants that carry it; a test checks that every modelled phrase is carried and no external act is.
-5. **Independent structure checks of the generated document**, not by the code that built it: a RELAX NG grammar generated from the Java types (checked by libxml2 and by lxml); assertions written by hand from the text of the rule (ISO Schematron and Python);
-   each rule word verified against the rule's text; every origin of every span; the digest that a signature binds, recomputed from the XHTML; and a cross-check against the database. A harness applies more than thirty seeded structural mutations
-   and requires each to be rejected by the oracles that should see it.
+5. **Independent structure checks of the generated document**, not by the code that built it: a RELAX NG grammar generated from the Java types (a list is one-or-more where the record's constructor refuses an empty one; checked by libxml2 and by lxml);
+   assertions written by hand from the text of the rule (ISO Schematron and Python); each rule word verified against the rule's text; every origin of every span; the digest that a signature binds, recomputed from the XHTML; and a cross-check
+   against the database. A harness applies 78 seeded structural mutations and 6 valid changes and requires each to be rejected, or accepted, by the oracles that should see it.
 6. **Standards validators.** XSD validation of the Akoma Ntoso output with two implementations; Schematron; the W3C Nu HTML Checker for XHTML5.
 7. **Database against Java.** Seeded defects applied to both; they must agree on what is forbidden.
 

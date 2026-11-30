@@ -14,11 +14,13 @@ set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 ROOT=$(cd "$HERE/../.." && pwd)
 MATTER=docs/court-record/matters/platform-tos-constitutional-limits
-ORIGINAL="$ROOT/$MATTER/rule-11-certification.akn.xml"
 MVN=${MVN:-mvn}
-DB="$HERE/data.sqlite"
-GEN="$HERE/generated"
 cd "$HERE"
+# Paths are relative to this directory, so that the output of the checks does not depend on where the repository is.
+DB=data.sqlite
+GEN=generated
+MATTER_DIR="../../$MATTER"
+ORIGINAL="$MATTER_DIR/rule-11-certification.akn.xml"
 
 step() { printf '\n== %s\n' "$*"; }
 
@@ -32,7 +34,7 @@ echo "mapping.md written from the annotations of the compiled classes ($(grep -c
 
 step "3. lift the repository's certification into the relational model"
 rm -f "$DB"
-(cd "$ROOT" && python3 -I "$HERE/tools/lift.py" "$MATTER/rule-11-certification.akn.xml" "$HERE/sql/schema.sql" "$DB" "$ROOT")
+(cd "$ROOT" && python3 -I "$HERE/tools/lift.py" "$MATTER/rule-11-certification.akn.xml" "$HERE/sql/schema.sql" "$HERE/$DB" "$ROOT")
 
 step "4. read the paper from the database and write it, and two selections of it"
 "$MVN" -B -q dependency:build-classpath -Dmdep.outputFile=target/runtime-classpath.txt -DincludeScope=runtime
@@ -45,12 +47,12 @@ java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -cp "target/classes:$(cat tar
 mkdir -p "$GEN/fixtures"
 cp target/fixture-documents/* "$GEN/fixtures/"
 
-XSD="$HERE/lib/akn/akomantoso30.xsd"
+XSD=lib/akn/akomantoso30.xsd
 if [ ! -s "$XSD" ]; then
-  mkdir -p "$HERE/lib/akn"
+  mkdir -p lib/akn
   BASE=https://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas
   curl -sS -m 60 -o "$XSD" "$BASE/akomantoso30.xsd"
-  curl -sS -m 60 -o "$HERE/lib/akn/xml.xsd" "$BASE/xml.xsd"
+  curl -sS -m 60 -o lib/akn/xml.xsd "$BASE/xml.xsd"
 fi
 
 {
@@ -71,7 +73,7 @@ fi
     echo -n "schema, libxml2: "; xmllint --noout --schema "$XSD" "$f" 2>&1 | tail -1
     echo -n "schema, JDK:     "; java tools/ValidateXsd.java "$XSD" "$f" 2>&1 | grep -v 'Picked up' | head -1
     echo -n "Schematron, lxml: "; python3 -I tools/schematron_check.py spec/rule11-akn.sch "$f" | head -1
-    echo -n "references: "; python3 -I tools/resolve_refs.py "$f" "$ROOT/$MATTER" | tail -1
+    echo -n "references: "; python3 -I tools/resolve_refs.py "$f" "$MATTER_DIR" | tail -1
   done
   python3 -I tools/roundtrip.py "$ORIGINAL" "$GEN/certification.akn.xml" | tail -1
 

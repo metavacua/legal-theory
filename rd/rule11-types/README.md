@@ -1,36 +1,71 @@
-# Rule 11 as data types: a working slice
+# Rule 11 as data types
 
-Status: a working slice. It shows that data types whose structure is derived from the text of Federal Rule of Civil Procedure 11 can hold the repository's own certification, be instantiated as Java objects and as database rows, and generate readable essays on demand. It is not the finished design.
+Federal Rule of Civil Procedure 11 says what a paper presented to a court is made of: who signs it and what that signature says, what the signer certifies, and in what
+order. This project takes the text of the rule as the specification of a data type, and builds three things from it: Java types whose structure is the rule's, a relational
+database with the same structure, and, from either, the paper itself as a document, in Markdown, XHTML and Akoma Ntoso. A paper that is not built as the rule says cannot
+be built; a document that does not have the structure the rule says is rejected by checks that are not the code that wrote it.
+
+It does not judge a paper, score it, or predict how any body would decide. It holds what a governor, a judge, a jury or a legislature would need in order to judge, and stops there.
 
 ## What to read
 
 | File | What it is |
 |---|---|
-| `generated/essay.md` (and `.xhtml`) | An essay generated from the typed objects: the facts with their support, the law with its warrants, what remains to be established, the Rule 11(b) representations, the sources. |
-| `generated/essay-on-the-record.md`, `generated/essay-on-the-restraint-and-disclosure.md` | The same objects, different selections of topics: essays on demand. |
-| `generated/certification.md` | The paper in the order of Rule 11(b) (purpose, legal contentions, factual contentions, denials). |
-| `generated/certification.akn.xml` | The same paper as Akoma Ntoso 3.0, written from the typed objects. |
-| `generated/*.provenance.tsv` | For every node of every generated document, the ids of the objects it was made from. |
-| `mapping.md` | The enumerated mapping of Rule 11 to Java interfaces, classes, enums, records and objects, checked against the verified outline of the rule. |
-| `generated/checks.txt` | Output-versus-object checks. |
+| `generated/certification.md` | The repository's Rule 11(b) certification, read from the database and written by the typed objects: identity, subdivision (a) (unsigned), then (b)(1) to (b)(4). Also `.xhtml` and `.akn.xml`. |
+| `generated/certification-on-the-record.*`, `generated/certification-on-the-restraint-and-disclosure.*` | The same paper restricted to the factual contentions of a topic and the legal contentions that rely on them: essays on demand. |
+| `generated/fixtures/` | Six control papers with placeholder data, unsigned and signed, in Markdown and XHTML, to show the two states and every kind of part. |
+| `generated/checks.txt` | The output of every independent check of what was written. |
+| `mapping.md` | The enumerated mapping of Rule 11 to Java interfaces, classes, records, enums and constants, generated from the annotations of the compiled classes. |
+| `DESIGN.md` | What was wrong the first two times, what was measured, the rule for code, the design. |
+| `spec/` | The rule's outline (`rule11-outline.tsv`, every phrase verbatim), the formats of the XHTML and the Akoma Ntoso, the RELAX NG grammar generated from the types, the Schematron rules. |
+| `sql/schema.sql` | The same structure as relational constraints, triggers and violation views. |
 
 ## How it works
 
-1. `src/resources/rule11-outline.tsv` lists every clause and phrase of the rule, verbatim, with its disposition. `tools/check_outline.py` verifies each phrase against the rule text in `sources/frcp11.txt`, in order, and prints what is left uncovered (only the words "Rule 11").
-2. `src/rule11/Rule11.java` holds the Java types. Every type, enum, record and constant carries `@Provision(ids)` naming the phrases it comes from. `MappingReport` reads those annotations by reflection and checks that every modelled phrase is carried, that no external act of a court or party is carried, and that every id exists.
-3. `sql/schema.sql` holds the same structure as relational constraints and violation views. `tools/lift.py` loads the repository's hand-built Akoma Ntoso certification into it, asserting that every typing decision is supported by the source and that every contention text is a verbatim part of the source.
-4. `Store` builds the typed Java objects from the rows. `Essay` generates documents with a closed node vocabulary: a contention's text is copied unchanged; every other sentence is a template filled from the structure of the record. `Main` checks the output against the objects. `AknWriter` writes Akoma Ntoso; `Differential` applies seeded defects to the database and to the Java objects and requires the same verdicts.
+* `src/main/java/io/github/metavacua/rule11/` holds the model. `rule` has the outline of the rule as an enum, `ProvisionId`, and `@Provision`, which every type that carries a phrase of the rule names.
+  `domain` is what the rule talks about: a `Paper<R extends Regime>` is an `UnsignedPaper` or a `SignedPaper`; its body has the purpose, the legal contentions (each warranted by existing law or by a nonfrivolous
+  argument, at least one), the factual contentions (each with evidentiary support or specifically identified as likely to have it), the denials (each warranted on the evidence or specifically identified as based on belief
+  or a lack of information). `document` is the paper that the rule specifies, as types: one record per kind of part, section, subsection, paragraph and sentence, and spans of text that have one of five sources. `compose`
+  is the only place that turns the first into the second. `render` writes a document; `persistence.sqlite` stores a paper; `app` wires them.
+* "At least one" is a `java.util.List` that the constructor will not leave empty. Signing is a method of `UnsignedPaper`, so a signed paper cannot be signed again; the document of a signed paper has a different type
+  from the document of an unsigned one. The system never produces a signature: it records the one a person supplied.
+* The rule's acts of a court, a movant or a signer (striking an unsigned paper, deciding a violation, sanctioning, signing) are not behaviour of the model. Eleven phrases of the outline are classed as external acts, and a test
+  fails if any Java element is derived from one.
 
-Run `./run.sh` to rebuild and re-run everything (Java 21, Python 3 with lxml, xmllint; the first run downloads the sqlite-jdbc jar from Maven Central).
+## Run it
+
+```
+./run.sh
+```
+
+It needs Java 21 and Maven (`MVN=/path/to/mvn` if it is not on the PATH), Python 3 with `lxml`, and `xmllint`. The first run downloads from Maven Central and the OASIS schema for Akoma Ntoso into `lib/`.
+It checks the outline against the rule's text, builds with compiler warnings as errors and runs every test, lifts the repository's certification into SQLite (`tools/lift.py`), writes the paper and two selections from
+the database (`app.Main`), and runs the independent checks listed below. `RULE11_OPTIONAL=1 ./run.sh` adds jing (a RELAX NG implementation that is not libxml2) and the W3C Nu HTML Checker, each a pinned download.
+
+The project depends on the Java platform and on three things that the platform does not have: `sqlite-jdbc`, which is loaded as a JDBC driver at run time (the JDK ships no database), and JUnit and ArchUnit, for tests.
+
+## What is checked
+
+* **The compiler**, with `-Xlint:all -Werror`: the structure is in the types, and the switches over the sealed alternatives have no `default`.
+* **2524 tests**: every invariant of every record; each "this must not compile" claim, by javac's diagnostic key and line, with a twin that compiles; the dependency rule (ArchUnit); the mapping of the rule to Java; the database
+  against the model (each seeded defect must be refused, or accepted, by both).
+* **The generated documents, by checks that do not use the code that wrote them**: a RELAX NG grammar generated from the Java types (lxml, libxml2, and jing if asked); Schematron and a structure check written by hand from
+  the text of the rule, which also verify that every word of the rule used in a document is a verbatim fragment of the rule, that every span says where its text came from, that the state of the paper (unsigned, signed) is the
+  state its parts show, and that the SHA-256 that a signature binds can be recomputed from the XHTML; and a cross-check against the database. A mutation harness applies 78 seeded defects and 6 valid changes to the controls and
+  requires each oracle to reject, or accept, as declared.
+* **Akoma Ntoso against the OASIS schema in two implementations** (the JDK and libxml2), the Schematron rules that the schema cannot state, that every reference resolves, and that what the repository's original certification
+  says is what the regenerated file says.
 
 ## What is deliberately not modelled
 
-Rule 11 assigns acts to a court (striking an unsigned paper, determining a violation, sanctioning) and to a movant (not filing within 21 days). These are not modelled as behaviour: eleven phrases of the outline are classed as external acts and `MappingReport` fails if any Java element is derived from one. Their consequences appear only as inert records of events (service, withdrawal, correction) and as the content that a sanctions motion or order must carry. Certifying and signing are human acts: the types record a signature a person supplied and never produce one. Nothing here judges, scores or predicts a decision, and nothing depends on whether any body would accept the product.
+Nothing here judges, scores or predicts a decision, and nothing depends on whether any body would accept the product. Whether an authority is good law, whether a cited source says what is claimed, whether an inquiry was reasonable,
+is for a reader. The mode of a nonfrivolous argument is typed, but the document shows the author's own statement of the argument. The links between a legal and a factual contention decide what a selection contains and assert nothing in a paper.
 
-## Limits of this slice
+## Limits
 
-* One matter, one paper: the typing of the existing certification. Typing decisions are listed in `tools/lift.py`; the links from a legal contention to the facts it relies on are either shared-source (mechanical) or proposed (marked with a dagger in the essay, awaiting the author's confirmation).
-* The record shows which sources a contention cites. It does not check that a cited source says what the contention says, that an authority is good law, or that anything is true.
-* Several evidence items are not held in this repository (the session-archive snapshots, the web pages); the record says so.
-* Inline links inside a contention's text are not carried into the regenerated Akoma Ntoso (the text is). The Akoma Ntoso metadata block is carried over unchanged from the original.
-* The second regime (California Code of Civil Procedure section 128.7) is present only as a regime instance whose wording is not loaded: no primary text of it was read in this build.
+* One matter, one paper: the typing of the repository's existing certification. Typing decisions are listed in `tools/lift.py`; the links from a legal contention to the facts it relies on are either shared-source (mechanical) or proposed.
+* The paper has no denials, so the denial tables are tested but not exercised by the real data, and `tools/db_check.py` does not yet compare them.
+* A selection is another paper with the same contention ids; it can be written, but it cannot be stored beside the paper it was made from, because the store keys a contention by its id.
+* The second regime (California Code of Civil Procedure section 128.7) is present only as a regime whose wording is not loaded: no primary text of it was read, so no document can be composed from it, and the compiler says so.
+* The Schematron rules for the Akoma Ntoso are run by one implementation (lxml). libxml2's own Schematron cannot compile them, and the JDK has none.
+* Several items of evidence are not held in this repository (session-archive snapshots, web pages); the record says so. Inline links inside a contention's text are not carried into the Akoma Ntoso (the text is).

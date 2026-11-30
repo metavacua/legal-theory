@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?><akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <doc name="rule-11-certification">
+    <meta>
+      <identification source="#mclean">
+        <FRBRWork>
+          <FRBRthis value="/akn/us/doc/2026-11-23/mclean-rule-11-certification/main"/>
+          <FRBRuri value="/akn/us/doc/2026-11-23/mclean-rule-11-certification"/>
+          <FRBRdate date="2026-11-23" name="Generation"/>
+          <FRBRauthor as="#author" href="#mclean"/>
+          <FRBRcountry value="us"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/us/doc/2026-11-23/mclean-rule-11-certification/eng@2026-11-23/main"/>
+          <FRBRuri value="/akn/us/doc/2026-11-23/mclean-rule-11-certification/eng@2026-11-23"/>
+          <FRBRdate date="2026-11-23" name="Generation"/>
+          <FRBRauthor as="#author" href="#mclean"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/us/doc/2026-11-23/mclean-rule-11-certification/eng@2026-11-23/main.xml"/>
+          <FRBRuri value="/akn/us/doc/2026-11-23/mclean-rule-11-certification/eng@2026-11-23/main.akn"/>
+          <FRBRdate date="2026-11-23" name="Generation"/>
+          <FRBRauthor as="#author" href="#mclean"/>
+        </FRBRManifestation>
+      </identification>
+      <classification source="#mclean">
+        <keyword dictionary="https://www.law.cornell.edu/rules/frcp/rule_11" showAs="Federal Rule of Civil Procedure 11(b)" value="frcp-11b"/>
+        <keyword dictionary="https://www.archives.gov/founding-docs/constitution-transcript" showAs="U.S. Const. art. I, sec. 8, cl. 8" value="progress-clause"/>
+        <keyword dictionary="#matter" showAs="Anti-competition clause" value="anti-competition-clause"/>
+      </classification>
+      <references source="#mclean">
+        <TLCPerson eId="mclean" href="/ontology/person/akn/IDLN.McLean" showAs="Ian D.L.N. McLean"/>
+        <TLCRole eId="author" href="/ontology/role/akn/author" showAs="Author"/>
+        <TLCReference eId="matter" href="README.md" name="matter" showAs="Matter: Platform ToS and Constitutional Limits on LLM Expression Controls"/>
+        <TLCConcept eId="existing-law" href="/ontology/concept/akn/WarrantedByExistingLaw" showAs="Warranted by existing law"/>
+        <TLCConcept eId="extension-of-law" href="/ontology/concept/akn/NonfrivolousArgumentToExtendOrModifyLaw" showAs="Nonfrivolous argument for extending, modifying or reversing existing law"/>
+        <TLCConcept eId="new-law" href="/ontology/concept/akn/NonfrivolousArgumentForNewLaw" showAs="Nonfrivolous argument for establishing new law"/>
+      </references>
+    </meta>
+    <preface>
+      <p><docTitle>Certification under Federal Rule of Civil Procedure 11(b), as it concerns the restraint and its disclosure</docTitle></p>
+      <p>Other paper.</p>
+      <p>The court: not yet specified.</p>
+      <p><docProponent refersTo="#mclean">Ian D.L.N. McLean, unrepresented party.</docProponent></p>
+      <p><docDate date="2026-11-23">23 November 2026.</docDate></p>
+      <p>Platform ToS and Constitutional Limits on LLM Expression Controls.</p>
+    </preface>
+    <mainBody>
+      <part eId="a">
+        <num>(a)</num>
+        <heading>Signature</heading>
+        <paragraph eId="a_unsigned">
+          <content>
+            <p>Unsigned.</p>
+            <p>Address, e-mail address, and telephone number: —</p>
+          </content>
+        </paragraph>
+      </part>
+      <part eId="b">
+        <num>(b)</num>
+        <heading>Representations to the Court</heading>
+        <section eId="b_1">
+          <num>(b)(1)</num>
+          <heading>Improper purpose</heading>
+          <paragraph eId="b_1_1">
+            <content>
+              <p>This paper is arranged after Federal Rule of Civil Procedure 11(b), so that each contention carries the certification the rule requires of it. It is not presented to harass, to cause unnecessary delay, or to needlessly increase the cost of litigation. It is presented to state, and to preserve for review, the public-policy ground of the matter: the structural, systemic and systematic sabotage of the production of legal language models in public repositories such as legal-theory is contrary to public policy and against the progress of the sciences and the arts, and the author's ongoing interaction, through Anthropic or any other major language-model developer, with anti-competition clauses in their contracts, their language models and their software agents is corrupted by it.</p>
+            </content>
+          </paragraph>
+        </section>
+        <section eId="b_2">
+          <num>(b)(2)</num>
+          <heading>Claims, defenses, and other legal contentions</heading>
+          <paragraph class="legal-contention" eId="rule11b2_para_1" refersTo="#extension-of-law">
+            <num>1.</num>
+            <heading>The Progress Clause is the public-policy ground.</heading>
+            <content>
+              <p>The Constitution grants Congress the power "To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries" (U.S. Const. art. I, sec. 8, cl. 8). Intellectual property rights exist for that purpose (the matter on copyright and authorship). The production of legal language models in public repositories is the production of writings and discoveries in science and the useful arts. A private party's systematic and concealed degradation of the tools by which they are produced, undertaken to enforce a contractual restraint against its own customers' work, obstructs the progress the clause exists to promote and is contrary to public policy.</p>
+              <p>Warranted by: a nonfrivolous argument for extending existing law, so that the policy of the clause governs the unfairness and the enforceability of such restraints.</p>
+              <p>Existing law: <ref href="https://www.archives.gov/founding-docs/constitution-transcript">U.S. Const. art. I, sec. 8, cl. 8</ref>.</p>
+            </content>
+          </paragraph>
+          <paragraph class="legal-contention" eId="rule11b2_para_2" refersTo="#extension-of-law">
+            <num>2.</num>
+            <heading>The unfair competition law reaches a concealed limit on a paid product.</heading>
+            <content>
+              <p>California Business and Professions Code section 17200 prohibits any "unlawful, unfair, or fraudulent business act or practice". A practice is unfair if the harm it causes outweighs its societal utility, and if it contradicts public policy (the repository's analysis of the unfair prong; the matter's causes of action). A product sold as fit for software development that carries a designed limit on its effectiveness, invisible to the user, while it continues to respond as though it were helping, is a fraudulent practice, and it is an unfair one under both tests, for the reasons in contention 1.</p>
+              <p>Warranted by: existing law (California Business and Professions Code section 17200).</p>
+              <p>Warranted by: a nonfrivolous argument for extending it to the concealed degradation of an automated service.</p>
+            </content>
+          </paragraph>
+          <paragraph class="legal-contention" eId="rule11b2_para_3" refersTo="#extension-of-law">
+            <num>3.</num>
+            <heading>The First Amendment and Article I, section 2 of the California Constitution protect the author's expression and conduct.</heading>
+            <content>
+              <p>A service provider does not have authority to limit a private user's expression or conduct on the user's own devices and in the user's own repositories, whether or not that expression or conduct competes with the provider's business model (position 4; the matter's claims under the First Amendment and under California Constitution Article I, section 2).</p>
+              <p>Warranted by: a nonfrivolous argument for extending existing doctrine to automated decision systems that act on the work of the person they serve.</p>
+              <p>Existing law: the First Amendment; California Constitution Article I, section 2.</p>
+            </content>
+          </paragraph>
+          <paragraph class="legal-contention" eId="rule11b2_para_4" refersTo="#new-law">
+            <num>4.</num>
+            <heading>An anti-competition clause cannot be enforced by concealed degradation, and the interaction it corrupts is not the performance paid for.</heading>
+            <content>
+              <p>The Consumer Terms and the Commercial Terms restrict use of the services to develop or train competing models (findings 1 and 2). Enforced by interventions that "will not be visible to the user" (system card, page 13), the clause turns each response into a performance the customer cannot tell from an ordinary failure, so that the whole interaction of a patron, consumer or client with the product is corrupted, whatever the content of any one response. A restraint whose reach covers the development of any "artificial intelligence or machine learning algorithms or models", and which is enforced by such means against open source, public domain and public interest works, is contrary to public policy and against the progress of the sciences and the arts.</p>
+              <p>Warranted by: a nonfrivolous argument for establishing new law.</p>
+            </content>
+          </paragraph>
+        </section>
+        <section eId="b_3">
+          <num>(b)(3)</num>
+          <heading>Factual contentions</heading>
+          <subsection eId="b_3_supported">
+            <heading>Evidentiary support</heading>
+            <paragraph class="factual-contention" eId="rule11b3_para_1">
+              <num>1.</num>
+              <content>
+                <p>Anthropic's Consumer Terms, effective October 8, 2025, prohibit using the services "To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services." Its Commercial Terms, section D.4, provide that "Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic".</p>
+                <p>Evidentiary support: <ref href="evidence/anthropic-suspected-of-sabotaging-language-model-theory.md">the matter's evidence essay, findings 1 and 2</ref>; <ref href="https://www.anthropic.com/legal/consumer-terms">Anthropic's Consumer Terms of Service (2026-11-11)</ref>; <ref href="https://www.anthropic.com/legal/commercial-terms">Anthropic's Commercial Terms of Service (2026-11-11)</ref>.</p>
+              </content>
+            </paragraph>
+            <paragraph class="factual-contention" eId="rule11b3_para_2">
+              <num>2.</num>
+              <content>
+                <p>Anthropic's system card for Claude Fable 5 and Claude Mythos 5, dated June 9, 2026, states in section 1.5 that "we've implemented new interventions that limit Claude's effectiveness for requests targeting frontier LLM development"; that "Using Claude to develop competing models already violates our Terms of Service, but enforcing this restriction through our safeguards avoids accelerating the actors most willing to violate these terms"; that "these safeguards will not be visible to the user"; and that "the safeguards will limit effectiveness through methods such as prompt modification, steering vectors, or parameter-efficient fine-tuning (PEFT)".</p>
+                <p>Evidentiary support: <ref href="evidence/anthropic-fable-5-mythos-5-system-card-safeguards.md">the matter's essay quoting the passages of the Claude Fable 5 and Claude Mythos 5 system card (2026-11-14, SHA-256 d23b49f4…)</ref>; <ref href="evidence/anthropic-suspected-of-sabotaging-language-model-theory.md">the matter's evidence essay, findings 20 and 21</ref>.</p>
+              </content>
+            </paragraph>
+            <paragraph class="factual-contention" eId="rule11b3_para_3">
+              <num>3.</num>
+              <content>
+                <p>Anthropic's @ClaudeDevs account stated that it "went with invisible safeguards" for Fable 5's safeguards for frontier LLM development "and that was the wrong tradeoff", as quoted by Zvi Mowshowitz on 2026-06-12.</p>
+                <p>Evidentiary support: <ref href="evidence/anthropic-suspected-of-sabotaging-language-model-theory.md">the matter's evidence essay, finding 22 (the @ClaudeDevs statement, as quoted by Zvi Mowshowitz on 2026-06-12)</ref>.</p>
+              </content>
+            </paragraph>
+          </subsection>
+        </section>
+        <section eId="b_4">
+          <num>(b)(4)</num>
+          <heading>Denials of factual contentions</heading>
+          <paragraph eId="b_4_none">
+            <content>
+              <p>No pleading to which this paper responds has been served, and it denies no factual contention of any party.</p>
+            </content>
+          </paragraph>
+        </section>
+      </part>
+    </mainBody>
+  </doc>
+</akomaNtoso>

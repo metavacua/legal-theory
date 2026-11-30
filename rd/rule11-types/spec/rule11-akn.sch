@@ -6,7 +6,7 @@
   about whether what a paper says is true, warranted or well argued.
 
   Every assert has an id, so that a test, or a reader of a report, can say which rule a document broke. The rules are written in XPath 1.0 and use no feature of
-  Schematron beyond rule, assert and let, so that more than one engine can run them (ph-schematron-pure in the JUnit tests; libxml2's and lxml's Schematron).
+  Schematron beyond rule, assert and let, so that other engines can run them (lxml's ISO Schematron runs them in the tests and in run.sh; libxml2's own Schematron cannot compile them: it has no let, and it takes no predicate or axis in a context).
 
   How the renderer marks the paragraphs whose id the type does not fix (see AknRenderer):
     legal-contention (with refersTo)  factual-contention  likely-evidentiary-support  warranted-denial  belief-denial  signer

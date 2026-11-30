@@ -28,7 +28,7 @@ fixtures do not use). Every oracle must accept every control, and the six togeth
 
 `StructureExporter` (test scope, `src/test/java/.../verify`) reads the document's records by reflection and nothing else; it never makes an instance and
 never calls the composer or a renderer. For each record that implements `Node` it reads the components in order. A component that is a node record is exactly one
-child; `Optional<T>` is zero or one; `List<T>` is zero or more; `NonEmpty<T>` is one or more; a sealed interface is a choice of its permitted records; a record
+child; `Optional<T>` is zero or one; `List<T>` is zero or more, or one or more where the constructor of the record refuses an empty list in that place (the exporter asks it); a sealed interface is a choice of its permitted records; a record
 that holds nodes or sentences without being one (such as the group of sentences of one warrant) is inlined where it stands. Anything else (an id, a number, a
 span) is data. A type parameter of the root gives one variant of the document for each permitted record of its bound: `Document<UnsignedPart>` is an `article`
 with `data-state="unsigned"` that holds the unsigned part, and the signed part can stand only in a signed document.
@@ -89,11 +89,15 @@ merely strict. Options: `--seed N` (the same seed gives the same mutants), `--pe
 The report marks each cell `REJ` or `acc`; `*` means the oracle was declared to reject it, `~` that it was declared unable to see it, `+` that it was declared
 unable and rejected it anyway. A declared blind spot is not a defect of the oracle; an *undeclared* one is, and fails the run.
 
-## The third oracle: an extension point
+## The third oracle: the database
 
-The cross-check of a document against the database it was made from is `tools/db_check.py`. It needs a SQLite file and a paper id, which the controls do not
-have, so this wave does not run it. The hook is in `mutate.py` (read its docstring and `DEFERRED`): add the oracle to `ORACLES` in `structure_check.py`, give
-it a `run` like the others, and move the deferred mutations (changes of the record that no structural oracle can see) into `MUTATIONS` with `rejects={"db"}`.
+`tools/db_check.py <document.xhtml> <data.sqlite> <paper id> [--subset]` re-derives what the document must say from the rows of the database that it was made from (the
+identity; every contention's text, verbatim; the warrants and their authorities; each item of evidence as the document writes it; which factual contentions are supported and
+which are identified; the numbers) and compares. `run.sh` runs it on the paper and, with `--subset`, on each selection. It fails, naming the paragraphs, when a contention text
+or an evidence description in the database is altered after the document was written. The denial tables are the one thing it does not read yet (the real paper has none).
+It needs a database, which the controls do not have, so the mutation harness does not run it: the hook is in `mutate.py` (read its docstring and `DEFERRED`): add the oracle to
+`ORACLES` in `structure_check.py`, give it a `run` like the others, and move the deferred mutations (changes of the record that no structural oracle can see) into `MUTATIONS`
+with `rejects={"db"}`.
 
 ## Running it all
 

@@ -67,7 +67,7 @@ reference inside the author's own text is not carried into the file).
 ## The metadata block
 
 `meta` is not derived from the typed objects: it is carried, as it was found in the original certification, into every document the renderer writes. The
-elements, their namespaces, their attributes in the order written and their text are carried; the white space that only lays the original out between
+elements, their namespaces, their attributes (in the order that the JDK's DOM keeps them, which is alphabetical) and their text are carried; the white space that only lays the original out between
 elements is not, and comments and processing instructions are not. The rest of the document points into it: `docProponent/@refersTo` and the `refersTo` of a
 legal contention (`#existing-law`, `#extension-of-law`, `#new-law`) name elements of `meta/references` by `eId`, and the Schematron rule `refers-to-resolves`
 checks that they are there.
@@ -77,6 +77,6 @@ checks that they are there.
 | check | where | what it decides |
 |---|---|---|
 | the OASIS schema `akomantoso30.xsd` | `AknXsdTest` (the JDK's validator), `xmllint --schema` | that the file is Akoma Ntoso 3.0 |
-| the rules of Rule 11 | `spec/rule11-akn.sch`, run by `AknSchematronTest` (ph-schematron-pure); also valid in lxml's ISO Schematron | what the schema cannot state: the structure of (a) and (b), the state of the paper, that a contention is warranted and a factual contention has its evidence, that ids and references are what they should be, that nothing is empty or padded |
+| the rules of Rule 11 | `spec/rule11-akn.sch`, run by `AknSchematronTest` and `HandMadePairTest` with lxml's ISO Schematron (`tools/schematron_check.py`); libxml2's own Schematron cannot compile it | what the schema cannot state: the structure of (a) and (b), the state of the paper, that a contention is warranted and a factual contention has its evidence, that ids and references are what they should be, that nothing is empty or padded |
 | content preservation | `tools/roundtrip.py` | that what the repository's certification says is what the regenerated file says, by content and not by layout |
 | references | `tools/resolve_refs.py` | that every relative `ref/@href` names a file or a directory that exists |
