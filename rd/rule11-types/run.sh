@@ -1,51 +1,84 @@
 #!/usr/bin/env bash
-# Rebuilds and re-runs everything from the repository's own files and the pinned sqlite-jdbc jar:
-#   outline check -> compile (with negative compile tests) -> mapping report -> lift of the certification into SQLite ->
-#   essays and the certification generated from the typed objects -> differential test -> checks of the regenerated Akoma Ntoso.
-# Needs: Java 21 (javac), Python 3 with lxml, xmllint; network access to repo1.maven.org on first run (the jar is cached in lib/).
+# Rebuilds and re-runs everything from the repository's own files:
+#   1  the outline of Rule 11 is verbatim in the rule text
+#   2  build (compiler warnings are errors) and every test: unit, layering, compile-time, mapping, and the oracles on the control documents
+#   3  the repository's certification is lifted into the relational model (SQLite)
+#   4  the paper is read from the database and written as Markdown, XHTML and Akoma Ntoso, with two selections of it
+#   5  independent checks of what was written (these do not use the Java code that wrote it)
+# What is written is in generated/; the output of the checks is generated/checks.txt.
+#
+# Needs: Java 21 and Maven (MVN=/path/to/mvn if it is not on the PATH), Python 3 with lxml, xmllint (libxml2); network access to Maven Central on the
+# first run, and to docs.oasis-open.org once for the Akoma Ntoso schema (kept in lib/, which is not committed).
+# Optional: tools/jing_check.sh and tools/vnu_check.sh download a pinned jar each; they are run if RULE11_OPTIONAL=1.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 ROOT=$(cd "$HERE/../.." && pwd)
 MATTER=docs/court-record/matters/platform-tos-constitutional-limits
-AKN="$ROOT/$MATTER/rule-11-certification.akn.xml"
-OUT="$HERE/build"; GEN="$HERE/generated"
-SQLITE_VERSION=3.54.1.0
-mkdir -p "$HERE/lib" "$OUT" "$GEN"
-JAR="$HERE/lib/sqlite-jdbc-$SQLITE_VERSION.jar"
-if [ ! -s "$JAR" ]; then curl -sS -m 120 -o "$JAR" "https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/$SQLITE_VERSION/sqlite-jdbc-$SQLITE_VERSION.jar"; fi
-export JAVA_TOOL_OPTIONS= _JAVA_OPTIONS=
-JOPTS="-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8"
+ORIGINAL="$ROOT/$MATTER/rule-11-certification.akn.xml"
+MVN=${MVN:-mvn}
+DB="$HERE/data.sqlite"
+GEN="$HERE/generated"
+cd "$HERE"
 
-echo "== 1. the outline of Rule 11 is verbatim in the rule text"
-python3 -I "$HERE/tools/check_outline.py" "$HERE/sources/frcp11.txt" "$HERE/src/resources/rule11-outline.tsv"
+step() { printf '\n== %s\n' "$*"; }
 
-echo "== 2. compile the model (warnings are errors to look at)"
-rm -rf "$OUT"/* && javac --release 21 -Xlint:all -d "$OUT" "$HERE"/src/rule11/*.java && cp "$HERE/src/resources/rule11-outline.tsv" "$OUT/"
+step "1. the outline of Rule 11 is verbatim in the rule text"
+python3 -I tools/check_outline.py
 
-echo "== 3. compile-time negative tests (each MUST fail to compile)"
-for f in "$HERE"/src/negative/N*.java; do
-  if javac --release 21 -cp "$OUT" -d "$OUT/neg" "$f" >/dev/null 2>&1; then echo "UNEXPECTED: $(basename "$f") compiled"; exit 1; else echo "refused as intended: $(basename "$f")"; fi
-done
+step "2. build, then every test"
+"$MVN" -B -q verify
+cp target/generated/mapping.md mapping.md
+echo "mapping.md written from the annotations of the compiled classes ($(grep -c '^| ' mapping.md) table rows)"
 
-echo "== 4. the enumerated mapping of Rule 11 to Java kinds"
-java $JOPTS -cp "$OUT" rule11.MappingReport > "$HERE/mapping.md"; tail -1 "$HERE/mapping.md"
+step "3. lift the repository's certification into the relational model"
+rm -f "$DB"
+(cd "$ROOT" && python3 -I "$HERE/tools/lift.py" "$MATTER/rule-11-certification.akn.xml" "$HERE/sql/schema.sql" "$DB" "$ROOT")
 
-echo "== 5. lift the certification into the relational instantiation"
-rm -f "$HERE/data.sqlite"; (cd "$ROOT" && python3 -I "$HERE/tools/lift.py" "$MATTER/rule-11-certification.akn.xml" "$HERE/sql/schema.sql" "$HERE/data.sqlite" "$ROOT")
+step "4. read the paper from the database and write it, and two selections of it"
+"$MVN" -B -q dependency:build-classpath -Dmdep.outputFile=target/runtime-classpath.txt -Dmdep.includeScope=runtime
+rm -rf "$GEN"
+mkdir -p "$GEN"
+java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -cp "target/classes:$(cat target/runtime-classpath.txt)" io.github.metavacua.rule11.app.Main \
+  "$DB" "$GEN" "$ORIGINAL" "$MATTER" mclean P1 certification \
+  "on-the-record=record=Certification under Federal Rule of Civil Procedure 11(b), as it concerns the record of use" \
+  "on-the-restraint-and-disclosure=restraint,disclosure=Certification under Federal Rule of Civil Procedure 11(b), as it concerns the restraint and its disclosure"
+mkdir -p "$GEN/fixtures"
+cp target/fixture-documents/* "$GEN/fixtures/"
 
-echo "== 6. generate the essays and the certification from the typed objects, with output-versus-object checks"
-rm -rf "$GEN"/*; java $JOPTS -cp "$OUT:$JAR" rule11.Main "$HERE/data.sqlite" "$GEN" "$AKN" | tail -3
-
-echo "== 7. differential test: seeded defects, database versus Java"
-java $JOPTS -cp "$OUT:$JAR" rule11.Differential "$HERE/data.sqlite"
-
-echo "== 8. independent checks of the regenerated Akoma Ntoso (OASIS AKN 3.0 schema)"
 XSD="$HERE/lib/akn/akomantoso30.xsd"
-if [ ! -s "$XSD" ]; then mkdir -p "$HERE/lib/akn"; B=https://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas; curl -sS -m 60 -o "$XSD" "$B/akomantoso30.xsd"; curl -sS -m 60 -o "$HERE/lib/akn/xml.xsd" "$B/xml.xsd"; fi
-echo -n "libxml2: "; xmllint --noout --schema "$XSD" "$GEN/certification.akn.xml" 2>&1 | tail -1
-echo -n "JDK Xerces: "; java "$HERE/tools/ValidateXsd.java" "$XSD" "$GEN/certification.akn.xml" 2>&1 | grep -v 'Picked up' | head -1
-echo -n "Schematron: "; python3 -I "$HERE/tools/schematron_check.py" "$HERE/tools/rule11-min.sch" "$GEN/certification.akn.xml" | head -1
-echo -n "references: "; python3 -I "$HERE/tools/resolve_refs.py" "$GEN/certification.akn.xml" "$ROOT/$MATTER" | head -1
-python3 -I "$HERE/tools/roundtrip.py" "$AKN" "$GEN/certification.akn.xml" | tail -1
-for x in "$GEN"/*.xhtml; do xmllint --noout "$x"; done && echo "all generated XHTML5 files are well-formed XML"
-echo "DONE"
+if [ ! -s "$XSD" ]; then
+  mkdir -p "$HERE/lib/akn"
+  BASE=https://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas
+  curl -sS -m 60 -o "$XSD" "$BASE/akomantoso30.xsd"
+  curl -sS -m 60 -o "$HERE/lib/akn/xml.xsd" "$BASE/xml.xsd"
+fi
+
+{
+  step "5a. the structure that Rule 11 specifies, and the state of the paper, in every XHTML document (RELAX NG by lxml and libxml2, Schematron, a structure check)"
+  python3 -I tools/structure_check.py --all "$GEN"/*.xhtml "$GEN"/fixtures/*.xhtml
+
+  step "5b. the documents against the database they were made from"
+  python3 -I tools/db_check.py "$GEN/certification.xhtml" "$DB" P1
+  python3 -I tools/db_check.py "$GEN/certification-on-the-record.xhtml" "$DB" P1 --subset
+  python3 -I tools/db_check.py "$GEN/certification-on-the-restraint-and-disclosure.xhtml" "$DB" P1 --subset
+
+  step "5c. the checks themselves: seeded defects must be rejected by the oracles that should see them"
+  python3 -I tools/mutate.py --seed 7 | tail -4
+
+  step "5d. Akoma Ntoso: the OASIS schema (libxml2 and the JDK), the rules the schema cannot state (Schematron), references, content preserved"
+  for f in "$GEN"/*.akn.xml; do
+    echo "-- $(basename "$f")"
+    echo -n "schema, libxml2: "; xmllint --noout --schema "$XSD" "$f" 2>&1 | tail -1
+    echo -n "schema, JDK:     "; java tools/ValidateXsd.java "$XSD" "$f" 2>&1 | grep -v 'Picked up' | head -1
+    echo -n "Schematron, lxml: "; python3 -I tools/schematron_check.py spec/rule11-akn.sch "$f" | head -1
+    echo -n "references: "; python3 -I tools/resolve_refs.py "$f" "$ROOT/$MATTER" | tail -1
+  done
+  python3 -I tools/roundtrip.py "$ORIGINAL" "$GEN/certification.akn.xml" | tail -1
+
+  if [ "${RULE11_OPTIONAL:-0}" = 1 ]; then
+    step "5e. optional: the W3C Nu HTML Checker and jing"
+    tools/vnu_check.sh "$GEN"/*.xhtml || true
+    tools/jing_check.sh "$GEN"/*.xhtml || true
+  fi
+  echo; echo DONE
+} 2>&1 | tee "$GEN/checks.txt"
