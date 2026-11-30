@@ -6,7 +6,6 @@ import java.util.Set;
 import java.util.stream.Collectors;
 
 import org.jdbi.v3.core.Handle;
-import org.jdbi.v3.core.mapper.reflect.ConstructorMapper;
 
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.paper.PaperId;
@@ -73,7 +72,7 @@ final class SelectRows {
 
   /** The rows of the paper with this id, or nothing if the store has no such paper. */
   Optional<PaperRows> paper(PaperId id) {
-    Optional<PaperRow> paper = handle.createQuery(PAPER).bind("paper", id.value()).map(ConstructorMapper.of(PaperRow.class)).findOne();
+    Optional<PaperRow> paper = handle.createQuery(PAPER).bind("paper", id.value()).map(RowMappers.to(PaperRow.class)).findOne();
     if (paper.isEmpty()) return Optional.empty();
     return Optional.of(new PaperRows(paper.get(), list(SIGNERS, id, SignerRow.class), one(SIGNATURE, id, SignatureRow.class), one(AFFIDAVIT, id, AffidavitRow.class),
         list(AUTHORITIES, id, AuthorityRow.class), list(EVIDENCE, id, EvidenceRow.class), list(LEGAL, id, LegalContentionRow.class),
@@ -92,10 +91,10 @@ final class SelectRows {
   }
 
   private <T> List<T> list(String sql, PaperId id, Class<T> row) {
-    return handle.createQuery(sql).bind("paper", id.value()).map(ConstructorMapper.of(row)).list();
+    return handle.createQuery(sql).bind("paper", id.value()).map(RowMappers.to(row)).list();
   }
 
   private <T> Optional<T> one(String sql, PaperId id, Class<T> row) {
-    return handle.createQuery(sql).bind("paper", id.value()).map(ConstructorMapper.of(row)).findOne();
+    return handle.createQuery(sql).bind("paper", id.value()).map(RowMappers.to(row)).findOne();
   }
 }

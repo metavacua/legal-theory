@@ -31,14 +31,24 @@ final class TestStore {
 
   /** A new database in the directory, with the schema and no rows. */
   static TestStore in(Path directory) {
+    return in(directory, schema());
+  }
+
+  /** A new database in the directory, with another schema: for a test that needs a database that the real schema would not let exist. */
+  static TestStore in(Path directory, String schema) {
     Path file = directory.resolve("store-" + System.nanoTime() + ".sqlite");
     TestStore store = new TestStore(file);
     try (Connection connection = DriverManager.getConnection(store.url()); Statement statement = connection.createStatement()) {
-      statement.executeUpdate(schema());
+      statement.executeUpdate(schema);
     } catch (SQLException e) {
       throw new IllegalStateException("the schema does not install: " + e.getMessage(), e);
     }
     return store;
+  }
+
+  /** A database that already exists, such as a copy of the base database. */
+  static TestStore at(Path file) {
+    return new TestStore(file);
   }
 
   /** The text of the schema, as the build puts it on the test classpath. */
@@ -84,6 +94,20 @@ final class TestStore {
     List<String> out = new ArrayList<>();
     try (Connection connection = connection(); Statement statement = connection.createStatement(); ResultSet rows = statement.executeQuery(sql)) {
       while (rows.next()) out.add(rows.getString(1));
+    }
+    return out;
+  }
+
+  /** Every row of a query, each column as text ({@code NULL} for a null). */
+  List<List<String>> rows(String sql) throws SQLException {
+    List<List<String>> out = new ArrayList<>();
+    try (Connection connection = connection(); Statement statement = connection.createStatement(); ResultSet rows = statement.executeQuery(sql)) {
+      int columns = rows.getMetaData().getColumnCount();
+      while (rows.next()) {
+        List<String> row = new ArrayList<>();
+        for (int i = 1; i <= columns; i++) row.add(rows.getString(i) == null ? "NULL" : rows.getString(i));
+        out.add(row);
+      }
     }
     return out;
   }

@@ -69,10 +69,16 @@ public final class PaperToRows {
     return new Writing(paper.id().value()).rows(paper);
   }
 
-  /** The rows of the regime a paper is presented under: what the scope triggers of the schema read. */
+  /** The rows of the regime a paper is presented under, which the catalogue names: what the scope triggers of the schema read. */
   public RegimeRows regime(Regime regime) {
     Objects.requireNonNull(regime, "regime");
-    String id = regimeId(regime);
+    return regime(regimeId(regime), regime);
+  }
+
+  /** The rows of a regime that is stored under an id. The store records a safe harbor as a number of days, for every regime. */
+  public RegimeRows regime(String id, Regime regime) {
+    Objects.requireNonNull(id, "id");
+    Objects.requireNonNull(regime, "regime");
     if (!(regime instanceof HasSafeHarbor harbor))
       throw new UnstorablePaperException("the regime " + id + " has no safe harbor, and the store records one for every regime");
     Period period = harbor.safeHarbor();

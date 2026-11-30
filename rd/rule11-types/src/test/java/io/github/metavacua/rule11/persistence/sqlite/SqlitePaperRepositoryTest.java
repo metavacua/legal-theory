@@ -332,6 +332,72 @@ class SqlitePaperRepositoryTest {
     assertUnstorable(paper, "10000");
   }
 
+  // ------------------------------------------------------------------------------------------------ (b) the topics of factual contentions
+
+  @Test
+  void factsOnTopicsSelectsTheContentionsOfThePaperThatCarryAnyOfTheTopics() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    SqlitePaperRepository repository = store.repository();
+    repository.save(PersistenceFixtures.unsigned("TA"));
+    repository.save(PersistenceFixtures.signed("TB"));
+    // the model has no topics: they are labels in the store, put there by whoever selects, as tools/lift.py does
+    store.execute("UPDATE factual_contention SET topic = 'restraint' WHERE id IN ('TA-F1', 'TB-F1')", "UPDATE factual_contention SET topic = 'disclosure' WHERE id IN ('TA-F2', 'TB-F2')");
+    PaperId paper = new PaperId("TA");
+
+    assertEquals(Set.of(new FactId("TA-F1")), repository.factsOnTopics(paper, Set.of("restraint")));
+    assertEquals(Set.of(new FactId("TA-F2")), repository.factsOnTopics(paper, Set.of("disclosure", "nothing")));
+    assertEquals(Set.of(new FactId("TA-F1"), new FactId("TA-F2")), repository.factsOnTopics(paper, Set.of("restraint", "disclosure")));
+    assertEquals(Set.of(), repository.factsOnTopics(paper, Set.of("nothing")));
+    assertEquals(Set.of(new FactId("TB-F1")), repository.factsOnTopics(new PaperId("TB"), Set.of("restraint")), "the contentions of another paper are not the paper's");
+  }
+
+  @Test
+  void factsOnTopicsAsksForNothingWhenThereIsNoTopicToAskFor() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    SqlitePaperRepository repository = store.repository();
+    repository.save(PersistenceFixtures.unsigned("TC"));
+    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TC"), Set.of()));
+    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TC"), Set.of("")), "a contention with no topic carries none, so the empty topic names nothing");
+    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("NOPE"), Set.of("restraint")), "a paper that is not stored has no contentions");
+    assertThrows(NullPointerException.class, () -> repository.factsOnTopics(new PaperId("TC"), null));
+  }
+
+  @Test
+  void aTopicIsBoundAndNeverRead() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    SqlitePaperRepository repository = store.repository();
+    repository.save(PersistenceFixtures.unsigned("TD"));
+    store.execute("UPDATE factual_contention SET topic = 'it''s' WHERE id = 'TD-F1'");
+    assertEquals(Set.of(new FactId("TD-F1")), repository.factsOnTopics(new PaperId("TD"), Set.of("it's")));
+    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TD"), Set.of("x') OR ('1' = '1")));
+    assertEquals(3, store.count("SELECT count(*) FROM factual_contention"));
+  }
+
+  // ------------------------------------------------------------------------------------------------ text is kept as it is
+
+  @Test
+  void textWithQuotesLineBreaksAndCharactersOfEveryScriptIsKeptAsItIs() {
+    String awkward = "It's a \"claim\"; DROP TABLE paper; -- \\ % _ \n second line\r\n\ttabbed, éü 日本語 مرحبا 😀 end ";
+    UnsignedPaper<Frcp11> small = Fixtures.smallest();
+    LegalContention contention = new LegalContention(new ContentionId("AW-L1"), 1, ContentionKind.CLAIM, Optional.of(s(awkward)), s(awkward),
+        NonEmpty.of(new NonfrivolousArgument(ArgumentMode.EXTEND, s(awkward), List.of())));
+    UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("AW"), s(awkward)),
+        new Body(small.body().purpose(), List.of(contention), List.of(), new Denials.NoneStated(s(awkward)), List.of(), small.body().verification()));
+    SqlitePaperRepository repository = TestStore.in(dir).repository();
+    repository.save(paper);
+    assertEquals(paper, repository.find(paper.id()).orElseThrow());
+  }
+
+  @Test
+  void loadsAreDeterministic() {
+    // the same database gives equal papers every time, in the order the lists were saved in
+    TestStore store = TestStore.in(dir);
+    store.repository().save(PersistenceFixtures.rich());
+    Paper<? extends Regime> first = store.repository().find(new PaperId("RICH")).orElseThrow();
+    for (int i = 0; i < 5; i++) assertEquals(first, store.repository().find(new PaperId("RICH")).orElseThrow());
+    assertEquals(PersistenceFixtures.rich(), first);
+  }
+
   @Test
   void nothingIsStoredByAPaperThatTheStoreCannotHold() throws SQLException {
     // the same refusal when the paper has already been written part of the way: the writer refuses before the database is touched

@@ -6,7 +6,6 @@ import java.util.Map;
 import java.util.Optional;
 
 import org.jdbi.v3.core.Handle;
-import org.jdbi.v3.core.mapper.reflect.ConstructorMapper;
 
 import io.github.metavacua.rule11.persistence.row.AuthorityRow;
 import io.github.metavacua.rule11.persistence.row.EvidenceRow;
@@ -75,9 +74,9 @@ final class InsertRows {
       return;
     }
     RegimeRow stored = handle.createQuery("SELECT id, improper_purpose_scope, safe_harbor_days, source_status FROM regime WHERE id = :id").bind("id", row.id())
-        .map(ConstructorMapper.of(RegimeRow.class)).one();
+        .map(RowMappers.to(RegimeRow.class)).one();
     List<RegimeExcludedCategoryRow> storedExcluded = handle.createQuery("SELECT regime_id, category FROM regime_excluded_category WHERE regime_id = :id ORDER BY category")
-        .bind("id", row.id()).map(ConstructorMapper.of(RegimeExcludedCategoryRow.class)).list();
+        .bind("id", row.id()).map(RowMappers.to(RegimeExcludedCategoryRow.class)).list();
     if (!stored.equals(row) || !storedExcluded.equals(regime.excluded()))
       throw new UnstorablePaperException("the store holds the regime " + row.id() + " as " + stored + " excluding " + storedExcluded
           + ", and the regime the paper names is " + row + " excluding " + regime.excluded());
@@ -85,7 +84,7 @@ final class InsertRows {
 
   private void authority(AuthorityRow row) {
     Optional<AuthorityRow> stored = handle.createQuery("SELECT id, kind, citation, url FROM authority WHERE id = :id").bind("id", row.id())
-        .map(ConstructorMapper.of(AuthorityRow.class)).findOne();
+        .map(RowMappers.to(AuthorityRow.class)).findOne();
     if (stored.isEmpty()) insert("INSERT INTO authority (id, kind, citation, url) VALUES (:id, :kind, :citation, :url)", row);
     else if (!stored.get().equals(row))
       throw new UnstorablePaperException("the store holds the authority " + row.id() + " as " + stored.get() + ", and the paper has " + row + ": one id names one authority");
@@ -93,7 +92,7 @@ final class InsertRows {
 
   private void evidence(EvidenceRow row) {
     Optional<EvidenceRow> stored = handle.createQuery("SELECT id, kind, description, source, locator, retrieved, sha256, held_in_repository FROM evidence WHERE id = :id")
-        .bind("id", row.id()).map(ConstructorMapper.of(EvidenceRow.class)).findOne();
+        .bind("id", row.id()).map(RowMappers.to(EvidenceRow.class)).findOne();
     if (stored.isEmpty())
       insert("INSERT INTO evidence (id, kind, description, source, locator, retrieved, sha256, held_in_repository) "
           + "VALUES (:id, :kind, :description, :source, :locator, :retrieved, :sha256, :heldInRepository)", row);
