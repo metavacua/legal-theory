@@ -20,7 +20,6 @@ import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
 import io.github.metavacua.rule11.domain.regime.SourceStatus;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
-import io.github.metavacua.rule11.support.Fixtures;
 
 /** The way out, with no database: what the rows of a paper hold, the rows of a regime, and what the store cannot hold. */
 class PaperToRowsTest {
@@ -29,51 +28,61 @@ class PaperToRowsTest {
 
   @Test
   void theRowsOfASignedPaperHoldItsStateItsSignatureAndItsSignersInOrder() {
-    PaperRows rows = toRows.paper(Fixtures.signed(Fixtures.everyKind()));
+    PaperRows rows = toRows.paper(PersistenceFixtures.signed("WS"));
     assertEquals("SIGNED", rows.paper().state());
-    assertEquals("VERIFIED", rows.paper().verification());
+    assertEquals("NOT_REQUIRED", rows.paper().verification());
+    assertEquals(Optional.empty(), rows.affidavit());
     assertEquals(List.of("ATTORNEY_OF_RECORD", "UNREPRESENTED_PARTY"), rows.signers().stream().map(SignerRow::kind).toList());
     assertEquals("2000-01-03", rows.signature().orElseThrow().signedOn());
     assertEquals("FRCP 11", rows.paper().regimeId());
+    assertEquals("This fixture denies no factual contention.", rows.paper().denialsStatement());
+    assertEquals(List.of(), rows.denials());
   }
 
   @Test
-  void theRowsOfAnUnsignedPaperHaveNoSignatureAndNoSigner() {
-    PaperRows rows = toRows.paper(Fixtures.everyKind());
+  void theRowsOfAnUnsignedPaperHaveNoSignatureAndNoSignerAndHoldItsAffidavitAndItsDenials() {
+    PaperRows rows = toRows.paper(PersistenceFixtures.unsigned("WU"));
     assertEquals("UNSIGNED", rows.paper().state());
     assertEquals(Optional.empty(), rows.signature());
     assertEquals(List.of(), rows.signers());
+    assertEquals("VERIFIED", rows.paper().verification());
+    assertEquals("A. Declarant (a placeholder)", rows.affidavit().orElseThrow().declarant());
+    assertEquals("", rows.paper().denialsStatement());
+    assertEquals(List.of("WARRANTED_ON_EVIDENCE", "BELIEF_OR_LACK_OF_INFORMATION"), rows.denials().stream().map(DenialRow::basis).toList());
   }
 
   @Test
   void theNoteOfProvenanceAndTheTopicsAreWrittenEmpty() {
-    PaperRows rows = toRows.paper(Fixtures.everyKind());
+    PaperRows rows = toRows.paper(PersistenceFixtures.unsigned("WN"));
     assertEquals("", rows.paper().provenanceNote());
     assertEquals(Set.of(""), Set.copyOf(rows.facts().stream().map(FactualContentionRow::topic).toList()));
   }
 
   @Test
-  void aDetailThatIsNotStatedIsWrittenAsTheSentinel() {
-    PaperRows rows = toRows.paper(Fixtures.everyKind());
+  void aDetailThatIsNotStatedIsWrittenAsTheSentinelAndAStatedOneAsItIs() {
+    PaperRows rows = toRows.paper(PersistenceFixtures.unsigned("WD"));
     IdentificationRow log = rows.identifications().stream().filter(i -> i.what().equals("the fixture log")).findFirst().orElseThrow();
     assertEquals("not stated in the source", log.whyLikely());
     assertEquals("not stated in the source", log.plan());
     IdentificationRow report = rows.identifications().stream().filter(i -> i.what().equals("the fixture report")).findFirst().orElseThrow();
-    assertEquals("the fixture expert has been retained", report.whyLikely());
+    assertEquals("an expert is retained", report.whyLikely());
+    assertEquals("a report is requested", report.plan());
     DenialIdentificationRow belief = rows.denialIdentifications().get(0);
-    assertEquals("not stated in the source", belief.whyLikely());
+    assertEquals("it is outside the fixture's records", belief.whyLikely());
+    assertEquals("not stated in the source", belief.plan());
   }
 
   @Test
   void theSourceOfAnAnticipatedContentionIsWrittenOnEveryOneOfItsIdentificationsAndNotOnTheOthers() {
-    PaperRows rows = toRows.paper(Fixtures.everyKind());
-    List<IdentificationRow> anticipated = rows.identifications().stream().filter(i -> i.factId().equals("FX-F2")).toList();
+    PaperRows rows = toRows.paper(PersistenceFixtures.unsigned("WA"));
+    List<IdentificationRow> anticipated = rows.identifications().stream().filter(i -> i.factId().equals("WA-F2")).toList();
     assertEquals(2, anticipated.size());
     for (IdentificationRow row : anticipated) {
       assertEquals("position 6", row.sourceRef());
       assertEquals("evidence/fixture.md", row.sourceHref());
     }
-    for (IdentificationRow row : rows.identifications().stream().filter(i -> !i.factId().equals("FX-F2")).toList()) {
+    assertEquals(2, rows.identifications().stream().filter(i -> !i.factId().equals("WA-F2")).count(), "the evidenced contention has one, and the other anticipated contention one");
+    for (IdentificationRow row : rows.identifications().stream().filter(i -> !i.factId().equals("WA-F2")).toList()) {
       assertEquals("", row.sourceRef());
       assertEquals("", row.sourceHref());
     }

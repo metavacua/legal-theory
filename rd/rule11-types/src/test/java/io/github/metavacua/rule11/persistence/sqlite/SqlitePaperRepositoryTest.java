@@ -28,12 +28,15 @@ import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
 import io.github.metavacua.rule11.domain.legal.Authority;
+import io.github.metavacua.rule11.domain.legal.AuthorityId;
+import io.github.metavacua.rule11.domain.legal.AuthorityKind;
 import io.github.metavacua.rule11.domain.legal.ContentionId;
 import io.github.metavacua.rule11.domain.legal.ContentionKind;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
 import io.github.metavacua.rule11.domain.paper.Body;
+import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.LinkBasis;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.paper.PaperId;
@@ -127,11 +130,13 @@ class SqlitePaperRepositoryTest {
   @Test
   void whatIsFoundIsTheSameWhicheverStoreItCameFrom() throws SQLException {
     TestStore first = TestStore.in(dir);
-    first.repository().save(Fixtures.signed(Fixtures.everyKind()));
-    Paper<? extends Regime> once = first.repository().find(new PaperId("FX1")).orElseThrow();
+    SignedPaper<Frcp11> paper = Fixtures.signed(Fixtures.everyKind());
+    first.repository().save(paper);
+    Paper<? extends Regime> once = first.repository().find(paper.id()).orElseThrow();
     SqlitePaperRepository second = TestStore.in(dir).repository();
     second.save(once);
-    assertEquals(once, second.find(new PaperId("FX1")).orElseThrow());
+    assertEquals(once, second.find(paper.id()).orElseThrow());
+    assertEquals(paper, once);
   }
 
   // ------------------------------------------------------------------------------------------------ no overwrite, and all or nothing
@@ -350,7 +355,7 @@ class SqlitePaperRepositoryTest {
   @Test
   void aDateOutsideTheYears0000To9999IsRefused() throws SQLException {
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
-    UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), new io.github.metavacua.rule11.domain.paper.Header(new PaperId("UH"), small.header().category(),
+    UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), new Header(new PaperId("UH"), small.header().category(),
         small.header().title(), small.header().court(), small.header().matter(), small.header().proponent(), LocalDate.of(10000, 1, 1)), small.body());
     assertUnstorable(paper, "10000");
   }
@@ -406,6 +411,36 @@ class SqlitePaperRepositoryTest {
         NonEmpty.of(new NonfrivolousArgument(ArgumentMode.EXTEND, s(awkward), List.of())));
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("AW"), s(awkward)),
         new Body(small.body().purpose(), List.of(contention), List.of(), new Denials.NoneStated(s(awkward)), List.of(), small.body().verification()));
+    SqlitePaperRepository repository = TestStore.in(dir).repository();
+    repository.save(paper);
+    assertEquals(paper, repository.find(paper.id()).orElseThrow());
+  }
+
+  @Test
+  void anAuthorityWithAnEmptyUrlIsNotAnAuthorityWithNoUrl() throws SQLException {
+    Authority empty = new Authority(new AuthorityId("AU-EMPTY"), AuthorityKind.RULE, "A rule with an empty url", Optional.of(""));
+    Authority none = new Authority(new AuthorityId("AU-NONE"), AuthorityKind.RULE, "A rule with no url", Optional.empty());
+    LegalContention contention = new LegalContention(new ContentionId("AE-L1"), 1, ContentionKind.CLAIM, Optional.empty(), s("A claim."),
+        NonEmpty.of(new ExistingLaw(NonEmpty.of(empty, none))));
+    UnsignedPaper<Frcp11> small = Fixtures.smallest();
+    UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("AE"), s("A paper")),
+        new Body(small.body().purpose(), List.of(contention), List.of(), new Denials.None(), List.of(), small.body().verification()));
+    TestStore store = TestStore.in(dir);
+    store.repository().save(paper);
+    assertEquals(paper, store.repository().find(paper.id()).orElseThrow());
+    assertEquals(List.of("", "NULL"), store.rows("SELECT coalesce(url, 'NULL') FROM authority ORDER BY id").stream().map(r -> r.get(0)).toList());
+  }
+
+  @Test
+  void datesAtTheEdgesOfTheRangeThatTheStoreHoldsAreKept() {
+    UnsignedPaper<Frcp11> small = Fixtures.smallest();
+    EvidenceItem oldest = new EvidenceItem(new EvidenceId("EV-DA"), EvidenceKind.WEB_PAGE, s("an item"), "https://example.invalid/da", "",
+        Optional.of(LocalDate.of(0, 1, 1)), Optional.empty(), false);
+    FactualContention fact = new FactualContention(new FactId("DA-F1"), 1, s("A."), Evidenced.by(NonEmpty.of(EvidenceLink.of(oldest))));
+    Header header = new Header(new PaperId("DA"), small.header().category(), small.header().title(), small.header().court(), small.header().matter(),
+        small.header().proponent(), LocalDate.of(9999, 12, 31));
+    UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), header,
+        new Body(small.body().purpose(), List.of(), List.of(fact), new Denials.None(), List.of(), small.body().verification()));
     SqlitePaperRepository repository = TestStore.in(dir).repository();
     repository.save(paper);
     assertEquals(paper, repository.find(paper.id()).orElseThrow());

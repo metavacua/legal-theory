@@ -17,6 +17,8 @@ import org.junit.jupiter.api.io.TempDir;
 import org.sqlite.SQLiteDataSource;
 
 import io.github.metavacua.rule11.domain.paper.PaperId;
+import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
+import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
 import io.github.metavacua.rule11.support.Fixtures;
@@ -61,8 +63,9 @@ class SqliteConnectionsTest {
       assertEquals(1, foreignKeys(connection));
     }
     SqlitePaperRepository repository = new SqlitePaperRepository(dataSource, RegimeCatalogue.standard());
-    repository.save(Fixtures.everyKind());
-    assertEquals(Fixtures.everyKind(), repository.find(new PaperId("FX1")).orElseThrow());
+    UnsignedPaper<Frcp11> paper = Fixtures.everyKind();
+    repository.save(paper);
+    assertEquals(paper, repository.find(paper.id()).orElseThrow());
   }
 
   @Test
