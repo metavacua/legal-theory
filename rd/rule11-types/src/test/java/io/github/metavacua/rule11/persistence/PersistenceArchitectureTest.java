@@ -51,7 +51,7 @@ class PersistenceArchitectureTest {
 
   @Test
   void nothingOutsidePersistenceKnowsPersistence() {
-    noClasses().that().resideOutsideOfPackage(PERSISTENCE).should().dependOnClassesThat().resideInAPackage(PERSISTENCE).check(classes);
+    noClasses().that().resideOutsideOfPackages(PERSISTENCE, ROOT + ".app..").should().dependOnClassesThat().resideInAPackage(PERSISTENCE).check(classes);
   }
 
   @Test

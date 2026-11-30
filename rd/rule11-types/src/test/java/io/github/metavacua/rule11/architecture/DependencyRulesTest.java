@@ -76,7 +76,9 @@ class DependencyRulesTest {
    * No class outside {@code render.xml} is allowed to import {@code javax.xml.stream}. If one has a reason (the Akoma Ntoso renderer reads the metadata of
    * the original certification with StAX's reader), the decision is to move it into {@code render.xml} or to list its qualified name here with the reason.
    */
-  private static final List<String> ALLOWED_TO_USE_STAX_OUTSIDE_RENDER_XML = List.of();
+  // Until the custom XML tree and writer in render.xml are replaced by the JDK's own DOM and serializer (and this rule with them), the reader of the
+  // original certification's metadata is the one class outside it that uses StAX.
+  private static final List<String> ALLOWED_TO_USE_STAX_OUTSIDE_RENDER_XML = List.of("io.github.metavacua.rule11.render.akn.MetaReader");
 
   @Test
   void onlyTheXmlWriterPackageMayUseStax() { rules.xmlStreamIsUsedOnlyByTheXmlWriter(ALLOWED_TO_USE_STAX_OUTSIDE_RENDER_XML).check(main); }
