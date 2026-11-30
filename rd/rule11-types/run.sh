@@ -27,6 +27,15 @@ step() { printf '\n== %s\n' "$*"; }
 step "1. the outline of Rule 11 is verbatim in the rule text"
 python3 -I tools/check_outline.py
 
+# The OASIS schema for Akoma Ntoso is an input of the tests as well as of step 5d, so it is fetched before the build (lib/ is not committed).
+XSD=lib/akn/akomantoso30.xsd
+if [ ! -s "$XSD" ]; then
+  mkdir -p lib/akn
+  BASE=https://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas
+  curl -sS -m 60 -o "$XSD" "$BASE/akomantoso30.xsd"
+  curl -sS -m 60 -o lib/akn/xml.xsd "$BASE/xml.xsd"
+fi
+
 step "2. build, then every test"
 "$MVN" -B -q verify
 cp target/generated/mapping.md mapping.md
@@ -47,14 +56,6 @@ java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -cp "target/classes:$(cat tar
 mkdir -p "$GEN/fixtures"
 cp target/fixture-documents/* "$GEN/fixtures/"
 
-XSD=lib/akn/akomantoso30.xsd
-if [ ! -s "$XSD" ]; then
-  mkdir -p lib/akn
-  BASE=https://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas
-  curl -sS -m 60 -o "$XSD" "$BASE/akomantoso30.xsd"
-  curl -sS -m 60 -o lib/akn/xml.xsd "$BASE/xml.xsd"
-fi
-
 {
   step "5a. the structure that Rule 11 specifies, and the state of the paper, in every XHTML document (RELAX NG by lxml and libxml2, Schematron, a structure check)"
   python3 -I tools/structure_check.py --all "$GEN"/*.xhtml "$GEN"/fixtures/*.xhtml
@@ -73,9 +74,9 @@ fi
     echo -n "schema, libxml2: "; xmllint --noout --schema "$XSD" "$f" 2>&1 | tail -1
     echo -n "schema, JDK:     "; java tools/ValidateXsd.java "$XSD" "$f" 2>&1 | grep -v 'Picked up' | head -1
     echo -n "Schematron, lxml: "; python3 -I tools/schematron_check.py spec/rule11-akn.sch "$f" | head -1
-    echo -n "references: "; python3 -I tools/resolve_refs.py "$f" "$MATTER_DIR" | tail -1
+    echo -n "references: "; python3 -I tools/resolve_refs.py "$f" "$MATTER_DIR"
   done
-  python3 -I tools/roundtrip.py "$ORIGINAL" "$GEN/certification.akn.xml" | tail -1
+  python3 -I tools/roundtrip.py "$ORIGINAL" "$GEN/certification.akn.xml"
 
   if [ "${RULE11_OPTIONAL:-0}" = 1 ]; then
     step "5e. optional: the W3C Nu HTML Checker and jing"

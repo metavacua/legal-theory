@@ -54,9 +54,11 @@ def main(rule_path, outline_path):
     for x in parts:
         print("  RESIDUE:", repr(x))
     print(f"coverage: {sum(covered)}/{len(rule)} characters ({100 * sum(covered) // len(rule)}%)")
+    return len(bad)
 
 
 if __name__ == "__main__":
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    main(sys.argv[1] if len(sys.argv) > 1 else os.path.join(root, "sources", "frcp11.txt"),
-         sys.argv[2] if len(sys.argv) > 2 else os.path.join(root, "spec", "rule11-outline.tsv"))
+    # a phrase of the outline that is not verbatim in the rule fails the run: the exit status is the number of such phrases (capped at 1)
+    sys.exit(1 if main(sys.argv[1] if len(sys.argv) > 1 else os.path.join(root, "sources", "frcp11.txt"),
+                       sys.argv[2] if len(sys.argv) > 2 else os.path.join(root, "spec", "rule11-outline.tsv")) else 0)
