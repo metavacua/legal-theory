@@ -1,23 +1,40 @@
 -- Relational instantiation of the Rule 11-derived model (SQLite). Comments name the rule phrase each part comes from.
 -- Declarative constraints reject malformed rows; violation VIEWS report the structural requirements that a row-by-row
--- constraint cannot express (a non-empty list, an alternative of rows). The loader must find the views empty.
+-- constraint cannot express (a non-empty list, exactly one of several alternatives). A well-formed database has an empty v_violation.
+--
+-- Conventions that tools/lift.py and the adapter persistence.sqlite rely on:
+--  * a text column that may be absent holds '' for absent and never blank text (heading, derivation, locator, source_ref, source_href,
+--    denials_statement); a date, a digest or a URL that may be absent is NULL;
+--  * rows that have an order are read in the order of their rowid, which is the order they were inserted in;
+--  * 'not stated in the source' in why_likely and plan is the database's sentinel for a detail that the signer did not state
+--    (Detail.NotStated in the model): at the boundary it is not text;
+--  * the discriminator columns (state, verification, kind, basis, mode) hold the names of the alternatives of the model, one of
+--    its records or enum constants each. An alternative is a record, so the columns that belong to one alternative only are NULL
+--    for the others, and a row set that does not have exactly one alternative's rows is reported by a view.
+--
+-- SQLite traps this file guards against: a CHECK that evaluates to NULL passes (so every CHECK is NULL-safe: NOT NULL columns,
+-- IS instead of =, IS NULL OR ...); a TEXT PRIMARY KEY accepts NULL unless NOT NULL is declared; an INTEGER column accepts text
+-- and 1.5 (so typeof() is checked); date() normalises 2000-02-30 to 2000-03-01 (so a date is checked by date(x) IS x);
+-- trim() trims spaces only; foreign keys are off unless each connection asks (the adapter does; the PRAGMA below is for the
+-- connection that runs this script); ':memory:' is a different database per connection.
 PRAGMA foreign_keys = ON;
 
 -- Regimes are DATA (rows): non-exclusive; Rule 11 is one row.   [t.title; b.1.purpose; c.2.s2.period; d.s1]
 CREATE TABLE regime (
-  id                     TEXT PRIMARY KEY,
+  id                     TEXT NOT NULL PRIMARY KEY CHECK (length(trim(id)) > 0),
   improper_purpose_scope TEXT NOT NULL CHECK (improper_purpose_scope IN ('ANY', 'PRIMARILY')),
-  safe_harbor_days       INTEGER NOT NULL CHECK (safe_harbor_days > 0),
+  safe_harbor_days       INTEGER NOT NULL CHECK (typeof(safe_harbor_days) = 'integer' AND safe_harbor_days > 0),
   source_status          TEXT NOT NULL CHECK (source_status IN ('PRIMARY_TEXT', 'SECONDARY_ONLY'))
 );
 CREATE TABLE regime_excluded_category (                      -- [d.s1] "Inapplicability to Discovery"
   regime_id TEXT NOT NULL REFERENCES regime (id),
-  category  TEXT NOT NULL,
+  category  TEXT NOT NULL CHECK (category IN ('PLEADING', 'WRITTEN_MOTION', 'OTHER_PAPER', 'DISCLOSURE',
+                      'DISCOVERY_REQUEST', 'DISCOVERY_RESPONSE', 'DISCOVERY_OBJECTION', 'DISCOVERY_MOTION')),
   PRIMARY KEY (regime_id, category)
 );
 
 CREATE TABLE paper (                                         -- [a.s1.paper; b.lead.presenting]
-  id                TEXT PRIMARY KEY,
+  id                TEXT NOT NULL PRIMARY KEY CHECK (id GLOB '[A-Za-z0-9]*' AND id NOT GLOB '*[^A-Za-z0-9._-]*'),
   regime_id         TEXT NOT NULL REFERENCES regime (id),
   category          TEXT NOT NULL CHECK (category IN ('PLEADING', 'WRITTEN_MOTION', 'OTHER_PAPER', 'DISCLOSURE',
                       'DISCOVERY_REQUEST', 'DISCOVERY_RESPONSE', 'DISCOVERY_OBJECTION', 'DISCOVERY_MOTION')),
@@ -25,12 +42,15 @@ CREATE TABLE paper (                                         -- [a.s1.paper; b.l
   court             TEXT NOT NULL CHECK (length(trim(court)) > 0),
   matter            TEXT NOT NULL CHECK (length(trim(matter)) > 0),
   proponent         TEXT NOT NULL CHECK (length(trim(proponent)) > 0),
-  doc_date          TEXT NOT NULL CHECK (doc_date GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]'),
-  provenance_note   TEXT NOT NULL DEFAULT '',
+  doc_date          TEXT NOT NULL CHECK (date(doc_date) IS doc_date),
+  provenance_note   TEXT NOT NULL DEFAULT '',                               -- not in the model: ignored on load, written empty
   purpose_text      TEXT NOT NULL CHECK (length(trim(purpose_text)) > 0),   -- [b.1.purpose] the signer's declared purpose
-  denials_statement TEXT NOT NULL DEFAULT '',                               -- [b.4.denials]
-  verification      TEXT NOT NULL DEFAULT 'NOT_REQUIRED' CHECK (verification IN ('NOT_REQUIRED', 'VERIFIED')),  -- [a.s3]
-  state             TEXT NOT NULL CHECK (state IN ('UNSIGNED', 'SIGNED'))   -- [a.s4.unsigned; a.s1.signed]
+  denials_statement TEXT NOT NULL DEFAULT '' CHECK (denials_statement = '' OR length(trim(denials_statement)) > 0),
+                                                                            -- [b.4.denials] non-empty: the paper states that it denies none (Denials.NoneStated);
+                                                                            -- empty with no denial rows: it says nothing about denials (Denials.None);
+                                                                            -- denial rows: Denials.Some (a statement and rows together are reported by a view)
+  verification      TEXT NOT NULL DEFAULT 'NOT_REQUIRED' CHECK (verification IN ('NOT_REQUIRED', 'VERIFIED')),  -- [a.s3] VERIFIED has an affidavit row
+  state             TEXT NOT NULL CHECK (state IN ('UNSIGNED', 'SIGNED'))   -- [a.s4.unsigned; a.s1.signed] SIGNED has a signature row and a signer row
 );
 CREATE TRIGGER paper_scope BEFORE INSERT ON paper                            -- [d.s1] a discovery paper is outside the regime
 WHEN EXISTS (SELECT 1 FROM regime_excluded_category x WHERE x.regime_id = NEW.regime_id AND x.category = NEW.category)
@@ -50,34 +70,39 @@ CREATE TABLE signer (                                        -- [a.s1.signed; a.
   telephone TEXT NOT NULL CHECK (length(trim(telephone)) > 0)
 );
 CREATE TABLE signature (                                     -- a human act, recorded
-  paper_id       TEXT PRIMARY KEY REFERENCES paper (id),
-  signed_on      TEXT NOT NULL CHECK (signed_on GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]'),
-  content_sha256 TEXT NOT NULL CHECK (length(content_sha256) = 64)
+  paper_id       TEXT NOT NULL PRIMARY KEY REFERENCES paper (id),
+  signed_on      TEXT NOT NULL CHECK (date(signed_on) IS signed_on),
+  content_sha256 TEXT NOT NULL CHECK (length(content_sha256) = 64 AND content_sha256 NOT GLOB '*[^0-9a-f]*')
+);
+CREATE TABLE affidavit (                                     -- [a.s3] "verified or accompanied by an affidavit": one row for a VERIFIED paper
+  paper_id  TEXT NOT NULL PRIMARY KEY REFERENCES paper (id),
+  declarant TEXT NOT NULL CHECK (length(trim(declarant)) > 0),
+  text      TEXT NOT NULL CHECK (length(trim(text)) > 0)
 );
 
-CREATE TABLE authority (                                     -- [b.2.existing]
-  id       TEXT PRIMARY KEY,
+CREATE TABLE authority (                                     -- [b.2.existing] one row per authority id, shared by every paper that cites it
+  id       TEXT NOT NULL PRIMARY KEY CHECK (id GLOB '[A-Za-z0-9]*' AND id NOT GLOB '*[^A-Za-z0-9._-]*'),
   kind     TEXT NOT NULL CHECK (kind IN ('CONSTITUTION', 'STATUTE', 'RULE', 'CASE', 'SECONDARY')),
   citation TEXT NOT NULL CHECK (length(trim(citation)) > 0),
   url      TEXT
 );
-CREATE TABLE evidence (                                      -- [b.3.support]
-  id                 TEXT PRIMARY KEY,
+CREATE TABLE evidence (                                      -- [b.3.support] one row per evidence id, shared by every paper and contention that cites it
+  id                 TEXT NOT NULL PRIMARY KEY CHECK (id GLOB '[A-Za-z0-9]*' AND id NOT GLOB '*[^A-Za-z0-9._-]*'),
   kind               TEXT NOT NULL CHECK (kind IN ('WEB_PAGE', 'DOCUMENT_EXCERPTS', 'RECORD_ARCHIVE', 'COMPILED_FINDINGS', 'AUTHOR_POSITION', 'SECONDARY_STATEMENT')),
   description        TEXT NOT NULL CHECK (length(trim(description)) > 0),
   source             TEXT NOT NULL CHECK (length(trim(source)) > 0),
   locator            TEXT NOT NULL DEFAULT '',
-  retrieved          TEXT CHECK (retrieved IS NULL OR retrieved GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]'),
-  sha256             TEXT CHECK (sha256 IS NULL OR length(sha256) = 64),
+  retrieved          TEXT CHECK (retrieved IS NULL OR date(retrieved) IS retrieved),
+  sha256             TEXT CHECK (sha256 IS NULL OR (length(sha256) = 64 AND sha256 NOT GLOB '*[^0-9a-f]*')),
   held_in_repository INTEGER NOT NULL CHECK (held_in_repository IN (0, 1))
 );
 
 CREATE TABLE legal_contention (                              -- [b.2.contentions]
-  id       TEXT PRIMARY KEY,
+  id       TEXT NOT NULL PRIMARY KEY CHECK (id GLOB '[A-Za-z0-9]*' AND id NOT GLOB '*[^A-Za-z0-9._-]*'),
   paper_id TEXT NOT NULL REFERENCES paper (id),
-  seq      INTEGER NOT NULL,
+  seq      INTEGER NOT NULL CHECK (typeof(seq) = 'integer' AND seq >= 1),
   kind     TEXT NOT NULL CHECK (kind IN ('CLAIM', 'DEFENSE', 'OTHER')),
-  heading  TEXT NOT NULL DEFAULT '',
+  heading  TEXT NOT NULL DEFAULT '' CHECK (heading = '' OR length(trim(heading)) > 0),
   text     TEXT NOT NULL CHECK (length(trim(text)) > 0),
   UNIQUE (paper_id, seq)
 );
@@ -90,40 +115,67 @@ CREATE TABLE warrant (                                       -- [b.2.existing; b
   CHECK ((kind = 'EXISTING_LAW' AND mode IS NULL AND argument IS NULL)
       OR (kind = 'ARGUMENT' AND mode IS NOT NULL AND argument IS NOT NULL AND length(trim(argument)) > 0))
 );
-CREATE TABLE warrant_authority (
+CREATE TABLE warrant_authority (                             -- the authorities of an existing-law warrant, the anchors of an argument
   warrant_id   INTEGER NOT NULL REFERENCES warrant (id),
   authority_id TEXT NOT NULL REFERENCES authority (id),
   PRIMARY KEY (warrant_id, authority_id)
 );
 
 CREATE TABLE factual_contention (                            -- [b.3.contentions]
-  id       TEXT PRIMARY KEY,
+  id       TEXT NOT NULL PRIMARY KEY CHECK (id GLOB '[A-Za-z0-9]*' AND id NOT GLOB '*[^A-Za-z0-9._-]*'),
   paper_id TEXT NOT NULL REFERENCES paper (id),
-  seq      INTEGER NOT NULL,
-  topic    TEXT NOT NULL DEFAULT '',
+  seq      INTEGER NOT NULL CHECK (typeof(seq) = 'integer' AND seq >= 1),
+  topic    TEXT NOT NULL DEFAULT '',                           -- not in the model: it labels a contention for selection (PaperRepository.factsOnTopics)
   text     TEXT NOT NULL CHECK (length(trim(text)) > 0),
   UNIQUE (paper_id, seq)
 );
 CREATE TABLE fact_evidence (                                 -- Evidenced: at least one row per supported contention (see views)
   fact_id     TEXT NOT NULL REFERENCES factual_contention (id),
   evidence_id TEXT NOT NULL REFERENCES evidence (id),
-  derivation  TEXT NOT NULL DEFAULT '',
+  derivation  TEXT NOT NULL DEFAULT '' CHECK (derivation = '' OR length(trim(derivation)) > 0),
   PRIMARY KEY (fact_id, evidence_id)
 );
 CREATE TABLE identification (                                -- [b.3.identified; b.3.anticipated] 'specifically so identified'
   id         INTEGER PRIMARY KEY,
   fact_id    TEXT NOT NULL REFERENCES factual_contention (id),
   what       TEXT NOT NULL CHECK (length(trim(what)) > 0),
-  why_likely TEXT NOT NULL CHECK (length(trim(why_likely)) > 0),
-  plan       TEXT NOT NULL CHECK (length(trim(plan)) > 0),
-  source_ref  TEXT NOT NULL DEFAULT '',
-  source_href TEXT NOT NULL DEFAULT ''
+  why_likely TEXT NOT NULL CHECK (length(trim(why_likely)) > 0),   -- 'not stated in the source' is the sentinel of Detail.NotStated
+  plan       TEXT NOT NULL CHECK (length(trim(plan)) > 0),         -- 'not stated in the source' is the sentinel of Detail.NotStated
+  source_ref  TEXT NOT NULL DEFAULT '' CHECK (source_ref = '' OR length(trim(source_ref)) > 0),
+  source_href TEXT NOT NULL DEFAULT '',
+  CHECK (source_href = '' OR source_ref <> '')                     -- a link needs the label of the source it links to
 );
 CREATE TABLE supports_edge (                                 -- a model link, not from the rule text
   legal_id TEXT NOT NULL REFERENCES legal_contention (id),
   fact_id  TEXT NOT NULL REFERENCES factual_contention (id),
   basis    TEXT NOT NULL CHECK (basis IN ('SHARED_SOURCE', 'AUTHOR_STATED', 'PROPOSED')),
   PRIMARY KEY (legal_id, fact_id)
+);
+CREATE TRIGGER supports_edge_same_paper BEFORE INSERT ON supports_edge   -- the model: a link refers to contentions that the paper has
+WHEN EXISTS (SELECT 1 FROM legal_contention l, factual_contention f WHERE l.id = NEW.legal_id AND f.id = NEW.fact_id AND l.paper_id <> f.paper_id)
+BEGIN SELECT RAISE(ABORT, 'a link joins contentions of two papers'); END;
+
+CREATE TRIGGER supports_edge_same_paper_update BEFORE UPDATE OF legal_id, fact_id ON supports_edge
+WHEN EXISTS (SELECT 1 FROM legal_contention l, factual_contention f WHERE l.id = NEW.legal_id AND f.id = NEW.fact_id AND l.paper_id <> f.paper_id)
+BEGIN SELECT RAISE(ABORT, 'a link joins contentions of two papers'); END;
+
+CREATE TABLE denial (                                        -- [b.4.denials] the denials of a paper that denies; rows are read in rowid order
+  id       TEXT NOT NULL PRIMARY KEY CHECK (id GLOB '[A-Za-z0-9]*' AND id NOT GLOB '*[^A-Za-z0-9._-]*'),
+  paper_id TEXT NOT NULL REFERENCES paper (id),
+  denies   TEXT NOT NULL CHECK (length(trim(denies)) > 0),
+  basis    TEXT NOT NULL CHECK (basis IN ('WARRANTED_ON_EVIDENCE', 'BELIEF_OR_LACK_OF_INFORMATION'))
+);
+CREATE TABLE denial_evidence (                               -- [b.4.warranted] WARRANTED_ON_EVIDENCE: at least one row per denial (see views)
+  denial_id   TEXT NOT NULL REFERENCES denial (id),
+  evidence_id TEXT NOT NULL REFERENCES evidence (id),
+  derivation  TEXT NOT NULL DEFAULT '' CHECK (derivation = '' OR length(trim(derivation)) > 0),
+  PRIMARY KEY (denial_id, evidence_id)
+);
+CREATE TABLE denial_identification (                         -- [b.4.identified; b.4.belief] BELIEF_OR_LACK_OF_INFORMATION: exactly one row per denial (see views)
+  denial_id  TEXT NOT NULL PRIMARY KEY REFERENCES denial (id),
+  what       TEXT NOT NULL CHECK (length(trim(what)) > 0),
+  why_likely TEXT NOT NULL CHECK (length(trim(why_likely)) > 0),   -- 'not stated in the source' is the sentinel of Detail.NotStated
+  plan       TEXT NOT NULL CHECK (length(trim(plan)) > 0)          -- 'not stated in the source' is the sentinel of Detail.NotStated
 );
 
 -- ------------------------------------------------------------------------------------------------
@@ -143,13 +195,69 @@ SELECT f.id AS object FROM factual_contention f
 WHERE NOT EXISTS (SELECT 1 FROM fact_evidence e WHERE e.fact_id = f.id)
   AND NOT EXISTS (SELECT 1 FROM identification i WHERE i.fact_id = f.id);
 
+CREATE VIEW v_source_disagreement AS                         -- the model has one source reference per anticipated fact: its identification rows must agree
+SELECT i.fact_id AS object FROM identification i
+GROUP BY i.fact_id
+HAVING count(DISTINCT i.source_ref) > 1 OR count(DISTINCT i.source_href) > 1;
+
+CREATE VIEW v_evidenced_identification_with_source AS        -- the model keeps a source reference for an anticipated fact only
+SELECT DISTINCT i.fact_id AS object FROM identification i
+WHERE (i.source_ref <> '' OR i.source_href <> '')
+  AND EXISTS (SELECT 1 FROM fact_evidence e WHERE e.fact_id = i.fact_id);
+
+CREATE VIEW v_warranted_denial_without_evidence AS           -- (b)(4): 'warranted on the evidence' needs at least one item of evidence
+SELECT d.id AS object FROM denial d
+WHERE d.basis = 'WARRANTED_ON_EVIDENCE' AND NOT EXISTS (SELECT 1 FROM denial_evidence e WHERE e.denial_id = d.id);
+
+CREATE VIEW v_belief_denial_without_identification AS        -- (b)(4): 'if specifically so identified' needs the identification
+SELECT d.id AS object FROM denial d
+WHERE d.basis = 'BELIEF_OR_LACK_OF_INFORMATION' AND NOT EXISTS (SELECT 1 FROM denial_identification i WHERE i.denial_id = d.id);
+
+CREATE VIEW v_denial_with_both_bases AS                      -- (b)(4): exactly one of the two bases, so the rows of the other are reported
+SELECT d.id AS object FROM denial d
+WHERE (d.basis = 'WARRANTED_ON_EVIDENCE' AND EXISTS (SELECT 1 FROM denial_identification i WHERE i.denial_id = d.id))
+   OR (d.basis = 'BELIEF_OR_LACK_OF_INFORMATION' AND EXISTS (SELECT 1 FROM denial_evidence e WHERE e.denial_id = d.id));
+
+CREATE VIEW v_denials_ambiguous AS                           -- (b)(4): a paper states that it denies none, or lists denials: not both
+SELECT p.id AS object FROM paper p
+WHERE p.denials_statement <> '' AND EXISTS (SELECT 1 FROM denial d WHERE d.paper_id = p.id);
+
 CREATE VIEW v_signed_without_signature AS                    -- (a): a signed paper has a signature and at least one signer
 SELECT p.id AS object FROM paper p
 WHERE p.state = 'SIGNED'
   AND (NOT EXISTS (SELECT 1 FROM signature s WHERE s.paper_id = p.id) OR NOT EXISTS (SELECT 1 FROM signer g WHERE g.paper_id = p.id));
 
+CREATE VIEW v_unsigned_with_signature AS                     -- (a): an unsigned paper has neither
+SELECT p.id AS object FROM paper p
+WHERE p.state = 'UNSIGNED'
+  AND (EXISTS (SELECT 1 FROM signature s WHERE s.paper_id = p.id) OR EXISTS (SELECT 1 FROM signer g WHERE g.paper_id = p.id));
+
+CREATE VIEW v_verified_without_affidavit AS                  -- (a): a verified paper has its affidavit
+SELECT p.id AS object FROM paper p
+WHERE p.verification = 'VERIFIED' AND NOT EXISTS (SELECT 1 FROM affidavit a WHERE a.paper_id = p.id);
+
+CREATE VIEW v_affidavit_without_verification AS              -- (a): an affidavit belongs to a verified paper
+SELECT p.id AS object FROM paper p
+WHERE p.verification <> 'VERIFIED' AND EXISTS (SELECT 1 FROM affidavit a WHERE a.paper_id = p.id);
+
+CREATE VIEW v_cross_paper_link AS                            -- the model: a link refers to contentions that the paper has
+SELECT e.legal_id || ' -> ' || e.fact_id AS object FROM supports_edge e
+JOIN legal_contention l ON l.id = e.legal_id
+JOIN factual_contention f ON f.id = e.fact_id
+WHERE l.paper_id <> f.paper_id;
+
 CREATE VIEW v_violation AS
 SELECT '11(b)(2)' AS provision, 'legal contention without a warrant' AS problem, object FROM v_unwarranted_legal
 UNION ALL SELECT '11(b)(2)', 'existing-law warrant without an authority', object FROM v_existing_law_without_authority
 UNION ALL SELECT '11(b)(3)', 'factual contention with neither evidence nor a specific identification', object FROM v_unsupported_fact
-UNION ALL SELECT '11(a)', 'signed paper without a signature or a signer', object FROM v_signed_without_signature;
+UNION ALL SELECT 'model', 'identification rows of one factual contention name different sources', object FROM v_source_disagreement
+UNION ALL SELECT 'model', 'identification of an evidenced factual contention names a source', object FROM v_evidenced_identification_with_source
+UNION ALL SELECT '11(b)(4)', 'denial warranted on the evidence without evidence', object FROM v_warranted_denial_without_evidence
+UNION ALL SELECT '11(b)(4)', 'denial based on belief or a lack of information without an identification', object FROM v_belief_denial_without_identification
+UNION ALL SELECT '11(b)(4)', 'denial with the support of the other basis as well', object FROM v_denial_with_both_bases
+UNION ALL SELECT '11(b)(4)', 'paper states that it denies nothing and also lists denials', object FROM v_denials_ambiguous
+UNION ALL SELECT '11(a)', 'signed paper without a signature or a signer', object FROM v_signed_without_signature
+UNION ALL SELECT '11(a)', 'unsigned paper with a signature or a signer', object FROM v_unsigned_with_signature
+UNION ALL SELECT '11(a)', 'verified paper without an affidavit', object FROM v_verified_without_affidavit
+UNION ALL SELECT '11(a)', 'affidavit for a paper that is not verified', object FROM v_affidavit_without_verification
+UNION ALL SELECT 'model', 'link joins contentions of two papers', object FROM v_cross_paper_link;

@@ -17,4 +17,14 @@ public interface PaperRepository {
 
   /** The ids of the factual contentions of a paper that carry any of the given topics. Topics label contentions for selection; the rule does not have them. */
   Set<FactId> factsOnTopics(PaperId id, Set<String> topics);
+
+  /**
+   * Stores a paper in the state it is in, the whole aggregate in one transaction: all of it is stored or none of it. A paper that is stored can be found
+   * again, equal to the paper that was saved.
+   *
+   * @throws IllegalStateException if a paper with the same id is already stored: nothing is overwritten, and nothing is changed
+   * @throws IllegalArgumentException if the store cannot hold the paper as it is, for example because it gives one id to two different items of evidence:
+   *                                  a store never changes a paper to make it fit
+   */
+  void save(Paper<? extends Regime> paper);
 }

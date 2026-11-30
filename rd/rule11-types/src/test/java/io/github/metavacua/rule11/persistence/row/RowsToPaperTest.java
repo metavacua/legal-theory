@@ -1,0 +1,365 @@
+package io.github.metavacua.rule11.persistence.row;
+
+import static io.github.metavacua.rule11.persistence.row.RowsEdit.change;
+import static io.github.metavacua.rule11.persistence.row.RowsEdit.with;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertInstanceOf;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.util.List;
+import java.util.Optional;
+import java.util.function.Consumer;
+
+import org.junit.jupiter.api.Test;
+
+import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
+import io.github.metavacua.rule11.domain.denial.Denials;
+import io.github.metavacua.rule11.domain.factual.Anticipated;
+import io.github.metavacua.rule11.domain.factual.Detail;
+import io.github.metavacua.rule11.domain.paper.Paper;
+import io.github.metavacua.rule11.domain.paper.SignedPaper;
+import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
+import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.domain.regime.Regime;
+import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
+import io.github.metavacua.rule11.persistence.PersistenceFixtures;
+import io.github.metavacua.rule11.support.Fixtures;
+
+/**
+ * The way in, with no database: rows that are a paper become the paper, and each way that rows can fail to be one is refused with a message that says which. Each
+ * refusal is applied to rows that load, and changes one thing, so that the refusal can only be that thing's.
+ */
+class RowsToPaperTest {
+
+  private static final RegimeCatalogue CATALOGUE = RegimeCatalogue.standard();
+  private final PaperToRows toRows = new PaperToRows(CATALOGUE);
+  private final RowsToPaper toPaper = new RowsToPaper(CATALOGUE);
+
+  /** Rows of an unsigned paper that is verified, lists denials of both bases, and has every kind of support. */
+  private RowsEdit unsigned() {
+    return RowsEdit.of(toRows.paper(PersistenceFixtures.unsigned("RA")));
+  }
+
+  /** Rows of a signed paper that is not verified and states that it denies nothing. */
+  private RowsEdit signed() {
+    return RowsEdit.of(toRows.paper(PersistenceFixtures.signed("RB")));
+  }
+
+  private void refused(RowsEdit edit, String mentions) {
+    CorruptStoreException e = assertThrows(CorruptStoreException.class, () -> toPaper.paper(edit.rows()));
+    assertTrue(e.getMessage().contains(mentions), () -> "the message should mention '" + mentions + "' but is: " + e.getMessage());
+  }
+
+  private void refusedUnsigned(Consumer<RowsEdit> change, String mentions) {
+    RowsEdit edit = unsigned();
+    change.accept(edit);
+    refused(edit, mentions);
+  }
+
+  private void refusedSigned(Consumer<RowsEdit> change, String mentions) {
+    RowsEdit edit = signed();
+    change.accept(edit);
+    refused(edit, mentions);
+  }
+
+  // ------------------------------------------------------------------------------------------------ the positive twins
+
+  @Test
+  void rowsThatAreAnUnsignedPaperBecomeIt() {
+    UnsignedPaper<Frcp11> paper = PersistenceFixtures.unsigned("RA");
+    Paper<? extends Regime> loaded = toPaper.paper(unsigned().rows());
+    assertEquals(paper, loaded);
+    assertInstanceOf(UnsignedPaper.class, loaded);
+  }
+
+  @Test
+  void rowsThatAreASignedPaperBecomeIt() {
+    SignedPaper<Frcp11> paper = PersistenceFixtures.signed("RB");
+    Paper<? extends Regime> loaded = toPaper.paper(signed().rows());
+    assertEquals(paper, loaded);
+    assertInstanceOf(SignedPaper.class, loaded);
+  }
+
+  @Test
+  void theFixturesOfTheModelCrossTheBoundaryAndComeBackEqual() {
+    List<Paper<Frcp11>> papers = List.of(Fixtures.everyKind(), Fixtures.signed(Fixtures.everyKind()), Fixtures.smallest(), PersistenceFixtures.rich());
+    for (Paper<Frcp11> paper : papers) assertEquals(paper, toPaper.paper(toRows.paper(paper)), "paper " + paper.id());
+  }
+
+  @Test
+  void theNoteOfProvenanceAndTheTopicsAreNotInTheModelAndAreIgnored() {
+    RowsEdit edit = unsigned();
+    edit.paper = with(edit.paper, "provenanceNote", "Drafted at the author's direction.");
+    change(edit.facts, 0, row -> with(row, "topic", "restraint"));
+    assertEquals(PersistenceFixtures.unsigned("RA"), toPaper.paper(edit.rows()));
+  }
+
+  // ------------------------------------------------------------------------------------------------ the sentinel
+
+  @Test
+  void theSentinelIsADetailThatIsNotStatedAndAnyOtherTextIsStated() {
+    RowsEdit edit = unsigned();
+    // the second identification of the second contention is the one the fixture states nothing for
+    IdentificationRow stated = edit.identifications.stream().filter(r -> r.factId().equals("RA-F2") && r.what().equals("the fixture log")).findFirst().orElseThrow();
+    assertEquals(StoredDetail.NOT_STATED, stated.whyLikely());
+    assertEquals(StoredDetail.NOT_STATED, stated.plan());
+
+    change(edit.identifications, edit.identifications.indexOf(stated), row -> with(with(row, "whyLikely", "because it was seen"), "plan", StoredDetail.NOT_STATED));
+    Anticipated anticipated = (Anticipated) toPaper.paper(edit.rows()).body().facts().get(1).support();
+    var identification = anticipated.identifications().toList().get(1);
+    assertEquals(new Detail.Stated(io.github.metavacua.rule11.shared.Statement.of("because it was seen")), identification.whyLikely());
+    assertEquals(new Detail.NotStated(), identification.plan());
+  }
+
+  @Test
+  void theSentinelOfADenialIdentificationIsADetailThatIsNotStated() {
+    Paper<? extends Regime> loaded = toPaper.paper(unsigned().rows());
+    Denials.Some denials = (Denials.Some) loaded.body().denials();
+    BeliefOrLackOfInformation belief = (BeliefOrLackOfInformation) denials.denials().toList().get(1).basis();
+    assertEquals(new Detail.NotStated(), belief.identification().plan());
+  }
+
+  // ------------------------------------------------------------------------------------------------ a column that names an alternative names none
+
+  @Test
+  void aStateThatIsNeitherUnsignedNorSignedIsRefused() {
+    refusedUnsigned(e -> e.paper = with(e.paper, "state", "PENDING"), "paper.state is 'PENDING', which is neither UNSIGNED nor SIGNED");
+  }
+
+  @Test
+  void aVerificationThatIsNeitherNotRequiredNorVerifiedIsRefused() {
+    refusedUnsigned(e -> e.paper = with(e.paper, "verification", "MAYBE"), "paper.verification is 'MAYBE'");
+  }
+
+  @Test
+  void aSignerThatIsNeitherAnAttorneyNorAnUnrepresentedPartyIsRefused() {
+    refusedSigned(e -> change(e.signers, 0, r -> with(r, "kind", "JUDGE")), "signer.kind is 'JUDGE'");
+  }
+
+  @Test
+  void aWarrantThatIsNeitherExistingLawNorAnArgumentIsRefused() {
+    refusedUnsigned(e -> change(e.warrants, 0, r -> with(r, "kind", "OPINION")), "warrant.kind is 'OPINION'");
+  }
+
+  @Test
+  void aDenialThatIsNeitherWarrantedNorBasedOnBeliefIsRefused() {
+    refusedUnsigned(e -> change(e.denials, 0, r -> with(r, "basis", "GUESS")), "denial.basis is 'GUESS'");
+  }
+
+  @Test
+  void aValueOfAVocabularyThatTheModelDoesNotHaveIsRefusedWithTheColumnAndTheValue() {
+    refusedUnsigned(e -> e.paper = with(e.paper, "category", "PLAIDING"), "paper.category is 'PLAIDING'");
+    refusedUnsigned(e -> change(e.legal, 0, r -> with(r, "kind", "PLAINTIFF")), "legal_contention.kind is 'PLAINTIFF'");
+    refusedUnsigned(e -> change(e.warrants, 1, r -> with(r, "mode", Optional.of("ABOLISH"))), "warrant.mode is 'ABOLISH'");
+    refusedUnsigned(e -> change(e.authorities, 0, r -> with(r, "kind", "HEARSAY")), "authority.kind is 'HEARSAY'");
+    refusedUnsigned(e -> change(e.evidence, 0, r -> with(r, "kind", "RUMOUR")), "evidence.kind is 'RUMOUR'");
+    refusedUnsigned(e -> change(e.edges, 0, r -> with(r, "basis", "HUNCH")), "supports_edge.basis is 'HUNCH'");
+  }
+
+  @Test
+  void aRegimeThatTheCatalogueDoesNotKnowIsRefused() {
+    refusedUnsigned(e -> e.paper = with(e.paper, "regimeId", "FRCP 12"), "the regime 'FRCP 12', which the catalogue does not know");
+  }
+
+  // ------------------------------------------------------------------------------------------------ the state of the paper and its rows agree
+
+  @Test
+  void aSignedPaperWithoutASignatureIsRefused() {
+    refusedSigned(e -> e.signature = Optional.empty(), "SIGNED and has no signature");
+  }
+
+  @Test
+  void aSignedPaperWithoutASignerIsRefused() {
+    refusedSigned(e -> e.signers.clear(), "SIGNED and has no signer");
+  }
+
+  @Test
+  void anUnsignedPaperWithASignatureIsRefusedNotLoadedWithoutIt() {
+    refusedUnsigned(e -> e.signature = Optional.of(new SignatureRow("RA", "2000-01-03", "a".repeat(64))), "UNSIGNED and has a signature or a signer");
+  }
+
+  @Test
+  void anUnsignedPaperWithASignerIsRefusedNotLoadedWithoutIt() {
+    refusedUnsigned(e -> e.signers.add(new SignerRow(0, "RA", "ATTORNEY_OF_RECORD", "A. Fixture", "an address", "a@example.invalid", "1")), "UNSIGNED and has a signature or a signer");
+  }
+
+  @Test
+  void aVerifiedPaperWithoutAnAffidavitIsRefused() {
+    refusedUnsigned(e -> e.affidavit = Optional.empty(), "VERIFIED and has no affidavit");
+  }
+
+  @Test
+  void anAffidavitForAPaperThatIsNotVerifiedIsRefusedNotLoadedWithoutIt() {
+    refusedUnsigned(e -> e.paper = with(e.paper, "verification", "NOT_REQUIRED"), "NOT_REQUIRED to be verified and has an affidavit");
+  }
+
+  @Test
+  void aPaperThatStatesThatItDeniesNothingAndListsDenialsIsRefused() {
+    refusedUnsigned(e -> e.paper = with(e.paper, "denialsStatement", "This paper denies nothing."), "states that it denies nothing and also lists denials");
+  }
+
+  // ------------------------------------------------------------------------------------------------ Rule 11(b): at least one, exactly one
+
+  @Test
+  void aLegalContentionWithoutAWarrantIsRefused() {
+    refusedUnsigned(e -> e.warrants.removeIf(w -> w.legalContentionId().equals("RA-L2")), "legal contention RA-L2");
+    refusedUnsigned(e -> e.warrants.removeIf(w -> w.legalContentionId().equals("RA-L2")), "it has no warrant");
+  }
+
+  @Test
+  void anExistingLawWarrantWithoutAnAuthorityIsRefused() {
+    refusedUnsigned(e -> e.warrantAuthorities.removeIf(a -> a.warrantId() == 1), "a warrant of existing law cites no authority");
+  }
+
+  @Test
+  void anExistingLawWarrantThatHasAnArgumentIsRefusedNotLoadedWithoutIt() {
+    refusedUnsigned(e -> change(e.warrants, 0, r -> with(r, "argument", Optional.of("an argument"))), "a warrant of existing law has a mode or an argument");
+    refusedUnsigned(e -> change(e.warrants, 0, r -> with(r, "mode", Optional.of("EXTEND"))), "a warrant of existing law has a mode or an argument");
+  }
+
+  @Test
+  void anArgumentWarrantWithoutAModeOrAnArgumentIsRefused() {
+    refusedUnsigned(e -> change(e.warrants, 1, r -> with(r, "mode", Optional.empty())), "an argument has no mode");
+    refusedUnsigned(e -> change(e.warrants, 1, r -> with(r, "argument", Optional.empty())), "an argument has no statement");
+  }
+
+  @Test
+  void aFactualContentionWithNeitherEvidenceNorAnIdentificationIsRefused() {
+    refusedUnsigned(e -> e.identifications.removeIf(i -> i.factId().equals("RA-F3")), "it has neither evidence nor an identification");
+  }
+
+  @Test
+  void aWarrantedDenialWithoutEvidenceIsRefused() {
+    refusedUnsigned(e -> e.denialEvidence.removeIf(d -> d.denialId().equals("RA-D1")), "a denial warranted on the evidence cites no evidence");
+  }
+
+  @Test
+  void aWarrantedDenialThatHasAnIdentificationAsWellIsRefused() {
+    refusedUnsigned(e -> e.denialIdentifications.add(new DenialIdentificationRow("RA-D1", "something", "a reason", "a plan")), "has an identification as well");
+  }
+
+  @Test
+  void aDenialBasedOnBeliefWithoutAnIdentificationIsRefused() {
+    refusedUnsigned(e -> e.denialIdentifications.clear(), "has 0 identifications, not one");
+  }
+
+  @Test
+  void aDenialBasedOnBeliefThatCitesEvidenceAsWellIsRefused() {
+    refusedUnsigned(e -> e.denialEvidence.add(new DenialEvidenceRow("RA-D2", "EV-PF1", "")), "cites evidence as well");
+  }
+
+  // ------------------------------------------------------------------------------------------------ the model has one source for an anticipated contention
+
+  @Test
+  void identificationRowsOfOneContentionThatNameDifferentSourcesAreRefused() {
+    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F2", 1), r -> with(r, "sourceRef", "position 7")), "its identifications name different sources");
+    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F2", 1), r -> with(r, "sourceHref", "evidence/other.md")), "its identifications name different sources");
+  }
+
+  @Test
+  void aSourceForTheIdentificationOfAContentionThatHasEvidenceIsRefusedNotDropped() {
+    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F1", 0), r -> with(r, "sourceRef", "position 6")), "the model keeps a source for a contention that is only identified");
+  }
+
+  @Test
+  void aLinkWithoutTheLabelOfItsSourceIsRefused() {
+    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F3", 0), r -> with(r, "sourceHref", "evidence/x.md")), "have a link and no source");
+  }
+
+  private static int indexOfFact(RowsEdit edit, String factId, int nth) {
+    int seen = 0;
+    for (int i = 0; i < edit.identifications.size(); i++)
+      if (edit.identifications.get(i).factId().equals(factId) && seen++ == nth) return i;
+    throw new IllegalArgumentException("no identification " + nth + " of " + factId);
+  }
+
+  // ------------------------------------------------------------------------------------------------ a row refers to a row that is not there
+
+  @Test
+  void anAuthorityThatTheStoreDoesNotHaveIsRefused() {
+    refusedUnsigned(e -> change(e.warrantAuthorities, 0, r -> with(r, "authorityId", "AU-GONE")), "the authority 'AU-GONE', which the store does not have");
+  }
+
+  @Test
+  void anItemOfEvidenceThatTheStoreDoesNotHaveIsRefused() {
+    refusedUnsigned(e -> change(e.factEvidence, 0, r -> with(r, "evidenceId", "EV-GONE")), "the evidence 'EV-GONE', which the store does not have");
+    refusedUnsigned(e -> change(e.denialEvidence, 0, r -> with(r, "evidenceId", "EV-GONE")), "the evidence 'EV-GONE', which the store does not have");
+  }
+
+  @Test
+  void aLinkToAContentionThatThePaperDoesNotHaveIsRefused() {
+    refusedUnsigned(e -> change(e.edges, 0, r -> with(r, "factId", "RA-F9")), "RA-F9");
+    refusedUnsigned(e -> change(e.edges, 0, r -> with(r, "legalId", "RA-L9")), "RA-L9");
+  }
+
+  // ------------------------------------------------------------------------------------------------ the constructors of the model
+
+  @Test
+  void twoContentionsWithOneNumberOrOneIdAreRefused() {
+    refusedUnsigned(e -> change(e.legal, 1, r -> with(r, "seq", 1)), "two legal contentions are numbered 1");
+    refusedUnsigned(e -> change(e.facts, 1, r -> with(r, "seq", 1)), "two factual contentions are numbered 1");
+    refusedUnsigned(e -> e.denials.add(e.denials.get(0)), "two denials have the id RA-D1");
+  }
+
+  @Test
+  void aContentionNumberedBelowOneIsRefused() {
+    refusedUnsigned(e -> change(e.legal, 0, r -> with(r, "seq", 0)), "numbered from 1");
+  }
+
+  @Test
+  void blankTextIsRefusedWithTheColumnItIsIn() {
+    refusedUnsigned(e -> change(e.legal, 0, r -> with(r, "text", "   ")), "legal_contention.text");
+    refusedUnsigned(e -> change(e.legal, 0, r -> with(r, "heading", "  ")), "legal_contention.heading");
+    refusedUnsigned(e -> change(e.facts, 0, r -> with(r, "text", "")), "factual_contention.text");
+    refusedUnsigned(e -> e.paper = with(e.paper, "title", " "), "paper.title");
+    refusedUnsigned(e -> change(e.denials, 0, r -> with(r, "denies", " ")), "denial.denies");
+    refusedUnsigned(e -> change(e.identifications, 0, r -> with(r, "what", "\t")), "identification.what");
+  }
+
+  @Test
+  void textThatXmlCannotCarryIsRefused() {
+    refusedUnsigned(e -> change(e.legal, 0, r -> with(r, "text", "a claim\u0001")), "U+0001");
+  }
+
+  @Test
+  void aDateThatIsNotADateIsRefused() {
+    refusedUnsigned(e -> e.paper = with(e.paper, "docDate", "2000-02-30"), "paper.doc_date is '2000-02-30'");
+    refusedUnsigned(e -> change(e.evidence, 0, r -> with(r, "retrieved", Optional.of("yesterday"))), "evidence.retrieved is 'yesterday'");
+  }
+
+  @Test
+  void aDigestThatIsNotADigestIsRefused() {
+    refusedUnsigned(e -> change(e.evidence, 1, r -> with(r, "sha256", Optional.of("abc"))), "evidence.sha256");
+    refusedSigned(e -> e.signature = Optional.of(with(e.signature.orElseThrow(), "contentSha256", "F".repeat(64))), "signature.content_sha256");
+  }
+
+  @Test
+  void aFlagThatIsNeitherZeroNorOneIsRefused() {
+    refusedUnsigned(e -> change(e.evidence, 0, r -> with(r, "heldInRepository", 2)), "evidence.held_in_repository is 2");
+  }
+
+  @Test
+  void anIdThatIsNotAnIdIsRefused() {
+    refusedUnsigned(e -> e.paper = with(e.paper, "id", "a b"), "a paper id is letters, digits");
+    refusedUnsigned(e -> change(e.legal, 0, r -> with(r, "id", "a b")), "a contention id is letters, digits");
+  }
+
+  @Test
+  void aPaperOfADiscoveryCategoryIsOutsideTheScopeOfTheRegime() {
+    refusedUnsigned(e -> e.paper = with(e.paper, "category", "DISCOVERY_REQUEST"), "outside the scope of Fed. R. Civ. P. 11");
+  }
+
+  @Test
+  void aSignerWithoutContactDetailsIsRefused() {
+    refusedSigned(e -> change(e.signers, 0, r -> with(r, "email", " ")), "e-mail address must not be blank");
+  }
+
+  @Test
+  void theMessageNamesThePaperAndTheRowItFailedAt() {
+    RowsEdit edit = unsigned();
+    change(edit.legal, 1, r -> with(r, "text", " "));
+    CorruptStoreException e = assertThrows(CorruptStoreException.class, () -> toPaper.paper(edit.rows()));
+    assertTrue(e.getMessage().startsWith("paper RA: legal contention RA-L2: legal_contention.text"), e.getMessage());
+  }
+}
