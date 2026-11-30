@@ -104,7 +104,7 @@ with `rejects={"db"}`.
     mvn -B -q verify                                          # includes everything above except jing and vnu
     python3 -I tools/structure_check.py --all target/fixture-documents/*.xhtml
     python3 -I tools/mutate.py --all-controls --seed 7        # more cases; target/mutation-report.txt
-    tools/jing_check.sh ; tools/vnu_check.sh                  # or: mvn -Drule11.optional=true -Dtest=OptionalValidatorsTest test
+    tools/jing_check.sh ; tools/vnu_check.sh                  # or: mvn -Drule11.optional=true -Dtest=StandardsValidatorsTest test
 
 The Nu HTML Checker finds no error in the controls. It warns ("Section lacks heading") of each paragraph that has no heading, since a paragraph is a `section`,
 and of the `h1` of the title inside the identity section; these are advice, counted and not failed.

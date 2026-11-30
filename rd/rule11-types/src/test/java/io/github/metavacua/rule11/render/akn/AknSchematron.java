@@ -12,11 +12,13 @@ import java.util.List;
 
 import org.w3c.dom.Document;
 
+import io.github.metavacua.rule11.verify.Tool;
+
 /**
  * The rules of {@code spec/rule11-akn.sch}, run by lxml's ISO Schematron in Python ({@code python3 -I}): the JDK has no Schematron, and the rules are not run
  * by a Java library (that is why the project has none). libxml2's {@code xmllint --schematron} cannot compile these rules (it does not know {@code let}, nor
  * an axis in a context), so lxml is the engine. The result of a run is the ids of the asserts that failed, in the order they fired, so that a test can say
- * which rule a document broke. The tests that use it need {@code python3} with lxml, and are skipped where it is not (see {@link Python#hasLxml()}).
+ * which rule a document broke. The tests that use it need {@code python3} with lxml, and fail where it is not (see {@link Tool#require(Tool.Need)}).
  */
 final class AknSchematron {
 
@@ -34,14 +36,10 @@ final class AknSchematron {
 
   /** The ids of the asserts that the file fails; empty if the document satisfies every rule. */
   List<String> failures(Path file) {
-    try {
-      Python.Result result = Python.run("-c", SCRIPT, RULES.toString(), file.toString());
-      assertEquals(0, result.exitStatus(), "lxml could not run " + RULES + " on " + file + ":\n" + result.output());
-      String ids = result.output().strip();
-      return ids.isEmpty() ? List.of() : Arrays.asList(ids.split(" "));
-    } catch (IOException e) {
-      throw new UncheckedIOException(e);
-    }
+    Tool.Result result = Tool.python("-c", SCRIPT, RULES, file);
+    assertEquals(0, result.exit(), "lxml could not run " + RULES + " on " + file + ":\n" + result.output());
+    String ids = result.output().strip();
+    return ids.isEmpty() ? List.of() : Arrays.asList(ids.split(" "));
   }
 
   /** The ids of the asserts that the document fails; empty if the document satisfies every rule. */

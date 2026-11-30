@@ -10,7 +10,6 @@ import static io.github.metavacua.rule11.render.akn.DomEdit.setText;
 import static io.github.metavacua.rule11.render.akn.DomEdit.unwrap;
 import static io.github.metavacua.rule11.render.akn.DomEdit.unwrapRefs;
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assumptions.assumeTrue;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
@@ -34,12 +33,13 @@ import io.github.metavacua.rule11.compose.Rule11Composer;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.support.Fixtures;
+import io.github.metavacua.rule11.verify.Tool;
 
 /**
  * The Schematron rules of {@code spec/rule11-akn.sch}, which say what the Akoma Ntoso schema cannot. A document that is right passes every rule. For each rule
  * there is a document that is made wrong in one way, as an edit of the DOM of a right one, and the test says which rules it breaks, exactly; and whether the
  * schema would have accepted it, which for most of the edits it would: those are the defects that only these rules find. The rules are run by lxml (see
- * {@link AknSchematron}: the JDK has no Schematron), so these tests are skipped where {@code python3} with lxml is not.
+ * {@link AknSchematron}), so these tests need {@code python3} with lxml.
  */
 class AknSchematronTest {
 
@@ -51,7 +51,7 @@ class AknSchematronTest {
 
   private Document akn(Paper<Frcp11> paper) { return AknSupport.parse(renderer.render(composer.compose(paper))); }
 
-  private static void needPython() { assumeTrue(Python.hasLxml(), "python3 with lxml is not available here, so the rules of spec/rule11-akn.sch are not run"); }
+  private static void needPython() { Tool.require(Tool.PYTHON); }
 
   // ------------------------------------------------------------------------------------------------ the documents that are right
 

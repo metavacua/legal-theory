@@ -2,7 +2,6 @@ package io.github.metavacua.rule11.render.akn;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
-import static org.junit.jupiter.api.Assumptions.assumeTrue;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -12,26 +11,25 @@ import java.nio.file.Path;
 import java.util.List;
 import java.util.stream.Stream;
 
-import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
 
 import io.github.metavacua.rule11.compose.Rule11Composer;
+import io.github.metavacua.rule11.verify.Tool;
 
 /**
  * {@code tools/roundtrip.py}: that what the repository's certification says is what the regenerated Akoma Ntoso says. The script is run as a program, on a
- * hand-made pair of small files and on the renderer's own output, and it is run only where {@code python3} with lxml is.
+ * hand-made pair of small files and on the renderer's own output, and it needs {@code python3} with lxml.
  */
 class RoundtripScriptTest {
 
   private static final Path SCRIPT = Path.of("tools", "roundtrip.py");
 
-  @BeforeAll
-  static void pythonWithLxmlIsNeeded() {
-    assumeTrue(Python.hasLxml(), "python3 with lxml is not available here, so tools/roundtrip.py is not run");
-  }
+  @BeforeEach
+  void pythonWithLxmlIsNeeded() { Tool.require(Tool.PYTHON); }
 
   private static String resource(String name) throws IOException {
     try (InputStream in = RoundtripScriptTest.class.getResourceAsStream("/akn/" + name)) {
@@ -57,8 +55,8 @@ class RoundtripScriptTest {
   @Test
   void theHandMadePairHasNoDifference(@TempDir Path dir) throws IOException {
     Path regenerated = Files.writeString(dir.resolve("regenerated.akn.xml"), resource("roundtrip-regenerated.akn.xml"));
-    Python.Result result = Python.script(SCRIPT, original(dir), regenerated);
-    assertEquals(0, result.exitStatus(), result.output());
+    Tool.Result result = Tool.python(SCRIPT, original(dir), regenerated);
+    assertEquals(0, result.exit(), result.output());
     assertEquals("paragraphs compared: 6 | differences: 0", result.lastLine());
     assertTrue(result.output().contains("not carried (not differences): 1 refs inside contention texts, 1 sql blocks"), result.output());
   }
@@ -66,20 +64,20 @@ class RoundtripScriptTest {
   @Test
   void whatTheRendererWritesForThePaperHasNoDifferenceFromTheOriginalThatPaperWasLiftedFrom(@TempDir Path dir) throws IOException {
     Path regenerated = Files.writeString(dir.resolve("rendered.akn.xml"), AknSupport.renderer().render(new Rule11Composer().compose(AknPapers.certificationShape())));
-    Python.Result result = Python.script(SCRIPT, original(dir), regenerated);
-    assertEquals(0, result.exitStatus(), result.output());
+    Tool.Result result = Tool.python(SCRIPT, original(dir), regenerated);
+    assertEquals(0, result.exit(), result.output());
     assertEquals("paragraphs compared: 6 | differences: 0", result.lastLine());
   }
 
   @Test
   void aChangeOfLayoutOnlyIsNotADifference(@TempDir Path dir) throws IOException {
     String twoWarrants = "<p>Warranted by: existing law (Fixture Code section 1 (a placeholder)).</p>\n              <p>Warranted by: a nonfrivolous argument";
-    Python.Result merged = Python.script(SCRIPT, original(dir), regenerated(dir, twoWarrants, "<p>Warranted by: existing law, and a nonfrivolous argument"));
-    assertEquals(0, merged.exitStatus(), "the two warrants of a contention in one sentence: " + merged.output());
-    Python.Result noAnchors = Python.script(SCRIPT, original(dir), regenerated(dir, "<p>Existing law: <ref href=\"https://example.invalid/fixture-v-fixture\">Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)</ref>.</p>", ""));
-    assertEquals(0, noAnchors.exitStatus(), "the existing law an argument builds on is not a warrant: " + noAnchors.output());
-    Python.Result reworded = Python.script(SCRIPT, original(dir), regenerated(dir, "<heading>Claims, defenses, and other legal contentions</heading>", "<heading>Anything</heading>"));
-    assertEquals(0, reworded.exitStatus(), "the heading of a section is not content of a contention: " + reworded.output());
+    Tool.Result merged = Tool.python(SCRIPT, original(dir), regenerated(dir, twoWarrants, "<p>Warranted by: existing law, and a nonfrivolous argument"));
+    assertEquals(0, merged.exit(), "the two warrants of a contention in one sentence: " + merged.output());
+    Tool.Result noAnchors = Tool.python(SCRIPT, original(dir), regenerated(dir, "<p>Existing law: <ref href=\"https://example.invalid/fixture-v-fixture\">Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)</ref>.</p>", ""));
+    assertEquals(0, noAnchors.exit(), "the existing law an argument builds on is not a warrant: " + noAnchors.output());
+    Tool.Result reworded = Tool.python(SCRIPT, original(dir), regenerated(dir, "<heading>Claims, defenses, and other legal contentions</heading>", "<heading>Anything</heading>"));
+    assertEquals(0, reworded.exit(), "the heading of a section is not content of a contention: " + reworded.output());
   }
 
   // ------------------------------------------------------------------------------------------------ the differences
@@ -117,8 +115,8 @@ class RoundtripScriptTest {
   @ParameterizedTest(name = "{0}")
   @MethodSource("differences")
   void aDifferenceInContentIsReportedWithTheParagraphAndTheAspect(Difference difference, @TempDir Path dir) throws IOException {
-    Python.Result result = Python.script(SCRIPT, original(dir), regenerated(dir, difference.from, difference.to));
-    assertEquals(1, result.exitStatus(), result.output());
+    Tool.Result result = Tool.python(SCRIPT, original(dir), regenerated(dir, difference.from, difference.to));
+    assertEquals(1, result.exit(), result.output());
     assertTrue(result.output().contains(difference.reported), "expected '" + difference.reported + "' in:\n" + result.output());
     assertTrue(result.lastLine().startsWith("paragraphs compared: ") && !result.lastLine().endsWith("differences: 0"), result.lastLine());
   }
@@ -128,8 +126,8 @@ class RoundtripScriptTest {
     Path regenerated = Files.writeString(dir.resolve("regenerated.akn.xml"), resource("roundtrip-regenerated.akn.xml"));
     Path original = Files.writeString(dir.resolve("original.akn.xml"),
         resource("roundtrip-original.akn.xml").replace("Warrant: a nonfrivolous argument for establishing new law.", "Warrant: a nonfrivolous argument for establishing old law."));
-    Python.Result result = Python.script(SCRIPT, original, regenerated);
-    assertEquals(1, result.exitStatus(), result.output());
+    Tool.Result result = Tool.python(SCRIPT, original, regenerated);
+    assertEquals(1, result.exit(), result.output());
     assertTrue(result.output().contains("rule11b2_para_2: warrant differs: words only in the original: ['old']; words only in the regenerated file: ['new']"), result.output());
   }
 
@@ -137,12 +135,12 @@ class RoundtripScriptTest {
 
   @Test
   void aWrongNumberOfArgumentsAFileThatIsNotThereAndXmlThatIsBrokenAreExitStatus2(@TempDir Path dir) throws IOException {
-    assertEquals(2, Python.script(SCRIPT).exitStatus());
-    assertEquals(2, Python.script(SCRIPT, original(dir)).exitStatus());
-    assertEquals(2, Python.script(SCRIPT, original(dir), dir.resolve("absent.xml")).exitStatus());
+    assertEquals(2, Tool.python(SCRIPT).exit());
+    assertEquals(2, Tool.python(SCRIPT, original(dir)).exit());
+    assertEquals(2, Tool.python(SCRIPT, original(dir), dir.resolve("absent.xml")).exit());
     Path broken = Files.writeString(dir.resolve("broken.xml"), "<akomaNtoso>");
-    Python.Result result = Python.script(SCRIPT, original(dir), broken);
-    assertEquals(2, result.exitStatus(), result.output());
+    Tool.Result result = Tool.python(SCRIPT, original(dir), broken);
+    assertEquals(2, result.exit(), result.output());
     assertTrue(result.output().contains("cannot read a file"), result.output());
   }
 }

@@ -1,7 +1,6 @@
 package io.github.metavacua.rule11.render.akn;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assumptions.assumeTrue;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -11,10 +10,10 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 
 import io.github.metavacua.rule11.compose.Rule11Composer;
+import io.github.metavacua.rule11.verify.Tool;
 
 /**
- * The hand-made pair of files on which {@code tools/roundtrip.py} is tested: that the files are what they claim to be, whether or not {@code python3} is here to
- * run the script. The original is in the layout of the repository's certification and the regenerated file is in the layout of the renderer.
+ * The hand-made pair of files on which {@code tools/roundtrip.py} is tested: that the files are what they claim to be. The original is in the layout of the repository's certification and the regenerated file is in the layout of the renderer.
  */
 class HandMadePairTest {
 
@@ -41,7 +40,7 @@ class HandMadePairTest {
 
   @Test
   void theRegeneratedFileSatisfiesTheRulesOfRule11() throws IOException {
-    assumeTrue(Python.hasLxml(), "python3 with lxml is not available here, so the rules of spec/rule11-akn.sch are not run");
+    Tool.require(Tool.PYTHON);
     assertEquals(List.of(), new AknSchematron().failures(AknSupport.parse(resource("roundtrip-regenerated.akn.xml"))));
   }
 

@@ -70,6 +70,12 @@
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
         <version>3.6.1</version>
+        <!-- The tests read three system properties, which Maven passes on from its command line to the tests:
+               -Drule11.external=skip   what a test does when a program that it needs is not on the machine (python3 with lxml, xmllint, or the download of jing).
+                                        By default it FAILS, with a message that names the program and this way out: a check that is skipped when its program
+                                        is missing is not a check. With skip, it is skipped, and the number of tests that did not run is printed when the run ends.
+               -Drule11.optional=true   also runs the checks that download a larger program (the W3C Nu HTML Checker).
+               -Drule11.update=true     writes the grammar under spec/ from the Java types instead of comparing with it (mvn -Dtest=StructureExportTest test). -->
       </plugin>
     </plugins>
   </build>
