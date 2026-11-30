@@ -19,8 +19,8 @@ import io.github.metavacua.rule11.document.signature.SignedPart;
 import io.github.metavacua.rule11.document.signature.UnsignedPart;
 
 /**
- * The grammar and the table of the document's structure are generated from the Java types, and the copies committed under {@code spec/} must be what the
- * types give: a change to the types that is not followed by a change to the grammar fails the build. To accept a change, regenerate the copies with
+ * The grammar of the document's structure is generated from the Java types, and the copy committed under {@code spec/} must be what the types give: a change to
+ * the types that is not followed by a change to the grammar fails the build. To accept a change, regenerate the copy with
  * {@code mvn -Dtest=StructureExportTest -Drule11.update=true test}, read the difference, and commit it.
  */
 class StructureExportTest {
@@ -31,25 +31,20 @@ class StructureExportTest {
   private final Structure structure = new StructureExporter().export(Document.class);
 
   @Test
-  void theCommittedGrammarAndTableAreWhatTheTypesGive() throws IOException {
+  void theCommittedGrammarIsWhatTheTypesGive() throws IOException {
     String rng = new RelaxNgWriter().write(structure);
-    String tsv = new StructureTsv().write(structure);
     Files.createDirectories(TARGET);
     Files.writeString(TARGET.resolve("rule11-document.rng"), rng);
-    Files.writeString(TARGET.resolve("document-structure.tsv"), tsv);
     if (Boolean.getBoolean("rule11.update")) {
       Files.writeString(SPEC.resolve("rule11-document.rng"), rng);
-      Files.writeString(SPEC.resolve("document-structure.tsv"), tsv);
       return;
     }
     assertSame("spec/rule11-document.rng", Files.readString(SPEC.resolve("rule11-document.rng")), rng);
-    assertSame("spec/document-structure.tsv", Files.readString(SPEC.resolve("document-structure.tsv")), tsv);
   }
 
   @Test
-  void theGeneratedFilesDoNotDependOnTheRun() {
+  void theGeneratedGrammarDoesNotDependOnTheRun() {
     assertEquals(new RelaxNgWriter().write(structure), new RelaxNgWriter().write(new StructureExporter().export(Document.class)));
-    assertEquals(new StructureTsv().write(structure), new StructureTsv().write(new StructureExporter().export(Document.class)));
   }
 
   @Test

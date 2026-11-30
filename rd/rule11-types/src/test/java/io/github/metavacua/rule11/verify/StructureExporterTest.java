@@ -286,19 +286,6 @@ class StructureExporterTest {
     assertTrue(existing.getElementsByTagNameNS("*", "element").getLength() == 0, "a group has no element of its own");
   }
 
-  @Test
-  void theTableHasARowForEachComponentAndTheWordsForItsMultiplicity() {
-    String tsv = new StructureTsv().write(exporter.export(Sec.class));
-    List<String> lines = tsv.lines().toList();
-    assertEquals("type\tkind\tlevel\tposition\tcomponent\tjava_type\trole\tmultiplicity\tprovisions", lines.get(0));
-    assertTrue(lines.contains("StructureExporterTest.Sec\tnode\tsection\t3\tmaybe\tOptional<StructureExporterTest.Para>\tchild\toptional\t"), tsv);
-    assertTrue(lines.contains("StructureExporterTest.Sec\tnode\tsection\t5\tsome\tList<StructureExporterTest.Para>\tchild\tone-or-more\t"), tsv);
-    assertTrue(lines.contains("StructureExporterTest.Para\tnode\tparagraph\t1\tid\tString\tdata\tone\t"), tsv);
-    assertTrue(lines.contains("StructureExporterTest.Warrant\tchoice\t\t1\t\tStructureExporterTest.Argument\talternative\talternative\t"), tsv);
-    assertTrue(lines.contains("StructureExporterTest.SentD\tplace\tparagraph\t6\twarrants\tStructureExporterTest.Para\tsentence\tmany\t"), tsv);
-    assertTrue(tsv.endsWith("\n"));
-  }
-
   // ---------------------------------------------------------------------------------------------------- reading the grammar back
 
   private static Element defineOf(String grammar, String name) throws Exception {

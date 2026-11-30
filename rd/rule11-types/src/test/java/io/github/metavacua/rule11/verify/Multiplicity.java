@@ -7,14 +7,7 @@ import java.util.List;
  * or more ({@code List<T>}). These are the four multiplicities of a grammar, and they are all that the document's records use.
  */
 enum Multiplicity {
-  ONE("one"), OPTIONAL("optional"), MANY("many"), ONE_OR_MORE("one-or-more");
-
-  private final String label;
-
-  Multiplicity(String label) { this.label = label; }
-
-  /** The word used for this multiplicity in {@code spec/document-structure.tsv}. */
-  String label() { return label; }
+  ONE, OPTIONAL, MANY, ONE_OR_MORE;
 
   /** The multiplicity of something that occurs {@code inner} times inside something that occurs {@code this} many times. */
   Multiplicity then(Multiplicity inner) {

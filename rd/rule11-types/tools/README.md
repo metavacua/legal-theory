@@ -9,7 +9,6 @@ The checks are independent of the code that built the document: not the composer
 | File | What it is |
 |---|---|
 | `../spec/rule11-document.rng` | **Oracle 1.** A RELAX NG grammar (ISO/IEC 19757-2, XML syntax) *generated from the Java types by reflection*. Do not edit. |
-| `../spec/document-structure.tsv` | The same structure as a table: for each record, each component, its role, its multiplicity, and the provisions of the rule named by `@Provision`. Generated. |
 | `rule11-xhtml.sch` | **Oracle 2, first implementation.** ISO Schematron (XPath 1.0), written by hand from the text of the rule. |
 | `Schematron.java`, `schematron_check.py` | The two Schematron engines: `java tools/Schematron.java rules.sch document...` runs the ISO pipeline (`../spec/iso-schematron`, the reference XSLT 1.0 stylesheets, unchanged) on the JDK's own XSLT processor; `python3 -I tools/schematron_check.py rules.sch document...` runs the same stylesheets on libxslt through lxml. Same arguments, same output (`path: PASS`, or `path: FAIL (n failed assert(s))` and a line `  - [id] message (at place)` for each), exit status 0, 1 (a document fails) or 2 (cannot run). Two independent XSLT engines, one skeleton: what is independent is the engine, not the Schematron compiler. |
 | `structure_check.py` | **Oracle 2, second implementation**, in Python with lxml; also runs the other oracles (`--all`). |
@@ -37,8 +36,8 @@ with `data-state="unsigned"` that holds the unsigned part, and the signed part c
 What a sentence is made of is the same for all of them (`SpanGrammar`): clauses, then spans of one of the five classes, with the attributes the span records
 have. The rule's words are read from the constants of `RuleWords` (each with its provision) and the punctuation from `Punctuation`.
 
-`StructureExportTest` writes both files into `target/` and fails if the copies committed under `spec/` differ, so a change to the types that is not followed by
-a change to the grammar breaks the build. To accept a change: `mvn -Dtest=StructureExportTest -Drule11.update=true test`, read the difference, commit it.
+`StructureExportTest` writes the grammar into `target/` and fails if the copy committed under `spec/` differs, so a change to the types that is not followed by
+a change to the grammar breaks the build. The structure is in the grammar and nowhere else: a table of the same structure, which nothing read, was deleted. To accept a change: `mvn -Dtest=StructureExportTest -Drule11.update=true test`, read the difference, commit it.
 
 The grammar is checked by three implementations: `lxml` (libxml2 2.14), `xmllint` (libxml2 2.9) and, optionally, jing. They agree on every verdict
 (`tools/jing_check.sh`; and, in an experiment that is not part of the build, on all 354 cases that the harness then had). Jing found a defect that both libxml2 builds had

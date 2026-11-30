@@ -12,6 +12,6 @@ enum Kind {
 
   Kind(String label) { this.label = label; }
 
-  /** The word used for this kind in {@code spec/document-structure.tsv}. */
+  /** The word that names this kind in the documentation of the generated grammar. */
   String label() { return label; }
 }
