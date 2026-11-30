@@ -2,9 +2,11 @@
 
 Usage: python3 -I resolve_refs.py <doc.akn.xml> <base_dir>
 
-Every ref/@href of the document is looked at. One that is an absolute URI (it starts with a scheme: http:, https:, ni:, mailto:, urn:, ...) is not a
-file and is not checked; neither is one that is only a fragment ('#new-law'). Any other is a path relative to <base_dir> (for the regenerated certification,
-the directory of the matter), with a fragment ('#section') or a query removed, and it must name a file or a directory that exists.
+Every ref/@href of the document is looked at, and so is every TLCReference/@href of its metadata (the reference of the metadata that names the matter, which is
+a file; the other kinds of reference of the metadata, TLCPerson, TLCRole and TLCConcept, name things of the Akoma Ntoso ontology by a path that is not a file, and are
+not looked at). One that is an absolute URI (it starts with a scheme: http:, https:, ni:, mailto:, urn:, ...) is not a file and is not checked; neither is one that is
+only a fragment ('#new-law'). Any other is a path relative to <base_dir> (for the regenerated certification, the directory of the matter), with a fragment
+('#section') or a query removed, and it must name a file or a directory that exists.
 
 Prints how many relative references were checked and each that does not resolve. Exit status: 0 if all resolve, 1 if one does not, 2 if the document
 cannot be read or the arguments are wrong.
@@ -38,7 +40,7 @@ def main(argv):
         return 2
     base = argv[2]
     checked, unresolved = 0, []
-    for href in doc.xpath("//a:ref/@href", namespaces=NS):
+    for href in doc.xpath("//a:ref/@href | //a:TLCReference/@href", namespaces=NS):
         target = relative_target(href)
         if target is None:
             continue
