@@ -14,9 +14,11 @@ The checks are independent of the code that built the document: not the composer
 | `structure_check.py` | **Oracle 2, second implementation**, in Python with lxml; also runs the other oracles (`--all`). |
 | `mutate.py` | The mutation harness: 78 seeded mutations and 6 valid changes; writes `target/mutation-report.txt`. |
 | `check_outline.py` | Checks that every phrase of `spec/rule11-outline.tsv` is verbatim, in order, in `sources/frcp11.txt`. |
-| `vnu_check.sh`, `jing_check.sh` | Optional: the W3C Nu HTML Checker, and jing (a RELAX NG implementation that is not libxml2). They download a pinned jar into `lib/`. |
+| `jing_check.sh` | Part of the build: jing, the reference implementation of RELAX NG, which is not libxml2 (`run.sh` step 5a, `StandardsValidatorsTest`). It downloads a pinned, checksummed jar into `lib/`. |
+| `vnu_check.sh` | Optional (`RULE11_OPTIONAL=1`, or `-Drule11.optional=true`): the W3C Nu HTML Checker. It downloads a pinned, checksummed jar into `lib/`. |
 
-All Python is run isolated: `python3 -I tools/structure_check.py ...`. It needs `lxml`; `xmllint` (libxml2) is used if it is installed.
+All Python is run isolated: `python3 -I tools/structure_check.py ...`. It needs `lxml` (which bundles libxml2 and libxslt) and, for the second build of the RELAX NG implementation, `xmllint`; a test, or a step of `run.sh`, that cannot find one fails and says which (`-Drule11.external=skip`
+opts out of the tests, and `README.md` says how).
 
 ## The controls
 
@@ -39,9 +41,10 @@ have. The rule's words are read from the constants of `RuleWords` (each with its
 `StructureExportTest` writes the grammar into `target/` and fails if the copy committed under `spec/` differs, so a change to the types that is not followed by
 a change to the grammar breaks the build. The structure is in the grammar and nowhere else: a table of the same structure, which nothing read, was deleted. To accept a change: `mvn -Dtest=StructureExportTest -Drule11.update=true test`, read the difference, commit it.
 
-The grammar is checked by three implementations: `lxml` (libxml2 2.14), `xmllint` (libxml2 2.9) and, optionally, jing. They agree on every verdict
-(`tools/jing_check.sh`; and, in an experiment that is not part of the build, on all 354 cases that the harness then had). Jing found a defect that both libxml2 builds had
-accepted (an unescaped hyphen in an XML Schema character class), which is why the third implementation is worth having.
+The grammar is run by three programs, which are two implementations. `lxml` (libxml2 2.14 bundled) and `xmllint` (libxml2 2.9, the system's) are one implementation family in two builds: they agree because they are the same code at two versions, which
+is worth checking and is not independence. **jing is the independent one**: a different implementation, written in Java, sharing no code with libxml2. It runs by default (`tools/jing_check.sh`, in `run.sh` and in the tests), and it agrees with
+both builds on every verdict (in an experiment that is not part of the build, on all 354 cases that the harness then had). Jing found a defect that both libxml2 builds had accepted (an unescaped hyphen in an XML Schema character class), which is why
+the second implementation is worth having.
 
 **What the grammar cannot see**, and the oracles that do: white space between elements (RELAX NG ignores it); that identifiers are unique; that the owner of an
 origin is the paper or the paragraph; the form of a numeral and the order of item numbers; that a heading is present (the format makes it optional); what is in
@@ -101,10 +104,10 @@ with `rejects={"db"}`.
 
 ## Running it all
 
-    mvn -B -q verify                                          # includes everything above except jing and vnu
+    mvn -B -q verify                                          # includes everything above, jing too, except vnu
     python3 -I tools/structure_check.py --all target/fixture-documents/*.xhtml
     python3 -I tools/mutate.py --all-controls --seed 7        # more cases; target/mutation-report.txt
-    tools/jing_check.sh ; tools/vnu_check.sh                  # or: mvn -Drule11.optional=true -Dtest=StandardsValidatorsTest test
+    tools/jing_check.sh ; tools/vnu_check.sh                  # the Nu HTML Checker is opt-in: mvn -Drule11.optional=true -Dtest=StandardsValidatorsTest test
 
 The Nu HTML Checker finds no error in the controls. It warns ("Section lacks heading") of each paragraph that has no heading, since a paragraph is a `section`,
 and of the `h1` of the title inside the identity section; these are advice, counted and not failed.

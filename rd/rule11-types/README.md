@@ -38,18 +38,37 @@ It does not judge a paper, score it, or predict how any body would decide. It ho
 ./run.sh
 ```
 
-It needs Java 21 and Maven (`MVN=/path/to/mvn` if it is not on the PATH), Python 3 with `lxml`, and `xmllint`. The first run downloads from Maven Central and the OASIS schema for Akoma Ntoso into `lib/`.
 It checks the outline against the rule's text, builds with compiler warnings as errors and runs every test, lifts the repository's certification into SQLite (`tools/lift.py`), writes the paper and two selections from
-the database (`app.Main`), and runs the independent checks listed below. `RULE11_OPTIONAL=1 ./run.sh` adds jing (a RELAX NG implementation that is not libxml2) and the W3C Nu HTML Checker, each a pinned download.
+the database (`app.Main`), and runs the independent checks listed below. `RULE11_OPTIONAL=1 ./run.sh` adds the W3C Nu HTML Checker, a larger pinned download that checks the HTML and not the structure.
 
-The project depends on the Java platform and on two things that the platform does not have: `sqlite-jdbc`, which is loaded as a JDBC driver at run time (the JDK ships no database), and JUnit, for tests (the JDK has no test framework).
+### What it needs
+
+Everything that is not the JDK, and what it is for. A test or a step that cannot find one of these FAILS and says which, and how to opt out; none is skipped silently (see below).
+
+| Needs | For |
+|---|---|
+| A JDK 21 (not a JRE) and Maven (`MVN=/path/to/mvn` if it is not on the PATH) | The build, with `-Xlint:all -Werror`. The tests use the JDK's own tools: its compiler API (the "must not compile" tests, and the two rules about the source), `jdeps` (the dependency rule) and the source launcher (`java tools/Schematron.java`, `tools/ValidateXsd.java`). |
+| Python 3 with `lxml` | The scripts in `tools/`, run isolated (`python3 -I`): the independent checks of the generated documents, the mutation harness, the lifting of the certification into SQLite, the comparison with the original. lxml bundles libxml2 and libxslt. |
+| `xmllint` (libxml2) | The Akoma Ntoso schema and the RELAX NG grammar by a second build of libxml2 (the one that lxml bundles is another). |
+| `bash`, `curl`, `sha256sum` and the usual coreutils (with `sha512sum` and `tar` for the Nu HTML Checker) | `run.sh`, and the scripts that fetch pinned, checksummed downloads (`tools/jing_check.sh`, `tools/vnu_check.sh`); `curl` also fetches the OASIS schema. |
+| The network, once | Maven Central (the build's dependencies and plugins, and the jars of jing and isorelax), `docs.oasis-open.org` (the OASIS schema `akomantoso30.xsd`, kept in `lib/`, which is not committed), and, only for `RULE11_OPTIONAL=1`, `registry.npmjs.org` (the Nu HTML Checker). |
+
+The third-party code that the project depends on is in `pom.xml`, and there are two: **`sqlite-jdbc`**, at run time only, which `DriverManager` loads for `jdbc:sqlite:` URLs (the JDK has `java.sql`, the API, and ships no database or driver); and **JUnit**, for tests
+(the JDK has no test framework). Nothing else is on the class path: the JDK does what ArchUnit, a Schematron library and a source lexer did (`jdeps`, XSLT 1.0, javac's own parser). **jing** (the reference implementation of RELAX NG, the one implementation here that shares
+no code with libxml2) and the **Nu HTML Checker** are programs that the checks run, not dependencies: each is a pinned, checksummed download into `lib/`, and jing runs by default because it is the independent check of the grammar.
+
+### When a program is missing
+
+The tests that run `python3`, `xmllint` or jing fail, with a message that names the program, when it is missing: a check that is skipped when its program is missing is not a check. To run what the JDK alone can run, opt out knowingly:
+`mvn -B verify -Drule11.external=skip`. The tests that need a missing program are then skipped, and the end of the run says, on standard error, how many did not run and for want of what. The other two system properties that Maven passes to the tests are
+`-Drule11.optional=true` (also run the Nu HTML Checker) and `-Drule11.update=true` (write the generated grammar under `spec/` from the types: `mvn -Dtest=StructureExportTest -Drule11.update=true test`); the `pom.xml` documents all three.
 
 ## What is checked
 
 * **The compiler**, with `-Xlint:all -Werror`: the structure is in the types, and the switches over the sealed alternatives have no `default`.
-* **2524 tests**: every invariant of every record; each "this must not compile" claim, by javac's diagnostic key and line, with a twin that compiles; the dependency rule and the shape of the types (read from the bytecode by the JDK's own `jdeps`, and by reflection), and two rules about the source (read by javac's own parser); the mapping of the rule to Java; the database
+* **Every test of `mvn verify`**: every invariant of every record; each "this must not compile" claim, by javac's diagnostic key and line, with a twin that compiles; the dependency rule and the shape of the types (read from the bytecode by the JDK's own `jdeps`, and by reflection), and two rules about the source (read by javac's own parser); the mapping of the rule to Java; the database
   against the model (each seeded defect must be refused, or accepted, by both).
-* **The generated documents, by checks that do not use the code that wrote them**: a RELAX NG grammar generated from the Java types (lxml, libxml2, and jing if asked); Schematron and a structure check written by hand from
+* **The generated documents, by checks that do not use the code that wrote them**: a RELAX NG grammar generated from the Java types, run by lxml and `xmllint` (two builds of one implementation, libxml2) and by jing (another implementation, which shares no code with libxml2); Schematron and a structure check written by hand from
   the text of the rule, which also verify that every word of the rule used in a document is a verbatim fragment of the rule, that every span says where its text came from, that the state of the paper (unsigned, signed) is the
   state its parts show, and that the SHA-256 that a signature binds can be recomputed from the XHTML; and a cross-check against the database. A mutation harness applies 78 seeded defects and 6 valid changes to the controls and
   requires each oracle to reject, or accept, as declared.

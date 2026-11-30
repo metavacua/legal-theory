@@ -7,9 +7,10 @@
 #   5  independent checks of what was written (these do not use the Java code that wrote it)
 # What is written is in generated/; the output of the checks is generated/checks.txt.
 #
-# Needs: Java 21 and Maven (MVN=/path/to/mvn if it is not on the PATH), Python 3 with lxml, xmllint (libxml2); network access to Maven Central on the
-# first run, and to docs.oasis-open.org once for the Akoma Ntoso schema (kept in lib/, which is not committed).
-# Optional: tools/jing_check.sh and tools/vnu_check.sh download a pinned jar each; they are run if RULE11_OPTIONAL=1.
+# Needs (README.md says what each is for): a JDK 21 and Maven (MVN=/path/to/mvn if it is not on the PATH), Python 3 with lxml, xmllint (libxml2), bash, curl and
+# sha256sum; network access to Maven Central on the first run (the build, and the jars of jing, which tools/jing_check.sh pins and checksums), and to
+# docs.oasis-open.org once for the Akoma Ntoso schema (kept in lib/, which is not committed).
+# Optional: tools/vnu_check.sh downloads the W3C Nu HTML Checker, a larger pinned jar; it is run if RULE11_OPTIONAL=1.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 ROOT=$(cd "$HERE/../.." && pwd)
@@ -57,10 +58,12 @@ mkdir -p "$GEN/fixtures"
 cp target/fixture-documents/* "$GEN/fixtures/"
 
 {
-  step "5a. the structure that Rule 11 specifies, and the state of the paper, in every XHTML document (RELAX NG by lxml and libxml2, Schematron on two XSLT engines, a structure check)"
+  step "5a. the structure that Rule 11 specifies, and the state of the paper, in every XHTML document (RELAX NG by lxml, xmllint and jing, Schematron on two XSLT engines, a structure check)"
   python3 -I tools/structure_check.py --all "$GEN"/*.xhtml "$GEN"/fixtures/*.xhtml
   echo "-- the Schematron rules of the XHTML (tools/rule11-xhtml.sch) on the JDK's own XSLT engine; lxml's, which is libxslt, has just run the same ISO skeleton on them"
   java tools/Schematron.java tools/rule11-xhtml.sch "$GEN"/*.xhtml "$GEN"/fixtures/*.xhtml 2>&1 | grep -v 'Picked up'
+  echo "-- the RELAX NG grammar by jing, an implementation that shares no code with libxml2 (which lxml and xmllint are two builds of)"
+  tools/jing_check.sh "$GEN"/*.xhtml "$GEN"/fixtures/*.xhtml
 
   step "5b. the documents against the database they were made from"
   python3 -I tools/db_check.py "$GEN/certification.xhtml" "$DB" P1
@@ -82,9 +85,8 @@ cp target/fixture-documents/* "$GEN/fixtures/"
   python3 -I tools/roundtrip.py "$ORIGINAL" "$GEN/certification.akn.xml"
 
   if [ "${RULE11_OPTIONAL:-0}" = 1 ]; then
-    step "5e. optional: the W3C Nu HTML Checker and jing"
+    step "5e. optional: the W3C Nu HTML Checker"
     tools/vnu_check.sh "$GEN"/*.xhtml || true
-    tools/jing_check.sh "$GEN"/*.xhtml || true
   fi
   echo; echo DONE
 } 2>&1 | tee "$GEN/checks.txt"

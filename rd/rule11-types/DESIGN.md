@@ -78,7 +78,9 @@ below was **checked by compiling on JDK 21** rather than taken from a source.
   else, and `tools/schematron_check.py` runs the same stylesheets on libxslt through lxml. Two independent XSLT engines run one skeleton: what is independent is the engine, not the Schematron compiler. Comparing them was
   useful at once: the JDK's processor reads `ancestor::x[p][1]` as the farthest ancestor that satisfies `p`, where XPath 1.0 and libxslt read it as the nearest, so the two rules of `tools/rule11-xhtml.sch` that took the nearest node
   of a reverse axis are written `(ancestor::x[p])[last()]`, which both read alike. libxml2's own Schematron cannot compile these rules (it has no `let` and takes no predicate or axis in a context). The same kind of
-  assertions on the XHTML are also written out in Python, and the RELAX NG grammar is run by lxml, `xmllint` and, optionally, jing. The W3C Nu HTML Checker, also optional, checks the XHTML5.
+  assertions on the XHTML are also written out in Python. The RELAX NG grammar is run by lxml and by `xmllint`, which are one implementation family in two builds (the libxml2 that lxml bundles, and the system's), and by jing,
+  the reference implementation, which shares no code with libxml2 and is the independent one: it runs by default (`tools/jing_check.sh`, a pinned and checksummed download from Maven Central, which the build needs anyway), because it found a defect that
+  both builds of libxml2 had accepted. The W3C Nu HTML Checker, a larger download that checks the XHTML5 and not the structure, is optional.
 * **Testing "this must not compile".** `javax.tools.JavaCompiler` inside a JUnit test, asserting the javac diagnostic key and line, with a positive twin for each negative case; a shell loop that only checks that javac fails
   also passes on a typo.
 
@@ -128,10 +130,10 @@ A test reads the dependencies of every class from the bytecode, with the JDK's `
 2. **Unit tests and compile-time tests.** Every invariant; every "must not compile" claim, by key and line, each with a positive twin.
 3. **Architecture tests.** The dependency rule; no cycles; only the persistence package, and within it only the SQLite adapter, touches `java.sql`; only the render packages touch the JDK's XML; the shape of the types, by reflection; no `default` in a switch over a sealed type and no `null` in the model, read by javac's own parser. Each rule is run over deliberately bad sample classes and sources and must fail there.
 4. **Mapping.** `mapping.md` enumerates, for each phrase of the rule, the interfaces, classes, records, enums and constants that carry it; a test checks that every modelled phrase is carried and no external act is.
-5. **Independent structure checks of the generated document**, not by the code that built it: a RELAX NG grammar generated from the Java types (a list is one-or-more where the record's constructor refuses an empty one; checked by libxml2 and by lxml);
+5. **Independent structure checks of the generated document**, not by the code that built it: a RELAX NG grammar generated from the Java types (a list is one-or-more where the record's constructor refuses an empty one; checked by lxml and `xmllint`, which are libxml2 in two builds, and by jing, which is not libxml2);
    assertions written by hand from the text of the rule (ISO Schematron and Python); each rule word verified against the rule's text; every origin of every span; the digest that a signature binds, recomputed from the XHTML; and a cross-check
    against the database. A harness applies 78 seeded structural mutations and 6 valid changes and requires each to be rejected, or accepted, by the oracles that should see it.
-6. **Standards validators.** XSD validation of the Akoma Ntoso output with two implementations; Schematron; the W3C Nu HTML Checker for XHTML5.
+6. **Standards validators.** XSD validation of the Akoma Ntoso output with two implementations (the JDK's, and libxml2's); Schematron on two XSLT engines; the RELAX NG grammar by jing as well; the W3C Nu HTML Checker for XHTML5, if asked for.
 7. **Database against Java.** Seeded defects applied to both; they must agree on what is forbidden.
 
 ## What is not modelled, and the limits
