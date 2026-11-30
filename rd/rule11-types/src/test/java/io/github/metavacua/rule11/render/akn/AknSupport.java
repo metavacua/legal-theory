@@ -1,0 +1,109 @@
+package io.github.metavacua.rule11.render.akn;
+
+import java.io.ByteArrayInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.UncheckedIOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Optional;
+
+import javax.xml.XMLConstants;
+import javax.xml.parsers.DocumentBuilderFactory;
+import javax.xml.parsers.ParserConfigurationException;
+
+import org.w3c.dom.Document;
+import org.w3c.dom.Element;
+import org.w3c.dom.Node;
+import org.w3c.dom.NodeList;
+import org.xml.sax.SAXException;
+
+/** What the tests of the Akoma Ntoso renderer share: the metadata and the options a rendering is made with, and a namespace-aware way to read the output. */
+final class AknSupport {
+
+  static final String AKN = "http://docs.oasis-open.org/legaldocml/ns/akn/3.0";
+
+  /** The directory of the matter of the paper that the repository holds; evidence in it is linked relative to it. */
+  static final String MATTER_DIRECTORY = "docs/court-record/matters/platform-tos-constitutional-limits/";
+
+  /** The repository's own certification, whose metadata block the renderer carries; the Maven project is two directories below the repository's root. */
+  static final Path ORIGINAL_CERTIFICATION = Path.of("..", "..", "docs", "court-record", "matters", "platform-tos-constitutional-limits", "rule-11-certification.akn.xml");
+
+  private AknSupport() { }
+
+  /** The metadata of the fixtures: a minimal valid {@code meta}, with the structure of the original certification's. */
+  static String metaXml() {
+    try (InputStream in = AknSupport.class.getResourceAsStream("/akn/meta.xml")) {
+      if (in == null) throw new IllegalStateException("the test resource akn/meta.xml is missing");
+      return new String(in.readAllBytes(), StandardCharsets.UTF_8);
+    } catch (IOException e) {
+      throw new UncheckedIOException(e);
+    }
+  }
+
+  static AknOptions options() {
+    return new AknOptions(Optional.of(new MetaReference("proponent")), new MatterRelativeLinks(MATTER_DIRECTORY));
+  }
+
+  /** The renderer that the tests use: the fixtures' metadata, their proponent, and links relative to the matter's directory. */
+  static AknRenderer renderer() {
+    return new AknRenderer(metaXml(), options());
+  }
+
+  /** The XML as a namespace-aware DOM; an error in the XML fails the test. */
+  static Document parse(String xml) {
+    try {
+      DocumentBuilderFactory f = DocumentBuilderFactory.newInstance();
+      f.setNamespaceAware(true);
+      f.setFeature(XMLConstants.FEATURE_SECURE_PROCESSING, true);
+      return f.newDocumentBuilder().parse(new ByteArrayInputStream(xml.getBytes(StandardCharsets.UTF_8)));
+    } catch (ParserConfigurationException | SAXException e) {
+      throw new IllegalStateException("the XML is not well-formed: " + e.getMessage(), e);
+    } catch (IOException e) {
+      throw new UncheckedIOException(e);
+    }
+  }
+
+  /** The elements, in document order, of the Akoma Ntoso namespace with the local name, under {@code scope}. */
+  static List<Element> elements(Node scope, String local) {
+    NodeList found = scope instanceof Document d ? d.getElementsByTagNameNS(AKN, local) : ((Element) scope).getElementsByTagNameNS(AKN, local);
+    List<Element> out = new ArrayList<>();
+    for (int i = 0; i < found.getLength(); i++) out.add((Element) found.item(i));
+    return out;
+  }
+
+  /** The element with the {@code eId}, which must be there exactly once. */
+  static Element byEId(Document document, String eId) {
+    List<Element> found = new ArrayList<>();
+    NodeList all = document.getElementsByTagNameNS("*", "*");
+    for (int i = 0; i < all.getLength(); i++) {
+      Element e = (Element) all.item(i);
+      if (eId.equals(e.getAttribute("eId"))) found.add(e);
+    }
+    if (found.size() != 1) throw new IllegalStateException("expected exactly one element with the eId " + eId + ", found " + found.size());
+    return found.get(0);
+  }
+
+  /** The child elements of the Akoma Ntoso namespace of {@code parent}, in order. */
+  static List<Element> children(Element parent) {
+    List<Element> out = new ArrayList<>();
+    for (Node n = parent.getFirstChild(); n != null; n = n.getNextSibling()) {
+      if (n instanceof Element e && AKN.equals(e.getNamespaceURI())) out.add(e);
+    }
+    return out;
+  }
+
+  /** The child elements of {@code parent} with the local name. */
+  static List<Element> children(Element parent, String local) {
+    return children(parent).stream().filter(e -> e.getLocalName().equals(local)).toList();
+  }
+
+  /** The text of each {@code p} in the {@code content} of a paragraph, in order. */
+  static List<String> sentenceTexts(Element paragraph) {
+    List<Element> content = children(paragraph, "content");
+    if (content.size() != 1) throw new IllegalStateException("a paragraph has one content, but " + paragraph.getAttribute("eId") + " has " + content.size());
+    return children(content.get(0), "p").stream().map(Element::getTextContent).toList();
+  }
+}
