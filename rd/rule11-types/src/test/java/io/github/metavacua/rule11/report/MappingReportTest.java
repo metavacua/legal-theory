@@ -151,7 +151,7 @@ class MappingReportTest {
     expect(ROOT + ".domain.paper.UnsignedPaper", Kind.RECORD, ProvisionId.A_S4_UNSIGNED);
     expect(ROOT + ".domain.paper.SignedPaper", Kind.RECORD, ProvisionId.A_S1_SIGNED, ProvisionId.A_S1_UNREP);
     expect(ROOT + ".domain.regime.Frcp11", Kind.RECORD, ProvisionId.T_TITLE, ProvisionId.B_1_PURPOSE, ProvisionId.C_2_S2_PERIOD, ProvisionId.D_S1);
-    expect(ROOT + ".domain.event.SanctionsMotion", Kind.RECORD, ProvisionId.C_2_S1);
+    expect(ROOT + ".domain.event.SanctionsMotion", Kind.RECORD, ProvisionId.C_2_S1, ProvisionId.C_2_S2_PERIOD);
     expect(ROOT + ".domain.event.SanctionOrder", Kind.RECORD, ProvisionId.C_6_S1);
     // enums
     expect(ROOT + ".domain.regime.PaperCategory", Kind.ENUM, ProvisionId.A_S1_PAPER, ProvisionId.D_S1);

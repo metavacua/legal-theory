@@ -18,6 +18,10 @@ public record Service(LocalDate served, String method) {
     Checks.nonBlank(method, "method of service");
   }
 
-  /** The last day of the period after service in which the challenged paper may be withdrawn or corrected. Only a regime with a safe harbor has one. */
-  public <R extends HasSafeHarbor> LocalDate safeHarborEnds(R regime) { return served.plus(regime.safeHarbor()); }
+  /**
+   * The day that is the regime's period after the day of service: the last day of the period of the rule's first alternative, "within 21 days after service", by
+   * plain date arithmetic. A day that is a weekend or a holiday is not skipped (Rule 6(a) is not computed), and nothing is said of what follows from the date.
+   * Only a regime with a safe harbor has a period.
+   */
+  public LocalDate periodEnd(HasSafeHarbor regime) { return served.plus(Objects.requireNonNull(regime, "regime").safeHarbor()); }
 }
