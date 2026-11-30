@@ -69,6 +69,17 @@ class Rule11ComposerTest {
   }
 
   @Test
+  void aPaperFromAStoreHasADocumentOnlyIfItsRegimeIsARule11Regime() {
+    UnsignedPaper<Frcp11> u = Fixtures.everyKind();
+    io.github.metavacua.rule11.domain.paper.Paper<? extends io.github.metavacua.rule11.domain.regime.Regime> fromStore = u;
+    assertTrue(composer.composeIfRule11(fromStore).isPresent());
+    assertInstanceOf(SignedPart.class, composer.composeIfRule11(Fixtures.signed(u)).orElseThrow().signature());
+    UnsignedPaper<io.github.metavacua.rule11.domain.regime.Ccp1287> california =
+        UnsignedPaper.draft(new io.github.metavacua.rule11.domain.regime.Ccp1287(), u.header(), u.body());
+    assertTrue(composer.composeIfRule11(california).isEmpty(), "the wording of section 128.7 was not read, so it has no document");
+  }
+
+  @Test
   void writesTheFixtureDocumentsForReading() throws IOException {
     Path dir = Path.of("target", "test-output");
     Files.createDirectories(dir);

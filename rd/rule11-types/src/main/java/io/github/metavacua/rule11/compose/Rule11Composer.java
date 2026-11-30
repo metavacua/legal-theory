@@ -132,6 +132,22 @@ public final class Rule11Composer {
     };
   }
 
+  /**
+   * The document of a paper that came from a store, whose regime is known only as a {@link io.github.metavacua.rule11.domain.regime.Regime}: present
+   * if the regime is a Rule 11 regime, empty if it is not (the words of such a paper's rule have not been read). The paper is rebuilt with the regime
+   * at its narrower type, so no unchecked cast is needed.
+   */
+  public Optional<Document<? extends SignaturePart>> composeIfRule11(Paper<? extends io.github.metavacua.rule11.domain.regime.Regime> paper) {
+    return switch (paper) {
+      case UnsignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> u when u.regime() instanceof Rule11 r ->
+          Optional.<Document<? extends SignaturePart>>of(compose(UnsignedPaper.draft(r, u.header(), u.body())));
+      case SignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> s when s.regime() instanceof Rule11 r ->
+          Optional.<Document<? extends SignaturePart>>of(compose(new SignedPaper<>(new io.github.metavacua.rule11.domain.paper.Content<>(r, s.header(), s.body()), s.signature())));
+      case UnsignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> u -> Optional.empty();
+      case SignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> s -> Optional.empty();
+    };
+  }
+
   /** Whether the digest in a signature is the digest of the content of the paper's document: a mechanical test of the binding, not a judgement of the signature. */
   public <R extends Rule11> boolean signatureBinds(SignedPaper<R> paper) { return compose(paper).contentDigest().equals(paper.signature().contentDigest()); }
 
