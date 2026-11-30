@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A fixture, written by hand in the layout of the repository's own certification (docs/court-record/matters/.../rule-11-certification.akn.xml): the contention
+     and its warrant or its source in one p, the paragraphs of (b)(1) and (b)(4) with eIds of their own. roundtrip-regenerated.akn.xml is the same paper as
+     AknRenderer lays it out. Every name here is a placeholder. -->
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <doc name="rule-11-certification">
+    <meta>
+      <identification source="#proponent">
+        <FRBRWork>
+          <FRBRthis value="/akn/us/doc/2000-01-01/fixture-certification/main"/>
+          <FRBRuri value="/akn/us/doc/2000-01-01/fixture-certification"/>
+          <FRBRdate date="2000-01-01" name="Generation"/>
+          <FRBRauthor href="#proponent" as="#author"/>
+          <FRBRcountry value="us"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01/main"/>
+          <FRBRuri value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01"/>
+          <FRBRdate date="2000-01-01" name="Generation"/>
+          <FRBRauthor href="#proponent" as="#author"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01/main.xml"/>
+          <FRBRuri value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01/main.akn"/>
+          <FRBRdate date="2000-01-01" name="Generation"/>
+          <FRBRauthor href="#proponent" as="#author"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#proponent">
+        <TLCPerson eId="proponent" href="/ontology/person/akn/Fixture" showAs="A. Fixture (a placeholder)"/>
+        <TLCRole eId="author" href="/ontology/role/akn/author" showAs="Author"/>
+        <TLCConcept eId="existing-law" href="/ontology/concept/akn/WarrantedByExistingLaw" showAs="Warranted by existing law"/>
+        <TLCConcept eId="extension-of-law" href="/ontology/concept/akn/NonfrivolousArgumentToExtendOrModifyLaw" showAs="Nonfrivolous argument for extending, modifying or reversing existing law"/>
+        <TLCConcept eId="new-law" href="/ontology/concept/akn/NonfrivolousArgumentForNewLaw" showAs="Nonfrivolous argument for establishing new law"/>
+      </references>
+    </meta>
+    <preface>
+      <p><docTitle>A fixture certification under Rule 11(b)</docTitle></p>
+      <p><docProponent refersTo="#proponent">A. Fixture, unrepresented party (a placeholder)</docProponent></p>
+      <p><docDate date="2000-01-01">1 January 2000</docDate></p>
+      <p>Matter: Example v. Example (a placeholder). A fixture, written by hand.</p>
+    </preface>
+    <mainBody>
+      <section eId="rule11b1">
+        <num>(b)(1)</num>
+        <heading>Purpose: not presented for any improper purpose</heading>
+        <paragraph eId="rule11b1_para_1">
+          <num>1.</num>
+          <content>
+            <p>This paper is arranged after <ref href="https://www.law.cornell.edu/rules/frcp/rule_11">Rule 11(b)</ref>. It is a test fixture and makes no representation about any real matter.</p>
+          </content>
+        </paragraph>
+      </section>
+      <section eId="rule11b2">
+        <num>(b)(2)</num>
+        <heading>Legal contentions: warranted by existing law, or by a nonfrivolous argument for extending, modifying or reversing it, or for establishing new law</heading>
+        <paragraph eId="rule11b2_para_1" class="legal-contention" refersTo="#extension-of-law">
+          <num>1.</num>
+          <heading>The fixture rule extends.</heading>
+          <content>
+            <p>A fixture rule governs fixture conduct. The fixture conduct is within it. Warrant: existing law, and a nonfrivolous argument for extending the fixture rule to automated fixtures.</p>
+          </content>
+        </paragraph>
+        <paragraph eId="rule11b2_para_2" class="legal-contention" refersTo="#new-law">
+          <num>2.</num>
+          <heading>The fixture law is new.</heading>
+          <content>
+            <p>The fixture law has no precedent. Warrant: a nonfrivolous argument for establishing new law.</p>
+          </content>
+        </paragraph>
+      </section>
+      <section eId="rule11b3">
+        <num>(b)(3)</num>
+        <heading>Factual contentions: with evidentiary support or, if specifically so identified, likely to have it after a reasonable opportunity for further investigation or discovery</heading>
+        <paragraph eId="rule11b3_para_1" class="factual-contention">
+          <num>1.</num>
+          <content>
+            <p>The fixture fact is stated in the fixture terms. Source: <ref href="evidence/fixture-findings.md">findings 1 and 2</ref>; <ref href="https://example.invalid/terms">the fixture terms</ref>.</p>
+            <block name="sql">SELECT 1;</block>
+          </content>
+        </paragraph>
+        <paragraph eId="rule11b3_para_2" class="likely-evidentiary-support">
+          <num>2.</num>
+          <content>
+            <p>That the fixture log exists is specifically identified as likely to have evidentiary support after a reasonable opportunity for further investigation or discovery. Source: <ref href="evidence/fixture-findings.md">position 6</ref>.</p>
+          </content>
+        </paragraph>
+      </section>
+      <section eId="rule11b4">
+        <num>(b)(4)</num>
+        <heading>Denials of factual contentions</heading>
+        <paragraph eId="rule11b4_para_1">
+          <num>1.</num>
+          <content>
+            <p>No pleading to which this paper responds has been served, and it denies no factual contention of any party.</p>
+          </content>
+        </paragraph>
+      </section>
+    </mainBody>
+  </doc>
+</akomaNtoso>

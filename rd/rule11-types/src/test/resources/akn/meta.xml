@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<meta xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <identification source="#proponent">
+    <FRBRWork>
+      <FRBRthis value="/akn/us/doc/2000-01-01/fixture-certification/main"/>
+      <FRBRuri value="/akn/us/doc/2000-01-01/fixture-certification"/>
+      <FRBRdate date="2000-01-01" name="Generation"/>
+      <FRBRauthor href="#proponent" as="#author"/>
+      <FRBRcountry value="us"/>
+    </FRBRWork>
+    <FRBRExpression>
+      <FRBRthis value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01/main"/>
+      <FRBRuri value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01"/>
+      <FRBRdate date="2000-01-01" name="Generation"/>
+      <FRBRauthor href="#proponent" as="#author"/>
+      <FRBRlanguage language="eng"/>
+    </FRBRExpression>
+    <FRBRManifestation>
+      <FRBRthis value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01/main.xml"/>
+      <FRBRuri value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01/main.akn"/>
+      <FRBRdate date="2000-01-01" name="Generation"/>
+      <FRBRauthor href="#proponent" as="#author"/>
+    </FRBRManifestation>
+  </identification>
+  <classification source="#proponent">
+    <keyword value="frcp-11b" showAs="Federal Rule of Civil Procedure 11(b)" dictionary="https://www.law.cornell.edu/rules/frcp/rule_11"/>
+    <keyword value="fixture" showAs="A test fixture" dictionary="#matter"/>
+  </classification>
+  <references source="#proponent">
+    <TLCPerson eId="proponent" href="/ontology/person/akn/Fixture" showAs="A. Fixture (a placeholder)"/>
+    <TLCRole eId="author" href="/ontology/role/akn/author" showAs="Author"/>
+    <TLCReference eId="matter" name="matter" href="README.md" showAs="Matter: a fixture matter that does not exist"/>
+    <TLCConcept eId="existing-law" href="/ontology/concept/akn/WarrantedByExistingLaw" showAs="Warranted by existing law"/>
+    <TLCConcept eId="extension-of-law" href="/ontology/concept/akn/NonfrivolousArgumentToExtendOrModifyLaw" showAs="Nonfrivolous argument for extending, modifying or reversing existing law"/>
+    <TLCConcept eId="new-law" href="/ontology/concept/akn/NonfrivolousArgumentForNewLaw" showAs="Nonfrivolous argument for establishing new law"/>
+  </references>
+</meta>
