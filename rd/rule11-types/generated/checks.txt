@@ -1,0 +1,28 @@
+PASS  database: v_violation is empty
+PASS  Java: the paper was constructed from the rows (6 legal, 11 factual contentions, 14 links) under regime FRCP 11; every constructor invariant held
+PASS  Akoma Ntoso written from the typed objects: certification.akn.xml
+PASS  essay: every contention, the purpose and the denials statement appear verbatim as stored
+PASS  essay: each selected contention appears exactly once (17 selected)
+PASS  essay: every evidenced factual contention is followed by a support line naming each of its evidence items
+PASS  essay: every node of the output names the objects it was made from
+PASS  essay: no placeholder or template residue in the text
+PASS  essay: every 'Fact N' cross-reference names an existing factual contention
+PASS  essay-on-the-record: every contention, the purpose and the denials statement appear verbatim as stored
+PASS  essay-on-the-record: each selected contention appears exactly once (4 selected)
+PASS  essay-on-the-record: every evidenced factual contention is followed by a support line naming each of its evidence items
+PASS  essay-on-the-record: every node of the output names the objects it was made from
+PASS  essay-on-the-record: no placeholder or template residue in the text
+PASS  essay-on-the-record: every 'Fact N' cross-reference names an existing factual contention
+PASS  essay-on-the-restraint-and-disclosure: every contention, the purpose and the denials statement appear verbatim as stored
+PASS  essay-on-the-restraint-and-disclosure: each selected contention appears exactly once (7 selected)
+PASS  essay-on-the-restraint-and-disclosure: every evidenced factual contention is followed by a support line naming each of its evidence items
+PASS  essay-on-the-restraint-and-disclosure: every node of the output names the objects it was made from
+PASS  essay-on-the-restraint-and-disclosure: no placeholder or template residue in the text
+PASS  essay-on-the-restraint-and-disclosure: every 'Fact N' cross-reference names an existing factual contention
+PASS  certification: every contention, the purpose and the denials statement appear verbatim as stored
+PASS  certification: each selected contention appears exactly once (17 selected)
+PASS  certification: every evidenced factual contention is followed by a support line naming each of its evidence items
+PASS  certification: every node of the output names the objects it was made from
+PASS  certification: no placeholder or template residue in the text
+PASS  certification: every 'Fact N' cross-reference names an existing factual contention
+ALL CHECKS PASSED

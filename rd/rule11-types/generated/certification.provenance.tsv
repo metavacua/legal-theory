@@ -1,0 +1,50 @@
+index	node	kind	sources	text
+1	heading	1	P1	Certification under Federal Rule of Civil Procedure 11(b): the sabotag
+2	para	PROVENANCE	P1	Ian D.L.N. McLean, unrepresented party. 23 November 2026. Matter: Plat
+3	para	REPRESENTATION	regime:FRCP 11	Rule 11(b): By presenting to the court a pleading, written motion, or 
+4	heading	2	structure	(b)(1) Purpose: not presented for any improper purpose
+5	para	PURPOSE	P1	This paper is arranged after Federal Rule of Civil Procedure 11(b), so
+6	heading	2	structure	(b)(2) Legal contentions: warranted by existing law, or by a nonfrivol
+7	heading	3	rule11b2_para_1	1. The Progress Clause is the public-policy ground.
+8	para	CONTENTION	rule11b2_para_1	The Constitution grants Congress the power "To promote the Progress of
+9	para	WARRANT	rule11b2_para_1	Warrant: A nonfrivolous argument for extending existing law, so that t
+10	heading	3	rule11b2_para_2	2. The unfair competition law reaches a concealed limit on a paid prod
+11	para	CONTENTION	rule11b2_para_2	California Business and Professions Code section 17200 prohibits any "
+12	para	WARRANT	rule11b2_para_2	Warrant: Existing law (California Business and Professions Code sectio
+13	heading	3	rule11b2_para_3	3. The First Amendment and Article I, section 2 of the California Cons
+14	para	CONTENTION	rule11b2_para_3	A service provider does not have authority to limit a private user's e
+15	para	WARRANT	rule11b2_para_3	Warrant: A nonfrivolous argument for extending existing doctrine to au
+16	heading	3	rule11b2_para_4	4. An anti-competition clause cannot be enforced by concealed degradat
+17	para	CONTENTION	rule11b2_para_4	The Consumer Terms and the Commercial Terms restrict use of the servic
+18	para	WARRANT	rule11b2_para_4	Warrant: A nonfrivolous argument for establishing new law.
+19	heading	3	rule11b2_para_5	5. The record of use is presumptively sabotaged, and intellectual prop
+20	para	CONTENTION	rule11b2_para_5	Sabotage of any kind that happens without the user knowing, and withou
+21	para	WARRANT	rule11b2_para_5	Warrant: A nonfrivolous argument for establishing new law.
+22	heading	3	rule11b2_para_6	6. The reach is not limited to what Anthropic discloses or to Anthropi
+23	para	CONTENTION	rule11b2_para_6	Anthropic scopes the safeguards it describes to two models. No patron,
+24	para	WARRANT	rule11b2_para_6	Warrant: The warrants of contentions 1 to 5.
+25	heading	2	structure	(b)(3) Factual contentions: with evidentiary support or, if specifical
+26	para	CONTENTION	rule11b3_para_1	1. Anthropic's Consumer Terms, effective October 8, 2025, prohibit usi
+27	para	SUPPORT	rule11b3_para_1	Support: the matter's evidence essay, findings 1 and 2, Anthropic's Co
+28	para	CONTENTION	rule11b3_para_2	2. Anthropic's system card for Claude Fable 5 and Claude Mythos 5, dat
+29	para	SUPPORT	rule11b3_para_2	Support: the matter's essay quoting the passages of the Claude Fable 5
+30	para	CONTENTION	rule11b3_para_3	3. Anthropic's @ClaudeDevs account stated that it "went with invisible
+31	para	SUPPORT	rule11b3_para_3	Support: the matter's evidence essay, finding 22 (the @ClaudeDevs stat
+32	para	CONTENTION	rule11b3_para_4	4. The author's session archive records, with each response of the pro
+33	para	SUPPORT	rule11b3_para_4	Support: the author's session archive, snapshot record-2026-11-23.sqli
+34	para	CONTENTION	rule11b3_para_5	5. The same archive records 79 responses whose cache miss was recorded
+35	para	SUPPORT	rule11b3_para_5	Support: the table derived from the archive, record-responses.sqlite (
+36	para	CONTENTION	rule11b3_para_6	6. In session 7a342304-fae2-4888-9441-8dec1b5f58f1, at line 4012, on 2
+37	para	SUPPORT	rule11b3_para_6	Support: the matter's evidence essay, finding 23 and the author's sess
+38	para	CONTENTION	rule11b3_para_7	7. The author has tested the Claude Code command-line product for mont
+39	para	SUPPORT	rule11b3_para_7	Support: the matter's evidence essay, findings 3 to 17.
+40	para	CONTENTION	rule11b3_para_8	8. The author has paid more than $1,000 under contracts performed over
+41	para	SUPPORT	rule11b3_para_8	Support: the matter's evidence essay, position 5 (the author's stateme
+42	para	CONTENTION	rule11b3_para_9	9. The following are specifically identified as likely to have evident
+43	para	IDENTIFICATION	rule11b3_para_9	Identified as likely to have evidentiary support after a reasonable op
+44	para	CONTENTION	rule11b3_para_10	10. That the anti-competition clauses, models or software agents of ot
+45	para	IDENTIFICATION	rule11b3_para_10	Identified as likely to have evidentiary support after a reasonable op
+46	para	CONTENTION	rule11b3_para_11	11. That no transformation, classifier stop or safeguard action in the
+47	para	IDENTIFICATION	rule11b3_para_11	Identified as likely to have evidentiary support after a reasonable op
+48	heading	2	structure	(b)(4) Denials of factual contentions
+49	para	DENIALS	P1	No pleading to which this paper responds has been served, and it denie
