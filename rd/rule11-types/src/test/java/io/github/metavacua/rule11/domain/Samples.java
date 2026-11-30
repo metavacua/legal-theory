@@ -1,0 +1,117 @@
+package io.github.metavacua.rule11.domain;
+
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Optional;
+
+import io.github.metavacua.rule11.domain.denial.Denial;
+import io.github.metavacua.rule11.domain.denial.DenialBasis;
+import io.github.metavacua.rule11.domain.denial.DenialId;
+import io.github.metavacua.rule11.domain.denial.Denials;
+import io.github.metavacua.rule11.domain.factual.EvidenceId;
+import io.github.metavacua.rule11.domain.factual.EvidenceItem;
+import io.github.metavacua.rule11.domain.factual.EvidenceKind;
+import io.github.metavacua.rule11.domain.factual.EvidenceLink;
+import io.github.metavacua.rule11.domain.factual.Evidenced;
+import io.github.metavacua.rule11.domain.factual.FactId;
+import io.github.metavacua.rule11.domain.factual.FactSupport;
+import io.github.metavacua.rule11.domain.factual.FactualContention;
+import io.github.metavacua.rule11.domain.legal.Authority;
+import io.github.metavacua.rule11.domain.legal.AuthorityId;
+import io.github.metavacua.rule11.domain.legal.AuthorityKind;
+import io.github.metavacua.rule11.domain.legal.ContentionId;
+import io.github.metavacua.rule11.domain.legal.ContentionKind;
+import io.github.metavacua.rule11.domain.legal.LegalContention;
+import io.github.metavacua.rule11.domain.legal.Warrant;
+import io.github.metavacua.rule11.domain.paper.Body;
+import io.github.metavacua.rule11.domain.paper.Court;
+import io.github.metavacua.rule11.domain.paper.Header;
+import io.github.metavacua.rule11.domain.paper.PaperId;
+import io.github.metavacua.rule11.domain.paper.PurposeStatement;
+import io.github.metavacua.rule11.domain.paper.SupportsLink;
+import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
+import io.github.metavacua.rule11.domain.paper.LinkBasis;
+import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.domain.regime.PaperCategory;
+import io.github.metavacua.rule11.domain.regime.Regime;
+import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
+import io.github.metavacua.rule11.domain.signature.ContactDetails;
+import io.github.metavacua.rule11.domain.signature.NotRequired;
+import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
+import io.github.metavacua.rule11.domain.signature.Verification;
+import io.github.metavacua.rule11.shared.NonEmpty;
+import io.github.metavacua.rule11.shared.Sha256;
+import io.github.metavacua.rule11.shared.Statement;
+
+/**
+ * Small builders of the model's objects, for tests that need a paper that the shared fixtures do not have. Every name, address and text is a placeholder
+ * that says it is one, and every e-mail address is in the reserved {@code .invalid} domain.
+ */
+public final class Samples {
+
+  private Samples() { }
+
+  public static Statement s(String text) { return Statement.of(text); }
+
+  public static ContactDetails contact(String who) {
+    return new ContactDetails("1 Placeholder Way (" + who + ")", who.toLowerCase(java.util.Locale.ROOT).replace(' ', '.') + "@example.invalid", "+0 000 000 0000");
+  }
+
+  public static AttorneyOfRecord attorney(String name) { return new AttorneyOfRecord(name, contact(name)); }
+
+  public static UnrepresentedParty party(String name) { return new UnrepresentedParty(name, contact(name)); }
+
+  /** An authority with no link. */
+  public static Authority authority(String id, String citation) { return new Authority(new AuthorityId(id), AuthorityKind.STATUTE, citation, Optional.empty()); }
+
+  /** An authority with a link. */
+  public static Authority linkedAuthority(String id, String citation, String url) { return new Authority(new AuthorityId(id), AuthorityKind.CASE, citation, Optional.of(url)); }
+
+  /** An item of evidence with only a description and a source. */
+  public static EvidenceItem evidence(String id, String description) { return evidence(id, description, Optional.empty(), Optional.empty()); }
+
+  public static EvidenceItem evidence(String id, String description, Optional<LocalDate> retrieved, Optional<Sha256> digest) {
+    return new EvidenceItem(new EvidenceId(id), EvidenceKind.WEB_PAGE, s(description), "https://example.invalid/" + id, "", retrieved, digest, false);
+  }
+
+  public static Evidenced evidenced(EvidenceItem first, EvidenceItem... more) {
+    return Evidenced.by(NonEmpty.of(EvidenceLink.of(first), java.util.Arrays.stream(more).map(EvidenceLink::of).toArray(EvidenceLink[]::new)));
+  }
+
+  public static LegalContention legal(String id, int number, String text, Warrant first, Warrant... more) {
+    return new LegalContention(new ContentionId(id), number, ContentionKind.CLAIM, Optional.empty(), s(text), NonEmpty.of(first, more));
+  }
+
+  public static FactualContention fact(String id, int number, String text, FactSupport support) { return new FactualContention(new FactId(id), number, s(text), support); }
+
+  public static Denial denial(String id, String text, DenialBasis basis) { return new Denial(new DenialId(id), s(text), basis); }
+
+  public static SupportsLink link(String legalId, String factId) { return new SupportsLink(new ContentionId(legalId), new FactId(factId), LinkBasis.AUTHOR_STATED); }
+
+  public static Header header(String paperId, PaperCategory category) {
+    return new Header(new PaperId(paperId), category, s("A title for " + paperId + " (a placeholder)"), new Court("A placeholder court"),
+        s("A matter for " + paperId + " (a placeholder)"), s("A. Proponent (a placeholder)"), LocalDate.of(2000, 1, 1));
+  }
+
+  public static Body body(List<LegalContention> legal, List<FactualContention> facts, Denials denials, List<SupportsLink> links, Verification verification) {
+    return new Body(new PurposeStatement(s("This paper is a test sample.")), legal, facts, denials, links, verification);
+  }
+
+  /** A body with nothing under (b)(2), (b)(3) and (b)(4). */
+  public static Body emptyBody() { return body(List.of(), List.of(), new Denials.None(), List.of(), new NotRequired()); }
+
+  /** A body with these facts and nothing else. */
+  public static Body bodyOfFacts(FactualContention... facts) { return body(List.of(), List.of(facts), new Denials.None(), List.of(), new NotRequired()); }
+
+  /** A body with these denials and nothing else. */
+  public static Body bodyOfDenials(Denial first, Denial... more) { return body(List.of(), List.of(), new Denials.Some(NonEmpty.of(first, more)), List.of(), new NotRequired()); }
+
+  /** A body with these legal contentions and nothing else. */
+  public static Body bodyOfLegal(LegalContention... legal) { return body(List.of(legal), List.of(), new Denials.None(), List.of(), new NotRequired()); }
+
+  /** An unsigned pleading under Rule 11 with this body. */
+  public static UnsignedPaper<Frcp11> pleading(Body body) { return UnsignedPaper.draft(new Frcp11(), header("S1", PaperCategory.PLEADING), body); }
+
+  /** An unsigned paper of this category under this regime, with this body. */
+  public static <R extends Regime> UnsignedPaper<R> paperOf(R regime, PaperCategory category, Body body) { return UnsignedPaper.draft(regime, header("S1", category), body); }
+}
