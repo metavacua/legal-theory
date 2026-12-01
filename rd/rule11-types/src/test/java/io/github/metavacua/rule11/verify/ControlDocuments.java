@@ -29,6 +29,7 @@ import io.github.metavacua.rule11.domain.signature.ContactDetails;
 import io.github.metavacua.rule11.domain.signature.NotRequired;
 import io.github.metavacua.rule11.domain.signature.Signature;
 import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
+import io.github.metavacua.rule11.render.LinkPolicy;
 import io.github.metavacua.rule11.render.MarkdownRenderer;
 import io.github.metavacua.rule11.render.XhtmlRenderer;
 import io.github.metavacua.rule11.shared.Statement;
@@ -46,7 +47,7 @@ public final class ControlDocuments {
   public record Control(String name, Document<? extends SignaturePart> document) { }
 
   private final Rule11Composer composer = new Rule11Composer();
-  private final XhtmlRenderer xhtml = new XhtmlRenderer();
+  private final XhtmlRenderer xhtml = new XhtmlRenderer(LinkPolicy.AS_GIVEN);
   private final MarkdownRenderer markdown = new MarkdownRenderer();
 
   /** The controls, in a fixed order. */

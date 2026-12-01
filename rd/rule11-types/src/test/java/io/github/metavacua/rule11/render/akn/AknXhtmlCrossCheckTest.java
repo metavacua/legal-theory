@@ -19,6 +19,7 @@ import org.junit.jupiter.params.provider.MethodSource;
 import io.github.metavacua.rule11.compose.Rule11Composer;
 import io.github.metavacua.rule11.document.paper.Document;
 import io.github.metavacua.rule11.document.signature.SignaturePart;
+import io.github.metavacua.rule11.render.LinkPolicy;
 import io.github.metavacua.rule11.render.XhtmlRenderer;
 import io.github.metavacua.rule11.support.Fixtures;
 import io.github.metavacua.rule11.verify.ControlDocuments;
@@ -41,7 +42,7 @@ class AknXhtmlCrossCheckTest {
 
   /** Writes the XHTML and the Akoma Ntoso of the document into the directory, as {@code name.xhtml} and {@code name.akn.xml} (the latter after the edit); returns the Akoma Ntoso file. */
   private Path write(Path dir, String name, Document<? extends SignaturePart> document, UnaryOperator<String> edit) throws IOException {
-    Files.writeString(dir.resolve(name + ".xhtml"), new XhtmlRenderer().render(document));
+    Files.writeString(dir.resolve(name + ".xhtml"), new XhtmlRenderer(LinkPolicy.AS_GIVEN).render(document));
     return Files.writeString(dir.resolve(name + ".akn.xml"), edit.apply(AknSupport.renderer(dir).render(document)));
   }
 

@@ -34,7 +34,7 @@ class XmlCharactersTest {
   private static final String AKN = "http://docs.oasis-open.org/legaldocml/ns/akn/3.0";
 
   private final Rule11Composer composer = new Rule11Composer();
-  private final XhtmlRenderer xhtml = new XhtmlRenderer();
+  private final XhtmlRenderer xhtml = new XhtmlRenderer(LinkPolicy.AS_GIVEN);
   private final AknRenderer akn = new AknRenderer("<meta xmlns=\"" + AKN + "\"/>", new AknOptions(link -> link));
 
   /** A text, and a name that says what is in it, for the reader of a report. */

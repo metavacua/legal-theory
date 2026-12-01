@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
+import java.util.Optional;
 
 import org.w3c.dom.Element;
 import org.w3c.dom.Node;
@@ -20,6 +21,7 @@ import io.github.metavacua.rule11.document.RuleSpan;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Span;
+import io.github.metavacua.rule11.domain.RecordSampler;
 
 /**
  * The part of the grammar that is the same for every sentence and every heading: a sentence is clauses, a clause is spans, and a span is of one of the
@@ -62,8 +64,28 @@ final class SpanGrammar {
     }
   }
 
-  /** The content of a heading: the spans, with the multiplicity of the components of {@code Heading}. */
-  Element headingContent() { return repeated(componentMultiplicity(Heading.class, "spans"), rng.ref("span")); }
+  /**
+   * The content of a heading: its spans, which are its numeral if it has one (a span), the space that separates the numeral from the words if it has both (a
+   * punctuation span), and its words (spans). The record says that the numeral is optional and the words are any number of them; the constructor is asked whether a heading
+   * may have neither, and refuses it, so the content is one or more spans of any class.
+   */
+  Element headingContent() {
+    Multiplicity numeral = componentMultiplicity(Heading.class, "numeral");
+    Multiplicity words = componentMultiplicity(Heading.class, "words");
+    if (numeral != Multiplicity.OPTIONAL || words != Multiplicity.MANY) {
+      throw new IllegalStateException("the grammar reads a heading as an optional numeral and any number of words, and Heading has " + numeral + " and " + words);
+    }
+    return repeated(emptyHeadingIsRefused() ? Multiplicity.ONE_OR_MORE : Multiplicity.MANY, rng.ref("span"));
+  }
+
+  private static boolean emptyHeadingIsRefused() {
+    try {
+      new RecordSampler().construct(Heading.class, new Object[] {Optional.empty(), List.of()});
+      return false;
+    } catch (IllegalArgumentException refused) {
+      return true;
+    }
+  }
 
   /** The classes of span that the grammar defines, in the order of the grammar. */
   List<String> classNames() { return permittedSpans().stream().map(SpanGrammar::className).toList(); }
@@ -112,7 +134,7 @@ final class SpanGrammar {
         }
       }
       out.add(rng.text());
-    } else if (span == Numeral.class) {
+    } else if (span == Numeral.class) {   // both kinds of numeral, a label and an item, are the class "numeral" and hold text
       out.add(rng.text());
     } else if (span == Punctuation.class) {
       List<Node> values = new ArrayList<>();

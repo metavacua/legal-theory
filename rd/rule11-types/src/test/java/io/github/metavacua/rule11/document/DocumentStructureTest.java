@@ -90,6 +90,22 @@ class DocumentStructureTest {
   }
 
   @TestFactory
+  Stream<DynamicTest> theDescendantsOfTheDocumentAreItselfAndThenEachChildWithAllThatItHoldsInDocumentOrder() {
+    return forEachDocument("descendants", d -> {
+      List<String> expected = new ArrayList<>();
+      idsInDocumentOrder(d, expected);
+      assertEquals(expected, d.descendants().map(Node::id).toList());
+      assertEquals(d.id(), d.descendants().findFirst().orElseThrow().id());
+    });
+  }
+
+  /** The ids of a node and of all that it holds, by plain recursion: the node, then each child with all that it holds. */
+  private static void idsInDocumentOrder(Node node, List<String> into) {
+    into.add(node.id());
+    for (Node child : node.children()) idsInDocumentOrder(child, into);
+  }
+
+  @TestFactory
   Stream<DynamicTest> everyPartSectionAndSubsectionHasAHeadingAndOnlyTheNumberedParagraphsHaveOne() {
     Set<String> numbered = Set.of("LegalContentionParagraph", "SupportedParagraph", "IdentifiedParagraph", "WarrantedDenialParagraph", "BeliefDenialParagraph");
     return forEachDocument("headings", d -> {

@@ -1,10 +1,10 @@
 package io.github.metavacua.rule11.render;
 
 import java.io.IOException;
+import java.util.Optional;
 import java.util.regex.Pattern;
 
 import io.github.metavacua.rule11.document.Heading;
-import io.github.metavacua.rule11.document.Level;
 import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.Numeral;
 import io.github.metavacua.rule11.document.Sentence;
@@ -20,6 +20,8 @@ public final class MarkdownRenderer implements Renderer {
 
   private static final Pattern BACKTICKS = Pattern.compile("`+");
 
+  private final HeadingLevels levels = new HeadingLevels();
+
   @Override public String extension() { return "md"; }
 
   @Override public void render(Document<? extends SignaturePart> document, Appendable out) throws IOException {
@@ -27,12 +29,13 @@ public final class MarkdownRenderer implements Renderer {
   }
 
   private void block(Appendable out, Node node, Node parent) throws IOException {
-    boolean numberOnly = node.level() == Level.PARAGRAPH && node.heading().map(this::isNumberOnly).orElse(false);
-    if (node.heading().isPresent() && !numberOnly) out.append("#".repeat(headingLevel(node, parent))).append(' ').append(node.heading().get().text()).append("\n\n");
-    boolean hardBreaks = node.heading().isEmpty() && node.sentences().size() > 1 && node.sentences().stream().allMatch(s -> s.text().length() <= 200);
+    Optional<Heading> heading = node.heading();
+    boolean numberOnly = heading.map(MarkdownRenderer::isNumberOnly).orElse(false);
+    if (heading.isPresent() && !numberOnly) out.append("#".repeat(levels.of(node, parent))).append(' ').append(heading.get().text()).append("\n\n");
+    boolean hardBreaks = heading.isEmpty() && node.sentences().size() > 1 && node.sentences().stream().allMatch(s -> s.text().length() <= 200);
     boolean first = true;
     for (Sentence s : node.sentences()) {
-      if (numberOnly && first) out.append("**").append(node.heading().get().text()).append("** ");
+      if (numberOnly && first) out.append("**").append(heading.get().text()).append("** ");
       if (s instanceof DerivationSentence) code(out, s.text());
       else out.append(s.text());
       out.append(hardBreaks ? "  \n" : "\n\n");
@@ -54,15 +57,6 @@ public final class MarkdownRenderer implements Renderer {
     }
   }
 
-  private boolean isNumberOnly(Heading h) { return h.spans().size() == 1 && h.numeral().isPresent() && h.numeral().map(Numeral::text).orElse("").endsWith("."); }
-
-  private int headingLevel(Node node, Node parent) {
-    return switch (node.level()) {
-      case DOCUMENT -> 1;
-      case PART -> 2;
-      case SECTION -> node.id().equals("identity") ? 1 : 3;
-      case SUBSECTION -> 4;
-      case PARAGRAPH -> parent.level() == Level.SUBSECTION ? 5 : 4;
-    };
-  }
+  /** An item whose heading is its number alone is not a heading of the outline: its number runs in with its first sentence. */
+  private static boolean isNumberOnly(Heading heading) { return heading.words().isEmpty() && heading.numeral().map(numeral -> numeral instanceof Numeral.Item).orElse(false); }
 }

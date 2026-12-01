@@ -8,6 +8,9 @@ package io.github.metavacua.rule11.render;
 @FunctionalInterface
 public interface LinkPolicy {
 
+  /** The links as the document has them, for a file that is read from the base of the data: nothing is changed. */
+  LinkPolicy AS_GIVEN = link -> link;
+
   /** The reference for {@code link}, as the file holds it. It is never blank. */
   String href(String link);
 }

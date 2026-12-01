@@ -13,6 +13,7 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
 import io.github.metavacua.rule11.compose.Rule11Composer;
+import io.github.metavacua.rule11.render.LinkPolicy;
 import io.github.metavacua.rule11.render.XhtmlRenderer;
 import io.github.metavacua.rule11.support.Fixtures;
 
@@ -115,7 +116,7 @@ class RunsToolsTest {
     Path directory = Path.of("target", "carriage-return-documents");
     Files.createDirectories(directory);
     var document = new Rule11Composer().compose(Fixtures.signed(Fixtures.withPurpose("line one\r\nline two\tend\rlast")));
-    String xhtml = new XhtmlRenderer().render(document);
+    String xhtml = new XhtmlRenderer(LinkPolicy.AS_GIVEN).render(document);
     assertTrue(xhtml.contains("line one&#13;\nline two\tend&#13;last"), xhtml);
     Path kept = Files.writeString(directory.resolve("carriage-return-signed.xhtml"), xhtml);
     Tool.Result accepted = Tool.run(List.of("python3", "-I", "tools/structure_check.py", "--all", kept.toString()));

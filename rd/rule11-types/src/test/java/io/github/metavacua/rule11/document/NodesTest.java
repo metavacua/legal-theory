@@ -78,6 +78,15 @@ class NodesTest {
   }
 
   @Test
+  void theDescendantsOfANodeAreItselfAndThenAllThatItHoldsInOrder() {
+    BareParagraph paragraph = new BareParagraph("p");
+    assertEquals(List.of(paragraph), paragraph.descendants().toList(), "a paragraph holds no node");
+    BarePart part = new BarePart("part");
+    assertEquals(List.of(part, paragraph), part.descendants().toList());
+    assertEquals(List.of("part", "p"), part.descendants().map(Node::id).toList());
+  }
+
+  @Test
   void aParagraphHoldsSentencesAndNoNodes() {
     BareParagraph p = new BareParagraph("p");
     assertEquals(Level.PARAGRAPH, p.level());

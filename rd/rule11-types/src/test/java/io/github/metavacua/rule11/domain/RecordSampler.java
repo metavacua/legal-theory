@@ -16,7 +16,6 @@ import java.util.Optional;
 import java.util.Set;
 
 import io.github.metavacua.rule11.compose.Rule11Composer;
-import io.github.metavacua.rule11.document.Numeral;
 import io.github.metavacua.rule11.document.paper.Document;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.shared.Sha256;
@@ -27,7 +26,7 @@ import io.github.metavacua.rule11.shared.Sha256;
  * without anyone remembering to list it.
  *
  * <p>Every identifier and every text is {@code X1}, which every identifier check and every non-blank check accepts; the few types with a stricter form
- * (a numeral, a digest) and the open interfaces (a regime) are given by hand. An id names one thing in a paper, so the ids of a fact and of a denial are
+ * (a label of a subdivision, a digest) and the open interfaces (a regime) are given by hand. An id names one thing in a paper, so the ids of a fact and of a denial are
  * {@code F1} and {@code D1}, and a body made of samples does not use one id for two kinds of thing; a link that is a sample refers to the legal contention {@code X1} and the fact {@code F1}.
  */
 public final class RecordSampler {
@@ -36,7 +35,6 @@ public final class RecordSampler {
   public static final String X1 = "X1";
 
   private static final Map<Class<?>, Object> BY_HAND = Map.of(
-      Numeral.class, new Numeral("(a)"),
       Sha256.class, Sha256.of("x"),
       LocalDate.class, LocalDate.of(2000, 1, 1),
       Period.class, Period.ofDays(21),
@@ -74,7 +72,7 @@ public final class RecordSampler {
 
   /** The text components whose form is stricter than an identifier or a text, and a valid text for each. */
   private static final Map<String, String> TEXT_OF_A_STRICT_FORM = Map.of(
-      "Numeral.text", "(a)",
+      "Label.text", "(a)",
       "Sha256.hex", "0".repeat(64),
       "FactId.value", "F1",
       "DenialId.value", "D1");

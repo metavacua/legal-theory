@@ -24,6 +24,7 @@ import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
 import io.github.metavacua.rule11.domain.regime.Rule11;
 import io.github.metavacua.rule11.persistence.sqlite.SqlitePaperRepository;
 import io.github.metavacua.rule11.render.FileRelativeLinks;
+import io.github.metavacua.rule11.render.LinkPolicy;
 import io.github.metavacua.rule11.render.MarkdownRenderer;
 import io.github.metavacua.rule11.render.Renderer;
 import io.github.metavacua.rule11.render.XhtmlRenderer;
@@ -40,7 +41,8 @@ import io.github.metavacua.rule11.shared.Statement;
  * <p>Usage: {@code Main <data.sqlite> <output directory> <original certification.akn.xml> <repository root> <matter directory> <proponent> <paper id> <name> [<suffix>=<topics>=<title>]...}.
  * The metadata of the Akoma Ntoso is carried from the original certification, and {@code proponent} names the element of it that describes whoever presents
  * the paper (the {@code eId} of a person in the metadata). The matter directory is in the repository, as a path from its root: the links of the paper are paths from there, or from
- * the matter directory, or URIs, and the Akoma Ntoso holds them relative to the output directory ({@link FileRelativeLinks}), so that they resolve from the files that are written there.
+ * the matter directory, or URIs. The XHTML holds them as they are, and the Akoma Ntoso holds them relative to the output directory ({@link FileRelativeLinks}), so that they resolve
+ * from the files that are written there.
  * The paper is written as {@code <name>.md}, {@code <name>.xhtml} and {@code <name>.akn.xml}. Each selection is the paper restricted to the factual
  * contentions that carry any of the comma-separated topics, and the legal contentions that rely on them, written the same way as
  * {@code <name>-<suffix>}; its title is the author's, given here, as the rule gives a paper no title of its own.
@@ -66,7 +68,7 @@ public final class Main {
     SqlitePaperRepository papers = new SqlitePaperRepository("jdbc:sqlite:" + database, RegimeCatalogue.standard());
     Paper<? extends Regime> paper = papers.find(id).orElseThrow(() -> new IllegalArgumentException("no paper " + id + " in " + database));
 
-    List<Renderer> renderers = List.of(new MarkdownRenderer(), new XhtmlRenderer(),
+    List<Renderer> renderers = List.of(new MarkdownRenderer(), new XhtmlRenderer(LinkPolicy.AS_GIVEN),
         new AknRenderer(meta, new AknOptions(Optional.of(new MetaReference(proponent)), new FileRelativeLinks(root, matterDirectory, out))));
     Rule11Composer composer = new Rule11Composer();
     Files.createDirectories(out);

@@ -38,6 +38,7 @@ import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
 import io.github.metavacua.rule11.domain.signature.ContactDetails;
 import io.github.metavacua.rule11.domain.signature.NotRequired;
 import io.github.metavacua.rule11.domain.signature.Signature;
+import io.github.metavacua.rule11.render.LinkPolicy;
 import io.github.metavacua.rule11.render.MarkdownRenderer;
 import io.github.metavacua.rule11.render.Renderer;
 import io.github.metavacua.rule11.render.XhtmlRenderer;
@@ -164,7 +165,7 @@ class ComposerRefusalsTest {
           Paper<Frcp11> paper = assertDoesNotThrow(() -> c.paper().get(), "the domain accepts " + c.where());
           Document<? extends SignaturePart> document = assertDoesNotThrow(() -> composeWhicheverTheState(paper), "the composer accepts " + c.where());
           assertTrue(new MarkdownRenderer().render(document).contains(BAD), "Markdown can write it");
-          for (Renderer xml : List.of(new XhtmlRenderer(), new AknRenderer("<meta xmlns=\"http://docs.oasis-open.org/legaldocml/ns/akn/3.0\"/>", new AknOptions(link -> link)))) {
+          for (Renderer xml : List.of(new XhtmlRenderer(LinkPolicy.AS_GIVEN), new AknRenderer("<meta xmlns=\"http://docs.oasis-open.org/legaldocml/ns/akn/3.0\"/>", new AknOptions(link -> link)))) {
             IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> xml.render(document), xml.getClass().getSimpleName());
             assertTrue(e.getMessage().contains("InvalidXMLCharInDOM") && e.getMessage().contains("0x1"), e.getMessage());
           }

@@ -39,9 +39,10 @@ final class EIds {
    * {@code (a)}, {@code 7} of {@code 7.}. The labels before the last are the numbers of the contexts, which the prefix of the eId already holds.
    */
   static String numberOf(Numeral numeral) {
-    String text = numeral.text();
-    int label = text.lastIndexOf('(');
-    return label < 0 ? text.substring(0, text.length() - 1) : text.substring(label + 1, text.length() - 1);
+    return switch (numeral) {
+      case Numeral.Label label -> label.designator();
+      case Numeral.Item item -> String.valueOf(item.number());
+    };
   }
 
   /** The eId, in this context, of the only element of the name. */

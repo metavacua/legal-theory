@@ -293,15 +293,10 @@ public final class AknRenderer implements Renderer {
     for (int i = 0; i < children.size(); i++) node(e, region, children.get(i), eIds.get(i));
   }
 
-  /** A heading that begins with a numeral is a {@code num}, the numeral, and a {@code heading}, the rest without the space that separates them. */
+  /** The numeral of a heading, if it has one, is a {@code num}; its words, if it has any, are a {@code heading}, without the space that separates them from the numeral. */
   private void numberAndHeading(Heading heading, Element element, EIds scope) {
-    List<Span> spans = heading.spans();
-    int words = 0;
-    if (heading.numeral().isPresent()) {
-      add(element, "num").setTextContent(heading.numeral().orElseThrow().text());
-      words = spans.size() > 1 && spans.get(1) == Punctuation.SPACE ? 2 : 1;
-    }
-    if (words < spans.size()) inline(add(element, "heading", "eId", scope.within("heading")), scope, spans.subList(words, spans.size()));
+    heading.numeral().ifPresent(numeral -> add(element, "num").setTextContent(numeral.text()));
+    if (!heading.words().isEmpty()) inline(add(element, "heading", "eId", scope.within("heading")), scope, heading.words());
   }
 
   // ------------------------------------------------------------------------------------------------ the text of an element

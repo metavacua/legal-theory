@@ -8,7 +8,6 @@ import java.util.Objects;
 import java.util.Optional;
 
 import io.github.metavacua.rule11.document.Heading;
-import io.github.metavacua.rule11.document.Numeral;
 import io.github.metavacua.rule11.document.Paragraph;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.StatementSentence;
@@ -28,7 +27,7 @@ public record WarrantedDenialParagraph(String id, int number, StatementSentence 
     derivations = List.copyOf(derivations);
   }
 
-  @Override public Optional<Heading> heading() { return Optional.of(Heading.of(Numeral.item(number))); }
+  @Override public Optional<Heading> heading() { return Optional.of(Heading.item(number)); }
 
   @Override public List<Sentence> sentences() {
     List<Sentence> all = new ArrayList<>(List.of(denial, basis));

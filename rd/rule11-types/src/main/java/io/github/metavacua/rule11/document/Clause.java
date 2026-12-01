@@ -2,6 +2,7 @@ package io.github.metavacua.rule11.document;
 
 import java.util.List;
 import java.util.Objects;
+import java.util.stream.Collectors;
 
 /** A clause: a run of spans, as the rule's own sentences are made of clauses ("the claims ... are warranted by existing law", "or by a nonfrivolous argument ..."). It has at least one span. */
 public record Clause(List<Span> spans) {
@@ -14,9 +15,5 @@ public record Clause(List<Span> spans) {
 
   public static Clause of(Span... spans) { return new Clause(List.of(spans)); }
 
-  public String text() {
-    StringBuilder sb = new StringBuilder();
-    for (Span s : spans) sb.append(s.text());
-    return sb.toString();
-  }
+  public String text() { return spans.stream().map(Span::text).collect(Collectors.joining()); }
 }

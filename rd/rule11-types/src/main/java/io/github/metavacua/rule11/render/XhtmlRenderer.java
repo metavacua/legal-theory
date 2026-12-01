@@ -2,6 +2,7 @@ package io.github.metavacua.rule11.render;
 
 import java.io.IOException;
 import java.util.Locale;
+import java.util.Objects;
 import java.util.Set;
 
 import javax.xml.XMLConstants;
@@ -11,7 +12,6 @@ import org.w3c.dom.Element;
 import io.github.metavacua.rule11.document.Clause;
 import io.github.metavacua.rule11.document.Content;
 import io.github.metavacua.rule11.document.Datum;
-import io.github.metavacua.rule11.document.Level;
 import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.Numeral;
 import io.github.metavacua.rule11.document.Punctuation;
@@ -29,7 +29,11 @@ import io.github.metavacua.rule11.document.signature.UnsignedPart;
  * its source. A checker therefore needs nothing but the file to decide whether the document has the structure of Rule 11.
  *
  * <p>The document is built as a DOM of the JDK and written by {@link DomWriter}: text is written exactly, and the only white space is a line feed and
- * indentation between the blocks ({@code html}, {@code head}, {@code body}, {@code article}, {@code section}).
+ * indentation between the blocks ({@code html}, {@code head}, {@code body}, {@code article}, {@code section}). The {@code data-link} of a datum is its link as the
+ * {@link LinkPolicy} gives it: the checks of the format compare it with the link in the data, so the paper is written with {@link LinkPolicy#AS_GIVEN}.
+ *
+ * <p>The format is keyed by the simple names of the Java types: {@code data-type} is the simple name of the record that is the node or the sentence. That is deliberate. The
+ * grammar of the format is generated from the types, so a type that is renamed is a change of the format, and the oracles of the format notice it.
  */
 public final class XhtmlRenderer implements Renderer {
 
@@ -44,6 +48,11 @@ public final class XhtmlRenderer implements Renderer {
       + "p[data-type='DerivationSentence']{white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;overflow-x:auto}";
 
   private final DomWriter xml = new DomWriter();
+  private final HeadingLevels levels = new HeadingLevels();
+  private final LinkPolicy links;
+
+  /** @param links how the link of a datum is written in {@code data-link} */
+  public XhtmlRenderer(LinkPolicy links) { this.links = Objects.requireNonNull(links, "links"); }
 
   @Override public String extension() { return "xhtml"; }
 
@@ -68,30 +77,17 @@ public final class XhtmlRenderer implements Renderer {
 
   /** A new element of XHTML, the last child of the parent, with the attributes given as names and values in turn. */
   private static Element add(Element parent, String name, String... attributes) {
-    Element child = parent.getOwnerDocument().createElementNS(NAMESPACE, name);
-    for (int i = 0; i < attributes.length; i += 2) child.setAttributeNS(null, attributes[i], attributes[i + 1]);
-    parent.appendChild(child);
-    return child;
+    return DomWriter.element(parent, NAMESPACE, name, attributes);
   }
 
   private void node(Element into, Node node, Node parent) {
     Element section = add(into, "section", "data-level", node.level().name().toLowerCase(Locale.ROOT), "data-type", node.getClass().getSimpleName(), "data-id", node.id());
     node.heading().ifPresent(h -> {
-      Element heading = add(section, "h" + headingLevel(node, parent));
+      Element heading = add(section, "h" + levels.of(node, parent));
       for (Span s : h.spans()) span(heading, s);
     });
     for (Sentence s : node.sentences()) sentence(section, s);
     for (Node c : node.children()) node(section, c, node);
-  }
-
-  private int headingLevel(Node node, Node parent) {
-    return switch (node.level()) {
-      case DOCUMENT -> 1;
-      case PART -> 2;
-      case SECTION -> node.id().equals("identity") ? 1 : 3;
-      case SUBSECTION -> 4;
-      case PARAGRAPH -> parent.level() == Level.SUBSECTION ? 5 : 4;
-    };
   }
 
   private void sentence(Element parent, Sentence s) {
@@ -108,7 +104,7 @@ public final class XhtmlRenderer implements Renderer {
       case Content c -> add(parent, "span", "class", "content", "data-origin", c.origin().toString());
       case Datum d -> {
         Element datum = add(parent, "span", "class", "datum", "data-origin", d.origin().toString());
-        d.link().ifPresent(l -> datum.setAttributeNS(null, "data-link", l));
+        d.link().ifPresent(l -> datum.setAttributeNS(null, "data-link", links.href(l)));
         yield datum;
       }
       case Numeral n -> add(parent, "span", "class", "numeral");

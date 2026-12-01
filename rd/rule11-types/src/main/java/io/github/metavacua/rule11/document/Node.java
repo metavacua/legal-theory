@@ -2,6 +2,7 @@ package io.github.metavacua.rule11.document;
 
 import java.util.List;
 import java.util.Optional;
+import java.util.stream.Stream;
 
 /**
  * The view of a document that renderers use: every part, section, subsection and paragraph is a node. The structure of a document is NOT in this
@@ -24,4 +25,7 @@ public interface Node {
 
   /** The sentences this node contains, in order. Empty unless this node is a paragraph. */
   List<? extends Sentence> sentences();
+
+  /** This node and every node that it holds, directly or not, in document order: the node, then each of its children with all that they hold. */
+  default Stream<Node> descendants() { return Stream.concat(Stream.of(this), children().stream().flatMap(Node::descendants)); }
 }

@@ -43,9 +43,15 @@ class AknEIdsTest {
   // ------------------------------------------------------------------------------------------------ the number of a numeral
 
   @ParameterizedTest(name = "{0} is {1}")
-  @CsvSource({"(a),a", "(b),b", "(b)(1),1", "(b)(2),2", "(b)(10),10", "(a)(1)(i),i", "1.,1", "7.,7", "12.,12"})
-  void theNumberThatANumeralGivesIsItsLastLabelOrItsItemNumberWithoutPunctuation(String numeral, String number) {
-    assertEquals(number, EIds.numberOf(new Numeral(numeral)));
+  @CsvSource({"(a),a", "(b),b", "(b)(1),1", "(b)(2),2", "(b)(10),10", "(a)(1)(i),i"})
+  void theNumberThatALabelGivesIsItsLastDesignatorWithoutParentheses(String label, String number) {
+    assertEquals(number, EIds.numberOf(new Numeral.Label(label)));
+  }
+
+  @ParameterizedTest(name = "{0}.")
+  @CsvSource({"1", "7", "12"})
+  void theNumberThatAnItemGivesIsItsNumber(int item) {
+    assertEquals(String.valueOf(item), EIds.numberOf(new Numeral.Item(item)));
   }
 
   // ------------------------------------------------------------------------------------------------ the eIds of the nodes of a context
@@ -62,7 +68,8 @@ class AknEIdsTest {
   /** A node that is only what the eIds read: its level and the numeral of its heading, if it has one. */
   private record Placed(Level level, Optional<Heading> heading) implements Node {
     static Placed of(Level level) { return new Placed(level, Optional.empty()); }
-    static Placed of(Level level, String numeral) { return new Placed(level, Optional.of(Heading.of(Numeral.label(numeral)))); }
+    static Placed labelled(Level level, String label) { return new Placed(level, Optional.of(new Heading(Optional.of(new Numeral.Label(label)), List.of()))); }
+    static Placed item(Level level, int number) { return new Placed(level, Optional.of(Heading.item(number))); }
     @Override public String id() { return level.name().toLowerCase(java.util.Locale.ROOT); }
     @Override public List<Node> children() { return List.of(); }
     @Override public List<Sentence> sentences() { return List.of(); }
@@ -71,9 +78,9 @@ class AknEIdsTest {
   @Test
   void nodesThatHaveANumeralHaveTheNumberItGivesWhereverTheyStand() {
     assertEquals(List.of("part_b__sec_1", "part_b__sec_2", "part_b__sec_3", "part_b__sec_4"),
-        new EIds("part_b").eIdsOf(List.of(Placed.of(Level.SECTION, "(b)(1)"), Placed.of(Level.SECTION, "(b)(2)"), Placed.of(Level.SECTION, "(b)(3)"), Placed.of(Level.SECTION, "(b)(4)")), HIERARCHY));
-    assertEquals(List.of("para_5", "para_2", "para_9"), new EIds("").eIdsOf(List.of(Placed.of(Level.PARAGRAPH, "5."), Placed.of(Level.PARAGRAPH, "2."), Placed.of(Level.PARAGRAPH, "9.")), HIERARCHY));
-    assertEquals(List.of("part_a", "part_b"), new EIds("").eIdsOf(List.of(Placed.of(Level.PART, "(a)"), Placed.of(Level.PART, "(b)")), HIERARCHY));
+        new EIds("part_b").eIdsOf(List.of(Placed.labelled(Level.SECTION, "(b)(1)"), Placed.labelled(Level.SECTION, "(b)(2)"), Placed.labelled(Level.SECTION, "(b)(3)"), Placed.labelled(Level.SECTION, "(b)(4)")), HIERARCHY));
+    assertEquals(List.of("para_5", "para_2", "para_9"), new EIds("").eIdsOf(List.of(Placed.item(Level.PARAGRAPH, 5), Placed.item(Level.PARAGRAPH, 2), Placed.item(Level.PARAGRAPH, 9)), HIERARCHY));
+    assertEquals(List.of("part_a", "part_b"), new EIds("").eIdsOf(List.of(Placed.labelled(Level.PART, "(a)"), Placed.labelled(Level.PART, "(b)")), HIERARCHY));
   }
 
   @Test
@@ -85,14 +92,14 @@ class AknEIdsTest {
 
   @Test
   void aNodeThatIsCountedNeverTakesTheNumberOfANodeOfItsElementThatHasANumeral() {
-    List<String> eIds = new EIds("").eIdsOf(List.of(Placed.of(Level.PARAGRAPH), Placed.of(Level.PARAGRAPH, "1."), Placed.of(Level.PARAGRAPH, "2."), Placed.of(Level.PARAGRAPH), Placed.of(Level.SECTION)), HIERARCHY);
+    List<String> eIds = new EIds("").eIdsOf(List.of(Placed.of(Level.PARAGRAPH), Placed.item(Level.PARAGRAPH, 1), Placed.item(Level.PARAGRAPH, 2), Placed.of(Level.PARAGRAPH), Placed.of(Level.SECTION)), HIERARCHY);
     assertEquals(List.of("para_3", "para_1", "para_2", "para_4", "sec_1"), eIds);
   }
 
   @Test
   void theElementOfANodeIsWhatTheCallerSaysItIsWrittenAs() {
     assertEquals(List.of("blockContainer_a", "blockContainer_b", "blockContainer_1"),
-        new EIds("").eIdsOf(List.of(Placed.of(Level.PART, "(a)"), Placed.of(Level.PART, "(b)"), Placed.of(Level.PART)), node -> "blockContainer"));
+        new EIds("").eIdsOf(List.of(Placed.labelled(Level.PART, "(a)"), Placed.labelled(Level.PART, "(b)"), Placed.of(Level.PART)), node -> "blockContainer"));
   }
 
   @Test

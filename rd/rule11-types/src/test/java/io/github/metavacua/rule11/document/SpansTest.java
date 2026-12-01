@@ -31,27 +31,45 @@ class SpansTest {
   // ------------------------------------------------------------------------------------------------ Numeral
 
   @ParameterizedTest
-  @ValueSource(strings = {"(a)", "(b)", "(b)(2)", "(1)", "(b)(4)", "(a)(1)(i)", "(c)(5)", "7.", "12.", "100."})
-  void aNumeralIsASubdivisionLabelOrAnItemNumber(String text) {
-    assertEquals(text, new Numeral(text).text());
-    assertEquals(new Numeral(text), Numeral.label(text));
+  @ValueSource(strings = {"(a)", "(b)", "(b)(2)", "(1)", "(b)(4)", "(a)(1)(i)", "(c)(5)"})
+  void aLabelIsOneOrMoreDesignatorsInParenthesesAndItsTextIsTheLabel(String text) {
+    assertEquals(text, new Numeral.Label(text).text());
+    assertEquals(new Numeral.Label(text), new Numeral.Label(text));
   }
 
   @ParameterizedTest
-  @ValueSource(strings = {"", " ", "a", "7", ".7", "7. ", " 7.", "(a", "a)", "()", "(a) ", " (a)", "(a).", "1.5.", "(a b)", "(\u00E9)", "-1.", "(a)(", "7.."})
-  void anythingElseIsNotANumeral(String text) {
-    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> new Numeral(text));
+  @ValueSource(strings = {"", " ", "a", "7", ".7", "7.", "12.", "(a", "a)", "()", "(a) ", " (a)", "(a).", "(a b)", "(\u00E9)", "-1.", "(a)(", "7.."})
+  void anythingElseIsNotALabel(String text) {
+    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> new Numeral.Label(text));
     assertTrue(e.getMessage().contains("numeral"), e.getMessage());
+    assertThrows(NullPointerException.class, () -> new Numeral.Label(null));
   }
 
   @Test
-  void anItemNumberIsTheNumberAndAFullStopAndStartsAtOne() {
-    assertEquals("1.", Numeral.item(1).text());
-    assertEquals("7.", Numeral.item(7).text());
-    assertEquals("2147483647.", Numeral.item(Integer.MAX_VALUE).text());
-    for (int bad : new int[] {0, -1, Integer.MIN_VALUE}) assertThrows(IllegalArgumentException.class, () -> Numeral.item(bad));
-    assertEquals(new Numeral("(b)(2)"), Numeral.label("(b)(2)"));
-    assertThrows(NullPointerException.class, () -> new Numeral(null));
+  void theDesignatorOfALabelIsItsLastDesignatorWithoutParentheses() {
+    assertEquals("a", new Numeral.Label("(a)").designator());
+    assertEquals("2", new Numeral.Label("(b)(2)").designator());
+    assertEquals("i", new Numeral.Label("(a)(1)(i)").designator());
+  }
+
+  @Test
+  void anItemIsANumberFromOneWrittenAsTheNumberAndAFullStop() {
+    assertEquals("1.", new Numeral.Item(1).text());
+    assertEquals("7.", new Numeral.Item(7).text());
+    assertEquals("2147483647.", new Numeral.Item(Integer.MAX_VALUE).text());
+    assertEquals(7, new Numeral.Item(7).number());
+    for (int bad : new int[] {0, -1, Integer.MIN_VALUE}) assertThrows(IllegalArgumentException.class, () -> new Numeral.Item(bad));
+  }
+
+  @Test
+  void aNumeralIsALabelOrAnItemAndThereIsNoThird() {
+    assertEquals(Set.of(Numeral.Label.class, Numeral.Item.class), Set.of(Numeral.class.getPermittedSubclasses()));
+    assertNotEquals(new Numeral.Label("(a)"), new Numeral.Item(1), "the kind of a numeral is its type, and not its text");
+    List<String> kinds = Stream.<Numeral>of(new Numeral.Label("(b)(2)"), new Numeral.Item(2)).map(n -> switch (n) {
+      case Numeral.Label l -> "label " + l.text();
+      case Numeral.Item i -> "item " + i.number();
+    }).toList();
+    assertEquals(List.of("label (b)(2)", "item 2"), kinds);
   }
 
   // ------------------------------------------------------------------------------------------------ Origin
@@ -166,7 +184,7 @@ class SpansTest {
   @Test
   void aSpanIsOneOfFiveKindsAndThereIsNoSixth() {
     assertEquals(Set.of(RuleSpan.class, Content.class, Datum.class, Numeral.class, Punctuation.class), Set.of(Span.class.getPermittedSubclasses()));
-    List<String> kinds = Stream.<Span>of(RuleSpan.inline(RuleWords.PLEADING), new Content(Statement.of("x"), ORIGIN), Datum.of("y", ORIGIN), Numeral.item(1), Punctuation.STOP).map(s -> switch (s) {
+    List<String> kinds = Stream.<Span>of(RuleSpan.inline(RuleWords.PLEADING), new Content(Statement.of("x"), ORIGIN), Datum.of("y", ORIGIN), new Numeral.Item(1), Punctuation.STOP).map(s -> switch (s) {
       case RuleSpan r -> "rule";
       case Content c -> "content";
       case Datum d -> "datum";
@@ -232,22 +250,55 @@ class SpansTest {
   // ------------------------------------------------------------------------------------------------ Heading
 
   @Test
-  void aHeadingIsTheTextOfItsSpansAndMayStartWithANumeral() {
-    Heading numbered = Heading.of(Numeral.item(3), Punctuation.SPACE, Datum.of("A title", ORIGIN));
+  void aHeadingIsAnOptionalNumeralAndItsWordsAndItsTextIsTheNumeralASpaceAndTheWords() {
+    Heading numbered = Heading.item(3, Datum.of("A title", ORIGIN));
+    assertEquals(Optional.of(new Numeral.Item(3)), numbered.numeral());
+    assertEquals(List.of(Datum.of("A title", ORIGIN)), numbered.words());
     assertEquals("3. A title", numbered.text());
-    assertEquals(Optional.of(Numeral.item(3)), numbered.numeral());
+    assertEquals(List.of(new Numeral.Item(3), Punctuation.SPACE, Datum.of("A title", ORIGIN)), numbered.spans());
     Heading plain = Heading.of(Datum.of("A title", ORIGIN), Punctuation.STOP);
     assertEquals(Optional.empty(), plain.numeral());
+    assertEquals("A title.", plain.text());
+    assertEquals(List.of(Datum.of("A title", ORIGIN), Punctuation.STOP), plain.spans(), "a heading with no numeral has no space before its words");
     assertEquals(Optional.empty(), Heading.of(RuleWords.SPECIFICALLY_SO_IDENTIFIED).numeral());
+  }
+
+  @Test
+  void aHeadingThatIsANumeralAloneHasNoWordsAndNoSpace() {
+    Heading number = Heading.item(7);
+    assertEquals(Optional.of(new Numeral.Item(7)), number.numeral());
+    assertEquals(List.of(), number.words());
+    assertEquals("7.", number.text());
+    assertEquals(List.of(new Numeral.Item(7)), number.spans());
+    assertEquals(new Heading(Optional.of(new Numeral.Label("(a)")), List.of()), new Heading(Optional.of(new Numeral.Label("(a)")), List.of()));
+  }
+
+  @Test
+  void aHeadingHasANumeralOrWords() {
+    assertThrows(IllegalArgumentException.class, () -> new Heading(Optional.empty(), List.of()));
+    assertThrows(IllegalArgumentException.class, () -> Heading.of());
+    assertThrows(NullPointerException.class, () -> new Heading(null, List.of(Punctuation.STOP)));
+    assertThrows(NullPointerException.class, () -> new Heading(Optional.empty(), null));
+    assertThrows(NullPointerException.class, () -> new Heading(Optional.empty(), Arrays.asList(Punctuation.STOP, null)));
   }
 
   @Test
   void aHeadingInTheRulesWordsIsTheWordsCapitalisedAndALabelledOneHasTheLabelFirst() {
     assertEquals("Evidentiary support", Heading.of(RuleWords.EVIDENTIARY_SUPPORT).text());
     assertEquals("(b)(2) Claims, defenses, and other legal contentions", Heading.labelled("(b)(2)", RuleWords.LEGAL_CONTENTIONS).text());
-    assertEquals(Optional.of(new Numeral("(b)(2)")), Heading.labelled("(b)(2)", RuleWords.LEGAL_CONTENTIONS).numeral());
+    assertEquals(Optional.of(new Numeral.Label("(b)(2)")), Heading.labelled("(b)(2)", RuleWords.LEGAL_CONTENTIONS).numeral());
+    assertEquals(List.of(RuleSpan.capitalised(RuleWords.LEGAL_CONTENTIONS)), Heading.labelled("(b)(2)", RuleWords.LEGAL_CONTENTIONS).words());
     assertThrows(IllegalArgumentException.class, () -> Heading.labelled("b2", RuleWords.LEGAL_CONTENTIONS));
-    assertThrows(NullPointerException.class, () -> new Heading(null));
+  }
+
+  @Test
+  void theWordsOfAHeadingAreCopiedAndCannotBeChangedAfterwards() {
+    List<Span> given = new java.util.ArrayList<>(List.of(Datum.of("A title", ORIGIN)));
+    Heading heading = new Heading(Optional.empty(), given);
+    given.clear();
+    assertEquals("A title", heading.text());
+    assertThrows(UnsupportedOperationException.class, () -> heading.words().clear());
+    assertThrows(UnsupportedOperationException.class, () -> heading.spans().clear());
   }
 
   // ------------------------------------------------------------------------------------------------ Level

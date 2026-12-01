@@ -2,6 +2,7 @@ package io.github.metavacua.rule11.render;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.ByteArrayInputStream;
@@ -30,7 +31,7 @@ class XhtmlRendererTest {
   private static final String XHTML = "http://www.w3.org/1999/xhtml";
 
   private final Rule11Composer composer = new Rule11Composer();
-  private final XhtmlRenderer xhtml = new XhtmlRenderer();
+  private final XhtmlRenderer xhtml = new XhtmlRenderer(LinkPolicy.AS_GIVEN);
 
   private org.w3c.dom.Document parse(String xml) throws Exception {
     DocumentBuilderFactory f = DocumentBuilderFactory.newInstance();
@@ -126,6 +127,28 @@ class XhtmlRendererTest {
     assertEquals(List.of("Queries:\nSELECT count(*) FROM fixture_table;\nSELECT * FROM fixture_table WHERE fixture = 'a `quoted` word';", "Query: SELECT 1 AS fixture;"), derivations);
     String style = d.getElementsByTagNameNS(XHTML, "style").item(0).getTextContent();
     assertTrue(style.contains("p[data-type='DerivationSentence']{white-space:pre-wrap;"), style);
+  }
+
+  /** The {@code data-link} of every span that has one, in document order. */
+  private static List<String> dataLinks(org.w3c.dom.Document d) {
+    NodeList spans = d.getElementsByTagNameNS(XHTML, "span");
+    List<String> links = new ArrayList<>();
+    for (int i = 0; i < spans.getLength(); i++) if (((Element) spans.item(i)).hasAttribute("data-link")) links.add(((Element) spans.item(i)).getAttribute("data-link"));
+    return links;
+  }
+
+  @Test
+  void theLinkOfADatumIsWrittenInDataLinkAsTheLinkPolicyGivesIt() throws Exception {
+    List<String> asGiven = dataLinks(parse(xhtml.render(composer.compose(Fixtures.everyKind()))));
+    assertEquals(List.of("https://example.invalid/fixture-v-fixture", "https://example.invalid/page", "https://example.invalid/excerpts", "evidence/fixture.md", "https://example.invalid/page"), asGiven,
+        "with LinkPolicy.AS_GIVEN the links are the ones that the data has, in document order");
+    List<String> moved = dataLinks(parse(new XhtmlRenderer(link -> "../" + link).render(composer.compose(Fixtures.everyKind()))));
+    assertEquals(asGiven.stream().map(link -> "../" + link).toList(), moved, "the policy is applied to every link, and to nothing else");
+  }
+
+  @Test
+  void aRendererIsMadeWithALinkPolicy() {
+    assertThrows(NullPointerException.class, () -> new XhtmlRenderer(null));
   }
 
   @Test

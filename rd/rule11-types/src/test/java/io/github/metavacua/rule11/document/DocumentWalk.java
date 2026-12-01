@@ -19,16 +19,7 @@ public record DocumentWalk(Document<? extends SignaturePart> document) {
   }
 
   /** Every node, the document itself first, then each node followed by its children. */
-  public List<Node> nodes() {
-    List<Node> all = new ArrayList<>();
-    collect(document, all);
-    return List.copyOf(all);
-  }
-
-  private static void collect(Node node, List<Node> into) {
-    into.add(node);
-    for (Node child : node.children()) collect(child, into);
-  }
+  public List<Node> nodes() { return document.descendants().toList(); }
 
   /** Every node with its parent, in the same order; the parent of the document is empty. */
   public List<Placed> placed() {

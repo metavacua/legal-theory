@@ -129,14 +129,16 @@ class EveryRecordTest {
   }
 
   @Test
-  void everySealedTypeOfTheModelIsAChoiceBetweenRecordsAndEnums() {
+  void everySealedTypeOfTheModelIsAChoiceBetweenRecordsEnumsAndFurtherChoices() {
     List<Class<?>> sealed = MainClasses.in(ROOT + "shared", ROOT + "domain", ROOT + "document").stream().filter(Class::isSealed).toList();
     assertTrue(sealed.size() >= 12, "found " + sealed.size() + " sealed types");
     for (Class<?> s : sealed) {
       for (Class<?> alternative : s.getPermittedSubclasses()) {
-        assertTrue(alternative.isRecord() || alternative.isEnum(), s.getSimpleName() + " permits " + alternative.getName() + ", which is neither a record nor an enum");
+        assertTrue(alternative.isRecord() || alternative.isEnum() || alternative.isSealed(),
+            s.getSimpleName() + " permits " + alternative.getName() + ", which is neither a record nor an enum nor a sealed choice of its own");
       }
       assertTrue(Arrays.stream(s.getPermittedSubclasses()).count() >= 2, s.getSimpleName() + " is sealed over fewer than two alternatives: it is not a choice");
     }
+    assertTrue(sealed.contains(io.github.metavacua.rule11.document.Numeral.class), "a numeral is a choice between a label and an item, and a span is a choice that has it among its alternatives");
   }
 }

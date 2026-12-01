@@ -8,10 +8,7 @@ import static io.github.metavacua.rule11.rule.ProvisionId.A_S4_UNSIGNED;
 import java.util.Optional;
 
 import io.github.metavacua.rule11.document.Heading;
-import io.github.metavacua.rule11.document.Numeral;
 import io.github.metavacua.rule11.document.Part;
-import io.github.metavacua.rule11.document.Punctuation;
-import io.github.metavacua.rule11.document.RuleSpan;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.rule.Provision;
 
@@ -27,5 +24,5 @@ public sealed interface SignaturePart extends Part permits UnsignedPart, SignedP
 
   @Override default String id() { return "a"; }
 
-  @Override default Optional<Heading> heading() { return Optional.of(Heading.of(Numeral.label("(a)"), Punctuation.SPACE, RuleSpan.capitalised(RuleWords.SIGNATURE))); }
+  @Override default Optional<Heading> heading() { return Optional.of(Heading.labelled("(a)", RuleWords.SIGNATURE)); }
 }

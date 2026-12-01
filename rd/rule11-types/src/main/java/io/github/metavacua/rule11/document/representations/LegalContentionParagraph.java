@@ -9,9 +9,7 @@ import java.util.Optional;
 
 import io.github.metavacua.rule11.document.Content;
 import io.github.metavacua.rule11.document.Heading;
-import io.github.metavacua.rule11.document.Numeral;
 import io.github.metavacua.rule11.document.Paragraph;
-import io.github.metavacua.rule11.document.Punctuation;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.StatementSentence;
 import io.github.metavacua.rule11.rule.Provision;
@@ -32,7 +30,7 @@ public record LegalContentionParagraph(String id, int number, Optional<Content> 
   }
 
   @Override public Optional<Heading> heading() {
-    return Optional.of(title.map(t -> Heading.of(Numeral.item(number), Punctuation.SPACE, t)).orElseGet(() -> Heading.of(Numeral.item(number))));
+    return Optional.of(title.map(t -> Heading.item(number, t)).orElseGet(() -> Heading.item(number)));
   }
 
   @Override public List<Sentence> sentences() {
