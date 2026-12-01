@@ -574,7 +574,7 @@ class AknRendererTest {
     var d = composer.compose(AknPapers.noDenialsStated());
     RepresentationsPart r = d.representations();
     return new io.github.metavacua.rule11.document.paper.Document<>(d.id(), d.identity(), d.signature(),
-        new RepresentationsPart(r.purpose(), new LegalContentionsSection(paragraphs), r.factual(), r.denials()));
+        new RepresentationsPart(r.leadIn(), r.purpose(), new LegalContentionsSection(paragraphs), r.factual(), r.denials()));
   }
 
   private static LegalContentionParagraph contention(String id) {

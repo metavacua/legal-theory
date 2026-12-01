@@ -146,6 +146,46 @@ class ComposerAlternativesTest {
     assertInstanceOf(SignedPart.class, composer.compose(asPaper).signature());
   }
 
+  // ------------------------------------------------------------------------------------------------ the lead-in of (b)
+
+  private static final String LEAD_IN = "By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney "
+      + "or unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:";
+
+  @Test
+  void theLeadInIsTheFirstThingInBInTheRulesWordsAndHasNeitherANumberNorAHeading() {
+    for (UnsignedPaper<Frcp11> paper : List.of(Fixtures.smallest(), Fixtures.everyKind())) {
+      var lead = composer.compose(paper).representations().leadIn();
+      assertEquals("b_lead", lead.id());
+      assertEquals(Optional.empty(), lead.heading());
+      assertEquals("b_lead_1", lead.leadIn().id());
+      assertEquals(Optional.empty(), lead.leadIn().heading());
+      assertEquals(List.of(LEAD_IN), texts(lead.leadIn()));
+      assertEquals("b_lead", composer.compose(paper).representations().children().getFirst().id());
+    }
+  }
+
+  @Test
+  void theSignersOwnAccountOfTheInquiryIsASecondParagraphOfTheLeadInOnlyIfThePaperHasOne() {
+    assertEquals(Optional.empty(), composer.compose(Fixtures.smallest()).representations().leadIn().inquiry());
+    var lead = composer.compose(Fixtures.everyKind()).representations().leadIn();
+    assertEquals(List.of("b_lead_1", "b_lead_2"), lead.children().stream().map(Node::id).toList());
+    assertEquals(List.of("The signer made the fixture inquiry of the fixture records and of the fixture witness (a placeholder)."), texts(lead.inquiry().orElseThrow()));
+    var content = lead.inquiry().orElseThrow().account().account();
+    assertEquals(new io.github.metavacua.rule11.document.Origin("FX1", "inquiry"), content.origin());
+    assertEquals(Fixtures.everyKind().body().inquiry().orElseThrow(), content.statement(), "the account is the signer's own text, as written");
+  }
+
+  @Test
+  void aSelectionOfAPaperCarriesTheLeadInAndTheAccountOfTheInquiryBecauseItIsAPaperOfItsOwn() {
+    UnsignedPaper<Frcp11> paper = Fixtures.everyKind();
+    UnsignedPaper<Frcp11> selection = paper.restrictedTo(new io.github.metavacua.rule11.domain.paper.PaperId("FX1-SEL"), io.github.metavacua.rule11.shared.Statement.of("A selection of the fixture"),
+        Fixtures.factIds(paper));
+    var lead = composer.compose(selection).representations().leadIn();
+    assertEquals(List.of(LEAD_IN), texts(lead.leadIn()));
+    assertEquals(composer.compose(paper).representations().leadIn().inquiry().orElseThrow().account().account().statement(), lead.inquiry().orElseThrow().account().account().statement());
+    assertEquals("FX1-SEL", lead.inquiry().orElseThrow().account().account().origin().owner(), "the account is the selection's: it is a paper of its own");
+  }
+
   // ------------------------------------------------------------------------------------------------ (b)(2): warrants
 
   private List<LegalContentionParagraph> legalParagraphsOf(UnsignedPaper<Frcp11> paper) {

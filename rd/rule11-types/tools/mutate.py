@@ -302,6 +302,139 @@ def _delete_signature_date(c):
     return True
 
 
+# ---------------------------------------------------------------------------------------------------------------------------- the lead-in of Rule 11(b)
+
+def lead_in_clauses(c):
+    """The clauses of the sentence of the lead-in of (b), which is the rule's own words, five phrases and the punctuation between them."""
+    return c.all("//h:section[@data-type='LeadInParagraph']/h:p[@data-type='LeadInSentence']/h:span[@data-level='clause']")
+
+
+def lead_in_rule_spans(c):
+    return c.all("//h:section[@data-type='LeadInParagraph']/h:p[@data-type='LeadInSentence']//h:span[@class='rule']")
+
+
+@mutation("delete-the-lead-in-of-b", RNG | SCH, sch={"order"})
+def _delete_lead_in(c):
+    lead = c.sec("b_lead")
+    if lead is None:
+        return False
+    remove(lead)
+    return True
+
+
+@mutation("reorder-two-words-of-the-lead-in", SCH | PY, sch={"lead-in"}, py={"lead-in"})
+def _reorder_lead_in(c):
+    clauses = lead_in_clauses(c)
+    if len(clauses) < 3:
+        return False
+    swap(clauses[1], clauses[2])
+    return True
+
+
+@mutation("replace-a-word-of-the-lead-in-by-another-word-of-the-rule", SCH | PY, sch={"lead-in"}, py={"lead-in"})
+def _replace_lead_in_word(c):
+    spans = lead_in_rule_spans(c)
+    if len(spans) < 5:
+        return False
+    spans[1].text, spans[1].attrib["data-words"], spans[1].attrib["data-provision"] = "the court", "THE_COURT", "b.lead.presenting"
+    return True
+
+
+@mutation("replace-a-word-of-the-lead-in-by-a-word-that-is-not-the-rules", RNG | PY, py={"rule-span", "lead-in"})
+def _nonrule_lead_in_word(c):
+    spans = lead_in_rule_spans(c)
+    if not spans:
+        return False
+    c.rng.choice(spans).text = "banana"
+    return True
+
+
+@mutation("give-the-lead-in-a-heading", SCH, sch={"heading"})
+def _lead_in_heading(c):
+    lead = c.sec("b_lead")
+    if lead is None:
+        return False
+    lead.insert(0, make("h3", {}, span("rule", "Signature", data_words="SIGNATURE", data_provision="a.caption")))
+    return True
+
+
+@mutation("put-the-signers-own-words-in-the-lead-in", SCH, sch={"lead-in"})
+def _own_words_in_lead_in(c):
+    clauses = lead_in_clauses(c)
+    if not clauses:
+        return False
+    clauses[-1].append(span("content", "I certify it", data_origin=c.document_id() + "/inquiry"))
+    return True
+
+
+@mutation("put-the-account-of-the-inquiry-before-the-lead-in", RNG | SCH, sch={"order"})
+def _account_before_lead_in(c):
+    lead = c.sec("b_lead")
+    if lead is None or lead.xpath("h:section[@data-type='InquiryAccountParagraph']", namespaces=NS) == []:
+        return False
+    first, second = lead.xpath("h:section", namespaces=NS)
+    swap(first, second)
+    return True
+
+
+@mutation("move-the-lead-in-after-paragraph-four", RNG | SCH, sch={"order"})
+def _lead_in_last(c):
+    b, lead = c.sec("b"), c.sec("b_lead")
+    if b is None or lead is None:
+        return False
+    remove(lead)
+    b.append(lead)
+    return True
+
+
+@mutation("put-the-lead-in-paragraph-in-another-section", RNG | SCH, sch={"order"})
+def _lead_in_paragraph_elsewhere(c):
+    paragraph, target = c.pick("//h:section[@data-type='LeadInParagraph']"), c.sec("b_1")
+    if paragraph is None or target is None:
+        return False
+    remove(paragraph)
+    target.append(paragraph)
+    return True
+
+
+@mutation("add-a-second-sentence-to-the-lead-in-paragraph", RNG | SCH, sch={"order"})
+def _second_sentence_of_lead_in(c):
+    p = c.pick("//h:section[@data-type='LeadInParagraph']/h:p")
+    if p is None:
+        return False
+    p.addnext(copy.deepcopy(p))
+    return True
+
+
+@mutation("add-a-second-sentence-to-the-account-of-the-inquiry", RNG | SCH, sch={"order"})
+def _second_sentence_of_account(c):
+    p = c.pick("//h:section[@data-type='InquiryAccountParagraph']/h:p")
+    if p is None:
+        return False
+    p.addnext(copy.deepcopy(p))
+    return True
+
+
+@mutation("add-a-third-paragraph-to-the-lead-in-section", RNG | SCH, sch={"order"})
+def _third_paragraph_of_lead_in(c):
+    account = c.pick("//h:section[@data-type='InquiryAccountParagraph']")
+    if account is None:
+        return False
+    extra = copy.deepcopy(account)
+    extra.set("data-id", "b_lead_3")
+    account.addnext(extra)
+    return True
+
+
+@mutation("give-the-account-of-the-inquiry-another-origin", SCH | PY, sch={"inquiry"}, py={"origin"})
+def _account_origin(c):
+    s = c.pick("//h:section[@data-type='InquiryAccountParagraph']//h:span[@class='content']")
+    if s is None:
+        return False
+    s.set("data-origin", c.document_id() + "/purpose")
+    return True
+
+
 # ---------------------------------------------------------------------------------------------------------------------------- Rule 11(b)(1) and (b)(2)
 
 @mutation("delete-the-label-of-a-warrant", SCH, sch={"warrant"})
@@ -847,7 +980,7 @@ def generic(doc):
 
 # What a paper may lack. The rule allows no verification, no legal contention, no statement that there are no denials, and either of the subsections of (b)(3) and of (b)(4); and it
 # says one or more of the others, so that one of several may go (a signer only if it is the last, since the signers are numbered).
-OPTIONAL = {"VerificationParagraph", "LegalContentionParagraph", "NoDenialsParagraph", "SupportedSubsection", "IdentifiedSubsection", "WarrantedDenialsSubsection", "BeliefDenialsSubsection"}
+OPTIONAL = {"VerificationParagraph", "InquiryAccountParagraph", "LegalContentionParagraph", "NoDenialsParagraph", "SupportedSubsection", "IdentifiedSubsection", "WarrantedDenialsSubsection", "BeliefDenialsSubsection"}
 ONE_OR_MORE = {"SignerParagraph", "SupportedParagraph", "IdentifiedParagraph", "WarrantedDenialParagraph", "BeliefDenialParagraph"}
 OPTIONAL_SENTENCES = {"SpecificSentence", "LikelySentence", "PlanSentence", "IdentifiedAtSentence", "AnchorsSentence"}
 DETAILS = {"SpecificSentence", "LikelySentence", "PlanSentence"}

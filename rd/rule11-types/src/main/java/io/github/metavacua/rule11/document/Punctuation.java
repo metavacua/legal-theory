@@ -10,7 +10,9 @@ public enum Punctuation implements Span {
   SEMICOLON_SPACE("; "),
   SPACE_OPEN(" ("),
   CLOSE_STOP(")."),
-  SPACE_DASH(" —");
+  SPACE_DASH(" —"),
+  /** The dash that the rule writes without spaces: {@code paper—whether}. */
+  EM_DASH("—");
 
   private final String text;
 

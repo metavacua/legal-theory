@@ -27,6 +27,8 @@ import io.github.metavacua.rule11.document.representations.ArgumentWarrant;
 import io.github.metavacua.rule11.document.representations.BeliefDenialParagraph;
 import io.github.metavacua.rule11.document.representations.ExistingLawWarrant;
 import io.github.metavacua.rule11.document.representations.IdentifiedParagraph;
+import io.github.metavacua.rule11.document.representations.InquiryAccountParagraph;
+import io.github.metavacua.rule11.document.representations.LeadInParagraph;
 import io.github.metavacua.rule11.document.representations.LegalContentionParagraph;
 import io.github.metavacua.rule11.document.representations.NoDenialsParagraph;
 import io.github.metavacua.rule11.document.representations.PurposeParagraph;
@@ -243,6 +245,8 @@ public final class AknRenderer implements Renderer {
       case SignedParagraph signed -> { }
       case VerificationParagraph verification -> { }
       case PurposeParagraph purpose -> { }
+      case LeadInParagraph leadIn -> { }
+      case InquiryAccountParagraph account -> { }
       case NoDenialsParagraph none -> { }
       default -> throw new IllegalArgumentException("the renderer has no mapping for a paragraph of the type " + paragraph.getClass().getName()
           + " (the paragraph of the identity belongs to the preface)");

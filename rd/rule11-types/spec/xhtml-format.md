@@ -25,6 +25,14 @@ Every part, section, subsection and paragraph of the document is a `section`:
 
 A node holds, in this order: an optional heading (`h1` to `h5`), then either sentences (`p`; only a paragraph) or other nodes (`section`; never a paragraph).
 
+Subdivision (b) holds five sections, in the rule's order: the lead-in (`data-type="LeadInSection"`, `data-id="b_lead"`), and then (b)(1) to (b)(4) (`b_1` to `b_4`). The lead-in is what
+the rule says before paragraph (1) ("By presenting to the court a pleading, written motion, or other paper--whether by signing, filing, submitting, or later advocating it--an attorney or
+unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:"), and the rule gives it no number
+and no caption, so the section has no heading. It holds one paragraph (`LeadInParagraph`, `b_lead_1`) that has one sentence (`LeadInSentence`) made of rule spans and punctuation only: five
+rule spans, whose `data-provision` are `b.lead.presenting`, `b.lead.acts`, `b.lead.certifier`, `b.lead.standard` and `b.lead.inquiry`, in that order, and the text of the sentence is exactly the text
+of the rule between the caption of (b) and paragraph (1). If the signer gives an account of the inquiry, a second paragraph (`InquiryAccountParagraph`, `b_lead_2`) has one sentence
+(`InquiryAccountSentence`) that is one content span with the origin `<paper>/inquiry`: the account is the signer's own, and the rule does not ask for it.
+
 ## Sentences, clauses, spans
 
 * A sentence is a `p[@data-type=<simple name of the sentence record>]`. It contains clauses and nothing else.
@@ -55,12 +63,12 @@ SHA-256 of that text, encoded as UTF-8, shown as `sha256:` and 64 hexadecimal di
 
 ## Origins
 
-`owner` is the identifier of the paper (for the title, the court, the proponent, the date, the matter, the purpose, the statement of no denials, the signers, the
+`owner` is the identifier of the paper (for the title, the court, the proponent, the date, the matter, the purpose, the account of the inquiry, the statement of no denials, the signers, the
 signature and the affidavit) or of the contention, fact or denial that the text belongs to (for its text, its heading, its warrants, its support, its identifications).
 `path` says which field. The forms in use are:
 
 ```
-title  court  proponent  matter  date  purpose  denials  affidavit/declarant  affidavit/text  signature/date  signature/digest
+title  court  proponent  matter  date  purpose  inquiry  denials  affidavit/declarant  affidavit/text  signature/date  signature/digest
 signer[i]/name  signer[i]/contact/address  signer[i]/contact/email  signer[i]/contact/telephone
 <contention>/text  <contention>/heading  <contention>/warrant[i]/authorities/<authority>  <contention>/warrant[i]/argument  <contention>/warrant[i]/anchors/<authority>
 <fact>/text  <fact>/support/<evidence>  <fact>/identification[i]/what  <fact>/identification[i]/why  <fact>/identification[i]/plan  <fact>/source

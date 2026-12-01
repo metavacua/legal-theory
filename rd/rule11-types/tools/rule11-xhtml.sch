@@ -169,7 +169,7 @@
     <sch:rule context="h:span[@class='content' or @class='datum']">
       <sch:let name="owner" value="substring-before(@data-origin, '/')"/>
       <sch:let name="path" value="substring-after(@data-origin, '/')"/>
-      <sch:let name="ofPaper" value="$path='title' or $path='court' or $path='proponent' or $path='matter' or $path='date' or $path='purpose' or $path='denials' or starts-with($path, 'affidavit/') or starts-with($path, 'signature/') or starts-with($path, 'signer[')"/>
+      <sch:let name="ofPaper" value="$path='title' or $path='court' or $path='proponent' or $path='matter' or $path='date' or $path='purpose' or $path='inquiry' or $path='denials' or starts-with($path, 'affidavit/') or starts-with($path, 'signature/') or starts-with($path, 'signer[')"/>
       <sch:let name="ofParagraph" value="$path='text' or $path='heading' or $path='denies' or $path='source' or starts-with($path, 'warrant[') or starts-with($path, 'support/') or starts-with($path, 'identification')"/>
       <sch:assert id="origin-present" role="origin" test="@data-origin and $owner != '' and $path != ''">Rule 11 [t.title]: a content or datum span has a data-origin, owner/path</sch:assert>
       <sch:assert id="content-text" role="elements" test="not(@class='content') or normalize-space(.) != ''">Rule 11 [t.title]: a content span has text</sch:assert>
@@ -188,19 +188,23 @@
   <!-- ====================================================================================================================== the kinds of node, and what each holds -->
   <sch:pattern id="pattern-kinds">
     <sch:rule context="h:article//h:section">
-      <sch:assert id="kind-level" role="order" test="((@data-type='Identity' or @data-type='PurposeSection' or @data-type='LegalContentionsSection' or @data-type='FactualContentionsSection' or @data-type='DenialsSection') and @data-level='section') or ((@data-type='SignedPart' or @data-type='UnsignedPart' or @data-type='RepresentationsPart') and @data-level='part') or ((@data-type='SupportedSubsection' or @data-type='IdentifiedSubsection' or @data-type='WarrantedDenialsSubsection' or @data-type='BeliefDenialsSubsection') and @data-level='subsection') or ((@data-type='IdentityParagraph' or @data-type='UnsignedParagraph' or @data-type='SignerParagraph' or @data-type='SignedParagraph' or @data-type='VerificationParagraph' or @data-type='PurposeParagraph' or @data-type='LegalContentionParagraph' or @data-type='SupportedParagraph' or @data-type='IdentifiedParagraph' or @data-type='NoDenialsParagraph' or @data-type='WarrantedDenialParagraph' or @data-type='BeliefDenialParagraph') and @data-level='paragraph')">Rule 11 [t.title]: a section is a node of a kind that the document has, at the level that the kind has</sch:assert>
+      <sch:assert id="kind-level" role="order" test="((@data-type='Identity' or @data-type='LeadInSection' or @data-type='PurposeSection' or @data-type='LegalContentionsSection' or @data-type='FactualContentionsSection' or @data-type='DenialsSection') and @data-level='section') or ((@data-type='SignedPart' or @data-type='UnsignedPart' or @data-type='RepresentationsPart') and @data-level='part') or ((@data-type='SupportedSubsection' or @data-type='IdentifiedSubsection' or @data-type='WarrantedDenialsSubsection' or @data-type='BeliefDenialsSubsection') and @data-level='subsection') or ((@data-type='IdentityParagraph' or @data-type='UnsignedParagraph' or @data-type='SignerParagraph' or @data-type='SignedParagraph' or @data-type='VerificationParagraph' or @data-type='LeadInParagraph' or @data-type='InquiryAccountParagraph' or @data-type='PurposeParagraph' or @data-type='LegalContentionParagraph' or @data-type='SupportedParagraph' or @data-type='IdentifiedParagraph' or @data-type='NoDenialsParagraph' or @data-type='WarrantedDenialParagraph' or @data-type='BeliefDenialParagraph') and @data-level='paragraph')">Rule 11 [t.title]: a section is a node of a kind that the document has, at the level that the kind has</sch:assert>
       <sch:assert id="heading-first" role="heading" test="not(*[self::h:h1 or self::h:h2 or self::h:h3 or self::h:h4 or self::h:h5][preceding-sibling::*])">Rule 11 [t.title]: a heading is the first element of its node</sch:assert>
     </sch:rule>
   </sch:pattern>
   <sch:pattern id="pattern-unnumbered-paragraphs">
-    <sch:rule context="h:section[@data-type='IdentityParagraph' or @data-type='UnsignedParagraph' or @data-type='SignerParagraph' or @data-type='SignedParagraph' or @data-type='VerificationParagraph' or @data-type='PurposeParagraph' or @data-type='NoDenialsParagraph']">
-      <sch:assert id="no-heading" role="heading" test="not(h:h1 or h:h2 or h:h3 or h:h4 or h:h5)">Rule 11 [t.title]: a paragraph that is not an item (the identity, the signature, the affidavit, the purpose, the statement that there are no denials) has no heading</sch:assert>
+    <sch:rule context="h:section[@data-type='IdentityParagraph' or @data-type='UnsignedParagraph' or @data-type='SignerParagraph' or @data-type='SignedParagraph' or @data-type='VerificationParagraph' or @data-type='LeadInParagraph' or @data-type='InquiryAccountParagraph' or @data-type='PurposeParagraph' or @data-type='NoDenialsParagraph']">
+      <sch:assert id="no-heading" role="heading" test="not(h:h1 or h:h2 or h:h3 or h:h4 or h:h5)">Rule 11 [t.title]: a paragraph that is not an item (the identity, the signature, the affidavit, the lead-in and the account of the inquiry, the purpose, the statement that there are no denials) has no heading</sch:assert>
     </sch:rule>
   </sch:pattern>
   <sch:pattern id="pattern-node-models">
     <!-- What each kind of node holds, in the order that the rule gives. The order of the parts of (a) and of (b) is also asserted where each is described below. -->
     <sch:rule context="h:section[@data-type='Identity']">
       <sch:assert id="model-identity" role="order" test="count(h:section)=1 and h:section[1]/@data-type='IdentityParagraph'">Rule 11(a) [a.s1.paper]: the identity holds one paragraph, which says what the paper is and to what court it is presented</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='LeadInSection']">
+      <sch:assert id="model-lead-in" role="order" test="h:section[1]/@data-type='LeadInParagraph' and (count(h:section)=1 or (count(h:section)=2 and h:section[2]/@data-type='InquiryAccountParagraph'))">Rule 11(b) [b.lead.inquiry]: the lead-in of (b) holds the paragraph of the rule's own words, and then, if the signer gives one, the paragraph of the signer's account of the inquiry</sch:assert>
+      <sch:assert id="lead-in-no-heading" role="heading" test="not(h:h1 or h:h2 or h:h3 or h:h4 or h:h5)">Rule 11(b) [b.lead.presenting]: the rule gives the lead-in of (b) no number and no caption, so the lead-in has no heading</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-type='LegalContentionsSection']">
       <sch:assert id="model-legal-contentions" role="order" test="not(h:section[not(@data-type='LegalContentionParagraph')])">Rule 11(b)(2) [b.2.contentions]: a paragraph of (b)(2) is a legal contention</sch:assert>
@@ -234,6 +238,12 @@
     </sch:rule>
     <sch:rule context="h:section[@data-type='VerificationParagraph']">
       <sch:assert id="sentences-of-VerificationParagraph" role="order" test="count(h:p)=1 and h:p[1]/@data-type='VerificationSentence'">Rule 11(a) [a.s3]: the paragraph of verification holds the affidavit sentence only</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='LeadInParagraph']">
+      <sch:assert id="sentences-of-LeadInParagraph" role="order" test="count(h:p)=1 and h:p[1]/@data-type='LeadInSentence'">Rule 11(b) [b.lead.presenting]: the paragraph of the lead-in holds the lead-in sentence only</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='InquiryAccountParagraph']">
+      <sch:assert id="sentences-of-InquiryAccountParagraph" role="order" test="count(h:p)=1 and h:p[1]/@data-type='InquiryAccountSentence'">Rule 11(b) [b.lead.inquiry]: the paragraph of the signer's account of the inquiry holds that sentence only</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-type='PurposeParagraph']">
       <sch:assert id="sentences-of-PurposeParagraph" role="order" test="count(h:p)=1 and h:p[1]/@data-type='StatementSentence'">Rule 11(b)(1) [b.1.purpose]: the paragraph of the purpose holds the statement of the purpose only</sch:assert>
@@ -274,7 +284,7 @@
     <sch:rule context="h:section[@data-level='part']">
       <sch:assert id="heading-part" role="heading" test="count(h:h2)=1 and not(h:h1 or h:h3 or h:h4 or h:h5)">Rule 11 [t.title]: a part has one heading, an h2</sch:assert>
     </sch:rule>
-    <sch:rule context="h:section[@data-level='section'][not(@data-id='identity')]">
+    <sch:rule context="h:section[@data-level='section'][not(@data-id='identity') and not(@data-id='b_lead')]">
       <sch:assert id="heading-section" role="heading" test="count(h:h3)=1 and not(h:h1 or h:h2 or h:h4 or h:h5)">Rule 11 [t.title]: a section has one heading, an h3</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-level='subsection']">
@@ -404,15 +414,27 @@
 
   <!-- ====================================================================================================================== 11(b) -->
   <sch:pattern id="pattern-b-order">
-    <!-- Rule 11(b): paragraphs (1) to (4), in order -->
+    <!-- Rule 11(b): the lead-in, then paragraphs (1) to (4), in order -->
     <sch:rule context="h:section[@data-id='b']">
-      <sch:assert id="b-order" role="order" test="count(h:section)=4 and h:section[1]/@data-id='b_1' and h:section[2]/@data-id='b_2' and h:section[3]/@data-id='b_3' and h:section[4]/@data-id='b_4' and h:section[1]/@data-type='PurposeSection' and h:section[2]/@data-type='LegalContentionsSection' and h:section[3]/@data-type='FactualContentionsSection' and h:section[4]/@data-type='DenialsSection'">Rule 11(b) [b.caption]: subdivision (b) has paragraphs (1) to (4), in that order</sch:assert>
+      <sch:assert id="b-order" role="order" test="count(h:section)=5 and h:section[1]/@data-id='b_lead' and h:section[2]/@data-id='b_1' and h:section[3]/@data-id='b_2' and h:section[4]/@data-id='b_3' and h:section[5]/@data-id='b_4' and h:section[1]/@data-type='LeadInSection' and h:section[2]/@data-type='PurposeSection' and h:section[3]/@data-type='LegalContentionsSection' and h:section[4]/@data-type='FactualContentionsSection' and h:section[5]/@data-type='DenialsSection'">Rule 11(b) [b.caption]: subdivision (b) has its lead-in, and then paragraphs (1) to (4), in that order</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-id='b_3']">
       <sch:assert id="b3-order" role="order" test="count(h:section[@data-type='SupportedSubsection'])&lt;=1 and count(h:section[@data-type='IdentifiedSubsection'])&lt;=1 and not(h:section[@data-type='SupportedSubsection']/preceding-sibling::h:section[@data-type='IdentifiedSubsection']) and count(h:section)=count(h:section[@data-type='SupportedSubsection' or @data-type='IdentifiedSubsection'])">Rule 11(b)(3) [b.3.identified]: the factual contentions are under 'Evidentiary support' and then under 'Specifically so identified'</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-id='b_4']">
       <sch:assert id="b4-order" role="order" test="count(h:section[@data-type='WarrantedDenialsSubsection'])&lt;=1 and count(h:section[@data-type='BeliefDenialsSubsection'])&lt;=1 and not(h:section[@data-type='WarrantedDenialsSubsection']/preceding-sibling::h:section[@data-type='BeliefDenialsSubsection']) and (count(h:section)=0 or (count(h:section)=1 and h:section[@data-type='NoDenialsParagraph']) or count(h:section)=count(h:section[@data-type='WarrantedDenialsSubsection' or @data-type='BeliefDenialsSubsection']))">Rule 11(b)(4) [b.4.denials]: the denials are under 'Warranted on the evidence' and then under 'Specifically so identified', or the paper states that it has none</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+
+  <sch:pattern id="pattern-b-lead-in">
+    <!-- Rule 11(b), the lead-in: the sentence is the rule's own words, the five phrases that the outline gives it, in the rule's order, with punctuation between them and nothing else.
+         That the words are the rule's (and the sentence is the whole of what the rule says before paragraph (1)) is checked by tools/structure_check.py, which reads the rule. -->
+    <sch:rule context="h:section[@data-type='LeadInParagraph']/h:p[@data-type='LeadInSentence']">
+      <sch:assert id="lead-in-phrases" role="lead-in" test="count(.//h:span[@class='rule'])=5 and (.//h:span[@class='rule'])[1]/@data-provision='b.lead.presenting' and (.//h:span[@class='rule'])[2]/@data-provision='b.lead.acts' and (.//h:span[@class='rule'])[3]/@data-provision='b.lead.certifier' and (.//h:span[@class='rule'])[4]/@data-provision='b.lead.standard' and (.//h:span[@class='rule'])[5]/@data-provision='b.lead.inquiry'">Rule 11(b) [b.lead.presenting]: the lead-in says, in the rule's order, that the paper is presented to the court by one of four acts (b.lead.presenting, b.lead.acts), that the signer certifies (b.lead.certifier), to the best of the person's knowledge, information, and belief (b.lead.standard), after an inquiry reasonable under the circumstances (b.lead.inquiry)</sch:assert>
+      <sch:assert id="lead-in-only-the-rule" role="lead-in" test="not(.//h:span[@class='content' or @class='datum' or @class='numeral'])">Rule 11(b) [b.lead.presenting]: the lead-in is the rule's words and punctuation only: no text of the author, no datum and no numeral</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='InquiryAccountParagraph']">
+      <sch:assert id="inquiry-account" role="inquiry" test="count(h:p)=1 and h:p//h:span[@class='content'][contains(@data-origin, '/inquiry')] and not(h:p//h:span[@class='rule' or @class='datum'])">Rule 11(b) [b.lead.inquiry]: the signer's account of the inquiry is the signer's own text, and nothing else</sch:assert>
     </sch:rule>
   </sch:pattern>
 

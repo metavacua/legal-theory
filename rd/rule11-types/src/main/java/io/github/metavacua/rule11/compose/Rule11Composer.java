@@ -35,6 +35,11 @@ import io.github.metavacua.rule11.document.representations.IdentificationGroup;
 import io.github.metavacua.rule11.document.representations.IdentifiedAtSentence;
 import io.github.metavacua.rule11.document.representations.IdentifiedParagraph;
 import io.github.metavacua.rule11.document.representations.IdentifiedSubsection;
+import io.github.metavacua.rule11.document.representations.InquiryAccountParagraph;
+import io.github.metavacua.rule11.document.representations.InquiryAccountSentence;
+import io.github.metavacua.rule11.document.representations.LeadInParagraph;
+import io.github.metavacua.rule11.document.representations.LeadInSection;
+import io.github.metavacua.rule11.document.representations.LeadInSentence;
 import io.github.metavacua.rule11.document.representations.LegalContentionParagraph;
 import io.github.metavacua.rule11.document.representations.LegalContentionsSection;
 import io.github.metavacua.rule11.document.representations.LikelySentence;
@@ -97,6 +102,7 @@ import io.github.metavacua.rule11.domain.signature.Signer;
 import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verification;
 import io.github.metavacua.rule11.domain.signature.Verified;
+import io.github.metavacua.rule11.shared.Statement;
 
 /**
  * Composes the document of a paper from the paper's typed objects. The document has the structure of Rule 11: identity, subdivision (a) in the
@@ -212,10 +218,17 @@ public final class Rule11Composer {
 
   private RepresentationsPart representations(PaperId id, Body b) {
     return new RepresentationsPart(
+        leadIn(id, b.inquiry()),
         new PurposeSection(new PurposeParagraph(new StatementSentence(new Content(b.purpose().text(), Origin.of(id, "purpose"))))),
         new LegalContentionsSection(b.legal().stream().sorted(Comparator.comparingInt(LegalContention::number)).map(this::legalParagraph).toList()),
         factual(b),
         new DenialsSection(denials(id, b.denials())));
+  }
+
+  /** The lead-in of (b), which is the rule's words and holds no datum of the paper; and the signer's own account of the inquiry, if the signer gives one. */
+  private LeadInSection leadIn(PaperId id, Optional<Statement> inquiry) {
+    return new LeadInSection(new LeadInParagraph(new LeadInSentence()),
+        inquiry.map(account -> new InquiryAccountParagraph(new InquiryAccountSentence(new Content(account, Origin.of(id, "inquiry"))))));
   }
 
   // ---- (b)(2)

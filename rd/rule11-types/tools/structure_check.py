@@ -12,6 +12,8 @@ What XPath 1.0 cannot say is said here:
   * the forms of the origins of the content and datum spans, and who owns each (the paper, or the paragraph that the span stands in), and that the signers are
     numbered in order: they are regular expressions over a path, and a comparison of an id with the position of a node (the Schematron has the forms of the origins
     more coarsely);
+  * the lead-in of subdivision (b): its sentence is the rule's own words, the text that the rule has between the caption of (b) and paragraph (1), with the five phrases
+    of the outline (b.lead.*) in the rule's order, and nothing else;
   * the forms of the numerals (a subdivision label such as (b)(2), an item number such as 7.), which are regular expressions;
   * the SHA-256 that a signature binds: the digest in the signed sentence is the digest of the text of the identity and of subdivision (b), as spec/xhtml-format.md
     defines it, recomputed from the XHTML;
@@ -123,6 +125,14 @@ class Rule:
             if i < 0:
                 raise SetupError("the outline's phrase %s is not in the rule's text, in order: %s" % (pid, phrase[:60]))
             cursor = i + len(phrase)
+        # The lead-in of (b): what the rule says after the caption of (b) and before paragraph (1), and the provisions that the outline divides it into.
+        found = re.search(r"\(b\) Representations to the Court\. (.*?:) \(1\) ", self.text)
+        if not found:
+            raise SetupError("the rule's text has no lead-in between the caption of (b) and paragraph (1)")
+        self.lead_in = found.group(1)
+        self.lead_in_provisions = [pid for pid in self.phrases if pid.startswith("b.lead.")]
+        if not self.lead_in_provisions:
+            raise SetupError("the outline has no phrase of the lead-in of (b)")
 
     def has(self, pid):
         return pid in self.phrases
@@ -187,6 +197,7 @@ NUMBERED = {"LegalContentionParagraph", "SupportedParagraph", "IdentifiedParagra
 NODE_PROVISION = {
     "Identity": "a.s1.paper", "IdentityParagraph": "b.lead.presenting", "SignedPart": "a.s1.signed", "UnsignedPart": "a.s4.unsigned", "SignerParagraph": "a.s1.signed",
     "SignedParagraph": "a.s1.signed", "UnsignedParagraph": "a.s4.unsigned", "VerificationParagraph": "a.s3", "RepresentationsPart": "b.caption",
+    "LeadInSection": "b.lead.presenting", "LeadInParagraph": "b.lead.presenting", "InquiryAccountParagraph": "b.lead.inquiry",
     "PurposeSection": "b.1.purpose", "PurposeParagraph": "b.1.purpose", "LegalContentionsSection": "b.2.contentions", "LegalContentionParagraph": "b.2.existing",
     "FactualContentionsSection": "b.3.contentions", "SupportedSubsection": "b.3.support", "SupportedParagraph": "b.3.support", "IdentifiedSubsection": "b.3.identified",
     "IdentifiedParagraph": "b.3.identified", "DenialsSection": "b.4.denials", "NoDenialsParagraph": "b.4.denials", "WarrantedDenialsSubsection": "b.4.warranted",
@@ -196,7 +207,7 @@ NODE_PROVISION = {
 _I = r"[A-Za-z0-9][A-Za-z0-9._-]*"
 _N = r"[1-9][0-9]*"
 PAPER_FORMS = {
-    "title": r"title", "court": r"court", "proponent": r"proponent", "matter": r"matter", "date": r"date", "purpose": r"purpose", "denials": r"denials",
+    "title": r"title", "court": r"court", "proponent": r"proponent", "matter": r"matter", "date": r"date", "purpose": r"purpose", "inquiry": r"inquiry", "denials": r"denials",
     "affidavit": r"affidavit/(?:declarant|text)", "signature": r"signature/(?:date|digest)",
     "signer": r"signer\[%s\]/(?:name|contact/(?:address|email|telephone))" % _N,
 }
@@ -208,7 +219,7 @@ PARAGRAPH_FORMS = {
 # The forms of origin that the spans of each kind of node may have.
 ORIGINS_IN = {
     "Identity": ("title",), "IdentityParagraph": ("court", "proponent", "matter", "date"), "SignerParagraph": ("signer",), "SignedParagraph": ("signature",),
-    "VerificationParagraph": ("affidavit",), "PurposeParagraph": ("purpose",), "NoDenialsParagraph": ("denials",),
+    "VerificationParagraph": ("affidavit",), "InquiryAccountParagraph": ("inquiry",), "PurposeParagraph": ("purpose",), "NoDenialsParagraph": ("denials",),
     "LegalContentionParagraph": ("text", "heading", "authorities", "argument", "anchors"),
     "SupportedParagraph": ("text", "support", "identification"), "IdentifiedParagraph": ("text", "identification", "source"),
     "WarrantedDenialParagraph": ("denies", "support"), "BeliefDenialParagraph": ("denies", "denial-identification"),
@@ -274,6 +285,7 @@ class Checker:
         if len(articles) == 1:
             article = articles[0]
             self.rule_spans(article)
+            self.lead_in(article)
             self.numerals(article)
             self.origins(article)
             self.headings(article)
@@ -320,6 +332,22 @@ class Checker:
         if provision.startswith("b.4") and pid == "b.3.identified":
             self.note("%s: the words %r in subdivision (b)(4) cite provision b.3.identified, though the outline has b.4.identified for the same words (at %s)"
                       % (self.rule.cite("b.4.identified"), text, self.where(el)))
+
+    # ------------------------------------------------------------------ the lead-in of (b)
+
+    def lead_in(self, article):
+        """The lead-in of (b) is the rule's own sentence: its rule spans are the five phrases of the outline, in the order of the outline, and the whole text of the sentence is what the
+        rule says between the caption of (b) and paragraph (1)."""
+        for p in article.iter(q("p")):
+            if p.get("data-type") != "LeadInSentence":
+                continue
+            spans = [s for s in p.iter(q("span")) if s.get("class") == "rule"]
+            provisions = [s.get("data-provision") for s in spans]
+            if provisions != self.rule.lead_in_provisions:
+                self.fail("lead-in", "b.lead.presenting", "the lead-in of (b) has the phrases %s, and the rule has %s, in that order" % (provisions, self.rule.lead_in_provisions), p)
+            said = norm(text_of(p))
+            if said != self.rule.lead_in:
+                self.fail("lead-in", "b.lead.presenting", "the lead-in of (b) is %r, and the rule says %r" % (said, self.rule.lead_in), p)
 
     # ------------------------------------------------------------------ headings
 

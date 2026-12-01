@@ -57,6 +57,13 @@
       <part eId="b">
         <num>(b)</num>
         <heading>Representations to the Court</heading>
+        <section eId="b_lead">
+          <paragraph eId="b_lead_1">
+            <content>
+              <p>By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney or unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:</p>
+            </content>
+          </paragraph>
+        </section>
         <section eId="b_1">
           <num>(b)(1)</num>
           <heading>Improper purpose</heading>

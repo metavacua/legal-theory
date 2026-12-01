@@ -116,9 +116,9 @@ class ComposerOriginsTest {
   }
 
   @Test
-  void theSpecificationListsTwentyNineFormsOfOriginAndTheyAreTheOnesThisTestKnows() {
-    assertEquals(29, FORMS.size(), FORMS.toString());
-    assertEquals(15, FORMS.stream().filter(f -> f.owner() == Owner.PAPER).count());
+  void theSpecificationListsThirtyFormsOfOriginAndTheyAreTheOnesThisTestKnows() {
+    assertEquals(30, FORMS.size(), FORMS.toString());
+    assertEquals(16, FORMS.stream().filter(f -> f.owner() == Owner.PAPER).count());
     assertEquals(5, FORMS.stream().filter(f -> f.owner() == Owner.LEGAL).count());
     assertEquals(6, FORMS.stream().filter(f -> f.owner() == Owner.FACT).count());
     assertEquals(3, FORMS.stream().filter(f -> f.owner() == Owner.DENIAL).count());
@@ -159,6 +159,7 @@ class ComposerOriginsTest {
     expected.put("RC1/matter", r.get(Field.MATTER));
     expected.put("RC1/date", "1 January 2000");
     expected.put("RC1/purpose", r.get(Field.PURPOSE));
+    expected.put("RC1/inquiry", r.get(Field.INQUIRY));
     expected.put("RC1/affidavit/declarant", r.get(Field.AFFIDAVIT_DECLARANT));
     expected.put("RC1/affidavit/text", r.get(Field.AFFIDAVIT_TEXT));
     expected.put("RC-L1/heading", r.get(Field.LEGAL_HEADING));

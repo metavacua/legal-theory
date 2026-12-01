@@ -11,7 +11,7 @@ It does not judge a paper, score it, or predict how any body would decide. It ho
 
 | File | What it is |
 |---|---|
-| `generated/certification.md` | The repository's Rule 11(b) certification, read from the database and written by the typed objects: identity, subdivision (a) (unsigned), then (b)(1) to (b)(4). Also `.xhtml` and `.akn.xml`. |
+| `generated/certification.md` | The repository's Rule 11(b) certification, read from the database and written by the typed objects: identity, subdivision (a) (unsigned), then (b): the lead-in of the rule, and (b)(1) to (b)(4). Also `.xhtml` and `.akn.xml`. |
 | `generated/certification-on-the-record.*`, `generated/certification-on-the-restraint-and-disclosure.*` | The same paper restricted to the factual contentions of a topic and the legal contentions that rely on them: essays on demand. |
 | `generated/fixtures/` | Six control papers with placeholder data, unsigned and signed, in Markdown and XHTML, to show the two states and every kind of part. |
 | `generated/checks.txt` | The output of every independent check of what was written. |
@@ -31,6 +31,9 @@ It does not judge a paper, score it, or predict how any body would decide. It ho
   from the document of an unsigned one. The system never produces a signature: it records the one a person supplied.
 * The rule's acts of a court, a movant or a signer (striking an unsigned paper, deciding a violation, sanctioning, signing) are not behaviour of the model. Eleven phrases of the outline are classed as external acts, and a test
   fails if any Java element is derived from one.
+* Subdivision (b) begins with what the rule says before paragraph (1): "By presenting to the court a pleading, ... an attorney or unrepresented party certifies that to the best of the person's knowledge, information, and belief,
+  formed after an inquiry reasonable under the circumstances:". The document has it as its own section (`b_lead`, with no number and no caption, as the rule gives it none), one sentence made of the rule's words and punctuation and nothing
+  else, and, if the signer gives an account of the inquiry, a second paragraph that is the signer's own text; the rule does not ask for the account, and the model does not weigh it.
 
 ## Run it
 
@@ -86,6 +89,8 @@ is for a reader. The mode of a nonfrivolous argument is typed, but the document 
 
 ## Limits
 
+* The presentation of a paper to a court (`Presentation`, `PresentingAct`) and the events of subdivision (c) (a motion for sanctions, service, withdrawal, correction, an order) are Java-only data: inert records with no table in the database and no part in any
+  document, which nothing in the model performs or decides.
 * One matter, one paper: the typing of the repository's existing certification. Typing decisions are listed in `tools/lift.py`; the links from a legal contention to the facts it relies on are either shared-source (mechanical) or proposed.
 * The paper has no denials, so the denial tables are tested but not exercised by the real data, and `tools/db_check.py` does not yet compare them.
 * A selection is another paper with the same contention ids; it can be written, but it cannot be stored beside the paper it was made from, because the store keys a contention by its id.

@@ -20,7 +20,6 @@ import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.document.paper.Category;
 import io.github.metavacua.rule11.document.representations.Mode;
 import io.github.metavacua.rule11.document.signature.Capacity;
-import io.github.metavacua.rule11.domain.certification.Attitude;
 import io.github.metavacua.rule11.domain.certification.PresentingAct;
 import io.github.metavacua.rule11.domain.factual.EvidenceKind;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
@@ -36,7 +35,7 @@ import io.github.metavacua.rule11.rule.RuleText;
 
 /**
  * The enumerations of the model against the sources they come from. The ones that the rule lists (the acts of presenting, the modes of an argument, the
- * attitudes, the kinds of contention and of paper) must be the rule's own list, word for word and in the rule's order. The ones the model adds (kinds of
+ * kinds of contention and of paper) must be the rule's own list, word for word and in the rule's order. The ones the model adds (kinds of
  * authority, of evidence, of link) are not in the rule, and the SQL schema's CHECK lists must agree with every enumeration that is stored.
  */
 class VocabulariesTest {
@@ -72,13 +71,6 @@ class VocabulariesTest {
     // The document's modes carry the rule's words, in the same order, one for each mode of the domain.
     assertEquals(inTheRule, Arrays.stream(Mode.values()).map(m -> m.words().fragment()).toList());
     assertEquals(List.of(RuleWords.EXTENDING, RuleWords.MODIFYING, RuleWords.REVERSING, RuleWords.ESTABLISHING_NEW_LAW), Arrays.stream(Mode.values()).map(Mode::words).toList());
-  }
-
-  @Test
-  void theAttitudesOfTheStandardAreKnowledgeInformationAndBeliefAsTheRuleSaysAndAllIsAllOfThem() {
-    assertEquals(List.of("knowledge", "information", "belief"), Arrays.stream(Attitude.values()).map(VocabulariesTest::words).toList());
-    assertInOrder(phrase(ProvisionId.B_LEAD_STANDARD), Arrays.stream(Attitude.values()).map(VocabulariesTest::words).toList());
-    assertEquals(EnumSet.allOf(Attitude.class), Attitude.ALL);
   }
 
   @Test

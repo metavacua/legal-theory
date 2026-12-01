@@ -222,8 +222,14 @@ def check(doc_path, db_path, paper_id, subset, topics=()):
         cat = ident.find("h:section/h:p[@data-type='CategorySentence']//h:span[@class='rule']", NS)
         compare(problems, "category word", "".join(cat.itertext()) if cat is not None else None, CATEGORY_WORDS.get(p["category"]))
 
-    # --- (b)(1)
+    # --- the lead-in of (b), and the signer's account of the inquiry (NULL: the signer gives none)
     owner = doc.article.get("data-id")
+    lead_in = [[("LeadInSentence", [])]]
+    if p["inquiry_text"] is not None:
+        lead_in.append([("InquiryAccountSentence", [("content", f"{owner}/inquiry", p["inquiry_text"], None)])])
+    compare(problems, "(b) the lead-in, and the signer's account of the inquiry", [doc.sentences(x) for x in doc.paragraphs_in("b_lead")], lead_in)
+
+    # --- (b)(1)
     purpose = doc.paragraphs_in("b_1")
     compare(problems, "(b)(1) purpose", [doc.sentences(x) for x in purpose], [[("StatementSentence", [("content", f"{owner}/purpose", p["purpose_text"], None)])]])
 

@@ -65,7 +65,7 @@ provision that the outline has.
   "unrepresented party") and the signer's address, e-mail address and telephone number, and no "Unsigned." sentence; an unsigned paper has "Unsigned.", no
   signer paragraph and no "Signed:" sentence; `data-state` agrees with which of these is present; a verification paragraph has an affidavit sentence; the
   digest in the signed sentence has its form (Schematron) and is the SHA-256 of what the signature binds (the Python recomputes it from the XHTML as `spec/xhtml-format.md` defines it).
-* 11(b): paragraphs (1) to (4) in order; every legal contention has a sentence labelled "Warranted by", and an existing-law warrant names an authority;
+* 11(b): the lead-in, which is the rule's own words (the Python reads the rule and requires the sentence to be exactly what the rule says between the caption of (b) and paragraph (1), made of the five phrases of the outline in order), then paragraphs (1) to (4) in order; every legal contention has a sentence labelled "Warranted by", and an existing-law warrant names an authority;
   every factual contention under "Evidentiary support" has an "Evidentiary support:" sentence naming an item, and none under "Specifically so identified"
   has one; a denial is under "Warranted on the evidence" with that sentence, or under "Specifically so identified" with the belief sentence; sentences exist
   only in paragraphs.

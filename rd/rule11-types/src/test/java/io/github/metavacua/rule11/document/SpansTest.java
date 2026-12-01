@@ -120,9 +120,9 @@ class SpansTest {
   // ------------------------------------------------------------------------------------------------ Punctuation and RuleSpan
 
   @Test
-  void punctuationIsAClosedSetOfNineAndEachSpanSaysExactlyWhatItShows() {
-    assertEquals(List.of(" ", ".", ":", ": ", ", ", "; ", " (", ").", " \u2014"), Arrays.stream(Punctuation.values()).map(Punctuation::text).toList());
-    assertEquals(List.of("SPACE", "STOP", "COLON", "COLON_SPACE", "COMMA_SPACE", "SEMICOLON_SPACE", "SPACE_OPEN", "CLOSE_STOP", "SPACE_DASH"),
+  void punctuationIsAClosedSetOfTenAndEachSpanSaysExactlyWhatItShows() {
+    assertEquals(List.of(" ", ".", ":", ": ", ", ", "; ", " (", ").", " \u2014", "\u2014"), Arrays.stream(Punctuation.values()).map(Punctuation::text).toList());
+    assertEquals(List.of("SPACE", "STOP", "COLON", "COLON_SPACE", "COMMA_SPACE", "SEMICOLON_SPACE", "SPACE_OPEN", "CLOSE_STOP", "SPACE_DASH", "EM_DASH"),
         Arrays.stream(Punctuation.values()).map(Enum::name).toList());
   }
 

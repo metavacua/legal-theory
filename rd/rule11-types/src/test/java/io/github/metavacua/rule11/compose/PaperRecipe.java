@@ -64,6 +64,7 @@ public final class PaperRecipe {
     PROPONENT("A. Proponent (a placeholder)", "B. Proponent (a placeholder)", false),
     DATE("2000-01-01", "2000-01-02", false),
     PURPOSE("The purpose is a placeholder.", "The purpose is another placeholder.", false),
+    INQUIRY("The inquiry is a placeholder.", "The inquiry is another placeholder.", false),
     LEGAL_HEADING("A heading (a placeholder)", "Another heading (a placeholder)", false),
     LEGAL_TEXT("The legal contention is a placeholder.", "The legal contention is another placeholder.", false),
     STATUTE_CITATION("A statute (a placeholder)", "Another statute (a placeholder)", false),
@@ -169,7 +170,7 @@ public final class PaperRecipe {
     Denial onBelief = new Denial(new DenialId("RC-D2"), s(Field.DENIAL_BELIEF_TEXT), new BeliefOrLackOfInformation(s(Field.BELIEF_WHAT)));
 
     Body body = new Body(new PurposeStatement(s(Field.PURPOSE)), List.of(legal), List.of(supported, anticipated), new Denials.Some(List.of(onEvidence, onBelief)), List.of(),
-        new Verified(new Affidavit(get(Field.AFFIDAVIT_DECLARANT), s(Field.AFFIDAVIT_TEXT))));
+        new Verified(new Affidavit(get(Field.AFFIDAVIT_DECLARANT), s(Field.AFFIDAVIT_TEXT))), Optional.of(s(Field.INQUIRY)));
     return UnsignedPaper.draft(new Frcp11(), header, body);
   }
 

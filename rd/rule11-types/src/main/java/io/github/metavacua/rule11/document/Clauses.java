@@ -41,4 +41,11 @@ public final class Clauses {
 
   /** A full stop, unless the text already ends a sentence: empty or one element. */
   public static List<Span> stopUnlessEnded(String text) { return text.matches("(?s).*[.!?]\\s*") ? List.of() : List.of(Punctuation.STOP); }
+
+  /** What a sentence of the author's own words is made of: the span, and a full stop unless its text already ends a sentence. */
+  public static List<Span> sentence(Span span) {
+    List<Span> out = new ArrayList<>(List.of(span));
+    out.addAll(stopUnlessEnded(span.text()));
+    return out;
+  }
 }

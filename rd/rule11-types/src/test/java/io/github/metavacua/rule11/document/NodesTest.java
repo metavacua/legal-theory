@@ -16,6 +16,11 @@ import io.github.metavacua.rule11.document.representations.DenialsBody;
 import io.github.metavacua.rule11.document.representations.DenialsSection;
 import io.github.metavacua.rule11.document.representations.IdentificationGroup;
 import io.github.metavacua.rule11.document.representations.IdentifiedParagraph;
+import io.github.metavacua.rule11.document.representations.InquiryAccountParagraph;
+import io.github.metavacua.rule11.document.representations.InquiryAccountSentence;
+import io.github.metavacua.rule11.document.representations.LeadInParagraph;
+import io.github.metavacua.rule11.document.representations.LeadInSection;
+import io.github.metavacua.rule11.document.representations.LeadInSentence;
 import io.github.metavacua.rule11.document.representations.LegalContentionParagraph;
 import io.github.metavacua.rule11.document.representations.LikelySentence;
 import io.github.metavacua.rule11.document.representations.PlanSentence;
@@ -88,6 +93,34 @@ class NodesTest {
       assertEquals(List.of(), n.sentences(), n.level() + " holds no sentence");
       assertEquals(1, n.children().size());
     }
+  }
+
+  // ------------------------------------------------------------------------------------------------ the lead-in of (b)
+
+  @Test
+  void theLeadInSectionHoldsTheParagraphOfTheRulesWordsThenTheAccountOfTheInquiryIfThereIsOneAndHasNoNumberAndNoHeading() {
+    LeadInParagraph leadIn = new LeadInParagraph(new LeadInSentence());
+    InquiryAccountParagraph account = new InquiryAccountParagraph(new InquiryAccountSentence(content("The signer read the record")));
+    LeadInSection without = new LeadInSection(leadIn, Optional.empty());
+    LeadInSection with = new LeadInSection(leadIn, Optional.of(account));
+    assertEquals(List.of(leadIn), without.children());
+    assertEquals(List.of(leadIn, account), with.children());
+    for (LeadInSection section : List.of(without, with)) {
+      assertEquals(Level.SECTION, section.level());
+      assertEquals("b_lead", section.id());
+      assertEquals(Optional.empty(), section.heading());
+      assertEquals(List.of(), section.sentences());
+    }
+    assertEquals("b_lead_1", leadIn.id());
+    assertEquals("b_lead_2", account.id());
+    for (Paragraph p : List.of(leadIn, account)) {
+      assertEquals(Level.PARAGRAPH, p.level());
+      assertEquals(Optional.empty(), p.heading());
+      assertEquals(List.of(), p.children());
+      assertEquals(1, p.sentences().size());
+    }
+    assertThrows(NullPointerException.class, () -> new LeadInSection(null, Optional.empty()));
+    assertThrows(NullPointerException.class, () -> new LeadInSection(leadIn, null));
   }
 
   // ------------------------------------------------------------------------------------------------ the identification group

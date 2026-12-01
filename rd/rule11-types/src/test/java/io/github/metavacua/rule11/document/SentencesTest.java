@@ -24,6 +24,8 @@ import io.github.metavacua.rule11.document.representations.ArgumentSentence;
 import io.github.metavacua.rule11.document.representations.BeliefSentence;
 import io.github.metavacua.rule11.document.representations.ExistingLawSentence;
 import io.github.metavacua.rule11.document.representations.IdentifiedAtSentence;
+import io.github.metavacua.rule11.document.representations.InquiryAccountSentence;
+import io.github.metavacua.rule11.document.representations.LeadInSentence;
 import io.github.metavacua.rule11.document.representations.LikelySentence;
 import io.github.metavacua.rule11.document.representations.PlanSentence;
 import io.github.metavacua.rule11.document.representations.SpecificSentence;
@@ -36,6 +38,7 @@ import io.github.metavacua.rule11.document.signature.SignedSentence;
 import io.github.metavacua.rule11.document.signature.SignerSentence;
 import io.github.metavacua.rule11.document.signature.UnsignedSentence;
 import io.github.metavacua.rule11.document.signature.VerificationSentence;
+import io.github.metavacua.rule11.rule.ProvisionId;
 import io.github.metavacua.rule11.shared.Statement;
 
 /**
@@ -95,6 +98,29 @@ class SentencesTest {
     assertEquals("The claim is that x", new StatementSentence(content("The claim is that x")).text());
     assertEquals("  Padded  ", new StatementSentence(content("  Padded  ")).text());
     assertEquals(1, new StatementSentence(content("x")).clauses().size());
+  }
+
+  // ------------------------------------------------------------------------------------------------ the lead-in of (b)
+
+  @Test
+  void theLeadInIsTheRulesOwnWordsOfTheLeadInOfBInTheRulesOrderAndNothingElse() {
+    LeadInSentence s = new LeadInSentence();
+    assertEquals("By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney or "
+        + "unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:", s.text());
+    List<RuleWords> words = s.clauses().stream().flatMap(c -> c.spans().stream()).filter(RuleSpan.class::isInstance).map(x -> ((RuleSpan) x).words()).toList();
+    assertEquals(List.of(RuleWords.PRESENTING_A_PAPER, RuleWords.ACTS_OF_PRESENTING, RuleWords.THE_SIGNER_CERTIFIES, RuleWords.THE_STANDARD_OF_KNOWLEDGE,
+        RuleWords.AN_INQUIRY_REASONABLE_UNDER_THE_CIRCUMSTANCES), words);
+    assertEquals(List.of(ProvisionId.B_LEAD_PRESENTING, ProvisionId.B_LEAD_ACTS, ProvisionId.B_LEAD_CERTIFIER, ProvisionId.B_LEAD_STANDARD, ProvisionId.B_LEAD_INQUIRY),
+        words.stream().map(RuleWords::provision).toList(), "the five phrases that the outline gives the lead-in, in the rule's order");
+    assertTrue(s.clauses().stream().flatMap(c -> c.spans().stream()).allMatch(x -> x instanceof RuleSpan || x instanceof Punctuation), "the rule's words and punctuation, and no other span");
+    assertEquals(new LeadInSentence(), s);
+  }
+
+  @Test
+  void theSignersAccountOfTheInquiryIsTheSignersTextWithAFullStopUnlessItHasOne() {
+    assertEquals("The signer read the record.", new InquiryAccountSentence(content("The signer read the record")).text());
+    assertEquals("The signer read the record.", new InquiryAccountSentence(content("The signer read the record.")).text());
+    assertEquals(1, new InquiryAccountSentence(content("x")).clauses().size());
   }
 
   // ------------------------------------------------------------------------------------------------ (b)(2)

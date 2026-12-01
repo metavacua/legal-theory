@@ -37,7 +37,7 @@ class DocumentDigestTest {
 
   private final Rule11Composer composer = new Rule11Composer();
 
-  /** The signed content of {@code Fixtures.smallest()}, written out from the rule's structure: the identity, then (b) with its four paragraphs. */
+  /** The signed content of {@code Fixtures.smallest()}, written out from the rule's structure: the identity, then (b) with its lead-in and its four paragraphs. */
   private static final String SMALLEST = """
       The smallest fixture
       Other paper.
@@ -46,6 +46,7 @@ class DocumentDigestTest {
       1 January 2000.
       Example v. Example (a placeholder).
       (b) Representations to the Court
+      By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney or unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:
       (b)(1) Improper purpose
       This paper is a test fixture.
       (b)(2) Claims, defenses, and other legal contentions
@@ -54,13 +55,13 @@ class DocumentDigestTest {
       """;
 
   /** The SHA-256 of {@link #SMALLEST} as UTF-8, computed with Python's hashlib and not with this code. */
-  private static final String SMALLEST_DIGEST = "c6e94258ecbba878708ef86fd0c12db6f4b4797609a8264938ea9b05ded9c175";
+  private static final String SMALLEST_DIGEST = "ed2773b1c955c5c739134e2fc029fde7667bd284c15dfd81a92576a53a3943ef";
 
   /** The fields that are not a text of the document: a link, and the mode of an argument that the document leaves to the author's own statement of it. */
   private static final Set<Field> NOT_TEXT = EnumSet.of(Field.EVIDENCE_SOURCE, Field.ARGUMENT_MODE);
 
   @Test
-  void theSignedContentOfTheSmallestPaperIsItsIdentityThenSubdivisionBWithItsFourParagraphs() {
+  void theSignedContentOfTheSmallestPaperIsItsIdentityThenSubdivisionBWithItsLeadInAndItsFourParagraphs() {
     assertEquals(SMALLEST, composer.compose(Fixtures.smallest()).signedContent());
   }
 

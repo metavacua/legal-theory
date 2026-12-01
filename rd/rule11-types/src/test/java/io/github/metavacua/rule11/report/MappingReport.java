@@ -18,6 +18,7 @@ import java.util.stream.Collectors;
 
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.rule.Disposition;
+import io.github.metavacua.rule11.rule.NotInRule;
 import io.github.metavacua.rule11.rule.Outline;
 import io.github.metavacua.rule11.rule.OutlineRow;
 import io.github.metavacua.rule11.rule.Provision;
@@ -73,6 +74,15 @@ public final class MappingReport {
     public String described() { return kind.label() + " " + name; }
   }
 
+  /** A type of the model that says that no phrase of the rule asks for it ({@link NotInRule}), and why. */
+  public record Declared(Element element, String reason) {
+
+    public Declared {
+      Objects.requireNonNull(element, "element");
+      Objects.requireNonNull(reason, "reason");
+    }
+  }
+
   private static final String ROOT = "io.github.metavacua.rule11";
   private static final List<String> MODEL_PACKAGES = List.of("shared", "rule", "domain", "document", "compose");
   private static final List<Disposition> MUST_BE_CARRIED =
@@ -80,13 +90,15 @@ public final class MappingReport {
 
   private final Outline outline;
   private final List<Element> carriers;
+  private final List<Declared> exceptions;
   private final List<Element> bare;
   private final List<String> structuralProblems;
   private final Set<ProvisionId> captionsUsed;
 
-  private MappingReport(Outline outline, List<Element> carriers, List<Element> bare, List<String> structuralProblems, Set<ProvisionId> captionsUsed) {
+  private MappingReport(Outline outline, List<Element> carriers, List<Declared> exceptions, List<Element> bare, List<String> structuralProblems, Set<ProvisionId> captionsUsed) {
     this.outline = outline;
     this.carriers = carriers;
+    this.exceptions = exceptions;
     this.bare = bare;
     this.structuralProblems = structuralProblems;
     this.captionsUsed = captionsUsed;
@@ -101,12 +113,16 @@ public final class MappingReport {
    */
   public static MappingReport of(List<Class<?>> classes, Outline outline, Set<ProvisionId> captionsUsedByDocuments) {
     List<Element> carriers = new ArrayList<>();
+    List<Declared> exceptions = new ArrayList<>();
     List<Element> bare = new ArrayList<>();
     List<String> problems = new ArrayList<>();
     for (Class<?> c : classes) {
       if (c.isAnonymousClass()) continue;
       Provision p = c.getAnnotation(Provision.class);
+      NotInRule not = c.getAnnotation(NotInRule.class);
+      if (p != null && not != null) problems.add(canonical(c) + " carries @Provision and @NotInRule: it is derived from a phrase of the rule, or it is not");
       if (p != null) carriers.add(element(c, List.of(p.value())));
+      else if (not != null) exceptions.add(new Declared(element(c, List.of()), not.value()));
       else if (inModel(c)) bare.add(element(c, List.of()));
       for (Field f : c.getDeclaredFields()) {
         Provision fp = f.getAnnotation(Provision.class);
@@ -120,8 +136,9 @@ public final class MappingReport {
     }
     Comparator<Element> order = Comparator.comparing(Element::kind).thenComparing(Element::name);
     carriers.sort(order);
+    exceptions.sort(Comparator.comparing(e -> e.element().name()));
     bare.sort(order);
-    return new MappingReport(outline, List.copyOf(carriers), List.copyOf(bare), List.copyOf(problems), Set.copyOf(captionsUsedByDocuments));
+    return new MappingReport(outline, List.copyOf(carriers), List.copyOf(exceptions), List.copyOf(bare), List.copyOf(problems), Set.copyOf(captionsUsedByDocuments));
   }
 
   private static boolean inModel(Class<?> c) {
@@ -173,6 +190,9 @@ public final class MappingReport {
 
   /** The types of the model that carry no provision: vocabularies of the model that the rule does not list, and the words of the document. */
   public List<Element> typesWithoutProvision() { return bare; }
+
+  /** The types that declare, with a reason, that no phrase of the rule asks for them ({@link NotInRule}), ordered by name. */
+  public List<Declared> declaredExceptions() { return exceptions; }
 
   /** The elements that carry a provision of the outline, ordered by kind and name. */
   public List<Element> carriersOf(ProvisionId id) { return carriers.stream().filter(e -> e.provisions().contains(id)).toList(); }
@@ -263,6 +283,21 @@ public final class MappingReport {
         md.append("| ").append(prefix(k)).append(n).append(" | `").append(e.name()).append("` | ").append(cell(e.shape())).append(" | ")
             .append(e.provisions().stream().map(ProvisionId::id).collect(Collectors.joining(", "))).append(" | ")
             .append(e.provisions().stream().map(p -> "“" + shorten(outline.row(p).phrase()) + "”").collect(Collectors.joining("; "))).append(" |\n");
+      }
+      md.append('\n');
+    }
+
+    md.append("## Types that the rule does not ask for, and why (").append(exceptions.size()).append(")\n\n");
+    md.append("A part, section, paragraph or sentence of a document is derived from a phrase of the rule, or it says here why it is not: these types carry `@NotInRule` with their reason. ")
+        .append("A type of the document that has neither annotation fails the build.\n\n");
+    if (exceptions.isEmpty()) {
+      md.append("None.\n\n");
+    } else {
+      md.append("| # | Java | Why the rule does not ask for it |\n|---|---|---|\n");
+      int e = 0;
+      for (Declared x : exceptions) {
+        e++;
+        md.append("| X").append(e).append(" | `").append(x.element().name()).append("` | ").append(cell(x.reason())).append(" |\n");
       }
       md.append('\n');
     }

@@ -68,7 +68,7 @@ public final class Fixtures {
   public static final EvidenceItem EXCERPTS = new EvidenceItem(new EvidenceId("EV-FX2"), EvidenceKind.DOCUMENT_EXCERPTS, s("the fixture excerpts"), "https://example.invalid/excerpts", Optional.empty(),
       Optional.empty(), Optional.of(new Sha256("f".repeat(64))), false);
 
-  /** An answer with a verification, two legal contentions, three factual contentions and two denials. */
+  /** An answer with a verification, an account of the inquiry, two legal contentions, three factual contentions and two denials. */
   public static UnsignedPaper<Frcp11> everyKind() {
     LegalContention c1 = new LegalContention(new ContentionId("FX-L1"), 1, ContentionKind.CLAIM, Optional.of(s("The fixture claim is warranted.")),
         s("The fixture claim is a claim that exists only to be typed."),
@@ -93,7 +93,8 @@ public final class Fixtures {
         new BeliefOrLackOfInformation(s("the second fixture allegation is outside what the fixture can know")));
 
     Body body = new Body(new PurposeStatement(s("This paper is a test fixture. It makes no representation about any real matter.")), List.of(c1, c2), List.of(f1, f2, f3),
-        new Denials.Some(List.of(d1, d2)), List.of(), new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a test fixture."))));
+        new Denials.Some(List.of(d1, d2)), List.of(), new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a test fixture."))),
+        Optional.of(s("The signer made the fixture inquiry of the fixture records and of the fixture witness (a placeholder).")));
     Header header = new Header(new PaperId("FX1"), PaperCategory.PLEADING, s("A fixture answer in a matter that does not exist"), new Court("The fixture court (a placeholder)"),
         s("Example v. Example (a placeholder)"), s("A. Fixture, attorney of record (a placeholder)"), LocalDate.of(2000, 1, 1));
     return UnsignedPaper.draft(new Frcp11(), header, body);

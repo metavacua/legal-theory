@@ -51,7 +51,7 @@
   <!-- ========================================================================================== (b) Representations to the Court -->
   <sch:pattern id="representations">
     <sch:rule context="a:part[@eId = 'b']">
-      <sch:assert id="representations-sections" test="count(a:section) = 4 and a:section[1]/@eId = 'b_1' and a:section[2]/@eId = 'b_2' and a:section[3]/@eId = 'b_3' and a:section[4]/@eId = 'b_4' and count(*[not(self::a:num or self::a:heading or self::a:section)]) = 0">Subdivision (b) has its four paragraphs, (1) to (4), in the rule's order.</sch:assert>
+      <sch:assert id="representations-sections" test="count(a:section) = 5 and a:section[1]/@eId = 'b_lead' and a:section[2]/@eId = 'b_1' and a:section[3]/@eId = 'b_2' and a:section[4]/@eId = 'b_3' and a:section[5]/@eId = 'b_4' and count(*[not(self::a:num or self::a:heading or self::a:section)]) = 0">Subdivision (b) has its lead-in, and then its four paragraphs, (1) to (4), in the rule's order.</sch:assert>
     </sch:rule>
     <sch:rule context="a:section[@eId = 'b_2']/a:paragraph">
       <sch:assert id="legal-section-holds-legal-contentions" test="@class = 'legal-contention'">A paragraph of (b)(2) is a legal contention.</sch:assert>

@@ -12,11 +12,15 @@ import io.github.metavacua.rule11.document.Part;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.rule.Provision;
 
-/** Subdivision (b), Representations to the Court: its four paragraphs, (1) to (4), in the rule's order. The order and the presence of each are fixed by the components. */
+/**
+ * Subdivision (b), Representations to the Court: its lead-in, then its four paragraphs, (1) to (4), in the rule's order. The order and the presence of each are fixed
+ * by the components.
+ */
 @Provision(B_CAPTION)
-public record RepresentationsPart(PurposeSection purpose, LegalContentionsSection legal, FactualContentionsSection factual, DenialsSection denials) implements Part {
+public record RepresentationsPart(LeadInSection leadIn, PurposeSection purpose, LegalContentionsSection legal, FactualContentionsSection factual, DenialsSection denials) implements Part {
 
   public RepresentationsPart {
+    Objects.requireNonNull(leadIn, "leadIn");
     Objects.requireNonNull(purpose, "purpose");
     Objects.requireNonNull(legal, "legal");
     Objects.requireNonNull(factual, "factual");
@@ -25,5 +29,5 @@ public record RepresentationsPart(PurposeSection purpose, LegalContentionsSectio
 
   @Override public String id() { return "b"; }
   @Override public Optional<Heading> heading() { return Optional.of(Heading.labelled("(b)", RuleWords.REPRESENTATIONS_TO_THE_COURT)); }
-  @Override public List<Node> children() { return List.of(purpose, legal, factual, denials); }
+  @Override public List<Node> children() { return List.of(leadIn, purpose, legal, factual, denials); }
 }

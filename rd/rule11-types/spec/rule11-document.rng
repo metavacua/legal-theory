@@ -369,10 +369,90 @@
       <optional>
         <ref name="heading-h2"/>
       </optional>
+      <ref name="LeadInSection"/>
       <ref name="PurposeSection"/>
       <ref name="LegalContentionsSection"/>
       <ref name="FactualContentionsSection"/>
       <ref name="DenialsSection"/>
+    </element>
+  </define>
+  <define name="LeadInSection">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.LeadInSection (level section); provisions b.lead.presenting b.lead.acts b.lead.certifier b.lead.standard b.lead.inquiry</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">section</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">LeadInSection</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h3"/>
+      </optional>
+      <ref name="LeadInParagraph"/>
+      <optional>
+        <ref name="InquiryAccountParagraph"/>
+      </optional>
+    </element>
+  </define>
+  <define name="LeadInParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.LeadInParagraph (level paragraph); provisions b.lead.presenting b.lead.acts b.lead.certifier b.lead.standard b.lead.inquiry</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">LeadInParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <ref name="LeadInSentence"/>
+    </element>
+  </define>
+  <define name="LeadInSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.LeadInSentence (a sentence); provisions b.lead.presenting b.lead.acts b.lead.certifier b.lead.standard b.lead.inquiry</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">LeadInSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="InquiryAccountParagraph">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.InquiryAccountParagraph (level paragraph); provisions b.lead.inquiry</documentation>
+    <element name="section">
+      <attribute name="data-level">
+        <value type="string">paragraph</value>
+      </attribute>
+      <attribute name="data-type">
+        <value type="string">InquiryAccountParagraph</value>
+      </attribute>
+      <attribute name="data-id">
+        <ref name="identifier"/>
+      </attribute>
+      <optional>
+        <ref name="heading-h4"/>
+      </optional>
+      <ref name="InquiryAccountSentence"/>
+    </element>
+  </define>
+  <define name="InquiryAccountSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.InquiryAccountSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">InquiryAccountSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
     </element>
   </define>
   <define name="PurposeSection">
@@ -942,6 +1022,7 @@
             <value type="string"> (</value>
             <value type="string">).</value>
             <value type="string"> —</value>
+            <value type="string">—</value>
           </choice>
         </group>
         <group>
@@ -1017,6 +1098,65 @@
               <choice>
                 <value type="string">the court</value>
                 <value type="string">The court</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">PRESENTING_A_PAPER</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.lead.presenting</value>
+              </attribute>
+              <choice>
+                <value type="string">By presenting to the court a pleading, written motion, or other paper</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">ACTS_OF_PRESENTING</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.lead.acts</value>
+              </attribute>
+              <choice>
+                <value type="string">whether by signing, filing, submitting, or later advocating it</value>
+                <value type="string">Whether by signing, filing, submitting, or later advocating it</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">THE_SIGNER_CERTIFIES</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.lead.certifier</value>
+              </attribute>
+              <choice>
+                <value type="string">an attorney or unrepresented party certifies that</value>
+                <value type="string">An attorney or unrepresented party certifies that</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">THE_STANDARD_OF_KNOWLEDGE</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.lead.standard</value>
+              </attribute>
+              <choice>
+                <value type="string">to the best of the person's knowledge, information, and belief</value>
+                <value type="string">To the best of the person's knowledge, information, and belief</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
+                <value type="string">AN_INQUIRY_REASONABLE_UNDER_THE_CIRCUMSTANCES</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">b.lead.inquiry</value>
+              </attribute>
+              <choice>
+                <value type="string">formed after an inquiry reasonable under the circumstances</value>
+                <value type="string">Formed after an inquiry reasonable under the circumstances</value>
               </choice>
             </group>
             <group>

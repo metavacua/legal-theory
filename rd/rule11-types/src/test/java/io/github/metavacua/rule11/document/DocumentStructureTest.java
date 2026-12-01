@@ -96,7 +96,7 @@ class DocumentStructureTest {
       for (Node n : new DocumentWalk(d).nodes()) {
         switch (n.level()) {
           case DOCUMENT -> assertTrue(n.heading().isEmpty(), "the document has no heading of its own: the title is the identity's");
-          case PART, SECTION, SUBSECTION -> assertTrue(n.heading().isPresent(), n.id() + " has no heading");
+          case PART, SECTION, SUBSECTION -> assertEquals(!n.id().equals("b_lead"), n.heading().isPresent(), n.id() + ": the lead-in of (b), which the rule gives no caption, is the one that has no heading");
           case PARAGRAPH -> assertEquals(numbered.contains(n.getClass().getSimpleName()), n.heading().isPresent(), n.getClass().getSimpleName() + " " + n.id());
         }
       }
@@ -138,10 +138,25 @@ class DocumentStructureTest {
   }
 
   @TestFactory
-  Stream<DynamicTest> theIdentityThenSubdivisionAThenSubdivisionBInTheRulesOrderAndBsFourParagraphsInOrder() {
+  Stream<DynamicTest> theIdentityThenSubdivisionAThenSubdivisionBInTheRulesOrderAndBsLeadInAndFourParagraphsInOrder() {
     return forEachDocument("order", d -> {
       assertEquals(List.of("identity", "a", "b"), d.children().stream().map(Node::id).toList());
-      assertEquals(List.of("b_1", "b_2", "b_3", "b_4"), d.representations().children().stream().map(Node::id).toList());
+      assertEquals(List.of("b_lead", "b_1", "b_2", "b_3", "b_4"), d.representations().children().stream().map(Node::id).toList());
+    });
+  }
+
+  @TestFactory
+  Stream<DynamicTest> theLeadInIsTheFirstThingInBInTheRulesWordsOnlyAndTheAccountOfTheInquiryFollowsIt() {
+    String lead = "By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney or "
+        + "unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:";
+    return forEachDocument("the lead-in", d -> {
+      var section = d.representations().leadIn();
+      assertEquals(List.of(lead), section.leadIn().sentences().stream().map(Sentence::text).toList());
+      for (Clause clause : section.leadIn().leadIn().clauses()) {
+        for (Span span : clause.spans()) assertTrue(span instanceof RuleSpan || span instanceof Punctuation, "the lead-in holds the rule's words and punctuation only: " + span);
+      }
+      assertEquals(section.inquiry().isPresent() ? List.of("b_lead_1", "b_lead_2") : List.of("b_lead_1"), section.children().stream().map(Node::id).toList());
+      assertTrue(section.sentences().isEmpty() && section.heading().isEmpty());
     });
   }
 
