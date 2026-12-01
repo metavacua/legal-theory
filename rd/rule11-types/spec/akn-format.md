@@ -10,7 +10,7 @@ schema cannot.
 ```
 akomaNtoso (xmlns = the Akoma Ntoso namespace, declared here and nowhere else)
   doc[@name="rule-11-certification"]
-    meta                     the metadata block, carried unchanged (see below)
+    meta                     the metadata block: the identification derived from the paper, the rest carried (see below)
     preface                  the identity of the paper
       p > docTitle           the title
       p                      the category, in the rule's words ("Other paper.")
@@ -66,11 +66,44 @@ reference inside the author's own text is not carried into the file).
 
 ## The metadata block
 
-`meta` is not derived from the typed objects: it is carried, as it was found in the original certification, into every document the renderer writes. The
-elements, their namespaces, their attributes (in the order that the JDK's DOM keeps them, which is alphabetical) and their text are carried; the white space that only lays the original out between
-elements is not, and comments and processing instructions are not. The rest of the document points into it: `docProponent/@refersTo` and the `refersTo` of a
-legal contention (`#existing-law`, `#extension-of-law`, `#new-law`) name elements of `meta/references` by `eId`, and the Schematron rule `refers-to-resolves`
-checks that they are there.
+`meta` has two kinds of content. The **identification** is derived from the paper, by the OASIS Akoma Ntoso Naming Convention 1.0 (below). The rest of the
+block, which belongs to the matter and not to the paper (the classification, the references: the keywords, the person who is the author, the role of an author, the
+concepts that a warrant refers to, the reference to the matter), is carried as it was found in the repository's original certification, into every document the
+renderer writes: the elements, their namespaces, their attributes (in the order that the JDK's DOM keeps them, which is alphabetical) and their text are carried;
+the white space that only lays the original out between elements is not, and comments and processing instructions are not. The identification that the original has
+identifies the original, a hand-made file, and is not carried. The rest of the document points into the references: `docProponent/@refersTo`, the `href` and `as` of
+every `FRBRauthor`, and the `refersTo` of a legal contention (`#existing-law`, `#extension-of-law`, `#new-law`) name elements of `meta/references` by `eId`, and the
+Schematron rule `refers-to-resolves` checks that the `refersTo` are there.
+
+### The identification
+
+The Naming Convention gives one IRI to each of the three FRBR levels (sections 4.5 to 4.8), and each IRI is a function of other elements of the metadata, which it
+MUST correspond to. All of the following are derived from the paper (its id, its date) and from the author that the options of the renderer name; nothing here is carried.
+The Schematron rules `work-iri` to `identification-author-is-the-proponent` (`spec/rule11-akn.sch`) check each against the other elements.
+
+| level | `FRBRuri` | `FRBRthis` | other |
+|---|---|---|---|
+| Work | `/akn/us/doc/rule-11-certification/<author>/<date>/<number>` | the Work's `FRBRuri` and `/!main` | `FRBRcountry` `us`; `FRBRnumber` the paper's id; `FRBRdate` the date of the paper |
+| Expression | the Work's `FRBRuri` and `/eng@<date>` | the Expression's `FRBRuri` and `/!main` | `FRBRlanguage` `eng`; `FRBRdate` the date of the version |
+| Manifestation | the Expression's `FRBRuri` and `.akn` | the Expression's `FRBRuri` and `/!main.xml` | `FRBRformat` `xml`; `FRBRdate` that of the Expression |
+
+* `/akn` and the country: the convention's prefix, then the country of the Work. Rule 11 is a rule of the United States, so `us`: the renderer writes documents
+  of Rule 11 only, and the country is a constant of it (not read from the metadata that is carried).
+* The type of the document is the element below `akomaNtoso`, which is `doc`; the subtype is the `name` of the `doc`, `rule-11-certification` (the convention
+  says it MUST correspond to `FRBRsubtype` or, if there is none, to this `name`, and there is none).
+* `<author>` is the emanating actor, which the convention says MUST correspond to the `FRBRauthor` of the Work: the `eId` of the person whom the options name as the
+  proponent (`mclean` for `#mclean`). `<date>` is the date of the paper, as the Work's creation date (`FRBRdate`), `YYYY-MM-DD`. `<number>` is the id of the paper
+  (`P1`), which the convention says MUST correspond to `FRBRnumber`: it is what makes a selection of a paper, which is another paper with an id of its own, a
+  Work of its own (`P1-on-the-record`), with three IRIs of its own. Every character of a paper id (letters, digits, `.`, `_`, `-`) is allowed in an IRI as it is.
+* The Expression is the paper in English at the date of its version. A paper is not an act, so its version is identified by its presentation date (4.6.1), and
+  `FRBRdate` of the Expression is that date: the paper's date.
+* The Manifestation is the package (`.akn`, 4.7), and its main component, the file, is `/!main.xml` (4.8.1): a component is introduced by `!`, and the format
+  of the file ends the IRI, as `FRBRformat` says. The convention's Manifestation `FRBRdate` is the date of the markup: the paper's date again, for a file that is made
+  from the paper and has no date of its own that the paper does not give.
+* Each level has the proponent as its author, `as` the role `#author`, and the identification's `source` is the proponent.
+* Left to the renderer where the convention leaves room: the subtype (the `name` of the `doc`) is placed in the IRI, and the actor, though the convention makes both
+  optional; the version is the paper's date; a paper's number is its id and not `nn`; the format is `xml`, the value that the vocabulary's own examples give. If the options
+  name no proponent, the IRI has no actor, the identification has no `source` and no `FRBRauthor`, and the schema refuses the document: it does not make an author up.
 
 ## What checks it
 

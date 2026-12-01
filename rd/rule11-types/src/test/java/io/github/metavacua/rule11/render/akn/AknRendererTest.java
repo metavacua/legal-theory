@@ -102,18 +102,34 @@ class AknRendererTest {
     assertTrue(expected.isEqualNode(actual), () -> where + ": the trees differ.\nexpected: " + AknSupport.xml(expected) + "\nactual:   " + AknSupport.xml(actual));
   }
 
-  @Test
-  void theMetadataIsCarriedUnchanged() {
-    Element carried = AknMeta.parse(akn(Fixtures.everyKind())).element();
-    assertSameTree(AknMeta.parse(AknSupport.metaXml()).element(), carried, "meta");
+  /** The child elements of the metadata that are carried: all but the identification, which the renderer derives from the paper. */
+  private static List<Element> carried(Element meta) {
+    return children(meta).stream().filter(e -> !e.getLocalName().equals("identification")).toList();
+  }
+
+  private static void assertCarried(Element expectedMeta, Element actualMeta) {
+    List<Element> expected = carried(expectedMeta);
+    List<Element> actual = carried(actualMeta);
+    assertEquals(expected.stream().map(Element::getLocalName).toList(), actual.stream().map(Element::getLocalName).toList(), "the blocks of the metadata that are carried");
+    for (int i = 0; i < expected.size(); i++) assertSameTree(expected.get(i), actual.get(i), expected.get(i).getLocalName());
   }
 
   @Test
-  void theMetadataOfTheRepositorysOwnCertificationIsCarriedUnchanged() throws Exception {
+  void theMetadataThatBelongsToTheMatterIsCarriedUnchangedAndTheIdentificationIsDerived() {
+    Element rendered = AknMeta.parse(akn(Fixtures.everyKind())).element();
+    assertCarried(AknMeta.parse(AknSupport.metaXml()).element(), rendered);
+    assertEquals(List.of("identification", "classification", "references"), children(rendered).stream().map(Element::getLocalName).toList());
+    assertFalse(AknSupport.xml(rendered).contains("fixture-certification"), "the identification of the file that the metadata was read from is not the identification of this document");
+  }
+
+  @Test
+  void theMetadataOfTheRepositorysOwnCertificationIsCarriedAndItsIdentificationIsNot() throws Exception {
     AknMeta original = AknSupport.originalMeta();
     AknRenderer real = AknSupport.renderer(original);
-    assertSameTree(original.element(), AknMeta.parse(real.render(document(Fixtures.signed(Fixtures.everyKind())))).element(), "meta");
+    Element rendered = AknMeta.parse(real.render(document(Fixtures.signed(Fixtures.everyKind())))).element();
+    assertCarried(original.element(), rendered);
     assertTrue(original.eIds().containsAll(Set.of("mclean", "author", "matter", "existing-law", "extension-of-law", "new-law")), original.eIds().toString());
+    assertFalse(AknSupport.xml(rendered).contains("mclean-rule-11-certification"), "the Work of the original is not the Work of this document");
   }
 
   @Test
@@ -140,7 +156,7 @@ class AknRendererTest {
     assertEquals(null, bare.getNamespaceURI(), "an element that is in no namespace is written in none: " + xml);
     assertEquals("2", bare.getAttribute("b"));
     assertEquals("1", ((Element) thing.getParentNode()).getAttributeNS("urn:example:x", "flag"), "an attribute of another namespace is written in it: " + xml);
-    assertSameTree(AknMeta.parse(meta).element(), AknMeta.parse(xml).element(), "meta");
+    assertCarried(AknMeta.parse(meta).element(), AknMeta.parse(xml).element());
   }
 
   @Test

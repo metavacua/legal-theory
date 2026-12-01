@@ -73,16 +73,42 @@ final class AknDefects {
 
   private static void moveTo(Document d, String paragraph, String newParent) { element(d, newParent).appendChild(element(d, paragraph)); }
 
+  /** Sets an attribute of the one child of the level of the identification: {@code set(d, "FRBRWork", "FRBRuri", "value", ...)}. */
+  private static void set(Document d, String level, String child, String attribute, String value) {
+    AknSupport.children(AknSupport.elements(d, level).get(0), child).get(0).setAttribute(attribute, value);
+  }
+
+  private static final String WORK = "/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX1";
+
   static Stream<Defect> defects() {
     return Stream.of(
         // identifiers
         defect("two elements have the same eId", false, false,
             d -> element(d, "FX-F3").setAttribute("eId", "FX-F2"), "eid-unique"),
+        // the identification
+        defect("the IRI of the Work is not the one that the convention derives", false, true,
+            d -> set(d, "FRBRWork", "FRBRuri", "value", "/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX9"), "work-iri"),
+        defect("the component of the Work is not introduced by '/!main'", false, true,
+            d -> set(d, "FRBRWork", "FRBRthis", "value", WORK + "/main"), "work-this-is-main"),
+        defect("the IRI of the Expression names another date than its own", false, true,
+            d -> set(d, "FRBRExpression", "FRBRuri", "value", WORK + "/eng@2000-01-02"), "expression-iri"),
+        defect("the component of the Expression is not introduced by '/!main'", false, true,
+            d -> set(d, "FRBRExpression", "FRBRthis", "value", WORK + "/eng@2000-01-01/main"), "expression-this-is-main"),
+        defect("the IRI of the Manifestation is not the package", false, true,
+            d -> set(d, "FRBRManifestation", "FRBRuri", "value", WORK + "/eng@2000-01-01/main.akn"), "manifestation-iri"),
+        defect("the component of the Manifestation is not in the format that it names", false, true,
+            d -> set(d, "FRBRManifestation", "FRBRformat", "value", "pdf"), "manifestation-this-is-its-format"),
+        defect("the Work is dated otherwise than the paper", false, true,
+            d -> AknSupport.elements(d, "docDate").get(0).setAttribute("date", "2000-01-02"), "work-date-is-the-papers"),
+        defect("the Manifestation is dated otherwise than the Expression", false, true,
+            d -> set(d, "FRBRManifestation", "FRBRdate", "date", "2000-01-02"), "manifestation-date-is-the-expressions"),
+        defect("a level has an author who is not the proponent of the paper", false, true,
+            d -> set(d, "FRBRManifestation", "FRBRauthor", "href", "#author"), "identification-author-is-the-proponent"),
         // the document and the preface
         defect("the main body has a part that is neither (a) nor (b)", false, true,
             d -> append(AknSupport.elements(d, "mainBody").get(0), "part").setAttribute("eId", "c"), "main-body-parts"),
         defect("the preface does not say when the paper is presented", false, true,
-            d -> unwrap(AknSupport.elements(d, "docDate").get(0)), "preface-identity"),
+            d -> unwrap(AknSupport.elements(d, "docDate").get(0)), "preface-identity", "work-date-is-the-papers"),
         // (a) Signature
         defect("the signature part says neither that the paper is unsigned nor that it is signed", false, true,
             d -> setText(sentence(d, "a_unsigned", "Unsigned."), "Draft."), "signature-states-state"),
@@ -135,7 +161,7 @@ final class AknDefects {
             d -> moveTo(d, "FX-D2", "b_4_warranted"), "belief-denial-in-identified-subsection", "warranted-subsection-holds-warranted-denials"),
         // references to the metadata, and links
         defect("the proponent refers to an element that the metadata does not have", false, true,
-            d -> AknSupport.elements(d, "docProponent").get(0).setAttribute("refersTo", "#nobody"), "refers-to-resolves"),
+            d -> AknSupport.elements(d, "docProponent").get(0).setAttribute("refersTo", "#nobody"), "refers-to-resolves", "identification-author-is-the-proponent"),
         defect("a ref has no target", false, true,
             d -> AknSupport.elements(d, "ref").get(0).setAttribute("href", ""), "ref-has-target"),
         defect("a ref says nothing", false, true,

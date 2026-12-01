@@ -7,24 +7,26 @@
     <meta>
       <identification source="#proponent">
         <FRBRWork>
-          <FRBRthis value="/akn/us/doc/2000-01-01/fixture-certification/main"/>
-          <FRBRuri value="/akn/us/doc/2000-01-01/fixture-certification"/>
+          <FRBRthis value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7/!main"/>
+          <FRBRuri value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7"/>
           <FRBRdate date="2000-01-01" name="Generation"/>
           <FRBRauthor href="#proponent" as="#author"/>
           <FRBRcountry value="us"/>
+          <FRBRnumber value="FX7"/>
         </FRBRWork>
         <FRBRExpression>
-          <FRBRthis value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01/main"/>
-          <FRBRuri value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01"/>
+          <FRBRthis value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7/eng@2000-01-01/!main"/>
+          <FRBRuri value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7/eng@2000-01-01"/>
           <FRBRdate date="2000-01-01" name="Generation"/>
           <FRBRauthor href="#proponent" as="#author"/>
           <FRBRlanguage language="eng"/>
         </FRBRExpression>
         <FRBRManifestation>
-          <FRBRthis value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01/main.xml"/>
-          <FRBRuri value="/akn/us/doc/2000-01-01/fixture-certification/eng@2000-01-01/main.akn"/>
+          <FRBRthis value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7/eng@2000-01-01/!main.xml"/>
+          <FRBRuri value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7/eng@2000-01-01.akn"/>
           <FRBRdate date="2000-01-01" name="Generation"/>
           <FRBRauthor href="#proponent" as="#author"/>
+          <FRBRformat value="xml"/>
         </FRBRManifestation>
       </identification>
       <references source="#proponent">

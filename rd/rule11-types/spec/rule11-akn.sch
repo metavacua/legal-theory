@@ -24,6 +24,28 @@
     </sch:rule>
   </sch:pattern>
 
+  <!-- ========================================================================================== the identification (OASIS Akoma Ntoso Naming Convention 1.0, 4.5 to 4.8) -->
+  <sch:pattern id="identification">
+    <!-- Every IRI of the identification is a function of the other elements of the document that the convention says it MUST correspond to: the country (FRBRcountry), the
+         type of the document (the element below akomaNtoso), its subtype (the name of the doc), the emanating actor (FRBRauthor), the date (FRBRdate) and the number
+         (FRBRnumber) of the Work; the language (FRBRlanguage) and the version date (FRBRdate) of the Expression; the format (FRBRformat) of the Manifestation. Each
+         stated IRI is compared with the one derived here, so that a defect in one of them is reported by one assert. -->
+    <sch:rule context="a:akomaNtoso/a:doc/a:meta/a:identification">
+      <sch:let name="work" value="concat('/akn/', a:FRBRWork/a:FRBRcountry/@value, '/', local-name(/a:akomaNtoso/*[1]), '/', ../../@name, '/', substring-after(a:FRBRWork/a:FRBRauthor[1]/@href, '#'), '/', a:FRBRWork/a:FRBRdate/@date, '/', a:FRBRWork/a:FRBRnumber/@value)"/>
+      <sch:let name="expression" value="concat($work, '/', a:FRBRExpression/a:FRBRlanguage/@language, '@', a:FRBRExpression/a:FRBRdate/@date)"/>
+      <sch:let name="proponent" value="//a:preface//a:docProponent/@refersTo"/>
+      <sch:assert id="work-iri" test="a:FRBRWork/a:FRBRuri/@value = $work">The IRI of the Work is <sch:value-of select="a:FRBRWork/a:FRBRuri/@value"/>, and the Naming Convention (4.5) derives <sch:value-of select="$work"/> from the country, the type, the subtype, the author, the date and the number.</sch:assert>
+      <sch:assert id="work-this-is-main" test="a:FRBRWork/a:FRBRthis/@value = concat($work, '/!main')">The component of the Work is not the Work's IRI and '/!main' (4.8.1).</sch:assert>
+      <sch:assert id="expression-iri" test="a:FRBRExpression/a:FRBRuri/@value = $expression">The IRI of the Expression is not the IRI of the Work, the language, '@' and the date of the version (4.6.1).</sch:assert>
+      <sch:assert id="expression-this-is-main" test="a:FRBRExpression/a:FRBRthis/@value = concat($expression, '/!main')">The component of the Expression is not the Expression's IRI and '/!main' (4.8.1).</sch:assert>
+      <sch:assert id="manifestation-iri" test="a:FRBRManifestation/a:FRBRuri/@value = concat($expression, '.akn')">The IRI of the Manifestation is not the IRI of the Expression and '.akn' (4.7).</sch:assert>
+      <sch:assert id="manifestation-this-is-its-format" test="a:FRBRManifestation/a:FRBRthis/@value = concat($expression, '/!main.', a:FRBRManifestation/a:FRBRformat/@value)">The component of the Manifestation is not the Expression's IRI, '/!main.' and the format that FRBRformat names (4.8.1).</sch:assert>
+      <sch:assert id="work-date-is-the-papers" test="a:FRBRWork/a:FRBRdate/@date = //a:preface//a:docDate/@date">The Work is dated as the paper is (the docDate of the preface).</sch:assert>
+      <sch:assert id="manifestation-date-is-the-expressions" test="a:FRBRManifestation/a:FRBRdate/@date = a:FRBRExpression/a:FRBRdate/@date">The Manifestation is dated as the Expression is.</sch:assert>
+      <sch:assert id="identification-author-is-the-proponent" test="$proponent != '' and @source = $proponent and count(*/a:FRBRauthor) = 3 and not(*/a:FRBRauthor/@href != $proponent)">The author of each level, and the source of the identification, is the proponent of the paper (the refersTo of the docProponent of the preface).</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+
   <!-- ========================================================================================== the document and the preface -->
   <sch:pattern id="document">
     <sch:rule context="a:akomaNtoso/a:doc/a:mainBody">

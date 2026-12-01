@@ -1,6 +1,7 @@
 package io.github.metavacua.rule11.render.akn;
 
 import java.io.IOException;
+import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -46,7 +47,9 @@ import io.github.metavacua.rule11.shared.Checks;
  * in this order:
  *
  * <ul>
- * <li>{@code meta}: the metadata block, carried unchanged from the {@link AknMeta} the renderer was made with;</li>
+ * <li>{@code meta}: the metadata block. Its {@code identification} is derived from the paper, as the Naming Convention has it ({@link FrbrIdentity}), so that
+ * each paper, and each selection of a paper, has IRIs of its own; the rest of the block (the classification, the references) belongs to the matter and is carried
+ * as it was found in the {@link AknMeta} the renderer was made with;</li>
  * <li>{@code preface}: the identity of the paper. A {@code p} holds the {@code docTitle}; then one {@code p} for each sentence of the identity, in which
  * the proponent's sentence is wrapped in a {@code docProponent} (with the {@code refersTo} that the {@link AknOptions} give) and the date's sentence in a
  * {@code docDate} whose {@code date} is the date in ISO 8601;</li>
@@ -73,8 +76,11 @@ import io.github.metavacua.rule11.shared.Checks;
  */
 public final class AknRenderer implements Renderer {
 
-  /** The name of the {@code doc}: the kind of document it is. */
-  private static final String DOCUMENT_NAME = "rule-11-certification";
+  /** The name of the {@code doc}: the kind of document it is, which is the subtype in the IRI of its Work. */
+  private static final String DOCUMENT_NAME = FrbrIdentity.SUBTYPE;
+
+  /** The role of the author, a {@code TLCRole} of the metadata: each level of the identification names the proponent as its author in this role. */
+  private static final MetaReference AUTHOR = new MetaReference("author");
 
   /** The elements that this renderer writes with inline content: white space inside them is part of the text, so none is added there. */
   private static final Set<String> INLINE = Set.of("p", "num", "heading", "docTitle", "docProponent", "docDate", "ref");
@@ -117,7 +123,7 @@ public final class AknRenderer implements Renderer {
     Element root = dom.createElementNS(AknMeta.NAMESPACE, "akomaNtoso");
     dom.appendChild(root);
     Element doc = add(root, "doc", "name", DOCUMENT_NAME);
-    doc.appendChild(dom.importNode(meta.element(), true));
+    metadata(add(doc, "meta"), FrbrIdentity.of(document, options.proponent()));
     preface(add(doc, "preface"), document.identity());
     Element mainBody = add(doc, "mainBody");
     for (Node node : document.children()) {
@@ -132,6 +138,44 @@ public final class AknRenderer implements Renderer {
     for (int i = 0; i < attributes.length; i += 2) child.setAttributeNS(null, attributes[i], attributes[i + 1]);
     parent.appendChild(child);
     return child;
+  }
+
+  // ------------------------------------------------------------------------------------------------ metadata
+
+  /**
+   * The metadata block: the identification, derived from the paper, and then what belongs to the matter and is carried as it was found (the classification, the
+   * references, and the rest of the block), without the identification that the original had, which identified the original and not this document.
+   */
+  private void metadata(Element metadata, FrbrIdentity id) {
+    identification(metadata, id);
+    for (org.w3c.dom.Node carried = meta.element().getFirstChild(); carried != null; carried = carried.getNextSibling()) {
+      boolean identification = carried instanceof Element e && AknMeta.NAMESPACE.equals(e.getNamespaceURI()) && "identification".equals(e.getLocalName());
+      if (!identification) metadata.appendChild(metadata.getOwnerDocument().importNode(carried, true));
+    }
+  }
+
+  /** The three levels of FRBR, each with its IRI, its date and its author; the Work's country and number, the Expression's language, the Manifestation's format. */
+  private void identification(Element metadata, FrbrIdentity id) {
+    Element identification = add(metadata, "identification");
+    options.proponent().ifPresent(author -> identification.setAttributeNS(null, "source", author.refersTo()));
+    Element work = add(identification, "FRBRWork");
+    level(work, id.workThis(), id.workUri(), id.workDate());
+    add(work, "FRBRcountry", "value", FrbrIdentity.COUNTRY);
+    add(work, "FRBRnumber", "value", id.number());
+    Element expression = add(identification, "FRBRExpression");
+    level(expression, id.expressionThis(), id.expressionUri(), id.expressionDate());
+    add(expression, "FRBRlanguage", "language", FrbrIdentity.LANGUAGE);
+    Element manifestation = add(identification, "FRBRManifestation");
+    level(manifestation, id.manifestationThis(), id.manifestationUri(), id.expressionDate());
+    add(manifestation, "FRBRformat", "value", FrbrIdentity.FORMAT);
+  }
+
+  /** What each level has: where this component is, where the whole is, when it was generated, and by whom. */
+  private void level(Element level, String thisValue, String uri, LocalDate date) {
+    add(level, "FRBRthis", "value", thisValue);
+    add(level, "FRBRuri", "value", uri);
+    add(level, "FRBRdate", "date", date.toString(), "name", "Generation");
+    options.proponent().ifPresent(author -> add(level, "FRBRauthor", "href", author.refersTo(), "as", AUTHOR.refersTo()));
   }
 
   // ------------------------------------------------------------------------------------------------ identifiers
