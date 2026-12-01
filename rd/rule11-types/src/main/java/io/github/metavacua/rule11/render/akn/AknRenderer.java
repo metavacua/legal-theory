@@ -172,7 +172,7 @@ public final class AknRenderer implements Renderer {
    */
   private void metadata(Element metadata, FrbrIdentity id) {
     identification(metadata, id);
-    for (org.w3c.dom.Node carried = meta.element().getFirstChild(); carried != null; carried = carried.getNextSibling()) {
+    for (org.w3c.dom.Node carried = meta.element().getFirstChild(); carried != null; carried = carried.getNextSibling()) {   // a copy, which is walked
       boolean identification = carried instanceof Element e && AknMeta.NAMESPACE.equals(e.getNamespaceURI()) && "identification".equals(e.getLocalName());
       if (identification) continue;
       org.w3c.dom.Node copy = metadata.getOwnerDocument().importNode(carried, true);
@@ -372,10 +372,16 @@ public final class AknRenderer implements Renderer {
   // ------------------------------------------------------------------------------------------------ the kinds of paragraph
 
   /**
-   * Marks a paragraph with its kind where its id does not give it. The paragraphs are an open set (the interface is not sealed), so a paragraph of a kind that
-   * this method does not know is refused rather than written without a mark.
+   * Marks a paragraph with its kind where its id does not give it.
+   *
+   * <p>The {@code default} arm of this switch is the one place where the open family of nodes shows. {@code Node}, {@code Paragraph} and the other interfaces of the document
+   * are not sealed, because a sealed interface needs the records that implement it in its own package (or in a named module, with a {@code module-info}), and the 25 records that
+   * are nodes are in four packages ({@code document.paper}, {@code document.representations}, {@code document.signature}, and the interfaces are in {@code document}); so
+   * the compiler cannot say that this switch is exhaustive. Every paragraph that a {@code Document} holds is one of the eleven that are named here, since the records that hold
+   * nodes name the types that they hold, and so the arm cannot be reached by any document today. It is for the paragraph that a future type adds: that is refused, and not
+   * written without the mark that its kind needs. (The paragraph of the identity is the preface, and never comes here.)
    */
-  void kind(Paragraph paragraph, Element element) {
+  private void kind(Paragraph paragraph, Element element) {
     switch (paragraph) {
       case LegalContentionParagraph contention -> {
         element.setAttributeNS(null, "class", "legal-contention");

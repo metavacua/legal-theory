@@ -31,7 +31,6 @@ import io.github.metavacua.rule11.document.Level;
 import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.Numeral;
 import io.github.metavacua.rule11.document.Origin;
-import io.github.metavacua.rule11.document.Paragraph;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.StatementSentence;
 import io.github.metavacua.rule11.document.paper.IdentityParagraph;
@@ -466,22 +465,6 @@ class AknRendererTest {
         "Warranted by: existing law (Fixture Code section 1 (a placeholder)).",
         "Warranted by: a nonfrivolous argument for extending the fixture statute to the fixture facts.",
         "Existing law: Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)."), sentenceTexts(byGuid(dom, "FX-L1")));
-  }
-
-  private static Element paragraphElement() { return AknSupport.parse("<paragraph xmlns=\"" + AKN + "\"/>").getDocumentElement(); }
-
-  @Test
-  void aParagraphOfAKindThatTheRendererDoesNotKnowIsRefusedRatherThanWrittenWithoutAMark() {
-    Paragraph strange = new Paragraph() {
-      @Override public String id() { return "strange"; }
-      @Override public Optional<Heading> heading() { return Optional.empty(); }
-      @Override public List<? extends Sentence> sentences() { return List.of(); }
-    };
-    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> renderer.kind(strange, paragraphElement()));
-    assertTrue(e.getMessage().contains("no mapping"), e.getMessage());
-    IdentityParagraph identity = composer.compose(Fixtures.smallest()).identity().paragraph();
-    IllegalArgumentException preface = assertThrows(IllegalArgumentException.class, () -> renderer.kind(identity, paragraphElement()));
-    assertTrue(preface.getMessage().contains("preface"), preface.getMessage());
   }
 
   // ------------------------------------------------------------------------------------------------ links

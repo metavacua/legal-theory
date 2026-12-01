@@ -164,7 +164,51 @@ class AknMetaTest {
   }
 
   @Test
-  void theRecordRefusesAnElementThatIsNotTheMetaElement() {
+  void theMetadataIsAValueNothingThatIsHeldCanChange() {
+    AknMeta meta = AknMeta.parse(AknSupport.metaXml());
+    Element given = meta.element();
+    Element copy = meta.element();
+    assertTrue(given.isEqualNode(copy));
+    given.appendChild(given.getOwnerDocument().createElementNS(AKN, "proprietary"));
+    given.getFirstChild().getAttributes().removeNamedItem("source");
+    assertEquals(List.of("identification", "classification", "references"), elements(meta.element()).stream().map(Element::getLocalName).toList(), "a copy that is changed is not the block");
+    assertTrue(meta.element().isEqualNode(copy));
+    assertEquals(Set.of("proponent", "author", "matter", "existing-law", "extension-of-law", "new-law"), meta.eIds());
+    assertThrows(UnsupportedOperationException.class, () -> meta.eIds().add("x"));
+  }
+
+  @Test
+  void theMetadataThatIsMadeOfAnElementIsNotTheElementAndDoesNotFollowItWhenItChanges() {
+    Element source = AknMeta.parse(AknSupport.metaXml()).element();
+    AknMeta meta = new AknMeta(source);
+    source.appendChild(source.getOwnerDocument().createElementNS(AKN, "proprietary"));
+    assertEquals(List.of("identification", "classification", "references"), elements(meta.element()).stream().map(Element::getLocalName).toList());
+    assertThrows(IllegalArgumentException.class, () -> new AknMeta(duplicate(source)), "the copy that was changed has two elements of one eId");
+  }
+
+  private static Element duplicate(Element meta) {
+    Element copy = (Element) meta.cloneNode(true);
+    Element references = elements(copy).get(2);
+    references.appendChild(references.getFirstChild().cloneNode(true));
+    return copy;
+  }
+
+  @Test
+  void twoMetadataBlocksAreEqualIfTheirElementsAreTheSameElementsAndHaveTheSameHash() {
+    AknMeta one = AknMeta.parse(AknSupport.metaXml());
+    AknMeta another = AknMeta.parse(AknSupport.metaXml());
+    assertEquals(one, another);
+    assertEquals(one.hashCode(), another.hashCode());
+    assertEquals(one, new AknMeta(another.element()));
+    assertFalse(one.equals(AknMeta.parse(AknSupport.metaXml().replace("A test fixture", "Another keyword"))));
+    assertFalse(one.equals(AknMeta.parse(meta("<references source=\"#a\"><TLCPerson eId=\"proponent\" href=\"/p\" showAs=\"P\"/></references>"))));
+    assertFalse(one.equals(null));
+    assertFalse(one.equals(one.element()), "an element is not a block");
+    assertTrue(one.toString().contains("proponent"), one.toString());
+  }
+
+  @Test
+  void aBlockIsMadeOfTheMetaElementOfAkomaNtosoAndOfNothingElse() {
     org.w3c.dom.Document dom = AknSupport.parse("<a/>");
     assertThrows(IllegalArgumentException.class, () -> new AknMeta(dom.createElementNS(AKN, "preface")));
     assertThrows(IllegalArgumentException.class, () -> new AknMeta(dom.createElementNS("urn:example:other", "meta")));
