@@ -48,6 +48,30 @@ class DomWriterTest {
   }
 
   @Test
+  void anElementIsMadeInTheNamespaceOfTheCallerAsTheLastChildOfItsParentWithTheAttributesGivenInTurn() {
+    Document dom = newDocument("root");
+    Element first = DomWriter.element(dom.getDocumentElement(), NS, "first");
+    Element second = DomWriter.element(dom.getDocumentElement(), NS, "second", "b", "2", "a", "1");
+    Element nested = DomWriter.element(second, "urn:example:other", "nested", "x", "a & \"b\"");
+    assertEquals(List.of(first, second), List.of(dom.getDocumentElement().getFirstChild(), dom.getDocumentElement().getLastChild()));
+    assertEquals(NS, second.getNamespaceURI());
+    assertEquals("urn:example:other", nested.getNamespaceURI());
+    assertEquals("2", second.getAttribute("b"));
+    assertEquals("1", second.getAttribute("a"));
+    assertEquals(null, second.getAttributeNode("a").getNamespaceURI(), "an attribute is in no namespace");
+    assertEquals(second, nested.getParentNode());
+    assertEquals(0, first.getAttributes().getLength());
+    assertEquals("a & \"b\"", nested.getAttribute("x"));
+  }
+
+  @Test
+  void anElementWithAnAttributeThatHasNoValueIsRefused() {
+    Document dom = newDocument("root");
+    assertThrows(IllegalArgumentException.class, () -> DomWriter.element(dom.getDocumentElement(), NS, "x", "name"));
+    assertEquals(0, dom.getDocumentElement().getChildNodes().getLength(), "nothing is added to the parent");
+  }
+
+  @Test
   void aNewDocumentIsEmptyAndNamespaceAware() {
     Document dom = writer.newDocument();
     assertEquals(null, dom.getDocumentElement());

@@ -1,7 +1,6 @@
 # The smallest fixture
 
-Other paper.  
-The court: The fixture court (a placeholder).  
+The paper: other paper.  
 An unrepresented fixture (a placeholder).  
 1 January 2000.  
 Example v. Example (a placeholder).  
@@ -13,7 +12,9 @@ Address, e-mail address, and telephone number: —
 
 ## (b) Representations to the Court
 
-### (b)(1) Improper purpose
+By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney or unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:
+
+### (b)(1) Not being presented for any improper purpose
 
 This paper is a test fixture.
 

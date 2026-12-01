@@ -1,6 +1,6 @@
 # A fixture motion that denies nothing
 
-Written motion.  
+The paper: written motion.  
 The court: The fixture court (a placeholder).  
 An unrepresented fixture (a placeholder).  
 1 January 2000.  
@@ -13,7 +13,9 @@ Address, e-mail address, and telephone number: —
 
 ## (b) Representations to the Court
 
-### (b)(1) Improper purpose
+By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney or unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:
+
+### (b)(1) Not being presented for any improper purpose
 
 This paper is a test fixture.
 

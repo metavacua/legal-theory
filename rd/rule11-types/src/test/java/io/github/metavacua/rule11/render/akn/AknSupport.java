@@ -28,13 +28,27 @@ import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
 import org.xml.sax.SAXException;
 
+import io.github.metavacua.rule11.render.FileRelativeLinks;
+
 /** What the tests of the Akoma Ntoso renderer share: the metadata and the options a rendering is made with, and a namespace-aware way to read the output. */
 final class AknSupport {
 
   static final String AKN = "http://docs.oasis-open.org/legaldocml/ns/akn/3.0";
 
-  /** The directory of the matter of the paper that the repository holds; evidence in it is linked relative to it. */
+  /** The directory of the matter of the paper that the repository holds, from the root of the repository; evidence in it is linked relative to the file that links it. */
   static final String MATTER_DIRECTORY = "docs/court-record/matters/platform-tos-constitutional-limits/";
+
+  /** The root of the repository: the Maven project is two directories below it. */
+  static final Path ROOT = Path.of("..", "..").toAbsolutePath().normalize();
+
+  /** The directory that the generated files are written to, below the root; what a link is relative to. */
+  static final Path GENERATED = ROOT.resolve("rd/rule11-types/generated");
+
+  /** What the href of a link to the evidence in the matter's directory is, in a file of {@link #GENERATED}. */
+  static final String TO_MATTER = "../../../" + MATTER_DIRECTORY;
+
+  /** The links of a file in {@link #GENERATED}. */
+  static FileRelativeLinks links() { return new FileRelativeLinks(ROOT, ROOT.resolve(MATTER_DIRECTORY), GENERATED); }
 
   /** The repository's own certification, whose metadata block the renderer carries; the Maven project is two directories below the repository's root. */
   static final Path ORIGINAL_CERTIFICATION = Path.of("..", "..", "docs", "court-record", "matters", "platform-tos-constitutional-limits", "rule-11-certification.akn.xml");
@@ -67,12 +81,17 @@ final class AknSupport {
   }
 
   static AknOptions options() {
-    return new AknOptions(Optional.of(new MetaReference("proponent")), new MatterRelativeLinks(MATTER_DIRECTORY));
+    return new AknOptions(Optional.of(new MetaReference("proponent")), links());
   }
 
-  /** The renderer that the tests use: the fixtures' metadata, their proponent, and links relative to the matter's directory. */
+  /** The renderer that the tests use: the fixtures' metadata, their proponent, and the links of a file in {@link #GENERATED}. */
   static AknRenderer renderer() {
     return new AknRenderer(metaXml(), options());
+  }
+
+  /** The renderer for the file that will be in the directory: the fixtures' metadata, their proponent, and links that are relative to that directory. */
+  static AknRenderer renderer(Path directory) {
+    return new AknRenderer(metaXml(), new AknOptions(Optional.of(new MetaReference("proponent")), new FileRelativeLinks(ROOT, ROOT.resolve(MATTER_DIRECTORY), directory)));
   }
 
   /** The XML as a namespace-aware DOM; an error in the XML fails the test. */
@@ -112,14 +131,19 @@ final class AknSupport {
   }
 
   /** The element with the {@code eId}, which must be there exactly once. */
-  static Element byEId(Document document, String eId) {
+  static Element byEId(Document document, String eId) { return byAttribute(document, "eId", eId); }
+
+  /** The element that is the node with the id: the element whose {@code GUID}, the application's own identifier, is the id; it must be there exactly once. */
+  static Element byGuid(Document document, String id) { return byAttribute(document, "GUID", id); }
+
+  private static Element byAttribute(Document document, String attribute, String value) {
     List<Element> found = new ArrayList<>();
     NodeList all = document.getElementsByTagNameNS("*", "*");
     for (int i = 0; i < all.getLength(); i++) {
       Element e = (Element) all.item(i);
-      if (eId.equals(e.getAttribute("eId"))) found.add(e);
+      if (value.equals(e.getAttribute(attribute))) found.add(e);
     }
-    if (found.size() != 1) throw new IllegalStateException("expected exactly one element with the eId " + eId + ", found " + found.size());
+    if (found.size() != 1) throw new IllegalStateException("expected exactly one element with the " + attribute + " " + value + ", found " + found.size());
     return found.get(0);
   }
 
@@ -137,10 +161,16 @@ final class AknSupport {
     return children(parent).stream().filter(e -> e.getLocalName().equals(local)).toList();
   }
 
-  /** The text of each {@code p} in the {@code content} of a paragraph, in order. */
-  static List<String> sentenceTexts(Element paragraph) {
+  /** The element that holds the {@code p} of a paragraph: its {@code content}, or, for a block container of the conclusions, the container itself. */
+  static Element sentencesOf(Element paragraph) {
+    if (paragraph.getLocalName().equals("blockContainer")) return paragraph;
     List<Element> content = children(paragraph, "content");
     if (content.size() != 1) throw new IllegalStateException("a paragraph has one content, but " + paragraph.getAttribute("eId") + " has " + content.size());
-    return children(content.get(0)).stream().filter(e -> e.getLocalName().equals("p") || e.getLocalName().equals("block")).map(Element::getTextContent).toList();
+    return content.get(0);
+  }
+
+  /** The text of each {@code p} (and each {@code block}, the means of derivation) of a paragraph, in order. */
+  static List<String> sentenceTexts(Element paragraph) {
+    return children(sentencesOf(paragraph)).stream().filter(e -> e.getLocalName().equals("p") || e.getLocalName().equals("block")).map(Element::getTextContent).toList();
   }
 }

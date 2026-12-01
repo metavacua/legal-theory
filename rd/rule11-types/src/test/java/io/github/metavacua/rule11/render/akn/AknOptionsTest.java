@@ -7,9 +7,9 @@ import java.util.Optional;
 
 import org.junit.jupiter.api.Test;
 
-import io.github.metavacua.rule11.document.Level;
+import io.github.metavacua.rule11.render.LinkPolicy;
 
-/** The small types around the renderer: the options, the reference to the metadata, the element of each level. */
+/** The small types around the renderer: the options and the reference to the metadata. */
 class AknOptionsTest {
 
   private static final LinkPolicy LINKS = link -> link;
@@ -42,14 +42,5 @@ class AknOptionsTest {
     assertThrows(IllegalArgumentException.class, () -> MetaReference.parse("#a b"));
     assertThrows(IllegalArgumentException.class, () -> new MetaReference("#a"));
     assertThrows(IllegalArgumentException.class, () -> new MetaReference(""));
-  }
-
-  @Test
-  void everyLevelBelowTheDocumentHasItsElementAndTheDocumentHasNone() {
-    assertEquals("part", AknRenderer.elementOf(Level.PART));
-    assertEquals("section", AknRenderer.elementOf(Level.SECTION));
-    assertEquals("subsection", AknRenderer.elementOf(Level.SUBSECTION));
-    assertEquals("paragraph", AknRenderer.elementOf(Level.PARAGRAPH));
-    assertThrows(IllegalArgumentException.class, () -> AknRenderer.elementOf(Level.DOCUMENT));
   }
 }

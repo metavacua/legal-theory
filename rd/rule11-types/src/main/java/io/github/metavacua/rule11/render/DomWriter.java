@@ -35,6 +35,20 @@ public final class DomWriter {
   }
 
   /**
+   * A new element of the namespace, the last child of the parent, with the attributes given as names and values in turn (attributes that are in no namespace). The
+   * element is made in the parent's own document, which is the one that {@link #write} will write.
+   *
+   * @throws IllegalArgumentException if an attribute has a name and no value
+   */
+  public static Element element(Element parent, String namespace, String name, String... attributes) {
+    if (attributes.length % 2 != 0) throw new IllegalArgumentException("attributes are given as names and values in turn: " + java.util.Arrays.toString(attributes));
+    Element child = parent.getOwnerDocument().createElementNS(namespace, name);
+    for (int i = 0; i < attributes.length; i += 2) child.setAttributeNS(null, attributes[i], attributes[i + 1]);
+    parent.appendChild(child);
+    return child;
+  }
+
+  /**
    * Writes the document as UTF-8 XML. The document is changed by it, with the layout and by the DOM's normalisation, and writing it again gives the same text.
    *
    * @param inline the local names of the elements whose content is inline (a paragraph, a heading, a span): white space there is part of the text, so none is added

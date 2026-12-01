@@ -154,7 +154,14 @@ A test reads the dependencies of every class from the bytecode, with the JDK's `
 
 ### Rendering and storage
 
-* `Renderer` is the output port; each format is one small final class. The XML formats build an `org.w3c.dom.Document`, and `DomWriter` (35 lines of JDK calls) checks its characters and serialises it with the JDK's `Transformer`.
+* `Renderer` is the output port; each format is one small final class. The XML formats build an `org.w3c.dom.Document`, and `DomWriter` (35 lines of JDK calls) checks its characters and serialises it with the JDK's `Transformer`; `DomWriter.element`
+  is the one helper that makes an element in a namespace with its attributes.
+* The Akoma Ntoso gives each element two identifiers that do two jobs: the id of the node as its `GUID` (the attribute that the OASIS Naming Convention has for an application's own identifier, which the database and the XHTML know the node by), and an `eId` that `EIds`
+  makes from the element's place, by the convention's syntax (`part_b__sec_3__subsec_2__para_2`). The signature, subdivision (a), is in the `conclusions`, where the vocabulary has it, as `blockContainer`s, and the state of the paper is a `docStatus` and a signer a
+  `signature`: the sentences of the identity and of the signature are marked by what they say (`docType`, `courtType`, `docProponent`, `docDate`), and the element holds the datum and not the label before it or the full stop after it. The metadata that belongs to the matter
+  is carried; the identification (the IRIs of the Work, the Expression and the Manifestation) is derived from the paper (`FrbrIdentity`), so that each selection has its own. `AknMeta` is a value, a copy of the block that is not changed by anyone who holds an element.
+* A link of the paper is written as the file that holds it needs it: a `LinkPolicy` decides, and `FileRelativeLinks` makes it relative to the directory of the file (`java.net.URI` for the syntax of a link, which refuses what is not a URI, and `java.nio.file.Path.relativize` for the `..`
+  that `URI.relativize` does not make), so that a reader's program resolves it from the file.
 * `PaperRepository` is declared in `domain.paper`; `SqlitePaperRepository` implements it in `persistence.sqlite`, with pure functions from rows to domain objects that call the domain constructors, so that every invariant is checked on the way in.
   A paper is saved whole and never overwritten, and the one change that a stored paper undergoes is the step from unsigned to signed: `recordSigning` records a signature that a person supplied (the state, the signers and the
   signature, in one transaction), as `UnsignedPaper.sign` makes it as a value. A value that may be absent is `Optional` in the model and NULL in the store, never an empty string or a sentinel text; a topic of a factual contention,
@@ -169,7 +176,9 @@ A test reads the dependencies of every class from the bytecode, with the JDK's `
 5. **Independent structure checks of the generated document**, not by the code that built it: a RELAX NG grammar generated from the Java types (a list is one-or-more where the record's constructor refuses an empty one; checked by lxml and `xmllint`, which are libxml2 in two builds, and by jing, which is not libxml2);
    assertions written by hand from the text of the rule (ISO Schematron for what XPath 1.0 can state, Python for the rest); each rule word verified against the rule's text; every origin of every span; the digest that a signature binds, recomputed from the XHTML; and a cross-check
    against the database. A harness makes defects in the controls: declared mutations, each of which must be rejected by the oracles that it names and for the reason it names; valid changes, which must be accepted; and generic mutants (every element deleted, swapped, renamed, given a stray attribute; every attribute deleted and changed; every text changed and emptied), each of which must be rejected by some oracle or be a change that no oracle that reads the structure could see.
-6. **Standards validators.** XSD validation of the Akoma Ntoso output with two implementations (the JDK's, and libxml2's); Schematron on two XSLT engines; the RELAX NG grammar by jing as well; the W3C Nu HTML Checker for XHTML5, if asked for.
+6. **Standards validators.** XSD validation of the Akoma Ntoso output with two implementations (the JDK's, and libxml2's); Schematron on two XSLT engines; the RELAX NG grammar by jing as well; the W3C Nu HTML Checker for XHTML5, if asked for. The words of the Akoma Ntoso, which a schema cannot say, are
+   checked by comparison with the XHTML of the same paper, node by node and sentence by sentence (`tools/akn_vs_xhtml.py`), since the XHTML's words are the ones that the oracles of the rule have checked; and what the Akoma Ntoso does not say as the original certification says it is a table
+   (`spec/roundtrip-expected.tsv`) that a difference must be in, or the run fails.
 7. **Database against Java.** Seeded defects applied to both; they must agree on what is forbidden.
 
 ## What is not modelled, and the limits

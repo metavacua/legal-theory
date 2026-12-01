@@ -11,19 +11,18 @@ final class DomEdit {
 
   private DomEdit() { }
 
-  /** The element with the eId. */
-  static Element element(Document d, String eId) { return AknSupport.byEId(d, eId); }
+  /** The element that is the node with the id: the element whose {@code GUID} it is. */
+  static Element element(Document d, String id) { return AknSupport.byGuid(d, id); }
 
-  /** The sentences ({@code p}) of a paragraph, in order. */
-  static List<Element> sentences(Document d, String paragraphEId) {
-    Element content = AknSupport.children(element(d, paragraphEId), "content").get(0);
-    return AknSupport.children(content, "p");
+  /** The sentences ({@code p}) of a paragraph, in order: those of its {@code content}, or, for a block container of the conclusions, its own. */
+  static List<Element> sentences(Document d, String paragraphId) {
+    return AknSupport.children(AknSupport.sentencesOf(element(d, paragraphId)), "p");
   }
 
   /** The first sentence of the paragraph whose text starts with {@code prefix}. */
-  static Element sentence(Document d, String paragraphEId, String prefix) {
-    return sentences(d, paragraphEId).stream().filter(p -> p.getTextContent().startsWith(prefix)).findFirst()
-        .orElseThrow(() -> new IllegalStateException("the paragraph " + paragraphEId + " has no sentence that starts with '" + prefix + "'"));
+  static Element sentence(Document d, String paragraphId, String prefix) {
+    return sentences(d, paragraphId).stream().filter(p -> p.getTextContent().startsWith(prefix)).findFirst()
+        .orElseThrow(() -> new IllegalStateException("the paragraph " + paragraphId + " has no sentence that starts with '" + prefix + "'"));
   }
 
   /** Replaces everything in the element by the text. */

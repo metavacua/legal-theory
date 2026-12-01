@@ -1,6 +1,6 @@
 # A fixture answer in a matter that does not exist
 
-Pleading.  
+The paper: pleading.  
 The court: The fixture court (a placeholder).  
 A. Fixture, attorney of record (a placeholder).  
 1 January 2000.  
@@ -14,13 +14,17 @@ Address, e-mail address, and telephone number: 1 Fixture Way, Fixtureville (not 
 B. Fixture (a placeholder), unrepresented party.  
 Address, e-mail address, and telephone number: 2 Fixture Way, Fixtureville (not an address); party@example.invalid; +0 000 000 0002.  
 
-Signed: 3 January 2000 (sha256:ea6049d2b592706c779f69e9b7aec05e6d2f26669bca2a9df7983a66523d1051).
+Signed: 3 January 2000 (sha256:046535b01be140b7847fb7335ec96c1ad4250aa6310a63b04740285fd3916222).
 
 Affidavit: A. Declarant (a placeholder): The declarant states that this is a test fixture.
 
 ## (b) Representations to the Court
 
-### (b)(1) Improper purpose
+By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney or unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:
+
+The signer made the fixture inquiry of the fixture records and of the fixture witness (a placeholder).
+
+### (b)(1) Not being presented for any improper purpose
 
 This paper is a test fixture. It makes no representation about any real matter.
 
@@ -46,13 +50,13 @@ Warranted by: a nonfrivolous argument for establishing new law in the fixture ju
 
 **1.** The fixture fact is a fact that exists only to be typed.
 
-Evidentiary support: the fixture web page (2000-01-02); the fixture excerpts (SHA-256 ffffffff…).
+Evidentiary support: the fixture web page (https://example.invalid/page, read on 2000-01-02); the fixture excerpts (https://example.invalid/excerpts, SHA-256 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff).
 
-Specifically so identified: the fixture transcript.
-
-Will likely have evidentiary support: the fixture witness is available.
-
-Further investigation or discovery: a fixture deposition.
+```
+Queries:
+SELECT count(*) FROM fixture_table;
+SELECT * FROM fixture_table WHERE fixture = 'a `quoted` word';
+```
 
 #### Specifically so identified
 
@@ -64,9 +68,7 @@ Will likely have evidentiary support: the fixture expert has been retained.
 
 Further investigation or discovery: a fixture report is requested.
 
-Specifically so identified: the fixture log.
-
-Specifically so identified: position 6.
+Position 6.
 
 **3.** That the fixture states its own identification.
 
@@ -76,7 +78,9 @@ Specifically so identified: position 6.
 
 **1.** The fixture denies the first fixture allegation.
 
-Warranted on the evidence: the fixture web page (2000-01-02).
+Warranted on the evidence: the fixture web page (https://example.invalid/page, read on 2000-01-02).
+
+`Query: SELECT 1 AS fixture;`
 
 #### Specifically so identified
 

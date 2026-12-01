@@ -18,6 +18,7 @@ import io.github.metavacua.rule11.compose.Rule11Composer;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.support.Fixtures;
+import io.github.metavacua.rule11.verify.ControlDocuments;
 
 /** The generated documents against the OASIS Akoma Ntoso 3.0 schema, run by the JDK's validator. See {@link AknXsd} for where the schema is. */
 class AknXsdTest {
@@ -59,6 +60,11 @@ class AknXsdTest {
     assertValid(real.render(composer.compose(Fixtures.signed(Fixtures.everyKind()))));
   }
 
+  @Test
+  void theSixControlDocumentsOfTheVerificationAreValid() {
+    for (ControlDocuments.Control control : new ControlDocuments().all()) assertEquals(List.of(), AknXsd.errors(renderer.render(control.document())), control.name());
+  }
+
   // ------------------------------------------------------------------------------------------------ the validator is a validator
 
   @Test
@@ -86,7 +92,14 @@ class AknXsdTest {
   @Test
   void twoElementsWithTheSameEIdAreRefused() {
     Document d = fixture();
-    AknSupport.byEId(d, "FX-F3").setAttribute("eId", "FX-F2");
+    AknSupport.byGuid(d, "FX-F3").setAttribute("eId", AknSupport.byGuid(d, "FX-F2").getAttribute("eId"));
+    assertFalse(AknXsd.errors(d).isEmpty());
+  }
+
+  @Test
+  void twoElementsWithTheSameGuidAreRefused() {
+    Document d = fixture();
+    AknSupport.byGuid(d, "FX-F3").setAttribute("GUID", "FX-F2");
     assertFalse(AknXsd.errors(d).isEmpty());
   }
 

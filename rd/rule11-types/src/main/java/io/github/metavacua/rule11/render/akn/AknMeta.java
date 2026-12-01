@@ -11,32 +11,54 @@ import java.util.LinkedHashSet;
 import java.util.Objects;
 import java.util.Set;
 
+import javax.xml.parsers.DocumentBuilderFactory;
+import javax.xml.parsers.ParserConfigurationException;
+
 import org.w3c.dom.Element;
 import org.w3c.dom.NodeList;
 import org.xml.sax.InputSource;
 
 /**
- * The metadata block of an Akoma Ntoso document: the {@code meta} element, with the identification of the work, its classification and the references that
- * the rest of the document points to ({@code #mclean}, {@code #new-law}). The block is not derived from the typed objects. It is carried into every
- * rendering as it was found: the elements, their namespaces, their attributes and their text. The white space that only lays out the file between elements,
+ * The metadata block of an Akoma Ntoso document: the {@code meta} element, with the classification and the references that the rest of the document points to
+ * ({@code #mclean}, {@code #new-law}), which belong to the matter and not to the paper. These are not derived from the typed objects. They are carried into every
+ * rendering as they were found: the elements, their namespaces, their attributes and their text (but for a relative {@code href}, which the renderer makes relative to the
+ * file that it writes, as it does for every link: see {@link AknOptions}). The white space that only lays out the file between elements,
  * the comments and the processing instructions are not carried, and neither are the declarations of namespaces (the writer declares what the elements need).
+ * The block as it is read may have an {@code identification}, as the file that it is read from has; it identifies that file, and the renderer does not carry it:
+ * it derives the identification of each document from its paper ({@link FrbrIdentity}).
  *
- * <p>A DOM element is not a value: two of these are equal only if they are the same object (compare the elements with {@link Element#isEqualNode}), and the
- * element is not to be changed. The renderer only copies it.
- *
- * @param element the {@code meta} element, a DOM element of the JDK in the Akoma Ntoso namespace, in a document of its own; every {@code eId} in it is unique
+ * <p>It is a value. A DOM element is not one, so the block keeps its own copy of the element that it is made from, and hands out a copy of that on each access
+ * ({@link #element()}): nothing that anyone holds can change it, and two blocks are equal if their elements are the same elements, by the JDK's own comparison of nodes
+ * ({@link org.w3c.dom.Node#isEqualNode}).
  */
-public record AknMeta(Element element) {
+public final class AknMeta {
 
   /** The namespace of Akoma Ntoso 3.0 (OASIS LegalDocML). */
   static final String NAMESPACE = "http://docs.oasis-open.org/legaldocml/ns/akn/3.0";
 
-  public AknMeta {
+  /** The block, in a document of its own that nothing else holds. */
+  private final Element element;
+  private final Set<String> eIds;
+
+  /**
+   * The metadata that the element holds: a copy of it is kept.
+   *
+   * @param element the {@code meta} element, in the Akoma Ntoso namespace; every {@code eId} in it is unique
+   * @throws IllegalArgumentException if the element is not the {@code meta} element of Akoma Ntoso, or two elements in it have the same {@code eId}
+   */
+  public AknMeta(Element element) {
     Objects.requireNonNull(element, "element");
     if (!NAMESPACE.equals(element.getNamespaceURI()) || !"meta".equals(element.getLocalName())) {
       throw new IllegalArgumentException("the metadata block is the meta element of Akoma Ntoso, not {" + element.getNamespaceURI() + "}" + element.getLocalName());
     }
-    eIds(element);
+    this.eIds = Collections.unmodifiableSet(eIds(element));
+    try {
+      org.w3c.dom.Document own = DocumentBuilderFactory.newDefaultNSInstance().newDocumentBuilder().newDocument();
+      own.appendChild(own.importNode(element, true));
+      this.element = own.getDocumentElement();
+    } catch (ParserConfigurationException e) {
+      throw new IllegalStateException("the JDK has no DOM parser", e);
+    }
   }
 
   /**
@@ -61,8 +83,17 @@ public record AknMeta(Element element) {
     }
   }
 
+  /** A copy of the {@code meta} element, in a document of its own: it may be changed, and the metadata is not. */
+  public Element element() { return (Element) element.cloneNode(true); }
+
   /** The {@code eId} of every element of the block, in document order. */
-  public Set<String> eIds() { return Collections.unmodifiableSet(eIds(element)); }
+  public Set<String> eIds() { return eIds; }
+
+  @Override public boolean equals(Object other) { return other instanceof AknMeta meta && element.isEqualNode(meta.element); }
+
+  @Override public int hashCode() { return eIds.hashCode(); }
+
+  @Override public String toString() { return "AknMeta" + eIds; }
 
   private static Set<String> eIds(Element meta) {
     Set<String> ids = new LinkedHashSet<>();

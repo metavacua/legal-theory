@@ -175,7 +175,7 @@ public final class Rule11Composer {
               Datum.of(c.email(), new Origin(who.owner(), who.path() + "/contact/email")),
               Datum.of(c.telephone(), new Origin(who.owner(), who.path() + "/contact/telephone")))));
     }
-    SignedParagraph signed = new SignedParagraph(new SignedSentence(Datum.ofDate(signature.date(), Origin.of(id, "signature/date")),
+    SignedParagraph signed = new SignedParagraph(new SignedSentence(signature.date(), Origin.of(id, "signature/date"),
         Datum.of("sha256:" + signature.contentDigest().hex(), Origin.of(id, "signature/digest"))));
     return new SignedPart(signers, signed, verification(id, verification));
   }

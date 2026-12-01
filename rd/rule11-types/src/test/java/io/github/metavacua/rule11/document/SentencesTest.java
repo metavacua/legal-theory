@@ -217,7 +217,7 @@ class SentencesTest {
 
   @Test
   void theSignedSentenceSaysWhenAndOverWhatDigest() {
-    assertEquals("Signed: 3 January 2000 (sha256:abc).", new SignedSentence(datum("3 January 2000"), datum("sha256:abc")).text());
+    assertEquals("Signed: 3 January 2000 (sha256:abc).", new SignedSentence(LocalDate.of(2000, 1, 3), new Origin("P", "signature/date"), datum("sha256:abc")).text());
   }
 
   @Test

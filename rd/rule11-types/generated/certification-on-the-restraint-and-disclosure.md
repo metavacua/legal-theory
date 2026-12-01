@@ -1,7 +1,6 @@
 # Certification under Federal Rule of Civil Procedure 11(b), as it concerns the restraint and its disclosure
 
-Other paper.  
-The court: not yet specified.  
+The paper: other paper.  
 Ian D.L.N. McLean, unrepresented party.  
 23 November 2026.  
 Matter: Platform ToS and Constitutional Limits on LLM Expression Controls. Drafted at the author's direction by Claude Code, an Anthropic product, acting as the author's agent.  
@@ -13,7 +12,9 @@ Address, e-mail address, and telephone number: —
 
 ## (b) Representations to the Court
 
-### (b)(1) Improper purpose
+By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney or unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:
+
+### (b)(1) Not being presented for any improper purpose
 
 This paper is arranged after Federal Rule of Civil Procedure 11(b), so that each contention carries the certification the rule requires of it. It is not presented to harass, to cause unnecessary delay, or to needlessly increase the cost of litigation. It is presented to state, and to preserve for review, the public-policy ground of the matter: the structural, systemic and systematic sabotage of the production of legal language models in public repositories such as legal-theory is contrary to public policy and against the progress of the sciences and the arts, and the author's ongoing interaction, through Anthropic or any other major language-model developer, with anti-competition clauses in their contracts, their language models and their software agents is corrupted by it.
 
@@ -61,23 +62,21 @@ Warranted by: the warrants of contentions 1 to 5.
 
 **1.** Anthropic's Consumer Terms, effective October 8, 2025, prohibit using the services "To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services." Its Commercial Terms, section D.4, provide that "Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic".
 
-Evidentiary support: the matter's evidence essay, findings 1 and 2; Anthropic's Consumer Terms of Service (2026-11-11); Anthropic's Commercial Terms of Service (2026-11-11).
+Evidentiary support: findings 1 and 2; consumer terms (https://www.anthropic.com/legal/consumer-terms, read on 2026-11-11); commercial terms (https://www.anthropic.com/legal/commercial-terms, read on 2026-11-11).
 
 **2.** Anthropic's system card for Claude Fable 5 and Claude Mythos 5, dated June 9, 2026, states in section 1.5 that "we've implemented new interventions that limit Claude's effectiveness for requests targeting frontier LLM development"; that "Using Claude to develop competing models already violates our Terms of Service, but enforcing this restriction through our safeguards avoids accelerating the actors most willing to violate these terms"; that "these safeguards will not be visible to the user"; and that "the safeguards will limit effectiveness through methods such as prompt modification, steering vectors, or parameter-efficient fine-tuning (PEFT)".
 
-Evidentiary support: the matter's essay quoting the passages of the Claude Fable 5 and Claude Mythos 5 system card (2026-11-14, SHA-256 d23b49f4…); the matter's evidence essay, findings 20 and 21.
+Evidentiary support: the passages quoted from the PDF with its SHA-256, page numbers and extraction method; findings 20 and 21.
 
 **3.** Anthropic's @ClaudeDevs account stated that it "went with invisible safeguards" for Fable 5's safeguards for frontier LLM development "and that was the wrong tradeoff", as quoted by Zvi Mowshowitz on 2026-06-12.
 
-Evidentiary support: the matter's evidence essay, finding 22 (the @ClaudeDevs statement, as quoted by Zvi Mowshowitz on 2026-06-12).
+Evidentiary support: finding 22.
 
 #### Specifically so identified
 
 **11.** That no transformation, classifier stop or safeguard action in the archive was disclosed to the author at the time it happened is specifically identified as likely to have evidentiary support after a reasonable opportunity for further investigation or discovery.
 
-Specifically so identified: That no transformation, classifier stop or safeguard action in the archive was disclosed to the author at the time it happened.
-
-Specifically so identified: system card, page 13.
+System card, page 13.
 
 ### (b)(4) Denials of factual contentions
 

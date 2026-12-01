@@ -66,18 +66,21 @@ final class AknPapers {
     return UnsignedPaper.draft(new Frcp11(), header(paperId), new Body(new PurposeStatement(s("This paper is a test fixture.")), List.of(), List.of(fact), new Denials.None(), List.of(), new NotRequired()));
   }
 
-  /** A paper whose evidence is in the matter's directory, at a content-addressed name, and elsewhere in the repository: the first of the three is linked relative to the matter. */
+  /**
+   * A paper whose evidence is in the matter's directory, linked from the root of the repository and from the matter's directory, and at a content-addressed name: the first and the third are
+   * the same file, as the data of the repository has them (the evidence from the root, and the places where an identification is made from the matter).
+   */
   static UnsignedPaper<Frcp11> evidenceInTheMatter() {
     return withFact("FX5", new FactualContention(new FactId("FX-V1"), 1, s("The fixture fact has three kinds of evidence."), new Evidenced(List.of(
         EvidenceLinks.of(evidence("EV-V1", AknSupport.MATTER_DIRECTORY + "evidence/fixture-findings.md")),
         EvidenceLinks.of(evidence("EV-V2", "ni:///sha-256;f4OxZX_x_FO5LcGBSKHWXfwtSx-j1ncoSt3SABJtkGk")),
-        EvidenceLinks.of(evidence("EV-V3", "docs/other/fixture.md"))))));
+        EvidenceLinks.of(evidence("EV-V3", "evidence/fixture-findings.md"))))));
   }
 
-  /** A paper whose text has the characters that XML escapes, a character outside the Basic Multilingual Plane, and a link with a query. */
+  /** A paper whose text has the characters that XML escapes, a character outside the Basic Multilingual Plane, and a link with a query that has the ones that a URI may have. */
   static UnsignedPaper<Frcp11> specialCharacters() {
     return withFact("FX6", new FactualContention(new FactId("FX-V2"), 1, s("A fact with <angle brackets> & \"double quotes\" and 'single quotes', an em dash — and a character outside the BMP: 😀."),
-        new Evidenced(List.of(EvidenceLinks.of(evidence("EV-V4", "https://example.invalid/search?a=1&b=<2>&c=\"3\""))))));
+        new Evidenced(List.of(EvidenceLinks.of(evidence("EV-V4", "https://example.invalid/search?a=1&b='2'&c=3"))))));
   }
 
   /**
