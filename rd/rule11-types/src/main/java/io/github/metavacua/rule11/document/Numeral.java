@@ -3,6 +3,8 @@ package io.github.metavacua.rule11.document;
 import java.util.Objects;
 import java.util.regex.Pattern;
 
+import io.github.metavacua.rule11.shared.Checks;
+
 /** A subdivision label such as {@code (b)(2)}, or an item number such as {@code 7.}. */
 public record Numeral(String text) implements Span {
 
@@ -18,7 +20,6 @@ public record Numeral(String text) implements Span {
 
   /** The number of an item: {@code 7.}. */
   public static Numeral item(int number) {
-    if (number < 1) throw new IllegalArgumentException("items are numbered from 1: " + number);
-    return new Numeral(number + ".");
+    return new Numeral(Checks.itemNumber(number, "an item") + ".");
   }
 }

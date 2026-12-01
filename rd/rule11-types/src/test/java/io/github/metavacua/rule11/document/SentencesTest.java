@@ -82,10 +82,15 @@ class SentencesTest {
   }
 
   @Test
-  void theDateSentenceIsTheDateAndAFullStopAndKeepsTheDateAsADate() {
-    DateSentence s = new DateSentence(datum("23 November 2026"), LocalDate.of(2026, 11, 23));
+  void theDateSentenceHoldsTheDateAsADateAndShowsItAsTheDayTheMonthInWordsAndTheYearAndAFullStop() {
+    DateSentence s = new DateSentence(LocalDate.of(2026, 11, 23), ORIGIN);
     assertEquals("23 November 2026.", s.text());
     assertEquals(LocalDate.of(2026, 11, 23), s.value());
+    assertEquals(Datum.of("23 November 2026", ORIGIN), s.date(), "the text is made from the date, so the two cannot disagree");
+    assertEquals("1 January 2000.", new DateSentence(LocalDate.of(2000, 1, 1), ORIGIN).text());
+    assertEquals("29 February 2000.", new DateSentence(LocalDate.of(2000, 2, 29), ORIGIN).text());
+    assertThrows(NullPointerException.class, () -> new DateSentence(null, ORIGIN));
+    assertThrows(NullPointerException.class, () -> new DateSentence(LocalDate.of(2000, 1, 1), null));
   }
 
   @Test

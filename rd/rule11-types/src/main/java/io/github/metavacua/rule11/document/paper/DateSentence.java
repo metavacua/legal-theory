@@ -6,16 +6,23 @@ import java.util.Objects;
 
 import io.github.metavacua.rule11.document.Clause;
 import io.github.metavacua.rule11.document.Datum;
+import io.github.metavacua.rule11.document.Origin;
 import io.github.metavacua.rule11.document.Punctuation;
 import io.github.metavacua.rule11.document.Sentence;
 
-/** The date of the paper: {@code 23 November 2026.} The sentence keeps the date as a date as well as the text that shows it, for formats that want one. */
-public record DateSentence(Datum date, LocalDate value) implements Sentence {
+/**
+ * The date of the paper: {@code 23 November 2026.} The sentence holds the date, as a date, and where it comes from; the text that shows it is made from them, so that the text and
+ * the date cannot disagree, and a format that wants the date as a date (a machine-readable date) has it.
+ */
+public record DateSentence(LocalDate value, Origin origin) implements Sentence {
 
   public DateSentence {
-    Objects.requireNonNull(date, "date");
     Objects.requireNonNull(value, "value");
+    Objects.requireNonNull(origin, "origin");
   }
 
-  @Override public List<Clause> clauses() { return List.of(Clause.of(date, Punctuation.STOP)); }
+  /** The date as the paper shows it. */
+  public Datum date() { return Datum.ofDate(value, origin); }
+
+  @Override public List<Clause> clauses() { return List.of(Clause.of(date(), Punctuation.STOP)); }
 }

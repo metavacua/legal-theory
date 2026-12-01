@@ -26,6 +26,7 @@ public record IdentifiedParagraph(String id, int number, StatementSentence conte
 
   public IdentifiedParagraph {
     Checks.identifier(id, "a paragraph id");
+    Checks.itemNumber(number, "a paragraph");
     Objects.requireNonNull(contention, "contention");
     Objects.requireNonNull(specific, "specific");
     Objects.requireNonNull(likely, "likely");

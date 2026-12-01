@@ -20,6 +20,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.EnumSource;
 import org.junit.jupiter.params.provider.ValueSource;
 
+import io.github.metavacua.rule11.shared.Id;
 import io.github.metavacua.rule11.shared.Statement;
 
 /** The five kinds of span, and the clauses, headings and punctuation that are made of them. A document has no text that is not one of the five. */
@@ -77,7 +78,16 @@ class SpansTest {
     assertThrows(IllegalArgumentException.class, () -> new Origin("X1", "  "));
     assertThrows(NullPointerException.class, () -> new Origin(null, "text"));
     assertThrows(NullPointerException.class, () -> new Origin("X1", null));
-    assertThrows(IllegalArgumentException.class, () -> Origin.of("a b", "text"));
+    assertThrows(NullPointerException.class, () -> Origin.of(null, "text"), "a null owner is not the owner called null");
+    assertThrows(IllegalArgumentException.class, () -> Origin.of(new io.github.metavacua.rule11.domain.paper.PaperId("FX1"), " "));
+  }
+
+  @Test
+  void everyIdentityOfTheModelIsAnIdThatAnOriginCanBeMadeFrom() {
+    List<Id> ids = List.of(new io.github.metavacua.rule11.domain.paper.PaperId("P"), new io.github.metavacua.rule11.domain.legal.ContentionId("C"),
+        new io.github.metavacua.rule11.domain.factual.FactId("F"), new io.github.metavacua.rule11.domain.denial.DenialId("D"),
+        new io.github.metavacua.rule11.domain.factual.EvidenceId("E"), new io.github.metavacua.rule11.domain.legal.AuthorityId("A"));
+    for (Id id : ids) assertEquals(new Origin(id.value(), "text"), Origin.of(id, "text"), id.getClass().getSimpleName());
   }
 
   // ------------------------------------------------------------------------------------------------ Datum and Content
@@ -103,6 +113,10 @@ class SpansTest {
     assertThrows(NullPointerException.class, () -> Datum.of(null, ORIGIN));
     assertThrows(NullPointerException.class, () -> Datum.of("x", null));
     assertThrows(NullPointerException.class, () -> new Datum("x", ORIGIN, null));
+    assertThrows(IllegalArgumentException.class, () -> Datum.linked("x", ORIGIN, ""), "a link that says nothing links to nothing");
+    assertThrows(IllegalArgumentException.class, () -> Datum.linked("x", ORIGIN, "   "));
+    assertThrows(IllegalArgumentException.class, () -> new Datum("x", ORIGIN, Optional.of("\u00a0")));
+    assertEquals("23 November 2026", Datum.ofDate(java.time.LocalDate.of(2026, 11, 23), ORIGIN).text(), "a date is written as the day, the month in words, and the year");
     assertEquals("a\tb \u2014 \uD83D\uDE00", Datum.of("a\tb \u2014 \uD83D\uDE00", ORIGIN).text());
   }
 

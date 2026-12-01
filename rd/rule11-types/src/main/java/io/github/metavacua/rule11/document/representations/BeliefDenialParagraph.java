@@ -16,6 +16,7 @@ public record BeliefDenialParagraph(String id, int number, StatementSentence den
 
   public BeliefDenialParagraph {
     Checks.identifier(id, "a paragraph id");
+    Checks.itemNumber(number, "a paragraph");
     Objects.requireNonNull(denial, "denial");
     Objects.requireNonNull(belief, "belief");
   }

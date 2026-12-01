@@ -198,16 +198,18 @@ class NodesTest {
   }
 
   @Test
-  void aNumberedParagraphIsNumberedFromOneAtTheLatestWhenItsHeadingIsRead() {
-    // The number of a paragraph is checked where it is turned into a heading (Numeral.item). Each of these must fail by then; a later version may fail earlier.
+  void aNumberedParagraphIsNumberedFromOneAndIsRefusedWhereItIsMadeAsTheDomainsContentionsAre() {
     var legal = List.<WarrantPart>of(new ExistingLawWarrant(new ExistingLawSentence(List.of(datum("a")))));
-    for (int bad : new int[] {0, -1}) {
-      assertThrows(IllegalArgumentException.class, () -> new LegalContentionParagraph("L1", bad, Optional.empty(), statement("c"), legal).heading());
-      assertThrows(IllegalArgumentException.class, () -> new SupportedParagraph("F1", bad, statement("c"), new SupportSentence(List.of(datum("e"))), List.of()).heading());
-      assertThrows(IllegalArgumentException.class, () -> new IdentifiedParagraph("F1", bad, statement("c"), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty()).heading());
-      assertThrows(IllegalArgumentException.class, () -> new WarrantedDenialParagraph("D1", bad, statement("c"), new WarrantedOnEvidenceSentence(List.of(datum("e"))), List.of()).heading());
-      assertThrows(IllegalArgumentException.class, () -> new BeliefDenialParagraph("D1", bad, statement("c"), new BeliefSentence(content("b"))).heading());
+    for (int bad : new int[] {0, -1, Integer.MIN_VALUE}) {
+      assertThrows(IllegalArgumentException.class, () -> new LegalContentionParagraph("L1", bad, Optional.empty(), statement("c"), legal));
+      assertThrows(IllegalArgumentException.class, () -> new SupportedParagraph("F1", bad, statement("c"), new SupportSentence(List.of(datum("e"))), List.of()));
+      assertThrows(IllegalArgumentException.class, () -> new IdentifiedParagraph("F1", bad, statement("c"), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty()));
+      assertThrows(IllegalArgumentException.class, () -> new WarrantedDenialParagraph("D1", bad, statement("c"), new WarrantedOnEvidenceSentence(List.of(datum("e"))), List.of()));
+      assertThrows(IllegalArgumentException.class, () -> new BeliefDenialParagraph("D1", bad, statement("c"), new BeliefSentence(content("b"))));
     }
+    IllegalArgumentException refused = assertThrows(IllegalArgumentException.class, () -> new BeliefDenialParagraph("D1", 0, statement("c"), new BeliefSentence(content("b"))));
+    assertTrue(refused.getMessage().contains("numbered from 1: 0"), refused.getMessage());
+    assertEquals("1.", new BeliefDenialParagraph("D1", 1, statement("c"), new BeliefSentence(content("b"))).heading().orElseThrow().text());
   }
 
   @Test

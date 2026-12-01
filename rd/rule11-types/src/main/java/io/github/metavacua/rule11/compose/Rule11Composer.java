@@ -1,10 +1,8 @@
 package io.github.metavacua.rule11.compose;
 
-import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
-import java.util.Locale;
 import java.util.Optional;
 import java.util.function.Function;
 
@@ -116,8 +114,6 @@ import io.github.metavacua.rule11.shared.Statement;
  */
 public final class Rule11Composer {
 
-  private static final DateTimeFormatter DATE = DateTimeFormatter.ofPattern("d MMMM uuuu", Locale.ENGLISH);
-
   public <R extends Rule11> Document<UnsignedPart> compose(UnsignedPaper<R> paper) {
     Body body = paper.body();
     return new Document<>(paper.id().value(), identity(paper.header()),
@@ -165,7 +161,7 @@ public final class Rule11Composer {
         new IdentityParagraph(new CategorySentence(category(h.category())),
             h.court().map(court -> new CourtSentence(Datum.of(court.name(), Origin.of(id, "court")))),
             new ProponentSentence(new Content(h.proponent(), Origin.of(id, "proponent"))),
-            new DateSentence(Datum.of(DATE.format(h.date()), Origin.of(id, "date")), h.date()),
+            new DateSentence(h.date(), Origin.of(id, "date")),
             new MatterSentence(new Content(h.matter(), Origin.of(id, "matter")))));
   }
 
@@ -194,7 +190,7 @@ public final class Rule11Composer {
               Datum.of(c.email(), new Origin(who.owner(), who.path() + "/contact/email")),
               Datum.of(c.telephone(), new Origin(who.owner(), who.path() + "/contact/telephone")))));
     }
-    SignedParagraph signed = new SignedParagraph(new SignedSentence(Datum.of(DATE.format(signature.date()), Origin.of(id, "signature/date")),
+    SignedParagraph signed = new SignedParagraph(new SignedSentence(Datum.ofDate(signature.date(), Origin.of(id, "signature/date")),
         Datum.of("sha256:" + signature.contentDigest().hex(), Origin.of(id, "signature/digest"))));
     return new SignedPart(signers, signed, verification(id, verification));
   }

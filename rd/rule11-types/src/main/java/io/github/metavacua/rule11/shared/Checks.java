@@ -3,7 +3,7 @@ package io.github.metavacua.rule11.shared;
 import java.util.Objects;
 import java.util.regex.Pattern;
 
-/** The two checks that the value types of the model share: an identifier looks like one, and a name is not blank. */
+/** The checks that the value types of the model share: an identifier looks like one, a name is not blank, and an item is numbered from one. */
 public final class Checks {
 
   private static final Pattern IDENTIFIER = Pattern.compile("[A-Za-z0-9][A-Za-z0-9._-]*");
@@ -15,6 +15,12 @@ public final class Checks {
     Objects.requireNonNull(value, what);
     if (!IDENTIFIER.matcher(value).matches()) throw new IllegalArgumentException(what + " is letters, digits, '.', '_' and '-', starting with a letter or digit: '" + value + "'");
     return value;
+  }
+
+  /** Returns {@code number} if it can number an item, which is to say that it is one or more, and throws otherwise: items are numbered from 1. */
+  public static int itemNumber(int number, String what) {
+    if (number < 1) throw new IllegalArgumentException(what + " is numbered from 1: " + number);
+    return number;
   }
 
   /**

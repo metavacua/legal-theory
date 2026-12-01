@@ -23,6 +23,7 @@ public record LegalContentionParagraph(String id, int number, Optional<Content> 
 
   public LegalContentionParagraph {
     Checks.identifier(id, "a paragraph id");
+    Checks.itemNumber(number, "a paragraph");
     Objects.requireNonNull(title, "title");
     Objects.requireNonNull(contention, "contention");
     Objects.requireNonNull(warrants, "warrants");

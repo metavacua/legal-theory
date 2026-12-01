@@ -21,6 +21,7 @@ public record SupportedParagraph(String id, int number, StatementSentence conten
 
   public SupportedParagraph {
     Checks.identifier(id, "a paragraph id");
+    Checks.itemNumber(number, "a paragraph");
     Objects.requireNonNull(contention, "contention");
     Objects.requireNonNull(support, "support");
     Objects.requireNonNull(derivations, "derivations");

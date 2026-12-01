@@ -17,6 +17,7 @@ public record WarrantedDenialParagraph(String id, int number, StatementSentence 
 
   public WarrantedDenialParagraph {
     Checks.identifier(id, "a paragraph id");
+    Checks.itemNumber(number, "a paragraph");
     Objects.requireNonNull(denial, "denial");
     Objects.requireNonNull(basis, "basis");
     Objects.requireNonNull(derivations, "derivations");
