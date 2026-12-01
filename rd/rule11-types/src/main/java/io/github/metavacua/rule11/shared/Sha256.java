@@ -26,9 +26,6 @@ public record Sha256(String hex) {
     }
   }
 
-  /** The first eight digits, as shown beside an item of evidence. */
-  public String abbreviated() { return hex.substring(0, 8); }
-
   @Override
   public String toString() { return hex; }
 }

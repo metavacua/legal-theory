@@ -541,6 +541,15 @@ def _place_first(c):
     return True
 
 
+@mutation("abbreviate-the-digest-of-an-item-of-evidence", SCH, sch={"evidence"})
+def _abbreviate_digest(c):
+    s = c.pick("//h:span[@class='datum'][contains(@data-origin, '/support/')][contains(., 'SHA-256 ')]")
+    if s is None:
+        return False
+    s.text = re.sub(r"SHA-256 ([0-9a-f]{8})[0-9a-f]{56}", lambda m: "SHA-256 " + m.group(1) + "\u2026", s.text)
+    return True
+
+
 @mutation("put-the-means-of-derivation-before-the-support", RNG | SCH, sch={"order"})
 def _derivation_first(c):
     paragraphs = c.all("//h:section[@data-type='SupportedParagraph' or @data-type='WarrantedDenialParagraph'][h:p[@data-type='DerivationSentence']]")

@@ -104,7 +104,7 @@
               <num>1.</num>
               <content>
                 <p>The fixture fact is stated in the fixture terms.</p>
-                <p>Evidentiary support: <ref href="evidence/fixture-findings.md">the matter's findings 1 and 2</ref>; <ref href="https://example.invalid/terms">the fixture terms</ref>.</p>
+                <p>Evidentiary support: <ref href="evidence/fixture-findings.md">the matter's findings 1 and 2</ref>; <ref href="https://example.invalid/terms">the fixture terms (https://example.invalid/terms)</ref>.</p>
               </content>
             </paragraph>
           </subsection>

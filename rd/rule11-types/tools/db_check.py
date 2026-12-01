@@ -31,12 +31,15 @@ def date_text(iso):
     return f"{d} {MONTHS[m - 1]} {y}"
 
 
-def evidence_text(description, retrieved, sha256):
+def evidence_text(description, source, held, retrieved, sha256):
+    """An item of evidence as the paper shows it: its description and, in parentheses, its address if the repository does not hold it, the day it was read, and its whole SHA-256."""
     bits = []
+    if not held:
+        bits.append(source)
     if retrieved and retrieved not in description:
-        bits.append(retrieved)
+        bits.append("read on " + retrieved)
     if sha256:
-        bits.append("SHA-256 " + sha256[:8] + "…")
+        bits.append("SHA-256 " + sha256)
     return description if not bits else description + " (" + ", ".join(bits) + ")"
 
 
@@ -156,7 +159,7 @@ def expected_fact(db, f):
     ev = db.evidence(fid)
     sentences = [("StatementSentence", [("content", f"{fid}/text", f["text"], None)])]
     if ev:
-        sentences.append(("SupportSentence", [("datum", f"{fid}/support/{e['id']}", evidence_text(e["description"], e["retrieved"], e["sha256"]), e["source"]) for e in ev]))
+        sentences.append(("SupportSentence", [("datum", f"{fid}/support/{e['id']}", evidence_text(e["description"], e["source"], e["held_in_repository"], e["retrieved"], e["sha256"]), e["source"]) for e in ev]))
         sentences += [("DerivationSentence", [("content", f"{fid}/derivation/{d['evidence_id']}", d["derivation"], None)]) for d in db.derivations(fid)]
         return "SupportedParagraph", f"{f['seq']}.", sentences
     row = db.identification(fid)

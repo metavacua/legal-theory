@@ -462,8 +462,10 @@ class AknRendererTest {
     Document dom = dom(Fixtures.everyKind());
     Element support = AknSupport.children(AknSupport.children(byEId(dom, "FX-F1"), "content").get(0), "p").get(1);
     assertEquals(List.of("https://example.invalid/page", "https://example.invalid/excerpts"), hrefs(support));
-    assertEquals(List.of("the fixture web page (2000-01-02)", "the fixture excerpts (SHA-256 ffffffff…)"), elements(support, "ref").stream().map(Element::getTextContent).toList());
-    assertEquals("Evidentiary support: the fixture web page (2000-01-02); the fixture excerpts (SHA-256 ffffffff…).", support.getTextContent());
+    String page = "the fixture web page (https://example.invalid/page, read on 2000-01-02)";
+    String excerpts = "the fixture excerpts (https://example.invalid/excerpts, SHA-256 " + "f".repeat(64) + ")";
+    assertEquals(List.of(page, excerpts), elements(support, "ref").stream().map(Element::getTextContent).toList());
+    assertEquals("Evidentiary support: " + page + "; " + excerpts + ".", support.getTextContent());
     assertEquals(List.of(), hrefs(byEId(dom, "FX-L2")), "a datum without a link is text");
     assertEquals(List.of("https://example.invalid/fixture-v-fixture"), hrefs(byEId(dom, "FX-L1")));
     assertEquals(List.of("evidence/fixture.md"), hrefs(byEId(dom, "FX-F2")));

@@ -94,8 +94,10 @@ public final class PaperRecipe {
     AFFIDAVIT_DECLARANT("A. Declarant (a placeholder)", "B. Declarant (a placeholder)", true),
     AFFIDAVIT_TEXT("The declarant states a placeholder.", "The declarant states another placeholder.", true),
 
-    /** Not a text of the document: where the item of evidence is. A link, shown to a reader as a link and not as words. */
+    /** Where the item of evidence is, which the repository does not hold: the paper shows it, as the address of the item. */
     EVIDENCE_SOURCE("https://example.invalid/ev1", "https://example.invalid/ev1-other", false),
+    /** Not a text of the document: where the item that the denial cites is. The repository holds it, so the source is a link, shown to a reader as a link and not as words. */
+    DENIAL_EVIDENCE_SOURCE("evidence/ev2.md", "evidence/ev2-other.md", false),
     /** Not a text of the document: the mode of the argument, which the document leaves to the author's own statement of the argument. */
     ARGUMENT_MODE("EXTEND", "REVERSE", false);
 
@@ -161,8 +163,8 @@ public final class PaperRecipe {
         new Anticipated(Optional.of(s(Field.ANTICIPATED_WHAT)), Optional.of(s(Field.ANTICIPATED_WHY)), Optional.of(s(Field.ANTICIPATED_PLAN)),
             Optional.of(new SourceRef(get(Field.SOURCE_LABEL), Optional.of("evidence/source.md")))));
 
-    EvidenceItem denying = new EvidenceItem(new EvidenceId("RC-EV2"), EvidenceKind.DOCUMENT_EXCERPTS, s(Field.DENIAL_EVIDENCE_DESCRIPTION), "https://example.invalid/ev2", Optional.empty(),
-        Optional.empty(), Optional.empty(), false);
+    EvidenceItem denying = new EvidenceItem(new EvidenceId("RC-EV2"), EvidenceKind.DOCUMENT_EXCERPTS, s(Field.DENIAL_EVIDENCE_DESCRIPTION), get(Field.DENIAL_EVIDENCE_SOURCE), Optional.empty(),
+        Optional.empty(), Optional.empty(), true);
     Denial onEvidence = new Denial(new DenialId("RC-D1"), s(Field.DENIAL_WARRANTED_TEXT), new WarrantedOnEvidence(List.of(new EvidenceLink(denying, Optional.of(s(Field.DENIAL_DERIVATION))))));
     Denial onBelief = new Denial(new DenialId("RC-D2"), s(Field.DENIAL_BELIEF_TEXT), new BeliefOrLackOfInformation(s(Field.BELIEF_WHAT)));
 

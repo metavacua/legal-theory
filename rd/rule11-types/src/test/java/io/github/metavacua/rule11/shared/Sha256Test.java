@@ -65,12 +65,4 @@ class Sha256Test {
   void aNullDigestIsRefused() {
     assertThrows(NullPointerException.class, () -> new Sha256(null));
   }
-
-  @Test
-  void theAbbreviationIsTheFirstEightDigits() {
-    Sha256 digest = Sha256.of("abc");
-    assertEquals("ba7816bf", digest.abbreviated());
-    assertEquals(8, digest.abbreviated().length());
-    assertTrue(digest.hex().startsWith(digest.abbreviated()));
-  }
 }

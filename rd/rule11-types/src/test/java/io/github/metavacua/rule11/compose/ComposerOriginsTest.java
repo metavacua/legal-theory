@@ -169,7 +169,8 @@ class ComposerOriginsTest {
     expected.put("RC-L1/warrant[2]/argument", r.get(Field.ARGUMENT_TEXT));
     expected.put("RC-L1/warrant[2]/anchors/RC-AU3", r.get(Field.ANCHOR_CITATION));
     expected.put("RC-F1/text", r.get(Field.FACT_TEXT));
-    expected.put("RC-F1/support/RC-EV1", r.get(Field.EVIDENCE_DESCRIPTION) + " (" + r.get(Field.EVIDENCE_RETRIEVED) + ", SHA-256 " + r.get(Field.EVIDENCE_DIGEST) + "…)");
+    expected.put("RC-F1/support/RC-EV1", r.get(Field.EVIDENCE_DESCRIPTION) + " (" + r.get(Field.EVIDENCE_SOURCE) + ", read on " + r.get(Field.EVIDENCE_RETRIEVED) + ", SHA-256 "
+        + r.get(Field.EVIDENCE_DIGEST).repeat(8) + ")");
     expected.put("RC-F1/derivation/RC-EV1", r.get(Field.EVIDENCE_DERIVATION));
     expected.put("RC-F2/text", r.get(Field.ANTICIPATED_TEXT));
     expected.put("RC-F2/identification/what", r.get(Field.ANTICIPATED_WHAT));

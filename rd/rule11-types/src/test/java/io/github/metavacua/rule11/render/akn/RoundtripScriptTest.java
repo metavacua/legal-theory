@@ -97,7 +97,7 @@ class RoundtripScriptTest {
         new Difference("a class is changed", "class=\"factual-contention\"", "class=\"legal-contention\"", "rule11b3_para_1: class differs"),
         new Difference("a refersTo is changed", "refersTo=\"#new-law\"", "refersTo=\"#extension-of-law\"", "rule11b2_para_2: refersTo differs"),
         new Difference("a refersTo is lost", " refersTo=\"#new-law\"", "", "rule11b2_para_2: refersTo differs"),
-        new Difference("an evidence ref is lost", "<ref href=\"https://example.invalid/terms\">the fixture terms</ref>", "the fixture terms",
+        new Difference("an evidence ref is lost", "<ref href=\"https://example.invalid/terms\">the fixture terms (https://example.invalid/terms)</ref>", "the fixture terms (https://example.invalid/terms)",
             "rule11b3_para_1: evidence differs: hrefs of the original that the regenerated file lacks: ['https://example.invalid/terms']"),
         new Difference("an evidence ref points elsewhere", "<ref href=\"evidence/fixture-findings.md\">the matter's findings 1 and 2</ref>",
             "<ref href=\"evidence/other.md\">the matter's findings 1 and 2</ref>", "rule11b3_para_1: evidence differs"),

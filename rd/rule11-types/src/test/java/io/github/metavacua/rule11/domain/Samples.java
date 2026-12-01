@@ -73,6 +73,11 @@ public final class Samples {
     return new EvidenceItem(new EvidenceId(id), EvidenceKind.WEB_PAGE, s(description), "https://example.invalid/" + id, Optional.empty(), retrieved, digest, false);
   }
 
+  /** An item of evidence that the repository holds, so that it is at a path of the repository and the paper shows no address for it. */
+  public static EvidenceItem heldEvidence(String id, String description) {
+    return new EvidenceItem(new EvidenceId(id), EvidenceKind.COMPILED_FINDINGS, s(description), "evidence/" + id + ".md", Optional.empty(), Optional.empty(), Optional.empty(), true);
+  }
+
   public static Evidenced evidenced(EvidenceItem... items) {
     return new Evidenced(java.util.Arrays.stream(items).map(EvidenceLink::of).toList());
   }

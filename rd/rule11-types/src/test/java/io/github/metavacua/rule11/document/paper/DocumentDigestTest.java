@@ -58,7 +58,7 @@ class DocumentDigestTest {
   private static final String SMALLEST_DIGEST = "ed2773b1c955c5c739134e2fc029fde7667bd284c15dfd81a92576a53a3943ef";
 
   /** The fields that are not a text of the document: a link, and the mode of an argument that the document leaves to the author's own statement of it. */
-  private static final Set<Field> NOT_TEXT = EnumSet.of(Field.EVIDENCE_SOURCE, Field.ARGUMENT_MODE);
+  private static final Set<Field> NOT_TEXT = EnumSet.of(Field.DENIAL_EVIDENCE_SOURCE, Field.ARGUMENT_MODE);
 
   @Test
   void theSignedContentOfTheSmallestPaperIsItsIdentityThenSubdivisionBWithItsLeadInAndItsFourParagraphs() {

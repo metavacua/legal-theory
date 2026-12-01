@@ -299,13 +299,20 @@ class ComposerAlternativesTest {
   @Test
   void anItemOfEvidenceIsItsDescriptionThenItsDateUnlessTheDescriptionHasItThenTheStartOfItsDigestAndLinksToItsSource() {
     SupportedParagraph p = composer.compose(TestPapers.evidenceInEveryForm()).representations().factual().supported().orElseThrow().paragraphs().getFirst();
+    String digest = "abcdef01".repeat(8);
     assertEquals(List.of("The fact is a placeholder.",
-        "Evidentiary support: a plain item (a placeholder); an item with a date (a placeholder) (2000-01-02); an item read on 2000-01-02 (a placeholder); "
-            + "an item with a digest (a placeholder) (SHA-256 abcdef01…); an item with both (a placeholder) (2000-01-02, SHA-256 abcdef01…)."),
+        "Evidentiary support: a plain item (a placeholder) (https://example.invalid/EV1); "
+            + "an item with a date (a placeholder) (https://example.invalid/EV2, read on 2000-01-02); "
+            + "an item read on 2000-01-02 (a placeholder) (https://example.invalid/EV3); "
+            + "an item with a digest (a placeholder) (https://example.invalid/EV4, SHA-256 " + digest + "); "
+            + "an item with both (a placeholder) (https://example.invalid/EV5, read on 2000-01-02, SHA-256 " + digest + "); "
+            + "an item that the repository holds (a placeholder)."),
         texts(p));
     List<Datum> items = p.support().evidence();
-    assertEquals(5, items.size());
+    assertEquals(6, items.size());
     for (int i = 0; i < 5; i++) assertEquals(Optional.of("https://example.invalid/EV" + (i + 1)), items.get(i).link(), "item " + (i + 1));
+    assertEquals(Optional.of("evidence/EV6.md"), items.get(5).link(), "a link to the file that the repository holds, which the paper does not show as words");
+    assertTrue(texts(p).get(1).contains(digest), "the digest is shown whole");
   }
 
   @Test
@@ -328,12 +335,12 @@ class ComposerAlternativesTest {
   void theMeansOfDerivationOfEachItemThatHasOneFollowsTheSupportInTheOrderOfTheItemsAndNamesTheItemInItsOrigin() {
     var document = composer.compose(TestPapers.derivationsOfEvidence());
     SupportedParagraph fact = document.representations().factual().supported().orElseThrow().paragraphs().getFirst();
-    assertEquals(List.of("The fact is a placeholder.", "Evidentiary support: a first item (a placeholder); a second item (a placeholder); a third item (a placeholder).",
-        "Query: SELECT 1;", "Queries:\nSELECT 2;\nSELECT 3;"), texts(fact));
+    assertEquals(List.of("The fact is a placeholder.", "Evidentiary support: a first item (a placeholder) (https://example.invalid/EV1); a second item (a placeholder) (https://example.invalid/EV2); "
+        + "a third item (a placeholder) (https://example.invalid/EV3).", "Query: SELECT 1;", "Queries:\nSELECT 2;\nSELECT 3;"), texts(fact));
     assertEquals(List.of(new io.github.metavacua.rule11.document.Origin("F1", "derivation/EV1"), new io.github.metavacua.rule11.document.Origin("F1", "derivation/EV3")),
         fact.derivations().stream().map(d -> d.derivation().origin()).toList());
     WarrantedDenialParagraph denial = ((DenialsBody.Listed) document.representations().denials().body()).warranted().orElseThrow().paragraphs().getFirst();
-    assertEquals(List.of("The denial is a placeholder.", "Warranted on the evidence: a denying item (a placeholder).", "Query: SELECT 4;"), texts(denial));
+    assertEquals(List.of("The denial is a placeholder.", "Warranted on the evidence: a denying item (a placeholder) (https://example.invalid/EV4).", "Query: SELECT 4;"), texts(denial));
     assertEquals(new io.github.metavacua.rule11.document.Origin("D1", "derivation/EV4"), denial.derivations().getFirst().derivation().origin());
   }
 
@@ -394,7 +401,7 @@ class ComposerAlternativesTest {
     List<WarrantedDenialParagraph> paragraphs = listed.warranted().orElseThrow().paragraphs();
     assertEquals(List.of("D1", "D2"), paragraphs.stream().map(WarrantedDenialParagraph::id).toList());
     assertEquals(List.of(1, 2), paragraphs.stream().map(WarrantedDenialParagraph::number).toList());
-    assertEquals(List.of("The first denial is a placeholder.", "Warranted on the evidence: a first item (a placeholder)."), texts(paragraphs.get(0)));
+    assertEquals(List.of("The first denial is a placeholder.", "Warranted on the evidence: a first item (a placeholder) (https://example.invalid/EV1)."), texts(paragraphs.get(0)));
     assertEquals("1.", paragraphs.get(0).heading().orElseThrow().text());
   }
 

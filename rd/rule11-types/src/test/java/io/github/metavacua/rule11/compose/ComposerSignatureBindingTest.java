@@ -28,7 +28,7 @@ class ComposerSignatureBindingTest {
 
   private final Rule11Composer composer = new Rule11Composer();
 
-  private static final Set<Field> NOT_TEXT = EnumSet.of(Field.EVIDENCE_SOURCE, Field.ARGUMENT_MODE);
+  private static final Set<Field> NOT_TEXT = EnumSet.of(Field.DENIAL_EVIDENCE_SOURCE, Field.ARGUMENT_MODE);
 
   @Test
   void aPaperSignedOverTheDigestOfItsOwnContentBinds() {

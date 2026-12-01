@@ -298,11 +298,16 @@ public final class Rule11Composer {
     return s.href().map(h -> Datum.linked(label, origin, h)).orElseGet(() -> Datum.of(label, origin));
   }
 
-  /** An item of evidence as one value: its description, then its date (unless the description already has it) and the first eight digits of its SHA-256. */
+  /**
+   * An item of evidence as one value that links to its source: its description and then, in parentheses, what a reader who has only the paper needs in order to find the
+   * item and to know that it is the one: its address, if the repository does not hold it (a link is not seen in every format), the day it was read (unless the description
+   * already says so), and its SHA-256, the whole of it.
+   */
   private Datum evidence(Origin origin, EvidenceItem e) {
     List<String> bits = new ArrayList<>();
-    e.retrieved().filter(d -> !e.description().text().contains(d.toString())).ifPresent(d -> bits.add(d.toString()));
-    e.digest().ifPresent(d -> bits.add("SHA-256 " + d.abbreviated() + "…"));
+    if (!e.heldInRepository()) bits.add(e.source());
+    e.retrieved().filter(d -> !e.description().text().contains(d.toString())).ifPresent(d -> bits.add("read on " + d));
+    e.digest().ifPresent(d -> bits.add("SHA-256 " + d.hex()));
     String text = bits.isEmpty() ? e.description().text() : e.description().text() + " (" + String.join(", ", bits) + ")";
     return Datum.linked(text, origin, e.source());
   }

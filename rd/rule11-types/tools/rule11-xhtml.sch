@@ -486,6 +486,13 @@
     </sch:rule>
   </sch:pattern>
 
+  <sch:pattern id="pattern-evidence-digests">
+    <!-- Rule 11(b)(3), (b)(4): an item of evidence that has a digest shows the whole of it, 64 hexadecimal digits: eight digits do not identify a file -->
+    <sch:rule context="h:span[@class='datum'][contains(@data-origin, '/support/')][contains(., 'SHA-256 ')]">
+      <sch:assert id="evidence-digest-whole" role="evidence" test="string-length(substring(substring-after(., 'SHA-256 '), 1, 64))=64 and translate(substring(substring-after(., 'SHA-256 '), 1, 64), '0123456789abcdef', '')=''">Rule 11(b)(3) [b.3.support]: an item of evidence shows the SHA-256 of its file whole, 64 hexadecimal digits after 'SHA-256 ', and never a part of it</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+
   <sch:pattern id="pattern-derivations">
     <!-- Rule 11(b)(3), (b)(4): the means by which an item of evidence yields what is stated (a query) is the author's own text, kept as written: one content span, no label and no punctuation -->
     <sch:rule context="h:p[@data-type='DerivationSentence']">
