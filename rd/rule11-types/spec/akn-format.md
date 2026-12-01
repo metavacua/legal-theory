@@ -69,20 +69,21 @@ An element of the document has two identifiers, which do two different jobs.
   position, keeps its `GUID`, and `tools/roundtrip.py` pairs the paragraph of a regenerated file with the original's by it. The schema has a uniqueness constraint on `GUID` under `doc`, and
   the renderer refuses a document in which two nodes have one id.
 * **`eId` is made from the element's place, by the Naming Convention (5.4)**: `[prefix "__"] element_ref ["_" number]`. The prefix is the full eId of the element that gives the context
-  (the nearest `part`, `section`, `subsection` or `paragraph` above it; for an element in none, no prefix and no underscores). The `element_ref` is the element's name, and the short name that
-  the convention gives it (5.4.2) where it has one: `sec` for a `section`, `subsec` for a `subsection`, `para` for a `paragraph`. The number (5.4.3) is, for an element that has a `num`,
+  (the nearest `part`, `section`, `subsection`, `paragraph` or `blockContainer` above it; for an element in none, no prefix and no underscores). The `element_ref` is the element's name, and the short name that
+  the convention gives it (5.4.2) where it has one: `sec` for a `section`, `subsec` for a `subsection`, `para` for a `paragraph` (a `blockContainer` has none). The number (5.4.3) is, for an element that has a `num`,
   the last label of it without its punctuation (`(b)(2)` in part b is `2`, `(a)` is `a`, `7.` is `7`: the labels before it are the numbers of the contexts, which the prefix already holds); for one that has none,
   its count among the elements of its name in its context that have none, from 1, skipping a count that an element of its name with a `num` has; for an element that is the only one of its name in its context (a
   `heading`, a `content`), none. So paragraph 2 of the subsection that holds the contentions that will likely have support, in (b)(3), is `part_b__sec_3__subsec_2__para_2`, its `heading` is
-  `part_b__sec_3__subsec_2__para_2__heading` and the first `ref` in its `content` is `part_b__sec_3__subsec_2__para_2__ref_1`.
+  `part_b__sec_3__subsec_2__para_2__heading` and the first `ref` in its `content` is `part_b__sec_3__subsec_2__para_2__ref_1`. In the conclusions, the second paragraph of subdivision (a) is
+  `blockContainer_a__blockContainer_2`.
 
 The Naming Convention makes the eId required (5.5.1) for the elements that use the schema's attribute group `idreq`; of the elements that this renderer writes, those are `part`, `section`,
-`subsection`, `paragraph`, `heading`, `content` and `ref` (the others, such as `p`, `num` and `docTitle`, have an optional eId, and have none). Each of these has an `eId` in every document, which `AknEIdsTest` checks on
+`subsection`, `paragraph`, `blockContainer`, `heading`, `content` and `ref` (the others, such as `p`, `num` and `docTitle`, have an optional eId, and have none). Each of these has an `eId` in every document, which `AknEIdsTest` checks on
 the documents of every kind of node and `rule11-akn.sch` on every document of `run.sh`. The `eId` of an element of `meta` is the one it was carried with, a label (5.4.2: for `TLCPerson` and its kind "a label of the person",
 `mclean`), and is not built by the rule above; the renderer refuses a document in which two elements have one `eId`, in the metadata and outside it.
 
 Where the convention leaves room: it leaves to the author of the manifestation whether the numbering of a `num` is global or local (5.4.3): here it is the numbering that the paper prints (the
-contentions of a paper are numbered through the document, `1.` to `11.`, and the number of a paragraph in its eId is that number, whichever subsection it is in); an implicit number is counted
+contentions of each kind are numbered through the document, the factual contentions `1.` to `11.` in the repository's certification, and the number of a paragraph in its eId is that number, whichever subsection it is in); an implicit number is counted
 locally, in the context of the element. The convention's `wId` (5.3, 5.5.2: the eId that an element had in the master expression) is not written: a document that has no `wId` is its own master expression
 (5.5.2), and an application id such as `rule11b2_para_1` is not in the syntax that `wId` shares with `eId` (5.4), so it is not put there. No other part of section 5 of the convention is left unfollowed.
 

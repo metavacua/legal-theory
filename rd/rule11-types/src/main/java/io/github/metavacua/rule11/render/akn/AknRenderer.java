@@ -92,7 +92,7 @@ import io.github.metavacua.rule11.shared.Checks;
  * Path root = Path.of("..", "..");
  * AknOptions options = new AknOptions(new FileRelativeLinks(root, root.resolve("docs/court-record/matters/platform-tos-constitutional-limits"), Path.of("generated")))
  *     .withProponent(MetaReference.parse("#mclean"));
- * AknRenderer akn = new AknRenderer(AknMeta.read(Path.of("docs/court-record/matters/platform-tos-constitutional-limits/rule-11-certification.akn.xml")), options);
+ * AknRenderer akn = new AknRenderer(AknMeta.read(root.resolve("docs/court-record/matters/platform-tos-constitutional-limits/rule-11-certification.akn.xml")), options);
  * String xml = akn.render(new Rule11Composer().compose(paper));
  * }</pre>
  */
@@ -105,7 +105,7 @@ public final class AknRenderer implements Renderer {
   private static final MetaReference AUTHOR = new MetaReference("author");
 
   /** The elements that this renderer writes with inline content: white space inside them is part of the text, so none is added there. */
-  private static final Set<String> INLINE = Set.of("p", "num", "heading", "docTitle", "docProponent", "docDate", "ref");
+  private static final Set<String> INLINE = Set.of("p", "num", "heading", "docTitle", "docType", "courtType", "docProponent", "docDate", "docStatus", "signature", "ref");
 
   private static final MetaReference EXISTING_LAW = new MetaReference("existing-law");
   private static final MetaReference EXTENSION_OF_LAW = new MetaReference("extension-of-law");
