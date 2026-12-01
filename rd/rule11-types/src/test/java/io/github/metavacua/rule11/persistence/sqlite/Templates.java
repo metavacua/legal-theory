@@ -38,6 +38,7 @@ final class Templates {
     add("identification", "fact_id", "'U1-F3'", "what", "'a thing'", "why_likely", "'a reason'", "plan", "'a plan'", "source_ref", "NULL", "source_href", "NULL");
     setup("identification", "DELETE FROM identification WHERE fact_id = 'U1-F3'");   // the base identifies the contention already, and it is identified once
     add("supports_edge", "legal_id", "'U1-L2'", "fact_id", "'U1-F1'", "basis", "'PROPOSED'");
+    add("contention_reference", "paper_id", "'U1'", "from_id", "'U1-F1'", "to_id", "'U1-F3'");   // the base database has F2 and F3 naming F1
     add("denial", "id", "'N1-D1'", "paper_id", "'N1'", "denies", "'a denial'", "basis", "'WARRANTED_ON_EVIDENCE'");
     add("denial_evidence", "denial_id", "'U1-D2'", "evidence_id", "'EV-PF2'", "derivation", "NULL");
     add("denial_identification", "denial_id", "'U1-D1'", "what", "'a thing'");

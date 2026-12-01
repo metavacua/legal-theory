@@ -113,8 +113,10 @@ accepted in some case; the generic mutants by operator, and by the oracles that 
 
 `tools/db_check.py <document.xhtml> <data.sqlite> <paper id> [--subset [--topics a,b]]` re-derives what the document must say from the rows of the database that it was made from (the
 identity; every contention's text, verbatim; the warrants and their authorities; each item of evidence as the document writes it; which factual contentions are supported and
-which are identified; the numbers) and compares. `run.sh` runs it on the paper and, with `--subset`, on each selection; with `--topics` it also reads the table `fact_topic` and
-requires a selection to hold exactly the factual contentions that carry any of the topics, and the legal contentions that rely on one of them. It fails, naming the paragraphs, when a contention text
+which are identified; the numbers) and compares. `run.sh` runs it on the paper and, with `--subset`, on each selection; `--subset` also reads the table `contention_reference` (the numbers that the text of a contention names, as the preparer typed them) and fails,
+naming the two contentions, when a contention that the selection has names one that it has not. With `--topics` it also reads `fact_topic` and `supports_edge` and works the selection out again from the rows: the factual contentions that carry any of the topics and the legal contentions that
+rely on them, less, until none is left to leave out, every contention that names one that is not kept and every legal contention that relies on no kept factual contention (as `UnsignedPaper.restrictedTo` does, written again
+and not shared); the selection must hold exactly those. It fails, naming the paragraphs, when a contention text
 or an evidence description in the database is altered after the document was written. The denial tables are the one thing it does not read yet (the real paper has none).
 It needs a database, which the controls do not have, so the mutation harness does not run it: the hook is in `mutate.py` (read its docstring and `DEFERRED`): add the oracle to
 `ORACLES` in `structure_check.py`, give it a `run` like the others, and move the deferred mutations (changes of the record that no structural oracle can see) into the declared

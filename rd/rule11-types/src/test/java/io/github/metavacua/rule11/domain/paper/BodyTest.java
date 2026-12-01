@@ -169,6 +169,71 @@ class BodyTest {
     assertThrows(IllegalArgumentException.class, () -> body(List.of(), List.of(), new Denials.None(), List.of(Samples.link("L1", "F1"))));
   }
 
+  // ------------------------------------------------------------------------------------------------ the references between contentions
+
+  @Test
+  void aBodyWhoseContentionsNameEachOtherOfEveryKindIsBuiltAndHoldsTheReferencesAsASet() {
+    Set<Reference> references = Set.of(Samples.names(Samples.legalRef("L2"), Samples.legalRef("L1")), Samples.names(Samples.legalRef("L2"), Samples.factRef("F1")),
+        Samples.names(Samples.factRef("F2"), Samples.factRef("F1")), Samples.names(Samples.factRef("F2"), Samples.legalRef("L1")));
+    Body b = assertDoesNotThrow(() -> Samples.body(List.of(legal("L1", 1), legal("L2", 2)), List.of(fact("F1", 1), fact("F2", 2)), new Denials.None(), List.of(), references));
+    assertEquals(references, b.references());
+    assertEquals(Set.of(), body(List.of(legal("L1", 1)), List.of(), new Denials.None(), List.of()).references(), "a body whose contentions name no other has no references");
+  }
+
+  @Test
+  void aReferenceToALegalContentionThatThePaperDoesNotHaveIsRefused() {
+    IllegalArgumentException to = assertThrows(IllegalArgumentException.class,
+        () -> Samples.body(List.of(legal("L1", 1)), List.of(fact("F1", 1)), new Denials.None(), List.of(), Set.of(Samples.names(Samples.factRef("F1"), Samples.legalRef("L9")))));
+    assertTrue(to.getMessage().contains("a reference names the legal contention L9, which the paper does not have"), to.getMessage());
+    IllegalArgumentException from = assertThrows(IllegalArgumentException.class,
+        () -> Samples.body(List.of(legal("L1", 1)), List.of(fact("F1", 1)), new Denials.None(), List.of(), Set.of(Samples.names(Samples.legalRef("L9"), Samples.factRef("F1")))));
+    assertTrue(from.getMessage().contains("a reference names the legal contention L9, which the paper does not have"), from.getMessage());
+  }
+
+  @Test
+  void aReferenceToAFactualContentionThatThePaperDoesNotHaveIsRefused() {
+    IllegalArgumentException e = assertThrows(IllegalArgumentException.class,
+        () -> Samples.body(List.of(legal("L1", 1)), List.of(fact("F1", 1)), new Denials.None(), List.of(), Set.of(Samples.names(Samples.legalRef("L1"), Samples.factRef("F9")))));
+    assertTrue(e.getMessage().contains("a reference names the factual contention F9, which the paper does not have"), e.getMessage());
+  }
+
+  @Test
+  void aReferenceNamesAContentionOfTheKindThatItSaysAndNotAnotherThatHasTheSameId() {
+    // the id of a legal contention is not that of a factual one in the same body: a legal contention that is typed as a factual one is not the factual contention that the body has
+    IllegalArgumentException e = assertThrows(IllegalArgumentException.class,
+        () -> Samples.body(List.of(legal("L1", 1), legal("L2", 2)), List.of(fact("F1", 1)), new Denials.None(), List.of(), Set.of(Samples.names(Samples.factRef("F1"), Samples.factRef("L2")))));
+    assertTrue(e.getMessage().contains("a reference names the factual contention L2, which the paper does not have"), e.getMessage());
+    IllegalArgumentException denial = assertThrows(IllegalArgumentException.class,
+        () -> Samples.body(List.of(legal("L1", 1)), List.of(), new Denials.Some(List.of(denial("D1"))), List.of(), Set.of(Samples.names(Samples.legalRef("L1"), Samples.legalRef("D1")))));
+    assertTrue(denial.getMessage().contains("the legal contention D1"), "a denial is not a contention that a text names: " + denial.getMessage());
+  }
+
+  @Test
+  void aReferenceWhenThePaperHasNoContentionsAtAllIsRefused() {
+    assertThrows(IllegalArgumentException.class, () -> Samples.body(List.of(), List.of(), new Denials.None(), List.of(), Set.of(Samples.names(Samples.legalRef("L2"), Samples.legalRef("L1")))));
+  }
+
+  @Test
+  void theReferencesAreCopiedSoTheBodyDoesNotFollowTheSetItWasGiven() {
+    Set<Reference> given = new java.util.HashSet<>(Set.of(Samples.names(Samples.legalRef("L2"), Samples.legalRef("L1"))));
+    Body b = Samples.body(List.of(legal("L1", 1), legal("L2", 2)), List.of(), new Denials.None(), List.of(), given);
+    given.clear();
+    assertEquals(1, b.references().size());
+    assertThrows(UnsupportedOperationException.class, () -> b.references().clear());
+    assertThrows(NullPointerException.class, () -> Samples.body(List.of(), List.of(), new Denials.None(), List.of(), (Set<Reference>) null));
+  }
+
+  @Test
+  void theReferencesAreAPartOfWhatABodyIsAndTheirOrderIsNot() {
+    Reference first = Samples.names(Samples.legalRef("L2"), Samples.legalRef("L1"));
+    Reference second = Samples.names(Samples.factRef("F2"), Samples.factRef("F1"));
+    Body a = Samples.body(List.of(legal("L1", 1), legal("L2", 2)), List.of(fact("F1", 1), fact("F2", 2)), new Denials.None(), List.of(), Set.of(first, second));
+    Body b = Samples.body(List.of(legal("L1", 1), legal("L2", 2)), List.of(fact("F1", 1), fact("F2", 2)), new Denials.None(), List.of(), new java.util.LinkedHashSet<>(List.of(second, first)));
+    assertEquals(a, b);
+    assertEquals(a.hashCode(), b.hashCode());
+    assertNotEquals(a, Samples.body(List.of(legal("L1", 1), legal("L2", 2)), List.of(fact("F1", 1), fact("F2", 2)), new Denials.None(), List.of(), Set.of(first)));
+  }
+
   @Test
   void denialsThatAreNotListedAreNotCheckedForIds() {
     assertDoesNotThrow(() -> body(List.of(), List.of(), new Denials.None(), List.of()));
@@ -194,10 +259,10 @@ class BodyTest {
     Body without = body(List.of(), List.of(), new Denials.None(), List.of());
     assertEquals(Optional.empty(), without.inquiry());
     Body with = new Body(without.purpose(), without.legal(), without.facts(), without.denials(), without.links(), without.verification(),
-        Optional.of(Samples.s("The signer read the record and asked the witness (a placeholder).")));
+        Optional.of(Samples.s("The signer read the record and asked the witness (a placeholder).")), without.references());
     assertEquals(Optional.of(Samples.s("The signer read the record and asked the witness (a placeholder).")), with.inquiry());
     assertNotEquals(without, with, "the account is part of what a body is");
-    assertThrows(NullPointerException.class, () -> new Body(without.purpose(), without.legal(), without.facts(), without.denials(), without.links(), without.verification(), null));
+    assertThrows(NullPointerException.class, () -> new Body(without.purpose(), without.legal(), without.facts(), without.denials(), without.links(), without.verification(), null, without.references()));
     assertThrows(IllegalArgumentException.class, () -> Samples.s("   "), "an account that says nothing is not an account: the statement refuses it");
   }
 

@@ -20,7 +20,11 @@ import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
 import io.github.metavacua.rule11.domain.TestRegimes;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
+import io.github.metavacua.rule11.domain.legal.ContentionId;
+import io.github.metavacua.rule11.domain.factual.FactId;
+import io.github.metavacua.rule11.domain.paper.ContentionRef;
 import io.github.metavacua.rule11.domain.paper.Paper;
+import io.github.metavacua.rule11.domain.paper.Reference;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
@@ -320,6 +324,51 @@ class RowsToPaperTest {
   void aLinkToAContentionThatThePaperDoesNotHaveIsRefused() {
     refusedUnsigned(e -> change(e.edges, 0, r -> with(r, "factId", "RA-F9")), "RA-F9");
     refusedUnsigned(e -> change(e.edges, 0, r -> with(r, "legalId", "RA-L9")), "RA-L9");
+  }
+
+  // ------------------------------------------------------------------------------------------------ the references between contentions
+
+  private static Reference named(ContentionRef from, ContentionRef to) {
+    return new Reference(from, to);
+  }
+
+  @Test
+  void theReferenceRowsOfAPaperAreTheReferencesBetweenItsContentionsAndTheContentionsSayWhichKindEachEndIs() {
+    RowsEdit edit = unsigned();
+    assertEquals(List.of(List.of("RA-F2", "RA-F1"), List.of("RA-F3", "RA-F1")), edit.references.stream().map(r -> List.of(r.fromId(), r.toId())).toList());
+    edit.references.add(new ReferenceRow("RA", "RA-L2", "RA-L1"));    // a legal contention names a legal one
+    edit.references.add(new ReferenceRow("RA", "RA-L1", "RA-F3"));    // a legal contention names a factual one
+    edit.references.add(new ReferenceRow("RA", "RA-F1", "RA-L2"));    // a factual contention names a legal one
+    Set<Reference> loaded = toPaper.paper(edit.rows()).body().references();
+    assertEquals(Set.of(named(new ContentionRef.Factual(new FactId("RA-F2")), new ContentionRef.Factual(new FactId("RA-F1"))),
+        named(new ContentionRef.Factual(new FactId("RA-F3")), new ContentionRef.Factual(new FactId("RA-F1"))),
+        named(new ContentionRef.Legal(new ContentionId("RA-L2")), new ContentionRef.Legal(new ContentionId("RA-L1"))),
+        named(new ContentionRef.Legal(new ContentionId("RA-L1")), new ContentionRef.Factual(new FactId("RA-F3"))),
+        named(new ContentionRef.Factual(new FactId("RA-F1")), new ContentionRef.Legal(new ContentionId("RA-L2")))), loaded);
+  }
+
+  @Test
+  void aPaperWhoseRowsHaveNoReferenceHasNone() {
+    RowsEdit edit = unsigned();
+    edit.references.clear();
+    assertEquals(Set.of(), toPaper.paper(edit.rows()).body().references());
+  }
+
+  @Test
+  void aReferenceToAContentionThatThePaperDoesNotHaveIsRefused() {
+    refusedUnsigned(e -> change(e.references, 0, r -> with(r, "toId", "RA-F9")), "RA-F9");
+    refusedUnsigned(e -> change(e.references, 0, r -> with(r, "fromId", "RA-L9")), "RA-L9");
+    refusedUnsigned(e -> change(e.references, 0, r -> with(r, "toId", "RA-D1")), "the contention 'RA-D1', which the paper does not have");   // the id of a denial: it is not a contention
+  }
+
+  @Test
+  void aContentionThatNamesItselfIsRefusedNotLoadedWithoutIt() {
+    refusedUnsigned(e -> change(e.references, 0, r -> with(r, "toId", r.fromId())), "a contention does not name itself");
+  }
+
+  @Test
+  void aReferenceThatIsInTheRowsTwiceIsRefusedNotMerged() {
+    refusedUnsigned(e -> e.references.add(e.references.get(0)), "twice");
   }
 
   // ------------------------------------------------------------------------------------------------ the constructors of the model

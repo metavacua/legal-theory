@@ -5,11 +5,13 @@ import java.time.format.DateTimeParseException;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
+import java.util.Set;
 import java.util.function.Function;
 import java.util.function.Supplier;
 import java.util.stream.Collectors;
@@ -41,6 +43,7 @@ import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
 import io.github.metavacua.rule11.domain.legal.Warrant;
 import io.github.metavacua.rule11.domain.paper.Body;
+import io.github.metavacua.rule11.domain.paper.ContentionRef;
 import io.github.metavacua.rule11.domain.paper.PaperContent;
 import io.github.metavacua.rule11.domain.paper.Court;
 import io.github.metavacua.rule11.domain.paper.Header;
@@ -48,6 +51,7 @@ import io.github.metavacua.rule11.domain.paper.LinkBasis;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.PurposeStatement;
+import io.github.metavacua.rule11.domain.paper.Reference;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.SupportsLink;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
@@ -176,7 +180,7 @@ public final class RowsToPaper {
       Header header = new Header(new PaperId(p.id()), enumOf(PaperCategory.class, "paper.category", p.category()), statement("paper.title", p.title()),
           p.court().map(Court::new), statement("paper.matter", p.matter()), statement("paper.proponent", p.proponent()), date("paper.doc_date", p.docDate()));
       Body body = new Body(new PurposeStatement(statement("paper.purpose_text", p.purposeText())), legal(), facts(), denials(), links(), verification(),
-          optionalStatement("paper.inquiry_text", p.inquiryText()));
+          optionalStatement("paper.inquiry_text", p.inquiryText()), references());
       PaperContent<Regime> content = new PaperContent<>(regime, header, body);
       return switch (p.state()) {
         case "UNSIGNED" -> {
@@ -327,6 +331,28 @@ public final class RowsToPaper {
         out.add(at("link " + e.legalId() + " -> " + e.factId(),
             () -> new SupportsLink(new ContentionId(e.legalId()), new FactId(e.factId()), enumOf(LinkBasis.class, "supports_edge.basis", e.basis()))));
       return out;
+    }
+
+    /**
+     * The references of the paper. A row has the ids of the two contentions, and an id names one thing in a paper, so the contentions of the paper say which kind each end is: a
+     * row whose id is not the id of a legal or a factual contention of the paper is refused.
+     */
+    private Set<Reference> references() {
+      Map<String, ContentionRef> contentions = new HashMap<>();
+      for (LegalContentionRow r : rows.legal()) contentions.put(r.id(), new ContentionRef.Legal(new ContentionId(r.id())));
+      for (FactualContentionRow r : rows.facts()) contentions.put(r.id(), new ContentionRef.Factual(new FactId(r.id())));
+      Set<Reference> out = new HashSet<>();
+      for (ReferenceRow r : rows.references()) {
+        Reference reference = at("reference " + r.fromId() + " -> " + r.toId(), () -> new Reference(named(contentions, r.fromId()), named(contentions, r.toId())));
+        if (!out.add(reference)) throw corrupt("the store names " + r.fromId() + " -> " + r.toId() + " twice, and a reference is typed once");
+      }
+      return out;
+    }
+
+    private ContentionRef named(Map<String, ContentionRef> contentions, String id) {
+      ContentionRef contention = contentions.get(id);
+      if (contention == null) throw corrupt("it names the contention '" + id + "', which the paper does not have");
+      return contention;
     }
 
     // ---- (b)(4)

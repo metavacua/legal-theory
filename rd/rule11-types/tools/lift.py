@@ -10,10 +10,12 @@ What is TYPING DECISIONS written below (the annotation tables), each checked aga
 evidence items a paragraph's 'Source:' sentence names and their kinds; their descriptions, which are the
 author's own words for them, with no gloss; their dates and digests, which are the author's (every URL,
 digest, date and phrase must occur in the source); the authorities named in the text, which the preparer
-attaches to a warrant (the report says so); the split of one warrant sentence into two warrants. Links from
+attaches to a warrant (the report says so); the split of one warrant sentence into two warrants; and which
+contention each number that the text of a contention names ("for the reasons in contention 1") is, a legal one
+or a factual one (REFERENCES: the report lists each with the words it comes from). Links from
 a legal contention to the facts it relies on are of two kinds: SHARED_SOURCE (the two paragraphs cite the
 same evidence target: mechanical) and PROPOSED (written by the preparer, flagged, awaiting the author's
-confirmation).
+confirmation). A number in a text that REFERENCES does not list is not a reference that the model or any check knows.
 Nothing in the source is paraphrased: every contention text is a verbatim substring of the source.
 """
 import base64
@@ -141,6 +143,29 @@ PROPOSED_EDGES = {
     "rule11b2_para_6": ["rule11b3_para_9", "rule11b3_para_11"],
 }
 
+# references between contentions: the text of a contention names another contention of the paper by its number. THIS IS THE PREPARER'S TYPING, not the author's: the author writes the numbers
+# in prose ("for the reasons in contention 1"), and the preparer says which kind of contention each number names (the first of these names the legal contention that is numbered 1, the last
+# the factual contentions that are numbered 4 and 6) and lists each with the words it comes from, which the lift checks are in the paragraph and name the numbers that are typed; the
+# report prints them. The model holds them as data: a selection of the paper leaves out a contention that names one that the selection does not have. A number in a text that is not
+# listed here is not a reference that the model or any check knows.
+# (the paragraph whose words they are, the kind of the contentions that they name, their numbers, the words)
+REFERENCES = [
+    ("rule11b2_para_2", "legal", [1], "for the reasons in contention 1"),
+    ("rule11b2_para_6", "legal", [1, 2, 3, 4, 5], "the warrants of contentions 1 to 5"),
+    ("rule11b3_para_5", "factual", [4], "as in contention 4"),
+    ("rule11b3_para_9", "factual", [4, 6], "in contentions 4 and 6"),
+]
+CONTENTION_TABLE = {"legal": "legal_contention", "factual": "factual_contention"}
+
+
+def numbers_named(words):
+    """The numbers that some words name: '1', '4 and 6', '1 to 5' (a range names each number from the first to the last)."""
+    named = []
+    for first, last in re.findall(r"(\d+)(?: to (\d+))?", words):
+        named += range(int(first), int(last or first) + 1)
+    return named
+
+
 # ---------------------------------------------------------------------------------------------
 # Mechanical extraction
 # ---------------------------------------------------------------------------------------------
@@ -253,6 +278,17 @@ for n in range(1, 12):
         assert "specifically identified as likely to have evidentiary support" in text, f"{eid}: the contention does not say that it is specifically identified"
         con.execute("INSERT INTO identification (fact_id, source_ref, source_href) VALUES (?, ?, ?)", (eid, srcref, srchref))
 
+# references between contentions: the preparer's typing (REFERENCES), each checked against the words of the paragraph it is in
+for frm, kind, numbers, words in REFERENCES:
+    need(words)
+    assert words in flat(paras[frm].xpath("a:content/a:p", namespaces=NS)[0]), f"{frm}: the words {words!r} are not in the paragraph"
+    assert numbers_named(words) == numbers, f"{frm}: the numbers typed, {numbers}, are not the numbers that the words {words!r} name"
+    for n in numbers:
+        named = con.execute(f"SELECT id FROM {CONTENTION_TABLE[kind]} WHERE paper_id = 'P1' AND seq = ?", (n,)).fetchone()
+        assert named, f"{frm}: no {kind} contention is numbered {n}"
+        con.execute("INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('P1', ?, ?)", (frm, named[0]))
+        report.append(f"{frm}: PREPARER'S TYPING, not the author's: it names the {kind} contention {n} ({named[0]}), in the words {words!r}")
+
 # edges: shared sources (mechanical) and proposals (flagged)
 def targets(par):
     return {(r.get("href"), flat(r)) for r in par.xpath(".//a:ref", namespaces=NS) if not r.get("href").startswith(("http", "ni:", "../"))}
@@ -280,7 +316,7 @@ for (eid, text) in con.execute("SELECT id, text FROM legal_contention UNION ALL 
     assert text in orig_texts[eid], f"{eid}: lifted text is not a verbatim prefix of the source paragraph"
 n_violations = con.execute("SELECT count(*) FROM v_violation").fetchone()[0]
 print("lifted:", {t: con.execute(f"SELECT count(*) FROM {t}").fetchone()[0] for t in
-      ("paper", "legal_contention", "warrant", "authority", "factual_contention", "fact_topic", "evidence", "fact_evidence", "identification", "supports_edge")})
+      ("paper", "legal_contention", "warrant", "authority", "factual_contention", "fact_topic", "evidence", "fact_evidence", "identification", "supports_edge", "contention_reference")})
 print("edges by basis:", dict(con.execute("SELECT basis, count(*) FROM supports_edge GROUP BY basis").fetchall()))
 print("evidence held in the repository:", dict(con.execute("SELECT held_in_repository, count(*) FROM evidence GROUP BY 1").fetchall()))
 print("structural violations in the lifted data (v_violation):", n_violations)

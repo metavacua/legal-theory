@@ -131,6 +131,14 @@ A test reads the dependencies of every class from the bytecode, with the JDK's `
   that a CHECK of each table of the database repeats, which a test compares with it), and neither a contention nor a denial has the id of the paper, which is the id of the document: a paper that broke this would be built, stored and loaded, and have no document.
   A paper id is not one of the structure's either. A factual contention may carry topics, by which a selection of the paper (an essay on demand) is made, and `Body.factsOnTopics` is a
   function of the model, so a copy of a paper selects what the paper did.
+* The text of a contention may name another by its number ("for the reasons in contention 1"). That is data that the preparer types, and the body holds it as `references`, a set of `Reference(from, to)`, each end a `ContentionRef`, which is a `Legal(ContentionId)` or a
+  `Factual(FactId)`: a number in a text names a legal contention or a factual one, and the type says which. The references belong to the body and not to either contention, because a reference from a legal contention to a factual one in the record of the
+  legal contention would make `domain.legal` and `domain.factual` depend on each other. The body refuses a reference to a contention that the paper does not have, and a `Reference` refuses a contention that names itself. The model does not read the text of a contention for a
+  number (no text is parsed to recover structure), so a number that nobody typed is not a reference. What the references decide is what a selection contains: `UnsignedPaper.restrictedTo` keeps the largest set of the contentions asked for, and of those that rely on them, that names
+  nothing outside itself, so a selection does not send its reader to a contention that the paper in front of them lacks (a contention that was asked for can be left out, and a legal contention that is left with no kept factual contention to rely on goes too; a test compares the
+  result with the largest such set found by trying every set). The database holds them in `contention_reference`, the ids of the two contentions (an id names one thing in a paper, so the contentions say their own kinds): a CHECK says that a contention does not name itself,
+  triggers say that both ends are contentions of the paper that the row is for, and the view `v_dangling_reference` reports a row whose end has gone. `tools/db_check.py` reads the table, checks that no contention that a selection has names one that it has not, and derives
+  the selection again from the rows when it is given the topics.
 * `Header.court` is an `Optional<Court>`: presenting a paper to a court is an act that a paper may not have been through, and a paper may be for another body. A paper that names no court says nothing of one: the column is NULL, the
   document has no sentence about it, and no placeholder text stands for it. The identity block says what the paper is in the rule's own words after the rule's own label ("The paper: other paper."), the court if there is one
   ("The court: ..."), and, in the author's words, who presents the paper, when and in what matter; only the first two have words of the rule.
@@ -209,4 +217,5 @@ A test reads the dependencies of every class from the bytecode, with the JDK's `
 * The mode of a nonfrivolous argument is typed (four modes), but the document shows the author's own statement of the argument, which names it.
 * California section 128.7 is present only as a regime whose wording is not loaded: no primary text of it was read, so no document can be composed from it, and the compiler says so. Its values (twenty-one days,
   "primarily", five excluded categories) are not read from the statute, whose text is not in the repository, and no claim is made that they are right; the regime that both Rule 11 and section 128.7 bind inherits that caveat.
-* The links between a legal and a factual contention (`SupportsLink`) decide what a selection contains and assert nothing in a document.
+* The links between a legal and a factual contention (`SupportsLink`) and the references between contentions (`Reference`) decide what a selection contains and assert nothing in a document. The references are only the ones that the preparer typed: a number in the text
+  of a contention that nobody typed is not checked.

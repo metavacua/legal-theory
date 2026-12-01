@@ -12,7 +12,7 @@ It does not judge a paper, score it, or predict how any body would decide. It ho
 | File | What it is |
 |---|---|
 | `generated/certification.md` | The repository's Rule 11(b) certification, read from the database and written by the typed objects: identity, subdivision (a) (unsigned), then (b): the lead-in of the rule, and (b)(1) to (b)(4). Also `.xhtml` and `.akn.xml`. |
-| `generated/certification-on-the-record.*`, `generated/certification-on-the-restraint-and-disclosure.*` | The same paper restricted to the factual contentions of a topic and the legal contentions that rely on them: essays on demand. |
+| `generated/certification-on-the-record.*`, `generated/certification-on-the-restraint-and-disclosure.*` | The same paper restricted to the factual contentions of a topic and the legal contentions that rely on them, without any contention that names one that the selection lacks: essays on demand. |
 | `generated/fixtures/` | Six control papers with placeholder data, unsigned and signed, in Markdown, XHTML and Akoma Ntoso, to show the two states and every kind of part. |
 | `generated/checks.txt` | The output of every independent check of what was written, complete: nothing is cut to its first or its last line. |
 | `mapping.md` | The enumerated mapping of Rule 11 to Java interfaces, classes, records, enums and constants, generated from the annotations of the compiled classes. |
@@ -90,7 +90,7 @@ The tests that run `python3`, `xmllint` or jing fail, with a message that names 
 ## What is deliberately not modelled
 
 Nothing here judges, scores or predicts a decision, and nothing depends on whether any body would accept the product. Whether an authority is good law, whether a cited source says what is claimed, whether an inquiry was reasonable,
-is for a reader. The mode of a nonfrivolous argument is typed, but the document shows the author's own statement of the argument. The links between a legal and a factual contention decide what a selection contains and assert nothing in a paper.
+is for a reader. The mode of a nonfrivolous argument is typed, but the document shows the author's own statement of the argument. The links between a legal and a factual contention, and the references that the preparer typed between contentions (the numbers that the text of one names), decide what a selection contains and assert nothing in a paper.
 
 ## Limits
 
@@ -99,6 +99,15 @@ is for a reader. The mode of a nonfrivolous argument is typed, but the document 
 * One matter, one paper: the typing of the repository's existing certification. Typing decisions are listed in `tools/lift.py`; the links from a legal contention to the facts it relies on are either shared-source (mechanical) or proposed.
 * The paper has no denials, so the denial tables are tested but not exercised by the real data, and `tools/db_check.py` does not yet compare them.
 * A selection is another paper with the same contention ids; it can be written, but it cannot be stored beside the paper it was made from, because the store keys a contention by its id.
+* The paragraph of a contention may name another by its number ("for the reasons in contention 1", "the warrants of contentions 1 to 5", "in contentions 4 and 6", and, in the source sentence of the fifth factual contention, "as in contention 4"). The model
+  holds only the references that the preparer typed in `tools/lift.py`, nine in all (the second legal contention names the first, the sixth names the first five, the fifth factual contention names the fourth, the ninth names the fourth and the sixth), and the report
+  of the lift lists each with the words that it comes from. Nothing reads the text of a contention for a number, so a number in free text that the preparer did not type is not a reference that the model or any check knows: a contention added to the data that names
+  another by its number is not checked until someone types the reference, and a phrase that names no number ("the archive as above") is not one either. A number that names something that is not a contention of the paper ("finding 4", "position 6", "page 13") is not a reference.
+* A selection keeps the numbers of its paper (the selection of the record opens (b)(2) at "5." and (b)(3) at "4."), and leaves out every contention that names one that the selection does not keep, and then every contention that names one of those, and so on
+  (`UnsignedPaper.restrictedTo` says exactly what it keeps), so that no text of a selection sends a reader to a contention that is not there, as far as the references go that the preparer typed. A factual contention that was asked for can be left out the same way, and a
+  selection can have none. This changed one of the two selections that `run.sh` writes: the selection of the restraint and its disclosure no longer has the sixth legal contention, which names the first five and the selection has four of them, so it has legal
+  contentions 1 to 4 and factual contentions 1, 2, 3 and 11. Factual contention 11, which the sixth legal contention also relied on, is still there, and the fourth legal contention relies on it. The selection of the record keeps what it kept (legal contention 5 and
+  factual contentions 4, 5 and 6): the fifth factual contention names the fourth, and the selection has both.
 * The second regime (California Code of Civil Procedure section 128.7) is present only as a regime whose wording is not loaded: no primary text of it was read, so no document can be composed from it, and the compiler says so.
   Its values (twenty-one days, "primarily", five excluded categories) are not read from the statute, whose text is not in this repository, and no claim is made that they are right; the regime that both Rule 11 and section 128.7
   bind, which is there to show that several regimes may bind one paper, inherits that.

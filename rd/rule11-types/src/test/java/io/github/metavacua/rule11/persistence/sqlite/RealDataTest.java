@@ -3,6 +3,7 @@ package io.github.metavacua.rule11.persistence.sqlite;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.junit.jupiter.api.Assertions.fail;
 import static org.junit.jupiter.api.Assumptions.assumeTrue;
 
 import java.io.IOException;
@@ -13,6 +14,8 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
+import java.util.stream.Collectors;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
@@ -20,8 +23,11 @@ import org.junit.jupiter.api.io.TempDir;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
+import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
+import io.github.metavacua.rule11.domain.paper.Body;
+import io.github.metavacua.rule11.domain.paper.ContentionRef;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
@@ -30,6 +36,7 @@ import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
 import io.github.metavacua.rule11.persistence.row.PaperToRows;
 import io.github.metavacua.rule11.persistence.row.RegimeRows;
+import io.github.metavacua.rule11.shared.Statement;
 
 /**
  * The repository's own certification, as {@code tools/lift.py} loads it into the schema: paper P1. The file {@code data.sqlite} is made by running that tool and
@@ -118,6 +125,65 @@ class RealDataTest {
       assertTrue(identified.source().isPresent(), "the author says where the identification of contention " + (i + 1) + " is made");
     }
     assertEquals(14, store.count("SELECT count(*) FROM supports_edge"));
+    assertEquals(9, store.count("SELECT count(*) FROM contention_reference"));
+  }
+
+  private static String kindOf(ContentionRef contention) {
+    return switch (contention) {
+      case ContentionRef.Legal legal -> "legal";
+      case ContentionRef.Factual fact -> "factual";
+    };
+  }
+
+  private static int numberOf(Paper<? extends Regime> paper, ContentionRef contention) {
+    return switch (contention) {
+      case ContentionRef.Legal legal -> paper.body().legal().stream().filter(c -> c.id().equals(legal.id())).findFirst().orElseThrow().number();
+      case ContentionRef.Factual fact -> paper.body().facts().stream().filter(f -> f.id().equals(fact.id())).findFirst().orElseThrow().number();
+    };
+  }
+
+  /**
+   * The references that the preparer typed in {@code tools/lift.py} are the numbers that the text of a contention names: the second legal contention names the first
+   * ("for the reasons in contention 1"), the sixth names the first five ("the warrants of contentions 1 to 5"), the fifth factual contention names the fourth ("as in
+   * contention 4") and the ninth names the fourth and the sixth ("in contentions 4 and 6").
+   */
+  @Test
+  void theReferencesThatThePreparerTypedAreInThePaperAndTheNumbersAreTheOnesTheTextsName() throws IOException, SQLException {
+    TestStore store = copyOfTheLiftedData();
+    Paper<? extends Regime> paper = store.repository().find(new PaperId("P1")).orElseThrow();
+    List<String> named = paper.body().references().stream()
+        .map(r -> kindOf(r.from()) + " " + numberOf(paper, r.from()) + " names " + kindOf(r.to()) + " " + numberOf(paper, r.to())).sorted().toList();
+    assertEquals(List.of("factual 5 names factual 4", "factual 9 names factual 4", "factual 9 names factual 6", "legal 2 names legal 1", "legal 6 names legal 1", "legal 6 names legal 2",
+        "legal 6 names legal 3", "legal 6 names legal 4", "legal 6 names legal 5"), named);
+  }
+
+  /**
+   * The selection of the restraint and its disclosure, as {@code run.sh} writes it, no longer has the sixth legal contention: it names the first five, and the selection has
+   * four of them. The eleventh factual contention, which the sixth legal contention relied on, stays in the selection, with the fourth legal contention, which relies on it as well,
+   * and without the link from the sixth. The control is the same paper without the references, which keeps the sixth legal contention, so that the references are what leave it
+   * out and nothing else is.
+   */
+  @Test
+  void theSelectionOfTheRestraintAndItsDisclosureLosesTheSixthLegalContentionAndKeepsTheEleventhFact() throws IOException, SQLException {
+    TestStore store = copyOfTheLiftedData();
+    Paper<? extends Regime> found = store.repository().find(new PaperId("P1")).orElseThrow();
+    UnsignedPaper<? extends Regime> paper = found instanceof UnsignedPaper<? extends Regime> unsigned ? unsigned : fail("the paper P1 is unsigned");
+    Set<FactId> asked = paper.body().factsOnTopics(Set.of("restraint", "disclosure"));
+    assertEquals(Set.of("rule11b3_para_1", "rule11b3_para_2", "rule11b3_para_3", "rule11b3_para_11"), asked.stream().map(FactId::value).collect(Collectors.toSet()));
+
+    UnsignedPaper<? extends Regime> selection = paper.restrictedTo(new PaperId("P1-sel"), Statement.of("A selection (a placeholder)"), asked);
+    assertEquals(List.of("rule11b2_para_1", "rule11b2_para_2", "rule11b2_para_3", "rule11b2_para_4"), selection.body().legal().stream().map(c -> c.id().value()).toList());
+    assertEquals(List.of("rule11b3_para_1", "rule11b3_para_2", "rule11b3_para_3", "rule11b3_para_11"), selection.body().facts().stream().map(f -> f.id().value()).toList());
+    assertEquals(List.of("rule11b2_para_4"), selection.body().links().stream().filter(l -> l.fact().value().equals("rule11b3_para_11")).map(l -> l.legal().value()).toList(),
+        "the sixth legal contention is gone with its link to the eleventh fact, and the fourth still relies on it");
+    assertEquals(List.of("rule11b2_para_2 -> rule11b2_para_1"), selection.body().references().stream().map(r -> r.from().id() + " -> " + r.to().id()).toList());
+
+    Body body = paper.body();
+    UnsignedPaper<? extends Regime> control = UnsignedPaper.draft(paper.regime(), paper.header(),
+        new Body(body.purpose(), body.legal(), body.facts(), body.denials(), body.links(), body.verification(), body.inquiry(), Set.of()))
+        .restrictedTo(new PaperId("P1-ctl"), Statement.of("The control (a placeholder)"), asked);
+    assertEquals(List.of("rule11b2_para_1", "rule11b2_para_2", "rule11b2_para_3", "rule11b2_para_4", "rule11b2_para_6"), control.body().legal().stream().map(c -> c.id().value()).toList());
+    assertEquals(List.of("rule11b2_para_4", "rule11b2_para_6"), control.body().links().stream().filter(l -> l.fact().value().equals("rule11b3_para_11")).map(l -> l.legal().value()).toList());
   }
 
   @Test

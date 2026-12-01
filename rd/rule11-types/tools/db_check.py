@@ -9,8 +9,10 @@ rule (the structure checks do), and it does not judge anything.
 
 Full mode (the default): the document is the paper in the database. Every row is present, in order; the identity is the paper's.
 Subset mode (--subset): the document is a selection made from the paper: every paragraph must exist in the database and be correct, in order, but
-paragraphs may be missing, and the title may differ. With --topics a,b the selection is checked against the topics that the database holds (fact_topic) as well:
-its factual contentions are exactly those that carry any of the topics, and its legal contentions are exactly those that rely on one of them (supports_edge).
+paragraphs may be missing, and the title may differ; and no contention that the selection has may name one that it has not (contention_reference: the numbers that the text of a contention
+names, as the preparer typed them). With --topics a,b the selection is checked against the topics that the database holds (fact_topic) as well: its factual contentions are those that carry
+any of the topics, and its legal contentions are those that rely on one of them (supports_edge), less every contention that names one that is not kept and every legal contention that relies on
+no factual contention that is kept, again and again until none is left to leave out.
 
 Exit status 0 if the document is what the database says, 1 otherwise; the violations are printed, one per line.
 """
@@ -127,6 +129,10 @@ class Db:
         """The means by which the items of evidence of a contention yield what it states, as the author wrote them: one for each link that has one, in the order of the links."""
         return self.q("SELECT evidence_id, derivation FROM fact_evidence WHERE fact_id = ? AND derivation IS NOT NULL ORDER BY rowid", fid)
 
+    def references(self):
+        """The references that the preparer typed between the contentions of the paper: (the id of the contention whose text names, the id of the one it names), in the order of the rows."""
+        return [(r["from_id"], r["to_id"]) for r in self.q("SELECT from_id, to_id FROM contention_reference WHERE paper_id = ? ORDER BY rowid", self.pid)]
+
     def identification(self, fid):
         """The one row of the specific identification of a factual contention, or None: a contention has evidentiary support or is identified."""
         return self.c.execute("SELECT * FROM identification WHERE fact_id = ?", (fid,)).fetchone()
@@ -175,6 +181,25 @@ def expected_fact(db, f):
         if row["source_ref"] is not None:
             sentences.append(("IdentifiedAtSentence", [("datum", f"{fid}/source", capitalised(row["source_ref"]), row["source_href"])]))
     return "IdentifiedParagraph", f"{f['seq']}.", sentences
+
+
+# ---------------------------------------------------------------------------------------------- the selection
+
+def selection(db, topics):
+    """The factual and the legal contentions that a selection of the paper by these topics keeps, from the rows alone: the factual contentions that carry a topic, and the legal contentions that rely on
+    them; then, until no more go, the contentions that name one that is not kept, and the legal contentions that rely on no factual contention that is kept."""
+    marks = ",".join("?" * len(topics))
+    facts = {r[0] for r in db.q(f"SELECT t.fact_id FROM fact_topic t JOIN factual_contention f ON f.id = t.fact_id WHERE f.paper_id = ? AND t.topic IN ({marks})", db.pid, *topics)}
+    edges = db.q("SELECT e.legal_id, e.fact_id FROM supports_edge e JOIN legal_contention l ON l.id = e.legal_id WHERE l.paper_id = ?", db.pid)
+    legal = {l for l, f in edges if f in facts}
+    kept = facts | legal
+    references = db.references()
+    while True:
+        out = {frm for frm, to in references if frm in kept and to not in kept}
+        out |= (legal & kept) - {l for l, f in edges if f in kept}
+        if not out:
+            return sorted(kept & facts), sorted(kept & legal)
+        kept -= out
 
 
 # ---------------------------------------------------------------------------------------------- comparison
@@ -271,16 +296,18 @@ def check(doc_path, db_path, paper_id, subset, topics=()):
     if not subset:
         compare(problems, "(b)(3) the paragraphs are the factual contentions of the paper", sorted(present), sorted(facts))
 
-    # --- the selection: the contentions that carry the topics, and the legal contentions that rely on them
+    # --- the references: a contention that the selection has names only contentions that it has
+    if subset:
+        kept = {x.get("data-id") for x in doc.paragraphs_in("b_2")} | set(present)
+        for frm, to in db.references():
+            if frm in kept and to not in kept:
+                problems.append(f"{frm} names {to}, which the selection does not have: its reader would be sent to a contention that the paper in front of them lacks")
+
+    # --- the selection: the contentions that carry the topics, and the legal contentions that rely on them, less those that name one that is left out
     if topics:
-        marks = ",".join("?" * len(topics))
-        wanted_facts = sorted({r[0] for r in db.q(
-            f"SELECT t.fact_id FROM fact_topic t JOIN factual_contention f ON f.id = t.fact_id WHERE f.paper_id = ? AND t.topic IN ({marks})", db.pid, *topics)})
-        compare(problems, "the factual contentions of the selection are those that carry the topics " + ", ".join(topics), sorted(present), wanted_facts)
-        wanted_legal = sorted({r[0] for r in db.q(
-            "SELECT e.legal_id FROM supports_edge e JOIN legal_contention l ON l.id = e.legal_id WHERE l.paper_id = ? AND e.fact_id IN "
-            f"(SELECT t.fact_id FROM fact_topic t WHERE t.topic IN ({marks}))", db.pid, *topics)})
-        compare(problems, "the legal contentions of the selection are those that rely on the contentions that carry the topics",
+        wanted_facts, wanted_legal = selection(db, topics)
+        compare(problems, "the factual contentions of the selection are those that carry the topics " + ", ".join(topics) + ", and name no contention that is left out", sorted(present), wanted_facts)
+        compare(problems, "the legal contentions of the selection are those that rely on the contentions that it keeps, and name no contention that is left out",
                 sorted(x.get("data-id") for x in doc.paragraphs_in("b_2")), wanted_legal)
 
     # --- (b)(4)

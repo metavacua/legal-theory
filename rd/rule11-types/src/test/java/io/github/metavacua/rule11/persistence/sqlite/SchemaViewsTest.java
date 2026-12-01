@@ -98,6 +98,12 @@ class SchemaViewsTest {
           "UPDATE paper SET verification = 'NOT_REQUIRED' WHERE id = 'U1'"),
       new Scenario("v_cross_paper_link", "a contention moves to another paper and its links now cross",
           "UPDATE legal_contention SET paper_id = 'S1', seq = 9 WHERE id = 'U1-L2'"),
+      new Scenario("v_dangling_reference", "a contention moves to another paper and a reference of its paper names it still",
+          "DELETE FROM supports_edge WHERE fact_id = 'U1-F3'",
+          "UPDATE factual_contention SET paper_id = 'S1', seq = 9 WHERE id = 'U1-F3'"),
+      new Scenario("v_dangling_reference", "a reference names a contention that its paper does not have, the trigger that refuses it being gone",
+          "DROP TRIGGER contention_reference_same_paper",
+          "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'U1-F9')"),
       new Scenario("v_id_in_two_kinds", "a factual contention has the id of a legal contention of its paper, the trigger that refuses it being gone",
           "DROP TRIGGER factual_contention_id_unique",
           "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'U1', 4, 'A fact with the id of a legal contention.')",
@@ -134,7 +140,10 @@ class SchemaViewsTest {
           "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-F1', 'N1', 1, 'CLAIM', NULL, 'A claim.')",
           "INSERT INTO warrant (legal_contention_id, kind, mode, argument) VALUES ('U1-F1', 'ARGUMENT', 'EXTEND', 'an argument')"),
       new Scenario("-", "a topic is written",
-          "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F3', 'a further topic')"));
+          "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F3', 'a further topic')"),
+      new Scenario("-", "a legal contention names a factual one, and a factual contention names a legal one",
+          "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-L2', 'U1-F1')",
+          "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'U1-L2')"));
 
   private static List<String> reporting(TestStore store) throws SQLException {
     return store.violatingViews();

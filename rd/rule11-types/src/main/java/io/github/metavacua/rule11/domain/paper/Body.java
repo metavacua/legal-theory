@@ -29,18 +29,22 @@ import io.github.metavacua.rule11.shared.StructureId;
  * What a paper represents to the court, under Rule 11(b): its purpose, its legal contentions, its factual contentions, its denials; and whether
  * it is verified. An identifier names one thing in a body, whether that thing is a legal contention, a factual contention or a denial (the document
  * has a node for each, and a node has one id), and it is not one that the structure of the document uses for a node of its own ({@link StructureId}); the numbers of the
- * contentions of one kind are distinct; and a link refers to contentions that the body has.
+ * contentions of one kind are distinct; and a link, and a reference, refers to contentions that the body has.
  *
- * @param inquiry the signer's own account of the inquiry that was made before the paper was presented, if the signer gives one: the certification is "formed
- *                after an inquiry reasonable under the circumstances". The model holds the account and does not weigh it; whether the inquiry was reasonable is for a reader
+ * @param links      which factual contentions each legal contention relies on: they decide what a selection of the paper contains, and assert nothing in a document
+ * @param inquiry    the signer's own account of the inquiry that was made before the paper was presented, if the signer gives one: the certification is "formed
+ *                   after an inquiry reasonable under the circumstances". The model holds the account and does not weigh it; whether the inquiry was reasonable is for a reader
+ * @param references the contentions that the text of a contention names by their numbers ("for the reasons in contention 1"), as the preparer of the paper typed them: a
+ *                   selection of the paper has no contention that names one that the selection lacks ({@link UnsignedPaper#restrictedTo}), and a document asserts nothing of them.
+ *                   A number in a text that nobody typed as a reference is not one: the model does not read the texts of the contentions
  */
 @Provision({B_1_PURPOSE, B_2_CONTENTIONS, B_3_CONTENTIONS, B_4_DENIALS, A_S3, B_LEAD_INQUIRY})
 public record Body(PurposeStatement purpose, List<LegalContention> legal, List<FactualContention> facts, Denials denials,
-                   List<SupportsLink> links, Verification verification, Optional<Statement> inquiry) {
+                   List<SupportsLink> links, Verification verification, Optional<Statement> inquiry, Set<Reference> references) {
 
-  /** A body whose signer gives no account of the inquiry. */
+  /** A body whose signer gives no account of the inquiry, and whose contentions name no other contention. */
   public Body(PurposeStatement purpose, List<LegalContention> legal, List<FactualContention> facts, Denials denials, List<SupportsLink> links, Verification verification) {
-    this(purpose, legal, facts, denials, links, verification, Optional.empty());
+    this(purpose, legal, facts, denials, links, verification, Optional.empty(), Set.of());
   }
 
   public Body {
@@ -54,6 +58,8 @@ public record Body(PurposeStatement purpose, List<LegalContention> legal, List<F
     links = List.copyOf(links);
     Objects.requireNonNull(verification, "verification");
     Objects.requireNonNull(inquiry, "inquiry");
+    Objects.requireNonNull(references, "references");
+    references = Set.copyOf(references);
 
     // the ids of the three kinds, as text: they are one namespace
     Set<String> legalIds = new HashSet<>();
@@ -81,6 +87,22 @@ public record Body(PurposeStatement purpose, List<LegalContention> legal, List<F
     for (SupportsLink l : links) {
       if (!legalIds.contains(l.legal().value())) throw new IllegalArgumentException("a link refers to the legal contention " + l.legal() + ", which the paper does not have");
       if (!factIds.contains(l.fact().value())) throw new IllegalArgumentException("a link refers to the factual contention " + l.fact() + ", which the paper does not have");
+    }
+    for (Reference r : references) {
+      named(r.from(), legalIds, factIds);
+      named(r.to(), legalIds, factIds);
+    }
+  }
+
+  /** Refuses a reference to a contention that the paper does not have, of the kind that the reference says it is. */
+  private static void named(ContentionRef contention, Set<String> legalIds, Set<String> factIds) {
+    switch (contention) {
+      case ContentionRef.Legal legal -> {
+        if (!legalIds.contains(legal.id().value())) throw new IllegalArgumentException("a reference names the legal contention " + legal.id() + ", which the paper does not have");
+      }
+      case ContentionRef.Factual fact -> {
+        if (!factIds.contains(fact.id().value())) throw new IllegalArgumentException("a reference names the factual contention " + fact.id() + ", which the paper does not have");
+      }
     }
   }
 

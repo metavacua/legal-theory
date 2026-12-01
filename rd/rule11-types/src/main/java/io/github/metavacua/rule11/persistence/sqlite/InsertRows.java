@@ -26,6 +26,7 @@ import io.github.metavacua.rule11.persistence.row.IdentificationRow;
 import io.github.metavacua.rule11.persistence.row.LegalContentionRow;
 import io.github.metavacua.rule11.persistence.row.PaperRow;
 import io.github.metavacua.rule11.persistence.row.PaperRows;
+import io.github.metavacua.rule11.persistence.row.ReferenceRow;
 import io.github.metavacua.rule11.persistence.row.RegimeExcludedCategoryRow;
 import io.github.metavacua.rule11.persistence.row.RegimeRow;
 import io.github.metavacua.rule11.persistence.row.RegimeRows;
@@ -74,6 +75,7 @@ final class InsertRows {
     factEvidence(rows.factEvidence());
     identifications(rows.identifications());
     edges(rows.edges());
+    references(rows.references());   // after the contentions that the rows name: the schema refuses a reference to a contention that the paper does not have
 
     denials(rows.denials());
     denialEvidence(rows.denialEvidence());
@@ -319,6 +321,17 @@ final class InsertRows {
         statement.setString(1, row.legalId());
         statement.setString(2, row.factId());
         statement.setString(3, row.basis());
+        statement.executeUpdate();
+      }
+    }
+  }
+
+  private void references(List<ReferenceRow> rows) throws SQLException {
+    try (PreparedStatement statement = connection.prepareStatement("INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES (?, ?, ?)")) {
+      for (ReferenceRow row : rows) {
+        statement.setString(1, row.paperId());
+        statement.setString(2, row.fromId());
+        statement.setString(3, row.toId());
         statement.executeUpdate();
       }
     }

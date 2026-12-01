@@ -251,6 +251,7 @@ class SchemaConstraintsTest {
       Defect.of("identification", "source_ref", "'  '"), Defect.of("identification", "source_href", "'evidence/x.md'"),   // a link with no label
       Defect.of("identification", "source_href", "'  '", "source_ref", "'a source'"),   // a link that says nothing, for a source that has a label
       Defect.of("supports_edge", "basis", "'HUNCH'"),
+      Defect.of("contention_reference", "to_id", "'U1-F1'"),                           // a contention that names itself
 
       Defect.of("denial", "id", "'a b'"), Defect.of("denial", "denies", BLANK), Defect.of("denial", "basis", "'GUESS'"),
       Defect.of("denial_evidence", "derivation", "'  '"),
@@ -303,6 +304,17 @@ class SchemaConstraintsTest {
         "INSERT INTO supports_edge (legal_id, fact_id, basis) VALUES ('U1-L2', 'S1-F1', 'PROPOSED')"));
     statementsFor.put("supports_edge_same_paper_update", List.of(
         "UPDATE supports_edge SET fact_id = 'S1-F2' WHERE legal_id = 'U1-L1' AND fact_id = 'U1-F1'"));
+    // a reference names contentions that its paper has, legal or factual, on insert and on update: one of another paper, and one that is nowhere
+    statementsFor.put("contention_reference_same_paper", List.of(
+        "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'S1-F1', 'U1-F3')",
+        "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'S1-L1')",
+        "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F9', 'U1-F3')",
+        "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'U1-L9')"));
+    statementsFor.put("contention_reference_same_paper_update", List.of(
+        "UPDATE contention_reference SET from_id = 'S1-F1' WHERE from_id = 'U1-F2'",
+        "UPDATE contention_reference SET to_id = 'S1-F1' WHERE from_id = 'U1-F2'",
+        "UPDATE contention_reference SET to_id = 'U1-F9' WHERE from_id = 'U1-F2'",
+        "UPDATE contention_reference SET paper_id = 'S1' WHERE from_id = 'U1-F2'"));
     // a contention has evidentiary support or is specifically so identified, not both: each table refuses the rows of a contention that the other has, on insert and on update
     statementsFor.put("identification_not_evidenced", List.of("INSERT INTO identification (fact_id) VALUES ('U1-F1')"));
     statementsFor.put("identification_not_evidenced_update", List.of("UPDATE identification SET fact_id = 'U1-F1' WHERE fact_id = 'U1-F3'"));
@@ -360,6 +372,12 @@ class SchemaConstraintsTest {
         () -> assertDoesNotThrow(() -> fresh().execute("UPDATE paper SET category = 'PLEADING' WHERE id = 'N1'")),
         () -> assertDoesNotThrow(() -> fresh().execute("UPDATE supports_edge SET fact_id = 'U1-F3' WHERE legal_id = 'U1-L1' AND fact_id = 'U1-F1'")),
         () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO supports_edge (legal_id, fact_id, basis) VALUES ('U1-L2', 'U1-F1', 'PROPOSED')")),
+        // a reference joins a legal and a factual contention, in either direction, and the same two as another reference does when it is the other way round
+        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-L2', 'U1-F1')")),
+        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'U1-L1')")),
+        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-L2', 'U1-L1')")),
+        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'U1-F2')")),
+        () -> assertDoesNotThrow(() -> fresh().execute("UPDATE contention_reference SET to_id = 'U1-L1' WHERE from_id = 'U1-F2'")),
         () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'S1', 9, 'x')")),
         () -> assertDoesNotThrow(() -> fresh().execute("DELETE FROM fact_evidence WHERE fact_id = 'U1-F1'", "INSERT INTO identification (fact_id) VALUES ('U1-F1')")),
         () -> assertDoesNotThrow(() -> fresh().execute("DELETE FROM identification WHERE fact_id = 'U1-F3'", "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-PF1', NULL)")));

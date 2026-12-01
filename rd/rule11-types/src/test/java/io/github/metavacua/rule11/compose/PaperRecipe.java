@@ -6,6 +6,7 @@ import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
 
 import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
 import io.github.metavacua.rule11.domain.denial.Denial;
@@ -170,7 +171,7 @@ public final class PaperRecipe {
     Denial onBelief = new Denial(new DenialId("RC-D2"), s(Field.DENIAL_BELIEF_TEXT), new BeliefOrLackOfInformation(s(Field.BELIEF_WHAT)));
 
     Body body = new Body(new PurposeStatement(s(Field.PURPOSE)), List.of(legal), List.of(supported, anticipated), new Denials.Some(List.of(onEvidence, onBelief)), List.of(),
-        new Verified(new Affidavit(get(Field.AFFIDAVIT_DECLARANT), s(Field.AFFIDAVIT_TEXT))), Optional.of(s(Field.INQUIRY)));
+        new Verified(new Affidavit(get(Field.AFFIDAVIT_DECLARANT), s(Field.AFFIDAVIT_TEXT))), Optional.of(s(Field.INQUIRY)), Set.of());
     return UnsignedPaper.draft(new Frcp11(), header, body);
   }
 

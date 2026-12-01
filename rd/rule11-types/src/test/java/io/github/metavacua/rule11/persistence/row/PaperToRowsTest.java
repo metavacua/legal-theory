@@ -68,6 +68,15 @@ class PaperToRowsTest {
     assertEquals(List.of(), toRows.paper(PersistenceFixtures.smallest("WM")).factTopics());
   }
 
+  @Test
+  void theReferencesOfAPaperAreRowsOfTheirOwnInTheOrderOfTheIdsThatTheyJoinAndAPaperThatHasNoneHasNoRow() {
+    PaperRows rows = toRows.paper(PersistenceFixtures.rich());
+    assertEquals(List.of(new ReferenceRow("RICH", "RICH-F2", "RICH-F1"), new ReferenceRow("RICH", "RICH-F3", "RICH-L2"), new ReferenceRow("RICH", "RICH-L1", "RICH-F3"),
+        new ReferenceRow("RICH", "RICH-L2", "RICH-L1")), rows.references(), "a legal contention and a factual one each name either kind, and a set has no order of its own");
+    assertEquals(List.of(new ReferenceRow("WR", "WR-F2", "WR-F1"), new ReferenceRow("WR", "WR-F3", "WR-F1")), toRows.paper(PersistenceFixtures.unsigned("WR")).references());
+    assertEquals(List.of(), toRows.paper(PersistenceFixtures.smallest("WM")).references());
+  }
+
   private static IdentificationRow identificationOf(PaperRows rows, String factId) {
     return rows.identifications().stream().filter(i -> i.factId().equals(factId)).findFirst().orElseThrow();
   }

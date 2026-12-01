@@ -7,10 +7,13 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
+import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
 import java.util.Set;
+import java.util.TreeSet;
 
 import org.junit.jupiter.api.Test;
 
@@ -35,7 +38,7 @@ import io.github.metavacua.rule11.support.Fixtures;
 /**
  * {@link UnsignedPaper} and {@link SignedPaper}: an unsigned paper can be signed with a signature that a person supplied, and only an unsigned paper can
  * be (the compile-time tests show that signing a signed paper does not compile); and an unsigned paper can be restricted to a selection of its factual
- * contentions, which keeps the facts, the legal contentions that rely on them, and the links between those.
+ * contentions, which keeps the facts, the legal contentions that rely on them, and the links between those, and leaves out every contention that names one that is not kept.
  */
 class UnsignedPaperTest {
 
@@ -210,7 +213,7 @@ class UnsignedPaperTest {
         new Anticipated(Optional.of(Samples.s("what F5")), Optional.empty(), Optional.empty(), Optional.empty()), Set.of("record", "testing"));
     List<FactualContention> facts = new java.util.ArrayList<>(base.facts());
     facts.add(onTopics);
-    UnsignedPaper<Frcp11> original = Samples.pleading(new Body(base.purpose(), base.legal(), facts, base.denials(), base.links(), base.verification(), Optional.of(account)));
+    UnsignedPaper<Frcp11> original = Samples.pleading(new Body(base.purpose(), base.legal(), facts, base.denials(), base.links(), base.verification(), Optional.of(account), base.references()));
     UnsignedPaper<Frcp11> selection = original.restrictedTo(NEW_ID, NEW_TITLE, original.body().factsOnTopics(Set.of("testing")));
     assertEquals(Optional.of(account), selection.body().inquiry());
     assertEquals(List.of("F5"), factIds(selection));
@@ -252,6 +255,141 @@ class UnsignedPaperTest {
     UnsignedPaper<Frcp11> selection = noLinks.restrictedTo(NEW_ID, NEW_TITLE, facts("F1"));
     assertEquals(List.of("F1"), factIds(selection));
     assertEquals(List.of(), legalIds(selection), "the links decide what a selection contains: without a link, no legal contention is reached");
+  }
+
+  // ------------------------------------------------------------------------------------------------ restrictedTo and the references between contentions
+
+  /**
+   * The paper of {@link #paperWithLinks()} whose contentions name each other, as the preparer typed it: the text of L2 names L1, that of F2 names F1, that of F3 names F2
+   * and that of F4 names F3. L1 relies on F1 and F2, and L2 on F3.
+   */
+  private static UnsignedPaper<Frcp11> paperWithReferences() {
+    Body base = paperWithLinks().body();
+    return Samples.pleading(new Body(base.purpose(), base.legal(), base.facts(), base.denials(), base.links(), base.verification(), Optional.empty(),
+        Set.of(Samples.names(Samples.legalRef("L2"), Samples.legalRef("L1")), Samples.names(Samples.factRef("F2"), Samples.factRef("F1")),
+            Samples.names(Samples.factRef("F3"), Samples.factRef("F2")), Samples.names(Samples.factRef("F4"), Samples.factRef("F3")))));
+  }
+
+  /** The paper of {@link #paperWithReferences()} as it was before its contentions were typed as naming each other. */
+  private static UnsignedPaper<Frcp11> paperWithoutReferences() {
+    Body base = paperWithLinks().body();
+    return Samples.pleading(new Body(base.purpose(), base.legal(), base.facts(), base.denials(), base.links(), base.verification()));
+  }
+
+  private static List<String> references(UnsignedPaper<Frcp11> p) {
+    return p.body().references().stream().map(r -> r.from().id() + "->" + r.to().id()).sorted().toList();
+  }
+
+  @Test
+  void aSelectionWhoseContentionsNameOnlyContentionsItKeepsKeepsThemAndTheReferencesBetweenThem() {
+    UnsignedPaper<Frcp11> selection = paperWithReferences().restrictedTo(NEW_ID, NEW_TITLE, facts("F1", "F2", "F3"));
+    assertEquals(List.of("F1", "F2", "F3"), factIds(selection));
+    assertEquals(List.of("L1", "L2"), legalIds(selection));
+    assertEquals(List.of("L1->F1", "L1->F2", "L2->F3"), links(selection));
+    assertEquals(List.of("F2->F1", "F3->F2", "L2->L1"), references(selection), "F4 is not kept, so the reference of F4 goes");
+  }
+
+  @Test
+  void aContentionThatNamesOneThatIsNotKeptIsLeftOutAndSoIsALegalContentionThatReliedOnNothingElse() {
+    UnsignedPaper<Frcp11> selection = paperWithReferences().restrictedTo(NEW_ID, NEW_TITLE, facts("F1", "F3"));
+    assertEquals(List.of("F1"), factIds(selection), "F3 names F2, which is not kept");
+    assertEquals(List.of("L1"), legalIds(selection), "L2 relies on F3 alone, and F3 is left out; L1 relies on F1");
+    assertEquals(List.of("L1->F1"), links(selection));
+    assertEquals(List.of(), references(selection));
+  }
+
+  @Test
+  void aLegalContentionThatNamesALegalContentionThatIsNotKeptIsLeftOutThoughTheFactThatItReliesOnIsAskedFor() {
+    UnsignedPaper<Frcp11> selection = paperWithReferences().restrictedTo(NEW_ID, NEW_TITLE, facts("F3"));
+    assertEquals(List.of(), factIds(selection), "F3 names F2, which is not kept");
+    assertEquals(List.of(), legalIds(selection), "L2 relies on F3 and names L1, which is not kept");
+    UnsignedPaper<Frcp11> control = paperWithoutReferences().restrictedTo(NEW_ID, NEW_TITLE, facts("F3"));
+    assertEquals(List.of("F3"), factIds(control), "the control: the same paper whose contentions name none keeps F3 and the legal contention that relies on it");
+    assertEquals(List.of("L2"), legalIds(control));
+  }
+
+  @Test
+  void aContentionThatIsLeftOutLeavesOutTheContentionsThatNameItAndSoOnUntilNoneThatIsKeptNamesOneThatIsNot() {
+    UnsignedPaper<Frcp11> selection = paperWithReferences().restrictedTo(NEW_ID, NEW_TITLE, facts("F2", "F3", "F4"));
+    assertEquals(List.of(), factIds(selection), "F2 names F1, F3 names F2 and F4 names F3: each goes when the one it names goes");
+    assertEquals(List.of(), legalIds(selection));
+    assertEquals(List.of(), links(selection));
+    assertEquals(List.of(), references(selection));
+  }
+
+  @Test
+  void aFactThatWasAskedForCanBeLeftOutAndTheSelectionCanHaveNone() {
+    UnsignedPaper<Frcp11> selection = paperWithReferences().restrictedTo(NEW_ID, NEW_TITLE, facts("F4"));
+    assertEquals(List.of(), factIds(selection));
+    assertEquals(List.of(), legalIds(selection));
+    assertEquals(paperWithReferences().body().purpose(), selection.body().purpose(), "it is a paper still: its purpose, its denials and its verification are the original's");
+    assertEquals(paperWithReferences().body().denials(), selection.body().denials());
+  }
+
+  @Test
+  void contentionsThatNameEachOtherAreKeptTogetherOrLeftOutTogether() {
+    Body base = paperWithLinks().body();
+    UnsignedPaper<Frcp11> cycle = Samples.pleading(new Body(base.purpose(), base.legal(), base.facts(), base.denials(), base.links(), base.verification(), Optional.empty(),
+        Set.of(Samples.names(Samples.factRef("F1"), Samples.factRef("F2")), Samples.names(Samples.factRef("F2"), Samples.factRef("F1")))));
+    assertEquals(List.of("F1", "F2"), factIds(cycle.restrictedTo(NEW_ID, NEW_TITLE, facts("F1", "F2"))), "each names the other, and the other is kept");
+    assertEquals(List.of("F1->F2", "F2->F1"), references(cycle.restrictedTo(NEW_ID, NEW_TITLE, facts("F1", "F2"))));
+    assertEquals(List.of(), factIds(cycle.restrictedTo(NEW_ID, NEW_TITLE, facts("F1"))), "F1 names F2, which is not kept");
+    assertEquals(List.of(), factIds(cycle.restrictedTo(NEW_ID, NEW_TITLE, facts("F2"))));
+  }
+
+  @Test
+  void aSelectionKeepsTheNumbersOfTheContentionsItKeepsSoThatANumberThatATextNamesIsTheSameContention() {
+    UnsignedPaper<Frcp11> selection = paperWithReferences().restrictedTo(NEW_ID, NEW_TITLE, facts("F2", "F1"));
+    assertEquals(List.of(1, 2), selection.body().facts().stream().map(FactualContention::number).toList());
+    assertEquals(List.of(1), selection.body().legal().stream().map(LegalContention::number).toList());
+    assertEquals(List.of(3), paperWithoutReferences().restrictedTo(NEW_ID, NEW_TITLE, facts("F3")).body().facts().stream().map(FactualContention::number).toList(),
+        "F3 stays number 3, and is not renumbered 1");
+  }
+
+  /**
+   * The largest set of the contentions asked for, and of those that rely on them, such that no contention in it names one outside it and every legal contention in it relies on a
+   * factual contention in it: found by trying every set of those contentions, which is not the way that {@code restrictedTo} finds it. The union of two such sets is such a
+   * set, so the union of all of them is the largest.
+   */
+  private static Set<String> largestSetThatNamesNothingOutsideItself(UnsignedPaper<Frcp11> paper, Set<FactId> asked) {
+    Body body = paper.body();
+    Set<String> candidates = new TreeSet<>();
+    for (FactualContention f : body.facts()) if (asked.contains(f.id())) candidates.add(f.id().value());
+    for (SupportsLink l : body.links()) if (candidates.contains(l.fact().value())) candidates.add(l.legal().value());
+    List<String> all = new ArrayList<>(candidates);
+    Set<String> largest = new TreeSet<>();
+    for (int mask = 0; mask < (1 << all.size()); mask++) {
+      Set<String> chosen = new HashSet<>();
+      for (int i = 0; i < all.size(); i++) if ((mask & (1 << i)) != 0) chosen.add(all.get(i));
+      boolean namesOnlyWhatIsChosen = body.references().stream().allMatch(r -> !chosen.contains(r.from().id().value()) || chosen.contains(r.to().id().value()));
+      boolean everyLegalContentionRelies = body.legal().stream().allMatch(c -> !chosen.contains(c.id().value())
+          || body.links().stream().anyMatch(l -> l.legal().equals(c.id()) && chosen.contains(l.fact().value())));
+      if (namesOnlyWhatIsChosen && everyLegalContentionRelies) largest.addAll(chosen);
+    }
+    return largest;
+  }
+
+  @Test
+  void theSelectionOfEverySetOfFactsIsTheLargestSetThatNamesNothingOutsideItself() {
+    UnsignedPaper<Frcp11> paper = paperWithReferences();
+    List<String> ids = List.of("F1", "F2", "F3", "F4");
+    for (int mask = 0; mask < (1 << ids.size()); mask++) {
+      List<String> asked = new ArrayList<>();
+      for (int i = 0; i < ids.size(); i++) if ((mask & (1 << i)) != 0) asked.add(ids.get(i));
+      Set<FactId> askedFor = facts(asked.toArray(String[]::new));
+      UnsignedPaper<Frcp11> selection = paper.restrictedTo(NEW_ID, NEW_TITLE, askedFor);
+      Set<String> kept = new TreeSet<>();
+      kept.addAll(factIds(selection));
+      kept.addAll(legalIds(selection));
+      assertEquals(largestSetThatNamesNothingOutsideItself(paper, askedFor), kept, "asked for " + asked);
+    }
+  }
+
+  @Test
+  void theSelectionOfASelectionIsThatSelectionWhenItNamesNothingOutsideItself() {
+    UnsignedPaper<Frcp11> once = paperWithReferences().restrictedTo(NEW_ID, NEW_TITLE, facts("F1", "F2", "F3"));
+    UnsignedPaper<Frcp11> twice = once.restrictedTo(new PaperId("S3"), NEW_TITLE, facts("F1", "F2", "F3"));
+    assertEquals(once.body(), twice.body(), "nothing that a selection keeps names a contention that it lacks, so it is its own selection");
   }
 
   @Test

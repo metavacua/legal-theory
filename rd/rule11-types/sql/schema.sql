@@ -184,6 +184,31 @@ CREATE TRIGGER supports_edge_same_paper_update BEFORE UPDATE OF legal_id, fact_i
 WHEN EXISTS (SELECT 1 FROM legal_contention l, factual_contention f WHERE l.id = NEW.legal_id AND f.id = NEW.fact_id AND l.paper_id <> f.paper_id)
 BEGIN SELECT RAISE(ABORT, 'a link joins contentions of two papers'); END;
 
+CREATE TABLE contention_reference (                          -- a model reference, not from the rule text: the text of a contention names another contention of the paper by its number (Reference); the preparer types it
+  paper_id TEXT NOT NULL REFERENCES paper (id),
+  from_id  TEXT NOT NULL,                                    -- the id of the legal or factual contention whose text names the other: an id names one thing in a paper, so it says which kind
+  to_id    TEXT NOT NULL,                                    -- the id of the contention that it names
+  PRIMARY KEY (paper_id, from_id, to_id),
+  CHECK (from_id <> to_id)                                   -- a contention does not name itself
+);
+-- Both ends are contentions of the paper that the row is for. The triggers run after the row is in, so that a row that a constraint above refuses (a missing id, a contention that names itself) is
+-- refused by that constraint, and only for a paper that is there, so that a missing paper is the foreign key's to refuse.
+CREATE TRIGGER contention_reference_same_paper AFTER INSERT ON contention_reference   -- the model: a reference names contentions that the paper has
+WHEN EXISTS (SELECT 1 FROM paper p WHERE p.id = NEW.paper_id)
+  AND ((NOT EXISTS (SELECT 1 FROM legal_contention c WHERE c.id = NEW.from_id AND c.paper_id = NEW.paper_id)
+        AND NOT EXISTS (SELECT 1 FROM factual_contention c WHERE c.id = NEW.from_id AND c.paper_id = NEW.paper_id))
+    OR (NOT EXISTS (SELECT 1 FROM legal_contention c WHERE c.id = NEW.to_id AND c.paper_id = NEW.paper_id)
+        AND NOT EXISTS (SELECT 1 FROM factual_contention c WHERE c.id = NEW.to_id AND c.paper_id = NEW.paper_id)))
+BEGIN SELECT RAISE(ABORT, 'a reference names a contention that its paper does not have'); END;
+
+CREATE TRIGGER contention_reference_same_paper_update AFTER UPDATE OF paper_id, from_id, to_id ON contention_reference
+WHEN EXISTS (SELECT 1 FROM paper p WHERE p.id = NEW.paper_id)
+  AND ((NOT EXISTS (SELECT 1 FROM legal_contention c WHERE c.id = NEW.from_id AND c.paper_id = NEW.paper_id)
+        AND NOT EXISTS (SELECT 1 FROM factual_contention c WHERE c.id = NEW.from_id AND c.paper_id = NEW.paper_id))
+    OR (NOT EXISTS (SELECT 1 FROM legal_contention c WHERE c.id = NEW.to_id AND c.paper_id = NEW.paper_id)
+        AND NOT EXISTS (SELECT 1 FROM factual_contention c WHERE c.id = NEW.to_id AND c.paper_id = NEW.paper_id)))
+BEGIN SELECT RAISE(ABORT, 'a reference names a contention that its paper does not have'); END;
+
 CREATE TABLE denial (                                        -- [b.4.denials] the denials of a paper that denies; rows are read in rowid order
   id       TEXT NOT NULL PRIMARY KEY CHECK (id GLOB '[A-Za-z0-9]*' AND id NOT GLOB '*[^A-Za-z0-9._-]*'),
   paper_id TEXT NOT NULL REFERENCES paper (id),
@@ -301,6 +326,13 @@ JOIN legal_contention l ON l.id = e.legal_id
 JOIN factual_contention f ON f.id = e.fact_id
 WHERE l.paper_id <> f.paper_id;
 
+CREATE VIEW v_dangling_reference AS                          -- the model: a reference names contentions that the paper has
+SELECT r.from_id || ' -> ' || r.to_id AS object FROM contention_reference r
+WHERE (NOT EXISTS (SELECT 1 FROM legal_contention c WHERE c.id = r.from_id AND c.paper_id = r.paper_id)
+       AND NOT EXISTS (SELECT 1 FROM factual_contention c WHERE c.id = r.from_id AND c.paper_id = r.paper_id))
+   OR (NOT EXISTS (SELECT 1 FROM legal_contention c WHERE c.id = r.to_id AND c.paper_id = r.paper_id)
+       AND NOT EXISTS (SELECT 1 FROM factual_contention c WHERE c.id = r.to_id AND c.paper_id = r.paper_id));
+
 CREATE VIEW v_id_in_two_kinds AS                             -- the model (Body): an id names one thing in a paper, whether a legal contention, a factual contention or a denial
 SELECT l.id AS object FROM legal_contention l JOIN factual_contention f ON f.id = l.id AND f.paper_id = l.paper_id
 UNION SELECT l.id FROM legal_contention l JOIN denial d ON d.id = l.id AND d.paper_id = l.paper_id
@@ -320,4 +352,5 @@ UNION ALL SELECT '11(a)', 'unsigned paper with a signature or a signer', object 
 UNION ALL SELECT '11(a)', 'verified paper without an affidavit', object FROM v_verified_without_affidavit
 UNION ALL SELECT '11(a)', 'affidavit for a paper that is not verified', object FROM v_affidavit_without_verification
 UNION ALL SELECT 'model', 'link joins contentions of two papers', object FROM v_cross_paper_link
+UNION ALL SELECT 'model', 'reference names a contention that its paper does not have', object FROM v_dangling_reference
 UNION ALL SELECT 'model', 'an id is used by two kinds of contention or denial of one paper', object FROM v_id_in_two_kinds;

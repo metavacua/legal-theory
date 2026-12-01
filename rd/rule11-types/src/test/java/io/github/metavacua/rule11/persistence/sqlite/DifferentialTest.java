@@ -52,10 +52,12 @@ import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
 import io.github.metavacua.rule11.domain.legal.Warrant;
 import io.github.metavacua.rule11.domain.paper.Body;
+import io.github.metavacua.rule11.domain.paper.ContentionRef;
 import io.github.metavacua.rule11.domain.paper.Court;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.LinkBasis;
 import io.github.metavacua.rule11.domain.paper.PaperId;
+import io.github.metavacua.rule11.domain.paper.Reference;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.SupportsLink;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
@@ -98,7 +100,7 @@ class DifferentialTest {
   /** What a case is about, so that the suite can show that it covers the cases the project needs. */
   private enum Theme {
     SIGNED, UNSIGNED, VERIFIED, NOT_VERIFIED, EXISTING_LAW, ARGUMENT, EVIDENCED, ANTICIPATED, WARRANTED_DENIAL, BELIEF_DENIAL, NO_DENIALS_STATED,
-    ATTORNEY, UNREPRESENTED_PARTY, EMPTY_LIST, FOREIGN_KEY, SCOPE, DUPLICATE_NUMBER, DUPLICATE_ID, DANGLING_LINK, VALUE, REGIME
+    ATTORNEY, UNREPRESENTED_PARTY, EMPTY_LIST, FOREIGN_KEY, SCOPE, DUPLICATE_NUMBER, DUPLICATE_ID, DANGLING_LINK, REFERENCE, VALUE, REGIME
   }
 
   private enum Database { REFUSES, REPORTS, ACCEPTS }
@@ -196,6 +198,20 @@ class DifferentialTest {
   private static Body bodyWith(List<LegalContention> legal, List<FactualContention> facts, List<SupportsLink> links) {
     Body b = U.body();
     return new Body(b.purpose(), legal, facts, b.denials(), links, b.verification());
+  }
+
+  /** The body of the unsigned paper with these references between its contentions (and no others), and its contentions as they are. */
+  private static Body bodyWithReferences(Set<Reference> references) {
+    Body b = U.body();
+    return new Body(b.purpose(), b.legal(), b.facts(), b.denials(), b.links(), b.verification(), b.inquiry(), references);
+  }
+
+  private static ContentionRef.Legal legalRef(int index) {
+    return new ContentionRef.Legal(legal(index).id());
+  }
+
+  private static ContentionRef.Factual factRef(int index) {
+    return new ContentionRef.Factual(fact(index).id());
   }
 
   /** The id under which the store names the regime that Rule 11 and section 128.7 both bind. */
@@ -509,6 +525,37 @@ class DifferentialTest {
       reported("a contention moves to another paper and its links now cross", EnumSet.of(Theme.DANGLING_LINK), BaseStore.UNSIGNED, "v_cross_paper_link",
           forbids(IllegalArgumentException.class, () -> bodyWith(List.of(legal(0)), U.body().facts(), U.body().links())),
           "UPDATE legal_contention SET paper_id = 'S1', seq = 9 WHERE id = 'U1-L2'"),
+      // ---- the references between contentions: the text of one names another of its paper, which the preparer typed
+      refused("a reference to a contention that the paper does not have", EnumSet.of(Theme.REFERENCE, Theme.DANGLING_LINK), "a reference names a contention that its paper does not have",
+          forbids(IllegalArgumentException.class, () -> bodyWithReferences(Set.of(new Reference(factRef(1), new ContentionRef.Factual(new FactId("U1-F9")))))),
+          "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F2', 'U1-F9')"),
+      refused("a reference from a contention that the paper does not have", EnumSet.of(Theme.REFERENCE, Theme.DANGLING_LINK), "a reference names a contention that its paper does not have",
+          forbids(IllegalArgumentException.class, () -> bodyWithReferences(Set.of(new Reference(new ContentionRef.Legal(new ContentionId("U1-L9")), factRef(0))))),
+          "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-L9', 'U1-F1')"),
+      refused("a reference to a contention of another paper", EnumSet.of(Theme.REFERENCE, Theme.DANGLING_LINK), "a reference names a contention that its paper does not have",
+          forbids(IllegalArgumentException.class, () -> bodyWithReferences(Set.of(new Reference(factRef(0), new ContentionRef.Factual(S.body().facts().get(0).id()))))),
+          "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'S1-F1')"),
+      refused("a contention that names itself", EnumSet.of(Theme.REFERENCE, Theme.VALUE), "CHECK constraint failed: from_id <> to_id",
+          forbids(IllegalArgumentException.class, () -> new Reference(factRef(0), factRef(0))),
+          "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'U1-F1')"),
+      refused("the same reference twice", EnumSet.of(Theme.REFERENCE, Theme.DUPLICATE_ID), "UNIQUE constraint failed: contention_reference.paper_id, contention_reference.from_id, contention_reference.to_id",
+          unsayable("the references of a body are a set: each is there once"),
+          "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F2', 'U1-F1')"),
+      refused("a reference of a paper that is not there", EnumSet.of(Theme.REFERENCE, Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",
+          unsayable("a reference is a component of the body of a paper, and has no paper of its own to be missing"),
+          "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U9', 'U1-F1', 'U1-F3')"),
+      reported("a contention moves to another paper and a reference of its paper names it still", EnumSet.of(Theme.REFERENCE, Theme.DANGLING_LINK), BaseStore.UNSIGNED, "v_dangling_reference",
+          forbids(IllegalArgumentException.class, () -> new Body(U.body().purpose(), U.body().legal(), List.of(fact(0), fact(1)),
+              U.body().denials(), U.body().links().stream().filter(l -> !l.fact().equals(fact(2).id())).toList(), U.body().verification(), U.body().inquiry(), U.body().references())),
+          "DELETE FROM supports_edge WHERE fact_id = 'U1-F3'", "UPDATE factual_contention SET paper_id = 'S1', seq = 9 WHERE id = 'U1-F3'"),
+      accepted("a legal contention that names a legal one, a factual one, and a factual contention that names a legal one", EnumSet.of(Theme.REFERENCE), BaseStore.UNSIGNED,
+          allows(() -> bodyWithReferences(Set.of(new Reference(legalRef(1), legalRef(0)), new Reference(legalRef(1), factRef(0)), new Reference(factRef(0), legalRef(0)),
+              new Reference(factRef(1), factRef(0)), new Reference(factRef(2), factRef(0))))),
+          "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-L2', 'U1-L1')", "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-L2', 'U1-F1')",
+          "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'U1-L1')"),
+      accepted("a paper whose contentions name none", EnumSet.of(Theme.REFERENCE), BaseStore.UNSIGNED,
+          allows(() -> bodyWithReferences(Set.of())),
+          "DELETE FROM contention_reference WHERE paper_id = 'U1'"),
       refused("a link whose basis is none of the three", EnumSet.of(Theme.VALUE), "CHECK constraint failed: basis IN",
           unsayable("LinkBasis has three constants"),
           "INSERT INTO supports_edge (legal_id, fact_id, basis) VALUES ('U1-L2', 'U1-F1', 'HUNCH')"),
@@ -550,14 +597,14 @@ class DifferentialTest {
       // ---- Rule 11(b), lead-in: the signer's account of the inquiry
       refused("a paper whose account of the inquiry says nothing", EnumSet.of(Theme.VALUE), "CHECK constraint failed: inquiry_text IS NULL OR length(trim(inquiry_text)) > 0",
           forbids(IllegalArgumentException.class, () -> new Body(N.body().purpose(), N.body().legal(), N.body().facts(), N.body().denials(), N.body().links(), N.body().verification(),
-              Optional.of(s("  ")))),
+              Optional.of(s("  ")), N.body().references())),
           "UPDATE paper SET inquiry_text = '  ' WHERE id = 'N1'"),
       accepted("a paper that gives an account of the inquiry", EnumSet.of(Theme.VALUE), BaseStore.SMALLEST,
           allows(() -> new Body(N.body().purpose(), N.body().legal(), N.body().facts(), N.body().denials(), N.body().links(), N.body().verification(),
-              Optional.of(s("The signer read the record.")))),
+              Optional.of(s("The signer read the record.")), N.body().references())),
           "UPDATE paper SET inquiry_text = 'The signer read the record.' WHERE id = 'N1'"),
       accepted("a paper that gives no account of the inquiry", EnumSet.of(Theme.VALUE), BaseStore.UNSIGNED,
-          allows(() -> new Body(U.body().purpose(), U.body().legal(), U.body().facts(), U.body().denials(), U.body().links(), U.body().verification(), Optional.empty())),
+          allows(() -> new Body(U.body().purpose(), U.body().legal(), U.body().facts(), U.body().denials(), U.body().links(), U.body().verification(), Optional.empty(), U.body().references())),
           "UPDATE paper SET inquiry_text = NULL WHERE id = 'U1'"),
 
       // ---- Rule 11(b), lead-in: the court that the paper is presented to, if it names one

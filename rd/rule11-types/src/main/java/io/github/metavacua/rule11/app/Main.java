@@ -44,7 +44,8 @@ import io.github.metavacua.rule11.shared.Statement;
  * the paper are paths from the root of the repository, or URIs, and the relative references of the metadata that is carried are relative to the matter directory. The XHTML holds
  * the links as they are, and the Akoma Ntoso holds each relative to the output directory ({@link FileRelativeLinks}), so that they resolve from the files that are written there.
  * The paper is written as {@code <name>.md}, {@code <name>.xhtml} and {@code <name>.akn.xml}. Each selection is the paper restricted to the factual
- * contentions that carry any of the comma-separated topics, and the legal contentions that rely on them, written the same way as
+ * contentions that carry any of the comma-separated topics, and the legal contentions that rely on them, less every contention that names one that the selection does not keep
+ * ({@link UnsignedPaper#restrictedTo}), written the same way as
  * {@code <name>-<suffix>}; its title is the author's, given here, as the rule gives a paper no title of its own.
  */
 public final class Main {

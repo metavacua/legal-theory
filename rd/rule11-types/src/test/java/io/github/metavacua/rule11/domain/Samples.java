@@ -4,6 +4,7 @@ import java.net.URI;
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 
 import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.DenialBasis;
@@ -25,10 +26,12 @@ import io.github.metavacua.rule11.domain.legal.ContentionKind;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.Warrant;
 import io.github.metavacua.rule11.domain.paper.Body;
+import io.github.metavacua.rule11.domain.paper.ContentionRef;
 import io.github.metavacua.rule11.domain.paper.Court;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.PurposeStatement;
+import io.github.metavacua.rule11.domain.paper.Reference;
 import io.github.metavacua.rule11.domain.paper.SupportsLink;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.paper.LinkBasis;
@@ -99,6 +102,15 @@ public final class Samples {
 
   public static SupportsLink link(String legalId, String factId) { return new SupportsLink(new ContentionId(legalId), new FactId(factId), LinkBasis.AUTHOR_STATED); }
 
+  /** The legal contention with this id, as a contention that a text names. */
+  public static ContentionRef legalRef(String id) { return new ContentionRef.Legal(new ContentionId(id)); }
+
+  /** The factual contention with this id, as a contention that a text names. */
+  public static ContentionRef factRef(String id) { return new ContentionRef.Factual(new FactId(id)); }
+
+  /** The text of the first contention names the second. */
+  public static Reference names(ContentionRef from, ContentionRef to) { return new Reference(from, to); }
+
   public static Header header(String paperId, PaperCategory category) {
     return new Header(new PaperId(paperId), category, s("A title for " + paperId + " (a placeholder)"), Optional.of(new Court("A placeholder court")),
         s("A matter for " + paperId + " (a placeholder)"), s("A. Proponent (a placeholder)"), LocalDate.of(2000, 1, 1));
@@ -106,6 +118,11 @@ public final class Samples {
 
   public static Body body(List<LegalContention> legal, List<FactualContention> facts, Denials denials, List<SupportsLink> links, Verification verification) {
     return new Body(new PurposeStatement(s("This paper is a test sample.")), legal, facts, denials, links, verification);
+  }
+
+  /** A body whose contentions name these others, in the same way as the other builders make a body. */
+  public static Body body(List<LegalContention> legal, List<FactualContention> facts, Denials denials, List<SupportsLink> links, Set<Reference> references) {
+    return new Body(new PurposeStatement(s("This paper is a test sample.")), legal, facts, denials, links, new NotRequired(), Optional.empty(), references);
   }
 
   /** A body with nothing under (b)(2), (b)(3) and (b)(4). */

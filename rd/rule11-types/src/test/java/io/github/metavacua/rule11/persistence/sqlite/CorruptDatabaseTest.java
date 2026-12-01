@@ -97,6 +97,25 @@ class CorruptDatabaseTest {
   }
 
   @Test
+  void aReferenceThatNamesWhatThePaperDoesNotHaveOrNamesItselfIsRefusedWhereTheConstraintsThatRefuseItAreGone() throws SQLException {
+    TestStore dangling = base.copyIn(shared);
+    withoutConstraints(dangling, "DROP TRIGGER contention_reference_same_paper", "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'U1-F9')");
+    String message = refusedLoading(dangling, "U1").getMessage();
+    assertTrue(message.startsWith("paper U1: reference U1-F1 -> U1-F9: "), message);
+    assertTrue(message.contains("the contention 'U1-F9', which the paper does not have"), message);
+
+    TestStore aDenial = base.copyIn(shared);
+    withoutConstraints(aDenial, "DROP TRIGGER contention_reference_same_paper", "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'U1-D1')");
+    assertTrue(refusedLoading(aDenial, "U1").getMessage().contains("the contention 'U1-D1', which the paper does not have"), "the id of a denial is not that of a contention");
+
+    TestStore itself = base.copyIn(shared);
+    withoutConstraints(itself, "INSERT INTO contention_reference (paper_id, from_id, to_id) VALUES ('U1', 'U1-F1', 'U1-F1')");
+    message = refusedLoading(itself, "U1").getMessage();
+    assertTrue(message.startsWith("paper U1: reference U1-F1 -> U1-F1: ") && message.contains("a contention does not name itself"), message);
+    assertEquals(PersistenceFixtures.signed("S1"), itself.repository().find(new PaperId("S1")).orElseThrow(), "the other papers load");
+  }
+
+  @Test
   void aRegimeThatTheCatalogueDoesNotKnowIsRefused() throws SQLException {
     TestStore store = base.copyIn(shared);
     withoutConstraints(store, "INSERT INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES ('FRCP 12', 'ANY', 21, 'PRIMARY_TEXT')",

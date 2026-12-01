@@ -92,7 +92,7 @@ public final class Fixtures {
 
     Body body = new Body(new PurposeStatement(s("This paper is a test fixture. It makes no representation about any real matter.")), List.of(c1, c2), List.of(f1, f2, f3),
         new Denials.Some(List.of(d1, d2)), List.of(), new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a test fixture."))),
-        Optional.of(s("The signer made the fixture inquiry of the fixture records and of the fixture witness (a placeholder).")));
+        Optional.of(s("The signer made the fixture inquiry of the fixture records and of the fixture witness (a placeholder).")), Set.of());
     Header header = new Header(new PaperId("FX1"), PaperCategory.PLEADING, s("A fixture answer in a matter that does not exist"), Optional.of(new Court("The fixture court (a placeholder)")),
         s("Example v. Example (a placeholder)"), s("A. Fixture, attorney of record (a placeholder)"), LocalDate.of(2000, 1, 1));
     return UnsignedPaper.draft(new Frcp11(), header, body);

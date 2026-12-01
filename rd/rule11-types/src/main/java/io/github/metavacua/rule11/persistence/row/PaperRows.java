@@ -13,7 +13,7 @@ public record PaperRows(PaperRow paper, List<SignerRow> signers, Optional<Signat
                         List<AuthorityRow> authorities, List<EvidenceRow> evidence,
                         List<LegalContentionRow> legal, List<WarrantRow> warrants, List<WarrantAuthorityRow> warrantAuthorities,
                         List<FactualContentionRow> facts, List<FactTopicRow> factTopics, List<FactEvidenceRow> factEvidence, List<IdentificationRow> identifications,
-                        List<SupportsEdgeRow> edges,
+                        List<SupportsEdgeRow> edges, List<ReferenceRow> references,
                         List<DenialRow> denials, List<DenialEvidenceRow> denialEvidence, List<DenialIdentificationRow> denialIdentifications) {
 
   public PaperRows {
@@ -42,6 +42,8 @@ public record PaperRows(PaperRow paper, List<SignerRow> signers, Optional<Signat
     identifications = List.copyOf(identifications);
     Objects.requireNonNull(edges, "edges");
     edges = List.copyOf(edges);
+    Objects.requireNonNull(references, "references");
+    references = List.copyOf(references);
     Objects.requireNonNull(denials, "denials");
     denials = List.copyOf(denials);
     Objects.requireNonNull(denialEvidence, "denialEvidence");

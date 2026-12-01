@@ -26,6 +26,7 @@ import io.github.metavacua.rule11.persistence.row.IdentificationRow;
 import io.github.metavacua.rule11.persistence.row.LegalContentionRow;
 import io.github.metavacua.rule11.persistence.row.PaperRow;
 import io.github.metavacua.rule11.persistence.row.PaperRows;
+import io.github.metavacua.rule11.persistence.row.ReferenceRow;
 import io.github.metavacua.rule11.persistence.row.RegimeExcludedCategoryRow;
 import io.github.metavacua.rule11.persistence.row.RegimeRow;
 import io.github.metavacua.rule11.persistence.row.SignatureRow;
@@ -68,6 +69,7 @@ final class SelectRows {
   private static final String EDGES = "SELECT legal_id, fact_id, basis FROM supports_edge "
       + "WHERE legal_id IN (SELECT id FROM legal_contention WHERE paper_id = ?) OR fact_id IN (SELECT id FROM factual_contention WHERE paper_id = ?) "
       + "ORDER BY rowid";
+  private static final String REFERENCES = "SELECT paper_id, from_id, to_id FROM contention_reference WHERE paper_id = ? ORDER BY rowid";
   private static final String DENIALS = "SELECT id, paper_id, denies, basis FROM denial WHERE paper_id = ? ORDER BY rowid";
   private static final String DENIAL_EVIDENCE = "SELECT e.denial_id, e.evidence_id, e.derivation FROM denial_evidence e "
       + "JOIN denial d ON d.id = e.denial_id WHERE d.paper_id = ? ORDER BY e.rowid";
@@ -115,6 +117,7 @@ final class SelectRows {
         list(FactEvidenceRow.class, FACT_EVIDENCE, SelectRows::factEvidenceRow, paper),
         list(IdentificationRow.class, IDENTIFICATIONS, SelectRows::identificationRow, paper),
         list(SupportsEdgeRow.class, EDGES, SelectRows::edgeRow, paper, paper),
+        list(ReferenceRow.class, REFERENCES, SelectRows::referenceRow, paper),
         list(DenialRow.class, DENIALS, SelectRows::denialRow, paper),
         list(DenialEvidenceRow.class, DENIAL_EVIDENCE, SelectRows::denialEvidenceRow, paper),
         list(DenialIdentificationRow.class, DENIAL_IDENTIFICATIONS, SelectRows::denialIdentificationRow, paper)));
@@ -266,6 +269,10 @@ final class SelectRows {
 
   private static SupportsEdgeRow edgeRow(ResultSet r) throws SQLException {
     return new SupportsEdgeRow(r.getString("legal_id"), r.getString("fact_id"), r.getString("basis"));
+  }
+
+  private static ReferenceRow referenceRow(ResultSet r) throws SQLException {
+    return new ReferenceRow(r.getString("paper_id"), r.getString("from_id"), r.getString("to_id"));
   }
 
   private static DenialRow denialRow(ResultSet r) throws SQLException {

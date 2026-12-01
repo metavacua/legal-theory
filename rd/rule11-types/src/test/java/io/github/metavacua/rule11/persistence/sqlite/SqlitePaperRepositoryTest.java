@@ -71,7 +71,7 @@ class SqlitePaperRepositoryTest {
   }
 
   private static final String[] TABLES = {"regime", "regime_excluded_category", "paper", "signer", "signature", "affidavit", "authority", "evidence", "legal_contention",
-      "warrant", "warrant_authority", "factual_contention", "fact_evidence", "identification", "supports_edge", "denial", "denial_evidence", "denial_identification"};
+      "warrant", "warrant_authority", "factual_contention", "fact_evidence", "identification", "supports_edge", "contention_reference", "denial", "denial_evidence", "denial_identification"};
 
   private static int rowsInAllTables(TestStore store) throws SQLException {
     int total = 0;
@@ -523,6 +523,28 @@ class SqlitePaperRepositoryTest {
     assertEquals(Set.of(), found.body().facts().get(2).topics());
     assertEquals(List.of(List.of("TA-F1", "restraint"), List.of("TA-F2", "disclosure"), List.of("TA-F2", "evidence")),
         store.rows("SELECT fact_id, topic FROM fact_topic ORDER BY rowid"), "the topics are written in a fixed order, and a contention that has none has no row");
+  }
+
+  @Test
+  void aPaperIsFoundAgainWithTheReferencesBetweenItsContentionsOfEveryKindAndTheyAreWrittenInAFixedOrder() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    UnsignedPaper<Frcp11> paper = PersistenceFixtures.rich();
+    store.repository().save(paper);
+    Paper<? extends Regime> found = store.repository().find(paper.id()).orElseThrow();
+    assertEquals(paper, found);
+    assertEquals(4, found.body().references().size());
+    assertEquals(List.of(List.of("RICH", "RICH-F2", "RICH-F1"), List.of("RICH", "RICH-F3", "RICH-L2"), List.of("RICH", "RICH-L1", "RICH-F3"), List.of("RICH", "RICH-L2", "RICH-L1")),
+        store.rows("SELECT paper_id, from_id, to_id FROM contention_reference ORDER BY rowid"), "written in the order of the ids that they join, whatever order the set has");
+    assertEquals(List.of(), store.violatingViews());
+  }
+
+  @Test
+  void aPaperWhoseContentionsNameNoneHasNoReferenceRowAndNoneInTheModel() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    UnsignedPaper<Frcp11> paper = PersistenceFixtures.smallest("RN");
+    store.repository().save(paper);
+    assertEquals(0, store.count("SELECT count(*) FROM contention_reference"));
+    assertEquals(java.util.Set.of(), store.repository().find(paper.id()).orElseThrow().body().references());
   }
 
   private static UnsignedPaper<? extends Regime> unsigned(Paper<? extends Regime> paper) {

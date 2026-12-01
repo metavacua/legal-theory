@@ -28,6 +28,7 @@ final class RowsEdit {
   List<FactEvidenceRow> factEvidence;
   List<IdentificationRow> identifications;
   List<SupportsEdgeRow> edges;
+  List<ReferenceRow> references;
   List<DenialRow> denials;
   List<DenialEvidenceRow> denialEvidence;
   List<DenialIdentificationRow> denialIdentifications;
@@ -50,6 +51,7 @@ final class RowsEdit {
     e.factEvidence = new ArrayList<>(rows.factEvidence());
     e.identifications = new ArrayList<>(rows.identifications());
     e.edges = new ArrayList<>(rows.edges());
+    e.references = new ArrayList<>(rows.references());
     e.denials = new ArrayList<>(rows.denials());
     e.denialEvidence = new ArrayList<>(rows.denialEvidence());
     e.denialIdentifications = new ArrayList<>(rows.denialIdentifications());
@@ -58,7 +60,7 @@ final class RowsEdit {
 
   PaperRows rows() {
     return new PaperRows(paper, signers, signature, affidavit, authorities, evidence, legal, warrants, warrantAuthorities, facts, factTopics, factEvidence, identifications, edges,
-        denials, denialEvidence, denialIdentifications);
+        references, denials, denialEvidence, denialIdentifications);
   }
 
   /** Replaces the row at an index by a changed copy of it. */

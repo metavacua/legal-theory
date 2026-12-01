@@ -3,6 +3,7 @@ package io.github.metavacua.rule11.persistence.row;
 import java.time.LocalDate;
 import java.time.Period;
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -33,6 +34,7 @@ import io.github.metavacua.rule11.domain.paper.Court;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.paper.PaperId;
+import io.github.metavacua.rule11.domain.paper.Reference;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.SupportsLink;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
@@ -130,6 +132,7 @@ public final class PaperToRows {
     private final List<IdentificationRow> identifications = new ArrayList<>();
     private final List<SupportsEdgeRow> edges = new ArrayList<>();
     private final Set<List<String>> linked = new HashSet<>();
+    private final List<ReferenceRow> references = new ArrayList<>();
     private final List<DenialRow> denials = new ArrayList<>();
     private final List<DenialEvidenceRow> denialEvidence = new ArrayList<>();
     private final List<DenialIdentificationRow> denialIdentifications = new ArrayList<>();
@@ -182,12 +185,13 @@ public final class PaperToRows {
       for (LegalContention contention : body.legal()) legal(contention);
       for (FactualContention fact : body.facts()) fact(fact);
       for (SupportsLink link : body.links()) link(link);
+      references(body.references());
 
       PaperRow row = new PaperRow(paperId, regimeId(paper.regime()), header.category().name(), header.title().text(), header.court().map(Court::name),
           header.matter().text(), header.proponent().text(), date("paper.doc_date", header.date()), body.purpose().text().text(), body.inquiry().map(Statement::text), denialsStatement,
           verification, state);
       return new PaperRows(row, signers, signature, affidavit, List.copyOf(authorities.values()), List.copyOf(evidence.values()), legal, warrants,
-          warrantAuthorities, facts, factTopics, factEvidence, identifications, edges, denials, denialEvidence, denialIdentifications);
+          warrantAuthorities, facts, factTopics, factEvidence, identifications, edges, references, denials, denialEvidence, denialIdentifications);
     }
 
     // ---- the signature
@@ -283,6 +287,12 @@ public final class PaperToRows {
       if (!linked.add(List.of(row.legalId(), row.factId())))
         throw new UnstorablePaperException("the paper links " + row.legalId() + " to " + row.factId() + " twice, and the store holds one link for a pair");
       edges.add(row);
+    }
+
+    /** The references of the paper, in the order of the ids that they join: a set has no order, and the rows have one, so that the same paper is always written the same way. */
+    private void references(Set<Reference> named) {
+      named.stream().map(r -> new ReferenceRow(paperId, r.from().id().value(), r.to().id().value()))
+          .sorted(Comparator.comparing(ReferenceRow::fromId).thenComparing(ReferenceRow::toId)).forEach(references::add);
     }
 
     // ---- (b)(4)

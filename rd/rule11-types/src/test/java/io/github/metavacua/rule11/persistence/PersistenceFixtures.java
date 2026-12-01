@@ -30,11 +30,13 @@ import io.github.metavacua.rule11.domain.legal.ExistingLaw;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
 import io.github.metavacua.rule11.domain.paper.Body;
+import io.github.metavacua.rule11.domain.paper.ContentionRef;
 import io.github.metavacua.rule11.domain.paper.Court;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.LinkBasis;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.PurposeStatement;
+import io.github.metavacua.rule11.domain.paper.Reference;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.SupportsLink;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
@@ -54,7 +56,7 @@ import io.github.metavacua.rule11.support.EvidenceLinks;
 
 /**
  * Papers for the persistence tests, which are not any real matter: every text says that it is a fixture. They use what the shared {@code Fixtures} do not:
- * links of all three bases, a statement of no denials, every other value of the vocabularies, a locator, a derivation, topics, a copy held in the repository. A paper
+ * links of all three bases, references between contentions of every kind, a statement of no denials, every other value of the vocabularies, a locator, a derivation, topics, a copy held in the repository. A paper
  * made by {@link #unsigned(String)} gives every row an id that starts with the paper's id, so that several papers can be in one database. The authorities and
  * the items of evidence have the same ids in every paper, as the store shares them.
  */
@@ -75,7 +77,10 @@ public final class PersistenceFixtures {
   /** The signer's account of the inquiry, as the unsigned fixture gives it. */
   public static final Statement INQUIRY = s("The signer read the fixture record and asked the fixture witness before presenting this paper (a placeholder).");
 
-  /** An unsigned pleading with every part of Rule 11(b): both warrants, both supports, both bases of denial, a verification, the signer's account of the inquiry and three links. */
+  /**
+   * An unsigned pleading with every part of Rule 11(b): both warrants, both supports, both bases of denial, a verification, the signer's account of the inquiry, three links and two
+   * references (the second and the third factual contention each name the first).
+   */
   public static UnsignedPaper<Frcp11> unsigned(String id) {
     return UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.PLEADING, COURT), body(id, new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a fixture."))),
         denials(id), Optional.of(INQUIRY)));
@@ -97,7 +102,10 @@ public final class PersistenceFixtures {
         new Body(new PurposeStatement(s("A fixture paper.")), List.of(), List.of(), new Denials.None(), List.of(), new NotRequired()));
   }
 
-  /** A written motion that uses the values the other fixtures do not: the other kind of contention, other modes, other kinds of authority and evidence. */
+  /**
+   * A written motion that uses the values the other fixtures do not: the other kind of contention, other modes, other kinds of authority and evidence, and a reference of every
+   * combination of the two kinds of contention (a legal contention names a legal one and a factual one, a factual contention names a factual one and a legal one).
+   */
   public static UnsignedPaper<Frcp11> rich() {
     Authority constitution = new Authority(new AuthorityId("AU-PF3"), AuthorityKind.CONSTITUTION, "The Fixture Constitution article 1 (a placeholder)", Optional.empty());
     Authority rule = new Authority(new AuthorityId("AU-PF4"), AuthorityKind.RULE, "Fixture Rule 4 (a placeholder)", Optional.of(URI.create("https://example.invalid/rule-4")));
@@ -123,7 +131,9 @@ public final class PersistenceFixtures {
         new Anticipated(Optional.of(s("more of the same")), Optional.empty(), Optional.of(s("by a subpoena")), Optional.of(new SourceRef("position 7", Optional.of(URI.create("evidence/fixture-seven.md"))))));
     Body body = new Body(new PurposeStatement(s("A rich fixture paper.")), List.of(c1, c2), List.of(f1, f2, f3), new Denials.NoneStated(s("This rich fixture denies no factual contention.")),
         List.of(new SupportsLink(c1.id(), f1.id(), LinkBasis.SHARED_SOURCE), new SupportsLink(c1.id(), f3.id(), LinkBasis.AUTHOR_STATED), new SupportsLink(c2.id(), f2.id(), LinkBasis.PROPOSED),
-            new SupportsLink(c2.id(), f1.id(), LinkBasis.PROPOSED)), new NotRequired());
+            new SupportsLink(c2.id(), f1.id(), LinkBasis.PROPOSED)), new NotRequired(), Optional.empty(),
+        Set.of(new Reference(new ContentionRef.Legal(c2.id()), new ContentionRef.Legal(c1.id())), new Reference(new ContentionRef.Factual(f2.id()), new ContentionRef.Factual(f1.id())),
+            new Reference(new ContentionRef.Legal(c1.id()), new ContentionRef.Factual(f3.id())), new Reference(new ContentionRef.Factual(f3.id()), new ContentionRef.Legal(c2.id()))));
     return UnsignedPaper.draft(new Frcp11(), header("RICH", PaperCategory.WRITTEN_MOTION, COURT), body);
   }
 
@@ -149,7 +159,9 @@ public final class PersistenceFixtures {
         new Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty()));
     List<SupportsLink> links = List.of(new SupportsLink(l1.id(), f1.id(), LinkBasis.SHARED_SOURCE), new SupportsLink(l1.id(), f2.id(), LinkBasis.AUTHOR_STATED),
         new SupportsLink(l2.id(), f3.id(), LinkBasis.PROPOSED));
-    return new Body(new PurposeStatement(s("A fixture paper.")), List.of(l1, l2), List.of(f1, f2, f3), denials, links, verification, inquiry);
+    Set<Reference> references = Set.of(new Reference(new ContentionRef.Factual(f2.id()), new ContentionRef.Factual(f1.id())),
+        new Reference(new ContentionRef.Factual(f3.id()), new ContentionRef.Factual(f1.id())));
+    return new Body(new PurposeStatement(s("A fixture paper.")), List.of(l1, l2), List.of(f1, f2, f3), denials, links, verification, inquiry, references);
   }
 
   private static Denials denials(String id) {
