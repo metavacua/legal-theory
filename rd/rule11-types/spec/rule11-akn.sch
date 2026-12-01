@@ -11,8 +11,11 @@
   How the renderer marks the paragraphs whose id the type does not fix (see AknRenderer):
     legal-contention (with refersTo)  factual-contention  likely-evidentiary-support  warranted-denial  belief-denial  signer
   The other paragraphs are known by their fixed id, which is their GUID (the application's own identifier of the node, which the other formats and the database know
-  it by; the eId is made from the place of the element by the Naming Convention, and these rules do not read it for what it says, only for its syntax):
+  it by; the eId is made from the place of the element by the Naming Convention, and the rules read it for its syntax and its numbers, and not for what it names):
   a_unsigned, a_signed, a_verification, b_1_1, b_4_none.
+
+  Where the parts are: subdivision (b) is the part of the main body, and subdivision (a), Signature, is the block container of the conclusions, where the vocabulary
+  has "closing formulas, date and signature". The state of the paper is the docStatus in it, and a signer is a signature.
 -->
 <sch:schema xmlns:sch="http://purl.oclc.org/dsdl/schematron" queryBinding="xslt" schemaVersion="ISO19757-3">
   <sch:title>Akoma Ntoso document of a paper under Rule 11</sch:title>
@@ -78,25 +81,41 @@
 
   <!-- ========================================================================================== the document and the preface -->
   <sch:pattern id="document">
+    <sch:rule context="a:akomaNtoso/a:doc">
+      <sch:assert id="doc-has-conclusions" test="a:conclusions">A document of Rule 11 has conclusions, where the vocabulary has the signature: subdivision (a), Signature.</sch:assert>
+    </sch:rule>
     <sch:rule context="a:akomaNtoso/a:doc/a:mainBody">
-      <sch:assert id="main-body-parts" test="count(a:part) = 2 and a:part[1]/@GUID = 'a' and a:part[2]/@GUID = 'b' and count(*) = 2">The main body of a document of Rule 11 is subdivision (a), Signature, then subdivision (b), Representations to the Court: the parts a and b, in that order, and nothing else.</sch:assert>
+      <sch:assert id="main-body-parts" test="count(a:part) = 1 and a:part[1]/@GUID = 'b' and count(*) = 1">The main body of a document of Rule 11 is subdivision (b), Representations to the Court: the part b, and nothing else (subdivision (a), Signature, is in the conclusions).</sch:assert>
+    </sch:rule>
+    <sch:rule context="a:akomaNtoso/a:doc/a:conclusions">
+      <sch:assert id="conclusions-signature" test="count(a:blockContainer) = 1 and a:blockContainer[1]/@GUID = 'a' and count(*) = 1">The conclusions of a document of Rule 11 are subdivision (a), Signature, and nothing else.</sch:assert>
     </sch:rule>
     <sch:rule context="a:akomaNtoso/a:doc/a:preface">
-      <sch:assert id="preface-identity" test="a:p[1]/a:docTitle and count(a:p//a:docProponent) = 1 and count(a:p//a:docDate) = 1">The preface identifies the paper: the title, then who presents it and when.</sch:assert>
+      <sch:assert id="preface-identity" test="a:p[1]/a:docTitle and count(a:p//a:docType) = 1 and count(a:p//a:courtType) &lt;= 1 and count(a:p//a:docProponent) = 1 and count(a:p//a:docDate) = 1">The preface identifies the paper: the title, then its category, the court, who presents it and when, each in the element that the vocabulary has for it.</sch:assert>
+    </sch:rule>
+    <!-- The element holds the datum and nothing else: the sentence's full stop is text of the p (here the two data that are never written with a stop of their own). -->
+    <sch:rule context="a:preface//a:*[self::a:docType or self::a:docDate]">
+      <sch:assert id="preface-datum-without-stop" test="substring(., string-length(.)) != '.'">The <sch:value-of select="local-name()"/> holds the datum and not the full stop that ends its sentence.</sch:assert>
     </sch:rule>
   </sch:pattern>
 
-  <!-- ========================================================================================== (a) Signature -->
+  <!-- ========================================================================================== (a) Signature, in the conclusions -->
   <sch:pattern id="signature">
-    <sch:rule context="a:part[@GUID = 'a']">
-      <sch:assert id="signature-states-state" test="a:paragraph/a:content/a:p[normalize-space(.) = 'Unsigned.'] or a:paragraph/a:content/a:p[starts-with(normalize-space(.), 'Signed:')]">Subdivision (a) says that the paper is unsigned ('Unsigned.') or that it is signed ('Signed:').</sch:assert>
-      <sch:assert id="signature-not-both" test="not(a:paragraph/a:content/a:p[normalize-space(.) = 'Unsigned.'] and a:paragraph/a:content/a:p[starts-with(normalize-space(.), 'Signed:')])">Subdivision (a) says that the paper is unsigned and that it is signed.</sch:assert>
-      <sch:assert id="signed-has-signer" test="not(a:paragraph/a:content/a:p[starts-with(normalize-space(.), 'Signed:')]) or a:paragraph[@class = 'signer']">A signed paper has a paragraph for at least one signer ("must be signed by at least one attorney of record ... or by a party personally").</sch:assert>
-      <sch:assert id="unsigned-has-no-signer" test="not(a:paragraph/a:content/a:p[normalize-space(.) = 'Unsigned.']) or not(a:paragraph[@class = 'signer'])">An unsigned paper has no signer paragraph.</sch:assert>
+    <!-- The state of the paper is said in the markup: one docStatus, Unsigned or Signed. A signed paper has a paragraph for each signer, each with one signature (the
+         signer and the capacity in which the signer signs); an unsigned paper has neither a signer nor a signature. -->
+    <sch:rule context="a:conclusions/a:blockContainer[@GUID = 'a']">
+      <sch:assert id="signature-states-state" test="count(.//a:docStatus) = 1 and (normalize-space(.//a:docStatus) = 'Unsigned' or normalize-space(.//a:docStatus) = 'Signed')">Subdivision (a) says once, in a docStatus, whether the paper is unsigned ('Unsigned') or signed ('Signed').</sch:assert>
+      <sch:assert id="signed-has-signer" test="normalize-space(.//a:docStatus) != 'Signed' or a:blockContainer[@class = 'signer']">A signed paper has a paragraph for at least one signer ("must be signed by at least one attorney of record ... or by a party personally").</sch:assert>
+      <sch:assert id="unsigned-has-no-signer" test="normalize-space(.//a:docStatus) != 'Unsigned' or not(a:blockContainer[@class = 'signer'])">An unsigned paper has no signer paragraph.</sch:assert>
+      <sch:assert id="unsigned-has-no-signature" test="normalize-space(.//a:docStatus) != 'Unsigned' or not(.//a:signature)">An unsigned paper has no signature.</sch:assert>
     </sch:rule>
-    <sch:rule context="a:paragraph[@class = 'signer']">
-      <sch:assert id="signer-in-signature" test="parent::a:part/@GUID = 'a'">A signer paragraph is in subdivision (a).</sch:assert>
-      <sch:assert id="signer-states-contact" test="a:content/a:p[starts-with(normalize-space(.), 'Address, e-mail address, and telephone number:')]">A signer's paragraph states the signer's address, e-mail address and telephone number (Rule 11(a)).</sch:assert>
+    <sch:rule context="a:*[@class = 'signer']">
+      <sch:assert id="signer-in-signature" test="self::a:blockContainer and parent::a:blockContainer/@GUID = 'a'">A signer paragraph is a paragraph of subdivision (a).</sch:assert>
+      <sch:assert id="signer-signs" test="count(a:p/a:signature) = 1">A signer's paragraph has one signature: the signer, and the capacity in which the signer signs.</sch:assert>
+      <sch:assert id="signer-states-contact" test="a:p[starts-with(normalize-space(.), 'Address, e-mail address, and telephone number:')]">A signer's paragraph states the signer's address, e-mail address and telephone number (Rule 11(a)).</sch:assert>
+    </sch:rule>
+    <sch:rule context="a:signature">
+      <sch:assert id="signature-is-of-a-signer" test="parent::a:p/parent::a:blockContainer/@class = 'signer'">A signature is the signer's, in a signer's paragraph.</sch:assert>
     </sch:rule>
   </sch:pattern>
 
@@ -172,6 +191,9 @@
   <sch:pattern id="content">
     <sch:rule context="a:mainBody//a:paragraph">
       <sch:assert id="paragraph-has-sentences" test="a:content/a:p">A paragraph states at least one sentence (the XSD allows a paragraph with an empty content).</sch:assert>
+    </sch:rule>
+    <sch:rule context="a:conclusions//a:blockContainer[parent::a:blockContainer]">
+      <sch:assert id="signature-paragraph-has-sentences" test="a:p">A paragraph of the signature states at least one sentence (the XSD allows a block container with nothing but a number).</sch:assert>
     </sch:rule>
     <!-- One element test rather than a union of paths in the context: engines differ in what they make of a union there. -->
     <sch:rule context="a:*[(self::a:p or self::a:heading or self::a:num) and not(ancestor::a:meta)]">

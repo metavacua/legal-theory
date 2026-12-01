@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- A fixture, written by hand in the layout that AknRenderer writes: a p for each sentence of a paragraph, the warrants as 'Warranted by:' sentences, the
-     support as an 'Evidentiary support:' sentence, the paragraphs of (b)(1) and (b)(4) with the fixed ids b_1_1 and b_4_none (the GUID of the paragraph). roundtrip-original.akn.xml is the
+     support as an 'Evidentiary support:' sentence, the paragraphs of (b)(1) and (b)(4) with the fixed ids b_1_1 and b_4_none (the GUID of the paragraph), the signature in the conclusions. roundtrip-original.akn.xml is the
      same paper as the repository's certification lays it out. Every name here is a placeholder. -->
 <akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
   <doc name="rule-11-certification">
@@ -39,23 +39,13 @@
     </meta>
     <preface>
       <p><docTitle>A fixture certification under Rule 11(b)</docTitle></p>
-      <p>Other paper.</p>
-      <p>The court: The fixture court (a placeholder).</p>
-      <p><docProponent refersTo="#proponent">A. Fixture, unrepresented party (a placeholder).</docProponent></p>
-      <p><docDate date="2000-01-01">1 January 2000.</docDate></p>
+      <p><docType>Other paper</docType>.</p>
+      <p>The court: <courtType>The fixture court (a placeholder)</courtType>.</p>
+      <p><docProponent refersTo="#proponent">A. Fixture, unrepresented party (a placeholder)</docProponent>.</p>
+      <p><docDate date="2000-01-01">1 January 2000</docDate>.</p>
       <p>Example v. Example (a placeholder).</p>
     </preface>
     <mainBody>
-      <part GUID="a" eId="part_a">
-        <num>(a)</num>
-        <heading eId="part_a__heading">Signature</heading>
-        <paragraph GUID="a_unsigned" eId="part_a__para_1">
-          <content eId="part_a__para_1__content">
-            <p>Unsigned.</p>
-            <p>Address, e-mail address, and telephone number: —</p>
-          </content>
-        </paragraph>
-      </part>
       <part GUID="b" eId="part_b">
         <num>(b)</num>
         <heading eId="part_b__heading">Representations to the Court</heading>
@@ -125,5 +115,15 @@
         </section>
       </part>
     </mainBody>
+    <conclusions>
+      <blockContainer GUID="a" eId="blockContainer_a">
+        <num>(a)</num>
+        <heading eId="blockContainer_a__heading">Signature</heading>
+        <blockContainer GUID="a_unsigned" eId="blockContainer_a__blockContainer_1">
+          <p><docStatus>Unsigned</docStatus>.</p>
+          <p>Address, e-mail address, and telephone number: —</p>
+        </blockContainer>
+      </blockContainer>
+    </conclusions>
   </doc>
 </akomaNtoso>

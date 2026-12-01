@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
+import java.util.function.Function;
 import java.util.regex.Pattern;
 
 import org.junit.jupiter.api.Test;
@@ -49,6 +50,15 @@ class AknEIdsTest {
 
   // ------------------------------------------------------------------------------------------------ the eIds of the nodes of a context
 
+  /** The element that a node is written as, in a hierarchy of the elements that the main body has. */
+  private static final Function<Node, String> HIERARCHY = node -> switch (node.level()) {
+    case PART -> "part";
+    case SECTION -> "section";
+    case SUBSECTION -> "subsection";
+    case PARAGRAPH -> "paragraph";
+    case DOCUMENT -> throw new IllegalArgumentException("not a node of the main body");
+  };
+
   /** A node that is only what the eIds read: its level and the numeral of its heading, if it has one. */
   private record Placed(Level level, Optional<Heading> heading) implements Node {
     static Placed of(Level level) { return new Placed(level, Optional.empty()); }
@@ -61,29 +71,28 @@ class AknEIdsTest {
   @Test
   void nodesThatHaveANumeralHaveTheNumberItGivesWhereverTheyStand() {
     assertEquals(List.of("part_b__sec_1", "part_b__sec_2", "part_b__sec_3", "part_b__sec_4"),
-        new EIds("part_b").eIdsOf(List.of(Placed.of(Level.SECTION, "(b)(1)"), Placed.of(Level.SECTION, "(b)(2)"), Placed.of(Level.SECTION, "(b)(3)"), Placed.of(Level.SECTION, "(b)(4)"))));
-    assertEquals(List.of("para_5", "para_2", "para_9"), new EIds("").eIdsOf(List.of(Placed.of(Level.PARAGRAPH, "5."), Placed.of(Level.PARAGRAPH, "2."), Placed.of(Level.PARAGRAPH, "9."))));
-    assertEquals(List.of("part_a", "part_b"), new EIds("").eIdsOf(List.of(Placed.of(Level.PART, "(a)"), Placed.of(Level.PART, "(b)"))));
+        new EIds("part_b").eIdsOf(List.of(Placed.of(Level.SECTION, "(b)(1)"), Placed.of(Level.SECTION, "(b)(2)"), Placed.of(Level.SECTION, "(b)(3)"), Placed.of(Level.SECTION, "(b)(4)")), HIERARCHY));
+    assertEquals(List.of("para_5", "para_2", "para_9"), new EIds("").eIdsOf(List.of(Placed.of(Level.PARAGRAPH, "5."), Placed.of(Level.PARAGRAPH, "2."), Placed.of(Level.PARAGRAPH, "9.")), HIERARCHY));
+    assertEquals(List.of("part_a", "part_b"), new EIds("").eIdsOf(List.of(Placed.of(Level.PART, "(a)"), Placed.of(Level.PART, "(b)")), HIERARCHY));
   }
 
   @Test
   void nodesThatHaveNoNumeralAreCountedFromOneAmongTheNodesOfTheirElement() {
-    assertEquals(List.of("part_b__sec_3__subsec_1", "part_b__sec_3__subsec_2"), new EIds("part_b__sec_3").eIdsOf(List.of(Placed.of(Level.SUBSECTION), Placed.of(Level.SUBSECTION))));
-    assertEquals(List.of("subsec_1", "para_1", "subsec_2", "para_2"), new EIds("").eIdsOf(List.of(Placed.of(Level.SUBSECTION), Placed.of(Level.PARAGRAPH), Placed.of(Level.SUBSECTION), Placed.of(Level.PARAGRAPH))),
+    assertEquals(List.of("part_b__sec_3__subsec_1", "part_b__sec_3__subsec_2"), new EIds("part_b__sec_3").eIdsOf(List.of(Placed.of(Level.SUBSECTION), Placed.of(Level.SUBSECTION)), HIERARCHY));
+    assertEquals(List.of("subsec_1", "para_1", "subsec_2", "para_2"), new EIds("").eIdsOf(List.of(Placed.of(Level.SUBSECTION), Placed.of(Level.PARAGRAPH), Placed.of(Level.SUBSECTION), Placed.of(Level.PARAGRAPH)), HIERARCHY),
         "the nodes of another element are not counted");
   }
 
   @Test
   void aNodeThatIsCountedNeverTakesTheNumberOfANodeOfItsElementThatHasANumeral() {
-    List<String> eIds = new EIds("").eIdsOf(List.of(Placed.of(Level.PARAGRAPH), Placed.of(Level.PARAGRAPH, "1."), Placed.of(Level.PARAGRAPH, "2."), Placed.of(Level.PARAGRAPH), Placed.of(Level.SECTION)));
+    List<String> eIds = new EIds("").eIdsOf(List.of(Placed.of(Level.PARAGRAPH), Placed.of(Level.PARAGRAPH, "1."), Placed.of(Level.PARAGRAPH, "2."), Placed.of(Level.PARAGRAPH), Placed.of(Level.SECTION)), HIERARCHY);
     assertEquals(List.of("para_3", "para_1", "para_2", "para_4", "sec_1"), eIds);
   }
 
   @Test
-  void aNodeThatIsNotAnElementOfTheMainBodyHasNoEId() {
-    assertThrows(NullPointerException.class, () -> new EIds("").eIdsOf(List.of(Placed.of(Level.DOCUMENT))));
-    assertThrows(NullPointerException.class, () -> EIds.elementOf(Placed.of(Level.DOCUMENT)));
-    assertEquals("subsection", EIds.elementOf(Placed.of(Level.SUBSECTION)));
+  void theElementOfANodeIsWhatTheCallerSaysItIsWrittenAs() {
+    assertEquals(List.of("blockContainer_a", "blockContainer_b", "blockContainer_1"),
+        new EIds("").eIdsOf(List.of(Placed.of(Level.PART, "(a)"), Placed.of(Level.PART, "(b)"), Placed.of(Level.PART)), node -> "blockContainer"));
   }
 
   @Test
@@ -126,13 +135,13 @@ class AknEIdsTest {
   private static final Map<String, String> SHORT = Map.of("section", "sec", "subsection", "subsec", "paragraph", "para");
 
   /** The elements that give a context to what they hold: those that are structure, and not inline (5.4.1). */
-  private static final Set<String> CONTEXTS = Set.of("part", "section", "subsection", "paragraph");
+  private static final Set<String> CONTEXTS = Set.of("part", "section", "subsection", "paragraph", "blockContainer");
 
   /** The elements of the document that are alone of their name in their context, and have no number (5.4.3). */
   private static final Set<String> ALONE = Set.of("heading", "content");
 
   /** The elements that must have an eId whenever the document has eIds (5.5.1: those whose attributes are idreq), and that this renderer writes. */
-  private static final Set<String> REQUIRED = Set.of("part", "section", "subsection", "paragraph", "heading", "content", "ref");
+  private static final Set<String> REQUIRED = Set.of("part", "section", "subsection", "paragraph", "blockContainer", "heading", "content", "ref");
 
   private static final Pattern NAME = Pattern.compile("[A-Za-z][A-Za-z0-9]*");
   private static final Pattern NUMBER = Pattern.compile("[A-Za-z0-9-]+");

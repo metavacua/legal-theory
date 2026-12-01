@@ -63,7 +63,7 @@ class AknRendererTest {
   // ------------------------------------------------------------------------------------------------ the document
 
   @Test
-  void theDocumentIsADocInAkomaNtosoWithTheMetadataThePrefaceAndTheMainBodyInThatOrder() {
+  void theDocumentIsADocInAkomaNtosoWithTheMetadataThePrefaceTheMainBodyAndTheConclusionsInThatOrder() {
     Element root = dom(Fixtures.everyKind()).getDocumentElement();
     assertEquals(AKN, root.getNamespaceURI());
     assertEquals("akomaNtoso", root.getLocalName());
@@ -72,7 +72,7 @@ class AknRendererTest {
     Element doc = docs.get(0);
     assertEquals("doc", doc.getLocalName());
     assertEquals("rule-11-certification", doc.getAttribute("name"));
-    assertEquals(List.of("meta", "preface", "mainBody"), children(doc).stream().map(Element::getLocalName).toList());
+    assertEquals(List.of("meta", "preface", "mainBody", "conclusions"), children(doc).stream().map(Element::getLocalName).toList());
   }
 
   @Test
@@ -187,12 +187,15 @@ class AknRendererTest {
   }
 
   @Test
-  void theProponentSentenceIsWrappedInADocProponentThatRefersToTheProponent() {
+  void theProponentIsADocProponentThatRefersToTheProponentAndTheFullStopAfterItIsText() {
     var d = document(Fixtures.everyKind());
     List<Element> ps = children(elements(AknSupport.parse(renderer.render(d)), "preface").get(0));
     Element proponent = children(ps.get(3), "docProponent").get(0);
-    assertEquals(d.identity().paragraph().proponent().text(), proponent.getTextContent());
-    assertEquals(d.identity().paragraph().proponent().text(), ps.get(3).getTextContent());
+    String sentence = d.identity().paragraph().proponent().text();
+    assertEquals("A. Fixture, attorney of record (a placeholder).", sentence);
+    assertEquals(d.identity().paragraph().proponent().proponent().text(), proponent.getTextContent(), "the element holds the author's text");
+    assertEquals(sentence, ps.get(3).getTextContent());
+    assertEquals(".", ps.get(3).getLastChild().getTextContent(), "the full stop follows the element, as text of the p");
     assertEquals("#proponent", proponent.getAttribute("refersTo"));
     assertEquals(1, elements(ps.get(3), "docProponent").size());
   }
@@ -205,16 +208,33 @@ class AknRendererTest {
   }
 
   @Test
-  void theDateSentenceIsWrappedInADocDateWhoseDateIsTheTypedDateInIso8601() {
+  void theDateIsADocDateWhoseDateIsTheTypedDateInIso8601AndTheFullStopAfterItIsText() {
     var d = document(AknPapers.noDenialsStated());
     List<Element> ps = children(elements(AknSupport.parse(renderer.render(d)), "preface").get(0));
     Element date = children(ps.get(4), "docDate").get(0);
     assertEquals("2000-02-29", date.getAttribute("date"));
-    assertEquals("29 February 2000.", date.getTextContent());
+    assertEquals("29 February 2000", date.getTextContent());
     assertEquals(d.identity().paragraph().date().text(), ps.get(4).getTextContent());
+    assertEquals("29 February 2000.", ps.get(4).getTextContent());
     Element early = elements(dom(Fixtures.everyKind()), "docDate").get(0);
     assertEquals("2000-01-01", early.getAttribute("date"));
-    assertEquals("1 January 2000.", early.getTextContent());
+    assertEquals("1 January 2000", early.getTextContent());
+  }
+
+  @Test
+  void theCategoryIsADocTypeAndTheCourtIsACourtTypeAndTheLabelAndTheFullStopAroundThemAreText() {
+    var d = document(Fixtures.everyKind());
+    List<Element> ps = children(elements(AknSupport.parse(renderer.render(d)), "preface").get(0));
+    assertEquals("Pleading.", ps.get(1).getTextContent());
+    Element type = children(ps.get(1), "docType").get(0);
+    assertEquals("Pleading", type.getTextContent());
+    assertEquals("The court: The fixture court (a placeholder).", ps.get(2).getTextContent());
+    Element court = children(ps.get(2), "courtType").get(0);
+    assertEquals("The fixture court (a placeholder)", court.getTextContent());
+    assertEquals("The court: ", ps.get(2).getFirstChild().getTextContent(), "the label is text of the p");
+    assertEquals(".", ps.get(2).getLastChild().getTextContent());
+    assertEquals(List.of("docTitle"), children(ps.get(0)).stream().map(Element::getLocalName).toList());
+    assertEquals(List.of(), children(ps.get(5)), "the matter is text: the vocabulary has no element for it");
   }
 
   // ------------------------------------------------------------------------------------------------ the nodes
@@ -233,8 +253,10 @@ class AknRendererTest {
     for (Node child : node.children()) collect(child, node, out);
   }
 
-  private static String elementFor(Level level) {
-    return switch (level) {
+  /** The element that a node is written as: in the main body, that of its level; in the conclusions, where the signature is, a block container. */
+  private static String elementFor(Node node, boolean inConclusions) {
+    if (inConclusions) return "blockContainer";
+    return switch (node.level()) {
       case DOCUMENT -> throw new IllegalArgumentException("not a node of the main body");
       case PART -> "part";
       case SECTION -> "section";
@@ -243,30 +265,39 @@ class AknRendererTest {
     };
   }
 
+  /** The ids of the nodes of the signature, which is subdivision (a): the part and every node in it. */
+  private static Set<String> signatureIds(io.github.metavacua.rule11.document.paper.Document<?> d) {
+    List<Placed> signature = new ArrayList<>();
+    collect(d.signature(), d, signature);
+    return signature.stream().map(placed -> placed.node().id()).collect(java.util.stream.Collectors.toSet());
+  }
+
   private static List<Paper<Frcp11>> papers() {
     return List.of(Fixtures.everyKind(), Fixtures.signed(Fixtures.everyKind()), Fixtures.smallest(), Fixtures.signed(Fixtures.smallest()), AknPapers.noDenialsStated(),
         AknPapers.existingLawOnly(), AknPapers.everyMode(), AknPapers.evidenceInTheMatter(), AknPapers.specialCharacters());
   }
 
   @Test
-  void everyNodeOfTheDocumentIsOneElementOfItsLevelWhoseGuidIsTheNodesIdAndTheElementsAreNestedAsTheNodesAre() {
+  void everyNodeOfTheDocumentIsOneElementWhoseGuidIsTheNodesIdAndTheElementsAreNestedAsTheNodesAre() {
     for (Paper<Frcp11> paper : papers()) {
       var d = document(paper);
       Document dom = AknSupport.parse(renderer.render(d));
       Element mainBody = elements(dom, "mainBody").get(0);
+      Element conclusions = elements(dom, "conclusions").get(0);
       List<Placed> expected = nodes(d);
+      Set<String> signature = signatureIds(d);
       Set<String> guids = new HashSet<>();
       for (Placed placed : expected) {
+        boolean closing = signature.contains(placed.node().id());
         Element e = byGuid(dom, placed.node().id());
-        assertEquals(elementFor(placed.node().level()), e.getLocalName(), placed.node().id());
-        assertEquals(placed.parent() == d ? mainBody : byGuid(dom, placed.parent().id()), e.getParentNode(), "the parent of " + placed.node().id());
+        assertEquals(elementFor(placed.node(), closing), e.getLocalName(), placed.node().id());
+        assertEquals(placed.parent() == d ? (closing ? conclusions : mainBody) : byGuid(dom, placed.parent().id()), e.getParentNode(), "the parent of " + placed.node().id());
         List<String> childIds = children(e).stream().filter(c -> c.hasAttribute("GUID")).map(c -> c.getAttribute("GUID")).toList();
         assertEquals(placed.node().children().stream().map(Node::id).toList(), childIds, "the children of " + placed.node().id());
         guids.add(placed.node().id());
       }
-      Set<String> inMainBody = new HashSet<>();
-      for (Element e : children(mainBody)) inMainBody.add(e.getAttribute("GUID"));
-      assertEquals(Set.of("a", "b"), inMainBody, "the parts are the only children of the main body");
+      assertEquals(List.of("b"), children(mainBody).stream().map(e -> e.getAttribute("GUID")).toList(), "subdivision (b) is the only part of the main body");
+      assertEquals(List.of("a"), children(conclusions).stream().map(e -> e.getAttribute("GUID")).toList(), "subdivision (a), Signature, is the only part of the conclusions");
       assertEquals(expected.size(), guids.size(), "the ids of the nodes are unique");
     }
   }
@@ -341,7 +372,7 @@ class AknRendererTest {
         Element e = byGuid(dom, placed.node().id());
         if (placed.node().level() == Level.PARAGRAPH) {
           assertEquals(placed.node().sentences().stream().map(Sentence::text).toList(), sentenceTexts(e), "the sentences of " + placed.node().id());
-          assertEquals(1, children(e, "content").size());
+          assertEquals(e.getLocalName().equals("paragraph") ? 1 : 0, children(e, "content").size(), "a paragraph of the main body has a content, and a block container of the conclusions has its sentences itself");
         } else {
           assertEquals(List.of(), children(e, "content"), placed.node().id());
         }
@@ -508,8 +539,8 @@ class AknRendererTest {
 
   @Test
   void everyElementThatTheRendererWritesIsOneOfAClosedSetInTheAkomaNtosoNamespace() {
-    Set<String> names = Set.of("akomaNtoso", "doc", "preface", "mainBody", "part", "section", "subsection", "paragraph", "num", "heading", "content", "p", "docTitle", "docProponent",
-        "docDate", "ref");
+    Set<String> names = Set.of("akomaNtoso", "doc", "preface", "mainBody", "conclusions", "part", "section", "subsection", "paragraph", "blockContainer", "num", "heading", "content", "p",
+        "docTitle", "docType", "courtType", "docProponent", "docDate", "docStatus", "signature", "ref");
     for (Paper<Frcp11> paper : papers()) {
       Document dom = dom(paper);
       var all = dom.getElementsByTagNameNS("*", "*");
@@ -533,7 +564,7 @@ class AknRendererTest {
     assertEquals("    <meta>", lines.get(2));
     assertEquals("      <identification source=\"#proponent\">", lines.get(3));
     assertEquals("</akomaNtoso>", lines.get(lines.size() - 1));
-    for (String block : List.of("preface", "mainBody", "part", "section", "subsection", "paragraph", "content")) {
+    for (String block : List.of("preface", "mainBody", "conclusions", "part", "section", "subsection", "paragraph", "blockContainer", "content")) {
       long starts = lines.stream().filter(l -> l.stripLeading().startsWith("<" + block + " ") || l.stripLeading().equals("<" + block + ">")).count();
       long ends = lines.stream().filter(l -> l.stripLeading().equals("</" + block + ">")).count();
       assertTrue(starts > 0, "the signed fixture has a " + block);
@@ -551,13 +582,42 @@ class AknRendererTest {
   void anUnsignedPaperHasTheUnsignedParagraphAndASignedPaperHasItsSignersAndTheSignedParagraph() {
     Document unsigned = dom(Fixtures.everyKind());
     Element a = byGuid(unsigned, "a");
-    assertEquals(List.of("a_unsigned", "a_verification"), children(a, "paragraph").stream().map(p -> p.getAttribute("GUID")).toList());
+    assertEquals("conclusions", a.getParentNode().getLocalName(), "the signature is in the conclusions");
+    assertEquals(List.of("a_unsigned", "a_verification"), children(a, "blockContainer").stream().map(p -> p.getAttribute("GUID")).toList());
     assertEquals(List.of("Unsigned.", "Address, e-mail address, and telephone number: —"), sentenceTexts(byGuid(unsigned, "a_unsigned")));
     Document signed = dom(Fixtures.signed(Fixtures.everyKind()));
-    assertEquals(List.of("a_signer_1", "a_signer_2", "a_signed", "a_verification"), children(byGuid(signed, "a"), "paragraph").stream().map(p -> p.getAttribute("GUID")).toList());
+    assertEquals(List.of("a_signer_1", "a_signer_2", "a_signed", "a_verification"), children(byGuid(signed, "a"), "blockContainer").stream().map(p -> p.getAttribute("GUID")).toList());
     assertEquals("A. Fixture (a placeholder), attorney of record.", sentenceTexts(byGuid(signed, "a_signer_1")).get(0));
     assertEquals("B. Fixture (a placeholder), unrepresented party.", sentenceTexts(byGuid(signed, "a_signer_2")).get(0));
     assertTrue(sentenceTexts(byGuid(signed, "a_signed")).get(0).startsWith("Signed: 3 January 2000 (sha256:"));
+  }
+
+  @Test
+  void theStateOfThePaperIsADocStatusAndAnUnsignedPaperHasNoSignature() {
+    Document unsigned = dom(Fixtures.everyKind());
+    assertEquals(List.of("Unsigned"), elements(unsigned, "docStatus").stream().map(Element::getTextContent).toList());
+    Element status = elements(byGuid(unsigned, "a_unsigned"), "docStatus").get(0);
+    assertEquals("Unsigned.", status.getParentNode().getTextContent(), "the full stop is text of the p");
+    assertEquals(List.of(), elements(unsigned, "signature"));
+    assertEquals(List.of(), elements(unsigned, "date"), "the signature date is the typed date of a paper that is signed");
+  }
+
+  @Test
+  void aSignedPaperSaysSoInADocStatusAndEachSignerIsASignatureThatHoldsTheSignerAndTheCapacityAndNotTheFullStop() {
+    Document signed = dom(Fixtures.signed(Fixtures.everyKind()));
+    assertEquals(List.of("Signed"), elements(signed, "docStatus").stream().map(Element::getTextContent).toList());
+    assertEquals("Signed", elements(byGuid(signed, "a_signed"), "docStatus").get(0).getTextContent());
+    assertTrue(sentenceTexts(byGuid(signed, "a_signed")).get(0).startsWith("Signed: "), "the colon and the rest are text of the p");
+    for (String signer : List.of("a_signer_1", "a_signer_2")) {
+      Element paragraph = byGuid(signed, signer);
+      assertEquals("signer", paragraph.getAttribute("class"));
+      List<Element> signatures = elements(paragraph, "signature");
+      assertEquals(1, signatures.size(), signer);
+      assertEquals(sentenceTexts(paragraph).get(0), signatures.get(0).getTextContent() + ".", signer);
+    }
+    assertEquals("A. Fixture (a placeholder), attorney of record", elements(byGuid(signed, "a_signer_1"), "signature").get(0).getTextContent());
+    assertEquals("B. Fixture (a placeholder), unrepresented party", elements(byGuid(signed, "a_signer_2"), "signature").get(0).getTextContent());
+    assertEquals(2, elements(signed, "signature").size());
   }
 
   @Test
@@ -567,7 +627,8 @@ class AknRendererTest {
       Element section = byGuid(dom, id);
       assertEquals(List.of(), children(section).stream().filter(c -> !List.of("num", "heading").contains(c.getLocalName())).toList(), id);
     }
-    assertEquals(List.of("a", "b"), children(elements(dom, "mainBody").get(0)).stream().map(e -> e.getAttribute("GUID")).toList());
+    assertEquals(List.of("b"), children(elements(dom, "mainBody").get(0)).stream().map(e -> e.getAttribute("GUID")).toList());
+    assertEquals(List.of("a"), children(elements(dom, "conclusions").get(0)).stream().map(e -> e.getAttribute("GUID")).toList());
   }
 
   @Test

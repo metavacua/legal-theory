@@ -72,6 +72,12 @@ final class AknDefects {
     return new Defect(name, signed, schemaAccepts, edit, Set.of(failures));
   }
 
+  /** Moves the full stop that follows the element, which is the end of its sentence, into it. */
+  private static void includeTheStop(Element e) {
+    e.setTextContent(e.getTextContent() + ".");
+    remove(e.getNextSibling());
+  }
+
   private static void moveTo(Document d, String paragraph, String newParent) { element(d, newParent).appendChild(element(d, paragraph)); }
 
   /** Sets an attribute of the one child of the level of the identification: {@code set(d, "FRBRWork", "FRBRuri", "value", ...)}. */
@@ -129,24 +135,48 @@ final class AknDefects {
         defect("a level has an author who is not the proponent of the paper", false, true,
             d -> set(d, "FRBRManifestation", "FRBRauthor", "href", "#author"), "identification-author-is-the-proponent"),
         // the document and the preface
-        defect("the main body has a part that is neither (a) nor (b)", false, true,
+        defect("the main body has a part besides (b)", false, true,
             d -> append(AknSupport.elements(d, "mainBody").get(0), "part").setAttribute("eId", "part_3"), "main-body-parts"),
+        defect("the document has no conclusions, where the signature is", false, true,
+            d -> remove(AknSupport.elements(d, "conclusions").get(0)), "doc-has-conclusions"),
+        defect("the conclusions hold something besides the signature", false, true,
+            d -> append(AknSupport.elements(d, "conclusions").get(0), "p").setTextContent("Done."), "conclusions-signature"),
         defect("the preface does not say when the paper is presented", false, true,
             d -> unwrap(AknSupport.elements(d, "docDate").get(0)), "preface-identity", "work-date-is-the-papers"),
+        defect("the preface does not say what category the paper is", false, true,
+            d -> unwrap(AknSupport.elements(d, "docType").get(0)), "preface-identity"),
+        defect("the preface names the court twice", false, true,
+            d -> append(AknSupport.elements(d, "preface").get(0), "p").appendChild(AknSupport.elements(d, "courtType").get(0).cloneNode(true)), "preface-identity"),
+        defect("the full stop that ends the sentence of the date is inside the docDate", false, true,
+            d -> includeTheStop(AknSupport.elements(d, "docDate").get(0)), "preface-datum-without-stop"),
+        defect("the full stop that ends the sentence of the category is inside the docType", false, true,
+            d -> includeTheStop(AknSupport.elements(d, "docType").get(0)), "preface-datum-without-stop"),
         // (a) Signature
         defect("the signature part says neither that the paper is unsigned nor that it is signed", false, true,
             d -> setText(sentence(d, "a_unsigned", "Unsigned."), "Draft."), "signature-states-state"),
+        defect("the state of the paper is a word that is neither Unsigned nor Signed", false, true,
+            d -> AknSupport.elements(d, "docStatus").get(0).setTextContent("Draft"), "signature-states-state"),
         defect("a signed paper also says that it is unsigned", true, true,
-            d -> append(AknSupport.children(element(d, "a_signed"), "content").get(0), "p").setTextContent("Unsigned."), "signature-not-both", "unsigned-has-no-signer"),
+            d -> append(append(element(d, "a_signed"), "p"), "docStatus").setTextContent("Unsigned"), "signature-states-state"),
         defect("a signed paper has no signer", true, true,
             d -> { remove(element(d, "a_signer_1")); remove(element(d, "a_signer_2")); }, "signed-has-signer"),
         defect("an unsigned paper has a signer", false, true,
-            d -> element(d, "a_unsigned").setAttribute("class", "signer"), "unsigned-has-no-signer"),
+            d -> element(d, "a_unsigned").setAttribute("class", "signer"), "unsigned-has-no-signer", "signer-signs"),
+        defect("an unsigned paper has a signature", false, true,
+            d -> append(sentence(d, "a_unsigned", "Unsigned."), "signature").setTextContent("A. Fixture"), "unsigned-has-no-signature", "signature-is-of-a-signer"),
         defect("a signer paragraph is not in the signature part", false, true,
-            d -> element(d, "b_1_1").setAttribute("class", "signer"), "signer-in-signature", "signer-states-contact"),
+            d -> element(d, "b_1_1").setAttribute("class", "signer"), "signer-in-signature", "signer-signs", "signer-states-contact"),
+        defect("a signer does not sign", true, true,
+            d -> unwrap(AknSupport.elements(element(d, "a_signer_1"), "signature").get(0)), "signer-signs"),
+        defect("a signer signs twice", true, true,
+            d -> append(sentence(d, "a_signer_1", "A. Fixture"), "signature").setTextContent("again"), "signer-signs"),
+        defect("a signature is not a signer's", true, true,
+            d -> append(sentence(d, "a_signed", "Signed"), "signature").setTextContent("A. Fixture"), "signature-is-of-a-signer"),
         defect("a signer does not state the contact details", true, true,
             d -> replaceInText(sentence(d, "a_signer_1", "Address, e-mail address, and telephone number:"), "Address, e-mail address, and telephone number:", "Reachable at:"),
             "signer-states-contact"),
+        defect("a paragraph of the signature states nothing", false, false,
+            d -> sentences(d, "a_verification").forEach(DomEdit::remove), "signature-paragraph-has-sentences"),
         // (b) Representations to the Court
         defect("subdivision (b) lacks (b)(3)", false, true,
             d -> remove(element(d, "b_3")), "representations-sections"),

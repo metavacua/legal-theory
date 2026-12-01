@@ -1,7 +1,6 @@
 package io.github.metavacua.rule11.render.akn;
 
 import java.util.ArrayList;
-import java.util.EnumMap;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
@@ -9,9 +8,9 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
 import java.util.Set;
+import java.util.function.Function;
 
 import io.github.metavacua.rule11.document.Heading;
-import io.github.metavacua.rule11.document.Level;
 import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.Numeral;
 
@@ -26,9 +25,6 @@ import io.github.metavacua.rule11.document.Numeral;
  */
 final class EIds {
 
-  /** The element that each level of a document is written as. The document itself is the {@code doc} element, and no node of a document is a document. */
-  private static final Map<Level, String> ELEMENTS = new EnumMap<>(Map.of(Level.PART, "part", Level.SECTION, "section", Level.SUBSECTION, "subsection", Level.PARAGRAPH, "paragraph"));
-
   /** The names that the convention gives to the elements that the renderer writes where they differ from the element's own (5.4.2). */
   private static final Map<String, String> REFERENCES = Map.of("section", "sec", "subsection", "subsec", "paragraph", "para");
 
@@ -37,11 +33,6 @@ final class EIds {
 
   /** The context of an element with this eId; the empty eId is the document, which gives no prefix. */
   EIds(String eId) { this.eId = Objects.requireNonNull(eId, "eId"); }
-
-  /** The element that a node of the document is written as: {@code part}, {@code section}, {@code subsection} or {@code paragraph}. */
-  static String elementOf(Node node) {
-    return Objects.requireNonNull(ELEMENTS.get(node.level()), () -> "no element for a node of the level " + node.level());
-  }
 
   /**
    * The number that a numeral gives its element: its last label or its item number, without the punctuation (5.4.3): {@code 2} of {@code (b)(2)}, {@code a} of
@@ -66,21 +57,21 @@ final class EIds {
   String next(String name) { return within(name, String.valueOf(counts.merge(name, 1, Integer::sum))); }
 
   /**
-   * The eIds, in this context, of nodes that stand together in it. A node that has a numeral has the number that the numeral gives. One that has none is counted, from
+   * The eIds, in this context, of nodes that stand together in it, each written as the element that the function gives. A node that has a numeral has the number that the numeral gives. One that has none is counted, from
    * 1, among the nodes of its element that have none, and takes the first count that no node of its element that has a numeral has taken: so the number of a node
    * never depends on nodes of another element, and the number of a node with a numeral never depends on the others.
    */
-  List<String> eIdsOf(List<? extends Node> siblings) {
+  List<String> eIdsOf(List<? extends Node> siblings, Function<? super Node, String> elementOf) {
     List<Optional<Numeral>> numerals = siblings.stream().map(node -> node.heading().flatMap(Heading::numeral)).toList();
     Map<String, Set<String>> numbered = new HashMap<>();
     for (int i = 0; i < siblings.size(); i++) {
-      String element = elementOf(siblings.get(i));
+      String element = elementOf.apply(siblings.get(i));
       numerals.get(i).ifPresent(numeral -> numbered.computeIfAbsent(element, key -> new HashSet<>()).add(numberOf(numeral)));
     }
     Map<String, Integer> counted = new HashMap<>();
     List<String> eIds = new ArrayList<>();
     for (int i = 0; i < siblings.size(); i++) {
-      String element = elementOf(siblings.get(i));
+      String element = elementOf.apply(siblings.get(i));
       if (numerals.get(i).isPresent()) {
         eIds.add(within(element, numberOf(numerals.get(i).get())));
         continue;

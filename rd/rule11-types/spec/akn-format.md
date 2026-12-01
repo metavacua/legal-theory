@@ -13,31 +13,40 @@ akomaNtoso (xmlns = the Akoma Ntoso namespace, declared here and nowhere else)
     meta                     the metadata block: the identification derived from the paper, the rest carried (see below)
     preface                  the identity of the paper
       p > docTitle           the title
-      p                      the category, in the rule's words ("Other paper.")
-      p                      the court
+      p > docType            the category, in the rule's words ("Other paper"); the full stop that ends the sentence is text of the p
+      p > courtType          the court ("The court: " is text of the p, and so is the full stop)
       p > docProponent       who presents the paper; @refersTo is the element of the metadata that is the proponent, if the options name one
-      p > docDate            when; @date is the typed date in ISO 8601 (2026-11-23), the text is the date as the paper writes it
+      p > docDate            when; @date is the typed date in ISO 8601 (2026-11-23), the text is the date as the paper writes it, without the full stop
       p                      the matter
     mainBody
-      part                   (a) Signature: num "(a)", heading "Signature", then the paragraphs of the state the paper is in; GUID a, eId part_a
       part                   (b) Representations to the Court: num "(b)", heading, then its four sections, in the rule's order; GUID b, eId part_b
         section              (b)(1) the purpose; GUID b_1, eId part_b__sec_1
         section              (b)(2) the legal contentions; GUID b_2, eId part_b__sec_2
         section              (b)(3) the factual contentions: subsection b_3_supported and/or subsection b_3_identified, in that order; GUID b_3, eId part_b__sec_3
         section              (b)(4) the denials: nothing, or one paragraph b_4_none, or subsection b_4_warranted and/or subsection b_4_identified; GUID b_4, eId part_b__sec_4
+    conclusions              where the vocabulary has "closing formulas, date and signature"
+      blockContainer         (a) Signature: num "(a)", heading "Signature", then the paragraphs of the state the paper is in; GUID a, eId blockContainer_a
+        blockContainer       one for each paragraph: the signers (class signer), then the signed paragraph; or the unsigned paragraph; and the verification, if any
+          p                  one for each sentence; the state of the paper is a docStatus in it, and each signer a signature
 ```
+
+Subdivision (a) is in the `conclusions` and not in the `mainBody` before (b), where the typed document and the XHTML have it: the vocabulary has the signature in the closing element,
+and the `conclusions` follow the `mainBody` in the schema. It cannot be a `part`, which the `conclusions` cannot hold, so the part and its paragraphs are `blockContainer`s, the element
+that the vocabulary has in the conclusions for "many individual block elements in a block context", and a `blockContainer` has a `num` and a `heading` as a part has. What is compared
+between the Akoma Ntoso and the other formats is compared by the id of the node (`GUID`), and not by the place in the document.
 
 ## Nodes
 
-Every part, section, subsection and paragraph of the document is the element of its level: `part`, `section`, `subsection`, `paragraph`. Its `GUID` is the id of
-the node (see Identifiers, below) and its `eId` is made from its place.
+Every node of the main body, that is, every part, section, subsection and paragraph, is the element of its level: `part`, `section`, `subsection`, `paragraph`. Every node of the
+conclusions, the part and its paragraphs, is a `blockContainer`. Its `GUID` is the id of the node (see Identifiers, below) and its `eId` is made from its place.
 
-A node holds, in this order: an optional `num`, an optional `heading`, then either other nodes (a part, a section, a subsection) or a `content` (a paragraph).
+A node holds, in this order: an optional `num`, an optional `heading`, then either other nodes (a part, a section, a subsection) or, for a paragraph, a `content` that holds its `p`
+(in the conclusions, a paragraph holds its `p` itself).
 A heading that begins with a numeral gives `num` (the numeral: `(b)(2)`, `1.`) and `heading` (the rest, without the space that separates them); a heading with
 no numeral is only a `heading`; a node with no heading has neither.
 
 A paragraph's `content` holds one `p` for each sentence of the paragraph, in order. The text of the `p` is the text of the sentence, exactly: no white space
-is added at its start, at its end, or inside it. An element that holds text (`p`, `num`, `heading`, `docTitle`, `docProponent`, `docDate`, `ref`) has no
+is added at its start, at its end, or inside it. An element that holds text (`p`, `num`, `heading`, `docTitle`, `docType`, `courtType`, `docProponent`, `docDate`, `docStatus`, `signature`, `ref`) has no
 white space but the text's own. A datum that links to its source (a piece of evidence, an authority, the place where an identification is made) is a
 `ref[@href]` whose text is the datum's text; the href is the datum's link as the `LinkPolicy` of the renderer gives it (for the repository's certification:
 relative to the matter's directory, with the prefix `docs/court-record/matters/platform-tos-constitutional-limits/` removed; an absolute URI such as
@@ -72,7 +81,8 @@ locally, in the context of the element. The convention's `wId` (5.3, 5.5.2: the 
 
 ## What a paragraph is
 
-The paragraphs whose id is not fixed by their kind name their kind in `class`. The others are known by their fixed id, which is their `GUID`.
+The paragraphs whose id is not fixed by their kind name their kind in `class`. The others are known by their fixed id, which is their `GUID`. The paragraphs of `a` are
+`blockContainer`s of the conclusions; the others are `paragraph`s of the main body.
 
 | paragraph | `GUID` | `class` | `@refersTo` | sentences |
 |---|---|---|---|---|
@@ -90,6 +100,27 @@ The paragraphs whose id is not fixed by their kind name their kind in `class`. T
 
 The contention's text is the first `p` of its paragraph, and is exactly what the author wrote (a `Content` of the model: it never carries a link, so a
 reference inside the author's own text is not carried into the file).
+
+## What a sentence marks
+
+A sentence is the text of a `p`, exactly. Where the vocabulary has an element for what a sentence is about, the element holds that and nothing else: not the label before it
+(`The court:`), not the space, not the colon, and not the full stop that ends the sentence, which are text of the `p` before and after it. The renderer marks, by the kind of the sentence:
+
+| sentence | element | holds | attributes |
+|---|---|---|---|
+| the category of the paper | `docType` | the category (`Pleading`) | |
+| the court | `courtType` | the court's name | |
+| who presents the paper | `docProponent` | the proponent as the author states it | `refersTo`: the element of the metadata that is the proponent |
+| when | `docDate` | the date as the paper writes it | `date`: the typed date, `YYYY-MM-DD` |
+| the paper is unsigned | `docStatus` | `Unsigned` | |
+| the paper is signed (`Signed: ...`) | `docStatus` | `Signed` | |
+| a signer, and the capacity | `signature` | the signer and the capacity, `A. Fixture (a placeholder), attorney of record` | |
+
+The state of the paper is in the markup, and not only in the text: a document has one `docStatus`, in subdivision (a), that says `Unsigned` or `Signed`; a signed paper has a paragraph
+for each signer (class `signer`) with one `signature` in it, and an unsigned paper has no signer and no `signature`. `rule11-akn.sch` states this (`signature-states-state`,
+`signed-has-signer`, `unsigned-has-no-signer`, `unsigned-has-no-signature`, `signer-signs`, `signature-is-of-a-signer`). The date of the signature is text of the sentence
+`Signed: 3 January 2000 (sha256:...).` and is not marked by a `date` element: the model holds that date as text (the signed sentence, unlike the sentence of the paper's own date, has no typed
+date), a `date` element must have its `date` attribute, and the renderer does not read a date out of text. The contact lines and the digest are text.
 
 ## The metadata block
 

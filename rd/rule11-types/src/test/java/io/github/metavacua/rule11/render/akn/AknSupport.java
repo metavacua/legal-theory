@@ -142,10 +142,16 @@ final class AknSupport {
     return children(parent).stream().filter(e -> e.getLocalName().equals(local)).toList();
   }
 
-  /** The text of each {@code p} in the {@code content} of a paragraph, in order. */
-  static List<String> sentenceTexts(Element paragraph) {
+  /** The element that holds the {@code p} of a paragraph: its {@code content}, or, for a block container of the conclusions, the container itself. */
+  static Element sentencesOf(Element paragraph) {
+    if (paragraph.getLocalName().equals("blockContainer")) return paragraph;
     List<Element> content = children(paragraph, "content");
     if (content.size() != 1) throw new IllegalStateException("a paragraph has one content, but " + paragraph.getAttribute("eId") + " has " + content.size());
-    return children(content.get(0), "p").stream().map(Element::getTextContent).toList();
+    return content.get(0);
+  }
+
+  /** The text of each {@code p} of a paragraph, in order. */
+  static List<String> sentenceTexts(Element paragraph) {
+    return children(sentencesOf(paragraph), "p").stream().map(Element::getTextContent).toList();
   }
 }

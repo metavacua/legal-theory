@@ -14,10 +14,9 @@ final class DomEdit {
   /** The element that is the node with the id: the element whose {@code GUID} it is. */
   static Element element(Document d, String id) { return AknSupport.byGuid(d, id); }
 
-  /** The sentences ({@code p}) of a paragraph, in order. */
+  /** The sentences ({@code p}) of a paragraph, in order: those of its {@code content}, or, for a block container of the conclusions, its own. */
   static List<Element> sentences(Document d, String paragraphId) {
-    Element content = AknSupport.children(element(d, paragraphId), "content").get(0);
-    return AknSupport.children(content, "p");
+    return AknSupport.children(AknSupport.sentencesOf(element(d, paragraphId)), "p");
   }
 
   /** The first sentence of the paragraph whose text starts with {@code prefix}. */

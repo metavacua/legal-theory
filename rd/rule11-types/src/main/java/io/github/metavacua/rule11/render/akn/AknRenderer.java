@@ -4,10 +4,13 @@ import java.io.IOException;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
+import java.util.EnumMap;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Objects;
 import java.util.Set;
+import java.util.function.Function;
 
 import org.w3c.dom.Element;
 import org.w3c.dom.NodeList;
@@ -15,14 +18,18 @@ import org.w3c.dom.NodeList;
 import io.github.metavacua.rule11.document.Clause;
 import io.github.metavacua.rule11.document.Datum;
 import io.github.metavacua.rule11.document.Heading;
+import io.github.metavacua.rule11.document.Level;
 import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.Paragraph;
 import io.github.metavacua.rule11.document.Punctuation;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Span;
+import io.github.metavacua.rule11.document.paper.CategorySentence;
+import io.github.metavacua.rule11.document.paper.CourtSentence;
+import io.github.metavacua.rule11.document.paper.DateSentence;
 import io.github.metavacua.rule11.document.paper.Document;
 import io.github.metavacua.rule11.document.paper.Identity;
-import io.github.metavacua.rule11.document.paper.IdentityParagraph;
+import io.github.metavacua.rule11.document.paper.ProponentSentence;
 import io.github.metavacua.rule11.document.representations.ArgumentWarrant;
 import io.github.metavacua.rule11.document.representations.BeliefDenialParagraph;
 import io.github.metavacua.rule11.document.representations.ExistingLawWarrant;
@@ -34,8 +41,11 @@ import io.github.metavacua.rule11.document.representations.SupportedParagraph;
 import io.github.metavacua.rule11.document.representations.WarrantedDenialParagraph;
 import io.github.metavacua.rule11.document.signature.SignaturePart;
 import io.github.metavacua.rule11.document.signature.SignedParagraph;
+import io.github.metavacua.rule11.document.signature.SignedSentence;
 import io.github.metavacua.rule11.document.signature.SignerParagraph;
+import io.github.metavacua.rule11.document.signature.SignerSentence;
 import io.github.metavacua.rule11.document.signature.UnsignedParagraph;
+import io.github.metavacua.rule11.document.signature.UnsignedSentence;
 import io.github.metavacua.rule11.document.signature.VerificationParagraph;
 import io.github.metavacua.rule11.render.DomWriter;
 import io.github.metavacua.rule11.render.Renderer;
@@ -49,14 +59,20 @@ import io.github.metavacua.rule11.shared.Checks;
  * <li>{@code meta}: the metadata block. Its {@code identification} is derived from the paper, as the Naming Convention has it ({@link FrbrIdentity}), so that
  * each paper, and each selection of a paper, has IRIs of its own; the rest of the block (the classification, the references) belongs to the matter and is carried
  * as it was found in the {@link AknMeta} the renderer was made with;</li>
- * <li>{@code preface}: the identity of the paper. A {@code p} holds the {@code docTitle}; then one {@code p} for each sentence of the identity, in which
- * the proponent's sentence is wrapped in a {@code docProponent} (with the {@code refersTo} that the {@link AknOptions} give) and the date's sentence in a
- * {@code docDate} whose {@code date} is the date in ISO 8601;</li>
- * <li>{@code mainBody}: the parts of the document. Every part, section, subsection and paragraph is a {@code part}, {@code section}, {@code subsection}
- * or {@code paragraph}. Its {@code GUID} is the node's id (the application's own identifier of it, which the database and the other formats know it by, and which
- * the Naming Convention leaves to the application), and its {@code eId} is made from its place by the Naming Convention (5.4): {@code part_b__sec_2__para_1}.
- * A heading that begins with a numeral becomes a {@code num} (the numeral) and a {@code heading} (the rest); a paragraph's {@code content} holds a {@code p} for
- * each of its sentences, and a datum that links to its source is a {@code ref}.</li>
+ * <li>{@code preface}: the identity of the paper. A {@code p} holds the {@code docTitle}; then one {@code p} for each sentence of the identity, in which what the
+ * vocabulary has an element for is marked: the category of the paper is a {@code docType}, the court a {@code courtType}, who presents the paper a {@code docProponent}
+ * (with the {@code refersTo} that the {@link AknOptions} give) and when a {@code docDate} whose {@code date} is the date in ISO 8601. The element holds the datum
+ * and nothing else: the label before it ({@code The court:}) and the full stop after it are text of the {@code p};</li>
+ * <li>{@code mainBody}: subdivision (b), Representations to the Court (and any other part of the document that is not the identity and not the signature).
+ * Every part, section, subsection and paragraph is a {@code part}, {@code section}, {@code subsection} or {@code paragraph}. Its {@code GUID} is the node's id
+ * (the application's own identifier of it, which the database and the other formats know it by, and which the Naming Convention leaves to the application), and
+ * its {@code eId} is made from its place by the Naming Convention (5.4): {@code part_b__sec_2__para_1}. A heading that begins with a numeral becomes a
+ * {@code num} (the numeral) and a {@code heading} (the rest); a paragraph's {@code content} holds a {@code p} for each of its sentences, and a datum that
+ * links to its source is a {@code ref};</li>
+ * <li>{@code conclusions}: subdivision (a), Signature, which is where the vocabulary has "closing formulas, date and signature". The part and each of its
+ * paragraphs is a {@code blockContainer} (the {@code conclusions} cannot hold a {@code part}), with the {@code GUID} and the {@code eId} that a node of the main
+ * body has, and a paragraph's sentences are the {@code p} of its {@code blockContainer}. The state of the paper is a {@code docStatus}, {@code Unsigned} or
+ * {@code Signed}, and each signer, with the capacity in which the signer signs, is a {@code signature}.</li>
  * </ul>
  *
  * <p>A paragraph whose id is not fixed by its kind names its kind in {@code class}: {@code legal-contention} (with a {@code refersTo}: {@code #new-law} if
@@ -64,6 +80,9 @@ import io.github.metavacua.rule11.shared.Checks;
  * warranted by existing law alone), {@code factual-contention}, {@code likely-evidentiary-support}, {@code warranted-denial}, {@code belief-denial} and
  * {@code signer}. The other paragraphs are known by their fixed ids, which are their {@code GUID} ({@code a_unsigned}, {@code a_signed}, {@code a_verification},
  * {@code b_1_1}, {@code b_4_none}).
+ *
+ * <p>What the renderer knows by name is the sentences that have an element of the vocabulary ({@link #marks}) and the paragraphs that it marks with a class
+ * ({@link #kind}); every other node and every other sentence is written as the generic structure that it is.
  *
  * <p>The document is built as a DOM of the JDK and written by {@link DomWriter}. No white space is added inside any element that has text. The format is
  * specified in {@code spec/akn-format.md}, and {@code spec/rule11-akn.sch} states what the Akoma Ntoso schema cannot. For the repository's certification:
@@ -126,20 +145,21 @@ public final class AknRenderer implements Renderer {
     Element doc = add(root, "doc", "name", DOCUMENT_NAME);
     metadata(add(doc, "meta"), FrbrIdentity.of(document, options.proponent()));
     preface(add(doc, "preface"), document.identity());
-    Element mainBody = add(doc, "mainBody");
-    List<Node> parts = document.children().stream().filter(node -> !(node instanceof Identity)).toList();
-    List<String> eIds = new EIds("").eIdsOf(parts);
-    for (int i = 0; i < parts.size(); i++) node(mainBody, parts.get(i), eIds.get(i));
+    List<Node> body = new ArrayList<>();
+    List<Node> closing = new ArrayList<>();
+    for (Node node : document.children()) {
+      if (node instanceof SignaturePart) closing.add(node);
+      else if (!(node instanceof Identity)) body.add(node);
+    }
+    region(add(doc, "mainBody"), Region.MAIN_BODY, body);
+    region(add(doc, "conclusions"), Region.CONCLUSIONS, closing);
     requireUniqueEIds(dom);
     xml.write(dom, INLINE, out);
   }
 
   /** A new element of Akoma Ntoso, the last child of the parent, with the attributes given as names and values in turn. */
   private static Element add(Element parent, String name, String... attributes) {
-    Element child = parent.getOwnerDocument().createElementNS(AknMeta.NAMESPACE, name);
-    for (int i = 0; i < attributes.length; i += 2) child.setAttributeNS(null, attributes[i], attributes[i + 1]);
-    parent.appendChild(child);
-    return child;
+    return DomWriter.element(parent, AknMeta.NAMESPACE, name, attributes);
   }
 
   // ------------------------------------------------------------------------------------------------ metadata
@@ -197,36 +217,56 @@ public final class AknRenderer implements Renderer {
   // ------------------------------------------------------------------------------------------------ preface
 
   private void preface(Element preface, Identity identity) {
-    IdentityParagraph facts = identity.paragraph();
     EIds scope = new EIds("");   // the preface holds no node: a link in it is numbered in the document
     add(add(preface, "p"), "docTitle").setTextContent(identity.title().text());
-    inline(add(preface, "p"), scope, spans(facts.category()));
-    inline(add(preface, "p"), scope, spans(facts.court()));
-    Element proponent = add(add(preface, "p"), "docProponent");
-    options.proponent().ifPresent(reference -> proponent.setAttributeNS(null, "refersTo", reference.refersTo()));
-    inline(proponent, scope, spans(facts.proponent()));
-    inline(add(add(preface, "p"), "docDate", "date", DateTimeFormatter.ISO_LOCAL_DATE.format(facts.date().value())), scope, spans(facts.date()));
-    inline(add(preface, "p"), scope, spans(facts.matter()));
+    for (Sentence sentence : identity.paragraph().sentences()) sentence(add(preface, "p"), scope, sentence);
   }
 
-  // ------------------------------------------------------------------------------------------------ main body
+  // ------------------------------------------------------------------------------------------------ the nodes of the document
+
+  /** The element that each level of the hierarchy of the main body is written as. The document itself is the {@code doc} element, and no node of a document is a document. */
+  private static final Map<Level, String> HIERARCHY = new EnumMap<>(Map.of(Level.PART, "part", Level.SECTION, "section", Level.SUBSECTION, "subsection", Level.PARAGRAPH, "paragraph"));
 
   /**
-   * A node of the document: the element of its level, with the node's id as its {@code GUID} (the application's own identifier, which the other formats and the
-   * database know it by) and its eId built from its context and its number; then its heading, its sentences and the nodes within it.
+   * The two regions of an Akoma Ntoso document that hold the nodes of the document, and how each writes them. The main body is a hierarchy: the element of a node is
+   * that of its level, and the sentences of a paragraph are the {@code p} of a {@code content}. The conclusions are blocks, which cannot hold a hierarchy: the element
+   * of a node of any level is a {@code blockContainer}, and the sentences of a paragraph are the {@code p} of the container itself.
    */
-  private void node(Element parent, Node node, String eId) {
-    Element e = add(parent, EIds.elementOf(node), "GUID", node.id(), "eId", eId);
+  private enum Region {
+    MAIN_BODY(node -> Objects.requireNonNull(HIERARCHY.get(node.level()), () -> "no element for a node of the level " + node.level()), true),
+    CONCLUSIONS(node -> "blockContainer", false);
+
+    private final Function<Node, String> element;
+    private final boolean sentencesInContent;
+
+    Region(Function<Node, String> element, boolean sentencesInContent) {
+      this.element = element;
+      this.sentencesInContent = sentencesInContent;
+    }
+  }
+
+  /** The nodes of a region, in order, each with the eId that its place gives it. */
+  private void region(Element into, Region region, List<Node> nodes) {
+    List<String> eIds = new EIds("").eIdsOf(nodes, region.element);
+    for (int i = 0; i < nodes.size(); i++) node(into, region, nodes.get(i), eIds.get(i));
+  }
+
+  /**
+   * A node of the document: the element of its level in its region, with the node's id as its {@code GUID} (the application's own identifier, which the other
+   * formats and the database know it by) and its eId built from its context and its number; then its heading, its sentences and the nodes within it.
+   */
+  private void node(Element parent, Region region, Node node, String eId) {
+    Element e = add(parent, region.element.apply(node), "GUID", node.id(), "eId", eId);
     EIds scope = new EIds(eId);
     if (node instanceof Paragraph paragraph) kind(paragraph, e);
     node.heading().ifPresent(heading -> numberAndHeading(heading, e, scope));
     if (!node.sentences().isEmpty()) {
-      Element content = add(e, "content", "eId", scope.within("content"));
-      for (Sentence sentence : node.sentences()) inline(add(content, "p"), scope, spans(sentence));
+      Element sentences = region.sentencesInContent ? add(e, "content", "eId", scope.within("content")) : e;
+      for (Sentence sentence : node.sentences()) sentence(add(sentences, "p"), scope, sentence);
     }
     List<? extends Node> children = node.children();
-    List<String> eIds = scope.eIdsOf(children);
-    for (int i = 0; i < children.size(); i++) node(e, children.get(i), eIds.get(i));
+    List<String> eIds = scope.eIdsOf(children, region.element);
+    for (int i = 0; i < children.size(); i++) node(e, region, children.get(i), eIds.get(i));
   }
 
   /** A heading that begins with a numeral is a {@code num}, the numeral, and a {@code heading}, the rest without the space that separates them. */
@@ -247,6 +287,53 @@ public final class AknRenderer implements Renderer {
     List<Span> spans = new ArrayList<>();
     for (Clause clause : sentence.clauses()) spans.addAll(clause.spans());
     return spans;
+  }
+
+  /** A run of the spans of a sentence, from the first to the one before {@code to}, that an element of Akoma Ntoso marks, with the attributes of the element. */
+  private record Mark(int from, int to, String element, String... attributes) { }
+
+  /**
+   * The run of spans of a clause that is not punctuation at its start or its end: what the clause is about, without the colon of its label, the spaces and the full
+   * stop. It is marked by the element, and the punctuation stays text of the {@code p}.
+   */
+  private static List<Mark> core(List<Clause> clauses, int clause, String element, String... attributes) {
+    int offset = clauses.subList(0, clause).stream().mapToInt(c -> c.spans().size()).sum();
+    List<Span> spans = clauses.get(clause).spans();
+    int from = 0;
+    while (from < spans.size() && spans.get(from) instanceof Punctuation) from++;
+    int to = spans.size();
+    while (to > from && spans.get(to - 1) instanceof Punctuation) to--;
+    return from < to ? List.of(new Mark(offset + from, offset + to, element, attributes)) : List.of();
+  }
+
+  /**
+   * The runs of spans of a sentence for which the vocabulary has an element, in order. This is one of the two places where the renderer knows the kinds of
+   * sentence by name (the other is {@link #kind}): the sentences of the identity (the category of the paper, the court, who presents the paper, when) and of the
+   * signature (the state of the paper, who signs). The element holds what the sentence is about, which is its last clause (the value of a label), except for the state
+   * of the paper, which is its first (the label {@code Signed:}; the sentence {@code Unsigned.} has one clause). Any other sentence has no mark: it is text.
+   */
+  private List<Mark> marks(Sentence sentence) {
+    List<Clause> clauses = sentence.clauses();
+    int last = clauses.size() - 1;
+    if (sentence instanceof CategorySentence) return core(clauses, last, "docType");
+    if (sentence instanceof CourtSentence) return core(clauses, last, "courtType");
+    if (sentence instanceof ProponentSentence) return core(clauses, last, "docProponent", options.proponent().map(reference -> new String[] {"refersTo", reference.refersTo()}).orElse(new String[0]));
+    if (sentence instanceof DateSentence date) return core(clauses, last, "docDate", "date", DateTimeFormatter.ISO_LOCAL_DATE.format(date.value()));
+    if (sentence instanceof UnsignedSentence || sentence instanceof SignedSentence) return core(clauses, 0, "docStatus");
+    if (sentence instanceof SignerSentence) return core(clauses, last, "signature");
+    return List.of();
+  }
+
+  /** A sentence as the content of a {@code p}: its text exactly, with the elements that {@link #marks} gives around the runs that it marks. */
+  private void sentence(Element p, EIds scope, Sentence sentence) {
+    List<Span> spans = spans(sentence);
+    int from = 0;
+    for (Mark mark : marks(sentence)) {
+      inline(p, scope, spans.subList(from, mark.from()));
+      inline(add(p, mark.element(), mark.attributes()), scope, spans.subList(mark.from(), mark.to()));
+      from = mark.to();
+    }
+    inline(p, scope, spans.subList(from, spans.size()));
   }
 
   /**
