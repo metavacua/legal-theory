@@ -1,5 +1,7 @@
 package io.github.metavacua.rule11.document.paper;
 
+import static io.github.metavacua.rule11.rule.ProvisionId.B_LEAD_PRESENTING;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
@@ -10,8 +12,10 @@ import io.github.metavacua.rule11.document.Datum;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Span;
+import io.github.metavacua.rule11.rule.Provision;
 
 /** The court to which the paper is presented: {@code The court: ...} ("By presenting to the court a pleading, written motion, or other paper"). */
+@Provision(B_LEAD_PRESENTING)
 public record CourtSentence(Datum court) implements Sentence {
 
   public CourtSentence {

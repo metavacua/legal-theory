@@ -1,5 +1,7 @@
 package io.github.metavacua.rule11.document.representations;
 
+import static io.github.metavacua.rule11.rule.ProvisionId.B_3_ANTICIPATED;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
@@ -10,8 +12,10 @@ import io.github.metavacua.rule11.document.Content;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.Span;
+import io.github.metavacua.rule11.rule.Provision;
 
 /** The further investigation or discovery: {@code Further investigation or discovery: ...}, as the signer states it. */
+@Provision(B_3_ANTICIPATED)
 public record PlanSentence(Content plan) implements Sentence {
 
   public PlanSentence {

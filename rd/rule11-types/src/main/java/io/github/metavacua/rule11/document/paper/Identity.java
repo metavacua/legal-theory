@@ -13,7 +13,10 @@ import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.Section;
 import io.github.metavacua.rule11.rule.Provision;
 
-/** What identifies the paper: its title, as the heading, and the paragraph that gives its category, the court, who presents it, when, and in what matter. */
+/**
+ * What identifies the paper: its title, as the heading, and the paragraph that gives its category, the court, who presents it, when, and in what matter. The title is the
+ * author's own; the rule asks for none, and it heads the paper because a reader must be told which paper it is.
+ */
 @Provision({A_S1_PAPER, B_LEAD_PRESENTING})
 public record Identity(Content title, IdentityParagraph paragraph) implements Section {
 

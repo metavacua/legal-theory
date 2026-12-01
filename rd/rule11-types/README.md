@@ -22,7 +22,8 @@ It does not judge a paper, score it, or predict how any body would decide. It ho
 
 ## How it works
 
-* `src/main/java/io/github/metavacua/rule11/` holds the model. `rule` has the outline of the rule as an enum, `ProvisionId`, and `@Provision`, which every type that carries a phrase of the rule names.
+* `src/main/java/io/github/metavacua/rule11/` holds the model. `rule` has the outline of the rule as an enum, `ProvisionId`, `@Provision`, which every type that carries a phrase of the rule names, and `@NotInRule`, which a type of a document that no phrase of the rule asks for (the proponent, the date and the matter of the paper,
+  the date and digest of a signing, the means of derivation, the signer's account of the inquiry) uses to say so, with its reason: a test fails on a node or a sentence of a document that has neither, and `mapping.md` lists the exceptions.
   `domain` is what the rule talks about: a `Paper<R extends Regime>` is an `UnsignedPaper` or a `SignedPaper`; its body has the purpose, the legal contentions (each warranted by existing law or by a nonfrivolous
   argument, at least one), the factual contentions (each with evidentiary support or specifically identified as likely to have it), the denials (each warranted on the evidence or specifically identified as based on belief
   or a lack of information). `document` is the paper that the rule specifies, as types: one record per kind of part, section, subsection, paragraph and sentence, and spans of text that have one of five sources. `compose`

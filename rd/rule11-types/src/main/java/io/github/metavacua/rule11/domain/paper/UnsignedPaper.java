@@ -30,7 +30,10 @@ public record UnsignedPaper<R extends Regime>(PaperContent<R> content) implement
     return new UnsignedPaper<>(new PaperContent<>(regime, header, body));
   }
 
-  /** Binds the paper to a signature that a person supplied. The model never produces a signature. */
+  /**
+   * Binds the paper to a signature that a person supplied. The model never produces a signature, and it does not check the digest that the signature holds against
+   * the content of the paper: the digest is of the paper's document, which the domain does not know. A reader can recompute it from the document.
+   */
   public SignedPaper<R> sign(Signature signature) { return new SignedPaper<>(content, signature); }
 
   /**

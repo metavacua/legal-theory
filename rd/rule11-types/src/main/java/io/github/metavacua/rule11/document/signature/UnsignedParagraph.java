@@ -1,5 +1,7 @@
 package io.github.metavacua.rule11.document.signature;
 
+import static io.github.metavacua.rule11.rule.ProvisionId.A_S4_UNSIGNED;
+
 import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
@@ -7,8 +9,10 @@ import java.util.Optional;
 import io.github.metavacua.rule11.document.Heading;
 import io.github.metavacua.rule11.document.Paragraph;
 import io.github.metavacua.rule11.document.Sentence;
+import io.github.metavacua.rule11.rule.Provision;
 
 /** "Unsigned." and the empty slot for "the signer's address, e-mail address, and telephone number". */
+@Provision(A_S4_UNSIGNED)
 public record UnsignedParagraph(UnsignedSentence status, EmptyContactSentence contact) implements Paragraph {
 
   public UnsignedParagraph {

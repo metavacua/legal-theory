@@ -140,6 +140,10 @@ A test reads the dependencies of every class from the bytecode, with the JDK's `
 * The means by which an item of evidence yields the figures that a contention states (the query that the author wrote after "Query:") is an `EvidenceLink.derivation` in the model and a `fact_evidence.derivation` in the store, and a `DerivationSentence` in the document: the author's text, kept as written
   (the lead-in and each query on a line of its own), after the sentence that names the support. The rule does not ask for it and a reader who weighs the support needs it, so the type is declared `@NotInRule` with that reason. Each format writes it as what it is: code in the Markdown, preformatted text in the
   XHTML (`white-space: pre-wrap`), a `block` named `sql` in the Akoma Ntoso. Its origin names the item (`<fact>/derivation/<evidence>`), and an oracle requires that the item be one that the paragraph cites.
+* Every node and every sentence of a document is derived from the rule or says that it is not. The type names the phrases that ask for it (`@Provision`), or, if none does, says so and why (`@NotInRule(reason)`); a test fails on a type of the document that is a node or a sentence
+  and has neither, and runs over a seeded bad type to show that it can fail. The exceptions are the proponent, the date and the matter of the paper (the author's own; so is the title, which is the heading of the identity), where an identification is made, the statement that a paper has no denials, the means of derivation of a figure,
+  the signer's account of the inquiry, and the signing date and digest (the digest is this project's way of binding a signature to what it signs, which lets the checks recompute the binding from the file; the signature's own field is supplied by the person who signs and is not checked
+  against the content in the domain, which does not know it). `mapping.md` lists each with its reason.
 * `Node` is the read-only view that renderers use (`level`, `id`, `heading`, `children`, `sentences`); the structure is not in it, it is in the records that implement `Part`, `Section`, `Subsection` and `Paragraph`.
 
 ### Rendering and storage

@@ -93,7 +93,7 @@
     </element>
   </define>
   <define name="IdentityParagraph">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.IdentityParagraph (level paragraph)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.IdentityParagraph (level paragraph); provisions a.s1.paper b.lead.presenting</documentation>
     <element name="section">
       <attribute name="data-level">
         <value type="string">paragraph</value>
@@ -117,7 +117,7 @@
     </element>
   </define>
   <define name="CategorySentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.CategorySentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.CategorySentence (a sentence); provisions a.s1.paper a.s2</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">CategorySentence</value>
@@ -128,7 +128,7 @@
     </element>
   </define>
   <define name="CourtSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.CourtSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.paper.CourtSentence (a sentence); provisions b.lead.presenting</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">CourtSentence</value>
@@ -196,7 +196,7 @@
     </element>
   </define>
   <define name="SignerParagraph">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.SignerParagraph (level paragraph)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.SignerParagraph (level paragraph); provisions a.s1.signed a.s1.unrep</documentation>
     <element name="section">
       <attribute name="data-level">
         <value type="string">paragraph</value>
@@ -215,7 +215,7 @@
     </element>
   </define>
   <define name="SignerSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.SignerSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.SignerSentence (a sentence); provisions a.s1.signed a.s1.unrep</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">SignerSentence</value>
@@ -226,7 +226,7 @@
     </element>
   </define>
   <define name="ContactSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.ContactSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.ContactSentence (a sentence); provisions a.s2</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">ContactSentence</value>
@@ -237,7 +237,7 @@
     </element>
   </define>
   <define name="SignedParagraph">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.SignedParagraph (level paragraph)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.SignedParagraph (level paragraph); provisions a.s1.signed</documentation>
     <element name="section">
       <attribute name="data-level">
         <value type="string">paragraph</value>
@@ -266,7 +266,7 @@
     </element>
   </define>
   <define name="VerificationParagraph">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.VerificationParagraph (level paragraph)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.VerificationParagraph (level paragraph); provisions a.s3</documentation>
     <element name="section">
       <attribute name="data-level">
         <value type="string">paragraph</value>
@@ -284,7 +284,7 @@
     </element>
   </define>
   <define name="VerificationSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.VerificationSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.VerificationSentence (a sentence); provisions a.s3</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">VerificationSentence</value>
@@ -316,7 +316,7 @@
     </element>
   </define>
   <define name="UnsignedParagraph">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.UnsignedParagraph (level paragraph)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.UnsignedParagraph (level paragraph); provisions a.s4.unsigned</documentation>
     <element name="section">
       <attribute name="data-level">
         <value type="string">paragraph</value>
@@ -335,7 +335,7 @@
     </element>
   </define>
   <define name="UnsignedSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.UnsignedSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.UnsignedSentence (a sentence); provisions a.s4.unsigned</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">UnsignedSentence</value>
@@ -346,7 +346,7 @@
     </element>
   </define>
   <define name="EmptyContactSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.EmptyContactSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.signature.EmptyContactSentence (a sentence); provisions a.s2</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">EmptyContactSentence</value>
@@ -476,7 +476,7 @@
     </element>
   </define>
   <define name="PurposeParagraph">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.PurposeParagraph (level paragraph)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.PurposeParagraph (level paragraph); provisions b.1.purpose b.1.examples</documentation>
     <element name="section">
       <attribute name="data-level">
         <value type="string">paragraph</value>
@@ -494,7 +494,7 @@
     </element>
   </define>
   <define name="StatementSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.StatementSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.StatementSentence (a sentence); provisions b.1.purpose b.2.contentions b.3.contentions b.4.denials</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">StatementSentence</value>
@@ -553,14 +553,14 @@
     </choice>
   </define>
   <define name="ArgumentWarrant">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ArgumentWarrant (group)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ArgumentWarrant (group); provisions b.2.argument b.2.modes</documentation>
     <ref name="ArgumentSentence"/>
     <optional>
       <ref name="AnchorsSentence"/>
     </optional>
   </define>
   <define name="ArgumentSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ArgumentSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ArgumentSentence (a sentence); provisions b.2.existing b.2.argument</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">ArgumentSentence</value>
@@ -571,7 +571,7 @@
     </element>
   </define>
   <define name="AnchorsSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.AnchorsSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.AnchorsSentence (a sentence); provisions b.2.existing</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">AnchorsSentence</value>
@@ -582,11 +582,11 @@
     </element>
   </define>
   <define name="ExistingLawWarrant">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ExistingLawWarrant (group)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ExistingLawWarrant (group); provisions b.2.existing</documentation>
     <ref name="ExistingLawSentence"/>
   </define>
   <define name="ExistingLawSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ExistingLawSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.ExistingLawSentence (a sentence); provisions b.2.existing</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">ExistingLawSentence</value>
@@ -662,7 +662,7 @@
     </element>
   </define>
   <define name="SupportSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.SupportSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.SupportSentence (a sentence); provisions b.3.support</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">SupportSentence</value>
@@ -734,7 +734,7 @@
     </element>
   </define>
   <define name="SpecificSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.SpecificSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.SpecificSentence (a sentence); provisions b.3.identified</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">SpecificSentence</value>
@@ -745,7 +745,7 @@
     </element>
   </define>
   <define name="LikelySentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.LikelySentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.LikelySentence (a sentence); provisions b.3.anticipated</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">LikelySentence</value>
@@ -756,7 +756,7 @@
     </element>
   </define>
   <define name="PlanSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.PlanSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.PlanSentence (a sentence); provisions b.3.anticipated</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">PlanSentence</value>
@@ -837,7 +837,7 @@
     </element>
   </define>
   <define name="WarrantedDenialParagraph">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.WarrantedDenialParagraph (level paragraph)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.WarrantedDenialParagraph (level paragraph); provisions b.4.warranted</documentation>
     <element name="section">
       <attribute name="data-level">
         <value type="string">paragraph</value>
@@ -859,7 +859,7 @@
     </element>
   </define>
   <define name="WarrantedOnEvidenceSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.WarrantedOnEvidenceSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.WarrantedOnEvidenceSentence (a sentence); provisions b.4.warranted</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">WarrantedOnEvidenceSentence</value>
@@ -890,7 +890,7 @@
     </element>
   </define>
   <define name="BeliefDenialParagraph">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.BeliefDenialParagraph (level paragraph)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.BeliefDenialParagraph (level paragraph); provisions b.4.identified b.4.belief</documentation>
     <element name="section">
       <attribute name="data-level">
         <value type="string">paragraph</value>
@@ -909,7 +909,7 @@
     </element>
   </define>
   <define name="BeliefSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.BeliefSentence (a sentence)</documentation>
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.BeliefSentence (a sentence); provisions b.4.identified b.4.belief</documentation>
     <element name="p">
       <attribute name="data-type">
         <value type="string">BeliefSentence</value>

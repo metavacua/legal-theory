@@ -1,5 +1,7 @@
 package io.github.metavacua.rule11.document.signature;
 
+import static io.github.metavacua.rule11.rule.ProvisionId.A_S3;
+
 import java.util.List;
 import java.util.Objects;
 
@@ -10,8 +12,10 @@ import io.github.metavacua.rule11.document.Datum;
 import io.github.metavacua.rule11.document.Punctuation;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.document.Sentence;
+import io.github.metavacua.rule11.rule.Provision;
 
 /** The affidavit that verifies the paper or accompanies it: who declares, and what is declared. */
+@Provision(A_S3)
 public record VerificationSentence(Datum declarant, Content declaration) implements Sentence {
 
   public VerificationSentence {
