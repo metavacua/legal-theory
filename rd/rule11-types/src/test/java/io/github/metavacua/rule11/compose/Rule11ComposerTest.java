@@ -11,6 +11,7 @@ import java.nio.file.Path;
 
 import org.junit.jupiter.api.Test;
 
+import io.github.metavacua.rule11.app.Main;
 import io.github.metavacua.rule11.document.paper.Document;
 import io.github.metavacua.rule11.document.signature.SignedPart;
 import io.github.metavacua.rule11.document.signature.UnsignedPart;
@@ -58,8 +59,8 @@ class Rule11ComposerTest {
   @Test
   void theSignaturesBindsTheContentOfTheDocument() {
     UnsignedPaper<Frcp11> u = Fixtures.everyKind();
-    assertTrue(composer.signatureBinds(Fixtures.signed(u)));
-    assertFalse(composer.signatureBinds(Fixtures.signedOverOtherContent(u)));
+    assertTrue(Fixtures.signatureBinds(Fixtures.signed(u)));
+    assertFalse(Fixtures.signatureBinds(Fixtures.signedOverOtherContent(u)));
   }
 
   @Test
@@ -72,11 +73,11 @@ class Rule11ComposerTest {
   void aPaperFromAStoreHasADocumentOnlyIfItsRegimeIsARule11Regime() {
     UnsignedPaper<Frcp11> u = Fixtures.everyKind();
     io.github.metavacua.rule11.domain.paper.Paper<? extends io.github.metavacua.rule11.domain.regime.Regime> fromStore = u;
-    assertTrue(composer.composeIfRule11(fromStore).isPresent());
-    assertInstanceOf(SignedPart.class, composer.composeIfRule11(Fixtures.signed(u)).orElseThrow().signature());
+    assertTrue(Main.documentOf(composer, fromStore).isPresent());
+    assertInstanceOf(SignedPart.class, Main.documentOf(composer, Fixtures.signed(u)).orElseThrow().signature());
     UnsignedPaper<io.github.metavacua.rule11.domain.regime.Ccp1287> california =
         UnsignedPaper.draft(new io.github.metavacua.rule11.domain.regime.Ccp1287(), u.header(), u.body());
-    assertTrue(composer.composeIfRule11(california).isEmpty(), "the wording of section 128.7 was not read, so it has no document");
+    assertTrue(Main.documentOf(composer, california).isEmpty(), "the wording of section 128.7 was not read, so it has no document");
   }
 
   @Test

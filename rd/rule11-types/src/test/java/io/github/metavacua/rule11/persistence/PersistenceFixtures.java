@@ -49,6 +49,7 @@ import io.github.metavacua.rule11.domain.signature.Verification;
 import io.github.metavacua.rule11.domain.signature.Verified;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
+import io.github.metavacua.rule11.support.EvidenceLinks;
 
 /**
  * Papers for the persistence tests, which are not any real matter: every text says that it is a fixture. They use what the shared {@code Fixtures} do not:
@@ -114,7 +115,7 @@ public final class PersistenceFixtures {
     LegalContention c2 = new LegalContention(new ContentionId("RICH-L2"), 2, ContentionKind.CLAIM, Optional.empty(), s("The second legal contention exists only to be stored."),
         List.of(new NonfrivolousArgument(ArgumentMode.REVERSE, s("a nonfrivolous argument for reversing the fixture case"), List.of(CASE)), new ExistingLaw(List.of(constitution))));
     FactualContention f1 = new FactualContention(new FactId("RICH-F1"), 1, s("The first rich fact has four items of evidence."),
-        new Evidenced(List.of(new EvidenceLink(findings, Optional.of(s("findings 1 and 2, read as stated"))), EvidenceLink.of(position), EvidenceLink.of(statement), EvidenceLink.of(excerpts))));
+        new Evidenced(List.of(new EvidenceLink(findings, Optional.of(s("findings 1 and 2, read as stated"))), EvidenceLinks.of(position), EvidenceLinks.of(statement), EvidenceLinks.of(excerpts))));
     FactualContention f2 = new FactualContention(new FactId("RICH-F2"), 2, s("The second rich fact is identified, and its source has no link."),
         new Anticipated(Optional.of(s("the rich fixture identification")), Optional.empty(), Optional.empty(), Optional.of(new SourceRef("the evidence to be gathered", Optional.empty()))));
     FactualContention f3 = new FactualContention(new FactId("RICH-F3"), 3, s("The third rich fact is identified, says what, and says how it will be pursued, and its source has a link."),
@@ -139,7 +140,7 @@ public final class PersistenceFixtures {
     LegalContention l2 = new LegalContention(new ContentionId(id + "-L2"), 2, ContentionKind.DEFENSE, Optional.empty(), s("The second fixture defense exists only to be stored."),
         List.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law in the fixture court"), List.of())));
     FactualContention f1 = new FactualContention(new FactId(id + "-F1"), 1, s("The first fixture fact has evidence."),
-        new Evidenced(List.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.of(s("SELECT 1 (a placeholder query)"))))), Set.of("restraint"));
+        new Evidenced(List.of(EvidenceLinks.of(PAGE), new EvidenceLink(ARCHIVE, Optional.of(s("SELECT 1 (a placeholder query)"))))), Set.of("restraint"));
     FactualContention f2 = new FactualContention(new FactId(id + "-F2"), 2, s("The second fixture fact is identified."),
         new Anticipated(Optional.of(s("the fixture report")), Optional.of(s("an expert is retained")), Optional.of(s("a report is requested")),
             Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))), Set.of("disclosure", "evidence"));
@@ -151,7 +152,7 @@ public final class PersistenceFixtures {
   }
 
   private static Denials denials(String id) {
-    Denial d1 = new Denial(new DenialId(id + "-D1"), s("The first fixture denial is warranted."), new WarrantedOnEvidence(List.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.empty()))));
+    Denial d1 = new Denial(new DenialId(id + "-D1"), s("The first fixture denial is warranted."), new WarrantedOnEvidence(List.of(EvidenceLinks.of(PAGE), new EvidenceLink(ARCHIVE, Optional.empty()))));
     Denial d2 = new Denial(new DenialId(id + "-D2"), s("The second fixture denial rests on belief."),
         new BeliefOrLackOfInformation(s("the fixture cannot know the second allegation")));
     return new Denials.Some(List.of(d1, d2));

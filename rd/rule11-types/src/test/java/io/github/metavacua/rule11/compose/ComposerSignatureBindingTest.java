@@ -32,22 +32,22 @@ class ComposerSignatureBindingTest {
 
   @Test
   void aPaperSignedOverTheDigestOfItsOwnContentBinds() {
-    assertTrue(composer.signatureBinds(PaperRecipe.base().signedOverItsOwnContent()));
-    assertTrue(composer.signatureBinds(Fixtures.signed(Fixtures.everyKind())));
-    assertTrue(composer.signatureBinds(Fixtures.signed(Fixtures.smallest())));
+    assertTrue(Fixtures.signatureBinds(PaperRecipe.base().signedOverItsOwnContent()));
+    assertTrue(Fixtures.signatureBinds(Fixtures.signed(Fixtures.everyKind())));
+    assertTrue(Fixtures.signatureBinds(Fixtures.signed(Fixtures.smallest())));
   }
 
   @Test
   void aPaperSignedOverAnyOtherDigestDoesNotBind() {
-    assertFalse(composer.signatureBinds(Fixtures.signedOverOtherContent(Fixtures.everyKind())));
-    assertFalse(composer.signatureBinds(PaperRecipe.base().signedOver(Sha256.of("not the content"))));
-    assertFalse(composer.signatureBinds(PaperRecipe.base().signedOver(Sha256.of(""))));
+    assertFalse(Fixtures.signatureBinds(Fixtures.signedOverOtherContent(Fixtures.everyKind())));
+    assertFalse(Fixtures.signatureBinds(PaperRecipe.base().signedOver(Sha256.of("not the content"))));
+    assertFalse(Fixtures.signatureBinds(PaperRecipe.base().signedOver(Sha256.of(""))));
   }
 
   @Test
   void theBindingIsTheEqualityOfTheDigestOfTheDocumentAndTheDigestInTheSignature() {
     SignedPaper<Frcp11> signed = PaperRecipe.base().signedOverItsOwnContent();
-    assertEquals(composer.compose(signed).contentDigest().equals(signed.signature().contentDigest()), composer.signatureBinds(signed));
+    assertEquals(composer.compose(signed).contentDigest().equals(signed.signature().contentDigest()), Fixtures.signatureBinds(signed));
     assertEquals(composer.compose(signed).contentDigest(), signed.signature().contentDigest());
   }
 
@@ -55,26 +55,26 @@ class ComposerSignatureBindingTest {
   Stream<DynamicTest> changingAnyTextOfTheIdentityOrOfSubdivisionBAfterSigningBreaksTheBinding() {
     Sha256 signedOver = composer.compose(PaperRecipe.base().unsigned()).contentDigest();
     return EnumSet.allOf(Field.class).stream().filter(f -> !f.signed() && !NOT_TEXT.contains(f)).map(f -> dynamicTest(f.name(), () ->
-        assertFalse(composer.signatureBinds(PaperRecipe.base().changed(f).signedOver(signedOver)), "the signature still binds after a change in " + f)));
+        assertFalse(Fixtures.signatureBinds(PaperRecipe.base().changed(f).signedOver(signedOver)), "the signature still binds after a change in " + f)));
   }
 
   @TestFactory
   Stream<DynamicTest> changingTheSignatureTheSignerOrTheAffidavitAfterSigningDoesNotBreakTheBinding() {
     Sha256 signedOver = composer.compose(PaperRecipe.base().unsigned()).contentDigest();
     return EnumSet.allOf(Field.class).stream().filter(Field::signed).map(f -> dynamicTest(f.name(), () ->
-        assertTrue(composer.signatureBinds(PaperRecipe.base().changed(f).signedOver(signedOver)), "a change in " + f + " is in subdivision (a), which is not what is signed")));
+        assertTrue(Fixtures.signatureBinds(PaperRecipe.base().changed(f).signedOver(signedOver)), "a change in " + f + " is in subdivision (a), which is not what is signed")));
   }
 
   @TestFactory
   Stream<DynamicTest> aLinkAndAModeThatTheDocumentDoesNotShowAsTextAreNotBound() {
     Sha256 signedOver = composer.compose(PaperRecipe.base().unsigned()).contentDigest();
     return NOT_TEXT.stream().map(f -> dynamicTest(f.name(), () ->
-        assertTrue(composer.signatureBinds(PaperRecipe.base().changed(f).signedOver(signedOver)))));
+        assertTrue(Fixtures.signatureBinds(PaperRecipe.base().changed(f).signedOver(signedOver)))));
   }
 
   @Test
   void twoSignersAreNotMoreBoundThanOne() {
-    assertTrue(composer.signatureBinds(Fixtures.signed(Fixtures.everyKind())), "two signers over the digest of the content");
-    assertTrue(composer.signatureBinds(PaperRecipe.base().signedOverItsOwnContent()), "one signer over the digest of the content");
+    assertTrue(Fixtures.signatureBinds(Fixtures.signed(Fixtures.everyKind())), "two signers over the digest of the content");
+    assertTrue(Fixtures.signatureBinds(PaperRecipe.base().signedOverItsOwnContent()), "one signer over the digest of the content");
   }
 }

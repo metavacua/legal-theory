@@ -16,6 +16,7 @@ import org.junit.jupiter.api.DynamicTest;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.TestFactory;
 
+import io.github.metavacua.rule11.app.Main;
 import io.github.metavacua.rule11.document.paper.Document;
 import io.github.metavacua.rule11.document.signature.SignaturePart;
 import io.github.metavacua.rule11.domain.Samples;
@@ -117,28 +118,28 @@ class ComposerRefusalsTest {
   void aPaperFromAStoreHasADocumentIfItsRegimeIsARule11RegimeInEitherStateAndNotOtherwise() {
     UnsignedPaper<Frcp11> rule11 = Fixtures.everyKind();
     Paper<? extends Regime> fromStore = rule11;
-    assertTrue(composer.composeIfRule11(fromStore).isPresent());
-    assertTrue(composer.composeIfRule11(Fixtures.signed(rule11)).isPresent());
+    assertTrue(Main.documentOf(composer, fromStore).isPresent());
+    assertTrue(Main.documentOf(composer, Fixtures.signed(rule11)).isPresent());
 
     Paper<? extends Regime> another = Samples.paperOf(new TestRegimes.ExcludesNothing(), PaperCategory.PLEADING, Samples.emptyBody());
-    assertTrue(composer.composeIfRule11(another).isPresent(), "any Rule 11 regime has the words of Rule 11");
+    assertTrue(Main.documentOf(composer, another).isPresent(), "any Rule 11 regime has the words of Rule 11");
     Paper<? extends Regime> both = Samples.paperOf(new Frcp11AndCcp1287(), PaperCategory.PLEADING, Samples.emptyBody());
-    assertTrue(composer.composeIfRule11(both).isPresent(), "a regime that is Rule 11 and section 128.7 is a Rule 11 regime");
+    assertTrue(Main.documentOf(composer, both).isPresent(), "a regime that is Rule 11 and section 128.7 is a Rule 11 regime");
 
     UnsignedPaper<Ccp1287> california = Samples.paperOf(new Ccp1287(), PaperCategory.PLEADING, Samples.emptyBody());
-    assertEquals(Optional.empty(), composer.composeIfRule11(california));
-    assertEquals(Optional.empty(), composer.composeIfRule11(california.sign(new Signature(Fixtures.signers(), LocalDate.of(2000, 1, 3), Sha256.of("x")))));
+    assertEquals(Optional.empty(), Main.documentOf(composer, california));
+    assertEquals(Optional.empty(), Main.documentOf(composer, california.sign(new Signature(Fixtures.signers(), LocalDate.of(2000, 1, 3), Sha256.of("x")))));
 
     UnsignedPaper<TestRegimes.Plain> plain = Samples.paperOf(new TestRegimes.Plain(), PaperCategory.OTHER_PAPER, Samples.emptyBody());
-    assertEquals(Optional.empty(), composer.composeIfRule11(plain), "a regime that is only a Regime has no words");
+    assertEquals(Optional.empty(), Main.documentOf(composer, plain), "a regime that is only a Regime has no words");
   }
 
   @Test
   void theDocumentOfAPaperFromAStoreIsTheDocumentOfThePaperBuiltAtItsNarrowerType() {
     UnsignedPaper<Frcp11> paper = Fixtures.everyKind();
     Paper<? extends Regime> fromStore = paper;
-    assertEquals(composer.compose(paper), composer.composeIfRule11(fromStore).orElseThrow());
-    assertEquals(composer.compose(Fixtures.signed(paper)), composer.composeIfRule11(Fixtures.signed(paper)).orElseThrow());
+    assertEquals(composer.compose(paper), Main.documentOf(composer, fromStore).orElseThrow());
+    assertEquals(composer.compose(Fixtures.signed(paper)), Main.documentOf(composer, Fixtures.signed(paper)).orElseThrow());
   }
 
   /**

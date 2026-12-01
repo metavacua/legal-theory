@@ -15,10 +15,13 @@ import io.github.metavacua.rule11.document.paper.Document;
 import io.github.metavacua.rule11.document.signature.SignaturePart;
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.paper.Paper;
+import io.github.metavacua.rule11.domain.paper.PaperContent;
 import io.github.metavacua.rule11.domain.paper.PaperId;
+import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
+import io.github.metavacua.rule11.domain.regime.Rule11;
 import io.github.metavacua.rule11.persistence.sqlite.SqlitePaperRepository;
 import io.github.metavacua.rule11.render.MarkdownRenderer;
 import io.github.metavacua.rule11.render.Renderer;
@@ -80,9 +83,23 @@ public final class Main {
     }
   }
 
+  /**
+   * The document of a paper that came from a store, whose regime is known only as a {@link Regime}: present if the regime is a Rule 11 regime, empty if it is not (the
+   * words of such a paper's rule have not been read). The paper is rebuilt with the regime at its narrower type, so that no unchecked cast is needed.
+   */
+  public static Optional<Document<? extends SignaturePart>> documentOf(Rule11Composer composer, Paper<? extends Regime> paper) {
+    return switch (paper) {
+      case UnsignedPaper<? extends Regime> u when u.regime() instanceof Rule11 r -> Optional.<Document<? extends SignaturePart>>of(composer.compose(UnsignedPaper.draft(r, u.header(), u.body())));
+      case SignedPaper<? extends Regime> s when s.regime() instanceof Rule11 r ->
+          Optional.<Document<? extends SignaturePart>>of(composer.compose(new SignedPaper<>(new PaperContent<>(r, s.header(), s.body()), s.signature())));
+      case UnsignedPaper<? extends Regime> u -> Optional.empty();
+      case SignedPaper<? extends Regime> s -> Optional.empty();
+    };
+  }
+
   /** Composes the paper and writes its document in each format; a paper under a regime whose words are not loaded has no document, and is reported. */
   private static void write(Path out, String name, List<Renderer> renderers, Rule11Composer composer, Paper<? extends Regime> paper) throws IOException {
-    Optional<Document<? extends SignaturePart>> document = composer.composeIfRule11(paper);
+    Optional<Document<? extends SignaturePart>> document = documentOf(composer, paper);
     if (document.isEmpty()) {
       System.out.println("no document: the regime of " + name + " is not one whose wording is loaded");
       return;

@@ -16,6 +16,4 @@ public record EvidenceLink(EvidenceItem item, Optional<Statement> derivation) {
     Objects.requireNonNull(item, "item");
     Objects.requireNonNull(derivation, "derivation");
   }
-
-  public static EvidenceLink of(EvidenceItem item) { return new EvidenceLink(item, Optional.empty()); }
 }

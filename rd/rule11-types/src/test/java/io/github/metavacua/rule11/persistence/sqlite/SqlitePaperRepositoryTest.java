@@ -56,6 +56,7 @@ import io.github.metavacua.rule11.persistence.PersistenceFixtures;
 import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
 import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
 import io.github.metavacua.rule11.shared.Statement;
+import io.github.metavacua.rule11.support.EvidenceLinks;
 import io.github.metavacua.rule11.support.Fixtures;
 
 /** The adapter against a real SQLite file that has the real schema: what is saved is found again, equal, and what cannot be stored is refused whole. */
@@ -121,7 +122,7 @@ class SqlitePaperRepositoryTest {
     // the evidence of a paper is what its contentions cite and what its denials cite; the other fixtures have no item that only a denial cites
     EvidenceItem only = new EvidenceItem(new EvidenceId("EV-DEN1"), EvidenceKind.COMPILED_FINDINGS, s("the evidence that only a denial cites"), "evidence/fixture-denial.md", Optional.empty(),
         Optional.empty(), Optional.empty(), true);
-    Denial denial = new Denial(new DenialId("DN-D1"), s("The only denial rests on evidence that no contention cites."), new WarrantedOnEvidence(List.of(EvidenceLink.of(only))));
+    Denial denial = new Denial(new DenialId("DN-D1"), s("The only denial rests on evidence that no contention cites."), new WarrantedOnEvidence(List.of(EvidenceLinks.of(only))));
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("DN"), s("A paper")),
         new Body(small.body().purpose(), List.of(), List.of(), new Denials.Some(List.of(denial)), List.of(), small.body().verification()));
@@ -253,7 +254,7 @@ class SqlitePaperRepositoryTest {
     EvidenceItem changed = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("the same id, another description"),
         PersistenceFixtures.PAGE.source(), Optional.empty(), PersistenceFixtures.PAGE.retrieved(), PersistenceFixtures.PAGE.digest(), false);
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
-    FactualContention fact = new FactualContention(new FactId("PG-F1"), 1, s("A fact."), new Evidenced(List.of(EvidenceLink.of(changed))));
+    FactualContention fact = new FactualContention(new FactId("PG-F1"), 1, s("A fact."), new Evidenced(List.of(EvidenceLinks.of(changed))));
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("PG"), s("A paper")),
         new Body(small.body().purpose(), List.of(), List.of(fact), new Denials.None(), List.of(), small.body().verification()));
 
@@ -418,8 +419,8 @@ class SqlitePaperRepositoryTest {
   @Test
   void twoDifferentItemsOfEvidenceWithOneIdInOnePaperAreRefused() throws SQLException {
     EvidenceItem other = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("another"), "https://example.invalid/other", Optional.empty(), Optional.empty(), Optional.empty(), false);
-    FactualContention a = new FactualContention(new FactId("UA-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLink.of(PersistenceFixtures.PAGE))));
-    FactualContention b = new FactualContention(new FactId("UA-F2"), 2, s("B."), new Evidenced(List.of(EvidenceLink.of(other))));
+    FactualContention a = new FactualContention(new FactId("UA-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLinks.of(PersistenceFixtures.PAGE))));
+    FactualContention b = new FactualContention(new FactId("UA-F2"), 2, s("B."), new Evidenced(List.of(EvidenceLinks.of(other))));
     assertUnstorable(withBody("UA", bodyWith(List.of(), List.of(a, b), List.of())), "EV-PF1");
   }
 
@@ -444,7 +445,7 @@ class SqlitePaperRepositoryTest {
   @Test
   void theSameEvidenceTwiceInOneContentionIsRefused() throws SQLException {
     FactualContention twice = new FactualContention(new FactId("UD-F1"), 1, s("A."),
-        new Evidenced(List.of(EvidenceLink.of(PersistenceFixtures.PAGE), new EvidenceLink(PersistenceFixtures.PAGE, Optional.of(s("by another query"))))));
+        new Evidenced(List.of(EvidenceLinks.of(PersistenceFixtures.PAGE), new EvidenceLink(PersistenceFixtures.PAGE, Optional.of(s("by another query"))))));
     assertUnstorable(withBody("UD", bodyWith(List.of(), List.of(twice), List.of())), "twice");
   }
 
@@ -550,7 +551,7 @@ class SqlitePaperRepositoryTest {
 
   @Test
   void aTopicWithQuotesAndSqlInItIsKeptAsItIs() throws SQLException {
-    FactualContention fact = new FactualContention(new FactId("TD-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLink.of(PersistenceFixtures.PAGE))),
+    FactualContention fact = new FactualContention(new FactId("TD-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLinks.of(PersistenceFixtures.PAGE))),
         Set.of("it's", "x') OR ('1' = '1", "\u65E5\u672C\u8A9E; DROP TABLE paper; --"));
     UnsignedPaper<Frcp11> paper = withBody("TD", bodyWith(List.of(), List.of(fact), List.of()));
     TestStore store = TestStore.in(dir);
@@ -595,7 +596,7 @@ class SqlitePaperRepositoryTest {
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
     EvidenceItem oldest = new EvidenceItem(new EvidenceId("EV-DA"), EvidenceKind.WEB_PAGE, s("an item"), "https://example.invalid/da", Optional.empty(),
         Optional.of(LocalDate.of(0, 1, 1)), Optional.empty(), false);
-    FactualContention fact = new FactualContention(new FactId("DA-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLink.of(oldest))));
+    FactualContention fact = new FactualContention(new FactId("DA-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLinks.of(oldest))));
     Header header = new Header(new PaperId("DA"), small.header().category(), small.header().title(), small.header().court(), small.header().matter(),
         small.header().proponent(), LocalDate.of(9999, 12, 31));
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), header,
@@ -620,7 +621,7 @@ class SqlitePaperRepositoryTest {
     // the same refusal when the paper has already been written part of the way: the writer refuses before the database is touched
     TestStore store = TestStore.in(dir);
     FactualContention twice = new FactualContention(new FactId("UI-F1"), 1, s("A."),
-        new Evidenced(List.of(EvidenceLink.of(PersistenceFixtures.PAGE), EvidenceLink.of(PersistenceFixtures.PAGE))));
+        new Evidenced(List.of(EvidenceLinks.of(PersistenceFixtures.PAGE), EvidenceLinks.of(PersistenceFixtures.PAGE))));
     assertThrows(UnstorablePaperException.class, () -> store.repository().save(withBody("UI", bodyWith(List.of(), List.of(twice), List.of()))));
     assertEquals(0, rowsInAllTables(store));
   }

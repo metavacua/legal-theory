@@ -20,6 +20,7 @@ import org.junit.jupiter.api.TestFactory;
 
 import io.github.metavacua.rule11.domain.Samples;
 import io.github.metavacua.rule11.shared.Statement;
+import io.github.metavacua.rule11.support.EvidenceLinks;
 
 /**
  * Rule 11(b)(3): "the factual contentions have evidentiary support or, if specifically so identified, will likely have evidentiary support after a
@@ -30,7 +31,7 @@ class FactualTest {
   private static final EvidenceItem ITEM = Samples.evidence("EV1", "an item of evidence (a placeholder)");
 
   private static FactualContention contention(int number) {
-    return new FactualContention(new FactId("F1"), number, Statement.of("A fact (a placeholder)."), new Evidenced(List.of(EvidenceLink.of(ITEM))));
+    return new FactualContention(new FactId("F1"), number, Statement.of("A fact (a placeholder)."), new Evidenced(List.of(EvidenceLinks.of(ITEM))));
   }
 
   @TestFactory
@@ -67,7 +68,7 @@ class FactualTest {
   @Test
   void supportIsEvidencedOrAnticipatedAndThereIsNoThird() {
     assertEquals(Set.of(Evidenced.class, Anticipated.class), Set.of(FactSupport.class.getPermittedSubclasses()));
-    FactSupport evidenced = new Evidenced(List.of(EvidenceLink.of(ITEM)));
+    FactSupport evidenced = new Evidenced(List.of(EvidenceLinks.of(ITEM)));
     FactSupport anticipated = new Anticipated(Optional.of(Statement.of("the report")), Optional.empty(), Optional.empty(), Optional.empty());
     List<String> kinds = Stream.of(evidenced, anticipated).map(s -> switch (s) {
       case Evidenced e -> "evidenced by " + e.evidence().size();
@@ -79,7 +80,7 @@ class FactualTest {
   @Test
   void anEvidencedContentionHoldsItsEvidenceAndNothingElseBecauseTheRulesTwoAlternativesAreExclusive() {
     assertEquals(List.of("evidence"), Arrays.stream(Evidenced.class.getRecordComponents()).map(c -> c.getName()).toList());
-    List<EvidenceLink> links = List.of(EvidenceLink.of(ITEM));
+    List<EvidenceLink> links = List.of(EvidenceLinks.of(ITEM));
     assertEquals(links, new Evidenced(links).evidence());
     assertThrows(NullPointerException.class, () -> new Evidenced(null));
     assertThrows(IllegalArgumentException.class, () -> new Evidenced(List.of()));
@@ -117,7 +118,7 @@ class FactualTest {
 
   @Test
   void anItemOfEvidenceIsDescribedAndLocatedAndAnEvidenceLinkMayCarryTheDerivation() {
-    EvidenceLink plain = EvidenceLink.of(ITEM);
+    EvidenceLink plain = EvidenceLinks.of(ITEM);
     assertEquals(ITEM, plain.item());
     assertEquals(Optional.empty(), plain.derivation());
     EvidenceLink derived = new EvidenceLink(ITEM, Optional.of(Statement.of("a query (a placeholder)")));

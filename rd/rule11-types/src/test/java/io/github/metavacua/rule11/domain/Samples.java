@@ -41,6 +41,7 @@ import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verification;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
+import io.github.metavacua.rule11.support.EvidenceLinks;
 
 /**
  * Small builders of the model's objects, for tests that need a paper that the shared fixtures do not have. Every name, address and text is a placeholder
@@ -79,7 +80,7 @@ public final class Samples {
   }
 
   public static Evidenced evidenced(EvidenceItem... items) {
-    return new Evidenced(java.util.Arrays.stream(items).map(EvidenceLink::of).toList());
+    return new Evidenced(java.util.Arrays.stream(items).map(EvidenceLinks::of).toList());
   }
 
   public static LegalContention legal(String id, int number, String text, Warrant... warrants) {

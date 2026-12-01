@@ -87,7 +87,6 @@ import io.github.metavacua.rule11.domain.legal.Warrant;
 import io.github.metavacua.rule11.domain.paper.Body;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.Paper;
-import io.github.metavacua.rule11.domain.paper.PaperContent;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
@@ -134,24 +133,10 @@ public final class Rule11Composer {
     };
   }
 
-  /**
-   * The document of a paper that came from a store, whose regime is known only as a {@link io.github.metavacua.rule11.domain.regime.Regime}: present
-   * if the regime is a Rule 11 regime, empty if it is not (the words of such a paper's rule have not been read). The paper is rebuilt with the regime
-   * at its narrower type, so no unchecked cast is needed.
-   */
-  public Optional<Document<? extends SignaturePart>> composeIfRule11(Paper<? extends io.github.metavacua.rule11.domain.regime.Regime> paper) {
-    return switch (paper) {
-      case UnsignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> u when u.regime() instanceof Rule11 r ->
-          Optional.<Document<? extends SignaturePart>>of(compose(UnsignedPaper.draft(r, u.header(), u.body())));
-      case SignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> s when s.regime() instanceof Rule11 r ->
-          Optional.<Document<? extends SignaturePart>>of(compose(new SignedPaper<>(new PaperContent<>(r, s.header(), s.body()), s.signature())));
-      case UnsignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> u -> Optional.empty();
-      case SignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> s -> Optional.empty();
-    };
+  /** A part that a paper may lack: made of the items if there is at least one, and absent if there is none. */
+  private static <T, R> Optional<R> ifAny(List<T> items, Function<List<T>, R> make) {
+    return items.isEmpty() ? Optional.empty() : Optional.of(make.apply(items));
   }
-
-  /** Whether the digest in a signature is the digest of the content of the paper's document: a mechanical test of the binding, not a judgement of the signature. */
-  public <R extends Rule11> boolean signatureBinds(SignedPaper<R> paper) { return compose(paper).contentDigest().equals(paper.signature().contentDigest()); }
 
   // ------------------------------------------------------------------------------------------------ identity
 
@@ -240,7 +225,7 @@ public final class Rule11Composer {
         case ExistingLaw e -> new ExistingLawWarrant(new ExistingLawSentence(e.authorities().stream().map(a -> citation(a, Origin.of(c.id(), at + "/authorities/" + a.id()))).toList()));
         case NonfrivolousArgument n -> new ArgumentWarrant(mode(n.mode()),
             new ArgumentSentence(new Content(n.argument(), Origin.of(c.id(), at + "/argument"))),
-            Optional.of(n.anchors().stream().map(a -> citation(a, Origin.of(c.id(), at + "/anchors/" + a.id()))).toList()).filter(l -> !l.isEmpty()).map(AnchorsSentence::new));
+            ifAny(n.anchors().stream().map(a -> citation(a, Origin.of(c.id(), at + "/anchors/" + a.id()))).toList(), AnchorsSentence::new));
       });
     }
     return new LegalContentionParagraph(c.id().value(), c.number(), c.heading().map(h -> new Content(h, Origin.of(c.id(), "heading"))),
@@ -278,8 +263,7 @@ public final class Rule11Composer {
             a.source().map(s -> new IdentifiedAtSentence(source(f, s)))));
       }
     }
-    return new FactualContentionsSection(Optional.of(supported).filter(l -> !l.isEmpty()).map(SupportedSubsection::new),
-        Optional.of(identified).filter(l -> !l.isEmpty()).map(IdentifiedSubsection::new));
+    return new FactualContentionsSection(ifAny(supported, SupportedSubsection::new), ifAny(identified, IdentifiedSubsection::new));
   }
 
   /** The means by which each item of evidence yields what the contention states, as the author wrote it: one sentence for each link that has one, in the order of the links. */
@@ -329,8 +313,7 @@ public final class Rule11Composer {
                 new BeliefSentence(new Content(b.identification(), Origin.of(denial.id(), "identification/what")))));
           }
         }
-        yield new DenialsBody.Listed(Optional.of(warranted).filter(l -> !l.isEmpty()).map(WarrantedDenialsSubsection::new),
-            Optional.of(belief).filter(l -> !l.isEmpty()).map(BeliefDenialsSubsection::new));
+        yield new DenialsBody.Listed(ifAny(warranted, WarrantedDenialsSubsection::new), ifAny(belief, BeliefDenialsSubsection::new));
       }
     };
   }

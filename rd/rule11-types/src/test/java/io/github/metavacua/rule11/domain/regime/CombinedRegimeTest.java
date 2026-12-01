@@ -13,6 +13,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.Test;
 
+import io.github.metavacua.rule11.app.Main;
 import io.github.metavacua.rule11.compose.Rule11Composer;
 import io.github.metavacua.rule11.domain.Samples;
 import io.github.metavacua.rule11.domain.paper.Paper;
@@ -139,6 +140,6 @@ class CombinedRegimeTest {
     assertEquals(composer.compose(Fixtures.everyKind()), composer.compose(paper), "the document is of Rule 11's words, whichever other rule binds the paper too");
     SignedPaper<Frcp11AndCcp1287> signed = paper.sign(new Signature(Fixtures.signers(), java.time.LocalDate.of(2000, 1, 3), Sha256.of("signed")));
     assertEquals(BOTH, signed.regime());
-    assertTrue(composer.composeIfRule11(signed).isPresent());
+    assertTrue(Main.documentOf(composer, signed).isPresent());
   }
 }

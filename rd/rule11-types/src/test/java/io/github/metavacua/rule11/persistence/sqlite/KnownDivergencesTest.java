@@ -37,6 +37,7 @@ import io.github.metavacua.rule11.persistence.PersistenceFixtures;
 import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
 import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
 import io.github.metavacua.rule11.shared.Statement;
+import io.github.metavacua.rule11.support.EvidenceLinks;
 
 /**
  * The rules on which the database and the model do not say the same, each pinned from all three sides, so that a gap can neither widen nor close unnoticed.
@@ -80,7 +81,7 @@ class KnownDivergencesTest {
         () -> store.execute("INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F1', 'EV-PF1', 'by another query')"));
     assertTrue(refused.getMessage().contains("UNIQUE constraint failed: fact_evidence.fact_id, fact_evidence.evidence_id"), refused.getMessage());
 
-    EvidenceLink first = EvidenceLink.of(PersistenceFixtures.PAGE);
+    EvidenceLink first = EvidenceLinks.of(PersistenceFixtures.PAGE);
     EvidenceLink again = new EvidenceLink(PersistenceFixtures.PAGE, Optional.of(s("by another query")));
     FactualContention fact = new FactualContention(new FactId("X-F1"), 1, s("A fact."), new Evidenced(List.of(first, again)));
     UnsignedPaper<Frcp11> paper = paperWith("DA", bodyWith(List.of(), List.of(fact), List.of()));   // the model builds it
@@ -122,8 +123,8 @@ class KnownDivergencesTest {
     assertTrue(refused.getMessage().contains("UNIQUE constraint failed: evidence.id"), refused.getMessage());
 
     EvidenceItem other = new EvidenceItem(new EvidenceId("EV-PF1"), EvidenceKind.WEB_PAGE, s("another item"), "https://example.invalid/another", Optional.empty(), Optional.empty(), Optional.empty(), false);
-    FactualContention a = new FactualContention(new FactId("X-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLink.of(PersistenceFixtures.PAGE))));
-    FactualContention b = new FactualContention(new FactId("X-F2"), 2, s("B."), new Evidenced(List.of(EvidenceLink.of(other))));
+    FactualContention a = new FactualContention(new FactId("X-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLinks.of(PersistenceFixtures.PAGE))));
+    FactualContention b = new FactualContention(new FactId("X-F2"), 2, s("B."), new Evidenced(List.of(EvidenceLinks.of(other))));
     UnsignedPaper<Frcp11> paper = paperWith("DD", bodyWith(List.of(), List.of(a, b), List.of()));   // the model has no catalogue of items: it builds
     assertThrows(UnstorablePaperException.class, () -> store.repository().save(paper));
   }

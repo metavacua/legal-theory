@@ -78,7 +78,7 @@ public final class Fixtures {
         List.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law in the fixture jurisdiction"), List.of())));
 
     FactualContention f1 = new FactualContention(new FactId("FX-F1"), 1, s("The fixture fact is a fact that exists only to be typed."),
-        new Evidenced(List.of(EvidenceLink.of(PAGE), new EvidenceLink(EXCERPTS, Optional.of(s("Queries:\nSELECT count(*) FROM fixture_table;\nSELECT * FROM fixture_table WHERE fixture = 'a `quoted` word';"))))));
+        new Evidenced(List.of(EvidenceLinks.of(PAGE), new EvidenceLink(EXCERPTS, Optional.of(s("Queries:\nSELECT count(*) FROM fixture_table;\nSELECT * FROM fixture_table WHERE fixture = 'a `quoted` word';"))))));
     FactualContention f2 = new FactualContention(new FactId("FX-F2"), 2, s("The fixture expectation is expected to have support."),
         new Anticipated(Optional.of(s("the fixture report")), Optional.of(s("the fixture expert has been retained")), Optional.of(s("a fixture report is requested")),
             Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))));
@@ -111,7 +111,7 @@ public final class Fixtures {
   /** The smallest paper, with one factual contention whose one item of evidence is at this source, whatever characters it holds: the link of a datum. */
   public static UnsignedPaper<Frcp11> withEvidenceAt(String source) {
     EvidenceItem item = new EvidenceItem(new EvidenceId("EV-FX3"), EvidenceKind.WEB_PAGE, s("the fixture item"), source, Optional.empty(), Optional.empty(), Optional.empty(), false);
-    FactualContention fact = new FactualContention(new FactId("FX-F4"), 1, s("The fixture fact is a fact that exists only to be typed."), new Evidenced(List.of(EvidenceLink.of(item))));
+    FactualContention fact = new FactualContention(new FactId("FX-F4"), 1, s("The fixture fact is a fact that exists only to be typed."), new Evidenced(List.of(EvidenceLinks.of(item))));
     Body body = new Body(new PurposeStatement(s("This paper is a test fixture.")), List.of(), List.of(fact), new Denials.None(), List.of(), new NotRequired());
     return UnsignedPaper.draft(new Frcp11(), smallest().header(), body);
   }
@@ -128,6 +128,9 @@ public final class Fixtures {
     Sha256 digest = new Rule11Composer().compose(paper).contentDigest();
     return paper.sign(new Signature(signers(), LocalDate.of(2000, 1, 3), digest));
   }
+
+  /** Whether the digest in the paper's signature is the digest of the content of its document: a mechanical test of the binding, not a judgement of the signature. */
+  public static boolean signatureBinds(SignedPaper<Frcp11> paper) { return new Rule11Composer().compose(paper).contentDigest().equals(paper.signature().contentDigest()); }
 
   /** The same paper signed over a digest that is not the digest of its content. */
   public static SignedPaper<Frcp11> signedOverOtherContent(UnsignedPaper<Frcp11> paper) {

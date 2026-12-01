@@ -12,6 +12,7 @@ import org.junit.jupiter.api.Test;
 import io.github.metavacua.rule11.domain.Samples;
 import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.shared.Statement;
+import io.github.metavacua.rule11.support.EvidenceLinks;
 
 /**
  * Rule 11(b)(4): "the denials of factual contentions are warranted on the evidence or, if specifically so identified, are reasonably based on belief or a
@@ -19,7 +20,7 @@ import io.github.metavacua.rule11.shared.Statement;
  */
 class DenialsTest {
 
-  private static final DenialBasis ON_EVIDENCE = new WarrantedOnEvidence(List.of(EvidenceLink.of(Samples.evidence("EV1", "an item (a placeholder)"))));
+  private static final DenialBasis ON_EVIDENCE = new WarrantedOnEvidence(List.of(EvidenceLinks.of(Samples.evidence("EV1", "an item (a placeholder)"))));
   private static final DenialBasis ON_BELIEF = new BeliefOrLackOfInformation(Statement.of("a belief (a placeholder)"));
 
   @Test

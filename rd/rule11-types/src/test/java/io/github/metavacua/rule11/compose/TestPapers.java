@@ -27,6 +27,7 @@ import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
+import io.github.metavacua.rule11.support.EvidenceLinks;
 import io.github.metavacua.rule11.support.Fixtures;
 
 /**
@@ -69,8 +70,8 @@ public final class TestPapers {
   /** Two denials, both on the evidence: only the first subsection of (b)(4). */
   public static UnsignedPaper<Frcp11> denialsOnTheEvidenceOnly() {
     return Samples.pleading(Samples.bodyOfDenials(
-        Samples.denial("D1", "The first denial is a placeholder.", new WarrantedOnEvidence(List.of(EvidenceLink.of(item("EV1", "a first item (a placeholder)"))))),
-        Samples.denial("D2", "The second denial is a placeholder.", new WarrantedOnEvidence(List.of(EvidenceLink.of(item("EV2", "a second item (a placeholder)")))))));
+        Samples.denial("D1", "The first denial is a placeholder.", new WarrantedOnEvidence(List.of(EvidenceLinks.of(item("EV1", "a first item (a placeholder)"))))),
+        Samples.denial("D2", "The second denial is a placeholder.", new WarrantedOnEvidence(List.of(EvidenceLinks.of(item("EV2", "a second item (a placeholder)")))))));
   }
 
   /** One denial, on belief: only the second subsection of (b)(4). */
@@ -82,7 +83,7 @@ public final class TestPapers {
   /** Three denials in the order belief, evidence, belief: the numbers follow the order of the denials across both subsections. */
   public static UnsignedPaper<Frcp11> denialsOnBothInTheOrderBeliefEvidenceBelief() {
     Denial d1 = Samples.denial("D1", "The first denial is a placeholder.", new BeliefOrLackOfInformation(s("a first belief (a placeholder)")));
-    Denial d2 = Samples.denial("D2", "The second denial is a placeholder.", new WarrantedOnEvidence(List.of(EvidenceLink.of(item("EV2", "a second item (a placeholder)")))));
+    Denial d2 = Samples.denial("D2", "The second denial is a placeholder.", new WarrantedOnEvidence(List.of(EvidenceLinks.of(item("EV2", "a second item (a placeholder)")))));
     Denial d3 = Samples.denial("D3", "The third denial is a placeholder.", new BeliefOrLackOfInformation(s("a third belief (a placeholder)")));
     return Samples.pleading(Samples.bodyOfDenials(d1, d2, d3));
   }
@@ -126,7 +127,7 @@ public final class TestPapers {
    */
   public static UnsignedPaper<Frcp11> derivationsOfEvidence() {
     EvidenceLink first = new EvidenceLink(item("EV1", "a first item (a placeholder)"), stated("Query: SELECT 1;"));
-    EvidenceLink second = EvidenceLink.of(item("EV2", "a second item (a placeholder)"));
+    EvidenceLink second = EvidenceLinks.of(item("EV2", "a second item (a placeholder)"));
     EvidenceLink third = new EvidenceLink(item("EV3", "a third item (a placeholder)"), stated("Queries:\nSELECT 2;\nSELECT 3;"));
     Denial denial = Samples.denial("D1", "The denial is a placeholder.", new WarrantedOnEvidence(List.of(new EvidenceLink(item("EV4", "a denying item (a placeholder)"), stated("Query: SELECT 4;")))));
     return Samples.pleading(Samples.body(List.of(), List.of(Samples.fact("F1", 1, "The fact is a placeholder.", new Evidenced(List.of(first, second, third)))),
