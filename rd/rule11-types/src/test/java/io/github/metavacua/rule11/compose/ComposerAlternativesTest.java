@@ -325,6 +325,27 @@ class ComposerAlternativesTest {
   }
 
   @Test
+  void theMeansOfDerivationOfEachItemThatHasOneFollowsTheSupportInTheOrderOfTheItemsAndNamesTheItemInItsOrigin() {
+    var document = composer.compose(TestPapers.derivationsOfEvidence());
+    SupportedParagraph fact = document.representations().factual().supported().orElseThrow().paragraphs().getFirst();
+    assertEquals(List.of("The fact is a placeholder.", "Evidentiary support: a first item (a placeholder); a second item (a placeholder); a third item (a placeholder).",
+        "Query: SELECT 1;", "Queries:\nSELECT 2;\nSELECT 3;"), texts(fact));
+    assertEquals(List.of(new io.github.metavacua.rule11.document.Origin("F1", "derivation/EV1"), new io.github.metavacua.rule11.document.Origin("F1", "derivation/EV3")),
+        fact.derivations().stream().map(d -> d.derivation().origin()).toList());
+    WarrantedDenialParagraph denial = ((DenialsBody.Listed) document.representations().denials().body()).warranted().orElseThrow().paragraphs().getFirst();
+    assertEquals(List.of("The denial is a placeholder.", "Warranted on the evidence: a denying item (a placeholder).", "Query: SELECT 4;"), texts(denial));
+    assertEquals(new io.github.metavacua.rule11.document.Origin("D1", "derivation/EV4"), denial.derivations().getFirst().derivation().origin());
+  }
+
+  @Test
+  void anItemOfEvidenceWithNoMeansOfDerivationHasNoSentenceForIt() {
+    for (SupportedParagraph p : composer.compose(TestPapers.evidenceInEveryForm()).representations().factual().supported().orElseThrow().paragraphs()) {
+      assertEquals(List.of(), p.derivations());
+      assertEquals(2, p.sentences().size());
+    }
+  }
+
+  @Test
   void anEvidencedContentionIsItsOwnSentenceAndItsSupportAndStatesNoIdentification() {
     for (SupportedParagraph p : composer.compose(TestPapers.onlySupportedFacts()).representations().factual().supported().orElseThrow().paragraphs()) {
       assertEquals(2, p.sentences().size(), "the contention and the support: the rule's two alternatives are exclusive");

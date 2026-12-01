@@ -1,6 +1,7 @@
 package io.github.metavacua.rule11.document;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
@@ -22,6 +23,7 @@ import io.github.metavacua.rule11.document.paper.ProponentSentence;
 import io.github.metavacua.rule11.document.representations.AnchorsSentence;
 import io.github.metavacua.rule11.document.representations.ArgumentSentence;
 import io.github.metavacua.rule11.document.representations.BeliefSentence;
+import io.github.metavacua.rule11.document.representations.DerivationSentence;
 import io.github.metavacua.rule11.document.representations.ExistingLawSentence;
 import io.github.metavacua.rule11.document.representations.IdentifiedAtSentence;
 import io.github.metavacua.rule11.document.representations.InquiryAccountSentence;
@@ -150,6 +152,16 @@ class SentencesTest {
   void evidentiarySupportIsALabelThenTheItemsSeparatedBySemicolonsAndAFullStop() {
     assertEquals("Evidentiary support: an item.", new SupportSentence(data("an item")).text());
     assertEquals("Evidentiary support: an item; another item.", new SupportSentence(data("an item", "another item")).text());
+  }
+
+  @Test
+  void theMeansOfDerivationIsTheAuthorsTextAsWrittenOneSpanWithNoLabelAndNoFullStop() {
+    DerivationSentence one = new DerivationSentence(content("Query: SELECT 1;"));
+    assertEquals("Query: SELECT 1;", one.text());
+    assertEquals(1, one.clauses().size());
+    assertEquals(1, one.clauses().get(0).spans().size());
+    assertEquals("Queries:\nSELECT 1;\nSELECT 2", new DerivationSentence(content("Queries:\nSELECT 1;\nSELECT 2")).text(), "new lines and a missing full stop are the author's");
+    assertThrows(NullPointerException.class, () -> new DerivationSentence(null));
   }
 
   @Test

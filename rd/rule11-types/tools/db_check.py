@@ -118,6 +118,10 @@ class Db:
     def evidence(self, fid):
         return self.q("SELECT e.* FROM fact_evidence fe JOIN evidence e ON e.id = fe.evidence_id WHERE fe.fact_id = ? ORDER BY fe.rowid", fid)
 
+    def derivations(self, fid):
+        """The means by which the items of evidence of a contention yield what it states, as the author wrote them: one for each link that has one, in the order of the links."""
+        return self.q("SELECT evidence_id, derivation FROM fact_evidence WHERE fact_id = ? AND derivation IS NOT NULL ORDER BY rowid", fid)
+
     def identification(self, fid):
         """The one row of the specific identification of a factual contention, or None: a contention has evidentiary support or is identified."""
         return self.c.execute("SELECT * FROM identification WHERE fact_id = ?", (fid,)).fetchone()
@@ -153,6 +157,7 @@ def expected_fact(db, f):
     sentences = [("StatementSentence", [("content", f"{fid}/text", f["text"], None)])]
     if ev:
         sentences.append(("SupportSentence", [("datum", f"{fid}/support/{e['id']}", evidence_text(e["description"], e["retrieved"], e["sha256"]), e["source"]) for e in ev]))
+        sentences += [("DerivationSentence", [("content", f"{fid}/derivation/{d['evidence_id']}", d["derivation"], None)]) for d in db.derivations(fid)]
         return "SupportedParagraph", f"{f['seq']}.", sentences
     row = db.identification(fid)
     if row is not None:

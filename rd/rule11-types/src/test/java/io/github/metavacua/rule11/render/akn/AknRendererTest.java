@@ -151,6 +151,22 @@ class AknRendererTest {
     new AknRenderer(meta, new AknOptions(new MatterRelativeLinks(AknSupport.MATTER_DIRECTORY)));
   }
 
+  // ------------------------------------------------------------------------------------------------ the means of derivation
+
+  @Test
+  void theMeansOfDerivationOfAnItemOfEvidenceIsABlockNamedSqlAfterTheParagraphsOtherSentencesAsTheOriginalCertificationHasIt() {
+    Document dom = dom(Fixtures.everyKind());
+    List<Element> blocks = elements(dom, "block");
+    assertEquals(List.of("sql", "sql"), blocks.stream().map(b -> b.getAttribute("name")).toList(), "one for the evidence of a fact and one for the evidence of a denial");
+    Element fact = byEId(dom, "FX-F1");
+    List<Element> content = children(children(fact, "content").get(0));
+    assertEquals(List.of("p", "p", "block"), content.stream().map(Element::getLocalName).toList(), "the contention, the support, the means of derivation");
+    assertEquals("Queries:\nSELECT count(*) FROM fixture_table;\nSELECT * FROM fixture_table WHERE fixture = 'a `quoted` word';", content.get(2).getTextContent(),
+        "the text exactly as the author wrote it, new lines included");
+    Element denial = byEId(dom, "FX-D1");
+    assertEquals("Query: SELECT 1 AS fixture;", children(children(denial, "content").get(0), "block").get(0).getTextContent());
+  }
+
   // ------------------------------------------------------------------------------------------------ the preface
 
   @Test
@@ -500,7 +516,7 @@ class AknRendererTest {
   @Test
   void everyElementThatTheRendererWritesIsOneOfAClosedSetInTheAkomaNtosoNamespace() {
     Set<String> names = Set.of("akomaNtoso", "doc", "preface", "mainBody", "part", "section", "subsection", "paragraph", "num", "heading", "content", "p", "docTitle", "docProponent",
-        "docDate", "ref");
+        "docDate", "ref", "block");
     for (Paper<Frcp11> paper : papers()) {
       Document dom = dom(paper);
       var all = dom.getElementsByTagNameNS("*", "*");

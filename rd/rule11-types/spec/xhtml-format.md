@@ -39,6 +39,12 @@ rule's two alternatives are exclusive). Under "Evidentiary support" a `Supported
 each only if the signer states it and in this order: what else is identified (`SpecificSentence`), why support is likely (`LikelySentence`), the further investigation or discovery (`PlanSentence`),
 and where the identification is made (`IdentifiedAtSentence`), which is a datum and a full stop and has no label: the place where an identification is made is not what is identified.
 
+The means by which an item of evidence yields the figures that a contention states (a query) follows the sentence that names the support, one `DerivationSentence` for each item that has one and in the
+order of the items, in a supported paragraph and in a paragraph of a denial warranted on the evidence. It is the author's own text, kept as written (the author's lead-in "Query:" or "Queries:", then
+each query on a line of its own), in one content span whose origin is `<fact>/derivation/<evidence>` or `<denial>/derivation/<evidence>`, where `<evidence>` is an item that the paragraph cites as support. It has no
+label of the rule's and no full stop. It is preformatted text: the XHTML style gives the sentence `white-space: pre-wrap`; the Markdown rendition writes it as code (between backticks if it is one line, and as a
+fenced block if it has several, the fence being longer than any run of backticks in the text); the Akoma Ntoso writes a `block` named `sql`, as the original certification has it.
+
 ## Sentences, clauses, spans
 
 * A sentence is a `p[@data-type=<simple name of the sentence record>]`. It contains clauses and nothing else.
@@ -65,7 +71,7 @@ and where the identification is made (`IdentifiedAtSentence`), which is a datum 
 
 The signed content is the text of `Identity` and of the representations part (subdivision (b)): for each node in document order, its heading text on a line, then each
 of its sentences' text on a line, then its children's. Subdivision (a) is not included, since it holds the signature itself. The digest in the signed paragraph is the
-SHA-256 of that text, encoded as UTF-8, shown as `sha256:` and 64 hexadecimal digits.
+SHA-256 of that text, encoded as UTF-8, shown as `sha256:` and 64 hexadecimal digits. A sentence whose text has line breaks of its own (the means of derivation) contributes them as they are.
 
 ## Origins
 
@@ -77,6 +83,6 @@ signature and the affidavit) or of the contention, fact or denial that the text 
 title  court  proponent  matter  date  purpose  inquiry  denials  affidavit/declarant  affidavit/text  signature/date  signature/digest
 signer[i]/name  signer[i]/contact/address  signer[i]/contact/email  signer[i]/contact/telephone
 <contention>/text  <contention>/heading  <contention>/warrant[i]/authorities/<authority>  <contention>/warrant[i]/argument  <contention>/warrant[i]/anchors/<authority>
-<fact>/text  <fact>/support/<evidence>  <fact>/identification/what  <fact>/identification/why  <fact>/identification/plan  <fact>/source
-<denial>/denies  <denial>/support/<evidence>  <denial>/identification/what
+<fact>/text  <fact>/support/<evidence>  <fact>/derivation/<evidence>  <fact>/identification/what  <fact>/identification/why  <fact>/identification/plan  <fact>/source
+<denial>/denies  <denial>/support/<evidence>  <denial>/derivation/<evidence>  <denial>/identification/what
 ```

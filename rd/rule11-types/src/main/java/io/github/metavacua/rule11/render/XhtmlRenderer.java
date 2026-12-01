@@ -40,7 +40,8 @@ public final class XhtmlRenderer implements Renderer {
 
   private static final String STYLE = "body{font-family:Georgia,serif;max-width:46em;margin:2em auto;padding:0 1em;line-height:1.5;color:#1a1a1a;background:#fdfdfb}"
       + "h1{font-size:1.6em}h2{margin-top:1.8em;border-bottom:1px solid #ccc}h3{margin-top:1.4em}h4,h5{margin:1.1em 0 .3em}p{margin:.4em 0}"
-      + "section[data-type='IdentityParagraph'] p,section[data-type$='Paragraph'][data-id^='a_'] p{margin:.1em 0}";
+      + "section[data-type='IdentityParagraph'] p,section[data-type$='Paragraph'][data-id^='a_'] p{margin:.1em 0}"
+      + "p[data-type='DerivationSentence']{white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;overflow-x:auto}";
 
   private final DomWriter xml = new DomWriter();
 

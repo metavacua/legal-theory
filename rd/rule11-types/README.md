@@ -34,6 +34,8 @@ It does not judge a paper, score it, or predict how any body would decide. It ho
 * Subdivision (b) begins with what the rule says before paragraph (1): "By presenting to the court a pleading, ... an attorney or unrepresented party certifies that to the best of the person's knowledge, information, and belief,
   formed after an inquiry reasonable under the circumstances:". The document has it as its own section (`b_lead`, with no number and no caption, as the rule gives it none), one sentence made of the rule's words and punctuation and nothing
   else, and, if the signer gives an account of the inquiry, a second paragraph that is the signer's own text; the rule does not ask for the account, and the model does not weigh it.
+* The means by which an item of evidence yields the figures of a contention (a query) follows the support, as the author wrote it, one sentence for each item that has one. The rule asks for the support and not for the means, and the type of the
+  sentence says so; the Markdown writes it as code, the XHTML as preformatted text, and the Akoma Ntoso as a `block` named `sql`, as the original certification has it.
 
 ## Run it
 

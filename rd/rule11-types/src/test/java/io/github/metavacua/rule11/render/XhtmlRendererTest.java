@@ -107,6 +107,28 @@ class XhtmlRendererTest {
   }
 
   @Test
+  void theMeansOfDerivationIsASentenceOfItsOwnTypeWhoseTextKeepsItsNewLinesAndWhoseStyleKeepsThemOnTheScreen() throws Exception {
+    org.w3c.dom.Document d = parse(xhtml.render(composer.compose(Fixtures.everyKind())));
+    List<String> derivations = new ArrayList<>();
+    NodeList paragraphs = d.getElementsByTagNameNS(XHTML, "p");
+    for (int i = 0; i < paragraphs.getLength(); i++) {
+      Element p = (Element) paragraphs.item(i);
+      if (p.getAttribute("data-type").equals("DerivationSentence")) {
+        derivations.add(p.getTextContent());
+        Element clause = (Element) p.getFirstChild();
+        assertEquals("clause", clause.getAttribute("data-level"));
+        assertEquals(1, clause.getChildNodes().getLength());
+        Element span = (Element) clause.getFirstChild();
+        assertEquals("content", span.getAttribute("class"));
+        assertTrue(span.getAttribute("data-origin").matches("FX-[FD]1/derivation/EV-FX[12]"), span.getAttribute("data-origin"));
+      }
+    }
+    assertEquals(List.of("Queries:\nSELECT count(*) FROM fixture_table;\nSELECT * FROM fixture_table WHERE fixture = 'a `quoted` word';", "Query: SELECT 1 AS fixture;"), derivations);
+    String style = d.getElementsByTagNameNS(XHTML, "style").item(0).getTextContent();
+    assertTrue(style.contains("p[data-type='DerivationSentence']{white-space:pre-wrap;"), style);
+  }
+
+  @Test
   void writesTheFixtureForReading() throws IOException {
     Path dir = Path.of("target", "test-output");
     Files.createDirectories(dir);

@@ -92,7 +92,6 @@ TOPICS = {"rule11b3_para_1": ["restraint"], "rule11b3_para_2": ["disclosure"], "
           "rule11b3_para_9": ["to-be-established"], "rule11b3_para_10": ["to-be-established"],
           # that nothing was disclosed to the author is a contention about disclosure, as well as one that is to be established
           "rule11b3_para_11": ["disclosure", "to-be-established"]}
-TARGET_DB_NOT_STATED = "Query (the source does not state which database it runs against): "
 
 # authorities named in the legal contentions' own text
 AUTHORITIES = {
@@ -209,12 +208,20 @@ for n in range(1, 12):
     con.execute("INSERT INTO factual_contention (id, paper_id, seq, text) VALUES (?, 'P1', ?, ?)", (eid, n, text))
     for topic in TOPICS[eid]:
         con.execute("INSERT INTO fact_topic (fact_id, topic) VALUES (?, ?)", (eid, topic))
-    blocks = ["".join(b.itertext()).strip() for b in par.xpath("a:content/a:block", namespaces=NS)]
+    # The means by which the figures of the contention are derived, as the author wrote them: the author's own lead-in ("Query:" or "Queries:", the last word of the
+    # paragraph) and then the text of each sql block, in order, each on a line of its own as in the original. Nothing of the preparer's is added.
+    blocks = ["".join(b.itertext()) for b in par.xpath("a:content/a:block", namespaces=NS)]
+    derivation_text = None
+    if blocks:
+        lead = re.search(r"(Quer(?:y|ies):)\Z", flat(par.xpath("a:content/a:p", namespaces=NS)[0]))
+        assert lead, f"{eid}: the sql blocks are not announced by the author's own 'Query:' or 'Queries:'"
+        assert (lead.group(1) == "Query:") == (len(blocks) == 1), f"{eid}: the author's lead-in {lead.group(1)!r} does not agree with its {len(blocks)} block(s)"
+        assert all(b.strip() == b and b for b in blocks), f"{eid}: a sql block has white space at an end or is empty"
+        derivation_text = lead.group(1) + "\n" + "\n".join(blocks)
     if eid in FACT_EVIDENCE:
         for k, ev in enumerate(FACT_EVIDENCE[eid]):
-            derivation = None
-            if blocks and ev == ("EV-ARCHIVE-RESPONSES" if eid in ("rule11b3_para_4", "rule11b3_para_5") else "EV-ARCHIVE-RECORD"):
-                derivation = "\n".join(TARGET_DB_NOT_STATED + b for b in blocks)
+            # the queries belong to the link with the archive that they run against (a typing decision: the original says "the archive as above" and "as in contention 4")
+            derivation = derivation_text if blocks and ev == ("EV-ARCHIVE-RESPONSES" if eid in ("rule11b3_para_4", "rule11b3_para_5") else "EV-ARCHIVE-RECORD") else None
             con.execute("INSERT INTO fact_evidence VALUES (?, ?, ?)", (eid, ev, derivation))
     else:
         # The contention is specifically so identified by its own sentence ("... are specifically identified as likely to have evidentiary support ..."), which is

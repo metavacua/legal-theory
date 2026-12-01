@@ -214,15 +214,15 @@ PAPER_FORMS = {
 PARAGRAPH_FORMS = {
     "text": r"text", "heading": r"heading", "denies": r"denies", "source": r"source",
     "authorities": r"warrant\[%s\]/authorities/%s" % (_N, _I), "argument": r"warrant\[%s\]/argument" % _N, "anchors": r"warrant\[%s\]/anchors/%s" % (_N, _I),
-    "support": r"support/%s" % _I, "identification": r"identification/(?:what|why|plan)", "denial-identification": r"identification/what",
+    "support": r"support/%s" % _I, "derivation": r"derivation/%s" % _I, "identification": r"identification/(?:what|why|plan)", "denial-identification": r"identification/what",
 }
 # The forms of origin that the spans of each kind of node may have.
 ORIGINS_IN = {
     "Identity": ("title",), "IdentityParagraph": ("court", "proponent", "matter", "date"), "SignerParagraph": ("signer",), "SignedParagraph": ("signature",),
     "VerificationParagraph": ("affidavit",), "InquiryAccountParagraph": ("inquiry",), "PurposeParagraph": ("purpose",), "NoDenialsParagraph": ("denials",),
     "LegalContentionParagraph": ("text", "heading", "authorities", "argument", "anchors"),
-    "SupportedParagraph": ("text", "support"), "IdentifiedParagraph": ("text", "identification", "source"),
-    "WarrantedDenialParagraph": ("denies", "support"), "BeliefDenialParagraph": ("denies", "denial-identification"),
+    "SupportedParagraph": ("text", "support", "derivation"), "IdentifiedParagraph": ("text", "identification", "source"),
+    "WarrantedDenialParagraph": ("denies", "support", "derivation"), "BeliefDenialParagraph": ("denies", "denial-identification"),
 }
 
 ORIGIN_RE = {k: re.compile("(?:%s)\\Z" % v) for k, v in dict(PAPER_FORMS, **PARAGRAPH_FORMS).items()}
@@ -511,35 +511,38 @@ class Checker:
     # ------------------------------------------------------------------ the Markdown rendition
 
     def markdown(self, article, md):
-        """The Markdown rendition says what the XHTML says: the same headings, at the same levels, and the same sentences, in the same order, and nothing else."""
+        """The Markdown rendition says what the XHTML says: the same headings, at the same levels, and the same sentences, in the same order, and nothing else. The means of
+        derivation (a query) is code: its text stands between backticks, which are not text; every other unit has no backtick of its own around it."""
         units = []
 
         def walk(node):
             heading = next((c for c in kids(node) if re.fullmatch("h[1-5]", etree.QName(c).localname)), None)
             numeral_only = heading is not None and [s.get("class") for s in kids(heading)] == ["numeral"] and node.get("data-level") == "paragraph"
             if heading is not None and not numeral_only:
-                units.append(("#" * int(etree.QName(heading).localname[1]) + " " + text_of(heading), heading))
+                units.append(("#" * int(etree.QName(heading).localname[1]) + " " + text_of(heading), heading, False))
             for p in kids(node, "p"):
-                units.append((text_of(p), p))
+                units.append((text_of(p), p, p.get("data-type") == "DerivationSentence"))
             for c in kids(node, "section"):
                 walk(c)
 
         for s in kids(article, "section"):
             walk(s)
         flat = re.sub(r"\s+", " ", md).strip()
-        cursor = 0
-        for unit, el in units:
+        cursor, was_code = 0, False
+        for unit, el, code in units:
             u = re.sub(r"\s+", " ", unit).strip()
             at = flat.find(u, cursor)
             if at < 0:
                 self.fail("markdown", self.provision_of(el), "the Markdown rendition does not have, in order, the text %r" % u[:60], el)
                 continue
             gap = flat[cursor:at]
-            if not re.fullmatch(r"\s*(?:\*\*[0-9]+\.\*\*\s*)?", gap):
-                self.fail("markdown", self.provision_of(el), "the Markdown rendition has text that the document does not have: %r" % gap.strip()[:60], el)
-            cursor = at + len(u)
-        if flat[cursor:].strip():
-            self.fail("markdown", "t.title", "the Markdown rendition ends with text that the document does not have: %r" % flat[cursor:].strip()[:60])
+            # between two units: the backticks that close the code before, the number of the paragraph, and the backticks that open the code after, and nothing else
+            if not re.fullmatch(r"\s*" + (r"`+\s*" if was_code else "") + r"(?:\*\*[0-9]+\.\*\*\s*)?" + (r"`+\s*" if code else ""), gap):
+                self.fail("markdown", self.provision_of(el), "the Markdown rendition has %s: %r" % ("the means of derivation not as code" if code else "text that the document does not have", gap.strip()[:60]), el)
+            cursor, was_code = at + len(u), code
+        rest = flat[cursor:].strip()
+        if rest.strip("` ") or (was_code and not rest):
+            self.fail("markdown", "t.title", "the Markdown rendition ends with %s: %r" % ("text that the document does not have" if rest.strip("` ") else "code that is not closed", rest[:60]))
 
 
 # ---------------------------------------------------------------------------------------------------------------------------- the four oracles

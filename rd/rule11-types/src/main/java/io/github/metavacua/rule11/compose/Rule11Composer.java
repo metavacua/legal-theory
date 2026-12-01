@@ -6,6 +6,7 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
 import java.util.Optional;
+import java.util.function.Function;
 
 import io.github.metavacua.rule11.document.Content;
 import io.github.metavacua.rule11.document.Datum;
@@ -28,6 +29,7 @@ import io.github.metavacua.rule11.document.representations.BeliefDenialsSubsecti
 import io.github.metavacua.rule11.document.representations.BeliefSentence;
 import io.github.metavacua.rule11.document.representations.DenialsBody;
 import io.github.metavacua.rule11.document.representations.DenialsSection;
+import io.github.metavacua.rule11.document.representations.DerivationSentence;
 import io.github.metavacua.rule11.document.representations.ExistingLawSentence;
 import io.github.metavacua.rule11.document.representations.ExistingLawWarrant;
 import io.github.metavacua.rule11.document.representations.FactualContentionsSection;
@@ -74,6 +76,7 @@ import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
 import io.github.metavacua.rule11.domain.factual.EvidenceItem;
+import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
 import io.github.metavacua.rule11.domain.factual.SourceRef;
@@ -270,7 +273,8 @@ public final class Rule11Composer {
       StatementSentence contention = new StatementSentence(new Content(f.text(), Origin.of(f.id(), "text")));
       switch (f.support()) {
         case Evidenced e -> supported.add(new SupportedParagraph(f.id().value(), f.number(), contention,
-            new SupportSentence(e.evidence().stream().map(l -> evidence(Origin.of(f.id(), "support/" + l.item().id()), l.item())).toList())));
+            new SupportSentence(e.evidence().stream().map(l -> evidence(Origin.of(f.id(), "support/" + l.item().id()), l.item())).toList()),
+            derivations(e.evidence(), path -> Origin.of(f.id(), path))));
         case Anticipated a -> identified.add(new IdentifiedParagraph(f.id().value(), f.number(), contention,
             a.what().map(s -> new SpecificSentence(new Content(s, Origin.of(f.id(), "identification/what")))),
             a.whyLikely().map(s -> new LikelySentence(new Content(s, Origin.of(f.id(), "identification/why")))),
@@ -280,6 +284,11 @@ public final class Rule11Composer {
     }
     return new FactualContentionsSection(Optional.of(supported).filter(l -> !l.isEmpty()).map(SupportedSubsection::new),
         Optional.of(identified).filter(l -> !l.isEmpty()).map(IdentifiedSubsection::new));
+  }
+
+  /** The means by which each item of evidence yields what the contention states, as the author wrote it: one sentence for each link that has one, in the order of the links. */
+  private List<DerivationSentence> derivations(List<EvidenceLink> links, Function<String, Origin> origin) {
+    return links.stream().flatMap(l -> l.derivation().map(d -> new DerivationSentence(new Content(d, origin.apply("derivation/" + l.item().id())))).stream()).toList();
   }
 
   /** The place where an identification is made, as a datum that links to it if the file is known. A sentence begins with it, so its first letter is a capital. */
@@ -313,7 +322,8 @@ public final class Rule11Composer {
           StatementSentence text = new StatementSentence(new Content(denial.denies(), Origin.of(denial.id(), "denies")));
           switch (denial.basis()) {
             case WarrantedOnEvidence w -> warranted.add(new WarrantedDenialParagraph(denial.id().value(), n, text,
-                new WarrantedOnEvidenceSentence(w.evidence().stream().map(l -> evidence(Origin.of(denial.id(), "support/" + l.item().id()), l.item())).toList())));
+                new WarrantedOnEvidenceSentence(w.evidence().stream().map(l -> evidence(Origin.of(denial.id(), "support/" + l.item().id()), l.item())).toList()),
+                derivations(w.evidence(), path -> Origin.of(denial.id(), path))));
             case BeliefOrLackOfInformation b -> belief.add(new BeliefDenialParagraph(denial.id().value(), n, text,
                 new BeliefSentence(new Content(b.identification(), Origin.of(denial.id(), "identification/what")))));
           }

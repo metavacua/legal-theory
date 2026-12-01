@@ -654,6 +654,9 @@
       </optional>
       <ref name="StatementSentence"/>
       <ref name="SupportSentence"/>
+      <zeroOrMore>
+        <ref name="DerivationSentence"/>
+      </zeroOrMore>
     </element>
   </define>
   <define name="SupportSentence">
@@ -661,6 +664,17 @@
     <element name="p">
       <attribute name="data-type">
         <value type="string">SupportSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="DerivationSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.DerivationSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">DerivationSentence</value>
       </attribute>
       <oneOrMore>
         <ref name="clause"/>
@@ -837,6 +851,9 @@
       </optional>
       <ref name="StatementSentence"/>
       <ref name="WarrantedOnEvidenceSentence"/>
+      <zeroOrMore>
+        <ref name="DerivationSentence"/>
+      </zeroOrMore>
     </element>
   </define>
   <define name="WarrantedOnEvidenceSentence">

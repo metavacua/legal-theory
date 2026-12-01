@@ -78,14 +78,14 @@ public final class Fixtures {
         List.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law in the fixture jurisdiction"), List.of())));
 
     FactualContention f1 = new FactualContention(new FactId("FX-F1"), 1, s("The fixture fact is a fact that exists only to be typed."),
-        new Evidenced(List.of(EvidenceLink.of(PAGE), EvidenceLink.of(EXCERPTS))));
+        new Evidenced(List.of(EvidenceLink.of(PAGE), new EvidenceLink(EXCERPTS, Optional.of(s("Queries:\nSELECT count(*) FROM fixture_table;\nSELECT * FROM fixture_table WHERE fixture = 'a `quoted` word';"))))));
     FactualContention f2 = new FactualContention(new FactId("FX-F2"), 2, s("The fixture expectation is expected to have support."),
         new Anticipated(Optional.of(s("the fixture report")), Optional.of(s("the fixture expert has been retained")), Optional.of(s("a fixture report is requested")),
             Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))));
     FactualContention f3 = new FactualContention(new FactId("FX-F3"), 3, s("That the fixture states its own identification."),
         new Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty()));
 
-    Denial d1 = new Denial(new DenialId("FX-D1"), s("The fixture denies the first fixture allegation."), new WarrantedOnEvidence(List.of(EvidenceLink.of(PAGE))));
+    Denial d1 = new Denial(new DenialId("FX-D1"), s("The fixture denies the first fixture allegation."), new WarrantedOnEvidence(List.of(new EvidenceLink(PAGE, Optional.of(s("Query: SELECT 1 AS fixture;"))))));
     Denial d2 = new Denial(new DenialId("FX-D2"), s("The fixture denies the second fixture allegation."),
         new BeliefOrLackOfInformation(s("the second fixture allegation is outside what the fixture can know")));
 

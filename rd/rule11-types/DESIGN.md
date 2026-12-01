@@ -134,6 +134,9 @@ A test reads the dependencies of every class from the bytecode, with the JDK's `
   components are in that order. A `LegalContentionParagraph` has a contention sentence and a list of at least one `WarrantPart`. The signature part is `SignaturePart = UnsignedPart | SignedPart`, and the document's type argument says which.
 * Every span of text has exactly one of five sources and there is no other text: `RuleSpan` (words of the rule, from the closed vocabulary `RuleWords`, each constant verified against the rule's text by a test), `Content` (the author's text, unchanged),
   `Datum` (a value formatted from a typed object), `Numeral`, `Punctuation` (a closed set). A document says what the rule says and what the record holds, and nothing about itself.
+* The means by which an item of evidence yields the figures that a contention states (the query that the author wrote after "Query:") is an `EvidenceLink.derivation` in the model and a `fact_evidence.derivation` in the store, and a `DerivationSentence` in the document: the author's text, kept as written
+  (the lead-in and each query on a line of its own), after the sentence that names the support. The rule does not ask for it and a reader who weighs the support needs it, so the type is declared `@NotInRule` with that reason. Each format writes it as what it is: code in the Markdown, preformatted text in the
+  XHTML (`white-space: pre-wrap`), a `block` named `sql` in the Akoma Ntoso. Its origin names the item (`<fact>/derivation/<evidence>`), and an oracle requires that the item be one that the paragraph cites.
 * `Node` is the read-only view that renderers use (`level`, `id`, `heading`, `children`, `sentences`); the structure is not in it, it is in the records that implement `Part`, `Section`, `Subsection` and `Paragraph`.
 
 ### Rendering and storage

@@ -105,7 +105,7 @@ class DocumentDigestTest {
       lines(d.representations(), expected);
       assertEquals(String.join("\n", expected) + "\n", d.signedContent());
       assertTrue(d.signedContent().endsWith("\n"));
-      assertEquals(expected, d.signedContent().lines().toList());
+      assertEquals(expected.stream().flatMap(String::lines).toList(), d.signedContent().lines().toList(), "a sentence of several lines (the means of derivation) is those lines of the content");
     }
   }
 

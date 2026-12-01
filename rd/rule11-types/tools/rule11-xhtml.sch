@@ -170,11 +170,13 @@
       <sch:let name="owner" value="substring-before(@data-origin, '/')"/>
       <sch:let name="path" value="substring-after(@data-origin, '/')"/>
       <sch:let name="ofPaper" value="$path='title' or $path='court' or $path='proponent' or $path='matter' or $path='date' or $path='purpose' or $path='inquiry' or $path='denials' or starts-with($path, 'affidavit/') or starts-with($path, 'signature/') or starts-with($path, 'signer[')"/>
-      <sch:let name="ofParagraph" value="$path='text' or $path='heading' or $path='denies' or $path='source' or starts-with($path, 'warrant[') or starts-with($path, 'support/') or starts-with($path, 'identification')"/>
+      <sch:let name="ofParagraph" value="$path='text' or $path='heading' or $path='denies' or $path='source' or starts-with($path, 'warrant[') or starts-with($path, 'support/') or starts-with($path, 'derivation/') or starts-with($path, 'identification')"/>
       <sch:assert id="origin-present" role="origin" test="@data-origin and $owner != '' and $path != ''">Rule 11 [t.title]: a content or datum span has a data-origin, owner/path</sch:assert>
       <sch:assert id="content-text" role="elements" test="not(@class='content') or normalize-space(.) != ''">Rule 11 [t.title]: a content span has text</sch:assert>
       <sch:assert id="origin-form" role="origin" test="not(@data-origin) or $ofPaper or $ofParagraph">Rule 11 [t.title]: the origin '<sch:value-of select="@data-origin"/>' is not one of the forms in spec/xhtml-format.md</sch:assert>
       <sch:assert id="origin-owner-paper" role="origin" test="not($ofPaper) or $owner = ancestor::h:article/@data-id">Rule 11 [t.title]: the origin '<sch:value-of select="@data-origin"/>' belongs to the paper, and its owner is not the id of the document</sch:assert>
+      <sch:assert id="origin-derivation" role="origin" test="not(starts-with($path, 'derivation/')) or (@class='content' and (ancestor::h:p)[last()]/@data-type='DerivationSentence')">Rule 11 [t.title]: the origin '<sch:value-of select="@data-origin"/>' is a derivation, which is the author's text and stands in a sentence of its own</sch:assert>
+      <sch:assert id="origin-derivation-item" role="origin" test="not(starts-with($path, 'derivation/')) or (ancestor::h:section[@data-level='paragraph'])[last()]//h:span[@class='datum'][@data-origin = concat($owner, '/support/', substring-after($path, 'derivation/'))]">Rule 11 [t.title]: the derivation '<sch:value-of select="@data-origin"/>' is of an item of evidence that the paragraph does not cite as its support</sch:assert>
       <sch:assert id="origin-owner-paragraph" role="origin" test="$ofPaper or not($ofParagraph) or $owner = (ancestor::h:section[@data-level='paragraph'])[last()]/@data-id">Rule 11 [t.title]: the origin '<sch:value-of select="@data-origin"/>' belongs to a paragraph, and its owner is not the id of the paragraph it stands in</sch:assert>
     </sch:rule>
   </sch:pattern>
@@ -252,7 +254,7 @@
       <sch:assert id="sentences-of-NoDenialsParagraph" role="order" test="count(h:p)=1 and h:p[1]/@data-type='StatementSentence'">Rule 11(b)(4) [b.4.denials]: the paragraph that states that the paper has no denials holds that statement only</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-type='WarrantedDenialParagraph']">
-      <sch:assert id="sentences-of-WarrantedDenialParagraph" role="order" test="count(h:p)=2 and h:p[1]/@data-type='StatementSentence' and h:p[2]/@data-type='WarrantedOnEvidenceSentence'">Rule 11(b)(4) [b.4.warranted]: a denial warranted on the evidence holds the denial, and the sentence that names the evidence</sch:assert>
+      <sch:assert id="sentences-of-WarrantedDenialParagraph" role="order" test="count(h:p)&gt;=2 and h:p[1]/@data-type='StatementSentence' and h:p[2]/@data-type='WarrantedOnEvidenceSentence' and not(h:p[position()&gt;2][not(@data-type='DerivationSentence')])">Rule 11(b)(4) [b.4.warranted]: a denial warranted on the evidence holds the denial, the sentence that names the evidence, and then, for each item of evidence that has one, the means by which it yields what the denial rests on</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-type='BeliefDenialParagraph']">
       <sch:assert id="sentences-of-BeliefDenialParagraph" role="order" test="count(h:p)=2 and h:p[1]/@data-type='StatementSentence' and h:p[2]/@data-type='BeliefSentence'">Rule 11(b)(4) [b.4.belief]: a denial on belief holds the denial, and the sentence that says what is identified</sch:assert>
@@ -261,7 +263,7 @@
       <sch:assert id="sentences-of-LegalContentionParagraph" role="order" test="h:p[1]/@data-type='StatementSentence' and count(h:p)&gt;=2 and not(h:p[position()&gt;1][not(@data-type='ExistingLawSentence' or @data-type='ArgumentSentence' or @data-type='AnchorsSentence')]) and not(h:p[@data-type='AnchorsSentence'][not(preceding-sibling::h:p[1][@data-type='ArgumentSentence'])])">Rule 11(b)(2) [b.2.existing]: a legal contention holds the contention, then one or more warrants, each a sentence of existing law or a sentence of argument (which may be followed by a sentence of the existing law that it builds on)</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-type='SupportedParagraph']">
-      <sch:assert id="sentences-of-SupportedParagraph" role="order" test="count(h:p)=2 and h:p[1]/@data-type='StatementSentence' and h:p[2]/@data-type='SupportSentence'">Rule 11(b)(3) [b.3.support]: a factual contention that has evidentiary support holds the contention and the sentence that names the support: the rule's two alternatives are exclusive, so it states no identification</sch:assert>
+      <sch:assert id="sentences-of-SupportedParagraph" role="order" test="count(h:p)&gt;=2 and h:p[1]/@data-type='StatementSentence' and h:p[2]/@data-type='SupportSentence' and not(h:p[position()&gt;2][not(@data-type='DerivationSentence')])">Rule 11(b)(3) [b.3.support]: a factual contention that has evidentiary support holds the contention, the sentence that names the support, and then, for each item of evidence that has one, the means by which it yields what the contention states: the rule's two alternatives are exclusive, so it states no identification</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-type='IdentifiedParagraph']">
       <sch:assert id="sentences-of-IdentifiedParagraph" role="order" test="h:p[1]/@data-type='StatementSentence' and not(h:p[position()&gt;1][not(@data-type='SpecificSentence' or @data-type='LikelySentence' or @data-type='PlanSentence' or @data-type='IdentifiedAtSentence')]) and count(h:p[@data-type='SpecificSentence'])&lt;=1 and count(h:p[@data-type='LikelySentence'])&lt;=1 and count(h:p[@data-type='PlanSentence'])&lt;=1 and count(h:p[@data-type='IdentifiedAtSentence'])&lt;=1 and not(h:p[@data-type='SpecificSentence'][preceding-sibling::h:p[@data-type='LikelySentence' or @data-type='PlanSentence' or @data-type='IdentifiedAtSentence']]) and not(h:p[@data-type='LikelySentence'][preceding-sibling::h:p[@data-type='PlanSentence' or @data-type='IdentifiedAtSentence']]) and not(h:p[@data-type='PlanSentence'][preceding-sibling::h:p[@data-type='IdentifiedAtSentence']])">Rule 11(b)(3) [b.3.identified]: a factual contention that is specifically so identified holds the contention, which is what identifies it, and then, in this order and each once at most, what else is identified, why support is likely, the further investigation or discovery, and where the identification is made</sch:assert>
@@ -481,6 +483,13 @@
     <!-- Rule 11(b)(3): the place where an identification is made is a datum and a full stop, and is not labelled: a label would say that the place is what is identified -->
     <sch:rule context="h:p[@data-type='IdentifiedAtSentence']">
       <sch:assert id="identified-at-sentence" role="identified" test="count(h:span)=1 and h:span[1]/h:span[1][@class='datum'] and count(h:span[1]/h:span)=2 and not(.//h:span[@class='rule' or @class='content' or @class='numeral']) and substring(., string-length(.))='.'">Rule 11(b)(3) [b.3.identified]: the place where an identification is made is the datum that names it and a full stop, and has no label</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+
+  <sch:pattern id="pattern-derivations">
+    <!-- Rule 11(b)(3), (b)(4): the means by which an item of evidence yields what is stated (a query) is the author's own text, kept as written: one content span, no label and no punctuation -->
+    <sch:rule context="h:p[@data-type='DerivationSentence']">
+      <sch:assert id="derivation-sentence" role="derivation" test="count(h:span)=1 and count(h:span/h:span)=1 and h:span/h:span[@class='content'] and starts-with(substring-after(h:span/h:span/@data-origin, '/'), 'derivation/')">Rule 11(b)(3) [b.3.support]: the means of derivation of an item of evidence is the author's own text, in one content span whose origin is a derivation, and it has no label and no punctuation of its own</sch:assert>
     </sch:rule>
   </sch:pattern>
 

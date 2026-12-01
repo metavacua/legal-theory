@@ -541,6 +541,61 @@ def _place_first(c):
     return True
 
 
+@mutation("put-the-means-of-derivation-before-the-support", RNG | SCH, sch={"order"})
+def _derivation_first(c):
+    paragraphs = c.all("//h:section[@data-type='SupportedParagraph' or @data-type='WarrantedDenialParagraph'][h:p[@data-type='DerivationSentence']]")
+    if not paragraphs:
+        return False
+    p = c.rng.choice(paragraphs)
+    swap(p.xpath("h:p[@data-type='SupportSentence' or @data-type='WarrantedOnEvidenceSentence']", namespaces=NS)[0], p.xpath("h:p[@data-type='DerivationSentence']", namespaces=NS)[0])
+    return True
+
+
+@mutation("give-an-identified-paragraph-a-means-of-derivation", RNG | SCH | PY, sch={"order", "origin"}, py={"origin"})
+def _derivation_in_identified(c):
+    source, p = c.pick("//h:p[@data-type='DerivationSentence']"), c.pick("//h:section[@data-type='IdentifiedParagraph']")
+    if source is None or p is None:
+        return False
+    p.append(copy.deepcopy(source))
+    return True
+
+
+@mutation("put-a-label-in-a-means-of-derivation", SCH, sch={"derivation"})
+def _label_in_derivation(c):
+    p = c.pick("//h:p[@data-type='DerivationSentence']")
+    if p is None:
+        return False
+    p.insert(0, clause(span("rule", "Evidentiary support", data_words="EVIDENTIARY_SUPPORT", data_provision="b.3.support"), span("punctuation", ":")))
+    return True
+
+
+@mutation("end-a-means-of-derivation-with-a-full-stop-of-its-own", SCH, sch={"derivation"})
+def _stop_in_derivation(c):
+    p = c.pick("//h:p[@data-type='DerivationSentence']")
+    if p is None:
+        return False
+    p.append(clause(span("punctuation", ".")))
+    return True
+
+
+@mutation("give-a-means-of-derivation-an-item-that-its-paragraph-does-not-cite", SCH, sch={"origin"})
+def _derivation_of_another_item(c):
+    s = c.pick("//h:span[@class='content'][contains(@data-origin, '/derivation/')]")
+    if s is None:
+        return False
+    s.set("data-origin", s.get("data-origin").rpartition("/")[0] + "/EV-NOT-CITED")
+    return True
+
+
+@mutation("give-a-means-of-derivation-the-origin-of-a-support", SCH, sch={"derivation"})
+def _derivation_as_support(c):
+    s = c.pick("//h:span[@class='content'][contains(@data-origin, '/derivation/')]")
+    if s is None:
+        return False
+    s.set("data-origin", s.get("data-origin").replace("/derivation/", "/support/"))
+    return True
+
+
 @mutation("add-a-support-sentence-to-an-identified-paragraph", RNG | SCH | PY, sch={"identified", "order", "origin"}, py={"origin"})
 def _support_in_identified(c):
     source, p = c.pick("//h:p[@data-type='SupportSentence']"), c.pick("//h:section[@data-type='IdentifiedParagraph']")
@@ -895,6 +950,14 @@ def _md_level(c):
     return True
 
 
+@mutation("markdown-writes-a-means-of-derivation-as-plain-text", PY, py={"markdown"}, markdown=True)
+def _md_not_code(c):
+    if "`" not in c.md:
+        return False
+    c.md = c.md.replace("`", "")
+    return True
+
+
 @mutation("markdown-says-something-more", PY, py={"markdown"}, markdown=True)
 def _md_more(c):
     c.md = c.md + "\nThis paper is excellent.\n"
@@ -1024,7 +1087,7 @@ def generic(doc):
 # says one or more of the others, so that one of several may go (a signer only if it is the last, since the signers are numbered).
 OPTIONAL = {"VerificationParagraph", "InquiryAccountParagraph", "LegalContentionParagraph", "NoDenialsParagraph", "SupportedSubsection", "IdentifiedSubsection", "WarrantedDenialsSubsection", "BeliefDenialsSubsection"}
 ONE_OR_MORE = {"SignerParagraph", "SupportedParagraph", "IdentifiedParagraph", "WarrantedDenialParagraph", "BeliefDenialParagraph"}
-OPTIONAL_SENTENCES = {"SpecificSentence", "LikelySentence", "PlanSentence", "IdentifiedAtSentence", "AnchorsSentence"}
+OPTIONAL_SENTENCES = {"SpecificSentence", "LikelySentence", "PlanSentence", "IdentifiedAtSentence", "AnchorsSentence", "DerivationSentence"}
 
 
 def equivalent(operator, attribute, el):
@@ -1045,7 +1108,9 @@ def equivalent(operator, attribute, el):
         owners = {s.get("data-origin").partition("/")[0] for s in el.xpath("//h:span[@data-origin]", namespaces=NS)}
         return None if el.get("data-id") in owners else "an id that no origin names as its owner is free"
     if operator == "change-attribute" and attribute == "data-origin" and re.search(r"/(authorities|anchors|support)/[^/]+\Z", origin):
-        return "the last part of this origin is an identifier, and another identifier is as good"
+        named_by_a_derivation = "/support/" in origin and el.xpath("boolean(ancestor::h:section[@data-level='paragraph']//h:span[@data-origin=$derivation])",
+                                                                   derivation=origin.replace("/support/", "/derivation/"), namespaces=NS)
+        return None if named_by_a_derivation else "the last part of this origin is an identifier, and another identifier is as good"   # a derivation names the item that is cited as support
     if operator == "alter-text" and cls in ("datum", "content") and outside_digest and not re.search(r"/(signature/digest|title)\Z", origin):
         return "the text is the record's, and no digest binds it"
     if operator == "delete" and tag == "section" and outside_digest:

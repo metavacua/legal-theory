@@ -1,5 +1,6 @@
 package io.github.metavacua.rule11.document.representations;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
@@ -11,15 +12,22 @@ import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.document.StatementSentence;
 import io.github.metavacua.rule11.shared.Checks;
 
-/** A denial, then the evidence on which it is warranted. */
-public record WarrantedDenialParagraph(String id, int number, StatementSentence denial, WarrantedOnEvidenceSentence basis) implements Paragraph {
+/** A denial, then the evidence on which it is warranted, then, for each item of evidence that has one, the means by which it yields what the denial rests on. */
+public record WarrantedDenialParagraph(String id, int number, StatementSentence denial, WarrantedOnEvidenceSentence basis, List<DerivationSentence> derivations) implements Paragraph {
 
   public WarrantedDenialParagraph {
     Checks.identifier(id, "a paragraph id");
     Objects.requireNonNull(denial, "denial");
     Objects.requireNonNull(basis, "basis");
+    Objects.requireNonNull(derivations, "derivations");
+    derivations = List.copyOf(derivations);
   }
 
   @Override public Optional<Heading> heading() { return Optional.of(Heading.of(Numeral.item(number))); }
-  @Override public List<Sentence> sentences() { return List.of(denial, basis); }
+
+  @Override public List<Sentence> sentences() {
+    List<Sentence> all = new ArrayList<>(List.of(denial, basis));
+    all.addAll(derivations);
+    return List.copyOf(all);
+  }
 }

@@ -25,6 +25,7 @@ import io.github.metavacua.rule11.document.paper.Identity;
 import io.github.metavacua.rule11.document.paper.IdentityParagraph;
 import io.github.metavacua.rule11.document.representations.ArgumentWarrant;
 import io.github.metavacua.rule11.document.representations.BeliefDenialParagraph;
+import io.github.metavacua.rule11.document.representations.DerivationSentence;
 import io.github.metavacua.rule11.document.representations.ExistingLawWarrant;
 import io.github.metavacua.rule11.document.representations.IdentifiedParagraph;
 import io.github.metavacua.rule11.document.representations.InquiryAccountParagraph;
@@ -184,7 +185,11 @@ public final class AknRenderer implements Renderer {
     node.heading().ifPresent(heading -> numberAndHeading(heading, element));
     if (!node.sentences().isEmpty()) {
       Element content = add(element, "content");
-      for (Sentence sentence : node.sentences()) inline(add(content, "p"), spans(sentence));
+      for (Sentence sentence : node.sentences()) {
+        // the means of derivation (a query) is a block named sql, as the original certification has it; every other sentence is a p
+        Element text = sentence instanceof DerivationSentence ? add(content, "block", "name", "sql") : add(content, "p");
+        inline(text, spans(sentence));
+      }
     }
     for (Node child : node.children()) node(element, child);
   }

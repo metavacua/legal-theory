@@ -120,6 +120,19 @@ public final class TestPapers {
     return Samples.pleading(Samples.bodyOfFacts(f1, f2));
   }
 
+  /**
+   * One evidenced fact whose three items have, in turn, the means of derivation of one line, none, and one of several lines; and a denial on the evidence whose one
+   * item has one.
+   */
+  public static UnsignedPaper<Frcp11> derivationsOfEvidence() {
+    EvidenceLink first = new EvidenceLink(item("EV1", "a first item (a placeholder)"), stated("Query: SELECT 1;"));
+    EvidenceLink second = EvidenceLink.of(item("EV2", "a second item (a placeholder)"));
+    EvidenceLink third = new EvidenceLink(item("EV3", "a third item (a placeholder)"), stated("Queries:\nSELECT 2;\nSELECT 3;"));
+    Denial denial = Samples.denial("D1", "The denial is a placeholder.", new WarrantedOnEvidence(List.of(new EvidenceLink(item("EV4", "a denying item (a placeholder)"), stated("Query: SELECT 4;")))));
+    return Samples.pleading(Samples.body(List.of(), List.of(Samples.fact("F1", 1, "The fact is a placeholder.", new Evidenced(List.of(first, second, third)))),
+        new Denials.Some(List.of(denial)), List.of(), new io.github.metavacua.rule11.domain.signature.NotRequired()));
+  }
+
   /** One item of evidence in each form: with only a description; with a date that the description lacks; with a date that it has; with a digest; with both. */
   public static UnsignedPaper<Frcp11> evidenceInEveryForm() {
     LocalDate day = LocalDate.of(2000, 1, 2);
@@ -170,6 +183,7 @@ public final class TestPapers {
     all.put("identifications that state nothing, or only what", identificationsThatStateNothingOrOnlyWhatIsIdentified());
     all.put("identifications that state why and how, or everything", identificationsThatStateWhyAndHowOrEverything());
     all.put("evidence in every form", evidenceInEveryForm());
+    all.put("derivations of evidence", derivationsOfEvidence());
     all.put("warrants in every mode", warrantsInEveryMode());
     all.put("sources of identifications", sourcesOfIdentifications());
     return all;

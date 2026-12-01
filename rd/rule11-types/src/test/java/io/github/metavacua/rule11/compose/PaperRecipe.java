@@ -74,6 +74,7 @@ public final class PaperRecipe {
     EVIDENCE_DESCRIPTION("an item of evidence (a placeholder)", "another item of evidence (a placeholder)", false),
     EVIDENCE_RETRIEVED("2000-01-02", "2000-01-03", false),
     EVIDENCE_DIGEST("aaaaaaaa", "bbbbbbbb", false),
+    EVIDENCE_DERIVATION("Query:\nSELECT 1 AS a_placeholder;", "Query:\nSELECT 2 AS another_placeholder;", false),
     ANTICIPATED_TEXT("The expectation is a placeholder.", "The expectation is another placeholder.", false),
     ANTICIPATED_WHAT("a report (a placeholder)", "another report (a placeholder)", false),
     ANTICIPATED_WHY("an expert was retained (a placeholder)", "no expert was retained (a placeholder)", false),
@@ -81,6 +82,7 @@ public final class PaperRecipe {
     SOURCE_LABEL("position 6", "position 7", false),
     DENIAL_WARRANTED_TEXT("The denial on the evidence is a placeholder.", "The denial on the evidence is another placeholder.", false),
     DENIAL_EVIDENCE_DESCRIPTION("a denying item (a placeholder)", "another denying item (a placeholder)", false),
+    DENIAL_DERIVATION("Query: SELECT 3 AS a_placeholder;", "Query: SELECT 4 AS another_placeholder;", false),
     DENIAL_BELIEF_TEXT("The denial on belief is a placeholder.", "The denial on belief is another placeholder.", false),
     BELIEF_WHAT("a lack of information (a placeholder)", "another lack of information (a placeholder)", false),
 
@@ -154,14 +156,14 @@ public final class PaperRecipe {
 
     EvidenceItem evidence = new EvidenceItem(new EvidenceId("RC-EV1"), EvidenceKind.WEB_PAGE, s(Field.EVIDENCE_DESCRIPTION), get(Field.EVIDENCE_SOURCE), Optional.empty(),
         Optional.of(LocalDate.parse(get(Field.EVIDENCE_RETRIEVED))), Optional.of(new Sha256(get(Field.EVIDENCE_DIGEST).repeat(8))), false);
-    FactualContention supported = new FactualContention(new FactId("RC-F1"), 1, s(Field.FACT_TEXT), new Evidenced(List.of(EvidenceLink.of(evidence))));
+    FactualContention supported = new FactualContention(new FactId("RC-F1"), 1, s(Field.FACT_TEXT), new Evidenced(List.of(new EvidenceLink(evidence, Optional.of(s(Field.EVIDENCE_DERIVATION))))));
     FactualContention anticipated = new FactualContention(new FactId("RC-F2"), 2, s(Field.ANTICIPATED_TEXT),
         new Anticipated(Optional.of(s(Field.ANTICIPATED_WHAT)), Optional.of(s(Field.ANTICIPATED_WHY)), Optional.of(s(Field.ANTICIPATED_PLAN)),
             Optional.of(new SourceRef(get(Field.SOURCE_LABEL), Optional.of("evidence/source.md")))));
 
     EvidenceItem denying = new EvidenceItem(new EvidenceId("RC-EV2"), EvidenceKind.DOCUMENT_EXCERPTS, s(Field.DENIAL_EVIDENCE_DESCRIPTION), "https://example.invalid/ev2", Optional.empty(),
         Optional.empty(), Optional.empty(), false);
-    Denial onEvidence = new Denial(new DenialId("RC-D1"), s(Field.DENIAL_WARRANTED_TEXT), new WarrantedOnEvidence(List.of(EvidenceLink.of(denying))));
+    Denial onEvidence = new Denial(new DenialId("RC-D1"), s(Field.DENIAL_WARRANTED_TEXT), new WarrantedOnEvidence(List.of(new EvidenceLink(denying, Optional.of(s(Field.DENIAL_DERIVATION))))));
     Denial onBelief = new Denial(new DenialId("RC-D2"), s(Field.DENIAL_BELIEF_TEXT), new BeliefOrLackOfInformation(s(Field.BELIEF_WHAT)));
 
     Body body = new Body(new PurposeStatement(s(Field.PURPOSE)), List.of(legal), List.of(supported, anticipated), new Denials.Some(List.of(onEvidence, onBelief)), List.of(),

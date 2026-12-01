@@ -141,6 +141,6 @@ final class AknSupport {
   static List<String> sentenceTexts(Element paragraph) {
     List<Element> content = children(paragraph, "content");
     if (content.size() != 1) throw new IllegalStateException("a paragraph has one content, but " + paragraph.getAttribute("eId") + " has " + content.size());
-    return children(content.get(0), "p").stream().map(Element::getTextContent).toList();
+    return children(content.get(0)).stream().filter(e -> e.getLocalName().equals("p") || e.getLocalName().equals("block")).map(Element::getTextContent).toList();
   }
 }
