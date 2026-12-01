@@ -67,8 +67,8 @@ cp target/fixture-documents/* "$GEN/fixtures/"
 
   step "5b. the documents against the database they were made from"
   python3 -I tools/db_check.py "$GEN/certification.xhtml" "$DB" P1
-  python3 -I tools/db_check.py "$GEN/certification-on-the-record.xhtml" "$DB" P1 --subset
-  python3 -I tools/db_check.py "$GEN/certification-on-the-restraint-and-disclosure.xhtml" "$DB" P1 --subset
+  python3 -I tools/db_check.py "$GEN/certification-on-the-record.xhtml" "$DB" P1 --subset --topics record
+  python3 -I tools/db_check.py "$GEN/certification-on-the-restraint-and-disclosure.xhtml" "$DB" P1 --subset --topics restraint,disclosure
 
   step "5c. the checks themselves: defects made in the controls (declared mutations, and a sample of the generic mutants) must be rejected by the oracles that should see them"
   python3 -I tools/mutate.py --seed 7 | tail -4
