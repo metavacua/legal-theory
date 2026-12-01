@@ -222,6 +222,13 @@ class SchemaConstraintsTest {
       Defect.of("signature", "content_sha256", "'abc'"), Defect.of("signature", "content_sha256", UPPER_CASE_DIGEST), Defect.of("signature", "content_sha256", "'" + "g".repeat(64) + "'"),
       Defect.of("affidavit", "declarant", BLANK), Defect.of("affidavit", "text", BLANK),
 
+      Defect.of("paper", "id", "'identity'"), Defect.of("paper", "id", "'b_3_supported'"), Defect.of("paper", "id", "'a_signer_3'"),   // an id that the structure of a document gives a node of its own
+      Defect.of("legal_contention", "id", "'identity'"), Defect.of("legal_contention", "id", "'b_2'"), Defect.of("legal_contention", "id", "'a_signer_12'"),
+      Defect.of("legal_contention", "id", "'N1'"),                                     // the id of the paper
+      Defect.of("factual_contention", "id", "'identity_1'"), Defect.of("factual_contention", "id", "'b_4_none'"), Defect.of("factual_contention", "id", "'a_signer_1'"),
+      Defect.of("factual_contention", "id", "'N1'"),
+      Defect.of("denial", "id", "'a_verification'"), Defect.of("denial", "id", "'b_lead_2'"), Defect.of("denial", "id", "'a_signer_7'"),
+      Defect.of("denial", "id", "'N1'"),
       Defect.of("authority", "id", "'a b'"), Defect.of("authority", "kind", "'HEARSAY'"), Defect.of("authority", "citation", BLANK), Defect.of("authority", "url", "'  '"), Defect.of("authority", "url", "''"),
       Defect.of("evidence", "id", "'a b'"), Defect.of("evidence", "kind", "'RUMOUR'"), Defect.of("evidence", "description", BLANK), Defect.of("evidence", "source", BLANK),
       Defect.of("evidence", "retrieved", NOT_A_DATE), Defect.of("evidence", "retrieved", "''"),

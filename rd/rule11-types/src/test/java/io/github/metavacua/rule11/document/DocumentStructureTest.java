@@ -21,7 +21,13 @@ import org.junit.jupiter.api.TestFactory;
 import io.github.metavacua.rule11.compose.TestPapers;
 import io.github.metavacua.rule11.document.DocumentWalk.Placed;
 import io.github.metavacua.rule11.document.paper.Document;
+import io.github.metavacua.rule11.document.representations.BeliefDenialParagraph;
+import io.github.metavacua.rule11.document.representations.IdentifiedParagraph;
+import io.github.metavacua.rule11.document.representations.LegalContentionParagraph;
+import io.github.metavacua.rule11.document.representations.SupportedParagraph;
+import io.github.metavacua.rule11.document.representations.WarrantedDenialParagraph;
 import io.github.metavacua.rule11.document.signature.SignaturePart;
+import io.github.metavacua.rule11.shared.StructureId;
 
 /**
  * The structure that every composed document has, whatever the paper: its parts, sections, subsections and paragraphs are at levels that nest as the
@@ -86,6 +92,40 @@ class DocumentStructureTest {
       Set<String> seen = new HashSet<>();
       for (Node n : new DocumentWalk(d).nodes()) assertTrue(seen.add(n.id()), "the id " + n.id() + " is on two nodes");
       assertTrue(seen.contains(d.id()), "the document's own id is the paper's");
+    });
+  }
+
+  /** The nodes that stand for what the paper holds: its contentions and its denials. */
+  private static boolean ofThePaper(Node node) {
+    return node instanceof LegalContentionParagraph || node instanceof SupportedParagraph || node instanceof IdentifiedParagraph
+        || node instanceof WarrantedDenialParagraph || node instanceof BeliefDenialParagraph;
+  }
+
+  @Test
+  void theNodesThatAreNotThePapersAreCalledByTheStructureIdsAndEveryStructureIdCallsANodeOfSomeDocument() {
+    Set<String> used = new HashSet<>();
+    for (Document<? extends SignaturePart> d : DOCUMENTS.values()) {
+      for (Node n : new DocumentWalk(d).nodes()) {
+        if (n instanceof Document<?> || ofThePaper(n)) {
+          assertFalse(StructureId.uses(n.id()), "the id " + n.id() + " is the paper's or a contention's or a denial's, and the structure uses it for a node of its own");
+        } else {
+          assertTrue(StructureId.uses(n.id()), "the id " + n.id() + " is that of a node of the structure, and StructureId does not list it");
+          used.add(n.id());
+        }
+      }
+    }
+    for (StructureId id : StructureId.values()) assertTrue(used.contains(id.value()), id.value() + " is the id of no node of any document under test");
+    assertTrue(used.contains(StructureId.signer(1)) && used.contains(StructureId.signer(2)), "the paragraph of each signer");
+  }
+
+  @TestFactory
+  Stream<DynamicTest> aDocumentWhoseIdIsTheIdOfOneOfItsNodesIsRefused() {
+    return forEachDocument("distinct ids", d -> {
+      for (String taken : List.of("identity", "a", "b", "b_2")) {
+        IllegalArgumentException e = org.junit.jupiter.api.Assertions.assertThrows(IllegalArgumentException.class,
+            () -> new Document<>(taken, d.identity(), d.signature(), d.representations()), "the document of a paper called " + taken + " has a node of that id");
+        assertTrue(e.getMessage().contains("two nodes of the document have the id '" + taken + "'"), e.getMessage());
+      }
     });
   }
 

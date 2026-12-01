@@ -12,6 +12,7 @@ import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.document.Section;
 import io.github.metavacua.rule11.rule.Provision;
+import io.github.metavacua.rule11.shared.StructureId;
 
 /**
  * (b)(3): "the factual contentions have evidentiary support or, if specifically so identified, will likely have evidentiary support after ... further
@@ -25,7 +26,7 @@ public record FactualContentionsSection(Optional<SupportedSubsection> supported,
     Objects.requireNonNull(identified, "identified");
   }
 
-  @Override public String id() { return "b_3"; }
+  @Override public String id() { return StructureId.B_3.value(); }
   @Override public Optional<Heading> heading() { return Optional.of(Heading.labelled("(b)(3)", RuleWords.FACTUAL_CONTENTIONS)); }
   @Override public List<Node> children() {
     List<Node> l = new ArrayList<>();

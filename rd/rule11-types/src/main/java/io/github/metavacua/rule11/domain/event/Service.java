@@ -7,15 +7,13 @@ import java.util.Objects;
 
 import io.github.metavacua.rule11.domain.regime.HasSafeHarbor;
 import io.github.metavacua.rule11.rule.Provision;
-import io.github.metavacua.rule11.shared.Checks;
 
-/** Service of a motion for sanctions "under Rule 5": an event, recorded as data. */
+/** Service of a motion for sanctions "under Rule 5": an event, recorded as data. The rule asks for the day, and for nothing of the manner. */
 @Provision(C_2_S2_SERVICE)
-public record Service(LocalDate served, String method) {
+public record Service(LocalDate served) {
 
   public Service {
     Objects.requireNonNull(served, "served");
-    Checks.nonBlank(method, "method of service");
   }
 
   /**

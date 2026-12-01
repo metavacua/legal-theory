@@ -101,6 +101,7 @@ import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verification;
 import io.github.metavacua.rule11.domain.signature.Verified;
 import io.github.metavacua.rule11.shared.Statement;
+import io.github.metavacua.rule11.shared.StructureId;
 
 /**
  * Composes the document of a paper from the paper's typed objects. The document has the structure of Rule 11: identity, subdivision (a) in the
@@ -169,7 +170,7 @@ public final class Rule11Composer {
       i++;
       Origin who = Origin.of(id, "signer[" + i + "]");
       ContactDetails c = s.contact();
-      signers.add(new SignerParagraph("a_signer_" + i,
+      signers.add(new SignerParagraph(StructureId.signer(i),
           new SignerSentence(Datum.of(s.name(), new Origin(who.owner(), who.path() + "/name")), capacity(s)),
           new ContactSentence(Datum.of(c.address(), new Origin(who.owner(), who.path() + "/contact/address")),
               Datum.of(c.email(), new Origin(who.owner(), who.path() + "/contact/email")),

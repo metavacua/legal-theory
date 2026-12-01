@@ -22,6 +22,7 @@ import io.github.metavacua.rule11.domain.factual.FactualContention;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.signature.NotRequired;
+import io.github.metavacua.rule11.shared.Statement;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
 
 /** {@link Body}: identifiers and numbers are unique within the body, and a link refers to contentions that the body has. */
@@ -106,6 +107,33 @@ class BodyTest {
     IllegalArgumentException factAndDenial = assertThrows(IllegalArgumentException.class,
         () -> body(List.of(), List.of(fact("X", 1)), new Denials.Some(List.of(denial("X"))), List.of()));
     assertTrue(factAndDenial.getMessage().contains("the id X is used by a factual contention and by a denial"), factAndDenial.getMessage());
+  }
+
+  @Test
+  void aContentionOrADenialWhoseIdIsOneThatTheStructureOfTheDocumentUsesIsRefused() {
+    for (String id : List.of("identity", "identity_1", "a", "a_unsigned", "a_signed", "a_verification", "b", "b_lead", "b_lead_1", "b_lead_2", "b_1", "b_1_1", "b_2", "b_3", "b_3_supported",
+        "b_3_identified", "b_4", "b_4_warranted", "b_4_identified", "b_4_none", "a_signer_1", "a_signer_7", "a_signer_100")) {
+      IllegalArgumentException legal = assertThrows(IllegalArgumentException.class, () -> body(List.of(legal(id, 1)), List.of(), new Denials.None(), List.of()), id);
+      assertTrue(legal.getMessage().contains("the id " + id + " of a legal contention is one that the structure of the document uses"), legal.getMessage());
+      IllegalArgumentException fact = assertThrows(IllegalArgumentException.class, () -> body(List.of(), List.of(fact(id, 1)), new Denials.None(), List.of()), id);
+      assertTrue(fact.getMessage().contains("the id " + id + " of a factual contention is one that the structure of the document uses"), fact.getMessage());
+      IllegalArgumentException denial = assertThrows(IllegalArgumentException.class, () -> body(List.of(), List.of(), new Denials.Some(List.of(denial(id))), List.of()), id);
+      assertTrue(denial.getMessage().contains("the id " + id + " of a denial is one that the structure of the document uses"), denial.getMessage());
+    }
+  }
+
+  @Test
+  void anIdThatOnlyLooksLikeOneThatTheStructureUsesIsAnIdLikeAnyOther() {
+    for (String id : List.of("Identity", "A", "B_2", "a_signer", "a_signer_", "a_signer_x", "a_signer_1x", "xa_signer_1", "b_5", "b_3_other", "identity-1", "a.s1")) {
+      assertDoesNotThrow(() -> body(List.of(legal(id, 1)), List.of(fact(id + "-F", 1)), new Denials.Some(List.of(denial(id + "-D"))), List.of()), id);
+    }
+  }
+
+  @Test
+  void theIdsOfABodyAreTheIdsOfItsContentionsAndItsDenials() {
+    assertEquals(Set.of(), body(List.of(), List.of(), new Denials.None(), List.of()).ids());
+    assertEquals(Set.of("L1", "F1", "D1"), body(List.of(legal("L1", 1)), List.of(fact("F1", 1)), new Denials.Some(List.of(denial("D1"))), List.of()).ids());
+    assertEquals(Set.of("L1", "F1"), body(List.of(legal("L1", 1)), List.of(fact("F1", 1)), new Denials.NoneStated(Statement.of("none")), List.of()).ids());
   }
 
   @Test

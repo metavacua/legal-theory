@@ -12,6 +12,7 @@ import io.github.metavacua.rule11.document.Heading;
 import io.github.metavacua.rule11.document.Paragraph;
 import io.github.metavacua.rule11.document.Sentence;
 import io.github.metavacua.rule11.rule.Provision;
+import io.github.metavacua.rule11.shared.StructureId;
 
 /** The paragraph of the identity: what the paper is, the court if the paper names one, who presents it, when, and in what matter, in this order. */
 @Provision({A_S1_PAPER, B_LEAD_PRESENTING})
@@ -25,7 +26,7 @@ public record IdentityParagraph(CategorySentence category, Optional<CourtSentenc
     Objects.requireNonNull(matter, "matter");
   }
 
-  @Override public String id() { return "identity_1"; }
+  @Override public String id() { return StructureId.IDENTITY_1.value(); }
   @Override public Optional<Heading> heading() { return Optional.empty(); }
   @Override public List<Sentence> sentences() {
     List<Sentence> all = new ArrayList<>(List.of(category));

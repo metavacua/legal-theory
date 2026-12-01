@@ -61,17 +61,18 @@ class ComposerRefusalsTest {
   private final Rule11Composer composer = new Rule11Composer();
 
   /**
-   * {@code Node.id()} is unique within a document, and so is the {@code data-id} that a format writes. A legal and a factual contention cannot share an id
-   * (the body refuses it: see {@code BodyTest}), but a contention may be called {@code identity} or {@code b_2}, which the structure of the document uses, or have the
-   * id of the paper; such a paper has no document, because the document would have two nodes of one id. The document's own check is the backstop of the body's.
+   * {@code Node.id()} is unique within a document, and so is the {@code data-id} that a format writes. A paper that would have two nodes of one id is not a paper:
+   * a contention cannot be called {@code identity} or {@code b_2}, which the structure of the document uses for nodes of its own, and cannot have the id of the paper
+   * (see {@code BodyTest} and {@code StructureIdsTest}), so the composer is never given one. The document's own check of its ids is the backstop of these, and has a test of its own
+   * ({@code DocumentStructureTest}).
    */
   @TestFactory
-  Stream<DynamicTest> aPaperWhoseContentionHasAnIdThatTheDocumentUsesAlreadyHasNoDocument() {
+  Stream<DynamicTest> aPaperWhoseContentionHasAnIdThatTheDocumentUsesIsNotAPaperAndSoHasNoDocumentToCompose() {
     ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
     return Stream.of("identity", "b_2", "S1").map(id -> dynamicTest(id, () -> {
-      Body body = Samples.body(List.of(Samples.legal(id, 1, "A legal contention (a placeholder).", law)), List.of(), new Denials.None(), List.of(), new NotRequired());
-      IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> composer.compose(Samples.pleading(body)));
-      assertTrue(e.getMessage().contains("two nodes of the document have the id"), e.getMessage());
+      IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> Samples.pleading(
+          Samples.body(List.of(Samples.legal(id, 1, "A legal contention (a placeholder).", law)), List.of(), new Denials.None(), List.of(), new NotRequired())));
+      assertTrue(e.getMessage().contains(id), e.getMessage());
     }));
   }
 

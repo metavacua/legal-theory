@@ -1,6 +1,7 @@
 package io.github.metavacua.rule11.persistence.sqlite;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.nio.file.Path;
 import java.sql.SQLException;
@@ -39,6 +40,7 @@ import io.github.metavacua.rule11.domain.regime.SourceStatus;
 import io.github.metavacua.rule11.domain.signature.Signer;
 import io.github.metavacua.rule11.domain.signature.Verification;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
+import io.github.metavacua.rule11.shared.StructureId;
 import io.github.metavacua.rule11.support.Fixtures;
 
 /**
@@ -53,13 +55,13 @@ class SchemaVocabularyTest {
 
   private static final Pattern QUOTED = Pattern.compile("'([^']*)'");
 
-  /** The values of the {@code column IN (...)} constraint of a table. */
+  /** The values of the {@code column IN (...)} constraint of a table (the list: what follows its closing parenthesis is another condition of the constraint). */
   private Set<String> listedBy(String table, String column) throws SQLException {
     String ddl = TestStore.in(dir).strings("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = '" + table + "'").get(0);
     for (String expression : SchemaChecks.declaredIn(ddl)) {
       if (!expression.startsWith(column + " IN (")) continue;
       Set<String> values = new TreeSet<>();
-      Matcher quoted = QUOTED.matcher(expression);
+      Matcher quoted = QUOTED.matcher(expression.substring(0, expression.indexOf(')') + 1));
       while (quoted.find()) values.add(quoted.group(1));
       return values;
     }
@@ -92,6 +94,17 @@ class SchemaVocabularyTest {
     assertEquals(namesOf(LinkBasis.class), listedBy("supports_edge", "basis"));
     assertEquals(namesOf(ImproperPurposeScope.class), listedBy("regime", "improper_purpose_scope"));
     assertEquals(namesOf(SourceStatus.class), listedBy("regime", "source_status"));
+  }
+
+  @Test
+  void theIdsThatTheStructureOfADocumentUsesAreTheListOfTheCheckOfEveryTableThatHasAnIdThatThePaperHolds() throws SQLException {
+    Set<String> structure = Arrays.stream(StructureId.values()).map(StructureId::value).collect(Collectors.toCollection(TreeSet::new));
+    for (String table : List.of("paper", "legal_contention", "factual_contention", "denial")) {
+      assertEquals(structure, listedBy(table, "id NOT"), table + ": the ids that the structure of a document uses, which no id of the table may be");
+    }
+    // the paragraph of a signer is a family and not a list: it is the same pattern in Java and in each CHECK
+    String ddl = TestStore.in(dir).strings("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'denial'").get(0);
+    assertTrue(SchemaChecks.declaredIn(ddl).stream().anyMatch(e -> e.contains("NOT (id GLOB 'a_signer_[0-9]*' AND id NOT GLOB 'a_signer_*[^0-9]*')")), ddl);
   }
 
   @Test

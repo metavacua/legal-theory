@@ -48,7 +48,9 @@ CREATE TABLE paper (                                         -- [a.s1.paper; b.l
                                                                             -- NULL with no denial rows: it says nothing about denials (Denials.None);
                                                                             -- denial rows: Denials.Some (a statement and rows together are reported by a view)
   verification      TEXT NOT NULL DEFAULT 'NOT_REQUIRED' CHECK (verification IN ('NOT_REQUIRED', 'VERIFIED')),  -- [a.s3] VERIFIED has an affidavit row
-  state             TEXT NOT NULL CHECK (state IN ('UNSIGNED', 'SIGNED'))   -- [a.s4.unsigned; a.s1.signed] SIGNED has a signature row and a signer row
+  state             TEXT NOT NULL CHECK (state IN ('UNSIGNED', 'SIGNED')),  -- [a.s4.unsigned; a.s1.signed] SIGNED has a signature row and a signer row
+  CHECK (id NOT IN ('identity', 'identity_1', 'a', 'a_unsigned', 'a_signed', 'a_verification', 'b', 'b_lead', 'b_lead_1', 'b_lead_2', 'b_1', 'b_1_1', 'b_2', 'b_3', 'b_3_supported', 'b_3_identified', 'b_4', 'b_4_warranted', 'b_4_identified', 'b_4_none')
+        AND NOT (id GLOB 'a_signer_[0-9]*' AND id NOT GLOB 'a_signer_*[^0-9]*'))   -- the id of the document of the paper: not an id that the structure of a document gives a node of its own (shared.StructureId)
 );
 CREATE TRIGGER paper_scope BEFORE INSERT ON paper                            -- [d.s1] a discovery paper is outside the regime
 WHEN EXISTS (SELECT 1 FROM regime_excluded_category x WHERE x.regime_id = NEW.regime_id AND x.category = NEW.category)
@@ -102,7 +104,10 @@ CREATE TABLE legal_contention (                              -- [b.2.contentions
   kind     TEXT NOT NULL CHECK (kind IN ('CLAIM', 'DEFENSE', 'OTHER')),
   heading  TEXT CHECK (heading IS NULL OR length(trim(heading)) > 0),
   text     TEXT NOT NULL CHECK (length(trim(text)) > 0),
-  UNIQUE (paper_id, seq)
+  UNIQUE (paper_id, seq),
+  CHECK (id <> paper_id),                                    -- the document has a node for the paper and one for each contention, and a node has one id
+  CHECK (id NOT IN ('identity', 'identity_1', 'a', 'a_unsigned', 'a_signed', 'a_verification', 'b', 'b_lead', 'b_lead_1', 'b_lead_2', 'b_1', 'b_1_1', 'b_2', 'b_3', 'b_3_supported', 'b_3_identified', 'b_4', 'b_4_warranted', 'b_4_identified', 'b_4_none')
+        AND NOT (id GLOB 'a_signer_[0-9]*' AND id NOT GLOB 'a_signer_*[^0-9]*'))   -- nor is it an id that the structure of a document gives a node of its own (shared.StructureId)
 );
 CREATE TABLE warrant (                                       -- [b.2.existing; b.2.argument; b.2.modes]
   id                  INTEGER PRIMARY KEY,
@@ -124,7 +129,10 @@ CREATE TABLE factual_contention (                            -- [b.3.contentions
   paper_id TEXT NOT NULL REFERENCES paper (id),
   seq      INTEGER NOT NULL CHECK (typeof(seq) = 'integer' AND seq >= 1),
   text     TEXT NOT NULL CHECK (length(trim(text)) > 0),
-  UNIQUE (paper_id, seq)
+  UNIQUE (paper_id, seq),
+  CHECK (id <> paper_id),                                    -- as for a legal contention
+  CHECK (id NOT IN ('identity', 'identity_1', 'a', 'a_unsigned', 'a_signed', 'a_verification', 'b', 'b_lead', 'b_lead_1', 'b_lead_2', 'b_1', 'b_1_1', 'b_2', 'b_3', 'b_3_supported', 'b_3_identified', 'b_4', 'b_4_warranted', 'b_4_identified', 'b_4_none')
+        AND NOT (id GLOB 'a_signer_[0-9]*' AND id NOT GLOB 'a_signer_*[^0-9]*'))   -- as for a legal contention
 );
 CREATE TABLE fact_topic (                                    -- a topic that a factual contention carries, by which a selection of the paper is made (FactualContention.topics); the rule does not have them
   fact_id TEXT NOT NULL REFERENCES factual_contention (id),
@@ -180,7 +188,10 @@ CREATE TABLE denial (                                        -- [b.4.denials] th
   id       TEXT NOT NULL PRIMARY KEY CHECK (id GLOB '[A-Za-z0-9]*' AND id NOT GLOB '*[^A-Za-z0-9._-]*'),
   paper_id TEXT NOT NULL REFERENCES paper (id),
   denies   TEXT NOT NULL CHECK (length(trim(denies)) > 0),
-  basis    TEXT NOT NULL CHECK (basis IN ('WARRANTED_ON_EVIDENCE', 'BELIEF_OR_LACK_OF_INFORMATION'))
+  basis    TEXT NOT NULL CHECK (basis IN ('WARRANTED_ON_EVIDENCE', 'BELIEF_OR_LACK_OF_INFORMATION')),
+  CHECK (id <> paper_id),                                    -- as for a legal contention
+  CHECK (id NOT IN ('identity', 'identity_1', 'a', 'a_unsigned', 'a_signed', 'a_verification', 'b', 'b_lead', 'b_lead_1', 'b_lead_2', 'b_1', 'b_1_1', 'b_2', 'b_3', 'b_3_supported', 'b_3_identified', 'b_4', 'b_4_warranted', 'b_4_identified', 'b_4_none')
+        AND NOT (id GLOB 'a_signer_[0-9]*' AND id NOT GLOB 'a_signer_*[^0-9]*'))   -- as for a legal contention
 );
 CREATE TABLE denial_evidence (                               -- [b.4.warranted] WARRANTED_ON_EVIDENCE: at least one row per denial (see views)
   denial_id   TEXT NOT NULL REFERENCES denial (id),
@@ -195,7 +206,8 @@ CREATE TABLE denial_identification (                         -- [b.4.identified;
 
 -- An id names one thing in a paper, whether it is a legal contention, a factual contention or a denial (Body): the document has a node for each, and a node has one
 -- id. Each of the three tables has its own primary key; what a key cannot say, these triggers say, for the rows of one paper (another paper may use the id for another
--- kind of thing: the model's rule is the paper's).
+-- kind of thing: the model's rule is the paper's). The ids that the document's own structure uses, and the id of the paper, are not the id of any of the three: the CHECK
+-- constraints of the tables say so.
 CREATE TRIGGER legal_contention_id_unique BEFORE INSERT ON legal_contention
 WHEN EXISTS (SELECT 1 FROM factual_contention f WHERE f.id = NEW.id AND f.paper_id = NEW.paper_id)
   OR EXISTS (SELECT 1 FROM denial d WHERE d.id = NEW.id AND d.paper_id = NEW.paper_id)

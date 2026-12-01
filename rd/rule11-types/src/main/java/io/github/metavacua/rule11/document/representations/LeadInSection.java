@@ -15,6 +15,7 @@ import io.github.metavacua.rule11.document.Heading;
 import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.Section;
 import io.github.metavacua.rule11.rule.Provision;
+import io.github.metavacua.rule11.shared.StructureId;
 
 /**
  * The lead-in of subdivision (b), which comes before paragraph (1): the paragraph of the rule's own words ("By presenting to the court ... an attorney or unrepresented
@@ -29,7 +30,7 @@ public record LeadInSection(LeadInParagraph leadIn, Optional<InquiryAccountParag
     Objects.requireNonNull(inquiry, "inquiry");
   }
 
-  @Override public String id() { return "b_lead"; }
+  @Override public String id() { return StructureId.B_LEAD.value(); }
   @Override public Optional<Heading> heading() { return Optional.empty(); }
 
   @Override public List<Node> children() {

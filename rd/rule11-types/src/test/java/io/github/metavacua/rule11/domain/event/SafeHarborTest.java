@@ -54,7 +54,7 @@ class SafeHarborTest {
     return paper.sign(new Signature(Fixtures.signers(), LocalDate.of(2000, 1, 3), Sha256.of("signed")));
   }
 
-  private static Service servedOn(int year, int month, int day) { return new Service(LocalDate.of(year, month, day), "by mail under Rule 5 (a placeholder)"); }
+  private static Service servedOn(int year, int month, int day) { return new Service(LocalDate.of(year, month, day)); }
 
   @TestFactory
   Stream<DynamicTest> twentyOneDaysAfterServiceForRule11ForCaliforniaAndForBoth() {
@@ -67,7 +67,7 @@ class SafeHarborTest {
         new Case(LocalDate.of(2000, 12, 20), LocalDate.of(2001, 1, 10), "across the end of a year"),
         new Case(LocalDate.of(2000, 12, 31), LocalDate.of(2001, 1, 21), "from the last day of a year"))
         .map(c -> dynamicTest(c.why(), () -> {
-          Service service = new Service(c.served(), "by mail (a placeholder)");
+          Service service = new Service(c.served());
           assertEquals(c.ends(), service.periodEnd(new Frcp11()), "Rule 11");
           assertEquals(c.ends(), service.periodEnd(new Ccp1287()), "section 128.7");
           assertEquals(c.ends(), service.periodEnd(new Frcp11AndCcp1287()), "both");
@@ -164,14 +164,11 @@ class SafeHarborTest {
   // ------------------------------------------------------------------------------------------------ the records
 
   @Test
-  void aServiceRecordsTheDateAndTheMethodAndRefusesABlankMethodOrNoDate() {
+  void aServiceRecordsTheDateAndNothingElseAndRefusesNoDate() {
     Service service = servedOn(2000, 1, 10);
     assertEquals(LocalDate.of(2000, 1, 10), service.served());
-    assertEquals("by mail under Rule 5 (a placeholder)", service.method());
-    assertThrows(IllegalArgumentException.class, () -> new Service(LocalDate.of(2000, 1, 10), ""));
-    assertThrows(IllegalArgumentException.class, () -> new Service(LocalDate.of(2000, 1, 10), "  "));
-    assertThrows(NullPointerException.class, () -> new Service(null, "by mail"));
-    assertThrows(NullPointerException.class, () -> new Service(LocalDate.of(2000, 1, 10), null));
+    assertEquals(1, Service.class.getRecordComponents().length, "the rule asks for the day of service, and the manner of it is read by nothing");
+    assertThrows(NullPointerException.class, () -> new Service(null));
     assertThrows(NullPointerException.class, () -> service.periodEnd(null));
   }
 

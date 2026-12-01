@@ -23,11 +23,13 @@ import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.signature.Verification;
 import io.github.metavacua.rule11.rule.Provision;
 import io.github.metavacua.rule11.shared.Statement;
+import io.github.metavacua.rule11.shared.StructureId;
 
 /**
  * What a paper represents to the court, under Rule 11(b): its purpose, its legal contentions, its factual contentions, its denials; and whether
  * it is verified. An identifier names one thing in a body, whether that thing is a legal contention, a factual contention or a denial (the document
- * has a node for each, and a node has one id); the numbers of the contentions of one kind are distinct; and a link refers to contentions that the body has.
+ * has a node for each, and a node has one id), and it is not one that the structure of the document uses for a node of its own ({@link StructureId}); the numbers of the
+ * contentions of one kind are distinct; and a link refers to contentions that the body has.
  *
  * @param inquiry the signer's own account of the inquiry that was made before the paper was presented, if the signer gives one: the certification is "formed
  *                after an inquiry reasonable under the circumstances". The model holds the account and does not weigh it; whether the inquiry was reasonable is for a reader
@@ -73,6 +75,9 @@ public record Body(PurposeStatement purpose, List<LegalContention> legal, List<F
     sharedId(legalIds, "a legal contention", factIds, "a factual contention");
     sharedId(legalIds, "a legal contention", denialIds, "a denial");
     sharedId(factIds, "a factual contention", denialIds, "a denial");
+    structureId(legalIds, "a legal contention");
+    structureId(factIds, "a factual contention");
+    structureId(denialIds, "a denial");
     for (SupportsLink l : links) {
       if (!legalIds.contains(l.legal().value())) throw new IllegalArgumentException("a link refers to the legal contention " + l.legal() + ", which the paper does not have");
       if (!factIds.contains(l.fact().value())) throw new IllegalArgumentException("a link refers to the factual contention " + l.fact() + ", which the paper does not have");
@@ -84,6 +89,22 @@ public record Body(PurposeStatement purpose, List<LegalContention> legal, List<F
     first.stream().filter(second::contains).sorted().findFirst().ifPresent(id -> {
       throw new IllegalArgumentException("the id " + id + " is used by " + firstKind + " and by " + secondKind + ": an id names one thing in a paper");
     });
+  }
+
+  /** Refuses an id that the structure of the document uses for a node of its own, and names it: the smallest such id, so that the message does not depend on the order of a set. */
+  private static void structureId(Set<String> ids, String kind) {
+    ids.stream().filter(StructureId::uses).sorted().findFirst().ifPresent(id -> {
+      throw new IllegalArgumentException("the id " + id + " of " + kind + " is one that the structure of the document uses for a node of its own: a node has one id");
+    });
+  }
+
+  /** The ids of the legal contentions, the factual contentions and the denials of the body: each names one thing. */
+  public Set<String> ids() {
+    Set<String> ids = new HashSet<>();
+    legal.forEach(c -> ids.add(c.id().value()));
+    facts.forEach(f -> ids.add(f.id().value()));
+    if (denials instanceof Denials.Some some) some.denials().forEach(d -> ids.add(d.id().value()));
+    return Set.copyOf(ids);
   }
 
   /**

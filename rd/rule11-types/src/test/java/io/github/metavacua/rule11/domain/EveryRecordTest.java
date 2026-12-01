@@ -87,12 +87,14 @@ class EveryRecordTest {
 
   /**
    * The packages whose records say which component was null. A null that reaches the JDK's own check, such as {@code List.copyOf(null)}, says only 'Cannot
-   * invoke "java.util.Collection.toArray()" because "coll" is null', which names no component of the record; a named {@code Objects.requireNonNull} says which.
+   * invoke "java.util.Collection.toArray()" because "coll" is null', which names no component of the record; a named {@code Objects.requireNonNull} says which. The
+   * records of these packages are the ones that this test can build (the model's); the records of every other package of the project are held to the same by a rule
+   * about the source ({@code SourceRulesTest}: no collection is copied before a null of it is refused by name), which does not need a record to be built.
    */
-  private static final List<String> NAMES_THE_NULL = List.of("shared.", "domain.");
+  private static final List<String> NAMES_THE_NULL = List.of("shared.", "domain.", "document.");
 
   @TestFactory
-  Stream<DynamicTest> everyReferenceComponentOfTheSharedAndDomainRecordsSaysWhichComponentWasNull() {
+  Stream<DynamicTest> everyReferenceComponentOfTheModelsRecordsSaysWhichComponentWasNull() {
     return RECORDS.stream().filter(r -> NAMES_THE_NULL.stream().anyMatch(p -> name(r).startsWith(p)))
         .flatMap(r -> IntStream.range(0, r.getRecordComponents().length)
             .filter(i -> !r.getRecordComponents()[i].getType().isPrimitive())

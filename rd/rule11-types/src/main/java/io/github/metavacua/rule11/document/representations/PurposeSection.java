@@ -11,6 +11,7 @@ import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.document.Section;
 import io.github.metavacua.rule11.rule.Provision;
+import io.github.metavacua.rule11.shared.StructureId;
 
 /** (b)(1): "it is not being presented for any improper purpose". The signer's declared purpose. */
 @Provision(B_1_PURPOSE)
@@ -20,7 +21,7 @@ public record PurposeSection(PurposeParagraph paragraph) implements Section {
     Objects.requireNonNull(paragraph, "paragraph");
   }
 
-  @Override public String id() { return "b_1"; }
+  @Override public String id() { return StructureId.B_1.value(); }
   @Override public Optional<Heading> heading() { return Optional.of(Heading.labelled("(b)(1)", RuleWords.NOT_BEING_PRESENTED_FOR_ANY_IMPROPER_PURPOSE)); }
   @Override public List<Node> children() { return List.of(paragraph); }
 }

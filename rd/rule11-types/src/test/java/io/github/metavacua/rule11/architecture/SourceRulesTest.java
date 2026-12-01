@@ -16,9 +16,10 @@ import org.junit.jupiter.api.io.TempDir;
 /**
  * Two rules that only the source can answer, read by javac's own parser ({@link SourceScan}). Design rule 3: every switch over a sealed type or an enum is
  * exhaustive without a default branch, so no source of domain, document, compose or render has a {@code default} label (except over an open selector, listed
- * here with the reason). Design rule 2: no {@code null} anywhere in the model, so none in shared, rule, domain, document or compose. The tests at the end
- * give the rules sources that break them, a comment and a string that only say what the rules forbid among them, and show that the rules report the
- * breakers and nothing else.
+ * here with the reason). Design rule 2: no {@code null} anywhere in the model, so none in shared, rule, domain, document or compose. And the rule of the records:
+ * a component that is a collection is copied when the record is made, and a null is refused first by name ({@code Objects.requireNonNull(x, "x")}), in every package of
+ * the project, so that a null says which component it was. The tests at the end give the rules sources that break them, a comment and a string that only say what the
+ * rules forbid among them, and show that the rules report the breakers and nothing else.
  */
 class SourceRulesTest {
 
@@ -37,6 +38,7 @@ class SourceRulesTest {
 
   private static final List<String> WITHOUT_DEFAULTS = List.of("domain", "document", "compose", "render");
   private static final List<String> WITHOUT_NULLS = List.of("shared", "rule", "domain", "document", "compose");
+  private static final List<String> EVERY_PACKAGE = List.of("shared", "rule", "domain", "document", "compose", "render", "persistence", "app");
 
   private static List<Path> files(Path root, List<String> packages) {
     return packages.stream().flatMap(p -> SourceScan.javaFilesUnder(root.resolve(BASE + p)).stream()).toList();
@@ -54,6 +56,11 @@ class SourceRulesTest {
       else if (!d.throwsIllegalArgumentException()) problems.add(name + ":" + d.line() + " is allowed a default only if it throws IllegalArgumentException (" + allowed.get(name) + ")");
     }
     return problems;
+  }
+
+  /** The defensive copies in the scan that no named null check came before, each as {@code file:line} and the variable. */
+  private static List<String> unnamedCopies(Path root, SourceScan.Result scan) {
+    return scan.unnamedCopies().stream().map(c -> name(root, c.file()) + ":" + c.line() + " copies " + c.variable() + " and does not first refuse a null of it by name").toList();
   }
 
   /** The null literals in the scan, each as {@code file:line}. */
@@ -97,6 +104,13 @@ class SourceRulesTest {
   @Test
   void noSourceOfTheModelHasANullLiteral() {
     assertEquals(List.of(), nulls(SOURCE_ROOT, SourceScan.of(files(SOURCE_ROOT, WITHOUT_NULLS))));
+  }
+
+  @Test
+  void everyDefensiveCopyOfAGivenCollectionInTheProjectIsPrecededByAnNullCheckThatNamesIt() {
+    List<Path> every = files(SOURCE_ROOT, EVERY_PACKAGE);
+    assertTrue(every.size() > 190, "the scan reads every source of the project: " + every.size());
+    assertEquals(List.of(), unnamedCopies(SOURCE_ROOT, SourceScan.of(every)));
   }
 
   // ------------------------------------------------------------------------------------------------ the rules have teeth
@@ -185,6 +199,35 @@ class SourceRulesTest {
         }
         """);
     assertEquals(List.of(BASE + "domain/T.java:4", BASE + "domain/T.java:5"), nulls(dir, scan));
+  }
+
+  @Test
+  void aCopyThatNoNamedNullCheckPrecedesIsReportedAndOneThatOneDoesPrecedeIsNot(@TempDir Path dir) throws IOException {
+    SourceScan.Result scan = scan(dir, """
+        import java.util.List;
+        import java.util.Map;
+        import java.util.Objects;
+        import java.util.Set;
+        record T(List<String> a, Set<String> b, Map<String, String> c, List<String> d, List<String> e, List<String> f) {
+          T {
+            Objects.requireNonNull(a, "a");
+            a = List.copyOf(a);
+            b = Set.copyOf(b);
+            Objects.requireNonNull(c);
+            c = Map.copyOf(c);
+            Objects.requireNonNull(d, "other");
+            d = List.copyOf(d);
+            e = List.copyOf(e);
+            Objects.requireNonNull(e, "e");
+            Objects.requireNonNull(f, "f");
+            f = List.copyOf(f);
+            List<String> local = List.copyOf(f);
+          }
+          List<String> copy() { return List.copyOf(a); }
+        }
+        """);
+    assertEquals(List.of(BASE + "domain/T.java:9 copies b and does not first refuse a null of it by name", BASE + "domain/T.java:11 copies c and does not first refuse a null of it by name",
+        BASE + "domain/T.java:13 copies d and does not first refuse a null of it by name", BASE + "domain/T.java:14 copies e and does not first refuse a null of it by name"), unnamedCopies(dir, scan));
   }
 
   @Test

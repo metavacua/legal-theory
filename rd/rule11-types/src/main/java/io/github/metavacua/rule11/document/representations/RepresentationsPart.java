@@ -11,6 +11,7 @@ import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.Part;
 import io.github.metavacua.rule11.document.RuleWords;
 import io.github.metavacua.rule11.rule.Provision;
+import io.github.metavacua.rule11.shared.StructureId;
 
 /**
  * Subdivision (b), Representations to the Court: its lead-in, then its four paragraphs, (1) to (4), in the rule's order. The order and the presence of each are fixed
@@ -27,7 +28,7 @@ public record RepresentationsPart(LeadInSection leadIn, PurposeSection purpose, 
     Objects.requireNonNull(denials, "denials");
   }
 
-  @Override public String id() { return "b"; }
+  @Override public String id() { return StructureId.B.value(); }
   @Override public Optional<Heading> heading() { return Optional.of(Heading.labelled("(b)", RuleWords.REPRESENTATIONS_TO_THE_COURT)); }
   @Override public List<Node> children() { return List.of(leadIn, purpose, legal, factual, denials); }
 }

@@ -12,6 +12,7 @@ import io.github.metavacua.rule11.document.Heading;
 import io.github.metavacua.rule11.document.Node;
 import io.github.metavacua.rule11.document.Section;
 import io.github.metavacua.rule11.rule.Provision;
+import io.github.metavacua.rule11.shared.StructureId;
 
 /**
  * What identifies the paper: its title, as the heading, and the paragraph that gives its category, the court, who presents it, when, and in what matter. The title is the
@@ -25,7 +26,7 @@ public record Identity(Content title, IdentityParagraph paragraph) implements Se
     Objects.requireNonNull(paragraph, "paragraph");
   }
 
-  @Override public String id() { return "identity"; }
+  @Override public String id() { return StructureId.IDENTITY.value(); }
   @Override public Optional<Heading> heading() { return Optional.of(Heading.of(title)); }
   @Override public List<Node> children() { return List.of(paragraph); }
 }
