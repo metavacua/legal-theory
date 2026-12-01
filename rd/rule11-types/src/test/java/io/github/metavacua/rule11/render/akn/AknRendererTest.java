@@ -1,7 +1,7 @@
 package io.github.metavacua.rule11.render.akn;
 
 import static io.github.metavacua.rule11.render.akn.AknSupport.AKN;
-import static io.github.metavacua.rule11.render.akn.AknSupport.byEId;
+import static io.github.metavacua.rule11.render.akn.AknSupport.byGuid;
 import static io.github.metavacua.rule11.render.akn.AknSupport.children;
 import static io.github.metavacua.rule11.render.akn.AknSupport.elements;
 import static io.github.metavacua.rule11.render.akn.AknSupport.sentenceTexts;
@@ -249,25 +249,25 @@ class AknRendererTest {
   }
 
   @Test
-  void everyNodeOfTheDocumentIsOneElementOfItsLevelWhoseEIdIsTheNodesIdAndTheElementsAreNestedAsTheNodesAre() {
+  void everyNodeOfTheDocumentIsOneElementOfItsLevelWhoseGuidIsTheNodesIdAndTheElementsAreNestedAsTheNodesAre() {
     for (Paper<Frcp11> paper : papers()) {
       var d = document(paper);
       Document dom = AknSupport.parse(renderer.render(d));
       Element mainBody = elements(dom, "mainBody").get(0);
       List<Placed> expected = nodes(d);
-      Set<String> eIds = new HashSet<>();
+      Set<String> guids = new HashSet<>();
       for (Placed placed : expected) {
-        Element e = byEId(dom, placed.node().id());
+        Element e = byGuid(dom, placed.node().id());
         assertEquals(elementFor(placed.node().level()), e.getLocalName(), placed.node().id());
-        assertEquals(placed.parent() == d ? mainBody : byEId(dom, placed.parent().id()), e.getParentNode(), "the parent of " + placed.node().id());
-        List<String> childIds = children(e).stream().filter(c -> c.hasAttribute("eId")).map(c -> c.getAttribute("eId")).toList();
+        assertEquals(placed.parent() == d ? mainBody : byGuid(dom, placed.parent().id()), e.getParentNode(), "the parent of " + placed.node().id());
+        List<String> childIds = children(e).stream().filter(c -> c.hasAttribute("GUID")).map(c -> c.getAttribute("GUID")).toList();
         assertEquals(placed.node().children().stream().map(Node::id).toList(), childIds, "the children of " + placed.node().id());
-        eIds.add(placed.node().id());
+        guids.add(placed.node().id());
       }
       Set<String> inMainBody = new HashSet<>();
-      for (Element e : children(mainBody)) inMainBody.add(e.getAttribute("eId"));
+      for (Element e : children(mainBody)) inMainBody.add(e.getAttribute("GUID"));
       assertEquals(Set.of("a", "b"), inMainBody, "the parts are the only children of the main body");
-      assertEquals(expected.size(), eIds.size(), "the ids of the nodes are unique");
+      assertEquals(expected.size(), guids.size(), "the ids of the nodes are unique");
     }
   }
 
@@ -276,15 +276,8 @@ class AknRendererTest {
     Document dom = dom(Fixtures.everyKind());
     for (String identityId : List.of("identity", "identity_1")) {
       assertTrue(elements(dom, "mainBody").get(0).getElementsByTagNameNS("*", "*").getLength() > 0);
-      assertEquals(0, countWithEId(dom, identityId));
+      assertThrows(IllegalStateException.class, () -> byGuid(dom, identityId), "the identity is the preface, and has no element with its id");
     }
-  }
-
-  private static int countWithEId(Document dom, String eId) {
-    int n = 0;
-    var all = dom.getElementsByTagNameNS("*", "*");
-    for (int i = 0; i < all.getLength(); i++) if (eId.equals(((Element) all.item(i)).getAttribute("eId"))) n++;
-    return n;
   }
 
   @Test
@@ -293,7 +286,7 @@ class AknRendererTest {
       var d = document(paper);
       Document dom = AknSupport.parse(renderer.render(d));
       for (Placed placed : nodes(d)) {
-        Element e = byEId(dom, placed.node().id());
+        Element e = byGuid(dom, placed.node().id());
         List<Element> nums = children(e, "num");
         List<Element> headings = children(e, "heading");
         Optional<Heading> heading = placed.node().heading();
@@ -318,19 +311,19 @@ class AknRendererTest {
   @Test
   void theNumeralAndTheWordsOfTheHeadingsOfTheFixtureAreAsTheRuleHasThem() {
     Document dom = dom(Fixtures.everyKind());
-    assertEquals(List.of("(a)", "Signature"), numAndHeading(byEId(dom, "a")));
-    assertEquals(List.of("(b)", "Representations to the Court"), numAndHeading(byEId(dom, "b")));
-    assertEquals(List.of("(b)(1)", "Improper purpose"), numAndHeading(byEId(dom, "b_1")));
-    assertEquals(List.of("(b)(2)", "Claims, defenses, and other legal contentions"), numAndHeading(byEId(dom, "b_2")));
-    assertEquals(List.of("(b)(3)", "Factual contentions"), numAndHeading(byEId(dom, "b_3")));
-    assertEquals(List.of("", "Evidentiary support"), numAndHeading(byEId(dom, "b_3_supported")));
-    assertEquals(List.of("", "Specifically so identified"), numAndHeading(byEId(dom, "b_3_identified")));
-    assertEquals(List.of("(b)(4)", "Denials of factual contentions"), numAndHeading(byEId(dom, "b_4")));
-    assertEquals(List.of("", "Warranted on the evidence"), numAndHeading(byEId(dom, "b_4_warranted")));
-    assertEquals(List.of("1.", "The fixture claim is warranted."), numAndHeading(byEId(dom, "FX-L1")));
-    assertEquals(List.of("2.", ""), numAndHeading(byEId(dom, "FX-L2")));
-    assertEquals(List.of("1.", ""), numAndHeading(byEId(dom, "FX-F1")));
-    assertEquals(List.of("", ""), numAndHeading(byEId(dom, "b_1_1")));
+    assertEquals(List.of("(a)", "Signature"), numAndHeading(byGuid(dom, "a")));
+    assertEquals(List.of("(b)", "Representations to the Court"), numAndHeading(byGuid(dom, "b")));
+    assertEquals(List.of("(b)(1)", "Improper purpose"), numAndHeading(byGuid(dom, "b_1")));
+    assertEquals(List.of("(b)(2)", "Claims, defenses, and other legal contentions"), numAndHeading(byGuid(dom, "b_2")));
+    assertEquals(List.of("(b)(3)", "Factual contentions"), numAndHeading(byGuid(dom, "b_3")));
+    assertEquals(List.of("", "Evidentiary support"), numAndHeading(byGuid(dom, "b_3_supported")));
+    assertEquals(List.of("", "Specifically so identified"), numAndHeading(byGuid(dom, "b_3_identified")));
+    assertEquals(List.of("(b)(4)", "Denials of factual contentions"), numAndHeading(byGuid(dom, "b_4")));
+    assertEquals(List.of("", "Warranted on the evidence"), numAndHeading(byGuid(dom, "b_4_warranted")));
+    assertEquals(List.of("1.", "The fixture claim is warranted."), numAndHeading(byGuid(dom, "FX-L1")));
+    assertEquals(List.of("2.", ""), numAndHeading(byGuid(dom, "FX-L2")));
+    assertEquals(List.of("1.", ""), numAndHeading(byGuid(dom, "FX-F1")));
+    assertEquals(List.of("", ""), numAndHeading(byGuid(dom, "b_1_1")));
   }
 
   private static List<String> numAndHeading(Element e) {
@@ -345,7 +338,7 @@ class AknRendererTest {
       var d = document(paper);
       Document dom = AknSupport.parse(renderer.render(d));
       for (Placed placed : nodes(d)) {
-        Element e = byEId(dom, placed.node().id());
+        Element e = byGuid(dom, placed.node().id());
         if (placed.node().level() == Level.PARAGRAPH) {
           assertEquals(placed.node().sentences().stream().map(Sentence::text).toList(), sentenceTexts(e), "the sentences of " + placed.node().id());
           assertEquals(1, children(e, "content").size());
@@ -377,7 +370,7 @@ class AknRendererTest {
 
   // ------------------------------------------------------------------------------------------------ the kinds of paragraph
 
-  private static String attr(Document dom, String eId, String name) { return byEId(dom, eId).hasAttribute(name) ? byEId(dom, eId).getAttribute(name) : null; }
+  private static String attr(Document dom, String eId, String name) { return byGuid(dom, eId).hasAttribute(name) ? byGuid(dom, eId).getAttribute(name) : null; }
 
   @Test
   void theParagraphsWhoseIdIsNotFixedByTheirKindNameTheirKindAndTheOthersHaveNoClass() {
@@ -408,7 +401,7 @@ class AknRendererTest {
           assertEquals("paragraph", e.getLocalName());
           assertEquals("legal-contention", e.getAttribute("class"));
         }
-        if (e.getLocalName().equals("paragraph") && "legal-contention".equals(e.getAttribute("class"))) assertTrue(e.hasAttribute("refersTo"), e.getAttribute("eId"));
+        if (e.getLocalName().equals("paragraph") && "legal-contention".equals(e.getAttribute("class"))) assertTrue(e.hasAttribute("refersTo"), e.getAttribute("GUID"));
       }
     }
   }
@@ -434,7 +427,7 @@ class AknRendererTest {
     assertEquals(List.of("The fixture claim is a claim that exists only to be typed.",
         "Warranted by: existing law (Fixture Code section 1 (a placeholder)).",
         "Warranted by: a nonfrivolous argument for extending the fixture statute to the fixture facts.",
-        "Existing law: Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)."), sentenceTexts(byEId(dom, "FX-L1")));
+        "Existing law: Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)."), sentenceTexts(byGuid(dom, "FX-L1")));
   }
 
   private static Element paragraphElement() { return AknSupport.parse("<paragraph xmlns=\"" + AKN + "\"/>").getDocumentElement(); }
@@ -460,23 +453,23 @@ class AknRendererTest {
   @Test
   void aDatumThatLinksIsARefWithTheLinkAsHrefAndTheDatumsTextAndOtherSpansAreText() {
     Document dom = dom(Fixtures.everyKind());
-    Element support = AknSupport.children(AknSupport.children(byEId(dom, "FX-F1"), "content").get(0), "p").get(1);
+    Element support = AknSupport.children(AknSupport.children(byGuid(dom, "FX-F1"), "content").get(0), "p").get(1);
     assertEquals(List.of("https://example.invalid/page", "https://example.invalid/excerpts"), hrefs(support));
     assertEquals(List.of("the fixture web page (2000-01-02)", "the fixture excerpts (SHA-256 ffffffff…)"), elements(support, "ref").stream().map(Element::getTextContent).toList());
     assertEquals("Evidentiary support: the fixture web page (2000-01-02); the fixture excerpts (SHA-256 ffffffff…).", support.getTextContent());
-    assertEquals(List.of(), hrefs(byEId(dom, "FX-L2")), "a datum without a link is text");
-    assertEquals(List.of("https://example.invalid/fixture-v-fixture"), hrefs(byEId(dom, "FX-L1")));
-    assertEquals(List.of("evidence/fixture.md"), hrefs(byEId(dom, "FX-F2")));
-    assertEquals(List.of("https://example.invalid/page"), hrefs(byEId(dom, "FX-D1")));
-    assertEquals(List.of(), hrefs(byEId(dom, "b_1_1")));
+    assertEquals(List.of(), hrefs(byGuid(dom, "FX-L2")), "a datum without a link is text");
+    assertEquals(List.of("https://example.invalid/fixture-v-fixture"), hrefs(byGuid(dom, "FX-L1")));
+    assertEquals(List.of("evidence/fixture.md"), hrefs(byGuid(dom, "FX-F2")));
+    assertEquals(List.of("https://example.invalid/page"), hrefs(byGuid(dom, "FX-D1")));
+    assertEquals(List.of(), hrefs(byGuid(dom, "b_1_1")));
   }
 
   @Test
   void theLinkPolicyDecidesTheHref() {
     AknRenderer prefixed = new AknRenderer(AknSupport.metaXml(), new AknOptions(link -> "urn:link:" + link));
     Document dom = AknSupport.parse(prefixed.render(document(Fixtures.everyKind())));
-    assertEquals(List.of("urn:link:https://example.invalid/page", "urn:link:https://example.invalid/excerpts"), hrefs(byEId(dom, "FX-F1")));
-    assertEquals(List.of("urn:link:evidence/fixture.md"), hrefs(byEId(dom, "FX-F2")));
+    assertEquals(List.of("urn:link:https://example.invalid/page", "urn:link:https://example.invalid/excerpts"), hrefs(byGuid(dom, "FX-F1")));
+    assertEquals(List.of("urn:link:evidence/fixture.md"), hrefs(byGuid(dom, "FX-F2")));
   }
 
   @Test
@@ -488,14 +481,14 @@ class AknRendererTest {
   @Test
   void evidenceInTheMatterDirectoryIsLinkedRelativeToItAndOtherLinksAreKept() {
     Document dom = dom(AknPapers.evidenceInTheMatter());
-    assertEquals(List.of("evidence/fixture-findings.md", "ni:///sha-256;f4OxZX_x_FO5LcGBSKHWXfwtSx-j1ncoSt3SABJtkGk", "docs/other/fixture.md"), hrefs(byEId(dom, "FX-V1")));
+    assertEquals(List.of("evidence/fixture-findings.md", "ni:///sha-256;f4OxZX_x_FO5LcGBSKHWXfwtSx-j1ncoSt3SABJtkGk", "docs/other/fixture.md"), hrefs(byGuid(dom, "FX-V1")));
   }
 
   @Test
   void theCharactersThatXmlEscapesSurviveInTextAndInAttributes() {
     var d = document(AknPapers.specialCharacters());
     Document dom = AknSupport.parse(renderer.render(d));
-    Element paragraph = byEId(dom, "FX-V2");
+    Element paragraph = byGuid(dom, "FX-V2");
     assertEquals(d.representations().factual().supported().orElseThrow().paragraphs().getFirst().sentences().stream().map(Sentence::text).toList(), sentenceTexts(paragraph));
     assertTrue(sentenceTexts(paragraph).get(0).contains("<angle brackets> & \"double quotes\" and 'single quotes'"));
     assertTrue(sentenceTexts(paragraph).get(0).contains("😀"));
@@ -509,8 +502,8 @@ class AknRendererTest {
     String source = "https://example.invalid/a\r\nb\tc\rd\ne";
     String xml = akn(Fixtures.withPurpose(purpose));
     assertTrue(xml.contains("line one&#13;\nline two"), "the carriage return is a character reference, for a parser would read a raw one as a line feed: " + xml);
-    assertEquals(List.of(purpose), sentenceTexts(byEId(AknSupport.parse(xml), "b_1_1")));
-    assertEquals(List.of(source), hrefs(byEId(dom(Fixtures.withEvidenceAt(source)), "FX-F4")), "an attribute value keeps them too: a parser turns an unescaped one into a space");
+    assertEquals(List.of(purpose), sentenceTexts(byGuid(AknSupport.parse(xml), "b_1_1")));
+    assertEquals(List.of(source), hrefs(byGuid(dom(Fixtures.withEvidenceAt(source)), "FX-F4")), "an attribute value keeps them too: a parser turns an unescaped one into a space");
   }
 
   @Test
@@ -557,31 +550,31 @@ class AknRendererTest {
   @Test
   void anUnsignedPaperHasTheUnsignedParagraphAndASignedPaperHasItsSignersAndTheSignedParagraph() {
     Document unsigned = dom(Fixtures.everyKind());
-    Element a = byEId(unsigned, "a");
-    assertEquals(List.of("a_unsigned", "a_verification"), children(a, "paragraph").stream().map(p -> p.getAttribute("eId")).toList());
-    assertEquals(List.of("Unsigned.", "Address, e-mail address, and telephone number: —"), sentenceTexts(byEId(unsigned, "a_unsigned")));
+    Element a = byGuid(unsigned, "a");
+    assertEquals(List.of("a_unsigned", "a_verification"), children(a, "paragraph").stream().map(p -> p.getAttribute("GUID")).toList());
+    assertEquals(List.of("Unsigned.", "Address, e-mail address, and telephone number: —"), sentenceTexts(byGuid(unsigned, "a_unsigned")));
     Document signed = dom(Fixtures.signed(Fixtures.everyKind()));
-    assertEquals(List.of("a_signer_1", "a_signer_2", "a_signed", "a_verification"), children(byEId(signed, "a"), "paragraph").stream().map(p -> p.getAttribute("eId")).toList());
-    assertEquals("A. Fixture (a placeholder), attorney of record.", sentenceTexts(byEId(signed, "a_signer_1")).get(0));
-    assertEquals("B. Fixture (a placeholder), unrepresented party.", sentenceTexts(byEId(signed, "a_signer_2")).get(0));
-    assertTrue(sentenceTexts(byEId(signed, "a_signed")).get(0).startsWith("Signed: 3 January 2000 (sha256:"));
+    assertEquals(List.of("a_signer_1", "a_signer_2", "a_signed", "a_verification"), children(byGuid(signed, "a"), "paragraph").stream().map(p -> p.getAttribute("GUID")).toList());
+    assertEquals("A. Fixture (a placeholder), attorney of record.", sentenceTexts(byGuid(signed, "a_signer_1")).get(0));
+    assertEquals("B. Fixture (a placeholder), unrepresented party.", sentenceTexts(byGuid(signed, "a_signer_2")).get(0));
+    assertTrue(sentenceTexts(byGuid(signed, "a_signed")).get(0).startsWith("Signed: 3 January 2000 (sha256:"));
   }
 
   @Test
   void aPaperWithNothingUnderItsContentionsHasSectionsWithNothingInThem() {
     Document dom = dom(Fixtures.smallest());
     for (String id : List.of("b_2", "b_3", "b_4")) {
-      Element section = byEId(dom, id);
+      Element section = byGuid(dom, id);
       assertEquals(List.of(), children(section).stream().filter(c -> !List.of("num", "heading").contains(c.getLocalName())).toList(), id);
     }
-    assertEquals(List.of("a", "b"), children(elements(dom, "mainBody").get(0)).stream().map(e -> e.getAttribute("eId")).toList());
+    assertEquals(List.of("a", "b"), children(elements(dom, "mainBody").get(0)).stream().map(e -> e.getAttribute("GUID")).toList());
   }
 
   @Test
   void aPaperThatSaysItDeniesNothingHasThatStatementAsTheOnlyParagraphOfB4() {
     Document dom = dom(AknPapers.noDenialsStated());
-    assertEquals(List.of("b_4_none"), children(byEId(dom, "b_4"), "paragraph").stream().map(p -> p.getAttribute("eId")).toList());
-    assertEquals(List.of("No pleading to which this fixture responds has been served."), sentenceTexts(byEId(dom, "b_4_none")));
+    assertEquals(List.of("b_4_none"), children(byGuid(dom, "b_4"), "paragraph").stream().map(p -> p.getAttribute("GUID")).toList());
+    assertEquals(List.of("No pleading to which this fixture responds has been served."), sentenceTexts(byGuid(dom, "b_4_none")));
   }
 
   // ------------------------------------------------------------------------------------------------ identifiers
@@ -593,9 +586,11 @@ class AknRendererTest {
         new RepresentationsPart(r.purpose(), new LegalContentionsSection(paragraphs), r.factual(), r.denials()));
   }
 
-  private static LegalContentionParagraph contention(String id) {
+  private static LegalContentionParagraph contention(String id) { return contention(id, 1); }
+
+  private static LegalContentionParagraph contention(String id, int number) {
     Origin origin = new Origin("o", "p");
-    return new LegalContentionParagraph(id, 1, Optional.empty(), new StatementSentence(new Content(Statement.of("A contention."), origin)),
+    return new LegalContentionParagraph(id, number, Optional.empty(), new StatementSentence(new Content(Statement.of("A contention."), origin)),
         List.of(new ExistingLawWarrant(new ExistingLawSentence(List.of(Datum.of("a citation", origin))))));
   }
 
@@ -610,11 +605,22 @@ class AknRendererTest {
   }
 
   @Test
-  void aNodeWhoseIdIsAnEIdOfTheMetadataIsRefused() {
-    for (String clash : List.of("proponent", "author", "matter", "new-law")) {
-      IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> renderer.render(withLegalContentions(List.of(contention(clash)))), clash);
-      assertTrue(e.getMessage().contains("'" + clash + "'") && e.getMessage().contains("metadata"), e.getMessage());
+  void aNodeWhoseIdIsAnEIdOfTheMetadataIsNotARefusalBecauseTheIdIsAGuidAndTheEIdIsMadeFromThePlace() {
+    for (String id : List.of("proponent", "author", "matter", "new-law")) {
+      String xml = renderer.render(withLegalContentions(List.of(contention(id))));
+      Document dom = AknSupport.parse(xml);
+      assertEquals("part_b__sec_2__para_1", byGuid(dom, id).getAttribute("eId"), "the node whose id is " + id);
+      assertEquals("paragraph", byGuid(dom, id).getLocalName());
+      assertEquals(List.of(), AknXsd.errors(xml), "the metadata has an element with the eId " + id + ", and the document is valid all the same");
     }
-    assertNotNull(renderer.render(withLegalContentions(List.of(contention("X1"), contention("X2")))));
+    assertNotNull(renderer.render(withLegalContentions(List.of(contention("X1", 1), contention("X2", 2)))));
+  }
+
+  @Test
+  void anEIdOfTheMetadataThatTheStructureOfTheDocumentWouldGiveAnotherElementIsRefused() {
+    String meta = "<meta xmlns=\"" + AKN + "\"><references source=\"#part_b\"><TLCPerson eId=\"part_b\" href=\"/ontology/person/akn/Fixture\" showAs=\"A. Fixture\"/></references></meta>";
+    AknRenderer clashing = new AknRenderer(meta, new AknOptions(link -> link).withProponent(new MetaReference("part_b")));
+    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> clashing.render(document(Fixtures.smallest())));
+    assertTrue(e.getMessage().contains("'part_b'") && e.getMessage().contains("unique"), e.getMessage());
   }
 }

@@ -19,18 +19,18 @@ akomaNtoso (xmlns = the Akoma Ntoso namespace, declared here and nowhere else)
       p > docDate            when; @date is the typed date in ISO 8601 (2026-11-23), the text is the date as the paper writes it
       p                      the matter
     mainBody
-      part[@eId="a"]         (a) Signature: num "(a)", heading "Signature", then the paragraphs of the state the paper is in
-      part[@eId="b"]         (b) Representations to the Court: num "(b)", heading, then its four sections, in the rule's order
-        section[@eId="b_1"]  (b)(1) the purpose
-        section[@eId="b_2"]  (b)(2) the legal contentions
-        section[@eId="b_3"]  (b)(3) the factual contentions: subsection b_3_supported and/or subsection b_3_identified, in that order
-        section[@eId="b_4"]  (b)(4) the denials: nothing, or one paragraph b_4_none, or subsection b_4_warranted and/or subsection b_4_identified
+      part                   (a) Signature: num "(a)", heading "Signature", then the paragraphs of the state the paper is in; GUID a, eId part_a
+      part                   (b) Representations to the Court: num "(b)", heading, then its four sections, in the rule's order; GUID b, eId part_b
+        section              (b)(1) the purpose; GUID b_1, eId part_b__sec_1
+        section              (b)(2) the legal contentions; GUID b_2, eId part_b__sec_2
+        section              (b)(3) the factual contentions: subsection b_3_supported and/or subsection b_3_identified, in that order; GUID b_3, eId part_b__sec_3
+        section              (b)(4) the denials: nothing, or one paragraph b_4_none, or subsection b_4_warranted and/or subsection b_4_identified; GUID b_4, eId part_b__sec_4
 ```
 
 ## Nodes
 
-Every part, section, subsection and paragraph of the document is the element of its level: `part`, `section`, `subsection`, `paragraph`. The `eId` is the id of
-the node, which is unique within the document and distinct from every `eId` of the metadata (the renderer refuses a document that has two equal ids).
+Every part, section, subsection and paragraph of the document is the element of its level: `part`, `section`, `subsection`, `paragraph`. Its `GUID` is the id of
+the node (see Identifiers, below) and its `eId` is made from its place.
 
 A node holds, in this order: an optional `num`, an optional `heading`, then either other nodes (a part, a section, a subsection) or a `content` (a paragraph).
 A heading that begins with a numeral gives `num` (the numeral: `(b)(2)`, `1.`) and `heading` (the rest, without the space that separates them); a heading with
@@ -43,11 +43,38 @@ white space but the text's own. A datum that links to its source (a piece of evi
 relative to the matter's directory, with the prefix `docs/court-record/matters/platform-tos-constitutional-limits/` removed; an absolute URI such as
 `https://...` or `ni:///sha-256;...` unchanged). Any other datum is text.
 
+## Identifiers
+
+An element of the document has two identifiers, which do two different jobs.
+
+* **`GUID` is the id of the node**: the application's own identifier, the one that the database, the XHTML (`data-id`) and the tests know the node by (`a`, `b_2`,
+  `rule11b2_para_1`). The Naming Convention (5.3) has this attribute for exactly this: "an application-specific identifier ... meant as a way to place ids from legacy formats and collections", with no
+  required syntax, and it does not decide conformance. It stays the same whatever the node's place is: a paragraph that is renumbered, or that a selection of the paper carries into another
+  position, keeps its `GUID`, and `tools/roundtrip.py` pairs the paragraph of a regenerated file with the original's by it. The schema has a uniqueness constraint on `GUID` under `doc`, and
+  the renderer refuses a document in which two nodes have one id.
+* **`eId` is made from the element's place, by the Naming Convention (5.4)**: `[prefix "__"] element_ref ["_" number]`. The prefix is the full eId of the element that gives the context
+  (the nearest `part`, `section`, `subsection` or `paragraph` above it; for an element in none, no prefix and no underscores). The `element_ref` is the element's name, and the short name that
+  the convention gives it (5.4.2) where it has one: `sec` for a `section`, `subsec` for a `subsection`, `para` for a `paragraph`. The number (5.4.3) is, for an element that has a `num`,
+  the last label of it without its punctuation (`(b)(2)` in part b is `2`, `(a)` is `a`, `7.` is `7`: the labels before it are the numbers of the contexts, which the prefix already holds); for one that has none,
+  its count among the elements of its name in its context that have none, from 1, skipping a count that an element of its name with a `num` has; for an element that is the only one of its name in its context (a
+  `heading`, a `content`), none. So paragraph 2 of the subsection that holds the contentions that will likely have support, in (b)(3), is `part_b__sec_3__subsec_2__para_2`, its `heading` is
+  `part_b__sec_3__subsec_2__para_2__heading` and the first `ref` in its `content` is `part_b__sec_3__subsec_2__para_2__ref_1`.
+
+The Naming Convention makes the eId required (5.5.1) for the elements that use the schema's attribute group `idreq`; of the elements that this renderer writes, those are `part`, `section`,
+`subsection`, `paragraph`, `heading`, `content` and `ref` (the others, such as `p`, `num` and `docTitle`, have an optional eId, and have none). Each of these has an `eId` in every document, which `AknEIdsTest` checks on
+the documents of every kind of node and `rule11-akn.sch` on every document of `run.sh`. The `eId` of an element of `meta` is the one it was carried with, a label (5.4.2: for `TLCPerson` and its kind "a label of the person",
+`mclean`), and is not built by the rule above; the renderer refuses a document in which two elements have one `eId`, in the metadata and outside it.
+
+Where the convention leaves room: it leaves to the author of the manifestation whether the numbering of a `num` is global or local (5.4.3): here it is the numbering that the paper prints (the
+contentions of a paper are numbered through the document, `1.` to `11.`, and the number of a paragraph in its eId is that number, whichever subsection it is in); an implicit number is counted
+locally, in the context of the element. The convention's `wId` (5.3, 5.5.2: the eId that an element had in the master expression) is not written: a document that has no `wId` is its own master expression
+(5.5.2), and an application id such as `rule11b2_para_1` is not in the syntax that `wId` shares with `eId` (5.4), so it is not put there. No other part of section 5 of the convention is left unfollowed.
+
 ## What a paragraph is
 
-The paragraphs whose id is not fixed by their kind name their kind in `class`. The others are known by their fixed `eId`.
+The paragraphs whose id is not fixed by their kind name their kind in `class`. The others are known by their fixed id, which is their `GUID`.
 
-| paragraph | `eId` | `class` | `@refersTo` | sentences |
+| paragraph | `GUID` | `class` | `@refersTo` | sentences |
 |---|---|---|---|---|
 | unsigned (in `a`) | `a_unsigned` | none | none | `Unsigned.`; the empty slot `Address, e-mail address, and telephone number: —` |
 | signer (in `a`, one for each signer, at least one) | the signer's paragraph id (`a_signer_1`, ...) | `signer` | none | the signer and the capacity (`A. Name, attorney of record.`); `Address, e-mail address, and telephone number: ...` |

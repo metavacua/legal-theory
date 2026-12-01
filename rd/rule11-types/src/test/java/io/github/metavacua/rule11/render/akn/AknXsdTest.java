@@ -86,7 +86,14 @@ class AknXsdTest {
   @Test
   void twoElementsWithTheSameEIdAreRefused() {
     Document d = fixture();
-    AknSupport.byEId(d, "FX-F3").setAttribute("eId", "FX-F2");
+    AknSupport.byGuid(d, "FX-F3").setAttribute("eId", AknSupport.byGuid(d, "FX-F2").getAttribute("eId"));
+    assertFalse(AknXsd.errors(d).isEmpty());
+  }
+
+  @Test
+  void twoElementsWithTheSameGuidAreRefused() {
+    Document d = fixture();
+    AknSupport.byGuid(d, "FX-F3").setAttribute("GUID", "FX-F2");
     assertFalse(AknXsd.errors(d).isEmpty());
   }
 

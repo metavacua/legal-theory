@@ -10,7 +10,9 @@
 
   How the renderer marks the paragraphs whose id the type does not fix (see AknRenderer):
     legal-contention (with refersTo)  factual-contention  likely-evidentiary-support  warranted-denial  belief-denial  signer
-  The other paragraphs are known by their fixed eId: a_unsigned, a_signed, a_verification, b_1_1, b_4_none.
+  The other paragraphs are known by their fixed id, which is their GUID (the application's own identifier of the node, which the other formats and the database know
+  it by; the eId is made from the place of the element by the Naming Convention, and these rules do not read it for what it says, only for its syntax):
+  a_unsigned, a_signed, a_verification, b_1_1, b_4_none.
 -->
 <sch:schema xmlns:sch="http://purl.oclc.org/dsdl/schematron" queryBinding="xslt" schemaVersion="ISO19757-3">
   <sch:title>Akoma Ntoso document of a paper under Rule 11</sch:title>
@@ -18,9 +20,37 @@
 
   <!-- ========================================================================================== identifiers -->
   <sch:pattern id="identifiers">
-    <!-- The XSD has a uniqueness constraint on eId under doc; it is restated here so that this file alone says what a document of Rule 11 is. -->
+    <!-- The XSD has a uniqueness constraint on eId and on GUID under doc; they are restated here so that this file alone says what a document of Rule 11 is. -->
     <sch:rule context="a:*[@eId]">
       <sch:assert id="eid-unique" test="not(@eId = preceding::a:*/@eId) and not(@eId = ancestor::a:*/@eId)">The eId <sch:value-of select="@eId"/> is the eId of another element: every eId is unique.</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+  <sch:pattern id="guids">
+    <sch:rule context="a:*[@GUID]">
+      <sch:assert id="guid-unique" test="not(@GUID = preceding::a:*/@GUID) and not(@GUID = ancestor::a:*/@GUID)">The GUID <sch:value-of select="@GUID"/> is the GUID of another element: every GUID is unique.</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+  <!-- A rule of a pattern is applied to the elements that no rule before it in the pattern matched, so each of these is a pattern of its own: an element that has an eId and a GUID is read by all of them. -->
+  <sch:pattern id="eid-syntax">
+    <!-- The syntax of an eId (Naming Convention 5.4): [prefix "__"] element_ref ["_" number]. The prefix is the eId of the element that gives the context, which here
+         is the nearest ancestor that is a part, a section, a subsection, a paragraph or a block container (the eId of the document's own elements, in the metadata, are
+         the labels of references and are not built so); element_ref is the element's name, short for section, subsection and paragraph (5.4.2); and the number is there
+         unless the element is the only one of its name in its context, as a heading and a content are (5.4.3): the number is the last label of the num that the element
+         has, or its count among the elements of its name that have none. -->
+    <sch:rule context="a:*[@eId][not(ancestor::a:meta)]">
+      <sch:let name="context" value="(ancestor::a:*[self::a:part or self::a:section or self::a:subsection or self::a:paragraph or self::a:blockContainer][@eId])[last()]/@eId"/>
+      <sch:let name="prefix" value="concat($context, substring('__', 1, 2 * number(string-length($context) &gt; 0)))"/>
+      <sch:let name="local" value="substring(@eId, string-length($prefix) + 1)"/>
+      <sch:let name="reference" value="substring-before(concat($local, '_'), '_')"/>
+      <sch:let name="ordinal" value="substring-after($local, '_')"/>
+      <sch:let name="labels" value="concat(' ', normalize-space(translate(a:num[1], '().', '   ')), ' ')"/>
+      <sch:assert id="eid-prefix-is-the-context" test="starts-with(@eId, $prefix) and not(contains($local, '__'))">The eId <sch:value-of select="@eId"/> does not begin with the eId of its context and two underscores (<sch:value-of select="$prefix"/>) and then name the element alone (Naming Convention 5.4.1).</sch:assert>
+      <sch:assert id="eid-element-reference" test="($reference = 'sec' and self::a:section) or ($reference = 'subsec' and self::a:subsection) or ($reference = 'para' and self::a:paragraph) or ($reference = local-name() and not(self::a:section or self::a:subsection or self::a:paragraph))">The eId <sch:value-of select="@eId"/> does not name the element: the name of a <sch:value-of select="local-name()"/> is its own (a section is sec, a subsection subsec, a paragraph para) (Naming Convention 5.4.2).</sch:assert>
+      <sch:assert id="eid-number" test="((self::a:heading or self::a:content) = ($ordinal = '')) and not(contains($ordinal, '_'))">The eId <sch:value-of select="@eId"/> has a number if and only if the element is not the only one of its name in its context, and the number is one (Naming Convention 5.4.3).</sch:assert>
+      <!-- An explicitly numbered element has the number that its num gives: the last label of the numeral, without its punctuation ((b)(2) in part b is 2; 7. is 7). -->
+      <sch:assert id="eid-number-is-the-numeral" test="not(a:num) or $ordinal = '' or substring($labels, string-length($labels) - string-length($ordinal) - 1) = concat(' ', $ordinal, ' ')">The eId <sch:value-of select="@eId"/> does not have the number that the num of the element gives, which is its last label: <sch:value-of select="a:num[1]"/> (Naming Convention 5.4.3).</sch:assert>
+      <!-- An implicitly numbered element (no num) is counted, in Arabic numbers. -->
+      <sch:assert id="eid-number-counts" test="a:num or $ordinal = '' or ($ordinal = string(number($ordinal)) and number($ordinal) &gt;= 1)">The eId <sch:value-of select="@eId"/> is of an element that has no num, whose number is its count among the elements of its name in its context, an Arabic number from 1 (Naming Convention 5.4.3).</sch:assert>
     </sch:rule>
   </sch:pattern>
 
@@ -49,7 +79,7 @@
   <!-- ========================================================================================== the document and the preface -->
   <sch:pattern id="document">
     <sch:rule context="a:akomaNtoso/a:doc/a:mainBody">
-      <sch:assert id="main-body-parts" test="count(a:part) = 2 and a:part[1]/@eId = 'a' and a:part[2]/@eId = 'b' and count(*) = 2">The main body of a document of Rule 11 is subdivision (a), Signature, then subdivision (b), Representations to the Court: the parts a and b, in that order, and nothing else.</sch:assert>
+      <sch:assert id="main-body-parts" test="count(a:part) = 2 and a:part[1]/@GUID = 'a' and a:part[2]/@GUID = 'b' and count(*) = 2">The main body of a document of Rule 11 is subdivision (a), Signature, then subdivision (b), Representations to the Court: the parts a and b, in that order, and nothing else.</sch:assert>
     </sch:rule>
     <sch:rule context="a:akomaNtoso/a:doc/a:preface">
       <sch:assert id="preface-identity" test="a:p[1]/a:docTitle and count(a:p//a:docProponent) = 1 and count(a:p//a:docDate) = 1">The preface identifies the paper: the title, then who presents it and when.</sch:assert>
@@ -58,36 +88,36 @@
 
   <!-- ========================================================================================== (a) Signature -->
   <sch:pattern id="signature">
-    <sch:rule context="a:part[@eId = 'a']">
+    <sch:rule context="a:part[@GUID = 'a']">
       <sch:assert id="signature-states-state" test="a:paragraph/a:content/a:p[normalize-space(.) = 'Unsigned.'] or a:paragraph/a:content/a:p[starts-with(normalize-space(.), 'Signed:')]">Subdivision (a) says that the paper is unsigned ('Unsigned.') or that it is signed ('Signed:').</sch:assert>
       <sch:assert id="signature-not-both" test="not(a:paragraph/a:content/a:p[normalize-space(.) = 'Unsigned.'] and a:paragraph/a:content/a:p[starts-with(normalize-space(.), 'Signed:')])">Subdivision (a) says that the paper is unsigned and that it is signed.</sch:assert>
       <sch:assert id="signed-has-signer" test="not(a:paragraph/a:content/a:p[starts-with(normalize-space(.), 'Signed:')]) or a:paragraph[@class = 'signer']">A signed paper has a paragraph for at least one signer ("must be signed by at least one attorney of record ... or by a party personally").</sch:assert>
       <sch:assert id="unsigned-has-no-signer" test="not(a:paragraph/a:content/a:p[normalize-space(.) = 'Unsigned.']) or not(a:paragraph[@class = 'signer'])">An unsigned paper has no signer paragraph.</sch:assert>
     </sch:rule>
     <sch:rule context="a:paragraph[@class = 'signer']">
-      <sch:assert id="signer-in-signature" test="parent::a:part/@eId = 'a'">A signer paragraph is in subdivision (a).</sch:assert>
+      <sch:assert id="signer-in-signature" test="parent::a:part/@GUID = 'a'">A signer paragraph is in subdivision (a).</sch:assert>
       <sch:assert id="signer-states-contact" test="a:content/a:p[starts-with(normalize-space(.), 'Address, e-mail address, and telephone number:')]">A signer's paragraph states the signer's address, e-mail address and telephone number (Rule 11(a)).</sch:assert>
     </sch:rule>
   </sch:pattern>
 
   <!-- ========================================================================================== (b) Representations to the Court -->
   <sch:pattern id="representations">
-    <sch:rule context="a:part[@eId = 'b']">
-      <sch:assert id="representations-sections" test="count(a:section) = 4 and a:section[1]/@eId = 'b_1' and a:section[2]/@eId = 'b_2' and a:section[3]/@eId = 'b_3' and a:section[4]/@eId = 'b_4' and count(*[not(self::a:num or self::a:heading or self::a:section)]) = 0">Subdivision (b) has its four paragraphs, (1) to (4), in the rule's order.</sch:assert>
+    <sch:rule context="a:part[@GUID = 'b']">
+      <sch:assert id="representations-sections" test="count(a:section) = 4 and a:section[1]/@GUID = 'b_1' and a:section[2]/@GUID = 'b_2' and a:section[3]/@GUID = 'b_3' and a:section[4]/@GUID = 'b_4' and count(*[not(self::a:num or self::a:heading or self::a:section)]) = 0">Subdivision (b) has its four paragraphs, (1) to (4), in the rule's order.</sch:assert>
     </sch:rule>
-    <sch:rule context="a:section[@eId = 'b_2']/a:paragraph">
+    <sch:rule context="a:section[@GUID = 'b_2']/a:paragraph">
       <sch:assert id="legal-section-holds-legal-contentions" test="@class = 'legal-contention'">A paragraph of (b)(2) is a legal contention.</sch:assert>
     </sch:rule>
-    <sch:rule context="a:subsection[@eId = 'b_3_supported']/a:paragraph">
+    <sch:rule context="a:subsection[@GUID = 'b_3_supported']/a:paragraph">
       <sch:assert id="supported-subsection-holds-factual-contentions" test="@class = 'factual-contention'">A paragraph of the factual contentions that have evidentiary support is a factual contention.</sch:assert>
     </sch:rule>
-    <sch:rule context="a:subsection[@eId = 'b_3_identified']/a:paragraph">
+    <sch:rule context="a:subsection[@GUID = 'b_3_identified']/a:paragraph">
       <sch:assert id="identified-subsection-holds-anticipated-contentions" test="@class = 'likely-evidentiary-support'">A paragraph of the factual contentions that are specifically so identified is a contention that will likely have evidentiary support.</sch:assert>
     </sch:rule>
-    <sch:rule context="a:subsection[@eId = 'b_4_warranted']/a:paragraph">
+    <sch:rule context="a:subsection[@GUID = 'b_4_warranted']/a:paragraph">
       <sch:assert id="warranted-subsection-holds-warranted-denials" test="@class = 'warranted-denial'">A paragraph of the denials that are warranted on the evidence is a warranted denial.</sch:assert>
     </sch:rule>
-    <sch:rule context="a:subsection[@eId = 'b_4_identified']/a:paragraph">
+    <sch:rule context="a:subsection[@GUID = 'b_4_identified']/a:paragraph">
       <sch:assert id="identified-denials-subsection-holds-belief-denials" test="@class = 'belief-denial'">A paragraph of the denials that are specifically so identified is a denial reasonably based on belief or a lack of information.</sch:assert>
     </sch:rule>
   </sch:pattern>
@@ -97,7 +127,7 @@
     <sch:rule context="a:paragraph[@class = 'legal-contention']">
       <sch:assert id="legal-contention-warranted-by" test="a:content/a:p[starts-with(normalize-space(.), 'Warranted by')]">A legal contention is warranted: its content has a sentence that starts with 'Warranted by' ("are warranted by existing law or by a nonfrivolous argument ...").</sch:assert>
       <sch:assert id="legal-contention-refers-to-warrant" test="@refersTo = '#existing-law' or @refersTo = '#extension-of-law' or @refersTo = '#new-law'">A legal contention says what kind of warrant it relies on: #existing-law, #extension-of-law or #new-law.</sch:assert>
-      <sch:assert id="legal-contention-in-legal-section" test="parent::a:section/@eId = 'b_2'">A legal contention is in (b)(2).</sch:assert>
+      <sch:assert id="legal-contention-in-legal-section" test="parent::a:section/@GUID = 'b_2'">A legal contention is in (b)(2).</sch:assert>
     </sch:rule>
   </sch:pattern>
 
@@ -106,10 +136,10 @@
     <sch:rule context="a:paragraph[@class = 'factual-contention']">
       <sch:assert id="factual-contention-ref" test="a:content//a:ref">A factual contention that has evidentiary support has a ref to its evidence.</sch:assert>
       <sch:assert id="factual-contention-support" test="a:content/a:p[starts-with(normalize-space(.), 'Evidentiary support')]">A factual contention that has evidentiary support states it: its content has a sentence that starts with 'Evidentiary support'.</sch:assert>
-      <sch:assert id="factual-contention-in-supported-subsection" test="parent::a:subsection/@eId = 'b_3_supported'">A factual contention that has evidentiary support is in the subsection of (b)(3) for those.</sch:assert>
+      <sch:assert id="factual-contention-in-supported-subsection" test="parent::a:subsection/@GUID = 'b_3_supported'">A factual contention that has evidentiary support is in the subsection of (b)(3) for those.</sch:assert>
     </sch:rule>
     <sch:rule context="a:paragraph[@class = 'likely-evidentiary-support']">
-      <sch:assert id="anticipated-contention-in-identified-subsection" test="parent::a:subsection/@eId = 'b_3_identified'">A factual contention that will likely have evidentiary support is in the subsection of (b)(3) for those.</sch:assert>
+      <sch:assert id="anticipated-contention-in-identified-subsection" test="parent::a:subsection/@GUID = 'b_3_identified'">A factual contention that will likely have evidentiary support is in the subsection of (b)(3) for those.</sch:assert>
     </sch:rule>
   </sch:pattern>
 
@@ -117,10 +147,10 @@
   <sch:pattern id="denials">
     <sch:rule context="a:paragraph[@class = 'warranted-denial']">
       <sch:assert id="warranted-denial-ref" test="a:content//a:ref">A denial that is warranted on the evidence has a ref to the evidence.</sch:assert>
-      <sch:assert id="warranted-denial-in-warranted-subsection" test="parent::a:subsection/@eId = 'b_4_warranted'">A denial that is warranted on the evidence is in the subsection of (b)(4) for those.</sch:assert>
+      <sch:assert id="warranted-denial-in-warranted-subsection" test="parent::a:subsection/@GUID = 'b_4_warranted'">A denial that is warranted on the evidence is in the subsection of (b)(4) for those.</sch:assert>
     </sch:rule>
     <sch:rule context="a:paragraph[@class = 'belief-denial']">
-      <sch:assert id="belief-denial-in-identified-subsection" test="parent::a:subsection/@eId = 'b_4_identified'">A denial reasonably based on belief or a lack of information is in the subsection of (b)(4) for those.</sch:assert>
+      <sch:assert id="belief-denial-in-identified-subsection" test="parent::a:subsection/@GUID = 'b_4_identified'">A denial reasonably based on belief or a lack of information is in the subsection of (b)(4) for those.</sch:assert>
     </sch:rule>
   </sch:pattern>
 

@@ -18,6 +18,7 @@ import java.util.function.Consumer;
 import java.util.stream.Stream;
 
 import org.w3c.dom.Document;
+import org.w3c.dom.Element;
 
 import io.github.metavacua.rule11.compose.Rule11Composer;
 import io.github.metavacua.rule11.domain.paper.Paper;
@@ -78,13 +79,36 @@ final class AknDefects {
     AknSupport.children(AknSupport.elements(d, level).get(0), child).get(0).setAttribute(attribute, value);
   }
 
+  /** Gives an element another eId, and the elements below it the same context in theirs: the one defect is the element's own number. */
+  private static void renumber(Element e, String eId) {
+    String old = e.getAttribute("eId");
+    for (Element below : AknSupport.elements(e, "*")) {
+      if (below.getAttribute("eId").startsWith(old + "__")) below.setAttribute("eId", eId + below.getAttribute("eId").substring(old.length()));
+    }
+    e.setAttribute("eId", eId);
+  }
+
   private static final String WORK = "/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX1";
 
   static Stream<Defect> defects() {
     return Stream.of(
         // identifiers
         defect("two elements have the same eId", false, false,
-            d -> element(d, "FX-F3").setAttribute("eId", "FX-F2"), "eid-unique"),
+            d -> AknSupport.elements(element(d, "FX-F1"), "ref").get(1).setAttribute("eId", AknSupport.elements(element(d, "FX-F1"), "ref").get(0).getAttribute("eId")), "eid-unique"),
+        defect("two elements have the same GUID", false, false,
+            d -> element(d, "FX-F3").setAttribute("GUID", "FX-F2"), "guid-unique"),
+        defect("an eId does not begin with the eId of its context", false, true,
+            d -> AknSupport.children(element(d, "b_2"), "heading").get(0).setAttribute("eId", "part_c__sec_2__heading"), "eid-prefix-is-the-context"),
+        defect("an eId does not name its element", false, true,
+            d -> AknSupport.elements(element(d, "FX-L1"), "ref").get(0).setAttribute("eId", "part_b__sec_2__para_1__link_1"), "eid-element-reference"),
+        defect("an element that is the only one of its name in its context has a number", false, true,
+            d -> AknSupport.children(element(d, "b_2"), "heading").get(0).setAttribute("eId", "part_b__sec_2__heading_1"), "eid-number"),
+        defect("an element that is one of several of its name has no number", false, true,
+            d -> AknSupport.elements(element(d, "FX-L1"), "ref").get(0).setAttribute("eId", "part_b__sec_2__para_1__ref"), "eid-number"),
+        defect("an element has not the number that its numeral gives", false, true,
+            d -> renumber(element(d, "FX-L2"), "part_b__sec_2__para_7"), "eid-number-is-the-numeral"),
+        defect("an element that has no numeral is not counted", false, true,
+            d -> AknSupport.elements(element(d, "FX-L1"), "ref").get(0).setAttribute("eId", "part_b__sec_2__para_1__ref_first"), "eid-number-counts"),
         // the identification
         defect("the IRI of the Work is not the one that the convention derives", false, true,
             d -> set(d, "FRBRWork", "FRBRuri", "value", "/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX9"), "work-iri"),
@@ -106,7 +130,7 @@ final class AknDefects {
             d -> set(d, "FRBRManifestation", "FRBRauthor", "href", "#author"), "identification-author-is-the-proponent"),
         // the document and the preface
         defect("the main body has a part that is neither (a) nor (b)", false, true,
-            d -> append(AknSupport.elements(d, "mainBody").get(0), "part").setAttribute("eId", "c"), "main-body-parts"),
+            d -> append(AknSupport.elements(d, "mainBody").get(0), "part").setAttribute("eId", "part_3"), "main-body-parts"),
         defect("the preface does not say when the paper is presented", false, true,
             d -> unwrap(AknSupport.elements(d, "docDate").get(0)), "preface-identity", "work-date-is-the-papers"),
         // (a) Signature
@@ -142,23 +166,23 @@ final class AknDefects {
         defect("a legal contention does not say what kind of warrant it relies on", false, true,
             d -> element(d, "FX-L1").removeAttribute("refersTo"), "legal-contention-refers-to-warrant"),
         defect("a legal contention is not in (b)(2)", false, true,
-            d -> moveTo(d, "FX-L1", "b_3"), "legal-contention-in-legal-section"),
+            d -> moveTo(d, "FX-L1", "b_3"), "legal-contention-in-legal-section", "eid-prefix-is-the-context"),
         // (b)(3)
         defect("a factual contention has no ref to its evidence", false, true,
             d -> unwrapRefs(element(d, "FX-F1")), "factual-contention-ref"),
         defect("a factual contention does not state its evidentiary support", false, true,
             d -> replaceInText(sentence(d, "FX-F1", "Evidentiary support"), "Evidentiary support", "Sources"), "factual-contention-support"),
         defect("a factual contention with support is among those that are identified", false, true,
-            d -> moveTo(d, "FX-F1", "b_3_identified"), "factual-contention-in-supported-subsection", "identified-subsection-holds-anticipated-contentions"),
+            d -> moveTo(d, "FX-F1", "b_3_identified"), "factual-contention-in-supported-subsection", "identified-subsection-holds-anticipated-contentions", "eid-prefix-is-the-context"),
         defect("a factual contention that will likely have support is among those that have it", false, true,
-            d -> moveTo(d, "FX-F3", "b_3_supported"), "anticipated-contention-in-identified-subsection", "supported-subsection-holds-factual-contentions"),
+            d -> moveTo(d, "FX-F3", "b_3_supported"), "anticipated-contention-in-identified-subsection", "supported-subsection-holds-factual-contentions", "eid-prefix-is-the-context"),
         // (b)(4)
         defect("a denial warranted on the evidence has no ref to the evidence", false, true,
             d -> unwrapRefs(element(d, "FX-D1")), "warranted-denial-ref"),
         defect("a denial warranted on the evidence is among those on belief", false, true,
-            d -> moveTo(d, "FX-D1", "b_4_identified"), "warranted-denial-in-warranted-subsection", "identified-denials-subsection-holds-belief-denials"),
+            d -> moveTo(d, "FX-D1", "b_4_identified"), "warranted-denial-in-warranted-subsection", "identified-denials-subsection-holds-belief-denials", "eid-prefix-is-the-context"),
         defect("a denial on belief is among those warranted on the evidence", false, true,
-            d -> moveTo(d, "FX-D2", "b_4_warranted"), "belief-denial-in-identified-subsection", "warranted-subsection-holds-warranted-denials"),
+            d -> moveTo(d, "FX-D2", "b_4_warranted"), "belief-denial-in-identified-subsection", "warranted-subsection-holds-warranted-denials", "eid-prefix-is-the-context"),
         // references to the metadata, and links
         defect("the proponent refers to an element that the metadata does not have", false, true,
             d -> AknSupport.elements(d, "docProponent").get(0).setAttribute("refersTo", "#nobody"), "refers-to-resolves", "identification-author-is-the-proponent"),

@@ -74,9 +74,9 @@ class RoundtripScriptTest {
     String twoWarrants = "<p>Warranted by: existing law (Fixture Code section 1 (a placeholder)).</p>\n              <p>Warranted by: a nonfrivolous argument";
     Tool.Result merged = Tool.python(SCRIPT, original(dir), regenerated(dir, twoWarrants, "<p>Warranted by: existing law, and a nonfrivolous argument"));
     assertEquals(0, merged.exit(), "the two warrants of a contention in one sentence: " + merged.output());
-    Tool.Result noAnchors = Tool.python(SCRIPT, original(dir), regenerated(dir, "<p>Existing law: <ref href=\"https://example.invalid/fixture-v-fixture\">Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)</ref>.</p>", ""));
+    Tool.Result noAnchors = Tool.python(SCRIPT, original(dir), regenerated(dir, "<p>Existing law: <ref eId=\"part_b__sec_2__para_1__ref_1\" href=\"https://example.invalid/fixture-v-fixture\">Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)</ref>.</p>", ""));
     assertEquals(0, noAnchors.exit(), "the existing law an argument builds on is not a warrant: " + noAnchors.output());
-    Tool.Result reworded = Tool.python(SCRIPT, original(dir), regenerated(dir, "<heading>Claims, defenses, and other legal contentions</heading>", "<heading>Anything</heading>"));
+    Tool.Result reworded = Tool.python(SCRIPT, original(dir), regenerated(dir, "<heading eId=\"part_b__sec_2__heading\">Claims, defenses, and other legal contentions</heading>", "<heading eId=\"part_b__sec_2__heading\">Anything</heading>"));
     assertEquals(0, reworded.exit(), "the heading of a section is not content of a contention: " + reworded.output());
   }
 
@@ -97,19 +97,19 @@ class RoundtripScriptTest {
         new Difference("a class is changed", "class=\"factual-contention\"", "class=\"legal-contention\"", "rule11b3_para_1: class differs"),
         new Difference("a refersTo is changed", "refersTo=\"#new-law\"", "refersTo=\"#extension-of-law\"", "rule11b2_para_2: refersTo differs"),
         new Difference("a refersTo is lost", " refersTo=\"#new-law\"", "", "rule11b2_para_2: refersTo differs"),
-        new Difference("an evidence ref is lost", "<ref href=\"https://example.invalid/terms\">the fixture terms</ref>", "the fixture terms",
+        new Difference("an evidence ref is lost", "<ref eId=\"part_b__sec_3__subsec_1__para_1__ref_2\" href=\"https://example.invalid/terms\">the fixture terms</ref>", "the fixture terms",
             "rule11b3_para_1: evidence differs: hrefs of the original that the regenerated file lacks: ['https://example.invalid/terms']"),
-        new Difference("an evidence ref points elsewhere", "<ref href=\"evidence/fixture-findings.md\">the matter's findings 1 and 2</ref>",
-            "<ref href=\"evidence/other.md\">the matter's findings 1 and 2</ref>", "rule11b3_para_1: evidence differs"),
-        new Difference("the source of an anticipated contention is lost", "<ref href=\"evidence/fixture-findings.md\">position 6</ref>", "position 6", "rule11b3_para_2: evidence differs"),
-        new Difference("a heading is changed", "<heading>The fixture law is new.</heading>", "<heading>The fixture law is old.</heading>", "rule11b2_para_2: num/heading differs"),
-        new Difference("a number is changed", "<num>2.</num>\n            <heading>The fixture law is new.</heading>", "<num>7.</num>\n            <heading>The fixture law is new.</heading>",
+        new Difference("an evidence ref points elsewhere", "<ref eId=\"part_b__sec_3__subsec_1__para_1__ref_1\" href=\"evidence/fixture-findings.md\">the matter's findings 1 and 2</ref>",
+            "<ref eId=\"part_b__sec_3__subsec_1__para_1__ref_1\" href=\"evidence/other.md\">the matter's findings 1 and 2</ref>", "rule11b3_para_1: evidence differs"),
+        new Difference("the source of an anticipated contention is lost", "<ref eId=\"part_b__sec_3__subsec_2__para_2__ref_1\" href=\"evidence/fixture-findings.md\">position 6</ref>", "position 6", "rule11b3_para_2: evidence differs"),
+        new Difference("a heading is changed", "<heading eId=\"part_b__sec_2__para_2__heading\">The fixture law is new.</heading>", "<heading eId=\"part_b__sec_2__para_2__heading\">The fixture law is old.</heading>", "rule11b2_para_2: num/heading differs"),
+        new Difference("a number is changed", "<num>2.</num>\n            <heading eId=\"part_b__sec_2__para_2__heading\">The fixture law is new.</heading>", "<num>7.</num>\n            <heading eId=\"part_b__sec_2__para_2__heading\">The fixture law is new.</heading>",
             "rule11b2_para_2: num/heading differs"),
         new Difference("the purpose is changed", "arranged after Rule 11(b).", "arranged after Rule 12.", "(b)(1) paragraph 1: text differs"),
         new Difference("the statement of no denials is changed", "denies no factual contention of any party.", "denies every factual contention of every party.", "(b)(4) paragraph 1: text differs"),
-        new Difference("a paragraph of the original is not in the regenerated file", "eId=\"rule11b2_para_2\"", "eId=\"rule11b2_para_9\"", "rule11b2_para_2: MISSING"),
-        new Difference("a paragraph of the regenerated file is not in the original", "eId=\"rule11b2_para_2\"", "eId=\"rule11b2_para_9\"", "rule11b2_para_9: EXTRA"),
-        new Difference("the paragraph of no denials is replaced by a denial", "<paragraph eId=\"b_4_none\">", "<paragraph eId=\"b_4_none\" class=\"warranted-denial\">", "EXTRA"));
+        new Difference("a paragraph of the original is not in the regenerated file", "GUID=\"rule11b2_para_2\"", "GUID=\"rule11b2_para_9\"", "rule11b2_para_2: MISSING"),
+        new Difference("a paragraph of the regenerated file is not in the original", "GUID=\"rule11b2_para_2\"", "GUID=\"rule11b2_para_9\"", "rule11b2_para_9: EXTRA"),
+        new Difference("the paragraph of no denials is replaced by a denial", "<paragraph GUID=\"b_4_none\" eId=\"part_b__sec_4__para_1\">", "<paragraph GUID=\"b_4_none\" eId=\"part_b__sec_4__para_1\" class=\"warranted-denial\">", "EXTRA"));
   }
 
   @ParameterizedTest(name = "{0}")

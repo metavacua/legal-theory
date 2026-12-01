@@ -8,7 +8,8 @@ warrant ('Warranted by: ...') and for the existing law an argument builds on ('E
 support: ...', 'Specifically so identified: ...'). So the files are compared by content, not by layout.
 
 PAIRING. A paragraph of the original that has a @class (legal-contention, factual-contention, likely-evidentiary-support) is paired with the paragraph of
-the regenerated file that has the same @eId. A paragraph of the original with no @class (the purpose of (b)(1), the statement of no denials of (b)(4)) has
+the regenerated file that has the same id: the @eId of the original's paragraph, and the @GUID of the regenerated file's (its eId is made from the place of the
+paragraph by the Naming Convention, and the GUID is the id of the node that the database and the original know it by). A paragraph of the original with no @class (the purpose of (b)(1), the statement of no denials of (b)(4)) has
 an id that the typed model fixes (b_1_1, b_4_none), so it is paired by position: with the paragraph in the same ordinal place of the section that has the
 same num, '(b)(1)' or '(b)(4)'. A classed paragraph of the original that has no pair is MISSING; a paragraph of the regenerated file that is nobody's pair
 is EXTRA; both are differences.
@@ -89,7 +90,7 @@ class Paragraph:
     """What is compared of one paragraph of either file."""
 
     def __init__(self, par, original):
-        self.eid, self.cls, self.refers = par.get("eId"), par.get("class"), par.get("refersTo")
+        self.eid, self.cls, self.refers = identity(par, original), par.get("class"), par.get("refersTo")
         self.num, self.heading = child_text(par, "num"), child_text(par, "heading")
         ps = par.xpath("a:content/a:p", namespaces=NS)
         self.sentences = []
@@ -126,8 +127,13 @@ class Paragraph:
         return self.sentences[0] if self.sentences else ""
 
 
+def identity(paragraph, original):
+    """The id that a paragraph is known by: the eId of the original's, the GUID of the regenerated file's."""
+    return paragraph.get("eId") if original else paragraph.get("GUID")
+
+
 def classed(tree):
-    return {p.get("eId"): Paragraph(p, tree.original) for p in tree.paragraphs if p.get("class")}
+    return {identity(p, tree.original): Paragraph(p, tree.original) for p in tree.paragraphs if p.get("class")}
 
 
 class Tree:

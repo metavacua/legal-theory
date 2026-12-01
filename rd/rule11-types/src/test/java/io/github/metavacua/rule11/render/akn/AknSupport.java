@@ -112,14 +112,19 @@ final class AknSupport {
   }
 
   /** The element with the {@code eId}, which must be there exactly once. */
-  static Element byEId(Document document, String eId) {
+  static Element byEId(Document document, String eId) { return byAttribute(document, "eId", eId); }
+
+  /** The element that is the node with the id: the element whose {@code GUID}, the application's own identifier, is the id; it must be there exactly once. */
+  static Element byGuid(Document document, String id) { return byAttribute(document, "GUID", id); }
+
+  private static Element byAttribute(Document document, String attribute, String value) {
     List<Element> found = new ArrayList<>();
     NodeList all = document.getElementsByTagNameNS("*", "*");
     for (int i = 0; i < all.getLength(); i++) {
       Element e = (Element) all.item(i);
-      if (eId.equals(e.getAttribute("eId"))) found.add(e);
+      if (value.equals(e.getAttribute(attribute))) found.add(e);
     }
-    if (found.size() != 1) throw new IllegalStateException("expected exactly one element with the eId " + eId + ", found " + found.size());
+    if (found.size() != 1) throw new IllegalStateException("expected exactly one element with the " + attribute + " " + value + ", found " + found.size());
     return found.get(0);
   }
 
