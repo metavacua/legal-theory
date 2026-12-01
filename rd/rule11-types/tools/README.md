@@ -13,6 +13,7 @@ The checks are independent of the code that built the document: not the composer
 | `Schematron.java`, `schematron_check.py` | The two Schematron engines: `java tools/Schematron.java rules.sch document...` runs the ISO pipeline (`../spec/iso-schematron`, the reference XSLT 1.0 stylesheets, unchanged) on the JDK's own XSLT processor; `python3 -I tools/schematron_check.py rules.sch document...` runs the same stylesheets on libxslt through lxml. Same arguments, same output (`path: PASS`, or `path: FAIL (n failed assert(s))` and a line `  - [id] message (at place)` for each), exit status 0, 1 (a document fails) or 2 (cannot run). Two independent XSLT engines, one skeleton: what is independent is the engine, not the Schematron compiler. |
 | `structure_check.py` | **Oracle 2, what XPath 1.0 cannot say**, in Python with lxml: the rule's words against the rule's text, the forms of the origins and the numerals, the digest that a signature binds, the Markdown rendition. Also runs the other oracles (`--all`). |
 | `mutate.py` | The mutation harness: declared mutations, valid changes and generic mutants (below); writes `target/mutation-report.txt`. |
+| `akn_vs_xhtml.py`, `roundtrip.py`, `resolve_refs.py`, `ValidateXsd.java` | The checks of the Akoma Ntoso, a second rendering of the same paper (see "The Akoma Ntoso", below). |
 | `check_outline.py` | Checks that every phrase of `spec/rule11-outline.tsv` is verbatim, in order, in `sources/frcp11.txt`. |
 | `jing_check.sh` | Part of the build: jing, the reference implementation of RELAX NG, which is not libxml2 (`run.sh` step 5a, `StandardsValidatorsTest`). It downloads a pinned, checksummed jar into `lib/`. |
 | `vnu_check.sh` | Optional (`RULE11_OPTIONAL=1`, or `-Drule11.optional=true`): the W3C Nu HTML Checker. It downloads a pinned, checksummed jar into `lib/`. |
@@ -118,6 +119,24 @@ or an evidence description in the database is altered after the document was wri
 It needs a database, which the controls do not have, so the mutation harness does not run it: the hook is in `mutate.py` (read its docstring and `DEFERRED`): add the oracle to
 `ORACLES` in `structure_check.py`, give it a `run` like the others, and move the deferred mutations (changes of the record that no structural oracle can see) into the declared
 mutations, with the oracle `db` among those that must reject them.
+
+## The Akoma Ntoso
+
+The Akoma Ntoso that `app.Main` writes is the same typed document as the XHTML, in a second format (`../spec/akn-format.md` is its contract). `run.sh` step 5d checks the paper, its two selections and the
+six controls (`generated/fixtures/*.akn.xml`, written by `AknOutputTest` beside the XHTML and Markdown that `FixtureDocumentsTest` writes) with programs that do not use the code that wrote them, and prints
+what each says in full:
+
+* **The OASIS schema** (`akomantoso30.xsd`, in `lib/akn/`, which is fetched and not committed), by `xmllint` (libxml2) and by `java ValidateXsd.java schema.xsd document...` (the JDK's validator; status 1 if a document is invalid).
+* **`../spec/rule11-akn.sch`**, the rules that the schema cannot state, on the two XSLT engines of the XHTML's Schematron (`Schematron.java` and `schematron_check.py`): the eIds by the Naming Convention, the identification
+  (the IRIs of the Work, the Expression and the Manifestation, each derived from the elements that the convention says it must correspond to), the structure of (a), in the conclusions, and (b), in the main body, and the state of the
+  paper in the markup (a `docStatus`, and a `signature` for each signer of a signed paper).
+* **`akn_vs_xhtml.py`**, the words: for each Akoma Ntoso document it reads the XHTML beside it and requires the same nodes, nesting, headings and numerals, sentences, links, title, identity and state. The Akoma Ntoso is plain text and
+  its own checks do not know the rule's words; the XHTML's are spans that the oracles above check against the rule's text, so what is the same in both is checked. Its tests (`AknXhtmlCrossCheckTest`) change one thing in the Akoma Ntoso at a
+  time (a heading, a numeral, a label of a sentence, the contact line, a class, an id, a link, the state, the date) and require each to be found with the node and the aspect.
+* **`resolve_refs.py`**: every relative `ref/@href` and the `TLCReference/@href` of the metadata names a file that exists, from the directory of the file that holds it.
+* **`roundtrip.py`**: what the repository's original certification says of each contention is what the regenerated file says (text, heading, number, the content words of the warrant, the links of the evidence), and every other difference is in
+  `../spec/roundtrip-expected.tsv`. After a change of the paper that changes what it says (the wording of the evidence, the labels of the identity), read the differences that the run prints as NEW and GONE, and, if they are right, write the table
+  again: `python3 -I tools/roundtrip.py --write-expected spec/roundtrip-expected.tsv <original> generated/certification.akn.xml`; the diff of the table is the statement of what changed.
 
 ## Running it all
 

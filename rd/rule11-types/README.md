@@ -14,10 +14,10 @@ It does not judge a paper, score it, or predict how any body would decide. It ho
 | `generated/certification.md` | The repository's Rule 11(b) certification, read from the database and written by the typed objects: identity, subdivision (a) (unsigned), then (b)(1) to (b)(4). Also `.xhtml` and `.akn.xml`. |
 | `generated/certification-on-the-record.*`, `generated/certification-on-the-restraint-and-disclosure.*` | The same paper restricted to the factual contentions of a topic and the legal contentions that rely on them: essays on demand. |
 | `generated/fixtures/` | Six control papers with placeholder data, unsigned and signed, in Markdown, XHTML and Akoma Ntoso, to show the two states and every kind of part. |
-| `generated/checks.txt` | The output of every independent check of what was written. |
+| `generated/checks.txt` | The output of every independent check of what was written, complete: nothing is cut to its first or its last line. |
 | `mapping.md` | The enumerated mapping of Rule 11 to Java interfaces, classes, records, enums and constants, generated from the annotations of the compiled classes. |
 | `DESIGN.md` | What was wrong the first two times, what was measured, the rule for code, the design. |
-| `spec/` | The rule's outline (`rule11-outline.tsv`, every phrase verbatim), the formats of the XHTML and the Akoma Ntoso, the RELAX NG grammar generated from the types, the Schematron rules. |
+| `spec/` | The rule's outline (`rule11-outline.tsv`, every phrase verbatim), the formats of the XHTML and the Akoma Ntoso, the RELAX NG grammar generated from the types, the Schematron rules, and the table of what the regenerated Akoma Ntoso is known not to say as the original certification says it (`roundtrip-expected.tsv`). |
 | `sql/schema.sql` | The same structure as relational constraints, triggers and violation views. |
 
 ## How it works
@@ -73,8 +73,10 @@ The tests that run `python3`, `xmllint` or jing fail, with a message that names 
   rule, that every span says where its text came from, and that the SHA-256 that a signature binds can be recomputed from the XHTML; and a cross-check against the database. A mutation harness makes defects in the controls: each of the
   declared defects must be rejected by the oracles that it names, and for the reason that it names; each of six valid changes must be accepted; and each of about six thousand generic mutants (every element deleted, swapped, renamed and given an
   attribute that the format does not have; every attribute deleted and changed; every text changed and emptied) must be rejected by some oracle, or be a change that no oracle that reads the structure could see.
-* **Akoma Ntoso against the OASIS schema in two implementations** (the JDK and libxml2), the Schematron rules that the schema cannot state (on two XSLT engines, below), that every reference resolves, and that what the repository's original certification
-  says is what the regenerated file says.
+* **Akoma Ntoso**, which is the same paper in a second format and has plain text where the XHTML has spans of the rule's words: the OASIS schema in two implementations (the JDK and libxml2); the Schematron rules that the schema cannot state (on two XSLT engines,
+  below), which state the eIds by the Naming Convention, the identification, the state of the paper in the markup (`docStatus`, `signature`) and the structure of (a) and (b); **the words, by comparison with the XHTML** beside it (`tools/akn_vs_xhtml.py`): every node, heading,
+  numeral, sentence and link of the Akoma Ntoso is the one the XHTML has, so that what the oracles of the rule have checked in the XHTML is checked in the Akoma Ntoso (a heading changed to another, a numeral to another, a label of a sentence, the contact line,
+  the digest are each found); that every relative reference resolves, from the directory of the file; and that what the repository's original certification says is what the regenerated file says, as far as it is compared (below).
 * **Schematron on two XSLT engines.** ISO Schematron is a pipeline of XSLT 1.0 stylesheets, and the JDK has an XSLT 1.0 processor: `tools/Schematron.java` runs the pipeline (the reference implementation, vendored unchanged in
   `spec/iso-schematron/` and used as data) on the JDK's own XSLTC, and `tools/schematron_check.py` runs the same stylesheets on libxslt through lxml. They are independent XSLT engines; they are not independent Schematron compilers,
   since both run one skeleton. A test requires them to print the same thing for every control document, every declared mutation of the harness, a sample of its generic mutants, and every defect of the Akoma Ntoso that the tests make.
@@ -93,4 +95,10 @@ is for a reader. The mode of a nonfrivolous argument is typed, but the document 
   Its values (twenty-one days, "primarily", five excluded categories) are not read from the statute, whose text is not in this repository, and no claim is made that they are right; the regime that both Rule 11 and section 128.7
   bind, which is there to show that several regimes may bind one paper, inherits that.
 * libxml2's own Schematron (`xmllint --schematron`) cannot compile these rules (it has no `let`, and takes no predicate or axis in a context), so the two Schematron engines are the JDK's XSLT processor and libxslt, both running the one ISO skeleton.
-* Several items of evidence are not held in this repository (session-archive snapshots, web pages); the record says so. Inline links inside a contention's text are not carried into the Akoma Ntoso (the text is).
+* Several items of evidence are not held in this repository (session-archive snapshots, web pages); the record says so.
+* The regenerated paper does not say everything that the original certification says as the original says it, and `tools/roundtrip.py` states exactly what it does not. It requires the text of every contention, its heading and number, the content words of its warrant and the links of
+  its evidence to be the original's, and the title of the paper; and it compares the rest against a table, `spec/roundtrip-expected.tsv`, which lists each difference that is known: the wording of the evidence (the original says "Source: ...", and the paper says what the rule says, "Evidentiary
+  support: ...", with the descriptions that `tools/lift.py` gives), the queries that derive the figures of three contentions, the links inside the text of a contention (the text is carried, the link is not), the numbers of the paragraphs of (b)(1) and (b)(4), the headings of the sections (the
+  paper has the rule's words), the category and the court (which the original does not state), the full stop that ends the sentence of the proponent and of the date, and the parts and subsections that the typed document has and the original has not. A difference that is not in the table
+  fails the run, and so does a row of the table that is no longer a difference.
+* The date of the signature, in the Akoma Ntoso of a signed paper, is text: the signed sentence holds it as text (the sentence of the paper's own date holds it as a date), so there is no `date` element for it (`spec/akn-format.md`).

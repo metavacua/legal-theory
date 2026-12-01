@@ -40,6 +40,16 @@ class RoundtripScriptTest {
     }
   }
 
+  /** The table of what the hand-made pair is expected to differ in, written to the directory of the original. */
+  private static Path table(Path dir) throws IOException {
+    return Files.writeString(dir.resolve("expected.tsv"), resource("roundtrip-expected.tsv"));
+  }
+
+  /** The script on the pair, against the table of what is expected to differ. */
+  private static Tool.Result run(Path original, Path regenerated) throws IOException {
+    return Tool.python(SCRIPT, "--expected", table(original.getParent()), original, regenerated);
+  }
+
   /** The original certification of the hand-made pair, written to {@code dir}. */
   private static Path original(Path dir) throws IOException {
     return Files.writeString(dir.resolve("original.akn.xml"), resource("roundtrip-original.akn.xml"));
@@ -57,10 +67,11 @@ class RoundtripScriptTest {
   @Test
   void theHandMadePairHasNoDifference(@TempDir Path dir) throws IOException {
     Path regenerated = Files.writeString(dir.resolve("regenerated.akn.xml"), resource("roundtrip-regenerated.akn.xml"));
-    Tool.Result result = Tool.python(SCRIPT, original(dir), regenerated);
+    Tool.Result result = run(original(dir), regenerated);
     assertEquals(0, result.exit(), result.output());
     assertEquals("paragraphs compared: 6 | differences: 0", result.lastLine());
-    assertTrue(result.output().contains("not carried (not differences): 1 refs inside contention texts, 1 sql blocks"), result.output());
+    assertTrue(result.output().contains("expected to differ ("), result.output());
+    assertTrue(result.output().contains("derivation 1, docDate 1, docProponent 1, docType 1, evidence 2, heading 3, inline ref 1,"), "what is expected not to be the same is said: " + result.output());
   }
 
   /** The layout of the repository: the original certification is in the matter's directory, and the file that the renderer writes is in another directory, with its links relative to it. */
@@ -70,7 +81,7 @@ class RoundtripScriptTest {
     Path generated = Files.createDirectories(repository.resolve("rd/rule11-types/generated"));
     AknRenderer renderer = new AknRenderer(AknSupport.metaXml(), new AknOptions(Optional.of(new MetaReference("proponent")), new FileRelativeLinks(repository, matter, generated)));
     Path regenerated = Files.writeString(generated.resolve("rendered.akn.xml"), renderer.render(new Rule11Composer().compose(AknPapers.certificationShape())));
-    Tool.Result result = Tool.python(SCRIPT, original(matter), regenerated);
+    Tool.Result result = run(original(matter), regenerated);
     assertEquals(0, result.exit(), result.output());
     assertEquals("paragraphs compared: 6 | differences: 0", result.lastLine());
     assertTrue(Files.readString(regenerated).contains("href=\"../../../" + AknSupport.MATTER_DIRECTORY + "evidence/fixture-findings.md\""), "the regenerated file spells the link as its directory needs it");
@@ -82,10 +93,10 @@ class RoundtripScriptTest {
     Path sub = Files.createDirectories(dir.resolve("sub"));
     String xml = resource("roundtrip-regenerated.akn.xml");
     Path samefile = Files.writeString(sub.resolve("regenerated.akn.xml"), xml.replace("href=\"evidence/fixture-findings.md\"", "href=\"../evidence/fixture-findings.md\""));
-    Tool.Result same = Tool.python(SCRIPT, original, samefile);
+    Tool.Result same = run(original, samefile);
     assertEquals(0, same.exit(), "the original's evidence/fixture-findings.md, and ../evidence/fixture-findings.md from the directory below it, are one file: " + same.output());
     Path other = Files.writeString(sub.resolve("other.akn.xml"), xml);
-    Tool.Result different = Tool.python(SCRIPT, original, other);
+    Tool.Result different = run(original, other);
     assertEquals(1, different.exit(), "the same spelling from the directory below names another file: " + different.output());
     assertTrue(different.output().contains("evidence differs: hrefs of the original that the regenerated file lacks: ['evidence/fixture-findings.md']"), different.output());
   }
@@ -93,12 +104,93 @@ class RoundtripScriptTest {
   @Test
   void aChangeOfLayoutOnlyIsNotADifference(@TempDir Path dir) throws IOException {
     String twoWarrants = "<p>Warranted by: existing law (Fixture Code section 1 (a placeholder)).</p>\n              <p>Warranted by: a nonfrivolous argument";
-    Tool.Result merged = Tool.python(SCRIPT, original(dir), regenerated(dir, twoWarrants, "<p>Warranted by: existing law, and a nonfrivolous argument"));
+    Tool.Result merged = run(original(dir), regenerated(dir, twoWarrants, "<p>Warranted by: existing law, and a nonfrivolous argument"));
     assertEquals(0, merged.exit(), "the two warrants of a contention in one sentence: " + merged.output());
-    Tool.Result noAnchors = Tool.python(SCRIPT, original(dir), regenerated(dir, "<p>Existing law: <ref eId=\"part_b__sec_2__para_1__ref_1\" href=\"https://example.invalid/fixture-v-fixture\">Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)</ref>.</p>", ""));
+    Tool.Result noAnchors = run(original(dir), regenerated(dir, "<p>Existing law: <ref eId=\"part_b__sec_2__para_1__ref_1\" href=\"https://example.invalid/fixture-v-fixture\">Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)</ref>.</p>", ""));
     assertEquals(0, noAnchors.exit(), "the existing law an argument builds on is not a warrant: " + noAnchors.output());
-    Tool.Result reworded = Tool.python(SCRIPT, original(dir), regenerated(dir, "<heading eId=\"part_b__sec_2__heading\">Claims, defenses, and other legal contentions</heading>", "<heading eId=\"part_b__sec_2__heading\">Anything</heading>"));
-    assertEquals(0, reworded.exit(), "the heading of a section is not content of a contention: " + reworded.output());
+  }
+
+  @Test
+  void aHeadingOfASectionThatIsAnotherIsNotAChangeOfLayoutAndIsNew(@TempDir Path dir) throws IOException {
+    Tool.Result reworded = run(original(dir), regenerated(dir, "<heading eId=\"part_b__sec_2__heading\">Claims, defenses, and other legal contentions</heading>", "<heading eId=\"part_b__sec_2__heading\">Anything</heading>"));
+    assertEquals(1, reworded.exit(), reworded.output());
+    assertTrue(reworded.output().contains("NEW: (b)(2): heading: the original has 'Legal contentions: warranted by existing law"), reworded.output());
+    assertTrue(reworded.output().contains("the regenerated file has 'Anything'"), reworded.output());
+    assertTrue(reworded.output().contains("GONE: (b)(2): heading is no longer a difference"), reworded.output());
+  }
+
+  // ------------------------------------------------------------------------------------------------ what is expected to differ
+
+  @Test
+  void withNoTableEveryKindOfDifferenceThatIsExpectedIsNew(@TempDir Path dir) throws IOException {
+    Path regenerated = Files.writeString(dir.resolve("regenerated.akn.xml"), resource("roundtrip-regenerated.akn.xml"));
+    Tool.Result result = Tool.python(SCRIPT, original(dir), regenerated);
+    assertEquals(1, result.exit(), result.output());
+    assertTrue(result.lastLine().equals("paragraphs compared: 6 | differences: 18"), result.lastLine());
+    for (String aspect : List.of("evidence", "derivation", "inline ref", "paragraph number", "heading", "docType", "courtType", "docProponent", "docDate", "only in the regenerated file")) {
+      assertTrue(result.output().contains(": " + aspect + ": the original has "), aspect + " is a difference that is found: " + result.output());
+    }
+  }
+
+  @Test
+  void aDifferenceThatIsNotInTheTableIsNewAndFailsTheRun(@TempDir Path dir) throws IOException {
+    Tool.Result evidence = run(original(dir), regenerated(dir, "Evidentiary support: <ref", "Evidence: <ref"));
+    assertEquals(1, evidence.exit(), evidence.output());
+    assertTrue(evidence.output().contains("NEW: rule11b3_para_1: evidence: the original has 'Source: findings 1 and 2; the fixture terms.', the regenerated file has \"Evidence: the matter's findings 1 and 2; the fixture terms.\""), evidence.output());
+    assertTrue(evidence.output().contains("GONE: rule11b3_para_1: evidence"), "the row that no longer matches is gone: " + evidence.output());
+    assertEquals("paragraphs compared: 6 | differences: 2", evidence.lastLine());
+  }
+
+  @Test
+  void aDifferenceInThePrefaceThatTheTableDoesNotHaveIsNewAndTheTitleMustBeTheSame(@TempDir Path dir) throws IOException {
+    Tool.Result proponent = run(original(dir), regenerated(dir, "A. Fixture, unrepresented party (a placeholder)</docProponent>", "Somebody Else</docProponent>"));
+    assertEquals(1, proponent.exit(), proponent.output());
+    assertTrue(proponent.output().contains("NEW: preface: docProponent: the original has 'A. Fixture, unrepresented party (a placeholder)', the regenerated file has 'Somebody Else.'"), proponent.output());
+    Tool.Result title = run(original(dir), regenerated(dir, "A fixture certification under Rule 11(b)</docTitle>", "Another certification</docTitle>"));
+    assertEquals(1, title.exit(), title.output());
+    assertTrue(title.output().contains("preface: title differs: the original has 'A fixture certification under Rule 11(b)', the regenerated file has 'Another certification'"), title.output());
+  }
+
+  @Test
+  void aQueryOfTheOriginalThatTheRegeneratedParagraphSaysVerbatimIsNoLongerADifferenceAndItsRowIsGone(@TempDir Path dir) throws IOException {
+    Tool.Result result = run(original(dir), regenerated(dir, "<p>Evidentiary support: <ref", "<p>Query: SELECT 1;</p><p>Evidentiary support: <ref"));
+    assertEquals(1, result.exit(), result.output());
+    assertTrue(result.output().contains("GONE: rule11b3_para_1: derivation is no longer a difference"), result.output());
+    assertTrue(result.output().contains("NEW: rule11b3_para_1: evidence: the original has 'Source: findings 1 and 2; the fixture terms.', the regenerated file has \"Query: SELECT 1; Evidentiary support:"), result.output());
+    assertEquals("paragraphs compared: 6 | differences: 3", result.lastLine(), "the derivation is not a difference, and the evidence text, which now has the query, is not what the table has");
+  }
+
+  @Test
+  void aRowOfTheTableThatIsNotADifferenceIsGoneAndFailsTheRun(@TempDir Path dir) throws IOException {
+    Path original = original(dir);
+    Path regenerated = Files.writeString(dir.resolve("regenerated.akn.xml"), resource("roundtrip-regenerated.akn.xml"));
+    Path table = Files.writeString(dir.resolve("with-a-row-more.tsv"), resource("roundtrip-expected.tsv") + "rule11b2_para_1\tevidence\ta\tb\n");
+    Tool.Result result = Tool.python(SCRIPT, "--expected", table, original, regenerated);
+    assertEquals(1, result.exit(), result.output());
+    assertTrue(result.output().contains("GONE: rule11b2_para_1: evidence is no longer a difference (the original has 'a', the regenerated file had 'b')"), result.output());
+  }
+
+  @Test
+  void theTableIsWrittenFromWhatIsFoundAndThenAcceptsIt(@TempDir Path dir) throws IOException {
+    Path original = original(dir);
+    Path regenerated = Files.writeString(dir.resolve("regenerated.akn.xml"), resource("roundtrip-regenerated.akn.xml"));
+    Path written = dir.resolve("written.tsv");
+    Tool.Result write = Tool.python(SCRIPT, "--write-expected", written, original, regenerated);
+    assertEquals(0, write.exit(), write.output());
+    assertTrue(write.output().contains("expected differences written: 18 rows to " + written), write.output());
+    assertEquals(resource("roundtrip-expected.tsv").lines().filter(l -> !l.startsWith("#")).sorted().toList(), Files.readAllLines(written).stream().filter(l -> !l.startsWith("#")).sorted().toList());
+    Tool.Result read = Tool.python(SCRIPT, "--expected", written, original, regenerated);
+    assertEquals(0, read.exit(), read.output());
+    assertEquals("paragraphs compared: 6 | differences: 0", read.lastLine());
+  }
+
+  @Test
+  void aTableThatCannotBeReadAndBothOptionsAtOnceAreExitStatus2(@TempDir Path dir) throws IOException {
+    Path original = original(dir);
+    Path regenerated = Files.writeString(dir.resolve("regenerated.akn.xml"), resource("roundtrip-regenerated.akn.xml"));
+    assertEquals(2, Tool.python(SCRIPT, "--expected", dir.resolve("absent.tsv"), original, regenerated).exit());
+    assertEquals(2, Tool.python(SCRIPT, "--expected", Files.writeString(dir.resolve("bad.tsv"), "a\tb\n"), original, regenerated).exit());
+    assertEquals(2, Tool.python(SCRIPT, "--expected", table(dir), "--write-expected", dir.resolve("x.tsv"), original, regenerated).exit());
   }
 
   // ------------------------------------------------------------------------------------------------ the differences
@@ -136,7 +228,7 @@ class RoundtripScriptTest {
   @ParameterizedTest(name = "{0}")
   @MethodSource("differences")
   void aDifferenceInContentIsReportedWithTheParagraphAndTheAspect(Difference difference, @TempDir Path dir) throws IOException {
-    Tool.Result result = Tool.python(SCRIPT, original(dir), regenerated(dir, difference.from, difference.to));
+    Tool.Result result = run(original(dir), regenerated(dir, difference.from, difference.to));
     assertEquals(1, result.exit(), result.output());
     assertTrue(result.output().contains(difference.reported), "expected '" + difference.reported + "' in:\n" + result.output());
     assertTrue(result.lastLine().startsWith("paragraphs compared: ") && !result.lastLine().endsWith("differences: 0"), result.lastLine());
@@ -147,7 +239,7 @@ class RoundtripScriptTest {
     Path regenerated = Files.writeString(dir.resolve("regenerated.akn.xml"), resource("roundtrip-regenerated.akn.xml"));
     Path original = Files.writeString(dir.resolve("original.akn.xml"),
         resource("roundtrip-original.akn.xml").replace("Warrant: a nonfrivolous argument for establishing new law.", "Warrant: a nonfrivolous argument for establishing old law."));
-    Tool.Result result = Tool.python(SCRIPT, original, regenerated);
+    Tool.Result result = run(original, regenerated);
     assertEquals(1, result.exit(), result.output());
     assertTrue(result.output().contains("rule11b2_para_2: warrant differs: words only in the original: ['old']; words only in the regenerated file: ['new']"), result.output());
   }

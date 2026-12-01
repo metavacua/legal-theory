@@ -84,9 +84,14 @@ final class AknSupport {
     return new AknOptions(Optional.of(new MetaReference("proponent")), links());
   }
 
-  /** The renderer that the tests use: the fixtures' metadata, their proponent, and links relative to the matter's directory. */
+  /** The renderer that the tests use: the fixtures' metadata, their proponent, and the links of a file in {@link #GENERATED}. */
   static AknRenderer renderer() {
     return new AknRenderer(metaXml(), options());
+  }
+
+  /** The renderer for the file that will be in the directory: the fixtures' metadata, their proponent, and links that are relative to that directory. */
+  static AknRenderer renderer(Path directory) {
+    return new AknRenderer(metaXml(), new AknOptions(Optional.of(new MetaReference("proponent")), new FileRelativeLinks(ROOT, ROOT.resolve(MATTER_DIRECTORY), directory)));
   }
 
   /** The XML as a namespace-aware DOM; an error in the XML fails the test. */

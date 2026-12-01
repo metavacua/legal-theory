@@ -27,7 +27,7 @@ class AknOutputTest {
   void writesTheControlDocumentsAsAkomaNtosoForTheChecksOfRunSh() throws IOException {
     Path dir = Path.of("target", "fixture-documents-akn");
     Files.createDirectories(dir);
-    AknRenderer akn = AknSupport.renderer();
+    AknRenderer akn = AknSupport.renderer(AknSupport.GENERATED.resolve("fixtures"));   // where run.sh puts them: their links are relative to that directory
     ControlDocuments controls = new ControlDocuments();
     for (ControlDocuments.Control control : controls.all()) Files.writeString(dir.resolve(control.name() + ".akn.xml"), akn.render(control.document()));
     try (var files = Files.list(dir)) {
