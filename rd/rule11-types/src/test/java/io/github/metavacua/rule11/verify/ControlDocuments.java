@@ -88,7 +88,7 @@ public final class ControlDocuments {
         Statement.of("The fixture contention is warranted by a statute that exists only to be typed."), List.of(new ExistingLaw(List.of(Fixtures.STATUTE))));
     Body body = new Body(new PurposeStatement(Statement.of("This paper is a test fixture.")), List.of(only), List.of(),
         new Denials.NoneStated(Statement.of("This paper denies no factual contention.")), List.of(), new NotRequired());
-    Header header = new Header(new PaperId("FX2"), PaperCategory.WRITTEN_MOTION, Statement.of("A fixture motion that denies nothing"), new Court("The fixture court (a placeholder)"),
+    Header header = new Header(new PaperId("FX2"), PaperCategory.WRITTEN_MOTION, Statement.of("A fixture motion that denies nothing"), Optional.of(new Court("The fixture court (a placeholder)")),
         Statement.of("Example v. Example (a placeholder)"), Statement.of("An unrepresented fixture (a placeholder)"), LocalDate.of(2000, 1, 1));
     return UnsignedPaper.draft(new Frcp11(), header, body);
   }

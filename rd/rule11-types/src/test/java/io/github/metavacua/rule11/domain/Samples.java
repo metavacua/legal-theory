@@ -93,7 +93,7 @@ public final class Samples {
   public static SupportsLink link(String legalId, String factId) { return new SupportsLink(new ContentionId(legalId), new FactId(factId), LinkBasis.AUTHOR_STATED); }
 
   public static Header header(String paperId, PaperCategory category) {
-    return new Header(new PaperId(paperId), category, s("A title for " + paperId + " (a placeholder)"), new Court("A placeholder court"),
+    return new Header(new PaperId(paperId), category, s("A title for " + paperId + " (a placeholder)"), Optional.of(new Court("A placeholder court")),
         s("A matter for " + paperId + " (a placeholder)"), s("A. Proponent (a placeholder)"), LocalDate.of(2000, 1, 1));
   }
 

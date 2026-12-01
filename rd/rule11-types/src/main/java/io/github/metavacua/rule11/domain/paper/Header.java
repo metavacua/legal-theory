@@ -5,14 +5,18 @@ import static io.github.metavacua.rule11.rule.ProvisionId.B_LEAD_PRESENTING;
 
 import java.time.LocalDate;
 import java.util.Objects;
+import java.util.Optional;
 
 import io.github.metavacua.rule11.domain.regime.PaperCategory;
 import io.github.metavacua.rule11.rule.Provision;
 import io.github.metavacua.rule11.shared.Statement;
 
-/** What identifies a paper: its category, its title, the court it is presented to, the matter, who presents it, and when. */
+/**
+ * What identifies a paper: its category, its title, the court it is presented to if it names one, the matter, who presents it, and when. A paper that has not been
+ * presented to a court, or is for another body, names none, and says nothing about it.
+ */
 @Provision({A_S1_PAPER, B_LEAD_PRESENTING})
-public record Header(PaperId id, PaperCategory category, Statement title, Court court, Statement matter, Statement proponent, LocalDate date) {
+public record Header(PaperId id, PaperCategory category, Statement title, Optional<Court> court, Statement matter, Statement proponent, LocalDate date) {
 
   public Header {
     Objects.requireNonNull(id, "id");

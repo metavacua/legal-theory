@@ -54,21 +54,24 @@ class ComposerAlternativesTest {
   // ------------------------------------------------------------------------------------------------ the identity
 
   @Test
-  void theIdentityHasTheTitleAsItsHeadingAndFiveSentencesInTheRulesOrder() {
+  void theIdentityHasTheTitleAsItsHeadingAndTheSentencesOfWhatThePaperIsTheCourtItIsPresentedToWhoPresentsItWhenAndInWhatMatter() {
     Document<UnsignedPart> d = composer.compose(Fixtures.everyKind());
     assertEquals("identity", d.identity().id());
     assertEquals("A fixture answer in a matter that does not exist", d.identity().heading().orElseThrow().text());
-    assertEquals(List.of("Pleading.", "The court: The fixture court (a placeholder).", "A. Fixture, attorney of record (a placeholder).", "1 January 2000.", "Example v. Example (a placeholder)."),
+    assertEquals(List.of("The paper: pleading.", "The court: The fixture court (a placeholder).", "A. Fixture, attorney of record (a placeholder).", "1 January 2000.", "Example v. Example (a placeholder)."),
         texts(d.identity().paragraph()));
+    assertEquals(List.of("The paper: other paper.", "An unrepresented fixture (a placeholder).", "1 January 2000.", "Example v. Example (a placeholder)."), texts(composer.compose(Fixtures.smallest()).identity().paragraph()),
+        "a paper that names no court has no sentence about one: nothing is said in its place");
+    assertEquals(Optional.empty(), composer.compose(Fixtures.smallest()).identity().paragraph().court());
   }
 
   @TestFactory
   Stream<DynamicTest> theCategorySentenceNamesEachCategoryThatRule11aGoverns() {
     return Stream.of(PaperCategory.PLEADING, PaperCategory.WRITTEN_MOTION, PaperCategory.OTHER_PAPER).map(c -> dynamicTest(c.name(), () -> {
       String expected = switch (c) {
-        case PLEADING -> "Pleading.";
-        case WRITTEN_MOTION -> "Written motion.";
-        case OTHER_PAPER -> "Other paper.";
+        case PLEADING -> "The paper: pleading.";
+        case WRITTEN_MOTION -> "The paper: written motion.";
+        case OTHER_PAPER -> "The paper: other paper.";
         case DISCLOSURE, DISCOVERY_REQUEST, DISCOVERY_RESPONSE, DISCOVERY_OBJECTION, DISCOVERY_MOTION -> throw new AssertionError(c + " is outside Rule 11");
       };
       assertEquals(expected, composer.compose(Samples.paperOf(new Frcp11(), c, Samples.emptyBody())).identity().paragraph().category().text());
@@ -433,6 +436,6 @@ class ComposerAlternativesTest {
     var d = composer.compose(Fixtures.everyKind());
     assertEquals(List.of("This paper is a test fixture. It makes no representation about any real matter."), texts(d.representations().purpose().paragraph()));
     assertEquals("b_1_1", d.representations().purpose().paragraph().id());
-    assertEquals("(b)(1) Improper purpose", d.representations().purpose().heading().orElseThrow().text());
+    assertEquals("(b)(1) Not being presented for any improper purpose", d.representations().purpose().heading().orElseThrow().text());
   }
 }

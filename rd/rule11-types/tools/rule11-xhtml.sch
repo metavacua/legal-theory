@@ -227,7 +227,7 @@
   <sch:pattern id="pattern-sentence-models">
     <!-- The sentences that each kind of paragraph holds, in the order that the rule gives -->
     <sch:rule context="h:section[@data-type='IdentityParagraph']">
-      <sch:assert id="sentences-of-IdentityParagraph" role="order" test="count(h:p)=5 and h:p[1]/@data-type='CategorySentence' and h:p[2]/@data-type='CourtSentence' and h:p[3]/@data-type='ProponentSentence' and h:p[4]/@data-type='DateSentence' and h:p[5]/@data-type='MatterSentence'">Rule 11(b) [b.lead.presenting]: the identity holds the sentences that say what the paper is, to what court it is presented, by whom, when, and in what matter</sch:assert>
+      <sch:assert id="sentences-of-IdentityParagraph" role="order" test="(count(h:p)=5 and h:p[1]/@data-type='CategorySentence' and h:p[2]/@data-type='CourtSentence' and h:p[3]/@data-type='ProponentSentence' and h:p[4]/@data-type='DateSentence' and h:p[5]/@data-type='MatterSentence') or (count(h:p)=4 and h:p[1]/@data-type='CategorySentence' and h:p[2]/@data-type='ProponentSentence' and h:p[3]/@data-type='DateSentence' and h:p[4]/@data-type='MatterSentence')">Rule 11(b) [b.lead.presenting]: the identity holds the sentences that say what the paper is, to what court it is presented if it names one, by whom, when, and in what matter</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-type='UnsignedParagraph']">
       <sch:assert id="sentences-of-UnsignedParagraph" role="order" test="count(h:p)=2 and h:p[1]/@data-type='UnsignedSentence' and h:p[2]/@data-type='EmptyContactSentence'">Rule 11(a) [a.s4.unsigned]: the paragraph of an unsigned paper holds the sentence that says so, and the empty slot for the signer's address, e-mail address and telephone number</sch:assert>
@@ -309,7 +309,7 @@
       <sch:assert id="caption-b" role="heading" test="string(h:h2)='(b) Representations to the Court'">Rule 11(b) [b.caption]: the heading of subdivision (b) is '(b) Representations to the Court'</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-id='b_1']">
-      <sch:assert id="caption-b1" role="heading" test="string(h:h3)='(b)(1) Improper purpose'">Rule 11(b)(1) [b.1.purpose]: the heading of paragraph (1) is '(b)(1) Improper purpose'</sch:assert>
+      <sch:assert id="caption-b1" role="heading" test="string(h:h3)='(b)(1) Not being presented for any improper purpose'">Rule 11(b)(1) [b.1.purpose]: the heading of paragraph (1) is the rule's own words, '(b)(1) Not being presented for any improper purpose'</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-id='b_2']">
       <sch:assert id="caption-b2" role="heading" test="string(h:h3)='(b)(2) Claims, defenses, and other legal contentions'">Rule 11(b)(2) [b.2.contentions]: the heading of paragraph (2) is '(b)(2) Claims, defenses, and other legal contentions'</sch:assert>
@@ -358,8 +358,9 @@
   <sch:pattern id="pattern-a-identity">
     <!-- Rule 11(a) and (b): the paper says what it is (a pleading, written motion, or other paper) and to what court it is presented -->
     <sch:rule context="h:section[@data-type='IdentityParagraph']">
-      <sch:assert id="a-category" role="order" test="h:p[1]='Pleading.' or h:p[1]='Written motion.' or h:p[1]='Other paper.'">Rule 11(a) [a.s1.paper]: the paper is a pleading, a written motion, or another paper, and its first sentence says which</sch:assert>
-      <sch:assert id="a-court" role="order" test="h:p[2]/h:span[1][h:span[1][@class='rule'][.='The court']][substring(., string-length(.))=':'] and h:p[2]//h:span[@class='datum']">Rule 11(b) [b.lead.presenting]: the paper is presented to a court, and its second sentence labelled 'The court' says which</sch:assert>
+      <sch:assert id="a-category" role="order" test="h:p[1]='The paper: pleading.' or h:p[1]='The paper: written motion.' or h:p[1]='The paper: other paper.'">Rule 11(a) [a.s1.paper]: the paper is a pleading, a written motion, or another paper, and its first sentence says which, in the rule's words, after the label 'The paper:'</sch:assert>
+      <sch:assert id="a-category-words" role="order" test="h:p[1]/h:span[1][h:span[1][@class='rule'][.='The paper']][substring(., string-length(.))=':'] and count(h:p[1]//h:span[@class='rule'])=2 and not(h:p[1]//h:span[@class='content' or @class='datum' or @class='numeral'])">Rule 11(a) [a.s1.paper]: the category sentence is the label 'The paper:' and the category, both in the rule's words</sch:assert>
+      <sch:assert id="a-court" role="order" test="not(h:p[@data-type='CourtSentence']) or (h:p[2]/h:span[1][h:span[1][@class='rule'][.='The court']][substring(., string-length(.))=':'] and h:p[2]//h:span[@class='datum'])">Rule 11(b) [b.lead.presenting]: if the paper names a court, its second sentence is labelled 'The court' and says which</sch:assert>
     </sch:rule>
   </sch:pattern>
 

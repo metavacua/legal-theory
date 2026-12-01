@@ -40,14 +40,13 @@ class DocumentDigestTest {
   /** The signed content of {@code Fixtures.smallest()}, written out from the rule's structure: the identity, then (b) with its lead-in and its four paragraphs. */
   private static final String SMALLEST = """
       The smallest fixture
-      Other paper.
-      The court: The fixture court (a placeholder).
+      The paper: other paper.
       An unrepresented fixture (a placeholder).
       1 January 2000.
       Example v. Example (a placeholder).
       (b) Representations to the Court
       By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney or unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:
-      (b)(1) Improper purpose
+      (b)(1) Not being presented for any improper purpose
       This paper is a test fixture.
       (b)(2) Claims, defenses, and other legal contentions
       (b)(3) Factual contentions
@@ -55,7 +54,7 @@ class DocumentDigestTest {
       """;
 
   /** The SHA-256 of {@link #SMALLEST} as UTF-8, computed with Python's hashlib and not with this code. */
-  private static final String SMALLEST_DIGEST = "ed2773b1c955c5c739134e2fc029fde7667bd284c15dfd81a92576a53a3943ef";
+  private static final String SMALLEST_DIGEST = "afd7e6a76d9ef9f13f06079711b1e6fd3ed79f4ffba618f7a72484582c4734fb";
 
   /** The fields that are not a text of the document: a link, and the mode of an argument that the document leaves to the author's own statement of it. */
   private static final Set<Field> NOT_TEXT = EnumSet.of(Field.DENIAL_EVIDENCE_SOURCE, Field.ARGUMENT_MODE);

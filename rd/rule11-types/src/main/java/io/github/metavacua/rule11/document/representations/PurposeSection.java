@@ -21,6 +21,6 @@ public record PurposeSection(PurposeParagraph paragraph) implements Section {
   }
 
   @Override public String id() { return "b_1"; }
-  @Override public Optional<Heading> heading() { return Optional.of(Heading.labelled("(b)(1)", RuleWords.IMPROPER_PURPOSE)); }
+  @Override public Optional<Heading> heading() { return Optional.of(Heading.labelled("(b)(1)", RuleWords.NOT_BEING_PRESENTED_FOR_ANY_IMPROPER_PURPOSE)); }
   @Override public List<Node> children() { return List.of(paragraph); }
 }

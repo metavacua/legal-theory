@@ -60,15 +60,16 @@ class SentencesTest {
   // ------------------------------------------------------------------------------------------------ the identity
 
   @TestFactory
-  Stream<DynamicTest> theCategorySentenceIsTheRulesWordsCapitalisedWithAFullStop() {
+  Stream<DynamicTest> theCategorySentenceIsTheRulesLabelThePaperThenTheCategoryInTheRulesWordsAndAFullStop() {
     return Arrays.stream(Category.values()).map(c -> dynamicTest(c.name(), () -> {
       String expected = switch (c) {
-        case PLEADING -> "Pleading.";
-        case WRITTEN_MOTION -> "Written motion.";
-        case OTHER_PAPER -> "Other paper.";
+        case PLEADING -> "The paper: pleading.";
+        case WRITTEN_MOTION -> "The paper: written motion.";
+        case OTHER_PAPER -> "The paper: other paper.";
       };
       assertEquals(expected, new CategorySentence(c).text());
-      assertEquals(1, new CategorySentence(c).clauses().size());
+      assertEquals(2, new CategorySentence(c).clauses().size());
+      assertEquals("The paper:", new CategorySentence(c).clauses().getFirst().text(), "the label is the rule's own words, from its sentence that begins 'The paper must state'");
     }));
   }
 

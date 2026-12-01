@@ -163,7 +163,7 @@ public final class Rule11Composer {
     PaperId id = h.id();
     return new Identity(new Content(h.title(), Origin.of(id, "title")),
         new IdentityParagraph(new CategorySentence(category(h.category())),
-            new CourtSentence(Datum.of(h.court().name(), Origin.of(id, "court"))),
+            h.court().map(court -> new CourtSentence(Datum.of(court.name(), Origin.of(id, "court")))),
             new ProponentSentence(new Content(h.proponent(), Origin.of(id, "proponent"))),
             new DateSentence(Datum.of(DATE.format(h.date()), Origin.of(id, "date")), h.date()),
             new MatterSentence(new Content(h.matter(), Origin.of(id, "matter")))));

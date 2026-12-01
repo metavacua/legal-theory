@@ -23,7 +23,7 @@ from lxml import etree
 XH = "http://www.w3.org/1999/xhtml"
 NS = {"h": XH}
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
-CATEGORY_WORDS = {"PLEADING": "Pleading", "WRITTEN_MOTION": "Written motion", "OTHER_PAPER": "Other paper"}
+CATEGORY_WORDS = {"PLEADING": "pleading", "WRITTEN_MOTION": "written motion", "OTHER_PAPER": "other paper"}
 
 
 def date_text(iso):
@@ -204,18 +204,18 @@ def check(doc_path, db_path, paper_id, subset, topics=()):
         para = ident.find("h:section", NS)
         sentences = doc.sentences(para)
         types = [t for t, _ in sentences]
-        compare(problems, "identity sentence types", types, ["CategorySentence", "CourtSentence", "ProponentSentence", "DateSentence", "MatterSentence"])
+        compare(problems, "identity sentence types", types, ["CategorySentence"] + (["CourtSentence"] if p["court"] is not None else []) + ["ProponentSentence", "DateSentence", "MatterSentence"])
         by = dict(sentences)
         paper_ref = doc.article.get("data-id")
         if not subset:
             compare(problems, "paper id", paper_ref, p["id"])
         owner = paper_ref
-        compare(problems, "court", by.get("CourtSentence"), [("datum", f"{owner}/court", p["court"], None)])
+        compare(problems, "court", by.get("CourtSentence"), [("datum", f"{owner}/court", p["court"], None)] if p["court"] is not None else None)
         compare(problems, "proponent", by.get("ProponentSentence"), [("content", f"{owner}/proponent", p["proponent"], None)])
         compare(problems, "date", by.get("DateSentence"), [("datum", f"{owner}/date", date_text(p["doc_date"]), None)])
         compare(problems, "matter", by.get("MatterSentence"), [("content", f"{owner}/matter", p["matter"], None)])
-        cat = ident.find("h:section/h:p[@data-type='CategorySentence']//h:span[@class='rule']", NS)
-        compare(problems, "category word", "".join(cat.itertext()) if cat is not None else None, CATEGORY_WORDS.get(p["category"]))
+        cat = ident.findall("h:section/h:p[@data-type='CategorySentence']//h:span[@class='rule']", NS)
+        compare(problems, "category: the label, and the category in the rule's words", ["".join(c.itertext()) for c in cat], ["The paper", CATEGORY_WORDS.get(p["category"])])
 
     # --- the lead-in of (b), and the signer's account of the inquiry (NULL: the signer gives none)
     owner = doc.article.get("data-id")

@@ -37,7 +37,7 @@ CREATE TABLE paper (                                         -- [a.s1.paper; b.l
   category          TEXT NOT NULL CHECK (category IN ('PLEADING', 'WRITTEN_MOTION', 'OTHER_PAPER', 'DISCLOSURE',
                       'DISCOVERY_REQUEST', 'DISCOVERY_RESPONSE', 'DISCOVERY_OBJECTION', 'DISCOVERY_MOTION')),
   title             TEXT NOT NULL CHECK (length(trim(title)) > 0),
-  court             TEXT NOT NULL CHECK (length(trim(court)) > 0),
+  court             TEXT CHECK (court IS NULL OR length(trim(court)) > 0),   -- [b.lead.presenting] the court the paper is presented to; NULL: the paper names none
   matter            TEXT NOT NULL CHECK (length(trim(matter)) > 0),
   proponent         TEXT NOT NULL CHECK (length(trim(proponent)) > 0),
   doc_date          TEXT NOT NULL CHECK (date(doc_date) IS doc_date),

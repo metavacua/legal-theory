@@ -92,7 +92,7 @@ public final class Fixtures {
     Body body = new Body(new PurposeStatement(s("This paper is a test fixture. It makes no representation about any real matter.")), List.of(c1, c2), List.of(f1, f2, f3),
         new Denials.Some(List.of(d1, d2)), List.of(), new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a test fixture."))),
         Optional.of(s("The signer made the fixture inquiry of the fixture records and of the fixture witness (a placeholder).")));
-    Header header = new Header(new PaperId("FX1"), PaperCategory.PLEADING, s("A fixture answer in a matter that does not exist"), new Court("The fixture court (a placeholder)"),
+    Header header = new Header(new PaperId("FX1"), PaperCategory.PLEADING, s("A fixture answer in a matter that does not exist"), Optional.of(new Court("The fixture court (a placeholder)")),
         s("Example v. Example (a placeholder)"), s("A. Fixture, attorney of record (a placeholder)"), LocalDate.of(2000, 1, 1));
     return UnsignedPaper.draft(new Frcp11(), header, body);
   }
@@ -103,7 +103,7 @@ public final class Fixtures {
   /** The smallest paper, with this text, whatever characters it holds, as its purpose. */
   public static UnsignedPaper<Frcp11> withPurpose(String purpose) {
     Body body = new Body(new PurposeStatement(s(purpose)), List.of(), List.of(), new Denials.None(), List.of(), new NotRequired());
-    Header header = new Header(new PaperId("FX0"), PaperCategory.OTHER_PAPER, s("The smallest fixture"), new Court("The fixture court (a placeholder)"),
+    Header header = new Header(new PaperId("FX0"), PaperCategory.OTHER_PAPER, s("The smallest fixture"), Optional.empty(),
         s("Example v. Example (a placeholder)"), s("An unrepresented fixture (a placeholder)"), LocalDate.of(2000, 1, 1));
     return UnsignedPaper.draft(new Frcp11(), header, body);
   }

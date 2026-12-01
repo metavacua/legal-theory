@@ -179,7 +179,7 @@ final class InsertRows {
       statement.setString(2, row.regimeId());
       statement.setString(3, row.category());
       statement.setString(4, row.title());
-      statement.setString(5, row.court());
+      statement.setString(5, row.court().orElse(null));
       statement.setString(6, row.matter());
       statement.setString(7, row.proponent());
       statement.setString(8, row.docDate());

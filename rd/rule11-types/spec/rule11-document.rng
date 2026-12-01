@@ -108,7 +108,9 @@
         <ref name="heading-h4"/>
       </optional>
       <ref name="CategorySentence"/>
-      <ref name="CourtSentence"/>
+      <optional>
+        <ref name="CourtSentence"/>
+      </optional>
       <ref name="ProponentSentence"/>
       <ref name="DateSentence"/>
       <ref name="MatterSentence"/>
@@ -1098,6 +1100,18 @@
             </group>
             <group>
               <attribute name="data-words">
+                <value type="string">THE_PAPER</value>
+              </attribute>
+              <attribute name="data-provision">
+                <value type="string">a.s2</value>
+              </attribute>
+              <choice>
+                <value type="string">the paper</value>
+                <value type="string">The paper</value>
+              </choice>
+            </group>
+            <group>
+              <attribute name="data-words">
                 <value type="string">THE_COURT</value>
               </attribute>
               <attribute name="data-provision">
@@ -1241,14 +1255,14 @@
             </group>
             <group>
               <attribute name="data-words">
-                <value type="string">IMPROPER_PURPOSE</value>
+                <value type="string">NOT_BEING_PRESENTED_FOR_ANY_IMPROPER_PURPOSE</value>
               </attribute>
               <attribute name="data-provision">
                 <value type="string">b.1.purpose</value>
               </attribute>
               <choice>
-                <value type="string">improper purpose</value>
-                <value type="string">Improper purpose</value>
+                <value type="string">not being presented for any improper purpose</value>
+                <value type="string">Not being presented for any improper purpose</value>
               </choice>
             </group>
             <group>

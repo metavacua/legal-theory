@@ -25,6 +25,10 @@ Every part, section, subsection and paragraph of the document is a `section`:
 
 A node holds, in this order: an optional heading (`h1` to `h5`), then either sentences (`p`; only a paragraph) or other nodes (`section`; never a paragraph).
 
+The identity (`data-id="identity"`) has the title as its heading (the author's own text) and one paragraph (`IdentityParagraph`) of these sentences, in this order: what the paper is (`CategorySentence`: the label `The paper:` and the
+category, both in the rule's words, as `The paper: other paper.`); the court, if the paper names one (`CourtSentence`: the label `The court:` and a datum; a paper that names none has no sentence about it, and nothing in its place); and, in
+the author's own words, who presents the paper (`ProponentSentence`), when (`DateSentence`) and in what matter (`MatterSentence`, which is the author's whole paragraph, label included). Only the first two have words of the rule.
+
 Subdivision (b) holds five sections, in the rule's order: the lead-in (`data-type="LeadInSection"`, `data-id="b_lead"`), and then (b)(1) to (b)(4) (`b_1` to `b_4`). The lead-in is what
 the rule says before paragraph (1) ("By presenting to the court a pleading, written motion, or other paper--whether by signing, filing, submitting, or later advocating it--an attorney or
 unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:"), and the rule gives it no number

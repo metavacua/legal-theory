@@ -146,7 +146,7 @@ public final class PaperRecipe {
 
   /** The unsigned paper under Rule 11. */
   public UnsignedPaper<Frcp11> unsigned() {
-    Header header = new Header(new PaperId("RC1"), PaperCategory.valueOf(get(Field.CATEGORY)), s(Field.TITLE), new Court(get(Field.COURT)), s(Field.MATTER), s(Field.PROPONENT),
+    Header header = new Header(new PaperId("RC1"), PaperCategory.valueOf(get(Field.CATEGORY)), s(Field.TITLE), Optional.of(new Court(get(Field.COURT))), s(Field.MATTER), s(Field.PROPONENT),
         LocalDate.parse(get(Field.DATE)));
 
     Authority statute = new Authority(new AuthorityId("RC-AU1"), AuthorityKind.STATUTE, get(Field.STATUTE_CITATION), Optional.empty());

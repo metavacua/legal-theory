@@ -1,5 +1,6 @@
 package io.github.metavacua.rule11.document.paper;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
@@ -8,8 +9,8 @@ import io.github.metavacua.rule11.document.Heading;
 import io.github.metavacua.rule11.document.Paragraph;
 import io.github.metavacua.rule11.document.Sentence;
 
-/** The paragraph of the identity: five sentences, in a fixed order. */
-public record IdentityParagraph(CategorySentence category, CourtSentence court, ProponentSentence proponent, DateSentence date, MatterSentence matter) implements Paragraph {
+/** The paragraph of the identity: what the paper is, the court if the paper names one, who presents it, when, and in what matter, in this order. */
+public record IdentityParagraph(CategorySentence category, Optional<CourtSentence> court, ProponentSentence proponent, DateSentence date, MatterSentence matter) implements Paragraph {
 
   public IdentityParagraph {
     Objects.requireNonNull(category, "category");
@@ -21,5 +22,10 @@ public record IdentityParagraph(CategorySentence category, CourtSentence court, 
 
   @Override public String id() { return "identity_1"; }
   @Override public Optional<Heading> heading() { return Optional.empty(); }
-  @Override public List<Sentence> sentences() { return List.of(category, court, proponent, date, matter); }
+  @Override public List<Sentence> sentences() {
+    List<Sentence> all = new ArrayList<>(List.of(category));
+    court.ifPresent(all::add);
+    all.addAll(List.of(proponent, date, matter));
+    return List.copyOf(all);
+  }
 }

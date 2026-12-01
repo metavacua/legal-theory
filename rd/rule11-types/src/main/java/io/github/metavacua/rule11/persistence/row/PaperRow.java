@@ -8,12 +8,13 @@ import java.util.Optional;
  * alternatives it has ({@code state}, {@code verification}, {@code denials_statement}). A row mirrors its table and states no rule: {@link RowsToPaper} turns
  * it into the model through the model's constructors.
  *
+ * @param court the court that the paper is presented to, if it names one (Rule 11(b), "By presenting to the court")
  * @param inquiryText the signer's own account of the inquiry made before the paper was presented, if the signer gives one (Rule 11(b), "formed after an inquiry
  *                    reasonable under the circumstances")
  * @param denialsStatement the paper's statement that it denies no factual contention, if it makes one (Rule 11(b)(4)); absent when the paper lists denials or
  *                         says nothing about them
  */
-public record PaperRow(String id, String regimeId, String category, String title, String court, String matter, String proponent, String docDate,
+public record PaperRow(String id, String regimeId, String category, String title, Optional<String> court, String matter, String proponent, String docDate,
                        String purposeText, Optional<String> inquiryText, Optional<String> denialsStatement, String verification, String state) {
 
   public PaperRow {

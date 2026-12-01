@@ -320,7 +320,7 @@ class AknRendererTest {
     Document dom = dom(Fixtures.everyKind());
     assertEquals(List.of("(a)", "Signature"), numAndHeading(byEId(dom, "a")));
     assertEquals(List.of("(b)", "Representations to the Court"), numAndHeading(byEId(dom, "b")));
-    assertEquals(List.of("(b)(1)", "Improper purpose"), numAndHeading(byEId(dom, "b_1")));
+    assertEquals(List.of("(b)(1)", "Not being presented for any improper purpose"), numAndHeading(byEId(dom, "b_1")));
     assertEquals(List.of("(b)(2)", "Claims, defenses, and other legal contentions"), numAndHeading(byEId(dom, "b_2")));
     assertEquals(List.of("(b)(3)", "Factual contentions"), numAndHeading(byEId(dom, "b_3")));
     assertEquals(List.of("", "Evidentiary support"), numAndHeading(byEId(dom, "b_3_supported")));

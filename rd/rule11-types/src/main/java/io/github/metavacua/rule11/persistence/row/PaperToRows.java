@@ -29,6 +29,7 @@ import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
 import io.github.metavacua.rule11.domain.legal.Warrant;
 import io.github.metavacua.rule11.domain.paper.Body;
+import io.github.metavacua.rule11.domain.paper.Court;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.paper.PaperId;
@@ -182,7 +183,7 @@ public final class PaperToRows {
       for (FactualContention fact : body.facts()) fact(fact);
       for (SupportsLink link : body.links()) link(link);
 
-      PaperRow row = new PaperRow(paperId, regimeId(paper.regime()), header.category().name(), header.title().text(), header.court().name(),
+      PaperRow row = new PaperRow(paperId, regimeId(paper.regime()), header.category().name(), header.title().text(), header.court().map(Court::name),
           header.matter().text(), header.proponent().text(), date("paper.doc_date", header.date()), body.purpose().text().text(), body.inquiry().map(Statement::text), denialsStatement,
           verification, state);
       return new PaperRows(row, signers, signature, affidavit, List.copyOf(authorities.values()), List.copyOf(evidence.values()), legal, warrants,

@@ -189,7 +189,7 @@ final class SelectRows {
   }
 
   private static PaperRow paperRow(ResultSet r) throws SQLException {
-    return new PaperRow(r.getString("id"), r.getString("regime_id"), r.getString("category"), r.getString("title"), r.getString("court"), r.getString("matter"),
+    return new PaperRow(r.getString("id"), r.getString("regime_id"), r.getString("category"), r.getString("title"), Optional.ofNullable(r.getString("court")), r.getString("matter"),
         r.getString("proponent"), r.getString("doc_date"), r.getString("purpose_text"), Optional.ofNullable(r.getString("inquiry_text")),
         Optional.ofNullable(r.getString("denials_statement")),
         r.getString("verification"), r.getString("state"));

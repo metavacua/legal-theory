@@ -365,7 +365,7 @@ class Checker:
         text = text_of(h)
         i = el.get("data-id")
         if i in LABELLED_IDS:
-            caption = {"a": ("a.caption", "Signature"), "b": ("b.caption", "Representations to the Court"), "b_1": ("b.1.purpose", "Improper purpose"),
+            caption = {"a": ("a.caption", "Signature"), "b": ("b.caption", "Representations to the Court"), "b_1": ("b.1.purpose", "Not being presented for any improper purpose"),
                        "b_2": ("b.2.contentions", "Claims, defenses, and other legal contentions"), "b_3": ("b.3.contentions", "Factual contentions"),
                        "b_4": ("b.4.denials", "Denials of factual contentions")}[i]
             if classes != ["numeral", "punctuation", "rule"] or spans[0].text != LABELLED_IDS[i] or spans[1].text != " " or spans[2].get("data-provision") != caption[0]:

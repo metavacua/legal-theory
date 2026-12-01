@@ -41,7 +41,7 @@ final class AknPapers {
   private static Statement s(String text) { return Statement.of(text); }
 
   private static Header header(String id) {
-    return new Header(new PaperId(id), PaperCategory.WRITTEN_MOTION, s("A fixture motion in a matter that does not exist"), new Court("The fixture court (a placeholder)"),
+    return new Header(new PaperId(id), PaperCategory.WRITTEN_MOTION, s("A fixture motion in a matter that does not exist"), Optional.of(new Court("The fixture court (a placeholder)")),
         s("Example v. Example (a placeholder)"), s("An unrepresented fixture (a placeholder)"), LocalDate.of(2000, 2, 29));
   }
 
@@ -103,7 +103,7 @@ final class AknPapers {
         new Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture-findings.md")))));
     Body body = new Body(new PurposeStatement(s("This paper is arranged after Rule 11(b). It is a test fixture and makes no representation about any real matter.")), List.of(first, second),
         List.of(evidenced, anticipated), new Denials.NoneStated(s("No pleading to which this paper responds has been served, and it denies no factual contention of any party.")), List.of(), new NotRequired());
-    Header header = new Header(new PaperId("FX7"), PaperCategory.OTHER_PAPER, s("A fixture certification under Rule 11(b)"), new Court("The fixture court (a placeholder)"),
+    Header header = new Header(new PaperId("FX7"), PaperCategory.OTHER_PAPER, s("A fixture certification under Rule 11(b)"), Optional.of(new Court("The fixture court (a placeholder)")),
         s("Example v. Example (a placeholder)"), s("A. Fixture, unrepresented party (a placeholder)"), LocalDate.of(2000, 1, 1));
     return UnsignedPaper.draft(new Frcp11(), header, body);
   }

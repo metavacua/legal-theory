@@ -158,7 +158,7 @@ public final class AknRenderer implements Renderer {
     IdentityParagraph facts = identity.paragraph();
     add(add(preface, "p"), "docTitle").setTextContent(identity.title().text());
     inline(add(preface, "p"), spans(facts.category()));
-    inline(add(preface, "p"), spans(facts.court()));
+    facts.court().ifPresent(court -> inline(add(preface, "p"), spans(court)));
     Element proponent = add(add(preface, "p"), "docProponent");
     options.proponent().ifPresent(reference -> proponent.setAttributeNS(null, "refersTo", reference.refersTo()));
     inline(proponent, spans(facts.proponent()));

@@ -331,6 +331,34 @@ def _reorder_lead_in(c):
     return True
 
 
+@mutation("delete-the-label-of-the-category", SCH, sch={"order"})
+def _delete_category_label(c):
+    p = c.pick("//h:p[@data-type='CategorySentence']")
+    if p is None:
+        return False
+    remove(p[0])
+    return True
+
+
+@mutation("delete-the-label-of-the-court", SCH, sch={"order"})
+def _delete_court_label(c):
+    p = c.pick("//h:p[@data-type='CourtSentence']")
+    if p is None:
+        return False
+    remove(p[0])
+    return True
+
+
+@mutation("give-the-purpose-the-noun-and-not-the-rules-words-as-its-heading", RNG | SCH | PY, sch={"heading"}, py={"heading"})
+def _noun_heading(c):
+    h = c.pick("//h:section[@data-id='b_1']/h:h3")
+    if h is None:
+        return False
+    rule = h.xpath("h:span[@class='rule']", namespaces=NS)[0]
+    rule.text = "Improper purpose"
+    return True
+
+
 @mutation("replace-a-word-of-the-lead-in-by-another-word-of-the-rule", SCH | PY, sch={"lead-in"}, py={"lead-in"})
 def _replace_lead_in_word(c):
     spans = lead_in_rule_spans(c)
@@ -1096,7 +1124,7 @@ def generic(doc):
 # says one or more of the others, so that one of several may go (a signer only if it is the last, since the signers are numbered).
 OPTIONAL = {"VerificationParagraph", "InquiryAccountParagraph", "LegalContentionParagraph", "NoDenialsParagraph", "SupportedSubsection", "IdentifiedSubsection", "WarrantedDenialsSubsection", "BeliefDenialsSubsection"}
 ONE_OR_MORE = {"SignerParagraph", "SupportedParagraph", "IdentifiedParagraph", "WarrantedDenialParagraph", "BeliefDenialParagraph"}
-OPTIONAL_SENTENCES = {"SpecificSentence", "LikelySentence", "PlanSentence", "IdentifiedAtSentence", "AnchorsSentence", "DerivationSentence"}
+OPTIONAL_SENTENCES = {"SpecificSentence", "LikelySentence", "PlanSentence", "IdentifiedAtSentence", "AnchorsSentence", "DerivationSentence", "CourtSentence"}
 
 
 def equivalent(operator, attribute, el):

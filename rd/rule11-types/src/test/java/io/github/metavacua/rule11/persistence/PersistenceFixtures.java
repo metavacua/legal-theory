@@ -75,13 +75,13 @@ public final class PersistenceFixtures {
 
   /** An unsigned pleading with every part of Rule 11(b): both warrants, both supports, both bases of denial, a verification, the signer's account of the inquiry and three links. */
   public static UnsignedPaper<Frcp11> unsigned(String id) {
-    return UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.PLEADING), body(id, new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a fixture."))),
+    return UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.PLEADING, COURT), body(id, new Verified(new Affidavit("A. Declarant (a placeholder)", s("The declarant states that this is a fixture."))),
         denials(id), Optional.of(INQUIRY)));
   }
 
   /** The same paper, not verified, with a statement that it denies nothing and no account of the inquiry, signed by an attorney of record and an unrepresented party. */
   public static SignedPaper<Frcp11> signed(String id) {
-    UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.PLEADING),
+    UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.PLEADING, COURT),
         body(id, new NotRequired(), new Denials.NoneStated(s("This fixture denies no factual contention.")), Optional.empty()));
     return paper.sign(new Signature(List.of(
         new AttorneyOfRecord("A. Fixture (a placeholder)", new ContactDetails("1 Fixture Way (not an address)", "attorney@example.invalid", "+0 000 000 0001")),
@@ -91,7 +91,7 @@ public final class PersistenceFixtures {
 
   /** A paper with nothing under (b)(2), (b)(3) and (b)(4), not verified, with no statement about denials. */
   public static UnsignedPaper<Frcp11> smallest(String id) {
-    return UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.OTHER_PAPER),
+    return UnsignedPaper.draft(new Frcp11(), header(id, PaperCategory.OTHER_PAPER, Optional.empty()),
         new Body(new PurposeStatement(s("A fixture paper.")), List.of(), List.of(), new Denials.None(), List.of(), new NotRequired()));
   }
 
@@ -122,11 +122,13 @@ public final class PersistenceFixtures {
     Body body = new Body(new PurposeStatement(s("A rich fixture paper.")), List.of(c1, c2), List.of(f1, f2, f3), new Denials.NoneStated(s("This rich fixture denies no factual contention.")),
         List.of(new SupportsLink(c1.id(), f1.id(), LinkBasis.SHARED_SOURCE), new SupportsLink(c1.id(), f3.id(), LinkBasis.AUTHOR_STATED), new SupportsLink(c2.id(), f2.id(), LinkBasis.PROPOSED),
             new SupportsLink(c2.id(), f1.id(), LinkBasis.PROPOSED)), new NotRequired());
-    return UnsignedPaper.draft(new Frcp11(), header("RICH", PaperCategory.WRITTEN_MOTION), body);
+    return UnsignedPaper.draft(new Frcp11(), header("RICH", PaperCategory.WRITTEN_MOTION, COURT), body);
   }
 
-  private static Header header(String id, PaperCategory category) {
-    return new Header(new PaperId(id), category, s("A persistence fixture in a matter that does not exist"), new Court("The fixture court (a placeholder)"),
+  private static final Optional<Court> COURT = Optional.of(new Court("The fixture court (a placeholder)"));
+
+  private static Header header(String id, PaperCategory category, Optional<Court> court) {
+    return new Header(new PaperId(id), category, s("A persistence fixture in a matter that does not exist"), court,
         s("Example v. Example (a placeholder)"), s("A. Fixture, attorney of record (a placeholder)"), LocalDate.of(2000, 1, 1));
   }
 

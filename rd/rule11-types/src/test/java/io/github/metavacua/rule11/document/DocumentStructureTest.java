@@ -108,7 +108,7 @@ class DocumentStructureTest {
     Map<String, String> expected = Map.of(
         "a", "(a) Signature",
         "b", "(b) Representations to the Court",
-        "b_1", "(b)(1) Improper purpose",
+        "b_1", "(b)(1) Not being presented for any improper purpose",
         "b_2", "(b)(2) Claims, defenses, and other legal contentions",
         "b_3", "(b)(3) Factual contentions",
         "b_4", "(b)(4) Denials of factual contentions",

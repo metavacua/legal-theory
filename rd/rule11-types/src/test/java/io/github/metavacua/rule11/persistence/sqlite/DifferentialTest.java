@@ -49,6 +49,7 @@ import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
 import io.github.metavacua.rule11.domain.legal.Warrant;
 import io.github.metavacua.rule11.domain.paper.Body;
+import io.github.metavacua.rule11.domain.paper.Court;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.LinkBasis;
 import io.github.metavacua.rule11.domain.paper.PaperId;
@@ -517,6 +518,17 @@ class DifferentialTest {
       accepted("a paper that gives no account of the inquiry", EnumSet.of(Theme.VALUE), BaseStore.UNSIGNED,
           allows(() -> new Body(U.body().purpose(), U.body().legal(), U.body().facts(), U.body().denials(), U.body().links(), U.body().verification(), Optional.empty())),
           "UPDATE paper SET inquiry_text = NULL WHERE id = 'U1'"),
+
+      // ---- Rule 11(b), lead-in: the court that the paper is presented to, if it names one
+      refused("a paper whose court says nothing", EnumSet.of(Theme.VALUE), "CHECK constraint failed: court IS NULL OR length(trim(court)) > 0",
+          forbids(IllegalArgumentException.class, () -> new Court(" ")),
+          "UPDATE paper SET court = ' ' WHERE id = 'N1'"),
+      accepted("a paper that names a court", EnumSet.of(Theme.VALUE), BaseStore.SMALLEST,
+          allows(() -> new Header(N.header().id(), N.header().category(), N.header().title(), Optional.of(new Court("The fixture court")), N.header().matter(), N.header().proponent(), N.header().date())),
+          "UPDATE paper SET court = 'The fixture court' WHERE id = 'N1'"),
+      accepted("a paper that names no court", EnumSet.of(Theme.VALUE), BaseStore.UNSIGNED,
+          allows(() -> new Header(U.header().id(), U.header().category(), U.header().title(), Optional.empty(), U.header().matter(), U.header().proponent(), U.header().date())),
+          "UPDATE paper SET court = NULL WHERE id = 'U1'"),
 
       // ---- Rule 11(d): the scope, and the header of a paper
       refused("a paper recategorised as a discovery request", EnumSet.of(Theme.SCOPE), "outside the scope of the regime (Rule 11(d))",

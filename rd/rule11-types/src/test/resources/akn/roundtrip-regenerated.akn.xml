@@ -37,7 +37,7 @@
     </meta>
     <preface>
       <p><docTitle>A fixture certification under Rule 11(b)</docTitle></p>
-      <p>Other paper.</p>
+      <p>The paper: other paper.</p>
       <p>The court: The fixture court (a placeholder).</p>
       <p><docProponent refersTo="#proponent">A. Fixture, unrepresented party (a placeholder).</docProponent></p>
       <p><docDate date="2000-01-01">1 January 2000.</docDate></p>
@@ -66,7 +66,7 @@
         </section>
         <section eId="b_1">
           <num>(b)(1)</num>
-          <heading>Improper purpose</heading>
+          <heading>Not being presented for any improper purpose</heading>
           <paragraph eId="b_1_1">
             <content>
               <p>This paper is arranged after Rule 11(b). It is a test fixture and makes no representation about any real matter.</p>

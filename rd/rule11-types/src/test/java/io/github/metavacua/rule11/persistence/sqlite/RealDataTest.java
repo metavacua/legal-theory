@@ -65,6 +65,8 @@ class RealDataTest {
     assertEquals(6, paper.body().legal().size());
     assertEquals(11, paper.body().facts().size());
     assertEquals(14, paper.body().links().size());
+    assertEquals(Optional.empty(), paper.header().court(), "the original names no court, so the paper has none: no text stands for it");
+    assertEquals(List.of(List.of("NULL")), store.rows("SELECT coalesce(court, 'NULL') FROM paper WHERE id = 'P1'"));
   }
 
   @Test

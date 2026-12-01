@@ -167,7 +167,7 @@ matter = flat(next(p for p in tree.xpath("//a:preface/a:p", namespaces=NS) if fl
 purpose, _ = split_tail(paras["rule11b1_para_1"], " \u0000")
 denials, _ = split_tail(paras["rule11b4_para_1"], " \u0000")
 con.execute("INSERT INTO paper (id, regime_id, category, title, court, matter, proponent, doc_date, purpose_text, denials_statement, verification, state) "
-            "VALUES ('P1', 'FRCP 11', 'OTHER_PAPER', ?, 'not yet specified', ?, ?, ?, ?, ?, 'NOT_REQUIRED', 'UNSIGNED')",
+            "VALUES ('P1', 'FRCP 11', 'OTHER_PAPER', ?, NULL, ?, ?, ?, ?, ?, 'NOT_REQUIRED', 'UNSIGNED')",   # the original names no court: the paper has none (NULL)
             (title, matter, proponent, docdate, purpose, denials or None))
 
 for aid, (kind, cite, url) in AUTHORITIES.items():

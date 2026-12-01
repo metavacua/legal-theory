@@ -174,7 +174,7 @@ public final class RowsToPaper {
       Regime regime = regimes.find(p.regimeId())
           .orElseThrow(() -> corrupt("the paper is presented under the regime '" + p.regimeId() + "', which the catalogue does not know"));
       Header header = new Header(new PaperId(p.id()), enumOf(PaperCategory.class, "paper.category", p.category()), statement("paper.title", p.title()),
-          new Court(p.court()), statement("paper.matter", p.matter()), statement("paper.proponent", p.proponent()), date("paper.doc_date", p.docDate()));
+          p.court().map(Court::new), statement("paper.matter", p.matter()), statement("paper.proponent", p.proponent()), date("paper.doc_date", p.docDate()));
       Body body = new Body(new PurposeStatement(statement("paper.purpose_text", p.purposeText())), legal(), facts(), denials(), links(), verification(),
           optionalStatement("paper.inquiry_text", p.inquiryText()));
       PaperContent<Regime> content = new PaperContent<>(regime, header, body);

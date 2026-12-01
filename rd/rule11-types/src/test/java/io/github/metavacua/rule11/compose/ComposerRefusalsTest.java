@@ -152,7 +152,7 @@ class ComposerRefusalsTest {
     Header header = Samples.header("S1", PaperCategory.PLEADING);
     return Stream.<Case>of(
         new Case("the name of the court", () -> UnsignedPaper.draft(new Frcp11(),
-            new Header(header.id(), header.category(), header.title(), new Court(bad), header.matter(), header.proponent(), header.date()), Samples.emptyBody())),
+            new Header(header.id(), header.category(), header.title(), Optional.of(new Court(bad)), header.matter(), header.proponent(), header.date()), Samples.emptyBody())),
         new Case("the citation of an authority", () -> Samples.pleading(Samples.bodyOfLegal(Samples.legal("L1", 1, "One (a placeholder).",
             new ExistingLaw(List.of(Samples.authority("AU1", bad))))))),
         new Case("the name of a signer", () -> Fixtures.smallest().sign(new Signature(
