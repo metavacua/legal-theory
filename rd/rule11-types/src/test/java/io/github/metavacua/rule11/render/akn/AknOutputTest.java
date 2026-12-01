@@ -1,5 +1,6 @@
 package io.github.metavacua.rule11.render.akn;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.IOException;
@@ -13,8 +14,27 @@ import io.github.metavacua.rule11.compose.Rule11Composer;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.support.Fixtures;
+import io.github.metavacua.rule11.verify.ControlDocuments;
 
 class AknOutputTest {
+
+  /**
+   * The six control documents of the verification, as Akoma Ntoso, in {@code target/fixture-documents-akn}: the same controls that {@code ControlDocuments} writes as XHTML and
+   * Markdown into {@code target/fixture-documents} (the directory that holds exactly those files), with the same names. {@code run.sh} copies them to {@code generated/fixtures}, and checks
+   * each by the schema in two implementations and by the Schematron on two engines, so that the state of a paper in Akoma Ntoso, unsigned and signed, is shown and checked.
+   */
+  @Test
+  void writesTheControlDocumentsAsAkomaNtosoForTheChecksOfRunSh() throws IOException {
+    Path dir = Path.of("target", "fixture-documents-akn");
+    Files.createDirectories(dir);
+    AknRenderer akn = AknSupport.renderer();
+    ControlDocuments controls = new ControlDocuments();
+    for (ControlDocuments.Control control : controls.all()) Files.writeString(dir.resolve(control.name() + ".akn.xml"), akn.render(control.document()));
+    try (var files = Files.list(dir)) {
+      assertEquals(controls.names().stream().map(name -> name + ".akn.xml").sorted().toList(), files.map(f -> f.getFileName().toString()).sorted().toList());
+    }
+    assertEquals(6, controls.names().size());
+  }
 
   /** The fixtures as Akoma Ntoso files in {@code target/test-output}, for a reader and for the tools that check a file (xmllint, the Python scripts). */
   @Test

@@ -24,6 +24,7 @@ import io.github.metavacua.rule11.compose.Rule11Composer;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.support.Fixtures;
+import io.github.metavacua.rule11.verify.ControlDocuments;
 
 /**
  * The table of the defects that the Schematron rules of {@code spec/rule11-akn.sch} must find: for each rule, a document made wrong in one way, as an edit of the
@@ -48,6 +49,9 @@ final class AknDefects {
     right.put("no denials stated", akn(AknPapers.noDenialsStated()));
     right.put("existing law only", akn(AknPapers.existingLawOnly()));
     right.put("every mode of a nonfrivolous argument", akn(AknPapers.everyMode()));
+    for (ControlDocuments.Control control : new ControlDocuments().all()) {
+      right.put("control " + control.name(), AknSupport.parse(AknSupport.renderer().render(control.document())));
+    }
     AknRenderer real = AknSupport.renderer(AknSupport.originalMeta());
     right.put("with the metadata of the repository's own certification", AknSupport.parse(real.render(COMPOSER.compose(Fixtures.signed(Fixtures.everyKind())))));
     return right;

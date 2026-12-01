@@ -13,7 +13,7 @@ It does not judge a paper, score it, or predict how any body would decide. It ho
 |---|---|
 | `generated/certification.md` | The repository's Rule 11(b) certification, read from the database and written by the typed objects: identity, subdivision (a) (unsigned), then (b)(1) to (b)(4). Also `.xhtml` and `.akn.xml`. |
 | `generated/certification-on-the-record.*`, `generated/certification-on-the-restraint-and-disclosure.*` | The same paper restricted to the factual contentions of a topic and the legal contentions that rely on them: essays on demand. |
-| `generated/fixtures/` | Six control papers with placeholder data, unsigned and signed, in Markdown and XHTML, to show the two states and every kind of part. |
+| `generated/fixtures/` | Six control papers with placeholder data, unsigned and signed, in Markdown, XHTML and Akoma Ntoso, to show the two states and every kind of part. |
 | `generated/checks.txt` | The output of every independent check of what was written. |
 | `mapping.md` | The enumerated mapping of Rule 11 to Java interfaces, classes, records, enums and constants, generated from the annotations of the compiled classes. |
 | `DESIGN.md` | What was wrong the first two times, what was measured, the rule for code, the design. |

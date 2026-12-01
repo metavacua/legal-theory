@@ -24,7 +24,9 @@ opts out of the tests, and `README.md` says how).
 
 `FixtureDocumentsTest` writes the XHTML (and the Markdown) of six papers into `target/fixture-documents/`: `Fixtures.everyKind()` unsigned and signed,
 `Fixtures.smallest()` unsigned and signed, and a paper that states that it has no denials, unsigned and signed (the one alternative of (b)(4) that the
-fixtures do not use). Every oracle must accept every control, and the six together contain every node type of the document.
+fixtures do not use). Every oracle must accept every control, and the six together contain every node type of the document. `AknOutputTest` writes the
+same six as Akoma Ntoso into `target/fixture-documents-akn/`, and `run.sh` copies both to `generated/fixtures/` and checks each Akoma Ntoso control by the OASIS schema in two
+implementations and by the Schematron on two engines, so that the state of a paper, unsigned and signed, is shown and checked in the second format too.
 
 ## Oracle 1: the grammar generated from the types
 

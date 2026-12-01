@@ -55,7 +55,7 @@ java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -cp "target/classes:$(cat tar
   "on-the-record=record=Certification under Federal Rule of Civil Procedure 11(b), as it concerns the record of use" \
   "on-the-restraint-and-disclosure=restraint,disclosure=Certification under Federal Rule of Civil Procedure 11(b), as it concerns the restraint and its disclosure"
 mkdir -p "$GEN/fixtures"
-cp target/fixture-documents/* "$GEN/fixtures/"
+cp target/fixture-documents/* target/fixture-documents-akn/* "$GEN/fixtures/"
 
 {
   step "5a. the structure that Rule 11 specifies, and the state of the paper, in every XHTML document (RELAX NG by lxml, xmllint and jing, Schematron on two XSLT engines, a structure check)"
@@ -74,14 +74,20 @@ cp target/fixture-documents/* "$GEN/fixtures/"
   python3 -I tools/mutate.py --seed 7 | tail -4
 
   step "5d. Akoma Ntoso: the OASIS schema (libxml2 and the JDK), the rules the schema cannot state (Schematron, on two XSLT engines), references, content preserved"
+  AKN=("$GEN"/*.akn.xml "$GEN"/fixtures/*.akn.xml)
+  echo "-- the OASIS schema, by libxml2 (xmllint), on the paper, its selections and the six controls"
+  xmllint --noout --schema "$XSD" "${AKN[@]}" 2>&1
+  echo "-- the OASIS schema, by the JDK's own validator"
+  java tools/ValidateXsd.java "$XSD" "${AKN[@]}" 2>&1 | grep -v 'Picked up'
+  echo "-- the Schematron rules of the Akoma Ntoso (spec/rule11-akn.sch) on lxml's engine (libxslt)"
+  python3 -I tools/schematron_check.py spec/rule11-akn.sch "${AKN[@]}"
+  echo "-- the same rules on the JDK's own XSLT engine (XSLTC)"
+  java tools/Schematron.java spec/rule11-akn.sch "${AKN[@]}" 2>&1 | grep -v 'Picked up'
+  echo "-- the references of the paper and its selections (the controls link to placeholders: their matter does not exist)"
   for f in "$GEN"/*.akn.xml; do
-    echo "-- $(basename "$f")"
-    echo -n "schema, libxml2: "; xmllint --noout --schema "$XSD" "$f" 2>&1 | tail -1
-    echo -n "schema, JDK:     "; java tools/ValidateXsd.java "$XSD" "$f" 2>&1 | grep -v 'Picked up' | head -1
-    echo -n "Schematron, lxml (libxslt): "; python3 -I tools/schematron_check.py spec/rule11-akn.sch "$f" | head -1
-    echo -n "Schematron, JDK (XSLTC):     "; java tools/Schematron.java spec/rule11-akn.sch "$f" 2>&1 | grep -v 'Picked up' | head -1
-    echo -n "references: "; python3 -I tools/resolve_refs.py "$f" "$MATTER_DIR"
+    echo -n "$(basename "$f"): "; python3 -I tools/resolve_refs.py "$f" "$MATTER_DIR"
   done
+  echo "-- what the original certification says and the regenerated one says"
   python3 -I tools/roundtrip.py "$ORIGINAL" "$GEN/certification.akn.xml"
 
   if [ "${RULE11_OPTIONAL:-0}" = 1 ]; then
