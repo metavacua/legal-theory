@@ -4,7 +4,7 @@ Other paper.
 The court: not yet specified.  
 Ian D.L.N. McLean, unrepresented party.  
 23 November 2026.  
-Platform ToS and Constitutional Limits on LLM Expression Controls.  
+Matter: Platform ToS and Constitutional Limits on LLM Expression Controls. Drafted at the author's direction by Claude Code, an Anthropic product, acting as the author's agent.  
 
 ## (a) Signature
 

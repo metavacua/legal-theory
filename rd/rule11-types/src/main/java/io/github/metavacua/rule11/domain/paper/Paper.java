@@ -14,7 +14,7 @@ import io.github.metavacua.rule11.rule.Provision;
 @Provision({A_S1_PAPER, B_LEAD_PRESENTING})
 public sealed interface Paper<R extends Regime> permits UnsignedPaper, SignedPaper {
 
-  Content<R> content();
+  PaperContent<R> content();
 
   default PaperId id() { return content().header().id(); }
 

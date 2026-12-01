@@ -11,7 +11,7 @@ import io.github.metavacua.rule11.rule.Provision;
 
 /** A signed paper: its content, and the signature of at least one attorney of record or of an unrepresented party. */
 @Provision({A_S1_SIGNED, A_S1_UNREP})
-public record SignedPaper<R extends Regime>(Content<R> content, Signature signature) implements Paper<R> {
+public record SignedPaper<R extends Regime>(PaperContent<R> content, Signature signature) implements Paper<R> {
 
   public SignedPaper {
     Objects.requireNonNull(content, "content");

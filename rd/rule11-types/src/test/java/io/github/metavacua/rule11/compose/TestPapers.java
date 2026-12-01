@@ -14,7 +14,6 @@ import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.factual.EvidenceItem;
 import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
@@ -33,7 +32,7 @@ import io.github.metavacua.rule11.support.Fixtures;
 
 /**
  * Small papers, each built to put one alternative of the model, or one edge, through the composer. The shared fixtures have one paper with every kind
- * of node; these have the cases that the fixtures lack: an evidenced fact whose further identification its own text already states, identifications
+ * of node; these have the cases that the fixtures lack: an evidenced fact whose further identification is its own sentence, identifications
  * whose details the signer does not state, denials of one kind only, contentions out of order, items of evidence with and without a date and a digest.
  */
 public final class TestPapers {
@@ -46,9 +45,9 @@ public final class TestPapers {
 
   private static Evidenced evidencedBy(String id) { return Samples.evidenced(item(id, "item " + id + " (a placeholder)")); }
 
-  private static final Detail NOT_STATED = new Detail.NotStated();
+  private static final Optional<Statement> NOT_STATED = Optional.empty();
 
-  private static Detail stated(String text) { return new Detail.Stated(s(text)); }
+  private static Optional<Statement> stated(String text) { return Optional.of(s(text)); }
 
   /** Two evidenced facts, and nothing under (b)(2) and (b)(4): only the first subsection of (b)(3). */
   public static UnsignedPaper<Frcp11> onlySupportedFacts() {
@@ -101,28 +100,33 @@ public final class TestPapers {
   }
 
   /**
-   * F1 is evidenced, and its text says what it identifies further, so nothing of the identification is said again: no sentence for it. F2 is evidenced, its
-   * text says what it identifies, and the signer states why it is likely and how it will be pursued: only those two sentences, and not "what".
+   * F1 is evidenced, and what it identifies further is its own sentence (but for the final full stop): nothing of the identification is said again, so no
+   * sentence for it. F2 is evidenced, what it identifies is its own sentence (but for the final full stop, which this time the text lacks), and the signer states
+   * why it is likely and how it will be pursued: only those two sentences, and not "what". F3 is evidenced, and what it identifies is a part of its text, which
+   * is not its sentence: it is said.
    */
-  public static UnsignedPaper<Frcp11> evidencedFactsWhoseFurtherIdentificationTheContentionAlreadyStates() {
-    FactualContention f1 = Samples.fact("F1", 1, "The record says that the transcript exists.",
+  public static UnsignedPaper<Frcp11> evidencedFactsWhoseFurtherIdentificationIsTheContentionsOwnSentence() {
+    FactualContention f1 = Samples.fact("F1", 1, "The transcript exists.",
         new Evidenced(List.of(EvidenceLink.of(item("EV1", "a transcript (a placeholder)"))),
-            List.of(new Identification(s("that the transcript exists"), NOT_STATED, NOT_STATED))));
-    FactualContention f2 = Samples.fact("F2", 2, "The record says that the log exists.",
+            List.of(new Identification(s("The transcript exists"), NOT_STATED, NOT_STATED))));
+    FactualContention f2 = Samples.fact("F2", 2, "The log exists",
         new Evidenced(List.of(EvidenceLink.of(item("EV2", "a log (a placeholder)"))),
-            List.of(new Identification(s("that the log exists."), stated("the log was kept"), stated("a subpoena is served")))));
-    return Samples.pleading(Samples.bodyOfFacts(f1, f2));
+            List.of(new Identification(s("The log exists."), stated("the log was kept"), stated("a subpoena is served")))));
+    FactualContention f3 = Samples.fact("F3", 3, "The record says that the minutes exist.",
+        new Evidenced(List.of(EvidenceLink.of(item("EV3", "the minutes (a placeholder)"))),
+            List.of(new Identification(s("that the minutes exist"), NOT_STATED, NOT_STATED))));
+    return Samples.pleading(Samples.bodyOfFacts(f1, f2, f3));
   }
 
   /**
-   * One anticipated fact with four identifications, in this order: only what is stated (no why, no plan); what and why; what already in the text of the
-   * fact, with nothing else stated (no group at all); what and the plan, and not why.
+   * One anticipated fact with four identifications, in this order: only what is stated (no why, no plan); what and why; what is the fact's own sentence, with
+   * nothing else stated (no group at all); what and the plan, and not why.
    */
   public static UnsignedPaper<Frcp11> identificationsWhoseDetailsAreNotStated() {
     FactualContention f1 = Samples.fact("F1", 1, "The record is expected to say that the memo exists.", new Anticipated(List.of(
         new Identification(s("the report"), NOT_STATED, NOT_STATED),
         new Identification(s("the log"), stated("it was kept"), NOT_STATED),
-        new Identification(s("that the memo exists"), NOT_STATED, NOT_STATED),
+        new Identification(s("The record is expected to say that the memo exists"), NOT_STATED, NOT_STATED),
         new Identification(s("the minutes"), NOT_STATED, stated("a subpoena is served"))), Optional.empty()));
     return Samples.pleading(Samples.bodyOfFacts(f1));
   }
@@ -174,7 +178,7 @@ public final class TestPapers {
     all.put("denials on belief only", denialsOnBeliefOnly());
     all.put("denials on both, belief evidence belief", denialsOnBothInTheOrderBeliefEvidenceBelief());
     all.put("contentions listed out of order", contentionsListedOutOfOrder());
-    all.put("evidenced facts whose further identification is already stated", evidencedFactsWhoseFurtherIdentificationTheContentionAlreadyStates());
+    all.put("evidenced facts whose further identification is the contention's own sentence", evidencedFactsWhoseFurtherIdentificationIsTheContentionsOwnSentence());
     all.put("identifications whose details are not stated", identificationsWhoseDetailsAreNotStated());
     all.put("evidence in every form", evidenceInEveryForm());
     all.put("warrants in every mode", warrantsInEveryMode());

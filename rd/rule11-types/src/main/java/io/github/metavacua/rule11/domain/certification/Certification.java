@@ -23,6 +23,7 @@ public record Certification<R extends Regime>(R regime, Signer certifier, Presen
     Objects.requireNonNull(regime, "regime");
     Objects.requireNonNull(certifier, "certifier");
     Objects.requireNonNull(presentation, "presentation");
+    Objects.requireNonNull(standard, "standard");
     standard = Set.copyOf(standard);
     Objects.requireNonNull(inquiry, "inquiry");
   }

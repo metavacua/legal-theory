@@ -24,6 +24,7 @@ final class RowsEdit {
   List<WarrantRow> warrants;
   List<WarrantAuthorityRow> warrantAuthorities;
   List<FactualContentionRow> facts;
+  List<FactTopicRow> factTopics;
   List<FactEvidenceRow> factEvidence;
   List<IdentificationRow> identifications;
   List<SupportsEdgeRow> edges;
@@ -45,6 +46,7 @@ final class RowsEdit {
     e.warrants = new ArrayList<>(rows.warrants());
     e.warrantAuthorities = new ArrayList<>(rows.warrantAuthorities());
     e.facts = new ArrayList<>(rows.facts());
+    e.factTopics = new ArrayList<>(rows.factTopics());
     e.factEvidence = new ArrayList<>(rows.factEvidence());
     e.identifications = new ArrayList<>(rows.identifications());
     e.edges = new ArrayList<>(rows.edges());
@@ -55,7 +57,7 @@ final class RowsEdit {
   }
 
   PaperRows rows() {
-    return new PaperRows(paper, signers, signature, affidavit, authorities, evidence, legal, warrants, warrantAuthorities, facts, factEvidence, identifications, edges,
+    return new PaperRows(paper, signers, signature, affidavit, authorities, evidence, legal, warrants, warrantAuthorities, facts, factTopics, factEvidence, identifications, edges,
         denials, denialEvidence, denialIdentifications);
   }
 

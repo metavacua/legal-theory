@@ -44,7 +44,7 @@ import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
 import io.github.metavacua.rule11.domain.legal.Warrant;
 import io.github.metavacua.rule11.domain.paper.Body;
-import io.github.metavacua.rule11.domain.paper.Content;
+import io.github.metavacua.rule11.domain.paper.PaperContent;
 import io.github.metavacua.rule11.domain.paper.Court;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.LinkBasis;
@@ -94,11 +94,14 @@ public final class RowsToPaper {
 
   // ------------------------------------------------------------------------------------------------ small helpers
 
-  /** Runs a construction and says which row it was for if the model refuses it. */
+  /**
+   * Runs a construction and says which row it was for if the model refuses it: a constructor of the model refuses with an {@link IllegalArgumentException}, and this
+   * class refuses with a {@link CorruptStoreException}. Any other exception is a mistake in the program, not a fact about the store, and passes through as it is.
+   */
   private static <T> T at(String what, Supplier<T> build) {
     try {
       return build.get();
-    } catch (RuntimeException e) {
+    } catch (IllegalArgumentException | CorruptStoreException e) {
       throw new CorruptStoreException(what + ": " + e.getMessage(), e);
     }
   }
@@ -120,8 +123,8 @@ public final class RowsToPaper {
     }
   }
 
-  private static Optional<Statement> optionalStatement(String column, String text) {
-    return text.isEmpty() ? Optional.empty() : Optional.of(statement(column, text));
+  private static Optional<Statement> optionalStatement(String column, Optional<String> text) {
+    return text.map(t -> statement(column, t));
   }
 
   private static LocalDate date(String column, String text) {
@@ -175,8 +178,9 @@ public final class RowsToPaper {
           .orElseThrow(() -> corrupt("the paper is presented under the regime '" + p.regimeId() + "', which the catalogue does not know"));
       Header header = new Header(new PaperId(p.id()), enumOf(PaperCategory.class, "paper.category", p.category()), statement("paper.title", p.title()),
           new Court(p.court()), statement("paper.matter", p.matter()), statement("paper.proponent", p.proponent()), date("paper.doc_date", p.docDate()));
-      Body body = new Body(new PurposeStatement(statement("paper.purpose_text", p.purposeText())), legal(), facts(), denials(), links(), verification());
-      Content<Regime> content = new Content<>(regime, header, body);
+      Body body = new Body(new PurposeStatement(statement("paper.purpose_text", p.purposeText())), legal(), facts(), denials(), links(), verification(),
+          optionalStatement("paper.inquiry_text", p.inquiryText()));
+      PaperContent<Regime> content = new PaperContent<>(regime, header, body);
       return switch (p.state()) {
         case "UNSIGNED" -> {
           if (rows.signature().isPresent() || !rows.signers().isEmpty()) throw corrupt("the paper is UNSIGNED and has a signature or a signer");
@@ -277,7 +281,7 @@ public final class RowsToPaper {
           r.source(), r.locator(), r.retrieved().map(d -> date("evidence.retrieved", d)), r.sha256().map(d -> digest("evidence.sha256", d)), held(r.heldInRepository()));
     }
 
-    private EvidenceLink link(String evidenceId, String derivation, String column) {
+    private EvidenceLink link(String evidenceId, Optional<String> derivation, String column) {
       EvidenceItem item = items.get(evidenceId);
       if (item == null) throw corrupt("it cites the evidence '" + evidenceId + "', which the store does not have");
       return new EvidenceLink(item, optionalStatement(column, derivation));
@@ -286,10 +290,12 @@ public final class RowsToPaper {
     private List<FactualContention> facts() {
       Map<String, List<FactEvidenceRow>> evidenceOf = group(rows.factEvidence(), FactEvidenceRow::factId);
       Map<String, List<IdentificationRow>> identificationsOf = group(rows.identifications(), IdentificationRow::factId);
+      Map<String, List<FactTopicRow>> topicsOf = group(rows.factTopics(), FactTopicRow::factId);
       List<FactualContention> out = new ArrayList<>();
       for (FactualContentionRow r : rows.facts()) {
         out.add(at("factual contention " + r.id(), () -> new FactualContention(new FactId(r.id()), r.seq(), statement("factual_contention.text", r.text()),
-            support(evidenceOf.getOrDefault(r.id(), List.of()), identificationsOf.getOrDefault(r.id(), List.of())))));
+            support(evidenceOf.getOrDefault(r.id(), List.of()), identificationsOf.getOrDefault(r.id(), List.of())),
+            topicsOf.getOrDefault(r.id(), List.of()).stream().map(FactTopicRow::topic).collect(Collectors.toSet()))));
       }
       return out;
     }
@@ -302,27 +308,30 @@ public final class RowsToPaper {
         return new Anticipated(identified, source(identifications));
       }
       for (IdentificationRow i : identifications)
-        if (!i.sourceRef().isEmpty() || !i.sourceHref().isEmpty())
-          throw corrupt("it has evidence and an identification of it names the source '" + i.sourceRef() + "'; the model keeps a source for a contention that is only identified");
+        if (i.sourceRef().isPresent() || i.sourceHref().isPresent())
+          throw corrupt("it has evidence and an identification of it names the source '" + i.sourceRef().or(i::sourceHref).orElseThrow()
+              + "'; the model keeps a source for a contention that is only identified");
       List<EvidenceLink> links = evidence.stream().map(e -> link(e.evidenceId(), e.derivation(), "fact_evidence.derivation")).toList();
       return new Evidenced(links, identifications.stream().map(this::identification).toList());
     }
 
     private Identification identification(IdentificationRow i) {
-      return new Identification(statement("identification.what", i.what()), StoredDetail.read("identification.why_likely", i.whyLikely()),
-          StoredDetail.read("identification.plan", i.plan()));
+      return new Identification(statement("identification.what", i.what()), optionalStatement("identification.why_likely", i.whyLikely()),
+          optionalStatement("identification.plan", i.plan()));
     }
 
     /** The model has one source per anticipated contention, and the store has one per identification: they must agree. */
     private Optional<SourceRef> source(List<IdentificationRow> identifications) {
-      Set<List<String>> sources = identifications.stream().map(i -> List.of(i.sourceRef(), i.sourceHref())).collect(Collectors.toCollection(LinkedHashSet::new));
-      if (sources.size() > 1) throw corrupt("its identifications name different sources: " + sources);
+      Set<List<Optional<String>>> sources = identifications.stream().map(i -> List.of(i.sourceRef(), i.sourceHref())).collect(Collectors.toCollection(LinkedHashSet::new));
+      if (sources.size() > 1)
+        throw corrupt("its identifications name different sources: "
+            + sources.stream().map(s -> s.get(0).orElse("(no source)") + " -> " + s.get(1).orElse("(no link)")).collect(Collectors.joining(", ")));
       IdentificationRow first = identifications.get(0);
       if (first.sourceRef().isEmpty()) {
-        if (!first.sourceHref().isEmpty()) throw corrupt("its identifications have a link and no source");
+        if (first.sourceHref().isPresent()) throw corrupt("its identifications have a link and no source");
         return Optional.empty();
       }
-      return Optional.of(new SourceRef(first.sourceRef(), first.sourceHref().isEmpty() ? Optional.empty() : Optional.of(first.sourceHref())));
+      return Optional.of(new SourceRef(first.sourceRef().get(), first.sourceHref()));
     }
 
     private List<SupportsLink> links() {
@@ -336,9 +345,9 @@ public final class RowsToPaper {
     // ---- (b)(4)
 
     private Denials denials() {
-      String statement = rows.paper().denialsStatement();
-      if (rows.denials().isEmpty()) return statement.isEmpty() ? new Denials.None() : new Denials.NoneStated(statement("paper.denials_statement", statement));
-      if (!statement.isEmpty()) throw corrupt("the paper states that it denies nothing and also lists denials");
+      Optional<String> statement = rows.paper().denialsStatement();
+      if (rows.denials().isEmpty()) return statement.isEmpty() ? new Denials.None() : new Denials.NoneStated(statement("paper.denials_statement", statement.get()));
+      if (statement.isPresent()) throw corrupt("the paper states that it denies nothing and also lists denials");
       Map<String, List<DenialEvidenceRow>> evidenceOf = group(rows.denialEvidence(), DenialEvidenceRow::denialId);
       Map<String, List<DenialIdentificationRow>> identificationOf = group(rows.denialIdentifications(), DenialIdentificationRow::denialId);
       List<Denial> out = new ArrayList<>();

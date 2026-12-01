@@ -9,6 +9,7 @@ import java.nio.file.Path;
 import java.sql.SQLException;
 import java.time.LocalDate;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
 
@@ -20,7 +21,6 @@ import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.DenialId;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
-import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.factual.EvidenceId;
 import io.github.metavacua.rule11.domain.factual.EvidenceItem;
 import io.github.metavacua.rule11.domain.factual.EvidenceKind;
@@ -47,9 +47,14 @@ import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.SupportsLink;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
+import io.github.metavacua.rule11.domain.TestRegimes;
+import io.github.metavacua.rule11.domain.regime.Ccp1287;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.domain.regime.Frcp11AndCcp1287;
+import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
 import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
+import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
 import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
 import io.github.metavacua.rule11.shared.Statement;
 import io.github.metavacua.rule11.support.Fixtures;
@@ -115,7 +120,7 @@ class SqlitePaperRepositoryTest {
   @Test
   void aDenialThatCitesEvidenceThatNoContentionCitesIsFoundAgainWithIt() {
     // the evidence of a paper is what its contentions cite and what its denials cite; the other fixtures have no item that only a denial cites
-    EvidenceItem only = new EvidenceItem(new EvidenceId("EV-DEN1"), EvidenceKind.COMPILED_FINDINGS, s("the evidence that only a denial cites"), "evidence/fixture-denial.md", "",
+    EvidenceItem only = new EvidenceItem(new EvidenceId("EV-DEN1"), EvidenceKind.COMPILED_FINDINGS, s("the evidence that only a denial cites"), "evidence/fixture-denial.md", Optional.empty(),
         Optional.empty(), Optional.empty(), true);
     Denial denial = new Denial(new DenialId("DN-D1"), s("The only denial rests on evidence that no contention cites."), new WarrantedOnEvidence(List.of(EvidenceLink.of(only))));
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
@@ -129,7 +134,7 @@ class SqlitePaperRepositoryTest {
   @Test
   void aDenialKeepsTheDerivationOfItsEvidenceAndEveryDetailThatTheSignerStates() {
     // in the other fixtures no denial derives its evidence, and every denial that rests on belief leaves its plan unstated: nothing else would show these columns
-    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-DEN2"), EvidenceKind.WEB_PAGE, s("the page that a denial derives"), "https://example.invalid/denial-page", "section 2",
+    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-DEN2"), EvidenceKind.WEB_PAGE, s("the page that a denial derives"), "https://example.invalid/denial-page", Optional.of("section 2"),
         Optional.of(LocalDate.of(2000, 3, 4)), Optional.empty(), false);
     Denial derived = new Denial(new DenialId("DK-D1"), s("The first denial rests on evidence that a query derives."),
         new WarrantedOnEvidence(List.of(new EvidenceLink(item, Optional.of(s("SELECT 1 (a placeholder query)"))))));
@@ -247,7 +252,7 @@ class SqlitePaperRepositoryTest {
     int rows = rowsInAllTables(store);
 
     EvidenceItem changed = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("the same id, another description"),
-        PersistenceFixtures.PAGE.source(), "", PersistenceFixtures.PAGE.retrieved(), PersistenceFixtures.PAGE.digest(), false);
+        PersistenceFixtures.PAGE.source(), Optional.empty(), PersistenceFixtures.PAGE.retrieved(), PersistenceFixtures.PAGE.digest(), false);
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
     FactualContention fact = new FactualContention(new FactId("PG-F1"), 1, s("A fact."), Evidenced.by(List.of(EvidenceLink.of(changed))));
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("PG"), s("A paper")),
@@ -325,6 +330,75 @@ class SqlitePaperRepositoryTest {
     assertEquals(rows, rowsInAllTables(store));
   }
 
+  // ------------------------------------------------------------------------------------------------ regimes: several may bind one paper, and a capability is optional
+
+  private static <R extends Regime> UnsignedPaper<R> under(R regime, String id) {
+    UnsignedPaper<Frcp11> basis = PersistenceFixtures.unsigned(id);
+    return UnsignedPaper.draft(regime, basis.header(), basis.body());
+  }
+
+  @Test
+  void aPaperUnderEachOfTheStandardRegimesIsFoundAgainEqualUnderThatRegime() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    SqlitePaperRepository repository = store.repository();
+    UnsignedPaper<Frcp11> rule = under(new Frcp11(), "RG1");
+    UnsignedPaper<Ccp1287> california = under(new Ccp1287(), "RG2");
+    UnsignedPaper<Frcp11AndCcp1287> both = under(new Frcp11AndCcp1287(), "RG3");
+    SignedPaper<Frcp11AndCcp1287> bothSigned = under(new Frcp11AndCcp1287(), "RG4").sign(PersistenceFixtures.signed("RG4X").signature());
+    for (Paper<? extends Regime> paper : List.of(rule, california, both, bothSigned)) repository.save(paper);
+
+    assertEquals(rule, repository.find(rule.id()).orElseThrow());
+    assertEquals(california, repository.find(california.id()).orElseThrow());
+    assertEquals(both, repository.find(both.id()).orElseThrow());
+    assertEquals(bothSigned, repository.find(bothSigned.id()).orElseThrow());
+    assertEquals(new Frcp11AndCcp1287(), repository.find(both.id()).orElseThrow().regime(), "the regime that both rules bind is a regime of its own, a row");
+    assertEquals(List.of(List.of("CCP 128.7", "PRIMARILY", "21", "SECONDARY_ONLY"), List.of("FRCP 11", "ANY", "21", "PRIMARY_TEXT"),
+        List.of("FRCP 11 + CCP 128.7", "ANY", "21", "SECONDARY_ONLY")), store.rows("SELECT id, improper_purpose_scope, safe_harbor_days, source_status FROM regime ORDER BY id"));
+    assertEquals(15, store.count("SELECT count(*) FROM regime_excluded_category"), "five categories for each of the three regimes");
+    assertEquals(List.of(), store.violatingViews());
+  }
+
+  @Test
+  void aPaperUnderARegimeThatHasNoSafeHarborIsStoredWithNullAndFoundAgain() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    RegimeCatalogue catalogue = RegimeCatalogue.of(Map.of("PLAIN", new TestRegimes.Plain(), "RULE WITHOUT HARBOR", new TestRegimes.ExcludesNothing(),
+        "FORTNIGHT", new TestRegimes.FortnightHarbor()));
+    SqlitePaperRepository repository = new SqlitePaperRepository(store.url(), catalogue);
+    UnsignedPaper<TestRegimes.Plain> plain = under(new TestRegimes.Plain(), "RH1");
+    UnsignedPaper<TestRegimes.ExcludesNothing> rule = under(new TestRegimes.ExcludesNothing(), "RH2");
+    UnsignedPaper<TestRegimes.FortnightHarbor> fortnight = under(new TestRegimes.FortnightHarbor(), "RH3");
+    repository.save(plain);
+    repository.save(rule);
+    repository.save(fortnight);
+
+    assertEquals(plain, repository.find(plain.id()).orElseThrow());
+    assertEquals(rule, repository.find(rule.id()).orElseThrow());
+    assertEquals(fortnight, repository.find(fortnight.id()).orElseThrow());
+    assertEquals(List.of(List.of("FORTNIGHT", "14"), List.of("PLAIN", "NULL"), List.of("RULE WITHOUT HARBOR", "NULL")),
+        store.rows("SELECT id, coalesce(safe_harbor_days, 'NULL') FROM regime ORDER BY id"), "a capability that a regime lacks is NULL, and a regime that has it is not refused for it");
+  }
+
+  @Test
+  void aRegimeThatTheCatalogueDoesNotKnowCannotBeStoredAndAMapMakesAnyRegimeKnown() {
+    TestStore store = TestStore.in(dir);
+    UnstorablePaperException refused = assertThrows(UnstorablePaperException.class, () -> store.repository().save(under(new TestRegimes.Plain(), "RI1")));
+    assertTrue(refused.getMessage().contains("does not know"), refused.getMessage());
+    SqlitePaperRepository known = new SqlitePaperRepository(store.url(), RegimeCatalogue.of(Map.of("PLAIN", new TestRegimes.Plain())));
+    known.save(under(new TestRegimes.Plain(), "RI2"));
+    assertEquals(new TestRegimes.Plain(), known.find(new PaperId("RI2")).orElseThrow().regime());
+    assertThrows(CorruptStoreException.class, () -> store.repository().find(new PaperId("RI2")), "a store whose catalogue does not know the regime refuses the paper it holds");
+  }
+
+  @Test
+  void aStoredRegimeThatHasASafeHarborWhereThePapersRegimeHasNoneIsRefusedWhole() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    store.execute("INSERT INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES ('PLAIN', 'ANY', 21, 'SECONDARY_ONLY')");
+    SqlitePaperRepository repository = new SqlitePaperRepository(store.url(), RegimeCatalogue.of(Map.of("PLAIN", new TestRegimes.Plain())));
+    UnstorablePaperException refused = assertThrows(UnstorablePaperException.class, () -> repository.save(under(new TestRegimes.Plain(), "RJ1")));
+    assertTrue(refused.getMessage().contains("PLAIN"), refused.getMessage());
+    assertEquals(1, rowsInAllTables(store), "only the regime that was there");
+  }
+
   // ------------------------------------------------------------------------------------------------ what the store cannot hold
 
   private static UnsignedPaper<Frcp11> withBody(String id, Body body) {
@@ -344,7 +418,7 @@ class SqlitePaperRepositoryTest {
 
   @Test
   void twoDifferentItemsOfEvidenceWithOneIdInOnePaperAreRefused() throws SQLException {
-    EvidenceItem other = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("another"), "https://example.invalid/other", "", Optional.empty(), Optional.empty(), false);
+    EvidenceItem other = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("another"), "https://example.invalid/other", Optional.empty(), Optional.empty(), Optional.empty(), false);
     FactualContention a = new FactualContention(new FactId("UA-F1"), 1, s("A."), Evidenced.by(List.of(EvidenceLink.of(PersistenceFixtures.PAGE))));
     FactualContention b = new FactualContention(new FactId("UA-F2"), 2, s("B."), Evidenced.by(List.of(EvidenceLink.of(other))));
     assertUnstorable(withBody("UA", bodyWith(List.of(), List.of(a, b), List.of())), "EV-PF1");
@@ -385,18 +459,33 @@ class SqlitePaperRepositoryTest {
   }
 
   @Test
-  void aDetailThatStatesTheStoresSentinelIsRefusedBecauseItWouldComeBackNotStated() throws SQLException {
-    Identification sentinel = new Identification(s("a thing"), new Detail.Stated(s("not stated in the source")), new Detail.NotStated());
+  void whateverTheSignerWritesIsStoredAndNoTextIsASentinelForADetailThatIsAbsent() throws SQLException {
+    // no text stands for "not stated": the words that the store once used for it are an ordinary statement, and a detail that is absent is NULL
+    Identification words = new Identification(s("a thing"), Optional.of(s("not stated in the source")), Optional.of(s("not stated in the source")));
+    Identification absent = Identification.of(s("another thing"));
     FactualContention fact = new FactualContention(new FactId("UF-F1"), 1, s("A."),
-        new io.github.metavacua.rule11.domain.factual.Anticipated(List.of(sentinel), Optional.empty()));
-    assertUnstorable(withBody("UF", bodyWith(List.of(), List.of(fact), List.of())), "not stated in the source");
+        new io.github.metavacua.rule11.domain.factual.Anticipated(List.of(words, absent), Optional.empty()));
+    UnsignedPaper<Frcp11> paper = withBody("UF", bodyWith(List.of(), List.of(fact), List.of()));
+    TestStore store = TestStore.in(dir);
+    store.repository().save(paper);
+    assertEquals(paper, store.repository().find(paper.id()).orElseThrow());
+    assertEquals(List.of(List.of("a thing", "not stated in the source", "not stated in the source"), List.of("another thing", "NULL", "NULL")),
+        store.rows("SELECT what, coalesce(why_likely, 'NULL'), coalesce(plan, 'NULL') FROM identification ORDER BY id"));
   }
 
   @Test
-  void aSourceWhoseLinkIsEmptyIsRefusedBecauseItWouldComeBackWithoutALink() throws SQLException {
-    FactualContention fact = new FactualContention(new FactId("UG-F1"), 1, s("A."), new io.github.metavacua.rule11.domain.factual.Anticipated(
-        List.of(Identification.of(s("a thing"))), Optional.of(new SourceRef("a label", Optional.of("")))));
-    assertUnstorable(withBody("UG", bodyWith(List.of(), List.of(fact), List.of())), "empty link");
+  void everyColumnThatMayBeAbsentIsNullWhenItIsAbsentAndNeverTheEmptyString() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    store.repository().save(Fixtures.smallest());
+    store.repository().save(PersistenceFixtures.unsigned("EA"));
+    assertEquals(List.of("NULL"), store.rows("SELECT coalesce(denials_statement, 'NULL') FROM paper WHERE id = 'FX0'").stream().map(r -> r.get(0)).toList());
+    for (String column : List.of("paper.denials_statement", "evidence.locator", "legal_contention.heading", "fact_evidence.derivation", "denial_evidence.derivation",
+        "identification.why_likely", "identification.plan", "identification.source_ref", "identification.source_href")) {
+      String[] at = column.split("\\.");
+      assertEquals(0, store.count("SELECT count(*) FROM " + at[0] + " WHERE " + at[1] + " = ''"), at[0] + " holds the empty string for " + at[1]);
+    }
+    assertEquals(1, store.count("SELECT count(*) FROM identification WHERE source_ref IS NULL AND source_href IS NULL AND why_likely IS NULL AND plan IS NULL"),
+        "the one identification that states only what it identifies, and has no source");
   }
 
   @Test
@@ -410,43 +499,66 @@ class SqlitePaperRepositoryTest {
   // ------------------------------------------------------------------------------------------------ (b) the topics of factual contentions
 
   @Test
-  void factsOnTopicsSelectsTheContentionsOfThePaperThatCarryAnyOfTheTopics() throws SQLException {
+  void theSignersAccountOfTheInquiryIsStoredAsWrittenAndFoundAgainAndNoAccountIsNull() throws SQLException {
     TestStore store = TestStore.in(dir);
-    SqlitePaperRepository repository = store.repository();
-    repository.save(PersistenceFixtures.unsigned("TA"));
-    repository.save(PersistenceFixtures.signed("TB"));
-    // the model has no topics: they are labels in the store, put there by whoever selects, as tools/lift.py does
-    store.execute("UPDATE factual_contention SET topic = 'restraint' WHERE id IN ('TA-F1', 'TB-F1')", "UPDATE factual_contention SET topic = 'disclosure' WHERE id IN ('TA-F2', 'TB-F2')");
-    PaperId paper = new PaperId("TA");
-
-    assertEquals(Set.of(new FactId("TA-F1")), repository.factsOnTopics(paper, Set.of("restraint")));
-    assertEquals(Set.of(new FactId("TA-F2")), repository.factsOnTopics(paper, Set.of("disclosure", "nothing")));
-    assertEquals(Set.of(new FactId("TA-F1"), new FactId("TA-F2")), repository.factsOnTopics(paper, Set.of("restraint", "disclosure")));
-    assertEquals(Set.of(), repository.factsOnTopics(paper, Set.of("nothing")));
-    assertEquals(Set.of(new FactId("TB-F1")), repository.factsOnTopics(new PaperId("TB"), Set.of("restraint")), "the contentions of another paper are not the paper's");
+    UnsignedPaper<Frcp11> with = PersistenceFixtures.unsigned("IA");
+    SignedPaper<Frcp11> without = PersistenceFixtures.signed("IB");
+    store.repository().save(with);
+    store.repository().save(without);
+    assertEquals(Optional.of(PersistenceFixtures.INQUIRY), store.repository().find(with.id()).orElseThrow().body().inquiry());
+    assertEquals(Optional.empty(), store.repository().find(without.id()).orElseThrow().body().inquiry());
+    assertEquals(List.of(List.of("IA", PersistenceFixtures.INQUIRY.text()), List.of("IB", "NULL")), store.rows("SELECT id, coalesce(inquiry_text, 'NULL') FROM paper ORDER BY id"));
   }
 
   @Test
-  void factsOnTopicsAsksForNothingWhenThereIsNoTopicToAskFor() throws SQLException {
+  void aPaperIsFoundAgainWithTheTopicsOfItsFactualContentions() throws SQLException {
     TestStore store = TestStore.in(dir);
-    SqlitePaperRepository repository = store.repository();
-    repository.save(PersistenceFixtures.unsigned("TC"));
-    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TC"), Set.of()));
-    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TC"), Set.of("")), "a contention with no topic carries none, so the empty topic names nothing");
-    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TC"), Set.of("", "nothing")), "not even when it is asked for with a topic that names nothing either");
-    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("NOPE"), Set.of("restraint")), "a paper that is not stored has no contentions");
-    assertThrows(NullPointerException.class, () -> repository.factsOnTopics(new PaperId("TC"), null));
+    UnsignedPaper<Frcp11> paper = PersistenceFixtures.unsigned("TA");
+    store.repository().save(paper);
+    Paper<? extends Regime> found = store.repository().find(paper.id()).orElseThrow();
+    assertEquals(paper, found);
+    assertEquals(Set.of("restraint"), found.body().facts().get(0).topics());
+    assertEquals(Set.of("disclosure", "evidence"), found.body().facts().get(1).topics());
+    assertEquals(Set.of(), found.body().facts().get(2).topics());
+    assertEquals(List.of(List.of("TA-F1", "restraint"), List.of("TA-F2", "disclosure"), List.of("TA-F2", "evidence")),
+        store.rows("SELECT fact_id, topic FROM fact_topic ORDER BY rowid"), "the topics are written in a fixed order, and a contention that has none has no row");
+  }
+
+  private static UnsignedPaper<? extends Regime> unsigned(Paper<? extends Regime> paper) {
+    if (paper instanceof UnsignedPaper<? extends Regime> unsigned) return unsigned;
+    throw new AssertionError("the paper " + paper.id() + " is not unsigned");
   }
 
   @Test
-  void aTopicIsBoundAndNeverRead() throws SQLException {
+  void aSelectionMadeFromThePaperThatWasFoundIsTheSelectionMadeFromTheOriginal() {
+    // a paper copied through the port keeps its topics, so a selection (an essay on demand) still selects: the topics were once a column that the model did not have,
+    // and a copy of a paper selected nothing, in silence
+    UnsignedPaper<Frcp11> original = PersistenceFixtures.unsigned("TB");
+    SqlitePaperRepository repository = TestStore.in(dir).repository();
+    repository.save(original);
+    UnsignedPaper<? extends Regime> found = unsigned(repository.find(original.id()).orElseThrow());
+
+    Set<String> topics = Set.of("restraint", "disclosure");
+    Set<FactId> fromOriginal = original.body().factsOnTopics(topics);
+    assertEquals(Set.of(new FactId("TB-F1"), new FactId("TB-F2")), fromOriginal);
+    assertEquals(fromOriginal, found.body().factsOnTopics(topics));
+    assertEquals(Set.of(new FactId("TB-F2")), found.body().factsOnTopics(Set.of("evidence", "nothing")));
+    assertEquals(Set.of(), found.body().factsOnTopics(Set.of("nothing")));
+
+    PaperId essay = new PaperId("TB-essay");
+    assertEquals(original.restrictedTo(essay, s("An essay"), fromOriginal), found.restrictedTo(essay, s("An essay"), found.body().factsOnTopics(topics)));
+  }
+
+  @Test
+  void aTopicWithQuotesAndSqlInItIsKeptAsItIs() throws SQLException {
+    FactualContention fact = new FactualContention(new FactId("TD-F1"), 1, s("A."), Evidenced.by(List.of(EvidenceLink.of(PersistenceFixtures.PAGE))),
+        Set.of("it's", "x') OR ('1' = '1", "\u65E5\u672C\u8A9E; DROP TABLE paper; --"));
+    UnsignedPaper<Frcp11> paper = withBody("TD", bodyWith(List.of(), List.of(fact), List.of()));
     TestStore store = TestStore.in(dir);
-    SqlitePaperRepository repository = store.repository();
-    repository.save(PersistenceFixtures.unsigned("TD"));
-    store.execute("UPDATE factual_contention SET topic = 'it''s' WHERE id = 'TD-F1'");
-    assertEquals(Set.of(new FactId("TD-F1")), repository.factsOnTopics(new PaperId("TD"), Set.of("it's")));
-    assertEquals(Set.of(), repository.factsOnTopics(new PaperId("TD"), Set.of("x') OR ('1' = '1")));
-    assertEquals(3, store.count("SELECT count(*) FROM factual_contention"));
+    store.repository().save(paper);
+    assertEquals(paper, store.repository().find(paper.id()).orElseThrow());
+    assertEquals(3, store.count("SELECT count(*) FROM fact_topic"));
+    assertEquals(1, store.count("SELECT count(*) FROM paper"));
   }
 
   // ------------------------------------------------------------------------------------------------ text is kept as it is
@@ -482,7 +594,7 @@ class SqlitePaperRepositoryTest {
   @Test
   void datesAtTheEdgesOfTheRangeThatTheStoreHoldsAreKept() {
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
-    EvidenceItem oldest = new EvidenceItem(new EvidenceId("EV-DA"), EvidenceKind.WEB_PAGE, s("an item"), "https://example.invalid/da", "",
+    EvidenceItem oldest = new EvidenceItem(new EvidenceId("EV-DA"), EvidenceKind.WEB_PAGE, s("an item"), "https://example.invalid/da", Optional.empty(),
         Optional.of(LocalDate.of(0, 1, 1)), Optional.empty(), false);
     FactualContention fact = new FactualContention(new FactId("DA-F1"), 1, s("A."), Evidenced.by(List.of(EvidenceLink.of(oldest))));
     Header header = new Header(new PaperId("DA"), small.header().category(), small.header().title(), small.header().court(), small.header().matter(),

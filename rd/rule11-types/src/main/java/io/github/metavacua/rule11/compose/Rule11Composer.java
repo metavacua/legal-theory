@@ -69,7 +69,6 @@ import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.factual.EvidenceItem;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
@@ -84,6 +83,7 @@ import io.github.metavacua.rule11.domain.legal.Warrant;
 import io.github.metavacua.rule11.domain.paper.Body;
 import io.github.metavacua.rule11.domain.paper.Header;
 import io.github.metavacua.rule11.domain.paper.Paper;
+import io.github.metavacua.rule11.domain.paper.PaperContent;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
@@ -141,7 +141,7 @@ public final class Rule11Composer {
       case UnsignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> u when u.regime() instanceof Rule11 r ->
           Optional.<Document<? extends SignaturePart>>of(compose(UnsignedPaper.draft(r, u.header(), u.body())));
       case SignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> s when s.regime() instanceof Rule11 r ->
-          Optional.<Document<? extends SignaturePart>>of(compose(new SignedPaper<>(new io.github.metavacua.rule11.domain.paper.Content<>(r, s.header(), s.body()), s.signature())));
+          Optional.<Document<? extends SignaturePart>>of(compose(new SignedPaper<>(new PaperContent<>(r, s.header(), s.body()), s.signature())));
       case UnsignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> u -> Optional.empty();
       case SignedPaper<? extends io.github.metavacua.rule11.domain.regime.Regime> s -> Optional.empty();
     };
@@ -269,27 +269,20 @@ public final class Rule11Composer {
         Optional.of(identified).filter(l -> !l.isEmpty()).map(IdentifiedSubsection::new));
   }
 
-  /** The sentences of the identifications. What the contention's own text already states is not said again. What the signer does not state is not said. */
+  /** The sentences of the identifications. What is the contention's own sentence is not said again. What the signer does not state is not said. */
   private List<IdentificationGroup> groups(FactualContention f, List<Identification> identifications) {
     List<IdentificationGroup> out = new ArrayList<>();
     int j = 0;
     for (Identification i : identifications) {
       j++;
       String at = "identification[" + j + "]";
-      Optional<SpecificSentence> specific = f.text().alreadyStates(i.what()) ? Optional.empty()
+      Optional<SpecificSentence> specific = f.text().sameSentenceAs(i.what()) ? Optional.empty()
           : Optional.of(new SpecificSentence(new Content(i.what(), Origin.of(f.id(), at + "/what"))));
-      Optional<LikelySentence> likely = stated(i.whyLikely()).map(s -> new LikelySentence(new Content(s, Origin.of(f.id(), at + "/why"))));
-      Optional<PlanSentence> plan = stated(i.plan()).map(s -> new PlanSentence(new Content(s, Origin.of(f.id(), at + "/plan"))));
+      Optional<LikelySentence> likely = i.whyLikely().map(s -> new LikelySentence(new Content(s, Origin.of(f.id(), at + "/why"))));
+      Optional<PlanSentence> plan = i.plan().map(s -> new PlanSentence(new Content(s, Origin.of(f.id(), at + "/plan"))));
       if (specific.isPresent() || likely.isPresent() || plan.isPresent()) out.add(new IdentificationGroup(specific, likely, plan));
     }
     return out;
-  }
-
-  private Optional<io.github.metavacua.rule11.shared.Statement> stated(Detail d) {
-    return switch (d) {
-      case Detail.Stated s -> Optional.of(s.text());
-      case Detail.NotStated n -> Optional.empty();
-    };
   }
 
   private Datum source(FactualContention f, SourceRef s) {

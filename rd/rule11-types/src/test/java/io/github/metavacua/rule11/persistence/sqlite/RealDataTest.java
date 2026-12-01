@@ -8,14 +8,16 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
+import java.util.Optional;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
@@ -24,6 +26,9 @@ import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
 import io.github.metavacua.rule11.domain.regime.Regime;
+import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
+import io.github.metavacua.rule11.persistence.row.PaperToRows;
+import io.github.metavacua.rule11.persistence.row.RegimeRows;
 
 /**
  * The repository's own certification, as {@code tools/lift.py} loads it into the schema: paper P1. The file {@code data.sqlite} is made by running that tool and
@@ -42,8 +47,10 @@ class RealDataTest {
     Path copy = dir.resolve("lifted.sqlite");
     Files.copy(DATA, copy);
     TestStore store = TestStore.at(copy);
-    assumeTrue(store.count("SELECT count(*) FROM sqlite_master WHERE type = 'table' AND name = 'affidavit'") == 1,
-        "data.sqlite was made by an earlier schema (it has no table affidavit); run tools/lift.py again to run this test");
+    // what lift.py made is a database of the schema that is on the class path now, or this test has nothing to say about it
+    String objects = "SELECT type, name, sql FROM sqlite_master ORDER BY type, name";
+    assumeTrue(store.rows(objects).equals(TestStore.in(dir).rows(objects)),
+        "data.sqlite was made by another schema than sql/schema.sql; run tools/lift.py again (run.sh does, in step 3) to run this test");
     return store;
   }
 
@@ -101,10 +108,28 @@ class RealDataTest {
     assertEquals(5, fifth.identifications().size());
     assertEquals("the evidence to be gathered", fifth.source().orElseThrow().label());
     for (var identification : fifth.identifications()) {
-      assertEquals(new Detail.NotStated(), identification.whyLikely());
-      assertEquals(new Detail.NotStated(), identification.plan());
+      assertEquals(Optional.empty(), identification.whyLikely());
+      assertEquals(Optional.empty(), identification.plan());
     }
     assertEquals(14, store.count("SELECT count(*) FROM supports_edge"));
+  }
+
+  @Test
+  void theRegimesThatLiftPyWritesAreTheRowsThatTheAdapterWritesForTheRegimesOfTheCatalogue() throws IOException, SQLException {
+    TestStore store = copyOfTheLiftedData();
+    RegimeCatalogue catalogue = RegimeCatalogue.standard();
+    PaperToRows toRows = new PaperToRows(catalogue);
+    List<List<String>> regimes = new ArrayList<>();
+    List<List<String>> excluded = new ArrayList<>();
+    for (String id : List.of("CCP 128.7", "FRCP 11", "FRCP 11 + CCP 128.7")) {
+      RegimeRows rows = toRows.regime(id, catalogue.find(id).orElseThrow());
+      regimes.add(List.of(id, rows.regime().improperPurposeScope(), rows.regime().safeHarborDays().isPresent() ? String.valueOf(rows.regime().safeHarborDays().getAsInt()) : "NULL",
+          rows.regime().sourceStatus()));
+      rows.excluded().forEach(e -> excluded.add(List.of(e.regimeId(), e.category())));
+    }
+    assertEquals(regimes, store.rows("SELECT id, improper_purpose_scope, coalesce(safe_harbor_days, 'NULL'), source_status FROM regime ORDER BY id"));
+    assertEquals(excluded.stream().sorted(Comparator.comparing((List<String> r) -> r.get(0)).thenComparing(r -> r.get(1))).toList(),
+        store.rows("SELECT regime_id, category FROM regime_excluded_category ORDER BY regime_id, category"));
   }
 
   @Test

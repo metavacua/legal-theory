@@ -2,11 +2,14 @@ package io.github.metavacua.rule11.domain.paper;
 
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
+import java.util.Set;
 
 import org.junit.jupiter.api.Test;
 
@@ -14,6 +17,7 @@ import io.github.metavacua.rule11.domain.Samples;
 import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
 import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.Denials;
+import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
 import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
@@ -30,6 +34,11 @@ class BodyTest {
 
   private static FactualContention fact(String id, int number) {
     return Samples.fact(id, number, "A factual contention " + id + " (a placeholder).", new Anticipated(List.of(Identification.of(Samples.s("what " + id))), java.util.Optional.empty()));
+  }
+
+  private static FactualContention fact(String id, int number, String... topics) {
+    return new FactualContention(new FactId(id), number, Samples.s("A factual contention " + id + " (a placeholder)."),
+        new Anticipated(List.of(Identification.of(Samples.s("what " + id))), java.util.Optional.empty()), Set.of(topics));
   }
 
   private static Denial denial(String id) {
@@ -86,6 +95,35 @@ class BodyTest {
   }
 
   @Test
+  void anIdNamesOneThingInABodyWhateverKindOfThingItIs() {
+    IllegalArgumentException legalAndFact = assertThrows(IllegalArgumentException.class,
+        () -> body(List.of(legal("X", 1)), List.of(fact("X", 1)), new Denials.None(), List.of()));
+    assertTrue(legalAndFact.getMessage().contains("the id X is used by a legal contention and by a factual contention"), legalAndFact.getMessage());
+
+    IllegalArgumentException legalAndDenial = assertThrows(IllegalArgumentException.class,
+        () -> body(List.of(legal("X", 1)), List.of(), new Denials.Some(List.of(denial("X"))), List.of()));
+    assertTrue(legalAndDenial.getMessage().contains("the id X is used by a legal contention and by a denial"), legalAndDenial.getMessage());
+
+    IllegalArgumentException factAndDenial = assertThrows(IllegalArgumentException.class,
+        () -> body(List.of(), List.of(fact("X", 1)), new Denials.Some(List.of(denial("X"))), List.of()));
+    assertTrue(factAndDenial.getMessage().contains("the id X is used by a factual contention and by a denial"), factAndDenial.getMessage());
+  }
+
+  @Test
+  void theRefusalOfAnIdOfTwoKindsNamesTheSmallestSuchIdWhateverTheOrderOfTheContentions() {
+    IllegalArgumentException e = assertThrows(IllegalArgumentException.class,
+        () -> body(List.of(legal("Z", 1), legal("B", 2)), List.of(fact("B", 1), fact("Z", 2)), new Denials.None(), List.of()));
+    assertTrue(e.getMessage().contains("the id B is used by"), e.getMessage());
+  }
+
+  @Test
+  void theSameIdsOfDifferentKindsInDifferentBodiesAreDifferentThings() {
+    assertDoesNotThrow(() -> body(List.of(legal("X", 1)), List.of(), new Denials.None(), List.of()));
+    assertDoesNotThrow(() -> body(List.of(), List.of(fact("X", 1)), new Denials.None(), List.of()));
+    assertDoesNotThrow(() -> body(List.of(), List.of(), new Denials.Some(List.of(denial("X"))), List.of()));
+  }
+
+  @Test
   void aLinkToALegalContentionThatThePaperDoesNotHaveIsRefused() {
     IllegalArgumentException e = assertThrows(IllegalArgumentException.class,
         () -> body(List.of(legal("L1", 1)), List.of(fact("F1", 1)), new Denials.None(), List.of(Samples.link("L9", "F1"))));
@@ -108,6 +146,32 @@ class BodyTest {
   void denialsThatAreNotListedAreNotCheckedForIds() {
     assertDoesNotThrow(() -> body(List.of(), List.of(), new Denials.None(), List.of()));
     assertDoesNotThrow(() -> body(List.of(), List.of(), new Denials.NoneStated(Samples.s("The paper denies nothing (a placeholder).")), List.of()));
+  }
+
+  @Test
+  void factsOnTopicsAreTheIdsOfTheFactsThatCarryAnyOfTheTopicsAndNoTopicSelectsAFactThatHasNone() {
+    Body b = body(List.of(), List.of(fact("F1", 1, "restraint"), fact("F2", 2, "disclosure", "record"), fact("F3", 3)), new Denials.None(), List.of());
+    assertEquals(Set.of(new FactId("F1")), b.factsOnTopics(Set.of("restraint")));
+    assertEquals(Set.of(new FactId("F2")), b.factsOnTopics(Set.of("record", "nothing")));
+    assertEquals(Set.of(new FactId("F1"), new FactId("F2")), b.factsOnTopics(Set.of("restraint", "disclosure")));
+    assertEquals(Set.of(new FactId("F1"), new FactId("F2")), b.factsOnTopics(Set.of("restraint", "disclosure", "record")), "a fact that carries two of the topics is in once");
+    assertEquals(Set.of(), b.factsOnTopics(Set.of("nothing")));
+    assertEquals(Set.of(), b.factsOnTopics(Set.of()));
+    assertEquals(Set.of(), body(List.of(), List.of(), new Denials.None(), List.of()).factsOnTopics(Set.of("restraint")));
+    assertThrows(NullPointerException.class, () -> b.factsOnTopics(null));
+    assertThrows(UnsupportedOperationException.class, () -> b.factsOnTopics(Set.of("restraint")).clear());
+  }
+
+  @Test
+  void theSignersAccountOfTheInquiryIsOptionalAndTheConstructorWithoutItGivesNone() {
+    Body without = body(List.of(), List.of(), new Denials.None(), List.of());
+    assertEquals(Optional.empty(), without.inquiry());
+    Body with = new Body(without.purpose(), without.legal(), without.facts(), without.denials(), without.links(), without.verification(),
+        Optional.of(Samples.s("The signer read the record and asked the witness (a placeholder).")));
+    assertEquals(Optional.of(Samples.s("The signer read the record and asked the witness (a placeholder).")), with.inquiry());
+    assertNotEquals(without, with, "the account is part of what a body is");
+    assertThrows(NullPointerException.class, () -> new Body(without.purpose(), without.legal(), without.facts(), without.denials(), without.links(), without.verification(), null));
+    assertThrows(IllegalArgumentException.class, () -> Samples.s("   "), "an account that says nothing is not an account: the statement refuses it");
   }
 
   @Test

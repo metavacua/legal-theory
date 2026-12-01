@@ -97,7 +97,7 @@ class UnsignedPaperTest {
   @Test
   void draftBuildsTheSamePaperAsTheConstructorsDo() {
     UnsignedPaper<Frcp11> paper = Fixtures.smallest();
-    assertEquals(paper, new UnsignedPaper<>(new Content<>(new Frcp11(), paper.header(), paper.body())));
+    assertEquals(paper, new UnsignedPaper<>(new PaperContent<>(new Frcp11(), paper.header(), paper.body())));
     assertEquals(paper, UnsignedPaper.draft(new Frcp11(), paper.header(), paper.body()));
   }
 
@@ -201,6 +201,21 @@ class UnsignedPaperTest {
     assertEquals(original.header().proponent(), selection.header().proponent());
     assertEquals(original.header().date(), selection.header().date());
     assertEquals(original.regime(), selection.regime());
+  }
+
+  @Test
+  void aSelectionKeepsTheSignersAccountOfTheInquiryAndTheTopicsOfTheFactsItKeeps() {
+    Body base = paperWithLinks().body();
+    Statement account = Samples.s("The signer read the record before presenting this paper (a placeholder).");
+    FactualContention onTopics = new FactualContention(new FactId("F5"), 5, Samples.s("A fact with topics (a placeholder)."),
+        new Anticipated(List.of(Identification.of(Samples.s("what F5"))), Optional.empty()), Set.of("record", "testing"));
+    List<FactualContention> facts = new java.util.ArrayList<>(base.facts());
+    facts.add(onTopics);
+    UnsignedPaper<Frcp11> original = Samples.pleading(new Body(base.purpose(), base.legal(), facts, base.denials(), base.links(), base.verification(), Optional.of(account)));
+    UnsignedPaper<Frcp11> selection = original.restrictedTo(NEW_ID, NEW_TITLE, original.body().factsOnTopics(Set.of("testing")));
+    assertEquals(Optional.of(account), selection.body().inquiry());
+    assertEquals(List.of("F5"), factIds(selection));
+    assertEquals(Set.of("record", "testing"), selection.body().facts().get(0).topics());
   }
 
   @Test

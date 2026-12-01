@@ -16,6 +16,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.NoSuchElementException;
 import java.util.Optional;
+import java.util.OptionalInt;
 import java.util.Set;
 import java.util.stream.Stream;
 
@@ -27,17 +28,22 @@ import org.junit.jupiter.api.io.TempDir;
 
 import io.github.metavacua.rule11.domain.denial.BeliefOrLackOfInformation;
 import io.github.metavacua.rule11.domain.denial.Denial;
+import io.github.metavacua.rule11.domain.denial.DenialId;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Detail;
+import io.github.metavacua.rule11.domain.factual.EvidenceId;
+import io.github.metavacua.rule11.domain.factual.EvidenceItem;
+import io.github.metavacua.rule11.domain.factual.EvidenceKind;
 import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
 import io.github.metavacua.rule11.domain.factual.Identification;
+import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
 import io.github.metavacua.rule11.domain.legal.Authority;
 import io.github.metavacua.rule11.domain.legal.ContentionId;
+import io.github.metavacua.rule11.domain.legal.ContentionKind;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.legal.NonfrivolousArgument;
@@ -49,8 +55,11 @@ import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.SignedPaper;
 import io.github.metavacua.rule11.domain.paper.SupportsLink;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
+import io.github.metavacua.rule11.domain.TestRegimes;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.domain.regime.Frcp11AndCcp1287;
 import io.github.metavacua.rule11.domain.regime.PaperCategory;
+import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
 import io.github.metavacua.rule11.domain.signature.Affidavit;
 import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
@@ -61,6 +70,10 @@ import io.github.metavacua.rule11.domain.signature.UnrepresentedParty;
 import io.github.metavacua.rule11.domain.signature.Verified;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
 import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
+import io.github.metavacua.rule11.persistence.row.PaperToRows;
+import io.github.metavacua.rule11.persistence.row.RegimeExcludedCategoryRow;
+import io.github.metavacua.rule11.persistence.row.RegimeRows;
+import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
 import io.github.metavacua.rule11.shared.Sha256;
 import io.github.metavacua.rule11.shared.Statement;
 
@@ -81,7 +94,7 @@ class DifferentialTest {
   /** What a case is about, so that the suite can show that it covers the cases the project needs. */
   private enum Theme {
     SIGNED, UNSIGNED, VERIFIED, NOT_VERIFIED, EXISTING_LAW, ARGUMENT, EVIDENCED, ANTICIPATED, WARRANTED_DENIAL, BELIEF_DENIAL, NO_DENIALS_STATED,
-    ATTORNEY, UNREPRESENTED_PARTY, EMPTY_LIST, FOREIGN_KEY, SCOPE, DUPLICATE_NUMBER, DUPLICATE_ID, DANGLING_LINK, VALUE
+    ATTORNEY, UNREPRESENTED_PARTY, EMPTY_LIST, FOREIGN_KEY, SCOPE, DUPLICATE_NUMBER, DUPLICATE_ID, DANGLING_LINK, VALUE, REGIME
   }
 
   private enum Database { REFUSES, REPORTS, ACCEPTS }
@@ -181,6 +194,27 @@ class DifferentialTest {
     return new Body(b.purpose(), legal, facts, b.denials(), links, b.verification());
   }
 
+  /** The id under which the store names the regime that Rule 11 and section 128.7 both bind. */
+  private static final String BOTH = "FRCP 11 + CCP 128.7";
+
+  /** The statements that put a regime in the database as the adapter would: the regime, and the categories that it excludes. */
+  private static List<String> regimeSql(String id, Regime regime) {
+    RegimeRows rows = new PaperToRows(RegimeCatalogue.standard()).regime(id, regime);
+    List<String> sql = new ArrayList<>();
+    sql.add("INSERT INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES ('" + rows.regime().id() + "', '" + rows.regime().improperPurposeScope() + "', "
+        + (rows.regime().safeHarborDays().isPresent() ? String.valueOf(rows.regime().safeHarborDays().getAsInt()) : "NULL") + ", '" + rows.regime().sourceStatus() + "')");
+    for (RegimeExcludedCategoryRow excluded : rows.excluded())
+      sql.add("INSERT INTO regime_excluded_category (regime_id, category) VALUES ('" + excluded.regimeId() + "', '" + excluded.category() + "')");
+    return sql;
+  }
+
+  /** The statements of a list, and then these. */
+  private static String[] then(List<String> first, String... more) {
+    List<String> all = new ArrayList<>(first);
+    all.addAll(List.of(more));
+    return all.toArray(String[]::new);
+  }
+
   private static Header headerOf(UnsignedPaper<Frcp11> paper, PaperCategory category) {
     Header h = paper.header();
     return new Header(h.id(), category, h.title(), h.court(), h.matter(), h.proponent(), h.date());
@@ -194,6 +228,14 @@ class DifferentialTest {
 
   private static Denial firstDenial() {
     return ((Denials.Some) U.body().denials()).denials().getFirst();
+  }
+
+  /** The body of the unsigned paper with one more denial. */
+  private static Body withDenial(Denial extra) {
+    List<Denial> denials = new ArrayList<>(((Denials.Some) U.body().denials()).denials());
+    denials.add(extra);
+    Body b = U.body();
+    return new Body(b.purpose(), b.legal(), b.facts(), new Denials.Some(denials), b.links(), b.verification());
   }
 
   // ------------------------------------------------------------------------------------------------ the defects
@@ -270,15 +312,21 @@ class DifferentialTest {
           "UPDATE legal_contention SET seq = 1 WHERE id = 'U1-L2'"),
       refused("two legal contentions with one id", EnumSet.of(Theme.DUPLICATE_ID), "UNIQUE constraint failed: legal_contention.id",
           forbids(IllegalArgumentException.class, () -> bodyWith(List.of(legal(0), legal(1), renamed(legal(1), legal(0).id().value(), 3)), U.body().facts(), List.of())),
-          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-L1', 'U1', 3, 'CLAIM', '', 'A third.')"),
+          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-L1', 'U1', 3, 'CLAIM', NULL, 'A third.')"),
       refused("a legal contention with no text", EnumSet.of(Theme.VALUE), "CHECK constraint failed: length(trim(text)) > 0",
           forbids(IllegalArgumentException.class, () -> s("   ")),
           "UPDATE legal_contention SET text = '   ' WHERE id = 'U1-L1'"),
+      refused("a legal contention with a heading that says nothing", EnumSet.of(Theme.VALUE), "CHECK constraint failed: heading IS NULL OR length(trim(heading)) > 0",
+          forbids(IllegalArgumentException.class, () -> new LegalContention(legal(0).id(), legal(0).number(), legal(0).kind(), Optional.of(s("   ")), legal(0).text(), legal(0).warrants())),
+          "UPDATE legal_contention SET heading = '   ' WHERE id = 'U1-L1'"),
+      accepted("a legal contention that has no heading", EnumSet.of(Theme.VALUE), BaseStore.UNSIGNED,
+          allows(() -> new LegalContention(legal(0).id(), legal(0).number(), legal(0).kind(), Optional.empty(), legal(0).text(), legal(0).warrants())),
+          "UPDATE legal_contention SET heading = NULL WHERE id = 'U1-L1'"),
 
       // ---- Rule 11(b)(3): factual contentions, in both alternatives
       reported("a factual contention with neither evidence nor identification", EnumSet.of(Theme.EMPTY_LIST, Theme.ANTICIPATED), BaseStore.UNSIGNED, "v_unsupported_fact",
           forbids(IllegalArgumentException.class, () -> new Anticipated(List.of(), Optional.empty())),
-          "INSERT INTO factual_contention (id, paper_id, seq, topic, text) VALUES ('U1-F4', 'U1', 4, '', 'A bare assertion.')"),
+          "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-F4', 'U1', 4, 'A bare assertion.')"),
       reported("an identified contention loses its identification", EnumSet.of(Theme.EMPTY_LIST, Theme.ANTICIPATED), BaseStore.UNSIGNED, "v_unsupported_fact",
           forbids(IllegalArgumentException.class, () -> new Anticipated(List.of(), Optional.empty())),
           "DELETE FROM identification WHERE fact_id = 'U1-F3'"),
@@ -292,8 +340,35 @@ class DifferentialTest {
           unsayable("an Evidenced contention's further identifications have no SourceRef"),
           "UPDATE identification SET source_ref = 'position 6' WHERE fact_id = 'U1-F1'"),
       refused("an identification that says nothing of what it identifies", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: length(trim(what)) > 0",
-          forbids(IllegalArgumentException.class, () -> new Identification(s(" "), new Detail.NotStated(), new Detail.NotStated())),
+          forbids(IllegalArgumentException.class, () -> new Identification(s(" "), Optional.empty(), Optional.empty())),
           "UPDATE identification SET what = ' ' WHERE fact_id = 'U1-F3'"),
+      refused("an identification that says why support is likely and says nothing", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: why_likely IS NULL OR",
+          forbids(IllegalArgumentException.class, () -> new Identification(s("a thing"), Optional.of(s(" ")), Optional.empty())),
+          "UPDATE identification SET why_likely = ' ' WHERE fact_id = 'U1-F3'"),
+      refused("an identification that states a plan and says nothing", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: plan IS NULL OR",
+          forbids(IllegalArgumentException.class, () -> new Identification(s("a thing"), Optional.empty(), Optional.of(s(" ")))),
+          "UPDATE identification SET plan = ' ' WHERE fact_id = 'U1-F3'"),
+      refused("an identification whose source has a label that says nothing", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: source_ref IS NULL OR",
+          forbids(IllegalArgumentException.class, () -> new SourceRef(" ", Optional.empty())),
+          "UPDATE identification SET source_ref = ' ' WHERE fact_id = 'U1-F2'"),
+      refused("an identification whose source has a link that says nothing", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: source_href IS NULL OR",
+          forbids(IllegalArgumentException.class, () -> new SourceRef("a label", Optional.of(" "))),
+          "UPDATE identification SET source_href = ' ' WHERE fact_id = 'U1-F2'"),
+      refused("an identification whose source has a link and no label", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: source_href IS NULL OR source_ref IS NOT NULL",
+          unsayable("a SourceRef has a label, and its link is the optional part"),
+          "UPDATE identification SET source_href = 'evidence/x.md' WHERE fact_id = 'U1-F3'"),
+      accepted("an identification that states only what it identifies", EnumSet.of(Theme.ANTICIPATED), BaseStore.UNSIGNED,
+          allows(() -> Identification.of(s("a thing"))),
+          "UPDATE identification SET why_likely = NULL, plan = NULL WHERE fact_id = 'U1-F2' AND what = 'the fixture report'"),
+      refused("evidence whose locator says nothing", EnumSet.of(Theme.EVIDENCED, Theme.VALUE), "CHECK constraint failed: locator IS NULL OR length(trim(locator)) > 0",
+          forbids(IllegalArgumentException.class, () -> new EvidenceItem(new EvidenceId("EV-X"), EvidenceKind.WEB_PAGE, s("an item"), "a source", Optional.of(" "), Optional.empty(), Optional.empty(), false)),
+          "UPDATE evidence SET locator = ' ' WHERE id = 'EV-PF2'"),
+      accepted("evidence that has no locator", EnumSet.of(Theme.EVIDENCED), BaseStore.UNSIGNED,
+          allows(() -> new EvidenceItem(new EvidenceId("EV-X"), EvidenceKind.WEB_PAGE, s("an item"), "a source", Optional.empty(), Optional.empty(), Optional.empty(), false)),
+          "UPDATE evidence SET locator = NULL WHERE id = 'EV-PF2'"),
+      refused("a derivation of evidence that says nothing", EnumSet.of(Theme.EVIDENCED, Theme.VALUE), "CHECK constraint failed: derivation IS NULL OR length(trim(derivation)) > 0",
+          forbids(IllegalArgumentException.class, () -> new EvidenceLink(PersistenceFixtures.PAGE, Optional.of(s(" ")))),
+          "UPDATE fact_evidence SET derivation = ' ' WHERE fact_id = 'U1-F1' AND evidence_id = 'EV-PF2'"),
       refused("a factual contention numbered 0", EnumSet.of(Theme.VALUE), "CHECK constraint failed: typeof(seq) = 'integer' AND seq >= 1",
           forbids(IllegalArgumentException.class, () -> numbered(fact(0), 0)),
           "UPDATE factual_contention SET seq = 0 WHERE id = 'U1-F1'"),
@@ -302,7 +377,7 @@ class DifferentialTest {
           "UPDATE factual_contention SET seq = 1 WHERE id = 'U1-F2'"),
       refused("two factual contentions with one id", EnumSet.of(Theme.DUPLICATE_ID), "UNIQUE constraint failed: factual_contention.id",
           forbids(IllegalArgumentException.class, () -> bodyWith(U.body().legal(), List.of(fact(0), fact(1), fact(2), renamed(fact(2), fact(0).id().value(), 4)), List.of())),
-          "INSERT INTO factual_contention (id, paper_id, seq, topic, text) VALUES ('U1-F1', 'U1', 4, '', 'A fourth.')"),
+          "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-F1', 'U1', 4, 'A fourth.')"),
       refused("evidence whose digest has the wrong length", EnumSet.of(Theme.EVIDENCED, Theme.VALUE), "CHECK constraint failed: sha256 IS NULL OR",
           forbids(IllegalArgumentException.class, () -> new Sha256("abc")),
           "UPDATE evidence SET sha256 = 'abc' WHERE id = 'EV-PF1'"),
@@ -314,7 +389,54 @@ class DifferentialTest {
           "UPDATE evidence SET retrieved = '2000-02-30' WHERE id = 'EV-PF1'"),
       refused("evidence that a contention cites and the store does not have", EnumSet.of(Theme.EVIDENCED, Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",
           unsayable("an EvidenceLink holds the item itself, so it cannot refer to one that does not exist"),
-          "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-NOPE', '')"),
+          "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-NOPE', NULL)"),
+
+      refused("a topic that says nothing", EnumSet.of(Theme.VALUE), "CHECK constraint failed: length(trim(topic)) > 0",
+          forbids(IllegalArgumentException.class, () -> new FactualContention(fact(0).id(), fact(0).number(), fact(0).text(), fact(0).support(), Set.of("   "))),
+          "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F3', '   ')"),
+      refused("a topic of a contention that does not exist", EnumSet.of(Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",
+          unsayable("a topic is a component of the factual contention that carries it: there is no topic without one"),
+          "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F9', 'restraint')"),
+      refused("the same topic twice for one contention", EnumSet.of(Theme.DUPLICATE_ID), "UNIQUE constraint failed: fact_topic.fact_id, fact_topic.topic",
+          unsayable("the topics of a contention are a Set: a topic is in it once"),
+          "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F1', 'restraint')"),
+      accepted("a contention gains a topic", EnumSet.of(Theme.VALUE), BaseStore.UNSIGNED,
+          allows(() -> new FactualContention(fact(2).id(), fact(2).number(), fact(2).text(), fact(2).support(), Set.of("a subject"))),
+          "INSERT INTO fact_topic (fact_id, topic) VALUES ('U1-F3', 'a subject')"),
+
+      // ---- an id names one thing in a paper: a legal contention, a factual contention and a denial have no id in common (the document has a node for each)
+      refused("a legal contention with the id of a factual contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(List.of(legal(0), legal(1), renamed(legal(1), fact(0).id().value(), 3)), U.body().facts(), List.of())),
+          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-F1', 'U1', 3, 'CLAIM', NULL, 'A third.')"),
+      refused("a legal contention with the id of a denial of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(List.of(legal(0), legal(1), renamed(legal(1), firstDenial().id().value(), 3)), U.body().facts(), List.of())),
+          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-D1', 'U1', 3, 'CLAIM', NULL, 'A third.')"),
+      refused("a factual contention with the id of a legal contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(U.body().legal(), List.of(fact(0), fact(1), fact(2), renamed(fact(2), legal(0).id().value(), 4)), List.of())),
+          "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'U1', 4, 'A fourth.')"),
+      refused("a factual contention with the id of a denial of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(U.body().legal(), List.of(fact(0), fact(1), fact(2), renamed(fact(2), firstDenial().id().value(), 4)), List.of())),
+          "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-D1', 'U1', 4, 'A fourth.')"),
+      refused("a denial with the id of a legal contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> withDenial(new Denial(new DenialId(legal(0).id().value()), s("A third denial."), firstDenial().basis()))),
+          "INSERT INTO denial (id, paper_id, denies, basis) VALUES ('U1-L1', 'U1', 'A third denial.', 'BELIEF_OR_LACK_OF_INFORMATION')"),
+      refused("a denial with the id of a factual contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> withDenial(new Denial(new DenialId(fact(0).id().value()), s("A third denial."), firstDenial().basis()))),
+          "INSERT INTO denial (id, paper_id, denies, basis) VALUES ('U1-F1', 'U1', 'A third denial.', 'BELIEF_OR_LACK_OF_INFORMATION')"),
+      refused("a legal contention is given the id of a factual contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(List.of(legal(0), renamed(legal(1), fact(0).id().value(), 2)), U.body().facts(), List.of())),
+          "UPDATE legal_contention SET id = 'U1-F1' WHERE id = 'U1-L2'"),
+      refused("a factual contention is given the id of a denial of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> bodyWith(U.body().legal(), List.of(fact(0), fact(1), renamed(fact(2), firstDenial().id().value(), 3)), List.of())),
+          "UPDATE factual_contention SET id = 'U1-D1' WHERE id = 'U1-F3'"),
+      refused("a denial is given the id of a legal contention of its paper", EnumSet.of(Theme.DUPLICATE_ID), "an id names one thing in a paper",
+          forbids(IllegalArgumentException.class, () -> withDenial(new Denial(new DenialId(legal(0).id().value()), s("A third denial."), firstDenial().basis()))),
+          "UPDATE denial SET id = 'U1-L1' WHERE id = 'U1-D2'"),
+      accepted("a contention of another paper has the id that a factual contention of this paper has", EnumSet.of(Theme.DUPLICATE_ID), BaseStore.SMALLEST,
+          allows(() -> new Body(N.body().purpose(), List.of(new LegalContention(new ContentionId(fact(0).id().value()), 1, ContentionKind.CLAIM, Optional.empty(),
+              s("A claim of another paper."), List.of(new NonfrivolousArgument(ArgumentMode.EXTEND, s("an argument"), List.of())))), List.of(), N.body().denials(), List.of(), N.body().verification())),
+          "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-F1', 'N1', 1, 'CLAIM', NULL, 'A claim of another paper.')",
+          "INSERT INTO warrant (legal_contention_id, kind, mode, argument) VALUES ('U1-F1', 'ARGUMENT', 'EXTEND', 'an argument')"),
 
       // ---- the links between a legal and a factual contention
       refused("a link to a factual contention that does not exist", EnumSet.of(Theme.DANGLING_LINK, Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",
@@ -345,7 +467,7 @@ class DifferentialTest {
           "DELETE FROM denial_identification WHERE denial_id = 'U1-D2'"),
       reported("a denial based on belief cites evidence as well", EnumSet.of(Theme.BELIEF_DENIAL), BaseStore.UNSIGNED, "v_denial_with_both_bases",
           unsayable("a DenialBasis is one of two alternatives: BeliefOrLackOfInformation has no evidence"),
-          "INSERT INTO denial_evidence (denial_id, evidence_id, derivation) VALUES ('U1-D2', 'EV-PF1', '')"),
+          "INSERT INTO denial_evidence (denial_id, evidence_id, derivation) VALUES ('U1-D2', 'EV-PF1', NULL)"),
       reported("a denial warranted on the evidence has an identification as well", EnumSet.of(Theme.WARRANTED_DENIAL), BaseStore.UNSIGNED, "v_denial_with_both_bases",
           unsayable("a DenialBasis is one of two alternatives: WarrantedOnEvidence has no identification"),
           "INSERT INTO denial_identification (denial_id, what) VALUES ('U1-D1', 'a thing')"),
@@ -358,11 +480,27 @@ class DifferentialTest {
       reported("a paper that lists denials states that it denies none", EnumSet.of(Theme.NO_DENIALS_STATED), BaseStore.UNSIGNED, "v_denials_ambiguous",
           unsayable("Denials is one of None, NoneStated and Some"),
           "UPDATE paper SET denials_statement = 'This paper denies no factual contention.' WHERE id = 'U1'"),
+      refused("a paper that states that it denies none and says nothing", EnumSet.of(Theme.NO_DENIALS_STATED, Theme.VALUE), "CHECK constraint failed: denials_statement IS NULL OR",
+          forbids(IllegalArgumentException.class, () -> new Denials.NoneStated(s("  "))),
+          "UPDATE paper SET denials_statement = '  ' WHERE id = 'N1'"),
       accepted("a paper states that it denies none once its denials are gone", EnumSet.of(Theme.NO_DENIALS_STATED), BaseStore.UNSIGNED,
           allows(() -> new Body(U.body().purpose(), U.body().legal(), U.body().facts(), new Denials.NoneStated(s("This paper denies no factual contention.")), U.body().links(),
               U.body().verification())),
           "DELETE FROM denial_evidence WHERE denial_id = 'U1-D1'", "DELETE FROM denial_identification WHERE denial_id = 'U1-D2'",
           "DELETE FROM denial WHERE paper_id = 'U1'", "UPDATE paper SET denials_statement = 'This paper denies no factual contention.' WHERE id = 'U1'"),
+
+      // ---- Rule 11(b), lead-in: the signer's account of the inquiry
+      refused("a paper whose account of the inquiry says nothing", EnumSet.of(Theme.VALUE), "CHECK constraint failed: inquiry_text IS NULL OR length(trim(inquiry_text)) > 0",
+          forbids(IllegalArgumentException.class, () -> new Body(N.body().purpose(), N.body().legal(), N.body().facts(), N.body().denials(), N.body().links(), N.body().verification(),
+              Optional.of(s("  ")))),
+          "UPDATE paper SET inquiry_text = '  ' WHERE id = 'N1'"),
+      accepted("a paper that gives an account of the inquiry", EnumSet.of(Theme.VALUE), BaseStore.SMALLEST,
+          allows(() -> new Body(N.body().purpose(), N.body().legal(), N.body().facts(), N.body().denials(), N.body().links(), N.body().verification(),
+              Optional.of(s("The signer read the record.")))),
+          "UPDATE paper SET inquiry_text = 'The signer read the record.' WHERE id = 'N1'"),
+      accepted("a paper that gives no account of the inquiry", EnumSet.of(Theme.VALUE), BaseStore.UNSIGNED,
+          allows(() -> new Body(U.body().purpose(), U.body().legal(), U.body().facts(), U.body().denials(), U.body().links(), U.body().verification(), Optional.empty())),
+          "UPDATE paper SET inquiry_text = NULL WHERE id = 'U1'"),
 
       // ---- Rule 11(d): the scope, and the header of a paper
       refused("a paper recategorised as a discovery request", EnumSet.of(Theme.SCOPE), "outside the scope of the regime (Rule 11(d))",
@@ -377,6 +515,26 @@ class DifferentialTest {
       refused("a paper presented under a regime that does not exist", EnumSet.of(Theme.FOREIGN_KEY), "FOREIGN KEY constraint failed",
           forbids(NoSuchElementException.class, () -> RegimeCatalogue.standard().find("FRCP 12").orElseThrow()),
           "UPDATE paper SET regime_id = 'FRCP 12' WHERE id = 'N1'"),
+      // ---- regimes are data, several may bind one paper, and a capability is optional
+      accepted("a regime that has no safe harbor", EnumSet.of(Theme.REGIME), BaseStore.UNSIGNED,
+          allows(() -> assertEquals(OptionalInt.empty(), new PaperToRows(RegimeCatalogue.standard()).regime("R9", new TestRegimes.Plain()).regime().safeHarborDays())),
+          "INSERT INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES ('R9', 'ANY', NULL, 'SECONDARY_ONLY')"),
+      refused("a regime whose safe harbor is no days", EnumSet.of(Theme.REGIME, Theme.VALUE), "CHECK constraint failed: safe_harbor_days IS NULL OR",
+          forbids(UnstorablePaperException.class, () -> new PaperToRows(RegimeCatalogue.standard()).regime("R9", new TestRegimes.NoDaysHarbor())),
+          "INSERT INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES ('R9', 'ANY', 0, 'SECONDARY_ONLY')"),
+      refused("a paper of a discovery category under the regime that both rules bind", EnumSet.of(Theme.REGIME, Theme.SCOPE), "outside the scope of the regime (Rule 11(d))",
+          forbids(IllegalArgumentException.class, () -> UnsignedPaper.draft(new Frcp11AndCcp1287(), headerOf(N, PaperCategory.DISCOVERY_MOTION), N.body())),
+          then(regimeSql(BOTH, new Frcp11AndCcp1287()), Templates.of("paper").insert(Map.of("regime_id", "'" + BOTH + "'", "category", "'DISCOVERY_MOTION'")))),
+      refused("a paper of a category that only one of the two rules excludes, under the regime that both rules bind", EnumSet.of(Theme.REGIME, Theme.SCOPE),
+          "outside the scope of the regime (Rule 11(d))",
+          forbids(IllegalArgumentException.class, () -> UnsignedPaper.draft(new Frcp11AndCcp1287(), headerOf(N, PaperCategory.DISCLOSURE), N.body())),
+          then(regimeSql(BOTH, new Frcp11AndCcp1287()), Templates.of("paper").insert(Map.of("regime_id", "'" + BOTH + "'", "category", "'DISCLOSURE'")))),
+      accepted("a paper of a governed category under the regime that both rules bind", EnumSet.of(Theme.REGIME, Theme.SCOPE), BaseStore.SMALLEST,
+          allows(() -> UnsignedPaper.draft(new Frcp11AndCcp1287(), headerOf(N, PaperCategory.PLEADING), N.body())),
+          then(regimeSql(BOTH, new Frcp11AndCcp1287()), "UPDATE paper SET regime_id = '" + BOTH + "', category = 'PLEADING' WHERE id = 'N1'")),
+      refused("a paper moved to the regime that both rules bind, in a category that it excludes", EnumSet.of(Theme.REGIME, Theme.SCOPE), "outside the scope of the regime (Rule 11(d))",
+          forbids(IllegalArgumentException.class, () -> UnsignedPaper.draft(new Frcp11AndCcp1287(), headerOf(N, PaperCategory.DISCOVERY_REQUEST), N.body())),
+          then(regimeSql(BOTH, new Frcp11AndCcp1287()), "UPDATE paper SET category = 'DISCOVERY_REQUEST', regime_id = '" + BOTH + "' WHERE id = 'N1'")),
       refused("a paper dated on a month that does not exist", EnumSet.of(Theme.VALUE), "CHECK constraint failed: date(doc_date) IS doc_date",
           forbids(DateTimeException.class, () -> LocalDate.of(2000, 13, 1)),
           "UPDATE paper SET doc_date = '2000-13-01' WHERE id = 'N1'"),

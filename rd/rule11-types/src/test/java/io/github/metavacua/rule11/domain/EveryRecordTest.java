@@ -1,6 +1,5 @@
 package io.github.metavacua.rule11.domain;
 
-import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
@@ -15,7 +14,6 @@ import java.util.Collection;
 import java.util.Comparator;
 import java.util.HashSet;
 import java.util.List;
-import java.util.Map;
 import java.util.Set;
 import java.util.stream.IntStream;
 import java.util.stream.Stream;
@@ -41,13 +39,6 @@ class EveryRecordTest {
   private static final List<Class<?>> RECORDS = MainClasses.in(ROOT + "shared", ROOT + "domain", ROOT + "document")
       .stream().filter(Class::isRecord).sorted(Comparator.comparing(Class::getName)).toList();
 
-  /**
-   * The text components that may be empty, and why. Everything else that is a String is an identifier, a name or a text, and is refused when blank.
-   * The author may say nothing of where in a source the evidence is, and the model records that as the empty locator ({@code EvidenceItem.locator}).
-   */
-  private static final Map<String, String> MAY_BE_EMPTY = Map.of(
-      "domain.factual.EvidenceItem.locator", "the author may not say where in the source the evidence is, and the record then holds the empty locator");
-
   private static String name(Class<?> record) { return record.getName().substring(ROOT.length()); }
 
   private static String name(Class<?> record, RecordComponent component) { return name(record) + "." + component.getName(); }
@@ -55,8 +46,8 @@ class EveryRecordTest {
   @Test
   void theModelRecordsAreFound() {
     assertTrue(RECORDS.size() >= 100, "found " + RECORDS.size() + " records");
-    for (String known : List.of("shared.Statement", "shared.Sha256", "domain.paper.Body", "domain.paper.Content", "document.Datum", "document.Content",
-        "document.paper.Document", "domain.factual.Detail$Stated", "domain.denial.Denials$Some")) {
+    for (String known : List.of("shared.Statement", "shared.Sha256", "domain.paper.Body", "domain.paper.PaperContent", "document.Datum", "document.Content",
+        "document.paper.Document", "domain.factual.Identification", "domain.denial.Denials$Some")) {
       assertTrue(RECORDS.stream().anyMatch(r -> name(r).equals(known)), known + " is not among the records found");
     }
   }
@@ -92,28 +83,33 @@ class EveryRecordTest {
             assertThrows(NullPointerException.class, () -> SAMPLER.sampleRecordWith(r, i, null), name(r, r.getRecordComponents()[i]) + " accepted null"))));
   }
 
+  /**
+   * The packages whose records say which component was null. A null that reaches the JDK's own check, such as {@code List.copyOf(null)}, says only 'Cannot
+   * invoke "java.util.Collection.toArray()" because "coll" is null', which names no component of the record; a named {@code Objects.requireNonNull} says which.
+   */
+  private static final List<String> NAMES_THE_NULL = List.of("shared.", "domain.");
+
+  @TestFactory
+  Stream<DynamicTest> everyReferenceComponentOfTheSharedAndDomainRecordsSaysWhichComponentWasNull() {
+    return RECORDS.stream().filter(r -> NAMES_THE_NULL.stream().anyMatch(p -> name(r).startsWith(p)))
+        .flatMap(r -> IntStream.range(0, r.getRecordComponents().length)
+            .filter(i -> !r.getRecordComponents()[i].getType().isPrimitive())
+            .mapToObj(i -> dynamicTest(name(r, r.getRecordComponents()[i]) + " names itself when it is null", () -> {
+              NullPointerException e = assertThrows(NullPointerException.class, () -> SAMPLER.sampleRecordWith(r, i, null));
+              assertTrue(e.getMessage() != null && !e.getMessage().startsWith("Cannot "),
+                  name(r, r.getRecordComponents()[i]) + " refused null with the JDK's own message, which names no component: " + e.getMessage());
+            })));
+  }
+
   @TestFactory
   Stream<DynamicTest> everyTextComponentRefusesTheEmptyAndTheBlankText() {
     return RECORDS.stream().flatMap(r -> IntStream.range(0, r.getRecordComponents().length)
         .filter(i -> r.getRecordComponents()[i].getType() == String.class)
-        .filter(i -> !MAY_BE_EMPTY.containsKey(name(r, r.getRecordComponents()[i])))
         .mapToObj(i -> dynamicTest(name(r, r.getRecordComponents()[i]) + " refuses an empty and a blank text", () -> {
           for (String blank : List.of("", " ", " \t\n")) {
             assertThrows(IllegalArgumentException.class, () -> SAMPLER.sampleRecordWith(r, i, blank), name(r, r.getRecordComponents()[i]) + " accepted '" + blank.replace("\n", "\\n") + "'");
           }
         })));
-  }
-
-  @TestFactory
-  Stream<DynamicTest> theTextComponentsThatMayBeEmptyAreTheListedOnesAndExist() {
-    return MAY_BE_EMPTY.keySet().stream().map(key -> dynamicTest(key + " may be empty, and is the only kind that may", () -> {
-      Class<?> record = RECORDS.stream().filter(r -> key.startsWith(name(r) + ".")).findFirst().orElseThrow(() -> new AssertionError(key + " names no record"));
-      String component = key.substring(name(record).length() + 1);
-      int index = IntStream.range(0, record.getRecordComponents().length).filter(i -> record.getRecordComponents()[i].getName().equals(component)).findFirst()
-          .orElseThrow(() -> new AssertionError(key + " names no component"));
-      assertEquals(String.class, record.getRecordComponents()[index].getType());
-      assertDoesNotThrow(() -> SAMPLER.sampleRecordWith(record, index, ""), MAY_BE_EMPTY.get(key));
-    }));
   }
 
   @TestFactory

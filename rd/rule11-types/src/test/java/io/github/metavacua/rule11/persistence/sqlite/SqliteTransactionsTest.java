@@ -14,9 +14,9 @@ import java.util.Set;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
-import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
+import io.github.metavacua.rule11.domain.signature.Signature;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
 import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
 import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
@@ -117,6 +117,56 @@ class SqliteTransactionsTest {
     assertEquals(Set.of(), source.stillOpen());
   }
 
+  // ------------------------------------------------------------------------------------------------ a signing
+
+  private static final Signature SIGNATURE = PersistenceFixtures.signed("TX").signature();
+
+  @Test
+  void aSigningBeginsOneTransactionWithAWriteCommitsOnceAndClosesEverything() {
+    TestStore store = TestStore.in(dir);
+    store.repository().save(PersistenceFixtures.smallest("TS"));
+    RecordingDataSource source = new RecordingDataSource(store.url(), false);
+
+    over(source).recordSigning(new PaperId("TS"), SIGNATURE);
+
+    List<String> events = source.events();
+    List<String> transaction = theTransaction(events);
+    assertEquals(1, times(events, "commit"), events.toString());
+    assertEquals(0, times(events, "rollback"), events.toString());
+    assertTrue(transaction.get(1).startsWith("prepare UPDATE paper SET state"), "the first statement of the transaction is the write of the state, which takes the write lock: " + transaction.get(1));
+    assertEquals(List.of("commit", transaction.get(transaction.size() - 1)), transaction.subList(transaction.indexOf("commit"), transaction.size()));
+    assertEndsWithTheClosingOfTheConnection(events);
+    assertEquals(Set.of(), source.stillOpen());
+  }
+
+  @Test
+  void aSigningThatIsRefusedBecauseThePaperIsNotThereOrIsSignedRollsBackNeverCommitsAndClosesEverything() {
+    TestStore store = TestStore.in(dir);
+    store.repository().save(PersistenceFixtures.signed("TT"));
+    for (String id : List.of("TT", "NOT-THERE")) {
+      RecordingDataSource source = new RecordingDataSource(store.url(), false);
+      assertThrows(RuntimeException.class, () -> over(source).recordSigning(new PaperId(id), SIGNATURE));
+      List<String> events = source.events();
+      theTransaction(events);
+      assertEquals(1, times(events, "rollback"), id + ": " + events);
+      assertEquals(0, times(events, "commit"), id + ": " + events);
+      assertEquals(Set.of(), source.stillOpen());
+    }
+  }
+
+  @Test
+  void aSigningInADatabaseWithoutTheSchemaRollsBackAndClosesEverything() {
+    RecordingDataSource source = new RecordingDataSource("jdbc:sqlite:" + dir.resolve("empty.sqlite"), false);
+
+    assertThrows(PaperStoreException.class, () -> over(source).recordSigning(new PaperId("TU"), SIGNATURE));
+
+    List<String> events = source.events();
+    theTransaction(events);
+    assertEquals(1, times(events, "rollback"), events.toString());
+    assertEquals(0, times(events, "commit"), events.toString());
+    assertEquals(Set.of(), source.stillOpen());
+  }
+
   // ------------------------------------------------------------------------------------------------ a find
 
   @Test
@@ -182,27 +232,7 @@ class SqliteTransactionsTest {
     assertEquals(Set.of(), source.stillOpen());
   }
 
-  // ------------------------------------------------------------------------------------------------ the topics, and a connection that is refused
-
-  @Test
-  void aSelectionOfFactsByTopicIsOneStatementAndClosesEverythingWhetherItWorksOrNot() {
-    TestStore store = TestStore.in(dir);
-    store.repository().save(PersistenceFixtures.unsigned("TI"));
-    RecordingDataSource source = new RecordingDataSource(store.url(), false);
-    assertEquals(Set.<FactId>of(), over(source).factsOnTopics(new PaperId("TI"), Set.of("nothing")));
-    List<String> events = source.events();
-    assertEquals(1, events.stream().filter(e -> e.startsWith("prepare ")).count(), events.toString());
-    assertEquals(Set.of(), source.stillOpen());
-
-    RecordingDataSource nothingAsked = new RecordingDataSource(store.url(), false);
-    assertEquals(Set.<FactId>of(), over(nothingAsked).factsOnTopics(new PaperId("TI"), Set.of("")));
-    assertEquals(0, nothingAsked.events().stream().filter(e -> e.startsWith("prepare ")).count(), "asked for no topic, the store is asked nothing");
-    assertEquals(Set.of(), nothingAsked.stillOpen());
-
-    RecordingDataSource without = new RecordingDataSource("jdbc:sqlite:" + dir.resolve("empty.sqlite"), false);
-    assertThrows(PaperStoreException.class, () -> over(without).factsOnTopics(new PaperId("TI"), Set.of("nothing")));
-    assertEquals(Set.of(), without.stillOpen());
-  }
+  // ------------------------------------------------------------------------------------------------ a connection that is refused
 
   @Test
   void aConnectionThatIsRefusedBecauseItCannotEnforceForeignKeysIsClosed() {

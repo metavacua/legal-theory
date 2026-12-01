@@ -12,7 +12,6 @@ import io.github.metavacua.rule11.domain.denial.DenialId;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.denial.WarrantedOnEvidence;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Detail;
 import io.github.metavacua.rule11.domain.factual.EvidenceId;
 import io.github.metavacua.rule11.domain.factual.EvidenceItem;
 import io.github.metavacua.rule11.domain.factual.EvidenceKind;
@@ -156,15 +155,15 @@ public final class PaperRecipe {
         List.of(new ExistingLaw(List.of(statute, caseLaw)),
             new NonfrivolousArgument(ArgumentMode.valueOf(get(Field.ARGUMENT_MODE)), s(Field.ARGUMENT_TEXT), List.of(anchor))));
 
-    EvidenceItem evidence = new EvidenceItem(new EvidenceId("RC-EV1"), EvidenceKind.WEB_PAGE, s(Field.EVIDENCE_DESCRIPTION), get(Field.EVIDENCE_SOURCE), "",
+    EvidenceItem evidence = new EvidenceItem(new EvidenceId("RC-EV1"), EvidenceKind.WEB_PAGE, s(Field.EVIDENCE_DESCRIPTION), get(Field.EVIDENCE_SOURCE), Optional.empty(),
         Optional.of(LocalDate.parse(get(Field.EVIDENCE_RETRIEVED))), Optional.of(new Sha256(get(Field.EVIDENCE_DIGEST).repeat(8))), false);
     FactualContention supported = new FactualContention(new FactId("RC-F1"), 1, s(Field.FACT_TEXT), new Evidenced(List.of(EvidenceLink.of(evidence)),
-        List.of(new Identification(s(Field.FURTHER_WHAT), new Detail.Stated(s(Field.FURTHER_WHY)), new Detail.Stated(s(Field.FURTHER_PLAN))))));
+        List.of(new Identification(s(Field.FURTHER_WHAT), Optional.of(s(Field.FURTHER_WHY)), Optional.of(s(Field.FURTHER_PLAN))))));
     FactualContention anticipated = new FactualContention(new FactId("RC-F2"), 2, s(Field.ANTICIPATED_TEXT), new Anticipated(List.of(
-        new Identification(s(Field.ANTICIPATED_WHAT), new Detail.Stated(s(Field.ANTICIPATED_WHY)), new Detail.Stated(s(Field.ANTICIPATED_PLAN)))),
+        new Identification(s(Field.ANTICIPATED_WHAT), Optional.of(s(Field.ANTICIPATED_WHY)), Optional.of(s(Field.ANTICIPATED_PLAN)))),
         Optional.of(new SourceRef(get(Field.SOURCE_LABEL), Optional.of("evidence/source.md")))));
 
-    EvidenceItem denying = new EvidenceItem(new EvidenceId("RC-EV2"), EvidenceKind.DOCUMENT_EXCERPTS, s(Field.DENIAL_EVIDENCE_DESCRIPTION), "https://example.invalid/ev2", "",
+    EvidenceItem denying = new EvidenceItem(new EvidenceId("RC-EV2"), EvidenceKind.DOCUMENT_EXCERPTS, s(Field.DENIAL_EVIDENCE_DESCRIPTION), "https://example.invalid/ev2", Optional.empty(),
         Optional.empty(), Optional.empty(), false);
     Denial onEvidence = new Denial(new DenialId("RC-D1"), s(Field.DENIAL_WARRANTED_TEXT), new WarrantedOnEvidence(List.of(EvidenceLink.of(denying))));
     Denial onBelief = new Denial(new DenialId("RC-D2"), s(Field.DENIAL_BELIEF_TEXT), new BeliefOrLackOfInformation(s(Field.BELIEF_WHAT)));

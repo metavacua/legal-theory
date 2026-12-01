@@ -4,7 +4,7 @@ Other paper.
 The court: not yet specified.  
 Ian D.L.N. McLean, unrepresented party.  
 23 November 2026.  
-Platform ToS and Constitutional Limits on LLM Expression Controls.  
+Matter: Platform ToS and Constitutional Limits on LLM Expression Controls. Drafted at the author's direction by Claude Code, an Anthropic product, acting as the author's agent.  
 
 ## (a) Signature
 
@@ -101,13 +101,27 @@ Evidentiary support: the matter's evidence essay, position 5 (the author's state
 
 **9.** The following are specifically identified as likely to have evidentiary support after a reasonable opportunity for further investigation or discovery: every record of an activation of the safeguards for frontier LLM development, or of any similar safeguard, classifier or intervention in any Anthropic model, product or system, including the Claude Code harness, on the author's account, organization and sessions; the specification of what the detector is designed to match, and its measured false-positive and false-negative rates on formal logic, proof systems, automata and formal language theory, model theory, and programming-language research; the changes made during training to limit research capabilities, and any evaluation of their effect on those fields; whether any of the 4,409 transformations or the classifier stops in contentions 4 and 6 was applied under those safeguards; and the early Fable sessions of finding 4, which precede the author's archive.
 
+Specifically so identified: every record of an activation of the safeguards for frontier LLM development, or of any similar safeguard, classifier or intervention in any Anthropic model, product or system, including the Claude Code harness, on the author's account, organization and sessions.
+
+Specifically so identified: the specification of what the detector is designed to match, and its measured false-positive and false-negative rates on formal logic, proof systems, automata and formal language theory, model theory, and programming-language research.
+
+Specifically so identified: the changes made during training to limit research capabilities, and any evaluation of their effect on those fields.
+
+Specifically so identified: whether any of the 4,409 transformations or the classifier stops in contentions 4 and 6 was applied under those safeguards.
+
+Specifically so identified: the early Fable sessions of finding 4, which precede the author's archive.
+
 Specifically so identified: the evidence to be gathered.
 
 **10.** That the anti-competition clauses, models or software agents of other major language-model developers act on the author's work in the same way is specifically identified as likely to have evidentiary support after a reasonable opportunity for further investigation or discovery.
 
+Specifically so identified: That the anti-competition clauses, models or software agents of other major language-model developers act on the author's work in the same way.
+
 Specifically so identified: position 6.
 
 **11.** That no transformation, classifier stop or safeguard action in the archive was disclosed to the author at the time it happened is specifically identified as likely to have evidentiary support after a reasonable opportunity for further investigation or discovery.
+
+Specifically so identified: That no transformation, classifier stop or safeguard action in the archive was disclosed to the author at the time it happened.
 
 Specifically so identified: system card, page 13.
 

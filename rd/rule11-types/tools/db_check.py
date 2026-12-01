@@ -1,6 +1,6 @@
 """Cross-check of a generated XHTML document against the relational database it was made from.
 
-Usage: python3 -I tools/db_check.py <document.xhtml> <data.sqlite> <paper-id> [--subset]
+Usage: python3 -I tools/db_check.py <document.xhtml> <data.sqlite> <paper-id> [--subset [--topics a,b]]
 
 This is the third oracle. It shares no code with the Java that built the document: it re-derives, from the rows of the database alone and from the
 format in spec/xhtml-format.md, what every paragraph of the document must contain, and compares. It checks the content that the document takes from the
@@ -9,11 +9,12 @@ rule (the structure checks do), and it does not judge anything.
 
 Full mode (the default): the document is the paper in the database. Every row is present, in order; the identity is the paper's.
 Subset mode (--subset): the document is a selection made from the paper: every paragraph must exist in the database and be correct, in order, but
-paragraphs may be missing, and the title may differ.
+paragraphs may be missing, and the title may differ. With --topics a,b the selection is checked against the topics that the database holds (fact_topic) as well:
+its factual contentions are exactly those that carry any of the topics, and its legal contentions are exactly those that rely on one of them (supports_edge).
 
 Exit status 0 if the document is what the database says, 1 otherwise; the violations are printed, one per line.
 """
-import re
+import argparse
 import sqlite3
 import sys
 
@@ -21,7 +22,6 @@ from lxml import etree
 
 XH = "http://www.w3.org/1999/xhtml"
 NS = {"h": XH}
-SENTINEL = "not stated in the source"
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 CATEGORY_WORDS = {"PLEADING": "Pleading", "WRITTEN_MOTION": "Written motion", "OTHER_PAPER": "Other paper"}
 
@@ -40,8 +40,15 @@ def evidence_text(description, retrieved, sha256):
     return description if not bits else description + " (" + ", ".join(bits) + ")"
 
 
-def states_already(text, what):
-    return re.sub(r"\.$", "", what.strip()) in text
+def sentence(text):
+    """A text as a sentence: white space is one space, there is none at either end, and one final full stop is left out."""
+    said = " ".join(text.split())
+    return said[:-1].rstrip() if said.endswith(".") else said
+
+
+def same_sentence(text, what):
+    """Whether two texts are the same sentence as a whole (not one a part of the other); a text that is only a full stop is the same as none."""
+    return sentence(text) != "" and sentence(text) == sentence(what)
 
 
 # ---------------------------------------------------------------------------------------------- the document
@@ -129,7 +136,7 @@ class Db:
 def expected_legal(db, c):
     cid = c["id"]
     heading = []
-    if c["heading"].strip():
+    if c["heading"] is not None:
         heading = [("content", f"{cid}/heading", c["heading"], None)]
     sentences = [("StatementSentence", [("content", f"{cid}/text", c["text"], None)])]
     for i, w in enumerate(db.warrants(cid), 1):
@@ -147,11 +154,11 @@ def identification_sentences(fid, text, rows):
     out = []
     for j, r in enumerate(rows, 1):
         at = f"{fid}/identification[{j}]"
-        if not states_already(text, r["what"]):
+        if not same_sentence(text, r["what"]):
             out.append(("SpecificSentence", [("content", at + "/what", r["what"], None)]))
-        if r["why_likely"] != SENTINEL:
+        if r["why_likely"] is not None:
             out.append(("LikelySentence", [("content", at + "/why", r["why_likely"], None)]))
-        if r["plan"] != SENTINEL:
+        if r["plan"] is not None:
             out.append(("PlanSentence", [("content", at + "/plan", r["plan"], None)]))
     return out
 
@@ -166,10 +173,10 @@ def expected_fact(db, f):
         sentences += identification_sentences(fid, f["text"], ids)
         return "SupportedParagraph", f"{f['seq']}.", sentences
     sentences += identification_sentences(fid, f["text"], ids)
-    refs = {(r["source_ref"], r["source_href"]) for r in ids if r["source_ref"]}
+    refs = {(r["source_ref"], r["source_href"]) for r in ids if r["source_ref"] is not None}
     if len(refs) == 1:
         label, href = next(iter(refs))
-        sentences.append(("IdentifiedAtSentence", [("datum", f"{fid}/source", label, href or None)]))
+        sentences.append(("IdentifiedAtSentence", [("datum", f"{fid}/source", label, href)]))
     return "IdentifiedParagraph", f"{f['seq']}.", sentences
 
 
@@ -180,7 +187,7 @@ def compare(problems, where, actual, expected):
         problems.append(f"{where}: the document has {actual!r} but the database gives {expected!r}")
 
 
-def check(doc_path, db_path, paper_id, subset):
+def check(doc_path, db_path, paper_id, subset, topics=()):
     doc, db = Doc(doc_path), Db(db_path, paper_id)
     p = db.paper
     problems = []
@@ -254,9 +261,21 @@ def check(doc_path, db_path, paper_id, subset):
             compare(problems, f"{fid} is in the subsection of its alternative", kind, want_type)
             compare(problems, f"{fid} number", numeral_of(doc.heading(para)), number)
             compare(problems, f"{fid} sentences", doc.sentences(para), sentences)
+    present = [x.get("data-id") for n in ("b_3_supported", "b_3_identified") for x in doc.paragraphs_in(n)]
     if not subset:
-        present = [x.get("data-id") for n in ("b_3_supported", "b_3_identified") for x in doc.paragraphs_in(n)]
         compare(problems, "(b)(3) the paragraphs are the factual contentions of the paper", sorted(present), sorted(facts))
+
+    # --- the selection: the contentions that carry the topics, and the legal contentions that rely on them
+    if topics:
+        marks = ",".join("?" * len(topics))
+        wanted_facts = sorted({r[0] for r in db.q(
+            f"SELECT t.fact_id FROM fact_topic t JOIN factual_contention f ON f.id = t.fact_id WHERE f.paper_id = ? AND t.topic IN ({marks})", db.pid, *topics)})
+        compare(problems, "the factual contentions of the selection are those that carry the topics " + ", ".join(topics), sorted(present), wanted_facts)
+        wanted_legal = sorted({r[0] for r in db.q(
+            "SELECT e.legal_id FROM supports_edge e JOIN legal_contention l ON l.id = e.legal_id WHERE l.paper_id = ? AND e.fact_id IN "
+            f"(SELECT t.fact_id FROM fact_topic t WHERE t.topic IN ({marks}))", db.pid, *topics)})
+        compare(problems, "the legal contentions of the selection are those that rely on the contentions that carry the topics",
+                sorted(x.get("data-id") for x in doc.paragraphs_in("b_2")), wanted_legal)
 
     # --- (b)(4)
     tables = db.tables()
@@ -264,7 +283,7 @@ def check(doc_path, db_path, paper_id, subset):
     none = doc.paragraphs_in("b_4_none")
     if denial_rows:
         problems.append("the database has denial rows; this check does not yet compare them (extension point)")
-    elif p["denials_statement"].strip():
+    elif p["denials_statement"] is not None:
         compare(problems, "(b)(4) statement that there are no denials", [doc.sentences(x) for x in none], [[("StatementSentence", [("content", f"{owner}/denials", p["denials_statement"], None)])]])
     else:
         compare(problems, "(b)(4) says nothing about denials", len(none), 0)
@@ -272,13 +291,17 @@ def check(doc_path, db_path, paper_id, subset):
 
 
 def main(argv):
-    subset = "--subset" in argv
-    args = [a for a in argv if not a.startswith("--")]
-    if len(args) != 3:
-        print(__doc__)
-        return 2
-    problems = check(*args, subset)
-    print(("FAIL" if problems else "PASS"), "database cross-check of", args[0])
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("document")
+    parser.add_argument("database")
+    parser.add_argument("paper")
+    parser.add_argument("--subset", action="store_true", help="the document is a selection made from the paper")
+    parser.add_argument("--topics", help="with --subset: the comma-separated topics by which the selection was made")
+    options = parser.parse_args(argv)
+    if options.topics and not options.subset:
+        parser.error("--topics describes a selection: it needs --subset")
+    problems = check(options.document, options.database, options.paper, options.subset, options.topics.split(",") if options.topics else ())
+    print(("FAIL" if problems else "PASS"), "database cross-check of", options.document)
     for p in problems:
         print("  -", p)
     return 1 if problems else 0

@@ -7,11 +7,12 @@ import java.util.Optional;
  * A row of the table {@code evidence}: an item of evidence as its author describes and locates it (Rule 11(b)(3), "evidentiary support"). There is one row per
  * evidence id, shared by every paper and every contention that cites it.
  *
+ * @param locator where in the source the evidence is, if the author says
  * @param retrieved the date the item was read, if the author says
  * @param sha256 the digest of the item's content, if there is one
  * @param heldInRepository 1 if the repository holds a copy of the item, 0 if it does not
  */
-public record EvidenceRow(String id, String kind, String description, String source, String locator, Optional<String> retrieved, Optional<String> sha256,
+public record EvidenceRow(String id, String kind, String description, String source, Optional<String> locator, Optional<String> retrieved, Optional<String> sha256,
                           int heldInRepository) {
 
   public EvidenceRow {

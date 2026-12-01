@@ -2,10 +2,12 @@ package io.github.metavacua.rule11.domain.factual;
 
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
+import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
 import java.util.Set;
@@ -44,6 +46,24 @@ class FactualTest {
   }
 
   @Test
+  void aFactualContentionHasTopicsOfItsOwnThatAreCopiedAndNeverBlank() {
+    FactualContention plain = contention(1);
+    assertEquals(Set.of(), plain.topics());
+    assertEquals(plain, new FactualContention(plain.id(), 1, plain.text(), plain.support(), Set.of()), "the constructor without topics is the one with none");
+
+    Set<String> given = new HashSet<>(Set.of("restraint", "disclosure"));
+    FactualContention on = new FactualContention(plain.id(), 1, plain.text(), plain.support(), given);
+    given.add("record");
+    assertEquals(Set.of("restraint", "disclosure"), on.topics(), "the topics are copied");
+    assertThrows(UnsupportedOperationException.class, () -> on.topics().add("record"));
+
+    assertThrows(NullPointerException.class, () -> new FactualContention(plain.id(), 1, plain.text(), plain.support(), null));
+    for (String blank : List.of("", " ", " \t\n", " "))
+      assertThrows(IllegalArgumentException.class, () -> new FactualContention(plain.id(), 1, plain.text(), plain.support(), Set.of(blank)), "topic '" + blank + "'");
+    assertNotEquals(plain, on, "the topics are part of what a contention is");
+  }
+
+  @Test
   void supportIsEvidencedOrAnticipatedAndThereIsNoThird() {
     assertEquals(Set.of(Evidenced.class, Anticipated.class), Set.of(FactSupport.class.getPermittedSubclasses()));
     FactSupport evidenced = Evidenced.by(List.of(EvidenceLink.of(ITEM)));
@@ -68,15 +88,11 @@ class FactualTest {
   void anIdentificationStatesWhatIsIdentifiedAndMayStateWhyAndHow() {
     Identification bare = Identification.of(Statement.of("the log"));
     assertEquals(Statement.of("the log"), bare.what());
-    assertEquals(new Detail.NotStated(), bare.whyLikely());
-    assertEquals(new Detail.NotStated(), bare.plan());
-    Identification full = new Identification(Statement.of("the log"), new Detail.Stated(Statement.of("it was kept")), new Detail.Stated(Statement.of("a subpoena")));
-    List<String> stated = Stream.of(full.whyLikely(), full.plan(), bare.plan()).map(d -> switch (d) {
-      case Detail.Stated s -> s.text().text();
-      case Detail.NotStated n -> "not stated";
-    }).toList();
+    assertEquals(Optional.empty(), bare.whyLikely());
+    assertEquals(Optional.empty(), bare.plan());
+    Identification full = new Identification(Statement.of("the log"), Optional.of(Statement.of("it was kept")), Optional.of(Statement.of("a subpoena")));
+    List<String> stated = Stream.of(full.whyLikely(), full.plan(), bare.plan()).map(d -> d.map(Statement::text).orElse("not stated")).toList();
     assertEquals(List.of("it was kept", "a subpoena", "not stated"), stated);
-    assertEquals(Set.of(Detail.Stated.class, Detail.NotStated.class), Set.of(Detail.class.getPermittedSubclasses()));
   }
 
   @Test
@@ -90,6 +106,8 @@ class FactualTest {
     assertEquals(Optional.of("evidence/position-6.md"), source.href());
     assertThrows(NullPointerException.class, () -> new Anticipated(null, Optional.empty()));
     assertThrows(IllegalArgumentException.class, () -> new SourceRef("", Optional.empty()));
+    // a link that is there says something: blank text is not a link, and not the absence of one either
+    for (String blank : List.of("", " ", " \t\n")) assertThrows(IllegalArgumentException.class, () -> new SourceRef("a label", Optional.of(blank)), "link '" + blank + "'");
   }
 
   @Test
@@ -102,7 +120,13 @@ class FactualTest {
     assertEquals(new EvidenceId("EV1"), ITEM.id());
     assertEquals(EvidenceKind.WEB_PAGE, ITEM.kind());
     assertEquals("https://example.invalid/EV1", ITEM.source());
-    assertEquals("", ITEM.locator());
-    assertThrows(IllegalArgumentException.class, () -> new EvidenceItem(new EvidenceId("EV2"), EvidenceKind.WEB_PAGE, Statement.of("x"), " ", "", Optional.empty(), Optional.empty(), false));
+    assertEquals(Optional.empty(), ITEM.locator());
+    assertEquals(Optional.of("section 2"), new EvidenceItem(new EvidenceId("EV3"), EvidenceKind.WEB_PAGE, Statement.of("x"), "https://example.invalid/x", Optional.of("section 2"),
+        Optional.empty(), Optional.empty(), false).locator());
+    assertThrows(IllegalArgumentException.class, () -> new EvidenceItem(new EvidenceId("EV2"), EvidenceKind.WEB_PAGE, Statement.of("x"), " ", Optional.empty(), Optional.empty(), Optional.empty(), false));
+    // a locator that is there says something: blank text is not a locator, and not the absence of one either
+    for (String blank : List.of("", " ", " \t\n"))
+      assertThrows(IllegalArgumentException.class, () -> new EvidenceItem(new EvidenceId("EV2"), EvidenceKind.WEB_PAGE, Statement.of("x"), "https://example.invalid/x", Optional.of(blank),
+          Optional.empty(), Optional.empty(), false), "locator '" + blank + "'");
   }
 }

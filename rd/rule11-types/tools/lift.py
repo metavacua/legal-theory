@@ -45,9 +45,9 @@ def need(s):
 # ---------------------------------------------------------------------------------------------
 EVIDENCE = {
     "EV-E1-F1-2": ("COMPILED_FINDINGS", "the matter's evidence essay, findings 1 and 2", E1, "findings 1 and 2", None, None, ["findings 1 and 2"]),
-    "EV-CONSUMER-TERMS": ("WEB_PAGE", "Anthropic's Consumer Terms of Service", "https://www.anthropic.com/legal/consumer-terms", "", "2026-11-11", None,
+    "EV-CONSUMER-TERMS": ("WEB_PAGE", "Anthropic's Consumer Terms of Service", "https://www.anthropic.com/legal/consumer-terms", None, "2026-11-11", None,
                           ["https://www.anthropic.com/legal/consumer-terms", "read on 2026-11-11"]),
-    "EV-COMMERCIAL-TERMS": ("WEB_PAGE", "Anthropic's Commercial Terms of Service", "https://www.anthropic.com/legal/commercial-terms", "", "2026-11-11", None,
+    "EV-COMMERCIAL-TERMS": ("WEB_PAGE", "Anthropic's Commercial Terms of Service", "https://www.anthropic.com/legal/commercial-terms", None, "2026-11-11", None,
                             ["https://www.anthropic.com/legal/commercial-terms", "read on 2026-11-11"]),
     "EV-SYSCARD-PASSAGES": ("DOCUMENT_EXCERPTS", "the matter's essay quoting the passages of the Claude Fable 5 and Claude Mythos 5 system card",
                             E2, "the passages quoted from the PDF with its SHA-256, page numbers and extraction method", "2026-11-14",
@@ -85,10 +85,13 @@ FACT_EVIDENCE = {
     "rule11b3_para_7": ["EV-E1-F3-17"],
     "rule11b3_para_8": ["EV-E1-P5"],
 }
-TOPIC = {"rule11b3_para_1": "restraint", "rule11b3_para_2": "disclosure", "rule11b3_para_3": "disclosure",
-         "rule11b3_para_4": "record", "rule11b3_para_5": "record", "rule11b3_para_6": "record",
-         "rule11b3_para_7": "testing", "rule11b3_para_8": "relationship",
-         "rule11b3_para_9": "to-be-established", "rule11b3_para_10": "to-be-established", "rule11b3_para_11": "to-be-established"}
+# the topics that label a factual contention, by which a selection of the paper is made (a typing decision, by the subject of the contention); a contention may have several
+TOPICS = {"rule11b3_para_1": ["restraint"], "rule11b3_para_2": ["disclosure"], "rule11b3_para_3": ["disclosure"],
+          "rule11b3_para_4": ["record"], "rule11b3_para_5": ["record"], "rule11b3_para_6": ["record"],
+          "rule11b3_para_7": ["testing"], "rule11b3_para_8": ["relationship"],
+          "rule11b3_para_9": ["to-be-established"], "rule11b3_para_10": ["to-be-established"],
+          # that nothing was disclosed to the author is a contention about disclosure, as well as one that is to be established
+          "rule11b3_para_11": ["disclosure", "to-be-established"]}
 TARGET_DB_NOT_STATED = "Query (the source does not state which database it runs against): "
 
 # authorities named in the legal contentions' own text
@@ -146,23 +149,27 @@ for eid, (kind, desc, source, locator, retrieved, sha, verify) in EVIDENCE.items
 con = sqlite3.connect(OUT)
 con.executescript(open(SCHEMA, encoding="utf-8").read())
 
-con.execute("INSERT INTO regime VALUES ('FRCP 11', 'ANY', 21, 'PRIMARY_TEXT')")
-con.execute("INSERT INTO regime VALUES ('CCP 128.7', 'PRIMARILY', 21, 'SECONDARY_ONLY')")
-for cat in ("DISCLOSURE", "DISCOVERY_REQUEST", "DISCOVERY_RESPONSE", "DISCOVERY_OBJECTION", "DISCOVERY_MOTION"):
-    con.execute("INSERT INTO regime_excluded_category VALUES ('FRCP 11', ?)", (cat,))
-    con.execute("INSERT INTO regime_excluded_category VALUES ('CCP 128.7', ?)", (cat,))
+# the regimes that the catalogue of the Java model names (RegimeCatalogue.standard()): Rule 11, California section 128.7 (whose values are not read from the statute),
+# and the regime of a paper that both bind, in which the improper-purpose test is the stricter one, the excluded categories are the union, the wording is as well read as
+# the less well read of the two, and the safe harbor is the longer of the two periods (Frcp11AndCcp1287)
+REGIMES = [('FRCP 11', 'ANY', 21, 'PRIMARY_TEXT'), ('CCP 128.7', 'PRIMARILY', 21, 'SECONDARY_ONLY'), ('FRCP 11 + CCP 128.7', 'ANY', 21, 'SECONDARY_ONLY')]
+DISCOVERY = ("DISCLOSURE", "DISCOVERY_REQUEST", "DISCOVERY_RESPONSE", "DISCOVERY_OBJECTION", "DISCOVERY_MOTION")
+for regime in REGIMES:
+    con.execute("INSERT INTO regime VALUES (?, ?, ?, ?)", regime)
+    for cat in DISCOVERY:
+        con.execute("INSERT INTO regime_excluded_category VALUES (?, ?)", (regime[0], cat))
 
 # preface
 title = flat(tree.xpath("//a:preface//a:docTitle", namespaces=NS)[0])
 proponent = flat(tree.xpath("//a:preface//a:docProponent", namespaces=NS)[0])
 docdate = tree.xpath("//a:preface//a:docDate/@date", namespaces=NS)[0]
-last_p = flat(tree.xpath("//a:preface/a:p", namespaces=NS)[-1])
-mm = re.match(r"Matter: (.*?)\. (Drafted at .*)$", last_p)
-matter, provenance = mm.group(1), mm.group(2)
+# the paragraph of the preface that begins "Matter:" is the paper's matter, whole and as the author wrote it: it carries the author's disclosure of who drafted the paper
+matter = flat(next(p for p in tree.xpath("//a:preface/a:p", namespaces=NS) if flat(p).startswith("Matter:")))
 purpose, _ = split_tail(paras["rule11b1_para_1"], " \u0000")
 denials, _ = split_tail(paras["rule11b4_para_1"], " \u0000")
-con.execute("INSERT INTO paper VALUES ('P1', 'FRCP 11', 'OTHER_PAPER', ?, 'not yet specified', ?, ?, ?, ?, ?, ?, 'NOT_REQUIRED', 'UNSIGNED')",
-            (title, matter, proponent, docdate, provenance, purpose, denials))
+con.execute("INSERT INTO paper (id, regime_id, category, title, court, matter, proponent, doc_date, purpose_text, denials_statement, verification, state) "
+            "VALUES ('P1', 'FRCP 11', 'OTHER_PAPER', ?, 'not yet specified', ?, ?, ?, ?, ?, 'NOT_REQUIRED', 'UNSIGNED')",
+            (title, matter, proponent, docdate, purpose, denials or None))
 
 for aid, (kind, cite, url) in AUTHORITIES.items():
     con.execute("INSERT INTO authority VALUES (?, ?, ?, ?)", (aid, kind, cite, url))
@@ -180,7 +187,7 @@ for n in range(1, 7):
     heading = flat(par.xpath("a:heading", namespaces=NS)[0])
     assert tail.startswith("Warrant:")
     sentence = tail[len("Warrant:"):].strip()
-    con.execute("INSERT INTO legal_contention VALUES (?, 'P1', ?, ?, ?, ?)", (eid, n, LEGAL_KIND.get(eid, "OTHER"), heading, text))
+    con.execute("INSERT INTO legal_contention VALUES (?, 'P1', ?, ?, ?, ?)", (eid, n, LEGAL_KIND.get(eid, "OTHER"), heading or None, text))
     mode = MODE[par.get("refersTo")]
     if eid == "rule11b2_para_2":
         a_part, b_part = sentence.split(", and ", 1)          # 'existing law' + 'a nonfrivolous argument for ...'
@@ -199,26 +206,28 @@ for n in range(1, 12):
     eid = f"rule11b3_para_{n}"
     par = paras[eid]
     text, tail = split_tail(par, " Source:")
-    con.execute("INSERT INTO factual_contention VALUES (?, 'P1', ?, ?, ?)", (eid, n, TOPIC[eid], text))
+    con.execute("INSERT INTO factual_contention (id, paper_id, seq, text) VALUES (?, 'P1', ?, ?)", (eid, n, text))
+    for topic in TOPICS[eid]:
+        con.execute("INSERT INTO fact_topic (fact_id, topic) VALUES (?, ?)", (eid, topic))
     blocks = ["".join(b.itertext()).strip() for b in par.xpath("a:content/a:block", namespaces=NS)]
     if eid in FACT_EVIDENCE:
         for k, ev in enumerate(FACT_EVIDENCE[eid]):
-            derivation = ""
+            derivation = None
             if blocks and ev == ("EV-ARCHIVE-RESPONSES" if eid in ("rule11b3_para_4", "rule11b3_para_5") else "EV-ARCHIVE-RECORD"):
                 derivation = "\n".join(TARGET_DB_NOT_STATED + b for b in blocks)
             con.execute("INSERT INTO fact_evidence VALUES (?, ?, ?)", (eid, ev, derivation))
     else:
-        srcref = tail[len("Source:"):].strip().rstrip(".") if tail.startswith("Source:") else ""
-        srchref = next((r.get("href") for r in par.xpath(".//a:ref", namespaces=NS) if flat(r) in srcref and srcref), "")
+        srcref = (tail[len("Source:"):].strip().rstrip(".") if tail.startswith("Source:") else "") or None
+        srchref = next((r.get("href") for r in par.xpath(".//a:ref", namespaces=NS) if srcref and flat(r) in srcref), None)
         if eid == "rule11b3_para_9":
             body = text.split(": ", 1)[1].rstrip(".")
             items = [re.sub(r"^and ", "", x.strip()) for x in body.split("; ")]
             assert len(items) == 5, items
             for it in items:
-                con.execute("INSERT INTO identification (fact_id, what, why_likely, plan, source_ref, source_href) VALUES (?, ?, 'not stated in the source', 'not stated in the source', ?, ?)", (eid, it, srcref, srchref))
+                con.execute("INSERT INTO identification (fact_id, what, source_ref, source_href) VALUES (?, ?, ?, ?)", (eid, it, srcref, srchref))
         else:
             what = text.split(" is specifically identified")[0]
-            con.execute("INSERT INTO identification (fact_id, what, why_likely, plan, source_ref, source_href) VALUES (?, ?, 'not stated in the source', 'not stated in the source', ?, ?)", (eid, what, srcref, srchref))
+            con.execute("INSERT INTO identification (fact_id, what, source_ref, source_href) VALUES (?, ?, ?, ?)", (eid, what, srcref, srchref))
 
 # edges: shared sources (mechanical) and proposals (flagged)
 def targets(par):
@@ -247,7 +256,7 @@ for (eid, text) in con.execute("SELECT id, text FROM legal_contention UNION ALL 
     assert text in orig_texts[eid], f"{eid}: lifted text is not a verbatim prefix of the source paragraph"
 n_violations = con.execute("SELECT count(*) FROM v_violation").fetchone()[0]
 print("lifted:", {t: con.execute(f"SELECT count(*) FROM {t}").fetchone()[0] for t in
-      ("paper", "legal_contention", "warrant", "authority", "factual_contention", "evidence", "fact_evidence", "identification", "supports_edge")})
+      ("paper", "legal_contention", "warrant", "authority", "factual_contention", "fact_topic", "evidence", "fact_evidence", "identification", "supports_edge")})
 print("edges by basis:", dict(con.execute("SELECT basis, count(*) FROM supports_edge GROUP BY basis").fetchall()))
 print("evidence held in the repository:", dict(con.execute("SELECT held_in_repository, count(*) FROM evidence GROUP BY 1").fetchall()))
 print("structural violations in the lifted data (v_violation):", n_violations)

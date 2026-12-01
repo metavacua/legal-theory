@@ -3,6 +3,7 @@ package io.github.metavacua.rule11.persistence.sqlite;
 import static org.junit.jupiter.api.Assertions.assertAll;
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
@@ -98,6 +99,12 @@ class SchemaConstraintsTest {
       }
     }
     return tests.stream();
+  }
+
+  @Test
+  void aCapabilityIsOptionalARegimeMayHaveNoSafeHarbor() throws SQLException {
+    assertDoesNotThrow(() -> fresh().execute(Templates.of("regime").insert(Map.of("safe_harbor_days", "NULL"))));
+    assertFalse(notNullColumns("regime").contains("safe_harbor_days"), "the days of a safe harbor may be absent");
   }
 
   @Test
@@ -204,7 +211,7 @@ class SchemaConstraintsTest {
       Defect.of("paper", "id", "'a b'"), Defect.of("paper", "id", "'-a'"), Defect.of("paper", "id", "''"),
       Defect.of("paper", "category", "'PLAIDING'"),
       Defect.of("paper", "title", BLANK), Defect.of("paper", "court", BLANK), Defect.of("paper", "matter", BLANK), Defect.of("paper", "proponent", BLANK),
-      Defect.of("paper", "title", "''"), Defect.of("paper", "purpose_text", BLANK),
+      Defect.of("paper", "title", "''"), Defect.of("paper", "purpose_text", BLANK), Defect.of("paper", "inquiry_text", "'  '"), Defect.of("paper", "inquiry_text", "''"),
       Defect.of("paper", "doc_date", NOT_A_DATE), Defect.of("paper", "doc_date", "'2000-13-01'"), Defect.of("paper", "doc_date", "'2000-1-1'"),
       Defect.of("paper", "doc_date", "'2000-01-01 00:00'"), Defect.of("paper", "doc_date", "''"),
       Defect.of("paper", "denials_statement", "'  '"), Defect.of("paper", "verification", "'MAYBE'"), Defect.of("paper", "state", "'PENDING'"),
@@ -220,6 +227,7 @@ class SchemaConstraintsTest {
       Defect.of("evidence", "retrieved", NOT_A_DATE), Defect.of("evidence", "retrieved", "''"),
       Defect.of("evidence", "sha256", "'abc'"), Defect.of("evidence", "sha256", UPPER_CASE_DIGEST), Defect.of("evidence", "sha256", "''"),
       Defect.of("evidence", "held_in_repository", "2"), Defect.of("evidence", "held_in_repository", "'yes'"),
+      Defect.of("evidence", "locator", "'  '"), Defect.of("evidence", "locator", "''"),
 
       Defect.of("legal_contention", "id", "'a b'"),
       Defect.of("legal_contention", "seq", "0"), Defect.of("legal_contention", "seq", "-1"), Defect.of("legal_contention", "seq", "'abc'"), Defect.of("legal_contention", "seq", "1.5"),
@@ -230,9 +238,11 @@ class SchemaConstraintsTest {
       Defect.of("warrant", "kind", "'EXISTING_LAW'", "mode", "NULL"),                  // existing law with an argument
       Defect.of("factual_contention", "id", "'a b'"),
       Defect.of("factual_contention", "seq", "0"), Defect.of("factual_contention", "seq", "'abc'"), Defect.of("factual_contention", "text", BLANK),
+      Defect.of("fact_topic", "topic", BLANK), Defect.of("fact_topic", "topic", "''"),
       Defect.of("fact_evidence", "derivation", "'  '"),
       Defect.of("identification", "what", BLANK), Defect.of("identification", "why_likely", BLANK), Defect.of("identification", "plan", BLANK),
       Defect.of("identification", "source_ref", "'  '"), Defect.of("identification", "source_href", "'evidence/x.md'"),   // a link with no label
+      Defect.of("identification", "source_href", "'  '", "source_ref", "'a source'"),   // a link that says nothing, for a source that has a label
       Defect.of("supports_edge", "basis", "'HUNCH'"),
 
       Defect.of("denial", "id", "'a b'"), Defect.of("denial", "denies", BLANK), Defect.of("denial", "basis", "'GUESS'"),
@@ -262,7 +272,7 @@ class SchemaConstraintsTest {
     Set<String> unknown = new LinkedHashSet<>(fired);
     unknown.removeAll(declared);
     assertEquals(Set.of(), unknown, "failures that name a CHECK constraint the DDL does not declare: the test reads the DDL or the message wrongly");
-    assertTrue(declared.size() >= 58, "the schema has fifty-eight CHECK constraints; this test found " + declared.size());
+    assertTrue(declared.size() >= 62, "the schema has sixty-two CHECK constraints; this test found " + declared.size());
   }
 
   // ------------------------------------------------------------------------------------------------ triggers
@@ -286,6 +296,25 @@ class SchemaConstraintsTest {
         "INSERT INTO supports_edge (legal_id, fact_id, basis) VALUES ('U1-L2', 'S1-F1', 'PROPOSED')"));
     statementsFor.put("supports_edge_same_paper_update", List.of(
         "UPDATE supports_edge SET fact_id = 'S1-F2' WHERE legal_id = 'U1-L1' AND fact_id = 'U1-F1'"));
+    // an id names one thing in a paper: each kind refuses the id of each of the other two, on insert and on update
+    statementsFor.put("legal_contention_id_unique", List.of(
+        "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-F1', 'U1', 9, 'CLAIM', NULL, 'x')",
+        "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-D1', 'U1', 9, 'CLAIM', NULL, 'x')"));
+    statementsFor.put("legal_contention_id_unique_update", List.of(
+        "UPDATE legal_contention SET id = 'U1-F1' WHERE id = 'U1-L2'",
+        "UPDATE legal_contention SET id = 'U1-D1' WHERE id = 'U1-L2'"));
+    statementsFor.put("factual_contention_id_unique", List.of(
+        "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'U1', 9, 'x')",
+        "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-D1', 'U1', 9, 'x')"));
+    statementsFor.put("factual_contention_id_unique_update", List.of(
+        "UPDATE factual_contention SET id = 'U1-L1' WHERE id = 'U1-F3'",
+        "UPDATE factual_contention SET id = 'U1-D1' WHERE id = 'U1-F3'"));
+    statementsFor.put("denial_id_unique", List.of(
+        "INSERT INTO denial (id, paper_id, denies, basis) VALUES ('U1-L1', 'U1', 'x', 'BELIEF_OR_LACK_OF_INFORMATION')",
+        "INSERT INTO denial (id, paper_id, denies, basis) VALUES ('U1-F1', 'U1', 'x', 'BELIEF_OR_LACK_OF_INFORMATION')"));
+    statementsFor.put("denial_id_unique_update", List.of(
+        "UPDATE denial SET id = 'U1-L1' WHERE id = 'U1-D2'",
+        "UPDATE denial SET id = 'U1-F1' WHERE id = 'U1-D2'"));
 
     Set<String> exercised = new LinkedHashSet<>();
     for (String category : List.of("DISCLOSURE", "DISCOVERY_REQUEST", "DISCOVERY_RESPONSE", "DISCOVERY_OBJECTION", "DISCOVERY_MOTION")) {
@@ -306,6 +335,10 @@ class SchemaConstraintsTest {
         exercised.add(trigger.getKey());
       }
     }
+    // moving a contention into a paper that has another kind of thing under its id is refused as well: it is accepted in the paper that it comes from
+    String moved2 = refusal(fresh(), "INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'S1', 9, 'x')",
+        "UPDATE factual_contention SET paper_id = 'U1', seq = 10 WHERE id = 'U1-L1'");
+    assertTrue(moved2.contains(messages.get("factual_contention_id_unique_update")), moved2);
     assertEquals(messages.keySet(), exercised, "every trigger of the schema is exercised");
   }
 
@@ -314,6 +347,7 @@ class SchemaConstraintsTest {
     assertAll(
         () -> assertDoesNotThrow(() -> fresh().execute("UPDATE paper SET category = 'PLEADING' WHERE id = 'N1'")),
         () -> assertDoesNotThrow(() -> fresh().execute("UPDATE supports_edge SET fact_id = 'U1-F3' WHERE legal_id = 'U1-L1' AND fact_id = 'U1-F1'")),
-        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO supports_edge (legal_id, fact_id, basis) VALUES ('U1-L2', 'U1-F1', 'PROPOSED')")));
+        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO supports_edge (legal_id, fact_id, basis) VALUES ('U1-L2', 'U1-F1', 'PROPOSED')")),
+        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'S1', 9, 'x')")));
   }
 }

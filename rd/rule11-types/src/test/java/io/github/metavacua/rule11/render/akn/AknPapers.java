@@ -59,7 +59,7 @@ final class AknPapers {
   }
 
   private static EvidenceItem evidence(String id, String source) {
-    return new EvidenceItem(new EvidenceId(id), EvidenceKind.COMPILED_FINDINGS, s("the fixture evidence " + id), source, "", Optional.empty(), Optional.empty(), false);
+    return new EvidenceItem(new EvidenceId(id), EvidenceKind.COMPILED_FINDINGS, s("the fixture evidence " + id), source, Optional.empty(), Optional.empty(), Optional.empty(), false);
   }
 
   private static UnsignedPaper<Frcp11> withFact(String paperId, FactualContention fact) {
@@ -95,8 +95,8 @@ final class AknPapers {
         s("The fixture law has no precedent."),
         List.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law."), List.of())));
     EvidenceItem findings = new EvidenceItem(new EvidenceId("EV-C1"), EvidenceKind.COMPILED_FINDINGS, s("the matter's findings 1 and 2"), AknSupport.MATTER_DIRECTORY + "evidence/fixture-findings.md",
-        "findings 1 and 2", Optional.empty(), Optional.empty(), true);
-    EvidenceItem terms = new EvidenceItem(new EvidenceId("EV-C2"), EvidenceKind.WEB_PAGE, s("the fixture terms"), "https://example.invalid/terms", "", Optional.empty(), Optional.empty(), false);
+        Optional.of("findings 1 and 2"), Optional.empty(), Optional.empty(), true);
+    EvidenceItem terms = new EvidenceItem(new EvidenceId("EV-C2"), EvidenceKind.WEB_PAGE, s("the fixture terms"), "https://example.invalid/terms", Optional.empty(), Optional.empty(), Optional.empty(), false);
     FactualContention evidenced = new FactualContention(new FactId("rule11b3_para_1"), 1, s("The fixture fact is stated in the fixture terms."),
         Evidenced.by(List.of(EvidenceLink.of(findings), EvidenceLink.of(terms))));
     String what = "That the fixture log exists is specifically identified as likely to have evidentiary support after a reasonable opportunity for further investigation or discovery";

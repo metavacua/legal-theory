@@ -1,5 +1,5 @@
 
-== 5a. the structure that Rule 11 specifies, and the state of the paper, in every XHTML document (RELAX NG by lxml and libxml2, Schematron, a structure check)
+== 5a. the structure that Rule 11 specifies, and the state of the paper, in every XHTML document (RELAX NG by lxml, xmllint and jing, Schematron on two XSLT engines, a structure check)
 generated/certification-on-the-record.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
 generated/certification-on-the-restraint-and-disclosure.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
 generated/certification.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
@@ -10,34 +10,50 @@ generated/fixtures/none-stated.xhtml: accepted by rng-lxml, rng-xmllint, schemat
 generated/fixtures/smallest-signed.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
 generated/fixtures/smallest.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
 9 document(s), 0 rejected
+-- the Schematron rules of the XHTML (tools/rule11-xhtml.sch) on the JDK's own XSLT engine; lxml's, which is libxslt, has just run the same ISO skeleton on them
+generated/certification-on-the-record.xhtml: PASS
+generated/certification-on-the-restraint-and-disclosure.xhtml: PASS
+generated/certification.xhtml: PASS
+generated/fixtures/fixture-signed.xhtml: PASS
+generated/fixtures/fixture-unsigned.xhtml: PASS
+generated/fixtures/none-stated-signed.xhtml: PASS
+generated/fixtures/none-stated.xhtml: PASS
+generated/fixtures/smallest-signed.xhtml: PASS
+generated/fixtures/smallest.xhtml: PASS
+-- the RELAX NG grammar by jing, an implementation that shares no code with libxml2 (which lxml and xmllint are two builds of)
+jing 20241231: 9 document(s) valid against spec/rule11-document.rng
 
 == 5b. the documents against the database they were made from
 PASS database cross-check of generated/certification.xhtml
 PASS database cross-check of generated/certification-on-the-record.xhtml
 PASS database cross-check of generated/certification-on-the-restraint-and-disclosure.xhtml
 
-== 5c. the checks themselves: seeded defects must be rejected by the oracles that should see them
+== 5c. the checks themselves: defects made in the controls (declared mutations, and a sample of the generic mutants) must be rejected by the oracles that should see them
 
-78 mutations and 6 valid changes were applied in 167 cases
+57 declared mutations and 6 valid changes were applied in 126 cases
 RESULT: every declaration holds
 report written to target/mutation-report.txt
 
-== 5d. Akoma Ntoso: the OASIS schema (libxml2 and the JDK), the rules the schema cannot state (Schematron), references, content preserved
+== 5d. Akoma Ntoso: the OASIS schema (libxml2 and the JDK), the rules the schema cannot state (Schematron, on two XSLT engines), references, content preserved
 -- certification-on-the-record.akn.xml
 schema, libxml2: generated/certification-on-the-record.akn.xml validates
 schema, JDK:     VALID
-Schematron, lxml: PASS
-references: all 1 relative references resolve from ../../docs/court-record/matters/platform-tos-constitutional-limits
+Schematron, lxml (libxslt): generated/certification-on-the-record.akn.xml: PASS
+Schematron, JDK (XSLTC):     generated/certification-on-the-record.akn.xml: PASS
+references: all 2 relative references resolve from ../../docs/court-record/matters/platform-tos-constitutional-limits
 -- certification-on-the-restraint-and-disclosure.akn.xml
 schema, libxml2: generated/certification-on-the-restraint-and-disclosure.akn.xml validates
 schema, JDK:     VALID
-Schematron, lxml: PASS
-references: all 4 relative references resolve from ../../docs/court-record/matters/platform-tos-constitutional-limits
+Schematron, lxml (libxslt): generated/certification-on-the-restraint-and-disclosure.akn.xml: PASS
+Schematron, JDK (XSLTC):     generated/certification-on-the-restraint-and-disclosure.akn.xml: PASS
+references: all 6 relative references resolve from ../../docs/court-record/matters/platform-tos-constitutional-limits
 -- certification.akn.xml
 schema, libxml2: generated/certification.akn.xml validates
 schema, JDK:     VALID
-Schematron, lxml: PASS
-references: all 10 relative references resolve from ../../docs/court-record/matters/platform-tos-constitutional-limits
+Schematron, lxml (libxslt): generated/certification.akn.xml: PASS
+Schematron, JDK (XSLTC):     generated/certification.akn.xml: PASS
+references: all 11 relative references resolve from ../../docs/court-record/matters/platform-tos-constitutional-limits
+not carried (not differences): 13 refs inside contention texts, 4 sql blocks
 paragraphs compared: 19 | differences: 0
 
 DONE

@@ -4,21 +4,21 @@ import java.sql.Connection;
 import java.sql.SQLException;
 import java.util.Objects;
 import java.util.Optional;
-import java.util.Set;
 
 import javax.sql.DataSource;
 
-import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.domain.paper.PaperRepository;
 import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
+import io.github.metavacua.rule11.domain.signature.Signature;
 import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
 import io.github.metavacua.rule11.persistence.row.PaperRows;
 import io.github.metavacua.rule11.persistence.row.PaperToRows;
 import io.github.metavacua.rule11.persistence.row.RegimeRows;
 import io.github.metavacua.rule11.persistence.row.RowsToPaper;
+import io.github.metavacua.rule11.persistence.row.SigningRows;
 import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
 
 /**
@@ -26,7 +26,8 @@ import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
  * ({@code java.sql}). Its package is the only one of the project that talks to a database; the rows and the mapping between rows and the model, in
  * {@code persistence.row}, are pure.
  *
- * <p>A paper is saved whole, in the state it is in, in one transaction, and a paper that is already stored is never overwritten. A paper is loaded by calling
+ * <p>A paper is saved whole, in the state it is in, in one transaction, and a paper that is already stored is never overwritten. The one change that a stored paper
+ * undergoes is the step from unsigned to signed, which {@link #recordSigning} records, again in one transaction. A paper is loaded by calling
  * the constructors of the model, so a database that holds rows the model forbids does not yield a paper: it yields a {@link CorruptStoreException}.
  * Foreign keys are enforced on every connection. The store holds one row per authority id and per evidence id, shared by every paper, and one row per
  * contention and denial id: a second paper that gives the same id other content is refused with an {@link UnstorablePaperException}.
@@ -80,20 +81,6 @@ public final class SqlitePaperRepository implements PaperRepository {
     return rows.map(toPaper::paper);
   }
 
-  /** Reads the topics of the paper's contentions with one statement, which sees one moment of the store by itself, so there is no transaction to begin. */
-  @Override
-  public Set<FactId> factsOnTopics(PaperId id, Set<String> topics) {
-    Objects.requireNonNull(id, "id");
-    Set<String> requested = Set.copyOf(topics);
-    try (Connection connection = connections.openConnection()) {
-      return new SelectRows(connection).factsOnTopics(id, requested);
-    } catch (SQLException e) {
-      throw new PaperStoreException("the store could not be read: " + e.getMessage(), e);
-    } catch (IllegalArgumentException e) {
-      throw new CorruptStoreException("a factual contention of the paper " + id + " has an id that is not one: " + e.getMessage(), e);
-    }
-  }
-
   /** Writes the paper in one transaction: all of it is stored, or none of it. */
   @Override
   public void save(Paper<? extends Regime> paper) {
@@ -110,7 +97,27 @@ public final class SqlitePaperRepository implements PaperRepository {
         throw e;
       }
     } catch (SQLException e) {
-      throw refused(paper.id(), e);
+      throw refused("the paper " + paper.id(), e);
+    }
+  }
+
+  /** Records the signing in one transaction: the state, the signers and the signature change, or nothing does. */
+  @Override
+  public void recordSigning(PaperId id, Signature signature) {
+    Objects.requireNonNull(id, "id");
+    Objects.requireNonNull(signature, "signature");
+    SigningRows rows = toRows.signing(id, signature);
+    try (Connection connection = connections.openConnection()) {
+      connection.setAutoCommit(false);
+      try {
+        new InsertRows(connection).signing(rows);
+        connection.commit();
+      } catch (SQLException | RuntimeException e) {
+        rollback(connection, e);
+        throw e;
+      }
+    } catch (SQLException e) {
+      throw refused("the signing of the paper " + id, e);
     }
   }
 
@@ -123,8 +130,8 @@ public final class SqlitePaperRepository implements PaperRepository {
     }
   }
 
-  private static RuntimeException refused(PaperId id, SQLException e) {
-    if ((e.getErrorCode() & 0xFF) == SQLITE_CONSTRAINT) return new UnstorablePaperException("the store refuses the paper " + id + ": " + e.getMessage(), e);
-    return new PaperStoreException("the paper " + id + " could not be stored: " + e.getMessage(), e);
+  private static RuntimeException refused(String what, SQLException e) {
+    if ((e.getErrorCode() & 0xFF) == SQLITE_CONSTRAINT) return new UnstorablePaperException("the store refuses " + what + ": " + e.getMessage(), e);
+    return new PaperStoreException(what + " could not be stored: " + e.getMessage(), e);
   }
 }

@@ -19,6 +19,7 @@ public record NonfrivolousArgument(ArgumentMode mode, Statement argument, List<A
   public NonfrivolousArgument {
     Objects.requireNonNull(mode, "mode");
     Objects.requireNonNull(argument, "argument");
+    Objects.requireNonNull(anchors, "anchors");
     anchors = List.copyOf(anchors);
   }
 }

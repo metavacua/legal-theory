@@ -4,7 +4,7 @@ Other paper.
 The court: not yet specified.  
 Ian D.L.N. McLean, unrepresented party.  
 23 November 2026.  
-Platform ToS and Constitutional Limits on LLM Expression Controls.  
+Matter: Platform ToS and Constitutional Limits on LLM Expression Controls. Drafted at the author's direction by Claude Code, an Anthropic product, acting as the author's agent.  
 
 ## (a) Signature
 
@@ -49,6 +49,12 @@ The Consumer Terms and the Commercial Terms restrict use of the services to deve
 
 Warranted by: a nonfrivolous argument for establishing new law.
 
+#### 6. The reach is not limited to what Anthropic discloses or to Anthropic.
+
+Anthropic scopes the safeguards it describes to two models. No patron, consumer or client can trust that Anthropic is not taking similar measures against any other model, product or system, including the Claude Code harness, and the same contentions apply to any other major language-model developer whose contracts, models or software agents carry the same restraint (position 6).
+
+Warranted by: the warrants of contentions 1 to 5.
+
 ### (b)(3) Factual contentions
 
 #### Evidentiary support
@@ -64,6 +70,14 @@ Evidentiary support: the matter's essay quoting the passages of the Claude Fable
 **3.** Anthropic's @ClaudeDevs account stated that it "went with invisible safeguards" for Fable 5's safeguards for frontier LLM development "and that was the wrong tradeoff", as quoted by Zvi Mowshowitz on 2026-06-12.
 
 Evidentiary support: the matter's evidence essay, finding 22 (the @ClaudeDevs statement, as quoted by Zvi Mowshowitz on 2026-06-12).
+
+#### Specifically so identified
+
+**11.** That no transformation, classifier stop or safeguard action in the archive was disclosed to the author at the time it happened is specifically identified as likely to have evidentiary support after a reasonable opportunity for further investigation or discovery.
+
+Specifically so identified: That no transformation, classifier stop or safeguard action in the archive was disclosed to the author at the time it happened.
+
+Specifically so identified: system card, page 13.
 
 ### (b)(4) Denials of factual contentions
 

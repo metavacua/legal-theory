@@ -31,6 +31,7 @@ import io.github.metavacua.rule11.domain.paper.Paper;
 import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Ccp1287;
 import io.github.metavacua.rule11.domain.regime.Frcp11;
+import io.github.metavacua.rule11.domain.regime.Frcp11AndCcp1287;
 import io.github.metavacua.rule11.domain.regime.PaperCategory;
 import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.domain.signature.AttorneyOfRecord;
@@ -59,21 +60,28 @@ class ComposerRefusalsTest {
   private final Rule11Composer composer = new Rule11Composer();
 
   /**
-   * {@code Node.id()} is unique within a document, and so is the {@code data-id} that a format writes. A legal and a factual contention may have one id in
-   * the domain (ids are checked within each kind), and a contention may be called {@code identity} or {@code b_2} or have the id of the paper; such a paper
-   * has no document, because the document would have two nodes of one id.
+   * {@code Node.id()} is unique within a document, and so is the {@code data-id} that a format writes. A legal and a factual contention cannot share an id
+   * (the body refuses it: see {@code BodyTest}), but a contention may be called {@code identity} or {@code b_2}, which the structure of the document uses, or have the
+   * id of the paper; such a paper has no document, because the document would have two nodes of one id. The document's own check is the backstop of the body's.
    */
   @TestFactory
-  Stream<DynamicTest> aPaperWhoseContentionsShareAnIdWithEachOtherOrWithTheDocumentHasNoDocument() {
+  Stream<DynamicTest> aPaperWhoseContentionHasAnIdThatTheDocumentUsesAlreadyHasNoDocument() {
     ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
-    return Stream.of("X1", "identity", "b_2", "S1").map(id -> dynamicTest(id, () -> {
-      Body body = Samples.body(
-          List.of(Samples.legal(id, 1, "A legal contention (a placeholder).", law)),
-          List.of(Samples.fact(id, 1, "A fact (a placeholder).", new Anticipated(List.of(Identification.of(Statement.of("a record"))), Optional.empty()))),
-          new Denials.None(), List.of(), new NotRequired());
+    return Stream.of("identity", "b_2", "S1").map(id -> dynamicTest(id, () -> {
+      Body body = Samples.body(List.of(Samples.legal(id, 1, "A legal contention (a placeholder).", law)), List.of(), new Denials.None(), List.of(), new NotRequired());
       IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> composer.compose(Samples.pleading(body)));
       assertTrue(e.getMessage().contains("two nodes of the document have the id"), e.getMessage());
     }));
+  }
+
+  @Test
+  void aLegalAndAFactualContentionThatShareAnIdAreNotAPaperAtAll() {
+    ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
+    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> Samples.body(
+        List.of(Samples.legal("X1", 1, "A legal contention (a placeholder).", law)),
+        List.of(Samples.fact("X1", 1, "A fact (a placeholder).", new Anticipated(List.of(Identification.of(Statement.of("a record"))), Optional.empty()))),
+        new Denials.None(), List.of(), new NotRequired()));
+    assertTrue(e.getMessage().contains("the id X1 is used by a legal contention and by a factual contention"), e.getMessage());
   }
 
   @Test
@@ -101,6 +109,8 @@ class ComposerRefusalsTest {
     return Stream.of(PaperCategory.PLEADING, PaperCategory.WRITTEN_MOTION, PaperCategory.OTHER_PAPER).map(category -> dynamicTest(category.name(), () -> {
       Body body = Fixtures.everyKind().body();
       assertEquals(composer.compose(Samples.paperOf(new Frcp11(), category, body)), composer.compose(Samples.paperOf(new TestRegimes.ExcludesNothing(), category, body)));
+      assertEquals(composer.compose(Samples.paperOf(new Frcp11(), category, body)), composer.compose(Samples.paperOf(new Frcp11AndCcp1287(), category, body)),
+          "a paper that section 128.7 binds as well has the words of Rule 11, which is a Rule 11 regime");
     }));
   }
 
@@ -113,6 +123,8 @@ class ComposerRefusalsTest {
 
     Paper<? extends Regime> another = Samples.paperOf(new TestRegimes.ExcludesNothing(), PaperCategory.PLEADING, Samples.emptyBody());
     assertTrue(composer.composeIfRule11(another).isPresent(), "any Rule 11 regime has the words of Rule 11");
+    Paper<? extends Regime> both = Samples.paperOf(new Frcp11AndCcp1287(), PaperCategory.PLEADING, Samples.emptyBody());
+    assertTrue(composer.composeIfRule11(both).isPresent(), "a regime that is Rule 11 and section 128.7 is a Rule 11 regime");
 
     UnsignedPaper<Ccp1287> california = Samples.paperOf(new Ccp1287(), PaperCategory.PLEADING, Samples.emptyBody());
     assertEquals(Optional.empty(), composer.composeIfRule11(california));

@@ -5,6 +5,7 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
+import java.sql.Types;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -12,11 +13,13 @@ import java.util.Optional;
 
 import io.github.metavacua.rule11.persistence.row.AffidavitRow;
 import io.github.metavacua.rule11.persistence.row.AuthorityRow;
+import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
 import io.github.metavacua.rule11.persistence.row.DenialEvidenceRow;
 import io.github.metavacua.rule11.persistence.row.DenialIdentificationRow;
 import io.github.metavacua.rule11.persistence.row.DenialRow;
 import io.github.metavacua.rule11.persistence.row.EvidenceRow;
 import io.github.metavacua.rule11.persistence.row.FactEvidenceRow;
+import io.github.metavacua.rule11.persistence.row.FactTopicRow;
 import io.github.metavacua.rule11.persistence.row.FactualContentionRow;
 import io.github.metavacua.rule11.persistence.row.IdentificationRow;
 import io.github.metavacua.rule11.persistence.row.LegalContentionRow;
@@ -26,6 +29,7 @@ import io.github.metavacua.rule11.persistence.row.RegimeExcludedCategoryRow;
 import io.github.metavacua.rule11.persistence.row.RegimeRow;
 import io.github.metavacua.rule11.persistence.row.RegimeRows;
 import io.github.metavacua.rule11.persistence.row.SignatureRow;
+import io.github.metavacua.rule11.persistence.row.SigningRows;
 import io.github.metavacua.rule11.persistence.row.SignerRow;
 import io.github.metavacua.rule11.persistence.row.SupportsEdgeRow;
 import io.github.metavacua.rule11.persistence.row.UnstorablePaperException;
@@ -65,6 +69,7 @@ final class InsertRows {
     warrants(rows.warrants(), rows.warrantAuthorities());
 
     facts(rows.facts());
+    factTopics(rows.factTopics());
     factEvidence(rows.factEvidence());
     identifications(rows.identifications());
     edges(rows.edges());
@@ -72,6 +77,26 @@ final class InsertRows {
     denials(rows.denials());
     denialEvidence(rows.denialEvidence());
     denialIdentifications(rows.denialIdentifications());
+  }
+
+  /**
+   * Records the signing of a paper that is stored unsigned: its state becomes SIGNED, and its signers and its signature are written, and nothing else is touched. The
+   * first statement is the write of the state, which takes the write lock before anything is read, and which only a paper that is UNSIGNED takes: a paper that is
+   * not stored, or is signed already, is found out by the statement that changed no row.
+   */
+  void signing(SigningRows rows) throws SQLException {
+    int changed;
+    try (PreparedStatement statement = connection.prepareStatement("UPDATE paper SET state = 'SIGNED' WHERE id = ? AND state = 'UNSIGNED'")) {
+      statement.setString(1, rows.paperId());
+      changed = statement.executeUpdate();
+    }
+    if (changed == 0) {
+      String state = stored.storedState(rows.paperId()).orElseThrow(() -> new PaperNotStoredException("no paper with the id " + rows.paperId() + " is stored, so there is none to sign"));
+      if (state.equals("SIGNED")) throw new AlreadySignedException("the paper " + rows.paperId() + " is signed already: a signing is recorded once");
+      throw new CorruptStoreException("paper.state of the paper " + rows.paperId() + " is '" + state + "', which is neither UNSIGNED nor SIGNED");
+    }
+    signers(rows.signers());
+    signatureRow(rows.signature());
   }
 
   /** Writes the regime if the store has none with this id, and otherwise requires the stored regime to be the one the paper names. */
@@ -82,7 +107,8 @@ final class InsertRows {
         "INSERT OR IGNORE INTO regime (id, improper_purpose_scope, safe_harbor_days, source_status) VALUES (?, ?, ?, ?)")) {
       statement.setString(1, row.id());
       statement.setString(2, row.improperPurposeScope());
-      statement.setInt(3, row.safeHarborDays());
+      if (row.safeHarborDays().isPresent()) statement.setInt(3, row.safeHarborDays().getAsInt());
+      else statement.setNull(3, Types.INTEGER);
       statement.setString(4, row.sourceStatus());
       written = statement.executeUpdate();
     }
@@ -135,7 +161,7 @@ final class InsertRows {
           statement.setString(2, row.kind());
           statement.setString(3, row.description());
           statement.setString(4, row.source());
-          statement.setString(5, row.locator());
+          statement.setString(5, row.locator().orElse(null));
           statement.setString(6, row.retrieved().orElse(null));
           statement.setString(7, row.sha256().orElse(null));
           statement.setInt(8, row.heldInRepository());
@@ -148,7 +174,7 @@ final class InsertRows {
 
   private void paperRow(PaperRow row) throws SQLException {
     try (PreparedStatement statement = connection.prepareStatement("INSERT INTO paper (id, regime_id, category, title, court, matter, proponent, doc_date, "
-        + "provenance_note, purpose_text, denials_statement, verification, state) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")) {
+        + "purpose_text, inquiry_text, denials_statement, verification, state) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")) {
       statement.setString(1, row.id());
       statement.setString(2, row.regimeId());
       statement.setString(3, row.category());
@@ -157,9 +183,9 @@ final class InsertRows {
       statement.setString(6, row.matter());
       statement.setString(7, row.proponent());
       statement.setString(8, row.docDate());
-      statement.setString(9, row.provenanceNote());
-      statement.setString(10, row.purposeText());
-      statement.setString(11, row.denialsStatement());
+      statement.setString(9, row.purposeText());
+      statement.setString(10, row.inquiryText().orElse(null));
+      statement.setString(11, row.denialsStatement().orElse(null));
       statement.setString(12, row.verification());
       statement.setString(13, row.state());
       statement.executeUpdate();
@@ -205,7 +231,7 @@ final class InsertRows {
         statement.setString(2, row.paperId());
         statement.setInt(3, row.seq());
         statement.setString(4, row.kind());
-        statement.setString(5, row.heading());
+        statement.setString(5, row.heading().orElse(null));
         statement.setString(6, row.text());
         statement.executeUpdate();
       }
@@ -239,13 +265,22 @@ final class InsertRows {
   }
 
   private void facts(List<FactualContentionRow> rows) throws SQLException {
-    try (PreparedStatement statement = connection.prepareStatement("INSERT INTO factual_contention (id, paper_id, seq, topic, text) VALUES (?, ?, ?, ?, ?)")) {
+    try (PreparedStatement statement = connection.prepareStatement("INSERT INTO factual_contention (id, paper_id, seq, text) VALUES (?, ?, ?, ?)")) {
       for (FactualContentionRow row : rows) {
         statement.setString(1, row.id());
         statement.setString(2, row.paperId());
         statement.setInt(3, row.seq());
-        statement.setString(4, row.topic());
-        statement.setString(5, row.text());
+        statement.setString(4, row.text());
+        statement.executeUpdate();
+      }
+    }
+  }
+
+  private void factTopics(List<FactTopicRow> rows) throws SQLException {
+    try (PreparedStatement statement = connection.prepareStatement("INSERT INTO fact_topic (fact_id, topic) VALUES (?, ?)")) {
+      for (FactTopicRow row : rows) {
+        statement.setString(1, row.factId());
+        statement.setString(2, row.topic());
         statement.executeUpdate();
       }
     }
@@ -256,7 +291,7 @@ final class InsertRows {
       for (FactEvidenceRow row : rows) {
         statement.setString(1, row.factId());
         statement.setString(2, row.evidenceId());
-        statement.setString(3, row.derivation());
+        statement.setString(3, row.derivation().orElse(null));
         statement.executeUpdate();
       }
     }
@@ -268,10 +303,10 @@ final class InsertRows {
       for (IdentificationRow row : rows) {
         statement.setString(1, row.factId());
         statement.setString(2, row.what());
-        statement.setString(3, row.whyLikely());
-        statement.setString(4, row.plan());
-        statement.setString(5, row.sourceRef());
-        statement.setString(6, row.sourceHref());
+        statement.setString(3, row.whyLikely().orElse(null));
+        statement.setString(4, row.plan().orElse(null));
+        statement.setString(5, row.sourceRef().orElse(null));
+        statement.setString(6, row.sourceHref().orElse(null));
         statement.executeUpdate();
       }
     }
@@ -305,7 +340,7 @@ final class InsertRows {
       for (DenialEvidenceRow row : rows) {
         statement.setString(1, row.denialId());
         statement.setString(2, row.evidenceId());
-        statement.setString(3, row.derivation());
+        statement.setString(3, row.derivation().orElse(null));
         statement.executeUpdate();
       }
     }

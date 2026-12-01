@@ -9,13 +9,11 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.sql.Statement;
-import java.util.Set;
 
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
-import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.paper.PaperId;
 import io.github.metavacua.rule11.persistence.PersistenceFixtures;
 import io.github.metavacua.rule11.persistence.row.CorruptStoreException;
@@ -80,7 +78,7 @@ class CorruptDatabaseTest {
   @Test
   void aReferenceToARowThatIsNotThereIsRefusedNotSkipped() throws SQLException {
     TestStore store = base.copyIn(shared);
-    withoutConstraints(store, "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-NOPE', '')");
+    withoutConstraints(store, "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-NOPE', NULL)");
     assertTrue(refusedLoading(store, "U1").getMessage().contains("the evidence 'EV-NOPE', which the store does not have"));
   }
 
@@ -125,17 +123,24 @@ class CorruptDatabaseTest {
   }
 
   @Test
-  void aTopicThatIsNullNamesNothingAndIsNotAValueThatARowCanHold() throws SQLException {
-    // a database made by a schema whose topic may be null: a null names no topic when the contentions are selected, and a row record has no null to hold
-    String schema = TestStore.schema().replace("topic    TEXT NOT NULL DEFAULT '',", "topic    TEXT,");
+  void aTopicThatIsNullIsARowThatCannotBeRead() throws SQLException {
+    // a database made by a schema whose topic may be null: a row record has no null to hold, and the message says which record and which column
+    String schema = TestStore.schema().replace("topic   TEXT NOT NULL CHECK (length(trim(topic)) > 0),", "topic   TEXT,");
     assertTrue(!schema.equals(TestStore.schema()), "the schema text has the line this test changes");
     TestStore store = TestStore.in(shared, schema);
-    SqlitePaperRepository repository = store.repository();
-    repository.save(PersistenceFixtures.unsigned("NT"));
-    store.execute("UPDATE factual_contention SET topic = 'restraint' WHERE id = 'NT-F1'", "UPDATE factual_contention SET topic = NULL WHERE id = 'NT-F2'");
-    assertEquals(Set.of(new FactId("NT-F1")), repository.factsOnTopics(new PaperId("NT"), Set.of("restraint", "")));
+    store.repository().save(PersistenceFixtures.unsigned("NT"));
+    store.execute("UPDATE fact_topic SET topic = NULL WHERE fact_id = 'NT-F1'");
     CorruptStoreException refused = refusedLoading(store, "NT");
-    assertTrue(refused.getMessage().contains("FactualContentionRow") && refused.getMessage().contains("'topic'"), refused.getMessage());
+    assertTrue(refused.getMessage().contains("FactTopicRow") && refused.getMessage().contains("'topic'"), refused.getMessage());
+  }
+
+  @Test
+  void aTopicThatSaysNothingIsRefusedAtTheContentionThatHasIt() throws SQLException {
+    TestStore store = base.copyIn(shared);
+    withoutConstraints(store, "UPDATE fact_topic SET topic = '   ' WHERE fact_id = 'U1-F1'");
+    String message = refusedLoading(store, "U1").getMessage();
+    assertTrue(message.startsWith("paper U1: factual contention U1-F1: "), message);
+    assertTrue(message.contains("a topic must not be blank"), message);
   }
 
   @Test

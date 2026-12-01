@@ -269,16 +269,19 @@ class ComposerAlternativesTest {
   }
 
   @Test
-  void whatTheContentionsOwnTextAlreadyStatesOfAFurtherIdentificationIsNotSaidAgainAndWhatTheSignerDoesNotStateIsNotSaid() {
-    var paragraphs = composer.compose(TestPapers.evidencedFactsWhoseFurtherIdentificationTheContentionAlreadyStates()).representations().factual().supported().orElseThrow().paragraphs();
+  void anIdentificationThatIsTheContentionsOwnSentenceIsNotSaidAgainAndAPartOfItIsAndWhatTheSignerDoesNotStateIsNotSaid() {
+    var paragraphs = composer.compose(TestPapers.evidencedFactsWhoseFurtherIdentificationIsTheContentionsOwnSentence()).representations().factual().supported().orElseThrow().paragraphs();
     SupportedParagraph noGroup = paragraphs.getFirst();
-    assertEquals(List.of("The record says that the transcript exists.", "Evidentiary support: a transcript (a placeholder)."), texts(noGroup));
-    assertEquals(List.of(), noGroup.identifications(), "an identification of which nothing is left to say is not a group");
+    assertEquals(List.of("The transcript exists.", "Evidentiary support: a transcript (a placeholder)."), texts(noGroup));
+    assertEquals(List.of(), noGroup.identifications(), "an identification of which nothing is left to say is not a group, though the final full stop of the sentence is not its own");
     SupportedParagraph detailsOnly = paragraphs.get(1);
-    assertEquals(List.of("The record says that the log exists.", "Evidentiary support: a log (a placeholder).",
+    assertEquals(List.of("The log exists", "Evidentiary support: a log (a placeholder).",
         "Will likely have evidentiary support: the log was kept.", "Further investigation or discovery: a subpoena is served."), texts(detailsOnly));
     assertEquals(1, detailsOnly.identifications().size());
-    assertEquals(Optional.empty(), detailsOnly.identifications().get(0).specific(), "what the text already states is not repeated, though its final full stop differs");
+    assertEquals(Optional.empty(), detailsOnly.identifications().get(0).specific(), "the sentence of the contention is not repeated, though its final full stop differs");
+    SupportedParagraph aPart = paragraphs.get(2);
+    assertEquals(List.of("The record says that the minutes exist.", "Evidentiary support: the minutes (a placeholder).", "Specifically so identified: that the minutes exist."), texts(aPart));
+    assertEquals(1, aPart.identifications().size(), "what is only a part of the contention's text is not its sentence, and is said");
   }
 
   @Test
@@ -288,7 +291,7 @@ class ComposerAlternativesTest {
         "Specifically so identified: the report.",
         "Specifically so identified: the log.", "Will likely have evidentiary support: it was kept.",
         "Specifically so identified: the minutes.", "Further investigation or discovery: a subpoena is served."), texts(p));
-    assertEquals(3, p.identifications().size(), "the identification that the text already states, with nothing else stated, makes no group");
+    assertEquals(3, p.identifications().size(), "the identification that is the contention's own sentence, with nothing else stated, makes no group");
     assertTrue(p.identifications().get(0).likely().isEmpty() && p.identifications().get(0).plan().isEmpty());
     assertTrue(p.identifications().get(1).likely().isPresent() && p.identifications().get(1).plan().isEmpty());
     assertTrue(p.identifications().get(2).likely().isEmpty() && p.identifications().get(2).plan().isPresent());
