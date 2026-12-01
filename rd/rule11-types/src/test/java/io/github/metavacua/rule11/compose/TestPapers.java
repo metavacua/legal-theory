@@ -135,8 +135,8 @@ public final class TestPapers {
   }
 
   /**
-   * One item of evidence in each form: with only a description; with a date that the description lacks; with a date that it has; with a digest; with both; and one that the
-   * repository holds, for which the paper shows no address.
+   * One item of evidence in each form: with only a description; with a date; with a digest; with both; and one that the repository holds, for which the paper shows no
+   * address.
    */
   public static UnsignedPaper<Frcp11> evidenceInEveryForm() {
     LocalDate day = LocalDate.of(2000, 1, 2);
@@ -144,10 +144,9 @@ public final class TestPapers {
     Evidenced support = Samples.evidenced(
         Samples.evidence("EV1", "a plain item (a placeholder)"),
         Samples.evidence("EV2", "an item with a date (a placeholder)", Optional.of(day), Optional.empty()),
-        Samples.evidence("EV3", "an item read on 2000-01-02 (a placeholder)", Optional.of(day), Optional.empty()),
-        Samples.evidence("EV4", "an item with a digest (a placeholder)", Optional.empty(), Optional.of(digest)),
-        Samples.evidence("EV5", "an item with both (a placeholder)", Optional.of(day), Optional.of(digest)),
-        Samples.heldEvidence("EV6", "an item that the repository holds (a placeholder)"));
+        Samples.evidence("EV3", "an item with a digest (a placeholder)", Optional.empty(), Optional.of(digest)),
+        Samples.evidence("EV4", "an item with both (a placeholder)", Optional.of(day), Optional.of(digest)),
+        Samples.heldEvidence("EV5", "an item that the repository holds (a placeholder)"));
     return Samples.pleading(Samples.bodyOfFacts(Samples.fact("F1", 1, "The fact is a placeholder.", support)));
   }
 

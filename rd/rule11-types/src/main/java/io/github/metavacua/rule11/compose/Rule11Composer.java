@@ -280,13 +280,13 @@ public final class Rule11Composer {
 
   /**
    * An item of evidence as one value that links to its source: its description and then, in parentheses, what a reader who has only the paper needs in order to find the
-   * item and to know that it is the one: its address, if the repository does not hold it (a link is not seen in every format), the day it was read (unless the description
-   * already says so), and its SHA-256, the whole of it.
+   * item and to know that it is the one: its address, if the repository does not hold it (a link is not seen in every format), the day it was read, and its SHA-256, the whole of it.
+   * No text is compared with another to decide what to print: what the item has is shown.
    */
   private Datum evidence(Origin origin, EvidenceItem e) {
     List<String> bits = new ArrayList<>();
     if (!e.heldInRepository()) bits.add(e.source());
-    e.retrieved().filter(d -> !e.description().text().contains(d.toString())).ifPresent(d -> bits.add("read on " + d));
+    e.retrieved().ifPresent(d -> bits.add("read on " + d));
     e.digest().ifPresent(d -> bits.add("SHA-256 " + d.hex()));
     String text = bits.isEmpty() ? e.description().text() : e.description().text() + " (" + String.join(", ", bits) + ")";
     return Datum.linked(text, origin, e.source());

@@ -300,21 +300,20 @@ class ComposerAlternativesTest {
   }
 
   @Test
-  void anItemOfEvidenceIsItsDescriptionThenItsDateUnlessTheDescriptionHasItThenTheStartOfItsDigestAndLinksToItsSource() {
+  void anItemOfEvidenceIsItsDescriptionThenItsAddressIfTheRepositoryDoesNotHoldItTheDayItWasReadAndItsWholeDigestAndLinksToItsSource() {
     SupportedParagraph p = composer.compose(TestPapers.evidenceInEveryForm()).representations().factual().supported().orElseThrow().paragraphs().getFirst();
     String digest = "abcdef01".repeat(8);
     assertEquals(List.of("The fact is a placeholder.",
         "Evidentiary support: a plain item (a placeholder) (https://example.invalid/EV1); "
             + "an item with a date (a placeholder) (https://example.invalid/EV2, read on 2000-01-02); "
-            + "an item read on 2000-01-02 (a placeholder) (https://example.invalid/EV3); "
-            + "an item with a digest (a placeholder) (https://example.invalid/EV4, SHA-256 " + digest + "); "
-            + "an item with both (a placeholder) (https://example.invalid/EV5, read on 2000-01-02, SHA-256 " + digest + "); "
+            + "an item with a digest (a placeholder) (https://example.invalid/EV3, SHA-256 " + digest + "); "
+            + "an item with both (a placeholder) (https://example.invalid/EV4, read on 2000-01-02, SHA-256 " + digest + "); "
             + "an item that the repository holds (a placeholder)."),
         texts(p));
     List<Datum> items = p.support().evidence();
-    assertEquals(6, items.size());
-    for (int i = 0; i < 5; i++) assertEquals(Optional.of("https://example.invalid/EV" + (i + 1)), items.get(i).link(), "item " + (i + 1));
-    assertEquals(Optional.of("evidence/EV6.md"), items.get(5).link(), "a link to the file that the repository holds, which the paper does not show as words");
+    assertEquals(5, items.size());
+    for (int i = 0; i < 4; i++) assertEquals(Optional.of("https://example.invalid/EV" + (i + 1)), items.get(i).link(), "item " + (i + 1));
+    assertEquals(Optional.of("evidence/EV5.md"), items.get(4).link(), "a link to the file that the repository holds, which the paper does not show as words");
     assertTrue(texts(p).get(1).contains(digest), "the digest is shown whole");
   }
 
@@ -332,6 +331,15 @@ class ComposerAlternativesTest {
     assertTrue(p.specific().isEmpty() && p.likely().isEmpty() && p.plan().isEmpty() && p.source().isEmpty());
     assertTrue(nothing.get(1).specific().isPresent() && nothing.get(1).likely().isEmpty() && nothing.get(1).plan().isEmpty());
     assertTrue(more.get(0).specific().isEmpty() && more.get(0).likely().isPresent() && more.get(0).plan().isPresent());
+  }
+
+  @Test
+  void whatTheItemHasIsShownAndNoTextIsComparedWithAnotherToDecideWhatToShow() {
+    var item = Samples.evidence("EV1", "an item read on 2000-01-02 (a placeholder)", Optional.of(java.time.LocalDate.of(2000, 1, 2)), Optional.empty());
+    var paper = Samples.pleading(Samples.bodyOfFacts(Samples.fact("F1", 1, "The fact is a placeholder.", Samples.evidenced(item))));
+    SupportedParagraph p = composer.compose(paper).representations().factual().supported().orElseThrow().paragraphs().getFirst();
+    assertEquals("Evidentiary support: an item read on 2000-01-02 (a placeholder) (https://example.invalid/EV1, read on 2000-01-02).", p.support().text(),
+        "the author's description says the day and the record has it: both are shown, and the model does not read the one to leave out the other");
   }
 
   @Test

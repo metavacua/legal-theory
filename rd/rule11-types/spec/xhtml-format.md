@@ -44,7 +44,7 @@ each only if the signer states it and in this order: what else is identified (`S
 and where the identification is made (`IdentifiedAtSentence`), which is a datum and a full stop and has no label: the place where an identification is made is not what is identified.
 
 An item of evidence is one `datum` whose text is its description and then, in parentheses, in this order and each only if the item has it: its address (the item's source, if the repository does not hold a copy of it:
-a reader who has only the paper must be able to find it), `read on` and the day it was read (unless the description already says that day), and `SHA-256` and its 64 hexadecimal digits, the whole of them. The datum links to the item's source as well.
+a reader who has only the paper must be able to find it), `read on` and the day it was read, and `SHA-256` and its 64 hexadecimal digits, the whole of them. The datum links to the item's source as well.
 
 The means by which an item of evidence yields the figures that a contention states (a query) follows the sentence that names the support, one `DerivationSentence` for each item that has one and in the
 order of the items, in a supported paragraph and in a paragraph of a denial warranted on the evidence. It is the author's own text, kept as written (the author's lead-in "Query:" or "Queries:", then

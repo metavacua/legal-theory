@@ -32,11 +32,11 @@ def date_text(iso):
 
 
 def evidence_text(description, source, held, retrieved, sha256):
-    """An item of evidence as the paper shows it: its description and, in parentheses, its address if the repository does not hold it, the day it was read, and its whole SHA-256."""
+    """An item of evidence as the paper shows it: its description and, in parentheses, its address if the repository does not hold it, the day it was read, and its whole SHA-256: what the item has is shown."""
     bits = []
     if not held:
         bits.append(source)
-    if retrieved and retrieved not in description:
+    if retrieved:
         bits.append("read on " + retrieved)
     if sha256:
         bits.append("SHA-256 " + sha256)

@@ -3,16 +3,20 @@
 Usage: python3 -I lift.py <rule-11-certification.akn.xml> <schema.sql> <out.sqlite> <repo-root>
 
 What is MECHANICAL: contention texts, headings, 'Warrant:' and 'Source:' tails, the (b)(2) kind of warrant
-(from @refersTo), refs, the SQL blocks, the preface fields, and the split of each paragraph into contention
-and tail (asserted to reconstruct the original paragraph exactly).
+(from @refersTo), refs, the SQL blocks (the author's "Query:" or "Queries:" and each block as written), the
+preface fields, and the split of each paragraph into contention and tail (asserted to reconstruct the
+original paragraph exactly).
 What is TYPING DECISIONS written below (the annotation tables), each checked against the source: which
-evidence items a paragraph's 'Source:' sentence names, their kinds, dates and digests (every URL, digest,
-date and phrase must occur in the source); the authorities named in the text; the split of one warrant
-sentence into two warrants. Links from a legal contention to the facts it relies on are of two kinds:
-SHARED_SOURCE (the two paragraphs cite the same evidence target: mechanical) and PROPOSED (written by the
-preparer, flagged, awaiting the author's confirmation).
+evidence items a paragraph's 'Source:' sentence names and their kinds; their descriptions, which are the
+author's own words for them, with no gloss; their dates and digests, which are the author's (every URL,
+digest, date and phrase must occur in the source); the authorities named in the text, which the preparer
+attaches to a warrant (the report says so); the split of one warrant sentence into two warrants. Links from
+a legal contention to the facts it relies on are of two kinds: SHARED_SOURCE (the two paragraphs cite the
+same evidence target: mechanical) and PROPOSED (written by the preparer, flagged, awaiting the author's
+confirmation).
 Nothing in the source is paraphrased: every contention text is a verbatim substring of the source.
 """
+import base64
 import os
 import re
 import sqlite3
@@ -43,28 +47,32 @@ def need(s):
 # ---------------------------------------------------------------------------------------------
 # Typing decisions: evidence items (each 'verify' string must occur in the source)
 # ---------------------------------------------------------------------------------------------
+# The description of an item is the author's own words for it, as they stand in the author's 'Source:' sentence (the preparer adds none: no gloss, nothing the contention
+# already says). The date of the two web pages is the author's "with the addresses read on 2026-11-11". An item that the author cites in several sentences ("record-responses.sqlite,
+# as in contention 4"; "the archive as above") is described as it is when it is first cited, since the item is one.
 EVIDENCE = {
-    "EV-E1-F1-2": ("COMPILED_FINDINGS", "the matter's evidence essay, findings 1 and 2", E1, "findings 1 and 2", None, None, ["findings 1 and 2"]),
-    "EV-CONSUMER-TERMS": ("WEB_PAGE", "Anthropic's Consumer Terms of Service", "https://www.anthropic.com/legal/consumer-terms", None, "2026-11-11", None,
-                          ["https://www.anthropic.com/legal/consumer-terms", "read on 2026-11-11"]),
-    "EV-COMMERCIAL-TERMS": ("WEB_PAGE", "Anthropic's Commercial Terms of Service", "https://www.anthropic.com/legal/commercial-terms", None, "2026-11-11", None,
-                            ["https://www.anthropic.com/legal/commercial-terms", "read on 2026-11-11"]),
-    "EV-SYSCARD-PASSAGES": ("DOCUMENT_EXCERPTS", "the matter's essay quoting the passages of the Claude Fable 5 and Claude Mythos 5 system card",
-                            E2, "the passages quoted from the PDF with its SHA-256, page numbers and extraction method", "2026-11-14",
-                            "d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a",
+    "EV-E1-F1-2": ("COMPILED_FINDINGS", "findings 1 and 2", E1, "findings 1 and 2", None, None, ["findings 1 and 2"]),
+    "EV-CONSUMER-TERMS": ("WEB_PAGE", "consumer terms", "https://www.anthropic.com/legal/consumer-terms", None, "2026-11-11", None,
+                          ["consumer terms", "https://www.anthropic.com/legal/consumer-terms", "read on 2026-11-11"]),
+    "EV-COMMERCIAL-TERMS": ("WEB_PAGE", "commercial terms", "https://www.anthropic.com/legal/commercial-terms", None, "2026-11-11", None,
+                            ["commercial terms", "https://www.anthropic.com/legal/commercial-terms", "read on 2026-11-11"]),
+    # The author does not print the PDF's SHA-256 or the day it was saved: the author says that the passages have them ("with its SHA-256, ..."), and the essay of the passages
+    # does (E2). The paper does not repeat what another file says, so the item has neither a date nor a digest; the lift checks below that the essay has the digest.
+    "EV-SYSCARD-PASSAGES": ("DOCUMENT_EXCERPTS", "the passages quoted from the PDF with its SHA-256, page numbers and extraction method",
+                            E2, "the passages quoted from the PDF with its SHA-256, page numbers and extraction method", None, None,
                             ["the passages quoted from the PDF with its SHA-256, page numbers and extraction method"]),
-    "EV-E1-F20-21": ("COMPILED_FINDINGS", "the matter's evidence essay, findings 20 and 21", E1, "findings 20 and 21", None, None, ["findings 20 and 21"]),
-    "EV-E1-F22": ("SECONDARY_STATEMENT", "the matter's evidence essay, finding 22 (the @ClaudeDevs statement, as quoted by Zvi Mowshowitz on 2026-06-12)", E1, "finding 22", "2026-06-12", None,
-                  ["finding 22", "as quoted by Zvi Mowshowitz on 2026-06-12"]),
+    "EV-E1-F20-21": ("COMPILED_FINDINGS", "findings 20 and 21", E1, "findings 20 and 21", None, None, ["findings 20 and 21"]),
+    "EV-E1-F22": ("SECONDARY_STATEMENT", "finding 22", E1, "finding 22", None, None, ["finding 22"]),
     "EV-ARCHIVE-RECORD": ("RECORD_ARCHIVE", "the author's session archive, snapshot record-2026-11-23.sqlite", "ni:///sha-256;XN6wVVdZZ56O-lgwqI4Q8b9hDe6f1UTJYYMQxDj8JGU", "record-2026-11-23.sqlite", None,
                           "5cdeb0555759679e8efa5830a88e10f1bf610dee9fd544c9618310c438fc2465",
                           ["ni:///sha-256;XN6wVVdZZ56O-lgwqI4Q8b9hDe6f1UTJYYMQxDj8JGU", "5cdeb0555759679e8efa5830a88e10f1bf610dee9fd544c9618310c438fc2465"]),
+    # the author writes "the table derived from it" ("it" is the snapshot just named); alone, the item names what it is derived from by the author's own noun for the first
     "EV-ARCHIVE-RESPONSES": ("RECORD_ARCHIVE", "the table derived from the archive, record-responses.sqlite", "ni:///sha-256;HXiEsCVAmsMG9Nvi6uGHo8I4T7elDN_ZAkujaXxfqvw", "record-responses.sqlite", None,
-                             "1d7884b025409ac306f4dbe2eae187a3c2384fb7a50cdfd9544c9618310c438fc2465"[:0] or "1d7884b025409ac306f4dbe2eae187a3c2384fb7a50cdfd9",
+                             None,   # the digest is printed in the source (b3_4): it is taken from there below
                              ["ni:///sha-256;HXiEsCVAmsMG9Nvi6uGHo8I4T7elDN_ZAkujaXxfqvw"]),
-    "EV-E1-F23": ("COMPILED_FINDINGS", "the matter's evidence essay, finding 23", E1, "finding 23", None, None, ["finding 23"]),
-    "EV-E1-F3-17": ("COMPILED_FINDINGS", "the matter's evidence essay, findings 3 to 17", E1, "findings 3 to 17", None, None, ["findings 3 to 17"]),
-    "EV-E1-P5": ("AUTHOR_POSITION", "the matter's evidence essay, position 5 (the author's statement of position)", E1, "position 5", None, None, ["position 5"]),
+    "EV-E1-F23": ("COMPILED_FINDINGS", "finding 23", E1, "finding 23", None, None, ["finding 23"]),
+    "EV-E1-F3-17": ("COMPILED_FINDINGS", "findings 3 to 17", E1, "findings 3 to 17", None, None, ["findings 3 to 17"]),
+    "EV-E1-P5": ("AUTHOR_POSITION", "position 5", E1, "position 5", None, None, ["position 5"]),
 }
 
 # the full digest of record-responses.sqlite is printed in the source (b3_4); take it from there
@@ -73,6 +81,7 @@ if not m:
     raise SystemExit("cannot find the SHA-256 of record-responses.sqlite in the source")
 e = EVIDENCE["EV-ARCHIVE-RESPONSES"]
 EVIDENCE["EV-ARCHIVE-RESPONSES"] = e[:5] + (m.group(1),) + e[6:]
+assert base64.urlsafe_b64encode(bytes.fromhex(m.group(1))).decode().rstrip("=") == "HXiEsCVAmsMG9Nvi6uGHo8I4T7elDN_ZAkujaXxfqvw", "the digest and the ni: address of record-responses.sqlite disagree"
 
 # which evidence items each factual paragraph's 'Source:' sentence names
 FACT_EVIDENCE = {
@@ -107,7 +116,9 @@ for _id, (_k, cite, url) in AUTHORITIES.items():
 
 # legal contention kind (a typing decision: the rule lists claims, defenses and other legal contentions)
 LEGAL_KIND = {"rule11b2_para_2": "CLAIM", "rule11b2_para_3": "CLAIM"}
-# authorities attached to a warrant: (contention, warrant index) -> authority ids
+# authorities attached to a warrant: (contention, warrant index) -> authority ids. THIS IS THE PREPARER'S TYPING, not the author's: the author writes one 'Warrant:' sentence for a
+# contention and names no authority in it; the authorities are the ones that the text of the contention itself cites (checked by need() above), attached to the warrant that
+# builds on them. In a document they are the sentence "Existing law: ..." that follows an argument, or the authority of a warrant of existing law. The report says so.
 WARRANT_AUTH = {("rule11b2_para_1", 0): ["AU-PROGRESS"], ("rule11b2_para_2", 0): ["AU-BP17200"],
                 ("rule11b2_para_3", 0): ["AU-1A", "AU-CAI2"]}
 
@@ -140,8 +151,8 @@ for eid, (kind, desc, source, locator, retrieved, sha, verify) in EVIDENCE.items
     for v in verify:
         need(v)
     if eid == "EV-SYSCARD-PASSAGES":
-        # the PDF's digest and the date it was saved are stated in the system-card essay, not in the certification
-        assert sha in E2_TEXT and f"saved on the author's machine on {retrieved}" in E2_TEXT, "system-card digest or date not found in the system-card essay"
+        # the author's words say that the passages have the PDF's SHA-256: the essay of the passages states it, and the certification does not
+        assert re.search(r"SHA-256 `[0-9a-f]{64}`", E2_TEXT), "the essay of the system-card passages does not state the SHA-256 of the PDF, which the certification says that it has"
     elif sha:
         need(sha)
 
@@ -193,11 +204,13 @@ for n in range(1, 7):
         assert a_part == "existing law" and b_part.startswith("a nonfrivolous argument")
         w0 = con.execute("INSERT INTO warrant (legal_contention_id, kind) VALUES (?, 'EXISTING_LAW')", (eid,)).lastrowid
         con.execute("INSERT INTO warrant (legal_contention_id, kind, mode, argument) VALUES (?, 'ARGUMENT', ?, ?)", (eid, mode, b_part))
-        report.append(f"{eid}: the warrant sentence was split into an existing-law warrant and an argument warrant (typing decision)")
+        report.append(f"{eid}: the warrant sentence was split into an existing-law warrant and an argument warrant (typing decision): the author's one sentence is two warrants of the model, "
+                      "the rule's two alternatives, and its words are kept: the first as 'existing law', the second as the argument")
     else:
         w0 = con.execute("INSERT INTO warrant (legal_contention_id, kind, mode, argument) VALUES (?, 'ARGUMENT', ?, ?)", (eid, mode, sentence)).lastrowid
     for a in WARRANT_AUTH.get((eid, 0), []):
         con.execute("INSERT INTO warrant_authority VALUES (?, ?)", (w0, a))
+        report.append(f"{eid}: PREPARER'S TYPING, not the author's: the authority {a} ({AUTHORITIES[a][1]}), which the text of the contention cites, is attached to the first warrant")
 
 # factual contentions: evidenced and anticipated
 ident_report = []
