@@ -84,7 +84,7 @@ cp target/fixture-documents/* target/fixture-documents-akn/* "$GEN/fixtures/"
   echo "-- the same rules on the JDK's own XSLT engine (XSLTC)"
   java tools/Schematron.java spec/rule11-akn.sch "${AKN[@]}" 2>&1 | grep -v 'Picked up'
   echo "-- the Akoma Ntoso against the XHTML of the same paper (whose words the oracles of the rule have checked), node by node and sentence by sentence"
-  python3 -I tools/akn_vs_xhtml.py --root "$ROOT" --matter "$MATTER" "${AKN[@]}"
+  python3 -I tools/akn_vs_xhtml.py --root "$ROOT" "${AKN[@]}"
   echo "-- the references of the paper and its selections, from the directory of each file (the controls link to placeholders: their matter does not exist)"
   python3 -I tools/resolve_refs.py "$GEN"/*.akn.xml
   echo "-- what the original certification says and the regenerated one says: the same, but for the differences that spec/roundtrip-expected.tsv lists"

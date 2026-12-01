@@ -8,12 +8,14 @@ import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
 import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.RecordComponent;
+import java.net.URI;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.Comparator;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Optional;
 import java.util.Set;
 import java.util.stream.IntStream;
 import java.util.stream.Stream;
@@ -110,6 +112,33 @@ class EveryRecordTest {
             assertThrows(IllegalArgumentException.class, () -> SAMPLER.sampleRecordWith(r, i, blank), name(r, r.getRecordComponents()[i]) + " accepted '" + blank.replace("\n", "\\n") + "'");
           }
         })));
+  }
+
+  /** A link is a URI, which refuses what is not one, and an empty URI is one that names nothing: no record of the model holds either as a link. */
+  @TestFactory
+  Stream<DynamicTest> everyLinkComponentRefusesTheEmptyLink() {
+    return RECORDS.stream().flatMap(r -> IntStream.range(0, r.getRecordComponents().length)
+        .filter(i -> r.getRecordComponents()[i].getType() == URI.class || isOptionalOf(r.getRecordComponents()[i], URI.class))
+        .mapToObj(i -> dynamicTest(name(r, r.getRecordComponents()[i]) + " refuses an empty link", () -> {
+          Object empty = r.getRecordComponents()[i].getType() == URI.class ? URI.create("") : Optional.of(URI.create(""));
+          assertThrows(IllegalArgumentException.class, () -> SAMPLER.sampleRecordWith(r, i, empty), name(r, r.getRecordComponents()[i]) + " accepted an empty link");
+        })));
+  }
+
+  @Test
+  void theLinkComponentsOfTheModelAreFoundAndNoOtherComponentHoldsALinkAsText() {
+    Set<String> links = RECORDS.stream().flatMap(r -> Arrays.stream(r.getRecordComponents()).filter(c -> c.getType() == URI.class || isOptionalOf(c, URI.class)).map(c -> name(r, c))).collect(java.util.stream.Collectors.toSet());
+    assertEquals(Set.of("domain.factual.EvidenceItem.source", "domain.factual.SourceRef.href", "domain.legal.Authority.url", "document.Datum.link"), links);
+    for (Class<?> record : RECORDS) {
+      for (RecordComponent c : record.getRecordComponents()) {
+        boolean text = c.getType() == String.class || isOptionalOf(c, String.class);
+        assertTrue(!text || !Set.of("source", "href", "url", "link").contains(c.getName()), name(record, c) + " holds a link as text, and a link is a URI");
+      }
+    }
+  }
+
+  private static boolean isOptionalOf(RecordComponent component, Class<?> type) {
+    return component.getGenericType() instanceof ParameterizedType p && p.getRawType() == Optional.class && p.getActualTypeArguments()[0] == type;
   }
 
   @TestFactory

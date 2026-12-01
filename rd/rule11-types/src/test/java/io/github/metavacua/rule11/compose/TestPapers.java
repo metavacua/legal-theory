@@ -1,5 +1,6 @@
 package io.github.metavacua.rule11.compose;
 
+import java.net.URI;
 import java.time.LocalDate;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -117,7 +118,7 @@ public final class TestPapers {
     FactualContention f1 = Samples.fact("F1", 1, "The minutes are expected to say that the vote was taken.",
         new Anticipated(NOT_STATED, stated("the minutes were kept"), stated("a subpoena is served"), Optional.empty()));
     FactualContention f2 = Samples.fact("F2", 2, "The report is expected to be written.",
-        new Anticipated(stated("the report"), stated("an expert is retained"), stated("a report is requested"), Optional.of(new SourceRef("position 6", Optional.of("evidence/position-6.md")))));
+        new Anticipated(stated("the report"), stated("an expert is retained"), stated("a report is requested"), Optional.of(new SourceRef("position 6", Optional.of(URI.create("evidence/position-6.md"))))));
     return Samples.pleading(Samples.bodyOfFacts(f1, f2));
   }
 
@@ -150,6 +151,12 @@ public final class TestPapers {
     return Samples.pleading(Samples.bodyOfFacts(Samples.fact("F1", 1, "The fact is a placeholder.", support)));
   }
 
+  /** A factual contention with an archive that the repository does not hold, at a content address and with its digest, and a web page. */
+  public static UnsignedPaper<Frcp11> evidenceAtAContentAddress() {
+    Evidenced support = Samples.evidenced(Samples.archive("EV1", "an archive (a placeholder)", new Sha256("abcdef01".repeat(8))), Samples.evidence("EV2", "a page (a placeholder)"));
+    return Samples.pleading(Samples.bodyOfFacts(Samples.fact("F1", 1, "The fact is a placeholder.", support)));
+  }
+
   /** One legal contention for each mode of argument, each with an argument that has a final full stop or has not, and with or without anchors; and a heading on one. */
   public static UnsignedPaper<Frcp11> warrantsInEveryMode() {
     var statute = Samples.authority("AU1", "A statute (a placeholder)");
@@ -167,7 +174,7 @@ public final class TestPapers {
   /** Two anticipated facts that state nothing beyond their own sentences but where the identification is made: one with a source that links, and one with a source that does not. */
   public static UnsignedPaper<Frcp11> sourcesOfIdentifications() {
     return Samples.pleading(Samples.bodyOfFacts(
-        Samples.fact("F1", 1, "The first expected fact is a placeholder.", new Anticipated(NOT_STATED, NOT_STATED, NOT_STATED, Optional.of(new SourceRef("position 6", Optional.of("evidence/position-6.md"))))),
+        Samples.fact("F1", 1, "The first expected fact is a placeholder.", new Anticipated(NOT_STATED, NOT_STATED, NOT_STATED, Optional.of(new SourceRef("position 6", Optional.of(URI.create("evidence/position-6.md")))))),
         Samples.fact("F2", 2, "The second expected fact is a placeholder.", new Anticipated(NOT_STATED, NOT_STATED, NOT_STATED, Optional.of(new SourceRef("position 7", Optional.empty()))))));
   }
 
@@ -187,6 +194,7 @@ public final class TestPapers {
     all.put("identifications that state nothing, or only what", identificationsThatStateNothingOrOnlyWhatIsIdentified());
     all.put("identifications that state why and how, or everything", identificationsThatStateWhyAndHowOrEverything());
     all.put("evidence in every form", evidenceInEveryForm());
+    all.put("evidence at a content address", evidenceAtAContentAddress());
     all.put("derivations of evidence", derivationsOfEvidence());
     all.put("warrants in every mode", warrantsInEveryMode());
     all.put("sources of identifications", sourcesOfIdentifications());

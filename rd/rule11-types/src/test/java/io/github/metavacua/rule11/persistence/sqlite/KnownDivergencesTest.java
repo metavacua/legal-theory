@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.net.URI;
 import java.nio.file.Path;
 import java.sql.SQLException;
 import java.util.List;
@@ -45,7 +46,7 @@ import io.github.metavacua.rule11.support.EvidenceLinks;
  * <p>The store is stricter than the model where it keys a row by what the row is about: the model lets a contention cite one item of evidence twice, or a
  * warrant one authority, or two papers give one id to two different items; the store has one row for each, and the adapter refuses such a paper with an
  * {@link UnstorablePaperException} instead of changing it. The schema is looser than the model where a CHECK constraint cannot say what the model says:
- * white space other than the space; there the loader refuses the rows with a {@link CorruptStoreException}. (A character that XML 1.0 forbids is not one of
+ * white space other than the space, and a link that is not a URI (text with a space in it: {@code SqlitePaperRepositoryTest} tests that); there the loader refuses the rows with a {@link CorruptStoreException}. (A character that XML 1.0 forbids is not one of
  * these any more: the model keeps any text, and the XML renderers refuse it when they write.) {@code Body} would be the place to forbid the first kind, and
  * then these cases would be defects of both.
  */
@@ -122,7 +123,7 @@ class KnownDivergencesTest {
     SQLException refused = assertThrows(SQLException.class, () -> store.execute(Templates.of("evidence").insert(java.util.Map.of("id", "'EV-PF1'"))));
     assertTrue(refused.getMessage().contains("UNIQUE constraint failed: evidence.id"), refused.getMessage());
 
-    EvidenceItem other = new EvidenceItem(new EvidenceId("EV-PF1"), EvidenceKind.WEB_PAGE, s("another item"), "https://example.invalid/another", Optional.empty(), Optional.empty(), Optional.empty(), false);
+    EvidenceItem other = new EvidenceItem(new EvidenceId("EV-PF1"), EvidenceKind.WEB_PAGE, s("another item"), URI.create("https://example.invalid/another"), Optional.empty(), Optional.empty(), Optional.empty(), false);
     FactualContention a = new FactualContention(new FactId("X-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLinks.of(PersistenceFixtures.PAGE))));
     FactualContention b = new FactualContention(new FactId("X-F2"), 2, s("B."), new Evidenced(List.of(EvidenceLinks.of(other))));
     UnsignedPaper<Frcp11> paper = paperWith("DD", bodyWith(List.of(), List.of(a, b), List.of()));   // the model has no catalogue of items: it builds

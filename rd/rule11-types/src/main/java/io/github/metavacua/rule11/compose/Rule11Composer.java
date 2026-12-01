@@ -280,12 +280,13 @@ public final class Rule11Composer {
 
   /**
    * An item of evidence as one value that links to its source: its description and then, in parentheses, what a reader who has only the paper needs in order to find the
-   * item and to know that it is the one: its address, if the repository does not hold it (a link is not seen in every format), the day it was read, and its SHA-256, the whole of it.
-   * No text is compared with another to decide what to print: what the item has is shown.
+   * item and to know that it is the one: its address, if the repository does not hold it and the address names something that a reader can fetch (a link is not seen in every
+   * format), the day it was read, and its SHA-256, the whole of it. A content address ({@code ni:}) is not one: it is the digest, which the same parentheses print in full, and it
+   * stays the link of the datum. No text is compared with another to decide what to print: what the item has is shown.
    */
   private Datum evidence(Origin origin, EvidenceItem e) {
     List<String> bits = new ArrayList<>();
-    if (!e.heldInRepository()) bits.add(e.source());
+    if (!e.heldInRepository() && !"ni".equals(e.source().getScheme())) bits.add(e.source().toString());
     e.retrieved().ifPresent(d -> bits.add("read on " + d));
     e.digest().ifPresent(d -> bits.add("SHA-256 " + d.hex()));
     String text = bits.isEmpty() ? e.description().text() : e.description().text() + " (" + String.join(", ", bits) + ")";

@@ -35,7 +35,7 @@ final class AknSupport {
 
   static final String AKN = "http://docs.oasis-open.org/legaldocml/ns/akn/3.0";
 
-  /** The directory of the matter of the paper that the repository holds, from the root of the repository; evidence in it is linked relative to the file that links it. */
+  /** The directory of the matter of the paper that the repository holds, from the root of the repository; evidence in it is linked by a path from the root, and made relative to the file that links it. */
   static final String MATTER_DIRECTORY = "docs/court-record/matters/platform-tos-constitutional-limits/";
 
   /** The root of the repository: the Maven project is two directories below it. */
@@ -47,8 +47,11 @@ final class AknSupport {
   /** What the href of a link to the evidence in the matter's directory is, in a file of {@link #GENERATED}. */
   static final String TO_MATTER = "../../../" + MATTER_DIRECTORY;
 
-  /** The links of a file in {@link #GENERATED}. */
-  static FileRelativeLinks links() { return new FileRelativeLinks(ROOT, ROOT.resolve(MATTER_DIRECTORY), GENERATED); }
+  /** The links of the data, which are all from the root of the repository, as a file in {@link #GENERATED} holds them. */
+  static FileRelativeLinks links() { return new FileRelativeLinks(ROOT, GENERATED); }
+
+  /** The references of the metadata that is carried from the original certification, which are relative to the matter's directory, as a file in {@link #GENERATED} holds them. */
+  static FileRelativeLinks metadataLinks() { return new FileRelativeLinks(ROOT.resolve(MATTER_DIRECTORY), GENERATED); }
 
   /** The repository's own certification, whose metadata block the renderer carries; the Maven project is two directories below the repository's root. */
   static final Path ORIGINAL_CERTIFICATION = Path.of("..", "..", "docs", "court-record", "matters", "platform-tos-constitutional-limits", "rule-11-certification.akn.xml");
@@ -81,7 +84,7 @@ final class AknSupport {
   }
 
   static AknOptions options() {
-    return new AknOptions(Optional.of(new MetaReference("proponent")), links());
+    return new AknOptions(Optional.of(new MetaReference("proponent")), links(), metadataLinks());
   }
 
   /** The renderer that the tests use: the fixtures' metadata, their proponent, and the links of a file in {@link #GENERATED}. */
@@ -91,7 +94,7 @@ final class AknSupport {
 
   /** The renderer for the file that will be in the directory: the fixtures' metadata, their proponent, and links that are relative to that directory. */
   static AknRenderer renderer(Path directory) {
-    return new AknRenderer(metaXml(), new AknOptions(Optional.of(new MetaReference("proponent")), new FileRelativeLinks(ROOT, ROOT.resolve(MATTER_DIRECTORY), directory)));
+    return new AknRenderer(metaXml(), new AknOptions(Optional.of(new MetaReference("proponent")), new FileRelativeLinks(ROOT, directory), new FileRelativeLinks(ROOT.resolve(MATTER_DIRECTORY), directory)));
   }
 
   /** The XML as a namespace-aware DOM; an error in the XML fails the test. */

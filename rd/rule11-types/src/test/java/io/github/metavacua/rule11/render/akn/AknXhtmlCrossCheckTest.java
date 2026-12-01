@@ -33,7 +33,6 @@ import io.github.metavacua.rule11.verify.Tool;
 class AknXhtmlCrossCheckTest {
 
   private static final Path SCRIPT = Path.of("tools", "akn_vs_xhtml.py");
-  private static final String MATTER = "docs/court-record/matters/platform-tos-constitutional-limits";
 
   @BeforeEach
   void pythonWithLxmlIsNeeded() { Tool.require(Tool.PYTHON); }
@@ -47,7 +46,7 @@ class AknXhtmlCrossCheckTest {
   }
 
   private static Tool.Result check(Path... documents) {
-    List<Object> arguments = new java.util.ArrayList<>(List.of(SCRIPT, "--root", AknSupport.ROOT, "--matter", MATTER));
+    List<Object> arguments = new java.util.ArrayList<>(List.of(SCRIPT, "--root", AknSupport.ROOT));
     arguments.addAll(List.of((Object[]) documents));
     return Tool.python(arguments.toArray());
   }
@@ -74,8 +73,8 @@ class AknXhtmlCrossCheckTest {
     Files.delete(dir.resolve("paper.xhtml"));
     assertEquals(2, check(akn).exit());
     assertEquals(2, Tool.python(SCRIPT).exit());
-    assertEquals(2, Tool.python(SCRIPT, akn).exit(), "the root and the matter are needed to say what a link names");
-    assertEquals(2, Tool.python(SCRIPT, "--root", AknSupport.ROOT, "--matter", MATTER, dir.resolve("paper.xhtml")).exit(), "an Akoma Ntoso file is given");
+    assertEquals(2, Tool.python(SCRIPT, akn).exit(), "the root is needed to say what a link names");
+    assertEquals(2, Tool.python(SCRIPT, "--root", AknSupport.ROOT, dir.resolve("paper.xhtml")).exit(), "an Akoma Ntoso file is given");
   }
 
   // ------------------------------------------------------------------------------------------------ the differences

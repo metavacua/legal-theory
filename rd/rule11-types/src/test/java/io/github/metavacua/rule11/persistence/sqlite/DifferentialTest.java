@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
+import java.net.URI;
 import java.nio.file.Path;
 import java.sql.SQLException;
 import java.time.DateTimeException;
@@ -42,6 +43,8 @@ import io.github.metavacua.rule11.domain.factual.FactualContention;
 import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
 import io.github.metavacua.rule11.domain.legal.Authority;
+import io.github.metavacua.rule11.domain.legal.AuthorityId;
+import io.github.metavacua.rule11.domain.legal.AuthorityKind;
 import io.github.metavacua.rule11.domain.legal.ContentionId;
 import io.github.metavacua.rule11.domain.legal.ContentionKind;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
@@ -366,7 +369,7 @@ class DifferentialTest {
           forbids(IllegalArgumentException.class, () -> new SourceRef(" ", Optional.empty())),
           "UPDATE identification SET source_ref = ' ' WHERE fact_id = 'U1-F2'"),
       refused("an identification whose source has a link that says nothing", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: source_href IS NULL OR",
-          forbids(IllegalArgumentException.class, () -> new SourceRef("a label", Optional.of(" "))),
+          forbids(IllegalArgumentException.class, () -> new SourceRef("a label", Optional.of(URI.create(" ")))),
           "UPDATE identification SET source_href = ' ' WHERE fact_id = 'U1-F2'"),
       refused("an identification whose source has a link and no label", EnumSet.of(Theme.ANTICIPATED, Theme.VALUE), "CHECK constraint failed: source_href IS NULL OR source_ref IS NOT NULL",
           unsayable("a SourceRef has a label, and its link is the optional part"),
@@ -378,11 +381,17 @@ class DifferentialTest {
           allows(() -> new Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty())),
           "UPDATE identification SET what = NULL, why_likely = NULL, plan = NULL, source_ref = NULL, source_href = NULL WHERE fact_id = 'U1-F2'"),
       refused("evidence whose locator says nothing", EnumSet.of(Theme.EVIDENCED, Theme.VALUE), "CHECK constraint failed: locator IS NULL OR length(trim(locator)) > 0",
-          forbids(IllegalArgumentException.class, () -> new EvidenceItem(new EvidenceId("EV-X"), EvidenceKind.WEB_PAGE, s("an item"), "a source", Optional.of(" "), Optional.empty(), Optional.empty(), false)),
+          forbids(IllegalArgumentException.class, () -> new EvidenceItem(new EvidenceId("EV-X"), EvidenceKind.WEB_PAGE, s("an item"), URI.create("a-source"), Optional.of(" "), Optional.empty(), Optional.empty(), false)),
           "UPDATE evidence SET locator = ' ' WHERE id = 'EV-PF2'"),
       accepted("evidence that has no locator", EnumSet.of(Theme.EVIDENCED), BaseStore.UNSIGNED,
-          allows(() -> new EvidenceItem(new EvidenceId("EV-X"), EvidenceKind.WEB_PAGE, s("an item"), "a source", Optional.empty(), Optional.empty(), Optional.empty(), false)),
+          allows(() -> new EvidenceItem(new EvidenceId("EV-X"), EvidenceKind.WEB_PAGE, s("an item"), URI.create("a-source"), Optional.empty(), Optional.empty(), Optional.empty(), false)),
           "UPDATE evidence SET locator = NULL WHERE id = 'EV-PF2'"),
+      refused("an authority whose url says nothing", EnumSet.of(Theme.EXISTING_LAW, Theme.VALUE), "CHECK constraint failed: url IS NULL OR length(trim(url)) > 0",
+          forbids(IllegalArgumentException.class, () -> new Authority(new AuthorityId("AU-X"), AuthorityKind.RULE, "a rule", Optional.of(URI.create("")))),
+          "UPDATE authority SET url = '  ' WHERE id = 'AU-PF1'"),
+      accepted("an authority that has no url", EnumSet.of(Theme.EXISTING_LAW), BaseStore.UNSIGNED,
+          allows(() -> new Authority(new AuthorityId("AU-X"), AuthorityKind.RULE, "a rule", Optional.empty())),
+          "UPDATE authority SET url = NULL WHERE id = 'AU-PF1'"),
       refused("a derivation of evidence that says nothing", EnumSet.of(Theme.EVIDENCED, Theme.VALUE), "CHECK constraint failed: derivation IS NULL OR length(trim(derivation)) > 0",
           forbids(IllegalArgumentException.class, () -> new EvidenceLink(PersistenceFixtures.PAGE, Optional.of(s(" ")))),
           "UPDATE fact_evidence SET derivation = ' ' WHERE fact_id = 'U1-F1' AND evidence_id = 'EV-PF2'"),

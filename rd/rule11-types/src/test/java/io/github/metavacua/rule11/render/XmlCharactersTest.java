@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.ByteArrayInputStream;
+import java.net.URI;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
@@ -58,6 +59,24 @@ class XmlCharactersTest {
         new Text("a low surrogate before a high one", "\uDE00\uD83D"));
   }
 
+  /** Whether a URI can hold the text in its path: it cannot hold a control character or a space, which a link writes as %XX; it holds the rest, those that XML forbids among them. */
+  private static boolean aLinkHolds(Text text) {
+    try {
+      URI.create("https://example.invalid/" + text.text() + "/page");
+      return true;
+    } catch (IllegalArgumentException refused) {
+      return false;
+    }
+  }
+
+  static Stream<Text> forbiddenAndInALink() { return forbidden().filter(XmlCharactersTest::aLinkHolds); }
+
+  static Stream<Text> forbiddenAndNotInALink() { return forbidden().filter(t -> !aLinkHolds(t)); }
+
+  static Stream<Text> allowedAndInALink() { return allowed().filter(XmlCharactersTest::aLinkHolds); }
+
+  static Stream<Text> allowedAndNotInALink() { return allowed().filter(t -> !aLinkHolds(t)); }
+
   private static org.w3c.dom.Document parse(String xml) throws Exception {
     DocumentBuilderFactory f = DocumentBuilderFactory.newInstance();
     f.setNamespaceAware(true);
@@ -93,7 +112,13 @@ class XmlCharactersTest {
   }
 
   @ParameterizedTest
-  @MethodSource("forbidden")
+  @MethodSource("forbiddenAndNotInALink")
+  void aCharacterThatXmlForbidsAndALinkCannotHoldIsRefusedByTheLinkSoNoAttributeCanHoldIt(Text forbidden) {
+    assertThrows(IllegalArgumentException.class, () -> Fixtures.withEvidenceAt("https://example.invalid/" + forbidden.text() + "/page"));
+  }
+
+  @ParameterizedTest
+  @MethodSource("forbiddenAndInALink")
   void aCharacterThatXmlForbidsInTheValueOfAnAttributeIsRefusedAsWell(Text forbidden) {
     var document = composer.compose(Fixtures.withEvidenceAt("https://example.invalid/" + forbidden.text() + "/page"));
     for (Renderer renderer : List.of(xhtml, akn)) {
@@ -141,7 +166,13 @@ class XmlCharactersTest {
   }
 
   @ParameterizedTest
-  @MethodSource("allowed")
+  @MethodSource("allowedAndNotInALink")
+  void aCharacterThatXmlAllowsAndALinkCannotHoldIsRefusedByTheLink(Text allowed) {
+    assertThrows(IllegalArgumentException.class, () -> Fixtures.withEvidenceAt("https://example.invalid/x" + allowed.text() + "y"));
+  }
+
+  @ParameterizedTest
+  @MethodSource("allowedAndInALink")
   void aCharacterThatXmlAllowsInTheValueOfAnAttributeIsReadBackExactlyFromTheXhtmlAndFromTheAkomaNtosoFile(Text allowed) throws Exception {
     String source = "https://example.invalid/x" + allowed.text() + "y";
     var document = composer.compose(Fixtures.withEvidenceAt(source));

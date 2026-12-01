@@ -1,6 +1,6 @@
 """Whether an Akoma Ntoso document says what the XHTML document of the same paper says, node by node and sentence by sentence.
 
-Usage: python3 -I akn_vs_xhtml.py --root DIR --matter DIR <doc.akn.xml>...
+Usage: python3 -I akn_vs_xhtml.py --root DIR <doc.akn.xml>...
 
 The two are renderings of one typed document. The XHTML is the format that the oracles of the rule read: every word of the rule in it is a span that names the phrase of
 the rule it is, and a RELAX NG grammar, a Schematron and a Python check decide that it has the structure that Rule 11 specifies. The Akoma Ntoso has plain text, which its
@@ -16,8 +16,7 @@ oracles of the first. For each document it reads the XHTML beside it (the same n
   sentences  the sentences of a node, in order, each by its text exactly: the p of the Akoma Ntoso is the p of the XHTML. (The text of an element that marks a run of a
              sentence, a docType, docProponent, docDate, docStatus or signature, is read with the sentence.)
   links      the links of a sentence: the refs of the Akoma Ntoso are the data that link in the XHTML, in order, with the same text, and naming the same thing. An href names a
-             file from the directory of its own file; a link of the XHTML's data-link is a path from the root of the repository, if it is in the matter's directory, or a
-             path from the matter's directory, or a URI.
+             file from the directory of its own file; a link of the XHTML's data-link is a path from the root of the repository (every link of the data has that one base), or a URI.
   the paper  the preface is the identity: the title, then each sentence of the identity paragraph; the Work's number is the paper's id; the state of the paper (the one
              docStatus) is the state that the article of the XHTML says (data-state); and a docDate has the date that its text shows.
 
@@ -64,17 +63,14 @@ def file_named(href, directory):
 
 
 class Links:
-    """How a link of the data names a file: as an href does, from a directory, which for a link of the data is the root of the repository if the link is in the matter's
-    directory (docs/court-record/matters/m/evidence/e.md), and the matter's directory if it is not (evidence/e.md)."""
+    """How a link of the data names a file: as an href does, from a directory, which for a link of the data is the root of the repository (docs/court-record/matters/m/evidence/e.md):
+    every link of the data, in the database and in the XHTML, has that one base."""
 
-    def __init__(self, root, matter):
-        self.root, self.matter = os.path.abspath(root), os.path.abspath(os.path.join(root, matter))
+    def __init__(self, root):
+        self.root = os.path.abspath(root)
 
     def named(self, link):
-        if SCHEME.match(link) or link.startswith("#") or link.startswith("/"):
-            return link
-        from_the_root = os.path.normpath(os.path.join(self.root, re.split(r"[#?]", link)[0]))
-        return file_named(link, self.root if from_the_root.startswith(self.matter + os.sep) else self.matter)
+        return file_named(link, self.root)
 
 
 class Node:
@@ -192,12 +188,12 @@ def differences(akn, xhtml, links):
 
 def main(argv):
     args, options = argv[1:], {}
-    while len(args) >= 2 and args[0] in ("--root", "--matter"):
+    while len(args) >= 2 and args[0] == "--root":
         options[args[0]], args = args[1], args[2:]
-    if len(options) != 2 or not args:
-        print("Usage: python3 -I akn_vs_xhtml.py --root DIR --matter DIR <doc.akn.xml>...", file=sys.stderr)
+    if len(options) != 1 or not args:
+        print("Usage: python3 -I akn_vs_xhtml.py --root DIR <doc.akn.xml>...", file=sys.stderr)
         return 2
-    links, status = Links(options["--root"], options["--matter"]), 0
+    links, status = Links(options["--root"]), 0
     for path in args:
         if not path.endswith(".akn.xml"):
             print("not an Akoma Ntoso file (.akn.xml): %s" % path, file=sys.stderr)

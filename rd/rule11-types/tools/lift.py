@@ -18,6 +18,7 @@ Nothing in the source is paraphrased: every contention text is a verbatim substr
 """
 import base64
 import os
+import posixpath
 import re
 import sqlite3
 import sys
@@ -36,6 +37,14 @@ blob = etree.tostring(tree, encoding="unicode")
 
 def flat(el):
     return " ".join("".join(el.itertext()).split())
+
+
+def from_the_root(href):
+    """A link of the data, with the one base that every link of the data has: a path from the root of the repository. The original certification is in the matter's directory, and
+    its relative hrefs are relative to that directory; a link with a scheme, a fragment and a path from the root of a server are not files of the repository and are as they are."""
+    if href is None or re.match(r"[A-Za-z][A-Za-z0-9+.-]*:", href) or href.startswith(("#", "/")):
+        return href
+    return posixpath.normpath(posixpath.join(MATTER_DIR, href))
 
 
 def need(s):
@@ -240,7 +249,7 @@ for n in range(1, 12):
         # The contention is specifically so identified by its own sentence ("... are specifically identified as likely to have evidentiary support ..."), which is
         # what the paper shows: the one row keeps where the author says the identification is made (the words after 'Source:'), and says nothing that the author did not write.
         srcref = (tail[len("Source:"):].strip().rstrip(".") if tail.startswith("Source:") else "") or None
-        srchref = next((r.get("href") for r in par.xpath(".//a:ref", namespaces=NS) if srcref and flat(r) in srcref), None)
+        srchref = from_the_root(next((r.get("href") for r in par.xpath(".//a:ref", namespaces=NS) if srcref and flat(r) in srcref), None))
         assert "specifically identified as likely to have evidentiary support" in text, f"{eid}: the contention does not say that it is specifically identified"
         con.execute("INSERT INTO identification (fact_id, source_ref, source_href) VALUES (?, ?, ?)", (eid, srcref, srchref))
 

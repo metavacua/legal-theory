@@ -1,9 +1,10 @@
 package io.github.metavacua.rule11.shared;
 
+import java.net.URI;
 import java.util.Objects;
 import java.util.regex.Pattern;
 
-/** The checks that the value types of the model share: an identifier looks like one, a name is not blank, and an item is numbered from one. */
+/** The checks that the value types of the model share: an identifier looks like one, a name is not blank, a link names something, and an item is numbered from one. */
 public final class Checks {
 
   private static final Pattern IDENTIFIER = Pattern.compile("[A-Za-z0-9][A-Za-z0-9._-]*");
@@ -21,6 +22,17 @@ public final class Checks {
   public static int itemNumber(int number, String what) {
     if (number < 1) throw new IllegalArgumentException(what + " is numbered from 1: " + number);
     return number;
+  }
+
+  /**
+   * Returns {@code link} if it names something. A link is a {@link URI}, which is the check that it is one: a path, a URL or a content-addressed name such as
+   * {@code ni:///sha-256;...} is a URI, and text with a space in it is not (it is written {@code %20}). An empty URI is one, and it names nothing but the document that holds it, so it is
+   * not a link.
+   */
+  public static URI link(URI link, String what) {
+    Objects.requireNonNull(link, what);
+    if (link.toString().isEmpty()) throw new IllegalArgumentException(what + " must not be empty");
+    return link;
   }
 
   /**

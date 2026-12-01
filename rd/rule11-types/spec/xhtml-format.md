@@ -43,8 +43,9 @@ rule's two alternatives are exclusive). Under "Evidentiary support" a `Supported
 each only if the signer states it and in this order: what else is identified (`SpecificSentence`), why support is likely (`LikelySentence`), the further investigation or discovery (`PlanSentence`),
 and where the identification is made (`IdentifiedAtSentence`), which is a datum and a full stop and has no label: the place where an identification is made is not what is identified.
 
-An item of evidence is one `datum` whose text is its description and then, in parentheses, in this order and each only if the item has it: its address (the item's source, if the repository does not hold a copy of it:
-a reader who has only the paper must be able to find it), `read on` and the day it was read, and `SHA-256` and its 64 hexadecimal digits, the whole of them. The datum links to the item's source as well.
+An item of evidence is one `datum` whose text is its description and then, in parentheses, in this order and each only if the item has it: its address (the item's source, if the repository does not hold a copy of it and the address is one
+that a reader can fetch: a reader who has only the paper must be able to find it; a content address, `ni:///sha-256;...`, is not one, for it is the digest that the same parentheses give in full), `read on` and the day it was read, and `SHA-256` and its
+64 hexadecimal digits, the whole of them. The datum links to the item's source as well, whatever the source is.
 
 The means by which an item of evidence yields the figures that a contention states (a query) follows the sentence that names the support, one `DerivationSentence` for each item that has one and in the
 order of the items, in a supported paragraph and in a paragraph of a denial warranted on the evidence. It is the author's own text, kept as written (the author's lead-in "Query:" or "Queries:", then
@@ -62,7 +63,7 @@ fenced block if it has several, the fence being longer than any run of backticks
 |---|---|---|
 | `rule` | the rule's own words, from the closed vocabulary `RuleWords` | `data-words` (the constant, e.g. `WARRANTED_BY`), `data-provision` (the outline id of the provision, e.g. `b.2.existing`) |
 | `content` | text the author supplied, copied unchanged | `data-origin` (`owner/path`, e.g. `rule11b2_para_2/text`) |
-| `datum` | a value formatted from a typed object (a date, a citation, an item of evidence, a name) | `data-origin`; `data-link` if it links to its source |
+| `datum` | a value formatted from a typed object (a date, a citation, an item of evidence, a name) | `data-origin`; `data-link` if it links to its source: a URI, which is a path from the root of the repository (every link of the data has that one base), a URL, or a content address |
 | `numeral` | a subdivision label such as `(b)(2)` or an item number such as `7.` | none |
 | `punctuation` | punctuation from a closed set | none |
 

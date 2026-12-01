@@ -17,6 +17,7 @@ Exit status 0 if the document is what the database says, 1 otherwise; the violat
 import argparse
 import sqlite3
 import sys
+from urllib.parse import urlsplit
 
 from lxml import etree
 
@@ -32,9 +33,10 @@ def date_text(iso):
 
 
 def evidence_text(description, source, held, retrieved, sha256):
-    """An item of evidence as the paper shows it: its description and, in parentheses, its address if the repository does not hold it, the day it was read, and its whole SHA-256: what the item has is shown."""
+    """An item of evidence as the paper shows it: its description and, in parentheses, its address if the repository does not hold it and it is an address that a reader can fetch (a
+    content address, ni:, is the digest that the same parentheses print), the day it was read, and its whole SHA-256: what the item has is shown."""
     bits = []
-    if not held:
+    if not held and urlsplit(source).scheme != "ni":
         bits.append(source)
     if retrieved:
         bits.append("read on " + retrieved)

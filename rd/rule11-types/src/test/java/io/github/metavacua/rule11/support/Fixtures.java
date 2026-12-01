@@ -1,5 +1,6 @@
 package io.github.metavacua.rule11.support;
 
+import java.net.URI;
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
@@ -61,10 +62,10 @@ public final class Fixtures {
   private static Statement s(String text) { return Statement.of(text); }
 
   public static final Authority STATUTE = new Authority(new AuthorityId("AU-FX1"), AuthorityKind.STATUTE, "Fixture Code section 1 (a placeholder)", Optional.empty());
-  public static final Authority CASE = new Authority(new AuthorityId("AU-FX2"), AuthorityKind.CASE, "Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)", Optional.of("https://example.invalid/fixture-v-fixture"));
-  public static final EvidenceItem PAGE = new EvidenceItem(new EvidenceId("EV-FX1"), EvidenceKind.WEB_PAGE, s("the fixture web page"), "https://example.invalid/page", Optional.empty(),
+  public static final Authority CASE = new Authority(new AuthorityId("AU-FX2"), AuthorityKind.CASE, "Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)", Optional.of(URI.create("https://example.invalid/fixture-v-fixture")));
+  public static final EvidenceItem PAGE = new EvidenceItem(new EvidenceId("EV-FX1"), EvidenceKind.WEB_PAGE, s("the fixture web page"), URI.create("https://example.invalid/page"), Optional.empty(),
       Optional.of(LocalDate.of(2000, 1, 2)), Optional.empty(), false);
-  public static final EvidenceItem EXCERPTS = new EvidenceItem(new EvidenceId("EV-FX2"), EvidenceKind.DOCUMENT_EXCERPTS, s("the fixture excerpts"), "https://example.invalid/excerpts", Optional.empty(),
+  public static final EvidenceItem EXCERPTS = new EvidenceItem(new EvidenceId("EV-FX2"), EvidenceKind.DOCUMENT_EXCERPTS, s("the fixture excerpts"), URI.create("https://example.invalid/excerpts"), Optional.empty(),
       Optional.empty(), Optional.of(new Sha256("f".repeat(64))), false);
 
   /** An answer with a verification, an account of the inquiry, two legal contentions, three factual contentions and two denials. */
@@ -81,7 +82,7 @@ public final class Fixtures {
         new Evidenced(List.of(EvidenceLinks.of(PAGE), new EvidenceLink(EXCERPTS, Optional.of(s("Queries:\nSELECT count(*) FROM fixture_table;\nSELECT * FROM fixture_table WHERE fixture = 'a `quoted` word';"))))));
     FactualContention f2 = new FactualContention(new FactId("FX-F2"), 2, s("The fixture expectation is expected to have support."),
         new Anticipated(Optional.of(s("the fixture report")), Optional.of(s("the fixture expert has been retained")), Optional.of(s("a fixture report is requested")),
-            Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))));
+            Optional.of(new SourceRef("position 6", Optional.of(URI.create("docs/court-record/matters/platform-tos-constitutional-limits/evidence/fixture.md"))))));
     FactualContention f3 = new FactualContention(new FactId("FX-F3"), 3, s("That the fixture states its own identification."),
         new Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty()));
 
@@ -110,7 +111,7 @@ public final class Fixtures {
 
   /** The smallest paper, with one factual contention whose one item of evidence is at this source, whatever characters it holds: the link of a datum. */
   public static UnsignedPaper<Frcp11> withEvidenceAt(String source) {
-    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-FX3"), EvidenceKind.WEB_PAGE, s("the fixture item"), source, Optional.empty(), Optional.empty(), Optional.empty(), false);
+    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-FX3"), EvidenceKind.WEB_PAGE, s("the fixture item"), URI.create(source), Optional.empty(), Optional.empty(), Optional.empty(), false);
     FactualContention fact = new FactualContention(new FactId("FX-F4"), 1, s("The fixture fact is a fact that exists only to be typed."), new Evidenced(List.of(EvidenceLinks.of(item))));
     Body body = new Body(new PurposeStatement(s("This paper is a test fixture.")), List.of(), List.of(fact), new Denials.None(), List.of(), new NotRequired());
     return UnsignedPaper.draft(new Frcp11(), smallest().header(), body);

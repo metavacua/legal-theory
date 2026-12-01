@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
+import java.net.URI;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Optional;
@@ -116,8 +117,8 @@ class SpansTest {
     assertEquals("A citation", plain.text());
     assertEquals(ORIGIN, plain.origin());
     assertEquals(Optional.empty(), plain.link());
-    Datum linked = Datum.linked("A citation", ORIGIN, "https://example.invalid/x");
-    assertEquals(Optional.of("https://example.invalid/x"), linked.link());
+    Datum linked = Datum.linked("A citation", ORIGIN, URI.create("https://example.invalid/x"));
+    assertEquals(Optional.of(URI.create("https://example.invalid/x")), linked.link());
     assertNotEquals(plain, linked);
     assertEquals(plain, new Datum("A citation", ORIGIN, Optional.empty()));
   }
@@ -131,9 +132,9 @@ class SpansTest {
     assertThrows(NullPointerException.class, () -> Datum.of(null, ORIGIN));
     assertThrows(NullPointerException.class, () -> Datum.of("x", null));
     assertThrows(NullPointerException.class, () -> new Datum("x", ORIGIN, null));
-    assertThrows(IllegalArgumentException.class, () -> Datum.linked("x", ORIGIN, ""), "a link that says nothing links to nothing");
-    assertThrows(IllegalArgumentException.class, () -> Datum.linked("x", ORIGIN, "   "));
-    assertThrows(IllegalArgumentException.class, () -> new Datum("x", ORIGIN, Optional.of("\u00a0")));
+    assertThrows(IllegalArgumentException.class, () -> Datum.linked("x", ORIGIN, URI.create("")), "a link that says nothing links to nothing");
+    assertThrows(IllegalArgumentException.class, () -> Datum.linked("x", ORIGIN, URI.create("   ")), "a link that is not a URI is not made");
+    assertThrows(IllegalArgumentException.class, () -> new Datum("x", ORIGIN, Optional.of(URI.create("\u00a0"))));
     assertEquals("23 November 2026", Datum.ofDate(java.time.LocalDate.of(2026, 11, 23), ORIGIN).text(), "a date is written as the day, the month in words, and the year");
     assertEquals("a\tb \u2014 \uD83D\uDE00", Datum.of("a\tb \u2014 \uD83D\uDE00", ORIGIN).text());
   }

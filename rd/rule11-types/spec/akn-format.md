@@ -52,13 +52,13 @@ white space but the text's own. A datum that links to its source (a piece of evi
 `ref[@href]` whose text is the datum's text; the href is the datum's link as the `LinkPolicy` of the renderer gives it. For the repository's certification
 (`FileRelativeLinks`) it is relative to the directory of the file that holds it, so that it resolves from the file wherever the repository is: in `generated/`,
 `../../../docs/court-record/matters/platform-tos-constitutional-limits/evidence/e.md`. An absolute URI such as `https://...` or `ni:///sha-256;...` is kept, as is a
-path from the root of a server (the Akoma Ntoso ontology) and a fragment. The data names a file of the repository in either of two ways, which the policy takes as one:
-a path from the root of the repository, if it is in the matter's directory (`docs/court-record/matters/m/evidence/e.md`), and a path from the matter's directory
-(`evidence/e.md`, the places where an identification is made: that is how the repository's own certification gives its links). A link that is not a URI (a space is `%20`) is refused.
-Any other datum is text.
+path from the root of a server (the Akoma Ntoso ontology) and a fragment. The data names a file of the repository in one way, a path from the root of the repository
+(`docs/court-record/matters/m/evidence/e.md`), in the database, in the `data-link` of the XHTML and so here, and the policy makes it relative to the file. A link is a `java.net.URI`
+in the model, so a link that is not a URI (a space is `%20`) is not made. Any other datum is text.
 
-A relative `href` in the metadata that is carried is a link too, and the policy rewrites it in the same way: the reference to the matter is `README.md` in the original
-certification, which is in the matter's directory, and `../../../docs/court-record/matters/platform-tos-constitutional-limits/README.md` in a file in `generated/`.
+A relative `href` in the metadata that is carried is a link too, and a policy rewrites it in the same way, with another base: the references of the metadata are relative to
+the directory of the original certification that it was carried from, which is the matter's directory, and not to the root of the repository that the links of the data are from.
+The reference to the matter is `README.md` in the original certification, and `../../../docs/court-record/matters/platform-tos-constitutional-limits/README.md` in a file in `generated/`.
 
 ## Identifiers
 

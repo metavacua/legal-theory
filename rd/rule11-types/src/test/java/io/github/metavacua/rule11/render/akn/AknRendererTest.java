@@ -11,6 +11,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.net.URI;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
@@ -506,25 +507,34 @@ class AknRendererTest {
 
   @Test
   void theLinkPolicyDecidesTheHrefOfARefAndOfTheCarriedMetadata() {
-    AknRenderer prefixed = new AknRenderer(AknSupport.metaXml(), new AknOptions(link -> "urn:link:" + link));
+    AknRenderer prefixed = new AknRenderer(AknSupport.metaXml(), new AknOptions(link -> URI.create("urn:link:" + link)));
     Document dom = AknSupport.parse(prefixed.render(document(Fixtures.everyKind())));
     assertEquals(List.of("urn:link:https://example.invalid/page", "urn:link:https://example.invalid/excerpts"), hrefs(byGuid(dom, "FX-F1")));
-    assertEquals(List.of("urn:link:evidence/fixture.md"), hrefs(byGuid(dom, "FX-F2")));
+    assertEquals(List.of("urn:link:" + AknSupport.MATTER_DIRECTORY + "evidence/fixture.md"), hrefs(byGuid(dom, "FX-F2")));
     assertEquals("urn:link:README.md", elements(dom, "TLCReference").get(0).getAttribute("href"), "an href of the carried metadata is a link too: the policy is asked, and decides");
     assertEquals("urn:link:/ontology/person/akn/Fixture", elements(dom, "TLCPerson").get(0).getAttribute("href"));
   }
 
   @Test
   void aLinkPolicyThatGivesNoHrefIsRefused() {
-    AknRenderer blank = new AknRenderer(AknSupport.metaXml(), new AknOptions(link -> " "));
+    AknRenderer blank = new AknRenderer(AknSupport.metaXml(), new AknOptions(link -> URI.create("")));
     assertThrows(IllegalArgumentException.class, () -> blank.render(document(Fixtures.everyKind())));
   }
 
   @Test
-  void aLinkToTheEvidenceOfTheMatterIsRelativeToTheFileWhichEverWayTheDataNamesItAndAUriIsKept() {
+  void theLinksOfTheDataAreRelativeToTheFileAndAUriIsKept() {
     Document dom = dom(AknPapers.evidenceInTheMatter());
     String file = AknSupport.TO_MATTER + "evidence/fixture-findings.md";
-    assertEquals(List.of(file, "ni:///sha-256;f4OxZX_x_FO5LcGBSKHWXfwtSx-j1ncoSt3SABJtkGk", file), hrefs(byGuid(dom, "FX-V1")));
+    assertEquals(List.of(file, "ni:///sha-256;f4OxZX_x_FO5LcGBSKHWXfwtSx-j1ncoSt3SABJtkGk", file + "#findings-1"), hrefs(byGuid(dom, "FX-V1")));
+  }
+
+  @Test
+  void theLinksOfTheDataAndTheReferencesOfTheMetadataHaveTheirOwnPolicies() {
+    AknRenderer two = new AknRenderer(AknSupport.metaXml(), new AknOptions(Optional.empty(), link -> URI.create("data:" + link), link -> URI.create("metadata:" + link)));
+    Document dom = AknSupport.parse(two.render(document(Fixtures.everyKind())));
+    assertEquals(List.of("data:https://example.invalid/page", "data:https://example.invalid/excerpts"), hrefs(byGuid(dom, "FX-F1")));
+    assertEquals("metadata:README.md", elements(dom, "TLCReference").get(0).getAttribute("href"));
+    assertEquals("metadata:/ontology/person/akn/Fixture", elements(dom, "TLCPerson").get(0).getAttribute("href"));
   }
 
   @Test
@@ -540,15 +550,12 @@ class AknRendererTest {
   }
 
   @Test
-  void aCarriageReturnALineFeedAndATabInASentenceAndInAnHrefAreReadBackUnchanged() {
+  void aCarriageReturnALineFeedAndATabInASentenceAreReadBackUnchanged() {
     String purpose = "line one\r\nline two\tend\rlast\n";
-    String source = "https://example.invalid/a\r\nb\tc\rd\ne";
     String xml = akn(Fixtures.withPurpose(purpose));
     assertTrue(xml.contains("line one&#13;\nline two"), "the carriage return is a character reference, for a parser would read a raw one as a line feed: " + xml);
     assertEquals(List.of(purpose), sentenceTexts(byGuid(AknSupport.parse(xml), "b_1_1")));
-    AknRenderer asItIs = new AknRenderer(AknSupport.metaXml(), new AknOptions(link -> link));   // the link is not a URI: a policy that keeps it is what shows what the writer does with it
-    Document linked = AknSupport.parse(asItIs.render(document(Fixtures.withEvidenceAt(source))));
-    assertEquals(List.of(source), hrefs(byGuid(linked, "FX-F4")), "an attribute value keeps them too: a parser turns an unescaped one into a space");
+    // an href cannot hold them: a link is a URI (Fixtures.withEvidenceAt refuses one that has them); that the writer keeps them exactly in an attribute value is tested by DomWriterTest
   }
 
   @Test

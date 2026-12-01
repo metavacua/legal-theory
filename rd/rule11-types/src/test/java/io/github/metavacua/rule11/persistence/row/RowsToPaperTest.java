@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.net.URI;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
@@ -292,7 +293,7 @@ class RowsToPaperTest {
 
   @Test
   void aLinkWithoutTheLabelOfItsSourceIsRefused() {
-    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F3", 0), r -> with(r, "sourceHref", Optional.of("evidence/x.md"))), "has a link and no source");
+    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F3", 0), r -> with(r, "sourceHref", Optional.of(URI.create("evidence/x.md")))), "has a link and no source");
   }
 
   private static int indexOfFact(RowsEdit edit, String factId, int nth) {

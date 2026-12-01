@@ -1,5 +1,6 @@
 package io.github.metavacua.rule11.render.akn;
 
+import java.net.URI;
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
@@ -59,7 +60,7 @@ final class AknPapers {
   }
 
   private static EvidenceItem evidence(String id, String source) {
-    return new EvidenceItem(new EvidenceId(id), EvidenceKind.COMPILED_FINDINGS, s("the fixture evidence " + id), source, Optional.empty(), Optional.empty(), Optional.empty(), false);
+    return new EvidenceItem(new EvidenceId(id), EvidenceKind.COMPILED_FINDINGS, s("the fixture evidence " + id), URI.create(source), Optional.empty(), Optional.empty(), Optional.empty(), false);
   }
 
   private static UnsignedPaper<Frcp11> withFact(String paperId, FactualContention fact) {
@@ -67,14 +68,14 @@ final class AknPapers {
   }
 
   /**
-   * A paper whose evidence is in the matter's directory, linked from the root of the repository and from the matter's directory, and at a content-addressed name: the first and the third are
-   * the same file, as the data of the repository has them (the evidence from the root, and the places where an identification is made from the matter).
+   * A paper whose evidence is in the matter's directory, linked by a path from the root of the repository, as every link of the data is, and at a content-addressed name: the first
+   * and the third are the same file, the third with a fragment.
    */
   static UnsignedPaper<Frcp11> evidenceInTheMatter() {
     return withFact("FX5", new FactualContention(new FactId("FX-V1"), 1, s("The fixture fact has three kinds of evidence."), new Evidenced(List.of(
         EvidenceLinks.of(evidence("EV-V1", AknSupport.MATTER_DIRECTORY + "evidence/fixture-findings.md")),
         EvidenceLinks.of(evidence("EV-V2", "ni:///sha-256;f4OxZX_x_FO5LcGBSKHWXfwtSx-j1ncoSt3SABJtkGk")),
-        EvidenceLinks.of(evidence("EV-V3", "evidence/fixture-findings.md"))))));
+        EvidenceLinks.of(evidence("EV-V3", AknSupport.MATTER_DIRECTORY + "evidence/fixture-findings.md#findings-1"))))));
   }
 
   /** A paper whose text has the characters that XML escapes, a character outside the Basic Multilingual Plane, and a link with a query that has the ones that a URI may have. */
@@ -97,14 +98,14 @@ final class AknPapers {
     LegalContention second = new LegalContention(new ContentionId("rule11b2_para_2"), 2, ContentionKind.OTHER, Optional.of(s("The fixture law is new.")),
         s("The fixture law has no precedent."),
         List.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law."), List.of())));
-    EvidenceItem findings = new EvidenceItem(new EvidenceId("EV-C1"), EvidenceKind.COMPILED_FINDINGS, s("the matter's findings 1 and 2"), AknSupport.MATTER_DIRECTORY + "evidence/fixture-findings.md",
+    EvidenceItem findings = new EvidenceItem(new EvidenceId("EV-C1"), EvidenceKind.COMPILED_FINDINGS, s("the matter's findings 1 and 2"), URI.create(AknSupport.MATTER_DIRECTORY + "evidence/fixture-findings.md"),
         Optional.of("findings 1 and 2"), Optional.empty(), Optional.empty(), true);
-    EvidenceItem terms = new EvidenceItem(new EvidenceId("EV-C2"), EvidenceKind.WEB_PAGE, s("the fixture terms"), "https://example.invalid/terms", Optional.empty(), Optional.empty(), Optional.empty(), false);
+    EvidenceItem terms = new EvidenceItem(new EvidenceId("EV-C2"), EvidenceKind.WEB_PAGE, s("the fixture terms"), URI.create("https://example.invalid/terms"), Optional.empty(), Optional.empty(), Optional.empty(), false);
     FactualContention evidenced = new FactualContention(new FactId("rule11b3_para_1"), 1, s("The fixture fact is stated in the fixture terms."),
         new Evidenced(List.of(EvidenceLinks.of(findings), EvidenceLinks.of(terms))));
     String what = "That the fixture log exists is specifically identified as likely to have evidentiary support after a reasonable opportunity for further investigation or discovery";
     FactualContention anticipated = new FactualContention(new FactId("rule11b3_para_2"), 2, s(what + "."),
-        new Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture-findings.md")))));
+        new Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.of(new SourceRef("position 6", Optional.of(URI.create(AknSupport.MATTER_DIRECTORY + "evidence/fixture-findings.md"))))));
     Body body = new Body(new PurposeStatement(s("This paper is arranged after Rule 11(b). It is a test fixture and makes no representation about any real matter.")), List.of(first, second),
         List.of(evidenced, anticipated), new Denials.NoneStated(s("No pleading to which this paper responds has been served, and it denies no factual contention of any party.")), List.of(), new NotRequired());
     Header header = new Header(new PaperId("FX7"), PaperCategory.OTHER_PAPER, s("A fixture certification under Rule 11(b)"), Optional.of(new Court("The fixture court (a placeholder)")),

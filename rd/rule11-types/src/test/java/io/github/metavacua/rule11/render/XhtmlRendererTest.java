@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.net.URI;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -140,9 +141,10 @@ class XhtmlRendererTest {
   @Test
   void theLinkOfADatumIsWrittenInDataLinkAsTheLinkPolicyGivesIt() throws Exception {
     List<String> asGiven = dataLinks(parse(xhtml.render(composer.compose(Fixtures.everyKind()))));
-    assertEquals(List.of("https://example.invalid/fixture-v-fixture", "https://example.invalid/page", "https://example.invalid/excerpts", "evidence/fixture.md", "https://example.invalid/page"), asGiven,
+    assertEquals(List.of("https://example.invalid/fixture-v-fixture", "https://example.invalid/page", "https://example.invalid/excerpts",
+        "docs/court-record/matters/platform-tos-constitutional-limits/evidence/fixture.md", "https://example.invalid/page"), asGiven,
         "with LinkPolicy.AS_GIVEN the links are the ones that the data has, in document order");
-    List<String> moved = dataLinks(parse(new XhtmlRenderer(link -> "../" + link).render(composer.compose(Fixtures.everyKind()))));
+    List<String> moved = dataLinks(parse(new XhtmlRenderer(link -> URI.create("../" + link)).render(composer.compose(Fixtures.everyKind()))));
     assertEquals(asGiven.stream().map(link -> "../" + link).toList(), moved, "the policy is applied to every link, and to nothing else");
   }
 
@@ -196,17 +198,19 @@ class XhtmlRendererTest {
   }
 
   @Test
-  void aCarriageReturnALineFeedAndATabInTextAndInAnAttributeAreReadBackUnchanged() throws Exception {
+  void aCarriageReturnALineFeedAndATabInTextAreReadBackUnchanged() throws Exception {
     String purpose = "line one\r\nline two\tend\rlast\n";
-    String source = "https://example.invalid/a\r\nb\tc\rd\ne";
     String xml = xhtml.render(composer.compose(Fixtures.withPurpose(purpose)));
     assertTrue(xml.contains("line one&#13;\nline two"), "the carriage return is a character reference, for a parser would read a raw one as a line feed: " + xml);
     assertEquals(purpose, spanOf(parse(xml), "FX0/purpose"));
-    org.w3c.dom.Document withLink = parse(xhtml.render(composer.compose(Fixtures.withEvidenceAt(source))));
-    NodeList spans = withLink.getElementsByTagNameNS(XHTML, "span");
-    List<String> links = new ArrayList<>();
-    for (int i = 0; i < spans.getLength(); i++) if (((Element) spans.item(i)).hasAttribute("data-link")) links.add(((Element) spans.item(i)).getAttribute("data-link"));
-    assertEquals(List.of(source), links, "an attribute value keeps them too: a parser turns an unescaped one into a space");
+  }
+
+  @Test
+  void aLineBreakOrATabIsNotInTheLinkOfADatumSoNoAttributeOfADocumentHoldsOne() {
+    // a link is a URI, which refuses them (they are written %0D, %0A and %09); that the writer keeps them exactly in an attribute value is tested by DomWriterTest
+    for (String source : List.of("https://example.invalid/a\r\nb", "https://example.invalid/a\tb", "https://example.invalid/a b")) {
+      assertThrows(IllegalArgumentException.class, () -> Fixtures.withEvidenceAt(source), source);
+    }
   }
 
   @Test
@@ -223,13 +227,13 @@ class XhtmlRendererTest {
   @Test
   void theCharactersThatXmlEscapesAreWrittenAsEntitiesAndReadBackUnchanged() throws Exception {
     String purpose = "a<b & c>d \"double\" and 'single' ]]> end";
-    String source = "https://example.invalid/search?a=1&b=<2>&c=\"3\"";
+    String source = "https://example.invalid/search?a=1&b='2'&c=3";
     String text = xhtml.render(composer.compose(Fixtures.withPurpose(purpose)));
     assertTrue(text.contains("a&lt;b &amp; c&gt;d \"double\" and 'single' ]]&gt; end"), text);
     assertFalse(text.contains("a<b"), "no markup of the text is left to be read as markup");
     assertEquals(purpose, spanOf(parse(text), "FX0/purpose"));
     String attribute = xhtml.render(composer.compose(Fixtures.withEvidenceAt(source)));
-    assertTrue(attribute.contains("&amp;b=&lt;2&gt;&amp;c=&quot;3&quot;"), attribute);
+    assertTrue(attribute.contains("search?a=1&amp;b='2'&amp;c=3"), "an ampersand of an attribute is an entity: " + attribute);
     NodeList spans = parse(attribute).getElementsByTagNameNS(XHTML, "span");
     List<String> links = new ArrayList<>();
     for (int i = 0; i < spans.getLength(); i++) if (((Element) spans.item(i)).hasAttribute("data-link")) links.add(((Element) spans.item(i)).getAttribute("data-link"));

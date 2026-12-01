@@ -154,7 +154,7 @@ class ResolveRefsScriptTest {
     Files.writeString(matter.resolve("evidence/fixture-findings.md"), "findings");
     Files.writeString(matter.resolve("README.md"), "the matter, which the metadata of the fixtures names");
     Path generated = Files.createDirectories(repository.resolve("rd/rule11-types/generated"));
-    AknRenderer renderer = new AknRenderer(AknSupport.metaXml(), new AknOptions(java.util.Optional.of(new MetaReference("proponent")), new FileRelativeLinks(repository, matter, generated)));
+    AknRenderer renderer = new AknRenderer(AknSupport.metaXml(), new AknOptions(java.util.Optional.of(new MetaReference("proponent")), new FileRelativeLinks(repository, generated), new FileRelativeLinks(matter, generated)));
     return Files.writeString(generated.resolve("rendered.akn.xml"), renderer.render(new Rule11Composer().compose(AknPapers.evidenceInTheMatter())));
   }
 

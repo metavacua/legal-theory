@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
+import java.net.URI;
 import java.util.List;
 import java.util.Optional;
 import java.util.stream.Stream;
@@ -249,9 +250,9 @@ class ComposerAlternativesTest {
     List<LegalContentionParagraph> paragraphs = legalParagraphsOf(TestPapers.warrantsInEveryMode());
     ExistingLawSentence existing = ((ExistingLawWarrant) paragraphs.get(3).warrants().getFirst()).existing();
     assertEquals(Optional.empty(), existing.authorities().getFirst().link());
-    assertEquals(Optional.of("https://example.invalid/case"), existing.authorities().get(1).link());
+    assertEquals(Optional.of(URI.create("https://example.invalid/case")), existing.authorities().get(1).link());
     AnchorsSentence anchors = ((ArgumentWarrant) paragraphs.get(2).warrants().getFirst()).anchors().orElseThrow();
-    assertEquals(Optional.of("https://example.invalid/case"), anchors.authorities().getFirst().link());
+    assertEquals(Optional.of(URI.create("https://example.invalid/case")), anchors.authorities().getFirst().link());
   }
 
   @Test
@@ -312,9 +313,18 @@ class ComposerAlternativesTest {
         texts(p));
     List<Datum> items = p.support().evidence();
     assertEquals(5, items.size());
-    for (int i = 0; i < 4; i++) assertEquals(Optional.of("https://example.invalid/EV" + (i + 1)), items.get(i).link(), "item " + (i + 1));
-    assertEquals(Optional.of("evidence/EV5.md"), items.get(4).link(), "a link to the file that the repository holds, which the paper does not show as words");
+    for (int i = 0; i < 4; i++) assertEquals(Optional.of(URI.create("https://example.invalid/EV" + (i + 1))), items.get(i).link(), "item " + (i + 1));
+    assertEquals(Optional.of(URI.create("evidence/EV5.md")), items.get(4).link(), "a link to the file that the repository holds, which the paper does not show as words");
     assertTrue(texts(p).get(1).contains(digest), "the digest is shown whole");
+  }
+
+  @Test
+  void anAddressThatNamesNothingAReaderCanFetchIsNotShownAndItsDigestIsAndTheContentAddressStaysTheLinkOfTheItem() {
+    SupportedParagraph p = composer.compose(TestPapers.evidenceAtAContentAddress()).representations().factual().supported().orElseThrow().paragraphs().getFirst();
+    String digest = "abcdef01".repeat(8);
+    assertEquals(List.of("The fact is a placeholder.", "Evidentiary support: an archive (a placeholder) (SHA-256 " + digest + "); a page (a placeholder) (https://example.invalid/EV2)."), texts(p),
+        "the content address is the digest, which the same parentheses print in full; the address of a web page is printed");
+    assertEquals(List.of(Optional.of(URI.create("ni:///sha-256;EV1")), Optional.of(URI.create("https://example.invalid/EV2"))), p.support().evidence().stream().map(Datum::link).toList());
   }
 
   @Test
@@ -376,7 +386,7 @@ class ComposerAlternativesTest {
     IdentifiedParagraph first = paragraphs.getFirst();
     IdentifiedParagraph second = paragraphs.get(1);
     assertEquals("Position 6.", first.source().orElseThrow().text());
-    assertEquals(Optional.of("evidence/position-6.md"), first.source().orElseThrow().source().link());
+    assertEquals(Optional.of(URI.create("evidence/position-6.md")), first.source().orElseThrow().source().link());
     assertEquals("Position 7.", second.source().orElseThrow().text());
     assertEquals(Optional.empty(), second.source().orElseThrow().source().link());
     assertEquals(new io.github.metavacua.rule11.document.Origin("F1", "source"), first.source().orElseThrow().source().origin());

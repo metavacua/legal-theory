@@ -1,6 +1,7 @@
 package io.github.metavacua.rule11.render.akn;
 
 import java.io.IOException;
+import java.net.URI;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
@@ -93,9 +94,10 @@ import io.github.metavacua.rule11.shared.Checks;
  *
  * <pre>{@code
  * Path root = Path.of("..", "..");
- * AknOptions options = new AknOptions(new FileRelativeLinks(root, root.resolve("docs/court-record/matters/platform-tos-constitutional-limits"), Path.of("generated")))
- *     .withProponent(MetaReference.parse("#mclean"));
- * AknRenderer akn = new AknRenderer(AknMeta.read(root.resolve("docs/court-record/matters/platform-tos-constitutional-limits/rule-11-certification.akn.xml")), options);
+ * Path matter = root.resolve("docs/court-record/matters/platform-tos-constitutional-limits");
+ * AknOptions options = new AknOptions(Optional.of(MetaReference.parse("#mclean")), new FileRelativeLinks(root, Path.of("generated")),
+ *     new FileRelativeLinks(matter, Path.of("generated")));
+ * AknRenderer akn = new AknRenderer(AknMeta.read(matter.resolve("rule-11-certification.akn.xml")), options);
  * String xml = akn.render(new Rule11Composer().compose(paper));
  * }</pre>
  */
@@ -186,11 +188,12 @@ public final class AknRenderer implements Renderer {
 
   /**
    * A relative {@code href} of the carried metadata (the reference to the matter, {@code README.md}) is relative to the directory that the original certification was in, and
-   * the document is written to another: the link policy makes it relative to the file, as it makes the href of every {@code ref}. The {@code href} that are URIs, paths
-   * from the root of a server (the Akoma Ntoso ontology) and fragments are not files, and the policy keeps them.
+   * the document is written to another: the metadata's own link policy makes it relative to the file, as the link policy makes the href of every {@code ref} (that one is
+   * relative to the base of the data, which is the root of the repository). The {@code href} that are URIs, paths from the root of a server (the Akoma Ntoso ontology) and
+   * fragments are not files, and the policies keep them.
    */
   private void rebase(Element element) {
-    if (element.hasAttribute("href")) element.setAttribute("href", options.links().href(element.getAttribute("href")));
+    if (element.hasAttribute("href")) element.setAttribute("href", options.metadataLinks().href(URI.create(element.getAttribute("href"))).toString());
     for (org.w3c.dom.Node child = element.getFirstChild(); child != null; child = child.getNextSibling()) {
       if (child instanceof Element e) rebase(e);
     }
@@ -367,8 +370,8 @@ public final class AknRenderer implements Renderer {
   private void inline(Element parent, EIds scope, List<? extends Span> spans) {
     for (Span span : spans) {
       if (span instanceof Datum datum && datum.link().isPresent()) {
-        String href = Checks.nonBlank(options.links().href(datum.link().orElseThrow()), "the href of a link");
-        add(parent, "ref", "eId", scope.next("ref"), "href", href).setTextContent(datum.text());
+        URI href = Checks.link(options.links().href(datum.link().orElseThrow()), "the href of a link");
+        add(parent, "ref", "eId", scope.next("ref"), "href", href.toString()).setTextContent(datum.text());
       } else {
         parent.appendChild(parent.getOwnerDocument().createTextNode(span.text()));
       }

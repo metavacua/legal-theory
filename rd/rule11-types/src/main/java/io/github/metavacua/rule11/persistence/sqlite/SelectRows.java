@@ -1,11 +1,13 @@
 package io.github.metavacua.rule11.persistence.sqlite;
 
+import java.net.URI;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 import java.util.Optional;
 import java.util.OptionalInt;
 
@@ -209,11 +211,11 @@ final class SelectRows {
   }
 
   private static AuthorityRow authorityRow(ResultSet r) throws SQLException {
-    return new AuthorityRow(r.getString("id"), r.getString("kind"), r.getString("citation"), Optional.ofNullable(r.getString("url")));
+    return new AuthorityRow(r.getString("id"), r.getString("kind"), r.getString("citation"), optionalLink(r, "authority", "url"));
   }
 
   private static EvidenceRow evidenceRow(ResultSet r) throws SQLException {
-    return new EvidenceRow(r.getString("id"), r.getString("kind"), r.getString("description"), r.getString("source"), Optional.ofNullable(r.getString("locator")),
+    return new EvidenceRow(r.getString("id"), r.getString("kind"), r.getString("description"), link(r, "evidence", "source"), Optional.ofNullable(r.getString("locator")),
         Optional.ofNullable(r.getString("retrieved")), Optional.ofNullable(r.getString("sha256")), r.getInt("held_in_repository"));
   }
 
@@ -245,7 +247,21 @@ final class SelectRows {
 
   private static IdentificationRow identificationRow(ResultSet r) throws SQLException {
     return new IdentificationRow(r.getString("fact_id"), Optional.ofNullable(r.getString("what")), Optional.ofNullable(r.getString("why_likely")),
-        Optional.ofNullable(r.getString("plan")), Optional.ofNullable(r.getString("source_ref")), Optional.ofNullable(r.getString("source_href")));
+        Optional.ofNullable(r.getString("plan")), Optional.ofNullable(r.getString("source_ref")), optionalLink(r, "identification", "source_href"));
+  }
+
+  /** A column that holds a link, as text, read as a URI. Text that is not one is a corrupt store, and the message names the link and the column it is in. */
+  private static URI link(ResultSet r, String table, String column) throws SQLException {
+    String text = Objects.requireNonNull(r.getString(column), table + "." + column);
+    try {
+      return URI.create(text);
+    } catch (IllegalArgumentException e) {
+      throw new CorruptStoreException(table + "." + column + " is '" + text + "', which is not a URI: " + e.getMessage(), e);
+    }
+  }
+
+  private static Optional<URI> optionalLink(ResultSet r, String table, String column) throws SQLException {
+    return r.getString(column) == null ? Optional.empty() : Optional.of(link(r, table, column));
   }
 
   private static SupportsEdgeRow edgeRow(ResultSet r) throws SQLException {

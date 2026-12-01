@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
+import java.net.URI;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
@@ -86,7 +87,7 @@ class LegalTest {
     assertEquals(new AuthorityId("AU2"), linked.id());
     assertEquals(AuthorityKind.CASE, linked.kind());
     assertEquals("A case (a placeholder)", linked.citation());
-    assertEquals(Optional.of("https://example.invalid/case"), linked.url());
+    assertEquals(Optional.of(URI.create("https://example.invalid/case")), linked.url());
     assertEquals(Optional.empty(), STATUTE.url());
     assertThrows(IllegalArgumentException.class, () -> new Authority(new AuthorityId("AU3"), AuthorityKind.RULE, " ", Optional.empty()));
   }

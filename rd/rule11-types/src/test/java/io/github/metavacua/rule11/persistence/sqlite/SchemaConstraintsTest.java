@@ -222,7 +222,7 @@ class SchemaConstraintsTest {
       Defect.of("signature", "content_sha256", "'abc'"), Defect.of("signature", "content_sha256", UPPER_CASE_DIGEST), Defect.of("signature", "content_sha256", "'" + "g".repeat(64) + "'"),
       Defect.of("affidavit", "declarant", BLANK), Defect.of("affidavit", "text", BLANK),
 
-      Defect.of("authority", "id", "'a b'"), Defect.of("authority", "kind", "'HEARSAY'"), Defect.of("authority", "citation", BLANK),
+      Defect.of("authority", "id", "'a b'"), Defect.of("authority", "kind", "'HEARSAY'"), Defect.of("authority", "citation", BLANK), Defect.of("authority", "url", "'  '"), Defect.of("authority", "url", "''"),
       Defect.of("evidence", "id", "'a b'"), Defect.of("evidence", "kind", "'RUMOUR'"), Defect.of("evidence", "description", BLANK), Defect.of("evidence", "source", BLANK),
       Defect.of("evidence", "retrieved", NOT_A_DATE), Defect.of("evidence", "retrieved", "''"),
       Defect.of("evidence", "sha256", "'abc'"), Defect.of("evidence", "sha256", UPPER_CASE_DIGEST), Defect.of("evidence", "sha256", "''"),

@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
+import java.net.URI;
 import java.util.Arrays;
 import java.util.HashSet;
 import java.util.List;
@@ -101,11 +102,11 @@ class FactualTest {
 
   @Test
   void anAnticipatedContentionMayNameWhereTheIdentificationIsMade() {
-    SourceRef source = new SourceRef("position 6", Optional.of("evidence/position-6.md"));
+    SourceRef source = new SourceRef("position 6", Optional.of(URI.create("evidence/position-6.md")));
     Anticipated anticipated = new Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.of(source));
     assertEquals(Optional.of(source), anticipated.source());
     assertEquals("position 6", source.label());
-    assertEquals(Optional.of("evidence/position-6.md"), source.href());
+    assertEquals(Optional.of(URI.create("evidence/position-6.md")), source.href());
     for (int i = 0; i < 4; i++) {
       Optional<Statement> none = Optional.empty();
       int hole = i;
@@ -113,7 +114,7 @@ class FactualTest {
     }
     assertThrows(IllegalArgumentException.class, () -> new SourceRef("", Optional.empty()));
     // a link that is there says something: blank text is not a link, and not the absence of one either
-    for (String blank : List.of("", " ", " \t\n")) assertThrows(IllegalArgumentException.class, () -> new SourceRef("a label", Optional.of(blank)), "link '" + blank + "'");
+    for (String blank : List.of("", " ", " \t\n")) assertThrows(IllegalArgumentException.class, () -> new SourceRef("a label", Optional.of(URI.create(blank))), "link '" + blank + "'");
   }
 
   @Test
@@ -125,14 +126,14 @@ class FactualTest {
     assertEquals(Optional.of(Statement.of("a query (a placeholder)")), derived.derivation());
     assertEquals(new EvidenceId("EV1"), ITEM.id());
     assertEquals(EvidenceKind.WEB_PAGE, ITEM.kind());
-    assertEquals("https://example.invalid/EV1", ITEM.source());
+    assertEquals(URI.create("https://example.invalid/EV1"), ITEM.source());
     assertEquals(Optional.empty(), ITEM.locator());
-    assertEquals(Optional.of("section 2"), new EvidenceItem(new EvidenceId("EV3"), EvidenceKind.WEB_PAGE, Statement.of("x"), "https://example.invalid/x", Optional.of("section 2"),
+    assertEquals(Optional.of("section 2"), new EvidenceItem(new EvidenceId("EV3"), EvidenceKind.WEB_PAGE, Statement.of("x"), URI.create("https://example.invalid/x"), Optional.of("section 2"),
         Optional.empty(), Optional.empty(), false).locator());
-    assertThrows(IllegalArgumentException.class, () -> new EvidenceItem(new EvidenceId("EV2"), EvidenceKind.WEB_PAGE, Statement.of("x"), " ", Optional.empty(), Optional.empty(), Optional.empty(), false));
+    assertThrows(IllegalArgumentException.class, () -> new EvidenceItem(new EvidenceId("EV2"), EvidenceKind.WEB_PAGE, Statement.of("x"), URI.create(" "), Optional.empty(), Optional.empty(), Optional.empty(), false));
     // a locator that is there says something: blank text is not a locator, and not the absence of one either
     for (String blank : List.of("", " ", " \t\n"))
-      assertThrows(IllegalArgumentException.class, () -> new EvidenceItem(new EvidenceId("EV2"), EvidenceKind.WEB_PAGE, Statement.of("x"), "https://example.invalid/x", Optional.of(blank),
+      assertThrows(IllegalArgumentException.class, () -> new EvidenceItem(new EvidenceId("EV2"), EvidenceKind.WEB_PAGE, Statement.of("x"), URI.create("https://example.invalid/x"), Optional.of(blank),
           Optional.empty(), Optional.empty(), false), "locator '" + blank + "'");
   }
 }

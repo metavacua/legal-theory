@@ -104,7 +104,7 @@ public final class XhtmlRenderer implements Renderer {
       case Content c -> add(parent, "span", "class", "content", "data-origin", c.origin().toString());
       case Datum d -> {
         Element datum = add(parent, "span", "class", "datum", "data-origin", d.origin().toString());
-        d.link().ifPresent(l -> datum.setAttributeNS(null, "data-link", links.href(l)));
+        d.link().ifPresent(l -> datum.setAttributeNS(null, "data-link", links.href(l).toString()));
         yield datum;
       }
       case Numeral n -> add(parent, "span", "class", "numeral");

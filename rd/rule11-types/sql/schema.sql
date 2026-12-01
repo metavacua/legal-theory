@@ -82,13 +82,13 @@ CREATE TABLE authority (                                     -- [b.2.existing] o
   id       TEXT NOT NULL PRIMARY KEY CHECK (id GLOB '[A-Za-z0-9]*' AND id NOT GLOB '*[^A-Za-z0-9._-]*'),
   kind     TEXT NOT NULL CHECK (kind IN ('CONSTITUTION', 'STATUTE', 'RULE', 'CASE', 'SECONDARY')),
   citation TEXT NOT NULL CHECK (length(trim(citation)) > 0),
-  url      TEXT
+  url      TEXT CHECK (url IS NULL OR length(trim(url)) > 0)            -- a link, as text (the adapter reads it as a java.net.URI); NULL: the author gives no place
 );
 CREATE TABLE evidence (                                      -- [b.3.support] one row per evidence id, shared by every paper and contention that cites it
   id                 TEXT NOT NULL PRIMARY KEY CHECK (id GLOB '[A-Za-z0-9]*' AND id NOT GLOB '*[^A-Za-z0-9._-]*'),
   kind               TEXT NOT NULL CHECK (kind IN ('WEB_PAGE', 'DOCUMENT_EXCERPTS', 'RECORD_ARCHIVE', 'COMPILED_FINDINGS', 'AUTHOR_POSITION', 'SECONDARY_STATEMENT')),
   description        TEXT NOT NULL CHECK (length(trim(description)) > 0),
-  source             TEXT NOT NULL CHECK (length(trim(source)) > 0),
+  source             TEXT NOT NULL CHECK (length(trim(source)) > 0),            -- a link, as text (the adapter reads it as a java.net.URI): a path from the root of the repository, a URL, or a content address (ni:)
   locator            TEXT CHECK (locator IS NULL OR length(trim(locator)) > 0),
   retrieved          TEXT CHECK (retrieved IS NULL OR date(retrieved) IS retrieved),
   sha256             TEXT CHECK (sha256 IS NULL OR (length(sha256) = 64 AND sha256 NOT GLOB '*[^0-9a-f]*')),
@@ -143,7 +143,7 @@ CREATE TABLE identification (                                -- [b.3.identified;
   why_likely  TEXT CHECK (why_likely IS NULL OR length(trim(why_likely)) > 0),     -- NULL: the signer does not state it (Anticipated.whyLikely is empty)
   plan        TEXT CHECK (plan IS NULL OR length(trim(plan)) > 0),                 -- NULL: the signer does not state it (Anticipated.plan is empty)
   source_ref  TEXT CHECK (source_ref IS NULL OR length(trim(source_ref)) > 0),
-  source_href TEXT CHECK (source_href IS NULL OR length(trim(source_href)) > 0),
+  source_href TEXT CHECK (source_href IS NULL OR length(trim(source_href)) > 0),   -- a link, as text, with the base of every link of the data: the root of the repository
   CHECK (source_href IS NULL OR source_ref IS NOT NULL)            -- a link needs the label of the source it links to
 );
 -- A factual contention has evidentiary support or is specifically so identified, and not both (FactSupport is Evidenced or Anticipated): each table refuses the rows of a contention that the other has.

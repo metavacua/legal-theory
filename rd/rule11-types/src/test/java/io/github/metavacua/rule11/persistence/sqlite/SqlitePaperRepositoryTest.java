@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.net.URI;
 import java.nio.file.Path;
 import java.sql.SQLException;
 import java.time.LocalDate;
@@ -120,7 +121,7 @@ class SqlitePaperRepositoryTest {
   @Test
   void aDenialThatCitesEvidenceThatNoContentionCitesIsFoundAgainWithIt() {
     // the evidence of a paper is what its contentions cite and what its denials cite; the other fixtures have no item that only a denial cites
-    EvidenceItem only = new EvidenceItem(new EvidenceId("EV-DEN1"), EvidenceKind.COMPILED_FINDINGS, s("the evidence that only a denial cites"), "evidence/fixture-denial.md", Optional.empty(),
+    EvidenceItem only = new EvidenceItem(new EvidenceId("EV-DEN1"), EvidenceKind.COMPILED_FINDINGS, s("the evidence that only a denial cites"), URI.create("evidence/fixture-denial.md"), Optional.empty(),
         Optional.empty(), Optional.empty(), true);
     Denial denial = new Denial(new DenialId("DN-D1"), s("The only denial rests on evidence that no contention cites."), new WarrantedOnEvidence(List.of(EvidenceLinks.of(only))));
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
@@ -134,7 +135,7 @@ class SqlitePaperRepositoryTest {
   @Test
   void aDenialKeepsTheDerivationOfItsEvidenceAndEveryDetailThatTheSignerStates() {
     // in the other fixtures no denial derives its evidence, and every denial that rests on belief leaves its plan unstated: nothing else would show these columns
-    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-DEN2"), EvidenceKind.WEB_PAGE, s("the page that a denial derives"), "https://example.invalid/denial-page", Optional.of("section 2"),
+    EvidenceItem item = new EvidenceItem(new EvidenceId("EV-DEN2"), EvidenceKind.WEB_PAGE, s("the page that a denial derives"), URI.create("https://example.invalid/denial-page"), Optional.of("section 2"),
         Optional.of(LocalDate.of(2000, 3, 4)), Optional.empty(), false);
     Denial derived = new Denial(new DenialId("DK-D1"), s("The first denial rests on evidence that a query derives."),
         new WarrantedOnEvidence(List.of(new EvidenceLink(item, Optional.of(s("SELECT 1 (a placeholder query)"))))));
@@ -418,7 +419,7 @@ class SqlitePaperRepositoryTest {
 
   @Test
   void twoDifferentItemsOfEvidenceWithOneIdInOnePaperAreRefused() throws SQLException {
-    EvidenceItem other = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("another"), "https://example.invalid/other", Optional.empty(), Optional.empty(), Optional.empty(), false);
+    EvidenceItem other = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("another"), URI.create("https://example.invalid/other"), Optional.empty(), Optional.empty(), Optional.empty(), false);
     FactualContention a = new FactualContention(new FactId("UA-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLinks.of(PersistenceFixtures.PAGE))));
     FactualContention b = new FactualContention(new FactId("UA-F2"), 2, s("B."), new Evidenced(List.of(EvidenceLinks.of(other))));
     assertUnstorable(withBody("UA", bodyWith(List.of(), List.of(a, b), List.of())), "EV-PF1");
@@ -577,24 +578,44 @@ class SqlitePaperRepositoryTest {
   }
 
   @Test
-  void anAuthorityWithAnEmptyUrlIsNotAnAuthorityWithNoUrl() throws SQLException {
-    Authority empty = new Authority(new AuthorityId("AU-EMPTY"), AuthorityKind.RULE, "A rule with an empty url", Optional.of(""));
+  void anAuthorityWithAnEmptyUrlIsRefusedByTheModelAndByTheStoreAndNoUrlIsNull() throws SQLException {
+    assertThrows(IllegalArgumentException.class, () -> new Authority(new AuthorityId("AU-EMPTY"), AuthorityKind.RULE, "A rule with an empty url", Optional.of(URI.create(""))));
+    TestStore store = TestStore.in(dir);
+    for (String blank : List.of("''", "'  '")) {
+      SQLException refused = assertThrows(SQLException.class, () -> store.execute("INSERT INTO authority (id, kind, citation, url) VALUES ('AU-BLANK', 'RULE', 'A rule', " + blank + ")"));
+      assertTrue(refused.getMessage().contains("CHECK constraint failed: url IS NULL OR length(trim(url)) > 0"), refused.getMessage());
+    }
     Authority none = new Authority(new AuthorityId("AU-NONE"), AuthorityKind.RULE, "A rule with no url", Optional.empty());
-    LegalContention contention = new LegalContention(new ContentionId("AE-L1"), 1, ContentionKind.CLAIM, Optional.empty(), s("A claim."),
-        List.of(new ExistingLaw(List.of(empty, none))));
+    LegalContention contention = new LegalContention(new ContentionId("AE-L1"), 1, ContentionKind.CLAIM, Optional.empty(), s("A claim."), List.of(new ExistingLaw(List.of(none))));
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("AE"), s("A paper")),
         new Body(small.body().purpose(), List.of(contention), List.of(), new Denials.None(), List.of(), small.body().verification()));
-    TestStore store = TestStore.in(dir);
     store.repository().save(paper);
     assertEquals(paper, store.repository().find(paper.id()).orElseThrow());
-    assertEquals(List.of("", "NULL"), store.rows("SELECT coalesce(url, 'NULL') FROM authority ORDER BY id").stream().map(r -> r.get(0)).toList());
+    assertEquals(List.of("NULL"), store.rows("SELECT coalesce(url, 'NULL') FROM authority ORDER BY id").stream().map(r -> r.get(0)).toList());
+  }
+
+  @Test
+  void aLinkThatTheStoreHoldsAndIsNotAUriIsACorruptStoreThatNamesTheLink() throws SQLException {
+    TestStore store = TestStore.in(dir);
+    store.repository().save(Fixtures.everyKind());
+    store.execute("UPDATE evidence SET source = 'a link with a space' WHERE id = 'EV-FX1'");
+    CorruptStoreException e = assertThrows(CorruptStoreException.class, () -> store.repository().find(new PaperId("FX1")));
+    assertTrue(e.getMessage().contains("evidence.source is 'a link with a space', which is not a URI"), e.getMessage());
+    store.execute("UPDATE evidence SET source = 'https://example.invalid/page' WHERE id = 'EV-FX1'");
+    store.execute("UPDATE identification SET source_href = 'evidence/a b.md' WHERE fact_id = 'FX-F2'");
+    CorruptStoreException href = assertThrows(CorruptStoreException.class, () -> store.repository().find(new PaperId("FX1")));
+    assertTrue(href.getMessage().contains("identification.source_href is 'evidence/a b.md', which is not a URI"), href.getMessage());
+    store.execute("UPDATE identification SET source_href = 'evidence/fixture.md' WHERE fact_id = 'FX-F2'");
+    store.execute("UPDATE authority SET url = 'https://example.invalid/<case>' WHERE id = 'AU-FX2'");
+    CorruptStoreException url = assertThrows(CorruptStoreException.class, () -> store.repository().find(new PaperId("FX1")));
+    assertTrue(url.getMessage().contains("authority.url is 'https://example.invalid/<case>', which is not a URI"), url.getMessage());
   }
 
   @Test
   void datesAtTheEdgesOfTheRangeThatTheStoreHoldsAreKept() {
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
-    EvidenceItem oldest = new EvidenceItem(new EvidenceId("EV-DA"), EvidenceKind.WEB_PAGE, s("an item"), "https://example.invalid/da", Optional.empty(),
+    EvidenceItem oldest = new EvidenceItem(new EvidenceId("EV-DA"), EvidenceKind.WEB_PAGE, s("an item"), URI.create("https://example.invalid/da"), Optional.empty(),
         Optional.of(LocalDate.of(0, 1, 1)), Optional.empty(), false);
     FactualContention fact = new FactualContention(new FactId("DA-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLinks.of(oldest))));
     Header header = new Header(new PaperId("DA"), small.header().category(), small.header().title(), small.header().court(), small.header().matter(),

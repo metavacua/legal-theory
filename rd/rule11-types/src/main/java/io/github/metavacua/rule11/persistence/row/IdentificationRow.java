@@ -1,5 +1,6 @@
 package io.github.metavacua.rule11.persistence.row;
 
+import java.net.URI;
 import java.util.Objects;
 import java.util.Optional;
 
@@ -12,10 +13,10 @@ import java.util.Optional;
  * @param whyLikely why support is likely, if the signer says
  * @param plan the investigation or discovery that will be made, if the signer says
  * @param sourceRef where the identification is made, as a label, if a source is given
- * @param sourceHref the file of the source, if there is one
+ * @param sourceHref the link to the file of the source, if there is one: the column holds text, which the adapter parses as a URI
  */
 public record IdentificationRow(String factId, Optional<String> what, Optional<String> whyLikely, Optional<String> plan, Optional<String> sourceRef,
-                                Optional<String> sourceHref) {
+                                Optional<URI> sourceHref) {
 
   public IdentificationRow {
     Objects.requireNonNull(factId, "factId");

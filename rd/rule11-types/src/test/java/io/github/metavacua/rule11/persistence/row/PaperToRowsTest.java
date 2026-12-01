@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.net.URI;
 import java.time.Period;
 import java.util.List;
 import java.util.Optional;
@@ -92,7 +93,7 @@ class PaperToRowsTest {
     assertEquals(List.of("WA-F2", "WA-F3"), rows.identifications().stream().map(IdentificationRow::factId).toList(), "one row for each anticipated contention, and none for the evidenced one");
     IdentificationRow withSource = identificationOf(rows, "WA-F2");
     assertEquals(Optional.of("position 6"), withSource.sourceRef());
-    assertEquals(Optional.of("evidence/fixture.md"), withSource.sourceHref());
+    assertEquals(Optional.of(URI.create("evidence/fixture.md")), withSource.sourceHref());
     IdentificationRow withoutSource = identificationOf(rows, "WA-F3");
     assertEquals(Optional.empty(), withoutSource.sourceRef());
     assertEquals(Optional.empty(), withoutSource.sourceHref());

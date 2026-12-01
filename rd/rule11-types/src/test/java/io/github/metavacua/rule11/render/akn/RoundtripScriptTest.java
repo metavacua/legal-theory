@@ -79,7 +79,7 @@ class RoundtripScriptTest {
   void whatTheRendererWritesForThePaperHasNoDifferenceFromTheOriginalThatPaperWasLiftedFrom(@TempDir Path repository) throws IOException {
     Path matter = Files.createDirectories(repository.resolve(AknSupport.MATTER_DIRECTORY));
     Path generated = Files.createDirectories(repository.resolve("rd/rule11-types/generated"));
-    AknRenderer renderer = new AknRenderer(AknSupport.metaXml(), new AknOptions(Optional.of(new MetaReference("proponent")), new FileRelativeLinks(repository, matter, generated)));
+    AknRenderer renderer = new AknRenderer(AknSupport.metaXml(), new AknOptions(Optional.of(new MetaReference("proponent")), new FileRelativeLinks(repository, generated), new FileRelativeLinks(matter, generated)));
     Path regenerated = Files.writeString(generated.resolve("rendered.akn.xml"), renderer.render(new Rule11Composer().compose(AknPapers.certificationShape())));
     Tool.Result result = run(original(matter), regenerated);
     assertEquals(0, result.exit(), result.output());

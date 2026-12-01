@@ -7,6 +7,7 @@ import java.lang.reflect.RecordComponent;
 import java.lang.reflect.Type;
 import java.lang.reflect.TypeVariable;
 import java.lang.reflect.WildcardType;
+import java.net.URI;
 import java.time.LocalDate;
 import java.time.Period;
 import java.util.Arrays;
@@ -26,7 +27,7 @@ import io.github.metavacua.rule11.shared.Sha256;
  * without anyone remembering to list it.
  *
  * <p>Every identifier and every text is {@code X1}, which every identifier check and every non-blank check accepts; the few types with a stricter form
- * (a label of a subdivision, a digest) and the open interfaces (a regime) are given by hand. An id names one thing in a paper, so the ids of a fact and of a denial are
+ * (a label of a subdivision, a digest, a link) and the open interfaces (a regime) are given by hand. An id names one thing in a paper, so the ids of a fact and of a denial are
  * {@code F1} and {@code D1}, and a body made of samples does not use one id for two kinds of thing; a link that is a sample refers to the legal contention {@code X1} and the fact {@code F1}.
  */
 public final class RecordSampler {
@@ -35,6 +36,7 @@ public final class RecordSampler {
   public static final String X1 = "X1";
 
   private static final Map<Class<?>, Object> BY_HAND = Map.of(
+      URI.class, URI.create("https://example.invalid/x1"),
       Sha256.class, Sha256.of("x"),
       LocalDate.class, LocalDate.of(2000, 1, 1),
       Period.class, Period.ofDays(21),

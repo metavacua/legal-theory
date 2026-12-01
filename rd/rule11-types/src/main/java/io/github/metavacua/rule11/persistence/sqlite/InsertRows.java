@@ -1,5 +1,6 @@
 package io.github.metavacua.rule11.persistence.sqlite;
 
+import java.net.URI;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
@@ -142,7 +143,7 @@ final class InsertRows {
           statement.setString(1, row.id());
           statement.setString(2, row.kind());
           statement.setString(3, row.citation());
-          statement.setString(4, row.url().orElse(null));
+          statement.setString(4, row.url().map(URI::toString).orElse(null));
           statement.executeUpdate();
         } else if (!held.get().equals(row))
           throw new UnstorablePaperException("the store holds the authority " + row.id() + " as " + held.get() + ", and the paper has " + row + ": one id names one authority");
@@ -160,7 +161,7 @@ final class InsertRows {
           statement.setString(1, row.id());
           statement.setString(2, row.kind());
           statement.setString(3, row.description());
-          statement.setString(4, row.source());
+          statement.setString(4, row.source().toString());
           statement.setString(5, row.locator().orElse(null));
           statement.setString(6, row.retrieved().orElse(null));
           statement.setString(7, row.sha256().orElse(null));
@@ -306,7 +307,7 @@ final class InsertRows {
         statement.setString(3, row.whyLikely().orElse(null));
         statement.setString(4, row.plan().orElse(null));
         statement.setString(5, row.sourceRef().orElse(null));
-        statement.setString(6, row.sourceHref().orElse(null));
+        statement.setString(6, row.sourceHref().map(URI::toString).orElse(null));
         statement.executeUpdate();
       }
     }

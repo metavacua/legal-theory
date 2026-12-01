@@ -1,5 +1,6 @@
 package io.github.metavacua.rule11.compose;
 
+import java.net.URI;
 import java.time.LocalDate;
 import java.util.EnumMap;
 import java.util.List;
@@ -150,20 +151,20 @@ public final class PaperRecipe {
         LocalDate.parse(get(Field.DATE)));
 
     Authority statute = new Authority(new AuthorityId("RC-AU1"), AuthorityKind.STATUTE, get(Field.STATUTE_CITATION), Optional.empty());
-    Authority caseLaw = new Authority(new AuthorityId("RC-AU2"), AuthorityKind.CASE, get(Field.CASE_CITATION), Optional.of("https://example.invalid/case"));
+    Authority caseLaw = new Authority(new AuthorityId("RC-AU2"), AuthorityKind.CASE, get(Field.CASE_CITATION), Optional.of(URI.create("https://example.invalid/case")));
     Authority anchor = new Authority(new AuthorityId("RC-AU3"), AuthorityKind.CASE, get(Field.ANCHOR_CITATION), Optional.empty());
     LegalContention legal = new LegalContention(new ContentionId("RC-L1"), 1, ContentionKind.CLAIM, Optional.of(s(Field.LEGAL_HEADING)), s(Field.LEGAL_TEXT),
         List.of(new ExistingLaw(List.of(statute, caseLaw)),
             new NonfrivolousArgument(ArgumentMode.valueOf(get(Field.ARGUMENT_MODE)), s(Field.ARGUMENT_TEXT), List.of(anchor))));
 
-    EvidenceItem evidence = new EvidenceItem(new EvidenceId("RC-EV1"), EvidenceKind.WEB_PAGE, s(Field.EVIDENCE_DESCRIPTION), get(Field.EVIDENCE_SOURCE), Optional.empty(),
+    EvidenceItem evidence = new EvidenceItem(new EvidenceId("RC-EV1"), EvidenceKind.WEB_PAGE, s(Field.EVIDENCE_DESCRIPTION), URI.create(get(Field.EVIDENCE_SOURCE)), Optional.empty(),
         Optional.of(LocalDate.parse(get(Field.EVIDENCE_RETRIEVED))), Optional.of(new Sha256(get(Field.EVIDENCE_DIGEST).repeat(8))), false);
     FactualContention supported = new FactualContention(new FactId("RC-F1"), 1, s(Field.FACT_TEXT), new Evidenced(List.of(new EvidenceLink(evidence, Optional.of(s(Field.EVIDENCE_DERIVATION))))));
     FactualContention anticipated = new FactualContention(new FactId("RC-F2"), 2, s(Field.ANTICIPATED_TEXT),
         new Anticipated(Optional.of(s(Field.ANTICIPATED_WHAT)), Optional.of(s(Field.ANTICIPATED_WHY)), Optional.of(s(Field.ANTICIPATED_PLAN)),
-            Optional.of(new SourceRef(get(Field.SOURCE_LABEL), Optional.of("evidence/source.md")))));
+            Optional.of(new SourceRef(get(Field.SOURCE_LABEL), Optional.of(URI.create("evidence/source.md"))))));
 
-    EvidenceItem denying = new EvidenceItem(new EvidenceId("RC-EV2"), EvidenceKind.DOCUMENT_EXCERPTS, s(Field.DENIAL_EVIDENCE_DESCRIPTION), get(Field.DENIAL_EVIDENCE_SOURCE), Optional.empty(),
+    EvidenceItem denying = new EvidenceItem(new EvidenceId("RC-EV2"), EvidenceKind.DOCUMENT_EXCERPTS, s(Field.DENIAL_EVIDENCE_DESCRIPTION), URI.create(get(Field.DENIAL_EVIDENCE_SOURCE)), Optional.empty(),
         Optional.empty(), Optional.empty(), true);
     Denial onEvidence = new Denial(new DenialId("RC-D1"), s(Field.DENIAL_WARRANTED_TEXT), new WarrantedOnEvidence(List.of(new EvidenceLink(denying, Optional.of(s(Field.DENIAL_DERIVATION))))));
     Denial onBelief = new Denial(new DenialId("RC-D2"), s(Field.DENIAL_BELIEF_TEXT), new BeliefOrLackOfInformation(s(Field.BELIEF_WHAT)));
