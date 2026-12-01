@@ -16,14 +16,20 @@ import io.github.metavacua.rule11.document.StatementSentence;
 import io.github.metavacua.rule11.rule.Provision;
 import io.github.metavacua.rule11.shared.Checks;
 
-/** A factual contention that is specifically so identified; then what the signer states of the identification, and where it is made. */
+/**
+ * A factual contention that is specifically so identified: the contention's own sentence, which is what identifies it; then, in this order and only if the signer
+ * states them, what else is identified, why support is likely, the further investigation or discovery, and where the identification is made.
+ */
 @Provision({B_3_IDENTIFIED, B_3_ANTICIPATED})
-public record IdentifiedParagraph(String id, int number, StatementSentence contention, List<IdentificationGroup> identifications, Optional<IdentifiedAtSentence> source) implements Paragraph {
+public record IdentifiedParagraph(String id, int number, StatementSentence contention, Optional<SpecificSentence> specific, Optional<LikelySentence> likely,
+                                  Optional<PlanSentence> plan, Optional<IdentifiedAtSentence> source) implements Paragraph {
 
   public IdentifiedParagraph {
     Checks.identifier(id, "a paragraph id");
     Objects.requireNonNull(contention, "contention");
-    identifications = List.copyOf(identifications);
+    Objects.requireNonNull(specific, "specific");
+    Objects.requireNonNull(likely, "likely");
+    Objects.requireNonNull(plan, "plan");
     Objects.requireNonNull(source, "source");
   }
 
@@ -31,7 +37,9 @@ public record IdentifiedParagraph(String id, int number, StatementSentence conte
 
   @Override public List<Sentence> sentences() {
     List<Sentence> all = new ArrayList<>(List.of(contention));
-    for (IdentificationGroup g : identifications) all.addAll(g.sentences());
+    specific.ifPresent(all::add);
+    likely.ifPresent(all::add);
+    plan.ifPresent(all::add);
     source.ifPresent(all::add);
     return List.copyOf(all);
   }

@@ -19,7 +19,6 @@ import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
-import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
 import io.github.metavacua.rule11.domain.legal.Authority;
@@ -50,7 +49,7 @@ import io.github.metavacua.rule11.shared.Statement;
 /**
  * A paper that has a value for every text of the model that a document can show, each of which can be changed on its own. It is for the questions that
  * ask of every text separately: does a change in this text change what a signature binds; does a change in it after signing break the binding. The paper
- * has one legal contention with both kinds of warrant, an evidenced fact with a further identification, an anticipated fact with a source, a denial on the
+ * has one legal contention with both kinds of warrant, an evidenced fact, an anticipated fact that states everything it can and has a source, a denial on the
  * evidence and a denial on belief, an affidavit, and one signer; every identifier is distinct, so that an origin names the object it belongs to.
  */
 public final class PaperRecipe {
@@ -75,9 +74,6 @@ public final class PaperRecipe {
     EVIDENCE_DESCRIPTION("an item of evidence (a placeholder)", "another item of evidence (a placeholder)", false),
     EVIDENCE_RETRIEVED("2000-01-02", "2000-01-03", false),
     EVIDENCE_DIGEST("aaaaaaaa", "bbbbbbbb", false),
-    FURTHER_WHAT("a further record (a placeholder)", "another further record (a placeholder)", false),
-    FURTHER_WHY("it was kept (a placeholder)", "it was not kept (a placeholder)", false),
-    FURTHER_PLAN("a deposition (a placeholder)", "an interrogatory (a placeholder)", false),
     ANTICIPATED_TEXT("The expectation is a placeholder.", "The expectation is another placeholder.", false),
     ANTICIPATED_WHAT("a report (a placeholder)", "another report (a placeholder)", false),
     ANTICIPATED_WHY("an expert was retained (a placeholder)", "no expert was retained (a placeholder)", false),
@@ -158,11 +154,10 @@ public final class PaperRecipe {
 
     EvidenceItem evidence = new EvidenceItem(new EvidenceId("RC-EV1"), EvidenceKind.WEB_PAGE, s(Field.EVIDENCE_DESCRIPTION), get(Field.EVIDENCE_SOURCE), Optional.empty(),
         Optional.of(LocalDate.parse(get(Field.EVIDENCE_RETRIEVED))), Optional.of(new Sha256(get(Field.EVIDENCE_DIGEST).repeat(8))), false);
-    FactualContention supported = new FactualContention(new FactId("RC-F1"), 1, s(Field.FACT_TEXT), new Evidenced(List.of(EvidenceLink.of(evidence)),
-        List.of(new Identification(s(Field.FURTHER_WHAT), Optional.of(s(Field.FURTHER_WHY)), Optional.of(s(Field.FURTHER_PLAN))))));
-    FactualContention anticipated = new FactualContention(new FactId("RC-F2"), 2, s(Field.ANTICIPATED_TEXT), new Anticipated(List.of(
-        new Identification(s(Field.ANTICIPATED_WHAT), Optional.of(s(Field.ANTICIPATED_WHY)), Optional.of(s(Field.ANTICIPATED_PLAN)))),
-        Optional.of(new SourceRef(get(Field.SOURCE_LABEL), Optional.of("evidence/source.md")))));
+    FactualContention supported = new FactualContention(new FactId("RC-F1"), 1, s(Field.FACT_TEXT), new Evidenced(List.of(EvidenceLink.of(evidence))));
+    FactualContention anticipated = new FactualContention(new FactId("RC-F2"), 2, s(Field.ANTICIPATED_TEXT),
+        new Anticipated(Optional.of(s(Field.ANTICIPATED_WHAT)), Optional.of(s(Field.ANTICIPATED_WHY)), Optional.of(s(Field.ANTICIPATED_PLAN)),
+            Optional.of(new SourceRef(get(Field.SOURCE_LABEL), Optional.of("evidence/source.md")))));
 
     EvidenceItem denying = new EvidenceItem(new EvidenceId("RC-EV2"), EvidenceKind.DOCUMENT_EXCERPTS, s(Field.DENIAL_EVIDENCE_DESCRIPTION), "https://example.invalid/ev2", Optional.empty(),
         Optional.empty(), Optional.empty(), false);

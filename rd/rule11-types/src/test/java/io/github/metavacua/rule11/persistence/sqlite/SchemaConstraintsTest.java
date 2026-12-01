@@ -71,7 +71,7 @@ class SchemaConstraintsTest {
   Stream<DynamicTest> aRowOfEveryTemplateIsAccepted() {
     List<DynamicTest> tests = new ArrayList<>();
     for (String table : Templates.tables())
-      tests.add(dynamicTest(table, () -> assertDoesNotThrow(() -> fresh().execute(Templates.of(table).insert()))));
+      tests.add(dynamicTest(table, () -> assertDoesNotThrow(() -> fresh().execute(Templates.of(table).statements()))));
     return tests.stream();
   }
 
@@ -93,7 +93,7 @@ class SchemaConstraintsTest {
       for (String column : notNullColumns(table)) {
         tests.add(dynamicTest(table + "." + column, () -> {
           assertTrue(template.columns().containsKey(column), "the template of " + table + " has no value for the column " + column + ", which cannot be null");
-          String message = refusal(fresh(), template.insert(Map.of(column, "NULL")));
+          String message = refusal(fresh(), template.statements(Map.of(column, "NULL")));
           assertTrue(message.contains("NOT NULL constraint failed: " + table + "." + column), message);
         }));
       }
@@ -126,7 +126,7 @@ class SchemaConstraintsTest {
       for (List<String> key : fresh().rows("SELECT \"from\", \"table\", \"to\" FROM pragma_foreign_key_list('" + table + "')")) {
         String column = key.get(0);
         tests.add(dynamicTest(table + "." + column + " -> " + key.get(1) + "." + key.get(2), () -> {
-          String message = refusal(fresh(), Templates.of(table).insert(Map.of(column, "'no-such-row'")));
+          String message = refusal(fresh(), Templates.of(table).statements(Map.of(column, "'no-such-row'")));
           assertTrue(message.contains("FOREIGN KEY constraint failed"), message);
         }));
       }
@@ -163,7 +163,7 @@ class SchemaConstraintsTest {
           Map<String, String> differs = new LinkedHashMap<>();
           for (Map.Entry<String, String> alternate : template.alternates().entrySet()) if (!key.contains(alternate.getKey())) differs.put(alternate.getKey(), alternate.getValue());
           TestStore store = fresh();
-          store.execute(template.insert());
+          store.execute(template.statements());
           String message = refusal(store, template.insert(differs));
           assertTrue(message.contains("UNIQUE constraint failed: "), message);
           for (String column : key) assertTrue(message.contains(table + "." + column), message);
@@ -175,10 +175,10 @@ class SchemaConstraintsTest {
 
   @Test
   void aNumberThatTheDatabaseGivesCannotBeGivenTwice() {
-    for (String table : List.of("signer", "warrant", "identification")) {
+    for (String table : List.of("signer", "warrant")) {
       TestStore store = fresh();
       Template template = Templates.of(table);
-      assertDoesNotThrow(() -> store.execute(template.insert()));
+      assertDoesNotThrow(() -> store.execute(template.statements()));
       String message = refusal(store, "INSERT INTO " + table + " (id, " + String.join(", ", template.columns().keySet()) + ") VALUES ((SELECT max(id) FROM " + table + "), "
           + String.join(", ", template.columns().values()) + ")");
       assertTrue(message.contains("UNIQUE constraint failed: " + table + ".id"), message);
@@ -254,10 +254,10 @@ class SchemaConstraintsTest {
     Set<String> fired = new HashSet<>();
     List<String> wrongRefusals = new ArrayList<>();
     for (Defect defect : CHECK_DEFECTS) {
-      String sql = Templates.of(defect.table()).insert(defect.replaced());
-      SQLException e = assertThrows(SQLException.class, () -> fresh().execute(sql), "the database accepted: " + sql);
+      String[] sql = Templates.of(defect.table()).statements(defect.replaced());
+      SQLException e = assertThrows(SQLException.class, () -> fresh().execute(sql), "the database accepted: " + String.join("; ", sql));
       String expression = SchemaChecks.failedIn(e.getMessage());
-      if (expression == null) wrongRefusals.add(sql + " was refused, but not by a CHECK constraint: " + e.getMessage());
+      if (expression == null) wrongRefusals.add(String.join("; ", sql) + " was refused, but not by a CHECK constraint: " + e.getMessage());
       else fired.add(defect.table() + ": " + expression);
     }
     assertEquals(List.of(), wrongRefusals);
@@ -296,6 +296,11 @@ class SchemaConstraintsTest {
         "INSERT INTO supports_edge (legal_id, fact_id, basis) VALUES ('U1-L2', 'S1-F1', 'PROPOSED')"));
     statementsFor.put("supports_edge_same_paper_update", List.of(
         "UPDATE supports_edge SET fact_id = 'S1-F2' WHERE legal_id = 'U1-L1' AND fact_id = 'U1-F1'"));
+    // a contention has evidentiary support or is specifically so identified, not both: each table refuses the rows of a contention that the other has, on insert and on update
+    statementsFor.put("identification_not_evidenced", List.of("INSERT INTO identification (fact_id) VALUES ('U1-F1')"));
+    statementsFor.put("identification_not_evidenced_update", List.of("UPDATE identification SET fact_id = 'U1-F1' WHERE fact_id = 'U1-F3'"));
+    statementsFor.put("evidence_not_identified", List.of("INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-PF1', NULL)"));
+    statementsFor.put("evidence_not_identified_update", List.of("UPDATE fact_evidence SET fact_id = 'U1-F3' WHERE fact_id = 'U1-F1' AND evidence_id = 'EV-PF1'"));
     // an id names one thing in a paper: each kind refuses the id of each of the other two, on insert and on update
     statementsFor.put("legal_contention_id_unique", List.of(
         "INSERT INTO legal_contention (id, paper_id, seq, kind, heading, text) VALUES ('U1-F1', 'U1', 9, 'CLAIM', NULL, 'x')",
@@ -348,6 +353,8 @@ class SchemaConstraintsTest {
         () -> assertDoesNotThrow(() -> fresh().execute("UPDATE paper SET category = 'PLEADING' WHERE id = 'N1'")),
         () -> assertDoesNotThrow(() -> fresh().execute("UPDATE supports_edge SET fact_id = 'U1-F3' WHERE legal_id = 'U1-L1' AND fact_id = 'U1-F1'")),
         () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO supports_edge (legal_id, fact_id, basis) VALUES ('U1-L2', 'U1-F1', 'PROPOSED')")),
-        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'S1', 9, 'x')")));
+        () -> assertDoesNotThrow(() -> fresh().execute("INSERT INTO factual_contention (id, paper_id, seq, text) VALUES ('U1-L1', 'S1', 9, 'x')")),
+        () -> assertDoesNotThrow(() -> fresh().execute("DELETE FROM fact_evidence WHERE fact_id = 'U1-F1'", "INSERT INTO identification (fact_id) VALUES ('U1-F1')")),
+        () -> assertDoesNotThrow(() -> fresh().execute("DELETE FROM identification WHERE fact_id = 'U1-F3'", "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-PF1', NULL)")));
   }
 }

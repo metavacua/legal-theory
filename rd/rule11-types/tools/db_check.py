@@ -40,15 +40,9 @@ def evidence_text(description, retrieved, sha256):
     return description if not bits else description + " (" + ", ".join(bits) + ")"
 
 
-def sentence(text):
-    """A text as a sentence: white space is one space, there is none at either end, and one final full stop is left out."""
-    said = " ".join(text.split())
-    return said[:-1].rstrip() if said.endswith(".") else said
-
-
-def same_sentence(text, what):
-    """Whether two texts are the same sentence as a whole (not one a part of the other); a text that is only a full stop is the same as none."""
-    return sentence(text) != "" and sentence(text) == sentence(what)
+def capitalised(text):
+    """A text that begins a sentence: its first letter is a capital."""
+    return text[:1].upper() + text[1:]
 
 
 # ---------------------------------------------------------------------------------------------- the document
@@ -124,8 +118,9 @@ class Db:
     def evidence(self, fid):
         return self.q("SELECT e.* FROM fact_evidence fe JOIN evidence e ON e.id = fe.evidence_id WHERE fe.fact_id = ? ORDER BY fe.rowid", fid)
 
-    def identifications(self, fid):
-        return self.q("SELECT * FROM identification WHERE fact_id = ? ORDER BY id", fid)
+    def identification(self, fid):
+        """The one row of the specific identification of a factual contention, or None: a contention has evidentiary support or is identified."""
+        return self.c.execute("SELECT * FROM identification WHERE fact_id = ?", (fid,)).fetchone()
 
     def tables(self):
         return {r[0] for r in self.q("SELECT name FROM sqlite_master WHERE type = 'table'")}
@@ -150,33 +145,25 @@ def expected_legal(db, c):
     return f"{c['seq']}.", heading, sentences
 
 
-def identification_sentences(fid, text, rows):
-    out = []
-    for j, r in enumerate(rows, 1):
-        at = f"{fid}/identification[{j}]"
-        if not same_sentence(text, r["what"]):
-            out.append(("SpecificSentence", [("content", at + "/what", r["what"], None)]))
-        if r["why_likely"] is not None:
-            out.append(("LikelySentence", [("content", at + "/why", r["why_likely"], None)]))
-        if r["plan"] is not None:
-            out.append(("PlanSentence", [("content", at + "/plan", r["plan"], None)]))
-    return out
-
-
 def expected_fact(db, f):
+    """The kind, the number and the sentences of the paragraph of a factual contention: with evidence it is supported; without, it is specifically so identified, and
+    what the row of the identification states is shown, in the rule's order, once. A contention that has both is a violation, and is reported where the paper is checked."""
     fid = f["id"]
     ev = db.evidence(fid)
-    ids = db.identifications(fid)
     sentences = [("StatementSentence", [("content", f"{fid}/text", f["text"], None)])]
     if ev:
         sentences.append(("SupportSentence", [("datum", f"{fid}/support/{e['id']}", evidence_text(e["description"], e["retrieved"], e["sha256"]), e["source"]) for e in ev]))
-        sentences += identification_sentences(fid, f["text"], ids)
         return "SupportedParagraph", f"{f['seq']}.", sentences
-    sentences += identification_sentences(fid, f["text"], ids)
-    refs = {(r["source_ref"], r["source_href"]) for r in ids if r["source_ref"] is not None}
-    if len(refs) == 1:
-        label, href = next(iter(refs))
-        sentences.append(("IdentifiedAtSentence", [("datum", f"{fid}/source", label, href)]))
+    row = db.identification(fid)
+    if row is not None:
+        if row["what"] is not None:
+            sentences.append(("SpecificSentence", [("content", f"{fid}/identification/what", row["what"], None)]))
+        if row["why_likely"] is not None:
+            sentences.append(("LikelySentence", [("content", f"{fid}/identification/why", row["why_likely"], None)]))
+        if row["plan"] is not None:
+            sentences.append(("PlanSentence", [("content", f"{fid}/identification/plan", row["plan"], None)]))
+        if row["source_ref"] is not None:
+            sentences.append(("IdentifiedAtSentence", [("datum", f"{fid}/source", capitalised(row["source_ref"]), row["source_href"])]))
     return "IdentifiedParagraph", f"{f['seq']}.", sentences
 
 
@@ -254,6 +241,9 @@ def check(doc_path, db_path, paper_id, subset, topics=()):
 
     # --- (b)(3)
     facts = {f["id"]: f for f in db.facts()}
+    for fid in facts:
+        if db.evidence(fid) and db.identification(fid) is not None:
+            problems.append(f"{fid} has evidence and is specifically so identified: a contention has evidentiary support or is identified, not both")
     for node_id, want_type in (("b_3_supported", "SupportedParagraph"), ("b_3_identified", "IdentifiedParagraph")):
         seen = [x.get("data-id") for x in doc.paragraphs_in(node_id)]
         order = [f["id"] for f in db.facts() if f["id"] in seen]

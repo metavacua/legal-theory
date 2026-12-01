@@ -20,7 +20,6 @@ import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
-import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.regime.Ccp1287;
@@ -115,7 +114,7 @@ class UnsignedPaperTest {
   }
 
   private static FactualContention fact(String id, int number) {
-    return Samples.fact(id, number, "Factual contention " + id + " (a placeholder).", new Anticipated(List.of(Identification.of(Samples.s("what " + id))), Optional.empty()));
+    return Samples.fact(id, number, "Factual contention " + id + " (a placeholder).", new Anticipated(Optional.of(Samples.s("what " + id)), Optional.empty(), Optional.empty(), Optional.empty()));
   }
 
   /**
@@ -208,7 +207,7 @@ class UnsignedPaperTest {
     Body base = paperWithLinks().body();
     Statement account = Samples.s("The signer read the record before presenting this paper (a placeholder).");
     FactualContention onTopics = new FactualContention(new FactId("F5"), 5, Samples.s("A fact with topics (a placeholder)."),
-        new Anticipated(List.of(Identification.of(Samples.s("what F5"))), Optional.empty()), Set.of("record", "testing"));
+        new Anticipated(Optional.of(Samples.s("what F5")), Optional.empty(), Optional.empty(), Optional.empty()), Set.of("record", "testing"));
     List<FactualContention> facts = new java.util.ArrayList<>(base.facts());
     facts.add(onTopics);
     UnsignedPaper<Frcp11> original = Samples.pleading(new Body(base.purpose(), base.legal(), facts, base.denials(), base.links(), base.verification(), Optional.of(account)));

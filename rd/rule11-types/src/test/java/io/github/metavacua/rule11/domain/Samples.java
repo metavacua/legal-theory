@@ -74,7 +74,7 @@ public final class Samples {
   }
 
   public static Evidenced evidenced(EvidenceItem... items) {
-    return Evidenced.by(java.util.Arrays.stream(items).map(EvidenceLink::of).toList());
+    return new Evidenced(java.util.Arrays.stream(items).map(EvidenceLink::of).toList());
   }
 
   public static LegalContention legal(String id, int number, String text, Warrant... warrants) {

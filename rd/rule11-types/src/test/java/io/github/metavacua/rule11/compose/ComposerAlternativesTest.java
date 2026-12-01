@@ -309,43 +309,38 @@ class ComposerAlternativesTest {
   }
 
   @Test
-  void anIdentificationThatIsTheContentionsOwnSentenceIsNotSaidAgainAndAPartOfItIsAndWhatTheSignerDoesNotStateIsNotSaid() {
-    var paragraphs = composer.compose(TestPapers.evidencedFactsWhoseFurtherIdentificationIsTheContentionsOwnSentence()).representations().factual().supported().orElseThrow().paragraphs();
-    SupportedParagraph noGroup = paragraphs.getFirst();
-    assertEquals(List.of("The transcript exists.", "Evidentiary support: a transcript (a placeholder)."), texts(noGroup));
-    assertEquals(List.of(), noGroup.identifications(), "an identification of which nothing is left to say is not a group, though the final full stop of the sentence is not its own");
-    SupportedParagraph detailsOnly = paragraphs.get(1);
-    assertEquals(List.of("The log exists", "Evidentiary support: a log (a placeholder).",
-        "Will likely have evidentiary support: the log was kept.", "Further investigation or discovery: a subpoena is served."), texts(detailsOnly));
-    assertEquals(1, detailsOnly.identifications().size());
-    assertEquals(Optional.empty(), detailsOnly.identifications().get(0).specific(), "the sentence of the contention is not repeated, though its final full stop differs");
-    SupportedParagraph aPart = paragraphs.get(2);
-    assertEquals(List.of("The record says that the minutes exist.", "Evidentiary support: the minutes (a placeholder).", "Specifically so identified: that the minutes exist."), texts(aPart));
-    assertEquals(1, aPart.identifications().size(), "what is only a part of the contention's text is not its sentence, and is said");
+  void aSpecificIdentificationIsTheContentionsOwnSentenceAndWhatTheSignerStatesBeyondItIsShownOnceInTheRulesOrder() {
+    var nothing = composer.compose(TestPapers.identificationsThatStateNothingOrOnlyWhatIsIdentified()).representations().factual().identified().orElseThrow().paragraphs();
+    var more = composer.compose(TestPapers.identificationsThatStateWhyAndHowOrEverything()).representations().factual().identified().orElseThrow().paragraphs();
+    IdentifiedParagraph p = nothing.getFirst();
+    assertEquals(List.of("The record is expected to say that the memo exists."), texts(p), "the contention's own sentence identifies it, and nothing more is stated: nothing is said twice");
+    assertEquals(List.of("The log is expected to exist.", "Specifically so identified: the log."), texts(nothing.get(1)));
+    assertEquals(List.of("The minutes are expected to say that the vote was taken.", "Will likely have evidentiary support: the minutes were kept.",
+        "Further investigation or discovery: a subpoena is served."), texts(more.get(0)));
+    assertEquals(List.of("The report is expected to be written.", "Specifically so identified: the report.", "Will likely have evidentiary support: an expert is retained.",
+        "Further investigation or discovery: a report is requested.", "Position 6."), texts(more.get(1)));
+    assertTrue(p.specific().isEmpty() && p.likely().isEmpty() && p.plan().isEmpty() && p.source().isEmpty());
+    assertTrue(nothing.get(1).specific().isPresent() && nothing.get(1).likely().isEmpty() && nothing.get(1).plan().isEmpty());
+    assertTrue(more.get(0).specific().isEmpty() && more.get(0).likely().isPresent() && more.get(0).plan().isPresent());
   }
 
   @Test
-  void anIdentificationWhoseDetailsAreNotStatedHasNoLikelySentenceAndNoPlanSentence() {
-    IdentifiedParagraph p = composer.compose(TestPapers.identificationsWhoseDetailsAreNotStated()).representations().factual().identified().orElseThrow().paragraphs().getFirst();
-    assertEquals(List.of("The record is expected to say that the memo exists.",
-        "Specifically so identified: the report.",
-        "Specifically so identified: the log.", "Will likely have evidentiary support: it was kept.",
-        "Specifically so identified: the minutes.", "Further investigation or discovery: a subpoena is served."), texts(p));
-    assertEquals(3, p.identifications().size(), "the identification that is the contention's own sentence, with nothing else stated, makes no group");
-    assertTrue(p.identifications().get(0).likely().isEmpty() && p.identifications().get(0).plan().isEmpty());
-    assertTrue(p.identifications().get(1).likely().isPresent() && p.identifications().get(1).plan().isEmpty());
-    assertTrue(p.identifications().get(2).likely().isEmpty() && p.identifications().get(2).plan().isPresent());
+  void anEvidencedContentionIsItsOwnSentenceAndItsSupportAndStatesNoIdentification() {
+    for (SupportedParagraph p : composer.compose(TestPapers.onlySupportedFacts()).representations().factual().supported().orElseThrow().paragraphs()) {
+      assertEquals(2, p.sentences().size(), "the contention and the support: the rule's two alternatives are exclusive");
+    }
   }
 
   @Test
-  void theSourceOfAnIdentificationIsASentenceThatLinksIfTheSourceHasAFileAndThereIsNoneIfThereIsNoSource() {
+  void theSourceOfAnIdentificationIsASentenceOfItsOwnThatLinksIfTheSourceHasAFileHasNoLabelAndBeginsWithACapitalAndThereIsNoneIfThereIsNoSource() {
     var paragraphs = composer.compose(TestPapers.sourcesOfIdentifications()).representations().factual().identified().orElseThrow().paragraphs();
     IdentifiedParagraph first = paragraphs.getFirst();
     IdentifiedParagraph second = paragraphs.get(1);
-    assertEquals("Specifically so identified: position 6.", first.source().orElseThrow().text());
+    assertEquals("Position 6.", first.source().orElseThrow().text());
     assertEquals(Optional.of("evidence/position-6.md"), first.source().orElseThrow().source().link());
-    assertEquals("Specifically so identified: position 7.", second.source().orElseThrow().text());
+    assertEquals("Position 7.", second.source().orElseThrow().text());
     assertEquals(Optional.empty(), second.source().orElseThrow().source().link());
+    assertEquals(new io.github.metavacua.rule11.document.Origin("F1", "source"), first.source().orElseThrow().source().origin());
     var noSource = composer.compose(TestPapers.onlyAnticipatedFacts()).representations().factual().identified().orElseThrow().paragraphs().getFirst();
     assertEquals(Optional.empty(), noSource.source());
     assertEquals(List.of("The expected fact is a placeholder.", "Specifically so identified: the log."), texts(noSource));

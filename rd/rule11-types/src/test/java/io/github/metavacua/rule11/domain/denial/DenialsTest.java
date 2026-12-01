@@ -11,7 +11,6 @@ import org.junit.jupiter.api.Test;
 
 import io.github.metavacua.rule11.domain.Samples;
 import io.github.metavacua.rule11.domain.factual.EvidenceLink;
-import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.shared.Statement;
 
 /**

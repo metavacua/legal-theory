@@ -78,8 +78,22 @@ class CorruptDatabaseTest {
   @Test
   void aReferenceToARowThatIsNotThereIsRefusedNotSkipped() throws SQLException {
     TestStore store = base.copyIn(shared);
-    withoutConstraints(store, "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-NOPE', NULL)");
+    withoutConstraints(store, "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F1', 'EV-NOPE', NULL)");
     assertTrue(refusedLoading(store, "U1").getMessage().contains("the evidence 'EV-NOPE', which the store does not have"));
+  }
+
+  @Test
+  void aContentionThatHasEvidenceAndIsSpecificallySoIdentifiedIsRefusedWhereTheTriggersThatRefuseItAreGone() throws SQLException {
+    TestStore evidenceFirst = base.copyIn(shared);
+    withoutConstraints(evidenceFirst, "DROP TRIGGER identification_not_evidenced", "INSERT INTO identification (fact_id) VALUES ('U1-F1')");
+    String message = refusedLoading(evidenceFirst, "U1").getMessage();
+    assertTrue(message.startsWith("paper U1: factual contention U1-F1: "), message);
+    assertTrue(message.contains("has evidentiary support or is identified, not both"), message);
+
+    TestStore identifiedFirst = base.copyIn(shared);
+    withoutConstraints(identifiedFirst, "DROP TRIGGER evidence_not_identified", "INSERT INTO fact_evidence (fact_id, evidence_id, derivation) VALUES ('U1-F3', 'EV-PF1', NULL)");
+    message = refusedLoading(identifiedFirst, "U1").getMessage();
+    assertTrue(message.startsWith("paper U1: factual contention U1-F3: ") && message.contains("has evidentiary support or is identified, not both"), message);
   }
 
   @Test

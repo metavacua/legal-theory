@@ -28,7 +28,6 @@ import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
-import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
 import io.github.metavacua.rule11.domain.legal.Authority;
@@ -254,7 +253,7 @@ class SqlitePaperRepositoryTest {
     EvidenceItem changed = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("the same id, another description"),
         PersistenceFixtures.PAGE.source(), Optional.empty(), PersistenceFixtures.PAGE.retrieved(), PersistenceFixtures.PAGE.digest(), false);
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
-    FactualContention fact = new FactualContention(new FactId("PG-F1"), 1, s("A fact."), Evidenced.by(List.of(EvidenceLink.of(changed))));
+    FactualContention fact = new FactualContention(new FactId("PG-F1"), 1, s("A fact."), new Evidenced(List.of(EvidenceLink.of(changed))));
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), small.header().retitled(new PaperId("PG"), s("A paper")),
         new Body(small.body().purpose(), List.of(), List.of(fact), new Denials.None(), List.of(), small.body().verification()));
 
@@ -419,8 +418,8 @@ class SqlitePaperRepositoryTest {
   @Test
   void twoDifferentItemsOfEvidenceWithOneIdInOnePaperAreRefused() throws SQLException {
     EvidenceItem other = new EvidenceItem(PersistenceFixtures.PAGE.id(), EvidenceKind.WEB_PAGE, s("another"), "https://example.invalid/other", Optional.empty(), Optional.empty(), Optional.empty(), false);
-    FactualContention a = new FactualContention(new FactId("UA-F1"), 1, s("A."), Evidenced.by(List.of(EvidenceLink.of(PersistenceFixtures.PAGE))));
-    FactualContention b = new FactualContention(new FactId("UA-F2"), 2, s("B."), Evidenced.by(List.of(EvidenceLink.of(other))));
+    FactualContention a = new FactualContention(new FactId("UA-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLink.of(PersistenceFixtures.PAGE))));
+    FactualContention b = new FactualContention(new FactId("UA-F2"), 2, s("B."), new Evidenced(List.of(EvidenceLink.of(other))));
     assertUnstorable(withBody("UA", bodyWith(List.of(), List.of(a, b), List.of())), "EV-PF1");
   }
 
@@ -445,7 +444,7 @@ class SqlitePaperRepositoryTest {
   @Test
   void theSameEvidenceTwiceInOneContentionIsRefused() throws SQLException {
     FactualContention twice = new FactualContention(new FactId("UD-F1"), 1, s("A."),
-        Evidenced.by(List.of(EvidenceLink.of(PersistenceFixtures.PAGE), new EvidenceLink(PersistenceFixtures.PAGE, Optional.of(s("by another query"))))));
+        new Evidenced(List.of(EvidenceLink.of(PersistenceFixtures.PAGE), new EvidenceLink(PersistenceFixtures.PAGE, Optional.of(s("by another query"))))));
     assertUnstorable(withBody("UD", bodyWith(List.of(), List.of(twice), List.of())), "twice");
   }
 
@@ -461,16 +460,16 @@ class SqlitePaperRepositoryTest {
   @Test
   void whateverTheSignerWritesIsStoredAndNoTextIsASentinelForADetailThatIsAbsent() throws SQLException {
     // no text stands for "not stated": the words that the store once used for it are an ordinary statement, and a detail that is absent is NULL
-    Identification words = new Identification(s("a thing"), Optional.of(s("not stated in the source")), Optional.of(s("not stated in the source")));
-    Identification absent = Identification.of(s("another thing"));
-    FactualContention fact = new FactualContention(new FactId("UF-F1"), 1, s("A."),
-        new io.github.metavacua.rule11.domain.factual.Anticipated(List.of(words, absent), Optional.empty()));
-    UnsignedPaper<Frcp11> paper = withBody("UF", bodyWith(List.of(), List.of(fact), List.of()));
+    var words = new io.github.metavacua.rule11.domain.factual.Anticipated(Optional.of(s("a thing")), Optional.of(s("not stated in the source")), Optional.of(s("not stated in the source")), Optional.empty());
+    var absent = new io.github.metavacua.rule11.domain.factual.Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty());
+    FactualContention first = new FactualContention(new FactId("UF-F1"), 1, s("A."), words);
+    FactualContention second = new FactualContention(new FactId("UF-F2"), 2, s("B."), absent);
+    UnsignedPaper<Frcp11> paper = withBody("UF", bodyWith(List.of(), List.of(first, second), List.of()));
     TestStore store = TestStore.in(dir);
     store.repository().save(paper);
     assertEquals(paper, store.repository().find(paper.id()).orElseThrow());
-    assertEquals(List.of(List.of("a thing", "not stated in the source", "not stated in the source"), List.of("another thing", "NULL", "NULL")),
-        store.rows("SELECT what, coalesce(why_likely, 'NULL'), coalesce(plan, 'NULL') FROM identification ORDER BY id"));
+    assertEquals(List.of(List.of("a thing", "not stated in the source", "not stated in the source"), List.of("NULL", "NULL", "NULL")),
+        store.rows("SELECT coalesce(what, 'NULL'), coalesce(why_likely, 'NULL'), coalesce(plan, 'NULL') FROM identification ORDER BY rowid"));
   }
 
   @Test
@@ -480,12 +479,12 @@ class SqlitePaperRepositoryTest {
     store.repository().save(PersistenceFixtures.unsigned("EA"));
     assertEquals(List.of("NULL"), store.rows("SELECT coalesce(denials_statement, 'NULL') FROM paper WHERE id = 'FX0'").stream().map(r -> r.get(0)).toList());
     for (String column : List.of("paper.denials_statement", "evidence.locator", "legal_contention.heading", "fact_evidence.derivation", "denial_evidence.derivation",
-        "identification.why_likely", "identification.plan", "identification.source_ref", "identification.source_href")) {
+        "identification.what", "identification.why_likely", "identification.plan", "identification.source_ref", "identification.source_href")) {
       String[] at = column.split("\\.");
       assertEquals(0, store.count("SELECT count(*) FROM " + at[0] + " WHERE " + at[1] + " = ''"), at[0] + " holds the empty string for " + at[1]);
     }
-    assertEquals(1, store.count("SELECT count(*) FROM identification WHERE source_ref IS NULL AND source_href IS NULL AND why_likely IS NULL AND plan IS NULL"),
-        "the one identification that states only what it identifies, and has no source");
+    assertEquals(1, store.count("SELECT count(*) FROM identification WHERE what IS NULL AND source_ref IS NULL AND source_href IS NULL AND why_likely IS NULL AND plan IS NULL"),
+        "the one identification that states nothing beyond the contention's own sentence, and has no source");
   }
 
   @Test
@@ -551,7 +550,7 @@ class SqlitePaperRepositoryTest {
 
   @Test
   void aTopicWithQuotesAndSqlInItIsKeptAsItIs() throws SQLException {
-    FactualContention fact = new FactualContention(new FactId("TD-F1"), 1, s("A."), Evidenced.by(List.of(EvidenceLink.of(PersistenceFixtures.PAGE))),
+    FactualContention fact = new FactualContention(new FactId("TD-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLink.of(PersistenceFixtures.PAGE))),
         Set.of("it's", "x') OR ('1' = '1", "\u65E5\u672C\u8A9E; DROP TABLE paper; --"));
     UnsignedPaper<Frcp11> paper = withBody("TD", bodyWith(List.of(), List.of(fact), List.of()));
     TestStore store = TestStore.in(dir);
@@ -596,7 +595,7 @@ class SqlitePaperRepositoryTest {
     UnsignedPaper<Frcp11> small = Fixtures.smallest();
     EvidenceItem oldest = new EvidenceItem(new EvidenceId("EV-DA"), EvidenceKind.WEB_PAGE, s("an item"), "https://example.invalid/da", Optional.empty(),
         Optional.of(LocalDate.of(0, 1, 1)), Optional.empty(), false);
-    FactualContention fact = new FactualContention(new FactId("DA-F1"), 1, s("A."), Evidenced.by(List.of(EvidenceLink.of(oldest))));
+    FactualContention fact = new FactualContention(new FactId("DA-F1"), 1, s("A."), new Evidenced(List.of(EvidenceLink.of(oldest))));
     Header header = new Header(new PaperId("DA"), small.header().category(), small.header().title(), small.header().court(), small.header().matter(),
         small.header().proponent(), LocalDate.of(9999, 12, 31));
     UnsignedPaper<Frcp11> paper = UnsignedPaper.draft(new Frcp11(), header,
@@ -621,7 +620,7 @@ class SqlitePaperRepositoryTest {
     // the same refusal when the paper has already been written part of the way: the writer refuses before the database is touched
     TestStore store = TestStore.in(dir);
     FactualContention twice = new FactualContention(new FactId("UI-F1"), 1, s("A."),
-        Evidenced.by(List.of(EvidenceLink.of(PersistenceFixtures.PAGE), EvidenceLink.of(PersistenceFixtures.PAGE))));
+        new Evidenced(List.of(EvidenceLink.of(PersistenceFixtures.PAGE), EvidenceLink.of(PersistenceFixtures.PAGE))));
     assertThrows(UnstorablePaperException.class, () -> store.repository().save(withBody("UI", bodyWith(List.of(), List.of(twice), List.of()))));
     assertEquals(0, rowsInAllTables(store));
   }

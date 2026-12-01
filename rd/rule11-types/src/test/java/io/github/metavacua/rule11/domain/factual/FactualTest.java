@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.DynamicTest.dynamicTest;
 
+import java.util.Arrays;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
@@ -29,7 +30,7 @@ class FactualTest {
   private static final EvidenceItem ITEM = Samples.evidence("EV1", "an item of evidence (a placeholder)");
 
   private static FactualContention contention(int number) {
-    return new FactualContention(new FactId("F1"), number, Statement.of("A fact (a placeholder)."), Evidenced.by(List.of(EvidenceLink.of(ITEM))));
+    return new FactualContention(new FactId("F1"), number, Statement.of("A fact (a placeholder)."), new Evidenced(List.of(EvidenceLink.of(ITEM))));
   }
 
   @TestFactory
@@ -66,45 +67,49 @@ class FactualTest {
   @Test
   void supportIsEvidencedOrAnticipatedAndThereIsNoThird() {
     assertEquals(Set.of(Evidenced.class, Anticipated.class), Set.of(FactSupport.class.getPermittedSubclasses()));
-    FactSupport evidenced = Evidenced.by(List.of(EvidenceLink.of(ITEM)));
-    FactSupport anticipated = new Anticipated(List.of(Identification.of(Statement.of("the report"))), Optional.empty());
+    FactSupport evidenced = new Evidenced(List.of(EvidenceLink.of(ITEM)));
+    FactSupport anticipated = new Anticipated(Optional.of(Statement.of("the report")), Optional.empty(), Optional.empty(), Optional.empty());
     List<String> kinds = Stream.of(evidenced, anticipated).map(s -> switch (s) {
       case Evidenced e -> "evidenced by " + e.evidence().size();
-      case Anticipated a -> "anticipated, identified " + a.identifications().size();
+      case Anticipated a -> "anticipated, identifying " + a.what().map(Statement::text).orElse("nothing more");
     }).toList();
-    assertEquals(List.of("evidenced by 1", "anticipated, identified 1"), kinds);
+    assertEquals(List.of("evidenced by 1", "anticipated, identifying the report"), kinds);
   }
 
   @Test
-  void evidencedByHasNoFurtherIdentificationAndTheConstructorMayAddSome() {
+  void anEvidencedContentionHoldsItsEvidenceAndNothingElseBecauseTheRulesTwoAlternativesAreExclusive() {
+    assertEquals(List.of("evidence"), Arrays.stream(Evidenced.class.getRecordComponents()).map(c -> c.getName()).toList());
     List<EvidenceLink> links = List.of(EvidenceLink.of(ITEM));
-    assertEquals(List.of(), Evidenced.by(links).furtherIdentified());
-    Identification more = Identification.of(Statement.of("more"));
-    assertEquals(List.of(more), new Evidenced(links, List.of(more)).furtherIdentified());
-    assertThrows(NullPointerException.class, () -> new Evidenced(null, List.of()));
+    assertEquals(links, new Evidenced(links).evidence());
+    assertThrows(NullPointerException.class, () -> new Evidenced(null));
+    assertThrows(IllegalArgumentException.class, () -> new Evidenced(List.of()));
   }
 
   @Test
-  void anIdentificationStatesWhatIsIdentifiedAndMayStateWhyAndHow() {
-    Identification bare = Identification.of(Statement.of("the log"));
-    assertEquals(Statement.of("the log"), bare.what());
-    assertEquals(Optional.empty(), bare.whyLikely());
-    assertEquals(Optional.empty(), bare.plan());
-    Identification full = new Identification(Statement.of("the log"), Optional.of(Statement.of("it was kept")), Optional.of(Statement.of("a subpoena")));
-    List<String> stated = Stream.of(full.whyLikely(), full.plan(), bare.plan()).map(d -> d.map(Statement::text).orElse("not stated")).toList();
-    assertEquals(List.of("it was kept", "a subpoena", "not stated"), stated);
+  void anAnticipatedContentionIsTheSpecificIdentificationItselfAndEverythingItStatesBeyondTheContentionsOwnSentenceIsOptional() {
+    Anticipated nothingMore = new Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty());
+    assertEquals(Optional.empty(), nothingMore.what());
+    assertEquals(Optional.empty(), nothingMore.whyLikely());
+    assertEquals(Optional.empty(), nothingMore.plan());
+    assertEquals(Optional.empty(), nothingMore.source());
+    Anticipated full = new Anticipated(Optional.of(Statement.of("the log")), Optional.of(Statement.of("it was kept")), Optional.of(Statement.of("a subpoena")), Optional.empty());
+    List<String> stated = Stream.of(full.what(), full.whyLikely(), full.plan(), nothingMore.plan()).map(d -> d.map(Statement::text).orElse("not stated")).toList();
+    assertEquals(List.of("the log", "it was kept", "a subpoena", "not stated"), stated);
+    assertEquals(List.of("what", "whyLikely", "plan", "source"), Arrays.stream(Anticipated.class.getRecordComponents()).map(c -> c.getName()).toList());
   }
 
   @Test
-  void anAnticipatedContentionNeedsAtLeastOneIdentificationAndMayNameWhereItIsMade() {
-    Identification id = Identification.of(Statement.of("the report"));
+  void anAnticipatedContentionMayNameWhereTheIdentificationIsMade() {
     SourceRef source = new SourceRef("position 6", Optional.of("evidence/position-6.md"));
-    Anticipated anticipated = new Anticipated(List.of(id, Identification.of(Statement.of("the log"))), Optional.of(source));
-    assertEquals(2, anticipated.identifications().size());
+    Anticipated anticipated = new Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.of(source));
     assertEquals(Optional.of(source), anticipated.source());
     assertEquals("position 6", source.label());
     assertEquals(Optional.of("evidence/position-6.md"), source.href());
-    assertThrows(NullPointerException.class, () -> new Anticipated(null, Optional.empty()));
+    for (int i = 0; i < 4; i++) {
+      Optional<Statement> none = Optional.empty();
+      int hole = i;
+      assertThrows(NullPointerException.class, () -> new Anticipated(hole == 0 ? null : none, hole == 1 ? null : none, hole == 2 ? null : none, hole == 3 ? null : Optional.empty()), "component " + i);
+    }
     assertThrows(IllegalArgumentException.class, () -> new SourceRef("", Optional.empty()));
     // a link that is there says something: blank text is not a link, and not the absence of one either
     for (String blank : List.of("", " ", " \t\n")) assertThrows(IllegalArgumentException.class, () -> new SourceRef("a label", Optional.of(blank)), "link '" + blank + "'");

@@ -157,7 +157,7 @@ class SentencesTest {
     assertEquals("Specifically so identified: the report.", new SpecificSentence(content("the report")).text());
     assertEquals("Will likely have evidentiary support: an expert was retained.", new LikelySentence(content("an expert was retained")).text());
     assertEquals("Further investigation or discovery: a report is requested.", new PlanSentence(content("a report is requested.")).text());
-    assertEquals("Specifically so identified: position 6.", new IdentifiedAtSentence(datum("position 6")).text());
+    assertEquals("Position 6.", new IdentifiedAtSentence(datum("Position 6")).text(), "the place where the identification is made has no label: it is not what is identified");
   }
 
   // ------------------------------------------------------------------------------------------------ (b)(4)

@@ -217,17 +217,12 @@ for n in range(1, 12):
                 derivation = "\n".join(TARGET_DB_NOT_STATED + b for b in blocks)
             con.execute("INSERT INTO fact_evidence VALUES (?, ?, ?)", (eid, ev, derivation))
     else:
+        # The contention is specifically so identified by its own sentence ("... are specifically identified as likely to have evidentiary support ..."), which is
+        # what the paper shows: the one row keeps where the author says the identification is made (the words after 'Source:'), and says nothing that the author did not write.
         srcref = (tail[len("Source:"):].strip().rstrip(".") if tail.startswith("Source:") else "") or None
         srchref = next((r.get("href") for r in par.xpath(".//a:ref", namespaces=NS) if srcref and flat(r) in srcref), None)
-        if eid == "rule11b3_para_9":
-            body = text.split(": ", 1)[1].rstrip(".")
-            items = [re.sub(r"^and ", "", x.strip()) for x in body.split("; ")]
-            assert len(items) == 5, items
-            for it in items:
-                con.execute("INSERT INTO identification (fact_id, what, source_ref, source_href) VALUES (?, ?, ?, ?)", (eid, it, srcref, srchref))
-        else:
-            what = text.split(" is specifically identified")[0]
-            con.execute("INSERT INTO identification (fact_id, what, source_ref, source_href) VALUES (?, ?, ?, ?)", (eid, what, srcref, srchref))
+        assert "specifically identified as likely to have evidentiary support" in text, f"{eid}: the contention does not say that it is specifically identified"
+        con.execute("INSERT INTO identification (fact_id, source_ref, source_href) VALUES (?, ?, ?)", (eid, srcref, srchref))
 
 # edges: shared sources (mechanical) and proposals (flagged)
 def targets(par):

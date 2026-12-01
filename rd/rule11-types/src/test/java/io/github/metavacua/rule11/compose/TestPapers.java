@@ -18,7 +18,6 @@ import io.github.metavacua.rule11.domain.factual.EvidenceItem;
 import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
-import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
@@ -32,8 +31,8 @@ import io.github.metavacua.rule11.support.Fixtures;
 
 /**
  * Small papers, each built to put one alternative of the model, or one edge, through the composer. The shared fixtures have one paper with every kind
- * of node; these have the cases that the fixtures lack: an evidenced fact whose further identification is its own sentence, identifications
- * whose details the signer does not state, denials of one kind only, contentions out of order, items of evidence with and without a date and a digest.
+ * of node; these have the cases that the fixtures lack: identifications that state nothing beyond the contention's own sentence, identifications
+ * whose details the signer states or does not state, denials of one kind only, contentions out of order, items of evidence with and without a date and a digest.
  */
 public final class TestPapers {
 
@@ -59,7 +58,7 @@ public final class TestPapers {
   /** One anticipated fact with no source: only the second subsection of (b)(3), and no sentence for where the identification is made. */
   public static UnsignedPaper<Frcp11> onlyAnticipatedFacts() {
     return Samples.pleading(Samples.bodyOfFacts(
-        Samples.fact("F1", 1, "The expected fact is a placeholder.", new Anticipated(List.of(Identification.of(s("the log"))), Optional.empty()))));
+        Samples.fact("F1", 1, "The expected fact is a placeholder.", new Anticipated(Optional.of(s("the log")), NOT_STATED, NOT_STATED, Optional.empty()))));
   }
 
   /** The paper says that it denies no factual contention. */
@@ -94,41 +93,31 @@ public final class TestPapers {
     return Samples.pleading(Samples.body(
         List.of(Samples.legal("L2", 2, "The second legal contention is a placeholder.", law), Samples.legal("L1", 1, "The first legal contention is a placeholder.", law)),
         List.of(Samples.fact("F3", 3, "The third fact is a placeholder.", evidencedBy("EV3")),
-            Samples.fact("F1", 1, "The first fact is a placeholder.", new Anticipated(List.of(Identification.of(s("a record (a placeholder)"))), Optional.empty())),
+            Samples.fact("F1", 1, "The first fact is a placeholder.", new Anticipated(Optional.of(s("a record (a placeholder)")), NOT_STATED, NOT_STATED, Optional.empty())),
             Samples.fact("F2", 2, "The second fact is a placeholder.", evidencedBy("EV2"))),
         new Denials.None(), List.of(), new io.github.metavacua.rule11.domain.signature.NotRequired()));
   }
 
   /**
-   * F1 is evidenced, and what it identifies further is its own sentence (but for the final full stop): nothing of the identification is said again, so no
-   * sentence for it. F2 is evidenced, what it identifies is its own sentence (but for the final full stop, which this time the text lacks), and the signer states
-   * why it is likely and how it will be pursued: only those two sentences, and not "what". F3 is evidenced, and what it identifies is a part of its text, which
-   * is not its sentence: it is said.
+   * Two anticipated facts: the first states nothing beyond its own sentence (the paper has its sentence, and no sentence about the identification, which the
+   * contention's own sentence makes); the second states what is identified, and nothing else.
    */
-  public static UnsignedPaper<Frcp11> evidencedFactsWhoseFurtherIdentificationIsTheContentionsOwnSentence() {
-    FactualContention f1 = Samples.fact("F1", 1, "The transcript exists.",
-        new Evidenced(List.of(EvidenceLink.of(item("EV1", "a transcript (a placeholder)"))),
-            List.of(new Identification(s("The transcript exists"), NOT_STATED, NOT_STATED))));
-    FactualContention f2 = Samples.fact("F2", 2, "The log exists",
-        new Evidenced(List.of(EvidenceLink.of(item("EV2", "a log (a placeholder)"))),
-            List.of(new Identification(s("The log exists."), stated("the log was kept"), stated("a subpoena is served")))));
-    FactualContention f3 = Samples.fact("F3", 3, "The record says that the minutes exist.",
-        new Evidenced(List.of(EvidenceLink.of(item("EV3", "the minutes (a placeholder)"))),
-            List.of(new Identification(s("that the minutes exist"), NOT_STATED, NOT_STATED))));
-    return Samples.pleading(Samples.bodyOfFacts(f1, f2, f3));
+  public static UnsignedPaper<Frcp11> identificationsThatStateNothingOrOnlyWhatIsIdentified() {
+    FactualContention f1 = Samples.fact("F1", 1, "The record is expected to say that the memo exists.", new Anticipated(NOT_STATED, NOT_STATED, NOT_STATED, Optional.empty()));
+    FactualContention f2 = Samples.fact("F2", 2, "The log is expected to exist.", new Anticipated(stated("the log"), NOT_STATED, NOT_STATED, Optional.empty()));
+    return Samples.pleading(Samples.bodyOfFacts(f1, f2));
   }
 
   /**
-   * One anticipated fact with four identifications, in this order: only what is stated (no why, no plan); what and why; what is the fact's own sentence, with
-   * nothing else stated (no group at all); what and the plan, and not why.
+   * Two anticipated facts: the first states why support is likely and how it will be pursued, and not what; the second states everything, and where the
+   * identification is made. A sentence is shown for what the signer states, in the rule's order, and once.
    */
-  public static UnsignedPaper<Frcp11> identificationsWhoseDetailsAreNotStated() {
-    FactualContention f1 = Samples.fact("F1", 1, "The record is expected to say that the memo exists.", new Anticipated(List.of(
-        new Identification(s("the report"), NOT_STATED, NOT_STATED),
-        new Identification(s("the log"), stated("it was kept"), NOT_STATED),
-        new Identification(s("The record is expected to say that the memo exists"), NOT_STATED, NOT_STATED),
-        new Identification(s("the minutes"), NOT_STATED, stated("a subpoena is served"))), Optional.empty()));
-    return Samples.pleading(Samples.bodyOfFacts(f1));
+  public static UnsignedPaper<Frcp11> identificationsThatStateWhyAndHowOrEverything() {
+    FactualContention f1 = Samples.fact("F1", 1, "The minutes are expected to say that the vote was taken.",
+        new Anticipated(NOT_STATED, stated("the minutes were kept"), stated("a subpoena is served"), Optional.empty()));
+    FactualContention f2 = Samples.fact("F2", 2, "The report is expected to be written.",
+        new Anticipated(stated("the report"), stated("an expert is retained"), stated("a report is requested"), Optional.of(new SourceRef("position 6", Optional.of("evidence/position-6.md")))));
+    return Samples.pleading(Samples.bodyOfFacts(f1, f2));
   }
 
   /** One item of evidence in each form: with only a description; with a date that the description lacks; with a date that it has; with a digest; with both. */
@@ -158,11 +147,11 @@ public final class TestPapers {
     return Samples.pleading(Samples.bodyOfLegal(extend, modify, reverse, establish));
   }
 
-  /** One anticipated fact with a source that links, and one with a source that does not. */
+  /** Two anticipated facts that state nothing beyond their own sentences but where the identification is made: one with a source that links, and one with a source that does not. */
   public static UnsignedPaper<Frcp11> sourcesOfIdentifications() {
     return Samples.pleading(Samples.bodyOfFacts(
-        Samples.fact("F1", 1, "The first expected fact is a placeholder.", new Anticipated(List.of(Identification.of(s("a first record"))), Optional.of(new SourceRef("position 6", Optional.of("evidence/position-6.md"))))),
-        Samples.fact("F2", 2, "The second expected fact is a placeholder.", new Anticipated(List.of(Identification.of(s("a second record"))), Optional.of(new SourceRef("position 7", Optional.empty()))))));
+        Samples.fact("F1", 1, "The first expected fact is a placeholder.", new Anticipated(NOT_STATED, NOT_STATED, NOT_STATED, Optional.of(new SourceRef("position 6", Optional.of("evidence/position-6.md"))))),
+        Samples.fact("F2", 2, "The second expected fact is a placeholder.", new Anticipated(NOT_STATED, NOT_STATED, NOT_STATED, Optional.of(new SourceRef("position 7", Optional.empty()))))));
   }
 
   /** Every paper above, and the fixtures, by name, in a fixed order. */
@@ -178,8 +167,8 @@ public final class TestPapers {
     all.put("denials on belief only", denialsOnBeliefOnly());
     all.put("denials on both, belief evidence belief", denialsOnBothInTheOrderBeliefEvidenceBelief());
     all.put("contentions listed out of order", contentionsListedOutOfOrder());
-    all.put("evidenced facts whose further identification is the contention's own sentence", evidencedFactsWhoseFurtherIdentificationIsTheContentionsOwnSentence());
-    all.put("identifications whose details are not stated", identificationsWhoseDetailsAreNotStated());
+    all.put("identifications that state nothing, or only what", identificationsThatStateNothingOrOnlyWhatIsIdentified());
+    all.put("identifications that state why and how, or everything", identificationsThatStateWhyAndHowOrEverything());
     all.put("evidence in every form", evidenceInEveryForm());
     all.put("warrants in every mode", warrantsInEveryMode());
     all.put("sources of identifications", sourcesOfIdentifications());

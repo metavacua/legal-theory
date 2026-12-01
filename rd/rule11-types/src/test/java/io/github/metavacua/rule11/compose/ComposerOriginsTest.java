@@ -170,14 +170,11 @@ class ComposerOriginsTest {
     expected.put("RC-L1/warrant[2]/anchors/RC-AU3", r.get(Field.ANCHOR_CITATION));
     expected.put("RC-F1/text", r.get(Field.FACT_TEXT));
     expected.put("RC-F1/support/RC-EV1", r.get(Field.EVIDENCE_DESCRIPTION) + " (" + r.get(Field.EVIDENCE_RETRIEVED) + ", SHA-256 " + r.get(Field.EVIDENCE_DIGEST) + "…)");
-    expected.put("RC-F1/identification[1]/what", r.get(Field.FURTHER_WHAT));
-    expected.put("RC-F1/identification[1]/why", r.get(Field.FURTHER_WHY));
-    expected.put("RC-F1/identification[1]/plan", r.get(Field.FURTHER_PLAN));
     expected.put("RC-F2/text", r.get(Field.ANTICIPATED_TEXT));
-    expected.put("RC-F2/identification[1]/what", r.get(Field.ANTICIPATED_WHAT));
-    expected.put("RC-F2/identification[1]/why", r.get(Field.ANTICIPATED_WHY));
-    expected.put("RC-F2/identification[1]/plan", r.get(Field.ANTICIPATED_PLAN));
-    expected.put("RC-F2/source", r.get(Field.SOURCE_LABEL));
+    expected.put("RC-F2/identification/what", r.get(Field.ANTICIPATED_WHAT));
+    expected.put("RC-F2/identification/why", r.get(Field.ANTICIPATED_WHY));
+    expected.put("RC-F2/identification/plan", r.get(Field.ANTICIPATED_PLAN));
+    expected.put("RC-F2/source", "Position 6");
     expected.put("RC-D1/denies", r.get(Field.DENIAL_WARRANTED_TEXT));
     expected.put("RC-D1/support/RC-EV2", r.get(Field.DENIAL_EVIDENCE_DESCRIPTION));
     expected.put("RC-D2/denies", r.get(Field.DENIAL_BELIEF_TEXT));

@@ -214,14 +214,14 @@ PAPER_FORMS = {
 PARAGRAPH_FORMS = {
     "text": r"text", "heading": r"heading", "denies": r"denies", "source": r"source",
     "authorities": r"warrant\[%s\]/authorities/%s" % (_N, _I), "argument": r"warrant\[%s\]/argument" % _N, "anchors": r"warrant\[%s\]/anchors/%s" % (_N, _I),
-    "support": r"support/%s" % _I, "identification": r"identification\[%s\]/(?:what|why|plan)" % _N, "denial-identification": r"identification/what",
+    "support": r"support/%s" % _I, "identification": r"identification/(?:what|why|plan)", "denial-identification": r"identification/what",
 }
 # The forms of origin that the spans of each kind of node may have.
 ORIGINS_IN = {
     "Identity": ("title",), "IdentityParagraph": ("court", "proponent", "matter", "date"), "SignerParagraph": ("signer",), "SignedParagraph": ("signature",),
     "VerificationParagraph": ("affidavit",), "InquiryAccountParagraph": ("inquiry",), "PurposeParagraph": ("purpose",), "NoDenialsParagraph": ("denials",),
     "LegalContentionParagraph": ("text", "heading", "authorities", "argument", "anchors"),
-    "SupportedParagraph": ("text", "support", "identification"), "IdentifiedParagraph": ("text", "identification", "source"),
+    "SupportedParagraph": ("text", "support"), "IdentifiedParagraph": ("text", "identification", "source"),
     "WarrantedDenialParagraph": ("denies", "support"), "BeliefDenialParagraph": ("denies", "denial-identification"),
 }
 

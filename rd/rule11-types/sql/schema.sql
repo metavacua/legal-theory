@@ -137,16 +137,31 @@ CREATE TABLE fact_evidence (                                 -- Evidenced: at le
   derivation  TEXT CHECK (derivation IS NULL OR length(trim(derivation)) > 0),
   PRIMARY KEY (fact_id, evidence_id)
 );
-CREATE TABLE identification (                                -- [b.3.identified; b.3.anticipated] 'specifically so identified'
-  id         INTEGER PRIMARY KEY,
-  fact_id    TEXT NOT NULL REFERENCES factual_contention (id),
-  what       TEXT NOT NULL CHECK (length(trim(what)) > 0),
-  why_likely  TEXT CHECK (why_likely IS NULL OR length(trim(why_likely)) > 0),     -- NULL: the signer does not state it (Identification.whyLikely is empty)
-  plan        TEXT CHECK (plan IS NULL OR length(trim(plan)) > 0),                 -- NULL: the signer does not state it (Identification.plan is empty)
+CREATE TABLE identification (                                -- [b.3.identified; b.3.anticipated] 'specifically so identified': one row for each contention that is (Anticipated), which is the identification itself
+  fact_id     TEXT NOT NULL PRIMARY KEY REFERENCES factual_contention (id),
+  what        TEXT CHECK (what IS NULL OR length(trim(what)) > 0),                 -- NULL: the contention's own text says what is identified, and the signer says nothing more (Anticipated.what is empty)
+  why_likely  TEXT CHECK (why_likely IS NULL OR length(trim(why_likely)) > 0),     -- NULL: the signer does not state it (Anticipated.whyLikely is empty)
+  plan        TEXT CHECK (plan IS NULL OR length(trim(plan)) > 0),                 -- NULL: the signer does not state it (Anticipated.plan is empty)
   source_ref  TEXT CHECK (source_ref IS NULL OR length(trim(source_ref)) > 0),
   source_href TEXT CHECK (source_href IS NULL OR length(trim(source_href)) > 0),
   CHECK (source_href IS NULL OR source_ref IS NOT NULL)            -- a link needs the label of the source it links to
 );
+-- A factual contention has evidentiary support or is specifically so identified, and not both (FactSupport is Evidenced or Anticipated): each table refuses the rows of a contention that the other has.
+CREATE TRIGGER identification_not_evidenced BEFORE INSERT ON identification
+WHEN EXISTS (SELECT 1 FROM fact_evidence e WHERE e.fact_id = NEW.fact_id)
+BEGIN SELECT RAISE(ABORT, 'a factual contention that has evidentiary support is not also specifically so identified'); END;
+
+CREATE TRIGGER identification_not_evidenced_update BEFORE UPDATE OF fact_id ON identification
+WHEN EXISTS (SELECT 1 FROM fact_evidence e WHERE e.fact_id = NEW.fact_id)
+BEGIN SELECT RAISE(ABORT, 'a factual contention that has evidentiary support is not also specifically so identified'); END;
+
+CREATE TRIGGER evidence_not_identified BEFORE INSERT ON fact_evidence
+WHEN EXISTS (SELECT 1 FROM identification i WHERE i.fact_id = NEW.fact_id)
+BEGIN SELECT RAISE(ABORT, 'a factual contention that is specifically so identified does not also have evidentiary support'); END;
+
+CREATE TRIGGER evidence_not_identified_update BEFORE UPDATE OF fact_id ON fact_evidence
+WHEN EXISTS (SELECT 1 FROM identification i WHERE i.fact_id = NEW.fact_id)
+BEGIN SELECT RAISE(ABORT, 'a factual contention that is specifically so identified does not also have evidentiary support'); END;
 CREATE TABLE supports_edge (                                 -- a model link, not from the rule text
   legal_id TEXT NOT NULL REFERENCES legal_contention (id),
   fact_id  TEXT NOT NULL REFERENCES factual_contention (id),
@@ -228,14 +243,10 @@ SELECT f.id AS object FROM factual_contention f
 WHERE NOT EXISTS (SELECT 1 FROM fact_evidence e WHERE e.fact_id = f.id)
   AND NOT EXISTS (SELECT 1 FROM identification i WHERE i.fact_id = f.id);
 
-CREATE VIEW v_source_disagreement AS                         -- the model has one source reference per anticipated fact: its identification rows must agree (NULL agrees with NULL only)
-SELECT DISTINCT a.fact_id AS object FROM identification a
-JOIN identification b ON b.fact_id = a.fact_id AND (a.source_ref IS NOT b.source_ref OR a.source_href IS NOT b.source_href);
-
-CREATE VIEW v_evidenced_identification_with_source AS        -- the model keeps a source reference for an anticipated fact only
-SELECT DISTINCT i.fact_id AS object FROM identification i
-WHERE (i.source_ref IS NOT NULL OR i.source_href IS NOT NULL)
-  AND EXISTS (SELECT 1 FROM fact_evidence e WHERE e.fact_id = i.fact_id);
+CREATE VIEW v_evidenced_and_identified AS                    -- (b)(3): evidentiary support OR specific identification, not both: the two alternatives are exclusive
+SELECT f.id AS object FROM factual_contention f
+WHERE EXISTS (SELECT 1 FROM fact_evidence e WHERE e.fact_id = f.id)
+  AND EXISTS (SELECT 1 FROM identification i WHERE i.fact_id = f.id);
 
 CREATE VIEW v_warranted_denial_without_evidence AS           -- (b)(4): 'warranted on the evidence' needs at least one item of evidence
 SELECT d.id AS object FROM denial d
@@ -287,8 +298,7 @@ CREATE VIEW v_violation AS
 SELECT '11(b)(2)' AS provision, 'legal contention without a warrant' AS problem, object FROM v_unwarranted_legal
 UNION ALL SELECT '11(b)(2)', 'existing-law warrant without an authority', object FROM v_existing_law_without_authority
 UNION ALL SELECT '11(b)(3)', 'factual contention with neither evidence nor a specific identification', object FROM v_unsupported_fact
-UNION ALL SELECT 'model', 'identification rows of one factual contention name different sources', object FROM v_source_disagreement
-UNION ALL SELECT 'model', 'identification of an evidenced factual contention names a source', object FROM v_evidenced_identification_with_source
+UNION ALL SELECT '11(b)(3)', 'factual contention with evidence and a specific identification, which are exclusive alternatives', object FROM v_evidenced_and_identified
 UNION ALL SELECT '11(b)(4)', 'denial warranted on the evidence without evidence', object FROM v_warranted_denial_without_evidence
 UNION ALL SELECT '11(b)(4)', 'denial based on belief or a lack of information without an identification', object FROM v_belief_denial_without_identification
 UNION ALL SELECT '11(b)(4)', 'denial with the support of the other basis as well', object FROM v_denial_with_both_bases

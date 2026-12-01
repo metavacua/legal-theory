@@ -2,6 +2,7 @@ package io.github.metavacua.rule11.persistence.sqlite;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertInstanceOf;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assumptions.assumeTrue;
 
 import java.io.IOException;
@@ -102,14 +103,17 @@ class RealDataTest {
     assertEquals(3, anticipated);
     assertEquals(11, store.count("SELECT count(*) FROM evidence"));
 
-    // the paper states that it denies none; the source of an identification is one for all the identifications of a contention; what the source does not say is not stated
+    // the paper states that it denies none; each of the three contentions that are only identified is its own identification, as its own sentence says what is identified,
+    // so the store holds one row for it, which has the place where the author says the identification is made and says nothing that the author did not write
     assertInstanceOf(Denials.NoneStated.class, paper.body().denials());
-    Anticipated fifth = (Anticipated) paper.body().facts().get(8).support();
-    assertEquals(5, fifth.identifications().size());
-    assertEquals("the evidence to be gathered", fifth.source().orElseThrow().label());
-    for (var identification : fifth.identifications()) {
-      assertEquals(Optional.empty(), identification.whyLikely());
-      assertEquals(Optional.empty(), identification.plan());
+    assertEquals(3, store.count("SELECT count(*) FROM identification"));
+    assertEquals(List.of("the evidence to be gathered"), List.of(((Anticipated) paper.body().facts().get(8).support()).source().orElseThrow().label()));
+    for (int i : new int[] {8, 9, 10}) {
+      Anticipated identified = (Anticipated) paper.body().facts().get(i).support();
+      assertEquals(Optional.empty(), identified.what(), "the contention's own text says what is identified");
+      assertEquals(Optional.empty(), identified.whyLikely());
+      assertEquals(Optional.empty(), identified.plan());
+      assertTrue(identified.source().isPresent(), "the author says where the identification of contention " + (i + 1) + " is made");
     }
     assertEquals(14, store.count("SELECT count(*) FROM supports_edge"));
   }

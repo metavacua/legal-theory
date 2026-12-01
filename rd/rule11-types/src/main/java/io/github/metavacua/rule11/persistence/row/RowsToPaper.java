@@ -6,12 +6,10 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
-import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
-import java.util.Set;
 import java.util.function.Function;
 import java.util.function.Supplier;
 import java.util.stream.Collectors;
@@ -31,7 +29,6 @@ import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactSupport;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
-import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
 import io.github.metavacua.rule11.domain.legal.Authority;
@@ -300,38 +297,28 @@ public final class RowsToPaper {
       return out;
     }
 
-    /** A contention with rows of evidence is evidenced, and its identifications are further identifications; one without is anticipated. */
+    /**
+     * A contention has evidentiary support or is specifically so identified, and not both: a contention with rows of evidence is evidenced, one with the row of an
+     * identification is anticipated, and one with neither or with both is refused.
+     */
     private FactSupport support(List<FactEvidenceRow> evidence, List<IdentificationRow> identifications) {
+      if (identifications.size() > 1) throw corrupt("it has " + identifications.size() + " identifications, and a contention is specifically so identified once");
       if (evidence.isEmpty()) {
-        List<Identification> identified = identifications.stream().map(this::identification).toList();
-        if (identified.isEmpty()) throw corrupt("it has neither evidence nor an identification");
-        return new Anticipated(identified, source(identifications));
+        if (identifications.isEmpty()) throw corrupt("it has neither evidence nor an identification");
+        IdentificationRow i = identifications.get(0);
+        return new Anticipated(optionalStatement("identification.what", i.what()), optionalStatement("identification.why_likely", i.whyLikely()),
+            optionalStatement("identification.plan", i.plan()), source(i));
       }
-      for (IdentificationRow i : identifications)
-        if (i.sourceRef().isPresent() || i.sourceHref().isPresent())
-          throw corrupt("it has evidence and an identification of it names the source '" + i.sourceRef().or(i::sourceHref).orElseThrow()
-              + "'; the model keeps a source for a contention that is only identified");
-      List<EvidenceLink> links = evidence.stream().map(e -> link(e.evidenceId(), e.derivation(), "fact_evidence.derivation")).toList();
-      return new Evidenced(links, identifications.stream().map(this::identification).toList());
+      if (!identifications.isEmpty()) throw corrupt("it has evidence and is specifically so identified: a contention has evidentiary support or is identified, not both");
+      return new Evidenced(evidence.stream().map(e -> link(e.evidenceId(), e.derivation(), "fact_evidence.derivation")).toList());
     }
 
-    private Identification identification(IdentificationRow i) {
-      return new Identification(statement("identification.what", i.what()), optionalStatement("identification.why_likely", i.whyLikely()),
-          optionalStatement("identification.plan", i.plan()));
-    }
-
-    /** The model has one source per anticipated contention, and the store has one per identification: they must agree. */
-    private Optional<SourceRef> source(List<IdentificationRow> identifications) {
-      Set<List<Optional<String>>> sources = identifications.stream().map(i -> List.of(i.sourceRef(), i.sourceHref())).collect(Collectors.toCollection(LinkedHashSet::new));
-      if (sources.size() > 1)
-        throw corrupt("its identifications name different sources: "
-            + sources.stream().map(s -> s.get(0).orElse("(no source)") + " -> " + s.get(1).orElse("(no link)")).collect(Collectors.joining(", ")));
-      IdentificationRow first = identifications.get(0);
-      if (first.sourceRef().isEmpty()) {
-        if (first.sourceHref().isPresent()) throw corrupt("its identifications have a link and no source");
+    private Optional<SourceRef> source(IdentificationRow identification) {
+      if (identification.sourceRef().isEmpty()) {
+        if (identification.sourceHref().isPresent()) throw corrupt("its identification has a link and no source");
         return Optional.empty();
       }
-      return Optional.of(new SourceRef(first.sourceRef().get(), first.sourceHref()));
+      return Optional.of(new SourceRef(identification.sourceRef().get(), identification.sourceHref()));
     }
 
     private List<SupportsLink> links() {

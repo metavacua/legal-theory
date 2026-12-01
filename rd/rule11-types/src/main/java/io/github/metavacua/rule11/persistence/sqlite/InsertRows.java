@@ -39,7 +39,7 @@ import io.github.metavacua.rule11.persistence.row.WarrantRow;
 /**
  * Writes the rows of one paper through a connection that is inside a transaction, in the order the foreign keys need. It never overwrites: a paper that is
  * already stored is refused, and so is an authority, an item of evidence or a regime that is stored with other content than the paper gives it (they are shared
- * between papers, one row per id). Rows that the database numbers itself (signers, warrants, identifications) are written without a number, and a warrant's
+ * between papers, one row per id). Rows that the database numbers itself (signers and warrants) are written without a number, and a warrant's
  * authorities are written under the number the database gave it. Every statement is fixed text, and the values are bound to it.
  */
 final class InsertRows {
@@ -302,7 +302,7 @@ final class InsertRows {
         "INSERT INTO identification (fact_id, what, why_likely, plan, source_ref, source_href) VALUES (?, ?, ?, ?, ?, ?)")) {
       for (IdentificationRow row : rows) {
         statement.setString(1, row.factId());
-        statement.setString(2, row.what());
+        statement.setString(2, row.what().orElse(null));
         statement.setString(3, row.whyLikely().orElse(null));
         statement.setString(4, row.plan().orElse(null));
         statement.setString(5, row.sourceRef().orElse(null));

@@ -67,13 +67,19 @@ class PaperToRowsTest {
     assertEquals(List.of(), toRows.paper(PersistenceFixtures.smallest("WM")).factTopics());
   }
 
+  private static IdentificationRow identificationOf(PaperRows rows, String factId) {
+    return rows.identifications().stream().filter(i -> i.factId().equals(factId)).findFirst().orElseThrow();
+  }
+
   @Test
   void aDetailThatIsNotStatedIsAbsentAndAStatedOneIsItsText() {
     PaperRows rows = toRows.paper(PersistenceFixtures.unsigned("WD"));
-    IdentificationRow log = rows.identifications().stream().filter(i -> i.what().equals("the fixture log")).findFirst().orElseThrow();
-    assertEquals(Optional.empty(), log.whyLikely());
-    assertEquals(Optional.empty(), log.plan());
-    IdentificationRow report = rows.identifications().stream().filter(i -> i.what().equals("the fixture report")).findFirst().orElseThrow();
+    IdentificationRow nothingMore = identificationOf(rows, "WD-F3");
+    assertEquals(Optional.empty(), nothingMore.what());
+    assertEquals(Optional.empty(), nothingMore.whyLikely());
+    assertEquals(Optional.empty(), nothingMore.plan());
+    IdentificationRow report = identificationOf(rows, "WD-F2");
+    assertEquals(Optional.of("the fixture report"), report.what());
     assertEquals(Optional.of("an expert is retained"), report.whyLikely());
     assertEquals(Optional.of("a report is requested"), report.plan());
     DenialIdentificationRow belief = rows.denialIdentifications().get(0);
@@ -81,19 +87,15 @@ class PaperToRowsTest {
   }
 
   @Test
-  void theSourceOfAnAnticipatedContentionIsWrittenOnEveryOneOfItsIdentificationsAndNotOnTheOthers() {
+  void aContentionThatIsSpeciallyIdentifiedIsOneRowWithItsSourceAndAContentionThatHasEvidenceHasNone() {
     PaperRows rows = toRows.paper(PersistenceFixtures.unsigned("WA"));
-    List<IdentificationRow> anticipated = rows.identifications().stream().filter(i -> i.factId().equals("WA-F2")).toList();
-    assertEquals(2, anticipated.size());
-    for (IdentificationRow row : anticipated) {
-      assertEquals(Optional.of("position 6"), row.sourceRef());
-      assertEquals(Optional.of("evidence/fixture.md"), row.sourceHref());
-    }
-    assertEquals(2, rows.identifications().stream().filter(i -> !i.factId().equals("WA-F2")).count(), "the evidenced contention has one, and the other anticipated contention one");
-    for (IdentificationRow row : rows.identifications().stream().filter(i -> !i.factId().equals("WA-F2")).toList()) {
-      assertEquals(Optional.empty(), row.sourceRef());
-      assertEquals(Optional.empty(), row.sourceHref());
-    }
+    assertEquals(List.of("WA-F2", "WA-F3"), rows.identifications().stream().map(IdentificationRow::factId).toList(), "one row for each anticipated contention, and none for the evidenced one");
+    IdentificationRow withSource = identificationOf(rows, "WA-F2");
+    assertEquals(Optional.of("position 6"), withSource.sourceRef());
+    assertEquals(Optional.of("evidence/fixture.md"), withSource.sourceHref());
+    IdentificationRow withoutSource = identificationOf(rows, "WA-F3");
+    assertEquals(Optional.empty(), withoutSource.sourceRef());
+    assertEquals(Optional.empty(), withoutSource.sourceHref());
   }
 
   @Test

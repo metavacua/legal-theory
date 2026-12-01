@@ -57,8 +57,8 @@ final class SelectRows {
   private static final String FACT_TOPICS = "SELECT t.fact_id, t.topic FROM fact_topic t JOIN factual_contention f ON f.id = t.fact_id WHERE f.paper_id = ? ORDER BY t.rowid";
   private static final String FACT_EVIDENCE = "SELECT e.fact_id, e.evidence_id, e.derivation FROM fact_evidence e "
       + "JOIN factual_contention f ON f.id = e.fact_id WHERE f.paper_id = ? ORDER BY e.rowid";
-  private static final String IDENTIFICATIONS = "SELECT i.id, i.fact_id, i.what, i.why_likely, i.plan, i.source_ref, i.source_href FROM identification i "
-      + "JOIN factual_contention f ON f.id = i.fact_id WHERE f.paper_id = ? ORDER BY i.id";
+  private static final String IDENTIFICATIONS = "SELECT i.fact_id, i.what, i.why_likely, i.plan, i.source_ref, i.source_href FROM identification i "
+      + "JOIN factual_contention f ON f.id = i.fact_id WHERE f.paper_id = ? ORDER BY i.rowid";
   private static final String EVIDENCE = "SELECT id, kind, description, source, locator, retrieved, sha256, held_in_repository FROM evidence WHERE id IN ("
       + "SELECT e.evidence_id FROM fact_evidence e JOIN factual_contention f ON f.id = e.fact_id WHERE f.paper_id = ? "
       + "UNION SELECT e.evidence_id FROM denial_evidence e JOIN denial d ON d.id = e.denial_id WHERE d.paper_id = ?) ORDER BY id";
@@ -244,7 +244,7 @@ final class SelectRows {
   }
 
   private static IdentificationRow identificationRow(ResultSet r) throws SQLException {
-    return new IdentificationRow(r.getLong("id"), r.getString("fact_id"), r.getString("what"), Optional.ofNullable(r.getString("why_likely")),
+    return new IdentificationRow(r.getString("fact_id"), Optional.ofNullable(r.getString("what")), Optional.ofNullable(r.getString("why_likely")),
         Optional.ofNullable(r.getString("plan")), Optional.ofNullable(r.getString("source_ref")), Optional.ofNullable(r.getString("source_href")));
   }
 

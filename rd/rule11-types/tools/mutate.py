@@ -499,6 +499,48 @@ def _move_identified(c):
     return True
 
 
+@mutation("put-a-label-on-the-place-of-an-identification", SCH, sch={"identified"})
+def _label_on_the_place(c):
+    p = c.pick("//h:p[@data-type='IdentifiedAtSentence']")
+    if p is None:
+        return False
+    label = clause(span("rule", "Specifically so identified", data_words="SPECIFICALLY_SO_IDENTIFIED", data_provision="b.3.identified"), span("punctuation", ":"))
+    p.insert(0, label)
+    return True
+
+
+@mutation("give-a-supported-paragraph-an-identification-sentence", RNG | SCH, sch={"order"})
+def _identification_in_supported(c):
+    source, target = c.pick("//h:p[@data-type='SpecificSentence' or @data-type='LikelySentence' or @data-type='PlanSentence']"), c.pick("//h:section[@data-type='SupportedParagraph']")
+    if source is None or target is None:
+        return False
+    target.append(copy.deepcopy(source))
+    return True
+
+
+@mutation("reorder-the-details-of-an-identification", RNG | SCH, sch={"order"})
+def _reorder_details(c):
+    paragraphs = [p for p in c.all("//h:section[@data-type='IdentifiedParagraph']")
+                  if len(p.xpath("h:p[@data-type='SpecificSentence' or @data-type='LikelySentence' or @data-type='PlanSentence']", namespaces=NS)) >= 2]
+    if not paragraphs:
+        return False
+    first, second = c.rng.choice(paragraphs).xpath("h:p[@data-type='SpecificSentence' or @data-type='LikelySentence' or @data-type='PlanSentence']", namespaces=NS)[:2]
+    swap(first, second)
+    return True
+
+
+@mutation("put-the-place-of-an-identification-before-its-details", RNG | SCH, sch={"order"})
+def _place_first(c):
+    paragraphs = [p for p in c.all("//h:section[@data-type='IdentifiedParagraph']")
+                  if p.xpath("h:p[@data-type='IdentifiedAtSentence']", namespaces=NS) and p.xpath("h:p[@data-type='LikelySentence' or @data-type='PlanSentence' or @data-type='SpecificSentence']", namespaces=NS)]
+    if not paragraphs:
+        return False
+    p = c.rng.choice(paragraphs)
+    place, first = p.xpath("h:p[@data-type='IdentifiedAtSentence']", namespaces=NS)[0], p.xpath("h:p[@data-type='SpecificSentence' or @data-type='LikelySentence' or @data-type='PlanSentence']", namespaces=NS)[0]
+    swap(place, first)
+    return True
+
+
 @mutation("add-a-support-sentence-to-an-identified-paragraph", RNG | SCH | PY, sch={"identified", "order", "origin"}, py={"origin"})
 def _support_in_identified(c):
     source, p = c.pick("//h:p[@data-type='SupportSentence']"), c.pick("//h:section[@data-type='IdentifiedParagraph']")
@@ -983,7 +1025,6 @@ def generic(doc):
 OPTIONAL = {"VerificationParagraph", "InquiryAccountParagraph", "LegalContentionParagraph", "NoDenialsParagraph", "SupportedSubsection", "IdentifiedSubsection", "WarrantedDenialsSubsection", "BeliefDenialsSubsection"}
 ONE_OR_MORE = {"SignerParagraph", "SupportedParagraph", "IdentifiedParagraph", "WarrantedDenialParagraph", "BeliefDenialParagraph"}
 OPTIONAL_SENTENCES = {"SpecificSentence", "LikelySentence", "PlanSentence", "IdentifiedAtSentence", "AnchorsSentence"}
-DETAILS = {"SpecificSentence", "LikelySentence", "PlanSentence"}
 
 
 def equivalent(operator, attribute, el):
@@ -1017,8 +1058,6 @@ def equivalent(operator, attribute, el):
             return "a sentence that the paragraph may lack"
         if el in warrants and len(warrants) > 1 and el is warrants[-1] and (following is None or following.get("data-type") != "AnchorsSentence"):
             return "the last of several warrants: the warrants that are left are numbered in order"
-    if operator == "swap" and tag == "p" and outside_digest and el.get("data-type") in DETAILS and el.getnext().get("data-type") in DETAILS:
-        return "the details of a contention come in any order"
     return None
 
 

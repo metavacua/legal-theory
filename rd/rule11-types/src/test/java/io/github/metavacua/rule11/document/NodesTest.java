@@ -14,7 +14,7 @@ import io.github.metavacua.rule11.document.representations.BeliefDenialParagraph
 import io.github.metavacua.rule11.document.representations.BeliefSentence;
 import io.github.metavacua.rule11.document.representations.DenialsBody;
 import io.github.metavacua.rule11.document.representations.DenialsSection;
-import io.github.metavacua.rule11.document.representations.IdentificationGroup;
+import io.github.metavacua.rule11.document.representations.IdentifiedAtSentence;
 import io.github.metavacua.rule11.document.representations.IdentifiedParagraph;
 import io.github.metavacua.rule11.document.representations.InquiryAccountParagraph;
 import io.github.metavacua.rule11.document.representations.InquiryAccountSentence;
@@ -123,20 +123,28 @@ class NodesTest {
     assertThrows(NullPointerException.class, () -> new LeadInSection(leadIn, null));
   }
 
-  // ------------------------------------------------------------------------------------------------ the identification group
+  // ------------------------------------------------------------------------------------------------ an identified contention
 
   @Test
-  void anIdentificationGroupHasAtLeastOneOfItsThreeSentencesAndListsThemInTheOrderSpecificLikelyPlan() {
+  void anIdentifiedParagraphHoldsItsContentionAndThenOnlyWhatTheSignerStatesInTheOrderSpecificLikelyPlanAndWhereItIsMade() {
+    StatementSentence contention = statement("the contention");
     SpecificSentence specific = new SpecificSentence(content("what"));
     LikelySentence likely = new LikelySentence(content("why"));
     PlanSentence plan = new PlanSentence(content("how"));
-    assertEquals(List.of(specific, likely, plan), new IdentificationGroup(Optional.of(specific), Optional.of(likely), Optional.of(plan)).sentences());
-    assertEquals(List.of(specific), new IdentificationGroup(Optional.of(specific), Optional.empty(), Optional.empty()).sentences());
-    assertEquals(List.of(likely), new IdentificationGroup(Optional.empty(), Optional.of(likely), Optional.empty()).sentences());
-    assertEquals(List.of(plan), new IdentificationGroup(Optional.empty(), Optional.empty(), Optional.of(plan)).sentences());
-    assertEquals(List.of(likely, plan), new IdentificationGroup(Optional.empty(), Optional.of(likely), Optional.of(plan)).sentences());
-    IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> new IdentificationGroup(Optional.empty(), Optional.empty(), Optional.empty()));
-    assertTrue(e.getMessage().contains("at least one sentence"), e.getMessage());
+    IdentifiedAtSentence at = new IdentifiedAtSentence(datum("Position 6"));
+    assertEquals(List.of(contention, specific, likely, plan, at),
+        new IdentifiedParagraph("F1", 1, contention, Optional.of(specific), Optional.of(likely), Optional.of(plan), Optional.of(at)).sentences());
+    assertEquals(List.of(contention), new IdentifiedParagraph("F1", 1, contention, Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty()).sentences(),
+        "the contention's own sentence is the identification, and nothing is said twice");
+    assertEquals(List.of(contention, at), new IdentifiedParagraph("F1", 1, contention, Optional.empty(), Optional.empty(), Optional.empty(), Optional.of(at)).sentences());
+    assertEquals(List.of(contention, likely, plan), new IdentifiedParagraph("F1", 1, contention, Optional.empty(), Optional.of(likely), Optional.of(plan), Optional.empty()).sentences());
+  }
+
+  @Test
+  void aSupportedParagraphHoldsItsContentionAndItsSupportAndNothingElse() {
+    StatementSentence contention = statement("the contention");
+    SupportSentence support = new SupportSentence(List.of(datum("e")));
+    assertEquals(List.of(contention, support), new SupportedParagraph("F1", 1, contention, support).sentences());
   }
 
   // ------------------------------------------------------------------------------------------------ the body of (b)(4)
@@ -168,8 +176,8 @@ class NodesTest {
     LegalContentionParagraph legal = new LegalContentionParagraph("L1", 3, Optional.of(content("A title")), statement("c"), List.of(new ExistingLawWarrant(new ExistingLawSentence(List.of(datum("a"))))));
     assertEquals("3. A title", legal.heading().orElseThrow().text());
     assertEquals("3.", new LegalContentionParagraph("L1", 3, Optional.empty(), statement("c"), legal.warrants()).heading().orElseThrow().text());
-    assertEquals("7.", new SupportedParagraph("F1", 7, statement("c"), new SupportSentence(List.of(datum("e"))), List.of()).heading().orElseThrow().text());
-    assertEquals("8.", new IdentifiedParagraph("F2", 8, statement("c"), List.of(), Optional.empty()).heading().orElseThrow().text());
+    assertEquals("7.", new SupportedParagraph("F1", 7, statement("c"), new SupportSentence(List.of(datum("e")))).heading().orElseThrow().text());
+    assertEquals("8.", new IdentifiedParagraph("F2", 8, statement("c"), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty()).heading().orElseThrow().text());
     assertEquals("9.", new WarrantedDenialParagraph("D1", 9, statement("c"), new WarrantedOnEvidenceSentence(List.of(datum("e")))).heading().orElseThrow().text());
     assertEquals("10.", new BeliefDenialParagraph("D2", 10, statement("c"), new BeliefSentence(content("b"))).heading().orElseThrow().text());
   }
@@ -180,8 +188,8 @@ class NodesTest {
     var legal = List.<WarrantPart>of(new ExistingLawWarrant(new ExistingLawSentence(List.of(datum("a")))));
     for (int bad : new int[] {0, -1}) {
       assertThrows(IllegalArgumentException.class, () -> new LegalContentionParagraph("L1", bad, Optional.empty(), statement("c"), legal).heading());
-      assertThrows(IllegalArgumentException.class, () -> new SupportedParagraph("F1", bad, statement("c"), new SupportSentence(List.of(datum("e"))), List.of()).heading());
-      assertThrows(IllegalArgumentException.class, () -> new IdentifiedParagraph("F1", bad, statement("c"), List.of(), Optional.empty()).heading());
+      assertThrows(IllegalArgumentException.class, () -> new SupportedParagraph("F1", bad, statement("c"), new SupportSentence(List.of(datum("e")))).heading());
+      assertThrows(IllegalArgumentException.class, () -> new IdentifiedParagraph("F1", bad, statement("c"), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty()).heading());
       assertThrows(IllegalArgumentException.class, () -> new WarrantedDenialParagraph("D1", bad, statement("c"), new WarrantedOnEvidenceSentence(List.of(datum("e")))).heading());
       assertThrows(IllegalArgumentException.class, () -> new BeliefDenialParagraph("D1", bad, statement("c"), new BeliefSentence(content("b"))).heading());
     }
@@ -189,8 +197,8 @@ class NodesTest {
 
   @Test
   void theIdOfAParagraphIsAnIdentifier() {
-    assertThrows(IllegalArgumentException.class, () -> new SupportedParagraph("a b", 1, statement("c"), new SupportSentence(List.of(datum("e"))), List.of()));
-    assertThrows(IllegalArgumentException.class, () -> new IdentifiedParagraph("", 1, statement("c"), List.of(), Optional.empty()));
+    assertThrows(IllegalArgumentException.class, () -> new SupportedParagraph("a b", 1, statement("c"), new SupportSentence(List.of(datum("e")))));
+    assertThrows(IllegalArgumentException.class, () -> new IdentifiedParagraph("", 1, statement("c"), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty()));
     assertThrows(IllegalArgumentException.class, () -> new WarrantedDenialParagraph("-D", 1, statement("c"), new WarrantedOnEvidenceSentence(List.of(datum("e")))));
     assertThrows(IllegalArgumentException.class, () -> new BeliefDenialParagraph("D 1", 1, statement("c"), new BeliefSentence(content("b"))));
     assertThrows(IllegalArgumentException.class, () -> new Document<>("a b", null, null, null));

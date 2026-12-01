@@ -22,7 +22,6 @@ import io.github.metavacua.rule11.domain.Samples;
 import io.github.metavacua.rule11.domain.TestRegimes;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.factual.Anticipated;
-import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
 import io.github.metavacua.rule11.domain.paper.Body;
 import io.github.metavacua.rule11.domain.paper.Court;
@@ -79,7 +78,7 @@ class ComposerRefusalsTest {
     ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
     IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> Samples.body(
         List.of(Samples.legal("X1", 1, "A legal contention (a placeholder).", law)),
-        List.of(Samples.fact("X1", 1, "A fact (a placeholder).", new Anticipated(List.of(Identification.of(Statement.of("a record"))), Optional.empty()))),
+        List.of(Samples.fact("X1", 1, "A fact (a placeholder).", new Anticipated(Optional.of(Statement.of("a record")), Optional.empty(), Optional.empty(), Optional.empty()))),
         new Denials.None(), List.of(), new NotRequired()));
     assertTrue(e.getMessage().contains("the id X1 is used by a legal contention and by a factual contention"), e.getMessage());
   }
@@ -89,7 +88,7 @@ class ComposerRefusalsTest {
     ExistingLaw law = new ExistingLaw(List.of(Samples.authority("AU1", "A statute (a placeholder)")));
     Body body = Samples.body(
         List.of(Samples.legal("L1", 1, "A legal contention (a placeholder).", law)),
-        List.of(Samples.fact("F1", 1, "A fact (a placeholder).", new Anticipated(List.of(Identification.of(Statement.of("a record"))), Optional.empty()))),
+        List.of(Samples.fact("F1", 1, "A fact (a placeholder).", new Anticipated(Optional.of(Statement.of("a record")), Optional.empty(), Optional.empty(), Optional.empty()))),
         new Denials.None(), List.of(), new NotRequired());
     assertDoesNotThrow(() -> composer.compose(Samples.pleading(body)));
   }

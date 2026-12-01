@@ -22,7 +22,6 @@ import io.github.metavacua.rule11.domain.factual.EvidenceItem;
 import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
-import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.Authority;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
@@ -249,22 +248,11 @@ public final class PaperToRows {
       facts.add(new FactualContentionRow(id, paperId, fact.number(), fact.text().text()));
       for (String topic : fact.topics().stream().sorted().toList()) factTopics.add(new FactTopicRow(id, topic));
       switch (fact.support()) {
-        case Evidenced evidenced -> {
-          factEvidence.addAll(links("the factual contention " + id, evidenced.evidence(), (evidenceId, derivation) -> new FactEvidenceRow(id, evidenceId, derivation)));
-          for (Identification identification : evidenced.furtherIdentified()) identifications.add(identification(id, identification, Optional.empty(), Optional.empty()));
-        }
-        case Anticipated anticipated -> {
-          Optional<SourceRef> source = anticipated.source();
-          Optional<String> label = source.map(SourceRef::label);
-          Optional<String> href = source.flatMap(SourceRef::href);
-          for (Identification identification : anticipated.identifications()) identifications.add(identification(id, identification, label, href));
-        }
+        case Evidenced evidenced ->
+            factEvidence.addAll(links("the factual contention " + id, evidenced.evidence(), (evidenceId, derivation) -> new FactEvidenceRow(id, evidenceId, derivation)));
+        case Anticipated anticipated -> identifications.add(new IdentificationRow(id, anticipated.what().map(Statement::text), anticipated.whyLikely().map(Statement::text),
+            anticipated.plan().map(Statement::text), anticipated.source().map(SourceRef::label), anticipated.source().flatMap(SourceRef::href)));
       }
-    }
-
-    private IdentificationRow identification(String factId, Identification identification, Optional<String> sourceRef, Optional<String> sourceHref) {
-      return new IdentificationRow(0, factId, identification.what().text(), identification.whyLikely().map(Statement::text), identification.plan().map(Statement::text),
-          sourceRef, sourceHref);
     }
 
     /** The rows for the items of evidence that a contention or a denial cites, each made from the id of the item and the derivation that the link states. */

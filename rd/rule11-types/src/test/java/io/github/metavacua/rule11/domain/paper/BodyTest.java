@@ -19,7 +19,6 @@ import io.github.metavacua.rule11.domain.denial.Denial;
 import io.github.metavacua.rule11.domain.denial.Denials;
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
-import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.legal.ExistingLaw;
 import io.github.metavacua.rule11.domain.legal.LegalContention;
 import io.github.metavacua.rule11.domain.signature.NotRequired;
@@ -33,12 +32,12 @@ class BodyTest {
   }
 
   private static FactualContention fact(String id, int number) {
-    return Samples.fact(id, number, "A factual contention " + id + " (a placeholder).", new Anticipated(List.of(Identification.of(Samples.s("what " + id))), java.util.Optional.empty()));
+    return Samples.fact(id, number, "A factual contention " + id + " (a placeholder).", new Anticipated(Optional.of(Samples.s("what " + id)), Optional.empty(), Optional.empty(), java.util.Optional.empty()));
   }
 
   private static FactualContention fact(String id, int number, String... topics) {
     return new FactualContention(new FactId(id), number, Samples.s("A factual contention " + id + " (a placeholder)."),
-        new Anticipated(List.of(Identification.of(Samples.s("what " + id))), java.util.Optional.empty()), Set.of(topics));
+        new Anticipated(Optional.of(Samples.s("what " + id)), Optional.empty(), Optional.empty(), java.util.Optional.empty()), Set.of(topics));
   }
 
   private static Denial denial(String id) {

@@ -126,16 +126,17 @@ class RowsToPaperTest {
   @Test
   void aDetailThatTheRowsDoNotHaveIsAbsentAndAnyTextIsStatedAndNoTextIsASentinel() {
     RowsEdit edit = unsigned();
-    // the second identification of the second contention is the one the fixture states nothing for
-    IdentificationRow stated = edit.identifications.stream().filter(r -> r.factId().equals("RA-F2") && r.what().equals("the fixture log")).findFirst().orElseThrow();
+    // the third contention is the one that the fixture states nothing for
+    IdentificationRow stated = edit.identifications.stream().filter(r -> r.factId().equals("RA-F3")).findFirst().orElseThrow();
+    assertEquals(Optional.empty(), stated.what());
     assertEquals(Optional.empty(), stated.whyLikely());
     assertEquals(Optional.empty(), stated.plan());
 
     change(edit.identifications, edit.identifications.indexOf(stated), row -> with(with(row, "whyLikely", Optional.of("because it was seen")), "plan", Optional.of("not stated in the source")));
-    Anticipated anticipated = (Anticipated) toPaper.paper(edit.rows()).body().facts().get(1).support();
-    var identification = anticipated.identifications().get(1);
-    assertEquals(Optional.of(io.github.metavacua.rule11.shared.Statement.of("because it was seen")), identification.whyLikely());
-    assertEquals(Optional.of(io.github.metavacua.rule11.shared.Statement.of("not stated in the source")), identification.plan(), "those words are a statement like any other");
+    Anticipated anticipated = (Anticipated) toPaper.paper(edit.rows()).body().facts().get(2).support();
+    assertEquals(Optional.empty(), anticipated.what());
+    assertEquals(Optional.of(io.github.metavacua.rule11.shared.Statement.of("because it was seen")), anticipated.whyLikely());
+    assertEquals(Optional.of(io.github.metavacua.rule11.shared.Statement.of("not stated in the source")), anticipated.plan(), "those words are a statement like any other");
   }
 
   @Test
@@ -278,19 +279,20 @@ class RowsToPaperTest {
   // ------------------------------------------------------------------------------------------------ the model has one source for an anticipated contention
 
   @Test
-  void identificationRowsOfOneContentionThatNameDifferentSourcesAreRefused() {
-    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F2", 1), r -> with(r, "sourceRef", Optional.of("position 7"))), "its identifications name different sources");
-    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F2", 1), r -> with(r, "sourceHref", Optional.of("evidence/other.md"))), "its identifications name different sources");
+  void aContentionThatIsIdentifiedTwiceIsRefused() {
+    refusedUnsigned(e -> e.identifications.add(new IdentificationRow("RA-F2", Optional.of("a second identification"), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty())),
+        "it has 2 identifications, and a contention is specifically so identified once");
   }
 
   @Test
-  void aSourceForTheIdentificationOfAContentionThatHasEvidenceIsRefusedNotDropped() {
-    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F1", 0), r -> with(r, "sourceRef", Optional.of("position 6"))), "the model keeps a source for a contention that is only identified");
+  void aContentionThatHasEvidenceAndIsSpeciallyIdentifiedIsRefusedNotDropped() {
+    refusedUnsigned(e -> e.identifications.add(new IdentificationRow("RA-F1", Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty())),
+        "it has evidence and is specifically so identified: a contention has evidentiary support or is identified, not both");
   }
 
   @Test
   void aLinkWithoutTheLabelOfItsSourceIsRefused() {
-    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F3", 0), r -> with(r, "sourceHref", Optional.of("evidence/x.md"))), "have a link and no source");
+    refusedUnsigned(e -> change(e.identifications, indexOfFact(e, "RA-F3", 0), r -> with(r, "sourceHref", Optional.of("evidence/x.md"))), "has a link and no source");
   }
 
   private static int indexOfFact(RowsEdit edit, String factId, int nth) {
@@ -340,7 +342,7 @@ class RowsToPaperTest {
     refusedUnsigned(e -> change(e.facts, 0, r -> with(r, "text", "")), "factual_contention.text");
     refusedUnsigned(e -> e.paper = with(e.paper, "title", " "), "paper.title");
     refusedUnsigned(e -> change(e.denials, 0, r -> with(r, "denies", " ")), "denial.denies");
-    refusedUnsigned(e -> change(e.identifications, 0, r -> with(r, "what", "\t")), "identification.what");
+    refusedUnsigned(e -> change(e.identifications, 0, r -> with(r, "what", Optional.of("\t"))), "identification.what");
   }
 
   @Test

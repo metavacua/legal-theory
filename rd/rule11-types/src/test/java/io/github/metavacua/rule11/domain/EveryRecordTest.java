@@ -47,7 +47,7 @@ class EveryRecordTest {
   void theModelRecordsAreFound() {
     assertTrue(RECORDS.size() >= 100, "found " + RECORDS.size() + " records");
     for (String known : List.of("shared.Statement", "shared.Sha256", "domain.paper.Body", "domain.paper.PaperContent", "document.Datum", "document.Content",
-        "document.paper.Document", "domain.factual.Identification", "domain.denial.Denials$Some")) {
+        "document.paper.Document", "domain.factual.Anticipated", "domain.denial.Denials$Some")) {
       assertTrue(RECORDS.stream().anyMatch(r -> name(r).equals(known)), known + " is not among the records found");
     }
   }

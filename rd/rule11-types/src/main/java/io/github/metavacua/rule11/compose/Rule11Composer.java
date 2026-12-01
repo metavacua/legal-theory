@@ -31,7 +31,6 @@ import io.github.metavacua.rule11.document.representations.DenialsSection;
 import io.github.metavacua.rule11.document.representations.ExistingLawSentence;
 import io.github.metavacua.rule11.document.representations.ExistingLawWarrant;
 import io.github.metavacua.rule11.document.representations.FactualContentionsSection;
-import io.github.metavacua.rule11.document.representations.IdentificationGroup;
 import io.github.metavacua.rule11.document.representations.IdentifiedAtSentence;
 import io.github.metavacua.rule11.document.representations.IdentifiedParagraph;
 import io.github.metavacua.rule11.document.representations.IdentifiedSubsection;
@@ -77,7 +76,6 @@ import io.github.metavacua.rule11.domain.factual.Anticipated;
 import io.github.metavacua.rule11.domain.factual.EvidenceItem;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
-import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
 import io.github.metavacua.rule11.domain.legal.Authority;
@@ -272,35 +270,23 @@ public final class Rule11Composer {
       StatementSentence contention = new StatementSentence(new Content(f.text(), Origin.of(f.id(), "text")));
       switch (f.support()) {
         case Evidenced e -> supported.add(new SupportedParagraph(f.id().value(), f.number(), contention,
-            new SupportSentence(e.evidence().stream().map(l -> evidence(Origin.of(f.id(), "support/" + l.item().id()), l.item())).toList()),
-            groups(f, e.furtherIdentified())));
-        case Anticipated a -> identified.add(new IdentifiedParagraph(f.id().value(), f.number(), contention, groups(f, a.identifications()),
-            a.source().map(s -> source(f, s)).map(IdentifiedAtSentence::new)));
+            new SupportSentence(e.evidence().stream().map(l -> evidence(Origin.of(f.id(), "support/" + l.item().id()), l.item())).toList())));
+        case Anticipated a -> identified.add(new IdentifiedParagraph(f.id().value(), f.number(), contention,
+            a.what().map(s -> new SpecificSentence(new Content(s, Origin.of(f.id(), "identification/what")))),
+            a.whyLikely().map(s -> new LikelySentence(new Content(s, Origin.of(f.id(), "identification/why")))),
+            a.plan().map(s -> new PlanSentence(new Content(s, Origin.of(f.id(), "identification/plan")))),
+            a.source().map(s -> new IdentifiedAtSentence(source(f, s)))));
       }
     }
     return new FactualContentionsSection(Optional.of(supported).filter(l -> !l.isEmpty()).map(SupportedSubsection::new),
         Optional.of(identified).filter(l -> !l.isEmpty()).map(IdentifiedSubsection::new));
   }
 
-  /** The sentences of the identifications. What is the contention's own sentence is not said again. What the signer does not state is not said. */
-  private List<IdentificationGroup> groups(FactualContention f, List<Identification> identifications) {
-    List<IdentificationGroup> out = new ArrayList<>();
-    int j = 0;
-    for (Identification i : identifications) {
-      j++;
-      String at = "identification[" + j + "]";
-      Optional<SpecificSentence> specific = f.text().sameSentenceAs(i.what()) ? Optional.empty()
-          : Optional.of(new SpecificSentence(new Content(i.what(), Origin.of(f.id(), at + "/what"))));
-      Optional<LikelySentence> likely = i.whyLikely().map(s -> new LikelySentence(new Content(s, Origin.of(f.id(), at + "/why"))));
-      Optional<PlanSentence> plan = i.plan().map(s -> new PlanSentence(new Content(s, Origin.of(f.id(), at + "/plan"))));
-      if (specific.isPresent() || likely.isPresent() || plan.isPresent()) out.add(new IdentificationGroup(specific, likely, plan));
-    }
-    return out;
-  }
-
+  /** The place where an identification is made, as a datum that links to it if the file is known. A sentence begins with it, so its first letter is a capital. */
   private Datum source(FactualContention f, SourceRef s) {
     Origin origin = Origin.of(f.id(), "source");
-    return s.href().map(h -> Datum.linked(s.label(), origin, h)).orElseGet(() -> Datum.of(s.label(), origin));
+    String label = Character.toUpperCase(s.label().charAt(0)) + s.label().substring(1);
+    return s.href().map(h -> Datum.linked(label, origin, h)).orElseGet(() -> Datum.of(label, origin));
   }
 
   /** An item of evidence as one value: its description, then its date (unless the description already has it) and the first eight digits of its SHA-256. */

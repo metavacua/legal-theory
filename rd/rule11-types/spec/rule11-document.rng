@@ -654,9 +654,6 @@
       </optional>
       <ref name="StatementSentence"/>
       <ref name="SupportSentence"/>
-      <zeroOrMore>
-        <ref name="IdentificationGroup"/>
-      </zeroOrMore>
     </element>
   </define>
   <define name="SupportSentence">
@@ -664,51 +661,6 @@
     <element name="p">
       <attribute name="data-type">
         <value type="string">SupportSentence</value>
-      </attribute>
-      <oneOrMore>
-        <ref name="clause"/>
-      </oneOrMore>
-    </element>
-  </define>
-  <define name="IdentificationGroup">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.IdentificationGroup (group)</documentation>
-    <optional>
-      <ref name="SpecificSentence"/>
-    </optional>
-    <optional>
-      <ref name="LikelySentence"/>
-    </optional>
-    <optional>
-      <ref name="PlanSentence"/>
-    </optional>
-  </define>
-  <define name="SpecificSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.SpecificSentence (a sentence)</documentation>
-    <element name="p">
-      <attribute name="data-type">
-        <value type="string">SpecificSentence</value>
-      </attribute>
-      <oneOrMore>
-        <ref name="clause"/>
-      </oneOrMore>
-    </element>
-  </define>
-  <define name="LikelySentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.LikelySentence (a sentence)</documentation>
-    <element name="p">
-      <attribute name="data-type">
-        <value type="string">LikelySentence</value>
-      </attribute>
-      <oneOrMore>
-        <ref name="clause"/>
-      </oneOrMore>
-    </element>
-  </define>
-  <define name="PlanSentence">
-    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.PlanSentence (a sentence)</documentation>
-    <element name="p">
-      <attribute name="data-type">
-        <value type="string">PlanSentence</value>
       </attribute>
       <oneOrMore>
         <ref name="clause"/>
@@ -751,12 +703,51 @@
         <ref name="heading-h5"/>
       </optional>
       <ref name="StatementSentence"/>
-      <zeroOrMore>
-        <ref name="IdentificationGroup"/>
-      </zeroOrMore>
+      <optional>
+        <ref name="SpecificSentence"/>
+      </optional>
+      <optional>
+        <ref name="LikelySentence"/>
+      </optional>
+      <optional>
+        <ref name="PlanSentence"/>
+      </optional>
       <optional>
         <ref name="IdentifiedAtSentence"/>
       </optional>
+    </element>
+  </define>
+  <define name="SpecificSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.SpecificSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">SpecificSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="LikelySentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.LikelySentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">LikelySentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
+    </element>
+  </define>
+  <define name="PlanSentence">
+    <documentation xmlns="http://relaxng.org/ns/compatibility/annotations/1.0">io.github.metavacua.rule11.document.representations.PlanSentence (a sentence)</documentation>
+    <element name="p">
+      <attribute name="data-type">
+        <value type="string">PlanSentence</value>
+      </attribute>
+      <oneOrMore>
+        <ref name="clause"/>
+      </oneOrMore>
     </element>
   </define>
   <define name="IdentifiedAtSentence">

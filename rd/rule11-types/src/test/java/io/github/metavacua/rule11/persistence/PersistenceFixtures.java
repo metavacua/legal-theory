@@ -18,7 +18,6 @@ import io.github.metavacua.rule11.domain.factual.EvidenceLink;
 import io.github.metavacua.rule11.domain.factual.Evidenced;
 import io.github.metavacua.rule11.domain.factual.FactId;
 import io.github.metavacua.rule11.domain.factual.FactualContention;
-import io.github.metavacua.rule11.domain.factual.Identification;
 import io.github.metavacua.rule11.domain.factual.SourceRef;
 import io.github.metavacua.rule11.domain.legal.ArgumentMode;
 import io.github.metavacua.rule11.domain.legal.Authority;
@@ -115,11 +114,11 @@ public final class PersistenceFixtures {
     LegalContention c2 = new LegalContention(new ContentionId("RICH-L2"), 2, ContentionKind.CLAIM, Optional.empty(), s("The second legal contention exists only to be stored."),
         List.of(new NonfrivolousArgument(ArgumentMode.REVERSE, s("a nonfrivolous argument for reversing the fixture case"), List.of(CASE)), new ExistingLaw(List.of(constitution))));
     FactualContention f1 = new FactualContention(new FactId("RICH-F1"), 1, s("The first rich fact has four items of evidence."),
-        Evidenced.by(List.of(new EvidenceLink(findings, Optional.of(s("findings 1 and 2, read as stated"))), EvidenceLink.of(position), EvidenceLink.of(statement), EvidenceLink.of(excerpts))));
+        new Evidenced(List.of(new EvidenceLink(findings, Optional.of(s("findings 1 and 2, read as stated"))), EvidenceLink.of(position), EvidenceLink.of(statement), EvidenceLink.of(excerpts))));
     FactualContention f2 = new FactualContention(new FactId("RICH-F2"), 2, s("The second rich fact is identified, and its source has no link."),
-        new Anticipated(List.of(Identification.of(s("the rich fixture identification"))), Optional.of(new SourceRef("the evidence to be gathered", Optional.empty()))));
-    FactualContention f3 = new FactualContention(new FactId("RICH-F3"), 3, s("The third rich fact has evidence and is identified further."),
-        new Evidenced(List.of(EvidenceLink.of(PAGE)), List.of(Identification.of(s("more of the same")), new Identification(s("and more"), Optional.empty(), Optional.of(s("by a subpoena"))))));
+        new Anticipated(Optional.of(s("the rich fixture identification")), Optional.empty(), Optional.empty(), Optional.of(new SourceRef("the evidence to be gathered", Optional.empty()))));
+    FactualContention f3 = new FactualContention(new FactId("RICH-F3"), 3, s("The third rich fact is identified, says what, and says how it will be pursued, and its source has a link."),
+        new Anticipated(Optional.of(s("more of the same")), Optional.empty(), Optional.of(s("by a subpoena")), Optional.of(new SourceRef("position 7", Optional.of("evidence/fixture-seven.md")))));
     Body body = new Body(new PurposeStatement(s("A rich fixture paper.")), List.of(c1, c2), List.of(f1, f2, f3), new Denials.NoneStated(s("This rich fixture denies no factual contention.")),
         List.of(new SupportsLink(c1.id(), f1.id(), LinkBasis.SHARED_SOURCE), new SupportsLink(c1.id(), f3.id(), LinkBasis.AUTHOR_STATED), new SupportsLink(c2.id(), f2.id(), LinkBasis.PROPOSED),
             new SupportsLink(c2.id(), f1.id(), LinkBasis.PROPOSED)), new NotRequired());
@@ -138,14 +137,12 @@ public final class PersistenceFixtures {
     LegalContention l2 = new LegalContention(new ContentionId(id + "-L2"), 2, ContentionKind.DEFENSE, Optional.empty(), s("The second fixture defense exists only to be stored."),
         List.of(new NonfrivolousArgument(ArgumentMode.ESTABLISH_NEW_LAW, s("a nonfrivolous argument for establishing new law in the fixture court"), List.of())));
     FactualContention f1 = new FactualContention(new FactId(id + "-F1"), 1, s("The first fixture fact has evidence."),
-        new Evidenced(List.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.of(s("SELECT 1 (a placeholder query)")))),
-            List.of(new Identification(s("the fixture transcript"), Optional.of(s("the witness is available")), Optional.empty()))), Set.of("restraint"));
+        new Evidenced(List.of(EvidenceLink.of(PAGE), new EvidenceLink(ARCHIVE, Optional.of(s("SELECT 1 (a placeholder query)"))))), Set.of("restraint"));
     FactualContention f2 = new FactualContention(new FactId(id + "-F2"), 2, s("The second fixture fact is identified."),
-        new Anticipated(List.of(
-            new Identification(s("the fixture report"), Optional.of(s("an expert is retained")), Optional.of(s("a report is requested"))),
-            Identification.of(s("the fixture log"))), Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))), Set.of("disclosure", "evidence"));
-    FactualContention f3 = new FactualContention(new FactId(id + "-F3"), 3, s("The third fixture fact is identified, with no source."),
-        new Anticipated(List.of(Identification.of(s("the third fixture identification"))), Optional.empty()));
+        new Anticipated(Optional.of(s("the fixture report")), Optional.of(s("an expert is retained")), Optional.of(s("a report is requested")),
+            Optional.of(new SourceRef("position 6", Optional.of("evidence/fixture.md")))), Set.of("disclosure", "evidence"));
+    FactualContention f3 = new FactualContention(new FactId(id + "-F3"), 3, s("The third fixture fact is identified by its own sentence, and states nothing more and no source."),
+        new Anticipated(Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty()));
     List<SupportsLink> links = List.of(new SupportsLink(l1.id(), f1.id(), LinkBasis.SHARED_SOURCE), new SupportsLink(l1.id(), f2.id(), LinkBasis.AUTHOR_STATED),
         new SupportsLink(l2.id(), f3.id(), LinkBasis.PROPOSED));
     return new Body(new PurposeStatement(s("A fixture paper.")), List.of(l1, l2), List.of(f1, f2, f3), denials, links, verification, inquiry);

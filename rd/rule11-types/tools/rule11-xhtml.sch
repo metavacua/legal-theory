@@ -261,10 +261,10 @@
       <sch:assert id="sentences-of-LegalContentionParagraph" role="order" test="h:p[1]/@data-type='StatementSentence' and count(h:p)&gt;=2 and not(h:p[position()&gt;1][not(@data-type='ExistingLawSentence' or @data-type='ArgumentSentence' or @data-type='AnchorsSentence')]) and not(h:p[@data-type='AnchorsSentence'][not(preceding-sibling::h:p[1][@data-type='ArgumentSentence'])])">Rule 11(b)(2) [b.2.existing]: a legal contention holds the contention, then one or more warrants, each a sentence of existing law or a sentence of argument (which may be followed by a sentence of the existing law that it builds on)</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-type='SupportedParagraph']">
-      <sch:assert id="sentences-of-SupportedParagraph" role="order" test="count(h:p)&gt;=2 and h:p[1]/@data-type='StatementSentence' and h:p[2]/@data-type='SupportSentence' and not(h:p[position()&gt;2][not(@data-type='SpecificSentence' or @data-type='LikelySentence' or @data-type='PlanSentence')])">Rule 11(b)(3) [b.3.support]: a factual contention that has evidentiary support holds the contention, the sentence that names the support, and then the details that it has</sch:assert>
+      <sch:assert id="sentences-of-SupportedParagraph" role="order" test="count(h:p)=2 and h:p[1]/@data-type='StatementSentence' and h:p[2]/@data-type='SupportSentence'">Rule 11(b)(3) [b.3.support]: a factual contention that has evidentiary support holds the contention and the sentence that names the support: the rule's two alternatives are exclusive, so it states no identification</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-type='IdentifiedParagraph']">
-      <sch:assert id="sentences-of-IdentifiedParagraph" role="order" test="h:p[1]/@data-type='StatementSentence' and not(h:p[position()&gt;1][not(@data-type='SpecificSentence' or @data-type='LikelySentence' or @data-type='PlanSentence' or (@data-type='IdentifiedAtSentence' and position()=last()))]) and count(h:p[@data-type='IdentifiedAtSentence'])&lt;=1">Rule 11(b)(3) [b.3.identified]: a factual contention that is specifically so identified holds the contention, then the details that it has, and last where the support is likely to be found</sch:assert>
+      <sch:assert id="sentences-of-IdentifiedParagraph" role="order" test="h:p[1]/@data-type='StatementSentence' and not(h:p[position()&gt;1][not(@data-type='SpecificSentence' or @data-type='LikelySentence' or @data-type='PlanSentence' or @data-type='IdentifiedAtSentence')]) and count(h:p[@data-type='SpecificSentence'])&lt;=1 and count(h:p[@data-type='LikelySentence'])&lt;=1 and count(h:p[@data-type='PlanSentence'])&lt;=1 and count(h:p[@data-type='IdentifiedAtSentence'])&lt;=1 and not(h:p[@data-type='SpecificSentence'][preceding-sibling::h:p[@data-type='LikelySentence' or @data-type='PlanSentence' or @data-type='IdentifiedAtSentence']]) and not(h:p[@data-type='LikelySentence'][preceding-sibling::h:p[@data-type='PlanSentence' or @data-type='IdentifiedAtSentence']]) and not(h:p[@data-type='PlanSentence'][preceding-sibling::h:p[@data-type='IdentifiedAtSentence']])">Rule 11(b)(3) [b.3.identified]: a factual contention that is specifically so identified holds the contention, which is what identifies it, and then, in this order and each once at most, what else is identified, why support is likely, the further investigation or discovery, and where the identification is made</sch:assert>
     </sch:rule>
   </sch:pattern>
 
@@ -474,6 +474,13 @@
     <sch:rule context="h:section[@data-id='b_3']/h:section[h:h4='Specifically so identified']/h:section">
       <sch:assert id="b3-identified-no-support" role="identified" test="not(h:p[h:span[1][h:span[1][@class='rule'][.='Evidentiary support']][substring(., string-length(.))=':']])">Rule 11(b)(3) [b.3.identified]: a factual contention specifically so identified has no 'Evidentiary support:' sentence; its support is anticipated, not evidenced</sch:assert>
       <sch:assert id="b3-identified-type" role="identified" test="@data-type='IdentifiedParagraph'">Rule 11(b)(3) [b.3.identified]: a paragraph under 'Specifically so identified' is an IdentifiedParagraph</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+
+  <sch:pattern id="pattern-b3-place-of-identification">
+    <!-- Rule 11(b)(3): the place where an identification is made is a datum and a full stop, and is not labelled: a label would say that the place is what is identified -->
+    <sch:rule context="h:p[@data-type='IdentifiedAtSentence']">
+      <sch:assert id="identified-at-sentence" role="identified" test="count(h:span)=1 and h:span[1]/h:span[1][@class='datum'] and count(h:span[1]/h:span)=2 and not(.//h:span[@class='rule' or @class='content' or @class='numeral']) and substring(., string-length(.))='.'">Rule 11(b)(3) [b.3.identified]: the place where an identification is made is the datum that names it and a full stop, and has no label</sch:assert>
     </sch:rule>
   </sch:pattern>
 

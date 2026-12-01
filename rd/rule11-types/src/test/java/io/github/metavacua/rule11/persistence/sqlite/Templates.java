@@ -1,6 +1,7 @@
 package io.github.metavacua.rule11.persistence.sqlite;
 
 import java.util.LinkedHashMap;
+import java.util.List;
 import java.util.Map;
 
 /**
@@ -33,7 +34,9 @@ final class Templates {
     alternate("factual_contention", "id", "'N1-F2'", "seq", "2");
     add("fact_topic", "fact_id", "'U1-F3'", "topic", "'a topic'");
     add("fact_evidence", "fact_id", "'U1-F3'", "evidence_id", "'EV-PF1'", "derivation", "NULL");
+    setup("fact_evidence", "DELETE FROM identification WHERE fact_id = 'U1-F3'");   // a contention has evidence or is identified, not both
     add("identification", "fact_id", "'U1-F3'", "what", "'a thing'", "why_likely", "'a reason'", "plan", "'a plan'", "source_ref", "NULL", "source_href", "NULL");
+    setup("identification", "DELETE FROM identification WHERE fact_id = 'U1-F3'");   // the base identifies the contention already, and it is identified once
     add("supports_edge", "legal_id", "'U1-L2'", "fact_id", "'U1-F1'", "basis", "'PROPOSED'");
     add("denial", "id", "'N1-D1'", "paper_id", "'N1'", "denies", "'a denial'", "basis", "'WARRANTED_ON_EVIDENCE'");
     add("denial_evidence", "denial_id", "'U1-D2'", "evidence_id", "'EV-PF2'", "derivation", "NULL");
@@ -55,12 +58,17 @@ final class Templates {
   }
 
   private static void add(String table, String... columnsAndLiterals) {
-    BY_TABLE.put(table, new Template(table, pairs(columnsAndLiterals), Map.of()));
+    BY_TABLE.put(table, new Template(table, List.of(), pairs(columnsAndLiterals), Map.of()));
+  }
+
+  private static void setup(String table, String... statements) {
+    Template template = of(table);
+    BY_TABLE.put(table, new Template(table, List.of(statements), template.columns(), template.alternates()));
   }
 
   private static void alternate(String table, String... columnsAndLiterals) {
     Template template = of(table);
-    BY_TABLE.put(table, new Template(table, template.columns(), pairs(columnsAndLiterals)));
+    BY_TABLE.put(table, new Template(table, template.setup(), template.columns(), pairs(columnsAndLiterals)));
   }
 
   private static Map<String, String> pairs(String... columnsAndLiterals) {

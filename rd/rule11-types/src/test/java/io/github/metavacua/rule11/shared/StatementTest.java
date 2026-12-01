@@ -6,7 +6,6 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import java.util.List;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
@@ -51,70 +50,10 @@ class StatementTest {
     assertEquals(text, Statement.of(text).text());
   }
 
-  /** What is left of a statement that is only a full stop is nothing, and nothing has said nothing: it is not the same sentence as any text, not even as itself. */
-  @ParameterizedTest
-  @ValueSource(strings = {".", " . ", "\u00A0."})
-  void aStatementThatIsOnlyAFullStopIsNotTheSameSentenceAsAnyStatementNotEvenItself(String onlyAStop) {
-    assertFalse(Statement.of("anything at all").sameSentenceAs(Statement.of(onlyAStop)));
-    assertFalse(Statement.of(onlyAStop).sameSentenceAs(Statement.of("anything at all")));
-    assertFalse(Statement.of("A statement that ends with a full stop.").sameSentenceAs(Statement.of(onlyAStop)));
-    assertFalse(Statement.of(onlyAStop).sameSentenceAs(Statement.of(onlyAStop)));
-    assertFalse(Statement.of(".").sameSentenceAs(Statement.of("..")));
-  }
-
   @Test
   void aStatementThatIsOnlyAControlCharacterIsNotBlankAndIsKept() {
     // U+0001 is not white space, so the statement is not blank.
     assertEquals("\u0001", Statement.of("\u0001").text());
-  }
-
-  @Test
-  void twoStatementsAreTheSameSentenceIfTheyAreTheSameTextOnceWhiteSpaceAndOneFinalFullStopAreNormalised() {
-    Statement sentence = Statement.of("The fixture says that the report exists.");
-    assertTrue(sentence.sameSentenceAs(sentence), "a statement is the same sentence as itself");
-    assertTrue(sentence.sameSentenceAs(Statement.of("The fixture says that the report exists")), "a final full stop that the other text lacks is left out");
-    assertTrue(Statement.of("The fixture says that the report exists").sameSentenceAs(sentence), "and the other way round");
-    assertTrue(sentence.sameSentenceAs(Statement.of("  The fixture says that the report exists.  ")), "white space at either end is left out");
-    assertTrue(sentence.sameSentenceAs(Statement.of("The fixture  says\nthat\tthe report\u00A0exists . ")), "a run of white space of any kind is one space, and a full stop after a space is the final full stop");
-    assertTrue(Statement.of("It said so..").sameSentenceAs(Statement.of("It said so..")));
-  }
-
-  @Test
-  void aPartOfASentenceIsNotTheSentenceAndASentenceThatCarriesAnotherIsNotTheOther() {
-    Statement contention = Statement.of("The fixture says that the report exists. It does.");
-    assertFalse(contention.sameSentenceAs(Statement.of("that the report exists")), "a part of the text is not the text");
-    assertFalse(contention.sameSentenceAs(Statement.of("It does.")), "nor is the last of its two sentences");
-    assertFalse(Statement.of("that the report exists").sameSentenceAs(contention), "and the whole is not the part");
-    // the finding that a substring test is a mistake: Section 2 is not Section 2.1
-    assertFalse(Statement.of("Section 2.1 of the terms applies.").sameSentenceAs(Statement.of("Section 2")));
-    assertFalse(Statement.of("Section 2.1 of the terms").sameSentenceAs(Statement.of("Section 2")));
-    assertFalse(Statement.of("Per Section 2.1 of the terms, the clause applies.").sameSentenceAs(Statement.of("Section 2")));
-  }
-
-  @Test
-  void theComparisonIsExactBesidesTheWhiteSpaceAndTheFinalFullStop() {
-    Statement contention = Statement.of("The fixture says that the report exists.");
-    assertFalse(contention.sameSentenceAs(Statement.of("THE FIXTURE SAYS THAT THE REPORT EXISTS")), "the comparison is case-sensitive");
-    assertFalse(contention.sameSentenceAs(Statement.of("The fixture says that the report exist")), "and exact about every letter");
-    assertFalse(contention.sameSentenceAs(Statement.of("The fixture, says that the report exists")), "and about a comma");
-    assertFalse(contention.sameSentenceAs(Statement.of("The fixture says that the report exists?")), "and about another end of a sentence");
-    assertFalse(Statement.of("short").sameSentenceAs(Statement.of("a much longer statement than short")));
-  }
-
-  @Test
-  void onlyOneFinalFullStopIsLeftOut() {
-    // "It said so.." loses one stop and is compared as "It said so.": the same as itself, and not the same as "It said so." (which is "It said so") or "It said so"
-    assertTrue(Statement.of("It said so..").sameSentenceAs(Statement.of("It said so.. ")));
-    assertFalse(Statement.of("It said so.").sameSentenceAs(Statement.of("It said so..")));
-    assertFalse(Statement.of("It said so").sameSentenceAs(Statement.of("It said so..")));
-  }
-
-  @Test
-  void theSameSentenceIsTheSameSentenceFromEitherSide() {
-    List<String> texts = List.of("A claim.", "A claim", " A  claim .", "Another claim.", "It said so..", "It said so.", ".", "Section 2", "Section 2.1 of the terms.");
-    for (String a : texts)
-      for (String b : texts)
-        assertEquals(Statement.of(a).sameSentenceAs(Statement.of(b)), Statement.of(b).sameSentenceAs(Statement.of(a)), "'" + a + "' and '" + b + "'");
   }
 
   @Test

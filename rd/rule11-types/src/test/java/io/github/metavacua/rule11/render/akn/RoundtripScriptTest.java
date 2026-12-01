@@ -101,7 +101,7 @@ class RoundtripScriptTest {
             "rule11b3_para_1: evidence differs: hrefs of the original that the regenerated file lacks: ['https://example.invalid/terms']"),
         new Difference("an evidence ref points elsewhere", "<ref href=\"evidence/fixture-findings.md\">the matter's findings 1 and 2</ref>",
             "<ref href=\"evidence/other.md\">the matter's findings 1 and 2</ref>", "rule11b3_para_1: evidence differs"),
-        new Difference("the source of an anticipated contention is lost", "<ref href=\"evidence/fixture-findings.md\">position 6</ref>", "position 6", "rule11b3_para_2: evidence differs"),
+        new Difference("the source of an anticipated contention is lost", "<ref href=\"evidence/fixture-findings.md\">Position 6</ref>", "Position 6", "rule11b3_para_2: evidence differs"),
         new Difference("a heading is changed", "<heading>The fixture law is new.</heading>", "<heading>The fixture law is old.</heading>", "rule11b2_para_2: num/heading differs"),
         new Difference("a number is changed", "<num>2.</num>\n            <heading>The fixture law is new.</heading>", "<num>7.</num>\n            <heading>The fixture law is new.</heading>",
             "rule11b2_para_2: num/heading differs"),

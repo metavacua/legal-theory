@@ -33,6 +33,12 @@ rule spans, whose `data-provision` are `b.lead.presenting`, `b.lead.acts`, `b.le
 of the rule between the caption of (b) and paragraph (1). If the signer gives an account of the inquiry, a second paragraph (`InquiryAccountParagraph`, `b_lead_2`) has one sentence
 (`InquiryAccountSentence`) that is one content span with the origin `<paper>/inquiry`: the account is the signer's own, and the rule does not ask for it.
 
+Subdivision (b)(3) has two subsections, each only if the paper has a contention for it. A factual contention has evidentiary support or is specifically so identified, and not both (the
+rule's two alternatives are exclusive). Under "Evidentiary support" a `SupportedParagraph` holds two sentences: the contention (`StatementSentence`) and the support (`SupportSentence`: the label
+"Evidentiary support:" and the items of evidence). Under "Specifically so identified" an `IdentifiedParagraph` holds the contention's own sentence, which is what identifies it and is said once, and then,
+each only if the signer states it and in this order: what else is identified (`SpecificSentence`), why support is likely (`LikelySentence`), the further investigation or discovery (`PlanSentence`),
+and where the identification is made (`IdentifiedAtSentence`), which is a datum and a full stop and has no label: the place where an identification is made is not what is identified.
+
 ## Sentences, clauses, spans
 
 * A sentence is a `p[@data-type=<simple name of the sentence record>]`. It contains clauses and nothing else.
@@ -71,6 +77,6 @@ signature and the affidavit) or of the contention, fact or denial that the text 
 title  court  proponent  matter  date  purpose  inquiry  denials  affidavit/declarant  affidavit/text  signature/date  signature/digest
 signer[i]/name  signer[i]/contact/address  signer[i]/contact/email  signer[i]/contact/telephone
 <contention>/text  <contention>/heading  <contention>/warrant[i]/authorities/<authority>  <contention>/warrant[i]/argument  <contention>/warrant[i]/anchors/<authority>
-<fact>/text  <fact>/support/<evidence>  <fact>/identification[i]/what  <fact>/identification[i]/why  <fact>/identification[i]/plan  <fact>/source
+<fact>/text  <fact>/support/<evidence>  <fact>/identification/what  <fact>/identification/why  <fact>/identification/plan  <fact>/source
 <denial>/denies  <denial>/support/<evidence>  <denial>/identification/what
 ```
