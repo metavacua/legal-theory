@@ -46,7 +46,7 @@ a change to the grammar breaks the build. The structure is in the grammar and no
 
 The grammar is run by three programs, which are two implementations. `lxml` (libxml2 2.14 bundled) and `xmllint` (libxml2 2.9, the system's) are one implementation family in two builds: they agree because they are the same code at two versions, which
 is worth checking and is not independence. **jing is the independent one**: a different implementation, written in Java, sharing no code with libxml2. It runs by default (`tools/jing_check.sh`, in `run.sh` and in the tests), and it agrees with
-both builds on every verdict (in an experiment that is not part of the build, on the 6,614 documents that the harness makes with all its cases and the six controls: each of the three rejects the same 5,713). Jing found a defect that both libxml2 builds had accepted (an unescaped hyphen in an XML Schema character class), which is why
+both builds on every verdict (in an experiment that is not part of the build, on the 7,190 documents that the harness makes with all its cases and every generic mutant, and the six controls: each of the three rejects the same 6,245). Jing found a defect that both libxml2 builds had accepted (an unescaped hyphen in an XML Schema character class), which is why
 the second implementation is worth having.
 
 **What the grammar cannot see**, and the oracles that do: white space between elements (RELAX NG ignores it); a comment or an instruction (it ignores them too); that identifiers are unique; that the owner of an
@@ -95,7 +95,7 @@ controls with lxml, of three kinds.
 * **Valid changes** are not defects: white space between blocks moved, attributes reordered, one of two signers deleted, an unsigned paper's text edited, the paper renamed consistently, a link added. Every oracle must accept them;
   they show that the oracles are not merely strict.
 * **Generic mutants** are made without thought, by eight operators, of every control: each element of the structure deleted, swapped with the next element, renamed (a heading as the next level, any other as a `div`) and given an
-  attribute that the format does not have; each attribute deleted and changed (an `x` added); the text of each element that holds only text changed (its first character) and emptied. There are about six thousand for the six controls
+  attribute that the format does not have; each attribute deleted and changed (an `x` added); the text of each element that holds only text changed (its first character) and emptied. There are about seven thousand for the six controls
   (the default run takes one in eight of each operator of each control; `--generic-every 1` runs all of them, in some minutes). Every one must be rejected by some oracle, unless it is one that no oracle that reads the structure could see
   (`equivalent()`): a change to what the record says, which only the database cross-check (below) reads, such as the text of a contention in an unsigned paper (a signed paper's digest binds it), an id that no origin names, where a link
   points, the text of the stylesheet, a language tag, a paragraph that the rule lets a paper lack, the order of the details of a contention. The classes are claims and are held both ways: a mutant in a class that some oracle rejects fails the

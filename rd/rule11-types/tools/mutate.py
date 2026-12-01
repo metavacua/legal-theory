@@ -1068,6 +1068,7 @@ DEFERRED = [
     ("alter-the-text-of-a-contention-in-an-unsigned-paper", "valid as a document, so no structural oracle can see it; the database oracle compares the text with the record"),
     ("alter-the-citation-of-an-authority", "likewise: only the record says what the citation of the authority is"),
     ("drop-a-factual-contention-that-the-record-has", "a document with fewer contentions is a valid document; the database oracle knows the paper has one more"),
+    ("keep-a-contention-and-drop-the-contention-that-its-text-names", "a selection that has the one and lacks the other is a valid document; the database oracle reads the references that the preparer typed (contention_reference), and DbCheckScriptTest makes this mutant"),
 ]
 
 

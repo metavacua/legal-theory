@@ -32,7 +32,7 @@ works, and it sits where it is needed. A third-party library is not the platform
 | Digest and hexadecimal text | `java.security.MessageDigest`, `java.util.HexFormat` |
 | Relational storage | `java.sql` (JDBC) |
 | XML, XHTML, Akoma Ntoso | `javax.xml` (DOM, `Transformer`, XSD validation) |
-| Tests | JUnit (the JDK has no test framework); `javax.tools` for the compile-time tests and, with `com.sun.source`, for the two rules about the source |
+| Tests | JUnit (the JDK has no test framework); `javax.tools` for the compile-time tests and, with `com.sun.source`, for the three rules about the source |
 | A database driver | `sqlite-jdbc`, loaded by `DriverManager` at run time (the JDK ships no database) |
 | Layering test | `jdeps` (through `java.util.spi.ToolProvider`), which reads the dependencies of each class from its bytecode, and `java.lang.Class` for the shape of the types |
 
@@ -103,7 +103,8 @@ domain.*              what Rule 11 talks about: regimes, signature, paper, legal
 document.*            the document that Rule 11 specifies, as types: parts, sections, subsections, paragraphs, sentences, clauses, spans
 compose               the only place that turns domain objects into the document
 render                Renderer port; Markdown, XHTML5, Akoma Ntoso; the XML formats build a DOM and one small class checks and writes it
-persistence.sqlite    the only package that imports java.sql; implements the PaperRepository port declared in the domain
+persistence.row       the pure half of persistence: a record for each table, and the two mappers between rows and the model; it imports the model and no database
+persistence.sqlite    the only package that imports java.sql; implements the PaperRepository port declared in the domain, with the rows of persistence.row
 app                   wiring
 ```
 
@@ -148,7 +149,7 @@ A test reads the dependencies of every class from the bytecode, with the JDK's `
 
 ### The document
 
-* One record per kind of part, section, subsection, paragraph and sentence of the document. `RepresentationsPart` is a record of `PurposeSection`, `LegalContentionsSection`, `FactualContentionsSection` and `DenialsSection`, in that order, because the
+* One record per kind of part, section, subsection, paragraph and sentence of the document. `RepresentationsPart` is a record of `LeadInSection`, `PurposeSection`, `LegalContentionsSection`, `FactualContentionsSection` and `DenialsSection`, in that order, because the
   components are in that order. A `LegalContentionParagraph` has a contention sentence and a list of at least one `WarrantPart`. The signature part is `SignaturePart = UnsignedPart | SignedPart`, and the document's type argument says which.
 * Every span of text has exactly one of five sources and there is no other text: `RuleSpan` (words of the rule, from the closed vocabulary `RuleWords`, each constant verified against the rule's text by a test), `Content` (the author's text, unchanged),
   `Datum` (a value formatted from a typed object), `Numeral` (a `Label`, the rule's own label of a subdivision such as `(b)(2)`, or an `Item`, the number of an item such as `7.`: the kind of a numeral is its type, and the number of an item is an `int`),
@@ -178,7 +179,7 @@ A test reads the dependencies of every class from the bytecode, with the JDK's `
 
 ### Rendering and storage
 
-* `Renderer` is the output port; each format is one small final class. The XML formats build an `org.w3c.dom.Document`, and `DomWriter` (35 lines of JDK calls) checks its characters and serialises it with the JDK's `Transformer`; `DomWriter.element`
+* `Renderer` is the output port; each format is one small final class. The XML formats build an `org.w3c.dom.Document`, and `DomWriter` (JDK calls, and the laying out of the elements that hold only elements) checks its characters and serialises it with the JDK's `Transformer`; `DomWriter.element`
   is the one helper that makes an element in a namespace with its attributes.
 * The Akoma Ntoso gives each element two identifiers that do two jobs: the id of the node as its `GUID` (the attribute that the OASIS Naming Convention has for an application's own identifier, which the database and the XHTML know the node by), and an `eId` that `EIds`
   makes from the element's place, by the convention's syntax (`part_b__sec_3__subsec_2__para_2`). The signature, subdivision (a), is in the `conclusions`, where the vocabulary has it, as `blockContainer`s, and the state of the paper is a `docStatus` and a signer a
@@ -200,7 +201,7 @@ A test reads the dependencies of every class from the bytecode, with the JDK's `
 
 1. **The compiler.** The structure is in the types; `-Xlint:all -Werror`; exhaustive switches without `default`.
 2. **Unit tests and compile-time tests.** Every invariant; every "must not compile" claim, by key and line, each with a positive twin.
-3. **Architecture tests.** The dependency rule; no cycles; only the persistence package, and within it only the SQLite adapter, touches `java.sql`; only the render packages touch the JDK's XML; the shape of the types, by reflection; no `default` in a switch over a sealed type and no `null` in the model, read by javac's own parser. Each rule is run over deliberately bad sample classes and sources and must fail there.
+3. **Architecture tests.** The dependency rule; no cycles; only the persistence package, and within it only the SQLite adapter, touches `java.sql`; only the render packages touch the JDK's XML; the shape of the types, by reflection; and, read by javac's own parser, no `default` in a switch over a sealed type (but for the one over an open selector that is listed with its reason), no `null` in the model, and no copy of a collection (`List.copyOf`, `Set.copyOf`, `Map.copyOf`) that is not preceded by a null check of it by name, in any package. Each rule is run over deliberately bad sample classes and sources and must fail there.
 4. **Mapping.** `mapping.md` enumerates, for each phrase of the rule, the interfaces, classes, records, enums and constants that are annotated with its id (`@Provision`); that is all that "carries" means here: the element says that it is made from the phrase, not that it models every word of it.
    A test checks that every modelled phrase has such an element and that no external act has one.
 5. **Independent structure checks of the generated document**, not by the code that built it: a RELAX NG grammar generated from the Java types (a list is one-or-more where the record's constructor refuses an empty one; checked by lxml and `xmllint`, which are libxml2 in two builds, and by jing, which is not libxml2);

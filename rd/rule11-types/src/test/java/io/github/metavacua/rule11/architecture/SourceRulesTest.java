@@ -14,7 +14,7 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
 /**
- * Two rules that only the source can answer, read by javac's own parser ({@link SourceScan}). Design rule 3: every switch over a sealed type or an enum is
+ * Three rules that only the source can answer, read by javac's own parser ({@link SourceScan}). Design rule 3: every switch over a sealed type or an enum is
  * exhaustive without a default branch, so no source of domain, document, compose or render has a {@code default} label (except over an open selector, listed
  * here with the reason). Design rule 2: no {@code null} anywhere in the model, so none in shared, rule, domain, document or compose. And the rule of the records:
  * a component that is a collection is copied when the record is made, and a null is refused first by name ({@code Objects.requireNonNull(x, "x")}), in every package of
