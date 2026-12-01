@@ -77,7 +77,7 @@ generated/fixtures/smallest-signed.akn.xml: PASS
 generated/fixtures/smallest.akn.xml: PASS
 -- the Akoma Ntoso against the XHTML of the same paper (whose words the oracles of the rule have checked), node by node and sentence by sentence
 generated/certification-on-the-record.akn.xml: says what certification-on-the-record.xhtml says (16 nodes, 21 sentences, 5 links)
-generated/certification-on-the-restraint-and-disclosure.akn.xml: says what certification-on-the-restraint-and-disclosure.xhtml says (22 nodes, 31 sentences, 8 links)
+generated/certification-on-the-restraint-and-disclosure.akn.xml: says what certification-on-the-restraint-and-disclosure.xhtml says (21 nodes, 29 sentences, 8 links)
 generated/certification.akn.xml: says what certification.xhtml says (30 nodes, 50 sentences, 17 links)
 generated/fixtures/fixture-signed.akn.xml: says what fixture-signed.xhtml says (25 nodes, 35 sentences, 5 links)
 generated/fixtures/fixture-unsigned.akn.xml: says what fixture-unsigned.xhtml says (23 nodes, 32 sentences, 5 links)

@@ -104,14 +104,6 @@
               <p>Warranted by: a nonfrivolous argument for establishing new law.</p>
             </content>
           </paragraph>
-          <paragraph GUID="rule11b2_para_6" class="legal-contention" eId="part_b__sec_2__para_6" refersTo="#extension-of-law">
-            <num>6.</num>
-            <heading eId="part_b__sec_2__para_6__heading">The reach is not limited to what Anthropic discloses or to Anthropic.</heading>
-            <content eId="part_b__sec_2__para_6__content">
-              <p>Anthropic scopes the safeguards it describes to two models. No patron, consumer or client can trust that Anthropic is not taking similar measures against any other model, product or system, including the Claude Code harness, and the same contentions apply to any other major language-model developer whose contracts, models or software agents carry the same restraint (position 6).</p>
-              <p>Warranted by: the warrants of contentions 1 to 5.</p>
-            </content>
-          </paragraph>
         </section>
         <section GUID="b_3" eId="part_b__sec_3">
           <num>(b)(3)</num>

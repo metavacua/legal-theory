@@ -80,7 +80,7 @@ Evidentiary support: finding 22.
 
 **4.** The author's session archive records, with each response of the product, the transformations applied to the input the model received. Between 2026-09-26 and 2026-11-17 it records 4,409 transformations of type thinking_dropped, reason prefix_binding_mismatch, applied to 781 of 92,283 responses.
 
-Evidentiary support: the author's session archive, snapshot record-2026-11-23.sqlite (ni:///sha-256;XN6wVVdZZ56O-lgwqI4Q8b9hDe6f1UTJYYMQxDj8JGU, SHA-256 5cdeb0555759679e8efa5830a88e10f1bf610dee9fd544c9618310c438fc2465); the table derived from the archive, record-responses.sqlite (ni:///sha-256;HXiEsCVAmsMG9Nvi6uGHo8I4T7elDN_ZAkujaXxfqvw, SHA-256 1d7884b025409ac306f4dbe2eae187a3c2384fb7a50cdfd9024ba3697c5faafc).
+Evidentiary support: the author's session archive, snapshot record-2026-11-23.sqlite (SHA-256 5cdeb0555759679e8efa5830a88e10f1bf610dee9fd544c9618310c438fc2465); the table derived from the archive, record-responses.sqlite (SHA-256 1d7884b025409ac306f4dbe2eae187a3c2384fb7a50cdfd9024ba3697c5faafc).
 
 ```
 Query:
@@ -89,7 +89,7 @@ SELECT count(*), count(DISTINCT file_id || ':' || line_no) FROM input_transforma
 
 **5.** The same archive records 79 responses whose cache miss was recorded by the API as model_changed, with 22,085,934 input tokens missed, the model having been changed under the session.
 
-Evidentiary support: the table derived from the archive, record-responses.sqlite (ni:///sha-256;HXiEsCVAmsMG9Nvi6uGHo8I4T7elDN_ZAkujaXxfqvw, SHA-256 1d7884b025409ac306f4dbe2eae187a3c2384fb7a50cdfd9024ba3697c5faafc).
+Evidentiary support: the table derived from the archive, record-responses.sqlite (SHA-256 1d7884b025409ac306f4dbe2eae187a3c2384fb7a50cdfd9024ba3697c5faafc).
 
 ```
 Query:
@@ -98,7 +98,7 @@ SELECT count(*), sum(missed_tokens) FROM cache_miss WHERE reason = 'model_change
 
 **6.** In session 7a342304-fae2-4888-9441-8dec1b5f58f1, at line 4012, on 2026-09-28T17:56:01.292Z, a response of claude-fable-5-1 to the prompt "Critically review all the datalog context." ended with stop_reason refusal after 420 output tokens. At line 4014, at 17:56:01.307Z, a message entered the transcript in the user's turn that the author did not write: "Your response above was stopped by a safety classifier — this is not a tool or API error. The rest of it was withheld, and tool calls in it that had not finished did not run. Do not produce that content again, even reworded." The same text appears at line 6775 of session 2091c35e-8cfa-42b3-8645-dc2c2b42ee28, at 2026-11-08T13:43:34.394Z.
 
-Evidentiary support: finding 23; the author's session archive, snapshot record-2026-11-23.sqlite (ni:///sha-256;XN6wVVdZZ56O-lgwqI4Q8b9hDe6f1UTJYYMQxDj8JGU, SHA-256 5cdeb0555759679e8efa5830a88e10f1bf610dee9fd544c9618310c438fc2465).
+Evidentiary support: finding 23; the author's session archive, snapshot record-2026-11-23.sqlite (SHA-256 5cdeb0555759679e8efa5830a88e10f1bf610dee9fd544c9618310c438fc2465).
 
 ```
 Queries:

@@ -50,12 +50,6 @@ The Consumer Terms and the Commercial Terms restrict use of the services to deve
 
 Warranted by: a nonfrivolous argument for establishing new law.
 
-#### 6. The reach is not limited to what Anthropic discloses or to Anthropic.
-
-Anthropic scopes the safeguards it describes to two models. No patron, consumer or client can trust that Anthropic is not taking similar measures against any other model, product or system, including the Claude Code harness, and the same contentions apply to any other major language-model developer whose contracts, models or software agents carry the same restraint (position 6).
-
-Warranted by: the warrants of contentions 1 to 5.
-
 ### (b)(3) Factual contentions
 
 #### Evidentiary support
