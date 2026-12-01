@@ -7,6 +7,8 @@ import java.util.Optional;
 
 import org.junit.jupiter.api.Test;
 
+import io.github.metavacua.rule11.render.LinkPolicy;
+
 /** The small types around the renderer: the options and the reference to the metadata. */
 class AknOptionsTest {
 

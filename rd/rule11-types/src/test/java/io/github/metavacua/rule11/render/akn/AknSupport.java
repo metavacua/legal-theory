@@ -28,13 +28,27 @@ import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
 import org.xml.sax.SAXException;
 
+import io.github.metavacua.rule11.render.FileRelativeLinks;
+
 /** What the tests of the Akoma Ntoso renderer share: the metadata and the options a rendering is made with, and a namespace-aware way to read the output. */
 final class AknSupport {
 
   static final String AKN = "http://docs.oasis-open.org/legaldocml/ns/akn/3.0";
 
-  /** The directory of the matter of the paper that the repository holds; evidence in it is linked relative to it. */
+  /** The directory of the matter of the paper that the repository holds, from the root of the repository; evidence in it is linked relative to the file that links it. */
   static final String MATTER_DIRECTORY = "docs/court-record/matters/platform-tos-constitutional-limits/";
+
+  /** The root of the repository: the Maven project is two directories below it. */
+  static final Path ROOT = Path.of("..", "..").toAbsolutePath().normalize();
+
+  /** The directory that the generated files are written to, below the root; what a link is relative to. */
+  static final Path GENERATED = ROOT.resolve("rd/rule11-types/generated");
+
+  /** What the href of a link to the evidence in the matter's directory is, in a file of {@link #GENERATED}. */
+  static final String TO_MATTER = "../../../" + MATTER_DIRECTORY;
+
+  /** The links of a file in {@link #GENERATED}. */
+  static FileRelativeLinks links() { return new FileRelativeLinks(ROOT, ROOT.resolve(MATTER_DIRECTORY), GENERATED); }
 
   /** The repository's own certification, whose metadata block the renderer carries; the Maven project is two directories below the repository's root. */
   static final Path ORIGINAL_CERTIFICATION = Path.of("..", "..", "docs", "court-record", "matters", "platform-tos-constitutional-limits", "rule-11-certification.akn.xml");
@@ -67,7 +81,7 @@ final class AknSupport {
   }
 
   static AknOptions options() {
-    return new AknOptions(Optional.of(new MetaReference("proponent")), new MatterRelativeLinks(MATTER_DIRECTORY));
+    return new AknOptions(Optional.of(new MetaReference("proponent")), links());
   }
 
   /** The renderer that the tests use: the fixtures' metadata, their proponent, and links relative to the matter's directory. */

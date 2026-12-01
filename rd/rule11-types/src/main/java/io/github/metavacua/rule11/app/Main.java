@@ -20,13 +20,13 @@ import io.github.metavacua.rule11.domain.paper.UnsignedPaper;
 import io.github.metavacua.rule11.domain.regime.Regime;
 import io.github.metavacua.rule11.domain.regime.RegimeCatalogue;
 import io.github.metavacua.rule11.persistence.sqlite.SqlitePaperRepository;
+import io.github.metavacua.rule11.render.FileRelativeLinks;
 import io.github.metavacua.rule11.render.MarkdownRenderer;
 import io.github.metavacua.rule11.render.Renderer;
 import io.github.metavacua.rule11.render.XhtmlRenderer;
 import io.github.metavacua.rule11.render.akn.AknMeta;
 import io.github.metavacua.rule11.render.akn.AknOptions;
 import io.github.metavacua.rule11.render.akn.AknRenderer;
-import io.github.metavacua.rule11.render.akn.MatterRelativeLinks;
 import io.github.metavacua.rule11.render.akn.MetaReference;
 import io.github.metavacua.rule11.shared.Statement;
 
@@ -34,9 +34,11 @@ import io.github.metavacua.rule11.shared.Statement;
  * Writes a paper that is in the database, and selections of it, in every format. This is the wiring of the project: it knows the store, the composer and
  * the renderers, and nothing of the model knows it.
  *
- * <p>Usage: {@code Main <data.sqlite> <output directory> <original certification.akn.xml> <matter directory> <proponent> <paper id> <name> [<suffix>=<topics>=<title>]...}.
+ * <p>Usage: {@code Main <data.sqlite> <output directory> <original certification.akn.xml> <repository root> <matter directory> <proponent> <paper id> <name> [<suffix>=<topics>=<title>]...}.
  * The metadata of the Akoma Ntoso is carried from the original certification, and {@code proponent} names the element of it that describes whoever presents
- * the paper (the {@code eId} of a person in the metadata). The paper is written as {@code <name>.md}, {@code <name>.xhtml} and {@code <name>.akn.xml}. Each selection is the paper restricted to the factual
+ * the paper (the {@code eId} of a person in the metadata). The matter directory is in the repository, as a path from its root: the links of the paper are paths from there, or from
+ * the matter directory, or URIs, and the Akoma Ntoso holds them relative to the output directory ({@link FileRelativeLinks}), so that they resolve from the files that are written there.
+ * The paper is written as {@code <name>.md}, {@code <name>.xhtml} and {@code <name>.akn.xml}. Each selection is the paper restricted to the factual
  * contentions that carry any of the comma-separated topics, and the legal contentions that rely on them, written the same way as
  * {@code <name>-<suffix>}; its title is the author's, given here, as the rule gives a paper no title of its own.
  */
@@ -45,29 +47,30 @@ public final class Main {
   private Main() { }
 
   public static void main(String[] args) throws IOException {
-    if (args.length < 7) {
-      System.err.println("usage: Main <data.sqlite> <output directory> <original certification.akn.xml> <matter directory> <proponent> <paper id> <name> [<suffix>=<topics>=<title>]...");
+    if (args.length < 8) {
+      System.err.println("usage: Main <data.sqlite> <output directory> <original certification.akn.xml> <repository root> <matter directory> <proponent> <paper id> <name> [<suffix>=<topics>=<title>]...");
       System.exit(2);
     }
     Path database = Path.of(args[0]).toAbsolutePath();
     Path out = Path.of(args[1]);
     AknMeta meta = AknMeta.read(Path.of(args[2]));
-    String matterDirectory = args[3];
-    String proponent = args[4];
-    PaperId id = new PaperId(args[5]);
-    String name = args[6];
+    Path root = Path.of(args[3]);
+    Path matterDirectory = root.resolve(args[4]);
+    String proponent = args[5];
+    PaperId id = new PaperId(args[6]);
+    String name = args[7];
 
     SqlitePaperRepository papers = new SqlitePaperRepository("jdbc:sqlite:" + database, RegimeCatalogue.standard());
     Paper<? extends Regime> paper = papers.find(id).orElseThrow(() -> new IllegalArgumentException("no paper " + id + " in " + database));
 
     List<Renderer> renderers = List.of(new MarkdownRenderer(), new XhtmlRenderer(),
-        new AknRenderer(meta, new AknOptions(Optional.of(new MetaReference(proponent)), new MatterRelativeLinks(matterDirectory))));
+        new AknRenderer(meta, new AknOptions(Optional.of(new MetaReference(proponent)), new FileRelativeLinks(root, matterDirectory, out))));
     Rule11Composer composer = new Rule11Composer();
     Files.createDirectories(out);
 
     write(out, name, renderers, composer, paper);
 
-    for (int i = 7; i < args.length; i++) {
+    for (int i = 8; i < args.length; i++) {
       String[] selection = args[i].split("=", 3);
       if (selection.length != 3) throw new IllegalArgumentException("a selection is <suffix>=<topics>=<title>: " + args[i]);
       if (!(paper instanceof UnsignedPaper<? extends Regime> unsigned)) {

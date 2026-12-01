@@ -58,7 +58,8 @@ import io.github.metavacua.rule11.shared.Checks;
  * <ul>
  * <li>{@code meta}: the metadata block. Its {@code identification} is derived from the paper, as the Naming Convention has it ({@link FrbrIdentity}), so that
  * each paper, and each selection of a paper, has IRIs of its own; the rest of the block (the classification, the references) belongs to the matter and is carried
- * as it was found in the {@link AknMeta} the renderer was made with;</li>
+ * as it was found in the {@link AknMeta} the renderer was made with, except that a relative {@code href} in it is made relative to the file, as every link of the
+ * document is;</li>
  * <li>{@code preface}: the identity of the paper. A {@code p} holds the {@code docTitle}; then one {@code p} for each sentence of the identity, in which what the
  * vocabulary has an element for is marked: the category of the paper is a {@code docType}, the court a {@code courtType}, who presents the paper a {@code docProponent}
  * (with the {@code refersTo} that the {@link AknOptions} give) and when a {@code docDate} whose {@code date} is the date in ISO 8601. The element holds the datum
@@ -88,7 +89,8 @@ import io.github.metavacua.rule11.shared.Checks;
  * specified in {@code spec/akn-format.md}, and {@code spec/rule11-akn.sch} states what the Akoma Ntoso schema cannot. For the repository's certification:
  *
  * <pre>{@code
- * AknOptions options = new AknOptions(new MatterRelativeLinks("docs/court-record/matters/platform-tos-constitutional-limits"))
+ * Path root = Path.of("..", "..");
+ * AknOptions options = new AknOptions(new FileRelativeLinks(root, root.resolve("docs/court-record/matters/platform-tos-constitutional-limits"), Path.of("generated")))
  *     .withProponent(MetaReference.parse("#mclean"));
  * AknRenderer akn = new AknRenderer(AknMeta.read(Path.of("docs/court-record/matters/platform-tos-constitutional-limits/rule-11-certification.akn.xml")), options);
  * String xml = akn.render(new Rule11Composer().compose(paper));
@@ -172,7 +174,22 @@ public final class AknRenderer implements Renderer {
     identification(metadata, id);
     for (org.w3c.dom.Node carried = meta.element().getFirstChild(); carried != null; carried = carried.getNextSibling()) {
       boolean identification = carried instanceof Element e && AknMeta.NAMESPACE.equals(e.getNamespaceURI()) && "identification".equals(e.getLocalName());
-      if (!identification) metadata.appendChild(metadata.getOwnerDocument().importNode(carried, true));
+      if (identification) continue;
+      org.w3c.dom.Node copy = metadata.getOwnerDocument().importNode(carried, true);
+      if (copy instanceof Element element) rebase(element);
+      metadata.appendChild(copy);
+    }
+  }
+
+  /**
+   * A relative {@code href} of the carried metadata (the reference to the matter, {@code README.md}) is relative to the directory that the original certification was in, and
+   * the document is written to another: the link policy makes it relative to the file, as it makes the href of every {@code ref}. The {@code href} that are URIs, paths
+   * from the root of a server (the Akoma Ntoso ontology) and fragments are not files, and the policy keeps them.
+   */
+  private void rebase(Element element) {
+    if (element.hasAttribute("href")) element.setAttribute("href", options.links().href(element.getAttribute("href")));
+    for (org.w3c.dom.Node child = element.getFirstChild(); child != null; child = child.getNextSibling()) {
+      if (child instanceof Element e) rebase(e);
     }
   }
 

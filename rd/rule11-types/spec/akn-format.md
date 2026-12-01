@@ -48,9 +48,16 @@ no numeral is only a `heading`; a node with no heading has neither.
 A paragraph's `content` holds one `p` for each sentence of the paragraph, in order. The text of the `p` is the text of the sentence, exactly: no white space
 is added at its start, at its end, or inside it. An element that holds text (`p`, `num`, `heading`, `docTitle`, `docType`, `courtType`, `docProponent`, `docDate`, `docStatus`, `signature`, `ref`) has no
 white space but the text's own. A datum that links to its source (a piece of evidence, an authority, the place where an identification is made) is a
-`ref[@href]` whose text is the datum's text; the href is the datum's link as the `LinkPolicy` of the renderer gives it (for the repository's certification:
-relative to the matter's directory, with the prefix `docs/court-record/matters/platform-tos-constitutional-limits/` removed; an absolute URI such as
-`https://...` or `ni:///sha-256;...` unchanged). Any other datum is text.
+`ref[@href]` whose text is the datum's text; the href is the datum's link as the `LinkPolicy` of the renderer gives it. For the repository's certification
+(`FileRelativeLinks`) it is relative to the directory of the file that holds it, so that it resolves from the file wherever the repository is: in `generated/`,
+`../../../docs/court-record/matters/platform-tos-constitutional-limits/evidence/e.md`. An absolute URI such as `https://...` or `ni:///sha-256;...` is kept, as is a
+path from the root of a server (the Akoma Ntoso ontology) and a fragment. The data names a file of the repository in either of two ways, which the policy takes as one:
+a path from the root of the repository, if it is in the matter's directory (`docs/court-record/matters/m/evidence/e.md`), and a path from the matter's directory
+(`evidence/e.md`, the places where an identification is made: that is how the repository's own certification gives its links). A link that is not a URI (a space is `%20`) is refused.
+Any other datum is text.
+
+A relative `href` in the metadata that is carried is a link too, and the policy rewrites it in the same way: the reference to the matter is `README.md` in the original
+certification, which is in the matter's directory, and `../../../docs/court-record/matters/platform-tos-constitutional-limits/README.md` in a file in `generated/`.
 
 ## Identifiers
 
@@ -128,7 +135,7 @@ date), a `date` element must have its `date` attribute, and the renderer does no
 block, which belongs to the matter and not to the paper (the classification, the references: the keywords, the person who is the author, the role of an author, the
 concepts that a warrant refers to, the reference to the matter), is carried as it was found in the repository's original certification, into every document the
 renderer writes: the elements, their namespaces, their attributes (in the order that the JDK's DOM keeps them, which is alphabetical) and their text are carried;
-the white space that only lays the original out between elements is not, and comments and processing instructions are not. The identification that the original has
+the white space that only lays the original out between elements is not, and comments and processing instructions are not; a relative `href` is made relative to the file (see Nodes). The identification that the original has
 identifies the original, a hand-made file, and is not carried. The rest of the document points into the references: `docProponent/@refersTo`, the `href` and `as` of
 every `FRBRauthor`, and the `refersTo` of a legal contention (`#existing-law`, `#extension-of-law`, `#new-law`) name elements of `meta/references` by `eId`, and the
 Schematron rule `refers-to-resolves` checks that the `refersTo` are there.
@@ -170,4 +177,4 @@ The Schematron rules `work-iri` to `identification-author-is-the-proponent` (`sp
 | the OASIS schema `akomantoso30.xsd` | `AknXsdTest` (the JDK's validator), `xmllint --schema` | that the file is Akoma Ntoso 3.0 |
 | the rules of Rule 11 | `spec/rule11-akn.sch`, run by `AknSchematronTest` and `HandMadePairTest` on the JDK's own XSLT processor (`tools/Schematron.java`), and by `run.sh` on that and on lxml's (`tools/schematron_check.py`): two XSLT engines running the one ISO skeleton in `spec/iso-schematron` (what is independent is the engine, not the Schematron compiler), which `SchematronEnginesTest` requires to agree; libxml2's own Schematron cannot compile it | what the schema cannot state: the structure of (a) and (b), the state of the paper, that a contention is warranted and a factual contention has its evidence, that ids and references are what they should be, that nothing is empty or padded |
 | content preservation | `tools/roundtrip.py` | that what the repository's certification says is what the regenerated file says, by content and not by layout |
-| references | `tools/resolve_refs.py` | that every relative `ref/@href`, and the `href` of the `TLCReference` of the metadata that names the matter, names a file or a directory that exists (the `TLCPerson`, `TLCRole` and `TLCConcept` hrefs are paths of the Akoma Ntoso ontology, not files) |
+| references | `tools/resolve_refs.py` | that every relative `ref/@href`, and the `href` of the `TLCReference` of the metadata that names the matter, names a file or a directory that exists, from the directory that the file is in (the `TLCPerson`, `TLCRole` and `TLCConcept` hrefs are paths of the Akoma Ntoso ontology, not files) |

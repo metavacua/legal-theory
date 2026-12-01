@@ -107,11 +107,18 @@ class AknRendererTest {
     return children(meta).stream().filter(e -> !e.getLocalName().equals("identification")).toList();
   }
 
+  /** The block as the renderer writes it: a relative href of a reference (to the matter: {@code README.md}) is relative to the file that holds it, and not to the original's directory. */
+  private static Element rebased(Element block) {
+    Element copy = (Element) block.cloneNode(true);
+    for (Element reference : elements(copy, "TLCReference")) reference.setAttribute("href", AknSupport.TO_MATTER + reference.getAttribute("href"));
+    return copy;
+  }
+
   private static void assertCarried(Element expectedMeta, Element actualMeta) {
     List<Element> expected = carried(expectedMeta);
     List<Element> actual = carried(actualMeta);
     assertEquals(expected.stream().map(Element::getLocalName).toList(), actual.stream().map(Element::getLocalName).toList(), "the blocks of the metadata that are carried");
-    for (int i = 0; i < expected.size(); i++) assertSameTree(expected.get(i), actual.get(i), expected.get(i).getLocalName());
+    for (int i = 0; i < expected.size(); i++) assertSameTree(rebased(expected.get(i)), actual.get(i), expected.get(i).getLocalName());
   }
 
   @Test
@@ -145,7 +152,7 @@ class AknRendererTest {
   @Test
   void elementsAndAttributesOfOtherNamespacesAreWrittenInTheirNamespacesAndReadBackAsTheyWere() {
     String meta = "<meta xmlns=\"" + AKN + "\" xmlns:x=\"urn:example:x\"><proprietary source=\"#proponent\" x:flag=\"1\"><x:thing a=\"1\" xml:lang=\"fr\">text</x:thing><bare xmlns=\"\" b=\"2\"/></proprietary></meta>";
-    AknRenderer other = new AknRenderer(meta, new AknOptions(new MatterRelativeLinks(AknSupport.MATTER_DIRECTORY)));
+    AknRenderer other = new AknRenderer(meta, new AknOptions(AknSupport.links()));
     String xml = other.render(document(Fixtures.smallest()));
     Document dom = AknSupport.parse(xml);
     Element thing = (Element) dom.getElementsByTagNameNS("urn:example:x", "thing").item(0);
@@ -164,7 +171,7 @@ class AknRendererTest {
     String meta = "<meta xmlns=\"" + AKN + "\"><identification source=\"#x\"/></meta>";
     IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> new AknRenderer(meta, AknSupport.options()));
     assertTrue(e.getMessage().contains("#proponent"), e.getMessage());
-    new AknRenderer(meta, new AknOptions(new MatterRelativeLinks(AknSupport.MATTER_DIRECTORY)));
+    new AknRenderer(meta, new AknOptions(AknSupport.links()));
   }
 
   // ------------------------------------------------------------------------------------------------ the preface
@@ -202,7 +209,7 @@ class AknRendererTest {
 
   @Test
   void theProponentHasNoRefersToWhenTheOptionsNameNoProponent() {
-    AknRenderer without = new AknRenderer(AknSupport.metaXml(), new AknOptions(new MatterRelativeLinks(AknSupport.MATTER_DIRECTORY)));
+    AknRenderer without = new AknRenderer(AknSupport.metaXml(), new AknOptions(AknSupport.links()));
     Document dom = AknSupport.parse(without.render(document(Fixtures.everyKind())));
     assertFalse(elements(dom, "docProponent").get(0).hasAttribute("refersTo"));
   }
@@ -490,17 +497,19 @@ class AknRendererTest {
     assertEquals("Evidentiary support: the fixture web page (2000-01-02); the fixture excerpts (SHA-256 ffffffff…).", support.getTextContent());
     assertEquals(List.of(), hrefs(byGuid(dom, "FX-L2")), "a datum without a link is text");
     assertEquals(List.of("https://example.invalid/fixture-v-fixture"), hrefs(byGuid(dom, "FX-L1")));
-    assertEquals(List.of("evidence/fixture.md"), hrefs(byGuid(dom, "FX-F2")));
+    assertEquals(List.of(AknSupport.TO_MATTER + "evidence/fixture.md"), hrefs(byGuid(dom, "FX-F2")));
     assertEquals(List.of("https://example.invalid/page"), hrefs(byGuid(dom, "FX-D1")));
     assertEquals(List.of(), hrefs(byGuid(dom, "b_1_1")));
   }
 
   @Test
-  void theLinkPolicyDecidesTheHref() {
+  void theLinkPolicyDecidesTheHrefOfARefAndOfTheCarriedMetadata() {
     AknRenderer prefixed = new AknRenderer(AknSupport.metaXml(), new AknOptions(link -> "urn:link:" + link));
     Document dom = AknSupport.parse(prefixed.render(document(Fixtures.everyKind())));
     assertEquals(List.of("urn:link:https://example.invalid/page", "urn:link:https://example.invalid/excerpts"), hrefs(byGuid(dom, "FX-F1")));
     assertEquals(List.of("urn:link:evidence/fixture.md"), hrefs(byGuid(dom, "FX-F2")));
+    assertEquals("urn:link:README.md", elements(dom, "TLCReference").get(0).getAttribute("href"), "an href of the carried metadata is a link too: the policy is asked, and decides");
+    assertEquals("urn:link:/ontology/person/akn/Fixture", elements(dom, "TLCPerson").get(0).getAttribute("href"));
   }
 
   @Test
@@ -510,9 +519,10 @@ class AknRendererTest {
   }
 
   @Test
-  void evidenceInTheMatterDirectoryIsLinkedRelativeToItAndOtherLinksAreKept() {
+  void aLinkToTheEvidenceOfTheMatterIsRelativeToTheFileWhichEverWayTheDataNamesItAndAUriIsKept() {
     Document dom = dom(AknPapers.evidenceInTheMatter());
-    assertEquals(List.of("evidence/fixture-findings.md", "ni:///sha-256;f4OxZX_x_FO5LcGBSKHWXfwtSx-j1ncoSt3SABJtkGk", "docs/other/fixture.md"), hrefs(byGuid(dom, "FX-V1")));
+    String file = AknSupport.TO_MATTER + "evidence/fixture-findings.md";
+    assertEquals(List.of(file, "ni:///sha-256;f4OxZX_x_FO5LcGBSKHWXfwtSx-j1ncoSt3SABJtkGk", file), hrefs(byGuid(dom, "FX-V1")));
   }
 
   @Test
@@ -523,7 +533,7 @@ class AknRendererTest {
     assertEquals(d.representations().factual().supported().orElseThrow().paragraphs().getFirst().sentences().stream().map(Sentence::text).toList(), sentenceTexts(paragraph));
     assertTrue(sentenceTexts(paragraph).get(0).contains("<angle brackets> & \"double quotes\" and 'single quotes'"));
     assertTrue(sentenceTexts(paragraph).get(0).contains("😀"));
-    assertEquals(List.of("https://example.invalid/search?a=1&b=<2>&c=\"3\""), hrefs(paragraph));
+    assertEquals(List.of("https://example.invalid/search?a=1&b='2'&c=3"), hrefs(paragraph), "an ampersand and an apostrophe, which a URI may have, are written as XML escapes them and read back");
     assertTrue(AknXsd.errors(renderer.render(d)).isEmpty());
   }
 
@@ -534,7 +544,9 @@ class AknRendererTest {
     String xml = akn(Fixtures.withPurpose(purpose));
     assertTrue(xml.contains("line one&#13;\nline two"), "the carriage return is a character reference, for a parser would read a raw one as a line feed: " + xml);
     assertEquals(List.of(purpose), sentenceTexts(byGuid(AknSupport.parse(xml), "b_1_1")));
-    assertEquals(List.of(source), hrefs(byGuid(dom(Fixtures.withEvidenceAt(source)), "FX-F4")), "an attribute value keeps them too: a parser turns an unescaped one into a space");
+    AknRenderer asItIs = new AknRenderer(AknSupport.metaXml(), new AknOptions(link -> link));   // the link is not a URI: a policy that keeps it is what shows what the writer does with it
+    Document linked = AknSupport.parse(asItIs.render(document(Fixtures.withEvidenceAt(source))));
+    assertEquals(List.of(source), hrefs(byGuid(linked, "FX-F4")), "an attribute value keeps them too: a parser turns an unescaped one into a space");
   }
 
   @Test

@@ -9,6 +9,7 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
+import java.util.Optional;
 import java.util.stream.Stream;
 
 import org.junit.jupiter.api.BeforeEach;
@@ -18,6 +19,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
 
 import io.github.metavacua.rule11.compose.Rule11Composer;
+import io.github.metavacua.rule11.render.FileRelativeLinks;
 import io.github.metavacua.rule11.verify.Tool;
 
 /**
@@ -61,12 +63,31 @@ class RoundtripScriptTest {
     assertTrue(result.output().contains("not carried (not differences): 1 refs inside contention texts, 1 sql blocks"), result.output());
   }
 
+  /** The layout of the repository: the original certification is in the matter's directory, and the file that the renderer writes is in another directory, with its links relative to it. */
   @Test
-  void whatTheRendererWritesForThePaperHasNoDifferenceFromTheOriginalThatPaperWasLiftedFrom(@TempDir Path dir) throws IOException {
-    Path regenerated = Files.writeString(dir.resolve("rendered.akn.xml"), AknSupport.renderer().render(new Rule11Composer().compose(AknPapers.certificationShape())));
-    Tool.Result result = Tool.python(SCRIPT, original(dir), regenerated);
+  void whatTheRendererWritesForThePaperHasNoDifferenceFromTheOriginalThatPaperWasLiftedFrom(@TempDir Path repository) throws IOException {
+    Path matter = Files.createDirectories(repository.resolve(AknSupport.MATTER_DIRECTORY));
+    Path generated = Files.createDirectories(repository.resolve("rd/rule11-types/generated"));
+    AknRenderer renderer = new AknRenderer(AknSupport.metaXml(), new AknOptions(Optional.of(new MetaReference("proponent")), new FileRelativeLinks(repository, matter, generated)));
+    Path regenerated = Files.writeString(generated.resolve("rendered.akn.xml"), renderer.render(new Rule11Composer().compose(AknPapers.certificationShape())));
+    Tool.Result result = Tool.python(SCRIPT, original(matter), regenerated);
     assertEquals(0, result.exit(), result.output());
     assertEquals("paragraphs compared: 6 | differences: 0", result.lastLine());
+    assertTrue(Files.readString(regenerated).contains("href=\"../../../" + AknSupport.MATTER_DIRECTORY + "evidence/fixture-findings.md\""), "the regenerated file spells the link as its directory needs it");
+  }
+
+  @Test
+  void anHrefIsComparedByTheFileItNamesFromItsOwnDirectoryAndNotByItsSpelling(@TempDir Path dir) throws IOException {
+    Path original = original(dir);
+    Path sub = Files.createDirectories(dir.resolve("sub"));
+    String xml = resource("roundtrip-regenerated.akn.xml");
+    Path samefile = Files.writeString(sub.resolve("regenerated.akn.xml"), xml.replace("href=\"evidence/fixture-findings.md\"", "href=\"../evidence/fixture-findings.md\""));
+    Tool.Result same = Tool.python(SCRIPT, original, samefile);
+    assertEquals(0, same.exit(), "the original's evidence/fixture-findings.md, and ../evidence/fixture-findings.md from the directory below it, are one file: " + same.output());
+    Path other = Files.writeString(sub.resolve("other.akn.xml"), xml);
+    Tool.Result different = Tool.python(SCRIPT, original, other);
+    assertEquals(1, different.exit(), "the same spelling from the directory below names another file: " + different.output());
+    assertTrue(different.output().contains("evidence differs: hrefs of the original that the regenerated file lacks: ['evidence/fixture-findings.md']"), different.output());
   }
 
   @Test

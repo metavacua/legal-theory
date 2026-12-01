@@ -26,8 +26,11 @@ WHAT IS COMPARED, for each pair (a difference in any makes the exit status 1):
             prepositions): the original joins two warrants with ', and ' and the regenerated file does not. The two must have the SAME words, the same number
             of times, in any order. The p that start with 'Existing law:' (the authorities an argument builds on) are not warrants and are not compared; a p of
             a legal contention that is neither the contention, a warrant nor existing law is a difference.
-  evidence  for a factual contention or one that will likely have support: the hrefs of the refs the original has after ' Source:'. Every one of them must
-            be the href of a ref in the regenerated paragraph's sentences after the first. (The regenerated file may carry more.)
+  evidence  for a factual contention or one that will likely have support: the refs the original has after ' Source:'. Every one of them must be a ref in
+            the regenerated paragraph's sentences after the first, that names the same thing: an href is a name for a file only from the directory of the file
+            that holds it, so a relative href is compared as the path that it makes from its own file's directory (the original's 'evidence/e.md', beside the
+            matter's files, and the regenerated file's '../../../docs/court-record/matters/m/evidence/e.md', in generated/, are one file), and an href that is a
+            URI, a path from the root of a server or a fragment as it is. (The regenerated file may carry more.)
 NOT COMPARED, and reported (they are not differences): the refs inside the contention's own text, which the typed model does not carry (the text is carried);
 the sql blocks of the original, which the typed model does not carry; the preface and the metadata block, which are not paragraphs.
 
@@ -37,9 +40,11 @@ contention's text is compared exactly.
 
 The last line is a summary. Exit status: 0 if there is no difference, 1 if there is one, 2 if the files cannot be read.
 """
+import os
 import re
 import sys
 from collections import Counter
+from urllib.parse import unquote
 
 from lxml import etree
 
@@ -52,6 +57,17 @@ UNCLASSED_SECTIONS = {"(b)(1)", "(b)(4)"}
 #: Words that carry no content of a warrant. The original joins its two warrants with ', and '; the regenerated file puts each in a p of its own.
 FUNCTION_WORDS = frozenset(
     "a an the and or but nor so as of to for in on at by with from into than that this these those such it its is are be been was were".split())
+
+
+SCHEME = re.compile(r"^[A-Za-z][A-Za-z0-9+.-]*:")
+
+
+def names(href, directory):
+    """What an href names, from the directory of the file that holds it: a URI, a path from the root of a server and a fragment as they are, any other as the path that it makes."""
+    if SCHEME.match(href) or href.startswith("#") or href.startswith("/"):
+        return href
+    path, rest = re.match(r"([^#?]*)(.*)", href, re.S).groups()
+    return os.path.normpath(os.path.join(directory, unquote(path))) + rest
 
 
 def flat(text):
@@ -89,7 +105,8 @@ def child_text(par, name):
 class Paragraph:
     """What is compared of one paragraph of either file."""
 
-    def __init__(self, par, original):
+    def __init__(self, par, original, directory):
+        self.directory = directory
         self.eid, self.cls, self.refers = identity(par, original), par.get("class"), par.get("refersTo")
         self.num, self.heading = child_text(par, "num"), child_text(par, "heading")
         ps = par.xpath("a:content/a:p", namespaces=NS)
@@ -108,7 +125,7 @@ class Paragraph:
             cut = full.rfind(MARKER[self.cls]) if self.cls in MARKER and k == 0 else -1
             body, tail = (full[:cut], full[cut + 1:]) if cut > 0 else (full, "")
             for i, ref in enumerate(refs):
-                (self.tail_refs if cut > 0 and full.find("\x00%d\x00" % i) > cut else self.inline_refs).append(ref.get("href"))
+                (self.tail_refs if cut > 0 and full.find("\x00%d\x00" % i) > cut else self.inline_refs).append(Ref(ref.get("href"), self.directory))
             self.sentences.append(re.sub("\x00\\d+\x00", "", body))
             self.tails.append(re.sub("\x00\\d+\x00", "", tail))
 
@@ -118,13 +135,20 @@ class Paragraph:
             refs = []
             self.sentences.append(flat(re.sub("\x00\\d+\x00", "", text_with_refs(p, refs))))
             if k > 0:
-                self.refs.extend(r.get("href") for r in refs)
+                self.refs.extend(Ref(r.get("href"), self.directory) for r in refs)
             else:
-                self.inline_refs.extend(r.get("href") for r in refs)
+                self.inline_refs.extend(Ref(r.get("href"), self.directory) for r in refs)
 
     @property
     def text(self):
         return self.sentences[0] if self.sentences else ""
+
+
+class Ref:
+    """The href of a ref as its file spells it, and what it names."""
+
+    def __init__(self, href, directory):
+        self.href, self.names = href, names(href, directory)
 
 
 def identity(paragraph, original):
@@ -133,17 +157,18 @@ def identity(paragraph, original):
 
 
 def classed(tree):
-    return {identity(p, tree.original): Paragraph(p, tree.original) for p in tree.paragraphs if p.get("class")}
+    return {identity(p, tree.original): tree.read(p) for p in tree.paragraphs if p.get("class")}
 
 
 class Tree:
     def __init__(self, path, original):
         self.original = original
         self.root = etree.parse(path)
+        self.directory = os.path.dirname(os.path.abspath(path))
         self.paragraphs = self.root.xpath("//a:mainBody//a:paragraph", namespaces=NS)
 
     def read(self, par):
-        return Paragraph(par, self.original)
+        return Paragraph(par, self.original, self.directory)
 
     def unclassed_by_section(self):
         """For each section whose num is in UNCLASSED_SECTIONS, its unclassed paragraphs in order."""
@@ -198,7 +223,8 @@ def compare(orig, regen):
         for sentence in foreign:
             found.append(("warrant", "the regenerated file has a sentence that is neither a warrant nor existing law: %r" % sentence))
     if orig.cls in (FACTUAL, ANTICIPATED):
-        lost = sorted(set(orig.tail_refs) - set(regen.refs))
+        kept = {ref.names for ref in regen.refs}
+        lost = sorted(ref.href for ref in orig.tail_refs if ref.names not in kept)
         if lost:
             found.append(("evidence", "hrefs of the original that the regenerated file lacks: %s" % lost))
     return found

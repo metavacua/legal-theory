@@ -51,7 +51,7 @@ step "4. read the paper from the database and write it, and two selections of it
 rm -rf "$GEN"
 mkdir -p "$GEN"
 java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -cp "target/classes:$(cat target/runtime-classpath.txt)" io.github.metavacua.rule11.app.Main \
-  "$DB" "$GEN" "$ORIGINAL" "$MATTER" mclean P1 certification \
+  "$DB" "$GEN" "$ORIGINAL" "$ROOT" "$MATTER" mclean P1 certification \
   "on-the-record=record=Certification under Federal Rule of Civil Procedure 11(b), as it concerns the record of use" \
   "on-the-restraint-and-disclosure=restraint,disclosure=Certification under Federal Rule of Civil Procedure 11(b), as it concerns the restraint and its disclosure"
 mkdir -p "$GEN/fixtures"
@@ -83,10 +83,8 @@ cp target/fixture-documents/* target/fixture-documents-akn/* "$GEN/fixtures/"
   python3 -I tools/schematron_check.py spec/rule11-akn.sch "${AKN[@]}"
   echo "-- the same rules on the JDK's own XSLT engine (XSLTC)"
   java tools/Schematron.java spec/rule11-akn.sch "${AKN[@]}" 2>&1 | grep -v 'Picked up'
-  echo "-- the references of the paper and its selections (the controls link to placeholders: their matter does not exist)"
-  for f in "$GEN"/*.akn.xml; do
-    echo -n "$(basename "$f"): "; python3 -I tools/resolve_refs.py "$f" "$MATTER_DIR"
-  done
+  echo "-- the references of the paper and its selections, from the directory of each file (the controls link to placeholders: their matter does not exist)"
+  python3 -I tools/resolve_refs.py "$GEN"/*.akn.xml
   echo "-- what the original certification says and the regenerated one says"
   python3 -I tools/roundtrip.py "$ORIGINAL" "$GEN/certification.akn.xml"
 

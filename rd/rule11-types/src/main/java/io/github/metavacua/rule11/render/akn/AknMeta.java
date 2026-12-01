@@ -18,7 +18,8 @@ import org.xml.sax.InputSource;
 /**
  * The metadata block of an Akoma Ntoso document: the {@code meta} element, with the classification and the references that the rest of the document points to
  * ({@code #mclean}, {@code #new-law}), which belong to the matter and not to the paper. These are not derived from the typed objects. They are carried into every
- * rendering as they were found: the elements, their namespaces, their attributes and their text. The white space that only lays out the file between elements,
+ * rendering as they were found: the elements, their namespaces, their attributes and their text (but for a relative {@code href}, which the renderer makes relative to the
+ * file that it writes, as it does for every link: see {@link AknOptions}). The white space that only lays out the file between elements,
  * the comments and the processing instructions are not carried, and neither are the declarations of namespaces (the writer declares what the elements need).
  * The block as it is read may have an {@code identification}, as the file that it is read from has; it identifies that file, and the renderer does not carry it:
  * it derives the identification of each document from its paper ({@link FrbrIdentity}).
