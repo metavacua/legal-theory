@@ -1,28 +1,32 @@
-"""Does a generated XHTML document have the structure that Federal Rule of Civil Procedure 11 specifies, and does it reflect the state of the paper?
+"""What XPath 1.0 cannot say about a generated XHTML document that is a paper under Federal Rule of Civil Procedure 11, and the oracles that are run together.
 
 Usage: python3 -I tools/structure_check.py [--all] [--rule FILE] [--outline FILE] [--rng FILE] [--sch FILE] [--markdown FILE] [--notes] DOCUMENT.xhtml...
 
-This is Oracle 2. Its assertions are written by hand from the TEXT OF THE RULE (sources/frcp11.txt) and from the format in spec/xhtml-format.md. They do not
-use the Java types, the composer or the renderer, so a mistake in the code that built a document is not repeated here. Oracle 1 is the RELAX NG grammar
-generated from the Java types (spec/rule11-document.rng); with --all this program also runs it, with two implementations (lxml, and xmllint), and runs the
-same assertions a second time in ISO Schematron (tools/rule11-xhtml.sch), so that every oracle's verdict is printed together.
+This is Oracle 2, the part of it that is Python. The structure of a document, and the state that it is in, are stated in ISO Schematron (tools/rule11-xhtml.sch),
+which says what XPath 1.0 can say, and is run on two XSLT engines (tools/Schematron.java on the JDK's, tools/schematron_check.py on libxslt).
+What XPath 1.0 cannot say is said here:
 
-Every violation is printed on a line of its own, begins with the provision of Rule 11 it is a violation of, and carries a short code that the Schematron
-uses for the same assertion:
+  * every word of the rule that a document uses (a span of class rule) is a verbatim fragment of the text of the rule (sources/frcp11.txt), at word boundaries
+    and ignoring the capital of the first letter, and of the phrase of the provision that it names (spec/rule11-outline.tsv), which the span names in
+    data-provision and which the outline has: XPath cannot read a file;
+  * the forms of the origins of the content and datum spans, and who owns each (the paper, or the paragraph that the span stands in), and that the signers are
+    numbered in order: they are regular expressions over a path, and a comparison of an id with the position of a node (the Schematron has the forms of the origins
+    more coarsely);
+  * the forms of the numerals (a subdivision label such as (b)(2), an item number such as 7.), which are regular expressions;
+  * the SHA-256 that a signature binds: the digest in the signed sentence is the digest of the text of the identity and of subdivision (b), as spec/xhtml-format.md
+    defines it, recomputed from the XHTML;
+  * the Markdown rendition beside a document says what the XHTML says, in the same order, and nothing else.
 
-    Rule 11(b)(2) [b.2.existing] warrant: the legal contention FX-L2 has no sentence labelled "Warranted by" (at ... > FX-L2)
+Two things that the Schematron states as well are stated here a second time, in another language: that the item numbers ascend within a section and are not used twice
+in (b)(3) and (b)(4), and the spans of the headings (the numeral, a space, the rule's words of each caption of the rule). The mutations that break them name both oracles.
 
-What it checks, by provision:
-  11(a)  after the identity come subdivision (a) and then (b); a signed document has at least one signer paragraph, each with a capacity word ("attorney
-         of record" or "unrepresented party") and the signer's address, e-mail address and telephone number, and has no "Unsigned." sentence; an unsigned
-         document has the "Unsigned." sentence, no signer paragraph and no "Signed:" sentence; data-state agrees with which of these is present; a
-         verification paragraph has an affidavit sentence; the digest of a signed document is the SHA-256 of what the signature binds.
-  11(b)  paragraphs (1) to (4) in order; every legal contention has a sentence labelled "Warranted by", and an existing-law warrant names an authority;
-         every factual contention under "Evidentiary support" has an "Evidentiary support:" sentence naming an item, and none under "Specifically so
-         identified" has one; a denial is under "Warranted on the evidence" with that sentence, or under "Specifically so identified" with the belief
-         sentence; sentences exist only in paragraphs.
-  also   every rule span has data-words and data-provision and its text is a verbatim fragment of the rule and of the phrase of its provision; no text
-         outside spans; no white space added; every origin has a form of the format and the right owner; numerals have their forms; item numbers ascend.
+They do not use the Java types, the composer or the renderer, so a mistake in the code that built a document is not repeated here. Oracle 1 is the RELAX NG
+grammar generated from the Java types (spec/rule11-document.rng); with --all this program also runs it, by lxml and by xmllint (two builds of libxml2), runs the
+Schematron by lxml, and prints every oracle's verdict together.
+
+Every violation is printed on a line of its own, begins with the provision of Rule 11 it is a violation of, and carries a short code:
+
+    Rule 11(b)(2) [b.2.existing] rule-span: 'Justified by' is not a verbatim fragment of the rule (at ... > FX-L2)
 
 Exit status: 0 if no oracle rejects any document, 1 if one does, 2 if the oracle itself cannot be set up (a missing file, an outline that is not in the rule).
 """
@@ -166,54 +170,12 @@ def text_of(el):
     return "".join(el.itertext())
 
 
-# ---------------------------------------------------------------------------------------------------------------------------- what the rule says about the shape of a paper
+# ---------------------------------------------------------------------------------------------------------------------------- what the rule and the format say about origins and captions
 # Hand-written from the text of the rule and from spec/xhtml-format.md. These tables are this oracle's reading and are not read from the Java types.
 
 ID_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*\Z")
 NUMERAL_RE = re.compile(r"(?:\([a-z0-9]+\))+\Z|[0-9]+\.\Z")
 WORDS_RE = re.compile(r"[A-Z][A-Z0-9_]*\Z")
-DIGEST_RE = re.compile(r"sha256:[0-9a-f]{64}\Z")
-PUNCTUATION_CHARS = set(" .,:;()—-")
-
-# Which node types hold which, in order. A word is a data-type; the operators are those of a regular expression over words.
-NODE_MODELS = {
-    "Identity": "IdentityParagraph",
-    "SignedPart": "SignerParagraph+ SignedParagraph VerificationParagraph?",
-    "UnsignedPart": "UnsignedParagraph VerificationParagraph?",
-    "RepresentationsPart": "PurposeSection LegalContentionsSection FactualContentionsSection DenialsSection",
-    "PurposeSection": "PurposeParagraph",
-    "LegalContentionsSection": "LegalContentionParagraph*",
-    "FactualContentionsSection": "SupportedSubsection? IdentifiedSubsection?",
-    "SupportedSubsection": "SupportedParagraph+",
-    "IdentifiedSubsection": "IdentifiedParagraph+",
-    "DenialsSection": "(NoDenialsParagraph|WarrantedDenialsSubsection? BeliefDenialsSubsection?)",
-    "WarrantedDenialsSubsection": "WarrantedDenialParagraph+",
-    "BeliefDenialsSubsection": "BeliefDenialParagraph+",
-}
-
-# Which sentences a paragraph holds, in order.
-PARAGRAPH_MODELS = {
-    "IdentityParagraph": "CategorySentence CourtSentence ProponentSentence DateSentence MatterSentence",
-    "UnsignedParagraph": "UnsignedSentence EmptyContactSentence",
-    "SignerParagraph": "SignerSentence ContactSentence",
-    "SignedParagraph": "SignedSentence",
-    "VerificationParagraph": "VerificationSentence",
-    "PurposeParagraph": "StatementSentence",
-    "LegalContentionParagraph": "StatementSentence (ExistingLawSentence|ArgumentSentence AnchorsSentence?)+",
-    "SupportedParagraph": "StatementSentence SupportSentence (SpecificSentence|LikelySentence|PlanSentence)*",
-    "IdentifiedParagraph": "StatementSentence (SpecificSentence|LikelySentence|PlanSentence)* IdentifiedAtSentence?",
-    "NoDenialsParagraph": "StatementSentence",
-    "WarrantedDenialParagraph": "StatementSentence WarrantedOnEvidenceSentence",
-    "BeliefDenialParagraph": "StatementSentence BeliefSentence",
-}
-
-LEVELS = {
-    "Identity": "section", "SignedPart": "part", "UnsignedPart": "part", "RepresentationsPart": "part",
-    "PurposeSection": "section", "LegalContentionsSection": "section", "FactualContentionsSection": "section", "DenialsSection": "section",
-    "SupportedSubsection": "subsection", "IdentifiedSubsection": "subsection", "WarrantedDenialsSubsection": "subsection", "BeliefDenialsSubsection": "subsection",
-}
-for _paragraph in PARAGRAPH_MODELS:
-    LEVELS[_paragraph] = "paragraph"
 
 # The ids that Rule 11's own labels give: (a), (b), (b)(1) to (b)(4).
 LABELLED_IDS = {"a": "(a)", "b": "(b)", "b_1": "(b)(1)", "b_2": "(b)(2)", "b_3": "(b)(3)", "b_4": "(b)(4)"}
@@ -252,25 +214,6 @@ ORIGINS_IN = {
     "WarrantedDenialParagraph": ("denies", "support"), "BeliefDenialParagraph": ("denies", "denial-identification"),
 }
 
-ALLOWED_ATTRIBUTES = {
-    "article": {"data-type", "data-state", "data-id"}, "section": {"data-level", "data-type", "data-id"}, "p": {"data-type"}, "clause": {"data-level"},
-    "rule": {"class", "data-words", "data-provision"}, "content": {"class", "data-origin"}, "datum": {"class", "data-origin", "data-link"},
-    "numeral": {"class"}, "punctuation": {"class"},
-}
-for _h in ("h1", "h2", "h3", "h4", "h5"):
-    ALLOWED_ATTRIBUTES[_h] = set()
-
-
-def compile_model(spec):
-    """'A B? (C|D)*' as a regular expression over a string of words each followed by a space."""
-    out = []
-    for token in re.findall(r"[A-Za-z]+|[()|?*+]", spec):
-        out.append("(?:%s )" % token if token[0].isalpha() else token)
-    return re.compile("".join(out) + r"\Z")
-
-
-NODE_RE = {k: compile_model(v) for k, v in NODE_MODELS.items()}
-PARAGRAPH_RE = {k: compile_model(v) for k, v in PARAGRAPH_MODELS.items()}
 ORIGIN_RE = {k: re.compile("(?:%s)\\Z" % v) for k, v in dict(PAPER_FORMS, **PARAGRAPH_FORMS).items()}
 PAPER_LEVEL = set(PAPER_FORMS)
 
@@ -325,139 +268,36 @@ class Checker:
     # ------------------------------------------------------------------ entry
 
     def check(self, tree, markdown=None):
+        """The violations of what XPath 1.0 cannot say. A document that is not an html element with one article is left to the Schematron, which says so."""
         root = tree.getroot()
-        article = self.envelope(root)
-        if article is not None:
-            self.elements_and_text(article)
-            self.spans(article)
-            self.identifiers(article)
-            self.structure(article)
-            self.identity(article)
+        articles = root.xpath("h:body/h:article", namespaces={"h": XH}) if root.tag == q("html") else []
+        if len(articles) == 1:
+            article = articles[0]
+            self.rule_spans(article)
+            self.numerals(article)
             self.origins(article)
+            self.headings(article)
             self.numbers(article)
-            self.subdivision_a(article)
-            self.subdivision_b(article)
             self.binding(article)
             if markdown is not None:
                 self.markdown(article, markdown)
         return self.found
 
-    # ------------------------------------------------------------------ the envelope
-
-    def envelope(self, root):
-        if root.tag != q("html"):
-            self.fail("envelope", "t.title", "the document is not an XHTML html element: %s" % root.tag)
-            return None
-        head, body = kids(root, "head"), kids(root, "body")
-        if len(head) != 1 or len(body) != 1:
-            self.fail("envelope", "t.title", "the document does not have one head and one body")
-            return None
-        h = head[0]
-        names = [etree.QName(c).localname for c in kids(h)]
-        if names != ["meta", "title", "style"]:
-            self.fail("envelope", "t.title", "the head holds %s, not meta, title and style, in that order" % names, h)
-        articles = kids(body[0], "article")
-        if len(articles) != 1 or len(kids(body[0])) != 1:
-            self.fail("envelope", "t.title", "the body does not hold exactly one article, the document", body[0])
-            return None
-        article = articles[0]
-        if article.get("data-type") != "Document":
-            self.fail("envelope", "t.title", "the article's data-type is %r, not 'Document'" % article.get("data-type"), article)
-        if article.get("data-state") not in ("signed", "unsigned"):
-            self.fail("state", "a.s4.unsigned", "the article's data-state is %r, not 'signed' or 'unsigned'" % article.get("data-state"), article)
-        if not ID_RE.match(article.get("data-id") or ""):
-            self.fail("ids", "t.title", "the article's data-id is not an identifier: %r" % article.get("data-id"), article)
-        titles, h1s = kids(h, "title"), article.xpath("h:section[1]/h:h1", namespaces={"h": XH})
-        if titles and h1s and text_of(titles[0]) != text_of(h1s[0]):
-            self.fail("envelope", "a.s1.paper", "the title in the head, %r, is not the title of the paper, %r" % (text_of(titles[0])[:50], text_of(h1s[0])[:50]), h)
-        return article
-
-    # ------------------------------------------------------------------ elements, text and white space
-
-    def elements_and_text(self, article):
-        """No text outside spans, no white space added, and nothing but the elements of the format."""
-        for el in article.iter():
-            if not is_element(el):
-                self.fail("text-outside", self.provision_of(el.getparent()), "markup that is not an element (a comment or an instruction) inside the document", el.getparent())
-                continue
-            kind = self.kind_of(el)
-            if kind is None:
-                self.fail("elements", self.provision_of(el), "an element that the format does not have: %s" % etree.QName(el).localname, el)
-                continue
-            allowed = ALLOWED_ATTRIBUTES[kind]
-            extra = sorted(set(el.attrib) - allowed)
-            if extra:
-                self.fail("elements", self.provision_of(el), "the %s has attributes that the format does not give it: %s" % (kind, ", ".join(extra)), el)
-            if kind in ("article", "section"):
-                self.only_white_space(el)
-                for c in kids(el):
-                    if c.tag not in (q("section"), q("p")) and not re.fullmatch("h[1-5]", etree.QName(c).localname):
-                        self.fail("elements", self.provision_of(el), "a %s holds a %s" % (kind, etree.QName(c).localname), el)
-            elif kind in ("p", "clause") or kind.startswith("h"):
-                self.no_text_at_all(el, kind)
-                for c in kids(el):
-                    if self.kind_of(c) not in (("clause",) if kind == "p" else ("rule", "content", "datum", "numeral", "punctuation")):
-                        self.fail("elements", self.provision_of(el), "a %s holds a %s, not %s" % (kind, self.kind_of(c) or etree.QName(c).localname,
-                                  "clauses" if kind == "p" else "spans"), el)
-            else:
-                if len(el):
-                    self.fail("elements", self.provision_of(el), "a %s span holds an element; a span holds text and nothing else" % kind, el)
-                if not (el.text or ""):
-                    self.fail("rule-span" if kind == "rule" else "elements", self.provision_of(el), "a %s span is empty" % kind, el)
-
-    def kind_of(self, el):
-        name = etree.QName(el).localname if el.tag.startswith("{" + XH + "}") else None
-        if name in ("article", "section", "p", "h1", "h2", "h3", "h4", "h5"):
-            return name
-        if name == "span":
-            if el.get("data-level") == "clause" and el.get("class") is None:
-                return "clause"
-            if el.get("class") in ("rule", "content", "datum", "numeral", "punctuation") and el.get("data-level") is None:
-                return el.get("class")
-        return None
-
-    def only_white_space(self, el):
-        """Between the blocks of a node, white space may stand; text may not."""
-        for chunk, owner in [(el.text, el)] + [(c.tail, c) for c in kids(el)]:
-            if chunk and chunk.strip():
-                self.fail("text-outside", self.provision_of(el), "text outside a span, in a %s: %r" % (self.kind_of(el), chunk.strip()[:40]), owner)
-
-    def no_text_at_all(self, el, kind):
-        """A paragraph's sentence, a clause and a heading hold elements, and not even white space: the text is what the spans say."""
-        for chunk, owner in [(el.text, el)] + [(c.tail, c) for c in kids(el)]:
-            if chunk:
-                if chunk.strip():
-                    self.fail("text-outside", self.provision_of(el), "text outside a span, in a %s: %r" % (kind, chunk.strip()[:40]), owner)
-                else:
-                    self.fail("whitespace", self.provision_of(el), "white space was added inside a %s" % kind, owner)
-
     # ------------------------------------------------------------------ spans
 
-    def spans(self, article):
+    def rule_spans(self, article):
         for el in article.iter(q("span")):
-            kind = self.kind_of(el)
-            if kind is None:
-                self.fail("elements", self.provision_of(el), "a span that is neither a clause nor of one of the five classes: class=%r" % el.get("class"), el)
-                continue
-            if kind == "clause":
-                continue
-            text = el.text or ""
-            if kind == "rule":
-                self.rule_span(el, text)
-            elif kind == "numeral":
+            if el.get("class") == "rule":
+                self.rule_span(el, el.text or "")
+
+    def numerals(self, article):
+        for el in article.iter(q("span")):
+            if el.get("class") == "numeral":
+                text = el.text or ""
                 if text != text.strip():
                     self.fail("whitespace", self.provision_of(el), "white space was added to the numeral %r" % text, el)
                 elif not NUMERAL_RE.match(text):
                     self.fail("numeral", self.provision_of(el), "%r is not a subdivision label such as (b)(2) or an item number such as 7." % text, el)
-            elif kind == "punctuation":
-                if not text or not set(text) <= PUNCTUATION_CHARS or "  " in text:
-                    self.fail("whitespace" if text.strip() == "" or "  " in text else "elements", self.provision_of(el),
-                              "%r is not punctuation with single spaces" % text, el)
-            else:
-                if kind == "content" and not text.strip():
-                    self.fail("elements", self.provision_of(el), "a content span with no text", el)
-                if not el.get("data-origin"):
-                    self.fail("origin", self.provision_of(el), "a %s span has no data-origin" % kind, el)
 
     def rule_span(self, el, text):
         provision = self.provision_of(el)
@@ -481,78 +321,14 @@ class Checker:
             self.note("%s: the words %r in subdivision (b)(4) cite provision b.3.identified, though the outline has b.4.identified for the same words (at %s)"
                       % (self.rule.cite("b.4.identified"), text, self.where(el)))
 
-    # ------------------------------------------------------------------ identifiers and the shape of the tree
+    # ------------------------------------------------------------------ headings
 
-    def identifiers(self, article):
-        seen = {}
-        for el in [article] + article.xpath(".//h:section", namespaces={"h": XH}):
-            i = el.get("data-id")
-            if not i or not ID_RE.match(i):
-                self.fail("ids", self.provision_of(el), "%r is not an identifier" % i, el)
-            elif i in seen:
-                self.fail("ids", self.provision_of(el), "the id %r is used twice in the document" % i, el)
-            seen[i] = el
-
-    def structure(self, article):
-        """Each node holds what its kind holds, in the order that the rule gives; levels and headings are those of the format."""
-        sections = kids(article, "section")
-        expected = ("identity", "a", "b")
-        got = tuple(s.get("data-id") for s in sections)
-        if got != expected:
-            self.fail("order", "a.caption", "after the identity come subdivision (a) and then subdivision (b); the document's sections are %s" % list(got), article)
-        else:
-            if sections[0].get("data-type") != "Identity" or sections[2].get("data-type") != "RepresentationsPart":
-                self.fail("order", "a.caption", "the first section is not the identity or the third is not subdivision (b)", article)
-        for s in sections:
-            self.node(s, parent_level="document")
-
-    def node(self, el, parent_level):
-        kind, level = el.get("data-type"), el.get("data-level")
-        if kind not in LEVELS:
-            self.fail("order", self.provision_of(el.getparent()), "%r is not a kind of node of a document" % kind, el)
-            return
-        if level != LEVELS[kind]:
-            self.fail("order", NODE_PROVISION.get(kind, "t.title"), "a %s is at the level %r, not %r" % (kind, level, LEVELS[kind]), el)
-        children, sentences = kids(el, "section"), kids(el, "p")
-        if level == "paragraph":
-            if children:
-                self.fail("sentence-place", NODE_PROVISION.get(kind, "t.title"), "a paragraph holds sections; a paragraph holds sentences", el)
-            self.paragraph(el, kind, sentences)
-        else:
-            if sentences:
-                self.fail("sentence-place", NODE_PROVISION.get(kind, "t.title"), "a %s holds sentences; only a paragraph holds sentences" % level, el)
-            words = "".join("%s " % c.get("data-type") for c in children)
-            model = NODE_RE.get(kind)
-            if model is not None and not model.match(words):
-                self.fail("order", NODE_PROVISION.get(kind, "t.title"), "a %s holds %s; the rule's order is: %s" % (kind, [c.get("data-type") for c in children], NODE_MODELS[kind]), el)
-            for c in children:
-                self.node(c, level)
-        self.heading(el, kind, level, parent_level)
-
-    def paragraph(self, el, kind, sentences):
-        words = "".join("%s " % s.get("data-type") for s in sentences)
-        model = PARAGRAPH_RE.get(kind)
-        if model is not None and not model.match(words):
-            self.fail("order", NODE_PROVISION.get(kind, "t.title"), "a %s holds the sentences %s; its sentences are: %s" % (kind, [s.get("data-type") for s in sentences], PARAGRAPH_MODELS[kind]), el)
-
-    def heading(self, el, kind, level, parent_level):
-        headings = [c for c in kids(el) if re.fullmatch("h[1-5]", etree.QName(c).localname)]
-        first_child = kids(el)[0] if kids(el) else None
-        provision = NODE_PROVISION.get(kind, "t.title")
-        want = {"section": 1 if parent_level == "document" else 3, "part": 2, "subsection": 4, "paragraph": 5 if parent_level == "subsection" else 4}.get(level)
-        needs = level != "paragraph" or kind in NUMBERED
-        if not headings:
-            if needs:
-                self.fail("heading", provision, "a %s has no heading" % kind, el)
-            return
-        if not needs:
-            self.fail("heading", provision, "a %s has a heading; the paragraphs that have headings are the numbered ones" % kind, el)
-        if len(headings) > 1 or headings[0] is not first_child:
-            self.fail("heading", provision, "a heading is one element, and the first in its node", el)
-        h = headings[0]
-        if want is not None and etree.QName(h).localname != "h%d" % want:
-            self.fail("heading", provision, "the heading of a %s in a %s is h%d, not %s" % (kind, parent_level, want, etree.QName(h).localname), h)
-        self.heading_spans(el, kind, h)
+    def headings(self, article):
+        """The spans of the heading of each node: the captions that the rule gives its subdivisions, the title, and the numbers of the items."""
+        for el in article.iter(q("section")):
+            heading = next((c for c in kids(el) if re.fullmatch("h[1-5]", etree.QName(c).localname)), None)
+            if heading is not None:
+                self.heading_spans(el, el.get("data-type"), heading)
 
     def heading_spans(self, el, kind, h):
         """The captions of Rule 11 and its numerals: (a) Signature, (b) Representations to the Court, (b)(1) to (b)(4), and the items."""
@@ -583,18 +359,6 @@ class Checker:
             elif classes not in (["numeral"], ["numeral", "punctuation", "content"]) or (len(spans) == 3 and spans[1].text != " "):
                 self.fail("heading", NODE_PROVISION[kind], "the heading of an item is its number, and for a legal contention a space and its title; it is %r" % text, h)
 
-    # ------------------------------------------------------------------ the identity
-
-    def identity(self, article):
-        """The paper says what it is (a pleading, written motion, or other paper) and to what court it is presented (Rule 11(a) and the lead-in of (b))."""
-        for para in article.xpath(".//h:section[@data-type='IdentityParagraph']", namespaces={"h": XH}):
-            sentences = kids(para, "p")
-            if len(sentences) >= 2:
-                if text_of(sentences[0]) not in ("Pleading.", "Written motion.", "Other paper."):
-                    self.fail("order", "a.s1.paper", "the paper is a pleading, a written motion, or another paper, and its first sentence says which; this one says %r" % text_of(sentences[0])[:40], sentences[0])
-                if self.label(sentences[1]) != "The court" or not self.data_with(sentences[1], "court"):
-                    self.fail("order", "b.lead.presenting", "the paper is presented to a court, and its second sentence, labelled 'The court', says which", sentences[1])
-
     # ------------------------------------------------------------------ origins
 
     def origins(self, article):
@@ -623,6 +387,28 @@ class Checker:
                     self.fail("origin", provision, "the origin %r belongs to the paper, whose id is %r, and not to %r" % (origin, document_id, owner), el)
             elif owner != node.get("data-id"):
                 self.fail("origin", provision, "the origin %r belongs to %r, and the paragraph it stands in is %r" % (origin, owner, node.get("data-id")), el)
+            if form == "signer":
+                position = [p for p in kids(node.getparent(), "section") if p.get("data-type") == "SignerParagraph"].index(node) + 1
+                if not path.startswith("signer[%d]/" % position):
+                    self.fail("signed", provision, "signers are numbered in order: this is signer %d and the origin is %r" % (position, origin), el)
+            if form in ("authorities", "argument", "anchors"):
+                position = self.warrant_position(el)
+                if not path.startswith("warrant[%d]/" % position):
+                    self.fail("warrant", provision, "warrants are numbered in order: the span stands in warrant %d and its origin is %r" % (position, origin), el)
+
+    @staticmethod
+    def warrant_position(span):
+        """The number of the warrant that a span stands in: the sentences of its paragraph that state a warrant, counted up to the sentence of the span (a sentence of the existing law that
+        an argument builds on belongs to the warrant before it); 0 for a span that is in no sentence."""
+        sentence = next(span.iterancestors(q("p")), None)
+        if sentence is None:
+            return 0
+        count = 0
+        for p in kids(sentence.getparent(), "p"):
+            count += p.get("data-type") in ("ExistingLawSentence", "ArgumentSentence")
+            if p is sentence:
+                break
+        return count
 
     # ------------------------------------------------------------------ item numbers
 
@@ -661,254 +447,6 @@ class Checker:
                 self.fail("item-numbers", NODE_PROVISION.get(section.get("data-type"), "t.title"),
                           "item numbers ascend within a section, and %d follows %d in %s" % (n, previous, section.get("data-id")), p)
             previous = n
-
-    # ------------------------------------------------------------------ the sentences, by their labels
-
-    @staticmethod
-    def label(p):
-        """The label of a sentence: the text of its first clause, less its colon, if that clause begins with the rule's words and ends in a colon."""
-        clauses = kids(p)
-        if not clauses:
-            return None
-        first = clauses[0]
-        spans = kids(first)
-        if spans and spans[0].get("class") == "rule" and text_of(first).endswith(":"):
-            return text_of(first)[:-1]
-        return None
-
-    @staticmethod
-    def has_word(p, words):
-        return any(s.get("class") == "rule" and s.text == words for s in p.iter(q("span")))
-
-    @staticmethod
-    def data_with(p, form):
-        rx = re.compile(form + r"\Z")
-        return [s for s in p.iter(q("span")) if s.get("class") == "datum" and rx.match((s.get("data-origin") or "").partition("/")[2])]
-
-    @staticmethod
-    def spans_with(p, cls, form):
-        rx = re.compile(form + r"\Z")
-        return [s for s in p.iter(q("span")) if s.get("class") == cls and rx.match((s.get("data-origin") or "").partition("/")[2])]
-
-    # ------------------------------------------------------------------ subdivision (a)
-
-    def subdivision_a(self, article):
-        state = article.get("data-state")
-        sections = kids(article, "section")
-        if len(sections) < 2 or sections[1].get("data-id") != "a":
-            return
-        a = sections[1]
-        kind = a.get("data-type")
-        implied = {"SignedPart": "signed", "UnsignedPart": "unsigned"}.get(kind)
-        paragraphs = kids(a, "section")
-        sentences = [p for para in paragraphs for p in kids(para, "p")]
-        has_unsigned = any(text_of(p) == "Unsigned." and self.has_word(p, "Unsigned") for p in sentences)
-        has_signed = any(self.label(p) == "Signed" for p in sentences)
-        signers = [para for para in paragraphs if para.get("data-type") == "SignerParagraph"]
-        present = "signed" if (signers or has_signed) and not has_unsigned else "unsigned" if has_unsigned and not signers and not has_signed else None
-        if state != implied:
-            self.fail("state", "a.s4.unsigned", "the document says it is %s but the signature part is a %s" % (state, kind), a)
-        if present is None:
-            self.fail("state", "a.s4.unsigned", "subdivision (a) has %s, which is neither an unsigned paper's nor a signed paper's" %
-                      ", ".join(x for x, ok in (("the Unsigned. sentence", has_unsigned), ("a signer paragraph", bool(signers)), ("a Signed: sentence", has_signed)) if ok), a)
-        elif present != state:
-            self.fail("state", "a.s4.unsigned", "the document says it is %s but subdivision (a) is that of a %s paper" % (state, present), a)
-        if state == "unsigned":
-            self.unsigned(a, paragraphs, signers, has_unsigned, has_signed)
-        elif state == "signed":
-            self.signed(a, paragraphs, signers, has_unsigned)
-        for para in paragraphs:
-            if para.get("data-type") == "VerificationParagraph":
-                self.verification(para)
-
-    def unsigned(self, a, paragraphs, signers, has_unsigned, has_signed):
-        if not has_unsigned:
-            self.fail("unsigned", "a.s4.unsigned", "an unsigned paper has the sentence 'Unsigned.'; subdivision (a) does not", a)
-        for s in signers:
-            self.fail("unsigned", "a.s1.signed", "an unsigned paper has no signer paragraph", s)
-        if has_signed:
-            self.fail("unsigned", "a.s1.signed", "an unsigned paper has no 'Signed:' sentence", a)
-        for para in paragraphs:
-            if para.get("data-type") == "UnsignedParagraph":
-                contact = [p for p in kids(para, "p") if self.label(p) == "Address, e-mail address, and telephone number"]
-                if not contact or any(self.data_with(p, ".*") for p in contact):
-                    self.fail("unsigned", "a.s2", "the unsigned paper has the slot for the signer's address, e-mail address, and telephone number, and the slot is empty", para)
-
-    def signed(self, a, paragraphs, signers, has_unsigned):
-        if has_unsigned:
-            self.fail("signed", "a.s4.unsigned", "a signed paper does not have the sentence 'Unsigned.'", a)
-        if not signers:
-            self.fail("signed", "a.s1.signed", "a signed paper has at least one signer paragraph, signed by an attorney of record or by a party personally", a)
-        for index, para in enumerate(signers, 1):
-            self.signer(para, index)
-        signed = [p for p in paragraphs if p.get("data-type") == "SignedParagraph"]
-        if len(signed) != 1:
-            self.fail("signed", "a.s1.signed", "a signed paper has one paragraph that says it is signed; this one has %d" % len(signed), a)
-        for para in signed:
-            for p in kids(para, "p"):
-                if self.label(p) != "Signed":
-                    self.fail("signed", "a.s1.signed", "the signed paragraph holds a sentence that is not labelled 'Signed'", p)
-                    continue
-                if len(self.spans_with(p, "datum", r"signature/date")) != 1:
-                    self.fail("signed", "a.s1.signed", "the 'Signed:' sentence has the date of the signature once", p)
-                digest = self.spans_with(p, "datum", r"signature/digest")
-                if len(digest) != 1 or not DIGEST_RE.match(digest[0].text or ""):
-                    self.fail("digest", "a.s1.signed", "the 'Signed:' sentence has the digest of the signed content once, as sha256: and 64 hexadecimal digits", p)
-
-    def signer(self, para, index):
-        sentences = kids(para, "p")
-        capacity = [s for p in sentences for s in p.iter(q("span")) if s.get("class") == "rule" and s.text in ("attorney of record", "unrepresented party")]
-        if len(capacity) != 1:
-            self.fail("signed", "a.s1.signed", "a signer says in what capacity the signer signs, as 'attorney of record' or 'unrepresented party', once", para)
-        else:
-            expected = {"attorney of record": "a.s1.signed", "unrepresented party": "b.lead.certifier"}[capacity[0].text]
-            if capacity[0].get("data-provision") != expected:
-                self.fail("signed", expected, "the words %r are those of provision %s" % (capacity[0].text, expected), capacity[0])
-        names = [s for p in sentences for s in self.data_with(p, r"signer\[%s\]/name" % _N)]
-        if len(names) != 1:
-            self.fail("signed", "a.s1.signed", "a signer paragraph names its signer once", para)
-        contact = [p for p in sentences if self.label(p) == "Address, e-mail address, and telephone number"]
-        if len(contact) != 1:
-            self.fail("signed", "a.s2", "the paper must state the signer's address, e-mail address, and telephone number, in one sentence of the signer's paragraph", para)
-            return
-        for what in ("address", "email", "telephone"):
-            found = self.data_with(contact[0], r"signer\[%s\]/contact/%s" % (_N, what))
-            if len(found) != 1 or not (found[0].text or "").strip():
-                self.fail("signed", "a.s2", "the paper must state the signer's %s, once" % {"email": "e-mail address"}.get(what, what), contact[0])
-            elif what == "email" and "@" not in found[0].text:
-                self.fail("signed", "a.s2", "the signer's e-mail address %r is not an e-mail address" % found[0].text, found[0])
-        for s in names:
-            if not re.search(r"signer\[%d\]/" % index, s.get("data-origin")):
-                self.fail("signed", "a.s1.signed", "signers are numbered in order: this is signer %d and the origin is %r" % (index, s.get("data-origin")), s)
-
-    def verification(self, para):
-        sentences = kids(para, "p")
-        if not any(self.label(p) == "Affidavit" and self.has_word(p, "Affidavit") for p in sentences):
-            self.fail("affidavit", "a.s3", "a paragraph of verification has a sentence labelled 'Affidavit'", para)
-        else:
-            for p in sentences:
-                if self.label(p) == "Affidavit" and not (self.data_with(p, "affidavit/declarant") and self.spans_with(p, "content", "affidavit/text")):
-                    self.fail("affidavit", "a.s3", "the affidavit names who declares and what is declared", p)
-
-    # ------------------------------------------------------------------ subdivision (b)
-
-    def subdivision_b(self, article):
-        sections = kids(article, "section")
-        if len(sections) < 3 or sections[2].get("data-id") != "b":
-            return
-        b = sections[2]
-        children = kids(b, "section")
-        order = ("b_1", "b_2", "b_3", "b_4")
-        if tuple(c.get("data-id") for c in children) != order:
-            self.fail("order", "b.caption", "subdivision (b) has paragraphs (1) to (4), in that order; this one has %s" % [c.get("data-id") for c in children], b)
-        by_id = {c.get("data-id"): c for c in children}
-        if "b_1" in by_id:
-            self.purpose(by_id["b_1"])
-        if "b_2" in by_id:
-            self.legal(by_id["b_2"], article.get("data-id"))
-        if "b_3" in by_id:
-            self.factual(by_id["b_3"])
-        if "b_4" in by_id:
-            self.denials(by_id["b_4"])
-        for p in article.iter(q("p")):
-            parent = p.getparent()
-            if parent is None or parent.tag != q("section") or parent.get("data-level") != "paragraph":
-                self.fail("sentence-place", "b.caption", "a sentence is in a paragraph, and this one is not", p)
-
-    def purpose(self, section):
-        paragraphs = kids(section, "section")
-        for para in paragraphs:
-            sentences = kids(para, "p")
-            if len(sentences) != 1 or not self.spans_with(sentences[0], "content", "purpose"):
-                self.fail("purpose", "b.1.purpose", "the purpose is stated in one sentence, the signer's own words", para)
-
-    def legal(self, section, document_id):
-        for para in kids(section, "section"):
-            if para.get("data-type") != "LegalContentionParagraph":
-                self.fail("warrant", "b.2.contentions", "a paragraph of (b)(2) holds a legal contention, and this is a %s" % para.get("data-type"), para)
-                continue
-            sentences = kids(para, "p")
-            first = sentences[0] if sentences else None
-            if first is None or not self.spans_with(first, "content", "text"):
-                self.fail("warrant", "b.2.contentions", "a legal contention begins with the contention, in the author's words", para)
-            warrants = [p for p in sentences if self.label(p) == "Warranted by" and self.has_word(p, "Warranted by")]
-            if not warrants:
-                self.fail("warrant", "b.2.existing", "the legal contention %s has no sentence labelled 'Warranted by': the contentions are warranted by existing law or by a nonfrivolous argument" % para.get("data-id"), para)
-            expected = 0
-            for p in sentences:
-                if p in warrants:
-                    expected += 1
-                    existing = self.has_word(p, "existing law")
-                    if existing:
-                        names = self.data_with(p, r"warrant\[%d\]/authorities/%s" % (expected, _I))
-                        if not names:
-                            self.fail("authority", "b.2.existing", "a warrant by existing law names at least one authority", p)
-                    else:
-                        if not self.spans_with(p, "content", r"warrant\[%d\]/argument" % expected):
-                            self.fail("warrant", "b.2.argument", "a warrant by a nonfrivolous argument states the argument", p)
-                elif self.label(p) == "Existing law":
-                    if not self.data_with(p, r"warrant\[%d\]/anchors/%s" % (expected, _I)):
-                        self.fail("authority", "b.2.existing", "the existing law that an argument builds on is named", p)
-
-    def factual(self, section):
-        subsections = kids(section, "section")
-        words = [text_of(kids(s)[0]) if kids(s) and re.fullmatch("h[1-5]", etree.QName(kids(s)[0]).localname) else None for s in subsections]
-        wanted = ["Evidentiary support", "Specifically so identified"]
-        seq = [w for w in words if w]
-        if seq not in ([], wanted[:1], wanted[1:], wanted):
-            self.fail("order", "b.3.identified", "the factual contentions are under 'Evidentiary support' and then under 'Specifically so identified'; this section's subsections are %s" % words, section)
-        for sub, w in zip(subsections, words):
-            for para in kids(sub, "section"):
-                sentences = kids(para, "p")
-                support = [p for p in sentences if self.label(p) == "Evidentiary support"]
-                if w == "Evidentiary support":
-                    if not support:
-                        self.fail("support", "b.3.support", "the factual contention %s is under 'Evidentiary support' and has no 'Evidentiary support:' sentence" % para.get("data-id"), para)
-                    for p in support:
-                        if not self.data_with(p, r"support/%s" % _I):
-                            self.fail("support", "b.3.support", "the 'Evidentiary support:' sentence names at least one item of evidence", p)
-                    if para.get("data-type") != "SupportedParagraph":
-                        self.fail("support", "b.3.support", "a paragraph under 'Evidentiary support' is a SupportedParagraph, and this is a %s" % para.get("data-type"), para)
-                elif w == "Specifically so identified":
-                    for p in support:
-                        self.fail("identified", "b.3.identified", "a factual contention specifically so identified has no 'Evidentiary support:' sentence: its support is anticipated, not evidenced", p)
-                    if para.get("data-type") != "IdentifiedParagraph":
-                        self.fail("identified", "b.3.identified", "a paragraph under 'Specifically so identified' is an IdentifiedParagraph, and this is a %s" % para.get("data-type"), para)
-
-    def denials(self, section):
-        for sub in kids(section, "section"):
-            kind = sub.get("data-type")
-            headings = [c for c in kids(sub) if re.fullmatch("h[1-5]", etree.QName(c).localname)]
-            w = text_of(headings[0]) if headings else None
-            if kind == "NoDenialsParagraph":
-                continue
-            if sub.get("data-level") != "subsection":
-                continue
-            for para in kids(sub, "section"):
-                sentences = kids(para, "p")
-                warranted = [p for p in sentences if self.label(p) == "Warranted on the evidence"]
-                belief = [p for p in sentences if (self.label(p) or "").startswith("Reasonably based on belief or a lack of information")]
-                if w == "Warranted on the evidence":
-                    if not warranted:
-                        self.fail("denial", "b.4.warranted", "the denial %s is under 'Warranted on the evidence' and has no 'Warranted on the evidence:' sentence" % para.get("data-id"), para)
-                    for p in warranted:
-                        if not self.data_with(p, r"support/%s" % _I):
-                            self.fail("denial", "b.4.warranted", "the 'Warranted on the evidence:' sentence names at least one item of evidence", p)
-                    for p in belief:
-                        self.fail("denial", "b.4.warranted", "a denial warranted on the evidence is not also based on belief or a lack of information", p)
-                elif w == "Specifically so identified":
-                    if not belief:
-                        self.fail("denial", "b.4.belief", "the denial %s is under 'Specifically so identified' and has no sentence saying it is reasonably based on belief or a lack of information" % para.get("data-id"), para)
-                    for p in belief:
-                        if self.label(p) != "Reasonably based on belief or a lack of information, specifically so identified" or not self.spans_with(p, "content", "identification/what"):
-                            self.fail("denial", "b.4.belief", "the belief sentence says that the denial is reasonably based on belief or a lack of information, specifically so identified, and says what is identified", p)
-                    for p in warranted:
-                        self.fail("denial", "b.4.belief", "a denial specifically so identified has no 'Warranted on the evidence:' sentence", p)
-                else:
-                    self.fail("denial", "b.4.denials", "a denial is under 'Warranted on the evidence' or under 'Specifically so identified'; this one is under %r" % w, para)
-        kinds = [c.get("data-type") for c in kids(section, "section")]
-        if "NoDenialsParagraph" in kinds and len(kinds) > 1:
-            self.fail("denial", "b.4.denials", "a paper that states that it has no denials does not also list denials", section)
 
     # ------------------------------------------------------------------ what a signature binds
 
@@ -978,7 +516,7 @@ class Checker:
 
 # ---------------------------------------------------------------------------------------------------------------------------- the four oracles
 
-Verdict = namedtuple("Verdict", "rejected codes messages")
+Verdict = namedtuple("Verdict", "rejected codes messages ids", defaults=((),))   # ids: of the Schematron's assertions that failed
 
 
 class Oracles:
@@ -986,7 +524,7 @@ class Oracles:
 
     def __init__(self, rule_path=DEFAULT_RULE, outline_path=DEFAULT_OUTLINE, rng_path=DEFAULT_RNG, sch_path=DEFAULT_SCH, want=ORACLES):
         self.rule = Rule(rule_path, outline_path)
-        self.rng_path, self.sch_path = rng_path, sch_path
+        self.rng_path = rng_path
         self.rng = self.schematron = None
         self.xmllint = shutil.which("xmllint")
         self.unavailable = {}
@@ -1032,7 +570,7 @@ class Oracles:
             failed = self.schematron.validation_report.xpath("//svrl:failed-assert", namespaces=ns)
             codes = tuple(sorted({f.get("role") or f.get("id") or "" for f in failed}))
             messages = tuple("%s (at %s)" % (" ".join(" ".join("".join(t.itertext()).split()) for t in f.xpath("svrl:text", namespaces=ns)), f.get("location", "?")) for f in failed)
-            verdicts["schematron"] = Verdict(not ok, codes, messages)
+            verdicts["schematron"] = Verdict(not ok, codes, messages, tuple(sorted({f.get("id") or "" for f in failed})))
         if "structure" in self.want:
             checker = Checker(self.rule)
             found = checker.check(tree, markdown)
@@ -1040,60 +578,10 @@ class Oracles:
         return verdicts
 
 
-# ---------------------------------------------------------------------------------------------------------------------------- the data that the Schematron embeds
-# XPath 1.0 cannot read a file, so tools/rule11-xhtml.sch holds a copy of the rule's text and of the outline's phrases. The copy is checked against the files.
-
-SCH = "http://purl.oclc.org/dsdl/schematron"
-
-
-def xpath_literal(s):
-    """A string as an XPath 1.0 literal that can stand in an XML attribute delimited by apostrophes (an apostrophe in the text is written as &apos; there)."""
-    if '"' in s:
-        raise SetupError("the text has a quotation mark, which this oracle does not embed: " + s[:40])
-    return '"%s"' % s
-
-
-def schematron_data(rule):
-    """The pieces of the Schematron that are copied from the rule and its outline: the rule text, the ids, and one pattern for each phrase of the outline."""
-    out = ["<sch:let name=\"rule\" value='%s'/>" % xpath_literal(rule.text).replace("'", "&apos;"),
-           "<sch:let name=\"provisions\" value='%s'/>" % xpath_literal(" " + " ".join(rule.phrases) + " ")]
-    for pid, phrase in rule.phrases.items():
-        out.append("<sch:pattern is-a=\"outline-phrase\" id=\"phrase-%s\"><sch:param name=\"provisionid\" value=\"%s\"/><sch:param name=\"citation\" value=\"%s\"/>"
-                   "<sch:param name=\"phrasetext\" value='%s'/></sch:pattern>" % (pid.replace(".", "-"), pid, rule.cite(pid), xpath_literal(phrase).replace("'", "&apos;")))
-    return "\n".join(out)
-
-
-def check_schematron_data(rule, sch_path):
-    """Whether the copy of the rule and of the outline in the Schematron is what the files say. Returns the list of differences."""
-    doc = etree.parse(sch_path)
-    ns = {"sch": SCH}
-    problems = []
-    lets = {e.get("name"): e.get("value") for e in doc.xpath("/sch:schema/sch:let", namespaces=ns)}
-    if lets.get("rule") != xpath_literal(rule.text):
-        problems.append("the text of the rule that the Schematron holds is not the text of sources/frcp11.txt")
-    if lets.get("provisions") != xpath_literal(" " + " ".join(rule.phrases) + " "):
-        problems.append("the ids of the provisions that the Schematron holds are not those of spec/rule11-outline.tsv")
-    held = {}
-    for p in doc.xpath("//sch:pattern[@is-a='outline-phrase']", namespaces=ns):
-        params = {x.get("name"): x.get("value") for x in p.xpath("sch:param", namespaces=ns)}
-        held[params.get("provisionid")] = (params.get("phrasetext"), params.get("citation"))
-    for pid, phrase in rule.phrases.items():
-        if held.get(pid) != (xpath_literal(phrase), rule.cite(pid)):
-            problems.append("the phrase of provision %s that the Schematron holds is not the outline's" % pid)
-    for pid in held:
-        if pid not in rule.phrases:
-            problems.append("the Schematron holds a provision that the outline does not have: %s" % pid)
-    for assertion in doc.xpath("//sch:assert", namespaces=ns):
-        message = "".join(assertion.itertext()).strip()
-        if not (message.startswith("Rule 11") or message.startswith("$citation")):
-            problems.append("the message of the assertion %s does not begin by citing a provision of Rule 11: %s" % (assertion.get("id") or "(abstract)", message[:50]))
-    return problems
-
-
 # ---------------------------------------------------------------------------------------------------------------------------- command line
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Does an XHTML document have the structure that Rule 11 specifies, and reflect the state of the paper?")
+    ap = argparse.ArgumentParser(description="What XPath 1.0 cannot say about a Rule 11 paper as XHTML; with --all, every oracle.")
     ap.add_argument("files", nargs="*", help="XHTML documents")
     ap.add_argument("--all", action="store_true", help="also run the RELAX NG grammar (lxml and xmllint) and the Schematron")
     ap.add_argument("--rule", default=DEFAULT_RULE)
@@ -1102,20 +590,8 @@ def main(argv=None):
     ap.add_argument("--sch", default=DEFAULT_SCH)
     ap.add_argument("--markdown", help="a Markdown rendition to check against the (single) document; by default the .md beside each .xhtml, if there is one")
     ap.add_argument("--notes", action="store_true", help="also print the notes: things the oracle believes are wrong but that the format does not forbid")
-    ap.add_argument("--check-schematron", action="store_true", help="check that the rule text and the outline phrases that the Schematron embeds are those of the files")
-    ap.add_argument("--print-schematron-data", action="store_true", help="print the pieces of the Schematron that are copied from the rule and its outline")
     args = ap.parse_args(argv)
     try:
-        if args.print_schematron_data or args.check_schematron:
-            rule = Rule(args.rule, args.outline)
-            if args.print_schematron_data:
-                print(schematron_data(rule))
-                return 0
-            problems = check_schematron_data(rule, args.sch)
-            for p in problems:
-                print("DIFFERS: " + p)
-            print("the Schematron's copy of the rule and its outline: %s" % ("the same as the files" if not problems else "%d difference(s)" % len(problems)))
-            return 1 if problems else 0
         if not args.files:
             ap.error("no documents given")
         oracles = Oracles(args.rule, args.outline, args.rng, args.sch, want=ORACLES if args.all else ("structure",))

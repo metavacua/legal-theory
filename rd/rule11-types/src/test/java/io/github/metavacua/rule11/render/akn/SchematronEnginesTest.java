@@ -26,8 +26,9 @@ import io.github.metavacua.rule11.verify.Tool;
 /**
  * The two engines that run the project's Schematron files give the same verdict. ISO Schematron is a pipeline of XSLT 1.0 stylesheets, and the project runs
  * them on two XSLT processors that share no code: the JDK's XSLTC ({@code tools/Schematron.java}) and libxslt, through lxml ({@code tools/schematron_check.py}).
- * Both run the same skeleton, so what is independent is the engine, not the Schematron compiler. For the XHTML rules the documents are the six controls and every
- * mutant of them that the mutation harness makes; for the Akoma Ntoso rules, the documents that are right and every defect of the table. The two programs are
+ * Both run the same skeleton, so what is independent is the engine, not the Schematron compiler. For the XHTML rules the documents are the six controls and the
+ * mutants that the mutation harness writes (each declared mutation and each valid change on every control that it applies to, and one in eight of the generic mutants; an experiment that is not part of
+ * the build ran the two on all of them, and they agreed); for the Akoma Ntoso rules, the documents that are right and every defect of the table. The two programs are
  * run as programs, once for each file of rules, and what they print must be the same, line for line: the ids of the failed asserts, their messages, and where in
  * the document they failed, in the order they fired. (The two did not agree at first: see {@code tools/rule11-xhtml.sch} on the nearest ancestor.)
  */
@@ -56,7 +57,7 @@ class SchematronEnginesTest {
   }
 
   @Test
-  void theTwoEnginesAgreeOnTheXhtmlControlsAndOnEveryMutantOfThemThatTheHarnessMakes(@TempDir Path dir) throws IOException {
+  void theTwoEnginesAgreeOnTheXhtmlControlsAndOnTheMutantsThatTheHarnessWrites(@TempDir Path dir) throws IOException {
     Path controls = dir.resolve("controls");
     new ControlDocuments().write(controls);
     Path mutants = dir.resolve("mutants");

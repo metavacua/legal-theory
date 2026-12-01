@@ -66,8 +66,11 @@ class RunsToolsTest {
     }
   }
 
+  /** The messages that an oracle printed, of a document that it rejected: {@code "  oracle: message"}. */
+  private static List<String> messagesOf(String oracle, String output) { return output.lines().filter(l -> l.startsWith("  " + oracle + ": ")).toList(); }
+
   @Test
-  void theStructureCheckRejectsADocumentThatDoesNotWarrantItsContention() throws Exception {
+  void aDocumentThatDoesNotWarrantItsContentionIsRejectedByTheSchematronAndByTheStructureCheck() throws Exception {
     needTheOracles();
     Files.createDirectories(BROKEN);
     Path broken = BROKEN.resolve("broken-warrant.xhtml");
@@ -78,24 +81,27 @@ class RunsToolsTest {
     Tool.Result r = Tool.run(List.of("python3", "-I", "tools/structure_check.py", "--all", broken.toString()));
     assertEquals(1, r.exit(), "a document whose warrant says 'Justified by' is rejected:\n" + r.output());
     assertTrue(r.output().contains("REJECTED by"), r.output());
-    for (String line : r.output().lines().filter(l -> l.startsWith("  structure: ")).toList()) {
-      assertTrue(line.contains("Rule 11"), "every message of the structure check cites a provision of Rule 11: " + line);
+    assertTrue(r.output().contains("schematron") && r.output().contains("structure"), "the Schematron (no sentence is labelled 'Warranted by') and the structure check ('Justified by' is not in the rule) both reject it:\n" + r.output());
+    for (String oracle : List.of("schematron", "structure")) {
+      List<String> messages = messagesOf(oracle, r.output());
+      assertTrue(!messages.isEmpty(), oracle + " says why:\n" + r.output());
+      for (String line : messages) assertTrue(line.startsWith("  " + oracle + ": Rule 11(b)(2) ["), "every message of " + oracle + " cites the provision it violates, (b)(2): " + line);
     }
-    assertTrue(r.output().contains("Rule 11(b)(2)"), r.output());
   }
 
   @Test
-  void everyViolationOfTheStructureCheckCitesAProvisionOfTheRule() throws Exception {
-    Tool.require(Tool.PYTHON);
+  void everyViolationThatTheSchematronAndTheStructureCheckReportCitesAProvisionOfTheRule() throws Exception {
+    needTheOracles();
     Files.createDirectories(BROKEN);
     Path broken = BROKEN.resolve("broken-state.xhtml");
     String xml = Files.readString(CONTROLS.resolve("fixture-signed.xhtml"));
     Files.writeString(broken, xml.replace("data-state=\"signed\"", "data-state=\"unsigned\""));
-    Tool.Result r = Tool.run(List.of("python3", "-I", "tools/structure_check.py", broken.toString()));
+    Tool.Result r = Tool.run(List.of("python3", "-I", "tools/structure_check.py", "--all", broken.toString()));
     assertEquals(1, r.exit(), r.output());
-    List<String> messages = r.output().lines().filter(l -> l.startsWith("  structure: ")).toList();
-    assertTrue(messages.size() >= 2, "a document that says it is unsigned over the signature part of a signed paper has several violations:\n" + r.output());
-    for (String m : messages) assertTrue(m.matches("  structure: Rule 11(\\([a-d0-9]+\\))* \\[[a-z0-9.A-Z]+\\] .*"), "a message begins with the provision it violates: " + m);
+    List<String> messages = messagesOf("schematron", r.output());
+    assertTrue(messages.size() >= 2, "a document that says it is unsigned over the signature part of a signed paper has several violations, which the Schematron states:\n" + r.output());
+    for (String m : messages) assertTrue(m.matches("  schematron: Rule 11(\\([a-d0-9]+\\))* \\[[a-z0-9.A-Z]+\\]: .*"), "a message begins with the provision it violates: " + m);
+    for (String m : messagesOf("structure", r.output())) assertTrue(m.matches("  structure: Rule 11(\\([a-d0-9]+\\))* \\[[a-z0-9.A-Z]+\\] .*"), "a message begins with the provision it violates: " + m);
   }
 
   /**
@@ -122,13 +128,6 @@ class RunsToolsTest {
   }
 
   @Test
-  void theSchematronHoldsTheTextOfTheRuleAndTheOutlineThatTheFilesHold() throws Exception {
-    Tool.require(Tool.PYTHON);
-    Tool.Result r = Tool.run(List.of("python3", "-I", "tools/structure_check.py", "--check-schematron"));
-    assertEquals(0, r.exit(), r.output());
-  }
-
-  @Test
   void theOutlineIsVerbatimInTheRuleInOrder() throws Exception {
     Tool.require(Tool.PYTHON);
     Tool.Result r = Tool.run(List.of("python3", "-I", "tools/check_outline.py", "sources/frcp11.txt", "spec/rule11-outline.tsv"));
@@ -142,7 +141,7 @@ class RunsToolsTest {
     Path controls = BROKEN.resolve("controls");
     Files.createDirectories(controls);
     Files.writeString(controls.resolve("broken-control.xhtml"), Files.readString(CONTROLS.resolve("fixture-unsigned.xhtml")).replace(">Warranted by<", ">Justified by<"));
-    Tool.Result r = Tool.run(List.of("python3", "-I", "tools/mutate.py", "--controls", controls.toString(), "--only", "delete-b4", "--report", BROKEN.resolve("report.txt").toString()));
+    Tool.Result r = Tool.run(List.of("python3", "-I", "tools/mutate.py", "--controls", controls.toString(), "--only", "reorder-the-paragraphs-of-b", "--report", BROKEN.resolve("report.txt").toString()));
     assertEquals(1, r.exit(), "a harness whose control is rejected by an oracle reports it and fails:\n" + r.output());
     assertTrue(r.output().contains("PROBLEM: the control broken-control is rejected by"), r.output());
   }
@@ -159,6 +158,14 @@ class RunsToolsTest {
     assertTrue(report.contains("accepted by all"), "the controls are accepted: " + report);
     long mutations = report.lines().filter(l -> l.startsWith("  ") && l.contains("REJ") && !l.contains("valid: ")).map(l -> l.trim().split("\\s+")[0]).distinct().count();
     assertTrue(mutations >= 30, "at least thirty distinct mutations were applied: " + mutations);
+    List<String[]> operators = report.lines().filter(l -> l.matches("  [a-z-]+ +[0-9]+ +[0-9]+ +[0-9]+")).map(l -> l.trim().split("\\s+")).toList();
+    assertEquals(List.of("add-attribute", "alter-text", "change-attribute", "delete", "delete-attribute", "empty-text", "rename", "swap"), operators.stream().map(o -> o[0]).toList(),
+        "every generic operator ran:\n" + report);
+    for (String[] operator : operators) {
+      assertTrue(Integer.parseInt(operator[1]) > 0, "the operator " + operator[0] + " made mutants that the oracles were run on");
+      assertEquals(Integer.parseInt(operator[1]), Integer.parseInt(operator[2]) + Integer.parseInt(operator[3]), "every mutant of " + operator[0] + " is rejected, or is one that no oracle could see");
+    }
+    assertTrue(report.contains("ASSERTIONS OF THE SCHEMATRON"), "the report says which assertions of the Schematron no case made fail");
     assertTrue(report.contains("extension point"), "the report says where the third oracle goes");
   }
 }

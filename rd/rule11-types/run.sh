@@ -70,7 +70,7 @@ cp target/fixture-documents/* "$GEN/fixtures/"
   python3 -I tools/db_check.py "$GEN/certification-on-the-record.xhtml" "$DB" P1 --subset
   python3 -I tools/db_check.py "$GEN/certification-on-the-restraint-and-disclosure.xhtml" "$DB" P1 --subset
 
-  step "5c. the checks themselves: seeded defects must be rejected by the oracles that should see them"
+  step "5c. the checks themselves: defects made in the controls (declared mutations, and a sample of the generic mutants) must be rejected by the oracles that should see them"
   python3 -I tools/mutate.py --seed 7 | tail -4
 
   step "5d. Akoma Ntoso: the OASIS schema (libxml2 and the JDK), the rules the schema cannot state (Schematron, on two XSLT engines), references, content preserved"

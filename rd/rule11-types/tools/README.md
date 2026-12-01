@@ -9,10 +9,10 @@ The checks are independent of the code that built the document: not the composer
 | File | What it is |
 |---|---|
 | `../spec/rule11-document.rng` | **Oracle 1.** A RELAX NG grammar (ISO/IEC 19757-2, XML syntax) *generated from the Java types by reflection*. Do not edit. |
-| `rule11-xhtml.sch` | **Oracle 2, first implementation.** ISO Schematron (XPath 1.0), written by hand from the text of the rule. |
+| `rule11-xhtml.sch` | **Oracle 2, what XPath 1.0 can say.** ISO Schematron, written by hand from the text of the rule: the structure of a paper, and the state it is in. |
 | `Schematron.java`, `schematron_check.py` | The two Schematron engines: `java tools/Schematron.java rules.sch document...` runs the ISO pipeline (`../spec/iso-schematron`, the reference XSLT 1.0 stylesheets, unchanged) on the JDK's own XSLT processor; `python3 -I tools/schematron_check.py rules.sch document...` runs the same stylesheets on libxslt through lxml. Same arguments, same output (`path: PASS`, or `path: FAIL (n failed assert(s))` and a line `  - [id] message (at place)` for each), exit status 0, 1 (a document fails) or 2 (cannot run). Two independent XSLT engines, one skeleton: what is independent is the engine, not the Schematron compiler. |
-| `structure_check.py` | **Oracle 2, second implementation**, in Python with lxml; also runs the other oracles (`--all`). |
-| `mutate.py` | The mutation harness: 78 seeded mutations and 6 valid changes; writes `target/mutation-report.txt`. |
+| `structure_check.py` | **Oracle 2, what XPath 1.0 cannot say**, in Python with lxml: the rule's words against the rule's text, the forms of the origins and the numerals, the digest that a signature binds, the Markdown rendition. Also runs the other oracles (`--all`). |
+| `mutate.py` | The mutation harness: declared mutations, valid changes and generic mutants (below); writes `target/mutation-report.txt`. |
 | `check_outline.py` | Checks that every phrase of `spec/rule11-outline.tsv` is verbatim, in order, in `sources/frcp11.txt`. |
 | `jing_check.sh` | Part of the build: jing, the reference implementation of RELAX NG, which is not libxml2 (`run.sh` step 5a, `StandardsValidatorsTest`). It downloads a pinned, checksummed jar into `lib/`. |
 | `vnu_check.sh` | Optional (`RULE11_OPTIONAL=1`, or `-Drule11.optional=true`): the W3C Nu HTML Checker. It downloads a pinned, checksummed jar into `lib/`. |
@@ -43,54 +43,68 @@ a change to the grammar breaks the build. The structure is in the grammar and no
 
 The grammar is run by three programs, which are two implementations. `lxml` (libxml2 2.14 bundled) and `xmllint` (libxml2 2.9, the system's) are one implementation family in two builds: they agree because they are the same code at two versions, which
 is worth checking and is not independence. **jing is the independent one**: a different implementation, written in Java, sharing no code with libxml2. It runs by default (`tools/jing_check.sh`, in `run.sh` and in the tests), and it agrees with
-both builds on every verdict (in an experiment that is not part of the build, on all 354 cases that the harness then had). Jing found a defect that both libxml2 builds had accepted (an unescaped hyphen in an XML Schema character class), which is why
+both builds on every verdict (in an experiment that is not part of the build, on the 6,614 documents that the harness makes with all its cases and the six controls: each of the three rejects the same 5,713). Jing found a defect that both libxml2 builds had accepted (an unescaped hyphen in an XML Schema character class), which is why
 the second implementation is worth having.
 
-**What the grammar cannot see**, and the oracles that do: white space between elements (RELAX NG ignores it); that identifiers are unique; that the owner of an
+**What the grammar cannot see**, and the oracles that do: white space between elements (RELAX NG ignores it); a comment or an instruction (it ignores them too); that identifiers are unique; that the owner of an
 origin is the paper or the paragraph; the form of a numeral and the order of item numbers; that a heading is present (the format makes it optional); what is in
 a content or datum span; which spans a sentence has (it says only that a sentence is clauses and a clause is spans); the SHA-256 digest that a signature binds.
+**What only the grammar sees**: the attributes of the elements of the envelope (`html`, `head`, `meta`, `title`, `style`, `body`) and the order of `head` and `body`. The Schematron states the paper, which is the `article` and what is
+under it, and the envelope only as far as it holds the paper and its title.
 
 ## Oracle 2: assertions written from the text of the rule
 
-Every message begins with the provision of Rule 11 that it is a violation of, in the form `Rule 11(b)(2) [b.2.existing] warrant: ...`, and carries a code
-(`warrant`, `support`, `digest`, ...) that is the same in the Schematron (its `role`) and in the Python. `sources/frcp11.txt` and
-`spec/rule11-outline.tsv` are read at run time by the Python; the Schematron holds a copy of the rule's text and of the outline's phrases, because XPath 1.0
-cannot read a file, and `python3 -I tools/structure_check.py --check-schematron` checks the copy against the files (a JUnit test runs it).
+Oracle 2 is two files, each saying what it can. **`rule11-xhtml.sch`**, ISO Schematron, says what XPath 1.0 can say: the elements and attributes of the format, what each kind of node and of paragraph holds and in what order
+(`model-*`, `sentences-of-*`), the headings and their captions, the identifiers, the item numbers, and the state of the paper. **`structure_check.py`** says what XPath 1.0 cannot: it reads files and computes (the rule's
+words, the digest), and it uses regular expressions. Every message begins with the provision of Rule 11 that it is a violation of, in the form `Rule 11(b)(2) [b.2.existing]: ...` (Schematron) or
+`Rule 11(b)(2) [b.2.existing] rule-span: ...` (Python), and carries a code (`warrant`, `support`, `digest`, ...), which is the `role` of the Schematron assertion and the code of the Python one. The Schematron holds no copy of the text
+of the rule, which XPath 1.0 cannot read: the Python reads `sources/frcp11.txt` and `spec/rule11-outline.tsv` at run time. `XhtmlSchematronTest` checks that every assertion has an id and a role, and that its message cites a
+provision that the outline has.
 
 * 11(a): after the identity come subdivision (a) and then (b); a signed paper has at least one signer paragraph with a capacity ("attorney of record" or
   "unrepresented party") and the signer's address, e-mail address and telephone number, and no "Unsigned." sentence; an unsigned paper has "Unsigned.", no
   signer paragraph and no "Signed:" sentence; `data-state` agrees with which of these is present; a verification paragraph has an affidavit sentence; the
-  digest in the signed sentence is the SHA-256 of what the signature binds (the Python recomputes it from the XHTML as `spec/xhtml-format.md` defines it).
+  digest in the signed sentence has its form (Schematron) and is the SHA-256 of what the signature binds (the Python recomputes it from the XHTML as `spec/xhtml-format.md` defines it).
 * 11(b): paragraphs (1) to (4) in order; every legal contention has a sentence labelled "Warranted by", and an existing-law warrant names an authority;
   every factual contention under "Evidentiary support" has an "Evidentiary support:" sentence naming an item, and none under "Specifically so identified"
   has one; a denial is under "Warranted on the evidence" with that sentence, or under "Specifically so identified" with the belief sentence; sentences exist
   only in paragraphs.
-* Every rule span has `data-words` and `data-provision`, and its words are a verbatim fragment, at word boundaries and ignoring the capital of the first
-  letter, of the rule and of the phrase of its provision in the outline (so "Signed" is not accepted for "Unsigned", though "signed" occurs inside "unsigned").
-* No text outside spans; no white space added in sentences, headings, clauses or spans (a punctuation span may hold single spaces); every origin has a form of
-  `spec/xhtml-format.md` and the right owner (the paper's id, or the id of the paragraph the span stands in); numerals have their forms; item numbers ascend
-  within a list of paragraphs and are not used twice within a section.
+* Every rule span has `data-words` and `data-provision` (Schematron), and its words are a verbatim fragment, at word boundaries and ignoring the capital of the first
+  letter, of the rule and of the phrase of its provision in the outline (Python; so "Signed" is not accepted for "Unsigned", though "signed" occurs inside "unsigned").
+* No text outside spans, no comment or instruction, no white space added in sentences, headings, clauses or spans (a punctuation span may hold single spaces); every origin has a form of
+  `spec/xhtml-format.md` (the Python exactly, the Schematron coarsely) and the right owner (the paper's id, or the id of the paragraph the span stands in); numerals have their forms; item numbers ascend
+  within a list of paragraphs and are not used twice within a section (the two files both state this, and the captions of the headings).
 * The Python also checks that the Markdown rendition beside a document says what the XHTML says, in the same order, and nothing else.
 
-The Python holds, besides, a table of what each kind of node and paragraph holds (`NODE_MODELS`, `PARAGRAPH_MODELS`). It is written by hand as this oracle's
-reading of the rule and the format; it is not read from the Java types, so a disagreement between the two shows as a failing control.
+What each kind of node and paragraph holds is written by hand as this oracle's reading of the rule and the format; it is not read from the Java types, so a disagreement between the two shows as a failing control.
+
+A rule cannot have a comment or an instruction as its context: the ISO skeleton does not visit them, so a rule with `context="comment()"` compiles, runs and never fires, on either engine. A comment is tested from its
+parent (`not(comment())`), and the mutation `add-a-comment-to-the-document` keeps that honest. The harness reports the assertions of the Schematron that no case of the run made fail, so that an assertion that cannot fire is seen.
 
 ## The mutation harness
 
-`python3 -I tools/mutate.py` (after `FixtureDocumentsTest` has written the controls; `RunsToolsTest` runs it). It checks that every oracle accepts every
-control, then applies seeded structural mutations with lxml: a dropped warrant sentence, a paragraph in the wrong subsection, `(b)(2)` and `(b)(3)` swapped,
-`(b)(4)` or part (a) deleted, `data-state` changed, a signer added to an unsigned paper, the signer paragraphs of a signed paper deleted, the digest altered,
-one character of a contention altered, a rule word replaced by a non-rule word, text outside a span, white space inside a sentence, a provision changed, an
-origin deleted or given another owner, sentences reordered, an item number duplicated, "Unsigned." turned into "Signed:", and more (`--list`).
+`python3 -I tools/mutate.py` (after `FixtureDocumentsTest` has written the controls; `RunsToolsTest` runs it). It checks that every oracle accepts every control, then makes defects in copies of the
+controls with lxml, of three kinds.
 
-Each mutation **declares** which oracles must reject it, which cannot see it and why, and the codes of the violations that must be reported. The harness
-fails if a control is rejected; if a mutation is accepted by every oracle; if a declared oracle does not reject it, or does so for another reason than the
-declared codes; if the two RELAX NG implementations disagree. Six *valid* changes (white space between blocks moved, attributes reordered, one of two signers
-deleted, an unsigned paper's text edited, the paper renamed consistently, a link added) must be accepted by every oracle: they show that the oracles are not
-merely strict. Options: `--seed N` (the same seed gives the same mutants), `--per-mutation N` or `--all-controls`, `--only NAME`, `--list`.
+* **Declared mutations** (`--list`) are defects that a person thought of and that no generic operator makes: a signer added to an unsigned paper, a paragraph moved to the wrong subsection, the digest altered, one character
+  of the title altered, a rule word replaced by one that is not the rule's, text outside a span, a comment, an origin given another owner, a warrant without its label, and others. Each **declares** the oracles that must reject it
+  and the codes of the violations that must be reported (the roles of the Schematron, the codes of the Python), so that a document is not rejected for an accidental reason.
+* **Valid changes** are not defects: white space between blocks moved, attributes reordered, one of two signers deleted, an unsigned paper's text edited, the paper renamed consistently, a link added. Every oracle must accept them;
+  they show that the oracles are not merely strict.
+* **Generic mutants** are made without thought, by eight operators, of every control: each element of the structure deleted, swapped with the next element, renamed (a heading as the next level, any other as a `div`) and given an
+  attribute that the format does not have; each attribute deleted and changed (an `x` added); the text of each element that holds only text changed (its first character) and emptied. There are about six thousand for the six controls
+  (the default run takes one in eight of each operator of each control; `--generic-every 1` runs all of them, in some minutes). Every one must be rejected by some oracle, unless it is one that no oracle that reads the structure could see
+  (`equivalent()`): a change to what the record says, which only the database cross-check (below) reads, such as the text of a contention in an unsigned paper (a signed paper's digest binds it), an id that no origin names, where a link
+  points, the text of the stylesheet, a language tag, a paragraph that the rule lets a paper lack, the order of the details of a contention. The classes are claims and are held both ways: a mutant in a class that some oracle rejects fails the
+  run, and so does a mutant that every oracle accepts and that is in no class.
 
-The report marks each cell `REJ` or `acc`; `*` means the oracle was declared to reject it, `~` that it was declared unable to see it, `+` that it was declared
-unable and rejected it anyway. A declared blind spot is not a defect of the oracle; an *undeclared* one is, and fails the run.
+The harness fails if a control is rejected; if a declared mutation is not rejected by every oracle that declares it, or is rejected for another reason than the declared codes; if a valid change is rejected; if a generic mutant is
+accepted by every oracle and is not an equivalent one; if the two RELAX NG implementations disagree. Options: `--seed N` (the same seed gives the same mutants; a generic mutant is chosen by its number among those of its operator, from
+a number that the seed gives), `--generic-every N` (every Nth generic mutant, 8 by default, 1 for all), `--per-mutation N` or `--all-controls`, `--only NAME` (one declared mutation, and no generic mutant), `--list`, `--write-mutants DIR`
+(writes the mutated documents and runs no oracle: the tests that run other programs on them use it).
+
+The report marks each cell of the table of declared mutations `REJ` or `acc`; `*` means the oracle was declared to reject it and did, `!` that it was declared to and did not. It lists, for each oracle, the declared mutations that it
+accepted in some case; the generic mutants by operator, and by the oracles that rejected them; and the assertions of the Schematron that no case of the run made fail (a run of all the generic mutants makes each fail).
 
 ## The third oracle: the database
 
@@ -99,14 +113,14 @@ identity; every contention's text, verbatim; the warrants and their authorities;
 which are identified; the numbers) and compares. `run.sh` runs it on the paper and, with `--subset`, on each selection. It fails, naming the paragraphs, when a contention text
 or an evidence description in the database is altered after the document was written. The denial tables are the one thing it does not read yet (the real paper has none).
 It needs a database, which the controls do not have, so the mutation harness does not run it: the hook is in `mutate.py` (read its docstring and `DEFERRED`): add the oracle to
-`ORACLES` in `structure_check.py`, give it a `run` like the others, and move the deferred mutations (changes of the record that no structural oracle can see) into `MUTATIONS`
-with `rejects={"db"}`.
+`ORACLES` in `structure_check.py`, give it a `run` like the others, and move the deferred mutations (changes of the record that no structural oracle can see) into the declared
+mutations, with the oracle `db` among those that must reject them.
 
 ## Running it all
 
     mvn -B -q verify                                          # includes everything above, jing too, except vnu
     python3 -I tools/structure_check.py --all target/fixture-documents/*.xhtml
-    python3 -I tools/mutate.py --all-controls --seed 7        # more cases; target/mutation-report.txt
+    python3 -I tools/mutate.py --all-controls --generic-every 1 --seed 7   # every case, in some minutes; target/mutation-report.txt
     tools/jing_check.sh ; tools/vnu_check.sh                  # the Nu HTML Checker is opt-in: mvn -Drule11.optional=true -Dtest=StandardsValidatorsTest test
 
 The Nu HTML Checker finds no error in the controls. It warns ("Section lacks heading") of each paragraph that has no heading, since a paragraph is a `section`,

@@ -2,35 +2,36 @@
 <!--
   Rule 11 of the Federal Rules of Civil Procedure: what a paper must be, and what its state is. ISO Schematron (ISO/IEC 19757-3), XPath 1.0.
 
-  This is the second implementation of Oracle 2 (the first is tools/structure_check.py). The assertions are written by hand from the TEXT OF THE RULE
-  (sources/frcp11.txt) and from the format in spec/xhtml-format.md. They do not use the Java types, the composer or the renderer, so that a mistake in
-  the code that built a document is not repeated here. Every message begins with the provision of Rule 11 that it is a violation of, and every assertion
-  has a role, the code that structure_check.py gives the same finding.
+  This is Oracle 2: the statement, by hand, of every assertion about the structure of a document that XPath 1.0 can state. The assertions are written from the TEXT
+  OF THE RULE (sources/frcp11.txt) and from the format in spec/xhtml-format.md. They do not use the Java types, the composer or the renderer, so that a mistake in
+  the code that built a document is not repeated here. Every message begins with the provision of Rule 11 that it is a violation of, and every assertion has a role,
+  the code of the kind of finding. The rules are run on two XSLT engines that share no code (the JDK's, by tools/Schematron.java, and libxslt, through lxml, by
+  tools/schematron_check.py), and a test requires them to agree.
+
+  What XPath 1.0 cannot say, tools/structure_check.py says, in Python, and this file does not: it cannot compute the SHA-256 digest that a signature binds (this file
+  checks the digest's form); it cannot read a file, so that every word of the rule that a document uses is a verbatim fragment of the rule and of the phrase of its
+  provision is checked there, from sources/frcp11.txt and spec/rule11-outline.tsv, and not here; it has no regular expressions, so the forms of the origins (and who
+  owns them) and of the numerals are checked there exactly and here more coarsely; and the Markdown beside a document is read only there. The item numbers and the
+  captions of the headings are stated in both (there, the spans of each caption as well).
 
   The nearest ancestor or preceding sibling that has some property is written (axis::step[property])[last()], and not axis::step[property][1]: the two are the
   same in XPath 1.0 (a position on a reverse axis counts from the nearest), but the JDK's XSLT processor takes the farthest for the second form when another
-  predicate comes before the position, which the comparison of the two engines found (tools/Schematron.java against tools/schematron_check.py).
+  predicate comes before the position, which the comparison of the two engines found.
 
-  What XPath 1.0 cannot do, this file does not do, and says so: it cannot compute the SHA-256 digest that a signature binds (it checks the digest's form;
-  structure_check.py recomputes it), and it cannot read a file (it holds a copy of the rule's text and of the outline's phrases, which
-  tools/structure_check.py, run with the option check-schematron, checks against sources/frcp11.txt and spec/rule11-outline.tsv).
-
-  Run it with lxml, together with the other oracles:  python3 -I tools/structure_check.py DOCUMENT.xhtml, with the option all
+  Run it:  java tools/Schematron.java tools/rule11-xhtml.sch DOCUMENT.xhtml    or    python3 -I tools/schematron_check.py tools/rule11-xhtml.sch DOCUMENT.xhtml
 -->
 <sch:schema xmlns:sch="http://purl.oclc.org/dsdl/schematron" queryBinding="xslt1" schemaVersion="ISO19757-3">
   <sch:title>Rule 11: the structure of a paper, and the state it is in</sch:title>
   <sch:ns prefix="h" uri="http://www.w3.org/1999/xhtml"/>
 
-  <sch:let name="lower" value="'abcdefghijklmnopqrstuvwxyz'"/>
-  <sch:let name="upper" value="'ABCDEFGHIJKLMNOPQRSTUVWXYZ'"/>
-  <!-- the characters that separate words, and as many blanks to put in their place; a hyphen does not separate words (e-mail), so "warranted-by" is not "warranted by" -->
-  <sch:let name="punctuation" value='",.;:()&apos;"'/>
-  <sch:let name="blanks" value="'       '"/>
-  <sch:let name="rule" value='"Rule 11. Signing Pleadings, Motions, and Other Papers; Representations to the Court; Sanctions (a) Signature. Every pleading, written motion, and other paper must be signed by at least one attorney of record in the attorney&apos;s name-or by a party personally if the party is unrepresented. The paper must state the signer&apos;s address, e-mail address, and telephone number. Unless a rule or statute specifically states otherwise, a pleading need not be verified or accompanied by an affidavit. The court must strike an unsigned paper unless the omission is promptly corrected after being called to the attorney&apos;s or party&apos;s attention. (b) Representations to the Court. By presenting to the court a pleading, written motion, or other paper-whether by signing, filing, submitting, or later advocating it-an attorney or unrepresented party certifies that to the best of the person&apos;s knowledge, information, and belief, formed after an inquiry reasonable under the circumstances: (1) it is not being presented for any improper purpose, such as to harass, cause unnecessary delay, or needlessly increase the cost of litigation; (2) the claims, defenses, and other legal contentions are warranted by existing law or by a nonfrivolous argument for extending, modifying, or reversing existing law or for establishing new law; (3) the factual contentions have evidentiary support or, if specifically so identified, will likely have evidentiary support after a reasonable opportunity for further investigation or discovery; and (4) the denials of factual contentions are warranted on the evidence or, if specifically so identified, are reasonably based on belief or a lack of information. (c) Sanctions. (1) In General. If, after notice and a reasonable opportunity to respond, the court determines that Rule 11(b) has been violated, the court may impose an appropriate sanction on any attorney, law firm, or party that violated the rule or is responsible for the violation. Absent exceptional circumstances, a law firm must be held jointly responsible for a violation committed by its partner, associate, or employee. (2) Motion for Sanctions. A motion for sanctions must be made separately from any other motion and must describe the specific conduct that allegedly violates Rule 11(b). The motion must be served under Rule 5, but it must not be filed or be presented to the court if the challenged paper, claim, defense, contention, or denial is withdrawn or appropriately corrected within 21 days after service or within another time the court sets. If warranted, the court may award to the prevailing party the reasonable expenses, including attorney&apos;s fees, incurred for the motion. (3) On the Court&apos;s Initiative. On its own, the court may order an attorney, law firm, or party to show cause why conduct specifically described in the order has not violated Rule 11(b). (4) Nature of a Sanction. A sanction imposed under this rule must be limited to what suffices to deter repetition of the conduct or comparable conduct by others similarly situated. The sanction may include nonmonetary directives; an order to pay a penalty into court; or, if imposed on motion and warranted for effective deterrence, an order directing payment to the movant of part or all of the reasonable attorney&apos;s fees and other expenses directly resulting from the violation. (5) Limitations on Monetary Sanctions. The court must not impose a monetary sanction: (A) against a represented party for violating Rule 11(b)(2); or (B) on its own, unless it issued the show-cause order under Rule 11(c)(3) before voluntary dismissal or settlement of the claims made by or against the party that is, or whose attorneys are, to be sanctioned. (6) Requirements for an Order. An order imposing a sanction must describe the sanctioned conduct and explain the basis for the sanction. (d) Inapplicability to Discovery. This rule does not apply to disclosures and discovery requests, responses, objections, and motions under Rules 26 through 37."'/>
-  <sch:let name="provisions" value='" t.title a.caption a.s1.paper a.s1.signed a.s1.unrep a.s2 a.s3 a.s4.act a.s4.unsigned a.s4.corrected b.caption b.lead.presenting b.lead.acts b.lead.certifier b.lead.standard b.lead.inquiry b.1.purpose b.1.examples b.2.contentions b.2.existing b.2.argument b.2.modes b.3.contentions b.3.support b.3.identified b.3.anticipated b.4.denials b.4.warranted b.4.identified b.4.belief c.caption c.1.caption c.1.s1 c.1.s2 c.2.caption c.2.s1 c.2.s2.service c.2.s2.bar c.2.s2.units c.2.s2.events c.2.s2.period c.2.s3 c.3.caption c.3.s1 c.4.caption c.4.s1 c.4.s2 c.5.caption c.5.lead c.5.A c.5.B c.6.caption c.6.s1 d.caption d.s1 "'/>
-  <sch:let name="ruleWords" value="concat(' ', normalize-space(translate($rule, $punctuation, $blanks)), ' ')"/>
 
   <!-- ====================================================================================================================== the file -->
+  <sch:pattern id="pattern-root">
+    <sch:rule context="/*">
+      <sch:assert id="env-root" role="envelope" test="self::h:html">Rule 11 [t.title]: the document is an XHTML html element</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+
   <sch:pattern id="pattern-envelope">
     <!-- The shape of the file (spec/xhtml-format.md) -->
     <sch:rule context="h:html">
@@ -48,6 +49,45 @@
     <!-- Nothing but the elements and attributes of the format -->
     <sch:rule context="h:article//*">
       <sch:assert id="el-known" role="elements" test="self::h:section or self::h:p or self::h:span or self::h:h1 or self::h:h2 or self::h:h3 or self::h:h4 or self::h:h5">Rule 11 [t.title]: an element that the format does not have: <sch:value-of select="local-name()"/></sch:assert>
+    </sch:rule>
+  </sch:pattern>
+  <sch:pattern id="pattern-elements-markup">
+    <!-- The context is an element, never comment() or processing-instruction(): the ISO skeleton does not make those the context of a rule, and an assertion there never fires -->
+    <sch:rule context="h:article | h:article//*">
+      <sch:assert id="markup-not-element" role="text-outside" test="not(comment() or processing-instruction())">Rule 11 [t.title]: markup that is not an element (a comment or an instruction) inside the <sch:value-of select="local-name()"/></sch:assert>
+    </sch:rule>
+  </sch:pattern>
+  <sch:pattern id="pattern-elements-attributes">
+    <!-- Each kind of element has the attributes of the format and no other (a section, a sentence and a heading are asserted below) -->
+    <sch:rule context="h:article">
+      <sch:assert id="el-article-attributes" role="elements" test="not(@*[not(name()='data-type' or name()='data-state' or name()='data-id')])">Rule 11 [t.title]: the article has data-type, data-state and data-id, and no other attribute</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:article//h:span[@data-level='clause']">
+      <sch:assert id="el-clause-attributes" role="elements" test="count(@*)=1">Rule 11 [t.title]: a clause has a data-level and no other attribute</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:article//h:span[@class='rule']">
+      <sch:assert id="el-rule-attributes" role="elements" test="not(@*[not(name()='class' or name()='data-words' or name()='data-provision')])">Rule 11 [t.title]: a span of the rule's words has class, data-words and data-provision, and no other attribute</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:article//h:span[@class='content']">
+      <sch:assert id="el-content-attributes" role="elements" test="not(@*[not(name()='class' or name()='data-origin')])">Rule 11 [t.title]: a content span has class and data-origin, and no other attribute</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:article//h:span[@class='datum']">
+      <sch:assert id="el-datum-attributes" role="elements" test="not(@*[not(name()='class' or name()='data-origin' or name()='data-link')])">Rule 11 [t.title]: a datum span has class, data-origin and data-link, and no other attribute</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:article//h:span[@class='numeral' or @class='punctuation']">
+      <sch:assert id="el-numeral-attributes" role="elements" test="count(@*)=1">Rule 11 [t.title]: a numeral and a punctuation span have a class and no other attribute</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+  <sch:pattern id="pattern-elements-children">
+    <!-- What each kind of element holds -->
+    <sch:rule context="h:article | h:article//h:section">
+      <sch:assert id="el-block-children" role="elements" test="not(*[not(self::h:section or self::h:p or self::h:h1 or self::h:h2 or self::h:h3 or self::h:h4 or self::h:h5)])">Rule 11 [t.title]: a section holds sections, sentences and a heading, and nothing else</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:article//h:p">
+      <sch:assert id="el-p-children" role="elements" test="not(*[not(self::h:span[@data-level='clause'])])">Rule 11 [t.title]: a sentence holds clauses, and nothing else</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:article//h:h1 | h:article//h:h2 | h:article//h:h3 | h:article//h:h4 | h:article//h:h5 | h:article//h:span[@data-level='clause']">
+      <sch:assert id="el-span-children" role="elements" test="not(*[not(self::h:span[@class='rule' or @class='content' or @class='datum' or @class='numeral' or @class='punctuation'])])">Rule 11 [t.title]: a heading and a clause hold spans of the five classes, and nothing else</sch:assert>
     </sch:rule>
   </sch:pattern>
   <sch:pattern id="pattern-elements-span">
@@ -104,82 +144,14 @@
 
   <!-- ====================================================================================================================== the rule's own words -->
   <sch:pattern id="pattern-rule-spans">
-    <!-- Every span of the rule's words names its words and its provision, and is a verbatim fragment of the rule -->
+    <!-- Every span of the rule's words names its words and its provision. That the words are a verbatim fragment of the rule, and of the phrase of the provision that
+         the span names, and that the provision is one that the outline of the rule has, are checked by tools/structure_check.py, which reads the rule. -->
     <sch:rule context="h:span[@class='rule']">
-      <sch:let name="w" value="normalize-space(translate(., $punctuation, $blanks))"/>
-      <sch:let name="wlow" value="concat(translate(substring($w, 1, 1), $upper, $lower), substring($w, 2))"/>
-      <sch:let name="wup" value="concat(translate(substring($w, 1, 1), $lower, $upper), substring($w, 2))"/>
       <sch:assert id="rule-words" role="rule-span" test="@data-words and string-length(@data-words) &gt; 0">Rule 11 [t.title]: a rule span names its words in data-words</sch:assert>
-      <sch:assert id="rule-provision" role="rule-span" test="@data-provision and contains($provisions, concat(' ', @data-provision, ' '))">Rule 11 [t.title]: a rule span names, in data-provision, a provision that the outline of the rule has: <sch:value-of select="@data-provision"/></sch:assert>
+      <sch:assert id="rule-provision" role="rule-span" test="@data-provision and string-length(@data-provision) &gt; 0">Rule 11 [t.title]: a rule span names, in data-provision, the provision of the rule that it quotes</sch:assert>
       <sch:assert id="rule-padding" role="whitespace" test=". = normalize-space(.)">Rule 11 [t.title]: white space was added to the rule's words '<sch:value-of select="."/>'</sch:assert>
-      <sch:assert id="rule-verbatim" role="rule-span" test="contains($ruleWords, concat(' ', $w, ' ')) or contains($ruleWords, concat(' ', $wlow, ' ')) or contains($ruleWords, concat(' ', $wup, ' '))">Rule 11 [t.title]: '<sch:value-of select="."/>' is not a verbatim fragment of the rule</sch:assert>
     </sch:rule>
   </sch:pattern>
-
-  <!-- the phrase of a provision contains the words of a span that cites it (an abstract pattern, instantiated once for each provision of the outline) -->
-  <sch:pattern abstract="true" id="outline-phrase">
-    <sch:rule context="h:span[@class='rule'][@data-provision='$provisionid']">
-      <sch:let name="w" value="normalize-space(translate(., $punctuation, $blanks))"/>
-      <sch:let name="wlow" value="concat(translate(substring($w, 1, 1), $upper, $lower), substring($w, 2))"/>
-      <sch:let name="wup" value="concat(translate(substring($w, 1, 1), $lower, $upper), substring($w, 2))"/>
-      <sch:assert role="rule-span" test="contains(concat(' ', normalize-space(translate($phrasetext, $punctuation, $blanks)), ' '), concat(' ', $w, ' ')) or contains(concat(' ', normalize-space(translate($phrasetext, $punctuation, $blanks)), ' '), concat(' ', $wlow, ' ')) or contains(concat(' ', normalize-space(translate($phrasetext, $punctuation, $blanks)), ' '), concat(' ', $wup, ' '))">$citation [$provisionid]: '<sch:value-of select="."/>' is not a verbatim fragment of the phrase of provision $provisionid</sch:assert>
-    </sch:rule>
-  </sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-t-title"><sch:param name="provisionid" value="t.title"/><sch:param name="citation" value="Rule 11"/><sch:param name="phrasetext" value='"Signing Pleadings, Motions, and Other Papers; Representations to the Court; Sanctions"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-a-caption"><sch:param name="provisionid" value="a.caption"/><sch:param name="citation" value="Rule 11(a)"/><sch:param name="phrasetext" value='"Signature."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-a-s1-paper"><sch:param name="provisionid" value="a.s1.paper"/><sch:param name="citation" value="Rule 11(a)"/><sch:param name="phrasetext" value='"Every pleading, written motion, and other paper"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-a-s1-signed"><sch:param name="provisionid" value="a.s1.signed"/><sch:param name="citation" value="Rule 11(a)"/><sch:param name="phrasetext" value='"must be signed by at least one attorney of record in the attorney&apos;s name"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-a-s1-unrep"><sch:param name="provisionid" value="a.s1.unrep"/><sch:param name="citation" value="Rule 11(a)"/><sch:param name="phrasetext" value='"or by a party personally if the party is unrepresented"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-a-s2"><sch:param name="provisionid" value="a.s2"/><sch:param name="citation" value="Rule 11(a)"/><sch:param name="phrasetext" value='"The paper must state the signer&apos;s address, e-mail address, and telephone number."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-a-s3"><sch:param name="provisionid" value="a.s3"/><sch:param name="citation" value="Rule 11(a)"/><sch:param name="phrasetext" value='"Unless a rule or statute specifically states otherwise, a pleading need not be verified or accompanied by an affidavit."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-a-s4-act"><sch:param name="provisionid" value="a.s4.act"/><sch:param name="citation" value="Rule 11(a)"/><sch:param name="phrasetext" value='"The court must strike"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-a-s4-unsigned"><sch:param name="provisionid" value="a.s4.unsigned"/><sch:param name="citation" value="Rule 11(a)"/><sch:param name="phrasetext" value='"an unsigned paper"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-a-s4-corrected"><sch:param name="provisionid" value="a.s4.corrected"/><sch:param name="citation" value="Rule 11(a)"/><sch:param name="phrasetext" value='"unless the omission is promptly corrected after being called to the attorney&apos;s or party&apos;s attention."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-caption"><sch:param name="provisionid" value="b.caption"/><sch:param name="citation" value="Rule 11(b)"/><sch:param name="phrasetext" value='"Representations to the Court."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-lead-presenting"><sch:param name="provisionid" value="b.lead.presenting"/><sch:param name="citation" value="Rule 11(b)"/><sch:param name="phrasetext" value='"By presenting to the court a pleading, written motion, or other paper"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-lead-acts"><sch:param name="provisionid" value="b.lead.acts"/><sch:param name="citation" value="Rule 11(b)"/><sch:param name="phrasetext" value='"whether by signing, filing, submitting, or later advocating it"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-lead-certifier"><sch:param name="provisionid" value="b.lead.certifier"/><sch:param name="citation" value="Rule 11(b)"/><sch:param name="phrasetext" value='"an attorney or unrepresented party certifies that"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-lead-standard"><sch:param name="provisionid" value="b.lead.standard"/><sch:param name="citation" value="Rule 11(b)"/><sch:param name="phrasetext" value='"to the best of the person&apos;s knowledge, information, and belief,"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-lead-inquiry"><sch:param name="provisionid" value="b.lead.inquiry"/><sch:param name="citation" value="Rule 11(b)"/><sch:param name="phrasetext" value='"formed after an inquiry reasonable under the circumstances:"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-1-purpose"><sch:param name="provisionid" value="b.1.purpose"/><sch:param name="citation" value="Rule 11(b)(1)"/><sch:param name="phrasetext" value='"it is not being presented for any improper purpose,"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-1-examples"><sch:param name="provisionid" value="b.1.examples"/><sch:param name="citation" value="Rule 11(b)(1)"/><sch:param name="phrasetext" value='"such as to harass, cause unnecessary delay, or needlessly increase the cost of litigation;"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-2-contentions"><sch:param name="provisionid" value="b.2.contentions"/><sch:param name="citation" value="Rule 11(b)(2)"/><sch:param name="phrasetext" value='"the claims, defenses, and other legal contentions"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-2-existing"><sch:param name="provisionid" value="b.2.existing"/><sch:param name="citation" value="Rule 11(b)(2)"/><sch:param name="phrasetext" value='"are warranted by existing law"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-2-argument"><sch:param name="provisionid" value="b.2.argument"/><sch:param name="citation" value="Rule 11(b)(2)"/><sch:param name="phrasetext" value='"or by a nonfrivolous argument for"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-2-modes"><sch:param name="provisionid" value="b.2.modes"/><sch:param name="citation" value="Rule 11(b)(2)"/><sch:param name="phrasetext" value='"extending, modifying, or reversing existing law or for establishing new law;"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-3-contentions"><sch:param name="provisionid" value="b.3.contentions"/><sch:param name="citation" value="Rule 11(b)(3)"/><sch:param name="phrasetext" value='"the factual contentions"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-3-support"><sch:param name="provisionid" value="b.3.support"/><sch:param name="citation" value="Rule 11(b)(3)"/><sch:param name="phrasetext" value='"have evidentiary support"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-3-identified"><sch:param name="provisionid" value="b.3.identified"/><sch:param name="citation" value="Rule 11(b)(3)"/><sch:param name="phrasetext" value='"or, if specifically so identified,"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-3-anticipated"><sch:param name="provisionid" value="b.3.anticipated"/><sch:param name="citation" value="Rule 11(b)(3)"/><sch:param name="phrasetext" value='"will likely have evidentiary support after a reasonable opportunity for further investigation or discovery; and"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-4-denials"><sch:param name="provisionid" value="b.4.denials"/><sch:param name="citation" value="Rule 11(b)(4)"/><sch:param name="phrasetext" value='"the denials of factual contentions"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-4-warranted"><sch:param name="provisionid" value="b.4.warranted"/><sch:param name="citation" value="Rule 11(b)(4)"/><sch:param name="phrasetext" value='"are warranted on the evidence"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-4-identified"><sch:param name="provisionid" value="b.4.identified"/><sch:param name="citation" value="Rule 11(b)(4)"/><sch:param name="phrasetext" value='"or, if specifically so identified,"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-b-4-belief"><sch:param name="provisionid" value="b.4.belief"/><sch:param name="citation" value="Rule 11(b)(4)"/><sch:param name="phrasetext" value='"are reasonably based on belief or a lack of information."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-caption"><sch:param name="provisionid" value="c.caption"/><sch:param name="citation" value="Rule 11(c)"/><sch:param name="phrasetext" value='"Sanctions."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-1-caption"><sch:param name="provisionid" value="c.1.caption"/><sch:param name="citation" value="Rule 11(c)(1)"/><sch:param name="phrasetext" value='"In General."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-1-s1"><sch:param name="provisionid" value="c.1.s1"/><sch:param name="citation" value="Rule 11(c)(1)"/><sch:param name="phrasetext" value='"If, after notice and a reasonable opportunity to respond, the court determines that Rule 11(b) has been violated, the court may impose an appropriate sanction on any attorney, law firm, or party that violated the rule or is responsible for the violation."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-1-s2"><sch:param name="provisionid" value="c.1.s2"/><sch:param name="citation" value="Rule 11(c)(1)"/><sch:param name="phrasetext" value='"Absent exceptional circumstances, a law firm must be held jointly responsible for a violation committed by its partner, associate, or employee."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-2-caption"><sch:param name="provisionid" value="c.2.caption"/><sch:param name="citation" value="Rule 11(c)(2)"/><sch:param name="phrasetext" value='"Motion for Sanctions."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-2-s1"><sch:param name="provisionid" value="c.2.s1"/><sch:param name="citation" value="Rule 11(c)(2)"/><sch:param name="phrasetext" value='"A motion for sanctions must be made separately from any other motion and must describe the specific conduct that allegedly violates Rule 11(b)."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-2-s2-service"><sch:param name="provisionid" value="c.2.s2.service"/><sch:param name="citation" value="Rule 11(c)(2)"/><sch:param name="phrasetext" value='"The motion must be served under Rule 5,"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-2-s2-bar"><sch:param name="provisionid" value="c.2.s2.bar"/><sch:param name="citation" value="Rule 11(c)(2)"/><sch:param name="phrasetext" value='"but it must not be filed or be presented to the court if"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-2-s2-units"><sch:param name="provisionid" value="c.2.s2.units"/><sch:param name="citation" value="Rule 11(c)(2)"/><sch:param name="phrasetext" value='"the challenged paper, claim, defense, contention, or denial"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-2-s2-events"><sch:param name="provisionid" value="c.2.s2.events"/><sch:param name="citation" value="Rule 11(c)(2)"/><sch:param name="phrasetext" value='"is withdrawn or appropriately corrected"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-2-s2-period"><sch:param name="provisionid" value="c.2.s2.period"/><sch:param name="citation" value="Rule 11(c)(2)"/><sch:param name="phrasetext" value='"within 21 days after service or within another time the court sets."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-2-s3"><sch:param name="provisionid" value="c.2.s3"/><sch:param name="citation" value="Rule 11(c)(2)"/><sch:param name="phrasetext" value='"If warranted, the court may award to the prevailing party the reasonable expenses, including attorney&apos;s fees, incurred for the motion."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-3-caption"><sch:param name="provisionid" value="c.3.caption"/><sch:param name="citation" value="Rule 11(c)(3)"/><sch:param name="phrasetext" value='"On the Court&apos;s Initiative."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-3-s1"><sch:param name="provisionid" value="c.3.s1"/><sch:param name="citation" value="Rule 11(c)(3)"/><sch:param name="phrasetext" value='"On its own, the court may order an attorney, law firm, or party to show cause why conduct specifically described in the order has not violated Rule 11(b)."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-4-caption"><sch:param name="provisionid" value="c.4.caption"/><sch:param name="citation" value="Rule 11(c)(4)"/><sch:param name="phrasetext" value='"Nature of a Sanction."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-4-s1"><sch:param name="provisionid" value="c.4.s1"/><sch:param name="citation" value="Rule 11(c)(4)"/><sch:param name="phrasetext" value='"A sanction imposed under this rule must be limited to what suffices to deter repetition of the conduct or comparable conduct by others similarly situated."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-4-s2"><sch:param name="provisionid" value="c.4.s2"/><sch:param name="citation" value="Rule 11(c)(4)"/><sch:param name="phrasetext" value='"The sanction may include nonmonetary directives; an order to pay a penalty into court; or, if imposed on motion and warranted for effective deterrence, an order directing payment to the movant of part or all of the reasonable attorney&apos;s fees and other expenses directly resulting from the violation."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-5-caption"><sch:param name="provisionid" value="c.5.caption"/><sch:param name="citation" value="Rule 11(c)(5)"/><sch:param name="phrasetext" value='"Limitations on Monetary Sanctions."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-5-lead"><sch:param name="provisionid" value="c.5.lead"/><sch:param name="citation" value="Rule 11(c)(5)"/><sch:param name="phrasetext" value='"The court must not impose a monetary sanction:"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-5-A"><sch:param name="provisionid" value="c.5.A"/><sch:param name="citation" value="Rule 11(c)(5)"/><sch:param name="phrasetext" value='"against a represented party for violating Rule 11(b)(2); or"'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-5-B"><sch:param name="provisionid" value="c.5.B"/><sch:param name="citation" value="Rule 11(c)(5)"/><sch:param name="phrasetext" value='"on its own, unless it issued the show-cause order under Rule 11(c)(3) before voluntary dismissal or settlement of the claims made by or against the party that is, or whose attorneys are, to be sanctioned."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-6-caption"><sch:param name="provisionid" value="c.6.caption"/><sch:param name="citation" value="Rule 11(c)(6)"/><sch:param name="phrasetext" value='"Requirements for an Order."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-c-6-s1"><sch:param name="provisionid" value="c.6.s1"/><sch:param name="citation" value="Rule 11(c)(6)"/><sch:param name="phrasetext" value='"An order imposing a sanction must describe the sanctioned conduct and explain the basis for the sanction."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-d-caption"><sch:param name="provisionid" value="d.caption"/><sch:param name="citation" value="Rule 11(d)"/><sch:param name="phrasetext" value='"Inapplicability to Discovery."'/></sch:pattern>
-  <sch:pattern is-a="outline-phrase" id="phrase-d-s1"><sch:param name="provisionid" value="d.s1"/><sch:param name="citation" value="Rule 11(d)"/><sch:param name="phrasetext" value='"This rule does not apply to disclosures and discovery requests, responses, objections, and motions under Rules 26 through 37."'/></sch:pattern>
 
   <sch:pattern id="pattern-numerals">
     <!-- Numerals have their forms: a subdivision label such as (b)(2), or an item number such as 7. -->
@@ -200,6 +172,7 @@
       <sch:let name="ofPaper" value="$path='title' or $path='court' or $path='proponent' or $path='matter' or $path='date' or $path='purpose' or $path='denials' or starts-with($path, 'affidavit/') or starts-with($path, 'signature/') or starts-with($path, 'signer[')"/>
       <sch:let name="ofParagraph" value="$path='text' or $path='heading' or $path='denies' or $path='source' or starts-with($path, 'warrant[') or starts-with($path, 'support/') or starts-with($path, 'identification')"/>
       <sch:assert id="origin-present" role="origin" test="@data-origin and $owner != '' and $path != ''">Rule 11 [t.title]: a content or datum span has a data-origin, owner/path</sch:assert>
+      <sch:assert id="content-text" role="elements" test="not(@class='content') or normalize-space(.) != ''">Rule 11 [t.title]: a content span has text</sch:assert>
       <sch:assert id="origin-form" role="origin" test="not(@data-origin) or $ofPaper or $ofParagraph">Rule 11 [t.title]: the origin '<sch:value-of select="@data-origin"/>' is not one of the forms in spec/xhtml-format.md</sch:assert>
       <sch:assert id="origin-owner-paper" role="origin" test="not($ofPaper) or $owner = ancestor::h:article/@data-id">Rule 11 [t.title]: the origin '<sch:value-of select="@data-origin"/>' belongs to the paper, and its owner is not the id of the document</sch:assert>
       <sch:assert id="origin-owner-paragraph" role="origin" test="$ofPaper or not($ofParagraph) or $owner = (ancestor::h:section[@data-level='paragraph'])[last()]/@data-id">Rule 11 [t.title]: the origin '<sch:value-of select="@data-origin"/>' belongs to a paragraph, and its owner is not the id of the paragraph it stands in</sch:assert>
@@ -212,6 +185,79 @@
   </sch:pattern>
 
   <!-- ====================================================================================================================== identifiers, levels, headings, item numbers -->
+  <!-- ====================================================================================================================== the kinds of node, and what each holds -->
+  <sch:pattern id="pattern-kinds">
+    <sch:rule context="h:article//h:section">
+      <sch:assert id="kind-level" role="order" test="((@data-type='Identity' or @data-type='PurposeSection' or @data-type='LegalContentionsSection' or @data-type='FactualContentionsSection' or @data-type='DenialsSection') and @data-level='section') or ((@data-type='SignedPart' or @data-type='UnsignedPart' or @data-type='RepresentationsPart') and @data-level='part') or ((@data-type='SupportedSubsection' or @data-type='IdentifiedSubsection' or @data-type='WarrantedDenialsSubsection' or @data-type='BeliefDenialsSubsection') and @data-level='subsection') or ((@data-type='IdentityParagraph' or @data-type='UnsignedParagraph' or @data-type='SignerParagraph' or @data-type='SignedParagraph' or @data-type='VerificationParagraph' or @data-type='PurposeParagraph' or @data-type='LegalContentionParagraph' or @data-type='SupportedParagraph' or @data-type='IdentifiedParagraph' or @data-type='NoDenialsParagraph' or @data-type='WarrantedDenialParagraph' or @data-type='BeliefDenialParagraph') and @data-level='paragraph')">Rule 11 [t.title]: a section is a node of a kind that the document has, at the level that the kind has</sch:assert>
+      <sch:assert id="heading-first" role="heading" test="not(*[self::h:h1 or self::h:h2 or self::h:h3 or self::h:h4 or self::h:h5][preceding-sibling::*])">Rule 11 [t.title]: a heading is the first element of its node</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+  <sch:pattern id="pattern-unnumbered-paragraphs">
+    <sch:rule context="h:section[@data-type='IdentityParagraph' or @data-type='UnsignedParagraph' or @data-type='SignerParagraph' or @data-type='SignedParagraph' or @data-type='VerificationParagraph' or @data-type='PurposeParagraph' or @data-type='NoDenialsParagraph']">
+      <sch:assert id="no-heading" role="heading" test="not(h:h1 or h:h2 or h:h3 or h:h4 or h:h5)">Rule 11 [t.title]: a paragraph that is not an item (the identity, the signature, the affidavit, the purpose, the statement that there are no denials) has no heading</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+  <sch:pattern id="pattern-node-models">
+    <!-- What each kind of node holds, in the order that the rule gives. The order of the parts of (a) and of (b) is also asserted where each is described below. -->
+    <sch:rule context="h:section[@data-type='Identity']">
+      <sch:assert id="model-identity" role="order" test="count(h:section)=1 and h:section[1]/@data-type='IdentityParagraph'">Rule 11(a) [a.s1.paper]: the identity holds one paragraph, which says what the paper is and to what court it is presented</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='LegalContentionsSection']">
+      <sch:assert id="model-legal-contentions" role="order" test="not(h:section[not(@data-type='LegalContentionParagraph')])">Rule 11(b)(2) [b.2.contentions]: a paragraph of (b)(2) is a legal contention</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='SupportedSubsection']">
+      <sch:assert id="model-supported" role="order" test="count(h:section)&gt;=1 and not(h:section[not(@data-type='SupportedParagraph')])">Rule 11(b)(3) [b.3.support]: the factual contentions that have evidentiary support are one or more supported paragraphs</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='IdentifiedSubsection']">
+      <sch:assert id="model-identified" role="order" test="count(h:section)&gt;=1 and not(h:section[not(@data-type='IdentifiedParagraph')])">Rule 11(b)(3) [b.3.identified]: the factual contentions that are specifically so identified are one or more identified paragraphs</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='WarrantedDenialsSubsection']">
+      <sch:assert id="model-warranted-denials" role="order" test="count(h:section)&gt;=1 and not(h:section[not(@data-type='WarrantedDenialParagraph')])">Rule 11(b)(4) [b.4.warranted]: the denials that are warranted on the evidence are one or more warranted denials</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='BeliefDenialsSubsection']">
+      <sch:assert id="model-belief-denials" role="order" test="count(h:section)&gt;=1 and not(h:section[not(@data-type='BeliefDenialParagraph')])">Rule 11(b)(4) [b.4.identified]: the denials that are specifically so identified are one or more denials on belief</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+  <sch:pattern id="pattern-sentence-models">
+    <!-- The sentences that each kind of paragraph holds, in the order that the rule gives -->
+    <sch:rule context="h:section[@data-type='IdentityParagraph']">
+      <sch:assert id="sentences-of-IdentityParagraph" role="order" test="count(h:p)=5 and h:p[1]/@data-type='CategorySentence' and h:p[2]/@data-type='CourtSentence' and h:p[3]/@data-type='ProponentSentence' and h:p[4]/@data-type='DateSentence' and h:p[5]/@data-type='MatterSentence'">Rule 11(b) [b.lead.presenting]: the identity holds the sentences that say what the paper is, to what court it is presented, by whom, when, and in what matter</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='UnsignedParagraph']">
+      <sch:assert id="sentences-of-UnsignedParagraph" role="order" test="count(h:p)=2 and h:p[1]/@data-type='UnsignedSentence' and h:p[2]/@data-type='EmptyContactSentence'">Rule 11(a) [a.s4.unsigned]: the paragraph of an unsigned paper holds the sentence that says so, and the empty slot for the signer's address, e-mail address and telephone number</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='SignerParagraph']">
+      <sch:assert id="sentences-of-SignerParagraph" role="order" test="count(h:p)=2 and h:p[1]/@data-type='SignerSentence' and h:p[2]/@data-type='ContactSentence'">Rule 11(a) [a.s1.signed]: a signer's paragraph holds the sentence that names the signer and the capacity, and the sentence that states the contact details</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='SignedParagraph']">
+      <sch:assert id="sentences-of-SignedParagraph" role="order" test="count(h:p)=1 and h:p[1]/@data-type='SignedSentence'">Rule 11(a) [a.s1.signed]: the paragraph that says the paper is signed holds that sentence only</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='VerificationParagraph']">
+      <sch:assert id="sentences-of-VerificationParagraph" role="order" test="count(h:p)=1 and h:p[1]/@data-type='VerificationSentence'">Rule 11(a) [a.s3]: the paragraph of verification holds the affidavit sentence only</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='PurposeParagraph']">
+      <sch:assert id="sentences-of-PurposeParagraph" role="order" test="count(h:p)=1 and h:p[1]/@data-type='StatementSentence'">Rule 11(b)(1) [b.1.purpose]: the paragraph of the purpose holds the statement of the purpose only</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='NoDenialsParagraph']">
+      <sch:assert id="sentences-of-NoDenialsParagraph" role="order" test="count(h:p)=1 and h:p[1]/@data-type='StatementSentence'">Rule 11(b)(4) [b.4.denials]: the paragraph that states that the paper has no denials holds that statement only</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='WarrantedDenialParagraph']">
+      <sch:assert id="sentences-of-WarrantedDenialParagraph" role="order" test="count(h:p)=2 and h:p[1]/@data-type='StatementSentence' and h:p[2]/@data-type='WarrantedOnEvidenceSentence'">Rule 11(b)(4) [b.4.warranted]: a denial warranted on the evidence holds the denial, and the sentence that names the evidence</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='BeliefDenialParagraph']">
+      <sch:assert id="sentences-of-BeliefDenialParagraph" role="order" test="count(h:p)=2 and h:p[1]/@data-type='StatementSentence' and h:p[2]/@data-type='BeliefSentence'">Rule 11(b)(4) [b.4.belief]: a denial on belief holds the denial, and the sentence that says what is identified</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='LegalContentionParagraph']">
+      <sch:assert id="sentences-of-LegalContentionParagraph" role="order" test="h:p[1]/@data-type='StatementSentence' and count(h:p)&gt;=2 and not(h:p[position()&gt;1][not(@data-type='ExistingLawSentence' or @data-type='ArgumentSentence' or @data-type='AnchorsSentence')]) and not(h:p[@data-type='AnchorsSentence'][not(preceding-sibling::h:p[1][@data-type='ArgumentSentence'])])">Rule 11(b)(2) [b.2.existing]: a legal contention holds the contention, then one or more warrants, each a sentence of existing law or a sentence of argument (which may be followed by a sentence of the existing law that it builds on)</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='SupportedParagraph']">
+      <sch:assert id="sentences-of-SupportedParagraph" role="order" test="count(h:p)&gt;=2 and h:p[1]/@data-type='StatementSentence' and h:p[2]/@data-type='SupportSentence' and not(h:p[position()&gt;2][not(@data-type='SpecificSentence' or @data-type='LikelySentence' or @data-type='PlanSentence')])">Rule 11(b)(3) [b.3.support]: a factual contention that has evidentiary support holds the contention, the sentence that names the support, and then the details that it has</sch:assert>
+    </sch:rule>
+    <sch:rule context="h:section[@data-type='IdentifiedParagraph']">
+      <sch:assert id="sentences-of-IdentifiedParagraph" role="order" test="h:p[1]/@data-type='StatementSentence' and not(h:p[position()&gt;1][not(@data-type='SpecificSentence' or @data-type='LikelySentence' or @data-type='PlanSentence' or (@data-type='IdentifiedAtSentence' and position()=last()))]) and count(h:p[@data-type='IdentifiedAtSentence'])&lt;=1">Rule 11(b)(3) [b.3.identified]: a factual contention that is specifically so identified holds the contention, then the details that it has, and last where the support is likely to be found</sch:assert>
+    </sch:rule>
+  </sch:pattern>
+
   <sch:pattern id="pattern-identifiers">
     <!-- Identifiers are unique in the document -->
     <sch:rule context="h:article | h:section">
@@ -328,6 +374,7 @@
     </sch:rule>
     <sch:rule context="h:section[@data-type='SignerParagraph']">
       <sch:assert id="a-signer-capacity" role="signed" test="count(.//h:span[@class='rule'][.='attorney of record' or .='unrepresented party'])=1">Rule 11(a) [a.s1.signed]: a signer says in what capacity the signer signs: as an attorney of record, or as an unrepresented party</sch:assert>
+      <sch:assert id="a-signer-name" role="signed" test="count(.//h:span[@class='datum'][contains(@data-origin, '/name')])=1">Rule 11(a) [a.s1.signed]: a signer paragraph names its signer once</sch:assert>
       <sch:assert id="a-signer-contact" role="signed" test="count(h:p[h:span[1][h:span[1][@class='rule'][.='Address, e-mail address, and telephone number']][substring(., string-length(.))=':']])=1">Rule 11(a) [a.s2]: the paper must state the signer's address, e-mail address, and telephone number, in one sentence of the signer's paragraph</sch:assert>
       <sch:assert id="a-signer-address" role="signed" test="count(.//h:span[@class='datum'][contains(@data-origin, '/contact/address')][string-length(normalize-space(.)) &gt; 0])=1">Rule 11(a) [a.s2]: the paper must state the signer's address</sch:assert>
       <sch:assert id="a-signer-email" role="signed" test="count(.//h:span[@class='datum'][contains(@data-origin, '/contact/email')][contains(., '@')])=1">Rule 11(a) [a.s2]: the paper must state the signer's e-mail address</sch:assert>
@@ -341,10 +388,10 @@
 
   <sch:pattern id="pattern-a-part-order">
     <sch:rule context="h:section[@data-type='SignedPart']">
-      <sch:assert id="a-signed-order" role="order" test="not(h:section[@data-type='SignerParagraph']/preceding-sibling::h:section[@data-type='SignedParagraph' or @data-type='VerificationParagraph']) and not(h:section[@data-type='SignedParagraph']/preceding-sibling::h:section[@data-type='VerificationParagraph']) and count(h:section)=count(h:section[@data-type='SignerParagraph' or @data-type='SignedParagraph' or @data-type='VerificationParagraph'])">Rule 11(a) [a.s1.signed]: subdivision (a) of a signed paper has its signer paragraphs, then the paragraph that says it is signed, then the affidavit, if any</sch:assert>
+      <sch:assert id="a-signed-order" role="order" test="count(h:section[@data-type='VerificationParagraph'])&lt;=1 and not(h:section[@data-type='SignerParagraph']/preceding-sibling::h:section[@data-type='SignedParagraph' or @data-type='VerificationParagraph']) and not(h:section[@data-type='SignedParagraph']/preceding-sibling::h:section[@data-type='VerificationParagraph']) and count(h:section)=count(h:section[@data-type='SignerParagraph' or @data-type='SignedParagraph' or @data-type='VerificationParagraph'])">Rule 11(a) [a.s1.signed]: subdivision (a) of a signed paper has its signer paragraphs, then the paragraph that says it is signed, then the affidavit, if any</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-type='UnsignedPart']">
-      <sch:assert id="a-unsigned-order" role="order" test="h:section[1]/@data-type='UnsignedParagraph' and count(h:section)=count(h:section[@data-type='UnsignedParagraph' or @data-type='VerificationParagraph']) and count(h:section[@data-type='UnsignedParagraph'])=1">Rule 11(a) [a.s4.unsigned]: subdivision (a) of an unsigned paper has the paragraph that says it is unsigned, then the affidavit, if any</sch:assert>
+      <sch:assert id="a-unsigned-order" role="order" test="h:section[1]/@data-type='UnsignedParagraph' and count(h:section[@data-type='VerificationParagraph'])&lt;=1 and count(h:section)=count(h:section[@data-type='UnsignedParagraph' or @data-type='VerificationParagraph']) and count(h:section[@data-type='UnsignedParagraph'])=1">Rule 11(a) [a.s4.unsigned]: subdivision (a) of an unsigned paper has the paragraph that says it is unsigned, then the affidavit, if any</sch:assert>
     </sch:rule>
   </sch:pattern>
 
@@ -359,19 +406,19 @@
   <sch:pattern id="pattern-b-order">
     <!-- Rule 11(b): paragraphs (1) to (4), in order -->
     <sch:rule context="h:section[@data-id='b']">
-      <sch:assert id="b-order" role="order" test="count(h:section)=4 and h:section[1]/@data-id='b_1' and h:section[2]/@data-id='b_2' and h:section[3]/@data-id='b_3' and h:section[4]/@data-id='b_4'">Rule 11(b) [b.caption]: subdivision (b) has paragraphs (1) to (4), in that order</sch:assert>
+      <sch:assert id="b-order" role="order" test="count(h:section)=4 and h:section[1]/@data-id='b_1' and h:section[2]/@data-id='b_2' and h:section[3]/@data-id='b_3' and h:section[4]/@data-id='b_4' and h:section[1]/@data-type='PurposeSection' and h:section[2]/@data-type='LegalContentionsSection' and h:section[3]/@data-type='FactualContentionsSection' and h:section[4]/@data-type='DenialsSection'">Rule 11(b) [b.caption]: subdivision (b) has paragraphs (1) to (4), in that order</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-id='b_3']">
-      <sch:assert id="b3-order" role="order" test="not(h:section[@data-type='SupportedSubsection']/preceding-sibling::h:section[@data-type='IdentifiedSubsection']) and count(h:section)=count(h:section[@data-type='SupportedSubsection' or @data-type='IdentifiedSubsection'])">Rule 11(b)(3) [b.3.identified]: the factual contentions are under 'Evidentiary support' and then under 'Specifically so identified'</sch:assert>
+      <sch:assert id="b3-order" role="order" test="count(h:section[@data-type='SupportedSubsection'])&lt;=1 and count(h:section[@data-type='IdentifiedSubsection'])&lt;=1 and not(h:section[@data-type='SupportedSubsection']/preceding-sibling::h:section[@data-type='IdentifiedSubsection']) and count(h:section)=count(h:section[@data-type='SupportedSubsection' or @data-type='IdentifiedSubsection'])">Rule 11(b)(3) [b.3.identified]: the factual contentions are under 'Evidentiary support' and then under 'Specifically so identified'</sch:assert>
     </sch:rule>
     <sch:rule context="h:section[@data-id='b_4']">
-      <sch:assert id="b4-order" role="order" test="not(h:section[@data-type='WarrantedDenialsSubsection']/preceding-sibling::h:section[@data-type='BeliefDenialsSubsection']) and (count(h:section)=0 or (count(h:section)=1 and h:section[@data-type='NoDenialsParagraph']) or count(h:section)=count(h:section[@data-type='WarrantedDenialsSubsection' or @data-type='BeliefDenialsSubsection']))">Rule 11(b)(4) [b.4.denials]: the denials are under 'Warranted on the evidence' and then under 'Specifically so identified', or the paper states that it has none</sch:assert>
+      <sch:assert id="b4-order" role="order" test="count(h:section[@data-type='WarrantedDenialsSubsection'])&lt;=1 and count(h:section[@data-type='BeliefDenialsSubsection'])&lt;=1 and not(h:section[@data-type='WarrantedDenialsSubsection']/preceding-sibling::h:section[@data-type='BeliefDenialsSubsection']) and (count(h:section)=0 or (count(h:section)=1 and h:section[@data-type='NoDenialsParagraph']) or count(h:section)=count(h:section[@data-type='WarrantedDenialsSubsection' or @data-type='BeliefDenialsSubsection']))">Rule 11(b)(4) [b.4.denials]: the denials are under 'Warranted on the evidence' and then under 'Specifically so identified', or the paper states that it has none</sch:assert>
     </sch:rule>
   </sch:pattern>
 
   <sch:pattern id="pattern-b1-purpose">
     <sch:rule context="h:section[@data-id='b_1']">
-      <sch:assert id="b1-purpose" role="purpose" test="count(h:section)=1 and count(h:section/h:p)=1 and h:section/h:p//h:span[@class='content'][contains(@data-origin, '/purpose')]">Rule 11(b)(1) [b.1.purpose]: the paper's purpose is stated once, in the signer's own words</sch:assert>
+      <sch:assert id="b1-purpose" role="purpose" test="count(h:section)=1 and h:section/@data-type='PurposeParagraph' and count(h:section/h:p)=1 and h:section/h:p//h:span[@class='content'][contains(@data-origin, '/purpose')]">Rule 11(b)(1) [b.1.purpose]: the paper's purpose is stated once, in the signer's own words</sch:assert>
     </sch:rule>
   </sch:pattern>
 

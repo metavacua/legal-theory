@@ -1,6 +1,6 @@
 # The XHTML format of a generated document
 
-This is the contract between `XhtmlRenderer` and every checker of its output (the Python structure checks, the Schematron rules, the RELAX NG grammar
+This is the contract between `XhtmlRenderer` and every checker of its output (the Schematron rules, the Python checks of what XPath 1.0 cannot say, the RELAX NG grammar
 generated from the Java types, the database cross-check). A checker needs nothing but the file.
 
 ## Shape

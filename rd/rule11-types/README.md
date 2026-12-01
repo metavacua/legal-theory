@@ -68,15 +68,16 @@ The tests that run `python3`, `xmllint` or jing fail, with a message that names 
 * **The compiler**, with `-Xlint:all -Werror`: the structure is in the types, and the switches over the sealed alternatives have no `default`.
 * **Every test of `mvn verify`**: every invariant of every record; each "this must not compile" claim, by javac's diagnostic key and line, with a twin that compiles; the dependency rule and the shape of the types (read from the bytecode by the JDK's own `jdeps`, and by reflection), and two rules about the source (read by javac's own parser); the mapping of the rule to Java; the database
   against the model (each seeded defect must be refused, or accepted, by both).
-* **The generated documents, by checks that do not use the code that wrote them**: a RELAX NG grammar generated from the Java types, run by lxml and `xmllint` (two builds of one implementation, libxml2) and by jing (another implementation, which shares no code with libxml2); Schematron and a structure check written by hand from
-  the text of the rule, which also verify that every word of the rule used in a document is a verbatim fragment of the rule, that every span says where its text came from, that the state of the paper (unsigned, signed) is the
-  state its parts show, and that the SHA-256 that a signature binds can be recomputed from the XHTML; and a cross-check against the database. A mutation harness applies 78 seeded defects and 6 valid changes to the controls and
-  requires each oracle to reject, or accept, as declared.
+* **The generated documents, by checks that do not use the code that wrote them**: a RELAX NG grammar generated from the Java types, run by lxml and `xmllint` (two builds of one implementation, libxml2) and by jing (another implementation, which shares no code with libxml2); a Schematron written by hand from
+  the text of the rule, which states the structure of a paper and the state that it is in (that the state, unsigned or signed, is the one its parts show) as far as XPath 1.0 can; a short Python check of what XPath 1.0 cannot say, which verifies that every word of the rule used in a document is a verbatim fragment of the
+  rule, that every span says where its text came from, and that the SHA-256 that a signature binds can be recomputed from the XHTML; and a cross-check against the database. A mutation harness makes defects in the controls: each of the
+  declared defects must be rejected by the oracles that it names, and for the reason that it names; each of six valid changes must be accepted; and each of about six thousand generic mutants (every element deleted, swapped, renamed and given an
+  attribute that the format does not have; every attribute deleted and changed; every text changed and emptied) must be rejected by some oracle, or be a change that no oracle that reads the structure could see.
 * **Akoma Ntoso against the OASIS schema in two implementations** (the JDK and libxml2), the Schematron rules that the schema cannot state (on two XSLT engines, below), that every reference resolves, and that what the repository's original certification
   says is what the regenerated file says.
 * **Schematron on two XSLT engines.** ISO Schematron is a pipeline of XSLT 1.0 stylesheets, and the JDK has an XSLT 1.0 processor: `tools/Schematron.java` runs the pipeline (the reference implementation, vendored unchanged in
   `spec/iso-schematron/` and used as data) on the JDK's own XSLTC, and `tools/schematron_check.py` runs the same stylesheets on libxslt through lxml. They are independent XSLT engines; they are not independent Schematron compilers,
-  since both run one skeleton. A test requires them to print the same thing for every control document, every mutant and every defect that the tests make.
+  since both run one skeleton. A test requires them to print the same thing for every control document, every declared mutation of the harness, a sample of its generic mutants, and every defect of the Akoma Ntoso that the tests make.
 
 ## What is deliberately not modelled
 

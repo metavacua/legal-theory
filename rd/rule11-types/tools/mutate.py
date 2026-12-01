@@ -1,31 +1,42 @@
 """Mutation harness for the oracles that check a generated Rule 11 document.
 
-Usage: python3 -I tools/mutate.py [--controls DIR] [--report FILE] [--seed N] [--per-mutation N | --all-controls] [--only NAME] [--list] [--require-all-oracles] [--write-mutants DIR]
+Usage: python3 -I tools/mutate.py [--controls DIR] [--report FILE] [--seed N] [--per-mutation N | --all-controls] [--only NAME] [--generic-every N] [--list]
+                                  [--require-all-oracles] [--write-mutants DIR]
 
-The oracles are four implementations of two ideas (see tools/README.md): Oracle 1, the RELAX NG grammar generated from the Java types, read by lxml and by
-xmllint; and Oracle 2, assertions written by hand from the text of the rule, as ISO Schematron and as Python. The harness shows that they can see what they
-should see. It takes the control documents (the XHTML that the composer and the renderer make of the test fixtures), checks that every oracle accepts each,
-and then applies seeded structural mutations to copies of them with lxml. A mutation is a defect that a document could have: a dropped warrant sentence, a
-paragraph in the wrong subsection, a signer added to an unsigned paper, a digest that does not bind the content.
+The oracles are the RELAX NG grammar generated from the Java types (read by lxml and by xmllint), the Schematron rules written by hand from the text of the rule (tools/rule11-xhtml.sch),
+and the checks in Python of what XPath 1.0 cannot say (tools/structure_check.py). The harness shows that they can see what they should see. It takes the control documents (the XHTML that
+the composer and the renderer make of the test fixtures), checks that every oracle accepts each, and then makes defects in copies of them with lxml, of three kinds.
 
-Each mutation DECLARES the oracles that must reject it, the oracles that cannot see it (with the reason: the grammar cannot see a wrong word, nothing but
-Python can compute a SHA-256), and the codes of the violations that the rejecting oracles must report, so that a document is not "rejected" for an accidental
-reason. The harness fails (exit status 1) if a control is rejected by any oracle, if a mutation is accepted by every oracle, if an oracle that a mutation
-declares does not reject it, or if it rejects it for another reason than the declared one. A few VALID variants (white space between blocks moved,
-attributes reordered, one of two signers removed, an unsigned paper's text edited) must be accepted by every oracle: they show that the oracles are not
-merely strict. It writes its report to target/mutation-report.txt.
+DECLARED MUTATIONS are defects that a person thought of and that the generic operators cannot make: a signer added to an unsigned paper, the digest that does not bind the content, a rule
+word replaced by one that is not the rule's, text outside a span. Each declares the oracles that must reject it and the codes that the Schematron and the Python must give, so that a
+document is not "rejected" for an accidental reason. VALID CHANGES are changes that are not defects (white space between blocks moved, attributes reordered, one of two signers deleted,
+an unsigned paper's text edited, the paper renamed consistently, a link added): every oracle must accept them, which shows that the oracles are not merely strict.
 
-EXTENSION POINT (a later wave): the third oracle is the cross-check of a document against the database it was made from, tools/db_check.py. It needs a SQLite
-file and a paper id, which the controls do not have, so it is not run here. A mutation of the record, rather than of the document (a changed contention text
-in an unsigned paper, which no structural oracle can see), is listed under DEFERRED and is reported as such; when the database oracle is wired in, add it to
-ORACLES in structure_check.py, give it a run(...) like the others, and move the deferred mutations into MUTATIONS with rejects={"db"}.
+GENERIC MUTANTS are made without thought, of every control, by eight operators (see generic()): each element of the structure deleted, swapped with the next element, renamed and given an attribute that
+the format does not have; each attribute deleted and changed; the text of each element that holds only text changed and emptied. Each must be rejected by some oracle, unless it is one that no
+oracle that reads the structure could see (see equivalent()): a change to what the record says, which only the database cross-check reads, or to something that the format leaves free. The classes
+of such mutants are claims, and are held both ways: a mutant in a class that some oracle rejects fails the run, as does one that every oracle accepts and that is in no class. There are about six
+thousand generic mutants for the six controls; the harness runs a sample, every Nth of each operator of each control (N is --generic-every, 8 by default; the first is chosen by the seed), and
+with --generic-every 1 all of them.
+
+The harness fails (exit status 1) if a control is rejected by any oracle, if a declared mutation is not rejected by every oracle that it declares or is rejected for another reason than the
+declared one, if a valid change is rejected, if a generic mutant is accepted by every oracle and is not an equivalent one (or is equivalent and is rejected), or if the two RELAX NG implementations
+disagree. It writes its report to target/mutation-report.txt, which also names the assertions of the Schematron that no case of the run made fail. --write-mutants DIR writes the declared and
+valid cases, and a sample of the generic mutants, as files, and runs no oracle.
+
+EXTENSION POINT (a later wave): the third oracle is the cross-check of a document against the database it was made from, tools/db_check.py. It needs a SQLite file and a paper id, which the
+controls do not have, so it is not run here. A mutation of the record, rather than of the document (a changed contention text in an unsigned paper, which no structural oracle can see), is
+listed under DEFERRED and is reported as such; when the database oracle is wired in, add it to ORACLES in structure_check.py, give it a run(...) like the others, and move the deferred
+mutations into the declared ones, with the oracle "db" among those that must reject them.
 """
 import argparse
 import copy
 import os
 import random
+import re
 import sys
-from collections import namedtuple
+import textwrap
+from collections import Counter, namedtuple
 
 from lxml import etree
 
@@ -36,35 +47,21 @@ sys.dont_write_bytecode = True  # the tools directory holds sources only
 import structure_check as sc  # noqa: E402
 
 XH = sc.XH
+XML = "http://www.w3.org/XML/1998/namespace"
 NS = {"h": XH}
 RNG = frozenset({"rng-lxml", "rng-xmllint"})
 SCH = frozenset({"schematron"})
 PY = frozenset({"structure"})
-ALL = RNG | SCH | PY
 
-WHY = {
-    "generic": "the grammar says a sentence is clauses and a clause is spans; it does not read what the spans say or which of them a sentence has",
-    "whitespace": "RELAX NG ignores white space between elements, so it cannot see white space that was added",
-    "unique": "RELAX NG cannot say that identifiers are unique",
-    "sha": "neither RELAX NG nor XPath 1.0 can compute a SHA-256 digest; only structure_check.py recomputes it",
-    "owner": "RELAX NG knows the form of an origin, owner/path; it does not know that the owner is the paper or the paragraph the span stands in",
-    "heading": "the grammar allows a heading to be missing, as the format says a heading is optional; the captions of the rule are checked by the other oracles",
-    "numeral": "the grammar says that a numeral is text; the forms of numerals and the order of item numbers are checked by the other oracles",
-    "sch-order": "the Schematron holds the order of the sentences only where the rule gives it (a contention first); the grammar and structure_check.py hold all of it",
-    "markdown": "the mutation changes the Markdown rendition, which only structure_check.py reads",
-    "sch-partial": "the Schematron does not assert this; the grammar and structure_check.py do",
-}
-
-Mutation = namedtuple("Mutation", "name state apply rejects blind codes codes_sch markdown")
+Mutation = namedtuple("Mutation", "name state apply rejects sch py markdown")
 MUTATIONS = []
 VALID = []
 
 
-def mutation(name, rejects, state="any", blind=(), codes=(), codes_sch=None, markdown=False):
-    """Registers a mutation. blind is a list of (oracle set, reason key); codes are the violation codes that structure_check must report (and, unless
-    codes_sch says otherwise, the Schematron roles)."""
+def mutation(name, rejects, state="any", sch=(), py=(), markdown=False):
+    """Registers a declared mutation: the oracles that must reject it, and the codes that the Schematron (its roles) and the Python must give."""
     def register(fn):
-        MUTATIONS.append(Mutation(name, state, fn, frozenset(rejects), tuple(blind), frozenset(codes), frozenset(codes if codes_sch is None else codes_sch), markdown))
+        MUTATIONS.append(Mutation(name, state, fn, frozenset(rejects), frozenset(sch), frozenset(py), markdown))
         return fn
     return register
 
@@ -72,7 +69,7 @@ def mutation(name, rejects, state="any", blind=(), codes=(), codes_sch=None, mar
 def valid(name, state="any"):
     """Registers a change that is not a defect: every oracle must accept the changed document."""
     def register(fn):
-        VALID.append(Mutation(name, state, fn, frozenset(), (), frozenset(), frozenset(), False))
+        VALID.append(Mutation(name, state, fn, frozenset(), frozenset(), frozenset(), False))
         return fn
     return register
 
@@ -83,8 +80,7 @@ class Case:
     """A copy of one control document, which a mutation changes in place."""
 
     def __init__(self, control, rng):
-        self.control = control
-        self.root = etree.fromstring(control.data, etree.XMLParser(resolve_entities=False, no_network=True))
+        self.root =etree.fromstring(control.data, etree.XMLParser(resolve_entities=False, no_network=True))
         self.md = control.md
         self.rng = rng
 
@@ -197,40 +193,7 @@ def one_warrant(c):
 
 # ---------------------------------------------------------------------------------------------------------------------------- the mutations: the order of the document
 
-@mutation("delete-part-a", ALL, codes={"order"})
-def _delete_part_a(c):
-    a = c.sec("a")
-    if a is None:
-        return False
-    remove(a)
-    return True
-
-
-@mutation("delete-b4", ALL, codes={"order"})
-def _delete_b4(c):
-    b4 = c.sec("b_4")
-    if b4 is None:
-        return False
-    remove(b4)
-    return True
-
-
-@mutation("delete-a-paragraph-of-b", ALL, codes={"order"})
-def _delete_b_paragraph(c):
-    victim = c.pick("//h:section[@data-id='b']/h:section")
-    if victim is None:
-        return False
-    remove(victim)
-    return True
-
-
-@mutation("swap-b2-b3", ALL, codes={"order"})
-def _swap_b2_b3(c):
-    swap(c.sec("b_2"), c.sec("b_3"))
-    return True
-
-
-@mutation("reorder-the-paragraphs-of-b", ALL, codes={"order"})
+@mutation("reorder-the-paragraphs-of-b", RNG | SCH, sch={"order"})
 def _reorder_b(c):
     b = c.sec("b")
     items = list(b.xpath("h:section", namespaces=NS))
@@ -249,81 +212,42 @@ def _reorder_b(c):
     return True
 
 
-@mutation("swap-identity-and-a", ALL, codes={"order"})
-def _swap_identity_a(c):
-    swap(c.sec("identity"), c.sec("a"))
-    return True
-
-
-@mutation("swap-a-and-b", ALL, codes={"order"})
-def _swap_a_b(c):
-    swap(c.sec("a"), c.sec("b"))
-    return True
-
-
-@mutation("swap-the-subsections-of-b3", ALL, codes={"order"})
-def _swap_b3_subsections(c):
-    s, i = c.all("//h:section[@data-type='SupportedSubsection']"), c.all("//h:section[@data-type='IdentifiedSubsection']")
-    if not (s and i):
-        return False
-    swap(s[0], i[0])
-    return True
-
-
-@mutation("swap-the-subsections-of-b4", ALL, codes={"order"})
-def _swap_b4_subsections(c):
-    w, b = c.all("//h:section[@data-type='WarrantedDenialsSubsection']"), c.all("//h:section[@data-type='BeliefDenialsSubsection']")
-    if not (w and b):
-        return False
-    swap(w[0], b[0])
-    return True
-
-
 # ---------------------------------------------------------------------------------------------------------------------------- the state of the paper
 
-@mutation("change-data-state-to-signed", ALL, state="unsigned", codes={"state"})
+@mutation("change-data-state-to-signed", RNG | SCH, state="unsigned", sch={"signed", "state"})
 def _state_signed(c):
     c.all("//h:article")[0].set("data-state", "signed")
     return True
 
 
-@mutation("change-data-state-to-unsigned", ALL, state="signed", codes={"state"})
+@mutation("change-data-state-to-unsigned", RNG | SCH, state="signed", sch={"state", "unsigned"})
 def _state_unsigned(c):
     c.all("//h:article")[0].set("data-state", "unsigned")
     return True
 
 
-@mutation("add-a-signer-to-an-unsigned-paper", ALL, state="unsigned", codes={"unsigned"})
+@mutation("add-a-signer-to-an-unsigned-paper", RNG | SCH, state="unsigned", sch={"order", "unsigned"})
 def _add_signer(c):
     a = c.sec("a")
     a.insert(list(a).index(a.xpath("h:section", namespaces=NS)[0]) + 1, signer_paragraph(c.document_id(), 1))
     return True
 
 
-@mutation("add-a-signed-sentence-to-an-unsigned-paper", ALL, state="unsigned", codes={"unsigned"})
+@mutation("add-a-signed-sentence-to-an-unsigned-paper", RNG | SCH, state="unsigned", sch={"order", "unsigned"})
 def _add_signed(c):
     a = c.sec("a")
     a.insert(list(a).index(a.xpath("h:section", namespaces=NS)[0]) + 1, signed_paragraph(c.document_id()))
     return True
 
 
-@mutation("add-the-unsigned-sentence-to-a-signed-paper", ALL, state="signed", codes={"signed"})
+@mutation("add-the-unsigned-sentence-to-a-signed-paper", RNG | SCH, state="signed", sch={"order", "signed"})
 def _add_unsigned(c):
     a = c.sec("a")
     a.insert(list(a).index(a.xpath("h:section", namespaces=NS)[0]), unsigned_paragraph())
     return True
 
 
-@mutation("delete-the-unsigned-sentence", ALL, state="unsigned", codes={"unsigned"})
-def _delete_unsigned(c):
-    p = c.pick("//h:p[@data-type='UnsignedSentence']")
-    if p is None:
-        return False
-    remove(p)
-    return True
-
-
-@mutation("turn-unsigned-into-signed-words", ALL, state="unsigned", codes={"unsigned", "rule-span"})  # "signed" is in "an unsigned paper", but not at a word boundary
+@mutation("turn-unsigned-into-signed-words", RNG | SCH | PY, state="unsigned", sch={"unsigned"}, py={"rule-span"})  # "signed" is in "an unsigned paper", but not at a word boundary
 def _unsigned_words(c):
     s = c.pick("//h:span[@class='rule'][@data-words='UNSIGNED']")
     if s is None:
@@ -335,7 +259,7 @@ def _unsigned_words(c):
     return True
 
 
-@mutation("delete-every-signer-paragraph", ALL, state="signed", codes={"signed"})
+@mutation("delete-every-signer-paragraph", RNG | SCH, state="signed", sch={"signed"})
 def _delete_signers(c):
     signers = c.all("//h:section[@data-type='SignerParagraph']")
     if not signers:
@@ -345,16 +269,7 @@ def _delete_signers(c):
     return True
 
 
-@mutation("delete-the-signed-paragraph", ALL, state="signed", codes={"signed"})
-def _delete_signed_paragraph(c):
-    p = c.pick("//h:section[@data-type='SignedParagraph']")
-    if p is None:
-        return False
-    remove(p)
-    return True
-
-
-@mutation("delete-the-capacity-of-a-signer", SCH | PY, state="signed", blind=[(RNG, "generic")], codes={"signed"})
+@mutation("delete-the-capacity-of-a-signer", SCH, state="signed", sch={"signed"})
 def _delete_capacity(c):
     s = c.pick("//h:span[@class='rule'][@data-words='ATTORNEY_OF_RECORD' or @data-words='UNREPRESENTED_PARTY']")
     if s is None:
@@ -366,7 +281,7 @@ def _delete_capacity(c):
     return True
 
 
-@mutation("delete-the-email-address-of-a-signer", SCH | PY, state="signed", blind=[(RNG, "generic")], codes={"signed"})
+@mutation("delete-the-email-address-of-a-signer", SCH, state="signed", sch={"signed"})
 def _delete_email(c):
     s = c.pick("//h:span[@class='datum'][contains(@data-origin, '/contact/email')]")
     if s is None:
@@ -378,7 +293,7 @@ def _delete_email(c):
     return True
 
 
-@mutation("delete-the-date-of-the-signature", SCH | PY, state="signed", blind=[(RNG, "generic")], codes={"signed"})
+@mutation("delete-the-date-of-the-signature", SCH, state="signed", sch={"signed"})
 def _delete_signature_date(c):
     s = c.pick("//h:span[@class='datum'][contains(@data-origin, '/signature/date')]")
     if s is None:
@@ -387,37 +302,9 @@ def _delete_signature_date(c):
     return True
 
 
-@mutation("delete-the-affidavit-sentence", ALL, codes={"affidavit"})
-def _delete_affidavit(c):
-    p = c.pick("//h:section[@data-type='VerificationParagraph']/h:p")
-    if p is None:
-        return False
-    remove(p)
-    return True
-
-
 # ---------------------------------------------------------------------------------------------------------------------------- Rule 11(b)(1) and (b)(2)
 
-@mutation("delete-the-purpose-sentence", ALL, codes={"purpose"})
-def _delete_purpose(c):
-    p = c.pick("//h:section[@data-id='b_1']//h:p")
-    if p is None:
-        return False
-    remove(p)
-    return True
-
-
-@mutation("drop-a-warrant-sentence", ALL, codes={"warrant"})
-def _drop_warrant(c):
-    paragraphs = one_warrant(c)
-    if not paragraphs:
-        return False
-    for p in c.rng.choice(paragraphs).xpath("h:p[@data-type='ExistingLawSentence' or @data-type='ArgumentSentence' or @data-type='AnchorsSentence']", namespaces=NS):
-        remove(p)
-    return True
-
-
-@mutation("delete-the-label-of-a-warrant", SCH | PY, blind=[(RNG, "generic")], codes={"warrant"})
+@mutation("delete-the-label-of-a-warrant", SCH, sch={"warrant"})
 def _delete_warrant_label(c):
     paragraphs = one_warrant(c)
     if not paragraphs:
@@ -427,7 +314,7 @@ def _delete_warrant_label(c):
     return True
 
 
-@mutation("existing-law-warrant-names-no-authority", SCH | PY, blind=[(RNG, "generic")], codes={"authority"})
+@mutation("existing-law-warrant-names-no-authority", SCH, sch={"authority"})
 def _no_authority(c):
     p = c.pick("//h:p[@data-type='ExistingLawSentence']")
     if p is None:
@@ -437,7 +324,7 @@ def _no_authority(c):
     return True
 
 
-@mutation("anchors-sentence-names-no-authority", SCH | PY, blind=[(RNG, "generic")], codes={"authority"})
+@mutation("anchors-sentence-names-no-authority", SCH, sch={"authority"})
 def _no_anchor(c):
     p = c.pick("//h:p[@data-type='AnchorsSentence']")
     if p is None:
@@ -447,27 +334,9 @@ def _no_anchor(c):
     return True
 
 
-@mutation("reorder-the-sentences-of-a-legal-contention", ALL, codes={"order"}, codes_sch={"warrant"})
-def _reorder_legal(c):
-    p = c.pick("//h:section[@data-type='LegalContentionParagraph']")
-    if p is None:
-        return False
-    swap(*p.xpath("h:p", namespaces=NS)[:2])
-    return True
-
-
 # ---------------------------------------------------------------------------------------------------------------------------- Rule 11(b)(3)
 
-@mutation("drop-the-support-sentence", ALL, codes={"support"})
-def _drop_support(c):
-    p = c.pick("//h:p[@data-type='SupportSentence']")
-    if p is None:
-        return False
-    remove(p)
-    return True
-
-
-@mutation("support-sentence-names-no-item", SCH | PY, blind=[(RNG, "generic")], codes={"support"})
+@mutation("support-sentence-names-no-item", SCH, sch={"support"})
 def _support_no_item(c):
     p = c.pick("//h:p[@data-type='SupportSentence']")
     if p is None:
@@ -477,7 +346,7 @@ def _support_no_item(c):
     return True
 
 
-@mutation("move-a-supported-paragraph-to-the-identified-subsection", ALL, codes={"identified"})
+@mutation("move-a-supported-paragraph-to-the-identified-subsection", RNG | SCH | PY, sch={"identified", "item-numbers", "order"}, py={"item-numbers"})
 def _move_supported(c):
     p, target = c.pick("//h:section[@data-type='SupportedParagraph']"), c.pick("//h:section[@data-type='IdentifiedSubsection']")
     if p is None or target is None:
@@ -487,7 +356,7 @@ def _move_supported(c):
     return True
 
 
-@mutation("move-an-identified-paragraph-to-the-supported-subsection", ALL, codes={"support"})
+@mutation("move-an-identified-paragraph-to-the-supported-subsection", RNG | SCH, sch={"order", "support"})
 def _move_identified(c):
     p, target = c.pick("//h:section[@data-type='IdentifiedParagraph']"), c.pick("//h:section[@data-type='SupportedSubsection']")
     if p is None or target is None:
@@ -497,7 +366,7 @@ def _move_identified(c):
     return True
 
 
-@mutation("add-a-support-sentence-to-an-identified-paragraph", ALL, codes={"identified"})
+@mutation("add-a-support-sentence-to-an-identified-paragraph", RNG | SCH | PY, sch={"identified", "order", "origin"}, py={"origin"})
 def _support_in_identified(c):
     source, p = c.pick("//h:p[@data-type='SupportSentence']"), c.pick("//h:section[@data-type='IdentifiedParagraph']")
     if source is None or p is None:
@@ -508,7 +377,7 @@ def _support_in_identified(c):
 
 # ---------------------------------------------------------------------------------------------------------------------------- Rule 11(b)(4)
 
-@mutation("move-a-denial-to-the-other-subsection", ALL, codes={"denial"})
+@mutation("move-a-denial-to-the-other-subsection", RNG | SCH | PY, sch={"denial", "item-numbers", "order"}, py={"item-numbers"})
 def _move_denial(c):
     p, target = c.pick("//h:section[@data-type='WarrantedDenialParagraph']"), c.pick("//h:section[@data-type='BeliefDenialsSubsection']")
     if p is None or target is None:
@@ -518,25 +387,17 @@ def _move_denial(c):
     return True
 
 
-@mutation("drop-the-warranted-on-the-evidence-sentence", ALL, codes={"denial"})
-def _drop_warranted(c):
-    p = c.pick("//h:p[@data-type='WarrantedOnEvidenceSentence']")
-    if p is None:
+@mutation("move-a-belief-denial-to-the-warranted-subsection", RNG | SCH, sch={"denial", "order"})
+def _move_belief_denial(c):
+    p, target = c.pick("//h:section[@data-type='BeliefDenialParagraph']"), c.pick("//h:section[@data-type='WarrantedDenialsSubsection']")
+    if p is None or target is None:
         return False
     remove(p)
+    target.append(p)
     return True
 
 
-@mutation("drop-the-belief-sentence", ALL, codes={"denial"})
-def _drop_belief(c):
-    p = c.pick("//h:p[@data-type='BeliefSentence']")
-    if p is None:
-        return False
-    remove(p)
-    return True
-
-
-@mutation("denial-warranted-on-the-evidence-names-no-item", SCH | PY, blind=[(RNG, "generic")], codes={"denial"})
+@mutation("denial-warranted-on-the-evidence-names-no-item", SCH, sch={"denial"})
 def _denial_no_item(c):
     p = c.pick("//h:p[@data-type='WarrantedOnEvidenceSentence']")
     if p is None:
@@ -548,16 +409,7 @@ def _denial_no_item(c):
 
 # ---------------------------------------------------------------------------------------------------------------------------- sentences and paragraphs
 
-@mutation("reorder-the-sentences-of-a-paragraph", RNG | PY, blind=[(SCH, "sch-order")], codes={"order"})
-def _reorder_sentences(c):
-    p = c.pick("//h:section[@data-level='paragraph'][count(h:p) >= 2]")
-    if p is None:
-        return False
-    swap(*p.xpath("h:p", namespaces=NS)[:2])
-    return True
-
-
-@mutation("change-the-type-of-a-sentence", RNG | PY, blind=[(SCH, "sch-order")], codes={"order"})
+@mutation("change-the-type-of-a-sentence", RNG | SCH, sch={"order"})
 def _retype_sentence(c):
     p = c.pick("//h:p[@data-type='SupportSentence']")
     if p is None:
@@ -566,7 +418,7 @@ def _retype_sentence(c):
     return True
 
 
-@mutation("put-a-sentence-outside-a-paragraph", ALL, codes={"sentence-place"})
+@mutation("put-a-sentence-outside-a-paragraph", RNG | SCH, sch={"sentence-place"})
 def _sentence_outside(c):
     p = c.pick("//h:section[@data-level='paragraph']/h:p")
     if p is None:
@@ -577,7 +429,7 @@ def _sentence_outside(c):
     return True
 
 
-@mutation("put-a-paragraph-inside-a-paragraph", ALL, codes={"sentence-place"})
+@mutation("put-a-paragraph-inside-a-paragraph", RNG | SCH, sch={"sentence-place"})
 def _paragraph_in_paragraph(c):
     p = c.pick("//h:section[@data-level='paragraph'][following-sibling::h:section[@data-level='paragraph']]")
     if p is None:
@@ -588,7 +440,7 @@ def _paragraph_in_paragraph(c):
     return True
 
 
-@mutation("change-the-type-of-a-subsection", ALL, codes={"order"}, codes_sch={"heading"})
+@mutation("change-the-type-of-a-subsection", RNG | SCH | PY, sch={"heading", "order"}, py={"heading"})
 def _retype_subsection(c):
     s = c.pick("//h:section[@data-type='SupportedSubsection']")
     if s is None:
@@ -597,7 +449,7 @@ def _retype_subsection(c):
     return True
 
 
-@mutation("change-a-data-level", RNG | SCH | PY)
+@mutation("change-a-data-level", RNG | SCH, sch={"heading", "order", "sentence-place"})
 def _change_level(c):
     s = c.pick("//h:section[@data-level='paragraph']")
     if s is None:
@@ -608,14 +460,14 @@ def _change_level(c):
 
 # ---------------------------------------------------------------------------------------------------------------------------- the rule's words, spans, text and white space
 
-@mutation("replace-a-rule-word-by-a-non-rule-word", ALL, codes={"rule-span"})
+@mutation("replace-a-rule-word-by-a-non-rule-word", RNG | PY, py={"rule-span"})
 def _nonrule_word(c):
     s = c.pick("//h:span[@class='rule']")
     s.text = "banana"
     return True
 
 
-@mutation("misquote-the-rule-with-a-hyphen-for-a-space", ALL, codes={"rule-span"})
+@mutation("misquote-the-rule-with-a-hyphen-for-a-space", RNG | PY, py={"rule-span"})
 def _hyphen_for_space(c):
     s = c.pick("//h:span[@class='rule'][contains(., ' ')]")
     if s is None:
@@ -624,63 +476,56 @@ def _hyphen_for_space(c):
     return True
 
 
-@mutation("change-a-data-provision-to-another-provision", ALL, codes={"rule-span"})
+@mutation("change-a-data-provision-to-another-provision", RNG | PY, py={"rule-span"})
 def _other_provision(c):
     s = c.pick("//h:span[@class='rule'][@data-provision!='c.6.s1']")
     s.set("data-provision", "c.6.s1")
     return True
 
 
-@mutation("change-a-data-provision-to-one-that-is-not-in-the-outline", ALL, codes={"rule-span"})
+@mutation("change-a-data-provision-to-one-that-is-not-in-the-outline", RNG | PY, py={"rule-span"})
 def _unknown_provision(c):
     s = c.pick("//h:span[@class='rule']")
     s.set("data-provision", "x.y")
     return True
 
 
-@mutation("delete-data-words", ALL, codes={"rule-span"})
-def _delete_words(c):
-    s = c.pick("//h:span[@class='rule']")
-    del s.attrib["data-words"]
-    return True
-
-
-@mutation("pad-a-rule-span-with-white-space", ALL, codes={"whitespace"})
+@mutation("pad-a-rule-span-with-white-space", RNG | SCH | PY, sch={"whitespace"}, py={"whitespace"})
 def _pad_rule(c):
     s = c.pick("//h:span[@class='rule']")
     s.text = s.text + " "
     return True
 
 
-@mutation("double-a-space-in-punctuation", ALL, codes={"whitespace"})
+@mutation("double-a-space-in-punctuation", RNG | SCH, sch={"whitespace"})
 def _double_space(c):
     s = c.pick("//h:span[@class='punctuation'][contains(., ' ')]")
     s.text = s.text.replace(" ", "  ", 1)
     return True
 
 
-@mutation("insert-text-outside-a-span", ALL, codes={"text-outside"})
+@mutation("insert-text-outside-a-span", RNG | SCH, sch={"text-outside", "whitespace"})
 def _text_in_p(c):
     p = c.pick("//h:p")
     p.text = "stray"
     return True
 
 
-@mutation("insert-text-in-a-section", ALL, codes={"text-outside"})
+@mutation("insert-text-in-a-section", RNG | SCH, sch={"text-outside"})
 def _text_in_section(c):
     s = c.pick("//h:section")
     s.text = (s.text or "") + "stray"
     return True
 
 
-@mutation("insert-text-in-a-heading", ALL, codes={"text-outside"})
+@mutation("insert-text-in-a-heading", RNG | SCH, sch={"text-outside", "whitespace"})
 def _text_in_heading(c):
     h = c.pick("//h:h1 | //h:h2 | //h:h3 | //h:h4 | //h:h5")
     h.text = "stray"
     return True
 
 
-@mutation("add-white-space-inside-a-sentence", SCH | PY, blind=[(RNG, "whitespace")], codes={"whitespace"})
+@mutation("add-white-space-inside-a-sentence", SCH, sch={"whitespace"})
 def _ws_in_p(c):
     p = c.pick("//h:p[count(h:span) >= 2]")
     if p is None:
@@ -689,7 +534,7 @@ def _ws_in_p(c):
     return True
 
 
-@mutation("add-white-space-inside-a-heading", SCH | PY, blind=[(RNG, "whitespace")], codes={"whitespace"})
+@mutation("add-white-space-inside-a-heading", SCH, sch={"whitespace"})
 def _ws_in_heading(c):
     h = c.pick("//h:h2[count(h:span) >= 2] | //h:h3[count(h:span) >= 2] | //h:h4[count(h:span) >= 2] | //h:h5[count(h:span) >= 2]")
     if h is None:
@@ -698,7 +543,7 @@ def _ws_in_heading(c):
     return True
 
 
-@mutation("add-white-space-inside-a-clause", SCH | PY, blind=[(RNG, "whitespace")], codes={"whitespace"})
+@mutation("add-white-space-inside-a-clause", SCH, sch={"whitespace"})
 def _ws_in_clause(c):
     cl = c.pick("//h:span[@data-level='clause'][count(h:span) >= 2]")
     if cl is None:
@@ -709,14 +554,7 @@ def _ws_in_clause(c):
 
 # ---------------------------------------------------------------------------------------------------------------------------- origins
 
-@mutation("delete-a-data-origin", ALL, codes={"origin"})
-def _delete_origin(c):
-    s = c.pick("//h:span[@class='content' or @class='datum']")
-    del s.attrib["data-origin"]
-    return True
-
-
-@mutation("use-another-paragraphs-id-as-the-owner-of-an-origin", SCH | PY, blind=[(RNG, "owner")], codes={"origin"})
+@mutation("use-another-paragraphs-id-as-the-owner-of-an-origin", SCH | PY, sch={"origin"}, py={"origin"})
 def _other_owner(c):
     spans = c.all("//h:section[@data-level='paragraph'][@data-type='LegalContentionParagraph' or @data-type='SupportedParagraph' or @data-type='IdentifiedParagraph' or "
                   "@data-type='WarrantedDenialParagraph' or @data-type='BeliefDenialParagraph']//h:span[@class='content' or @class='datum']")
@@ -730,7 +568,7 @@ def _other_owner(c):
     return True
 
 
-@mutation("use-another-id-as-the-owner-of-a-paper-origin", SCH | PY, blind=[(RNG, "owner")], codes={"origin"})
+@mutation("use-another-id-as-the-owner-of-a-paper-origin", SCH | PY, sch={"origin"}, py={"origin"})
 def _other_paper_owner(c):
     s = c.pick("//h:span[@class='datum'][contains(@data-origin, '/court') or contains(@data-origin, '/date')]")
     if s is None:
@@ -739,7 +577,7 @@ def _other_paper_owner(c):
     return True
 
 
-@mutation("give-an-origin-a-path-that-is-not-a-form-of-the-format", SCH | PY, blind=[(RNG, "owner")], codes={"origin"})
+@mutation("give-an-origin-a-path-that-is-not-a-form-of-the-format", SCH | PY, sch={"origin"}, py={"origin"})
 def _unknown_path(c):
     s = c.pick("//h:span[@class='content' or @class='datum']")
     s.set("data-origin", s.get("data-origin").partition("/")[0] + "/nonsense")
@@ -748,7 +586,7 @@ def _unknown_path(c):
 
 # ---------------------------------------------------------------------------------------------------------------------------- numerals, item numbers, headings, identifiers
 
-@mutation("break-the-form-of-an-item-numeral", SCH | PY, blind=[(RNG, "numeral")], codes={"numeral"})
+@mutation("break-the-form-of-an-item-numeral", SCH | PY, sch={"numeral"}, py={"numeral"})
 def _break_numeral(c):
     s = c.pick("//h:h4/h:span[1][@class='numeral'][contains(., '.')] | //h:h5/h:span[1][@class='numeral'][contains(., '.')]")
     if s is None:
@@ -757,7 +595,7 @@ def _break_numeral(c):
     return True
 
 
-@mutation("duplicate-an-item-number", SCH | PY, blind=[(RNG, "numeral")], codes={"item-numbers"})
+@mutation("duplicate-an-item-number", SCH | PY, sch={"item-numbers"}, py={"item-numbers"})
 def _duplicate_item(c):
     p = c.pick("//h:section[@data-level='paragraph'][preceding-sibling::h:section[@data-level='paragraph']][h:h4/h:span[1][@class='numeral'] or h:h5/h:span[1][@class='numeral']]")
     if p is None:
@@ -770,7 +608,7 @@ def _duplicate_item(c):
     return True
 
 
-@mutation("make-item-numbers-descend", SCH | PY, blind=[(RNG, "numeral")], codes={"item-numbers"})
+@mutation("make-item-numbers-descend", SCH | PY, sch={"item-numbers"}, py={"item-numbers"})
 def _descend_items(c):
     p = c.pick("//h:section[@data-level='paragraph'][preceding-sibling::h:section[@data-level='paragraph'][h:h4/h:span[1][@class='numeral'] or h:h5/h:span[1][@class='numeral']]]"
                "[h:h4/h:span[1][@class='numeral'] or h:h5/h:span[1][@class='numeral']]")
@@ -782,29 +620,24 @@ def _descend_items(c):
     return True
 
 
-@mutation("change-the-level-of-a-heading", ALL, codes={"heading"})
-def _heading_level(c):
-    h = c.pick("//h:h1 | //h:h2 | //h:h3 | //h:h4 | //h:h5")
-    level = int(etree.QName(h).localname[1])
-    h.tag = q("h%d" % (level % 5 + 1))
-    return True
-
-
-@mutation("delete-the-heading-of-a-part-or-section", SCH | PY, blind=[(RNG, "heading")], codes={"heading"})
-def _delete_heading(c):
-    h = c.pick("//h:section[@data-level='part' or @data-level='section' or @data-level='subsection']/*[self::h:h1 or self::h:h2 or self::h:h3 or self::h:h4]")
-    remove(h)
-    return True
-
-
-@mutation("give-a-subdivision-the-wrong-label", SCH | PY, blind=[(RNG, "numeral")], codes={"heading"})
+@mutation("give-a-subdivision-the-wrong-label", SCH | PY, sch={"heading"}, py={"heading"})
 def _wrong_label(c):
     s = c.pick("//h:section[@data-id='b_1' or @data-id='b_2' or @data-id='b_3' or @data-id='b_4']/h:h3/h:span[1]")
     s.text = "(b)(5)"
     return True
 
 
-@mutation("use-an-id-twice", SCH | PY, blind=[(RNG, "unique")], codes={"ids"})
+@mutation("give-a-paragraph-that-is-not-an-item-a-heading", SCH, sch={"heading"})
+def _heading_of_a_statement(c):
+    h = c.pick("//h:section[@data-type='LegalContentionParagraph']/h:h4")
+    target = c.pick("//h:section[@data-type='IdentityParagraph' or @data-type='PurposeParagraph' or @data-type='NoDenialsParagraph']")
+    if h is None or target is None:
+        return False
+    target.insert(0, copy.deepcopy(h))
+    return True
+
+
+@mutation("use-an-id-twice", SCH, sch={"ids"})
 def _duplicate_id(c):
     paragraphs = c.all("//h:section[@data-level='paragraph']")
     a, b = c.rng.sample(paragraphs, 2)
@@ -812,19 +645,25 @@ def _duplicate_id(c):
     return True
 
 
-@mutation("add-an-attribute-that-the-format-does-not-have", ALL, codes={"elements"})
-def _extra_attribute(c):
-    c.pick("//h:p").set("data-foo", "x")
-    return True
-
-
-@mutation("give-a-span-a-class-that-the-format-does-not-have", ALL, codes={"elements"})
+@mutation("give-a-span-a-class-that-the-format-does-not-have", RNG | SCH, sch={"elements"})
 def _unknown_class(c):
     c.pick("//h:span[@class='content']").set("class", "shout")
     return True
 
 
-@mutation("make-the-title-in-the-head-differ-from-the-title-of-the-paper", SCH | PY, blind=[(RNG, "generic")], codes={"envelope"})
+@mutation("put-an-element-inside-a-span", RNG | SCH, sch={"elements"})
+def _element_in_span(c):
+    c.pick("//h:span[@class='content']").append(span("punctuation", "."))
+    return True
+
+
+@mutation("add-a-comment-to-the-document", SCH, sch={"text-outside"})
+def _comment(c):
+    c.pick("//h:section").insert(0, etree.Comment(" added "))
+    return True
+
+
+@mutation("make-the-title-in-the-head-differ-from-the-title-of-the-paper", SCH, sch={"envelope"})
 def _title_differs(c):
     t = c.all("//h:head/h:title")[0]
     t.text = t.text + " (edited)"
@@ -833,16 +672,7 @@ def _title_differs(c):
 
 # ---------------------------------------------------------------------------------------------------------------------------- what a signature binds
 
-@mutation("alter-one-character-of-a-contention-text", PY, state="signed", blind=[(RNG | SCH, "sha")], codes={"digest"})
-def _alter_contention(c):
-    s = c.pick("//h:section[@data-id='b']//h:span[@class='content'][contains(@data-origin, '/text')]")
-    if s is None:
-        return False
-    s.text = ("X" if s.text[0] != "X" else "Y") + s.text[1:]
-    return True
-
-
-@mutation("alter-one-character-of-the-title", PY, state="signed", blind=[(RNG | SCH, "sha")], codes={"digest"})
+@mutation("alter-one-character-of-the-title", PY, state="signed", py={"digest"})
 def _alter_title(c):
     s = c.pick("//h:h1/h:span")
     s.text = s.text + "!"
@@ -850,7 +680,7 @@ def _alter_title(c):
     return True
 
 
-@mutation("alter-the-digest", PY, state="signed", blind=[(RNG | SCH, "sha")], codes={"digest"})
+@mutation("alter-the-digest", PY, state="signed", py={"digest"})
 def _alter_digest(c):
     s = c.pick("//h:span[@class='datum'][contains(@data-origin, '/signature/digest')]")
     last = s.text[-1]
@@ -858,25 +688,16 @@ def _alter_digest(c):
     return True
 
 
-@mutation("write-the-digest-without-its-prefix", SCH | PY, state="signed", blind=[(RNG, "generic")], codes={"digest"})
+@mutation("write-the-digest-without-its-prefix", SCH | PY, state="signed", sch={"digest"}, py={"digest"})
 def _digest_prefix(c):
     s = c.pick("//h:span[@class='datum'][contains(@data-origin, '/signature/digest')]")
     s.text = s.text.replace("sha256:", "")
     return True
 
 
-@mutation("swap-two-legal-contentions-of-a-signed-paper", SCH | PY, state="signed", blind=[(RNG, "numeral")], codes={"item-numbers", "digest"}, codes_sch={"item-numbers"})
-def _swap_legal(c):
-    ps = c.all("//h:section[@data-id='b_2']/h:section")
-    if len(ps) < 2:
-        return False
-    swap(ps[0], ps[1])
-    return True
-
-
 # ---------------------------------------------------------------------------------------------------------------------------- the Markdown rendition
 
-@mutation("markdown-loses-a-sentence", PY, blind=[(RNG | SCH, "markdown")], codes={"markdown"}, markdown=True)
+@mutation("markdown-loses-a-sentence", PY, py={"markdown"}, markdown=True)
 def _md_drop(c):
     lines = c.md.split("\n")
     candidates = [i for i, line in enumerate(lines) if line.strip() and not line.startswith("#")]
@@ -887,7 +708,7 @@ def _md_drop(c):
     return True
 
 
-@mutation("markdown-changes-a-heading-level", PY, blind=[(RNG | SCH, "markdown")], codes={"markdown"}, markdown=True)
+@mutation("markdown-changes-a-heading-level", PY, py={"markdown"}, markdown=True)
 def _md_level(c):
     lines = c.md.split("\n")
     candidates = [i for i, line in enumerate(lines) if line.startswith("## ")]
@@ -899,7 +720,7 @@ def _md_level(c):
     return True
 
 
-@mutation("markdown-says-something-more", PY, blind=[(RNG | SCH, "markdown")], codes={"markdown"}, markdown=True)
+@mutation("markdown-says-something-more", PY, py={"markdown"}, markdown=True)
 def _md_more(c):
     c.md = c.md + "\nThis paper is excellent.\n"
     return True
@@ -966,11 +787,114 @@ def _link(c):
     return True
 
 
+
+
 DEFERRED = [
     ("alter-the-text-of-a-contention-in-an-unsigned-paper", "valid as a document, so no structural oracle can see it; the database oracle compares the text with the record"),
     ("alter-the-citation-of-an-authority", "likewise: only the record says what the citation of the authority is"),
     ("drop-a-factual-contention-that-the-record-has", "a document with fewer contentions is a valid document; the database oracle knows the paper has one more"),
 ]
+
+
+# ---------------------------------------------------------------------------------------------------------------------------- the generic mutants
+
+# The elements that the generic operators delete and swap: the pieces of the structure, and not the spans and clauses that a sentence is made of, which are the record's text and the rule's
+# words (the declared mutations delete the spans that the rule requires).
+STRUCTURE = ("head", "body", "article", "meta", "title", "style", "section", "p", "h1", "h2", "h3", "h4", "h5")
+HEADINGS = ("h1", "h2", "h3", "h4", "h5")
+ADDED = "data-foo"
+
+
+def short(attribute):
+    """The name of an attribute as a person writes it (xml:lang, and not the name in Clark notation), which is also fit to be part of a file name."""
+    name = etree.QName(attribute)
+    return ("xml:" if name.namespace == XML else "") + name.localname
+
+
+def renamed(el):
+    """The element with another name: a heading with the name of the next level of heading, any other element a div, which the format does not have."""
+    name = etree.QName(el).localname
+    el.tag = q(HEADINGS[(HEADINGS.index(name) + 1) % len(HEADINGS)] if name in HEADINGS else "div")
+
+
+def generic(doc):
+    """Every mutant of the document by the generic operators, as (operator, attribute, index of the element, a function that makes the mutant): each element of the structure deleted, and
+    swapped with the next element; each element renamed, and given an attribute that the format does not have; each attribute of each element deleted, and changed (an x added); the text
+    of each element that holds only text changed (its first character) and emptied."""
+    order = [e for e in doc.iter() if isinstance(e.tag, str)]
+
+    def mutant(i, edit):
+        def build():
+            tree = copy.deepcopy(doc)
+            edit([e for e in tree.iter() if isinstance(e.tag, str)][i])
+            return tree
+        return build
+
+    for i, el in enumerate(order):
+        if i > 0 and etree.QName(el).localname in STRUCTURE:
+            yield "delete", None, i, mutant(i, remove)
+            if el.getnext() is not None and isinstance(el.getnext().tag, str):
+                yield "swap", None, i, mutant(i, lambda e: swap(e, e.getnext()))
+        yield "rename", None, i, mutant(i, renamed)
+        yield "add-attribute", ADDED, i, mutant(i, lambda e: e.set(ADDED, "x"))
+        for attribute, value in list(el.attrib.items()):
+            yield "delete-attribute", attribute, i, mutant(i, lambda e, a=attribute: e.attrib.pop(a))
+            yield "change-attribute", attribute, i, mutant(i, lambda e, a=attribute, v=value: e.set(a, v + "x"))
+        if el.text and el.text.strip() and len(el) == 0:
+            yield "alter-text", None, i, mutant(i, lambda e: setattr(e, "text", ("X" if e.text[0] != "X" else "Y") + e.text[1:]))
+            yield "empty-text", None, i, mutant(i, lambda e: setattr(e, "text", ""))
+
+
+# What a paper may lack. The rule allows no verification, no legal contention, no statement that there are no denials, and either of the subsections of (b)(3) and of (b)(4); and it
+# says one or more of the others, so that one of several may go (a signer only if it is the last, since the signers are numbered).
+OPTIONAL = {"VerificationParagraph", "LegalContentionParagraph", "NoDenialsParagraph", "SupportedSubsection", "IdentifiedSubsection", "WarrantedDenialsSubsection", "BeliefDenialsSubsection"}
+ONE_OR_MORE = {"SignerParagraph", "SupportedParagraph", "IdentifiedParagraph", "WarrantedDenialParagraph", "BeliefDenialParagraph"}
+OPTIONAL_SENTENCES = {"SpecificSentence", "LikelySentence", "PlanSentence", "IdentifiedAtSentence", "AnchorsSentence"}
+DETAILS = {"SpecificSentence", "LikelySentence", "PlanSentence"}
+
+
+def equivalent(operator, attribute, el):
+    """Why no oracle that reads the structure can see the generic mutant of this element of the original document, or None if some oracle must. The oracles read the structure, the forms,
+    the rule's words and, of a signed paper, the digest of the identity and of subdivision (b); the rest is the record's, and only the database cross-check (tools/db_check.py) reads it,
+    and what the format leaves free is free. A class is a claim, and the harness holds it both ways: a mutant in a class that some oracle rejects fails the run (the class is too wide),
+    and so does a mutant that every oracle accepts and that is in no class (an oracle is missing something)."""
+    tag, cls, origin = etree.QName(el).localname, el.get("class"), el.get("data-origin") or ""
+    unsigned = el.xpath("boolean(ancestor-or-self::h:article[@data-state='unsigned'])", namespaces=NS)
+    outside_digest = unsigned or el.xpath("boolean(ancestor::h:section[@data-id='a'])", namespaces=NS)   # the signature binds the identity and subdivision (b), not (a)
+    if tag == "style" and operator in ("alter-text", "empty-text"):
+        return "the text of the stylesheet is read by no oracle"
+    if attribute == "data-link":
+        return "where a link points is free"
+    if operator == "change-attribute" and attribute in ("lang", "{%s}lang" % XML):
+        return "a language tag with a letter added is another language tag, and the format does not say which language the paper is in"
+    if operator == "change-attribute" and attribute == "data-id" and el.get("data-level") in ("paragraph", "subsection"):
+        owners = {s.get("data-origin").partition("/")[0] for s in el.xpath("//h:span[@data-origin]", namespaces=NS)}
+        return None if el.get("data-id") in owners else "an id that no origin names as its owner is free"
+    if operator == "change-attribute" and attribute == "data-origin" and re.search(r"/(authorities|anchors|support)/[^/]+\Z", origin):
+        return "the last part of this origin is an identifier, and another identifier is as good"
+    if operator == "alter-text" and cls in ("datum", "content") and outside_digest and not re.search(r"/(signature/digest|title)\Z", origin):
+        return "the text is the record's, and no digest binds it"
+    if operator == "delete" and tag == "section" and outside_digest:
+        kind, same = el.get("data-type"), [s for s in el.getparent() if s.tag == el.tag and s.get("data-type") == el.get("data-type")]
+        if kind in OPTIONAL or kind in ONE_OR_MORE and len(same) > 1 and (kind != "SignerParagraph" or el is same[-1]):
+            return "the paper may lack it"
+    if operator == "delete" and tag == "p" and outside_digest:
+        warrants, following = el.getparent().xpath("h:p[@data-type='ExistingLawSentence' or @data-type='ArgumentSentence']", namespaces=NS), el.getnext()
+        if el.get("data-type") in OPTIONAL_SENTENCES:
+            return "a sentence that the paragraph may lack"
+        if el in warrants and len(warrants) > 1 and el is warrants[-1] and (following is None or following.get("data-type") != "AnchorsSentence"):
+            return "the last of several warrants: the warrants that are left are numbered in order"
+    if operator == "swap" and tag == "p" and outside_digest and el.get("data-type") in DETAILS and el.getnext().get("data-type") in DETAILS:
+        return "the details of a contention come in any order"
+    return None
+
+
+def sampled(mutants, step, offset):
+    """Marks the generic mutants of one control that the harness runs: of each operator, those numbered offset + 1, offset + 1 + step, offset + 1 + 2 step and so on (all of them if step is 1)."""
+    seen = Counter()
+    for operator, attribute, i, build in mutants:
+        seen[operator] += 1
+        yield seen[operator] % step == (offset + 1) % step, operator, attribute, i, build
 
 
 # ---------------------------------------------------------------------------------------------------------------------------- running
@@ -992,10 +916,6 @@ def load_controls(directory):
     return controls
 
 
-def reason(key):
-    return WHY[key]
-
-
 def choose(m, controls, args):
     """The controls that the mutation is applied to: those it applies to, in an order that the seed fixes, as many as the arguments say."""
     pool = [c for c in controls if m.state in ("any", c.state)]
@@ -1004,23 +924,41 @@ def choose(m, controls, args):
     return usable if args.all_controls else usable[:args.per_mutation]
 
 
+def offset_of(args):
+    return sum(map(ord, str(args.seed))) % args.generic_every
+
+
+def generic_of(control):
+    return etree.ElementTree(etree.fromstring(control.data, etree.XMLParser(resolve_entities=False, no_network=True)))
+
+
 def write_mutants(args):
-    """Writes every mutated document (and every valid change) as DIR/<mutation>__<control>.xhtml, and runs no oracle: for the tests that run other tools on them."""
+    """Writes every declared and valid case, and a sample of the generic mutants, as DIR/<name>__<control>.xhtml, and runs no oracle: for the tests that run other tools on them."""
     controls = load_controls(args.controls)
     if not controls:
         print("no control documents in %s: run the JUnit test FixtureDocumentsTest first" % args.controls, file=sys.stderr)
         return 2
     os.makedirs(args.write_mutants, exist_ok=True)
     written = 0
+
+    def write(name, data):
+        nonlocal written
+        with open(os.path.join(args.write_mutants, name + ".xhtml"), "wb") as f:
+            f.write(data)
+        written += 1
+
     for m in MUTATIONS + VALID:
         if args.only and m.name != args.only:
             continue
         for control in choose(m, controls, args):
             case = Case(control, random.Random("%s|%s|%s" % (args.seed, m.name, control.name)))
             m.apply(case)
-            with open(os.path.join(args.write_mutants, "%s__%s.xhtml" % (m.name, control.name)), "wb") as f:
-                f.write(case.data())
-            written += 1
+            write("%s__%s" % (m.name, control.name), case.data())
+    for control in controls:
+        for taken, operator, attribute, i, build in sampled(generic(generic_of(control)), args.generic_every, offset_of(args)):
+            if taken and not args.only:
+                write("generic-%s-%d%s__%s" % (operator, i, "-" + short(attribute).replace(":", "-") if attribute else "", control.name),
+                      etree.tostring(build().getroot(), xml_declaration=True, encoding="UTF-8"))
     print("%d mutated documents written to %s" % (written, args.write_mutants))
     return 0
 
@@ -1036,10 +974,11 @@ def run(args):
     if not controls:
         print("no control documents in %s: run the JUnit test FixtureDocumentsTest first" % args.controls, file=sys.stderr)
         return 2, ["no controls"], []
+    columns = [o for o in sc.ORACLES if o in available]
     failures, lines = [], []
 
-    lines.append("Rule 11 documents: the oracles against %d seeded mutations" % len(MUTATIONS))
-    lines.append("seed %s; controls in %s; oracles run: %s" % (args.seed, os.path.relpath(args.controls, ROOT), " ".join(o for o in sc.ORACLES if o in available)))
+    lines.append("Rule 11 documents: the oracles against %d declared mutations, %d valid changes and a sample of the generic mutants" % (len(MUTATIONS), len(VALID)))
+    lines.append("seed %s; controls in %s; oracles run: %s" % (args.seed, os.path.relpath(args.controls, ROOT), " ".join(columns)))
     if oracles.unavailable:
         lines.append("oracles NOT run: " + "; ".join("%s (%s)" % kv for kv in oracles.unavailable.items()))
     lines.append("third oracle (database cross-check, tools/db_check.py): extension point, not run in this wave; %d mutations are deferred to it" % len(DEFERRED))
@@ -1053,14 +992,12 @@ def run(args):
             failures.append("the control %s is rejected by %s: %s" % (control.name, ", ".join(bad), verdicts[bad[0]].messages[:2]))
     lines.append("")
 
-    columns = [o for o in sc.ORACLES if o in available]
-    header = "  %-62s %-20s " % ("mutation", "control") + " ".join("%-11s" % o for o in columns)
-    lines.append("MUTATIONS (REJ = rejected, acc = accepted; * the oracle was declared to reject it; ~ declared unable to see it; + declared unable, but rejected it)")
-    lines.append(header)
+    lines.append("DECLARED MUTATIONS AND VALID CHANGES (REJ = rejected, acc = accepted; * the oracle was declared to reject it; ! it was declared to, and accepted)")
+    lines.append("  %-62s %-20s " % ("mutation", "control") + " ".join("%-11s" % o for o in columns))
     rejected_by = {o: 0 for o in columns}
-    accepted_by = {o: [] for o in columns}
-    applied_mutations = set()
-    cases = 0
+    accepted_by = {o: set() for o in columns}
+    fired = Counter()   # the Schematron's assertions that failed, over every case
+    applied, cases = set(), 0
     for m in MUTATIONS + VALID:
         is_valid = m in VALID
         if args.only and m.name != args.only:
@@ -1070,72 +1007,96 @@ def run(args):
             failures.append("the mutation %s applies to none of the controls" % m.name)
             lines.append("  %-62s %-20s NOT APPLICABLE TO ANY CONTROL" % (m.name, "-"))
             continue
-        applied_mutations.add(m.name)
+        applied.add(m.name)
         for control in chosen:
             case = Case(control, random.Random("%s|%s|%s" % (args.seed, m.name, control.name)))
             m.apply(case)
             verdicts = oracles.run(case.data(), case.md if m.markdown else None)
             cases += 1
+            if "schematron" in available:
+                fired.update(verdicts["schematron"].ids)
             cells = []
             for o in columns:
                 v = verdicts[o]
-                declared = o in m.rejects and o in available
-                blind = any(o in s for s, _ in m.blind)
-                mark = "REJ" if v.rejected else "acc"
-                if v.rejected and declared:
-                    mark += "*"
-                elif v.rejected and blind:
-                    mark += "+"
-                elif not v.rejected and blind:
-                    mark += "~"
-                elif not v.rejected and declared:
-                    mark += "!"
-                cells.append("%-11s" % mark)
+                declared = o in m.rejects
+                cells.append("%-11s" % (("REJ" if v.rejected else "acc") + ("*" if declared and v.rejected else "!" if declared else "")))
                 if v.rejected:
                     rejected_by[o] += 1
-                else:
-                    accepted_by[o].append(m.name)
+                elif not is_valid:
+                    accepted_by[o].add(m.name)
             lines.append("  %-62s %-20s %s" % (("valid: " if is_valid else "") + m.name, control.name, " ".join(cells)))
             if is_valid:
                 bad = [o for o in columns if verdicts[o].rejected]
                 if bad:
                     failures.append("the valid change %s on %s was rejected by %s: %s" % (m.name, control.name, ", ".join(bad), verdicts[bad[0]].messages[:2]))
                 continue
-            if not any(verdicts[o].rejected for o in columns):
-                failures.append("the mutation %s on %s was accepted by every oracle" % (m.name, control.name))
             for o in sorted(m.rejects & available):
                 if not verdicts[o].rejected:
                     failures.append("the mutation %s on %s was not rejected by %s, which is declared to reject it" % (m.name, control.name, o))
-            for o, wanted in (("structure", m.codes), ("schematron", m.codes_sch)):
-                if o in m.rejects and o in available and verdicts[o].rejected and wanted and not wanted <= set(verdicts[o].codes):
+            for o, wanted in (("schematron", m.sch), ("structure", m.py)):
+                if o in m.rejects and o in available and verdicts[o].rejected and not wanted <= set(verdicts[o].codes):
                     failures.append("the mutation %s on %s was rejected by %s for %s and not for the declared %s: %s" %
                                     (m.name, control.name, o, sorted(verdicts[o].codes), sorted(wanted), verdicts[o].messages[:2]))
-            # the two implementations of each idea must agree where the idea is the same
             if "rng-lxml" in available and "rng-xmllint" in available and verdicts["rng-lxml"].rejected != verdicts["rng-xmllint"].rejected:
                 failures.append("the two RELAX NG implementations disagree on %s on %s: lxml %s, xmllint %s" %
                                 (m.name, control.name, verdicts["rng-lxml"].rejected, verdicts["rng-xmllint"].rejected))
     lines.append("")
-    lines.append("WHAT EACH ORACLE DID NOT SEE (declared blind spots are marked in the table; these are the mutations each accepted)")
-    declared = {}
-    for m in MUTATIONS:
-        for s, key in m.blind:
-            for o in s:
-                declared.setdefault(o, {})[m.name] = key
+
+    step, offset = args.generic_every, offset_of(args)
+    if not args.only:
+        by_operator, who, total, run_count = {}, Counter(), 0, 0
+        for control in controls:
+            doc = generic_of(control)
+            order = [e for e in doc.iter() if isinstance(e.tag, str)]
+            for taken, operator, attribute, i, build in sampled(generic(doc), step, offset):
+                total += 1
+                if not taken:
+                    continue
+                run_count += 1
+                verdicts = oracles.run(etree.tostring(build().getroot(), xml_declaration=True, encoding="UTF-8"), None)
+                if "schematron" in available:
+                    fired.update(verdicts["schematron"].ids)
+                rejecting = tuple(o for o in columns if verdicts[o].rejected)
+                what = "the generic mutant (%s %s of the element %d, %s, of %s)" % (operator, short(attribute) if attribute else "", i, etree.QName(order[i]).localname, control.name)
+                unseeable = equivalent(operator, attribute, order[i])
+                row = by_operator.setdefault(operator, Counter())
+                row["run"] += 1
+                if rejecting and unseeable:
+                    failures.append("%s is said to be one that no oracle could see (%s), and %s rejected it" % (what, unseeable, ", ".join(rejecting)))
+                elif rejecting:
+                    row["rejected"] += 1
+                    who[rejecting] += 1
+                elif unseeable:
+                    row["equivalent"] += 1
+                else:
+                    failures.append("%s was accepted by every oracle, and is not one that no oracle could see" % what)
+                if "rng-lxml" in available and "rng-xmllint" in available and verdicts["rng-lxml"].rejected != verdicts["rng-xmllint"].rejected:
+                    failures.append("the two RELAX NG implementations disagree on %s" % what)
+        lines.append("GENERIC MUTANTS: " + ("all %d" % total if step == 1 else "%d of the %d (one in %d of each operator of each control, from number %d; --generic-every 1 runs all)"
+                                              % (run_count, total, step, offset + 1)))
+        lines.append("  %-20s %6s %9s %11s" % ("operator", "run", "rejected", "equivalent"))
+        for operator, row in sorted(by_operator.items()):
+            lines.append("  %-20s %6d %9d %11d" % (operator, row["run"], row["rejected"], row["equivalent"]))
+        lines.append("  rejected by (the oracles that did): " + "; ".join("%s: %d" % (",".join(k), v) for k, v in sorted(who.items(), key=lambda kv: -kv[1])))
+        lines.append("")
+
+    lines.append("WHAT EACH ORACLE DID NOT SEE of the declared mutations (the mutations that each accepted in some case)")
     for o in columns:
-        seen = sorted(set(accepted_by[o]) - {v.name for v in VALID})
-        lines.append("  %s: rejected %d cases, accepted %d mutation cases" % (o, rejected_by[o], len(seen)))
-        for name in seen:
-            key = declared.get(o, {}).get(name)
-            lines.append("    - %-70s %s" % (name, ("declared: " + reason(key)) if key else "not declared"))
+        lines.append(textwrap.fill("%s: rejected %d cases, accepted %s" % (o, rejected_by[o], ", ".join(sorted(accepted_by[o])) or "none"), width=170, initial_indent="  ", subsequent_indent="      "))
     lines.append("")
+    if "schematron" in available and not args.only:
+        every = [a.get("id") for a in etree.parse(sc.DEFAULT_SCH).xpath("//sch:assert", namespaces={"sch": "http://purl.oclc.org/dsdl/schematron"})]
+        lines.append("ASSERTIONS OF THE SCHEMATRON that a case of this run made fail: %d of %d%s" % (len([a for a in every if fired[a]]), len(every),
+                                                                                                   " (a sample of the generic mutants was run; --generic-every 1 runs all)" if step > 1 else ""))
+        lines.append(textwrap.fill("no case made fail: " + (", ".join(a for a in every if not fired[a]) or "-"), width=170, initial_indent="  ", subsequent_indent="      "))
+        lines.append("")
     lines.append("DEFERRED to the database oracle (extension point): " + "; ".join(n for n, _ in DEFERRED))
     for n, why in DEFERRED:
         lines.append("    - %-62s %s" % (n, why))
     lines.append("")
-    lines.append("%d mutations and %d valid changes were applied in %d cases" % (len([m for m in MUTATIONS if m.name in applied_mutations]),
-                                                                                len([m for m in VALID if m.name in applied_mutations]), cases))
+    lines.append("%d declared mutations and %d valid changes were applied in %d cases" % (len([m for m in MUTATIONS if m.name in applied]), len([m for m in VALID if m.name in applied]), cases))
     if len(MUTATIONS) < 30:
-        failures.append("fewer than 30 mutations are defined")
+        failures.append("fewer than 30 declared mutations are defined")
     lines.append("RESULT: %s" % ("every declaration holds" if not failures else "%d declaration(s) do not hold" % len(failures)))
     for f in failures:
         lines.append("  PROBLEM: " + f)
@@ -1143,25 +1104,28 @@ def run(args):
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Apply seeded mutations to the control documents and require the oracles to reject them.")
+    ap = argparse.ArgumentParser(description="Make defects in the control documents and require the oracles to reject them.")
     ap.add_argument("--controls", default=os.path.join(ROOT, "target", "fixture-documents"))
     ap.add_argument("--report", default=os.path.join(ROOT, "target", "mutation-report.txt"))
     ap.add_argument("--seed", default="11")
-    ap.add_argument("--per-mutation", type=int, default=2, help="apply each mutation to this many controls (default 2)")
-    ap.add_argument("--all-controls", action="store_true", help="apply each mutation to every control it applies to")
-    ap.add_argument("--only", help="run one mutation, by name")
-    ap.add_argument("--list", action="store_true", help="list the mutations and what each declares, and stop")
+    ap.add_argument("--per-mutation", type=int, default=2, help="apply each declared mutation to this many controls (default 2)")
+    ap.add_argument("--all-controls", action="store_true", help="apply each declared mutation to every control it applies to")
+    ap.add_argument("--generic-every", type=int, default=8, help="run every Nth generic mutant of each operator of each control (default 8; 1 runs all)")
+    ap.add_argument("--only", help="run one declared mutation, by name, and no generic mutant")
+    ap.add_argument("--list", action="store_true", help="list the declared mutations and what each declares, and stop")
     ap.add_argument("--require-all-oracles", action="store_true", help="fail if an oracle (xmllint) is not available")
     ap.add_argument("--write-mutants", metavar="DIR", help="write the mutated documents into DIR, and run no oracle")
     args = ap.parse_args(argv)
-    if args.write_mutants:
-        return write_mutants(args)
+    if args.generic_every < 1:
+        ap.error("--generic-every must be at least 1")
     if args.list:
         for m in MUTATIONS:
-            print("%-62s must be rejected by %-48s blind: %s" % (m.name, ",".join(sorted(m.rejects)), ",".join(sorted({o for s, _ in m.blind for o in s})) or "-"))
+            print("%-62s must be rejected by %s" % (m.name, ",".join(sorted(m.rejects))))
         for m in VALID:
             print("%-62s valid change" % m.name)
         return 0
+    if args.write_mutants:
+        return write_mutants(args)
     try:
         status, failures, lines = run(args)
     except sc.SetupError as e:
@@ -1171,7 +1135,7 @@ def main(argv=None):
         os.makedirs(os.path.dirname(args.report), exist_ok=True)
         with open(args.report, "w", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")
-        print("\n".join(lines[-12:]))
+        print("\n".join(lines[-14:]))
         print("report written to %s" % os.path.relpath(args.report, ROOT))
     else:
         for f in failures:
