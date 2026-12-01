@@ -176,6 +176,9 @@ A test reads the dependencies of every class from the bytecode, with the JDK's `
   refused there and not written without the mark that its kind needs. Sealing the family would mean putting all the records that are nodes in one package or giving the project a `module-info`; neither was worth what it costs (the parts of the rule would no longer be packages, and the dependency checks, which read the bytecode by package, would change).
 * **The XHTML format is keyed by the simple names of the Java types.** The `data-type` of a node or a sentence is the simple name of the record that it is, and the stylesheet selects on it. That is deliberate: the grammar of the format is generated from the types, so the names in the file are the names in the types, and
   to rename a type is to change the format, which the oracles notice (the grammar and the Schematron and the Python checks all say the old name) and a person has to accept by changing them in step.
+  The stylesheet that each document carries has one selector that is not by type: the paragraphs of subdivision (a) are set close by the prefix `a_` of their ids (the ids that `StructureId` gives them), which a contention may have as well (`a_x` is not an id of the
+  structure), so such a contention is set as closely as they are. A selector by the four paragraph types would be exact; it would change the `style` element of every document, and the one effect of the difference, the spacing of such a contention in a browser,
+  was not worth that.
 
 ### Rendering and storage
 
