@@ -998,15 +998,20 @@ public final class Rule11 {
         var where = Rule11.class.getProtectionDomain().getCodeSource();
         if (where == null || !where.getLocation().getProtocol().equals("file")) return Optional.empty();
         Path location = Path.of(where.getLocation().toURI());
-        if (!Files.isRegularFile(location)) return Optional.empty();
+        if (!location.toString().endsWith(".java")) return Optional.empty();
         var compiler = ToolProvider.getSystemJavaCompiler();
         var found = new ArrayList<String>();
         for (int release : new java.util.TreeSet<>(List.of(21, Runtime.version().feature()))) {
             var files = compiler.getStandardFileManager(null, null, null);
             var diagnostics = new DiagnosticCollector<JavaFileObject>();
-            compiler.getTask(null, files, diagnostics, List.of("-proc:none", "-d", Files.createTempDirectory("lint").toString(),
-                "--release", Integer.toString(release), "-Xlint:deprecation,removal,dep-ann,strictfp,synchronization,preview"),
-                null, files.getJavaFileObjects(location)).call();
+            Path classes = Files.createTempDirectory("lint");
+            try {
+                compiler.getTask(null, files, diagnostics, List.of("-proc:none", "-d", classes.toString(),
+                    "--release", Integer.toString(release), "-Xlint:deprecation,removal,dep-ann,strictfp,synchronization,preview"),
+                    null, files.getJavaFileObjects(location)).call();
+            } finally {
+                try (var tree = Files.walk(classes)) { tree.sorted(Comparator.reverseOrder()).forEach(p -> p.toFile().delete()); }
+            }
             for (var d : diagnostics.getDiagnostics()) {
                 if (d.getKind() != Diagnostic.Kind.NOTE) found.add("release " + release + ", line " + d.getLineNumber() + ": " + d.getMessage(null));
             }
