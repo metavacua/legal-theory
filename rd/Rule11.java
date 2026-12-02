@@ -10,13 +10,16 @@
  *    author's text goes in slots. The same types are read as the blank form, as the data an author or an LLM fills,
  *    and as a relational schema.
  *  - What a paper says is irrelevant to its structure: Rule 11 names no subject, so every slot takes any text.
+ *  - It uses no deprecated Java element, none planned for removal, and no preview feature: a check compiles this source
+ *    with javac's lint against release 21 and against the running release, and fails on any report.
  *
  * What it is not
  *  - Nothing here judges. "The court must strike", "promptly", "nonfrivolous", "reasonable" ... are the receiving
  *    body's acts and standards: they are declared external (@Of(external = ...)) and only their words are kept.
  *  - Rule 11(c) (sanctions), (d) and (e) are not part of the form.
  *
- * Run (JDK 21, nothing else):   java rd/Rule11.java      (or: javac -d DIR rd/Rule11.java && java -cp DIR Rule11)
+ * Run (JDK 21 or later, nothing else; verified on 21, 25 and 26):   java rd/Rule11.java
+ *   or: javac -Xlint:deprecation,removal,dep-ann,strictfp,synchronization,preview -Werror -d DIR rd/Rule11.java && java -cp DIR Rule11
  */
 import java.io.FileDescriptor;
 import java.io.FileOutputStream;
@@ -25,6 +28,7 @@ import java.io.StringReader;
 import java.net.URI;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import javax.tools.Diagnostic;
 import javax.tools.DiagnosticCollector;
 import javax.tools.JavaFileObject;
 import javax.tools.SimpleJavaFileObject;
@@ -985,6 +989,31 @@ public final class Rule11 {
         return Optional.of(compiler.getTask(null, files, new DiagnosticCollector<JavaFileObject>(), options, null, sources).call());
     }
 
+    /**
+     * What javac reports about deprecated elements when it compiles this very source against the oldest release the form
+     * supports (21) and against the running one: deprecated elements, elements planned for removal, preview features, and
+     * the language's own retired constructs. Empty when the form runs from classes: there is no source to compile.
+     */
+    static Optional<List<String>> deprecations() throws Exception {
+        var where = Rule11.class.getProtectionDomain().getCodeSource();
+        if (where == null || !where.getLocation().getProtocol().equals("file")) return Optional.empty();
+        Path location = Path.of(where.getLocation().toURI());
+        if (!Files.isRegularFile(location)) return Optional.empty();
+        var compiler = ToolProvider.getSystemJavaCompiler();
+        var found = new ArrayList<String>();
+        for (int release : new java.util.TreeSet<>(List.of(21, Runtime.version().feature()))) {
+            var files = compiler.getStandardFileManager(null, null, null);
+            var diagnostics = new DiagnosticCollector<JavaFileObject>();
+            compiler.getTask(null, files, diagnostics, List.of("-proc:none", "-d", Files.createTempDirectory("lint").toString(),
+                "--release", Integer.toString(release), "-Xlint:deprecation,removal,dep-ann,strictfp,synchronization,preview"),
+                null, files.getJavaFileObjects(location)).call();
+            for (var d : diagnostics.getDiagnostics()) {
+                if (d.getKind() != Diagnostic.Kind.NOTE) found.add("release " + release + ", line " + d.getLineNumber() + ": " + d.getMessage(null));
+            }
+        }
+        return Optional.of(found);
+    }
+
     // ======================================================================================================
     // 12. MAIN: the mapping, the blank form, the essays, the refusals, the checks.
     // ======================================================================================================
@@ -1095,6 +1124,13 @@ public final class Rule11 {
         var known = slots.stream().map(Slot::path).collect(Collectors.toSet());
         keys.removeAll(known);
         check(o, "forms: every key of every paper above is a slot of the blank form" + (keys.isEmpty() ? "" : " " + keys), keys.isEmpty());
+        var lint = deprecations();
+        if (lint.isPresent()) {
+            check(o, "no deprecated element: javac reports none (deprecated, planned for removal, preview) against release 21 and the running release", lint.get().isEmpty());
+            lint.get().forEach(s -> o.println("      " + s));
+        } else {
+            o.println("SKIP  no deprecated element: needs the source (java Rule11.java), or compile with the -Xlint options in the header and -Werror");
+        }
 
         o.println(failed == 0 ? "\nall checks passed" : "\n" + failed + " check(s) FAILED");
         System.exit(failed == 0 ? 0 : 1);
