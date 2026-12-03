@@ -353,6 +353,15 @@ public final class Rule11 {
             this.provision = "";
         }
 
+        /** The same refusal, told where in the data it arose: the key of the record (or slot) whose construction refused. */
+        private Refusal(Refusal r, String where) {
+            super(r.getMessage() + " [data: " + where + "]");
+            this.problem = r.problem;
+            this.provision = r.provision;
+        }
+
+        Refusal at(String where) { return new Refusal(this, where.isEmpty() ? "the paper itself" : where); }
+
         public Problem problem() { return problem; }
         public String provision() { return provision; }
 
@@ -364,7 +373,9 @@ public final class Rule11 {
                     }
                 }
             }
-            return Arrays.stream(owner.getAnnotationsByType(Of.class)).findFirst();
+            // a record with no phrase of its own is cited through the interface it implements (the four recipients)
+            return Arrays.stream(owner.getAnnotationsByType(Of.class)).findFirst()
+                .or(() -> Arrays.stream(owner.getInterfaces()).flatMap(i -> Arrays.stream(i.getAnnotationsByType(Of.class))).findFirst());
         }
 
         private static String describe(Problem problem, Class<?> owner, String component) {
@@ -575,6 +586,16 @@ public final class Rule11 {
         return owner instanceof Class<?> c ? graph.stream().anyMatch(c::isInstance) : graph.contains(owner);
     }
 
+    /**
+     * Whether the rule has the presenter make this representation about "the" contentions of a kind: the owner of its unit
+     * is the element type of a List component. The words of such a unit stand when the list is empty, since the rule's
+     * sentence is (1), (2), (3) and (4) whatever the contentions are; only the items under a unit come and go.
+     */
+    static boolean listed(Object owner) {
+        return owner instanceof Class<?> c && TYPES.stream().filter(Class::isRecord).flatMap(t -> Arrays.stream(t.getRecordComponents()))
+            .anyMatch(rc -> rc.getGenericType() instanceof ParameterizedType p && p.getRawType() == List.class && p.getActualTypeArguments()[0] == c);
+    }
+
     // ======================================================================================================
     // 7. THE VIEW: the rule's words through a lexicon (UnaryOperator<String>); the PRESENTATION: a Style.
     // ======================================================================================================
@@ -594,7 +615,7 @@ public final class Rule11 {
         var out = new ArrayList<String>();
         for (Provision pr : RULE) {
             for (Ph u : units(pr.id())) {
-                if (p != null && !present(u.owner(), g)) continue;
+                if (p != null && !listed(u.owner()) && !present(u.owner(), g)) continue;
                 String t = lex.apply(u.text());
                 for (Ph m : PH) {
                     if (p == null || !m.provision().equals(pr.id()) || m.role() != Role.MARK
@@ -819,12 +840,12 @@ public final class Rule11 {
             String v = d.getProperty(path);
             if (v == null) return null;
             try { return Enum.valueOf((Class) c, v.strip()); }
-            catch (IllegalArgumentException e) { throw new Refusal(Problem.UNKNOWN, owner, component); }
+            catch (IllegalArgumentException e) { throw new Refusal(Problem.UNKNOWN, owner, component).at(path); }
         }
         if (c.isSealed()) {
             String name = d.getProperty(path + ".type");
             for (Class<?> alt : c.getPermittedSubclasses()) if (alt.getSimpleName().equals(name)) return build(alt, path, d, owner, component);
-            throw new Refusal(name == null ? Problem.MISSING : Problem.UNKNOWN, owner, component);
+            throw new Refusal(name == null ? Problem.MISSING : Problem.UNKNOWN, owner, component).at(path + ".type");
         }
         RecordComponent[] rcs = c.getRecordComponents();
         Object[] args = new Object[rcs.length];
@@ -834,7 +855,9 @@ public final class Rule11 {
             args[i] = build(rcs[i].getGenericType(), path.isEmpty() ? rcs[i].getName() : path + "." + rcs[i].getName(), d, c, rcs[i].getName());
         }
         try { return c.getDeclaredConstructor(types).newInstance(args); }
-        catch (InvocationTargetException e) { throw (RuntimeException) e.getCause(); }
+        catch (InvocationTargetException e) {
+            throw e.getCause() instanceof Refusal r ? r.at(path) : (RuntimeException) e.getCause();
+        }
         catch (ReflectiveOperationException e) { throw new IllegalStateException(e); }
     }
 
@@ -957,6 +980,7 @@ public final class Rule11 {
         Properties ok = overlay(data(PETITION), data(SIGNERS));
         return List.of(
             new Failure("signed with no signer", Problem.EMPTY, "a", without(overlay(ok, data("signing.type = Signed")), "signing.signers")),
+            new Failure("a recipient that is not named", Problem.MISSING, "b", without(ok, "to.name")),
             new Failure("a signer with no e-mail address", Problem.MISSING, "a", without(ok, "signing.signers[0].contact.email")),
             new Failure("a kind the rule does not list", Problem.UNKNOWN, "a", overlay(ok, data("kind = MEMORANDUM"))),
             new Failure("a verification that names no rule or statute", Problem.MISSING, "a", overlay(ok, data("verification.means = VERIFIED"))),
@@ -1124,6 +1148,14 @@ public final class Rule11 {
         check(o, "no hard-coding: in the pseudo-locale no ASCII letter remains outside the author's text", leaked.chars().noneMatch(c -> c < 128 && Character.isLetter(c)));
         check(o, "refusals: each malformed paper is refused, with the problem and the provision the rule gives", refused.stream().allMatch(b -> b));
         check(o, "refusals: a lexicon that does not carry its alternatives is refused", badLexicon);
+        UnaryOperator<String> rule = id -> RULE.stream().filter(pr -> pr.id().equals(id)).findFirst().orElseThrow().text();
+        String noDenials = render(ingest(without(data(MOTION), "representations.denials")), ENGLISH, BARE);
+        check(o, "lists: a paper with no denials still states (4), after (3), and the rule's sentence is not left open at \"; and\"",
+            noDenials.contains(rule.apply("b4")) && noDenials.indexOf(rule.apply("b3")) < noDenials.indexOf(rule.apply("b4")) && !noDenials.stripTrailing().endsWith("; and"));
+        String where;
+        try { ingest(overlay(data(MOTION), data("representations.factual[0].support.evidence = "))); where = ""; }
+        catch (Refusal r) { where = r.getMessage(); }
+        check(o, "refusals: a refusal from the data says where in the data it arose", where.contains("[data: representations.factual[0].support]"));
         var keys = new java.util.TreeSet<String>();
         for (String d : List.of(MOTION, PETITION, SIGNERS, COMMENT)) data(d).stringPropertyNames().forEach(k -> keys.add(k.replaceAll("\\[\\d+\\]", "[i]")));
         var known = slots.stream().map(Slot::path).collect(Collectors.toSet());
