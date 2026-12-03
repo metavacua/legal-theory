@@ -1,0 +1,22 @@
+# What the regenerated Akoma Ntoso is expected not to say as the original certification says it: written by 'python3 -I tools/roundtrip.py --write-expected', read by
+# 'python3 -I tools/roundtrip.py --expected', which fails on a difference that is not in it and on a row that is no longer a difference. Four fields, separated by tabs:
+# the scope (a paragraph, a section, the preface), the aspect, what the original has, what the regenerated file has.
+(b)(1)	heading	Purpose: not presented for any improper purpose	Not being presented for any improper purpose
+(b)(1) paragraph 1	inline ref	Rule 11(b) (https://www.law.cornell.edu/rules/frcp/rule_11)	
+(b)(1) paragraph 1	paragraph number	1.	
+(b)(2)	heading	Legal contentions: warranted by existing law, or by a nonfrivolous argument for extending, modifying or reversing it, or for establishing new law	Claims, defenses, and other legal contentions
+(b)(3)	heading	Factual contentions: with evidentiary support or, if specifically so identified, likely to have it after a reasonable opportunity for further investigation or discovery	Factual contentions
+(b)(4) paragraph 1	paragraph number	1.	
+preface	courtType		The court: The fixture court (a placeholder).
+preface	docDate	1 January 2000	1 January 2000.
+preface	docProponent	A. Fixture, unrepresented party (a placeholder)	A. Fixture, unrepresented party (a placeholder).
+preface	docType		The paper: other paper.
+preface	paragraph 1	Matter: Example v. Example (a placeholder). A fixture, written by hand.	Example v. Example (a placeholder).
+rule11b3_para_1	derivation	SELECT 1;	
+rule11b3_para_1	evidence	Source: findings 1 and 2; the fixture terms.	Evidentiary support: the matter's findings 1 and 2; the fixture terms (https://example.invalid/terms).
+rule11b3_para_2	evidence	Source: position 6.	Position 6.
+structure	only in the regenerated file		blockContainer (a) Signature
+structure	only in the regenerated file		part (b) Representations to the Court
+structure	only in the regenerated file		section
+structure	only in the regenerated file		subsection  Evidentiary support
+structure	only in the regenerated file		subsection  Specifically so identified

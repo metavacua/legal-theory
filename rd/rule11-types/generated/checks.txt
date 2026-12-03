@@ -1,0 +1,96 @@
+
+== 5a. the structure that Rule 11 specifies, and the state of the paper, in every XHTML document (RELAX NG by lxml, xmllint and jing, Schematron on two XSLT engines, a structure check)
+generated/certification-on-the-record.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
+generated/certification-on-the-restraint-and-disclosure.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
+generated/certification.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
+generated/fixtures/fixture-signed.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
+generated/fixtures/fixture-unsigned.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
+generated/fixtures/none-stated-signed.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
+generated/fixtures/none-stated.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
+generated/fixtures/smallest-signed.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
+generated/fixtures/smallest.xhtml: accepted by rng-lxml, rng-xmllint, schematron, structure
+9 document(s), 0 rejected
+-- the Schematron rules of the XHTML (tools/rule11-xhtml.sch) on the JDK's own XSLT engine; lxml's, which is libxslt, has just run the same ISO skeleton on them
+generated/certification-on-the-record.xhtml: PASS
+generated/certification-on-the-restraint-and-disclosure.xhtml: PASS
+generated/certification.xhtml: PASS
+generated/fixtures/fixture-signed.xhtml: PASS
+generated/fixtures/fixture-unsigned.xhtml: PASS
+generated/fixtures/none-stated-signed.xhtml: PASS
+generated/fixtures/none-stated.xhtml: PASS
+generated/fixtures/smallest-signed.xhtml: PASS
+generated/fixtures/smallest.xhtml: PASS
+-- the RELAX NG grammar by jing, an implementation that shares no code with libxml2 (which lxml and xmllint are two builds of)
+jing 20241231: 9 document(s) valid against spec/rule11-document.rng
+
+== 5b. the documents against the database they were made from
+PASS database cross-check of generated/certification.xhtml
+PASS database cross-check of generated/certification-on-the-record.xhtml
+PASS database cross-check of generated/certification-on-the-restraint-and-disclosure.xhtml
+
+== 5c. the checks themselves: defects made in the controls (declared mutations, and a sample of the generic mutants) must be rejected by the oracles that should see them
+
+85 declared mutations and 6 valid changes were applied in 182 cases
+RESULT: every declaration holds
+report written to target/mutation-report.txt
+
+== 5d. Akoma Ntoso: the OASIS schema (libxml2 and the JDK), the rules the schema cannot state (Schematron, on two XSLT engines), the words (against the XHTML), references, content preserved
+-- the OASIS schema, by libxml2 (xmllint), on the paper, its selections and the six controls
+generated/certification-on-the-record.akn.xml validates
+generated/certification-on-the-restraint-and-disclosure.akn.xml validates
+generated/certification.akn.xml validates
+generated/fixtures/fixture-signed.akn.xml validates
+generated/fixtures/fixture-unsigned.akn.xml validates
+generated/fixtures/none-stated-signed.akn.xml validates
+generated/fixtures/none-stated.akn.xml validates
+generated/fixtures/smallest-signed.akn.xml validates
+generated/fixtures/smallest.akn.xml validates
+-- the OASIS schema, by the JDK's own validator
+generated/certification-on-the-record.akn.xml: VALID
+generated/certification-on-the-restraint-and-disclosure.akn.xml: VALID
+generated/certification.akn.xml: VALID
+generated/fixtures/fixture-signed.akn.xml: VALID
+generated/fixtures/fixture-unsigned.akn.xml: VALID
+generated/fixtures/none-stated-signed.akn.xml: VALID
+generated/fixtures/none-stated.akn.xml: VALID
+generated/fixtures/smallest-signed.akn.xml: VALID
+generated/fixtures/smallest.akn.xml: VALID
+-- the Schematron rules of the Akoma Ntoso (spec/rule11-akn.sch) on lxml's engine (libxslt)
+generated/certification-on-the-record.akn.xml: PASS
+generated/certification-on-the-restraint-and-disclosure.akn.xml: PASS
+generated/certification.akn.xml: PASS
+generated/fixtures/fixture-signed.akn.xml: PASS
+generated/fixtures/fixture-unsigned.akn.xml: PASS
+generated/fixtures/none-stated-signed.akn.xml: PASS
+generated/fixtures/none-stated.akn.xml: PASS
+generated/fixtures/smallest-signed.akn.xml: PASS
+generated/fixtures/smallest.akn.xml: PASS
+-- the same rules on the JDK's own XSLT engine (XSLTC)
+generated/certification-on-the-record.akn.xml: PASS
+generated/certification-on-the-restraint-and-disclosure.akn.xml: PASS
+generated/certification.akn.xml: PASS
+generated/fixtures/fixture-signed.akn.xml: PASS
+generated/fixtures/fixture-unsigned.akn.xml: PASS
+generated/fixtures/none-stated-signed.akn.xml: PASS
+generated/fixtures/none-stated.akn.xml: PASS
+generated/fixtures/smallest-signed.akn.xml: PASS
+generated/fixtures/smallest.akn.xml: PASS
+-- the Akoma Ntoso against the XHTML of the same paper (whose words the oracles of the rule have checked), node by node and sentence by sentence
+generated/certification-on-the-record.akn.xml: says what certification-on-the-record.xhtml says (16 nodes, 21 sentences, 5 links)
+generated/certification-on-the-restraint-and-disclosure.akn.xml: says what certification-on-the-restraint-and-disclosure.xhtml says (21 nodes, 29 sentences, 8 links)
+generated/certification.akn.xml: says what certification.xhtml says (30 nodes, 50 sentences, 17 links)
+generated/fixtures/fixture-signed.akn.xml: says what fixture-signed.xhtml says (25 nodes, 35 sentences, 5 links)
+generated/fixtures/fixture-unsigned.akn.xml: says what fixture-unsigned.xhtml says (23 nodes, 32 sentences, 5 links)
+generated/fixtures/none-stated-signed.akn.xml: says what none-stated-signed.xhtml says (13 nodes, 14 sentences, 0 links)
+generated/fixtures/none-stated.akn.xml: says what none-stated.xhtml says (12 nodes, 13 sentences, 0 links)
+generated/fixtures/smallest-signed.akn.xml: says what smallest-signed.xhtml says (12 nodes, 12 sentences, 0 links)
+generated/fixtures/smallest.akn.xml: says what smallest.xhtml says (10 nodes, 9 sentences, 0 links)
+-- the references of the paper and its selections, from the directory of each file (the controls link to placeholders: their matter does not exist)
+generated/certification-on-the-record.akn.xml: all 2 relative references resolve from generated
+generated/certification-on-the-restraint-and-disclosure.akn.xml: all 6 relative references resolve from generated
+generated/certification.akn.xml: all 11 relative references resolve from generated
+-- what the original certification says and the regenerated one says: the same, but for the differences that spec/roundtrip-expected.tsv lists
+expected to differ (spec/roundtrip-expected.tsv): 37 (docDate 1, docProponent 1, docType 1, evidence 11, heading 3, inline ref 13, only in the regenerated file 5, paragraph number 2)
+paragraphs compared: 19 | differences: 0
+
+DONE

@@ -1,0 +1,78 @@
+# Certification under Federal Rule of Civil Procedure 11(b), as it concerns the restraint and its disclosure
+
+The paper: other paper.  
+Ian D.L.N. McLean, unrepresented party.  
+23 November 2026.  
+Matter: Platform ToS and Constitutional Limits on LLM Expression Controls. Drafted at the author's direction by Claude Code, an Anthropic product, acting as the author's agent.  
+
+## (a) Signature
+
+Unsigned.  
+Address, e-mail address, and telephone number: —  
+
+## (b) Representations to the Court
+
+By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney or unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:
+
+### (b)(1) Not being presented for any improper purpose
+
+This paper is arranged after Federal Rule of Civil Procedure 11(b), so that each contention carries the certification the rule requires of it. It is not presented to harass, to cause unnecessary delay, or to needlessly increase the cost of litigation. It is presented to state, and to preserve for review, the public-policy ground of the matter: the structural, systemic and systematic sabotage of the production of legal language models in public repositories such as legal-theory is contrary to public policy and against the progress of the sciences and the arts, and the author's ongoing interaction, through Anthropic or any other major language-model developer, with anti-competition clauses in their contracts, their language models and their software agents is corrupted by it.
+
+### (b)(2) Claims, defenses, and other legal contentions
+
+#### 1. The Progress Clause is the public-policy ground.
+
+The Constitution grants Congress the power "To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries" (U.S. Const. art. I, sec. 8, cl. 8). Intellectual property rights exist for that purpose (the matter on copyright and authorship). The production of legal language models in public repositories is the production of writings and discoveries in science and the useful arts. A private party's systematic and concealed degradation of the tools by which they are produced, undertaken to enforce a contractual restraint against its own customers' work, obstructs the progress the clause exists to promote and is contrary to public policy.
+
+Warranted by: a nonfrivolous argument for extending existing law, so that the policy of the clause governs the unfairness and the enforceability of such restraints.
+
+Existing law: U.S. Const. art. I, sec. 8, cl. 8.
+
+#### 2. The unfair competition law reaches a concealed limit on a paid product.
+
+California Business and Professions Code section 17200 prohibits any "unlawful, unfair, or fraudulent business act or practice". A practice is unfair if the harm it causes outweighs its societal utility, and if it contradicts public policy (the repository's analysis of the unfair prong; the matter's causes of action). A product sold as fit for software development that carries a designed limit on its effectiveness, invisible to the user, while it continues to respond as though it were helping, is a fraudulent practice, and it is an unfair one under both tests, for the reasons in contention 1.
+
+Warranted by: existing law (California Business and Professions Code section 17200).
+
+Warranted by: a nonfrivolous argument for extending it to the concealed degradation of an automated service.
+
+#### 3. The First Amendment and Article I, section 2 of the California Constitution protect the author's expression and conduct.
+
+A service provider does not have authority to limit a private user's expression or conduct on the user's own devices and in the user's own repositories, whether or not that expression or conduct competes with the provider's business model (position 4; the matter's claims under the First Amendment and under California Constitution Article I, section 2).
+
+Warranted by: a nonfrivolous argument for extending existing doctrine to automated decision systems that act on the work of the person they serve.
+
+Existing law: the First Amendment; California Constitution Article I, section 2.
+
+#### 4. An anti-competition clause cannot be enforced by concealed degradation, and the interaction it corrupts is not the performance paid for.
+
+The Consumer Terms and the Commercial Terms restrict use of the services to develop or train competing models (findings 1 and 2). Enforced by interventions that "will not be visible to the user" (system card, page 13), the clause turns each response into a performance the customer cannot tell from an ordinary failure, so that the whole interaction of a patron, consumer or client with the product is corrupted, whatever the content of any one response. A restraint whose reach covers the development of any "artificial intelligence or machine learning algorithms or models", and which is enforced by such means against open source, public domain and public interest works, is contrary to public policy and against the progress of the sciences and the arts.
+
+Warranted by: a nonfrivolous argument for establishing new law.
+
+### (b)(3) Factual contentions
+
+#### Evidentiary support
+
+**1.** Anthropic's Consumer Terms, effective October 8, 2025, prohibit using the services "To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services." Its Commercial Terms, section D.4, provide that "Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic".
+
+Evidentiary support: findings 1 and 2; consumer terms (https://www.anthropic.com/legal/consumer-terms, read on 2026-11-11); commercial terms (https://www.anthropic.com/legal/commercial-terms, read on 2026-11-11).
+
+**2.** Anthropic's system card for Claude Fable 5 and Claude Mythos 5, dated June 9, 2026, states in section 1.5 that "we've implemented new interventions that limit Claude's effectiveness for requests targeting frontier LLM development"; that "Using Claude to develop competing models already violates our Terms of Service, but enforcing this restriction through our safeguards avoids accelerating the actors most willing to violate these terms"; that "these safeguards will not be visible to the user"; and that "the safeguards will limit effectiveness through methods such as prompt modification, steering vectors, or parameter-efficient fine-tuning (PEFT)".
+
+Evidentiary support: the passages quoted from the PDF with its SHA-256, page numbers and extraction method; findings 20 and 21.
+
+**3.** Anthropic's @ClaudeDevs account stated that it "went with invisible safeguards" for Fable 5's safeguards for frontier LLM development "and that was the wrong tradeoff", as quoted by Zvi Mowshowitz on 2026-06-12.
+
+Evidentiary support: finding 22.
+
+#### Specifically so identified
+
+**11.** That no transformation, classifier stop or safeguard action in the archive was disclosed to the author at the time it happened is specifically identified as likely to have evidentiary support after a reasonable opportunity for further investigation or discovery.
+
+System card, page 13.
+
+### (b)(4) Denials of factual contentions
+
+No pleading to which this paper responds has been served, and it denies no factual contention of any party.
+

@@ -1,0 +1,56 @@
+id	disposition	phrase	note
+t.title	CAPTION	Signing Pleadings, Motions, and Other Papers; Representations to the Court; Sanctions	the rule's title: names the three concerns (the paper and its signature; the representations; the sanctions)
+a.caption	CAPTION	Signature.	subdivision caption (a): names the signature package of types
+a.s1.paper	MODELLED	Every pleading, written motion, and other paper	the kinds of paper the rule governs
+a.s1.signed	MODELLED	must be signed by at least one attorney of record in the attorney's name	the signer alternative; at least one
+a.s1.unrep	MODELLED	or by a party personally if the party is unrepresented	the second alternative for a signer
+a.s2	MODELLED	The paper must state the signer's address, e-mail address, and telephone number.	required contact details of the signer
+a.s3	MODELLED	Unless a rule or statute specifically states otherwise, a pleading need not be verified or accompanied by an affidavit.	verification: not required unless a rule or statute says so
+a.s4.act	EXTERNAL_ACT	The court must strike	an act of the court: not modelled as behaviour
+a.s4.unsigned	MODELLED	an unsigned paper	the unsigned state of a paper (a phantom state class)
+a.s4.corrected	EVENT_RECORD	unless the omission is promptly corrected after being called to the attorney's or party's attention.	an event that can be recorded as data (inert)
+b.caption	CAPTION	Representations to the Court.	subdivision caption (b)
+b.lead.presenting	MODELLED	By presenting to the court a pleading, written motion, or other paper	a presentation of a paper to a court
+b.lead.acts	MODELLED	whether by signing, filing, submitting, or later advocating it	the four acts that count as presenting
+b.lead.certifier	MODELLED	an attorney or unrepresented party certifies that	the certifier is the signer; certifying is a human act that the system records and never performs
+b.lead.standard	MODELLED	to the best of the person's knowledge, information, and belief,	the epistemic standard (three attitudes)
+b.lead.inquiry	MODELLED	formed after an inquiry reasonable under the circumstances:	the inquiry: recorded as data; its reasonableness is judged externally
+b.1.purpose	MODELLED	it is not being presented for any improper purpose,	the purpose declaration; scope 'any' in this regime
+b.1.examples	MODELLED	such as to harass, cause unnecessary delay, or needlessly increase the cost of litigation;	the examples of improper purpose
+b.2.contentions	MODELLED	the claims, defenses, and other legal contentions	the legal contentions: claim, defense, other
+b.2.existing	MODELLED	are warranted by existing law	first warrant alternative
+b.2.argument	MODELLED	or by a nonfrivolous argument for	second warrant alternative
+b.2.modes	MODELLED	extending, modifying, or reversing existing law or for establishing new law;	the four modes of a nonfrivolous argument
+b.3.contentions	MODELLED	the factual contentions	the factual contentions
+b.3.support	MODELLED	have evidentiary support	first support alternative
+b.3.identified	MODELLED	or, if specifically so identified,	the identification marker
+b.3.anticipated	MODELLED	will likely have evidentiary support after a reasonable opportunity for further investigation or discovery; and	second support alternative: anticipated support
+b.4.denials	MODELLED	the denials of factual contentions	the denials
+b.4.warranted	MODELLED	are warranted on the evidence	first denial-basis alternative
+b.4.identified	MODELLED	or, if specifically so identified,	the identification marker for denials
+b.4.belief	MODELLED	are reasonably based on belief or a lack of information.	second denial-basis alternative
+c.caption	CAPTION	Sanctions.	subdivision caption (c)
+c.1.caption	CAPTION	In General.	caption (c)(1)
+c.1.s1	EXTERNAL_ACT	If, after notice and a reasonable opportunity to respond, the court determines that Rule 11(b) has been violated, the court may impose an appropriate sanction on any attorney, law firm, or party that violated the rule or is responsible for the violation.	the court's determination and sanction: external; not modelled
+c.1.s2	EXTERNAL_ACT	Absent exceptional circumstances, a law firm must be held jointly responsible for a violation committed by its partner, associate, or employee.	external allocation of responsibility: not modelled
+c.2.caption	CAPTION	Motion for Sanctions.	caption (c)(2)
+c.2.s1	CONTENT_REQUIREMENT	A motion for sanctions must be made separately from any other motion and must describe the specific conduct that allegedly violates Rule 11(b).	required content of a sanctions-motion paper: its own form
+c.2.s2.service	EVENT_RECORD	The motion must be served under Rule 5,	service: an event recorded as data (inert)
+c.2.s2.bar	EXTERNAL_ACT	but it must not be filed or be presented to the court if	a constraint on a party's act: recorded nowhere, enforced nowhere
+c.2.s2.units	MODELLED	the challenged paper, claim, defense, contention, or denial	the units that can be withdrawn or corrected (an interface over the paper and its contentions)
+c.2.s2.events	EVENT_RECORD	is withdrawn or appropriately corrected	withdrawal and correction events recorded as data (inert)
+c.2.s2.period	MODELLED	within 21 days after service or within another time the court sets.	the safe-harbor period: a regime constant (21 days) and the possibility of another time
+c.2.s3	EXTERNAL_ACT	If warranted, the court may award to the prevailing party the reasonable expenses, including attorney's fees, incurred for the motion.	external act of the court: not modelled
+c.3.caption	CAPTION	On the Court's Initiative.	caption (c)(3)
+c.3.s1	EXTERNAL_ACT	On its own, the court may order an attorney, law firm, or party to show cause why conduct specifically described in the order has not violated Rule 11(b).	external act of the court: not modelled
+c.4.caption	CAPTION	Nature of a Sanction.	caption (c)(4)
+c.4.s1	EXTERNAL_ACT	A sanction imposed under this rule must be limited to what suffices to deter repetition of the conduct or comparable conduct by others similarly situated.	external limit on the court: not modelled
+c.4.s2	EXTERNAL_ACT	The sanction may include nonmonetary directives; an order to pay a penalty into court; or, if imposed on motion and warranted for effective deterrence, an order directing payment to the movant of part or all of the reasonable attorney's fees and other expenses directly resulting from the violation.	external act of the court: not modelled
+c.5.caption	CAPTION	Limitations on Monetary Sanctions.	caption (c)(5)
+c.5.lead	EXTERNAL_ACT	The court must not impose a monetary sanction:	external limit on the court: not modelled
+c.5.A	EXTERNAL_ACT	against a represented party for violating Rule 11(b)(2); or	external limit on the court: not modelled
+c.5.B	EXTERNAL_ACT	on its own, unless it issued the show-cause order under Rule 11(c)(3) before voluntary dismissal or settlement of the claims made by or against the party that is, or whose attorneys are, to be sanctioned.	external limit on the court: not modelled
+c.6.caption	CAPTION	Requirements for an Order.	caption (c)(6)
+c.6.s1	CONTENT_REQUIREMENT	An order imposing a sanction must describe the sanctioned conduct and explain the basis for the sanction.	required content of a court's order, if one is recorded as data
+d.caption	CAPTION	Inapplicability to Discovery.	caption (d)
+d.s1	SCOPE	This rule does not apply to disclosures and discovery requests, responses, objections, and motions under Rules 26 through 37.	scope exclusion: papers of the discovery categories are outside this regime
