@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A fixture, written by hand in the layout that AknRenderer writes: a p for each sentence of a paragraph, the warrants as 'Warranted by:' sentences, the
+     support as an 'Evidentiary support:' sentence, the paragraphs of (b)(1) and (b)(4) with the fixed ids b_1_1 and b_4_none (the GUID of the paragraph), the signature in the conclusions. roundtrip-original.akn.xml is the
+     same paper as the repository's certification lays it out. Every name here is a placeholder. -->
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <doc name="rule-11-certification">
+    <meta>
+      <identification source="#proponent">
+        <FRBRWork>
+          <FRBRthis value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7/!main"/>
+          <FRBRuri value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7"/>
+          <FRBRdate date="2000-01-01" name="Generation"/>
+          <FRBRauthor href="#proponent" as="#author"/>
+          <FRBRcountry value="us"/>
+          <FRBRnumber value="FX7"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7/eng@2000-01-01/!main"/>
+          <FRBRuri value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7/eng@2000-01-01"/>
+          <FRBRdate date="2000-01-01" name="Generation"/>
+          <FRBRauthor href="#proponent" as="#author"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7/eng@2000-01-01/!main.xml"/>
+          <FRBRuri value="/akn/us/doc/rule-11-certification/proponent/2000-01-01/FX7/eng@2000-01-01.akn"/>
+          <FRBRdate date="2000-01-01" name="Generation"/>
+          <FRBRauthor href="#proponent" as="#author"/>
+          <FRBRformat value="xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#proponent">
+        <TLCPerson eId="proponent" href="/ontology/person/akn/Fixture" showAs="A. Fixture (a placeholder)"/>
+        <TLCRole eId="author" href="/ontology/role/akn/author" showAs="Author"/>
+        <TLCConcept eId="existing-law" href="/ontology/concept/akn/WarrantedByExistingLaw" showAs="Warranted by existing law"/>
+        <TLCConcept eId="extension-of-law" href="/ontology/concept/akn/NonfrivolousArgumentToExtendOrModifyLaw" showAs="Nonfrivolous argument for extending, modifying or reversing existing law"/>
+        <TLCConcept eId="new-law" href="/ontology/concept/akn/NonfrivolousArgumentForNewLaw" showAs="Nonfrivolous argument for establishing new law"/>
+      </references>
+    </meta>
+    <preface>
+      <p><docTitle>A fixture certification under Rule 11(b)</docTitle></p>
+      <p>The paper: <docType>other paper</docType>.</p>
+      <p>The court: <courtType>The fixture court (a placeholder)</courtType>.</p>
+      <p><docProponent refersTo="#proponent">A. Fixture, unrepresented party (a placeholder)</docProponent>.</p>
+      <p><docDate date="2000-01-01">1 January 2000</docDate>.</p>
+      <p>Example v. Example (a placeholder).</p>
+    </preface>
+    <mainBody>
+      <part GUID="b" eId="part_b">
+        <num>(b)</num>
+        <heading eId="part_b__heading">Representations to the Court</heading>
+        <section GUID="b_lead" eId="part_b__sec_5">
+          <paragraph GUID="b_lead_1" eId="part_b__sec_5__para_1">
+            <content eId="part_b__sec_5__para_1__content">
+              <p>By presenting to the court a pleading, written motion, or other paper—whether by signing, filing, submitting, or later advocating it—an attorney or unrepresented party certifies that to the best of the person's knowledge, information, and belief, formed after an inquiry reasonable under the circumstances:</p>
+            </content>
+          </paragraph>
+        </section>
+        <section GUID="b_1" eId="part_b__sec_1">
+          <num>(b)(1)</num>
+          <heading eId="part_b__sec_1__heading">Not being presented for any improper purpose</heading>
+          <paragraph GUID="b_1_1" eId="part_b__sec_1__para_1">
+            <content eId="part_b__sec_1__para_1__content">
+              <p>This paper is arranged after Rule 11(b). It is a test fixture and makes no representation about any real matter.</p>
+            </content>
+          </paragraph>
+        </section>
+        <section GUID="b_2" eId="part_b__sec_2">
+          <num>(b)(2)</num>
+          <heading eId="part_b__sec_2__heading">Claims, defenses, and other legal contentions</heading>
+          <paragraph GUID="rule11b2_para_1" eId="part_b__sec_2__para_1" class="legal-contention" refersTo="#extension-of-law">
+            <num>1.</num>
+            <heading eId="part_b__sec_2__para_1__heading">The fixture rule extends.</heading>
+            <content eId="part_b__sec_2__para_1__content">
+              <p>A fixture rule governs fixture conduct. The fixture conduct is within it.</p>
+              <p>Warranted by: existing law (Fixture Code section 1 (a placeholder)).</p>
+              <p>Warranted by: a nonfrivolous argument for extending the fixture rule to automated fixtures.</p>
+              <p>Existing law: <ref eId="part_b__sec_2__para_1__ref_1" href="https://example.invalid/fixture-v-fixture">Fixture v. Fixture, 1 F. Supp. 1 (a placeholder)</ref>.</p>
+            </content>
+          </paragraph>
+          <paragraph GUID="rule11b2_para_2" eId="part_b__sec_2__para_2" class="legal-contention" refersTo="#new-law">
+            <num>2.</num>
+            <heading eId="part_b__sec_2__para_2__heading">The fixture law is new.</heading>
+            <content eId="part_b__sec_2__para_2__content">
+              <p>The fixture law has no precedent.</p>
+              <p>Warranted by: a nonfrivolous argument for establishing new law.</p>
+            </content>
+          </paragraph>
+        </section>
+        <section GUID="b_3" eId="part_b__sec_3">
+          <num>(b)(3)</num>
+          <heading eId="part_b__sec_3__heading">Factual contentions</heading>
+          <subsection GUID="b_3_supported" eId="part_b__sec_3__subsec_1">
+            <heading eId="part_b__sec_3__subsec_1__heading">Evidentiary support</heading>
+            <paragraph GUID="rule11b3_para_1" eId="part_b__sec_3__subsec_1__para_1" class="factual-contention">
+              <num>1.</num>
+              <content eId="part_b__sec_3__subsec_1__para_1__content">
+                <p>The fixture fact is stated in the fixture terms.</p>
+                <p>Evidentiary support: <ref eId="part_b__sec_3__subsec_1__para_1__ref_1" href="evidence/fixture-findings.md">the matter's findings 1 and 2</ref>; <ref eId="part_b__sec_3__subsec_1__para_1__ref_2" href="https://example.invalid/terms">the fixture terms (https://example.invalid/terms)</ref>.</p>
+              </content>
+            </paragraph>
+          </subsection>
+          <subsection GUID="b_3_identified" eId="part_b__sec_3__subsec_2">
+            <heading eId="part_b__sec_3__subsec_2__heading">Specifically so identified</heading>
+            <paragraph GUID="rule11b3_para_2" eId="part_b__sec_3__subsec_2__para_2" class="likely-evidentiary-support">
+              <num>2.</num>
+              <content eId="part_b__sec_3__subsec_2__para_2__content">
+                <p>That the fixture log exists is specifically identified as likely to have evidentiary support after a reasonable opportunity for further investigation or discovery.</p>
+                <p><ref eId="part_b__sec_3__subsec_2__para_2__ref_1" href="evidence/fixture-findings.md">Position 6</ref>.</p>
+              </content>
+            </paragraph>
+          </subsection>
+        </section>
+        <section GUID="b_4" eId="part_b__sec_4">
+          <num>(b)(4)</num>
+          <heading eId="part_b__sec_4__heading">Denials of factual contentions</heading>
+          <paragraph GUID="b_4_none" eId="part_b__sec_4__para_1">
+            <content eId="part_b__sec_4__para_1__content">
+              <p>No pleading to which this paper responds has been served, and it denies no factual contention of any party.</p>
+            </content>
+          </paragraph>
+        </section>
+      </part>
+    </mainBody>
+    <conclusions>
+      <blockContainer GUID="a" eId="blockContainer_a">
+        <num>(a)</num>
+        <heading eId="blockContainer_a__heading">Signature</heading>
+        <blockContainer GUID="a_unsigned" eId="blockContainer_a__blockContainer_1">
+          <p><docStatus>Unsigned</docStatus>.</p>
+          <p>Address, e-mail address, and telephone number: —</p>
+        </blockContainer>
+      </blockContainer>
+    </conclusions>
+  </doc>
+</akomaNtoso>

@@ -1,0 +1,9 @@
+# The libraries. A `file` is pinned by its SHA-256, as a jar is. The address of one of the Legislature's archives does not always hold the same file, so an
+# archive has no checksum here: what is taken from one is copied into sources/ and pinned in lock.tsv.
+id	kind	sha256	url	what
+ca-codes	ca-archive	-	https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip	California Legislature: the 29 codes and the Constitution, in the archive of the current session (table LAW_SECTION_TBL)
+ca-bills-2025	ca-archive-in-part	-	https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip	California Legislature: the bills of the session of 2025 and 2026 (table BILL_VERSION_TBL)
+noland	file	7df96f60b2188254e5c72a75348ee85377381bfec82a761923e8e8bfb8bee437	https://www4.courts.ca.gov/opinions/archive/B331918.PDF	Noland v. Land of the Free, L.P., No. B331918 (Cal. Ct. App. Sept. 12, 2025), from the California courts' archive of opinions
+rappleyea	file	388efca5e7bd9678598d1df0de53c8746c9878b84131316253b933ed7cd60f97	https://static.case.law/cal-4th/8/cases/0975-01.json	Rappleyea v. Campbell, 8 Cal.4th 975 (1994), from the Caselaw Access Project of the Harvard Law School Library
+scott-order	file	e928315841c184b28ccfd168735181bd94d9f830f68ba6d18783c8ae68046670	https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_25-cv-09955/pdf/USCOURTS-cand-3_25-cv-09955-2.pdf	Scott v. Meta Platforms, Inc., No. 3:25-cv-09955-TSH, document 55 (N.D. Cal. Mar. 4, 2026), which quotes Civil L.R. 3-9(a); from govinfo.gov
+usc-17-201	file	048e3d2cf6bb98f3c493991894aa5a9d7070f6ab4bf7a8c97f7d8db989ca771d	https://www.govinfo.gov/content/pkg/USCODE-2024-title17/html/USCODE-2024-title17-chap2-sec201.htm	17 U.S.C. 201, United States Code, 2024 edition, from govinfo.gov

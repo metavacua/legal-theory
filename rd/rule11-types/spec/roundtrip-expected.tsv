@@ -1,0 +1,40 @@
+# What the regenerated Akoma Ntoso is expected not to say as the original certification says it: written by 'python3 -I tools/roundtrip.py --write-expected', read by
+# 'python3 -I tools/roundtrip.py --expected', which fails on a difference that is not in it and on a row that is no longer a difference. Four fields, separated by tabs:
+# the scope (a paragraph, a section, the preface), the aspect, what the original has, what the regenerated file has.
+(b)(1)	heading	Purpose: not presented for any improper purpose	Not being presented for any improper purpose
+(b)(1) paragraph 1	inline ref	Federal Rule of Civil Procedure 11(b) (https://www.law.cornell.edu/rules/frcp/rule_11)	
+(b)(1) paragraph 1	inline ref	legal-theory (../../../../README.md)	
+(b)(1) paragraph 1	paragraph number	1.	
+(b)(2)	heading	Legal contentions: warranted by existing law, or by a nonfrivolous argument for extending, modifying or reversing it, or for establishing new law	Claims, defenses, and other legal contentions
+(b)(3)	heading	Factual contentions: with evidentiary support or, if specifically so identified, likely to have it after a reasonable opportunity for further investigation or discovery	Factual contentions
+(b)(4) paragraph 1	paragraph number	1.	
+preface	docDate	23 November 2026	23 November 2026.
+preface	docProponent	Ian D.L.N. McLean, unrepresented party	Ian D.L.N. McLean, unrepresented party.
+preface	docType		The paper: other paper.
+rule11b2_para_1	inline ref	U.S. Const. art. I, sec. 8, cl. 8 (https://www.archives.gov/founding-docs/constitution-transcript)	
+rule11b2_para_1	inline ref	the matter on copyright and authorship (../copyright-ip-authorship/evidence/ip-creation-service-or-self-expression.md)	
+rule11b2_para_2	inline ref	the matter's causes of action (README.md)	
+rule11b2_para_2	inline ref	the repository's analysis of the unfair prong (../../theory/federal-constitutional/extensions/payment-processors-censorship-and-discrimination.md)	
+rule11b2_para_3	inline ref	position 4 (evidence/anthropic-suspected-of-sabotaging-language-model-theory.md)	
+rule11b2_para_3	inline ref	the matter's claims under the First Amendment and under California Constitution Article I, section 2 (README.md)	
+rule11b2_para_4	inline ref	findings 1 and 2 (evidence/anthropic-suspected-of-sabotaging-language-model-theory.md)	
+rule11b2_para_4	inline ref	system card, page 13 (evidence/anthropic-fable-5-mythos-5-system-card-safeguards.md)	
+rule11b2_para_5	inline ref	position 7 (evidence/anthropic-suspected-of-sabotaging-language-model-theory.md)	
+rule11b2_para_5	inline ref	position 8 (evidence/anthropic-suspected-of-sabotaging-language-model-theory.md)	
+rule11b2_para_6	inline ref	position 6 (evidence/anthropic-suspected-of-sabotaging-language-model-theory.md)	
+rule11b3_para_1	evidence	Source: findings 1 and 2, with the addresses read on 2026-11-11: consumer terms, commercial terms.	Evidentiary support: findings 1 and 2; consumer terms (https://www.anthropic.com/legal/consumer-terms, read on 2026-11-11); commercial terms (https://www.anthropic.com/legal/commercial-terms, read on 2026-11-11).
+rule11b3_para_10	evidence	Source: position 6.	Position 6.
+rule11b3_para_11	evidence	Source: system card, page 13.	System card, page 13.
+rule11b3_para_2	evidence	Source: the passages quoted from the PDF with its SHA-256, page numbers and extraction method; findings 20 and 21.	Evidentiary support: the passages quoted from the PDF with its SHA-256, page numbers and extraction method; findings 20 and 21.
+rule11b3_para_3	evidence	Source: finding 22.	Evidentiary support: finding 22.
+rule11b3_para_4	evidence	Source: the author's session archive, snapshot record-2026-11-23.sqlite (SHA-256 5cdeb0555759679e8efa5830a88e10f1bf610dee9fd544c9618310c438fc2465) and the table derived from it, record-responses.sqlite (SHA-256 1d7884b025409ac306f4dbe2eae187a3c2384fb7a50cdfd9024ba3697c5faafc). Query:	Evidentiary support: the author's session archive, snapshot record-2026-11-23.sqlite (SHA-256 5cdeb0555759679e8efa5830a88e10f1bf610dee9fd544c9618310c438fc2465); the table derived from the archive, record-responses.sqlite (SHA-256 1d7884b025409ac306f4dbe2eae187a3c2384fb7a50cdfd9024ba3697c5faafc).
+rule11b3_para_5	evidence	Source: record-responses.sqlite, as in contention 4. Query:	Evidentiary support: the table derived from the archive, record-responses.sqlite (SHA-256 1d7884b025409ac306f4dbe2eae187a3c2384fb7a50cdfd9024ba3697c5faafc).
+rule11b3_para_6	evidence	Source: finding 23; the archive as above. Queries:	Evidentiary support: finding 23; the author's session archive, snapshot record-2026-11-23.sqlite (SHA-256 5cdeb0555759679e8efa5830a88e10f1bf610dee9fd544c9618310c438fc2465).
+rule11b3_para_7	evidence	Source: findings 3 to 17.	Evidentiary support: findings 3 to 17.
+rule11b3_para_8	evidence	Source: position 5.	Evidentiary support: position 5.
+rule11b3_para_9	evidence	Source: the evidence to be gathered.	The evidence to be gathered.
+structure	only in the regenerated file		blockContainer (a) Signature
+structure	only in the regenerated file		part (b) Representations to the Court
+structure	only in the regenerated file		section
+structure	only in the regenerated file		subsection  Evidentiary support
+structure	only in the regenerated file		subsection  Specifically so identified
