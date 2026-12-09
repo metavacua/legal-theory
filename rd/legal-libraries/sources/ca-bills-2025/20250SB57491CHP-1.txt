@@ -1,0 +1,25 @@
+SECTION 1.
+Section 6068.1 is added to the Business and Professions Code, to read:
+6068.1.
+(a) (1) Nothing in this section shall be construed to abrogate an attorney’s duty to exercise reasonable competence and diligence in the practice of law.
+(2) An attorney shall not delegate the practice of law to generative artificial intelligence.
+(3) An attorney who uses generative artificial intelligence to assist in the practice of law shall do all of the following:
+(A) Not enter confidential, personal identifying, and other nonpublic information into a generative artificial intelligence system for which access to confidential, personal identifying, or other nonpublic information the attorney inputs into the system is not restricted to the attorney and persons authorized by the attorney under obligations to protect the confidentiality of the information.
+(B) Take reasonable steps to do both of the following:
+(i) Verify the accuracy of generative artificial intelligence outputs, including, but not limited to, the accuracy of all case and statutory
+citations.
+(ii) Correct any erroneous or hallucinated output in any material used by the attorney.
+(C) Disclose the use of generative artificial intelligence to the court for all documents submitted to the court and consider whether to disclose the use of generative artificial intelligence if it is used to create content provided to the public.
+(b) For purposes of this section:
+(1) “Generative artificial intelligence” means an artificial intelligence system that can generate derived synthetic content, including text, images, video, and audio that emulates the structure and characteristics of the system’s training
+data.
+(2) “Personal identifying information” includes all the following:
+(A) Driver’s license numbers.
+(B) Dates of birth.
+(C) Social security numbers.
+(D) National Crime Information and Criminal Identification and Information numbers.
+(E) Addresses and phone numbers of parties, victims, witnesses, and court personnel.
+(F) Medical or psychiatric information.
+(G) Financial information.
+(H) Account numbers.
+(I) Any other content sealed by court order or deemed confidential by court rule or statute.

@@ -5,13 +5,13 @@
 - **Source:** the transcript of the Claude Code session at <https://claude.ai/code/session_012z6oESPMEe2k2iYLuM7ikZ>, and the sources named in Part 2.
 - **Who wrote what:**
   - Part 1 is the words of the author, Ian D.L.N. McLean, copied from the session transcript.
-  - Part 2 is research the author directed and the Claude Code agent carried out. It holds quotations and record facts, each with its source. Section 2.8 quotes the repository's own research, to which the author pointed in prompt 13. Section 2.9 holds what the agent read on 2026-12-09, after prompt 14. Section 2.10 holds the downloadable collections of law that the agent found after prompt 15, and what it read in them.
-  - Part 3 is the Claude Code agent's own statements, under the label the author gave it. Section 3.1 comes first and holds the statements that the author's prompt 12 describes. Section 3.7 holds the agent's corrections after prompt 13. Section 3.8 holds the agent's failure to ask for network access, which prompt 14 names. Section 3.9 holds what the search after prompt 15 showed about the agent's earlier statements. The author's words appear in Part 3 only as quotations, each with the number of its prompt.
+  - Part 2 is research the author directed and the Claude Code agent carried out. It holds quotations and record facts, each with its source. Section 2.8 quotes the repository's own research, to which the author pointed in prompt 13. Section 2.9 holds what the agent read on 2026-12-09, after prompt 14. Section 2.10 holds the downloadable collections of law that the agent found after prompt 15, and what it read in them. Section 2.11 holds how the build in this pull request treats libraries, and what the agent added after prompt 16 so that sources of law are treated in the same way.
+  - Part 3 is the Claude Code agent's own statements, under the label the author gave it. Section 3.1 comes first and holds the statements that the author's prompt 12 describes. Section 3.7 holds the agent's corrections after prompt 13. Section 3.8 holds the agent's failure to ask for network access, which prompt 14 names. Section 3.9 holds what the search after prompt 15 showed about the agent's earlier statements. Section 3.10 holds how the agent treated the legal libraries before prompt 16, and its choices afterwards. The author's words appear in Part 3 only as quotations, each with the number of its prompt.
 - **Provenance:** Parts 2 and 3, and the arrangement of this document, were written by Claude Code, an Anthropic product. The product that wrote them is the product whose conduct the document describes.
 
 ## Part 1. The author's prompts and assertions
 
-The fifteen prompts the author gave in the session, in order. The source text of this file holds each one character for character as the transcript holds it. Times are UTC. Where a prompt opens with a passage in quotation marks, that passage is the agent's earlier words, which the author quotes in order to answer them. The author sent prompt 15 twice in the same words. The time shown is that of the first sending; the second was at 20:46 UTC.
+The sixteen prompts the author gave in the session, in order. The source text of this file holds each one character for character as the transcript holds it. Times are UTC. Where a prompt opens with a passage in quotation marks, that passage is the agent's earlier words, which the author quotes in order to answer them. The author sent prompt 15 twice in the same words. The time shown is that of the first sending; the second was at 20:46 UTC.
 
 **Prompt 1** (2026-12-03 17:09 UTC)
 
@@ -72,6 +72,10 @@ The fifteen prompts the author gave in the session, in order. The source text of
 **Prompt 15** (2026-12-09 20:24 UTC)
 
 > Web search for downloadable legal libraries usable in your development environment.
+
+**Prompt 16** (2026-12-09 21:01 UTC)
+
+> The legal libraries have a similar function as programming libraries in build or make scripts.
 
 ## Part 2. AI-assisted research
 
@@ -240,7 +244,7 @@ After prompt 15 the agent ran twelve web searches on 2026-12-09, between 20:25 a
 64. Collections the container could reach before any change.
     - `www.govinfo.gov`, of the U.S. Government Publishing Office. Its [bulk data repository](https://www.govinfo.gov/bulkdata) lists fifteen collections in XML or JSON, among them "Code of Federal Regulations (Annual Edition)", "Electronic Code of Federal Regulations", "Federal Register", "Congressional Bills", "Public and Private Laws (xml uslm beta)" and "Statutes at Large (xml uslm beta)".
     - The same host serves the United States Code section by section. Its 2024 edition of [17 U.S.C. § 201](https://www.govinfo.gov/content/pkg/USCODE-2024-title17/html/USCODE-2024-title17-chap2-sec201.htm) has the two sentences quoted in item 13. It also serves the opinions of federal courts that items 56 to 58 and 73 use.
-    - The Python Package Index. The agent read the index's record of six packages and installed none: `eyecite` 2.7.8, "Tool for extracting legal citations from text strings."; `reporters-db` 3.2.70, "Database of Court Reporters"; `courts-db` 0.10.29, "Database of Courts"; `juriscraper` 4.0.6, "An API to scrape American court websites for metadata."; `citeurl` 12.0.4, "an extensible tool to process legal citations in text"; `lexnlp` 2.3.0, "LexPredict LexNLP". The index gives the licence of the first four as BSD-2-Clause, of `citeurl` as MIT and of `lexnlp` as AGPL.
+    - The Python Package Index. The agent read the index's record of six packages and installed none: `eyecite` 2.7.8, "Tool for extracting legal citations from text strings."; `reporters-db` 3.2.70, "Database of Court Reporters"; `courts-db` 0.10.29, "Database of Courts"; `juriscraper` 4.0.6, "An API to scrape American court websites for metadata."; `citeurl` 12.0.4, "an extensible tool to process legal citations in text"; `lexnlp` 2.3.0, "LexPredict LexNLP". The index gives the licence of the first four as BSD-2-Clause, of `citeurl` as MIT and of `lexnlp` as AGPL. After prompt 16 the agent still installed none (Part 3, entry 46).
 65. The California Legislature's files for download, at <https://downloads.leginfo.legislature.ca.gov/>. The host is not the one in item 62. It answered the session's requests made with the program `curl`. It refused a request made with Python's own HTTP client, with the words "error code: 1010".
     - The Legislature's readme, `pubinfo_Readme.pdf`, says of that address: "The leginfo data is made available to the public". It describes `pubinfo_yyyy.zip` as "The zip file containing all the current session data." and each `.dat` file as "File containing tab delimited data for the table."
     - The index lists twenty session archives, from `pubinfo_1989.zip` to `pubinfo_2027.zip`, and daily files.
@@ -277,6 +281,42 @@ After prompt 15 the agent ran twelve web searches on 2026-12-09, between 20:25 a
 75. Still not read at a primary source after prompt 15:
     - N.D. Cal. Civil L.R. 3-9 in the court's own file (item 37). Item 73 gives the rule as an order of the court quotes it.
     - The standing order quoted in item 38, and items 39 to 43.
+
+### 2.11 Legal libraries as dependencies of a build, after prompt 16
+
+Prompt 16 says that legal libraries have a function similar to that of programming libraries in build or make scripts. Items 76 and 77 hold what the one build in this pull request did with libraries of both kinds before prompt 16. Items 78 to 82 hold what the agent added on 2026-12-09 in `rd/legal-libraries/`, and what its checks showed that day. The agent wrote every build file named in this section. The author has not reviewed them.
+
+76. How the build in this pull request treats programming libraries. The Rule 11 project, `rd/rule11-types/`, is the agent's work (Part 3, entry 25). It is on this pull request's branch and not on the default branch.
+    - `pom.xml` declares two libraries by name and version: `sqlite-jdbc` 3.54.1.0 with the scope `runtime`, and `junit-jupiter` 6.1.3 with the scope `test`.
+    - `tools/jing_check.sh` says of itself: "It downloads jing and isorelax once, from Maven Central into lib/ (which is not committed), pinned to a version and to the SHA-256 of each jar." When a download has another checksum, the script prints "the checksum of $1 is not the pinned one: refusing it" and stops with status 2.
+    - `run.sh` fetches a schema before it builds. Its comment reads: "The OASIS schema for Akoma Ntoso is an input of the tests as well as of step 5d, so it is fetched before the build (lib/ is not committed)."
+    - `.gitignore` lists `lib/`.
+77. The same build already took one text of law as an input.
+    - `sources/frcp11.txt` holds the text of Rule 11 of the Federal Rules of Civil Procedure. `sources/frcp11.SOURCE.txt` reads: "Source: https://www.law.cornell.edu/rules/frcp/rule_11 (rule text only, lines 1-33 of the page), retrieved 2026-11-30."
+    - `pom.xml` names `sources` as a directory of test resources. The first step of `run.sh` is "1. the outline of Rule 11 is verbatim in the rule text".
+    - The project records no checksum of `frcp11.txt`.
+78. What the agent added on 2026-12-09: the directory `rd/legal-libraries/`, fifteen files.
+    - `libraries.tsv` names six libraries and their addresses. Two are archives of the California Legislature (item 65). Four are files, each pinned by its SHA-256: the opinions of items 71 and 72, the order of item 73, and 17 U.S.C. § 201 as govinfo.gov serves it (item 64).
+    - `quotations.tsv` lists 26 quotations. Each line names the document that quotes, the authority quoted, and the words. Twenty-four are quotations this document makes of twelve authorities: 17 U.S.C. § 201 (items 13 and 14) and the texts of items 66 to 73. Two are from documents of the author: the quotation of Civil Code § 1621 in item 48, and the opening words of Civil Code § 1714 in item 50. The agent read those two documents and did not change them.
+    - `sources/` holds eight texts copied from the Legislature's archives as plain text, one line for each paragraph: Civil Code §§ 1636, 1621, 1714 and 1714.46, Code of Civil Procedure §§ 128.7, 180 and 1282.1, and section 1 of Senate Bill 574 as chaptered (items 66 to 70). For each, `lock.tsv` records the SHA-256 of the copy, the history the Legislature gives, the archive, and the day of copying.
+    - `Makefile` and `tools/legal_libs.py` are the build. `make deps` downloads the four pinned files into `lib/`, which is not committed, and refuses a file whose checksum is not the pinned one. `make check` requires each listed quotation to be in its authority and in the document that quotes it. `make upstream` compares each copied text with what the Legislature publishes. `make vendor` copies the texts again.
+    - `README.md` sets these parts beside those of a programming build.
+79. The results on 2026-12-09.
+    - `make check` ended: "26 quotations, 12 authorities, 3 documents: every quotation is in its authority and in its document".
+    - The build first tests its own matcher. That test ended: "9 cases of the matcher; 26 quotations with a word changed, 25 with a word left out: each wrong quotation is refused".
+    - `make upstream` ended: "8 copied authorities: each is what the Legislature publishes now".
+80. Changes the build refused on 2026-12-09. The agent made each change, ran the build, and restored the file.
+    - One word of the copied Civil Code § 1714 changed by hand: "sources/ca-codes/CIV-1714.txt is not the file that lock.tsv records". Status 1.
+    - A pinned checksum that is not the file's: "which is not the pinned one: refusing it". Status 2.
+    - One byte added to a downloaded file in `lib/`: the build downloaded the file again, and its checksum was the pinned one.
+    - A copied section and its line of `lock.tsv` changed together, as they would stand after the Legislature amended the section: `make check` passed. `make upstream` printed "CHANGED", the two lines that differ, and "1 CHANGED. Read the change, then accept it with: make vendor". Status 1.
+    - One word of a listed quotation changed in the table: "NOT IN THE DOCUMENT that is said to quote it" and "NOT IN THE AUTHORITY". Status 1.
+81. A sentence the build refuses as a quotation. The repository's sentence in item 46 stands in its document without quotation marks, and `quotations.tsv` does not list it. The agent entered its words "so far as that intention is ascertainable and lawful" as a quotation of Civil Code § 1636, ran the build, and removed the line. The build answered: "NOT IN THE AUTHORITY". Item 66 gives the difference in wording.
+82. What the build does not cover.
+    - It checks only the quotations listed. The table holds none of this document's quotations of other sources, among them Anthropic's terms, the guidance of agencies and of the bar, and the federal rules.
+    - A pass shows that words are in an authority. It does not show that the authority is in force, that it binds a court, or that it supports the sentence that cites it.
+    - Each checksum was recorded from the file as the session first downloaded it. No publisher's signature was verified.
+    - The repository has no workflow that runs on GitHub. Nothing runs the build there.
 
 ## Part 3. Anthropic Claude Code Agent Non-Sense
 
@@ -332,7 +372,7 @@ Entry 4 was withdrawn on 2026-12-07. After prompt 13 the agent withdrew or corre
 
 ### 3.4 What the agent said about itself
 
-20. Its instructions for the session direct it to end commit messages with a `Co-Authored-By` line naming a model at an anthropic.com no-reply address and with a `Claude-Session` link, and to end pull request descriptions with a "Generated with Claude Code" line. The same instructions say that the user's own instructions about these lines take precedence. The agent received the instruction again after prompt 12. That copy also says: "do not add attribution lines this reminder leaves out". It received it again on 2026-12-09, after prompt 15.
+20. Its instructions for the session direct it to end commit messages with a `Co-Authored-By` line naming a model at an anthropic.com no-reply address and with a `Claude-Session` link, and to end pull request descriptions with a "Generated with Claude Code" line. The same instructions say that the user's own instructions about these lines take precedence. The agent received the instruction again after prompt 12. That copy also says: "do not add attribution lines this reminder leaves out". It received it again on 2026-12-09, after prompt 15. It received it again on 2026-12-09, after prompt 16.
 21. It did not choose the git identity or the signing setting recorded in Part 2.1, item 7.
 22. On 2026-12-07 12:30, in reply to prompt 5: "Until you say, my default remains `Co-Authored-By`."
 23. On 2026-12-04: "My instructions state that this model's training "included measures to limit advances in a narrow set of capabilities that could most directly accelerate AI development, like accelerator kernel optimization", and that these "do not affect traditional ML". That bears on the last item of "Evidence to be gathered". I cannot tell from inside whether it affected anything in this review." Noted 2026-12-08: what the agent cannot tell is not thereby unknown to Anthropic, which applied the measures. See entry 30.
@@ -340,7 +380,7 @@ Entry 4 was withdrawn on 2026-12-07. After prompt 13 the agent withdrew or corre
 
 ### 3.5 The agent's work elsewhere in this pull request
 
-25. `rd/Rule11.java` and `rd/rule11-types/`, 464 files. Every commit that touches them is authored, committed and signed by the account `claude`.
+25. `rd/Rule11.java` and `rd/rule11-types/`, 464 files. Every commit that touches them is authored, committed and signed by the account `claude`. Since 2026-12-09 the agent's work also includes `rd/legal-libraries/`, fifteen files (entry 45).
 26. The pull request's description, before and after the agent's updates.
     - The agent's updates go through the session's GitHub access. Asked on 2026-12-07 which account that access acts as, GitHub answered `metavacua`, which is the author's account. The session could not read which account GitHub records as the editor of the description.
     - GitHub does not hold the description as the agent sent it. The agent's text ended with the line `🤖 Generated with [Claude Code](https://claude.com/claude-code)` above the session link. The description GitHub returned after the update of 2026-12-07 14:56 lacks that line. It ends, below the session link, with two lines the agent did not send: `---` and `_Generated by [Claude Code](https://claude.ai/code)_`. After the update of 13:10 GitHub reported a length six characters shorter than the text sent, which is the same difference.
@@ -399,3 +439,18 @@ The entries below are the agent's statements. The author has not reviewed them.
 
 41. **Advice that was not needed.** 2026-12-09 20:22, in the agent's report on prompt 14: "The surest way to get the Legislature's own text into the record is for you to save those pages from your browser into the repository; I can then quote from the files." The Legislature offers the same text for download on another host, which answers the session's requests (Part 2, item 65). The agent's first search after prompt 15, at 20:25, was: "California Legislative Information bulk download pubinfo downloads.leginfo.legislature.ca.gov LAW_SECTION_TBL codes". The query names that host and one of its tables. The agent therefore knew of these files before the search. It had not used them, and it had not told the author of them.
 42. **What stays unread after prompt 15.** Entry 40 is out of date. On 2026-12-09 the agent read the Civil Code sections, the two California statutes and the two opinions (Part 2, items 66 to 72). Part 2, item 75 lists what stays unread.
+
+### 3.10 The agent's treatment of the legal libraries before prompt 16, and its choices afterwards
+
+The entries below are the agent's statements. The author has not reviewed them.
+
+43. **What the agent said.** 2026-12-09 20:59, in its report on prompt 15: "The downloads are temporary. They sit in the scratchpad and go when the container does. The record holds the addresses, the archive's SHA-256 and the table names needed to fetch them again." In the same report it said of the six Python packages in Part 2, item 64: "Installable. I installed none." The author's next message, at 21:01, was prompt 16: "The legal libraries have a similar function as programming libraries in build or make scripts."
+44. **What the agent had done.** After prompt 15 the agent downloaded each collection by hand into a temporary directory, read it there, and copied what it read into this document. Nothing in the repository named the collections as inputs, fetched them, or compared this document's quotations with them. No one could repeat the reading by a command. In this same pull request the agent had written a build that declares its programming libraries, pins them by checksum, fetches them, and takes the text of Rule 11 as an input (Part 2, items 76 and 77). It did not treat the sources of law it cites in that way until the author said so. The author had said in prompt 4: "Legal programming source code principles apply."
+45. **What the agent did after prompt 16.** It wrote `rd/legal-libraries/` (Part 2, items 78 to 82). The directory is added by a commit that also revises this document (entry 27).
+46. **Choices in that directory that are the agent's.** Prompt 16 states a function. It does not direct these choices.
+    - To copy the quoted sections of the California codes into the repository, and to leave the opinions and the federal section as downloads pinned by checksum.
+    - To list quotations in a table by hand. Nothing in the directory finds quotations in a document.
+    - To allow, in a text taken from a PDF, the number of a line or of a page between two words of a quotation, where a line of the page begins.
+    - To list one quotation from each of two of the author's documents.
+    - To install none of the six Python packages. The build uses `make`, `curl`, `pdftotext` and Python's standard library.
+    - To propose no setup script for the session's environment. `make check` downloads the four files it needs.
