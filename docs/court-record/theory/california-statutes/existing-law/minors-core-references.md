@@ -1,0 +1,85 @@
+# Minors: core references
+
+This file indexes the primary sources on minors gathered for this repository. It was split off from PR 9, which annotates IWC Order 15-2001 (household occupations). That order starts from a workplace that is also the primary residence. This collection starts from the minor, the start of a family structure and a social structure. Those structures meet the law of work, custody, care, contracts and crime in legal, illegal and criminal ways.
+
+Every quotation below is from a file in this folder or in `../../federal-statutes/existing-law/sources/`, and each was checked by a script against the saved files on 2026-12-26. Anything that is not a quotation of a source is either a pointer to where a source says something or an argument, and is labeled as one.
+
+## The files
+
+| File | What it is |
+|---|---|
+| [`ca-codes-on-minors.akn.xml`](ca-codes-on-minors.akn.xml) | 208 sections of ten California codes, in Akoma Ntoso 3.0, validated against the OASIS schema |
+| [`sources/ca-codes-pubinfo-2027/`](sources/ca-codes-pubinfo-2027/) | The same sections exactly as the Legislature's archive `pubinfo_2027.zip` holds them, with `lock.tsv` (SHA-256, version id, history line) and `SOURCE.txt` |
+| [`sources/minors-agency-documents/`](sources/minors-agency-documents/) | Official documents of California agencies, as posted, with their text and `SOURCE.txt` |
+| [`../../federal-statutes/existing-law/sources/cfr-29-570/`](../../federal-statutes/existing-law/sources/cfr-29-570/) | 29 C.F.R. part 570, the federal child labor regulations, July 1, 2025 revision, from govinfo |
+
+The agency documents are:
+
+- Department of Industrial Relations, Division of Labor Standards Enforcement, *California Child Labor Laws* (2013), `ChildLaborLawPamphlet.pdf`. Its section 13 holds the department's summary charts.
+- Employment Development Department, DE 231FAM, *Family Employment*, `de231fam.pdf`.
+- Judicial Council of California, form GC-248, *Duties of Guardian*, `gc248.pdf`.
+- Department of Justice, form BCIA 8572, *Suspected Child Abuse Report*, `ss_8572.pdf`.
+
+## Work
+
+- Labor Code §§ 1285–1312 and 1390–1399, the two ranges to which IWC Order 15-2001 (PR 9) refers for additional restrictions on the employment of minors. Sections 1292–1294.1 bar minors under 16 from listed machines and occupations; § 1294.5 concerns minors 16 and 17 years of age in gas service stations.
+- The federal rules on power equipment: 29 C.F.R. § 570.33 lists among the occupations prohibited to minors 14 and 15 years of age those involving “any power-driven machinery, including but not limited to lawn mowers, golf carts, all-terrain vehicles, trimmers, cutters, weed-eaters, edgers”. Section 570.34 allows them “the maintenance of grounds, but not including the use of power-driven mowers, cutters, trimmers, edgers, or similar equipment.”
+- Contractor licensing: Business and Professions Code §§ 7026–7031 and 7048.
+- Family employment and unemployment insurance: Unemployment Insurance Code § 631 and EDD's DE 231FAM. DE 231FAM states that § 631 “does not apply if the employing entity is a corporation” and that “this exclusion does not apply if the employing entity is a limited liability company.”
+
+## Contracts and property of minors
+
+- Family Code §§ 6500–6502 (who is a minor), 6700–6753 (contracts, including § 6710 on disaffirmance and §§ 6750–6753 on court-approved contracts for artistic, creative and sports services), 7000–7002 and 7050 (emancipation).
+- Probate Code §§ 3900–3925, the California Uniform Transfers to Minors Act.
+
+## Parents, guardians, conservators and caregivers
+
+- Family Code § 3900 (“an equal responsibility to support their child”), §§ 7500–7507 (§ 7500: parents “are equally entitled to the services and earnings of the child”), § 6550 (the caregiver's authorization affidavit).
+- Probate Code § 1500 (a parent's nomination of a guardian), § 1801 (conservators of the person and of the estate), § 2351. Under § 2351, “the guardian or conservator, but not a limited conservator, has the care, custody, and control of, and has charge of the education of, the ward or conservatee.”
+- Welfare and Institutions Code § 5350 (conservators for a person who is “gravely disabled or impaired by chronic alcoholism”) and § 4512 (developmental disability).
+- Judicial Council form GC-248.
+
+## Supervision, neglect and endangerment
+
+- Penal Code § 11165.2(b): “‘General neglect’ means the negligent failure of a person having the care or custody of a child to provide adequate food, clothing, shelter, medical care, or supervision where no physical injury to the child has occurred but the child is at substantial risk of suffering serious physical harm or illness.” Under § 11169(a), cases of general neglect are not among those reported to the Department of Justice.
+- Welfare and Institutions Code § 300(b)(1): jurisdiction of the juvenile court where a child is at substantial risk of serious physical harm from “the failure or inability of the child’s parent or guardian to adequately supervise or protect the child,” or “the willful or negligent failure of the child’s parent or guardian to adequately supervise or protect the child from the conduct of the custodian with whom the child has been left.”
+- Welfare and Institutions Code § 305(a): a peace officer may take a minor into temporary custody where “the fact that the child is left unattended poses an immediate threat to the child’s health or safety.”
+- Penal Code §§ 270 and 273a.
+- Vehicle Code § 15620: a child “6 years of age or younger” left in a motor vehicle without “the supervision of a person who is 12 years of age or older,” where there is significant risk or the engine is running or the keys are in the ignition.
+- In licensed day care the law names supervision by another minor. Health and Safety Code § 1596.99 counts as absence of supervision “a child left unattended, and supervision of a child by a person under 18 years of age.” Section 1597.58 counts “a child left alone with a person under 18 years of age.”
+
+## Capacity: who can take responsibility for a child
+
+The sources tie contracting, custody and supervision to adult capacity:
+
+- Family Code § 6500: “A minor is an individual who is under 18 years of age.”
+- Family Code § 6701: “A minor cannot do any of the following,” of which the first is to “Give a delegation of power.” The same section also bars a minor from contracts on real property and on personal property not in the minor's possession or control. Section 6710 lets a minor disaffirm most other contracts.
+- Family Code § 6550(a): the caregiver's authorization affidavit authorizes “a caregiver 18 years of age or older.”
+- Health and Safety Code § 1596.792(e)(2): in the parent cooperatives exempt from licensing, “Any person caring for children shall be a parent, legal guardian, stepparent, grandparent, aunt, uncle, or adult sibling of at least one of the children in the cooperative.”
+- Health and Safety Code §§ 1596.99 and 1597.58, above: in licensed day care, supervision by a person under 18 is counted as absence of supervision.
+
+## Who takes custody of minors and cares for them
+
+- Courts, police and probation: Welfare and Institutions Code §§ 300, 305, 319, 625, 736.5, 850, 880, 1000.
+- Licensed care, Health and Safety Code § 1502: its subdivision (a) defines the kinds of community care facility, among them the foster family agency, foster family home, small family home, group home, short-term residential therapeutic program, community treatment facility, full-service adoption agency (also Family Code § 8521), crisis nursery, private alternative boarding school and private alternative outdoor program.
+- Day care: Health and Safety Code §§ 1596.750, 1596.76 and 1596.78, and the exemptions from licensing in § 1596.792. Those exemptions include “any cooperative arrangement between parents for the care of their children when no payment is involved,” on conditions that include “No more than 12 children are receiving care in the same place at the same time.” TrustLine, the registry for in-home caregivers: §§ 1596.60–1596.68.
+- Health and disability care: Health and Safety Code §§ 1250 and 1760.2; Welfare and Institutions Code §§ 4440 and 4620.
+- Schools and camps: Education Code §§ 44807, 48200, 56034, 59002; Health and Safety Code § 18897.
+- Mandated reporters: Penal Code § 11165.7(a) lists who must report child abuse. Its list includes “an adult person whose duties require direct contact with and supervision of minors in the performance of the minors’ duties in the workplace of a business.” DOJ form BCIA 8572 is the report form.
+
+## Arguments, labeled as such
+
+These are the user's arguments from the review of PR 9. The sources above are the record they rest on; the sources do not state them.
+
+- **Argument:** yard and construction work at a private residence with power tools and little oversight is hazardous work governed by occupational safety law and contractor licensing, not by generic labor conditions.
+- **Argument:** babysitting, especially minors watching minors, carries duties of the responsible adults that they cannot discharge or disclaim, whatever the arrangement is called.
+- **Argument:** an infant cannot babysit themselves or another infant. Licensing for a profession rests on conditions of capacity. Where a person lacks them because of age or condition, no valid labor condition, adequate supervision, or legal assumption of responsibility, obligations and duties can attach to that person.
+- **Argument:** much child abuse and social violence is normalized, and employment can make routine both the offenses and a compensation that would otherwise be the fines for them: classes of servitude.
+- **Argument:** organizing children's labor in a private residence implicates custodial accounts under the Uniform Transfers to Minors Act, trusts and cooperative organization, because of the impossibilities of employment, ownership, contracting and consent for minors.
+
+## Not yet here
+
+- Akoma Ntoso markup of the agency documents and of 29 C.F.R. part 570.
+- CDSS's Title 22 regulations for child care centers and family child care homes, and its child welfare regulations (Manual of Policies and Procedures, Division 31), once located on `cdss.ca.gov`.
+- Judicial Council emancipation and conservatorship forms, CALCRIM 821 and 823, the Department of Education's work permit forms, and the Secretary of State's forms for cooperatives and limited liability companies.
+- The Corporations Code on cooperative corporations.
