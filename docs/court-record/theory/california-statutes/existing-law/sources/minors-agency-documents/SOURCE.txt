@@ -16,9 +16,14 @@ de231ee.pdf: Employment Development Department, DE 231EE Rev. 9 (9-19), Exempt E
 de231l.pdf: Employment Development Department, DE 231L Rev. 35 (1-26), Household Employment, from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231l.pdf
 de231k.pdf: Employment Development Department, DE 231K Rev. 10 (12-24), Casual Labor, from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231k.pdf
 de231m.pdf: Employment Development Department, DE 231M Rev. 31 (1-26), Residential Care Facilities, from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231m.pdf
+de147.pdf: Judicial Council of California, form DE-147 [Rev. January 1, 2002], Duties and Liabilities of Personal Representative (Probate), from https://www.courts.ca.gov/documents/de147.pdf
+de165.pdf: Judicial Council of California, form DE-165 [Rev. January 1, 1998], Notice of Proposed Action, Objection—Consent (Probate), from https://www.courts.ca.gov/documents/de165.pdf
+gc348.pdf: Judicial Council of California, form GC-348 [Rev. January 1, 2011], Duties of Conservator and Acknowledgment of Receipt of Handbook for Conservators, from https://www.courts.ca.gov/documents/gc348.pdf
 Each .txt is the output of: pdftotext -layout NAME.pdf NAME.txt (Poppler pdftotext 24.02.0).
 bb82d80b18becdda6ad7b63c147a5106022eeaeeac175254c1fe3bdddbb0093f  ChildLaborLawPamphlet.pdf
 95495e0b4b6f216490736dfc6867ef29b293148c92e00f348cd18eb1991892ba  cdss-rfa-written-directives-v8.pdf
+4b8e4707f2cd2e0ff4d4d11891e6468dfc061e9f4cbb8408507a2c49ba848762  de147.pdf
+2265dfee4a05ac5966281f0424cdf30f7f9f107e678c042f6e7822be3abb89ba  de165.pdf
 f7e104218bca76bbba0a7d26dbbe5e175ca9dde6ac7e118ede5f6139e32fb758  de231ee.pdf
 a72714f3b8536438eae6829a72601b3dfe71d59766fd805f452d1deef9627016  de231fam.pdf
 57b87ad44a189260b0615bb9a3907aa77bb3710e5b5f29b3aca6a2635a0f7265  de231k.pdf
@@ -28,6 +33,7 @@ a72714f3b8536438eae6829a72601b3dfe71d59766fd805f452d1deef9627016  de231fam.pdf
 97f77a0c22b907bab5d761a2153c431dab6e45851808a6dd864662ac492a2467  de8829.pdf
 92c4ad9a9968f2f9f6347fd1aa27719bd7b9242896cf5ea7abc48dbeb83cf62d  ffhman3.pdf
 383f13b536e5db5e1def9f466ee1dfa879eed14a7da68c1478e2a908036dd266  gc248.pdf
+49290f9dfabb9a75c108fe9dd42504dbffdaa0fef25c6dae6e2ed5d0d612b3f2  gc348.pdf
 862a3080e939b4dd90d6758f93ae7d2eec7bcbcb9b762686ac6348862197a65e  lacdcfs-rpps-att3.pdf
 f3d6de46410823f17fb75eb9a3122ffd692f9c6b3e7f0b781f1a0ab6c10cbb10  ocssa-D0408-substitute-supervision.pdf
 c7e54527ac61e2f3f028665081bddd4f0b298c39f922496b43cb0d8a778762ba  soc156.pdf
@@ -36,6 +42,8 @@ c7e54527ac61e2f3f028665081bddd4f0b298c39f922496b43cb0d8a778762ba  soc156.pdf
 ca12a6eb16ac19906bf17eddf9c06374f5c3be9725f8e5d3099fa7ac82f97bd7  cdss-home-alone.html
 c0cc117e927cb0b42c34bc0eb2d75c3186fe3220c772dfa7ccb62548e2128aea  ChildLaborLawPamphlet.txt
 b20497d92272981cfa71af3fa98d47b197a41306e5df5cbbc5d451b6013b5932  cdss-rfa-written-directives-v8.txt
+0d912438ba2aefff2a8b76c56fe5b9a3b9026d82e910dd41d9066ffb2748128e  de147.txt
+2978707b5fe0bd9c7bc739c70960426e1cdb3ea949959fd5b4167b37db97db08  de165.txt
 f07781a79d427d34c1f499bcd1bb7e476669298f0a384a7c948fd72151a84213  de231ee.txt
 2656d7bbd2cfe045aa53e706177b6863a6caa01663cc9ae266b0ae175546747c  de231fam.txt
 9c07a3b2d42a53952a2bac3fec546f8e0365bfc8c3d3b741b5515ae193eebb22  de231k.txt
@@ -45,6 +53,7 @@ e1982c03cea243acb3e73dc71e92bc4d42a60de74496fcdcce405bfd99eca44d  de231l.txt
 4ca13eec04807e60375cdc3e565f80e0aa22d86ba5b56a30e944477e55b5871f  de8829.txt
 2acd814c25b70acbf74093fd70be08db76ac102f687897d890959715228e4aef  ffhman3.txt
 476dc77fdae1a178ca1ecb4c30d85349e8380d7e95564a44e9e85bd2b095ade5  gc248.txt
+346d9bbcb721ed2a32d178f1a082e59de34d3c31bffc5ee32c93edaa372700f7  gc348.txt
 1e1c468a98b904ec5ff5019bef91e7d893846e3129fa654ae3312596c11984d1  lacdcfs-rpps-att3.txt
 01e2c509422d7bdd523ed644aaa72ba26403bb17d4521eede7f62af2fd022ef0  ocssa-D0408-substitute-supervision.txt
 5737f5478bdc343d552a2122ca41c44727b85d04ff594ffe8ddf80ec94ff72dc  soc156.txt
