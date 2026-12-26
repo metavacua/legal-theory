@@ -8,7 +8,7 @@ Every quotation below is from a file in this folder or in `../../federal-statute
 
 | File | What it is |
 |---|---|
-| [`ca-codes-on-minors.akn.xml`](ca-codes-on-minors.akn.xml) | 208 sections of ten California codes, in Akoma Ntoso 3.0, validated against the OASIS schema |
+| [`ca-codes-on-minors.akn.xml`](ca-codes-on-minors.akn.xml) | 209 sections of ten California codes, in Akoma Ntoso 3.0, validated against the OASIS schema |
 | [`sources/ca-codes-pubinfo-2027/`](sources/ca-codes-pubinfo-2027/) | The same sections exactly as the Legislature's archive `pubinfo_2027.zip` holds them, with `lock.tsv` (SHA-256, version id, history line) and `SOURCE.txt` |
 | [`sources/minors-agency-documents/`](sources/minors-agency-documents/) | Official documents of California agencies, as posted, with their text and `SOURCE.txt` |
 | [`../../federal-statutes/existing-law/sources/cfr-29-570/`](../../federal-statutes/existing-law/sources/cfr-29-570/) | 29 C.F.R. part 570, the federal child labor regulations, July 1, 2025 revision, from govinfo |
@@ -19,6 +19,12 @@ The agency documents are:
 - Employment Development Department, DE 231FAM, *Family Employment*, `de231fam.pdf`.
 - Judicial Council of California, form GC-248, *Duties of Guardian*, `gc248.pdf`.
 - Department of Justice, form BCIA 8572, *Suspected Child Abuse Report*, `ss_8572.pdf`.
+- Department of Social Services, *Home Alone?*, a page of its parent resources on child care, `cdss-home-alone.html`.
+- Department of Social Services, *Resource Family Approval Program Written Directives*, Version 8, effective November 1, 2022, `cdss-rfa-written-directives-v8.pdf`.
+- Department of Social Services, Title 22 regulations for foster family homes, from § 89286, `ffhman3.pdf`.
+- Department of Social Services, forms SOC 156 (1/26), *Agency – Foster Parents Agreement*, and SOC 818 (12/10), *Caregiver Declaration and Agreement*, `soc156.pdf` and `soc818.pdf`.
+- Department of Social Services, *Reasonable & Prudent Parent Standard: Frequently Asked Questions*, as posted by the Los Angeles County Department of Children and Family Services, `lacdcfs-rpps-att3.pdf`.
+- Orange County Social Services Agency, CFS Operations Manual D-0408, *Substitute Supervision*, `ocssa-D0408-substitute-supervision.pdf`.
 
 ## Work
 
@@ -58,6 +64,16 @@ The sources tie contracting, custody and supervision to adult capacity:
 - Health and Safety Code § 1596.792(e)(2): in the parent cooperatives exempt from licensing, “Any person caring for children shall be a parent, legal guardian, stepparent, grandparent, aunt, uncle, or adult sibling of at least one of the children in the cooperative.”
 - Health and Safety Code §§ 1596.99 and 1597.58, above: in licensed day care, supervision by a person under 18 is counted as absence of supervision.
 
+## Children left alone and children caring for children
+
+The agencies that place children in homes write down what is common knowledge: whether a child can be left alone, or left with another child, depends on the age, maturity and abilities of each child, and the adult responsible decides and answers for it.
+
+- The Department of Social Services' page for parents, *Home Alone?*, puts the question at a child grown from infancy to middle school: “before you know it, your infant has grown up and is in middle school.” Its checklist asks: “Would she be at home with an older brother or sister? Do siblings get along? Would the older sibling resent caring for the younger one?”
+- The Department's Written Directives for resource families: a family “may leave a child over age 10 in the home without adult supervision but may not leave a child unsupervised overnight.” On babysitters: “An occasional short-term babysitter may be under 18 years of age, but shall have the maturity, experience, and ability necessary to provide adequate care and supervision to a child,” and “A child or nonminor dependent shall not be required to babysit.”
+- The Title 22 regulations for foster family homes, § 89378, say the same of babysitters, and add: “Under no circumstances shall a “child” be required to babysit.”
+- The Department's answers on the reasonable and prudent parent standard, Welfare and Institutions Code § 362.04, describe it as “careful and sensible parental decisions that maintains the foster child’s health, safety, and best interest.”
+- Orange County's manual for its child welfare staff: “the minimum age for leaving a child home alone will be 12 years of age.” It notes that this supersedes the Written Directives' age of 10 and the 15 years of the SOC 156 agreement then in use. It also says that “ongoing or regular use of a foster child or NMD as a babysitter (i.e., employment opportunity) requires specific inclusion in the child’s Case Plan.”
+
 ## Who takes custody of minors and cares for them
 
 - Courts, police and probation: Welfare and Institutions Code §§ 300, 305, 319, 625, 736.5, 850, 880, 1000.
@@ -73,7 +89,6 @@ These are the user's arguments from the review of PR 9. The sources above are th
 
 - **Argument:** yard and construction work at a private residence with power tools and little oversight is hazardous work governed by occupational safety law and contractor licensing, not by generic labor conditions.
 - **Argument:** babysitting, especially minors watching minors, carries duties of the responsible adults that they cannot discharge or disclaim, whatever the arrangement is called.
-- **Argument:** an infant cannot babysit themselves or another infant. Licensing for a profession rests on conditions of capacity. Where a person lacks them because of age or condition, no valid labor condition, adequate supervision, or legal assumption of responsibility, obligations and duties can attach to that person.
 - **Argument:** much child abuse and social violence is normalized, and employment can make routine both the offenses and a compensation that would otherwise be the fines for them: classes of servitude.
 - **Argument:** organizing children's labor in a private residence implicates custodial accounts under the Uniform Transfers to Minors Act, trusts and cooperative organization, because of the impossibilities of employment, ownership, contracting and consent for minors.
 
