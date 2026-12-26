@@ -1,14 +1,34 @@
-Official documents of California state agencies on minors, as posted. Downloaded 2026-12-26.
+Official documents of California state and county agencies on minors, as posted. Downloaded 2026-12-26.
 ChildLaborLawPamphlet.pdf: Department of Industrial Relations, Division of Labor Standards Enforcement, California Child Labor Laws (2013), from https://www.dir.ca.gov/dlse/ChildLaborLawPamphlet.pdf
 de231fam.pdf: Employment Development Department, DE 231FAM Rev. 6 (4-16), Family Employment, from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231fam.pdf
 gc248.pdf: Judicial Council of California, form GC-248 [New January 1, 2001], Duties of Guardian (Probate), from https://www.courts.ca.gov/documents/gc248.pdf
 ss_8572.pdf: Department of Justice, BCIA 8572 (Rev. 04/2017), Suspected Child Abuse Report, from https://oag.ca.gov/sites/all/files/agweb/pdfs/childabuse/ss_8572.pdf
+cdss-home-alone.html: Department of Social Services, Child Care and Development, Parent Resources, "Home Alone?", from https://www.cdss.ca.gov/inforesources/child-care-and-development/parent-resources/home-alone
+cdss-rfa-written-directives-v8.pdf: Department of Social Services, Resource Family Approval Program Written Directives, Version 8, effective 11/01/2022, from https://cdss.ca.gov/Portals/9/RFA/Written%20Directives%20V8.pdf?ver=2022-11-02-102947-957
+ffhman3.pdf: Department of Social Services, Manual of Policies and Procedures, Community Care Licensing, Title 22, Division 6, Chapter 9.5, Foster Family Homes, from Section 89286 (Manual Letter CCL-10-06 and others), from https://cdss.ca.gov/Portals/9/Regs/ffhman3.pdf?ver=2017-09-29-101818-073
+soc156.pdf: Department of Social Services, SOC 156 (1/26), Agency - Foster Parents Agreement, from https://cdss.ca.gov/Portals/9/Additional-Resources/Forms-and-Brochures/2020/Q-T/SOC156.pdf?ver=2021-12-09-091406-737
+soc818.pdf: Department of Social Services, SOC 818 (12/10), Caregiver Declaration and Agreement, from https://www.cdss.ca.gov/cdssweb/entres/forms/English/SOC818.PDF
+lacdcfs-rpps-att3.pdf: California Department of Social Services, Reasonable & Prudent Parent Standard, Frequently Asked Questions, as posted by the Los Angeles County Department of Children and Family Services, from https://policy.dcfs.lacounty.gov/wwwroot/elfinder/files/Attachments/010057005_att3.pdf
+ocssa-D0408-substitute-supervision.pdf: Orange County Social Services Agency, CFS Operations Manual, D-0408, Substitute Supervision (current revision June 20, 2019), from https://ssa.ocgov.com/sites/ssa/files/2025-09/D0408_Substitute_Supervision.pdf
 Each .txt is the output of: pdftotext -layout NAME.pdf NAME.txt (Poppler pdftotext 24.02.0).
 bb82d80b18becdda6ad7b63c147a5106022eeaeeac175254c1fe3bdddbb0093f  ChildLaborLawPamphlet.pdf
+95495e0b4b6f216490736dfc6867ef29b293148c92e00f348cd18eb1991892ba  cdss-rfa-written-directives-v8.pdf
 a72714f3b8536438eae6829a72601b3dfe71d59766fd805f452d1deef9627016  de231fam.pdf
+92c4ad9a9968f2f9f6347fd1aa27719bd7b9242896cf5ea7abc48dbeb83cf62d  ffhman3.pdf
 383f13b536e5db5e1def9f466ee1dfa879eed14a7da68c1478e2a908036dd266  gc248.pdf
+862a3080e939b4dd90d6758f93ae7d2eec7bcbcb9b762686ac6348862197a65e  lacdcfs-rpps-att3.pdf
+f3d6de46410823f17fb75eb9a3122ffd692f9c6b3e7f0b781f1a0ab6c10cbb10  ocssa-D0408-substitute-supervision.pdf
+c7e54527ac61e2f3f028665081bddd4f0b298c39f922496b43cb0d8a778762ba  soc156.pdf
+7da872c1f6b71618fe71560998ad7f18b7337e26623ce5437b86bd8d5797e7ac  soc818.pdf
 92c373d479d5584763b575f8bdae3a08dfe7af54b6c0f0afc729aee41767c563  ss_8572.pdf
+ca12a6eb16ac19906bf17eddf9c06374f5c3be9725f8e5d3099fa7ac82f97bd7  cdss-home-alone.html
 c0cc117e927cb0b42c34bc0eb2d75c3186fe3220c772dfa7ccb62548e2128aea  ChildLaborLawPamphlet.txt
+b20497d92272981cfa71af3fa98d47b197a41306e5df5cbbc5d451b6013b5932  cdss-rfa-written-directives-v8.txt
 2656d7bbd2cfe045aa53e706177b6863a6caa01663cc9ae266b0ae175546747c  de231fam.txt
+2acd814c25b70acbf74093fd70be08db76ac102f687897d890959715228e4aef  ffhman3.txt
 476dc77fdae1a178ca1ecb4c30d85349e8380d7e95564a44e9e85bd2b095ade5  gc248.txt
+1e1c468a98b904ec5ff5019bef91e7d893846e3129fa654ae3312596c11984d1  lacdcfs-rpps-att3.txt
+01e2c509422d7bdd523ed644aaa72ba26403bb17d4521eede7f62af2fd022ef0  ocssa-D0408-substitute-supervision.txt
+5737f5478bdc343d552a2122ca41c44727b85d04ff594ffe8ddf80ec94ff72dc  soc156.txt
+7168d1ad23de94a56672a70d892250df2d61344faa0ede9fde500b0edd3ccfef  soc818.txt
 3b0cf0524397e6b3aeb69cd12cfc57e7c24f18faa2bfd5a272c314eb57c220c2  ss_8572.txt
