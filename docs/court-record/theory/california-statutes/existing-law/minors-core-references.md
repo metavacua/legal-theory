@@ -1,8 +1,8 @@
 # Minors: core references
 
-This file indexes the primary sources on minors gathered for this repository. It was split off from PR 9, which annotates IWC Order 15-2001 (household occupations). That order starts from a workplace that is also the primary residence. This collection starts from the minor, the start of a family structure and a social structure. Those structures meet the law of work, custody, care, contracts and crime in legal, illegal and criminal ways.
+This file indexes primary sources on minors. IWC Order 15-2001 (household occupations) starts from a workplace that is also the primary residence. This collection starts from the minor, the start of a family structure and a social structure. Those structures meet the law of work, custody, care, contracts and crime in legal, illegal and criminal ways.
 
-Every quotation below is from a file in this folder or in `../../federal-statutes/existing-law/sources/`, and each was checked by a script against the saved files on 2026-12-26. Anything that is not a quotation of a source is either a pointer to where a source says something or an argument, and is labeled as one.
+Every quotation below is from a file in this folder or in `../../federal-statutes/existing-law/sources/`, where it can be checked. Anything that is not a quotation of a source is either a pointer to where a source says something or an argument, and is labeled as one.
 
 ## The files
 
@@ -16,7 +16,7 @@ Every quotation below is from a file in this folder or in `../../federal-statute
 The agency documents are:
 
 - Department of Industrial Relations, Division of Labor Standards Enforcement, *California Child Labor Laws* (2013), `ChildLaborLawPamphlet.pdf`. Its section 13 holds the department's summary charts.
-- Employment Development Department guides for employers: DE 8829, *Household Employer's Guide*; DE 44, *California Employer's Guide*; and the information sheets DE 231FAM, *Family Employment*; DE 231EE, *Exempt Employment*; DE 231L, *Household Employment*; DE 231K, *Casual Labor*; and DE 231M, *Residential Care Facilities*. DE 38, *Employment Determination Guide*, and DE 231, *Employment*, are left to PR 9.
+- Employment Development Department guides for employers: DE 8829, *Household Employer's Guide*; DE 44, *California Employer's Guide*; and the information sheets DE 231FAM, *Family Employment*; DE 231EE, *Exempt Employment*; DE 231L, *Household Employment*; DE 231K, *Casual Labor*; and DE 231M, *Residential Care Facilities*.
 - Judicial Council of California, form GC-248, *Duties of Guardian*, `gc248.pdf`.
 - Department of Justice, form BCIA 8572, *Suspected Child Abuse Report*, `ss_8572.pdf`.
 - Department of Social Services, *Home Alone?*, a page of its parent resources on child care, `cdss-home-alone.html`.
@@ -28,7 +28,7 @@ The agency documents are:
 
 ## Work
 
-- Labor Code §§ 1285–1312 and 1390–1399, the two ranges to which IWC Order 15-2001 (PR 9) refers for additional restrictions on the employment of minors. Sections 1292–1294.1 bar minors under 16 from listed machines and occupations; § 1294.5 concerns minors 16 and 17 years of age in gas service stations.
+- Labor Code §§ 1285–1312 and 1390–1399, the two ranges to which IWC Order 15-2001 refers for additional restrictions on the employment of minors. Sections 1292–1294.1 bar minors under 16 from listed machines and occupations; § 1294.5 concerns minors 16 and 17 years of age in gas service stations.
 - The federal rules on power equipment: 29 C.F.R. § 570.33 lists among the occupations prohibited to minors 14 and 15 years of age those involving “any power-driven machinery, including but not limited to lawn mowers, golf carts, all-terrain vehicles, trimmers, cutters, weed-eaters, edgers”. Section 570.34 allows them “the maintenance of grounds, but not including the use of power-driven mowers, cutters, trimmers, edgers, or similar equipment.”
 - Contractor licensing: Business and Professions Code §§ 7026–7031 and 7048.
 - Family employment and unemployment insurance: Unemployment Insurance Code § 631 and EDD's DE 231FAM. DE 231FAM states that § 631 “does not apply if the employing entity is a corporation” and that “this exclusion does not apply if the employing entity is a limited liability company.”
@@ -94,16 +94,9 @@ The agencies that place children in homes write down what is common knowledge: w
 
 ## Arguments, labeled as such
 
-These are the user's arguments from the review of PR 9. The sources above are the record they rest on; the sources do not state them.
+The following are arguments. The sources above are the record they rest on; the sources do not state them.
 
 - **Argument:** yard and construction work at a private residence with power tools and little oversight is hazardous work governed by occupational safety law and contractor licensing, not by generic labor conditions.
 - **Argument:** babysitting, especially minors watching minors, carries duties of the responsible adults that they cannot discharge or disclaim, whatever the arrangement is called.
 - **Argument:** much child abuse and social violence is normalized, and employment can make routine both the offenses and a compensation that would otherwise be the fines for them: classes of servitude.
 - **Argument:** organizing children's labor in a private residence implicates custodial accounts under the Uniform Transfers to Minors Act, trusts and cooperative organization, because of the impossibilities of employment, ownership, contracting and consent for minors.
-
-## Not yet here
-
-- Akoma Ntoso markup of the agency documents and of 29 C.F.R. part 570.
-- CDSS's Title 22 regulations for child care centers and family child care homes, and its child welfare regulations (Manual of Policies and Procedures, Division 31), once located on `cdss.ca.gov`.
-- Judicial Council emancipation and conservatorship forms, CALCRIM 821 and 823, the Department of Education's work permit forms, and the Secretary of State's forms for cooperatives and limited liability companies.
-- The Corporations Code on cooperative corporations.
