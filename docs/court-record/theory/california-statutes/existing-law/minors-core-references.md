@@ -8,7 +8,7 @@ Every quotation below is from a file in this folder or in `../../federal-statute
 
 | File | What it is |
 |---|---|
-| [`ca-codes-on-minors.akn.xml`](ca-codes-on-minors.akn.xml) | 209 sections of ten California codes, in Akoma Ntoso 3.0, validated against the OASIS schema |
+| [`ca-codes-on-minors.akn.xml`](ca-codes-on-minors.akn.xml) | 284 sections of ten California codes, in Akoma Ntoso 3.0, validated against the OASIS schema |
 | [`sources/ca-codes-pubinfo-2027/`](sources/ca-codes-pubinfo-2027/) | The same sections exactly as the Legislature's archive `pubinfo_2027.zip` holds them, with `lock.tsv` (SHA-256, version id, history line) and `SOURCE.txt` |
 | [`sources/minors-agency-documents/`](sources/minors-agency-documents/) | Official documents of California agencies, as posted, with their text and `SOURCE.txt` |
 | [`../../federal-statutes/existing-law/sources/cfr-29-570/`](../../federal-statutes/existing-law/sources/cfr-29-570/) | 29 C.F.R. part 570, the federal child labor regulations, July 1, 2025 revision, from govinfo |
@@ -17,7 +17,7 @@ The agency documents are:
 
 - Department of Industrial Relations, Division of Labor Standards Enforcement, *California Child Labor Laws* (2013), `ChildLaborLawPamphlet.pdf`. Its section 13 holds the department's summary charts.
 - Employment Development Department guides for employers: DE 8829, *Household Employer's Guide*; DE 44, *California Employer's Guide*; and the information sheets DE 231FAM, *Family Employment*; DE 231EE, *Exempt Employment*; DE 231L, *Household Employment*; DE 231K, *Casual Labor*; and DE 231M, *Residential Care Facilities*.
-- Judicial Council of California, form GC-248, *Duties of Guardian*, `gc248.pdf`.
+- Judicial Council of California, forms GC-248, *Duties of Guardian*; GC-348, *Duties of Conservator*; DE-147, *Duties and Liabilities of Personal Representative*; and DE-165, *Notice of Proposed Action*, `gc248.pdf`, `gc348.pdf`, `de147.pdf` and `de165.pdf`.
 - Department of Justice, form BCIA 8572, *Suspected Child Abuse Report*, `ss_8572.pdf`.
 - Department of Social Services, *Home Alone?*, a page of its parent resources on child care, `cdss-home-alone.html`.
 - Department of Social Services, *Resource Family Approval Program Written Directives*, Version 8, effective November 1, 2022, `cdss-rfa-written-directives-v8.pdf`.
@@ -46,6 +46,20 @@ The agency documents are:
 
 - Family Code §§ 6500–6502 (who is a minor), 6700–6753 (contracts, including § 6710 on disaffirmance and §§ 6750–6753 on court-approved contracts for artistic, creative and sports services), 7000–7002 and 7050 (emancipation).
 - Probate Code §§ 3900–3925, the California Uniform Transfers to Minors Act.
+
+## Family property, earnings and support
+
+- Family Code § 760: “Except as otherwise provided by statute, all property, real or personal, wherever situated, acquired by a married person during the marriage while domiciled in this state is community property.”
+- Family Code § 771(a): “The earnings and accumulations of a spouse and the minor children living with, or in the custody of, the spouse, after the date of separation of the spouses, are the separate property of the spouse.” Subdivision (b): “the earnings and accumulations of an unemancipated minor child related to a contract of a type described in Section 6750 shall remain the sole legal property of the minor child.”
+- Family Code § 7500: parents “are equally entitled to the services and earnings of the child.” Section 7502: “The parent, as such, has no control over the property of the child.”
+- Family Code § 7503: “The employer of a minor shall pay the earnings of the minor to the minor until the parent or guardian entitled to the earnings gives the employer notice that the parent or guardian claims the earnings.”
+- Family Code § 7504: a parent may relinquish to the child “the right of controlling the child and receiving the child’s earnings,” and “Abandonment by the parent is presumptive evidence of that relinquishment.”
+- Family Code § 4400: “an adult child shall, to the extent of the adult child’s ability, support a parent who is in need and unable to self-maintain by work.” Under § 4401, “The promise of an adult child to pay for necessaries previously furnished to a parent described in Section 4400 is binding.”
+
+## Estates administered by fiduciaries
+
+- Probate Code §§ 10400–10592, the Independent Administration of Estates Act. Section 10401: “‘court supervision’ means the judicial order, authorization, approval, confirmation, or instructions that would be required if authority to administer the estate had not been granted under this part.” Judicial Council forms DE-147 and DE-165 set out the personal representative's duties and the notice of a proposed action.
+- Probate Code §§ 2590–2595, independent powers of guardians and conservators. Under § 2590 the court may grant them if it “would be to the advantage, benefit, and best interest of the estate.” The first power in § 2591 is “The power to operate, for a period longer than 45 days, at the risk of the estate a business, farm, or enterprise constituting an asset of the estate.”
 
 ## Parents, guardians, conservators and caregivers
 
