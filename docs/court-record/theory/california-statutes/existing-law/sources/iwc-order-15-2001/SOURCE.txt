@@ -1,0 +1,5 @@
+Industrial Welfare Commission Order No. 15-2001, Household Occupations, as posted: IWC Form 1115 (Rev. 12/2026).
+Downloaded 2026-12-26 from https://www.dir.ca.gov/IWC/IWCArticle15.pdf (Department of Industrial Relations).
+IWCArticle15.txt is the output of: pdftotext -layout IWCArticle15.pdf IWCArticle15.txt (Poppler pdftotext 24.02.0).
+bce7d34f5bbfe3d7c5faa239053350e8ec8eb763988610a9ef7a9d22ecefc907  IWCArticle15.pdf
+4cfa078a00f64d550ba044e1641f838a172af870c5129f6d126425e7b915257b  IWCArticle15.txt
