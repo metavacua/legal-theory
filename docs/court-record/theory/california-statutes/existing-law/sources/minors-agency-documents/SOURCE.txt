@@ -1,0 +1,14 @@
+Official documents of California state agencies on minors, as posted. Downloaded 2026-12-26.
+ChildLaborLawPamphlet.pdf: Department of Industrial Relations, Division of Labor Standards Enforcement, California Child Labor Laws (2013), from https://www.dir.ca.gov/dlse/ChildLaborLawPamphlet.pdf
+de231fam.pdf: Employment Development Department, DE 231FAM Rev. 6 (4-16), Family Employment, from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231fam.pdf
+gc248.pdf: Judicial Council of California, form GC-248 [New January 1, 2001], Duties of Guardian (Probate), from https://www.courts.ca.gov/documents/gc248.pdf
+ss_8572.pdf: Department of Justice, BCIA 8572 (Rev. 04/2017), Suspected Child Abuse Report, from https://oag.ca.gov/sites/all/files/agweb/pdfs/childabuse/ss_8572.pdf
+Each .txt is the output of: pdftotext -layout NAME.pdf NAME.txt (Poppler pdftotext 24.02.0).
+bb82d80b18becdda6ad7b63c147a5106022eeaeeac175254c1fe3bdddbb0093f  ChildLaborLawPamphlet.pdf
+a72714f3b8536438eae6829a72601b3dfe71d59766fd805f452d1deef9627016  de231fam.pdf
+383f13b536e5db5e1def9f466ee1dfa879eed14a7da68c1478e2a908036dd266  gc248.pdf
+92c373d479d5584763b575f8bdae3a08dfe7af54b6c0f0afc729aee41767c563  ss_8572.pdf
+c0cc117e927cb0b42c34bc0eb2d75c3186fe3220c772dfa7ccb62548e2128aea  ChildLaborLawPamphlet.txt
+2656d7bbd2cfe045aa53e706177b6863a6caa01663cc9ae266b0ae175546747c  de231fam.txt
+476dc77fdae1a178ca1ecb4c30d85349e8380d7e95564a44e9e85bd2b095ade5  gc248.txt
+3b0cf0524397e6b3aeb69cd12cfc57e7c24f18faa2bfd5a272c314eb57c220c2  ss_8572.txt
