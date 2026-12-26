@@ -10,10 +10,22 @@ soc156.pdf: Department of Social Services, SOC 156 (1/26), Agency - Foster Paren
 soc818.pdf: Department of Social Services, SOC 818 (12/10), Caregiver Declaration and Agreement, from https://www.cdss.ca.gov/cdssweb/entres/forms/English/SOC818.PDF
 lacdcfs-rpps-att3.pdf: California Department of Social Services, Reasonable & Prudent Parent Standard, Frequently Asked Questions, as posted by the Los Angeles County Department of Children and Family Services, from https://policy.dcfs.lacounty.gov/wwwroot/elfinder/files/Attachments/010057005_att3.pdf
 ocssa-D0408-substitute-supervision.pdf: Orange County Social Services Agency, CFS Operations Manual, D-0408, Substitute Supervision (current revision June 20, 2019), from https://ssa.ocgov.com/sites/ssa/files/2025-09/D0408_Substitute_Supervision.pdf
+de8829.pdf: Employment Development Department, DE 8829 Rev. 47 (1-27), Household Employer's Guide, from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de8829.pdf
+de44.pdf: Employment Development Department, DE 44 Rev. 53 (1-27), California Employer's Guide, from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf
+de231ee.pdf: Employment Development Department, DE 231EE Rev. 9 (9-19), Exempt Employment, from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ee.pdf
+de231l.pdf: Employment Development Department, DE 231L Rev. 35 (1-26), Household Employment, from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231l.pdf
+de231k.pdf: Employment Development Department, DE 231K Rev. 10 (12-24), Casual Labor, from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231k.pdf
+de231m.pdf: Employment Development Department, DE 231M Rev. 31 (1-26), Residential Care Facilities, from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231m.pdf
 Each .txt is the output of: pdftotext -layout NAME.pdf NAME.txt (Poppler pdftotext 24.02.0).
 bb82d80b18becdda6ad7b63c147a5106022eeaeeac175254c1fe3bdddbb0093f  ChildLaborLawPamphlet.pdf
 95495e0b4b6f216490736dfc6867ef29b293148c92e00f348cd18eb1991892ba  cdss-rfa-written-directives-v8.pdf
+f7e104218bca76bbba0a7d26dbbe5e175ca9dde6ac7e118ede5f6139e32fb758  de231ee.pdf
 a72714f3b8536438eae6829a72601b3dfe71d59766fd805f452d1deef9627016  de231fam.pdf
+57b87ad44a189260b0615bb9a3907aa77bb3710e5b5f29b3aca6a2635a0f7265  de231k.pdf
+2219d832ec3577a2f6dc7022e87889d2899f0367d175cbcc08e6b8b748b8dfb4  de231l.pdf
+94ad0fd687501c9e915cc9e8e345d72d22474f84c1621922afaa12d001c1ffec  de231m.pdf
+40c0b9c7526fd732bec3c2cef5d6451533bc8489ceb4191e7a4ebc561cbb4bf0  de44.pdf
+97f77a0c22b907bab5d761a2153c431dab6e45851808a6dd864662ac492a2467  de8829.pdf
 92c4ad9a9968f2f9f6347fd1aa27719bd7b9242896cf5ea7abc48dbeb83cf62d  ffhman3.pdf
 383f13b536e5db5e1def9f466ee1dfa879eed14a7da68c1478e2a908036dd266  gc248.pdf
 862a3080e939b4dd90d6758f93ae7d2eec7bcbcb9b762686ac6348862197a65e  lacdcfs-rpps-att3.pdf
@@ -24,7 +36,13 @@ c7e54527ac61e2f3f028665081bddd4f0b298c39f922496b43cb0d8a778762ba  soc156.pdf
 ca12a6eb16ac19906bf17eddf9c06374f5c3be9725f8e5d3099fa7ac82f97bd7  cdss-home-alone.html
 c0cc117e927cb0b42c34bc0eb2d75c3186fe3220c772dfa7ccb62548e2128aea  ChildLaborLawPamphlet.txt
 b20497d92272981cfa71af3fa98d47b197a41306e5df5cbbc5d451b6013b5932  cdss-rfa-written-directives-v8.txt
+f07781a79d427d34c1f499bcd1bb7e476669298f0a384a7c948fd72151a84213  de231ee.txt
 2656d7bbd2cfe045aa53e706177b6863a6caa01663cc9ae266b0ae175546747c  de231fam.txt
+9c07a3b2d42a53952a2bac3fec546f8e0365bfc8c3d3b741b5515ae193eebb22  de231k.txt
+e1982c03cea243acb3e73dc71e92bc4d42a60de74496fcdcce405bfd99eca44d  de231l.txt
+0c077637c3e6ea197444abd0c2c6d8db1899d472515352bce59a5e3c9da71f3f  de231m.txt
+40f9bd6a899264ad428743deed5f63f563d6928505713ee88318b0fb49370368  de44.txt
+4ca13eec04807e60375cdc3e565f80e0aa22d86ba5b56a30e944477e55b5871f  de8829.txt
 2acd814c25b70acbf74093fd70be08db76ac102f687897d890959715228e4aef  ffhman3.txt
 476dc77fdae1a178ca1ecb4c30d85349e8380d7e95564a44e9e85bd2b095ade5  gc248.txt
 1e1c468a98b904ec5ff5019bef91e7d893846e3129fa654ae3312596c11984d1  lacdcfs-rpps-att3.txt

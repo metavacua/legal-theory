@@ -16,7 +16,7 @@ Every quotation below is from a file in this folder or in `../../federal-statute
 The agency documents are:
 
 - Department of Industrial Relations, Division of Labor Standards Enforcement, *California Child Labor Laws* (2013), `ChildLaborLawPamphlet.pdf`. Its section 13 holds the department's summary charts.
-- Employment Development Department, DE 231FAM, *Family Employment*, `de231fam.pdf`.
+- Employment Development Department guides for employers: DE 8829, *Household Employer's Guide*; DE 44, *California Employer's Guide*; and the information sheets DE 231FAM, *Family Employment*; DE 231EE, *Exempt Employment*; DE 231L, *Household Employment*; DE 231K, *Casual Labor*; and DE 231M, *Residential Care Facilities*. DE 38, *Employment Determination Guide*, and DE 231, *Employment*, are left to PR 9.
 - Judicial Council of California, form GC-248, *Duties of Guardian*, `gc248.pdf`.
 - Department of Justice, form BCIA 8572, *Suspected Child Abuse Report*, `ss_8572.pdf`.
 - Department of Social Services, *Home Alone?*, a page of its parent resources on child care, `cdss-home-alone.html`.
@@ -32,6 +32,15 @@ The agency documents are:
 - The federal rules on power equipment: 29 C.F.R. § 570.33 lists among the occupations prohibited to minors 14 and 15 years of age those involving “any power-driven machinery, including but not limited to lawn mowers, golf carts, all-terrain vehicles, trimmers, cutters, weed-eaters, edgers”. Section 570.34 allows them “the maintenance of grounds, but not including the use of power-driven mowers, cutters, trimmers, edgers, or similar equipment.”
 - Contractor licensing: Business and Professions Code §§ 7026–7031 and 7048.
 - Family employment and unemployment insurance: Unemployment Insurance Code § 631 and EDD's DE 231FAM. DE 231FAM states that § 631 “does not apply if the employing entity is a corporation” and that “this exclusion does not apply if the employing entity is a limited liability company.”
+
+## Household and family employment: the EDD guides
+
+- Who is a household employer, DE 8829: “You must register with EDD as a household employer if you pay $750 or more in cash wages in one calendar quarter to one or more household employees.”
+- Children employed by their parents, DE 8829: “Spouse, parents, minor children (under 18 years old), and registered domestic partner are excluded from employment for Unemployment Insurance, Employment Training Tax, and State Disability Insurance reporting and withholding purposes.” DE 231EE lists among exempt services those “provided by (1) children under the age of 18 employed by a parent or partnership of parents only.” DE 44 adds that wages paid to “a child under the age of 18 years employed by own father or mother” may not be reported as subject wages “but are reportable as PIT wages.”
+- Babysitting placed by an agency, DE 231L, quoting the Civil Code's definition of an employment agency: “Any person who, for a fee or other valuable consideration, procures, offers, promises, provides, or attempts to get babysitting or domestic employment for others or domestics or babysitters for others.”
+- Where the home ends and the business begins, DE 231L: “Private homes do not include places used primarily as a business enterprise, like residential care homes, boarding houses, hotels, hospitals, and more, unless the workers are employed by the resident and not by the business.”
+- Care facilities as employers, DE 231M: “Residential care facilities include facilities for the elderly, adult residential facilities, and group homes, including small family homes, for children.”
+- Casual labor, DE 231K: “Casual labor is used to describe workers performing a variety of services on a temporary, seasonal, as needed, or part-time basis.”
 
 ## Contracts and property of minors
 

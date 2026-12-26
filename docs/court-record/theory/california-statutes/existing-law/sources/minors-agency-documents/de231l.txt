@@ -1,0 +1,271 @@
+                                        Information Sheet
+Household Employment
+Household employment is provided in different settings,                Who Is a Household Employer?
+like your private home, a local college club, or the local
+chapter of a college fraternity or sorority. The household             A household employer is someone who has paid $750 or
+workers’ services are provided in or around your private               more in cash wages to one or more household workers
+home for the benefit of your personal household and not                in a calendar quarter. You must register as an employer
+your business. Household employees can include:                        with the Employment Development Department (EDD)
+                                                                       within 15 days after you pay $750 or more in total cash
+  •   Au pair                                                          wages.
+  •   Babysitters
+  •   Butlers                                                          Cash wages include both checks, cash, and electronic
+  •   Caretakers                                                       payments. Do not include non-cash wages, like meals
+                                                                       and lodging when calculating whether you have reached
+  •   Chauffeurs
+                                                                       the $750 threshold in cash wages.
+  •   Cooks
+  •   Crews of private yachts
+                                                                       What Are Wages?
+  •   Gardeners
+                                                                       Wages are all payments made to employees for services
+  •   Governesses and governors
+                                                                       performed, whether paid by check, cash, electronic
+  •   Handy people                                                     payments and digital currency, or the reasonable cash
+  •   Home health care workers                                         value of noncash payments, like meals and lodging.
+  •   Housekeepers                                                     Refer to the charts for meals and lodging values in this
+  •   Janitors                                                         document and the Information Sheet: Wages (DE 231A)
+  •   Laundry workers                                                  (PDF) (edd.ca.gov/pdf_pub_ctr/de231a.pdf).
+  •   Maids
+                                                                       Note: Once you meet the $750 in cash wage threshold,
+  •   Pilots of private airplanes for family use                       you must include all cash and non-cash payments, like
+  •   Valets                                                           meals and lodging value as subject wages.
+  •   Waiters and waitresses
+Household employment does not include services                         State Disability Insurance
+performed by:                                                          When you pay cash wages of $750 to $999.99 in a
+  •   Carpenters                                                       calendar quarter, you are responsible for reporting
+                                                                       wages for State Disability Insurance (SDI) purposes.
+  •   Electricians
+                                                                       SDI taxes are deducted from employees’ wages and
+  •   Painters                                                         sent by the employer to us. Withholding of SDI taxes
+  •   Plumbers                                                         will continue through the remainder of the current year
+  •   Private secretaries                                              and through the following year, even if you pay less than
+  •   Private tutors                                                   $750 in wages for the following quarters.
+  •   Private librarians
+                                                                       The SDI tax rate is subject to change annually. Effective
+  •   Private musicians
+                                                                       January 1, 2024, there is no longer a taxable wage limit
+  •   Other skilled craftsmen                                          and maximum withholdings for each employee subject
+                                                                       to SDI contributions.
+What Is a Private Home?
+Private homes include fixed places where an individual                 For the current SDI rate, visit Contribution Rates,
+or a family lives like a private house, or in a separate unit          Withholding Schedule, and Meals and Lodging Values
+in apartments, hotel rooms or other similar places. It                 (edd.ca.gov/en/payroll_taxes/rates_and_withholding).
+also includes summer or winter vacation homes.
+                                                                       Note: SDI paid by the employer for the employee is
+Private homes do not include places used primarily as a                wages. Social Security paid by the employer for the
+business enterprise, like residential care homes, boarding             employee is not wages. For more information, refer to
+houses, hotels, hospitals, and more, unless the workers                Information Sheet: Taxes Paid by an Employer
+are employed by the resident and not by the business.                  (DE 231Q)(PDF) (edd.ca.gov/pdf_pub_ctr/de231q.pdf).
+
+
+DE 231L Rev. 35 (1-26) (INTERNET)                            Page 1 of 4                                                 CU
+Unemployment Insurance and Employment Training Tax                   Taxable Value of Meals and Lodging
+When you pay cash wages of $1,000 or more in a                       The taxable value of meals and lodging should not be
+calendar quarter, you are responsible for reporting                  less than the value agreed to in an employment contract
+wages for Unemployment Insurance (UI), Employment                    or in a union agreement. If the cash value is not set
+Training Tax (ETT), and SDI purposes. UI and ETT are                 in the employment contract or union agreement, the
+contributions that employers are required to pay to the              taxable value is established as shown below:
+EDD on the wages paid to each employee. You must pay
+UI and ETT taxes through the remainder of the current                                                 Meals
+year and the following year, even if you pay less than
+$1,000 in wages in the following quarters.                                      Three Meals
+                                                                         Year     Per Day   Breakfast    Lunch      Dinner     Unidentified
+The UI tax rate and taxable wage limit are subject to
+                                                                         2026     $15.85      $3.25      $4.90      $7.70        $5.70
+change annually. Employers are notified each year of
+these changes on the Notice of Contribution Rates and                    2025     $15.40      $3.15      $4.75      $7.50        $5.50
+Statement of UI Reserve Account (DE 2088). You can also                  2024     $14.85      $3.05      $4.55      $7.25        $5.35
+access this information by enrolling in e-Services for
+Business (edd.ca.gov/eServices).                                         2023     $13.85      $2.85      $4.25      $6.75        $4.95
+                                                                         2022     $12.95      $2.65      $4.00      $6.30        $4.65
+Personal Income Tax (PIT)
+Although state law requires employers to report wages                                               Lodging
+paid to household employees as “PIT Wages” on the
+quarterly wage report, it does not require them to                   The taxable value of lodging is 66 2/3 percent of the
+withhold PIT from their employees’ wages.                            ordinary rental value to the general public, up to the
+                                                                     minimum and maximum values below.
+However, if you and your employee mutually agree,
+PIT may be withheld under a voluntary withholding                        Year       Maximum per month            Minimum per week
+agreement and then reported and paid to us. When the
+employee and employer agree to voluntary withhold                        2026              $2,038                     $66.10
+PIT, the withholding should be made from all reportable                  2025              $1,946                     $63.15
+PIT wages. Under the voluntary withholding agreement,
+                                                                         2024              $1,852                     $60.05
+the employer should include meals and lodging values,
+unless provided for the employer’s benefit and on the                    2023              $1,759                     $57.05
+employer’s property.
+                                                                         2022              $1,715                     $55.60
+If more than half of the employees receive meals for the
+benefit of the employer and on the employer’s property,              Reporting Requirements
+then all meals provided by the employer are considered               All employers must submit tax returns and wage reports
+for the employer’s benefit and are not subject to                    electronically.
+voluntary PIT withholding or reportable as PIT wages.
+                                                                     Household employers with total annual wages of more
+If less than half of the employees receive meals for the             than $20,000, or who do not elect to pay taxes on an
+benefit of the employer and on the employer’s property,              annual basis must report wages and pay taxes quarterly.
+then only those meals provided for the employer’s
+benefit are exempt from voluntary PIT withholding and                As a quarterly household employer, you must
+not reportable as PIT wages.                                         electronically file both:
+
+Lodging is not subject to PIT if the employee must live                  •      Quarterly Contribution Return and Report of Wages
+at the place provided by the employer to qualify for                            (DE 9) to reconcile reported wages and paid taxes.
+employment.                                                              •      Quarterly Contribution Return and Report of
+                                                                                Wages (Continuation) (DE 9C) to report individual
+If you and your employee agree to withhold PIT from                             employee wages.
+earnings, your employee must complete the Employee’s
+Withholding Allowance Certificate (DE 4) (PDF) (edd.                 If a tax payment is due, you must electronically submit a
+ca.gov/pdf_pub_ctr/de4.pdf) to establish the worker’s                payment with a Payroll Tax Deposit (DE 88).
+filing status and the appropriate number of withholding
+allowances.                                                          Enroll in e-Services for Business (edd.ca.gov/eServices)
+                                                                     to manage your account online 24 hours a day, 7 days
+                                                                     a week. e-Services for Business provides a fast, easy,
+                                                                     and convenient way to file returns, make payments and
+                                                                     adjustments, and view account information.
+
+DDE 231L Rev. 35 (1-26) (INTERNET)                         Page 2 of 4
+Annual Payment                                                          Example 2
+Household employers who pay no more than $20,000                        You pay $1,000 in cash wages each quarter and
+per year in wages can elect to pay taxes once a year by                 provide lodging valued at $200. Lodging is provided
+submitting an Employer of Household Worker Election                     on your property, for your benefit and as a condition of
+Notice (DE 89) (PDF) (edd.ca.gov/pdf_pub_ctr/de89.pdf).                 employment.
+
+If the election form DE 89 is approved, a household                         •   You must pay UI, ETT, and SDI on the entire $1,200
+employer will file the following forms:                                         amount.
+
+  •   Quarterly: Employer of Household Worker(s)                            •   Report $1,200 as subject wages.
+      Quarterly Report of Wages and Withholdings (DE                        •   PIT wages should be reported as $1,000.
+      3BHW) to report employee subject wages and PIT.
+                                                                            •   If you and your employee agree to withhold PIT,
+  •   Annually: Employer of Household Worker(s) Annual                          you would withhold it based on $1,000.
+      Payroll Tax Return (DE 3HW) with a payment for
+      the total payroll taxes due.                                      Example 3
+                                                                        You regularly pay $900 in cash wages during a calendar
+Even though you only pay taxes once a year, you must                    quarter. You hire another employee for gardening and
+report wages paid every quarter. If you do not pay any                  pay that worker $100.
+wages in a quarter, you still need to file a report showing
+zero wages. All taxes for the year are due in January of                    •   Your total cash wages for that quarter are $1,000.
+                                                                                Because you reached $1,000 in cash wages, you
+the following year of when you file the DE 3HW.                                 must report and pay UI, ETT, and SDI for that
+Note: If you pay more than $20,000 in wages during the                          quarter, the rest of the year, and all of the following
+year, you must notify us right away. You can submit a                           year.
+request to terminate your annual household employer
+election and revert the account to quarterly filing of tax
+                                                                            •   If both employees want to voluntary withhold PIT,
+                                                                                and you agree, you would withhold from both the
+returns, wage reports and payments using e-Services for                         $900 and $100 in cash wages.
+Business.
+                                                                        In-Home Supportive Services (IHSS)
+You will then be required to electronically file the DE
+3HW for the quarters you were an annual household                       If you are an IHSS recipient and employ an IHSS
+employer. After that, you will need to file forms DE 9 and              provider in your home, you should contact your county
+DE 9C and make payments every quarter.                                  social worker for information about your responsibilities.
+                                                                        Anyone who receives services under the IHSS program
+Examples of When, What, and How Much to Report                          is generally not required to register directly with us. The
+                                                                        County Welfare Department or the State Department of
+These are some examples that may clarify the taxability                 Social Services is responsible for the reporting of these
+of wages for UI, ETT, SDI, and PIT purposes.                            workers.
+
+Example 1                                                               Note: If you’re an IHSS recipient and you pay extra
+You pay $900 in cash wages each quarter and provide                     wages to a household employee (on top of what IHSS
+lodging valued at $200. Lodging is provided on                          covers), you are responsible for reporting the additional
+your property, for your benefit and as a condition of                   wages and paying the additional employment taxes
+employment.                                                             due. You should report these extra wages by filing the
+                                                                        required returns and reports, labeled “supplemental”,
+  •   You do not have to pay for UI and ETT because                     under your existing IHSS account number. This allows
+      cash wages are not over $1,000 (meals and                         us to adjust the amounts already reported by IHSS for
+      lodging value do not count towards the cash wage                  the same time period.
+      limit).
+  •   You must withhold SDI on the entire $1,100                        Who Is the Employer of a Household Worker Placed by
+                                                                        an Employment Agency?
+      amount (cash wages + lodging).
+  •   When reporting wages for SDI, subject wages                       An employment agency, as defined in section 1812.501
+                                                                        of the Civil Code (leginfo.legislature.ca.gov/faces/codes.
+      should be reported as $1,100.
+                                                                        xhtml), will not be the employer of a household worker it
+  •   PIT wages should be reported as $900.                             placed in employment in a private home if certain factors
+  •   If you and your employee agree to withhold PIT,                   exist.
+      you would withhold it based on the $900.
+
+
+
+DE 231L Rev. 35 (1-26) (INTERNET)                             Page 3 of 4
+First, it must be established that the household worker
+is a subject employee. Then, it must be determined
+                                                                                      •   The household worker is not required to pay
+                                                                                          the employment agency and the agency is not
+whether or not the business placing the worker is an                                      required to pay the worker if the client fails to pay
+employment agency, defined in the Civil Code as one of                                    for the services performed.
+the following:
+  •    Any person who, for a fee or other valuable                                    •   Payments are made directly to the household
+       consideration, procures, offers, promises, provides,                               worker or the employment agency. Payments
+       or attempts to get babysitting or domestic                                         made to the agency must be deposited into a trust
+       employment for others or domestics or babysitters                                  account. Payments made to a worker cannot be
+       for others.                                                                        made from the agency’s business account.
+
+  •    Any agency which provides or attempts to provide                               •   The working relationship between the household
+       employment by placement of domestic help in                                        worker and the client can only be terminated by
+       private homes.                                                                     either party, not the employment agency
+If the household worker is a subject employee and the
+                                                                                 If the household worker is placed by a third party who
+company is an employment agency as defined in the
+                                                                                 is not an employment agency, then section 606.5 of the
+Civil Code, then section 687.2 of the CUIC must be
+                                                                                 CUIC will be applied to determine the employer of record.
+applied to determine whether or not the company is the
+                                                                                 Refer to Information Sheet: Employer Determinations
+employer of the household worker.
+                                                                                 - Multiple Entities (DE 231F) (PDF) (edd.ca.gov/
+Section 687.2 of the CUIC states that an employment                              pdf_pub_ctr/de231f.pdf) for more detailed information
+agency will not be the employer of a domestic worker if                          on three-party relationships and information regarding
+all of the following factors exist:                                              the identity of the employer of workers placed by one of
+                                                                                 these agencies.
+  •    There is a signed agreement between the
+       employment agency and the household worker                                References
+       specifying all of the following:
+                                                                                 The California Unemployment Insurance Code (CUIC)
+       ¶     That the agency will assist the worker in                           (leginfo.legislature.ca.gov/faces/codes.xhtml) governs
+             securing work.                                                      household employment and reportable wages in California.
+
+       ¶     How the agency’s referral fee will be paid.                         1
+                                                                                     Section 684 of the CUIC defines household employer
+                                                                                     with a wage threshold of $750 subject to SDI.
+       ¶     That the domestic worker is free to sign
+             with other employment agencies.                                     2
+                                                                                     Section 682 of the CUIC defines household employer with
+                                                                                     a wage threshold of $1000 subject to UI, ETT and SDI.
+  •    The household worker informs the employment
+       agency of their availability to work and the                              More Information
+       conditions under which they will work. The
+       household worker can reject any assignment.                               For more information regarding household employment,
+                                                                                 refer to the Household Employer’s Guide (DE 8829) (PDF)
+  •    The household worker is free to renegotiate with the                      (edd.ca.gov/pdf_pub_ctr/de8829.pdf).
+       client the amount proposed to be paid for the work.
+                                                                                      •   Call: The Taxpayer Assistance Center at
+                                                                                          1-888-745-3886.
+  •    The household worker does not receive training
+       from the employment agency regarding the
+       performance of the work.
+                                                                                      •   Website: Visit the nearest Employment Tax Office
+                                                                                          (edd.ca.gov/Office_Locator). Additional information
+                                                                                          is also available through no-cost payroll tax
+  •    The household worker performs work without any
+                                                                                          webinars (edd.ca.gov/payroll-tax-webinars).
+       direction, control, or supervision exercised by the
+       employment agency.
+                                                                                 EDD is an equal opportunity department for this information.
+  •    The employment agency does not provide tools,                             If you need help or services because of a disability, call
+                                                                                 1-888-745-3886 (voice) or TTY 1-800-547-9565. If you use
+       supplies, or equipment necessary to perform the
+                                                                                 a TTY, call the California Relay Service at 711.
+       work.
+
+ This information sheet is provided as a public service and is intended to provide nontechnical assistance. Every attempt has been made to provide
+ information that is consistent with the appropriate statutes, rules, and administrative and court decisions. Any information that is inconsistent with
+ the law, regulations, and administrative and court decisions is not binding on either the Employment Development Department or the taxpayer. Any
+ information provided is not intended to be legal, accounting, tax, investment, or other professional advice.
+
+
+
+DE 231L Rev. 35 (1-26) (INTERNET)                                     Page 4 of 4
+
