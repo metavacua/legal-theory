@@ -1,0 +1,60 @@
+California Labor Code sections as currently in force, in the Legislature's own markup (CaML), taken unchanged from
+the official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table LAW_SECTION_TBL;
+each file is the section's content record, named by its LOB file below). Read 2026-12-26.
+
+Sections: 510 (overtime, the requirement the exemptions lift); 515, 515.5, 515.6, 515.7, 515.8 (the exemptions);
+1171 and 1171.5 (application of the wage provisions); 2750 and 2775-2787 (employee status, the ABC test and its
+exceptions); 2860, 2870 and 2872 (property in the employee's work and inventions).
+
+file            record                 SHA-256 of the file
+    history
+LAB-510.xml     LAW_SECTION_TBL_8927.lob 471c401fb41a0189746433092647e1b68d7fb24a11d312cf20363539be4c7935
+    Amended by Stats. 1999, Ch. 134, Sec. 4. Effective January 1, 2000.
+LAB-515.xml     LAW_SECTION_TBL_10133.lob ab0463389a44550f1839bb89410a4d6dc02e7ff4917fb8ac1142a26a7f2615af
+    Amended by Stats. 2012, Ch. 820, Sec. 2. (AB 2103) Effective January 1, 2013.
+LAB-515.5.xml   LAW_SECTION_TBL_10134.lob dcd6d359b58326c2fc195b67a06cfe4a53563a6040357600ba7d0d66d441bda5
+    Amended by Stats. 2012, Ch. 46, Sec. 89. (SB 1038) Effective June 27, 2012.
+LAB-515.6.xml   LAW_SECTION_TBL_55032.lob d508e7f2294eb3b14598c5b92c662ea316e16be195b8e4552f326cf79bbb7273
+    Amended by Stats. 2012, Ch. 46, Sec. 90. (SB 1038) Effective June 27, 2012.
+LAB-515.7.xml   LAW_SECTION_TBL_10135.lob 964e3ccac5f9b18058a667c9f5d165d14b2d189cfe1f44b0536468b761dc8a95
+    Amended by Stats. 2024, Ch. 158, Sec. 1. (AB 3105) Effective January 1, 2025.
+LAB-515.8.xml   LAW_SECTION_TBL_10136.lob 82c25251ae9b30147c80e35755f02b8a711f4ad7c51d50f5e9a4b8bfa8422e85
+    Amended by Stats. 2017, Ch. 99, Sec. 1. (SB 621) Effective January 1, 2018.
+LAB-1171.xml    LAW_SECTION_TBL_55136.lob 1aafd629ae8d85829110cf5b22fb1074ae6870847e572046f782811c93a5e06c
+    Amended by Stats. 2026, Ch. 156, Sec. 2. (SB 1207) Effective January 1, 2027.
+LAB-1171.5.xml  LAW_SECTION_TBL_55137.lob 7da5dc9c0bbf6bc4c9a1d013379edbb238c69f8337bd2e1cd4ebb6df794ce245
+    Amended by Stats. 2017, Ch. 160, Sec. 4. (AB 1690) Effective January 1, 2018.
+LAB-2750.xml    LAW_SECTION_TBL_56998.lob d61d4b2b409cf1d068cdadbdb3e09f3a7d376dae60102ceffa208f85ceb610c5
+    Enacted by Stats. 1937, Ch. 90.
+LAB-2775.xml    LAW_SECTION_TBL_18599.lob a18069ac15254e0c430cefd272032240c18f34514bd5b1c2d78fbf9c3d21308e
+    Added by Stats. 2020, Ch. 38, Sec. 2. (AB 2257) Effective September 4, 2020.
+LAB-2776.xml    LAW_SECTION_TBL_18597.lob e75e93302651306e57fdab926c3207af70176377d085a493f2ea7ad85778403a
+    Added by Stats. 2020, Ch. 38, Sec. 2. (AB 2257) Effective September 4, 2020.
+LAB-2777.xml    LAW_SECTION_TBL_18598.lob c959cb5cd3364ad11fa524a90be63d5e99724f927cd569ac595b831ff5d59d78
+    Added by Stats. 2020, Ch. 38, Sec. 2. (AB 2257) Effective September 4, 2020.
+LAB-2778.xml    LAW_SECTION_TBL_18601.lob d2f78bfbe8af2d01a80f1fb8e1bf12d0bd69fd636222d149d277753eb0fb23cd
+    Amended by Stats. 2025, Ch. 305, Sec. 1. (AB 1514) Effective January 1, 2026.
+LAB-2779.xml    LAW_SECTION_TBL_18603.lob a4620f56e59bf753f7fcf3816c354a01e63c8dbf65fe8bebf287b922b96f9c42
+    Added by Stats. 2020, Ch. 38, Sec. 2. (AB 2257) Effective September 4, 2020.
+LAB-2780.xml    LAW_SECTION_TBL_18604.lob 2c1cac9263cbbe0e669fff099788a800c72d63c3de1cf524be19f807a08556e4
+    Added by Stats. 2020, Ch. 38, Sec. 2. (AB 2257) Effective September 4, 2020.
+LAB-2781.xml    LAW_SECTION_TBL_18606.lob a78105d02717f30c60c93a992da7ee14ca682f86885439bf270dddd1bb65009e
+    Amended by Stats. 2021, Ch. 422, Sec. 2. (AB 1561) Effective January 1, 2022.
+LAB-2782.xml    LAW_SECTION_TBL_56745.lob 606f42a6ac0e5c818a37790c02366d7452a27af6b7a9a7749d4d21e5f61ec424
+    Amended by Stats. 2021, Ch. 422, Sec. 3. (AB 1561) Effective January 1, 2022.
+LAB-2783.xml    LAW_SECTION_TBL_18648.lob 5ad8dd46e2dbfe93929e931ab4befc5ea0d21bed9f3019a3b8890694017395fa
+    Amended by Stats. 2025, Ch. 305, Sec. 2. (AB 1514) Effective January 1, 2026.
+LAB-2784.xml    LAW_SECTION_TBL_56746.lob 1b058966d1bbcd80b2cb2f2c7b2a585e31e0750f6a6da2ea41a0e7e23d79edca
+    Added by Stats. 2020, Ch. 38, Sec. 2. (AB 2257) Effective September 4, 2020.
+LAB-2785.xml    LAW_SECTION_TBL_56766.lob 7f4109db0e0872ab287f3209838874c7b3c27448b9373663fbc418f713d3f7e3
+    Added by Stats. 2020, Ch. 38, Sec. 2. (AB 2257) Effective September 4, 2020.
+LAB-2786.xml    LAW_SECTION_TBL_18645.lob 5aa0e31e11944c81b830844fc89bc6b69564c0894d0010feaa96c55029b2df93
+    Added by Stats. 2020, Ch. 38, Sec. 2. (AB 2257) Effective September 4, 2020.
+LAB-2787.xml    LAW_SECTION_TBL_56767.lob 17d7772869a8cf2507d52d5663b12097bd4a8b45ca543a5203407b774f7586f9
+    Added by Stats. 2020, Ch. 38, Sec. 2. (AB 2257) Effective September 4, 2020.
+LAB-2860.xml    LAW_SECTION_TBL_56771.lob f690fd9f97e468cb4b21797de3a09bb7255cd0927493fd03abae244827b8fd7b
+    Enacted by Stats. 1937, Ch. 90.
+LAB-2870.xml    LAW_SECTION_TBL_55698.lob 560598fd9c85b846fccd70996aad70a4370befed726044dd61d21dae02cdf615
+    Amended by Stats. 1991, Ch. 647, Sec. 5.
+LAB-2872.xml    LAW_SECTION_TBL_55700.lob b77f35c7b1db28d0d787c30897e258cc4938c69fc858c98e154510fe293a5738
+    Added by Stats. 1979, Ch. 1001.

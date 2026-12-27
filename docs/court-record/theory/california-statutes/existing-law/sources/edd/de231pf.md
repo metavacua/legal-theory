@@ -61,7 +61,7 @@ Travel agent services must be provided by either of the following:
 
 - <span class="lbl">(i)</span>
 
-  A person regulated by the Attorney General under Article 2.6 (commencing with section 17550) of Chapter 1 of Part 3 of Division 7 of the [Business and Professions Code](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml), or
+  A person regulated by the Attorney General under Article 2.6 (commencing with section Page 1 of 3 17550) of Chapter 1 of Part 3 of Division 7 of the [Business and Professions Code](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml), or
 
 - <span class="lbl">(ii)</span>
 
@@ -122,7 +122,7 @@ All of the following criteria must be met:
 
   The individual sets their own rates, processes their own payments, and is paid directly by clients.
 
-- <span class="lbl">(ii)</span>
+- <span class="lbl"> CU CU (ii)</span>
 
   The individual sets their own hours of work and has sole discretion to decide the number of clients and which clients for whom they will provide services.
 

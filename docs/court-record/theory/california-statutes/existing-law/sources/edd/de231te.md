@@ -11,7 +11,7 @@ In addition to this table, the Employment Development Department (EDD) has prepa
 
 Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com/calregs/Index?bhcp=1&transitionType=Default&contextData=(sc.Default)), [California Unemployment Insurance Code (CUIC)](http://leginfo.legislature.ca.gov/faces/codes.xhtml), [Internal Revenue Code (IRC)](https://www.law.cornell.edu/uscode/text/26), [Education Code](http://leginfo.legislature.ca.gov/faces/codes.xhtml), and the [United States Code (USC)](https://codes.findlaw.com/us/).
 
-\*Refer to page 17 for endnotes.
+\* \*Refer to page 17 for endnotes.
 
 <table style="width:100%;">
 <colgroup>
@@ -118,7 +118,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tr>
 <tr class="odd">
 <th>Brokers and/or Salespersons (does not apply to nonprofit or public agencies):</th>
-<th>A. Real estate brokers or salespersons. B. Mineral, oil, and gas brokers. C. Yacht brokers or salespersons. D. Direct sales salespersons.</th>
+<th>A. Real estate brokers or salespersons. B. Mineral, oil, and gas brokers. C. Yacht brokers or salespersons. Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages D. Direct sales salespersons.</th>
 <th>Not subject<sup>3*</sup> Section 650 of the CUIC</th>
 <td>Not subject<sup>3*</sup> Section 650 of the CUIC</td>
 <td>Not subject<sup>3*</sup> Section 13004.1 of the CUIC</td>
@@ -127,7 +127,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tr>
 <tr class="even">
 <th>E. Cemetery brokers or salespersons.</th>
-<th>Not subject<sup>3*</sup> Section 650 of the CUIC</th>
+<th>*Refer to page 17 for endnotes. Not subject<sup>3*</sup> Section 650 of the CUIC</th>
 <th>Not subject<sup>3*</sup> Section 650 of the CUIC</th>
 <td>Subject if common law employee Section 13009 of the CUIC</td>
 <td>Reportable if common law employee. Section 13009.5 of the CUIC Note: Before Section 650 of the CUIC exclusion may be applied, the brokers and/or salespersons must be employees under the usual common law rules applicable in determining the employer-employee relationship.</td>
@@ -157,14 +157,14 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <th>Subject only if $50 or more is paid in a quarter and employee works some part of 24 or more different days in that quarter or on 24 or more days in the preceding quarter. Section 640 of the CUIC</th>
 <th>Subject only if $50 or more is paid in a quarter and employee works some part of 24 or more different days in that quarter or on 24 or more days in the preceding quarter. Section 640 of the CUIC</th>
 <td>Subject only if $50 or more is paid in a quarter and employee works some part of 24 or more different days in that quarter or on 24 or more days in the preceding quarter. Section 13009(c) of the CUIC</td>
-<td>Reportable only if $50 or more is paid in a quarter and employee works some part of 24 or more different days in that quarter or on 24 or more days in the preceding quarter. Section 13009.5 of the CUIC</td>
+<td>Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Brokers and/or Salespersons (does not apply to nonprofit or public agencies): (cont.) • Reportable only if $50 or more is paid in a quarter and employee works some part of 24 or more different days in that quarter or on 24 or more days in the preceding quarter. Section 13009.5 of the CUIC</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="even">
 <th>Construction Contractors</th>
 <th>Refer to Information Sheet: Construction Industry (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231g.pdf">DE 231G</a>).</th>
-<th>Subject unless contractor has a valid contractor’s license and is not a common law employee. Sections 621(b) or 621.5 of the CUIC</th>
+<th>*Refer to page 17 for endnotes. • Subject unless contractor has a valid contractor’s license and is not a common law employee. Sections 621(b) or 621.5 of the CUIC</th>
 <td>Subject unless contractor has a valid contractor’s license and is not a common law employee. Sections 621(b) or 621.5 of the CUIC</td>
 <td>Subject unless contractor has a valid contractor’s license and is not a common law employee. Sections 13009 or 13004.5 of the CUIC</td>
 <td>Reportable unless contractor has a valid contractor’s license and is not a common law employee. Section 13009.5 of the CUIC</td>
@@ -184,13 +184,13 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <th>Subject unless excluded as an officer and/or director who is sole shareholder or the only shareholder other than his or her spouse or registered domestic partner. Section 637 of the CUIC</th>
 <th>Subject unless excluded as an officer and/or director who is the sole shareholder or the only shareholder other than his or her spouse or registered domestic partner. Section 637 of the CUIC</th>
 <td>Subject unless agricultural labor. Sections 13009 and 13009(a) of the CUIC</td>
-<td>Reportable if otherwise required to register with the EDD. Section 13009.5 of the CUIC</td>
+<td>Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Reportable if otherwise required to register with the EDD. Section 13009.5 of the CUIC</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
 <th>Election Campaign Workers for candidates for public office or committees in connection with an election campaign. Refer to Information Sheet: Election Campaign Workers (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231v.pdf">DE 231V</a>).</th>
-<th>Not subject Section 636 of the CUIC</th>
+<th>*Refer to page 17 for endnotes. Not subject Section 636 of the CUIC</th>
 <th>Not subject Section 636 of the CUIC</th>
 <td>Subject Section 13009 of the CUIC</td>
 <td>Reportable Section 13009.5 of the CUIC</td>
@@ -208,7 +208,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tr>
 <tr class="odd">
 <th>Family Employees</th>
-<th>Child under age of 18 years employed by own father or mother; an individual employed by own son, daughter, spouse, or registered domestic partner. Refer to Information Sheet: Family Employment (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231fam.pdf">DE 231FAM</a>) and Information Sheet: Specialized Coverage (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231sc.pdf">DE 231SC</a>).</th>
+<th>Child under age of 18 years employed by own father or mother; an individual employed by own son, daughter, spouse, or registered domestic partner. Refer to Information Sheet: Family Employment (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231fam.pdf">DE 231FAM</a>) and Information Sheet: Specialized Coverage ( <a href="http://www.edd.ca.gov/pdf_pub_ctr/de231sc.pdf">Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages DE 231SC</a>).</th>
 <th>Not subject (Only applies to sole proprietorships and partnerships if the same relationship exists with each partner individually). Section 631 of the CUIC</th>
 <td>Not subject unless an approved elective coverage agreement is in effect. (Only applies to sole proprietorships and partnerships if the same relationship exists with each partner individually). Section 631 of the CUIC</td>
 <td>Subject Section 13009 of the CUIC</td>
@@ -221,7 +221,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <th>Not subject Section 632 of the CUIC</th>
 <td>Not subject Section 632 of the CUIC</td>
 <td>Subject if stationed in and domiciled in California; both conditions must be present. Section 4305-1(d) of Title 22, CCR</td>
-<td>Reportable if stationed in and domiciled in California; both conditions must be present. Section 13009.5 of the CUIC</td>
+<td>*Refer to page 17 for endnotes. Reportable if stationed in and domiciled in California; both conditions must be present. Section 13009.5 of the CUIC</td>
 <td></td>
 </tr>
 <tr class="odd">
@@ -245,7 +245,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <td></td>
 </tr>
 <tr class="odd">
-<th>Foreign Government and International Organizations</th>
+<th>Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Foreign Government and International Organizations</th>
 <th>Not subject Sections 643, 644, and 644.5 of the CUIC</th>
 <th>Not subject Sections 643, 644, and 644.5 of the CUIC</th>
 <td>Not subject Section 13009(d) of the CUIC</td>
@@ -254,7 +254,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <td></td>
 </tr>
 <tr class="even">
-<th>Foreign Service Performed by a U.S. Citizen:</th>
+<th>*Refer to page 17 for endnotes. Foreign Service Performed by a U.S. Citizen:</th>
 <th>A. U.S. government employee.</th>
 <th>Not subject Section 632 of the CUIC</th>
 <td>Not subject Section 632 of the CUIC</td>
@@ -300,7 +300,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tr>
 <tr class="odd">
 <th>Hotel Industries</th>
-<th>Refer to Information Sheet: Restaurant and Hotel Industries (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231e.pdf">DE 231E</a>).</th>
+<th>Refer to Information Sheet: Restaurant and Hotel Industries ( <a href="http://www.edd.ca.gov/pdf_pub_ctr/de231e.pdf">Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages DE 231E</a>).</th>
 <th>Subject Section 621(b) of the CUIC</th>
 <td>Subject Section 621(b) of the CUIC</td>
 <td>Subject Section 13009 of the CUIC</td>
@@ -311,7 +311,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <th>Household Employment in private home, local college club, fraternity, or sorority. Refer to Information Sheet: Household Employment (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231l.pdf">DE 231L</a>), Household Employer’s Guide (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de8829.pdf">DE 8829</a>), and the federal Household Employer’s Tax Guide (IRS Publication 926).</th>
 <th>Subject once $1,000 or more in cash is paid in a calendar quarter for household services. Sections 629, 639, and 682 of the CUIC</th>
 <th>Subject once $750 or more in cash is paid in a calendar quarter for household services. Sections 684 and 2606.5 of the CUIC</th>
-<td>Not subject<sup>2*</sup> Section 13009(b) of the CUIC</td>
+<td>*Refer to page 17 for endnotes. Not subject<sup>2*</sup> Section 13009(b) of the CUIC</td>
 <td>Reportable if otherwise required to register with the EDD. Section 13009.5(a)(2) of the CUIC</td>
 <td></td>
 <td></td>
@@ -335,7 +335,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <td></td>
 </tr>
 <tr class="odd">
-<th>Jockeys or Exercise Persons working free-lance, if licensed by the California Horse Racing Board.</th>
+<th>Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Jockeys or Exercise Persons working free-lance, if licensed by the California Horse Racing Board.</th>
 <th>Not subject Section 654 of the CUIC</th>
 <th>Not subject Section 654 of the CUIC</th>
 <td>Subject if a common law employee. Section 13009 of the CUIC</td>
@@ -344,7 +344,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <td></td>
 </tr>
 <tr class="even">
-<th>Limited Liability Company Members Refer to Information Sheet: Limited Liability Entities (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231llc.pdf">DE 231LLC</a>).</th>
+<th>*Refer to page 17 for endnotes. Limited Liability Company Members Refer to Information Sheet: Limited Liability Entities (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231llc.pdf">DE 231LLC</a>).</th>
 <th>A.</th>
 <th>Any member of an LLC treated as a corporation for federal income tax purposes.</th>
 <td>Subject Section 621(f) of the CUIC</td>
@@ -381,7 +381,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tr>
 <tr class="even">
 <th>Multistate Employment</th>
-<th>Refer to Information Sheet: Multistate Employment (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231d.pdf">DE 231D</a>).</th>
+<th>Refer to Information Sheet: Multistate Employment ( <a href="http://www.edd.ca.gov/pdf_pub_ctr/de231d.pdf">Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages DE 231D</a>).</th>
 <th>Subject Sections 602 and 603 of the CUIC</th>
 <td>Subject Sections 602 and 603 of the CUIC</td>
 <td>Go to <a href="https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231d.pdf">www.edd.ca.gov/pdf_ pub_ctr/de231d.pdf</a></td>
@@ -392,7 +392,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <th>Newspaper Carriers under the age of 18 years in the delivery or distribution of newspapers or shopping news to consumers.</th>
 <th>Not subject if not regular, full-time work. Sections 634.5(g) and 649(a) of the CUIC</th>
 <th>Not subject if not regular, full-time work. Sections 634.5(g) and 649(a) of the CUIC</th>
-<td>Not subject<sup>2*</sup> Section 13009(g)(1) of the CUIC</td>
+<td>*Refer to page 17 for endnotes. Not subject<sup>2*</sup> Section 13009(g)(1) of the CUIC</td>
 <td>Not reportable Section 13009.5 of the CUIC</td>
 <td></td>
 <td></td>
@@ -438,12 +438,12 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <th>Subject Section 608 of the CUIC</th>
 <th>Subject Section 608 of the CUIC</th>
 <td>Subject Section 13009 of the CUIC</td>
-<td>Reportable Section 13009.5 of the CUIC</td>
+<td>Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Reportable Section 13009.5 of the CUIC</td>
 <td></td>
 <td></td>
 </tr>
 <tr class="odd">
-<th>Nonresidents of California:</th>
+<th>*Refer to page 17 for endnotes. Nonresidents of California:</th>
 <th>A. U.S. residents:</th>
 <th>Service performed in California.</th>
 <td>Subject Section 601 of the CUIC</td>
@@ -490,7 +490,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <tr class="even">
 <th>Workers from any foreign country or its possession lawfully admitted on a temporary basis to perform agricultural labor.</th>
 <th>Subject Sections 611 and 621(b) of the CUIC</th>
-<th>Subject Sections 611 and 621(b) of the CUIC</th>
+<th>Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages • • • • • • Subject Sections 611 and 621(b) of the CUIC</th>
 <td>Not subject<sup>2*</sup> Section 13009(a) of the CUIC</td>
 <td>Reportable Section 13009.5(a)(2) of the CUIC</td>
 <td></td>
@@ -498,7 +498,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tr>
 <tr class="odd">
 <th>Students, scholars, trainees, or teachers as nonimmigrant aliens under sections of the Immigration and Nationality Act (INA).<sup>6*</sup></th>
-<th>Subject unless excluded pursuant to Section 642 of the CUIC, or if a nonresident nonimmigrant temporarily residing in U.S. and performs services for a Section 608 of the CUIC nonprofit employer to carry out the purpose specified in the employee’s “F”, “J”, “M”, or “Q” type visa.</th>
+<th>*Refer to page 17 for endnotes. Subject unless excluded pursuant to Section 642 of the CUIC, or if a nonresident nonimmigrant temporarily residing in U.S. and performs services for a Section 608 of the CUIC nonprofit employer to carry out the purpose specified in the employee’s “F”, “J”, “M”, or “Q” type visa.</th>
 <th>Subject unless excluded pursuant to Section 642 of the CUIC, or if a nonresident nonimmigrant temporarily residing in U.S. and performs services for a Section 608 of the CUIC nonprofit employer to carry out the purpose specified in the employee’s “F”, “J”, “M”, or “Q” type visa.</th>
 <td>Subject unless exempted by regulations or treaty with a foreign government. Treaty must specify exemption from “state or local taxes.” Section 13009(e) of the CUIC</td>
 <td>Reportable Section 13009.5 of the CUIC</td>
@@ -525,7 +525,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tr>
 <tr class="even">
 <th>Private Postsecondary School Intermittent and Adjunct Instructors</th>
-<th>Services must be performed for an institution that meets requirements of the Education Code, Article 9 (commencing with Section 94900), Chapter 8, Part 59.</th>
+<th><sup>Types</sup> of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Nonresidents of California: (cont.) • • Services must be performed for an institution that meets requirements of the Education Code, Article 9 (commencing with Section 94900), Chapter 8, Part 59.</th>
 <th>Subject Section 621(b) of the CUIC</th>
 <td>Not subject<sup>5*</sup> Section 633 of the CUIC</td>
 <td>Not subject<sup>5*</sup> Section 13009(r) of the CUIC</td>
@@ -534,7 +534,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tr>
 <tr class="odd">
 <th>Public Entity Employees of cities and counties, local public agencies, and schools. Refer to Information Sheet: Nonprofit and/or Public Entities (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231np.pdf">DE 231NP</a>) and Information Sheet: Specialized Coverage (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231sc.pdf">DE 231SC</a>).</th>
-<th>Subject Section 605 of the CUIC</th>
+<th>*Refer to page 17 for endnotes. Subject Section 605 of the CUIC</th>
 <th>Not subject unless employed by a district hospital or public housing administration agency operated by state or local governmental subdivisions or an approved elective coverage agreement is in effect. Sections 605 and 2606 of the CUIC</th>
 <td>Subject Section 13009 of the CUIC</td>
 <td>Reportable Section 13009.5 of the CUIC</td>
@@ -570,7 +570,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tr>
 <tr class="odd">
 <th>C.</th>
-<th>Traveling or city salespersons. Refer to Information Sheet: Statutory Employees (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231se.pdf">DE 231SE</a>).</th>
+<th>Traveling or city salespersons. Refer to Information Sheet: Statutory Employees (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231se.pdf">DE 231SE</a> Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages ).</th>
 <th>Subject Section 621(c)(1)(B) of the CUIC</th>
 <td>Subject Section 621(c)(1)(B) of the CUIC</td>
 <td>Not subject Section 4304-1 of Title 22, CCR</td>
@@ -580,7 +580,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <tr class="even">
 <th>Services on or in Connection With an American Aircraft or Vessel, and such services are subject to the Federal Unemployment Tax Act (FUTA). Refer to Information Sheet: Foreign Employment and Employment on American Vessels or Aircraft (<a href="http://www.edd.ca.gov/pdf_pub_ctr/de231fe.pdf#page=1">DE 231FE</a>).</th>
 <th>Subject if the operations are ordinarily and regularly directed and controlled from the employer’s California office. Sections 125.3, 125.5, and 609 of the CUIC</th>
-<th>Subject if the operations are ordinarily and regularly directed and controlled from the employer’s California office. Sections 125.3, 125.5, and 609 of the CUIC</th>
+<th>*Refer to page 17 for endnotes. Subject if the operations are ordinarily and regularly directed and controlled from the employer’s California office. Sections 125.3, 125.5, and 609 of the CUIC</th>
 <td>Subject if services are performed on an aircraft by a California resident or by a nonresident if more than 50% of the nonresident’s scheduled flight time for the calendar year is in California. Section 13009 of the CUIC and Section 40116(f) of Title 49, USC Not subject if services are performed on a vessel.</td>
 <td>Reportable if services are performed on an aircraft by a California resident or by a nonresident if more than 50% of the nonresident’s scheduled flight time for the calendar year is in California. Section 13009.5 of the CUIC and Section 40116(f) of Title 49, USC Not reportable if services are performed on a vessel.</td>
 <td></td>
@@ -614,7 +614,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <td></td>
 </tr>
 <tr class="even">
-<th>C. A member of a state National Guard, Ready Reserve, or Air National Guard.</th>
+<th>C. Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages A member of a state National Guard, Ready Reserve, or Air National Guard.</th>
 <th>Not subject Section 634.5(c)(4) of the CUIC</th>
 <th>Not subject Section 634.5(c)(4) of the CUIC</th>
 <td>Subject Section 13009 of the CUIC</td>
@@ -623,7 +623,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <td></td>
 </tr>
 <tr class="odd">
-<th>D. An employee serving on a temporary basis in case of fire, storm, snow, earthquake, flood, or other similar emergency.</th>
+<th>*Refer to page 17 for endnotes. D. An employee serving on a temporary basis in case of fire, storm, snow, earthquake, flood, or other similar emergency.</th>
 <th>Not subject Section 634.5(c)(5) of the CUIC</th>
 <th>Not subject Section 634.5(c)(5) of the CUIC</th>
 <td>Subject Section 13009 of the CUIC</td>
@@ -678,7 +678,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tr>
 <tr class="odd">
 <th><ul>
-<li>B. Spouse or registered domestic partner of student, if such person is advised at the time service commences at the school that employment is provided under a program to provide financial assistance to the student by the school, college, or university and that employment will not be covered by any program of unemployment insurance or disability compensation.</li>
+<li>Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages State Government and Political Subdivisions<sup>9*</sup> Services performed as: (cont.) • • B. Spouse or registered domestic partner of student, if such person is advised at the time service commences at the school that employment is provided under a program to provide financial assistance to the student by the school, college, or university and that employment will not be covered by any program of unemployment insurance or disability compensation.</li>
 </ul></th>
 <th>Not subject Section 642 of the CUIC</th>
 <th>Not Subject Section 642 of the CUIC</th>
@@ -688,7 +688,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <td></td>
 </tr>
 <tr class="even">
-<th>C. Under age of 22 years enrolled at a nonprofit or public educational institution in a full-time program. Institution must normally maintain a regular faculty and curriculum, and normally have a regularly organized body of students in attendance at place where its educational activities are located. Student’s service must be taken for credit at such institution. It must combine academic instruction with work experience. It must be an integral part of such program, and the institution must have so certified to the employer.</th>
+<th>*Refer to page 17 for endnotes. C. Under age of 22 years enrolled at a nonprofit or public educational institution in a full-time program. Institution must normally maintain a regular faculty and curriculum, and normally have a regularly organized body of students in attendance at place where its educational activities are located. Student’s service must be taken for credit at such institution. It must combine academic instruction with work experience. It must be an integral part of such program, and the institution must have so certified to the employer.</th>
 <th>Not subject unless program established solely for one employer or one group of employers. Section 646 of the CUIC</th>
 <th>Not subject unless program established solely for one employer or one group of employers. Section 646 of the CUIC</th>
 <td>Subject Section 13009 of the CUIC</td>
@@ -724,7 +724,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 <td></td>
 </tr>
 <tr class="even">
-<th>Transcribers of depositions, court proceedings, and hearings performed away from the office of the person, firm, or association obligated to produce a transcript of the proceedings.</th>
+<th>Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Students: (cont.) Transcribers of depositions, court proceedings, and hearings performed away from the office of the person, firm, or association obligated to produce a transcript of the proceedings.</th>
 <th>Not subject Section 630 of the CUIC</th>
 <th>Not subject Section 630 of the CUIC</th>
 <td>Not subject Section 4304-1 of Title 22, CCR</td>
@@ -735,7 +735,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tbody>
 </table>
 
-## Endnotes
+## Page 17 of 17 \*Refer to page 17 for endnotes. Endnotes
 
 - 1 Employers who have elected the “cost of benefits method” (i.e., “reimbursable method”) of financing Unemployment Insurance Fund or who have a negative reserve account balance are not required to contribute to the Employment Training Tax Fund.
 

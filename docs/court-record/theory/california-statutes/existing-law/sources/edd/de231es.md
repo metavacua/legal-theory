@@ -63,3 +63,5 @@ For further assistance, please contact the Taxpayer Assistance Center at 888-745
 The EDD is an equal opportunity employer/program. Auxiliary aids and services are available upon request to individuals with disabilities. Requests for services, aids, and/or alternate formats need to be made by calling 888-745-3886 (voice) or TTY 800-547-9565.
 
 DE 231ES Rev. 10 (4-13)
+
+(INTERNET) Page 1 of 1 CU

@@ -84,7 +84,7 @@ Payments as defined in Section 137 of the IRC.
 </tbody>
 </table>
 
-### Back Pay Awards
+### State of California \| Employment Development Department Back Pay Awards
 
 <table>
 <colgroup>
@@ -820,7 +820,7 @@ Provided by an employer to an employee, or to an employee’s spouse.
 <td><p>Subject</p>
 <p>Section 13009, CUIC.</p></td>
 <td><p>Reportable</p>
-<p>Section 13009.5, CUIC.</p></td>
+<p>Types of Payments Unemployment Insurance and Employment Training Tax State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Fringe Benefits (Continued) Section 13009.5, CUIC.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1275,7 +1275,7 @@ Refer to [Information Sheet: Withholding From Pensions, Annuities, and Certain O
 <p>Section 13009(i) (1), CUIC.</p></td>
 <td><p>Not reportable</p>
 <p>If payments are not includable in gross income for California income tax purposes.</p>
-<p>Section 13009.5, CUIC.</p></td>
+<p>Types of Payments Unemployment Insurance and Employment Training Tax State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Retirement and Pension Plans (Continued) Section 13009.5, CUIC.</p></td>
 </tr>
 <tr class="odd">
 <th><p>Employee contributions to a “Deemed IRA” as defined in Section 408(q) of the IRC.</p></th>
@@ -1358,7 +1358,7 @@ Refer to [Information Sheet: Withholding From Pensions, Annuities, and Certain O
 <td><p>Not subject</p>
 <p>Section 13009(q), CUIC.</p></td>
 <td><p>Not reportable</p>
-<p>Section 13009.5, CUIC.</p></td>
+<p>Types of Payments Unemployment Insurance and Employment Training Tax State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Retirement and Pension Plans (Continued) Section 13009.5, CUIC.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1762,7 +1762,7 @@ Paid under an employer’s plan.
 <td><p>Subject</p>
 <p>Section 13009, CUIC.</p></td>
 <td><p>Reportable</p>
-<p>Section 13009.5, CUIC.</p></td>
+<p>Types of Payments Unemployment Insurance and Employment Training Tax State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Stock Options (Continued) Section 13009.5, CUIC.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1993,4 +1993,4 @@ Payments received by an individual from an employer who has failed to provide th
 
 EDD is an equal opportunity provider. EDD provides free help and tools to make sure everyone can access our services. This includes Braille, large print, or ASL interpreters. We also accept calls from TTY (711) users and individuals using Video Relay Services (VRS). Call 1-888-745-3886 (voice) or TTY 1-800-547-9565.
 
-This information sheet is provided as a public service and is intended to provide nontechnical assistance. Every attempt has been made to provide information that is consistent with the appropriate statutes, rules, and administrative and court decisions. Any information that is inconsistent with the law, regulations, and administrative and court decisions is not binding on either the Employment Development Department or the taxpayer. Any information provided is not intended to be legal, accounting, tax, investment, or other professional advice.
+This information sheet is provided as a public service and is intended to provide nontechnical assistance. Every attempt has been made to provide information that is consistent with the appropriate statutes, rules, and administrative and court decisions. Any information that is inconsistent with the law, regulations, and administrative and court decisions is not binding on either the Employment Development Department or the taxpayer. Page 20 of 20 Any information provided is not intended to be legal, accounting, tax, investment, or other professional advice.
