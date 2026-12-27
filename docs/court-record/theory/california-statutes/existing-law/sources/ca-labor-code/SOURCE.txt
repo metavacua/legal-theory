@@ -5,7 +5,11 @@ each file is the section's content record, named by its LOB file below). Read 20
 Sections: 510 (overtime, the requirement the exemptions lift); 515, 515.5, 515.6, 515.7, 515.8 (the exemptions);
 1171 and 1171.5 (application of the wage provisions); 2750 and 2775-2787 (employee status, the ABC test and its
 exceptions); 2860, 2870 and 2872 (property in the employee's work and inventions); 200 ("wages" and "labor"),
-204 (regular paydays; exempt salaries monthly) and 212 (no wages in notes, scrip or other non-money instruments).
+204 (regular paydays; exempt salaries monthly) and 212 (no wages in notes, scrip or other non-money instruments);
+201, 202, 203, 206.5, 207, 208 (pay at discharge or quitting, penalty, no release before payment, posted
+paydays, place of payment); 216, 219, 221, 223, 224, 226 (refusal to pay, no private agreement around these
+rules, no clawback, no secret underpayment, permitted deductions, wage statements); 1182.12, 1194, 1197
+(minimum wage); 2751 (written commission contracts); 2802 (employer indemnifies expenditures and losses).
 
 file            record                 SHA-256 of the file
     history
@@ -65,3 +69,37 @@ LAB-204.xml     LAW_SECTION_TBL_6783.lob a406bf74afe5c90a30b76e2d6f80c68f61132e3
     Amended by Stats. 2019, Ch. 508, Sec. 2.   (SB 698)   Effective January 1, 2020.
 LAB-212.xml     LAW_SECTION_TBL_53992.lob 92204b6ebe61fb1d2ea493a2e37cf12897444f89e0e2a8744f73ab2ccb2ef0f0
     Amended by Stats. 1997, Ch. 352, Sec. 1.   Effective January 1, 1998.
+LAB-201.xml     LAW_SECTION_TBL_6777.lob d2ca287ff0c663bc0cc4cb027a6fca2d1a82fab947c45c06df67a8e022dc8613
+    Amended by Stats. 2018, Ch. 903, Sec. 19.   (SB 1504)   Effective January 1, 2019.
+LAB-202.xml     LAW_SECTION_TBL_6782.lob aab60fb399dd136d9df3f06eb22e987aceb939710bf8fa7dda0c82dc269c7e3b
+    Amended by Stats. 2018, Ch. 903, Sec. 20.   (SB 1504)   Effective January 1, 2019.
+LAB-203.xml     LAW_SECTION_TBL_53581.lob df0124424eba5a306e4d6778be53d1a99b1d4e86aa951e23ccb0c82932455939
+    Amended by Stats. 2019, Ch. 700, Sec. 2.5.   (SB 286)   Effective January 1, 2020.
+LAB-206.5.xml   LAW_SECTION_TBL_53899.lob d0ef7109a7c2f0389daab8d6b8bbdcb4fb2e62d2f2b09aad7eee3f2e3db8db27
+    Amended by Stats. 2008, Ch. 224, Sec. 1.   Effective January 1, 2009.
+LAB-207.xml     LAW_SECTION_TBL_7318.lob ae316904ffffbc9903955ee014a97b446ba791b762f00d229826d2ed62fa011a
+    Enacted by Stats. 1937, Ch. 90.
+LAB-208.xml     LAW_SECTION_TBL_7319.lob b27d6937eddd238b49e4ee6bbd9916b88421e8e9b66810dc080ccd769c297542
+    Enacted by Stats. 1937, Ch. 90.
+LAB-216.xml     LAW_SECTION_TBL_54083.lob eefbd89b143962080e347a6fb39e56bd5e4bd916621f5e040e962cd0d70a33c9
+    Amended by Stats. 1959, Ch. 1358.
+LAB-219.xml     LAW_SECTION_TBL_54166.lob 1d764a82887441905b99fd3e3b0fca22966415bcffaa2b0d4d4716dcf1fe1bfa
+    Amended by Stats. 2002, Ch. 40, Sec. 8.   Effective May 16, 2002.
+LAB-221.xml     LAW_SECTION_TBL_54086.lob cd81643c6ca7e45e909034648ac533b13c358254a6e586bfd1223fe1e910a20f
+    Added by Stats. 1937, Ch. 357.
+LAB-223.xml     LAW_SECTION_TBL_8933.lob e6c92e909c6e94edc50833cc4ab5d090b25f02c4ef32616745a7f33bf4ec220b
+    Added by Stats. 1937, Ch. 357.
+LAB-224.xml     LAW_SECTION_TBL_54371.lob 99e147d428b400eb62cb67976a20c517c04f1dc7ca357bab770285f297a8bddd
+    Amended by Stats. 1968, Ch. 559.
+LAB-226.xml     LAW_SECTION_TBL_8935.lob 823292182bc42c0748dcb04265c3b45e69d70104d7ee4dc1fba242e15b045ff3
+    Amended by Stats. 2023, Ch. 866, Sec. 1.   (SB 332)   Effective October 13, 2023.
+LAB-1182.12.xml LAW_SECTION_TBL_13128.lob 7f8689fbd050ad3ad76ff999a3dc19b71dd5a250e30379ff2b7eccf870dae30e
+    Amended by Stats. 2016, Ch. 4, Sec. 3.   (SB 3)   Effective January 1, 2017.
+LAB-1194.xml    LAW_SECTION_TBL_56379.lob 05ab1183729a13d81c8354cb19435dc3f5f90fe53cdacea0b5ee108648a9ced5
+    Amended by Stats. 1992, Ch. 427, Sec. 120.   Effective January 1, 1993.
+LAB-1197.xml    LAW_SECTION_TBL_13593.lob 26bf54e812ecb967a81d377f3d394406927b1bc35f27941c229d487590ac6176
+    Amended by Stats. 2015, Ch. 783, Sec. 2.   (AB 970)   Effective January 1, 2016.
+LAB-2751.xml    LAW_SECTION_TBL_56699.lob 8040d0edc79e4d25bb1765965ec103d14a2854b5de982651946b571ee458ccd8
+    Amended by Stats. 2012, Ch. 826, Sec. 1.   (AB 2675)   Effective January 1, 2013.
+LAB-2802.xml    LAW_SECTION_TBL_55457.lob c83b203b46422d097375e403310dfaac2c1ab064ce7b7ce67f87198ce1fa3810
+    Amended by Stats. 2015, Ch. 783, Sec. 4.   (AB 970)   Effective January 1, 2016.
