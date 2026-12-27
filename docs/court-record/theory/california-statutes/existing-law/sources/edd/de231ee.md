@@ -7,6 +7,8 @@ source-revision: "DE 231EE Rev. 9 (9-19)"
 source-sha256: f7e104218bca76bbba0a7d26dbbe5e175ca9dde6ac7e118ede5f6139e32fb758
 ---
 
+# DE 231EE — Exempt Employment
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ee.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -14,7 +16,7 @@ source-sha256: f7e104218bca76bbba0a7d26dbbe5e175ca9dde6ac7e118ede5f6139e32fb758
 <figcaption>E D D Employment Development Department Logo State of California INFORMATION SHEET</figcaption>
 </figure>
 
-# EXEMPT EMPLOYMENT
+## EXEMPT EMPLOYMENT
 
 The [California Unemployment Insurance Code](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo. legislature.ca.gov/faces/codes.xhtml) states that certain employees and specific types of employment are not subject to one or more payroll taxes, which include: Unemployment Insurance (UI), Employment Training Tax (ETT), State Disability Insurance\* <span class="small">\* Includes Paid Family Leave (PFL).</span> (SDI), and Personal Income Tax (PIT) withholding. Some exempt (not subject) services are discussed in separate information sheets in more detail (these will be noted in the following discussion by the listing of a DE 231 form). Below is a brief explanation of the more common exemptions. Unless otherwise stated, payments for these workers and services are reportable as PIT wages on the Quarterly Contribution Return and Report of Wages (Continuation) (DE 9C).
 
@@ -68,7 +70,7 @@ NOTE: Workers engaged in exempt employment may qualify for elective UI and/or SD
 
 - Workers who perform services that are not in the course of the employer’s trade or business are not subject to UI, ETT, SDI, and PIT withholding if they (1) receive only noncash payments or (2) are paid cash wages of less than \$50 and work fewer than 24 different days in that calendar quarter or fewer than 24 days in the preceding quarter. When either of these conditions apply, the payments are also not reportable as PIT wages. Refer to [Information Sheet: Casual Labor (DE 231K) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de231k.pdf) (edd.ca.gov/pdf_pub_ctr/ de231k.pdf) for more detailed information.
 
-## ADDITIONAL INFORMATION
+### ADDITIONAL INFORMATION
 
 The above is just a partial listing of the more common exemptions. Before applying the above exemptions or to obtain further information about exempt employees and services, employers should contact the Taxpayer Assistance Center at 1-888-745-3886 or visit their nearest [Employment Tax Office](https://www.edd.ca.gov/Office_Locator/) (edd.ca.gov/Office_Locator) listed in the [California Employer’s Guide (DE 44) (PDF, 2.4 MB)](https://edd.ca.gov/pdf_pub_ctr/de44.pdf) (edd.ca.gov/pdf_pub_ctr/de44.pdf) and on the [Employment Development Department](https://edd.ca.gov/) (EDD) website (edd.ca.gov). Additional information is also available through the EDD’s no-fee [payroll tax seminars](https://edd.ca.gov/payroll_tax_seminars) (seminars. edd.ca.gov/payroll_tax_seminars) and online courses.
 

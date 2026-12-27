@@ -7,23 +7,25 @@ source-revision: ""
 source-sha256: 0249042a710cd7ee9f22f91defcef9cab1429e8501fdd2d6e620ba6a535f6cac
 ---
 
+# IWC Order 17-2001 — Miscellaneous Employees
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle17.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 OFFICIAL NOTICE
 
-# INDUSTRIAL WELFARE COMMISSION ORDER NO. 17-2001
+INDUSTRIAL WELFARE COMMISSION ORDER NO. 17-2001
 
 REGULATING
 
-# WAGES, HOURS AND WORKING CONDITIONS IN THE
+WAGES, HOURS AND WORKING CONDITIONS IN THE
 
 MISCELLANEOUS EMPLOYEES
 
-## Effective January 1, 2002 as amended
+Effective January 1, 2002 as amended
 
 Please refer to IWC Order MW-2025 regarding application of the mandatory minimum wage and meal and lodging credits
 
-## This Order Must Be Posted Where Employees Can Read It Easily
+This Order Must Be Posted Where Employees Can Read It Easily
 
 Visit [www.dir.ca.gov](http://www.dir.ca.gov/)
 
@@ -38,7 +40,7 @@ IWC FORM 1117 (Rev. 12-2026) OSP 06 98775
 
 TAKE NOTICE: To employers and representatives of persons working in industries and occupations in the State of California: The Department of Industrial Relations amends and republishes the minimum wage and meals and lodging credits in the Industrial Welfare Commission’s Orders as a result of legislation enacted (SB 3, Ch. 4, Stats. 2016), and pursuant to section 1182.13 of the California Labor Code. The department also amends and republishes the minimum rate for exempt computer software employees in 1(B)(3) pursuant to section 515.5 of the Labor Code The updates, amendments and republishing make no other changes to this order.
 
-# 1. APPLICABILITY OF ORDER
+## 1. APPLICABILITY OF ORDER
 
 This wage order implements changes in the law as a result of the Legislature’s enactment of the “Eight-Hour-Day Restoration and Workplace Flexibility Act,” Stats. 1999, Ch. 134 (commonly referred to as AB 60).
 
@@ -72,14 +74,14 @@ This wage order implements changes in the law as a result of the Legislature’s
 
   - \(D\) The provisions of this order shall not apply to any individual participating in a national service program, such as AmeriCorps, carried out using assistance provided under Section 12571 of Title 42 of the United States Code. (See Stats. 2000, Ch. 365, amending Labor Code Section 1171.)
 
-# 2. DEFINITIONS
+## 2. DEFINITIONS
 
 - - \(A\) An “alternative workweek schedule” means any regularly scheduled workweek requiring an employee to work more than eight (8) hours in a 24-hour period.
   - \(B\) “Shift” means designated hours of work by an employee, with a designated beginning time and quitting time.
   - \(C\) “Workday” and “day” mean any consecutive 24-hour period beginning at the same time each calendar day.
   - \(D\) “Workweek” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
 
-# 3. ADMINISTRATIVE, EXECUTIVE, AND PROFESSIONAL EMPLOYEES
+## 3. ADMINISTRATIVE, EXECUTIVE, AND PROFESSIONAL EMPLOYEES
 
 The following provisions shall not apply to persons employed in administrative, executive, or professional capacities. No person shall be considered to be employed in an administrative, executive, or professional capacity unless the person is primarily engaged in the duties which meet the test of the exemption and earns a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. The duties that meet the tests of the exemption are one of the following set of conditions:
 
@@ -88,7 +90,7 @@ The following provisions shall not apply to persons employed in administrative, 
   - \(C\) For the purposes of this section, “full-time employment” means employment in which an employee is employed for 40 hours per week.
   - \(D\) For the purposes of this section, “primarily” means more than one-half of the employee’s work time.
 
-# 4. DAILY OVERTIME – GENERAL PROVISIONS
+## 4. DAILY OVERTIME – GENERAL PROVISIONS
 
 The following overtime provisions are applicable to employees 18 years of age or over and to employees 16 or 17 years of age who are not required by law to attend school and are not otherwise prohibited by law from engaging in the subject work. Such employees shall not be employed more than eight (8) hours in any workday or more than 40 hours in any workweek unless the employee receives one and one-half (1<sup>1</sup>/<sub>2</sub>) times such employee’s regular rate of pay for all hours worked over 40 hours in the workweek. Eight (8) hours of labor constitutes a day’s work. Employment beyond eight (8) hours in any workday or more than six (6) days in any workweek is permissible provided the employee is compensated for such overtime at not less than:
 
@@ -96,7 +98,7 @@ The following overtime provisions are applicable to employees 18 years of age or
   - \(B\) Double the employee’s regular rate of pay for all hours worked in excess of twelve (12) hours in any workday and for all hours worked in excess of eight (8) hours on the seventh (7<sup>th</sup>) consecutive day of work in a workweek.
   - \(C\) The overtime rate of compensation required to be paid to a nonexempt full-time salaried employee shall be computed by using the employee’s regular hourly salary as one-fortieth (1/40) of the employee’s weekly salary.
 
-# 5. ALTERNATIVE WORKWEEK SCHEDULES
+## 5. ALTERNATIVE WORKWEEK SCHEDULES
 
 - - \(A\) No employer shall be deemed to have violated the daily overtime provisions by instituting, pursuant to the election procedures set forth in this wage order, a regularly scheduled alternative workweek schedule of not more than ten (10) hours per day within a 40 hour workweek without the payment of an overtime rate of compensation. All work performed in any workday beyond the schedule established by the agreement up to 12 hours a day or beyond 40 hours per week shall be paid at one and one-half (1<sup>1</sup>/2) times the employee’s regular rate of pay. All work performed in excess of 12 hours per day and any work in excess of eight (8) hours on those days worked beyond the regularly scheduled number of workdays established by the alternative workweek agreement shall be paid at double the employee’s regular rate of pay. Any alternative workweek agreement adopted pursuant to this section shall provide for not less than four (4) hours of work in any shift. Nothing in this section shall prohibit an employer, at the request of the employee, to substitute one (1) day of work for another day of the same length in the shift provided by the alternative workweek agreement on an occasional basis to meet the personal needs of the employee without the payment of overtime. No hours paid at either one and one-half (1½) or double the regular rate of pay shall be included in determining when 40 hours have been worked for the purpose of computing overtime compensation.
   - \(B\) If an employer whose employees have adopted an alternative workweek agreement permitted by this order requires an employee to work fewer hours than those that are regularly scheduled by the agreement, the employer shall pay the employee overtime compensation at a rate of one and one-half (1½) times the employee’s regular rate of pay for all hours worked in excess of eight (8) hours, and double the employee’s regular rate of pay for all hours worked in excess of 12 hours for the day the employee is required to work the reduced hours.
@@ -117,26 +119,26 @@ The following overtime provisions are applicable to employees 18 years of age or
 - \(7\) Employees affected by a change in the work hours resulting from the adoption of an alternative workweek schedule may not be required to work those new work hours for at least 30 days after the announcement of the final results of the election.
 - \(8\) Employers shall not intimidate or coerce employees to vote either in support of or in opposition to a proposed alternative workweek. No employees shall be discharged or discriminated against for expressing opinions concerning the alternative workweek election or for opposing or supporting its adoption or repeal. However, nothing in this section shall prohibit an employer from expressing their position concerning that alternative workweek to the affected employees. A violation of this subsection shall be subject to Labor Code Section 98 et seq.
 
-# 6. MINORS
+## 6. MINORS
 
 VIOLATIONS OF CHILD LABOR LAWS are subject to civil penalties of \$500 to \$10,000 as well as to criminal penalties. Refer to Labor Code Sections 1285 to 1312 and 1390 to 1399 for additional restrictions on the employment of minors and for descriptions of criminal and civil penalties for violation of the child labor laws. Employers should ask school districts about any required work permits.
 
-# 7. COLLECTIVE BARGAINING AGREEMENTS
+## 7. COLLECTIVE BARGAINING AGREEMENTS
 
 - - \(A\) Sections 4 and 5 of this order shall not apply to any employee covered by a valid collective bargaining agreement if the agreement expressly provides for the wages, hours of work, and working conditions of the employees, and if the agreement provides premium wage rates for all overtime hours worked and a regular hourly rate of pay for those employees of not less than 30 percent more than the state minimum wage.
   - \(B\) Notwithstanding Section 7(A), where the employer and a labor organization representing employees of the employer have entered into a valid collective bargaining agreement pertaining to the hours of work of the employees, the requirement regarding the equivalent of one (1) day’s rest in seven (7) (see Section 5(G) above) shall apply, unless the agreement expressly provides otherwise.
 
-# 8. MAKEUP TIME
+## 8. MAKEUP TIME
 
 If an employer approves a written request of an employee to make up work time that is or would be lost as a result of a personal obligation of the employee, the hours of that makeup work time, if performed in the same workweek in which the work time was lost, may not be counted toward computing the total number of hours worked in a day for purposes of the overtime requirements, except for hours in excess of 11 hours of work in one (1) day or 40 hours of work in one workweek. If an employee knows in advance that they will be requesting makeup time for a personal obligation that will recur at a fixed time over a succession of weeks, the employee may request to make up work time for up to four (4) weeks in advance; provided, however, that the makeup work must be performed in the same week that the work time was lost. An employee shall provide a signed written request for each occasion that the employee makes a request to make up work time pursuant to this section. While an employer may inform an employee of this makeup time option, the employer is prohibited from encouraging or otherwise soliciting an employee to request the employer’s approval to take personal time off and make up the work hours within the same workweek pursuant to this section.
 
-# 9. MEAL PERIODS
+## 9. MEAL PERIODS
 
 - - \(A\) No employer shall employ any person for a work period of more than five (5) hours without a meal period of not less than 30 minutes, except that when a work period of not more than six (6) hours will complete the day’s work the meal period may be waived by mutual consent of the employer and the employee.
   - \(B\) An employer may not employ an employee for a work period of more than ten (10) hours per day without providing the employee with a second meal period of not less than 30 minutes, except that if the total hours worked is no more than 12 hours, the second meal period may be waived by mutual consent of the employer and the employee only if the first meal period was not waived.
   - \(C\) If an employer fails to provide an employee a meal period in accordance with the applicable provisions of this order, the employer shall pay the employee one (1) hour of pay at the employee’s regular rate of compensation for each workday that the meal period is not provided.
 
-# 10. PENALTIES
+## 10. PENALTIES
 
 In addition to any other civil or criminal penalty provided by law, any employer or any other person acting on behalf of the employer who violates, or causes to be violated, the provisions of this order, shall be subject to the civil penalty of:
 
@@ -145,11 +147,11 @@ In addition to any other civil or criminal penalty provided by law, any employer
   - \(C\) The affected employee shall receive payment of all wages recovered.
   - \(D\) The Labor Commissioner may also issue citations pursuant to Labor Code Section 1197.1 for non-payment of wages for overtime work in violation of this order.
 
-# 11. SEPARABILITY
+## 11. SEPARABILITY
 
 If the application of any provision of this order, or any section, subsection, subdivision, sentence, clause, phrase, word, or portion of this order should be held invalid or unconstitutional or unauthorized or prohibited by statute, the remaining provisions thereof shall not be affected thereby, but shall continue to be given full force and effect as if the part so held invalid or unconstitutional had not been included herein.
 
-# 12. POSTING OF ORDER
+## 12. POSTING OF ORDER
 
 Every employer shall keep a copy of this order posted in an area frequented by employees where it may be easily read during the workday. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this order and make it available to every employee upon request.
 

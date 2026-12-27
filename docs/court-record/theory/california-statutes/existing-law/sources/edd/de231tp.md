@@ -7,6 +7,8 @@ source-revision: "DE 231TP Rev. 2 (11-26)"
 source-sha256: c62a1af42bb2e6aa300fa8f00885913813079d80ebbee45a2e3e4d195fd9320e
 ---
 
+# DE 231TP — Types of Payments
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231tp.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -14,7 +16,7 @@ source-sha256: c62a1af42bb2e6aa300fa8f00885913813079d80ebbee45a2e3e4d195fd9320e
 <figcaption>EDD Employment Development Department - State of California Logo</figcaption>
 </figure>
 
-# Information Sheet Types of Payments
+## Information Sheet Types of Payments
 
 The following table lists special types of payments and shows whether California payroll taxes apply. For more details on how a payment is taxed, see the listed code section.
 
@@ -22,11 +24,11 @@ We also provide the [Information Sheet: Types of Employment (DE 231TE) (PDF)](ht
 
 Code references: [California Code of Regulations (CCR)](https://oal.ca.gov/publications/ccr/), [California Unemployment Insurance Code (CUIC)](https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=UIC&tocTitle=+Unemployment+Insurance+Code+-+UIC), [Internal Revenue Code (IRC)](https://www.law.cornell.edu/uscode/text/26), and the [Revenue and Taxation Code (RTC)](https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=RTC&tocTitle=+Revenue+and+Taxation+Code+-+RTC).
 
-## Treatments for Tax Purposes
+### Treatments for Tax Purposes
 
 Note: Employers who have elected the “cost of benefit reimbursable method” of financing Unemployment Insurance contributions or who have a negative reserve account balance are not required to contribute to the Employment Training Tax fund.
 
-### Adoption Assistance
+#### Adoption Assistance
 
 Payments as defined in Section 137 of the IRC.
 
@@ -95,7 +97,7 @@ Payments as defined in Section 137 of the IRC.
 </tbody>
 </table>
 
-### State of California \| Employment Development Department Back Pay Awards
+#### State of California \| Employment Development Department Back Pay Awards
 
 <table>
 <colgroup>
@@ -151,7 +153,7 @@ Payments as defined in Section 137 of the IRC.
 </tbody>
 </table>
 
-### Board of Director Fees
+#### Board of Director Fees
 
 A director of a corporation or association performing services in the capacity of a director.
 
@@ -192,7 +194,7 @@ Refer to [Information Sheet: Wages (DE 231A) (PDF)](https://edd.ca.gov/siteasset
 </tbody>
 </table>
 
-### Bonuses
+#### Bonuses
 
 Refer to [Information Sheet: Wages (DE 231A) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231a.pdf) and [Information Sheet: Personal Income Tax Withholding – Supplemental Wage Payments, Moving Expense Reimbursement – WARN Act Payments (DE 231PS) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ps.pdf).
 
@@ -225,7 +227,7 @@ Refer to [Information Sheet: Wages (DE 231A) (PDF)](https://edd.ca.gov/siteasset
 </tbody>
 </table>
 
-### Business Expenses
+#### Business Expenses
 
 <table>
 <colgroup>
@@ -270,7 +272,7 @@ Refer to [Information Sheet: Wages (DE 231A) (PDF)](https://edd.ca.gov/siteasset
 </tbody>
 </table>
 
-### Cafeteria Plan
+#### Cafeteria Plan
 
 Payments as defined in Section 125 of the IRC. (For purposes such as medical insurance, dental insurance, vision insurance, life insurance, dependent care assistance, and reimbursement of medical or hospital expenses.)
 
@@ -306,7 +308,7 @@ Refer to [Information Sheet: Taxability of Employee Benefits (DE 231EB) (PDF)](h
 </tbody>
 </table>
 
-### Commissions
+#### Commissions
 
 Refer to [Information Sheet: Wages (DE 231A) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231a.pdf) and [Information Sheet: Personal Income Tax Withholding – Supplemental Wage Payments, Moving Expense Reimbursement – WARN Act Payments (DE 231PS) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ps.pdf).
 
@@ -339,7 +341,7 @@ Refer to [Information Sheet: Wages (DE 231A) (PDF)](https://edd.ca.gov/siteasset
 </tbody>
 </table>
 
-### Compensation to any Member of a Limited Liability Company (LLC) Treated as a Corporation for Federal Income Tax Purposes
+#### Compensation to any Member of a Limited Liability Company (LLC) Treated as a Corporation for Federal Income Tax Purposes
 
 Refer to [Information Sheet: Limited Liability Entities (DE 231LLC) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231llc.pdf).
 
@@ -376,7 +378,7 @@ Refer to [Information Sheet: Limited Liability Entities (DE 231LLC) (PDF)](https
 </tbody>
 </table>
 
-### Debts Paid by Employer
+#### Debts Paid by Employer
 
 Amounts in lieu of cash wages offset by the employer.
 
@@ -423,7 +425,7 @@ Amounts in lieu of cash wages offset by the employer.
 </tbody>
 </table>
 
-### Deceased Employee Wages
+#### Deceased Employee Wages
 
 Wages paid to survivor or estate after the date of the employee’s death.
 
@@ -458,7 +460,7 @@ Wages paid to survivor or estate after the date of the employee’s death.
 </tbody>
 </table>
 
-### Dependent Care Assistance Programs
+#### Dependent Care Assistance Programs
 
 Payments as defined in Section 129 of the IRC.<sup>1</sup><span class="small"></span>
 
@@ -501,7 +503,7 @@ Payments as defined in Section 129 of the IRC.<sup>1</sup><span class="small"></
 </tbody>
 </table>
 
-### Dismissal or Severance Pay
+#### Dismissal or Severance Pay
 
 <table>
 <colgroup>
@@ -532,7 +534,7 @@ Payments as defined in Section 129 of the IRC.<sup>1</sup><span class="small"></
 </tbody>
 </table>
 
-### Educational Assistance
+#### Educational Assistance
 
 Payments as defined in Section 127 of the IRC. Undergraduate and graduate level courses are excluded up to the maximum amount that may be excluded from an employee’s gross income as defined in [Section 127 of the IRC](https://www.law.cornell.edu/uscode/text/26/127). Beginning January 1, 2027, the exclusion amount is adjusted annually for inflation under [Section 127 of the IRC](https://www.law.cornell.edu/uscode/text/26/127).
 
@@ -569,7 +571,7 @@ Payments as defined in Section 127 of the IRC. Undergraduate and graduate level 
 </tbody>
 </table>
 
-### Employee Achievement Awards
+#### Employee Achievement Awards
 
 Payments as defined in Section 74(c) of the IRC. Qualified plan awards not to exceed \$1,600. Nonqualified plan awards not to exceed \$400.
 
@@ -606,7 +608,7 @@ Payments as defined in Section 74(c) of the IRC. Qualified plan awards not to ex
 </tbody>
 </table>
 
-### Family Payments
+#### Family Payments
 
 Refer to [Information Sheet: Family Employment (DE 231FAM) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231fam.pdf).
 
@@ -676,7 +678,7 @@ Refer to [Information Sheet: Family Employment (DE 231FAM) (PDF)](https://edd.ca
 </tbody>
 </table>
 
-### Fringe Benefits
+#### Fringe Benefits
 
 Refer to [Information Sheet: Taxability of Employee Benefits (DE 231EB) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231eb.pdf).
 
@@ -770,7 +772,7 @@ Refer to [Information Sheet: Taxability of Employee Benefits (DE 231EB) (PDF)](h
 </tbody>
 </table>
 
-### Gifts
+#### Gifts
 
 Gifts of nominal value given as an expression of goodwill and not based on the rate of pay, length or degree of prior personal service, or required under the union agreement or contract of hire.
 
@@ -803,7 +805,7 @@ Gifts of nominal value given as an expression of goodwill and not based on the r
 </tbody>
 </table>
 
-### Group Legal Services
+#### Group Legal Services
 
 Provided by an employer to an employee, or to an employee’s spouse.
 
@@ -836,7 +838,7 @@ Provided by an employer to an employee, or to an employee’s spouse.
 </tbody>
 </table>
 
-### Health Plans
+#### Health Plans
 
 <table>
 <colgroup>
@@ -896,7 +898,7 @@ Provided by an employer to an employee, or to an employee’s spouse.
 </tbody>
 </table>
 
-### Health Savings Accounts (HSAs)
+#### Health Savings Accounts (HSAs)
 
 Contributions as defined in Section 106(d) of the IRC.
 
@@ -943,7 +945,7 @@ Contributions as defined in Section 106(d) of the IRC.
 </tbody>
 </table>
 
-### Life Insurance Premiums Paid on Behalf of Employees
+#### Life Insurance Premiums Paid on Behalf of Employees
 
 <table>
 <colgroup>
@@ -977,7 +979,7 @@ Contributions as defined in Section 106(d) of the IRC.
 </tbody>
 </table>
 
-### Lodging
+#### Lodging
 
 Special rules apply to household employers. Refer to [Information Sheet: Household Employment (DE 231L) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231l.pdf) and [Household Employer’s Guide (DE 8829) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de8829.pdf).
 
@@ -1012,7 +1014,7 @@ Special rules apply to household employers. Refer to [Information Sheet: Househo
 </tbody>
 </table>
 
-### Meals
+#### Meals
 
 Special rules apply to household employers. Refer to [Information Sheet: Household Employment (DE 231L) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231l.pdf) and [Household Employer’s Guide (DE 8829) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de8829.pdf).
 
@@ -1048,7 +1050,7 @@ Special rules apply to household employers. Refer to [Information Sheet: Househo
 </tbody>
 </table>
 
-### Moving Expenses
+#### Moving Expenses
 
 <table>
 <colgroup>
@@ -1099,7 +1101,7 @@ Special rules apply to household employers. Refer to [Information Sheet: Househo
 </tbody>
 </table>
 
-### Noncash Payments
+#### Noncash Payments
 
 Refer to “Lodging” and “Meals” sections in this table.
 
@@ -1149,7 +1151,7 @@ Refer to “Lodging” and “Meals” sections in this table.
 </tbody>
 </table>
 
-### Railroad Retirement Tax Act and Railroad Unemployment Insurance Act
+#### Railroad Retirement Tax Act and Railroad Unemployment Insurance Act
 
 Payments to employees covered by these acts.
 
@@ -1182,7 +1184,7 @@ Payments to employees covered by these acts.
 </tbody>
 </table>
 
-### Retirement and Pension Plans
+#### Retirement and Pension Plans
 
 Refer to [Information Sheet: Withholding From Pensions, Annuities, and Certain Other Deferred Income (DE 231P) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231p.pdf).
 
@@ -1374,7 +1376,7 @@ Refer to [Information Sheet: Withholding From Pensions, Annuities, and Certain O
 </tbody>
 </table>
 
-### Salary Advances
+#### Salary Advances
 
 <table>
 <colgroup>
@@ -1409,7 +1411,7 @@ Refer to [Information Sheet: Withholding From Pensions, Annuities, and Certain O
 </tbody>
 </table>
 
-### Scholarship Payments, Fellowship Grants, Tuition Reductions, or Stipend Award
+#### Scholarship Payments, Fellowship Grants, Tuition Reductions, or Stipend Award
 
 Payments as defined in Section 117 of the IRC.
 
@@ -1446,7 +1448,7 @@ Payments as defined in Section 117 of the IRC.
 </tbody>
 </table>
 
-### Sick Pay Paid by Third-Party Payers
+#### Sick Pay Paid by Third-Party Payers
 
 Such as insurance companies or trusts: Reporting is the responsibility of the last employer if timely notified by the payer. Refer to [Information Sheet: Third-Party Sick Pay (DE 231R) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231r.pdf).
 
@@ -1534,7 +1536,7 @@ Such as insurance companies or trusts: Reporting is the responsibility of the la
 </tbody>
 </table>
 
-### Sickness or Accident Disability Payments
+#### Sickness or Accident Disability Payments
 
 <table>
 <colgroup>
@@ -1605,7 +1607,7 @@ Such as insurance companies or trusts: Reporting is the responsibility of the la
 </tbody>
 </table>
 
-### Stock Options
+#### Stock Options
 
 Refer to [Information Sheet: Stock Options (DE 231SK) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231sk.pdf).
 
@@ -1714,7 +1716,7 @@ Refer to [Information Sheet: Stock Options (DE 231SK) (PDF)](https://edd.ca.gov/
 </tbody>
 </table>
 
-### Supplemental Unemployment Compensation Plan Benefits
+#### Supplemental Unemployment Compensation Plan Benefits
 
 Paid under an employer’s plan.
 
@@ -1747,7 +1749,7 @@ Paid under an employer’s plan.
 </tbody>
 </table>
 
-### Supplemental Wages
+#### Supplemental Wages
 
 <table>
 <colgroup>
@@ -1778,7 +1780,7 @@ Paid under an employer’s plan.
 </tbody>
 </table>
 
-### Tips
+#### Tips
 
 Refer to [Information Sheet: Tips (DE 231T) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231t.pdf).
 
@@ -1840,7 +1842,7 @@ Refer to [Information Sheet: Tips (DE 231T) (PDF)](https://edd.ca.gov/siteassets
 </tbody>
 </table>
 
-### Tuition Programs
+#### Tuition Programs
 
 Payments as defined in Section 17140 of the RTC, including Golden State Scholarshare Trust account.
 
@@ -1898,7 +1900,7 @@ Payments as defined in Section 17140 of the RTC, including Golden State Scholars
 </tbody>
 </table>
 
-### Vacation Pay, Sick Pay, and Holiday Pay
+#### Vacation Pay, Sick Pay, and Holiday Pay
 
 Only when earned, but not paid, prior to termination of employment due to a voluntary quit, discharge, or layoff due to lack of work with no specific date to return to work.
 
@@ -1931,7 +1933,7 @@ Only when earned, but not paid, prior to termination of employment due to a volu
 </tbody>
 </table>
 
-### Worker Adjustment and Retraining Notification (WARN)
+#### Worker Adjustment and Retraining Notification (WARN)
 
 Payments received by an individual from an employer who has failed to provide the advance notice of a facility closure as required by federal and California WARN legislation.
 
@@ -1964,7 +1966,7 @@ Payments received by an individual from an employer who has failed to provide th
 </tbody>
 </table>
 
-### Workers’ Compensation
+#### Workers’ Compensation
 
 <table>
 <colgroup>
@@ -1995,7 +1997,7 @@ Payments received by an individual from an employer who has failed to provide th
 </tbody>
 </table>
 
-## For More Help
+### For More Help
 
 - Phone: Taxpayer Assistance Center at 1-888-745-3886.
 - Phone: If outside the United States or Canada, call 1-916-464-3502.

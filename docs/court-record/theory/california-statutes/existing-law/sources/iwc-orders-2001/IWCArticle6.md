@@ -7,6 +7,8 @@ source-revision: "IWC FORM 1106 (Rev. 11/2018)"
 source-sha256: c68896646a22c4e47e168ffe37a7c5bb0fd38213b6869067236d69c1dd54c51d
 ---
 
+# IWC Order 6-2001 — Laundry, Linen Supply, Dry Cleaning and Dyeing Industry
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle6.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -18,7 +20,7 @@ OFFICIAL NOTICE
 
 INDUSTRIAL WELFARE COMMISSION ORDER NO. 6-2001 REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE
 
-# LAUNDRY, LINEN SUPPLY, DRY CLEANING AND DYEING INDUSTRY
+LAUNDRY, LINEN SUPPLY, DRY CLEANING AND DYEING INDUSTRY
 
 Effective January 1, 2002 as amended
 

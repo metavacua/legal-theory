@@ -7,6 +7,8 @@ source-revision: "IWC FORM 1114 (Rev. 12/2026)"
 source-sha256: c80a949843c54ba57eb54ffa86701c920643a6e9a594f19461fa50a5d643ad80
 ---
 
+# IWC Order 14-2001 — Agricultural Occupations
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle14.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 IWC FORM 1114 (Rev. 12/2026) OSP 06 98772
@@ -18,17 +20,17 @@ IWC FORM 1114 (Rev. 12/2026) OSP 06 98772
 
 OFFICIAL NOTICE
 
-# INDUSTRIAL WELFARE COMMISSION ORDER NO. 14-2001
+INDUSTRIAL WELFARE COMMISSION ORDER NO. 14-2001
 
 REGULATING
 
-# WAGES, HOURS AND WORKING CONDITIONS IN THE
+WAGES, HOURS AND WORKING CONDITIONS IN THE
 
 AGRICULTURAL OCCUPATIONS
 
-## Effective January 1, 2001 as amended
+Effective January 1, 2001 as amended
 
-## This Order Must Be Posted Where Employees Can Read It Easily
+This Order Must Be Posted Where Employees Can Read It Easily
 
 Visit [www.dir.ca.gov](http://www.dir.ca.gov/)
 
@@ -43,7 +45,7 @@ TAKE NOTICE: To employers and representatives of persons working in industries a
 
 Employers and representatives of persons working in the industry and occupations to which this order applies should note that, except as set forth in Labor Code Section 860 and subdivision (a) of Labor Code Section 862, which are reflected in Section 3 of this order, all other provisions of Division 2, Part 2, Chapter 1 of the Labor Code (commencing with Section 500) regarding compensation for overtime work shall apply to workers in an agricultural occupation commencing January 1, 2017. (See Labor Code Section 861.) Where this order is inconsistent with Division 2, Part 2, Chapter 6 of the Labor Code (the Phase-In Overtime for Agricultural Workers Act of 2016, which incorporates Chapter 1 as stated), Chapter 6 of the Labor Code governs, including the applicable effective dates, unless this order provides greater protections or benefits to agricultural employees. (See Labor Code Section 864.)
 
-1\. APPLICABILITY OF ORDER.
+## 1. APPLICABILITY OF ORDER.
 
 This order shall apply to all persons employed in an agricultural occupation whether paid on a time, piece rate, commission, or other basis, except that:
 
@@ -55,7 +57,7 @@ This order shall apply to all persons employed in an agricultural occupation whe
 - \(G\) Section 3 of this order shall apply to an employee licensed pursuant to Article 3 (commencing with Section 7850) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code who serves as a crew member on a commercial fishing vessel. On or after January 1, 2025, Section 3(A)(1) overtime standards shall apply to a licensed crew member, regardless of the size of the employer. Section 3(A)(2) phase-in overtime standards shall apply to a licensed crew member employed by a large employer (more than 25 employees) beginning January 1, 2019, and shall apply to a licensed crew member employed by a small employer (25 or fewer employees) beginning January 1, 2022.
 - \(H\) The provisions of this order that only refer to goat herders, effective September 27, 2022 through June 30, 2026 and September 18, 2026 through December 31, 2028, shall expire on January 1, 2029, and goat herders will be afterward protected under the general provisions of this order unless the Legislature amends Labor Code section 2695.4 to extend special provisions for goat herders.
 
-2\. DEFINITIONS
+## 2. DEFINITIONS
 
 \(A\) “Commission” means the Industrial Welfare Commission of the State of California.
 
@@ -125,7 +127,7 @@ This order shall apply to all persons employed in an agricultural occupation whe
 
 \(T\) “Workweek” means any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
 
-3\. HOURS AND DAYS OF WORK
+## 3. HOURS AND DAYS OF WORK
 
 \(A\) The following overtime provisions are applicable to employees eighteen (18) years of age or over and to employees sixteen (16) or seventeen (17) years of age who are not required by law to attend school:
 
@@ -171,7 +173,7 @@ This order shall apply to all persons employed in an agricultural occupation whe
 
 (See Labor Code Section 514)
 
-4\. MINIMUM WAGES
+## 4. MINIMUM WAGES
 
 - - \(A\) Except as provided in Subsections (E) and (F) of this section, every employer, regardless of the number of employees, shall pay to each employee wages not less than the following:
 
@@ -187,7 +189,7 @@ Employees treated as employed by a single qualified taxpayer pursuant to Revenue
 
 \(B\) Every employer shall pay to each employee, on the established payday for the period involved, not less than the applicable minimum wage for all hours worked in the payroll period, whether the remuneration is measured by time, piece, commission, or otherwise. (C) When an employee works a split shift, one (1) hour’s pay at the minimum wage shall be paid in addition to the minimum wage for that workday, except when the employee resides at the place of employment. (D) The provisions of this section shall not apply to apprentices regularly indentured under the State Division of Apprenticeship Standards. (E) The monthly minimum wage for sheepherders, or effective September 27, 2022 through June 30, 2026 and September 18, 2026 through December 31, 2028 for goat herders, employed on a regularly scheduled 24-hour shift on a seven-day-aweek “on call” basis shall be the following: (1) For employers, regardless of the number of employees: effective January 1, 2027, \$3,093.43; effective January 1, 2026, \$3,004.50; effective January 1, 2025, \$2,933.51 per month; effective January 1, 2024, \$2,844.48 per month. Payment of the monthly minimum wage does not relieve an employer of the obligation to compensate for overtime work as required in Section 3 of this order. (2) Wages paid to sheepherders or, effective September 27, 2022 through June 30, 2026 and September 18, 2026 through December 31, 2028 to goat herders, shall not be offset by meals or lodging provided by the employer. (F) Minimum Wage for Certain Agricultural Employees. Commencing on January 1, 2027, an employee covered under Labor Code section 1208 shall be paid not less than the minimum wage rate for all hours worked in accordance with Labor Code section 1208(a)-(b) and applicable Minimum Wage Order – Supplement for Certain Agricultural Employees.
 
-5\. REPORTING TIME PAY
+## 5. REPORTING TIME PAY
 
 \(A\) Each workday an employee is required to report for work and does report, but is not put to work or is furnished less than half said employee’s usual or scheduled day’s work, the employee shall be paid for half the usual or scheduled day’s work, but in no event for less than two (2) hours nor more than four (4) hours, at the employee’s regular rate of pay, which shall not be less than the minimum wage.
 
@@ -203,7 +205,7 @@ Employees treated as employed by a single qualified taxpayer pursuant to Revenue
 
 \(D\) This section shall not apply to an employee on paid standby status who is called to perform assigned work at a time other than the employee’s scheduled reporting time.
 
-6\. LICENSES FOR DISABLED WORKERS
+## 6. LICENSES FOR DISABLED WORKERS
 
 \(A\) An existing license may be renewed by the Division authorizing employment of a person whose earning capacity is impaired by physical disability or mental deficiency at less than the minimum wage pursuant to the requirements in Labor Code section 1191(a). Such licenses shall be granted only upon joint application of an employer and employee and employee’s representative if any. This subsection is operative only until January 1, 2025, or until the phase-out plan described in Labor Code section 1191(c) is released, whichever is later.
 
@@ -215,7 +217,7 @@ NOTE: The State Council on Developmental Disabilities released its first report 
 
 (See Labor Code Sections 1191 and 1191.5)
 
-7\. RECORDS
+## 7. RECORDS
 
 \(A\) Every employer shall keep accurate information with respect to each employee including the following:
 
@@ -239,11 +241,11 @@ NOTE: The State Council on Developmental Disabilities released its first report 
 
 \(E\) All required records shall be in the English language and in ink or other indelible form, properly dated, showing month, day, and year, and shall be kept on file by the employer for at least three (3) years at the place of employment or at a central location within the State of California. An employee’s records shall be available for inspection by the employee upon reasonable request.
 
-8\. CASH SHORTAGE AND BREAKAGE
+## 8. CASH SHORTAGE AND BREAKAGE
 
 No employer shall make any deduction from the wage or require any reimbursement from an employee for any cash shortage, breakage, or loss of equipment, unless it can be shown that the shortage, breakage, or loss is caused by a dishonest or willful act, or by the gross negligence of the employee.
 
-9\. UNIFORMS AND EQUIPMENT
+## 9. UNIFORMS AND EQUIPMENT
 
 \(A\) When uniforms are required by the employer to be worn by the employee as a condition of employment, such uniforms shall be provided and maintained by the employer. The term “uniform” includes wearing apparel and accessories of distinctive design or color. NOTE: This section shall not apply to protective apparel regulated by the Occupational Safety and Health Standards Board.
 
@@ -251,7 +253,7 @@ No employer shall make any deduction from the wage or require any reimbursement 
 
 \(C\) A reasonable deposit may be required as security for the return of the items furnished by the employer under provisions of subsections (A) and (B) of this section upon issuance of a receipt to the employee for such deposit. Such deposits shall be made pursuant to Section 400 and following of the Labor Code or an employer with the prior written authorization of the employee may deduct from the employee’s last check the cost of an item furnished pursuant to (A) and (B) above in the event said item is not returned. No deduction shall be made at any time for normal wear and tear. All items furnished by the employer shall be returned by the employee upon completion of the job.
 
-10\. Meals and Lodging.
+## 10. Meals and Lodging.
 
 \(A\) “Meal” means an adequate, well-balanced serving of a variety of wholesome, nutritious foods.
 
@@ -375,7 +377,7 @@ No employer shall make any deduction from the wage or require any reimbursement 
 
 Such housing shall be inspected and approved annually by an inspector from the Employment Development Department unless the employer receives a statement in writing from the Employment Development Department that there are no such inspectors available.
 
-11\. MEAL PERIODS
+## 11. MEAL PERIODS
 
 \(A\) An employer may not employ an employee for a work period of more than five (5) hours without providing the employee with a meal period of not less than 30 minutes, except that when a work period of not more than six (6) hours will complete the day’s work the meal period may be waived by mutual consent of employer and employee. Unless the employee is relieved of all duty during a 30 minute meal period, the meal period shall be considered an “on duty” meal period and counted as time worked. An “on duty” meal period shall be permitted only when the nature of the work prevents an employee from being relieved of all duty and when by written agreement between the parties an on-the-job paid meal period is agreed to. An employer of a sheepherder or goat herder may be relieved of this obligation if a meal period of 30 minutes cannot reasonably be provided because no one is available to relieve a sheepherder or goat herder tending flock alone on that day. Where a meal period of 30 minutes can be provided but not without interruption, a sheepherder or goat herder shall be allowed to complete the meal period during that day.
 
@@ -383,15 +385,15 @@ Such housing shall be inspected and approved annually by an inspector from the E
 
 (See Labor Code Section 512)
 
-12\. REST PERIODS
+## 12. REST PERIODS
 
 Every employer shall authorize and permit all employees to take rest periods, which insofar as practicable shall be in the middle of each work period. The authorized rest period time shall be based on the total hours worked daily at the rate of ten (10) minutes net rest time per four (4) hours or major fraction thereof. However, a rest period need not be authorized for employees whose total daily work time is less than three and one-half (3½) hours. Authorized rest period time shall be counted, as hours worked for which there shall be no deduction from wages. This section applies to sheepherders and goat herders to the extent practicable.
 
-13\. SEATS
+## 13. SEATS
 
 When the nature of the work reasonably permits the use of seats, suitable seats shall be provided for employees working on or at a machine.
 
-14\. OTHER WORKING CONDITIONS APPLICABLE TO SHEEPHERDERS AND GOAT HERDERS
+## 14. OTHER WORKING CONDITIONS APPLICABLE TO SHEEPHERDERS AND GOAT HERDERS
 
 Sheepherders and, effective September 27, 2022 through June 30, 2026 and September 18, 2026 through December 31, 2028 goat herders, shall be provided with all of the following at each work site:
 
@@ -401,19 +403,19 @@ Sheepherders and, effective September 27, 2022 through June 30, 2026 and Septemb
 
 \(C\) Visitor access to the herder’s housing.
 
-15\. EXEMPTIONS
+## 15. EXEMPTIONS
 
 If, in the opinion of the Division after due investigation, it is found that the enforcement of any provisions in Section 7, Records; Section 12, Rest Periods; or Section 13, Seats, would not materially affect the welfare or comfort of employees and would work an undue hardship on the employer, exemption may be made at the discretion of the Division. Such exemptions shall be in writing to be effective and may be revoked after reasonable notice is given in writing. Application for exemption shall be made by the employer or by the employee and/or the employee’s representative to the Division in writing. A copy of the application is filed with the Division.
 
-16\. FILING REPORTS
+## 16. FILING REPORTS
 
 (See Labor Code, Section 1174(a))
 
-17\. INSPECTION
+## 17. INSPECTION
 
 (See Labor Code, Section 1174)
 
-18\. PENALTIES
+## 18. PENALTIES
 
 (See Labor Code, Section 1199)
 
@@ -441,11 +443,11 @@ If, in the opinion of the Division after due investigation, it is found that the
 
 \(E\) The Labor Commissioner may also issue citations pursuant to Labor Code Section 1197.1 for non-payment of wages for overtime work in violation of this order.
 
-19\. SEPARABILITY
+## 19. SEPARABILITY
 
 If the application of any provision of this order, or any section, subsection, subdivision, sentence, clause, phrase, word, or portion of this order should be held invalid or unconstitutional or unauthorized or prohibited by statute, the remaining provisions thereof shall not be affected thereby, but shall continue to be given full force and effect as if the part so held invalid or unconstitutional had not been included herein.
 
-20\. POSTING OF ORDER
+## 20. POSTING OF ORDER
 
 Every employer shall keep a copy of this order posted in an area frequented by employees where it may be easily read during the workday. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this order and make it available to every employee upon request. A copy of this order shall be posted and made available in a language understood by the sheepherder or goat herder.
 

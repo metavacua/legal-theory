@@ -7,6 +7,8 @@ source-revision: "IWC FORM 1104 (Rev. 11/2018)"
 source-sha256: cc4fb0d2acd6b710f1a9b729f7b6ea975228abb780b8c853861631da07d8e3a7
 ---
 
+# IWC Order 4-2001 — Professional, Technical, Clerical, Mechanical and Similar Occupations
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle4.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -18,7 +20,7 @@ OFFICIAL NOTICE
 
 INDUSTRIAL WELFARE COMMISSION ORDER NO. 4-2001 REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE
 
-# PROFESSIONAL, TECHNICAL, CLERICAL, MECHANICAL AND SIMILAR OCCUPATIONS
+PROFESSIONAL, TECHNICAL, CLERICAL, MECHANICAL AND SIMILAR OCCUPATIONS
 
 Effective January 1, 2002 as amended
 

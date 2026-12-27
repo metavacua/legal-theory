@@ -7,6 +7,8 @@ source-revision: ""
 source-sha256: c5ba096eacaedf2cd79bd00d6be9b22ea96ce720e2bb292fb785d9659f43cb2f
 ---
 
+# IWC Order 7-2001 — Mercantile Industry
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle7.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -18,7 +20,7 @@ OFFICIAL NOTICE
 
 INDUSTRIAL WELFARE COMMISSION ORDER NO. 7-2001 REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE
 
-# MERCANTILE INDUSTRY
+MERCANTILE INDUSTRY
 
 Effective July 1, 2014 as amended
 

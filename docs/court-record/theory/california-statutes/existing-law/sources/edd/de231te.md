@@ -7,6 +7,8 @@ source-revision: "DE 231TE Rev. 1 (5-16)"
 source-sha256: b4f1e990cf96c6ec5bf6c48a60ece35f0b37bc03efaa6509b1e7133ff53c8606
 ---
 
+# DE 231TE — Types of Employment
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231te.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -14,7 +16,7 @@ source-sha256: b4f1e990cf96c6ec5bf6c48a60ece35f0b37bc03efaa6509b1e7133ff53c8606
 <figcaption>EDD Employment Development Department State of California logo</figcaption>
 </figure>
 
-# TYPES OF EMPLOYMENT
+## TYPES OF EMPLOYMENT
 
 The following table identifies special classes of employment and whether the type of employment is subject to California payroll taxes. For additional information on the taxability for a particular type of employment, refer to the code section(s) noted under the specific tax. If you have questions regarding an individual’s proper status in working for/with you, please contact the Taxpayer Assistance Center at 888-745-3886.
 
@@ -746,7 +748,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tbody>
 </table>
 
-## Page 17 of 17 \*Refer to page 17 for endnotes. Endnotes
+### Page 17 of 17 \*Refer to page 17 for endnotes. Endnotes
 
 - 1 Employers who have elected the “cost of benefits method” (i.e., “reimbursable method”) of financing Unemployment Insurance Fund or who have a negative reserve account balance are not required to contribute to the Employment Training Tax Fund.
 
@@ -784,7 +786,7 @@ Note: A registered domestic partner means an individual partner in a domestic re
 
 The California Unemployment Insurance Code is available online at [www.leginfo.ca.gov/calaw.html](https://codes.findlaw.com/ca/unemployment-insurance-code/).
 
-### ADDITIONAL INFORMATION
+#### ADDITIONAL INFORMATION
 
 For further assistance, please contact the Taxpayer Assistance Center at 888-745-3886 or visit your local Employment Tax Office listed in the California Employer’s Guide ([DE 44](http://www.edd.ca.gov/pdf_pub_ctr/de44.pdf)) and on the EDD website at [www.edd.ca.gov/Office_Locator/](http://www.edd.ca.gov/Office_Locator/). Additional information is also available through the EDD no-fee payroll tax seminars and online courses. View the in-person and online course offerings on the EDD website at [http://www.edd.ca.gov/Payroll_Tax_Seminars/](https://edd.ca.gov/payroll_tax_seminars).
 

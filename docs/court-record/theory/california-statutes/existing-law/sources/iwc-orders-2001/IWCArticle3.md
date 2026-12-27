@@ -7,6 +7,8 @@ source-revision: "IWC FORM 1103 (Rev. 11/2018)"
 source-sha256: 61e0a7c4087174ea7012cf16575ac2ff38934d4a52418c97956a193b657e4caf
 ---
 
+# IWC Order 3-2001 — Canning, Freezing and Preserving Industry
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle3.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -18,7 +20,7 @@ OFFICIAL NOTICE
 
 INDUSTRIAL WELFARE COMMISSION ORDER NO. 3-2001 REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE
 
-# CANNING, FREEZING, AND PRESERVING INDUSTRY
+CANNING, FREEZING, AND PRESERVING INDUSTRY
 
 Effective January 1, 2001 as amended
 

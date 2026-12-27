@@ -7,6 +7,8 @@ source-revision: "DE 231NP Rev. 5 (9-19)"
 source-sha256: b779fa2adb098503a88f5df67ca94c6de6ea4f175f0ccbd0b666011db45d99bf
 ---
 
+# DE 231NP — Nonprofit and/or Public Entities
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231np.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -14,9 +16,9 @@ source-sha256: b779fa2adb098503a88f5df67ca94c6de6ea4f175f0ccbd0b666011db45d99bf
 <figcaption>E D D Employment Development Department - State of California. INFORMATION SHEET.</figcaption>
 </figure>
 
-# NONPROFIT AND/OR PUBLIC ENTITIES
+## NONPROFIT AND/OR PUBLIC ENTITIES
 
-## NONPROFIT ENTITIES
+### NONPROFIT ENTITIES
 
 Nonprofit entities are subject to Unemployment Insurance (UI), Employment Training Tax (ETT), State Disability Insurance\* <span class="small">\*Includes Paid Family Leave (PFL).</span> (SDI), and state Personal Income Tax (PIT) withholding. However, nonprofit entities that have an exemption under section 501(c)(3) of the [Internal Revenue Code](https://www.law.cornell.edu/uscode/text/26) (IRC) (law.cornell.edu/uscode/text/26) have a choice in the method of financing their unemployment costs. A nonprofit entity may elect to:
 
@@ -25,7 +27,7 @@ Nonprofit entities are subject to Unemployment Insurance (UI), Employment Traini
 
 To elect the reimbursable method, a nonprofit employer must file a [Selection of Financing Method by a Nonprofit Organization Described in Section 501(c)(3) of the Internal Revenue Code (DE 1SNP) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de1snp.pdf) (edd.ca.gov/pdf_pub_ctr/de1snp.pdf), as well as the [Nonprofit Employers Registration and Update Form (DE 1NP) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de1np.pdf) (edd.ca.gov/pdf_pub_ctr/de1np.pdf), when registering. If the DE 1SNP is filed at a later date, it will be effective the first day of the quarter in which it is filed.
 
-### Special Exclusions - Nonprofit Entities
+#### Special Exclusions - Nonprofit Entities
 
 The following persons who work for religious, charitable, educational, and other nonprofit organizations described in section 501(c)(3) of the IRC are excluded from UI and SDI coverage:
 
@@ -47,7 +49,7 @@ Nonprofit entities that have an exemption under section 501(c)(3) of the IRC may
 
 For additional information on elective coverage, refer to [Information Sheet: Specialized Coverage (DE 231SC) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de231sc.pdf) (edd.ca.gov/pdf_pub_ctr/de231sc.pdf).
 
-## PUBLIC ENTITIES
+### PUBLIC ENTITIES
 
 Public entities include:
 
@@ -65,7 +67,7 @@ A public entity must withhold PIT and provide for UI coverage through an experie
 
 The SDI withholding is not required but coverage may be extended upon request under certain circumstances. For additional information, refer to the DE 231SC.
 
-### Special Exclusions - Public Entities
+#### Special Exclusions - Public Entities
 
 The following employees of public entities are excluded from UI and SDI coverage:
 
@@ -105,7 +107,7 @@ The following employees of public entities are excluded from UI and SDI coverage
 
 Public entities may elect coverage for UI for exempt workers listed above, either for all such workers or each specific type of worker.
 
-## ADDITIONAL INFORMATION
+### ADDITIONAL INFORMATION
 
 For further information regarding requirements and/or exclusions for nonprofit and public entities, please contact the Taxpayer Assistance Center at 1-888-745-3886 or visit your local [Employment Tax Office](https://www.edd.ca.gov/Office_Locator/) (edd.ca.gov/ Office_Locator) listed in the [California Employer’s Guide (DE 44) (PDF, 2.4 MB)](https://www.edd.ca.gov/pdf_pub_ctr/de44.pdf) (edd.ca.gov/pdf_pub_ctr/de44.pdf) and on the [Employment Development Department](https://edd.ca.gov/) (EDD) (edd.ca.gov) website. Additional information is also available through the EDD’s no-fee [payroll tax seminars](https://edd.ca.gov/payroll_tax_seminars) (seminars.edd.ca.gov/payroll_tax_seminars).
 

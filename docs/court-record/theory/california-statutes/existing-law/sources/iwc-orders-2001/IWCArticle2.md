@@ -7,6 +7,8 @@ source-revision: "IWC FORM 1102 (Rev. 11/2018)"
 source-sha256: 07277d43408c97f371525974c16dbe3dd4ce7f86924127cf4ae8de54e865cc3e
 ---
 
+# IWC Order 2-2001 — Personal Service Industry
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle2.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -18,7 +20,7 @@ OFFICIAL NOTICE
 
 INDUSTRIAL WELFARE COMMISSION ORDER NO. 2-2001 REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE
 
-# PERSONAL SERVICE INDUSTRY
+PERSONAL SERVICE INDUSTRY
 
 Effective January 1, 2001 as amended
 

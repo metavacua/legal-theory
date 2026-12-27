@@ -7,6 +7,8 @@ source-revision: "IWC FORM 1109 (Rev. 11/2018)"
 source-sha256: 63335fc10aea18edb373a74d3712fd97a05576de83e049545376b4156806a9c5
 ---
 
+# IWC Order 9-2001 — Transportation Industry
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle9.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -18,7 +20,7 @@ OFFICIAL NOTICE
 
 INDUSTRIAL WELFARE COMMISSION ORDER NO. 9-2001 REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE
 
-# TRANSPORTATION INDUSTRY
+TRANSPORTATION INDUSTRY
 
 Effective July 1, 2002 as amended
 

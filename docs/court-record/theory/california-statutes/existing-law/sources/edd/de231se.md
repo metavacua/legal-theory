@@ -7,6 +7,8 @@ source-revision: "DE 231SE Rev. 8 (9-17)"
 source-sha256: dcc744580dcb146fa0319c2a906b489031fc347d81a2f6bc1fe08d2d4496b745
 ---
 
+# DE 231SE — Statutory Employees — Unemployment Insurance (UI), Employment Training Tax (ETT), and State Disability Insurance (SDI)
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231se.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -14,19 +16,19 @@ source-sha256: dcc744580dcb146fa0319c2a906b489031fc347d81a2f6bc1fe08d2d4496b745
 <figcaption>E D D Employment Development Department Logo of State of California INFORMATION SHEET</figcaption>
 </figure>
 
-# STATUTORY EMPLOYEES
+## STATUTORY EMPLOYEES
 
-## UNEMPLOYMENT INSURANCE (UI), EMPLOYMENT TRAINING TAX (ETT), AND STATE DISABILITY INSURANCE\* <span class="small">\*Includes Paid Family Leave (PFL).</span> (SDI)
+### UNEMPLOYMENT INSURANCE (UI), EMPLOYMENT TRAINING TAX (ETT), AND STATE DISABILITY INSURANCE\* <span class="small">\*Includes Paid Family Leave (PFL).</span> (SDI)
 
 A statutory employee is defned as an employee by law under a specifc statute. Generally, most individuals are determined to be employees under common law (see Information Sheet: Employment, [DE 231](http://www.edd.ca.gov/pdf_pub_ctr/de231.pdf)). However, certain groups of workers have been specifcally covered by the law for UI, ETT, and SDI purposes. These groups are considered statutory employees.
 
-### Corporate Offcers as Statutory Employees
+#### Corporate Offcers as Statutory Employees
 
 Under Section 621(a) of the California Unemployment Insurance Code [(CUIC),](http://leginfo.legislature.ca.gov/faces/codes.xhtml) a statutory employee includes any officer of a corporation.
 
 Refer to Information Sheet: Payments to Corporate Officers, [DE 231PC,](http://www.edd.ca.gov/pdf_pub_ctr/de231pc.pdf) for additional information.
 
-### Agent/Commission Drivers, Traveling/City Salespersons, and Home Workers as Statutory Employees
+#### Agent/Commission Drivers, Traveling/City Salespersons, and Home Workers as Statutory Employees
 
 Statutory employees include workers performing services for an individual or entity (the principal) in a continuing relationship as:
 
@@ -42,7 +44,7 @@ Services provided by these groups are covered if:
 
 Refer to Information Sheet: Salespersons, [DE 231N,](http://www.edd.ca.gov/pdf_pub_ctr/de231n.pdf) for more detailed information on agent-driver, commission-driver, and traveling or city salesperson.
 
-### Artists and Authors as Statutory Employees
+#### Artists and Authors as Statutory Employees
 
 (Refer to Sections 601.5, 621\[d\], and 686 of the CUIC.)
 
@@ -58,19 +60,19 @@ The author of a commissioned or specifcally ordered work is a statutory employee
 
 CU
 
-### Members of a Limited Liability Company (LLC) Treated as a Corporation for Federal Income Tax Purposes as Statutory Employees
+#### Members of a Limited Liability Company (LLC) Treated as a Corporation for Federal Income Tax Purposes as Statutory Employees
 
 Effective January 1, 2011, under Section 621(f) of the CUIC, a statutory employee includes any member of an LLC that is treated as a corporation for federal income tax purposes.
 
 Refer to Information Sheet: Limited Liability Entities, [DE 231LLC](http://www.edd.ca.gov/pdf_pub_ctr/de231llc.pdf), for more detailed information.
 
-### Statutory Employees in the Construction Industry
+#### Statutory Employees in the Construction Industry
 
 Any individual not holding a valid contractor’s license but performing services requiring a contractor’s license will be considered an employee of the licensed or unlicensed contractor who has hired such an individual. Refer to Sections 621.5(a) and (b) of the CUIC.
 
 Refer to Information Sheet: Construction Industry, [DE 231G](http://www.edd.ca.gov/pdf_pub_ctr/de231g.pdf), for more detailed information.
 
-## PERSONAL INCOME TAX (PIT)
+### PERSONAL INCOME TAX (PIT)
 
 - <span class="lbl">1.</span>
 
@@ -89,7 +91,7 @@ Refer to Information Sheet: Construction Industry, [DE 231G](http://www.edd.ca.g
 
 Note: For residents performing services within or without California, or nonresidents performing services within California, refer to Information Sheet: Multistate Employment, [DE 231D](http://www.edd.ca.gov/pdf_pub_ctr/de231d.pdf).
 
-## ADDITIONAL INFORMATION
+### ADDITIONAL INFORMATION
 
 For further assistance, please contact the Taxpayer Assistance Center at 888-745-3886, or visit the nearest Employment Tax Office listed in the California Employer’s Guide, [DE 44](http://www.edd.ca.gov/pdf_pub_ctr/de44.pdf), and on the Employment Development Department (EDD) website at [www.edd.ca.gov/Office_Locator/](www.edd.ca.gov/Office_Locator). Additional information is also available through the EDD no-fee payroll tax seminars and online courses. View the in-person and online course offerings on the EDD website at [www.edd.ca.gov/Payroll_Tax_Seminars/](www.edd.ca.gov/Payroll_Tax_Seminars).
 

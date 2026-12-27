@@ -7,6 +7,8 @@ source-revision: ""
 source-sha256: b7a3e325d96221419eacc2ccad55bc474c918290f49c3da11f9b22220c5a7406
 ---
 
+# IWC Order 12-2001 — Motion Picture Industry
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle12.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -16,7 +18,7 @@ source-sha256: b7a3e325d96221419eacc2ccad55bc474c918290f49c3da11f9b22220c5a7406
 
 OFFICIAL NOTICE
 
-# INDUSTRIAL WELFARE COMMISSION ORDER NO. 12-2001
+INDUSTRIAL WELFARE COMMISSION ORDER NO. 12-2001
 
 REGULATING
 
@@ -41,7 +43,7 @@ IWC FORM 1112 (Rev.12/2026) OSP 06 98770
 
 TAKE NOTICE: To employers and representatives of persons working in industries and occupations in the State of California: The Department of Industrial Relations amends and republishes the minimum wage and meals and lodging credits in the Industrial Welfare Commission’s Orders as a result of legislation enacted (SB 3, Ch. 4, Stats. 2016), and pursuant to section 1182.13 of the Labor Code. The department also amends and republishes: the minimum rate for exempt computer software employees in 1(A)(3)(h)(iv) pursuant to section 515.5 of the Labor Code, and the requirements for licenses to employ disabled workers in compliance with SB 639 (Ch. 399, Stats. 2021) amending sections 1191 and 1191.5 of the Labor Code. The updates, amendments and republishing make no other changes to this order.
 
-# 1. APPLICABILITY OF ORDER
+## 1. APPLICABILITY OF ORDER
 
 This order shall apply to all persons employed in the motion picture industry, including extra players, teachers, and welfare workers, whether paid on a time, piece rate, commission, or other basis, except that:
 
@@ -133,7 +135,7 @@ This order shall apply to all persons employed in the motion picture industry, i
 
 <sup>1</sup> Pursuant to Labor Code section 515.5, subdivision (a)(4), the Office of the Director - Research, Department of Industrial Relations adjusts this hourly rate on October 1 of each year to be effective on January 1, of the following year, and may be obtained at <https://www.dir.ca.gov/oprl/ComputerSoftware.htm> or by mail from the Department of Industrial Relations.
 
-# 2. DEFINITIONS
+## 2. DEFINITIONS
 
 \(A\) An “alternative workweek schedule” means any regularly scheduled workweek requiring an employee to work more than eight (8) hours in a 24-hour period.
 
@@ -159,7 +161,7 @@ This order shall apply to all persons employed in the motion picture industry, i
   - \(P\) “Wages” includes all amounts for labor performed by employees of every description, whether the amount is fixed or ascertained by the standard of time, task, piece, commission basis, or other method of calculation.
   - \(Q\) “Workday” and “day” mean any consecutive 24-hour period beginning at the same time each calendar day. (R) “Workweek” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
 
-# 3. HOURS AND DAYS OF WORK
+## 3. HOURS AND DAYS OF WORK
 
 \(A\) Daily Overtime- General Provisions.
 
@@ -229,9 +231,9 @@ Election procedures for the adoption and repeal of alternative workweek schedule
 
 \(L\) If an employer approves a written request of an employee to make-up work time that is or would be lost as a result of a personal obligation of the employee, the hours of that make-up work time, if performed in the same workweek in which the work time was lost, may not be counted toward computing the total number of hours worked in a day for purposes of the overtime requirements, except for hours in excess of 11 hours of work in one (1) day or 40 hours of work in one (1) workweek. If an employee knows in advance that he or she will be requesting make-up time for a personal obligation that will recur at a fixed time over a succession of weeks, the employee may request to make-up work time for up to four (4) weeks in advance; provided, however, that the make-up work must be performed in the same week that the work time was lost. An employee shall provide a signed written request for each occasion that the employee makes a request to make-up work time pursuant to this subsection. While an employer may inform an employee of this make-up time option, the employer is prohibited from encouraging or otherwise soliciting an employee to request the employer’s approval to take personal time off and make-up the work hours within the same workweek pursuant to this subsection.
 
-# 4. MINIMUM WAGES
+## 4. MINIMUM WAGES
 
-# (A) Every employer, regardless of the number of employees, shall pay to each employee wages not less than the following:
+(A) Every employer, regardless of the number of employees, shall pay to each employee wages not less than the following:
 
 \(1\) Seventeen dollars and forty cents (\$17.40) per hour for all hours worked, effective January 1, 2027;
 
@@ -249,7 +251,7 @@ LEARNERS: Employees during their first 160 hours of employment in occupations in
 - \(C\) When an employee works a split shift, one (1) hour’s pay at the minimum wage shall be paid in addition to the minimum wage for that workday, except when the employee resides at the place of employment.
 - \(D\) The provisions of this section shall not apply to apprentices regularly indentured under the State Division of Apprenticeship Standards.
 
-# 5. REPORTING TIME PAY
+## 5. REPORTING TIME PAY
 
 - \(A\) Each workday an employee is required to report for work and does report, but is not put to work or is furnished less than half said employee’s usual or scheduled day’s work, the employee shall be paid for half the usual or scheduled day’s work, but in no event for less than two (2) hours nor more than four (4) hours, at the employee’s regular rate of pay, which shall not be less than the minimum wage.
 - \(B\) If an employee is required to report for work a second time in any one workday and is furnished less than two (2) hours of work on the second reporting, said employee shall be paid for two (2) hours at the employee’s regular rate of pay, which shall not be less than the minimum wage.
@@ -259,7 +261,7 @@ LEARNERS: Employees during their first 160 hours of employment in occupations in
 - \(3\) The interruption of work is caused by an Act of God or other cause not within the employer’s control.
 - \(D\) This section shall not apply to an employee on paid standby status who is called to perform assigned work at a time other than the employee’s scheduled reporting time.
 
-# 6. LICENSES FOR DISABLED WORKERS
+## 6. LICENSES FOR DISABLED WORKERS
 
 - \(A\) An existing license may be renewed by the Division authorizing employment of a person whose earning capacity is impaired by physical disability or mental deficiency at less than the minimum wage pursuant to the requirements in Labor Code section 1191(a). Such licenses shall be granted only upon joint application of employer and employee and employee’s representative if any. This subsection is operative only until January 1, 2025, or until the phase-out plan described in Labor Code section 1191(c) is released, whichever is later.
 
@@ -270,7 +272,7 @@ NOTE: The State Council on Developmental Disabilities released its first report 
 
 (See Labor Code Sections 1191 and 1191.5)
 
-# 7. RECORDS
+## 7. RECORDS
 
 - \(A\) Every employer shall keep accurate information with respect to each employee including the following:
 - \(1\) Full name, home address, occupation and social security number.
@@ -283,11 +285,11 @@ NOTE: The State Council on Developmental Disabilities released its first report 
 - \(C\) All required records shall be in the English language and in ink or other indelible form, properly dated, showing month, day and year, and shall be kept on file by the employer for at least three years at the place of employment or at a central location within the State of California. An employee’s records shall be available for inspection by the employee upon reasonable request.
 - \(D\) Clocks shall be provided in all major work areas or within reasonable distance thereto insofar as practicable.
 
-# 8. CASH SHORTAGE AND BREAKAGE
+## 8. CASH SHORTAGE AND BREAKAGE
 
 No employer shall make any deduction from the wage or require any reimbursement from an employee for any cash shortage, breakage, or loss of equipment, unless it can be shown that the shortage, breakage, or loss is caused by a dishonest or willful act, or by the gross negligence of the employee.
 
-# 9. UNIFORMS AND EQUIPMENT
+## 9. UNIFORMS AND EQUIPMENT
 
 - \(A\) When uniforms are required by the employer to be worn by the employee as a condition of employment, such uniforms shall be provided and maintained by the employer. The term “uniform” includes wearing apparel and accessories of distinctive design or color.
 
@@ -299,7 +301,7 @@ NOTE: This section shall not apply to protective equipment and safety devices on
 
 A reasonable deposit may be required as security for the return of the items furnished by the employer under provisions of subsections (A) and (B) of this section upon issuance of a receipt to the employee for such deposit. Such deposits shall be made pursuant to Section 400 and following of the Labor Code or an employer with the prior written authorization of the employee may deduct from the employee’s last check the cost of an item furnished pursuant to (A) and (B) above in the event said item is not returned. No deduction shall be made at any time for normal wear and tear. All items furnished by the employer shall be returned by the employee upon completion of the job.
 
-# 10. MEALS AND LODGING
+## 10. MEALS AND LODGING
 
 - \(A\) “Meal” means an adequate, well-balanced serving of a variety of wholesome, nutritious foods.
 - \(B\) “Lodging” means living accommodations available to the employee for full-time occupancy which are adequate, decent, and sanitary according to usual and customary standards. Employees shall not be required to share a bed.
@@ -394,20 +396,20 @@ A reasonable deposit may be required as security for the return of the items fur
 - \(D\) Meals evaluated as part of the minimum wage must be bona fide meals consistent with the employee’s work shift. Deductions shall not be made for meals not received nor lodging not used.
 - \(E\) If, as a condition of employment, the employee must live at the place of employment or occupy quarters owned or under the control of the employer, then the employer may not charge rent in excess of the values listed herein.
 
-# 11. MEAL PERIODS
+## 11. MEAL PERIODS
 
 - \(A\) No employer shall employ any person for a work period of more than six (6) hours without a meal period of not less than 30 minutes, nor more than one (1) hour. Subsequent meal period for all employees shall be called not later than six (6) hours after the termination of the preceding meal period.
 - \(B\) Unless the employee is relieved of all duty during a 30 minute meal period, the meal period shall be considered an “on duty” meal period and counted as time worked. An “on duty” meal period shall be permitted only when the nature of the work prevents an employee from being relieved of all duty and when by written agreement between the parties an on-the-job paid meal period is agreed to. The written agreement shall state that the employee may, in writing, revoke the agreement at any time.
 - \(C\) If an employer fails to provide an employee a meal period in accordance with the applicable provisions of this Order, the employer shall pay the employee one (1) hour of pay at the employee’s regular rate of compensation for each work day that the meal period is not provided.
 - \(D\) In all places of employment where employees are required to eat on the premises, a suitable place for that purpose shall be designated.
 
-# 12. REST PERIODS
+## 12. REST PERIODS
 
 - \(A\) Every employer shall authorize and permit all employees to take rest periods, which insofar as practicable shall be in the middle of each work period. The authorized rest period time shall be based on the total hours worked daily at the rate of ten (10) minutes net rest time per four (4) hours or major fraction thereof. However, a rest period need not be authorized for employees whose total daily work time is less than three and one-half (3<sup>1</sup>/<sub>2</sub>) hours. Authorized rest period time shall be counted as hours worked for which there shall be no deduction from wages.
 - \(B\) If an employer fails to provide an employee a rest period in accordance with the applicable provisions of this Order, the employer shall pay the employee one (1) hour of pay at the employee’s regular rate of compensation for each work day that the rest period is not provided.
 - \(C\) Swimmers, dancers, skaters, and other performers engaged in strenuous physical activities shall have additional interim rest periods during periods of actual rehearsal or shooting.
 
-# 13. CHANGE ROOMS AND RESTING FACILITIES
+## 13. CHANGE ROOMS AND RESTING FACILITIES
 
 - \(A\) Employers shall provide suitable lockers, closets, or equivalent for the safekeeping of employees’ outer clothing during working hours, and when required, for their work clothing during non-working hours. When the occupation requires a change of clothing, change rooms or equivalent space shall be provided in order that employees may change their clothing in reasonable privacy and comfort. These rooms or spaces may be adjacent to but shall be separate from toilet rooms and shall be kept clean.
 
@@ -415,35 +417,35 @@ NOTE: This section shall not apply to change rooms and storage facilities regula
 
 - \(B\) Suitable resting facilities shall be provided in an area separate from the toilet rooms and shall be available to employees during work hours.
 
-# 14. SEATS
+## 14. SEATS
 
 - \(A\) All working employees shall be provided with suitable seats when the nature of the work reasonably permits the use of seats.
 - \(B\) When employees are not engaged in the active duties of their employment and the nature of the work requires standing, an adequate number of suitable seats shall be placed in reasonable proximity to the work area and employees shall be permitted to use such seats when it does not interfere with the performance of their duties.
 
-# 15. TEMPERATURE
+## 15. TEMPERATURE
 
 - \(A\) The temperature maintained in each work area shall provide reasonable comfort consistent with industry-wide standards for the nature of the process and the work performed.
 - \(B\) If excessive heat or humidity is created by the work process, the employer shall take all feasible means to reduce such excessive heat or humidity to a degree providing reasonable comfort. Where the nature of the employment requires a temperature of less than 60° F., a heated room shall be provided to which employees may retire for warmth, and such room shall be maintained at not less than 68°.
 - \(C\) A temperature of not less than 68° shall be maintained in the toilet rooms, resting rooms, and change rooms during hours of use.
 - \(D\) Federal and State energy guidelines shall prevail over any conflicting provision of this section.
 
-# 16. ELEVATORS
+## 16. ELEVATORS
 
 Adequate elevator, escalator or similar service consistent with industry-wide standards for the nature of the process and the work performed shall be provided when employees are employed four floors or more above or below ground level.
 
-# 17. EXEMPTIONS
+## 17. EXEMPTIONS
 
 If, in the opinion of the Division after due investigation, it is found that the enforcement of any provision contained in Section 7, Records; section 12, Rest Periods; Section 13, Change Rooms and Resting Facilities; Section 14, Seats; Section 15, Temperature; or Section 16, Elevators, would not materially affect the welfare or comfort of employees and would work an undue hardship on the employer, exemption may be made at the discretion of the Division. Such exemptions shall be in writing to be effective and may be revoked after reasonable notice is given in writing. Application for exemption shall be made by the employer or by the employee and/or the employee’s representative to the Division in writing. A copy of the application shall be posted at the place of employment at the time the application is filed with the Division.
 
-# 18. FILING REPORTS
+## 18. FILING REPORTS
 
 (See Labor Code Section 1174(a))
 
-# 19. INSPECTION
+## 19. INSPECTION
 
 (See Labor Code Section 1174)
 
-# 20. PENALTIES
+## 20. PENALTIES
 
 (See Labor Code Section 1199)
 
@@ -457,11 +459,11 @@ If, in the opinion of the Division after due investigation, it is found that the
 
 \(B\) The Labor Commissioner may also issue citations pursuant to Labor Code § 1197.1 for non-payment of wages for overtime work in violation of this order.
 
-# 21. SEPARABILITY
+## 21. SEPARABILITY
 
 If the application of any provision of this Order, or any section, subsection, subdivision, sentence, clause, phrase, word, or portion of this Order should be held invalid or unconstitutional or unauthorized or prohibited by statute, the remaining provisions thereof shall not be affected thereby, but shall continue to be given full force and effect as if the part so held invalid or unconstitutional had not been included herein.
 
-# 22. POSTING OF ORDER
+## 22. POSTING OF ORDER
 
 Every employer shall keep a copy of this Order posted in an area frequented by employees where it may be easily read during the work day. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this Order and make it available to every employee upon request.
 

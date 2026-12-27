@@ -7,6 +7,8 @@ source-revision: "DE 231FAM Rev. 6 (4-16)"
 source-sha256: a72714f3b8536438eae6829a72601b3dfe71d59766fd805f452d1deef9627016
 ---
 
+# DE 231FAM — Family Employment
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231fam.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -14,7 +16,7 @@ source-sha256: a72714f3b8536438eae6829a72601b3dfe71d59766fd805f452d1deef9627016
 <figcaption>E D D Employment Development Department Logo State of California INFORMATION SHEET</figcaption>
 </figure>
 
-# FAMILY EMPLOYMENT
+## FAMILY EMPLOYMENT
 
 Family employment is the term used to describe one family member employed by another family member. Certain family employees are excluded under Section 631 of the [California Unemployment Insurance Code (CUIC)](http://leginfo.legislature.ca.gov/faces/codes.xhtml) from Unemployment Insurance (UI), Employment Training Tax (ETT), and State Disability Insurance\* <span class="small">\* Includes Paid Family Leave (PFL).</span> (SDI) coverage. However, the wages paid to the family member are subject to Personal Income Tax (PIT) withholding and are reportable as PIT wages. Please note that when a family employment exclusion applies, an opportunity exists for elective SDI coverage. Elective SDI coverage may be requested if both the employer and employee agree. Refer to [Information Sheet: Specialized Coverage (DE 231SC)](http://www.edd.ca.gov/pdf_pub_ctr/de231sc.pdf) for more information.
 
@@ -41,7 +43,7 @@ Examples of situations where [Section 631](http://leginfo.legislature.ca.gov/fac
 - A husband and wife partnership employing the husband’s father and mother. This relationship does not meet the qualifications for exemption and services performed would not be excluded.
 - A corporation that employs the wife and son of the corporate president. The services performed by the wife and son would not be excluded.
 
-## ADDITIONAL INFORMATION
+### ADDITIONAL INFORMATION
 
 For further information, you may visit your local Employment Tax Office listed in the [California Employer’s Guide (DE 44)](http://www.edd.ca.gov/pdf_pub_ctr/de44.pdf) and on our website at [www.edd.ca.gov/Office_Locator/](www.edd.ca.gov/Office_Locator/,), or you may call us toll-free at 888-745-3886.
 

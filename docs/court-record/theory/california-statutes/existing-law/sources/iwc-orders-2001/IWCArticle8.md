@@ -7,6 +7,8 @@ source-revision: "IWC FORM 1108 (Rev. 11/2018)"
 source-sha256: 7374d38340e0ba602b9b29ec0d99982fe8c541ca2a72fe237aa2951399af72ba
 ---
 
+# IWC Order 8-2001 — Industries Handling Products After Harvest
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle8.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -18,7 +20,7 @@ OFFICIAL NOTICE
 
 INDUSTRIAL WELFARE COMMISSION ORDER NO. 8-2001 REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE
 
-# INDUSTRIES HANDLING PRODUCTS AFTER HARVEST
+INDUSTRIES HANDLING PRODUCTS AFTER HARVEST
 
 Effective January 1, 2002 as amended
 

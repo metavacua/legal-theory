@@ -7,11 +7,13 @@ source-revision: ""
 source-sha256: 3f0f8bcb6cd6f3bb0e8add243ddb0045f7292d1734c0442a84d1fe5e380c05b1
 ---
 
+# IWC Order 10-2001 — Amusement and Recreation Industry
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle10.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 OFFICIAL NOTICE
 
-# INDUSTRIAL WELFARE COMMISSION ORDER NO. 10-2001
+INDUSTRIAL WELFARE COMMISSION ORDER NO. 10-2001
 
 REGULATING
 
@@ -36,7 +38,7 @@ IWC FORM 1110 (Rev.12/2026) OSP 06 98768
 
 TAKE NOTICE: To employers and representatives of persons working in industries and occupations in the State of California: The Department of Industrial Relations amends and republishes the minimum wage and meals and lodging credits in the Industrial Welfare Commission’s Orders as a result of legislation enacted (SB 3, Ch. 4, Stats of 2016), and pursuant to section 1182.13 of the Labor Code. The department also amends and republishes: the minimum rate for exempt computer software employees in Section 1 (A)(3)(h)(iv) pursuant to section 515 of the Labor Code; the requirements for licenses to employ disabled workers in compliance with SB 639 (Ch. 339, Stats. 2021) amending sections 1191 and 1191.5 of the Labor Code; and adds an exemption from certain protections for minor league baseball players in compliance with SB 332 (Ch. 866, Stats. 2023), enacting section 514.5 of the Labor Code. The updates, amendments and republishing make no other changes to this order.
 
-# 1. APPLICABILITY OF ORDER
+## 1. APPLICABILITY OF ORDER
 
 This order shall apply to all persons employed in the amusement and recreation industry whether paid on a time, piece rate, com- mission, or other basis, except that:
 
@@ -140,7 +142,7 @@ This order shall apply to all persons employed in the amusement and recreation i
 
 \(J\) Except as provided in Sections 1, 2, 8, and 13 to 22, inclusive, the provisions of this order shall not apply to any person who is covered by a contract to play baseball at the minor league level that meets the prerequisites set out at Labor Code section 514.5(a).
 
-# 2. DEFINITIONS
+## 2. DEFINITIONS
 
 \(A\) “Amusement and Recreation Industry” means any industry, business, or establishment operated for the purpose of furnishing entertainment or recreation to the public, including but not limited to theaters, dance halls, bowling alleys, billiard parlors, skating rinks, riding academies, racetracks, amusement parks, athletic fields, swimming pools, gymnasiums, golf courses, tennis courts, carnivals, and wired music studios.
 
@@ -166,7 +168,7 @@ This order shall apply to all persons employed in the amusement and recreation i
   - \(P\) “Workday” and “day” mean any consecutive 24-hour period beginning at the same time each calendar day.
   - \(Q\) “Workweek” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. ”Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
 
-# 3. HOURS AND DAYS OF WORK
+## 3. HOURS AND DAYS OF WORK
 
 \(A\) Daily Overtime - General Provisions.
 
@@ -234,9 +236,9 @@ Election procedures for the adoption and repeal of alternative workweek schedule
 
 \(N\) The provisions of this section are not applicable to any crew member employed on a commercial passenger fishing boat licensed pursuant to Article 5 (commencing with Section 7920) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code.
 
-# 4. MINIMUM WAGES
+## 4. MINIMUM WAGES
 
-# (A) Every employer, regardless of the number of employees, shall pay to each employee wages not less than the following:
+(A) Every employer, regardless of the number of employees, shall pay to each employee wages not less than the following:
 
 \(1\) Seventeen dollars and forty cents (\$17.40) per hour for all hours worked, effective January 1, 2027;
 
@@ -261,7 +263,7 @@ Employees treated as employed by a single qualified taxpayer pursuant to Revenue
 
 Nothing in this subsection relieves the employer of the obligation to pay employees no less than the minimum wage for all hours worked.
 
-# 5. REPORTING TIME PAY
+## 5. REPORTING TIME PAY
 
 - - \(A\) Each workday an employee is required to report for work and does report, but is not put to work or is furnished less than half said employee’s usual or scheduled day’s work, the employee shall be paid for half the usual or scheduled day’s work, but in no event for less than two (2) hours nor more than four (4) hours, at the employee’s regular rate of pay, which shall not be less than the minimum wage.
 
@@ -277,7 +279,7 @@ Nothing in this subsection relieves the employer of the obligation to pay employ
 
 - - \(D\) This section shall not apply to an employee on paid standby status who is called to perform assigned work at a time other than the employee’s scheduled reporting time.
 
-# 6. LICENSES FOR DISABLED WORKERS
+## 6. LICENSES FOR DISABLED WORKERS
 
 - - \(A\) (A) A license may be renewed by the Division authorizing employment of a person whose earning capacity is impaired by physical disability or mental deficiency at less than the minimum wage pursuant to the requirements in Labor Code section 1191(a). Such licenses shall be granted only upon joint application of employer and employee and employee’s representative if any. This subsection is operative only until January 1, 2025, or until the phase-out plan described in Labor Code section 1191(c) is released, whichever is later.
 
@@ -289,7 +291,7 @@ NOTE: The State Council on Developmental Disabilities released its first report 
 
 (See Labor Code Sections 1191 and 1191.5)
 
-# 7. RECORDS
+## 7. RECORDS
 
 \(A\) Every employer shall keep accurate information with respect to each employee including the following:
 
@@ -308,11 +310,11 @@ NOTE: The State Council on Developmental Disabilities released its first report 
 
 \(E\) If the employee is a crew member employed on a commercial passenger fishing boat licensed pursuant to Article 5 (commencing with Section 7920) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code, the provisions of Sections 3, Hours and Days of Work, and 5, Reporting Time Pay may, at the employer’s option, be satisfied by expressing the hours worked in terms of the formula established pursuant to Section 4(E). Hours worked in excess of the formula in Section 4(E) shall be recorded on the employee’s pay record as additional hours worked.
 
-# 8. CASH SHORTAGE AND BREAKAGE
+## 8. CASH SHORTAGE AND BREAKAGE
 
 No employer shall make any deduction from the wage or require any reimbursement from an employee for any cash shortage, breakage, or loss of equipment, unless it can be shown that the shortage, breakage, or loss is caused by a dishonest or willful act, or by the gross negligence of the employee.
 
-# 9. UNIFORMS AND EQUIPMENT
+## 9. UNIFORMS AND EQUIPMENT
 
 \(A\) When uniforms are required by the employer to be worn by the employee as a condition of employment, such uniforms shall be provided and maintained by the employer. The term “uniform” includes wearing apparel and accessories of distinctive design or color.
 
@@ -324,7 +326,7 @@ NOTE: This section shall not apply to protective equipment and safety devices on
 
 \(C\) A reasonable deposit may be required as security for the return of the items furnished by the employer under provisions of subsections (A) and (B) of this section upon issuance of a receipt to the employee for such deposit. Such deposits shall be made pursuant to Section 400 and following of the Labor Code or an employer with the prior written authorization of the employee may deduct from the employee’s last check the cost of an item furnished pursuant to (A) and (B) above in the event said item is not returned. No deduction shall be made at any time for normal wear and tear. All items furnished by the employer shall be returned by the employee upon completion of the job.
 
-# 10. MEALS AND LODGING
+## 10. MEALS AND LODGING
 
 \(A\) “Meal” means an adequate, well-balanced serving of a variety of wholesome, nutritious foods.
 
@@ -422,7 +424,7 @@ NOTE: This section shall not apply to protective equipment and safety devices on
 
 \(E\) If, as a condition of employment, the employee must live at the place of employment or occupy quarters owned or under the control of the employer, then the employer may not charge rent in excess of the values listed herein.
 
-# 11. MEAL PERIODS
+## 11. MEAL PERIODS
 
 \(A\) No employer shall employ any person for a work period of more than five (5) hours without a meal period of not less than 30 minutes, except that when a work period of not more than six (6) hours will complete the day’s work the meal period may be waived by mutual consent of the employer and the employee.
 
@@ -434,7 +436,7 @@ NOTE: This section shall not apply to protective equipment and safety devices on
 
 - - \(E\) In all places of employment where employees are required to eat on the premises, a suitable place for that purpose shall be designated.
 
-# 12. REST PERIODS
+## 12. REST PERIODS
 
 \(A\) Every employer shall authorize and permit all employees to take rest periods, which insofar as practicable shall be in the middle of each work period. The authorized rest period time shall be based on the total hours worked daily at the rate of ten (10) minutes net rest time per four (4) hours or major fraction thereof. However, a rest period need not be authorized for employees whose total daily work time is less than three and one-half (3<sup>1</sup>/<sub>2</sub>) hours. Authorized rest period time shall be counted as hours worked for which there shall be no deduction from wages.
 
@@ -442,7 +444,7 @@ NOTE: This section shall not apply to protective equipment and safety devices on
 
 \(C\) A crew member employed on a commercial passenger fishing boat who is on an overnight trip within the meaning of Section 4(E) shall receive no less than eight (8) hours off-duty time during each 24-hour period.
 
-# 13. CHANGE ROOMS AND RESTING FACILITIES
+## 13. CHANGE ROOMS AND RESTING FACILITIES
 
 \(A\) Employers shall provide suitable lockers, closets, or equivalent for the safekeeping of employees’ outer clothing during working hours, and when required, for their work clothing during non-working hours. When the occupation requires a change of clothing, change rooms or equivalent space shall be provided in order that employees may change their clothing in reasonable privacy and comfort. These rooms or spaces may be adjacent to but shall be separate from toilet rooms and shall be kept clean.
 
@@ -450,13 +452,13 @@ NOTE: This section shall not apply to change rooms and storage facilities regula
 
 \(B\) Suitable resting facilities shall be provided in an area separate from the toilet rooms and shall be available to employees during work hours.
 
-# 14. SEATS
+## 14. SEATS
 
 \(A\) All working employees shall be provided with suitable seats when the nature of the work reasonably permits the use of seats.
 
 \(B\) When employees are not engaged in the active duties of their employment and the nature of the work requires standing, an adequate number of suitable seats shall be placed in reasonable proximity to the work area and employees shall be permitted to use such seats when it does not interfere with the performance of their duties.
 
-# 15. TEMPERATURE
+## 15. TEMPERATURE
 
 \(A\) The temperature maintained in each work area shall provide reasonable comfort consistent with industry-wide standards for the nature of the process and the work performed.
 
@@ -466,23 +468,23 @@ NOTE: This section shall not apply to change rooms and storage facilities regula
 
 \(D\) Federal and State energy guidelines shall prevail over any conflicting provision of this section.
 
-# 16. ELEVATORS
+## 16. ELEVATORS
 
 Adequate elevator, escalator or similar service consistent with industry-wide standards for the nature of the process and the work performed shall be provided when employees are employed four floors or more above or below ground level.
 
-# 17. EXEMPTIONS
+## 17. EXEMPTIONS
 
 If, in the opinion of the Division after due investigation, it is found that the enforcement of any provision contained in Section 7, Records; Section 12, Rest Periods; Section 13, Change Rooms and Resting Facilities; Section 14, Seats; Section 15, Temperature; or Section 16, Elevators, would not materially affect the welfare or comfort of employees and would work an undue hardship on the employer, exemption may be made at the discretion of the Division. Such exemptions shall be in writing to be effective and may be revoked after reasonable notice is given in writing. Application for exemption shall be made by the employer or by the employee and/or the employee’s representative to the Division in writing. A copy of the application shall be posted at the place of employment at the time the application is filed with the Division.
 
-# 18. FILING REPORTS
+## 18. FILING REPORTS
 
 (See Labor Code Section 1174(a))
 
-# 19. INSPECTION
+## 19. INSPECTION
 
 (See Labor Code Section 1174)
 
-# 20. PENALTIES
+## 20. PENALTIES
 
 (See Labor Code Section 1199)
 
@@ -494,11 +496,11 @@ If, in the opinion of the Division after due investigation, it is found that the
 
 \(B\) The Labor Commissioner may also issue citations pursuant to Labor Code Section 1197.1 for non-payment of wages for overtime work in violation of this order.
 
-# 21. SEPARABILITY
+## 21. SEPARABILITY
 
 If the application of any provision of this order, or any section, subsection, subdivision, sentence, clause, phrase, word, or portion of this order should be held invalid or unconstitutional or unauthorized or prohibited by statute, the remaining provisions thereof shall not be affected thereby, but shall continue to be given full force and effect as if the part so held invalid or unconstitutional had not been included herein.
 
-# 22. POSTING OF ORDER
+## 22. POSTING OF ORDER
 
 Every employer shall keep a copy of this order posted in an area frequented by employees where it may be easily read during the workday. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this order and make it available to every employee upon request.
 

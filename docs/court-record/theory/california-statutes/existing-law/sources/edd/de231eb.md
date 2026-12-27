@@ -7,6 +7,8 @@ source-revision: "DE 231EB Rev. 12 (6-17)"
 source-sha256: dacbda0ff371054871fbb22e687e36e66f49f5b80b44a9e3901c762a90150b7b
 ---
 
+# DE 231EB — Taxability of Employee Benefits
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231eb.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -14,13 +16,13 @@ source-sha256: dacbda0ff371054871fbb22e687e36e66f49f5b80b44a9e3901c762a90150b7b
 <figcaption>EDD Employment Development Department State of California Logo. Information Sheet.</figcaption>
 </figure>
 
-# TAXABILITY OF EMPLOYEE BENEFITS
+## TAXABILITY OF EMPLOYEE BENEFITS
 
-## WHAT ARE EMPLOYEE BENEFITS?
+### WHAT ARE EMPLOYEE BENEFITS?
 
 An employee benefit is any benefit provided or paid by the employer for the benefit of the employee or the employee’s family. Benefits are generally included in the employee’s wage for tax purposes, except those benefits that qualify for exclusion. A table describing the taxability of common employee benefits begins on page two of this information sheet.
 
-## WHO IS AN EMPLOYEE?
+### WHO IS AN EMPLOYEE?
 
 For Unemployment Insurance (UI), Employment Training Tax (ETT), and State Disability Insurance\*<span class="small">Includes Paid Family Leave (PFL)</span> (SDI) purposes, “employee” includes an officer of a corporation, an employee under the usual common law rules, and any worker whose services are specifically covered by law. For more information, refer to Information Sheet: Employment, [DE 231](http://www.edd.ca.gov/pdf_pub_ctr/de231.pdf).
 
@@ -31,17 +33,17 @@ For Personal Income Tax (PIT) purposes, “employee” includes a resident of Ca
 
 PLEASE NOTE: For determining the taxability of employee benefits, the definition of who qualifies as an employee is the same for California purposes as it is for federal purposes, with one important exception: California law provides that a registered domestic partner (as defined in Section 297 of the [Family Code](https://leginfo.legislature.ca.gov/faces/codes.xhtml)) is the same as a spouse, except when in conflict with federal law.
 
-## WHAT ARE WAGES?
+### WHAT ARE WAGES?
 
 Wages are payments made to an employee for his or her personal services, including commissions, bonuses, and the reasonable cash value of all amounts paid to employees in any medium other than cash (for example, taxable benefits).
 
-## WHAT ARE BENEFITS THAT QUALIFY FOR EXCLUSION FROM INCOME?
+### WHAT ARE BENEFITS THAT QUALIFY FOR EXCLUSION FROM INCOME?
 
 “Wages” does not include any benefit that is qualified for exclusion from income. To be qualified, the benefit must be either specifically excluded from wages (income) in the California Unemployment Insurance Code ([CUIC](http://leginfo.legislature.ca.gov/faces/codes.xhtml)) or excluded in the CUIC by reference to the [Revenue and Taxation Code](http://leginfo.legislature.ca.gov/faces/codes.xhtml) or the [Internal Revenue Code](https://www.law.cornell.edu/uscode/text/26).
 
 Benefits may be excluded from wages in full, partially, or only to the extent that certain conditions are met. Please note the attached table does not explain the conditions for the excluded benefits. The table only addresses the taxability of the benefits when all the required conditions have been met.
 
-## ADDITIONAL INFORMATION
+### ADDITIONAL INFORMATION
 
 For further assistance, please contact the Taxpayer Assistance Center at 888-745-3886 or visit the nearest Employment Tax Office listed in the California Employer’s Guide, [DE 44](http://www.edd.ca.gov/pdf_pub_ctr/de44.pdf) and on the EDD website at http://www.edd.ca.gov/Office_Locator/.
 

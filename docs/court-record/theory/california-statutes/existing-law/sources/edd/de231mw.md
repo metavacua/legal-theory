@@ -7,6 +7,8 @@ source-revision: "DE 231MW Rev. 9 (10-26)"
 source-sha256: 935c4bf60be882c45de5a960e1a8ba67337e20b41b2521e13223e6971f6323a4
 ---
 
+# DE 231MW — Reporting Wages and Making Payments Following an Assessment for Misclassified Workers
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231mw.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -14,17 +16,17 @@ source-sha256: 935c4bf60be882c45de5a960e1a8ba67337e20b41b2521e13223e6971f6323a4
 <figcaption>EDD Employment Development Department - State of California Logo</figcaption>
 </figure>
 
-# Information Sheet Reporting Wages and Making Payments Following an Assessment for Misclassified Workers
+## Information Sheet Reporting Wages and Making Payments Following an Assessment for Misclassified Workers
 
 When the Employment Development Department (EDD) determines that one or more workers classified by the employer as independent contractors should have been classified as employees, the determination applies to both past and future periods. The EDD’s Notice of Assessment serves as official notice of the EDD’s determination to the employer as provided by the [California Unemployment Insurance Code (CUIC)](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml). The employer should begin to report misclassified workers for state payroll tax purposes.
 
 The following information will assist employers making business decisions regarding tax payments and wage reporting.
 
-## Business Decision Options
+### Business Decision Options
 
 As a result of the EDD’s determination that workers are employees rather than independent contractors, the employer is faced with the following decisions with respect to state payroll tax responsibilities.
 
-### 1. Should the assessment for payroll taxes be paid?
+#### 1. Should the assessment for payroll taxes be paid?
 
 Generally, the employer will pay the assessment if the employer agrees with the audit determination.
 
@@ -38,13 +40,13 @@ If the employer disagrees with the assessment and files a petition for reassessm
 
 Information Sheet: Personal Income Tax Adjustment Process (DE 231W) (PDF) If the employer pays the liability to avoid accruing interest and the petition for review of a claim for refund is resolved in the employer’s favor, the EDD will refund any amount that has been overpaid plus interest, as provided in section 1181 of the CUIC.
 
-### CU 2. Should a petition for reassessment be filed with the CUIAB to appeal the audit determination(s) and assessment(s)?
+#### CU 2. Should a petition for reassessment be filed with the CUIAB to appeal the audit determination(s) and assessment(s)?
 
 Every employer has the right to file a petition for reassessment, which generally must be filed within 30 days after an assessment is issued to be timely (see the Notice of Assessment for specific petition rights and procedures). The employer may file a petition for reassessment when the employer disagrees with the EDD’s determination that the workers are employees, that they are the actual employer, or with the amount or period of the assessment(s). Petitions are filed with the CUIAB, which is an independent body established to hear and render decisions on petitions filed. Refer to [Information Sheet: Petition for Reassessment or Review (DE 1009) (PDF)](http://edd.ca.gov/pdf_pub_ctr/de1009.pdf) (edd.ca.gov/pdf\_ pub_ctr/ de1009.pdf) for additional information.
 
 To assist the employer in deciding whether to file a petition, the auditor explains the basis for the audit assessment and the employer’s petition rights. The auditor will also offer the employer a pre-assessment conference, which is attended by the auditor and the auditor’s supervisor. If the employer does not fully understand the reasons for the assessment or otherwise wishes to meet and discuss the audit results, the employer should contact the auditor or supervisor to schedule a conference prior to the expiration of the period for filing a petition. The final decision to file a petition rests solely with the employer.
 
-### 3. Should the workers be reported as employees for payroll tax purposes after the period of the assessment?
+#### 3. Should the workers be reported as employees for payroll tax purposes after the period of the assessment?
 
 Whether the employer agrees or disagrees with the audit determination, the EDD’s position is that the workers held to be employees in the audit should be reported as employees for periods following the assessment. The employer must decide whether to report the workers’ wages for the subsequent periods. The EDD may issue assessments for periods subsequent to the assessment and, if the employer disagrees with these assessments, the employer would need to file a separate petition for reassessment to avoid liens and other collection activity while the original petition is pending.
 
@@ -54,13 +56,13 @@ If, however, the employer reports the workers’ wages and the petition is resol
 
 The attached decision chart has been developed to assist the employer in evaluating the various options available for both the periods covered by the assessment and future periods.
 
-### Additional Information
+#### Additional Information
 
 For questions regarding this information sheet or the time limits for filing a claim for refund, please contact the Taxpayer Assistance Center at 1-888-745-3886 or visit the nearest [Employment Tax Office](http://edd.ca.gov/Office_Locator) (edd.ca.gov/Office\_ Locator) listed in the [California Employer’s Guide (DE 44) (PDF, 2.4 MB)](http://edd.ca.gov/pdf_pub_ctr/de44.pdf) (edd.ca.gov/pdf_pub_ctr/de44.pdf) and on the [EDD](http://edd.ca.gov) (edd.ca.gov) website. Additional information is also available through the EDD’s no-fee [payroll tax seminars](http://seminars.edd.ca.gov/payroll_tax_seminars) (seminars.edd.ca.gov/payroll_tax_seminars).
 
 This information sheet is provided as a public service and is intended to provide nontechnical assistance. Every attempt has been made to provide information that is consistent with the appropriate statutes, rules, and administrative and court decisions. Any information that is inconsistent with the law, regulations, and administrative and court decisions is not binding on either the Employment Development Department or the taxpayer. Any information provided is not intended to be legal, accounting, tax, investment, or other professional advice
 
-## Decisions to Make With Respect to the Assessment
+### Decisions to Make With Respect to the Assessment
 
 | Options                                                                                                                                           | Effect on Interest                                         | Effect on Penalties                                                                                                                                                                                                                                                | Effect on EDD Collection Actions                                                                                                                              | Effect on PIT Adjustments<sup>\*\*</sup>                                                                                                                                                                                                                                                           | Petition Results                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 |---------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -73,7 +75,7 @@ This information sheet is provided as a public service and is intended to provid
 
 See Page 4 for Additional Information
 
-## Page 4 of 4 Decisions to Make With Respect to the Assessment
+### Page 4 of 4 Decisions to Make With Respect to the Assessment
 
 | Options                                                                                                                                                                                                                                                                                                                                                    | Effect on Interest                                                                                               | Effect on Penalties                                                                                                                                                                                                                                                                                             | Effect on EDD Collection Actions                                                                                                                                                                                                                                                                                                                         | Effect on PIT Adjustments\*\*                                                                                                                                                          | Petition Results                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

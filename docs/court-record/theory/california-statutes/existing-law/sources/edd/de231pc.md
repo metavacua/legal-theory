@@ -7,6 +7,8 @@ source-revision: "DE 231PC Rev. 6 (9-19)"
 source-sha256: dbdb55e7e66e4beae7618cf23e11091f85b0ee32281673ad740bdbb95b4d3e91
 ---
 
+# DE 231PC — Payments to Corporate Officers
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231pc.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -14,21 +16,21 @@ source-sha256: dbdb55e7e66e4beae7618cf23e11091f85b0ee32281673ad740bdbb95b4d3e91
 <figcaption>E D D Employment Development Department Logo of State of California INFORMATION SHEET</figcaption>
 </figure>
 
-# PAYMENTS TO CORPORATE OFFICERS
+## PAYMENTS TO CORPORATE OFFICERS
 
 The purpose of this information sheet is to clarify whether payments made by a corporation to a corporate offcer who is an employee under sections 621(a) and 13004 of the [California Unemployment Insurance Code (CUIC)](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml) should be classifed as a loan or as wages.
 
-## WHAT ARE WAGES?
+### WHAT ARE WAGES?
 
 Wages are payments made to an employee for his or her personal services, including commissions, bonuses, and the reasonable cash value of all remuneration paid to an employee in any medium other than cash (e.g., lodging and meals).
 
-## FACTORS INDICATING LOANS OR WAGES
+### FACTORS INDICATING LOANS OR WAGES
 
 Section 926-6 of Title 22, [California Code of Regulations](https://govt.westlaw.com/calregs/Browse/Home/California/CaliforniaCodeofRegulations?contextData=%28sc.Default%29&transitionType=Default) (govt.westlaw.com/calregs/), defnes a “loan” as a payment made by an employer to an employee in consideration of an oral or a written agreement between the parties for repayment in full, irrespective of earnings in the employ of the employer. Wages does not include a loan made by an employer to an employee, but earnings for services in employment applied to reduce the debt under the loan are “wages” at the time they are actually or constructively paid.
 
 The following factors, when available, are used by the Employment Development Department (EDD) to determine if a specifed payment made to a corporate offcer constitutes a loan or wages. These factors were established in tax decisions issued by the [California Unemployment Insurance Appeals Board (CUIAB)](https://www.cuiab.ca.gov/) (www.cuiab.ca.gov/).
 
-### Loans
+#### Loans
 
 - <span class="lbl">1.</span>
 
@@ -58,7 +60,7 @@ The following factors, when available, are used by the Employment Development De
 
   Income tax returns report the loan.
 
-### Wages
+#### Wages
 
 - <span class="lbl">1.</span>
 
@@ -86,7 +88,7 @@ The following factors, when available, are used by the Employment Development De
 
 In considering each of these available factors, a determination of whether payments are a loan or wages will depend upon a grouping of factors that are signifcant in relation to the service being performed by the corporate offcer. There is no single controlling factor.
 
-### Examples
+#### Examples
 
 Tax decisions by the CUIAB provide some guidance as to whether payments to corporate offcers constitute loans or wages.
 
@@ -100,11 +102,11 @@ Tax decisions by the CUIAB provide some guidance as to whether payments to corpo
 
 By no means do the above-mentioned cases encompass the entire set of factors used by the CUIAB in establishing the classifcation of payments made to corporate offcers. They are presented here as examples only. The EDD and the CUIAB will determine status of payments on a case-by-case basis by applying the CUIC to the specifc facts.
 
-## REPORTING REQUIREMENTS
+### REPORTING REQUIREMENTS
 
 If payments received by corporate offcers are wages, they are taxable for Unemployment Insurance, Employment Training Tax, State Disability Insurance,\* <span class="small">\*Includes Paid Family Leave.</span> and California Personal Income Tax (PIT) purposes. The PIT should be withheld based on the federal [Employee’s Withholding Allowance Certifcate (Form W-4)](https://www.irs.gov/) (www.irs.gov/) or the EDD’s [Employee’s Withholding Allowance Certifcate (DE 4) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de4.pdf) (edd.ca.gov/pdf_pub_ctr/de4.pdf) completed by the corporate offcer.
 
-## ADDITIONAL INFORMATION
+### ADDITIONAL INFORMATION
 
 For further assistance, please contact the Taxpayer Assistance Center at 1-888-745-3886 or visit the nearest [Employment Tax Office](https://www.edd.ca.gov/Office_Locator/) (edd.ca.gov/Office_Locator/) listed in the [California Employer’s Guide (DE 44) (PDF, 1.76 MB)](https://www.edd.ca.gov/pdf_pub_ctr/de44.pdf) (edd.ca.gov/pdf_pub_ctr/de44.pdf) and on the [EDD’s](https://edd.ca.gov/) (edd.ca.gov) website. Additional information is also available through the EDD’s no-fee [payroll tax seminars](https://seminars.edd.ca.gov/payroll_tax_seminars) (seminars.edd.ca.gov/payroll_tax_seminars) and online courses.
 

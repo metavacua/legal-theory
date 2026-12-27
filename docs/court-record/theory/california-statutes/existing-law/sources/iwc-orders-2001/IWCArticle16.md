@@ -7,11 +7,13 @@ source-revision: "IWC FORM 1114 (Rev. 12/2026)"
 source-sha256: e45efdb4572ca2f15def0452cf7fb301643a47f62a2bcc1763042face2f30134
 ---
 
+# IWC Order 16-2001 — Certain On-Site Occupations in the Construction, Drilling, Logging and Mining Industries
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle16.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 OFFICIAL NOTICE
 
-# INDUSTRIAL WELFARE COMMISSION ORDER NO. 16-2001
+INDUSTRIAL WELFARE COMMISSION ORDER NO. 16-2001
 
 REGULATING
 
@@ -19,7 +21,7 @@ WAGES, HOURS AND WORKING CONDITIONS IN THE
 
 CERTAIN ON-SITE OCCUPATIONS IN THE CONSTRUCTION, DRILLING, LOGGING AND MINING INDUSTRIES
 
-## Effective January 1, 2002 as amended
+Effective January 1, 2002 as amended
 
 This Order Must Be Posted Where Employees Can Read It Easily
 
@@ -31,7 +33,7 @@ IWC FORM 1114 (Rev. 12/2026) OSP 06 98774
 
 TAKE NOTICE: To employers and representatives of persons working in industries and occupations in the State of California: The Department of Industrial Relations amends and republishes the minimum wage and meals and lodging credits in the Industrial Welfare Commission’s Orders as a result of legislation enacted (SB 3, Ch. 4, Stats. 2016), and pursuant to section 1182.13 of the Labor Code. The updates, amendments and republishing make no other changes to this order.
 
-# 1. APPLICABILITY OF ORDER
+## 1. APPLICABILITY OF ORDER
 
 This order shall apply to all persons employed in the on-site occupations of construction, including but not limited to work involving alteration, demolition, building, excavating, renovation, remodeling, maintenance, improvement, and repair work, and work for which a contractor’s license is required by the Business and Professions Code, Division 3, Chapter 9, Sections 7025 et seq.; drilling, including but not limited to all work required to drill, establish, repair, and rework wells for the exploration or extraction of oil, gas, or water resources; logging work for which a timber operator’s license is required pursuant to Public Resources Code Sections 4571 through 4586; and mining (not covered by Labor Code Section 750 et seq.), including all work required to mine and/or establish pits, quarries, and surface or underground mines for the purposes of exploration or extraction of nonmetallic minerals and ores, coal, and building materials such as stone and gravel, whether paid on a time, piece rate, com- mission, or other basis, except that:
 
@@ -68,7 +70,7 @@ WAGES, HOURS AND WORKING CONDITIONS IN THE
 - - Labor Code Section 1171.)
   - \(F\) This order supersedes any industry or occupational order for those employees employed in occupations covered by this order.
 
-# 2. DEFINITIONS
+## 2. DEFINITIONS
 
 \(A\) “Alternative workweek schedule” means any regularly scheduled workweek proposed by an employer who has control over the wages, hours, and working conditions of the employees, and ratified by an employee work unit in a neutral secret ballot election, that requires an employee to work more than eight (8) hours in a 24-hour period.
 
@@ -98,7 +100,7 @@ WAGES, HOURS AND WORKING CONDITIONS IN THE
   - \(T\) “Workweek” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
   - \(U\) “Work unit” means all nonexempt employees of a single employer within a given craft who share a common work site. A work unit may consist of an individual employee as long as the criteria for an identifiable work unit in this subsection are met.
 
-# 3. HOURS AND DAYS OF WORK
+## 3. HOURS AND DAYS OF WORK
 
 \(A\) Daily Overtime - General Provisions.
 
@@ -152,9 +154,9 @@ Election procedures for the adoption and repeal of alternative workweek schedule
 
 \(2\) Subsection (F) of Section 3, Hours and Days of Work, shall apply to any employee covered by a valid collective bargaining agreement unless the collective bargaining agreement expressly provides otherwise.
 
-# 4. MINIMUM WAGES
+## 4. MINIMUM WAGES
 
-# (A) Every employer, regardless of the number of employees, shall pay to each employee wages not less than the following:
+(A) Every employer, regardless of the number of employees, shall pay to each employee wages not less than the following:
 
 \(1\) Seventeen dollars and forty cents (\$17.40) per hour for all hours worked, effective January 1, 2027;
 
@@ -168,7 +170,7 @@ Employees treated as employed by a single qualified taxpayer pursuant to Revenue
 
 \(B\) Every employer shall pay to each employee, on the established payday for the period involved, not less than the applicable minimum wage for all hours worked in the payroll period, whether the remuneration is measured by time, piece, commission, or otherwise.
 
-# 5. REPORTING TIME PAY
+## 5. REPORTING TIME PAY
 
 - \(A\) All employer-mandated travel that occurs after the first location where the employee’s presence is required by the employer shall be compensated at the employee’s regular rate of pay or, if applicable, the premium rate that may be required by the provisions of Labor Code Section 510 and Section 3, Hours and Days of Work, above.
 
@@ -181,7 +183,7 @@ Employees treated as employed by a single qualified taxpayer pursuant to Revenue
 
 - \(D\) Collective Bargaining Agreements. This section shall apply to any employees covered by a valid collective bargaining agreement unless the collective bargaining agreement expressly provides otherwise.
 
-# 6. RECORDS
+## 6. RECORDS
 
 - \(A\) Every employer who has control over wages, hours, or working conditions shall keep accurate information with respect to each employee, including the following:
 
@@ -195,16 +197,16 @@ Employees treated as employed by a single qualified taxpayer pursuant to Revenue
 - \(C\) All required records shall be in the English language and in ink or other indelible form, dated properly, showing month, day and year. The employer who has control over wages, hours, or working conditions shall also keep said records on file at the place of employment or at a central location for at least three years. An employee’s records shall be available for inspection by the employee upon reasonable request.
 - \(D\) Employers performing work on public works projects should refer to Labor Code Section 1776 for additional payroll reporting requirements.
 
-# 7. DEDUCTIONS FROM PAY
+## 7. DEDUCTIONS FROM PAY
 
 No employer shall collect or deduct from any employee any part of the wages that are paid unless such deductions are allowed by law. (See Labor Code Sections 220-226.) No fee shall be charged by the employer or agent of the employer for cashing a payroll check.
 
-# 8. UNIFORMS AND EQUIPMENT
+## 8. UNIFORMS AND EQUIPMENT
 
 - \(A\) When the employer requires uniforms to be worn by the employee as a condition of employment, such uniforms shall be provided and maintained by the employer. The term ”uniform” includes wearing apparel and accessories of distinctive design or color.
 - \(B\) When the employer requires the use of tools or equipment or they are necessary for the performance of a job, such tools and equipment shall be provided and maintained by the employer, except that an employee whose wages are at least two (2) times the minimum wage may provide and maintain hand tools and equipment customarily required by the particular trade or craft in conformity with Labor Code Section 2802.
 
-# 9. MEALS AND LODGING
+## 9. MEALS AND LODGING
 
 - \(A\) “Meal” means an adequate, well-balanced serving of a variety of wholesome, nutritious foods.
 - \(B\) “Lodging” means living accommodations available to the employee for full-time occupancy which are adequate, decent, and sanitary according to usual and customary standards. Employees shall not be required to share a bed.
@@ -223,7 +225,7 @@ No employer shall collect or deduct from any employee any part of the wages that
 - \(D\) Meals evaluated as part of the minimum wage must be bona fide meals consistent with the employee’s work shift. Deductions shall not be made for meals not received or lodging not used.
 - \(E\) If, as a condition of employment, the employee must live at the place of employment or occupy quarters owned or under the control of the employer, then the employer may not charge rent in excess of the values listed herein.
 
-# 10. MEAL PERIODS
+## 10. MEAL PERIODS
 
 - \(A\) No employer shall employ any person for a work period of more than five (5) hours without a meal period of not less than thirty (30) minutes, except that when a work period of not more than six (6) hours will complete the day’s work the meal period may be waived by mutual consent of employer and employee. (See Labor Code Section 512.)
 - \(B\) An employer may not employ an employee for a work period of more than ten (10) hours per day without providing the employee with a second meal period of not less than 30 minutes, except that if the total hours worked is no more than twelve (12) hours, the second meal period may be waived by mutual consent of employer and employee only if the first meal period was not waived. (See Labor Code Section 512.)
@@ -232,9 +234,9 @@ No employer shall collect or deduct from any employee any part of the wages that
 - \(E\) Collective Bargaining Agreements. Subsections (A), (B), and (D) of Section 10, Meal Periods, shall not apply to any employee covered by a valid collective bargaining agreement if the agreement expressly provides for the wages, hours of work, and working conditions of the employees, and if the agreement provides premium wage rates for all overtime hours worked and a regular hourly rate of pay for those employees of not less than thirty (30) percent more than the state minimum wage.
 - \(F\) If an employer fails to provide an employee a meal period in accordance with the applicable provisions of this order, the employer shall pay the employee one (1) hour of pay at the employee’s regular rate of compensation for each workday that the meal period is not provided. In cases where a valid collective bargaining agreement provides final and binding mechanism for resolving disputes regarding enforcement of the meal period provisions, the collective bargaining agreement will prevail.
 
-# 11. REST PERIODS
+## 11. REST PERIODS
 
-# 12. SEATS
+## 12. SEATS
 
 <table>
 <colgroup>
@@ -324,27 +326,27 @@ No employer shall collect or deduct from any employee any part of the wages that
 
 Where practicable and consistent with applicable industry-wide standards, all working employees shall be provided with suitable seats when the nature of the process and the work performed reasonably permits the use of seats. This section shall not exceed regulations promulgated by the Occupational Safety and Health Standards Board.
 
-# 13. TEMPERATURE
+## 13. TEMPERATURE
 
 The temperature maintained in each interior work area shall provide reasonable comfort consistent with industry-wide standards for the nature of the process and the work performed. This section shall not exceed regulations promulgated by the Occupational Safety and Health Standards Board.
 
-# 14. ELEVATORS
+## 14. ELEVATORS
 
 Where practicable and consistent with applicable industry-wide standards, adequate elevators, escalators, or similar service consistent with industry-wide standards for the nature of the process and the work performed, shall be provided when employees are employed sixty (60) feet or more above or below ground level. This section shall not exceed regulations promulgated by the Occupational Safety and Health Standards Board.
 
-# 15. EXEMPTIONS
+## 15. EXEMPTIONS
 
 If, in the opinion of the Division after due investigation, it is found that the enforcement of any provision contained in Section 6, Records; Section 11, Rest Periods; Section 12, Seats; Section 13, Temperature; or Section 14, Elevators, would not materially affect the welfare or comfort of employees and would work an undue hardship on the employer, exemption may be made at the discretion of the Division. Such exemptions shall be in writing to be effective and may be revoked after reasonable notice is given in writing. Application for exemption shall be made by the employer or by the employee and/or the employee’s representative to the Division in writing. A copy of the application shall be posted at the place of employment at the time the application is filed with the Division.
 
-# 16. FILING REPORTS
+## 16. FILING REPORTS
 
 (See Labor Code Section 1174(a))
 
-# 17. INSPECTION
+## 17. INSPECTION
 
 (See Labor Code Section 1174)
 
-# 18. PENALTIES
+## 18. PENALTIES
 
 \(A\) Penalties for Violations of the Provisions of this Order. Any employer or any other person acting on behalf of the employer who violates, or causes to be violated, the provisions of this order, shall be subject to civil and criminal penalties as provided by law. In addition, violation of any provision of this order shall be subject to a civil penalty as follows:
 
@@ -358,11 +360,11 @@ If, in the opinion of the Division after due investigation, it is found that the
 
 (In addition, see Labor Code Section 1199)
 
-# 19. SEPARABILITY
+## 19. SEPARABILITY
 
 If the application of any provision of this order, or any section, subsection, subdivision, sentence, clause, phase, word, or portion of this order should be held invalid or unconstitutional or unauthorized or prohibited by statute, the remaining provisions thereof shall not be affected thereby, but shall continue to be given full force and effect as if the part is held to be invalid or unconstitutional had not been included herein.
 
-# 20. POSTING OF ORDER
+## 20. POSTING OF ORDER
 
 Every employer shall keep a copy of this order posted in an area frequented by employees where it may be easily read during the workday. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this order, and make it available to every employee upon request.
 

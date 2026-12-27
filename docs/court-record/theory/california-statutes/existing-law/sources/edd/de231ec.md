@@ -7,6 +7,8 @@ source-revision: "DE 231EC Rev. 10 (12-18)"
 source-sha256: 4a4c2779e12a16b02eebb9e0252007ba727aa60b50129ab138bd152f5ad754e5
 ---
 
+# DE 231EC — Elective Coverage for Employers and Self-Employed Individuals
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ec.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -19,7 +21,7 @@ source-sha256: 4a4c2779e12a16b02eebb9e0252007ba727aa60b50129ab138bd152f5ad754e5
 <figcaption>Information Sheet</figcaption>
 </figure>
 
-# ELECTIVE COVERAGE FOR EMPLOYERS AND SELF-EMPLOYED INDIVIDUALS
+## ELECTIVE COVERAGE FOR EMPLOYERS AND SELF-EMPLOYED INDIVIDUALS
 
 Under the provisions of the California Unemployment Insurance Code ([CUIC](http://leginfo.legislature.ca.gov/faces/codes.xhtml)), employers may elect Unemployment Insurance (UI) and State Disability Insurance\* <span class="small">Includes Paid Family Leave (PFL).</span> (SDI) or only Disability Insurance (DI) coverage for themselves. Self-employed individuals, who are not employers, may only elect SDI coverage for themselves.
 
@@ -41,19 +43,19 @@ Qualifying employers include:
 
 A table describing the types of individuals eligible for elective coverage, the types of coverage available, and the forms required to apply for coverage is shown on page 2 of this form.
 
-## Elective Coverage Requirements
+### Elective Coverage Requirements
 
 - Requests must be in writing, filed with and approved by the Employment Development Department (EDD).
 - Coverage must remain in effect for two complete calendar years unless the individual meets the criteria for early termination under section 704.1 of the CUIC.
 - Termination requests must be in writing, filed with the EDD on or before January 31, and will be effective January 1 of the year filed (if more than two complete calendar years since coverage was elected).
 
-## Applying for Elective Coverage
+### Applying for Elective Coverage
 
 If you have any questions regarding your eligibility, contact the Disability Insurance Elective Coverage (DIEC) Unit at 1-916-654-6288.
 
 To obtain an application, access the EDD website at [www.edd.ca.gov/Payroll_Taxes/Forms_and_Publications.htm](https://www.edd.ca.gov/Payroll_Taxes/Forms_and_Publications.htm) or contact the Taxpayer Assistance Center at 1-888-745-3886.
 
-## Conditions for Denial of Coverage
+### Conditions for Denial of Coverage
 
 If ANY of the following conditions exists, the election will not be approved (section 704 of the CUIC):
 
@@ -75,13 +77,13 @@ The EDD may terminate an elective coverage agreement if any of the “Conditions
 - The employing unit or self-employed individual, or a representative thereof, is found to have filed a false statement in order to be considered eligible for elective coverage.
 - The individual’s participation in the management and control of the business ceases.
 
-## Page 1 of 2 ADDITIONAL INFORMATION
+### Page 1 of 2 ADDITIONAL INFORMATION
 
 For further assistance, please contact the Taxpayer Assistance Center at 1-888-745-3886 or visit the nearest Employment Tax Office listed in the California Employer’s Guide, [DE 44](https://edd.ca.gov/pdf_pub_ctr/de44.pdf), and on the EDD website at [www.edd.ca.gov/Office_Locator/](https://edd.ca.gov/Office_Locator/). Additional information is also available through the EDD’s no-fee payroll tax seminars and online courses. View the in-person and online course offerings on the EDD website at [www.edd.ca.gov/Payroll_Tax_Seminars/](https://seminars.edd.ca.gov/payroll_tax_seminars/).
 
 The EDD is an equal opportunity employer/program. Auxiliary aids and services are available upon request to individuals with disabilities. Requests for services, aids, and/or alternate formats need to be made by calling 1-888-745-3886 (voice) or TTY 1-800-547-9565.
 
-## ELECTIVE COVERAGE AND WHO CAN ELECT
+### ELECTIVE COVERAGE AND WHO CAN ELECT
 
 | Individuals to Be Covered               | UI and DI                                 | DI Only                                   | UI Only     | Forms Required                                                                                                                        |
 |-----------------------------------------|-------------------------------------------|-------------------------------------------|-------------|---------------------------------------------------------------------------------------------------------------------------------------|

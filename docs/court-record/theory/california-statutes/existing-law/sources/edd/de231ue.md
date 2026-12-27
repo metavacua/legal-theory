@@ -7,6 +7,8 @@ source-revision: "DE 231UE Rev. 3 (12-17)"
 source-sha256: 0b5c8202bf17d641bad001792b86af585ecd3a2f0a934e0483715d4946857bf0
 ---
 
+# DE 231UE — Unity of Enterprise
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ue.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -14,7 +16,7 @@ source-sha256: 0b5c8202bf17d641bad001792b86af585ecd3a2f0a934e0483715d4946857bf0
 <figcaption>E D D Employment Development Department Logo of State of California INFORMATION SHEET</figcaption>
 </figure>
 
-# UNITY OF ENTERPRISE
+## UNITY OF ENTERPRISE
 
 The Employment Development Department (EDD) administers payroll reporting requirements for the Unemployment Insurance (UI), Employment Training Tax (ETT), State Disability Insurance\* <span class="small">\*Includes Paid Family Leave (PFL).</span> (SDI), and Personal Income Tax (PIT) withholding programs in accordance with the California Unemployment Insurance Code ([CUIC](http://leginfo.legislature.ca.gov/faces/codes.xhtml)). Every commercial employer who hires one or more employees to perform services in California and pays accumulative wages exceeding \$100 during a calendar quarter becomes subject to the provisions of the CUIC. Each subject employer is then required to register with the EDD within 15 days of becoming subject or when there is a change in ownership. In addition, any changes in business status should be reported by logging onto the EDD’s e-Services for Business website at [www.edd.ca.gov/e-Services_for_Business](www.edd.ca.gov/e-Services_for_Business) to manage account information or download and complete the appropriate [DE 1](http://www.edd.ca.gov/Payroll_Taxes/Save_Time_and_Register_Online.htm) registration form.
 
@@ -22,7 +24,7 @@ Whenever there is a change in the employer’s legal entity or when two or more 
 
 There are two types of UE, “Vertical” and “Horizontal.” Sections 135.1 and 135.2 of the CUIC establish the criteria for UE determinations.
 
-## What Is a Vertical Unity of Enterprise?
+### What Is a Vertical Unity of Enterprise?
 
 Section 135.1 of the CUIC defnes a “Vertical” UE and states that, “A new employing unit shall not be created when there is an acquisition or change in the form or organization of an existing business enterprise, or severable portion thereof, and there is a continuity of control of the business enterprise.” A continuity of control would exist if one or more persons or entities controlling a business enterprise remain in control of the business enterprise after a change in the form or organization of an existing entity.
 
@@ -35,7 +37,7 @@ Examples of changes that result in a Vertical UE include, but are not limited to
 
 Note: The sale of corporate stock does not change the corporate entity so there is no change in the employing unit.
 
-## What Is a Horizontal Unity of Enterprise?
+### What Is a Horizontal Unity of Enterprise?
 
 Section 135.2 of the CUIC defnes a “Horizontal” UE and states, “If two or more business enterprises are united by factors of control, operation, and use, the director may determine that the business enterprises are one employing unit.”
 
@@ -85,7 +87,7 @@ However, if an employing unit is determined not to be a horizontal UE, the emplo
 
 Refer to Information Sheet: California System of Experience Rating, [DE 231Z](http://edd.ca.gov/pdf_pub_ctr/de231z.pdf), and Information Sheet: SUTA Dumping and Unemployment Insurance Rate Manipulation, [DE 631SUTA](http://edd.ca.gov/pdf_pub_ctr/de631suta.pdf).
 
-## Additional Information
+### Additional Information
 
 Please note that UE is applicable to California employers per the CUIC and that federal law may differ.
 

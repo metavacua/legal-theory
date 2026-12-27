@@ -7,6 +7,8 @@ source-revision: "DE 231BB (6-26)"
 source-sha256: f0f6bcf1f7b5b2cede9e35ecf8e509ea4b14cdaf594f9b8c13644404719efa95
 ---
 
+# DE 231BB — Business-to-Business Contracting ABC Test Exception
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231bb.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -14,13 +16,13 @@ source-sha256: f0f6bcf1f7b5b2cede9e35ecf8e509ea4b14cdaf594f9b8c13644404719efa95
 <figcaption>EDD Employment Development Department - State of California Logo</figcaption>
 </figure>
 
-# Information Sheet Business–to–Business Contracting ABC Test Exception
+## Information Sheet Business–to–Business Contracting ABC Test Exception
 
 The ABC test<sup>1</sup><span class="small"><span class="lbl">1.</span> Effective January 1, 2020, [section 621(b) of the California Unemployment Insurance Code (CUIC)](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml) was amended to apply a new standard for classifying individuals as employees.</span> is generally used to determine if a worker is an employee or an independent contractor. However, for certain specified occupations and business relationships, an exception to the ABC test applies only if certain requirements are met. If the ABC test exceptions are met, then the Borello test<sup>2</sup><span class="small"><span class="lbl">2.</span> The California Supreme Court established the Borello test in S.G. Borello & Sons, Inc. v. Dept. of Industrial Relations (1989) 48 Cal.3d 341</span> will be used to determine a worker’s employment status.
 
 This information sheet lists the requirements to determine if an ABC test exception applies to a business-to-business contracting relationship.
 
-## Conditions for the ABC Test Exception
+### Conditions for the ABC Test Exception
 
 To determine if the ABC test exception is met in a business-to-business contracting relationship, all of the following conditions must be met:
 
@@ -38,7 +40,7 @@ To determine if the ABC test exception is met in a business-to-business contract
 
 If any of the conditions are not met and there are no additional applicable exceptions, then the ABC test is used to determine if the worker is an employee or an independent contractor.
 
-## Business Entity Requirement
+### Business Entity Requirement
 
 The business service provider is an individual acting as a sole proprietor or a business entity formed as one of the following:
 
@@ -47,7 +49,7 @@ The business service provider is an individual acting as a sole proprietor or a 
 - Limited Liability Partnership
 - Corporation
 
-## Contracting Business Requirement
+### Contracting Business Requirement
 
 The business service provider contracts to provide services to a contracting business.
 
@@ -57,7 +59,7 @@ A contracting business is one of the following:
 - Public agency as defined in [section 3501(c) of the Government Code](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml).
 - Quasi-Public Corporation - a privately formed organization created by law to perform state functions.
 
-## CU Twelve Required Criteria
+### CU Twelve Required Criteria
 
 In addition to the business entity and contracting business requirements, the contracting business must show that all 12 criteria are satisfied as defined in section 2776(a) of the Labor Code.
 
@@ -109,7 +111,7 @@ In addition to the business entity and contracting business requirements, the co
 
   The business service provider is not performing the type of work for which a license from the Contractors’ State License Board is required, pursuant to Chapter 9 (commencing with section 7000) of Division 3 of the [Business and Professions Code](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml).
 
-## Which Test to Use
+### Which Test to Use
 
 | ABC Test                                                                                                                                                  | Borello Test                                                                                                                               |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
@@ -117,7 +119,7 @@ In addition to the business entity and contracting business requirements, the co
 
 Both the ABC test and the Borello test assume the worker is an employee. The hiring entity must demonstrate that the worker is an independent contractor.
 
-## The ABC Test
+### The ABC Test
 
 Under the ABC test, an individual providing labor or services for pay has the status of an employee and not an independent contractor unless the hiring entity meets all three conditions:
 
@@ -133,7 +135,7 @@ Under the ABC test, an individual providing labor or services for pay has the st
 
   The individual is customarily engaged in an independently established trade, occupation, or business of the same nature as that involved in the work performed.
 
-## The Borello Test
+### The Borello Test
 
 Page 3 of 3 The Borello test uses multiple factors to determine whether the worker is an employee or independent contractor. One key factor is whether the hiring entity has control over how the work gets done. Control may be indirect and need not be exercised or detailed. The control factor alone does not decide the worker’s status. A worker cannot be considered an independent contractor based on a lack of control. The control factor must be considered along with the following:
 
@@ -189,7 +191,7 @@ Page 3 of 3 The Borello test uses multiple factors to determine whether the work
 
   Whether or not the worker and the potential employer believe they are creating an employer-employee relationship. This may be relevant, but the legal determination of employment status is not based on whether the parties believe they have an employer-employee relationship.
 
-## For More Help
+### For More Help
 
 - Call the Taxpayer Assistance Center at 1-888-745-3886.
 - Visit the nearest [Employment Tax Office](http://edd.ca.gov/Office_Locator/) (edd.ca.gov/Office_Locator/).

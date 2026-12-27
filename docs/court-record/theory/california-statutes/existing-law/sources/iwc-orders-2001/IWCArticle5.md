@@ -7,6 +7,8 @@ source-revision: "IWC FORM 1105 (Rev. 11/2018)"
 source-sha256: d32c2d4426e2cd79f9750c7064512bafb25bee69d0a771c049e468d82dd723a1
 ---
 
+# IWC Order 5-2001 — Public Housekeeping Industry
+
 > **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle5.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
 
 <figure>
@@ -18,7 +20,7 @@ OFFICIAL NOTICE
 
 INDUSTRIAL WELFARE COMMISSION ORDER NO. 5-2001 REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE
 
-# PUBLIC HOUSEKEEPING INDUSTRY
+PUBLIC HOUSEKEEPING INDUSTRY
 
 Effective July 1, 2002 as amended
 
