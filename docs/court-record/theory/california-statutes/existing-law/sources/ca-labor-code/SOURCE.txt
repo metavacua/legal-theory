@@ -4,7 +4,8 @@ each file is the section's content record, named by its LOB file below). Read 20
 
 Sections: 510 (overtime, the requirement the exemptions lift); 515, 515.5, 515.6, 515.7, 515.8 (the exemptions);
 1171 and 1171.5 (application of the wage provisions); 2750 and 2775-2787 (employee status, the ABC test and its
-exceptions); 2860, 2870 and 2872 (property in the employee's work and inventions).
+exceptions); 2860, 2870 and 2872 (property in the employee's work and inventions); 200 ("wages" and "labor"),
+204 (regular paydays; exempt salaries monthly) and 212 (no wages in notes, scrip or other non-money instruments).
 
 file            record                 SHA-256 of the file
     history
@@ -58,3 +59,9 @@ LAB-2870.xml    LAW_SECTION_TBL_55698.lob 560598fd9c85b846fccd70996aad70a4370bef
     Amended by Stats. 1991, Ch. 647, Sec. 5.
 LAB-2872.xml    LAW_SECTION_TBL_55700.lob b77f35c7b1db28d0d787c30897e258cc4938c69fc858c98e154510fe293a5738
     Added by Stats. 1979, Ch. 1001.
+LAB-200.xml     LAW_SECTION_TBL_53294.lob fdc60594d5613239c6cecba393e214829233b79f0e2b0a2ada0b4ad0f5ada07a
+    Enacted by Stats. 1937, Ch. 90.
+LAB-204.xml     LAW_SECTION_TBL_6783.lob a406bf74afe5c90a30b76e2d6f80c68f61132e353ec4ac244e5586c27e2ad5ce
+    Amended by Stats. 2019, Ch. 508, Sec. 2.   (SB 698)   Effective January 1, 2020.
+LAB-212.xml     LAW_SECTION_TBL_53992.lob 92204b6ebe61fb1d2ea493a2e37cf12897444f89e0e2a8744f73ab2ccb2ef0f0
+    Amended by Stats. 1997, Ch. 352, Sec. 1.   Effective January 1, 1998.
