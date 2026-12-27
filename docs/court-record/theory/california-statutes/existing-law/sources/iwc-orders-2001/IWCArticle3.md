@@ -30,13 +30,13 @@ IWC FORM 1103 (Rev. 11/2018)
 
 OSP 06 98761
 
-OFFICIAL NOTICE <sub>Effective</sub> January 1, 2001 as amended
+OFFICIAL NOTICE Effective January 1, 2001 as amended
 
 Sections 4(A) and 10(C) amended and republished by the Department of Industrial Relations, effective January 1, 2019, pursuant to SB 3, Chapter 4, Statutes of 2016 and section 1182.13 of the Labor Code
 
 INDUSTRIAL WELFARE COMMISSION ORDER NO. 3-2001
 
-<sup>REGULATING</sup> WAGES, HOURS AND WORKING CONDITIONS IN THE CANNING, FREEZING, AND PRESERVING INDUSTRY
+REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE CANNING, FREEZING, AND PRESERVING INDUSTRY
 
 <figure>
 
@@ -115,7 +115,7 @@ This order shall apply to all persons employed in the canning, freezing, and pre
 
     - <span class="lbl">(f)</span>
 
-      • <sup>Please</sup> Post With This Side Showing • Who is primarily engaged in duties that meet the test of the exemption. The activities constituting exempt work and non-exempt work shall be construed in the same manner as such terms are construed in the following regulations under the Fair Labor Standards Act effective as of the date of this order: 29 C.F.R. Sections 541.201-205, 541.207-208, 541.210, and 541.215. Exempt work shall include, for example, all work that is directly and closely related to exempt work and work which is properly viewed as a means for carrying out exempt functions. The work actually performed by the employee during the course of the workweek must, first and foremost, be examined and the amount of time the employee spends on such work, together with the employer’s realistic expectations and the realistic requirements of the job, shall be considered in determining whether the employee satisfies this requirement.
+      • Please Post With This Side Showing • Who is primarily engaged in duties that meet the test of the exemption. The activities constituting exempt work and non-exempt work shall be construed in the same manner as such terms are construed in the following regulations under the Fair Labor Standards Act effective as of the date of this order: 29 C.F.R. Sections 541.201-205, 541.207-208, 541.210, and 541.215. Exempt work shall include, for example, all work that is directly and closely related to exempt work and work which is properly viewed as a means for carrying out exempt functions. The work actually performed by the employee during the course of the workweek must, first and foremost, be examined and the amount of time the employee spends on such work, together with the employer’s realistic expectations and the realistic requirements of the job, shall be considered in determining whether the employee satisfies this requirement.
 
     - <span class="lbl">(g)</span>
 

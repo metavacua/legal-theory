@@ -14,7 +14,7 @@ source-sha256: 0ea5cd37036f02643594442531fa799a0d34eaa9c716810c2cc970e2524d3f39
 <figcaption>EDD Employment Development Department State of California logo</figcaption>
 </figure>
 
-# I<sub>nformatIon</sub> S<sub>heet</sub> Contracts for Professional Services – ABC Test Exception
+# Information Sheet Contracts for Professional Services – ABC Test Exception
 
 Effective January 1, 2020, section 621(b) of the [California Unemployment Insurance Code (CUIC)](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml) was amended to apply a new standard for classifying individuals as employees. Under the new standard (commonly referred to as the ABC test), an individual providing labor or services for remuneration is presumed to be an employee rather than an independent contractor, unless the hiring entity can demonstrate that all three conditions of the ABC test are satisfied.
 

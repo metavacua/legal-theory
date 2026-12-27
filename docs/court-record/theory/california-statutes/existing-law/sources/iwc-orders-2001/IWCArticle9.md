@@ -30,13 +30,13 @@ IWC FORM 1109 (Rev. 11/2018) OSP 06 98767
 
 Please Post With This Side Showing
 
-OFFICIAL NOTICE <sub>Effective</sub> July 1, 2002 as amended
+OFFICIAL NOTICE Effective July 1, 2002 as amended
 
 Sections 4(A) and 10(C) amended and republished by the Department of Industrial Relations, effective January 1, 2019 pursuant to SB 3, Chapter 4, Statutes of 2016 and section 1182.13 of the Labor Code
 
 INDUSTRIAL WELFARE COMMISSION ORDER NO. 9-2001
 
-<sup>REGULATING</sup> WAGES, HOURS AND WORKING CONDITIONS IN THE TRANSPORTATION INDUSTRY
+REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE TRANSPORTATION INDUSTRY
 
 <figure>
 
@@ -119,7 +119,7 @@ This order shall apply to all persons employed in the transportation industry wh
 
     - <span class="lbl">(g)</span>
 
-      <sub>—1</sub> • • Such employee must also earn a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. Full-time employment is defined in Labor Code Section 515(c) as 40 hours per week.
+      • • Such employee must also earn a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. Full-time employment is defined in Labor Code Section 515(c) as 40 hours per week.
 
   - <span class="lbl">(3)</span>
 

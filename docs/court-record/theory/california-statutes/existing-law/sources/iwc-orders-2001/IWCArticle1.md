@@ -32,7 +32,7 @@ OSP 06 98759
 
 Please Post With This Side Showing
 
-OFFICIAL NOTICE <sub>Effective</sub> July 1, 2002 as amended
+OFFICIAL NOTICE Effective July 1, 2002 as amended
 
 Sections 4(A) and 10(C) amended and republished by the Department of Industrial Relations, effective January 1, 2019, pursuant to SB 3, Chapter 4, Statutes of 2016 and section 1182.13 of the Labor Code
 

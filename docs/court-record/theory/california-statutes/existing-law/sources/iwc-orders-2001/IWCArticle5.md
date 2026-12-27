@@ -141,7 +141,7 @@ This order shall apply to all persons employed in the public housekeeping indust
 
       - <span class="lbl">(i)</span>
 
-        • <sub>Please</sub> Post With This Side Showing • Work requiring knowledge of an advanced type in a field or science or learning customarily acquired by a prolonged course of specialized intellectual instruction and study, as distinguished from a general academic education and from an apprenticeship, and from training in the performance of routine mental, manual, or physical processes, or work that is an essential part of or necessarily incident to any of the above work; or
+        • Please Post With This Side Showing • Work requiring knowledge of an advanced type in a field or science or learning customarily acquired by a prolonged course of specialized intellectual instruction and study, as distinguished from a general academic education and from an apprenticeship, and from training in the performance of routine mental, manual, or physical processes, or work that is an essential part of or necessarily incident to any of the above work; or
 
       - <span class="lbl">(ii)</span>
 

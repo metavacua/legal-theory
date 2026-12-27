@@ -30,13 +30,13 @@ IWC FORM 1104 (Rev. 11/2018)
 
 OSP 06 98762
 
-OFFICIAL NOTICE <sub>Effective</sub> January 1, 2001 as amended
+OFFICIAL NOTICE Effective January 1, 2001 as amended
 
 Sections 4(A) and 10(C) amended and republished by the Department of Industrial Relations, effective January 1, 2019, pursuant to SB 3, Chapter 4, Statutes of 2016 and section 1182.13 of the Labor Code
 
 INDUSTRIAL WELFARE COMMISSION ORDER NO. 4-2001
 
-<sup>REGULATING</sup> WAGES, HOURS AND WORKING CONDITIONS IN THE PROFESSIONAL,TECHNICAL, CLERICAL, MECHANICAL AND SIMILAR OCCUPATIONS
+REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE PROFESSIONAL,TECHNICAL, CLERICAL, MECHANICAL AND SIMILAR OCCUPATIONS
 
 <figure>
 
@@ -123,7 +123,7 @@ This order shall apply to all persons employed in professional, technical, cleri
 
   - <span class="lbl">(3)</span>
 
-    • <sub>Please</sub> Post With This Side Showing •
+    • Please Post With This Side Showing •
 
     Professional Exemption. A person employed in a professional capacity means any employee who meets all of the following requirements:
 

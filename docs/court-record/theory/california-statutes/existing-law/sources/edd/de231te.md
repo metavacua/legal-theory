@@ -536,7 +536,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tr>
 <tr class="even">
 <th>Private Postsecondary School Intermittent and Adjunct Instructors</th>
-<th><sup>Types</sup> of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Nonresidents of California: (cont.) • • Services must be performed for an institution that meets requirements of the Education Code, Article 9 (commencing with Section 94900), Chapter 8, Part 59.</th>
+<th>Types of Employment TREATMENT FOR TAX PURPOSES Unemployment Insurance and Employment Training Tax<sup>1*</sup> State Disability Insurance Personal Income Tax Withholding Personal Income Tax Wages Nonresidents of California: (cont.) • • Services must be performed for an institution that meets requirements of the Education Code, Article 9 (commencing with Section 94900), Chapter 8, Part 59.</th>
 <th>Subject Section 621(b) of the CUIC</th>
 <td>Not subject<sup>5*</sup> Section 633 of the CUIC</td>
 <td>Not subject<sup>5*</sup> Section 13009(r) of the CUIC</td>
