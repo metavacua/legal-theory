@@ -33,6 +33,12 @@
         <note eId="note_source">
           <p>Text of IWC Form 1115 (Rev. 12/2026), https://www.dir.ca.gov/IWC/IWCArticle15.pdf, SHA-256 bce7d34f5bbfe3d7c5faa239053350e8ec8eb763988610a9ef7a9d22ecefc907: the executive, administrative and professional exemptions of Section 1(A), the definitions of Section 2 that bear on them, and Sections 13 to 21, which still apply to exempt employees, without Section 15(B), which concerns overtime. The notice, Sections 1(B) to 1(D), the other definitions, and Sections 3 to 12 are left out.</p>
         </note>
+        <note eId="note_wages">
+          <p>Editor’s note (unofficial): wages, salary and returns on ownership. “Wages” are “all amounts for labor performed by employees of every description, whether the amount is fixed or ascertained by the standard of time, task, piece, commission basis, or other method of calculation”, and “labor” includes work performed personally under a “contract, subcontract, partnership, station plan, or other agreement” (Lab. Code, § 200). A salary is one form of wages: a fixed amount set in advance. The exemptions’ floor is a monthly salary (Lab. Code, § 515, subd. (a)), or for computer software work an hourly rate; pay that depends on performance or on the business’s success is wages, but it is not a salary.</p>
+          <p>Wages are paid in money on regular paydays designated in advance; where the employer is covered by the federal Fair Labor Standards Act, an exempt employee’s salary may be paid once a month, by the 26th, for the whole month (Lab. Code, § 204, subd. (a)). They may not be paid in a note or other acknowledgment of debt unless it is negotiable and payable in cash on demand, nor in “scrip, coupon, cards, or other thing redeemable ... otherwise than in money” (Lab. Code, § 212, subd. (a)).</p>
+          <p>A return on ownership is not wages. A distribution to shareholders, by dividend or otherwise, is a transfer “without consideration” (Corp. Code, § 166), so it is not an amount paid for labor, and a bona fide loan to a corporate officer is not wages (EDD, DE 231PC). Receiving such a payment is no evidence of employment, and employment is no evidence of ownership: employee status turns on the work relationship (Lab. Code, § 2775; Unemp. Ins. Code, § 621), and whether a payment is wages turns on what it is paid for. A payment for personal labor is wages whatever it is called; payments to an officer to meet living expenses are wages unless shown to be a bona fide loan (DE 231PC).</p>
+          <p>The two statuses are independent. A person may be (1) an employee and a shareholder, such as a corporate officer who holds shares (any officer of a corporation is an employee: Unemp. Ins. Code, § 621, subd. (a)), paid wages for labor and distributions for shares; (2) an employee but not a shareholder; (3) a shareholder but not an employee, paid only distributions; or (4) neither.</p>
+        </note>
       </notes>
     </meta>
     <preface>
@@ -94,7 +100,7 @@
             <subparagraph eId="sec_1__subsec_A__para_1__subpara_f">
               <num>(f)</num>
               <content>
-                <p>Such an employee must also earn a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. Full-time employment is defined in Labor Code Section 515(c) as 40 hours per week.</p>
+                <p>Such an employee must also earn a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. Full-time employment is defined in Labor Code Section 515(c) as 40 hours per week.<noteRef href="#note_wages" marker="*"/></p>
               </content>
             </subparagraph>
           </paragraph>
@@ -155,7 +161,7 @@
             <subparagraph eId="sec_1__subsec_A__para_2__subpara_g">
               <num>(g)</num>
               <content>
-                <p>Such employee must also earn a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. Full-time employment is defined in Labor Code Section 515(c) as 40 hours per week.</p>
+                <p>Such employee must also earn a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. Full-time employment is defined in Labor Code Section 515(c) as 40 hours per week.<noteRef href="#note_wages" marker="*"/></p>
               </content>
             </subparagraph>
           </paragraph>
@@ -204,7 +210,7 @@
             <subparagraph eId="sec_1__subsec_A__para_3__subpara_d">
               <num>(d)</num>
               <content>
-                <p>Who earns a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment.</p>
+                <p>Who earns a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment.<noteRef href="#note_wages" marker="*"/></p>
               </content>
             </subparagraph>
             <subparagraph eId="sec_1__subsec_A__para_3__subpara_e">
@@ -289,7 +295,7 @@
               <clause eId="sec_1__subsec_A__para_3__subpara_h__clause_iv">
                 <num>(iv)</num>
                 <content>
-                  <p>The employee’s hourly rate of pay is not less than sixty-one dollars and three cents ($61.03), effective January 1, 2027 The Office of the Director, Department of Industrial Relations shall adjust this pay rate on October 1 of each year to be effective on January 1 of the following year by an amount equal to the percentage increase in the California Consumer Price Index for Urban Wage Earners and Clerical Workers.<authorialNote marker="1" placement="bottom" eId="sec_1__subsec_A__para_3__subpara_h__clause_iv__authorialNote_1"><p>Pursuant to Labor Code section 515.5, subdivision (a)(4), the Office of the Director - Research, Department of Industrial Relations, adjusts this hourly rate on October 1 of each year to be effective on January 1, of the following year, and may be obtained at https://www.dir.ca.gov/oprl/ComputerSoftware.htm or by mail from the Department of Industrial Relations.</p></authorialNote></p>
+                  <p>The employee’s hourly rate of pay is not less than sixty-one dollars and three cents ($61.03), effective January 1, 2027 The Office of the Director, Department of Industrial Relations shall adjust this pay rate on October 1 of each year to be effective on January 1 of the following year by an amount equal to the percentage increase in the California Consumer Price Index for Urban Wage Earners and Clerical Workers.<authorialNote marker="1" placement="bottom" eId="sec_1__subsec_A__para_3__subpara_h__clause_iv__authorialNote_1"><p>Pursuant to Labor Code section 515.5, subdivision (a)(4), the Office of the Director - Research, Department of Industrial Relations, adjusts this hourly rate on October 1 of each year to be effective on January 1, of the following year, and may be obtained at https://www.dir.ca.gov/oprl/ComputerSoftware.htm or by mail from the Department of Industrial Relations.</p></authorialNote><noteRef href="#note_wages" marker="*"/></p>
                 </content>
               </clause>
             </subparagraph>
