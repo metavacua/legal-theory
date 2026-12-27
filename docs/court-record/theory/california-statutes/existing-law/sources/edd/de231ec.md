@@ -69,15 +69,13 @@ If ANY of the following conditions exists, the election will not be approved (se
 - The self-employed individual is unable to provide a copy of his or her Internal Revenue Service (IRS) [Schedule SE](https://www.irs.gov/pub/irs-pdf/f1040sse.pdf), as reported on or before April 15 of the preceding year, showing a net profit of at least \$4,600 or to certify to an average net profit of at least \$1,150 per quarter, since becoming self-employed or for the preceding four quarters, whichever period is less.
 - A prior elective coverage agreement has been terminated by the EDD or by means of a written application for termination and the individual has not completed a waiting period of 18 consecutive months from the date of termination.
 
-CU
-
 The EDD may terminate an elective coverage agreement if any of the “Conditions for Denial of Coverage” exists or if ANY of the following conditions for termination exists:
 
 - The self-employed individual reports a net profit of less than \$4,600 on his or her IRS Schedule SE for a third consecutive year.
 - The employing unit or self-employed individual, or a representative thereof, is found to have filed a false statement in order to be considered eligible for elective coverage.
 - The individual’s participation in the management and control of the business ceases.
 
-### Page 1 of 2 ADDITIONAL INFORMATION
+### ADDITIONAL INFORMATION
 
 For further assistance, please contact the Taxpayer Assistance Center at 1-888-745-3886 or visit the nearest Employment Tax Office listed in the California Employer’s Guide, [DE 44](https://edd.ca.gov/pdf_pub_ctr/de44.pdf), and on the EDD website at [www.edd.ca.gov/Office_Locator/](https://edd.ca.gov/Office_Locator/). Additional information is also available through the EDD’s no-fee payroll tax seminars and online courses. View the in-person and online course offerings on the EDD website at [www.edd.ca.gov/Payroll_Tax_Seminars/](https://seminars.edd.ca.gov/payroll_tax_seminars/).
 

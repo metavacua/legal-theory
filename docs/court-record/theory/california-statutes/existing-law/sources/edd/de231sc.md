@@ -91,8 +91,6 @@ All forms listed below can be found online by visiting the [EDD](https://forms.e
 
 \*Includes Paid Family Leave (PFL).
 
-CU
-
 All forms listed below can be found online by visiting the [EDD](https://forms.edd.ca.gov/forms) (edd.ca.gov/forms).
 
 <table>

@@ -74,7 +74,3 @@ After receiving your completed form and any applicable attachments, the EDD will
 For further assistance, please contact the Taxpayer Assistance Center at 888-745-3886 or visit the nearest Employment Tax Office listed in the California Employer’s Guide (DE 44) and on the EDD website at [www.edd.ca.gov/Office_Locator/](https://edd.ca.gov/Office_Locator/). Additional information is also available through the EDD no-fee payroll tax seminars and online courses. View the in-person and online course offerings on the EDD website at [www.edd.ca.gov/Payroll_Tax_Seminars/](https://seminars.edd.ca.gov/payroll_tax_seminars).
 
 The EDD is an equal opportunity employer/program. Auxiliary aids and services are available upon request to individuals with disabilities. Requests for services, aids, and/or alternate formats need to be made by calling 888-745-3886 (voice) or TTY 800-547-9565.
-
-DE 231ES Rev. 10 (4-13)
-
-(INTERNET) Page 1 of 1 CU

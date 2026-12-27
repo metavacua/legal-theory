@@ -97,7 +97,7 @@ Payments as defined in Section 137 of the IRC.
 </tbody>
 </table>
 
-#### State of California \| Employment Development Department Back Pay Awards
+#### Back Pay Awards
 
 <table>
 <colgroup>
@@ -2006,4 +2006,4 @@ Payments received by an individual from an employer who has failed to provide th
 
 EDD is an equal opportunity provider. EDD provides free help and tools to make sure everyone can access our services. This includes Braille, large print, or ASL interpreters. We also accept calls from TTY (711) users and individuals using Video Relay Services (VRS). Call 1-888-745-3886 (voice) or TTY 1-800-547-9565.
 
-This information sheet is provided as a public service and is intended to provide nontechnical assistance. Every attempt has been made to provide information that is consistent with the appropriate statutes, rules, and administrative and court decisions. Any information that is inconsistent with the law, regulations, and administrative and court decisions is not binding on either the Employment Development Department or the taxpayer. Page 20 of 20 Any information provided is not intended to be legal, accounting, tax, investment, or other professional advice.
+This information sheet is provided as a public service and is intended to provide nontechnical assistance. Every attempt has been made to provide information that is consistent with the appropriate statutes, rules, and administrative and court decisions. Any information that is inconsistent with the law, regulations, and administrative and court decisions is not binding on either the Employment Development Department or the taxpayer. Any information provided is not intended to be legal, accounting, tax, investment, or other professional advice.

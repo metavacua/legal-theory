@@ -58,8 +58,6 @@ The author of a commissioned or specifically ordered work is a statutory employe
 - The parties expressly agree in a written instrument signed by them that the work shall be considered a work made for hire, and
 - The ordering or commissioning party obtains ownership of all the rights comprised in the copyright in the work.
 
-CU
-
 #### Members of a Limited Liability Company (LLC) Treated as a Corporation for Federal Income Tax Purposes as Statutory Employees
 
 Effective January 1, 2011, under Section 621(f) of the CUIC, a statutory employee includes any member of an LLC that is treated as a corporation for federal income tax purposes.
@@ -98,5 +96,3 @@ For further assistance, please contact the Taxpayer Assistance Center at 888-745
 The EDD is an equal opportunity employer/program. Auxiliary aids and services are available upon request to individuals with disabilities. Requests for services, aids, and/or alternate formats need to be made by calling 888-745-3886 (voice), or TTY 800-547-9565.
 
 This information sheet is provided as a public service and is intended to provide non-technical assistance. Every attempt has been made to provide information that is consistent with the appropriate statutes, rules, and administrative and court decisions. Any information that is inconsistent with the law, regulations, and administrative and court decisions is not binding on either the Employment Development Department or the taxpayer. Any information provided is not intended to be legal, accounting, tax, investment, or other professional advice.
-
-Page 2 of 2

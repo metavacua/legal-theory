@@ -748,7 +748,7 @@ Code references: [California Code of Regulations (CCR)](https://govt.westlaw.com
 </tbody>
 </table>
 
-### Page 17 of 17 \*Refer to page 17 for endnotes. Endnotes
+### \*Refer to page 17 for endnotes. Endnotes
 
 - 1 Employers who have elected the “cost of benefits method” (i.e., “reimbursable method”) of financing Unemployment Insurance Fund or who have a negative reserve account balance are not required to contribute to the Employment Training Tax Fund.
 
@@ -793,5 +793,3 @@ For further assistance, please contact the Taxpayer Assistance Center at 888-745
 The EDD is an equal opportunity employer/program. Auxiliary aids and services are available upon request to individuals with disabilities. Requests for services, aids, and/or alternate formats need to be made by calling 888-745-3886 (voice) or TTY 800-547-9565.
 
 This information sheet is provided as a public service and is intended to provide nontechnical assistance. Every attempt has been made to provide information that is consistent with the appropriate statutes, rules, and administrative and court decisions. Any information that is inconsistent with the law, regulations, and administrative and court decisions is not binding on either the Employment Development Department or the taxpayer. Any information provided is not intended to be legal, accounting, tax, investment, or other professional advice.
-
-CU

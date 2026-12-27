@@ -59,7 +59,7 @@ A contracting business is one of the following:
 - Public agency as defined in [section 3501(c) of the Government Code](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml).
 - Quasi-Public Corporation – a privately formed organization created by law to perform state functions.
 
-### CU Twelve Required Criteria
+### Twelve Required Criteria
 
 In addition to the business entity and contracting business requirements, the contracting business must show that all 12 criteria are satisfied as defined in section 2776(a) of the Labor Code.
 
@@ -137,7 +137,7 @@ Under the ABC test, an individual providing labor or services for pay has the st
 
 ### The Borello Test
 
-Page 3 of 3 The Borello test uses multiple factors to determine whether the worker is an employee or independent contractor. One key factor is whether the hiring entity has control over how the work gets done. Control may be indirect and need not be exercised or detailed. The control factor alone does not decide the worker’s status. A worker cannot be considered an independent contractor based on a lack of control. The control factor must be considered along with the following:
+The Borello test uses multiple factors to determine whether the worker is an employee or independent contractor. One key factor is whether the hiring entity has control over how the work gets done. Control may be indirect and need not be exercised or detailed. The control factor alone does not decide the worker’s status. A worker cannot be considered an independent contractor based on a lack of control. The control factor must be considered along with the following:
 
 - <span class="lbl">1.</span>
 
