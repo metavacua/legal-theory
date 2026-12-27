@@ -9,7 +9,7 @@ source-sha256: 2752c7d82ced82e4f3326a5f7df853e2b3a5205a58fc1a87324edfa09e61d5e5
 
 # DE 231SC — Specialized Coverage (Elective Coverage for Exempt Workers)
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231sc.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231sc.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 <figure>
 

@@ -9,11 +9,11 @@ source-sha256: b779fa2adb098503a88f5df67ca94c6de6ea4f175f0ccbd0b666011db45d99bf
 
 # DE 231NP — Nonprofit and/or Public Entities
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231np.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231np.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 <figure>
 
-<figcaption>E D D Employment Development Department - State of California. INFORMATION SHEET.</figcaption>
+<figcaption>E D D Employment Development Department – State of California. INFORMATION SHEET.</figcaption>
 </figure>
 
 ## NONPROFIT AND/OR PUBLIC ENTITIES
@@ -27,7 +27,7 @@ Nonprofit entities are subject to Unemployment Insurance (UI), Employment Traini
 
 To elect the reimbursable method, a nonprofit employer must file a [Selection of Financing Method by a Nonprofit Organization Described in Section 501(c)(3) of the Internal Revenue Code (DE 1SNP) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de1snp.pdf) (edd.ca.gov/pdf_pub_ctr/de1snp.pdf), as well as the [Nonprofit Employers Registration and Update Form (DE 1NP) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de1np.pdf) (edd.ca.gov/pdf_pub_ctr/de1np.pdf), when registering. If the DE 1SNP is filed at a later date, it will be effective the first day of the quarter in which it is filed.
 
-#### Special Exclusions - Nonprofit Entities
+#### Special Exclusions – Nonprofit Entities
 
 The following persons who work for religious, charitable, educational, and other nonprofit organizations described in section 501(c)(3) of the IRC are excluded from UI and SDI coverage:
 
@@ -67,7 +67,7 @@ A public entity must withhold PIT and provide for UI coverage through an experie
 
 The SDI withholding is not required but coverage may be extended upon request under certain circumstances. For additional information, refer to the DE 231SC.
 
-#### Special Exclusions - Public Entities
+#### Special Exclusions – Public Entities
 
 The following employees of public entities are excluded from UI and SDI coverage:
 

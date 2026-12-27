@@ -9,7 +9,7 @@ source-sha256: 71dede055ab4dada1c3dea5d1ea2b1ee71fdc78d27ae67d54d60172496ee9349
 
 # IWC Order 13-2001 — Industries Preparing Agricultural Products for Market, on the Farm
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle13.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle13.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 OFFICIAL NOTICE
 
@@ -27,7 +27,7 @@ This Order Must Be Posted Where Employees Can Read It Easily
 
 Visit [www.dir.ca.gov](http://www.dir.ca.gov/)
 
-IWC FORM 1113 (Rev.12/2026) OSP 06 98771
+IWC FORM 1113 (Rev. 12/2026) OSP 06 98771
 
 (Wage Order 4-2001, Effective 1-1-2001, as amended. Sections 4(A) and 10(C) amended and republished by the Department of Industrial Relations, effective January 1, 2027, pursuant to SB 3 (Chapter 4, Statutes of 2016), and section 1182.13 of the Labor Code. Section 1(A) amended pursuant to section 515.5(a)(4) of the Labor Code. Section 6 amended to conform to SB 639 (Ch. 339, Stats. 2021).)
 
@@ -66,7 +66,7 @@ This order shall apply to all persons employed in industries preparing agricultu
 
       - \(d\) Who performs under only general supervision work along specialized or technical lines requiring special training, experience, or knowledge, or
 
-      - \(e\) Who executes under only general supervision special assignments and tasks, and INDUSTRIAL WELFARE COMMISSION ORDER NO. 13-2001 REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE (f) Who is primarily engaged in duties which meet the test of the exemption. The activities constituting exempt work and non-exempt work shall be construed in the same manner as such terms are construed in the following regulations under the Fair Labor Standards Act effective as of the date of this order: 29 C.F.R. §§ 541.201-205, 541.207-208, 541.210, 541.215. Exempt work shall include, for example, all work that is directly and closely related to exempt work and work which is properly viewed as a means for carrying out exempt functions. The work actually performed by the employee during the course of the work week must, first and foremost, be examined and the amount of time the employee spends on such work, together with the employer's realistic expectations and the realistic requirements of the job, shall be considered in determining whether the employee satisfies this requirement.
+      - \(e\) Who executes under only general supervision special assignments and tasks, and INDUSTRIAL WELFARE COMMISSION ORDER NO. 13-2001 REGULATING WAGES, HOURS AND WORKING CONDITIONS IN THE (f) Who is primarily engaged in duties which meet the test of the exemption. The activities constituting exempt work and non-exempt work shall be construed in the same manner as such terms are construed in the following regulations under the Fair Labor Standards Act effective as of the date of this order: 29 C.F.R. §§ 541.201-205, 541.207-208, 541.210, 541.215. Exempt work shall include, for example, all work that is directly and closely related to exempt work and work which is properly viewed as a means for carrying out exempt functions. The work actually performed by the employee during the course of the work week must, first and foremost, be examined and the amount of time the employee spends on such work, together with the employer’s realistic expectations and the realistic requirements of the job, shall be considered in determining whether the employee satisfies this requirement.
 
       - \(g\) Such employee must also earn a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. Full–time is defined in Labor Code § 515(c) as 40 hours per week.
 
@@ -118,7 +118,7 @@ effective on January 1 of the following year by an amount equal to the percentag
 
 <span class="small"></span>
 
-<sup>1</sup> Pursuant to Labor Code section 515.5, subdivision (a)(4), the Office of the Director - Research, Department of Industrial Relations adjusts this hourly rate on October 1 of each year to be effective on January 1, of the following year, and may be obtained at <https://www.dir.ca.gov/oprl/ComputerSoftware.htm> or by mail from the Department of Industrial Relations.
+<sup>1</sup> Pursuant to Labor Code section 515.5, subdivision (a)(4), the Office of the Director – Research, Department of Industrial Relations adjusts this hourly rate on October 1 of each year to be effective on January 1, of the following year, and may be obtained at <https://www.dir.ca.gov/oprl/ComputerSoftware.htm> or by mail from the Department of Industrial Relations.
 
 \(i\) The exemption provided in subparagraph (h) does not apply to an employee if any of the following apply:
 
@@ -210,7 +210,7 @@ Election procedures for the adoption and repeal of alternative workweek schedule
 
 \(5\) Any type of alternative workweek schedule that is authorized by the Labor Code may be repealed by the affected employees. Upon a petition of one-third (1/3) of the affected employees, a new secret ballot election shall be held and a two-thirds (2/3) vote of the affected employees shall be required to reverse the alternative workweek schedule. The election to repeal the alternative workweek schedule shall be held not more than 30 days after the petition is submitted to the employer, except that the election shall be held not less than 12 months after the date that the same group of employees voted in an election held to adopt or repeal an alternative workweek schedule. The election shall take place during regular working hours at the employees’ work site. If the alternative workweek schedule is revoked, the employer shall comply within 60 days. Upon proper showing of undue hardship, the Division of Labor Standards Enforcement may grant an extension of time for compliance.
 
-\(6\) Only secret ballots may be cast by affected employees in the work unit at any election held pursuant to this Section. The results of any election conducted pursuant to this Section shall be reported by the employer to the Office of the Director - Research, Department of Industrial Relations within 30 days after the results are final, and the report of election results shall be a public document. The report shall include the final tally of the vote, the size of the unit, and the nature of the business of the employer.
+\(6\) Only secret ballots may be cast by affected employees in the work unit at any election held pursuant to this Section. The results of any election conducted pursuant to this Section shall be reported by the employer to the Office of the Director – Research, Department of Industrial Relations within 30 days after the results are final, and the report of election results shall be a public document. The report shall include the final tally of the vote, the size of the unit, and the nature of the business of the employer.
 
 \(7\) Employees affected by a change in the work hours resulting from the adoption of an alternative workweek schedule may not be required to work those new work hours for at least 30 days after the announcement of the final results of the election.
 
@@ -484,7 +484,7 @@ If the application of any provision of this Order, or any section, subsection, s
 
 Every employer shall keep a copy of this Order posted in an area frequented by employees where it may be easily read during the work day. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this Order and make it available to every employee upon request.
 
-QUESTIONS ABOUT ENFORCEMENT of the Industrial Welfare Commission orders and reports of violations should be directed to the Labor Commissioner's Office. A listing of offices is on the back of this wage order. For the address and telephone number of the office nearest you, information can be found on the internet at <http://www.dir.ca.gov/DLSE/dlse.html> or under a search for "California Labor Commissioner's Office" on the internet or any other directory.
+QUESTIONS ABOUT ENFORCEMENT of the Industrial Welfare Commission orders and reports of violations should be directed to the Labor Commissioner’s Office. A listing of offices is on the back of this wage order. For the address and telephone number of the office nearest you, information can be found on the internet at <http://www.dir.ca.gov/DLSE/dlse.html> or under a search for “California Labor Commissioner’s Office” on the internet or any other directory.
 
 SUMMARIES IN OTHER LANGUAGES
 
@@ -492,7 +492,7 @@ RESUMEN EN OTROS IDIOMAS
 
 For further information or to file your complaints, visit <https://www.dir.ca.gov/dlse/dlse.html> or contact the State of California at the following department offices:
 
-California Labor Commissioner's Office, also known as, Division of Labor Standards Enforcement (DLSE)
+California Labor Commissioner’s Office, also known as, Division of Labor Standards Enforcement (DLSE)
 
 <table>
 <colgroup>
@@ -522,7 +522,7 @@ California Labor Commissioner's Office, also known as, Division of Labor Standar
 <tr class="odd">
 <th><p>AB 633- Garment Enforcement Unit <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">320 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Suite 450</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Los Angeles, CA 90013</a> <a href="mailto:LaborComm.WCA.633@dir.ca.gov">LaborComm.WCA.633@dir.ca.gov</a></p></th>
 <td><p><sup>Sacramento</sup> <a href="https://www.google.com/maps/place/2031+Howe+Ave,+Sacramento,+CA+95825"><sup>2031 Howe Avenue,</sup></a> <a href="https://www.google.com/maps/place/2031+Howe+Ave,+Sacramento,+CA+95825">Suite 100</a> Sacramento, CA 95825 (916) 263-1811 <a href="mailto:LaborComm.WCA.SAC@dir.ca.gov">LaborComm.WCA.SAC@dir.ca.gov</a></p></td>
-<td><p><sup>Santa Rosa</sup> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404"><sup>50 "D" Street,</sup></a> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">Suite 360</a> Santa Rosa, CA 95404 (707) 576-2362 <a href="mailto:LaborComm.WCA.SRO@dir.ca.gov">LaborComm.WCA.SRO@dir.ca.gov</a></p></td>
+<td><p><sup>Santa Rosa</sup> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404"><sup>50 “D” Street,</sup></a> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">Suite 360</a> Santa Rosa, CA 95404 (707) 576-2362 <a href="mailto:LaborComm.WCA.SRO@dir.ca.gov">LaborComm.WCA.SRO@dir.ca.gov</a></p></td>
 </tr>
 <tr class="even">
 <th><p>Lodi (was Stockton) <a href="https://www.google.com/maps/place/3021+Reynolds+Ranch+Pkwy+%23160,+Lodi,+CA+95240">3021 Reynolds Ranch Parkway, Suite 160</a> Lodi, California 95240 (209) 948-7771 <a href="mailto:LaborComm.WCA.LOD@dir.ca.gov">LaborComm.WCA.LOD@dir.ca.gov</a></p></th>
@@ -532,7 +532,7 @@ California Labor Commissioner's Office, also known as, Division of Labor Standar
 <tr class="odd">
 <th><p>Long Beach <a href="https://www.google.com/maps/place/1500+Hughes+Way,Long+Beach+CA+90810">1500 Hughes Way</a> <a href="https://www.google.com/maps/place/1500+Hughes+Way,Long+Beach+CA+90810">Suite C-202</a> Long Beach, CA 90810 (562) 590-5048 <a href="mailto:LaborComm.WCA.LBO@dir.ca.gov">LaborComm.WCA.LBO@dir.ca.gov</a></p></th>
 <td><p><sup>San Bernardino</sup> <a href="https://www.google.com/maps/place/464+W+4th+St,+San+Bernardino,+CA+92401"><sup>464 W. Fourth Street,</sup></a> <a href="https://www.google.com/maps/place/464+W+4th+St,+San+Bernardino,+CA+92401">Room 348</a> San Bernardino, CA 92401 (909) 383-4334 <a href="mailto:LaborComm.WCA.SBO@dir.ca.gov">LaborComm.WCA.SBO@dir.ca.gov</a></p></td>
-<td><p><sup>Van Nuys - Entertainment Work Permits</sup> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401"><sup>6150 Van Nuys Blvd.,</sup></a> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">Room 100</a> Van Nuys, CA 91401 (818) 901-5484 <a href="mailto:EWP@dir.ca.gov">EWP@dir.ca.gov</a></p></td>
+<td><p><sup>Van Nuys – Entertainment Work Permits</sup> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401"><sup>6150 Van Nuys Blvd.,</sup></a> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">Room 100</a> Van Nuys, CA 91401 (818) 901-5484 <a href="mailto:EWP@dir.ca.gov">EWP@dir.ca.gov</a></p></td>
 </tr>
 <tr class="even">
 <th><p>Los Angeles <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">320 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Suite 450</a> Los Angeles, CA 90013 (213) 620-6330 <a href="mailto:LaborComm.WCA.LAO@dir.ca.gov">LaborComm.WCA.LAO@dir.ca.gov</a></p></th>
@@ -553,7 +553,7 @@ Only the results of the alternative workweek election shall be mailed to:
 
 Department of Industrial Relations
 
-Office of the Director - Research
+Office of the Director – Research
 
 P.O. Box 420603
 

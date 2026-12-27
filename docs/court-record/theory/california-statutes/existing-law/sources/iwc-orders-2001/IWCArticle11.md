@@ -9,7 +9,7 @@ source-sha256: 4661adf0b7049114a42d771204f89722cbc162296fac8db995ca63e75b056569
 
 # IWC Order 11-2001 — Broadcasting Industry
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle11.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle11.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 OFFICIAL NOTICE
 
@@ -27,7 +27,7 @@ This Order Must Be Posted Where Employees Can Read It Easily
 
 Visit [www.dir.ca.gov](http://www.dir.ca.gov/)
 
-IWC FORM 1111 (Rev.12/2026)
+IWC FORM 1111 (Rev. 12/2026)
 
 OSP 06 98769
 
@@ -120,7 +120,7 @@ INDUSTRIAL WELFARE COMMISSION ORDER NO. 11-2001 REGULATING WAGES, HOURS AND WORK
 
 <span class="small"></span>
 
-<sup>1</sup> Pursuant to Labor Code section 515.5, subdivision (a)(4), the Office of the Director - Research, Department of Industrial Relations adjusts this hourly rate on October 1 of each year to be effective on January 1, of the following year, and may be obtained at <https://www.dir.ca.gov/oprl/ComputerSoftware.htm> or by mail from the Department of Industrial Relations.
+<sup>1</sup> Pursuant to Labor Code section 515.5, subdivision (a)(4), the Office of the Director – Research, Department of Industrial Relations adjusts this hourly rate on October 1 of each year to be effective on January 1, of the following year, and may be obtained at <https://www.dir.ca.gov/oprl/ComputerSoftware.htm> or by mail from the Department of Industrial Relations.
 
 - - \(ii\) The employee is in a computer-related occupation but has not attained the level of skill and expertise necessary to work independently and without close supervision.
   - \(iii\) The employee is engaged in the operation of computers or in the manufacture, repair, or maintenance of computer hardware and related equipment.
@@ -462,11 +462,11 @@ If the application of any provision of this Order, or any section, subsection, s
 
 Every employer shall keep a copy of this Order posted in an area frequented by employees where it may be easily read during the work day. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this Order and make it available to every employee upon request.
 
-QUESTIONS ABOUT ENFORCEMENT of the Industrial Welfare Commission orders and reports of violations should be directed to the Labor Commissioner's Office. A listing of offices is on the back of this wage order. For the address and telephone number of the office nearest you, information can be found on the internet at <http://www.dir.ca.gov/DLSE/dlse.html> or under a search for "California Labor Commissioner's Office" on the internet or any other directory.
+QUESTIONS ABOUT ENFORCEMENT of the Industrial Welfare Commission orders and reports of violations should be directed to the Labor Commissioner’s Office. A listing of offices is on the back of this wage order. For the address and telephone number of the office nearest you, information can be found on the internet at <http://www.dir.ca.gov/DLSE/dlse.html> or under a search for “California Labor Commissioner’s Office” on the internet or any other directory.
 
 SUMMARIES IN OTHER LANGUAGES The Department of Industrial Relations will make summaries of wage and hour requirements in this Order available in Spanish, Chinese and certain other languages when it is feasible to do so. Mail your request for such summaries to the Department at: P.O. Box 420603, San Francisco, CA 94142-0603. RESUMEN EN OTROS IDIOMAS El Departamento de Relaciones Industriales confeccionará un resumen sobre los requisitos de salario y horario de esta Disposición en español, chino y algunos otros idiomas cuando sea posible hacerlo. Envíe por correo su pedido por dichos resúmenes al Departamento a: P.O. Box 420603, San Francisco, CA 94142-0603. Department of Industrial Relations P.O. Box 420603 San Francisco, CA 94142-0603 For further information or to file your complaints, visit <https://www.dir.ca.gov/dlse/dlse.html> or contact the State of California at the following department offices:
 
-California Labor Commissioner's Office, also known as, Division of Labor Standards Enforcement (DLSE)
+California Labor Commissioner’s Office, also known as, Division of Labor Standards Enforcement (DLSE)
 
 <table>
 <colgroup>
@@ -496,7 +496,7 @@ California Labor Commissioner's Office, also known as, Division of Labor Standar
 <tr class="odd">
 <th><p>AB 633- Garment Enforcement Unit <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">320 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Suite 450</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Los Angeles, CA 90013</a> <a href="mailto:LaborComm.WCA.633@dir.ca.gov">LaborComm.WCA.633@dir.ca.gov</a></p></th>
 <td><p><sup>Sacramento</sup> <a href="https://www.google.com/maps/place/2031+Howe+Ave,+Sacramento,+CA+95825"><sup>2031 Howe Avenue,</sup></a> <a href="https://www.google.com/maps/place/2031+Howe+Ave,+Sacramento,+CA+95825">Suite 100</a> Sacramento, CA 95825 (916) 263-1811 <a href="mailto:LaborComm.WCA.SAC@dir.ca.gov">LaborComm.WCA.SAC@dir.ca.gov</a></p></td>
-<td><p><sup>Santa Rosa</sup> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404"><sup>50 "D" Street,</sup></a> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">Suite 360</a> Santa Rosa, CA 95404 (707) 576-2362 <a href="mailto:LaborComm.WCA.SRO@dir.ca.gov">LaborComm.WCA.SRO@dir.ca.gov</a></p></td>
+<td><p><sup>Santa Rosa</sup> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404"><sup>50 “D” Street,</sup></a> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">Suite 360</a> Santa Rosa, CA 95404 (707) 576-2362 <a href="mailto:LaborComm.WCA.SRO@dir.ca.gov">LaborComm.WCA.SRO@dir.ca.gov</a></p></td>
 </tr>
 <tr class="even">
 <th><p>Lodi (was Stockton) <a href="https://www.google.com/maps/place/3021+Reynolds+Ranch+Pkwy+%23160,+Lodi,+CA+95240">3021 Reynolds Ranch Parkway, Suite 160</a> Lodi, California 95240 (209) 948-7771 <a href="mailto:LaborComm.WCA.LOD@dir.ca.gov">LaborComm.WCA.LOD@dir.ca.gov</a></p></th>
@@ -506,7 +506,7 @@ California Labor Commissioner's Office, also known as, Division of Labor Standar
 <tr class="odd">
 <th><p>Long Beach <a href="https://www.google.com/maps/place/1500+Hughes+Way,Long+Beach+CA+90810">1500 Hughes Way</a> <a href="https://www.google.com/maps/place/1500+Hughes+Way,Long+Beach+CA+90810">Suite C-202</a> Long Beach, CA 90810 (562) 590-5048 <a href="mailto:LaborComm.WCA.LBO@dir.ca.gov">LaborComm.WCA.LBO@dir.ca.gov</a></p></th>
 <td><p><sup>San Bernardino</sup> <a href="https://www.google.com/maps/place/464+W+4th+St,+San+Bernardino,+CA+92401"><sup>464 W. Fourth Street,</sup></a> <a href="https://www.google.com/maps/place/464+W+4th+St,+San+Bernardino,+CA+92401">Room 348</a> San Bernardino, CA 92401 (909) 383-4334 <a href="mailto:LaborComm.WCA.SBO@dir.ca.gov">LaborComm.WCA.SBO@dir.ca.gov</a></p></td>
-<td><p><sup>Van Nuys - Entertainment Work Permits</sup> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401"><sup>6150 Van Nuys Blvd.,</sup></a> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">Room 100</a> Van Nuys, CA 91401 (818) 901-5484 <a href="mailto:EWP@dir.ca.gov">EWP@dir.ca.gov</a></p></td>
+<td><p><sup>Van Nuys – Entertainment Work Permits</sup> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401"><sup>6150 Van Nuys Blvd.,</sup></a> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">Room 100</a> Van Nuys, CA 91401 (818) 901-5484 <a href="mailto:EWP@dir.ca.gov">EWP@dir.ca.gov</a></p></td>
 </tr>
 <tr class="even">
 <th><p>Los Angeles <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">320 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Suite 450</a> Los Angeles, CA 90013 (213) 620-6330 <a href="mailto:LaborComm.WCA.LAO@dir.ca.gov">LaborComm.WCA.LAO@dir.ca.gov</a></p></th>
@@ -527,7 +527,7 @@ Only the results of the alternative workweek election shall be mailed to:
 
 Department of Industrial Relations
 
-Office of the Director - Research
+Office of the Director – Research
 
 P.O. Box 420603
 

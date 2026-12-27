@@ -9,7 +9,7 @@ source-sha256: f7e104218bca76bbba0a7d26dbbe5e175ca9dde6ac7e118ede5f6139e32fb758
 
 # DE 231EE — Exempt Employment
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ee.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ee.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 <figure>
 
@@ -34,7 +34,7 @@ NOTE: Workers engaged in exempt employment may qualify for elective UI and/or SD
 
 - Employees of other states and their political subdivisions are not subject to UI, ETT, and SDI but are subject to PIT withholding if the services are performed in California or the employee is a California resident.
 
-- Family employees - Services provided by (1) children under the age of 18 employed by a parent or partnership of parents only, (2) spouse employed by spouse, (3) registered domestic partner employed by registered domestic partner, and (4) parent employed by son or daughter are not subject to UI, ETT, and SDI. Payments to family employees are subject to PIT withholding. Refer to [Information Sheet: Family Employment (DE 231FAM) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de231fam.pdf) (edd.ca.gov/pdf\_ pub_ctr/de231fam.pdf) for more detailed information.
+- Family employees – Services provided by (1) children under the age of 18 employed by a parent or partnership of parents only, (2) spouse employed by spouse, (3) registered domestic partner employed by registered domestic partner, and (4) parent employed by son or daughter are not subject to UI, ETT, and SDI. Payments to family employees are subject to PIT withholding. Refer to [Information Sheet: Family Employment (DE 231FAM) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de231fam.pdf) (edd.ca.gov/pdf\_ pub_ctr/de231fam.pdf) for more detailed information.
 
 - Federal employees are exempt from UI, ETT, and SDI. The federal government withholds PIT, by agreement with the state, from federal employees working in California and military personnel who are California residents stationed in California.
 
@@ -52,7 +52,7 @@ NOTE: Workers engaged in exempt employment may qualify for elective UI and/or SD
 
 - Professional services performed by a consultant working as an independent contractor are not subject to UI, ETT, SDI, and PIT withholding. These services are limited to attorneys, physicians, dentists, engineers, architects, accountants, chiropractors, and scientists who have a degree from a four-year institution of higher learning relating to the specialized knowledge and skills of the professional service being provided. Payments for these services are not reportable as PIT wages.
 
-- Salespersons - Real estate, mineral, oil and gas, cemetery, and yacht brokers, and real estate, cemetery, and yacht salespersons, as well as direct salespersons, are not subject to UI, ETT, and SDI if certain conditions are met. Refer to [Information Sheet: Salespersons (DE 231N) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de231n.pdf) edd.ca.gov/ pdf_pub_ctr/de231n.pdf ( ) for detailed information about these conditions and whether payments to such workers are subject to PIT withholding and reportable as PIT wages.
+- Salespersons – Real estate, mineral, oil and gas, cemetery, and yacht brokers, and real estate, cemetery, and yacht salespersons, as well as direct salespersons, are not subject to UI, ETT, and SDI if certain conditions are met. Refer to [Information Sheet: Salespersons (DE 231N) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de231n.pdf) edd.ca.gov/ pdf_pub_ctr/de231n.pdf ( ) for detailed information about these conditions and whether payments to such workers are subject to PIT withholding and reportable as PIT wages.
 
 - Service performed outside the U.S. on a foreign vessel or aircraft are not subject to UI, ETT, SDI, and PIT withholding. Payments for these services are not reportable as PIT wages.
 

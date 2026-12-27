@@ -9,11 +9,11 @@ source-sha256: c8ec7d6366aa74c79d8361c0a4f3e83b6b96eb2f36ec4a16f2016c0fd98ee5ee
 
 # DE 231LLC — Limited Liability Entities
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231llc.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231llc.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 <figure>
 
-<figcaption>E D D Employment Development Department - State of California. INFORMATION SHEET.</figcaption>
+<figcaption>E D D Employment Development Department – State of California. INFORMATION SHEET.</figcaption>
 </figure>
 
 ## LIMITED LIABILITY ENTITIES

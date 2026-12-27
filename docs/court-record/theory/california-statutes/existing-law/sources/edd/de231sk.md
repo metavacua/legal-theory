@@ -9,11 +9,11 @@ source-sha256: 89ad49cff1440fcf5c7dfadbe13bbe34eb499639ea998e0d8aebc2747fea4ddb
 
 # DE 231SK — Stock Options
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231sk.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231sk.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 <figure>
 
-<figcaption>E D D Employment Development Department - State of California. INFORMATION SHEET.</figcaption>
+<figcaption>E D D Employment Development Department – State of California. INFORMATION SHEET.</figcaption>
 </figure>
 
 ## STOCK OPTIONS
@@ -109,13 +109,13 @@ For California PIT purposes, wages derived from stock options are allocated betw
 
 For California Residents, all taxable wages resulting from stock option transactions are to be reported to the Employment Development Department (EDD) as PIT wages regardless of where the services that generated the wages were performed. If the same wages are taxed in another state, then the California PIT withholding required is reduced by the amount of state income tax withheld and paid to the other state. If the employee is not a resident of California, then only the wage allocated to California must be reported to the EDD and are subject to California PIT withholding.
 
-#### Example - California Resident
+#### Example – California Resident
 
 On March 1, 2009, your company grants nonstatutory stock options to an employee who is a resident of Michigan. On June 1, 2011, the employee is transferred to your California location and takes up permanent residency in California. On August 1, 2011, the employee exercises the options.
 
 Because the employee is a California resident, the wages resulting when the nonstatutory stock options are exercised (difference between the fair market value of the shares on August 1, 2011, and the option price) must be reported to the EDD and are subject to California PIT withholding. If the wages are also subject to state income tax withholding by Michigan, then the amount of California PIT withholding required is reduced by the amount of state income tax withheld and paid to Michigan.
 
-#### Example - Nonresident
+#### Example – Nonresident
 
 An employee is granted an NSO (without a readily ascertainable fair market value) for services performed in California employment. The employee retires and moves to Nevada, where he exercises his option.
 

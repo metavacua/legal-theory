@@ -9,7 +9,7 @@ source-sha256: e45efdb4572ca2f15def0452cf7fb301643a47f62a2bcc1763042face2f30134
 
 # IWC Order 16-2001 — Certain On-Site Occupations in the Construction, Drilling, Logging and Mining Industries
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle16.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle16.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 OFFICIAL NOTICE
 
@@ -102,7 +102,7 @@ WAGES, HOURS AND WORKING CONDITIONS IN THE
 
 ## 3. HOURS AND DAYS OF WORK
 
-\(A\) Daily Overtime - General Provisions.
+\(A\) Daily Overtime – General Provisions.
 
 - - - \(1\) The following overtime provisions are applicable to employees 18 years of age or over and to employees 16 or 17 years of age who are not required by law to attend school and are not otherwise prohibited by law from engaging in the subject work. Such employees shall not be employed more than eight (8) hours in any workday or more than forty (40) hours in any workweek unless the employee receives one and one-half (1<sup>1</sup>/<sub>2</sub>) times such employee’s regular rate of pay for all hours worked over forty (40) hours in the workweek. Employment beyond eight (8) hours in any workday or more than six (6) days in any workweek is permissible provided the employee is compensated for such overtime at not less than:
 
@@ -350,9 +350,9 @@ If, in the opinion of the Division after due investigation, it is found that the
 
 \(A\) Penalties for Violations of the Provisions of this Order. Any employer or any other person acting on behalf of the employer who violates, or causes to be violated, the provisions of this order, shall be subject to civil and criminal penalties as provided by law. In addition, violation of any provision of this order shall be subject to a civil penalty as follows:
 
-\(1\) Initial Violation - \$50.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to the amount which is sufficient to recover unpaid wages.
+\(1\) Initial Violation – \$50.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to the amount which is sufficient to recover unpaid wages.
 
-\(2\) Subsequent Violations - \$100.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
+\(2\) Subsequent Violations – \$100.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
 
 \(3\) The affected employee shall receive payment of all wages recovered. The Labor Commissioner may also issue citations pursuant to California Labor Code Section 1197.1 for non-payment of wages for overtime work in violation of this order.
 
@@ -368,7 +368,7 @@ If the application of any provision of this order, or any section, subsection, s
 
 Every employer shall keep a copy of this order posted in an area frequented by employees where it may be easily read during the workday. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this order, and make it available to every employee upon request.
 
-QUESTIONS ABOUT ENFORCEMENT of the Industrial Welfare Commission orders and reports of violations should be directed to the Labor Commissioner's Office. A listing of offices is on the back of this wage order. For the address and telephone number of the office nearest you, information can be found on the internet at <http://www.dir.ca.gov/DLSE/dlse.html> or under a search for "California Labor Commissioner's Office" on the internet or any other directory.
+QUESTIONS ABOUT ENFORCEMENT of the Industrial Welfare Commission orders and reports of violations should be directed to the Labor Commissioner’s Office. A listing of offices is on the back of this wage order. For the address and telephone number of the office nearest you, information can be found on the internet at <http://www.dir.ca.gov/DLSE/dlse.html> or under a search for “California Labor Commissioner’s Office” on the internet or any other directory.
 
 SUMMARIES IN OTHER LANGUAGES
 
@@ -376,7 +376,7 @@ RESUMEN EN OTROS IDIOMAS
 
 For further information or to file your complaints, visit <https://www.dir.ca.gov/dlse/dlse.html> or contact the State of California at the following department offices:
 
-California Labor Commissioner's Office, also known as, Division of Labor Standards Enforcement (DLSE)
+California Labor Commissioner’s Office, also known as, Division of Labor Standards Enforcement (DLSE)
 
 <table>
 <colgroup>
@@ -406,7 +406,7 @@ California Labor Commissioner's Office, also known as, Division of Labor Standar
 <tr class="odd">
 <th><p>AB 633- Garment Enforcement Unit <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">320 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Suite 450</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Los Angeles, CA 90013</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013"></a> <a href="mailto:LaborComm.WCA.633@dir.ca.gov">LaborComm.WCA.633@dir.ca.gov</a></p></th>
 <td><p>Sacramento <a href="https://www.google.com/maps/place/2031+Howe+Ave,+Sacramento,+CA+95825">2031 Howe Avenue,</a> <a href="https://www.google.com/maps/place/2031+Howe+Ave,+Sacramento,+CA+95825">Suite 100</a> Sacramento, CA 95825 (916) 263-1811 <a href="mailto:LaborComm.WCA.SAC@dir.ca.gov">LaborComm.WCA.SAC@dir.ca.gov</a></p></td>
-<td><p>Santa Rosa <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">50 "D" Street,</a> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">Suite 360</a> Santa Rosa, CA 95404 (707) 576-2362 <a href="mailto:LaborComm.WCA.SRO@dir.ca.gov">LaborComm.WCA.SRO@dir.ca.gov</a></p></td>
+<td><p>Santa Rosa <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">50 “D” Street,</a> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">Suite 360</a> Santa Rosa, CA 95404 (707) 576-2362 <a href="mailto:LaborComm.WCA.SRO@dir.ca.gov">LaborComm.WCA.SRO@dir.ca.gov</a></p></td>
 </tr>
 <tr class="even">
 <th><p>Lodi (was Stockton) <a href="https://www.google.com/maps/place/3021+Reynolds+Ranch+Pkwy+%23160,+Lodi,+CA+95240">3021 Reynolds Ranch Parkway, Suite 160</a> Lodi, California 95240 (209) 948-7771 <a href="mailto:LaborComm.WCA.LOD@dir.ca.gov">LaborComm.WCA.LOD@dir.ca.gov</a></p></th>
@@ -416,7 +416,7 @@ California Labor Commissioner's Office, also known as, Division of Labor Standar
 <tr class="odd">
 <th><p>Long Beach <a href="https://www.google.com/maps/place/1500+Hughes+Way,Long+Beach+CA+90810">1500 Hughes Way</a> <a href="https://www.google.com/maps/place/1500+Hughes+Way,Long+Beach+CA+90810">Suite C-202</a> Long Beach, CA 90810 (562) 590-5048 <a href="mailto:LaborComm.WCA.LBO@dir.ca.gov">LaborComm.WCA.LBO@dir.ca.gov</a></p></th>
 <td><p>San Bernardino <a href="https://www.google.com/maps/place/464+W+4th+St,+San+Bernardino,+CA+92401">464 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/464+W+4th+St,+San+Bernardino,+CA+92401">Room 348</a> San Bernardino, CA 92401 (909) 383-4334 <a href="mailto:LaborComm.WCA.SBO@dir.ca.gov">LaborComm.WCA.SBO@dir.ca.gov</a></p></td>
-<td><p>Van Nuys - Entertainment Work Permits <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">6150 Van Nuys Blvd.,</a> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">Room 100</a> Van Nuys, CA 91401 (818) 901-5484 <a href="mailto:EWP@dir.ca.gov">EWP@dir.ca.gov</a></p></td>
+<td><p>Van Nuys – Entertainment Work Permits <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">6150 Van Nuys Blvd.,</a> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">Room 100</a> Van Nuys, CA 91401 (818) 901-5484 <a href="mailto:EWP@dir.ca.gov">EWP@dir.ca.gov</a></p></td>
 </tr>
 <tr class="even">
 <th><p>Los Angeles <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">320 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Suite 450</a> Los Angeles, CA 90013 (213) 620-6330 <a href="mailto:LaborComm.WCA.LAO@dir.ca.gov">LaborComm.WCA.LAO@dir.ca.gov</a></p></th>
@@ -437,7 +437,7 @@ Only the results of the alternative workweek election shall be mailed to:
 
 Department of Industrial Relations
 
-Office of the Director - Research
+Office of the Director – Research
 
 P.O. Box 420603
 

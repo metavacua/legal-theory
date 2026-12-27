@@ -9,11 +9,11 @@ source-sha256: 935c4bf60be882c45de5a960e1a8ba67337e20b41b2521e13223e6971f6323a4
 
 # DE 231MW — Reporting Wages and Making Payments Following an Assessment for Misclassified Workers
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231mw.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231mw.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 <figure>
 
-<figcaption>EDD Employment Development Department - State of California Logo</figcaption>
+<figcaption>EDD Employment Development Department – State of California Logo</figcaption>
 </figure>
 
 ## Information Sheet Reporting Wages and Making Payments Following an Assessment for Misclassified Workers

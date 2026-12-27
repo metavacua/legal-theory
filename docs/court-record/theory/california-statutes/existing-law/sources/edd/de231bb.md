@@ -9,11 +9,11 @@ source-sha256: f0f6bcf1f7b5b2cede9e35ecf8e509ea4b14cdaf594f9b8c13644404719efa95
 
 # DE 231BB — Business-to-Business Contracting ABC Test Exception
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231bb.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231bb.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 <figure>
 
-<figcaption>EDD Employment Development Department - State of California Logo</figcaption>
+<figcaption>EDD Employment Development Department – State of California Logo</figcaption>
 </figure>
 
 ## Information Sheet Business–to–Business Contracting ABC Test Exception
@@ -57,7 +57,7 @@ A contracting business is one of the following:
 
 - Another business entity.
 - Public agency as defined in [section 3501(c) of the Government Code](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml).
-- Quasi-Public Corporation - a privately formed organization created by law to perform state functions.
+- Quasi-Public Corporation – a privately formed organization created by law to perform state functions.
 
 ### CU Twelve Required Criteria
 

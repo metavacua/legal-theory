@@ -9,7 +9,7 @@ source-sha256: 99614815cd38c791b4fb9b1579bbb32b5272de704620510f876578250a8683e9
 
 # DE 231PH — Personal Income Tax Wages Reported on the Quarterly Report of Wages and Withholdings for Employers of Household Workers (DE 3BHW)
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ph.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ph.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 <figure>
 
@@ -56,7 +56,7 @@ For a more extensive defnition of PIT wages, the following are recommended:
 
   If more information is required regarding the defnition of wages by the federal income tax law [(Internal Revenue Code](https://www.law.cornell.edu/uscode/text) \[law.cornell.edu/uscode/ text\]), please review the following publications:
 
-  - [1040 Instructions](https://www.irs.gov/) (irs.gov), for Line 1 - Wages, Salaries, Tips, etc.
+  - [1040 Instructions](https://www.irs.gov/) (irs.gov), for Line 1 – Wages, Salaries, Tips, etc.
   - The [IRS Publication 17](https://www.irs.gov/) (irs.gov), Your Federal Income Tax for Individuals, Part 2, Chapter 5 “Wages, Salaries, and Other Earnings,” and Chapter 6 “Tip Income.”
 
 If you are still unclear on what should be considered reportable as California PIT wages, please contact FTB at their toll-free number 1-800-852-5711 (bilingual assistance available). You can also download, view, and print California personal income tax forms by visiting [FTB](https://www.ftb.ca.gov/) (ftb.ca.gov), or by calling 1-800-338-0505 and following the recorded instructions.

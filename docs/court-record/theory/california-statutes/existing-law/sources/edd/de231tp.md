@@ -9,18 +9,18 @@ source-sha256: c62a1af42bb2e6aa300fa8f00885913813079d80ebbee45a2e3e4d195fd9320e
 
 # DE 231TP — Types of Payments
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231tp.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231tp.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 <figure>
 
-<figcaption>EDD Employment Development Department - State of California Logo</figcaption>
+<figcaption>EDD Employment Development Department – State of California Logo</figcaption>
 </figure>
 
 ## Information Sheet Types of Payments
 
 The following table lists special types of payments and shows whether California payroll taxes apply. For more details on how a payment is taxed, see the listed code section.
 
-We also provide the [Information Sheet: Types of Employment (DE 231TE) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231te.pdf) and information sheets for specific industries, types of services, or types of payments. You can find these resources in the Information Sheets dropdown menu on the [Payroll Taxes - Forms and Publications](https://edd.ca.gov/en/Payroll_Taxes/Forms_and_Publications) webpage.
+We also provide the [Information Sheet: Types of Employment (DE 231TE) (PDF)](https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231te.pdf) and information sheets for specific industries, types of services, or types of payments. You can find these resources in the Information Sheets dropdown menu on the [Payroll Taxes – Forms and Publications](https://edd.ca.gov/en/Payroll_Taxes/Forms_and_Publications) webpage.
 
 Code references: [California Code of Regulations (CCR)](https://oal.ca.gov/publications/ccr/), [California Unemployment Insurance Code (CUIC)](https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=UIC&tocTitle=+Unemployment+Insurance+Code+-+UIC), [Internal Revenue Code (IRC)](https://www.law.cornell.edu/uscode/text/26), and the [Revenue and Taxation Code (RTC)](https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=RTC&tocTitle=+Revenue+and+Taxation+Code+-+RTC).
 

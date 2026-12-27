@@ -9,7 +9,7 @@ source-sha256: 07277d43408c97f371525974c16dbe3dd4ce7f86924127cf4ae8de54e865cc3e
 
 # IWC Order 2-2001 — Personal Service Industry
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle2.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle2.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 <figure>
 
@@ -333,7 +333,7 @@ This order shall apply to all persons employed in the personal service industry 
 
 - <span class="lbl">(A)</span>
 
-  Daily Overtime - General Provisions
+  Daily Overtime – General Provisions
 
   - <span class="lbl">(1)</span>
 
@@ -780,7 +780,7 @@ If the application of any provision of this order, or any section, subsection, s
 
 Every employer shall keep a copy of this order posted in an area frequented by employees where it may be easily read during the workday. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this order and make it available to every employee upon request.
 
-QUESTIONS ABOUT ENFORCEMENT of the Industrial Welfare Commission orders and reports of violations should be directed to the Labor Commissioner's Office. A listing of offices is on the back of this wage order. For the address and telephone number of the office nearest you, information can be found on the internet at <http://www.dir.ca.gov/DLSE/dlse.html> or under a search for "California Labor Commissioner's Office" on the internet or any other directory. The Labor Commissioner has offices in the following cities: Bakersfield, El Centro, Fresno, Long Beach, Los Angeles, Oakland, Redding, Sacramento, Salinas, San Bernardino, San Diego, San Francisco, San Jose, Santa Ana, Santa Barbara, Santa Rosa, Stockton, Van Nuys.
+QUESTIONS ABOUT ENFORCEMENT of the Industrial Welfare Commission orders and reports of violations should be directed to the Labor Commissioner’s Office. A listing of offices is on the back of this wage order. For the address and telephone number of the office nearest you, information can be found on the internet at <http://www.dir.ca.gov/DLSE/dlse.html> or under a search for “California Labor Commissioner’s Office” on the internet or any other directory. The Labor Commissioner has offices in the following cities: Bakersfield, El Centro, Fresno, Long Beach, Los Angeles, Oakland, Redding, Sacramento, Salinas, San Bernardino, San Diego, San Francisco, San Jose, Santa Ana, Santa Barbara, Santa Rosa, Stockton, Van Nuys.
 
 SUMMARIES IN OTHER LANGUAGES
 
@@ -799,45 +799,45 @@ Department of Industrial Relations P.O. Box 420603 San Francisco, CA 94142-0603
 
 All complaints are handled confidentially. For further information or to file your complaints, contact the State of California at the following department offices:
 
-California Labor Commissioner's Office, also known as, Division of Labor Standards Enforcement (DLSE)
+California Labor Commissioner’s Office, also known as, Division of Labor Standards Enforcement (DLSE)
 
-BAKERSFIELD Labor Commissioner's Office/DLSE 7718 Meany Ave. Bakersfield, CA 93308 661-587-3060
+BAKERSFIELD Labor Commissioner’s Office/DLSE 7718 Meany Ave. Bakersfield, CA 93308 661-587-3060
 
-EL CENTRO Labor Commissioner's Office/DLSE 1550 W. Main St. El Centro, CA 92643 760-353-0607
+EL CENTRO Labor Commissioner’s Office/DLSE 1550 W. Main St. El Centro, CA 92643 760-353-0607
 
-FRESNO Labor Commissioner's Office/DLSE 770 E. Shaw Ave., Suite 222 Fresno, CA 93710 559-244-5340
+FRESNO Labor Commissioner’s Office/DLSE 770 E. Shaw Ave., Suite 222 Fresno, CA 93710 559-244-5340
 
-LONG BEACH Labor Commissioner's Office/DLSE 300 Oceangate, 3<sup>rd</sup> Floor Long Beach, CA 90802 562-590-5048
+LONG BEACH Labor Commissioner’s Office/DLSE 300 Oceangate, 3<sup>rd</sup> Floor Long Beach, CA 90802 562-590-5048
 
-LOS ANGELES Labor Commissioner's Office/DLSE 320 W. Fourth St., Suite 450 Los Angeles, CA 90013 213-620-6330
+LOS ANGELES Labor Commissioner’s Office/DLSE 320 W. Fourth St., Suite 450 Los Angeles, CA 90013 213-620-6330
 
-OAKLAND Labor Commissioner's Office/DLSE 1515 Clay Street, Room 801 Oakland, CA 94612 510-622-3273
+OAKLAND Labor Commissioner’s Office/DLSE 1515 Clay Street, Room 801 Oakland, CA 94612 510-622-3273
 
-OAKLAND – HEADQUARTERS Labor Commissioner's Office/ DLSE 1515 Clay Street, Room 401 Oakland, CA 94612 510-285-2118 <DLSE2@dir.ca.gov>
+OAKLAND – HEADQUARTERS Labor Commissioner’s Office/ DLSE 1515 Clay Street, Room 401 Oakland, CA 94612 510-285-2118 <DLSE2@dir.ca.gov>
 
-REDDING Labor Commissioner's Office/DLSE 250 Hemsted Drive, 2nd Floor, Suite A Redding, CA 96002 530-225-2655
+REDDING Labor Commissioner’s Office/DLSE 250 Hemsted Drive, 2nd Floor, Suite A Redding, CA 96002 530-225-2655
 
-SACRAMENTO Labor Commissioner's Office/DLSE 2031 Howe Ave, Suite 100 Sacramento, CA 95825 916-263-1811
+SACRAMENTO Labor Commissioner’s Office/DLSE 2031 Howe Ave, Suite 100 Sacramento, CA 95825 916-263-1811
 
-SALINAS Labor Commissioner's Office/DLSE 950 E. Blanco Rd., Suite 204 Salinas, CA 93901 831-443-3041
+SALINAS Labor Commissioner’s Office/DLSE 950 E. Blanco Rd., Suite 204 Salinas, CA 93901 831-443-3041
 
-SAN BERNARDINO Labor Commissioner's Office/DLSE 464 West 4<sup>th</sup> Street, Room 348 San Bernardino, CA 92401 909-383-4334
+SAN BERNARDINO Labor Commissioner’s Office/DLSE 464 West 4<sup>th</sup> Street, Room 348 San Bernardino, CA 92401 909-383-4334
 
-SAN DIEGO Labor Commissioner's Office/DLSE 7575 Metropolitan, Room 210 San Diego, CA 92108 619-220-5451
+SAN DIEGO Labor Commissioner’s Office/DLSE 7575 Metropolitan, Room 210 San Diego, CA 92108 619-220-5451
 
-SAN FRANCISCO Labor Commissioner's Office/DLSE 455 Golden Gate Ave. 10<sup>th</sup> Floor San Francisco, CA 94102 415-703-5300
+SAN FRANCISCO Labor Commissioner’s Office/DLSE 455 Golden Gate Ave. 10<sup>th</sup> Floor San Francisco, CA 94102 415-703-5300
 
-SAN JOSE Labor Commissioner's Office/DLSE 100 Paseo De San Antonio, Room 120 San Jose, CA 95113 408-277-1266
+SAN JOSE Labor Commissioner’s Office/DLSE 100 Paseo De San Antonio, Room 120 San Jose, CA 95113 408-277-1266
 
-SANTA ANA Labor Commissioner's Office/DLSE 2 MacArthur Place, Ste. 800 Santa Ana, CA 92707 714-558-4910
+SANTA ANA Labor Commissioner’s Office/DLSE 2 MacArthur Place, Ste. 800 Santa Ana, CA 92707 714-558-4910
 
-SANTA BARBARA Labor Commissioner's Office/DLSE 411 E. Canon Perdido, Room 3 Santa Barbara, CA 93101 805-568-1222
+SANTA BARBARA Labor Commissioner’s Office/DLSE 411 E. Canon Perdido, Room 3 Santa Barbara, CA 93101 805-568-1222
 
-SANTA ROSA Labor Commissioner's Office/DLSE 50 “D” Street, Suite 360 Santa Rosa, CA 95404 707-576-2362
+SANTA ROSA Labor Commissioner’s Office/DLSE 50 “D” Street, Suite 360 Santa Rosa, CA 95404 707-576-2362
 
-STOCKTON Labor Commissioner's Office/DLSE 31 E. Channel Street, Room 317 Stockton, CA 95202 209-948-7771
+STOCKTON Labor Commissioner’s Office/DLSE 31 E. Channel Street, Room 317 Stockton, CA 95202 209-948-7771
 
-VAN NUYS Labor Commissioner's Office/DLSE 6150 Van Nuys Boulevard, Room 206 Van Nuys, CA 91401 818-901-5315
+VAN NUYS Labor Commissioner’s Office/DLSE 6150 Van Nuys Boulevard, Room 206 Van Nuys, CA 91401 818-901-5315
 
 EMPLOYERS: Do not send copies of your alternative workweek election ballots or election procedures.
 

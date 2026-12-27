@@ -9,7 +9,7 @@ source-sha256: c80a949843c54ba57eb54ffa86701c920643a6e9a594f19461fa50a5d643ad80
 
 # IWC Order 14-2001 — Agricultural Occupations
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle14.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle14.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 IWC FORM 1114 (Rev. 12/2026) OSP 06 98772
 
@@ -421,23 +421,23 @@ If, in the opinion of the Division after due investigation, it is found that the
 
 \(A\) In addition to any other civil penalties provided by law, any employer or any other person acting on behalf of the employer who violates, or causes to be violated, the provisions of this order, shall be subject to the civil penalty of:
 
-\(1\) Initial Violation - \$50.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
+\(1\) Initial Violation – \$50.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
 
-\(2\) Subsequent Violations - \$100.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
+\(2\) Subsequent Violations – \$100.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
 
 \(B\) Any employer or any other person acting on behalf of the employer who employs sheepherders and who requires them to engage in non-sheepherding duties shall be subject to the following penalties:
 
-\(1\) Initial violations - a civil penalty of one week’s pay computed on a basis of a 60-hour workweek and a wage of no less than the current minimum wage in effect.
+\(1\) Initial violations – a civil penalty of one week’s pay computed on a basis of a 60-hour workweek and a wage of no less than the current minimum wage in effect.
 
-\(2\) Second violation - a civil penalty of one month’s pay computed on a basis of a 252-hour month and a wage of no less than the current minimum wage in effect.
+\(2\) Second violation – a civil penalty of one month’s pay computed on a basis of a 252-hour month and a wage of no less than the current minimum wage in effect.
 
-\(3\) Third and subsequent violation - a civil penalty equal to the cost of the contract of the approved “H-2A” job order.
+\(3\) Third and subsequent violation – a civil penalty equal to the cost of the contract of the approved “H-2A” job order.
 
 \(C\) In addition to any other civil penalties provided by law, any employer or any other person acting on behalf of the employer who violates, or causes to be violated, the provisions of Labor Code Sections 2695.2 or 2695.4, including provisions of this order relating to a sheepherder or goat herder, shall be subject to the civil penalty of:
 
-\(1\) Initial Violation - \$100.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
+\(1\) Initial Violation – \$100.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
 
-\(2\) Subsequent Violations - \$250.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
+\(2\) Subsequent Violations – \$250.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
 
 \(D\) The affected employee shall receive payment of all wages recovered.
 
@@ -451,11 +451,11 @@ If the application of any provision of this order, or any section, subsection, s
 
 Every employer shall keep a copy of this order posted in an area frequented by employees where it may be easily read during the workday. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this order and make it available to every employee upon request. A copy of this order shall be posted and made available in a language understood by the sheepherder or goat herder.
 
-QUESTIONS ABOUT ENFORCEMENT of the Industrial Welfare Commission orders and reports of violations should be directed to the Labor Commissioner's Office. A listing of offices is on the back of this wage order. For the address and telephone number of the office nearest you, information can be found on the internet at http:// [www.dir.ca.gov/DLSE/dlse.html](http://www.dir.ca.gov/DLSE/dlse.html) or under a search for "California Labor Commissioner's Office" on the internet or any other directory.
+QUESTIONS ABOUT ENFORCEMENT of the Industrial Welfare Commission orders and reports of violations should be directed to the Labor Commissioner’s Office. A listing of offices is on the back of this wage order. For the address and telephone number of the office nearest you, information can be found on the internet at http:// [www.dir.ca.gov/DLSE/dlse.html](http://www.dir.ca.gov/DLSE/dlse.html) or under a search for “California Labor Commissioner’s Office” on the internet or any other directory.
 
 SUMMARIES IN OTHER LANGUAGES The Department of Industrial Relations will make summaries of wage and hour requirements in this Order available in Spanish, Chinese and certain other languages when it is feasible to do so. Mail your request for such summaries to the Department at: P.O. Box 420603, San Francisco, CA 94142-0603. RESUMEN EN OTROS IDIOMAS El Departamento de Relaciones Industriales confeccionará un resumen sobre los requisitos de salario y horario de esta Disposición en español, chino y algunos otros idiomas cuando sea posible hacerlo. Envíe por correo su pedido por dichos resúmenes al Departamento a: P.O. Box 420603, San Francisco, CA 94142-0603. Department of Industrial Relations P.O. Box 420603 San Francisco, CA 94142-0603 For further information or to file your complaints, visit <https://www.dir.ca.gov/dlse/dlse.html> or contact the State of California at the following department offices:
 
-California Labor Commissioner's Office, also known as, Division of Labor Standards Enforcement (DLSE)
+California Labor Commissioner’s Office, also known as, Division of Labor Standards Enforcement (DLSE)
 
 <table>
 <colgroup>
@@ -485,7 +485,7 @@ California Labor Commissioner's Office, also known as, Division of Labor Standar
 <tr class="odd">
 <th><p>AB 633- Garment Enforcement Unit <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">320 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Suite 450</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Los Angeles, CA 90013</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013"></a> <a href="mailto:LaborComm.WCA.633@dir.ca.gov">LaborComm.WCA.633@dir.ca.gov</a></p></th>
 <td><p>Sacramento <a href="https://www.google.com/maps/place/2031+Howe+Ave,+Sacramento,+CA+95825">2031 Howe Avenue,</a> <a href="https://www.google.com/maps/place/2031+Howe+Ave,+Sacramento,+CA+95825">Suite 100</a> Sacramento, CA 95825 (916) 263-1811 <a href="mailto:LaborComm.WCA.SAC@dir.ca.gov">LaborComm.WCA.SAC@dir.ca.gov</a></p></td>
-<td><p>Santa Rosa <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">50 "D" Street,</a> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">Suite 360</a> Santa Rosa, CA 95404 (707) 576-2362 <a href="mailto:LaborComm.WCA.SRO@dir.ca.gov">LaborComm.WCA.SRO@dir.ca.gov</a></p></td>
+<td><p>Santa Rosa <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">50 “D” Street,</a> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">Suite 360</a> Santa Rosa, CA 95404 (707) 576-2362 <a href="mailto:LaborComm.WCA.SRO@dir.ca.gov">LaborComm.WCA.SRO@dir.ca.gov</a></p></td>
 </tr>
 <tr class="even">
 <th><p>Lodi (was Stockton) <a href="https://www.google.com/maps/place/3021+Reynolds+Ranch+Pkwy+%23160,+Lodi,+CA+95240">3021 Reynolds Ranch Parkway, Suite 160</a> Lodi, California 95240 (209) 948-7771 <a href="mailto:LaborComm.WCA.LOD@dir.ca.gov">LaborComm.WCA.LOD@dir.ca.gov</a></p></th>
@@ -495,7 +495,7 @@ California Labor Commissioner's Office, also known as, Division of Labor Standar
 <tr class="odd">
 <th><p>Long Beach <a href="https://www.google.com/maps/place/1500+Hughes+Way,Long+Beach+CA+90810">1500 Hughes Way</a> <a href="https://www.google.com/maps/place/1500+Hughes+Way,Long+Beach+CA+90810">Suite C-202</a> Long Beach, CA 90810 (562) 590-5048 <a href="mailto:LaborComm.WCA.LBO@dir.ca.gov">LaborComm.WCA.LBO@dir.ca.gov</a></p></th>
 <td><p>San Bernardino <a href="https://www.google.com/maps/place/464+W+4th+St,+San+Bernardino,+CA+92401">464 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/464+W+4th+St,+San+Bernardino,+CA+92401">Room 348</a> San Bernardino, CA 92401 (909) 383-4334 <a href="mailto:LaborComm.WCA.SBO@dir.ca.gov">LaborComm.WCA.SBO@dir.ca.gov</a></p></td>
-<td><p>Van Nuys - Entertainment Work Permits <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">6150 Van Nuys Blvd.,</a> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">Room 100</a> Van Nuys, CA 91401 (818) 901-5484 <a href="mailto:EWP@dir.ca.gov">EWP@dir.ca.gov</a></p></td>
+<td><p>Van Nuys – Entertainment Work Permits <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">6150 Van Nuys Blvd.,</a> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">Room 100</a> Van Nuys, CA 91401 (818) 901-5484 <a href="mailto:EWP@dir.ca.gov">EWP@dir.ca.gov</a></p></td>
 </tr>
 <tr class="even">
 <th><p>Los Angeles <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">320 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Suite 450</a> Los Angeles, CA 90013 (213) 620-6330 <a href="mailto:LaborComm.WCA.LAO@dir.ca.gov">LaborComm.WCA.LAO@dir.ca.gov</a></p></th>
@@ -516,7 +516,7 @@ Only the results of the alternative workweek election shall be mailed to:
 
 Department of Industrial Relations
 
-Office of the Director - Research
+Office of the Director – Research
 
 P.O. Box 420603
 

@@ -9,7 +9,7 @@ source-sha256: 0249042a710cd7ee9f22f91defcef9cab1429e8501fdd2d6e620ba6a535f6cac
 
 # IWC Order 17-2001 — Miscellaneous Employees
 
-> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle17.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle17.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file’s history.
 
 OFFICIAL NOTICE
 
@@ -66,7 +66,7 @@ This wage order implements changes in the law as a result of the Legislature’s
 
 <span class="small"></span>
 
-<sup>1</sup> Pursuant to Labor Code section 515.5, subdivision (a)(4), the Office of the Director - Research, Department of Industrial Relations, adjusts this hourly rate on October 1 of each year to be effective on January 1, of the following year, and may be obtained at <https://www.dir.ca.gov/oprl/ComputerSoftware.htm>l or by mail from the Department of Industrial Relations.
+<sup>1</sup> Pursuant to Labor Code section 515.5, subdivision (a)(4), the Office of the Director – Research, Department of Industrial Relations, adjusts this hourly rate on October 1 of each year to be effective on January 1, of the following year, and may be obtained at <https://www.dir.ca.gov/oprl/ComputerSoftware.htm>l or by mail from the Department of Industrial Relations.
 
 - - - \(4\) The employee is an engineer, drafter, machinist, or other professional whose work is highly dependent upon or facilitated by the use of computers and computer software programs and who is skilled in computer-aided design software, including CAD/CAM, but who is not in a computer systems analysis or programming occupation.
     - \(5\) The employee is a writer engaged in writing material, including box labels, product descriptions, documentation, promotional material, setup and installation instructions, and other similar written information, either for print or for on screen media or who writes or provides content material intended to be read by customers, subscribers, or visitors to computer-related media such as the World Wide Web or CD-ROMs.
@@ -142,8 +142,8 @@ If an employer approves a written request of an employee to make up work time th
 
 In addition to any other civil or criminal penalty provided by law, any employer or any other person acting on behalf of the employer who violates, or causes to be violated, the provisions of this order, shall be subject to the civil penalty of:
 
-- - \(A\) Initial Violation - \$50.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to the amount which is sufficient to recover unpaid wages.
-  - \(B\) Subsequent Violations - \$100.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
+- - \(A\) Initial Violation – \$50.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to the amount which is sufficient to recover unpaid wages.
+  - \(B\) Subsequent Violations – \$100.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.
   - \(C\) The affected employee shall receive payment of all wages recovered.
   - \(D\) The Labor Commissioner may also issue citations pursuant to Labor Code Section 1197.1 for non-payment of wages for overtime work in violation of this order.
 
@@ -189,7 +189,7 @@ Division of Labor Standards Enforcement (DLSE)
 <tr class="odd">
 <th><p>AB 633- Garment Enforcement Unit <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">320 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Suite 450</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Los Angeles, CA 90013</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013"></a> <a href="mailto:LaborComm.WCA.633@dir.ca.gov">LaborComm.WCA.633@dir.ca.gov</a></p></th>
 <td><p>Sacramento <a href="https://www.google.com/maps/place/2031+Howe+Ave,+Sacramento,+CA+95825">2031 Howe Avenue,</a> <a href="https://www.google.com/maps/place/2031+Howe+Ave,+Sacramento,+CA+95825">Suite 100</a> Sacramento, CA 95825 (916) 263-1811 <a href="mailto:LaborComm.WCA.SAC@dir.ca.gov">LaborComm.WCA.SAC@dir.ca.gov</a></p></td>
-<td><p>Santa Rosa <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">50 "D" Street,</a> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">Suite 360</a> Santa Rosa, CA 95404 (707) 576-2362 <a href="mailto:LaborComm.WCA.SRO@dir.ca.gov">LaborComm.WCA.SRO@dir.ca.gov</a></p></td>
+<td><p>Santa Rosa <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">50 “D” Street,</a> <a href="https://www.google.com/maps/place/50+D+St,+Santa+Rosa,+CA+95404">Suite 360</a> Santa Rosa, CA 95404 (707) 576-2362 <a href="mailto:LaborComm.WCA.SRO@dir.ca.gov">LaborComm.WCA.SRO@dir.ca.gov</a></p></td>
 </tr>
 <tr class="even">
 <th><p>Lodi (was Stockton) <a href="https://www.google.com/maps/place/3021+Reynolds+Ranch+Pkwy+%23160,+Lodi,+CA+95240">3021 Reynolds Ranch Parkway, Suite 160</a> Lodi, California 95240 (209) 948-7771 <a href="mailto:LaborComm.WCA.LOD@dir.ca.gov">LaborComm.WCA.LOD@dir.ca.gov</a></p></th>
@@ -199,7 +199,7 @@ Division of Labor Standards Enforcement (DLSE)
 <tr class="odd">
 <th><p>Long Beach <a href="https://www.google.com/maps/place/1500+Hughes+Way,Long+Beach+CA+90810">1500 Hughes Way</a> <a href="https://www.google.com/maps/place/1500+Hughes+Way,Long+Beach+CA+90810">Suite C-202</a> Long Beach, CA 90810 (562) 590-5048 <a href="mailto:LaborComm.WCA.LBO@dir.ca.gov">LaborComm.WCA.LBO@dir.ca.gov</a></p></th>
 <td><p>San Bernardino <a href="https://www.google.com/maps/place/464+W+4th+St,+San+Bernardino,+CA+92401">464 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/464+W+4th+St,+San+Bernardino,+CA+92401">Room 348</a> San Bernardino, CA 92401 (909) 383-4334 <a href="mailto:LaborComm.WCA.SBO@dir.ca.gov">LaborComm.WCA.SBO@dir.ca.gov</a></p></td>
-<td><p>Van Nuys - Entertainment Work Permits <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">6150 Van Nuys Blvd.,</a> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">Room 100</a> Van Nuys, CA 91401 (818) 901-5484 <a href="mailto:EWP@dir.ca.gov">EWP@dir.ca.gov</a></p></td>
+<td><p>Van Nuys – Entertainment Work Permits <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">6150 Van Nuys Blvd.,</a> <a href="https://www.google.com/maps/place/6150+Van+Nuys+Blvd,+Van+Nuys,+CA+91401">Room 100</a> Van Nuys, CA 91401 (818) 901-5484 <a href="mailto:EWP@dir.ca.gov">EWP@dir.ca.gov</a></p></td>
 </tr>
 <tr class="even">
 <th><p>Los Angeles <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">320 W. Fourth Street,</a> <a href="https://www.google.com/maps/place/320+W+4th+St,+Los+Angeles,+CA+90013">Suite 450</a> Los Angeles, CA 90013 (213) 620-6330 <a href="mailto:LaborComm.WCA.LAO@dir.ca.gov">LaborComm.WCA.LAO@dir.ca.gov</a></p></th>
