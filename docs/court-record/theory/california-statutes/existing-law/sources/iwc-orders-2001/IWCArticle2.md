@@ -327,7 +327,7 @@ This order shall apply to all persons employed in the personal service industry 
 
 - <span class="lbl">(P)</span>
 
-  “Workday” and “day” mean any consecutive 24-hour period beginning at the same time each calendar day. (Q)”Workweek” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
+  “Workday” and “day” mean any consecutive 24-hour period beginning at the same time each calendar day. (Q)“Workweek” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
 
 ## 3. HOURS AND DAYS OF WORK
 

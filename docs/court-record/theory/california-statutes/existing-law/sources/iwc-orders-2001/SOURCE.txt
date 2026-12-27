@@ -78,7 +78,10 @@ every change. Each file opens with front matter and an "Unofficial text" notice 
   1. Headings: one level-1 heading (the front-matter title); the State's headings from level 2.
      The numbered sections are level 2 and nothing else is a heading.
   2. Typography, in running text only: curly quotation marks and apostrophes; a hyphen used as a dash between
-     words becomes a spaced en dash; "Rev." is followed by a space. Number ranges are left as printed.
+     words becomes a spaced en dash; "Rev." is followed by a space; an opening quotation mark printed as a
+     closing one is turned; ligature characters become their letters. Number ranges are left as printed.
+     Orders 4-12, exported from Word, map their quotation marks to U+2015 and U+2016 ("―Meal‖ means"); these
+     become curly quotation marks, as printed.
   3. Text-layer restorations, where the printed page reads correctly but its text layer does not; made without
      brackets:
        IWCArticle4.md, Section 12: "andpermit" and "totakerest" read "and permit" and "to take rest";

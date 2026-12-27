@@ -20,17 +20,17 @@ source-sha256: 89ad49cff1440fcf5c7dfadbe13bbe34eb499639ea998e0d8aebc2747fea4ddb
 
 ### WHAT ARE EMPLOYEE STOCK OPTIONS?
 
-An employee stock option is the right or privilege granted by a corporation to an employee to purchase the corporation’s stock at a speciﬁed price during a speciﬁ ed period.
+An employee stock option is the right or privilege granted by a corporation to an employee to purchase the corporation’s stock at a specified price during a specified period.
 
-Those stock option plans that meet the requirements of Sections 421 through 424 of the Internal Revenue Code (IRC) are referred to as statutory stock options; those that do not are referred to as nonstatutory or nonqualiﬁed stock options (NSO).
+Those stock option plans that meet the requirements of Sections 421 through 424 of the Internal Revenue Code (IRC) are referred to as statutory stock options; those that do not are referred to as nonstatutory or nonqualified stock options (NSO).
 
 The determination whether a stock option plan meets the requirements of the IRC are made by the Internal Revenue Service (IRS).
 
 California’s employment tax treatment of stock options conforms to the federal tax treatment, which has evolved through court decisions, IRS rulings and notices, and amendments to the IRC.
 
-In addition to statutory and nonstatutory stock options deﬁned in the IRC, there is also a California Qualiﬁed Stock Option, which must meet the requirements of Section 17502 of the Revenue and Taxation Code (R&TC).
+In addition to statutory and nonstatutory stock options defined in the IRC, there is also a California Qualified Stock Option, which must meet the requirements of Section 17502 of the Revenue and Taxation Code (R&TC).
 
-The following discussion deﬁnes the various types of stock options and provides a detailed explanation of California’s employment tax treatment of income derived from stock options.
+The following discussion defines the various types of stock options and provides a detailed explanation of California’s employment tax treatment of income derived from stock options.
 
 The attached one-page summary table is provided for quick reference.
 
@@ -38,10 +38,10 @@ The attached one-page summary table is provided for quick reference.
 
 There are two types of statutory stock options:
 
-- Incentive Stock Options (ISO), which must meet the requirements of Section 422 of the IRC and are usually intended for “key” employees as deﬁned by the IRC. The gain from the exercise of an ISO is based on the spread income (the difference between the fair market value of the stock when the option is exercised, less the cost to the employee).
-- Employee Stock Purchase Plans (ESPP), which must meet the requirements of Section 423 of the IRC and are usually intended for “rank and ﬁ le” employees. The gain from the exercise of an ESPP is based on both the spread income and the discount portion of the stock (ESPPs may be granted with an option price below the full fair market value of the stock as of the date granted, but this discount may not exceed 15 percent).
+- Incentive Stock Options (ISO), which must meet the requirements of Section 422 of the IRC and are usually intended for “key” employees as defined by the IRC. The gain from the exercise of an ISO is based on the spread income (the difference between the fair market value of the stock when the option is exercised, less the cost to the employee).
+- Employee Stock Purchase Plans (ESPP), which must meet the requirements of Section 423 of the IRC and are usually intended for “rank and fi le” employees. The gain from the exercise of an ESPP is based on both the spread income and the discount portion of the stock (ESPPs may be granted with an option price below the full fair market value of the stock as of the date granted, but this discount may not exceed 15 percent).
 
-The employment tax treatment of a statutory stock option depends, in part, upon when the employee disposes of (sells, exchanges, gifts, or transfers) the stock acquired through the exercise of the option. Stock that is disposed after a required minimum holding period is said to have a “qualifying disposition.” Stock not held for this period is said to have a “disqualifying disposition.” Stock disposed to comply with conﬂict-of-interest requirements is an exception to the minimum holding period.
+The employment tax treatment of a statutory stock option depends, in part, upon when the employee disposes of (sells, exchanges, gifts, or transfers) the stock acquired through the exercise of the option. Stock that is disposed after a required minimum holding period is said to have a “qualifying disposition.” Stock not held for this period is said to have a “disqualifying disposition.” Stock disposed to comply with conflict-of-interest requirements is an exception to the minimum holding period.
 
 #### Employment Tax Treatment of Statutory Stock Options
 
@@ -64,7 +64,7 @@ Note: Most NSOs do not have a readily ascertainable fair market value at the tim
 
 ### CALIFORNIA QUALIFIED STOCK OPTIONS (CQSO)
 
-Section 17502 of the R&TC provides that a stock option speciﬁcally designated as a CQSO will receive the favorable tax treatment provided by Section 421 of the IRC if all the following conditions are met:
+Section 17502 of the R&TC provides that a stock option specifically designated as a CQSO will receive the favorable tax treatment provided by Section 421 of the IRC if all the following conditions are met:
 
 - <span class="lbl">1.</span>
 
@@ -86,11 +86,11 @@ Section 17502 of the R&TC provides that a stock option speciﬁcally designated 
 
 For federal purposes, CQSOs are subject to federal employment taxes in the same manner as an NSO (see above).
 
-For California employment tax purposes, a qualiﬁ ed CQSO receives the favorable tax treatment of a statutory stock option (see above). However, there is no minimum holding period for a CQSO, so there can be no disqualifying disposition. As a result, PIT wages are never reportable upon the disposition of stock obtained through a CQSO.
+For California employment tax purposes, a qualifi ed CQSO receives the favorable tax treatment of a statutory stock option (see above). However, there is no minimum holding period for a CQSO, so there can be no disqualifying disposition. As a result, PIT wages are never reportable upon the disposition of stock obtained through a CQSO.
 
 ### STOCK OPTIONS TRANSFERRED IN A COMMUNITY PROPERTY SETTLEMENT
 
-In California, a stock option granted during the period of a marriage (or, effective January 1, 2005, during a registered domestic partnership) is community property. Any stock option transferred in a community property settlement is an NSO, either because it did not qualify as a statutory stock option initially or by virtue of the transfer. If a statutory stock option is transferred due to a divorce or pursuant to a domestic relations order, the option no longer qualiﬁes as a statutory stock option as of the day of the transfer. Thereafter the option is treated as an NSO.
+In California, a stock option granted during the period of a marriage (or, effective January 1, 2005, during a registered domestic partnership) is community property. Any stock option transferred in a community property settlement is an NSO, either because it did not qualify as a statutory stock option initially or by virtue of the transfer. If a statutory stock option is transferred due to a divorce or pursuant to a domestic relations order, the option no longer qualifies as a statutory stock option as of the day of the transfer. Thereafter the option is treated as an NSO.
 
 When an NSO is transferred to the nonemployee spouse/ partner as part of a community property settlement, there is no income to either party until the nonemployee exercises the option. When the option is exercised, the income is subject wages for UI, ETT, SDI, and PIT withholding purposes. However, the income is not reportable as PIT wages.
 
@@ -121,7 +121,7 @@ In this case, the spread income is subject to UI, ETT, and SDI in California bec
 
 ### ADDITIONAL INFORMATION
 
-For further assistance, please contact the Taxpayer Assistance Center at 888-745-3886 or visit the nearest Employment Tax Ofﬁce listed in the California Employer’s Guide (DE 44) and on the EDD website at [www.edd.ca.gov/Ofﬁce_Locator/.](www.edd.ca.gov/Offi)
+For further assistance, please contact the Taxpayer Assistance Center at 888-745-3886 or visit the nearest Employment Tax Office listed in the California Employer’s Guide (DE 44) and on the EDD website at [www.edd.ca.gov/Office_Locator/.](www.edd.ca.gov/Offi)
 
 The EDD is an equal opportunity employer/program. Auxiliary aids and services are available upon request to individuals with disabilities. Requests for services, aids, and/ or alternate formats need to be made by calling 800-745-3886 (voice), or TTY 800-547-9565.
 
@@ -139,5 +139,5 @@ California Employment Tax Treatment
 | Disqualifying Disposition                                                                                                                                                                                                               | Not subject 1                                                                                                                                                               | Not subject 2                                                       | Not subject 4 <span class="small">4 IRC. Section 421(b)</span> <sup>,</sup> 5 <span class="small">5 IRC. Section 423(c)</span> | Not subject            | Not subject            | Reportable when disposed  |
 | Nonstatutory Stock Option (NSO) With Readily Ascertainable Fair Market Value When Granted                                                                                                                                               | Subject when granted 6 <span class="small">6 IRC, Section 83(a)</span> <sup>,</sup> 7 <span class="small">7 Code of Federal Regulations, Title 26, Section 1.83-7(a)</span> | Subject when granted 6<sup>,</sup> 7                                | Subject when granted 6<sup>,</sup> 7                                                                                           | Subject when granted   | Subject when granted   | Reportable when granted   |
 | Without Readily Ascertainable Fair Market Value When Granted                                                                                                                                                                            | Subject when exercised 7<sup>,</sup> 8 <span class="small">8 IRC, Section 83(e)(3)</span>                                                                                   | Subject when exercised 7<sup>,</sup> 8                              | Subject when exercised 7<sup>,</sup> 8                                                                                         | Subject when exercised | Subject when exercised | Reportable when exercised |
-| California Qualiﬁ ed Stock Option (CQSO) Must meet all the requirements of R&TC, Section 17502 of the R&TC. If the requirements are not met, the CQSO will receive NSO treatment for California employment tax purposes. See NSO above. | See NSO above                                                                                                                                                               | See NSO above                                                       | See NSO above                                                                                                                  | Not subject            | Not subject            | Not reportable            |
+| California Qualified Stock Option (CQSO) Must meet all the requirements of R&TC, Section 17502 of the R&TC. If the requirements are not met, the CQSO will receive NSO treatment for California employment tax purposes. See NSO above. | See NSO above                                                                                                                                                               | See NSO above                                                       | See NSO above                                                                                                                  | Not subject            | Not subject            | Not reportable            |
 

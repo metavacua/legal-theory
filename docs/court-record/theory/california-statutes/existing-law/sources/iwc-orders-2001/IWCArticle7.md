@@ -133,7 +133,7 @@ This order shall apply to all persons employed in the mercantile industry whethe
 
     - <span class="lbl">(b)</span>
 
-      Who is primarily engaged in an occupation commonly recognized as a learned or artistic profession. For the pur- poses of this subsection, ―learned or artistic profession‖ means an employee who is primarily engaged in the performance of:
+      Who is primarily engaged in an occupation commonly recognized as a learned or artistic profession. For the pur- poses of this subsection, “learned or artistic profession” means an employee who is primarily engaged in the performance of:
 
       - <span class="lbl">(i)</span>
 
@@ -255,23 +255,23 @@ This order shall apply to all persons employed in the mercantile industry whethe
 
 - <span class="lbl">(A)</span>
 
-  An ―alternative workweek schedule‖ means any regularly scheduled workweek requiring an employee to work more than eight (8) hours in a 24-hour period.
+  An “alternative workweek schedule” means any regularly scheduled workweek requiring an employee to work more than eight (8) hours in a 24-hour period.
 
 - <span class="lbl">(B)</span>
 
-  ―Commission‖ means the Industrial Welfare Commission of the State of California.
+  “Commission” means the Industrial Welfare Commission of the State of California.
 
 - <span class="lbl">(C)</span>
 
-  ―Division‖ means the Division of Labor Standards Enforcement of the State of California.
+  “Division” means the Division of Labor Standards Enforcement of the State of California.
 
 - <span class="lbl">(D)</span>
 
-  ―Employ‖ means to engage, suffer, or permit to work.
+  “Employ” means to engage, suffer, or permit to work.
 
 - <span class="lbl">(E)</span>
 
-  ―Employee‖ means any person employed by an employer, and includes any lessee who is charged rent, or who pays rent for a chair, booth, or space; and
+  “Employee” means any person employed by an employer, and includes any lessee who is charged rent, or who pays rent for a chair, booth, or space; and
 
   - <span class="lbl">(1)</span>
 
@@ -287,51 +287,51 @@ This order shall apply to all persons employed in the mercantile industry whethe
 
 - <span class="lbl">(F)</span>
 
-  ―Employer‖ means any person as defined in Section 18 of the Labor Code, who directly or indirectly, or through an agent or any other person, employs or exercises control over the wages, hours, or working conditions of any person.
+  “Employer” means any person as defined in Section 18 of the Labor Code, who directly or indirectly, or through an agent or any other person, employs or exercises control over the wages, hours, or working conditions of any person.
 
 - <span class="lbl">(G)</span>
 
-  ―Hours worked‖ means the time during which an employee is subject to the control of an employer, and includes all the time the employee is suffered or permitted to work, whether or not required to do so.
+  “Hours worked” means the time during which an employee is subject to the control of an employer, and includes all the time the employee is suffered or permitted to work, whether or not required to do so.
 
 - <span class="lbl">(H)</span>
 
-  ―Mercantile Industry‖ means any industry, business, or establishment operated for the purpose of purchasing, selling, or distributing goods or commodities at wholesale or retail; or for the purpose of renting goods or commodities.
+  “Mercantile Industry” means any industry, business, or establishment operated for the purpose of purchasing, selling, or distributing goods or commodities at wholesale or retail; or for the purpose of renting goods or commodities.
 
 - <span class="lbl">(I)</span>
 
-  ―Minor‖ means, for the purpose of this order, any person under the age of 18 years.
+  “Minor” means, for the purpose of this order, any person under the age of 18 years.
 
 - <span class="lbl">(J)</span>
 
-  ―Outside salesperson‖ means any person, 18 years of age or over, who customarily and regularly works more than half the working time away from the employer’s place of business selling tangible or intangible items or obtaining orders or contracts for products, services or use of facilities.
+  “Outside salesperson” means any person, 18 years of age or over, who customarily and regularly works more than half the working time away from the employer’s place of business selling tangible or intangible items or obtaining orders or contracts for products, services or use of facilities.
 
 - <span class="lbl">(K)</span>
 
-  ―Primarily‖ as used in Section 1, Applicability, means more than one-half the employee’s work time.
+  “Primarily” as used in Section 1, Applicability, means more than one-half the employee’s work time.
 
 - <span class="lbl">(L)</span>
 
-  ―Shift‖ means designated hours of work by an employee, with a designated beginning time and quitting time.
+  “Shift” means designated hours of work by an employee, with a designated beginning time and quitting time.
 
 - <span class="lbl">(M)</span>
 
-  ―Split shift‖ means a work schedule, which is interrupted by non-paid non-working periods established by the employer, other than bona fide rest or meal periods.
+  “Split shift” means a work schedule, which is interrupted by non-paid non-working periods established by the employer, other than bona fide rest or meal periods.
 
 - <span class="lbl">(N)</span>
 
-  ―Teaching‖ means, for the purpose of Section 1 of this order, the profession of teaching under a certificate from the Commission for Teacher Preparation and Licensing or teaching in an accredited college or university.
+  “Teaching” means, for the purpose of Section 1 of this order, the profession of teaching under a certificate from the Commission for Teacher Preparation and Licensing or teaching in an accredited college or university.
 
 - <span class="lbl">(O)</span>
 
-  ―Wages‖ includes all amounts for labor performed by employees of every description, whether the amount is fixed or ascertained by the standard of time, task, piece, commission basis, or other method of calculation.
+  “Wages” includes all amounts for labor performed by employees of every description, whether the amount is fixed or ascertained by the standard of time, task, piece, commission basis, or other method of calculation.
 
 - <span class="lbl">(P)</span>
 
-  ―Workday‖ and ―day‖ mean any consecutive 24-hour period beginning at the same time each calendar day.
+  “Workday” and “day” mean any consecutive 24-hour period beginning at the same time each calendar day.
 
 - <span class="lbl">(Q)</span>
 
-  ―Workweek‖ and ―week‖ mean any seven (7) consecutive days, starting with the same calendar day each week. ―Workweek‖ is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
+  “Workweek” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
 
 ## 3. HOURS AND DAYS OF WORK
 
@@ -401,7 +401,7 @@ This order shall apply to all persons employed in the mercantile industry whethe
 
   - <span class="lbl">(2)</span>
 
-    In order to be valid, the proposed alternative workweek schedule must be adopted in a secret ballot election, before the performance of work, by at least a two-thirds (2/3) vote of the affected employees in the work unit. The election shall be held during regular working hours at the employees’ work site. For purposes of this subsection, ―affected employees in the work unit‖ may include all employees in a readily identifiable work unit, such as a division, a department, a job classification, a shift, a separate physical location, or a recognized subdivision of any such work unit. A work unit may consist of an individual employee as long as the criteria for an identifiable work unit in this subsection are met.
+    In order to be valid, the proposed alternative workweek schedule must be adopted in a secret ballot election, before the performance of work, by at least a two-thirds (2/3) vote of the affected employees in the work unit. The election shall be held during regular working hours at the employees’ work site. For purposes of this subsection, “affected employees in the work unit” may include all employees in a readily identifiable work unit, such as a division, a department, a job classification, a shift, a separate physical location, or a recognized subdivision of any such work unit. A work unit may consist of an individual employee as long as the criteria for an identifiable work unit in this subsection are met.
 
   - <span class="lbl">(3)</span>
 
@@ -617,7 +617,7 @@ No employer shall make any deduction from the wage or require any reimbursement 
 
 - <span class="lbl">(A)</span>
 
-  When uniforms are required by the employer to be worn by the employee as a condition of employment, such uniforms shall be provided and maintained by the employer. The term ―uniform‖ includes wearing apparel and accessories of distinctive design or color. NOTE: This section shall not apply to protective apparel regulated by the Occupational Safety and Health Standards Board.
+  When uniforms are required by the employer to be worn by the employee as a condition of employment, such uniforms shall be provided and maintained by the employer. The term “uniform” includes wearing apparel and accessories of distinctive design or color. NOTE: This section shall not apply to protective apparel regulated by the Occupational Safety and Health Standards Board.
 
 - <span class="lbl">(B)</span>
 
@@ -631,11 +631,11 @@ No employer shall make any deduction from the wage or require any reimbursement 
 
 - <span class="lbl">(A)</span>
 
-  ―Meal‖ means an adequate, well-balanced serving of a variety of wholesome, nutritious foods.
+  “Meal” means an adequate, well-balanced serving of a variety of wholesome, nutritious foods.
 
 - <span class="lbl">(B)</span>
 
-  ―Lodging‖ means living accommodations available to the employee for full-time occupancy which are adequate, decent, and sanitary according to usual and customary standards. Employees shall not be required to share a bed.
+  “Lodging” means living accommodations available to the employee for full-time occupancy which are adequate, decent, and sanitary according to usual and customary standards. Employees shall not be required to share a bed.
 
 - <span class="lbl">(C)</span>
 
@@ -674,7 +674,7 @@ No employer shall make any deduction from the wage or require any reimbursement 
 
 - <span class="lbl">(C)</span>
 
-  Unless the employee is relieved of all duty during a 30 minute meal period, the meal period shall be considered an ―on duty‖ meal period and counted as time worked. An ―on duty‖ meal period shall be permitted only when the nature of the work prevents an employee from being relieved of all duty and when by written agreement between the parties an on-the-job paid meal period is agreed to. The written agreement shall state that the employee may, in writing, revoke the agreement at any time.
+  Unless the employee is relieved of all duty during a 30 minute meal period, the meal period shall be considered an “on duty” meal period and counted as time worked. An “on duty” meal period shall be permitted only when the nature of the work prevents an employee from being relieved of all duty and when by written agreement between the parties an on-the-job paid meal period is agreed to. The written agreement shall state that the employee may, in writing, revoke the agreement at any time.
 
 - <span class="lbl">(D)</span>
 

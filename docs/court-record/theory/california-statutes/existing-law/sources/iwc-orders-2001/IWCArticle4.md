@@ -135,7 +135,7 @@ This order shall apply to all persons employed in professional, technical, cleri
 
     - <span class="lbl">(b)</span>
 
-      Who is primarily engaged in an occupation commonly recognized as a learned or artistic profession. For the purposes of this subsection, ―learned or artistic profession‖ means an employee who is primarily engaged in the performance of:
+      Who is primarily engaged in an occupation commonly recognized as a learned or artistic profession. For the purposes of this subsection, “learned or artistic profession” means an employee who is primarily engaged in the performance of:
 
       - <span class="lbl">(i)</span>
 
@@ -257,87 +257,87 @@ This order shall apply to all persons employed in professional, technical, cleri
 
 - <span class="lbl">(A)</span>
 
-  An ―alternative workweek schedule‖ means any regularly scheduled workweek requiring an employee to work more than eight (8) hours in a 24-hour period.
+  An “alternative workweek schedule” means any regularly scheduled workweek requiring an employee to work more than eight (8) hours in a 24-hour period.
 
 - <span class="lbl">(B)</span>
 
-  ―Commission‖ means the Industrial Welfare Commission of the State of California.
+  “Commission” means the Industrial Welfare Commission of the State of California.
 
 - <span class="lbl">(C)</span>
 
-  ―Division‖ means the Division of Labor Standards Enforcement of the State of California.
+  “Division” means the Division of Labor Standards Enforcement of the State of California.
 
 - <span class="lbl">(D)</span>
 
-  ―Emergency‖ means an unpredictable or unavoidable occurrence at unscheduled intervals requiring immediate action.
+  “Emergency” means an unpredictable or unavoidable occurrence at unscheduled intervals requiring immediate action.
 
 - <span class="lbl">(E)</span>
 
-  ―Employ‖ means to engage, suffer, or permit to work.
+  “Employ” means to engage, suffer, or permit to work.
 
 - <span class="lbl">(F)</span>
 
-  ―Employee‖ means any person employed by an employer.
+  “Employee” means any person employed by an employer.
 
 - <span class="lbl">(G)</span>
 
-  ―Employees in the health care industry‖ means any of the following: (1) Employees in the health care industry providing patient care; or (2) Employees in the health care industry working in a clinical or medical department, including pharmacists dispensing prescriptions in any practice setting; or (3) Employees in the health care industry working primarily or regularly as a member of a patient care delivery team; or (4) Licensed veterinarians, registered veterinary technicians and unregistered animal health technicians providing patient care.
+  “Employees in the health care industry” means any of the following: (1) Employees in the health care industry providing patient care; or (2) Employees in the health care industry working in a clinical or medical department, including pharmacists dispensing prescriptions in any practice setting; or (3) Employees in the health care industry working primarily or regularly as a member of a patient care delivery team; or (4) Licensed veterinarians, registered veterinary technicians and unregistered animal health technicians providing patient care.
 
 - <span class="lbl">(H)</span>
 
-  ―Employer‖ means any person as defined in Section 18 of the Labor Code, who directly or indirectly, or through an agent or any other person, employs or exercises control over the wages, hours, or working conditions of any person.
+  “Employer” means any person as defined in Section 18 of the Labor Code, who directly or indirectly, or through an agent or any other person, employs or exercises control over the wages, hours, or working conditions of any person.
 
 - <span class="lbl">(I)</span>
 
-  ―Health care emergency‖ consists of an unpredictable or unavoidable occurrence at unscheduled intervals relating to health care delivery, requiring immediate action.
+  “Health care emergency” consists of an unpredictable or unavoidable occurrence at unscheduled intervals relating to health care delivery, requiring immediate action.
 
 - <span class="lbl">(J)</span>
 
-  ―Health care industry‖ is defined as hospitals, skilled nursing facilities, intermediate care and residential care facilities, convalescent care institutions, home health agencies, clinics operating 24 hours per day, and clinics performing surgery, urgent care, radiology, anesthesiology, pathology, neurology or dialysis.
+  “Health care industry” is defined as hospitals, skilled nursing facilities, intermediate care and residential care facilities, convalescent care institutions, home health agencies, clinics operating 24 hours per day, and clinics performing surgery, urgent care, radiology, anesthesiology, pathology, neurology or dialysis.
 
 - <span class="lbl">(K)</span>
 
-  ―Hours worked‖ means the time during which an employee is subject to the control of an employer, and includes all the time the employee is suffered or permitted to work, whether or not required to do so. Within the health care industry, the term ―hours worked‖ means the time during which an employee is suffered or permitted to work for the employer, whether or not required to do so, as interpreted in accordance with the provisions of the Fair Labor Standards Act.
+  “Hours worked” means the time during which an employee is subject to the control of an employer, and includes all the time the employee is suffered or permitted to work, whether or not required to do so. Within the health care industry, the term “hours worked” means the time during which an employee is suffered or permitted to work for the employer, whether or not required to do so, as interpreted in accordance with the provisions of the Fair Labor Standards Act.
 
 - <span class="lbl">(L)</span>
 
-  ―Minor‖ means, for the purpose of this order, any person under the age of 18 years.
+  “Minor” means, for the purpose of this order, any person under the age of 18 years.
 
 - <span class="lbl">(M)</span>
 
-  ―Outside salesperson‖ means any person, 18 years of age or over, who customarily and regularly works more than half the working time away from the employer’s place of business selling tangible or intangible items or obtaining orders or contracts for products, services or use of facilities.
+  “Outside salesperson” means any person, 18 years of age or over, who customarily and regularly works more than half the working time away from the employer’s place of business selling tangible or intangible items or obtaining orders or contracts for products, services or use of facilities.
 
 - <span class="lbl">(N)</span>
 
-  ―Primarily‖ as used in Section 1, Applicability, means more than one-half the employee’s work time.
+  “Primarily” as used in Section 1, Applicability, means more than one-half the employee’s work time.
 
 - <span class="lbl">(O)</span>
 
-  ―Professional, Technical, Clerical, Mechanical, and Similar Occupations‖ includes professional, semiprofessional, managerial, supervisorial, laboratory, research, technical, clerical, office work, and mechanical occupations. Said occupations shall include, but not be limited to, the following: accountants; agents; appraisers; artists; attendants; audio-visual technicians; bookkeepers; bundlers; billposters; canvassers; carriers; cashiers; checkers; clerks; collectors; communications and sound technicians; compilers; copy holders; copy readers; copy writers; computer programmers and operators; demonstrators and display representatives; dispatchers; distributors; door-keepers; drafters; elevator operators; estimators; editors; graphic arts technicians; guards; guides; hosts; inspectors; installers; instructors; interviewers; investigators; librarians; laboratory workers; machine operators; mechanics; mailers; messengers; medical and dental technicians and technologists; models; nurses; packagers; photographers; porters and cleaners; process servers; printers; proof readers; salespersons and sales agents; secretaries; sign erectors; sign painters; social workers; solicitors; statisticians; stenographers; teachers; telephone, radiotelephone, telegraph and call-out operators; tellers; ticket agents; tracers; typists; vehicle operators; x-ray technicians; their assistants and other related occupations listed as professional, semiprofessional, technical, clerical, mechanical, and kindred occupations.
+  “Professional, Technical, Clerical, Mechanical, and Similar Occupations” includes professional, semiprofessional, managerial, supervisorial, laboratory, research, technical, clerical, office work, and mechanical occupations. Said occupations shall include, but not be limited to, the following: accountants; agents; appraisers; artists; attendants; audio-visual technicians; bookkeepers; bundlers; billposters; canvassers; carriers; cashiers; checkers; clerks; collectors; communications and sound technicians; compilers; copy holders; copy readers; copy writers; computer programmers and operators; demonstrators and display representatives; dispatchers; distributors; door-keepers; drafters; elevator operators; estimators; editors; graphic arts technicians; guards; guides; hosts; inspectors; installers; instructors; interviewers; investigators; librarians; laboratory workers; machine operators; mechanics; mailers; messengers; medical and dental technicians and technologists; models; nurses; packagers; photographers; porters and cleaners; process servers; printers; proof readers; salespersons and sales agents; secretaries; sign erectors; sign painters; social workers; solicitors; statisticians; stenographers; teachers; telephone, radiotelephone, telegraph and call-out operators; tellers; ticket agents; tracers; typists; vehicle operators; x-ray technicians; their assistants and other related occupations listed as professional, semiprofessional, technical, clerical, mechanical, and kindred occupations.
 
 - <span class="lbl">(P)</span>
 
-  ―Shift‖ means designated hours of work by an employee, with a designated beginning time and quitting time.
+  “Shift” means designated hours of work by an employee, with a designated beginning time and quitting time.
 
 - <span class="lbl">(Q)</span>
 
-  ―Split shift‖ means a work schedule, which is interrupted by non-paid non-working periods established by the employer, other than bona fide rest or meal periods.
+  “Split shift” means a work schedule, which is interrupted by non-paid non-working periods established by the employer, other than bona fide rest or meal periods.
 
 - <span class="lbl">(R)</span>
 
-  ―Teaching‖ means, for the purpose of Section 1 of this order, the profession of teaching under a certificate from the Commission for Teacher Preparation and Licensing or teaching in an accredited college or university.
+  “Teaching” means, for the purpose of Section 1 of this order, the profession of teaching under a certificate from the Commission for Teacher Preparation and Licensing or teaching in an accredited college or university.
 
 - <span class="lbl">(S)</span>
 
-  ―Wages‖ includes all amounts for labor performed by employees of every description, whether the amount is fixed or ascertained by the standard of time, task, piece, commission basis, or other method of calculation.
+  “Wages” includes all amounts for labor performed by employees of every description, whether the amount is fixed or ascertained by the standard of time, task, piece, commission basis, or other method of calculation.
 
 - <span class="lbl">(T)</span>
 
-  ―Workday‖ and ―day‖ mean any consecutive 24-hour period beginning at the same time each calendar day.
+  “Workday” and “day” mean any consecutive 24-hour period beginning at the same time each calendar day.
 
 - <span class="lbl">(U)</span>
 
-  Workweek‖ and ―week‖ mean any seven (7) consecutive days, starting with the same calendar day each week. ―Workweek‖ is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
+  Workweek” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
 
 ## 3. HOURS AND DAYS OF WORK
 
@@ -427,7 +427,7 @@ This order shall apply to all persons employed in professional, technical, cleri
 
     - <span class="lbl">(a)</span>
 
-      A ―health care emergency‖, as defined above, exists in this order; and
+      A “health care emergency”, as defined above, exists in this order; and
 
     - <span class="lbl">(b)</span>
 
@@ -455,7 +455,7 @@ This order shall apply to all persons employed in professional, technical, cleri
 
   - <span class="lbl">(2)</span>
 
-    In order to be valid, the proposed alternative workweek schedule must be adopted in a secret ballot election, before the performance of work, by at least a two-thirds (2/3) vote of the affected employees in the work unit. The election shall be held during regular working hours at the employees’ work site. For purposes of this subsection, ―affected employees in the work unit‖ may include all employees in a readily identifiable work unit, such as a division, a department, a job classification, a shift, a separate physical location, or a recognized subdivision of any such work unit. A work unit may consist of an individual employee as long as the criteria for an identifiable work unit in this subsection are met.
+    In order to be valid, the proposed alternative workweek schedule must be adopted in a secret ballot election, before the performance of work, by at least a two-thirds (2/3) vote of the affected employees in the work unit. The election shall be held during regular working hours at the employees’ work site. For purposes of this subsection, “affected employees in the work unit” may include all employees in a readily identifiable work unit, such as a division, a department, a job classification, a shift, a separate physical location, or a recognized subdivision of any such work unit. A work unit may consist of an individual employee as long as the criteria for an identifiable work unit in this subsection are met.
 
   - <span class="lbl">(3)</span>
 
@@ -683,7 +683,7 @@ No employer shall make any deduction from the wage or require any reimbursement 
 
 - <span class="lbl">(A)</span>
 
-  When uniforms are required by the employer to be worn by the employee as a condition of employment, such uniforms shall be provided and maintained by the employer. The term ―uniform‖ includes wearing apparel and accessories of distinctive design or color. NOTE: This section shall not apply to protective apparel regulated by the Occupational Safety and Health Standards Board.
+  When uniforms are required by the employer to be worn by the employee as a condition of employment, such uniforms shall be provided and maintained by the employer. The term “uniform” includes wearing apparel and accessories of distinctive design or color. NOTE: This section shall not apply to protective apparel regulated by the Occupational Safety and Health Standards Board.
 
 - <span class="lbl">(B)</span>
 
@@ -697,11 +697,11 @@ No employer shall make any deduction from the wage or require any reimbursement 
 
 - <span class="lbl">(A)</span>
 
-  ―Meal‖ means an adequate, well-balanced serving of a variety of wholesome, nutritious foods.
+  “Meal” means an adequate, well-balanced serving of a variety of wholesome, nutritious foods.
 
 - <span class="lbl">(B)</span>
 
-  ―Lodging‖ means living accommodations available to the employee for full-time occupancy which are adequate, decent, and sanitary according to usual and customary standards. Employees shall not be required to share a bed.
+  “Lodging” means living accommodations available to the employee for full-time occupancy which are adequate, decent, and sanitary according to usual and customary standards. Employees shall not be required to share a bed.
 
 - <span class="lbl">(C)</span>
 
@@ -732,7 +732,7 @@ No employer shall make any deduction from the wage or require any reimbursement 
 
 - <span class="lbl">(A)</span>
 
-  No employer shall employ any person for a work period of more than five (5) hours without a meal period of not less than 30 minutes, except that when a work period of not more than six (6) hours will complete the day’s work the meal period may be waived by mutual consent of the employer and the employee. Unless the employee is relieved of all duty during a 30 minute meal period, the meal period shall be considered an ―on duty‖ meal period and counted as time worked. An ―on duty‖ meal period shall be permitted only when the nature of the work prevents an employee from being relieved of all duty and when by written agreement between the parties an on-the-job paid meal period is agreed to. The written agreement shall state that the employee may, in writing, revoke the agreement at any time.
+  No employer shall employ any person for a work period of more than five (5) hours without a meal period of not less than 30 minutes, except that when a work period of not more than six (6) hours will complete the day’s work the meal period may be waived by mutual consent of the employer and the employee. Unless the employee is relieved of all duty during a 30 minute meal period, the meal period shall be considered an “on duty” meal period and counted as time worked. An “on duty” meal period shall be permitted only when the nature of the work prevents an employee from being relieved of all duty and when by written agreement between the parties an on-the-job paid meal period is agreed to. The written agreement shall state that the employee may, in writing, revoke the agreement at any time.
 
 - <span class="lbl">(B)</span>
 

@@ -203,7 +203,7 @@ No employer shall collect or deduct from any employee any part of the wages that
 
 ## 8. UNIFORMS AND EQUIPMENT
 
-- \(A\) When the employer requires uniforms to be worn by the employee as a condition of employment, such uniforms shall be provided and maintained by the employer. The term ”uniform” includes wearing apparel and accessories of distinctive design or color.
+- \(A\) When the employer requires uniforms to be worn by the employee as a condition of employment, such uniforms shall be provided and maintained by the employer. The term “uniform” includes wearing apparel and accessories of distinctive design or color.
 - \(B\) When the employer requires the use of tools or equipment or they are necessary for the performance of a job, such tools and equipment shall be provided and maintained by the employer, except that an employee whose wages are at least two (2) times the minimum wage may provide and maintain hand tools and equipment customarily required by the particular trade or craft in conformity with Labor Code Section 2802.
 
 ## 9. MEALS AND LODGING
