@@ -42,17 +42,17 @@ IWCArticle17.md 17-2001  IWC FORM 1117 (Rev. 12-2026)    Wed Dec  9 00:26:50 202
     Miscellaneous Employees
 
 Known defects of the source PDFs and how each conversion handles them:
-IWCArticle1.md: 12 stray space glyphs drawn back inside words (dropped).
-IWCArticle2.md: 4 stray space glyphs drawn back inside words (dropped).
-IWCArticle3.md: 2 stray space glyphs drawn back inside words (dropped).
-IWCArticle4.md: 1 stray space glyph drawn back inside words (dropped); line-end hyphen kept by dictionary: the-job.
-IWCArticle5.md: 1 stray space glyph drawn back inside words (dropped).
-IWCArticle6.md: 24 stray space glyphs drawn back inside words (dropped).
-IWCArticle7.md: 20 stray space glyphs drawn back inside words (dropped).
-IWCArticle8.md: 18 stray space glyphs drawn back inside words (dropped).
+IWCArticle1.md: 12 stray space glyphs drawn back over earlier text (dropped).
+IWCArticle2.md: 4 stray space glyphs drawn back over earlier text (dropped).
+IWCArticle3.md: 2 stray space glyphs drawn back over earlier text (dropped).
+IWCArticle4.md: 1 stray space glyph drawn back over earlier text (dropped); line-end hyphen kept by dictionary: the-job.
+IWCArticle5.md: 1 stray space glyph drawn back over earlier text (dropped).
+IWCArticle6.md: 24 stray space glyphs drawn back over earlier text (dropped).
+IWCArticle7.md: 20 stray space glyphs drawn back over earlier text (dropped).
+IWCArticle8.md: 18 stray space glyphs drawn back over earlier text (dropped).
 IWCArticle9.md: a garbled text layer outside the structure tree (omitted).
 IWCArticle12.md: line-end hyphen kept by dictionary: off-production.
-IWCArticle14.md: 1 stray space glyph drawn back inside words (dropped).
+IWCArticle14.md: 1 stray space glyph drawn back over earlier text (dropped).
 IWCArticle16.md: structure tree root has no /K (rebuilt from the ParentTree); tag order runs back up pages 2, 7 (left as tagged); 5 passages referenced twice in the tags (kept once).
 
 SHA-256 of the converted files:

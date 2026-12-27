@@ -41,12 +41,12 @@ de231ue.md     DE 231UE Rev. 3 (12-17)     2020-07-22        2  0b5c8202bf17d641
 de231y.md      DE 231Y Rev. 15 (5-22)      2022-07-01        2  819e403723f14ae02ff66eb7718ac58b48b67d4f4358a61575db34d1b64b3cd1
 
 Known defects of the source PDFs and how each conversion handles them:
-de38.md: 1 stray space glyph drawn back inside words (dropped); running footer tagged as content (removed).
+de38.md: 1 stray space glyph drawn back over earlier text (dropped); running footer tagged as content (removed).
 de231.md: running footer tagged as content (removed); line-end hyphen kept by dictionary: by-case.
 de231bb.md: tag order runs back up page 3 (left as tagged); 1 passage referenced twice in the tags (kept once); running footer tagged as content (removed); line-end hyphen kept by dictionary: to-business.
 de231ec.md: running footer tagged as content (removed).
 de231eb.md: tag order runs back up page 3 (left as tagged); running footer tagged as content (removed).
-de231ee.md: 1 stray space glyph drawn back inside words (dropped); running footer tagged as content (removed).
+de231ee.md: 1 stray space glyph drawn back over earlier text (dropped); running footer tagged as content (removed).
 de231es.md: a page footer left outside the tags (omitted); permissions forbid text extraction (converted for accessibility and reference).
 de231f.md: running footer tagged as content (removed).
 de231fam.md: running footer tagged as content (removed).
