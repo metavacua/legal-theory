@@ -1,0 +1,10 @@
+California Corporations Code sections as currently in force, in the Legislature's own markup (CaML), taken unchanged
+from the official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table
+LAW_SECTION_TBL; each file is the section's content record, named by its LOB file below). Read 2026-12-27.
+
+Sections: 166 ("distribution to its shareholders": a transfer without consideration, by dividend or otherwise).
+
+file            record                 SHA-256 of the file
+    history
+CORP-166.xml    LAW_SECTION_TBL_693.lob c9543176ed747c340613df94feba2f3d924ff944a5b2fa90460cd83cea5fe0b4
+    Amended by Stats. 1996, Ch. 497, Sec. 26.   Effective January 1, 1997.
