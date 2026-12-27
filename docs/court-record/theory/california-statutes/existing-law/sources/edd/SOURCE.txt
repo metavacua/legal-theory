@@ -1,0 +1,94 @@
+Employment Development Department (EDD) publications: DE 38 (Employment Determination Guide) and the DE 231
+information sheets that bear on deciding employment status, valid exempt employment and contracts. Downloaded
+2026-12-26 and 2026-12-27 from https://edd.ca.gov/siteassets/files/pdf_pub_ctr/<code>.pdf.
+
+The PDFs are not kept. EDD lays the sheets out in Adobe InDesign and publishes no source files, so each .md is a
+conversion of the PDF's own structure tags (tagged PDF): text by marked content (pdfminer.six 20260107), structure
+by the StructTreeRoot (pikepdf 10.19.0), HTML to Markdown by pandoc 3.1.3. Every tagged passage was reached. The
+words match pdftotext's reading of the same PDF except for running headers and footers and repeated table headers,
+which EDD tags as page decoration and which are omitted. The revision line of each sheet is recorded below instead.
+
+Note: "exempt" in DE 231EE and DE 231SC means exempt from unemployment-insurance coverage, not the wage-order
+exemptions for executive, administrative and professional employees.
+
+file           revision                    PDF modified  pages  SHA-256 of the PDF
+de38.md        DE 38 Rev. 4 (1-16)         2025-01-03        7  18d03ffac116b49ed791f3206d57d3dcfa7fc15211b7e31a300191353f2a0b35
+de231.md       DE 231 Rev. 14 (1-22)       2024-03-19        4  e56c1274de77b785e3a7ab1ea09ec4105658c1c67529277a810019fc8279856b
+de231a.md      DE 231A Rev. 18 (12-23)     2024-02-02        3  a1c4ffe7978eaf1fdf5d4d4c9ce56960565e994204fdfd147d6e636c3b53dd25
+de231bb.md     DE 231BB (6-26)             2026-06-23        3  f0f6bcf1f7b5b2cede9e35ecf8e509ea4b14cdaf594f9b8c13644404719efa95
+de231ec.md     DE 231EC Rev. 10 (12-18)    2024-11-06        2  4a4c2779e12a16b02eebb9e0252007ba727aa60b50129ab138bd152f5ad754e5
+de231eb.md     DE 231EB Rev. 12 (6-17)     2024-09-24        4  dacbda0ff371054871fbb22e687e36e66f49f5b80b44a9e3901c762a90150b7b
+de231ee.md     DE 231EE Rev. 9 (9-19)      2020-07-21        2  f7e104218bca76bbba0a7d26dbbe5e175ca9dde6ac7e118ede5f6139e32fb758
+de231es.md     DE 231ES Rev. 10 (4-13)     2024-10-29        1  2052c75ceb0dbc52c06698f3ccc588bd11650b76d24b64d8d6a4f463b3163347
+de231f.md      DE 231F Rev. 8 (2-22)       2022-03-07        2  381787f7f34d4261684cf77089b53022c3edb345962d00088985bbe911d16ba7
+de231fam.md    DE 231FAM Rev. 6 (4-16)     2020-07-21        2  a72714f3b8536438eae6829a72601b3dfe71d59766fd805f452d1deef9627016
+de231k.md      DE 231K Rev. 10 (12-24)     2025-01-16        2  57b87ad44a189260b0615bb9a3907aa77bb3710e5b5f29b3aca6a2635a0f7265
+de231l.md      DE 231L Rev. 35 (1-26)      2025-12-22        4  2219d832ec3577a2f6dc7022e87889d2899f0367d175cbcc08e6b8b748b8dfb4
+de231llc.md    DE 231LLC Rev. 2 (12-14)    2020-07-22        3  c8ec7d6366aa74c79d8361c0a4f3e83b6b96eb2f36ec4a16f2016c0fd98ee5ee
+de231mw.md     DE 231MW Rev. 9 (10-26)     2026-11-02        4  935c4bf60be882c45de5a960e1a8ba67337e20b41b2521e13223e6971f6323a4
+de231n.md      DE 231N Rev. 7 (10-09)      2020-07-23        3  0494f4b3be80bba7808f6bcfb617ef0bc2815c93ff1de571bfbef07fff8b4250
+de231np.md     DE 231NP Rev. 5 (9-19)      2020-07-23        2  b779fa2adb098503a88f5df67ca94c6de6ea4f175f0ccbd0b666011db45d99bf
+de231o.md      DE 231O (2-22)              2022-03-18        3  39ed65697ffd3ae2821d9dbb0e81d1c360d8cb55bdafcb2d8fa319a748a0f61a
+de231pc.md     DE 231PC Rev. 6 (9-19)      2020-07-23        2  dbdb55e7e66e4beae7618cf23e11091f85b0ee32281673ad740bdbb95b4d3e91
+de231pf.md     DE 231PF (2-22)             2022-04-22        3  0ea5cd37036f02643594442531fa799a0d34eaa9c716810c2cc970e2524d3f39
+de231ph.md     DE 231PH Rev. 4 (9-19)      2020-07-21        2  99614815cd38c791b4fb9b1579bbb32b5272de704620510f876578250a8683e9
+de231sc.md     DE 231SC Rev. 10 (11-19)    2019-11-21        2  2752c7d82ced82e4f3326a5f7df853e2b3a5205a58fc1a87324edfa09e61d5e5
+de231se.md     DE 231SE Rev. 8 (9-17)      2020-07-23        2  dcc744580dcb146fa0319c2a906b489031fc347d81a2f6bc1fe08d2d4496b745
+de231sk.md     DE 231SK Rev. 5 (10-12)     2020-07-23        3  89ad49cff1440fcf5c7dfadbe13bbe34eb499639ea998e0d8aebc2747fea4ddb
+de231te.md     DE 231TE Rev. 1 (5-16)      2025-10-15       17  b4f1e990cf96c6ec5bf6c48a60ece35f0b37bc03efaa6509b1e7133ff53c8606
+de231tp.md     DE 231TP Rev. 2 (11-26)     2026-12-03       20  c62a1af42bb2e6aa300fa8f00885913813079d80ebbee45a2e3e4d195fd9320e
+de231ue.md     DE 231UE Rev. 3 (12-17)     2020-07-22        2  0b5c8202bf17d641bad001792b86af585ecd3a2f0a934e0483715d4946857bf0
+de231y.md      DE 231Y Rev. 15 (5-22)      2022-07-01        2  819e403723f14ae02ff66eb7718ac58b48b67d4f4358a61575db34d1b64b3cd1
+
+Known defects of the source tags and how each conversion handles them:
+de38.md: running footer tagged as content; removed.
+de231.md: line-end hyphen kept by dictionary: by-case; running footer tagged as content; removed.
+de231bb.md: line-end hyphen kept by dictionary: to-business; tag order runs back up page 3 (left as tagged); one passage referenced twice in the tags; kept once; running footer tagged as content; removed.
+de231ec.md: running footer tagged as content; removed.
+de231eb.md: tag order runs back up page 3 (left as tagged); running footer tagged as content; removed.
+de231ee.md: running footer tagged as content; removed.
+de231es.md: PDF permissions forbid text extraction; converted for accessibility and reference.
+de231f.md: running footer tagged as content; removed.
+de231fam.md: running footer tagged as content; removed.
+de231k.md: running footer tagged as content; removed.
+de231l.md: running footer tagged as content; removed.
+de231mw.md: one passage referenced twice in the tags; kept once; running footer tagged as content; removed.
+de231n.md: line-end hyphen kept by dictionary: by-case.
+de231o.md: line-end hyphen kept by dictionary: broker-dealers; running footer tagged as content; removed.
+de231pf.md: running footer tagged as content; removed.
+de231sc.md: running footer tagged as content; removed.
+de231se.md: line-end hyphen kept by dictionary: in-person; running footer tagged as content; removed.
+de231sk.md: glyph positions unusable in the stock-option table; words separated by the PDF's own spaces.
+de231te.md: tag order runs back up page 1 (left as tagged); running footer tagged as content; removed.
+de231tp.md: line-end hyphen kept by dictionary: shareholder-employees; running footer tagged as content; removed.
+de231ue.md: line-end hyphen kept by dictionary: day-to.
+de231y.md: running footer tagged as content; removed.
+
+SHA-256 of the converted files:
+41658fb4dabc14d9dd913db316ad51ce98bf8deb9775e8d7ff4fd4951924eebc  de38.md
+a51e3bdc9f3bd979b368bf63e8efba27c448952bd87bc1695e8863f2c2372ce9  de231.md
+17cf49720dac3c361af6d0fa4645a6dc90590fd199baecab0da41424cd2e7b91  de231a.md
+8b4865cff3e879e5700f70a37f626f57c69cf06de5ae6355ccbf3713b80e5b61  de231bb.md
+4e7141e1463f58474edd7442c7e2cfac83840a4cb3385a1c8042aa3cc0ff86b9  de231ec.md
+e377cc62ea227dd09e29d4998052a1f0e7db2fc2ffaf27dbfa628761e8bfc74c  de231eb.md
+52310a041193aa5cf8cd53c14640ad9bd18fcb0c7a720c95b3cc93ee21be46f5  de231ee.md
+88edf7d036c843ad44d61e72c4e5a87de4ca99b5535ce7b5b4721e24f7043f16  de231es.md
+0f4099b06c1a9fa69b5bbf22da79578bdde2371ba9fec4b658b2db5f9a48ee85  de231f.md
+7607218aeeff8249c0fc3ada198a5bc287964cc1ce4aefd6a68ea78076a3c82f  de231fam.md
+afd9550a5bd6662c27c5dbef22b35c39d38824ed033cf51ac43059e037b9b893  de231k.md
+98efac89d55f90f4701f750046a8b7757801ca35310c95885fd4428172868baa  de231l.md
+827111eaf40552ea5ab10878f94dc1d58e33ce2ca7ceed7f8a4a063608bda16e  de231llc.md
+680b8535188010ff28e39a318b7cf3eef6c41d623059fb15c9bb5e644d2a6dd3  de231mw.md
+8f700839ca0ea9951209f0de27d924eec3b0212f3e643fdde2e35bacf63bc697  de231n.md
+6a2d688ca71698435e6c447e27bd6b4c764f5d50631f1616f2b0c31b9af8e7a0  de231np.md
+20c9c842ee11d665776b0d1853fa924dd7d5ae7f8e7ac55763fe2a3898f8d183  de231o.md
+8dff842e6d7414a88becbc8dce1eb487bc94d7477f1a12e86744bb65caee69b3  de231pc.md
+652c67e873d24edfe5ec7990b80498cedd31d280bf28106daa2911c3a7a3ea8b  de231pf.md
+9b8141e8733ee7ecc4326e9cff10ee1c8b433e3ccb69b88b3c9d1ca993b62725  de231ph.md
+9216e8ca600f0161ea3825204627e79d0c176fa47f18150746798f108734e91f  de231sc.md
+77f373329c0fe5e2ce4620c454e0afe7e687fa54d216de11bf22c68edbfbddd9  de231se.md
+d287d029e594a7b7fb445a239e6697c4f779b0e254422c6a25ceabc2ca626edd  de231sk.md
+7d8ab243b1f49ca56cda28145591d6c50445b72fd0d6f696d3696936e8a9b3cc  de231te.md
+38491bc11125dfb4afdc872ebccfc55959ff31117d2474ea0498435b73438e91  de231tp.md
+05e0c4a43e24c0380a2b4f0a3eae7bcf3debc6e3461bad2f56fcde338712bc40  de231ue.md
+17915e4d6d5f74af674c7d1229307ecd1d0648506814808e2ba3d565eb2ef2b1  de231y.md
