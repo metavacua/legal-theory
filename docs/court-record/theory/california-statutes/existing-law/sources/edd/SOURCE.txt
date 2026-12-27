@@ -47,20 +47,20 @@ de231bb.md: tag order runs back up page 3 (left as tagged); 1 passage referenced
 de231ec.md: running footer tagged as content (removed).
 de231eb.md: tag order runs back up page 3 (left as tagged); running footer tagged as content (removed).
 de231ee.md: 1 stray space glyph drawn back inside words (dropped); running footer tagged as content (removed).
-de231es.md: a garbled text layer outside the structure tree (omitted); permissions forbid text extraction (converted for accessibility and reference).
+de231es.md: a page footer left outside the tags (omitted); permissions forbid text extraction (converted for accessibility and reference).
 de231f.md: running footer tagged as content (removed).
 de231fam.md: running footer tagged as content (removed).
 de231k.md: running footer tagged as content (removed).
 de231l.md: running footer tagged as content (removed).
 de231mw.md: 2 passages referenced twice in the tags (kept once); running footer tagged as content (removed).
 de231n.md: line-end hyphen kept by dictionary: by-case.
-de231np.md: a garbled text layer outside the structure tree (omitted); running footer tagged as content (removed).
+de231np.md: a page footer left outside the tags (omitted); running footer tagged as content (removed).
 de231o.md: running footer tagged as content (removed); line-end hyphen kept by dictionary: broker-dealers.
-de231pc.md: a garbled text layer outside the structure tree (omitted).
+de231pc.md: a page footer left outside the tags (omitted).
 de231pf.md: running footer tagged as content (removed).
-de231ph.md: a garbled text layer outside the structure tree (omitted).
+de231ph.md: a page footer left outside the tags (omitted).
 de231sc.md: running footer tagged as content (removed).
-de231se.md: a garbled text layer outside the structure tree (omitted); running footer tagged as content (removed); line-end hyphen kept by dictionary: in-person.
+de231se.md: a page footer left outside the tags (omitted); running footer tagged as content (removed); line-end hyphen kept by dictionary: in-person.
 de231sk.md: glyph positions unusable in a table (words split by the PDF's own spaces); running footer tagged as content (removed).
 de231te.md: tag order runs back up page 1 (left as tagged); running footer tagged as content (removed).
 de231tp.md: running footer tagged as content (removed); line-end hyphen kept by dictionary: shareholder-employees.
