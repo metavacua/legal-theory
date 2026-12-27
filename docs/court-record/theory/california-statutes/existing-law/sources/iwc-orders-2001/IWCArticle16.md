@@ -27,7 +27,7 @@ This Order Must Be Posted Where Employees Can Read It Easily
 
 Visit [www.dir.ca.gov](http://www.dir.ca.gov/)
 
-IWC FORM 1114 (Rev. 12/2026) OSP 06 98774
+IWC FORM 1114 [*sic*] (Rev. 12/2026) OSP 06 98774
 
 (Wage Order 16-2001, Effective 1-1-2001, as amended. Sections 4(A) and 9(C) amended and republished by the Department of Industrial Relations, effective January 1, 2027, pursuant to SB 3 (Chapter 4, Statutes of 2016), and section 1182.13 of the Labor Code.)
 

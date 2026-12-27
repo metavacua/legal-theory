@@ -599,7 +599,7 @@ This order shall apply to all persons employed in the canning, freezing, and pre
 
 - <span class="lbl">. (B)</span>
 
-  Every employer shall semimonthly or at the time of each payment of wages furnish each employee, either as a detachable part of the check, draft, or voucher paying the employee’s wages, or separately, an itemized statement in writing showing: (1) all deductions; (2) the inclusive dates of the period for which the employee is paid; (3) the name of the employee or the employee’s social security number; and (4) the name of the employer, provided all deductions made on written orders of the employee may beaggregated and shown as one item.
+  Every employer shall semimonthly or at the time of each payment of wages furnish each employee, either as a detachable part of the check, draft, or voucher paying the employee’s wages, or separately, an itemized statement in writing showing: (1) all deductions; (2) the inclusive dates of the period for which the employee is paid; (3) the name of the employee or the employee’s social security number; and (4) the name of the employer, provided all deductions made on written orders of the employee may [be aggregated] and shown as one item.
 
 - <span class="lbl">(C)</span>
 

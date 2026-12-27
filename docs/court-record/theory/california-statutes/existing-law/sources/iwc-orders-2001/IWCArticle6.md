@@ -788,7 +788,7 @@ El Departamento de Relaciones Industriales confeccionará un resumen sobre los r
 
 <figure>
 
-<figcaption>Cinese Language</figcaption>
+<figcaption>C[h]inese Language</figcaption>
 </figure>
 
 Department of Industrial Relations P.O. Box 420603 San Francisco, CA 94142-0603

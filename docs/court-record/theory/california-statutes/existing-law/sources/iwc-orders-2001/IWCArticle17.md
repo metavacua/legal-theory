@@ -29,7 +29,7 @@ This Order Must Be Posted Where Employees Can Read It Easily
 
 Visit [www.dir.ca.gov](http://www.dir.ca.gov/)
 
-IWC FORM 1117 (Rev. 12-2026) OSP 06 98775
+IWC FORM 1117 (Rev. 12[/]2026) OSP 06 98775
 
 (Wage Order 17-2001, Effective 1-1-2001, as amended. Minimum wage and meals and lodging credits applicable to employees under this order amended and republished by the Department of Industrial Relations, effective January 1, 2027, pursuant to SB 3 (Chapter 4, Statutes of 2016), and section 1182.13 of the Labor Code. Section 1(B) amended pursuant to section 515.5(a)(4) of the Labor Code.)
 

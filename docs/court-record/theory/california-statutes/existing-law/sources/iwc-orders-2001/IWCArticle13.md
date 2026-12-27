@@ -94,7 +94,7 @@ This order shall apply to all persons employed in industries preparing agricultu
 
 \(i\) Certified nurse midwives who are primarily engaged in performing duties for which certification is required pursuant to Article 2.5 (commencing with Section 2746) of Chapter 6 of Division 2 of the Business and Professions Code.
 
-\(ii\) Certified nurse anesthetists who are primarily engaged in performing duties for which certification is re- quired pursuant to Article 7 (commencing with Section 2825) of Chapter 6 of Division 2 of the Business and Professions Code.
+\(ii\) Certified nurse anesthetists who are primarily engaged in performing duties for which certification is [required] pursuant to Article 7 (commencing with Section 2825) of Chapter 6 of Division 2 of the Business and Professions Code.
 
 \(iii\) Certified nurse practitioners who are primarily engaged in performing duties for which certification is required pursuant to Article 8 (commencing with Section 2834) of Chapter 6 of Division 2 of the Business and Professions Code.
 

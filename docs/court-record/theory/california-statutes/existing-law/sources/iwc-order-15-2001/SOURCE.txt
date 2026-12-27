@@ -21,3 +21,6 @@ every change. Each file opens with front matter and an "Unofficial text" notice 
      closing one is turned; ligature characters become their letters. Number ranges are left as printed.
   3. Text-layer restorations, where the printed page reads correctly but its text layer does not; made without
      brackets: none needed.
+  5. Corrections of errors the State printed, in brackets (The Bluebook, rule 5.2): added or changed characters
+     are bracketed; a word run together or split is bracketed whole; an error kept as printed is marked [sic].
+       none found.

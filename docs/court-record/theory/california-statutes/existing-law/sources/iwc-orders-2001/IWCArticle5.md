@@ -305,7 +305,7 @@ This order shall apply to all persons employed in the public housekeeping indust
 
   - <span class="lbl">(2)</span>
 
-    Employees in the healthcare industry working in a clinical or medical department, including pharmacists dispensing prescrip tions in any practice setting; or
+    Employees in the healthcare industry working in a clinical or medical department, including pharmacists dispensing [prescriptions] in any practice setting; or
 
   - <span class="lbl">(3)</span>
 

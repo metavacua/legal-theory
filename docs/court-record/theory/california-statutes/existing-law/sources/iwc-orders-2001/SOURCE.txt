@@ -87,3 +87,17 @@ every change. Each file opens with front matter and an "Unofficial text" notice 
        IWCArticle4.md, Section 12: "andpermit" and "totakerest" read "and permit" and "to take rest";
        IWCArticle5.md, Section 12: "dailyat" reads "daily at". The PDFs set a narrow word space (0.06-0.07 em)
        but draw no space character there.
+  5. Corrections of errors the State printed, in brackets (The Bluebook, rule 5.2): added or changed characters
+     are bracketed; a word run together or split is bracketed whole; an error kept as printed is marked [sic].
+       IWCArticle3.md, Section 7:     "beaggregated"            -> "[be aggregated]"
+       IWCArticle4.md, Section 2(U):  "Workweek”" (no opening)  -> "[“]Workweek”"
+       IWCArticle5.md, Section 2:     "prescrip tions"          -> "[prescriptions]"
+       IWCArticle6.md, back matter:   "Cinese Language" (alt)   -> "C[h]inese Language"
+       IWCArticle10.md, Section 3:    "affected ... unit”"      -> "[“]affected employees in the work unit”"
+       IWCArticle13.md, Section 1(A): "re- quired"              -> "[required]"
+       IWCArticle14.md, Section 4:    "seven-day-aweek"         -> "seven-day-a[-]week"
+       IWCArticle14.md, Section 10:   "Meals and Lodging."      -> "[MEALS AND LODGING]." (the other headings' capitals)
+       IWCArticle16.md, form line:    "IWC FORM 1114"           -> "IWC FORM 1114 [sic]" (Order 14's number; the
+                                       series implies 1116, which DIR doesn't state; the front matter keeps the form
+                                       line as printed, since it identifies the source)
+       IWCArticle17.md, form line:    "(Rev. 12-2026)"          -> "(Rev. 12[/]2026)"

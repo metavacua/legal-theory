@@ -337,7 +337,7 @@ This order shall apply to all persons employed in professional, technical, cleri
 
 - <span class="lbl">(U)</span>
 
-  Workweek” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
+  [“]Workweek” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.
 
 ## 3. HOURS AND DAYS OF WORK
 

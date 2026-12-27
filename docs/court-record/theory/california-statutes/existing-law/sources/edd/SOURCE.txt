@@ -108,8 +108,12 @@ every change. Each file opens with front matter and an "Unofficial text" notice 
        de231pc.md (31), de231ph.md (7), de231se.md (8), de231ue.md (8): the "fi" ligature, which these PDFs
        map to "f" alone ("offcer", "benefts", "specifc", "bona fde"); every ligature glyph in the PDF checked.
        de231mw.md: the two "*" note labels, which its tags point at marked content another element also uses.
+       de231sk.md: "specifi ed" and "Qualifi ed", a stray space after the ligature where glyph positions fail.
   4. Running footers ("DE 231L Rev. 35 (1-26) (INTERNET) Page 1 of 4 CU"): EDD tags pieces of them as content,
      fused into headings, list labels and table cells. Every glyph in each sheet's footer band (the strip at the
      foot of every page that holds its "Page n of m") is dropped; each band was checked to hold nothing else. On
      page 3 of DE 231SK, whose glyph positions are unusable, the footer pieces are removed by hand. One footer of
      DE 231L prints "DDE 231L" for "DE 231L".
+  5. Corrections of errors the State printed, in brackets (The Bluebook, rule 5.2): added or changed characters
+     are bracketed; a word run together or split is bracketed whole; an error kept as printed is marked [sic].
+       de231o.md: "accountan." -> "accountan[t]."
