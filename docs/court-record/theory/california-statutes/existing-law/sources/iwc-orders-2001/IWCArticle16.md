@@ -1,3 +1,14 @@
+---
+title: "IWC Order 16-2001 — Certain On-Site Occupations in the Construction, Drilling, Logging and Mining Industries"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle16.pdf
+source-revision: "IWC FORM 1114 (Rev. 12/2026)"
+source-sha256: e45efdb4572ca2f15def0452cf7fb301643a47f62a2bcc1763042face2f30134
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle16.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 OFFICIAL NOTICE
 
 # INDUSTRIAL WELFARE COMMISSION ORDER NO. 16-2001

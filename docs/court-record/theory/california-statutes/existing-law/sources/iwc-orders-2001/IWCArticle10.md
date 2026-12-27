@@ -1,3 +1,14 @@
+---
+title: "IWC Order 10-2001 — Amusement and Recreation Industry"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle10.pdf
+source-revision: ""
+source-sha256: 3f0f8bcb6cd6f3bb0e8add243ddb0045f7292d1734c0442a84d1fe5e380c05b1
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle10.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 OFFICIAL NOTICE
 
 # INDUSTRIAL WELFARE COMMISSION ORDER NO. 10-2001

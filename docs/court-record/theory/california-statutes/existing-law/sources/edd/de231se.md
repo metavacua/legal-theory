@@ -1,3 +1,14 @@
+---
+title: "DE 231SE — Statutory Employees — Unemployment Insurance (UI), Employment Training Tax (ETT), and State Disability Insurance (SDI)"
+status: unofficial
+publisher: "Employment Development Department (official PDF)"
+source: https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231se.pdf
+source-revision: "DE 231SE Rev. 8 (9-17)"
+source-sha256: dcc744580dcb146fa0319c2a906b489031fc347d81a2f6bc1fe08d2d4496b745
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231se.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>E D D Employment Development Department Logo of State of California INFORMATION SHEET</figcaption>

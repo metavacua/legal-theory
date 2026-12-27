@@ -1,3 +1,14 @@
+---
+title: "IWC Order 3-2001 — Canning, Freezing and Preserving Industry"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle3.pdf
+source-revision: "IWC FORM 1103 (Rev. 11/2018)"
+source-sha256: 61e0a7c4087174ea7012cf16575ac2ff38934d4a52418c97956a193b657e4caf
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle3.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>THE GREAT SEAL OF THE STATE OF CALIFORNIA LOGO</figcaption>

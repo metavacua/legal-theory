@@ -1,3 +1,14 @@
+---
+title: "IWC Order 12-2001 — Motion Picture Industry"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle12.pdf
+source-revision: ""
+source-sha256: b7a3e325d96221419eacc2ccad55bc474c918290f49c3da11f9b22220c5a7406
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle12.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>P8#yIS1</figcaption>

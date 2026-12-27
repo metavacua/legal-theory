@@ -1,3 +1,14 @@
+---
+title: "IWC Order 8-2001 — Industries Handling Products After Harvest"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle8.pdf
+source-revision: "IWC FORM 1108 (Rev. 11/2018)"
+source-sha256: 7374d38340e0ba602b9b29ec0d99982fe8c541ca2a72fe237aa2951399af72ba
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle8.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>LOGO of THE GREAT SEAL OF THE STATE OF CALIFORNIA</figcaption>

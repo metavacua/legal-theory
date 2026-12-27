@@ -1,3 +1,14 @@
+---
+title: "DE 231EE — Exempt Employment"
+status: unofficial
+publisher: "Employment Development Department (official PDF)"
+source: https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ee.pdf
+source-revision: "DE 231EE Rev. 9 (9-19)"
+source-sha256: f7e104218bca76bbba0a7d26dbbe5e175ca9dde6ac7e118ede5f6139e32fb758
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ee.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>E D D Employment Development Department Logo State of California INFORMATION SHEET</figcaption>

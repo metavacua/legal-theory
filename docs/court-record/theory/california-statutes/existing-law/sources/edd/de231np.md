@@ -1,3 +1,14 @@
+---
+title: "DE 231NP — Nonprofit and/or Public Entities"
+status: unofficial
+publisher: "Employment Development Department (official PDF)"
+source: https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231np.pdf
+source-revision: "DE 231NP Rev. 5 (9-19)"
+source-sha256: b779fa2adb098503a88f5df67ca94c6de6ea4f175f0ccbd0b666011db45d99bf
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231np.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>E D D Employment Development Department - State of California. INFORMATION SHEET.</figcaption>

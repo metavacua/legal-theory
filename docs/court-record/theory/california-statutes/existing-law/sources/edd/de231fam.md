@@ -1,3 +1,14 @@
+---
+title: "DE 231FAM — Family Employment"
+status: unofficial
+publisher: "Employment Development Department (official PDF)"
+source: https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231fam.pdf
+source-revision: "DE 231FAM Rev. 6 (4-16)"
+source-sha256: a72714f3b8536438eae6829a72601b3dfe71d59766fd805f452d1deef9627016
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231fam.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>E D D Employment Development Department Logo State of California INFORMATION SHEET</figcaption>

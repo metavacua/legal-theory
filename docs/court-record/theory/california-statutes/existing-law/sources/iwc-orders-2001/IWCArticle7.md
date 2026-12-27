@@ -1,3 +1,14 @@
+---
+title: "IWC Order 7-2001 — Mercantile Industry"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle7.pdf
+source-revision: ""
+source-sha256: c5ba096eacaedf2cd79bd00d6be9b22ea96ce720e2bb292fb785d9659f43cb2f
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle7.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>THE GREAT SEAL OF THE STATE OF CALIFORNIA Logo</figcaption>

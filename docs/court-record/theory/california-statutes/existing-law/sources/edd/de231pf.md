@@ -1,3 +1,14 @@
+---
+title: "DE 231PF — Contracts for Professional Services — ABC Test Exception"
+status: unofficial
+publisher: "Employment Development Department (official PDF)"
+source: https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231pf.pdf
+source-revision: "DE 231PF (2-22)"
+source-sha256: 0ea5cd37036f02643594442531fa799a0d34eaa9c716810c2cc970e2524d3f39
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231pf.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>EDD Employment Development Department State of California logo</figcaption>

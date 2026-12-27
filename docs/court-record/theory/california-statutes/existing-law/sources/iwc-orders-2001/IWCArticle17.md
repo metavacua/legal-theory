@@ -1,3 +1,14 @@
+---
+title: "IWC Order 17-2001 — Miscellaneous Employees"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle17.pdf
+source-revision: ""
+source-sha256: 0249042a710cd7ee9f22f91defcef9cab1429e8501fdd2d6e620ba6a535f6cac
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle17.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 OFFICIAL NOTICE
 
 # INDUSTRIAL WELFARE COMMISSION ORDER NO. 17-2001

@@ -1,3 +1,14 @@
+---
+title: "IWC Order 13-2001 — Industries Preparing Agricultural Products for Market, on the Farm"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle13.pdf
+source-revision: ""
+source-sha256: 71dede055ab4dada1c3dea5d1ea2b1ee71fdc78d27ae67d54d60172496ee9349
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle13.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 OFFICIAL NOTICE
 
 # INDUSTRIAL WELFARE COMMISSION ORDER NO. 13-2001

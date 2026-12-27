@@ -1,3 +1,14 @@
+---
+title: "DE 231PH — Personal Income Tax Wages Reported on the Quarterly Report of Wages and Withholdings for Employers of Household Workers (DE 3BHW)"
+status: unofficial
+publisher: "Employment Development Department (official PDF)"
+source: https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ph.pdf
+source-revision: "DE 231PH Rev. 4 (9-19)"
+source-sha256: 99614815cd38c791b4fb9b1579bbb32b5272de704620510f876578250a8683e9
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ph.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>E D D Employment Development Department Logo of State of California INFORMATION SHEET</figcaption>

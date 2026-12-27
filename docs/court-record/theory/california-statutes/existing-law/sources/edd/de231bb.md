@@ -1,3 +1,14 @@
+---
+title: "DE 231BB — Business-to-Business Contracting ABC Test Exception"
+status: unofficial
+publisher: "Employment Development Department (official PDF)"
+source: https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231bb.pdf
+source-revision: "DE 231BB (6-26)"
+source-sha256: f0f6bcf1f7b5b2cede9e35ecf8e509ea4b14cdaf594f9b8c13644404719efa95
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231bb.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>EDD Employment Development Department - State of California Logo</figcaption>

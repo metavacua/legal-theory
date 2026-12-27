@@ -1,3 +1,14 @@
+---
+title: "DE 231TP — Types of Payments"
+status: unofficial
+publisher: "Employment Development Department (official PDF)"
+source: https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231tp.pdf
+source-revision: "DE 231TP Rev. 2 (11-26)"
+source-sha256: c62a1af42bb2e6aa300fa8f00885913813079d80ebbee45a2e3e4d195fd9320e
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231tp.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>EDD Employment Development Department - State of California Logo</figcaption>

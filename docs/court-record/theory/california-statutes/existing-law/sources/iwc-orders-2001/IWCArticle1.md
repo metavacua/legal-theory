@@ -1,3 +1,14 @@
+---
+title: "IWC Order 1-2001 — Manufacturing Industry"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle1.pdf
+source-revision: "IWC FORM 1101 (Rev. 11/2018)"
+source-sha256: b455a0ed78c077c209bbd26ce3f55d69095feaff325b000a1b6a247136574e43
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle1.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>THE GREAT SEAL OF THE STATE OF CALIFORNIA Logo</figcaption>

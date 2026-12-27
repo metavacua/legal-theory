@@ -1,3 +1,14 @@
+---
+title: "DE 231SK — Stock Options"
+status: unofficial
+publisher: "Employment Development Department (official PDF)"
+source: https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231sk.pdf
+source-revision: "DE 231SK Rev. 5 (10-12)"
+source-sha256: 89ad49cff1440fcf5c7dfadbe13bbe34eb499639ea998e0d8aebc2747fea4ddb
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231sk.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>E D D Employment Development Department - State of California. INFORMATION SHEET.</figcaption>

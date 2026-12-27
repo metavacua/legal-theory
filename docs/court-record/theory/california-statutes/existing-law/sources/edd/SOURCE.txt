@@ -67,7 +67,7 @@ de231tp.md: running footer tagged as content (removed); line-end hyphen kept by 
 de231ue.md: line-end hyphen kept by dictionary: day-to.
 de231y.md: running footer tagged as content (removed).
 
-SHA-256 of the converted files:
+SHA-256 of the converted files as first committed, before revision:
 a4f85e8d3aa753c4dde565da96e14bba53b5668a24a6059a3c0b93c25d9ffa1d  de38.md
 31188fbd9ce232db0582cd80a52f7085d896170cc825aeec69dbc9d59bb5ca33  de231.md
 8f1b6d2786b1b09aaba650dc4cf49cd5527a490deaa4dba3ed25d3e5fc143a04  de231a.md

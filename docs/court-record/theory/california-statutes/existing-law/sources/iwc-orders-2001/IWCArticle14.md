@@ -1,3 +1,14 @@
+---
+title: "IWC Order 14-2001 — Agricultural Occupations"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle14.pdf
+source-revision: "IWC FORM 1114 (Rev. 12/2026)"
+source-sha256: c80a949843c54ba57eb54ffa86701c920643a6e9a594f19461fa50a5d643ad80
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle14.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 IWC FORM 1114 (Rev. 12/2026) OSP 06 98772
 
 <figure>

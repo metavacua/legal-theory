@@ -1,3 +1,14 @@
+---
+title: "IWC Order 15-2001 — Household Occupations"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle15.pdf
+source-revision: "IWC FORM 1115 (Rev. 12/2026)"
+source-sha256: bce7d34f5bbfe3d7c5faa239053350e8ec8eb763988610a9ef7a9d22ecefc907
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle15.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 OFFICIAL NOTICE
 
 # INDUSTRIAL WELFARE COMMISSION ORDER NO. 15-2001

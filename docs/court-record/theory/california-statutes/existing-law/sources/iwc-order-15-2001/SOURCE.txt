@@ -10,4 +10,4 @@ Acrobat PDFMaker 26 for Word): text by marked content (pdfminer.six 20260107), s
 and back matter (notice, effective line, form number, enforcement contacts, office directory). Page numbers are
 tagged as artifacts and omitted. Known defect in the source's tags: the 10(C) meals-and-lodging table is tagged
 after 10(D) and 10(E), so it appears there; the order as printed places it in 10(C).
-1338095673ed19cefdcb326952c28efcf699430dccb48f6460d174606231457c  IWCArticle15.md
+1338095673ed19cefdcb326952c28efcf699430dccb48f6460d174606231457c  IWCArticle15.md (as first committed, before revision)

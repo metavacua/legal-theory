@@ -1,3 +1,14 @@
+---
+title: "DE 231EB — Taxability of Employee Benefits"
+status: unofficial
+publisher: "Employment Development Department (official PDF)"
+source: https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231eb.pdf
+source-revision: "DE 231EB Rev. 12 (6-17)"
+source-sha256: dacbda0ff371054871fbb22e687e36e66f49f5b80b44a9e3901c762a90150b7b
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231eb.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>EDD Employment Development Department State of California Logo. Information Sheet.</figcaption>

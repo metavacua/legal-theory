@@ -1,3 +1,14 @@
+---
+title: "DE 231UE — Unity of Enterprise"
+status: unofficial
+publisher: "Employment Development Department (official PDF)"
+source: https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ue.pdf
+source-revision: "DE 231UE Rev. 3 (12-17)"
+source-sha256: 0b5c8202bf17d641bad001792b86af585ecd3a2f0a934e0483715d4946857bf0
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ue.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 <figure>
 
 <figcaption>E D D Employment Development Department Logo of State of California INFORMATION SHEET</figcaption>

@@ -1,3 +1,14 @@
+---
+title: "IWC Order 11-2001 — Broadcasting Industry"
+status: unofficial
+publisher: "Department of Industrial Relations (official PDF)"
+source: https://www.dir.ca.gov/IWC/IWCArticle11.pdf
+source-revision: ""
+source-sha256: 4661adf0b7049114a42d771204f89722cbc162296fac8db995ca63e75b056569
+---
+
+> **Unofficial text.** Converted from the official PDF and revised for consistency; not an official publication of the State of California. The official text is at <https://www.dir.ca.gov/IWC/IWCArticle11.pdf>. Revisions are recorded in [`SOURCE.txt`](SOURCE.txt) and in this file's history.
+
 OFFICIAL NOTICE
 
 # INDUSTRIAL WELFARE COMMISSION ORDER NO. 11-2001
