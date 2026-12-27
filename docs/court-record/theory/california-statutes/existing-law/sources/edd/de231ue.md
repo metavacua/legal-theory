@@ -26,7 +26,7 @@ There are two types of UE, “Vertical” and “Horizontal.” Sections 135.1 a
 
 ### What Is a Vertical Unity of Enterprise?
 
-Section 135.1 of the CUIC defnes a “Vertical” UE and states that, “A new employing unit shall not be created when there is an acquisition or change in the form or organization of an existing business enterprise, or severable portion thereof, and there is a continuity of control of the business enterprise.” A continuity of control would exist if one or more persons or entities controlling a business enterprise remain in control of the business enterprise after a change in the form or organization of an existing entity.
+Section 135.1 of the CUIC defines a “Vertical” UE and states that, “A new employing unit shall not be created when there is an acquisition or change in the form or organization of an existing business enterprise, or severable portion thereof, and there is a continuity of control of the business enterprise.” A continuity of control would exist if one or more persons or entities controlling a business enterprise remain in control of the business enterprise after a change in the form or organization of an existing entity.
 
 If there is a change in entity or ownership with a continuity of control, the employing unit shall continue as one entity for California payroll reporting purposes.
 
@@ -39,7 +39,7 @@ Note: The sale of corporate stock does not change the corporate entity so there 
 
 ### What Is a Horizontal Unity of Enterprise?
 
-Section 135.2 of the CUIC defnes a “Horizontal” UE and states, “If two or more business enterprises are united by factors of control, operation, and use, the director may determine that the business enterprises are one employing unit.”
+Section 135.2 of the CUIC defines a “Horizontal” UE and states, “If two or more business enterprises are united by factors of control, operation, and use, the director may determine that the business enterprises are one employing unit.”
 
 When several entities comprise one employing unit per Section 135.2 of the CUIC, the unit retains a single reserve account for UI purposes.
 
@@ -63,7 +63,7 @@ Evidence of “control of a business enterprise” includes, but is not limited 
 
   An agreement where the form of ownership, stated arrangements, or contract provide for or allow operation of the business enterprise.
 
-Unity of operation is evidenced by central fnancing, accounting, and management of each business entity which includes, but is not limited to, common management, personnel policies, operating procedures, pricing, collections, and fnancing.
+Unity of operation is evidenced by central financing, accounting, and management of each business entity which includes, but is not limited to, common management, personnel policies, operating procedures, pricing, collections, and financing.
 
 Unity of use exists when two or more business enterprises share a general system of operation and the enterprises are organized for common purposes, and each is coordinated with, or is a part of, the entire operation.
 
@@ -77,7 +77,7 @@ Two or more business enterprises are united when they share a general system of 
 
 When a corporation is a wholly-owned subsidiary of another corporation, it is necessary to look at the day-to-day operations of the businesses to determine if there is unity of operation, control, and use between the subsidiary and the parent corporation. If so, the two corporations would be only one employing unit for California payroll tax purposes. If not, the corporations will be considered separate business enterprises for payroll reporting purposes.
 
-Corporations that have virtually the same board of directors and offcers (even if the offcers have different titles for each different corporation) will normally be considered one employing unit if there is also a unity of operation and use.
+Corporations that have virtually the same board of directors and officers (even if the officers have different titles for each different corporation) will normally be considered one employing unit if there is also a unity of operation and use.
 
 If an employing unit, which is determined to be a horizontal unity of enterprise, elects to consolidate several related entities under a single employer payroll tax account number or elects to register for additional account numbers, the election will be processed and will normally be effective for prospective periods.
 
@@ -91,7 +91,7 @@ Refer to Information Sheet: California System of Experience Rating, [DE 231Z](ht
 
 Please note that UE is applicable to California employers per the CUIC and that federal law may differ.
 
-For further assistance, please contact the Taxpayer Assistance Center at 1-888-745-3886 or visit the nearest Employment Tax Offce listed in the California Employer’s Guide, [DE 44](http://edd.ca.gov/pdf_pub_ctr/de44.pdf), and on the EDD website at [www.edd.ca.gov/Offce Locator/](http://www.edd.ca.gov/Office_Locator/). Additional information is also available through the EDD’s no-fee payroll tax seminars and online courses. View the in-person and online course offerings on the EDD website at [www.edd.ca.gov/Payroll_Tax_Seminars/](www.edd.ca.gov/Payroll_Tax_Seminars/).
+For further assistance, please contact the Taxpayer Assistance Center at 1-888-745-3886 or visit the nearest Employment Tax Office listed in the California Employer’s Guide, [DE 44](http://edd.ca.gov/pdf_pub_ctr/de44.pdf), and on the EDD website at [www.edd.ca.gov/Office Locator/](http://www.edd.ca.gov/Office_Locator/). Additional information is also available through the EDD’s no-fee payroll tax seminars and online courses. View the in-person and online course offerings on the EDD website at [www.edd.ca.gov/Payroll_Tax_Seminars/](www.edd.ca.gov/Payroll_Tax_Seminars/).
 
 The EDD is an equal opportunity employer/program. Auxiliary aids and services are available upon request to individuals with disabilities. Requests for services, aids, and/or alternate formats need to be made by calling 1-888-745-3886 (voice) or TTY 1-800-547-9565.
 

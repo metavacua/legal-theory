@@ -18,7 +18,7 @@ source-sha256: dbdb55e7e66e4beae7618cf23e11091f85b0ee32281673ad740bdbb95b4d3e91
 
 ## PAYMENTS TO CORPORATE OFFICERS
 
-The purpose of this information sheet is to clarify whether payments made by a corporation to a corporate offcer who is an employee under sections 621(a) and 13004 of the [California Unemployment Insurance Code (CUIC)](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml) should be classifed as a loan or as wages.
+The purpose of this information sheet is to clarify whether payments made by a corporation to a corporate officer who is an employee under sections 621(a) and 13004 of the [California Unemployment Insurance Code (CUIC)](http://leginfo.legislature.ca.gov/faces/codes.xhtml) (leginfo.legislature.ca.gov/faces/codes.xhtml) should be classified as a loan or as wages.
 
 ### WHAT ARE WAGES?
 
@@ -26,15 +26,15 @@ Wages are payments made to an employee for his or her personal services, includi
 
 ### FACTORS INDICATING LOANS OR WAGES
 
-Section 926-6 of Title 22, [California Code of Regulations](https://govt.westlaw.com/calregs/Browse/Home/California/CaliforniaCodeofRegulations?contextData=%28sc.Default%29&transitionType=Default) (govt.westlaw.com/calregs/), defnes a “loan” as a payment made by an employer to an employee in consideration of an oral or a written agreement between the parties for repayment in full, irrespective of earnings in the employ of the employer. Wages does not include a loan made by an employer to an employee, but earnings for services in employment applied to reduce the debt under the loan are “wages” at the time they are actually or constructively paid.
+Section 926-6 of Title 22, [California Code of Regulations](https://govt.westlaw.com/calregs/Browse/Home/California/CaliforniaCodeofRegulations?contextData=%28sc.Default%29&transitionType=Default) (govt.westlaw.com/calregs/), defines a “loan” as a payment made by an employer to an employee in consideration of an oral or a written agreement between the parties for repayment in full, irrespective of earnings in the employ of the employer. Wages does not include a loan made by an employer to an employee, but earnings for services in employment applied to reduce the debt under the loan are “wages” at the time they are actually or constructively paid.
 
-The following factors, when available, are used by the Employment Development Department (EDD) to determine if a specifed payment made to a corporate offcer constitutes a loan or wages. These factors were established in tax decisions issued by the [California Unemployment Insurance Appeals Board (CUIAB)](https://www.cuiab.ca.gov/) (www.cuiab.ca.gov/).
+The following factors, when available, are used by the Employment Development Department (EDD) to determine if a specified payment made to a corporate officer constitutes a loan or wages. These factors were established in tax decisions issued by the [California Unemployment Insurance Appeals Board (CUIAB)](https://www.cuiab.ca.gov/) (www.cuiab.ca.gov/).
 
 #### Loans
 
 - <span class="lbl">1.</span>
 
-  A pre-incorporation agreement exists calling for assumption of the liability owed to a corporate offcer by the predecessor corporation to be paid by the successor corporation.
+  A pre-incorporation agreement exists calling for assumption of the liability owed to a corporate officer by the predecessor corporation to be paid by the successor corporation.
 
 - <span class="lbl">2.</span>
 
@@ -46,7 +46,7 @@ The following factors, when available, are used by the Employment Development De
 
 - <span class="lbl">4.</span>
 
-  There exists a corporate resolution stating that the loan was bona fde.
+  There exists a corporate resolution stating that the loan was bona fide.
 
 - <span class="lbl">5.</span>
 
@@ -64,7 +64,7 @@ The following factors, when available, are used by the Employment Development De
 
 - <span class="lbl">1.</span>
 
-  It is not possible by examining accounting or payment records to determine whether the payments received by the corporate offcer are acknowledged wages or a loan.
+  It is not possible by examining accounting or payment records to determine whether the payments received by the corporate officer are acknowledged wages or a loan.
 
 - <span class="lbl">2.</span>
 
@@ -72,7 +72,7 @@ The following factors, when available, are used by the Employment Development De
 
 - <span class="lbl">3.</span>
 
-  There is no record of any meeting by offcers or directors of the corporation authorizing payment to be for the loan.
+  There is no record of any meeting by officers or directors of the corporation authorizing payment to be for the loan.
 
 - <span class="lbl">4.</span>
 
@@ -80,31 +80,31 @@ The following factors, when available, are used by the Employment Development De
 
 - <span class="lbl">5.</span>
 
-  The payments made to a corporate offcer in order to allow him or her to meet living expenses will be considered wages where evidence is insuffcient to establish that such payments are a bona fde loan.
+  The payments made to a corporate officer in order to allow him or her to meet living expenses will be considered wages where evidence is insufficient to establish that such payments are a bona fide loan.
 
 - <span class="lbl">6.</span>
 
   The loan agreement had a low interest rate, only payable on demand, and was unsecured.
 
-In considering each of these available factors, a determination of whether payments are a loan or wages will depend upon a grouping of factors that are signifcant in relation to the service being performed by the corporate offcer. There is no single controlling factor.
+In considering each of these available factors, a determination of whether payments are a loan or wages will depend upon a grouping of factors that are significant in relation to the service being performed by the corporate officer. There is no single controlling factor.
 
 #### Examples
 
-Tax decisions by the CUIAB provide some guidance as to whether payments to corporate offcers constitute loans or wages.
+Tax decisions by the CUIAB provide some guidance as to whether payments to corporate officers constitute loans or wages.
 
 - <span class="lbl">1.</span>
 
-  A corporate offcer loaned money to the corporation. The corporate offcer raised the money through personal loans from banks. The pre-incorporation agreement called for the corporation to assume the liability owed the corporate offcer. The corporation’s board of directors passed a resolution affrming all liabilities. The corporation was repaying the corporate offcer. These payments were held to be repayment of a loan.
+  A corporate officer loaned money to the corporation. The corporate officer raised the money through personal loans from banks. The pre-incorporation agreement called for the corporation to assume the liability owed the corporate officer. The corporation’s board of directors passed a resolution affirming all liabilities. The corporation was repaying the corporate officer. These payments were held to be repayment of a loan.
 
 - <span class="lbl">2.</span>
 
-  The recipient of the loan was a corporate offcer. The loan was given to the corporate offcer for his convenience when his salary was being garnished. The loan agreement was drafted by the corporate offcer and contained terms entirely favorable to him; it was an open-ended agreement providing a favorable rate of interest and payable only on demand. It was unsecured. The corporation has made no demand for payment, and the payment was listed as compensation in the corporate accounting system. The money received by the corporate offcer was held to be wages.
+  The recipient of the loan was a corporate officer. The loan was given to the corporate officer for his convenience when his salary was being garnished. The loan agreement was drafted by the corporate officer and contained terms entirely favorable to him; it was an open-ended agreement providing a favorable rate of interest and payable only on demand. It was unsecured. The corporation has made no demand for payment, and the payment was listed as compensation in the corporate accounting system. The money received by the corporate officer was held to be wages.
 
-By no means do the above-mentioned cases encompass the entire set of factors used by the CUIAB in establishing the classifcation of payments made to corporate offcers. They are presented here as examples only. The EDD and the CUIAB will determine status of payments on a case-by-case basis by applying the CUIC to the specifc facts.
+By no means do the above-mentioned cases encompass the entire set of factors used by the CUIAB in establishing the classification of payments made to corporate officers. They are presented here as examples only. The EDD and the CUIAB will determine status of payments on a case-by-case basis by applying the CUIC to the specific facts.
 
 ### REPORTING REQUIREMENTS
 
-If payments received by corporate offcers are wages, they are taxable for Unemployment Insurance, Employment Training Tax, State Disability Insurance,\* <span class="small">\*Includes Paid Family Leave.</span> and California Personal Income Tax (PIT) purposes. The PIT should be withheld based on the federal [Employee’s Withholding Allowance Certifcate (Form W-4)](https://www.irs.gov/) (www.irs.gov/) or the EDD’s [Employee’s Withholding Allowance Certifcate (DE 4) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de4.pdf) (edd.ca.gov/pdf_pub_ctr/de4.pdf) completed by the corporate offcer.
+If payments received by corporate officers are wages, they are taxable for Unemployment Insurance, Employment Training Tax, State Disability Insurance,\* <span class="small">\*Includes Paid Family Leave.</span> and California Personal Income Tax (PIT) purposes. The PIT should be withheld based on the federal [Employee’s Withholding Allowance Certificate (Form W-4)](https://www.irs.gov/) (www.irs.gov/) or the EDD’s [Employee’s Withholding Allowance Certificate (DE 4) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de4.pdf) (edd.ca.gov/pdf_pub_ctr/de4.pdf) completed by the corporate officer.
 
 ### ADDITIONAL INFORMATION
 

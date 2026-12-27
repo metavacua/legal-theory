@@ -20,9 +20,9 @@ source-sha256: dcc744580dcb146fa0319c2a906b489031fc347d81a2f6bc1fe08d2d4496b745
 
 ### UNEMPLOYMENT INSURANCE (UI), EMPLOYMENT TRAINING TAX (ETT), AND STATE DISABILITY INSURANCE\* <span class="small">\*Includes Paid Family Leave (PFL).</span> (SDI)
 
-A statutory employee is defned as an employee by law under a specifc statute. Generally, most individuals are determined to be employees under common law (see Information Sheet: Employment, [DE 231](http://www.edd.ca.gov/pdf_pub_ctr/de231.pdf)). However, certain groups of workers have been specifcally covered by the law for UI, ETT, and SDI purposes. These groups are considered statutory employees.
+A statutory employee is defined as an employee by law under a specific statute. Generally, most individuals are determined to be employees under common law (see Information Sheet: Employment, [DE 231](http://www.edd.ca.gov/pdf_pub_ctr/de231.pdf)). However, certain groups of workers have been specifically covered by the law for UI, ETT, and SDI purposes. These groups are considered statutory employees.
 
-#### Corporate Offcers as Statutory Employees
+#### Corporate Officers as Statutory Employees
 
 Under Section 621(a) of the California Unemployment Insurance Code [(CUIC),](http://leginfo.legislature.ca.gov/faces/codes.xhtml) a statutory employee includes any officer of a corporation.
 
@@ -34,7 +34,7 @@ Statutory employees include workers performing services for an individual or ent
 
 - An agent-driver or commission-driver engaged in distributing meat products, vegetable products, fruit products, bakery products, beverages (other than milk), or laundry or dry-cleaning services for his/her principal. Refer to Section 621(c)(1)(A) of the CUIC.
 - A traveling or city salesperson, other than an agent-driver or commission-driver, engaged upon a full time basis in the solicitation on behalf of, and transmission to their principal (except for sideline sales activities on behalf of some other person), of orders from wholesalers, retailers, contractors, or operators of hotels, restaurants, or other similar establishments for merchandise for resale or supplies for use in their own business operations. Refer to Section 621(c)(1)(B) of the CUIC.
-- A home worker performing work, according to specifcations furnished by the person for whom the services are performed, on materials or goods furnished by that person which are required to be returned to that person or a person designated by him/ her. Refer to Section 621(c)(1)(C) of the CUIC.
+- A home worker performing work, according to specifications furnished by the person for whom the services are performed, on materials or goods furnished by that person which are required to be returned to that person or a person designated by him/ her. Refer to Section 621(c)(1)(C) of the CUIC.
 
 Services provided by these groups are covered if:
 
@@ -50,10 +50,10 @@ Refer to Information Sheet: Salespersons, [DE 231N,](http://www.edd.ca.gov/pdf_p
 
 An artist or author is a statutory employee in the motion picture, radio, or television industry if:
 
-- The individual’s work is done under a collective bargaining agreement in which he/she is defned as an employee, and
+- The individual’s work is done under a collective bargaining agreement in which he/she is defined as an employee, and
 - The employer has the right to control and direct the services to be performed.
 
-The author of a commissioned or specifcally ordered work is a statutory employee of the person commissioning the work if:
+The author of a commissioned or specifically ordered work is a statutory employee of the person commissioning the work if:
 
 - The parties expressly agree in a written instrument signed by them that the work shall be considered a work made for hire, and
 - The ordering or commissioning party obtains ownership of all the rights comprised in the copyright in the work.
@@ -78,7 +78,7 @@ Refer to Information Sheet: Construction Industry, [DE 231G](http://www.edd.ca.g
 
   For PIT purposes, Sections 13004, 13004.5, and 13009 of the CUIC requires withholding for wages paid to statutory employees:
 
-  - As corporate offcers,
+  - As corporate officers,
   - As member(s) of an LLC that is treated as a corporation for federal income tax purposes, and
   - In the construction industry.
 

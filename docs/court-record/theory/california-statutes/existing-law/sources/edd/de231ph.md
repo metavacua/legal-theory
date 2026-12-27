@@ -20,7 +20,7 @@ source-sha256: 99614815cd38c791b4fb9b1579bbb32b5272de704620510f876578250a8683e9
 
 The purpose of this information sheet is to explain the requirement to report California “Personal Income Tax (PIT) wages” in Item F on the Quarterly Report of Wages and Withholdings for Employers of Household Workers (DE 3BHW). Submit the DE 3BHW online using [e-Services for Business](https://edd.ca.gov/Payroll_Taxes/e-Services_for_Business.htm) (edd.ca.gov/Payroll_Taxes/e-Services_for\_ Business.htm). You can visit e-Services for Business to enroll, view tutorials and other resources, or for additional information.
 
-It may be helpful to keep in mind the purpose for the wage items required on the DE 3BHW. The “Total Subject Wages” in Item E are wages subject to Unemployment Insurance (UI), Employment Training Tax (ETT), and/ or State Disability Insurance\* <span class="small">\*Includes Paid Family Leave (PFL)</span> (SDI). The total subject wages are used to determine UI and SDI benefts. The PIT wages in Item F are used by the [Franchise Tax Board (FTB)](https://www.ftb.ca.gov/) (ftb.ca.gov) to determine the individual’s income, and should agree with the amounts in Box 17 on the federal [Wage and Tax Statement (Form W-2)](https://www.irs.gov/) (irs.gov). The “PIT Withheld” in Item I represents the amount of PIT withheld from the individual’s wages. The FTB will utilize the PIT wages and PIT withheld information to verify an individual’s wages and withholding, since the employer is no longer required to furnish a copy of the employee’s federal Form W-2 to the Employment Development Department (EDD).
+It may be helpful to keep in mind the purpose for the wage items required on the DE 3BHW. The “Total Subject Wages” in Item E are wages subject to Unemployment Insurance (UI), Employment Training Tax (ETT), and/ or State Disability Insurance\* <span class="small">\*Includes Paid Family Leave (PFL)</span> (SDI). The total subject wages are used to determine UI and SDI benefits. The PIT wages in Item F are used by the [Franchise Tax Board (FTB)](https://www.ftb.ca.gov/) (ftb.ca.gov) to determine the individual’s income, and should agree with the amounts in Box 17 on the federal [Wage and Tax Statement (Form W-2)](https://www.irs.gov/) (irs.gov). The “PIT Withheld” in Item I represents the amount of PIT withheld from the individual’s wages. The FTB will utilize the PIT wages and PIT withheld information to verify an individual’s wages and withholding, since the employer is no longer required to furnish a copy of the employee’s federal Form W-2 to the Employment Development Department (EDD).
 
 ### WHAT ARE PIT WAGES?
 
@@ -40,13 +40,13 @@ For information on reporting other types of employment and wage payments, please
 
 “Wages” are payments made to an employee for personal services and may be paid by cash, check, or the reasonable cash value of remuneration paid to an employee in any medium other than cash (e.g., lodging and meals). Wages in any form other than cash are measured by the fair market value of the goods given as compensation for the employee’s services.
 
-The defnition of wages includes hourly wages, salaries, commissions, bonuses, fees, piece rates, incentive payments, and certain fringe benefts. Cash tips are also considered wages under certain conditions even if tips are paid by the customer and not the employer. For reporting purposes, wages are taxable when paid, made available to the employee, or at the time the employee receives payment other than cash.
+The definition of wages includes hourly wages, salaries, commissions, bonuses, fees, piece rates, incentive payments, and certain fringe benefits. Cash tips are also considered wages under certain conditions even if tips are paid by the customer and not the employer. For reporting purposes, wages are taxable when paid, made available to the employee, or at the time the employee receives payment other than cash.
 
 For a further explanation of “Wages,” “Total Subject Wages,” and wages subject to California PIT withholding, please refer to the [Information Sheet: Wages (DE 231A) (PDF)](https://edd.ca.gov/pdf_pub_ctr/de231a.pdf) (edd.ca.gov/pdf_pub_ctr/de231a.pdf) and the [California Employer’s Guide (DE 44) (PDF, 2.4 MB)](https://edd.ca.gov/pdf_pub_ctr/de44.pdf) (edd.ca.gov/pdf_pub_ctr/de44.pdf) “Types of Payments” section.
 
 ### REFERENCES
 
-For a more extensive defnition of PIT wages, the following are recommended:
+For a more extensive definition of PIT wages, the following are recommended:
 
 - <span class="lbl">1.</span>
 
@@ -54,7 +54,7 @@ For a more extensive defnition of PIT wages, the following are recommended:
 
 - <span class="lbl">2.</span>
 
-  If more information is required regarding the defnition of wages by the federal income tax law [(Internal Revenue Code](https://www.law.cornell.edu/uscode/text) \[law.cornell.edu/uscode/ text\]), please review the following publications:
+  If more information is required regarding the definition of wages by the federal income tax law [(Internal Revenue Code](https://www.law.cornell.edu/uscode/text) \[law.cornell.edu/uscode/ text\]), please review the following publications:
 
   - [1040 Instructions](https://www.irs.gov/) (irs.gov), for Line 1 – Wages, Salaries, Tips, etc.
   - The [IRS Publication 17](https://www.irs.gov/) (irs.gov), Your Federal Income Tax for Individuals, Part 2, Chapter 5 “Wages, Salaries, and Other Earnings,” and Chapter 6 “Tip Income.”
@@ -65,7 +65,7 @@ For federal assistance, contact the IRS toll-free at 1-800-829-1040 or visit the
 
 ### ADDITIONAL INFORMATION
 
-For further assistance, please contact the Taxpayer Assistance Center at 1-888-745-3886 or visit the nearest [Employment Tax Offce](https://www.edd.ca.gov/Office_Locator/) (edd.ca.gov/Offce_Locator) listed in the [California Employer’s Guide (DE 44) (PDF, 2.4 MB)](https://edd.ca.gov/pdf_pub_ctr/de44.pdf) (edd.ca.gov/pdf_pub_ctr/de44.pdf) or visit the [EDD](https://edd.ca.gov/) (edd.ca.gov).
+For further assistance, please contact the Taxpayer Assistance Center at 1-888-745-3886 or visit the nearest [Employment Tax Office](https://www.edd.ca.gov/Office_Locator/) (edd.ca.gov/Office_Locator) listed in the [California Employer’s Guide (DE 44) (PDF, 2.4 MB)](https://edd.ca.gov/pdf_pub_ctr/de44.pdf) (edd.ca.gov/pdf_pub_ctr/de44.pdf) or visit the [EDD](https://edd.ca.gov/) (edd.ca.gov).
 
 The EDD is an equal opportunity employer/program. Auxiliary aids and services are available upon request to individuals with disabilities. Requests for services, aids, and /or alternate formats need to be made by calling 1-888-745-3886 (voice) or TTY 1-800-547-9565.
 

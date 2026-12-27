@@ -72,3 +72,15 @@ c3fa73ccf7674d782123930d3881136d45a6d61715664238862445510ffb89e3  IWCArticle12.m
 eedd0610721e396985f5c7cad104153f88a3ea2b2d4618ab8f141bf3a508753a  IWCArticle14.md
 4b03e06cd31fea079e60999bdac0bedc90022c8e07b4ef8eae7f659002978200  IWCArticle16.md
 479a03000a486a3f50983190747b436d84abfe878455d6916c7905feed902104  IWCArticle17.md
+
+Revisions (unofficial). Each .md is the conversion above, revised in separate commits; the file history shows
+every change. Each file opens with front matter and an "Unofficial text" notice linking the official PDF.
+  1. Headings: one level-1 heading (the front-matter title); the State's headings from level 2.
+     The numbered sections are level 2 and nothing else is a heading.
+  2. Typography, in running text only: curly quotation marks and apostrophes; a hyphen used as a dash between
+     words becomes a spaced en dash; "Rev." is followed by a space. Number ranges are left as printed.
+  3. Text-layer restorations, where the printed page reads correctly but its text layer does not; made without
+     brackets:
+       IWCArticle4.md, Section 12: "andpermit" and "totakerest" read "and permit" and "to take rest";
+       IWCArticle5.md, Section 12: "dailyat" reads "daily at". The PDFs set a narrow word space (0.06-0.07 em)
+       but draw no space character there.

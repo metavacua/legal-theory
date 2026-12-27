@@ -11,3 +11,12 @@ and back matter (notice, effective line, form number, enforcement contacts, offi
 tagged as artifacts and omitted. Known defect in the source's tags: the 10(C) meals-and-lodging table is tagged
 after 10(D) and 10(E), so it appears there; the order as printed places it in 10(C).
 1338095673ed19cefdcb326952c28efcf699430dccb48f6460d174606231457c  IWCArticle15.md (as first committed, before revision)
+
+Revisions (unofficial). Each .md is the conversion above, revised in separate commits; the file history shows
+every change. Each file opens with front matter and an "Unofficial text" notice linking the official PDF.
+  1. Headings: one level-1 heading (the front-matter title); the State's headings from level 2.
+     The numbered sections are level 2 and nothing else is a heading.
+  2. Typography, in running text only: curly quotation marks and apostrophes; a hyphen used as a dash between
+     words becomes a spaced en dash; "Rev." is followed by a space. Number ranges are left as printed.
+  3. Text-layer restorations, where the printed page reads correctly but its text layer does not; made without
+     brackets: none needed.

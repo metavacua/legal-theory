@@ -95,3 +95,14 @@ c3cfe7ade7ce8748d6f57f1b508814752ec2a561a735ea73bd7200b98c0ff2f5  de231sk.md
 ea47d457c6e4ee7a689e81d5e82394896d91371a1e470f9148cf8f1fb4c51a0c  de231tp.md
 05e0c4a43e24c0380a2b4f0a3eae7bcf3debc6e3461bad2f56fcde338712bc40  de231ue.md
 26026d8bc63a0be61e7b1340257bff1c2b2707a110b2cec25ab5014e52a04cf4  de231y.md
+
+Revisions (unofficial). Each .md is the conversion above, revised in separate commits; the file history shows
+every change. Each file opens with front matter and an "Unofficial text" notice linking the official PDF.
+  1. Headings: one level-1 heading (the front-matter title); the State's headings from level 2.
+     The sheets' own tagged levels are kept in order, renumbered from 2 without gaps.
+  2. Typography, in running text only: curly quotation marks and apostrophes; a hyphen used as a dash between
+     words becomes a spaced en dash; "Rev." is followed by a space. Number ranges are left as printed.
+  3. Text-layer restorations, where the printed page reads correctly but its text layer does not; made without
+     brackets:
+       de231pc.md (31), de231ph.md (7), de231se.md (8), de231ue.md (8): the "fi" ligature, which these PDFs
+       map to "f" alone ("offcer", "benefts", "specifc", "bona fde"); every ligature glyph in the PDF checked.

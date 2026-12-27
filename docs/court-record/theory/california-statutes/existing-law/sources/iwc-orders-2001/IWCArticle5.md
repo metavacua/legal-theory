@@ -860,7 +860,7 @@ No employer shall make any deduction from the wage or require any reimbursement 
 
 - <span class="lbl">(A)</span>
 
-  Every employer shall authorize and permit all employees to take rest periods, which insofar as practicable shall be in the middle of each work period. The authorized rest period time shall be based on the total hours worked dailyat the rate of ten (10) minutes net rest time per four (4) hours or major fraction thereof. However, a rest period need not be authorized for employees whose total daily work time is less than three and one-half (31/2) hours. Authorized rest period time shall be counted, as hours worked, for which there shall be no deduction from wages.
+  Every employer shall authorize and permit all employees to take rest periods, which insofar as practicable shall be in the middle of each work period. The authorized rest period time shall be based on the total hours worked daily at the rate of ten (10) minutes net rest time per four (4) hours or major fraction thereof. However, a rest period need not be authorized for employees whose total daily work time is less than three and one-half (31/2) hours. Authorized rest period time shall be counted, as hours worked, for which there shall be no deduction from wages.
 
 - <span class="lbl">(B)</span>
 
