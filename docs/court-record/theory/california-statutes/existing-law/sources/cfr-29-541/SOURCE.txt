@@ -1,7 +1,0 @@
-Code of Federal Regulations, title 29, section 541.602 (salary basis), annual edition of July 1, 2025, taken
-unchanged from the Government Publishing Office's govinfo bulk XML:
-https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-602.xml (read 2026-12-27).
-Labor Code section 204, subdivision (a) refers to Part 541 for the salaries of exempt employees.
-
-SHA-256 of the file:
-f406ee372e88409cff04c16861265cace01907c9ad5a3f59fcf77b05b4951e0f  CFR-2025-title29-vol3-sec541-602.xml

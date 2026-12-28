@@ -1,0 +1,15 @@
+California Penal Code sections as currently in force, in the Legislature's own markup (CaML), taken unchanged
+from the official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table
+LAW_SECTION_TBL; each file is the section's content record, named by its LOB file below). Read 2026-12-28.
+
+Sections: 181 (involuntary servitude; buying or selling control of a person), 236.1 (human trafficking; forced labor; debt
+bondage), 327 (endless chain schemes).
+
+file              record                 SHA-256 of the file
+    history
+PEN-181.xml       LAW_SECTION_TBL_118935.lob 2b5e7b693f773832f759d6d12e32de1331f7371a598839744b7ce9210a258b1d
+    Amended by Stats. 2011, Ch. 15, Sec. 271.   (AB 109)   Effective April 4, 2011.   Operative October 1, 2011, by Sec. 636 of Ch. 15, as amended by Stats. 2011, Ch. 39, Sec. 68.
+PEN-236.1.xml     LAW_SECTION_TBL_34593.lob 386eb7271be5b4426b5dab885e1f616ddab2b0f9a811b44f5de01facbf863db1
+    Amended by Stats. 2024, Ch. 226, Sec. 6.   (AB 3278)   Effective January 1, 2025.
+PEN-327.xml       LAW_SECTION_TBL_125440.lob a55d0e855cc3d116df3d4108120860aadea39259ea0f4b46315d6596630823d0
+    Amended by Stats. 1989, Ch. 436, Sec. 2.

@@ -1,0 +1,28 @@
+California Civil Code sections as currently in force, in the Legislature's own markup (CaML), taken unchanged
+from the official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table
+LAW_SECTION_TBL; each file is the section's content record, named by its LOB file below). Read 2026-12-28.
+
+Sections: 1599 (partial illegality), 1667 (what is unlawful), 1668 (no exemption from fraud or violation of law), 3513 (a law
+established for a public reason cannot be contravened by private agreement), 1689.2 (rescission of an endless chain),
+1812.200 and 1812.201 (seller assisted marketing plans), 1812.501 and 1812.508 (employment agencies paid by jobseekers).
+
+file              record                 SHA-256 of the file
+    history
+CIV-1599.xml      LAW_SECTION_TBL_10388.lob c23bbbe03f9d2ca6701ab5d808917578415df4c976f6ab320a7c77064c3a2744
+    Enacted 1872.
+CIV-1667.xml      LAW_SECTION_TBL_45698.lob 120e96fceddfc48aa0963d3a2268e20641722ea2b70f76f65a015a9454f62ecf
+    Enacted 1872.
+CIV-1668.xml      LAW_SECTION_TBL_45699.lob 50eae14bacd12ecc32711da5019f1176ef1b318bc990eb40ec67469d689d7582
+    Enacted 1872.
+CIV-3513.xml      LAW_SECTION_TBL_47596.lob 29be63816de5375998adeab1d9439c5bb773b812fb8a0fcad09f47c35d7ebe86
+    Amended by Stats. 2024, Ch. 812, Sec. 2.   (AB 1899)   Effective January 1, 2025.
+CIV-1689.2.xml    LAW_SECTION_TBL_45778.lob d7a9accadb2fdaa9dfe669343dab1d5b3c87e1227392844f7c1a536e7af18e86
+    Added by Stats. 1989, Ch. 436, Sec. 1.
+CIV-1812.200.xml  LAW_SECTION_TBL_31677.lob 0cce352aa76f17e7bffe410270ac26116a5f01e9430da37e04140bf27f2b629d
+    Added by Stats. 1978, Ch. 876.
+CIV-1812.201.xml  LAW_SECTION_TBL_31678.lob dcfa20daf1aa10a067011b11592324e4e13c1e9cd5e9a0751dbf7bc171ecb25c
+    Amended by Stats. 2022, Ch. 452, Sec. 26.   (SB 1498)   Effective January 1, 2023.
+CIV-1812.501.xml  LAW_SECTION_TBL_31505.lob efc424d034c8e20fc987e3304626b0b2f3c2d42e527a81b8d615397d3c8641f3
+    Amended by Stats. 2006, Ch. 538, Sec. 52.   Effective January 1, 2007.
+CIV-1812.508.xml  LAW_SECTION_TBL_31512.lob bcf6245f03bfdb1e0bcfb1baef309cbeaf7341eeeff08c1d0b7a08d25be84ec1
+    Amended by Stats. 1990, Ch. 761, Sec. 1.

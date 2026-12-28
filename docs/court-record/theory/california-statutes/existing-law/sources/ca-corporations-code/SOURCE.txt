@@ -2,9 +2,17 @@ California Corporations Code sections as currently in force, in the Legislature'
 from the official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table
 LAW_SECTION_TBL; each file is the section's content record, named by its LOB file below). Read 2026-12-27.
 
-Sections: 166 ("distribution to its shareholders": a transfer without consideration, by dividend or otherwise).
+Sections: 166 ("distribution to its shareholders": a transfer without consideration, by dividend or otherwise);
+25019 ("security", including stock, investment contract and profit-sharing participations), 25110 (qualification
+of securities offered), 25401 (fraud in the offer or sale of securities).
 
 file            record                 SHA-256 of the file
     history
 CORP-166.xml    LAW_SECTION_TBL_693.lob c9543176ed747c340613df94feba2f3d924ff944a5b2fa90460cd83cea5fe0b4
     Amended by Stats. 1996, Ch. 497, Sec. 26.   Effective January 1, 1997.
+CORP-25019.xml    LAW_SECTION_TBL_7841.lob 5426ceb0489de81102f3eef00d7b727117570eb796f0d41704dea6a428df0302
+    Amended by Stats. 2000, Ch. 705, Sec. 2.   Effective January 1, 2001.
+CORP-25110.xml    LAW_SECTION_TBL_100514.lob b5848fd79aa02f1497c916003b7d95a03f03f48e64e5b241f58c2ea5e8710119
+    Amended by Stats. 1997, Ch. 391, Sec. 10.   Effective January 1, 1998.
+CORP-25401.xml    LAW_SECTION_TBL_7407.lob 45cdc3f7e3c354392c0497d53eef02297ebb9e7403b5e173d0ffa573ea8c1c07
+    Amended by Stats. 2015, Ch. 190, Sec. 19.   (AB 1517)   Effective January 1, 2016.
