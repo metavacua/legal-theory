@@ -13,7 +13,7 @@ rules, no clawback, no secret underpayment, permitted deductions, wage statement
 407 (no investment or sale of stock in connection with securing a position); 450 (no compelled purchases); 2804 (no waiver of 2802);
 400-406, 408 (employee and applicant bonds: cost paid by the employer; cash bonds limited; property put up "as a
 loan or an investment" is a bond); 1700.40 (no talent agency registration fee); 1701, 1702, 1702.1 (advance-fee talent
-representation services prohibited).
+representation services prohibited); 201.3 (temporary services employers).
 
 file            record                 SHA-256 of the file
     history
@@ -137,3 +137,5 @@ LAB-1702.xml      LAW_SECTION_TBL_55869.lob 6deeb772ccf17a3d7037c912a7c006b2ae29
     Added by Stats. 2009, Ch. 286, Sec. 3.   (AB 1319)   Effective January 1, 2010.
 LAB-1702.1.xml    LAW_SECTION_TBL_55931.lob b9f930c791ec963074d7e6633ceedaddfbd4a76032fb763db05e4211c748a88b
     Added by Stats. 2009, Ch. 286, Sec. 3.   (AB 1319)   Effective January 1, 2010.
+LAB-201.3.xml     LAW_SECTION_TBL_6778.lob bbd714e3cefce136fd18b492e74a15be191bb064eba6ba8c5f1e63273d6d59a6
+    Amended by Stats. 2017, Ch. 561, Sec. 142.   (AB 1516)   Effective January 1, 2018.

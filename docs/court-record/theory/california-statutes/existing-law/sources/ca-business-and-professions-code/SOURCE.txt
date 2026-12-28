@@ -2,7 +2,8 @@ California Business and Professions Code sections as currently in force, in the 
 from the official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table
 LAW_SECTION_TBL; each file is the section's content record, named by its LOB file below). Read 2026-12-28.
 
-Sections: 17200 (unfair competition), 9998.1 and 9998.3 (foreign labor contractors; no false representations of the terms of
+Sections: 17200 (unfair competition), 17500 (untrue or misleading statements), 7451 (app-based drivers;
+Proposition 22), 9998.1 and 9998.3 (foreign labor contractors; no false representations of the terms of
 employment).
 
 file              record                 SHA-256 of the file
@@ -13,3 +14,7 @@ BPC-9998.1.xml    LAW_SECTION_TBL_78841.lob 779c26f6896b08d9a7a89c0b63a879a140c8
     Amended by Stats. 2025, Ch. 190, Sec. 4.   (AB 1362)   Effective January 1, 2026.
 BPC-9998.3.xml    LAW_SECTION_TBL_78844.lob a33129f8ff95f210fec3dad9749e4783b3ffefe9d673913074d055cccaa91809
     Added by Stats. 1988, Ch. 1450, Sec. 1.
+BPC-17500.xml     LAW_SECTION_TBL_137276.lob b49faf387a6ce7cb522cb5fe28d5b01d8c0cb8c7e6052af3d6b31d6c695ec617
+    Amended by Stats. 1998, Ch. 599, Sec. 2.5.   Effective January 1, 1999.
+BPC-7451.xml      LAW_SECTION_TBL_135744.lob 167c66ead516d1e98ae578e94869d84976ad9c655a305afe726b94c6a966ffd6
+    Added November 3, 2020, by initiative Proposition 22, Sec. 1.   Effective December 16, 2020.
