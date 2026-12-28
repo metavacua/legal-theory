@@ -34,19 +34,7 @@
           <p>Text of IWC Form 1115 (Rev. 12/2026), https://www.dir.ca.gov/IWC/IWCArticle15.pdf, SHA-256 bce7d34f5bbfe3d7c5faa239053350e8ec8eb763988610a9ef7a9d22ecefc907: the executive, administrative and professional exemptions of Section 1(A), the definitions of Section 2 that bear on them, and Sections 13 to 21, which still apply to exempt employees, without Section 15(B), which concerns overtime. The notice, Sections 1(B) to 1(D), the other definitions, and Sections 3 to 12 are left out.</p>
         </note>
         <note eId="note_wages">
-          <p>Editor’s note (unofficial): wages, and pay schemes that do not lawfully pay them. “Wages” include “all amounts for labor performed by employees of every description, whether the amount is fixed or ascertained by the standard of time, task, piece, commission basis, or other method of calculation” (Lab. Code, § 200, subd. (a)). A salary is one form of wages: under the federal rule, a predetermined amount, received each pay period, that “is not subject to reduction because of variations in the quality or quantity of the work performed” (29 C.F.R. § 541.602(a), in the Part to which Lab. Code, § 204, subd. (a) refers for exempt salaries). The exemptions require a monthly salary of no less than two times the state minimum wage for full-time employment (Lab. Code, § 515, subd. (a)), or for computer software work an hourly rate; if it is not paid, the exemption fails and Sections 3 through 12 apply.</p>
-          <p>An employee’s wages may not be paid:</p>
-          <ol>
-            <li><p>Below the minimum. Paying less than the minimum wage is unlawful (Lab. Code, § 1197), and an agreement to work for less is no defense (§ 1194, subd. (a)). The minimum wage is owed for all hours worked in each payroll period, “whether the remuneration is measured by time, piece, commission, or otherwise” (Section 4(B)).</p></li>
-            <li><p>Late, or deferred. Wages are due twice each calendar month, on regular paydays designated in advance and posted (Lab. Code, §§ 204, subd. (a), 207); the salary of an executive, administrative or professional employee of an employer covered by the federal Fair Labor Standards Act may instead be paid once a month, by the 26th of the month worked, if the whole month’s salary is paid then (§ 204, subd. (a)). Payment quarterly, yearly, or at some later date does not meet those dates. On discharge, earned wages are due at once (§ 201, subd. (a)); on quitting, for an employee without a written contract for a definite period, within 72 hours, or at once with 72 hours’ notice (§ 202, subd. (a)); willful failure continues the wages as a penalty for up to 30 days (§ 203, subd. (a)).</p></li>
-            <li><p>Other than in money or an instrument payable in cash. Not in a note or other acknowledgment of debt unless it is negotiable and payable in cash, on demand, without discount, at an established place of business in the state, with funds to pay it for at least 30 days; and not in “scrip, coupon, cards, or other thing redeemable … otherwise than in money” (Lab. Code, § 212, subd. (a)). A bond is debt of that kind and cannot pay wages unless it meets those conditions; shares are not money, and nothing here makes them a lawful payment of wages due. Meals or lodging may be credited against the minimum wage only by voluntary written agreement, and only up to set amounts (Section 10(C)).</p></li>
-            <li><p>As a salary or minimum wage made contingent on performance or the business’s results. A salary is not reducible for the quality or quantity of the work (29 C.F.R. § 541.602(a)), and the minimum wage is owed for all hours worked (Section 4(B)). The employer may not deduct for cash shortage, breakage or loss of equipment absent a dishonest or willful act or gross negligence (Section 8), and must indemnify the employee’s necessary expenditures and losses in doing the work (Lab. Code, § 2802, subd. (a)).</p></li>
-            <li><p>Taken back, or secretly reduced. The employer may not collect back wages it has paid (Lab. Code, § 221), nor secretly pay less than the wage a statute or contract designates (§ 223). Section 224 sets out the withholdings those sections do not forbid: those required or empowered by law, or authorized in writing by the employee for insurance premiums, dues and similar items, or by a collective bargaining or wage agreement for plan contributions.</p></li>
-            <li><p>On terms agreed around these rules. No provision of the Labor Code’s article on wages (§§ 200 and following) “can in any way be contravened or set aside by a private agreement, whether written, oral, or implied” (§ 219, subd. (a)); an agreement to work for less than the minimum is no defense (§ 1194, subd. (a)); and a release of a wage claim cannot be required until the wages are paid (§ 206.5, subd. (a)). Where pay involves commissions, the contract must be in writing and set out how they are computed and paid (§ 2751, subd. (a)).</p></li>
-          </ol>
-          <p>Compensation beyond the wages the law guarantees must be kept apart from them. Shares, bonds and other non-money compensation cannot pay wages due (Lab. Code, § 212, subd. (a)); they can only be paid on top of lawful wages. A bonus paid in money for labor is itself wages (Lab. Code, § 200; EDD, DE 231A), but a bonus that is deferred, contingent on results, or paid in shares does not meet the minimum wage owed for every hour or the exemption’s salary, which must be paid on the paydays above (§§ 204, 1197; Section 4(B)).</p>
-          <p>A return on ownership is not wages. A distribution to shareholders, by dividend or otherwise, is a transfer “without consideration” (Corp. Code, § 166), so it is not an amount paid for labor, and a bona fide loan to a corporate officer is not wages (EDD, DE 231PC). A person who receives wages and also such a return holds two positions at once: an employee as to the wages, and a shareholder or lender as to the rest. The two must not be confused: the return is no evidence of employment, and it neither satisfies nor reduces the wages owed (§§ 212, 219, 221). Whether a payment is wages turns on what it is paid for: a payment for personal labor is wages whatever it is called, and payments to an officer to meet living expenses are wages unless shown to be a bona fide loan (DE 231PC). Remuneration for labor, a bonus included, makes the person an employee unless the hiring entity shows the three conditions of Lab. Code, § 2775, subd. (b)(1), or an exception in §§ 2776 through 2784 applies.</p>
-          <p>The two statuses are independent. A person may be (1) an employee and a shareholder, such as a corporate officer who holds shares (any officer of a corporation is an employee for unemployment insurance: Unemp. Ins. Code, § 621, subd. (a)), paid wages for labor and distributions for shares; (2) an employee but not a shareholder; (3) a shareholder but not an employee, paid only distributions; or (4) neither.</p>
+          <p>Editor’s note (unofficial): see the editor’s notes attached to this document, “Wages, and pay schemes that do not lawfully pay them”.</p>
         </note>
       </notes>
     </meta>
@@ -528,5 +516,58 @@
         </content>
       </section>
     </body>
+    <attachments>
+      <attachment eId="att_1">
+        <doc name="editorsNotes">
+          <meta>
+            <identification source="#editor">
+              <FRBRWork>
+                <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/!editorsNotes"/>
+                <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001"/>
+                <FRBRdate date="2026-12-28" name="written"/>
+                <FRBRauthor href="#editor"/>
+                <FRBRcountry value="us-ca"/>
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/!editorsNotes"/>
+                <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01"/>
+                <FRBRdate date="2026-12-28" name="written"/>
+                <FRBRauthor href="#editor"/>
+                <FRBRlanguage language="eng"/>
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/!editorsNotes.xml"/>
+                <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/main.xml"/>
+                <FRBRdate date="2026-12-28" name="transformation"/>
+                <FRBRauthor href="#editor"/>
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p><docStatus>Unofficial</docStatus>: editor’s notes on the selection above; not part of the order and not an official publication of the State of California.</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="hcontainer_wages" name="editorsNote">
+              <heading>Wages, and pay schemes that do not lawfully pay them</heading>
+              <content>
+              <p>“Wages” include “all amounts for labor performed by employees of every description, whether the amount is fixed or ascertained by the standard of time, task, piece, commission basis, or other method of calculation” (Lab. Code, § 200, subd. (a)). A salary is one form of wages: under the federal rule, a predetermined amount, received each pay period, that “is not subject to reduction because of variations in the quality or quantity of the work performed” (29 C.F.R. § 541.602(a), in the Part to which Lab. Code, § 204, subd. (a) refers for exempt salaries). The exemptions require a monthly salary of no less than two times the state minimum wage for full-time employment (Lab. Code, § 515, subd. (a)), or for computer software work an hourly rate; if it is not paid, the exemption fails and Sections 3 through 12 apply.</p>
+              <p>An employee’s wages may not be paid:</p>
+              <ol>
+                <li><p>Below the minimum. Paying less than the minimum wage is unlawful (Lab. Code, § 1197), and an agreement to work for less is no defense (§ 1194, subd. (a)). The minimum wage is owed for all hours worked in each payroll period, “whether the remuneration is measured by time, piece, commission, or otherwise” (Section 4(B)).</p></li>
+                <li><p>Late, or deferred. Wages are due twice each calendar month, on regular paydays designated in advance and posted (Lab. Code, §§ 204, subd. (a), 207); the salary of an executive, administrative or professional employee of an employer covered by the federal Fair Labor Standards Act may instead be paid once a month, by the 26th of the month worked, if the whole month’s salary is paid then (§ 204, subd. (a)). Payment quarterly, yearly, or at some later date does not meet those dates. On discharge, earned wages are due at once (§ 201, subd. (a)); on quitting, for an employee without a written contract for a definite period, within 72 hours, or at once with 72 hours’ notice (§ 202, subd. (a)); willful failure continues the wages as a penalty for up to 30 days (§ 203, subd. (a)).</p></li>
+                <li><p>Other than in money or an instrument payable in cash. Not in a note or other acknowledgment of debt unless it is negotiable and payable in cash, on demand, without discount, at an established place of business in the state, with funds to pay it for at least 30 days; and not in “scrip, coupon, cards, or other thing redeemable … otherwise than in money” (Lab. Code, § 212, subd. (a)). A bond is debt of that kind and cannot pay wages unless it meets those conditions; shares are not money, and nothing here makes them a lawful payment of wages due. Meals or lodging may be credited against the minimum wage only by voluntary written agreement, and only up to set amounts (Section 10(C)).</p></li>
+                <li><p>As a salary or minimum wage made contingent on performance or the business’s results. A salary is not reducible for the quality or quantity of the work (29 C.F.R. § 541.602(a)), and the minimum wage is owed for all hours worked (Section 4(B)). The employer may not deduct for cash shortage, breakage or loss of equipment absent a dishonest or willful act or gross negligence (Section 8), and must indemnify the employee’s necessary expenditures and losses in doing the work (Lab. Code, § 2802, subd. (a)).</p></li>
+                <li><p>Taken back, or secretly reduced. The employer may not collect back wages it has paid (Lab. Code, § 221), nor secretly pay less than the wage a statute or contract designates (§ 223). Section 224 sets out the withholdings those sections do not forbid: those required or empowered by law, or authorized in writing by the employee for insurance premiums, dues and similar items, or by a collective bargaining or wage agreement for plan contributions.</p></li>
+                <li><p>On terms agreed around these rules. No provision of the Labor Code’s article on wages (§§ 200 and following) “can in any way be contravened or set aside by a private agreement, whether written, oral, or implied” (§ 219, subd. (a)); an agreement to work for less than the minimum is no defense (§ 1194, subd. (a)); and a release of a wage claim cannot be required until the wages are paid (§ 206.5, subd. (a)). Where pay involves commissions, the contract must be in writing and set out how they are computed and paid (§ 2751, subd. (a)).</p></li>
+              </ol>
+              <p>Compensation beyond the wages the law guarantees must be kept apart from them. Shares, bonds and other non-money compensation cannot pay wages due (Lab. Code, § 212, subd. (a)); they can only be paid on top of lawful wages. A bonus paid in money for labor is itself wages (Lab. Code, § 200; EDD, DE 231A), but a bonus that is deferred, contingent on results, or paid in shares does not meet the minimum wage owed for every hour or the exemption’s salary, which must be paid on the paydays above (§§ 204, 1197; Section 4(B)).</p>
+              <p>A return on ownership is not wages. A distribution to shareholders, by dividend or otherwise, is a transfer “without consideration” (Corp. Code, § 166), so it is not an amount paid for labor, and a bona fide loan to a corporate officer is not wages (EDD, DE 231PC). A person who receives wages and also such a return holds two positions at once: an employee as to the wages, and a shareholder or lender as to the rest. The two must not be confused: the return is no evidence of employment, and it neither satisfies nor reduces the wages owed (§§ 212, 219, 221). Whether a payment is wages turns on what it is paid for: a payment for personal labor is wages whatever it is called, and payments to an officer to meet living expenses are wages unless shown to be a bona fide loan (DE 231PC). Remuneration for labor, a bonus included, makes the person an employee unless the hiring entity shows the three conditions of Lab. Code, § 2775, subd. (b)(1), or an exception in §§ 2776 through 2784 applies.</p>
+              <p>The two statuses are independent. A person may be (1) an employee and a shareholder, such as a corporate officer who holds shares (any officer of a corporation is an employee for unemployment insurance: Unemp. Ins. Code, § 621, subd. (a)), paid wages for labor and distributions for shares; (2) an employee but not a shareholder; (3) a shareholder but not an employee, paid only distributions; or (4) neither.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
   </act>
 </akomaNtoso>
