@@ -9,7 +9,8 @@ exceptions); 2860, 2870 and 2872 (property in the employee's work and inventions
 201, 202, 203, 206.5, 207, 208 (pay at discharge or quitting, penalty, no release before payment, posted
 paydays, place of payment); 216, 219, 221, 223, 224, 226 (refusal to pay, no private agreement around these
 rules, no clawback, no secret underpayment, permitted deductions, wage statements); 1182.12, 1194, 1197
-(minimum wage); 2751 (written commission contracts); 2802 (employer indemnifies expenditures and losses).
+(minimum wage); 2751 (written commission contracts); 2802 (employer indemnifies expenditures and losses);
+407 (no investment or sale of stock in connection with securing a position); 450 (no compelled purchases).
 
 file            record                 SHA-256 of the file
     history
@@ -103,3 +104,7 @@ LAB-2751.xml    LAW_SECTION_TBL_56699.lob 8040d0edc79e4d25bb1765965ec103d14a2854
     Amended by Stats. 2012, Ch. 826, Sec. 1.   (AB 2675)   Effective January 1, 2013.
 LAB-2802.xml    LAW_SECTION_TBL_55457.lob c83b203b46422d097375e403310dfaac2c1ab064ce7b7ce67f87198ce1fa3810
     Amended by Stats. 2015, Ch. 783, Sec. 4.   (AB 970)   Effective January 1, 2016.
+LAB-407.xml     LAW_SECTION_TBL_54764.lob 1444be4005d4b0c81a45d21bac203306a4ff40f903900910e2cde3f53e1c58bc
+    Enacted by Stats. 1937, Ch. 90.
+LAB-450.xml     LAW_SECTION_TBL_54901.lob 33bacd316a823a19e2ab459650c55ca534118becaefa7efab9b30d340433ac8f
+    Amended by Stats. 1998, Ch. 442, Sec. 1.   Effective January 1, 1999.

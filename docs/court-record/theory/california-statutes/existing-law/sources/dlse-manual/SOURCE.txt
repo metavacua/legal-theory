@@ -1,0 +1,10 @@
+The Division of Labor Standards Enforcement's Enforcement Policies and Interpretations Manual ("The 2002 Update Of
+The DLSE Enforcement Policies and Interpretations Manual (Revised)", 352 pages, PDF modified 2023-01-11).
+Official PDF, not committed: https://www.dir.ca.gov/dlse/DLSEManual/dlse_enfcmanual.pdf (read 2026-12-26).
+SHA-256 of the PDF: 9461694d82f3a60bcf3b12a49d69f48959d97917369defdbf125a7a276b68aa5
+
+Unofficial text: dlse_enfcmanual.txt is the PDF's text layer extracted unchanged with pdftotext -layout (poppler
+24.02.0); page headers and footers are kept, and it is not revised. The manual states DLSE's enforcement positions;
+it is not a regulation. Sections cited by the reference: 2.5.5 (bonus defined), 9.1.2.1 (payment by scrip), 21.1
+(Labor Code 407), 35 (bonuses), 51.6 (salary requirement).
+SHA-256 of dlse_enfcmanual.txt: a6798662aae7a2adebf49062cc59d64dc317b0065ad66e83f785269871c283f3
