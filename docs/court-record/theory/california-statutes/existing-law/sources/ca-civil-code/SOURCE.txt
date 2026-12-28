@@ -26,3 +26,11 @@ CIV-1812.501.xml  LAW_SECTION_TBL_31505.lob efc424d034c8e20fc987e3304626b0b2f3c2
     Amended by Stats. 2006, Ch. 538, Sec. 52.   Effective January 1, 2007.
 CIV-1812.508.xml  LAW_SECTION_TBL_31512.lob bcf6245f03bfdb1e0bcfb1baef309cbeaf7341eeeff08c1d0b7a08d25be84ec1
     Amended by Stats. 1990, Ch. 761, Sec. 1.
+Added for substance over form and hiring of lodging: 3528 (form and substance), 1925 (hiring), 1940 (persons who hire
+dwelling units, "however denominated"; transient occupancy excluded).
+CIV-3528.xml      LAW_SECTION_TBL_47605.lob 5819c85c0870a01762456d843e9646f495c936282e3a07bf1947f8b36b9c2f26
+    Enacted 1872.
+CIV-1925.xml      LAW_SECTION_TBL_33834.lob 19f9355b6c26694deab5bd31d4815cfe784f8f719dae5560fd4cb7e51a2de1d1
+    Enacted 1872.
+CIV-1940.xml      LAW_SECTION_TBL_33947.lob d897d938668e85a2cab7ad2abf362f53ce48e1220eb8ba380664e94fe6855e7f
+    Amended by Stats. 1996, Ch. 1023, Sec. 28.   Effective September 29, 1996.

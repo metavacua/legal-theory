@@ -1,0 +1,6 @@
+California Revenue and Taxation Code, from the same download as ca-civil-code (see that SOURCE.txt for the
+archive and its hash). Unchanged CaML.
+
+7280 (transient occupancy tax: occupancy of 30 days or less).
+RTC-7280.xml      LAW_SECTION_TBL_135341.lob f4665eecc24291f0dec5e0b4eb51fee1c80378055707b012b9e5af5bb4ef1aa4
+    Amended by Stats. 2004, Ch. 936, Sec. 1.5.   Effective January 1, 2005.
