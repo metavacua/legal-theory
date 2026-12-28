@@ -10,7 +10,7 @@ exceptions); 2860, 2870 and 2872 (property in the employee's work and inventions
 paydays, place of payment); 216, 219, 221, 223, 224, 226 (refusal to pay, no private agreement around these
 rules, no clawback, no secret underpayment, permitted deductions, wage statements); 1182.12, 1194, 1197
 (minimum wage); 2751 (written commission contracts); 2802 (employer indemnifies expenditures and losses);
-407 (no investment or sale of stock in connection with securing a position); 450 (no compelled purchases).
+407 (no investment or sale of stock in connection with securing a position); 450 (no compelled purchases); 2804 (no waiver of 2802).
 
 file            record                 SHA-256 of the file
     history
@@ -108,3 +108,5 @@ LAB-407.xml     LAW_SECTION_TBL_54764.lob 1444be4005d4b0c81a45d21bac203306a4ff40
     Enacted by Stats. 1937, Ch. 90.
 LAB-450.xml     LAW_SECTION_TBL_54901.lob 33bacd316a823a19e2ab459650c55ca534118becaefa7efab9b30d340433ac8f
     Amended by Stats. 1998, Ch. 442, Sec. 1.   Effective January 1, 1999.
+LAB-2804.xml    LAW_SECTION_TBL_55505.lob 6c242fea1cf29f5180041c85a78987a14dfa5c5702c6059613e852ef24d0e119
+    Enacted by Stats. 1937, Ch. 90.
