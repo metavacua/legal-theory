@@ -10,3 +10,15 @@ people-v-uber-A160701.txt  People v. Uber Technologies, Inc. (Cal. Ct. App., 1st
                      read 2026-12-28. Affirms the San Francisco Superior Court's preliminary injunction of August 10, 2020.
     SHA-256 of the PDF: 2e87db52027d3e213faa8b8fdb6176c0c5d57bab771277b1943fa1af4e5691bb
     SHA-256 of the text: daebb1106beacb58766d2a85ac1e502821464786633e907a0373812186050f85
+
+Caselaw Access Project (Harvard Law School Library), static bulk data, https://static.case.law/, read 2026-12-29.
+Each file is the case's JSON record as published (metadata, cites_to, and casebody with the opinion text), unchanged.
+silver-hills-55-cal-2d-811.json
+    https://static.case.law/cal-2d/55/cases/0811-01.json
+    SHA-256 5457a8a07df976d9d258fc87610e9f8fad3dd4f750d05337b19ec4d2ddf4898a
+borello-48-cal-3d-341.json
+    https://static.case.law/cal-3d/48/cases/0341-01.json
+    SHA-256 217deeaa4729c1c8a631b3db3814d239fc0f1b1bd300cbf93f18447eef67f704
+martinez-v-combs-49-cal-4th-35.json
+    https://static.case.law/cal-4th/49/cases/0035-01.json
+    SHA-256 11b5cf362b8398ca16a023c2d1058578d82700c3355062764d6cffc647968be1
