@@ -1,6 +1,12 @@
-California Supreme Court opinions, as their unrevised text layer (pdftotext, poppler 24.02.0); the PDFs are not committed.
+California appellate opinions, as their unrevised text layer (pdftotext, poppler 24.02.0); the PDFs are not committed.
 
 dynamex-S222732.txt  Dynamex Operations West, Inc. v. Superior Court (2018) 4 Cal.5th 903, slip opinion filed 4/30/18,
                      85 pages, from the California courts' opinion archive (www.courts.ca.gov, S222732.PDF), read 2026-12-26.
     SHA-256 of the PDF: 475b786ea3244264256cdee1482a1bdde204ff16a181ecb65e6fccba66b0a354
     SHA-256 of the text: 3cabf9f3cf19320caf0359949c8d2057f84eb4d69e77b38809bf7b5ee9f8de45
+
+people-v-uber-A160701.txt  People v. Uber Technologies, Inc. (Cal. Ct. App., 1st Dist., Div. 4, Oct. 22, 2020, A160701,
+                     A160706), certified for publication, 74 pages, from https://www.courts.ca.gov/opinions/archive/A160701.PDF,
+                     read 2026-12-28. Affirms the San Francisco Superior Court's preliminary injunction of August 10, 2020.
+    SHA-256 of the PDF: 2e87db52027d3e213faa8b8fdb6176c0c5d57bab771277b1943fa1af4e5691bb
+    SHA-256 of the text: daebb1106beacb58766d2a85ac1e502821464786633e907a0373812186050f85
