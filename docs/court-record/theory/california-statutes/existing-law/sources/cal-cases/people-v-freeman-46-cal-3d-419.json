@@ -1,0 +1,622 @@
+{
+  "id": 1968845,
+  "name": "THE PEOPLE, Plaintiff and Respondent, v. HAROLD FREEMAN, Defendant and Appellant",
+  "name_abbreviation": "People v. Freeman",
+  "decision_date": "1988-08-25",
+  "docket_number": "No. S000070",
+  "first_page": "419",
+  "last_page": "431",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "46 Cal. 3d 419"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "105 Cal.Rptr. 824",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "30 Cal.App.3d 207",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4393174
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/30/0207-01"
+      ]
+    },
+    {
+      "cite": "115 Cal.Rptr. 528",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "18 U.S.C. \u00a7 2421",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "et seq."
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "526 F.2d 736",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1089803
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/526/0736-01"
+      ]
+    },
+    {
+      "cite": "14 Ore.App. 243",
+      "category": "reporters:state",
+      "reporter": "Or. App.",
+      "case_ids": [
+        2112846
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/or-app/14/0243-01"
+      ]
+    },
+    {
+      "cite": "203 Cal.Rptr. 685",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "157 Cal.App.3d 309",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2149814
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/157/0309-01"
+      ]
+    },
+    {
+      "cite": "409 N.Y.S.2d 349",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "96 Misc.2d 414",
+      "category": "reporters:state",
+      "reporter": "Misc. 2d",
+      "case_ids": [
+        1921251
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/misc2d/96/0414-01"
+      ]
+    },
+    {
+      "cite": "40 Cal.App.3d 1085",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4411479
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/40/1085-01"
+      ]
+    },
+    {
+      "cite": "142 Cal.Rptr. 338",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "75 Cal.App.3d 523",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2038426
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/75/0523-01"
+      ]
+    },
+    {
+      "cite": "1 Cal.Rptr. 789",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "176 Cal.App.2d 731",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        6036547
+      ],
+      "pin_cites": [
+        {
+          "page": "741"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/176/0731-01"
+      ]
+    },
+    {
+      "cite": "126 Cal.Rptr. 848",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1959,
+      "opinion_index": 0
+    },
+    {
+      "cite": "54 Cal.App.3d 862",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6041369
+      ],
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "867"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/54/0862-01"
+      ]
+    },
+    {
+      "cite": "391 U.S. 367",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1767540
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/391/0367-01"
+      ]
+    },
+    {
+      "cite": "128 Cal.Rptr. 363",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "56 Cal.App.3d 321",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4461065
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/56/0321-01"
+      ]
+    },
+    {
+      "cite": "464 P.2d 483",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "83 Cal.Rptr. 819",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "1 Cal.3d 821",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1183318
+      ],
+      "weight": 6,
+      "pin_cites": [
+        {
+          "page": "824"
+        },
+        {
+          "page": "827"
+        },
+        {
+          "page": "831"
+        },
+        {
+          "page": "830"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/1/0821-01"
+      ]
+    },
+    {
+      "cite": "429 P.2d 192",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "59 Cal.Rptr. 872",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "66 Cal.2d 981",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2331198
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "988"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/66/0981-01"
+      ]
+    },
+    {
+      "cite": "441 P.2d 281",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1967,
+      "opinion_index": 0
+    },
+    {
+      "cite": "68 Cal.Rptr. 721",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1967,
+      "opinion_index": 0
+    },
+    {
+      "cite": "68 Cal.2d 684",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2306182
+      ],
+      "year": 1967,
+      "pin_cites": [
+        {
+          "page": "689"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/68/0684-01"
+      ]
+    },
+    {
+      "cite": "96 L.Ed. 1098",
+      "category": "reporters:federal",
+      "reporter": "L. Ed.",
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "1106"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "343 U.S. 495",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11340482
+      ],
+      "weight": 2,
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "502"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/343/0495-01"
+      ]
+    },
+    {
+      "cite": "213 U.S. 366",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8289641
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "407-408"
+        },
+        {
+          "page": "848-849"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/213/0366-01"
+      ]
+    },
+    {
+      "cite": "710 P.2d 861",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1909,
+      "opinion_index": 0
+    },
+    {
+      "cite": "221 Cal.Rptr. 794",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1909,
+      "opinion_index": 0
+    },
+    {
+      "cite": "41 Cal.3d 247",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4542653
+      ],
+      "year": 1909,
+      "pin_cites": [
+        {
+          "page": "264"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/41/0247-01"
+      ]
+    },
+    {
+      "cite": "464 P.2d 142",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "83 Cal.Rptr. 686",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "1 Cal.3d 930",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1183296
+      ],
+      "pin_cites": [
+        {
+          "page": "942"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/1/0930-01"
+      ]
+    },
+    {
+      "cite": "667 P.2d 149",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "193 Cal.Rptr. 692",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "34 Cal.3d 251",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4553362
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "259"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/34/0251-01"
+      ]
+    },
+    {
+      "cite": "152 Cal.Rptr. 153",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "88 Cal.App.3d 43",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2046071
+      ],
+      "pin_cites": [
+        {
+          "page": "53"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/88/0043-01"
+      ]
+    },
+    {
+      "cite": "475 P.2d 864",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1979,
+      "opinion_index": 0
+    },
+    {
+      "cite": "90 Cal.Rptr. 592",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1979,
+      "opinion_index": 0
+    },
+    {
+      "cite": "3 Cal.3d 359",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2313188
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "366"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/3/0359-01"
+      ]
+    },
+    {
+      "cite": "163 Cal.Rptr. 99",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "103 Cal.App.3d 525",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        1978940
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/103/0525-01"
+      ]
+    },
+    {
+      "cite": "599 P.2d 636",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "158 Cal.Rptr. 330",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "25 Cal.3d 238",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2270570
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/25/0238-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1128,
+    "char_count": 25747,
+    "ocr_confidence": 0.971,
+    "pagerank": {
+      "raw": 4.376922796795699e-07,
+      "percentile": 0.9191640130370535
+    },
+    "sha256": "74a90de610c5e4d04ca42d56738dd3bdd311b1a6555240305887ab236997b205",
+    "simhash": "1:92afb518263d7266",
+    "word_count": 4135
+  },
+  "last_updated": "2024-02-27T16:56:43.370198+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "THE PEOPLE, Plaintiff and Respondent, v. HAROLD FREEMAN, Defendant and Appellant."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nKAUFMAN, J.\nDefendant Harold Freeman hired and paid actors to perform in a nonobscene commercial film which portrayed sexually explicit acts. On that account he was charged with and convicted of five counts of pandering\u2014procurement of persons \u201cfor the purpose of prostitution\u201d\u2014under Penal Code section 266L He appealed contending his conduct did not constitute the crime of pandering. The Court of Appeal affirmed the judgment of conviction.\nThis court granted review because of First Amendment concerns and the statewide significance of the issues. Because of the language of the statutes involved and because construction of the pandering statute to make it applicable to the hiring and payment of actors to perform in a nonobscene motion picture would unlawfully impinge upon protected First Amendment rights, we are compelled to conclude the pandering statute was not intended to and does not apply to the conduct here involved and that defendant\u2019s convictions of pandering must be reversed.\nI. Facts\nDefendant Freeman is the president of Hollywood Video Production Company (Hollywood Video), which is in the business of producing and marketing \u201cadult\u201d films. In September 1983 defendant produced and directed a film called \u201cCaught from Behind, Part II.\u201d Defendant hired actors and actresses to perform in the film. As part of their roles, the performers engaged in various sexually explicit acts, including sexual intercourse, oral copulation and sodomy.\nAll the filming was done in the private residence of Nancy Conger, and was not open to the public. Conger was paid for the use of her home in the making of the film. She also asked if she could act in the film. Defendant agreed Conger could be in the film. With the exception of Nancy Conger, all the actors and actresses in the film were cast through the World Modeling Agency operated by Jim South. Defendant paid each actor for his or her performance in the film, and paid an additional fee to South for each performer from World Modeling Agency who had been cast for a role in the film.\nDefendant was charged with five counts of pandering (Pen. Code, \u00a7 266i) based on the hiring of five actresses who performed sex acts in the film. Defendant was not charged with any violation of the obscenity laws (Pen. Code, \u00a7 311 et seq.) in connection with production or distribution of the film and there was no determination the film was obscene.\nAfter a jury trial, defendant was found guilty on all five counts. Defendant was placed on five years probation and ordered as conditions of probation to serve 90 days in the county jail and pay restitution of $10,000 under Penal Code section 1203.04 and a $100 restitution fine under Government Code section 13967, subdivision (a).\nII. Discussion\nThe issues and contentions in this case and their resolution are pervaded by a central fact. The film was not determined to be obscene and for purposes of this review must be deemed to be not obscene. Thus the prosecution of defendant under the pandering statute must be viewed as a somewhat transparent attempt at an \u201cend run\u201d around the First Amendment and the state obscenity laws. Landmark decisions of this court and the United States Supreme Court compel us to reject such an effort.\nA. The Statutory Language\nThe pandering statute under which defendant was convicted provides in pertinent part: \u201cAny person who: (a) procures another person for the purpose of prostitution ... is guilty of pandering, a felony . . . ,\u201d (\u00a7 266i.)\n\u201cProstitution\u201d is not defined in section 266i. Rather, the definition of \u201cprostitution\u201d derives from section 647, subdivision (b): \u201c \u2018[Prostitution\u2019 includes any lewd act between persons for money or other consideration.\u201d (Italics added.)\nThe People argue that the actors and actresses in the film engaged in acts of prostitution\u2014i.e., sexual acts for money\u2014because they performed the acts before the movie cameras \u201cfor the money they received.\u201d Thus, the People argue, defendant was guilty of procuring the actors \u201cfor the purpose of prostitution.\u201d The People\u2019s syllogism is flawed in significant regards.\nFirst, the definition of \u201cprostitution\u201d (and ultimately, therefore, the definition of \u201cpandering\u201d) depends on the definition of a \u201clewd act.\u201d In Pryor v. Municipal Court (1979) 25 Cal.3d 238 [158 Cal.Rptr. 330, 599 P.2d 636] this court construed the term \u201clewd conduct\u201d for purposes of prosecution under section 647, subdivision (a), proscribing lewd or dissolute conduct in a public place, a provision related to the prohibition against prostitution contained in section 647, subdivision (b). In Pryor we held that a \u201clewd act\u201d requires \u201ctouching of the genitals, buttocks, or female breast for the purpose of sexual arousal, gratification, annoyance or offense . . . .\u201d (Italics added. Id., at p. 256.) The definition of a \u201clewd act\u201d for purposes of section 647, subdivision (b) evolved from Pryor and was applied to \u201cprostitution\u201d in People v. Hill (1980) 103 Cal.App.3d 525, at pages 534-535 [163 Cal.Rptr. 99] as follows: \u201c[F]or a \u2018lewd\u2019 or \u2018dissolute\u2019 act to constitute \u2018prostitution,\u2019 the genitals, buttocks, or female breast, of either the prostitute or the customer must come in contact with some part of the body of the other for the purpose of sexual arousal or gratification of the customer or of the prostitute.\u201d (Italics added.)\nOne contention of defendant is that requisite to the crime of prostitution is the existence of a \u201ccustomer\u201d and there being no \u201ccustomer\u201d here, no prostitution was involved and therefore no procurement for purposes of prostitution and no pandering. We find it unnecessary to address that contention. Whether or not prostitution must always involve a \u201ccustomer,\u201d it is clear that in order to constitute prostitution, the money or other consideration must be paid for the purpose of sexual arousal or gratification.\nThe payment of acting fees was the only payment involved in the instant case. This payment was made to the actors for performing in a nonobscene film. There is no evidence that defendant paid the acting fees for the purpose of sexual arousal or gratification, his own or the actors.\u2019 Defendant, of course, did not himself participate in any of the sexual conduct. Defendant, the payor, thus did not engage in either the requisite conduct nor did he have the requisite mens rea or purpose to establish procurement for purposes of prostitution.\nB. First Amendment Considerations\nHowever, even if defendant\u2019s conduct could somehow be found to come within the definition of \u201cprostitution\u201d literally, the application of the pandering statute to the hiring of actors to perform in the production of a nonobscene motion picture would impinge unconstitutionally upon First Amendment values.\nIt is the duty of this court in construing a statute to ascertain and give effect to the intent of the Legislature. (Scala v. Jerry Witt & Sons, Inc. (1970) 3 Cal.3d 359, 366 [90 Cal.Rptr. 592, 475 P.2d 864]; State Compensation Ins. Fund v. Workers\u2019 Comp. Appeals Bd. (1979) 88 Cal.App.3d 43, 53 [152 Cal.Rptr. 153].) And it is fundamental that the Legislature will not be presumed to intend unconstitutional results. (People v. Smith (1983) 34 Cal.3d 251, 259 [193 Cal.Rptr. 692, 667 P.2d 149]; In re Kay (1970) 1 Cal.3d 930, 942 [83 Cal.Rptr. 686, 464 P.2d 142].) \u201c[W]here \u2018 \u201cthe terms of a statute are by fair and reasonable interpretation capable of a meaning consistent with the requirements of the Constitution, the statute will be given that meaning, rather than another in conflict with the Constitution.\u201d \u2019 [Citations.]\u201d (People v. Davenport (1985) 41 Cal.3d 247, 264 [221 Cal.Rptr. 794, 710 P.2d 861]; accord: United States v. Delaware & Hudson Co. (1909) 213 U.S. 366, 407-408 [53 L.Ed. 836, 848-849, 29 S.Ct. 527].)\nRegardless of our view of the social utility of this particular motion picture, our analysis must begin with the premise that a nonobscene motion picture is protected by the guaranty of free expression found in the First Amendment. (Joseph Burstyn, Inc. v. Wilson (1952) 343 U.S. 495, 502 [96 L.Ed. 1098, 1106, 72 S.Ct. 777]; Burton v. Municipal Court (1968) 68 Cal.2d 684, 689 [68 Cal.Rptr. 721, 441 P.2d 281]; Flack v. Municipal Court (1967) 66 Cal.2d 981, 988 [59 Cal.Rptr. 872, 429 P.2d 192]; Barrows v. Municipal Court (1970) 1 Cal.3d 821, 824 [83 Cal.Rptr. 819, 464 P.2d 483].)\nIn Barrows v. Municipal Court, supra, 1 Cal.3d 821 this court considered the applicability of criminal penalties under the vagrancy law, section 647, subdivision (a), to the live performance of a play in a theater before an audience. Although the opinion does not detail precisely what occurred, two performers, the producer and the director of the play apparently were prosecuted on account of sexually related conduct that occurred during the performance of the play.\nWe first noted that performance of a live play comes within the same First Amendment protection as motion pictures. The vagrancy law there at issue, section 647, subdivision (a), with its attendant requirement of lifetime registration as a sex offender, was allied to other sections prohibiting various kinds of sexual misconduct. Nothing in its history or context suggested that it was intended to apply to theatrical performances that came within the ambit of the First Amendment. The criminal penalties of the statutes there at issue, if applied to a live theatrical performance, would not only have involved serious equal protection problems, but as we stated, it was \u201ctoo evident to require elaboration\u201d that such penalties \u201cwould have an inhibiting effect upon the exercise of First Amendment rights.\u201d (Barrows v. Municipal Court, supra, 1 Cal.3d 821, 827.) We concluded that section 647, subdivision (a), was not intended to apply to live theatrical performances before an audience.\nSince the acts involved here have not been adjudged obscene, they are within the protection of the First Amendment. To subject the producer and director of a nonobscene motion picture depicting sexual conduct to prosecution and punishment for pandering, including a special provision for ineligibility for probation attendant on such a conviction (see fn. 2, ante), would rather obviously place a substantial burden on the exercise of protected First Amendment rights. To include the hiring and paying of actors for acting in such a film within the definition of pandering would therefore unconstitutionally infringe on First Amendment liberties, Consistent with Barrows, Burstyn, Burton and Flack and consistent with the principles of statutory construction outlined above we are thus compelled to conclude that the Legislature did not intend the antipandering law to apply to the payment of acting fees for performance in a nonobscene motion picture. We observe that if section 266i were applied in the manner urged by the People, it would include within the literal sweep of the statutory language films of unquestioned artistic and social merit, as well as films made for medical or educational purposes. We reaffirm our observation in Barrows, \u201cany more restrictive rule could annihilate in a stroke much of the modern theater and cinema.\u201d (Barrows v. Municipal Court, supra, 1 Cal.3d 821, 831.)\nPlacing reliance on People v. Fixler (1976) 56 Cal.App.3d 321 [128 Cal.Rptr. 363], the People argue that there is a distinction between \u201cspeech\u201d (e.g., a film), which is constitutionally protected under the First Amendment so long as it is not obscene, and \u201cconduct\u201d (the making of the film), which may be prohibited without reference to the First Amendment. Such a distinction is untenable in this case. In United States v. O'Brien (1968) 391 U.S. 367 [20 L.Ed.2d 672, 88 S.Ct. 1673] the United States Supreme Court set forth standards to determine the constitutional propriety of governmental regulation of \u201cconduct\u201d which also contains elements of \u201cspeech.\u201d The factors to be considered are (1) whether the regulation is within the constitutional power of the government, (2) whether the governmental interest is important or substantial, (3) whether the governmental interest is unrelated to the suppression of free expression, and (4) whether the incidental restrictions on alleged First Amendment interests is no greater than is essential to the furtherance of the interest. (Id., at p. 377 [20 L.Ed.2d at p. 680].)\nEven if the regulation attempted here were within the constitutional power of the Legislature and the governmental interest could be found to be important, the application of section 266i in the manner advocated would clearly run afoul of the requirement that the governmental interest be unrelated to the suppression of free expression. The People have advanced two possible governmental interests: First, is the prevention of profiteering from prostitution, and second is a public health purpose, e.g., prevention of the spread of sexually transmitted diseases, such as AIDS. The governmental interest served by section 266i has been stated to be the prevention of recruitment to prostitution or of augmentation of the supply of available prostitutes. (People v. Hashimoto (1976) 54 Cal.App.3d 862, 867 [126 Cal.Rptr. 848]; People v. Courtney (1959) 176 Cal.App.2d 731, 741 [1 Cal.Rptr. 789].) Punishment of a motion picture producer for the making of a nonobscene film, however, has little if anything to do with the purpose of combatting prostitution. Rather, the self-evident purpose of the prosecuting authority in bringing these charges was to prevent profiteering in pornography without the necessity of proving obscenity. The fact that the People concede that a film identical to that in this case could be made lawfully if the performers were not paid also belies the asserted \u201cpublic health\u201d interest. Both these suggested \u201cinterests\u201d not only directly involve the suppression of free expression but are, in the context of a pandering prosecution for the making of a nonobscene motion picture, not credible.\nThe People\u2019s reliance upon People v. Fixler, supra, 56 Cal.App.3d 321 to support defendant\u2019s conviction otherwise is also misplaced. First, the Fixler court failed to give sufficient consideration to the whole holding of this court in Barrows, supra, 1 Cal.3d 821. Secondly, Fixler is factually distinguishable from the instant case in a rather fundamental way. In Fixler, the defendants were a photo editor and photographer for American Art Enterprises, a publisher of sexually explicit magazines. The photographers obtained \u201cmodels\u201d from modeling agencies and paid fees to the models, who were photographed engaging in various types of sexual activity, \u00a1from masturbation to oral copulation and sexual intercourse. The defendants in that case were convicted of pandering based on the use of one \u201cmodel,\u201d a 14-year-old girl. The Court of Appeal upheld the conviction, making the flat statement that \u201cThere can be no question but that Patricia engaged in lewd acts and sexual intercourse for money . . .\u201d (id., at p. 325) and that the defendants had therefore procured her \u201cfor purposes of prostitution.\u201d\nThe bald conclusion reached by Fixler, and reiterated in the related case of People ex rel. Van de Kamp v. American Art Enterprises, Inc. (1977) 75 Cal.App.3d 523 [142 Cal.Rptr. 338], at page 529, that \u201csexual intercourse for hire by . . . models [or actors] whose activity is photographed for [publication] ... is prostitution\u201d simply ignores the First Amendment considerations that compel our contrary conclusion here.\nMoreover, the Fixler court\u2019s conclusion was based primarily on a misinterpretation of a portion of this court\u2019s opinion in Barrows v. Municipal Court, supra, 1 Cal.3d 821, 830. We there stated that \u201cacts which are independently prohibited by law [cannot] be consummated without sanction . . . merely because they occur during the course of a theatrical play. Dramatic license would not supply indulgence for the actual murder of the villain, the rape of the heroine, or the maiming of the hero.\u201d (Italics added.)\nThe Fixler court correctly paraphrased our language in Barrows in stating: \u201cThe fact that a motion picture of an actual murder, rape or robbery in progress may be exhibited as a news film or a full length movie without violating the law does not mean that one could with impunity hire another to commit such a crime simply because the primary motivation was to capture the crime on film . . .\u201d (Fixler, supra, 56 Cal.App.3d at p. 326), but erroneously concluded that the defendants there had \u201chired\u201d the 14-year-old model to commit the independent crime of \u201cprostitution.\u201d The conduct was, to be sure, independently unlawful, but it was not prostitution or the procurement of prostitution; the crime was aiding and abetting unlawful sexual intercourse with a minor in violation of section 261.5. (See also People v. Zeihm, supra, 40 Cal.App.3d 1085 [cited in Fixler, in which the court states (without citation to authority) that exploitation of women in making pornographic movies is prostitution, but the gravamen of which involved the use of females under the age of consent, a violation of section 261.5].)\nUndeniably, one cannot lawfully hire another to commit murder, rape or robbery for the purpose of photographing the act. Murder, rape and robbery and aiding and abetting intercourse with a minor for that matter, are crimes independent of and totally apart from any payment for the right to photograph the conduct.\nBy contrast, the acts of alleged \u201cprostitution\u201d in this case were not crimes independent of and apart from payment for the right to photograph the performance. The determination that pandering and prostitution occurred here was entirely dependent on the payment for the right to photograph. Indeed, under the People\u2019s theory the payment was used to establish not only the \u201chiring\u201d but also elements of both the \u201cpandering\u201d (procuring) and the \u201cprostitution\u201d (i.e., lewd acts \u201cfor money\u201d). When considered aside from the payment of the acting fees, itself fully lawful otherwise, the sexual acts depicted in the motion picture here were completely lawful. The sexual conduct was between consenting adults and occurred in a place not open to the public. And as we have stated, the film was not determined to be obscene.\nThe People also rely on a number of other California and out-of-state cases to support defendant\u2019s conviction, but in each instance their reliance is misplaced.\nA New York court in People v. Kovner (1978) 96 Misc.2d 414 [409 N.Y.S.2d 349], found a legislative intent on the part of the New York Legislature to include payment for acting in a film containing sexually explicit conduct within the definition of prostitution. However, Kovner relied uncritically on Fixler, failing to recognize that the Fixler conviction was based on unlawful sexual conduct with a minor.\nIn People v. Maita (1984) 157 Cal.App.3d 309 [203 Cal.Rptr. 685], a provider of live nude entertainment was convicted of multiple counts of both pimping and pandering. In affirming the convictions, the court relied on Fixler, and to the extent it did so its opinion is infirm. Nevertheless, Maita is also fundamentally distinguishable from the instant case because it did involve prostitution, the payment by members of the \u201ctheater\u201d audience for sexual conduct with the \u201cactors\u201d hired by the theater owner for that purpose. Thus although the theater owner was acquitted on charges of presentation of obscene live conduct (\u00a7 311.6), convictions for procuring persons for purposes of prostitution could properly be affirmed. The Court of Appeal held that the pimping and pandering laws did not prohibit live nude entertainment, but \u201cthat the entertainer cannot have sexual relations with the audience.\u201d (Id., at p. 316.) Thus, the result in Maita was sound, but it has no application to this case.\nThe People\u2019s reliance on an Oregon case, State v. Kravitz (1973) 14 Ore.App. 243 [511 P.2d 844], is equally misplaced. That case, like Maita, supra, 157 Cal.App.3d 309, involved sexual conduct between a member of the audience and a performer at the defendant\u2019s entertainment establishment.\nIn United States v. Roeder (10th Cir. 1975) 526 F.2d 736, the defendant was prosecuted for a violation of the Mann Act (18 U.S.C. \u00a7 2421 et seq.) for transporting a woman across state lines for the purpose of performing in a sexually explicit motion picture. The purpose of the Mann Act is, however, quite removed from and has no direct impact upon First Amendment activities. The Mann Act is directed to the conduct of transportation across state lines for an immoral purpose. So far as the Mann Act is concerned the identical conduct would not be criminal if done within a single state. Moreover, Roeder is singularly distinguishable from the instant case: There the defendant film producer actually participated in the sexual conduct in the film, for which he transported the woman across state lines.\nThus, the cases relied upon by the People do not support a result different from that which we have reached in this case.\nDisposition\nFor the foregoing reasons, the judgment of the Court of Appeal affirming defendant\u2019s pandering conviction based solely on the payment of wages to the actresses in his film, which was not determined to be obscene, is reversed.\nMosk, J., Broussard, J., Panelli, J., Kline (J. Anthony), J., concurred.\nLucas, C. J., and Eagleson, J., concurred in the judgment.\nAlthough both male and female actors were hired and paid and although both participated in the sexually explicit conduct, the criminal charges were based solely on the conduct of the female actors.\nAll further statutory references are to the Penal Code unless otherwise stated.\nSection 1203.065 prohibits the granting of probation for a conviction of pandering. The trial court found, however, that imposition of a prison term would constitute cruel and unusual punishment for defendant\u2019s conduct and placed defendant on probation notwithstanding section 1203.065. The People appealed the granting of probation, which was affirmed by the Court of Appeal. Review of that decision is pending in this court in a separate proceeding (S000319, review granted Apr. 16, 1987). In view of our conclusion the judgment of conviction must be reversed because the conduct did not constitute pandering, the review of the probationary sentence will become moot.\nSection 266i reads in full as follows: \u201cAny person who: (a) procures another person for the purpose of prostitution; or (b) by promises, threats, violence, or by any device or scheme, causes, induces, persuades or encourages another person to become a prostitute; or (c) procures for another person a place as inmate in a house of prostitution or as an inmate of any place in which prostitution is encouraged or allowed within this state; or (d) by promises, threats, violence or by any device or scheme, causes, induces, persuades or encourages an inmate of a house of prostitution, or any other place in which prostitution is encouraged or allowed, to remain therein as an inmate; or (e) by fraud or artifice, or by duress of person or goods, or by abuse of any position of confidence or authority, procures another person for the purpose of prostitution, or to enter any place in which prostitution is encouraged or allowed within this state, or to come into this state or leave this state for the purpose of prostitution; or (f) receives or gives, or agrees to receive or give, any money or thing of value for procuring, or attempting to procure, another person for the purpose of prostitution, or to come into this state or leave this state for the purpose of prostitution, is guilty of pandering, a felony, and is punishable by imprisonment in the state prison for three, four, or six years, or, where the other person is under 16 years of age, is punishable by imprisonment in the state prison for three, six, or eight years.\u201d\nThere is also something tautological in the argument that the very acting fees by which defendant \u201cprocured\u201d the actors (\u201cfor the purpose of prostitution\u201d) also constitute the payment necessary to establish the \u201cprostitution\u201d for which the actors are assertedly being \u201cprocured.\u201c\nTo the extent that People v. Fixler, supra, 56 Cal.App.3d 321, People ex rel. Van de Kamp v. American Art Enterprises, Inc., supra, 75 Cal.App.3d 523, and People v. Zeihm (1974) 40 Cal.App.3d 1085 [115 Cal.Rptr. 528] hold that the payment of wages to an actor or model who performs a sexual act in filming or photographing for publication constitutes prostitution regardless of the obscenity of the film or publication so as to support a prosecution for pandering under section 266i, they are disapproved.\nSince decriminalization in 1975, oral copulation and sodomy performed in private between consenting adults are lawful and no longer constitute independently defined crimes. (Stats. 1975, ch. 71, \u00a7\u00a7 7, 10, pp. 133-134; Stats. 1975, ch. 877, \u00a7\u00a7 1, 2, pp. 1957-1958.) Thus People v. Drolet (1973) 30 Cal.App.3d 207 [105 Cal.Rptr. 824], cited in Fixler, does not support the result in Fixler.\nIt appears to us the conduct in Maita might also have supported a conviction of section 647, subdivision (a) [lewd conduct in a public place], but that offense was apparently not charged.\nPresiding Justice, Court of Appeal, First Appellate District, Division Two, assigned by the Chairperson of the Judicial Council.",
+        "type": "majority",
+        "author": "KAUFMAN, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Stuart Goldfarb and Dennis A. Fischer for Defendant and Appellant.",
+      "John K. Van de Kamp, Attorney General, Steve White, Chief Assistant Attorney General, Mark Alan Hart, Robert R. Anderson and Lauren E. Dana, Deputy Attorneys General, for Plaintiff and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[No. S000070.\nAug. 25, 1988.]\nTHE PEOPLE, Plaintiff and Respondent, v. HAROLD FREEMAN, Defendant and Appellant.\nCounsel\nStuart Goldfarb and Dennis A. Fischer for Defendant and Appellant.\nJohn K. Van de Kamp, Attorney General, Steve White, Chief Assistant Attorney General, Mark Alan Hart, Robert R. Anderson and Lauren E. Dana, Deputy Attorneys General, for Plaintiff and Respondent."
+  },
+  "file_name": "0419-01",
+  "first_page_order": 451,
+  "last_page_order": 463
+}

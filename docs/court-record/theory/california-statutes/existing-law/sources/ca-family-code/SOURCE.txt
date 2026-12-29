@@ -1,0 +1,12 @@
+California Family Code sections as currently in force, in the Legislature's own markup (CaML), taken unchanged
+from the official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table
+LAW_SECTION_TBL; each file is the section's content record, named by its LOB file below). Read 2026-12-29.
+
+Sections: 6700 (a minor may contract, subject to disaffirmance), 6701 (contracts a minor cannot make), 6710 (disaffirmance).
+
+FAM-6700.xml      LAW_SECTION_TBL_20151.lob f09f9be36c5b80bfe37eba077daac5f27ff18fe9e8225e28b117061051bcd113
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-6701.xml      LAW_SECTION_TBL_27173.lob 53f7e9984c31f562392ddfa1f8772ba8a8a39105a39349c10a8a45249c99f2a0
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-6710.xml      LAW_SECTION_TBL_27174.lob c4f04f2479d1701c04203bd3967b1bb55132f19f0bbafebc7d00b1bfeeb08e6c
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.

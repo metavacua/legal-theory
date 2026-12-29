@@ -20,3 +20,12 @@ PEN-134.xml       LAW_SECTION_TBL_118870.lob 69dd3b1b5b67c941b01aa5354203b462192
     Enacted 1872.
 PEN-135.xml       LAW_SECTION_TBL_118871.lob 5fabe668f573372147a74c84479b0b2695d829ff18b1ee4a91b5153f9900177a
     Amended by Stats. 2015, Ch. 463, Sec. 1.   (AB 256)   Effective January 1, 2016.
+Added for the criminal law of prostitution as an employment arrangement: 647 (subd. (b), prostitution), 266h (pimping), 266i (pandering), 316 (disorderly house).
+PEN-647.xml       LAW_SECTION_TBL_34848.lob 641b833976fab37e559cd387920ceba92250da6c1486977396fcaddcf51abcad
+    Amended by Stats. 2025, Ch. 82, Sec. 4.   (AB 379)   Effective January 1, 2026.
+PEN-266h.xml      LAW_SECTION_TBL_124889.lob a9b95a37cfaf1412a1f7cbe348ed266224a36f82c7cdbc0ad84ef37c3a554ecd
+    Amended by Stats. 2010, Ch. 709, Sec. 8.   (SB 1062)   Effective January 1, 2011.
+PEN-266i.xml      LAW_SECTION_TBL_34501.lob ba9cd916fec18c5db08d6cea4f003bd824bf593355ecc0a4e4245c8051e55488
+    Amended by Stats. 2010, Ch. 709, Sec. 9.   (SB 1062)   Effective January 1, 2011.
+PEN-316.xml       LAW_SECTION_TBL_125302.lob 36b87d858c80afc72c7976228e271f4021a25e4da7085cfecb63eefc3d16075a
+    Amended by Stats. 1989, Ch. 1360, Sec. 108.
