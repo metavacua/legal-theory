@@ -10,3 +10,8 @@ FAM-6701.xml      LAW_SECTION_TBL_27173.lob 53f7e9984c31f562392ddfa1f8772ba8a8a3
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
 FAM-6710.xml      LAW_SECTION_TBL_27174.lob c4f04f2479d1701c04203bd3967b1bb55132f19f0bbafebc7d00b1bfeeb08e6c
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+Added for the age of majority: 6500 (a minor is under 18), 6502 (age of majority).
+FAM-6500.xml      LAW_SECTION_TBL_20145.lob 0fd15b58522636ac321684b2a42579cfb457919ea458342f881994941e2c0df8
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-6502.xml      LAW_SECTION_TBL_26387.lob 573e4ff12dbe23ad344882a6e6801b1105383f5ab1030d69ff4055f10af2bb18
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.

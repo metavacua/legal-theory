@@ -103,6 +103,14 @@ if os.path.exists(caci):
         add('/akn/us-ca/doc/juryInstruction/judicialCouncil/%s/%s' % (ed.group(1), os.path.basename(p)[:-4]), p,
             'SOURCE.txt: CACI %s edition' % ed.group(1))
 
+# constitutions: the U.S. Constitution (1787) and California's (1879), with article and section as the portion
+p = os.path.join(SRC, 'us-constitution', 'constitution.txt')
+if os.path.exists(p):
+    add('/akn/us/act/constitution/1787/!main', p, 'U.S. Constitution, signed 1787 (SOURCE.txt)')
+for p in glob.glob(os.path.join(SRC, 'ca-constitution', 'CONS-*.xml')):
+    art, sec = re.match(r'CONS-([A-Z ]+)-([0-9.]+)\.xml', os.path.basename(p)).groups()
+    add('/akn/us-ca/act/constitution/1879/!main~art_%s__sec_%s' % (art.replace(' ', ''), sec), p, 'Cal. Const. (1879), art. %s, sec. %s' % (art, sec))
+
 # EDD information sheets
 for p in glob.glob(os.path.join(SRC, 'edd', '*.md')):
     fm = open(p, encoding='utf-8').read(1500)
