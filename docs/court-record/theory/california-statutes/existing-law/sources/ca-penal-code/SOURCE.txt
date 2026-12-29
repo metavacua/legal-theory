@@ -13,3 +13,10 @@ PEN-236.1.xml     LAW_SECTION_TBL_34593.lob 386eb7271be5b4426b5dab885e1f616ddab2
     Amended by Stats. 2024, Ch. 226, Sec. 6.   (AB 3278)   Effective January 1, 2025.
 PEN-327.xml       LAW_SECTION_TBL_125440.lob a55d0e855cc3d116df3d4108120860aadea39259ea0f4b46315d6596630823d0
     Amended by Stats. 1989, Ch. 436, Sec. 2.
+Added for false and destroyed evidence: 132 (offering false evidence), 134 (preparing false evidence), 135 (destroying or concealing evidence).
+PEN-132.xml       LAW_SECTION_TBL_34382.lob b52a1fbf465f6ca17652841a89a08b17e656c8a5795c29e6b95c5c9e2ef65e02
+    Enacted 1872.
+PEN-134.xml       LAW_SECTION_TBL_118870.lob 69dd3b1b5b67c941b01aa5354203b462192267ead885edc55d05c00a8922434c
+    Enacted 1872.
+PEN-135.xml       LAW_SECTION_TBL_118871.lob 5fabe668f573372147a74c84479b0b2695d829ff18b1ee4a91b5153f9900177a
+    Amended by Stats. 2015, Ch. 463, Sec. 1.   (AB 256)   Effective January 1, 2016.

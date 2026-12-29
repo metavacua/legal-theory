@@ -161,3 +161,10 @@ LAB-1175.xml      LAW_SECTION_TBL_54471.lob 5b4a7b192fe32e5fb2417cfc0d6dfad5b6ca
     Amended by Stats. 1979, Ch. 373.
 LAB-1199.xml      LAW_SECTION_TBL_56588.lob 32dceadaec075d235a26cae99edd70c7f3187357e91365031a3f247e3e4b2969
     Amended by Stats. 1983, Ch. 1092, Sec. 205.   Effective September 27, 1983.   Operative January 1, 1984, by Sec. 427 of Ch. 1092.
+Added for wage statements and records: 226 (itemized statement and records), 226.3 (civil penalty), 226.6 (misdemeanor), 1198.5 (personnel records).
+LAB-226.3.xml     LAW_SECTION_TBL_54449.lob 09c7f5cfacdc426822d236ce00c6a5399e13638093c5edef48f4c63b4663d603
+    Amended by Stats. 1992, Ch. 424, Sec. 1.   Effective January 1, 1993.
+LAB-226.6.xml     LAW_SECTION_TBL_54451.lob ebd49d7c4be301c6ef52b61114748bc003d277b5d7d6ebc1bbc3f58e8389e536
+    Amended by Stats. 2010, Ch. 328, Sec. 150.5.   (SB 1330)   Effective January 1, 2011.
+LAB-1198.5.xml    LAW_SECTION_TBL_13416.lob 739f784c74d721d03b9fe2dda1a8f28394a2dfdbd4eb36c58d1558efb38f4a6b
+    Amended by Stats. 2025, Ch. 654, Sec. 1.   (SB 513)   Effective January 1, 2026.

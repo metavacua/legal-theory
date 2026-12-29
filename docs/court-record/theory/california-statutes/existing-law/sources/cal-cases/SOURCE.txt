@@ -104,3 +104,8 @@ whorton-v-dillingham-202-cal-app-3d-447.json
     Whorton v. Dillingham
     https://static.case.law/cal-app-3d/202/cases/0447-01.json
     SHA-256 dee02c76f0098de5406738848c1f7c45d64f88fbbae96ac93dfdf70220a977ac
+Added for spoliation and suppression of evidence:
+cedars-sinai-v-superior-court-18-cal-4th-1.json
+    Cedars-Sinai Medical Center v. Superior Court
+    https://static.case.law/cal-4th/18/cases/0001-01.json
+    SHA-256 9e5dd53788d527182f3801518aa9de58476e0d103d7b91c8d090196bf9129225

@@ -6,3 +6,12 @@ Sections: 669 (presumption of negligence from violation of a statute or regulati
 
 EVID-669.xml      LAW_SECTION_TBL_1471.lob e204b0f2023fb2116fa4b75cc7a5b0df905c7f31b8948364ba1d2f8074e1cb71
     Added by Stats. 1967, Ch. 650.
+Added for evidence an employer had the power to produce: 412 (weaker evidence viewed with distrust), 413 (willful suppression), 500 (burden of proof), 1272 (absence of a business record).
+EVID-412.xml      LAW_SECTION_TBL_1132.lob a6336d6a601c3fd315d36b583a376bf9e17b5e227467b0db7e5d6078d841ceba
+    Enacted by Stats. 1965, Ch. 299.
+EVID-413.xml      LAW_SECTION_TBL_1133.lob 8a4adeaf7a387c093418eae6499ef8630ceafad38aa35b2a86ba2e59c9559453
+    Enacted by Stats. 1965, Ch. 299.
+EVID-500.xml      LAW_SECTION_TBL_939.lob 4deee7ecb7e26e7ca8bf9d12cc14302c2c6c072149243c78c28ce052f09c1eb2
+    Enacted by Stats. 1965, Ch. 299.
+EVID-1272.xml     LAW_SECTION_TBL_2422.lob 50b89c9593b1554ac065c6c102bab1c8d472f08199d7969e4fe4bc65ad874f60
+    Added by Stats. 1965, Ch. 299.
