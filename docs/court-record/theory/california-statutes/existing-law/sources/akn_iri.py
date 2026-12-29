@@ -46,7 +46,7 @@ for l in open(TOC, encoding='utf-8', errors='replace'):
 for d in glob.glob(os.path.join(SRC, 'ca-*-code')):
     src = open(os.path.join(d, 'SOURCE.txt'), encoding='utf-8').read().splitlines()
     for i, line in enumerate(src):
-        m = re.match(r'^([A-Z]+)-([0-9.]+)\.xml\s', line)
+        m = re.match(r'^([A-Z]+)-([0-9.]+[a-z]?)\.xml\s', line)
         if not m:
             continue
         code, sec = m.group(1), m.group(2)
