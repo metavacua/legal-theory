@@ -22,3 +22,31 @@ borello-48-cal-3d-341.json
 martinez-v-combs-49-cal-4th-35.json
     https://static.case.law/cal-4th/49/cases/0035-01.json
     SHA-256 11b5cf362b8398ca16a023c2d1058578d82700c3355062764d6cffc647968be1
+ramirez-v-yosemite-water-20-cal-4th-785.json
+    Ramirez v. Yosemite Water Company
+    https://static.case.law/cal-4th/20/cases/0785-01.json
+    SHA-256 2876ef6f73f0bbe8b346ed1f11e5977020299a005544e50b682eb9827f86a85f
+harris-v-superior-court-53-cal-4th-170.json
+    Harris v. Superior Court
+    https://static.case.law/cal-4th/53/cases/0170-01.json
+    SHA-256 259f45ef8e007d5933f36f4e5de4ea146bad7381945938e3dd16769036a37f4f
+heyen-v-safeway-216-cal-app-4th-795.json
+    Heyen v. Safeway Inc.
+    https://static.case.law/cal-app-4th/216/cases/0795-01.json
+    SHA-256 b049f6f5274c2532830b9f86c8a4f3d5c743c9c5f4bad8fdee801be76d90d8d3
+ups-wage-and-hour-cases-190-cal-app-4th-1001.json
+    Taylor v. United Parcel Service Inc.
+    https://static.case.law/cal-app-4th/190/cases/1001-01.json
+    SHA-256 69254106623597c47d8a5b1cf5948a93c05eca234c30d825264bc48c7c99beba
+rhea-v-general-atomics-227-cal-app-4th-1560.json
+    Rhea v. General Atomics
+    https://static.case.law/cal-app-4th/227/cases/1560-01.json
+    SHA-256 585023b940801cd8aff36ec423876a4f5c2c18c599f34bfcb768ea631138a2a9
+negri-v-koning-216-cal-app-4th-392.json
+    Negri v. Koning & Associates
+    https://static.case.law/cal-app-4th/216/cases/0392-01.json
+    SHA-256 2c544658403a86db55542820434c07e85870e82909c63a03d467e54124415f46
+kettenring-v-lausd-167-cal-app-4th-507.json
+    Kettenring v. Los Angeles Unified School District
+    https://static.case.law/cal-app-4th/167/cases/0507-01.json
+    SHA-256 6b84e5403e670121f5ddc35e112147b726d85cdd3e455813fc76a223840db208
