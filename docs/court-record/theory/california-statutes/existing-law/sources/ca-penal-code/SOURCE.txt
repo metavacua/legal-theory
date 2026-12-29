@@ -29,3 +29,10 @@ PEN-266i.xml      LAW_SECTION_TBL_34501.lob ba9cd916fec18c5db08d6cea4f003bd824bf
     Amended by Stats. 2010, Ch. 709, Sec. 9.   (SB 1062)   Effective January 1, 2011.
 PEN-316.xml       LAW_SECTION_TBL_125302.lob 36b87d858c80afc72c7976228e271f4021a25e4da7085cfecb63eefc3d16075a
     Amended by Stats. 1989, Ch. 1360, Sec. 108.
+Added for obscenity and the criminal employment of minors: 311 (definitions; obscene matter, the Miller test as codified), 311.4 (hiring or employing a minor in obscene matter or sexual conduct), 266j (procurement of a child under 16 for lewd acts), 236.1 (human trafficking, forced labor and commercial sex acts).
+PEN-311.xml       LAW_SECTION_TBL_34553.lob 9b4863066654c781601be57ba5544d182b8259ac6f5b357f610f7b4b15fb1b8a
+    Amended by Stats. 2024, Ch. 926, Sec. 2.   (AB 1831)   Effective January 1, 2025.
+PEN-311.4.xml     LAW_SECTION_TBL_34473.lob a73d375533fcdd7d70d276a5181e73ab6eb881d6d4e2f3035807252969d3c140
+    Amended by Stats. 2024, Ch. 929, Sec. 3.   (SB 1381)   Effective January 1, 2025.
+PEN-266j.xml      LAW_SECTION_TBL_118974.lob 0e180884bc1e50542882eef2b99d5cef9d24143f8194d5ae2a631982d5d59788
+    Amended by Stats. 1987, Ch. 1068, Sec. 1.

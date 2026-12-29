@@ -171,3 +171,14 @@ LAB-1198.5.xml    LAW_SECTION_TBL_13416.lob 739f784c74d721d03b9fe2dda1a8f28394a2
 Added for the contract of employment (2750 and 2751 were already saved): 2922 (employment with no specified term).
 LAB-2922.xml      LAW_SECTION_TBL_55388.lob 626b36a3dcfe4b3125e97ca071134e8849c2006a293683916c46fb2594b3c06d
     Amended by Stats. 1971, Ch. 1607.
+Added for child labor: 1290 (minors in prohibited employment), 1294 (occupations barred to minors under 16), 1308 and 1309 (exhibiting, using or employing minors for prohibited purposes), 1391 (hours of minors).
+LAB-1290.xml      LAW_SECTION_TBL_13471.lob 13ef71c48ceb50b17f274145c818f8ac6c200e762995eee43c7623650b872357
+    Amended by Stats. 2017, Ch. 561, Sec. 148.   (AB 1516)   Effective January 1, 2018.
+LAB-1294.xml      LAW_SECTION_TBL_56130.lob 12cc25fdc2d354c3b63bbff3068e870ae6d85eeeb69981a8b10af69ae50be81a
+    Amended by Stats. 1994, Ch. 1175, Sec. 8.   Effective January 1, 1995.
+LAB-1308.xml      LAW_SECTION_TBL_13639.lob ecf351028525c9eb8497a2b6b26b7d5dd50c9c78766e1d6ec45c43f508cf795b
+    Amended by Stats. 2017, Ch. 561, Sec. 156.   (AB 1516)   Effective January 1, 2018.
+LAB-1309.xml      LAW_SECTION_TBL_56064.lob 4142745ef984534847b16ae6b550b3e13b08efbb4d56ea9c43b22e9a2d20be0f
+    Amended by Stats. 2017, Ch. 561, Sec. 159.   (AB 1516)   Effective January 1, 2018.
+LAB-1391.xml      LAW_SECTION_TBL_13682.lob a78276146c70f968076630870966febee7fca73cc77c7614fcf0334a5af59122
+    Amended by Stats. 2017, Ch. 561, Sec. 165.   (AB 1516)   Effective January 1, 2018.
