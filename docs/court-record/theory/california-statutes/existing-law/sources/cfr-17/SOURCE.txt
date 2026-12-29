@@ -1,0 +1,6 @@
+Title 17 of the Code of Federal Regulations (Commodity and Securities Exchanges), annual edition of April 1, 2025, from the
+U.S. Government Publishing Office's bulk XML, taken unchanged. Read 2026-12-29.
+CFR-2025-title17-vol5-sec275-202a11G-1.xml  fcb84e21c95be1d85b0f8f3f380b52577b2de84103d91c4487f113672dc18df3
+    https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol5/xml/CFR-2025-title17-vol5-sec275-202a11G-1.xml
+    17 C.F.R. § 275.202(a)(11)(G)-1, the SEC's family office rule: defines "family office", "family client", "family member"
+    and "key employee" (the definitions the repository's family-office research uses).

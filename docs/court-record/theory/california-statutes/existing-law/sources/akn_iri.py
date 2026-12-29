@@ -83,8 +83,8 @@ for p in [q for q in glob.glob(os.path.join(SRC, 'cal-cases', '*.txt')) if not q
     add('/akn/us-ca/judgment/%s/%s/%s' % (camel(court), date, dk.group(1)), p, '%s; filed %s; %s' % (court, date, dk.group(1)))
 
 # federal regulations: govinfo file names
-for p in glob.glob(os.path.join(SRC, 'cfr-29', '*.xml')):
-    m = re.search(r'CFR-(\d{4})-title(\d+)-vol\d+-sec(\d+)-(\d+)', p)
+for p in glob.glob(os.path.join(SRC, 'cfr-29', '*.xml')) + glob.glob(os.path.join(SRC, 'cfr-17', '*.xml')):
+    m = re.search(r'CFR-(\d{4})-title(\d+)-vol\d+-sec(\d+)-([0-9A-Za-z]+(?:-\d+)?)\.xml', p)
     add('/akn/us/act/regulation/cfr/%s/%s-%s.%s' % m.groups(), p, os.path.basename(p))
 
 # DLSE manual

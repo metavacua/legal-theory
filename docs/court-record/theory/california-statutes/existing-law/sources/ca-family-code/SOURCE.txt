@@ -24,3 +24,16 @@ FAM-6752.xml      LAW_SECTION_TBL_20154.lob 064fe788cb7f12c9f1e30394435e02a8f230
     Amended by Stats. 2019, Ch. 115, Sec. 75.   (AB 1817)   Effective January 1, 2020.
 FAM-6753.xml      LAW_SECTION_TBL_20155.lob 802831d35531b08aeb378db1df5dd700a9023231fec60f86602808adfa4bdca8
     Amended by Stats. 2003, Ch. 667, Sec. 3.   Effective January 1, 2004.
+Added for parents' and spouses' positions as fiduciaries toward family members: 7500 (parents entitled to a minor's services and earnings), 7502, 7503 (the employer pays a minor's earnings to the minor until a parent claims them), 7504, 3900 (duty of support), 721 (spouses subject to the rules governing fiduciary relationships).
+FAM-7500.xml      LAW_SECTION_TBL_27156.lob 0137e39f8652dd8bde5d4e2a9d5fc8853a14e7835f6d0537cbfc83c9a68c1ae7
+    Amended by Stats. 1999, Ch. 940, Sec. 8.   Effective January 1, 2000.
+FAM-7502.xml      LAW_SECTION_TBL_19876.lob f871749996914ec6ce9fba4341b46ca88ea5e6874cfba88ec80e16539e6294af
+    Added by Stats. 1993, Ch. 219, Sec. 165.   Effective January 1, 1994.
+FAM-7503.xml      LAW_SECTION_TBL_19877.lob 989e05c17426fd095495d0cae73bb6fd80280401515b853b81851dea7245e787
+    Added by Stats. 1993, Ch. 219, Sec. 166.   Effective January 1, 1994.
+FAM-7504.xml      LAW_SECTION_TBL_27158.lob c5e3ed55854ed9b14f26d71477537267b645083e4f2fe35b6ce14f5f8fedaaad
+    Added by Stats. 1993, Ch. 219, Sec. 167.   Effective January 1, 1994.
+FAM-3900.xml      LAW_SECTION_TBL_25733.lob 2893c23b6c1db849f2df314a0abc1e38585523704a11f8f17bbc289b7064352b
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-721.xml       LAW_SECTION_TBL_21911.lob 15c4e7fe70b4146aa13b4df4b0fed2eda783ee2be263c88e82ab63a4b114a9f3
+    Amended by Stats. 2019, Ch. 43, Sec. 1.   (AB 327)   Effective January 1, 2020.
