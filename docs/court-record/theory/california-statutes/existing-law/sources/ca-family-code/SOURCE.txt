@@ -37,3 +37,16 @@ FAM-3900.xml      LAW_SECTION_TBL_25733.lob 2893c23b6c1db849f2df314a0abc1e385855
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
 FAM-721.xml       LAW_SECTION_TBL_21911.lob 15c4e7fe70b4146aa13b4df4b0fed2eda783ee2be263c88e82ab63a4b114a9f3
     Amended by Stats. 2019, Ch. 43, Sec. 1.   (AB 327)   Effective January 1, 2020.
+Added for the argument that the parent's entitlement to a child's services and earnings is inconsistent with the parent's fiduciary position: 3011 and 3020 (child's health, safety and welfare as the primary concern), 7505 (when parental authority ceases), 7050, 7002 and 7110 (emancipation).
+FAM-3011.xml      LAW_SECTION_TBL_8661.lob d4904043270adcda110b728885abab375015319a160fba8aaf9c01011b803de8
+    Amended by Stats. 2026, Ch. 848, Sec. 1.   (SB 1364)   Effective January 1, 2027.
+FAM-3020.xml      LAW_SECTION_TBL_23567.lob 2b265f8d2fc6e3f850f681749957357b325d92e3ce29fd8fb3d45db18f741213
+    Amended by Stats. 2019, Ch. 551, Sec. 2.   (SB 495)   Effective January 1, 2020.
+FAM-7505.xml      LAW_SECTION_TBL_27159.lob 99684c03356e514af795b3ab998fb1828aa639c3603731341fc8204e68d0bf56
+    Added by Stats. 1993, Ch. 219, Sec. 168.   Effective January 1, 1994.
+FAM-7050.xml      LAW_SECTION_TBL_20186.lob 3e2ea99e48f5d887a0a39ef75e5514916a66d9aac9fd4aa1771f888edf842855
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-7002.xml      LAW_SECTION_TBL_27160.lob 7c3c51033465412c94d52cb9540dc1e72e8402ece3103b2baabc2ccd647b3d54
+    Amended by Stats. 2018, Ch. 660, Sec. 9.   (SB 273)   Effective January 1, 2019.
+FAM-7110.xml      LAW_SECTION_TBL_27162.lob 4ffed52c9329b49900e8186c07c7bb641e2528ac34ecb10e226500e46143833c
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
