@@ -50,3 +50,19 @@ kettenring-v-lausd-167-cal-app-4th-507.json
     Kettenring v. Los Angeles Unified School District
     https://static.case.law/cal-app-4th/167/cases/0507-01.json
     SHA-256 6b84e5403e670121f5ddc35e112147b726d85cdd3e455813fc76a223840db208
+morillion-v-royal-packing-22-cal-4th-575.json
+    Morillion v. Royal Packing Co.
+    https://static.case.law/cal-4th/22/cases/0575-01.json
+    SHA-256 3b7e1cbb5b0922586c8511ac35153a6c9b0845a939ce5cb851d32e3d1334fce3
+brinker-v-superior-court-53-cal-4th-1004.json
+    Brinker Restaurant Corp. v. Superior Court
+    https://static.case.law/cal-4th/53/cases/1004-01.json
+    SHA-256 b1bfa4286006b2b5a994183d4238ad0bd005026bed8bd41a13791ee63afb9181
+anderson-v-mt-clemens-pottery-328-us-680.json
+    Anderson v. Mt. Clemens Pottery Co.
+    https://static.case.law/us/328/cases/0680-01.json
+    SHA-256 b9ffb1a67e9c7a3a1c2f286222cf41c0a4988a0c9e46f8cbe3fb3b73ef71dac7
+hernandez-v-mendoza-199-cal-app-3d-721.json
+    Hernandez v. Mendoza
+    https://static.case.law/cal-app-3d/199/cases/0721-01.json
+    SHA-256 b7132327b83b8643db5efa50003f39de962150666b3d50f54d6a512e499e7a62

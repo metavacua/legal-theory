@@ -139,3 +139,16 @@ LAB-1702.1.xml    LAW_SECTION_TBL_55931.lob b9f930c791ec963074d7e6633ceedaddfbd4
     Added by Stats. 2009, Ch. 286, Sec. 3.   (AB 1319)   Effective January 1, 2010.
 LAB-201.3.xml     LAW_SECTION_TBL_6778.lob bbd714e3cefce136fd18b492e74a15be191bb064eba6ba8c5f1e63273d6d59a6
     Amended by Stats. 2017, Ch. 561, Sec. 142.   (AB 1516)   Effective January 1, 2018.
+Added for records, notice at hiring, misclassification and the presumption of employment: 1174 and 1174.5 (records), 226.8 (willful misclassification), 2753 (advising misclassification), 2810.5 (notice at hiring), 3357 (presumed employee).
+LAB-1174.xml      LAW_SECTION_TBL_55334.lob 738321d6c92ed96968b901cfc6c6bb6108ca0448ea640410057dac4c90ddf772
+    Amended by Stats. 2011, Ch. 655, Sec. 7.   (AB 469)   Effective January 1, 2012.
+LAB-1174.5.xml    LAW_SECTION_TBL_10031.lob 154f599a57b2f1d63e708013d6f5a6eacb4a2dcd95671264fb48e443f229ad26
+    Amended by Stats. 2000, Ch. 135, Sec. 123.   Effective January 1, 2001.
+LAB-226.8.xml     LAW_SECTION_TBL_8940.lob c2b36e831898b9c1f3954dae9051b44662592f998400923c66874cced414a919
+    Amended by Stats. 2026, Ch. 162, Sec. 4.   (SB 1444)   Effective January 1, 2027.
+LAB-2753.xml      LAW_SECTION_TBL_56700.lob 56734dc9c8a8fcc866495e7ee5b91ce2885bf29a24430b4797d6fb3db610a047
+    Added by Stats. 2011, Ch. 706, Sec. 2.   (SB 459)   Effective January 1, 2012.
+LAB-2810.5.xml    LAW_SECTION_TBL_18303.lob aece98ada807b9b0c482ac9018305a99821db3247c8537dd577cc4960dfce2ba
+    Amended by Stats. 2023, Ch. 451, Sec. 2.   (AB 636)   Effective January 1, 2024.
+LAB-3357.xml      LAW_SECTION_TBL_18416.lob 123316c4d62c41e80e5caa54eb350d1b4f760730a6679b82424a852eb622caf2
+    Enacted by Stats. 1937, Ch. 90.

@@ -34,3 +34,16 @@ CIV-1925.xml      LAW_SECTION_TBL_33834.lob 19f9355b6c26694deab5bd31d4815cfe784f
     Enacted 1872.
 CIV-1940.xml      LAW_SECTION_TBL_33947.lob d897d938668e85a2cab7ad2abf362f53ce48e1220eb8ba380664e94fe6855e7f
     Amended by Stats. 1996, Ch. 1023, Sec. 28.   Effective September 29, 1996.
+Added for contracts formed by conduct and the maxims of jurisprudence: 1621 (implied contract), 1636 (mutual intention), 3517 (own wrong), 3519 (not forbidding what is done on one's behalf), 3521 (benefit and burden), 3523 (a remedy for every wrong).
+CIV-1621.xml      LAW_SECTION_TBL_45621.lob 51169d4d07876cd4681d550cbc2cff1e055d180f18178ef6e524a379ae4aa933
+    Enacted 1872.
+CIV-1636.xml      LAW_SECTION_TBL_45487.lob c2bf81f68e2979a5922ccf579cfcb0d8b0d6e0ce7fadc540d59113261de5179a
+    Enacted 1872.
+CIV-3517.xml      LAW_SECTION_TBL_47598.lob d4f1354d8fb39acdb57604834f2a63e9612647b15b49e016a8bdf8deb030ed89
+    Amended by Stats. 2024, Ch. 812, Sec. 4.   (AB 1899)   Effective January 1, 2025.
+CIV-3519.xml      LAW_SECTION_TBL_47599.lob e3a80e9ac5deb8c143e1ef9d8bef42c78e721b8e23dd9d4894d65c0b8584a111
+    Amended by Stats. 2024, Ch. 812, Sec. 6.   (AB 1899)   Effective January 1, 2025.
+CIV-3521.xml      LAW_SECTION_TBL_47602.lob 622b1f0b4d0c767d0f93e3deb77c04a9a36f94e4f86328cc822cbe7016fa8901
+    Amended by Stats. 2024, Ch. 812, Sec. 7.   (AB 1899)   Effective January 1, 2025.
+CIV-3523.xml      LAW_SECTION_TBL_47603.lob b9bab4206162a28098fc28030bafaa3789910c986fc8ea54a9ad9e1653bb346b
+    Enacted 1872.
