@@ -1,0 +1,1132 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <act name="wageOrder">
+    <meta>
+      <identification source="#editor">
+        <FRBRWork>
+          <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/!main"/>
+          <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001"/>
+          <FRBRalias name="ccr" value="Cal. Code Regs., tit. 8, § 11150"/>
+          <FRBRdate date="2002-01-01" name="effective"/>
+          <FRBRauthor href="#iwc"/>
+          <FRBRcountry value="us-ca"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/!main"/>
+          <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01"/>
+          <FRBRdate date="2027-01-01" name="effective"/>
+          <FRBRauthor href="#iwc"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/!main.xml"/>
+          <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/main.xml"/>
+          <FRBRdate date="2026-12-26" name="transformation"/>
+          <FRBRauthor href="#editor"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#editor">
+        <TLCOrganization eId="iwc" href="/akn/ontology/organizations/us-ca/iwc" showAs="Industrial Welfare Commission"/>
+        <TLCPerson eId="editor" href="/akn/ontology/persons/mclean" showAs="Ian D.L.N. McLean"/>
+      </references>
+      <notes source="#editor">
+        <note eId="note_source">
+          <p>Text of IWC Form 1115 (Rev. 12/2026), https://www.dir.ca.gov/IWC/IWCArticle15.pdf, SHA-256 bce7d34f5bbfe3d7c5faa239053350e8ec8eb763988610a9ef7a9d22ecefc907.</p>
+        </note>
+      </notes>
+    </meta>
+    <preface>
+      <p><docAuthority>INDUSTRIAL WELFARE COMMISSION</docAuthority></p>
+      <p><docNumber>ORDER NO. 15-2001</docNumber></p>
+      <p>REGULATING</p>
+      <p><docTitle>WAGES, HOURS AND WORKING CONDITIONS IN THE HOUSEHOLD OCCUPATIONS</docTitle></p>
+      <p>(Order No. 15-2001, Effective 1-1-2001, as amended. Sections 4(A) and 10(C) amended and republished by the Department of Industrial Relations, effective January 1, 2027, pursuant to SB 3 (Chapter 4, Statutes of 2016), and section 1182.13 of the Labor Code. Section 1(A) amended pursuant to section 515.5(a)(4) of the Labor Code. Section 6 amended pursuant to SB 639 (Ch. 339, Stats. 2021).)</p>
+    </preface>
+    <preamble>
+      <p>TAKE NOTICE: To employers and representatives of persons working in industries and occupations in the State of California:</p>
+      <p>The Department of Industrial Relations amends and republishes the minimum wage and meals and lodging credits in the Industrial Welfare Commission’s Orders as a result of legislation enacted (SB 3, Ch. 4, Stats. 2016), and pursuant to section 1182.13 of the Labor Code. The department also amends and republishes: the minimum rate for exempt computer software employees in 1(A)(3)(h)(iv) pursuant to section 515.5 of the Labor Code, and the requirements for licenses to employ disabled workers in compliance with SB 639 (Ch. 399, Stats. 2021) amending sections 1191 and 1191.5 of the Labor Code. The updates, amendments and republishing make no other changes to this order.</p>
+    </preamble>
+    <body>
+      <section eId="sec_1">
+        <num>1.</num>
+        <heading>APPLICABILITY OF ORDER</heading>
+        <intro>
+          <p>This order shall apply to all persons employed in household occupations whether paid on a time, piece rate, commission, or other basis, unless such occupation is performed for an industry covered by an industry order of this Commission, except that:</p>
+        </intro>
+        <subsection eId="sec_1__subsec_A">
+          <num>(A)</num>
+          <intro>
+            <p>Provisions of Sections 3 through 12 of this order shall not apply to persons employed in administrative, executive, or professional capacities. The following requirements shall apply in determining whether an employee’s duties meet the test to qualify for an exemption from those sections:</p>
+          </intro>
+          <paragraph eId="sec_1__subsec_A__para_1">
+            <num>(1)</num>
+            <heading>Executive Exemption</heading>
+            <intro>
+              <p>A person employed in an executive capacity means any employee:</p>
+            </intro>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_a">
+              <num>(a)</num>
+              <content>
+                <p>Whose duties and responsibilities involve the management of the enterprise in which they are employed or of a customarily recognized department or subdivision thereof; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_b">
+              <num>(b)</num>
+              <content>
+                <p>Who customarily and regularly directs the work of two or more other employees therein; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_c">
+              <num>(c)</num>
+              <content>
+                <p>Who has the authority to hire or fire other employees or whose suggestions and recommendations as to the hiring or firing and as to the advancement and promotion or any other change of status of other employees will be given particular weight; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_d">
+              <num>(d)</num>
+              <content>
+                <p>Who customarily and regularly exercises discretion and independent judgment; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_e">
+              <num>(e)</num>
+              <content>
+                <p>Who is primarily engaged in duties which meet the test of the exemption. The activities constituting exempt work and non-exempt work shall be construed in the same manner as such items are construed in the following regulations under the Fair Labor Standards Act effective as of the date of this order: 29 C.F.R. Sections 541.102, 541.104-111, and 541.115-116. Exempt work shall include, for example, all work that is directly and closely related to exempt work and work which is properly viewed as a means for carrying out exempt functions. The work actually performed by the employee during the course of the workweek must, first and foremost, be examined and the amount of time the employee spends on such work, together with the employer’s realistic expectations and the realistic requirements of the job, shall be considered in determining whether the employee satisfies this requirement.</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_f">
+              <num>(f)</num>
+              <content>
+                <p>Such an employee must also earn a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. Full-time employment is defined in Labor Code Section 515(c) as 40 hours per week.</p>
+              </content>
+            </subparagraph>
+          </paragraph>
+          <paragraph eId="sec_1__subsec_A__para_2">
+            <num>(2)</num>
+            <heading>Administrative Exemption.</heading>
+            <intro>
+              <p>A person employed in an administrative capacity means any employee:</p>
+            </intro>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_a">
+              <num>(a)</num>
+              <intro>
+                <p>Whose duties and responsibilities involve either:</p>
+              </intro>
+              <clause eId="sec_1__subsec_A__para_2__subpara_a__clause_i">
+                <num>(i)</num>
+                <content>
+                  <p>The performance of office or non-manual work directly related to management policies or general business operations of their employer or their employer’s customers; or</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_2__subpara_a__clause_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The performance of functions in the administration of a school system, or educational establishment or institution, or of a department or subdivision thereof, in work directly related to the academic instruction or training carried on therein; and</p>
+                </content>
+              </clause>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_b">
+              <num>(b)</num>
+              <content>
+                <p>Who customarily and regularly exercises discretion and independent judgment; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_c">
+              <num>(c)</num>
+              <content>
+                <p>Who regularly and directly assists a proprietor, or an employee employed in a bona fide executive or administrative capacity (as such terms are defined for purposes of this section); or</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_d">
+              <num>(d)</num>
+              <content>
+                <p>Who performs under only general supervision work along specialized or technical lines requiring special training, experience, or knowledge; or</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_e">
+              <num>(e)</num>
+              <content>
+                <p>Who executes under only general supervision special assignments and tasks; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_f">
+              <num>(f)</num>
+              <content>
+                <p>Who is primarily engaged in duties which meet the test of the exemption. The activities constituting exempt work and non-exempt work shall be construed in the same manner as such terms are construed in the following regulations under the Fair Labor Standards Act effective as of the date of this order 29 C.F.R. Sections 541.201-205, 541.207-208, 541.210, and 541.215. Exempt work shall include, for example, all work that is directly and closely related to exempt work and work which is properly viewed as a means for carrying out exempt functions. The work actually performed by the employee during the course of the workweek must, first and foremost, be examined and the amount of time the employee spends on such work, together with the employer’s realistic expectations and the realistic requirements of the job, shall be considered in determining whether the employee satisfies this requirement.</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_g">
+              <num>(g)</num>
+              <content>
+                <p>Such employee must also earn a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. Full-time employment is defined in Labor Code Section 515(c) as 40 hours per week.</p>
+              </content>
+            </subparagraph>
+          </paragraph>
+          <paragraph eId="sec_1__subsec_A__para_3">
+            <num>(3)</num>
+            <heading>Professional Exemption</heading>
+            <intro>
+              <p>A person employed in a professional capacity means any employee who meets all of the following requirements:</p>
+            </intro>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_a">
+              <num>(a)</num>
+              <content>
+                <p>Who is licensed or certified by the State of California and is primarily engaged in the practice of one of the following recognized professions: law, medicine, dentistry, optometry, architecture, engineering, teaching, or accounting; or</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_b">
+              <num>(b)</num>
+              <intro>
+                <p>Who is primarily engaged in an occupation commonly recognized as a learned or artistic profession. For the purposes of this subsection, “learned or artistic profession” means an employee who is primarily engaged in the performance of:</p>
+              </intro>
+              <clause eId="sec_1__subsec_A__para_3__subpara_b__clause_i">
+                <num>(i)</num>
+                <content>
+                  <p>Work requiring knowledge of an advanced type in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction and study, as distinguished from a general academic education and from an apprenticeship, and from training in the performance of routine mental, manual, or physical processes, or work that is an essential part of or necessarily incident to any of the above work; or</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_b__clause_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Work that is original and creative in character in a recognized field of artistic endeavor (as opposed to work which can be produced by a person endowed with general manual or intellectual ability and training), and the result of which depends primarily on the invention, imagination, or talent of the employee or work that is an essential part of or necessarily incident to any of the above work; and</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_b__clause_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>Whose work is predominantly intellectual and varied in character (as opposed to routine mental, manual, mechanical, or physical work) and is of such character that the output produced or the result accomplished cannot be standardized in relation to a given period of time.</p>
+                </content>
+              </clause>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_c">
+              <num>(c)</num>
+              <content>
+                <p>Who customarily and regularly exercises discretion and independent judgment in the performance of duties set forth in subparagraphs (a) and (b).</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_d">
+              <num>(d)</num>
+              <content>
+                <p>Who earns a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment.</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_e">
+              <num>(e)</num>
+              <content>
+                <p>Subparagraph (b) above is intended to be construed in accordance with the following provisions of federal law as they existed as of the date of this order: 29 C.F.R. Sections 541.207, 541.301(a)-(d), 541.302, 541.306, 541.307, 541.308, and 541.310.</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_f">
+              <num>(f)</num>
+              <content>
+                <p>Notwithstanding the provisions of this subparagraph, pharmacists employed to engage in the practice of pharmacy, and registered nurses employed to engage in the practice of nursing, shall not be considered exempt professional employees, nor shall they be considered exempt from coverage for the purposes of this subparagraph unless they individually meet the criteria established for exemption as executive or administrative employees.</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_g">
+              <num>(g)</num>
+              <intro>
+                <p>Subparagraph (f) above shall not apply to the following advanced practice nurses:</p>
+              </intro>
+              <clause eId="sec_1__subsec_A__para_3__subpara_g__clause_i">
+                <num>(i)</num>
+                <content>
+                  <p>Certified nurse midwives who are primarily engaged in performing duties for which certification is required pursuant to Article 2.5 (commencing with Section 2746) of Chapter 6 of Division 2 of the Business and Professions Code.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_g__clause_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Certified nurse anesthetists who are primarily engaged in performing duties for which certification is required pursuant to Article 7 (commencing with Section 2825) of Chapter 6 of Division 2 of the Business and Professions Code.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_g__clause_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>Certified nurse practitioners who are primarily engaged in performing duties for which certification is required pursuant to Article 8 (commencing with Section 2834) of Chapter 6 of Division 2 of the Business and Professions Code.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_g__clause_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>Nothing in this subparagraph shall exempt the occupations set forth in clauses (i), (ii), and (iii) from meeting the requirements of subsection 1(A)(3)(a)-(d) above.</p>
+                </content>
+              </clause>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_h">
+              <num>(h)</num>
+              <intro>
+                <p>Except, as provided in subparagraph (i), an employee in the computer software field who is paid on an hourly basis shall be exempt, if all of the following apply:</p>
+              </intro>
+              <clause eId="sec_1__subsec_A__para_3__subpara_h__clause_i">
+                <num>(i)</num>
+                <content>
+                  <p>The employee is primarily engaged in work that is intellectual or creative and requires the exercise of discretion and independent judgment.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_h__clause_ii">
+                <num>(ii)</num>
+                <content>
+                  <blockList eId="sec_1__subsec_A__para_3__subpara_h__clause_ii__list_1">
+                    <listIntroduction>The employee is primarily engaged in duties that consist of one or more of the following:</listIntroduction>
+                    <item eId="sec_1__subsec_A__para_3__subpara_h__clause_ii__list_1__item_1">
+                      <num>–</num>
+                      <p>The application of systems analysis techniques and procedures, including consulting with users, to determine hardware, software, or system functional specifications.</p>
+                    </item>
+                    <item eId="sec_1__subsec_A__para_3__subpara_h__clause_ii__list_1__item_2">
+                      <num>–</num>
+                      <p>The design, development, documentation, analysis, creation, testing, or modification of computer systems or programs, including prototypes, based on and related to user or system design specifications.</p>
+                    </item>
+                    <item eId="sec_1__subsec_A__para_3__subpara_h__clause_ii__list_1__item_3">
+                      <num>–</num>
+                      <p>The documentation, testing, creation, or modification of computer programs related to the design of software or hardware for computer operating systems.</p>
+                    </item>
+                  </blockList>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_h__clause_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>The employee is highly skilled and is proficient in the theoretical and practical application of highly specialized information to computer systems analysis, programming, and software engineering. A job title shall not be determinative of the applicability of this exemption.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_h__clause_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>The employee’s hourly rate of pay is not less than sixty-one dollars and three cents ($61.03), effective January 1, 2027 The Office of the Director, Department of Industrial Relations shall adjust this pay rate on October 1 of each year to be effective on January 1 of the following year by an amount equal to the percentage increase in the California Consumer Price Index for Urban Wage Earners and Clerical Workers.<authorialNote marker="1" placement="bottom" eId="sec_1__subsec_A__para_3__subpara_h__clause_iv__authorialNote_1"><p>Pursuant to Labor Code section 515.5, subdivision (a)(4), the Office of the Director - Research, Department of Industrial Relations, adjusts this hourly rate on October 1 of each year to be effective on January 1, of the following year, and may be obtained at https://www.dir.ca.gov/oprl/ComputerSoftware.htm or by mail from the Department of Industrial Relations.</p></authorialNote></p>
+                </content>
+              </clause>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_i">
+              <num>(i)</num>
+              <intro>
+                <p>The exemption provided in subparagraph (h) does not apply to an employee if any of the following apply:</p>
+              </intro>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_i">
+                <num>(i)</num>
+                <content>
+                  <p>The employee is a trainee or employee in an entry-level position who is learning to become proficient in the theoretical and practical application of highly specialized information to computer systems analysis, programming, and software engineering.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The employee is in a computer-related occupation but has not attained the level of skill and expertise necessary to work independently and without close supervision.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>The employee is engaged in the operation of computers or in the manufacture, repair, or maintenance of computer hardware and related equipment.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>The employee is an engineer, drafter, machinist, or other professional whose work is highly dependent upon or facilitated by the use of computers and computer software programs and who is skilled in computer-aided design software, including CAD/CAM, but who is not in a computer systems analysis or programming occupation.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_v">
+                <num>(v)</num>
+                <content>
+                  <p>The employee is a writer engaged in writing material, including box labels, product descriptions, documentation, promotional material, setup and installation instructions, and other similar written information, either for print or for on screen media or who writes or provides content material intended to be read by customers, subscribers, or visitors to computer-related media such as the World Wide Web or CD-ROMs.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_vi">
+                <num>(vi)</num>
+                <content>
+                  <p>The employee is engaged in any of the activities set forth in subparagraph (h) for the purpose of creating imagery for effects used in the motion picture, television, or theatrical industry.</p>
+                </content>
+              </clause>
+            </subparagraph>
+          </paragraph>
+        </subsection>
+        <subsection eId="sec_1__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>Except as provided in Sections 1, 2, 4, 10, and 15, the provisions of this order shall not apply to personal attendants. The provisions of this order shall not apply to any person under the age of 18 who is employed as a baby sitter for a minor child of the employer in the employer’s home.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_1__subsec_C">
+          <num>(C)</num>
+          <content>
+            <p>The provisions of this order shall not apply to any individual who is the parent, spouse, child, or legally adopted child of the employer.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_1__subsec_D">
+          <num>(D)</num>
+          <content>
+            <p>The provisions of this order shall not apply to any individual participating in a national service program, such as AmeriCorps, carried out using assistance provided under Section 12571 of Title 42 of the United States Code. (See Stats. 2000, Ch. 365, amending Labor Code Section 1171.)</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_2">
+        <num>2.</num>
+        <heading>DEFINITIONS</heading>
+        <subsection eId="sec_2__subsec_A">
+          <num>(A)</num>
+          <content>
+            <p>An “<def>alternative workweek schedule</def>” means any regularly scheduled workweek requiring an employee to work more than eight (8) hours in a 24-hour period.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>“<def>Commission</def>” means the Industrial Welfare Commission of the State of California.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_C">
+          <num>(C)</num>
+          <content>
+            <p>“<def>Division</def>” means the Division of Labor Standards Enforcement of the State of California.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_D">
+          <num>(D)</num>
+          <content>
+            <p>“<def>Emergency</def>” means an unpredictable or unavoidable occurrence at unscheduled intervals requiring immediate action.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_E">
+          <num>(E)</num>
+          <content>
+            <p>“<def>Employ</def>” means to engage, suffer, or permit to work.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_F">
+          <num>(F)</num>
+          <content>
+            <p>“<def>Employee</def>” means any person employed by an employer.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_G">
+          <num>(G)</num>
+          <content>
+            <p>”<def>Employer</def>” means any person as defined in Section 18 of the Labor Code, who directly or indirectly, or through an agent or any other person, employs or exercises control over the wages, hours, or working conditions of any person.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_H">
+          <num>(H)</num>
+          <content>
+            <p>“<def>Hours worked</def>” means the time during which an employee is subject to the control of an employer, and includes all the time the employee is suffered or permitted to work, whether or not required to do so.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_I">
+          <num>(I)</num>
+          <content>
+            <p>“<def>Household Occupations</def>” means all services related to the care of persons or maintenance of a private household or its premises by an employee of a private householder. Said occupations shall include but not be limited to the following: butlers, chauffeurs, companions, cooks, day workers, gardeners, graduate nurses, grooms, house cleaners, housekeepers, maids, practical nurses, tutors, valets, and other similar occupations.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_J">
+          <num>(J)</num>
+          <content>
+            <p>“<def>Personal attendant</def>” includes baby sitters and means any person employed by a private householder or by any third party employer recognized in the health care industry to work in a private household, to supervise, feed, or dress a child or person who by reason of advanced age, physical disability, or mental deficiency needs supervision. The status of “personal attendant” shall apply when no significant amount of work other than the foregoing is required.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_K">
+          <num>(K)</num>
+          <content>
+            <p>“<def>Minor</def>” means, for the purpose of this order, any person under the age of 18 years.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_L">
+          <num>(L)</num>
+          <content>
+            <p>“<def>Primarily</def>” as used in Section 1, Applicability, means more than one-half the employee’s work time.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_M">
+          <num>(M)</num>
+          <content>
+            <p>“<def>Shift</def>” means designated hours of work by an employee, with a designated beginning time and quitting time.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_N">
+          <num>(N)</num>
+          <content>
+            <p>“<def>Split shift</def>” means a work schedule, which is interrupted by non-paid non-working periods established by the employer, other than bona fide rest or meal periods.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_O">
+          <num>(O)</num>
+          <content>
+            <p>“<def>Teaching</def>” means, for the purpose of Section 1 of this order, the profession of teaching under a certificate from the Commission for Teacher Preparation and Licensing or teaching in an accredited college or university.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_P">
+          <num>(P)</num>
+          <content>
+            <p>“<def>Wages</def>” includes all amounts for labor performed by employees of every description, whether the amount is fixed or ascertained by the standard of time, task, piece, commission basis, or other method of calculation.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_Q">
+          <num>(Q)</num>
+          <content>
+            <p>“<def>Workday</def>” and “day” mean any consecutive 24-hour period beginning at the same time each calendar day.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_R">
+          <num>(R)</num>
+          <content>
+            <p>“<def>Workweek</def>” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_3">
+        <num>3.</num>
+        <heading>HOURS AND DAYS OF WORK</heading>
+        <subsection eId="sec_3__subsec_A">
+          <num>(A)</num>
+          <intro>
+            <p>A LIVE-IN employee shall have at least twelve (12) consecutive hours free of duty during each workday of twenty-four (24) hours, and the total span of hours for a day of work shall be no more than twelve (12) hours, except under the following conditions:</p>
+          </intro>
+          <paragraph eId="sec_3__subsec_A__para_1">
+            <num>(1)</num>
+            <content>
+              <p>The employee shall have at least three (3) hours free of duty during the 12 hours span of work. Such off-duty hours need not be consecutive, and the schedule for same shall be set by mutual agreement of employer and employee, provided that</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_3__subsec_A__para_2">
+            <num>(2)</num>
+            <content>
+              <p>An employee who is required or permitted to work during scheduled off-duty hours or during the 12 consecutive off-duty hours shall be compensated at the rate of one and one-half (1<sup>1</sup>/<sub>2</sub>) times the employee’s regular rate of pay for all such hours worked.</p>
+            </content>
+          </paragraph>
+        </subsection>
+        <subsection eId="sec_3__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>No LIVE-IN employee shall be required to work more than five (5) days in any one workweek without a day off of not less than 24 consecutive hours except in an emergency as defined in subsection 2(D), provided that the employee is compensated for time worked in excess of five (5) workdays in any workweek at one and one-half (1<sup>1</sup>/<sub>2</sub>) times the employee’s regular rate of pay for hours worked up to and including nine (9) hours. Time worked in excess of nine (9) hours on the sixth (6<sup>th</sup>) and seventh (7<sup>th</sup>) workdays shall be compensated at double the employee’s regular rate of pay.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_3__subsec_C">
+          <num>(C)</num>
+          <intro>
+            <p>The following overtime provisions are applicable to non-LIVE-IN employees 18 years of age or over and to employees 16 or 17 years of age who are not required by law to attend school and are not otherwise prohibited by law from engaging in the subject work. Such employees shall not be employed more than eight (8) hours in any workday or more than 40 hours in any workweek unless the employee receives one and one-half (1<sup>1</sup>/<sub>2</sub>) times such employee’s regular rate of pay for all hours worked over 40 hours in the workweek. Eight (8) hours of labor constitutes a day’s work. Employment beyond eight (8) hours in any workday or more than six (6) days in any workweek is permissible provided the employee is compensated for such overtime at not less than:</p>
+          </intro>
+          <paragraph eId="sec_3__subsec_C__para_1">
+            <num>(1)</num>
+            <content>
+              <p>One and one-half (1<sup>1</sup>/<sub>2</sub>) times the employee’s regular rate of pay for all hours worked in excess of eight (8) hours up to and including 12 hours in any workday, and for the first eight (8) hours worked on the seventh (7<sup>th</sup>) consecutive day of work in a workweek; and</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_3__subsec_C__para_2">
+            <num>(2)</num>
+            <content>
+              <p>Double the employee’s regular rate of pay for all hours worked in excess of 12 hours in any workday and for all hours worked in excess of eight (8) hours on the seventh (7<sup>th</sup>) consecutive day of work in a workweek.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_3__subsec_C__para_3">
+            <num>(3)</num>
+            <content>
+              <p>The overtime rate of compensation required to be paid to a nonexempt full-time salaried employee shall be computed by using the employee’s regular hourly salary as one-fortieth (1/40) of the employee’s weekly salary.</p>
+            </content>
+          </paragraph>
+        </subsection>
+        <subsection eId="sec_3__subsec_D">
+          <num>(D)</num>
+          <content>
+            <p>One and one-half (1<sup>1</sup>/<sub>2</sub>) times a minor’s regular rate of pay shall be paid for all work over forty (40) hours in any workweek except minors 16 and 17 years old who are not required by law to attend school and may therefore be employed for the same hours as an adult are subject to subsections (A) and (B), or (C) above.</p>
+          </content>
+        </subsection>
+        <hcontainer eId="sec_3__hcontainer_1" name="note">
+          <content>
+            <p>(VIOLATIONS OF CHILD LABOR LAWS are subject to civil penalties of from $500 to $10,000 as well as to criminal penalties. Refer to Labor Code Sections 1285 to 1312 and 1390 to 1399 for additional restrictions on the employment of minors and for descriptions of criminal and civil penalties for violation of the child labor laws. Employers should ask school districts about any required work permits.)</p>
+          </content>
+        </hcontainer>
+        <subsection eId="sec_3__subsec_E">
+          <num>(E)</num>
+          <content>
+            <p>An employee may be employed on seven (7) workdays in one workweek with no overtime pay required when the total hours of employment during such workweek do not exceed thirty (30) and the total hours of employment in any one workday thereof do not exceed six (6).</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_3__subsec_F">
+          <num>(F)</num>
+          <content>
+            <p>The provisions of Labor Code Sections 551 and 552 regarding one (1) day’s rest in seven (7) shall not be construed to prevent an accumulation of days of rest when the nature of the employment reasonably requires the employee to work seven (7) or more consecutive days; provided, however, that in each calendar month, the employee shall receive the equivalent of one (1) day’s rest in seven (7).</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_3__subsec_G">
+          <num>(G)</num>
+          <content>
+            <p>Except as provided in subsections (D) and (F), this section shall not apply to any employee covered by a valid collective bargaining agreement if the agreement expressly provides for the wages, hours of work, and working conditions of the employees, and if the agreement provides premium wage rates for all overtime hours worked and a regular hourly rate of pay for those employees of not less than 30 percent more than the state minimum wage.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_3__subsec_H">
+          <num>(H)</num>
+          <content>
+            <p>Notwithstanding subsection (G) above, where the employer and a labor organization representing employees of the employer have entered into a valid collective bargaining agreement pertaining to the hours of work of the employees, the requirement regarding the equivalent of one (1) day’s rest in seven (7) (see subsection (F) above) shall apply, unless the agreement expressly provides otherwise.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_3__subsec_I">
+          <num>(I)</num>
+          <content>
+            <p>If an employer approves a written request of an employee to make up work time that is or would be lost as a result of a personal obligation of the employee, the hours of that makeup work time, if performed in the same workweek in which the work time was lost, may not be counted toward computing the total number of hours worked in a day for purposes of the overtime requirements, except for hours in excess of eleven (11) hours of work in one (1) day or 40 hours of work in one (1) workweek. If an employee knows in advance that they will be requesting makeup time for a personal obligation that will recur at a fixed time over a succession of weeks, the employee may request to make up work time for up to four (4) weeks in advance; provided, however, that the makeup work must be performed in the same week that the work time was lost. An employee shall provide a signed written request for each occasion that the employee makes a request to make up work time pursuant to this subsection. While an employer may inform an employee of this makeup time option, the employer is prohibited from encouraging or otherwise soliciting an employee to request the employer’s approval to take personal time off and make up the work hours within the same workweek pursuant to this subsection.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_4">
+        <num>4.</num>
+        <heading>MINIMUM WAGES</heading>
+        <subsection eId="sec_4__subsec_A">
+          <num>(A)</num>
+          <intro>
+            <p>Every employer, regardless of the number of employees, shall pay to each employee wages not less than the following:</p>
+          </intro>
+          <paragraph eId="sec_4__subsec_A__para_1">
+            <num>(1)</num>
+            <content>
+              <p>Seventeen dollars and forty cents ($17.40) per hour for all hours worked, effective January 1, 2027;</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_4__subsec_A__para_2">
+            <num>(2)</num>
+            <content>
+              <p>Sixteen dollars and ninety cents ($16.90) per hour for all hours worked, effective January 1, 2026;</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_4__subsec_A__para_3">
+            <num>(3)</num>
+            <content>
+              <p>Sixteen dollars and fifty cents ($16.50) per hour for all hours worked, effective January 1, 2025; and</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_4__subsec_A__para_4">
+            <num>(4)</num>
+            <content>
+              <p>Sixteen dollars ($16.00) per hour for all hours worked, effective January 1, 2024.</p>
+            </content>
+          </paragraph>
+          <wrapUp>
+            <p>Employees treated as employed by a single qualified taxpayer pursuant to Revenue and Taxation Code section 23626 are treated as employees of that single taxpayer. LEARNERS: Employees during their first 160 hours of employment in occupations in which they have no previous similar or related experience, may be paid not less than 85 percent of the minimum wage rounded to the nearest nickel.</p>
+          </wrapUp>
+        </subsection>
+        <subsection eId="sec_4__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>Every employer shall pay to each employee, on the established payday for the period involved, not less than the applicable minimum wage for all hours worked in the payroll period, whether the remuneration is measured by time, piece, commission, or otherwise.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_4__subsec_C">
+          <num>(C)</num>
+          <content>
+            <p>When an employee works a split shift, one (1) hour’s pay at the minimum wage shall be paid in addition to the minimum wage for that workday, except when the employee resides at the place of employment.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_4__subsec_D">
+          <num>(D)</num>
+          <content>
+            <p>The provisions of this section shall not apply to apprentices regularly indentured under the State Division of Apprenticeship Standards.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_5">
+        <num>5.</num>
+        <heading>REPORTING TIME PAY</heading>
+        <subsection eId="sec_5__subsec_A">
+          <num>(A)</num>
+          <content>
+            <p>Each workday an employee is required to report for work and does report, but is not put to work or is furnished less than half said employee’s usual or scheduled day’s work, the employee shall be paid for half the usual or scheduled day’s work, but in no event for less than two (2) hours nor more than four (4) hours, at the employee’s regular rate of pay, which shall not be less than the minimum wage.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_5__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>If an employee is required to report for work a second time in any one workday and is furnished less than two (2) hours of work on the second reporting, said employee shall be paid for two (2) hours at the employee’s regular rate of pay, which shall not be less than the minimum wage.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_5__subsec_C">
+          <num>(C)</num>
+          <intro>
+            <p>The foregoing reporting time pay provisions are not applicable when:</p>
+          </intro>
+          <paragraph eId="sec_5__subsec_C__para_1">
+            <num>(1)</num>
+            <content>
+              <p>Operations cannot commence or continue due to threats to employees or property; or when recommended by civil authorities; or</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_5__subsec_C__para_2">
+            <num>(2)</num>
+            <content>
+              <p>Public utilities fail to supply electricity, water, or gas, or there is a failure in the public utilities, or sewer system; or</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_5__subsec_C__para_3">
+            <num>(3)</num>
+            <content>
+              <p>The interruption of work is caused by an Act of God or other cause not within the employer’s control.</p>
+            </content>
+          </paragraph>
+        </subsection>
+        <subsection eId="sec_5__subsec_D">
+          <num>(D)</num>
+          <content>
+            <p>This section shall not apply to an employee on paid standby status who is called to perform assigned work at a time other than the employee’s scheduled reporting time.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_6">
+        <num>6.</num>
+        <heading>LICENSES FOR DISABLED WORKERS</heading>
+        <subsection eId="sec_6__subsec_A">
+          <num>(A)</num>
+          <content>
+            <p>An existing license may be renewed by the Division authorizing employment of a person whose earning capacity is impaired by physical disability or mental deficiency at less than the minimum wage pursuant to the requirements in Labor Code Section 1191(a). Such licenses shall be granted only upon joint application of employer and employee and employee’s representative if any. This subsection is operative only until January 1, 2025, or until the phase-out plan described in Labor Code section 1191(c) is released, whichever is later.</p>
+            <p>NOTE: The State Council on Developmental Disabilities released its first report consistent with Labor Code section 1191(c) on January 1, 2023 and has released subsequent updates. Those reports are available at https://agencyreports.ca.gov/report/53410.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_6__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>A special license may be issued to a nonprofit organization such as a sheltered workshop or rehabilitation facility fixing special minimum rates to enable the employment of such persons without requiring individual licenses of such employees. This subsection is operative only until January 1, 2025.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_6__subsec_C">
+          <num>(C)</num>
+          <content>
+            <p>All such licenses and special licenses shall be renewed on a yearly basis or more frequently at the discretion of the Division.</p>
+          </content>
+        </subsection>
+        <wrapUp>
+          <p>(See Labor Code Sections 1191 and 1191.5)</p>
+        </wrapUp>
+      </section>
+      <section eId="sec_7">
+        <num>7.</num>
+        <heading>RECORDS</heading>
+        <subsection eId="sec_7__subsec_A">
+          <num>(A)</num>
+          <intro>
+            <p>Every employer shall keep accurate information with respect to each employee including the following:</p>
+          </intro>
+          <paragraph eId="sec_7__subsec_A__para_1">
+            <num>(1)</num>
+            <content>
+              <p>Full name, home address, occupation and social security number.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_7__subsec_A__para_2">
+            <num>(2)</num>
+            <content>
+              <p>Birth date, if under 18 years, and designation as a minor.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_7__subsec_A__para_3">
+            <num>(3)</num>
+            <content>
+              <p>Time records showing when the employee begins and ends each work period. Meal periods, split shift intervals and total daily hours worked shall also be recorded. Meal periods during which operations cease and authorized rest periods need not be recorded.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_7__subsec_A__para_4">
+            <num>(4)</num>
+            <content>
+              <p>Total wages paid each payroll period, including value of board, lodging, or other compensation actually furnished to the employee.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_7__subsec_A__para_5">
+            <num>(5)</num>
+            <content>
+              <p>Total hours worked in the payroll period and applicable rates of pay. This information shall be made readily available to the employee upon reasonable request.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_7__subsec_A__para_6">
+            <num>(6)</num>
+            <content>
+              <p>When a piece rate or incentive plan is in operation, piece rates or an explanation of the incentive plan formula shall be provided to employees. An accurate production record shall be maintained by the employer.</p>
+            </content>
+          </paragraph>
+        </subsection>
+        <subsection eId="sec_7__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>Every employer shall semimonthly or at the time of each payment of wages furnish each employee, either as a detachable part of the check, draft, or voucher paying the employee’s wages, or separately, an itemized statement in writing showing: (1) all deductions; (2) the inclusive dates of the period for which the employee is paid; (3) the name of the employee or the employee’s social security number; and (4) the name of the employer, provided all deductions made on written orders of the employee may be aggregated and shown as one item.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_7__subsec_C">
+          <num>(C)</num>
+          <content>
+            <p>All required records shall be in the English language and in ink or other indelible form, properly dated, showing month, day and year, and shall be kept on file by the employer for at least three years at the place of employment or at a central location within the State of California. An employee’s records shall be available for inspection by the employee upon reasonable request.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_7__subsec_D">
+          <num>(D)</num>
+          <content>
+            <p>Clocks shall be provided in all major work areas or within reasonable distance thereto insofar as practicable.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_8">
+        <num>8.</num>
+        <heading>CASH SHORTAGE AND BREAKAGE</heading>
+        <content>
+          <p>No employer shall make any deduction from the wage or require any reimbursement from an employee for any cash shortage, breakage, or loss of equipment, unless it can be shown that the shortage, breakage, or loss is caused by a dishonest or willful act, or by the gross negligence of the employee.</p>
+        </content>
+      </section>
+      <section eId="sec_9">
+        <num>9.</num>
+        <heading>UNIFORMS AND EQUIPMENT</heading>
+        <subsection eId="sec_9__subsec_A">
+          <num>(A)</num>
+          <content>
+            <p>When uniforms are required by the employer to be worn by the employee as a condition of employment, such uniforms shall be provided and maintained by the employer. The term “uniform” includes wearing apparel and accessories of distinctive design or color.</p>
+            <p>NOTE: This section shall not apply to protective apparel regulated by the Occupational Safety and Health Standards Board.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_9__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>When tools or equipment are required by the employer or are necessary to the performance of a job, such tools and equipment shall be provided and maintained by the employer, except that an employee whose wages are at least two (2) times the minimum wage provided herein may be required to provide and maintain hand tools and equipment customarily required by the trade or craft. This subsection (B) shall not apply to apprentices regularly indentured under the State Division of Apprenticeship Standards.</p>
+            <p>NOTE: This section shall not apply to protective equipment and safety devices on tools regulated by the Occupational Safety and Health Standards Board.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_9__subsec_C">
+          <num>(C)</num>
+          <content>
+            <p>A reasonable deposit may be required as security for the return of the items furnished by the employer under provisions of subsections (A) and (B) of this section upon issuance of a receipt to the employee for such deposit. Such deposits shall be made pursuant to Section 400 and following of the Labor Code or an employer with the prior written authorization of the employee may deduct from the employee’s last check the cost of an item furnished pursuant to (A) and (B) above in the event said item is not returned. No deduction shall be made at any time for normal wear and tear. All items furnished by the employer shall be returned by the employee upon completion of the job.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_10">
+        <num>10.</num>
+        <heading>MEALS AND LODGING</heading>
+        <subsection eId="sec_10__subsec_A">
+          <num>(A)</num>
+          <content>
+            <p>“<def>Meal</def>” means an adequate, well-balanced serving of a variety of wholesome, nutritious foods.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_10__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>“<def>Lodging</def>” means living accommodations available to the employee for full-time occupancy which are adequate, decent, and sanitary according to usual and customary standards. Employees shall not be required to share a bed.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_10__subsec_C">
+          <num>(C)</num>
+          <content>
+            <p>Meals or lodging may not be credited against the minimum wage without a voluntary written agreement between the employer and the employee. When credit for meals or lodging is used to meet part of the employer’s minimum wage obligation, the amounts so credited may not be more than the following:</p>
+            <table eId="sec_10__subsec_C__table_1">
+              <tr>
+                <th>
+                  <p>EFFECTIVE:</p>
+                </th>
+                <th>
+                  <p>JANUARY 1, 2024</p>
+                </th>
+                <th>
+                  <p>JANUARY 1, 2025</p>
+                </th>
+                <th>
+                  <p>JANUARY 1, 2026</p>
+                </th>
+                <th>
+                  <p>JANUARY 1, 2027</p>
+                </th>
+              </tr>
+              <tr>
+                <th colspan="5">
+                  <p>For All Employers regardless of the number of Employees:</p>
+                </th>
+              </tr>
+              <tr>
+                <th colspan="5">
+                  <p>LODGING</p>
+                </th>
+              </tr>
+              <tr>
+                <th>
+                  <p>Room occupied alone</p>
+                </th>
+                <td>
+                  <p>$75.23/week</p>
+                </td>
+                <td>
+                  <p>$77.58/week</p>
+                </td>
+                <td>
+                  <p>$79.46/week</p>
+                </td>
+                <td>
+                  <p>$81.81/week</p>
+                </td>
+              </tr>
+              <tr>
+                <th>
+                  <p>Room shared</p>
+                </th>
+                <td>
+                  <p>$62.10/week</p>
+                </td>
+                <td>
+                  <p>$64.04/week</p>
+                </td>
+                <td>
+                  <p>$65.59/week</p>
+                </td>
+                <td>
+                  <p>$67.53/week</p>
+                </td>
+              </tr>
+              <tr>
+                <th>
+                  <p>Apartment – two thirds (2/3) of the ordinary rental value, and in no event more than:</p>
+                </th>
+                <td>
+                  <p>$903.60/month</p>
+                </td>
+                <td>
+                  <p>$931.88/month</p>
+                </td>
+                <td>
+                  <p>$954.43/month</p>
+                </td>
+                <td>
+                  <p>$982.68/month</p>
+                </td>
+              </tr>
+              <tr>
+                <th>
+                  <p>Where a couple are both employed by the employer, two thirds (2/3) of the ordinary rental value, and in no event more than:</p>
+                </th>
+                <td>
+                  <p>$1,336.65/month</p>
+                </td>
+                <td>
+                  <p>$1,378.49/month</p>
+                </td>
+                <td>
+                  <p>$1,411.85/month</p>
+                </td>
+                <td>
+                  <p>$1453.64/month</p>
+                </td>
+              </tr>
+              <tr>
+                <th colspan="5">
+                  <p>MEALS</p>
+                </th>
+              </tr>
+              <tr>
+                <th>
+                  <p>Breakfast</p>
+                </th>
+                <td>
+                  <p>$5.78</p>
+                </td>
+                <td>
+                  <p>$5.96</p>
+                </td>
+                <td>
+                  <p>$6.10</p>
+                </td>
+                <td>
+                  <p>$6.28</p>
+                </td>
+              </tr>
+              <tr>
+                <th>
+                  <p>Lunch</p>
+                </th>
+                <td>
+                  <p>$7.97</p>
+                </td>
+                <td>
+                  <p>$8.22</p>
+                </td>
+                <td>
+                  <p>$8.42</p>
+                </td>
+                <td>
+                  <p>$8.67</p>
+                </td>
+              </tr>
+              <tr>
+                <th>
+                  <p>Dinner</p>
+                </th>
+                <td>
+                  <p>$10.68</p>
+                </td>
+                <td>
+                  <p>$11.01</p>
+                </td>
+                <td>
+                  <p>$11.28</p>
+                </td>
+                <td>
+                  <p>$11.61</p>
+                </td>
+              </tr>
+            </table>
+          </content>
+        </subsection>
+        <subsection eId="sec_10__subsec_D">
+          <num>(D)</num>
+          <content>
+            <p>Meals evaluated as part of the minimum wage must be bona fide meals consistent with the employee’s work shift. Deductions shall not be made for meals not received or lodging not used.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_10__subsec_E">
+          <num>(E)</num>
+          <content>
+            <p>If, as a condition of employment, the employee must live at the place of employment or occupy quarters owned or under the control of the employer, then the employer may not charge rent in excess of the values listed herein.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_11">
+        <num>11.</num>
+        <heading>MEAL PERIODS</heading>
+        <subsection eId="sec_11__subsec_A">
+          <num>(A)</num>
+          <content>
+            <p>No employer shall employ any person for a work period of more than five (5) hours without a meal period of not less than thirty (30) minutes, except that when a work period of not more than six (6) hours will complete the day’s work the meal period may be waived by mutual consent of the employer and the employee.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_11__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>An employer may not employ an employee for a work period of more than ten (10) hours per day without providing the employee with a second meal period of not less than thirty (30) minutes, except that if the total hours worked is no more than 12 hours, the second meal period may be waived by mutual consent of the employer and the employee only if the first meal period was not waived.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_11__subsec_C">
+          <num>(C)</num>
+          <content>
+            <p>Unless the employee is relieved of all duty during a thirty (30) minute meal period, the meal period shall be considered an “on duty” meal period and counted as time worked. An “on duty” meal period shall be permitted only when the nature of the work prevents an employee from being relieved of all duty and when by written agreement between the parties an on-the-job paid meal period is agreed to. The written agreement shall state that the employee may, in writing, revoke the agreement at any time.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_11__subsec_D">
+          <num>(D)</num>
+          <content>
+            <p>If an employer fails to provide an employee a meal period in accordance with the applicable provisions of this order, the employer shall pay the employee one (1) hour of pay at the employee’s regular rate of compensation for each workday that the meal period is not provided.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_12">
+        <num>12.</num>
+        <heading>REST PERIODS</heading>
+        <subsection eId="sec_12__subsec_A">
+          <num>(A)</num>
+          <content>
+            <p>Every employer shall authorize and permit all employees to take rest periods, which insofar as practicable shall be in the middle of each work period. The authorized rest period time shall be based on the total hours worked daily at the rate of ten (10) minutes net rest time per four (4) hours or major fraction thereof. However, a rest period need not be authorized for employees whose total daily work time is less than three and one-half (3<sup>1</sup>/<sub>2</sub>) hours. Authorized rest period time shall be counted as hours worked for which there shall be no deduction from wages.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_12__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>If an employer fails to provide an employee a rest period in accordance with the applicable provisions of this order, the employer shall pay the employee one (1) hour of pay at the employee’s regular rate of compensation for each workday that the rest period is not provided.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_13">
+        <num>13.</num>
+        <heading>CHANGE ROOMS AND RESTING FACILITIES</heading>
+        <subsection eId="sec_13__subsec_A">
+          <num>(A)</num>
+          <content>
+            <p>Employers shall provide suitable lockers, closets, or equivalent for the safekeeping of employees’ outer clothing during working hours, and when required, for their work clothing during non-working hours. When the occupation requires a change of clothing, change rooms or equivalent space shall be provided in order that employees may change their clothing in reasonable privacy and comfort. These rooms or spaces may be adjacent to but shall be separate from toilet rooms and shall be kept clean.</p>
+            <p>NOTE: This section shall not apply to change rooms and storage facilities regulated by the Occupational Safety and Health Standards Board.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_13__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>Suitable resting facilities shall be provided in an area separate from the toilet rooms and shall be available to employees during work hours.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_14">
+        <num>14.</num>
+        <heading>SEATS</heading>
+        <subsection eId="sec_14__subsec_A">
+          <num>(A)</num>
+          <content>
+            <p>All working employees shall be provided with suitable seats when the nature of the work reasonably permits the use of seats.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_14__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>When employees are not engaged in the active duties of their employment and the nature of the work requires standing, an adequate number of suitable seats shall be placed in reasonable proximity to the work area and employees shall be permitted to use such seats when it does not interfere with the performance of their duties.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_15">
+        <num>15.</num>
+        <heading>PENALTIES</heading>
+        <subheading>(See Labor Code Section 1199)</subheading>
+        <subsection eId="sec_15__subsec_A">
+          <num>(A)</num>
+          <intro>
+            <p>In addition to any other civil penalties provided by law, any employer or any other person acting on behalf of the employer who violates, or causes to be violated, the provisions of this order, shall be subject to the civil penalty of:</p>
+          </intro>
+          <paragraph eId="sec_15__subsec_A__para_1">
+            <num>(1)</num>
+            <content>
+              <p>Initial Violation — $50.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to the amount which is sufficient to recover unpaid wages.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_15__subsec_A__para_2">
+            <num>(2)</num>
+            <content>
+              <p>Subsequent Violations — $100.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_15__subsec_A__para_3">
+            <num>(3)</num>
+            <content>
+              <p>The affected employee shall receive payment of all wages recovered.</p>
+            </content>
+          </paragraph>
+        </subsection>
+        <subsection eId="sec_15__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>The Labor Commissioner may also issue citations pursuant to Labor Code Section 1197.1 for non-payment of wages for overtime work in violation of this order.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_16">
+        <num>16.</num>
+        <heading>ELEVATORS</heading>
+        <content>
+          <p>Adequate elevator, escalator or similar service consistent with industry-wide standards for the nature of the process and the work performed shall be provided when employees are employed four floors or more above or below ground level.</p>
+        </content>
+      </section>
+      <section eId="sec_17">
+        <num>17.</num>
+        <heading>EXEMPTIONS</heading>
+        <content>
+          <p>If, in the opinion of the Division after due investigation, it is found that the enforcement of any provision contained in Section 7, Records; Section 12, Rest Periods; Section 13, Change Rooms and Resting Facilities; Section 14, Seats; or Section 16, Elevators, would not materially affect the welfare or comfort of employees and would work an undue hardship on the employer, exemption may be made at the discretion of the Division. Such exemptions shall be in writing to be effective and may be revoked after reasonable notice is given in writing. Application for exemption shall be made by the employer or by the employee and/or the employee’s representative to the Division in writing. A copy of the application shall be posted at the place of employment at the time the application is filed with the Division.</p>
+        </content>
+      </section>
+      <section eId="sec_18">
+        <num>18.</num>
+        <heading>FILING REPORTS</heading>
+        <content>
+          <p>(See Labor Code Section 1174(a))</p>
+        </content>
+      </section>
+      <section eId="sec_19">
+        <num>19.</num>
+        <heading>INSPECTION</heading>
+        <content>
+          <p>(See Labor Code Section 1174)</p>
+        </content>
+      </section>
+      <section eId="sec_20">
+        <num>20.</num>
+        <heading>SEPARABILITY</heading>
+        <content>
+          <p>If the application of any provision of this order, or any section, subsection, subdivision, sentence, clause, phrase, word, or portion of this order should be held invalid or unconstitutional or unauthorized or prohibited by statute, the remaining provisions thereof shall not be affected thereby, but shall continue to be given full force and effect as if the part so held invalid or unconstitutional had not been included herein.</p>
+        </content>
+      </section>
+      <section eId="sec_21">
+        <num>21.</num>
+        <heading>POSTING OF ORDER</heading>
+        <content>
+          <p>Every employer shall keep a copy of this order posted in an area frequented by employees where it may be easily read during the workday. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this order and make it available to every employee upon request.</p>
+        </content>
+      </section>
+    </body>
+  </act>
+</akomaNtoso>
