@@ -1,0 +1,484 @@
+{
+  "id": 2313244,
+  "name": "ROBERT J. SWENSON et al., Plaintiffs and Appellants, v. JAMES S. FILE, Defendant and Respondent",
+  "name_abbreviation": "Swenson v. File",
+  "decision_date": "1970-10-29",
+  "docket_number": "L.A. No. 29774",
+  "first_page": "389",
+  "last_page": "397",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "3 Cal. 3d 389"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "30 P.2d 997",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "123 P. 207",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "18 Cal.App. 298",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        4575510
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/18/0298-01"
+      ]
+    },
+    {
+      "cite": "324 P.2d 710",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "159 Cal.App.2d 811",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4410769
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/159/0811-01"
+      ]
+    },
+    {
+      "cite": "321 P.2d 456",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "49 Cal.2d 690",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        12131643
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/49/0690-01"
+      ]
+    },
+    {
+      "cite": "274 P.2d 22",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "127 Cal.App.2d 476",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2224613
+      ],
+      "pin_cites": [
+        {
+          "page": "478"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/127/0476-01"
+      ]
+    },
+    {
+      "cite": "323 P.2d 146",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "158 Cal.App.2d 634",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4429384
+      ],
+      "pin_cites": [
+        {
+          "page": "638"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/158/0634-01"
+      ]
+    },
+    {
+      "cite": "220 Cal. 379",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2195537
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "382"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/220/0379-01"
+      ]
+    },
+    {
+      "cite": "263 P.2d 617",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "41 Cal.2d 704",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        12135300
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "706"
+        },
+        {
+          "page": "707"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/41/0704-01"
+      ]
+    },
+    {
+      "cite": "203 P. 760",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "187 Cal. 727",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2135464
+      ],
+      "pin_cites": [
+        {
+          "page": "736-738"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/187/0727-01"
+      ]
+    },
+    {
+      "cite": "148 P.2d 9",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "24 Cal.2d 104",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2253518
+      ],
+      "pin_cites": [
+        {
+          "page": "110"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/24/0104-01"
+      ]
+    },
+    {
+      "cite": "192 P. 847",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "184 Cal. 21",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2130765
+      ],
+      "pin_cites": [
+        {
+          "page": "24-25"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/184/0021-01"
+      ]
+    },
+    {
+      "cite": "35 P. 995",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "101 Cal. 295",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1922940
+      ],
+      "pin_cites": [
+        {
+          "page": "299"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/101/0295-01"
+      ]
+    },
+    {
+      "cite": "36 P. 841",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "102 Cal. 506",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        4384116
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "511"
+        },
+        {
+          "page": "511"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/102/0506-01"
+      ]
+    },
+    {
+      "cite": "180 P.2d 777",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "79 Cal. App.2d 562",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4454452
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "566"
+        },
+        {
+          "page": "566-567"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/79/0562-01"
+      ]
+    },
+    {
+      "cite": "322 P.2d 226",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "158 Cal.App.2d 197",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4428864
+      ],
+      "weight": 4,
+      "pin_cites": [
+        {
+          "page": "203"
+        },
+        {
+          "page": "202-203"
+        },
+        {
+          "page": "203"
+        },
+        {
+          "page": "203"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/158/0197-01"
+      ]
+    },
+    {
+      "cite": "295 A 388",
+      "category": "reporters:state_regional",
+      "reporter": "A.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "111 Cal.App. 119",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2170702
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "123"
+        },
+        {
+          "page": "122-123"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/111/0119-01"
+      ]
+    },
+    {
+      "cite": "373 P.2d 640",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "23 Cal.Rptr. 592",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "58 Cal.2d 142",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4377293
+      ],
+      "pin_cites": [
+        {
+          "page": "148-149"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/58/0142-01"
+      ]
+    },
+    {
+      "cite": "291 P.2d 433",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 Cal.2d 764",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4390911
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "771"
+        },
+        {
+          "page": "771"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/45/0764-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 893,
+    "char_count": 19745,
+    "ocr_confidence": 0.812,
+    "pagerank": {
+      "raw": 3.8706086633444613e-07,
+      "percentile": 0.9004731549986119
+    },
+    "sha256": "ddc6d955ea6a153e6651107f9947208bc0bc93aea13e2af9f7897f7f450f2aea",
+    "simhash": "1:f4a485ef76f753c6",
+    "word_count": 3151
+  },
+  "last_updated": "2024-02-27T20:03:39.156787+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "ROBERT J. SWENSON et al., Plaintiffs and Appellants, v. JAMES S. FILE, Defendant and Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "Opknecm\nBURKE, J.\nPlaintiffs appeal from a judgment in defendant\u2019s favor in an action for damages for breach of a covenant not to compete. We have concluded that defendant did not breach the covenant, at least to the extent it is legally enforceable, and that the trial court\u2019s judgment should\nPlaintiffs and defendants were partners in an accounting firm transacting business from offices in Pasadena and Azusa, in Los Angeles County. Various differences arose between the parties and on October 5, 1961, defendant voluntarily withdrew from the partnership and opened his own accounting practice, with offices in South San Gabriel and Arcadia, also in Los Angeles County. During the five-year period from October 5, 1961, to October 5, 1966, defendant performed accounting services in South San Gabriel and Arcadia for several former clients of the partnership, and for several persons having Pasadena addresses. Defendant also rendered services in Pasadena to one client, Engineering Unlimited, whose business defendant had obtained while that company was located in Arcadia, prior to moving its offices to Pasadena, and whose billings during the five-year period amounted to no more than 1.2 percent of defendant\u2019s total billings. Defendant performed no accounting services in Azusa during this period.\nThe covenant at issue was contained in subsection J of section 18 of the revised partnership agreement dated October 1, 1960, and provided in pertinent part as follows:\n\u201c(J) In consideration of the payments to be made to a retiring partner under the terms of this Agreement, ... a retiring partner agrees that for a period of five years from the date of his retirement he will enter into the practice of public accountancy only subject to the following restrictions:\n\u201c(1) The retired partner will not render service to a client which is or has been a client of the partnership within the last three years prior to the retirement of the retired partner.\n\u201c(2) The retired partner will not render service to a client which has its principal office within a radius of twenty miles from any partnership office which existed on the. date of his retirement. . . .\n\u201c(3)..................\n\u201c(4) In the event of breach of this Subsection (J) of this Section Eighteen (18), the offending partner shall be liable to the partnership for the full amount of fees collected or collectible from such prohibited clients.\u201d\nThe foregoing covenant, which forms the basis for plaintiffs\u2019 action herein, was subject to certain provisions of the Business and Professions Code pertaining to restraints of trade. Section 16600, which was enacted in 1941 and was based upon substantially identical language in former Civil Code section 1673, provides that \u201cExcept as provided in this chapter, every contract by which anyone is restrained from engaging in a lawful profession, trade, or business of any kind is to that extent void.\u201d Section 16602 creates a limited exception in the case of partnerships. As it stood in 1960, when the revised partnership agreement with defendant was executed, section 16602 provided that \u201cPartners may, upon or in anticipation of a dissolution of the partnership, agree that none of them will carry on a similar business within the same city or town or a specified part thereof, where the partnership business has been transacted.\u201d\nSection 16602 was amended effective September 15, 1961, a few weeks prior to defendant\u2019s withdrawal from the partnership. As amended, that section provides that \u201cAny partner may, upon or in anticipation of a dissolution of the partnership, agree that he will not carry on a similar business within a specified county or counties, city or cities, or a part thereof, where the partnership business has been transacted, so long as any other member of the partnership, or any person deriving title to the business or its goodwill from any such other member of the partnership, carries on a like business therein.\u201d\nThus, the 1961 amendment to section 16602 broadened the permissible geographic scope of covenants not to compete from \u201cthe same city or town or a specified part thereof,\u201d to \u201ca specified county or counties, city or cities, or a part thereof.\u201d Defendant contends, and the trial court held, that former section 16602 governed the rights of the parties under the revised partnership agreement since the agreement was executed prior to the amendment of that section. We agree with this position. As a general rule, \u201c \u2018all applicable laws in existence when an agreement is made, which laws the parties are presumed to know and to have had in mind, necessarily enter into the contract and form a part of it, without any stipulation to that effect, as if they were expressly referred to and incorporated.\u2019 \u201d (Alpha Beta Food Markets, Inc. v. Retail Clerks Union, 45 Cal.2d 764, 771 [291 P.2d 433].) However, laws enacted, subsequent to the execution of an agreement are not ordinarily deemed to become part of the agreement unless its language clearly indicates this to have been the intention of the parties. (See Interinsurance Exchange v. Ohio Cas. Ins. Co., 58 Cal.2d 142, 148-149 [23 Cal.Rptr. 592, 373 P.2d 640]; Equitable Bldg. & Loan Assn. v. Wolfangle, 111 Cal.App. 119, 123 [295 A 388].)\nIn the Interinsurance case, the insured contended that an exclusionary clause in his automobile liability policy was invalid under the law existing when the policy was issued; the insured argued that an amendment to the Vehicle Code, effective shortly before the collision occurred, had changed the law and validated the clause. We held that, assuming the amendment did change the public policy of this state, nevertheless that amendment would not validate an exclusionary clause which was invalid when the policy was issued. We noted in Interinsurance that \u201cCorbin states the proper rule as follows: \\ . . a bargain that is illegal and void by reason of a statute existing at the time of making is not validated and made enforceable by the subsequent repeal of the statute. Such a rule as this is actually applied, and properly so, if the statute prohibited the making of such a bargain for reasons of public policy as conceived by the legislature.\u2019 (6 Cor-bin, Contracts (1951) p. 1043.) Other outstanding authorities agree [citations]. (58 Cal.2d at p. 146; see also Kaplan v. Nalpak Corp., 158 Cal.App.2d 197, 203 [322 P.2d 226], and Mahlstedt v. Fugit, 79 Cal. App.2d 562, 566 [180 P.2d 777], each involving contracts in restraint of trade.)\nPlaintiffs argue that the foregoing rule only applies to \u201cillegal\u201d contracts, and suggest that covenants not to compete are neither illegal nor against public policy, but are merely voidable or unenforceable to the extent their provisions exceed statutory limits. Initially, any distinction between void and voidable contracts in this regard presumably was laid to rest in the Interinsurance case, wherein this court stated that \u201cWhether it be the rule in this state that an unlawful contract is void [citation] or only unenforceable [citation] the law here is, and should be, that a contract, or provision in a contract, which contravenes public policy when made is not validated by a later statutory change in that public policy. [Citations.]\u201d (58 Cal. 2d at p. 148.)\nSecondly, the opinions in the early cases cited by plaintiffs (City Carpet etc. Works v. Jones, 102 Cal. 506, 511 [36 P. 841], and Brown v. Kling, 101 Cal. 295, 299 [35 P. 995]), no longer stand as authoritative statements regarding the public policy of this state with respect to contracts in restraint of trade. As stated in Pacific Wharf etc. Co. v. Standard American Dredging Co., 184 Cal. 21, 24-25 [192 P. 847], \u201cThe rule making void contracts in restraint of trade is not based upon any consideration for the party against whom the relief is sought, but upon considerations of sound public policy.\u201d (See also Continental Car-Na-Var Corp. v. Moseley, 24 Cal.2d 104, 110 [148 P.2d 9]; Morey v. Paladini, 187 Cal. 727, 736-738 [203 P. 760].) Accordingly, we believe that in making such contracts \u201cvoid\u201d to the extent they exceed statutory limitations (Bus. & Prof. Code, \u00a7 16600), the Legislature thereby adopted a rule of public policy akin to the statutory provision involved in the Interinsurance case.\nPlaintiffs further contend that since the covenant not to compete did not come into \u201cfull force and operation\u201d until October 5, 1961, when defendant withdrew from the partnership, therefore amended section 16602 should apply. Plaintiffs argue that the parties could have simply reexecuted the partnership agreement immediately prior to defendant\u2019s withdrawal, thereby incorporating the 1961 amendment by operation of law. This argument fails to take into account the rationale underlying the general rule which incorporates into contracts existing, but not subsequent, law. The parties are presumed to have had existing law in mind when they executed their agreement (Alpha Beta Food Markets, Inc. v. Retail Clerks Union, supra, 45 Cal.2d 764, 771); to hold that subsequent changes in the law which impose greater burdens or responsibilities upon the parties become part of that agreement would result in modifying it without their consent, and would promote uncertainty in commercial transactions. (See Equitable Bldg. & Loan Assn. v. Wolfangle, supra, 111 Cal.App. 119, 122-123.) We recognize that the parties could have originally agreed to incorporate subsequent changes in the law, or could have reexecuted their agreement to accomplish this purpose, but there is no evidence that they did so in this case.\nHaving concluded that former section 16602 is applicable herein, it is apparent that the provisions of that section substantially restrict the scope and effect of defendant\u2019s covenant not to compete. However, section 16602 does not invalidate that covenant in its entirety, for under section 16600 a contract in restraint of trade is only \u201cto that extent void.\u201d Thus, the rule of severability may be invoked to uphold defendant\u2019s covenant to the extent that it falls within the limits permitted by section 16602. (See Civ. Code, \u00a7 1599; Martinez v. Martinez, 41 Cal.2d 704, 706 [263 P.2d 617]; Edwards v. Mullin, supra, 220 Cal. 379, 382; Kaplan v. Nalpak Corp., supra, 158 Cal.App.2d 197, 202-203; Mahlstedt v. Fugit, supra, 79 Cal.App.2d 562, 566-567; 6A Corbin, Contracts, \u00a7 1390.)\nOn its face, subsection J(l) of the covenant would be invalid in its entirety, since it forbids defendant from serving former partnership clients without regard to territorial limits. Although, as plaintiffs contend, that subsection could be construed as enjoining defendant from soliciting or \u201cstealing\u201d plaintiffs\u2019 clients, neither the pleadings nor the proof indicate that defendant did so, or that the names of plaintiffs\u2019 clients were comparable to a confidential customers\u2019 list or other trade secret properly entitled to protection from defendant\u2019s competition. (See Fortna v. Martin, 158 Cal.App.2d 634, 638 [323 P.2d 146]; Morris v. Harris, 127 Cal.App.2d 476, 478 [274 P.2d 22]; cf. Gordon v. Landau, 49 Cal.2d 690 [321 P.2d 456].)\nHowever, both subsection J(l), pertaining to former clients, and subsection J(2), pertaining to any client having its principal office within a radius of 20 miles from the partnership offices, may be upheld to the extent that serving such clients would also constitute, under former section 16602, \u201ccarrying on\u201d an accounting business within the Cities of Pasadena or Azusa, where the partnership offices are located, But neither subsection may validly be construed as enjoining defendant from serving clients, regardless of the location of their offices, unless defendant \u201ccarries on\u201d business with those clients in Pasadena or Azusa. Therefore, we must determine whether the trial court properly found that defendant did not carry on an accounting business in those cities.\nThe record shows that defendant had no accounting office in either Pasadena or Azusa, that he performed no accounting services in Azusa, and that he had no clientele from Azusa. However, defendant did perform services in Pasadena for one client located in that city, and he served several other Pasadena clients from his offices in South San Gabriel and Arcadia. Defendant contends that the phrase \u201ccarry on a similar business\u201d in former section 16602, as applied to an accounting business, refers only to business conducted in the city or cities in which the covenantor\u2019s offices are located. Since defendant maintained no office in Pasadena, he argues that he carried on no business in that city.\nWithout attempting to fashion a rule of general application, we believe that defendant\u2019s construction of former section 16602 is too restrictive, for it would permit the covenantor to set up his office just beyond city limits and thereupon actively solicit business and perform services within the covenantee\u2019s city with impunity. As Corbin states, \u201cWhen a business is sold with its goodwill and the seller agrees not to open a competing business within the same city or the same county, it is a reasonable interpretation to find that the contract prohibits opening of a competing business just outside the city or county limits for the purpose of enticing old customers within those limits. . . .\u201d (6A Corbin, Contracts, \u00a7 1386, at p. 54.) At common law, a restraint against competition was valid to the extent reasonably necessary for the protection of the covenantee. (Id., \u00a7 1387, at pp. 55-56, \u00a7 1393, at p. 87; Rest., Contracts, \u00a7 515, subd. (a).) We may assume that in enacting former section 16602 the Legislature intended to embody the common law concept of reasonableness (see City Carpet etc. Works v. Jones, supra, 102 Cal. 506, 511), and accordingly the term \u201ccarry on a similar business\u201d should be interpreted more broadly than merely referring to the physical location of the covenantor\u2019s office or plant.\nThus in Kaplan v. Nalpak Corp., supra, 158 Cal.App.2d 197, 203, the court was called upon to construe section 16601 of the Business and Professions Code which, under circumstances involving the sale of goodwill, permits restraints upon \u201ccarrying on a similar business\u201d within the cities or counties in which the business sold was carried on. In Kaplan, the court held that \u201cthe selling of . . . products in substantial amounts involved the carrying on of business in the counties where such sales were made,\u201d thereby rejecting the contention that a business is only carried on where the covenantor\u2019s plant, warehouse, store or other physical structures were located. (See also Martinez v. Martinez, supra, 41 Cal.2d 704, 707, holding that section 16601 authorizes enjoining the covenantor from \u201ceither directly or indirectly carrying on or conducting in San Diego County a ship supply business similar\u201d to the business sold by him.)\nOn the other hand, we do not believe that the Legislature' intended former section 16602 to sanction restraints upon all business transactions of whatever character, regardless of their noncompetitive effect, their insubstantial nature, or their infrequent occurrence. Instead, we have concluded that in using the words \u201ccarry on a similar business,\u201d the Legislature had in mind the direct or indirect transaction or solicitation of substantial business activities in competition with the covenantee (see Kaplan v. Nalpak Corp., supra, 158 Cal.App.2d 197, 203), rather than the occurrence of isolated, occasional transactions not substantially affecting the covenantee\u2019s competitive position.\nJudged by the foregoing standards, it seems apparent that defendant did not carry on an accounting business in the City of Pasadena within the meaning of former section 16602. The fact that some of defendant\u2019s clients had Pasadena addresses would not, of itself, establish that proposition, and plaintiffs offered no evidence that defendant performed in Pasadena any services, substantial or otherwise, for those clients or actively solicited their business. Nor do we think that defendant carried on business in Pasadena merely by performing occasional services in that city for a single client whose plant was moved from Arcadia to Pasadena after it had retained defendant. Aside from the insubstantial and isolated nature of the transaction, we cannot interpret former section 16602 as requiring the covenantor to discontinue serving a client merely because that client has moved its plant to within the proscribed territory.\nHaving concluded that defendant did not breach the legally enforceable portions of his covenant not to compete, we need not consider defendant\u2019s further contention that subsection J(4) of the covenant, which purported to assess liquidated damages for defendant\u2019s alleged breach, was an unenforceable penalty clause.\nThe judgment of the trial court is affirmed.\nWright, C. J., McComb, J., Peters, J., Tobriner, J., Mosk, J., and Sullivan, J., concurred.\nA comparable provision, section 16601, has at all times material hereto permitted persons selling goodwill of a business to agree with the buyer \u201cto refrain from carrying on a similar business within a specified county or counties, city or cities, or a part thereof, in which the business so sold . . . has been carried on. . . .\u201d Although the territorial limits under section 16601 are wider than under former section 16602, the section does not apply to partnerships. (Anderson Crop Dusters, Inc. v. Matley, 159 Cal.App.2d 811 [324 P.2d 710]; DuBois v. Padgham, 18 Cal.App. 298 [123 P. 207].)\nNor can we accept the argument asserted by amici herein that former section 16602 was intended to apply only to situations wherein, upon dissolution, none of the partners was to carry on the partnership business in its former location. The cases have uniformly interpreted former section 16602 or its predecessor, Civil Code section 1675, to sanction an agreement between the partners that upon the withdrawal of a partner from the firm he would not carry on a competing business in the same city or town. (See Edwards v. Mullin, 220 Cal. 379 [30 P.2d 997]; Anderson Crop Dusters, Inc. v. Matley, supra, 159 Cal.App.2d 811; DuBois v. Padgham, supra, 18 Cal.App. 298.) Any ambiguity caused by the use of the word \u201cnone\u201d in former section 16602 was removed by the 1961 amendment.\nCorbin\u2019s discussion of the matter is presently contained in 6A Corbin, Contracts, section 1532.\nPlaintiffs also rely upon certain cases involving changes in the usury laws. As we stated in the Interinsurance case, supra, \u201cCases relating to usury are generally recognized as an exception to the rule that a contract illegal when entered into is not validated by a subsequent repeal of a law. [Citations.]\u201d (58 Cal.2d at p. 148.)\nFormer section 16602 referred to \u201cthe same city or town . . . where the partnership business was transacted.\u201d In the instant case, plaintiffs\u2019 offices were located in both Pasadena and Azusa. However, in view of our holding that defendant did not carry on an accounting business in either city, we need not consider whether that section would have permitted a restraint encompassing two or more cities or towns.\nOrdinarily, a single, isolated transaction does not constitute \u201ccarrying on business\u201d under statutes using that or similar terminology. (See cases cited in 6 Words and Phrases, pp. 325-326.)",
+        "type": "majority",
+        "author": "BURKE, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Gibson, Dunn & Crutcher and John L. Endicott for Plaintiffs and Appellants.",
+      "McCutchen, Doyle, Brown & Enersen and Richard Murray as Amici Curiae on behalf of Plaintiffs and Appellants.",
+      "Robert M. Fisk, Richards, Watson & Hemmerling and Glenn R. Watson for Defendant and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[L.A. No. 29774.\nIn Bank.\nOct. 29, 1970.]\nROBERT J. SWENSON et al., Plaintiffs and Appellants, v. JAMES S. FILE, Defendant and Respondent.\nCounsel\nGibson, Dunn & Crutcher and John L. Endicott for Plaintiffs and Appellants.\nMcCutchen, Doyle, Brown & Enersen and Richard Murray as Amici Curiae on behalf of Plaintiffs and Appellants.\nRobert M. Fisk, Richards, Watson & Hemmerling and Glenn R. Watson for Defendant and Respondent."
+  },
+  "file_name": "0389-01",
+  "first_page_order": 439,
+  "last_page_order": 447
+}

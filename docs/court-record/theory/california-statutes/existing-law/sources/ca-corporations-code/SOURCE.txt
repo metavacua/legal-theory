@@ -16,3 +16,12 @@ CORP-25110.xml    LAW_SECTION_TBL_100514.lob b5848fd79aa02f1497c916003b7d95a03f0
     Amended by Stats. 1997, Ch. 391, Sec. 10.   Effective January 1, 1998.
 CORP-25401.xml    LAW_SECTION_TBL_7407.lob 45cdc3f7e3c354392c0497d53eef02297ebb9e7403b5e173d0ffa573ea8c1c07
     Amended by Stats. 2015, Ch. 190, Sec. 19.   (AB 1517)   Effective January 1, 2016.
+Added for default terms supplied by statute: 17701.02 (definitions, incl. operating agreement), 17701.04 (an LLC is an entity distinct from its members), 17701.10 (the title governs what the operating agreement does not provide), 17702.01 (formation by filing articles with the Secretary of State).
+CORP-17701.02.xml LAW_SECTION_TBL_7342.lob 6dd9d5d9bca1bd98c5115bc958628c5cbc41842d99370b07070e41e2b3145bc4
+    Amended by Stats. 2022, Ch. 617, Sec. 117.   (SB 1202)   Effective January 1, 2023.
+CORP-17701.04.xml LAW_SECTION_TBL_7343.lob 24563d07631afc6a9436dbafd4131ff79d475663532c73fcebe271263b869b28
+    Added by Stats. 2012, Ch. 419, Sec. 20.   (SB 323)   Effective January 1, 2013.   Operative January 1, 2014, by Sec. 32 of Ch. 419.
+CORP-17701.10.xml LAW_SECTION_TBL_7360.lob b815e78f148f79a65c72ab53e13ac122c7078f00bbc6a83248d7aa16b5172ad9
+    Amended by Stats. 2015, Ch. 775, Sec. 2.   (AB 506)   Effective January 1, 2016.
+CORP-17702.01.xml LAW_SECTION_TBL_7367.lob fdebf4d5141a246a69fb898dce12d6fc28acdbbfa851fb0173f95ca325bf40f4
+    Amended by Stats. 2022, Ch. 617, Sec. 121.   (SB 1202)   Effective January 1, 2023.

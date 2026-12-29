@@ -109,3 +109,8 @@ cedars-sinai-v-superior-court-18-cal-4th-1.json
     Cedars-Sinai Medical Center v. Superior Court
     https://static.case.law/cal-4th/18/cases/0001-01.json
     SHA-256 9e5dd53788d527182f3801518aa9de58476e0d103d7b91c8d090196bf9129225
+Added for the law in force as part of every contract:
+swenson-v-file-3-cal-3d-389.json
+    Swenson v. File
+    https://static.case.law/cal-3d/3/cases/0389-01.json
+    SHA-256 a2b465ae7d7ed8f914123bcadafd86598cf4472f9b827cf1b9206ef08ab3f66c
