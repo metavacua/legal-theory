@@ -60,3 +60,18 @@ CIV-1619.xml      LAW_SECTION_TBL_10392.lob 8078c75a9beb2ecbbe37b89c07f96a385543
     Enacted 1872.
 CIV-1620.xml      LAW_SECTION_TBL_45620.lob d3411ae9c0c8ff259146b69bc8c5392455cea12da130d331d843682293112b51
     Enacted 1872.
+Added for what a contract is and when it is void in whole or in part: 1549 (definition), 1596 (object lawful, possible and ascertainable), 1597 (possibility), 1598 (single object: entire contract void), 1608 (unlawful consideration), 1643 (interpretation making a contract lawful and reasonable), 3542 (interpretation must be reasonable).
+CIV-1549.xml      LAW_SECTION_TBL_10325.lob f5d837a6f2d45de0208d49e0d7df23f6477da3895d1ad30710a12e0e01151674
+    Enacted 1872.
+CIV-1596.xml      LAW_SECTION_TBL_45558.lob e22397c1909bf4cb953e6ca1144eded33bb01f7664fc6ba382284976ff963a23
+    Enacted 1872.
+CIV-1597.xml      LAW_SECTION_TBL_10386.lob 07ac5040eae71f9a60cf290b3666ef7e4f4005a14b02c8685d61556b72afe714
+    Enacted 1872.
+CIV-1598.xml      LAW_SECTION_TBL_45559.lob 194a960feab0243b903efe8578460bc9037a2762757186d5c4a6da2688b55f26
+    Enacted 1872.
+CIV-1608.xml      LAW_SECTION_TBL_45557.lob c0fa9df6ef3b6fbb6d166534d7685d1414d6b5f69d225411d8f0ca59e71f27a4
+    Enacted 1872.
+CIV-1643.xml      LAW_SECTION_TBL_45565.lob 2ecce4aa64c0425e601597946025e1625499f72ff3e82f4d18e3b502f136a54d
+    Enacted 1872.
+CIV-3542.xml      LAW_SECTION_TBL_43534.lob 3f88ce6214bf3929562b963b2dd9d973fc274c3444e4a6023d0894a04f5e42ec
+    Enacted 1872.

@@ -91,3 +91,16 @@ founding-members-v-newport-beach-cc-109-cal-app-4th-944.json
     FOUNDING MEMBERS OF THE NEWPORT BEACH COUNTRY CLUB, Plaintiff and Appellant, v. NEWPORT BEACH COUNTRY CLUB, INCORPORATED, Defendant and Respondent
     https://static.case.law/cal-app-4th/109/cases/0944-01.json
     SHA-256 26d1fe4e63dc2743bcabaf9ea66b71dda6ee8ffc99bef9e7b6f572671366f628
+Added for what a contract is, and severable and inseverable consideration (cited in the repository's consent-and-contract essays):
+marvin-v-marvin-18-cal-3d-660.json
+    Marvin v. Marvin
+    https://static.case.law/cal-3d/18/cases/0660-01.json
+    SHA-256 759c5f83a290088d888f79b4614d3d7655f72420cdffc03cf7ab2e546eb76226
+jones-v-daly-122-cal-app-3d-500.json
+    Jones v. Daly
+    https://static.case.law/cal-app-3d/122/cases/0500-01.json
+    SHA-256 0aca9c8e153db83bd9acb1dd6079dd735e4e30b03d11742fa4363dd45df1f834
+whorton-v-dillingham-202-cal-app-3d-447.json
+    Whorton v. Dillingham
+    https://static.case.law/cal-app-3d/202/cases/0447-01.json
+    SHA-256 dee02c76f0098de5406738848c1f7c45d64f88fbbae96ac93dfdf70220a977ac
