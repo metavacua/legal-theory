@@ -50,3 +50,10 @@ FAM-7002.xml      LAW_SECTION_TBL_27160.lob 7c3c51033465412c94d52cb9540dc1e72e84
     Amended by Stats. 2018, Ch. 660, Sec. 9.   (SB 273)   Effective January 1, 2019.
 FAM-7110.xml      LAW_SECTION_TBL_27162.lob 4ffed52c9329b49900e8186c07c7bb641e2528ac34ecb10e226500e46143833c
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+Added as cited in the repository's minors research (minors-core-references.md): 7506 (compensation of a minor living with a parent), 7507 (a parent may relinquish control of a minor's earnings; the child freed from the dominion of the parent), 771 (earnings of minor children after separation).
+FAM-7506.xml      LAW_SECTION_TBL_19874.lob cebf7ece3fe2585192b4a7b4cae2887e5dd0a40eda56bd610da8263599811435
+    Added by Stats. 1993, Ch. 219, Sec. 169.   Effective January 1, 1994.
+FAM-7507.xml      LAW_SECTION_TBL_27165.lob fff7a4b66ff27a48d8df0fcd18465b49dfe9016ba5e58d108e51bbf9414f2ac6
+    Added by Stats. 1993, Ch. 219, Sec. 170.   Effective January 1, 1994.
+FAM-771.xml       LAW_SECTION_TBL_21932.lob 26edae8224b9e1d68d246cf40b70421064ac6870c866f293208878300640462f
+    Amended by Stats. 2016, Ch. 114, Sec. 2.   (SB 1255)   Effective January 1, 2017.
