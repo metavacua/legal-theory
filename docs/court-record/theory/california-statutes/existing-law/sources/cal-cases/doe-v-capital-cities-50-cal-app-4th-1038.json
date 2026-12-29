@@ -1,0 +1,328 @@
+{
+  "id": 4670116,
+  "name": "JOHN DOE, Plaintiff and Appellant, v. CAPITAL CITIES et al., Defendants and Respondents",
+  "name_abbreviation": "Doe v. Capital Cities",
+  "decision_date": "1996-11-08",
+  "docket_number": "No. B091857",
+  "first_page": "1038",
+  "last_page": "1055",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "50 Cal. App. 4th 1038"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "10 Cal.Rptr.2d 748",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.App.4th 828",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2320526
+      ],
+      "pin_cites": [
+        {
+          "page": "836"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/8/0828-01"
+      ]
+    },
+    {
+      "cite": "50 Cal.App.3d 608",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4457194
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/50/0608-01"
+      ]
+    },
+    {
+      "cite": "29 U.S.C. \u00a7 152",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "(11)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "127 Cal.Rptr. 520",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "55 Cal.App.3d 101",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4473274
+      ],
+      "pin_cites": [
+        {
+          "page": "105"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/55/0101-01"
+      ]
+    },
+    {
+      "cite": "262 Cal.Rptr. 842",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "214 Cal.App.3d 590",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6036160
+      ],
+      "pin_cites": [
+        {
+          "page": "608, fn. 6"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/214/0590-01"
+      ]
+    },
+    {
+      "cite": "27 Cal.Rptr.2d 457",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1989,
+      "opinion_index": 0
+    },
+    {
+      "cite": "22 Cal.App.4th 397",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        4545370
+      ],
+      "weight": 2,
+      "year": 1989,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/22/0397-01"
+      ]
+    },
+    {
+      "cite": "7 Cal.Rptr.2d 418",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "5 Cal.App.4th 1042",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2312208
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "1047"
+        },
+        {
+          "page": "1048-1049"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/5/1042-01"
+      ]
+    },
+    {
+      "cite": "26 Cal.Rptr.2d 116",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "20 Cal.App.4th 1409",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        4532002
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/20/1409-01"
+      ]
+    },
+    {
+      "cite": "40 Cal.Rptr.2d 350",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1993,
+      "opinion_index": 0
+    },
+    {
+      "cite": "34 Cal.App.4th 598",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        4859847
+      ],
+      "year": 1993,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/34/0598-01"
+      ]
+    },
+    {
+      "cite": "907 P.2d 358",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "48 Cal.Rptr.2d 510",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "12 Cal.4th 291",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1957529
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/12/0291-01"
+      ]
+    },
+    {
+      "cite": "906 P.2d 440",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1995,
+      "opinion_index": 0
+    },
+    {
+      "cite": "47 Cal.Rptr.2d 478",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1995,
+      "opinion_index": 0
+    },
+    {
+      "cite": "11 Cal.4th 992",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1960667
+      ],
+      "year": 1995,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/11/0992-01"
+      ]
+    },
+    {
+      "cite": "703 P.2d 58",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "216 Cal.Rptr. 718",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "39 Cal.3d 311",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2011359
+      ],
+      "pin_cites": [
+        {
+          "page": "318"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/39/0311-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1440,
+    "char_count": 38210,
+    "ocr_confidence": 0.919,
+    "pagerank": {
+      "raw": 2.0271453817978324e-07,
+      "percentile": 0.7461353924495212
+    },
+    "sha256": "078a326c410bcc38b4e649de5113d76c52b763e7d8536089c7e13baeb7777478",
+    "simhash": "1:fff1f28e66f93057",
+    "word_count": 6057
+  },
+  "last_updated": "2024-02-27T22:38:49.010612+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "JOHN DOE, Plaintiff and Appellant, v. CAPITAL CITIES et al., Defendants and Respondents."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nVOGEL (C. S.), P. J.\nIntroduction\nAn aspiring actor is first drugged and then gang-raped by a casting director and four other men one Sunday at the casting director\u2019s home. Can the actor successfully allege causes of action for sexual harassment and negligent hiring against the casting director\u2019s employers? The trial court ruled against the actor, sustaining a demurrer without leave to amend. On this appeal, we analyze the allegations in the actor\u2019s second amended complaint in light of pertinent statutory and decisional law and conclude that he has adequately pled a cause of action for sexual harassment but that the allegations for negligent hiring are insufficient as a matter of law.\nFactual Background\nThe Facts\nThe operative pleading is the second amended complaint. In reviewing the sufficiency of that pleading, we treat the demurrer as \u201c \u2018admitting all material facts properly pleaded.\u2019 \u201d (Blank v. Kirwan (1985) 39 Cal.3d 311, 318 [216 Cal.Rptr. 718, 703 P.2d 58].) Those core facts are as follows. Plaintiff is an aspiring actor. Defendant Jerry Marshall (Marshall) is an associate director of casting and talent of defendant ABC Entertainment, a division of American Broadcasting Companies, Inc., which, in turn, is a subsidiary of defendant Capital Cities. The business defendants will collectively be referred to as ABC.\nPlaintiff met Marshall at a movie screening at the Directors Guild in July 1993. Marshall told plaintiff he worked as a casting director at ABC and gave plaintiff his business card. Marshall told plaintiff that he \u201c \u2018had a great look\u2019 \u201d and that ABC was developing programs that could be suitable for plaintiff. Marshall invited plaintiff to an interview at his office. The next day, plaintiff went to Marshall\u2019s office at the ABC Entertainment Center in Century City and read for him. Marshall responded positively to plaintiff\u2019s audition and introduced plaintiff to Marshall\u2019s supervisor who was likewise impressed.\nIn the following weeks, Marshall \u201cspent several hours a day on most days . . . working with [plaintiff], [efforts] which . . . Marshall said[] would lead to an employment contract between . . . ABC and [plaintiff].\u201d These efforts included auditions, a taping, meetings with other entertainment industry executives, and attempts to find an agent and a publicist for plaintiff. When instructing plaintiff to perform particular tasks, Marshall \u201crepeatedly told [him]: \u2018I\u2019m your Manager at ABC.\u2019 \u201d On several occasions, Marshall told plaintiff that he would be introduced as a new ABC star at an annual event held at the Page Museum on September 18, 1993. Based on all of these circumstances, plaintiff \u201cfully believed that . . . Marshall would hire him for an acting position in an ABC Entertainment production . . . .\u201d\nOn Saturday, August 14,1993, plaintiff spent the day at Marshall\u2019s office preparing for his final auditions. When they finished working, Marshall told plaintiff that \u201cthey would be meeting ABC executives for dinner that evening.\u201d \u201cAfter dinner on August 14, 1993, . . . Marshall advised [plaintiff] that he \u2018had a brunch to go to in the morning,\u2019 and to be at . . . Marshall\u2019s home at 8:00 a.m. [the next morning].\u201d\nDuring the morning of Sunday, August 15, 1993, plaintiff went to Marshall\u2019s home. He did so \u201cexpecting to attend a meeting where he would meet entertainment industry executives representing ABC shows and/or for the purposes [of promoting his acting career].\u201d Marshall gave plaintiff a glass of tea. Plaintiff drank the tea which, unknown to him, contained a drug. When plaintiff awoke, he was bound and tied. He was given multiple injections of an unknown drug and was beaten and gang-raped by Marshall and four named codefendants, none of whom is alleged to have any connection with ABC. At one point when plaintiff was untied, he attempted to escape but Marshall and a codefendant forcibly took him back into the house and again injected him with a drug. Marshall ultimately drove plaintiff in plaintiff\u2019s car to Beverly Hills where he abandoned him. Plaintiff was subsequently discovered by the police.\nThe ordeal caused plaintiff severe emotional distress as well as a temporary memory loss for several months.\nIn late October 1993, Marshall and others grabbed plaintiff outside of his home and stabbed him. Plaintiff reported the stabbing to the police and to ABC. In the following six months, the \u201cdefendants\u201d physically harassed plaintiff, threatened him by phone and by writing, and poisoned his dogs.\nIn July 1994, plaintiff filed a complaint with the California Department of Fair Employment and Housing, alleging unlawful employment practices, including sexual harassment. (Plaintiff\u2019s brief asserts that Marshall and the other four assailants are being criminally prosecuted.)\nThe Causes of Action\nBased upon the above allegations, plaintiff filed a complaint alleging 10 causes of action. Against Marshall and ABC, he alleged causes of action for statutory and common law sexual harassment, retaliation for opposing sexual harassment, and failure to prevent sexual harassment and retaliation. Against Marshall, ABC, and the other named individual defendants (see fn. 2, ante), he alleged causes of action for assault, battery, conspiracy to commit sexual assault, false imprisonment, and intentional infliction of emotional distress. Against ABC, he alleged a cause of action for negligent hiring, training, and supervision. Lastly, against Marshall and the other named individual defendants, he alleged a cause of action for defamation based upon the claim that they falsely told others that he had consented to the sexual assault.\nThe Trial Court\u2019s Ruling\nThis appeal only involves the claims against ABC. After ABC successfully demurred to all causes of action alleged against it, ABC was dismissed from the case. This appeal by plaintiff, in which he is joined by four amici curiae, follows.\nDiscussion\nA\nWe begin our discussion by noting the theory of liability this case does not expressly involve\u2014vicarious liability or respondeat superior. Plaintiff\u2019s second amended complaint had alleged that ABC was vicariously liable for the common law intentional torts (assault, battery, false imprisonment, and intentional infliction of emotional distress) committed by Marshall. ABC demurred on the basis that the torts were not committed in the course and scope of Marshall\u2019s employment. The trial court agreed. During the pendency of this case, our Supreme Court clarified the law governing an employer\u2019s vicarious liability for sexual assaults. (Farmers Ins. Group v. County of Santa Clara (1995) 11 Cal.4th 992 [47 Cal.Rptr.2d 478, 906 P.2d 440] and Lisa M. v. Henry Mayo Newhall Memorial Hospital (1995) 12 Cal.4th 291 [48 Cal.Rptr.2d 510, 907 P.2d 358].) As a result of those holdings, which will be analyzed later, plaintiff has abandoned his claims based upon vicarious liability.\nInsofar as ABC is concerned, the primary thrust of plaintiff\u2019s action is that Marshall sexually harassed him in violation of state law and that pursuant to that statutory scheme, ABC is liable for those actions. Before we analyze the merits of that theory, we set forth the pertinent law.\nThe California Fair Employment and Housing Act (Gov. Code, \u00a7 12900 et seq., hereafter the Act) states that it is an unlawful employment practice for an employer to sexually harass an employee or an applicant. (Gov. Code, \u00a7 12940, subd. (h).) An applicant is \u201cany individual who otherwise indicates a specific desire to an employer ... to be considered for employment.\u201d (Cal. Code Regs., tit. 2, \u00a7 7286.5, subd. (h).) The Act applies to same gender sexual harassment. (Matthews v. Superior Court (1995) 34 Cal.App.4th 598 [40 Cal.Rptr.2d 350]; Mogilefsky v. Superior Court (1993) 20 Cal.App.4th 1409 [26 Cal.Rptr.2d 116].)\n\u201cCalifornia case law recognizes two theories upon which sexual harassment may be alleged. The first is quid pro quo harassment, where a term of employment is conditioned upon submission to unwelcome sexual advances. The second is hostile work environment, where the harassment is sufficiently pervasive so as to alter the conditions of employment and create an abusive work environment. [Citation.]\u201d (Mogilefsky v. Superior Court, supra, 20 Cal.App.4th at p. 1414.)\nIn this case, plaintiff is proceeding upon the second theory. And contrary to what ABC seems to suggest, a violent sexual assault, such as that alleged by plaintiff, can be the basis of such a claim. \u201cHarassment is defined to include physical harassment, such as an assault. (Cal. Code Regs., tit. 2, \u00a7 7287.6, subd. (b)(1)(B).)\u201d (Capitol City Foods, Inc. v. Superior Court (1992) 5 Cal.App.4th 1042, 1047 [7 Cal.Rptr.2d 418].) Indeed, it is of no legal significance that the extreme and aggravated assault alleged here is criminal because other forms of sexual assault are also criminal and subject to prosecution. In none of the civil actions for sexual discrimination of which we are aware has it been contended that groping and grabbing of another\u2019s body is not both a civil and a criminal assault and we cannot fathom why the two claims should be mutually exclusive. \u201cConduct constituting sexual harassment may violate other laws as well, such as civil laws against slander and defamation criminal and tort laws against battery and rape.\u201d (Sexual Harassment in the Workplace (Cont.Ed.Bar 1995) ch. 2, p. 4; see also Lindemann & Kadue, Sexual Harassment in Employment Law (1992) Criminal Law, ch. 16, p. 371 et seq.) The fact that the sexual harassment may also be criminal in no way undermines the potential actionable culpability of an employer.\nThe crux of the matter is whether under the particular facts of this case, plaintiff can allege that ABC is liable for Marshall\u2019s actions. Government Code section 12940, subdivision (h)(1) provides, in pertinent part: \u201cHarassment of an employee or applicant by an employee other than an agent or supervisor shall be unlawful if the entity, or its agents or supervisors, knows or should have known of this conduct and fails to take immediate and appropriate corrective action.\u201d (Italics added.) This section has been interpreted to mean that the employer is strictly liable for the harassing actions of its supervisors and agents (Kelly-Zurian v. Wohl Shoe Co. (1994) 22 Cal.App.4th 397, 415 & 416 [27 Cal.Rptr.2d 457]; Fisher v. San Pedro Peninsula Hospital (1989) 214 Cal.App.3d 590, 608, fn. 6 [262 Cal.Rptr. 842]), but that the employer is only liable for harassment by a coworker if the employer knew or should have known of the conduct and failed to take immediate corrective action. Thus, characterizing the employment status of the harasser is very significant. This then takes us to the issue of Marshall\u2019s status vis-\u00e1-vis ABC.\nABC contends that because plaintiff never explicitly alleged that Marshall was a supervisor or agent, it cannot be strictly liable for Marshall\u2019s actions, assuming the other predicates of the claim are present. ABC seems to suggest that Marshall was plaintiff\u2019s coworker so that ABC can only be liable if it knew of his conduct and failed to take immediate corrective action. We disagree. Liberally and reasonably construing plaintiff\u2019s allegations\u2014as we must do (Dale v. City of Mountain View (1976) 55 Cal.App.3d 101, 105 [127 Cal.Rptr. 520])\u2014we find they are sufficient to plead Marshall\u2019s status as an agent.\nThe Act does not define \u201csupervisor.\u201d Black\u2019s Law Dictionary (6th ed. 1990) page 1438, column 2 first defines a supervisor as \u201cone having authority over others, to superintend and direct\u201d and then repeats the definition in the National Labor Relations Act which parallels the definition in the California Agricultural Labor Relations Act. That statutory definition recites that a supervisor is \u201cany individual having authority, in the interest of the employer, to hire, . . . assign [or] reward . . . other employees . . . (29 U.S.C. \u00a7 152(11); Lab. Code, \u00a7 1140.4, subd. (j).) If the Act confers protection to \u201capplicants,\u201d as it does, it is obvious that the counterpart to the position of supervisor must be the person to whom application for employment is made. Prior to employment the applicant has no \u201csupervisor\u201d so that logically, under the Act, the \u201cagent\u201d of the employer is the one designated to receive and process applications.\nPlaintiff\u2019s complaint alleges that Marshall was an associate director of casting at ABC; that ABC was developing television shows that could be suitable for plaintiff; that pursuant to Marshall\u2019s request, plaintiff interviewed with him for an acting position; that Marshall introduced him to his supervisor; that Marshall told him that he was his manager; and that Marshall gave plaintiff many directions in preparation for auditions.\nThese allegations demonstrate that Marshall was an agent of ABC in regard to his relationship with plaintiff. \u201cAn agent is one who represents another, called the principal, in dealings with third persons.\u201d (Civ. Code, \u00a7 2295.) Witkin explains the difference between an employee (e.g., a coworker) and an agent as follows: \u201cIt is said that a[n] employee works for his employer, while an agent also acts for and in the place of the principal for the purpose of bringing him into legal relations with third persons.\u201d (2 Witkin, Summary of Cal. Law (9th ed. 1987) Agency and Employment, \u00a7 5, p. 24, italics in original.) Plaintiff\u2019s complaint effectively alleges that Marshall acted as an agent for ABC in terms of finding, grooming, and recruiting actors for ABC\u2019s shows. These allegations are therefore sufficient to establish that, vis-\u00e1-vis plaintiff\u2019s position as a potential hiree at ABC, Marshall was an agent within the terms of the Act.\nHowever, a conclusion that plaintiff has sufficiently pled Marshall\u2019s status as an agent so as to trigger ABC\u2019s potential strict liability for Marshall\u2019s actions does not dispose of the matter. A significant issue is presented by the fact that the sexual assault occurred on a Sunday at Marshall\u2019s home.\nThe relationship between the location of the act of sexual harassment and the employer\u2019s liability is addressed in a regulation promulgated under the Act. It states: \u201cIn view of the common law theory of respondeat superior and its codification in California Civil Code Section 2338, an employer . . . shall be liable for the discriminatory actions of its supervisors, managers or agents committed within the scope of their employment or relationship with the covered entity . . . .\u201d (Cal. Code Regs., tit. 2, \u00a7 7286.6, subd. (b).)\nA recent Court of Appeal decision surveyed decisions from the Fair Employment and Housing Commission and reached the following conclusions. \u201cPrecedential decisions of the Fair Employment and Housing Commission have recognized that while the harassing conduct need not occur in the workplace, it must occur in a work-related context. \u2018[W]hile the offending conduct may and often does occur at the place of work, it need not. Unwelcome sexual conduct perpetrated by an agent, supervisor, or coworker, which occurs elsewhere but is in some fashion work-related also constitutes sexual harassment within the meaning of the Act.\u2019 (DFEH v. Huncot Properties (Dec. 15, 1988) FEHC Dec. No. 88-21, at p. 8.) Where a supervisor exerted and exploited his authority to compel an employee\u2019s attendance at several meals away from the office, the use and abuse of his supervisory status was sufficient to bring his sexually harassing conduct outside of the workplace within the ambit of the Act. (DFEH v. Bee Hive Answering Service (June 7, 1984) FEHC Dec. No. 84-16, at p. 19.) [ID Further, the commission has applied common law agency principles to determine whether sexually harassing conduct was work-related. In DFEH v. Hart and Starkey, Inc. (Sept. 14, 1984) FEHC Dec. No. 84-23, the employer disavowed liability for acts of an employee while off duty but on the premises. In finding the employer liable, the commission relied on the agency analysis in Rodgers v. Kemper Constr. Co. (1975) 50 Cal.App.3d 608. . . . (DFEH v. Hart and Starkey, Inc., supra, at p. 28.) In Rodgers the court stated an employer was liable for risks inherent in or created by the enterprise. [Citation.] For social pursuits on the premises after work, an employer was liable if (1) it endorsed the activity by express or implied permission and (2) the activity was conceivably of some benefit to the employer or was a customary incident of the employment relationship. [Citation.]\u201d (Capitol City Foods, Inc. v. Superior Court, supra, 5 Cal.App.4th 1042, 1048-1049, italics added.)\nCiting the above decision from the Court of Appeal, our Supreme Court recently noted: \u201cUnder the FEHA, . . . there is a need to determine whether sexual conduct that occurs off the worksite or after working hours constitutes an \u2018unlawful employment practice\u2019 within the ambit of the act. (\u00a7 12940.) Although rigid principles of respondeat superior would not appear to apply to FEHA claims, they do provide guidance in such determinations. [Citations.]\u201d (Farmers Ins. Group v. County of Santa Clara, supra, 11 Cal.4th at p. 1016, fn. 14.)\nFrom these precedents we distill the principle that while an employer\u2019s liability under the Act for an act of sexual harassment committed by a supervisor or agent is broader than the liability created by the common law principle of respondeat superior, respondeat superior principles are nonetheless relevant in determining liability when, as here, the sexual harassment occurred away from the workplace and not during work hours. This then takes us to our Supreme Court\u2019s most recent decision on the relationship between respondeat superior and sexual assaults.\nIn Lisa M. v. Henry Mayo Newhall Memorial Hospital, supra, 12 Cal.4th 291, the plaintiff underwent an ultrasound examination at the defendant hospital. In the course of conducting the exam, the technician sexually molested the plaintiff. In the context of a summary judgment proceeding, our Supreme Court clarified the principles governing resolution of the hospital\u2019s vicarious liability for the technician\u2019s torts. While the employee\u2019s actions do not have to be motivated by an intent to serve the employer\u2019s interests, there must be a causal nexus between the tort and the employee\u2019s work. (Id. at p. 297.) The required nexus \u201cthat the tort be engendered by or arise from the work\u2014is to be distinguished from \u2018but for\u2019 causation. [Fn. omitted.] That the employment brought tortfeasor and victim together in time and place is not enough. . . . [Vjaried language [has been used] to describe the nature of the required additional link . . . : the incident leading to injury must be an \u2018outgrowth\u2019 of the employment [citation]; the risk of tortious injury must be \u2018 \u201cinherent in the working environment\u201d \u2019 [citation] or \u2018 \u201ctypical of or broadly incidental to the enterprise [the employer] has undertaken.\u201d \u2019 \u201d (Id. at p. 298.) Another equally acceptable method of analysis is the concept of forseeability. \u201cThe question is not one of statistical frequency, but of a relationship between the nature of the work involved and the type of tort committed. The employment must be such as predictably to create the risk employees will commit intentional torts of the type for which liability is sought.\u201d (Id. at p. 302.) The Supreme Court ultimately concluded that, as a matter of law based upon the evidence presented, the hospital could not be held vicariously liable for the sexual assault.\nThe holding of Lisa M. is not analytically incompatible with plaintiff\u2019s present claim. Paraphrasing the Supreme Court, \u201c[a]n intentional tort is foreseeable, for purposes of respondeat superior, only if \u2018 in the context of the particular enterprise an employee\u2019s conduct is not so unusual or startling that it would seem unfair to include the loss resulting from it among other costs of the employer\u2019s business.\u2019 [Citation.] The question is not one of statistical frequency, but of a relationship between the nature of the work involved and the type of tort committed. The employment must be such as predictably to create the risk employees will commit intentional torts of the type for which liability is sought.\u201d (Lisa M. v. Henry Mayo Newhall Memorial Hospital, supra, 12 Cal.4th at p. 302.) Marshall, as a casting director and agent for ABC, identified, interviewed, and selected aspiring actors and actresses for roles in ABC television programs. It is not stretching to infer that a casting director will endeavor to further a promising talent with instruction and exposure in much the same way Marshall allegedly interacted with the plaintiff. Independent of the input by amici curiae concerning the casting process in the entertainment industry, we are not required to view plaintiff\u2019s complaint in a vacuum. It is not implausible that a casting director, acting as a kind of gatekeeper to the glamorous world of entertainment, occupies a position which will predictably \u201ccreate the risk [a casting director] will commit intentional torts of the type for which liability is sought\u201d in this matter. (Ibid.) Viewing plaintiff\u2019s allegation liberally, that inference is fairly obvious and fairly drawn from the allegations of his pleading.\nTurning to plaintiff\u2019s allegations, we find them adequate as a matter of law to hold ABC liable for Marshall\u2019s actions. Simply stated, Marshall\u2019s alleged conduct was sufficiently work-related so as to render ABC liable. It is not significant that plaintiff never alleged that Marshall told him that the Sunday brunch was an ABC-sponsored event or even a work-related event. Plaintiff alleged that Marshall regularly spent several hours a day with him, arranged auditions and meetings with agents and publicists, and invited him to dine with him to meet with entertainment executives for the purpose of enhancing plaintiff\u2019s opportunities. Plaintiff\u2019s allegations reveal a pattern of conduct by which plaintiff was essentially at Marshall\u2019s beck and call. Indeed, it is alleged that Marshall declared he was plaintiff\u2019s \u201cManager at ABC.\u201d\nWhen Marshall advised plaintiff that Marshall had a brunch engagement the next morning and to be at his home at 8 a.m., it is hardly surprising that plaintiff would accede to this request. Because the relationship was driven by Marshall\u2019s demonstrable positive interest in furthering plaintiff\u2019s career, it is not farfetched that plaintiff believed his attendance had something to do with advancing his ambition to obtain employment as an actor. After all, the request that plaintiff attend the brunch was made at a dinner that was supposedly arranged by Marshall for the purpose of having plaintiff meet ABC executives.\nAdditionally, it is not significant that plaintiff is not an ABC employee. The Act\u2019s expansion of protection to applicants demonstrates an intent to protect those who could be subject to sexual harassment in the course of seeking work. Presumably such conduct generally occurs in the workplace, but not necessarily. Two of the amici curiae\u2014the Screen Actors Guild, Inc., and the American Federation of Television and Radio Artists, AFL-CIO\u2014 make the cogent point that the hiring process for actors and actresses does not conform to the limited and traditional application process common place for most job applicants. As pleaded here, casting directors not only identify talent, but also develop and promote prospective applicants. Consequently, the circumstances germane to this case are not necessarily limited to a fixed site. Here, as plaintiff has alleged, the application process is far from static. All that is required is a showing of a legally sufficient nexus between the employment relationship and the act of harassment. That is, as long as the harassment occurs in a work-related context, the employer is liable. (Capitol City Foods, Inc. v. Superior Court, supra, 5 Cal.App.4th at p. 1045.) Plaintiff\u2019s presence at Marshall\u2019s home on August 15th was, at least for pleading purposes, a sufficient nexus to show that the assault and rape occurred in a work-related context.\nOur conclusion is not inconsistent with the only published case which has addressed the issue of the employer\u2019s liability for a supervisor\u2019s sexual harassment conducted while off duty and not at the workplace. In Capitol City Foods, Inc. v. Superior Court, supra, 5 Cal.App.4th 1042, the case reached the Court of Appeal via a writ petition after the trial court had denied the employer\u2019s summary judgment motion. The evidence established that the plaintiff was an employee at a Burger King where Vernon Johnson was her supervisor. On January 29, the plaintiff and a coworker asked Johnson to go out with them after work. Johnson was unable to do so that evening so he and plaintiff made plans to go out January 31. Both believed the coworker would join them. On January 31, Johnson picked plaintiff up at a grocery store. Plaintiff was wearing her Burger King uniform because, unbeknownst to Johnson, Dan Singh had changed her schedule and she was now assigned to work later that evening. Johnson telephoned Burger King and told Singh that he should not have changed plaintiff\u2019s schedule without his (Johnson\u2019s) approval \u201cand that if [plaintiff] wanted to work she would come in late.\u201d (Id. at p. 1044.) Later that evening, Johnson and plaintiff had sexual intercourse. Plaintiff claimed Johnson raped her; Johnson asserted it was consensual. The next day, plaintiff quit after she told her manager what had happened. Plaintiff sued, inter alia, for sexual harassment, asserting that Johnson compelled her to accompany him on January 31 and that he thereafter raped her. Based upon this record, the trial court ruled in the employer\u2019s favor on all the causes of action except the statutory claim for sexual harassment. The employer petitioned the Court of Appeal to overturn that ruling.\nThe issue in the writ petition was whether the evidence established a triable issue of fact of a sufficient nexus between the supervisor\u2019s conduct and his employment to hold the employer liable for the sexual harassment. The Court of Appeal answered the question in the negative. It wrote: \u201cPlaintiff contends the nexus between Johnson\u2019s conduct and employment is \u2018overwhelming.\u2019 She argues \u2018but for\u2019 his position as her supervisor, the rape would not have occurred. Even assuming this speculative assertion were true, plaintiff must establish Johnson was acting within the scope of his employment or as defendant\u2019s agent. To show a sufficient nexus plaintiff points to the following: the \u2018date\u2019 was arranged in Johnson\u2019s office; when he picked her up she was in her Burger King uniform; and he exercised his authority to excuse her from work so she could be with him, facilitating the rape. This argument overlooks the fact that defendant conclusively refilled the allegation that Johnson forced plaintiff to accompany him or coerced her in any way prior to entering his bedroom. In light of this refutation Johnson\u2019s phone call to Burger King to excuse [the plaintiff] from work is insufficient to support an inference that Johnson was acting within the scope of his employment or as the agent of defendant.\u201d (5 Cal.App.4th at pp. 1049-1050.)\nThe facts in Capitol City Foods, Inc. v. Superior Court, supra, are not analogous to those alleged here. In the former matter, there was no evidence that the supervisor exercised his authority to compel the plaintiff to accompany him to the place in which the assault occurred. In fact, that case involved a non-work-related date, the impetus for which came from the plaintiff and a coworker who asked the supervisor (Johnson) to join them for a drink after closing. Because Johnson could not join the two, he and plaintiff arranged to meet on a different day, with each believing the coworker would also join them. Although the plaintiff was a trainee under Johnson\u2019s supervision, her place of employment was a fast-food restaurant and there was nothing about her date with Johnson to suggest that it took place in a work-related context. In short, Capitol City Foods, Inc., supra, does not involve anything like the pattern of conduct alleged here where the applicant\u2019s admission to employment requires continuous participation in a variety of activities at various locations in pursuit of his acting career.\nWe therefore conclude that plaintiff\u2019s allegations in the first cause of action, pled pursuant to Government Code section 12940, subdivision (h), are adequate to establish a statutory claim for sexual harassment. It therefore follows that his fifth cause of action, labeled \u201cSexual Harassment in Violation of Public Policy,\u201d is legally sufficient because one of the alleged sources of public policy is Government Code section 12940.\nIn summary, plaintiff is an \u201capplicant,\u201d casting director Marshall is an \u201cagent\u201d of ABC, and Marshall\u2019s conduct did subject plaintiff to sexual harassment in a work-related context pursuant to Government Code section 12940, subdivision (h). Our reading of the Act strictly imposes liability on ABC without regard to what ABC knew or should have known about Marshall\u2019s propensities if plaintiff can prove what he has alleged in his first and fifth causes of action. Plaintiff\u2019s other causes of action are inadequate as a matter of law for the reasons stated in the remainder of this opinion.\nB\nThe second cause of action is labeled \u201cRetaliation for Opposition to Sexual Harassment in Violation of\u2019 Government Code section 12940, subdivision (f). That section provides that it is an unlawful employment practice \u201c[f]or any employer ... to discharge, expel, or otherwise discriminate against any person because the person has opposed any practices forbidden under this part or because the person has filed a complaint, testified, or assisted in any proceeding under this part.\u201d Essentially, plaintiff urges that ABC engaged in retaliation because, after learning of plaintiff\u2019s complaint, it took no steps to restrain Marshall and permitted Marshall to physically harass and threaten plaintiff. The allegation suffers from several deficiencies. To a large extent, this is simply a disguised effort to foist vicarious liability onto ABC for the intentional torts committed by Marshall and others after the sexual assault, an effort which must fail given plaintiff\u2019s express abandonment of that theory. The theory also appears to be an effort to urge a common law negligence theory of failure to control the acts of an employee. If so, it must fail for lacking the necessary allegations, a point we will develop later in evaluating plaintiff\u2019s theory of negligent hiring and supervision of Marshall. And to the extent the theory can be construed as an effort to allege statutory liability it fails because the alleged acts of retaliation\u2014the physical assaults and threats by Marshall and others\u2014occurred before plaintiff filed his sexual harassment complaint in June 1994 with the Department of Fair Employment and Housing. Although the second amended complaint does allege that plaintiff spoke with the police and ABC in October 1993, it merely alleges that the purpose of those communications was to inform them of the stabbing incident which had just occurred. Plaintiff never alleged the date, if any, he informed ABC of the sexual assault. It therefore follows that the sixth cause of action, labeled \u201cRetaliation in Violation of Public Policy,\u201d must also fail.\nThe third cause of action is labeled \u201cFailure to Prevent Sexual Harassment and Retaliation\u201d in violation of Government Code section 12940, subdivision (i). That section makes it unlawful for \u201can employer ... to fail to take all reasonable steps necessary to prevent discrimination and harassment from occurring.\u201d The allegations are insufficient because, as we shall now explain, plaintiff has failed to allege sufficient facts to show ABC\u2019s prior knowledge of Marshall\u2019s propensity to engage in this particular form of sexual harassment.\nThe eighth cause of action is labeled \u201cNegligent Hiring, Training and/or Supervision.\u201d In essence, plaintiff asserts that ABC\u2019s negligence in either hiring or supervising Marshall resulted in the sexual assault and on that basis ABC can be held liable. California case law recognizes the theory that an employer can be liable to a third person for negligently hiring, supervising, or retaining an unfit employee. (Evan F. v. Hughson United Methodist Church (1992) 8 Cal.App.4th 828, 836 [10 Cal.Rptr.2d 748].) Liability is based upon the facts that the employer knew or should have known that hiring the employee created a particular risk or hazard and that particular harm materializes. {Id. at pp. 836-837.) This is where plaintiff\u2019s complaint flounders.\nPlaintiff alleged that ABC knew or should have known that \u201cMarshall engaged in the purchase and use of serious, mind-altering illegal drugs, that defendant Marshall used his position at ABC to gain sexual favors, and that use of a \u2018casting couch\u2019 is common within the entertainment industry.\u201d Given the harm that plaintiff suffered\u2014a brutal sexual assault after having been surreptitiously drugged\u2014the pleading allegations are insufficient to allege a cause of action. ABC\u2019s knowledge that Marshall personally used \u201cserious mind-altering drugs\u201d does not equate with knowledge that he would surreptitiously use drugs to place a prospective employee into a situation of helplessness before violently assaulting him. Nor does ABC\u2019s knowledge that Marshall used his position \u201cto gain sexual favors\u201d have material relevance to this matter. Use of the word \u201cgain\u201d is consistent with the quid pro quo form of sexual harassment but that is not the basis of plaintiff\u2019s claim. The \u201ccasting couch\u201d allegation suffers from a similar infirmity. That is, knowledge that Marshall used his position of authority to extract or to coerce sexual favors is not knowledge that he would first drug and then attack a potential employee. In the context of negligent hiring, those are qualitatively different situations. In sum, the cornerstone of a negligent hiring theory is the risk that the employee will act in a certain way and the employee does act in that way. Plaintiff has failed to allege those necessary facts.\nDisposition\nThe judgment is reversed to the extent that the trial court sustained without leave to amend the demurrer to the first and fifth causes of action alleged against respondents in the second amended complaint and dismissed those causes of action. In all other respects, the judgment is affirmed. Appellant to recover his costs on appeal.\nBaron, J., and Aranda, J., concurred.\nRespondents\u2019 petition for review by the Supreme Court was denied February 26, 1997.\nGiven the nature of these events, plaintiff has elected to sue as \u201cJohn Doe.\u2019\nThose four individuals are Barry Parker, Michael Sullivan, Ken Dickson, and Fred Goss. Plaintiff names them as defendants in his common law intentional tort causes of action. Plaintiff also alleges Doe defendants participated in the attack.\nAmici curiae are the Screen Actors Guild, Inc., the American Federation of Television and Radio Artists, AFL-CIO, the American Civil Liberties Union of Southern California, and the California Women\u2019s Law Center.\nPlaintiff\u2019s claims against Marshall and the other individual defendants remain.\nPlaintiff as well as some of the amici curiae appear to believe that a \u201ckey issue\u201d raised by this appeal is whether an applicant as opposed to an employee is subject to protection from sexual harassment. Not so. Putting aside the fact that nothing in the present record indicates that the trial court ruled against plaintiff based upon the belief that as an applicant he could not avail himself of the Act, the Act itself makes clear that an applicant is entitled to the same protection as an employee. Enough said on this point.\nKelly-Zurian v. Wohl Shoe Co., supra, 22 Cal.App.4th 397, is not helpful on this point because in that case the evidence established that the supervisor physically and verbally sexually harassed the employee while at the workplace and during work hours. (Id. at pp. 406, 409, & 416.)\nThe other alleged source of public policy is article I, section 8 of the California Constitution. The constitutional provision provides: \u201cA person may not be disqualified from entering or pursuing a business, profession, vocation, or employment because of sex . . . .\u201d We need not and do not decide if this constitutional provision is sufficient by itself to create, based upon the allegations in the second amended complaint, a cause of action against ABC for Marshall\u2019s actions.\nThe introductory portion of the complaint alleged that ABC \u201chad sufficient knowledge about defendant Jerry Marshall\u2019s background and nature that [it]could reasonably foresee that defendant Marshall in his capacity as a casting director for ABC Entertainment could harm plaintiff as discussed, infra.\u201d\nThis analysis is borne out by the following allegations in the introductory portion of the complaint: \u201c[P]laintiff further alleges that defendant Marshall repeatedly used his position at ABC for the purpose of obtaining sexual relations with persons in return for assistance to the persons in advancing in the entertainment industry, including at ABC, a practice commonly referred to as a \u2018casting couch.\u2019 Plaintiff further alleges that defendant ABC knew or should have known that (a) use of a casting couch is common among casting personnel in the entertainment industry, and (b) defendant Marshall was using his office and responsibility for this purpose.\u201d\nJudge of the Municipal Court for the South Bay Judicial District, assigned by the Chief Justice pursuant to article VI, section 6 of the California Constitution.",
+        "type": "majority",
+        "author": "VOGEL (C. S.), P. J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Leroy S. Walker and William J. Rouse for Plaintiff and Appellant.",
+      "Carol A. Sobel, Mark D. Rosenbaum, Abby J. Liebman, Gefner & Bush, Leo Gefner, David Alter, Reich, Adell, Crost & Cvitan, Hirsch Adell and Laurence S. Zakson as Amici Curiae on behalf of Plaintiff and Appellant.",
+      "Munger, Tolles & Olson, Allen M. Katz and Terry E. Sanchez for Defendants and Respondents."
+    ],
+    "corrections": "",
+    "head_matter": "[No. B091857.\nSecond Dist., Div. Four.\nNov. 8, 1996.]\nJOHN DOE, Plaintiff and Appellant, v. CAPITAL CITIES et al., Defendants and Respondents.\nCounsel\nLeroy S. Walker and William J. Rouse for Plaintiff and Appellant.\nCarol A. Sobel, Mark D. Rosenbaum, Abby J. Liebman, Gefner & Bush, Leo Gefner, David Alter, Reich, Adell, Crost & Cvitan, Hirsch Adell and Laurence S. Zakson as Amici Curiae on behalf of Plaintiff and Appellant.\nMunger, Tolles & Olson, Allen M. Katz and Terry E. Sanchez for Defendants and Respondents."
+  },
+  "file_name": "1038-01",
+  "first_page_order": 642,
+  "last_page_order": 659
+}

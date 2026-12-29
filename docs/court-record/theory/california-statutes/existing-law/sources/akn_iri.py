@@ -92,6 +92,17 @@ p = os.path.join(SRC, 'dlse-manual', 'dlse_enfcmanual.txt')
 if 'The 2002 Update' in open(os.path.join(SRC, 'dlse-manual', 'SOURCE.txt'), encoding='utf-8').read():
     add('/akn/us-ca/doc/manual/dlse/2002/enforcementManual', p, 'SOURCE.txt: "The 2002 Update Of The DLSE Enforcement Policies and Interpretations Manual (Revised)"')
 
+# Judicial Council civil jury instructions: the edition year from SOURCE.txt, one file per instruction
+caci = os.path.join(SRC, 'caci', 'SOURCE.txt')
+if os.path.exists(caci):
+    ed = re.search(r'\(CACI\), (\d{4}) edition', open(caci, encoding='utf-8').read())
+    for p in glob.glob(os.path.join(SRC, 'caci', 'caci-*.txt')):
+        if not ed:
+            problems.append('no edition year in %s' % caci)
+            break
+        add('/akn/us-ca/doc/juryInstruction/judicialCouncil/%s/%s' % (ed.group(1), os.path.basename(p)[:-4]), p,
+            'SOURCE.txt: CACI %s edition' % ed.group(1))
+
 # EDD information sheets
 for p in glob.glob(os.path.join(SRC, 'edd', '*.md')):
     fm = open(p, encoding='utf-8').read(1500)

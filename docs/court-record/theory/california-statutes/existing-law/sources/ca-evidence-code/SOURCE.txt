@@ -1,0 +1,8 @@
+California Evidence Code sections as currently in force, in the Legislature's own markup (CaML), taken unchanged
+from the official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table
+LAW_SECTION_TBL; each file is the section's content record, named by its LOB file below). Read 2026-12-29.
+
+Sections: 669 (presumption of negligence from violation of a statute or regulation: negligence per se).
+
+EVID-669.xml      LAW_SECTION_TBL_1471.lob e204b0f2023fb2116fa4b75cc7a5b0df905c7f31b8948364ba1d2f8074e1cb71
+    Added by Stats. 1967, Ch. 650.

@@ -1,0 +1,9 @@
+Judicial Council of California Civil Jury Instructions (CACI), 2026 edition (3,560 pages, PDF modified 2026-01-15).
+Official PDF, not committed: https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf
+(linked from https://courts.ca.gov/advisory-body/civil-jury-instructions-advisory-committee; read 2026-12-29).
+SHA-256 of the PDF: 592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec
+
+Unofficial text: caci-426.txt is CACI No. 426, Negligent Hiring, Supervision, or Retention of Employee (the instruction,
+its Directions for Use and its Sources and Authority, through the start of No. 427), extracted unchanged from the PDF's
+text layer with pdftotext -layout (poppler); page headers and footers are kept.
+caci-426.txt      a1eb82e3716805cf792e6189c7bee57c798725dd6388ba21e9b1b387e86632b3

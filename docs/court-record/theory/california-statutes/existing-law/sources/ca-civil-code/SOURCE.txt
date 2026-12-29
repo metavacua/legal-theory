@@ -47,3 +47,16 @@ CIV-3521.xml      LAW_SECTION_TBL_47602.lob 622b1f0b4d0c767d0f93e3deb77c04a9a36f
     Amended by Stats. 2024, Ch. 812, Sec. 7.   (AB 1899)   Effective January 1, 2025.
 CIV-3523.xml      LAW_SECTION_TBL_47603.lob b9bab4206162a28098fc28030bafaa3789910c986fc8ea54a9ad9e1653bb346b
     Enacted 1872.
+Added for contract formation and manifested consent: 1550 (essential elements), 1565 (consent free, mutual and communicated), 1580 (mutual consent), 1581 (communication by act or omission), 1619 (express or implied), 1620 (express contract).
+CIV-1550.xml      LAW_SECTION_TBL_45247.lob 41534ef5a16761be1f5e84b3c2ef5f9c3861215c84c1f3179d985f377d56a265
+    Enacted 1872.
+CIV-1565.xml      LAW_SECTION_TBL_10328.lob 04b43e086ddfc9ed2eaa9d19667293871c370cb321df1eb6f04e5eb64db554d8
+    Enacted 1872.
+CIV-1580.xml      LAW_SECTION_TBL_45399.lob cc607c04885685944b41ffca563154cd5a00fcb0a5d7174e1502613c7100e36d
+    Enacted 1872.
+CIV-1581.xml      LAW_SECTION_TBL_45400.lob d8b8402405145318bd62fbd41f7bb2e81fe5328c003dae8c479ac5a0b6ea1b62
+    Enacted 1872.
+CIV-1619.xml      LAW_SECTION_TBL_10392.lob 8078c75a9beb2ecbbe37b89c07f96a38554311840aa540f8abe75c0424e47f01
+    Enacted 1872.
+CIV-1620.xml      LAW_SECTION_TBL_45620.lob d3411ae9c0c8ff259146b69bc8c5392455cea12da130d331d843682293112b51
+    Enacted 1872.

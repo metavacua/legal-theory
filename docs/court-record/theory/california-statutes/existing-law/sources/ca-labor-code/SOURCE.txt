@@ -152,3 +152,12 @@ LAB-2810.5.xml    LAW_SECTION_TBL_18303.lob aece98ada807b9b0c482ac9018305a99821d
     Amended by Stats. 2023, Ch. 451, Sec. 2.   (AB 636)   Effective January 1, 2024.
 LAB-3357.xml      LAW_SECTION_TBL_18416.lob 123316c4d62c41e80e5caa54eb350d1b4f760730a6679b82424a852eb622caf2
     Enacted by Stats. 1937, Ch. 90.
+Added for the criminal consequences (216, already saved, makes a willful refusal to pay wages a misdemeanor) of wage, record and wage-order violations: 215 (timely payment), 225 (unlawful deductions and kickbacks), 1175 (records), 1199 (violating an order of the commission).
+LAB-215.xml       LAW_SECTION_TBL_7321.lob 7004f289ca19077dbb2690012dbbcd4b4670db5c9bbcf86523fd088ff97810b8
+    Amended by Stats. 2008, Ch. 169, Sec. 6.   Effective January 1, 2009.
+LAB-225.xml       LAW_SECTION_TBL_8934.lob 068607dd9bc2fc597c3cb894abef7151330ed7281aad7c0cb859f149a69f8387
+    Amended by Stats. 1945, Ch. 1191.
+LAB-1175.xml      LAW_SECTION_TBL_54471.lob 5b4a7b192fe32e5fb2417cfc0d6dfad5b6cac96ff4274f5796ee261112dcc0aa
+    Amended by Stats. 1979, Ch. 373.
+LAB-1199.xml      LAW_SECTION_TBL_56588.lob 32dceadaec075d235a26cae99edd70c7f3187357e91365031a3f247e3e4b2969
+    Amended by Stats. 1983, Ch. 1092, Sec. 205.   Effective September 27, 1983.   Operative January 1, 1984, by Sec. 427 of Ch. 1092.

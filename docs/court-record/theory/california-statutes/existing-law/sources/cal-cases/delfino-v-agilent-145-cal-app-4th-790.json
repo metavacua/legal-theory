@@ -1,0 +1,1913 @@
+{
+  "id": 5504238,
+  "name": "MICHELANGELO DELFINO et al., Plaintiffs and Appellants, v. AGILENT TECHNOLOGIES, INC., Defendant and Respondent",
+  "name_abbreviation": "Delfino v. Agilent Technologies, Inc.",
+  "decision_date": "2006-12-14",
+  "docket_number": "No. H028993",
+  "first_page": "790",
+  "last_page": "819",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "145 Cal. App. 4th 790"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "541 U.S. 1085",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        5913015,
+        5923714,
+        5908517,
+        5894373,
+        5885321,
+        5872813,
+        5915535,
+        5878198,
+        5880183
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/541/1085-06",
+        "/us/541/1085-05",
+        "/us/541/1085-03",
+        "/us/541/1085-08",
+        "/us/541/1085-09",
+        "/us/541/1085-04",
+        "/us/541/1085-07",
+        "/us/541/1085-02",
+        "/us/541/1085-01"
+      ]
+    },
+    {
+      "cite": "524 U.S. 937",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11206048,
+        11206402,
+        11205955,
+        11205892,
+        11206308,
+        11205830,
+        11206570,
+        11206126,
+        11206638,
+        11206736,
+        11206223,
+        11206495
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/524/0937-04",
+        "/us/524/0937-08",
+        "/us/524/0937-03",
+        "/us/524/0937-02",
+        "/us/524/0937-07",
+        "/us/524/0937-01",
+        "/us/524/0937-10",
+        "/us/524/0937-05",
+        "/us/524/0937-11",
+        "/us/524/0937-12",
+        "/us/524/0937-06",
+        "/us/524/0937-09"
+      ]
+    },
+    {
+      "cite": "65 Cal.App.4th 833",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        527328
+      ],
+      "pin_cites": [
+        {
+          "page": "852"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/65/0833-01"
+      ]
+    },
+    {
+      "cite": "485 U.S. 46",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        13322
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "56"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/485/0046-01"
+      ]
+    },
+    {
+      "cite": "61 Alb. L.Rev. 147",
+      "category": "journals:journal",
+      "reporter": "Alb. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "167-172"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "14 Harv. J.L. & Tech. 569",
+      "category": "journals:journal",
+      "reporter": "Harv. J.L. & Tech.",
+      "pin_cites": [
+        {
+          "page": "637-642"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "347 F.3d 655",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9049761
+      ],
+      "pin_cites": [
+        {
+          "page": "659-660"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/347/0655-01"
+      ]
+    },
+    {
+      "cite": "46 Case W. Res. L.Rev. 235",
+      "category": "journals:journal",
+      "reporter": "Case W. Res. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "238"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "40 Cal.4th 33",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        3158874
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/40/0033-01"
+      ]
+    },
+    {
+      "cite": "906 P.2d 1057",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "48 Cal.Rptr.2d 1",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "11 Cal.4th 1049",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1960671
+      ],
+      "pin_cites": [
+        {
+          "page": "1067, fn. 6"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/11/1049-01"
+      ]
+    },
+    {
+      "cite": "124 S.Ct. 2812",
+      "category": "reporters:federal",
+      "reporter": "S. Ct.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "159 L.Ed.2d 246",
+      "category": "reporters:federal",
+      "reporter": "L. Ed. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "529 U.S. 803",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9509184
+      ],
+      "weight": 3,
+      "year": 2000,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/529/0803-01"
+      ]
+    },
+    {
+      "cite": "25 Hastings Comm. & Ent. L.J. 683",
+      "category": "journals:journal",
+      "reporter": "Hastings Comm. & Ent. L.J.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "106 P.3d 958",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "25 Cal.Rptr.3d 298",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "35 Cal.4th 180",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        873227
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/35/0180-01"
+      ]
+    },
+    {
+      "cite": "81 Cal.Rptr.2d 745",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "71 Cal.Rptr.2d 891",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1999,
+      "opinion_index": 0
+    },
+    {
+      "cite": "863 P.2d 795",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "25 Cal.Rptr.2d 550",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "69 Cal.App.4th 652",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1662453
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "657"
+        },
+        {
+          "page": "656"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/69/0652-01"
+      ]
+    },
+    {
+      "cite": "61 Cal.App.4th 1035",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1240496
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "1046"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/61/1035-01"
+      ]
+    },
+    {
+      "cite": "6 Cal.4th 965",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1995134
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "984"
+        },
+        {
+          "page": "984"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/6/0965-01"
+      ]
+    },
+    {
+      "cite": "69 Cal.Rptr.2d 370",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "59 Cal.App.4th 1207",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        261155
+      ],
+      "pin_cites": [
+        {
+          "page": "1216"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/59/1207-01"
+      ]
+    },
+    {
+      "cite": "78 Cal.Rptr.2d 525",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "66 Cal.App.4th 1333",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        358325
+      ],
+      "pin_cites": [
+        {
+          "page": "1341"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/66/1333-01"
+      ]
+    },
+    {
+      "cite": "897 P.2d 530",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Cal.Rptr.2d 592",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 Cal.4th 844",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1992341
+      ],
+      "pin_cites": [
+        {
+          "page": "859-860"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/10/0844-01"
+      ]
+    },
+    {
+      "cite": "443 P.2d 561",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "70 Cal.Rptr. 97",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "69 Cal.2d 108",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2304304
+      ],
+      "pin_cites": [
+        {
+          "page": "113"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/69/0108-01"
+      ]
+    },
+    {
+      "cite": "10 Cal.Rptr.2d 748",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.App.4th 828",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2320526
+      ],
+      "pin_cites": [
+        {
+          "page": "836"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/8/0828-01"
+      ]
+    },
+    {
+      "cite": "58 Cal.Rptr.2d 122",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "50 Cal.App.4th 1038",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        4670116
+      ],
+      "pin_cites": [
+        {
+          "page": "1054"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/50/1038-01"
+      ]
+    },
+    {
+      "cite": "50 Cal.Rptr.2d 399",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Cal.App.4th 1556",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6043499
+      ],
+      "pin_cites": [
+        {
+          "page": "1564-1565"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/42/1556-01"
+      ]
+    },
+    {
+      "cite": "214 F.Supp.2d 746",
+      "category": "reporters:federal",
+      "reporter": "F. Supp. 2d",
+      "case_ids": [
+        11419549
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp-2d/214/0746-01"
+      ]
+    },
+    {
+      "cite": "181 P.2d 645",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "30 Cal.2d 54",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2233618
+      ],
+      "pin_cites": [
+        {
+          "page": "64"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/30/0054-01"
+      ]
+    },
+    {
+      "cite": "471 P.2d 988",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1947,
+      "opinion_index": 0
+    },
+    {
+      "cite": "88 Cal.Rptr. 188",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1947,
+      "opinion_index": 0
+    },
+    {
+      "cite": "2 Cal.3d 956",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2310843
+      ],
+      "year": 1947,
+      "pin_cites": [
+        {
+          "page": "959-960"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/2/0956-01"
+      ]
+    },
+    {
+      "cite": "176 Cal.Rptr. 287",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "123 Cal.App.3d 133",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2067896
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "140"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/123/0133-01"
+      ]
+    },
+    {
+      "cite": "171 P.2d 5",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "28 Cal.2d 652",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2209204
+      ],
+      "pin_cites": [
+        {
+          "page": "656"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/28/0652-01"
+      ]
+    },
+    {
+      "cite": "906 P.2d 440",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "47 Cal.Rptr.2d 478",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "11 Cal.4th 992",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1960667
+      ],
+      "pin_cites": [
+        {
+          "page": "1004"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/11/0992-01"
+      ]
+    },
+    {
+      "cite": "602 P.2d 755",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "159 Cal.Rptr. 835",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "25 Cal.3d 707",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2270560
+      ],
+      "pin_cites": [
+        {
+          "page": "721"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/25/0707-01"
+      ]
+    },
+    {
+      "cite": "814 P.2d 1341",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "285 Cal.Rptr. 99",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "54 Cal.3d 202",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1946369
+      ],
+      "pin_cites": [
+        {
+          "page": "209"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/54/0202-01"
+      ]
+    },
+    {
+      "cite": "719 P.2d 676",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "227 Cal.Rptr. 106",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "41 Cal.3d 962",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4543997
+      ],
+      "pin_cites": [
+        {
+          "page": "967"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/41/0962-01"
+      ]
+    },
+    {
+      "cite": "93 Cal.Rptr. 639",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "15 Cal.App.3d 908",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4417615
+      ],
+      "pin_cites": [
+        {
+          "page": "914"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/15/0908-01"
+      ]
+    },
+    {
+      "cite": "500 P.2d 1401",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 2006,
+      "opinion_index": 0
+    },
+    {
+      "cite": "104 Cal.Rptr. 57",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 2006,
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.3d 67",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2321900
+      ],
+      "year": 2006,
+      "pin_cites": [
+        {
+          "page": "73"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/8/0067-01"
+      ]
+    },
+    {
+      "cite": "981 P.2d 944",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "88 Cal.Rptr.2d 19",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "21 Cal.4th 563",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        884847
+      ],
+      "pin_cites": [
+        {
+          "page": "574, fn. 4"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/21/0563-01"
+      ]
+    },
+    {
+      "cite": "603 P.2d 58",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1999,
+      "opinion_index": 0
+    },
+    {
+      "cite": "160 Cal.Rptr. 141",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1999,
+      "opinion_index": 0
+    },
+    {
+      "cite": "25 Cal.3d 932",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2270580
+      ],
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "947"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/25/0932-01"
+      ]
+    },
+    {
+      "cite": "71 P.3d 296",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "1 Cal.Rptr.3d 32",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "30 Cal.4th 1342",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        269747
+      ],
+      "pin_cites": [
+        {
+          "page": "1347"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/30/1342-01"
+      ]
+    },
+    {
+      "cite": "76 Cal.Rptr.2d 540",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "65 Cal.App.4th 488",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        527285
+      ],
+      "pin_cites": [
+        {
+          "page": "494-499"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/65/0488-01"
+      ]
+    },
+    {
+      "cite": "192 Cal.Rptr. 492",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1998,
+      "opinion_index": 0
+    },
+    {
+      "cite": "144 Cal.App.3d 222",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2103871
+      ],
+      "year": 1998,
+      "pin_cites": [
+        {
+          "page": "229-230"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/144/0222-01"
+      ]
+    },
+    {
+      "cite": "37 Cal.Rptr.2d 431",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1983,
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 Cal.App.4th 1023",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1125833
+      ],
+      "pin_cites": [
+        {
+          "page": "1028-1031"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/31/1023-01"
+      ]
+    },
+    {
+      "cite": "262 Cal.Rptr. 842",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "214 Cal.App.3d 590",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6036160
+      ],
+      "pin_cites": [
+        {
+          "page": "617"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/214/0590-01"
+      ]
+    },
+    {
+      "cite": "24 P.3d 493",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "year": 1989,
+      "opinion_index": 0
+    },
+    {
+      "cite": "107 Cal.Rptr.2d 841",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1989,
+      "opinion_index": 0
+    },
+    {
+      "cite": "25 Cal.4th 826",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        265450
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "854, fn. 19"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/25/0826-01"
+      ]
+    },
+    {
+      "cite": "762 P.2d 46",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "252 Cal.Rptr. 122",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "46 Cal.3d 1092",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1968800
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "1122"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/46/1092-01"
+      ]
+    },
+    {
+      "cite": "729 P.2d 743",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "233 Cal.Rptr. 308",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "43 Cal.3d 148",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4627804
+      ],
+      "pin_cites": [
+        {
+          "page": "155, fn. 7"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/43/0148-01"
+      ]
+    },
+    {
+      "cite": "649 P.2d 894",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "185 Cal.Rptr. 252",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "32 Cal.3d 197",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1950700
+      ],
+      "pin_cites": [
+        {
+          "page": "209"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/32/0197-01"
+      ]
+    },
+    {
+      "cite": "820 P.2d 181",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "2 Cal.Rptr.2d 79",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "54 Cal.3d 868",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1946370
+      ],
+      "pin_cites": [
+        {
+          "page": "903"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/54/0868-01"
+      ]
+    },
+    {
+      "cite": "11 Cal.Rptr.3d 22",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "116 Cal.App.4th 934",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        462658
+      ],
+      "pin_cites": [
+        {
+          "page": "938"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/116/0934-01"
+      ]
+    },
+    {
+      "cite": "42 U.S.C. \u00a7 1983",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "2006 WL 887431",
+      "category": "reporters:specialty_west",
+      "reporter": "WL",
+      "opinion_index": 0
+    },
+    {
+      "cite": "783 So.2d 1010",
+      "category": "reporters:state_regional",
+      "reporter": "So. 2d",
+      "case_ids": [
+        11109285
+      ],
+      "year": 2006,
+      "opinion_index": 0,
+      "case_paths": [
+        "/so2d/783/1010-01"
+      ]
+    },
+    {
+      "cite": "992 F.Supp. 44",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        247826
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/992/0044-01"
+      ]
+    },
+    {
+      "cite": "374 N.J.Super. 475",
+      "category": "reporters:state",
+      "reporter": "N.J. Super.",
+      "case_ids": [
+        418069
+      ],
+      "weight": 4,
+      "pin_cites": [
+        {
+          "page": "486-488"
+        },
+        {
+          "page": "718"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nj-super/374/0475-01"
+      ]
+    },
+    {
+      "cite": "521 U.S. 844",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        916080
+      ],
+      "weight": 6,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/521/0844-01"
+      ]
+    },
+    {
+      "cite": "929 F.Supp. 824",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        17954
+      ],
+      "year": 1997,
+      "pin_cites": [
+        {
+          "page": "832-833"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/929/0824-01"
+      ]
+    },
+    {
+      "cite": "25 U. Dayton L.Rev. 133",
+      "category": "journals:journal",
+      "reporter": "U. Dayton L. Rev.",
+      "pin_cites": [
+        {
+          "page": "139"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "54 Fed. Comm. L.J. 493",
+      "category": "journals:journal",
+      "reporter": "Fed. Comm. L.J.",
+      "pin_cites": [
+        {
+          "page": "496"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 P.3d 37",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "40-41"
+        },
+        {
+          "page": "42"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "108 Wn.App. 454",
+      "category": "reporters:state",
+      "reporter": "Wash. App.",
+      "case_ids": [
+        321353
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-app/108/0454-01"
+      ]
+    },
+    {
+      "cite": "163 F.Supp.2d 1069",
+      "category": "reporters:federal",
+      "reporter": "F. Supp. 2d",
+      "case_ids": [
+        9481880
+      ],
+      "weight": 2,
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "1071"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp-2d/163/1069-01"
+      ]
+    },
+    {
+      "cite": "422 F.Supp.2d 492",
+      "category": "reporters:federal",
+      "reporter": "F. Supp. 2d",
+      "case_ids": [
+        5319517
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "501"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp-2d/422/0492-01"
+      ]
+    },
+    {
+      "cite": "461 F.Supp.2d 681",
+      "category": "reporters:federal",
+      "reporter": "F. Supp. 2d",
+      "case_ids": [
+        5207837
+      ],
+      "year": 2006,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp-2d/461/0681-01"
+      ]
+    },
+    {
+      "cite": "323 F.Supp.2d 1037",
+      "category": "reporters:federal",
+      "reporter": "F. Supp. 2d",
+      "case_ids": [
+        9222076
+      ],
+      "pin_cites": [
+        {
+          "page": "1044"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp-2d/323/1037-01"
+      ]
+    },
+    {
+      "cite": "104 Cal.Rptr.2d 772",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "87 Cal.App.4th 684",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        107056
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/87/0684-01"
+      ]
+    },
+    {
+      "cite": "121 Cal.Rptr.2d 703",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "99 Cal.App.4th 816",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        977696
+      ],
+      "year": 2001,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/99/0816-01"
+      ]
+    },
+    {
+      "cite": "206 F.3d 980",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        11457569
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "985"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/206/0980-01"
+      ]
+    },
+    {
+      "cite": "318 F.3d 465",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9336062
+      ],
+      "year": 2000,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/318/0465-01"
+      ]
+    },
+    {
+      "cite": "333 F.3d 1018",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9113442
+      ],
+      "weight": 6,
+      "pin_cites": [
+        {
+          "page": "p. 1021"
+        },
+        {
+          "page": "1026"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/333/1018-01"
+      ]
+    },
+    {
+      "cite": "339 F.3d 1119",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9104618
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/339/1119-01"
+      ]
+    },
+    {
+      "cite": "118 S.Ct. 2341",
+      "category": "reporters:federal",
+      "reporter": "S. Ct.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "141 L.Ed.2d 712",
+      "category": "reporters:federal",
+      "reporter": "L. Ed. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "129 F.3d 327",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        11894955
+      ],
+      "weight": 3,
+      "year": 1998,
+      "pin_cites": [
+        {
+          "page": "331"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/129/0327-01"
+      ]
+    },
+    {
+      "cite": "111 Cal.Rptr.2d 534",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "91 Cal.App.4th 1433",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        226269
+      ],
+      "pin_cites": [
+        {
+          "page": "1438"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/91/1433-01"
+      ]
+    },
+    {
+      "cite": "127 Cal.Rptr.2d 145",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "104 Cal.App.4th 129",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        331633
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "139"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/104/0129-01"
+      ]
+    },
+    {
+      "cite": "269 Cal.Rptr. 783",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "220 Cal.App.3d 1445",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2302075
+      ],
+      "pin_cites": [
+        {
+          "page": "1451"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/220/1445-01"
+      ]
+    },
+    {
+      "cite": "49 Cal.Rptr.2d 722",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1990,
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Cal.App.4th 707",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6044014
+      ],
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "711"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/42/0707-01"
+      ]
+    },
+    {
+      "cite": "32 Cal.Rptr.3d 266",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "131 Cal.App.4th 621",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        5528955
+      ],
+      "pin_cites": [
+        {
+          "page": "628-629"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/131/0621-01"
+      ]
+    },
+    {
+      "cite": "60 Cal.Rptr.2d 780",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "52 Cal.App.4th 820",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        453020
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/52/0820-01"
+      ]
+    },
+    {
+      "cite": "100 Cal.Rptr.2d 905",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1997,
+      "opinion_index": 0
+    },
+    {
+      "cite": "84 Cal.App.4th 485",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1166829
+      ],
+      "year": 1997,
+      "pin_cites": [
+        {
+          "page": "498, fn. 9"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/84/0485-01"
+      ]
+    },
+    {
+      "cite": "115 Stat. 272",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "551 P.2d 334",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "131 Cal.Rptr. 14",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 Cal.3d 425",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2292851
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/17/0425-01"
+      ]
+    },
+    {
+      "cite": "6 Cal.Rptr.3d 105",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "112 Cal.App.4th 904",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        40985
+      ],
+      "pin_cites": [
+        {
+          "page": "915-919"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/112/0904-01"
+      ]
+    },
+    {
+      "cite": "214 F.Supp. 746",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "12 Alb. L.J. Sci & Tech. 683",
+      "category": "journals:journal",
+      "reporter": "Alb. L.J. Sci. & Tech.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "5 N.C. J.L. & Tech. 121",
+      "category": "journals:journal",
+      "reporter": "N.C. J.L. & Tech.",
+      "year": 2003,
+      "opinion_index": 0
+    },
+    {
+      "cite": "89 Cal.Rptr.2d 687",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "75 Cal.App.4th 1203",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        275706
+      ],
+      "pin_cites": [
+        {
+          "page": "1207-1212"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/75/1203-01"
+      ]
+    },
+    {
+      "cite": "102 Cal.Rptr.2d 326",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1999,
+      "opinion_index": 0
+    },
+    {
+      "cite": "85 Cal.App.4th 125",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1244181
+      ],
+      "year": 1999,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/85/0125-01"
+      ]
+    },
+    {
+      "cite": "2 Cal.Rptr.3d 8",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "year": 2000,
+      "opinion_index": 0
+    },
+    {
+      "cite": "110 Cal.App.4th 675",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        648684
+      ],
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "682-686"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/110/0675-01"
+      ]
+    },
+    {
+      "cite": "907 R2d 358",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "48 Cal.Rptr.2d 510",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "12 Cal.4th 291",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1957529
+      ],
+      "pin_cites": [
+        {
+          "page": "297-299"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/12/0291-01"
+      ]
+    },
+    {
+      "cite": "135 Cal.Rptr.2d 131",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "109 Cal.App.4th 598",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        597713
+      ],
+      "pin_cites": [
+        {
+          "page": "616-617"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/109/0598-01"
+      ]
+    },
+    {
+      "cite": "77 Cal.Rptr.2d 12",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    }
+  ],
+  "analysis": {
+    "cardinality": 2510,
+    "char_count": 75367,
+    "ocr_confidence": 0.933,
+    "pagerank": {
+      "raw": 1.8951592538407087e-07,
+      "percentile": 0.7295272813202623
+    },
+    "sha256": "b48bfdc06928b194695cff898d7c5323b248593a7c3a2d790c79222c6a322f4c",
+    "simhash": "1:7ae7ee00b1d558b3",
+    "word_count": 11804
+  },
+  "last_updated": "2024-02-27T20:03:21.619037+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "MICHELANGELO DELFINO et al., Plaintiffs and Appellants, v. AGILENT TECHNOLOGIES, INC., Defendant and Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nDUFFY, J.\nA series of anonymous messages was sent over the Internet that constituted threats to Michelangelo Delfino and Mary E. Day (collectively, plaintiffs). The messages consisted of electronic mail messages (e-mails) sent to Delfino and messages that were posted on Internet bulletin boards. These e-mails and postings were ultimately traced to Cameron Moore. Plaintiffs brought suit against Moore and his former employer, Agilent Technologies, Inc. (Agilent). Agilent moved for summary judgment on various grounds, and the trial court granted the motion on the basis that Agilent was immune from suit under the Communications Decency Act of 1996 (CDA). Specifically, the court held that under title 47 of the United States Code section 230(c)(1), Agilent was a \u201cprovider ... of an interactive computer service\u201d entitled to immunity under the CDA.\nPlaintiffs contend on appeal that summary judgment should not have been granted because Agilent was not immune from suit under the CDA. They argue that they made a prima facie showing of negligence. We conclude after a de novo review that Agilent was an interactive computer service provider; as such, it was immune from liability for alleged damages arising out of the cyberthreats transmitted by its employee, Moore. We hold further that plaintiffs did not make a prima facie showing to support a claim against Agilent under theories of ratification, respondeat superior, or negligent supervision and/or retention. We therefore find that summary judgment in favor of Agilent was proper and will affirm.\nPROCEDURAL HISTORY\nThe complaint was filed on July 22, 2003. It included a claim for intentional infliction of emotional distress and a purported claim for negligent infliction of emotional distress against Moore and Agilent. Plaintiffs claimed that Moore sent a number of anonymous threats over the Internet and that he used Agilent\u2019s computer system to send these threats. Plaintiffs alleged further that Agilent was aware that Moore was using its computer system to threaten plaintiffs and that it took no action to prevent its employee from continuing to make his threats over the Internet.\nPlaintiffs alleged that the anonymous threats against them occurred between April and July 2002, while an appeal was pending in unrelated litigation brought by plaintiffs\u2019 former employer, Varian Medical Systems (and others), against plaintiffs. The threats alleged in the complaint\u2014most of which were directed solely at Delfino\u2014were either e-mail messages sent to Delfino or were messages posted on the Yahoo! Message Board VAR. Most of the threatening e-mails and postings were sent by an individual using the Yahoo! screen name \u201ccrack_smokingJesus\u201d; Moore later admitted to the Federal Bureau of Investigation (FBI) that he had used this pseudonym.\nThe first cause of action of the complaint, captioned \u201cIntentional Infliction of Emotional Distress,\u201d alleged that Moore\u2019s conduct in sending the anonymous e-mails and postings was intentional and malicious, causing plaintiffs to \u201csuffer humiliation, mental anguish, and emotional and physical distress.\u201d Plaintiffs alleged on information and belief that Agilent \u201cwas informed and knew that Moore was using its computer system to\u201d send the threatening messages. The second cause of action, captioned, \u201cNegligent Infliction of Emotional Distress,\u201d contained (and incorporated by reference) the allegations of the first cause of action.\nAgilent filed a motion for summary judgment, or, in the alternative, for summary adjudication. Plaintiffs opposed the motion. On March 18, 2005, the court entered an order granting Agilent\u2019s motion for summary judgment, concluding that \u201cAgilent established that it is immune from liability under [section] 230(c)(1).. ., and plaintiffs failed to raise a triable issue of material fact in regard thereto.\u201d Judgment was entered on the summary judgment order on May 13, 2005. Plaintiffs filed a timely notice of appeal from the judgment. The appeal is one that properly lies from a judgment entered upon an order granting summary judgment. (Code Civ. Proc., \u00a7 437c, subd. (m); Oakland Raiders v. National Football League (2005) 131 Cal.App.4th 621, 628-629 [32 Cal.Rptr.3d 266].)\nDISCUSSION\nI. Issues on Appeal\nPlaintiffs contend that the court erred in granting the summary judgment motion. They assert that Agilent is not immune from suit under section 230 of the CDA. They argue that because Agilent had no CDA immunity and it failed to take measures to protect plaintiffs from Moore\u2019s threatening communications, it is subject to negligence liability.\nII. Standard of Review\nAs we have acknowledged, \u201c[construction and application of a statute involve questions of law, which require independent review.\u201d (Murphy v. Padilla (1996) 42 Cal.App.4th 707, 711 [49 Cal.Rptr.2d 722]; see also Elene H. v. County of Los Angeles (1990) 220 Cal.App.3d 1445, 1451 [269 Cal.Rptr. 783] [de novo review of summary judgment motion founded on defense of immunity].) Likewise, since summary judgment motions involve purely questions of law, we review the granting of summary judgment de novo. (Alexander v. Codemasters Group Limited (2002) 104 Cal.App.4th 129, 139 [127 Cal.Rptr.2d 145] [de novo review of \u201cwhether a triable issue of material fact exists and whether the moving party was entitled to summary judgment as a matter of law\u201d]; Chavez v. Carpenter (2001) 91 Cal.App.4th 1433, 1438 [111 Cal.Rptr.2d 534].)\nHI. The Order Granting Summary Judgment\nA. Agilent\u2019s Motion\nOn July 26, 2002, Agilent was contacted by Special Agent Sean Wells from the FBI, who \u201cwas requesting information on the user whose originating IP [(Internet protocol)] address came back to Agilent for \u2018dreamcaster.txt.\u2019 \u201d Special Agent Wells gave no other information concerning the inquiry during the initial contact. But he followed up with an e-mail to Agilent on July 26, in which he provided a listing of log-in entries for \u201cdreamcaster.txt\u201d where Agilent was the originating IP address; the listing included 25 log-in entries dated between July 12 and July 15. The internal investigation was handled primarily by Agilent\u2019s IT Security Consultant and Program Manager for CITSIRT (Corporate Information Technology Security Incident Response Team), Bill Rolfe, and its EHS (environmental health and safety) & Security Manager, Douglas Buffington.\nOn July 29, Buffington telephoned Special Agent Wells to introduce himself and to indicate that Agilent would cooperate fully with the FBI. Special Agent Wells stated that he \u201cwas investigating some e[-]mail traffic, some of which the FBI suspected might [have been] sent by an Agilent employee.\u201d Buffington asked for details but was told that Special Agent Wells had obtained information through a grand jury proceeding and could not discuss any specifics.\nOn July 30, Rolfe traced \u201cdreamcaster.txt\u201d to the Agilent computer assigned to Moore. Rolfe performed further tests which confirmed that Moore was the current user of the machine. After completing this work, Rolfe e-mailed Buffington on July 30 with the results.\nBuffington telephoned Special Agent Wells on July 30 and advised that Agilent had identified the user of the IP address. Before Buffington could identify the person, Special Agent Wells asked, \u201c \u2018Is the name that you have Cameron Moore?\u2019 \u201d Buffington confirmed that this was the case. Special Agent Wells advised Buffington further that (1) \u201che was investigating complaints by Michelangelo Delfino and Mary Day, who were involved in a lawsuit with their former employer, Var\u00edan\u201d; (2) plaintiffs had posted and were continuing \u201cto post tens of thousands of inflammatory messages about Var\u00edan executives\u201d; (3) after plaintiffs had lost in a jury trial involving Var\u00edan, some supporters of Var\u00edan began responding negatively to plaintiffs; (4) plaintiffs had learned that Moore had made Internet postings siding with Var\u00edan; (5) plaintiffs had made a series of Internet postings about Moore; (6) plaintiffs \u201chad received some potentially threatening e[-]mails that appeared to come from Moore\u201d; (7) \u201cthe situation had \u2018gotten out of hand\u2019 and the FBI wanted \u2018to put an end to it\u2019 \u201d; (8) \u201cthe FBI wasn\u2019t planning to arrest Moore, didn\u2019t consider him to be dangerous, and wasn\u2019t after Moore\u2019s job\u201d; and (9) the FBI simply wanted to speak to him to \u201cget the situation stopped.\u201d Special Agent Wells neither informed Buffington of the substance of any of the e-mails the FBI was investigating, nor advised him that Moore made any threatening postings on Internet bulletin boards. Buffington did not understand from his communications with Special Agent Wells that the e-mails being investigated had been sent by Moore by using Agilent systems to log on to the Internet from work.\nOn August 1, Special Agent Wells made a followup request to Buffington for Agilent to investigate the log-in history (between June 27 and July 10) to determine whether the alias \u201cdr_dweezil2000.txt\u201d also belonged to Moore. Agilent thereafter determined that this alias was also traceable to the Agilent computer assigned to Moore. Buffington informed Special Agent Wells of Agilent\u2019s findings.\nOn August 12, Buffington and Agilent\u2019s Management Support Consultant, Stephanie Pierce, met with Moore \u201cto obtain Moore\u2019s side of the story and to administer a stem warning.\u201d Buffington declared that after Pierce explained what Agilent knew, Moore apologized for involving Agilent \u201cbut denied sending any threats through the use of Agilent systems.\u201d (Original underscoring.) He stated that he had promised in writing that he would not engage in any further similar conduct and thereafter provided Agilent with a copy of his letter to the United States Attorney. Pierce gave Moore a stem warning; although she indicated that \u201cthere was no proof that he had sent threatening e[-]mails over the Internet through the use of Agilent systems, she reminded Moore of Agilent\u2019s Standards of Business Conduct[] and warned him that ... he should not be using Agilent\u2019s computer systems for anything relating to [plaintiffs] or any other personal issues.\u201d\nIn February 2003, Special Agent Wells contacted Buffington to advise him that the FBI planned to arrest Moore for conduct relating to Delfino. Buffington specifically asked if the planned arrest involved conduct by Moore in using Agilent computers, and Special Agent Wells said that it did not involve such conduct. In or about mid-February 2003, the FBI arrested Moore. In late February 2003, Buffington contacted the FBI to request a copy of the affidavit signed by Special Agent Wells pertaining to Moore\u2019s arrest (arrest affidavit). Although Buffington was told at the time that the FBI \u201cwould be faxing it,\u201d he did not receive the faxed copy of the arrest affidavit until April 7, 2003. That arrest affidavit contained a number of details about the substance of Moore\u2019s threatening e-mails and postings, none of which had been provided previously by the FBI to Agilent.\nOn April 22, 2003, Buffington and two other Agilent representatives met with Moore. Moore admitted to Agilent for the first time that \u201cprior to August 2002, he had sent some things that \u2018weren\u2019t nice and could be interpreted as threats\u2019 by logging onto the Internet while at work.\u201d (Original underscoring.) This statement directly contradicted what Moore had told Buffington and Pierce on August 12. Moore denied that he had used Agilent\u2019s systems to send any threats after August. He also admitted that he had \u201csent sexually explicit or offensive e[-]mails over the Agilent e[-]mail system.\u201d Moore was informed at the conclusion of the meeting that he \u201cwas being placed on immediate administrative leave while Agilent determined what discipline was appropriate.\u201d\nOn April 30, 2003, Agilent terminated Moore\u2019s employment. The termination notice advised Moore that he was being involuntarily terminated because he had violated Agilent\u2019s Standards of Business Conduct, \u201cspecifically misuse of Agilent\u2019s assets.\u201d\nB. Opposition to Summary Judgment Motion\nThe evidence presented in opposition to the summary judgment motion primarily consisted of excerpts from transcripts of the depositions of plaintiffs and several Agilent employees, the arrest affidavit, and documents concerning Moore\u2019s sentencing. While that evidence was voluminous, most of it was not germane to the issues of CDA immunity and negligence liability.\nFurther, while plaintiffs indicated that there was a genuine dispute concerning a number of issues of material fact that Agilent claimed to have been undisputed (UMF), the evidence plaintiffs cited, upon examination, did not support their assertions. For instance, plaintiffs claimed a dispute existed regarding UMF No. 7\u2014i.e., that on July 30, the FBI neither told Agilent that threats had been sent through Agilent\u2019s computer system nor provided it with the contents of any e-mail the FBI was investigating. But plaintiffs\u2019 cited evidence consisted of improperly spliced, separate excerpts of Buffington\u2019s declaration and the arrest affidavit. As a result of the improper splicing, plaintiffs created purported content that did not exist in either document. (Indeed, the two spliced excerpts of the arrest affidavit were separated by three pages of text.) In any event, the purported evidence plaintiffs cited did not demonstrate that UMF No. 7 was disputed.\nOther matters raised in plaintiffs\u2019 opposition to the summary judgment motion relevant to this appeal are discussed, post.\nC. Immunity Under the CDA\n1. Applicable law\nSection 230(c)(1) states that \u201c[n]o provider or user of an interactive computer service shall be treated as the publisher or speaker of any information provided by another information content provider.\u201d The statute goes on to provide that causes of action inconsistent with it under state law are precluded: \u201cNothing in this section shall be construed to prevent any State from enforcing any State law that is consistent with this section. No cause of action may be brought and no liability may be imposed under any State or local law that is inconsistent with this section.\u201d (\u00a7 230(e)(3), italics added.)\nAgilent contends that CDA immunity applied to plaintiffs\u2019 claims here. It argues that plaintiffs sought to impose derivative liability upon Agilent for Moore\u2019s Internet communications, where Agilent was simply a provider of an interactive computer service. Plaintiffs naturally dispute this contention.\nThe CDA\u2014of which section 230 is a part\u2014was enacted in 1996. Its \u201cprimary goal . . . was to control the exposure of minors to indecent material\u201d over the Internet. (Batzel v. Smith, supra, 333 F.3d at p. 1026.) Thus, an \u201cimportant purpose of [the CDA] was to encourage [Internet] service providers to self-regulate the dissemination of offensive material over their services.\u201d (Zeran v. America Online, Inc. (4th Cir. 1997) 129 F.3d 327, 331, cert. den. (1998) 524 U.S. 937 [141 L.Ed.2d 712, 118 S.Ct. 2341] (Zeran); see \u00a7 230(b)(4) [\u201cIt is the policy of the United States\u2014HQ . . . [f] (4) to remove disincentives for the development and utilization of blocking and filtering technologies that empower parents to restrict their children\u2019s access to objectionable or inappropriate online material. . . .\u201d].) Thus, section 230(c)(2) immunizes from liability an interactive computer service provider or user who makes good faith efforts to restrict access to material deemed objectionable. A second objective of the CDA was to avoid the chilling effect upon Internet free speech that would be occasioned by the imposition of tort liability upon companies that do not create potentially harmful messages but are simply intermediaries for their delivery. (Zeran, supra, at pp. 330-331; see also \u00a7 230(b) [\u201cIt is the policy of the United States\u2014[f] (1) to promote the continued development of the Internet and other interactive computer services and other interactive media; [f] (2) to preserve the vibrant and competitive free market that presently exists for the Internet and other interactive computer services, unfettered by Federal or State regulation . . . .\u201d].)\nZeran, supra, 129 F.3d 327, is the leading case addressing the issue of immunity granted under section 230 to interactive computer service providers. There, the plaintiff (Kenneth Zeran) alleged that America Online, Inc. (AOL), \u201cunreasonably delayed in removing defamatory messages posted by an unidentified third party [on the AOL bulletin board], refused to post retractions of those messages, and failed to screen for similar postings thereafter.\u201d (Zeran, supra, at p. 328.) The anonymous defamatory messages involved the advertising for purported sale of shirts containing \u201coffensive and tasteless slogans related to the April 19, 1995, bombing of the Alfred P. Murrah Federal Building in Oklahoma City.\u201d (Id. at p. 329.) The postings included instructions \u201cto call \u2018Ken,\u2019 \u201d and listed the plaintiff\u2019s home telephone number. (Ibid.) There was no dispute that AOL was an \u201c \u2018interactive computer service,\u2019 \u201d and that the person responsible for the anonymous postings was an \u201c \u2018information content provider,\u2019 \u201d as those terms were defined under the CDA. (Zeran, supra, 129 F.3d at p. 330, fn. 2.)\nThe Fourth Circuit concluded that the CDA provided AOL (as an interactive computer service provider) with immunity from the plaintiff\u2019s claims. It reasoned that the CDA\u2019s immunity provisions were the result of congressional recognition of \u201cthe threat that tort-based lawsuits pose to freedom of speech in the new and burgeoning Internet medium\u201d (Zeran, supra, 129 F.3d at p. 330), and Congress\u2019s desire \u201cto encourage service providers to self-regulate the dissemination of offensive material over their services.\u201d (Id. at p. 331.) The court held that section 230(c)(1) conferred \u201cbroad immunity\u201d (Zeran, supra, at p. 331) applicable to all interactive computer service providers, irrespective of whether they were publishers or distributors of the alleged defamatory matter authored by the information content provider. (Id. at pp. 331-334.)\nAt least three other federal circuit courts have followed the Fourth Circuit\u2019s decision in Zeran, supra, 129 F.3d 327. (See Carafano v. Metrosplash.com, Inc. (9th Cir. 2003) 339 F.3d 1119; Batzel v. Smith, supra, 333 F.3d 1018; Green v. America Online (AOL) (3d Cir. 2003) 318 F.3d 465; Ben Ezra, Weinstein, & Co. v. America Online Inc. (10th Cir. 2000) 206 F.3d 980.) In addition, two district Courts of Appeal in California have followed Zeran. (See Gentry v. eBay, Inc. (2002) 99 Cal.App.4th 816 [121 Cal.Rptr.2d 703] [Fourth Dist., Div. One]; Kathleen R. v. City of Livermore (2001) 87 Cal.App.4th 684 [104 Cal.Rptr.2d 772] [First Dist., Div. Four].) Moreover, the California Supreme Court has very recently held that Zeran properly construed section 230(c)(1) as affording broad immunity to any provider or user of an interactive computer service, irrespective of whether that provider or user may have been viewed under traditional defamation law as a \u201cpublisher\u201d or \u201cdistributor\u201d (i.e., \u201csecondary publisher\u201d) of the allegedly defamatory statement. (Barrett v. Rosenthal, supra, 40 Cal.4th at pp. 57-58.)\n2. Whether Agilent is immune from suit under the CDA\nThere are three essential elements that a defendant must establish in order to claim section 230 immunity. They are \u201c(1) the defendant [is] a provider or user of an interactive computer service; (2) the cause of action treat[s] the defendant as a publisher or speaker of information; and (3) the information at issue [is] provided by another information content provider.\u201d (Gentry v. eBay, Inc., supra, 99 Cal.App.4th at p. 830.) We evaluate Agilent\u2019s contention that it is immune under the CDA by utilizing this three-factor test.\nFirst: Was Agilent \u201ca provider or user of an interactive computer service?\u201d (Gentry v. eBay, Inc., supra, 99 Cal.App.4th at p. 830.) Courts have broadly interpreted the term \u201cinteractive computer service\u201d under the CDA. (See, e.g., Batzel v. Smith, supra, 333 F.3d at p. 1030, fn. 15 [term \u201cincludes a wide range of cyberspace services, not only [I]nternet service providers\u201d]; Optinrealbig.com, LLC v. Ironport Systems, Inc. (N.D.Cal. 2004) 323 F.Supp.2d 1037, 1044 [term is \u201cbroadly defined\u201d under the statute].) Thus, there are a number of examples of the expansive application of \u201cinteractive computer service\u201d in determining CDA immunity. (See, e.g., Gentry v. eBay, Inc., supra, at p. 831 [online auction Web site]; Kathleen R. v. City of Livermore, supra, 87 Cal.App.4th at p. 692 [library providing Internet access to public by use of computers]; Carafano v. Metrosplash.com, Inc., supra, 339 F.3d at p. 1124 [online dating Web site]; Batzel v. Smith, supra, at p. 1021 [nonprofit Web site operator]; Chicago Lawyers\u2019 Comm, for Civil Rights Under the Law, Inc. v. Craigslist, Inc. (N.D.Ill. 2006) 461 F.Supp.2d 681 [operator of Internet bulletin board carrying notices of jobs, housing services, and goods for sale]; Parker v. Google, Inc. (E.D.Pa. 2006) 422 F.Supp.2d 492, 501 [Internet search engine operator]; PatentWizard, Inc. v. Kinko\u2019s, Inc. (D.S.D. 2001) 163 F.Supp.2d 1069, 1071 [company providing Internet access to customers through computer rental]; Schneider v. Amazon.com, Inc. (2001) 108 Wn.App. 454 [31 P.3d 37, 40-41] [online bookstore Web site].)\nWe are aware of no case that has held that a corporate employer is a provider of interactive computer services under circumstances such as those presented here. But several commentators have opined that an employer that provides its employees with Internet access through the company\u2019s internal computer system is among the class of parties potentially immune under the CDA. (See, e.g., Zion, Protecting the E-Marketplace of Ideas by Protecting Employers: Immunity for Employers Under Section 230 of the Communications Decency Act (2002) 54 Fed. Comm. L.J. 493, 496 [\u201cit is evident from the language and legislative history of the [CDA] that Congress intended employers to be covered under \u00a7 230\u201d (fn. omitted)]; Garvey, The New Corporate Dilemma: Avoiding Liability in the Age of Internet Technology (1999) 25 U. Dayton L.Rev. 133, 139 [\u201ccorporations with direct Internet connections are indeed [Internet service providers] and, therefore, should receive [CDA] immunity from employee computer abuse\u201d (fn. omitted)].) Certainly, it is beyond question today\u2014certainly more so than 10 years ago\u2014that \u201cInternet resources and access are sufficiently important to many corporations and other employers that those employers link their office computer networks to the Internet and provide employees with direct or modem access to the office network (and thus to the Internet).\u201d (American Civil Liberties Union v. Reno (E.D.Pa. 1996) 929 F.Supp. 824, 832-833, affd. sub. nom. Reno v. American Civil Liberties Union (1997) 521 U.S. 844 [138 L.Ed.2d 874, 117 S.Ct. 2329].) And Agilent clearly meets the definition of that term under section 230(f)(2) (see fn. 20, ante), in that it \u201cprovides or enables computer access by multiple users [i.e., Agilent\u2019s employees] to a computer server.\u201d As noted in Rolfe\u2019s declaration, Agilent\u2019s proxy servers are the primary means by which thousands of its employees in the United States access the Internet. In light of the term\u2019s broad definition under the CDA, we conclude that Agilent was a provider of interactive computer services. (See, e.g., Kathleen R. v. City of Livermore, supra, 87 Cal.App.4th at pp. 692-693 [rejecting contention that library was not immune because of its governmental entity status]; Donato v. Moldow (2005) 374 N.J.Super. 475, 486-488 [865 A.2d 711, 718] [Web site\u2019s noncommercial status and limited use irrelevant to CDA immunity analysis].)\nSecond: Does \u201cthe cause of action treat the defendant [(Agilent)] as a publisher or speaker of information?\u201d (Gentry v. eBay, Inc., supra, 99 Cal.App.4th at p. 830.) On information and belief, plaintiffs alleged that Agilent knew (1) Moore was sending threatening messages, and (2) that he was using Agilent\u2019s computer system to send them. Agilent rebutted this allegation in its summary judgment motion, and plaintiffs presented no evidence in opposition that Agilent had such knowledge. This failing notwithstanding, it is apparent that plaintiffs, in alleging that Moore\u2019s employer was liable for his cyberthreats, sought to treat Agilent \u201cas the publisher or speaker\u201d of those messages. (\u00a7 230(c)(1).)\nWe address whether section 230 immunity may apply to the specific tort claims alleged here. While many of the cases addressing CDA immunity have involved claims for defamation (see, e.g., Batzel v. Smith, supra, 333 F.3d 1018; Ben Ezra, Weinstein, & Co. v. America Online Inc., supra, 206 F.3d 980; PatentWizard, Inc. v. Kinko\u2019s, Inc., supra, 163 F.Supp.2d 1069; Blumenthal v. Drudge (D.D.C. 1998) 992 F.Supp. 44), it is clear that immunity under section 230 is not so limited. The Fourth Circuit noted that \u201c[t]he imposition of tort liability on service providers for the communications of others represented, for Congress, simply another form of intrusive government regulation of speech.\u201d (Zeran, supra, 129 F.3d at p. 330.) Thus, CDA immunity has been applied to defendants asserting that they were interactive computer service providers or users for a variety of tort claims other than defamation. (See, e.g., Kathleen R. v. City of Livermore, supra, 87 Cal.App.4th 684 [claims included nuisance and premises liability]; Carafano v. Metrosplash.com, Inc., supra, 339 F.3d 1119 [claims included invasion of privacy, misappropriation of right of publicity, and negligence]; Doe v. America Online, Inc. (Fla. 2001) 783 So.2d 1010 [negligent failure to control third party\u2019s illegal postings].) And several cases applying section 230 immunity have involved the specific claim alleged in plaintiffs\u2019 complaint here, namely, an intentional infliction claim. (See Prickett v. InfoUSA (E.D.Tex. 2006) 2006 WL 887431; Donato v. Moldow, supra, 865 A.2d 711.)\nIn Kathleen R. v. City of Livermore, supra, 87 Cal.App.4th 684, the First District Court of Appeal (Div. Four) held that section 230(c)(1) afforded the City of Livermore immunity from a broad array of claims arising out of a public library providing access to the Internet through use of its computers, including a taxpayer action for waste of public funds (Code Civ. Proc., \u00a7 526a), and a claim for violation of substantive due process (42 U.S.C. \u00a7 1983). In applying CDA immunity to the taxpayer claim, the court specifically rejected the plaintiff\u2019s contention that the defense was limited to tort claims for damages and did not apply to taxpayer actions and suits for declaratory and injunctive relief. (Kathleen R. v. City of Livermore, supra, at pp. 697-698; see also Schneider v. Amazon.com, Inc., supra, 31 P.3d at 42 [\u201ccourts that have considered the question have held \u00a7 230 provides immunity to civil claims generally\u201d].) We conclude, therefore, that the claims against Agilent treated it \u201cas the publisher or speaker\u201d (\u00a7 230(c)(1)) of Moore\u2019s messages and that plaintiffs\u2019 claims were among those to which immunity under the CDA potentially applies.\nThird: Was \u201cthe information at issue . . . provided by another information content provider?\u201d (Gentry v. eBay, Inc., supra, 99 Cal.App.4th at p. 830.) Clearly, Moore was the party who authored the offensive e-m\u00e1ils and postings. The allegations of the complaint do not suggest otherwise; to the contrary, the complaint consistently and repeatedly attributes authorship of the offensive messages to Moore alone. (See, e.g., pars. 1, 5, 6, 22, 23, 25-28, 30-32, 39, 40, 47, 48 of the complaint.) And there was no evidence that Agilent played any role whatsoever in \u201cthe creation or development\u201d of the messages. (\u00a7 230(f)(3); see fn. 21, ante.) Clearly, Agilent satisfied the third standard enunciated in Gentry v. eBay, Inc., supra, 99 Cal.App.4th at page 830, required for a finding of CDA immunity.\nTherefore, the trial court correctly held that Agilent was entitled to CDA immunity, because \u201c(1) [Agilent was] ... a provider or user of an interactive computer service; (2) the cause of action treatfed Agilent] as a publisher or speaker of information; and (3) the information at issue [was] provided by another information content provider [(Moore)].\u201d (Gentry v. eBay, Inc., supra, 99 Cal.App.4th at p. 830.) Accordingly, summary judgment was properly granted. (See generally Salazar v. Upland Police Dept. (2004) 116 Cal.App.4th 934, 938 [11 Cal.Rptr.3d 22] [summary judgment appropriate where the defendant establishes immunity defense].)\nD. Intentional Infliction Claim\nWe have concluded, ante, that summary judgment was properly granted because Agilent was entitled to CDA immunity. But even if plaintiffs\u2019 claims were not barred under section 230(c)(1), the granting of Agilent\u2019s summary judgment motion was nonetheless proper, because plaintiffs failed to make a prima facie showing on their intentional infliction claim against Agilent.\n1. Nature of intentional infliction claim\nTo establish an intentional infliction claim, the plaintiff must show \u201c \u2018 \u201c(1) extreme and outrageous conduct by the defendant with the intention of causing, or reckless disregard of the probability of causing, emotional distress; (2) the plaintiff\u2019s suffering severe or extreme emotional distress; and (3) actual and proximate causation of the emotional distress by the defendant\u2019s outrageous conduct.\u201d \u2019 \u201d (Christensen v. Superior Court (1991) 54 Cal.3d 868, 903 [2 Cal.Rptr.2d 79, 820 P.2d 181].) \u201cConduct to be outrageous must be so extreme as to exceed all bounds of that usually tolerated in a civilized community. [Citations.]\u201d (Davidson v. City of Westminster (1982) 32 Cal.3d 197, 209 [185 Cal.Rptr. 252, 649 P.2d 894].)\nIt is established that \u201c[o]rdinarily mere insulting language, without more, does not constitute outrageous conduct.\u201d (Cole v. Fair Oaks Fire Protection Dist. (1987) 43 Cal.3d 148, 155, fn. 7 [233 Cal.Rptr. 308, 729 P.2d 743].) Liability based upon an intentional infliction claim \u201c \u2018does not extend to mere insults, indignities, threats, annoyances, petty oppressions, or other trivialities.\u2019 (Rest.2d Torts, \u00a7 46, com. d.)\u201d (Molko v. Holy Spirit Assn. (1988) 46 Cal.3d 1092, 1122 [252 Cal.Rptr. 122, 762 P.2d 46], overruled on another ground in Aguilar v. Atlantic Richfield Co. (2001) 25 Cal.4th 826, 854, fn. 19 [107 Cal.Rptr.2d 841, 24 P.3d 493]; see also Fisher v. San Pedro Peninsula Hospital (1989) 214 Cal.App.3d 590, 617 [262 Cal.Rptr. 842].) But under the circumstances here, Moore\u2019s repeated threats of physical harm directed to plaintiffs, stated in graphic terms, were sufficient acts of extreme and outrageous conduct with intent to cause emotional distress. (See, e.g., KOVR-TV, Inc. v. Superior Court (1995) 31 Cal.App.4th 1023, 1028-1031 [37 Cal.Rptr.2d 431] [news reporter\u2019s interview of preteen children, including advising them of murder of children\u2019s two playmates by playmates\u2019 mother and her subsequent suicide, sufficient for finding of outrageous conduct to defeat summary judgment]; Kiseskey v. Carpenters\u2019 Trust for So. California (1983) 144 Cal.App.3d 222, 229-230 [192 Cal.Rptr. 492] [threats of personal harm, death, and harm to family if the plaintiff did not sign union agreement constituted outrageous conduct]; but see Cochran v. Cochran (1998) 65 Cal.App.4th 488, 494-499 [76 Cal.Rptr.2d 540] [single telephone message referring to recent sensational airline crash that the plaintiffs interpreted as death threat not outrageous conduct].) Indeed, our Supreme Court has recognized, as a theoretical proposition, that an injurious e-mail communication may give rise to an intentional infliction claim. (Intel Corp. v. Hamidi (2003) 30 Cal.4th 1342, 1347 [1 Cal.Rptr.3d 32, 71 P.3d 296].)\nBut Moore, not Agilent, was indisputably the party who made the threats. Therefore, while it may have been established that Moore committed extreme and outrageous acts directed to plaintiffs with the intent to cause emotional distress, there is a significant leap that must occur to establish a prima facie case for an intentional infliction claim against Agilent. While plaintiffs\u2019 pleading is somewhat uncertain, it appears that their contentions are that Agilent should be held liable for Moore\u2019s threatening messages (1) because it ratified its employee\u2019s actions, (2) under respondeat superior principles, or (3) because Agilent was negligent in its supervision and retention of Moore as its employee. (See Agarwal v. Johnson (1979) 25 Cal.3d 932, 947 [160 Cal.Rptr. 141, 603 P.2d 58], disapproved on another ground in White v. Ultramar, Inc. (1999) 21 Cal.4th 563, 574, fn. 4 [88 Cal.Rptr.2d 19, 981 P.2d 944] [affirming intentional infliction liability of employer for willful acts (utterance of racial epithets and false statements about the plaintiff\u2019s job knowledge) of employer\u2019s managers]; Fisher v. San Pedro Peninsula Hospital, supra, 214 Cal.App.3d at p. 618 [employer liable for employee\u2019s acts constituting intentional infliction committed within scope of employment].) None of these theories has merit based upon the undisputed evidence presented in the motion.\n2. Ratification\nAn employer may be liable for an employee\u2019s willful and malicious actions under principles of ratification. (Civ. Code, \u00a7 2339; Rest.2d Agency, \u00a7 218.) An employee\u2019s actions may be ratified after the fact by the employer\u2019s voluntary election to adopt the employee\u2019s conduct by, in essence, treating the conduct as its own. (Rakestraw v. Rodrigues (1972) 8 Cal.3d 67, 73 [104 Cal.Rptr. 57, 500 P.2d 1401]; see also Judicial Council of Cal. Civ. Jury Instns. (2006) CACI No. 3710.) The failure to discharge an employee after knowledge of his or her wrongful acts may be evidence supporting ratification. (Coats v. Construction & Gen. Laborers Local No. 185 (1971) 15 Cal.App.3d 908, 914 [93 Cal.Rptr. 639].)\nBut here there was no evidence presented in opposition to the motion for summary judgment indicative of Agilent\u2019s ratification of Moore\u2019s wrongful conduct. The facts as presented in Agilent\u2019s motion were that at the time of the initial FBI investigation in late July to mid-August, Agilent (1) had no knowledge of the substance of any e-mail or posting by Moore that was being investigated; (2) was not provided with any details by the FBI about its investigation; (3) was told by the FBI that it was not planning to arrest Moore, that it was \u201cnot after Moore\u2019s job,\u201d that Moore was not a threat to anyone, and that Agilent need not be concerned about him; (4) conducted its own investigation but did not discover evidence that Moore used Agilent\u2019s computer systems to send threatening e-mails or Internet postings; and (5) was told by Moore that he had not used Agilent\u2019s computer systems to send any threatening e-mails or other messages. It was not until April 7, 2003\u2014through receipt from the FBI of the arrest affidavit\u2014that Agilent learned the content of Moore\u2019s threatening e-mails and Internet postings that were alleged to have occurred prior to August. Agilent met with Moore shortly thereafter, at which time Moore admitted for the first time that prior to August 12, he had sent some communications through Agilent\u2019s computer systems \u201c \u2018that could be interpreted as a threat.\u2019 \u201d Agilent placed Moore on administrative leave immediately after the interview and terminated him eight days later.\nBased upon these undisputed facts, there was no evidence that Agilent, after the fact, treated Moore\u2019s malicious conduct as its own. There was thus no triable issue as to plaintiffs\u2019 claim that Agilent ratified Moore\u2019s tortious actions.\n3. Respondeat superior\nWe next evaluate plaintiffs\u2019 assertion that Agilent should be held liable for Moore\u2019s tortious conduct under the doctrine of respondeat superior. Pursuant to this doctrine, \u201can employer is vicariously liable for his employee\u2019s torts committed within the scope of the employment.\u201d (Perez v. Van Groningen & Sons, Inc. (1986) 41 Cal.3d 962, 967 [227 Cal.Rptr. 106, 719 P.2d 676]; see also CACI No. 3701.) \u201c \u2018A risk arises out of the employment when \u201cin the context of the particular enterprise an employee\u2019s conduct is not so unusual or startling that it would seem unfair to include the loss resulting from it among other costs of the employer\u2019s business. [Citations.] In other words, where the question is one of vicarious liability, the inquiry should be whether the risk was one \u2018that may fairly be regarded as typical of or broadly incidental\u2019 to the enterprise undertaken by the employer. [Citation.]\u201d \u2019 [Citation.]\u201d (Mary M. v. City of Los Angeles (1991) 54 Cal.3d 202, 209 [285 Cal.Rptr. 99, 814 P.2d 1341] (Mary M.); see generally 1 Levy et al., Cal. Torts (2006) \u00a7 8.03[3][a], pp. 8-19 to 8-20.3.) The plaintiff bears the burden of establishing that the employee\u2019s action for which vicarious liability is sought to be imposed was committed within the scope of the employment. (Ducey v. Argo Sales Co. (1979) 25 Cal.3d 707, 721 [159 Cal.Rptr. 835, 602 P.2d 755].)\nScope of employment in the application of the respondeat superior doctrine has been given a broad construction. (Farmers Ins. Group v. County of Santa Clara (1995) 11 Cal.4th 992, 1004 [47 Cal.Rptr.2d 478, 906 P.2d 440] (Farmers Ins. Group).) As summarized by our high court: \u201c \u2018[T]he fact that an employee is not engaged in the ultimate object of his employment at the time of his wrongful act does not preclude attribution of liability to an employer.\u2019 [Citation.] Thus, acts necessary to the comfort, convenience, health, and welfare of the employee while at work, though strictly personal and not acts of service, do not take the employee outside the scope of employment. [Citation.] Moreover, \u2018 \u201cwhere the employee is combining his own business with that of his employer, or attending to both at substantially the same time, no nice inquiry will be made as to which business he was actually engaged in at the time of injury, unless it clearly appears that neither directly nor indirectly could he have been serving his employer.\u201d [Citations.]\u2019 [Citation.] It is also settled that an employer\u2019s vicarious liability may extend to willful and malicious torts of an employee as well as negligence. [Citations.] Finally, an employee\u2019s tortious act may be within the scope of employment even if it contravenes an express company rule and confers no benefit to the employer.\u201d (Ibid.)\nBut the scope of vicarious liability is not boundless. \u201c[A]n employer will not be held vicariously liable for an employee\u2019s malicious or tortious conduct if the employee substantially deviates from the employment duties for personal purposes. [Citations.] Thus, if the employee \u2018inflicts an injury out of personal malice, not engendered by the employment\u2019 [citation] or acts out of \u2018personal malice unconnected with the employment\u2019 [citation], or if the misconduct is not an \u2018outgrowth\u2019 of the employment [citation], the employee is not acting within the scope of employment. Stated another way, \u2018[i]f an employee\u2019s tort is personal in nature, mere presence at the place of employment and attendance to occupational duties prior or subsequent to the offense will not give rise to a cause of action against the employer under the doctrine of respondeat superior.\u2019 [Citation.] In such cases, the losses do not foresee-ably result from the conduct of the employer\u2019s enterprise and so are not fairly attributable to the employer as a cost of doing business.\u201d (Farmers Ins. Group, supra, 11 Cal.4th at pp. 1004-1005.)\nApplying these principles, we find that Moore\u2019s conduct in sending threatening e-mails and postings through the Internet were plainly outside the scope of his employment with Agilent. Even assuming that Moore used Agilent\u2019s computer system in accessing the Internet to send one or more of these messages, the injury he inflicted was \u201cout of personal malice, not engendered by the employment.\u201d (Carr v. Wm. C. Crowell Co. (1946) 28 Cal.2d 652, 656 [171 P.2d 5].) Likewise, Moore\u2019s messages of hate were not an \u201coutgrowth\u201d of his Agilent employment. (Id. at p. 657.) Using Agilent\u2019s computer system to log on to a private Internet account to send messages\u2014 threatening or otherwise\u2014was never part of Moore\u2019s job duties. Indeed, plaintiffs did not dispute this point. Furthermore, the fact that Moore may have been present at the workplace and may have been performing regular employment functions before or after transmitting one or more of the threatening messages does not transform his personal conduct into actions for which Agilent may be held vicariously liable. (Alma W. v. Oakland Unified School Dist. (1981) 123 Cal.App.3d 133, 140 [176 Cal.Rptr. 287]; see also 2 Dobbs, The Law of Torts (2001) \u00a7 335, pp. 912-913 [\u201cemployees may depart from employment without leaving the situs of their work ... [][].. . [or] by engaging in purely personal acts during working hours\u201d].) As the Supreme Court said in Lisa M., supra, 12 Cal.4th at page 306, the employer \u201cmay have set the stage for [its employee\u2019s] misconduct, but the script was entirely of [the employee\u2019s] own, independent invention.\u201d Therefore, we conclude that Agilent as a matter of law could not be held vicariously liable for Moore\u2019s cyberthreats, because he \u201csubstantially deviate[d] from the employment duties for personal purposes.\u201d (Farmers Ins. Group, supra, 11 Cal.4th at p. 1005.)\nMoreover, the imposition of vicarious liability upon Agilent for Moore\u2019s actions would be inconsistent with the rationale for the respondeat superior doctrine. As our high court has explained, the doctrine is based on \u201ca rule of policy, a deliberate allocation of a risk. The losses caused by the torts of employees, which as a practical matter are sure to occur in the conduct of the employer\u2019s enterprise, are placed upon that enterprise itself, as a required cost of doing business.\u201d (Hinman v. Westinghouse Elec. Co. (1970) 2 Cal.3d 956, 959-960 [88 Cal.Rptr. 188, 471 P.2d 988]; see also Johnston v. Long (1947) 30 Cal.2d 54, 64 [181 P.2d 645].) Likewise, \u201c[rjespondeat superior is based on 1 \u201ca deeply rooted sentiment\u201d \u2019 that it would be unjust for an enterprise to disclaim responsibility for injuries occurring in the course of its characteristic activities. [Citations.]\u201d (Mary M., supra, 54 Cal.3d at p. 208.) We unhesitatingly conclude based upon the circumstances before us\u2014i.e., an employee allegedly using his employer\u2019s computer to access his personal Internet account to send anonymous cyberthreats that are unrelated to his employment\u2014that Moore\u2019s conduct was not a risk that Agilent bore as part of its enterprise. Agilent thus cannot be held liable for Moore\u2019s actions under respondeat superior. (See Booker v. GTE.net LLC (E.D.Ky. 2002) 214 F.Supp.2d 746 [rejecting claim against employer under respondeat superior for employees\u2019 creation of fake e-mail address and transmission of e-mail derogatory toward the plaintiff].)\n4. Negligent supervision/retention\n\u201cAn employer may be liable to a third person for the employer\u2019s negligence in hiring or retaining an employee who is incompetent or unfit. [Citation.]\u201d (Roman Catholic Bishop v. Superior Court (1996) 42 Cal.App.4th 1556, 1564-1565 [50 Cal.Rptr.2d 399].) Negligence liability will be imposed upon the employer if it \u201cknew or should have known that hiring the employee created a particular risk or hazard and that particular harm materializes.\u201d (Doe v. Capital Cities (1996) 50 Cal.App.4th 1038, 1054 [58 Cal.Rptr.2d 122].) As such, \u201cCalifornia follows the rule set forth in the Restatement Second of Agency section 213, which provides in pertinent part: \u2018A person conducting an activity through servants or other agents is subject to liability for harm resulting from his conduct if he is negligent or reckless: . . . (b) in the employment of improper persons or instrumentalities in work involving risk of harm to others[.]\u2019 (Ibid..)\u201d (Evan F. v. Hughson United Methodist Church (1992) 8 Cal.App.4th 828, 836 [10 Cal.Rptr.2d 748].) Liability for negligent supervision and/or retention of an employee is one of direct liability for negligence, not vicarious liability. (2 Dobbs, The Law of Torts, supra, \u00a7 333, p. 906.)\nHere, plaintiffs alleged that Agilent knew that Moore was using its computer to accomplish his cyberthreats, that it refused to terminate his employment, and that it instead failed to take measures to prevent their recurrence. Plaintiffs\u2019 negligent supervision/retention theory fails for at least three reasons.\nFirst, it is doubtful that the record supports a finding of the existence of a legal duty owing to plaintiffs by Agilent. In Rowland v. Christian (1968) 69 Cal.2d 108, 113 [70 Cal.Rptr. 97, 443 P.2d 561], our Supreme Court enunciated seven factors relevant to determining the existence of duty: \u201c[1] the foreseeability of harm to the plaintiff, [2] the degree of certainty that the plaintiff suffered injury, [3] the closeness of the connection between the defendant\u2019s conduct and the injury suffered, [4] the moral blame attached to the defendant\u2019s conduct, [5] the policy of preventing future harm, [6] the extent of the burden to the defendant and consequences to the community of imposing a duty to exercise care with resulting liability for breach, and [7] the availability, cost, and prevalence of insurance for the risk involved.\u201d Applying the first factor, we find that plaintiffs had no business relationship with Agilent. And there is no evidence that Moore\u2019s cyberthreats directed toward plaintiffs arose out of, or were in any way connected with his employment. The first Rowland factor does not suggest the existence of a duty.\nAgilent argues that plaintiffs were not damaged, and plaintiffs admitted that they sought no treatment for their alleged emotional injuries. Plaintiffs argue that the outrageousness of Moore\u2019s conduct suggests they were damaged. At best, the second Rowland factor neither supports nor opposes a finding of duty.\nThere was little evidence that Agilent\u2019s conduct had any \u201ccloseness\u201d to plaintiffs\u2019 alleged injuries. At most, Agilent supplied Moore with an office computer by which its employee (unbeknownst to Agilent) accessed his personal Internet account and sent threatening messages. Thus, the third Rowland factor does not support a finding of duty.\nMoreover, the fourth through seventh Rowland factors strongly disfavor liability in this instance. There was no \u201cmoral blame\u201d in Agilent\u2019s conduct evidenced by the record. (See, e.g., Steven F. v. Anaheim Union School Dist., supra, 112 Cal.App.4th at p. 917 [no \u201cmoral blame\u201d on part of school district in supervision of employee where it provided ongoing awareness programs and extensive employee training].) There is no significant policy of preventing future harm that would result from a finding of duty; indeed, a finding of duty here might have a significant chilling effect upon Internet free speech and might encourage extreme employer oversight of employee activities. (See id. at p. 918 [finding duty would turn the culture of the school into \u201ca virtual police state\u201d].) Additionally, the burden imposed on the employer in this instance would be enormous. (See Macias v. State of California (1995) 10 Cal.4th 844, 859-860 [42 Cal.Rptr.2d 592, 897 P.2d 530] [in \u201cdeciding whether to expand a tort duty of care, courts must consider the potential social and economic consequences\u201d].) It would be a dubious proposition indeed to suggest that a party, simply by virtue of engaging in business, owes a duty to the world for all acts taken by its employee, irrespective of whether those actions were connected with the enterprise in which the business was engaged. (See, e.g., Mendoza v. City of Los Angeles (1998) 66 Cal.App.4th 1333, 1341 [78 Cal.Rptr.2d 525] [no duty by city owed to employee\u2019s family member for employee\u2019s off-duty criminal acts].) And it is not realistic that the type of risk involved here\u2014unknown malicious acts of an employee bearing no relationship to his job achieved by accessing the Internet to make death threats\u2014is a readily insurable one. Therefore, we conclude that plaintiffs did not establish here that Agilent owed a duty.\nSecond, even were we to assume the existence of a duty, there was no evidence that Agilent breached any duty of care with respect to the supervision or retention of Moore as an employee. As we have noted (see pt. III.D.2., ante), Agilent had no knowledge of the content of any of Moore\u2019s threatening e-mails or postings before receiving the arrest affidavit on April 7, 2003. Most important, it was not until the day Moore was placed on administrative leave (leading to his ultimate termination a few days later) that Agilent learned that Moore had used its computer systems to access his personal Internet account to send threatening messages through the Internet more than eight months earlier. Moreover, Agilent\u2019s internal investigations\u2014 one conducted in August prompted by the FBI\u2019s initial inquiry, and the second conducted after Moore\u2019s February 2003 arrest\u2014did not yield any information that Moore had used Agilent\u2019s computer system to send inappropriate messages over the Internet. Buffington was unable to discover any Internet postings that may have been attributable to Moore. Indeed, plaintiffs\u2014through Delfino\u2019s deposition testimony\u2014admitted the impossibility of tracing an anonymous posting to a particular individual. There were thus no facts presented suggesting that Agilent knew or had reason to suspect that Moore was engaged in improper on-the-job conduct. (See Federico v. Superior Court (Jenry G.) (1997) 59 Cal.App.4th 1207, 1216 [69 Cal.Rptr.2d 370] [hairstyling college not liable for employee\u2019s molestation of juvenile son of student, where it had no knowledge or notice of inappropriate behavior at work].)\nThird, even were we to assume that Agilent (1) knew or should have known that Moore (prior to August) had allegedly used its computers to send threatening e-mails and postings over the Internet, and (2) took no measures to prevent a recurrence of the threats, there was no evidence that Moore in fact used Agilent\u2019s system after August to threaten plaintiffs. Thus, any negligent supervision and/or retention of Moore by Agilent\u2014which alleged negligence, as we have concluded, was devoid of factual support\u2014was not the cause of plaintiffs\u2019 claimed injuries. (See Mendoza v. City of Los Angeles, supra, 66 Cal.App.4th at p. 1342 [assuming evidence of negligent hiring, off-duty police officer\u2019s killing of fianc\u00e9e after domestic dispute not caused by such negligence].)\nPlaintiffs failed to present evidence supporting their claim based upon the theory that Agilent was negligent in its supervision and/or retention of Moore.\nE. Negligent Infliction Claim\nThe second cause of action was captioned as a purported negligent infliction claim. It incorporated by reference all prior paragraphs of the complaint (including the entire intentional infliction claim). As it pertained to Agilent, it contained the same allegations that appeared in the intentional infliction cause of action. (See fn. 27, ante.)\nAs we have noted (see fn. 4, ante), there is no independent tort of negligent infliction of emotional distress. (Potter v. Firestone Tire & Rubber Co., supra, 6 Cal.4th 965, 984.) Thus, since plaintiffs\u2019 purported negligent infliction claim was merely \u201ca species of negligence\u201d (Wooden v. Raveling, supra, 61 Cal.App.4th 1035, 1046), the better question to ask in appraising plaintiffs\u2019 so-called negligent infliction allegations is: \u201cWhat are the circumstances under which a plaintiff can recover damages for emotional distress as a matter of the law of negligence!\u201d (Lawson v. Management Activities, Inc., supra, 69 Cal.App.4th 652, 657.)\nUsing this analytical framework, we have established from our discussion of negligent supervision and/or retention (see pt. III.D.4., ante) the nonviability of plaintiffs\u2019 purported negligent infliction claim. The claimed negligence pertained to Agilent\u2019s retention and supervision of its employee, Moore. As we have discussed, the undisputed evidence showed that plaintiffs did not establish the existence of duty, breach of duty or causation. Accordingly, summary disposition of plaintiffs\u2019 purported negligent infliction claim was proper.\nDISPOSITION\nThe judgment entered on the order granting Agilent\u2019s motion for summary judgment is affirmed.\nBamattre-Manoukian, Acting P. J., and McAdams, J., concurred.\nAppellants\u2019 petition for review by the Supreme Court was denied February 28, 2007, S149512. Chin, J., did not participate therein.\nHereinafter, all undesignated statutory references are to title 47 of the United States Code.\nTo avoid repetition, we present in detail the substance of Agilent\u2019s motion for summary judgment and plaintiffs\u2019 opposition thereto in part Bl.A and B., of the Discussion, post.\nPlaintiffs have represented themselves in propria persona in this litigation.\nBecause of their lengthy titles, for convenience we refer to the two purported causes of action in the complaint as the \u201cintentional infliction\u201d and \u201cnegligent infliction\u201d claims, respectively. In so doing, we acknowledge both that a purported claim for negligent infliction is in actuality not a tort separate and apart from the tort of negligence (Potter v. Firestone Tire & Rubber Co. (1993) 6 Cal.4th 965, 984 [25 Cal.Rptr.2d 550, 863 P.2d 795]), and that courts sometimes choose the acronyms \u201cIIED\u201d and \u201cNIED\u201d to refer to these torts. (See, e.g., Wooden v. Raveling (1998) 61 Cal.App.4th 1035 [71 Cal.Rptr.2d 891]; see also Lawson v. Management Activities, Inc. (1999) 69 Cal.App.4th 652, 656 [81 Cal.Rptr.2d 745] [noting that use of acronym for negligent infliction of emotional distress gives \u201cmore credence [to the allegation] than it deserves\u201d].)\nThe unrelated lawsuit included claims for defamation that arose out of numerous derogatory messages about Varian and certain Varian employees that Delfino and Day posted on Internet message boards. Judgment on a jury verdict adverse to Delfino and Day (i.e., an award of $425,000 in compensatory damages plus punitive damages of $350,000) was entered in that case. Ultimately, the California Supreme Court reversed on the ground that the previous appeal of Delfino and Day from the trial court\u2019s order denying their special motions to strike under Code of Civil Procedure section 425.16, subdivision (b)(1) (i.e., their motions to strike the Varian complaint as a \u201cSLAPP\u201d [strategic lawsuit against public participation]) operated as a stay on all further trial court proceedings; accordingly, the Supreme Court determined that the judgment was void. (Varian Medical Systems, Inc. v. Delfino (2005) 35 Cal.4th 180 [25 Cal.Rptr.3d 298, 106 P.3d 958].)\nIt is unnecessary for us to repeat each of the odious e-mail messages and postings attributed to Moore. One posting (by \u201ccrack_smoking jes\u00fas\u201d) on July 18 read: \u201c 1 arranged for you to have a visitor. Have they [szc] been there yet? If not, then they will visit soon. Don\u2019t say I didn\u2019t warn you. Criminal matters are handled less carefully than civil matters.\u2019 \u201d And plaintiffs alleged in the complaint that on July 30, the following e-mail was sent to Delfino (from \u201cdr_dweezil@yahoo.com\u201d): \u201c \u2018It\u2019s coming [expletive], and you won\u2019t see it. I seriously hope you have health insurance because you\u2019re going to get your ass stomped by me and some friends. The best part will be you won\u2019t be able to prove it was me. I already have proof I was somewhere else. You can look forward to all your fingers getting broken, several kicks to the ribs and mouth, break some teeth, and a cracked head. Also, your car will be trashed and your computer destroyed. Maybe set your place on fire so you can be evicted. If your [expletive] is there, she\u2019ll take a little ride to the parts of San Jose where they don\u2019t speak [EJnglish . . . Die, [expletive]. You\u2019ll wish you had.\u2019 \u201d\nThe attorneys who represented Delfino and Day in the unrelated Varian litigation wrote a law review article about the threatening e-mails and their attempts to trace their origin. (See Eisenberg & Rosen, Unmasking \u201ccrack_smokingJesus\u201d: Do Internet Service Providers Have a Tarasoff Duty to Divulge the Identity of a Subscriber Who is Making Death Threats? (2003) 25 Hastings Comm. & Ent. L.J. 683.)\nA separate judgment that is not a subject of the instant appeal was entered on April 19, 2005, in favor of plaintiffs against Moore after a court trial. The judgment consisted of an award of $87,323 in damages collectively to plaintiffs, plus $200,000 (general damages) and $300,000 (punitive damages) awarded to each of the plaintiffs. Although not a default proceeding, Moore did not participate at the trial either personally or through counsel.\nAll dates are 2002 unless otherwise stated.\nDelfino testified in deposition that since 1997, he and Day had made over 28,000 Internet postings concerning Var\u00edan or Moore.\nAfter leaving Agilent in or about May 2003, Stephanie Pierce married and thereafter used Moser as her last name. For clarity and convenience, we refer to the witness by her former surname.\nIn his lengthy letter to the United States Attorney, Moore admitted guilt, expressed his remorse for the cyberthreats, and presented a detailed account to support his assertion that his actions had been provoked by Delfino\u2019s own Internet activity. The letter contained no description of the method by which Moore had sent the threatening e-mails and postings, did not indicate that Agilent\u2019s computer systems were in any way implicated, and mentioned Agilent only in the following contexts: (1) that Moore was fearful that his actions would result in the loss of his Agilent job; and (2) that some of Delfino\u2019s alleged provocative acts involved postings using Moore\u2019s name on \u201cAgilent stock message boards [stating] some negative and crude things about [Agilent].\u201d\nAgilent\u2019s Standards of Business Conduct, under the heading \u201cMay I use Agilent computers . . . for personal messages, personal access to the Internet or other personal use?\u201d read in part: \u201c[C]ertain messages and materials simply must not be sent or accessed on Agilent equipment or through Agilent systems; these include . . . threatening, sexually explicit or harassing materials. You must not use Agilent resources to create, transmit, store or display messages, images or materials in any of these categories. Misuse of Agilent assets is misconduct and may result in termination of your employment.\u201d\nMoore ultimately pleaded guilty in September 2003 to one count of violating section 1512(d)(4) of title 18 of the United States Code (intentional harassment to dissuade another from assisting in a criminal prosecution). (The offense of which Moore was convicted did not involve the use of Agilent\u2019s computer system.) He was placed on probation for a period of four years.\nThere are a number of other instances in which plaintiffs claimed in their response to Agilent\u2019s separate statement that material facts were disputed when, in reality, no evidence demonstrating such dispute was cited. These undisputed material facts included the following: (a) the FBI assured Agilent on July 30 that Moore was a threat to no one, that no arrest was planned, and that Agilent need not be concerned about him (UMF No. 6); (b) Agilent\u2019s early August internal investigation did not disclose that Moore had used its computer system to send any threatening e-mails or postings (UMF No. 11); (c) when Agilent reprimanded Moore on August 12, he did not admit to using its computer system to make any threatening Internet postings and denied using Agilent\u2019s system to send any e-mail threats (UMF No. 13); (d) no Agilent employee knew about, assisted with, participated in, or had any involvement with Moore\u2019s cyberthreats (UMF No. 16); (e) Agilent\u2019s second internal investigation conducted after Moore\u2019s February 2003 arrest did not disclose that Moore had made any cyberthreats (UMF No. 18); and (f) Agilent did not learn the substance of Moore\u2019s threatening e-mails and postings until it received the arrest affidavit on April 7, 2003 (UMF No. 19).\nSince the passage of the CDA in 1996, \u201c[p]arts of [it] have . . . been struck down as unconstitutional limitations on free speech, see Reno v. ACLU, 521 U.S. 844 [138 L.Ed.2d 874, 117 S.Ct. 2329] (1997) [concerning constitutionality of portions of section 223]; United States v. Playboy Ent. Group, 529 U.S. 803 [146 L.Ed.2d 865, 120 S.Ct. 1878] (2000) [concerning constitutionality of section 561], but the section at issue here, [section] 230, remains intact.\u201d (Batzel v. Smith (9th Cir. 2003) 333 F.3d 1018, 1026, cert. den. (2004) 541 U.S. 1085 [159 L.Ed.2d 246, 124 S.Ct. 2812].)\n\u201cNo provider or user of an interactive computer service shall be held liable on account of\u2014H] (A) any action voluntarily taken in good faith to restrict access to or availability of material that the provider or user considers to be obscene, lewd, lascivious, filthy, excessively violent, harassing, or otherwise objectionable, whether or not such material is constitutionally protected; or H] (B) any action taken to enable or make available to information content providers or others the technical means to restrict access to material described in paragraph [(A)].\u201d (\u00a7 230(c)(2), fn. omitted.) The end of the actual text of the statute refers to \u201cparagraph (1).\u201d But it is apparent that the reference should be to \u201cparagraph (A).\u201d (See \u00a7 230(c)(2), fn. 1.)\nPlaintiffs refer repeatedly to a decision critical of Zeran by the First District Court of Appeal (Div. Two) for which review was subsequently granted by the Supreme Court. (See Barrett v. Rosenthal (Cal.App.), review granted Apr. 14, 2004, S122953.) Such grant of review by the Supreme Court of course \u201chad the effect of depublishing\u201d the Court of Appeal\u2019s decision. (Quintano v. Mercury Casualty Co. (1995) 11 Cal.4th 1049, 1067, fn. 6 [48 Cal.Rptr.2d 1, 906 P.2d 1057].) Moreover, after oral argument and submission of this case, the Supreme Court, following Zeran, reversed the First District Court of Appeal and held that section 230 provides broad immunity from defamation liability for a provider or user of an interactive computer service. (Barrett v. Rosenthal (2006) 40 Cal.4th 33 [146, P.3d 510].)\nAn Internet bulletin board is \u201ca computerized version of a cork and pin board on which users can post, read, and respond to messages.\u201d (Weber, Defining Cyberlibel: A First Amendment Limit for Libel Suits Against Individuals Arising from Computer Bulletin Board Speech (1995) 46 Case W. Res. L.Rev. 235, 238, fn. omitted.) After logging in to an Internet bulletin board, a person may post messages, respond to messages already posted, or simply read the discussions without posting any messages. (Id. at p. 239.) Most Internet bulletin boards permit participants to use pseudonyms. (Id. at p. 241.)\nSection 230(f)(2)\u2014which, at the time Zeran was decided was codified under section 230(e)(2)\u2014provides: \u201cThe term \u2018interactive computer service\u2019 means any information service, system, or access software provider that provides or enables computer access by multiple users to a computer server, including specifically a service or system that provides access to the Internet and such systems operated or services offered by libraries or educational institutions.\u201d\nSection 230(f)(3)\u2014which, at the time Zeran was decided was codified under section 230(e)(3)\u2014provides: \u201cThe term \u2018information content provider\u2019 means any person or entity that is responsible, in whole or in part, for the creation or development of information provided through the Internet or any other interactive computer service.\u201d\nThe Seventh Circuit Court of Appeals has acknowledged that there is no appellate decision contrary to Zeran\u2019s holding that section 230(c)(1) affords immunity to Web hosts and other Internet service providers for state law claims based upon offensive material created by others and published over the Internet. (Doe v. GTE Corp. (7th Cir. 2003) 347 F.3d 655, 659-660.) The Doe court, however, recognized that there was a theoretical debate on the issue and concluded that it did not need to decide the question. (Id. at pp. 660-661.)\nUnder the CDA, it is of course possible to be both an interactive computer service provider and \u201can information content provider; the categories are not mutually exclusive.\u201d (Gentry v. eBay, Inc., supra, 99 Cal.App.4th at p. 833, fn. 11.)\nMoreover, even had Agilent played some minor role in the formulation of Moore\u2019s messages\u2014a matter unsupported by the evidence here\u2014such conduct would not transform it to the status of an information content provider to defeat CDA immunity. (See Carafano v. Metrosplash.com, Inc., supra, 339 F.3d at p. 1124 [interactive dating service not information content provider despite supplying questionnaire used by third party to provide information]; Ben Ezra, Weinstein, & Co. v. America Online Inc., supra, 206 F.3d at 985 [AOL, as interactive computer service provider that published allegedly inaccurate stock information created by third party, immune under CDA, notwithstanding AOL advised information content providers on other occasions of inaccuracy of stock information]; Barrett v. Rosenthal, supra, 40 Cal.4th at p. 60, fn. 19 [\u201cmany courts have reasoned that participation going no further than the traditional editorial functions of a publisher cannot deprive a defendant of section 230 immunity\u201d].)\nWe recognize that there is an existing debate concerning whether immunity under the CDA applies equally to both publishers and distributors of information authored by third parties and disseminated over the Internet. (See, e.g., Doe v. America Online, Inc., supra, 783 So.2d at pp. 1018-1028 (dis. opn. of Lewis, J.); Freiwald, Comparative Institutional Analysis in Cyberspace: The Case of Intermediary Liability for Defamation (2001) 14 Harv. J.L. & Tech. 569, 637-642; Sheridan, Zeran v. AOL and the Effect of Section 230 of the Communications Decency Act upon Liability for Defamation on the Internet (1997) 61 Alb. L.Rev. 147, 167-172.) Our Supreme Court has recently held that a party who distributes a defamatory statement made by a third party over the Internet\u2014even if he or she knows or should know of the statement\u2019s defamatory character\u2014enjoys the same CDA immunity from suit as an initial publisher of such a statement. (Barrett v. Rosenthal, supra, 40 Cal.4th at pp. 57-58.) Thus, under Barrett\u2014although Agilent did not act as a distributor of Moore\u2019s offensive e-mails and postings, and at most merely provided the means of communicating the messages by Moore\u2019s use of his employer\u2019s computer to access the Internet to send the messages\u2014CDA immunity applies in this instance irrespective of whether Agilent is deemed to have been a publisher or distributor.\nCiting Hustler Magazine v. Falwell (1988) 485 U.S. 46, 56 [99 L.Ed.2d 41, 108 S.Ct. 876], Agilent argues on appeal that plaintiffs\u2019 intentional and negligent infliction claims should be treated as defamation claims. But Hustler Magazine is distinguishable and does not support Agilent\u2019s assertion here. There, Jerry Falwell sought to recover damages for the publication of an advertisement parody (specifically labeled as such) under theories of invasion of privacy, libel, and intentional infliction. (Id. at pp. 47-48.) The jury found against Falwell on the libel claim, but awarded compensatory and punitive damages on Falwell\u2019s intentional infliction claim. (Id. at p. 49.) The Supreme Court concluded that the intentional infliction award could not stand under the First Amendment, holding that a public figure or public official \u201cmay not recover for the tort of intentional infliction of emotional distress by reason of [a satirical] publication!] . . . without showing in addition that the publication contains a false statement of fact which was made with \u2018actual malice.\u2019 \u201d (485 U.S. at p. 56.) Here, plaintiffs were not public officials or public figures, did not sue for defamation, and, in pleading the intentional and negligent infliction claims, were not attempting to plead an otherwise defective defamation claim. We therefore reject Agilent\u2019s suggestion that we treat plaintiffs\u2019 intentional and negligent infliction claims as claims for defamation.\nThe allegation in the complaint directed toward Agilent reads: \u201cUpon information and belief, at all relevant times, Agilent was informed and knew that Moore was using its computer system to carry out these acts against [plaintiffs. Agilent failed to terminate Moore\u2019s employment, and instead assented to his continued use of its computer system for this unlawful purpose and failed and refused to take measures to stop [Moore\u2019s] activities notwithstanding that they were contrary to Agilent\u2019s own corporate policies, thereby ratifying his tortious misconduct.\u201d\nEmployer derivative liability for employee actions need not be founded on respondeat superior, but may be based upon the doctrine of ratification. (Murillo v. Rite Stuff Foods, Inc. (1998) 65 Cal.App.4th 833, 852 [77 Cal.Rptr.2d 12].)\nWhile (as we have mentioned in pt. HUB, ante) plaintiffs claimed in their separate statement in opposition to the motion that a number of these key facts were disputed, a careful review of the supporting and opposing evidence reveals that there was no actual dispute. (See Uhrich v. State Farm Fire & Casualty Co. (2003) 109 Cal.App.4th 598, 616-617 [135 Cal.Rptr.2d 131] [party opposing summary judgment must do more than aver that it has evidence to support cause of action, but must actually present that evidence].) For example, while plaintiffs claimed in their responsive separate statement that a dispute existed regarding UMF No. 11 (i.e., that Agilent\u2019s August investigation did not disclose that Moore had used Agilent\u2019s computer systems to send any threatening e-mails or Internet postings), the evidence plaintiffs cited raised no such dispute. Rather, it consisted primarily of a reference to Pierce\u2019s August investigation in which she determined that Moore had sent two e-mails (using his own name) to Superior Court Judge Jack Komar and Captain Dennis Bacon in the Santa Clara County Sheriff\u2019s Office, in which he complained about Delfino\u2019s harassment of Moore. Plaintiffs\u2019 opposition simply did not present admissible evidence of a dispute as to any matter that demonstrated Agilent\u2019s ratification of Moore\u2019s conduct.\nThus, in a number of instances, courts have concluded that the employer was not liable for its employee\u2019s intentional tort where the employee\u2019s act was outside the scope of his or her employment. (See, e.g., Lisa M. v. Henry Mayo Newhall Memorial Hospital (1995) 12 Cal.4th 291, 297-299 [48 Cal.Rptr.2d 510, 907 R2d 358] (Lisa M.) [sexual assault by medical technician during patient examination]; Farmers Ins. Group, supra, 11 Cal.4th at pp. 1012-1013 [deputy sheriff\u2019s sexual harassment of subordinates]; Hoblitzell v. City of lone (2003) 110 Cal.App.4th 675, 682-686 [2 Cal.Rptr.3d 8] [city building inspector\u2019s harassment of builder, done as favor to inspector\u2019s friend]; Maria D. v. Westec Residential Security, Inc. (2000) 85 Cal.App.4th 125 [102 Cal.Rptr.2d 326] [security guard\u2019s sexual assault]; Borg-Warner Protective Services Corp. v. Superior Court (1999) 75 Cal.App.4th 1203, 1207-1212 [89 Cal.Rptr.2d 687] [security guard\u2019s arson].)\nWe acknowledge that whether the employee\u2019s conduct was within the scope of his or her employment is generally a question for the trier of fact. (Ducey v. Argo Sales Co., supra, 25 Cal.3d at p. 722.) But where, as here, the undisputed facts demonstrate clearly that an employee\u2019s conduct was outside of the scope of his or her employment, the issue is one of law that the court may determine. (Lisa M., supra, 12 Cal.4th at p. 299; Perez v. Van Groningen & Sons, Inc., supra, 41 Cal.3d at p. 968.)\nThe district court\u2019s holding in Booker that the employees\u2019 tortious acts were outside the scope of their employment was based upon the conclusion that transmission of the offensive e-mails by means of false third party e-mail accounts \u201cwas most certainly not sent in furtherance of [the employer\u2019s] business,\u201d and was not a matter that was expected in light of the employees\u2019 duties. (Booker v. GTE.net LLC, supra, 214 F.Supp.2d at p. 750.) Certainly, a number of legal scholars have written on the subjects of employer monitoring of employees\u2019 Internet use and potential employer liability for employees\u2019 wrongful computer-related activity. (See, e.g., Echols, Striking a Balance Between Employer Business Interests and Employee Privacy: Using Respondeat Superior to Justify the Monitoring of Web-Based, Personal Electronic Mail Accounts of Employees in the Workplace (2003) 7 Comp. L.Rev. & Tech.J. 273, 278; Comment, I Spy Something Read! Employer Monitoring of Personal Employee Webmail Accounts (2003) 5 N.C. J.L. & Tech. 121 (2003); Comment, The Doctrine of Respondeat Superior: An Application to Employers\u2019 Liability for the Computer or Internet Crimes Committed by Their Employees (2002) 12 Alb. L.J. Sci & Tech. 683.) But we note from our research that, somewhat surprisingly, Booker, supra, 214 F.Supp. 746, is the only case addressing the issue of the imposition of vicarious liability on an employer based upon employee abuse of the Internet.\nThus, for instance, the Rowland seven-factor test was applied by the court in Steven F. v. Anaheim Union School Dist. (2003) 112 Cal.App.4th 904, 915-919 [6 Cal.Rptr.3d 105], to reach the conclusion that a school district could not be held liable to a student\u2019s parents under a negligent supervision theory as a result of the acts of its teacher-employee (i.e., a sexual relationship engaged in by a teacher with a student).\nThe November cyberthreat for which Moore ultimately pleaded guilty indisputably was made without use of Agilent\u2019s computer system.\nAs is the case with respondeat superior, while we acknowledge that negligent retention is generally a question of fact, it is one of law if no reasonable jury may conclude based upon the undisputed facts that liability exists. (Federico v. Superior Court (Jenry G.), supra, 59 Cal.App.4th at p. 1214.)\nFor the first time on appeal, plaintiffs argue that Agilent is subject to negligence liability under the theory that\u2014as an extension of the Tarasoff (Tarasoff v. Regents of University of California (1976) 17 Cal.3d 425 [131 Cal.Rptr. 14, 551 P.2d 334]) doctrine involving a psychotherapist\u2019s duty to warn a potential victim of foreseeable injury caused by a patient\u2014 Agilent had a duty to warn plaintiffs under the USA Patriot Act (Pub. L. No. 107-56, 115 Stat. 272). We need not address this dubious theory; it is inappropriate for plaintiffs to adopt a new theory for the first time on appeal, and appellate courts will customarily decline to decide such newly minted theories. (Beroiz v. Wahl (2000) 84 Cal.App.4th 485, 498, fn. 9 [100 Cal.Rptr.2d 905]; Mattco Forge, Inc. v. Arthur Young & Co. (1997) 52 Cal.App.4th 820 [60 Cal.Rptr.2d 780].)",
+        "type": "majority",
+        "author": "DUFFY, J."
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "[No. H028993.\nSixth Dist.\nDec. 14, 2006.]\nMICHELANGELO DELFINO et al., Plaintiffs and Appellants, v. AGILENT TECHNOLOGIES, INC., Defendant and Respondent.\nCounsel\nMichelangelo Delfino, in pro. per., for Plaintiff and Appellant.\nMary E. Day, in pro. per., for Plaintiff and Appellant.\nPaul, Hastings, Janofsky & Walker, Bradford K. Newman, Katherine C. Huibonhoa and Shannon S. Sevey for Defendant and Respondent."
+  },
+  "file_name": "0790-01",
+  "first_page_order": 646,
+  "last_page_order": 675
+}

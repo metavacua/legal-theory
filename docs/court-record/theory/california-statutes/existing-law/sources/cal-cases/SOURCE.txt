@@ -66,3 +66,28 @@ hernandez-v-mendoza-199-cal-app-3d-721.json
     Hernandez v. Mendoza
     https://static.case.law/cal-app-3d/199/cases/0721-01.json
     SHA-256 b7132327b83b8643db5efa50003f39de962150666b3d50f54d6a512e499e7a62
+Added for negligent hiring, supervision and retention (the tort; CACI No. 426) and for consent manifested objectively in contract formation:
+doe-v-capital-cities-50-cal-app-4th-1038.json
+    JOHN DOE, Plaintiff and Appellant, v. CAPITAL CITIES et al., Defendants and Respondents
+    https://static.case.law/cal-app-4th/50/cases/1038-01.json
+    SHA-256 8c3b4740b2fa4fe2440f9a156e4d8d75056e47c707436ade00a00738baafe30f
+federico-v-superior-court-59-cal-app-4th-1207.json
+    JAMES FEDERICO et al., Petitioners, v. THE SUPERIOR COURT OF SACRAMENTO COUNTY, Respondent; JENRY G., Real Party in Interest
+    https://static.case.law/cal-app-4th/59/cases/1207-01.json
+    SHA-256 64de72ae577c8a992bf61a0c0cc4ebb95e1210555cb4b10aab618ce5aa650865
+delfino-v-agilent-145-cal-app-4th-790.json
+    MICHELANGELO DELFINO et al., Plaintiffs and Appellants, v. AGILENT TECHNOLOGIES, INC., Defendant and Respondent
+    https://static.case.law/cal-app-4th/145/cases/0790-01.json
+    SHA-256 ddec2fa786f1b8b41f6f2d9ec67e84847e2ab1660f31b8a0d317de8966f6262b
+juarez-v-boy-scouts-81-cal-app-4th-377.json
+    MARIO R. JUAREZ, Plaintiff and Appellant, v. BOY SCOUTS OF AMERICA, INC., et al., Defendants and Respondents
+    https://static.case.law/cal-app-4th/81/cases/0377-01.json
+    SHA-256 2bb308248abba837994d319a224c2530ee3d3af59005598ccef3a62d95022c22
+meyer-v-benko-55-cal-app-3d-937.json
+    WILLIAM H. MEYER et al., Plaintiffs and Appellants, v. HOWARD BENKO et al., Defendants and Respondents
+    https://static.case.law/cal-app-3d/55/cases/0937-01.json
+    SHA-256 cd9a7c35482a3b34b4b4506bf8d6632c8833f1f316b6d0c0d468d74b30457dc8
+founding-members-v-newport-beach-cc-109-cal-app-4th-944.json
+    FOUNDING MEMBERS OF THE NEWPORT BEACH COUNTRY CLUB, Plaintiff and Appellant, v. NEWPORT BEACH COUNTRY CLUB, INCORPORATED, Defendant and Respondent
+    https://static.case.law/cal-app-4th/109/cases/0944-01.json
+    SHA-256 26d1fe4e63dc2743bcabaf9ea66b71dda6ee8ffc99bef9e7b6f572671366f628
