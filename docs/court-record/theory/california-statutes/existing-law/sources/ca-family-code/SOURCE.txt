@@ -15,3 +15,12 @@ FAM-6500.xml      LAW_SECTION_TBL_20145.lob 0fd15b58522636ac321684b2a42579cfb457
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
 FAM-6502.xml      LAW_SECTION_TBL_26387.lob 573e4ff12dbe23ad344882a6e6801b1105383f5ab1030d69ff4055f10af2bb18
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+Added for the valid class of minors' employment: 6750 (contracts for a minor's artistic or creative services, sports and similar), 6751 (court approval; not disaffirmable once approved), 6752 and 6753 (set-aside of earnings in trust).
+FAM-6750.xml      LAW_SECTION_TBL_20153.lob e0a7930034a5f3a39cf504d163e8c3ad1548e34cd49051ccce54baf71034ed86
+    Amended by Stats. 2024, Ch. 610, Sec. 1.   (AB 1880)   Effective January 1, 2025.
+FAM-6751.xml      LAW_SECTION_TBL_27179.lob 514c1c18f635e053bc0d1bb9b58c6375973b2a866c363c38bd36aafd4c485f86
+    Amended by Stats. 1999, Ch. 940, Sec. 3.   Effective January 1, 2000.
+FAM-6752.xml      LAW_SECTION_TBL_20154.lob 064fe788cb7f12c9f1e30394435e02a8f230e161954327bd7cb280faff0169eb
+    Amended by Stats. 2019, Ch. 115, Sec. 75.   (AB 1817)   Effective January 1, 2020.
+FAM-6753.xml      LAW_SECTION_TBL_20155.lob 802831d35531b08aeb378db1df5dd700a9023231fec60f86602808adfa4bdca8
+    Amended by Stats. 2003, Ch. 667, Sec. 3.   Effective January 1, 2004.

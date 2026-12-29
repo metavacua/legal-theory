@@ -6,3 +6,6 @@ document's index; page headers and footers are kept.
 constitution.txt  b1b2f03105a26dda7e649b9959ebb5050730ff485976e401e63c5bf10b99572d
 Saved for the ages of office: art. I, sec. 2, cl. 2 (Representatives, 25), art. I, sec. 3, cl. 3 (Senators, 30), art. II,
 sec. 1, cl. 5 (President, 35); art. III, sec. 1 (judges hold office during good behaviour; no age is set); amend. XXVI (voting at 18).
+Also relied on for legal and illegal classes of persons: preamble; art. II, sec. 1, cl. 5 (natural born citizen) and cl. 8 (oath);
+amend. XIII, sec. 1 (slavery and involuntary servitude); amend. XIV, secs. 1 and 3 (citizenship, due process and equal
+protection; disqualification from office); amend. XXVI (voting at 18).

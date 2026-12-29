@@ -182,3 +182,10 @@ LAB-1309.xml      LAW_SECTION_TBL_56064.lob 4142745ef984534847b16ae6b550b3e13b08
     Amended by Stats. 2017, Ch. 561, Sec. 159.   (AB 1516)   Effective January 1, 2018.
 LAB-1391.xml      LAW_SECTION_TBL_13682.lob a78276146c70f968076630870966febee7fca73cc77c7614fcf0334a5af59122
     Amended by Stats. 2017, Ch. 561, Sec. 165.   (AB 1516)   Effective January 1, 2018.
+Added for the valid class of minors' employment: 1308.5 (Labor Commissioner's permit to employ a minor in the entertainment industry), 1308.6 and 1308.7.
+LAB-1308.5.xml    LAW_SECTION_TBL_13642.lob 15db53112163e5ef7011dc59c7c57bc17dd6c06e2f13da398da620438e937b38
+    Amended by Stats. 2011, Ch. 557, Sec. 1.   (AB 1401)   Effective January 1, 2012.
+LAB-1308.6.xml    LAW_SECTION_TBL_55820.lob 7a63bfc750ba7aa1153d5b093f3383d3b1ce44ecc3b4e3277e4a644ca257e3b6
+    Added by renumbering Section 1396 by Stats. 1988, Ch. 96, Sec. 9.
+LAB-1308.7.xml    LAW_SECTION_TBL_55881.lob c1349584a1677cfc90bad46aaf632097cce923e3ce65c6e5b6a204f7c3ccd217
+    Added by Stats. 1993, Ch. 570, Sec. 1.   Effective September 28, 1993.
