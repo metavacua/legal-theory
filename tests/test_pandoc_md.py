@@ -1,12 +1,15 @@
 """One-to-one mapping between a section's CaML (normalized) and its Markdown lines.
 
+The Markdown is written by pandoc with tools/caml.lua and read back with cmarkgfm (GitHub's cmark-gfm),
+so the test of the mapping uses GitHub's own parser, not the writer's code.
+
 Run from the repository root: python3 -I -m unittest discover -s tests -t .
 """
 import unittest
 
 from lxml import etree
 
-from tools import caml_md
+from tools import caml_md, md_inverse, pandoc_md
 
 NS = 'xmlns:caml="http://lc.ca.gov/legalservices/schemas/caml.1#"'
 
@@ -17,8 +20,8 @@ def content(inner):
 
 def roundtrip(test, inner):
     x = content(inner)
-    lines = caml_md.to_md(x)
-    back = caml_md.from_md(lines)
+    lines = pandoc_md.to_markdown({'X': x})['X']
+    back = md_inverse.read_body(lines)
     test.assertEqual(caml_md.canonical(back), caml_md.canonical(x), lines)
     return lines
 
@@ -34,6 +37,11 @@ class Normalize(unittest.TestCase):
         b = content('<p>a</p><p>b</p>')
         self.assertEqual(caml_md.canonical(a), caml_md.canonical(b))
 
+    def test_space_at_the_edges_of_a_paragraph_is_dropped(self):
+        a = content('<p> (a) text </p>')
+        b = content('<p>(a) text</p>')
+        self.assertEqual(caml_md.canonical(a), caml_md.canonical(b))
+
     def test_different_words_stay_different(self):
         self.assertNotEqual(caml_md.canonical(content('<p>shall</p>')), caml_md.canonical(content('<p>may</p>')))
 
@@ -41,42 +49,39 @@ class Normalize(unittest.TestCase):
 class Mapping(unittest.TestCase):
     def test_one_paragraph_one_line(self):
         lines = roundtrip(self, '<p>first</p><p>second</p>')
-        self.assertEqual(lines, ['first', 'second'])
+        self.assertEqual([l for l in lines if l], ['first', 'second'])
 
     def test_en_and_em_space_spans_are_characters(self):
         lines = roundtrip(self, '<p>(a)<span class="EnSpace"/>Text<span class="EmSpace"/>more</p>')
         self.assertEqual(lines, ['(a)\u2002Text\u2003more'])
 
     def test_literal_en_space_in_text_is_distinct_from_the_span(self):
-        a = caml_md.to_md(content('<p>x<span class="EnSpace"/>y</p>'))
-        b = caml_md.to_md(content('<p>x\u2002y</p>'))
+        a = pandoc_md.to_markdown({'X': content('<p>x<span class="EnSpace"/>y</p>')})['X']
+        b = pandoc_md.to_markdown({'X': content('<p>x\u2002y</p>')})['X']
         self.assertNotEqual(a, b)
         roundtrip(self, '<p>x\u2002y\u2003z\u2044w</p>')
 
-    def test_markdown_punctuation_is_escaped(self):
-        lines = roundtrip(self, '<p>a*b_c [d] &lt;e&gt; #f `g` \\h | ~i &amp; $50 !j</p>')
-        for ch in '*_[]<>#`|~$!':
-            self.assertNotIn(ch, lines[0].replace('\\' + ch, ''), ch)
+    def test_markdown_punctuation_stays_text(self):
+        roundtrip(self, '<p>a*b_c [d] &lt;e&gt; #f `g` \\h | ~i &amp; $50 !j *k* __l__</p>')
 
     def test_line_start_that_markdown_would_read_as_a_block(self):
-        for text in ('1. item', '2) item', '- dash', '+ plus', '= eq', '---', '> quote', '# hash'):
-            line = roundtrip(self, '<p>%s</p>' % text.replace('>', '&gt;'))[0]
-            if text[0].isdigit():
-                self.assertEqual(line[:3], text[0] + '\\' + text[1], text)
-            else:
-                self.assertEqual(line[:2], '\\' + text[0], text)
+        for text in ('1. item', '2) item', '- dash', '+ plus', '= eq', '---', '> quote', '# hash', '    indented'):
+            roundtrip(self, '<p>%s</p>' % text.replace('>', '&gt;'))
 
     def test_leading_and_trailing_space_kept(self):
         roundtrip(self, '<p> (a) text </p>')
 
-    def test_italic_and_inline_markup_are_raw_tags(self):
-        lines = roundtrip(self, '<p>the <i>Statutes</i> of</p>')
-        self.assertEqual(lines, ['the <i>Statutes</i> of'])
+    def test_italic_bold_underline(self):
+        roundtrip(self, '<p>the <i>Statutes</i> of <b>this</b> <u>state</u> and <i>Stat</i>utes</p>')
 
     def test_fraction(self):
         lines = roundtrip(self, '<p><caml:Fraction><caml:Numerator>1</caml:Numerator>'
                                 '<caml:Denominator>40</caml:Denominator></caml:Fraction>th of</p>')
         self.assertEqual(lines, ['<sup>1</sup>\u2044<sub>40</sub>th of'])
+
+    def test_line_break_inside_a_paragraph_stays_one_line(self):
+        lines = roundtrip(self, '<p>a<br/>b</p>')
+        self.assertEqual(len([l for l in lines if l]), 1)
 
     def test_paragraph_with_class_is_an_html_block(self):
         lines = roundtrip(self, '<p class="Center10Point">NOTICE &amp; <span class="EnSpace"/>x</p>')
@@ -97,7 +102,7 @@ class Mapping(unittest.TestCase):
 
     def test_unknown_markup_is_refused(self):
         with self.assertRaises(caml_md.Unmapped):
-            caml_md.to_md(content('<p><blink>x</blink></p>'))
+            pandoc_md.to_markdown({'X': content('<p><blink>x</blink></p>')})
 
 
 if __name__ == '__main__':

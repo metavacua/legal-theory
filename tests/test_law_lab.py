@@ -10,7 +10,7 @@ import unittest
 
 from lxml import etree
 
-from tools import caml_md, pubinfo, render_md
+from tools import caml_md, md_inverse, pubinfo, render_md
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LAW = os.path.join(ROOT, 'src', 'law', 'us-ca')
@@ -58,10 +58,9 @@ class Vendored(unittest.TestCase):
         self.assertEqual(sha256(os.path.join(LAW, CODE, '1171.xml')),
                          '1aafd629ae8d85829110cf5b22fb1074ae6870847e572046f782811c93a5e06c')
 
-    def test_every_section_maps_one_to_one_to_markdown(self):
+    def test_the_labor_code_has_no_markup_outside_the_mapping(self):
         for r in lock_rows():
-            x = etree.parse(os.path.join(LAW, r['file'])).getroot()
-            self.assertEqual(caml_md.canonical(caml_md.from_md(caml_md.to_md(x))), caml_md.canonical(x), r['file'])
+            caml_md.normalize(etree.parse(os.path.join(LAW, r['file'])).getroot())
 
 
 class Prototype(unittest.TestCase):
@@ -84,12 +83,17 @@ class Prototype(unittest.TestCase):
             for name, text in self.files(variant).items():
                 if name == 'README.md':
                     continue
-                for law_section_id, element in render_md.sections(text):
+                for law_section_id, element in md_inverse.sections(text):
                     self.assertNotIn(law_section_id, seen)
                     seen.add(law_section_id)
                     x = etree.parse(os.path.join(LAW, source[law_section_id])).getroot()
                     self.assertEqual(caml_md.canonical(element), caml_md.canonical(x), (variant, law_section_id))
             self.assertEqual(seen, set(source), variant)
+
+    def test_the_fraction_in_section_515_stays_a_fraction(self):
+        text = self.files('h1-node-heading')['division-2.md']
+        self.assertIn('<sup>1</sup>\u2044<sub>40</sub>th of the employee', text)
+        self.assertNotIn('140th', text)
 
     def test_headings(self):
         for variant in render_md.VARIANTS:
