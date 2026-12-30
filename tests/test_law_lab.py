@@ -128,6 +128,37 @@ class Prototype(unittest.TestCase):
                     if frag:
                         self.assertTrue(frag in ids[path], (variant, n, target))
 
+    def test_cross_references_link_only_into_the_repository(self):
+        for variant in render_md.VARIANTS:
+            for n, t in self.files(variant).items():
+                for target in re.findall(r'^\[[^\]]+\]: (\S+)', t, re.M):
+                    self.assertNotRegex(target, r'^[a-z]+:', (variant, n, target))
+
+    def test_each_section_heading_links_its_file_and_its_leginfo_page(self):
+        rows = {r['law_section_id']: r for r in lock_rows()}
+        heading = re.compile(r'^#{1,6} \[([^\]]+)\]\((\S+\.xml) "([^"]+)"\) · \[leginfo\]\((\S+)\)$', re.M)
+        for variant in render_md.VARIANTS:
+            seen = []
+            for n, t in self.files(variant).items():
+                titled = re.findall(r'^#{1,6} \[.*"\)', t, re.M)
+                found = heading.findall(t)
+                self.assertEqual(len(found), len(titled), (variant, n))
+                for number, xml, law_section_id, url in found:
+                    r = rows[law_section_id]
+                    self.assertEqual(number, r['section'] + '.')
+                    self.assertTrue(xml.endswith('/src/law/us-ca/' + r['file']), xml)
+                    self.assertTrue(os.path.isfile(os.path.normpath(os.path.join(PROTOTYPES, variant, CODE, xml))))
+                    self.assertEqual(url, render_md.LEGINFO % (CODE, r['section']))
+                    seen.append(law_section_id)
+            self.assertEqual(sorted(seen), sorted(rows), variant)
+
+    def test_references_to_codes_not_in_the_repository_are_left_unlinked(self):
+        t = '\n'.join(self.files('h1-node-heading').values())
+        other = re.findall(r'(?<!\[)Section \d[\d.]*[a-z]?(?:\([A-Za-z0-9]+\))* of the (?!Labor)[A-Z][A-Za-z ]*? Code', t)
+        linked = re.findall(r'\[Section [^\]]* of the (?!Labor)[A-Z][A-Za-z ]*? Code\]\[', t)
+        self.assertEqual(linked, [])
+        print('\nreferences to other codes, unlinked until those codes are in the repository: %d' % len(other))
+
 
 if __name__ == '__main__':
     unittest.main()
