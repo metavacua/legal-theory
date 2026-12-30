@@ -161,3 +161,28 @@ reynolds-v-united-states-98-us-145.json
     Reynolds v. States
     https://static.case.law/us/98/cases/0145-01.json
     SHA-256 486158e0589517dec11d076d49a568f700869a286d78c90bdb888228b7059f48
+Added for the chain of decisions holding that the State may not institute marriage in a religious form (Proposition 8 litigation):
+perry-v-schwarzenegger-704-f-supp-2d-921.json
+    Perry v. Schwarzenegger
+    https://static.case.law/f-supp-2d/704/cases/0921-01.json
+    SHA-256 0fe8f3df83c0ed558de64130ec446bbcc2887ed413e576e1ba2ed554bee499e6
+perry-v-brown-671-f3d-1052.json
+    Perry v. Brown
+    https://static.case.law/f3d/671/cases/1052-01.json
+    SHA-256 98484557ebd1f2e642e8fc7305abc0dd2e1e1512c1c6dbdef777ca324b5567b8
+hollingsworth-v-perry-570-us-693.json
+    Hollingsworth v. Perry
+    https://static.case.law/us/570/cases/0693-01.json
+    SHA-256 175f7a037bb9488502645afcb4eae8ff57b6267f1e62adb49a3d1452a76d3d27
+strauss-v-horton-46-cal-4th-364.json
+    Strauss v. Horton
+    https://static.case.law/cal-4th/46/cases/0364-01.json
+    SHA-256 9b87a30b583fe34939bce151f02f17dc3041099d74a93a7b819e6658073696cc
+perry-v-brown-52-cal-4th-1116.json
+    Perry v. Brown
+    https://static.case.law/cal-4th/52/cases/1116-01.json
+    SHA-256 c61599599cbf012211f4c0ff1d0d757ee41e43ee9dea0ec41b753988b792cf32
+lockyer-v-san-francisco-33-cal-4th-1055.json
+    Lockyer v. City & County of San Francisco
+    https://static.case.law/cal-4th/33/cases/1055-01.json
+    SHA-256 889bca8265f1f20ffd32e81f7a0eb03df2f4d7be82a4eb42ed24744e8d459e53
