@@ -1,0 +1,528 @@
+{
+  "id": 4152598,
+  "name": "UNITED STATES of America, Plaintiff-Appellee, v. Jean Claude Kodjo TOVIAVE, Defendant-Appellant",
+  "name_abbreviation": "United States v. Toviave",
+  "decision_date": "2014-08-04",
+  "docket_number": "No. 13-1441",
+  "first_page": "623",
+  "last_page": "630",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "761 F.3d 623"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "6th Cir.",
+    "id": 8864,
+    "name": "United States Court of Appeals for the Sixth Circuit"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "134 S.Ct. 2077",
+      "category": "reporters:federal",
+      "reporter": "S. Ct.",
+      "case_ids": [
+        12580944,
+        12707009
+      ],
+      "weight": 13,
+      "year": 2014,
+      "pin_cites": [
+        {
+          "page": "2083"
+        },
+        {
+          "page": "2085"
+        },
+        {
+          "page": "2088"
+        },
+        {
+          "page": "2090"
+        },
+        {
+          "page": "2092"
+        },
+        {
+          "page": "2088"
+        },
+        {
+          "page": "2091",
+          "parenthetical": "internal citations omitted"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/s-ct/134/2077-01",
+        "/us/572/0844-01"
+      ]
+    },
+    {
+      "cite": "538 F.3d 547",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        4128295
+      ],
+      "weight": 4,
+      "pin_cites": [
+        {
+          "page": "549"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/538/0547-01"
+      ]
+    },
+    {
+      "cite": "508 Fed.Appx. 111",
+      "category": "reporters:federal",
+      "reporter": "Fed. Appx.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "113"
+        },
+        {
+          "page": "119"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "652 F.3d 1160",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        3758376
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "1162"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/652/1160-01"
+      ]
+    },
+    {
+      "cite": "538 F.3d 706",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        4128564
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "708"
+        },
+        {
+          "page": "709"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/538/0706-01"
+      ]
+    },
+    {
+      "cite": "447 Fed.Appx. 558",
+      "category": "reporters:federal",
+      "reporter": "Fed. Appx.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "559"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "501 U.S. 452",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1108302
+      ],
+      "weight": 4,
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "460"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/501/0452-01"
+      ]
+    },
+    {
+      "cite": "499 U.S. 244",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11318695
+      ],
+      "weight": 4,
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "248"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/499/0244-01"
+      ]
+    },
+    {
+      "cite": "18 U.S.C. \u00a7 229",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "442 U.S. 415",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1531882
+      ],
+      "weight": 3,
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "435"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/442/0415-01"
+      ]
+    },
+    {
+      "cite": "Mich. Comp. Laws \u00a7 750",
+      "category": "laws:leg_statute",
+      "reporter": "Mich. Comp. Laws",
+      "opinion_index": 0
+    },
+    {
+      "cite": "529 U.S. 848",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9509211
+      ],
+      "weight": 7,
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "858",
+          "parenthetical": "quoting Bass, 404 U.S. at 350, 92 S.Ct. 515"
+        },
+        {
+          "parenthetical": "quoting Bass, 404 U.S. at 350, 92 S.Ct. 515"
+        },
+        {
+          "parenthetical": "quoting Bass, 404 U.S. at 350, 92 S.Ct. 515"
+        },
+        {
+          "page": "858"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/529/0848-01"
+      ]
+    },
+    {
+      "cite": "404 U.S. 336",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6173129
+      ],
+      "weight": 7,
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "349"
+        },
+        {
+          "page": "350"
+        },
+        {
+          "page": "349"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/404/0336-01"
+      ]
+    },
+    {
+      "cite": "599 F.3d 215",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        4224029
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "226"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/599/0215-01"
+      ]
+    },
+    {
+      "cite": "840 F.2d 1276",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10549854
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "1282"
+        },
+        {
+          "page": "1280"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/840/1276-01"
+      ]
+    },
+    {
+      "cite": "17 S.Ct. 826",
+      "category": "reporters:federal",
+      "reporter": "S. Ct.",
+      "year": 1897,
+      "opinion_index": 0
+    },
+    {
+      "cite": "165 U.S. 275",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8298391
+      ],
+      "weight": 2,
+      "year": 1897,
+      "pin_cites": [
+        {
+          "page": "282"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/165/0275-01"
+      ]
+    },
+    {
+      "cite": "487 U.S. 931",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1775051
+      ],
+      "weight": 3,
+      "year": 1988,
+      "pin_cites": [
+        {
+          "page": "944",
+          "parenthetical": "quoting Robertson v. Baldwin, 165 U.S. 275, 282, 17 S.Ct. 826, 41 L.Ed. 715 (1897)"
+        },
+        {
+          "parenthetical": "quoting Robertson v. Baldwin, 165 U.S. 275, 282, 17 S.Ct. 826, 41 L.Ed. 715 (1897)"
+        },
+        {
+          "parenthetical": "quoting Robertson v. Baldwin, 165 U.S. 275, 282, 17 S.Ct. 826, 41 L.Ed. 715 (1897)"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/487/0931-01"
+      ]
+    },
+    {
+      "cite": "158 N.W. 168",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "year": 1916,
+      "pin_cites": [
+        {
+          "page": "169"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "191 Mich. 331",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1632679
+      ],
+      "year": 1916,
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich/191/0331-01"
+      ]
+    },
+    {
+      "cite": "16 J. Contemp. Legal Issues 71",
+      "category": "journals:journal",
+      "reporter": "J. Contemp. Legal Issues",
+      "year": 2005,
+      "pin_cites": [
+        {
+          "page": "72"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 C.F.R. \u00a7 570.126",
+      "category": "laws:admin_compilation",
+      "reporter": "C.F.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "Mich. Comp. Laws \u00a7 409.119",
+      "category": "laws:leg_statute",
+      "reporter": "Mich. Comp. Laws",
+      "pin_cites": [
+        {
+          "page": "(a)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "259 N.W.2d 170",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.2d",
+      "year": 1977,
+      "opinion_index": 0
+    },
+    {
+      "cite": "77 Mich.App. 639",
+      "category": "reporters:state",
+      "reporter": "Mich. App.",
+      "case_ids": [
+        2164821
+      ],
+      "year": 1977,
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich-app/77/0639-01"
+      ]
+    },
+    {
+      "cite": "194 N.W.2d 307",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.2d",
+      "weight": 2,
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "308"
+        },
+        {
+          "page": "309"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "386 Mich. 693",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1913628
+      ],
+      "year": 1972,
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich/386/0693-01"
+      ]
+    },
+    {
+      "cite": "Mich. Comp. Laws \u00a7 722.2",
+      "category": "laws:leg_statute",
+      "reporter": "Mich. Comp. Laws",
+      "opinion_index": 0
+    },
+    {
+      "cite": "18 U.S.C. \u00a7 1589",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "(c)(2)"
+        }
+      ],
+      "opinion_index": 0
+    }
+  ],
+  "analysis": {
+    "cardinality": 1306,
+    "char_count": 26406,
+    "ocr_confidence": 0.688,
+    "pagerank": {
+      "raw": 7.735160196655439e-08,
+      "percentile": 0.454815512410183
+    },
+    "sha256": "48f1a4a2cf77705df517a76aa75b992fbec7348e38d43d2baf8736c0cf586206",
+    "simhash": "1:612d7e874714c348",
+    "word_count": 4295
+  },
+  "last_updated": "2024-02-27T21:53:18.227035+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Before: SUHRHEINRICH, ROGERS, and SUTTON, Circuit Judges."
+    ],
+    "parties": [
+      "UNITED STATES of America, Plaintiff-Appellee, v. Jean Claude Kodjo TOVIAVE, Defendant-Appellant."
+    ],
+    "opinions": [
+      {
+        "text": "OPINION\nROGERS, Circuit Judge.\nChild abuse is a state crime, but not a federal crime. Forced labor is a federal crime, 18 U.S.C. \u00a7 1589, but the statute obviously does not extend to requiring one\u2019s children to do their homework, babysit on occasion, and do household chores. Only by bootstrapping can this combination of two actions that are not federal crimes \u2014 child abuse and requiring children to do household chores \u2014 be read as a federal crime.\nDefendant Toviave brought four young relatives from Togo to live with him in Michigan. After they arrived, Toviave made the children cook, clean, and do the laundry. He also occasionally made the children babysit for his girlfriend and relatives. Toviave would beat the children if they misbehaved or failed to follow one of Toviave\u2019s many rules. While his actions were deplorable, Toviave did not subject the children to forced labor. The mere fact that Toviave made the children complete chores does not convert Toviave\u2019s conduct \u2014 what essentially amounts to child abuse \u2014 into a federal crime. Toviave\u2019s federal forced labor conviction must accordingly be reversed.\nToviave immigrated to the United States from Togo in 2001 and eventually settled in Michigan. In 2006, he contacted Helene Adoboe, a girlfriend (sometimes referred to as his wife) from Togo, and asked that she and four children \u2014 Gaelle, Rene, Kwami, and Kossiwa \u2014 come and live with him in the United States. Kossiwa is To-viave\u2019s younger sister, Gaelle and Rene are Toviave\u2019s cousins (although their degree of consanguinity is unclear), and Kwami is Adoboe\u2019s nephew. Adoboe and the children managed to enter the United States with false immigration documents. Ado-boe initially lived with Toviave, but their relationship quickly soured, and the two separated in 2008.\nToviave apparently demanded absolute obedience from the children and was quick to beat them. Toviave hit the children with his hands, and with plunger sticks, ice scrapers, and broomsticks, often for minor oversights or violations of seemingly arbitrary rules. For example, Gaele testified that Toviave hit her in the face for using loose-leaf paper rather than a notebook to do her homework, and Kossiwa recounted an incident where Toviave hit her with a broomstick for throwing a utensil in the sink.\nThe children were responsible for different household chores. Toviave made the children cook, clean, and do the laundry. He also made the children pack up the house when the family moved to a new apartment, serve food to Toviave\u2019s guests, iron Toviave\u2019s clothes, and clean his van. Toviave also occasionally made the children babysit for the women he was dating, or for his relatives.\nToviave was not always cruel, however. He provided for the children by working two jobs, and also did yard work. Toviave bought the children sports equipment and let them play soccer. The children also participated in some recreational activities with Toviave: they exercised with him and went on family trips together. Toviave also put significant emphasis on education; many of his punishments appear to have stemmed from problems related to schoolwork. He hired a tutor to teach the children English. He also imposed mandatory study periods: the children had to be at the kitchen studying at 5:30 a.m. on school days. The children always attended school, and Toviave even created extra assignments and drills for the children to complete when they finished their school assignments.\nEventually, the children\u2019s teachers began to suspect that the children were being abused. Michigan authorities caught wind of the allegations of abuse and began investigating Toviave. The children were eventually removed from the house. The federal government became involved when a Michigan investigator began to suspect that the children had been brought into the United States illegally. Agents with the Department of Homeland Security obtained a search warrant and discovered false immigration documents in Toviave\u2019s home. Some time later, a grand jury indicted Toviave on charges of visa fraud, mail fraud, forced labor, and human trafficking. Toviave pled guilty to the visa and mail fraud charges, and the government dropped the trafficking charge. To-viave proceeded to trial on the forced labor charges. During the trial, a juror asked the court, \u201cWhy is this [case] not tried under the child abuse laws?\u201d The court answered, \u201cChild abuse laws are state laws, and there\u2019s no reason that it couldn\u2019t be tried under both.\u201d Toviave was eventually convicted on four counts with respect to the four children. He appeals.\nAlthough Toviave\u2019s treatment of the children was reprehensible, it was not forced labor. Three points compel this conclusion. First, forcing children to do household chores cannot be forced labor without reading the statute as making most responsible American parents and guardians into federal criminals. Second, requiring a child to perform those same chores by means of child abuse does not change the nature of the work. And third, if it did, the forced labor statute would federalize the traditionally state-regulated area of child abuse. In short, treating household chores and required homework as forced labor because that conduct was enforced by abuse either turns the forced labor statute into a federal child abuse statute, or renders the requirement of household chores a federal crime.\nApart from the abuse, the facts here amount to nothing more than household chores. Toviave made the children clean the house weekly. This included washing the floors, windows, and bathrooms, and doing dishes. Toviave also tasked the children with preparing food and doing laundry. On one occasion, the family moved, and Toviave forced the children to do all of the packing. Finally, Toviave made the children babysit for his friends and relatives. None of this conduct goes beyond what a parent or guardian can expect from his child.\nAn American parent has always had the right to make his child perform household chores. That right is codified in Michigan: \u201cparents ... are ... entitled to the custody, control, services and earnings of [a] minor.\u201d Mich. Comp. Laws \u00a7 722.2; see also Rohm v. Stroud, 386 Mich. 693, 194 N.W.2d 307, 308 (1972). A person standing in loco parentis, or \u201cin the place of a parent; instead of a parent; charged, factitiously, with a parent\u2019s rights, duties, and responsibilities\u201d also has that right. Hush v. Devilbiss Co., 77 Mich.App. 639, 259 N.W.2d 170, 174 n. 1 (1977). This principle reappears in different areas of the law. For example, child labor laws often do not apply to domestic work or chores. See, e.g., Mich. Comp. Laws \u00a7 409.119(a); 29 C.F.R. \u00a7 570.126. A parent is also entitled to compensation for the value of his or her child\u2019s services in a tort action. See Rohm, 194 N.W.2d at 309. \u201cIn most states, as at common law, gainful employment neither guarantees minor children the right to receive their earnings nor provides them with a cause of action to recover the earnings their parents have taken from them.\u201d Jillian Benbow, Under My Roof: Parents\u2019 Rights to Children\u2019s Earnings, 16 J. Contemp. Legal Issues 71, 72 (2005); see also Fox v. Schumann, 191 Mich. 331, 158 N.W. 168, 169 (1916).\nThe government\u2019s interpretation of 18 U.S.C. \u00a7 1589 would make a federal crime of the exercise of these innocuous, widely accepted parental rights. Take a hypothetical parent who requires his child to take out the garbage, make his bed, and mow the lawn. The child is quarrelsome and occasionally refuses to do his chores. In response, the child\u2019s parent sternly warns the child, and if the child still refuses, spanks him. The child then goes about doing his chores. There is no principled way to distinguish between that sort of hypothetical labor and what Toviave made the children do in this case. Both the tasks assigned to the child by the hypothetical parent and the duties assigned by Toviave are \u201clabor\u201d in the economic sense of the word: one could, and people often do, pay employees to perform these types of domestic tasks.\nBut it has always been true that parents can make their children perform this kind of work. The forced labor statute could not have been intended to overturn this longstanding parental right. Indeed, the Supreme Court has long recognized that the Thirteenth Amendment \u201cwas not intended to apply to \u2018exceptional\u2019 cases well established in the common law at the time of the Thirteenth Amendment, such as \u2018the right of parents and guardians to the custody of their minor children or wards.\u2019\u201d United States v. Kozminski 487 U.S. 931, 944, 108 S.Ct. 2751, 101 L.Ed.2d 788 (1988) (quoting Robertson v. Baldwin, 165 U.S. 275, 282, 17 S.Ct. 826, 41 L.Ed. 715 (1897)). It is true that Toviave sometimes made the children babysit, and kept the money. But requiring one\u2019s child to babysit for a girlfriend is not beyond the bounds of what a guardian can reasonably expect from his child.\nThere are two ways, to be sure, in which Toviave\u2019s case is distinguishable from that of ordinary parents requiring chores. One is that Toviave is not actually the victims\u2019 parent or legal guardian, and the second is that the chores were enforced by reprehensible, abusive force. Neither distinction makes a difference, however, with respect to the federal crime of forced labor.\nFirst, whether a person standing in loco parentis is an actual parent or legal guardian has little relevance one way or the other regarding forced labor. On the one hand a parent or guardian can commit forced labor, and is not immunized by that status. The forced labor statute contains no exception for parents or other close relatives, and at oral argument the Government said that parents can subject their children to forced labor under the statute. A forced-labor sweatshop could be run by a parent of one of the victims. For example, we have held that express parental acquiescence did not immunize cult leaders from liability under the analogous involuntary servitude statute. See United States v. King, 840 F.2d 1276, 1282 (6th Cir.1988). On the other hand, one can easily think of a situation where a child is in the household of a thoughtful adult who temporarily brings that child into his or her home and takes responsibility for the child. Perhaps a grandmother has taken a child while the child\u2019s single parent is in rehabilitation, or away on military duty. The law necessarily recognizes that assigning household chores does not require parental or guardian status, where there is a cooperative, homelike situation, even in far less sympathetic situations. See e.g., id. at 1280. Thus the legality of parents\u2019 requiring their children to do chores does not depend on parental or guardian status. Indeed, so holding would undermine the ability to prosecute parents or guardians who commit forced labor of their children.\nSecond, the extremity of force is also not a determinant of forced labor, one way or the other. A parent who brutally beats a child to get the child to sit up straight or stop crying, or to punish a child for some slight misdeed is not guilty of forced labor. In that hypothetical, there may have been force, but there is no labor. On the other hand, paradigmatic forced labor, such as prostitution, forced sweatshop work, or forced domestic service, may be federally criminal even though the force is not physical at all, but merely psychological, such as isolation and pretended threats to the victim\u2019s Mends or relations. See 18 U.S.C. \u00a7 1589(c)(2); see also United States v. Sabhnani, 599 F.3d 215, 226 (2d Cir.2010). Thus the legality of parents\u2019 requiring their children to do chores does not depend on the presence of physical force. Indeed, so holding would undermine the ability to prosecute those who commit forced labor by psychological coercion.\nOne may ask what harm is done if child abuse without forced labor is deemed to be a federal crime. The harm is the federalization of state law. If it is the degree of force that turns what otherwise is not criminal forced labor into a federal crime, then it is the degree of force that is criminalized. In other words, the incidental presence of tasks turns the state crime of child abuse into a federal crime. \u201cCongress has traditionally been reluctant to define as a federal crime conduct readily denounced as criminal by the States.\u201d United States v. Bass, 404 U.S. 336, 349, 92 S.Ct. 515, 30 L.Ed.2d 488 (1971). In recognition of that fact, the Supreme Court has shied away from reading criminal statutes as making \u201ctraditionally local criminal conduct ... a matter for federal enforcement.\u201d Jones v. United States, 529 U.S. 848, 858, 120 S.Ct. 1904, 146 L.Ed.2d 902 (2000) (quoting Bass, 404 U.S. at 350, 92 S.Ct. 515). In Michigan, an individual that \u201cknowingly or intentionally causes physical harm to a child\u201d is guilty of child abuse in the third degree. Mich. Comp. Laws \u00a7 750.136b(5)(a). In fact, child abuse is a crime in every other state as well. See NDAA, Statutory Compilation: Physical Child Abuse Penalties (April 2013) available at http://www.ndaa.org/pdfi Physical% 20Child% 20AbusePenalties-Compilation% 202013% 20(3).pdf. Indeed, in a case involving child abuse, albeit where the issue was abstention, the Supreme Court recognized that \u201c[f]amily relations are a traditional area of state concern.\u201d Moore v. Sims, 442 U.S. 415, 435, 99 S.Ct. 2371, 60 L.Ed.2d 994 (1979). The Supreme Court has moreover \u201ccautioned ... that \u2018unless Congress conveys its purpose clearly, it will not be deemed to have significantly changed the federal-state balance\u2019 in the prosecution of crimes.\u201d Jones, 529 U.S. at 858, 120 S.Ct. 1904 (quoting Bass, 404 U.S. at 349, 92 S.Ct. 515). The forced labor law contains no sufficiently clear statement that it applies to the child abuse in this case.\nThe Supreme Court has recently reemphasized that we should be cautious in inferring Congressional intent to criminalize activity traditionally regulated by the states. Bond v. United States, \u2014 U.S. -, 134 S.Ct. 2077, 189 L.Ed.2d 1 (2014), involved \u201can amateur attempt by a jilted wife to injure her husband\u2019s lover, which ended up causing only a minor thumb burn readily treated by rinsing with water.\u201d Id. at 2083. The wife, a microbiologist, obtained two different chemicals that can be lethal in high enough doses. Id. at 2085. She proceeded to spread the chemicals on the lover\u2019s \u201ccar door, mailbox, and door knob.\u201d Id. Because the chemicals were easy to see, the lover managed to avoid serious harm. Id. Eventually, postal service investigators caught the wife. Id. Despite the unwarlike nature of the wife\u2019s conduct, the government charged her with two counts of possessing chemical weapons in violation of 18 U.S.C. \u00a7 229.\nThe government\u2019s position was that the wife\u2019s conduct fell within the very broad scope of the chemical weapon statute. Section 229F defines a chemical weapon as any \u201ctoxic chemical\u201d except for those intended for \u201c[a]ny peaceful purpose related to an industrial, agricultural, research, medical, or pharmaceutical activity or other activity.\u201d Id. \u00a7 229F(7). Clearly the wife\u2019s purpose was not peaceful; it was to harm (or at least aggravate) the lover. Bond, 134 S.Ct. at 2088. But could a statute with origins arising out of the trench warfare of World War I really apply to conduct that amounted to a vindictive prank? Not according to the Supreme Court. The Court reasoned that \u00a7 229 was ambiguous due in part to the \u201cimprobably broad reach of\u2019 the definition of chemical weapon and the \u201cdeeply serious consequences of adopting such a boundless reading.\u201d Id. at 2090. The Court held that rebanee on the principles discussed above \u2014 insisting that Congress clearly indicate that it intends to criminalize \u201cpurely local crimes\u201d \u2014 was appropriate in light of the ambiguity. Id. While the federal government might have \u201ca substantial interest in enforcing criminal laws against assassination, terrorism, and acts with the potential to cause mass suffering,\u201d Congress does not typically criminalize purely local conduct like the wife\u2019s garden-variety assault. Id. at 2092.\nThe reasoning of the Supreme Court appears to apply directly to Toviave\u2019s case. The Court explained that \u201c[p]art of a fair reading of statutory text is recognizing that \u2018Congress legislates against the backdrop\u2019 of certain unexpressed presumptions.\u201d Id. at 2088 (quoting EEOC v. Arabian Am. Oil Co., 499 U.S. 244, 248, 111 S.Ct. 1227, 113 L.Ed.2d 274 (1991)). One unexpressed assumption, surely as incontrovertible as the examples used by the Supreme Court, is that parents can require their children to do household chores. In the words of the Supreme Court, \u201c[t]he notion that some things \u2018go without saying\u2019 appbes to legislation just as it does to everyday life.\u201d Id. The Supreme Court relied in particular on the background principle of construction that \u201c \u2018it is incumbent upon the federal courts to be certain of Congress\u2019 intent before finding that federal law overrides\u2019 the \u2018usual constitutional balance of federal and state powers.\u2019 \u201d Id. at 2089 (quoting Gregory v. Ashcroft, 501 U.S. 452, 460, 111 S.Ct. 2395, 115 L.Ed.2d 410 (1991)). The Court explained that it has \u201capplied this background principle when construing federal statutes that touched on several areas of traditional state responsibility,\u201d and \u201c[perhaps the clearest example of traditional state authority is the punishment of local criminal activity.\u201d Id. As explained above, household child abuse is quintessential local criminal activity, at least as much as the arson in Jones, 529 U.S. 848, 120 S.Ct. 1904, relied upon by the Court. The Court proceeded to reason that \u201c[i]n settling on a fair reading of a statute, it is not unusual to consider the ordinary meaning of a defined term, particularly when there is dissonance between that ordinary meaning and the reach of the definition.\u201d\nThe Court continued:\nThe Government would have us brush aside the ordinary meaning and adopt a reading of section 229 that would sweep in everything from the detergent under the kitchen sink to the stain remover in the laundry room. Yet no one would ordinarily describe those substances as \u201cchemical weapons.\u201d The Government responds that because Bond used \u201cspecialized, highly toxic\u201d (though legal) chemicals, \u201cthis case presents no occasion to address whether Congress intended [section 229] to apply to common household substances.\u201d That the statute would apply so broadly, however, is the inescapable conclusion of the Government\u2019s position: Any parent would be guilty of a serious federal offense\u2014 possession of a chemical weapon \u2014 when, exasperated by the children\u2019s repeated failure to clean the goldfish tank, he considers poisoning the fish with a few drops of vinegar.\nWe are reluctant to ignore the ordinary meaning of \u201cchemical weapon\u201d when doing so would transform a statute passed to implement the international Convention on Chemical Weapons into one that also makes it a federal offense to poison goldfish. That would not be a \u201crealistic assessment ] of congressional intent.\u201d\nBond, 134 S.Ct. at 2091 (internal citations omitted). Similarly, we should not \u2014 without a clear expression of Congressional intent \u2014 transform a statute passed to implement the Thirteenth Amendment against slavery or involuntary servitude into one that generally makes it a crime for a person in loco parentis to require household chores, or makes child abuse a federal crime.\nNone of this undermines the reasoning of the forced labor decisions of this court and our sister circuits. For example, To-viave\u2019s treatment of the children contrasts with the defendants\u2019 treatment of the victim in United States v. Nnaji, 447 Fed.Appx. 558 (5th Cir.2011). There, the victim \u201cwoke at 4:00 a.m. every day, attended to all of the household chores, and was the sole caregiver for the Nnajis\u2019 children.... Over the more than eight years that the victim spent working for the Nnajis, she was not paid, and her family in Nigeria received less than $400 from the Nnajis.\u201d Id. at 559. The defendants falsely told the victim that her salary would be deposited in a bank account and that money was being sent to the victim\u2019s children in Nigeria. Defendants kept the victim isolated, prohibiting her from making contact with outsiders, deciding not to teach her how to use the telephone other than for emergency situations, and accompanying her whenever she left the house. These factors described by the Fifth Circuit in Nnaji contrast sharply with the facts of the instant case.\nOther cases in which forced labor has been found in the household context are also distinguishable in crucial ways. Most involve defendants that subjected their victims to more extreme isolation, and none of the defendants provided their victims with an education. The Seventh Circuit\u2019s Calimlim decision involved a family that brought a Filipino woman \u2014 with no apparent relationship to the defendant \u2014 to the United States to work as a domestic servant. United States v. Calimlim, 538 F.3d 706, 708 (7th Cir.2008). The family confiscated the woman\u2019s travel documents and used her immigration status and her family\u2019s reliance on her meager wages to keep the woman isolated from the outside world. Id. at 709. The woman left the Philippines to work as a domestic servant, and the family\u2019s conduct was clearly aimed at keeping her from leaving or asking for more money. The defendant in United States v. Dann, 652 F.3d 1160 (9th Cir.2011), met the victim in Peru, asked her to come work for her as a nanny, confiscated her passport, refused to pay her, and kept her presence in the United States a secret. Id. at 1162. Again, the evidence indicated that the defendant went to great lengths to keep the victim hidden so that she could benefit from the woman\u2019s labor. In United States v. Afolabi, 508 Fed.Appx. 111, 113 (3d Cir.2013), the defendant \u2014 a Togolese woman \u2014 brought more than twenty young girls to the United States to work in hair-braiding salons. In evaluating the sufficiency of the evidence, the Third Circuit summarized the relevant facts:\nFive victims testified at trial that despite promises of schooling upon arrival in the United States, they were forced to work 60 to 100 hours per week for several years and to hand over all earnings from the hair-braiding salons where they worked. They testified that they did so because Afolabi and her co-conspirators (1) separated them from their families, any school community, funds, or identifying documents; (2) threatened to deport them to Africa and to beat them violently; and (3) in fact did assault and beat them, with various implements.\nId. at 119. Our own decision in United States v. Djoumessi, 538 F.3d 547 (6th Cir.2008), which involved a prosecution under the involuntary servitude statute, was about a family that brought a fourteen-year-old Cameroonian girl to Detroit to work as a domestic servant. Id. at 549. The victim worked sixteen hours a day, did all of the housework, and provided all of the childcare for the defendants. Id. The defendants never paid the victim, allowed her to leave the home only as part of her childcare duties, beat her, and even sexually abused her on three occasions. Id.\nAll of these cases involved victims who were brought to the United States to work and who were subsequently cheated out of the salaries they were promised all while being subjected to intolerable living conditions. See also United States v. Sabhnani, 599 F.3d 215 (2d Cir.2010). Here, the children were brought to the United States to obtain an education. The parties appear to agree that the children spent a substantial amount of time at school, doing homework, and studying. In fact, the evidence shows that Toviave had an almost single-minded fixation on making sure the children got an education. Defendants in other cases typically exploit their victims\u2019 lack of education and familiarity with English as a way to keep them isolated from the outside world. Here, Toviave actually hired an English tutor for the children when they first arrived. It is hard to imagine why Toviave would bother to teach the children English if the point of the relationship was exploitation.\nFurthermore, the victims in the other cases were denied almost all contact with the outside world. The evidence in this case shows that the children attended school, spent time with relatives and To-viave\u2019s friends, engaged in recreational activities, and went on vacations with To-viave. The children also interacted with teachers, classmates, and teammates on sports teams. Viewing the evidence favorably to the government, it is true that the children probably did not have the same freedom as many other children. For example, Toviave did not let the children have friends over, go to sleep-overs, or freely use the phone. But their isolation was not nearly as severe as the victims in other forced labor cases. Finally, we have found no other cases where the government convicted a victim\u2019s relative of forced labor. This absence is likely explained by the difficulty of drawing a line between what amounts to forced labor and what are widely accepted childrearing practices in the context of a familial relationship where the labor at issue consists entirely of household chores.\nThe line between required chores and forced labor may be a fine one in some circumstances, but that cannot mean that all household chores are forced labor, with only the discretion of prosecutors protecting thoughtful parents from federal prosecution. The facts of this case fall on the chores side of the line.\nBecause the Government did not present sufficient evidence of forced labor, we need not reach the other issues in this case. Toviave\u2019s convictions for forced labor are REVERSED.",
+        "type": "majority",
+        "author": "ROGERS, Circuit Judge."
+      }
+    ],
+    "attorneys": [
+      "ARGUED: Christopher Keleher, The Keleher Appellate Law Group, Chicago, Illinois, for Appellant. Mollie E. O\u2019Rourke, United States Attorney\u2019s Office, Detroit, Michigan, for Appellee. ON BRIEF: Christopher Keleher, The Keleher Appellate Law Group, Chicago, Illinois, for Appellant. Mollie E. O\u2019Rourke, United States Attorney\u2019s Office, Detroit, Michigan, for Appellee."
+    ],
+    "corrections": "",
+    "head_matter": "UNITED STATES of America, Plaintiff-Appellee, v. Jean Claude Kodjo TOVIAVE, Defendant-Appellant.\nNo. 13-1441.\nUnited States Court of Appeals, Sixth Circuit.\nArgued: May 7, 2014.\nDecided and Filed: Aug. 4, 2014.\nARGUED: Christopher Keleher, The Keleher Appellate Law Group, Chicago, Illinois, for Appellant. Mollie E. O\u2019Rourke, United States Attorney\u2019s Office, Detroit, Michigan, for Appellee. ON BRIEF: Christopher Keleher, The Keleher Appellate Law Group, Chicago, Illinois, for Appellant. Mollie E. O\u2019Rourke, United States Attorney\u2019s Office, Detroit, Michigan, for Appellee.\nBefore: SUHRHEINRICH, ROGERS, and SUTTON, Circuit Judges."
+  },
+  "file_name": "0623-01",
+  "first_page_order": 649,
+  "last_page_order": 656
+}

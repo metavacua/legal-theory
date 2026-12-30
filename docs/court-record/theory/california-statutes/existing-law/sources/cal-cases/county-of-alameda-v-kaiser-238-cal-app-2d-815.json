@@ -1,0 +1,259 @@
+{
+  "id": 2162835,
+  "name": "COUNTY OF ALAMEDA, Plaintiff and Appellant, v. EMMA A. KAISER, Defendant and Respondent",
+  "name_abbreviation": "County of Alameda v. Kaiser",
+  "decision_date": "1965-12-17",
+  "docket_number": "Civ. No. 23089",
+  "first_page": "815",
+  "last_page": "818",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "238 Cal. App. 2d 815"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Dist. Ct. App.",
+    "id": 9209,
+    "name": "District Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "183 P.2d 344",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "81 Cal.App.2d 37",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4437729
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/81/0037-01"
+      ]
+    },
+    {
+      "cite": "289 P.2d 801",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "137 Cal.App .2d 158",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2170235
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/137/0158-01"
+      ]
+    },
+    {
+      "cite": "233 P. 335",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "195 Cal. 283",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2154867
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "289-290"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/195/0283-01"
+      ]
+    },
+    {
+      "cite": "25 Cal. 147",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2219319
+      ],
+      "pin_cites": [
+        {
+          "page": "151"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/25/0147-01"
+      ]
+    },
+    {
+      "cite": "295 P.2d 972",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "140 Cal.App.2d 536",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2174305
+      ],
+      "pin_cites": [
+        {
+          "page": "540"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/140/0536-01"
+      ]
+    },
+    {
+      "cite": "88 S.E. 507",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "171 N.C. 376",
+      "category": "reporters:state",
+      "reporter": "N.C.",
+      "case_ids": [
+        11270448
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nc/171/0376-01"
+      ]
+    },
+    {
+      "cite": "136 S.W. 18",
+      "category": "reporters:state_regional",
+      "reporter": "S.W.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "154 Mo.App. 657",
+      "category": "reporters:state",
+      "reporter": "Mo. App.",
+      "case_ids": [
+        1604384
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mo-app/154/0657-01"
+      ]
+    },
+    {
+      "cite": "165 A.L.R. 719",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 S.E.2d 755",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "185 Va. 1",
+      "category": "reporters:state",
+      "reporter": "Va.",
+      "case_ids": [
+        2143905
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/va/185/0001-01"
+      ]
+    },
+    {
+      "cite": "165 A.L.R. 723",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "388 P.2d 720",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "36 Cal.Rptr. 488",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "60 Cal.2d 716",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2339045
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/60/0716-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 515,
+    "char_count": 7135,
+    "ocr_confidence": 0.579,
+    "pagerank": {
+      "raw": 2.2672726530904987e-07,
+      "percentile": 0.7833342793344322
+    },
+    "sha256": "9d0231ab6c5ce3c15334d79e84033a4c73a459bc6bf5e9f7c74cf89a2ec49062",
+    "simhash": "1:da013f876a0038d2",
+    "word_count": 1155
+  },
+  "last_updated": "2024-02-27T23:31:31.210015+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "COUNTY OF ALAMEDA, Plaintiff and Appellant, v. EMMA A. KAISER, Defendant and Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "DRAPER, P. J.\nDoes \u201cemancipation\u201d of a minor by agreement with his mother relieve her of liability for his support? Does a recent decision (Department of Mental Hygiene v. Kirchner, 60 Cal.2d 716 [36 Cal.Rptr. 488, 388 P.2d 720]) bar recovery from her by the county for his treatment, in a county hospital, for physical ailments? These are the questions on this appeal.\n\u25a0 Defendant, a widow, is the mother of Philip Kaiser, who was born August 3, 1942. He was seriously injured in an automobile accident August 13, 1962, and was treated for some time in a private hospital. On November 28, 1962, defendant made written application for county medical care for her son, representing that she had very little money or property. The next day, Philip was admitted to the county hospital, and remained hospitalized through March 28, 1963. Shortly after his admission, county officials learned that defendant had withdrawn a large amount from a bank account not listed in her financial statement. The board of supervisors then determined that defendant had financial ability to support her son (Welf. & Inst. Code, \u00a7 2576), and this action for $3,172.50 was filed in the municipal court.\nAt trial, defendant testified that Philip had left home in February 1962 and had resided with an aunt to the time of his injury. He had some employment while living with the aunt, but the record does not show the amount of his earnings or whether he paid the aunt for board or room. His mother had neither contributed to his support nor asked for any part of his earnings, and testified \u201cHe was living on his own, apart, permanently.\u201d The trial court concluded that the son had been \u201cemancipated\u201d, and thus must be treated as an adult. On the theory that Kirchner barred recovery under these circumstances, judgment was entered for defendant. Hence, the evidence of defendant\u2019s financial ability is but sketchy. Plaintiff appealed. The appellate department expressed doubt as to the determination of \u201cemancipation\u201d but, assuming the son to be deemed an adult, held that Kirchner is inapplicable to treatment in a county hospital for physical ailments, and reversed the judgment. We accepted transfer on certification (Cal. Rules of Court, rules 62, 63).\nThe phrase \"emancipation of a minor,\u2019\u2019 as applied to agreements of parent and child, appears to have been rather loosely used. Frequently, emancipation of the minor is equated with release of the parent. (See cases collected at 165 A.L.R. 723-753; 1 Schouler, Marriage, Divorce, Separation and Domestic Relations (6th ed.) 897.) In the decisions, most such statements are but dicta as to the parent\u2019s obligation, but some do hold that consensual \u201cemancipation\u201d of the child terminates the parent\u2019s liability (e.g. Buxton v. Bishop, 185 Va. 1 [37 S.E.2d 755, 165 A.L.R. 719]; Brosius v. Barker, 154 Mo.App. 657 [136 S.W. 18]; Holland v. Hartley, 171 N.C. 376 [88 S.E. 507]).\nBroad statements of this assumed rule appear infrequently in California decisions (Perkins v. Robertson, 140 Cal.App.2d 536, 540 [295 P.2d 972]; and see Lackman v. Wood, 25 Cal. 147, 151). But these cases dealt with relinquishment of the parent\u2019s rights \u25a0\u2014not with release from his liabilities. When the issue of the child\u2019s rights has been squarely presented, the California courts have held that \u201cemancipation\u201d by agreement does not terminate the right to support (Federal Mutual Liability Ins. Co. v. Industrial Acc. Com., 195 Cal. 283 [233 P. 335]; Argonaut Ins. Exchange v. Kates, 137 Cal.App .2d 158 [289 P.2d 801]; Pacific Employers Ins. Co. v. Industrial Acc. Com., 81 Cal.App.2d 37 [183 P.2d 344]).\nLogic and reason support this view. The term \u201cemancipation\u201d implies treatment of the individual as a chattel. Slavish adherence to definition of the word, perhaps carelessly adopted in the first place, has led some jurisdictions to infer that the obligations of the parent to his child are based wholly upon his right to the child\u2019s earnings, and that relinquishment of the right requires release from the liability. This \u201crule\u201d has been contradicted or questioned by text writers (2 Armstrong, California Family Law, 1259-1260 Madden on Domestic Relations, 408-409; 5 Vernier, American Family Laws, 240). It seems apparent that the few decisions and the more frequent dicta relied upon by defendant mother confuse \u201cemancipation\u201d of the child with \u201cemancipation\u201d of the parent. The limitations upon the minor\u2019s right to make binding contracts with strangers emphasize the illogie of a rule that he may bind himself by a contractual release of his parent, the person most likely to have a strong influence upon him.\nWe conclude that Philip must be deemed a minor. Our question then is whether the recent ruling of our Supreme Court (Department of Mental Hygiene v. Kirchner, supra, 60 Cal.2d 716) bars liability of defendant mother.\nParental liability for support of a minor child is of ancient origin. It was recognized by such writers as Coke and Blackstone (1 Schouler, Marriage, Divorce, Separation and Domestic Relations, 857), and was the subject of an old English statute (43 Eliz. I, c.2). It has long been statutory in California (Civ. Code, \u00a7\u00a7 198, 206, 207). One reason for imposing this obligation is to prevent the child from becoming a public charge (Federal Mutual Liability Ins. Co. v. Industrial Acc. Com., supra, 195 Cal. 283, 289-290). This long-recognized liability, often enforced, has not been held to be based upon an unreasonable classification. Thus Kirchner\u2019s proscription of denial of equal protection seems to have no application.\nThe statutes measuring liability for care and treatment of another in a county hospital (Health & Saf. Code, \u00a7 1473; Welf. & Inst. Code, \u00a7 2576), permit recovery by the county only to the extent of the responsible party\u2019s ability to pay. To the extent that Kirchner turns upon possible impoverishment of the party charged for another\u2019s care, its rule is thus inapplicable here.\nThis case differs from Kirchner in another respect. Here, hospitalization was for treatment of physical injuries, a treatment essentially for the benefit of the patient. It was apparently considered beneficial by the mother who sought her child\u2019s admission to the county hospital. The element of confinement for the protection of society from the mentally ill, present in Kirchner, is not a factor here.\nWe conclude that there is no constitutional bar to the recovery here sought.\nJudgment reversed. The case is remanded for trial of the issue of defendant\u2019s pecuniary ability to pay for or contribute to her son\u2019s care for which recovery is sought.\nSalsman, J., and Devine, J., concurred.",
+        "type": "majority",
+        "author": "DRAPER, P. J."
+      }
+    ],
+    "attorneys": [
+      "J. F. Coakley, District Attorney, Ben H. Zuppan and William A. Hirst, Deputy District Attorneys, for Plaintiff and Appellant.",
+      "Thomas C. Lynch, Attorney General, and Elizabeth Palmer, Deputy Attorney General, as Amici Curiae on hehalf of Plaintiff and Appellant.",
+      "Smith, Parrish, Paduck & Clancy and Phillip J. Smith for Defendant and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[Civ. No. 23089.\nFirst Dist., Div. Three.\nDec. 17, 1965.]\nCOUNTY OF ALAMEDA, Plaintiff and Appellant, v. EMMA A. KAISER, Defendant and Respondent.\nJ. F. Coakley, District Attorney, Ben H. Zuppan and William A. Hirst, Deputy District Attorneys, for Plaintiff and Appellant.\nThomas C. Lynch, Attorney General, and Elizabeth Palmer, Deputy Attorney General, as Amici Curiae on hehalf of Plaintiff and Appellant.\nSmith, Parrish, Paduck & Clancy and Phillip J. Smith for Defendant and Respondent."
+  },
+  "file_name": "0815-01",
+  "first_page_order": 837,
+  "last_page_order": 840
+}

@@ -1,0 +1,1510 @@
+{
+  "id": 341440,
+  "name": "In re the Marriage of DONNA JEAN and GERALD LEE COMER. DONNA JEAN COMER, Appellant, v. GERALD LEE COMER, Respondent",
+  "name_abbreviation": "Comer v. Comer",
+  "decision_date": "1996-12-16",
+  "docket_number": "No. S043162",
+  "first_page": "504",
+  "last_page": "543",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "14 Cal. 4th 504"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "246 Or. 458",
+      "category": "reporters:state",
+      "reporter": "Or.",
+      "case_ids": [
+        2098185
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/or/246/0458-01"
+      ]
+    },
+    {
+      "cite": "292 Or. 492",
+      "category": "reporters:state",
+      "reporter": "Or.",
+      "case_ids": [
+        2171508
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "496"
+        },
+        {
+          "page": "1021"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/or/292/0492-01"
+      ]
+    },
+    {
+      "cite": "82 Or.App. 96",
+      "category": "reporters:state",
+      "reporter": "Or. App.",
+      "case_ids": [
+        2342426
+      ],
+      "weight": 2,
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "169"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/or-app/82/0096-01"
+      ]
+    },
+    {
+      "cite": "28 U.S.C. \u00a7 17388",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "(g)(1)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "875 P.2d 73",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 Cal.Rptr.2d 358",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Cal.4th 1057",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1981815
+      ],
+      "pin_cites": [
+        {
+          "page": "1063"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/7/1057-01"
+      ]
+    },
+    {
+      "cite": "139 Cal.Rptr. 349",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "260 Cal.Rptr. 314",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "132 Cal.Rptr. 261",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "61 Cal.App.3d 289",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6041306
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/61/0289-01"
+      ]
+    },
+    {
+      "cite": "178 Cal.Rptr. 117",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1976,
+      "opinion_index": 0
+    },
+    {
+      "cite": "125 Cal.App.3d 553",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2076344
+      ],
+      "year": 1976,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/125/0553-01"
+      ]
+    },
+    {
+      "cite": "195 Cal.Rptr. 603",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1981,
+      "opinion_index": 0
+    },
+    {
+      "cite": "147 Cal.App.3d 1117",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        99613
+      ],
+      "year": 1981,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/147/1117-01"
+      ]
+    },
+    {
+      "cite": "201 Cal.Rptr. 504",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1983,
+      "opinion_index": 0
+    },
+    {
+      "cite": "154 Cal.App.3d 743",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2178854
+      ],
+      "year": 1983,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/154/0743-01"
+      ]
+    },
+    {
+      "cite": "218 Cal.Rptr. 810",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1984,
+      "opinion_index": 0
+    },
+    {
+      "cite": "173 Cal.App.3d 214",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2156524
+      ],
+      "year": 1984,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/173/0214-01"
+      ]
+    },
+    {
+      "cite": "231 Cal.Rptr. 6",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1985,
+      "opinion_index": 0
+    },
+    {
+      "cite": "267 Cal.Rptr. 642",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1986,
+      "opinion_index": 0
+    },
+    {
+      "cite": "218 Cal.App.3d 1249",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4424593
+      ],
+      "year": 1986,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/218/1249-01"
+      ]
+    },
+    {
+      "cite": "283 Cal.Rptr. 604",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1990,
+      "opinion_index": 0
+    },
+    {
+      "cite": "230 Cal.App.3d 141",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4395242
+      ],
+      "year": 1990,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/230/0141-01"
+      ]
+    },
+    {
+      "cite": "20 Cal.Rptr.2d 486",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1991,
+      "opinion_index": 0
+    },
+    {
+      "cite": "16 Cal.App.4th 1250",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        4381799
+      ],
+      "year": 1991,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/16/1250-01"
+      ]
+    },
+    {
+      "cite": "87 Cal.Rptr. 453",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1993,
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.App.3d 563",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6037038
+      ],
+      "year": 1993,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/8/0563-01"
+      ]
+    },
+    {
+      "cite": "121 Cal.Rptr. 231",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "47 Cal.App.3d 812",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4439862
+      ],
+      "year": 1970,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/47/0812-01"
+      ]
+    },
+    {
+      "cite": "185 Cal.Rptr. 770",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1975,
+      "opinion_index": 0
+    },
+    {
+      "cite": "136 Cal.App.3d 7",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2094811
+      ],
+      "year": 1975,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/136/0007-01"
+      ]
+    },
+    {
+      "cite": "209 Cal.Rptr. 545",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1982,
+      "opinion_index": 0
+    },
+    {
+      "cite": "163 Cal.App.3d 475",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2124037
+      ],
+      "year": 1982,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/163/0475-01"
+      ]
+    },
+    {
+      "cite": "257 Cal.Rptr. 47",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1985,
+      "opinion_index": 0
+    },
+    {
+      "cite": "258 Cal.Rptr. 133",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1989,
+      "opinion_index": 0
+    },
+    {
+      "cite": "210 Cal.App.3d 83",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4436267
+      ],
+      "year": 1989,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/210/0083-01"
+      ]
+    },
+    {
+      "cite": "18 Cal.Rptr.2d 757",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "455 U.S. 422",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11305924
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/455/0422-01"
+      ]
+    },
+    {
+      "cite": "121 A.L.R. 417",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "87 P.2d 700",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "12 Cal.2d 711",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2202141
+      ],
+      "pin_cites": [
+        {
+          "page": "712-713"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/12/0711-01"
+      ]
+    },
+    {
+      "cite": "10 Cal. 305",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2277497
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/10/0305-01"
+      ]
+    },
+    {
+      "cite": "27 Cal. 498",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2242298
+      ],
+      "year": 1858,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/27/0498-01"
+      ]
+    },
+    {
+      "cite": "81 P. 119",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1864,
+      "opinion_index": 0
+    },
+    {
+      "cite": "146 Cal. 728",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2117974
+      ],
+      "year": 1864,
+      "pin_cites": [
+        {
+          "page": "732"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/146/0728-01"
+      ]
+    },
+    {
+      "cite": "139 P.2d 908",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1905,
+      "opinion_index": 0
+    },
+    {
+      "cite": "22 Cal.2d 344",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2188237
+      ],
+      "year": 1905,
+      "pin_cites": [
+        {
+          "page": "363"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/22/0344-01"
+      ]
+    },
+    {
+      "cite": "25 P.2d 5",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "218 Cal. 775",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2217010
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "778"
+        },
+        {
+          "page": "778"
+        },
+        {
+          "page": "778"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/218/0775-01"
+      ]
+    },
+    {
+      "cite": "42 U.S.C. \u00a7 666",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "(a)(10)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "108 Stat. 4064",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "679 So.2d 326",
+      "category": "reporters:state_regional",
+      "reporter": "So. 2d",
+      "case_ids": [
+        7424895
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/so2d/679/0326-01"
+      ]
+    },
+    {
+      "cite": "624 So.2d 858",
+      "category": "reporters:state_regional",
+      "reporter": "So. 2d",
+      "case_ids": [
+        7487817
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/so2d/624/0858-01"
+      ]
+    },
+    {
+      "cite": "18 Cal.Rptr.2d 543",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1995,
+      "opinion_index": 0
+    },
+    {
+      "cite": "14 Cal.App.4th 1472",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6035757
+      ],
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "1479"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/14/1472-01"
+      ]
+    },
+    {
+      "cite": "143 A.L.R. 1273",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "year": 1993,
+      "opinion_index": 0
+    },
+    {
+      "cite": "317 U.S. 287",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        303872
+      ],
+      "weight": 3,
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "293"
+        },
+        {
+          "page": "283"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/317/0287-01"
+      ]
+    },
+    {
+      "cite": "197 Cal.Rptr. 245",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "149 Cal.App.3d 1012",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2142689
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/149/1012-01"
+      ]
+    },
+    {
+      "cite": "227 Cal.Rptr. 365",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1983,
+      "opinion_index": 0
+    },
+    {
+      "cite": "182 Cal.App.3d 698",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2173941
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "705"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/182/0698-01"
+      ]
+    },
+    {
+      "cite": "283 P.2d 19",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "44 Cal.2d 465",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4373499
+      ],
+      "pin_cites": [
+        {
+          "page": "472"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/44/0465-01"
+      ]
+    },
+    {
+      "cite": "15 Cal.App.4th 227",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6036291
+      ],
+      "weight": 4,
+      "pin_cites": [
+        {
+          "page": "231-232"
+        },
+        {
+          "page": "231-232"
+        },
+        {
+          "page": "230, & fn. 3"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/15/0227-01"
+      ]
+    },
+    {
+      "cite": "21 Ariz.App. 173",
+      "category": "reporters:state",
+      "reporter": "Ariz. App.",
+      "case_ids": [
+        1250951
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ariz-app/21/0173-01"
+      ]
+    },
+    {
+      "cite": "7 Cal.4th 691",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "opinion_index": 0
+    },
+    {
+      "cite": "282 Cal.Rptr. 408",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "231 Cal.App.3d 449",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4389531
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "455"
+        },
+        {
+          "page": "455"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/231/0449-01"
+      ]
+    },
+    {
+      "cite": "Ariz. Rev. Stat. Ann. \u00a7 46-292",
+      "category": "laws:leg_statute",
+      "reporter": "Ariz. Rev. Stat. Ann.",
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "(B)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 C.F.R. \u00a7 232.12",
+      "category": "laws:admin_compilation",
+      "reporter": "C.F.R.",
+      "year": 1996,
+      "opinion_index": 0
+    },
+    {
+      "cite": "141 Cal.Rptr. 841",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "74 Cal.App.3d 907",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "pin_cites": [
+        {
+          "page": "919"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "245 Cal.Rptr. 836",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "200 Cal.App.3d 98",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4433236
+      ],
+      "pin_cites": [
+        {
+          "page": "102"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/200/0098-01"
+      ]
+    },
+    {
+      "cite": "209 Cal.App.3d 196",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4444508
+      ],
+      "weight": 4,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/209/0196-01"
+      ]
+    },
+    {
+      "cite": "241 Cal.Rptr. 812",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "196 Cal.App.3d 451",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2218705
+      ],
+      "pin_cites": [
+        {
+          "page": "457"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/196/0451-01"
+      ]
+    },
+    {
+      "cite": "186 Cal.App.3d 613",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2197110
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "620-621"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/186/0613-01"
+      ]
+    },
+    {
+      "cite": "426 P.2d 753",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "58 Cal.Rptr. 249",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "66 Cal.2d 468",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2331132
+      ],
+      "pin_cites": [
+        {
+          "page": "480-481"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/66/0468-01"
+      ]
+    },
+    {
+      "cite": "476 P.2d 423",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1967,
+      "opinion_index": 0
+    },
+    {
+      "cite": "91 Cal.Rptr. 23",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1967,
+      "opinion_index": 0
+    },
+    {
+      "cite": "3 Cal.3d 462",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2313233
+      ],
+      "year": 1967,
+      "pin_cites": [
+        {
+          "page": "488-489"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/3/0462-01"
+      ]
+    },
+    {
+      "cite": "111 P.2d 83",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "261 Cal.Rptr. 310",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "49 Cal.3d 393",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1974329
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "398-402"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/49/0393-01"
+      ]
+    },
+    {
+      "cite": "212 Cal.App.3d 12",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4438516
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "20-21"
+        },
+        {
+          "page": "17-18"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/212/0012-01"
+      ]
+    },
+    {
+      "cite": "217 Cal.Rptr. 74",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "170 Cal.App.3d 427",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2135819
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "436"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/170/0427-01"
+      ]
+    },
+    {
+      "cite": "71 Cal.App.3d 290",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "weight": 4,
+      "pin_cites": [
+        {
+          "page": "295"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "63 Cal.App.3d 486",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4464262
+      ],
+      "pin_cites": [
+        {
+          "page": "492"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/63/0486-01"
+      ]
+    },
+    {
+      "cite": "89 Cal.App.3d 687",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2023234
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "696"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/89/0687-01"
+      ]
+    },
+    {
+      "cite": "218 Cal.Rptr. 445",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "172 Cal.App.3d 652",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2154688
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "657"
+        },
+        {
+          "page": "657-659"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/172/0652-01"
+      ]
+    },
+    {
+      "cite": "663 N.E.2d 421",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "424-425"
+        },
+        {
+          "page": "424"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "104 Ohio App.3d 826",
+      "category": "reporters:state",
+      "reporter": "Ohio App. 3d",
+      "case_ids": [
+        1778572
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ohio-app-3d/104/0826-01"
+      ]
+    },
+    {
+      "cite": "164 Misc.2d 420",
+      "category": "reporters:state",
+      "reporter": "Misc. 2d",
+      "case_ids": [
+        930937
+      ],
+      "weight": 5,
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "358"
+        },
+        {
+          "page": "360-361"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/misc2d/164/0420-01"
+      ]
+    },
+    {
+      "cite": "282 N.J.Super. 482",
+      "category": "reporters:state",
+      "reporter": "N.J. Super.",
+      "case_ids": [
+        425088
+      ],
+      "weight": 2,
+      "year": 1995,
+      "opinion_index": 0,
+      "case_paths": [
+        "/nj-super/282/0482-01"
+      ]
+    },
+    {
+      "cite": "272 Mont. 170",
+      "category": "reporters:state",
+      "reporter": "Mont.",
+      "case_ids": [
+        2366498
+      ],
+      "weight": 2,
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "300"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mont/272/0170-01"
+      ]
+    },
+    {
+      "cite": "39 Cal.Rptr.2d 835",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1995,
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.App.4th 658",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2409948
+      ],
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "673-676"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/33/0658-01"
+      ]
+    },
+    {
+      "cite": "35 Cal.Rptr.2d 79",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 Cal.App.4th 999",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "1005"
+        },
+        {
+          "page": "1005"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "87 Cal.Rptr. 754",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.App.3d 636",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4396791
+      ],
+      "pin_cites": [
+        {
+          "page": "640"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/8/0636-01"
+      ]
+    },
+    {
+      "cite": "235 Cal.Rptr. 458",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "190 Cal.App.3d 442",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2208343
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "449"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/190/0442-01"
+      ]
+    },
+    {
+      "cite": "32 Cal.Rptr.2d 639",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1987,
+      "opinion_index": 0
+    },
+    {
+      "cite": "27 Cal.App.4th 102",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        4581965
+      ],
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "108"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/27/0102-01"
+      ]
+    },
+    {
+      "cite": "8 Cal.Rptr. 412",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "185 Cal.App.2d 566",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2340146
+      ],
+      "pin_cites": [
+        {
+          "page": "572"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/185/0566-01"
+      ]
+    },
+    {
+      "cite": "5 A.L.R.5th 1156",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 5th",
+      "year": 1960,
+      "opinion_index": 0
+    },
+    {
+      "cite": "801 P.2d 1041",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1960,
+      "opinion_index": 0
+    },
+    {
+      "cite": "276 Cal.Rptr. 290",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1960,
+      "opinion_index": 0
+    },
+    {
+      "cite": "51 Cal.3d 1160",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4458046
+      ],
+      "year": 1960,
+      "pin_cites": [
+        {
+          "page": "1172, fn. 4"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/51/1160-01"
+      ]
+    },
+    {
+      "cite": "612 P.2d 967",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "165 Cal.Rptr. 877",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "27 Cal.3d 645",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2261852
+      ],
+      "weight": 6,
+      "pin_cites": [
+        {
+          "page": "651"
+        },
+        {
+          "page": "650, fn. 3"
+        },
+        {
+          "page": "651"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/27/0645-01"
+      ]
+    },
+    {
+      "cite": "1 Cal.4th 673",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 U.S.C. \u00a7 602",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "(a)(26)(A)"
+        },
+        {
+          "page": "(a)(26)(A)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "872 P.2d 787",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "weight": 3,
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 Cal.Rptr.2d 787",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "weight": 3,
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Cal.4th 673",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1981817
+      ],
+      "weight": 5,
+      "pin_cites": [
+        {
+          "page": "676"
+        },
+        {
+          "page": "676-677"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/7/0673-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 2522,
+    "char_count": 98171,
+    "ocr_confidence": 0.944,
+    "pagerank": {
+      "raw": 3.8856418616411546e-07,
+      "percentile": 0.9010915308189783
+    },
+    "sha256": "f42bd80261e7402575dbdd28816bd5fcdd6956aece7700d0149ce64381329a64",
+    "simhash": "1:93a5d5d775435bd8",
+    "word_count": 15719
+  },
+  "last_updated": "2024-02-27T18:37:13.011365+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "In re the Marriage of DONNA JEAN and GERALD LEE COMER. DONNA JEAN COMER, Appellant, v. GERALD LEE COMER, Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nGEORGE, C. J.\nIn In re Marriage of Damico (1994) 7 Cal.4th 673, 676 [29 Cal.Rptr.2d 787, 872 P.2d 787] (Damico), we held that a custodial parent\u2019s concealment of his or her own whereabouts and that of the parent\u2019s child until the child reached the age of majority may estop that parent from seeking payment of child support arrearages that accumulated during the period of concealment. We expressed no opinion in Damico as to whether a similar rule of estoppel would apply \u201cwhen the concealment ends while the child is still a minor and might yet benefit from payment of the arrearages.\u201d (Id. at p. 685.) Also, because Damico did not involve public assistance payments or the assignment of child support rights to a governmental entity, we expressed no opinion as to whether concealment by the custodial parent would estop a governmental entity, as assignee of the custodial parent\u2019s right to receive child support payments, from obtaining reimbursement for public assistance payments made to the custodial parent. (Ibid.)\nIn the present case, which involves concealment by a custodial parent that ended while her children still were minors, as well as the payment of public assistance in the form of Aid to Families with Dependent Children (AFDC), the Court of Appeal held that such concealment estopped the mother from collecting child support arrearages from the father, and that Gila County, Arizona, as assignee of the mother\u2019s rights, similarly was estopped from obtaining reimbursement from the father for AFDC payments made by the county to her.\nThis case thus presents the issues, noted above, that we explicitly declined to reach in Damico. As we shall explain, we conclude that a custodial parent\u2019s concealment of both parent and child\u2014a concealment that terminates when the child still is a minor\u2014does not constitute a defense to an action brought on behalf of the child against the noncustodial parent for child support arrearages. We further conclude that where the custodial parent has obtained public assistance payments for the child, and has assigned the right to child support arrearages to the public entity providing such assistance, the conduct of the custodial parent in concealing the child from the other parent does not estop the public entity from seeking child support arrearages\u2014or reimbursement for public assistance payments\u2014from the noncustodial parent.\nAccordingly, we reverse the judgment of the Court of Appeal and order the case remanded for the purpose of determining the amount of child support arrearages due and reimbursement owed for AFDC payments made.\nI.\nDonna Jean Comer (mother) and Gerald Lee Comer (father) were married in 1980. Later that year, mother gave birth to the couple\u2019s first child, a son, and a second son was bom in 1983. The family lived in the State of Florida until approximately 1985, when financial difficulties caused them to consider relocating to the State of Arizona (where mother\u2019s family resided). Mother and the children moved to Arizona while father remained in Florida to complete some business. He planned to join his family in Arizona but instead was served with notice that mother had obtained the dissolution of their marriage by default judgment in March 1985 in Gila County, Arizona.\nThe default judgment awarded custody of the children to mother, subject to \u201creasonable visitation\u201d by father, which the decree of dissolution of marriage defined as \u201c[a]ny time [father] can get out here [to Arizona] or can afford to bring them out there. No more than 2 weeks at any one time.\u201d The judgment also ordered father to pay monthly child support of $350 for each child, for a total of $700 per month. Mother did not provide father with her new address, and instructed her family not to disclose her whereabouts to him.\nAlthough father was served with copies of the orders granting dissolution and child support, he failed to make any monthly child support payments during the period between the dissolution of his marriage in March 1985, and September 1992, when he paid $100. In October 1992, he paid $300. At some point during this seven-and-one-half-year period, mother applied for, and began receiving, AFDC payments. As a condition of providing this public assistance to mother, Gila County, Arizona, pursuant to federal statutory mandate, required mother to assign to the county her rights to all current and past due support. (See 42 U.S.C. \u00a7 602(a)(26)(A).)\nFather made no payment in November 1992. Later that month, mother commenced these proceedings in Gila County, seeking current child support and arrearages. Because father had moved to Orange County, California, Gila County (acting on mother\u2019s behalf) transmitted its petition\u2014seeking enforcement of the existing child support order against father, collection of $29,300 in accrued child support arrearages, and recoupment of $35,096 in AFDC benefits\u2014to the Orange County Superior Court, pursuant to the Revised Uniform Reciprocal Enforcement of Support Act (RURESA), now known as the Uniform Reciprocal Enforcement of Support Act (URESA). (See Fam. Code, \u00a7 4800 et seq.; prior to 1994, these provisions were found at Code Civ. Proc., former \u00a7 1650 et seq.) The State of California, acting as the \u201cresponding state\u201d (Fam. Code, \u00a7 4802, subd. (i)), and represented by the Orange County District Attorney\u2019s Office Family Support Division (Fam. Code, \u00a7 4831), filed the petition pursuant to Welfare and Institutions Code sections 11350, 11350.1, and 11475.1, to obtain the relief\nFather filed an answer that denied all allegations set forth in the complaint and raised numerous affirmative defenses, including mother\u2019s \u201cdeliberate[] conceal [ment of] her whereabouts and the whereabouts of the minor children,\u201d fraud, estoppel, waiver, laches, and the statute of limitations. Father also submitted a declaration that set forth the details of his financial difficulties and his unpleasant relationship with mother.\nThe case was heard in August 1993. At the hearing, father elaborated upon the topics addressed in his declaration. He testified that, at the time of the marital dissolution, he did not submit any information to the court regarding his income, did not attend the dissolution proceedings, and had no idea upon what basis the court had ordered monthly child support in the amount of $700.\nFather further testified that, during the initial period of separation in 1985, he communicated by telephone with his children when they visited the Arizona residence of their maternal grandparents. Although he was unaware of the precise location of mother\u2019s residence from 1985 to 1992, he was in telephone contact with her. Whether the estranged couple discussed father\u2019s child support obligations during these conversations is not disclosed by the record. In 1986 or 1987, father moved from Florida to California, stopping in Arizona to visit the children but, according to father, mother prevented the reunion. Father remained in touch with mother\u2019s parents and knew that the children frequently stayed with them. He knew that mother\u2019s parents and sisters lived in Phoenix, Arizona.\nIn 1988, father arranged through mother\u2019s parents to travel from California to Arizona in order to spend a weekend with the children at the grandparents\u2019 residence. Mother and the children, however, failed to appear at the residence at any time during the scheduled weekend. Father believed that mother had warned her parents that if they ever informed father as to the whereabouts of her or her children, she never again would permit her parents to see their grandchildren.\nFather testified that he subsequently learned mother had remarried, but that he did not know her new married name. He did not contact law enforcement officials in an effort to locate her, because he did not believe they would help, and he stated he could not afford to retain the services of a private investigator. He did not consider using the Arizona court system to enforce his right of visitation with his children. Although he occasionally communicated with mother\u2019s parents, he did not again speak directly with his children until September 1992, when his older son telephoned him. At that point, father learned of mother\u2019s new name and the address where she and their children resided.\nFather also described his persistent financial problems that stemmed from his difficulty in obtaining work as a flooring installer. He testified that, after remarrying, he and his new wife reported a gross income for the year 1992 in the amount of $53,628, of which approximately $20,000 was attributable to his wages. He added that, as of September 1992, he no longer possessed a contractor\u2019s license, a circumstance that compelled him to perform less lucrative work as a handyman. He estimated that his gross monthly wages as of August 1993 were approximately $1,500, from which, by virtue of his self-employment status, he was responsible for business expenses of approximately $500.\nUpon hearing father\u2019s testimony, the court ordered him to pay a total of $371 in monthly child support for both children. With regard to the 11-month period that extended from mid-September 1992 to August 1993, when father was in contact with mother and their children, the court found that father owed support arrearages in the amount of $7,700, against which the court applied an offset of $2,748, for money paid by father to Gila County and for funds intercepted from his income tax refund, leaving a balance of arrears in the amount of $4,952. The court ordered that these arrearages be paid down at the rate of $50 per month. Rejecting an argument made by the prosecutor that father owed $64,396 for welfare reimbursement and support arrearages dating back to 1985, the court found that no support arrearages were due from March 1985 to September 1992, because during that period mother actively concealed her whereabouts and those of her children. The court reasoned that if father did not know mother\u2019s address, he was prevented from sending her child support and could not effect personal service upon her\u2014a circumstance that prevented him from obtaining either a modification of the support order or sanctions against mother.\nOn behalf of mother and Gila County, Orange County appealed from the court\u2019s decision, contending that the defense of child concealment was neither established nor available. The Court of Appeal affirmed the judgment of the trial court, agreeing with the lower court that father had established mother\u2019s concealment and holding that such concealment estopped Gila County, as mother\u2019s assignee, from collecting child support arrearages and from seeking AFDC reimbursement. Thereafter, we granted the petition for review filed by the Attorney General on behalf of Orange County and mother.\nII.\nA.\nIn Damico, supra, 1 Cal.4th 673, we addressed the question whether a custodial parent\u2019s concealment of herself and her child until the child reached the age of majority gave rise to a defense to an action by the custodial parent for child support arrearages. The case involved a couple who were married and became parents in 1958 and who dissolved their marriage in 1960. The judgment of marital dissolution ordered the father to pay child support, which he did for a short period of time. The father then stopped paying under circumstances disputed by the parties. In 1979, after the child had become an adult, the mother sued the father for child support arrearages. A default judgment was entered against him in San Francisco Superior Court the following year, determining that the father owed over $12,000 in child support arrearages and more than $10,000 in interest. In 1991, the Marin County District Attorney, acting on the mother\u2019s behalf, filed a statement for registration of foreign support order, which the father moved to vacate. At a hearing to consider the question of arrearages, the father offered to prove that, during the period 1960-1979, the mother had concealed herself and the child from him. The trial court refused to consider the father\u2019s \u201cconcealment defense,\u201d declined to set an evidentiary hearing, and ordered him to pay the entire amount of arrearages plus interest. The Court of Appeal thereafter reversed the judgment of the trial court. (7 Cal.4th 673, 676-677.)\nIn affirming the judgment of the Court of Appeal in Damico, we held that a parent who has concealed a child until the minor reached adulthood may be estopped from seeking child support arrearages: \u201cThe custodial parent should not be allowed to make the payments impossible, then seek arrearages after the purpose of the judgment, payment of support for the benefit of the child, has been defeated. HD \u2022 \u2022 \u2022 [H We thus conclude that a custodial parent who actively conceals him- or herself and the child from the noncustodial parent until the child reaches the age of majority, despite reasonably diligent efforts by the noncustodial parent to locate them, is estopped from later collecting child support arrearages for the time of the concealment. . . . [U This case involves alleged concealment until the child reached the age of majority. Therefore, we cannot, and do not, express an opinion on the rule when the concealment ends while the child is still a minor and might yet benefit from payment of the arrearages. Because estoppel is an equitable defense, the equities might be different if the concealment were for a shorter time, especially if the innocent child particularly needed the arrearages. This case also does not involve public assistance payments or the assignment of child support rights to a county or other governmental entity, and we therefore do not decide any questions related to those circumstances. [Citations.]\u201d (Damico, supra, 7 Cal.4th at pp. 684-685, original italics.)\nB.\nAs noted above, the child in Damico already had reached the age of majority when the mother instituted her action to obtain child support arrearages. The concealment in the present case ended in September 1992, when the couple\u2019s older child, then age 12 years, contacted his father. That child is now 16 years of age, and his brother is 13 years of age. Accordingly, we turn to the first issue that we left unaddressed in Damico\u2014and that is presented here\u2014namely, whether the mother\u2019s concealment of herself and her children provides a basis for an estoppel defense to a claim for child support arrearages, when the concealment has ended before the children have reached the age of majority.\nFamily Code section 3556 prescribes: \u201cThe existence or enforcement of a duty of support owed by a noncustodial parent for the support of a minor child is not affected by a failure or refusal by the custodial parent to implement any rights as to custody or visitation granted by a court to the noncustodial parent.\u201d (See also Fam. Code, \u00a7 4845, subd. (b) [\u201cThe determination or enforcement of a duty of support owed to one obligee is unaffected by any interference by another obligee with rights of custody or visitation granted by a court.\u201d].)\nWe held in Moffat v. Moffat (1980) 27 Cal.3d 645 [165 Cal.Rptr. 877, 612 P.2d 967] that, notwithstanding the arguable unfairness from the noncustodial parent\u2019s perspective of requiring a noncustodial parent to continue making child support payments where the custodial parent has interfered with court-ordered custody or visitation rights, \u201cin such circumstances the child\u2019s need for sustenance must be the paramount consideration.\u201d (Id. at p. 651.) We therefore concluded that deprivation of the noncustodial parent\u2019s right to visit his or her child did not diminish that parent\u2019s obligation to provide child support. (Ibid.)\nIn Damico, supra, 7 Cal. 4th 673, we held that the rule announced in Moffat, supra, 27 Cal.3d 645 did not apply when the custodial parent concealed parent and child until the child reached the age of majority. Under the circumstances presented in Damico, the mother was \u201cseeking payment of the arrearages to herself, not to the child.\u201d (Damico, supra, 7 Cal.4th at p. 685, original italics.) Observing that \u201c[t]he harm mother did to the child by denying [his] father\u2019s companionship and financial support should not now entitle her to arrearages, many years later, that can no longer benefit the child [,]\u201d we concluded that the mother was estopped from seeking child support arrearages. (Ibid.)\nIn the present case, in contrast to the facts presented in Damico, the concealment terminated when the children still were minors and might benefit from father\u2019s payment of child support arrearages. This distinction is a significant one, because, in contrast to most adults, children (particularly those in their early years) in fairness cannot be expected to raise themselves and pursue an education without the financial support of responsible adults. As we observed in Moffat, supra, \u201cthe child\u2019s need for sustenance must be the paramount consideration.\u201d (27 Cal.3d 645, 651; see also In re Marriage of Lippel (1990) 51 Cal.3d 1160, 1172, fn. 4 [276 Cal.Rptr. 290, 801 P.2d 1041, 5 A.L.R.5th 1156] [\u201c\u2018The single most important consideration in an action for support is the need of the child.\u2019 \u201d]; Evans v. Evans (1960) 185 Cal.App.2d 566, 572 [8 Cal.Rptr. 412] [\u201cIn any proceedings involving custody and support it is axiomatic that the \u2018court should always adopt the course that is for the best interests of the child.\u2019 \u201d].) Accordingly, those considerations that we characterized as \u201cthe equities\u201d in Damico are distinguishable from those found in the present case. (7 Cal.4th at p. 685.)\nOur holding in Moffat, supra, 27 Cal.3d 645, that denial of rights to custody and visitation does not affect a parent\u2019s obligation to provide child support, is controlling in the present case. It is well settled that a child support obligation \u201c. . . runs to the child and not the parent. [Citation.]\u201d (In re Marriage of McCann (1994) 27 Cal.App.4th 102, 108 [32 Cal.Rptr.2d 639]; see also In re Marriage of Ayo (1987) 190 Cal.App.3d 442, 449 [235 Cal.Rptr. 458] [\u201cIt is clear that the law imposes upon parents the obligation of supporting their children and the children\u2019s right to such support cannot be limited or abrogated by their parents.\u201d]; Williams v. Williams (1970) 8 Cal.App.3d 636, 640 [87 Cal.Rptr. 754] [\u201cIn essence, the parent, to whom such support is paid, is but a mere conduit for the disbursement of that support.\u201d].) In Damico, we noted our agreement \u201cin the abstract\u201d with the principle \u201cthat the actions of one parent should not diminish the child\u2019s right to support.\u201d (7 Cal.4th at p. 685, original italics.) Reaffirming our adherence to this principle, we hold that a custodial parent\u2019s concealment of himself or herself and the child, which concealment ends when the child still is a minor, does not establish a defense to an action, brought on behalf of the child, for child support arrearages.\nThe Attorney General contends that if the children were being supported by public assistance payments for any substantial period of time, it is certain their needs were being met at only a minimal level. Certain educational expenses, cultural opportunities, and access to various goods and services undoubtedly were not available to the children and, because of the apparently lengthy period of dependence upon public assistance payments, there exists a likelihood that there has been an accumulation of unmet needs.\nIn response, father reiterates that, had he known where to send child support payments during the years 1985-1992, he could have provided funds for the myriad of activities that could be considered to fall within the normal range of benefits for middle-class children. Because, due to mother\u2019s concealment of herself and her children, father was unaware of the address at which they resided, he contends he should not now be required to pay child support arrearages for the period during which he did not know the whereabouts of his children.\nWe reject father\u2019s position. We are unpersuaded that requiring father to pay his child support arrearages would be unjust in the present case. As the noncustodial parent who has not fulfilled his child support obligations, father \u201chas had the use of the money in the past, but his child[ren]\u2019s needs are in the present and surely exceed the amount of the current order for support.\u201d (County of Orange v. Dabbs (1994) 29 Cal.App.4th 999, 1005 [35 Cal.Rptr.2d 79].)\nFather\u2019s contention that an order requiring him to reduce his substantial arrearages will prevent him from making current support payments fails to recognize the statutory scheme that establishes the priority of the noncustodial parent\u2019s current support obligations. Payments that exceed the court order for current support obligations are to be applied first to interest and then to any arrearages owed. (See Code Civ. Proc., \u00a7 695.221.)\nOn October 20, 1994 (after the trial court\u2019s judgment was affirmed by the Court of Appeal in the present case, but before mother filed her petition for review), President Clinton signed into law the Full Faith and Credit for Child Support Orders Act, 28 United States Code section 1738B (section 1738B or FFCCSOA),which requires that state courts give \u201cfull faith and credit\u201d to child support orders issued by sister states. FFCCSOA requires that \u201c[t]he appropriate authorities of each State . . . [H (1) shall enforce according to its terms a child support order made consistently with this section by a court of another State; and [^Q (2) shall not seek or make a modification of such an order except\u201d under certain limited circumstances that are not found in the present case. (\u00a7 1738B(a) & (e).) \u201cChild support\u201d is defined to encompass \u201ccontinuing support, or arrearages,\u201d and \u201ca child support order\u201d includes \u201ca judgment, decree, or order of a court requiring the payment of child support,\" whether it is \u201ca permanent or temporary order.\u201d (\u00a7 1738B(b); see generally, In re Marriage of Lurie (1995) 33 Cal.App.4th 658, 673-676 [39 Cal.Rptr.2d 835]; see also Day v. Child Support Enforcement Div. (1995) 272 Mont. 170 [900 P.2d 296, 300]; Bednarsh v. Bednarsh (Ch.Div. 1995) 282 N.J.Super. 482 [660 A.2d 575]; Isabel M. v. Thomas M. (1995) 164 Misc.2d 420 [624 N.Y.S.2d 356]; Baton v. Brill (1995) 104 Ohio App.3d 826 [663 N.E.2d 421, 424-425].)\nBecause neither party cited FFCCSOA in the initial briefing submitted to this court, we requested, and the parties provided, additional briefing regarding the potential applicability to the present case of this recently enacted legislation. Having considered the supplemental briefing, we conclude, for the reasons that follow, that it is unnecessary for us to reach the parties\u2019 contentions regarding the applicability of FFCCSOA.\nMother contends that FFCCSOA prohibits father from raising the defense that, because she allegedly concealed herself and their children from him, she is estopped from seeking child support arrearages. Because we conclude, as discussed above, that mother is not estopped from seeking payment of child support arrearages under the circumstances of the present case, we need not, and do not, decide whether FFCCSOA precludes father from raising this defense.\nFather contends that, pursuant to the choice of law provisions of FFCCSOA (\u00a7 17386(g)), the present case is to be decided pursuant to California law, and asserts that under California law mother\u2019s concealment of herself and their children constitutes a \u201ccomplete defense\u201d to the present action for child support arrearages. As discussed above, however, we have rejected father\u2019s premise that the defense of estoppel applies in the circumstances of the present case. Accordingly, we need not, and do not, reach father\u2019s contentions regarding the proper interpretation of\nUpon remand, the trial court is directed to order the payment of child support arrearages, crediting the child support payments made by father against the amount of arrearages owed.\nC.\nWe turn to the remaining issue that we explicitly left unaddressed in Damico and that is presented here, namely whether the county or other governmental entity, as assignee of the custodial parent\u2019s right to receive court-ordered child support arrearages, may be estopped from collecting such arrearages based upon the custodial parent\u2019s concealment of himself or herself and the child.\nAs noted, this URESA proceeding to collect child support arrearages was brought by Orange County on mother\u2019s behalf. URESA \u201cprovides for a reciprocal proceeding commenced in the \u2018initiating state\u2019 where the \u2018obligee\u2019\u2014usually the mother or child\u2014lives, and tried and enforced in the \u2018responding state\u2019 where the \u2018obligor\u2019\u2014usually the father\u2014lives or has property.\u201d (Moffat v. Moffat, supra, 27 Cal.3d 645, 650, fn. 3.) Pursuant to URESA, \u201cIf a state or a political subdivision furnishes support to an individual obligee, it has the same right to initiate an action ... as the individual obligee for the purpose of securing reimbursement for support furnished and of obtaining continuing support.\u201d (Fam. Code, \u00a7 4821.) \u201cAll duties of support, including the duty to pay arrearages, are enforceable by an action under this chapter. . . .\u201d (Fam. Code, \u00a7 4822.)\nThe trial court found that father owed only $7,700 in child support arrearages, representing the 11-month'period between the date he learned of mother\u2019s whereabouts in September 1992, and the date of the court hearing on the People\u2019s URESA petition in August 1993\u2014less payments made (and a tax refund intercept) in the amount of $2,748, for a remaining balance in the amount of $4,952. The trial court found that father was not obligated to pay any arrearages that accrued prior to his discovery of mother\u2019s location in September 1992, because of mother\u2019s concealment of herself and her children.\nThe Attorney General contends Gila County, Arizona, is owed $35,096 in AFDC reimbursement for public assistance paid to mother, in addition to $29,300 in child support arrearages that father owed for the period between the couple\u2019s marital dissolution in 1985 and the commencement of AFDC payments to mother\u2014the latter sum to be disbursed to mother, for the benefit of her children. In response, father contends that whatever claim the Attorney General has to reimbursement or arrearages for child support payments owed up to September 1992 is invalid because mother, as the \u201cconcealing\u201d assignor, by reason of that concealment had waived her right to receive the payments owed by father and therefore lacked an enforceable right to assign them to the \u201cinnocent\u201d assignee (Gila County, Arizona).\nWe reject father\u2019s position. A county\u2019s right to reimbursement for public assistance it has paid is well established, and, in fact, predates the 1975 enactment of federal and state regulations that placed the responsibility for enforcement of family support obligations upon the county\u2019s district attorney. Family Code section 4002 (which, effective January 1, 1994, replaced, without substantial change, former Civil Code section 248, enacted in 1955) provides: \u201c(a) The county may proceed on behalf of a child to enforce the child\u2019s right of support against a parent. [<JD (b) If the county furnishes support to a child, the county has the same right as the child to secure reimbursement and obtain continuing support. The right of the county to reimbursement is subject to any limitation otherwise imposed by the law of this state.\u201d (Italics added; see also Welf. & Inst. Code, \u00a7\u00a7 11350, 11477, 11487; City and County of San Francisco v. Thompson (1985) 172 Cal.App.3d 652, 657 [218 Cal.Rptr. 445] [observing that California\u2019s \u201cresponsible relative statutes,\u201d which include Welfare and Institutions Code section 11350 and require responsible relatives to reimburse the state for support payments, constitute \u201cmodem descendants of the 17th century Elizabeth Poor Law which imposed support obligations for the poor and needy upon those of their relatives able to pay\u201d]; County of Santa Clara v. Support, Inc. (1979) 89 Cal.App.3d 687, 696 [152 CaLRptr. 754] [explaining that the purpose of Welfare and Institutions Code section 11477 is \u201cto protect the local, state and federal share of aid granted to recipients\u201d]; County of Santa Barbara v. Flanders (1976) 63 Cal.App.3d 486, 492 [133 CaLRptr. 798] [in order to recover delinquent support, or reimbursement of aid furnished, the county may sue the obligor either on behalf of the obligee, or in its own name].)\nTwo decisions rendered by the Courts of Appeal have held that the statutory right of the county, as assignee, to reimbursement for AFDC benefits is not affected by the actions of the custodial parent.\nIn In re Marriage of Shore, supra, 71 Cal.App.3d 290, the custodial parent received AFDC payments for a period of several years. The county undertook efforts against the noncustodial parent to secure reimbursement for the public assistance it had paid, but was only partly successful. At the time the AFDC payments to the custodial parent ceased, the noncustodial parent owed arrearages. After the custodial parent subsequently assigned to a private collection agency her right to past child and spousal support, the agency obtained a writ of execution on certain property that belonged to the noncustodial parent. When the noncustodial parent sought to quash the writ, the county joined as amicus curiae, contending that the support arrearages were payable only to it, because these amounts had accrued while the custodial parent was receiving AFDC benefits. Observing that equitable assignment \u201cis a creature of equity and applies to all cases where one party involuntarily pays a debt for which another is primarily liable and which in equity and good conscience should have been paid by the latter\u201d (id. at p. 297), the court agreed with the county\u2019s contention and held that, by paying AFDC benefits to the custodial parent, the county obtained an irrevocable vested right to the collection of all support payments that had accrued while the custodial parent was receiving AFDC. (Id. at pp. 294-295.) The court added: \u201cIt is, of course, well recognized that once a valid assignment has been made, the assignor cannot cancel or modify the completed assignment by unilateral action without the assent of the assignee, nor may he defeat or impair the rights of the assignee in any other way [citations].\u201d (Id. at p. 296.)\nIn In re Marriage of Lugo (1985) 170 Cal.App.3d 427 [217 Cal.Rptr. 74], the noncustodial parent contended that the county\u2019s failure to move to set aside an invalid order that had excused him from making support payments estopped the county from enforcement of his support obligation five years later. In rejecting this contention, on the ground that the elements of equitable estoppel were not shown on the record, the court in Lugo held: \u201c \u2018[E]stoppel requires some affirmative representation or acts by the public agency or its representatives inducing reliance by the claimant.\u2019 [Citations.] Our independent search of the record discloses no such affirmative act or representation on the part of the [cjounty .... [^0 But quite apart from the foregoing consideration, we are persuaded that neither the doctrine of equitable estoppel nor that of laches has any application to this case. It is well established that an estoppel will not be raised against a county when to do so would nullify \u2018 \u201ca strong rule of policy, adopted for the benefit of the public, . . .\u201d \u2019 [Citations.] [<]0 Where the mother is receiving AFDC benefits, \u2018the enforcement of child support rights involves not only a matter of private or local concern, but poses an important question for the federal and state governments as well.\u2019 [Citation.] . . . There is thus a strong and manifest policy, obviously adopted for the benefit of the public, to the effect that a county which provides public assistance to a mother and children shall have the right to reimbursement from the primary obligor, the father.\u201d (Id. at pp. 435-436; see also In re Marriage of Mena, supra, 212 Cal.App.3d 12, 20-21 [following Lugo].)\nShore, supra, 71 Cal.App.3d 290, and Lugo, supra, 170 Cal.App.3d 427, thus refute the contention, made by father in the present case, that improper conduct by the custodial parent operates to prevent the county, as provider of public assistance payments, from obtaining reimbursement for those payments made. Shore instead teaches that after a custodial parent has executed an assignment of rights in order to obtain AFDC payments, that parent\u2019s subsequent conduct (in purporting to assign rights to another party) may not be used to deny the county the right to obtain reimbursement of AFDC payments from the noncustodial parent. Lugo is supportive of the Attorney General\u2019s contention that the county that furnishes AFDC benefits has a statutory right to obtain reimbursement from the primary obligor for benefits already provided, as well as for ongoing support. Lugo also follows the well-established rule that, unless a county has done an affirmative act or made an affirmative representation that induces reliance, no estoppel will be found. (See also Lentz v. McMahon (1989) 49 Cal.3d 393, 398-402 [261 Cal.Rptr. 310, 111 P.2d 83]; City of Long Beach v. Mansell (1970) 3 Cal.3d 462, 488-489 [91 Cal.Rptr. 23, 476 P.2d 423]; Tammen v. County of San Diego (1967) 66 Cal.2d 468, 480-481 [58 Cal.Rptr. 249, 426 P.2d 753] [same].) In the present case, nothing contained in the record indicates the presence of any affirmative act or representation by Gila County, Arizona, that might have induced reliance by father and therefore excused him from his obligation to reimburse that county for child support payments made to mother.\nIn dicta, two other Courts of Appeal similarly have rejected contentions made by noncustodial parents that counties were estopped from collecting child support arrearages. In In re Marriage of Kelley, supra, 186 Cal.App.3d 613, 620-621, the appellate court rejected the noncustodial parent\u2019s contention that the custodial parent\u2019s assignment of arrearages to the county merely transferred the latter\u2019s interest subject to the same defenses that the noncustodial parent, as obligor, had against the custodial parent, as assignor. The court observed that \u201cestoppel will not be applied to a public entity if to do so would effectively nullify a strong rule of policy adopted for the public benefit,\u201d i.e., the protection of the public fisc. (Id. at p. 620.) Similarly, in State of Washington ex rel. Burton v. Leyser (1987) 196 Cal.App.3d 451, 457 [241 Cal.Rptr. 812], another Court of Appeal rejected the custodial parent\u2019s contention that she was entitled to recover child support arrearages that had accrued during the period of concealment. The court opined that \u201c. . . different considerations would be present if a public agency had provided support for the benefit of the children and was seeking reimbursement. A public agency cannot be estopped because of the conduct of the parents.\u201d (Ibid.)\nIn the present case, the Court of Appeal declined to follow the foregoing judicial authority and instead relied upon In re Marriage of Smith, supra, 209 Cal.App.3d 196. In Smith, the custodial parent concealed the children for more than three years, then began to receive public assistance payments for support of her children, and assigned to the paying county her rights to accrued and court-ordered child support payments from her husband. The question presented was whether the noncustodial parent could assert against the county the defense that the custodial parent\u2019s concealment estopped her from collecting child support from the noncustodial parent prior to the assignment. In answering this question affirmatively, the court in Smith declined to follow the judicial authority cited above, instead holding: \u201c \u2018. . . in determining child support rights, including those relating to the assignment of such rights, we are governed not only by the rules of common law, but also by specific statutes enacted by the federal and state legislative bodies.\u2019 [Citation.] The county has been assigned rights originally held by a private person, and by virtue of that assignment succeeded to those rights subject to any defenses then available against the assignor. (Civ. Code, \u00a7 248 [\u2018The right of the county to reimbursement shall be subject to any limitation otherwise imposed by the law of this state.\u2019]; County of Santa Barbara v. David R. (1988) 200 Cal.App.3d 98, 102 [245 Cal.Rptr. 836] [\u2018Under . . . section 248, the county steps into the shoes of the obligee . . . .\u2019].) \u2018As a general rule, the assignee of a chose in action stands in the shoes of his assignor, taking his rights and remedies subject to any right to offset or other defenses existing against the assignor prior to actual notice of the assignment.\u2019 (Saloman v. Bolt (1977) 74 Cal.App.3d 907, 919 [141 Cal.Rptr. 841].) \u2018 \u201cIt would be most unfair that a third person, merely by reason of his interposition, whether he was a sovereign or not, should be able to change the rights inter sese between the obligor of the chose in action and his obligee, who is the objective of the levy or attachment.\u201d \u2019 [Citations.] In short, assignment of a sow\u2019s ear to the county cannot transform it into a silk purse.\u201d (209 Cal.App.3d at pp. 203-204, original italics.)\nThe Court of Appeal in the present case also challenged the assumption that reimbursement of a government entity for payment of an obligation for which it is not primarily liable is the only relevant public policy consideration. The court observed that other considerations also merit attention, among them California\u2019s declared public policy \u201cto assure minor children frequent and continuing contact with both parents after the parents have separated or dissolved their marriage, and to encourage parents to share the rights and responsibilities of child rearing . . . .\u201d (Fam. Code, \u00a7 3020.) The court noted that a state plan for AFDC must meet minimum mandatory requirements. (42 U.S.C. \u00a7 602.) Accompanying federal regulations mandate that the state plan provide, as a condition of eligibility for assistance, that each applicant or recipient of AFDC be required to cooperate with the state in identifying and locating the parent of a child for whom aid is claimed and in obtaining support payments from him or her. (45 C.F.R. \u00a7 232.12 (1996).) Failure by the custodial parent to cooperate in locating the parent of a child for whom aid is claimed may result in the denial of financial assistance. The relevant statutory schemes in California and Arizona each include this federal mandate to cooperate. (See Welf. & Inst. Code, \u00a7 11477; Ariz. Rev. Stat. Ann. \u00a7 46-292(B) (1996).)\nThe Court of Appeal further reasoned that the State of Arizona provided public assistance to mother for several years. In that court\u2019s view, such funds were paid because Arizona either relied upon mother\u2019s \u201cfalse\u201d assertions that she did not know father\u2019s whereabouts, or because the state failed to search for him, and public policy was not served under either rationale. According to the Court of Appeal, had Arizona followed federal mandates more closely, and made \u201ca few simple efforts,\u201d father would have been located and would have made child support payments sooner, thereby lessening the taxpayers\u2019 advances and facilitating father\u2019s visitation with his children. If mother refused to cooperate in the effort to locate father, the state could have refused payment, again lessening the money that would be advanced by the state. Thus, in that court\u2019s view, Arizona\u2019s inactions caused the continued advancement of public funds for which it now seeks reimbursement.\nThe Court of Appeal\u2019s analysis fails to withstand scrutiny. We have concluded that where a custodial parent\u2019s concealment of himself or herself and the child terminates when the child still is a minor, such concealment does not operate to excuse the noncustodial parent from the obligation to pay child support arrearages that accrued during the period of concealment. It follows that the noncustodial parent is without an estoppel defense applicable against the custodial parent. Accordingly, even if, as the Court of Appeal held, Gila County, Arizona, as assignee, were subject to the same defenses as the mother, it follows from our earlier conclusion that in this case the father lacks an estoppel defense against the county\u2019s claim.\nFurthermore, although the Court of Appeal relied in part upon the obligation of Gila County, under federal regulations, to obtain mother\u2019s cooperation in locating father as a condition of the payment of public assistance, the Court of Appeal cited no authority establishing that father may be released from his obligation to reimburse the county for public assistance payments made to his children on his behalf, based upon mother\u2019s failure to cooperate or upon the county\u2019s failure to act with diligence in attempting to locate him. The appellate court\u2019s analysis also is deficient in failing to consider the statutory presumption that the State of Arizona properly performed its official duty in acting upon mother\u2019s welfare application and in seeking to locate father. (Evid. Code, \u00a7 664.) Further, the Court of Appeal\u2019s suggestion that Arizona\u2019s inaction in failing to locate father contributed significantly to the amount of AFDC paid, and to the accrued child support arrearages, was based upon speculation, because the record on appeal does not reveal what efforts, if any, Arizona made to locate father. In the absence of any evidence contained in the record on appeal suggesting Arizona was derelict in its duty, we decline to hold that the presumption of official duty regularly performed was rebutted.\nNor are we persuaded by the Court of Appeal\u2019s speculative assertion (echoed by father in his briefing here) that had Arizona been more diligent in its efforts to locate father, he would have commenced paying child support sooner, thereby decreasing the amount of taxpayer dollars advanced. Such reasoning overlooks the circumstance that father\u2019s support obligations to his children existed irrespective of the success or failure of any governmental entity\u2019s efforts to inform him that his former spouse was receiving AFDC benefits. (See Fam. Code, \u00a7\u00a7 3556, 3900, 4053; County of Orange v. Dabbs, supra, 29 Cal.App.4th 999, 1005.) As aptly observed by one appellate court: \u201cBy reason of his having fathered the two children, [the noncustodial parent] knew or should have known that someone or some entity was supporting his children and that a claim for recoupment could be made. A parent should not have to be advised of a moral and legal duty of support by any branch of government. . . . The natural affinity between parent and child should result in a parent\u2019s willingness to reimburse third persons or governmental entities who have supported his or her child in time of need. [Citation.]\u201d (In re Marriage of Hyon & Kirschner (1991) 231 Cal.App.3d 449, 455 [282 Cal.Rptr. 408].)\nA noncustodial parent who is unable to locate the custodial parent and the couple\u2019s child (or children) is not without recourse. As we recognized in Damico, supra, the noncustodial parent in such difficult circumstances \u201cmay, for example, make use of the services of the district attorney and the California Parent Locator Service in an attempt to locate the missing parent. (See Welf. & Inst. Code, \u00a7 11478.5; [State of Washington ex rel. Burton v.] Leyser, supra, 196 Cal.App.3d at p. 459.)\u201d (7 Cal.4th at p. 684; see also Damico, supra, 7 Cal.4th 691-692, 699 (dis. opn. of Baxter, J.), citing State ex rel. Arvayo v. Guererro (1974) 21 Ariz.App. 173 [517 P.2d 526] [under Arizona law (as in California), the duty of support is not affected by interference with custody and visitation rights].) Child support payments may be made to the district attorney in the county that rendered the support order, or may be placed in a trust account for the children. (See, e.g., Welf. & Inst. Code, \u00a7 11476 [prescribing that the district attorney shall enforce support obligations of the noncustodial parent]; see also Welf. & Inst. Code, \u00a7 11475.3, eff. January 1, 1994 [\u201cA district attorney who is collecting child support payments on behalf of a child and who is unable to deliver the payments to the obligee because the district attorney is unable to locate the obligee shall make all reasonable efforts to locate the obligee for a period of six months. If the district attorney is unable to locate the obligee within the six-month period, he or she shall return the undeliverable payments to the obligor, with written notice advising the obligor that (a) the return of the funds does not relieve the obligor of the support order, and (b) the obligor should consider placing the funds aside for purposes of child support in case the obligee appears and seeks collection of the undistributed amounts. . . .\u201d].) In the present case, father did not utilize such alternatives. Although father did not know mother\u2019s location, he periodically was in telephonic contact with her and presumably could have made arrangements with mother to deposit child support payments into a trust account accessible to her or to intermediaries, such as mother\u2019s parents, with whom father also kept in contact. Father\u2019s failure to regularly make any of the court-ordered $700 monthly support payments after he learned in 1992 of mother\u2019s address further weakens the Court of Appeal\u2019s view that public assistance payments could have been avoided, had father only known of the assignment.\nThe Court of Appeal\u2019s analysis also is flawed by its scant deference to the important public policy favoring protection of the public fisc. That policy clearly is reflected in the applicable California statutes (see, e.g., Fam. Code, \u00a7\u00a74002, 4821; Welf. & Inst. Code, \u00a7 11350 ) and in the language of the federal statute that requires AFDC grants to a state to be conditioned upon the state\u2019s obtaining from the welfare applicant or recipient an assignment of any rights to support. (42 U.S.C. \u00a7 602(a)(26)(A).) When a public agency is asked to provide financial assistance by a custodial parent who is not receiving court-ordered child support from the noncustodial parent, public policy strongly favors that agency\u2019s entitlement to seek reimbursement for funds released to the family. (Crider v. Superior Court, supra, 15 Cal.App.4th 227, 231-232 [\u201cfunds reimbursed under [Welfare and Institutions Code] section 11350 are not used to support the noncustodial parent\u2019s children, but rather to alleviate the burden on taxpayers and ensure that, as the numbers of needy children rise, benefits to them will not be reduced\u201d]; City and County of San Francisco v. Thompson, supra, 172 Cal.App.3d 652, 657-659 [same]; In re Marriage of Lugo, supra, 170 Cal.App.3d 427, 436 [discussing the \u201cstrong and manifest policy\u201d favoring reimbursement to the county by the primary obligor].) Such reimbursement helps ensure that public funds will be available for distribution to other families with similar needs. Thus, although father\u2019s contention that an order for welfare reimbursement \u201cis no benefit to the Comer children\" may be accurate in a technical sense, we decline to view the issue so narrowly, because reimbursement is intended to assist other families in need, just as prior orders in other cases undoubtedly helped ensure that Gila County had sufficient funds to provide public assistance to father\u2019s children. Were we to adopt the Court of Appeal\u2019s analysis and hold that the actions of either or both parents could defeat the right of the public agency to recover public funds provided to the custodial parent for the support of the children, the foregoing policy would be frustrated.\nThe Court of Appeal\u2019s reasoning that an estoppel against the county promotes family unification, or at least visitation and payment of child support, and therefore is consistent with the public policy that favors assuring minor children \u201cfrequent and continuing contact with both parents\u201d following the dissolution of the parents\u2019 marriage (Fam. Code, \u00a7 3020; see also Fam. Code, \u00a7 3900) is, at best, attenuated. Indeed, if the county were estopped from collecting child support arrearages in such circumstances, family unification readily could be frustrated and welfare fraud encouraged, because estranged parents would have a powerful financial incentive to remain apart and in hiding from each other in a deceitful pas de deux performed for the purpose of duping the public agencies charged with distributing AFDC payments and collecting reimbursements. Because the noncustodial parent could be relieved of some or all of a sizable debt to the county if the custodial parent fails to rebut the concealment defense, the approach favored by the Court of Appeal either would foster unnecessary litigation regarding acts of concealment, or encourage collusion between parents designed to deprive the county of the reimbursement to which it is entitled. Under either scenario, the noncustodial parent may be strongly motivated to \u201cpay off\u2019 the custodial parent with a portion of the conserved funds. The financial position of both parents would be improved in that event at the expense of the taxpayers.\nFather contends that, because mother\u2019s assignment of child support rights to Gila County, Arizona addressed his support obligation, he was an \u201cindispensable party\u201d (see Code Civ. Proc., \u00a7 389, subd. (a)(2)(i)) entitled to receive notice of the assignment. Father further contends that the failure of mother or Gila County to provide such notice was prejudicial and denied him due process of law.\nThese contentions are without merit. Pursuant to the full faith and credit clause (U.S. Const., art. IV, \u00a7 1), \u201c. . . California courts must recognize and enforce foreign alimony and support decrees . . . (Worthley v. Worthley (1955) 44 Cal.2d 465, 472 [283 P.2d 19]; see also Welf. & Inst. Code, \u00a7 11477, subd. (a) [\u201cReceipt of public assistance under this chapter shall operate as an assignment by operation of law.\u201d].) Father\u2019s duty to provide reimbursement is based upon his statutory duty to support, which is independent of his court-ordered support obligation. (See Fam. Code, \u00a7 3900; Crider v. Superior Court, supra, 15 Cal.App.4th 227, 231-232; In re Marriage of Hyon & Kirschner, supra, 231 Cal.App.3d 449, 455; County of El Dorado v. Spence (1986) 182 Cal.App.3d 698, 705 [227 Cal.Rptr. 365]; County of Ventura v. George (1983) 149 Cal.App.3d 1012 [197 Cal.Rptr. 245].) Thus, mother\u2019s execution of the assignment in favor of Gila County, which merely changed the identity of father\u2019s obligee, did not relieve father of his statutory responsibilities to provide financial support to his children and to reimburse the government agency that had provided such assistance on his behalf. The circumstance that AFDC frequently is requested and provided precisely because the noncustodial parent cannot be located, leads us to conclude that a notice requirement for a support assignment is unrealistic; moreover, if absence of notice could be relied upon as a basis for denying aid to a child or for relieving a noncustodial parent of reimbursement obligations designed to ensure the availability of public assistance funds generally, such a requirement clearly would be inconsistent with the strong public policy that supports a court\u2019s consideration of the child\u2019s best interest.\nWe decline to interpret the governing statutes in a manner that at once may invite noncustodial parents to ignore their legal and financial obligations to their children while encouraging custodial parents to deceive government agencies in order to obtain public assistance. We therefore conclude that when the custodial parent\u2019s concealment of the whereabouts of both the parent and the child is asserted by the noncustodial parent as a justification for ignoring the latter\u2019s obligation to pay child support arrearages to the custodial parent, the noncustodial parent may not assert such a defense against a county or other governmental agency that has been assigned the right to receive support arrearages for AFDC reimbursement or other public assistance payments. To the extent that In re Marriage of Smith, supra, 209 Cal.App.3d 196, and the other intermediate appellate court decisions cited in footnote 4, ante, conflict with our analysis, that authority is disapproved.\nAs we recognized in Moffat v. Moffat, supra, 27 Cal.3d 645, 651, one readily may sympathize with the plight of a noncustodial parent who is deprived of the right to visitation with his or her child under circumstances \u2014such as those presented here, involving concealment that ended while the children still were minors\u2014that do not subject the custodial parent to the defense of estoppel to a claim for child support arrearages. The noncustodial parent in that situation certainly is deprived of the opportunity to maintain a meaningful relationship with the child. But, as noted above, the noncustodial parent\u2019s appropriate recourse lies with the remedies provided by the legal system\u2014and not in extra-legal \u201cself-help\u201d alternatives or, as was the case here, in having the children bear the burden of that parent\u2019s failure to fulfill court-ordered child support responsibilities.\nWe conclude, therefore, that the Court of Appeal erred in holding that mother\u2019s concealment of herself and her children, terminating before either child reached the age of majority, eliminated the children\u2019s right to receive child support arrearages and estopped assignee Gila County from seeking AFDC reimbursement. The analysis engaged in by the intermediate appellate court accorded inadequate consideration to the legal rights and best interests of the children.\nIII.\nUpon remand, the trial court is directed to order the payment of child support arrearages in a manner that is supported by the evidence presented, crediting child support payments made by the father against the amount of arrearages owed, and is further directed to establish a repayment plan that encompasses Gila County\u2019s right to reimbursement for the public assistance payments it has made.\nAccordingly, the judgment of the Court of Appeal is reversed with directions to remand the matter to the superior court for further proceedings consistent with the conclusions reached in this opinion.\nKennard, J., Werdegar, J., and Chin, J., concurred.\nMOSK, J.\nI concur in the judgment.\nI write separately to express my view that there is no inconsistency between the result here and that in In re Marriage of Damico (1994) 7 Cal.4th 673 [29 Cal.Rptr.2d 787, 872 P.2d 787] (hereafter Damico).\nHere, as in Damico, the following scenario presents itself: A court orders the noncustodial parent to pay money to the custodial parent periodically for the support of their child. In so doing, it effectively creates a kind of \u201ctrust\u201d out of the noncustodial parent\u2019s monetary obligation, appoints the custodial parent as a kind of \u201ctrustee,\u201d and names the child as a kind of \u201cbeneficiary.\u201d Subsequently, the custodial parent prevents payment, or refuses receipt, of the child support. Later still, returning to court, she demands arrearages. The noncustodial parent attempts to raise the defense of estoppel.\nUnder the law of California, when the child has not attained majority, the defense of estoppel is not available to the noncustodial parent against the custodial parent\u2019s demand for arrearages. As \u201ctrustee,\u201d the custodial parent may not lawfully prevent payment or refuse receipt of child support from the noncustodial parent against the interests of the child as \u201cbeneficiary.\u201d To allow the noncustodial parent to assert estoppel would unduly complicate matters. For he would nonetheless remain liable to the child himself.\nBy contrast, when the child has attained majority, the defense of estoppel is available. In that case, the \u201ctrust\u201d may be deemed terminated by operation of law because its purpose\u2014child support\u2014has ceased to exist.\nIn Damico, inasmuch as the child to be supported had attained majority, we held that the noncustodial parent could indeed raise a defense of estoppel.\nHere, inasmuch as the children to be supported had not, we hold to the contrary.\nBAXTER, J.\nI concur in the judgment. I do not join in the reasoning of the\nmajority who reach their result by distinguishing this case from In re Marriage of Damico (1994) 7 Cal.4th 673 [29 Cal.Rptr.2d 787, 872 P.2d 787] (Damico).\nI concur in the judgment because it correctly holds that the child support order that is the focus of this case must be enforced. I continue to believe, however, that the concealment defense should never be recognized in an action brought under the Uniform Reciprocal Enforcement of Support Act (URESA) regardless of whether the custodial parent received public assistance for which a public agency seeks reimbursement. Damico should be overruled. Damico was wrong at the time it was decided and the amorphous \u201cactive concealment\u201d defense it created has since been superseded by federal legislation which mandates that a sister-state child support order be given full faith and credit and enforced according to its terms. Under the supremacy clause, that federal law is controlling.\nThe majority hold that a URESA action to compel a noncustodial parent to comply with a child support order by paying current support and arrearages may proceed notwithstanding the noncustodial parent\u2019s claim that the custodial parent concealed the child if the concealment ends while the child is still a minor. I concur in this holding because the court reaches the result here that it should have reached in Damico regardless of whether there was concealment.\nThe result in this case is proper because it carries out this state\u2019s constitutional and statutory obligations governing the enforcement of judgments. Those obligations may not be avoided on the ground that enforcement of the Arizona judgment would be inconsistent with the policy of this state. (Williams v. North Carolina (1942) 317 U.S. 287, 293 [87 L.Ed. 279, 283, 63 S.Ct. 207, 143 A.L.R. 1273]; In re Marriage of Moore & Ferrie (1993) 14 Cal.App.4th 1472, 1479 [18 Cal.Rptr.2d 543]; see Hogoboom & King, Cal. Practice Guide: Family Law 3 (The Rutter Group 1995) ^[ 18:901, p. 18-144.)\nEqually important, the concealment defense to which the majority give continued life, however short that life now may be, is itself contrary to the public policy of this state which seeks to ensure that minor children will have \u201cfrequent and continuing contact with both parents.\u201d (Fam. Code, \u00a7 3020.) Instead of encouraging noncustodial parents to act at the earliest possible time to assert their custody and visitation rights, and thereby to maintain parental ties with their children, the concealment defense rewards the parent who acquiesces in a custodial parent\u2019s violation of court ordered visitation and custody and abandons both the parental role and the obligation of support.\nThe majority attempt to explain the failure to reconsider Damico on the basis of the parties\u2019 failure to seek such reconsideration. There are cases in which such an explanation is understandable. This is not such a case, as the majority\u2019s attempt to reconcile the result it proposes with Damico demonstrates. By permitting an action for arrearages whenever the custodial parent\u2019s concealment of the child terminates while the child is still a minor, the majority permits recovery in circumstances barred by Damico. In so doing the majority explain that a Court of Appeal which faithfully followed the holding and logic of Damico somehow went astray.\nAs the majority acknowledge, Damico justified its holding, barring collection of arrearages, on the ground that, when concealment continues until a child has reached majority the purpose of support payments for the benefit of the child has been defeated. The majority do not acknowledge that under this opinion there is no bar to collection of arrearages after a child reaches majority other than the 10-year statute of limitations, which permits suits long after the child reaches majority. Even suits filed before a child reaches majority need not result in payment of arrearages until many years after the child reaches majority. There is no more assurance that the suits the court authorizes today will result in payment of arrearages that will benefit the child rather than the parent, than there was in Damico. Indeed, since a substantial portion, and possibly all, of the recovery in this case is owed to the State of Arizona, that portion cannot benefit the child. In many cases brought by public agencies seeking reimbursement of public assistance, none of the recovery will benefit the child. And, of course, Damico penalizes the custodial parent who incurred indebtedness while the child was a minor to provide the benefits the child support payments would have provided.\nMoreover, the discussion by the majority of the right of a public agency to seek reimbursement is dicta. No public agency is a party to this proceeding in which the action is brought by and on behalf of the custodial parent and the only relief sought is the payment of arrearages owed to her under an Arizona judgment. Ignoring the procedural posture of the case the majority order payment to Gila County, which, even though it may have been the conduit for payment of public assistance to the custodial parent, has no rights under the assignment of rights executed by the parent.\nIn short, the effort to avoid overruling bad law creates more bad law, all because the parties did not seek reconsideration of Damico, and despite the majority\u2019s awareness of the substantive and procedural barriers that make the holding untenable.\nDamico itself can be explained only as a judicial effort to punish custodial parents who deny noncustodial parents access to their children. I find a custodial parent\u2019s deliberate concealment of a child for the purpose of frustrating the visitation and custody rights of the noncustodial parent as abhorrent as did the Damico majority. I part company with the majority here when it implicitly reaffirms the Damico view that the court may express this opinion by refusing to enforce a child support judgment of a sister state against the noncustodial parent.\nMoreover, the implicit reaffirmation of Damico proceeds notwithstanding the intervening enactment of the Full Faith and Credit for Child Support Orders Act, 28 United States Code section 1738B (section 1738B or FFCCSOA). Leaving the impact of that statute, which offers a potential basis for abandoning Damico gracefully, for decision in a future case, the majority postpones the inevitable while creating continued uncertainty and turmoil in lower courts that are called upon to enforce payment of child support arrearages under URESA. (Fam. Code, \u00a7 4800 et seq.)\nAs I indicated in my dissenting opinion in Damico, I would not recognize any estoppel to enforce payment of arrearages or current support owed under a court order or judgment on the basis of concealment. Doing so is contrary to the legislative intent underlying California\u2019s adoption of URESA and to that of Congress when, in conjunction with the introduction and passage of FFCCSOA, it addressed the problems custodial parents and states which must assist them in enforcing support orders face if the noncustodial parent moves to a different state.\nIn 1993, the chairman of the House Judiciary Committee termed the record of interstate child support enforcement \u201ctragic.\u201d Only $1 out of every $10 owed to custodial parents was being collected. (15 Nat\u2019l L.J. (Aug. 16, 1993) p. 17, col. 3.) Congress responded to what was then perceived as a national crisis in child support collection, which left millions of single parent households in poverty, and to the inability or unwillingness of state agencies to enforce support obligations with proposals which, if adopted, would \u201cfederalize\u201d child support enforcement. Congress\u2019s initial move toward increased federal involvement was the introduction of FFCCSOA in 1993. (16 Nat\u2019l L.J. (Sept. 13, 1993) p. 1, col. 1.) The purpose of FFCCSOA was to create uniformity among states in enforcing child support orders (Isabel M. v. Thomas M. (1995) 164 Misc.2d 420 [624 N.Y.S.2d 356, 358], and to put an end to a situation which \u201cencourage[d] non-custodial parents to relocate outside the States where their children and custodial parents reside in order to avoid the jurisdiction of such State.\" (Sen.Rep. No. 361, 103d Cong., 2d Sess. (1994), reprinted in 1994 U.S. Code Cong. & Admin. News, p. 3262.)\nThe congressional findings that were made part of section 1738B recite that FFCCSOA was deemed necessary because attempts to enforce child support orders in multiple jurisdictions with varying law allowed parents to avoid payment of support for extensive time periods, led to excessive relitigation of cases, conflicting orders, confusion, waste of judicial resources, and diminished public confidence in the rule of law. (Sen.Rep. No. 361, 103d Cong., 2d Sess., supra, 1994 U.S. Code Cong. Admin. News, supra, p. 3262; see Paton v. Brill (1995) 104 Ohio App.3d 826 [663 N.E.2d 421, 424].)\nIn stark contrast to these federal efforts, the response of this court to the crisis in enforcement of child support obligations was Damico. Damico not only encourages noncustodial parents to abandon their children rather than take even minimal efforts to enforce their visitation and custody rights through the court or local district attorney, but invites them to relocate to California where any attempt to collect court ordered support may be opposed with a claim that the custodial parent \u201cactively concealed\u201d the child or children. Damico is part of the problem Congress sought to resolve in FFCCSOA.\nDamico also ignored the purpose of URESA and effectively dismantled the California version of the interstate enforcement mechanism by creating that ill-defined \u201cactive concealment\u201d defense to interstate child support collection actions. Damico rewarded scofflaws with a unique \u201cequitable estoppel\u201d defense to a URESA collection action and imposed burdens far beyond those contemplated by URESA on already overburdened California district attorneys. In the wake of Damico, a URESA collection action is no longer an efficient, streamlined procedure by which the amount of child support arrearages and current support obligations is determined and enforced. After Damico, a URESA action is one in which the district attorney representing the state in which a child resides must overcome a noncustodial parent\u2019s claim that the custodial parent \u201cactively concealed\" the whereabouts of the child for whom support is owed. Before Damico, establishing the existence of the support order and the amount owed and obtaining a judgment for arrearages of child support was a routine matter. Today, trying a full blown lawsuit over concealment is quite another matter. Moreover, by refusing to fully enforce a sister-state support order in a URESA action, the court does indirectly what it could not do directly\u2014it conditions the obligation to pay support on compliance with a visitation order. (See Towne v. Buckingham (Fla.Dist.Ct.App. 1993) 624 So.2d 858.)\nThe result ignores the best interests of the children by encouraging noncustodial parents to violate support orders and removing any incentive these parents might have to maintain a parental relationship with their children. Even minimal attempts by noncustodial parents to locate their children and exercise their visitation rights, made without recourse to available judicial remedies or administrative assistance, are rewarded by Damico, which relieves these parents of their support obligations. This may occur notwithstanding the policies underlying URESA and FFCCSOA. Each of those statutes reflects a legislative conclusion that the interests of the children of separated or divorced parents are best served if the parents reconcile differences over visitation and custody at the earliest possible time and that they do so through the judicial system. By expressly divorcing custody and visitation disputes from support obligations and restricting retroactive modification of unpaid support in interstate actions to enforce child support orders, Congress and the California Legislature have acted to implement their conclusion that the best interests of the children demand that a parent who believes that the custodial parent is unduly restricting access to the children seek judicial intervention at the earliest possible time in order to reinforce and maintain the parental ties. Damico gave no consideration to the best interests of the children, and today the majority leave on the law books a decision which holds, in effect, \u201csee your children and pay child support, ignore them and save money.\u201d\nNow, given the opportunity to correct its misguided attempt to do \u201cequity\u201d in Damico, the majority not only decline the opportunity, but fail to acknowledge federal law mandating enforcement \u201caccording to its terms\u201d of child support orders of another state if consistent with that law. And, while giving lip service to the state\u2019s constitutional obligation to give full faith and credit to a sister-state judgment, it nonetheless reaffirms a decision which holds that a state-created equitable estoppel defense relieves the state of a federal constitutional obligation.\nA refusal to enforce a sister-state child support order also appears to violate FFCCSOA, which preempts California law in a URESA enforcement proceeding and applies to all pending cases. (See State, Dept. of Revenue v. Fleet (Fla.Dist.Ct.App. 1996) 679 So.2d 326; Isabel M. v. Thomas M., supra, 624 N.Y.S.2d 356, 360-361.) Because it became law after Damico was decided, FFCCSOA was not considered by this court when it concluded that an estoppel to enforce a sister-state child support order should be recognized when there is \u201cactive concealment\u201d of the child by the custodial parent. Compliance with FFCCSOA appears to make continued adherence to Damico untenable and indefensible. The congressional findings and statement of purpose accompanying FFCCSOA are particularly relevant. Section 1738B was accompanied by these findings and statements of policy and purpose (Pub.L. No. 103-383 (Oct. 22, 1994) \u00a7 2, 108 Stat. 4064):\n\u201c(a) Findings.\u2014The Congress finds that\u2014\n\u201c(1) there is a large and growing number of child support cases annually involving disputes between parents who reside in different States;\n\u201c(2) the laws by which the courts of different jurisdictions determine their authority to establish child support orders are not uniform;\n\u201c(3) those laws, along with the limits imposed by the Federal system on the authority of each State to take certain actions outside its own boundaries\u2014\n\u201c(A) encourage noncustodial parents to relocate outside the States where their children and the custodial parents reside to avoid the jurisdiction of the courts of such States, resulting in an increase in the amount of interstate travel and communication required to establish and collect on child support orders and a burden on custodial parents that is expensive, time consuming, and disruptive of occupations and commercial activity;\n\u201c(B) contribute to the pressing problem of relatively low levels of child support payments in interstate cases and to inequities in child support payment levels that are based solely on the noncustodial parent\u2019s choice of residence;\n\u201c(C) encourage a disregard of court orders resulting in massive arrearages nationwide;\n\u201c(D) allow noncustodial parents to avoid the payment of regularly scheduled child support payments for extensive periods of time, resulting in substantial hardship for the children for whom support is due and for their custodians; and\n\u201c(E) lead to the excessive relitigation of cases and to the establishment of conflicting orders by the courts of various jurisdictions, resulting in confusion, waste of judicial resources, disrespect for the courts, and a diminution of public confidence in the rule of law; and\n\u201c(4) among the results of the conditions described in this subsection are\u2014\n\u201c(A) the failure of the courts of the States to give full faith and credit to the judicial proceedings of the other States;\n\u201c(B) the deprivation of rights of liberty and property without due process of law;\n\u201c(C) burdens on commerce among the States; and\n\u201c(D) harm to the welfare of children and their parents and other custodians.\n\u201c(b) Statement of Policy.\u2014In view of the findings made in subsection (a), it is necessary to establish national standards under which the courts of the various states shall determine their jurisdiction to issue a child support order and the effect to be given by each State to child support orders issued by the courts of other States.\n\u201c(c) Purposes.\u2014The purpose of this Act are\u2014\n\u201c(1) to facilitate the enforcement of child support orders among the States;\n\u201c(2) to discourage continuing interstate controversies over child support in the interest of greater financial stability and secure family relationships for the child; and\n\u201c(3) to avoid jurisdictional competition and conflict among State courts in the establishment of child support orders.\u201d\nTo accomplish the congressional purpose section 1738B directs: \u201c(a) The appropriate authorities of each State\u2014\n\u201c(1) shall enforce according to its terms a child support order made consistently with this section by a court of another State; and\n\u201c(2) shall not seek or make a modification of such an order except in accordance with subsection (e).\u201d (Italics added.)\nUnder the definitional provision of section 1738B, child support includes arrearages. (\u00a7 17388(b).) A child support order is consistent with the section if the court which made it has subject matter and personal jurisdiction and gave reasonable notice and opportunity to be heard. (\u00a7 173813(c).)\nUnder section 1738B, a court of another state may modify a child support order only if it has jurisdiction to make a child support order and the original state no longer has continuing exclusive jurisdiction because \u201cthat State no longer is the child\u2019s State or the residence of any contestant\u201d or the contestants have filed a written consent to the modification. (\u00a7 17386(e).) In all other circumstances the state must enforce the order \u201caccording to its terms.\u201d\nSince section 1738B clearly applies to the order in dispute here, that act compels the courts of this state to enforce the Arizona child support order, including all arrearages.\nTherefore, recognition of a concealment defense to an action for arrearages is inconsistent with URESA and section 1738B. Finally, it is also inconsistent with the Uniform Interstate Family Support Act (UIFSA) which the National Conference of Commissioners on Uniform State Laws adopted in 1992 with the intent that it ultimately replace URESA. UIFSA expressly provides that a state responding to an interstate request for enforcement of a support order may not condition payment of a support order on compliance with visitation provisions. (9 West\u2019s U.Laws Ann. (1996 pocket supp.) UIFSA, \u00a7 305(d).) The comment to this subdivision reflects recognition that litigation of visitation issues would preclude efficient and speedy enforcement. \u201cUnder Subsection (d), an interstate support order may not be conditioned on compliance with a visitation order. While this may be at variance from state law governing intrastate cases, under a UIFSA action the petitioner generally is not present in the tribunal. This distinction justifies prohibiting visitation issues from being litigated in the context of a support proceeding.\u201d (Id., com. at p. 284.) When the purpose of this limitation is considered, the distinction made by Damico between interference with visitation and concealment of the child becomes meaningless. Whether the parent seeking to enforce a support order has simply interfered with visitation or has allegedly concealed the child must be litigated even though the petitioner is not present in California. It is this litigation which precludes efficient enforcement of support orders by making it necessary for the district attorney to marshal evidence to meet the concealment defense, for the custodial parent to travel to the responding state to offer testimony relevant to the concealment claim, and, under the proposed \u201cunmet needs\u201d limitation on recovery, for the custodial parent to establish which needs of the child remain unmet.\nUIFSA, which is to be followed in any state which adopts it regardless of reciprocity, also placed strict limits on the extent to which a responding state may recognize defenses to enforcement when a support judgment or order is registered in the state of the noncustodial parent\u2019s residence for purposes of enforcement. Section 607 permits a party contesting either validity or enforcement of a child support order registered in the responding state to contest only on grounds that the issuing court lacked personal jurisdiction; the order was procured by fraud; the issuing state has suspended, vacated or modified the order; the order has been stayed pending appeal; the responding state law provides a defense to the remedy sought; payment has been made, or the statute of limitation precludes enforcement of some or all of the arrearages. (9 West\u2019s U.Laws Ann., supra, UIFSA, \u00a7 607.)\nThe commissioners\u2019 comment to this section is also instructive: \u201cProof of arrearages must result in enforcement; under the Bradley Amendment, 42 U.S.C. \u00a7 666(a)(10), all states are required to treat child support payments as final judgments as they come due (or lose federal funding). Therefore, such arrearages are not subject to retroactive modification.\u201d (9 West\u2019s U.Laws Ann., supra, UIFSA, \u00a7 607, com. at p. 308, italics added.)\nThe federal law to which the commissioners refer provides federal funding for child support enforcement only to states which have in place statutory and administrative procedures that meet minimum federal standards. (See 42 U.S.C. \u00a7\u00a7 629d, 654, 655, 658, 666.) 42 United States Code section 666 requires procedures for withholding currently owed child support and arrearages from the income of the noncustodial parent. In a February 27, 1995, Executive Order No. 12953, 95 Fed.Reg. 11013 affecting collection from federal employees and members of the armed services the President noted that federal law \u201crequires States and, through them, public and private employers to take actions necessary to ensure that monies in payment of child support obligations are withheld and transferred to the child\u2019s caretaker in an efficient and expeditious manner\u201d (Ibid., reprinted in 1995 U.S. Code Cong. & Admin. News, p. B-13, italics added.)\nTherefore, the burden that Damico placed on the district attorney and the custodial parent is not only inconsistent with, but is expressly prohibited by, URESA, FFCCSOA, and UIFSA, In choosing to avoid deciding the relevance of FFCCSOA to the Damico decision, the majority also choose to overlook or ignore the impact of a refusal to enforce full payment of arrearages, interstate or otherwise, may have on federal funding of California\u2019s efforts toward full enforcement of child support obligations of noncustodial parents. Permitting an equitable estoppel to be based on recognition of a concealment defense to enforcement is nothing less than a refusal to enforce payment of all arrearages due under a support order.\nDamico also failed to acknowledge that the custodial parent has a property interest in arrearages owed under a support order just as the parent has in any debt. The effect is to preclude collection of a matured debt and thereby to destroy the obligee\u2019s property interest in the judgment. Invocation of a court\u2019s equitable power to destroy an existing property interest by refusing to enforce a claim is not consistent with due process.\nThe custodial parent\u2019s interest in arrearages owed under a judgment is not just statutory. A judgment is a vested property right, protected under article I, section 1 of the California Constitution as a contract. (Jones v. Union Oil Co. (1933) 218 Cal. 775, 778 [25 P.2d 5].) \u201c[A] judgment is a form of contract protected by the contract and due process clauses of the state and federal Constitutions.\u201d (Caminetti v. Pac. Mutual L. Ins. Co. (1943) 22 Cal.2d 344, 363 [139 P.2d 908]; see also Weaver v. San Francisco (1905) 146 Cal. 728, 732 [81 P. 119]; Wallace v. Eldredge (1864) 27 Cal. 498; Scarborough v. Dugan (1858) 10 Cal. 305.) While Caminetti addressed constitutional limitations on the power of the Legislature to retroactively impair contract rights, the due process considerations are equally applicable to a statutorily unauthorized judicial reduction of arrearages accrued under a valid child support judgment.\nA judgment for the payment of money is also a debt (see Pacific Gas & Elec. Co. v. Nakano (1939) 12 Cal.2d 711, 712-713 [87 P.2d 700,121 A.L.R. 417] [tort claim merged in final judgment is a debt]) and as such is a property right which the state may not impair. (Jones v. Union Oil Co., supra, 218 Cal. 775, 778.) When a judgment calls for installment payments as does a child support order, each installment becomes enforceable from the date the installment is due (Code Civ. Proc., former \u00a7 683.030, Fam. Code, \u00a7 5102) and is a debt if not paid. The remedy by which a judgment may be enforced is itself a vested property right. (Logan v. Zimmerman Brush Co. (1982) 455 U.S. 422 [71 L.Ed.2d 265, 102 S.Ct. 1148] [right to use statutory procedure for adjudication of state fair employment based claim is property right protected by due process]; Jones v. Union Oil Co., supra, 218 Cal. 775, 778 [remedy is part of obligation of contract and subject to constitutional protection against impairment].) When the judiciary, rather than the Legislature, impairs contract and property rights inherent in a final judgment, serious federal constitutional questions arise under the due process protections of the Fourteenth Amendment and California Constitution, article I, section 7 (as opposed to the impairment of contract protection of article I, section 9).\nApplication of equitable estoppel to avoid enforcing a judgment for child support in whole or in part cannot be distinguished from retroactively modifying the judgment. The result is the same. The label has no constitutional or statutory significance. Family Code section 3651 provides that an original order for child support may not be modified as to accrued sums. This court\u2019s holding in Damico that equitable estoppel may be applied to preclude enforcement of arrearages accrued under the order was nothing more than a judicial end-run around the statutory bar to modification or termination of the obligation to pay arrearages. The majority nonetheless adhere to Damico, and imply that in another case, even if \u201cactive concealment\u201d ended during the minority of the child, the court might refuse to enforce payment of arrearages if it would be unjust to do so.\nAlthough the majority decline the opportunity to reconsider Damico in light of FFCCSOA, it displays no similar reluctance to discuss in dicta an issue that is not presented in this case\u2014the right of a state agency to recover for support paid to the child when, under Damico, the custodial parent is estopped. The majority conclude in dicta that a state or state agency which has provided public assistance for the support of the child is not estopped to seek payment of arrearages even if concealment estops the custodial parent. Consistent with my view that a custodial parent is never estopped to enforce payment of arrearages, I agree that the state or state agency is not estopped to enforce payment of child support and arrearages under a support order when the custodial parent\u2019s rights under the order have been assigned to it.\nThe majority state in additional dicta that under section 4002, a county may act on behalf of a child to enforce the child\u2019s right to support. That is true, but this URESA action to enforce a child support order does not involve rights arising under that section. This is an action to enforce the rights of the custodial parent under the child support order made in her Arizona dissolution action, including rights which the parent has assigned to the Arizona agency. Section 4002 has nothing to do with this URESA action.\nFor these reasons I do not join in the majority opinion. I concur in the judgment insofar as it holds that the Arizona judgment may be enforced without regard to the alleged concealment. Because the issue has not been raised or briefed, I venture no opinion on the right of this petitioner to seek enforcement of rights that she appears to have assigned to the Arizona Department of Economic Security.\nBrown, J., concurred.\nThe record does not disclose whether father received prior notice of the proceedings. Father has not challenged the validity of the dissolution (including the order for child support) on the ground of lack of notice.\nThe renaming of the statutory scheme, effective January 1, 1994, was to achieve \u201cconsistency with the usage of the National Conference of Commissioners on Uniform State Laws. (Fam. Code, \u00a7 4800, and the Law Revision Comments thereto.)\u201d (Damico, supra, 7 Cal.4th at p. 678, fn. 2.) To avoid confusion, we shall refer to the appropriate statutory designations under the URESA scheme.\nWelfare and Institutions Code sections 11350, 11350.1, and 11475.1, inter alia, authorize the local district attorney to prosecute actions for child support in the name of the county on behalf of the child or children of the custodial parent, and to recover arrearages in support payments. (See Crider v. Superior Court (1993) 15 Cal.App.4th 227, 230, & fn. 3 [18 Cal.Rptr.2d 757].)\nIn Damico, we observed that the Courts of Appeal had reached conflicting conclusions as to whether, based upon a custodial parent\u2019s concealment, a noncustodial parent has a valid defense of estoppel to a claim for child support arrearages. (7 Cal.4th at pp. 679-682; cf. In re Marriage of McLucas (1989) 210 Cal.App.3d 83 [258 Cal.Rptr. 133], In re Marriage of Smith (1989) 209 Cal.App.3d 196 [257 Cal.Rptr. 47], Solberg v. Wenker (1985) 163 Cal.App.3d 475 [209 Cal.Rptr. 545], In re Marriage of Daves (1982) 136 Cal.App.3d 7 [185 Cal.Rptr. 770], Szamocki v. Szamocki (1975) 47 Cal.App.3d 812 [121 Cal.Rptr. 231], and Kaminski v. Kaminski (1970) 8 Cal.App.3d 563 [87 Cal.Rptr. 453], [cases holding that concealment of the child may create an estoppel to collect child support arrearages], with In re Marriage of King (1993) 16 Cal.App.4th 1250 [20 Cal.Rptr.2d 486], Puig v. Ryberg (1991) 230 Cal.App.3d 141 [283 Cal.Rptr. 604], In re Marriage of Tibbett (1990) 218 Cal.App.3d 1249 [267 Cal.Rptr. 642], In re Marriage of Kelley (1986) 186 Cal.App.3d 613 [231 Cal.Rptr. 6], Camacho v. Camacho (1985) 173 Cal.App.3d 214 [218 Cal.Rptr. 810], In re Marriage of Ryall (1984) 154 Cal.App.3d 743 [201 Cal.Rptr. 504], Carr v. Marshman (1983) 147 Cal.App.3d 1117 [195 Cal.Rptr. 603], In re Marriage of Anderson (1981) 125 Cal.App.3d 553 [178 Cal.Rptr. 117], and In re Marriage of Ciganovich (1976) 61 Cal.App.3d 289 [132 Cal.Rptr. 261], cases holding that enforcement of a child support obligation cannot be affected by concealment.)\nNeither party has asked this court to reconsider our holding in Damico, and thus we have no occasion to do so in the present case.\nWe observe that the present case also differs from Damico in another respect: unlike Damico, the present action to recover the child support arrearages involves a governmental entity (Gila County, Arizona), to which mother had assigned all rights to child support upon receiving public assistance for the children. As we explain in part C., post, the reasoning upon which we relied in Damico to hold that the mother was estopped from seeking child support arrearages for her own benefit does not apply in an action involving a governmental entity, as assignee, to recover public assistance payments provided for the benefit of the child.\nCode of Civil Procedure section 695.221 provides: \u201cSatisfaction of a money judgment for support shall be credited as follows: [1 (a) The money shall first be credited against the current month\u2019s support. [q[| (b) Any remaining money is next to be credited against the accrued interest that remains unsatisfied. [U (c) Any remaining money shall be credited against the principal amount of the judgment remaining unsatisfied. . . .\u201d See also 42 United States Code section 657(b); 45 Code of Federal Regulations section 302.51 (1996).\nPursuant to FFCCSOA, the limited circumstances under which a court of one state lawfully may modify a child support order issued by a court of another state occur when:\n\u201c(1) the court has jurisdiction to make such a child support order; and\n\u201c(2)(A) the court of the other State no longer has continuing, exclusive jurisdiction of the child support order because that State no longer is the child\u2019s State or the residence of any contestant; or \u201c(B) each contestant has filed written consent to that court\u2019s making the modification and assuming continuing, exclusive jurisdiction over the order.\u201d (\u00a7 1738B(e).)\nThe trial court also reduced father\u2019s obligation to pay future child support from $700 to $371 per month. That aspect of the trial court\u2019s order was not challenged in the Court of Appeal, but was raised for the first time in the parties\u2019 supplemental briefing in this court. Because the issue was not raised in the court below nor set forth in the petition for review, we need not, and decline to, address the issue for the first time in this court. (Cal. Rules of Court, rules 28(e)(2), 29(b)(1).)\n\u201c42 United States Code section 602(a)(26)(A), found within the subchapter dealing with AFDC grants to the states, requires a state plan for aid and services to needy families with children must provide that as a condition of eligibility for aid, the welfare applicant or recipient shall assign to the state any rights to support which have accrued at the time such assignment is executed.\u201d (In re Marriage of Mena (1989) 212 Cal.App.3d 12, 17-18 [260 Cal.Rptr. 314].) In California, this federal mandate is set forth in Welfare and Institutions Code section 11477. (In re Marriage of Shore (1977) 71 Cal.App.3d 290, 295 [139 Cal.Rptr. 349].)\nThe Attorney General requests that we take judicial notice of documents derived from the Orange County District Attorney\u2019s Family Support Division files in this case. Having reviewed these documents, we conclude that they are irrelevant to our decision, and we therefore decline to rely upon them. (See Mangini v. R.J. Reynolds Tobacco Co. (1994) 7 Cal.4th 1057, 1063 [31 Cal.Rptr.2d 358, 875 P.2d 73].)\nBecause of the result reached, there is no need to reconsider Damico. The lone dissenter there essentially rehearses his arguments here. Under the principle of stare decisis, his points should not even be entertained. On the merits, they must be rejected out of hand\u2014they fail to persuade now even as they failed to persuade then.\nAlso, because of the result reached, there is no need to consider whether, under the Full Faith and Credit for Child Support Orders Act, codified as section 1738B of title 28 of the United States Code, the noncustodial parent could raise a defense of estoppel. It should be noted, however, that, in a proceeding in a \u201cforum\u201d state such as California to enforce a child support order of an \u201cissuing\u201d state, the act does not preclude the forum state from applying its own law. Quite the contrary. As a general matter, the act requires the forum state to do so: Generally, \u201c[i]n a proceeding to . . . enforce a child support order, the forum State\u2019s law shall apply . . . .\u201d (28 U.S.C. \u00a7 17388(g)(1), italics added.)\nAll statutory references are to the Family Code unless otherwise noted.\nSection 3020: \u201cThe Legislature finds and declares that it is the public policy of this state to assure minor children frequent and continuing contact with both parents after the parents have separated or dissolved their marriage, and to encourage parents to share the rights and responsibilities of child rearing in order to effect this policy, except where the contact would not be in the best interest of the child, . . .\u201d\nUnder the assignment executed by this petitioner, any rights she had to child support, including all past due support and all current and future support until six months after she stops receiving Aid to Families with Dependent Children (AFDC) now belong to the Arizona Department of Economic Security. Her right to personally enforce payment of child support is limited to arrearages accumulated subsequent to the assignment and more than six months after she stops receiving AFDC. Therefore, the $29,300 in arrearages accumulated before she began receiving AFDC which petitioner seeks in this action has been assigned to the Department of Economic Security. Only when the Department of Economic Security has been fully reimbursed for the AFDC paid to petitioner will the assignment for arrearages be terminated. Nothing in this record indicates that petitioner is personally entitled to any arrearages at this time.\nAs one commentator has noted, \u201cif the court\u2019s point in Damico is to establish that estoppel to collect applies only when legal recourse for the concealment is impossible, the district attorney\u2019s entrance into the case (i.e., payment of public assistance to the custodial parent) makes concealment impossible. Thus the district attorney becomes the person against whom the noncustodial parent could seek redress by way of court orders directing disclosure of the child\u2019s whereabouts; or an order changing custody so that concealment becomes kidnapping; or, at the least, an order terminating the duty to pay child support.\u201d (Lurvey, What Goes Around Comes Around\u2014Even in Family Law (Winter 1995) 17 Fam. Advoc.l, 6.)\nI would reject respondent\u2019s argument that section 1738B(g), permits a state to recognize an estoppel to enforce a child support judgment as a construction that is clearly inconsistent with the express congressional intent underlying FFCCSOA. Section 17388(g) permits a state to apply its own procedures and remedies, not to create substantive defenses to enforcement which preclude any collection. (Saxon, The Federal \u201cFull Faith and Credit for Child Support Orders Act\u2019 (1995) 5 Inst, of Gov.Fam.L.Bull. 1, 4.) It is inconceivable that Congress, which directed that a foreign child support judgment be enforced \u201caccording to its terms\u201d and prohibited any modification, intended to permit a state to create equitable defenses that make enforcement impossible.\nDamico also failed to reconcile its recognition of equitable estoppel in these circumstances with California statutory procedures for enforcement of judgments. Code of Civil Procedure section 697.320, provides, for instance, that a judgment for child support payable in installments may be recorded to create a judgment lien on real property which continues and is enforceable for 10 years if not satisfied or released. The amount of the lien is the amount necessary to satisfy the judgment. (Code Civ. Proc., \u00a7 697.350.) An obligee able to utilize this procedure may, therefore, collect the full amount of the child support judgment, while a custodial parent who seeks to enforce payment of arrearages under URESA may not do so at all if the child reached adulthood before the concealment ended. Damico did not attempt to justify the disparate treatment which is dependent only on the procedural mechanism under which the parent seeks to enforce the judgment for child support.\nDamico is also inconsistent with Family Code sections 4822 and 4848-4850. Under these provisions a foreign support order may be registered in this state and thereafter is enforceable, including arrearages, in the same manner as a judgment made by a court of this state. Family Code section 5100 also provides: \u201c[A] child or family support order may be enforced by a writ of execution without prior court approval as long as the support order remains enforceable.\u201d\nThe Oregon Supreme Court and the Oregon Court of Appeals have rejected attempts to apply equitable estoppel principles to actions for enforcement of payment of arrearages due under child support orders for similar reasons. In Starzinger v. Starzinger (1986) 82 Or.App. 96 [727 P.2d 168, 169], the court held that retrospective modification of a judgment for support for the period between entry of judgment and the time of a motion for modification of the judgment is not permitted. The Starzinger court relied on Eagen v. Eagen (1982) 292 Or. 492, 496 [640 P.2d 1019, 1021] where the Oregon Supreme Court explained: \u201cWe are aware that some courts have set aside support judgments for equitable reasons, contrary to the general rule[,] ... but those holdings do violence to principles protecting the integrity of judgments and have ramifications far beyond the law of domestic relations.\u201d (See also Poe v. Poe (1961) 246 Or. 458 [425 P.2d 767].)\nIf, notwithstanding the fact that she apparently seeks to enforce a right she has assigned to another, and the failure to join the assignee of those rights, petitioner recovers any of the arrearages sought in her petition, she is obligated under the assignment to turn over to the Arizona Department of Economic Security any arrearages heretofore assigned that she may receive under the judgment of the trial court.\nPerhaps the parties and the Arizona Department of Economic Security have reached some off-the-record agreement under which petitioner is authorized to enforce rights she assigned to the department, or will do so on remand.",
+        "type": "majority",
+        "author": "GEORGE, C. J. MOSK, J. BAXTER, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Daniel E. Lungren, Attorney General, Roderick E. Walston, Chief Assistant Attorney General, Carol Ann White and Mary A. Roth, Deputy Attorneys General, for Appellant.",
+      "Laurie Michelena Erickson and Sue Ellen Castrellon for Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[No. S043162.\nDec. 16, 1996.]\nIn re the Marriage of DONNA JEAN and GERALD LEE COMER. DONNA JEAN COMER, Appellant, v. GERALD LEE COMER, Respondent.\nCounsel\nDaniel E. Lungren, Attorney General, Roderick E. Walston, Chief Assistant Attorney General, Carol Ann White and Mary A. Roth, Deputy Attorneys General, for Appellant.\nLaurie Michelena Erickson and Sue Ellen Castrellon for Respondent."
+  },
+  "file_name": "0504-01",
+  "first_page_order": 542,
+  "last_page_order": 581
+}

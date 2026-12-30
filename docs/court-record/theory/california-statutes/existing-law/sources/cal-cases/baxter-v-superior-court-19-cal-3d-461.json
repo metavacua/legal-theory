@@ -1,0 +1,611 @@
+{
+  "id": 2291122,
+  "name": "MARGARET BAXTER et al., Petitioners, v. THE SUPERIOR COURT OF LOS ANGELES COUNTY, Respondent; C. HUNTER SHELDON et al., Real Parties in Interest",
+  "name_abbreviation": "Baxter v. Superior Court",
+  "decision_date": "1977-05-06",
+  "docket_number": "L.A. No. 30649",
+  "first_page": "461",
+  "last_page": "466",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "19 Cal. 3d 461"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "127 Cal.Rptr. 720",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1975,
+      "opinion_index": 0
+    },
+    {
+      "cite": "55 Cal.App.3d 573",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6041667
+      ],
+      "year": 1975,
+      "pin_cites": [
+        {
+          "page": "586"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/55/0573-01"
+      ]
+    },
+    {
+      "cite": "265 P. 281",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "89 Cal.App. 336",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2116468
+      ],
+      "pin_cites": [
+        {
+          "page": "340"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/89/0336-01"
+      ]
+    },
+    {
+      "cite": "34 Cal.Rptr. 479",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1928,
+      "opinion_index": 0
+    },
+    {
+      "cite": "221 Cal.App.2d 431",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2122127
+      ],
+      "year": 1928,
+      "pin_cites": [
+        {
+          "page": "435-436"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/221/0431-01"
+      ]
+    },
+    {
+      "cite": "19 Cal.Rptr. 290",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "200 Cal.App.2d 375",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2302493
+      ],
+      "pin_cites": [
+        {
+          "page": "376-377"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/200/0375-01"
+      ]
+    },
+    {
+      "cite": "53 A. 320",
+      "category": "reporters:state_regional",
+      "reporter": "A.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "90 A. 353",
+      "category": "reporters:state_regional",
+      "reporter": "A.",
+      "year": 1902,
+      "opinion_index": 0
+    },
+    {
+      "cite": "243 Pa. 521",
+      "category": "reporters:state",
+      "reporter": "Pa.",
+      "case_ids": [
+        1001579
+      ],
+      "year": 1902,
+      "opinion_index": 0,
+      "case_paths": [
+        "/pa/243/0521-01"
+      ]
+    },
+    {
+      "cite": "139 S.E. 841",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.",
+      "year": 1914,
+      "opinion_index": 0
+    },
+    {
+      "cite": "194 N.C. 401",
+      "category": "reporters:state",
+      "reporter": "N.C.",
+      "case_ids": [
+        8609821
+      ],
+      "year": 1914,
+      "opinion_index": 0,
+      "case_paths": [
+        "/nc/194/0401-01"
+      ]
+    },
+    {
+      "cite": "67 N.E.2d 155",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 1927,
+      "opinion_index": 0
+    },
+    {
+      "cite": "295 N.Y. 270",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        2067028
+      ],
+      "year": 1927,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny/295/0270-01"
+      ]
+    },
+    {
+      "cite": "225 A.2d 742",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "year": 1946,
+      "opinion_index": 0
+    },
+    {
+      "cite": "93 N.J.Super. 351",
+      "category": "reporters:state",
+      "reporter": "N.J. Super.",
+      "case_ids": [
+        293126
+      ],
+      "year": 1946,
+      "opinion_index": 0,
+      "case_paths": [
+        "/nj-super/93/0351-01"
+      ]
+    },
+    {
+      "cite": "69 A.L.R.3d 546",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 3d",
+      "year": 1966,
+      "opinion_index": 0
+    },
+    {
+      "cite": "264 So.2d 812",
+      "category": "reporters:state_regional",
+      "reporter": "So. 2d",
+      "case_ids": [
+        9807066
+      ],
+      "year": 1966,
+      "opinion_index": 0,
+      "case_paths": [
+        "/so2d/264/0812-01"
+      ]
+    },
+    {
+      "cite": "231 A.2d 514",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "pin_cites": [
+        {
+          "page": "525"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "247 Md. 95",
+      "category": "reporters:state",
+      "reporter": "Md.",
+      "case_ids": [
+        1949756
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/md/247/0095-01"
+      ]
+    },
+    {
+      "cite": "138 A. 151",
+      "category": "reporters:state_regional",
+      "reporter": "A.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "106 Conn. 310",
+      "category": "reporters:state",
+      "reporter": "Conn.",
+      "case_ids": [
+        1531511
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/conn/106/0310-01"
+      ]
+    },
+    {
+      "cite": "277 Ala. 389",
+      "category": "reporters:state",
+      "reporter": "Ala.",
+      "case_ids": [
+        8487292
+      ],
+      "weight": 2,
+      "year": 1927,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ala/277/0389-01"
+      ]
+    },
+    {
+      "cite": "Wash. Rev. Code Ann. \u00a7 4.24.010",
+      "category": "laws:leg_statute",
+      "reporter": "Wash. Rev. Code Ann.",
+      "pin_cites": [
+        {
+          "parenthetical": "supp. 1975"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "72 Idaho 415",
+      "category": "reporters:state",
+      "reporter": "Idaho",
+      "case_ids": [
+        4471705
+      ],
+      "weight": 2,
+      "year": 1976,
+      "opinion_index": 0,
+      "case_paths": [
+        "/idaho/72/0415-01"
+      ]
+    },
+    {
+      "cite": "Idaho Code Ann. \u00a7 5-310",
+      "category": "laws:leg_statute",
+      "reporter": "Idaho Code Ann.",
+      "pin_cites": [
+        {
+          "parenthetical": "supp. 1976"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "66 Wis.2d 394",
+      "category": "reporters:state",
+      "reporter": "Wis. 2d",
+      "case_ids": [
+        8669090
+      ],
+      "weight": 2,
+      "year": 1976,
+      "opinion_index": 0,
+      "case_paths": [
+        "/wis-2d/66/0394-01"
+      ]
+    },
+    {
+      "cite": "120 N.W.2d 233",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "369 Mich. 378",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1875791
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich/369/0378-01"
+      ]
+    },
+    {
+      "cite": "199 N,W.2d 125",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.2d",
+      "case_ids": [
+        10771743
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nw2d/199/0125-01"
+      ]
+    },
+    {
+      "cite": "82 N.E.2d 697",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 1972,
+      "opinion_index": 0
+    },
+    {
+      "cite": "336 Ill.App. 36",
+      "category": "reporters:state",
+      "reporter": "Ill. App.",
+      "case_ids": [
+        2423268
+      ],
+      "year": 1972,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill-app/336/0036-01"
+      ]
+    },
+    {
+      "cite": "279 So.2d 844",
+      "category": "reporters:state_regional",
+      "reporter": "So. 2d",
+      "case_ids": [
+        9814729
+      ],
+      "year": 1948,
+      "opinion_index": 0,
+      "case_paths": [
+        "/so2d/279/0844-01"
+      ]
+    },
+    {
+      "cite": "514 P.2d 79",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1973,
+      "opinion_index": 0
+    },
+    {
+      "cite": "395 F.Supp. 1081",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        3802152
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/395/1081-01"
+      ]
+    },
+    {
+      "cite": "200 P. 77",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "53 Cal.App. 370",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2077246
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/53/0370-01"
+      ]
+    },
+    {
+      "cite": "229 P. 351",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1921,
+      "opinion_index": 0
+    },
+    {
+      "cite": "68 Cal.App. 334",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2141951
+      ],
+      "year": 1921,
+      "pin_cites": [
+        {
+          "page": "337-338"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/68/0334-01"
+      ]
+    },
+    {
+      "cite": "284 P. 681",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1924,
+      "opinion_index": 0
+    },
+    {
+      "cite": "103 Cal.App. 173",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2133986
+      ],
+      "year": 1924,
+      "pin_cites": [
+        {
+          "page": "182"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/103/0173-01"
+      ]
+    },
+    {
+      "cite": "119 Cal.Rptr. 639",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 Cal.App.3d 538",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6038302
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "545"
+        },
+        {
+          "page": "545, 547"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/45/0538-01"
+      ]
+    },
+    {
+      "cite": "56 Cal. 388",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2270202
+      ],
+      "year": 1975,
+      "pin_cites": [
+        {
+          "page": "392"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/56/0388-01"
+      ]
+    },
+    {
+      "cite": "51 Ind.L.J. 590",
+      "category": "journals:journal",
+      "reporter": "Ind. L.J.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "594-600"
+        },
+        {
+          "page": "601"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "563 P.2d 858",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "138 Cal.Rptr. 302",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "138 Cal.Rptr. 306",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "563 P.2d 858",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    }
+  ],
+  "analysis": {
+    "cardinality": 727,
+    "char_count": 11004,
+    "ocr_confidence": 0.93,
+    "pagerank": {
+      "raw": 5.513687682386153e-07,
+      "percentile": 0.9464156018362461
+    },
+    "sha256": "fa976816e679e08f9a8987faf2ba70d5dadefea23f82d07c9f2719c6b73edd87",
+    "simhash": "1:989ea1b7a19cf4f8",
+    "word_count": 1825
+  },
+  "last_updated": "2024-02-27T18:29:32.689890+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "MARGARET BAXTER et al., Petitioners, v. THE SUPERIOR COURT OF LOS ANGELES COUNTY, Respondent; C. HUNTER SHELDON et al., Real Parties in Interest."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nTOBRINER, Acting C J.\nOur opinion in Borer v. American Airlines, ante, page 441 [138 Cal.Rptr. 302, 563 P.2d 858], holds that a child has no cause of action for the negligently caused loss of the affection and society of his parent. The present case presents the related question of whether the parents of an injured child can state a cause of action for the loss of the affection and society of their child. The two cases differ only in that by historical accident the common law permitted a parent to sue for the loss of the earnings and services of his child, but denied a child any cause of action for loss of parental support; relying upon this common law precedent, some states which do not allow a child to sue for loss of parental consortium nevertheless permit the parent, often in the guise of a suit to recover for loss of the child\u2019s services, to recover damages for loss of filial affection and society, In California, however, the parent\u2019s cause of action has not expanded beyond the ancient right to recover for loss of earnings and services of economic value. For the policy reasons stated in Borer, in particular the intangible nature of the injuiy and the danger of multiplication of claims and liability, we decline to enlarge the parent\u2019s cause of action to permit recovery for the loss of affection and society.\nIn August of 1970, Andre Baxter, aged 16, entered Huntington Memorial Hospital and was given a general anesthetic in preparation for diagnostic procedures and possible surgery. As a result of the anesthetic, he was rendered unconscious and remained comatose for four months, during which time he underwent fourteen separate neurosurgeries. Upon awakening, it was discovered that he had been reduced to the mental age of three, suffered total blindness and severe impairment of his hearing, and partial paralysis of his right side.\nIn November of 1974 Andre and his parents filed suit against the hospital and the attending physicians. Their second amended complaint asserts four causes of action. The first cause of action alleged injuiy to and sought damages on behalf of Andre for medical malpractice; the second sought damages' on behalf of Andre\u2019s parents, Margaret and Theodore, for expenses they incurred as a result of the alleged malpractice; and the third and fourth sought damages on behalf of the parents for their loss of Andre\u2019s \u201csupport, comfort, protection, society, and pleasure.\u201d\nAsserting that California law did not recognize a parent\u2019s right to recover for loss of filial consortium, three of the seven named defendants demurred to the alleged third and fourth causes of action. The trial court sustained the demurrer without leave to amend. Petitioners Margaret and Theodore Baxter, Andre\u2019s parents, petitioned the Court of Appeal for a writ of mandate to require the superior court to order defendants to answer the asserted third and fourth causes of action. The Court of Appeal issued an alternative writ, but after argument discharged that writ and denied relief. We granted a petition for hearing.\nOur opinion in Borer v. American Airlines, supra, ante, page 441, explains the policy considerations which impelled us to conclude that a child should not have a cause of action for loss of parental consortium. Those reasons for the most part apply fully to the present issue of a parental claim for loss of filial consortium. The intangible character of the loss, which can never really be compensated by money damages; the difficulty of measuring damages; the dangers of double recovery of multiple claims and of extensive liability\u2014all these considerations apply similarly to both cases. To be sure, the risk of multiple claims and disproportionate awards is slightly less in the present context, since an injured child has only two parents who can sue for loss of consortium, while an injured parent may have many children. That minor difference between the cases, however, plainly does not suffice to justify allowing a parental cause of action while denying a child\u2019s claim. Petitioners do not argue to the contrary.\nPetitioners contend, however, that the decision of other jurisdictions recognize, a distinction between the right of the parent and that of the child. Although as we observed in Borer v. American Airlines, supra, ante, page 441, no. jurisdiction allows a child to recover for loss of parental consortium, the states are divided on the question whether a parent can recover for loss of a child\u2019s consortium. Yet none of the decisions upholding a parental cause of action address the question whether the parent\u2019s claim can reasonably be distinguished from a child\u2019s claim. The majority of decisions that sustain the parental cause of action dp so merely by citing the common law right \u00f3f a parent to recover for loss of a child\u2019s services and by treating the child\u2019s affection and companionship as among the \u201cservices\u201d to which the parent is entitled. (See Love, Tortious Interference with the Parent-Child Relationship: Loss of an Injured Person\u2019s Society and Companionship (1976) 51 Ind.L.J. 590, 594-600.) The absence of any comparable right of action for the child at common law presumably accounts for the dearth of decisions permitting the child to recover for loss of parental affection and society.\nThe existence of a common law right to recover for the loss of a child\u2019s earnings and services does not, we believe, furnish a sufficient basis to distinguish a parent\u2019s suit for loss of consortium from the child\u2019s claim denied in Borer v. American Airlines. The common law right in question derives from the right of a master to recover for the loss of his servant\u2019s services (see Prosser, Torts (4th ed. 1971) p. 888), and dates from the period when the labor of the child in his parent\u2019s business, or his earnings outside the home, served as an important economic resource of the family (see 1 Harper & James, Torts (1956) \u00a7 8.8).* With rare exceptions the parent\u2019s right to a child\u2019s earnings and services today is of little economic value; it exists less as a significant legal right than as a historical curiosity. (See Love, op. cit. supra, 51 Ind.L.J. 590, 601.) While that historical atavism may explain why some jurisdictions permit a parent to recover for loss of his child\u2019s consortium yet deny the corresponding right of the child, it does not justify that distinction, and does not supply us with any reason to follow those decisions.\nAlthough the parents\u2019 right to their child\u2019s earnings and services is established by statute in California (see Civ. Code, \u00a7 197), the few decisions enforcing that right grant recovery only for loss of earnings or services of economic value. (See Durkee v. Central Pac. RR Co. (1880) 56 Cal. 388, 392; Hair v. County of Monterey (1975) 45 Cal.App.3d 538, 545 [119 Cal.Rptr. 639] (dictum); Richmond v. Moore (1930) 103 Cal.App. 173, 182 [284 P. 681]; Garrison v. Pearlstein (1924) 68 Cal.App. 334, 337-338 [229 P. 351]; Wardrobe v. Miller (1921) 53 Cal.App. 370 [200 P. 77].) Expansion of recovery to include damages for loss of affection and society encounters the same arguments invoked in Borer in denial of a child\u2019s claim for loss of parental consorti\u00fam. We therefore conclude that a parent has no cause of action in negligence to recover damages for loss of filial consortium.\nThe alternative writ issued by the Court of Appeal is discharged, and the petition for a peremptory writ is denied.\nClark, J., Richardson, J., Sullivan, J., * and Wright, J., concurred.\nThe following decisions uphold recovery: Drayton v. Jiffee Chemical Corp. (N.D.Ohio 1975) 395 F.Supp. 1081 (Ohio law); Miller v. Subia (Colo.App. 1973) 514 P.2d 79; Yordon v. Savage (Fla. 1973) 279 So.2d 844; Stephens v. Weigel (1948) 336 Ill.App. 36 [82 N.E.2d 697]; Rosenau v. City of Estherville (Iowa 1972) 199 N,W.2d 125 (by implication); Bias v. Ausbury (1963) 369 Mich. 378 [120 N.W.2d 233] (Ohio law); Shockley v. Prier (1975) 66 Wis.2d 394 [225 N.W.2d 495], Three states provide for the cause of action by statute. (Idaho Code Ann. \u00a7 5-310 (supp. 1976) as interpreted in Hayward v. Yost (1952) 72 Idaho 415 [242 P.2d 971]; Iowa Code Ann. Rule Civ. Proc. 8 (supp. 1976); Wash. Rev. Code Ann. \u00a7 4.24.010 (supp. 1975).\nThe following decisions deny recovery: Smith v. Richardson (1965) 277 Ala. 389 [171 So.2d 96]; Jackiewicz v. United Illuminating Co. (1927) 106 Conn. 310 [138 A. 151] (by implication); Deems v. Western Md. Ry. Co. (1967) 247 Md. 95 [231 A.2d 514, 525] (dictum); Butler v. Chrestman (Miss. 1972) 264 So.2d 812 [69 A.L.R.3d 546]; Brennan v. Biber (1966) 93 N.J.Super. 351 [225 A.2d 742]; Gilbert v. Stanton Brewery (1946) 295 N.Y. 270 [67 N.E.2d 155]; Mich. Sanatorium & Benevolent Ass\u2019n v. Neal (1927) 194 N.C. 401 [139 S.E. 841]; Quinn v. City of Pittsburgh (1914) 243 Pa. 521 [90 A. 353]; McGarr v. Nat\u2019l & Providence Worsted Mills (1902) 24 R.1.447 [53 A. 320],\nBy common law tradition and by statute in California (see Civ. Code, \u00a7 197) the parent\u2019s cause of action is limited to cases in which the parent has an enforceable right to the child\u2019s services and earnings; thus no cause of action can be asserted when the child has reached majority or been emancipated. (See Slater v. California State Auto. Assn. (1962) 200 Cal.App.2d 375, 376-377 [19 Cal.Rptr. 290].)\nOur decision does not bar a parent\u2019s action for intentional interference with the parent-child relationship, a cause of action recognized by California precedent. (See Rosefield v. Rosefield (1963) 221 Cal.App.2d 431, 435-436 [34 Cal.Rptr. 479]; Horowitz v. Sacks (1928) 89 Cal.App. 336, 340 [265 P. 281] (dictum); cf. Borer v. American Airlines, supra, ante, p. 451, fn. 3.)\nLanguage contrary to the views expressed herein in Mobaldiv. Regents of University of California (1976) 55 Cal.App.3d 573, 586 [127 Cal.Rptr. 720] and Hair v. County of Monterey (1975) 45 Cal.App.3d 538, 545, 547 [119 Cal.Rptr. 639], is disapproved.\nRetired Associate Justice of the Supreme Court sitting under assignment by the Chairman of the Judicial Council.\n[Retired Chief Justice of California sitting under assignment by the Acting Chairman of the Judicial Council.",
+        "type": "majority",
+        "author": "TOBRINER, Acting C J."
+      },
+      {
+        "text": "MOSK, J.\nInasmuch as the majority refuse to recognize the cause of action for loss of filial consortium herein on the same policy grounds that they invoke in denying recoveiy for loss of parental consortium in the companion case of Borer v. American Airlines, Inc., ante, page 441 [138 Cal.Rptr. 306, 563 P.2d 858]. I dissent for the reasons set forth in my dissenting opinion to the latter, supra, ante, page 453.",
+        "type": "dissent",
+        "author": "MOSK, J."
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "[L.A. No. 30649.\nMay 6, 1977.]\nMARGARET BAXTER et al., Petitioners, v. THE SUPERIOR COURT OF LOS ANGELES COUNTY, Respondent; C. HUNTER SHELDON et al., Real Parties in Interest.\nCounsel\nRonald L. M. Goldman and Michael K. McKibbin for Petitioners.\nNo appearance for Respondent.\nMorgan, Wenzel & McNicholas, Bruce A. Broillet, Dryden, Harrington & Swartz, Peter Abrahams, Raphael Cotkin and Dale D. Billips for Real Parties in Interest."
+  },
+  "file_name": "0461-01",
+  "first_page_order": 493,
+  "last_page_order": 498
+}

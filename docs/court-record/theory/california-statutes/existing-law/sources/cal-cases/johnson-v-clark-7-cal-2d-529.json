@@ -1,0 +1,532 @@
+{
+  "id": 2245446,
+  "name": "JESSICA A. JOHNSON, Appellant, v. EDITH BOYDSTON CLARK, Respondent",
+  "name_abbreviation": "Johnson v. Clark",
+  "decision_date": "1936-10-20",
+  "docket_number": "L. A. No. 15106",
+  "first_page": "529",
+  "last_page": "537",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "7 Cal. 2d 529"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "283 Pac. 111",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "102 Cal. App. 461",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2136222
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/102/0461-01"
+      ]
+    },
+    {
+      "cite": "26 Pac. (2d) 288",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "219 Cal. 334",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2218658
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/219/0334-01"
+      ]
+    },
+    {
+      "cite": "193 Pac. 84",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "184 Cal. 80",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2130719
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/184/0080-01"
+      ]
+    },
+    {
+      "cite": "17 L. R. A. (N. S.) 1066",
+      "category": "reporters:federal",
+      "reporter": "L.R.A.N.S.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "94 Pac. 238",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "152 Cal. 142",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1980052
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/152/0142-01"
+      ]
+    },
+    {
+      "cite": "289 Pac. 821",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "209 Cal. 726",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2178621
+      ],
+      "pin_cites": [
+        {
+          "page": "735"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/209/0726-01"
+      ]
+    },
+    {
+      "cite": "149 Pac. 48",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "170 Cal. 170",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2036996
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/170/0170-01"
+      ]
+    },
+    {
+      "cite": "43 A. L. R. 1235",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "243 Pac. 439",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "198 Cal. 129",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2161612
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/198/0129-01"
+      ]
+    },
+    {
+      "cite": "298 Pac. 144",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "113 Cal. App. 366",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2186402
+      ],
+      "pin_cites": [
+        {
+          "page": "370"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/113/0366-01"
+      ]
+    },
+    {
+      "cite": "74 Pac. 433",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "141 Cal. 56",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2105796
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/141/0056-01"
+      ]
+    },
+    {
+      "cite": "66 Pac. 76",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "65 Pac. 1044",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "133 Cal. 489",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2006973
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/133/0489-01"
+      ]
+    },
+    {
+      "cite": "214 Pac. 990",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "61 Cal. App. 488",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2090353
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/61/0488-01"
+      ]
+    },
+    {
+      "cite": "125 Pac. 926",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "19 Cal. App. 304",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2373433
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/19/0304-01"
+      ]
+    },
+    {
+      "cite": "34 Pac. 1089",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "100 Cal. 429",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1943197
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/100/0429-01"
+      ]
+    },
+    {
+      "cite": "180 Pac. 336",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "180 Cal. 213",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2018755
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/180/0213-01"
+      ]
+    },
+    {
+      "cite": "206 Pac. 37",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "188 Cal. 562",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2255743
+      ],
+      "pin_cites": [
+        {
+          "page": "567"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/188/0562-01"
+      ]
+    },
+    {
+      "cite": "289 Pac. 613",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "209 Cal. 596",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2178553
+      ],
+      "pin_cites": [
+        {
+          "page": "597"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/209/0596-01"
+      ]
+    },
+    {
+      "cite": "7 Am. St. Rep. 189",
+      "category": "reporters:state",
+      "reporter": "Am. St. Rep.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 Pac. 689",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "75 Cal. 525",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2345238
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/75/0525-01"
+      ]
+    },
+    {
+      "cite": "156 Pac. 509",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "172 Cal. 371",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2068671
+      ],
+      "pin_cites": [
+        {
+          "page": "378"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/172/0371-01"
+      ]
+    },
+    {
+      "cite": "70 Pac. 547",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "137 Cal. 542",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2083267
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/137/0542-01"
+      ]
+    },
+    {
+      "cite": "62 Pac. 555",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "130 Cal. 352",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1975739
+      ],
+      "pin_cites": [
+        {
+          "page": "356"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/130/0352-01"
+      ]
+    },
+    {
+      "cite": "34 A. L. R. 136",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 Pac. (2d) 1030",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "123 Cal. App. 128",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2211020
+      ],
+      "pin_cites": [
+        {
+          "page": "131"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/123/0128-01"
+      ]
+    },
+    {
+      "cite": "12 Am. St. Rep. 29",
+      "category": "reporters:state",
+      "reporter": "Am. St. Rep.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "20 Pac. 382",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "78 Cal. 126",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        4373953
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/78/0126-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 703,
+    "char_count": 14073,
+    "ocr_confidence": 0.583,
+    "pagerank": {
+      "raw": 5.793356024711961e-07,
+      "percentile": 0.9511473448838137
+    },
+    "sha256": "652d58356234906c912da422a2666fafe3a7b921eedd2ae5a4b3d1e8b687e1d5",
+    "simhash": "1:bbfe975ba4f7a8e6",
+    "word_count": 2380
+  },
+  "last_updated": "2024-02-27T20:33:30.279770+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "JESSICA A. JOHNSON, Appellant, v. EDITH BOYDSTON CLARK, Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "SEA WELL, J.\nThe court below sustained defendant\u2019s demurrer to the first cause of action set forth in the second amended complaint without leave to amend. The complaint contained a second cause of action in the form of a common count for money had and received, to which defendant did not demur. From the judgment thereafter entered for defendant that plaintiff take nothing upon her complaint after the demurrer sustained to the first cause of action only, plaintiff prosecutes this appeal.\nWe are of the view that the first cause of action was good against general demurrer. The allegations of said first cause of action in substance are as follows: Plaintiff and defendant are sisters, and a relation of confidence existed between them, and plaintiff reposed personal confidence in defendant in the transaction detailed in the complaint. Plaintiff owned a retail store, selling women\u2019s apparel. She was solvent, she alleges, and she drew from said business the sum of $40 a week as her salary. On March 11, 1931, defendant by written agreement agreed to pay plaintiff $350 a month for the rest of plaintiff\u2019s life, or until her marriage, in consideration of plaintiff transferring said business to defendant, in trust to operate and conduct the business for the benefit of plaintiff, thereby relieving plaintiff \u201cfrom the cares and worries of the said business\u201d. The reasonable value of the business, plaintiff alleges, was $15,000 on the date of transfer to defendant.\nConcurrently with this transfer, plaintiff and defendant executed the agreement providing for payment of $350 to plaintiff, which agreement was prepared by defendant\u2019s attorney, and is set forth in haec verba in the complaint. Said instrument recites that whereas plaintiff has no income, and defendant desires that she should have an allowance, therefore in consideration of love and affection defendant agrees to pay plaintiff; or deposit in a named bank for her account, $350 a month during the lifetime of plaintiff, or until the marriage of plaintiff. Defendant reserved the right to terminate payments if plaintiff solicited a further allowance. The agreement also provided that if defendant\u2019s income was curtailed, and she found it necessary to lower said allowance for any period of time, she might do so \u201cwithout claim of any sort from Second Party [plaintiff] for damages or otherwise, upon giving Second Party thirty days notice that such allowance will be curtailed or lessened\u201d.\nIt is further alleged that defendant, being in possession as trustee for plaintiff, has sold said property to persons unknown to plaintiff. Defendant refuses to disclose to plaintiff the sum received from the sale, \u201cor to make any accounting of the proceeds of the disposition of said trust property and business\u201d, but has retained the proceeds with intent \u201cto defraud the plaintiff of said property and the fruits thereof\u201d, and of the sum of $350 a month. Ever since January 1, 1933, defendant has failed to pay this sum to plaintiff. The complaint was filed on October 9, 1934.\nPlaintiff seeks to hold defendant to account for the proceeds of property which, in the theory of plaintiff, defendant held in trust for her. It is alleged that the business was transferred to defendant by instrument in writing which was composed by defendant and is now in her possession. The terms of the instrument are not described. There is no allegation that it set up a trust.\nThe agreement for payment of $350 a month to plaintiff is set forth in haec verba in the complaint. We have heretofore summarized its provisions in setting forth the allegations of the complaint. Plaintiff does not seek a reformation of said instrument to express a trust. The only particular in which she alleges it failed to embody their understanding is that the expressed consideration of love and affection for defendant\u2019s promise of monthly payments to plaintiff was not the true consideration, which was the transfer by plaintiff of her business to defendant. This agreement does not provide for payment of the $350 from the business. It contains no reference whatsoever to the business. In the light of plaintiff\u2019s allegation that the consideration for defendant\u2019s agreement was the transfer by plaintiff of her business, the terms of said agreement are inconsistent with a transfer of said business in trust to defendant, and consistent only with an absolute transfer. Plaintiff may have expected that the sum of $350 would in fact be paid in whole or in part from the proceeds of the business. But defendant\u2019s agreement was not to hold and manage said business as trustee for plaintiff, but to pay plaintiff $350 a month without reference to the business. The allegations of the complaint to the effect that defendant agreed to hold and operate said business in trust for plaintiff\u2019s benefit, are negatived by the terms of the written contract to which their agreement was reduced, which is set forth in the complaint.\nBut it does not follow from the fact that plaintiff fails to allege a trust based on agreement therefor, either written or oral, between her and her sister, that the complaint fails to state a cause of action. Constructive trusts are implied by law to prevent fraud in the absence of an agreement for a trust. Constructive trusts are \u201cfraud rectifying\u201d trusts, and not \u201cintent-enforcing\u201d trusts. (Costigan, The Classification of Trusts as Express, Resulting and Constructive, 27 Harvard Law Rev. 437; 3 Bogert, Trusts and Trustees, p. 1453, sec. 471.)\nThe consideration for the transfer of the business to defendant, as alleged in the complaint, was defendant\u2019s promise to pay plaintiff $350 a month for her support.. Plaintiff alleges that since January 1, 1933, defendant has failed to pay her said sum. Ordinarily a grantor who has executed a deed absolute or other executed transfer in consideration of promises of the grantee is not entitled to rescind upon failure of consideration arising from the grantee\u2019s failure to fulfill his promises, but is limited to his right of action for damages for breach of contract. (Lawrence v. Gayetty, 78 Cal. 126 [20 Pac. 382, 12 Am. St. Rep. 29] ; Williams v. Reich, 123 Cal. App. 128, 131 [10 Pac. (2d) 1030] ; 4 Cal. Jur. 785.) However, an exception to this rule is made in many jurisdictions where the consideration for the deed or transfer is the grantee\u2019s promise to support the grantor. (5 Pomeroy\u2019s Equity Jurisprudence, 2d ed., p. 4755, sec. 2108; note, 34 A. L. R. 136; 25 Cal. Jur. 173; 4 R. C. L. 509; 6 Cal. Law Rev. 309.) The reasons assigned for this exception are various, that the remedy of legal relief by periodic suits for damages is manifestly inadequate; that the grantee\u2019s failure to perform his obligation gives rise to a legal presumption of fraudulent intent at the time of procuring the conveyance; that the grantee\u2019s promise is a condition subsequent on breach of which the grantor has the right of reentry. (5 Pomeroy\u2019s Equity Jurisprudence, supra; 6 Cal. Law Rev. 309.)\nIn the instant case defendant\u2019s promise to pay plaintiff $350 a month is not unconditional. The agreement, expressly provides that if defendant\u2019s income is curtailed she may lower the allowance without any claim of plaintiff for damages or otherwise, upon giving plaintiff thirty days\u2019 notice. Plaintiff alleges that since January 1, 1933, defendant has failed to pay her the sum of $350 as provided in the agreement. She does not allege whether defendant has given her notice of curtailment of the allowance. If it be conceded that plaintiff, in order to set forth a breach of contract for her support, should have alleged that defendant failed to give notice, and that allegations as to such notice were not a matter of defense, nevertheless we are of the view that the complaint states a cause of action.\nPlaintiff and defendant are sisters. The relation between sisters is not presumed to be confidential, as is the relation between husband and wife, parent and child, attorney and client, but a confidential relation between sisters may be shown to exist. (Odell v. Moss, 130 Cal. 352, 356 [62 Pac. 555]; Id., 137 Cal. 542 [70 Pac. 547] ; Cox v. Schnerr, 172 Cal. 371, 378 [156 Pac. 509]; 12 Cal. Jur. 716, 822.) Blood relationship is an important factor in determining whether in fact a confidential relationship existed. (Odell v. Moss, supra.) Where it is established as a fact that a confidential relation exists between sisters, the rules governing confidential relations apply, and a presumption of undue influence arises from any transaction by which the person in the superior position gains an advantage over the other. (Odell v. Moss, supra; Brison v. Brison, 75 Cal. 525 [17 Pac. 689, 7 Am. St. Rep. 189] ; Brown v. Canadian Industrial Alcohol Co., 209 Cal. 596, 597 [289 Pac. 613]; 12 Cal. Jur. 711, 818-820; sec. 2235, Civ. Code.) Such transactions are constructively fraudulent, and the burden is east upon the party who has gained the advantage to show fairness and good faith in all respects. (Cox v. Schnerr, supra; Magee v. Brenneman, 188 Cal. 562, 567 [206 Pac. 37] ; Campbell v. Genshlea, 180 Cal. 213 [180 Pac. 336].)\nIn the instant case it is expressly alleged that defendant assumed a relation of personal confidence with plaintiff, and plaintiff reposed full confidence in defendant. Giving full credence to the allegations of the complaint, as we must in passing on the demurrer thereto, it appears that the effect of the transfer by plaintiff to defendant of a business alleged by plaintiff to be of the reasonable value of $15,000 left plaintiff \u201cwith no income of her own\u201d. The agreement signed by defendant so recites. In consideration of the transfer to her defendant did not agree absolutely and unconditionally to pay plaintiff $350 a month, but reserved the right to lower said allowance for any period of time upon giving thirty days\u2019 notice, without any claim of any sort from plaintiff for damages or otherwise. It is readily apparent plaintiff must have reposed great confidence in defendant to have been willing to transfer her business to defendant, and thus leave herself without means of support, in reliance on this qualified promise of defendant. Plaintiff alleges that defendant retains the proceeds of the sale of the business, with intent to defraud plaintiff \u00f3f said property and of the sum of $350 a month. The transaction set forth in the complaint is governed by the rules pertaining to persons occupying confidential relations, and is presumed to be fraudulent without other allegations of fraud in the complaint. Presumptions of law need not be averred in the complaint. (Henke v. Eureka Endowment Asn. of California, 100 Cal. 429 [34 Pac. 1089]; Cuthill v. Peabody, 19 Cal. App. 304 [125 Pac. 926]; Wright v. Western States L. Ins. Co., 61 Cal. App. 488 [214 Pac. 990].) The burden is cast upon defendant to allege and prove the fairness of the transaction.\nWhere a transfer has been obtained through fraud, actual or constructive, it will be set aside at the instance of the grantor, and the grantee will be deemed to hold as a constructive trustee for the grantor. (More v. More, 133 Cal. 489 [65 Pac. 1044, 66 Pac. 76] ; Donnelly v. Rees, 141 Cal. 56 [74 Pac. 433]; Pacific Nat. Bank v. Corona Nat. Bank, 113 Cal. App. 366, 370 [298 Pac. 144]; 3 Bogert, Trusts and Trustees; p. 1456, sec. 472; p. 1464, sec. 473; 25 Cal. Jur. 146.) Where the property.has been sold, as alleged in the instant complaint, the grantor may hold the grantee for the proceeds of the sale. (Noble v. Noble, 198 Cal. 129 [243 Pac. 439, 43 A. L. R. 1235]; Corey v. Struve, 170 Cal. 170 [149 Pac. 48]; sec. 2237, Civ. Code; 25 Cal. Jur. 207.) Or he may sue for the reasonable value of the trust property. (Lasher v. Faw, 209 Cal. 726, 735 [289 Pac. 821]; Swan v. Talbot, 152 Cal. 142 [94 Pac. 238, 17 L. R. A. (N. S.) 1066]; 4 Cal. Jur. 798; 25 Cal. Jur. 206; 3 Bogert, Trusts and Trustees, p. 1463, sec. 472.)\nThe complaint is framed on the theory of an express agreement by defendant to hold the property in trust for plaintiff, which theory is revealed to be untenable by the written agreement set forth in the complaint, rather than with the object of setting up a constructive trust based on fraud or undue influence in the procurement of the contract. But a complaint is invulnerable to general demurrer if on any theory it states a cause of action. (Zellner v. Wassman, 184 Cal. 80 [193 Pac. 84]; Martin v. Hall, 219 Cal. 334 [26 Pac. (2d) 288] ; Harris & Hull v. McCarty etc. Corp., 102 Cal. App. 461 [283 Pac. 111].) In Martin v. Hall, supra, cross-complainant sued to recover damages for breach of contract, with a prayer for general relief. The instrument relied on was too uncertain and incomplete to constitute a binding contract, or give rise to a cause of action for damages for breach of contract. But by reason of this uncertainty cross-complainant was entitled to recover the sum of $5,000 paid upon the incomplete agreement.\nDefendant did not demur specially on the ground that the complaint was uncertain or ambiguous in that it was framed on the theory of an express trust, and contained, allegations appropriate to such a trust, when in fact it set forth only a constructive trust. Specification must be made of the grounds on which a complaint is subject to special demurrer. (21 Cal. Jur. 113, citing cases.) As to the' grounds of special demurrer urged by defendant, we are of the view that said grounds are not well taken, and defendant states in her motion to dismiss the appeal taken by plaintiff from the judgment that she \u201crests solely upon the general demurrer to the complaint. If the complaint states a cause of action respondent concedes that the cause ought to be reversed.\u201d\nThe judgment entered for defendant after sustaining of the demurrer is reversed.\nCurtis, J., Langdon, J., Thompson, J., and Waste, C. J., concurred.",
+        "type": "majority",
+        "author": "SEA WELL, J."
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "[L. A. No. 15106.\nIn Bank.\nOctober 20, 1936.]\nJESSICA A. JOHNSON, Appellant, v. EDITH BOYDSTON CLARK, Respondent.\nH. A. I. Wolch for Appellant.\nRobert J. Sullivan for Respondent."
+  },
+  "file_name": "0529-01",
+  "first_page_order": 571,
+  "last_page_order": 579
+}

@@ -1,0 +1,259 @@
+{
+  "id": 4669486,
+  "name": "COUNTY OF SAN LUIS OBISPO, Plaintiff and Respondent, v. NATHANIEL J., a Minor, etc., Defendant and Appellant",
+  "name_abbreviation": "County of San Luis Obispo v. Nathaniel J.",
+  "decision_date": "1996-11-04",
+  "docket_number": "No. B100055",
+  "first_page": "842",
+  "last_page": "846",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "50 Cal. App. 4th 842"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "482 N.Y.S.2d 540",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.2d",
+      "pin_cites": [
+        {
+          "page": "541"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "106 A.D.2d 448",
+      "category": "reporters:state",
+      "reporter": "A.D.2d",
+      "case_ids": [
+        3402627,
+        3398966
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ad2d/106/0448-01",
+        "/ad2d/106/0448-02"
+      ]
+    },
+    {
+      "cite": "155 Misc.2d 703",
+      "category": "reporters:state",
+      "reporter": "Misc. 2d",
+      "case_ids": [
+        907629
+      ],
+      "weight": 2,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "289-290"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/misc2d/155/0703-01"
+      ]
+    },
+    {
+      "cite": "499 N.W.2d 515",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.2d",
+      "case_ids": [
+        10622781
+      ],
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "518"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nw2d/499/0515-01"
+      ]
+    },
+    {
+      "cite": "149 Wis.2d 349",
+      "category": "reporters:state",
+      "reporter": "Wis. 2d",
+      "case_ids": [
+        8667813
+      ],
+      "weight": 2,
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "276-277"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wis-2d/149/0349-01"
+      ]
+    },
+    {
+      "cite": "252 Kan. 646",
+      "category": "reporters:state",
+      "reporter": "Kan.",
+      "case_ids": [
+        1507555
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "1278"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/kan/252/0646-01"
+      ]
+    },
+    {
+      "cite": "226 Cal.Rptr. 361",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "181 Cal.App.3d 245",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2193061
+      ],
+      "pin_cites": [
+        {
+          "page": "261"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/181/0245-01"
+      ]
+    },
+    {
+      "cite": "279 Cal.Rptr. 94",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "228 Cal.App.3d 1040",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6037086
+      ],
+      "pin_cites": [
+        {
+          "page": "1045"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/228/1040-01"
+      ]
+    },
+    {
+      "cite": "38 Cal.Rptr.2d 18",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 Cal.App.4th 1838",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1125805
+      ],
+      "pin_cites": [
+        {
+          "page": "1841"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/31/1838-01"
+      ]
+    },
+    {
+      "cite": "44 Cal.Rptr.2d 197",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 Cal.App.4th 1217",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6045469
+      ],
+      "pin_cites": [
+        {
+          "page": "1225"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/37/1217-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 562,
+    "char_count": 8380,
+    "ocr_confidence": 0.919,
+    "pagerank": {
+      "raw": 1.3722820503858457e-07,
+      "percentile": 0.6385281535718877
+    },
+    "sha256": "b7c16f6c5ea6fe2a38c89578ef63e7a86cd29156ad9749626f4b40d83a041010",
+    "simhash": "1:57e8332a7713aed0",
+    "word_count": 1338
+  },
+  "last_updated": "2024-02-27T22:38:49.010612+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "COUNTY OF SAN LUIS OBISPO, Plaintiff and Respondent, v. NATHANIEL J., a Minor, etc., Defendant and Appellant."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nGILBERT, J.\nVictims have rights. Here, the victim also has responsibilities.\nA 34-year-old woman seduces a 15-year-old boy and becomes pregnant. She gives birth to a daughter and thereafter applies for Aid to Families with Dependent Children. Is the child\u2019s father obligated to pay child support even though he is a victim of statutory rape? (Pen. Code, \u00a7 261.5, subd. (d).) We conclude he is liable for child support.\nDefendant Nathaniel J. appeals a judgment establishing paternity and reserving an order of child support. We affirm.\nFacts\nOn January 20, 1995, Ricci Jones gave birth to a daughter. The child\u2019s father, Nathaniel J., was 15 years old when Jones conceived the child. Jones then was 34 years old.\nUpon complaint, San Luis Obispo police officers investigated Jones\u2019s unlawful sexual intercourse with Nathaniel J. (Pen. Code, \u00a7 261.5, subd. (d).) During an interview with a police officer, Nathaniel J. described the sexual intercourse as \u201ca mutually agreeable act.\u201d The San Luis Obispo County prosecutor prosecuted Jones and obtained a conviction of unlawful sexual intercourse with a minor.\nThe San Luis Obispo County District Attorney\u2019s office sought child support and welfare reimbursement from Nathaniel J. (Welf. & Inst. Code, \u00a7\u00a7 11350, 11350.1, 11475.1.) Nathaniel J., by a guardian ad litem, admitted paternity but contended he was not required to pay child support because he was a victim of statutory rape. (Pen. Code, \u00a7 261.5, subd. (d).) The trial court ruled that paternity was established and reserved an order of child support. Presumably when Nathaniel J. reaches majority or completes his schooling, the court will reassess his ability to provide support.\nNathaniel J. appeals and contends exacting child support from a victim of statutory rape violates public policy. He also argues that the procedure followed herein denied him due process of law.\nDiscussion\nI.\nNathaniel J. asserts that public policy protects him from the effects of sexual exploitation by an adult. (Angie M. v. Superior Court (1995) 37 Cal.App.4th 1217, 1225 [44 Cal.Rptr.2d 197] [strong public policy protects minors from sexual exploitation].) He points out that strong public policy inheres in penal statutes criminalizing sexual exploitation of minors. (E.g., Pen. Code, \u00a7\u00a7 261.5, 288a, 273f, 288.2, 310.5, 311.1.)\nNathaniel J. contends the reserved child support order \u201cis exactly the exploitation which the Legislature intended to prevent\u201d because it inflicts economic loss on a crime victim. He points to the constitutional declaration that \u201call persons who suffer losses as a result of criminal activity shall have the right to restitution from the persons convicted of the crimes for losses they suffer.\u201d (Cal. Const., art. I, \u00a7 28, subd. (b).) Nathaniel J. adds that the child will not suffer because she will receive welfare support. We reject these contentions.\nCalifornia law provides that every child has a right to support from both parents. (Fam. Code, \u00a7\u00a7 3900, 3901 [former Civ. Code, \u00a7\u00a7 196, 196a, 242]; County of Shasta v. Caruthers (1995) 31 Cal.App.4th 1838, 1841 [38 Cal.Rptr.2d 18].) Family Code section 3900 provides that, subject to other statutes governing support, the father and mother of a child bear \u201cequal responsibility\u201d to support the child.\nThe law should not except Nathaniel J. from this responsibility because he is not an innocent victim of Jones\u2019s criminal acts. After discussing the matter, he and Jones decided to have sexual relations. They had sexual intercourse approximately five times over a two-week period.\nIn an action to impose vicarious liability upon a minor\u2019s parents, Cynthia M. v. Rodney E. (1991) 228 Cal.App.3d 1040, 1045 [279 Cal.Rptr. 94], held a minor\u2019s consent to unlawful sexual intercourse was \u201ca permissible consideration\u201d in denying liability. \u201c[T]here is an important distinction between a party who is injured through no fault of his or her own and an injured party who willingly participated in the offense about which a complaint is made.\u201d (Id., at pp. 1046-1047.) One who is injured as a result of criminal conduct in which he willingly participated is not a typical crime victim. (Id., at p. 1047, fn. 13.) It does not necessarily follow that a minor over the age of 14 who voluntarily engages in sexual intercourse is a victim of sexual abuse. (Planned Parenthood Affiliates v. Van de Kamp (1986) 181 Cal.App.3d 245, 261 [226 Cal.Rptr. 361].)\nAuthorities from other states support imposition of a child support obligation upon a minor who has been the victim of unlawful sexual intercourse. State ex rel. Hermesmann v. Seyer (1993) 252 Kan. 646 [847 P.2d 1273, 1278], held that a 13-year-old boy\u2019s presumed lack of consent to intercourse under criminal statutes was irrelevant in paternity and child support proceedings. \u201cThis State\u2019s interest in requiring minor parents to support their children overrides the State\u2019s competing interest in protecting juveniles from improvident acts, even when such acts may include criminal activity on the part of the other parent.\u201d (Id., at p. 1279.)\nIn re Paternity of J.L.H. (1989) 149 Wis.2d 349 [441 N.W.2d 273, 276-277], held that for purposes of child support, voluntary intercourse may result in voluntary parenthood, although the child\u2019s father was 15 years old. Other states agree. (Jevning v. Cichos (Minn.Ct.App. 1993) 499 N.W.2d 515, 518 [child\u2019s interests in receiving support supersedes economic consequences minor father suffers from statutory rape]; Mercer County DSS v. Alf M. (1992) 155 Misc.2d 703 [589 N.Y.S.2d 288, 289-290] [16-year-old victim of statutory rape legally responsible for child support]; Weinberg v. Omar E. (1984) 106 A.D.2d 448 [482 N.Y.S.2d 540, 541] [age of putative father irrelevant in paternity proceeding and does not excuse support obligation].) We agree with the reasoning and holdings of these decisions.\nII.\nNathaniel J. claims the procedure followed by the trial court denied him due process of law because the district attorney\u2019s noticed motion did not inform him that \u201cin order to exercise his . . . right to trial, he . . . must appear at the hearing on the motion.\" (Welf. & Inst. Code, \u00a7 11350.1, subd. (a).)\nHere the district attorney filed a noticed motion for child support, stating that Nathaniel J. \u201cadmits paternity but disputes liability because he was the victim of [statutory rape].\u201d In accompanying points and authorities, the district attorney stated: \u201cJudgment in Actions Pursuant to Welfare and Institutions Code Sections 11350 and 11350.1 May Be Rendered Pursuant to Noticed Motion.\u201d At the July 19, 1995, hearing at which Nathaniel J. appeared through his attorney, the district attorney stated: \u201c[0]ur office is seeking to establish paternity. We are not seeking a child support order . . . until such time as the minor becomes an adult and is able to pay support.\u201d Nathaniel J. did not request a trial. He requested a continuance to \u201cfind authority\u201d for his defense. He added: \u201cI may want to appeal.\u201d The trial court granted two continuances, amounting to two months. Nathaniel J. appeared by his attorney at further hearings and did not request a trial. He received adequate notice and may not now complain.\nAccordingly, the judgment is affirmed. The parties shall bear their own costs on appeal.\nStone (S. J.), P. J., and Yegan, J., concurred.\nOn November 20, 1996, the opinion was modified to read as printed above.\nPenal Code section 261.5, subdivision (a) provides: \u201cUnlawful sexual intercourse is an act of sexual intercourse accomplished with a person who is not the spouse of the perpetrator, if the person is a minor. . . .\u201d Subdivision (d) provides: \u201cAny person over the age of 21 years who engages in an act of unlawful sexual intercourse with a minor who is under 16 years of age is guilty of either a misdemeanor or a felony . . . .\u201d\nWe grant respondent\u2019s motion to augment the record to include the reporter\u2019s transcripts of the July 19, 1995, and September 6, 1995, hearings.",
+        "type": "majority",
+        "author": "GILBERT, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Patrick J. Perry for Defendant and Appellant.",
+      "Daniel E. Lungren, Attorney General, Roderick E. Walston, Chief Assistant Attorney General, Carol Ann White and Mary A. Roth, Deputy Attorneys General, for Plaintiff and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[No. B100055.\nSecond Dist., Div. Six.\nNov. 4, 1996.]\nCOUNTY OF SAN LUIS OBISPO, Plaintiff and Respondent, v. NATHANIEL J., a Minor, etc., Defendant and Appellant.\nCounsel\nPatrick J. Perry for Defendant and Appellant.\nDaniel E. Lungren, Attorney General, Roderick E. Walston, Chief Assistant Attorney General, Carol Ann White and Mary A. Roth, Deputy Attorneys General, for Plaintiff and Respondent."
+  },
+  "file_name": "0842-01",
+  "first_page_order": 504,
+  "last_page_order": 508
+}

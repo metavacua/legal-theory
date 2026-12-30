@@ -1,0 +1,362 @@
+{
+  "id": 1998561,
+  "name": "CYNTHIA D., Petitioner, v. THE SUPERIOR COURT OF SAN DIEGO COUNTY, Respondent; SAN DIEGO COUNTY DEPARTMENT OF SOCIAL SERVICES, Real Party in Interest",
+  "name_abbreviation": "Cynthia D. v. Superior Court",
+  "decision_date": "1993-06-01",
+  "docket_number": "No. S025807",
+  "first_page": "242",
+  "last_page": "265",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "5 Cal. 4th 242"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "11 Cal.Rptr. 891",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "9 Cal.App.4th 535",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2330143
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/9/0535-01"
+      ]
+    },
+    {
+      "cite": "632 P.2d 198",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1992,
+      "opinion_index": 0
+    },
+    {
+      "cite": "171 Cal.Rptr.2d 637",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1992,
+      "opinion_index": 0
+    },
+    {
+      "cite": "28 Cal.3d 908",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2259733
+      ],
+      "weight": 4,
+      "year": 1992,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/28/0908-01"
+      ]
+    },
+    {
+      "cite": "455 U.S. 745",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11307633
+      ],
+      "weight": 22,
+      "year": 1981,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/455/0745-01"
+      ]
+    },
+    {
+      "cite": "243 Cal.Rptr. 756",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "198 Cal.App.3d 557",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4431397
+      ],
+      "pin_cites": [
+        {
+          "page": "564"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/198/0557-01"
+      ]
+    },
+    {
+      "cite": "42 U.S.C. \u00a7\u00a7 671",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "parenthetical": "a"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 U.S.C. \u00a7 670",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "et seq."
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "441 U.S. 418",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1780484
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "427"
+        },
+        {
+          "page": "331-332"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/441/0418-01"
+      ]
+    },
+    {
+      "cite": "452 U.S. 18",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1313768
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "27"
+        },
+        {
+          "page": "649-650"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/452/0018-01"
+      ]
+    },
+    {
+      "cite": "405 U.S. 645",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11723248
+      ],
+      "weight": 3,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "651"
+        },
+        {
+          "page": "558-559"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/405/0645-01"
+      ]
+    },
+    {
+      "cite": "424 U.S. 319",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12026449
+      ],
+      "weight": 13,
+      "pin_cites": [
+        {
+          "page": "335"
+        },
+        {
+          "page": "33-34"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/424/0319-01"
+      ]
+    },
+    {
+      "cite": "455 U.S. 743",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "28 Stan.L.Rev. 625",
+      "category": "journals:journal",
+      "reporter": "Stan. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "636-637"
+        }
+      ],
+      "opinion_index": 1
+    },
+    {
+      "cite": "12 S.Ct. 1388",
+      "category": "reporters:federal",
+      "reporter": "S. Ct.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "623 P.2d 198",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1982,
+      "opinion_index": 1
+    },
+    {
+      "cite": "171 Cal.Rptr. 637",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1982,
+      "opinion_index": 1
+    },
+    {
+      "cite": "11 Cal.Rptr. 891",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "9 Cal.App.4th 535",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2330143
+      ],
+      "pin_cites": [
+        {
+          "page": "558"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-app-4th/9/0535-01"
+      ]
+    },
+    {
+      "cite": "28 Cal.3d 908",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2259733
+      ],
+      "weight": 4,
+      "year": 1992,
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/28/0908-01"
+      ]
+    },
+    {
+      "cite": "455 U.S. 745",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11307633
+      ],
+      "weight": 3,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "759"
+        },
+        {
+          "page": "610"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/455/0745-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1521,
+    "char_count": 59448,
+    "ocr_confidence": 0.901,
+    "pagerank": {
+      "raw": 1.7386297957867485e-06,
+      "percentile": 0.9936332195429154
+    },
+    "sha256": "f432c48b3b2bdd1acdbd44399b7d8e86cf038a67b35b373832fe5730b9eb6771",
+    "simhash": "1:188b651e38a015ce",
+    "word_count": 9595
+  },
+  "last_updated": "2024-02-27T23:03:20.963742+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "CYNTHIA D., Petitioner, v. THE SUPERIOR COURT OF SAN DIEGO COUNTY, Respondent; SAN DIEGO COUNTY DEPARTMENT OF SOCIAL SERVICES, Real Party in Interest."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nPANELLI, J.\nThis is one of several cases we have taken to resolve recurring issues involving juvenile dependency proceedings pursuant to Welfare and Institutions Code section 300 et seq. The sole issue raised in the petition for review in this case is a due process challenge to the statutory provisions that allow termination of parental rights based on a lesser standard of proof than clear and convincing evidence. The Court of Appeal found the provisions to be constitutional. We affirm.\nFacts\nOnly a skeletal statement of facts is necessary since the question presented is legal rather than factual in nature. A dependency petition was filed in April 1989 on behalf of Sarah D. (minor) by the San Diego County Department of Social Services (DSS) alleging that Cynthia D. (mother) was unable to protect minor from molestation and nonaccidental injury and that mother used narcotics and/or dangerous drugs. (\u00a7 300, subd. (b).) Juvenile court jurisdiction was found, and minor was declared a dependent of the juvenile court in June 1989. Minor was initially placed in the home of a relative, but a supplemental petition was filed when the relative became unable to care for minor. The court found the allegation in the supplemental petition true by clear and convincing evidence, and minor was placed with a foster family, with whom she still resides. The foster parents have been approved to adopt minor in the event she becomes eligible for adoption.\nFollowing several review hearings, an 18-month review hearing was held on May 29, 1991. At that time, based on a preponderance of the evidence, the court found that return of minor to mother\u2019s custody would create a substantial risk of detriment to minor, that reasonable reunification services had been provided mother, and that the matter should be set for a selection and implementation hearing under section 366.26 to determine whether the permanent plan for minor should be long-term foster care, guardianship, or adoption.\nA few days before the date set for the section 366.26 hearing, mother filed a petition for writ of mandate/prohibition seeking to have, the Court of Appeal order the trial court to vacate its order setting the section 366.26 hearing and to prohibit it from taking any further action to terminate mother\u2019s parental rights. Mother claimed that the statutory provisions violated due process because they allowed findings of detriment to be made by a preponderance of the evidence rather than by clear and convincing evidence. The Court of Appeal denied relief, and we granted review.\nStatutory History and Framework\n1. Historical Review.\nA review of the history and purpose of the legislation is helpful in understanding the issue presented. In 1979, following several years of hearings and studies, the United States Congress proposed a major revision of the funding of child welfare services. (See 1980 U.S. Code Cong. & Admin. News, at p. 1448.) The legislation was ultimately enacted as the Adoption Assistance and Child Welfare Act of 1980, Public Law No. 96-272. (See 42 U.S.C. \u00a7 670 et seq.) It was designed to \u201clessen the emphasis on foster care placement and to encourage greater efforts to find permanent homes for children either by making it possible for them to return to their families or by placing them in adoptive homes.\u201d (1980 U.S. Code Cong. & Admin. News, at p. 1450.) Public Law No. 96-272 required states, as a condition of federal funding, to enact legislation that mandated active efforts to keep children in their homes if possible, to reunify families if removal proved necessary, and to select permanent plans, including adoption, in a timely fashion if the families could not be reunified. (See 42 U.S.C. \u00a7\u00a7 671 (a)(14), 672, 675.)\nIn 1982, the Legislature passed Senate Bill No. 14 to bring California into compliance with Public Law No. 96-272. (Stats. 1982, ch. 978, p. 3525.) It established a more structured framework for the protection of abused, neglected and abandoned children as dependents of the juvenile court and for services to their families. Among other things, the legislation established a clear and convincing standard for removal of children from their parents (\u00a7 361), reviews every six months (\u00a7\u00a7 364, 366), reunification services (former \u00a7 361, subd. (e); now \u00a7 361.5), and permanency planning hearings for children who could not be returned to a parent within 12 to 18 months (\u00a7 366.25). At the permanency planning hearing the juvenile court could select one of three possible permanent plans: adoption, guardianship, or long-term foster care. If adoption were selected, a separate proceeding in the superior court had to be filed pursuant to Civil Code section 232 to implement the plan.\nThese revisions still fell short of the desired goal. As Justice Brauer observed in a concurring opinion in In re Micah S. (1988) 198 Cal.App.3d 557, 564 [243 Cal.Rptr. 756], there were still lengthy delays, especially when adoption was selected as the permanent plan. Months, or even years, might pass before the separate termination proceeding would be completed in superior court: \u201cThe passage of five or more years from initial removal of the child from its home to ultimate resolution and repose [was] by no means unusual.\u201d (Id. at p. 565 (conc. opn. of Brauer, J.).)\nThe Legislature, acknowledging the problem, established a task force to review and coordinate child abuse reporting statutes, child welfare services, and dependency court proceedings. (Stats. 1986, ch. 1122, p. 3972.) The task force was comprised of a broad-based group of experts appointed by the Senate Select Committee on Children and Youth. Based on the work and recommendations of the task force, the Legislature passed Senate Bill No. 243 in 1987 (Stats. 1987, ch. 1485, p. 5598) as a comprehensive revision of laws affecting children. (Sen. Select Com. on Children & Youth, SB 1195 Task Force Rep. on Child Abuse Reporting Laws, Juvenile Court Dependency Statutes, and Child Welfare Services (Jan. 1988), p. i [hereafter Task Force Report].)\nSenate Bill No. 243 substantially changed the procedure for permanently severing parental rights in cases where the child is a dependent of the court. It eliminated the need to file a separate Civil Code section 232 proceeding and brought termination of parental rights for dependent children within the dependency process through a selection and implementation hearing pursuant to section 366.26. The task force reasoned that by eliminating the need for a separate action, \u201cminors who are adoptable will no longer have to wait months and often years for the opportunity to be placed with an appropriate family on a permanent basis.\u201d (Task Force Report, supra, p. 10.)\n2. Current System.\nThe juvenile dependency system, as modified by Senate Bill No. 243, begins with section 300, which lists specific situations that will bring a child within the jurisdiction of the juvenile court for dependency proceedings. The former broad language of section 300 was made much more specific in an attempt to \u201censure more uniform application of the law throughout the state and to ensure that court intervention does not occur in situations the Legislature would deem inappropriate.\u201d (Task Force Report, supra, p. 3.)\nA peace officer, probation officer, or social worker, who has reason to believe that a child falls within the definitions set forth in section 300 and is in immediate danger as a result thereof, may remove the child from the home. (\u00a7\u00a7 305, 306.) A petition to have such a child declared a dependent child must be filed within 48 hours excluding nonjudicial days. (\u00a7313; Cal. Rules of Court, rule 1440(a).) A \u201cdetention hearing\u201d must be held by the juvenile court no later than the next judicial day. (\u00a7 315; Cal. Rules of Court, rule 1440(d).) The parents are entitled to court-appointed counsel to represent them throughout the proceedings if they cannot afford counsel. (\u00a7 317.) At the detention hearing the department of social services bears the burden of making a prima facie showing that the minor comes within section 300 and that there is a need for detention under specified conditions. (\u00a7 319.) The court must make findings regarding whether reasonable efforts were made \u201cto prevent or eliminate the need for removal of the minor from his or her home\u201d and, if the minor is to be detained, must order services \u201cto be provided as soon as possible to reunify the minor and his or her family if appropriate.\u201d (\u00a7 319.)\nThe court must set a hearing on the dependency petition within 15 days of the detention order when the minor is detained. (\u00a7 334; Cal. Rules of Court, rule 1447(b).) This is commonly referred to as a jurisdictional hearing since it is at this hearing that the court determines whether the allegations in the petition that the minor comes within section 300, and thus within the juvenile court\u2019s jurisdiction, are true. (\u00a7 355.) Jurisdictional findings must be made by at least a preponderance of the evidence. (\u00a7 355; Cal. Rules of Court, rule 1450(f).)\nWhen the court has found jurisdiction under section 300, it then must conduct a disposition hearing. (\u00a7 358; Cal. Rules of Court, rules 1451, 1455.) If the court declares the child to be a dependent child of the juvenile court, it then considers whether the child may remain with the parents or whether the child must be removed from the parents pursuant to section 361, subdivision (b). At the dispositional hearing, the standard of proof for removal from a custodial parent is clear and convincing evidence. (\u00a7361, subd. (b); Cal. Rules of Court, rule 1456(c).)\nIf the child is removed from the parents\u2019 custody, the court must make orders regarding reunification services. (\u00a7 361.5.) The court must also notify the parents that their parental rights may be terminated if they do not reunify within 12 months. (Ibid.; Cal. Rules of Court, rule 1456(f).) The parents have the right to challenge both the jurisdictional and dispositional findings and orders on appeal. (\u00a7 395.)\nThereafter the juvenile court must review the case at least once every six months. (\u00a7 366.) At these review hearings there is a statutory presumption that the child will be returned to parental custody unless the court finds by a preponderance of the evidence that \u201cthe return of the child would create a substantial risk of detriment to the physical or emotional well-being of the minor.\u201d The department of social services, not the parent, bears the burden of establishing that detriment. (\u00a7\u00a7 366.21, subds. (e), (f), 366.22, subd. (a).) The court must also determine whether reasonable reunification services have been offered. (Ibid.)\nAt the 12-month review, if the court does not return the child and finds that there is no substantial probability of return to the parent within 18 months of the original removal order, the court must terminate reunification efforts and set the matter for a hearing pursuant to section 366.26 for the selection and implementation of a permanent plan. (\u00a7 366.21, subd. (g).) Even then, the court must determine by clear and convincing evidence that reasonable reunification services have been provided or offered to the parents. (\u00a7 366.21, subd. (g)(1).) If the child is not returned to the parents at the 18-month review, the court must set the matter for a section 366.26 hearing.\nThe selection and implementation hearing pursuant to section 366.26 is to be heard within 120 days of the hearing from which it was set. (\u00a7\u00a7 361.5, subd. (f), 366.21, subds. (e), (g), 366.22, subd. (a).) The court may terminate parental rights \u201conly if it determines by clear and convincing evidence that it is likely that the minor will be adopted.\u201d (\u00a7 366.26, subd. (c)(1).) If the court so determines, the findings, \u201cpursuant to Section 366.21 or Section 366.22 that a minor cannot or should not be returned to his or her parent or guardian, shall then constitute a sufficient basis for termination of parental rights unless the court finds that termination would be detrimental to the minor\u201d due to any of certain specified circumstances. (\u00a7 366.26, subd. (c).)\nThus, in order to terminate parental rights, the court need only make two findings: (1) that there is clear and convincing evidence that the minor will be adopted; and (2) that there has been a previous determination that reunification services shall be terminated. According to the task force, \u201cthe critical decision regarding parental rights will be made at the dispositional or review hearing, that is, that the minor cannot be returned home and that reunification efforts should not be pursued. In such cases, the decision to terminate parental rights will be relatively automatic if the minor is going to be adopted.\u201d (Task Force Report, supra, p. 11.) The task force\u2019s intent was \u201cto eliminate duplication between the regular review hearings and the termination hearing. Therefore, the decisions made at the review hearing regarding reunification are not subject to relitigation at the termination hearing. This hearing determines only the type of permanent home.\u201d (Task Force Report, supra, p. 12.)\nArgument\nMother contends that the previously described statutory framework violates due process because it allows a parent\u2019s rights to be terminated based on a finding by a preponderance of the evidence that return of the child to parental custody would create a substantial risk of detriment to the child. She maintains that due process requires that the finding be made by clear and convincing evidence and relies on Santosky v. Kramer (1982) 455 U.S. 745 [71 L.Ed.2d 599, 102 S.Ct. 1388] and In re Angelia P. (1981) 28 Cal.3d 908 [171 Cal.Rptr.2d 637, 632 P.2d 198] as support for that proposition. Similar claims have been made by parents in other cases, with varying results. The Court of Appeal in In re Heather B. (1992) 9 Cal.App.4th 535 [11 Cal.Rptr. 891] aptly described Santosky as follows:\n\u201cIn Santosky v. Kramer, supra, 455 U.S. 745, the United States Supreme Court considered New York\u2019s procedures for the termination of parental rights upon a determination that a child was \u2018permanently neglected.\u2019 Under New York law a child could be removed from parental custody upon a finding of neglect and the parental relationship could be severed upon a finding of permanent neglect. Permanent neglect would be shown by evidence that the child had been in state custody for a year or more, the state had made diligent efforts to encourage and strengthen the parental relationship, but the parents failed substantially and continuously or repeatedly to maintain contact with the child or to plan for his or her future although physically and financially able to do so.\u201d (Id. at p. 748 [71 L.Ed.2d at p. 603].) These findings were to be proven by a \u2018\u201cfair preponderance of the evidence.\u201d \u2019 (Ibid.)\n\u201cIn Santosky, by a five-to-four decision, the high court found that the New York procedure did not comport with due process requirements. The court noted that the function of a standard of proof is to instruct the fact finder concerning the degree of confidence he or she should have in the correctness of factual conclusions for a particular type of adjudication. (455 U.S. at pp. 754-755 [71 L.Ed.2d at pp. 607-608].) This reflects the weight of the private and public interests affected as well as a societal judgment about how the risk of error should be distributed between the parties. {Ibid.) In a civil dispute over monetary damages the preponderance of the evidence standard reflects society\u2019s minimal concern with the outcome and a conclusion that the parties should bear the risk of error in roughly equal fashion. {Ibid.) Parental rights, on the other hand, are a fundamental liberty interest and the standard of proof required in an action to terminate such rights requires a balancing of the private interests affected, the risk of error created by the state\u2019s chosen procedure, and the countervailing governmental interest supporting the procedure. (Id. at pp. 753-754 [71 L.Ed.2d at pp. 606-607].)\n\u201cOn the first factor, the private interests affected, the court noted that parental rights are fundamental and that the state sought not merely to infringe, but to end those interests. (Santosky v. Kramer, supra, 455 U.S. at pp. 758-759 [71 L.Ed.2d at p. 610].) The child and his or her foster parents are \u2018deeply interested\u2019 in the outcome, \u2018[b]ut at the factfinding stage of the New York proceeding, the focus emphatically is not on them. [j[] The factfinding does not purport\u2014and is not intended\u2014to balance the child\u2019s interest in a normal family home against the parents\u2019 interest in raising the child. Nor does it purport to determine whether the natural parents or the foster parents would provide the better home. Rather, the factfinding hearing pits the State directly against the parents.\u2019 (Id. at p. 759 [71 L.Ed.2d at p. 610].) Until the state has established parental unfitness it cannot assume that the interests of the child and his or her parents diverge and until such time parent and child share an interest in preventing an erroneous termination of the relationship. (Id. at p. 760 [71 L.Ed.2d at p. 611].) The Santosky court concluded that the balance of private interests strongly favored heightened procedural protections. (Ibid.)\n\u201cConcerning the second factor, the risk of error in the chosen procedure, the court held that a New York permanent neglect proceeding is an adversary contest between the state and a child\u2019s natural parents, and that in such circumstances the relevant question is whether a preponderance of the evidence standard fairly allocates the risk of an erroneous factfinding between these two parties. (Santosky v. Kramer, supra, 455 U.S. at p. 761 [71 L.Ed.2d at p. 612].) The court found that several aspects of the New York procedure combined to magnify the risk of an erroneous determination, including imprecise substantive standards which left determinations unusually open to subjective standards; the fact that the court possessed unusual discretion to underweigh probative evidence favoring the parent; the state\u2019s greater ability to assemble its case; the fact that the state had the power to shape the historical events that formed the basis for termination; and the lack of any \u2018double jeopardy\u2019 defense against repeated state termination efforts. (Id. at pp. 762-764 [71 L.Ed.2d at pp. 612-613].) The court concluded that increasing the burden of proof is one way to impress the fact finder with the importance of the decision and thereby reduce the chances of an erroneous determination. (Ibid.)\n\u201cWith respect to this second factor the high court addressed the conclusion of the New York courts that the preponderance standard properly allocated the risk of error between the parents and the child. The court found this view to be fundamentally mistaken. (Santosky v. Kramer, supra, 455 U.S. at p. 765 [71 L.Ed.2d at p. 614].) That theory assumed that termination would invariably benefit the child, which the court found to be a hazardous assumption at best in view of the lack of assurance that termination would result in adoption and evidence that after termination many New York children entered the limbo of long-term foster placement. (Id. at p. 765, especially fn. 15 [71 L.Ed.2d at p. 614].) In any event, under New York\u2019s procedure the consequence of an erroneous determination for the child was the preservation of an \u2018uneasy status quo\u2019 and this risk did not weigh heavily against the parents\u2019 risk of erroneous termination of parental rights. (Id. at pp. 765-766 [71 L.Ed.2d at pp. 614-615].)\n\u201cOn the third factor, the governmental interest supporting the procedure, the court identified the state\u2019s interests as the parens patriae interest in preserving and promoting the welfare of the child and a fiscal and administrative interest in reducing the cost and burden of such proceedings. (Santosky v. Kramer, supra, 455 U.S. at pp. 766-767 [71 L.Ed.2d at p. 615].) Where there is still reason to believe that a positive, nurturing parent-child relationship exists the parens patriae interest favors preservation rather than termination of parental bonds. Moreover, the court concluded, an elevated standard of proof would not unduly burden New York\u2019s fact finders. (Ibid.)\" (In re Heather B., supra, 9 Cal.App.4th at pp. 550-552.)\nOur decision in In re Angelia P., supra, 28 Cal.3d 908, preceded Santosky v. Kramer. In re Angelia P. dealt with a proceeding brought under Civil Code section 232 to terminate parental rights for parental neglect. We rejected a claim that proof beyond a reasonable doubt rather than the legislatively prescribed clear and convincing evidence standard should be required for termination of parental rights under Civil Code section 232. We held that the clear and convincing evidence standard appropriately balanced the interests involved: \u201c(1) the parent and child in a continuing familial relationship; (2) the parent in preserving the integrity and privacy of the family unit, free of state intervention and social stigma attached to either parent or child; (3) the child in a permanent, secure, stable, and loving environment; and (4) the state in protecting the child.\u201d (In re Angelia P., supra, 28 Cal.3d at p. 919.)\nTurning to the current statutory scheme, section 366.26 cannot properly be understood except in the context of the entire dependency process of which it is part. Unlike the termination hearings evaluated in Santosky v. Kramer, supra, 455 U.S. 745, and In re Angelia P., supra, 28 Cal.3d 908, the purpose of the section 366.26 hearing is not to accumulate further evidence of parental unfitness and danger to the child, but to begin the task of finding the child a permanent alternative family placement. By the time dependency proceedings have reached the stage of a section 366.26 hearing, there have been multiple specific findings of parental unfitness, Except for a temporary period, the grounds for initial removal of the child from parental custody have been established under a clear and convincing standard (see \u00a7 361, subd. (b)); in addition, there have been a series of hearings involving ongoing \u2022 reunification efforts and, at each hearing, there was a statutory presumption that the child should be returned to the custody of the parent. (\u00a7\u00a7 366.21, subds. (e), (f), 366.22, subd. (a).) Only if, over this entire period of time, the state continually has established that a return of custody to the parent would be detrimental to the child is the section 366.26 stage even reached.\nWe therefore conclude that the three factors relied upon in Santosky v. Kramer, supra, 455 U.S. 745, to require an elevated standard of proof do not compel the use of that standard in this case under our statutory scheme.\nThe first factor\u2014the private interest affected\u2014was said in Santosky v. Kramer to weigh heavily in favor of the natural parent at \u201cthe factfinding stage\u201d of a state-initiated permanent neglect proceeding in which it is the burden of the state to show that \u201cthe natural parents are at fault.\u201d (Santosky v. Kramer, supra, 455 U.S. at p. 759 [71 L.Ed.2d at p. 610].) \u201c[U]ntil the State proves parental unfitness, the child and his parents share a vital interest in preventing erroneous termination of their natural relationship.\u201d (Id. at p. 760 [71 L.Ed.2d at pp. 610-611].)\nThe present California scheme is significantly different. It is not the purpose of the section 366.26 hearing to show parental inadequacy, which had to have been previously established, and there is no burden on the petitioning agency to show at the section 366.26 hearing that the parents are \u201cat fault.\u201d The number of previous findings of \u201cfault,\u201d coupled with the seriousness of the resulting danger to the minor, most clearly differentiate the section 366.26 hearing from the termination hearing in Santosky v. Kramer. A parent whose conduct has already and on numerous occasions been found to grievously endanger his or her child is no longer in the same position as a parent whose neglect or abuse has not so clearly been established. At this point the interests of the parent and child have diverged, and the child\u2019s interest must be given more weight. Because section 366.26 contemplates termination of parental rights only when there is clear and convincing evidence that the child is likely to be adopted, the child\u2019s fundamental interest in the opportunity to experience a stable parent-child relationship is very much at stake at the section 366.26 hearing. In this setting, a burden of proof standard that tilted the evidentiary scales in favor of the parent (as a clear and convincing evidence standard would do) would have the inevitable effect of placing a greater risk on the child than on the parent.\nThe second factor considered in Santosky v. Kramer, supra, 455 U.S. 745, was the risk of erroneous fact-finding. The New York scheme employed \u201cimprecise substantive standards that leave determinations unusually open to the subjective values of the judge,\u201d thus allowing \u201cunusual discretion to underweigh probative facts that might favor the parent.\u201d (Id. at p. 762 [71 L.Ed.2d at p. 612].) This risk is substantially diminished under our scheme, which emphasizes \u201cpreservation of the family whenever possible.\u201d (\u00a7 300, subd. (j).) Nowhere in our scheme has the Legislature invited value judgments comparable to those described in Santosky. Indeed, our scheme requires: (1) a court finding that \u201cthere is a substantial risk of serious future injury\u201d to the minor in order to establish dependency (\u00a7 300, subd. (a)); (2) a finding by clear and convincing evidence that there is \u201csubstantial danger to the physical health of the minor\u201d in order to remove the child from parental custody (\u00a7 361, subd. (b)(1)); and (3) repeated findings by a preponderance of the evidence that return \u201cwould create a substantial risk of detriment to the physical or emotional well-being of the minor\u201d (\u00a7\u00a7 366.21, subds. (e), (f), 366.22, subd. (a)).\nOne of the reasons the court in Santosky v. Kramer felt it necessary to elevate the government\u2019s burden of proof was the disparity between the litigation resources available to the parties. \u201cThe State\u2019s ability to assemble its case almost inevitably dwarfs the parents\u2019 ability to mount a defense.\u201d (Santosky v. Kramer, supra, 455 U.S. at p. 763 [71 L.Ed.2d at pp. 612-613].) Among other things, the government\u2019s attorney \u201cenjoys full access to all public records concerning the family\u201d and, \u201cbecause the child is already in agency custody, the State even has the power to shape the historical events that form the basis for termination.\u201d (Ibid.) The California dependency statutes, by contrast, provide the parents a much more level playing field. Not only must the court appoint counsel for a parent unable to afford one whenever a petitioning agency recommends out-of-home care (\u00a7317, subd. (b) ), but such counsel must continue to represent the parent \u201cat all subsequent proceedings\u201d \u201c. . . unless relieved by the court upon the substitution of other counsel or for cause.\u201d (\u00a7 317, subd. (d).) Counsel for the parents are required to be given \u201caccess to all records relevant to the case which are maintained by state or local public agencies\u201d or \u201cby hospitals or by other medical or nonmedical practitioners or by child care custodians . . . .\u201d (\u00a7 317, subd. (f).) The petitioning agency has diminished power \u201cto shape tibe historical events that form the basis for termination\u201d because it must not only produce clear and convincing evidence that initial removal is necessary but additionally persuade the court that the agency made \u201creasonable efforts ... to prevent or to eliminate the need for removal. . . .\u201d (\u00a7 361, subd. (c) .) Finally, if the child is removed, there is a statutory presumption that he or she will be returned, with the burden on the state to persuade the court otherwise on multiple occasions. (See, e.g., \u00a7 366.21, subd. (e).)\nThe third factor considered in Santosky v. Kramer, supra, 455 U.S. 745, was the governmental interest supporting the procedure\u2014the state\u2019s parens patriae interest in preserving and promoting the welfare of the child, and the state\u2019s fiscal and administrative interest in reducing the cost and burden of such proceedings. In contrast to Santosky v. Kramer, our dependency statutes endeavor to preserve the parent-child relationship and to reduce the risk of erroneous fact-finding in so many different ways that it would be fanciful to think that these state interests require what in most cases would be a sixth inquiry into whether the severance of parental ties would be detrimental to the child. The number and quality of the judicial findings that are necessary preconditions to termination convey very powerfully to the fact finder the subjective certainty about parental unfitness and detriment required before the court may even consider ending the relationship between natural parent and child.\nBy the time termination is possible under our dependency statutes the danger to the child from parental unfitness is so well established that there is no longer \u201creason to believe that positive, nurturing parent-child relationships exist\u201d (Santosky v. Kramer, supra, 455 U.S. at p. 766 [71 L.Ed.2d at pp. 614-615]), and the parens patriae interest of the state favoring preservation rather than severance of natural familial bonds has been extinguished. At this point, unlike the situations in Santosky v. Kramer and In re Angelia P., it has become clear \u201cthat the natural parent cannot or will not provide a normal home for the child\u201d (455 U.S. at p. 767 [71 L.Ed.2d at pp. 615-616]), and the state\u2019s interest in finding the child a permanent alternate home is fully realized. In light of the earlier judicial determinations that reunification cannot be effectuated, it becomes inimical to the interests of the minor to heavily burden efforts to place the child in a permanent alternative home. By the time of the section 366.26 hearing, no state interest requires further evidence of the consequences to the child of parental unfitness, let alone evidence that meets an elevated standard of proof.\nConsidered in the context of the entire process for terminating parental rights under the dependency statutes, the procedure specified in section 366.26 for terminating parental rights comports with the due process clause of the Fourteenth Amendment because the precise and demanding substantive and procedural requirements the petitioning agency must have satisfied before it can propose termination are carefully calculated to constrain judicial discretion, diminish the risk of erroneous findings of parental inadequacy and detriment to the child, and otherwise protect the legitimate interests of the parents. At this late stage in the process the evidence of detriment is already so clear and convincing that more cannot be required without prejudice to the interests of the adoptable child, with which the state must now align itself. Thus the proof by a preponderance standard is sufficient at this point.\nWe conclude that the standard of proof for termination of parental rights under the child dependency statutes comports with the requirements of due process. Accordingly, we affirm the judgment of the Court of Appeal.\nLucas, C. J., Mosk, 1, Arabian, J., Baxter, J., and George, J., concurred.\nUnless otherwise indicated, all statutory references are to the Welfare and Institutions Code.\nAlthough the Task Force Report was published in January 1988, after the enactment of Senate Bill No. 243, the report states that it \u201cdocuments the intent of the new laws.\u201d (Id., p. i.)\nOur review of the dependency process is limited to those cases in which the child is removed from the home since they are the only ones that carry the potential for termination of parental rights.\nAppointment of counsel previously had been a matter of juvenile court discretion. Senate Bill No. 243 made appointed counsel mandatory when out-of-home placement is involved. (\u00a7 317, subd. (b).)\nThus, to state, as does the dissent, that Sarah was \u201ctemporarily\u201d removed from her mother\u2019s custody, may be misleading.\nThe language differs slightly in section 366.21, subdivision (f). It reads \u201csubstantial risk or detriment\u201d instead of \u201csubstantial risk of detriment,\u201d as stated in section 366.21, subdivision (e) and section 366.22, subdivision (a). The most logical explanation for the difference in language is that the word \u201cor\" is a typographical error; that \u201cor\u201d should have read \u201cof.\u201d\nRequests for judicial notice have been filed by mother and amicus curiae on behalf of mother. (See Evid. Code, \u00a7\u00a7 452, 459.) We grant mother\u2019s request for judicial notice of certain amended versions of Senate Bill No. 243, enacted as Statutes 1987, chapter 1485, and amicus curiae\u2019s request for judicial notice of the court record in In re Sarah D., S026737, a companion case. We deny amicus curiae\u2019s request for judicial notice of the Little Hoover Commission Report, Mending our Broken Children: Restructuring Foster Care in California, and the 1991-92 San Diego Grand Jury Report, entitled, Families in Crisis, Report No. 2, because these reports are irrelevant to the question of the constitutionality of the statutory scheme. (Evid. Code, \u00a7 459, subd. (a).)\nAs previously mentioned, the termination proceeding in In re Angelia P., supra, 28 Cal.3d 908, was pursuant to Civil Code section 232. A Civil Code section 232 proceeding to terminate parental rights is heard in the superior court as a new action in which the superior court must find by clear and convincing evidence the existence of statutorily specified grounds of parental fault. (Civ. Code, \u00a7 232, subd. (c).) The higher standard of proof is appropriate in light of the fact that this is a separate proceeding in which specific findings of fault or detriment are required. The present statutory scheme, by contrast, requires the juvenile court to conduct multiple hearings and findings of detriment before the section 366.26 stage is reached. Thus the Civil Code section 232 proceeding is not comparable to a proceeding pursuant to section 366.26 in which parental rights are terminated. The Civil Code section 232 proceeding bears more similarity to the New York proceeding at issue in Santosky v. Kramer, supra, 455 U.S. 745, than it does to the statutory scheme being evaluated in the present case.\nThis analysis is adapted from a concurring opinion by Kline, J., in the Court of Appeal in In re Michaela C. (Cal.App.).",
+        "type": "majority",
+        "author": "PANELLI, J."
+      },
+      {
+        "text": "KENNARD, J., Dissenting.\nThe majority holds that the family relationship between a parent and a minor child can be irrevocably severed using a \u201cpreponderance of the evidence\u201d test\u2014the minimum possible standard of proof\u2014in proceedings brought in juvenile court to terminate parental rights. I disagree. In my view, the basic requirements of procedural due process do not allow the state to terminate parental rights in such a proceeding without clear and convincing evidence of a substantial risk of detriment to the child.\nI\nSarah D. was born in August 1985. In April 1989, the juvenile court temporarily removed Sarah from the custody and control of her mother, Cynthia D., after a finding that Sarah had suffered, or there was a substantial risk she would suffer, \u201cserious physical harm ... as the result of [Cynthia\u2019s] failure or inability ... to adequately supervise or protect\u201d Sarah. (Welf. & Inst. Code, \u00a7\u00a7 300, subd. (b), 361, subd. (b).)\nThereafter, at a hearing held in May 1991, to reevaluate the status of the temporary removal of Sarah from her mother\u2019s custody, the juvenile court found by a \u201cpreponderance of the evidence\u201d that it would create a substantial risk of detriment to Sarah to return her to her mother, Cynthia. (\u00a7 366.22.) The court then set the matter for a \u201cselection and implementation\u201d hearing pursuant to section 366.26 to devise a permanent placement plan for Sarah. Among the choices available to the court at the \u201cselection and implementation\u201d hearing would be whether Sarah should be freed for adoption by terminating Cynthia\u2019s parental rights with respect to Sarah.\nCynthia immediately challenged the juvenile court\u2019s ruling setting the case for a \u201cselection and implementation\u201d hearing, by filing a petition for a writ of mandate or prohibition in the Court of Appeal. Specifically, Cynthia asked the Court of Appeal to prohibit the trial court from terminating her parental rights with respect to her minor child, Sarah. Cynthia argued that the juvenile court\u2019s use of the lowest evidentiary standard\u2014proof by a preponderance of the evidence\u2014in making its finding of detriment at the 18-month status review hearing conflicted with decisions by this court and by the United States Supreme Court requiring that the dispositive finding necessary to terminate parental rights be made under a heightened \u201cclear and convincing\u201d evidentiary standard. (In re Angelia P. (1981) 28 Cal.3d 908 [171 Cal.Rptr. 637, 623 P.2d 198] [parental unfitness must be proved by clear and convincing evidence]; Santosky v. Kramer (1982) 455 U.S. 745, 759 [71 L.Ed.2d 599, 610, 12 S.Ct. 1388] [same].) The Court of Appeal denied Cynthia writ relief.\nWe granted Cynthia\u2019s petition for review to resolve whether proof by clear and convincing evidence is necessary to terminate parental rights under the juvenile dependency scheme.\nII\nIn 1987, the Legislature enacted Senate Bill No. 243, 1987-1988 Regular Session, which altered aspects of the juvenile dependency law, including the procedures for terminating parental rights in cases involving children who were dependents of the juvenile court. (\u00a7 300 et seq.) The changes reflected the Legislature\u2019s concerns that the statutory grounds for removing children from parental custody were too broad and not uniformly applied; that children removed from parental custody spent long periods of time in foster care placements and frequently were subjected to multiple placements; and that parental rights were being terminated without any certainty that the children would ever be adopted. (Sen. Select Com. on Children & Youth, SB 1195 Task Force Rep. on Child Abuse Reporting Laws, Juvenile Dependency Statutes, and Child Welfare Services (Jan. 1988) [hereafter Task Force Report]; see Wald, State Intervention on Behalf of \u201cNeglected\u201d Children: Standards for Removal of Children From Their Homes, Monitoring the Status of Children in Foster Care, and Termination of Parental Rights (1976) 28 Stan.L.Rev. 625, 636-637.) With these concerns in mind, the Legislature narrowed the categories for initial removal of a child from parental custody (\u00a7\u00a7 300, 361, subd. (b)); mandated that the state provide the parents social services designed to reunify families (\u00a7 361.5); and provided a swift procedure for terminating parental rights to free a child for adoption once the child was under the jurisdiction of the juvenile dependency system (\u00a7\u00a7 366.21, 366.22, 366.26).\nUnder the new dependency statutes, the status of every child temporarily removed from parental custody must be judicially reviewed once every six months for a period of no more than eighteen months. (\u00a7\u00a7 366, 366.21, 366.22. ) If, at the 12-month status review hearing, there is no substantial probability the child will be returned to the parents within the next 6 months, or if at the 18-month status review hearing the child is not returned to the parents, the juvenile court must set the matter for a \u201cselection and implementation\u201d hearing under section 366.26 to develop a plan for permanent placement of the child, either in foster care, a guardianship, or adoption. (\u00a7\u00a7 366.21, subd. (g), 366.22, subd. (a), 366.26.) For young children and those children for whom adoptive parents are available, adoption is usually the preferred placement because it offers the prospect of a secure permanent home. (See In re Heather B. (1992) 9 Cal.App.4th 535, 558 [11 Cal.Rptr. 891].) To free a child for adoption, however, the juvenile court must first terminate the natural parents\u2019 rights in the child. (\u00a7 366.26.)\nTo effectuate the termination of parental rights, the statutory scheme requires the juvenile court to make certain preliminary findings. Thus, at the 12- or 18-month status review hearing, before ordering a section 366.26 \u201cselection and implementation\u201d hearing, the juvenile court must find that the department of social services has offered reasonable reunification services to the child\u2019s parents and that return of the child to parental custody poses \u201ca substantial risk of detriment to the physical or emotional well-being\u201d of the child. (\u00a7\u00a7 366.21, subd. (e), 366.22, subd. (a).) These statutes expressly provide that the \u201csubstantial risk of detriment\u201d need be shown only by a \u201cpreponderance of the evidence.\u201d After making the required findings at the 12- or 18-month status review hearing and setting the matter for a section 366.26 \u201cselection and implementation\u201d hearing, the juvenile court cannot permanently sever parental rights in a child without also finding, by \u201cclear and convincing evidence,\u201d that the child is likely to be adopted. (\u00a7 366.26, subd. (c)(1).) If the court determines that the child is likely to be adopted, however, the court findings made at the earlier 12- or 18-month status review hearing that the child should not be returned to parental custody shall then, in the words of the statute, \u201cconstitute a sufficient basis for the termination of parental rights unless the court finds that termination would be detrimental\u201d to the child. (\u00a7 366.26, subd. (c)(1).)\nThus, so long as the minor child is likely to be adopted, the actual court order terminating parental rights is essentially \u201cautomatic\u201d at the later section 366.26 hearing. (Task Force Report, supra, p. 11.) As the Task Force Report points out, the \u201ccritical decision regarding parental rights\u201d under the child dependency scheme is not made when the juvenile court actually terminates parental rights at the section 366.26 hearing, but earlier, at the 12- or 18-month status review hearing, when the court decides that \u201cthe minor cannot be returned home and that reunification efforts should not be pursued.\u201d (Ibid.)\nIll\nIn decisions addressing the evidentiary standard for terminating parental rights, as I mentioned earlier, both this court and the United States Supreme Court have concluded that the finding critical to the termination of parental rights must be supported by clear and convincing evidence.\nIn In re Angelia P., supra, 28 Cal.3d 908, this court considered the standard of proof necessary for terminating parental rights under Civil Code section 232, which requires a showing of parental unfitness. We concluded that \u201cclear and convincing\u201d evidence of parental unfitness was most consistent with the statutory goal of providing the fullest opportunity for the parents to exercise their rights without impairment of the best interests of the child. (In re Angelia P., supra, at p. 919.) One year later, the United States Supreme Court considered the standard of proof used to terminate parental rights under the New York Family Court Act, and concluded that the due process clause of the federal Constitution required proof by clear and convincing evidence. (Santosky v. Kramer, supra, 455 U.S. at p. 770 [71 L.Ed.2d at pp. 617-618].)\nIn Santosky v. Kramer, supra, 455 U.S. 743, the State of New York initiated child neglect proceedings that led the family law court to remove the Santosky\u2019s three minor children from parental custody and control. After the children had been dependents of the family law court for almost five years, New York\u2019s department of social services asked the court to terminate the parents\u2019 rights with respect to the three children. To effect a permanent extinguishment of parental rights, the New York statute required proof of parental unfitness only by a \u201c \u2018fair preponderance of the evidence.\u2019 \u201d (Id. at p. 747 [71 L.Ed.2d at pp. 602-603].) But, as the high court pointed out in Santosky, due process requires more: \u201cBefore a State may sever completely and irrevocably the rights of parents in their natural child, due process requires that the State support its allegations by at least clear and convincing evidence.\u201d (Id. at pp. 747-748 [71 L.Ed.2d at pp. 603-604].)\nThe determination whether a particular evidentiary standard that a state uses to terminate parental rights comports with the constitutional requirements of due process turns on a balancing of . three factors that the United States Supreme Court articulated in Mathews v. Eldridge (1976) 424 U.S. 319, 335 [47 L.Ed.2d 18, 33-34, 96 S.Ct. 893]. As subsequently reiterated by the high court, these factors are: \u201cthe private interests affected by the proceeding; the risk of error created by the State\u2019s chosen procedure; and the countervailing governmental interest supporting use of the challenged procedure.\u201d (Santosky v. Kramer, supra, 455 U.S. at p. 754 [71 L.Ed.2d at pp. 606-607].)\nIn considering the first of these factors\u2014the private interest at stake\u2014the United States Supreme Court observed that the interest a parent has in the continued care, custody and control of his or her minor child is a \u201cfundamental liberty interest,\u201d which is \u201ccommanding\u201d and \u201cfar more precious than any property right.\u201d (Santosky v. Kramer, supra, 455 U.S. at pp. 758-759 [71 L.Ed.2d at pp. 609-610], citing Stanley v. Illinois (1972) 405 U.S. 645, 651 [31 L.Ed.2d 551, 558-559, 92 S.Ct. 1208], and Lassiter v. Department of Social Services (1981) 452 U.S. 18, 27 [68 L.Ed.2d 640, 649-650, 101 S.Ct. 2153].) As the court explained, a state-initiated action to terminate parental rights, \u201cseeks not merely to infringe\u201d this fundamental liberty interest, \u201cbut to end it.\u201d (Santosky v. Kramer, supra, 455 U.S. at p. 759 [71 L.Ed.2d at p. 610].)\nThe Santosky court then turned to the second factor of the test set forth in Mathews v. Eldridge, supra, 424 U.S. at page 335 [47 L.Ed.2d at pages 33-34]\u2014the risk of error created by using a particular procedure. The court found the risk of error in using the lowest burden of proof, \u201cpreponderance of the evidence,\u201d in a parental rights termination proceeding to be \u201csubstantial,\u201d especially in light of the grave consequence of total extinguishment of a family relationship that would result from an erroneous ruling in such a proceeding. (Santosky v. Kramer, supra, 455 U.S. at pp. 758, 764 [71 L.Ed.2d at pp. 609, 613-614].)\nFinally, the Santosky court considered the third and last factor of the test it had enunciated earlier in Mathews v. Eldridge, supra, 424 U.S. at page 335 [47 L.Ed.2d at pages 33-34]\u2014the state\u2019s countervailing interests in its chosen procedure. In this evaluation, the high court in Santosky identified two legitimate interests that the government has in parental termination proceedings: a fiscal and administrative interest in reducing the burdens or costs of the termination proceedings, and a parens patriae interest in the preservation and promotion of the child\u2019s welfare. (Santosky v. Kramer, supra, 455 U.S. at p. 766 [71 L.Ed.2d at pp. 614-615].) In both instances, the high court characterized as \u201ccomparatively slight\u201d New York\u2019s interests in using a lowered evidentiary standard, that of proof by a preponderance of the evidence, in a parental rights termination proceeding. (Id. at p. 758 [71 L.Ed.2d at pp. 609-610].)\nWith respect to the state\u2019s fiscal concerns, the court explained in Santosky that an elevated standard of proof would not adversely affect that interest. Proof of parental unfitness by clear and convincing evidence, the court observed, is no more costly and does not create any more administrative burdens than proof by a preponderance of the evidence. (Santosky v. Kramer, supra, 455 U.S. at p. 767 [71 L.Ed.2d at pp. 615-616].) In addressing the state\u2019s parens patriae interest in the welfare of the child, the high court observed that the statutory scheme at issue in Santosky, the New York Family Court Act, sought to preserve natural family bonds whenever possible. (Santosky v. Kramer, supra, 455 U.S. at p. 767 [71 L.Ed.2d at pp. 615-616].) Use of a \u201cpreponderance of the evidence\u2019\u2019 standard of proof to permanently sever parental rights, the court said, was not consistent with that statutory goal. (Ibid.)\nAfter evaluating these three factors\u2014the fundamental private interest at stake in a parental rights termination proceeding, the grave risk of error from a finding of parental unfitness at such a proceeding, and the absence of any overriding governmental interest favoring use of a preponderance of the evidence standard\u2014the United States Supreme Court in Santosky concluded that to permanently terminate parental rights under the New York statute, due process required that the dispositive finding of parental unfitness be established by at least \u201cclear and convincing\u201d evidence. (Santosky v. Kramer, supra, 455 U.S. at p. 769 [71 L.Ed.2d at pp. 616-617].)\nThus, in Santosky v. Kramer, supra, 455 U.S. at page 769 [71 L.Ed.2d at pages 616-617], application of the three-factor test of Mathews v. Eldridge, supra, 424 U.S. at page 335 [47 L.Ed.2d at pages 33-34], supported the use of a standard of proof higher than that of \u201cpreponderance of the evidence\u201d in an action to terminate parental rights under the New York Family Court Act. The issue in this case is whether consideration of those same three factors\u2014 the private interest at stake, the risk of an erroneous determination, and the countervailing governmental interests\u2014supports a contrary result when an action to terminate parental rights is brought under California\u2019s amended enacted juvenile dependency statutes. I, unlike the majority, conclude it does not.\nIV\nThe majority considers the California dependency procedures for terminating parental rights in light of the factors the United States Supreme Court specified in Mathews v. Eldridge, supra, 424 U.S. at page 335 [47 L.Ed.2d at pages 33-34], and concludes that due process does not require use of the stricter standard of proof by clear and convincing evidence to terminate parental rights under that statutory scheme. (Maj. opn., ante, at p. 256.) According to the majority, to require an \u201celevated standard of proof\u201d at the section 366.26 \u201cselection and implementation\u201d hearing, would \u201cheavily burden efforts to place the child in a permanent home.\u201d (Maj. opn., ante, at p. 256.)\nBut Cynthia, the child\u2019s mother, does not contend that due process compels an elevated standard of proof at the section 366.26 \u201cselection and implementation\u201d hearing. Rather, her argument is that a higher standard of proof by clear and convincing evidence must be applied to the dependency court\u2019s final decision not to return a child to parental custody, either at the 12- or 18-month status review hearing. (\u00a7\u00a7 366.21, subd. (e), 366.22, subd. (a).) The Task Force Report prepared for the California Senate calls this the \u201ccritical decision\u201d in terminating parental rights under the California dependency statutes because it is the last substantive evaluation necessary to the juvenile court\u2019s termination of parental rights. (Task Force Report, supra, p. 11.) By ignoring the decision critical to terminating parental rights and instead focusing on a later phase of the dependency procedures\u2014the section 366.26 \u201cselection and implementation\u201d hearing\u2014the majority skews its evaluation of the three-factor test of Mathews v. Eldridge, supra, 424 U.S. at page 335 [47 L.Ed.2d at pages 33-34], to favor the lower standard of proof by a preponderance of the evidence. But use of that lower standard of proof does not withstand scrutiny when the test the high court established in Mathews v. Eldridge, supra, is applied to the critical decision in terminating parental rights under the California juvenile dependency scheme, as I shall explain.\nV\nUnder the test that the United States Supreme Court established in Mathews v. Eldridge, supra, 424 U.S. at page 335 [47 L.Ed.2d at pages 33-34], to determine whether state procedures that work a deprivation comport with due process, the first factor to be considered is the private interest affected by the threatened deprivation. In an action initiated by the state to terminate parental rights, the private interest at stake is a parent\u2019s \u201cfundamental\u201d and \u201ccommanding\u201d liberty interest in maintaining a parent-child relationship with the child. (Santosky v. Kramer, supra, 455 U.S. at pp. 758-759 [71 L.Ed.2d at pp. 609-610].) Irrespective of whether state proceedings to terminate parental rights are brought under the New York Family Court Act at issue in Santosky, under the California Civil Code provision this court considered in In re Angelia P., supra, 28 Cal.3d 908, or under the California juvenile dependency statutes, the private interest at stake is just as \u201cfundamental\u201d and \u201ccommanding.\u201d Nor is the threatened deprivation any less permanent for the parents or for the child when, as here, the state initiates proceedings to terminate parental rights under California\u2019s juvenile dependency statutes. Thus, the private interest affected when parental rights are threatened in a juvenile court dependency action supports using the same standard of proof required to terminate parental rights under the New York and the California Civil Code procedures\u2014proof by clear and convincing evidence.\nI now turn to the second factor of the test set forth in Mathews v. Eldridge, supra, 424 U.S. at page 335 [47 L.Ed.2d at pages 33-34]: the risk that using the \u201cpreponderance of the evidence\u201d standard in the California juvenile dependency scheme may lead to an erroneous deprivation of parental rights. In Santosky v. Kramer, supra, 455 U.S. at page 761 [71 L.Ed.2d at pages 611-612], the United States Supreme Court held that the prospect for an erroneous deprivation of parental rights based on proof by a preponderance of the evidence, the standard adopted by the New York Family Court Act, was \u201csignificant.\u201d In part, the high court\u2019s conclusion rested on the state\u2019s superior ability to assemble its case and the potential for cultural or class bias against the parents who, in most termination proceedings, are \u201cpoor, uneducated, or members of minority groups.\u201d (Id. at pp. 763-764 [71 L.Ed.2d at pp. 612-615].)\nAlthough California\u2019s juvenile dependency procedures for terminating parental rights differ in certain respects from the procedures under the New York Family Court Act, those differences do not appreciably diminish the potential risk of making an erroneous determination on the critical question under the California juvenile dependency scheme: whether the child should be returned to the parent(s). When termination of parental rights is at issue under the California dependency statutes, the child will always be a dependent of the court and not in parental custody. This situation tends to magnify the state\u2019s ability to marshall its case. Moreover, the potential for class or cultural bias in a decision that will result in freeing a child for adoption by a family with greater resources than the natural parents is no less acute in California than in New York.\nAs the United States Supreme Court explained in Santosky v. Kramer, supra, 455 U.S. 745, increasing the burden of proof on the state at the critical phase of the proceedings to terminate parental rights \u201c \u2018is one way to impress the factfinder with the importance of the decision\u2019 \u201d and to thereby reduce the risk that parental rights will be erroneously extinguished. (Id. at pp. 764-765 [71 L.Ed.2d at p. 614], quoting Addington v. Texas (1979) 441 U.S. 418, 427 [60 L.Ed.2d 323, 331-332, 99 S.Ct. 1804].) The rights at issue in any parental termination proceeding are just too important to take an unnecessary risk.\nThe third and final factor of the test articulated in Mathews v. Eldridge, supra, 424 U.S. at page 335 [47 L.Ed.2d at pages 33-34], is the government\u2019s interest in its chosen procedure. With respect to an action brought to terminate parental rights, the government has not only an interest in avoiding added fiscal and administrative burdens that an additional procedural requirement might entail, but also a parens patriae interest in the child\u2019s welfare. (See Santosky v. Kramer, supra, 455 U.S. at p. 754 [71 L.Ed.2d at pp. 606-607].)\nAs to the fiscal or administrative burden, the high court has stated that \u201ca stricter standard of proof would reduce factual error without imposing substantial fiscal burdens\u201d on the state, and rejected the notion that employing a higher standard of proof in parental rights termination proceedings would \u201ccreate any real administrative burdens . . . (Santosky v. Kramer, supra, 455 U.S. at p. 767 [71 L.Ed.2d at pp. 615-616].) The same is no less true under the California juvenile dependency statutes in this case.\nThe parens patriae interest that is at stake at a 12- or 18-month status review under California\u2019s juvenile dependency scheme is the state\u2019s interest in reunifying the child with its natural parents, if possible. (\u00a7\u00a7 366.21, subd. (e), 366.22, subd. (a).) But the degree of accuracy in achieving that interest is enhanced, not impaired, by the use of a \u201cclear and convincing\u201d evidentiary standard to determine whether return of the child to parental custody would, in the terms of the statutory language, \u201ccreate a substantial risk of detriment to the physical or emotional well-being\u201d of the child. (Ibid.)\nTo summarize, application of the three-factor test that the United States Supreme Court established in Mathews v. Eldridge, supra, 424 U.S. at page 335 [47 L.Ed.2d at pages 33-34], would best promote factual certainty in making the finding that is critical to terminating parental rights, while striking a fair balance between the competing interests of the parents and the state. Accordingly, I would hold that for the juvenile court to terminate parental rights with respect to a minor child at a section 366.26 \u201cselection and implementation\u201d hearing, clear and convincing evidence must support the finding made at the last status review hearing that returning the child to parental custody posed a substantial risk of detriment to the child.\nConclusion\nI would reverse the judgment of the Court of Appeal, with directions to remand this matter to the trial court for a reevaluation of the evidence presented at the 18-month status review hearing, based on the use of a \u201cclear and convincing\u201d evidentiary standard.\nPetitioner\u2019s application for a rehearing was denied July 29, 1993. Kennard, J., was of the opinion that the application should be granted.\nFurther unlabeled statutory references are to the Welfare and Institutions Code.\nCivil Code section 232 sets out a procedure for declaring children free of the custody and control of one parent or both. In 1981 when this court decided In re Angelia P., supra, 28 Cal.3d 908, section 232 governed all such proceedings, including those involving children who had been declared dependents of the juvenile court. (\u00a7 300 et seq.)",
+        "type": "dissent",
+        "author": "KENNARD, J., Dissenting."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Glenn J. Cox for Petitioner.",
+      "Thor O. Emblem and Tracy L. Emblem as Amici Curiae on behalf of Petitioner.",
+      "Llloyd M. Harmon, County Counsel, Susan Strom, Chief Deputy County Counsel, and Gary C. Seiser, Deputy County Counsel, for Respondent.",
+      "No appearance for Real Party in Interest.",
+      "Gary Plavnick for Minor."
+    ],
+    "corrections": "",
+    "head_matter": "[No. S025807.\nJune 1, 1993.]\nCYNTHIA D., Petitioner, v. THE SUPERIOR COURT OF SAN DIEGO COUNTY, Respondent; SAN DIEGO COUNTY DEPARTMENT OF SOCIAL SERVICES, Real Party in Interest.\nCounsel\nGlenn J. Cox for Petitioner.\nThor O. Emblem and Tracy L. Emblem as Amici Curiae on behalf of Petitioner.\nLlloyd M. Harmon, County Counsel, Susan Strom, Chief Deputy County Counsel, and Gary C. Seiser, Deputy County Counsel, for Respondent.\nNo appearance for Real Party in Interest.\nGary Plavnick for Minor."
+  },
+  "file_name": "0242-01",
+  "first_page_order": 230,
+  "last_page_order": 253
+}

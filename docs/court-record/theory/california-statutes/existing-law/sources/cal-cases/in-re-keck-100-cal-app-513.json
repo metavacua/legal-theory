@@ -1,0 +1,66 @@
+{
+  "id": 2129640,
+  "name": "In the Matter of the Guardianship of the Persons and Estates of ELLA KECK, GEORGE O. KECK and JOHN A. KECK, Minors. ARTHUR W. KECK, Respondent, v. LIZZIE B. KECK, Appellant",
+  "name_abbreviation": "Keck v. Keck",
+  "decision_date": "1929-09-07",
+  "docket_number": "Civ. No. 6940",
+  "first_page": "513",
+  "last_page": "514",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "100 Cal. App. 513"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Dist. Ct. App.",
+    "id": 9209,
+    "name": "District Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 199,
+    "char_count": 2408,
+    "ocr_confidence": 0.528,
+    "pagerank": {
+      "raw": 9.128945854059186e-08,
+      "percentile": 0.5073108509415027
+    },
+    "sha256": "20292435cb8d8c50a80f77a0153f70fbc70cca4c2ffbd84bfcd2d8d2d6e6916d",
+    "simhash": "1:0e9842fd752c4107",
+    "word_count": 403
+  },
+  "last_updated": "2023-07-14T22:29:48.454018+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "In the Matter of the Guardianship of the Persons and Estates of ELLA KECK, GEORGE O. KECK and JOHN A. KECK, Minors. ARTHUR W. KECK, Respondent, v. LIZZIE B. KECK, Appellant."
+    ],
+    "opinions": [
+      {
+        "text": "KOFORD, P. J.\nThis is an appeal from an order settling final accounts of guardian and disallowing certain items of account.\nAppellant Lizzie B. Keck, the mother of the above-named minors, was the legally appointed guardian of their persons and estates from January 8, 1923, to January 15, 1927. On the last-named date she was by order of the court removed as such guardian and her husband appointed in her place. She filed final accounts of her guardianship of the estate of each minor, and in each of said accounts credited herself with $1650, being $60 per month maintenance for each minor for twenty-seven and one-half months. By an amendment to said accounts she also sought credit for $288 for the purchase of a motorcycle for George and John which she purchased subsequent to the court\u2019s order removing her as guardian. The amounts claimed by the appellant for maintenance of the minors were not actually withdrawn from the bank until after notice received of her removal.\nThe evidence received upon the hearing of the accounts and the objections thereto shows that during this period of four years the appellant received directly and indirectly, from the father of said minors, funds aggregating over $20,355.56 which were available for the support of herself and the said minors. No showing was made that this sum was not adequate to maintain the family in the manner in which they had been accustomed or that the father was unable to furnish a greater amount if necessary. The capital of each minor, according to the accounts, amounted to $2,546.12.\nParents are primarily liable for the support of their children (Civ. Code, sec. 196), and the estates of the children may not be resorted to for that purpose so long as the parents are able adequately to perform this duty (Code Civ. Proc., sec. 1757). The items of $1650 were, therefore, properly disallowed.\nNo showing was made as to the necessity of purchasing the motorcycle, and appellant makes no argument against that part of the order disallowing it.\nThe order is affirmed.\nSturtevant, J., and Nourse, J., concurred.",
+        "type": "majority",
+        "author": "KOFORD, P. J."
+      }
+    ],
+    "attorneys": [
+      "James P. Sweeney for Appellant.",
+      "Farnsworth, Burke & Maddox for Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[Civ. No. 6940.\nFirst Appellate District, Division Two.\nSeptember 7, 1929.]\nIn the Matter of the Guardianship of the Persons and Estates of ELLA KECK, GEORGE O. KECK and JOHN A. KECK, Minors. ARTHUR W. KECK, Respondent, v. LIZZIE B. KECK, Appellant.\nJames P. Sweeney for Appellant.\nFarnsworth, Burke & Maddox for Respondent."
+  },
+  "file_name": "0513-01",
+  "first_page_order": 549,
+  "last_page_order": 550
+}

@@ -1,0 +1,290 @@
+{
+  "id": 2306176,
+  "name": "THE PEOPLE, Plaintiff and Respondent, v. FOLMER J. SORENSEN, Defendant and Appellant",
+  "name_abbreviation": "People v. Sorensen",
+  "decision_date": "1968-02-26",
+  "docket_number": "Crim. No. 11708",
+  "first_page": "280",
+  "last_page": "289",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "68 Cal. 2d 280"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "43 A.B.A.J. 1089",
+      "category": "journals:journal",
+      "reporter": "A.B.A. J.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "1090"
+        },
+        {
+          "page": "1090"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "162 A.L.R. 606",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "159 P.2d 643",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "26 Cal.2d 472",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2168446
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "481, 490"
+        },
+        {
+          "page": "483-484"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/26/0472-01"
+      ]
+    },
+    {
+      "cite": "78 N.Y.S.2d 390",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "190 Misc. 786",
+      "category": "reporters:state",
+      "reporter": "Misc.",
+      "case_ids": [
+        937110
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/misc/190/0786-01"
+      ]
+    },
+    {
+      "cite": "242 N.Y.S.2d 406",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "39 Misc.2d 1083",
+      "category": "reporters:state",
+      "reporter": "Misc. 2d",
+      "case_ids": [
+        1126636
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/misc2d/39/1083-01"
+      ]
+    },
+    {
+      "cite": "217 P. 81",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "62 Cal.App. 385",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2087974
+      ],
+      "pin_cites": [
+        {
+          "page": "398"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/62/0385-01"
+      ]
+    },
+    {
+      "cite": "231 P. 358",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "69 Cal.App. 501",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2144005
+      ],
+      "pin_cites": [
+        {
+          "page": "506-507"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/69/0501-01"
+      ]
+    },
+    {
+      "cite": "232 P. 174",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "69 Cal.App. 574",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2143951
+      ],
+      "pin_cites": [
+        {
+          "page": "585"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/69/0574-01"
+      ]
+    },
+    {
+      "cite": "14 P.2d 497",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "216 Cal. 440",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2215001
+      ],
+      "pin_cites": [
+        {
+          "page": "442"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/216/0440-01"
+      ]
+    },
+    {
+      "cite": "42 Cal.Rptr. 769",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "232 Cal.App.2d 289",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2151718
+      ],
+      "pin_cites": [
+        {
+          "page": "294"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/232/0289-01"
+      ]
+    },
+    {
+      "cite": "309 P.2d 142",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "149 Cal.App.2d 802",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4412985
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "807"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/149/0802-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 944,
+    "char_count": 21380,
+    "ocr_confidence": 0.514,
+    "pagerank": {
+      "raw": 6.116447117881789e-07,
+      "percentile": 0.9558443368706052
+    },
+    "sha256": "d91ac466153b6d555871e6f2c84897e03440f133682672985dec3b62c3dded4c",
+    "simhash": "1:8209d347d03e7ad5",
+    "word_count": 3585
+  },
+  "last_updated": "2024-02-27T20:50:03.495174+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "THE PEOPLE, Plaintiff and Respondent, v. FOLMER J. SORENSEN, Defendant and Appellant."
+    ],
+    "opinions": [
+      {
+        "text": "McCOMB, J.\nDefendant appeals from a judgment convicting him of violating section 270 of the Penal Code (willful failure to provide for his minor child), a misdemeanor.\nThe settled statement of facts recites that seven years after defendant\u2019s marriage it was medically determined that he was sterile. His wife desired a child, either by artificial insemination or by adoption, and at first defendant refused to consent. About 15 years after the marriage defendant agreed to the artificial insemination of his wife. Husband and wife, then residents of San Joaquin County, consulted a physician in San Francisco. They signed an agreement, which is on the letterhead of the physician, requesting the physician to inseminate the wife with the sperm of a white male. The semen was to be selected by the physician, and under no circumstances, were the parties to demand the name of the donor. The agreement contains a recitation that the physician does not represent that pregnancy will occur. The physician treated Mrs. Sorensen, and she became pregnant. Defendant knew at the time he signed the consent that when his wife took the treatments she could become pregnant and that if a child was born it was to be treated as their child.\nA male child was born to defendant\u2019s wife in San Joaquin County on October 14, 1960. The information for the birth certificate was given by the mother, who named defendant as the father. Defendant testified that he had not provided the information on the birth certificate and did not recall seeing it before the trial.\nFor about four years the family had a normal famity relationship, defendant having represented to friends that he was the child\u2019s father and treated the boy as his son. In 1964, Mrs. Sorensen separated from defendant and moved to Sonoma County with the boy. At separation, Mrs. Sorensen told defendant that she wanted no support for the boy, and she consented that a divorce be granted to defendant. Defendant obtained a decree of divorce, which recites that the court retained 11 jurisdiction regarding the possible support obligation of plaintiff in regard to a minor child born to defendant. \u2019 \u2019\nIn the summer of 1966 when Mrs. Sorensen became ill and could not work, she applied for public assistance under the Aid to Needy Children program. The County of Sonoma supplied this aid until Mrs. Sorensen was able to resume work. Defendant paid no support for the child since the separation in 1964, although demand therefor was made by the district attorney. The municipal court found defendant- guilty of violating section 270 of the Penal Code and granted him probation for three years on condition that he make payments of $50 per month for support through the district attorney\u2019s office.\nFrom the record before us, this ease could be disposed of on the ground that defendant has failed to overcome the presumption that \u201cA child of a woman who is or has been married, born during the marriage or within 300 days after the dissolution thereof, is presumed to be a legitimate child of that marriage. This presumption may be disputed only by the people of the State of California in a criminal action brought under Section 270 of the Penal Code or by the husband or wife, or the descendant of one or both of them. In a civil action, this presumption may be rebutted only by clear and convincing proof.\u201d (Evid. Code, \u00a7661, former Code Civ. Proc., \u00a7 1963, subd. 31.)\nThe only testimony as to defendant\u2019s sterility was that of defendant and his wife that it had been medically determined seven years after the marriage that defendant was sterile. In their written request to the doctor that he artificially inseminate Mrs. Sorensen, dated August 12, 1959, the Sorensens said: \u201cWe make this request since we realize that Mr. Sorensen is sterile, adequate laboratory tests having been performed. ...\u201d There was no medical testimony by a scientific expert in the field of male reproduction that defendant was sterile at the time of conception. However, in view of the settled statement, the only question for our determination is:\nIs the husband of a woman, who with his consent was artificially inseminated with semen of a third-party donor, guilty of the crime of failing to support a child who is the product of such insemination, in violation of section 270 of the Penal Code?\nThe law is that defendant is the lawful father of the child born to his wife, which child was conceived by artificial insemination to which he consented, and his conduct carries with it an obligation of support within the meaning of section 270 of the Penal Code.\nUnder the facts of this ease, the term \u201cfather\u201d as used in section 270 cannot be limited to the biologic or natural father as those terms are generally understood. The determinative factor is whether the legal relationship of father and child exists. A child conceived through heterologous artificial insemination does not have a \u201cnatural father,\u201d as that term is commonly used. The anonymous donor of the sperm cannot be considered the \u201cnatural father,\u201d as he is no more responsible for the use made of his sperm than is the donor of blood or a kidney. Moreover, he could not dispute the presumption that the child is the legitimate issue of Mr. and Mrs. Sorensen, as that presumption \u201cmay be disputed only by the people of the State of California or by the husband or wife, or the descendant of one or both of them.\u201d (Evid. Code, \u00a7 661, supra.) With the use of frozen semen, the donor may even be dead at the time the semen is used. Since there is no \u2018* 1 natural father,1 \u2019 we can only look for a lawful father.\nIt is doubtful that with the enactment of section 270 of the Penal Code and its amendments the Legislature considered the plight of a child conceived through artificial insemination. However, the intent of the Legislature obviously was to include every child, legitimate or illegitimate, born or unborn, and enforce the obligation of support against the person who could be determined to be the lawful parent.\nIn construing section 270 of the Penal Code, the court in In re Clarke, 149 Cal.App.2d 802 [309 P.2d 142], said: \u201cPenal statutes are to be \u2018 construed according to the fair import of their terms, with a view to effect its objects and to promote justice\u2019 (Pen. Code, \u00a74). . . . In determining whether a penal statute is sufficiently explicit to inform those who are subject to it what is required of them, the court must endeav- or, if possible, to view the statute from the standpoint of a reasonable man who might be subject to its terms [citation] ; and the requirement of reasonable certainty does not preclude the use of ordinary terms to express ideas which find adequate interpretation in common usage and understanding.\u201d (Pp. 806-807.)\nIn light of these principles of statutory construction, a reasonable man who, because of his inability to procreate, actively participates and consents to his wife\u2019s artificial insemination in the hope that a child will be produced whom they will treat as their own, knows that such behavior carries with it the legal responsibilities of fatherhood and criminal responsibility for nonsupport. One who consents to the production of a child cannot create a temporary relation to be assumed and disclaimed at will, but the arrangement must be of such character as to impose an obligation of supporting those for whose existence he is directly responsible. As noted by the trial court, it is safe to assume that without defendant\u2019s active participation and consent the child would not have been procreated.\nIn a prosecution under section 270 of the Penal Code, paternity is an essential element of the crime of willful failure to support a minor child. (Patterson v. Municipal Court, 232 Cal.App.2d 289, 294 [8] [42 Cal.Rptr. 769].) Section 270e of the Penal Code reads: \u201cNo other evidence shall be required to prove marriage of husband and wife, or that a person is the lawful father or mother of a child or children, than is or shall be required to prove such facts in a civil action . . . both husband and wife shall be competent to testify to any and all relevant matters, including the fact of marriage and the parentage of a child or children. . . .\u2019\u2019As interpreted in the Patterson ease, section 270e \u201cin effect provides for a prima facie finding of paternity by such evidence as would be sufficient to determine paternity in a civil action; but, nevertheless, when a case is submitted to the jury, that body can only convict if it finds beyond a reasonable doubt that defendant is the father of the child and has failed to support it.\u201d (P. 299 [10].) \u201c [I]f a showing of paternity appears by a preponderance of the evidence the defendant need \u2018merely to go forward with evidence to the extent of raising a reasonable doubt that\u2019 he is the father of the child.\u201d (P. 301 [12].)\nThe documentary evidence in this case consisted of the written agreement between husband and wife that the physician inseminate the wife with the sperm of a white male, the birth certificate listing defendant as the father, and a copy of the interlocutory decree of divorce. While defendant testified that he did not know the contents of the birth certificate, this testimony was not sufficient to raise a reasonable doubt that he was the father. Therefore, since the word \u201cfather\u201d is construed to include a husband who, unable to accomplish his objective of creating a child by using his own semen, purchases semen from a donor and uses it to inseminate his wife to achieve his purpose, proof of paternity has been established beyond a reasonable doubt.\nIt is also essential to a conviction under section 270 that defendant\u2019s omission to support his child be willful. The statute provides that \u201cProof of . . . the omission by such father to furnish necessary food, clothing, shelter or medical attendance or other remedial care for his child is prima facie evidence that such . . . omission ... is willful and without lawful excuse. \u2019 \u2019 This provision does not set forth a rule relating to proof but merely declares a rule of procedure that places upon defendant the duty of going forward with evidence that his omission to provide was not willful or was excusable. (In re Clarke, supra, 149 Cal.App.2d 802, 807 [12].)\nDefendant failed to produce any evidence that his omission to provide for his minor child was not willful. The record shows that the district attorney requested defendant to pay $50 per month child support, but that defendant did not do so. When defendant and his wife separated she declared that she wanted no support for the child. The provisions of section 270, however, \u201care applicable whether the parents are married or divorced, and regardless of any decree made in any divorce action relative to alimony or to the support of the child.\u201d It is immaterial, therefore, that Mrs. Sorensen said that she wanted no support for the child, for she had no authority or power by agreement or release to deprive her child of the legal right to be supported by his father or to relieve defendant of the obligation imposed on him by law. (Dixon v. Dixon, 216 Cal. 440, 442 [1] [14 P.2d 497] ; People v. Swiggy, 69 Cal.App. 574, 585 [10] [232 P. 174] [opinion of Supreme Court on denial of hearing].)\nBather than punishment of the neglectful parents, the principal statutory objectives are to secure support of the child and to protect the public from the burden of supporting a child who has a parent able to support Mm. Section 270d of the Penal Code provides that if a fine is imposed on a convicted defendant, the court shall direct its payment in whole or in part to the wife of the defendant or guardian of the child, except that if the child is receiving public assistance the fine imposed or funds collected from the defendant shall be paid to the county department either for current support of the child or as reimbursement for past support furnished from public assistance funds.\nWhile the statute imposes liability on the father regardless of whether the child is voluntarily supported by another, and to this extent the fine imposed or payment exacted from him may be regarded in the nature of a penalty, the purpose of the statute with reference to that subject is to insure and facilitate the enforcement of that obligation where necessary. (People v. Curry, 69 Cal.App. 501, 506-507 [231 P. 358].) The defendant must have the ability to support his child, and if he is financially unable, without fault, he is lawfully excused. (People v. Wallach, 62 Cal.App. 385, 398 [6] [217 P. 81] [opinion of Supreme Court on denial of hearing].)\nThe question of the liability of the husband for support of a child created through artificial insemination is one of first impression in this state and has been raised in only a few eases outside the state, none of them involving a criminal prosecution for failure to provide. Although other courts considering the question have found some existing legal theory to hold the \u201cfather\u201d responsible, results have varied on the question of legitimacy. In Gursky v. Gursky (Sup. Ct. 1963) 39 Misc.2d 1083 [242 N.Y.S.2d 406] the court held that the child was illegitimate but that the husband was liable for the child\u2019s support because consent to the insemination implied a promise to support.\nIn Strnad v. Strnad (Sup. Ct. 1948) 190 Misc. 786 [78 N.Y.S.2d 390], the court found that a child conceived through artificial insemination was not illegitimate and granted visitation rights to the husband in a custody proceeding.\nIt is less crucial to determine the status of the child than the status of defendant as the father. Categorizing the child as either legitimate or illegitimate does not resolve the issue of the legal consequences flowing from defendant\u2019s participation in the child\u2019s existence. Under our statute, both legitimate and illegitimate minors have a right to support from their parents. The primary liability is on the father, and if he is dead or for any reason whatever fails to furnish support, the mother is criminally liable therefor. To permit defendant\u2019s parental responsibilities to rest on a voluntary basis would place the entire burden of support on the child\u2019s mother, and if she is incapacitated the burden is then on society. Cost to society, of course, is not the only consideration which impels the conclusion that defendant is the lawful father of the offspring of his marriage. The child is the principal party affected, and if he has no father he is forced to bear not only the handicap of social stigma but financial deprivation as well.\nThe construction thus placed upon the word \u201cfather\u201d does not distort the statutory \"language, and it achieves the statutory objective of providing support for the child and prevents an obvious injustice that would result were a child artificially conceived excluded from the protection of a law intended to benefit all minors, legitimate or illegitimate, born or unborn.\nThe public policy of this state favors legitimation (Estate of Lund, 26 Cal.2d 472, 481, 490 [159 P.2d 643, 162 A.L.R. 606]), and no valid public purpose is served by stigmatizing an artificially conceived child as illegitimate. An illegitimate child is one \u201cnot recognized by law as lawful offspring; . . . born of parents not married to each other; conceived in fornication or adultery\u201d (Webster\u2019s New Internat. Diet. (3d ed. 1961) p. 1126); illegitimacy is defined as \u201cthe state or condition of one whose parents were not intermarried at the time of his birth\u201d (Black\u2019s Law Dictionary (4th ed. 1951) p. 882); \u201cthe status of a child born of parents not legally married at the time of birth\u201d (1 Bouvier\u2019s Law Dictionary (8th ed. 1914) p. 1491).\nIn the absence of legislation prohibiting artificial insemination, the offspring of defendant\u2019s valid marriage to the child\u2019s mother was lawfully begotten and was not the product of an illicit or adulterous relationship. Adultery is defined as \u201cthe voluntary sexual intercourse of a married person with a person other than the offender\u2019s husband or wife.\u201d (Civ. Code, \u00a7 93.) It has been suggested that the doctor and the wife commit adultery by the process of artificial insemination. (See A.B.A.J. 1089, 1091-1092,1156.) Since the doctor may be a woman, or the husband himself may administer the insemination by a syringe, this is patently absurd; to consider it an act of adultery with the donor, who at the time of insemination may be a thousand miles away or may even be dead, is equally absurd. Nor are we persuaded that the concept of legitimacy demands that the child be the actual offspring of the husband of the mother and if semen of some other male is utilized the resulting child is illegitimate.\nIn California, legitimacy is a legal status that may exist despite the fact that the husband is not the natural father of the child. (See Evid. Code, \u00a7 621.) The Legislature has provided for legitimation of a child born before wedlock by the subsequent marriage of its parents (Civ. Code, \u00a7 215), for legitimation by acknowledgment by the father (Civ. Code, \u00a7 230), and for inheritance rights of illegitimates (Prob. Code, \u00a7255), and since the subject of legitimation as well as that of succession of property is properly one for legislative action (Estate of Lund, supra, 26 Cal.2d 472, 483-484 [7]), we are not required in this ease to do more than decide that, within the meaning of section 270 of the Penal Code, defendant is the lawful father of the child conceived through heterologous artificial insemination and bom during his marriage to the child\u2019s mother.\nThe judgment is affirmed.\nTraynor, C. J., Peters, J., Tobriner, J., Mosk, J., Burke, J., and Sullivan, J., concurred.\nSection 270 of the Penal Code reads: \u201cA father of either a legitimate or illegitimate minor child who willfully omits without lawful excuse to furnish necessary clothing, food, shelter or medical attendance or other remedial care for his child is guilty of a misdemeanor and punishable by a fine not exceeding one thousand dollars (\u00a71,000) or by imprisonment in a county jail not exceeding one year, or by both such fine and imprisonment. . . . This statute shall not be construed so as to relieve such father from the criminal liability defined heroin for such omission merely because the mother of such child is legally entitled to the custody of such child nor because the mother of such child, or any other person, or organization, voluntarily or involuntarily furnishes such necessary food, clothing, shelter or medical attendance or other remedial care for such child, or undertakes to do so.\n\u201cProof of abandonment or desertion of a child by such father, or the omission by such father to furnish necessary food, clothing, shelter or medical attendance or other remedial care for his child is prima facie evidence that such abandonment or desertion or omission to furnish necessary food, clothing, shelter or medical attendance or other remedial care is willful and without lawful excuse.\n\"The court, in determining the ability of the father to support his child, shall consider all income, including social insurance benefits and gifts.\n\"In the event that the father of either a legitimate or illegitimate minor child is dead or for any other reason whatsoever fails to furnish the necessary food, clothing, shelter or medical attendance or other remedial care for his minor child, the mother of said child shall become subject to the provisions of this section and be criminally liable for the support of said minor child during the period of failure on the part of the father to the same extent and in the same manner as the father.\n\"The provisions of this section are applicable whether the parents of such child are married or divorced, and regardless of any decree made in any divorce action relative to alimony or to the support of the child. A child conceived but not yet bom is to be deemed an existing person insofar as this section is concerned. \u2019 \u2019\nThere are two types of artificial insemination in common use: (1) artificial insemination with the husband\u2019s semen, homologous insemination, commonly termed A.I.H. and (2) artificial insemination with semen of third-party donor, heterologous insemination, commonly termed A.I.D. Only the latter raises legal problems of fatherhood and legitimacy. (43 A.B.A.J. 1089, 1090.)\nSeetion-270 was enacted in 1872. Prior to 1915, liability was imposed <- on the parents of only legitimate children. The section was then amended to include illegitimate minors as well. In the 1925 amendment a sentence ' was added declaring that a child conceived but not yet bom was an existing person so far as this section was concerned.\nAccording to an article reprinted in the American Bar Association Journal, the medical profession has formulated certain rules concerning artificial insemination where a donor is used, one of which is that the husband, not the biologic father, must be listed on the birth certificate. (Holloway, Artificial Insemination: An Examination of the Legal Aspects (1957) 43 A.B.A.J. 1089, 1090.)",
+        "type": "majority",
+        "author": "McCOMB, J."
+      }
+    ],
+    "attorneys": [
+      "James C. Van Dyke and Van Dyke & Shaw for Defendant and Appellant.",
+      "Thomas C. Lynch, Attorney General, Edward P. O\u2019Brien and Gloria F. DeHart, Deputy Attorneys General, for Plaintiff and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[Crim. No. 11708.\nIn Bank.\nFeb. 26, 1968.]\nTHE PEOPLE, Plaintiff and Respondent, v. FOLMER J. SORENSEN, Defendant and Appellant.\nJames C. Van Dyke and Van Dyke & Shaw for Defendant and Appellant.\nThomas C. Lynch, Attorney General, Edward P. O\u2019Brien and Gloria F. DeHart, Deputy Attorneys General, for Plaintiff and Respondent."
+  },
+  "file_name": "0280-01",
+  "first_page_order": 312,
+  "last_page_order": 321
+}

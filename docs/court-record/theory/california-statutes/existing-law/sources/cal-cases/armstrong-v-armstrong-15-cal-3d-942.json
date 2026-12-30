@@ -1,0 +1,1207 @@
+{
+  "id": 2272255,
+  "name": "MARC B. ARMSTRONG, a Minor, etc., et al., Plaintiffs and Appellants, v. HENRY A. ARMSTRONG, Defendant and Respondent",
+  "name_abbreviation": "Armstrong v. Armstrong",
+  "decision_date": "1976-01-28",
+  "docket_number": "L.A. No. 30437",
+  "first_page": "942",
+  "last_page": "952",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "15 Cal. 3d 942"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "43 Cal.Rptr. 40",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "232 Cal.App.2d 581",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2151675
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/232/0581-01"
+      ]
+    },
+    {
+      "cite": "26 Cal.Rptr. 236",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1965,
+      "opinion_index": 0
+    },
+    {
+      "cite": "209 Cal.App.2d 492",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2108570
+      ],
+      "year": 1965,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/209/0492-01"
+      ]
+    },
+    {
+      "cite": "209 P.2d 662",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "93 Cal.App.2d 646",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2253291
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/93/0646-01"
+      ]
+    },
+    {
+      "cite": "113 Cal.Rptr. 556",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1949,
+      "opinion_index": 0
+    },
+    {
+      "cite": "38 Cal.App.3d 714",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4469294
+      ],
+      "year": 1949,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/38/0714-01"
+      ]
+    },
+    {
+      "cite": "156 P.2d 931",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1974,
+      "opinion_index": 0
+    },
+    {
+      "cite": "26 Cal.2d 119",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2168431
+      ],
+      "year": 1974,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/26/0119-01"
+      ]
+    },
+    {
+      "cite": "101 P.2d 722",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1971,
+      "opinion_index": 0
+    },
+    {
+      "cite": "38 Cal.App.2d 551",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        6040195
+      ],
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "553-554"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/38/0551-01"
+      ]
+    },
+    {
+      "cite": "134 P.2d 56",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1940,
+      "opinion_index": 0
+    },
+    {
+      "cite": "57 Cal.App.2d 318",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4426349
+      ],
+      "year": 1940,
+      "pin_cites": [
+        {
+          "page": "323"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/57/0318-01"
+      ]
+    },
+    {
+      "cite": "6 A.L.R.2d 461",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 2d",
+      "year": 1971,
+      "opinion_index": 0
+    },
+    {
+      "cite": "202 P.2d 73",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1971,
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.2d 315",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4396029
+      ],
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "318"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/33/0315-01"
+      ]
+    },
+    {
+      "cite": "84 Cal.Rptr. 773",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "4 Cal.App.3d 931",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6036471
+      ],
+      "pin_cites": [
+        {
+          "page": "937"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/4/0931-01"
+      ]
+    },
+    {
+      "cite": "122 P.2d 892",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "19 Cal.2d 807",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2251752
+      ],
+      "pin_cites": [
+        {
+          "page": "813"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/19/0807-01"
+      ]
+    },
+    {
+      "cite": "227 Cal.App.2d 1",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2138595
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "11"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/227/0001-01"
+      ]
+    },
+    {
+      "cite": "80 Cal.Rptr. 141",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1964,
+      "opinion_index": 0
+    },
+    {
+      "cite": "275 Cal.App.2d 717",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2234468
+      ],
+      "year": 1964,
+      "pin_cites": [
+        {
+          "page": "722"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/275/0717-01"
+      ]
+    },
+    {
+      "cite": "285 P.2d 636",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "44 Cal.2d 715",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4373727
+      ],
+      "pin_cites": [
+        {
+          "page": "727"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/44/0715-01"
+      ]
+    },
+    {
+      "cite": "114 P.2d 643",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 Cal.App.2d 559",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4481171
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "562"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/45/0559-01"
+      ]
+    },
+    {
+      "cite": "341 P.2d 758",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1941,
+      "opinion_index": 0
+    },
+    {
+      "cite": "172 Cal.App.2d 330",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4385393
+      ],
+      "year": 1941,
+      "pin_cites": [
+        {
+          "page": "332"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/172/0330-01"
+      ]
+    },
+    {
+      "cite": "361 P.2d 712",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1959,
+      "opinion_index": 0
+    },
+    {
+      "cite": "13 Cal.Rptr. 104",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1959,
+      "opinion_index": 0
+    },
+    {
+      "cite": "55 Cal.2d 728",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4380253
+      ],
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "731"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/55/0728-01"
+      ]
+    },
+    {
+      "cite": "496 P.2d 817",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1961,
+      "opinion_index": 0
+    },
+    {
+      "cite": "101 Cal.Rptr. 745",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1961,
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Cal.3d 94",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2277346
+      ],
+      "year": 1961,
+      "pin_cites": [
+        {
+          "page": "114-116"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/7/0094-01"
+      ]
+    },
+    {
+      "cite": "154 P.2d 849",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "25 Cal.2d 784",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2231240
+      ],
+      "pin_cites": [
+        {
+          "page": "788-789"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/25/0784-01"
+      ]
+    },
+    {
+      "cite": "181 P.2d 1",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "30 Cal.2d 215",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2233633
+      ],
+      "pin_cites": [
+        {
+          "page": "218-219"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/30/0215-01"
+      ]
+    },
+    {
+      "cite": "100 P.2d 1045",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "15 Cal.2d 328",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2226811
+      ],
+      "pin_cites": [
+        {
+          "page": "334"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/15/0328-01"
+      ]
+    },
+    {
+      "cite": "56 P.2d 546",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1971,
+      "opinion_index": 0
+    },
+    {
+      "cite": "13 Cal.App.2d 198",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2263487
+      ],
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "201"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/13/0198-01"
+      ]
+    },
+    {
+      "cite": "285 P.2d 1",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1936,
+      "opinion_index": 0
+    },
+    {
+      "cite": "44 Cal.2d 689",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4372535
+      ],
+      "year": 1936,
+      "pin_cites": [
+        {
+          "page": "693"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/44/0689-01"
+      ]
+    },
+    {
+      "cite": "100 Cal.Rptr. 817",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "24 Cal.App.3d 62",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4390986
+      ],
+      "pin_cites": [
+        {
+          "page": "65"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/24/0062-01"
+      ]
+    },
+    {
+      "cite": "266 P. 283",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1972,
+      "opinion_index": 0
+    },
+    {
+      "cite": "203 Cal. 787",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2172005
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "795-796"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/203/0787-01"
+      ]
+    },
+    {
+      "cite": "87 Cal.Rptr. 754",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.App.3d 636",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4396791
+      ],
+      "pin_cites": [
+        {
+          "page": "639"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/8/0636-01"
+      ]
+    },
+    {
+      "cite": "121 A.L.R. 176",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "256 P. 579",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "83 Cal.App. 356",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2205409
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/83/0356-01"
+      ]
+    },
+    {
+      "cite": "323 P.2d 811",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1927,
+      "opinion_index": 0
+    },
+    {
+      "cite": "159 Cal.App.2d 225",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4409481
+      ],
+      "year": 1927,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/159/0225-01"
+      ]
+    },
+    {
+      "cite": "53 Cal.Rptr. 790",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1958,
+      "opinion_index": 0
+    },
+    {
+      "cite": "245 Cal.App.2d 341",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2212143
+      ],
+      "year": 1958,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/245/0341-01"
+      ]
+    },
+    {
+      "cite": "64 Cal.Rptr. 166",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1966,
+      "opinion_index": 0
+    },
+    {
+      "cite": "256 Cal.App.2d 615",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2198912
+      ],
+      "year": 1966,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/256/0615-01"
+      ]
+    },
+    {
+      "cite": "72 Cal.Rptr. 304",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1967,
+      "opinion_index": 0
+    },
+    {
+      "cite": "266 Cal.App.2d 541",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2227661
+      ],
+      "year": 1967,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/266/0541-01"
+      ]
+    },
+    {
+      "cite": "79 Cal.Rptr. 293",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1968,
+      "opinion_index": 0
+    },
+    {
+      "cite": "274 Cal.App.2d 698",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2232826
+      ],
+      "year": 1968,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/274/0698-01"
+      ]
+    },
+    {
+      "cite": "79 Cal.Rptr. 229",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1969,
+      "opinion_index": 0
+    },
+    {
+      "cite": "274 Cal.App.2d 413",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2232884
+      ],
+      "year": 1969,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/274/0413-01"
+      ]
+    },
+    {
+      "cite": "263 P. 234",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1969,
+      "opinion_index": 0
+    },
+    {
+      "cite": "203 Cal. 173",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2172007
+      ],
+      "year": 1969,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/203/0173-01"
+      ]
+    },
+    {
+      "cite": "71 P.2d 918",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1928,
+      "opinion_index": 0
+    },
+    {
+      "cite": "9 Cal.2d 556",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2249566
+      ],
+      "year": 1928,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/9/0556-01"
+      ]
+    },
+    {
+      "cite": "396 P.2d 37",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1937,
+      "opinion_index": 0
+    },
+    {
+      "cite": "41 Cal.Rptr. 5",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1937,
+      "opinion_index": 0
+    },
+    {
+      "cite": "62 Cal.2d 33",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2334059
+      ],
+      "year": 1937,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/62/0033-01"
+      ]
+    },
+    {
+      "cite": "280 P. 387",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1964,
+      "opinion_index": 0
+    },
+    {
+      "cite": "100 Cal.App. 513",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2129640
+      ],
+      "year": 1964,
+      "pin_cites": [
+        {
+          "page": "514"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/100/0513-01"
+      ]
+    },
+    {
+      "cite": "110 P.2d 520",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1929,
+      "opinion_index": 0
+    },
+    {
+      "cite": "43 Cal.App.2d 189",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4545842
+      ],
+      "year": 1929,
+      "pin_cites": [
+        {
+          "page": "198"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/43/0189-01"
+      ]
+    },
+    {
+      "cite": "272 P. 751",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1941,
+      "opinion_index": 0
+    },
+    {
+      "cite": "206 Cal. 1",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2170449
+      ],
+      "year": 1941,
+      "pin_cites": [
+        {
+          "page": "2-3"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/206/0001-01"
+      ]
+    },
+    {
+      "cite": "54 Cal.Rptr. 89",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1928,
+      "opinion_index": 0
+    },
+    {
+      "cite": "245 Cal.App.2d 578",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2212166
+      ],
+      "year": 1928,
+      "pin_cites": [
+        {
+          "page": "580"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/245/0578-01"
+      ]
+    },
+    {
+      "cite": "103 Cal.Rptr. 733",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1966,
+      "opinion_index": 0
+    },
+    {
+      "cite": "27 Cal.App.3d 424",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4406899
+      ],
+      "year": 1966,
+      "pin_cites": [
+        {
+          "page": "432"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/27/0424-01"
+      ]
+    },
+    {
+      "cite": "116 P.2d 453",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "46 Cal.App.2d 605",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4489329
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/46/0605-01"
+      ]
+    },
+    {
+      "cite": "135 P.2d 184",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "57 Cal.App.2d 623",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4426805
+      ],
+      "pin_cites": [
+        {
+          "page": "625"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/57/0623-01"
+      ]
+    },
+    {
+      "cite": "259 P.2d 656",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "41 Cal.2d 202",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        12125154
+      ],
+      "pin_cites": [
+        {
+          "page": "209"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/41/0202-01"
+      ]
+    },
+    {
+      "cite": "299 P.2d 231",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1953,
+      "opinion_index": 0
+    },
+    {
+      "cite": "46 Cal.2d 690",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4370361
+      ],
+      "year": 1953,
+      "pin_cites": [
+        {
+          "page": "694"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/46/0690-01"
+      ]
+    },
+    {
+      "cite": "87 Cal.Rptr. 42",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Cal.App.3d 807",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4385767
+      ],
+      "pin_cites": [
+        {
+          "page": "813"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/7/0807-01"
+      ]
+    },
+    {
+      "cite": "38 Cal.Rptr. 274",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "226 Cal.App.2d 625",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2136888
+      ],
+      "pin_cites": [
+        {
+          "page": "629-630"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/226/0625-01"
+      ]
+    },
+    {
+      "cite": "439 P.2d 316",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1964,
+      "opinion_index": 0
+    },
+    {
+      "cite": "67 Cal.Rptr. 404",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1964,
+      "opinion_index": 0
+    },
+    {
+      "cite": "68 Cal.2d 453",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2306141
+      ],
+      "year": 1964,
+      "pin_cites": [
+        {
+          "page": "457"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/68/0453-01"
+      ]
+    },
+    {
+      "cite": "56 Cal.Rptr. 771",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "248 Cal.App.2d 545",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2192220
+      ],
+      "pin_cites": [
+        {
+          "page": "546-548"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/248/0545-01"
+      ]
+    },
+    {
+      "cite": "64 Cal.Rptr. 481",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "256 Cal.App.2d 728",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2198898
+      ],
+      "pin_cites": [
+        {
+          "page": "734"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/256/0728-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1064,
+    "char_count": 19081,
+    "ocr_confidence": 0.924,
+    "pagerank": {
+      "raw": 1.0046443492793247e-06,
+      "percentile": 0.9828727466350354
+    },
+    "sha256": "2afe138dc696b8a95c5cb4f545df5a4da3337edd7afd2eb87a8a9810a22f6e0c",
+    "simhash": "1:956f55245c0093f1",
+    "word_count": 3083
+  },
+  "last_updated": "2024-02-27T23:15:39.957410+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "MARC B. ARMSTRONG, a Minor, etc., et al., Plaintiffs and Appellants, v. HENRY A. ARMSTRONG, Defendant and Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nRICHARDSON, J.\nIn this appeal we consider whether a court may take cognizance of a child\u2019s independent income in determining the parent\u2019s obligation of support. We conclude that it may do so, but only in a limited, and restricted sense and that a solvent parent may not entirely discharge his or her support obligation by resort to the child\u2019s independent income.\nPlaintiffs, Scott and Marc Armstrong, ages 19 and 16, respectively, at the time of the commencement of this action are the only children born to the marriage, since dissolved, of Henry Armstrong (defendant) and Charmaine Armstrong. Plaintiffs were income beneficiaries of a testamentary trust established by their paternal grandfather in 1956. Under the terms of the trust their interest terminated on December 31, 1972.\nCharmaine obtained an interlocutory decree of divorce from defendant in 1959, and a final decree in 1960. Prior to the entry of the interlocutory judgment, the parties executed a property settlement agreement which provided that, since each plaintiff received approximately $84 per month from the trust, defendant would pay monthly the difference b\u00e9tween the amount each child received from the trust and. $125, and in the event and to the extent the sum derived from the trust exceeded $125, defendant was to receive a corresponding credit against his support obligations for succeeding months. Defendant also agreed to pay all extraordinary medical and dental expenses incurred by the children. The terms of the agreement in substance were incorporated in the interlocutory decree of divorce.\nIn 1973 plaintiffs sued their father for past child support and for misappropriation of their trust assets. They sought general, damages, declaratory relief, a temporary restraining order, counsel fees, costs and a preliminary injunction against distribution to defendant of a $50,000 trust asset. The trial court sustained both general and special demurrers interposed by defendant, concluding that it was proper for the court to recognize and give full credit to the plaintiffs\u2019 independent income received from the trust in determining defendant\u2019s support obligations. Plaintiffs declined to amend their complaint and instead took this appeal after their complaint was dismissed.\nPlaintiffs\u2019 complaint contains four causes of action. In the first they allege that they are the sons of defendant and that defendant had both the duty and ability financially to support them; that the property settlement agreement incorporated in the divorce decrees obligated defendant to pay child support of $125 per month per child (in passing we note the material variance between this allegation and the provisions of the support order, incorporated as an exhibit to the complaint, which directs defendant to pay only the difference between the trust income and $125, see Able v. Van Der Zee (1967) 256 Cal.App.2d 728, 734 [64 Cal.Rptr. 481]); that defendant illegally agreed with Charmaine to use plaintiffs\u2019 trust income to reduce his monthly support obligations; and that he has failed to pay the $125 per month per child which he was obligated to pay. The second cause of action incorporates the first and alleges that in violation of his fiduciary obligations as plaintiffs\u2019 natural guardian, defendant \u201cmisappropriated for his own use payments from the trust intended for plaintiffs\u2019 benefit.\u201d The third cause of action seeks declaratory relief alleging a dispute between plaintiff children and defendant about whether defendant\u2019s support obligation to plaintiffs could be partially satisfied by the amounts received by plaintiffs in their own right from the trust. The fourth cause of action, alleging defendant\u2019s insolvency, asks for injunctive relief to prevent distribution by the trust to defendant of his own $50,000 beneficial interest.\n1. Parental Duty of Support\nAs we have noted, the principal issue in the case is whether a trial court in determining the nature and extent of a parent\u2019s support obligation may consider the child\u2019s own independent income.\nResolution of the issue involves application of certain well-settled general principles. There is a statutory obligation of child support imposed on parents. (Civ. Code, \u00a7\u00a7 242-243, 4700.) This obligation continues notwithstanding the parents\u2019 lack of custody (Kresteller v. Superior Court (1967) 248 Cal.App.2d 545, 546-548 [56 Cal.Rptr. 771]), and is unaffected by any agreement between the parents (Elkind v. Byck (1968) 68 Cal.2d 453, 457 [67 Cal.Rptr. 404, 439 P.2d 316]; Davidson v. Superior Court (1964) 226 Cal.App.2d 625, 629-630 [38 Cal.Rptr. 274], hg. den.). When a child support agreement is incorporated in a child support order, the obligation created is deemed court-imposed rather than contractual, and the order is subsequently modifiable despite the agreement\u2019s language to the contrary. (Civ. Code, \u00a7 4811; see generally, 6 Witkin, Summary of Cal. Law (8th ed. 1974) Parent and Child, \u00a7 133, p. 4650.) However, the effect of the modification of the original order is prospective only. (Civ. Code, \u00a7\u00a7 4700, 4811; Singer v. Singer (1970) 7 Cal.App.3d 807, 813 [87 Cal.Rptr. 42].) The extent of the parental support obligation is left to the sound discretion of the court (Primm v. Primm (1956) 46 Cal.2d 690, 694 [299 P.2d 231]; Gudelj v. Gudelj (1953) 41 Cal.2d 202, 209 [259 P.2d 656]) and the trial court\u2019s order will not.be disturbed on appeal unless that discretion is abused. (Brockmiller v. Brockmiller (1943) 57 Cal.App.2d 623, 625 [135 P.2d 184].)\nNotwithstanding the broad latitude permitted the trial court in support matters, and acknowledging the existence of conflicting views, we conclude that the soundest and most substantial statutory and judicial authority supports the rule that parents bear the primary obligation to support their child and that resort may be had to the child\u2019s own resources for his basic needs only if the parents are financially unable to fulfill that obligation themselves. We consider some of these authorities.\nCalifornia has adopted the Uniform Civil Liability for Support Act, contained in' Civil Code section 241 et. seq. Sections 242 and 243 impose upon both parents the duty to support their children. Guidance for the application of these sections is found in section 246, which authorizes the court to consider the child\u2019s need, relative wealth, and income in determining \u201c. . . the amount due for support...\u201d (Italics added.) While section 246 allows consideration of the child\u2019s independent wealth and income in fixing the amount of the support obligation, this section does not authorize the court to relieve entirely a financially capable parent of his or her obligation to support the child. The section permits reduction in the amount of support but it neither expressly nor by necessary implication frees the parent of the continuing obligation, which we deem primary, to provide the child with at least the basic necessaries of life.\nSection 1504 of the Probate Code reinforces this conclusion. It provides that if a minor \u201chas property, the income of which is sufficient for his or her support, maintenance and education in a manner more expensive than his or her parents can reasonably afford, ...\u201d (italics added) then the expenses of support, maintenance and education may be defrayed out of the child\u2019s income, in whole or in part, in such amounts as the court deems reasonable. Section 1504 confirms the view that although the parent, if financially able, must provide for the child\u2019s basic, minimum support needs, the child\u2019s income may be used to supplement the parent\u2019s contribution in order to permit the child to live in a more \u201cexpensive\u201d manner by way of special education, travel, etc. It follows as a corollary, however, that only if the parent is unable to provide minimum-level support should the child\u2019s outside income relieve the parent entirely of his support obligation.\nNumerous appellate decisions add strength to the foregoing interpretation of the statutes. As expressed in In re Carboni (1941) 46 Cal.App.2d 605 [116 P.2d 453], \u201cThe law is well-settled that the primary duty to support a minor rests upon his parents, and that the estate of the minor can only be resorted to where the parents are unable to fulfill the obligation in whole or in part. [Citations.]\u201d (Id., at p. 613.) Several other cases, both before and after Carboni, are in accord: In re Marriage of Cosgrove (1972) 27 Cal.App.3d 424, 432 [103 Cal.Rptr. 733]; Hills v. Hills (1966) 245 Cal.App.2d 578, 580 [54 Cal.Rptr. 89]; see also Howe v. Howe (1928) 206 Cal. 1, 2-3 [272 P. 751]; Fagan v. Fagan (1941) 43 Cal.App.2d 189, 198 [110 P.2d 520]; In re Keck (1929) 100 Cal.App. 513, 514 [280 P. 387], Contrary dicta is contained in others: See Nunes v. Nunes (1964) 62 Cal.2d 33 [41 Cal.Rptr. 5, 396 P.2d 37]; Rosher v. Superior Court (1937) 9 Cal.2d 556 [71 P.2d 918]; Black v. Black (1928) 203 Cal. 173 [263 P. 234]; Mattos v. Correia (1969) 274 Cal.App.2d 413 [79 Cal.Rptr. 229]; Moore v. Moore (1969) 274 Cal.App.2d 698 [79 Cal.Rptr. 293]; Van Diest v. Van Diest (1968) 266 Cal.App.2d 541 [72 Cal.Rptr. 304]; Lakenan v. Lakenan (1967) 256 Cal.App.2d 615 [64 Cal.Rptr. 166]; Levy v. Levy (1966) 245 Cal.App.2d 341 [53 Cal.Rptr. 790]; McClellan v. McClellan (1958) 159 Cal.App.2d 225 [323 P.2d 811]; White v. White (1927) 83 Cal.App. 356 [256 P. 579]. We find that the contrary cases are distinguishable, and in only one of them (Lakenan v. Lakenan) does the court affirmatively sanction the avoidance by a parent of all obligations to support through resort to the child\u2019s separate income. In Lakenan, unlike the case before us, the express purpose of the trust in question was contribution to the support and maintenance of the child. In the absence of such an evident purpose, we decline to impute to a trustor the intent to relieve a parent of his or her support obligation.\nThe general rule in other states appears to be that \u201cthe primary obligation of a parent to support his minor children if he is able to do so is not affected by the fact that the child may have his own separate property, or his own income derived from property, trust, or annuity.\u201d (59 Am.Jur.2d, Parent and Child, \u00a7 77, p. 169, and cases cited; see Annot. 121 A.L.R. 176.) The same authorities recognize only two situations in which resort to a child\u2019s estate may be proper: (1) where authorized by the terms of the instrument creating the estate; and (2) where authorized by statute. (59 Am.Jur.2d, supra, at pp. 169-170.) In the instant case, the trust instrument is silent regarding the use of trust income to contribute to plaintiffs\u2019 support, and, as discussed above, California statutes permit resort to the child\u2019s own income or estate only in a limited and restricted sense.\nSound public policy favoring child support (see Williams v. Williams (1970) 8 Cal.App.3d 636, 639 [87 Cal.Rptr. 754]) and the statutory authority to which we have previously referred, in combination, justify the rule expressed in the Carboni line of cases that a parent possessing adequate financial resources has a duty to provide his or her child with basic support regardless of the child\u2019s independent resources. Such a rule serves the dual purposes of assuring that a child\u2019s independent income is preserved for use of the child during his or her adult years, and at the same time permitting, in an appropriate case, such income to be used to. supplement the parents\u2019 contribution so that the child might enjoy a higher standard of living during. minority than the parents could otherwise afford. In the absence of a clear contrary trust purpose or the inability of the parents reasonably to provide any support, we conclude that this approach both respects the parents\u2019 statutory obligations of support mandated by Civil Code sections 242, 243, and maintains the flexibility authorized to trial courts by Civil Code section 246 and Probate Code section 1504.\n2. A vailability of Collateral A ttack\nAlthough the trial court erred in assuming that defendant properly could escape his support obligation by resort to plaintiffs\u2019 trust fund for their entire support needs, defendant urges that, nevertheless, plaintiffs are not entitled collaterally to attack the judgment which established the support obligation. We agree.\nAs plaintiffs concede, and as we have previously noted (ante, p. 947), a support order may not be retroactively modified. (Civ. Code, \u00a7\u00a7 4700, 4811; Parker v. Parker (1928) 203 Cal. 787, 795-796 [266 P. 283]; In re Marriage of Ford (1972) 24 Cal.App.3d 62, 65 [100 Cal.Rptr. 817]; Singer v. Singer, supra.) Plaintiffs assert, however, that they may collaterally attack any judgment which, on the face of the record, is in excess of the court\u2019s jurisdiction. Plaintiffs specifically maintain that since the judgment is facially defective with respect to defendant\u2019s support obligation (there being neither allegation nor finding that defendant was unable to support plaintiffs), a collateral attack should be permitted.\nPlaintiffs confuse errors in excess of jurisdiction with errors of substantive law which are within the court\u2019s jurisdiction. Collateral attack is proper to contest lack of personal or subject matter jurisdiction or the granting of relief which the court has no power to grant (Swycaffer v. Swycaffer (1955) 44 Cal.2d 689, 693 [285 P.2d 1] [default \u25a0 judgment in excess of relief demanded by prayer]; Michel v. Williams (1936) 13 Cal.App.2d 198, 201 [56 P.2d 546] [court without power to award costs]; see 5 Witkin, Cal. Procedure (2d ed. 1971) Attack on Judgment, \u00a7 10, pp. 3590, 3591). Nonjurisdictional errors, however, are not appropriate procedural targets within this context. Thus, a failure to state a cause of action (Estate of Keet (1940) 15 Cal.2d 328, 334 [100 P.2d 1045]), insufficiency of evidence (Estate of Kay (1947) 30 Cal.2d 215, 218-219 [181 P.2d 1]), abuse of discretion (Howard v. Superior Court (1944) 25 Cal.2d 784, 788-789 [154 P.2d 849]), and mistake of law (Barquis v. Merchants Collection Assn. (1972) 7 Cal.3d 94, 114-116 [101 Cal.Rptr. 745, 496 P.2d 817]; Hollywood Circle, Inc. v. Dept. of Alcoholic Beverage Control (1961) 55 Cal.2d 728, 731 [13 Cal.Rptr. 104, 361 P.2d 712]; Leach v. Leach (1959) 172 Cal.App.2d 330, 332 [341 P.2d 758]; Estate of Gardiner (1941) 45 Cal.App.2d 559, 562 [114 P.2d 643]), have been held nonjurisdictional errors for which collateral attack will not lie. (See generally, 1 Witkin, Cal. Procedure (2d ed. 1970) Jurisdiction, \u00a7\u00a7 180-217, pp. 708-750.) The error of which plaintiffs in this case complain does not reach the power of the court to act, but concerns instead a mistaken application of law. Thus the judgment may not be collaterally attacked.\nMoreover, even were we to assume that the defect in the divorce judgment was jurisdictional, nevertheless, in the absence of unusual circumstances \u201ccollateral attack will .not be allowed where there is fundamental jurisdiction [i.e. of the person and \"subject matter] even though the judgment is contrary to statute.\u201d (Pacific Mut. Life Ins. Co. v. McConnell (1955) 44 Cal.2d 715, 727 [285 P.2d 636].) Where some of the parties have relied on, or changed their position in accordance with the former judgment, a court may deny collateral attack. (See Frank v. Frank (1969) 275 Cal.App.2d 717, 722 [80 Cal.Rptr. 141]; Farley v. Farley (1964) 227 Cal.App.2d 1, 11 [38 Cal.Rptr. 357].) Defendant in the present case made payments pursuant to a judicial order, an order which was 14 years old at the time of the present action. Where, as here, the complaint contains no specific allegations of fraud, concealment, or other intentionally wrongful conduct, to hold defendant liable now for additional support obligations chargeable to him in the past would be manifestly unjust.\nPlaintiffs argue that the interlocutory and final divorce judgments should not be binding on them because they were not parties to the action giving rise to the judgments. The doctrinal reach of the res judicata bar extends, however, to those persons \u201cin privity with\u201d parties. (Bernhard v. Bank of America (1942) 19 Cal.2d 807, 813 [122 P.2d 892].) As has been said, in considering application of the doctrine, courts examine the practicalities of the situation and attempt to determine whether plaintiffs are \u201csufficiently close to the original case to afford application of the principle of preclusion.\u201d (People ex rel. State of Cal. v. Drinkhouse (1970) 4 Cal.App.3d 931, 937 [84 Cal.Rptr. 773].) We have previously held that privity exists where the person involved is \u201c \u2018. . . so identified in interest with another that he represents the same legal right.\u2019 \u201d (Zaragosa v. Craven (1949) 33 Cal.2d 315, 318 [202 P.2d 73, 6 A.L.R.2d 461]; see also 4 Witkin, Cal. Procedure (2d ed. 1971) Judgment, \u00a7 226, p. 3359.) In the present case, plaintiffs\u2019 mother was entrusted with their care and custody and was a proper representative of their interests. While in similar situations we can conceive of a commingling of interests of parent and child in the negotiation of a marital dissolution agreement to the degree that the future interests of a child are clearly and deliberately subordinated to the present interests and advantages of a parent, the record before us discloses no such circumstances. For this reason, we conclude that plaintiffs are bound by the judgment in the divorce action to which their mother was a party. (Stevens v. Kelley (1943) 57 Cal.App.2d 318, 323 [134 P.2d 56]; Murdock v. Eddy (1940) 38 Cal.App.2d 551, 553-554 [101 P.2d 722]; see 4 Witkin, Cal. Procedure (2d ed. 1971) Judgment, \u00a7 229, pp. 3361-3362.)\nPlaintiffs have not alleged that defendant committed fraud in the divorce action, a circumstance which might independently justify collateral attack. (Code Civ. Proc., \u00a7 473; Miller v. Miller (1945) 26 Cal.2d 119 [156 P.2d 931]; In re Marriage of Warner (1974) 38 Cal.App.3d 714 [113 Cal.Rptr. 556]; Rice v. Rice (1949) 93 Cal.App.2d 646 [209 P.2d 662].) Nor is this a case in which only prospective relief is sought. (See Adamson v. Adamson (1962) 209 Cal.App.2d 492 [26 Cal.Rptr. 236]; Adoption of Stroope (1965) 232 Cal.App.2d 581 [43 Cal.Rptr. 40].) Instead, plaintiffs seek to relitigate the validity of support orders now 15 and 16 years old in order to obtain a reversal with full retroactive effect.\nAs noted above, modification of child support orders cannot ordinarily be given retroactive effect. In the light of all of the circumstances of this case and in the interests of finality of judgments, we will not permit plaintiffs in this case to achieve the same effect through collateral attack.\nThe judgment is affirmed.\nWright, C. J., McComb, J., Tobriner, J., Mosk, J., Sullivan, J., and Clark, J., concurred.",
+        "type": "majority",
+        "author": "RICHARDSON, J."
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "[L.A. No. 30437.\nIn Bank.\nJan. 28, 1976.]\nMARC B. ARMSTRONG, a Minor, etc., et al., Plaintiffs and Appellants, v. HENRY A. ARMSTRONG, Defendant and Respondent.\nCounsel\nKindel & Anderson and Mason H. Rose V for Plaintiffs and Appellants.\nRichmond & Smith and Gilbert M. W. Smith for Defendant and Respondent."
+  },
+  "file_name": "0942-01",
+  "first_page_order": 956,
+  "last_page_order": 966
+}

@@ -1,0 +1,644 @@
+{
+  "id": 2255725,
+  "name": "In the Matter of the Estate and Guardianship of TETSUBUMI YANO, a Minor",
+  "name_abbreviation": "In re Estate of Yano",
+  "decision_date": "1922-05-01",
+  "docket_number": "Sac. No. 3191",
+  "first_page": "645",
+  "last_page": "662",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "188 Cal. 645"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "14 Am. Dec. 97",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "weight": 4,
+      "opinion_index": -1
+    },
+    {
+      "cite": "33 L. R. A. (N. S.) 868",
+      "category": "reporters:federal",
+      "reporter": "L.R.A.N.S.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "216 U. S. 417",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "124 Pac. 430",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "162 Cal. 698",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "38 Pac. 500",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "104 Cal. 645",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "5 Sup. Ct. Rep. 359",
+      "category": "reporters:federal",
+      "reporter": "S. Ct.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "28 L. Ed. 923",
+      "category": "reporters:federal",
+      "reporter": "L. Ed.",
+      "case_ids": [
+        3513187
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/113/0027-01"
+      ]
+    },
+    {
+      "cite": "113 U. S. 31",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "239 U. S. 33",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3931640
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/239/0033-01"
+      ]
+    },
+    {
+      "cite": "6 Sup. Ct. Rep. 1064",
+      "category": "reporters:federal",
+      "reporter": "S. Ct.",
+      "case_ids": [
+        3519528,
+        3519298
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/118/0355-01",
+        "/us/118/0356-01"
+      ]
+    },
+    {
+      "cite": "30 L. Ed. 220",
+      "category": "reporters:federal",
+      "reporter": "L. Ed.",
+      "case_ids": [
+        3519298
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/118/0356-01"
+      ]
+    },
+    {
+      "cite": "118 U. S, 396",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "200 Pac. 957",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "187 Cal. 27",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2135441
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/187/0027-01"
+      ]
+    },
+    {
+      "cite": "28 Am. Dec. 413",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "5 Paige Ch. 114",
+      "category": "reporters:state",
+      "reporter": "Paige Ch.",
+      "case_ids": [
+        2052547
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/paige-ch/5/0114-01"
+      ]
+    },
+    {
+      "cite": "45 Pac. 168",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "113 Cal. 44",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "18 Cal. 217",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2300951
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/18/0217-01"
+      ]
+    },
+    {
+      "cite": "100 U. S. 208",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        4668
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/100/0208-01"
+      ]
+    },
+    {
+      "cite": "26 Cal. 455",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2203993
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/26/0455-01"
+      ]
+    },
+    {
+      "cite": "161 Pac. 980",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "173 Cal. 782",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2039049
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/173/0782-01"
+      ]
+    },
+    {
+      "cite": "39 Cal. 120",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2266342
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/39/0120-01"
+      ]
+    },
+    {
+      "cite": "6 Am. Rep. 112",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 N. Y. 406",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        2049784
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny/45/0406-01"
+      ]
+    },
+    {
+      "cite": "9 Kan. App. 529",
+      "category": "reporters:state",
+      "reporter": "Kan. App.",
+      "case_ids": [
+        350667
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/kan-app/9/0529-01"
+      ]
+    },
+    {
+      "cite": "25 Am. Dec. 344",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "13 Pick. (Mass.) 523",
+      "category": "reporters:state",
+      "reporter": "Pick.",
+      "case_ids": [
+        2017810
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/30/0523-01"
+      ]
+    },
+    {
+      "cite": "23 Ill. 72",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5803849
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill/23/0072-01"
+      ]
+    },
+    {
+      "cite": "37 Pac. 206",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "103 Cal. 355",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2341179
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/103/0355-01"
+      ]
+    },
+    {
+      "cite": "194 Pac. 706",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "184 Cal. 514",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2130715
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/184/0514-01"
+      ]
+    },
+    {
+      "cite": "176 Pac. 461",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "179 Cal. 302",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1998012
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/179/0302-01"
+      ]
+    },
+    {
+      "cite": "84 Pac. 352",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "2 Cal. App. 364",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        1954391
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/2/0364-01"
+      ]
+    },
+    {
+      "cite": "164 Pac. 8",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "174 Cal. 679",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2098417
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/174/0679-01"
+      ]
+    },
+    {
+      "cite": "145 Pac. 503",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "169 Cal. 26",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2095668
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/169/0026-01"
+      ]
+    },
+    {
+      "cite": "123 Pac. 283",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "162 Cal. 493",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2034412
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/162/0493-01"
+      ]
+    },
+    {
+      "cite": "86 Pac. 896",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "117 Am. St. Rep. 137",
+      "category": "reporters:state",
+      "reporter": "Am. St. Rep.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "149 Cal. 401",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "232 U. S. 138",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3671937
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/232/0138-01"
+      ]
+    },
+    {
+      "cite": "30 Sup. Ct. Rep. 291",
+      "category": "reporters:federal",
+      "reporter": "S. Ct.",
+      "case_ids": [
+        8289733
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/216/0418-01"
+      ]
+    },
+    {
+      "cite": "54 L. Ed. 535",
+      "category": "reporters:federal",
+      "reporter": "L. Ed.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "180 U. S. 333",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3617766
+      ],
+      "weight": 3,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/180/0333-01"
+      ]
+    },
+    {
+      "cite": "178 U. S. 186",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3612874
+      ],
+      "weight": 3,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/178/0186-01"
+      ]
+    },
+    {
+      "cite": "165 U. S. 566",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8298831
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "570"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/165/0566-01"
+      ]
+    },
+    {
+      "cite": "100 U. S. 483",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        4674
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "484"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/100/0483-01"
+      ]
+    },
+    {
+      "cite": "2 Wheat. 259",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        1444860
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "272"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/15/0259-01"
+      ]
+    },
+    {
+      "cite": "274 Fed. 841",
+      "category": "reporters:federal",
+      "reporter": "F.",
+      "case_ids": [
+        6741593
+      ],
+      "pin_cites": [
+        {
+          "page": "843"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f/274/0841-01"
+      ]
+    },
+    {
+      "cite": "232 U. S. 138",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3671937
+      ],
+      "weight": 2,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/232/0138-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1295,
+    "char_count": 41687,
+    "ocr_confidence": 0.517,
+    "pagerank": {
+      "raw": 3.659015165421548e-07,
+      "percentile": 0.8904339596632854
+    },
+    "sha256": "a0e91ab03d1155a907b3b05606eb499d5fc2fae0a23ce8f250d19ba28b58313b",
+    "simhash": "1:b6ce26026592b0d1",
+    "word_count": 7236
+  },
+  "last_updated": "2024-02-27T19:54:03.600959+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "In the Matter of the Estate and Guardianship of TETSUBUMI YANO, a Minor."
+    ],
+    "opinions": [
+      {
+        "text": "THE COURT.\nThis is an appeal by Hayao Tano, an alien Japanese, from an order of the superior court of Sutter County denying him letters of guardianship of the person and estate of his minor daughter, Tetsubumi.\nThe petition for guardianship was filed October 23, 1920, and alleged that petitioner was the father of said minor daughter; that she was of the age of two years; that she had estate in Butte County, consisting of fourteen acres of land, more or less, and that she was in the care and custody of petitioner and his wife, the mother of said minor, who were her only relatives in said county of Sutter.\nIt was made to appear on the hearing by undisputed evidence that the petitioner was a Japanese and not a citizen of the United States or the state of California; that he was and had been for several years a resident of California; that he was of good character, a good father, sober and industrious. That the minor was his daughter, aged between two and three years, and a native-born citizen of the United States and the state of California. That she had no guardian, and held title to fourteen acres of improved land in Butte County of the value of three thousand dollars or thereabouts, which required care and cultivation.\nUnder this state of facts the petitioner was entitled to letters of guardianship unless the fact of his being a Japanese alien defeated his right.\nIt is settled law in this state that the father of a minor under the age of fourteen years is entitled as a matter of right under the provisions of the codes to the guardianship of such minor, unless shown to be incompetent. Competency is presumed and should be so found by the court in the absence of evidence to the contrary. (Code Civ. Proe., sec. 1751; Matter of Forrester, 162 Cal. 493 [123 Pac. 283]; Guardianship of Mathews, 169 Cal. 26 [145 Pac. 503]; Id., 174 Cal. 679 [164 Pac. 8]; Guardianship of Galleher, 2 Cal. App. 364 [84 Pac. 352]; Estate of Moore, 179 Cal. 302 [176 Pac. 461]; Guardianship of Person and Estate of Akers, 184 Cal. 514 [194 Pac. 706].)\nThe code makes no distinction as to this preferential right to letters of guardianship between guardianship of the person and guardianship of the estate. The last above cited expression of the rule of the statute involved guardianship of both person and estate. Indeed, the parents\u2019 right to letters of guardianship of the person of a minor child scarcely needs the protection of section 1751 of the Code of Civil Procedure, as such parent is by law the natural guardian and entitled to the custody of the person of a minor child. (Civ. Code, sec. 197; In re Hunt, 103 Cal. 355 [37 Pac. 206].,) The mere fact, if such were shown, that the minor would receive better care, training, and support, and be under better influences under other guardianship, cannot defeat the right of the parent to letters, except under the circumstances set out in subdivision 4 of section 246 of the Civil Code. {In re Mathews, supra.) No such showing was made here.\nThere was no finding of incompetency and no evidence which would have justified such finding.\nThe sole ground for denying the petition, as appears from the record, is contained in the statement of the court refusing letters to the petitioner as follows: \u201cThe guardianship is denied. It appears that the child had no property. The property or deed was taken in the child\u2019s name solely to evade the laws of the state of California.\u201d\nIt appears from the transcript that subsequent to the Alien Land Act of 1913 (Stats. 1913, p. 206) denying the right to acquire real estate to aliens disqualified to become citizens, and about a year prior to the initiative act of 1920 (Stats. 1921, p. lxxxiii), which adds the further disqualification of such alien to act as guardian of a minor for property which the alien himself is incompetent to acquire under the act, the petitioner bargained for and caused to be conveyed to his daughter, the minor named in this proceeding, the tract of land referred to in the petition. The deed was introduced in evidence showing the conveyance by the grantors directly to the minor. The petitioner testified that he had the land deeded to his infant daughter because he was Japanese and could not take title himself; that his baby was a citizen of the United States and that he had the land conveyed to her for that reason alone.\nThe ruling of the court in this matter cannot be sustained on the ground stated in the order, that the minor took no title to the property.\nShe was a native-born American citizen and as such entitled to acquire and hold property, real and personal. Her infancy did not incapacitate her from becoming seized of the title to real estate. (22 Cyc. 527, 529; Masterson v. Cheek, 23 Ill. 72; Scanlon v. Wright, 13 Pick. (Mass.) 523 [25 Am. Dec. 344].)\nDelivery to and acceptance by an infant will be presumed. When a deed clearly beneficial to an infant is given to him his acceptance will be presumed, and the recording of the deed is a sufficient delivery. (22 Cyc. 529; Masterson v. Cheek, supra; Hadden v. Neighbarger, 9 Kan. App. 529 [58 Pac. 568]; Spencer v. Carr, 45 N. Y. 406 [6 Am. Rep. 112]; De Levillain v. Evans, 39 Cal. 120; Turner v. Turner, 173 Cal. 782 [161 Pac. 980].)\nEven a conveyance to an alien disqualified under the law to hold real estate has been generally held to convey title to such alien, until the same is divested by the state or by inquisition had upon its denouncement. This was so even under the common law which excluded aliens from acquiring and holding real property. {Merle v. Mathews, 26 Cal. 455; Phillips v. Moore, 100 U. S. 208 [25 L. Ed. 603, see, also, Rose\u2019s U. S. Notes]; Norris v. Hoyt, 18 Cal. 217; Santa Paula Water Co. v. Peralta, 113 Cal. 44 [45 Pac. 168].) It is apparent that the present alien land law recognizes the same rule, as it provides that action shall be brought by the state for the escheat of any lands conveyed to aliens in contravention of the act.\nIn any event, the nature and extent of the minor\u2019s property rights under the deed in question, she being qualified to own real estate, could not be determined in this guardianship proceeding. She would require a guardian to represent her in the settlement of just such a controversy.\nThe fact that the father paid the consideration for the transfer of this land to the minor does not establish a trust in the father\u2019s favor under section 853 of the Civil Code. Where aliens are prohibited from holding lands, an implied trust by operation of law will not arise in their favor. (2 Corpus Juris, 1057, see. 5; Phillips v. Crommond, 19 Fed. Cas. (p. 497) No. 11,092; Hubbard v. Goodwin, 3 Leigh (30 Va.), 492; Leggett v. Dubois, 5 Paige Ch. 114 [28 Am. Dec. 413].) Besides, the attempt of the alien to obtain title through such a trust would be in violation of the alien land law, and could not be enforced.\nThe act of petitioner in securing conveyances of land to his daughter, while confessedly carried out because the laws of California did not permit him to buy it for himself, was in no sense unlawful since the daughter is a citizen of the United States and entitled to acquire and own real estate. There is nothing in the evidence to indicate that it was not the purpose of this conveyance to vest absolute title to the land in the minor. If any legal ground appears in the record for denying letters of guardianship it must be found elsewhere than in the reason stated in the order of the court.\nThere is no claim that an alien Japanese was disqualified merely by reason of his being an alien from qualifying as a guardian at the time this petition was filed and acted upon.\nThe very fact that the act of 1920, in terms, creates such disqualification, is a recognition of the right of such aliens to qualify and serve as guardians in the absence of such inhibition.\nAll the proceedings in the superior court, including the final order denying the petition, were had in this matter before the Initiative Alien Property Act of 1920 went into effect, though the final order was not made until after the adoption of the law by popular vote at the election of November 2, 1920. (Stats. 1921, p. lxxxiii.)\nThat act provided that- thereafter no alien disqualified to acquire and hold real estate \u201cmay be appointed guardian of that portion of the estate of a minor which consists of property which such alien ... is inhibited from acquiring, possessing, enjoying or transferring by reason of the provisions of this act.\u201d It further provides that the \u201cpublic administrator of the proper county or any other competent person or corporation may be appointed guardian of the estate of a minor citizen whose parents are ineligible to appointment under the provisions of this section.\u201d (Sec. 4.)\nSection 12 of the act declares that it \u201cshall not affect pending actions or proceedings, but the same may be prosecuted and defended with the same effect as if this act had not been adopted.\u201d\nThe act did not take effect until December 9, 1920, five days after the official declaration of the vote thereon by the secretary of state. The order appealed from, having been made on November 6, 1920, was, of course, unaffected by the act. What we have already said sufficiently shows that the order was erroneous and that it must be reversed. The appellant, however, has- presented and elaborately argued certain additional points upon which he claims the right to a reversal, to the effect that the initiative act of 1920, in the respect here involved, is invalid upon constitutional grounds. Section 4 of the act also authorizes the superior court to remove a guardian whenever it appears \u201cthat facts exist which would make the guardian ineligible to appointment in the first instance. \u2019 \u2019 If the court below, upon a retrial, should believe that the provisions of the act declaring the petitioner ineligible are valid, it may be that it would refuse to issue letters to him, or, having done so, it might immediately revoke them on the ground that as the facts showing ineligibility appeared in the proceedings it was its duty to do so. Under these circumstances we deem it advisable to consider and determine the additional points presented.\nThese points are: (1) That the law in question violates the treaty between the United States and Japan [37 Stats. 1504] ; (2) that it denies to the Japanese parent the equal protection of the laws, contrary to section 1, article XIY, of the constitution of the United States; (3) that it denies to the child, who is a native-born citizen of the United States, the privileges guaranteed to her by section 21, article I, of the constitution of California, and the privileges and equal protection of the laws secured to her by the fourteenth amendment aforesaid.\n1. The preamble of the treaty states that it is made to fix clearly and positively \u201cthe rules which are hereafter to govern the commercial intercourse\u201d between the respective countries. The opening clause of article I declares that the citizens of each country shall have liberty to enter and reside in the territory of the other, carry on trade therein and, among other things, to lease land for residential and commercial purposes. It contains no guarantee of the right to lease land for agricultural purposes. The principal clause relied on is a part of article I, as follows:\n\u201cThe citizens or subjects of each of the High Contracting Parties shall receive, in the territories of the other, the most constant protection and security for their persons and property, and shall enjoy in this respect the same rights and privileges as are or may be granted to native citizens or subjects, on their submitting themselves to the conditions imposed upon the native citizens or subjects.\u201d\nThis it will be seen guarantees to subjects of Japan residing here protection and security for their persons and property and provides that in this respect, that is, in respect to such protection and security, they shall enjoy the same rights and privileges as citizens of this country. It is suggested, though the appellant does not lay stress upon this point, that one of the privileges of a native citizen of this country is the right to be appointed guardian of his own child, and that as the act forbids the appointment of a Japanese alien residing here as guardian of his own child, it is, therefore, a direct denial of a privilege secured by the treaty. The language of the treaty, however, does not include such privilege. The rights and privileges which it declares the Japanese citizen shall enjoy here are such rights and privileges only as may be necessary for the protection and security of his own person or property. It cannot be said that it is necessary for the security or protection of either the person or the property of a parent that he should become the guardian of his own child. Eligibility to appointment as guardian is not property, nor is it a right of property. It pertains exclusively to the person. It may be given or withheld by the law of the state in which the parent and child reside. The withholding thereof from all parents would be within the power of the state. Undoubtedly, when given, it is a privilege pertaining to the individual parent, but it is not a privilege which enhances his own personal security or which assists him in protecting his property. A deprivation of the privilege would in no manner endanger the person of the parent, or jeopardize his property. The child, being a native citizen of the United States, cannot as such, invoke the protection of the treaty to secure to the father, a citizen of Japan, equal privileges with other residents who are not citizens of Japan. The question whether the child is deprived of the privilege of having its own father serve as its guardian does not arise under the treaty. It must look to the provisions of the laws of this country for the protection of its privileges as a citizen thereof. The law does not violate the treaty with Japan.\n2. Our law provides that the father or mother of a minor child less than fourteen years of age, if competent, is entitled to be appointed guardian of such child in preference to any other person. (Code Civ. Proc., see. 1751.) This law is general in terms. It is not confined to citizens in its application, but purports to confer the right upon all residents regardless of citizenship. The initiatory act of 1920 (Stats. 1921, p. lxxxiii, sec. 4), by its terms, forbids the appointment of any alien not eligible to citizenship as guardian of a minor with respect to property of the minor of a character which such alien cannot acquire for himself, that is to say, with respect to agricultural land belonging to such minor. Its effect is that a citizen of Japan who is the parent of a native-born child cannot be appointed guardian of the property of the child where that property consists entirely of agricultural land. This restriction is not put upon a citizen of any country whose citizens are eligible to citizenship here, nor upon any other class of residents of this state who are not citizens thereof. It is clearly a discrimination against citizens of Japan residing in this state.\nSection 1 of article XIY of the constitution of the United States declares that no state shall \u201cdeny to any person within its jurisdiction the equal protection of the laws.\u201d We had occasion to consider this language in Ex parte Kotta, decided on September 12, 1921 (187 Cal. 27 [200 Pac. 957]). We there said that \u201cthe word \u2018person\u2019 as used in this amendment includes aliens,\u201d and quoting from Yick Wo v. Hopkins, 118 U. S, 396 [30 L. Ed. 220, 6 Sup. Ct. Rep. 1064, see, also, Rose\u2019s U. S. Notes], that it applies \u201cwithout regard to any differences of race, of color, or of nationality,\u201d and that the guarantee of \u201cthe equal protection of the laws is a pledge of the protection of equal laws.\u201d These statements are also quoted and approved by the supreme court of the United States in Truax v. Raich, 239 U. S. 33 [Ann. Cas. 1917B, 283, L. R. A. 1916D, 545, 60 L. Ed. 131, 36 Sup. Ct. Rep. 7, see, also, Rose\u2019s U. S. Notes]. In Barbier v. Connolly, 113 U. S. 31 [28 L. Ed. 923, 5 Sup. Ct. Rep. 359, see, also, Rose\u2019s U. S. Notes], the court declared that this guarantee means that \u201cequal protection and security should be given to all under like circumstances' in the enjoyment of their personal and civil rights.\u201d It needs no argument to demonstrate the proposition that a law which gives to one person the right or privilege of becoming the guardian of his child and withholds it from another, both being alike competent in all respects, is not equal as between the two persons. The person from whom it is withheld is not in such a ease accorded the protection of equal laws. In this respect the initiative act of 1920 is clearly a violation by this state of the guarantee contained in the fourteenth amendment, that no state shall deny to any person the equal protection of its laws.\nIt cannot be successfully contended that the law may be declared valid in this respect on the ground that persons who are ineligible to citizenship under the laws of the United States form, by reason of that fact alone, a class by themselves, for which the state may enact peculiar legislation depriving them of rights or privileges which are accorded to others not of that class. The rule in regard to classification, peculiarly applicable to such an attempt, is that the classification \u201cmust be founded upon differences which are either defined by the constitution or natural, and which will suggest a reason which might rationally be held to justify the diversity in the legislation. It must not be arbitrary, for the mere purpose of classification, that legislation really local or special may seem to be general, but for the purpose of meeting different conditions naturally requiring different legislation.\u201d (Italics ours.) (Darcy v. Mayor etc., 104 Cal. 645 [38 Pac. 500].) A law \u201cmakes an improper discrimination if it confers particular privileges or imposes peculiar restrictions or disabilities upon a class of persons arbitrarily selected from a larger number of persons, all of whom stand in the same relation to the privileges granted or burdens imposed, and between whom and the persons not so favored or burdened no reasonable distinction or substantial difference can be found justifying the inclusion of one and the exclusion of the other from such privileges or burdens. The difference on which the classification is based must be such as, in some reasonable degree, will account for or justify the peculiar legislation.\u201d (Ex parte Miller, 162 Cal. 698 [124 Pac. 430].) \u201cWhile reasonable classification is permitted, without doing violence to the equal protection of the laws, such classification must be based upon some real and substantial distinction, having a reasonable and just relation to the things in respect to which such classification is imposed; and classification cannot be arbitrarily made without any substantial basis. Arbitrary selection, it has been said, cannot be justified by calling it classification.\u201d (,Southern R. Co. v. Greene, 216 U. S. 417 [17 Ann. Cas. 1247, 54 L. Ed. 535, 30 Sup. Ct. Rep. 291, see, also, Rose\u2019s U. S. Notes].) The right or privilege of a father to be the guardian of his own minor child does not in any respect depend upon or arise out of his nationality or his eligibility to citizenship in this country. It has no relation thereto. Such privilege is no doubt as much prized by a Japanese resident of good character who is not a citizen of this country and cannot become such, as by any other father of like character who is a citizen or is eligible to become one. A law denying the privilege to one class and giving it to the other cannot be said to be a law justified by a classification based on a distinction which calls for such peculiar legislation. Such attempted classification does not relieve the act from the charge that it violates the fourteenth amendment.\n3. The foregoing observations apply with equal force to the proposition that the act of 1920, taken in connection with section 1751 of the Code of Civil Procedure, denies to the child, Tetsubnmi Yano, the privileges guaranteed to her by the fourteenth amendment to the constitution of the United States and by section 21, article I, of the constitution of this state. Section 21 declares that no citizen or class of citizens shall \u201cbe granted privileges or immunities which, upon the same terms, shall not be granted to all citizens. \u2019 \u2019 The child is a native citizen of the United States and of the state of California. Nothing can be denied to her because of her race or color that is not denied to all citizens regardless of race or color. Any privilege that is given generally to citizens of other races must also be given to her upon the same terms, and her race cannot be considered as a factor in the problem, or as a cause for denial thereof to her. The effect of the two laws would be that all native minor children possessed of agricultural land in this state, whose parents are aliens residing in this state and eligible to citizenship, would have the privilege of having their father or mother appointed guardian of that part of their estate, while, on the other hand, all native-born minors who are possessed of agricultural land in this state, whose parents are aliens and reside here, but are ineligible to citizenship, if a guardianship of such land is necessary or convenient, would be compelled to have strangers as such guardians. Furthermore, while a native California child of alien Japanese parents, if over fourteen years of age, could nominate its own father as the guardian of its personal property or of its real property leased for purposes of trade or residence solely (Code Civ. Proc., see. 1748), it must nominate some stranger as guardian of any farming land it may own. No such burdensome disability is imposed upon any native-born child whose parents are citizens or eligible to citizenship. All such discriminations are forbidden by the constitutional provisions above mentioned.\nIt is argued on behalf of respondent that the object of the law is to prevent evasions of the law forbidding aliens ineligible to citizenship to acquire, possess, or enjoy agricultural land, that the only class doing so is composed exclusively of aliens who cause land to be vested in their own minor children, with a view of being appointed guardian of the estate of such children, and that it is permissible for the state to regard the persons who are producing the evil which it desires to prevent, as a class by themselves and to enact such measures operating only upon that class as may be necessary to accomplish the desired object, as has been pointed out in Patsone v. Pennsylvania, 232 U. S. 138 [58 L. Ed. 539, 34 Sup. Ct. Rep. 281, see, also, Rose\u2019s U. S. Notes], and Ex parte Spencer, 149 Cal. 401 [117 Am. St. Rep. 137, 9 Ann. Cas. 1105, 86 Pac. 896], But even in such case, as has been shown, the differences on which the classification is based must suggest a reason for the peculiar legislation and the legislation must be such as will have some tendency to remove the evil intended to be prevented. The appointment as guardian would not enable such parents to acquire, possess, or enjoy agricultural land, and therefore their ineligibility to such appointment could not prevent their so doing. A guardian neither acquires, possesses, or enjoys the property belonging to the ward, in any accurate or legal meaning of those terms. At most, he merely has, for some purposes, the control of the property, but the control is not in his own right and does not inure to his benefit. He controls it as trustee only, and is held to strict accountability to the child for all the benefits accruing from .the use of it. He must render such accounts annually, or oftener, if required by the court. (Code Civ. Proc., sees. 1773, 1774.) He must hold all the receipts from the farming operations as the property of the native-born child, and must use so much of it for the support and education of the child as may be necessary, and no more, and must safely invest the remainder as the property of the child and for its sole use and benefit. In all of his acts as guardian he is under the supervision and control of the superior court of the county. His compensation is limited to the reasonable value of his services and is to be fixed by that court. The use is in the child, not in the guardian. When the child becomes of age the control of the guardian immediately ceases. If the child should die the control would pass forthwith to its heirs, and the alien parent, in that event, would not even inherit the property or any part thereof. It seems plain that since the alien parent could not by this means evade the operation of the law, nor acquire, possess, or enjoy agricultural land, the law cannot he upheld on the ground that such persons constitute a class, and the only class, who attempt to evade the law forbidding alien ownership. They could not by the use of such guardianship enjoy the rights of ownership. The classification is, therefore, clearly arbitrary and does not \u201csuggest a reason which might rationally be held to justify\u201d the peculiar legislation addressed to the class, as is said in Darcy v. Mayor etc., supra.\nThe object sought to be attained by these statutory provisions, that is, to discourage the coming of Japanese into this state, may he a proper one, and may be even desirable for the promotion of the welfare and progress of the state. The court can only consider its validity under the limitations of the constitution. A similar object prompted the adoption of the anti-Chinese provisions of the constitution of 1879, which, so far as they were effectual, were declared invalid by the federal courts. This entire question is international in character and is a matter properly to be disposed of by the federal government. Appeal for its adjustment should be made to Congress, rather than to attempt to accomplish it by discriminatory legislative measures of the state.\nOur conclusion is that the provisions of the Initiative Act of 1920 forbidding the appointment of an alien resident, ineligible to citizenship, as guardian of the farming land of his native-born . child, and authorizing the removal of such parent, if previously appointed as such guardian, are invalid.\nThe order appealed from is reversed.\nShaw, C. J., Sloan, J., Waste, J., Shurtleff, J., Wilbur, J., and Lennon, J., concur.",
+        "type": "majority",
+        "author": "THE COURT."
+      },
+      {
+        "text": "LAWLOR, J., Dissenting.\nI dissent.\nI cannot agree with the conclusion announced with respect to the constitutionality of that portion of the alien land law which provides that no alien ineligible to citizenship may be appointed guardian of \u201cthat portion of the estate of a minor which consists of property which such alien ... is inhibited from acquiring, possessing, enjoying or transferring by reason of the provisions of this act.\u201d The plain object of this provision was to deny the right to be such guardians to aliens who were made ineligible to hold agricultural land under the alien land law, so as to prevent an evasion of the terms of that act, of which this provision is a part. The first question presented in considering its constitutionality, it being conceded it does not violate the terms of the treaty with Japan, is whether it denies to such aliens the equal protection of the laws. In Terrace v. Thompson, 274 Fed. 841, 843, it is said: \u201cA state may lawfully prohibit aliens acquiring land within its boundaries, if there is no treaty to the contrary. (Chirac v. Chirac, 2 Wheat. 259, 272 [4 L. Ed. 234, see, aleo, Rose\u2019s U. S. Notes]; Hauenstein v. Lynham, 100 U. S. 483, 484 [25 L. Ed. 628]; De Vaughn v. Hutchinson, 165 U. S. 566, 570 [41 L. Ed. 827, 17 Sup. Ct. Rep. 461]; Clarke v. Clarke, 178 U. S. 186 [44 L. Ed. 1028, 20 Sup. Ct. Rep. 873]; Blythe v. Hinckley, 180 U. S. 333 [45 L. Ed. 557, 21 Sup. Ct. Rep. 390].)\u201d The several eases cited in the prevailing opinion state the general rules relating to classification for purposes of legislation. In this instance the aliens coming within 'the inhibition of the legislation seek by indirection to control agricultural land which the alien land law, the validity of which is not questioned by the majority opinion, denies them the right to own. To hold that under the federal guarantee of equal protection of the laws, the state is powerless to prevent the circumvention of a law it had the authority to enact, is in effect to declare that it cannot, by an exercise of its sovereign will, effectuate the purpose of the original legislation\u2014to prevent its agricultural land from passing under the control of such aliens. I am not prepared to assent to such a conclusion. It seems clear to me that the state, having the power to enact the original law directed at these aliens, may classify them in supplemental legislation, the object of which is to make the parent legislation effective.\nThe statute held constitutional in Patsone v. Pennsylvania, 232 U. S. 138 [58 L. Ed. 539, 34 Sup. Ct. Eep. 281, see, also, Bose\u2019s U. S. Notes], made it unlawful for any unnaturalized foreign-born resident to kill any wild bird or animal except in defense of person or property, and \u201cto that end\u201d made it unlawful for any such person to own or be possessed of a shotgun or rifle, with a penalty of twenty-five dollars and a forfeiture of the gun. In that case the supreme court of the United States, speaking through Mr. Justice Holmes, said: \u201cBut we start with the general consideration that a state may classify with reference to the evil to be prevented, and that if the class discriminated against is or reasonably might be considered to define those from whom the evil mainly is to be feared, it properly may be picked out. A lack of abstract symmetry does not matter. The question is a practical one dependent upon experience. . . . The question therefore narrows itself to whether this court can say that the legislature of Pennsylvania was not warranted in assuming as its premise for the law that resident unnaturalized aliens were the peculiar source of the evil that it desired to prevent.\u201d It appears from that case that unnaturalized foreign-born residents were the chief slaughterers of wild birds and animals, and to prevent violations of a statute which made the killing of the game unlawful, such persons were denied the right to own property consisting of certain kinds of firearms which they might use to kill game. Here, the object is not to prevent a violation of a statute, but to prevent an evasion of it, for, while it is true the alien parent does not acquire title to the land, as a practical matter he does secure control of it in his capacity as guardian. The only persons who would evade such a statute are those against whom it is directed, namely, aliens ineligible to citizenship\u2014 a definite class of the population, as between the members of which the act makes no discrimination. To prevent the circumvention of the law, such aliens are denied the right to be guardians of these estates, by use of which form of guardianship they would control them. I perceive no distinction in principle between the two cases.\nViewed purely as a question of guardianship, it may be true, as stated in the prevailing opinion, that \u201cThe right or privilege of a father to be the guardian of his own minor child does not in any respect depend upon or arise out of his nationality or his eligibility to citizenship in this country. It has no relation thereto.\u201d But when it is considered that out of all the persons who may become guardians of this class of property these aliens alone seek to be appointed as such with the definite object of evading the alien land law, there is a relation established between them and the right to be guardians which places them in a distinct class with reference to that subject.\nThe means adopted to accomplish the objects and purposes of the alien land law are not unreasonable. As pointed out in the main opinion, matters of guardianship are within the control of the legislature. The qualification and competency of guardians are, therefore, subject to statutory change. This provision is the latest expression of the legislative will on the subject of eligibility to guardianship. It is an additional qualification of the rule that a parent, or person nominated by a minor over fourteen years of age, may be appointed as guardian. (See. 1751, Code Civ. Proe.) A parent who is incompetent has no right to be appointed guardian of his child. In the case at bar, it was found by the trial court and the petitioner himself admitted that the land was transferred to the minor and that petitioner is seeking to be appointed guardian solely because under the alien land law he could not own the land himself. It is urged that one who avowedly seeks to circumvent a law of the state and defeat its plain purpose is an unfit person to be a guardian. However that may be, this statute expressly renders ineligible to be guardians of a certain class of property in the estates of minors those in the class of whom petitioner is one. It does not interfere with the right of a natural parent to be the guardian of the person of the minor or of that portion of its estate which the guardian himself might lawfully acquire and enjoy. Such a regulation is clearly within the legislative power of the state.\nConsidered from this vieivpoint, the rights of the minor are not infringed by this provision. It cannot be questioned that this minor has, under section 21, article I, of the constitution of this state, the same rights as any other native-born citizen. Neither can it be questioned that the title to the land has vested in her. But no child has a right to have its parent appointed its guardian if the parent is incompetent to discharge the duties of guardianship. By the provision in question an additional class of persons are rendered incompetent to be guardians of property of a particular character. A minor has no more right to have a parent declared by law to be ineligible appointed as guardian than such parent would have to be the guardian. The rights of each are subject to statutory regulation and in such a case as this neither can have more ground for complaint than if the parent were disqualified because of incompetency to discharge the duties of the office. This legislation applies to all minors whatever the nationality of their parents may be, and it applies whether the person sought to be appointed guardian is the parent of the minor or is a stranger.\nIt follows that since it was adopted to prevent the evasion of the alien land law by the class of persons directly affected thereby, it was proper to classify them for the purposes of this provision, and since the means used are not unreasonable, the enactment should be upheld as aiding the enforcement of the alien land law in spirit as well as in letter.\nRehearing denied.\nAll the Justices concurred, except Lawlor, J., who dissented.\nWaste, J., was absent and Richards, J., pro tern., was acting.",
+        "type": "dissent",
+        "author": "LAWLOR, J., Dissenting."
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "[Sac. No. 3191.\nIn Bank.\nMay 1, 1922.]\nIn the Matter of the Estate and Guardianship of TETSUBUMI YANO, a Minor.\nGuardian and Ward\u2014Minor Under Fourteen Tears\u2014Preferential Bight of Parent.\u2014The father of a minor under the age of fourteen years is entitled as a matter of right under the provisions of the codes to the guardianship of such minor, unless shown to be incompetent.\nId. \u2014 Applicability to Guardianship of Person and Estate. \u2014- The code makes no distinction as to the preferential right of a father of a minor under the age of fourteen years to letters of guardianship between guardianship of the person and guardianship of the estate.\nId.\u2014Real Property Acquired by Native-born Child of Japanese Alien\u2014Right of Father to Letters.\u2014An order denying the petition of an alien Japanese for letters of guardianship of the person and estate of his minor daughter cannot be sustained on the ground that the minor took no title to real property which her father had caused to be conveyed to her and of which her estate consisted, where she was a native-born American citizen, since her infancy did not incapacitate her from becoming seized of such title.\nInfants \u25a0\u2014\u2022 Deed \u2014\u25a0 Delivery and Acceptance \u2014 Presumption. \u2014 When a deed clearly beneficial to an infant is given to him his acceptance will be presumed, and the recording of the deed is a sufficient delivery.\nAliens\u2014Deed\u2014Passing of Title.\u2014.Conveyance to an alien disqualified under the law to hold real estate conveys title to such alien, until the same is divested by the state or by inquisition had upon its denouncement.\nGuardian and Ward\u2014Rights of Minor Under Deed\u2014Jurisdiction.\u2014The nature and extent of the property rights of a minor under a deed cannot be determined in a proceeding for letters of guardianship, since a guardian is required to represent a minor in such a controversy.\nAliens\u2014Payment of Consideration\u2014Absence of Implied Trust. The fact that a Japanese alien paid the consideration for the transfer of real property to his minor daughter, who was a native-born American citizen, did not establish a trust in the father\u2019s favor under section 853 of the Civil Code, since an implied trust will not arise in favor of aliens who are prohibited from holding lands.\n1. Right of father to be appointed guardian of minor child, note, 33 L. R. A. (N. S.) 868.\n5. Power of alien to hold lands, note, 14 Am. Dec. 97.\nId.\u2014Deed to Minor\u2014Lawful Act of Japanese Alien.\u2014The act of a Japanese alien in securing conveyances of land to his minor daughter because the laws did not permit him.to buy it for himself was not unlawful where the daughter was a native-born citizen of the United States.\nGuardian and Ward \u2014 Qualification of Aliens. \u2014 An alien Japanese is not disqualified merely by reason of his being an alien \u25a0 from qualifying as a guardian, and the very fact that the Initiative Alien Property Act of 1920, in terms, creates such disqualification, is a recognition of the right of such aliens to qualify and serve as guardians in the absence of such inhibition.\nId. \u2014 Disqualification of Aliens \u25a0\u2014\u25a0 Initiative Alien Property Act of 1920 \u2014 Treaty Between United States and Japan not Violated.\u2014The Initiative Alien Property Act of 1920, providing that no alien disqualified to acquire and hold real estate may be appointed guardian of that portion of the estate of a minor which consists of property which such alien is inhibited from acquiring by reason of the provisions of the act, is not violative of the treaty between the United States and Japan, since the rights and privileges which the treaty declares the Japanese citizen shall enjoy are such rights and privileges only as may be necessary for the protection and security of his person or property.\nId. \u2014 Eligibility to Appointment as Guardian \u2014 Nature of Bight.\u2014Eligibility to appointment as guardian is not property, nor is it a right of property, but it pertains exclusively to the person and may be given or withheld by tiie law of the state in which the parent and child reside.\nId. \u2014 Disqualifications of Aliens as Guardians \u2014 Initiative Alien Property Act of 1920\u2014Discrimination Against Japanese Citizens.\u2014The Initiative Alien Property Act of 1920, forbidding the appointment of any alien not eligible to citizenship as guardian of a minor with respect to property of the minor of a character which such alien cannot acquire himself, that is to say, with respect to agricultural land belonging to such minor, clearly discriminates against citizens of Japan residing in this state and is violative of section I of article XIV of the constitution of the United States.\nId.\u2014Classification of Aliens\u2014Constitutional Law.\u2014Persons who are ineligible to citizenship under the laws of the United States do not form, by reason of their ineligibility alone, a class by themselves, for which the state may enact peculiar legislation depriving them of rights or privileges which are accorded to others not of that class, and which rights or privileges have no relation to their disability, and such attempted classification does not relieve the Initiative Alien Property Act from the charge that it violates the federal constitution.\nId.\u2014Initiative Alien Property Act\u2014Violation of Guarantee to Minor\u2014.Constitutional Law.-\u2014The Initiative Alien Property Act, taken in connection with section 1751 of the Code of Civil Procedure, denies to a native-born child of a Japanese alien, the privileges guaranteed to such child by the fourteenth amendment of the federal constitution and by section 21 of article I of the state constitution, which declares that no citizen or class of citizens shall be granted privileges or immunities which, upon the same terms, shall not be granted to all citizens.\nId.\u2014Persons Evading Law-\u2014Insufficient Ground for Classification.\u2014Since an alien parent by procuring Ms appointment as guardian of his native-born child cannot acquire, possess, or enjoy agricultural land, the Initiative Alien Property Act cannot be upheld on the ground that such aliens constitute a class, and the only class who attempt to evade the law forbidding alien ownership.\nAPPEAL from an order of the Superior Court of Sutter County denying a petition for letters of guardianship of the person and estate of a minor. K. S. Mahon, Judge.\nReversed.\nThe facts are stated in the opinion of the court.\nAlgernon Crofton, Chas. A. Wetmore, Jr., and Gillogley, Crofton & Payne for Appellant.\nU. S. Webb, Attorney-General, Leon French and Frank English, Deputies Attorney-General, for Respondent.\nAlbert H. Elliot and Guy C. Calden, Amici Curiae."
+  },
+  "file_name": "0645-01",
+  "first_page_order": 683,
+  "last_page_order": 700
+}

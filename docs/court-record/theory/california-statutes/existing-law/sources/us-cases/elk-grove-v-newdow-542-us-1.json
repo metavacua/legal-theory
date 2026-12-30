@@ -1,0 +1,2024 @@
+{
+  "id": 2525260,
+  "name": "ELK GROVE UNIFIED SCHOOL DISTRICT et al. v. NEWDOW et al.",
+  "name_abbreviation": "Elk Grove Unified School District v. Newdow",
+  "decision_date": "2004-06-14",
+  "docket_number": "No. 02-1624",
+  "first_page": "1",
+  "last_page": "54",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "542 U.S. 1"
+    },
+    {
+      "type": "parallel",
+      "cite": "159 L. Ed. 2d 98"
+    },
+    {
+      "type": "parallel",
+      "cite": "124 S. Ct. 2301"
+    },
+    {
+      "type": "vendor",
+      "cite": "2004 U.S. LEXIS 4178"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 2003-069"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "342 U. S. 429",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        640868
+      ],
+      "year": 1952,
+      "pin_cites": [
+        {
+          "page": "434"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/342/0429-01"
+      ]
+    },
+    {
+      "cite": "406 U. S. 205",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6170178
+      ],
+      "weight": 2,
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "243",
+          "parenthetical": "Douglas, J., dissenting"
+        },
+        {
+          "page": "245"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/406/0205-01"
+      ]
+    },
+    {
+      "cite": "438 U. S. 59",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1769192
+      ],
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "80"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/438/0059-01"
+      ]
+    },
+    {
+      "cite": "310 U. S. 296",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6138344
+      ],
+      "year": 1940,
+      "pin_cites": [
+        {
+          "page": "303"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/310/0296-01"
+      ]
+    },
+    {
+      "cite": "190 Cal. Rptr. 843",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "weight": 4,
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "849-850",
+          "parenthetical": "relying on Murga to invalidate portion of restraining order barring noncustodial father from engaging children in religious activity or discussion without custodial parent's consent"
+        },
+        {
+          "page": "848"
+        },
+        {
+          "page": "848"
+        },
+        {
+          "page": "847"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "142 Cal. App. 3d 260",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2107739
+      ],
+      "weight": 3,
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "268-270",
+          "parenthetical": "relying on Murga to invalidate portion of restraining order barring noncustodial father from engaging children in religious activity or discussion without custodial parent's consent"
+        },
+        {
+          "page": "267-268"
+        },
+        {
+          "page": "267"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/142/0260-01"
+      ]
+    },
+    {
+      "cite": "163 Cal. Rptr. 79",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "82"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "103 Cal. App. 3d 498",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        1978937
+      ],
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "505"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/103/0498-01"
+      ]
+    },
+    {
+      "cite": "426 U. S. 341",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6176818
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "346-347"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/426/0341-01"
+      ]
+    },
+    {
+      "cite": "428 U. S. 106",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6176317
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "113-118",
+          "parenthetical": "plurality opinion"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/428/0106-01"
+      ]
+    },
+    {
+      "cite": "466 U. S. 429",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6201006
+      ],
+      "weight": 2,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "432-434"
+        },
+        {
+          "page": "432"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/466/0429-01"
+      ]
+    },
+    {
+      "cite": "504 U. S. 689",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11730705
+      ],
+      "weight": 5,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "703"
+        },
+        {
+          "page": "705"
+        },
+        {
+          "page": "705-706"
+        },
+        {
+          "page": "706"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/504/0689-01"
+      ]
+    },
+    {
+      "cite": "442 U. S. 415",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1531882
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "435",
+          "parenthetical": "\"Family relations are a traditional area of state concern\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/442/0415-01"
+      ]
+    },
+    {
+      "cite": "490 U. S. 581",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        605033
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "587",
+          "parenthetical": "\"[Domestic relations are preeminently matters of state law\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/490/0581-01"
+      ]
+    },
+    {
+      "cite": "136 U. S. 586",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1217852
+      ],
+      "year": 1890,
+      "pin_cites": [
+        {
+          "page": "593-594"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/136/0586-01"
+      ]
+    },
+    {
+      "cite": "467 U. S. 947",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6211185
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "955-956"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/467/0947-01"
+      ]
+    },
+    {
+      "cite": "504 U. S. 555",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11730070
+      ],
+      "weight": 2,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "559-562"
+        },
+        {
+          "page": "560-561"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/504/0555-01"
+      ]
+    },
+    {
+      "cite": "331 U. S. 549",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6158393
+      ],
+      "year": 1947,
+      "pin_cites": [
+        {
+          "page": "568-575"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/331/0549-01"
+      ]
+    },
+    {
+      "cite": "323 U. S. 101",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1229739
+      ],
+      "year": 1944,
+      "pin_cites": [
+        {
+          "page": "105"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/323/0101-01"
+      ]
+    },
+    {
+      "cite": "424 U. S. 800",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12027510
+      ],
+      "weight": 2,
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "820"
+        },
+        {
+          "page": "814"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/424/0800-01"
+      ]
+    },
+    {
+      "cite": "297 U. S. 288",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3929479
+      ],
+      "year": 1936,
+      "pin_cites": [
+        {
+          "page": "346",
+          "parenthetical": "Brandeis, J., concurring"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/297/0288-01"
+      ]
+    },
+    {
+      "cite": "699 F. 2d 1166",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        3641317,
+        1510606
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "parenthetical": "Bork, J., concurring"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us-app-dc/226/0014-01",
+        "/f2d/699/1166-01"
+      ]
+    },
+    {
+      "cite": "468 U. S. 737",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11340114
+      ],
+      "weight": 3,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "750",
+          "parenthetical": "quoting Vander Jagt v. O'Neill, 699 F. 2d 1166, 1178- 1179 (CADC 1983) (Bork, J., concurring)"
+        },
+        {
+          "page": "751"
+        },
+        {
+          "page": "751"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/468/0737-01"
+      ]
+    },
+    {
+      "cite": "422 U. S. 490",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9528
+      ],
+      "weight": 2,
+      "year": 1975,
+      "pin_cites": [
+        {
+          "page": "498"
+        },
+        {
+          "page": "500"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/422/0490-01"
+      ]
+    },
+    {
+      "cite": "540 U. S. 945",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8971084,
+        8971151,
+        8971124,
+        8971062,
+        8971099
+      ],
+      "year": 2003,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/540/0945-02",
+        "/us/540/0945-05",
+        "/us/540/0945-04",
+        "/us/540/0945-01",
+        "/us/540/0945-03"
+      ]
+    },
+    {
+      "cite": "328 F. 3d 466",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9132460
+      ],
+      "weight": 4,
+      "year": 2003,
+      "pin_cites": [
+        {
+          "page": "468",
+          "parenthetical": "Newdow III"
+        },
+        {
+          "page": "490"
+        },
+        {
+          "page": "471, 482"
+        },
+        {
+          "page": "485",
+          "parenthetical": "Newdow III"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/328/0466-01"
+      ]
+    },
+    {
+      "cite": "313 F. 3d 500",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9315824
+      ],
+      "weight": 6,
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "502",
+          "parenthetical": "Newdow II"
+        },
+        {
+          "page": "502-503"
+        },
+        {
+          "page": "504-505"
+        },
+        {
+          "page": "502"
+        },
+        {
+          "page": "504-505"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/313/0500-01"
+      ]
+    },
+    {
+      "cite": "292 F. 3d 597",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9417201
+      ],
+      "weight": 3,
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "602",
+          "parenthetical": "Newdow I"
+        },
+        {
+          "page": "603-605"
+        },
+        {
+          "page": "612"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/292/0597-01"
+      ]
+    },
+    {
+      "cite": "319 U. S. 624",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        366560
+      ],
+      "year": 1943,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/319/0624-01"
+      ]
+    },
+    {
+      "cite": "4 U. S. C. \u00a74",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "68 Stat. 249",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "56 Stat. 377",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "380"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "491 U. S. 397",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6214891
+      ],
+      "weight": 2,
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "405"
+        },
+        {
+          "page": "437",
+          "parenthetical": "Stevens, J., dissenting"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/491/0397-01"
+      ]
+    },
+    {
+      "cite": "465 U. S. 668",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11337057
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "675, n. 2"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/465/0668-01"
+      ]
+    },
+    {
+      "cite": "505 U. S. 577",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1480868
+      ],
+      "weight": 5,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "598"
+        },
+        {
+          "page": "589"
+        },
+        {
+          "page": "589"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/505/0577-01"
+      ]
+    },
+    {
+      "cite": "36 U. S. C. \u00a7 301",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "70 Stat. 732",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "116 Stat. 2057",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "36 U. S. C. \u00a7 1972",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "56 Stat. 380",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "472 U. S. 491",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1512350
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "500",
+          "parenthetical": "internal quotation marks and citation omitted"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/472/0491-01"
+      ]
+    },
+    {
+      "cite": "487 U. S. 879",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1774888
+      ],
+      "year": 1988,
+      "pin_cites": [
+        {
+          "page": "908"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/487/0879-01"
+      ]
+    },
+    {
+      "cite": "401 U. S. 37",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11711728
+      ],
+      "year": 1971,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/401/0037-01"
+      ]
+    },
+    {
+      "cite": "28 U. S. C. \u00a7 1332",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "weight": 2,
+      "opinion_index": 1
+    },
+    {
+      "cite": "190 Cal. Rptr. 843",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1983,
+      "opinion_index": 1
+    },
+    {
+      "cite": "142 Cal. App. 3d 260",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2107739
+      ],
+      "year": 1983,
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-app-3d/142/0260-01"
+      ]
+    },
+    {
+      "cite": "163 Cal. Rptr. 79",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1980,
+      "opinion_index": 1
+    },
+    {
+      "cite": "103 Cal. App. 3d 498",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        1978937
+      ],
+      "year": 1980,
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-app-3d/103/0498-01"
+      ]
+    },
+    {
+      "cite": "466 U. S. 429",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6201006
+      ],
+      "weight": 3,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "432-434"
+        },
+        {
+          "page": "430",
+          "parenthetical": "emphasis added"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/466/0429-01"
+      ]
+    },
+    {
+      "cite": "504 U. S. 689",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11730705
+      ],
+      "weight": 6,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "704"
+        },
+        {
+          "page": "706"
+        },
+        {
+          "page": "705"
+        },
+        {
+          "page": "703"
+        },
+        {
+          "page": "705"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/504/0689-01"
+      ]
+    },
+    {
+      "cite": "504 U. S. 555",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11730070
+      ],
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "559-562"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/504/0555-01"
+      ]
+    },
+    {
+      "cite": "424 U. S. 800",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12027510
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "817"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/424/0800-01"
+      ]
+    },
+    {
+      "cite": "468 U. S. 737",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11340114
+      ],
+      "weight": 2,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "751"
+        },
+        {
+          "page": "751",
+          "parenthetical": "\"Standing doctrine embraces several judicially self-imposed limits on the exercise of federal jurisdiction, such as the general prohibition on a litigant's raising another person's legal rights . . .\""
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/468/0737-01"
+      ]
+    },
+    {
+      "cite": "422 U. S. 490",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9528
+      ],
+      "year": 1975,
+      "pin_cites": [
+        {
+          "page": "499"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/422/0490-01"
+      ]
+    },
+    {
+      "cite": "328 F. 3d 466",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9132460
+      ],
+      "year": 2003,
+      "pin_cites": [
+        {
+          "page": "487"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f3d/328/0466-01"
+      ]
+    },
+    {
+      "cite": "313 F. 3d 500",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9315824
+      ],
+      "weight": 3,
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "504"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f3d/313/0500-01"
+      ]
+    },
+    {
+      "cite": "292 F. 3d 597",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        9417201
+      ],
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "602"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/f3d/292/0597-01"
+      ]
+    },
+    {
+      "cite": "319 U. S. 624",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        366560
+      ],
+      "weight": 3,
+      "year": 1943,
+      "pin_cites": [
+        {
+          "page": "642",
+          "parenthetical": "holding that the government may not compel school students to recite the Pledge"
+        },
+        {
+          "page": "629"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/319/0624-01"
+      ]
+    },
+    {
+      "cite": "68 Stat. 249",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "8 CFR \u00a7 337.1",
+      "category": "laws:admin_compilation",
+      "reporter": "C.F.R.",
+      "year": 2004,
+      "opinion_index": 2
+    },
+    {
+      "cite": "10 U. S. C. \u00a7502",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 2
+    },
+    {
+      "cite": "5 U. S. C. \u00a73331",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 2
+    },
+    {
+      "cite": "28 U. S. C. \u00a7453",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 2
+    },
+    {
+      "cite": "456 U. S. 228",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6185638
+      ],
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "244"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/456/0228-01"
+      ]
+    },
+    {
+      "cite": "366 U. S. 420",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1285808
+      ],
+      "year": 1961,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/366/0420-01"
+      ]
+    },
+    {
+      "cite": "374 U. S. 203",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8318
+      ],
+      "weight": 2,
+      "year": 1963,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/374/0203-01"
+      ]
+    },
+    {
+      "cite": "530 U. S. 290",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9413732
+      ],
+      "weight": 2,
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "309",
+          "parenthetical": "\"[T]he use of an invocation to foster . . . solemnity is impermissible when, in actuality, it constitutes [state-sponsored] prayer\""
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/530/0290-01"
+      ]
+    },
+    {
+      "cite": "370 U. S. 421",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6168500
+      ],
+      "year": 1962,
+      "pin_cites": [
+        {
+          "page": "429"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/370/0421-01"
+      ]
+    },
+    {
+      "cite": "636 P 2d 738",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1980,
+      "pin_cites": [
+        {
+          "parenthetical": "challenge to museum display that explained the concept of evolution"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "753 F. 2d 1528",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        292481
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "parenthetical": "challenge to use of The Learning Tree, by Gordon Parks, in high school English literature class"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f2d/753/1528-01"
+      ]
+    },
+    {
+      "cite": "760 F. 2d 447",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        22940
+      ],
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "449",
+          "parenthetical": "challenge to conviction for vandalism of B-52 bomber, based on theory that property-protection statute established a \" 'national religion of nuclearism ... in which the bomb is the new source of salvation'\""
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f2d/760/0447-01"
+      ]
+    },
+    {
+      "cite": "15 F. 3d 680",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        1527665
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "parenthetical": "challenge to school supplemental reading program that included works of fantasy involving witches, goblins, and Halloween"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/f3d/15/0680-01"
+      ]
+    },
+    {
+      "cite": "37 P 3d 517",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "year": 1994,
+      "pin_cites": [
+        {
+          "parenthetical": "high school biology teacher's challenge to requirement that he teach the concept of evolution"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "94 P 3d 1223",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "year": 1996,
+      "pin_cites": [
+        {
+          "parenthetical": "challenge to use of a sculpture of the Aztec deity Quetzalcoatl to commemorate Mexican contributions to city culture"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "245 P 3d 49",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "year": 2001,
+      "pin_cites": [
+        {
+          "parenthetical": "challenging, among other things, reading of a story of the Hindu deity Ganesha in a fourth-grade classroom"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "980 P. 2d 437",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1992,
+      "opinion_index": 2
+    },
+    {
+      "cite": "397 U. S. 664",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12058013
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "678"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/397/0664-01"
+      ]
+    },
+    {
+      "cite": "463 U. S. 783",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6200572
+      ],
+      "weight": 2,
+      "year": 1983,
+      "pin_cites": [
+        {
+          "parenthetical": "upholding Nebraska Legislature's 128-year-old practice of opening its sessions with a prayer offered by a chaplain"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/463/0783-01"
+      ]
+    },
+    {
+      "cite": "515 U. S. 753",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1564172
+      ],
+      "weight": 5,
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "772-773",
+          "parenthetical": "opinion concurring in part and concurring in judgment"
+        },
+        {
+          "page": "772",
+          "parenthetical": "internal quotation marks omitted"
+        },
+        {
+          "page": "780",
+          "parenthetical": "\"There is always someone who, with a particular quantum of knowledge, reasonably might perceive a particular action as an endorsement of religion\""
+        },
+        {
+          "page": "781"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/515/0753-01"
+      ]
+    },
+    {
+      "cite": "472 U. S. 38",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1512457
+      ],
+      "weight": 4,
+      "year": 1985,
+      "pin_cites": [
+        {
+          "page": "70",
+          "parenthetical": "O'Connor, J., concurring in judgment"
+        },
+        {
+          "page": "69",
+          "parenthetical": "statute authorizing a meditative moment of silence in classrooms"
+        },
+        {
+          "page": "52-54",
+          "parenthetical": "even if the Religion Clauses were originally meant only to forestall intolerance between Christian sects, they now encompass all forms of religious conscience"
+        },
+        {
+          "parenthetical": "invalidating Alabama statute providing moment of silence for meditation or voluntary prayer"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/472/0038-01"
+      ]
+    },
+    {
+      "cite": "492 U. S. 573",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6217400
+      ],
+      "weight": 6,
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "627",
+          "parenthetical": "opinion concurring in part and concurring in judgment"
+        },
+        {
+          "page": "625",
+          "parenthetical": "display of creche in county courthouse and menorah outside city and county buildings"
+        },
+        {
+          "page": "623",
+          "parenthetical": "declining to draw lines that would \"sweep away all government recognition and acknowledgment of the role of religion in the lives of our citizens\""
+        },
+        {
+          "page": "630",
+          "parenthetical": "O'Connor, J., concurring in part and concurring in judgment"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/492/0573-01"
+      ]
+    },
+    {
+      "cite": "512 U. S. 687",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        39841
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "720",
+          "parenthetical": "concurring opinion"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/512/0687-01"
+      ]
+    },
+    {
+      "cite": "465 U. S. 668",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11337057
+      ],
+      "weight": 7,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "688",
+          "parenthetical": "O'Connor, J., concurring"
+        },
+        {
+          "page": "693"
+        },
+        {
+          "page": "692-693"
+        },
+        {
+          "page": "716",
+          "parenthetical": "Brennan, J., dissenting"
+        },
+        {
+          "page": "678"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/465/0668-01"
+      ]
+    },
+    {
+      "cite": "505 U. S. 577",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1480868
+      ],
+      "weight": 5,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "594",
+          "parenthetical": "reasoning that a graduation benediction could not be construed as a de minimis religious exercise without offending the rabbi who offered it"
+        },
+        {
+          "page": "641",
+          "parenthetical": "Scalia, J., dissenting"
+        },
+        {
+          "page": "581-582",
+          "parenthetical": "prayers involving repeated thanks to God and requests for blessings"
+        },
+        {
+          "page": "587"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/505/0577-01"
+      ]
+    },
+    {
+      "cite": "487 U. S. 879",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1774888
+      ],
+      "year": 1988,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/487/0879-01"
+      ]
+    },
+    {
+      "cite": "319 U. S. 624",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        366560
+      ],
+      "year": 1943,
+      "pin_cites": [
+        {
+          "page": "642",
+          "parenthetical": "Jackson, J."
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/319/0624-01"
+      ]
+    },
+    {
+      "cite": "403 U. S. 602",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12027402
+      ],
+      "year": 1971,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/403/0602-01"
+      ]
+    },
+    {
+      "cite": "508 U. S. 384",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12185
+      ],
+      "weight": 2,
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "398-401",
+          "parenthetical": "Scalia, J., concurring in judgment"
+        },
+        {
+          "page": "398-401",
+          "parenthetical": "Scalia, J., concurring in judgment"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/508/0384-01"
+      ]
+    },
+    {
+      "cite": "330 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        353633
+      ],
+      "year": 1947,
+      "pin_cites": [
+        {
+          "page": "63-72",
+          "parenthetical": "appendix to dissent of Rutledge, J."
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/330/0001-01"
+      ]
+    },
+    {
+      "cite": "515 U. S. 819",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1564137
+      ],
+      "weight": 2,
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "856",
+          "parenthetical": "Thomas, J., concurring"
+        },
+        {
+          "page": "861",
+          "parenthetical": "Thomas, J., concurring"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/515/0819-01"
+      ]
+    },
+    {
+      "cite": "343 U. S. 306",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11339107
+      ],
+      "weight": 2,
+      "year": 1952,
+      "pin_cites": [
+        {
+          "page": "319",
+          "parenthetical": "Black, J., dissenting"
+        },
+        {
+          "page": "311",
+          "parenthetical": "rejecting as \"obtuse reasoning\" a free-exercise claim where \"[n]o one is forced to go to the religious classroom and no religious exercise or instruction is brought to the classrooms of the public schools\""
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/343/0306-01"
+      ]
+    },
+    {
+      "cite": "459 U. S. 116",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6192512
+      ],
+      "year": 1982,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/459/0116-01"
+      ]
+    },
+    {
+      "cite": "103 Harv. L. Rev. 1409",
+      "category": "journals:journal",
+      "reporter": "Harv. L. Rev.",
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "1437"
+        }
+      ],
+      "opinion_index": 3
+    },
+    {
+      "cite": "533 U. S. 98",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9312877
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "126-127",
+          "parenthetical": "Scalia, J., concurring"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/533/0098-01"
+      ]
+    },
+    {
+      "cite": "454 U. S. 263",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6185829
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "269-270, n. 6",
+          "parenthetical": "rejecting attempt to distinguish worship from other forms of religious speech"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/454/0263-01"
+      ]
+    },
+    {
+      "cite": "494 U. S. 872",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        4852
+      ],
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "877",
+          "parenthetical": "\"The government may not compel affirmation of religious belief\""
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/494/0872-01"
+      ]
+    },
+    {
+      "cite": "367 U. S. 488",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1785548
+      ],
+      "weight": 2,
+      "year": 1961,
+      "pin_cites": [
+        {
+          "page": "489"
+        },
+        {
+          "page": "495",
+          "parenthetical": "\"We repeat and again reaffirm that neither a State nor the Federal Government can constitutionally force a person 'to profess a belief or disbelief in any religion'\""
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/367/0488-01"
+      ]
+    },
+    {
+      "cite": "536 U. S. 639",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1254908
+      ],
+      "weight": 2,
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "678",
+          "parenthetical": "Thomas, J., concurring"
+        },
+        {
+          "page": "679"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/536/0639-01"
+      ]
+    },
+    {
+      "cite": "374 U. S. 203",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8318
+      ],
+      "weight": 3,
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "223"
+        },
+        {
+          "page": "310",
+          "parenthetical": "Stewart, J., dissenting"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/374/0203-01"
+      ]
+    },
+    {
+      "cite": "530 U. S. 290",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        9413732
+      ],
+      "year": 2000,
+      "pin_cites": [
+        {
+          "page": "311",
+          "parenthetical": "quoting Lee v. Weisman, 505 U. S. 577, 595 (1992)"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/530/0290-01"
+      ]
+    },
+    {
+      "cite": "370 U. S. 421",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6168500
+      ],
+      "weight": 2,
+      "year": 1962,
+      "pin_cites": [
+        {
+          "page": "445",
+          "parenthetical": "dissenting opinion"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/370/0421-01"
+      ]
+    },
+    {
+      "cite": "492 U. S. 573",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6217400
+      ],
+      "weight": 3,
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "594"
+        },
+        {
+          "page": "590-591"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/492/0573-01"
+      ]
+    },
+    {
+      "cite": "512 U. S. 687",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        39841
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "698"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/512/0687-01"
+      ]
+    },
+    {
+      "cite": "505 U. S. 577",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1480868
+      ],
+      "weight": 16,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "592"
+        },
+        {
+          "page": "586",
+          "parenthetical": "asserting that student \"attendance and participation in\" the graduation ceremony \"are in a fair and real sense obligatory\""
+        },
+        {
+          "page": "593",
+          "parenthetical": "\"What matters is that, given our social conventions, a reasonable dissenter in this milieu could believe that the group exercise signified her own participation or approval of it\""
+        },
+        {
+          "page": "586"
+        },
+        {
+          "page": "593-594"
+        },
+        {
+          "page": "640",
+          "parenthetical": "Scalia, J., dissenting"
+        },
+        {
+          "page": "640-645"
+        },
+        {
+          "page": "641",
+          "parenthetical": "Scalia, J., dissenting"
+        },
+        {
+          "page": "641",
+          "parenthetical": "Scalia, J., dissenting"
+        },
+        {
+          "page": "640-641",
+          "parenthetical": "Scalia, J., dissenting"
+        },
+        {
+          "page": "641"
+        },
+        {
+          "page": "595"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/505/0577-01"
+      ]
+    },
+    {
+      "cite": "319 U. S. 624",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        366560
+      ],
+      "weight": 3,
+      "year": 1943,
+      "pin_cites": [
+        {
+          "page": "631"
+        },
+        {
+          "page": "633"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/319/0624-01"
+      ]
+    },
+    {
+      "cite": "4 U. S. C. \u00a74",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "opinion_index": 3
+    }
+  ],
+  "analysis": {
+    "cardinality": 3522,
+    "char_count": 107184,
+    "ocr_confidence": 0.698,
+    "pagerank": {
+      "raw": 3.4365485575868557e-06,
+      "percentile": 0.9979311535151277
+    },
+    "sha256": "91a145936bea5c6fb86a9a1dd49f5c3fe125f1fb4f9884df0d05fe58bbac6899",
+    "simhash": "1:382e6603fe8d88cc",
+    "word_count": 17418
+  },
+  "last_updated": "2024-02-27T20:28:23.451866+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Justice Scalia took no part in the consideration or decision of this case."
+    ],
+    "parties": [
+      "ELK GROVE UNIFIED SCHOOL DISTRICT et al. v. NEWDOW et al."
+    ],
+    "opinions": [
+      {
+        "text": "Justice Stevens\ndelivered the opinion of the Court.\nEach day elementary school teachers in the Elk Grove Unified School District (School District) lead their classes in a group recitation of the Pledge of Allegiance. Respondent, Michael A. Newdow, is an atheist whose daughter participates in that daily exercise. Because the Pledge contains the words \u201cunder God,\u201d he views the School District\u2019s policy as a religious indoctrination of his child that violates the First Amendment. A divided panel of the Court of Appeals for the Ninth Circuit agreed with Newdow. In light of the obvious importance of that decision, we granted certiorari to review the First Amendment issue and, preliminarily, the question whether Newdow has standing to invoke the jurisdiction of the federal courts. We conclude that Newdow lacks standing and therefore reverse the Court of Appeals\u2019 decision.\nI\n\u201cThe very purpose of a national flag is to serve as a symbol of our country,\u201d Texas v. Johnson, 491 U. S. 397, 405 (1989), and of its proud traditions \u201cof freedom, of equal opportunity, of religious tolerance, and of good will for other peoples who share our aspirations,\u201d id., at 437 (Stevens, J., dissenting). As its history illustrates, the Pledge of Allegiance evolved as a common public acknowledgment of the ideals that our flag symbolizes. Its recitation is a patriotic exercise designed to foster, national unity and pride in those principles.\nThe Pledge of Allegiance was initially conceived more than a century ago. As part of the nationwide interest in commemorating the 400th anniversary of Christopher Columbus\u2019 discovery of America, a widely circulated national magazine for youth proposed in 1892 that pupils recite the following affirmation: \u201cI pledge allegiance to my Flag and the Republic for which it stands: one Nation indivisible, with Liberty and Justice for all.\u201d In the 1920\u2019s, the National Flag Conferences replaced the phrase \u201cmy Flag\u201d with \u201cthe flag of the United States of America.\u201d\nIn 1942, in the midst of World War II, Congress adopted, and the President signed, a Joint Resolution codifying a detailed set of \u201crules and customs pertaining to the display and use of the flag of the United States of America.\u201d Ch. 435, 56 Stat. 377. Section 7 of this codification provided in full:\n\u201cThat the pledge of allegiance to the flag, T pledge allegiance to the flag of the United States of America and to the Republic for which it stands, one Nation indivisible, with liberty and justice for all\u2019, be rendered by standing with the right hand over the heart; extending the right hand, palm upward, toward the flag at the words \u2018to the flag\u2019 and holding this position until the end, when the hand drops to the side. However, civilians will always show full respect to the flag when the pledge is given by merely standing at attention, men removing the headdress. Persons in uniform shall render the military salute.\u201d Id., at 380.\nThis resolution, which marked the first appearance of the Pledge of Allegiance in positive law, confirmed the importance of the flag as a symbol of our Nation\u2019s indivisibility and commitment to the concept of liberty.\nCongress revisited the Pledge of Allegiance 12 years later when it amended the text to add the words \u201cunder God.\u201d Act of June 14, 1954, ch. 297, 68 Stat. 249. The House Report that accompanied the legislation observed that, \u201c[fjrom the time of our earliest history our peoples and our institutions have reflected the traditional concept that our Nation was founded on a fundamental belief in God.\u201d H. R. Rep. No. 1693, 83d Cong., 2d Sess., 2 (1954). The resulting text is the Pledge as we know it today: \u201cI pledge allegiance to the Flag of the United States of America, and to the Republic for which it stands, one Nation under God, indivisible, with liberty and justice for all.\u201d 4 U. S. C. \u00a74.\nII\nUnder California law, \u201cevery public elementary school\u201d must begin each day with \u201cappropriate patriotic exercises.\u201d Cal. Educ. Code Ann. \u00a7 52720 (West 1989). The statute provides that \u201c[t]he giving of the Pledge of Allegiance to the Flag of the United States of America shall satisfy\u201d this requirement. Ibid. The Elk Grove Unified School District has implemented the state law by requiring that \u201c[e]ach elementary school class recite the pledge of allegiance to the flag once each day.\u201d Consistent with our case law, the School District permits students who object on religious grounds to abstain from the recitation. See West Virginia Bd. of Ed. v. Barnette, 319 U. S. 624 (1943).\n> In March 2000, Newdow filed suit in the United States 'District Court for the Eastern District of California against the United States Congress, the President of the United States, the State of California, and the School District and its superintendent. App. 24. At the time of filing, Newdow\u2019s daughter was enrolled in kindergarten in the School District and participated in the daily recitation of the Pledge. Styled as a mandamus action, the complaint explains that Newdow is an atheist who was ordained more than 20 years ago in a ministry that \u201cespouses the religious philosophy that the true and eternal bonds of righteousness and virtue stem from reason rather than mythology.\u201d Id., at 42, \u00b6 53. The complaint seeks a declaration that the 1954 Act\u2019s addition of the words \u201cunder God\u201d violated the Establishment and Free Exercise Clauses of the United States Constitution, as well as an injunction against the School District\u2019s policy requiring daily recitation of the Pledge. Id., at 42. It alleges that Newdow has standing to sue on his own behalf and on behalf of his daughter as \u201cnext friend.\u201d Id., at 26, 56.\nThe case was referred to a Magistrate Judge, whose brief findings and recommendation concluded, \u201cthe Pledge does not violate the Establishment Clause.\u201d Id., at 79. The District Court adopted that recommendation and dismissed the complaint on July 21, 2000. App. to Pet. for Cert. 97. The Court of Appeals reversed and issued three separate decisions discussing the merits and Newdow\u2019s standing.\nIn its first opinion the appeals court unanimously held that Newdow has standing \u201cas a parent to challenge a practice that interferes with his right to direct the religious education of his daughter.\u201d Newdow v. U. S. Congress, 292 F. 3d 597, 602 (CA9 2002) (Newdow I). That holding sustained Newdow\u2019s standing to challenge not only the policy of the School District, where his daughter still is enrolled, but also the 1954 Act of Congress that had amended the Pledge, because his \u201c \u2018injury in fact\u2019 \u201d was \u201c \u2018fairly traceable\u2019 \u201d to its enactment. Id., at 603-605. On the merits, over the dissent of one-judge, the court held that both the 1954 Act and the School District\u2019s policy violate the Establishment Clause of the First Amendment. Id., at 612.\nAfter the Court of Appeals\u2019 initial opinion was announced, Sandra Banning, the mother of Newdow\u2019s daughter, filed a motion for leave to intervene, or alternatively to dismiss the complaint. App. 82. She declared that although she and Newdow shared \u201cphysical custody\u201d of their daughter, a state-court order granted her \u201cexclusive legal custody\u201d of the child, \u201cincluding the sole right to represent [the daughter\u2019s] legal interests and make all decision[s] about her education\u201d and welfare. Id., at 82, \u00b6 \u00b6 2 \u2014 3. Banning further stated that her daughter is a Christian who believes in God and has no objection either to reciting or hearing others recite the Pledge of Allegiance, or to its reference to God. Id., at 83, \u00b6 4. Banning expressed the belief that her daughter would be harmed if the litigation were permitted to proceed, because others might incorrectly perceive the child as sharing her father\u2019s atheist views. Id., at 85, \u00b6 10. Banning accordingly concluded, as her daughter\u2019s sole legal custodian, that it was not in the child\u2019s interest to be a party to Newdow\u2019s lawsuit. Id., at 85. On September 25, 2002, the California Superior Court entered an order enjoining Newdow from including his daughter as an unnamed party or suing as her \u201cnext friend.\u201d That order did not purport to answer the question of Newdow\u2019s Article III standing. See Newdow v. U S. Congress, 313 F. 3d 500, 502 (CA9 2002) (Newdow II).\nIn a second published opinion, the Court of Appeals reconsidered Newdow\u2019s standing in light of Banning\u2019s motion. The court noted that Newdow no longer claimed to represent his daughter, but unanimously concluded that \u201cthe grant of sole legal custody to Banning\u201d did not deprive Newdow, \u201cas a noncustodial parent, of Article III standing to object to unconstitutional government action affecting his child.\u201d Id., at 502-503. The court held that under California law New-dow retains the right to expose his child to his particular religious views even if those views contradict the mother\u2019s, and that Banning\u2019s objections as sole legal custodian do not defeat Newdow\u2019s right to seek redress for an alleged injury to his own parental interests. Id., at 504-505.\nOn February 28, 2003, the Court of Appeals issued an order amending its first opinion and denying rehearing en banc. Newdow v. U. S. Congress, 328 F. 3d 466, 468 (CA9 2003) (Newdow III). The amended opinion omitted the initial opinion\u2019s discussion of Newdow\u2019s standing to challenge the 1954 Act and declined to determine whether Newdow was entitled to declaratory relief regarding the constitutionality of that Act. Id., at 490. Nine judges dissented from the denial of en banc review. Id., at 471, 482. We granted the School District\u2019s petition for a writ of certiorari to consider two questions: (1) whether Newdow has standing as a noncustodial parent to challenge the School District\u2019s policy, and (2) if so, whether the policy offends the First Amendment. 540 U. S. 945 (2003).\nIII\nIn every federal case, the party bringing the suit must establish standing to prosecute the action. \u201cIn essence the question of standing is whether the litigant is entitled to have the court decide the merits of the dispute or of particular issues.\u201d Warth v. Seldin, 422 U. S. 490, 498 (1975). The standing requirement is born partly of \u201c \u2018an idea, which is more than an intuition but less than a rigorous and explicit theory, about the constitutional and prudential limits to the powers of an unelected, unrepresentative judiciary in our kind of government.\u2019 \u201d Allen v. Wright, 468 U. S. 737, 750 (1984) (quoting Vander Jagt v. O\u2019Neill, 699 F. 2d 1166, 1178\u2014 1179 (CADC 1983) (Bork, J., concurring)).\nThe command to guard jealously and exercise rarely our power to make constitutional pronouncements requires strictest adherence when matters of great national significance are at stake. Even in cases concededly within our jurisdiction under Article III, we abide by \u201ca series of rules under which [we have] avoided passing upon a large part of all the constitutional questions pressed upon [us] for decision.\u201d Ashwander v. TVA, 297 U. S. 288, 346 (1936) (Brandeis, J., concurring). Always we must balance \u201cthe heavy obligation to exercise jurisdiction,\u201d Colorado River Water Conservation Dist. v. United States, 424 U. S. 800, 820 (1976), against the \u201cdeeply rooted\u201d commitment \u201cnot to pass on questions of constitutionality\u201d unless adjudication of the constitutional issue is necessary, Spector Motor Service, Inc. v. McLaughlin, 323 U. S. 101, 105 (1944). See also Rescue Army v. Municipal Court of Los Angeles, 331 U. S. 549, 568-575 (1947).\nConsistent with these principles, our standing jurisprudence contains two strands: Article III standing, which enforces the Constitution\u2019s case-or-controversy requirement, see Lujan v. Defenders of Wildlife, 504 U. S. 555, 559-562 (1992); and prudential standing, which embodies \u201cjudicially self-imposed limits on the exercise of federal jurisdiction,\u201d Allen, 468 U. S., at 751. The Article III limitations are familiar: The plaintiff must show that the conduct of which he complains has caused him to suffer an \u201cinjury in fact\u201d that a favorable judgment will redress. See Lujan, 504 U. S., at 560-561. Although we have not exhaustively defined the prudential dimensions of the standing doctrine, we have explained that prudential standing encompasses \u201cthe general prohibition on a litigant\u2019s raising another person\u2019s legal rights, the rule barring adjudication of generalized grievances more appropriately addressed in the representative branches, and the requirement that a plaintiff\u2019s complaint fall within the zone of interests protected by the law invoked.\u201d Allen, 468 U. S., at 751. See also Secretary of State of Md. v. Joseph H. Munson Co., 467 U. S. 947, 955-956 (1984). \u201cWithout such limitations \u2014 closely related to Art. Ill concerns but essentially matters of judicial self-governance \u2014 the courts would be called upon to decide abstract questions of wide public significance even though other governmental institutions may be more competent to address the questions and even though judicial intervention may be unnecessary to protect individual rights.\u201d Worth, 422 U. S., at 500.\nOne of the principal areas in which this Court has customarily declined to intervene is the realm of domestic relations. Long ago we observed that \u201c[t]he whole subject of the domestic relations of husband and wife, parent and child, belongs to the laws of the States and not to the laws of the United States.\u201d In re Burrus, 136 U. S. 586, 593-594 (1890). See also Mansell v. Mansell, 490 U. S. 581, 587 (1989) (\u201c[Domestic relations are preeminently matters of state law\u201d); Moore v. Sims, 442 U. S. 415, 435 (1979) (\u201cFamily relations are a traditional area of state concern\u201d). So strong is our deference to state law in this area that we have recognized a \u201cdomestic relations exception\u201d that \u201cdivests the federal courts of power to issue divorce, alimony, and child custody decrees.\u201d Ankenbrandt v. Richards, 504 U. S. 689, 703 (1992). We have also acknowledged that it might be appropriate for the federal courts to decline to hear a case involving \u201celements of the domestic relationship,\u201d id., at 705, even when divorce, alimony, or ehild custody is not strictly at issue:\n\u201cThis would be so when a case presents \u2018difficult questions of state law bearing on policy problems of substantial public import whose importance transcends the result in the case then at bar.\u2019 Such might well be the case if a federal suit were filed prior to effectuation of a divorce, alimony, or child custody decree, and the suit depended on a determination of the status of the parties.\u201d Id., at 705-706 (quoting Colorado River, 424 U. S., at 814).\nThus, while rare instances arise in which it is necessary to answer a substantial federal question that transcends or exists apart from the family law issue, see, e. g., Palmore v. Sidoti, 466 U. S. 429, 432-434 (1984), in general it is appropriate for the federal courts to leave delicate issues of domestic relations to the state courts.\nAs explained briefly above, the extent of the standing problem raised by the domestic relations issues in this case was not apparent until August 5, 2002, when Banning filed her motion for leave to intervene or dismiss the complaint following the Court of Appeals\u2019 initial decision. At that time, the child\u2019s custody was governed by a February 6, 2002, order of the California Superior Court. That order provided that Banning had \u201c\u2018sole legal custody as to the rights and responsibilities to make decisions relating to the health, education and welfare of\u2019\u201d her daughter. Newdow II, 313 F. 3d, at 502. The order stated that the two parents should \u201c \u2018consult with one another on substantial decisions relating to\u2019 \u201d the child\u2019s \u201c \u2018psychological and educational needs,\u2019 \u201d but it authorized Banning to \u201c \u2018exercise legal control\u2019 \u201d if the parents could not reach \u201c \u2018mutual agreement.\u2019 \u201d Ibid.\nThat family court order was the controlling document at the time of the Court of Appeals\u2019 standing decision. After the Court of Appeals ruled, however, the Superior Court held another conference regarding the child\u2019s custody. At a hearing on September 11, 2003, the Superior Court announced that the parents have \u201cjoint legal custody,\u201d but that Banning \u201cmakes the final decisions if the two ... disagree.\u201d App. 127-128.\nNewdow contends that despite Banning\u2019s final authority, he retains \u201can unrestricted right to inculcate in his daughter-free from governmental interference \u2014 the atheistic beliefs he finds persuasive.\u201d Id., at 48, \u00b6 78. The difficulty with that argument is that Newdow\u2019s rights, as in many cases touching upon family relations, cannot be viewed in isolation. This case concerns not merely Newdow\u2019s interest in inculcating his child with his views on religion, but also the rights of the child\u2019s mother as a parent generally and under the Superior Court orders specifically. And most important, it implicates the interests of a young child who finds herself at the center of a highly public debate over her custody, the propriety of a widespread national ritual, and the meaning of our Constitution.\nThe interests of the affected persons in this case are in many respects, antagonistic. Of course, legal disharmony in family relations is not uncommon, and in many instances that disharmony poses no bar to federal-court adjudication of proper federal questions. What makes this case different is that Newdow\u2019s standing derives entirely from his relationship with his daughter, but he lacks the right to litigate as her next friend. In marked contrast to our case law on jus tertii, see, e. g., Singleton v. Wulff, 428 U. S. 106, 113-118 (1976) (plurality opinion), the interests of this parent and this child are not parallel and, indeed, are potentially in conflict.\nNewdow\u2019s parental status is defined by California\u2019s domestic relations law. Our custom on questions of state law ordinarily is to defer to the interpretation of the Court of Appeals for the Circuit in which the State is located. See Bishop v. Wood, 426 U. S. 341, 346-347 (1976). In this case, the Court of Appeals, which possesses greater familiarity with California law, concluded that state law vests in Newdow a cognizable right to influence his daughter\u2019s religious upbringing. Newdow II, 313 F. 3d, at 504-505. The court based its ruling on two intermediate state appellate cases holding that \u201cwhile the custodial parent undoubtedly has the right to make ultimate decisions concerning the child\u2019s religious upbringing, a court will not enjoin the noncustodial parent from discussing religion with the child or involving the child in his or her religious activities in the absence of a showing that the child will be thereby harmed.\u201d In re Marriage of Murga, 103 Cal. App. 3d 498, 505, 163 Cal. Rptr. 79, 82 (1980). See also In re Marriage of Mentry, 142 Cal. App. 3d 260, 268-270, 190 Cal. Rptr. 843, 849-850 (1983) (relying on Murga to invalidate portion of restraining order barring noncustodial father from engaging children in religious activity or discussion without custodial parent\u2019s consent). Animated by a conception of \u201cfamily privacy\u201d that includes \u201criot simply a policy of minimum state intervention but also a presumption of parental autonomy,\u201d 142 Cal. App. 3d, at 267-268, 190 Cal. Rptr., at 848, the state cases create a zone of private authority within which each parent, whether custodial or noncustodial, remains free to impart to the child his or her religious perspective.\nNothing that either Banning or the School Board has done, however, impairs Newdow\u2019s right to instruct his daughter in his religious views. Instead, Newdow requests relief that is more ambitious than that sought in Mentry and Murga. He wishes to forestall his daughter\u2019s exposure to religious ideas that her mother, who wields a form of veto power, endorses, and to use his parental status to challenge the influences to which his daughter may be exposed in school when he and Banning disagree. The California cases simply do not stand for the proposition that Newdow has a right to dictate to others what they may and may not say to his child respecting religion. Mentry and Murga are concerned with protecting \u201c\u2018the fragile, complex interpersonal bonds between child and parent,\u2019 \u201d 142 Cal. App. 3d, at 267, 190 Cal. Rptr., at 848, and with permitting divorced parents to expose their children to the \u201c\u2018diversity of religious experiences [that] is itself a sound stimulant for a child,\u2019 \u201d id., at 265, 190 Cal. Rptr., at 847. The cases speak not at all to the problem of a parent seeking to reach outside the private parent-child sphere to restrain the acts of a third party. A next friend surely could exercise such a right, but the Superior Court\u2019s order has deprived Newdow of that status.\nIn our view, it is improper for the federal courts to entertain a claim by a plaintiff whose standing to sue is founded on family law rights that are in dispute when prosecution of the lawsuit may have an adverse effect on the person who is the source of the plaintiff\u2019s claimed standing. When hard questions of domestic relations are sure to affect the outcome, the prudent course is for the federal court to stay its hand rather than reach out to resolve a weighty question of federal constitutional law. There is a vast difference between Newdow\u2019s right to communicate with his child \u2014 which both California law and the First Amendment recognize\u2014 and his claimed right to shield his daughter from influences to which she is exposed in school despite the terms of the custody order. We conclude that, having been deprived under California law of the right to sue as next friend, New-dow lacks prudential standing to bring this suit in federal court.\nThe judgment of the Court of Appeals is reversed.\nIt is so ordered.\nJustice Scalia took no part in the consideration or decision of this case.\nJ. Baer, The Pledge of Allegiance: A Centennial History, 1892-1992, p. 3 (1992) (internal quotation marks omitted). At the time, the phrase \u201cone Nation indivisible\u201d had special meaning because the question whether a State could secede from the Union had been intensely debated and was unresolved prior to the Civil War. See J. Randall, Constitutional Problems Under Lincoln 12-24 (rev. ed. 1964). See also W. Rehnquist, Centennial Crisis: The Disputed Election of 1876, p. 182 (2004).\nElk Grove Unified School District\u2019s Policy AR 6115, App. to Brief for United States as Respondent Supporting Petitioners 2a.\nNewdow also named as defendants the Sacramento City Unified School District and its superintendent on the chance that his daughter might one day attend school in that district. App. 48. The Court of Appeals held that Newdow lacks standing to challenge that district's policy because his daughter is not currently a student there. Newdow v. U. S. Congress, 328 F. 3d 466, 485 (CA9 2003) (Newdow III). Newdow has not challenged that ruling.\nThe First Amendment provides in relevant part that \u201cCongress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof.\u201d U. S. Const., Arndt. 1. The Religion Clauses apply to the States by incorporation into the Fourteenth Amendment. See Cantwell v. Connecticut, 310 U. S. 296, 303 (1940).\nOur holding does not rest, as The Chief Justice suggests, see post, at 19-22 (opinion concurring in judgment), on either the domestic relations exception or the abstention doctrine. Rather, our prudential standing analysis is informed by the variety of contexts in which federal courts decline to intervene because, as Ankenbrandt v. Richards, 504 U. S. 689 (1992), contemplated, the suit \u201cdepend[s] on a determination of the status of the parties,\u201d id., at 706. We deemed it appropriate to review the dispute in Palmore because it \u201craise[d] important federal concerns arising from the Constitution\u2019s commitment to eradicating discrimination based on race.\u201d 466 U. S., at 432. In this case, by contrast, the disputed family law rights are entwined inextricably with the threshold standing inquiry. The Chief Justice in this respect, see post, at 21-22, misses our point: The merits question undoubtedly transcends the domestic relations issue, but the standing question surely does not.\nThe court confirmed that position in a written order issued January 9, 2004:\n\u201cThe parties will have joint legal custody defined as follows: Ms. Banning will continue to make the final decisions as to the minor\u2019s health, education, and welfare if the two parties cannot mutually agree. The parties are required to consult with each other on substantial decisions relating to the health, education and welfare of the minor child, including . . . psychological and educational needs of the minor. If mutual agreement is not reached in these areas, then Ms. Banning may exercise legal control of the minor that is not specifically prohibited or is inconsistent with the physical custody.\u201d App. to Reply Brief for United States as Respondent Supporting Petitioners 12a.\nDespite the use of the term \u201cjoint legal custody\u201d \u2014 which is defined by California statute, see Cal. Fam. Code Ann. \u00a7 3003 (West 1994) \u2014 we see no meaningful distinction for present purposes between the custody order issued February 6, 2002, and the one issued January 9, 2004. Under either order, Newdow has the right to consult on issues relating to the child\u2019s education, but Banning possesses what we understand amounts to a tie-breaking vote.\n\u201cThere are good and sufficient reasons for th[e] prudential limitation on standing when rights of third parties are implicated \u2014 the avoidance of the adjudication of rights which those not before the Court may not wish to assert, and the assurance that the most effective advocate of the rights at issue is present to champion them.\u201d Duke Power Co. v. Carolina Environmental Study Group, Inc., 438 U. S. 59, 80 (1978). Banning tells us that her daughter has no objection to the Pledge, and we are mindful in cases such as this that \u201cchildren themselves have constitutionally protectible interests.\u201d Wisconsin v. Yoder, 406 U. S. 205, 243 (1972) (Douglas, J., dissenting). In a fundamental respect, \u201c[i]t is the future of the student, not the future of the parents,\u201d that is at stake. Id., at 245.\nNewdow\u2019s complaint and brief cite several additional bases for standing: that Newdow \u201cat times has himself attended \u2014 and will in the future attend \u2014 class with his daughter,\u201d App. 49, \u00b6 80; that he \u201chas considered teaching elementary school students in [the School District],\u201d id,., at 65, \u00b6 120; that he \u201chas attended and will continue to attend\u201d school board meetings at which the Pledge is \u201croutinely recited,\u201d id., at 52, \u00b6 85; and that the School District uses his tax dollars to implement its Pledge policy, id., at 62-65. Even if these arguments suffice to establish Article III standing, they do not respond to our prudential concerns. As for taxpayer standing, Newdow does not reside in or pay taxes to the School District; he alleges that he pays taxes to the District only \u201cindirectly\u201d through his child support payments to Banning. Brief for Respondent Newdow 49, n. 70. That allegation does not amount to the \u201cdirect dollars-and-cents injury\u201d that our strict taxpayer-standing doctrine requires. Doremus v. Board of Ed. of Hawthorne, 342 U. S. 429, 434 (1952).",
+        "type": "majority",
+        "author": "Justice Stevens"
+      },
+      {
+        "text": "Chief Justice Rehnquist,\nwith whom Justice O\u2019Con-nor joins, and with whom Justice Thomas joins as to Part I, concurring in the judgment.\nThe Court today erects a novel prudential standing principle in order to avoid reaching the merits of the constitutional claim. I dissent from that ruling. On the merits, I conclude that the Elk Grove Unified School District (School District) policy that requires teachers to lead willing students in reciting the Pledge of Allegiance, which includes the words \u201cunder God,\u201d does not violate the Establishment Clause of the First Amendment.\nI\nThe Court correctly notes that \u201cour standing jurisprudence contains two strands: Article III standing, which enforces the Constitution\u2019s case-or-controversy requirement, see Lujan v. Defenders of Wildlife, 504 U. S. 555, 559-562 (1992); and prudential standing, which embodies \u2018judicially self-imposed limits on the exercise of federal jurisdiction,\u2019 [Allen v. Wright, 468 U. S. 737, 751 (1984)].\u201d Ante, at 11-12. To be clear, the Court does not dispute that respondent New-dow (hereinafter respondent) satisfies the requisites of Article III standing. But curiously the Court incorporates criticism of the Court of Appeals\u2019 Article III standing decision into its justification for its novel prudential standing principle. The Court concludes that respondent lacks prudential standing, under its new standing principle, to bring his suit in federal court.\nWe have, in the past, judicially self-imposed clear limits on the exercise of federal jurisdiction. See, e. g., Warth v. Sel-din, 422 U. S. 490, 499 (1975); Allen v. Wright, 468 U. S. 737, 751 (1984) (\u201cStanding doctrine embraces several judicially self-imposed limits on the exercise of federal jurisdiction, such as the general prohibition on a litigant\u2019s raising another person\u2019s legal rights . . .\u201d). In contrast, here is the Court\u2019s new prudential standing principle: \u201c[I]t is improper for the federal courts to entertain a claim by a plaintiff whose standing to sue is founded on family law rights that are in dispute when prosecution of the lawsuit may have an adverse effect on the person who is the source of the plaintiff\u2019s claimed standing.\u201d Ante, at 17. The Court loosely bases this novel prudential standing limitation on the domestic relations exception to diversity-of-citizenship jurisdiction pursuant to 28 U. S. C. \u00a7 1332, the abstention doctrine, and criticisms of the Court of Appeals\u2019 construction of California state law, coupled with the prudential standing prohibition on a litigant\u2019s raising another person\u2019s legal rights.\nFirst, the Court relies heavily on Ankenbrandt v. Richards, 504 U. S. 689 (1992), in which we discussed both the domestic relations exception and the abstention doctrine. In Ankenbrandt, the mother of two children sued her former spouse and his female companion on behalf of the children, alleging physical and sexual abuse of the children. The lower courts declined jurisdiction based on the domestic relations exception to diversity jurisdiction and abstention under Younger v. Harris, 401 U. S. 37 (1971). We reversed, concluding that the domestic relations exception only applies when a party seeks to have a district court issue \u201cdivorce, alimony, and child custody decrees,\u201d Ankenbrandt, 504 U. S., at 704. We further held that abstention was inappropriate because \"the status of the domestic relationship ha[d] been determined as a matter of state law, and in any event ha[d] no bearing on the underlying torts alleged,\u201d id., at 706.\nThe Court first cites the domestic relations exception to support its new principle. Then the Court relies on a quote from Ankenbrandt\u2019s discussion of the abstention doctrine: \u201cWe have also acknowledged that it might be appropriate for the federal courts to decline to hear a case involving \u2018elements of the domestic relationship,\u2019 id., at 705, even when divorce, alimony, or child custody is not strictly at issue.\u201d Ante, at 13. The Court perfunctorily states: \u201cThus, while rare instances arise in which it is necessary to answer a substantial federal question that transcends or exists apart from the family law issue, see, e. g., Palmore v. Sidoti, 466 U. S. 429, 432-434 (1984), in general it is appropriate for the federal courts to leave delicate issues of domestic relations to the state courts.\u201d Ante, at 13. That conclusion does not follow from Ankenbrandt\u2019s discussion of the domestic relations exception and abstention; even if it did, it would not be applicable in this case because, on the merits, this case presents a substantial federal question that transcends the family law issue to a greater extent than Palmore.\nThe domestic relations exception is not a prudential limitation on our federal jurisdiction. It is a limiting construction of the statute defining federal diversity jurisdiction, 28 U. S. C. \u00a7 1332, which \u201cdivests the federal courts of power to issue divorce, alimony, and child custody decrees,\u201d Anken- brandt, 504 U. S., at 703. This case does not involve diversity jurisdiction, and respondent does not ask this Court to issue a divorce, alimony, or child custody decree. Instead it involves a substantial federal question about the constitutionality of the School District\u2019s conducting the Pledge ceremony, which is the source of our jurisdiction. Therefore, the domestic relations exception to diversity jurisdiction forms no basis for denying standing to respondent.\nWhen we discussed abstention in Ankenbrandt, we first noted that \u201c[ajbstention rarely should be invoked, because the federal courts have a \u2018virtually unflagging obligation ... to exercise the jurisdiction given them.\u2019 \u201d Id., at 705 (quoting Colorado River Water Conservation Disk v. United States, 424 U. S. 800, 817 (1976)). Ankenbrandt\u2019s discussion of abstention by no means supports the proposition that only in the rare instances where \u201ca substantial federal question ... transcends or exists apart from the family law issue,\u201d ante, at 13, should federal courts decide the federal issue. As in Ankenbrandt, \u201cthe status of the domestic relationship has been determined as a matter of state law, and in any event has no bearing on the underlying [constitutional violation] alleged.\u201d 504 U. S., at 706. Sandra Banning and respondent now share joint custody of their daughter, respondent retains the right to expose his daughter to his religious views, and the state of their domestic affairs has nothing to do with the underlying constitutional claim. Abstention forms no basis for denying respondent standing.\nThe Court cites Palmore v. Sidoti, 466 U. S. 429 (1984), as an example of the exceptional case where a \u201csubstantial federal question that transcends or exists apart from the family law issue\u201d makes the exercise of our jurisdiction appropriate. Ante, at 13. In Palmore, we granted certiorari to review a child custody decision, and reversed the state court\u2019s decision because we found that the effects of racial prejudice resulting from the mother\u2019s interracial marriage could not justify granting custody to the father. Contrary to the Court\u2019s assertion, the alleged constitutional violation, while clearly involving a \u201csubstantial federal question,\u201d did not \u201ctranscen[d] or exis[t] apart from the family law issue,\u201d ante, at 13; it had everything to do with the domestic relationship \u2014 \u201c[w]e granted certiorari to review a judgment of a state court divesting a natural mother of the custody of her infant child,\u201d 466 U. S., at 430 (emphasis added). Under the Court\u2019s discussion today, it appears that we should have stayed out of the \u201cdomestic dispute\u201d in Palmore no matter how constitutionally offensive the result would have been.\nFinally, it seems the Court bases its new prudential standing principle, in part, on criticisms of the Court of Appeals\u2019 construction of state law, coupled with the prudential principle prohibiting third-party standing. In the Court of Appeals\u2019 original opinion, it held unanimously that respondent satisfied the Article III standing requirements, stating respondent \u201chas standing as a parent to challenge a practice that interferes with his right to direct the religious education of his daughter.\u201d Newdow v. U S. Congress, 292 F. 3d 597, 602 (CA9 2002). After Banning moved for leave to intervene, the Court of Appeals reexamined respondent\u2019s standing to determine whether the parents\u2019 court-ordered custodial arrangement altered respondent\u2019s standing. New-dow v. U S. Congress, 313 F. 3d 500 (CA9 2002). The court examined whether respondent could assert an injury in fact by asking whether, under California law, \u201cnoncustodial parents maintain the right to expose and educate their children to their individual religious views, even if those religious views contradict those of the custodial parent.\u201d Id., at 504. The Court of Appeals again unanimously concluded that the respondent satisfied Article III standing, despite the custody order, because he retained sufficient parental rights under California law. Id., at 504-505 (citing In re Marriage of Murga v. Petersen, 103 Cal. App. 3d 498, 163 Cal. Rptr. 79 (1980); In re Marriage of Mentry, 142 Cal. App. 3d 260, 190 Cal. Rptr. 843 (1983)).\nThe Court, contrary to the Court of Appeals\u2019 interpretation of California case law, concludes that respondent \u201crequests relief that is more ambitious than that sought in Mentry and Murga\u201d because he seeks to restrain the act of a third party outside the parent-child sphere. Ante, at 17. The Court then mischaracterizes respondent\u2019s alleged interest based on the Court\u2019s de novo construction of California law.\nThe correct characterization of respondent\u2019s interest rests on the interpretation of state law. As the Court recognizes, ante, at 16, we have a \u201csettled and firm policy of deferring to regional courts of appeals in matters that involve the construction of state law.\u201d Bowen v. Massachusetts, 487 U. S. 879, 908 (1988). We do so \u201cnot only to render unnecessary review of their decisions in this respect, but also to reflect our belief that district courts and courts of appeals are better schooled in and more able to interpret the laws of their respective States.\u201d Brockett v. Spokane Arcades, Inc., 472 U. S. 491, 500 (1985) (internal quotation marks and citation omitted). In contrast to the Court, I would defer to the Court of Appeals\u2019 interpretation of California law because it is our settled policy to do so, and because I think that the Court of Appeals has the better reading of Murga, supra, and Mentry, supra.\nThe Court does not take issue with the fact that, under California law, respondent retains a right to influence his daughter\u2019s religious upbringing and to expose her to his views. But it relies on Banning\u2019s view of the merits of this case to diminish respondent\u2019s interest, stating that the respondent \u201cwishes to forestall his daughter\u2019s exposure to religious ideas that her mother, who wields a form of veto power, endorses, and to use his parental status to challenge the influences to which his daughter may be exposed in school when he and Banning disagree.\u201d Ante, at 17. As alleged by respondent and as recognized by the Court of Appeals, respondent wishes to enjoin the School District from endorsing a form of religion inconsistent with his own views because he has a right to expose his daughter to those views without the State\u2019s placing its imprimatur on a particular religion. Under the Court of Appeals\u2019 construction of California law, Banning\u2019s \u201cveto power\u201d does not override respondent\u2019s right to challenge the Pledge ceremony.\nThe Court concludes that the California cases \u201cdo not stand for the proposition that [respondent] has a right to dictate to others what they may or may not say to his child respecting religion.\u201d Ibid. Surely, under California ease law and the current custody order, respondent may not tell Banning what she may say to their child respecting religion, and respondent does not seek to. Just as surely, respondent cannot name his daughter as a party to a lawsuit against Banning\u2019s wishes. But his claim is different: Respondent does not seek to tell just anyone what he or she may say to his daughter, and he does not seek to vindicate solely her rights.\nRespondent asserts that the School District\u2019s Pledge ceremony infringes his right under California law to expose his daughter to his religious views. While she is intimately associated with the source of respondent\u2019s standing (the father-daughter relationship and respondent\u2019s rights thereunder), the daughter is not the source of respondent\u2019s standing; instead it is their relationship that provides respondent his standing, which is clear once respondent\u2019s- interest is properly described. The Court\u2019s criticisms of the Court of Appeals\u2019 Article III standing decision and the prudential prohibition on third-party standing provide no basis for denying respondent standing.\nAlthough the Court may have succeeded in confining this novel principle almost narrowly enough to be, like the proverbial excursion ticket \u2014 good for this day only \u2014 our doctrine of prudential standing should be governed by general principles, rather .than ad hoc improvisations.\nII\nThe Pledge of Allegiance reads:\n\u201cI pledge allegiance to the Flag of the United States of America, and to the Republic for which it stands, one Nation under God, indivisible, with liberty and justice for all.\u201d 4U.S.C. \u00a74.\nAs part of an overall effort to \u201ccodify and emphasize existing rules and customs pertaining to the display and use of the flag of the United States of America,\u201d see H. R. Rep. No. 2047, 77th Cong., 2d Sess., 1 (1942); S. Rep. No. 1477, 77th Cong., 2d Sess., 1 (1942), Congress enacted the Pledge on June 22, 1942. Pub. L. 623, ch. 435, \u00a7 7, 56 Stat. 380, former 36 U. S. C. \u00a7 1972. Congress amended the Pledge to include the phrase \u201cunder God\u201d in 1954. Act of June 14, 1954, ch. 297, \u00a7 7, 68 Stat. 249. The amendment\u2019s sponsor, Representative Rabaut, said its purpose was to contrast this country\u2019s belief in God with the Soviet Union\u2019s embrace of atheism. 100 Cong. Rec. 1700 (1954). We do not know what other Members of Congress thought about the purpose of the amendment. Following the decision of the Court of Appeals in this case, Congress passed legislation that made extensive findings about the historic role of religion in the political development of the Nation and reaffirmed the text of the Pledge. Act of Nov. 18, 2002, Pub. L. 107-293, \u00a7\u00a7 1-2, 116 Stat. 2057-2060. To the millions of people who regularly recite the' Pledge, and who have no access to, or concern with, such legislation or legislative history, \u201cunder God\u201d might mean several different things: that God has guided the destiny of the United States, for example, or that the United States exists under God\u2019s authority. How much consideration anyone gives to the phrase probably varies, since the Pledge itself is a patriotic observance focused primarily on the flag and the Nation, and only secondarily on the description of the Nation.\nThe phrase \u201cunder God\u201d in the Pledge seems, as a historical matter, to sum up the attitude of the Nation\u2019s leaders, and to manifest itself in many of our public observances. Examples of patriotic invocations of God and official acknowledgments of religion\u2019s role in our Nation\u2019s history abound.\nAt George Washington\u2019s first inauguration on April 30, 1789, he\n\u201cstepped toward the iron rail, where he was to receive the oath of office. The diminutive secretary of the Senate, Samuel Otis, squeezed between the President and Chancellor Livingston and raised up the crimson cushion with a Bible on it. Washington put his right hand on the Bible, opened to Psalm 121:1: \u2018I raise my eyes toward the hills. Whence shall my help come.\u2019 The Chancellor proceeded with the oath: 'Do you solemnly swear that you will faithfully execute the office of President of the United States and will to the best of your ability preserve, protect and defend the Constitution of the United States?\u2019 The President responded, T solemnly swear,\u2019 and repeated the oath, adding, \u2018So help me God.\u2019 He then bent forward and kissed the Bible before him.\u201d M. Riccards, A Republic, If You Can Keep It: The Foundation of the American Presidency, 1700-1800, pp. 73-74 (1987).\nLater the same year, after encouragement from Congress, Washington issued his first Thanksgiving proclamation, which began:\n\u201cWhereas it is the duty of all Nations to acknowledge the providence of Almighty God, to obey his will, to be grateful for his benefits, and humbly to implore his protection and favor \u2014 and whereas both Houses of Congress have by their joint Committee requested me \u2018to recommend to the People of the United States a day of public thanksgiving and prayer to be observed by acknowledging with grateful hearts the many signal favors of Almighty God especially by affording them an opportunity peaceably to establish a form of government for their safety and happiness.\u2019\u201d 4 Papers of George Washington 131: Presidential Series (W. Abbot & D. Twohig eds. 1993).\nAlmost all succeeding Presidents have issued similar Thanksgiving proclamations.\nLater Presidents, at critical times in the Nation\u2019s history, have likewise invoked the name of God. Abraham Lincoln, concluding his masterful Gettysburg Address in 1863, used the very phrase \u201cunder God\u201d:\n\u201cIt is rather for us to be here dedicated to the great task remaining before us \u2014 that from these honored dead we take increased devotion to that cause for which they gave the last full measure of devotion \u2014 that we here highly resolve that these dead shall not have died in vain \u2014 that this nation, under God, shall have a new birth of freedom \u2014 and that government of the people, by the people, for the people, shall not perish from the earth.\u201d 1 Documents of American History 429 (H. Commager ed. 8th ed. 1968).\nLincoln\u2019s equally well-known second inaugural address, delivered on March 4, 1865, makes repeated references to God, concluding with these famous words:\n\u201cWith malice toward none, with charity for all, with firmness in the right as God gives us to see the right, let us strive on to finish the work we are in, to bind up the nation\u2019s wounds, to care for him who shall have borne the battle and for his widow and his orphan, to do all which may achieve and cherish a just and lasting peace among ourselves and with all nations.\u201d Id., at 443.\nWoodrow Wilson appeared before Congress in April 1917, to request a declaration of war against Germany. He finished with these words:\n\u201cBut the right is more precious than peace, and we shall fight for the things which we have always carried nearest our hearts, \u2014 for democracy, for the right of those .who submit to authority to have a voice in their own Governments, for the rights and liberties of small nations, for a universal dominion of right for such a concert of free peoples as shall bring peace and safety to all nations and make the world itself at last free. To such a task we can dedicate our lives and our fortunes, everything that we are and everything that we have, with the pride of those who know that the-.day has come when America is privileged to spend her blood and her might for the principles that gave her birth and happiness and the peace which she has treasured. God helping her, she can do no other.\u201d 2 id., at 132.\nPresident Franklin Delano Roosevelt, taking the office of the Presidency in the depths of the Great Depression, concluded his first inaugural address with these words: \u201cIn this dedication of a nation we humbly ask the blessing of God. May He protect each and every one of us! May He guide me in the days to come!\u201d 2 id., at 242.\nGeneral Dwight D. Eisenhower, who would himself serve two terms as President, concluded his \u201cOrder of the Day\u201d to the soldiers, sailors, and airmen of the Allied Expeditionary Force on D-Day \u2014 the day on which the Allied Forces successfully landed on the Normandy beaches in France \u2014 . with these words:. \u201cGood Luck! And' let us all beseech the blessing of Almighty God upon this great and noble undertaking,\u201d http://www.eisenhower.archives.gov/dl/DDay/ SoldiersSailorsAirmen.pdf (all Internet materials as visited June 9, 2004, and available in Clerk of Court\u2019s case file).\nThe motto \u201cIn God We Trust\u201d first appeared on the country\u2019s coins during the Civil War. Secretary of the Treasury Salmon P. Chase, acting under the authority of an Act of Congress passed in 1864, prescribed that the motto should appear on the two cent coin. The motto was placed on more and more denominations, and since 1938 all United States coins bear the motto. Paper currency followed suit at a slower pace; Federal Reserve notes were so inscribed during the decade of the 1960\u2019s. Meanwhile, in 1956, Congress declared that the motto of the United States would be \u201cIn God we Trust.\u201d Act of-July 30, 1956, ch. 795, 70 Stat. 732.\nOur Court Marshal\u2019s opening proclamation concludes with the words \u201c \u2018God save the United States and this honorable Court.\u2019\u201d The language goes back at least as far as 1827. O. Smith, Early Indiana Trials and Sketches: Reminiscences (1858) (quoted in 1 C. Warren, The Supreme Court in United States History 469 (rev. ed. 1926)).\nAll of these events strongly suggest that our national culture allows public recognition of our Nation\u2019s religious history and character. In the words of the House Report that accompanied the insertion of the phrase \u201cunder God\u201d in the Pledge: \u201cFrom the time of our earliest history our peoples and our institutions have reflected the traditional concept that our Nation was founded on a fundamental belief in God.\u201d H. R. Rep. No. 1693, 83d Cong., 2d Sess., 2 (1954). Giving additional support to this idea is our national anthem The Star-Spangled Banner, adopted as such by Congress in 1931. 36 U. S. C. \u00a7 301 and Historical and Revision Notes. The last verse ends with these words:\n\u201cThen conquer we must, when our cause it is just,\n\u201cAnd this be our motto: Tn God is our trust.\u2019\n\u201cAnd the star-spangled banner in triumph shall wave\n\u201cO\u2019er the land of the free and the home of the brave!\u201d http://www.bcpl.net/~etowner/anthem.html.\nAs pointed out by the Court, California law requires public elementary schools to \u201cconduc[t] . . . appropriate patriotic exercises\u201d at the beginning of the schoolday, and notes that the \u201cgiving of the Pledge of Allegiance to the Flag of the United States of America shall satisfy the requirements of this section.\u201d Cal. Educ. Code Ann. \u00a752720 (West 1989). The School District complies with this requirement by instructing that \u201c[ejach elementary school class recite the [Pjledge of [A]llegiance to the [F]lag once each day.\u201d App. 149-150. Students who object on religious (or other) grounds may abstain from the recitation. West Virginia Bd. of Ed. v. Barnette, 319 U. S. 624, 642 (1943) (holding that the government may not compel school students to recite the Pledge).\nNotwithstanding the voluntary nature of the School District policy, the Court of Appeals, by>a.divided vote, held that the policy violates the Establishment Clause of the First Amendment because it \u201cimpermissibly coerces a religious act.\u201d Newdow v. U S. Congress, 328 F. 3d 466, 487 (CA9 2003). To reach this result, the court relied primarily on our decision in Lee v. Weisman, 505 U. S. 577 (1992). That case arose out of a graduation ceremony for a public high school in Providence, Rhode Island. The ceremony began with an invocation and ended with a benediction, both given by a local rabbi. The Court held that even though attendance at the ceremony was voluntary, students who objected to the prayers would nonetheless feel coerced to attend and to stand during each prayer. But the Court throughout its opinion referred to the prayer as \u201can explicit religious exercise,\u201d id., at 598, and \u201ca formal religious exercise,\u201d id., at 589.\nAs the Court notes in its opinion, \u201cthe Pledge of Allegiance evolved as a common public acknowledgment of the ideals that our flag symbolizes. Its recitation is a patriotic exercise designed to foster national unity and pride in those principles.\u201d Ante, at 6.\nI do not believe that the phrase \u201cunder God\u201d in the Pledge converts its recital into a \u201creligious exercise\u201d of the sort described in Lee. Instead, it is a declaration of belief in allegiance and loyalty to the United States flag and the Republic that it represents. The phrase \u201cunder God\u201d is in no sense a prayer, nor an endorsement of any religion, but a simple recognition of the fact noted in H. R. Rep. No. 1693, at 2: \u201cFrom the time of our earliest history our peoples and our institutions have reflected the traditional concept that our Nation was founded on a fundamental belief in God.\u201d Reciting the Pledge, or listening to others recite it, is a patriotic exercise, not a religious one; participants promise fidelity to our flag and our Nation, not to any particular God, faith, or church.\nThere is no doubt that respondent is sincere in his atheism and rejection of a belief in God. But the mere fact that he disagrees with this part of the Pledge does not give him a veto power, over the decision of the public schools that willing participants should pledge allegiance to the flag in the manner prescribed by Congress. There may be others who disagree, not with the phrase \u201cunder God,\u201d but with the phrase \u201cwith liberty and justice for all.\u201d But surely that would not give such objectors the right to veto the holding of such a ceremony by those willing to participate. Only if it can be said that the phrase \u201cunder God\u201d somehow tends to the establishment of a religion in violation of the First Amendment can respondent\u2019s claim succeed, where one based on objections to \u201cwith liberty and justice for all\u201d fails. Our cases have broadly interpreted this phrase, but none have gone anywhere near as far as the decision of the Court of Appeals in this case. The recital, in a patriotic ceremony pledging allegiance to the flag and to the Nation, of the'descriptive phrase \u201cunder God\u201d cannot possibly lead to, the establishment of a religion, or anything like it.\nWhen courts extend constitutional prohibitions beyond their previously recognized limit, they may restrict democratic choices made by public bodies. Here, Congress prescribed a Pledge of Allegiance, the State of California required patriotic observances in its schools, and the School District chose to comply by requiring teacher-led recital of the Pledge of Allegiance by willing students. Thus, we have three levels of popular government \u2014 the national, the state, and the local \u2014 collaborating to produce the Elk Grove ceremony. The Constitution only requires that schoolchildren be entitled to abstain from the ceremony if they chose to do so. To give the parent of such a child a sort of \u201checkler\u2019s veto\u201d over a patriotic ceremony willingly participated in by other students, simply because the Pledge of Allegiance contains the descriptive phrase \u201cunder God,\u201d is an unwarranted extension of the Establishment Clause, an extension which would have the unfortunate effect of prohibiting a commendable patriotic observance.\n1 note that respondent contends that he has never been a \u201cnoncustodial\u201d parent and points out that under the state court\u2019s most recent order he enjoys joint legal custody. Brief for Respondent Newdow 40.\nAlso as properly described, it is clear that this is not the same as a next-friend suit. The Court relies on the fact that respondent \u201c[was] deprived under California law of the right to sue as next friend.\u201d Ante, at 17. The same Superior Court that determined that respondent could not sue as next friend stated:\n\u201c \u2018To the extent that by not naming her you have ... an individual right as a parent to say that, \u201cnot only for all the children of the world but in\u2014 mine in particular, I believe that this child \u2014 my child is being harmed,\u201d but the child is . .. not actually part of the suit, I don\u2019t know that there\u2019s any way that this court could preclude that.\u2019 \u201d App. to Brief for Respondent Newdow B4.\nThe California court did not reject Newdow\u2019s right as distinct from his daughter\u2019s, and we should not either.\n\u201cThe day after the First Amendment was proposed, Congress urged President Washington to proclaim \u2018a day of public thanksgiving and prayer, to be observed'fcy acknowledging with grateful hearts the many and signal favours of Almighty God.\u2019 \u201d Lynch v. Donnelly, 465 U. S. 668, 675, n. 2 (1984).\nJustice Thomas concludes, based partly on West Virginia Bd. of Ed. v. Barnette, 319 U. S. 624 (1943), that Lee v. Weisman, 505 U. S. 577 (1992), coercion is present in the School District policy. Post, at 46-47 (opinion concurring in judgment). I cannot agree. Barnette involved a board of education policy that compelled students to recite the Pledge. 319 U. S., at 629. There was no opportunity to opt out, as there is in the present ease. \u201cFailure to conform [was] \u2018insubordination\u2019 dealt with by expulsion. Readmission [was] denied by statute until compliance. Meanwhile the expelled child [was] \u2018unlawfully absent\u2019 and [could] be proceeded against as a delinquent. His parents or guardians [were] liable to prosecution, and if convicted [were] subject to a fine not exceeding $50 and jail term not exceeding thirty days.\u201d Ibid, (footnotes omitted). I think there is a clear difference between compulsion (Barnette) and coercion (Lee). Compulsion, after Barnette, is not permissible, and it is not an issue in this case. And whatever the virtues and vices of Lee, the Court was concerned only with \u201cformal religious exercisefs],\u201d 505 U. S., at 589, which the Pledge is not.",
+        "type": "concurrence",
+        "author": "Chief Justice Rehnquist,"
+      },
+      {
+        "text": "Justice O\u2019Connor,\nconcurring in the judgment.\nI join the concurrence of The Chief Justice in full. Like him, I would follow our policy of deferring to the Federal Courts of Appeals in matters that involve the interpretation of state law, see Bowen v. Massachusetts, 487 U. S. 879 (1988), and thereby conclude that respondent Newdow does have standing to bring his constitutional claim before a federal court. Like The Chief Justice, I believe that we must examine those questions, and, like him, I believe that petitioner school district\u2019s policy of having its teachers lead students in voluntary recitations of the Pledge of Allegiance does not offend the Establishment Clause. But while the history presented by The Chief Justice illuminates the constitutional problems this case presents, I write separately to explain the principles that guide my own analysis of the constitutionality of that policy.\nAs I have said before, the Establishment Clause \u201ccannot easily be reduced to a single test. There are different categories of Establishment Clause cases, which may call for different approaches.\u201d Board of Ed. of Kiryas Joel Village School Dish v. Grumet, 512 U. S. 687, 720 (1994) (concurring opinion). When a court confronts a challenge to government-sponsored speech or displays, I continue to believe that the endorsement test \u201ccaptures the essential command of the Establishment Clause, namely, that government must not make a person\u2019s religious beliefs relevant to his or her standing in the political community by conveying a message \u2018that religion or a particular religious belief is favored or preferred.\u2019\u201d County of Allegheny v. American Civil Liberties Union, Greater Pittsburgh Chapter, 492 U. S. 573, 627 (1989) (opinion concurring in part and concurring in judgment) (quoting Wallace v. Jaffree, 472 U. S. 38, 70 (1985) (O\u2019Connor, J., concurring in judgment)). In that context, I repeatedly have applied the endorsement test, Capitol Square Review and Advisory Bd. v. Pinette, 515 U. S. 753, 772-773 (1995) (opinion concurring in part and concurring in judgment) (display of a cross in a plaza next to state capitol); Allegheny, supra, at 625 (display of creche in county courthouse and menorah outside city and county buildings); Wallace, supra, at 69 (statute authorizing a meditative moment of silence in classrooms); Lynch v. Donnelly, 465 U. S. 668, 688 (1984) (O\u2019Connor, J., concurring) (inclusion of Nativity scene in city government\u2019s Christmas display), and I would do so again here.\nEndorsement, I have explained, \u201csends a message to non-adherents that they are outsiders, not full members of the political community, and an accompanying message to adherents that they are insiders, favored members of the political community.\u201d Ibid. In order to decide whether endorsement has occurred, a reviewing court must keep in mind two crucial and related principles.\nFirst, because the endorsement test seeks \u201cto identify those situations in which government makes adherence to a religion relevant ... to a person\u2019s standing in the political community,\u201d it assumes the viewpoint of a reasonable observer. Pinette, 515 U. S., at 772 (internal quotation marks omitted). Given the dizzying religious heterogeneity of our Nation, adopting a subjective approach would reduce the test to an absurdity. Nearly any government action could be overturned as a violation of the Establishment Clause if a \u201checkler\u2019s veto\u201d sufficed to show that its message was one of endorsement. See id., at 780 (\u201cThere is always someone who, with a particular quantum of knowledge, reasonably might perceive a particular action as an endorsement of religion\u201d). Second, because the \u201creasonable observer\u201d must embody a community ideal of social judgment, as well as rational judgment, the test does not evaluate a practice in isolation from its origins and context. Instead, the reasonable observer must be deemed aware of the history of the conduct in question, and must understand its place in our Nation\u2019s cultural landscape. See id., at 781.\nThe Court has permitted government, in some instances, to refer to or commemorate religion in public life. See, e. g., Pinette, supra; Allegheny, supra; Lynch, supra; Marsh v. Chambers, 463 U. S. 783 (1983). While the Court\u2019s explicit rationales have varied, my own has been consistent; I believe that although these references speak in the language of religious belief, they are more properly understood as employing the idiom for essentially secular purposes. One such purpose is to commemorate the role of religion in our history. In my view, some references to religion in public life and government are the inevitable consequence of our Nation\u2019s origins. Just as the Court has refused to ignore changes in the religious composition of our Nation in explaining the modern scope of the Religion Clauses, see, e.g., Wallace, supra, at 52-54 (even if the Religion Clauses were originally meant only to forestall intolerance between Christian sects, they now encompass all forms of religious conscience), it should not deny that our history has left its mark on our national traditions. It is unsurprising that a Nation founded by religious refugees and dedicated to religious freedom should find references to divinity in its symbols, songs, mottoes, and oaths. Eradicating such references would sever ties to a history that sustains this Nation even today. See Allegheny, supra, at 623 (declining to draw lines that would \u201csweep away all government recognition and acknowledgment of the role of religion in the lives of our citizens\u201d).\nFacially religious references can serve other valuable purposes in public life as well. Twenty years ago, I wrote that such references \u201cserve, in the only ways reasonably possible in our culture, the legitimate secular purposes of solemnizing public occasions, expressing confidence in the future, and encouraging the recognition of what is worthy of appreciation in society.\u201d Lynch, supra, at 692-693 (concurring opinion). For centuries, we have marked important occasions or pronouncements with references to God and invocations of divine assistance. Such references can serve to solemnize an occasion instead of to invoke divine provenance. The reasonable observer discussed above, fully aware of our national history and the origins of such practices, would not perceive these acknowledgments as signifying a government endorsement of any specific religion, or even of religion over nonreligion.\nThere are no de minimis violations of the Constitution\u2014 no constitutional harms so slight that the courts are obliged to ignore them. Given the values that the Establishment Clause was meant to serve, however, I believe that government can, in a discrete category of cases, acknowledge or refer to the divine without offending the Constitution. This category of \u201cceremonial deism\u201d most clearly encompasses such things as the national motto (\u201cIn God We Trust\u201d), religious references in traditional patriotic songs such as The Star-Spangled Banner, and the words with which the Marshal of this Court opens each of its sessions (\u201cGod save the United States and this honorable Court\u201d). See Allegheny, 492 U. S., at 630 (O\u2019Connor, J., concurring in part and concurring in judgment). These references are not minor trespasses upon the Establishment Clause to which I turn a blind eye. Instead, their history, character, and context prevent them from being constitutional violations at all.\nThis case requires us to determine whether the appearance of the phrase \u201cunder God\u201d in the Pledge of Allegiance constitutes an instance of such ceremonial deism. Although it is a close question, I conclude that it does, based on my evaluation of the following four factors.\nHistory and Ubiquity\nThe constitutional value of ceremonial deism turns on a shared understanding of its legitimate nonreligious purposes. That sort of understanding can exist only when a given practice has been in place for a significant portion of the Nation\u2019s history, and when it is observed by enough persons that it can fairly be called ubiquitous. See Lynch, 465 U. S., at 693. By contrast, novel or uncommon references to religion can more easily be perceived as government endorsements because the reasonable observer cannot be presumed to be fully familiar with their origins. As a result, in examining whether a given practice constitutes an instance of ceremonial deism, its \u201chistory and ubiquity\u201d will be of great importance. As I explained in Allegheny, supra, at 630-631:\n\u201cUnder the endorsement test, the \u2018history and ubiquity\u2019 of a practice is relevant not because it creates an \u2018artificial exception\u2019 from that test. On the contrary, the \u2018history and ubiquity\u2019 of a practice is relevant because it provides part of the context in which a reasonable observer evaluates whether a challenged governmental practice conveys a message of endorsement of religion.\u201d\nFifty years have passed since the words \u201cunder God\u201d were added, a span of time that is not inconsiderable given the relative youth of our Nation. In that time, the Pledge has become, alongside the singing of The Star-Spangled Banner, our most routine ceremonial act of patriotism; countless schoolchildren recite it daily, and their religious heterogeneity reflects that of the Nation as a whole. As a result, the Pledge and the context in which it is employed are familiar and nearly inseparable in the public mind. No reasonable observer could have been surprised to learn the words of the Pledge, or that petitioner school district has a policy of leading its students in daily recitation of the Pledge.\nIt cannot be doubted that \u201cno one acquires a vested or protected right in violation of the Constitution by long use, even when that span of time covers our entire national existence and indeed predates it. Yet an unbroken practice . . . is not something to be lightly cast aside.\u201d Walz v. Tax Comm\u2019n of City of New York, 397 U. S. 664, 678 (1970). And the history of a given practice is all the more relevant when the practice has been employed pervasively without engendering significant controversy. In Lynch, where we evaluated the constitutionality of a town Christmas display that included a creche, we found relevant to the endorsement question the fact that the display had \u201capparently caused no political divisiveness prior to the filing of this lawsuit\u201d despite its use for over 40 years. See 465 U. S., at 692-693. Similarly, in the 50 years that the Pledge has been recited as it is now, by millions of children, this was, at the time of its filing, only the third reported case of which I am aware to challenge it as an impermissible establishment of religion. See Sherman v. Community Consol. School Dist. 21, 980 P. 2d 437 (CA7 1992); Smith v. Denny, 280 P Supp. 651 (ED Cal. 1968). The citizens of this Nation have been neither timid nor unimaginative-in challenging government practices as forbidden \u201cestablishments\u201d of religion. See, e. g., Altman v. Bedford Central School Dist., 245 P 3d 49 (CA2 2001) (challenging, among other things, reading of a story of the Hindu deity Ganesha in a fourth-grade classroom); Alvarado v. San Jose, 94 P 3d 1223 (CA9 1996) (challenge to use of a sculpture of the Aztec deity Quetzalcoatl to commemorate Mexican contributions to city culture); Peloza v. Capistrano Unified School Dist., 37 P 3d 517 (CA9 1994) (high school biology teacher\u2019s challenge to requirement that he teach the concept of evolution); Fleischfresser v. Directors of School Dist. 200, 15 F. 3d 680 (CA7 1994) (challenge to school supplemental reading program that included works of fantasy involving witches, goblins, and Halloween); United States v. Allen, 760 F. 2d 447, 449 (CA2 1985) (challenge to conviction for vandalism of B-52 bomber, based on theory that property-protection statute established a \u201c 'national religion of nuclearism ... in which the bomb is the new source of salvation\u2019\u201d); Grove v. Mead School Dist. No. 354, 753 F. 2d 1528 (CA9 1985) (challenge to use of The Learning Tree, by Gordon Parks, in high school English literature class); Crowley v. Smithsonian Inst., 636 P 2d 738 (CADC 1980) (challenge to museum display that explained the concept of evolution). Given the vigor and creativity of such challenges, I find it telling that so little ire has been directed at the Pledge.\nAbsence of worship or prayer\n\u201c[O]ne of the greatest dangers to the freedom of the individual to worship in his own way [lies] in the Government\u2019s placing its official stamp of approval upon one particular kind of prayer or, one particular form of religious services.\u201d Engel v. Vitale, 370 U. S. 421, 429 (1962). Because of this principle, only in the most extraordinary circumstances could actual worship or prayer be defended as ceremonial deism. We have upheld only one such prayer against Establishment Clause challenge, and it was supported by an extremely long and unambiguous history. See Marsh v. Chambers, 463 U. S. 783 (1983) (upholding Nebraska Legislature\u2019s 128-year-old practice of opening its sessions with a prayer offered by a chaplain). Any statement that has as its purpose placing the speaker or listener in a penitent state of mind, or that is intended to create a spiritual communion or invoke divine aid, strays from the legitimate secular purposes of solemnizing an event and recognizing a shared religious history. Santa Fe Independent School Dist. v. Doe, 530 U. S. 290, 309 (2000) (\u201c[T]he use of an invocation to foster . . . solemnity is impermissible when, in actuality, it constitutes [state-sponsored] prayer\u201d).\nOf course, any statement can be imbued by a speaker or listener with the qualities of prayer. But, as I have explained, the relevant viewpoint is that of a reasonable observer, fully cognizant of the history, ubiquity, and context of the practice in question. Such an observer could not conclude that reciting the Pledge, including the phrase \u201cunder God,\u201d constitutes an instance of worship. I know of no religion that incorporates the Pledge into its canon, nor one that would count the Pledge as a meaningful expression of religious faith. Even if taken literally, the phrase is merely descriptive; it purports only to identify the United States as a Nation subject to divine authority. That cannot be seen as a serious invocation of God or as an expression of individual submission to divine authority. Cf. Engel, supra, at 424 (describing prayer as \u201ca solemn avowal of divine faith and supplication for the blessings of the Almighty\u201d). \u2022 A reasonable observer would note that petitioner school district\u2019s policy of Pledge recitation appears under the heading of \u201cPatriotic Exercises,\u201d and the California law which it implements refers to \u201cappropriate patriotic exercises.\u201d Cal. Educ. Code Ann. \u00a7 52720 (West 1989). Petitioner school district also employs teachers, not chaplains or religious instructors, to lead its students\u2019 exercise; this serves as a further indication that it does not treat the Pledge as a prayer. Cf. Lee v. Weis-man, 505 U. S. 577, 594 (1992) (reasoning that a graduation benediction could not be construed as a de minimis religious exercise without offending the rabbi who offered it).\nIt is true that some of the legislators who voted to add the phrase \u201cunder God\u201d to the Pledge may have done so in an attempt to attach to it an overtly religious message. See H. R. Rep. No. 1693, 83d Cong., 2d Sess., 2-3 (1954). But their intentions cannot, on their own, decide our inquiry. First of all, those legislators also had permissible secular objectives in mind \u2014 they meant, for example, to acknowledge the religious origins of our Nation\u2019s belief in the \u201cindividuality and the dignity of the human being.\u201d Id., at 1. Second \u2014 and more critically \u2014 the subsequent social and cultural history of the Pledge shows that its original secular character was not transformed by its amendment. In School Dist. of Abington Township v. Schempp, 374 U. S. 203 (1963), we explained that a government may initiate a practice \u201cfor the impermissible purpose of supporting religion\u201d but nevertheless \u201cretai[n] the la[w] for the permissible purpose of furthering overwhelmingly secular ends.\u201d Id., at 263-264 (citing McGowan v. Maryland, 366 U. S. 420 (1961)). Whatever the sectarian ends its authors may have had in mind, our continued repetition of the reference to \u201cone Nation under God\u201d in an exclusively patriotic context has shaped the cultural significance of that phrase to conform to that context. Any religious freight the words may have been meant to carry originally has long since been lost. See Lynch, 465 U. S., at 716 (Brennan, J., dissenting) (suggesting that the reference to God in the Pledge might be permissible because it has \u201clost through rote repetition any significant religious content\u201d).\nAbsence of reference to particular religion\n\u201cThe clearest command of the Establishment Clause is that one religious denomination cannot be officially preferred over another.\u201d Larson v. Valente, 456 U. S. 228, 244 (1982). While general acknowledgments of religion need not be viewed by reasonable observers as denigrating the nonreligious, the same cannot be said of instances \u201cwhere the endorsement is sectarian, in the sense of specifying details upon which men and women who believe in a benevolent, omnipotent Creator and Ruler of the world are known to differ.\u201d Weisman, supra, at 641 (Scalia, J., dissenting). As a result, no religious acknowledgment could claim to be an instance of ceremonial deism if it explicitly favored one particular religious belief system over another.\nThe Pledge complies with this requirement. It does not refer to a nation \u201cunder Jesus\u201d or \u201cunder Vishnu,\u201d but instead acknowledges religion in a general way: a simple reference to a generic \u201cGod.\u201d Of course, some religions \u2014 Buddhism, for instance \u2014 are not based upon a belief in a separate Supreme Being. See Brief for Buddhist Temples et al. as Amici Curiae 15-16. But one would be hard pressed to imagine a brief solemnizing reference to religion that would adequately encompass every religious belief expressed by any citizen of this Nation. The phrase \u201cunder God,\u201d conceived and added at a time when our national religious diversity was neither as robust nor as well recognized as it is now, represents a tolerable attempt to acknowledge religion and to invoke its solemnizing power without favoring any individual religious sect or belief system.\nMinimal religious content\nA final factor that makes the Pledge an instance of ceremonial deism, in my view, is its highly circumscribed reference to God. In most of the cases in which we have struck down government speech or displays under the Establishment Clause, the offending religious content has been much more pervasive. See, e, g., Weisman, supra, at 581-582 (prayers involving repeated thanks to God and requests for blessings). Of course, a ceremony cannot avoid Establishment Clause scrutiny simply by avoiding an explicit mention of God. See Wallace v. Jaffree, 472 U. S. 38 (1985) (invalidating Alabama statute providing moment of silence for meditation or voluntary prayer). But the brevity of a reference to religion or to God in a ceremonial exercise can be important for several reasons. First, it tends to confirm that the reference is being used to acknowledge religion or to solemnize an event rather than to endorse religion in any way. Second, it makes it easier for those participants who wish to \u201copt out\u201d of language they find offensive to do so without having to reject the ceremony entirely. And third, it tends to limit the ability of government to express a preference for one religious sect over another.\nThe reference to \u201cGod\u201d in the Pledge of Allegiance qualifies as a minimal reference to religion; Newdow\u2019s challenge focuses on only two of the Pledge\u2019s 31 words. Moreover, the presence of those words is not absolutely essential to the Pledge, as demonstrated by the fact that it existed without them for over 50 years. As a result, students who wish to avoid saying the words \u201cunder God\u201d still can consider themselves meaningful participants in the exercise if they join in reciting the remainder of the Pledge.\nI have framed my inquiry as a specific application of the endorsement test by examining whether the ceremony or representation would convey a message to a reasonable observer, familiar with its history, origins, and context, that those who do not adhere to its literal message are political outsiders. But consideration of these factors would lead me to the same result even if I were to apply the \u201ccoercion\u201d test that has featured in several opinions of this Court. Santa Fe Independent School Dist. v. Doe, 530 U. S. 290 (2000); Lee v. Weisman, 505 U. S. 577 (1992).\nThe coercion test provides that, \u201cat a minimum,. . . government may not coerce anyone to support or participate in religion or its exercise, or otherwise act in a way which \u2018establishes a [state] religion or religious faith, or tends to do so.\u2019 \u201d Id., at 587 (quoting Lynch, 465 U. S., at 678). Any coercion that persuades an onlooker to participate in an act of ceremonial deism is inconsequential, as an Establishment Clause matter, because such acts are simply not religious in character. As a result, symbolic references to religion that qualify as instances of ceremonial deism will pass the coercion test as well as the endorsement test. This is not to say, however, that government could overtly coerce a person to participate in an act of ceremonial deism. Our cardinal freedom is one of belief; leaders in this Nation cannot force us to proclaim our allegiance to any creed, whether it be religious, philosophic, or political. That principle found eloquent expression in a case involving the Pledge itself, even before it contained the words to which Newdow now objects. See West Virginia Bd. of Ed. v. Barnette, 319 U. S. 624, 642 (1943) (Jackson, J.). The compulsion of which Justice Jackson was concerned, however, was of the direct sort \u2014 the Constitution does not guarantee citizens a right entirely to avoid ideas with which they disagree. It would betray its own principles if it did; no robust democracy insulates its citizens from views that they might find novel or even inflammatory.\n* * *\nMichael Newdow's challenge to petitioner school district\u2019s policy is a well-intentioned one, but his distaste for the reference to \u201cone Nation under God,\u201d however sincere, cannot be the yardstick of our Establishment Clause inquiry. Certain ceremonial references to God and religion in our Nation are the inevitable consequence of the religious history that gave birth to our founding principles of liberty. It would be ironic indeed if this Court were to wield our constitutional commitment to religious freedom so as to sever our ties to the traditions developed to honor it.\nNote, for example, the following state mottoes: Arizona (\u201cGod Enriches\u201d); Colorado (\u201cNothing without Providence\u201d); Connecticut (\u201cHe Who Transplanted Still Sustains\u201d); Florida (\u201cIn God We Trust\u201d); Ohio (\u201cWith God All Things Are Possible\u201d); and South Dakota (\u201cUnder God the People Rule\u201d). Arizona, Colorado, and Florida have placed their mottoes on their state seals, and the mottoes of Connecticut and South Dakota appear on the flags of those States as well. Georgia\u2019s newly redesigned flag includes the motto \u201cIn God We Trust.\u201d The oaths of judicial office, citizenship, and military and civil service all end with the (optional) phrase \u201c[S]o help me God.\u201d See 28 U. S. C. \u00a7453; 5 U. S. C. \u00a73331; 10 U. S. C. \u00a7502; 8 CFR \u00a7 337.1 (2004). Many of our patriotic songs contain overt or implicit references to the divine, among them: America (\u201cProtect us by thy might, great God our King\u201d); America the Beautiful (\u201cGod shed his grace on thee\u201d); and God bless America.",
+        "type": "concurrence",
+        "author": "Justice O\u2019Connor,"
+      },
+      {
+        "text": "Justice Thomas,\nconcurring in the judgment.\nWe granted certiorari in this case to decide whether the Elk Grove Unified School District\u2019s Pledge policy violates the Constitution. The answer to that question is: \u201cno.\u201d But in a testament to the condition of our Establishment'Clause jurisprudence, the Court of Appeals reached the opposite conclusion based on a persuasive reading of our precedent, especially Lee v. Weisman, 505 U. S. 577 (1992). In my view, Lee adopted an expansive definition of \u201ccoercion\u201d that cannot be defended however one decides the \u201cdifficult question\u201d of \u201c[wjhether and how th[e Establishment] Clause should constrain state action under the Fourteenth Amendment.\u201d Zel-man v. Simmons-Harris, 536 U. S. 639, 678 (2002) (Thomas, J., concurring). The difficulties with our Establishment Clause cases, however, run far deeper than Lee.\nBecause I agree with The Chief Justice that respondent Newdow has standing, I would take this opportunity to begin the process of rethinking the Establishment Clause. I would acknowledge that the Establishment Clause is a federalism provision, which, for this reason, resists incorporation. Moreover,, as I will explain, the Pledge policy is not implicated by any sensible incorporation of the Establishment Clause, which would probably cover little more than the Free Exercise Clause.\nI\nIn Lee, the Court held that invocations and benedictions could not, consistent with the Establishment Clause, be given at public secondary school graduations. The Court emphasized \u201cheightened concerns with protecting freedom of conscience from subtle coercive pressure in the elementary and secondary public schools.\u201d 505 U. S., at 592. It brushed aside both the fact that the students were not required to attend the graduation, see id., at 586 (asserting that student \u201cattendance and participation in\u201d the graduation ceremony \u201care in a fair and real sense obligatory\u201d), and the fact that they were not compelled, in any meaningful sense, to participate in the religious component of the graduation ceremony, see id., at 593 (\u201cWhat matters is that, given our social conventions, a reasonable dissenter in this milieu could believe that the group exercise signified her own participation or approval of it\u201d). The Court surmised that the prayer violated the Establishment Clause because a high school student could \u2014 in light of the \u201cpeer pressure\u201d to attend graduation and \u201cto stand as a group or, at least, maintain respectful silence during the invocation and benediction,\u201d ibid. \u2014 have \u201ca reasonable perception that she is being forced by the State to pray in a manner her conscience will not allow,\u201d ibid.\nAdherence to Lee would require us to strike down the Pledge policy, which, in most respects, poses more serious difficulties than the prayer at issue in Lee. A prayer at graduation is a one-time event, the graduating students are almost (if not already) adults, and their parents are usually present. By contrast, very young students, removed from the protection of their parents, are exposed to the Pledge each and every day.\nMoreover, this case is more troubling than Lee with respect to both kinds of \u201ccoercion.\u201d First, although students may feel \u201cpeer pressure\u201d to attend their graduations, the pressure here is far less subtle: Students are actually compelled (that is, by law, and not merely \u201cin a fair and real sense,\u201d id., at 586) to attend school. See also School Dist. of Abington Township v. Schempp, 374 U. S. 203, 223 (1963).\nAnalysis of the second form of \u201ccoercion\u201d identified in Lee is somewhat more complicated. It is true that since this Court decided West Virginia Bd. of Ed. v. Barnette, 319 U. S. 624 (1943), States cannot compel (in the traditional sense) students to pledge their allegiance. Formally, then, dissenters can refuse to pledge, and this refusal would be clear to onlookers. That is, students have a theoretical means of opting out of the exercise. But as Lee indicated: \u201cResearch in psychology supports the common assumption that adolescents are often susceptible to pressure from their peers towards conformity . . . .\u201d 505 U. S., at 593-594. On Lee\u2019s reasoning, Barnette\u2019s protection is illusory, for government officials can allow children to recite the Pledge and let peer pressure take its natural and predictable course. Further, even if we assume that sitting in respectful silence could be mistaken for assent to or participation in a graduation prayer, dissenting students graduating from high school are not \u201ccoerced\u201d to pray. At most, they are \u201ccoerced\u201d into possibly appearing to assent to the prayer. The \u201ccoercion\u201d here, however, results in unwilling children actually pledging their allegiance.\nThe Chief Justice would distinguish Lee by asserting \u201cthat the phrase \u2018under God\u2019 in the Pledge [does not] convert] its recital into a \u2018religious exercise\u2019 of the sort described in Lee.\u201d Ante, at 31 (opinion concurring in judgment). In Barnette, the Court addressed a state law that compelled students to salute and pledge allegiance to the flag. The Court described this as \u201ccompulsion of students to declare a belief.\u201d 319 U. S., at 631. The Pledge \u201crequire[d] affirmation of a belief and an attitude of mind.\u201d Id., at 633. In its current form, reciting the Pledge entails pledging allegiance to \u201cthe Flag of the United States of America, and to the Republic for which it stands, one Nation under God.\u201d 4 U. S. C. \u00a7 4. Under Barnette, pledging allegiance is \u201cto declare a belief\u201d that now includes that this is \u201cone Nation under God.\u201d It is difficult to see how this does not entail an affirmation that God exists. Whether or not we classify affirming the existence of God as a \u201cformal religious exercise\u201d akin to prayer, it must present the same or similar constitutional problems.\nTo be sure, such an affirmation is not a prayer, and I admit that this might be a significant distinction. But the Court has squarely held that the government cannot require a person to \u201cdeclare his belief in God.\u201d Torcaso v. Watkins, 367 U. S. 488, 489 (1961); id., at 495 (\u201cWe repeat and again reaffirm that neither a State nor the Federal Government can constitutionally force a person \u2018to profess a belief or disbelief in any religion\u2019\u201d); see also Employment Div., Dept. of Human Resources of Ore. v. Smith, 494 U. S. 872, 877 (1990) (\u201cThe government may not compel affirmation of religious belief\u201d); Widmar v. Vincent, 454 U. S. 263, 269-270, n. 6 (1981) (rejecting attempt to distinguish worship from other forms of religious speech). And the Court has said, in my view questionably, that the Establishment Clause \u201cprohibits government from appearing to take a position on questions of religious belief.\u201d County of Allegheny v. American Civil Liberties Union, Greater Pittsburgh Chapter, 492 U. S. 573, 594 (1989). See also Good News Club v. Milford Central School, 533 U. S. 98, 126-127 (2001) (Scalia, J., concurring).\nI conclude that, as a matter of our precedent, the Pledge policy is unconstitutional. I believe, however, that Lee was wrongly decided. Lee depended on a notion of \u201ccoercion\u201d that, as I discuss below, has no basis in law or reason. The kind of coercion implicated by the Religion Clauses is that accomplished \u201cby force of law and threat of penalty.\u201d 505 U. S., at 640 (Scalia, J., dissenting); see id., at 640-645. Peer pressure, unpleasant as it may be, is not coercion. But rejection of Lee-style \u201ccoercion\u201d does not suffice to settle this case. Although children are not coerced to pledge their allegiance, they are legally coerced to attend school. Cf., e. g., Schempp, supra; Engel v. Vitale, 370 U. S. 421 (1962). Because what is at issue is a state action, the question becomes whether the Pledge policy implicates a religious liberty right protected by the Fourteenth Amendment.\nII\nI accept that the Free Exercise Clause, which clearly protects an individual right, applies against the States through the Fourteenth Amendment. See Zelman, 536 U. S., at 679, and n. 4 (Thomas, J., concurring). But the Establishment Clause is another matter. The text and history of the Establishment Clause strongly suggest that it is a federalism provision intended to prevent Congress from interfering with state establishments. Thus, unlike the Free Exercise Clause, which does protect an individual right, it makes little sense to incorporate the Establishment Clause. In any case, I do not believe that the Pledge policy infringes any religious liberty right that would arise from incorporation of the Clause. Because the Pledge policy also does not infringe any free-exercise rights, I conclude that it is constitutional.\nA\nThe Establishment Clause provides that \u201cCongress shall make no law respecting an establishment of religion.\u201d Arndt. 1. As a textual matter, this Clause probably prohibits Congress from establishing a national religion. But see P. Hamburger, Separation of Church and State 106, n. 40 (2002) (citing sources). Perhaps more importantly, the Clause made clear that Congress could not interfere with state establishments, notwithstanding any argument that could be made based on Congress\u2019 power under the Necessary and Proper Clause. See A. .Aunar, The Bill of Rights 36-39 (1998).\nNothing in the text of the Clause suggests that it reaches any further. The Establishment Clause does not purport to protect individual rights. By contrast, the Free Exercise Clause plainly protects individuals against congressional interference with the right to exercise their religion, and the remaining Clauses within the First Amendment expressly disable Congress from \u201cabridging [particular] freedom[s].\u201d (Emphasis added.) This textual analysis is consistent with the prevailing view that the Constitution left religion to the States. See, e. g., 2 J. Story, Commentaries on the Constitution of the United States \u00a7 1873 (5th ed. 1891); see also Amar, The Bill of Rights, at 32-42; id., at 246-257. History also supports this understanding: At the founding, at least six States had established religions, see McConnell, The Origins and Historical Understanding of Free Exercise of Religion, 103 Harv. L. Rev. 1409, 1437 (1990). Nor has this federalism point escaped the notice of Members of this Court. See, e.g., Zelman, supra, at 677-680 (Thomas, J., concurring); Lee, supra, at 641 (Scalia, J., dissenting).\nQuite simply, the Establishment Clause is best understood as a federalism provision \u2014 it protects state establishments from federal interference but does not protect any individual right. These two features independently make incorporation of the Clause difficult to understand. The best argument in favor of incorporation would be that, by disabling Congress from establishing a national religion, the Clause protected an individual right, enforceable against the Federal Government, to be free from coercive federal establishments. Incorporation of this individual right, the argument goes, makes sense. I have alluded to this possibility before. See Zelman, supra, at 679 (Thomas, J., concurring) (\u201cStates may pass laws that include or touch on religious matters so long as these laws do not impede free exercise rights or any other individual liberty interest\u201d (emphasis added)).\nBut even assuming that the Establishment Clause precludes the Federal Government from establishing a national religion, it does not follow that the Clause created or protects any individual right. For the reasons discussed above, it is more likely that States and only States were the direct beneficiaries. See also Lee, supra, at 641 (Scalia, J., dissenting). Moreover, incorporation of this putative individual right leads to a peculiar outcome: It would prohibit precisely what the Establishment Clause was intended to protect \u2014 state establishments of religion. See Schempp, 374 U. S., at 310 (Stewart, J., dissenting) (noting that \u201cthe Fourteenth Amendment has somehow absorbed the Establishment Clause, although it is not without irony that a constitutional provision evidently designed to leave the States free to go their own way should now have become a restriction upon their autonomy\u201d). Nevertheless, the potential right against federal establishments is the only candidate for incorporation.\nI would welcome the opportunity to consider more fully the difficult questions whether and how the Establishment Clause applies against the States. One observation suffices for now: As strange as it sounds, an incorporated Establishment Clause prohibits exactly what the Establishment Clause protected \u2014 state practices that pertain to \u201can establishment of religion.\u201d At the very least, the burden of persuasion rests with anyone who claims that the term took on a different meaning upon incorporation. We must therefore determine whether the Pledge policy pertains to an \u201cestablishment of religion.\u201d\nB\nThe traditional \u201cestablishments of religion\u201d to which the Establishment Clause is addressed necessarily involve actual legal coercion:\n\u201cThe coercion that was a hallmark of historical establishments of religion was coercion of religious orthodoxy and of financial support by force of law and threat of penalty. Typically, attendance at the state church was required; only clergy of the official church could lawfully perform sacraments; and dissenters, if tolerated, faced an array of civil disabilities. L. Levy, The Establishment Clause 4 (1986). Thus, for example, in the Colony of Virginia, where the Church of England had been established, ministers were required by law to conform to the doctrine and rites of the Church of England; and all persons were required to attend church and observe the Sabbath, were tithed for the public support of Anglican ministers, and were taxed for the costs of building and repairing churches. Id., at 3-4.\u201d Lee, 505 U. S., at 640-641 (Scalia, J., dissenting).\nEven if \u201cestablishment\u201d had a broader definition, one that included support for religion generally through taxation, the element of legal coercion (by the State) would still be present. See id., at 641.\nIt is also conceivable that a government could \u201cestablish\u201d a religion by imbuing it with governmental authority, see, e. g., Larkin v. Grendel\u2019s Den, Inc., 459 U. S. 116 (1982), or by \u201cdelegating] its civic authority to a group chosen according to a religious criterion,\u201d Board of Ed. of Kiryas Joel Village School Dist. v. Grumet, 512 U. S. 687, 698 (1994); County of Allegheny, 492 U. S., at 590-591. A religious organization that carries some measure of the authority of the State begins to look like a traditional \u201creligious establishment,\u201d at least when that authority can be used coercively. See also Zorach v. Clauson, 343 U. S. 306, 319 (1952) (Black, J., dissenting) (explaining that the Establishment Clause \u201cinsure[s] that no one powerful sect or combination of sects could use political or governmental power to punish dissenters whom they could not convert to their faith\u201d (emphasis added)).\nIt is difficult to see how government practices that have nothing to do with creating or maintaining the sort of coercive state establishment described above implicate the possible liberty interest of being free from coercive state establishments. In addressing the constitutionality of voluntary school prayer, Justice Stewart made essentially this point, emphasizing that \u201cwe deal here not with the establishment of a state church,. . . but with whether school children who want to begin their day by joining in prayer must be prohibited from doing so.\u201d Engel, 370 U. S., at 445 (dissenting opinion).\nTo be sure, I find much to commend the view that the Establishment Clause \u201cbar[s] governmental preferences for particular religious faiths.\u201d Rosenberger v. Rector and Visitors of Univ. of Va., 515 U. S. 819, 856 (1995) (Thomas, J., concurring). But the position I suggest today is consistent with this. Legal compulsion is an inherent component of \u201cpreferences\u201d in this context. James Madison\u2019s Memorial and Remonstrance Against Religious Assessments (reprinted in Everson v. Board of Ed. of Ewing, 330 U. S. 1, 63-72 (1947) (appendix to dissent of Rutledge, J.)), which extolled the no-preference argument, concerned coercive taxation to support an established religion, much as its title implies. And, although \u201cmore extreme notions of the separation of church and state [might] be attributable] to Madison, many of them clearly stem from \u2018arguments reflecting the concepts of natural law, natural rights, and the social contract between government and a- civil society,\u2019 [R. Cord, Separation of Church and State: Historical Fact and Current Fiction 22 (1982)], rather than the principle of nonestablishment in the Constitution.\u201d Rosenberger, supra, at 856 (Thomas, J., concurring). See also Hamburger, Separation of Church and State, at 105 (noting that Madison\u2019s proposed language for what became the Establishment Clause did not reflect his more extreme views).\nC\nThrough the Pledge policy, the State has not created or maintained any religious establishment, and neither has it granted government authority to an existing religion: The Pledge policy does not expose anyone to the legal coercion associated with an established religion. Further, no other free-exercise rights are at issue. It follows that religious liberty rights are not in question and that the Pledge policy fully comports with the Constitution.\nThis is by no means a novel observation. See, e. g., Rosenberger v. Rector and Visitors of Univ. of Va., 515 U. S. 819, 861 (1995) (Thomas, J., concurring) (noting that \u201cour Establishment Clause jurisprudence is in hopeless disarray\u201d); Lamb's Chapel v. Center Moriches Union Free School Dist., 508 U. S. 384, 398-401 (1993) (Scalia, J., concurring in judgment). We have selectively invoked particular tests, such as the \u201cLemon test,\u201d Lemon v. Kurtzman, 403 U. S. 602 (1971), with predictable outcomes. See, e. g., Lamb\u2019s Chapel, supra, at 398-401 (Scalia, J., concurring in judgment). Our jurisprudential confusion has led to results that can only be described as silly. In County of Allegheny v. American Civil Liberties Union, Greater Pittsburgh Chapter, 492 U. S. 573 (1989), for example, the Court distinguished between a creche on the one hand and an 18-foot Chanukah menorah placed near a 45-foot Christmas tree on the other. The Court held that the first display violated the Establishment Clause but that the second did not.\nOf course, as Lee and subsequent cases make clear, \u201c\u2018[l]aw reaches past formalism.\u2019\u201d Santa Fe Independent School Dist. v. Doe, 530 U. S. 290, 311 (2000) (quoting Lee v. Weisman, 505 U. S. 577, 595 (1992)).\nSurely the \u201ccoercion\u201d to pledge (where failure to do so is immediately obvious to one\u2019s peers) is far greater than the \u201ccoercion\u201d resulting from a student-initiated and student-led prayer at a high school football game. See Santa Fe Independent School Dist., supra.\nIt may well be the case that anything that would violate the incorporated Establishment Clause would actually violate the Free Exercise Clause, further calling into doubt the utility of incorporating the Establishment Clause. See, e. g., A. Amar, The Bill of Rights 253-254 (1998). Lee v. Weisman, 505 U. S. 577 (1992), could be thought of this way to the extent that anyone might have been \u201ccoerced\u201d into a religious exercise. Cf. Zorach v. Clauson, 343 U. S. 306, 311 (1952) (rejecting as \u201cobtuse reasoning\u201d a free-exercise claim where \u201c[n]o one is forced to go to the religious classroom and no religious exercise or instruction is brought to the classrooms of the public schools\u201d); ibid, (rejecting coercion-based Establishment Clause claim \u00e1bsent evidence that \u201cteachers were using their office to persuade or force students to take the religious instruction\u201d (emphasis added)).\nAgain, coercive government preferences might also implicate the Free Exercise Clause and are perhaps better analyzed in that framework.",
+        "type": "concurrence",
+        "author": "Justice Thomas,"
+      }
+    ],
+    "attorneys": [
+      "Terence J. Cassidy argued the cause for petitioners. With him on the briefs was Michael W. Pott.",
+      "Solicitor General Olson argued the cause for the United States as respondent under this Court\u2019s Rule 12.6 in support of petitioners. With him on the briefs were Assistant Attorney General Keisler, Deputy Solicitor General Clement, Deputy Assistant Attorney General Katsas,, Patricia A. Millett, Robert M. Loeb, Lowell V. Sturgill, and Sushma Soni.",
+      "Michael A. Newdow, pro se, argued the cause and filed a brief as respondent."
+    ],
+    "corrections": "",
+    "head_matter": "ELK GROVE UNIFIED SCHOOL DISTRICT et al. v. NEWDOW et al.\nNo. 02-1624.\nArgued March 24, 2004 \u2014\nDecided June 14, 2004\nTerence J. Cassidy argued the cause for petitioners. With him on the briefs was Michael W. Pott.\nSolicitor General Olson argued the cause for the United States as respondent under this Court\u2019s Rule 12.6 in support of petitioners. With him on the briefs were Assistant Attorney General Keisler, Deputy Solicitor General Clement, Deputy Assistant Attorney General Katsas,, Patricia A. Millett, Robert M. Loeb, Lowell V. Sturgill, and Sushma Soni.\nMichael A. Newdow, pro se, argued the cause and filed a brief as respondent.\nBriefs of amici curiae urging reversal were filed for the State of Texas et al. by Greg Abbott, Attorney General of Texas, R. Ted Cruz, Solicitor General, Barry R. McBee, First Assistant Attorney General, Edward D. Burback and Don R. Willett, Deputy Attorneys General, Peter C. Harvey, Acting Attorney General of New Jersey, and Gerald J. Pappert, Acting Attorney General of Pennsylvania, and by the Attorneys General for their respective States as follows: William H. Pryor, Jr., of Alabama, Gregg D. Renkes of Alaska, Terry Goddard of Arizona, Mike Beebe of Arkansas, Bill Lockyer of California, Ken Salazar of Colorado, Richard Blumenthal of Connecticut, M. Jane Brady of Delaware, Charles J. Crist, Jr., of Florida, Thurbert E. Baker of Georgia, Mark J. Bennett of Hawaii, Lawrence G. Wasden of Idaho, Lisa Madigan of Illinois, Steve Carter of Indiana, Thomas J. Miller of Iowa, Phill Kline of Kansas, A. B. \u201cBen\u201d Chandler of Kentucky, Richard P. Ieyoub of Louisiana, G. Steven Rowe of Maine, J. Joseph Curran, Jr., of Maryland, Thomas F. Reilly of Massachusetts, Michael \u00c1 Cox of Michigan, Mike Hatch of Minnesota, Mike Moore of Mississippi, Jeremiah W. \u201cJay\u201d Nixon of Missouri, Mike McGrath of Montana, Jon Bruning of Nebraska, Brian Sandoval of Nevada, Peter W. Heed of New Hampshire, Patricia A. Madrid of New Mexico, Eliot Spitzer of New York, Roy Cooper of North Carolina, Wayne Stenehjem of North Dakota, Jim Petro of Ohio, W. A. Drew Edmondson of Oklahoma, Hcirdy Myers of Oregon, Patrick C. Lynch of Rhode Island, Henry McMaster of South Carolina, Lawrence E. Long of South Dakota, Paul G. Summers of Tennessee, Mark L. Shurtleff of Utah, William H. Sorrell of Vermont, Jerry W. Kilgore of Virginia, Christine O. Gregoire of Washington, Darrell V. McGraw, Jr., of West Virginia, Peg Lautenschlager of Wisconsin, and Patrick J. Crank of Wyoming; for the American Civil Rights Union by John C. Armor and Peter Ferrara; for the American Jewish Congress by Marc D. Stern and Norman Redlich; for the American Legion by Eric L. Hirschhorn and Philip B. Onderdonk, Jr.; for the Bipartisan Legal Advisory Group of the United States House of Representatives by Geraldine R. Gennet, Kerry W. Kircher, and Michael L. Stern; for the Catholic League for Religious and Civil Rights et al. by Edward L. White III and Charles S. LiMandri; for the Center for Individual Freedom by Renee L. Giachino; for the Christian Legal Society et al. by Gregory S. Baylor, Kimberlee Wood Colby, and Stuart J. Lark; for Citizens United Foundation by William J. Olson and John S. Miles; for the Claremont Institute Center for Constitutional Jurisprudence by John C. Eastman, Edwin Meese III, and Phillip J. Griego; for Focus on the Family et al. by Benjamin W. Bull, Jordan W. Lorence, Kevin H. Theriot, Robert H. Tyler, and Patrick A. Trueman; for Grassfire.net by John G. Stepanovich; for the Institute in Basic Life Principles et al. by Bernard P. Reese, Jr.; for the Knights of Columbus by Kevin J. Hasson, Anthony R. Picarello, Jr., Roman P. Storzer, Carl A Anderson, Paul R. Devin, and Robert A Destro; for Liberty Counsel et al. by Mathew D. Staver and Rena M. Lindevaldsen; for the National Education Association by Robert H. Chanin and Jeremiah A. Collins; for the National Jewish Commission on Law and Public Affairs by Nathan Lewin, Alyza D. Lewin, Dennis Rapps, David Zwiebel, and Richard B. Stone; for the National Lawyers Association Foundation by Dennis Owens and Robert C. Cannada; for the National School Boards Association by Lisa A. Brown, Erin Glenn Busby, Julie Underwood, and Naomi Gittins; for the Pacific Justice Institute by Peter D. Lepiscopo; for the Pacific Research Institute et al. by Sharon L. Browne and Russell C. Brooks; for the Rutherford Institute by John W. Whitehead and Steven H. Aden; for the United States Senate by Patricia Mack Bryan, Morgan J. Frankel, Grant R. Vinik, and Thomas E. Caballero; for Wallb\u00failders, Inc., by Barry C. Hodge; for Senator George Allen et al. by Jay Alan Sekulow, Stuart J. Roth, Colby M. May, James M. Henderson, Walter M. Weber, Joel H. Thornton, John P. Tuskey, and Laura B. Hernandez; for Sandra L. Banning by Kenneth W. Starr, Robert R. Gasaway, Ashley C. Parrish, Stephen W. Parrish, and Paul E. Sullivan; for Senator John Cornyn et al. by Mr. Cornyn, pro se; for Idaho Governor Dirk Kempthorne et al. by L. Michael Bogert and David F. Hensley; and for Congressman Ron Paul et al. by Richard D. Ackerman and Gary G. Kreep.\nBriefs of amici curiae urging affirmance were filed for American Atheists by Paul Sanford; for the American Humanist Association et al. by Elizabeth L. Hileman; for Americans United for Separation of Church and State et al. by David H. Remes, Ayesha Khan, and Steven R. Shapiro; for the Anti-Defamation League by Martin E. Karlinsky, Martin S. Led-erman, Steven M. Freeman, Michael Lieberman, Frederick M. Lawrence, Howard W. Goldstein, and Erwin Chemerinsky; for Associated Pantheist Groups by Michael C. Worsham and Dov M. Szego; for Atheists for Human Rights by Jerold M. Gorski; for Buddhist Temples et al. by Kenneth R. Pierce; for the Church of Freethought by Keith Alan; for the Council for Secular Humanism by Edward Tabash; for the Freedom From Religion Foundation, Inc., by Robert Reitano Tiernan; for Historians and Law Scholars by Steven K. Green and Steven G. Gey; for Religious Scholars and Theologians by Peter Irons; for Rob Sherman Advocacy by Richard D. Grossman; for Seattle Atheists et al. by Gary D. Borek; for United Fathers of America et al. by Mr. Gorski; for Rev. Dr. Betty Jane Bailey et al. by Douglas Laycock; for Christopher L. Eisgruber et al. by Lawrence G. Sager; and for Barbara A. McGraw by Ms. McGraw, pro se.\nBriefs of amici curiae were filed for Atheists and other Freethinkers by Dean Robert Johansson; for the Atheist Law Center by Pamela L. Sumners and Larry Darby; for the Common Good Foundation et al. by Keith A. Fournier and John G. Stepanovich; for Thurston .Greene by Mr. Greene, pro se; for Joseph R. Grodin by Neal Katyal and Richard A. Epstein; and for Mister Thorne by Ronald K. Losch."
+  },
+  "file_name": "0001-01",
+  "first_page_order": 43,
+  "last_page_order": 96
+}

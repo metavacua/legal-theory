@@ -1,0 +1,613 @@
+{
+  "id": 4670603,
+  "name": "STACIE HOOVER-REYNOLDS, Petitioner, v. THE SUPERIOR COURT OF SAN DIEGO COUNTY, Respondent; COUNTY OF SAN DIEGO, Real Party in Interest",
+  "name_abbreviation": "Hoover-Reynolds v. Superior Court",
+  "decision_date": "1996-11-18",
+  "docket_number": "No. D026011",
+  "first_page": "1273",
+  "last_page": "1281",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "50 Cal. App. 4th 1273"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "85 Utah 338",
+      "category": "reporters:state",
+      "reporter": "Utah",
+      "case_ids": [
+        8868232
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/utah/85/0338-01"
+      ]
+    },
+    {
+      "cite": "112 N.W. 577",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "pin_cites": [
+        {
+          "page": "578"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "79 Neb. 295",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        2785995
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/neb/79/0295-01"
+      ]
+    },
+    {
+      "cite": "109 S.E. 830",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.",
+      "year": 1907,
+      "pin_cites": [
+        {
+          "page": "832"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "89 W.Va. 634",
+      "category": "reporters:state",
+      "reporter": "W. Va.",
+      "case_ids": [
+        8633963
+      ],
+      "year": 1907,
+      "opinion_index": 0,
+      "case_paths": [
+        "/w-va/89/0634-01"
+      ]
+    },
+    {
+      "cite": "76 Kan. 353",
+      "category": "reporters:state",
+      "reporter": "Kan.",
+      "case_ids": [
+        1190164
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/kan/76/0353-01"
+      ]
+    },
+    {
+      "cite": "185 Ga.App. 809",
+      "category": "reporters:state",
+      "reporter": "Ga. App.",
+      "case_ids": [
+        635077
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "169"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ga-app/185/0809-01"
+      ]
+    },
+    {
+      "cite": "904 P.2d 354",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "case_ids": [
+        10338309
+      ],
+      "year": 1988,
+      "opinion_index": 0,
+      "case_paths": [
+        "/p2d/904/0354-01"
+      ]
+    },
+    {
+      "cite": "27 Cal.Rptr.2d 102",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "21 Cal.App.4th 1790",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2366077
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/21/1790-01"
+      ]
+    },
+    {
+      "cite": "544 P.2d 941",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "126 Cal.Rptr. 805",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "15 Cal.3d 942",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2272255
+      ],
+      "pin_cites": [
+        {
+          "page": "947"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/15/0942-01"
+      ]
+    },
+    {
+      "cite": "146 Cal.Rptr. 26",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1976,
+      "opinion_index": 0
+    },
+    {
+      "cite": "80 Cal.App.3d 849",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2042153
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "856"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/80/0849-01"
+      ]
+    },
+    {
+      "cite": "235 Cal.Rptr. 458",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "190 Cal.App.3d 442",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2208343
+      ],
+      "pin_cites": [
+        {
+          "page": "451"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/190/0442-01"
+      ]
+    },
+    {
+      "cite": "28 N.W. 826",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "pin_cites": [
+        {
+          "page": "829-830"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "62 Mich. 170",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1462500
+      ],
+      "pin_cites": [
+        {
+          "page": "178-180"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich/62/0170-01"
+      ]
+    },
+    {
+      "cite": "62 N.Y.S. 769",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.",
+      "case_ids": [
+        7792795
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nys/62/0769-01"
+      ]
+    },
+    {
+      "cite": "29 Misc. 707",
+      "category": "reporters:state",
+      "reporter": "Misc.",
+      "case_ids": [
+        359808
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/misc/29/0707-01"
+      ]
+    },
+    {
+      "cite": "234 N.Y.S. 274",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.",
+      "year": 1899,
+      "opinion_index": 0
+    },
+    {
+      "cite": "133 Misc. 807",
+      "category": "reporters:state",
+      "reporter": "Misc.",
+      "case_ids": [
+        788330
+      ],
+      "year": 1899,
+      "opinion_index": 0,
+      "case_paths": [
+        "/misc/133/0807-01"
+      ]
+    },
+    {
+      "cite": "79 N.Y.S. 530",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.",
+      "case_ids": [
+        7683674
+      ],
+      "year": 1929,
+      "opinion_index": 0,
+      "case_paths": [
+        "/nys/79/0530-01"
+      ]
+    },
+    {
+      "cite": "78 A.D. 180",
+      "category": "reporters:state",
+      "reporter": "A.D.",
+      "case_ids": [
+        4981529
+      ],
+      "year": 1929,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ad/78/0180-01"
+      ]
+    },
+    {
+      "cite": "46 S.W.2d 936",
+      "category": "reporters:state_regional",
+      "reporter": "S.W.2d",
+      "pin_cites": [
+        {
+          "page": "937-938"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "175 S.W. 282",
+      "category": "reporters:state_regional",
+      "reporter": "S.W.",
+      "year": 1932,
+      "opinion_index": 0
+    },
+    {
+      "cite": "189 Mo.App. 704",
+      "category": "reporters:state",
+      "reporter": "Mo. App.",
+      "case_ids": [
+        1686535
+      ],
+      "year": 1932,
+      "opinion_index": 0,
+      "case_paths": [
+        "/mo-app/189/0704-01"
+      ]
+    },
+    {
+      "cite": "614 N.E.2d 1106",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "pin_cites": [
+        {
+          "page": "1109"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "83 Ohio App.3d 332",
+      "category": "reporters:state",
+      "reporter": "Ohio App. 3d",
+      "case_ids": [
+        1683505
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ohio-app-3d/83/0332-01"
+      ]
+    },
+    {
+      "cite": "438 So.2d 954",
+      "category": "reporters:state_regional",
+      "reporter": "So. 2d",
+      "case_ids": [
+        7642338
+      ],
+      "pin_cites": [
+        {
+          "page": "955"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/so2d/438/0954-01"
+      ]
+    },
+    {
+      "cite": "117 N.E. 814",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.",
+      "pin_cites": [
+        {
+          "page": "816"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "221 N.Y. 425",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        1958765
+      ],
+      "pin_cites": [
+        {
+          "page": "430"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny/221/0425-01"
+      ]
+    },
+    {
+      "cite": "254 P.2d 464",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Wn.2d 188",
+      "category": "reporters:state",
+      "reporter": "Wash. 2d",
+      "case_ids": [
+        5001475
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-2d/42/0188-01"
+      ]
+    },
+    {
+      "cite": "558 P.2d 801",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "pin_cites": [
+        {
+          "page": "804"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "88 Wn.2d 100",
+      "category": "reporters:state",
+      "reporter": "Wash. 2d",
+      "case_ids": [
+        1111282
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-2d/88/0100-01"
+      ]
+    },
+    {
+      "cite": "34 A.L.R.4th 657",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 4th",
+      "opinion_index": 0
+    },
+    {
+      "cite": "638 P.2d 1299",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "179 Cal.Rptr. 902",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "30 Cal.3d 528",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2013845
+      ],
+      "pin_cites": [
+        {
+          "page": "534-536"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/30/0528-01"
+      ]
+    },
+    {
+      "cite": "112 P.2d 627",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 Cal.2d 843",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2205600
+      ],
+      "pin_cites": [
+        {
+          "page": "844"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/17/0843-01"
+      ]
+    },
+    {
+      "cite": "579 P.2d 505",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "146 Cal.Rptr. 614",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "21 Cal.3d 497",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2284148
+      ],
+      "pin_cites": [
+        {
+          "page": "511"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/21/0497-01"
+      ]
+    },
+    {
+      "cite": "249 Cal.Rptr. 718",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "203 Cal.App.3d 172",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2380078
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/203/0172-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 881,
+    "char_count": 17627,
+    "ocr_confidence": 0.935,
+    "pagerank": {
+      "raw": 7.336978836337797e-08,
+      "percentile": 0.4403212310833566
+    },
+    "sha256": "2848f6eb6222b467eff7f771b48cf833927f6abeb23b0a3a06584132a30f653e",
+    "simhash": "1:c5eaf5c13b1e16e8",
+    "word_count": 2877
+  },
+  "last_updated": "2024-02-27T22:38:49.010612+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "STACIE HOOVER-REYNOLDS, Petitioner, v. THE SUPERIOR COURT OF SAN DIEGO COUNTY, Respondent; COUNTY OF SAN DIEGO, Real Party in Interest."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nMcDONALD, J.\nIn this action two parties made competing claims to certain moneys collected from the former husband of petitioner Stacie Hoover-Reynolds (petitioner). The moneys are past due child support payments owed by the former husband to petitioner. The first claimants, attorneys Purviance & Purviance (Attorneys), assert they are entitled to priority because petitioner had granted Attorneys a \u201ccharging lien\u201d to secure payment of the fees petitioner owed Attorneys. The second claimant, the County of San Diego (County) through its district attorney, asserts it is entitled to the moneys based on an assignment by petitioner pursuant to Welfare and Institutions Code section 11477 to County of petitioner\u2019s rights to past due spousal and child support owed by petitioner\u2019s former husband.\nThe issue is whether Attorneys\u2019 lien claim has priority over County\u2019s claim. The trial court found County was entitled to the moneys and ordered them disbursed to County. We conclude that an attorney\u2019s \u201ccharging lien\u201d does not attach to funds paid for child support obligations and therefore the trial court\u2019s order was correct and we deny the writ petition.\nI. Factual and Procedural Background\nA. The Genesis of the Fund\nIn 1994 petitioner filed for dissolution of her marriage to Michael S. Reynolds (husband). On January 16, 1995, petitioner signed a retainer agreement retaining the legal services of Attorneys. The retainer agreement contains the provision on which Attorneys rely for asserting they have a charging lien on any moneys awarded petitioner in the dissolution action.\nOn February 23, 1995, the court ordered husband to pay petitioner $800 per month as family support. However, on October 4, 1995, the court modified its order effective October 1, 1995, to provide that husband pay petitioner $1,626 per month as child support. Tlie court did not set any amount as spousal support and did not set the amount of arrearages as of that date.\nIn December 1995, petitioner sought a writ of execution to levy on husband\u2019s bank accounts. Petitioner claimed husband owed more than $6,500 in unpaid child support. The court issued the requested writ and ordered that all amounts collected through enforcement of the writ be forwarded to County. The San Diego County Marshal levied the writ of execution and collected more than $4,600 (the fund).\nB. The Competing Claims to the Fund\nAttorneys base their claim to the fund on the Attorneys\u2019 \u201ccharging lien\u201d granted by the retainer agreement dated January 16, 1995. It is undisputed that the contractual predicate to the lien\u2014unpaid attorneys\u2019 fees\u2014is present here.\nCounty bases its claim on the assignment dated August 10,1995, executed by petitioner when she applied for and received Aid to Families With Dependent Children (AFDC). Section 11477, subdivision (a) specifies that, as a condition of eligibility for AFDC, the applicant must assign to the county any rights to support owed the applicant or any other family member for whom the applicant is applying for aid. Section 11457 provides that when an assignment has been made pursuant to section 11477 any moneys owed by a noncustodial parent for child support shall be paid directly to the district attorney or his designee. Here County through its district attorney is the real party in interest, to which petitioner made the assignment.\nC. The Trial Court\u2019s Ruling\nThe San Diego County Marshal released the fund to Attorneys. Attorneys deposited the fund in their trust account and filed a motion seeking a declaration that they were entitled to the fund because their charging lien predated petitioner\u2019s assignment to County. County opposed the motion, arguing the Attorneys\u2019 lien could not attach to the fund because petitioner\u2019s section 11477 assignment divested petitioner of any interest in the child support payments and therefore petitioner had no rights to the fund against which Attorneys\u2019 lien could attach.\nThe trial court denied Attorneys\u2019 motion and ordered the funds released to County.\nII. The Trial Court Correctly Denied Attorneys\u2019 Motion Because Public Policy Precludes an Attorney From Impressing a Charging Lien on Child Support Payments\nAttorneys argue that under Cappa v. F & K Rock & Sand, Inc. (1988) 203 Cal.App.3d 172 [249 Cal.Rptr. 718] a preexisting attorney\u2019s charging lien is entitled to priority over the lien of a subsequent judgment creditor even when the judgment creditor\u2019s claim seeks reimbursement for county-paid child support. The trial court rejected the argument, concluding Cappa did not apply because a charging lien can attach only when petitioner has rights to the funds, and petitioner\u2019s section 11477 assignment divested petitioner of any interest in the funds collected from husband. The trial court therefore denied Attorneys\u2019 motion and ordered the funds released to County.\nWe agree with the trial court\u2019s order for reasons different from those stated by the trial court. (E. L. White, Inc. v. City of Huntington Beach (1978) 21 Cal.3d 497, 511 [146 Cal.Rptr. 614, 579 P.2d 505] [appellate court will affirm a correct order whether or not ground on which trial court relied was correct].) We conclude that an attorney cannot impress a charging lien on funds owed the client by a third party to the extent those funds are payments of the third party\u2019s obligations for child support. Because Attorneys\u2019 lien here could not attach to the fund, Attorneys have no lien on the fund and petitioner\u2019s assignment to County was properly upheld by the trial court.\nIn California an attorney may ordinarily obtain a contractual charging lien for fees enforceable against the recovery obtained in the lawsuit the attorney prosecuted for his client. (Haupt v. Charlie\u2019s Kosher Market (1941) 17 Cal.2d 843, 844 [112 P.2d 627].) When the charging lien is created before the lien of a judgment creditor attaches to the recovery, the courts have held the charging lien has priority pursuant to the mandate of Civil Code section 2897 that \u201c[o]ther things being equal, different liens upon the same property have priority according to the time of their creation.\u201d (See, e.g., Cetenko v. United California Bank (1982) 30 Cal.3d 528, 534-536 [179 Cal.Rptr. 902, 638 P.2d 1299, 34 A.L.R.4th 657].)\nHowever, we deal here with the special situation of whether a charging lien may attach to the recovery obtained by the attorney when that recovery is for child support. The parties have not cited, and this court has not found, any California authority on this question. However, it appears the majority of states which have considered this question have concluded an attorney\u2019s lien does not attach when the proceeds are payments of court-ordered child support. (See, e.g., Fuqua v. Fuqua (1977) 88 Wn.2d 100 [558 P.2d 801, 804] [stating \u201cmajority\u201d view is that charging lien against child support is invalid].)\nMost courts which have adopted the majority rule have done so on the public policy grounds that an award of child support is to enable the child adequately to be supported and that it would frustrate the purpose of the award if an attorney could assert a lien to obtain portions of the amount needed for that support. (See Fuqua v. Fuqua, supra, 558 P.2d at pp. 805-806.) The Fuqua court explained: \u201c[T]o allow an attorney\u2019s lien to be asserted against child support would necessarily result in counsel for the custodian taking from the children involved, monies which the court has determined to be necessary to assure their adequate support. It is impractical to assume that the trial court can consider possible liability for attorney\u2019s fees in ascertaining a support figure. This is precisely the sort of consideration which led to our holding in [In re Smith (1953) 42 Wn.2d 188 (254 P.2d 464)]. If the assertion of liens such as these became commonplace, the court\u2019s function in providing for the adequate support of minor children, the innocent parties to these actions, would be wholly frustrated. \u2018Equity, which creates the fund, will not suffer its purpose to be nullified.\u2019 [Turner v. Woolworth (1917) 221 N.Y. 425, 430, 117 N.E. 814, 816.] We therefore hold that, as a matter of public policy, [attorney\u2019s charging liens] may not be asserted against monies which represent payments for child support. Any effort to assert such a lien is void, whether it be against funds in the hands of the clerk, the lawful custodian of the children, or an attorney.\u201d (Fuqua, supra, at p. 805.)\nAttempts by attorneys to enforce charging liens against support awards have been rejected for similar reasons by the courts in Florida (see Dyer v. Dyer (Fla.Dist.Ct.App. 1983) 438 So.2d 954, 955 [no lien on alimony]); Ohio (see Minor Child of Zentack v. Strong (1992) 83 Ohio App.3d 332 [614 N.E.2d 1106, 1109] [no lien on child support]); Missouri (see Hilleary v. Hilleary (1915) 189 Mo.App. 704 [175 S.W. 282] [no lien on alimony] and Sanner v. Sanner (Mo. 1932) 46 S.W.2d 936, 937-938 [no lien on alimony or child support]); New York (see In re Bolles (1903) 78 A.D. 180 [79 N.Y.S. 530] [no lien on alimony], Dougherty v. Burger (1929) 133 Misc. 807 [234 N.Y.S. 274] [same], and Mooney v. Mooney (1899) 29 Misc. 707 [62 N.Y.S. 769] [same]); and Michigan (see Jordan v. Westerman (1886) 62 Mich. 170, 178-180 [28 N.W. 826, 829-830] [no lien on alimony]).\nAlthough an attorney\u2019s charging lien may attach and have priority to judgments for ordinary debts (Cetenko v. United California Bank, supra, 30 Cal.3d at pp. 534-536), the courts in California have consistently recognized that a child support award is not an ordinary debt but is instead a court-ordered obligation designed to protect the welfare of the child. (In re Marriage of Ayo (1987) 190 Cal.App.3d 442, 451 [235 Cal.Rptr. 458].) Because of the strong public policy that favors protecting the child\u2019s welfare against infringement of the right to receive support, the California courts have held that an agreement between parents purporting to modify the child\u2019s right to support is not binding on the court or the child. (In re Marriage of O\u2019Connell (1978) 80 Cal.App.3d 849, 856 [146 Cal.Rptr. 26]; Armstrong v. Armstrong (1976) 15 Cal.3d 942, 947 [126 Cal.Rptr. 805, 544 P.2d 941].) An agreement purporting to grant an attorney\u2019s lien against a child support award would have an analogous impact because it would necessarily diminish the fund the court has declared necessary for the child\u2019s welfare and frustrate the goals of the court\u2019s order. Because a contract between parents diminishing court-ordered child support is not binding on the child or the court (ibid.), we conclude a parent\u2019s contract with an attorney should likewise be disregarded to the extent it would diminish the fund the court has deemed necessary for the child\u2019s welfare.\nWe have found only a few states which have permitted charging liens to attach to child support awards. However, the courts that have adopted this minority view have done so without addressing the public policy concerns which convince us to refuse enforcement of the lien to preserve the integrity of court-ordered child support from diminution. Accordingly, those decisions lack persuasive force.\nAttorneys argue that even if public policy concerns preclude enforcement of a charging lien as to child support obligations paid in a timely fashion, those policy concerns evaporate when the charging lien is against a fund comprising arrearages for past due child support. Attorneys reason that when monthly support payments are not made the custodial parent must advance sums to support the child and a later judgment for arrearages is no longer for \u201csupport\u201d but instead is to reimburse the custodial parent for the advances. The Fuqua court rejected the same argument, reasoning: \u201c[Attorney] has asserted that his liens are valid at least to the extent that they involve back support\u2014with this contention we cannot agree. We see no reason to allow assertion of a lien against support monies which are, after long delay, made available to children who have been deprived of the benefit of adequate support on a regular basis. The fact that such children may have managed to get along, though deprived of adequate support for some time, certainly does not compel the conclusion that those support monies are in any way less important to the welfare of the children involved than they were at the time awarded. Indeed, it is quite likely that the back support would be needed to satisfy indebtedness incurred by the custodian on behalf of the family during the period in which the family was without adequate support.\u201d (Fuqua v. Fuqua, supra, 558 P.2d at pp. 805-806.)\nWe agree with Fuqua's reasoning. The failure of a noncustodial spouse promptly to pay child support impoverishes the child by forcing the custodial spouse to defer some expenses, to borrow to pay those expenses which cannot be deferred, or to deplete savings earmarked for future security. Arrearages, when finally collected, do not somehow lose their character as being necessary to support the child\u2019s welfare. On the contrary, access to these arrearages may be as critical to the child\u2019s welfare as are access to current payments, because arrearages may be the only source available for the family to replenish their depleted resources.\nWe conclude that public policy precludes an attorney\u2019s charging lien from being enforced against court-ordered child support payments. Accordingly, the trial court correctly denied Attorneys\u2019 motion.\nDisposition\nThe petition is denied. The parties shall bear their own costs on appeal.\nKremer, P. J., and Nares, J., concurred.\nA11 further statutory references are to the Welfare and Institutions Code unless otherwise specified.\nThe provision provides: \u201cIt is expressly agreed that [Attorneys] shall have a lien upon any money, whether support or otherwise, or property awarded or payable to you in this proceeding for any sums due under this [retainer agreement]. . . .\u201d\nThe parties do not dispute that in mid-1995 petitioner applied for and received AFDC payments and as part of her application was required to and did assign to County all her rights to collect spousal and child support payments owed by husband during that period.\nThe California cases cited by Attorneys are inapposite. In Cappa v. F & K Rock & Sand, Inc., supra, 203 Cal.App.3d 172 and in Wujcik v. Wujcik (1994) 21 Cal.App.4th 1790 [27 Cal.Rptr.2d 102], the courts held an attorney with a contractual charging lien who obtains a personal injury recovery for his client is entitled to priority over the subsequent attachment lien of a judgment creditor even though the underlying claim of the judgment creditor was for unpaid child support. (Cappa, supra, at p. 175; Wujcik, supra, at pp. 1793-1794.) In each case, however, the \u201cfund\u201d to which the attorney\u2019s lien attached was a standard money judgment rather than a fund representing court-ordered child support payments.\nThe courts in two states which have adopted the majority rule have done so using a rationale different from the Fuqua court\u2019s rationale. In Sue Davidson, P.C. v. Naranjo (Wyo. 1995) 904 P.2d 354, 356-358 and in Law Office of Tony Center v. Baker (1988) 185 Ga.App. 809 [366 S.E.2d 167, 169], the courts held an attorney\u2019s charging lien does not attach to child support payments because those payments are received and held by the custodial parent as a \u201ctrustee\u201d for the child, and as a trustee the parent lacks sufficient ownership in the child support payments to grant a lien against the payments.\nThe rationale of three of the states adopting the minority view was based principally on a rejection of the \u201ctrustee\u201d theory (see fn. 5, ante), reasoning either that the mother was not a \u201ctrustee\u201d and therefore could grant liens on the fund (see Costigan v. Stewart (1907) 76 Kan. 353 [91 P. 83]) or that the mother had a sufficient separate beneficial interest in the recovery to permit her to grant a lien against the payments (see State v. O'Brien (1921) 89 W.Va. 634 [109 S.E. 830, 832]; Taylor v. Stull (1907) 79 Neb. 295 [112 N.W. 577, 578]). Because we rest our holding on public policy grounds rather than on the \u201ctrustee\u201d theory, these three cases are not relevant to our analysis. (Accord, Fuqua v. Fuqua, supra, 558 P.2d at p. 805 [trust cases have no relevance because lien invalid on public policy grounds].) In the only other decision adopting the minority view, the court in Hampton v. Hampton (1935) 85 Utah 338 [39 P.2d 703] simply held a Utah statute authorizing attorney\u2019s liens did not provide any exceptions for the types of recoveries against which a lien could attach. (Id. at p. 706.) The Hampton case has no application here because California has no similar statute.\nWe recognize that the rule we adopt may make it more difficult for a custodial spouse to retain legal counsel to collect child support arrearages when a third party lien is asserted against those arrearages. However, we are of the opinion that preservation of the child support for the benefit of the child outweighs the lien right interests of attorneys even if some attorneys may as a result be reluctant to extend their services in child support collection matters.",
+        "type": "majority",
+        "author": "McDONALD, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Purviance & Purviance, Farris C. Purviance III and Lorraine M. Purviance for Petitioner.",
+      "No appearance for Respondent.",
+      "Paul J. Pfingst, District Attorney, Thomas F. McArdle and Stephen E. Carr, Deputy District Attorneys, for Real Party in Interest."
+    ],
+    "corrections": "",
+    "head_matter": "[No. D026011.\nFourth Dist., Div. One.\nNov. 18, 1996.]\nSTACIE HOOVER-REYNOLDS, Petitioner, v. THE SUPERIOR COURT OF SAN DIEGO COUNTY, Respondent; COUNTY OF SAN DIEGO, Real Party in Interest.\nCounsel\nPurviance & Purviance, Farris C. Purviance III and Lorraine M. Purviance for Petitioner.\nNo appearance for Respondent.\nPaul J. Pfingst, District Attorney, Thomas F. McArdle and Stephen E. Carr, Deputy District Attorneys, for Real Party in Interest."
+  },
+  "file_name": "1273-01",
+  "first_page_order": 801,
+  "last_page_order": 809
+}

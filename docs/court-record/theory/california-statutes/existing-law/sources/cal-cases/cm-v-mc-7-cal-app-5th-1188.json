@@ -1,0 +1,700 @@
+{
+  "id": 12452459,
+  "name": "C.M., Plaintiff and Respondent, v. M.C., Defendant and Appellant",
+  "name_abbreviation": "C.M. v. M.C.",
+  "decision_date": "2017-01-26",
+  "docket_number": "No. B270525",
+  "first_page": "1188",
+  "last_page": "1213",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "7 Cal. App. 5th 1188"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "345 P.2d 1",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "52 Cal.2d 786",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4383903
+      ],
+      "pin_cites": [
+        {
+          "page": "794"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/52/0786-01"
+      ]
+    },
+    {
+      "cite": "161 P.3d 1095",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "62 Cal.Rptr.3d 527",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "41 Cal.4th 747",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        3819445
+      ],
+      "pin_cites": [
+        {
+          "page": "111, fn. 53"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/41/0747-01"
+      ]
+    },
+    {
+      "cite": "431 U.S. 816",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        2109
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "841, fn. 44"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/431/0816-01"
+      ]
+    },
+    {
+      "cite": "897 P.2d 481",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Cal.Rptr.2d 543",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 Cal.4th 764",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1992340
+      ],
+      "pin_cites": [
+        {
+          "page": "793"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/10/0764-01"
+      ]
+    },
+    {
+      "cite": "284 Cal.Rptr. 18",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "232 Cal.App.3d 1239",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6036303
+      ],
+      "pin_cites": [
+        {
+          "page": "1269"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/232/1239-01"
+      ]
+    },
+    {
+      "cite": "117 P.3d 690",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.Rptr.3d 81",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 Cal.4th 156",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        3772248
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/37/0156-01"
+      ]
+    },
+    {
+      "cite": "8 Cal.Rptr.2d 245",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 2005,
+      "opinion_index": 0
+    },
+    {
+      "cite": "6 Cal.App.4th 711",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2315353
+      ],
+      "year": 2005,
+      "pin_cites": [
+        {
+          "page": "716"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/6/0711-01"
+      ]
+    },
+    {
+      "cite": "170 P.2d 928",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1992,
+      "opinion_index": 0
+    },
+    {
+      "cite": "28 Cal.2d 509",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2209252
+      ],
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "515"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/28/0509-01"
+      ]
+    },
+    {
+      "cite": "431 P.2d 625",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "62 Cal.Rptr. 1",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "67 Cal.2d 343",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2328487
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/67/0343-01"
+      ]
+    },
+    {
+      "cite": "190 F.Supp.3d 921",
+      "category": "reporters:federal",
+      "reporter": "F. Supp. 3d",
+      "case_ids": [
+        12136218
+      ],
+      "pin_cites": [
+        {
+          "page": "930-931"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp-3d/190/0921-01"
+      ]
+    },
+    {
+      "cite": "72 Cal.Rptr.2d 280",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "851 P.2d 776",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "19 Cal.Rptr.2d 494",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "5 Cal.4th 84",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1998581
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/5/0084-01"
+      ]
+    },
+    {
+      "cite": "261 F.Supp.2d 1268",
+      "category": "reporters:federal",
+      "reporter": "F. Supp. 2d",
+      "case_ids": [
+        9115873
+      ],
+      "pin_cites": [
+        {
+          "page": "1298, fn. 29"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp-2d/261/1268-01"
+      ]
+    },
+    {
+      "cite": "176 Cal.Rptr.3d 468",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "228 Cal.App.4th 1322",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        4331791
+      ],
+      "pin_cites": [
+        {
+          "page": "1342"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/228/1322-01"
+      ]
+    },
+    {
+      "cite": "101 Cal.Rptr.2d 364",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "84 Cal.App.4th 1146",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1166845
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/84/1146-01"
+      ]
+    },
+    {
+      "cite": "25 U.S.C. \u00a7 1901",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "et seq."
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "112 Cal.Rptr.2d 692",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "92 Cal.App.4th 1274",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        418354
+      ],
+      "pin_cites": [
+        {
+          "page": "1314, fn. 24"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/92/1274-01"
+      ]
+    },
+    {
+      "cite": "71 P.3d 787",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "1 Cal.Rptr.3d 432",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 Cal.4th 45",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        17720
+      ],
+      "pin_cites": [
+        {
+          "page": "60"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/31/0045-01"
+      ]
+    },
+    {
+      "cite": "219 Cal.Rptr. 783",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 2003,
+      "opinion_index": 0
+    },
+    {
+      "cite": "174 Cal.App.3d 1",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2180078
+      ],
+      "pin_cites": [
+        {
+          "page": "6"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/174/0001-01"
+      ]
+    },
+    {
+      "cite": "230 P.2d 115",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "103 Cal.App.2d 690",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2289503
+      ],
+      "pin_cites": [
+        {
+          "page": "694-695"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/103/0690-01"
+      ]
+    },
+    {
+      "cite": "124 Cal.Rptr.2d 688",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "101 Cal.App.4th 942",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        981924
+      ],
+      "pin_cites": [
+        {
+          "page": "948"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/101/0942-01"
+      ]
+    },
+    {
+      "cite": "135 Cal.Rptr.2d 785",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "109 Cal.App.4th 1109",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        597870
+      ],
+      "pin_cites": [
+        {
+          "page": "1115"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/109/1109-01"
+      ]
+    },
+    {
+      "cite": "61 Cal.App.4th 1410",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1240435
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/61/1410-01"
+      ]
+    },
+    {
+      "cite": "112 Cal.Rptr.2d 760",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "93 Cal.App.4th 1",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        974633
+      ],
+      "pin_cites": [
+        {
+          "page": "12-13"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/93/0001-01"
+      ]
+    },
+    {
+      "cite": "35 Cal.Rptr.2d 291",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 Cal.App.4th 511",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "540"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "30 Cal.Rptr.2d 893",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "25 Cal.App.4th 1218",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1944083
+      ],
+      "pin_cites": [
+        {
+          "page": "1235"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/25/1218-01"
+      ]
+    },
+    {
+      "cite": "57 Cal.Rptr.3d 259",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "149 Cal.App.4th 704",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6047722
+      ],
+      "pin_cites": [
+        {
+          "page": "111"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/149/0704-01"
+      ]
+    },
+    {
+      "cite": "143 Cal.Rptr.3d 918",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "207 Cal.App.4th 1088",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6054506
+      ],
+      "pin_cites": [
+        {
+          "page": "1097"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/207/1088-01"
+      ]
+    },
+    {
+      "cite": "125 Cal.Rptr.2d 836",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 2012,
+      "opinion_index": 0
+    },
+    {
+      "cite": "102 Cal.App.4th 813",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1151104
+      ],
+      "year": 2012,
+      "pin_cites": [
+        {
+          "page": "816"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/102/0813-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1731,
+    "char_count": 61673,
+    "ocr_confidence": 0.93,
+    "pagerank": {
+      "raw": 5.665104080912695e-08,
+      "percentile": 0.35303930846933546
+    },
+    "sha256": "42bd1ff7e2ced2d8c2a42b0e3e2fd98bfd40e9b70cc0813e5c376e2a522e7f60",
+    "simhash": "1:c6bde1052094cd32",
+    "word_count": 9760
+  },
+  "last_updated": "2024-02-27T19:58:39.499846+00:00",
+  "provenance": {
+    "date_added": "2019-05-21",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Chaney, Acting P. J., and Johnson, J., concurred."
+    ],
+    "parties": [
+      "C.M., Plaintiff and Respondent, v. M.C., Defendant and Appellant."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nLUI, J.\nDefendant and appellant M.C. (M.C.) appeals from a judgment declaring plaintiff and respondent C.M. (Father) to be the sole legal parent of triplet children (the Children) and finding that M.C. has no parental rights. M.C. was the gestational carrier for the Children, who were conceived in vitro using Father\u2019s sperm and ova from an anonymous donor. Father and M.C. entered into the surrogacy arrangement pursuant to a written \u201cIn Vitro Fertilization Surrogacy Agreement\u201d in 2015 (the Agreement). Each party was represented by separate counsel in negotiating the Agreement.\nDespite the Agreement, during the pregnancy M.C. developed reservations about the arrangement. She sought rights as the Children\u2019s mother and custody of at least one of the Children. When Father filed a petition pursuant to Family Code section 7962 to be declared the sole parent of the Children, M.C. opposed the petition. Following a hearing on the petition on February 9, 2016, the trial court entered judgment in favor of Father.\nOn appeal, M.C. raises various substantive and procedural challenges to the judgment. The challenges amount to an all-out attack on the constitutionality and enforceability of surrogacy agreements in California.\nWe conclude that M.C.\u2019s arguments are foreclosed by specific legislative provisions and by a prior decision by our Supreme Court. In view of the well-established law in this area, our role on appeal is limited to reviewing whether the legislative requirements for establishing an enforceable surrogacy agreement were met in this case. We find no error in the trial court\u2019s ruling on that issue, and we therefore affirm.\nBACKGROUND\n1. The Agreement\nM.C. executed the 75-page Agreement on May 31, 2015; Father executed the agreement on June 3, 2015. The Agreement identified Father as the \u201cIntended Parent\u201d and M.C. as \u201cSurrogate.\u201d\nM.C. was 47 years old at the time she entered into the Agreement. She represented in the Agreement that she has four children of \u201cchildcare age,\u201d and that she \u201chas previously been a surrogate mother and is familiar with the undertaking.\u201d She stated that she did \u201cnot desire to have a parental relationship\u201d with any children born pursuant to the surrogacy arrangement and that she \u201cbelieves any Child conceived and born pursuant to this Agreement is/are morally, ethically, contractually and legally that of Intended Parent.\u201d The Agreement stated that the underlying intent of all parties to the Agreement was that \u201cany Child conceived and/or born pursuant to the conduct contemplated under this Agreement shall be treated, in all respects, as the sole and exclusive natural, biological and/or legal Child of Intended Parent. It is also the intent of all Parties to this Agreement that Surrogate and her Partner shall not be treated as a natural, biological and/or legal parent of any Child conceived and/or born pursuant to the conduct contemplated under this Agreement.\u201d\nThe Agreement stated that the parties were \u201cinformed and advised of the California Supreme Court decision in Johnson v. Calvert, and the Court of Appeal decision in In re Marriage of Buzzanca, and agree that these decisions apply to and govern this Agreement and the conduct contemplated thereby.[] Specifically, each Party agrees that the intent to bear and raise the Child conceived and born pursuant to this Agreement shall be determinative of Parentage, to wit: that Intended Parent shall be treated as the legal, natural, and biological parent of any Child(ren) conceived and born pursuant to this Agreement.\u201d The parties further acknowledged that sections 7960 and 7962 \u201capply to this Agreement,\u201d and represented that \u201cin entering into this Agreement they have taken steps to execute this Agreement in compliance with sections 7960 (as amended) and 7962.\u201d\nThe Agreement contained a disclosure that the \u201cova/eggs were provided by an anonymous donor,\u201d and that the embryos \u201cwill be created through the use of sperm provided by Intended Parent with ova/eggs anonymously donated to Intended Parent for his exclusive use.\u201d The parties agreed that \u201cthe donated ova/eggs shall be deemed as being the property of Intended Parent and as having come from Intended Parent.\u201d\nIn addition to describing the compensation that M.C. was to receive for her \u201cdiscomfort, pain, suffering and for pre-birth child support,\u201d the Agreement addressed medical costs. It provided that medical expenses would be paid through a combination of \u201cSurrogate\u2019s insurance and Intended Parent\u2019s direct payment for such uncovered costs.\u201d\nM.C. promised in the Agreement that she would \u201cfreely and readily assist Intended Parent in legalizing his parent-child relationship with the Child.\u201d The parties stated their understanding that, \u201cbased upon the current law in the State of California, an action to terminate the Parental rights of Surrogate is not necessary and Intended Parent is entitled to a judicial determination of his Parentage, notwithstanding any objection to the contrary by Surrogate.\u201d\nM.C. was represented by separate counsel, Lesa Slaughter, in negotiating the Agreement. Father agreed to pay the costs of M.C.\u2019s counsel up to an amount of $1,000 for legal advice with respect to the Agreement and up to $500 for review and advice with respect to the legal documents \u201cnecessary to establish the Intended Parent\u2019s parentage.\u201d The Agreement contained a disclosure and waiver of the potential conflict of interest from Father\u2019s payment of M.C.\u2019s legal counsel fees.\nM.C. initialed each page of the Agreement, and her signature was notarized. Attorney Slaughter transmitted the executed and notarized Agreement to Father\u2019s counsel with a transmittal letter dated May 31, 2015. The letter stated that Slaughter had \u201cindependently represented [M.C.] and my consultation and review with her is now complete.\u201d She reported that her consultations with M.C. and M.C.\u2019s signature to the Agreement \u201cprove to me that my client has a clear and informed understanding of the nature of the Gestational Surrogacy Contract and agrees to be fully bound by its terms.\u201d Slaughter provided her \u201cfull legal clearance to proceed with medication in this matter.\u201d\n2. Proceedings to Determine Parentage\nAn embryo transfer took place on August 17, 2015. A subsequent pregnancy test confirmed a pregnancy, and an ultrasound on September 8, 2015, revealed that M.C. was carrying triplets.\nOn January 16, 2016, before the Children were born, Father filed a \u201cVerified Petition to Declare Existence of Parent-Child Relationship Between the Children to be Born and Petitioner, and Non-existence of Parent-Child Relationship Between the Children to be Born and Respondent/Surrogate\u201d (Petition). The Petition was supported by declarations from Father, Father\u2019s counsel, and a doctor who was responsible for the embryo creation and transfer procedure. Father also lodged a copy of the Agreement and filed a memorandum of points and authorities in support of the Petition (Memorandum).\nFather\u2019s submission did not include a declaration from M.C. or her counsel. The Memorandum stated that \u201c[i]n conjunction with the Petition it was anticipated Respondent, [M.C.], would comply with the [In Vitro Fertilization Surrogacy] Agreement and provide her Declaration in support of the Petition and a Stipulation admitting that she was not the parent of the Children at issue and did not wish to have a parental relationship with the Children. At this time that may not be.\u201d\nA hearing on the Petition was noticed for February 9, 2016. On February 1, 2016, M.C. filed a 65-page verified answer and counterclaim responding to Father\u2019s Petition. The answer and counterclaim sought a range of relief, including that (1) M.C. be declared \u201cthe legal parent and mother\u201d of the Children; (2) Father be declared \u201cnot the sole parent\u201d of the Children and \u201cnot entitled to the benefits\u201d of section 7962; (3) M.C. be awarded sole custody of one of the Children, and a custody trial be scheduled to determine \u201cwhat custody arrangement will be in the best interests\u201d of the other two Children; (4) a declaration that section 7962 violates the due process and equal protection rights of the Children and of M.C.; (5) a declaration that the Agreement cannot form the basis for terminating the parental rights of M.C.; and (6) an order that Father submit to DNA testing to determine whether he is the genetic father of the Children.\nThe counterclaim described a series of e-mail communications from Father in which he allegedly sought to abort at least one of the fetuses, first for financial reasons and then out of an allegedly pretextual concern for the health of the Children. M.C. refused to abort any of the fetuses, stating that she is \u201cpro-life.\u201d She offered to raise one of the Children.\nThe counterclaim also alleged that Father was single, 50 years old, deaf, employed as a postal worker in Georgia, and responsible for caring for his elderly parents, with whom he lives. M.C. alleged that Father is \u201cnot capable of raising three children by his own admission, and may not be capable of raising even one or two children.\u201d M.C. claimed that she learned for the first time while pregnant that the organization that facilitated the surrogacy arrangement had never done a \u201chome study\u201d to determine whether Father \u201cis capable of raising any children.\u201d\nAfter filing the counterclaim, M.C. moved ex parte on February 4, 2016, to continue the date for the hearing on the Petition, requesting a schedule for discovery concerning Father\u2019s willingness and ability to raise the Children. The ex parte application recited many of the same factual allegations concerning M.C.\u2019s communications with Father that were included in M.C.\u2019s counterclaim.\nThe trial court heard the ex parte application on February 8, 2016. The court denied the application, finding that M.C. had been aware of the Petition for a month and the ex parte proceeding was therefore not justified. The court also summarized the content and the circumstances of the Agreement and the Petition, referred to the decisions in Calvert and Buzzanca and the requirements of section 7962, and observed that Father \u201chas complied with these requirements other than submitting the declaration of [M.C.] and her attorney.\u201d Father\u2019s counsel indicated that he might have to call M.C.\u2019s former counsel, Slaughter, to testify in lieu of a declaration.\nThe hearing on Father\u2019s Petition took place on February 9, 2016. Father\u2019s counsel explained that he had not been able to obtain a declaration from Slaughter because she had previously represented M.C. However, Father had served her with a subpoena and she was present in court. The court permitted her to testify.\nSlaughter testified that she had \u201cprobably represented over a thousand surrogates.\u201d She previously represented M.C. with respect to two surrogacy arrangements, including the Agreement with Father. M.C. initially waived the attorney-client privilege to permit Slaughter to testify about her representation, but then revoked the waiver when Father\u2019s counsel began to question Slaughter concerning the first surrogacy arrangement. Over objections, the court permitted Slaughter to authenticate her May 31, 2015 transmittal letter, and to testify that the contents were \u201ctrue and correct.\u201d Slaughter also testified that it was her standard practice to review surrogacy contracts with her clients thoroughly and to discuss any questions they might have. When asked if she had employed her standard practice with M.C., Slaughter responded that she has \u201cnot varied my practice regarding surrogates or intended parents or egg donors, for that matter, whenever I undertake representation.\u201d\nOn cross-examination, Slaughter testified that she had about 15 telephone conversations with M.C. concerning the surrogacy arrangement with Father, including revisions to the Agreement. She testified that she \u201cwithdrew my representation when ... it became obvious [M.C.] was not following my legal advice.\u201d Over objection, the trial court admitted the May 31, 2015 transmittal letter as an exhibit.\nPrior to ruling on the Petition, the trial court also questioned M.C. under oath. In response to the court\u2019s questions, M.C. confirmed that she had signed the Agreement and initialed each page.\n3. The Trial Court\u2019s Ruling\nThe court found that Father \u201csubstantially complied\u201d with section 7962, \u201cthe holding of the Supreme Court in Johnson v. Calvert, and the holding of\u2019 Buzzanca. Specifically, the court found that M.C. \u201cread and reviewed every page of the gestational agreement\u201d; that she initialed and signed \u201cthe Agreement\u201d; that \u201cher agreement was voluntary\u201d; and that \u201call the other provisions of 7962 have been satisfied.\u201d The court entered a detailed judgment establishing that Father is the sole parent of the Children.\nWith respect to M.C.\u2019s counterclaim, the trial court initially observed that it appeared to be \u201cprocedurally improper,\u201d and that the court did not believe that \u201ccounsel is even entitled to counterclaim.\u201d However, the court declined to strike the counterclaim. The court concluded that the documents M.C. submitted in support of the counterclaim were, \u201cessentially, challenges to the petition.\u201d The court denied the counterclaim on the merits \u201ceven if it were proper.\u201d\nM.C. filed her notice of appeal on February 23, 2016.\nDISCUSSION\nSection 7962 establishes a procedure for a summary determination of parental rights when specific requirements for an enforceable surrogacy agreement are met. The section requires that an \u201cassisted reproduction agreement for gestational carriers\u201d contain (1) the date on which the agreement was executed; (2) the identity of the persons \u201cfrom which the gametes originated,\u201d unless anonymously donated; (3) the identity of the \u201cintended parent or parents\u201d; and (4) disclosure of how the \u201cintended parents\u201d will \u201ccover the medical expenses of the gestational carrier and of the newborn or newborns.\u201d (\u00a7 7962, subd. (a)(1)\u2014(4).) The section also requires that the surrogate and the intended parent be represented by separate counsel with respect to the agreement; that the agreement be executed and notarized; and that the parties begin embryo transfer procedures only after the agreement has been fully executed. (\u00a7 7962, subds. (b)-(d).)\nAn action to \u201cestablish the parent-child relationship between the intended parent or parents\u201d and the child conceived pursuant to an assisted reproduction agreement may be filed before the child\u2019s birth. (\u00a7 7962, subd. (e).) The parties are to \u201cattest, under penalty of perjury, and to the best of their knowledge and belief,\u201d as to their compliance with section 7962 in entering into their agreement. (\u00a7 7962, subd. (e).) A notarized agreement signed by all parties \u201cwith the attached declarations of independent attorneys\u201d lodged with the court in accordance with section 7962 \u201cshall rebut any presumptions\u201d of parenthood contained in various specified code sections. (\u00a7 7962, subd. (f)(1).)\nSection 7962 also provides that, on petition by any party to a properly executed agreement, the court shall issue a judgment or order establishing \u201cthe parent-child relationship of the intended parent or intended parents identified in the surrogacy agreement,\u201d subject to proof of compliance with the section. (\u00a7 7962, subd. (f)(2).) That judgment shall also establish that \u201cthe surrogate, her spouse, or partner is not a parent of, and has no parental rights or duties with respect to, the child or children.\u201d (Ibid.) The judgment \u2018\u201cshall terminate any parental rights of the surrogate and her spouse or partner without further hearing or evidence, unless the court or a party to the assisted reproduction agreement for gestational carriers has a good faith, reasonable belief that the assisted reproduction agreement for gestational carriers or attorney declarations were not executed in accordance with this section.\u201d (Ibid.)\nIn light of these well-defined criteria and procedures and despite the range of M.C.\u2019s arguments, there are ultimately only two questions that determine the outcome of this appeal. First, did Father comply with the requirements for establishing a parent-child relationship and for terminating M.C.\u2019s claimed parental rights under section 7962? Second, was the trial court\u2019s application of section 7962 here consistent with the constitutional rights of M.C. and the Children? We conclude that the answer to both questions is yes.\n1. Standard of Review\nNeither party addresses the appropriate standard of review to apply to M.C.\u2019s challenges to the judgment. We employ well-accepted principles in reviewing M.C.\u2019s various arguments. Most of M.C.\u2019s arguments focus on the interpretation and constitutionality of statutes, which we review under a de novo standard. (See Herbst v. Swan (2002) 102 Cal.App.4th 813, 816 [125 Cal.Rptr.2d 836] [constitutionality of statute]; In re D.S. (2012) 207 Cal.App.4th 1088, 1097 [143 Cal.Rptr.3d 918] [statutory interpretation].) To the extent that M.C.\u2019s arguments involve a challenge to the trial court\u2019s findings of fact relevant to M.C.\u2019s claimed parental rights, we apply the substantial evidence standard. (Adoption of Arthur M. (2007) 149 Cal.App.4th 704, 111 [57 Cal.Rptr.3d 259] [applying substantial evidence standard to factual findings concerning biological father\u2019s right to object to adoption].)\n2. M.C. Is Not Estopped from Challenging the Legal Effect or Validity of the Agreement\nBefore reaching the merits of M.C.\u2019s arguments, we consider Father\u2019s claim that M.C. is estopped from making those arguments by the terms of the Agreement. Father argues that M.C. is precluded from claiming that she has any parental rights concerning the Children because she promised in the Agreement that she would not assert any such rights. In support, Father cites cases holding that parties can be estopped from seeking an unfair benefit by manipulating or taking inconsistent positions in judicial proceedings.\nThe principle involved in those cases does not apply here. Those cases focus on the need to protect the integrity of judicial proceedings. The conduct that Father argues should result in estoppel here was not a position taken in a judicial proceeding but rather commitments made in a written Agreement before the Children had been conceived and before any judicial action had been initiated. What Father seeks is not estoppel, but rather enforcement of the Agreement. Father asks us to find the promises that M.C. made in the Agreement enforceable on their own terms, before even considering whether such summary enforcement is appropriate here under the governing statute and the constitutional arguments that M.C. has made.\nWe decline that approach. M.C.\u2019s arguments challenge the proper interpretation and validity of the Agreement. Whatever the merits of those arguments, the doctrine of estoppel does not provide a ground to ignore them. We will not require enforcement of the Agreement without first considering whether it is enforceable. (Cf. In re Marriage of Moschetta (1994) 25 Cal.App.4th 1218, 1235 [30 Cal.Rptr.2d 893] [there is \u201cno doubt that enforcement of a surrogacy contract prior to a child\u2019s birth presents a host of thorny legal problems\u201d]; Buzzanca, supra, 61 Cal.App.4th at p. 1422 [\u201cThere is a difference between a court\u2019s enforcing a surrogacy agreement and making a legal determination based on the intent expressed in a surrogacy agreement\u201d].) We therefore reach the merits of M.C.\u2019s appeal.\n3. The Trial Court Correctly Ruled That the Agreement Substantially Complied with the Requirements of Section 7962\nThe Agreement contained all the information required by section 7962. It included (1) the dates it was executed; (2) the source of the gametes to be used for the embryos (Father and an anonymous egg donor); (3) the identity of the intended parent (Father); and (4) disclosure of how medical expenses would be covered. (\u00a7 7962, subd. (a).) Father and M.C. were represented by separate counsel in negotiating the Agreement. (\u00a7 7962, subd. (b).) The parties\u2019 signatures were notarized. (\u00a7 7962, subd. (c).) And M.C. did not undergo an embryo transfer procedure or begin medication to prepare for such a procedure until after the Agreement had been executed. (\u00a7 7962, subd. (d).)\nFather also substantially complied with the procedural requirements under section 7962 for summary determination of parentage pursuant to the Agreement. Father lodged a copy of the Agreement. (\u00a7 7962, subd. (e).) Because M.C. opposed the petition to declare Father the sole parent, she did not provide a declaration attesting under penalty of perjury that the parties complied with section 7962 in entering into the Agreement. (Ibid.) However, she signed the Agreement itself under penalty of perjury, affirming that the contents of the Agreement were \u201ctrue and correct except as to those matters which are based on information and belief, and as to those matters, we believe them to be true.\u201d The Agreement states that sections 7960 and 7962 \u201capply to this Agreement,\u201d and that the parties \u201care also informed and hereby represent that they have taken active steps to execute this Agreement in compliance with Sections 7960 (as amended) and 7962.\u201d M.C. also confirmed under oath at the hearing on the Petition that she had signed the Agreement and initialed each page.\nFather also did not provide a declaration from M.C.\u2019s lawyer for the Agreement, Slaughter, as required under section 7962, subdivision (f)(1) to rebut various statutory presumptions concerning parenthood. However, Father explained to the trial court that Slaughter was not in a position to provide such a declaration supporting the Petition in light of her prior representation of M.C., and he subpoenaed Slaughter to testify at the hearing on the Petition. At the hearing, Father elicited testimony from Slaughter showing that she had provided M.C. with independent representation with respect to the Agreement; that M.C. had a \u201cclear and informed understanding of the nature of the [Agreement];\u201d and that she had entered into the Agreement \u201cfreely and voluntarily\u201d and had agreed to be \u201cfully bound by its terms.\u201d\nUnder these facts, Father substantially complied with each requirement in section 7962 to obtain the orders concerning parenthood authorized by that section. The Agreement itself contained M.C.\u2019s affirmation under oath that she intended to comply with section 7962 in entering into the Agreement. And Slaughter\u2019s testimony under oath was the functional equivalent of a declaration. Indeed, it was arguably a better procedural vehicle for testimony about M.C.\u2019s capacity and intent, as it provided an opportunity for cross-examination.\nIn the analogous area of consent to adoption, courts have concluded that substantial compliance with regulatory requirements is sufficient to provide enforceable consent, so long as the purpose of the requirements is met. (See Tyler v. Children\u2019s Home Society (1994) 29 Cal.App.4th 511, 540 [35 Cal.Rptr.2d 291] [partial noncompliance with details of regulations for providing consent to adoption did not vitiate consent where the \u201cpurpose of assuring voluntary and knowing decisionmaking by the parents\u201d was fulfilled]; Adoption of Baby Boy D. (2001) 93 Cal.App.4th 1, 12-13 [112 Cal.Rptr.2d 760] [evidence showed that birth mother \u201csubstantially complied with every reasonable objective of the statute and regulations\u201d despite inadvertent failure to check one of the boxes on a consent form].) Similarly, the evident purpose of the detailed requirements in section 7962 is to ensure that the parties to an assisted reproduction agreement enter into the agreement knowingly and voluntarily. Where, as here, there is substantial compliance with section 7962\u2019s requirements showing that the parties\u2019 Agreement was knowing and voluntary, the purpose of the statute is met.\nDespite the evidence that the Agreement complied with the requirements of section 7962, M.C. argues that it could not provide the basis to establish Father\u2019s parenthood under that section for several reasons. First, M.C. claims that, even if all the requirements of section 7962 are met, that is not sufficient to rebut the presumption of parenthood that is established by giving birth. Section 7610, subdivision (a) provides that \u201c[b]etween a child and the natural parent,\u201d a parent and child relationship \u201cmay be established by proof of having given birth to the child.\u201d M.C. correctly points out that this subdivision is not included in the fist of presumptions that are rebutted by lodging a notarized assisted reproduction agreement \u201cwith the attached declarations of independent attorneys\u201d under section 7962, subdivision (1)(1).\nNeither the text nor the legislative history of section 7962 provides any indication of why the evidence of parenthood recognized under section 7610, subdivision (a) was omitted from the list of rebutted presumptions under section 7962, subdivision (f)(1). Indeed, its omission seems inconsistent with the purpose of the provision. A claim that a gestational carrier is the \u201cbirth mother\u201d is the argument one would most likely expect a surrogate to make to establish a parent and child relationship. In summarizing the bill that became section 7962, the Assembly Committee on the Judiciary explained that \u201cif a woman undergoes in vitro fertilization, under a physician\u2019s supervision, using eggs donated on behalf of intended parent or parents and the woman agrees to that in a writing signed by the woman and the intended parents prior to creation of the embryo, then the woman is not treated as the natural parent of the child and the intended parents are presumed to be the child\u2019s natural parents.\u201d (Assem. Com. on Judiciary, Analysis of Assem. Bill No. 1217 (2011-2012 Reg. Sess.) as amended April 26, 2011, pp. 1-2 (Assembly Analysis).) Similarly, an analysis by the Senate Judiciary Committee explained that the bill would provide that \u201cany agreement that is executed in accordance with the provisions of the bill is presumptively valid and shall rebut any presumptions that the surrogate, and her spouse or partner, are the parents of the child.\u201d (Sen. Com. on Judiciary, Analysis of Assem. Bill No. 1217 (2011-2012 Reg. Sess.) as amended June 11, 2012, p. 4 (Senate Analysis).)\nWe need not attempt to resolve this apparent discrepancy. Whether or not section 7962, subdivision (f)(1) rebuts a presumption of parenthood based upon giving birth, the subsequent subpart of subdivision (1) makes clear that a surrogate has no parental rights when an assisted reproduction agreement complies with the requirements of the section.\nSection 7962, subdivision (f)(2) states that, in ruling on a petition, \u201c[s]ub-ject to proof of compliance with this section, the judgment or order shall establish the parent-child relationship of the intended parent or intended parents identified in the surrogacy agreement and shall establish that the surrogate, her spouse, or partner is not a parent of, and has no parental rights or duties with respect to, the child or children.\u201d This directive is quite clear. Compliance with the requirements of an assisted reproduction agreement and submitting the proof identified in section 7962 is all that is necessary to establish a parent-child relationship for the intended parent or parents and to extinguish any claim of parenthood by the surrogate.\nM.C. argues that this subdivision does not support the trial court\u2019s order here because Father\u2019s alleged conduct in requesting an abortion of one fetus and allegedly threatening to surrender one of the Children through adoption showed that he did not \u201cintend\u201d to be a parent. Whatever its merits, the argument is foreclosed by the language of the subdivision, which provides that the \u201cintended parent or intended parents identified in the surrogacy agreement' are to be declared the sole parents of children born to a surrogate. (\u00a7 7962, subd. (f)(2), italics added.) There is no doubt here that Father was the intended parent identified in the Agreement.\nThe conclusion that Father is the intended parent for purposes of section 7962 is also supported by the definition of \u201c \u2018[iIntended parent\u2019 \u201d in section 7960, subdivision (c). That provision identifies an \u201cintended parent\u201d as an individual \u201cwho manifests the intent to be legally bound as the parent of a child resulting from assisted reproduction.\u201d The Agreement clearly assigns that responsibility to Father.\nApart from these explicit statutory provisions, M.C.\u2019s argument is inconsistent with the apparent purpose of section 7962 to provide a certain and reliable procedure to determine the parent-child relationship before the parties enter into a surrogacy agreement. (See Senate Analysis, supra, at p. 7 [as a result of the bill enacting \u00a7 7962, \u201cintended parents, surrogates, and courts would arguably have a clear procedure to follow in creating and enforcing surrogacy agreements and determining parental rights\u201d].) Permitting a surrogate to change her mind about whether the intended parent would be a suitable parent\u2014or requiring a court to rule on whether the intended parent\u2019s conduct subsequent to executing an assisted reproduction agreement is appropriate for a prospective parent\u2014would undermine the predictability of surrogacy arrangements. We agree with the observation of the federal court in Harding, that, were M.C.\u2019s position to be accepted, we are \u201cat a loss to imagine an intended parent in this state who would contract with a gestational surrogate, knowing that the woman could, at her whim, \u2018decide\u2019 that the intended parent or parents are not up to snuff and challenge their parenting abilities in court.\u201d (Harding, supra, 190 F.Supp.3d at p. 932, fn. 9 [2016 U.S.Dist. Lexis 73466 at p. *23, fn. 9].)\n4. M.C.\u2019s Constitutional Challenges Fail\nM.C. makes various constitutional arguments challenging the procedure for establishing a parent-child relationship under section 7962 and the legitimacy of surrogacy arrangements generally. It is important to note at the outset that our Supreme Court has already rejected constitutional challenges to surrogacy agreements and ruled that such agreements are consistent with the public policy of California. (See Calvert, supra, 5 Cal.4th at pp. 95, 98-100.) Indeed, the Legislature\u2019s stated intent in enacting section 7962 was to codify the decisions in Calvert and Buzzanca, supra, 61 Cal.App.4th 1410. (See Assembly Analysis, supra, at p. 2 [\u201cCase law in California makes clear that the intended parents are the natural parents and this bill clarifies and codifies that case law\u201d]; Senate Analysis, supra, at p. 4 [\u201cCalifornia case law establishes that even without a genetic link, the parties who intended to bring a child into the world are the child\u2019s legal parents [citing Calvert and Buzzanca]. This bill, with respect to surrogacy agreements, seeks to codify and clarify that case law by requiring parties to enter into surrogacy agreements, as specified, prior to the commencement of any medical treatment related to the surrogacy arrangement\u201d].)\nIn Calvert, the court considered competing claims of parental rights by a surrogate and a husband and wife who contracted with the surrogate to give birth to a child for them. The child was conceived with sperm from the husband and an egg from the wife. The parties executed a contract providing that the child would be taken into the couple\u2019s home as \u201c \u2018their child,\u2019 \u201d and that the surrogate would relinquish \u201c \u2018all parental rights.\u2019 \u201d (Calvert, supra, 5 Cal.4th at p. 87.) The relationship between the parties deteriorated before the child was born, leading to competing lawsuits seeking a declaration of parental rights. (Id. at pp. 87-88.)\nThe Calvert court examined the competing parenthood claims under the Uniform Parentage Act (the Act), which was the only statutory framework available at the time for assessing the parties\u2019 parenthood claims. The court concluded that both the surrogate and the wife who donated her egg had plausible claims for parental rights under the Act. In that circumstance, the court gave effect to the parties\u2019 intent for parentage as expressed in their agreement. The court noted that, \u201c[b]ut for their acted-on intention, the child would not exist.\u201d (Calvert, supra, 5 Cal.4th at p. 93.) The court observed that \u201c[n]o reason appears why [the surrogate\u2019s] later change of heart should vitiate the determination that [the wife] is the child\u2019s natural mother.\u201d (Ibid.) The court rejected the public policy and constitutional objections that the surrogate raised to the parties\u2019 contract, concluding that giving effect to the parties\u2019 intent \u201cdoes not offend the state or federal Constitution or public policy.\u201d (Id. at pp. 87, 95-100.)\nM.C. attempts to distinguish Calvert and limit the scope of its holding by noting that the court in that case resolved competing claims of parenthood by two claimed mothers: The gestational carrier and the genetic mother of the child. The court acknowledged that \u2018\u201c[b]oth women . . . adduced evidence of a mother and child relationship as contemplated by the Act,\u201d but concluded that \u2018\u201cfor any child California law recognizes only one natural mother, despite advances in reproductive technology rendering a different outcome biologically possible.\u201d (Calvert, supra, 5 Cal.4th at p. 92.) Here, of course, the dispute is not between two claimed mothers, but between a claimed mother and Father, the intended parent under the Agreement.\nM.C.\u2019s argument misses the broader implication of the holding in Calvert. The court held that it could give effect to the parties\u2019 intentions for the parentage of the child as expressed in their surrogacy contract because the agreement was \u2018\u201cnot, on its face, inconsistent with public policy.\u201d (Calvert, supra, 5 Cal.4th at p. 95.) That holding is ultimately dispositive for all of the constitutional arguments that M.C. raises here. Section 7962 permits the parties to a surrogacy arrangement to enter into a legally binding contract\u2014 subject to specific statutory safeguards\u2014that determines the parentage of children conceived pursuant to the arrangement. There is no constitutional impediment to giving effect to the parties\u2019 intent expressed in such a contract.\na. M.C. has standing to assert constitutional claims on behalf of the Children\nFather argues that M.C. does not have standing to assert the Children\u2019s constitutional rights on appeal because she is not a parent. Like his estoppel theory, this argument is inextricably bound up in the merits of M.C.\u2019s appeal.\nBut for the Agreement, M.C. would have a colorable claim to motherhood based on the fact that she gave birth to the Children. (See \u00a7 7610, subd. (a); Calvert, supra, 5 Cal.4th at pp. 89-90; Robert B. v. Susan B. (2003) 109 Cal.App.4th 1109, 1115 [135 Cal.Rptr.2d 785] [woman who gave birth to a child from an embryo belonging to another couple that was mistakenly implanted by a fertility clinic \u2018\u201cclearly established a mother-child relationship by the undisputed fact that she gave birth\u201d to the child].) Thus, Father\u2019s standing argument depends upon a conclusion that the Agreement is valid and that by executing it M.C. surrendered any claims to motherhood that she might have. One of the challenges that M.C. seeks to assert to the Agreement\u2019s validity is the claimed constitutional rights of the Children to a parent-child relationship with her. Whatever the merits of this claim, concluding that she has no standing to assert it because she is not a parent would assume that her argument fails before it is even considered. We do not believe that Father\u2019s standing argument compels such a circular result.\nFather relies on the rule that only a \u201cparty aggrieved\u201d has standing to appeal under Code of Civil Procedure section 902. That rule does not help him. We \u201cliberally construe the issue of standing and resolve doubts in favor of the right to appeal.\u201d (In re L. Y. L. (2002) 101 Cal.App.4th 942, 948 [124 Cal.Rptr.2d 688] [parent had standing to raise the sibling relationship exception to termination of parental rights].)\nM.C. has standing to assert her own claimed statutory and constitutional rights to a parent-child relationship with the Children. (See \u00a7 7650, subd. (a) [\u201cAny interested person may bring an action to determine the existence or nonexistence of a mother and child relationship\u201d]; Calvert, supra, 5 Cal.4th at pp. 89-90; see also In re Rauch (1951) 103 Cal.App.2d 690, 694-695 [230 P.2d 115] [father had standing to appeal an order declaring his child to be a ward of the court despite a previous order appointing other relatives as guardians and giving them custody of the child].) M.C.\u2019s interest in a relationship with the Children is intertwined with the Children\u2019s alleged interest in a relationship with her. She may therefore assert the Children\u2019s interests along with her own. \u201cWhere the interests of two parties interweave, either party has standing to litigate issues that have a[n] impact upon the related interests. This is a matter of first party standing.\u201d (In re Patricia E. (1985) 174 Cal.App.3d 1, 6 [219 Cal.Rptr. 783] [father had standing to raise the issue of his minor daughter\u2019s right to counsel in a dependency proceeding because \u201cindependent representation of the daughter\u2019s interests impacts upon the father\u2019s interest in the parent-child relationship\u201d], disapproved on other grounds in In re Celine R. (2003) 31 Cal.4th 45, 60 [1 Cal.Rptr.3d 432, 71 P.3d 787].)\nIn other contexts, courts have found that persons who had no claim to be natural or genetic parents had standing to assert the interests of minor children. (See, e.g., In re Santos Y. (2001) 92 Cal.App.4th 1274, 1314, fn. 24 [112 Cal.Rptr.2d 692] [foster parents could raise the constitutional claims of a minor in a custody dispute under the Indian Child Welfare Act of 1978 (ICWA; 25 U.S.C. \u00a7 1901 et seq.) even though they did not themselves possess a fundamental interest in a relationship with the minor under a substantive due process analysis]; Guardianship of Olivia J. (2000) 84 Cal.App.4th 1146, 1152-1153 & fn. 7 [101 Cal.Rptr.2d 364] [appellant could pursue a guardianship proceeding on behalf of a minor who previously lived with her and her partner, despite appellant\u2019s status as a nonparent who was a \u201cformer participant in a lesbian relationship\u201d].) The fact that the Children are not parties to this appeal and therefore cannot assert their own interests provides further reason to consider M.C.\u2019s arguments on their behalf. (Cf. In re Alexandria P. (2014) 228 Cal.App.4th 1322, 1342 [176 Cal.Rptr.3d 468] [de facto parents lacked standing to raise constitutional challenges to the ICWA on minor\u2019s behalf where the minor\u2019s counsel and guardian ad litem \u201csought an outcome consistent with the ICWA\u2019s requirements\u201d].) We therefore proceed to the merits of M.C.\u2019s constitutional claims.\nb. Procedural due process\nM.C. claims that the trial court denied her due process rights and the due process rights of the Children under the United States and California Constitutions by failing to consider her counterclaim and failing to give her a hearing prior to terminating her claimed parental rights. We reject the argument.\nThe record shows that the trial court gave M.C. the hearing that section 7962 contemplates. Section 7962, subdivision (f)(2) provides that, \u201c[u]pon motion by a party to the assisted reproduction agreement for gestational carriers, the matter shall be scheduled for hearing before a judgment or order is issued.\u201d The trial court did conduct a hearing to determine if the requirements of section 7962 had been met. With respect to the one procedural element of the statute that had not yet been met\u2014a declaration from M.C.\u2019s former attorney\u2014the court heard the attorney\u2019s testimony and permitted M.C. to cross-examine.\nSection 7962 specifies that the only showing necessary to obtain an order establishing the parentage of the intended parent(s) and extinguishing claims of parental rights by a surrogate is \u201cproof of compliance with this section.\u201d (\u00a7 7962, subd. (f)(2).) Upon such a showing, the judgment or order \u201cshall terminate any parental rights of the surrogate and her spouse or partner without further hearing or evidence, unless the court or a party to the assisted reproduction agreement for gestational carriers has a good faith, reasonable belief that the assisted reproduction agreement for gestational carriers or attorney declarations were not executed in accordance with this section.\u201d {Ibid., italics added.) Thus, section 7962 does not leave room for litigating challenges to the parental rights of intended parents on any basis beyond the circumstances and content of the surrogacy agreement itself.\nThe trial court therefore properly denied M.C.\u2019s counterclaim under section 7962, subdivision (f)(2) without further proceedings. The counterclaim did not challenge whether the Agreement fulfilled the requirements of section 7962 or allege that the Agreement was \u2018\u201cnot executed in accordance with\u201d section 7962. Rather, it asserted broad claims challenging the legitimacy and constitutionality of surrogacy agreements and contesting Father\u2019s fitness and intention to be a parent. Under section 7962, subdivision (f)(2), no \u2018\u201cfurther hearing or evidence\u201d was required to consider such claims.\nM.C.\u2019s procedural due process claim therefore amounts to a challenge to the constitutionality of section 7962. The crux of the claim is that the statutory scheme improperly permits a surrogate\u2019s parent-child relationship to be denied based only upon the intentions expressed in a surrogacy contract without further consideration of the surrogate\u2019s post-birth wishes, the intended parent\u2019s fitness to be a parent, or the best interests of the children. The substance of M.C.\u2019s procedural due process claim is therefore indistinguishable from her substantive due process and equal protection claims, which are discussed below.\nc. Alleged violation of the Children\u2019s substantive due process rights\nM.C. argues that the termination of her claimed parental rights under section 7962 violates the Children\u2019s liberty interest in (1) their relationship with their mother and (2) freedom from \u2018\u201ccommodification.\u201d We conclude that both of these arguments are foreclosed by the court\u2019s opinion in Calvert.\nM.C.\u2019s argument fails in light of her own agreement surrendering any right to form a parent-child relationship with the Children. Her argument amounts to a claim that she either (1) had no right to make such a promise or (2) was permitted to later change her mind about that promise based upon the best interests of the Children. Both claims are inconsistent with the court\u2019s decision in Calvert.\nThe first claim is a direct challenge to the legitimacy of surrogacy arrangements. If a child\u2019s liberty interest in a relationship with its birth mother trumps the surrogate\u2019s right to enter into a contract agreeing to surrender the child to intended parents, then no surrogacy arrangement is possible. That result would conflict with the fundamental holding in Calvert that surrogacy agreements are not inconsistent with public policy. (Calvert, supra, 5 Cal.4th at pp. 87, 95.) It would also run afoul of the court\u2019s observation that \u2018\u201c[t]he argument that a woman cannot knowingly and intelligently agree to g\u00e9state and deliver a baby for intending parents carries overtones of the reasoning that for centuries prevented women from attaining equal economic rights and professional status under the law.\u201d (Id. at p. 97.)\nThe second claim conflicts with the court\u2019s rejection of the adoption paradigm for surrogacy arrangements. By analogy to the statutes governing adoption, the surrogate in Calvert argued that a prebirth waiver of her parental rights was unenforceable. The court rejected that argument, concluding that \u2018\u201c[gjestational surrogacy differs in crucial respects from adoption and so is not subject to the adoption statutes.\u201d (Calvert, supra, 5 Cal.4th at pp. 95-96.) The court also held that a decision on the parentage of children born to a surrogacy arrangement is separate from determining custody based upon the best interests of the children, which should be left to the dependency laws. (Id. at pp. 93-94, fn. 10.)\nThe opinion in Calvert also precludes M.C.\u2019s argument that surrogacy agreements impermissibly result in the \u201ccommodification\u201d of children by permitting their sale. The court in Calvert expressly rejected the concern that \u201cthe practice of surrogacy may encourage society to view children as commodities, subject to trade at their parents\u2019 will.\u201d (Calvert, supra, 5 Cal.4th at p. 97.) Moreover, the court rejected the argument that payments to the surrogate in that case were in exchange for the surrender of her parental rights, instead concluding that they were \u201cmeant to compensate her for her services in gestating the fetus and undergoing labor.\u201d (Id. at p. 96.) Similarly, here, payments to M.C. under the Agreement were for the stated purpose of \u201ccompensation for her discomfort, pain, suffering and for pre-birth child support\u201d and for living expenses. Moreover, M.C.\u2019s argument that she could not enter into the surrogacy arrangement in exchange for compensation also amounts to a wholesale attack on the legitimacy of surrogacy contracts, which is inconsistent with the holding in Calvert.\nd. Alleged violation of the Children\u2019s equal protection rights\nM.C. argues that denying a parent-child relationship between her and the Children violated the Children\u2019s right to equal protection under the United States Constitution. M.C. claims that permitting the children of surrogates to be \u201cplaced\u201d with intended parents based only upon the intent of the contracting parties without considering the best interests of the children denies such children the consideration given to children in other contexts involving state-sponsored placement, such as adoption and marital dissolution proceedings.\nWhile the court did not consider this argument directly in Calvert, we believe that the court\u2019s opinion in that case forecloses it. As mentioned, the court concluded that the determination of parentage is separate from the question of custody. (See Calvert, supra, 5 Cal.4th at pp. 93-94, fn. 10.) Whether a particular custodial arrangement is harmful to a child is a subject for the state\u2019s dependency laws, not for the law governing surrogacy contracts.\nAs applied to M.C.\u2019s equal protection argument, the court\u2019s conclusion means that a child\u2019s right to suitable placement by the state once born is not at issue. Rather, the issue is the extent of state control over individuals\u2019 decisions to give birth in the first place.\nThe court in Calvert recognized that the decision of the intended parents led to the birth of the child whose parentage was at issue. \u201cBut for their acted-on intention, the child would not exist.\u201d (Calvert, supra, 5 Cal.4th at p. 93.) A conclusion that children born to surrogates must be placed by the state using the same criteria that apply to adoptions or custody disputes would certainly affect\u2014and perhaps eliminate\u2014the willingness of intended parents to have children through surrogacy arrangements. \u2018\u201c[I]t is safe to say that [the surrogate] would not have been given the opportunity to gestate or deliver the child had she, prior to implantation of the zygote, manifested her own intent to be the child\u2019s mother.\u201d (Ibid.)\nThus, for purposes of an equal protection analysis, it is more appropriate to compare children born to surrogates with children born in a traditional manner to other parents than it is to compare children born to surrogates with children placed through adoption or family courts. Of course, the state does not regulate who is permitted to give birth. \u201d \u2018[W]hat a far different experience life would be if the State undertook to issue children to people in the same fashion that it now issues driver\u2019s licenses. What questions, one wonders, would appear on the written test?\u2019 \u201d (Harding, supra, 190 F.Supp.3d at p. 932, fn. 9 [2016 U.S.Dist. Lexis 73466 at pp. *23-*24, fn. 9], quoting J.R. v. Utah (D. Utah 2003) 261 F.Supp.2d 1268, 1298, fn. 29.)\nThus, M.C.\u2019s equal protection argument on behalf of the Children does not provide any ground for reversal.\ne. Alleged violation of M.C. \u2019s constitutional rights\nM.C. argues that the trial court\u2019s order terminating her claimed parental rights violated her substantive due process and equal protection rights in several respects. Her arguments can be grouped into two categories for purposes of discussion. First, she claims that she has a constitutionally protected liberty interest in a relationship with the Children that she could not waive before their birth. She argues that permitting such a prebirth waiver would also violate her equal protection right to be treated similarly to mothers who surrender their children through adoption. Second, she argues that surrogacy arrangements are impermissibly exploitative and dehumanizing. Again, we conclude that these arguments are foreclosed by Calvert.\nM.C. argues that Calvert did not hold that a surrogate can never have a liberty interest in a relationship with the child that she bears. She correctly points out that the court\u2019s analysis in that case was colored by the need to weigh the surrogate\u2019s interests against the interests of the genetic mother, and that such balancing is not necessary here. (See Calvert, supra, 5 Cal.4th at p. 100 [the surrogate \u2018\u201cfails to persuade us that sufficiently strong policy reasons exist to accord her a protected liberty interest in the companionship of the child when such an interest would necessarily detract from or impair the parental bond enjoyed by [the intended parents]\u201d].)\nWe need not determine the scope of the court\u2019s ruling on this issue, because the opinion otherwise makes clear that a surrogate can permissibly contract to surrender whatever parental rights she has. The court held that the surrogacy contract in that case was consistent with public policy. The court rejected the argument that \u201ca woman cannot knowingly and intelligently agree to g\u00e9state and deliver a baby for intending parents\u201d as antiquated and dismissive of a woman\u2019s \u2018\u201cequal economic rights.\u201d (Calvert, supra, 5 Cal.4th at p. 97.) Here, as in Calvert, there is no suggestion that M.C., who had children of her own and had previously served as a surrogate, \u2018\u201clacked the intellectual wherewithal or life experience necessary to make an informed decision to enter into the surrogacy contract.\u201d (Ibid.)\nM.C.\u2019s argument that, like mothers giving up children for adoption, she could not knowingly waive her parental rights until after she had given birth also fails in light of the Supreme Court\u2019s holding in Calvert. The court rejected the surrogate\u2019s argument in that case that the policies underlying California\u2019s adoption laws were violated by the surrogacy contract because it amounted to a \u201cprebirth waiver of her parental rights.\u201d (Calvert, supra, 5 Cal.4th at p. 96.) The court concluded that \u201c[gjestational surrogacy differs in crucial respects from adoption and so is not subject to the adoption statutes.\u201d (Ibid.)\nFinally, the court in Calvert expressly rejected the argument that surrogacy contracts violate public policy because they \u201ctend to exploit or dehumanize women.\u201d (Calvert, supra, 5 Cal.4th at p. 97.) In particular, the court found that, \u201c[ajlthough common sense suggests that women of lesser means serve as surrogate mothers more often than do wealthy women, there has been no proof that surrogacy contracts exploit poor women to any greater degree than economic necessity in general exploits them by inducing them to accept lower-paid or otherwise undesirable employment.\u201d (Ibid.) More generally, \u201c[t]he limited data available seem to reflect an absence of significant adverse effects of surrogacy on all participants.\u201d (Ibid.)\nWe therefore conclude that the Agreement did not violate the constitutional rights of M.C. or the Children. The trial court\u2019s ruling was consistent with the requirements of section 7962 and the court\u2019s decision in Calvert. M.C. has presented no ground to reverse the trial court\u2019s ruling.\nDISPOSITION\nThe trial court\u2019s February 9, 2016 judgment is affirmed. Plaintiff and respondent C.M. (Father) is entitled to recover his costs on appeal.\nChaney, Acting P. J., and Johnson, J., concurred.\nAppellant\u2019s petition for review by the Supreme Court was denied April 12, 2017, S240517.\nSubsequent undesignated statutory references are to the Family Code.\nJohnson v. Calvert (1993) 5 Cal.4th 84 [19 Cal.Rptr.2d 494, 851 P.2d 776] (Calven); In re Marriage of Buzzanca (1998) 61 Cal.App.4th 1410 [72 Cal.Rptr.2d 280] (Buzzanca) (discussed post).\nM.C. also filed a petition for a writ of supersedeas, which this court denied on April 14, 2016. In addition to these proceedings in state court, M.C. filed an action on February 2, 2016, in federal court, asserting various alleged constitutional violations. (See Cook v. Harding (C.D.Cal., 2016) 190 F.Supp.3d 921, 930-931 [2016 U.S.Dist. Lexis 73466, pp. *18-*20] (Harding).) The federal court dismissed that action on June 6, 2016, on abstention grounds. (Id. at p. *39.)\nIn In re Griffin (1967) 67 Cal.2d 343 [62 Cal.Rptr. 1, 431 P.2d 625], the court held that a defendant accused of a probation violation could not obtain dismissal as a result of his conduct in requesting a continuance that extended beyond the period of his probation. A contrary rule would \u201c \u2018permit the parties to trifle with the courts.\u2019 \u201d (Id. at p. 348, quoting City of Los Angeles v. Cole (1946) 28 Cal.2d 509, 515 [170 P.2d 928].) In re Marriage of Hinman (1992) 6 Cal.App.4th 711, 716 [8 Cal.Rptr.2d 245], held that a wife could not challenge a judgment in a dissolution action awarding joint custody of her two children from a prior marriage where she stipulated to the judgment. Similarly, in Kristine H. v. Lisa R. (2005) 37 Cal.4th 156 [33 Cal.Rptr.3d 81, 117 P.3d 690], one lesbian partner was estopped from arguing that her estranged partner was not the parent of their' child when she had previously stipulated to a judgment declaring them both the \u201c \u2018joint intended legal parents.\u2019 \u201d (Id. at p. 161.) Again, the court was concerned that a contrary result would \u201c \u2018 \u201c \u2018trifle with the courts.\u2019 \u201d \u2019 \u201d (Id, at p. 166, quoting Adoption of Matthew B. (1991) 232 Cal.App.3d 1239, 1269 [284 Cal.Rptr. 18].)\nIn her opening brief, M.C. states that she contended below that she \u201cdid not receive independent legal advice concerning the contract.\u201d It is unclear whether she intended to raise this claim on appeal. If so, she has forfeited the claim, as she has not provided any argument or citations to authority or to the record in support. (People v. Stanley (1995) 10 Cal.4th 764, 793 [42 Cal.Rptr.2d 543, 897 P.2d 481].) We therefore need not consider whether her argument about the adequacy of the legal counsel she received was relevant to the requirements of section 7962 and, if so, whether the trial court erred in rejecting her argument below.\nSubdivision (f)(1) of section 7962 states that lodging an executed and notarized agreement and attorney declarations \u201cshall rebut any presumptions contained within Paid 2 (commencing with Section 7540), subdivision (b) of Section 7610, and Sections 7611 and 7613, as to the gestational earner surrogate, her spouse, or partner being a parent of the child or children.\u201d (Italics added.) Thus, the list of rebutted presumptions includes only subdivision (b) of section 7610, which concerns establishing a parent and child relationship between a child and \u201can adoptive parent.\u201d\nFather suggests that section 7962, subdivision (f)(1) does not mention section 7610, subdivision (a) because that subdivision does not actually create a presumption. The basis for this argument is unclear. The subdivision states that giving birth to a child may establish a parent-child relationship. Moreover, our Supreme Court in Calvert characterized section 7610, subdivision (a)\u2019s predecessor statute (Civ. Code, former \u00a7 7003) as establishing a presumption of motherhood, and rejected the argument that the statute could not apply to a gestational carrier who is not genetically related to the child. (See Calvert, supra, 5 Cal.4th at pp. 92-93 & fn. 9.) Father also does not explain why, if section 7610 does not contain any presumptions, section 7610, subdivision (b) would be included in the list of rebutted presumptions under section 7962, subdivision (f)(1).\nThe Act is now codified at section 7600 et seq.\nIn Buzzanca. the Fourth District Court of Appeal applied the reasoning of Calvert to a situation where a surrogate gave birth to a child conceived with the sperm and egg of anonymous donors at the instigation of a husband and wife who subsequently separated. In that case, neither the surrogate nor the husband claimed parental rights, and the trial court concluded that the child had no parents. The Court of Appeal reversed. The court held that the wife in that case was \u201csituated like a husband in an artificial insemination case whose consent triggers a medical procedure which results in a pregnancy and eventual birth of a child.\u201d (Buzzanca, supra. 61 Cal.App.4th at p. 1421.) Therefore, just as in Calvert, motherhood could plausibly be established in two women, and the conflict should be resolved by giving effect to the intention of the parties. (Ibid.)\nFather also relies on federal cases discussing whether parties had standing to raise constitutional claims under the constitutional and prudential standing requirements in federal court. He does not explain the relevance of those cases to this proceeding. To the extent such cases are analogous, they also do not support Father\u2019s argument. The United States Supreme Court has found that foster parents had standing to argue their' view of the constitutional interests of minor children in a state\u2019s foster care procedures, even when the children and parents were separately represented parties. (Smith v. Organization of Foster Families (1977) 431 U.S. 816, 841, fn. 44 [53 L.Ed.2d 14, 97 S.Ct. 2094].) But for the Agreement, M.C. would have at least as much interest as a foster parent in the Children\u2019s alleged constitutional right to a parent-child relationship with her. (See Calvert, supra, 5 Cal.4th at p. 99, fn. 13 [citing Smith and noting that the trial court in Calvert had analogized the surrogate\u2019s relationship with the child to \u201cthat of a foster mother\u201d].)\nIn attacking the legitimacy of section 7962 in her counterclaim, M.C. in fact acknowledged the limited showing necessary to terminate a surrogate's claimed parental rights under section 7962: \u201cCalifornia\u2019s Surrogacy Enabling Statute, C.F.C. \u00a7 7962(f)(2) authorizes the court to terminate the parental rights of [M.C.] based solely upon proof that the \u2018gestational\u2019 surrogate signed a surrogacy contract which complies with \u00a7 7962 and nothing more.\u201d\nM.C. argues that Calvert did not decide this issue because it only considered whether the payment of money to the surrogate in that case violated this state\u2019s public policy, not whether it was constitutionally permissible. The argument ignores the source of public policy against which the validity of contractual provisions is measured. A court\u2019s understanding of the public policy affecting a contract is generally derived from constitutional and statutory provisions. (See City of Santa Barbara v. Superior Court (2007) 41 Cal.4th 747, 111, fn. 53 [62 Cal.Rptr.3d 527, 161 P.3d 1095] [courts \u201cmay, in appropriate circumstances, void contracts on the basis of public policy,\u201d but \u201c \u2018[t]he determination of public policy of states resides, first, with the people as expressed in their Constitution and, second, with the representatives of the people\u2014the state Legislature,\u2019 \u201d quoting Jensen v. Traders & General Ins. Co. (1959) 52 Cal.2d 786, 794 [345 P.2d 1].) In light of this relationship, M.C.\u2019s claim that surrogacy arrangements could be consistent with California public policy and yet violate the United States and/or California Constitutions is illogical.\nCalvert referred to California\u2019s dependency laws, which the court explained \u201care designed to protect all children irrespective of the manner of birth or conception.\u201d (Calvert, supra. 5 Cal.4th at p. 93, fn. 10.) Where, as here, an intended parent resides in another state, different dependency laws would likely apply, but the principle remains the same. One can imagine an extreme set of circumstances that might test the constitutional boundaries of section 7962\u2019s summary procedure, such as an intended parent with a history of child abuse who plans to take a child to another country that does not have a functioning dependency system. Hopefully such a case is hypothetical only. In any event, it is not the situation here.\nAs discussed ante, we are not persuaded by M.C.\u2019s assertion that \u201cthe public policy considerations raised in [Calvert] are not applicable to a constitutional challenge.\u201d We do not believe that our Supreme Court would have held that the surrogacy contract in Calvert was consistent with public policy if it believed that the surrogacy arrangement violated a constitutional right. Of course, the Legislature has also now expressed its view of the permissibility of surrogacy arrangements by enacting section 7962.",
+        "type": "majority",
+        "author": "LUI, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Buchalter Nemer, Michael W. Caspino, Robert M. Dato; The Cassidy Law Firm and Harold J. Cassidy for Defendant and Appellant.",
+      "John L. Dodd & Associates, John L. Dodd, Benjamin Ekenes; Jarrette & Walmsley and Robert R. Walmsley for Plaintiff and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[No. B270525.\nSecond Dist., Div. One.\nJan. 26, 2017.]\nC.M., Plaintiff and Respondent, v. M.C., Defendant and Appellant.\nCounsel\nBuchalter Nemer, Michael W. Caspino, Robert M. Dato; The Cassidy Law Firm and Harold J. Cassidy for Defendant and Appellant.\nJohn L. Dodd & Associates, John L. Dodd, Benjamin Ekenes; Jarrette & Walmsley and Robert R. Walmsley for Plaintiff and Respondent."
+  },
+  "file_name": "1188-01",
+  "first_page_order": 1110,
+  "last_page_order": 1135
+}

@@ -1,0 +1,1003 @@
+{
+  "id": 2313242,
+  "name": "JAMES A. GIBSON, a Minor, etc., Plaintiff and Appellant, v. ROBERT GIBSON, Defendant and Respondent",
+  "name_abbreviation": "Gibson v. Gibson",
+  "decision_date": "1971-01-25",
+  "docket_number": "Sac. No. 7868",
+  "first_page": "914",
+  "last_page": "923",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "3 Cal. 3d 914"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "122 N.W.2d 193",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "57 Cal.L.Rev. 577",
+      "category": "journals:journal",
+      "reporter": "Cal. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "593"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "79 P.2d 419",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "26 Cal.App.2d 385",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        6041592
+      ],
+      "pin_cites": [
+        {
+          "page": "389-390"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/26/0385-01"
+      ]
+    },
+    {
+      "cite": "19 Hastings LJ. 201",
+      "category": "journals:journal",
+      "reporter": "Hastings L.J.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 A.L.R. 1135",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "118 S.E. 12",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "24 N.W. 730",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "18 Neb. 180",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        4405524
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/neb/18/0180-01"
+      ]
+    },
+    {
+      "cite": "32 Vt. 114",
+      "category": "reporters:state",
+      "reporter": "Vt.",
+      "case_ids": [
+        2353479
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/vt/32/0114-01"
+      ]
+    },
+    {
+      "cite": "288 P.2d 868",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "224 A.2d 588",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "107 N.H. 432",
+      "category": "reporters:state",
+      "reporter": "N.H.",
+      "case_ids": [
+        4462345
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nh/107/0432-01"
+      ]
+    },
+    {
+      "cite": "154 N.W.2d 364",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.2d",
+      "case_ids": [
+        10800290
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nw2d/154/0364-01"
+      ]
+    },
+    {
+      "cite": "281 Minn. 431",
+      "category": "reporters:state",
+      "reporter": "Minn.",
+      "case_ids": [
+        298852
+      ],
+      "weight": 2,
+      "year": 1967,
+      "opinion_index": 0,
+      "case_paths": [
+        "/minn/281/0431-01"
+      ]
+    },
+    {
+      "cite": "241 N.E.2d 12",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "245 N.E.2d 192",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "297 N.Y.S.2d 529",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "23 N.Y.2d 434",
+      "category": "reporters:state",
+      "reporter": "N.Y.2d",
+      "case_ids": [
+        2287424
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny-2d/23/0434-01"
+      ]
+    },
+    {
+      "cite": "461 P.2d 186",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "case_ids": [
+        1206272
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ariz-app/11/0010-01"
+      ]
+    },
+    {
+      "cite": "106 Ariz. 86",
+      "category": "reporters:state",
+      "reporter": "Ariz.",
+      "case_ids": [
+        4212079
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ariz/106/0086-01"
+      ]
+    },
+    {
+      "cite": "267 A.2d 490",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "56 N.J. 500",
+      "category": "reporters:state",
+      "reporter": "N.J.",
+      "case_ids": [
+        1933140
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nj/56/0500-01"
+      ]
+    },
+    {
+      "cite": "435 P.2d 8",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "case_ids": [
+        10586152
+      ],
+      "year": 1970,
+      "opinion_index": 0,
+      "case_paths": [
+        "/p2d/435/0008-01"
+      ]
+    },
+    {
+      "cite": "57 Yale L.J. 549",
+      "category": "journals:journal",
+      "reporter": "Yale L.J.",
+      "pin_cites": [
+        {
+          "page": "553"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "359 P.2d 457",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "11 Cal.Rptr. 89",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "55 Cal.2d 211",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4381364
+      ],
+      "pin_cites": [
+        {
+          "page": "219"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/55/0211-01"
+      ]
+    },
+    {
+      "cite": "20 Wis.2d 402",
+      "category": "reporters:state",
+      "reporter": "Wis. 2d",
+      "case_ids": [
+        8676230
+      ],
+      "weight": 6,
+      "pin_cites": [
+        {
+          "page": "412"
+        },
+        {
+          "page": "410"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wis-2d/20/0402-01"
+      ]
+    },
+    {
+      "cite": "41 N.E. 26",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "146 N.Y. 317",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        2268569
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny/146/0317-01"
+      ]
+    },
+    {
+      "cite": "75 P.2d 130",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1895,
+      "opinion_index": 0
+    },
+    {
+      "cite": "193 Wash. 294",
+      "category": "reporters:state",
+      "reporter": "Wash.",
+      "case_ids": [
+        1353610
+      ],
+      "year": 1895,
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash/193/0294-01"
+      ]
+    },
+    {
+      "cite": "376 P.2d 70",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "26 Cal.Rptr. 102",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "58 Cal.2d 692",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4376877
+      ],
+      "weight": 4,
+      "pin_cites": [
+        {
+          "page": "695-696"
+        },
+        {
+          "page": "695"
+        },
+        {
+          "page": "694, fn. 1"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/58/0692-01"
+      ]
+    },
+    {
+      "cite": "376 P.2d 65",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1962,
+      "opinion_index": 0
+    },
+    {
+      "cite": "26 Cal.Rptr. 97",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1962,
+      "opinion_index": 0
+    },
+    {
+      "cite": "58 Cal.2d 683",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4376285
+      ],
+      "weight": 2,
+      "year": 1962,
+      "pin_cites": [
+        {
+          "page": "690"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/58/0683-01"
+      ]
+    },
+    {
+      "cite": "68 A.L.R. 1497",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "150 A. 107",
+      "category": "reporters:state_regional",
+      "reporter": "A.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "111 Conn. 377",
+      "category": "reporters:state",
+      "reporter": "Conn.",
+      "case_ids": [
+        1539985
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/conn/111/0377-01"
+      ]
+    },
+    {
+      "cite": "116 A.L.R. 639",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "year": 1930,
+      "opinion_index": 0
+    },
+    {
+      "cite": "235 Ala. 469",
+      "category": "reporters:state",
+      "reporter": "Ala.",
+      "case_ids": [
+        5784405
+      ],
+      "weight": 2,
+      "year": 1930,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ala/235/0469-01"
+      ]
+    },
+    {
+      "cite": "16 N.E.2d 636",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 1938,
+      "opinion_index": 0
+    },
+    {
+      "cite": "301 Mass. 145",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        866413
+      ],
+      "year": 1938,
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/301/0145-01"
+      ]
+    },
+    {
+      "cite": "70 S.E. 156",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.",
+      "year": 1938,
+      "opinion_index": 0
+    },
+    {
+      "cite": "85 Ga.App. 728",
+      "category": "reporters:state",
+      "reporter": "Ga. App.",
+      "case_ids": [
+        1555539
+      ],
+      "year": 1938,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ga-app/85/0728-01"
+      ]
+    },
+    {
+      "cite": "166 S.E. 538",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "113 W.Va. 17",
+      "category": "reporters:state",
+      "reporter": "W. Va.",
+      "case_ids": [
+        8636941
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/w-va/113/0017-01"
+      ]
+    },
+    {
+      "cite": "251 P.2d 149",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1932,
+      "opinion_index": 0
+    },
+    {
+      "cite": "41 Wn.2d 642",
+      "category": "reporters:state",
+      "reporter": "Wash. 2d",
+      "case_ids": [
+        4986113
+      ],
+      "year": 1932,
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-2d/41/0642-01"
+      ]
+    },
+    {
+      "cite": "103 N.E.2d 743",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 1952,
+      "opinion_index": 0
+    },
+    {
+      "cite": "156 Ohio St. 566",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "case_ids": [
+        1057328
+      ],
+      "year": 1952,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ohio-st/156/0566-01"
+      ]
+    },
+    {
+      "cite": "336 S.W.2d 68",
+      "category": "reporters:state_regional",
+      "reporter": "S.W.2d",
+      "case_ids": [
+        10152613
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/sw2d/336/0068-01"
+      ]
+    },
+    {
+      "cite": "211 A.2d 410",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "year": 1960,
+      "opinion_index": 0
+    },
+    {
+      "cite": "106 N.H. 314",
+      "category": "reporters:state",
+      "reporter": "N.H.",
+      "case_ids": [
+        4461810
+      ],
+      "year": 1960,
+      "opinion_index": 0,
+      "case_paths": [
+        "/nh/106/0314-01"
+      ]
+    },
+    {
+      "cite": "253 F.2d 286",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        688667
+      ],
+      "year": 1965,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/253/0286-01"
+      ]
+    },
+    {
+      "cite": "289 P.2d 218",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1958,
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 Cal.2d 421",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4391560
+      ],
+      "weight": 7,
+      "year": 1958,
+      "pin_cites": [
+        {
+          "page": "430-431"
+        },
+        {
+          "page": "431"
+        },
+        {
+          "page": "429"
+        },
+        {
+          "page": "430"
+        },
+        {
+          "page": "431"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/45/0421-01"
+      ]
+    },
+    {
+      "cite": "45 Cal.2d 244",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4390253
+      ],
+      "weight": 2,
+      "year": 1955,
+      "pin_cites": [
+        {
+          "page": "253-254"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/45/0244-01"
+      ]
+    },
+    {
+      "cite": "114 N.W. 763",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "103 Minn. 247",
+      "category": "reporters:state",
+      "reporter": "Minn.",
+      "case_ids": [
+        97009
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/minn/103/0247-01"
+      ]
+    },
+    {
+      "cite": "185 N.C. 577",
+      "category": "reporters:state",
+      "reporter": "N.C.",
+      "case_ids": [
+        8656989
+      ],
+      "weight": 2,
+      "year": 1908,
+      "pin_cites": [
+        {
+          "page": "585-586"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nc/185/0577-01"
+      ]
+    },
+    {
+      "cite": "42 A.L.R. 1360",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "year": 1908,
+      "opinion_index": 0
+    },
+    {
+      "cite": "131 A. 198",
+      "category": "reporters:state_regional",
+      "reporter": "A.",
+      "year": 1908,
+      "opinion_index": 0
+    },
+    {
+      "cite": "47 R.I. 131",
+      "category": "reporters:state",
+      "reporter": "R.I.",
+      "case_ids": [
+        1315049
+      ],
+      "year": 1908,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ri/47/0131-01"
+      ]
+    },
+    {
+      "cite": "52 A.L.R. 1118",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "year": 1925,
+      "opinion_index": 0
+    },
+    {
+      "cite": "211 N.W. 88",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "year": 1925,
+      "opinion_index": 0
+    },
+    {
+      "cite": "237 Mich. 175",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1713793
+      ],
+      "year": 1925,
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich/237/0175-01"
+      ]
+    },
+    {
+      "cite": "52 A.L.R. 1113",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "year": 1926,
+      "opinion_index": 0
+    },
+    {
+      "cite": "212 N.W. 787",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "year": 1926,
+      "opinion_index": 0
+    },
+    {
+      "cite": "192 Wis. 260",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8689933
+      ],
+      "year": 1926,
+      "opinion_index": 0,
+      "case_paths": [
+        "/wis/192/0260-01"
+      ]
+    },
+    {
+      "cite": "162 N.E. 551",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.",
+      "year": 1927,
+      "opinion_index": 0
+    },
+    {
+      "cite": "248 N.Y. 626",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        1905147,
+        1905293
+      ],
+      "year": 1927,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny/248/0626-01",
+        "/ny/248/0626-02"
+      ]
+    },
+    {
+      "cite": "145 A. 753",
+      "category": "reporters:state_regional",
+      "reporter": "A.",
+      "year": 1928,
+      "opinion_index": 0
+    },
+    {
+      "cite": "109 Conn. 77",
+      "category": "reporters:state",
+      "reporter": "Conn.",
+      "case_ids": [
+        1536979
+      ],
+      "year": 1928,
+      "opinion_index": 0,
+      "case_paths": [
+        "/conn/109/0077-01"
+      ]
+    },
+    {
+      "cite": "77 S.W. 664",
+      "category": "reporters:state_regional",
+      "reporter": "S.W.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "111 Tenn. 388",
+      "category": "reporters:state",
+      "reporter": "Tenn.",
+      "case_ids": [
+        8536354
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/tenn/111/0388-01"
+      ]
+    },
+    {
+      "cite": "79 P. 788",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1903,
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 Wash. 242",
+      "category": "reporters:state",
+      "reporter": "Wash.",
+      "case_ids": [
+        5246201
+      ],
+      "year": 1903,
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash/37/0242-01"
+      ]
+    },
+    {
+      "cite": "9 So. 885",
+      "category": "reporters:state_regional",
+      "reporter": "So.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "68 Miss. 703",
+      "category": "reporters:state",
+      "reporter": "Miss.",
+      "case_ids": [
+        8837821
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/miss/68/0703-01"
+      ]
+    },
+    {
+      "cite": "43 Harv.L.Rev. 1030",
+      "category": "journals:journal",
+      "reporter": "Harv. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "1059-1060"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "19 A.L.R.2d 423",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 2d",
+      "year": 1930,
+      "pin_cites": [
+        {
+          "page": "425"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "71 A.L.R. 1055",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "year": 1964,
+      "opinion_index": 0
+    },
+    {
+      "cite": "150 A. 905",
+      "category": "reporters:state_regional",
+      "reporter": "A.",
+      "year": 1964,
+      "opinion_index": 0
+    },
+    {
+      "cite": "84 N.H. 352",
+      "category": "reporters:state",
+      "reporter": "N.H.",
+      "case_ids": [
+        2349740
+      ],
+      "weight": 3,
+      "year": 1964,
+      "pin_cites": [
+        {
+          "page": "356"
+        },
+        {
+          "page": "356"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nh/84/0352-01"
+      ]
+    },
+    {
+      "cite": "300 P. 7",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "212 Cal. 678",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2181919
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/212/0678-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1312,
+    "char_count": 22731,
+    "ocr_confidence": 0.822,
+    "pagerank": {
+      "raw": 1.0343174910875093e-06,
+      "percentile": 0.9837780117682536
+    },
+    "sha256": "aed17853a0e72016b05c20b34efb89e3d98fd0162cb5bbb46e8dcfb9926ad3c1",
+    "simhash": "1:8235a15f48293d90",
+    "word_count": 3750
+  },
+  "last_updated": "2024-02-27T20:03:39.156787+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "JAMES A. GIBSON, a Minor, etc., Plaintiff and Appellant, v. ROBERT GIBSON, Defendant and Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nSULLIVAN, J.\nWe are asked to reexamine our holding in Trudell v. Leatherby (1931) 212 Cal. 678 [300 P. 7] that an unemancipated minor child may not maintain an action against his parent for negligence. That decision, announced 40 years ago, was grounded on the policy that an action by a child against his parent would \u201cbring discord into the family and disrupt the peace and harmony of the household.\u201d (Id. at p. 680.) If this rationale ever had any validity, it has none today. We have con-eluded that parental immunity has become a legal anachronism, riddled with exceptions and seriously undermined by recent decisions of this court. Lacking the support of authority and reason, the rule must fall.\nJames A. Gibson, plaintiff herein, is the minor son of defendant, Robert Gibson. James\u2019 complaint alleges in substance as follows. In January 1966 he was riding at night in a car which was being driven by his father and which was towing a jeep. His father negligently stopped the car on the highway and negligently instructed James to go out on the roadway to correct the position of the jeep\u2019s wheels. While following these directions, James was injured when another vehicle struck him.\nDefendant filed a general demurrer on the theory that a minor child has no right of action against his parent for simple negligence. Judgment of dismissal was entered on an order sustaining the demurrer without leave to amend. This appeal followed.\nThe doctrine of parental immunity for personal torts is only 80 years old, an invention of the American courts. Although the oft-compared rule of interspousal immunity reached back to the early common law, English law books record no case involving a personal tort suit between parent and child. (Dunlap v. Dunlap (1930) 84 N.H. 352, 356 [150 A. 905, 71 A.L.R. 1055]; Prosser, Torts (3d ed. 1964) \u00a7 116, p. 886; Annot. (1951) 19 A.L.R.2d 423, 425; see McCurdy, Torts Between Persons in Domestic Relation (1930) 43 Harv.L.Rev. 1030, 1059-1060.) Since children have long been allowed to sue their parents in matters involving property, however, some scholars have concluded that \u201cthere is no good reason to think that the English law would not permit actions for personal torts as well. . . .\u201d (Prosser, op. cit. supra, \u00a7 116, p. 886 (citing Reeve, Domestic Relations (1816) p. 287; Eversley, Domestic Relations (3d ed. 1906) p. 578); Dunlap v. Dunlap, supra, 84 N.H. 352, 356.) Modern decisions in Scotland and Canada have recognized such personal injury suits. (Young v. Rankin (Scotland 1934) Sess. Cas. 499; Deziel v. Deziel (Canada 1953) 1 D.L.R. 651, 653-654; see Prosser, op. cit. supra, \u00a7 116, p. 886.)\nIn 1891, however, the Mississippi Supreme Court laid the egg from which parental immunity was hatched. Citing no authorities, in Hewlett v. George (1891) 68 Miss. 703 [9 So. 885], the Mississippi court barred a minor daughter\u2019s false imprisonment action against her mother who had wrongfully committed her to an insane asylum. The court declared that the \u201cpeace of society, and of the families composing society, and a sound public policy, designed to subserve the repose of families and the best interests of society\u201d would be disturbed by such an action and concluded that a child\u2019s only protection against parental abuse was to be found in the criminal law. (Id. at p. 711.) This \u201ccompelling\u201d logic soon led the Washington Supreme Court to conclude that family peace and harmony would be irreparably destroyed if a 15-year-old girl were allowed to sue her father for rape. (Roller v. Roller (1905) 37 Wash. 242 [79 P. 788]; see also McKelvey v. McKelvey (1903) 111 Tenn. 388 [77 S.W. 664], upholding a demurrer to a minor\u2019s complaint seeking damages for \u201ccruel and inhuman treatment\u201d by her father and stepmother.)\nOther states quickly adopted the rule of Hewlett and Roller, applying it to actions for negligence as well as for intentional torts, occasionally with more emotion than reason.* * (See, e.g., Mesite v. Kirchenstein (1929) 109 Conn. 77 [145 A. 753]; Sorrentino v. Sorrentino (1928) 248 N.Y. 626 [162 N.E. 551]; Wick v. Wick (1927) 192 Wis. 260 [212 N.W. 787, 52 A.L.R. 1113]; Elias v. Collins (1926) 237 Mich. 175 [211 N.W. 88, 52 A.L.R. 1118]; Matarese V. Matarese (1925) 47 R.I. 131 [131 A. 198, 42 A.L.R. 1360]; Small v. Morrison, supra, 185 N.C. 577; Taubert v. Taubert (1908) 103 Minn. 247 [114 N.W. 763].)\nTrudell v. Leatherby, supra, 212 Cal. 678, decided in 1931, involved an action by a minor plaintiff for damages for personal injuries sustained while a passenger in a car driven by his stepmother. After a discussion of barely one page on the issue of parental immunity, it was there concluded, \u201cThat a minor child, unemancipated by its parents, cannot sustain an action against its parents seems to be well settled by the authorities.\u201d (Id. at p. 680.) In support were cited \u201cwell considered\u201d cases from eight states, and even a passage from Hewlett (as quoted in 20 R.C.L. 631). TrudelVs only rationale was the threat of family discord.\nNo sooner had American courts, including our own, embraced the parental immunity doctrine than they began to fashion a number of qualifications and exceptions to it. In Martinez v. Southern Pacific Co., supra, 45 Cal.2d 244, we allowed an emancipated minor to sue her parent for simple negligence; in Emery v. Emery (1955) 45 Cal.2d 421 [289 P.2d 218], we held that wilful or malicious torts were not within the scope of the immunity. Courts in other states compounded the doctrine\u2019s idiosyncrasies in decisions permitting tort actions by minors against the estate of a deceased parent (Davis v. Smith (3d Cir. 1958) 253 F.2d 286; Dean v. Smith (1965) 106 N.H. 314 [211 A.2d 410]; Brennecke v. Kilpatrick (Mo. 1960) 336 S.W.2d 68); against the parent in his business capacity (Signs v. Signs (1952) 156 Ohio St. 566 [103 N.E.2d 743]; Borst v. Borst (1952) 41 Wn.2d 642 [251 P.2d 149]; Lusk v. Lusk (1932) 113 W.Va. 17 [166 S.E. 538]; Dunlap v. Dunlap, supra, 84 N.H. 352); and against the parent\u2019s employer under respondeat superior for the tort of the parent within the scope of his employment. (Stapleton v. Stapleton (1952) 85 Ga.App. 728 [70 S.E. 156]; O\u2019Connor v. Benson Coal Co. (1938) 301 Mass. 145 [16 N.E.2d 636]; Mi-Lady Cleaners v. McDaniel (1938) 235 Ala. 469 [179 So. 908, 116 A.L.R. 639]; Chase v. New Haven Waste Material Corporation (1930) 111 Conn. 377 [150 A. 107, 68 A.L.R. 1497].) Although purporting to distinguish the situation of a negligence action directly against a living parent, such cases probably rested as much on growing judicial distaste for a rule of law which in one sweep disqualified an entire class of injured minors.\nApart from this general trend to restrict parental immunity, however, we believe that a trilogy of recent California cases in the area of intrafamily tort immunity has weakened, if not eroded, the doctrinal underpinnings of the rule. In Emery v. Emery, supra, 45 Cal.2d 421, we recognized the right of an injured minor to sue her father for wilful or malicious tort and to sue her brother for negligence. In Self v. Self (1962) 58 Cal.2d 683 [26 Cal.Rptr. 97, 376 P.2d 65] and Klein v. Klein (1962) 58 Cal.2d 692 [26 Cal.Rptr. 102, 376 P.2d 70], we abrogated interspousal immunity for intentional and negligent torts. We think that the reasoning of those decisions has totally destroyed two of the three grounds traditionally advanced in support of parental immunity: (1) disruption of family harmony and (2) fraud or collusion between family \u201cadversaries.\u201d The third ground, the threat to parental authority and discipline, although of legitimate concern, cannot sustain a total bar to parent-child negligence suits. We shall examine these arguments one by one.\nThe danger to family harmony was the only rationale for immunity mentioned in Trudell. In Self, however, we termed this argument \u201cillogical and unsound.\u201d Observing that spouses commonly sue each other over property matters, we concluded that \u201cIt would not appear that such assumed conjugal harmony is any more endangered by tort actions than by property actions. . . .\u201d (58 Cal.2d 683, 690.) Indeed, as we shall discuss, infra, the risk of family discord is much less in negligence actions, where an adverse judgment will normally be satisfied by the defendant family member\u2019s insurance carrier, than in property actions, where it will generally be paid out of the defendant\u2019s pocket. Since the law has long allowed a child to sue his parent over property matters (King v. Sells (1938) 193 Wash. 294 [75 P.2d 130]; Lamb v. Lamb (1895) 146 N.Y. 317 [41 N.E. 26]), the rationale of Self is equally applicable to parent-child tort suits.\nWe found the family harmony argument similarly unpersuasive in Emery when advanced to bar a suit between a minor sister and her minor brother. We said: \u201cExceptions to the general principle of liability (Civ. Code, \u00a7 3523 [\u2018For every wrong there is a remedy.\u2019]) . . . are not to be lightly created, and we decline to create such an exception on the basis of the speculative assumption that to do so would preserve family harmony. An uncompensated tort is no more apt to promote or preserve peace in the family than is an action between minor brother and sister to recover damages for that tort.\u201d (45 Cal.2d 421, 430-431.)\nArguments based on the fear of fraudulent actions are also adequately answered by reference to Emery, Self, and Klein While some danger of collusion cannot be denied, the peril is no greater when a minor child sues his parent than in actions between husbands and wives, brothers and sisters, or adult children and parents, all of which are permitted in California. In short, as we stated in Klein: \u201cThe possibility of fraud or perjury exists to some degree in all cases. But we do not deny a cause of action to a party because of such a danger. ... It would be a sad commentary on the law if we were to admit that the judicial processes are so ineffective that we must deny relief to a person otherwise entitled because in some future case a litigant may be guilty of fraud or collusion. Once that concept were accepted, then all causes of action should be abolished. Our legal system is not that ineffectual.\u201d (58 Cal.2d 692, 695-696.)\nMoreover, we pointed out in Emery that concern with collusion is entirely inconsistent with the dire predictions of familial discord. The collusion argument assumes that the suit is in reality aimed not at the defendant family member but at his insurance carrier. In such case, the tort action poses no threat whatever to family tranquility; in fact, \u201cdomestic harmony will not be disrupted so much by allowing the action as by denying it.\u201d (Prosser, op. cit. supra, \u00a7 116, p. 889.) As we concluded in Emery, \u201cThe interest of the child in freedom from personal injury caused by the tortious conduct of others is sufficient to outweigh any danger of fraud or collusion.\u201d (45 Cal.2d 421,431.)\nThe threat to parental authority and discipline is the only one of the traditional arguments for immunity which was not fully answered by Self, Klein, and Emery. \u201cPreservation of the parent\u2019s right to discipline his minor children has been the basic policy behind the rule of parental immunity from tort liability.\u201d (Emery v. Emery, supra, 45 Cal.2d 421, 429.) Since Self and Klein dealt with suits between spouses, who are equals, we were not called upon to consider this issue. Nor does Emery adequately deal with this contention, for it involved parental misconduct which, because of its wilful or malicious character, forfeited all claim to immunity under the cloak of parental authority.\nHowever, the absence of precedent on this point is not decisive. In our view, the possibility that some cases may involve the exercise of parental authority does not justify continuation of a blanket rule of immunity. In many actions, no question of parental control will arise. Thus, the parent who negligently backs his automobile into his child or who carelessly maintains a lawnmower, which injures the child, cannot claim that his parental role will be threatened if the infant is permitted to sue for negligence. To preserve the rule of immunity in such cases, where the reason for it fails, appears indefensible.\nWe do recognize, however, that issues of parental discretion and supervision will occasionally be raised when children sue their parents in tort. In such situations, some jurisdictions, although abrogating a broad doctrine of immunity (see infra), have nevertheless retained a limited one where basic parental functions are involved. For example, in Goller v. White, supra, 20 Wis.2d 402, the Wisconsin Supreme Court, while ending parental immunity in general, delineated two areas where immunity should remain: \u201c(1) [wjhere the alleged negligent act involves an exercise of parental authority over the child; and (2) where the alleged negligent act involves an exercise of ordinary parental discretion with respect to the provision of food, clothing, housing, medical and dental services, and other care.\u201d (Id. at p. 413.)\nWe agree with this approach in its recognition of the undeniable fact that the parent-child relationship is unique in some aspects, and that traditional concepts of negligence cannot be blindly applied to it. Obviously, a parent may exercise certain authority over a minor child which would be tortious if directed toward someone else. For example, a parent may spank a child who has misbehaved without being liable for battery, or he may temporarily order the child to stay in his room as punishment, yet not be held responsible for false imprisonment.\nHowever, we reject the implication of Goller that within certain aspects of the parent-child relationship, the parent has carte blanche to act negligently toward his child. As we noted in Emery, \u201cSince the law imposes on the parent a duty to rear and discipline his child and confers the right to prescribe a course of reasonable conduct for its development, the parent has a wide discretion in the performance of his parental functions, but that discretion does not include the right wilfully to inflict personal injuries beyond the limits of reasonable parental discipline.\u201d (45 Cal.2d 421, 430.) (Italics added.) Although Emery involved wilful parental misconduct, we think this reasoning is applicable to a parent\u2019s negligent exercise of his familial duties and powers. In short, although a parent has the prerogative and the duty to exercise authority over his minor child, this prerogative must be exercised within reasonable limits. The standard to be applied is the traditional one of reasonableness, but viewed in light of the parental role. Thus, we think the proper test of a parent\u2019s conduct is this: what would an ordinarily reasonable and prudent parent have done in similar circumstances?\nWe choose this approach over the Goller-type formula for several reasons. First, we think that the Goller view will inevitably result in the drawing of arbitrary distinctions about when particular parental conduct falls within or without the immunity guidelines. Second, we find intolerable the notion that if a parent can succeed in bringing himself within the \u201csafety\u201d of parental immunity, he may act negligently with impunity.\nIn deciding to abrogate parental immunity, we are also persuaded by several policy factors. One is the obvious but important legal principle that \u201cwhen there is negligence, the rule is liability, immunity is the exception.\u201d (Muskopf v. Corning Hospital Dist. (1961) 55 Cal.2d 211, 219 [11 Cal.Rptr. 89, 359 P.2d 457].) As we stated in Klein, this fundamental doctrine of compensation for injury proximately caused by the act of another governs \u201cin the absence of statute or compelling reasons of public policy.\u201d (58 Cal.2d 692, 695.) Of course, no statute requires parental immunity, and as we have already explained, public policy compels liability, not immunity.\nSecondly, we feel that we cannot overlook the widespread prevalence of liability insurance and its practical effect on intra-family suits. Although it is obvious that insurance does not create liability where none otherwise exists (Emery v. Emery, supra, 45 Cal.2d 421, 431), it is unrealistic to ignore this factor in making an informed policy decision on whether to abolish parental negligence immunity. (See Goller v. White, supra, 20 Wis.2d 402, 412.) We can no longer consider child-parent actions on the outmoded assumption that parents may be required to pay damages to their children. As Professor James has observed: \u201cRecovery by the unemancipated minor child against his parent is almost uniformly denied for a variety of reasons which involve the integrity of the family unit and the family exchequer and the importance of parental discipline. But in truth, virtually no such suits are brought except where there is insurance. And where there is, none of the threats to the family exists at all.\u201d (James, Accident Liability Reconsidered: The Impact of Liability Insurance (1948) 57 Yale L.J. 549, 553.)\nBy our decision today we join 10 other states which have already abolished parental tort immunity. We think it is significant that since 1963, when the Wisconsin Supreme Court drove the first wedge (Goller v. White, supra, 20 Wis.2d 402), other jurisdictions have steadily hacked away at this legal deadwood. Of particular interest from our viewpoint is Hebel v. Hebel (Alaska 1967) 435 P.2d 8, where the Alaska Supreme Court relied in part on our decisions in Self and Klein. Other states which now allow children to sue their parents in tort include Kentucky (Rigdon v. Rigdon (Ky. Dec. 18, 1970) 39 U.S.L. Week 2350); New Jersey (France v. A.P.A. Transport Corp. (1970) 56 N.J. 500 [267 A.2d 490]); Arizona (Streenz v. Streenz (1970) 106 Ariz. 86 [461 P.2d 186]); New York (Gelbman v. Gelbman (1969) 23 N.Y.2d 434 [297 N.Y.S.2d 529, 245 N.E.2d 192]); Illinois (Schenk v. Schenk (1968) 100 Dl.App.2d 199 [241 N.E.2d 12]); Minnesota (Silesky v. Kelman (1968) 281 Minn. 431 [161 N.W.2d 631]); North Dakota (Nuelle v. Wells (N.D. 1967) 154 N.W.2d 364); and New Hampshire (Briere v. Briere (1966) 107 N.H. 432 [224 A.2d 588]).\nApplying what we have said above to the case at bench, we hold that the trial court erred in sustaining the defendant\u2019s demurrer in reliance on Trudell v. Leatherby. We overrule Trudell, and hold that an unemancipated minor child may maintain an action for negligence against his parent. Consequently, plaintiff\u2019s complaint stated a cause of action and was not vulnerable to demurrer.\nThe judgment is reversed and the cause is remanded to the trial court with directions to overrule the demurrer and to allow the defendant a reasonable time within which to answer.\nWright, C. J., Peters, J., Tobriner, J., Mosk, J., and Burke, J., concurred,\nWe assume that James, whose age is not alleged, was unemancipated. Otherwise, his right to sue his father for personal injuries would be unquestionable under Martinez v. Southern Pacific Co. (1955) 45 Cal.2d 244, 253-254 [288 P.2d 868].\nThree earlier nineteenth century American cases had suggested that parental liability in tort might exist, at least in exceptional cases. In the earliest, Gould v. Christianson (S.D.N.Y. 1836) 10 Fed. Cas. 857 (No. 5636), a sea captain claimed immunity in an action for battery on the ground that he stood in loco parentis toward the 18-year-old seaman plaintiff. The court rejected the captain\u2019s defense, but went on to declare, in dictum, that a parent enjoyed immunity except for punishments which \u201care cruel and injurious to the life or health of the child or are a public offense.\u201d (Id. .at p. 864.) In Lander v. Seaver (1859) 32 Vt. 114, a battery suit by a student against his teacher, it was stated, again in dictum, that a parent would be liable \u201cin extreme cases of cruelty and injustice\u201d for \u201cmalice or wicked motives or an evil heart in punishing his child.\u201d (Id. at p. 122.) Nelson v. Johansen (1885) 18 Neb. 180 [24 N.W. 730] held, without discussion of the issue, that a guardian in loco parentis to the 10-year-old plaintiff was liable for injuries resulting from negligence in failing to properly clothe her for the bitter winter weather. (See McCurdy, supra, 43 Harv.L.Rev. at pp. 1061-1063.)\nFor example, the North Carolina Supreme Court declared of parental immunity: \u201cIf this restraining doctrine were not announced by any of the writers of the common law, because no such case was ever brought before the courts of England, it was unmistakably and indelibly carved upon the tablets of Mount Sinai.\u201d (Small v. Morrison (1923) 185 N.C. 577, 585-586 [118 S.E. 12, 31 A.L.R. 1135].)\nSee Comment, Child v. Parent: Erosion of the Immunity Rule (1967) 19 Hastings LJ. 201.\nCalifornia has avoided this inconsistency by denying an action in this situation, on the ground that the employer would have an indemnity right against the negligent parent, thus allowing the child to sue his parent indirectly. (Myers v. Tranquility Irr. Dist. (1938) 26 Cal.App.2d 385, 389-390 [79 P.2d 419].)\nSee .Bodenheimer, Justice Peters\u2019 Contribution to Family and Community Property Law (1969) 57 Cal.L.Rev. 577, 593, which suggested that Emery, Self, and Klein spelled doom for the parental immunity doctrine.\nOne scholar in the field has remarked, \u201cIt is common knowledge that some of the most acrimonious family disputes have arisen in respect to property.\u201d (McCurdy, supra, 43 Harv.L.Rev. at p. 1075.) It would be anomalous for us to give greater protection to property rights than to personal rights. (See Goller v. White (1963) 20 Wis.2d 402, 410 [122 N.W.2d 193].)\nSee also Report of the American Bar Association Special Committee on Automobile Accident Reparations at pages 85-86, which, while recognizing that there is some possibility of fraud, concludes that this danger is outweighed by the desirability of compensating injured minors for the automobile torts of their parents.\nThe Legislature has acted to bar suits in one situation where the danger of fraud and collusion was thought to be great\u2014an action by an automobile guest against his host for simple negligence (Veh. Code, \u00a7 17158). (See Klein v. Klein, supra, 58 Cal.2d 692, 694, fn. 1.) This prohibition may eliminate some potential child-parent suits, which frequently involve injuries received by the child while a \u201cguest\u201d in an automobile driven by his parent.",
+        "type": "majority",
+        "author": "SULLIVAN, J."
+      },
+      {
+        "text": "McCOMB, J.\nI dissent. I would affirm the judgment.",
+        "type": "dissent",
+        "author": "McCOMB, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Friedman & Collard, John M. Poswall and Morton L. Friedman for Plaintiff and Appellant.",
+      "Rust, Hoffman & Mills and Ellis J. Horvitz for Defendant and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[Sac. No. 7868.\nIn Bank.\nJan. 25, 1971.]\nJAMES A. GIBSON, a Minor, etc., Plaintiff and Appellant, v. ROBERT GIBSON, Defendant and Respondent.\nCounsel\nFriedman & Collard, John M. Poswall and Morton L. Friedman for Plaintiff and Appellant.\nRust, Hoffman & Mills and Ellis J. Horvitz for Defendant and Respondent."
+  },
+  "file_name": "0914-01",
+  "first_page_order": 964,
+  "last_page_order": 973
+}

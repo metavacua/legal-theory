@@ -1,0 +1,2409 @@
+{
+  "id": 1550658,
+  "name": "BRENT N. MOSS, Petitioner, v. THE SUPERIOR COURT OF RIVERSIDE COUNTY, Respondent; TAMARA S. ORTIZ, Real Party in Interest",
+  "name_abbreviation": "Moss v. Superior Court",
+  "decision_date": "1998-02-02",
+  "docket_number": "No. S057081",
+  "first_page": "396",
+  "last_page": "435",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "17 Cal. 4th 396"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "349 P.2d 526",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "2 Cal.Rptr. 758",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "53 Cal.2d 633",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4385396
+      ],
+      "pin_cites": [
+        {
+          "page": "640"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/53/0633-01"
+      ]
+    },
+    {
+      "cite": "103 N.W. 443",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "73 Neb. 739",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        594306
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/neb/73/0739-01"
+      ]
+    },
+    {
+      "cite": "44 Utah 39",
+      "category": "reporters:state",
+      "reporter": "Utah",
+      "case_ids": [
+        8872626
+      ],
+      "weight": 2,
+      "year": 1905,
+      "opinion_index": 0,
+      "case_paths": [
+        "/utah/44/0039-01"
+      ]
+    },
+    {
+      "cite": "155 P. 1022",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1913,
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 Cal.App. 460",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2020037
+      ],
+      "year": 1913,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/29/0460-01"
+      ]
+    },
+    {
+      "cite": "438 N.W.2d 673",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.2d",
+      "case_ids": [
+        10602023
+      ],
+      "pin_cites": [
+        {
+          "page": "679"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nw2d/438/0673-01"
+      ]
+    },
+    {
+      "cite": "422 So.2d 615",
+      "category": "reporters:state_regional",
+      "reporter": "So. 2d",
+      "case_ids": [
+        9544835
+      ],
+      "pin_cites": [
+        {
+          "page": "618"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/so2d/422/0615-01"
+      ]
+    },
+    {
+      "cite": "397 A.2d 554",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "case_ids": [
+        7983578
+      ],
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "557, fn. 2"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/a2d/397/0554-01"
+      ]
+    },
+    {
+      "cite": "224 Cal.Rptr. 260",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "178 Cal.App.3d 1142",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2191099
+      ],
+      "pin_cites": [
+        {
+          "page": "1144"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/178/1142-01"
+      ]
+    },
+    {
+      "cite": "278 Cal.Rptr. 719",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1986,
+      "opinion_index": 0
+    },
+    {
+      "cite": "227 Cal.App.3d 1520",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2332547
+      ],
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "1533"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/227/1520-01"
+      ]
+    },
+    {
+      "cite": "208 P. 93",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1991,
+      "opinion_index": 0
+    },
+    {
+      "cite": "189 Cal. 278",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2137492
+      ],
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "288"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/189/0278-01"
+      ]
+    },
+    {
+      "cite": "656 F.Supp. 121",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        3982505
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/656/0121-01"
+      ]
+    },
+    {
+      "cite": "73 F.3d 454",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        7411551
+      ],
+      "year": 1993,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/73/0454-01"
+      ]
+    },
+    {
+      "cite": "379 U.S. 241",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11730170
+      ],
+      "weight": 3,
+      "year": 1996,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/379/0241-01"
+      ]
+    },
+    {
+      "cite": "185 P. 689",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "175 Cal. 208",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2070998,
+        2071023
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/175/0208-02",
+        "/cal/175/0208-01"
+      ]
+    },
+    {
+      "cite": "149 Wis.2d 349",
+      "category": "reporters:state",
+      "reporter": "Wis. 2d",
+      "case_ids": [
+        8667813
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/wis-2d/149/0349-01"
+      ]
+    },
+    {
+      "cite": "442 N.E. 2d 1155",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 1989,
+      "opinion_index": 0
+    },
+    {
+      "cite": "387 Mass. 678",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        908783
+      ],
+      "year": 1989,
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/387/0678-01"
+      ]
+    },
+    {
+      "cite": "550 N.E.2d 257",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 1982,
+      "opinion_index": 0
+    },
+    {
+      "cite": "193 Ill.App.3d 563",
+      "category": "reporters:state",
+      "reporter": "Ill. App. 3d",
+      "case_ids": [
+        2499304
+      ],
+      "year": 1982,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill-app-3d/193/0563-01"
+      ]
+    },
+    {
+      "cite": "252 Kan. 646",
+      "category": "reporters:state",
+      "reporter": "Kan.",
+      "case_ids": [
+        1507555
+      ],
+      "weight": 2,
+      "year": 1990,
+      "opinion_index": 0,
+      "case_paths": [
+        "/kan/252/0646-01"
+      ]
+    },
+    {
+      "cite": "19 Rutgers L.Rev. 65",
+      "category": "journals:journal",
+      "reporter": "Rutgers L. Rev.",
+      "pin_cites": [
+        {
+          "page": "72, fn. 38"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "1 Stat. 53",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "year": 1787,
+      "opinion_index": 0
+    },
+    {
+      "cite": "569 P.2d 727",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "141 Cal.Rptr. 133",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "19 Cal.3d 899",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2291138
+      ],
+      "pin_cites": [
+        {
+          "page": "904, fn. 4"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/19/0899-01"
+      ]
+    },
+    {
+      "cite": "114 Cal.Rptr. 356",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "39 Cal.App.3d 479",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6037660
+      ],
+      "pin_cites": [
+        {
+          "page": "484"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/39/0479-01"
+      ]
+    },
+    {
+      "cite": "15 Cal.Rptr. 326",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "195 Cal.App.2d 172",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2322619
+      ],
+      "pin_cites": [
+        {
+          "page": "175"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/195/0172-01"
+      ]
+    },
+    {
+      "cite": "497 U.S. 37",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6212725
+      ],
+      "weight": 4,
+      "pin_cites": [
+        {
+          "page": "49"
+        },
+        {
+          "page": "2722"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/497/0037-01"
+      ]
+    },
+    {
+      "cite": "378 U.S. 347",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6166404
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "352"
+        },
+        {
+          "page": "1702"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/378/0347-01"
+      ]
+    },
+    {
+      "cite": "355 U.S. 225",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6164227
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "228"
+        },
+        {
+          "page": "242-243"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/355/0225-01"
+      ]
+    },
+    {
+      "cite": "191 Cal.Rptr. 537",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "143 Cal.App.3d 50",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "pin_cites": [
+        {
+          "page": "52-54"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "138 Cal.Rptr. 515",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "69 Cal.App.3d 999",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        1985771
+      ],
+      "pin_cites": [
+        {
+          "page": "1013"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/69/0999-01"
+      ]
+    },
+    {
+      "cite": "154 Cal.Rptr. 314",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1977,
+      "opinion_index": 0
+    },
+    {
+      "cite": "91 Cal.App.3d 609",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4230086
+      ],
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "626"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/91/0609-01"
+      ]
+    },
+    {
+      "cite": "76 P.2d 493",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1979,
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 Cal.2d 610",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "617"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "299 P.2d 850",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1938,
+      "opinion_index": 0
+    },
+    {
+      "cite": "46 Cal.2d 798",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4370096
+      ],
+      "year": 1938,
+      "pin_cites": [
+        {
+          "page": "803"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/46/0798-01"
+      ]
+    },
+    {
+      "cite": "755 P.2d 253",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1956,
+      "opinion_index": 0
+    },
+    {
+      "cite": "248 Cal.Rptr. 69",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1956,
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 Cal.3d 660",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4528807
+      ],
+      "year": 1956,
+      "pin_cites": [
+        {
+          "page": "693"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/45/0660-01"
+      ]
+    },
+    {
+      "cite": "263 Cal.Rptr. 437",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "215 Cal.App.3d 141",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4447628
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "146-147"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/215/0141-01"
+      ]
+    },
+    {
+      "cite": "273 P.2d 89",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1955,
+      "opinion_index": 0
+    },
+    {
+      "cite": "184 Cal. 701",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2130736
+      ],
+      "pin_cites": [
+        {
+          "page": "708-709"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/184/0701-01"
+      ]
+    },
+    {
+      "cite": "851 P.2d 776",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "19 Cal.Rptr.2d 494",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "5 Cal.4th 84",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1998581
+      ],
+      "pin_cites": [
+        {
+          "page": "96"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/5/0084-01"
+      ]
+    },
+    {
+      "cite": "198 N.E. 256",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "257"
+        },
+        {
+          "page": "257"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "292 Mass. 229",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        3836622
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "231-232"
+        },
+        {
+          "page": "231"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/292/0229-01"
+      ]
+    },
+    {
+      "cite": "66 F.3d 1025",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        11323097
+      ],
+      "pin_cites": [
+        {
+          "page": "1034"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/66/1025-01"
+      ]
+    },
+    {
+      "cite": "795 F.2d 796",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1596182
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "800"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/795/0796-01"
+      ]
+    },
+    {
+      "cite": "655 F.2d 562",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1262085
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/655/0562-01"
+      ]
+    },
+    {
+      "cite": "840 F.2d 1276",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10549854
+      ],
+      "year": 1981,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/840/1276-01"
+      ]
+    },
+    {
+      "cite": "987 F.2d 989",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10515900
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "1000"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/987/0989-01"
+      ]
+    },
+    {
+      "cite": "726 F.2d 1448",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1929761
+      ],
+      "pin_cites": [
+        {
+          "page": "1453"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/726/1448-01"
+      ]
+    },
+    {
+      "cite": "1 Black. 134",
+      "category": "reporters:scotus_early",
+      "reporter": "Black",
+      "opinion_index": 0
+    },
+    {
+      "cite": "1 Ill. 268",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        435636
+      ],
+      "year": 1821,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill/1/0268-01"
+      ]
+    },
+    {
+      "cite": "46 Barb. Ch. 439",
+      "category": "reporters:state",
+      "reporter": "Barb. Ch.",
+      "pin_cites": [
+        {
+          "page": "458"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "333 F.2d 475",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        141701
+      ],
+      "pin_cites": [
+        {
+          "page": "476"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/333/0475-01"
+      ]
+    },
+    {
+      "cite": "40 Geo. L.J. 367",
+      "category": "journals:journal",
+      "reporter": "Geo. L.J.",
+      "pin_cites": [
+        {
+          "page": "376-377"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "219 U.S. 219",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3652954
+      ],
+      "weight": 6,
+      "pin_cites": [
+        {
+          "page": "240"
+        },
+        {
+          "page": "151"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/219/0219-01"
+      ]
+    },
+    {
+      "cite": "235 U.S. 133",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3674653
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/235/0133-01"
+      ]
+    },
+    {
+      "cite": "197 U.S. 207",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3636045
+      ],
+      "weight": 3,
+      "year": 1914,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/197/0207-01"
+      ]
+    },
+    {
+      "cite": "21 L.Ed. 394",
+      "category": "reporters:federal",
+      "reporter": "L. Ed.",
+      "case_ids": [
+        411261
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/83/0036-01"
+      ]
+    },
+    {
+      "cite": "165 U.S. 275",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8298391
+      ],
+      "weight": 3,
+      "year": 1897,
+      "pin_cites": [
+        {
+          "page": "282"
+        },
+        {
+          "page": "329"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/165/0275-01"
+      ]
+    },
+    {
+      "cite": "487 U.S. 931",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1775051
+      ],
+      "weight": 4,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/487/0931-01"
+      ]
+    },
+    {
+      "cite": "240 U.S. 328",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3689718
+      ],
+      "weight": 9,
+      "pin_cites": [
+        {
+          "page": "333"
+        },
+        {
+          "page": "259-260"
+        },
+        {
+          "page": "332"
+        },
+        {
+          "page": "259"
+        },
+        {
+          "page": "332-333"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/240/0328-01"
+      ]
+    },
+    {
+      "cite": "245 U.S. 366",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3693653
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "390"
+        },
+        {
+          "page": "165"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/245/0366-01"
+      ]
+    },
+    {
+      "cite": "410 U.S. 578",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11957791
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "589"
+        },
+        {
+          "page": "1164"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/410/0578-01"
+      ]
+    },
+    {
+      "cite": "27 J. Fam. L. 807",
+      "category": "journals:journal",
+      "reporter": "J. Fam. L.",
+      "pin_cites": [
+        {
+          "page": "814-815"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "468 P.2d 204",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "86 Cal.Rptr. 76",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "2 Cal.3d 513",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2310757
+      ],
+      "pin_cites": [
+        {
+          "page": "520"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/2/0513-01"
+      ]
+    },
+    {
+      "cite": "163 P. 42",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "174 Cal. 336",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2098341
+      ],
+      "pin_cites": [
+        {
+          "page": "339"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/174/0336-01"
+      ]
+    },
+    {
+      "cite": "322 U.S. 4",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6141705
+      ],
+      "weight": 8,
+      "pin_cites": [
+        {
+          "page": "18"
+        },
+        {
+          "page": "799"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/322/0004-01"
+      ]
+    },
+    {
+      "cite": "254 P.2d 528",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "40 Cal.2d 516",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2346732
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/40/0516-01"
+      ]
+    },
+    {
+      "cite": "369 P.2d 937",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "20 Cal.Rptr. 321",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "57 Cal.2d 450",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4375244
+      ],
+      "pin_cites": [
+        {
+          "page": "455"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/57/0450-01"
+      ]
+    },
+    {
+      "cite": "288 P.2d 27",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "136 Cal.App.2d 40",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2194588
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/136/0040-01"
+      ]
+    },
+    {
+      "cite": "184 Cal.Rptr. 53",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "133 Cal.App.3d 373",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2092597
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/133/0373-01"
+      ]
+    },
+    {
+      "cite": "50 P. 1071",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "119 Cal. 57",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1971585
+      ],
+      "weight": 5,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/119/0057-01"
+      ]
+    },
+    {
+      "cite": "126 Cal.App.2d 821",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2218228
+      ],
+      "year": 1955,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/126/0821-01"
+      ]
+    },
+    {
+      "cite": "56 Cal.Rptr. 222",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "248 Cal.App.2d 157",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2192189
+      ],
+      "pin_cites": [
+        {
+          "page": "161"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/248/0157-01"
+      ]
+    },
+    {
+      "cite": "95 Cal.Rptr. 110",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1967,
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 Cal.App.3d 412",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4430101
+      ],
+      "year": 1967,
+      "pin_cites": [
+        {
+          "page": "417"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/17/0412-01"
+      ]
+    },
+    {
+      "cite": "142 Cal.Rptr. 449",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "75 Cal.App.3d 829",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2038410
+      ],
+      "pin_cites": [
+        {
+          "page": "838"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/75/0829-01"
+      ]
+    },
+    {
+      "cite": "44 Cal. 475",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2315981
+      ],
+      "year": 1977,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/44/0475-01"
+      ]
+    },
+    {
+      "cite": "98 P. 540",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1872,
+      "opinion_index": 0
+    },
+    {
+      "cite": "154 Cal. 534",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1984676
+      ],
+      "year": 1872,
+      "pin_cites": [
+        {
+          "page": "537"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/154/0534-01"
+      ]
+    },
+    {
+      "cite": "439 P.2d 1",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1908,
+      "opinion_index": 0
+    },
+    {
+      "cite": "67 Cal.Rptr. 265",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1908,
+      "opinion_index": 0
+    },
+    {
+      "cite": "68 Cal.2d 446",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "year": 1908,
+      "pin_cites": [
+        {
+          "page": "451"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "485 U.S. 624",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        13721
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "629"
+        },
+        {
+          "page": "1428"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/485/0624-01"
+      ]
+    },
+    {
+      "cite": "421 U.S. 684",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        541415
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/421/0684-01"
+      ]
+    },
+    {
+      "cite": "432 U.S. 197",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6178111
+      ],
+      "weight": 4,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/432/0197-01"
+      ]
+    },
+    {
+      "cite": "544 P.2d 1335",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "127 Cal.Rptr. 135",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "15 Cal.3d 953",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2272244
+      ],
+      "pin_cites": [
+        {
+          "page": "963-965"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/15/0953-01"
+      ]
+    },
+    {
+      "cite": "480 U.S. 228",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1131048
+      ],
+      "weight": 4,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/480/0228-01"
+      ]
+    },
+    {
+      "cite": "45 Cal.Rptr.2d 555",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "38 Cal.App.4th 1212",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6045395
+      ],
+      "pin_cites": [
+        {
+          "page": "1218"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/38/1212-01"
+      ]
+    },
+    {
+      "cite": "88 Cal.Rptr. 404",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "9 Cal.App.3d 933",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6037343
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/9/0933-01"
+      ]
+    },
+    {
+      "cite": "132 Cal.Rptr. 48",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "61 Cal.App.3d 327",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4499569
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "333"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/61/0327-01"
+      ]
+    },
+    {
+      "cite": "16 Cal.Rptr.2d 345",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1976,
+      "opinion_index": 0
+    },
+    {
+      "cite": "841 P.2d 931",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "14 Cal.Rptr.2d 411",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "4 Cal.4th 225",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        2001600
+      ],
+      "pin_cites": [
+        {
+          "page": "233"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/4/0225-01"
+      ]
+    },
+    {
+      "cite": "316 P.2d 784",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "154 Cal.App.2d Supp. 888",
+      "category": "reporters:state",
+      "reporter": "Cal. App. Supp. 2d",
+      "case_ids": [
+        4423492
+      ],
+      "pin_cites": [
+        {
+          "page": "891-892"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/154/0888-01"
+      ]
+    },
+    {
+      "cite": "85 Cal.Rptr. 220",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "5 Cal.App.3d 793",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4383185
+      ],
+      "pin_cites": [
+        {
+          "page": "796"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/5/0793-01"
+      ]
+    },
+    {
+      "cite": "101 Cal.Rptr. 465",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "24 Cal.App.3d 1008",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4391129
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "1010"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/24/1008-01"
+      ]
+    },
+    {
+      "cite": "18 Cal. 60",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2301000
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "64"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/18/0060-01"
+      ]
+    },
+    {
+      "cite": "83 Cal. 460",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1966380
+      ],
+      "year": 1861,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/83/0460-01"
+      ]
+    },
+    {
+      "cite": "72 P.2d 868",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1890,
+      "opinion_index": 0
+    },
+    {
+      "cite": "9 Cal.2d 733",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2249559
+      ],
+      "year": 1890,
+      "pin_cites": [
+        {
+          "page": "737"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/9/0733-01"
+      ]
+    },
+    {
+      "cite": "310 P.2d 634",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "48 Cal.2d 509",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4388564
+      ],
+      "pin_cites": [
+        {
+          "page": "519"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/48/0509-01"
+      ]
+    },
+    {
+      "cite": "21 Cal.Rptr.2d 453",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 Cal.App.4th 621",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        4691887
+      ],
+      "pin_cites": [
+        {
+          "page": "639"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/17/0621-01"
+      ]
+    },
+    {
+      "cite": "53 Cal.Rptr.2d 156",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1993,
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 Cal.App.4th 1030",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6045351
+      ],
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "1043-1044"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/45/1030-01"
+      ]
+    },
+    {
+      "cite": "84 N.E. 984",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "171 Ind. 104",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1650022
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ind/171/0104-01"
+      ]
+    },
+    {
+      "cite": "163 A. 139",
+      "category": "reporters:state_regional",
+      "reporter": "A.",
+      "year": 1908,
+      "opinion_index": 0
+    },
+    {
+      "cite": "112 N.J.Eq. 41",
+      "category": "reporters:state",
+      "reporter": "N.J. Eq.",
+      "case_ids": [
+        582824
+      ],
+      "year": 1908,
+      "opinion_index": 0,
+      "case_paths": [
+        "/nj-eq/112/0041-01"
+      ]
+    },
+    {
+      "cite": "193 P.2d 734",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 Cal.2d 801",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2346359
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/31/0801-01"
+      ]
+    },
+    {
+      "cite": "195 P. 402",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "810 P.2d 131",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "281 Cal.Rptr. 273",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "53 Cal.3d 955",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2358698
+      ],
+      "pin_cites": [
+        {
+          "page": "973, fn. 4"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/53/0955-01"
+      ]
+    },
+    {
+      "cite": "654 P.2d 1243",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "187 Cal.Rptr. 716",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "33 Cal.3d 115",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "pin_cites": [
+        {
+          "page": "132"
+        }
+      ],
+      "opinion_index": 1
+    },
+    {
+      "cite": "715 P.2d 680",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "224 Cal.Rptr. 719",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "41 Cal.3d 714",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4543796
+      ],
+      "pin_cites": [
+        {
+          "page": "721"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/41/0714-01"
+      ]
+    },
+    {
+      "cite": "886 P.2d 1271",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "37 Cal.Rptr.2d 278",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "9 Cal.4th 493",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1989400
+      ],
+      "pin_cites": [
+        {
+          "page": "506"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-4th/9/0493-01"
+      ]
+    },
+    {
+      "cite": "110 U.S. 574",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3503664
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "589"
+        },
+        {
+          "page": "209-210"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/110/0574-01"
+      ]
+    },
+    {
+      "cite": "432 U.S. 282",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6178615
+      ],
+      "weight": 3,
+      "year": 1884,
+      "pin_cites": [
+        {
+          "page": "293"
+        },
+        {
+          "page": "2298"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/432/0282-01"
+      ]
+    },
+    {
+      "cite": "753 P.2d 1082",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "246 Cal.Rptr. 886",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "45 Cal.3d 306",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4528882
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "327"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/45/0306-01"
+      ]
+    },
+    {
+      "cite": "742 P.2d 1306",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "240 Cal.Rptr. 585",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "43 Cal.3d 1104",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4627543
+      ],
+      "weight": 2,
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/43/1104-01"
+      ]
+    },
+    {
+      "cite": "458 U.S. 782",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        636586
+      ],
+      "weight": 7,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/458/0782-01"
+      ]
+    },
+    {
+      "cite": "672 P.2d 862",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "197 Cal.Rptr. 79",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "35 Cal.3d 131",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4472468
+      ],
+      "weight": 4,
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/35/0131-01"
+      ]
+    },
+    {
+      "cite": "809 P.2d 290",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "280 Cal.Rptr. 631",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "53 Cal.3d 522",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2358398
+      ],
+      "pin_cites": [
+        {
+          "page": "586"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/53/0522-01"
+      ]
+    },
+    {
+      "cite": "872 P.2d 591",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "30 Cal.Rptr.2d 50",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "7 Cal.4th 797",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1981828
+      ],
+      "pin_cites": [
+        {
+          "page": "812"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-4th/7/0797-01"
+      ]
+    },
+    {
+      "cite": "520 U.S. 259",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11651497
+      ],
+      "weight": 6,
+      "pin_cites": [
+        {
+          "page": "1225"
+        },
+        {
+          "page": "1225"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/520/0259-01"
+      ]
+    },
+    {
+      "cite": "430 U.S. 188",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12122537
+      ],
+      "weight": 5,
+      "pin_cites": [
+        {
+          "page": "191-192"
+        },
+        {
+          "page": "993"
+        },
+        {
+          "page": "195"
+        },
+        {
+          "page": "994"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/430/0188-01"
+      ]
+    },
+    {
+      "cite": "378 U.S. 347",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6166404
+      ],
+      "weight": 5,
+      "pin_cites": [
+        {
+          "page": "353"
+        },
+        {
+          "page": "1702"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/378/0347-01"
+      ]
+    },
+    {
+      "cite": "263 Cal.Rptr. 437",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "215 Cal.App.3d 141",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4447628
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "146-148"
+        },
+        {
+          "page": "148"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-app-3d/215/0141-01"
+      ]
+    },
+    {
+      "cite": "288 P.2d 27",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "136 Cal.App.2d 40",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2194588
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-app-2d/136/0040-01"
+      ]
+    },
+    {
+      "cite": "184 Cal.Rptr. 53",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "133 Cal.App.3d 373",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2092597
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-app-3d/133/0373-01"
+      ]
+    },
+    {
+      "cite": "50 P. 1071",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "119 Cal. 57",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1971585
+      ],
+      "weight": 2,
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal/119/0057-01"
+      ]
+    },
+    {
+      "cite": "841 P.2d 931",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "14 Cal.Rptr.2d 411",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "4 Cal.4th 225",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        2001600
+      ],
+      "pin_cites": [
+        {
+          "page": "232"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-4th/4/0225-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 2853,
+    "char_count": 103030,
+    "ocr_confidence": 0.902,
+    "pagerank": {
+      "raw": 4.189751258213016e-07,
+      "percentile": 0.9128568885676346
+    },
+    "sha256": "9edbc46fd12260c918b03f11931fe9e8da468b219df40c6e512b622370d2537f",
+    "simhash": "1:bb1aee08bc1b8f4a",
+    "word_count": 17043
+  },
+  "last_updated": "2024-02-27T18:49:49.708669+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "BRENT N. MOSS, Petitioner, v. THE SUPERIOR COURT OF RIVERSIDE COUNTY, Respondent; TAMARA S. ORTIZ, Real Party in Interest."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nBAXTER, J.\nMay a parent whose inability to pay court-ordered child support results from a willful failure to seek and obtain employment be adjudged in contempt of court and punished for violation of the order? Concluding that it was bound by this court\u2019s decision a century ago in Ex parte Todd (1897) 119 Cal. 57 [50 P. 1071] (Todd), which was recognized as binding precedent in In re Jennings (1982) 133 Cal.App.3d 373 [184 Cal.Rptr. 53] (Jennings), the Court of Appeal reluctantly held that to impose a contempt sanction in those circumstances is beyond the power of the court. It therefore annulled the judgment of contempt in issue in this proceeding. Although not expressly articulated in Todd, which, like Jennings, involved spousal support, the apparent basis for the Todd result was either an assumption that employment sought under even an indirect threat of imprisonment for violation of the support order constituted involuntary servitude or a belief that imposition of a contempt or criminal sanction for failure to pay support constituted imprisonment for debt.\nWe conclude that there is no constitutional impediment to imposition of contempt sanctions on a parent for violation of a judicial child support order when the parent\u2019s financial inability to comply with the order is the result of the parent\u2019s willful failure to seek and accept available employment that is commensurate with his or her skills and ability. We shall therefore disapprove Todd insofar as it might be read to apply to child support orders. We also address the burden of proof in these contempt proceedings and conclude that inability to comply with a child support order is an affirmative defense. The alleged contemner must prove inability to comply by a preponderance of the evidence, which was not done here.\nWe shall affirm the judgment of the Court of Appeal, however. We must do so because, in light of the past understanding of Todd, our holding that a willfully unemployed, nonsupporting parent is subject to contempt sanctions if the parent fails to comply with a child support order might be deemed an unanticipated change in the law, and Tamara Ortiz, the custodial parent, did not carry her burden of proof under the existing law by showing that Brent Moss, the alleged contemner, had the actual financial ability to comply with the order.\nI\nFactual and Procedural Background\nThe \u201cDeclaration for Contempt\u201d in this matter, executed by Tamara S. Ortiz on June 22, 1995, alleged that a judgment of dissolution filed March 17, 1992, ordered Brent N. Moss to pay $241.50 each, or a total of $483 a month support for the two children of the marriage, one-half due on the first and one-half due on the fifteenth day of each month, commencing on January 15, 1992. The order was modified on November 1, 1994, after which $385 was to be paid monthly, with semimonthly payments of $192.50. The declaration alleged that Brent had knowledge of the order and was able to comply with each order when it was disobeyed. No payments were made from July 1, 1994, through June 15, 1995. A total of $5,210 was due and unpaid.\nBrent was unemployed when the support order was made. The amount to be paid was based on his ability to earn $1,671 gross income per month.\nThe declaration alleged 24 contempt counts and the court treated each of the 24 dates on which a payment had not been made as a separate count. The superior court issued an order to show cause on June 17, 1995, directing Brent to appear and show cause why. he should not be found guilty of contempt for willful disobedience of the support order.\nAt the November 7, 1995, hearing on the order to show cause, Tamara testified that she and Brent, her then husband, were present when the support order was made and that he had not paid any support at all since July 1, 1994.\nBrent\u2019s counsel assumed that Tamara bore the burden of proof on ability to pay support. On cross-examination Tamara testified that Brent did not have a car and at times had no food in his house. She was not aware of him having a job in the past four years, and did not know if he had any money or any ability to pay.\nBetty Lou Moss, Brent\u2019s mother, testified that she provided Brent with a home. She paid the utilities expenses most times, but on other times he did so. He worked at odd jobs, and she did not know how much he earned from them. Brent often ate at her home. She did not know if he purchased food on his own. When the children were with him, they slept at his house, but he brought them to Betty Moss\u2019s home to eat. Betty Moss did not know if Brent ever fed them at his house. She did not remember how long it had been since Brent had a job. He did not discuss jobs with her. He did odd jobs like lawn mowing once in a while, but she did not know how much he earned. When she asked him about getting a job he said he was trying. He did not tell her what he was trying, however.\nNo other evidence was presented.\nCounsel for Brent did not dispute the existence of a valid order for support, his client\u2019s knowledge of that order, and possible \u201cwillfulness,\u201d but argued that there had been no evidence of ability to comply with the support order. He also argued that in a contempt proceeding to enforce a child support order, the citee need only raise the question of ability to comply, at which point the party seeking the contempt sanction had the burden of proving ability to comply beyond a reasonable doubt. In his view, inability to comply had been adequately raised by the evidence and compelling Brent to work under threat of punishment would constitute involuntary servitude.\nTamara\u2019s counsel argued that Brent had the burden of proving inability to comply with the order as an affirmative defense and that ability to comply did not require ability to pay the full amount of support ordered.\nThe court agreed that the burden of proving inability to comply lay with Brent and observed that there had been no evidence whatsoever that Brent was not able to work. The court found that Brent did have the ability to pay something in child support, as the evidence permitted an inference that he was receiving money from some source other than his mother. In partial explanation of that conclusion, the court stated that Brent was well dressed and had to be doing something to buy his own clothes and feed himself when he did not eat at his mother\u2019s home. The court also stated that Brent was \u201ca person who could get a job flipping hamburgers at MacDonald\u2019s. ... I don\u2019t know why he couldn\u2019t get a job at minimum wage. He\u2019s, in my mind, chosen not to.\u201d Brent\u2019s attorney then conceded that Brent had the ability to work. When asked later if there was a finding of ability to work, however, the court said only that Brent had \u201cthe ability to get money. Now, whether you want to say it\u2019s the ability to work, which there is no evidence that he can\u2019t, or the ability to get money from his mother, which he apparently freely does as he needs to . . .1 am left with the inference that he has money from another source.\u201d The court also expressed the view that permitting a parent who had the ability to work and support the parent\u2019s children, but failed to do so, would make a \u201cmockery\u201d of the contempt power.\nThe court found Brent guilty of 24 counts of contempt, but delayed imposition of sentence to permit Brent to seek appellate review. The only factual finding set forth in the minute order of November 7, 1995, was that \u201cRespondent has the ability to pay the court ordered support.\u201d\nAfter this petition for a writ of mandate was filed, the Court of Appeal noted that no sentence had yet been imposed and held the petition in abeyance pending that action. On March 5, 1996, the superior court imposed a sentence of five days in jail for each of six counts of contempt, and ordered Brent to perform ten hours of community servitude for each of the six counts. Execution of sentence was stayed to permit Brent to purge himself of contempt by making specified payments, and he was placed on three years\u2019 informal probation. At that point the Court of Appeal issued its order to show cause in this mandate proceeding.\nBrent\u2019s petition for a writ of mandate sought to set aside the contempt judgment on the ground that, although he raised the issue of inability to pay, Tamara presented no evidence that he had any resources with which to pay child support and therefore had the ability to comply with the order. Relying on Todd, supra, 119 Cal. 57, Jennings, supra, 133 Cal.App.3d 373, and In re Brown (1955) 136 Cal.App.2d 40 [288 P.2d 27] (Brown), he also claimed that, while the amount of support fixed by a child support order may be based on ability to earn, a finding of contempt may not be based on ability to earn. The Court of Appeal set aside the contempt judgment, holding that the evidence was not sufficient to prove that Brent had the ability to pay, and because Todd was controlling (Auto Equity Sales, Inc. v. Superior Court (1962) 57 Cal.2d 450, 455 [20 Cal.Rptr. 321, 369 P.2d 937]), the Court of Appeal reluctantly concluded that he could not be adjudged in contempt based only on ability to earn. The Court of Appeal invited this court to reconsider Todd, at least in the context of child support, and we granted the petition for review of real party in interest for the purpose of doing so.\nFor the reasons stated below, we conclude that, insofar as Todd may apply to child support obligations, it should be disapproved. The duty of a parent to support the parent\u2019s child or children is a fundamental parental obligation. We are satisfied that there is no constitutional impediment to use of the contempt power to punish a parent who, otherwise lacking monetary ability to pay child support, willfully fails and refuses to seek and accept available employment commensurate with the parent\u2019s skills and abilities.\nH\nTodd, Brown, and Jennings\nThis court\u2019s opinion in Todd, supra, 119 Cal. 57, is the apparent source of the belief that imposition of a contempt sanction on a parent who willfully disables himself or herself from having the ability to comply with a child support order is constitutionally impermissible. Tamara argues that, regardless of whether Todd was based on the constitutional prohibition of slavery and involuntary servitude or on the proscription of imprisonment for debt, it should be disapproved or overruled. Supported by amicus curiae Appellate Committee of the California District Attorneys Association, she asks the court to reconsider Todd.\nThe one-page Todd opinion offered no explanation for its holding that the court lacked power to punish a person for failing to seek employment in order to pay spousal support. In Todd the contemner discontinued making court-ordered alimony payments to his ex-wife. After a hearing on an order to show cause re contempt, the court found that the contemner had no money or other means of payment and had not committed a fraud on his creditors by disposing of property. The court also found that the contemner had been allowed a month within which to seek employment so that he could earn money to make the weekly alimony payments, but had made no effort to obtain employment. He was committed to jail until he paid the $200 then due.\nThis court held: \u201cThis order was clearly in excess of the power of the court, which cannot compel a man to seek employment in order to earn money to pay alimony, and punish him for his failure to do so.\u201d (Todd, supra, 119 Cal. at p. 58.)\nTodd was followed by Brown, supra, 136 Cal.App.2d 40, a case in which the habeas corpus petitioner had been sentenced to a five-day jail term for failure to comply with a judgment ordering him to pay alimony. The affidavit in support of the contempt citation was constmed by the Court of Appeal to allege that the contemner had insufficient money to comply due to his being unemployed. The court concluded that there had been a sufficient showing of ability to work, but this was inadequate. \u201cIf ability to work in remunerative employment was, in a pertinent legal sense, ability to comply with the mandate of the judgment, and if it had been alleged that petitioner wilfully refused to work for the express purpose of avoiding compliance with Ms obligations, the affidavit would have been sufficient. But mere ability to work is not the same as ability to pay.\u201d (Brown, supra, 136 Cal.App.2d at p. 43.) The court then noted that Todd was still the controlling law, quoting the opinion, but went on to say: \u201cCases holding that a husband who has no money but has the ability to work may be ordered to pay support money to his wife (Dimon v. Dimon [(1953)] 40 Cal.2d 516 [254 P.2d 528]) are not in point. Also inapplicable is the rule that one may be punished for contempt if he wilfully and voluntarily puts it out of his power to comply with a court mandate. Our courts have never applied the rule to the case of a husband who has no money, but having ability to obtain employment fails or refuses to do so. [*D As we have stated, the affidavit did not allege that petitioner gave up his employment voluntarily or refused to accept employment that was available.\u201d (Id. at pp. 43-44.)\nThe habeas corpus petitioner in Jennings, supra, 133 Cal.App.3d 373, had been sentenced to 60 days in jail following a finding that he was in contempt of court for failure to pay spousal support and attorney fees. He claimed that, since there was proof that he did not have the ability to pay, the order was in excess of the court\u2019s jurisdiction because it imprisoned him for a debt that he could not pay. At the time of the proceedings the petitioner, an architect, was unemployed and had no assets, but the contempt court found that he had the ability to earn $80,000 per year. He had received unrestricted personal loans and unemployment insurance during the period in wMch alimony payments were due. The contempt court found that he had \u201cwillfully and unjustifiably quit working to avoid his financial obligation of spousal support\u201d and had allowed his business interests to depreciate to the point at wMch they were practically useless. (133 Cal.App.3d at p. 379.) Because the contemner had voluntarily ceased work, the court had made the support order on the basis of his ability to earn, rather than on his current earnings.\nThe court found with respect to each count that the petitioner had the ability to pay the support obligation in full and had willfully and intentionally failed to do so, and even though he had the ability to employ himself, he had deliberately refused to employ himself so as to be unable to make the payments.\nRelying on its understanding of Todd and Brown, the Jennings court held that the contempt order was in excess of the court\u2019s jurisdiction because it was based on capacity to earn rather than actual ability to pay. (Jennings, supra, 133 Cal.App.3d at p. 380.) The court recognized that it is permissible to base an order for support on earning capacity rather than actual income when there is evidence of an attempt to avoid family financial responsibilities by refusing to seek employment. It concluded nonetheless that a contempt sanction could not be imposed for failure to comply with the support order. It found in Todd a clear implication that federal and state constitutional provisions barring involuntary servitude were applicable. (Id. at p. 383.) Citing Pollock v. Williams (1944) 322 U.S. 4, 18 [64 S.Ct. 792, 799, 88 L.Ed. 1095], the court found no difference in the imprisonment of the petitioner for failure to employ himself and other constitutionally impermissible practices where, under threat of criminal sanction, a person is compelled to work in order to force that person to pay a debt (133 Cal.App.3d at p. 384), and ultimately held that it was \u201cbound by the holding in Ex parte Todd, supra, 119 Cal. 57 that contempt may not be applied to incarcerate [petitioner] because he is unemployed.\u201d (Id. at p. 386.)\nIll\nInvoluntary Servitude\nWe shall assume, as did the Jennings court, that the Todd holding was based on the constitutional proscriptions of involuntary servitude or imprisonment for debt. We consider each in turn, examining first the circumstances which may constitute involuntary servitude within the meaning of the Thirteenth Amendment of the federal Constitution and article I, section 6 of the California Constitution (article I, section 6).\nA. Thirteenth Amendment.\nSection 1 of the Thirteenth Amendment of the federal Constitution provides: \u201cNeither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.\u201d\nThe Thirteenth Amendment, unlike the Fourteenth Amendment, prohibits conduct by private persons as well as governmental entities. It has been construed and applied primarily to circumstances in which one individual sought to compel work by another. In its decisions applying the Thirteenth Amendment, the United States Supreme Court has recognized that many fundamental societal obligations involving compelled labor do not violate the proscription of involuntary servitude. It has never held that employment undertaken to comply with a judicially imposed requirement that a party seek and accept employment when necessary to meet a parent\u2019s fundamental obligation to support a child is involuntary servitude.\nIn those decisions in which a Thirteenth Amendment violation has been found on the basis of involuntary servitude, the court has equated the employment condition to peonage under which a person is bound to the service of a particular employer or master until an obligation to that person is satisfied. A court order that a parent support a child, compliance with which may require that the parent seek and accept employment, does not bind the parent to any particular employer or form of employment or otherwise affect the freedom of the parent. The parent is free to elect the type of employment and the employer, subject only to an expectation that to the extent necessary to meet the familial support obligation, the employment will be commensurate with the education, training, and abilities of the parent.\nBecause the Jennings court cited Pollock v. Williams, supra, 322 U.S. 4 (Pollock), as support for its conclusion, and because in that opinion the Supreme Court observed that its past decisions enforcing the Thirteenth Amendment ban on involuntary servitude had been misunderstood and attempted to clarify that area of constitutional law, our exploration of the scope of \u201cinvoluntary\u201d servitude necessarily begins with Pollock.\nPollock considered a Florida statute that made it a misdemeanor to induce a monetary advance with intent to defraud by a promise to perform labor. The statute also made failure to perform the labor for which money had been obtained prima facie evidence of intent to defraud. The statute was invalidated under both the Thirteenth Amendment and the Antipeonage Act because it compelled involuntary servitude. The court explained the nature of the servitude the Constitution prohibits: \u201cThe undoubted aim of the Thirteenth Amendment as implemented by the Antipeonage Act was not merely to end slavery but to maintain a system of completely free and voluntary labor throughout the United States. Forced labor in some special circumstances may be consistent with the general basic system of free labor. For example, forced labor has been sustained as a means of punishing crime, and there are duties such as work on highways which society may compel. But in general the defense against oppressive hours, pay, working conditions, or treatment is the right to change employers. When the master can compel, and the laborer cannot escape, the obligation to go on, there is no power below to redress and no incentive above to relieve a harsh overlord-ship or unwholesome conditions of work. Resulting depression of working conditions and living standards affects not only the laborer under the system but every other with whom his labor comes in competition. Whatever of social value there may be, and of course it is great, in enforcing contracts and collection of debts, Congress has put it beyond debate that no indebtedness warrants a suspension of the right to be free from compulsory service. This congressional policy means that no state can make the quitting of work any component of a crime, or make criminal sanctions available for holding unwilling persons to labor. The federal statutory test is a practical inquiry into the utilization of an act as well as its mere form and terms. [^Q Where peonage has existed in the United States it has done so chiefly by virtue of laws like the statute in question.\u201d (Pollock, supra, 322 U.S. at pp. 17-18 [64 S.Ct. at p. 799], fns. omitted.)\nThe obligation of a parent to support a child, and to become employed if that is necessary to meet the obligation, is in no way comparable or akin to peonage or slavery. It is among the most fundamental obligations recognized by modem society. The duty is not simply one imposed by statute, but \u201crests on fundamental natural laws and has always been recognized by the courts in the absence of any statute declaring it.\u201d (Lewis v. Lewis (1917) 174 Cal. 336, 339 [163 P. 42].) It is an obligation that existed under common law (In re Ricky H. (1970) 2 Cal.3d 513, 520 [86 Cal.Rptr. 76, 468 P.2d 204]) and has long been recognized in a majority of American jurisdictions as not only a moral obligation, but one that is legally enforceable. (Schuele, Origins and Development of the Law of Parental Child Support (1988-1989) 27 J. Fam. L. 807, 814-815.)\nThe United States Supreme Court has consistently recognized that the Thirteenth Amendment does not prevent enforced labor as punishment for crime, and does not prevent state or federal governmental entities from compelling the performance of civic duties such as jury service (Hurtado v. United States (1973) 410 U.S. 578, 589 [93 S.Ct. 1157, 1164, 35 L.Ed.2d 508], fn. 11), military service (Selective Draft Law Cases (1918) 245 U.S. 366, 390 [38 S.Ct. 159, 165, 62 L.Ed. 349], and road work (Butler v. Perry (1916) 240 U.S. 328, 333 [36 S.Ct. 258, 259-260, 60 L.Ed. 672]). A parent\u2019s obligation to support a minor child is a social obligation that is no less important than compulsory military service, road building, jury service and other constitutionally permissible enforced labor. Even if the necessity of accepting employment in order to meet this obligation were somehow analogous to those forms of compelled labor, we have no doubt that this form of labor would be recognized as an exception to the ban on involuntary servitude found in the Thirteenth Amendment. It is clear to us, however, that employment undertaken to meet a child support obligation is not analogous to government-controlled labor and does not otherwise create a condition of peonage or slavery. Unlike those recognized exceptions to the Thirteenth Amendment in which labor is compulsory, undertaking employment because an income is necessary to enable a parent to comply with a valid court order to support a child does not impose on the parent any government control over the type of employment, the employer for whom the parent\u2019s labor will be performed, or any other aspect of the parent\u2019s individual freedom that might be associated with peonage or slavery.\nThe Supreme Court\u2019s construction and application of the \u201cinvoluntary servitude\u201d aspect of the Thirteenth Amendment has not changed since the Pollock decision. Involuntary servitude is found only when a person is held to labor under conditions akin to peonage or slavery. The issue arose most recently in United States v. Kozminski (1988) 487 U.S. 931 [108 S.Ct. 2751, 101 L.Ed.2d 788], in which the validity of convictions for violation of 18 United States Code sections 241 and 1584 was in issue. Those statutes respectively prohibit any conspiracy to deny rights secured by the United States Constitution, which include the Thirteenth Amendment right to be free from involuntary servitude, and willfully holding another person in involuntary servitude. The court was called upon to determine the meaning of involuntary servitude under the statutes.\nThe Supreme Court first acknowledged that both statutes were enacted under Congress\u2019s power to enforce the Thirteenth Amendment. Because 18 United States Code section 241 prohibits interference with rights guaranteed by the Thirteenth Amendment, the court was required to look to the scope of that amendment\u2019s prohibition of involuntary servitude. (United States v. Kozminski, supra, 487 U.S. at p. 941 [108 S.Ct. at p. 2759].) Reviewing its past Thirteenth Amendment decisions the court summarized the reasoning of those decisions. \u201cThe primary purpose of the Amendment was to abolish the institution of African slavery as it had existed in the United States at the time of the Civil War, but the Amendment was not limited to that purpose; the phrase \u2018involuntary servitude\u2019 was intended to extend \u2018to cover those forms of compulsory labor akin to African slavery which in practical operation would tend to produce like undesirable results.\u2019 Butler v. Perry, 240 U.S. 328, 332 [36 S.Ct. 258, 259, 60 L.Ed. 672] (1916). See also Robertson v. Baldwin, 165 U.S. 275, 282 [17 S.Ct. 326, 329, 41 L.Ed. 715] (1897); Slaughter-House Cases (1873) 83 U.S. (16 Wall.) 36, 69 [21 L.Ed. 394].\n\u201cWhile the general spirit of the phrase \u2018involuntary servitude\u2019 is easily comprehended, the exact range of conditions it prohibits is harder to define. The express exception of involuntary servitude imposed as a punishment for crime provides some guidance. The fact that the drafters felt it necessary to exclude this situation indicates that they thought involuntary servitude includes at least situations in which the victim is compelled to work by law. Moreover, from the general intent to prohibit conditions \u2018akin to African slavery,\u2019 see Butler v. Perry, supra, at 332-333 [36 S.Ct. at p. 259], as well as the fact that the Thirteenth Amendment extends beyond state action, compare U.S. Const., Arndt. 14, \u00a7 1, we readily can deduce an intent to prohibit compulsion through physical coercion.\u201d (487 U.S. at p. 942 [108 S.Ct. at pp. 2759-2760].)\nThe court then looked to the \u201cactual holdings\u201d of its cases and found \u201cthat in every case in which this Court has found a condition of involuntary servitude, the victim had no available choice but to work or be subject to legal sanction.\u201d (487 U.S. at pp. 942-943 [108 S.Ct. at p. 2760].) In each of the cases to which the court referred, however, the compulsion was not simply to find work because income was needed to comply with a valid child support order, but to work for a particular individual or entity. Clyatt v. United States (1905) 197 U.S. 207 [25 S.Ct. 429, 49 L.Ed. 726] held that peonage included coercing a person under threat of legal sanction to work off a debt to the master. United States v. Reynolds (1914) 235 U.S. 133 [35 S.Ct. 86, 59 L.Ed. 162] invalidated a system under which a person subject to a misdemeanor fine could contract to work for a surety who would pay the fine, the \u201ccritical feature\u201d (487 U.S. at p. 943 [108 S.Ct. at p. 2760]) of which made it a crime to breach the labor contract. The court also cited Pollock, supra, 322 U.S. 4, and Bailey v. Alabama, supra, 219 U.S. 219, in both of which failure to perform services for which money had been advanced was prima facie evidence of intent to defraud and criminal sanctions were imposed for the failure.\nThe court has also reaffirmed its understanding that the Thirteenth Amendment was not intended to apply to \u201cexceptional cases\u201d in which the right to labor was recognized at common law when the amendment was adopted. Examples given were the right of parents to the custody of children, whose labor could be compelled by the parent, and laws which prevent persons who have contracted to work aboard a ship from deserting the ship. (487 U.S. at p. 944 [108 S.Ct. at p. 2760].) Kozminski itself involved a charge that the defendant held retarded farm laborers in involuntary servitude.\nSummarizing its conclusion the court observed that \u201cour precedents clearly define a Thirteenth Amendment prohibition of involuntary servitude enforced by the use or threatened use of physical or legal coercion. The guarantee of freedom from involuntary servitude has never been interpreted specifically to prohibit compulsion of labor by other means, such as psychological coercion.\u201d (487 U.S. at p. 944 [108 S.Ct. at p. 2760].)\nWhile the court also cautioned that it drew no conclusions from its historical survey about the potential scope of the Thirteenth Amendment, and used broad language regarding physical or legal coercion, to date the only types of compelled labor it has characterized as involuntary servitude have been ones \u201cakin to peonage.\u201d This understanding of the meaning of \u201cinvoluntary servitude\u201d is reflected in the high court\u2019s opinion applying the Thirteenth Amendment in Bailey v. Alabama, supra, 219 U.S. 219: \u201cThe words involuntary servitude have a \u2018larger meaning than slavery.\u2019 \u2018It was very well understood that in the form of apprenticeship for long terms, as it had been practiced in the West India Islands, on the abolition of slavery by the English government, or by reducing the slaves to the condition of serfs attached to the plantation, the purpose of the article might have been evaded, if only the word slavery had been used.\u2019 Slaughter House Cases, 16 Wall. p. 69. The plain intention was to abolish slavery of whatever name and form and all its badges and incidents; to render impossible any state of bondage; to make labor free, by prohibiting that control by which the personal service of one man is disposed of or coerced for another\u2019s benefit which is the essence of involuntary servitude.\u201d (Id. at p. 241 [31 S.Ct. at p. 151].) \u201cThe Thirteenth Amendment prohibits involuntary servitude except as punishment for crime. But the exception . . . does not permit slavery or involuntary servitude to be established or maintained through the operation of the criminal law by making it a crime to refuse to submit to the one or to render the service which would constitute the other. The State may impose involuntary servitude as a punishment for crime, but it may not compel one man to labor for another in payment of a debt, by punishing him as a criminal if he does not perform the service or pay the debt.\u201d (Id. at pp. 243-244 [31 S.Ct. at p. 152].)\nThat only compulsion to labor under conditions akin to peonage or slavery was contemplated by the \u201cinvoluntary servitude\u201d language of the Thirteenth Amendment is also suggested by the debates in Congress that preceded approval and in the Civil Rights Act of April 9, 1866. There was no discussion of involuntary servitude during the debate on the Thirteenth Amendment other than the observation of Senator Sumner that inclusion of \u201cinvoluntary servitude\u201d was a surplusage that might create a doubt. (See Alvins, supra, 49 Cornell L.Q. at p. 234.) Otherwise that debate appears to have centered exclusively on whether slavery could and should be prohibited. (Alvins, supra, 49 Cornell L.Q. at pp. 235-236; see also Schwartz, supra, pp. 25-96.) It appears from this that all assumed that involuntary servitude was a condition of servitude indistinguishable from slavery, a conclusion supported by the Civil Rights Act of April 9, 1866, section 2 of which provided criminal penalties for denial of the rights secured by the act \u201con account of such person having at any time been held in a condition of slavery or involuntary servitude. . . .\u201d As with the Thirteenth Amendment itself, the debate on this statute seems to equate involuntary servitude, which was not distinguished, with .slavery.\nThe debate on the Antipeonage Act of March 2, 1867, again suggests that involuntary servitude was understood, at the time the Thirteenth Amendment was passed, to refer to compelled service such as that required under an apprenticeship. Peonage was considered to be a form of involuntary servitude. (Schwartz, supra, at p. 167; see also Clyatt v. United States, supra, 197 U.S. at p. 215 [25 S.Ct. at p. 430] [\u201cBut peonage, however created, is compulsory service, involuntary servitude.\u201d].) \u201cThe essential difference between the terms [involuntary servitude and peonage] is that peonage requires the additional element of indebtedness.\u201d (Shapiro, supra, 19 Rutgers L.Rev. at p. 73, original italics.) The Antipeonage Act was made necessary by the continuation of a system of peonage inherited from Spanish rule in the Territory of New Mexico and a practice of forced labor by Native Americans. (Ibid.) When Representative Bingham moved passage of the bill in the House of Representatives he explained that it would invalidate all state and territorial laws which \u201cestablish, maintain, or enforce, directly or indirectly, the involuntary or involuntary service of labor of any persons as peons in liquidation of any debt or obligation.\u201d (Schwartz, supra, at p. 171; see also Brodie, The Federally Secured Right to be Free From Bondage (1952) 40 Geo. L.J. 367, 376-377.)\nIn United States v. Shackney (2d Cir. 1964) 333 F.2d 475, 476, the court was called upon to determine the meaning of involuntary servitude as used in 18 United States Code section 1584. That statute imposed punishment on a person who \u201cknowingly and willfully holds to involuntary servitude or sells into any condition of involuntary servitude, any other person for any term, or brings within the United States any person so held.\u201d (Ibid.) Looking to the history of the term and its origins in the Northwest Ordinance, which was believed to have bqen drafted by Thomas Jefferson, the court concluded: \u201cIt seems reasonably plain that what Jefferson meant to ban by the words \u2018involuntary servitude\u2019 was the legal enforcement of \u2018conditional servitude under indentures or covenants\u2019 such as had long existed in Virginia, see 1 Bancroft, History of the United States 175 (1859 ed.); Miller, New History of the United States 70-73 (1958), at least to the extent that such indentures were not entered into voluntarily without the compulsion of a previously existing debt or obligation.\u201d (333 F.2d at p. 483.) The court then looked to an early state court decision construing the Thirteenth Amendment, Tyler v. Heidorn (N.Y. Ch. 1866) 46 Barb. Ch. 439, 458, where the court said: \u201c \u2018The term involuntary servitude, in my opinion, is substantially synonymous with slavery, though it may perhaps be regarded as slightly more comprehensive, and as embracing every thing under the name of servitude, though not denominated slavery, which gives to one person the control and ownership of the involuntary and compulsory services of another against his will and consent.\u2019 \u201d (333 F.2d at pp. 484-485.) After considering the Supreme Court\u2019s construction of the term in the Slaughter-House Cases (1873) 83 U.S. (16 Wall.) 36 [21 L.Ed. 394] and Butler v. Perry, supra, 240 U.S. 328, the court concluded: \u201c[T]he prime purpose of those who outlawed \u2018involuntary servitude\u2019 in the predecessors of the 13th Amendment, in the Amendment itself, and in statutes enacted to enforce it, was to abolish all practices whereby subjection having some of the incidents of slavery was legally enforced, either directly, by a state\u2019s using its power to return the servant to the master . . . or indirectly by subjecting persons who left the employer\u2019s service to criminal penalties. . . . [A] holding in involuntary servitude means to us action by the master causing the servant to have, or to believe he has, no way to avoid continued service or confinement . . . not a situation where the servant knows he has a choice between continued service and freedom, even if the master has led him to believe that the choice may entail consequences that are exceedingly bad.\u201d (333 F.2d at pp. 485-486, fn. omitted.)\nProfessor Alvins, after his review of pre-Civil War cases, constitutions, and legislation in which the term was used, concluded: \u201cFrom the above two cases [Phoebe v. Jay (1828) 1 Ill. 268 and Matter of Clark (Ind. 1821) 1 Black. 134] it can be seen that the words \u2018involuntary servitude,\u2019 as found in the Northwest Ordinance, and incorporated into the state constitutions of Illinois, Indiana, Michigan, and Ohio, have their ordinary and natural meaning. They mean service or labor which is not, at all times, performed voluntarily, and without any legal or other compulsion. The agreement to serve must be entered into without coercion, and must be completed without coercion. The provision, in short, banned any sanctions which compelled one person to work for another, for however short a period of time.\u201d (Alvins, supra, 49 Cornell L.Q. at p. 232.)\nAs the authorities reviewed above demonstrate, the court\u2019s approach in cases of alleged involuntary servitude has been contextual. No single definition of the term has evolved and each situation must be examined to determine if it bears the indices of peonage or slavery. To date however, neither the Supreme Court nor any state court that has enforced a child support order has suggested that undertaking gainful employment in order to avoid sanctions for violation of a valid child support order is analogous to the peonage or involuntary servitude prohibited by the Thirteenth Amendment. Employment chosen by the employee which the employee is free to leave, either in favor of another employer or if the working conditions are objectively intolerable, is simply not \u201cakin to peonage.\u201d It does not become so because a person would prefer not to work but must do so in order to comply with a legal duty to support the person\u2019s children. As the court said in Immediato v. Rye Neck School Dist., supra, 73 F.3d at page 459: \u201cIn application, courts have consistently found the involuntary servitude standard is not so rigorous as to prohibit all forms of labor that one person is compelled to perform for the benefit of another. The Thirteenth Amendment does not bar labor that an individual may, at least in some sense, choose not to perform, even where the consequences of that choice are \u2018exceedingly bad.\u2019 \u201d\nOur conclusion is consistent with decisions of lower federal courts which have addressed the issue in criminal cases charging defendants with holding other persons in slavery or involuntary servitude in violation of federal law. (See, e.g., United States v. Mussry (9th Cir. 1984) 726 F.2d 1448, 1453.)\nThe United States Court of Appeals for the Third Circuit; in Steirer by Steirer v. Bethlehem Area School Dist., supra, 987 F.2d 989, 1000, recognized that the Supreme Court and other circuits have taken a \u201ccontextual approach\u201d in assessing whether compelled labor constitutes involuntary servitude. It concluded that in such assessments the courts have confined the Thirteenth Amendment to conditions that \u201care truly \u2018akin to African slavery.\u2019 \u201d (Ibid.) Thus, in U.S. v. King (6th Cir. 1988) 840 F.2d 1276, members of a religious sect were found to have violated 18 United States Code section 1584 through the use and threats of use of physical force to compel children to perform labor. In United States v. Booker (4th Cir. 1981) 655 F.2d 562, involuntary servitude was found where migrant farm workers were forbidden to leave a labor camp without paying their debts, and the edict was enforced by threats of physical harm, actual infliction of physical injury, and the forced return of those who left. By contrast, imposing an obligation on an attorney to serve without compensation under court appointment in some cases is not involuntary servitude since the obligation to serve indigents is an ancient, established tradition which an attorney accepts as a condition of practicing law (United States v. 30.64 Acres of Land, supra, 795 F.2d 796, 800), and compelling a sheriff to comply with federal law mandating background checks of purchasers of firearms is not involuntary servitude since the obligation is imposed on the officeholder, not the incumbent, who can always resign the office and avoid the obligation. (Mack v. U.S. (9th Cir. 1995) 66 F.3d 1025,1034.)\nWhen, as here, however, the person claiming involuntary servitude is simply expected to seek and accept employment, if available, and is free to choose the type of employment and the employer, and is also free to resign that employment if the conditions are unsatisfactory or to accept other employment, none of the aspects of \u201cinvoluntary servitude\u201d which invoke the need to apply a contextual approach to Thirteenth Amendment analysis are present. There is no \u201cservitude\u201d since the worker is not bound to any particular employer and has no restrictions on his freedom other than the need to comply with a lawful order to support a child. Working to earn money to support a child is not involuntary servitude any more than working in order to pay taxes. Failure to do either may subject one to civil and criminal penalties, but that compulsion or incentive to labor does not create a condition of involuntary servitude.\nBrent cites no authority and we find none that supports a conclusion that the Thirteenth Amendment precludes imposition of either contempt sanctions or criminal penalties for violation of a criminal child support statute when the violation is the result of a willful failure to seek and/or accept employment when employment is necessary to comply with a support obligation. In Commonwealth v. Pouliot, supra, 292 Mass. 229, 231-232 [198 N.E. 256, 257], the Massachusetts Supreme Court rejected a claim like that made here deeming this type of obligation to be one of the exceptional forms of service, and holding that \u201c[t]he obligation of a husband and father to maintain his family, if in any way able to do so, is one of the primary responsibilities established by human nature and by civilized society.\u201d Consistent with our understanding of the Thirteenth Amendment and our conclusion that whatever compulsion to labor there may be here it does not create a condition akin to peonage, Professor Alvins comments about that decision: \u201cOf course, this case does not hold that the husband is required to perform any particular kind of work to support his family. He may choose any work and any employer, if able. But if nothing else presents itself, he must work at what he can get.\u201d (Alvins, supra, 49 Cornell L.Q. at p. 239.)\nBrent relies on Todd, Brown, Jennings, and Pollock, but he does not acknowledge that neither Pollock nor any other Supreme Court decision hqlds that a condition of involuntary servitude exists when a person is free to choose and to leave the service of his or her employer, and is bound only to seek and accept employment when necessary to enable that person to fulfill a parental child support obligation. Because Tamara emphasizes the special parental support obligation as a basis for overruling Todd, Brent argues that a child support obligation should not be recognized as an exception to a rule otherwise \u201cuniversally applicable\u201d to the enforcement of monetary obligations. As we have shown, however, the rule is not as broad as Brent would have it. The obligation to support a child is not a contractual obligation entered into with knowledge that neither specific performance of personal services nor payment of a resulting debt may be enforced by imprisonment. Instead, parenthood is a status which is accompanied by a legally enforceable obligation to support one\u2019s child or children. The obligation to comply with a child support order and to work if necessary to do so does not constitute involuntary servitude.\nB. Article I, section 6.\nArticle I, section 6, provid\u00e9s: \u201cSlavery is prohibited. Involuntary servitude is prohibited except to punish crime.\u201d When considering involuntary servitude issues we have assumed that the protection extended by article I, section 6, is coextensive with that accorded by the Thirteenth Amendment. (See, e.g., Johnson v. Calvert (1993) 5 Cal.4th 84, 96 [19 Cal.Rptr.2d 494, 851 P.2d 776].) While the parties do not contend otherwise, we have examined the history of article I, section 6, and find nothing contrary to that assumption.\nThe proscription of involuntary servitude appeared in the California Constitution of 1849 as section 18 of article I. Article I, former section 18 read: \u201cNeither slavery, nor involuntary servitude, unless for the punishment of crime, shall ev\u00e9r be tolerated in this State.\u201d\nThe measure was inserted into the draft of the \u201cDeclaration of Rights\u201d during consideration of article I by the convention sitting as a committee of the whole. There was no debate at that time or when the convention itself approved it. (Rep. of Debates in the Convention of Cal. on Formation of the State Constitution (1850) pp. 43, 86 (hereafter 1849 Debates); see also Grodin et al., The California State Constitution: A Reference Guide (1993) pp. 7, 45.)\nAt the 1878 Constitutional Convention a proposal was made to change the language to conform to that of the Thirteenth Amendment by adding after \u201ccrime\u201d the words \u201cof which the party has been duly convicted.\u201d The explanation of Mr. Van Dyke, the proponent, reflects an assumption that the two provisions were coextensive. Mr. Van Dyke stated that the purpose of the change \u201cwas to make it conform to the language of the thirteenth amendment of the Constitution of the United States . . . . That language is taken from the Constitution of Alabama. I call attention of-the members to the fact that there is no such thing as slavery for the' punishment of crimes, which is the way it stands in the old section. It has reference to slavery as well as to involuntary servitude, so we thought best to put it in this form, that there shall be no form of slavery in this State. . . . There is no such thing as \u2018slavery for the punishment of crime.\u2019 It means involuntary servitude for the punishment of crime.\u201d (1 Debates & Proceedings, Cal. Const. Convention 1878-1879, p. 270.) Mr. Edgerton opposed the motion only because he thought the 1849 provision was clear, stating: \u201cThis Convention will do well to adhere as strictly as may be with safety to the language, text, and spirit of the old Constitution; to depart from it in no instance, unless there is some real necessity for the change. The old section ... is precisely the same thing, and with due respect to the gentlemen it is much more aptly expressed in the old Constitution, and I hope it will be adopted.\u201d (Ibid.) The draft provision, in its original form, was approved with no further debate. (Ibid.) Again there was no debate when the provision was read again and finally adopted by the convention. (3 Debates & Proceedings, Cal. Const. Convention 1878-1879, pp. 1188, 1425-1426, 1491, 1521.)\nWe conclude, therefore, that article I, section 6 of the California Constitution, affords Brent no greater rights than does the Thirteenth Amendment to the federal Constitution. The California Constitution does not prohibit the imposition of contempt or criminal penalties on a parent who willfully refuses to seek employment when employment is necessary to enable the parent to support the parent\u2019s child or children.\nIV\nImprisonment for Debt\nTamara also contends that the prohibition of imprisonment for debt found in article I, section 10 of the California Constitution (hereafter article I, section 10) does not support application of the Todd holding to child support obligations. We agree.\nArticle I, section 10 states in pertinent part: \u201cA person may not be imprisoned in a civil action for debt or tort, or in peacetime for a militia fine.\u201d\nIt has long been settled that this provision does not apply to imprisonment for crime. \u201cImprisonment for debt, as such imprisonment is defined in our constitutional guaranties, is necessarily imprisonment in a civil action for debt. As such imprisonment existed in the English common law, it was a provisional remedy strictly analogous to the present-day remedy of attachment of goods. It is against such attachments that the constitutional guaranties against imprisonment for debt are directed. They have no application whatever to imprisonment for crime, and legislative bodies are free to provide for punishment by imprisonment of offenders who commit acts denominated by the said legislative bodies as offenses against the public, provided, of course, that other constitutional limitations are not violated.\u201d (In re Nowak (1921) 184 Cal. 701, 708-709 [195 P. 402].)\nMore recently, in In re Trombley (1948) 31 Cal.2d 801 [193 P.2d 734] (Trombley), this court considered the application of the prohibition of imprisonment for debt in what was then section 15 of article I of the California Constitution to Labor Code section 216, subdivision (a), which makes it a crime for an employer who has the ability to pay wages to employees to willfully refuse to do so. The Constitution then provided: \u201cNo person shall be imprisoned for debt in any civil action, on mesne or final process, unless in cases of fraud, nor in civil actions for torts, except in cases of willful injury to person or property. . . .\u201d (Cal. Const., art. I, former \u00a7 15.) We stated that while former section 15 expressly applied only to civil actions, we would examine any statute which makes nonpayment of an obligation a crime in light of the constitutional provision to ensure that the constitutional prohibition of imprisonment for debt is not circumvented by mere form. We then examined subdivision (a) of Labor Code section 216 to determine if the conduct it described came within the fraud exception.\n\u201cThe word \u2018wilfully\u2019 as used in criminal statutes implies a purpose or willingness to commit the act (Pen. Code, \u00a7 7, subd. 1), and although it does not require an evil intent, it implies that the person knows what he is doing [,] intends to do what he is doing and is a free agent. [Citations.] Subdivision (a), construed together with the Penal Code definition of the word \u2018wilful,\u2019 makes it a crime for an employer having the ability to pay, knowingly and intentionally to refuse to pay wages which he knows are due.\u201d (31 Cal.2d at pp. 807-808.) We then considered whether this type of conduct could be punished by imprisonment and held that it could.\n\u201cThe historical background of section 15 of article I and similar constitutional guaranties of other states clearly shows that the provisions were adopted to protect the poor but honest debtor who is unable to pay his debts, and were not intended to shield a dishonest man who takes an unconscionable advantage of another. (I Debates and Proceedings of the Constitutional Convention, 1878-1879, 265-268; Code Civ. Proc., \u00a7 715; Gault v. Gault [(1932)] 112 N.J.Eq. 41 [163 A. 139]; see Clark v. State [(1908)] 171 Ind. 104 [84 N.E. 984, 16 Ann.Cas. 1229].) It has long been recognized that wages are not ordinary debts, that they may be preferred over other claims, and that, because of the economic position of the average worker and, in particular, his dependence on wages for the necessities of life for himself and his family, it is essential to the public welfare that he receive his pay when it is due. [Citations.] An employer who knows that wages are due, has [the] ability to pay them, and still refuses to pay them, acts against good morals and fair dealing, and necessarily intentionally does an act which prejudices the rights of his employee. Such conduct amounts to a \u2018case of fraud\u2019 within the meaning of the exception to the constitutional prohibition and may be punished-by statute.\u201d (31 Cal.2d at pp. 809-810.)\nArticle I, section 10 no longer includes an express fraud exception to its prohibition of imprisonment for debt. That change has no substantive effect on the scope of the prohibition, however, and the fraud exception is still recognized. (People v. Bell (1996) 45 Cal.App.4th 1030, 1043-1044 [53 Cal.Rptr.2d 156]; Central Delta Water Agency v. State Water Resources Control Bd. (1993) 17 Cal.App.4th 621, 639 [21 Cal.Rptr.2d 453].) The obligation to pay child support, one which arises out of both statute and court order, is indistinguishable for purposes of the fraud exception to article I, section 10, from the obligation to pay wages.\nFamily support obligations are not ordinary debts subject to the constitutional prohibition of imprisonment for debt. (Bradley v. Superior Court (1957) 48 Cal.2d 509, 519 [310 P.2d 634] [\u201c[A] court may . . . punish by imprisonment as a contempt the willful act of a spouse (or former spouse) who, having the ability and opportunity to comply, deliberately refuses to obey a valid order to pay alimony or an allowance for the support of the other spouse (or former other spouse). It is held that the obligation to make such payments is not a \u2018debt\u2019 within the meaning of the constitutional guaranty against imprisonment for debt. (Miller v. Superior Court (1937), supra, 9 Cal.2d 733, 737 [72 P.2d 868]; Ex parte Spencer (1890) 83 Cal. 460, 465 . . . .\u201d]; see also Ex parte Perkins (1861) 18 Cal. 60, 64 [\u201cThe husband is bound to support the wife, yet this duty is an imperfect obligation which is not technically a debt.\u201d]; see also In re Fontana (1972) 24 Cal.App.3d 1008, 1010 [101 Cal.Rptr. 465]; In re Hendricks (1970) 5 Cal.App.3d 793, 796 [85 Cal.Rptr. 220].)\nEven were the obligation considered a debt, however, the Trombley rationale would be applicable. Children are dependent on their parents for the necessities of life and it is essential to the public welfare that parents provide support with which to care for their needs. To paraphrase the Trombley court, a parent who knows that support is due, has the ability to earn money to pay that support, and still willfully refuses to seek and accept available employment to enable the parent to meet the support obligation acts against fundamental societal norms and fair dealing, and necessarily intentionally does an act which prejudices the rights of his children. This conduct would fall within the fraud exception to the constitutional prohibition of imprisonment for debt. (See also People v. Neal C. Oester, Inc. (1957) 154 Cal.App.2d Supp. 888, 891-892 [316 P.2d 784] [person who is willfully financially unable to comply with statutory obligation to pay over withheld taxes is within fraud exception].)\nWe conclude therefore, that neither the constitutional prohibition of involuntary servitude nor the bar to imprisonment for debt precludes imposition of a contempt or criminal sanction on a parent who, having the ability to do so, willfully fails to pay court-ordered child support, or when necessary to make payment possible willfully fails or refuses to seek and accept available employment for which the parent is suited by virtue of education, experience, and physical ability. To the extent that its application in the enforcement of child support obligations may be inconsistent with this conclusion, Todd, supra, 119 Cal. 57, is disapproved.\nV\nLegislative Authorization\nWe also reject Brent\u2019s claim that express legislative authorization should be required before a contempt sanction is permitted in these circumstances. This claim needs little discussion. Express statutory authorization for both contempt sanctions and criminal penalties already exists for any willful violation of a court order. (Code Civ. Proc., \u00a7 1209 et seq.; Pen. Code, \u00a7 166, subd. (a)(4).) Inasmuch as the Legislature has expressly authorized the court to consider earning capacity in making a child support order if doing so is in the best interests of the child (Fam. Code, \u00a7 4058, subd. (b)), there can be no question but that the Legislature intends that that parental ability to work in order to support a child be considered in any enforcement action. We will not presume that the Legislature intended to leave the courts powerless to enforce orders expressly authorized by Family Code section 4058, subdivision (b). Rather, the presumption is that the Legislature is aware that violation of a court order is punishable as a contempt and intended that violation of an order made pursuant to Family Code section 4058, subdivision (b), be punished in the same manner as any other contempt based on violation of a court order.\nIn Family Code section 4505 the Legislature has also expressed a clear intent that parents who default on a child support obligation be compelled to seek employment when necessary to meet that obligation. That section permits \u201ca court [to] require a parent who alleges that the parent\u2019s default in a child or family support order is due to the parent\u2019s unemployment to submit to the appropriate child support enforcement agency or any other entity designated by the court, including, but not limited to, the court itself, each two weeks, or at a frequency deemed appropriate by the court, a list of at least five different places the parent has applied for employment.\u201d {Ibid.) In addition, \u201ca court may require either parent to attend job training, job placement and vocational rehabilitation, and work programs ... in order to enable the court to make a finding that good faith attempts at job training and placement have been undertaken by the parent.\u201d (Fam. Code, \u00a7 3558.) A contempt penalty for violation of a child support order when inability to comply results from failure to seek and accept available employment consistent with the parent\u2019s abilities is, therefore, allowed by statute. No additional legislative action is needed to authorize the court to impose contempt sanctions.\nMoreover, imposition of contempt or criminal sanctions for violation of a child support order is not limited to cases in which a parent\u2019s refusal to seek or accept employment is for the purpose of disabling the parent from acquiring the ability to comply with parental support obligations. As we noted in In re Marriage of Simpson (1992) 4 Cal.4th 225, 233 [14 Cal.Rptr.2d 411, 841 P.2d 931], the statutory authority to consider earning capacity when fixing the amount a parent should be ordered to pay for the support of a child does not restrict the trial court\u2019s discretion in that manner.\nWhile in Simpson it was unnecessary for the court to consider whether the court\u2019s authority to consider earning capacity was limited to cases in which a bad faith effort to avoid the parental obligation was established, the Court of Appeal has since done so and concluded that such a limitation would be contrary to public policy. \u201cA parent\u2019s motivation for reducing available income is irrelevant when the ability and opportunity to adequately and reasonably provide for the child are present. [Citation.] [ft Public policy supports our conclusion. Because children\u2019s interests are a top priority (Fam. Code, \u00a7 4053, subd. (a)) and payment of appropriate support is a parent\u2019s primary obligation (Fam. Code, \u00a7 4053, subds. (a) & (d)), a child support obligation \u2018 \u201cmust be taken into account whenever an obligor wishes to pursue a different lifestyle or endeavor. . . . [C]hild . . . support [is] an overhead which must be paid first before any other expenses. ... [A payor does] not have the right to divest himself [or herself] of his [or her] earning ability at the expense of . . . minor children.\u201d \u2019 (In re Marriage of Ilas (1993) 12. Cal.App.4th 1630, 1635 [16 Cal.Rptr.2d 345]; see also In re Marriage of Muldrow (1976) 61 Cal.App.3d 327, 333 [132 Cal.Rptr. 48]; Baron v. Baron [(1970)] 9 Cal.App.3d 933 [88 Cal.Rptr. 404].)\u201d (In re Marriage of Padilla (1995) 38 Cal.App.4th 1212, 1218 [45 Cal.Rptr.2d 555], fns. omitted.)\nWe agree with the Padilla court and thus decline to read into Family Code section 4058, subdivision (b), any limitation on the discretion vested in the trial court to consider earning capacity in determining the appropriate amount of child support when doing so would be in the child\u2019s best interests. That being so, a contempt sanction or criminal penalty may be imposed for violation of a support order that is based on earning capacity when inability to comply with the order is caused in whole or in part by the parent\u2019s willful failure to seek and accept employment.\nVI\nBurden of Proof\nAs noted earlier, Tamara took the position, and the trial court agreed, that inability to comply with a support order is an affirmative defense. The trial court based its contempt judgment on evidence that the support order had been made, Brent had notice of the order, an inference that Brent must have had some income to meet those needs not met by his mother, and its observation that Brent had the ability to earn money to pay something toward his support obligation. Brent had argued that he needed only to raise the question of ability to comply in order to shift to Tamara the burden of presenting evidence sufficient to prove beyond a reasonable doubt that he had the present financial ability to comply with the order.\nBrent\u2019s argument reflects a basic misunderstanding of the allocation of burden in support proceedings. Ability to comply with a support order is not an element of the contempt which must be proven beyond a reasonable doubt by the petitioner. Inability to comply is an affirmative defense which must be proven by a preponderance of the evidence by the alleged contemner.\nWe observe initially that assigning the burden to prove an affirmative defense by a preponderance of the evidence to a defendant in a criminal proceeding, and thus to an alleged contemner in a criminal contempt proceeding, is constitutionally permissible. The Supreme Court so held in Martin v. Ohio (1987) 480 U.S. 228 [107 S.Ct. 1098, 94 L.Ed.2d 267], when it considered the validity under the due process clause of the Fourteenth Amendment of an Ohio statute pursuant to which self-defense was an affirmative defense in a prosecution for murder. Affirmative defenses under Ohio law were those in which \u201c \u2018an excuse or justification [was] peculiarly within the knowledge of the accused, on which he can fairly be required to adduce supporting evidence.\u2019 \u201d (480 U.S. at p. 230 [107 S.Ct. at p. 1100].) The high court held that since the state did not preclude the jury from considering self-defense evidence in determining whether there was a reasonable doubt that any element of the offense had been proven, it was permissible to impose on the defendant the burden of proving self-defense by a preponderance of the evidence. (Id. at pp. 233-234 [107 S.Ct. at p. 1102]; see also People v. Tewksbury (1976) 15 Cal.3d 953, 963-965 [127 Cal.Rptr. 135, 544 P.2d 1335].)\nThe rule applied by the high court was consistent with the court\u2019s earlier decision in Patterson v. New York (1977) 432 U.S. 197 [97 S.Ct. 2319, 53 L.Ed.2d 281]. There the court considered a New York law that placed the burden on a murder defendant to prove an affirmative defense of extreme emotional disturbance by a preponderance of the evidence in order to reduce the offense to manslaughter. The court emphasized, as it did again in Martin v. Ohio, supra, 480 U.S. at page 232 [107 S.Ct. at page 1101], that defining the elements of an offense and the procedures, including the burdens of producing evidence and of persuasion, are matters committed to the state. A state\u2019s decision in that regard does not offend the due process clause \u201cunless \u2018it offends some principle of justice so rooted in the traditions and conscience of our people as to be ranked as fundamental.\u2019 \u201d (Patterson v. New York, supra, 432 U.S. at p. 202 [97 S.Ct. at p. 2322].) Thus the state may not label as an affirmative defense a traditional element of an offense and thereby make a defendant presumptively guilty of that offense unless the defendant disproves the existence of the element. (Id. at pp. 210, 211, fn. 13 [97 S.Ct. at p. 2327]; see also Mullaney v. Wilbur (1975) 421 U.S. 684 [95 S.Ct. 1881, 44 L.Ed.2d 508].) Due process does not require that the state prove the nonexistence of a constitutionally permissible affirmative defense, however. (432 U.S. at p. 210 [97 S.Ct. at p. 2327].)\nThe California Legislature has made inability to pay\u2014which encompasses both present financial inability and inability to obtain remunerative employment in order to pay\u2014an affirmative defense. Proof of ability to pay is not an element of a contempt based on a failure to comply with a child support order. Code of Civil Procedure section 1209.5 makes this allocation of the burden: \u201cWhen a court of competent jurisdiction makes an order compelling a parent to furnish support or\u201e necessary food, clothing, shelter, medical attendance, or other remedial care for his or her child, proof that the order was made, filed, and served on the parent or proof that the parent was present in court at the time the order was pronounced and proof that the parent did not comply with the order is prima facie evidence of a contempt of court.\u201d The United States Supreme Court has confirmed that whether ability to comply is to be an element of the contempt or an affirmative defense, and whether Code of Civil Procedure section 1209.5 shifts the burden of persuasion or simply imposes a burden of producing some evidence showing inability to comply are questions of state law. (Hicks v. Feiock (1988) 485 U.S. 624, 629 [108 S.Ct. 1423, 1428, 99 L.Ed.2d 721].)\nAs the Court of Appeal explained on remand of the Feiock matter from the Supreme Court, ability to pay has traditionally been considered an affirmative defense in contempt proceedings.\n\u201cFor many years in California ability to pay has been considered, without much analysis, to be a matter of defense in contempt proceedings. (Lyon v. Superior Court (1968) 68 Cal.2d 446, 451 [67 Cal.Rptr. 265, 439 P.2d 1]; In re McCarty (1908) 154 Cal. 534, 537 [98 P. 540]; Galland v. Galland (1872) 44 Cal. 475, 478 ; Lyons v. Municipal Court (1977) 75 Cal.App.3d 829, 838 [142 Cal.Rptr. 449]; Martin v. Superior Court [(1971]) 17 Cal.App.3d 412, 417 [95 Cal.Rptr. 110]; Sorell v. Superior Court (1967) 248 Cal.App.2d 157, 161 [56 Cal.Rptr. 222]; . . .)\n\u201cThis approach is consistent with legislative intent, constitutional law, and common sense. When this case was first before this court, the parties and the court all assumed that [Code of Civil Procedure] section 1209.5 dealt with an evidentiary presumption. It does not.\n\u201cThe section was enacted in response to Warner v. Superior Court [(1954)] 126 Cal.App.2d 821 [273 P.2d 89]. (Rev. of 1955 Code Legislation (U. of Cal. Ext., 1955) p. 129.) Warner held that ability to pay was an element of contempt which had to be alleged in the affidavit and proved by the petitioner in contempt proceedings. The Legislature\u2019s purpose in enacting the section was to nullify Warner insofar as it made ability to pay an element.\n\u201cThe language of the statute strongly suggests this is true. Rather than say that \u2018ability to pay\u2019 shall be presumed from proof of the basic facts, the section states that proof of the order, knowledge of it, and noncompliance \u2018shall be prima facie evidence of a contempt of court.\u2019 ([Code Civ. Proc.,] \u00a7 1209.5.) In other words, proof of these basic facts proves the entire contempt. Once the contempt is proved any excuse or justification, such as ability to pay, is a matter of defense. We must adhere to this plain meaning of the statute.\u201d (In re Feiock (1989) 215 Cal.App.3d 141, 146-147 [263 Cal.Rptr. 437], fns. omitted.)\nWe agree with the Feiock court\u2019s further observation that this allocation of the burden in a child support contempt proceeding is reasonable.\nThe Legislature\u2019s decision that ability to comply should not be an element of a child support contempt offense, and to permit the contemner to escape punishment if inability is established, reflects a policy like those underlying the rule of convenience made applicable to many defenses that are dependent on information or evidence accessible to or in the control of the defendant. (See generally, 1 Witkin, Cal. Evidence (3d ed. 1986) Burden of Proof and Presumptions, \u00a7 149 et seq., p. 129 et seq.) As the court recognized in Feiock. \u201cThe contemner is the person in the best position to know whether inability to pay is even a consideration in the proceeding and also has the best access to evidence on the issue, particularly in cases of self-employment. Considerations of policy and convenience have led courts to sanction placement of the burden of establishing a defense on defendants under similar circumstances. (People v. Babbitt [(1988)] 45 Cal.3d 660, 693 [248 Cal.Rptr. 69, 755 P.2d 253] [unconsciousness]; People v. Vogel (1956) 46 Cal.2d 798, 803 [299 P.2d 850] [good faith marriage in bigamy prosecution]; People v. Wells (1938) 10 Cal.2d 610, 617 [76 P.2d 493] [mitigation in homicide prosecution]; People v. Yoshimura (1979) 91 Cal.App.3d 609, 626 [154 Cal.Rptr. 314] [permit for otherwise unlawful articles];. People v. Condley (1977) 69 Cal.App.3d 999, 1013 [138 Cal.Rptr. 515] [escape due to necessity].)\u201d (In re Feiock, supra, 215 Cal.App.3d at pp. 147-148, fn. omitted.)\nAlthough the Feiock court correctly recognized that ability to pay is not an element of the contempt offense, it went on to state that the alleged contemner need only raise the issue of ability to pay and that the petitioner must then prove the contempt beyond a reasonable doubt, including ability to pay. (In re Feiock, supra, 215 Cal.App.3d at p. 148.) Because ability to pay is not an element of the child support contempt offense, we do not agree and disapprove In re Feiock, supra, 215 Cal.App.3d 141, in that respect. As the court had earlier acknowledged, the elements of this contempt are only a valid court order, the alleged contemner\u2019s knowledge of the order, and noncompliance. If the petitioner proves those elements beyond a reasonable doubt the violation is established. He or she need go no farther. To prevail on the affirmative defense of inability to comply with the support order, the contemner must prove such inability by a preponderance of the evidence.\nWe see no constitutional impediment to the Legislature\u2019s creation of a contempt offense for failure to support a child in which ability to pay is not an element. The ability of the parent to pay the amount of support ordered has been determined by the court that made the order. (Fam. Code, \u00a7 4050 et seq.) The nonsupporting parent has been given the opportunity to offer evidence on the question and to challenge the order in the appellate court. He or she is also afforded the opportunity to seek modification of the order if circumstances change making compliance difficult or impossible. (Fam. Code, \u00a7\u00a7 3651, 3680, 4010.) The contempt penalty for failure to comply with the support order is limited to five days in jail and a $1,000 fine for each monthly payment that is not made in full. (Code Civ. Proc., \u00a7\u00a7 1218, 1218.5.) The offense is comparable to a \u201cstrict liability\u201d regulatory or \u201cpublic welfare\u201d offense in this regard (see People v. Chevron Chemical Co. (1983) 143 Cal.App.3d 50, 52-54 [191 Cal.Rptr. 537]), but unlike some regulatory offenses, the contemner may escape liability by establishing an affirmative defense. Under these circumstances the omission of an element of willfulness does not offend due process. (Cf. Lambert v. California (1957) 355 U.S. 225, 228 [78 S.Ct. 240, 242-243, 2 L.Ed.2d 228].)\nVII\nDisposition\nNonetheless, the judgment of the Court of Appeal must be affirmed. Our disapproval of Todd insofar as it might apply to child support orders, and of In re Feiock insofar as that decision placed the burden on a petitioner to prove that a nonsupporting parent had the ability to pay may reasonably be seen as both an unanticipated expansion of the law of contempt in the child support context and a change in the evidentiary burden of which Brent had no notice at the.time of trial. Neither rule may be retroactively applied therefore.\nWhile we sympathize with Justice Kennard\u2019s preference for upholding the contempt order in this case, due process concerns preclude adoption of the course she proposes. It is true that Todd dealt with a spousal support order. Nonetheless no basis for distinguishing child support orders was apparent at the time Todd was decided, and the Court of Appeal in this case believed Todd to be controlling and there was no contrary authority from which we could imply that Brent knew otherwise. We are unwilling to assume as Justice Kennard does that because the Legislature has authorized a court to require nonsupporting parents to demonstrate that efforts have been made to find employment, Brent should have known in advance of our decision today, and in a case in which no such order was made, that Todd was inapplicable and that a court does have the authority to hold a nonsupporting parent whose inability to comply with a child support order in contempt because the parent failed to seek employment. The effect would be to make conduct that was not subject to criminal contempt sanctions at the time it was committed contemptuous. This we may not do.\nMoreover, Brent reasonably relied on In re Feiock, which we disapprove in part only today, for his belief that having raised the issue of inability to pay the burden shifted to Tamara to prove that he could have obtained employment in order to comply with the support order.\nDue process precludes retroactive application of either rule. Like retroactive application of an \u201cunforeseeable and retroactive judicial expansion of\u2019 a statute (Bouie v. City of Columbia (1964) 378 U.S. 347, 352 [84 S.Ct. 1697, 1702, 12 L.Ed.2d 894]), retroactive application of a decision disapproving prior authority on which a person may reasonably rely in determining what conduct will subject the person to penalties, denies due process. Brent could reasonably have relied on Todd for a belief that he could not be compelled to find work in order to make it possible to comply with the child support order. Upholding the contempt sanction here would also have the effect of depriving Brent of an affirmative defense available at the time of the alleged contempt by adding another element\u2014inability to find employment\u2014 thereby expanding the scope of the contempt after its commission. (Collins v. Youngblood (1990) 497 U.S. 37, 49 [110 S.Ct. 2715, 2722, 111 L.Ed.2d 30].) This, top, would be forbidden by the ex post facto clause and thus denies due process if accomplished by retroactive application of a new judicial decision.\nMoreover, our partial disapproval of In re Feiock imposes on the alleged contemner the burden of proof of inability to pay. Under In re Feiock, an alleged contemner was only required to offer sufficient evidence to raise the issue of inability to pay. He did not have to prove inability to pay or to find employment in order to do so. The affirmative defense was established once the issue of ability to pay was raised unless the petitioner proved ability to pay. Due process also precludes retroactive application of such a rule. It may be constitutionally permissible to alter the rules of evidence and burdens of proof after the commission of an offense. (See Collins v. Youngblood, supra, 497 U.S. at p. 43, fn. 3 [110 S.Ct. at pp. 2719-2720].) However, to state a new rule on appeal after trial by holding that a defendant has a burden of proof on the ability-to-pay element of the affirmative defense and to apply the new rule retroactively to a trial at which the defendant did not have notice of the change is not permissible.\nThe judgment of the Court of Appeal is affirmed.\nGeorge, C. J., Mosk, J., Werdegar, J., Chin, J., and Brown, J., concurred.\n\u201cA proceeding for the punishment of an indirect contempt is commenced by the presentation of an affidavit setting forth the alleged contemptuous acts. (Code Civ. Proc., \u00a7 1211.) The affidavit is in effect a complaint, frames the issues before the court and is a jurisdictional prerequisite to the court\u2019s power to punish.\u201d (In re Gould (1961) 195 Cal.App.2d 172, 175 [15 Cal.Rptr. 326].)\nThe number of separate contempt counts appears to exceed the current statutory limit. Effective January 1, 1995, the statute of limitations for contempt for failure to pay child support is three years from the date that each payment is due and a separate contempt count may be stated for each month for which payment is not made in full. (See Code Civ. Proc., \u00a7 1218.5.)\nWe deem the minute orders reflecting these two rulings together to be the \u201cjudgment of contempt\u201d in this matter. Code of Civil Procedure section 1218 provides that the finding of contempt is to be incorporated into the judgment of contempt (Reifler v. Superior Court (1974) 39 Cal.App.3d 479, 484 [114 Cal.Rptr. 356]), however. We therefore disapprove the practice reflected here. Moreover, while an indirect contempt judgment need not recite the court\u2019s factual findings as a jurisdictional prerequisite, those findings should be specifically recited orally or in the judgment to assist a reviewing court in determining if the evidence is sufficient to support the judgment of contempt.\nCode of Civil Procedure section 1211, subdivision (a), which governs contempt committed in the immediate view and presence of the court, provides that a contempt order must recite the facts which occurred in the court\u2019s presence on which the contempt judgment is based. For indirect contempts such as this, the facts must be recited- in the affidavit of the party seeking the contempt citation. (Ibid.) That affidavit may be amended. (Code Civ. Proc., \u00a7 1211.5.) If there is no objection to the sufficiency of the affidavit, \u201cjurisdiction of the subject matter shall not depend on the averments of such affidavit or statement, but may be established by the facts found by the trial court to have been proved at such hearing, and the court shall cause the affidavit or statement to be amended to conform to proof.\u201d (Code Civ. Proc., \u00a7 1211.5, subd. (a).) Since there was no amendment of Tamara\u2019s affidavit, we necessarily infer .that the court found true the facts recited in that affidavit. That affidavit did not allege that Brent had the ability to work, that suitable employment was available in the area in which he lived, or that he had refused the opportunity to engage in such employment.\nFailure to recite, either orally or in its judgment of contempt, sufficient facts to show the basis for that finding, even in an indirect contempt, makes review of an indirect contempt judgment more difficult, however. The court is forced to examine the record to determine if the evidence supports any of the possible bases for a contempt finding reflected in the factual recitals of the affidavit. For that reason, although express findings are not a jurisdictional prerequisite to a judgment of indirect contempt, we do expect the court to recite a factual basis for its judgment, grounded in the evidence, orally or in the judgment. (See, e.g., Ross v. Superior Court (1977) 19 Cal.3d 899, 904, fn. 4 [141 Cal.Rptr. 133, 569 P.2d 727].)\nAs this matter involves only a child support obligation, we have no occasion to consider whether Todd should be overruled in toto.\nThe Thirteenth Amendment was ratified in 1865. Vermont was the first state to ban involuntary servitude, doing so almost a century before the Thirteenth Amendment was adopted. The Vermont Constitution of 1777 declared: \u201c[N]o male person, bom in this country, or brought from over sea, ought to be holden by law, to serve any person, as a servant, slave or apprentice, after he arrives to the age of twenty-one years, nor female, in like manner after she arrives to the age of eighteen years, unless they are bound by their own consent, after they arrive to such age, or bound by law, for the payment of debts, damages, fines, costs, or the like.\u201d Ohio (Ohio Const. (1802), art. VIH, \u00a72), Indiana (Ind. Const. (1816), art. 11, \u00a77), Hlinois (HI. Const. (1818), art. VI, \u00a7 1), and Michigan (Mich. Const. (1835), art. XI, \u00a7 1) followed with similar provisions. Some state constitutions, while prohibiting slavery and involuntary servitude, expressly permitted contracts for apprenticeship and indenture if voluntarily entered into for valuable consideration. (See Alvins, Freedom of Choice in Personal Service Occupations: Thirteenth Amendment Limitations on Antidiscrimination Legislation (1964) 49 Cornell L.Q. 228, 230 (Alvins).)\nThe Northwest Ordinance, adopted by Congress in 1787 for the governance of the Northwest Territory, included a provision prohibiting involuntary servitude. The words \u201cslavery\u201d and \u201cinvoluntary servitude\u201d as used in the Thirteenth Amendment were taken from the Northwest Ordinance. (Bailey v. Alabama (1911) 219 U.S. 219, 240 [31 S.Ct. 145,151, 55 L.Ed. 191]; 1 Schwartz, Statutory History of the United States; Civil Rights (1970) p. 24 (Schwartz).) \u201cFundamentally, the Northwest Ordinance, 1 Stat. 53 (1787), followed the draft by Thomas Jefferson of the Ordinance of1784, and was directed against the legal enforcement of \u2018conditional servitude under indentures or covenants,\u2019 a practice which had long existed in Virginia, \u2018at least to the extent that such indentures were not entered into voluntarily without the compulsion of a previously existing debt or obligation . . . .\u2019\u201d (Shapiro, Involuntary Servitude: The Need for a More Flexible Approach (1964) 19 Rutgers L.Rev. 65, 72, fn. 38, original italics (Shapiro).)\nAlthough \u201choldpng]\u201d a person \u201cin involuntary servitude\u201d is proscribed by Penal Code section 181, and taking a person out of this state with intent to sell the person into involuntary servitude is proscribed by Penal Code section 207; it appears that the term as used in those statutes has not been construed in a reported case.\nThe implementing legislation to which the court referred was the Antipeonage Act of 1867, 14 Statutes at Large 546, which made \u201cholding of any person to service or labor under the system known as peonage\u201d unlawful. It nullified all state or territorial laws which attempt \u201cto establish, maintain, or enforce, directly or indirectly, the voluntary or involuntary service or labor of any persons as peons, in liquidation of any debt or obligation, or otherwise.\u201d (Ibid.)\nThe state\u2019s interest in and public policy mandating parental support of children is so strong that jurisdictions faced with the question hold that it extends even to juvenile fathers who were the victims of statutory rape by adult women. (See State ex rel. Hermesmann v. Seyer (1993) 252 Kan. 646 [847 P.2d 1273]; In re J.S. (1990) 193 Ill.App.3d 563 [140 IU.Dec. 621, 550 N.E.2d 257]; Com. v. A Juvenile (1982) 387 Mass. 678 [442 N.E. 2d 1155]; In re Paternity of J.L.H. (1989) 149 Wis.2d 349 [441 N.W.2d 273].\nSee also Claudius v. Davie (1917) 175 Cal. 208 [185 P. 689].\nOther forms of \u201ccoerced\u201d service which courts have held do not violate the Thirteenth Amendment include providing equal access to public accommodations (Atlanta Motel v. United States (1964) 379 U.S. 241 [85 S.Ct. 348, 13 L.Ed.2d 258] [codification of common law duty of innkeeper]); community service requirement for high school graduation (Immediato v. Rye Neck School Dist. (2d Cir. 1996) 73 F.3d 454; Steirer by Steirer v. Bethlehem Area School Dist. (3d Cir. 1993) 987 F.2d 989 [no analogy to slavery]); provision of free legal service as condition of practicing law (United States v. 30.64 Acres of Land (9th Cir. 1986) 795 F.2d 796); performance of medical services after acceptance of scholarship money to complete degree (U.S. v. Redovan (E.D.Pa. 1986) 656 F.Supp. 121 [damages alternative available]).\nThis understanding of the Thirteenth Amendment underlies the concern expressed in California decisions declining specific enforcement of contracts for personal services that such enforcement might constitute impermissible involuntary servitude. (See, e.g., Poultry Producers etc. v. Barlow (1922) 189 Cal. 278, 288 [208 P. 93]; Wooley v. Embassy Suites, Inc. (1991) 227 Cal.App.3d 1520, 1533 [278 Cal.Rptr. 719]; Beverly Glen Music, Inc. v. Warner Communications, Inc. (1986) 178 Cal.App.3d 1142, 1144 [224 Cal.Rptr. 260].)\nSome courts have simply dismissed involuntary servitude claims made in the context of support-related orders td find employment as meritless without discussion or analysis. (See, e.g., Freeman v. Freeman (D.C. 1979) 397 A.2d 554, 557, fn. 2 [\u201cThis contention has no merit.\u201d]; McKenna v. Steen (La.Ct.App. 1982) 422 So.2d 615, 618 [\u201cThese allegations are so ludicrous that they hardly dignify a response. . . . The [order refusing to reduce child support obligation of dentist who left practice] merely imposes . . . [the] inherent obligation to support his minor children. . . . We find no constitutional impingement.\u201d]; Commonwealth v. Pouliot (1935) 292 Mass. 229, 231 [198 N.E. 256, 257] [\u201cManifestly, it is not slavery or involuntary servitude as thus authoritatively defined to sentence this defendant if he fails to perform his duty to support his family. . . . The statute enforces this duty by appropriate sanctions.\u201d]; Warwick v. Warwick (Minn.Ct.App. 1989) 438 N.W.2d 673, 679 [order to seek work\u2014rationale of out-of-state cases rejecting Thirteenth Amendment claim consistent with Minnesota law although not previously considered by Minnesota courts].)\nCases in which the constitutional argument was not raised reflect a well-established assumption that the defense of inability to comply with a support order may be overcome if the prosecutor proves that a parent or spouse under a support order could have obtained employment. (See People v. Forester (1916) 29 Cal.App. 460 [155 P. 1022]; State v. Bess (1913) 44 Utah 39 [137 P. 829]; Goddard v. State (1905) 73 Neb. 739 [103 N.W. 443].)\nBrent also argues that since petitioner has not challenged the conclusion of the Court of Appeal that the evidence was insufficient to establish that he had the ability to comply with the support order and the affidavit did not allege or the evidence show that he had refused available employment, the contempt judgment cannot stand. Therefore, as resolution of the constitutional question is unnecessary, Tamara seeks only an advisory opinion. As is apparent, however, resolution of that question, and consideration of the applicability of Todd, is necessary to guide the trial court and the Court of Appeal in any future proceedings in which it is alleged that subsequent to this decision the child support order has not been obeyed. And, as noted earlier, the Court of Appeal itself urged that Todd be reconsidered. The importance of the question merits review notwithstanding the alternative basis for the Court of Appeal holding. (See County of Marin v. Superior Court (1960) 53 Cal.2d 633, 640 [2 Cal.Rptr. 758, 349 P.2d 526].)\nThe 1849 debate on a proposed measure to prohibit African-American immigration to California reflects both racism and a concern that slaves might be brought to California, where they would be free, on condition that they work as indentured servants in the gold fields. That would give their former owners a competitive advantage. (1849 Debates, supra, pp. 137-140; see also Johnson, Founding the Far West (1992) pp. 127-128.) There is some indication that the delegates then understood the indentured servant relationship to be prohibited as involuntary servitude. This may be implicit in the remarks of Delegate Dimmick who questioned whether a free man could be indentured and assumed that if an indentured minor were brought to the state he would be required to serve until age 21 when he would \u201cundoubtedly\u201d become free. (1849 Debates, supra, at p. 141.) Delegate Hastings expressed concern that African-Americans coming to this state might expect the broad principle that neither slavery nor involuntary servitude was allowed to mean what it said. (Id. at pp. 141-142.) Mr. Shannon, who had drafted and introduced what became section 18 of article I in the 1849 Constitution, pointed out that California had \u201cforever excluded slavery. We have determined by the unanimous vote of this Convention that California shall not be a slave-holding State\u2014that involuntary servitude shall not exist within its limits.\u201d (1849 Debates, supra, at p. 143.)\nWe note also the lack of evidence that Brent could have obtained employment. While the trial court found that he had the ability to work and opined that he could have found some employment such as flipping hamburgers we do not deem either employment availability or a person\u2019s qualifications for a particular type of employment to be matters subject to judicial notice. Under the rules in place at the time of this proceeding, the evidence was not sufficient to establish ability to comply with the court order on the theory that Brent could have found employment in order to do so.",
+        "type": "majority",
+        "author": "BAXTER, J."
+      },
+      {
+        "text": "KENNARD, J., Concurring and Dissenting.\nI concur in the majority opinion except as to the disposition. The majority holds, and I agree, that a parent may not avoid criminal contempt sanctions for violating a child support order by asserting the defense of financial inability to comply with the order if that inability results from the parent\u2019s unexcused failure to seek or accept suitable employment. (Maj. opn., ante, at p. 401.) But the majority declines to apply this holding to Brent Moss, the alleged contemner in this case, stating that the decision \u201cmay reasonably be seen as both an unanticipated expansion of the law of contempt in the child support context and a change in the evidentiary burden of which Brent had no notice at the time of trial\u201d (id. at p. 429), and that for this reason \u201c[njeither rule may be retroactively applied\u201d (ibid.). I disagree.\nThe majority invokes the rule that a criminal conviction may not be based upon \u201can unforeseeable judicial enlargement of a criminal statute.\u201d (Bouie v. City of Columbia (1964) 378 U.S. 347, 353 [84 S.Ct. 1697, 1702, 12 L.Ed.2d 894] (Bouie).) Just as the ex post facto provisions of the federal and state Constitutions prohibit the legislative branch from enacting laws that impose criminal penalties for past conduct (U.S. Const., art. I, \u00a7\u00a7 9, 10; Cal. Const., art. I, \u00a7 9), so also the constitutional due process guarantees (U.S. Const., 5th and 14th Amends.; Cal. Const., art. I, \u00a7 7) prohibit the judicial branch from imposing unexpected criminal penalties by construing existing laws in a manner that the accused could not have foreseen at the time of the alleged criminal conduct. (Marks v. United States (1977) 430 U.S. 188, 191-192 [97 S.Ct. 990, 993, 51 L.Ed.2d 260].) A court violates this due process \u201cfair warning requirement\u201d when it applies \u201ca novel construction of a criminal statute to conduct that neither the statute nor any prior judicial decision has fairly disclosed to be within its scope.\u201d (United States v. Lanier (1997) 520 U.S. 259, _ [117 S.Ct. 1219, 1225, 137 L.Ed.2d 432].)\nHere, as the majority acknowledges (maj. opn., ante, at pp. 423-424), the relevant statutes provide the fair warning that due process requires. Under Code of Civil Procedure section 1209, subdivision (a)5, disobedience of any lawful court order, including a child support order, is punishable by contempt. Under Code of Civil Procedure sections 1218 and 1218.5, when the contempt consists of a failure to pay spousal support, each month for which payment is not made may be treated as a separate count of contempt, and each of these counts is punishable by, among other things, up to five days\u2019 imprisonment. Under Code of Civil Procedure section 1209.5, the elements of contempt for failing to pay child support are the making of the child support order by a court of competent jurisdiction, notice to the parent that the order was made, and the parent\u2019s noncompliance with the order. The parent\u2019s ability to comply with the support order is not an element of the contempt, although the parent may assert inability to comply as an affirmative defense. (Maj. opn., ante, at p. 426; In re Feiock (1989) 215 Cal.App.3d 141, 146-148 [263 Cal.Rptr. 437] (Feiock).)\nAt the times relevant here, the statutory scheme provided parents with fair notice that the affirmative defense of inability to comply could not be based on a lack of income resulting from the parent\u2019s unexcused failure to seek and accept available employment. As the majority states: \u201cIn Family Code section 4505 the Legislature has also expressed a clear intent that parents who default on a child support obligation be compelled to seek employment when necessary to meet that obligation. That section permits \u2018a court [to] require a parent who alleges that the parent\u2019s default in a child or family support order is due to the parent\u2019s unemployment to submit to the appropriate child support enforcement agency or any other entity designated by the court, including, but not limited to, the court itself, each two weeks, or at a frequency deemed appropriate by the court, a list of at least five different places the parent has applied for employment.\u2019 {Ibid.) In addition \u2018a court may require either parent to attend job training, job placement and vocational rehabilitation, and work programs ... in order to enable the court to make a finding that good faith attempts at job training and placement have been undertaken by the parent.\u2019 (Fam. Code, \u00a7 3558.) A contempt penalty for violation of a child support order when inability to comply results from failure to seek and accept available employment consistent with the parent\u2019s abilities is, therefore, allowed by statute.\u201d (Maj. opn., ante, at p. 423; see also, In re Marriage of Simpson (1992) 4 Cal.4th 225, 232 [14 Cal.Rptr.2d 411, 841 P.2d 931].)\nAlthough it acknowledges that the relevant statutes provide fair warning that a parent who does not seek or accept suitable employment may not establish inability to pay as an affirmative defense in a contempt proceeding for violation of a child support order, the majority concludes that this statutory warning was somehow neutralized or vitiated by Ex parte Todd (1897) 119 Cal. 57 [50 P. 1071] (Todd) and, by implication, In re Jennings (1982) 133 Cal.App.3d 373 [184 Cal.Rptr. 53] and In re Brown (1955) 136 Cal.App.2d 40 [288 P.2d 27]. But these decisions are not controlling because they involved orders for spousal support, not child support. Indeed, the majority declines to overrule Todd because it is distinguishable on this basis. (Maj. opn., ante, at p. 405, fn. 4.) Because this court\u2019s 100-year-old decision in Todd \u201coffered no explanation for its holding\u201d (ibid.), it was not certain that the holding would apply in the separate arena of child support orders. In short, our holding in this case does not constitute an unexpected or unforeseeable repudiation of controlling judicial precedent (cf., e.g., Marks v. United States, supra, 430 U.S. 188, 195 [97 S.Ct. 990, 994]; People v. Davis (1994) 7 Cal.4th 797, 812 [30 Cal.Rptr.2d 50, 872 P.2d 591]).\n\u201cNot all judicial interpretations of statutes having a retroactive effect are prohibited\u201d (People v. Wharton (1991) 53 Cal.3d 522, 586 [280 Cal.Rptr. 631, 809 P.2d 290]), nor is retroactive application barred merely because the state of the law was ambiguous or uncertain. This point is illustrated by this court\u2019s decisions addressing whether intent to kill is an element of the felony-murder special circumstance under Penal Code section 190.2. In Carlos v. Superior Court (1983) 35 Cal.3d 131 [197 Cal.Rptr. 79, 672 P.2d 862] (Carlos), this court recognized that Penal Code section 190.2 did not specify that intent to kill was required, but we concluded, by a margin of six to one, that implying such a requirement was necessary to render our death penalty law consistent with the reasoning of Enmund v. Florida (1982) 458 U.S. 782 [102 S.Ct. 3368, 73 L.Ed.2d 1140] (Enmund) and other decisions of the United States Supreme Court.\nIn People v. Anderson (1987) 43 Cal.3d 1104 [240 Cal.Rptr. 585, 742 P.2d 1306] (Anderson), this court overruled Carlos, supra, 35 Cal.3d 131. We acknowledged that, when this court decided Carlos, the decisions of the United States Supreme Court, particularly Enmund, supra, 458 U.S. 782, appeared to support the proposition that the death penalty could be imposed only for intentional killings. (Anderson, supra, at pp. 1139-1140.) One of the high court\u2019s later decisions, however, had \u201cmade it plain that we had read Enmund more broadly than it had intended.\u201d (Anderson, supra, at p. 1140.) Reconsidering the question, this court concluded that, as applied to an actual killer, the felony-murder special circumstance does not require intent to kill. (Id. at p. 1147.)\nThis court decided the retroactivity of this latter holding in People v. Poggi (1988) 45 Cal.3d 306 [246 Cal.Rptr. 886, 753 P.2d 1082] (Poggi). Like the majority here, the defendant in Poggi relied upon Bouie, supra, 378 U.S. 347, for the proposition that an unforeseeable construction of a criminal statute may not be applied retroactively. Rejecting the argument, this court said: \u201cNo such unforeseeability existed here. Defendant stands convicted of a murder that preceded Carlos[, supra, 35 Cal.3d 131]. Carlos itself concluded that the statute was ambiguous with respect to the requirement of intent to kill for a felony-murder special circumstance. (See . . . Anderson, supra, 43 Cal.3d at p. 1143.) There was ample basis for pre-Carlos foreseeability of a holding that such intent is not required for the actual killer. (. . . Anderson, supra, 43 Cal.3d at pp. 1138-1147.)\u201d (Poggi, supra, 45 Cal.3d 306, 327.)\nSo also here. The statutory scheme gave parents like Brent, the alleged contemner, ample warning that a court could impose contempt sanctions for a parent\u2019s unexcused failure to obtain suitable employment necessary to comply with a child support order. Although Brent \u201ccould reasonably have relied on Todd[, supra, 119 Cal. 57]\u201d (maj. opn., ante, at p. 429) as lending plausible support to a belief that a parent\u2019s unexcused failure to obtain work was not punishable by contempt, it is no less true that the defendant in Poggi, supra, 45 Cal.3d 306, \u201ccould reasonably have relied on\u201d Enmund, supra, 458 U.S. 782, as lending plausible support to a belief that an unintentional killing during the commission a felony was not punishable by death. But in neither situation is it sufficient that a noncontrolling judicial decision supported a plausible belief that a particular criminal sanction could not be imposed for particular conduct. Retroactive application of a judicial construction of a penal law is not barred merely because the prior status of the law was uncertain. Rather, \u201cthe touchstone is whether the statute, either standing alone or as constmed, made it reasonably clear at the relevant time that the defendant\u2019s conduct was criminal.\u201d (United States v. Lanier, supra, 520 U.S. 259,_[117 S.Ct. 1219, 1225].) Because the statutory scheme at issue here gave parents ample warning that unexcused failure to take suitable employment could result in criminal contempt sanctions, and because that statutory scheme had never been authoritatively construed to preclude imposition of contempt for this conduct, applying this statutory scheme to Brent does not violate the due process fair warning requirement. I would apply it.\nThe majority also declines to apply in this case its holding that a parent relying on the defense of inability to pay has the burden of proving that defense by a preponderance of the evidence. As the majority points out, Brent may have relied upon a Court of Appeal decision stating that the alleged contemner\u2019s burden was \u201cmerely to raise the issue of his ability to pay\u201d (Feiock, supra, 215 Cal.App.3d 141, 148). The majority disapproves this aspect of Feiock.\nBecause the ex post facto and due process provisions of the federal Constitution forbid retroactive application of a change in the law that lessens the prosecution\u2019s burden of proof (see Dobbert v. Florida (1977) 432 U.S. 282, 293 [97 S.Ct. 2290, 2298, 53 L.Ed.2d 344]; Hopt v. Utah (1884) 110 U.S. 574, 589 [4 S.Ct. 202, 209-210, 28 L.Ed. 262]), it is reasonable to assume they equally forbid retroactive application of a change in the law that increases a defense burden of proof. Thus, I agree that our holding respecting burden of proof may not be applied retroactively to this case. But I do not agree that Brent, the alleged contemner here, is entitled to prevail under the former burden of proof allocation.\nBrent failed to discharge even the slight burden of proof imposed by Feiock, supra, 215 Cal.App.3d 141. Under that decision, he was required to \u201craise the issue of his ability to pay.\u201d (Id. at p. 148.) To raise the issue, he had to do more than just announce in court that he was relying on the defense of inability to pay. Rather, he had to \u201coffer evidence . . . sufficient to raise a reasonable doubt\u201d (People v. Simon (1995) 9 Cal.4th 493, 506 [37 Cal.Rptr.2d 278, 886 P.2d 1271]) as to \u201c \u2018the existence or nonexistence of the fact in issue\u2019 \u201d (People v. Figueroa (1986) 41 Cal.3d 714, 721 [224 Cal.Rptr. 719, 715 P.2d 680]). Stated otherwise, he needed to supply evidence deserving of consideration in the sense that it was evidence from which a reasonable person could have resolved the issue of inability to comply in his favor. (See People v. Barrick (1982) 33 Cal.3d 115, 132 [187 Cal.Rptr. 716, 654 P.2d 1243].)\nBrent\u2019s showing at the contempt hearing failed to meet even this low threshold. To raise the defense of inability to pay, Brent needed to offer evidence from which a reasonable person could have concluded not only that Brent lacked sufficient income to make his court-ordered child support payments but also either that he had made reasonable and good faith efforts to obtain employment or that such efforts would have been unavailing. Brent offered no such evidence; therefore, he did not raise the defense of inability to comply.\nFor these reasons, I would reverse the judgment of the Court of Appeal and direct that court to affirm the trial court\u2019s judgment imposing contempt sanctions.\nPetitioner\u2019s application for a rehearing was denied March 25, 1998.\nBecause Carlos, supra, 35 Cal.3d 131, was itself controlling authority, this court has held that Anderson, supra, 43 Cal.3d 1104, may not be applied retroactively to conduct occurring after Carlos but before Anderson. (People v. Duncan (1991) 53 Cal.3d 955, 973, fn. 4 [281 Cal.Rptr. 273, 810 P.2d 131].)",
+        "type": "concurring-in-part-and-dissenting-in-part",
+        "author": "KENNARD, J., Concurring and Dissenting."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Alan C. Oberstein and Margaret J. Spencer, Public Defenders, Floyd Zagorsky, Chief Assistant Public Defender, Cheryl Thompson and Taylor L. Huff, Deputy Public Defenders, for Petitioner.",
+      "No appearance for Respondent.",
+      "Grover Trask, District Attorney, James P. Fullmer and Glen O. Brandel, Deputy District Attorneys, and Michael H. Clepper for Real Party in Interest.",
+      "Phillip J. Cline, District Attorney (Tulare) and John S. Higgins, Jr., Deputy District Attorney, as Amici Curiae on behalf of Real Party in Interest."
+    ],
+    "corrections": "",
+    "head_matter": "[No. S057081.\nFeb. 2, 1998.]\nBRENT N. MOSS, Petitioner, v. THE SUPERIOR COURT OF RIVERSIDE COUNTY, Respondent; TAMARA S. ORTIZ, Real Party in Interest.\nCounsel\nAlan C. Oberstein and Margaret J. Spencer, Public Defenders, Floyd Zagorsky, Chief Assistant Public Defender, Cheryl Thompson and Taylor L. Huff, Deputy Public Defenders, for Petitioner.\nNo appearance for Respondent.\nGrover Trask, District Attorney, James P. Fullmer and Glen O. Brandel, Deputy District Attorneys, and Michael H. Clepper for Real Party in Interest.\nPhillip J. Cline, District Attorney (Tulare) and John S. Higgins, Jr., Deputy District Attorney, as Amici Curiae on behalf of Real Party in Interest."
+  },
+  "file_name": "0396-01",
+  "first_page_order": 434,
+  "last_page_order": 473
+}

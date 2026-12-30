@@ -1,0 +1,4 @@
+29 C.F.R. part 570, Child Labor Regulations, Orders and Statements of Interpretation, from the Code of Federal Regulations, Title 29, volume 3, revised as of July 1, 2025 (U.S. Government Publishing Office).
+Downloaded 2026-12-26 from https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-part570.xml
+(the address govinfo gave for https://www.govinfo.gov/link/cfr/29/570?link-type=xml&year=mostrecent).
+7c9d36e022f873bdd81ef59a3493bfaee78578ca4470436b1cea473754198694  CFR-2025-title29-vol3-part570.xml

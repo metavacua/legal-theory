@@ -1,0 +1,285 @@
+{
+  "id": 78140,
+  "name": "In re Marriage of the TAMMY LYNN and KEITH COLLINS PERRY; TAMMY LYNN PERRY, Respondent, v. BEVERLY PERRY, Appellant",
+  "name_abbreviation": "Perry v. Perry",
+  "decision_date": "1997-10-29",
+  "docket_number": "No. G018273",
+  "first_page": "1104",
+  "last_page": "1112",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "58 Cal. App. 4th 1104"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "605 P.2d 10",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "161 Cal.Rptr. 502",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "26 Cal.3d 323",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2263742
+      ],
+      "pin_cites": [
+        {
+          "page": "332"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/26/0323-01"
+      ]
+    },
+    {
+      "cite": "8 Cal.Rptr.2d 869",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Cal.App.4th 419",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2317854
+      ],
+      "pin_cites": [
+        {
+          "page": "423, 432"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/7/0419-01"
+      ]
+    },
+    {
+      "cite": "38 Cal.Rptr.2d 917",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.App.4th 161",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6045553
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/33/0161-01"
+      ]
+    },
+    {
+      "cite": "169 Cal.Rptr. 635",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "113 Cal.App.3d 106",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6042729
+      ],
+      "pin_cites": [
+        {
+          "page": "111"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/113/0106-01"
+      ]
+    },
+    {
+      "cite": "794 P.2d 911",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1980,
+      "opinion_index": 0
+    },
+    {
+      "cite": "272 Cal.Rptr. 153",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1980,
+      "opinion_index": 0
+    },
+    {
+      "cite": "51 Cal.3d 262",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4457595
+      ],
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "276"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/51/0262-01"
+      ]
+    },
+    {
+      "cite": "13 Cal.Rptr.2d 471",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 Cal.App.4th 1810",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2326653
+      ],
+      "pin_cites": [
+        {
+          "page": "1813"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/10/1810-01"
+      ]
+    },
+    {
+      "cite": "281 Cal.Rptr. 188",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "230 Cal.App.3d 112",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4395216
+      ],
+      "pin_cites": [
+        {
+          "page": "115"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/230/0112-01"
+      ]
+    },
+    {
+      "cite": "39 Cal.Rptr.2d 151",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1991,
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.App.4th 437",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2410379
+      ],
+      "year": 1991,
+      "pin_cites": [
+        {
+          "page": "440"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/33/0437-01"
+      ]
+    },
+    {
+      "cite": "212 P.2d 505",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1995,
+      "opinion_index": 0
+    },
+    {
+      "cite": "34 Cal.2d 552",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4398066
+      ],
+      "year": 1995,
+      "pin_cites": [
+        {
+          "page": "556"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/34/0552-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 858,
+    "char_count": 18229,
+    "ocr_confidence": 0.925,
+    "pagerank": {
+      "raw": 1.0147075552205966e-07,
+      "percentile": 0.543147882366887
+    },
+    "sha256": "c16ddd0a725ebc62e88e0a2e7b069263a92f344beda1bb66eaa88d2f3d3867cc",
+    "simhash": "1:d8bee624c8676411",
+    "word_count": 3049
+  },
+  "last_updated": "2024-02-27T21:36:12.377140+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "In re Marriage of the TAMMY LYNN and KEITH COLLINS PERRY. TAMMY LYNN PERRY, Respondent, v. BEVERLY PERRY, Appellant."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nSILLS, P. J.\nIntroduction\nIt is well established that a child support obligation survives the death of the supporting parent and is a charge against his or her estate. (Taylor v. George (1949) 34 Cal.2d 552, 556 [212 P.2d 505] [\u201cIn California the rule is that the obligation of a father to support his minor child which is fixed by divorce decree . . . does not cease upon the father\u2019s death, but survives as a charge against his estate.\u201d]; In re Marriage of Bertrand (1995) 33 Cal.App.4th 437, 440 [39 Cal.Rptr.2d 151] [\u201cAlthough husband has since died, his support obligation survives his death and is a charge against his estate . . . .\u201d]; In re Marriage of Gregory (1991) 230 Cal.App.3d 112, 115 [281 Cal.Rptr. 188] [\u201c. . . it has been established that court ordered child support survives the death of the noncustodial parent and becomes a charge upon his or her estate\u201d].)\nBut what happens when the supporting parent\u2019s property is put into a \u201cliving trust\u201d so that there is, technically speaking, no probate estate to come into existence upon the supporting parent\u2019s death? The family law judge in the present case was not fooled by the living trust device, and made an order against the trustee, requiring child support payments to be made from the trust property. Moreover, his order required that the payments be made from such amounts of the trust as would otherwise be immediately distributed to the deceased supporting parent\u2019s own parents and siblings. We affirm because, for purposes of the surviving child support obligation, there is no difference in substance between an estate which might be properly charged with the child support obligation and property held by a living trust.\nFacts\nThe facts are simple and undisputed. Tammy Lynn Perry and Keith Collins Perry had a daughter, Tamitha, in 1983. Keith was badly injured in an auto accident in 1987 and obtained a structured settlement from the manufacturer of the automobile involved. The structured settlement entitled Keith to an income stream consisting of payments of around $5,000 to $6,000 a month, plus larger, periodic, lump sum payments at less frequent intervals.\nIn 1989 the marriage was dissolved, and an order made requiring Keith to pay $350 a month in child support. In June 1991 Keith transferred all his rights in the structured settlement to a living trust controlled by his mother, Beverly Perry, as trustee, under the terms of which half was to be distributed outright to any surviving parents, a fifth was to be distributed to his brothers and sisters, and the remaining 30 percent was to remain in the trust and be distributed to his daughter, Tamitha, when she turns 40.\nKeith died in 1992. Tamitha was now eligible for payments of $434 a month under Social Security survivors\u2019 benefits, so in February 1992 Beverly unilaterally discontinued making child support payments. In late 1994 Tammy filed an order to show cause proceeding in the dissolution action to modify the child support order upward, and for an order that one-half of the structured settlement money be awarded to her as a missed asset. The child support increase request was in part based on the money freed up because (needless to say) Keith no longer needed it for personal and medical expenses.\nBeverly was joined to the family law proceeding. In May 1995 the family law judge handed down a tentative decision in which he ruled that the \u201cestate of the father\u201d\u2014which he specifically identified as \u201cThe Trust\u201d\u2014owed back child support of $350 from February 1992 to December 1994 ($16,170 with interest). He also increased child support as of January 1995 to $800 per month. The judge specifically took Tamitha\u2019s $434 payment into account in making the increase order. (The arrearage on the additional payments was $2,250.) The order was finalized in June 1995. In its last paragraph it required Beverly, as trustee, to make the required payments out of the funds held by the trust, as distinct from any funds being held by Beverly \u201cas trustee for Tamitha.\u201d In essence, the child support payments were to be made \u201coff the top\u201d of the trust income as it came in. Also, the \u201cmissed asset\u201d request was denied.\nThe next month Beverly brought a motion for a new trial, arguing that it was \u201can impossibility\u201d for her to pay the support out of the trust fund but not out of the 30 percent held in trust for Tamitha, because the 30 percent \u201cwas all that remains\u201d of the trust. That motion was denied and Beverly\u2019s notice of appeal soon followed. Tammy filed a cross-appeal from the order denying her request for half the settlement proceeds as a missed asset.\nDiscussion\nA Supporting Parent\u2019s \u201cEstate\u201d for Purposes of a Child Support Order Includes Property Put Into a Living Trust\nLiving trusts are popular estate planning devices. (See generally, Fisch, Spiegler, Ginsburg & Ladner v. Appel (1992) 10 Cal.App.4th 1810, 1813 [13 Cal.Rptr.2d 471] for a discussion of their uses, including, of course, avoidance of probate.) Technically speaking, they are not \u201cestates\u201d in themselves, but devices to manage an \u201cestate.\u201d (For examples of such a use, see Estate of MacDonald (1990) 51 Cal.3d 262, 276 [272 Cal.Rptr. 153, 794 P.2d 911], and Estate of Steele (1980) 113 Cal.App.3d 106, 111 [169 Cal.Rptr. 635].)\nIn Belsh\u00e9 v. Hope (1995) 33 Cal.App.4th 161 [38 Cal.Rptr.2d 917], a panel of the Fifth District Court of Appeal had occasion to meditate on the meaning of \u201cestate\u201d in a context only superficially dissimilar from the one before us. In Belsh\u00e9, the Department of Health Services sought reimbursement for Medi-Cal payments made to a trustor who\u2014like Keith\u2014had put property into a living trust. Upon the trustor\u2019s death the \u201ctrust estate\u201d was to be delivered to her husband or, if he predeceased her, to her four children. After the trustor\u2019s death, the department sued the children under a federal statute which, at the time, did not define \u201cestate.\u201d The children argued, much as Beverly argues here, that the real property was not \u201cwithin the estate\u201d of the decedent when she died and therefore was exempt from any claim by the department. (See id. at p. 164.)\nThe Belsh\u00e9 court rejected the children\u2019s \u201cno estate\u201d argument. The court noted that \u201c[t]he word \u2018estate\u2019 is ambiguous and could mean probate estate or taxable estate.\u201d (33 Cal.App.4th at p. 173.) Significantly, the term can be broader than \u201cjust the portion of the estate which passes by will or intestacy.\u201d (Ibid.) Giving the word a broad meaning in the context of the state\u2019s reimbursement action effectuated the purpose of the federal reimbursement statutes. Any other interpretation of \u201cestate\u201d would have made the state\u2019s right to reimbursement depend on \u201ctechnical differences in the character of how property is owned.\u201d (Id. at p. 174.)\nIf the word estate is to be given a broad meaning to implement the purposes of a Medicaid reimbursement statute, it should likewise be given such a meaning where child support is involved. Like the court in Belsh\u00e9, we cannot countenance allowing the technical difference between a living trust and a will to protect property otherwise subject to a support obligation. To do so would be to allow Keith\u2019s heirs\u2014and we do not use the word \u201cheirs\u201d in its technical sense, but in its basic sense of those people on whom Keith would naturally want to bestow his property\u2014to reap a windfall. Indeed, there is even more reason here than in Belsh\u00e9, because the present case involves an equitable proceeding arising in the family law court, while the Belsh\u00e9 case involved a claim at law.\nAfter all, if a will cannot insulate property from child support claims, a living trust should not either. The rule cannot be in California that if you make a will your property will be subject to an existing child support order but if you put everything in a living trust your property will be immune. That would be, to paraphrase a famous aphorism, the estate planning equivalent of a free lunch.\nIf there remains any doubt as a matter of family law, the clincher is to be found under the law governing living trusts themselves. Probate Code section 19001, subdivision (a) (which uses the word \u201csettlor\u201d instead of \u201ctrustor\u201d) provides: \u201cUpon the death of a settlor, the property of the deceased settlor that was subject to the power of revocation at the time of the settlor\u2019s death is subject to the claims of creditors of the deceased settlor\u2019s estate ... to the extent that the deceased settlor\u2019s estate is inadequate to satisfy those claims and expenses.\u201d In the context of an existing child support order the statute is a clear statement of legislative intent that property put into a living trust (i.e., subject to the trustor\u2019s power of revocation) must be available to satisfy a valid child support obligation, no matter what the trust\u2019s terms of distribution. Accordingly, Beverly\u2019s argument that there is no \u201cestate\u201d left to pay Keith\u2019s child support obligation must fail.\nIt is important to note that this is not a case where the deceased supporting parent established a fund or made some other provision in his or her lifetime for the payment of an existing child support order. (Cf. Taylor v. George, supra, 34 Cal.2d at pp. 555, 558 [supporting parent had life insurance policies worth $6,176 on which child was named beneficiary; these policies were more than sufficient to meet future support payments totaling $5,500, therefore ex-spouse could not properly bring claim against estate for that amount].) The 30 percent of the living trust property which Keith ostensibly reserved for Tamitha is, by the terms of the trust, beyond her reach until she is 40 years old, so it was obviously not intended to meet his existing child support obligation. Indeed, the terms of the trust indicate an intention to avoid any child support obligation whatsoever. Accordingly, the family law court could properly make a child support order payable from the whole of the trust property, not just the 30 percent which was earmarked to go to Tamitha eventually.\nOne more aspect of the case must be noted, if only to make clear that we do not decide it, and that is the problem of the postdeath increase in the child support order qua increase. Perhaps because she has focused on the operation of the living trust (which ostensibly put 70 percent of Keith\u2019s property into the hands of his parents and siblings) Beverly has not argued in this appeal that the family law court should not have made an upward modification of an existing child support order after Keith\u2019s death. What she has argued is that any support order could not reach the 70 percent of the trust property to be distributed to the parents and siblings. The question of whether postdeath upward modifications of existing child support orders are ever permissible is a question which can be left for another day, when it is properly raised in the briefs. Our opinion is limited only to situations where the deceased supporting parent has attempted to put his or her property beyond the reach of an existing child support obligation through the device of a living trust, and only then to the question of whether the property in that trust, including amounts ostensibly to be distributed to third parties, is available to satisfy a child support order. (Answer: yes.) For purposes of what we need to decide to resolve this appeal, it makes no difference whether we are dealing with an existing child support order or an increased one.\nNeedless to say, to allow a postdeath increase in an existing child support order on the theory that the death frees up money otherwise needed by the decedent would severely destabilize estate planning. (See Taylor v. George, supra, 34 Cal.2d at p. 558 [because decedent\u2019s life insurance covered total amount of support payments, additional claim could not be made against estate].) The circumstances of exactly when such an increase might be allowed, if ever, are not before us.\nA Family Court Has Jurisdiction to Make an Order Against the Trustee of a Living Trust Established by a Deceased Supporting Parent\nThe next question is whether the claim against the trust was properly within the subject matter jurisdiction of the family law court, as distinct from the probate court. (See generally, Saks v. Damon Raike & Co. (1992) 7 Cal.App.4th 419, 423, 432 [8 Cal.Rptr.2d 869] [claims that trust assets were looted by trust attorney and real estate broker should have been exclusively litigated in probate department of superior court].) Our concern with this point prompted us to ask for supplemental briefing.\nWe are satisfied that the family law court was a correct forum. The subject matter jurisdiction of the probate court is set forth in Probate Code section 17000. The statute gives the probate court exclusive jurisdiction over the \u201cinternal affairs of trusts\u201d (see Cal. Law Revision Com. com., 54A West\u2019s Ann. Prob. Code (1991 ed.) \u00a7 17000, p. 182) but only gives it concurrent jurisdiction over \u201cproceedings\u201d by \u201ccreditors ... of trusts.\u201d (See Prob. Code, \u00a7 17000, subd. (b)(2).)\nThe child support modification proceeding in the family law case here is\u2014in substance\u2014a proceeding by a creditor of the trust, not a proceeding confined to the trust\u2019s internal affairs. Tammy\u2019s claim involves what the trust owes a third party, independent of the trust\u2019s internal terms of distribution. The family court thus had the jurisdictional authority to join Beverly to a dissolution proceeding and order payments from the trust corpus.\nThere Was No Need to Join the Beneficiaries of the Trust\nBeverly further claims that Tammy failed to join certain supposedly indispensable parties to the family law proceeding, namely Keith\u2019s father, Keith\u2019s brothers and sisters, and Beverly in her individual capacity. These persons were indispensable parties, she reasons, because their interests are affected by the family law decree.\nBeverly forgets that it is the trust to which Keith assigned his rights under the structured settlement. It is the trust which takes in each payment under that settlement. Tammy\u2019s claim is as a creditor of the trust, not against Keith\u2019s relatives individually. There was no more need to join those relatives here than there would be a need to join the stockholders of General Motors to a lawsuit against it based on money it owed to unpaid vendors. The relatives\u2019 interests are affected only indirectly.\nHalf of the Structured Settlement Did Not Constitute a \u201cMissed Asset\u201d\nThe final issue arises out of Tammy\u2019s cross-appeal, in which she contends that the family court erred in not treating half the annuity payments otherwise going to the trust as a \u201cmissed asset\u201d from the 1989 dissolution. (Cf. Henn v. Henn (1980) 26 Cal.3d 323, 332 [161 Cal.Rptr. 502, 605 P.2d 10] [discussing assets left unadjudicated in family law proceeding].) In particular she contends that Keith would have wanted her to receive half the structured settlement upon his death, as reflected in written agreements between them made during their marriage.\nTammy\u2019s contention is meritless. As Tammy acknowledges, the family law judge in the original dissolution proceeding assigned all the payments to Keith because of his need. Whatever else it was, the \u201casset\u201d represented by the entirety of the structured settlement payments was obviously not missed. Tammy forgets that California law has directed family law judges to award all money received in satisfaction of a personal injury judgment to the spouse who suffered the injury unless \u201ctaking into account the economic condition and needs of each party\u201d the \u201cinterests of justice\u201d require another disposition. (See current Fam. Code, \u00a7 2603; former Civ. Code, \u00a7 4800, subd. (b)(4).) The time to argue that the interests of justice (encompassing, for example, any written agreement during the marriage or rights of survivorship set forth in the structured settlement itself) required something other than an award of all the personal injury settlement to Keith was in the dissolution, not in a postjudgment modification proceeding. Any other result would turn the family law court into a probate court by allowing the reopening of property awards upon the death of an ex-spouse so as to give intent to his or her wishes.\nDisposition\nThe family court\u2019s orders are affirmed. Because each side has prevailed on at least one issue, in the interests of justice the parties will bear their costs on appeal.\nCrosby, J., and Rylaarsdam, J., concurred.\nbecause the property of the trust is the right to receive monthly and periodic payments we are, serendipitously, spared the need to comment on the practical problem of recovering or otherwise seeking reimbursement for money already distributed by the trust. In this case it isn\u2019t as if there was a bank account the proceeds of which were disbursed on the death of the trustor. Here, there is a steady stream of payments, and there is more than enough to meet the child support obligation even when those payments are paid first from the trust\u2019s income as it comes in. When Beverly argues that everything in the trust (except the 30 percent to go to Tamitha anyway) has already been \u201cdistributed\u201d and \u201cnothing remains,\u201d she is relying on an unspoken assumption which we do not accept\u2014namely, that the trust terms were legally effective in removing 70 percent of the payments coming in from the reach of a child support order. Her argument is essentially a tautology: \u201cThe Trust has no money to pay child support because the terms of the Trust say it has no money to pay child support.\u201d\nBlack\u2019s Law Dictionary defines \u201cTrustor\" as \u201cOne who creates a trust. Also called settlor.\u201d (Black\u2019s Law Dict. (5th ed. 1979) p. 1358, col. 1.)\nKeith was severely burned and eventually died at the age of 31. From what we are able to tell, any attempt on Tammy\u2019s part to argue that she should get any share of the settlement would have been doomed. Keith\u2019s death, of course, was not an occasion to relitigate the award.",
+        "type": "majority",
+        "author": "SILLS, P. J."
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "[No. G018273.\nFourth Dist., Div. Three.\nOct. 29, 1997.]\nIn re Marriage of the TAMMY LYNN and KEITH COLLINS PERRY. TAMMY LYNN PERRY, Respondent, v. BEVERLY PERRY, Appellant.\nCounsel\nMathews & Kluck, Francis B. Mathews and Kelly M. Walsh for Appellant. Richard M. Hawkins for Respondent."
+  },
+  "file_name": "1104-01",
+  "first_page_order": 932,
+  "last_page_order": 940
+}

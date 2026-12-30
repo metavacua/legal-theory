@@ -1,0 +1,303 @@
+{
+  "id": 5291268,
+  "name": "KRISTINE M., Plaintiff and Respondent, v. DAVID P., Defendant and Respondent; SETH M., Objector and Appellant",
+  "name_abbreviation": "Kristine M. v. David P.",
+  "decision_date": "2006-01-13",
+  "docket_number": "No. A109655",
+  "first_page": "783",
+  "last_page": "792",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "135 Cal. App. 4th 783"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "104 Cal.Rptr.2d 909",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "87 Cal.App.4th 661",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        106997
+      ],
+      "pin_cites": [
+        {
+          "page": "668"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/87/0661-01"
+      ]
+    },
+    {
+      "cite": "523 P.2d 244",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "114 Cal.Rptr. 444",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 2001,
+      "opinion_index": 0
+    },
+    {
+      "cite": "11 Cal.3d 679",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2302321
+      ],
+      "year": 2001,
+      "pin_cites": [
+        {
+          "page": "688-689"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/11/0679-01"
+      ]
+    },
+    {
+      "cite": "851 P.2d 776",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "19 Cal.Rptr.2d 494",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "5 Cal.4th 84",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1998581
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/5/0084-01"
+      ]
+    },
+    {
+      "cite": "16 Cal.Rptr.3d 123",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "13 Cal.Rptr.3d 494",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "13 Cal.Rptr.3d 136",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "73 P.3d 554",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "2 Cal.Rptr.3d 699",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 Cal.4th 417",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        17302
+      ],
+      "pin_cites": [
+        {
+          "page": "427, 434-435"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/31/0417-01"
+      ]
+    },
+    {
+      "cite": "38 Cal.Rptr.2d 18",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 Cal.App.4th 1838",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1125805
+      ],
+      "pin_cites": [
+        {
+          "page": "1849"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/31/1838-01"
+      ]
+    },
+    {
+      "cite": "117 P.3d 660",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.Rptr.3d 46",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 Cal.4th 108",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        3772130
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "123"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/37/0108-01"
+      ]
+    },
+    {
+      "cite": "72 Cal.Rptr.2d 280",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "61 Cal.App.4th 1410",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1240435
+      ],
+      "pin_cites": [
+        {
+          "page": "1426"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/61/1410-01"
+      ]
+    },
+    {
+      "cite": "117 P.3d 673",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "year": 1998,
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.Rptr.3d 61",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "year": 1998,
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 Cal.4th 130",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        3772216
+      ],
+      "year": 1998,
+      "pin_cites": [
+        {
+          "page": "144"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/37/0130-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 882,
+    "char_count": 16897,
+    "ocr_confidence": 0.951,
+    "pagerank": {
+      "raw": 8.410373345918979e-08,
+      "percentile": 0.48277216162023345
+    },
+    "sha256": "4246c80d97144e3f65798d61054ebdd183c34081cac845ad70cb3744c6036efe",
+    "simhash": "1:fb57600f002dbcfe",
+    "word_count": 2732
+  },
+  "last_updated": "2024-02-27T22:34:32.446333+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "KRISTINE M., Plaintiff and Respondent, v. DAVID P., Defendant and Respondent; SETH M., Objector and Appellant."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nREARDON, Acting P. J.\nParents have no right, in California, to waive or limit by agreement a child\u2019s right to support. (Fam. Code, \u00a7 7632; K.M. v. E.G. (2005) 37 Cal.4th 130, 144 [33 Cal.Rptr.3d 61, 117 P.3d 673]; In re Marriage of Buzzanca (1998) 61 Cal.App.4th 1410, 1426 [72 Cal.Rptr.2d 280].) Once paternity is established upon petition under the Uniform Parentage Act (UPA) (\u00a7 7600 et seq.), can parents nonetheless ask the court to terminate the father\u2019s parental rights pursuant to their stipulation and as a matter of convenience in order to guarantee that contact between the father and child will end as will the father\u2019s obligation to support the child in the future? The answer is \u201cNo.\u201d Public policy intervenes to protect the child\u2019s continued right to support. A judgment so terminating parental rights and the attendant obligation to support the child is void as a breach of public policy and as an act in excess of the court\u2019s jurisdiction.\nSeth M., through court-appointed counsel, appeals from such an order terminating the parental rights and obligations of his father, respondent David P. Neither David, nor Seth\u2019s mother, respondent Kristine M., has filed a responding brief. We reverse.\nI. BACKGROUND\nSeth was bom in September 2002. He had surgery in December of that year to repair a cleft lip and cleft palate. David saw Seth when he was bom, on the day he underwent surgery, and on three occasions in 2003.\nIn February 2003 Kristine filed a petition to establish parental relationship between Seth and David. David did not respond to the petition and thereafter Kristine sought temporary orders regarding visitation, custody and support. This time David responded and requested genetic testing.\nAt the hearing the court found that David was Seth\u2019s father \u201c[p]er [p]atemity testing.\u201d The parties entered the following stipulation on the record: David is Seth\u2019s father; father consents to termination of all parental rights and any eventual adoption of Seth; the parties agree that father pay mother a lump sum of $6,500 by June 25, 2004, in lieu of child support and child care arrears, or $9,000 ($500 per month by wage assignment) in the event of breach; and mother waives child support after June 1, 2004. The court asked the parties to brief the issue of its authority to terminate parental rights in the absence of a contemplated adoption and, on its own motion, appointed counsel for Seth.\nCounsel for mother argued that because father was in the Navy, lived in Southern California and lacked interest in pursuing a relationship with Seth, it would not be in the boy\u2019s best interest to have very sporadic contact with his father. In a nutshell, the parties had \u201ccome to a knowing and voluntary and intelligent decision, to decide and stipulate what they believe is in Seth\u2019s best interest.\u201d\nCounsel further maintained that public policy does not require every child to have two supporting parents. Finally, counsel asked why Kristine should not have the same \u201crights\u201d to raise Seth as a single parent as a woman who receives in vitro fertilization by an anonymous donor.\nRelying on section 7800 and its predecessor, counsel for father took the position that proceedings to terminate parental rights are not necessarily linked to a pending or contemplated adoption. Further, termination of David\u2019s parental rights \u201cwill enable Ms. [M.] to raise Seth free from future efforts by Mr. [R] to reinsert himself into Seth\u2019s life after significant periods with no contact and no involvement.\u201d\nCounsel for the minor contended that when adoption is not contemplated, birth parents are not free to stipulate away their duties and obligations to a child they conceived; nor can they stipulate away the child\u2019s inheritance rights or agree to terminate the jurisdiction of the court on the matter of child support.\nThe trial court accepted the parties\u2019 stipulation as an adequate basis to terminate David\u2019s parental rights. It posed the question this way: \u201c[Wjhether parents should be allowed to agree on parentage, whether that decision is made before or after conception,\u201d concluding that \u201cboth parents appear competent and their decisions should be given due weight.\u201d In reaching this decision the court accepted as valid the parties\u2019 point \u201cthat parents, after traditional conception, should have the same ability to decide whether a child is raised by one or two parents as those parents who make that decision prior to conception.\u201d\nUpon receiving David\u2019s health history, the court terminated his parental rights and obligations. This appeal, by counsel for the minor, followed.\nII. DISCUSSION\nPublic policy and common sense endorse, where possible, creation of a legal parent and child relationship, with the attendant responsibilities and privileges. In this regard, as part of the enactment of a system for voluntary declaration of paternity, our Legislature has declared a \u201ccompelling state interest in establishing paternity for all children. Establishing paternity is the first step toward a child support award, which, in turn, provides children with equal rights and access to benefits, including . . . social security, health insurance, survivors\u2019 benefits, military benefits, and inheritance rights.\u201d (\u00a7 7570, subd. (a).) And, as our Supreme Court recently explained, \u201c[b]y recognizing the value of determining paternity [in section 7570], the Legislature implicitly recognized the value of having two parents, rather than one, as a source of both emotional and financial support. . . .\u201d (Elisa B. v. Superior Court (2005) 37 Cal.4th 108, 123 [33 Cal.Rptr.3d 46, 117 P.3d 660]; see id. at pp. 119, 125 [holding that a child can have two mothers under the UPA].)\nThe duty of a parent to support his or her child, now found in section 3900, was first codified at former Civil Code section 196 as part of the 1872 enactment of the initial system of codes in California. (See 6 West\u2019s Ann. Civ. Code (1982 ed.) p. V; Historical Note, 6 West\u2019s Ann. Civ. Code, supra, foil. \u00a7 196, p. 385.) Effective January 1, 2005, registered domestic partners are also deemed by California law to be the parents of a child bom to or adopted by either of them during the relationship, with all the rights and obligations owed by parents to their children under the Family Code. (\u00a7 297.5.) This same public policy is reflected in the principles which the Legislature has articulated to guide trial courts in implementing the statewide uniform system of child support, namely that (1) \u201c[a] parent\u2019s first and principal obligation is to support his or her minor children according to the parent\u2019s circumstances and station in life\u201d; and (2) \u201c[b]oth parents are mutually responsible for the support of their children.\u201d (\u00a7 4053, subds. (a), (b).)\nNot surprisingly, public policy also prohibits a parent from waiving or limiting, by agreement, a child\u2019s right to support. (K.M. v. E.G., supra, 37 Cal.4th at p. 144.) Section 7632 specifically provides that regardless of the terms of any private agreement between a mother and an alleged or presumed father, such agreement does not bar an action to determine paternity under the UPA. The UPA protects the child\u2019s right to establish paternity and obtain support irrespective of a parent\u2019s intent to foreclose that right. (County of Shasta v. Caruthers (1995) 31 Cal.App.4th 1838, 1849 [38 Cal.Rptr.2d 18].)\nIf, however, a parent or parents consent to a child\u2019s adoption through independent or stepparent adoption proceedings, the outcome with respect to the duty to support may be different. In these circumstances the court can enter an order of adoption of the child by the prospective parent or parents if it is satisfied that \u201cthe interest of the child will be promoted by the adoption.\u201d (\u00a7 8612, subd. (c).) From the time of the adoption, the birth parents ordinarily are \u201crelieved of all parental duties towards, and all responsibility for, the adopted child, and have no right over the child.\u201d (\u00a7 8617.) Nonetheless a birth parent may waive section 8617 in order to preserve his or her legal relation with the child and coparent the child with the adoptive parent, as in the case of stepparent and second parent adoptions. (Sharon S. v. Superior Court (2003) 31 Cal.4th 417, 427, 434-435 [2 Cal.Rptr.3d 699, 73 P.3d 554].)\nHere, the court determined that David was Seth\u2019s father. David did not and does not challenge that determination. Nonetheless, with no prospective adoption or any indication in the record of the probability of adoption, the court granted the parties\u2019 request to honor their stipulation and terminate David\u2019s parental rights. The request for termination, although couched in terms of the parents\u2019 assessment of Seth\u2019s best interest, was in fact intended to serve their personal convenience: convenience not to have David insert himself in Seth\u2019s and Kristine\u2019s lives in the future, and convenience that David not be burdened with child support or other parental obligations.\nThe trial court was swayed in part by cases cited by the parties \u201cin which the courts have upheld agreements made by the parties prior to the conception of the child, i.e. artificial insemination, surrogacy and same sex parentage cases (three of which are presently under review by the California Supreme Court; KM v. EG 118 CA4th 477 [13 Cal.Rptr.3d 136] [, review granted Sept. 1, 2004, S125643], Elisa Maria B. v. Superior Court 118 CA4th 966 [13 Cal.Rptr.3d 494] [, review granted Sept. 1, 2004, S125912] and Kristine Rene H. v. Lisa Ann R. 120 CA4th 143 [16 Cal.Rptr.3d 123] [, review granted Sept. 1, 2004, S126945]).\u201d The court went on to credit the parties\u2019 argument that they should have the same right to decide, postbirth, whether their child would be raised by one or two parents as persons who, cooperating to bring children into this world through assisted reproduction, decide in advance who will and will not be parents.\nTherein lies the fallacy of the court\u2019s decision. First, not all such preconception agreements are determinative of parenthood. For example, in KM. v. E.G., in reversing the Court of Appeal decision referenced above and relied on by the parties and the court, our Supreme Court held that a waiver of parental rights on the part of a woman who donated her ova to her partner in advance of implantation of embryos did not affect determination of parentage under the UPA. (K.M. v. E.G., supra, 37 Cal.4th at p. 144.)\nSecond, the court failed to discern the profound differences between preconception and postbirth agreements. Where, as in Johnson v. Calvert (1993) 5 Cal.4th 84 [19 Cal.Rptr.2d 494, 851 P.2d 776], the court honored a preconception agreement, it did so in recognition that without the deliberative, acted-on intention of the couple who sought reproductive assistance, no child would have been bom. (Id. at p. 93 [holding that husband and wife, not the surrogate mother, were the natural parents of the child bom as a result of the implantation of the couple\u2019s zygote in the surrogate mother\u2019s utems. The surrogacy agreement provided that the child bom would be the couple\u2019s child, and the surrogate mother would relinquish parental rights, in return for certain monetary benefits].) Thus, as Professor Schultz has observed in legal commentary, \u201c[w]ithin the context of artificial reproductive techniques, intentions that are voluntarily chosen, deliberate, express and bargained-for ought presumptively to determine legal parenthood.\u201d (Schultz, Reproductive Technology and Intent-Based Parenthood: An Opportunity for Gender Neutrality (1990) Wis. L.Rev. 297, 323, fn. omitted; see Johnson v. Calvert, supra, 5 Cal.4th at p. 94.)\nHowever, where, as here, procreation occurs through normal sexual reproduction, a decision regarding parenthood made after the child\u2019s birth is one of an entirely different character. The parties in this case freely engaged in an act which resulted in the conception and birth of Seth. David is held responsible for the consequences of that act because the court has found him to be Seth\u2019s father \u201c[p]er [p]atemity testing,\u201d not because of some preconception intention which, in light of human nature, would play an inherently more ambiguous role than in the case of assisted reproduction. Notwithstanding such ambiguity, with the status of parent conferred upon David by the court in this action under the UPA, the law has deemed him to have intended the natural consequences of his actions. Under these circumstances, the public policies favoring creation of a father-child relationship as a source of emotional and financial support, and declaring the preeminence of a parent\u2019s obligation to support his or her minor children, trump any policy that would favor private ordering of parenthood after the birth of a child.\nFurther, the order severing David\u2019s parental rights was beyond the court\u2019s power to render. \u201c \u2018[Establishment of the parent-child relationship is the most fundamental right a child possesses to be equated in importance with personal liberty and the most basic of constitutional rights.\u2019 \u201d (County of Shasta v. Caruthers, supra, 31 Cal.App.4th at p. 1849.) Likewise, parents have a fundamental liberty interest in the custody, care, management and companionship of their children. (In re B. G. (1974) 11 Cal.3d 679, 688-689 [114 Cal.Rptr. 444, 523 P.2d 244]; In re Sara D. (2001) 87 Cal.App.4th 661, 668 [104 Cal.Rptr.2d 909].) Given the supremacy of these familial rights\u2014of the child and of the parent\u2014a decision to terminate parental rights is one of the gravest a court can make. Thus it is only under specified circumstances, and upon specific findings that include the interests of the child, that a court has authority to terminate parental rights. These circumstances are confined to special proceedings related to implementation of permanent plans in dependency cases (Welf. & Inst. Code, \u00a7 366.26), actions to declare a minor free from parental custody and control (\u00a7 7800 et seq.) and adoptions (\u00a7\u00a7 7660 et seq., 8600 et seq.). The circumstances giving rise to such proceedings are not present in this case. Moreover, the court accorded primacy to the parents\u2019 convenience and decision, rather than to the long-term interests of Seth. Further, in balancing the potential monetary benefits to Seth versus the parents\u2019 personal decision concerning parenthood, the court stated that \u201cthe parties agree that there won\u2019t be a true emotional parental relationship between Seth and Mr. [P.J.\u201d The court is not a seer, and cannot divine the future needs of Seth or the circumstances or emotional state of his mother or his father. How can matters that reside in the realm of human emotion and the bonds of intimacy be subject to contract or agreement, let alone serve as a basis for a court decision?\nIII. DISPOSITION\nThe order terminating David\u2019s parental rights and his obligation to contribute financially to Seth\u2019s well-being is reversed. Respondents to share costs on appeal.\nSepulveda, J., and Rivera, J., concurred.\nUnless otherwise noted, all further statutory references are to the Family Code.\nThese provisions detail the procedures and requirements for declaring a minor free from the custody and control of a parent. This is not a proceeding under section 7800 et seq.\nSection 7601 of the UPA defines \u201cparent and child relationship\u201d as \u201cthe legal relationship existing between a child and the child\u2019s natural or adoptive parents incident to which the law confers or imposes rights, privileges, duties, and obligations. The term includes the mother and child relationship and the father and child relationship.\u201d\nSection 3900 states that \u201cthe father and mother of a minor child have an equal responsibility to support their child in the manner suitable to the child\u2019s circumstances.\u201d\nThe recent case of Elisa B. v. Superior Court, supra, 37 Cal.4th 108 settles certain parentage and parental obligation issues arising prior to 2005 with respect to same sex couples who were not registered domestic partners. There the district attorney prosecuted an action for child support against a woman who had agreed to raise children with her former partner, supported the partner\u2019s artificial insemination using an anonymous donor, and received the resulting twin children into her home, holding them out as her own. The Supreme Court concluded that this woman was the twins\u2019 parent under the UPA, and had an obligation to support them. (37 Cal.4th at p. 113.)\nSection 8800 et seq.\nSection 9000 et seq.\nA \u201cbirth parent\u201d is \u201cthe biological parent or, in the case of a person previously adopted, the adoptive parent.\u201d (\u00a7 8512.)",
+        "type": "majority",
+        "author": "REARDON, Acting P. J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Donna Furth for Objector and Appellant.",
+      "No appearance for Plaintiff and Respondent.",
+      "No appearance for Defendant and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[No. A109655.\nFirst Dist., Div. Four.\nJan. 13, 2006.]\nKRISTINE M., Plaintiff and Respondent, v. DAVID P., Defendant and Respondent; SETH M., Objector and Appellant.\nCounsel\nDonna Furth for Objector and Appellant.\nNo appearance for Plaintiff and Respondent.\nNo appearance for Defendant and Respondent."
+  },
+  "file_name": "0783-01",
+  "first_page_order": 681,
+  "last_page_order": 690
+}

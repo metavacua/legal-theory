@@ -1,0 +1,922 @@
+{
+  "id": 2165577,
+  "name": "In re CHERYL E., a Minor. COUNTY OF VENTURA PUBLIC SOCIAL SERVICES AGENCY, Petitioner and Respondent, v. EDWIN E., Objector and Appellant; EVELINA E., Plaintiff and Respondent, v. COUNTY OF VENTURA PUBLIC SOCIAL SERVICES AGENCY et al., Defendants and Appellants",
+  "name_abbreviation": "County of Ventura Public Social Services Agency v. Edwin E.",
+  "decision_date": "1984-11-02",
+  "docket_number": "Civ. No. 68879; No. B003231",
+  "first_page": "587",
+  "last_page": "608",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "161 Cal. App. 3d 587"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 25069,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "255 Cal.App.2d 260",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2218947
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/255/0256-01"
+      ]
+    },
+    {
+      "cite": "417 F.Supp. 769",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        3879782
+      ],
+      "year": 1967,
+      "pin_cites": [
+        {
+          "page": "779"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/417/0769-01"
+      ]
+    },
+    {
+      "cite": "35 U. Pitt L. Rev 1",
+      "category": "journals:journal",
+      "reporter": "U. Pitt. L. Rev.",
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "29"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "97 S.Ct. 20941",
+      "category": "reporters:federal",
+      "reporter": "S. Ct.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "431 U.S. 816",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        2109
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "834-835"
+        },
+        {
+          "page": "29"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/431/0816-01"
+      ]
+    },
+    {
+      "cite": "28 Stan.L.Rev. 623",
+      "category": "journals:journal",
+      "reporter": "Stan. L. Rev.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "27 Stan. L. Rev. 985",
+      "category": "journals:journal",
+      "reporter": "Stan. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "989, fn. 22"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "462 N.E.2d 1165",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "474 N.Y.S.2d 447",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "61 N.Y.2d 420",
+      "category": "reporters:state",
+      "reporter": "N.Y.2d",
+      "case_ids": [
+        2344488
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny-2d/61/0420-01"
+      ]
+    },
+    {
+      "cite": "143 Cal.Rptr. 412",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1984,
+      "opinion_index": 0
+    },
+    {
+      "cite": "77 Cal.App.3d 110",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2011392
+      ],
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "115"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/77/0110-01"
+      ]
+    },
+    {
+      "cite": "155 Cal.Rptr. 406",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "93 Cal.App.3d 14",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2025581
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "23-24"
+        },
+        {
+          "page": "23-24"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/93/0014-01"
+      ]
+    },
+    {
+      "cite": "579 P.2d 514",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1979,
+      "opinion_index": 0
+    },
+    {
+      "cite": "146 Cal.Rptr. 623",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1979,
+      "opinion_index": 0
+    },
+    {
+      "cite": "21 Cal.3d 482",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2284099
+      ],
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "489"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/21/0482-01"
+      ]
+    },
+    {
+      "cite": "455 U.S. 745",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11307633
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "753"
+        },
+        {
+          "page": "606"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/455/0745-01"
+      ]
+    },
+    {
+      "cite": "463 U.S. 248",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6193882
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "261"
+        },
+        {
+          "page": "626"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/463/0248-01"
+      ]
+    },
+    {
+      "cite": "34 Cal.Rptr. 658",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "221 Cal.App.2d 662",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2122243
+      ],
+      "pin_cites": [
+        {
+          "page": "667"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/221/0662-01"
+      ]
+    },
+    {
+      "cite": "113 Cal.Rptr. 858",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "38 Cal.App.3d 919",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4469410
+      ],
+      "pin_cites": [
+        {
+          "page": "932"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/38/0919-01"
+      ]
+    },
+    {
+      "cite": "688 P.2d 918",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "207 Cal.Rptr. 309",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 Cal.3d 65",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1949105
+      ],
+      "pin_cites": [
+        {
+          "page": "76, fn. 12"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/37/0065-01"
+      ]
+    },
+    {
+      "cite": "205 Cal.Rptr. 321",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "159 Cal.App.3d 268",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2161957
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/159/0268-01"
+      ]
+    },
+    {
+      "cite": "378 A.2d 18",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "74 N.J. 313",
+      "category": "reporters:state",
+      "reporter": "N.J.",
+      "case_ids": [
+        1315491
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nj/74/0313-01"
+      ]
+    },
+    {
+      "cite": "367 A.2d 1168",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "72 N.J. 127",
+      "category": "reporters:state",
+      "reporter": "N.J.",
+      "case_ids": [
+        1945195
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nj/72/0127-01"
+      ]
+    },
+    {
+      "cite": "157 Cal.Rptr. 280",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "95 Cal.App.3d 593",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2004965
+      ],
+      "pin_cites": [
+        {
+          "page": "599"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/95/0593-01"
+      ]
+    },
+    {
+      "cite": "623 P.2d 198",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1979,
+      "opinion_index": 0
+    },
+    {
+      "cite": "171 Cal.Rptr. 637",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1979,
+      "opinion_index": 0
+    },
+    {
+      "cite": "28 Cal.3d 908",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2259733
+      ],
+      "year": 1979,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/28/0908-01"
+      ]
+    },
+    {
+      "cite": "266 P.2d 81",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "121 Cal.App.2d 33",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2210260
+      ],
+      "pin_cites": [
+        {
+          "page": "42"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/121/0033-01"
+      ]
+    },
+    {
+      "cite": "24 A.L.R.2d 1403",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "224 P.2d 702",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "36 Cal.2d 426",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4409437
+      ],
+      "pin_cites": [
+        {
+          "page": "430"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/36/0426-01"
+      ]
+    },
+    {
+      "cite": "54 Cal.Rptr. 533",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "246 Cal.App.2d 123",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        464304
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/246/0123-01"
+      ]
+    },
+    {
+      "cite": "89 Cal.Rptr. 809",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "11 Cal.App.3d 443",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4387002
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "451"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/11/0443-01"
+      ]
+    },
+    {
+      "cite": "188 P. 73",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 Cal.App. 351",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2055121
+      ],
+      "pin_cites": [
+        {
+          "page": "356"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/45/0351-01"
+      ]
+    },
+    {
+      "cite": "115 P. 750",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "15 Cal.App. 724",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        4562650
+      ],
+      "pin_cites": [
+        {
+          "page": "725"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/15/0724-01"
+      ]
+    },
+    {
+      "cite": "91 P. 526",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "151 Cal. 630",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2085437
+      ],
+      "pin_cites": [
+        {
+          "page": "635"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/151/0630-01"
+      ]
+    },
+    {
+      "cite": "21 Cal.Rptr. 481",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "203 Cal.App.2d 210",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2296130
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "221"
+        },
+        {
+          "page": "221"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/203/0210-01"
+      ]
+    },
+    {
+      "cite": "121 Cal.Rptr. 144",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "48 Cal.App.3d 73",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4441128
+      ],
+      "pin_cites": [
+        {
+          "page": "84"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/48/0073-01"
+      ]
+    },
+    {
+      "cite": "38 Cal.Rptr. 525",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "227 Cal.App.2d 173",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2138631
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "192"
+        },
+        {
+          "page": "198"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/227/0173-01"
+      ]
+    },
+    {
+      "cite": "30 Cal.Rptr. 629",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "216 Cal.App.2d 50",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2112524
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "55"
+        },
+        {
+          "page": "58"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/216/0050-01"
+      ]
+    },
+    {
+      "cite": "282 P.2d 174",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "132 Cal.App.2d 363",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2186874
+      ],
+      "pin_cites": [
+        {
+          "page": "368"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/132/0363-01"
+      ]
+    },
+    {
+      "cite": "186 Cal.Rptr. 463",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "136 Cal.App.3d 868",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2094850
+      ],
+      "pin_cites": [
+        {
+          "page": "878"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/136/0868-01"
+      ]
+    },
+    {
+      "cite": "137 Cal.Rptr. 855",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "69 Cal.App.3d 268",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        1985744
+      ],
+      "pin_cites": [
+        {
+          "page": "274"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/69/0268-01"
+      ]
+    },
+    {
+      "cite": "99 A.L.R.3d 158",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "564 P.2d 857",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "19 Cal.3d 530",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2291141
+      ],
+      "pin_cites": [
+        {
+          "page": "545"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/19/0530-01"
+      ]
+    },
+    {
+      "cite": "87 Cal.Rptr. 456",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.App.3d 746",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6037011
+      ],
+      "pin_cites": [
+        {
+          "page": "751"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/8/0746-01"
+      ]
+    },
+    {
+      "cite": "165 Cal.Rptr. 51",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "106 Cal.App.3d 272",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        1973316
+      ],
+      "pin_cites": [
+        {
+          "page": "277"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/106/0272-01"
+      ]
+    },
+    {
+      "cite": "188 Cal.Rptr. 781",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "139 Cal.App.3d 407",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2111697
+      ],
+      "pin_cites": [
+        {
+          "page": "413"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/139/0407-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1677,
+    "char_count": 38908,
+    "ocr_confidence": 0.9,
+    "pagerank": {
+      "raw": 3.525112557552455e-07,
+      "percentile": 0.8840106122017153
+    },
+    "sha256": "927f3837e97bc4c5ea97cc6ff3887a4b8811691241ba3857367ce84314a4277b",
+    "simhash": "1:9bcff386328084d4",
+    "word_count": 6364
+  },
+  "last_updated": "2024-02-27T20:19:22.474543+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Abbe, J., and Gilbert, J., concurred."
+    ],
+    "parties": [
+      "In re CHERYL E., a Minor. COUNTY OF VENTURA PUBLIC SOCIAL SERVICES AGENCY, Petitioner and Respondent, v. EDWIN E., Objector and Appellant. EVELINA E., Plaintiff and Respondent, v. COUNTY OF VENTURA PUBLIC SOCIAL SERVICES AGENCY et al., Defendants and Appellants."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nSTONE, P. J.\n\u2014The instant case involves two appeals consolidated on this court\u2019s motion. Edwin E. (Edwin) appeals from a judgment terminating his rights to custody and control of his biological child, Cheryl E. (Cheryl). (Civ. Code, \u00a7 232.) County of Ventura (County), Public Social Services Agency (PSSA), and Adoption Worker (AW) appeal from a judgment that Evelina E.\u2019s (Evelina) relinquishment of Cheryl for adoption be rescinded for fraud and undue influence. We granted leave for Cheryl\u2019s court-appointed trial counsel to file an amicus curiae brief in the appeal from the judgment of rescission. (2d Civ. B-003231.)\nWe affirm the judgment of rescission in case B-003231 and reverse the judgment terminating Edwin\u2019s parental rights in case 2d Civ. 68879.\nFacts\nEvelina\nAt the time of trial on Evelina\u2019s civil action for relinquishment based upon fraud, she was 41 years old, had been married 21 years, had 8 children (including Cheryl), had never worked outside the home, had a ninth grade education, and had been receiving aid to dependent children for 10 years.\nIn March 1981, approximately one month prior to Cheryl\u2019s birth, Ev-elina discovered that she and her family were facing eviction from their home in Simi Valley.\nIn April 1981, Evelina discussed with PSSA the possibility of allowing her baby to be adopted. On April 15, 1981, she met with AW, explained that she and her six children were about to be evicted, that her husband had a girlfriend and that Evelina did not know where her family would go or what they would do following eviction. When AW informed her that she would need to visit Evelina\u2019s home, Evelina indicated that she should telephone before coming.\nOn April 21, 1981, without notice to or permission from Evelina, AW sent a letter to the hospital indicating that Evelina was considering relinquishing her baby to PSSA for adoption and that PSSA would take responsibility for the child upon its discharge from the hospital. In said letter, AW further indicated that PSSA\u2019s address should be used on the birth certificate and that PSSA had requested that the doctor circumcise the baby if a boy.\nOn April 22, 1981, AW went to Evelina\u2019s home without the requested prior notice and met five of her children. She noted that all the children had blue eyes and fair hair and told Evelina there would be no problem placing the baby.\nOn April 24, 1981, a marshal evicted Evelina and her family. She knew since early morning that the birth of her child was imminent and sat on a mattress in the front yard from 3 p.m. until 8 p.m. when she was finally taken to the hospital where Cheryl was born early the next morning. She testified that her pregnancy had been the worst she had experienced, her blood pressure was elevated, and she was extremely anxious concerning her family\u2019s welfare.\nThat same day AW came to the hospital and informed Evelina that she had to sign forms which would allow Cheryl to receive medical care and allow PSSA to remove her from the hospital. The document was an \u201cunder care\u201d agreement for two weeks temporary placement until May 7 while Evelina decided whether to relinquish her child for adoption, a deviation from the usual one month\u2019s interval. Although Edwin was at the hospital, AW chose not to meet with him. Evelina signed the \u201cunder care\u201d agreement and pursuant thereto PSSA placed Cheryl in foster care.\nFollowing her release from the hospital, Evelina, still unwell from the difficult pregnancy and birth, lived with her mother under difficult and crowded circumstances. During this time AW wrote Evelina requesting her to make an appointment with her. When Evelina missed the first appointment, AW wrote again suggesting alternate dates including AW\u2019s day off. AW testified that if the \u201cunder care\u201d agreement expired without the mother\u2019s signing a relinquishment, AW was supposed to turn the case over to PSSA for instigation of dependency proceedings.\nOn May 12, 1981, at AW\u2019s suggestion Evelina and two daughters met with AW in AW\u2019s car in the PSSA parking lot at approximately 5 p.m. Evelina and her daughters testified that AW informed Evelina that without Edwin\u2019s signature the relinquishment was invalid, that if she signed it PSSA would have more \u201cclout\u201d against her husband and that she would be able to have Cheryl returned to her within one year if she so desired, but if she did not sign, PSSA might have to give the baby to Edwin and his girlfriend. Evelina was very much against such a placement.\nEvelina testified that AW told her it was unnecessary to read the document since it contained everything they discussed and that AW seemed in a hurry to conclude the meeting. The daughters corroborated this testimony. The daughters, 16 and 18 years of age, signed as witnesses. AW also had Evelina sign another \u201cunder care\u201d agreement backdated to May 7, 1981, so that the County would be reimbursed for funds expended upon Cheryl\u2019s case between May 7 and May 12.\nDuring the course of the meetings between AW and Evelina, the only service AW oifered Evelina was \u201cadoption counseling and taking the child under care\u201d even though Evelina had informed AW that her husband would not consent to adoption.\nAfter the May 12 meeting with AW, Evelina and her daughters left her mother\u2019s house and moved to Long Beach where they lived with Edwin in a camper shell in a wrecking yard containing cars and car parts. AW wrote Evelina two letters during this period informing her of Cheryl\u2019s progress. Evelina attempted to contact AW by telephone several times but could not reach her. In September 1981, the juvenile court granted PSSA\u2019s petition declaring Cheryl a dependent child. (Welf. & Inst. Code, \u00a7 300, subd. (a).) In October 1981, Cheryl was placed with the pre-adoptive foster parents, with whom Cheryl continues to reside.\nIn January 1982, AW advised Evelina by letter that PSSA would soon file to terminate Edwin\u2019s rights if PSSA did not hear from him. AW had mailed two letters to Edwin July 1, one certified, asking him to sign a relinquishment but had received no response.\nOn February 17, 1982, 10 months after Cheryl\u2019s birth, Evelina wrote to AW asking what her rights were regarding Cheryl and reiterated that Edwin did not want to relinquish the baby. AW responded by letter that Evelina had given up her rights to Cheryl, that Cheryl had been in foster care for over six months with no contact from Edwin and that PSSA intended to file a petition alleging his abandonment of the child. AW\u2019s letter stated also that PSSA did not want to rescind Evelina\u2019s relinquishment as it felt adoption was in Cheryl\u2019s best interests. Evelina called AW to request rescission of her relinquishment, and was sent forms to fill out and did so.\nOn April 13, 1982, AW and her supervisor met with Evelina who informed them of her improved living conditions and her desire to care for Cheryl. She also told them her husband never received the letters regarding Cheryl. AW and her supervisor informed Evelina that Cheryl would not be returned to her because they concluded Cheryl had bonded to her foster pre-adoptive parents with whom she had lived five months. Evelina filed the instant lawsuit November 24, 1982.\nThe trial court found that Evelina had relinquished her child for adoption as a result of fraud and undue influence; that AW either specifically advised her that she had one year in which to change her mind or \u201cselected words which would have given a reasonable person of plaintiff\u2019s background the belief, understanding and knowledge that plaintiff had a year in which to change her mind\u201d; that AW\u2019s misrepresentations were wilful and material and Evelina changed her position in reliance thereon; that Evelina relinquished her child for adoption as a result of undue influence; that she made one communication voluntarily on April 15, 1981, and the others were initiated by AW; that AW was in a dominant position, decided at the first meeting the baby should be adopted and took every step necessary and possible to accomplish the adoption; and that Evelina was not given every opportunity to make her own decision without inducement from someone else.\nThe trial court granted Evelina\u2019s petition to rescind the relinquishment.\nEdwin\nThe evidence adduced at the trial on PSSA\u2019s petition to terminate his parental rights (a separate proceeding held prior to Evelina\u2019s action to rescind the relinquishment) indicated that Edwin had not responded to any letters or notices sent to his address in Wilmington, near Long Beach. Two certified letters were returned unclaimed, and one marked \u201crefused.\u201d He testified that he never received them. Evelina testified she had destroyed the letters sent by regular mail and took the \u201cpink slips\u201d from the registered letters and concealed their existence from Edwin. Edwin testified that she told him she had signed a relinquishment and due to his prior experience in which his out-of-wedlock child was adopted, he thought he had no right to custody of Cheryl after his wife had signed the document. He said he was unable to discover Cheryl\u2019s whereabouts through his wife and friends. He admitted he had other problems to concern him at the time of her birth and \u201ctoo many kids already.\u201d He finally wrote to AW after Evelina told him of AW\u2019s letter of February 1982, indicating pending termination proceedings.\nThe trial court found that the minor child had been relinquished by her mother and abandoned by her father, and accordingly granted the petition freeing the child from Edwin\u2019s parental custody.\nDiscussion\nPSSA contends, in their appeal, that: (1) there was insufficient evidence to support findings of fraud, undue influence and rescission; (2) the trial court should have considered the child\u2019s best interests and decided the custody issue; and (3) Evelina\u2019s delay in taking action constituted laches.\nCheryl\u2019s counsel argues that: (1) this court has insufficient record on which to base a decision because of pending juvenile proceedings; (2) the minor was an indispensable party to. the action for rescission; and (3) the court erred in rejecting the defense of laches.\nEdwin asserts that: (1) the procedures followed by PSSA resulted in a denial of his due process rights and (2) there is insufficient evidence to support a finding of abandonment.\nEvelina\nI\nSubstantial Evidence of Fraud and Undue Influence\nPSSA challenges the sufficiency of the evidence and attacks the trial court\u2019s findings set forth in the Statement of Decision. We recite our oft-repeated refrain: When a finding of fact is attacked on grounds that it is not supported by substantial evidence, the power of an appellate court begins and ends with a determination as to whether there is any substantial evidence, contradicted or uncontradicted, which will support the findings. (Guardianship of Phillip B. (1983) 139 Cal.App.3d 407, 413 [188 Cal.Rptr. 781].) The reviewing court looks to the evidence supporting the successful party and must disregard any contrary showing. (Id., at p. 414.) When two or more inferences can reasonably be deduced from the facts, we are without power to substitute our deductions for those of the trial court. The testimony of a single witness, even a party, is adequate to support the trial court\u2019s findings. (Coldwell Banker & Co. v. Pepper Tree Office Center Associates (1980) 106 Cal.App.3d 272, 277 [165 Cal.Rptr. 51].) All the evidence most favorable to respondent must be accepted as true, and that unfavorable discarded as not having sufficient verity to be accepted by the trier of fact. If the evidence so viewed is sufficient as a matter of law, we must affirm the judgment. (Id., at p. 278.)\nPSSA, in its attacks on the trial court\u2019s findings, asks us to reweigh the evidence on appeal and draw inferences contrary to those of the trial court. This we can not do. The interpretation of testimony is the exclusive province of the trial judge. (Rees v. Department of Motor Vehicles (1970) 8 Cal.App.3d 746, 751 [87 Cal.Rptr. 456].) It is the function of the trial court to weigh all the evidence and to draw any reasonable inferences it finds warranted. (Hasson v. Ford Motor Co. (1977) 19 Cal.3d 530, 545 [564 P.2d 857, 99 A.L.R.3d 158].) The inferences the trial court drew were reasonable. It is, therefore, irrelevant that the evidence might also have supported PSSA\u2019s version. (Ibid.)\nFurthermore, a trial court rendering a statement of decision under Code of Civil Procedure section 632 is required to state only ultimate rather than evidentiary facts because findings of ultimate facts necessarily include findings on all intermediate evidentiary facts necessary to sustain them. (Division of Labor Law Enforcement v. Transpacific Transportation Co. (1977) 69 Cal.App.3d 268, 274 [137 Cal.Rptr. 855].) A failure to find on an immaterial issue is not error nor is a judge required to make a finding outside the pleadings. (Colombo Construction Co. v. Panama Union School Dist. (1982) 136 Cal.App.3d 868, 878 [186 Cal.Rptr. 463].) We find that the trial court\u2019s statement of decision disposed of all material issues raised at trial, and fairly discloses the court\u2019s determination of all issues of fact.\nWe have read the entire record carefully, and our review compels us to conclude that substantial evidence exists to support the trial court\u2019s finding of fraud and undue influence. Our inability to reweigh the evidence does not imply that we are insensitive to the situations of all parties, to wit: the very difficult and heart-rending position the pre-adoptive foster parents find themselves in, having bonded to Cheryl, now three and one-half years old; Cheryl who knows no other parents but the pre-adop-tive foster parents who have nurtured her for three years; and the biological parents, Evelina and Edwin, who feel they have been wrongfully deprived of their child.\nNevertheless, AW\u2019s intent to induce Evelina to alter her position can be inferred from the fact that she made representations with knowledge Evelina would act in reliance upon them. The representations need not be made with knowledge of actual falsity, but need only be a false assertion of fact by one who has no reasonable grounds for believing his own statements to be true, and when made with intent to induce the other to alter his position, to his injury. (Nathanson v. Murphy (1955) 132 Cal.App.2d 363, 368 [282 P.2d 174].) Such reckless disregard of the truth can be tantamount to wilful misrepresentation. (Yellow Creek Logging Corp. v. Dare (1963) 216 Cal.App.2d 50, 55 [30 Cal.Rptr. 629].)\nIn addition, no actual intent to defraud on the part of the defendant need be shown, as fraud includes not only intentional misrepresentations but also negligent misrepresentations. (Balfour, Guthrie & Co. v. Hansen (1964) 227 Cal.App.2d 173, 192 [38 Cal.Rptr. 525].) Thus, \u201cscienter\u201d is not an element of every cause of action for deceit. (Hale v. George A. Hormel & Co. (1975) 48 Cal.App.3d 73, 84 [121 Cal.Rptr. 144].)\nThe trial court found, and its findings are supported by substantial evidence, that AW made an assertion of fact which led Evelina to believe that she had one year in which to change her mind regarding the adoption. It is clear that the trial court impliedly found against PSSA on the relevant issue of whether AW had made representations with reckless disregard of the truth. (Yellow Creek Logging Corp. v. Dare, supra, 216 Cal.App.2d 50, 58.)\nWhen findings are questioned, it is the duty of an appellate court to compare them with all the evidence in the case, to consider them as a whole, and to construe them liberally in support of the judgment. (De Vrahnos v. George (1962) 203 Cal.App.2d 210, 221 [21 Cal.Rptr. 481].) We have done so. PSSA contends that the findings are fatally defective because they do not reflect, nor did Evelina explicitly state, that but for AW\u2019s misrepresentations Evelina would not have signed the relinquishment.\nA contract cannot be rescinded when it appears that consent would have been given and the contract entered into notwithstanding the duress, menace, fraud, undue influence, or mistake relied upon. (Greenawalt v. Rogers (1907) 151 Cal. 630, 635 [91 P. 526].) Here, the court found that plaintiff justifiably relied upon the misrepresentations and thereupon changed her position. (Royal v. Lange (1911) 15 Cal.App. 724, 725 [115 P. 750].)\nImplicit in the trial court\u2019s finding that Evelina relinquished her child for adoption as a result of fraud is the inference that she would not have relinquished her child but for the fraud. Considering the evidence with the view of upholding the findings of the trial court, the aforestated inference is reasonable. (See Craig v. Shea (1919) 45 Cal.App. 351, 356 [188 P. 73]; De Vrahnos v. George, supra, 203 Cal.App.2d 210, 221.)\nIn stating its intended decision, the trial court opined: \u201cI have an idea if [AW] after that meeting on the 15th had done nothing, the baby would have been taken care of. Welfare may have been involved. I really doubt an adoption proceeding would [have] ensued (sic) from there.\u201d These statements, contrary to PSSA\u2019s assertions that they are unsupported \u201cfeelings\u201d or conclusions, are further indication that the trial court found from the conflicting evidence that AW had induced the relinquishment. Evelina\u2019s testimony that she was led to believe she had a year in which to decide whether to allow the adoption of Cheryl was corroborated by her daughters. AW\u2019s own report and testimony reveal that she went unannounced to Evelina\u2019s house after the initial April 15 meeting and wrote to Evelina after her discharge from the hospital urging her to meet with AW to sign the necessary papers. As stated, supra, it is not our province to analyze evidentiary conflicts. (Balfour, Guthrie & Co. v. Hansen, supra, 227 Cal.App. 2d 173, 198.)\nPSSA next contends that there is no evidentiary support that Ev-elina relied on a confidential relationship with AW or that she was forced to relinquish her child against her own wishes. Direct evidence of undue influence, however, is rarely obtainable. The court is often obliged to infer undue influence from the totality of the circumstances. (Keithley v. Civil Service Bd. (1970) 11 Cal.App.3d 443, 451 [89 Cal.Rptr. 809].) Undue influence consists in the use of excessive pressure by a dominant person over a servient person resulting in the apparent will of the servient person being in fact the will of the dominant person. (Ibid.) Furthermore, undue susceptibility to such overpersuasion \u201cmay be the product of physical or emotional exhaustion or anguish which results in one\u2019s inability to act with unencumbered volition.\u201d (Id., at p. 451.) Elements which, when simultaneously present in significant number as in the instant case, characterize the persuasion as excessive are (1) discussion and consummation of the transaction in an unusual place; (2) insistent demand that the business be finished at once; (3) extreme emphasis on untoward consequences of delay; and (4) absence of third party advisors to the servient party. (Odorizzi v. Bloomfield School Dist. (1966) 246 Cal.App.2d 123 atp. 133 [54 Cal.Rptr. 533].)\nIn the instant case AW\u2019s own report indicated that Evelina felt \u201coverwhelmed at the thought of starting to raise another child, especially in view of the family\u2019s financial circumstances\u201d; \u201cEvelina is under a great deal of pressure. The family is facing possible eviction and she will have to appear in court later in the week ....\u201d; \u201cI feel that Evelina is really, really overwhelmed by her situation.\u201d Evelina testified that she was in the worst physical and emotional condition of her life, was evicted the day before giving birth to Cheryl, and had a precarious living arrangement with her mother at the time she met with AW to sign the papers, all factors making her especially susceptible to undue influence.\nPSSA complains that any mother considering giving up her child for adoption experiences similar stress. That, however, is exactly the reason adoption authorities and social workers must ascertain that the mother\u2019s decision to relinquish the child is not caused by economic or family considerations which, given a reasonable time, might be resolved, with or without temporary public resources.\nWe take judicial notice, as did the trial court, that in 1982 section 30615 of article 3, title 22 of the California Administrative Code was amended to mandate that parents initial the forms to verify that they understand the ramifications of signing the relinquishment, that they have decided that adoption is in the best interests of the child, and that they may obtain other services, including temporary child care, if uncertain about relinquishing the child. We anticipate that the amendment to the relinquishment procedures will serve to deter such abridgment of these elemental human rights.\nIn addition, AW as a PSSA adoption worker was in a dominant position and a position of trust. Evelina turned to her for advice and help. Having been on welfare for over 10 years, Evelina was accustomed to responding to governmental employees as authority figures. As Evelina\u2019s welfare worker testified about his relationship to welfare recipients, \u201cin my position if I ask a person to do something, they\u2019re more or less bound to do it because it is pertinent to their well-being and their family\u2019s well-being .... If they don\u2019t do it they\u2019re discontinued for failure to provide information ....\"\nMoreover, the unusual circumstances of signing the documents in a parked car, the rush to have them signed, and the explanation that Edwin might be able to take the baby to Long Beach if she did not sign are elements of undue influence. Since the essence of undue influence is the apparent will of the servient person being in fact the will of the dominant party (see Keithley v. Civil Service Bd., supra, 11 Cal.App.3d 443), PSSA\u2019s argument that there should be evidence AW forced Evelina to relinquish the child against her will is without merit.\nII\nLaches\nPSSA further contends that the remedy of rescission is not available where there has been a change of position and resulting detriment, as in this case, to Cheryl. Although tender or return of consideration usually must be made prior to rescission, the rule is not inflexible. (Carruth v. Fritch (1950) 36 Cal.2d 426, 430 [224 P.2d 702, 24 A.L.R.2d 1403].) At the time PSSA refused to rescind the relinquishment, Cheryl was still not even one year old, and had been with the pre-adoptive parents only five months. The trial court heard expert testimony concerning Cheryl\u2019s bonding to her foster parents on the issue of laches. The expert testified that most bonding occurs before three years of age but not before a baby is six months old. Additionally, because of proceedings involving Edwin, it was obvious the child was not free for adoption. The trial court did not find Evelina had delayed unduly in asserting her rights. Substantial evidence supports the trial court\u2019s decision that laches was not a bar to rescission.\nIII\nBest Interests of the Child and Indispensable Party\nPSSA and the minor\u2019s counsel contend on appeal that the trial court in the rescission action should have considered Cheryl\u2019s best interests as a factor in determining whether the relinquishment should be set aside. Counsel also contend that the child was an indispensable party to the rescission action. We know of no legal authority which requires the court on its own motion to join the child as an indispensable party in the parent\u2019s action for rescission of a contract (the relinquishment herein) due to fraud. Nor did any party suggest such action in the trial court although independent counsel for the minor was present and participated in the trial.\nIn addition, Cheryl\u2019s counsel filed a trial brief in which he suggested the court bifurcate the issue of rescission from that of the child\u2019s best interests. The trial court indicated that it did not believe the child\u2019s best interests were raised in the pleadings and therefore were not properly before the court except as they related to laches. Neither PSSA nor the minor\u2019s counsel attempted to disabuse the court of this notion but appeared to be in agreement. A party on appeal cannot successfully complain because the trial court failed to do something which it was not asked to do, nor will a judgment be reversed because of the trial court\u2019s failure to give relief not embraced in the pleadings. (State Comp. Ins. Fund v. Maloney (1953) 121 Cal.App.2d 33, 42 [266 P.2d 81].) In any event, there was no prejudice as the minor was represented by independent counsel who participated in the trial.\nWe are mindful that Civil Code section 232.5 mandates that provisions of the chapter regarding freedom from parental custody and control shall be liberally construed to serve and protect the best interests and welfare of the child. The proceeding before the trial court, however, was not such a proceeding nor was it brought within any statutory provision of the aforementioned chapter. It was, as the trial court correctly ruled, an equitable action for rescission, reformation of contract and cancellation of written instrument. There was no error in the court\u2019s failure to make findings concerning Cheryl\u2019s best interest since such issue was not before the court.\nNevertheless, we are not blind to the best interests of the child. There is still a dependency proceeding pending (Welf. & Inst. Code, \u00a7 300, subds. (a), (e)) in juvenile court in which the best interests of the child will be protected along with, and balanced against, the rights of the biological parents. (In re Angelia P. (1981) 28 Cal.3d 908 [171 Cal.Rptr. 637, 623 P.2d 198]; In re La Shonda B. (1979) 95 Cal.App.3d 593, 599 [157 Cal.Rptr. 280]; Sorrentino v. Family & Children\u2019s Soc. of Elizabeth (I) (1976) 72 N.J. 127 [367 A.2d 1168]; (II) (1977) 74 N.J. 313 [378 A.2d 18].)\nWe presume that PSSA will propose a recommended plan for family reunification which will encompass successful completion of therapy programs by the parents, any necessary home improvements and a gradual introduction of Cheryl to her biological parents if other elements of the reunification plan are met. (Welf. & Inst. Code, \u00a7 358.1; Cal. Rules of Court, rule 1376(b) and Advisory Committee Comment thereto; see In re John B. (1984) 159 Cal.App.3d 268 [205 Cal.Rptr. 321].) It may be that Evelina and Edwin may discover that the trauma of wrenching Cheryl from the only parents she has known for almost four years will be too painful for all of them, especially Cheryl, and that they will voluntarily consent to Cheryl\u2019s adoption by her pre-adoptive foster parents. (Cf. In re Baby Girl M. (1984) 37 Cal.3d 65, 76, fn. 12 [207 Cal.Rptr. 309, 688 P.2d 918].) If Cheryl\u2019s biological parents are unwilling or unable to abide by the terms of the juvenile court\u2019s reunification plan, a future proceeding to free Cheryl for adoption should be contemplated. The pre-adoptive foster parents themselves may file such a petition.\nBecause of PSSA\u2019s past involvement which led to these actions, and the foster parents\u2019 close association with the probation department, the juvenile court is free to appoint an independent entity, a neighboring county\u2019s protective services agency, or professional person hitherto uninvolved with the parties to act as legal guardian of the child. Similarly, PSSA may wish to file a supplemental petition (Welf. & Inst. Code, \u00a7 777) to allege additional grounds to sustain the dependency proceedings under Welfare and Institutions Code sections 300, subdivision (a) or (b) depending upon present circumstances.\nEdwin\nIn the Civil Code section 232 proceedings against Edwin, which was held before the trial of the rescission action, the trial court found that Cheryl had been relinquished by her biological mother and abandoned by her biological father and accordingly freed Cheryl from the custody and control of Edwin. The court predicated its finding of abandonment upon Edwin\u2019s lack of response to PSSA\u2019s letters, his failure to provide financial support for the child, and his lack of contact and communication with her.\nThe trial court disbelieved that Evelina had destroyed the letters sent to her husband by PSSA because \u201cthe letters that were destroyed are in the file . . . they are both in the file returned and unclaimed and those letters were not destroyed.\u201d Edwin correctly points out that the court misunderstood Evelina\u2019s testimony. The record reflects that Evelina testified she destroyed the letters which were delivered by regular mail and took the pink slips indicating there were registered letters at the post office. This error alone would not cause reversal if there was other substantial evidence to support Edwin\u2019s lack of contact with the child.\nFailure of a parent to support his child is not grounds for depriving him of custody absent evidence that he had the ability to do so. (Guardianship of Pankey (1974) 38 Cal.App.3d 919, 932 [113 Cal.Rptr. 858].) There was no evidence that Edwin had the ability to support the child except his March 1982 letter in which, at that time, he offered to support the child. Nor was there evidence that PSSA or the county ever asked him to support her.\nAlthough a parent\u2019s failure to contribute to his child\u2019s support absent demand does not necessarily show abandonment, such failure coupled with failure to communicate, may do so. (In re Conrich (1963) 221 Cal.App.2d 662, 667 [34 Cal.Rptr. 658].) Edwin, by his own admission, had \u201ctoo many problems\u201d to affirmatively and aggressively seek the location of his child. Were we reviewing only Edwin\u2019s appeal, without the records and evidence from case B-003231 to enlighten us, and if Ev-elina were not in the picture, we would affirm the judgment terminating Edwin\u2019s parental rights to Cheryl since there is substantial evidence to support abandonment based upon his lack of communication, interest or attempted contact. (Civ. Code, \u00a7 232, subd. (a)(1).)\nHowever, the trial court in the Civil Code section 232 proceedings was laboring under two fundamental misconceptions\u2014first, that Evelina\u2019s relinquishment was voluntary, and second, that the termination proceedings against Edwin would have been initiated in spite of Evelina\u2019s relinquishment. The fallacy of this argument is that hut for Evelina\u2019s fraudulently induced relinquishment and PSSA\u2019s refusal to rescind it, Cheryl may not have been in foster care until June 16, 1982, the date county counsel filed the petition under section 232 against Edwin. Thus, we are compelled to reverse the judgment freeing Cheryl from Edwin\u2019s custody and control without prejudice to PSSA\u2019s right to file another petition to terminate Edwin\u2019s parental rights at a later date in light of the additional information and evidence available for the trial court.\nParental due process rights do not spring full-blown from the biological connection between parent and child; they require relationships more enduring. (Lehr v. Robertson (1983) 463 U.S. 248, 261 [77 L.Ed.2d 614, 626, 103 S.Ct. 2985].) Nevertheless, the fundamental liberty interest of the natural parents in the care, custody, and management of their child does not evaporate simply because they have not been model parents or have lost temporary custody of their child to the state. (Santosky v. Kramer (1982) 455 U.S. 745, 753 [71 L.Ed.2d 599, 606, 102 S.Ct. 1388].) Parental rights have not been abrogated to the extent that the child\u2019s best interests are the only consideration in severing legal bonds between parent and child. The right of an individual to raise his or her own child free from unwarranted state intrusion remains a fundamental right. (In re Carmaleta B. (1978) 21 Cal.3d 482, 489 [146 Cal.Rptr. 623, 579 P.2d 514]; Adoption of D. S. C. (1979) 93 Cal.App.3d 14, 23-24 [155 Cal.Rptr. 406].) Although the juvenile court need not find parents unfit in order to give physical custody to nonparents under Civil Code section 4600, in determining whether the legal status between child and natural parents should be severed, the right of the parents is not always to be subordinated to the best interests of the child. (Adoption of D. S. C., supra, 93 Cal.App.3d 14, 23-24.) Because of the drastic nature of the act of terminating the parent-child relationship, all of the prescribed conditions precedent to terminating parental custody and control must be established. (In re Norma M. (1978) 77 Cal.App.3d 110, 115 [143 Cal.Rptr. 412]; see also Matter of Adoption of L. (1984) 61 N.Y.2d 420 [474 N.Y.S.2d 447, 462 N.E.2d 1165]; Sorrentino v. Family & Children\u2019s Soc. of Elizabeth, supra, 367 A.2d 1168.)\nConclusion\nOur decision has not been easily nor lightly made. To hold in the rescission action that the best interests of the child override any and all considerations would give carte blanche to both governmental agencies and individuals in independent adoptions or custody battles to use any method available to obtain custody of a child and to delay proceedings knowing that the longer the child is kept in a placement, the less likely the court to remove it. Moreover, we cannot encourage, under the guise of \u201cbest interests\u201d or \u201chome stability,\u201d the arbitrary determination by a governmental agent that a well-educated \u201cprofessional\u201d couple will be better parents than \u201cred-necked hillbillies\u201d (AW\u2019s words, not ours) who are on welfare and have six other children. Although it has been a basic tenet of our laws that parents have broad freedom with regard to childbearing, this theoretical deference to family autonomy, continually stressed by social workers, politicians and judges, in practice is often ignored, \u201cand widespread intervention, for extremely inappropriate reasons, takes place.\u201d (Wald, State Intervention on Behalf of \u201cNeglected\u201d Children; A Search for Realistic Standards, (1975) 27 Stan. L. Rev. 985, 989, fn. 22, herein referred to as Wald I.)\nThere are cases of obvious abuse and deprivation in which a public agency should step in to protect the child and where removal of the child is in its best interests. Those involved in the adoption process, however, including judges, social workers and therapists, have an obligation to guard against the influence of class and life style biases. (See Wald I, supra, at p. 999.) When Evelina attempted to rescind the relinquishment PSSA arbitrarily decided that cultural and socioeconomic factors governed the \u201cbest interests\u201d of the child, without seriously investigating and considering the parenting skills and abilities of Evelina and Edwin. AW recommended against rescission of the relinquishment without examining either Evelina\u2019s current family residence and circumstances or that of the foster parents; the record reflects that the \u201chearing\u201d AW and her supervisor gave Evelina was merely cosmetic, as at that meeting they told her that they were recommending against reunification. It is here appropriate to note that AW neglected to question Evelina\u2019s fitness as a parent; further, she even described Evelina as a capable loving mother and indicated that the other children were upset at not having the baby.\nWhereas 1984 is upon us chronologically, we shall strive to stave off its Orwellian ramifications. Too near in our history another government attempted to impose its arbitrary decision on parental selection.\nThe judgment in B-003231 is affirmed. The judgment is 68879 is reversed. The matter is remanded to the juvenile court for further proceedings consistent herewith.\nAbbe, J., and Gilbert, J., concurred.\nMichael Wald in his seminal article entitled State Intervention on Behalf of \u201cNeglected \u201d Children: Standards for Removal of Children From Their Homes, Monitoring the Status of Children in Foster Care, and Termination of Parental Rights (1976) 28 Stan.L.Rev. 623, (herein referred to as Wald II) emphasizes that the juvenile court should not punish dependent children for transgressions committed by society upon their parents. \u201cThe current system often operates in an unjust and discriminatory fashion. However, that does not necessarily lead to the conclusion that we ought not to remove children or terminate parental rights unless the service system is adequately funded. The problem must be considered from the child\u2019s perspective as well. Are we prepared to say that an endangered child should not be removed because the state has not provided services that might have kept the family intact, when such services do not exist? Are we going to deny a child in foster care a permanent home because the state has not helped her parents regain custody, thereby consigning the child to impermanent foster care?\u201d (Id., at p. 692, fn. 269.)\nAW testified in the trial in case B-003231 that Evelina told her in April 1982. that Edwin had never reecived the letters.\nAW, in her report, stated that Evelina \u201cfits the stereotype of a red-neck hillbilly living in the Appalachia\u2019s or the Ozarks. She clings ferociously to her pride in being white and thus being above Blacks and Mexicans while in reality she has had a marginal standard of living.\u201d\nJustice Brennan in his concurring opinion in Smith v. Organization of Foster Families (1977) 431 U.S. 816, 834-835 [53 L.Ed.2d 14, 29, 97 S.Ct. 20941. noted that. \u201c|s]tudies also suggest that social workers of middle-class backgrounds, perhaps unconsciously, incline to favor continued placement in foster care with a generally higher-status family rather than return the child to his natural family, thus reflecting a bias that treats the natural parents' poverty and lifestyle as prejudicial to the best interests of the child. Rein. Nutt & Weiss 42-44; Levine, Caveat Parents: A Demystification of the Child Protection System, 35 U. Pitt L. Rev 1, 29 (1973). This accounts, it has been said, for the hostility of agencies to the efforts of natural parents to obtain the return of their children.\u201d (Fn. omitted.)\n\u201cThe fact that a home is \u2018improper\u2019 in the eyes of the state officials docs not necessarily mean that a child in that home is subject to physical or emotional harm.\u201d (Roe v. Conn (M.D. Ala. 1976) 417 F.Supp. 769, 779; see also In re Raya (1967) 255 Cal.App.2d 260. 265 [63 Cal.Rptr..252].)",
+        "type": "majority",
+        "author": "STONE, P. J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Mary K. Jones, under appointment by the Court of Appeal, for Objector and Appellant.",
+      "Dorothy L. Schechter, County Counsel, and Mary C. Ward, Assistant County Counsel, for Petitioner and Respondent and Defendants and Appellants.",
+      "Maxine R. Benmour and M. Carmen Ramirez for Plaintiff and Respondent.",
+      "Andrew M. Wolf as Amicus Curiae on behalf of Minor."
+    ],
+    "corrections": "",
+    "head_matter": "[Civ. No. 68879.\n[No. B003231.\nSecond Dist., Div. Six.\nNov. 2, 1984.]\nSecond Dist., Div. Six. Nov. 2, 1984.]\nIn re CHERYL E., a Minor. COUNTY OF VENTURA PUBLIC SOCIAL SERVICES AGENCY, Petitioner and Respondent, v. EDWIN E., Objector and Appellant. EVELINA E., Plaintiff and Respondent, v. COUNTY OF VENTURA PUBLIC SOCIAL SERVICES AGENCY et al., Defendants and Appellants.\nCounsel\nMary K. Jones, under appointment by the Court of Appeal, for Objector and Appellant.\nDorothy L. Schechter, County Counsel, and Mary C. Ward, Assistant County Counsel, for Petitioner and Respondent and Defendants and Appellants.\nMaxine R. Benmour and M. Carmen Ramirez for Plaintiff and Respondent.\nAndrew M. Wolf as Amicus Curiae on behalf of Minor."
+  },
+  "file_name": "0587-01",
+  "first_page_order": 503,
+  "last_page_order": 524
+}

@@ -1,0 +1,59 @@
+{
+  "id": 4661670,
+  "name": "GERTRUDE STULL, Appellant, v. CHARLES E. BENEDICT et al., Defendants-Respondents; WM. CHAPMAN, Intervener-Respondent",
+  "name_abbreviation": "Stull v. Benedict",
+  "decision_date": "1909-05-19",
+  "docket_number": "Civ. No. 511",
+  "first_page": "619",
+  "last_page": "622",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "10 Cal. App. 619"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Dist. Ct. App.",
+    "id": 9209,
+    "name": "District Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 327,
+    "char_count": 6621,
+    "ocr_confidence": 0.53,
+    "sha256": "13477ac3a01c13140ad1105cdd2793ddc7a4e36ae17459379418f0b414eeaa18",
+    "simhash": "1:996be694d025be64",
+    "word_count": 1119
+  },
+  "last_updated": "2023-07-14T16:34:18.561873+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "GERTRUDE STULL, Appellant, v. CHARLES E. BENEDICT et al., Defendants-Respondents; WM. CHAPMAN, Intervener-Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "TAGGART, J.\nAppeal from judgment foreclosing a mortgage. Plaintiff being the mother and natural guardian of the defendant Schiedt, now Tracey, a minor, without a general guardian, held the sum of $2,400 belonging to said minor, which she, plaintiff, loaned to the defendant Holway, taking his promissory note for that amount and an assignment of the mortgage foreclosed in this action, and the note secured thereby, for the sum of $3,000, as collateral. She thereupon hypothecated both the $3,000 note and mortgage given to secure it and the $2,400 note to the intervener Chapman to secure the payment of $1,500 which she borrowed from him through his agent Lantz on her own account, and made and delivered a written assignment of the mortgage to Chapman.\nThe interest on the $3,000 note being in default, Chapman brought an action in the superior court of Los Angeles county to foreclose the mortgage in accordance with the terms thereof. Plaintiff here (Gertrude Stull) intervened in that action and judgment was entered therein directing Chapman to deliver up and surrender to the said Gertrude Stull all the papers held by him as security for the payment of said $1,500 note upon payment or tender of payment to him of said sum of $1,500; the judgment expressly reciting that it was made without prejudice to the right of said Stull to bring another action to foreclose said mortgage.\nChapman appealed from that judgment to the supreme court and, the cause being transferred to this court for hearing and determination, the judgment was modified so that it was provided therein that if the intervener Stull should fail to pay to Chapman, within ten days after notice of entry of judgment, the said sum of $1,500, her complaint in intervention should be dismissed and plaintiff have leave to proceed with the action to foreclose the mortgage against the original parties. The judgment as so modified was affirmed. No notice of entry of judgment was ever given by Chapman, and the plaintiff Stull (intervener in the other action) brings this action to foreclose the mortgage, and Chapman intervenes.\nThe court in this action found that since the former action was tried the Holway note of $2,400 and the $3,000 note held as collateral security have been assigned to said defendant Tracey, who is now the owner and holder thereof, and that she is entitled to foreclose the said mortgage, and that upon the sale of the mortgaged premises the intervener Chapman is entitled to receive the sum of $1,500, with interest thereon from the date of the judgment of this court on the former appeal, out of the proceeds of such sale, the residue thereof to be paid to the defendant Tracey.\nThe purpose of the appeal taken by the plaintiff in propria persona, as stated, in the page and a half brief filed by her (which is the only brief filed in the case), is, that \u201cthe judgment may be modified to follow plaintiff\u2019s complaint and for the usual findings in foreclosure cases.\u201d The points made are: \u201cFirst. Intervener had no further cause against plaintiff and appellant\u201d than the one on the $1,500 note. \u201cSecond. The pleadings of defendant Tracey show her only right against plaintiff and appellant was one for accounting under a trust which in this action the court could not consider.\u201d\nThe answer to the first point is that the judgment of intervener against the appellant is limited to the $1,500. To the second, that a guardian de son tort is not entitled as a matter of right to have an accounting if the interests of the beneficiary are, in the judgment of a court of equity, better sub-served by specific relief in respect to the particular fund or property over which authority has been assumed by the person acting as the guardian without appointment by the court.\nWe find nothing in the record to warrant any modification of the judgment at the instance of plaintiff, the appellant. Judgment affirmed.\nAllen, P. J., and Shaw, J., concurred.",
+        "type": "majority",
+        "author": "TAGGART, J."
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "[Civ. No. 511.\nSecond Appellate District.\n\u2014May 19, 1909.]\nGERTRUDE STULL, Appellant, v. CHARLES E. BENEDICT et al., Defendants-Respondents; WM. CHAPMAN, Intervener-Respondent.\nForeclosure op Mortgage by Mother op Minor Daughter\u2014Security for Loan op Minor\u2019s Money\u2014Pledge to Intervener for Private Debt\u2014Proper Findings and Judgment.\u2014In this action by a mother to foreclose a mortgage for $3,000, taken by her to secure a loan made by her of $2,400 of her minor daughter\u2019s money, as natural guardian without appointment as legal guardian, it appearing that the mother subsequently pledged the note for the daughter\u2019s money and the mortgage to secure a private loan to her of $1,500 by the intervener, the court properly found and adjudged that since the result of a prior suit by the intervener to foreclose the mortgage, in which his right was limited, the daughter had acquired both the note of $2,400 of her money and the $3,000 note and mortgage to secure the same, and that she was entitled to foreclose the mortgage, and that the intervener was entitled to be paid the sum of $1,500, with interest, out of the proceeds of sale, and that the remainder of the proceeds should be paid to the daughter.\nId.\u2014Personal Judgment Against Mother for Debt\u2014Payment and Proceeds of Sale.\u2014The court did not err in rendering a personal judgment against the mother in favor of the intervener for the amount of her private debt, which would be extinguished by false payment of the amount thereof out of the proceeds of sale, there being no other deficiency judgment against her.\nId.\u2014Mother not Entitled to an Accounting Against Daughter\u2014 Guardian De Son Tort\u2014Specific Equitable Belief.\u2014The mother being a guardian de son tort, without any appointment as legal guardian, is not entitled to insist upon an accounting of the trust with her daughter, since the court properly rendered in favor of the daughter all of the specific equitable relief to which she was entitled in respect to the fund or property over which the mother assumed authority without the order of the court.\nAPPEAL from a judgment of the Superior Court of Los Angeles County. D. K. Trash, Judge.\nThe facts are stated in the opinion of the court.\nGertrude Stull, Appellant, in pro. per.\nNo brief for Respondents.\nThe names of the following attorneys appear upon the transcript:\nTanner, Taft & Odell, for Appellant.\nR. A. Odell, for Daughter, Respondent.\nCharles Lantz, for Intervener, Respondent.\nEarle & Creede, for S. S. Lawson, Respondent.\nO. P. Widaman, for D. S. Van Vranken, Respondent.\nJ. L. Fleming, for Holway & Furrey, Respondents.\nCharles E. Benedict, and Martha S. Benedict, Mortgagors, Respondents, in pro. per."
+  },
+  "file_name": "0619-01",
+  "first_page_order": 653,
+  "last_page_order": 656
+}

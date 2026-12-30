@@ -1,0 +1,838 @@
+{
+  "id": 2302321,
+  "name": "In re B. G. et al., Persons Coming Under the Juvenile Court Law. VLASTA Z., Plaintiff and Appellant, v. SAN BERNARDINO COUNTY WELFARE DEPARTMENT et al., Defendants and Respondents",
+  "name_abbreviation": "Vlasta Z. v. San Bernardino County Welfare Department",
+  "decision_date": "1974-06-20",
+  "docket_number": "L.A. No. 30181",
+  "first_page": "679",
+  "last_page": "702",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "11 Cal. 3d 679"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "512 P.2d 304",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "109 Cal.Rptr. 80",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "9 Cal.3d 824",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2297513
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/9/0824-01"
+      ]
+    },
+    {
+      "cite": "106 Cal.Rptr. 655",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "321 U.S. 158",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        302055
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "166"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/321/0158-01"
+      ]
+    },
+    {
+      "cite": "39 A.L.R. 468",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "268 U.S. 510",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        13076
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/268/0510-01"
+      ]
+    },
+    {
+      "cite": "33 Cal.L.Rev. 306",
+      "category": "journals:journal",
+      "reporter": "Cal. L. Rev.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "34 N.Y.U.L.Rev. 423",
+      "category": "journals:journal",
+      "reporter": "N.Y.U. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "427-437"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "16 Stan.L.Rev. 900",
+      "category": "journals:journal",
+      "reporter": "Stan. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "919-927"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "51 Cal.Rptr. 683",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1953,
+      "opinion_index": 0
+    },
+    {
+      "cite": "242 Cal.App.2d 580",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2168532
+      ],
+      "year": 1953,
+      "pin_cites": [
+        {
+          "page": "582-583"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/242/0580-01"
+      ]
+    },
+    {
+      "cite": "152 P.2d 999",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1966,
+      "opinion_index": 0
+    },
+    {
+      "cite": "25 Cal.2d 141",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2231218
+      ],
+      "year": 1966,
+      "pin_cites": [
+        {
+          "page": "144"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/25/0141-01"
+      ]
+    },
+    {
+      "cite": "260 P.2d 44",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1944,
+      "opinion_index": 0
+    },
+    {
+      "cite": "41 Cal.2d 447",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        12129640
+      ],
+      "year": 1944,
+      "pin_cites": [
+        {
+          "page": "452"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/41/0447-01"
+      ]
+    },
+    {
+      "cite": "73 Yale L.J. 151",
+      "category": "journals:journal",
+      "reporter": "Yale L.J.",
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "158"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "39 N.Y.U.L.Rev. 423",
+      "category": "journals:journal",
+      "reporter": "N.Y.U. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "436"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "204 N.W. 21",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "case_ids": [
+        5352330
+      ],
+      "year": 1964,
+      "pin_cites": [
+        {
+          "page": "22"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/sd/48/0258-01"
+      ]
+    },
+    {
+      "cite": "163 Minn. 312",
+      "category": "reporters:state",
+      "reporter": "Minn.",
+      "case_ids": [
+        150033
+      ],
+      "year": 1964,
+      "pin_cites": [
+        {
+          "page": "314"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/minn/163/0312-01"
+      ]
+    },
+    {
+      "cite": "341 F.Supp. 1233",
+      "category": "reporters:federal",
+      "reporter": "F. Supp.",
+      "case_ids": [
+        3606802
+      ],
+      "year": 1925,
+      "pin_cites": [
+        {
+          "page": "1235"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f-supp/341/1233-01"
+      ]
+    },
+    {
+      "cite": "87 Cal.Rptr. 678",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.App.3d 783",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4396851
+      ],
+      "pin_cites": [
+        {
+          "page": "786-787"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/8/0783-01"
+      ]
+    },
+    {
+      "cite": "23 Cal.App.2d 1045",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "pin_cites": [
+        {
+          "page": "1048"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "30 Cal.App.3d 952",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6036669
+      ],
+      "weight": 5,
+      "pin_cites": [
+        {
+          "page": "958"
+        },
+        {
+          "page": "959"
+        },
+        {
+          "page": "958"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/30/0952-01"
+      ]
+    },
+    {
+      "cite": "385 U.S. 949",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11401368,
+        11401345,
+        11401333,
+        11401273
+      ],
+      "year": 1966,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/385/0949-04",
+        "/us/385/0949-03",
+        "/us/385/0949-02",
+        "/us/385/0949-01"
+      ]
+    },
+    {
+      "cite": "258 Iowa 1390",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        4435624
+      ],
+      "weight": 2,
+      "year": 1966,
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/258/1390-01"
+      ]
+    },
+    {
+      "cite": "56 Cal.L.Rev. 1205",
+      "category": "journals:journal",
+      "reporter": "Cal. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "1238-1239"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "23 Stan.L.Rev. 703",
+      "category": "journals:journal",
+      "reporter": "Stan. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "704-705"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "63 Cal.Rptr. 252",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1971,
+      "opinion_index": 0
+    },
+    {
+      "cite": "255 Cal.App.2d 260",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2218947
+      ],
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "265"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/255/0256-01"
+      ]
+    },
+    {
+      "cite": "37 A.L.R.2d 867",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 2d",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "265 P.2d 888",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Cal.2d 91",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        1241397
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "92-93"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/42/0091-01"
+      ]
+    },
+    {
+      "cite": "62 P. 613",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1954,
+      "opinion_index": 0
+    },
+    {
+      "cite": "130 Cal. 380",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1975754
+      ],
+      "year": 1954,
+      "pin_cites": [
+        {
+          "page": "382"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/130/0380-01"
+      ]
+    },
+    {
+      "cite": "78 Cal.Rptr. 880",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "274 Cal.App.2d 199",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2232828
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "202"
+        },
+        {
+          "page": "202"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/274/0199-01"
+      ]
+    },
+    {
+      "cite": "23 P.2d 1020",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "218 Cal. 490",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2216966
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/218/0490-01"
+      ]
+    },
+    {
+      "cite": "73 Cal.Rptr. 76",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "267 Cal.App.2d 397",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2185658
+      ],
+      "pin_cites": [
+        {
+          "page": "402"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/267/0397-01"
+      ]
+    },
+    {
+      "cite": "94 Cal.Rptr. 186",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1968,
+      "opinion_index": 0
+    },
+    {
+      "cite": "16 Cal.App.3d 310",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4432472
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "314"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/16/0310-01"
+      ]
+    },
+    {
+      "cite": "100 Cal.Rptr. 706",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "23 Cal.App.3d 1045",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6038768
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/23/1045-01"
+      ]
+    },
+    {
+      "cite": "221 P.2d 942",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "35 Cal.2d 863",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4400776
+      ],
+      "pin_cites": [
+        {
+          "page": "867"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/35/0863-01"
+      ]
+    },
+    {
+      "cite": "512 P.2d 833",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "109 Cal.Rptr. 201",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "9 Cal.3d 808",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2297477
+      ],
+      "pin_cites": [
+        {
+          "page": "811"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/9/0808-01"
+      ]
+    },
+    {
+      "cite": "94 L.Ed. 865",
+      "category": "reporters:federal",
+      "reporter": "L. Ed.",
+      "pin_cites": [
+        {
+          "page": "873-874"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "339 U.S. 306",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        362818
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "315"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/339/0306-01"
+      ]
+    },
+    {
+      "cite": "59 P.2d 838",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "15 Cal.App.2d 487",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2277306
+      ],
+      "pin_cites": [
+        {
+          "page": "491"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/15/0487-01"
+      ]
+    },
+    {
+      "cite": "233 P.2d 91",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1936,
+      "opinion_index": 0
+    },
+    {
+      "cite": "104 Cal.App.2d 835",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2263888
+      ],
+      "year": 1936,
+      "pin_cites": [
+        {
+          "page": "842"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/104/0835-01"
+      ]
+    },
+    {
+      "cite": "97 Cal.Rptr. 158",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "19 Cal.App.3d 895",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4404065
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "901"
+        },
+        {
+          "page": "901"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/19/0895-01"
+      ]
+    },
+    {
+      "cite": "405 U.S. 645",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11723248
+      ],
+      "weight": 6,
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "651"
+        },
+        {
+          "page": "558-559"
+        },
+        {
+          "page": "651"
+        },
+        {
+          "page": "558-559"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/405/0645-01"
+      ]
+    },
+    {
+      "cite": "464 P.2d 127",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "83 Cal.Rptr. 671",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "1 Cal.3d 855",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1183301
+      ],
+      "pin_cites": [
+        {
+          "page": "859"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/1/0855-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1961,
+    "char_count": 60496,
+    "ocr_confidence": 0.914,
+    "pagerank": {
+      "raw": 3.580857434709157e-06,
+      "percentile": 0.9980641728533208
+    },
+    "sha256": "e82bb5bfa158b1790ba00f92f1df08d2eb109ad85a550e3ccaa006de852344f0",
+    "simhash": "1:dac7652ddea097c3",
+    "word_count": 10053
+  },
+  "last_updated": "2024-02-27T20:41:41.989591+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "In re B. G. et al., Persons Coming Under the Juvenile Court Law. VLASTA Z., Plaintiff and Appellant, v. SAN BERNARDINO COUNTY WELFARE DEPARTMENT et al., Defendants and Respondents."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nTOBRINER, J.\nBedrich G. fled Czechoslovakia in 1968 with his two children and entered the United States as a political refugee. After Bed-rich died in 1969, the juvenile court took jurisdiction over the children and placed custody with foster parents in California. Their mother, a resident of Czechoslovakia, now seeks to recover custody of her children. The juvenile court, however, ruled that the best interests of the children would be promoted by continuing their placement with the foster parents; the mother appeals from that order.\nThe present case is the first juvenile court custody dispute to come before us since passage of the Family Law Act in 1969 and the only reported case, to our knowledge, in which a superior court has awarded custody to a nonparent against the claim of a parent expressly found fit to care for the children. These circumstances compel us to inquire into the relationship of the Family Law Act to custody proceedings under the Juvenile Court Law. We have concluded that Civil Code section 4600 governs custody awards in juvenile court proceedings, and that under this section it is no longer essential that a court, to award custody to a nonparent, find the parent unfit to care for the child. Such an award, however, must be supported by an express finding that parental custody would be detrimental to the child and that finding must be supported by evidence showing that parental custody would actually harm the child.\nWe summarize briefly our resolution of the issues raised by this appeal. First, we observe that although the juvenile court failed to notify the mother of her right to appear at the 1969 jurisdictional hearing, the mother has waived that omission and consented to the jurisdiction of the court. We also confirm the ruling of the superior court granting the foster parents\u2019 standing to appear as parties in this proceeding. We cannot, however, affirm the order of the juvenile court awarding custody to the foster parents, since that order does not conform to the requirements of section 4600. The court rendered no finding that an award of custody to the mother would be detrimental to the children; its opinion, moreover, strongly suggests that the juvenile court decided the question of custody solely on the basis of the \u201cbest interests\u201d of the children, without applying the principle that an award of custody to the parent is the preferred disposition, and that a contrary result requires a showing that such custody would be actually harmful to the child. We therefore reverse the order of the juvenile court and remand the cause to that court for further proceedings.\n1. The facts.\nV. G. and B. G. (hereinafter referred to as the children) were born in Czechoslovakia in 1963 and 1964, respectively, the children of the marriage of Bedrich and Vlasta G. In August 1968, shortly after Soviet troops occupied Czechoslovakia, Bedrich, their father, fled the country with his two children. Vlasta, their mother, did not consent to the children\u2019s departure nor did she know about it until she arrived home from work. The father took the children to Munich,'West Germany.\nThe father remained in Munich for about six months. During this period he attempted to persuade his wife to join him; she, in turn, sought to convince him to return to Czechoslovakia with the children.\nIn March 1969, the father\u2019s mother and stepfather (hereinafter referred to as grandparents, grandfather or grandmother), residents of Yucaipa, California, sent the father funds to enable him to come to the United States. The father and children flew to California and entered the United States as political refugees. They went to live with the grandparents; the father found employment and arranged for day care for the children with neighbors, Roy and Madeline Smith. Three weeks after his arrival in California the father collapsed; a medical examination revealed terminal cancer. In June 1969, the father, who was then too weak to write, dictated a \u201cwill\u201d to an interpreter in which he stated that the children should remain in the United States. The father died on July 8, 1969.\nThe mother, who was injured in an automobile accident in November 1968, was still recuperating in May 1969, when she first learned that the children\u2019s father was seriously ill. The grandparents sent her an airplane ticket but apparently failed to supply the necessary documents to secure a visa.\nThe probation department, informed that the father had died and that the children were staying with the Smiths, who had applied for a foster home license, scheduled a dependency hearing. The department did not orally contact the grandparents, who could not be reached because of their work schedules, but sent them notice of the dependency hearing by mail. It did not notify the mother or any agency, such as the embassy, that might reasonably be expected to forward notice to the mother.\nOn August 29, 1969, the minors appeared in juvenile court in response to petitions filed by the social worker. The petitions stated that: (1) the father had died in California; (2) the \u201cmother\u2019s exact whereabouts is unknown; she is presumed living in Czechoslovakia\u201d; and (3) the children are Czechoslovakian nationals. The court found the allegations true, adjudged the minors dependent children of the juvenile court, and 'placed them in the custody of the welfare department to be maintained in the home of the Smiths as their foster parents.\nDuring the next two years the children resided with the foster parents. The matter came before the court for annual review in August 1970, but the mother received no notice of this proceeding; the court confirmed the disposition established by the August 1969 order. During this period the mother and grandmother continued to exchange c\u00f3rrespondence, but the mother was never informed that the children were living with foster parents or that they were subject to court supervision. On September 27, 1970, the mother remarried. She continued her efforts to secure help from the Czechoslovakian Red Cross, the Brno Office for the Protection of Children, the Ministry of Foreign Affairs and the Czechoslovakian Embassy in Washington, D.C.\nIn December of 1970, the grandparents visited the welfare department and informed the department that they had received letters from the Czech Embassy indicating that the embassy thought the children were living with the grandparents and had engaged an attorney to institute proceedings to return the children to their mother. In re-examining the file, the social worker discovered an envelope with the mother\u2019s address on it, which apparently had been received some time earlier.\nThe matter again came before the court for annual review in August 1971. The court, now aware of the mother\u2019s desire to regain custody of her children, continued the case for 30 days. After further continuances, the mother appeared by counsel on November 4, 1971, acknowledged the personal and subject matter jurisdiction of the court, and requested the court to exercise that jurisdiction by transferring custody of the children to her. The court ordered that the children would be continued as dependent children of the court, in the custody of the probation officer, but to be maintained in the home of the mother.\nThe Czech Embassy arranged for the children t\u00f3 fly to Czechoslovakia on November 18, and the parties agreed that a welfare worker, the grandparents, and the foster parents would bring the children to the airport. On November 18, however, the children disappeared. The grandparents told the welfare worker \u201cif you want to know where the kids are, watch T.V.\u201d The children and the foster parents appeared on the evening television news; the foster parents announced that they and the minors were going into hiding.\nThe next morning an attorney representing the foster parents filed a petition for writ of prohibition with the Court of Appeal. That court denied the petition on condition that the juvenile court vacate its order of November 4, and reopen the proceedings \u201cfor the purpose of conducting the Dispositional Hearing.\u201d\nWhen that hearing began on February 28, 1972, the foster parents asserted that the juvenile court lacked jurisdiction because of its failure to notify the mother of the August 1969 jurisdictional hearing. The mother\u2019s counsel stipulated to the court\u2019s jurisdiction over the mother as of the 1969 hearing. The court then denied the foster parents\u2019 motion to dismiss. The foster parents petitioned for habeas corpus in the Court of Appeal, again asserting that the juvenile court lacked jurisdiction over the minors, but the Court of Appeal denied the petition.\nOn March 15, 1972, at the end of the dispositional hearing, the juvenile court stated orally its findings and reasoning. The court first noted that everyone involved\u2014the mother, the foster parents, and the grandparents\u2014 were \u201cfine people,\u201d and that the children had received proper and loving care from the grandparents and foster parents. *He then expressly found that the mother was a fit parent for the children. the court, however, expressed its concern that the mother had encountered difficulties in relating to both her present and her former husband, that she displayed little warmth toward the children, and that the children had adapted to living in America and largely forgotten the Czech language.\nThe court concluded that \u201cWe have to weigh and balance the good and the bad in both directions and then choose that which, all in all, will be in the best interests of the children. ... At any rate, it is the considered decision of the Court and one, I might say, that. I arrived only at the tag end of the trial, that the welfare and best interests of the children require that they be continued as dependent children of the Court to be maintained at a home to be selected by the Court; in the meantime to be detained at the home of [the grandparents].\u201d The court rendered no finding whether an award of custody to the mother would be detrimental to the children. After concluding its statement, the court entered a minute order continuing the children in the custody of the probation officer, to be maintained at the grandparents\u2019 home pending a probation study. Shortly thereafter, the court returned the children to the foster parents.\nThe mother appeals from the juvenile court\u2019s minute order continuing the court\u2019s jurisdiction over the children, and denying her legal and physical custody.\n2. The jurisdiction of the court.\nThe 1961 amendments to the Juvenile Court Law (Welf. & Inst. Code, \u00a7\u00a7 500-945) established a bifurcated juvenile court procedure. The court must first hear evidence on whether the minor is a person falling within the description set out in sections 600, 601, and 602, and hence subject to the jurisdiction of the juvenile court. (\u00a7 701.) If the evidence shows the minor is not a person described by those sections, the court must dismiss the petition and discharge the minor. (\u00a7 702.) If, on the other hand, the court determines the minor falls within the court\u2019s jurisdiction, it must enter a finding to that effect, and only then can it receive evidence respecting the proper disposition of the minor. (\u00a7702; see In re Gladys R. (1970) 1 Cal.3d 855, 859 [83 Cal.Rptr. 671, 464 P.2d 127].)\nIn the present case, the mother contends that the juvenile court never established jurisdiction over the minors, and thus erred in holding a dis-positional hearing; furthermore, she argues, the record of that hearing uncontrovertably shows that there now exists no factual basis on which the juvenile court could assume jurisdiction over the children. Welfare and Institutions Code section 600, subdivision (a), permits the court to adjudge a minor to be a dependent child of the court if he \u201cis in need of proper and effective parental care or control and has no parent or guardian, or has no parent or guardian willing to exercise or capable of exercising such care or control, or has no parent or guardian actually exercising such care or control.\u201d (Italics added.) As of August 29, 1969, the children\u2019s father was dead; their mother was in Czechoslovakia recovering from an auto accident; they had no legal guardian. The juvenile court therefore found the children fell under the terms of this section and adjudged them dependents of the court.\nNonetheless, the jurisdictional determination of August 29, 1969, suffers from a fatal defect. Since the interest of a parent in the companionship, care, custody, and management of his children is a compelling one, ranked among the most basic of civil rights (Stanley v. Illinois (1972) 405 U.S. 645, 651 [31 L.Ed.2d 551, 558-559, 92 S.Ct. 1208]; Lois R. v. Superior Court (1971) 19 Cal.App.3d 895, 901 [97 Cal.Rptr. 158]), the state, before depriving a parent of this interest, must afford him adequate notice and an opportunity to be heard. (In re Moilanen (1951) 104 Cal.App.2d 835, 842 [233 P.2d 91]; In re Spiers (1936) 15 Cal.App.2d 487, 491 [59 P.2d 838].) In the present matter, the probation department either knew the address of the mother, or knew that it could obtain that address from the grandparents. Yet it neither made such inquiry of the grandparents, nor exerted any effort to deliver notice to the mother through the Czech Embassy or through international organizations. Instead, presuming that the mother\u2019s whereabouts was unknown, the department eschewed reasonable efforts to find her and dispensed with any form of notice to her.\nWe recognize that the department, faced with the task of notifying a resident of a foreign nation whose address may be uncertain, may be called upon to use unconventional forms of notice which may not always succeed in apprising the party of his opportunity to appear (see Mullane v. Central Hanover Tr. Co. (1950) 339 U.S. 306, 315 [94 L.Ed. 865, 873-874, 70 S.Ct. 652]). But total absence of notice in any form cannot comport with the requirements of due process. (See Mullane v. Central Hanover Tr. Co., supra, 339 U.S. at pp. 314-315 [94 L.Ed. at pp. 873-874]; Guerrero v. Carleson (1973) 9 Cal.3d 808, 811 [109 Cal.Rptr. 201, 512 P.2d 833].)\nWe conclude, however, that the mother has waived her right to challenge the August 29, 1969, order establishing the jurisdiction of the juvenile court. When the mother first appeared before the court through counsel in November of 1971, she did not seek to terminate jurisdiction or challenge the validity of the 1969 order. To the contrary, she filed points and authorities asking the court to transfer custody to her, thereby impliedly recognizing the jurisdiction of the court to issue a dispositive order. When the foster parents subsequently attacked the court\u2019s jurisdiction by a motion to dismiss and by a petition for habeas corpus, the mother stipulated that the juvenile court did have personal jurisdiction over her after July 1969; she expressly waived any defect in notice. The stipulation and waiver cures any jurisdictional defect in the 1969 proceedings. (See In re Etherington (1950) 35 Cal.2d 863, 867 [221 P.2d 942].)\nThe mother further points out that the jurisdiction of the juvenile court rested upon its finding that, in August 1969, no parent was available to exercise care and control over the children, but that at the present instance she has come to the United States and is willing and capable of exercising such care and control. She contends, therefore, that the jurisdiction of the court should terminate. She urges that the decision of the Court of Appeal in In re Neal D. (1972) 23 Cal.App.3d 1045 [100 Cal.Rptr. 706] lends support to her contention.\nIn Neal D. the juvenile court, pursuant to section 600, subdivision (b), established jurisdiction on the ground that the mother\u2019s residence, a condemned dwelling, did not provide a suitable abode for the minors. Six months later the mother petitioned under section 778 to terminate jurisdiction because she had obtained a suitable home. The court, over the mother\u2019s objection, received a report from a social service worker which discussed the physical, mental, emotional, and social problems of the mother\u2014all matters which were not considered at the original hearing\u2014 and on the basis of that report denied the petition to terminate jurisdiction.\nThe Court of Appeal reversed the juvenile court order. Its opinion analogized a hearing to terminate jurisdiction under section 778, the procedural setting of Neal D., to an annual review under section 729, the setting of the present case. It then stated that \u201csection 729 contemplates a further hearing to determine whether the original jurisdictional facts continue to exist. . . . [T]he dispositional order following a hearing under section 729 is to be based upon continuing jurisdictional facts and circumstances which warranted the original order. . . . [Wjhere a minor ... is readjudicated a ward for new and different reasons from those litigated in the original proceeding, a supplemental petition must be filed alleging the grounds upon which the readjudication is to be predicated. . . .\u201d (23 Cal.App.3d at pp. 1049-1050.)\nIn the present case, the original basis of jurisdiction\u2014the absence of a parent able to exercise care and control\u2014patently no longer exists. Reviewing the possible grounds for jurisdiction under section 600, we observe that both the mother and the foster parents are available to care for the children; both parent and foster parents can provide them with a suitable home and the necessities of life; the children are not physically dangerous to the public; they are not suffering from neglect, cruelty, depravity, or physical abuse. The facts suggest no basis for jurisdiction under sections 601 or 602. Thus if a showing of a continuing basis for jurisdiction is essential for a dispositive order under section 729, as Neal D. indicated, we would be compelled to conclude that the juvenile court in the instant proceeding lacked the authority to make a dispositive order.\nWe believe, however, that Neal D., in requiring a continuing basis for jurisdiction, incorrectly interpreted the Juvenile Court Law. Section 607 specifies that the juvenile court \u201cmay retain jurisdiction over any person who is found to be a ward or dependent child of the juvenile court until such ward or dependent child attains the age of 21 years.\u201d Section 778, which authorizes the parent to petition to terminate the court\u2019s jurisdiction, directs the court to hear that petition only \u201cIf it appears that the best interests of the child may be promoted by the proposed . . . termination of jurisdiction.\u201d Section 729, which requires annual review of dependency cases, requires the court to advise all persons present of their right \u201cto show cause, if they have cause, why the jurisdiction of the court over the minor should be terminated\u201d; this section does not state the proof required to terminate jurisdiction, but by parity with section 778, the parent should be required to show that termination would be in the best interest of the child. Thus \u201c[wjhile it was necessary at the original hearing ... to show that the minor had no parent or guardian willing to exercise or capable of exercising such care or control in order to invoke the jurisdiction of the juvenile court, continuing jurisdiction over the minor is not dependent solely on whether a parent is capable of exercising proper and effective parental control over him but on whether the best interest of the child is served by freeing him from further supervision.\u201d (In re Francecisco (1971) 16 Cal.App.3d 310, 314 [94 Cal.Rptr. 186]; see In re Adele L. (1968) 267 Cal.App.2d 397, 402 [73 Cal.Rptr. 76].)\nIn summary, we realize that the court in Neal D. sought, understandably, to emphasize the point that the state does not interfere with the, parent-child relationship unless the specific conditions set out in sections 600-602 obtain, so that when such conditions no longer exist, the state supervision might logically terminate. But the Juvenile Court Law does not incorporate that mandate; it proceeds on the principle that once juvenile court jurisdiction is established, that jurisdiction continues as long as the best interests of the minor so require. As to the instant case, we therefore conclude that the mother,' having waived her right to object to the establishment of jurisdiction in August 1969, is not entitled to require the county to prove such jurisdiction anew at the hearing of February-March 1972. Language to the contrary in In re Neal D., supra, is disapproved.\n3. The standing of the parties.\nWe turn briefly to the problem of the standing of the foster parents in this litigation. The superior court ruled that since the foster parents had applied for letters of guardianship, they could participate as interested parties in the juvenile court proceedings. The Court of Appeal ruled that the foster parents were not parties to the appeal, but permitted their counsel to argue the case as amicus curiae; we followed the same practice. But the unsatisfactory and ad hoc character of these rulings, and the unsettled state of the law respecting the standing in juvenile court of nonparents interested in the welfare of the minor, demonstrates the need for clarification by this court.\nThe fact of biological parenthood may incline an adult to feel a strong concern for the welfare of his child, but it is not an essential condition; a person who assumes the role of parent, raising the child in his own home, may in time acquire an interest in the \u201ccompanionship, care, custody and management\u201d of that child. The interest of the \u201cde. facto parent\u201d is a substantial one, recognized by the decision of this court in Guardianship of Shannon (1933) 218 Cal. 490 [23 P.2d 1020] and by courts of other jurisdictions and deserving of legal protection. (See Goldstein, Freud & Solnit, Beyond the Best Interests of the Child (1973) pp. 17-20.)\nThe status of the de facto parent received statutory sanction with enactment of the Family Law Act in 1969. Previously Civil Code section 138 distinguished only between awards of custody to parents and to nonparents; the Family Law Act, in Civil Code section 4600, added the stipulation that when an award of custody to the parent would be detrimental next in order of preference stands \u201cthe person or persons in whose home the child has been living in a wholesome and stable environment.\u201d\nThe juvenile court in a dispositional hearing must undertake \u201ca judicious appraisal of all available evidence bearing on the child\u2019s best interests\u201d including an evaluation of the relative merits of alternative custody awards. (In re A. J. (1969) 274 Cal.App.2d 199, 202 [78 Cal.Rptr. 880].) The presence of de facto parents will aid the court in that endeavor; the views of such persons who have experienced close day-to-day contact with the child deserve consideration; moreover, an award of custody to such de facto parents is often among the alternate dispositions which the court must evaluate.\nWe conclude that de facto parents, such as the foster parents in this case, should be permitted to appear as parties in juvenile court proceedings. Their standing should not depend upon the filing of a petition for guardianship, although the filing of such petition may aid in attesting to their interest in the custody of the child; nor should their participation be restricted to the limited role of an amicus curiae; they should be permitted to appear as parties to assert and protect their own interest in the companionship, care, custody and management of the child.\n4. The dispositional order.\nCalifornia courts have long adhered to the principle that a court must award physical custody of a minor to a parent, if fit to exercise custody, as against a stranger. This principle, which the cases label the doctrine of parental preference, originally rested upon the theory that the right of a parent in his child was akin to that of a property owner in his chattel. (In re Campbell (1900) 130 Cal. 380, 382 [62 P. 613].) To modern thinking, a far better rationale is that explained by Justice Traynor in his concurring opinion in Guardianship of Smith (1954) 42 Cal.2d 91 [265 P.2d 888, 37 A.L.R.2d 867]; that \u201cthe child\u2019s welfare is part of the responsibility of a fit parent\u201d (42 Cal.2d at p. 95), and, indeed, that a parent fit to exercise custody may have a better understanding of the best interests of his child than does the juvenile court.\nIn applying the parental preference doctrine, the courts have required \u201ca fairly extreme case\u201d before finding a parent unfit to exercise custody. (In re Raya (1967) 255 Cal.App.2d 260, 265 [63 Cal.Rptr. 252]; Lois R. v. Superior Court (1971) 19 Cal.App.3d 895, 901 [97 Cal.Rptr. 158].) Raya observes that \u201cAlthough a home environment may appear deficient when measured by dominant socioeconomic standards, interposition by the powerful arm of the public authorities may lead to worse alternatives. A juvenile court may possess no magic wand to create a replacement for a home which falls short of ideal. California appellate decisions in wardship cases of the \u2018dependent child\u2019 variety demonstrate rather extreme cases of neglect, cruelty, or continuing exposure to immorality.\u201d (255 Cal.App.2d at p. 265; see In re A. J., supra, 274 Cal.App.2d 199, 202.)\nThus, prior to the enactment of the Family Law Act in 1969, the decisions had held that an award denying custody to the parent in favor of a nonparent could stand only if the parent had been proven to be unfit. As we shall show, with the enactment of the Family Law Act, the standard of unfitness was dropped and the Legislature created the new rule that in order to award custody of a child to a nonparent the court was required to render a finding that an award to a parent would be \u201cdetrimental to the child\u201d and that such an award to a nonparent was \u201crequired to serve the best interests of the child.\u201d\nThe juvenile court in the present case rendered no finding that the award would be detrimental to the child; it proceeded, instead, upon the assumption that it could weigh and balance the merits and demerits of alternative placements free of any significant parental right. The instant case, consequently, poses the question whether the Family Law Act repudiates or modifies the doctrine of parental preference and permits a dispositional order based solely on a finding as to the \u201cbest interests\u201d of the child.\nThe Family Law Act, in Civil Code section 4600 provides that \u201cIn any proceeding where there is at issue the custody of a minor child, the court may, during the pendency of the proceeding, or at any time thereafter, make such order for the custody of such child during his minority as may seem necessary or proper. If a child is of sufficient age and capacity to reason so as to form an intelligent preference as to custody, the court shall consider and give due weight to his wishes in making an award of custody or modification thereof. Custody should be awarded in the following order of preference:\n\u201c(a) To either parent according to the best interests of the child.\n\u201c(b) To the person or persons in whose home the child has been living in a wholesome and stable environment.\n\u201c(c) To any other person or persons deemed by the court to be suitable and able to provide adequate and proper care and guidance for the child.\n\u201cBefore the court makes any order awarding custody to a person or persons other than a parent, without the consent of the parents, it must make a finding that an award of custody to a parent would be detrimental to the child, and the award to a nonparent is r\u00e9quired to serve the best interests of the child. . . .\u201d (Italics added.)\nWe believe that Civil Code section 4600 governs the case at bar. Although the present appeal concerns a custody order under the Juvenile Court Law, this procedural setting is fortuitous; the issue of custody could as readily have been raised by an application for letters of guardianship, a writ of habeas corpus, or, had the father lived, an action for dissolution of marriage. In fact, California has at least eight separate proceedings in which custody questions can be litigated. (See Bodenheimer, The Multiplicity of Child Custody Proceedings\u2014Problems of California Law (1971) 23 Stan.L.Rev. 703, 704-705.) There can be no question of the desirability of a uniform rule; the Legislature\u2019s specification that section 4600 applies to \u201cany proceeding where there is at issue the custody of a minor child\u201d demonstrates that section 4600 was enacted to fulfill that objective.\nWe turn, then, to the legislative history of section 4600 to determine the effect of that section upon the judicially established doctrine of parental preference. The present Family Law Act finds its origin in the 1966 Report of the Governor\u2019s Commission on the Family (hereafter Report). The commission recommended the enactment of a statute similar to the present section 4600, but which would have provided that \u201c[T]he Court may award custody to persons other than the father or mother or de facto custodian if it finds, that such award is required to serve the best interests of the child.\u201d (Report, p. 99.)\nExplaining its refusal to require that such custody awards rest upon a finding of parental unfitness, the commission stated that \u201cWe have no intention of undermining the parents\u2019 right to the custody of their children, and we believe that the primacy of those rights must be preserved. We are convinced, however, that no useful purpose can be served by forcing a formalized finding of unfitness. The cases in which the child\u2019s best interest would require a custodial award to a third person may be rare, but are nonetheless serious. To take the most common example, if the custodial parent dies and the Court should specifically find that the child\u2019s welfare would be best served by awarding custody to the stepparent, with whom the child has been living and with whom he has formed a warm and stable relationship, should not the Court be able to so order without having to find a long-absent or minimally-interested parent judicially unfit? We believe that it should.\u201d (Report,, pp. 39-40.)\nCommenting on the commission\u2019s Report, Judge Lindsley of the San Diego Superior Court expressed concern that the proposed statutory language would permit a change in custody \u201cmerely because a subjective conclusion is reached that the child\u2019s interests will be better served somewhere else than with his parents and without any decision that the home of the parent would not be good for him.\u201d (Lindsley, The Family Court (1968) 5 Cal. Western L.Rev. 7, 21; see also Kay, A Family Court: The California Proposal (1968) 56 Cal.L.Rev. 1205, 1238-1239.) Sharing that concern, the Legislature amended the proposed statute to add a requirement that a court, before awarding custody to a nonparent, \u201cmake a finding that an award of custody to a parent would be detrimental to the child.\u201d\nThe report of the Assembly Judiciary Committee states the reasons for this amendment: \u201cLimitation of the power of the court to award custody of children to persons other than a parent is the primary intent of the provisions in the new act relating to child custody. Effort was made to avoid a Painter v. Bannister [258 Iowa 1390, 140 N.W.2d 152, cert. denied, 385 U.S. 949 (1966)] situation in California. In that case, an Iowa court awarded custody to Iowa grandparents of a young boy who had been temporarily living with them with the permission of his father after the accidental death of his mother. The court disapproved of the \u201cBohemian\u201d mode of living and intellectuality of the photographer father, a California resident, despite evidence that the father cared greatly for the child, was regularly employed and relatively successful, had remarried and would provide \u00e1 stable environment. The court reasoned that Iowa farm life would be better for the interests of the child. . . .\n\u201c[Bjefore custody can be awarded to one other than a parent, the court must specifically find that an award of custody to a parent would be detrimental to the child, and that the award to a nonparent is required to serve the best interests of the child. What is \u2018detrimental\u2019 has not been set forth with particularity. It is a nearly impossible task to devise detailed standards which will leave the courts sufficient flexibility to make the proper judgment in all circumstances . . . The important point is that the intent of the Legislature is that the court consider parental custody to be highly preferable. Parental custody must be clearly detrimental to the child before custody can be awarded to. a nonparent.\u201d (4 Assem. J. (1969 Reg. Sess.) pp. 8060-8061.) (Italics added.)\nIn summary, the parental preference doctrine, as it existed before the enactment of the Family Law Act, embodied both a requirement that a custody order in favor of a nonparent rest upon a finding of parental unfitness, and the limitation that such an order would be made only in extreme cases. The enactment of section 4600 changes the former principle, and focuses attention not on the unfitness of the parent but the detriment to the child. (See Guardianship of Marino, supra, 30 Cal.App.3d 952, 958.) The Legislature did not, however, intend to disturb the judicial practice of awarding custody to nonparents in preference to parents only in unusual and extreme cases. (See Attorney\u2019s Guide to Family Law Act Practice (Cont.Ed.Bar (2d ed.) 1972) pp. 283-284.)\nAs enacted, section 4600 expressly recognizes that custody should be awarded to parents in preference to nonparents. As between parents, it permits the court to award custody \u201caccording to the best interests of the child,\u201d but in a dispute between a parent and a nonparent, the section imposes the additional stipulation that an award to the nonparent requires a finding' that \u201can award of custody to a parent would be detrimental to the child.\u201d Pursuant to the language of this section, the legislative history previously discussed, and the policy of the Juvenile Court Law as set out in section 502, we conclude that section 4600 permits the juvenile court to award custody to a nonparent against the claim of a parent only upon a clear showing that such award is essential to avert harm to the child. A finding that such an award will promote the \u201cbest interests\u201d or the \u201cwelfare\u201d of the child will not suffice.\nIn the present case, the trial court reasoned that it could weigh the advantages and disadvantages of an award to the mother and to the foster parents, and that a slight tipping of the scales in favor of an award to the foster parents would justify the denial to the mother of the custody of her children. As we interpret section 4600, this mode of reasoning is erroneous. Furthermore, the court made no finding that an award of custody to the mother would be detrimental to the children, although such finding is essential to sustain an order granting custody to a nonparent in preference to parental claims. (Guardianship of Marino, supra, 30 Cal.App.3d 952, 959.) Since, as the trial court noted, the case is closely balanced, with each alternative custody award presenting both advantages and disadvantages, we find these errors prejudicial.\nBoth the mother and the foster parents have urged us not to remand this case to the superior court but to render a final custody decision ourselves. Unfortunately, we cannot do so. The issue of custody is one committed to the discretion of the trial court. (See \u00a7\u00a7 725, 726.) Only in an exceptional case, in which the record so strongly supported a party\u2019s claim to custody that a denial of that claim by the trial court would constitute an abuse of discretion may an appellate court itself decide who should be granted custody; plainly the present case does not fall under that exception.\nThe order of the San Bernardino Superior Court in the instant proceeding, rendered March 15( 1972, is reversed, and the cause remanded for further proceedings consistent with this opinion.\nWright, C. J., Sullivan, J., Files, J.,* and Kaus, J., concurred.\nCLARK, J.\nThe majority correctly holds that before custody can be awarded to a nonparent, the court must find an award to the parent would be detrimental and an award to a nonparent is necessary to serve the best interests of the child. But the majority incorrectly concludes application of this rule requires reversal of the trial court\u2019s decision.\nInstead of reversing, we should affirm the trial court\u2019s order by entering a formal finding of detriment, as permitted by Code of Civil Procedure section 909. That section provides: . . the reviewing court may make findings of fact contrary to or in addition to those made by the trial court. . . . This section shall be liberally construed to the end among others that, where feasible, causes may be finally disposed of by a single appeal and without further proceedings in the trial court except where in the interests of justice a new trial is required on some or all of the issues.\nThis case is particularly appropriate for utilizing the procedure set forth in section 909. First, both sides join in the unusual request that this court dispose of the matter without remand, suggesting they are satisfied the record .is complete following their 11-day trial.\nMore importantly, the trial judge, though he did not use the magic word detrimental, did expressly find an award to nonparents was required for the best interests of the children and in effect clearly determined detriment would result should the children be returned to the natural mother. After making general statements (fn. 9, ante) to the effect that the mother was not a bad person, the trial judge found other facts weighing upon the welfare of the children and \u201c. . . upon [the mother\u2019s] fitness, as we use that word in California law, as a parent, as distinguished from as a person.\u201d He outlined the facts bearing on fitness and further explained his decision by referring to the psychiatrist\u2019s testimony concluding it would be \u201cdefinitely harmful to the children to return them to Czechoslovakia with their mother.\u201d This recitation of facts, coming after his statement concerning fitness as a parent\u2014as opposed to as a person\u2014clearly reveals he found the requisite detriment supporting his order.\nThus, in having found the children would suffer detriment in their mother\u2019s custody, the trial court substantially complied with the custodial test we announce. Therefore, ordering this case back to the trial court is an empty formalism, eroding both judicial energy and public confidence. Rather, we should now reduce the trial judge\u2019s verbal finding to a formal one and affirm his clear order.\nMcComb, J., concurred.\nRoy and Madeline Smith (referred to herein as foster parents) appearing as amici curiae, have undertaken to defend the juvenile court order on this appeal. The nominal respondents, the San Bernardino County Welfare Department and the minors\u2019 grandparents, have filed no appearance. The juvenile court appointed an attorney to represent the minors but terminated that appointment after the hearing; the children are not separately represented on this appeal.\nIn October 1968, without notice to her husband, Vlasta obtained a Czech divorce decree which awarded her custody of the children. She testified that she undertook these proceedings because she was advised by counsel that a custody decree would facilitate the return of the children to her own country.\nThis \u201cwill\u201d reads as follows: \u201cRequest: I, [father], undersigned\u2014born in 1934\u2014 hereby request that my children [daughter], age 6\u2014and [son], age 5\u2014should remain in the United States of America. I do not want them to be sent back to Czechoslovakia. My first wish that my mother should have the children. If she is not able to have them or care for them, I would like [the foster parents] to care for them.\u201d\nThe grandparents later sent another airplane ticket accompanied by the required documentation, but the mother denies receiving this second ticket.\nThe department file includes a dictated notation of July 7, 1969, suggesting. that the department was aware of the mother\u2019s attempts to secure the return of the children through the auspices of the Red Cross and the Czechoslovakian Embassy; the notation indicates that the department had the mother\u2019s address or, at the very least knew that it could be secured from the grandparents.\nAfter the hearing, the welfare department received a letter from the International Social Service, dated September 8, 1969, acknowledging receipt of the department\u2019s letter which had requested help in locating the mother. The service stressed the difficulty of the task but requested more detailed information about the mother\u2019s whereabouts. This letter was never answered by the department nor were any further contacts made with the grandparents for over a year.\nOn November 23, 1971, the foster parents petitioned for appointment as guardian for the children. The guardianship petition has not been heard because of the pendency of the present proceeding under the Juvenile Court Law.\nThe trial judge interviewed the children, who said they preferred to stay with the foster parents. The court observed, however, that the only reasons given by the children for their preference were \u201cchildish,\u201d and that he gave them no weight in reaching his decision.\n\u201cWe come to the question of whether [the mother] is a fit or an unfit parent. There has been no evidence presented to this court whatsoever that would indicate that [the mother] is a bad person or an evil person, or that she has ever done anything other than provide adequate food, clothing, shelter, attention for her children while she had them and the child she has now. It is obvious to the court that she is an intelligent woman; she is neat, clean and dresses well. According to the testimony, she has a good job. She owns and maintains an adequate home . . . Her personal morals appear to be adequate by modern standards. . . .\u201d\n\u201cI can\u2019t help but conclude from the testimony that [the mother] has not coped well with the problems of marriage and home and motherhood. I don\u2019t know whether this is due to her personal personality or psychological problems, or whether it is due to the culture in which she lives. Maybe, to some extent, it is due to the modern liberation of women movement. She apparently does a good job at her employment, but you can\u2019t help but note that both of her marriages were impelled by unwanted pregnancies, that the second child of the first marriage was unwanted.\n\u201cI can\u2019t help but observe from the testimony, particularly from reading the letters written to her by her first husband, [the father] and saved by her, that there were serious problems between her and [the father] ....\n\u201cThere has been much talk in the evidence about [the mother\u2019s] inability to express her warmth, her love for the children.\n\u201c. . . Apparently that has been a problem from the beginning.\n\u201cThe little evidence we have of her second marriage seems to indicate bad omens for the future.\n\u201cI find it difficult to conceive how a woman marrying a younger man and requiring him to sleep in the living room, while she sleeps in the bedroom with the child, can expect a long and happy married life.\n\u201cThese things, none of them are determinativfe. They are all just things which are apparently so and which I have to consider. . . .\n\u201cI have been extremely empathetic with [the mother], her situation in coming to a strange country, thinking she was just going to come pick up her children and go home apparently very quickly, and finding out that it\u2019s going to be a long, drawn-out court battle. . . .\n\u201cThe evidence makes it quite clear that [the mother] was unable to cope with that situation, and I think just had to hope that upon getting the children back home and learning the language that these things would all work out; but there appeared to be no real effort on her part to start working them out now.\n\u201cI have been impressed by all of the evidence that [the mother], . . . perhaps being a bright woman, being a handsome woman, being a success in her occupation has grown much more accustomed to getting than to giving.\u201d\nThe trial court also relied upon the testimony of Dr. Beukema, a psychiatrist, that the children would suffer emotional damage at being separated from the foster parents and might have difficulty reestablishing a close relationship with their mother.\nThe juvenile court admitted evidence on political conditions in Czechoslovakia to determine whether the children would encounter any disabilities by reason of their father\u2019s defection. The evidence on this point, however, was inconclusive, and the trial judge, in his oral presentation, stated that his decision was not based on political considerations.\nExcept for Civil Code sections 138 and 4600, all code sections herein are from the Welfare and Institutions Code.\nSection 778 provides in part that: \u201cAny parent or other person having an interest in a child who is a ward or dependent child of the juvenile court or the child himself through a properly appointed guardian may, upon grounds of change of circumstances or new evidence, petition the court in the same action in which the child was found to be a ward or dependent child of . the juvenile court for a hearing to change, modify, or set aside any order of court previously made or to terminate the jurisdiction of the court. . . . [H] If it appears that the best interests of the child may be promoted by the proposed change of order or termination \u2022 of jurisdiction, the court shall order that a hearing be held and shall give prior notice, . . .\u201d\nSection 729 states that: \u201cEvery hearing in which an order is made adjudging a minor a dependent child of the juvenile court pursuant to Section 600 and every subsequent hearing in which such an order is made, . . . shall be continued to a specific future date not more than one year after the date of such order. . . . The court shall advise all persons present of the date of the future hearing and of their right to be present, to be represented by counsel and to show cause, if they have cause, why the jurisdiction of the court over the minor should be terminated. . . .\u201d\nWe agree with the proposition of Neal D. that when the county opposes a petition to terminate jurisdiction on some basis other than the basis which justified the original assumption of jurisdiction, it should notify the parent of these additional allegations so that the parent can prepare to meet them. (See In re Neal D., supra, 23 Cal.App.2d 1045, 1048.) Our disagreement with Neal D. is limited to that court\u2019s holding that continuing jurisdiction can be justified only upon facts which would support an initial assumption of jurisdiction under sections 600-602.\nSee In re Robinson (1970) 8 Cal.App.3d 783, 786-787 [87 Cal.Rptr. 678]. In the instant proceeding, the mother appeared at an annual review under section 729 and requested that the court award her custody of the children. She did not petition to terminate jurisdiction under section 778. It has been suggested that the juvenile court, in its annual review of custody matters, has no jurisdiction to restore a child to parental custody absent a petition by the parent under section 778. We cannot agree; the annual review would serve little purpose if the court, on discovering that its former custody order no longer served the interest of the child, had no authority to modify that order. We therefore confirm the ruling that the juvenile court in the instant case had jurisdiction to grant custody to the mother.\nStanley v. Illinois (1972) 405 U.S. 645, 651 [31 L.Ed.2d 551, 558-559, 92 S.Ct. 1208].\nWe use the term \u201cde facto parent\u201d to refer to that person who, on a day-to-day basis, assumes the role of parent, seeking to fulfill both the child\u2019s physical needs and his psychological need for affection and care. (See Goldstein, Freud, & Solnit, Beyond the Best Interests of the Child (1973) p. 98.) We anticipate that juvenile courts will experience little difficulty in determining whether a person is a de'facto parent for purposes of standing to appear in a juvenile court custody proceeding. The simple fact that a person cares enough to seek and undertake to participate goes far to suggest that the court would profit by hearing his views as to the child\u2019s best interests; if the participant lacks a close relationship with the child, that fact will undoubtedly emerge during the proceedings.\nIn Guardianship of Shannon, we affirmed an order awarding custody of two children to their stepmother, over the claim of the natural mother, on the ground in part that the children \u201clooked upon [the stepmother] as their mother and looked upon [the natural mother] as a person not very near to them because during the five years of their development they had been reared in the home with [the stepmother] as their mother. . . .\u201d (218 Cal. at p. 493.)\nSee James v. McLinden (D.Conn. 1969) 341 F.Supp. 1233, 1235; State ex rel. Williams v. Juvenile Court (1925) 163 Minn. 312, 314 [204 N.W. 21, 22]; Foster & Freed, Child Custody (1964) 39 N.Y.U.L.Rev. 423, 436; Comment (1963) 73 Yale L.J. 151, 158.\nWe do not hold that a de facto parent is a \u201cparent\u201d or \u201cguardian\u201d as those terms are used in the Juvenile Court Law, nor do we express a position whether constitutional principles of due process or equal protection may require that a de facto parent, in some instances, receive rights of notice, hearing, or counsel afforded natural parents or guardians under that law.\nSee, e.g., Guardianship of Smith (1954) 42 Cal.2d 91, 92-93 [265 P.2d 888, 37 A.L.R.2d 867]; Stewart v. Stewart (1953) 41 Cal.2d 447, 452 [260 P.2d 44]; Roche v. Roche (1944) 25 Cal.2d 141, 144 [152 P.2d 999]; Moffitt v. Moffitt (1966) 242 Cal.App.2d 580, 582-583 [51 Cal.Rptr. 683]; 2 Armstrong, California Family Law (1953) pp. 993-1006; tenBroek, Californias Dual System of Family Law: Its Origin, Development and Present Status (1964) 16 Stan.L.Rev. 900, 919-927.\nCourts of other states vary in the degree to which they permit a preference for parental custody to overcome a finding based on the best interests of the child. For a review of the various standards employed in awarding custody by different jurisdictions, see Foster & Freed, Child Custody (1964) 34 N.Y.U.L.Rev. 423, 427-437; Comment (1945) 33 Cal.L.Rev. 306; Comment (1963) 73 Yale L.J. 151.\n\u201cIf a parent is fit he will be vitally concerned with the best interests of his child. By leaving to him the responsibility as to how those interests will be best served the court simply recognizes that \u2018It is cardinal with us that the custody, care and nurture of the child reside first in the parents, whose primary function and freedom include preparation for obligations the state can neither supply nor hinder. Pierce v. Society of Sisters, supra [268 U.S. 510, 45 S.Ct. 571, 69 L.Ed. 1070, 39 A.L.R. 468]. And it is in recognition of this that these decisions have respected the private realm of family life which the state cannot enter.\u2019 (Prince v. Massachusetts, 321 U.S. 158, 166 [64 S.Ct. 438, 88 L.Ed. 645].)\u201d (Guardianship of Smith, supra, 42 Cal.2d at p. 97 (concurring opinion of Traynor, J.).)\nAn amicus brief filed by the Childhood and Government Project argues that section 4600 governs dissolution and guardianship proceedings, but not cases arising under the Juvenile Court Law. The brief expresses the fear that a juvenile court judge, employing the \u201cbest interests\u201d standard of section 4600, will take children from their parents because the judge personally disagrees with the parents\u2019 moral or cultural values, or because the parents\u2019 limited means make it impossible for them to maintain a home which complies with his standards of order or cleanliness. (See generally, Mnookin, Foster Care\u2014In Whose Best Interest (1973) 43 Harv.Ed.Rev. 599. ) We believe these fears unwarranted. The \u201cbest interests\u201d test does not confer jurisdiction upon the juvenile court; that court, before making any dispositional order, must first find the minor a dependent child under the specific provisions of sections 600, 601, and 602. Secondly, as we interpret section 4600, the court cannot take custody from a parent to place the child with a nonparent without a showing and finding that parental custody would be detrimental to the child.\nIn Guardianship of Marino (1973) 30 Cal.App.3d 952, 958 [106 Cal.Rptr. 655], the Court of Appeal held that section 4600 governs custody awards in guardianship proceedings. The court stated that \u201cThere is no restriction in the language used by the Legislature to a situation involving the dissolution of a marriage. . . . We find no legally significant reason for using a different approach in the awarding of custody in a dissolution matter from the awarding of custody of a minor child in a nondissolution situation.\u201d (30 Cal.App.3d at p. 958.)\nIn most juvenile court dispositional hearings custody awards are governed by Welfare and Institutions Code section 726, which states that: \u201c. . . no ward or dependent child shall be taken from the physical custody of a parent or guardian unless upon the hearing the court finds one of the following facts:\n\u201c(a) That the parent or guardian is incapable of providing or has failed or neglected to provide proper maintenance, training, and education for the minor.\n\u201c(b) That the minor has been tried on probation in such custody and has failed to reform.\n\u201c(c) That the welfare of the minor requires that his custody be taken from his parent or guardian.\u201d\nThe language of section 726 should.be interpreted in pari materia with the requirement of section 4600 that in any proceeding, in which custody is at issue, an award to a nonparent against a parent claim requires a finding of detriment. Under this interpretation, subdivisions (a) and (b) of section 726 present specific instances of detriment justifying an award of custody to a nonparent; the term \u201cwelfare of the minor\u201d in subdivision (c) encompasses a requirement that an award of custody to the nonparent rests upon a finding that parental custody would be detrimental.\nIn the instant proceeding, the court did not take the children from the physical custody of the mother; it simply refused to restore physical custody to her. Thus section 726 is technically inapplicable to the case at bar, and Civil Code section 4600 is not only the controlling statute, but also the only statute governing the court\u2019s dis-positional award.\nSection 502 reads as follows: \u201cThe purpose of this chapter is to secure for each minor under the jurisdiction of the juvenile court such care and guidance, preferably in his own home, as will serve the spiritual, emotional, mental, and physical welfare of the minor and the best interests of the State; to preserve and strengthen the minor\u2019s family ties whenever possible, removing him from the custody of his parents only when his welfare or safety and protection of the public cannot be adequately safeguarded without removal; and, when the minor is removed from his own family, to secure for him custody, care, and discipline as nearly as possible equivalent to that which should have been given by his parents. This chapter shall be liberally construed to carry out these purposes.\u201d\nCompare Ferreira v. Ferreira (1973) 9 Cal.3d 824 [109 Cal.Rptr. 80, 512 P.2d 304], in which we stated that in interstate custody disputes a court should order a child returned to the parent entitled to custody unless that act would jeopardize or seriously endanger the child\u2019s health or safety. (9 Cal.3d at p. 836.) We added that \u201cThe requirement of allegation and proof that the child\u2019s health or safety will be \u2018jeopardized\u2019 includes a showing of substantial emotional harm or other forms of injury in addition to physical mistreatment; it does, however, suggest that such showing encompass competent proof of some substantial harm to the child. A mere allegation that an award of custody to the [parent not presently entitled to custody] would further the \u2018best interest\u2019 or \u2018welfare\u2019 of the child, an allegation tendered in all these cases, is not sufficient grounds for denying enforcement to the foreign decree.\u201d (9 Cal.3d at p. 837.)\nAssigned by the Chairman of the Judicial Council.\nIn Guardianship of Marino (1973) 30 Cal.App.3d 952 [106 Cal.Rptr. 655], decided after, trial of the instant case, the Court of Appeal likewise concluded that a finding of detriment is necessary before custody may be taken from a parent. However, while embracing that holding, the majority here fails to mention that the Court of Appeal in Marino (at p. 959) itself made the requisite finding of detriment pursuant to section 909. The Court of Appeal having correctly so found in Marino, there is even greater cause to similarly and promptly conclude this case.\nThe majority omits this statement, which shows there is no inconsistency between the complimentary and critical language. This omission leads the majority to erroneously call this case the only reported one \u201cin which a superior court has awarded custody to a nonparent against the claim of a parent expressly found fit to care for the children.\u201d (Ante, at p. 682.)\nThe mother had not coped well with the problems of marriage, home and motherhood; both marriages were impelled by unwanted pregnancies and even the second child of the first marriage (B.G.) was unwanted; her first husband (the children\u2019s father) revealed serious problems between the mother and father when he wrote to her from Germany; one further problem the letters revealed was that the mother had had trouble expressing her love for the children; the omens for the future of her present marriage were bad, the court finding \u201cit difficult to conceive how a woman marrying a younger man and requiring him to sleep in the living room, while she sleeps in the bedroom with the children, can expect a long and happy married life\u201d; the mother had not shown affection for the children after arriving in this country for the hearing: \u201cit would not have been much different if a government attache had come over to pick up the children\u201d\u2014since she and they seemed unable \u201cto just plain run to each other and hug and kiss and say sweet things. You don\u2019t even have to speak the same language to express those thoughts\u201d; after their reunion the mother and the children seemed to have grown apart, and at that stage much work would be required for them to accept her as a \u201cpresent mother to whom they were responsible\u201d; but \u201c[t]he evidence [made] it quite clear that [the mother] was unable to cope with that situation, and I think just had to hope that upon getting the children back home and learning the language that these things would all work out; but there appeared to be no real effort on her part to start working them out now\u201d; and the mother, \u201cperhaps being a bright woman, being a handsome woman, being a success in her occupation, has grown much more accustomed to getting than to giving.\u201d\nHe stated: \u201cThe psychiatrist apparently was quite concerned that it would be very bad for the children to tear them up again and send them into a strange environment. [H] The doctor was not unhopeful. The doctor said kids have a way of surviving. They will make it. However, he was very definite in his statements that the children had gone through a great deal in being taken from their home, native surroundings, friends, mother, and then approximately a year later having their father die in a strange country where they had to learn a new language. ... [11] Dr. Beukema\u2019s conclusion was that it would be definitely harmful to the children to return them to Czechoslovakia with their mother, that they would probably recover, undoubtedly recover, but to what extent this would leave scars with which they would not be able to cope in later years, he could not predict and he feared for it.\u201d",
+        "type": "majority",
+        "author": "TOBRINER, J. CLARK, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Slaff, Mosk & Rudman, Edward Mosk, Vinnedge, Lance & Glenn and Gary V. Spencer for Plaintiff and Appellant.",
+      "Robert H. Mnookin and F. Raymond Marks as Amici Curiae on behalf of Plaintiff and Appellant.",
+      "No appearance for Defendants and Respondents.",
+      "David Keene Leavitt as Amicus Curiae on behalf of Defendants and Respondents."
+    ],
+    "corrections": "",
+    "head_matter": "[L.A. No. 30181.\nIn Bank.\nJune 20, 1974.]\nIn re B. G. et al., Persons Coming Under the Juvenile Court Law. VLASTA Z., Plaintiff and Appellant, v. SAN BERNARDINO COUNTY WELFARE DEPARTMENT et al., Defendants and Respondents.\nCounsel\nSlaff, Mosk & Rudman, Edward Mosk, Vinnedge, Lance & Glenn and Gary V. Spencer for Plaintiff and Appellant.\nRobert H. Mnookin and F. Raymond Marks as Amici Curiae on behalf of Plaintiff and Appellant.\nNo appearance for Defendants and Respondents.\nDavid Keene Leavitt as Amicus Curiae on behalf of Defendants and Respondents."
+  },
+  "file_name": "0679-01",
+  "first_page_order": 677,
+  "last_page_order": 700
+}
