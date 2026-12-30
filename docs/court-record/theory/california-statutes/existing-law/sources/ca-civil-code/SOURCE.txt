@@ -80,3 +80,8 @@ CIV-1558.xml      LAW_SECTION_TBL_10327.lob 36a3c7f292b78c89e5269564388223d043fb
     Enacted 1872.
 CIV-1559.xml      LAW_SECTION_TBL_45251.lob 1b7a8d3394b020cb263c43c9081ab30f58ca11de88e3794450fe638209e00cec
     Enacted 1872.
+Added for capacity: 1556 (all persons may contract except minors, persons of unsound mind and persons deprived of civil rights), 1557 (a minor's capacity is governed by the Family Code).
+CIV-1556.xml      LAW_SECTION_TBL_45249.lob 147e173662629a27212c86a91cfa0d7caae96a335f43b519ad22babd5cbcec97
+    Enacted 1872.
+CIV-1557.xml      LAW_SECTION_TBL_45250.lob 1cdc06365dd7f71115b6acf411d47fb43a76aad272b5094ed683e0a0edad52bd
+    Repealed and added by Stats. 1992, Ch. 163, Sec. 9.   Effective January 1, 1993.   Operative January 1, 1994, by Sec. 161 of Ch. 163.

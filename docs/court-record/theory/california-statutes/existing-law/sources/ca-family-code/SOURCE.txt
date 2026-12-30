@@ -93,3 +93,18 @@ FAM-2200.xml      LAW_SECTION_TBL_22273.lob 1fe614f277fdde3753f75caee781ead6a2b5
     Amended by Stats. 2014, Ch. 82, Sec. 23.   (SB 1306)   Effective January 1, 2015.
 FAM-2201.xml      LAW_SECTION_TBL_22193.lob 0a4e5cd384fee1bda53ea028520f4584bd6985da052dd207cae687c97b472181
     Amended by Stats. 2014, Ch. 82, Sec. 24.   (SB 1306)   Effective January 1, 2015.
+Added for the three kinds of contract (marriage; between parents; between parent and minor): 6712 and 6713 (limits of disaffirmance), 7571, 7573 and 7580 (voluntary declaration of parentage, and its delay for a minor parent), 3080 and 3083 (parents' agreement to joint custody).
+FAM-6712.xml      LAW_SECTION_TBL_27175.lob d594dc6ffef346ec134171717e816025417362dd50c7afef24278027b98bec94
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-6713.xml      LAW_SECTION_TBL_27178.lob 3c6da0ca03ce79ddfe7955f091ef9c5e7b3757aac32fcc6ca386560d79f8391f
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-7571.xml      LAW_SECTION_TBL_20065.lob 4cdcb5a80953e6b6caaab4c5171651407f39fe53239e00841b2dfaa1bc3189d0
+    Amended by Stats. 2023, Ch. 131, Sec. 59.   (AB 1754)   Effective January 1, 2024.
+FAM-7573.xml      LAW_SECTION_TBL_27193.lob 7a02ea0f2fd78d1c2d8be7d92318c3a7e48393d61d6e889e833b8be875242c2d
+    Repealed and added by Stats. 2018, Ch. 876, Sec. 33.   (AB 2684)   Effective January 1, 2019.   Section operative January 1, 2020, by its own provisions.
+FAM-7580.xml      LAW_SECTION_TBL_27312.lob af4ec732274f1ea20b770e425631f8811b872829e31df49be1420bb4813099c6
+    Amended by Stats. 2019, Ch. 115, Sec. 86.   (AB 1817)   Effective January 1, 2020.
+FAM-3080.xml      LAW_SECTION_TBL_8374.lob 4c889362989b792b66a0de1631f50a9d68fcb270a14ac9870f3f36df4b71c026
+    Amended by Stats. 1993, Ch. 219, Sec. 116.70.   Effective January 1, 1994.
+FAM-3083.xml      LAW_SECTION_TBL_23617.lob 6a65062173d980bfdd4f4bf4c48716b5e19553eacc8f90a3a317a8d5bf107e2a
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
