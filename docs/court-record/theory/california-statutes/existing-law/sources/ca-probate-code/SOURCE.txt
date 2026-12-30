@@ -205,3 +205,8 @@ PROB-15800.xml    LAW_SECTION_TBL_114763.lob d64dac8f8da885a29b8d71efa7c0472bcbf
     Amended by Stats. 2022, Ch. 420, Sec. 42.   (AB 2960)   Effective January 1, 2023.
 PROB-18200.xml    LAW_SECTION_TBL_100839.lob 5447482036b24f83119735e84caf61b4a9bacf5b70f246a1a6708a36e21899bb
     Enacted by Stats. 1990, Ch. 79.
+Added for the ascertainable standard of health, education, support or maintenance in trust law, against the parent's decisions on a child's health, education and welfare (Fam. Code 3003, 3006):
+PROB-16081.xml    LAW_SECTION_TBL_114834.lob bec7183511bcc5250573391a905c8f1a9bb62e332b92c998728e2a4c49e7c106
+    Amended by Stats. 1996, Ch. 410, Sec. 1.   Effective January 1, 1997.
+PROB-16082.xml    LAW_SECTION_TBL_114882.lob ab1367d9efe73a76e3163faad4df7082a637c91bcff0810e05c15d658143e779
+    Enacted by Stats. 1990, Ch. 79.
