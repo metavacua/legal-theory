@@ -1,0 +1,14 @@
+The current text of California codes, copied byte for byte from the California Legislature's archive
+https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (Legislative Counsel of California).
+Downloaded 2026-12-30. The archive downloaded: SHA-256 6e46b75d06033d570226cb1ab5cf4a1e5651ee5fe810bf467c466f070431025b.
+The archive's address does not always serve the same file, so each section file is pinned in lock.tsv
+(SHA-256, the table's LAW_SECTION_TBL id, its history line, and the archive member it was copied from).
+Each CODE/<section>.xml is the section's text in the Legislature's CAML markup. Only sections the table marks
+active (ACTIVE_FLG = Y) are copied. A section with two active versions is filed once per version as
+<section>~<rest of its LAW_SECTION_TBL id>.xml.
+Codes copied: LAB.
+Tables, as in the archive:
+  CODES_TBL.dat  SHA-256 138d6461e795fd2466e763e8146043db2cf78b1102a4232a983e8f3875134a30  zip entry time 2026-12-27 21:20
+  LAW_SECTION_TBL.dat  SHA-256 1e52d18081ae2ed485198d7488fac822f64cf910a2176a5786f9dd735e06751c  zip entry time 2026-12-27 21:21
+  LAW_TOC_TBL.dat  SHA-256 7644fbd5c1450c6414789a31bf915f52bc34a8342e430640373bd76620b495ef  zip entry time 2026-12-27 21:21
+  LAW_TOC_SECTIONS_TBL.dat  SHA-256 b10fa57eea3d33ab3cf86292eec3a0aa09ce8443f2d725f496025ce9d3b26f34  zip entry time 2026-12-27 21:21
