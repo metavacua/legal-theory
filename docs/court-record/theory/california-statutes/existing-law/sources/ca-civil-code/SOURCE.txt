@@ -93,3 +93,6 @@ CIV-654.xml       LAW_SECTION_TBL_9642.lob d3ef5019b6a1f9491ed906f8688bce5c39dc9
 Added for the separation of the parents', marital, family and minors' estates (commingling, embezzlement by a fiduciary, identity theft, money laundering, voidable transfers):
 CIV-3439.04.xml   LAW_SECTION_TBL_43602.lob fad7b2ac7e40f914e93d61e8f37cec85b14532dfb355d33779cd9a977c687e4a
     Amended by Stats. 2015, Ch. 44, Sec. 6.   (SB 161)   Effective January 1, 2016.
+Added for the legal personhood of a child's or family's estate and who may employ a parent (persons defined; trusts and trustees' contracts; limited liability companies; employer defined):
+CIV-14.xml        LAW_SECTION_TBL_9722.lob 02d00fd6901b90789ba5a94a55572be3dab381947c984dbce44b25e3333e8fef
+    Amended by Stats. 2016, Ch. 50, Sec. 3.   (SB 1005)   Effective January 1, 2017.

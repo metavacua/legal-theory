@@ -189,3 +189,12 @@ PROB-2643.xml     LAW_SECTION_TBL_114976.lob 2b7e50f42cde3120be62e0631ebb67972fa
     Amended by Stats. 2013, Ch. 248, Sec. 6.   (AB 1339)   Effective January 1, 2014.
 PROB-2645.xml     LAW_SECTION_TBL_115086.lob 4734a109b2993fc1586e2574653ce49ef179f91c5b4f88882c6d7daef02df429
     Added by Stats. 1993, Ch. 293, Sec. 4.   Effective January 1, 1994.
+Added for the legal personhood of a child's or family's estate and who may employ a parent (persons defined; trusts and trustees' contracts; limited liability companies; employer defined):
+PROB-18000.xml    LAW_SECTION_TBL_101334.lob fb744458df66e1519d05a22b382adf0131b75c9d860c1c769d2db42125cea4dc
+    Enacted by Stats. 1990, Ch. 79.
+PROB-18004.xml    LAW_SECTION_TBL_100741.lob 7f5e6038a0881f5c7d77395c1517761b54fca0028462985f234a51710fa1f0a2
+    Enacted by Stats. 1990, Ch. 79.
+PROB-82.xml       LAW_SECTION_TBL_115224.lob c585447486253f6b5ad15eab72730910005feeb27823758e26971a8b88a02f4f
+    Enacted by Stats. 1990, Ch. 79.
+PROB-56.xml       LAW_SECTION_TBL_56944.lob 22ba4bf6fd574ba26fae4f9830e9b1f0321439b83450972b19f5dda361971e58
+    Amended by Stats. 1994, Ch. 1010, Sec. 202.   Effective January 1, 1995.
