@@ -118,3 +118,20 @@ FAM-3901.xml      LAW_SECTION_TBL_25734.lob 1f404f1fab15bbb53b79184bdcf1d012e7b5
 Added for the established law that parentage is a fiduciary relationship (duties of care and loyalty to the child):
 FAM-3010.xml      LAW_SECTION_TBL_23606.lob da8e3c593717e464c5ab75c43ff67e8ff426b26a63423eae3e9c962a9cc09e03
     Repealed and added by Stats. 1993, Ch. 219, Sec. 115.5.   Effective January 1, 1994.
+Added for the independent administration of a minor's estate by the minor and non-parental fiduciaries (guardianship of the estate and its independent powers, money of minors, compromise of minors' claims, the Uniform Transfers to Minors Act, the Independent Administration of Estates Act's scope, emancipation, guardians ad litem):
+FAM-7000.xml      LAW_SECTION_TBL_20183.lob 34c72af74088d19a8d8560c1942679740755c61be889093b2706d883d8ff5575
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-7001.xml      LAW_SECTION_TBL_27154.lob cb1de473e318b6ae06477d11605f3155cd84592f29c226e2a7c0de8ba60ba9fb
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-7120.xml      LAW_SECTION_TBL_27163.lob 3053e4aa16ac0b15703cc36466124f8ff0be19c40bcea3488caf0e2a2c509ce9
+    Amended by Stats. 2019, Ch. 115, Sec. 79.   (AB 1817)   Effective January 1, 2020.
+FAM-7121.xml      LAW_SECTION_TBL_27189.lob 68c44cb45a2b94a4fd6afd039a046099d4ef431a98e0333057f1706dfe28e482
+    Amended by Stats. 2003, Ch. 365, Sec. 1.   Effective January 1, 2004.
+FAM-7122.xml      LAW_SECTION_TBL_27190.lob 3f1bd04c272a2bdb2658f0d147ae47e7666c641b93b286a809a29b3a217ca52c
+    Amended by Stats. 2002, Ch. 784, Sec. 107.   Effective January 1, 2003.
+FAM-7123.xml      LAW_SECTION_TBL_20189.lob b29e0b2a497d11edaef7b803d7fdf6413568108ac1da4002eeb83a2fb7fadfcb
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-7130.xml      LAW_SECTION_TBL_27191.lob 7d3473d4f6aec0d93e758d98c36a26c3d8791f87558793c1ff0eaaebc12d95fe
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-7140.xml      LAW_SECTION_TBL_27148.lob a4700d003fdea43ed8cf583a331a02bb5f915ad47c94b0a723a8447ac25f63ca
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
