@@ -1,0 +1,638 @@
+{
+  "id": 2066007,
+  "name": "RANDAL G. JONES, Plaintiff and Appellant, v. MARY E. DALY et al., as Executors, etc., Defendants and Respondents",
+  "name_abbreviation": "Jones v. Daly",
+  "decision_date": "1981-08-12",
+  "docket_number": "Civ. No. 60296",
+  "first_page": "500",
+  "last_page": "511",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "122 Cal. App. 3d 500"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "57 A.L.R. 301",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "483 P.2d 34",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "93 Cal.Rptr. 866",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "4 Cal.3d 529",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2319563
+      ],
+      "pin_cites": [
+        {
+          "page": "544"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/4/0529-01"
+      ]
+    },
+    {
+      "cite": "51 A.L.R.3d 991",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "101 Cal.Rptr. 499",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "342 P.2d 476",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1971,
+      "opinion_index": 0
+    },
+    {
+      "cite": "172 Cal.App.2d 285",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4383937
+      ],
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "292-294"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/172/0285-01"
+      ]
+    },
+    {
+      "cite": "107 Cal.Rptr. 214",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1959,
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 Cal.App.3d 48",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        104907
+      ],
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "57"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/31/0048-01"
+      ]
+    },
+    {
+      "cite": "121 Cal.Rptr. 19",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "47 Cal.App.3d 678",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4440884
+      ],
+      "pin_cites": [
+        {
+          "page": "684-685"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/47/0678-01"
+      ]
+    },
+    {
+      "cite": "162 A.L.R. 747",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "161 P.2d 217",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "26 Cal.2d 753",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2168442
+      ],
+      "pin_cites": [
+        {
+          "page": "760"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/26/0753-01"
+      ]
+    },
+    {
+      "cite": "305 P.2d 20",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1945,
+      "opinion_index": 0
+    },
+    {
+      "cite": "47 Cal.2d 540",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2340674
+      ],
+      "year": 1945,
+      "pin_cites": [
+        {
+          "page": "549-550"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/47/0540-01"
+      ]
+    },
+    {
+      "cite": "86 Cal.Rptr. 754",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Cal.App.3d 708",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4386029
+      ],
+      "pin_cites": [
+        {
+          "page": "716"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/7/0708-01"
+      ]
+    },
+    {
+      "cite": "451 P.2d 406",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "75 Cal.Rptr. 766",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "70 Cal.2d 627",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2308224
+      ],
+      "pin_cites": [
+        {
+          "page": "636"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/70/0627-01"
+      ]
+    },
+    {
+      "cite": "297 P.2d 638",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "46 Cal.2d 659",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4370784
+      ],
+      "pin_cites": [
+        {
+          "page": "664"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/46/0659-01"
+      ]
+    },
+    {
+      "cite": "496 P.2d 1248",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1956,
+      "opinion_index": 0
+    },
+    {
+      "cite": "101 Cal.Rptr. 880",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1956,
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Cal.3d 150",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2277365
+      ],
+      "year": 1956,
+      "pin_cites": [
+        {
+          "page": "157"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/7/0150-01"
+      ]
+    },
+    {
+      "cite": "25 Cal.App.3d 1",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6037089
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "14"
+        },
+        {
+          "page": "8"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/25/0001-01"
+      ]
+    },
+    {
+      "cite": "113 Cal.Rptr. 391",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "38 Cal.App.3d 599",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4468747
+      ],
+      "pin_cites": [
+        {
+          "page": "606"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/38/0599-01"
+      ]
+    },
+    {
+      "cite": "110 P.2d 396",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1974,
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 Cal.2d 484",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2205528
+      ],
+      "year": 1974,
+      "pin_cites": [
+        {
+          "page": "489"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/17/0484-01"
+      ]
+    },
+    {
+      "cite": "340 P.2d 608",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1941,
+      "opinion_index": 0
+    },
+    {
+      "cite": "52 Cal.2d 347",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4382988
+      ],
+      "year": 1941,
+      "pin_cites": [
+        {
+          "page": "353"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/52/0347-01"
+      ]
+    },
+    {
+      "cite": "73 P.2d 1248",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1959,
+      "opinion_index": 0
+    },
+    {
+      "cite": "23 Cal.App.2d 690",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4520791
+      ],
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "695"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/23/0690-01"
+      ]
+    },
+    {
+      "cite": "186 P.2d 48",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "82 Cal.App.2d 219",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2354021
+      ],
+      "pin_cites": [
+        {
+          "page": "223"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/82/0219-01"
+      ]
+    },
+    {
+      "cite": "88 Cal.Rptr. 783",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1947,
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 Cal.App.3d 276",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4401269
+      ],
+      "year": 1947,
+      "pin_cites": [
+        {
+          "page": "279"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/10/0276-01"
+      ]
+    },
+    {
+      "cite": "265 P. 946",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1970,
+      "opinion_index": 0
+    },
+    {
+      "cite": "203 Cal. 776",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2172014
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "111"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/203/0776-01"
+      ]
+    },
+    {
+      "cite": "67 Cal.Rptr. 784",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "261 Cal.App.2d 403",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2223389
+      ],
+      "pin_cites": [
+        {
+          "page": "408"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/261/0403-01"
+      ]
+    },
+    {
+      "cite": "172 P.2d 867",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1968,
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 Cal.2d 34",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2211121
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "42"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/29/0034-01"
+      ]
+    },
+    {
+      "cite": "39 Cal.Rptr. 400",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "228 Cal.App.2d 374",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2144409
+      ],
+      "pin_cites": [
+        {
+          "page": "381"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/228/0374-01"
+      ]
+    },
+    {
+      "cite": "557 P.2d 106",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "134 Cal.Rptr. 815",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "18 Cal.3d 660",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2286246
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "672"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/18/0660-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 917,
+    "char_count": 19580,
+    "ocr_confidence": 0.968,
+    "pagerank": {
+      "raw": 2.2711007695569686e-07,
+      "percentile": 0.7837603659518374
+    },
+    "sha256": "058a79e23108a9a881744df89b08d76e8a331928b0b7801f6aa8e6e9d2866014",
+    "simhash": "1:bc6f2e51bf1f5c55",
+    "word_count": 3161
+  },
+  "last_updated": "2024-02-27T17:46:26.671736+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "RANDAL G. JONES, Plaintiff and Appellant, v. MARY E. DALY et al., as Executors, etc., Defendants and Respondents."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nLILLIE, J.\nPlaintiff appeals from judgment dismissing his action for declaratory and other relief entered after the trial court sustained defendants\u2019 demurrer to the complaint without leave to amend.\nDefendants are the executors of the estate of James F. Daly, who died in July 1978. The complaint contains seven causes of action. The first cause of action (for declaratory relief) alleges: Plaintiff, Randal Jones, first met James Daly in December 1975. Between that time and March 1976, they \u201cmet on frequent occasions, dated, engaged in sexual activities and, in general, acted towards one another as two people do who have discovered a love, one for the other.\u201d In March 1976 plaintiff and Daly orally agreed that plaintiff would move into Daly\u2019s condominium with Daly, quit his job, go travelling with Daly and \u201ccohabit with him [Daly] as if [they] were, in fact, married.\u201d They also entered into an oral agreement (referred to hereinafter, in the language of the complaint, as \u201ccohabitors agreement\u201d) whereby each agreed: during the time \u201cthey lived and cohabited together,\u201d they would combine their efforts and earnings and would share equally any and all property accumulated as a result of their efforts, whether individual or combined, except that Daly would give plaintiff a monthly allowance for his personal use, and they \u201cwould hold themselves out to the public at large as cohabiting mates, and [plaintiff] would render his services as a lover, companion, homemaker, traveling companion, housekeeper and cook to Daly\u201d; and \u201cin order that [plaintiff] would be able to devote a substantial portion of his time to Daly\u2019s benefit as his lover, companion, homemaker, traveling companion, housekeeper and cook,\u201d plaintiff would abandon \u201ca material portion\u201d of his potential career as a model, and in return Daly would furnish financial support to plaintiff for the rest of his life. Pursuant to and in reliance on the \u201ccohabitors agreement,\u201d plaintiff and Daly \u201ccohabited and lived together continuously\u201d from March 1976 until Daly\u2019s death, and plaintiff allowed himself to be known to the general public \u201cas the lover and cohabitation mate of Daly.\u201d Plaintiff performed all of the terms and conditions required to be performed by him under the \u201ccohabitors agreement.\u201d During the time that plaintiff and Daly \u201clived and cohabited together\u201d they acquired, as a result of their efforts and earnings, substantial real and personal property (hereinafter, in the language of the complaint, \u201ccohabitors\u2019 equitable property\u201d). Plaintiff does not know the exact nature and extent of such property, but he believes it has a value in excess of $2 million and will amend the complaint to reflect the true value when it is ascertained. Under the \u201ccohabitors agreement,\u201d all of the \u201ccohabitors\u2019 equitable property\u201d was to be shared and divided equally between plaintiff and Daly. All of such property is in the possession of defendant executors and under their control. Plaintiff has demanded that defendants recognize his interest in the \u201ccohabitors\u2019 equitable property,\u201d but defendants refuse to do so. On November 1, 1978, plaintiff filed in the proceeding for probate of Daly\u2019s estate a creditor\u2019s claim, wherein he claimed one-half of the estate; defendants denied the claim. An actual controversy has arisen and now exists between plaintiff and defendants in that plaintiff contends, and defendants deny, that as a result of the \u201ccohabitors agreement\u201d plaintiff is entitled to one-half of all of the \u201ccohabitors\u2019 equitable property\u201d as a tenant in common with the estate of Daly and that defendants are under a duty to pay to plaintiff, on behalf of the estate, a reasonable sum for his support. Plaintiff desires a judicial determination of the validity of the \u201ccohabitors agreement\u201d and the respective rights, duties and obligations of plaintiff and defendants under that agreement.\nThe terms of the \u201ccohabitors agreement\u201d alleged in the first cause of action are incorporated into each of the subsequent causes of action other than the sixth and seventh causes of action. The second and third causes of action seek payment of plaintiffs creditor\u2019s claim rejected by defendants. The fourth cause of action seeks half of the \u201ccohabitors\u2019 equitable property\u201d on the theory of a constructive trust. The fifth cause of action alleges an implied in fact agreement between plaintiff and Daly for the equal division of all assets standing in Daly\u2019s name. The sixth and seventh causes of action are common counts which seek $300,000 as the reasonable value of plaintiffs services to Daly.\nDefendants demurred specially to the first cause of action on the ground of uncertainty, and demurred generally to all causes of action. The trial court sustained the demurrer to each cause of action without leave to amend \u201cper moving points and authorities.\u201d One of the arguments advanced by defendants in support of their demurrer was that under Marvin v. Marvin (1976) 18 Cal.3d 660 [134 Cal.Rptr. 815, 557 P.2d 106], the \u201ccohabitors agreement\u201d is unenforceable because the complaint shows on its face that plaintiffs rendition of sexual services to Daly was an express and inseparable part of the consideration for the agreement.\nIn Marvin v. Marvin, supra, 18 Cal. 3d 660, a woman sued a man with whom she had lived for approximately six years without marriage alleging: that she and defendant entered into an oral agreement that while the parties lived together they would combine their efforts and earnings and would share equally in any and all property accumulated as a result of their efforts, whether individual or combined, that they would hold themselves out to the general public as husband and wife and that plaintiff would give up her career as an entertainer and singer in order to devote her full time to defendant as his companion, homemaker, housekeeper and cook; in return defendant agreed to provide for all of plaintiff\u2019s financial support and needs for the rest of her life. Plaintiff further alleged that after she had lived with defendant for almost six years, he forced her to leave his household and refused to recognize her rights under the contract. Plaintiff prayed for declaratory relief, asking the court to determine her contractual and property rights, and also to impose a constructive trust on half of the property acquired during the course of the relationship. The trial court granted defendant\u2019s motion for judgment on the pleadings. The Supreme Court reversed the judgment, stating: \u201cIn summary, we base our opinion on the principle that adults who voluntarily live together and engage in sexual relations are nonetheless as competent as any other persons to contract respecting their earnings and property rights. Of course, they cannot lawfully contract to pay for the performance of sexual services, for such a contract is, in essence, an agreement for prostitution and unlawful for that reason. But they may agree to pool their earnings and to hold all property acquired during the relationship in accord with the law governing community property; conversely they may agree that each partner\u2019s earnings and the property acquired from those earnings remains the separate property of the earning partner. So long as the agreement does not rest upon illicit meretricious consideration, the parties may order their economic affairs as they choose, and no policy precludes the courts from enforcing such agreements.\u201d (18 Cal.3d at p. 674; italics added; fn. omitted.)\nIn determining whether the \u201ccohabitors agreement\u201d rests upon illicit meretricious consideration, we are guided by the following principles: \u201c[A] contract between nonmarital partners, even if expressly made in contemplation of a common living arrangement, is invalid only if sexual acts form an inseparable part of the consideration for the agreement. In sum, a court will not enforce a contract for the pooling of property and earnings if it is explicitly and inseparably based upon services as a paramour.\u201d (Marvin v. Marvin, supra, 18 Cal.3d 660, 672.) The complaint herein alleges: Following their initial meeting, plaintiff and Daly \u201cdated, engaged in sexual activities and, in general, acted towards one another as two people do who have discovered a love, one for the other\u201d; plaintiff orally agreed \u201cto cohabit with [Daly] as if [they] were, in fact, married\u201d; at the same time they entered into the \u201ccohabitors agreement\u201d whereby they agreed that during the time \u201cthey lived and cohabited together\u201d they would hold themselves out to the public at large as \u201ccohabiting mates\u201d and plaintiff would render his services to Daly as \u201ca lover, companion, homemaker, traveling companion, housekeeper and cook\u201d (italics added); in order that plaintiff would be able to devote his time to Daly\u2019s benefit \u201cas his lover, companion, homemaker, traveling companion, housekeeper and cook,\u201d he would abandon his career; plaintiff and Daly \u201ccohabited and lived together\u201d and pursuant to and in reliance on the \u201ccohabitors agreement,\u201d plaintiff allowed himself to be known to the general public as the \u201clover and cohabitation mate\u201d of Daly. These allegations clearly show that plaintiff\u2019s rendition of sexual services to Daly was an inseparable part of the consideration for the \u201ccohabitors agreement,\u201d and indeed was the predominant consideration.\nPlaintiff argues that the complaint is not subject to the foregoing interpretation because the \u201caccepted California concept of cohabitation is the mutual assumption of those marital rights, duties and obligations which are usually manifested by married people, including but not necessarily dependent upon sexual relations\u201d (Boyd v. Boyd (1964) 228 Cal.App.2d 374, 381 [39 Cal.Rptr. 400]; italics added); and while one meaning of the word \u201clover\u201d is paramour, it also may mean a person in love or an affectionate or benevolent friend. (Webster\u2019s Third New Internat. Dict. (1966) p. 1340.) Pleadings must be reasonably interpreted; they must be read as a whole and each part must be given the meaning that it derives from the context wherein it appears. (Speegle v. Board of Fire Underwriters (1946) 29 Cal.2d 34, 42 [172 P.2d 867]; National Automobile & Cas. Ins. Co. v. Payne (1968) 261 Cal.App.2d 403, 408 [67 Cal.Rptr. 784].) The complaint alleges that plaintiff and Daly engaged in sexual activities, agreed to cohabit and to hold themselves out to the public as cohabiting mates, and entered into the \u201ccohabitors agreement\u201d whereby plaintiff was to render services to Daly as a lover. Viewed in the context of the complaint as a whole, the words \u201ccohabiting\u201d and \u201clover\u201d do not have the innocuous meanings which plaintiff ascribes to them. These terms can pertain only to plaintiff's rendition of sexual services to Daly.\nMarvin states that \u201ceven if sexual services are part of the contractual consideration, any severable portion of the contract supported by independent consideration will still be enforced.\u201d (18 Cal.3d at p. 672; italics in original.) That principle is inapplicable in the present case. There is no severable portion of the \u201ccohabitors agreement\u201d supported by independent consideration. According to the allegations of the complaint, the agreement provided that the parties would share equally the earnings and property accumulated as a result of their efforts while they lived together and that Daly would support plaintiff for the rest of his life. Neither the property sharing nor the support provision of the agreement rests upon plaintiff\u2019s acting as Daly\u2019s traveling companion, housekeeper or cook as distinguished from acting as his lover. The latter service forms an inseparable part of the consideration for the agreement and renders it unenforceable in its entirety.\nSince plaintiff\u2019s right to relief under the second through the fifth causes of action depends upon the validity of the \u201ccohabitors agreement,\u201d the trial court properly sustained the demurrer thereto.\nAppellant argues that the sixth and seventh causes of action (labelled, respectively, common counts in quantum meruit and for labor and services rendered) incorporated therein neither the \u201ccohabitors agreement\u201d nor any of the other allegations of the first cause of action relating to sexual services rendered by plaintiff to Daly, thus they are not subject to general demurrer. However, the common counts which are here sufficiently pleaded (see 3 Witkin, Cal. Procedure (2d ed. 1971) Pleading, \u00a7\u00a7 431, 436, 440, pp. 2088, 2093, 2094-2095) are so permeated with the same reason for the rendition of the \u201cservices rendered\u201d by plaintiff, i.e., the sexual cohabitation of the parties, that it cannot be said that the agreement by Daly to pay for those services does not also rest upon illegal meretricious consideration.\nWe note that the period covered by the services rendered by plaintiff alleged in the common counts\u2014March 1976 through July 1978\u2014is the same time span covered by the \u201ccohabitors agreement\u201d alleged in the first cause of action; that the $300,000 prayed for in the common counts as the reasonable value of such services is alleged to be \u201cequivalent approximately to one-half of the total estate of Daly,\u201d and that it is a one-half interest in the \u201ccohabitors\u2019 equitable property\u201d acquired during the cohabitation of the parties that is prayed for under the \u201ccohabitors agreement\u201d in the other causes of action; and that incorporated into the common counts are allegations of the first cause of action relating to plaintiff\u2019s presentation of his creditor\u2019s claim to Daly\u2019s estate (a copy of which is attached to the complaint and incorporated therein by reference) which expressly rests on an \u201coral agreement\u201d entered into \u201c[a]bout March, 1976 through in or about July 1978,\u201d which \u201coral agreement\u201d is obviously the precise \u201ccohabitors agreement\u201d described in the first cause of action.\nWhile the simple pleading of the common counts standing alone would appear to be innocuous enough to withstand defendants\u2019 challenge, a common sense reading of the entire complaint promptly dispels any notion that the same element of illegal meretricious consideration that so infects the \u201ccohabitors agreement\u201d as to render it unenforceable does not as well dominate the common counts; and the reality of the situation dictates the conclusion that the recovery under the sixth and seventh causes of action is based on the exact set of circumstances specifically pleaded in the first cause of action. It is true that common counts are not subject to a general demurrer (Auckland v. Conlin (1928) 203 Cal. 776, 111 [265 P. 946]; Moya v. Northrup (1970) 10 Cal.App.3d 276, 279 [88 Cal.Rptr. 783]; Miller v. McLaglen (1947) 82 Cal.App.2d 219, 223 [186 P.2d 48]), but here they are subject to the rule that \u201cif plaintiff is not entitled to recover under one count in a complaint wherein all the facts upon which his demand is based are specifically pleaded, it is proper to sustain a demurrer to a common count set forth in the complaint, the recovery under which is obviously based on the set of facts specifically pleaded in the other count.\u201d (Hays v. Temple (1937) 23 Cal.App.2d 690, 695 [73 P.2d 1248]; Lambert v. Southern Counties Gas Co. (1959) 52 Cal.2d 347, 353 [340 P.2d 608]; Orloff v. Metropolitan Trust Co. (1941) 17 Cal.2d 484, 489 [110 P.2d 396]; Mitchell v. National Auto, and Casualty Ins. Co. (1974) 38 Cal.App.3d 599, 606 [113 Cal.Rptr. 391]; Zumbrun v. University of Southern California, supra, 25 Cal.App.3d 1, 14.)\nThe only remaining question is whether the trial court abused its discretion in denying leave to amend. Ordinarily it is an abuse of discretion to sustain a general demurrer to a complaint without leave to amend if there is a reasonable possibility that the defect in the complaint can be cured by amendment. (Harman v. City and County of San Francisco (1972) 7 Cal.3d 150, 157 [101 Cal.Rptr. 880, 496 P.2d 1248]; Lemoge Electric v. County of San Mateo (1956) 46 Cal.2d 659, 664 [297 P.2d 638].) However, the burden is on the plaintiff to demonstrate that the trial court abused its discretion. (Cooper v. Leslie Salt Co. (1969) 70 Cal.2d 627, 636 [75 Cal.Rptr. 766, 451 P.2d 406].) That burden is not met where, as in the present case, plaintiff does not indicate either in the trial court or in this court the manner in which the complaint is proposed to be amended, and how that amendment will cure the defects in his pleading. (Cooper v. Leslie Salt Co., supra, 70 Cal.2d at p. 636; Hilton v. Board of Supervisors (1970) 7 Cal.App.3d 708, 716 [86 Cal.Rptr. 754].)\nA complaint for declaratory relief is sufficient if it sets forth facts showing the existence of an actual controversy relating to the legal rights and duties of the respective parties under a contract and requests that those rights and duties be adjudged by the court. (Bennett v. Hibernia Bank (1956) 47 Cal.2d 540, 549-550 [305 P.2d 20]; Columbia Pictures Corp. v. DeToth (1945) 26 Cal.2d 753, 760 [161 P.2d 217, 162 A.L.R. 747].) The first cause of action meets these requirements and the demurrer to that cause of action therefore was improperly sustained. However, \u201c[w]hile Code of Civil Procedure section 1060 entitles a plaintiff suing pursuant to its provisions to a declaration of rights and duties even if the eventual declaration may be adverse [citations], error of the trial court in refusing to entertain the action is nevertheless not prejudicial if it is clear from the face of the complaint that the plaintiff\u2019s position is untenable and that a declaration adverse to the plaintiff will end the matter.\u201d (Warren v. Kaiser Foundation Health Plan, Inc. (1975) 47 Cal.App.3d 678, 684-685 [121 Cal.Rptr. 19].) The complaint shows on its face that the \u201ccohabitors agreement\u201d is unenforceable, conferring no rights on plaintiff and imposing no duties upon defendants. Inasmuch as the opinion of this court is the equivalent of an express declaration to that effect, reversal of the judgment of dismissal as to the first cause of action would serve no purpose and would simply constitute an idle act. (See Taschner v. City Council (1973) 31 Cal.App.3d 48, 57 [107 Cal.Rptr. 214]; Haley v. L. A. County Flood Control Dist. (1959) 172 Cal.App.2d 285, 292-294 [342 P.2d 476]; 3 Witkin, Cal. Procedure (2d ed. 1971) Pleading, \u00a7 731, pp. 2351-2353.)\nThe judgment is affirmed.\nSpencer, P. J., and Hanson, J., concurred.\nIt is an abuse of discretion to sustain a special demurrer without leave to amend since it is directed to a defect of form rather than of substance. (Zumbrun v. University of Southern California (1972) 25 Cal.App.3d 1, 8 [101 Cal.Rptr. 499, 51 A.L.R.3d 991].) However, inasmuch as the trial court sustained defendants\u2019 demurrer in general terms, we must assume that the court ruled only on the general demurrer and not on the special demurrer. (See Briscoe v. Reader\u2019s Digest Association, Inc. (1971) 4 Cal.3d 529, 544 [93 Cal.Rptr. 866, 483 P.2d 34, 57 A.L.R. 301].)\nPlaintiff moved for reconsideration of the order sustaining the demurrer without leave to.amend, and for an order overruling the demurrer or granting leave to amend the complaint. The motion was denied.",
+        "type": "majority",
+        "author": "LILLIE, J."
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "[Civ. No. 60296.\nSecond Dist., Div. One.\nAug. 12, 1981.]\nRANDAL G. JONES, Plaintiff and Appellant, v. MARY E. DALY et al., as Executors, etc., Defendants and Respondents.\nCounsel\nAndelson & Andelson and Sheldon W. Andelson for Plaintiff and Appellant.\nFred Okrand, Susan McGreivy and Robert R. Murdoch as Amici Curiae on behalf of Plaintiff and Appellant.\nKatz, Hoyt & Bell, Louis C. Hoyt and Leslie F. Bell for Defendants and Respondents."
+  },
+  "file_name": "0500-01",
+  "first_page_order": 338,
+  "last_page_order": 349
+}

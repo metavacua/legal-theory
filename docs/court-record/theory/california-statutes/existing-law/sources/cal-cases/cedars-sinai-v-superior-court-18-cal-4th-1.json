@@ -1,0 +1,1102 @@
+{
+  "id": 344179,
+  "name": "CEDARS-SINAI MEDICAL CENTER, Petitioner, v. THE SUPERIOR COURT OF LOS ANGELES COUNTY, Respondent; KRISTOPHER SCHON BOWYER, a Minor, etc., Real Party in Interest",
+  "name_abbreviation": "Cedar-Sinai Medical Center v. Superior Court",
+  "decision_date": "1998-05-11",
+  "docket_number": "No. S048596",
+  "first_page": "1",
+  "last_page": "23",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "18 Cal. 4th 1"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "47 Cal.Rptr. 630",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "238 Cal.App.2d 266",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2162885
+      ],
+      "pin_cites": [
+        {
+          "page": "272-273"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/238/0266-01"
+      ]
+    },
+    {
+      "cite": "115 Cal.Rptr. 464",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1965,
+      "opinion_index": 0
+    },
+    {
+      "cite": "40 Cal.App.3d 897",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4411652
+      ],
+      "year": 1965,
+      "pin_cites": [
+        {
+          "page": "907"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/40/0897-01"
+      ]
+    },
+    {
+      "cite": "28 A.L.R.2d 580",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 2d",
+      "year": 1974,
+      "opinion_index": 0
+    },
+    {
+      "cite": "229 P.2d 348",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1974,
+      "opinion_index": 0
+    },
+    {
+      "cite": "36 Cal.2d 864",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4409859
+      ],
+      "year": 1974,
+      "pin_cites": [
+        {
+          "page": "875"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/36/0864-01"
+      ]
+    },
+    {
+      "cite": "108 Cal.Rptr. 451",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1997,
+      "opinion_index": 0
+    },
+    {
+      "cite": "32 Cal.App.3d 619",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4448776
+      ],
+      "year": 1997,
+      "pin_cites": [
+        {
+          "page": "625-626"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/32/0619-01"
+      ]
+    },
+    {
+      "cite": "807 P.2d 1063",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "279 Cal.Rptr. 834",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "53 Cal.3d 442",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2358779
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/53/0442-01"
+      ]
+    },
+    {
+      "cite": "664 P.2d 137",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "192 Cal.Rptr. 233",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "34 Cal.3d 18",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4553035
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/34/0018-01"
+      ]
+    },
+    {
+      "cite": "456 N.W.2d 434",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.2d",
+      "case_ids": [
+        10599173
+      ],
+      "weight": 2,
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "438"
+        },
+        {
+          "page": "438"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nw2d/456/0434-01"
+      ]
+    },
+    {
+      "cite": "56 Notre Dame L.Rev. 5",
+      "category": "journals:journal",
+      "reporter": "Notre Dame L. Rev.",
+      "pin_cites": [
+        {
+          "page": "7, 11-17, 53-55"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "836 F.2d 1104",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10548062
+      ],
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "1111-1112"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/836/1104-01"
+      ]
+    },
+    {
+      "cite": "938 F.2d 158",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        10522381
+      ],
+      "year": 1988,
+      "pin_cites": [
+        {
+          "page": "161"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/938/0158-01"
+      ]
+    },
+    {
+      "cite": "37 U. Kan. L.Rev. 563",
+      "category": "journals:journal",
+      "reporter": "U. Kan. L. Rev.",
+      "pin_cites": [
+        {
+          "page": "592"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "276 P. 990",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "207 Cal. 102",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2174025
+      ],
+      "pin_cites": [
+        {
+          "page": "103-105"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/207/0102-01"
+      ]
+    },
+    {
+      "cite": "501 N.E.2d 1312",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "pin_cites": [
+        {
+          "page": "1320"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "103 Ill.Dec. 774",
+      "category": "reporters:state",
+      "reporter": "Ill. Dec.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "150 Ill.App.3d 248",
+      "category": "reporters:state",
+      "reporter": "Ill. App. 3d",
+      "case_ids": [
+        3503185
+      ],
+      "pin_cites": [
+        {
+          "page": "260-261"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill-app-3d/150/0248-01"
+      ]
+    },
+    {
+      "cite": "41 P. 308",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "108 Cal. 369",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        4370834
+      ],
+      "pin_cites": [
+        {
+          "page": "415-417"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/108/0369-01"
+      ]
+    },
+    {
+      "cite": "45 Yale L.J. 226",
+      "category": "journals:journal",
+      "reporter": "Yale L.J.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "4 L.Ed. 226",
+      "category": "reporters:federal",
+      "reporter": "L. Ed.",
+      "case_ids": [
+        1444855
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/15/0227-01"
+      ]
+    },
+    {
+      "cite": "98 U.S. 61",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11323
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "68-69"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/98/0061-01"
+      ]
+    },
+    {
+      "cite": "197 Cal.Rptr. 612",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "147 Cal.App.3d 1170",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        99591
+      ],
+      "pin_cites": [
+        {
+          "page": "1175-1176"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/147/1170-01"
+      ]
+    },
+    {
+      "cite": "44 P.2d 572",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1983,
+      "opinion_index": 0
+    },
+    {
+      "cite": "3 Cal.2d 246",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2241953
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "248-249"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/3/0246-01"
+      ]
+    },
+    {
+      "cite": "193 P.2d 728",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1935,
+      "opinion_index": 0
+    },
+    {
+      "cite": "32 Cal.2d 13",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4394117
+      ],
+      "year": 1935,
+      "pin_cites": [
+        {
+          "page": "18-19"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/32/0013-01"
+      ]
+    },
+    {
+      "cite": "304 P.2d 212",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "146 Cal.App.2d 422",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2179176
+      ],
+      "pin_cites": [
+        {
+          "page": "432-433"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/146/0422-01"
+      ]
+    },
+    {
+      "cite": "25 P. 970",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1956,
+      "opinion_index": 0
+    },
+    {
+      "cite": "91 Cal. 129",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1939366
+      ],
+      "weight": 2,
+      "year": 1956,
+      "pin_cites": [
+        {
+          "page": "133-135"
+        },
+        {
+          "page": "133-134"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/91/0129-01"
+      ]
+    },
+    {
+      "cite": "32 P.2d 612",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1891,
+      "opinion_index": 0
+    },
+    {
+      "cite": "220 Cal. 739",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2195508
+      ],
+      "year": 1891,
+      "pin_cites": [
+        {
+          "page": "740-742"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/220/0739-01"
+      ]
+    },
+    {
+      "cite": "99 Cal.Rptr. 393",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "22 Cal.App.3d 626",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4436060
+      ],
+      "pin_cites": [
+        {
+          "page": "636, 640-641"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/22/0626-01"
+      ]
+    },
+    {
+      "cite": "137 Cal.Rptr. 441",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1971,
+      "opinion_index": 0
+    },
+    {
+      "cite": "68 Cal.App.3d 811",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2009696
+      ],
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "817-819"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/68/0811-01"
+      ]
+    },
+    {
+      "cite": "225 Cal.Rptr. 100",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1977,
+      "opinion_index": 0
+    },
+    {
+      "cite": "179 Cal.App.3d 1027",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2188758
+      ],
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "1034-35"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/179/1027-01"
+      ]
+    },
+    {
+      "cite": "343 P.2d 118",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1986,
+      "opinion_index": 0
+    },
+    {
+      "cite": "172 Cal.App.2d 756",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4384878
+      ],
+      "weight": 2,
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "765-766"
+        },
+        {
+          "page": "768-769"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/172/0756-01"
+      ]
+    },
+    {
+      "cite": "3 Johns. 157",
+      "category": "reporters:state",
+      "reporter": "Johns.",
+      "case_ids": [
+        2129860
+      ],
+      "pin_cites": [
+        {
+          "page": "168"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/johns/3/0157-01"
+      ]
+    },
+    {
+      "cite": "4 P. 491",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1808,
+      "opinion_index": 0
+    },
+    {
+      "cite": "65 Cal. 489",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2226674
+      ],
+      "weight": 2,
+      "year": 1808,
+      "pin_cites": [
+        {
+          "page": "490"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/65/0489-01"
+      ]
+    },
+    {
+      "cite": "786 P.2d 365",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "266 Cal.Rptr. 638",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "50 Cal.3d 205",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4460895
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/50/0205-01"
+      ]
+    },
+    {
+      "cite": "847 P.2d 1044",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 Cal.Rptr.2d 828",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "4 Cal.4th 1187",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        2001475
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/4/1187-01"
+      ]
+    },
+    {
+      "cite": "765 P.2d 498",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "254 Cal.Rptr. 336",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "47 Cal.3d 863",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1971405
+      ],
+      "pin_cites": [
+        {
+          "page": "873"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/47/0863-01"
+      ]
+    },
+    {
+      "cite": "29 A.L.R.3d 1316",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "441 P.2d 912",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "69 Cal.Rptr. 72",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "68 Cal.2d 728",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2306138
+      ],
+      "pin_cites": [
+        {
+          "page": "734"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/68/0728-01"
+      ]
+    },
+    {
+      "cite": "758 P.2d 58",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "250 Cal.Rptr. 116",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "46 Cal.3d 287",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1968799
+      ],
+      "pin_cites": [
+        {
+          "page": "292, fn. 1"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/46/0287-01"
+      ]
+    },
+    {
+      "cite": "369 P.2d 937",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "20 Cal.Rptr. 321",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "57 Cal.2d 450",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4375244
+      ],
+      "pin_cites": [
+        {
+          "page": "455"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/57/0450-01"
+      ]
+    },
+    {
+      "cite": "834 P.2d 724",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "11 Cal.Rptr.2d 30",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "3 Cal.4th 339",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        2008180
+      ],
+      "pin_cites": [
+        {
+          "page": "346-350, fn. 2"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/3/0339-01"
+      ]
+    },
+    {
+      "cite": "693 P.2d 261",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1992,
+      "opinion_index": 0
+    },
+    {
+      "cite": "209 Cal.Rptr. 682",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1992,
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 Cal.3d 644",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1949113
+      ],
+      "weight": 2,
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "654, fn. 3"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/37/0644-01"
+      ]
+    },
+    {
+      "cite": "198 Cal.Rptr. 829",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "151 Cal.App.3d 491",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2121463
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/151/0491-01"
+      ]
+    },
+    {
+      "cite": "48 Cal.Rptr.2d 607",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1984,
+      "opinion_index": 0
+    },
+    {
+      "cite": "40 Cal.App.4th 892",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6043167
+      ],
+      "weight": 3,
+      "year": 1984,
+      "pin_cites": [
+        {
+          "page": "919-924"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/40/0892-01"
+      ]
+    },
+    {
+      "cite": "681 P.2d 893",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "203 Cal.Rptr. 626",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "36 Cal.3d 171",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4467630
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/36/0171-01"
+      ]
+    },
+    {
+      "cite": "479 P.2d 379",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "92 Cal.Rptr. 179",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "3 Cal.3d 841",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2313221
+      ],
+      "pin_cites": [
+        {
+          "page": "851"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/3/0841-01"
+      ]
+    },
+    {
+      "cite": "807 P.2d 1063",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "279 Cal.Rptr. 834",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "53 Cal.3d 442",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2358779
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/53/0442-01"
+      ]
+    },
+    {
+      "cite": "693 P.2d 261",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1992,
+      "opinion_index": 1
+    },
+    {
+      "cite": "209 Cal.Rptr. 682",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1992,
+      "opinion_index": 1
+    },
+    {
+      "cite": "37 Cal.3d 644",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1949113
+      ],
+      "year": 1992,
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/37/0644-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 2007,
+    "char_count": 58989,
+    "ocr_confidence": 0.884,
+    "pagerank": {
+      "raw": 1.1295067265065426e-06,
+      "percentile": 0.9862335603349848
+    },
+    "sha256": "6971c990fbc25713874f62434b40eb3d58b116435918d0b9e0da0c0f662f6b23",
+    "simhash": "1:7d5fe1a8e35905d8",
+    "word_count": 9578
+  },
+  "last_updated": "2024-02-27T17:12:35.054696+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "CEDARS-SINAI MEDICAL CENTER, Petitioner, v. THE SUPERIOR COURT OF LOS ANGELES COUNTY, Respondent; KRISTOPHER SCHON BOWYER, a Minor, etc., Real Party in Interest."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nKENNARD, J.\nPlaintiff, a child injured during birth, alleges that defendant hospital intentionally destroyed evidence relevant to his malpractice action against the hospital. He seeks to bring a separate tort cause of action against defendant hospital for its alleged intentional spoliation\u2014that is, intentional destruction or suppression\u2014of evidence.\nThe intentional destruction of evidence is a grave affront to the cause of justice and deserves our unqualified condemnation. There are, however, existing and effective nontort remedies for this problem. Moreover, a tort remedy would impose a number of undesirable social costs, as well as running counter to important policies against creating tort remedies for litigation-related misconduct. As we shall explain below, we conclude that when the alleged intentional spoliation is committed by a party to the underlying cause of action to which the evidence is relevant and when the spoliation is or reasonably should have been discovered before the conclusion of the underlying litigation, it is preferable to rely on existing nontort remedies rather than creating a tort remedy.\nI\nPlaintiff Kristopher Schon Bowyer, through his guardian ad litem, brought a medical malpractice action against defendant Cedars-Sinai Medical Center (hereafter sometimes hospital) and others for injuries he allegedly sustained because of oxygen deprivation during birth. In the course of pretrial discovery, plaintiff\u2019s attorney sought from defendant hospital copies of plaintiff\u2019s medical records; defendant hospital was unable to locate certain records, including fetal monitoring strips recording plaintiff\u2019s heartbeat during labor.\nPlaintiff\u2019s attorney thereafter filed a second amended complaint, adding a cause of action for intentional spoliation of evidence and alleging that the hospital had intentionally destroyed the missing records to prevent plaintiff from prevailing in his malpractice action. The complaint sought punitive damages on plaintiff\u2019s cause of action for intentional spoliation. Defendant hospital moved to strike plaintiff\u2019s punitive damages claim on the ground that plaintiff had not complied with Code of Civil Procedure section 425.13, and the trial court granted the motion. Under section 425.13, a plaintiff may not file a complaint seeking punitive damages in an action arising out of the professional negligence of a health care provider unless the court grants an order permitting the complaint to be filed; the court may grant the order only if the plaintiff establishes through affidavits a substantial probability of prevailing on the punitive damages claim.\nPlaintiff then moved under Code of Civil Procedure section 425.13 for leave to file a third amended complaint seeking punitive damages. The trial court granted plaintiff\u2019s motion. Defendant hospital petitioned the Court of Appeal for a writ of mandate. After issuing the alternative writ, the Court of Appeal denied defendant\u2019s petition in a written opinion holding that section 425.13 did not apply to plaintiff\u2019s claim of intentional spoliation because the alleged spoliation did not occur while defendant hospital was rendering professional medical services to plaintiff. We granted review to decide whether this court should recognize a tort remedy for the intentional destruction or suppression of evidence by a party to the underlying litigation and, if so, whether section 425.13 applies to claims for punitive damages for acts of intentional spoliation by a health care provider.\nII\nAt the threshold of this case stands the question of whether this court should recognize a tort remedy for the intentional spoliation of evidence by a party to the underlying cause of action to which the evidence is relevant (what we shall term a \u201cfirst party\u201d spoliator) when, as here, the spoliation is or reasonably should have been discovered before the trial or other decision on the merits of the underlying cause of action. This court has not previously addressed the question of whether tort remedies should exist for acts of spoliation.\nPlaintiff, however, raises a procedural objection to our consideration of this threshold issue. Plaintiff contends that because the existence of the tort was not an issue raised in the courts below, we should not decide it. We disagree. Our power of decision, of course, extends to the entire case (Cal. Rules of Court, rule 29.2(a)), although as a matter of policy we ordinarily exercise that power only with respect to issues raised in the Court of Appeal (id., rule 29(b)). The petition for review that we granted squarely raised the issue of whether this court should recognize a tort cause of action for intentional first party spoliation, and the issue has been extensively briefed not only by the parties but also by numerous amici curiae. It is an issue of law that does not turn on the facts of this case, it is a significant issue of widespread importance, and it is in the public interest to decide the issue at this time. Given the prior recognition of the tort by the lower courts (see Willard v. Caterpillar, Inc. (1995) 40 Cal.App.4th 892 [48 Cal.Rptr.2d 607]; Smith v. Superior Court (1984) 151 Cal.App.3d 491 [198 Cal.Rptr. 829]), delaying until some future case an announcement of our conclusion that a tort remedy should not be recognized in the circumstances present here would be extremely wasteful of the resources of both courts and parties, for they would continue to litigate such cases on the assumption that the tort exists.\nThis is not the first occasion on which we have addressed a dispositive issue not raised by the parties below. In Fisher v. City of Berkeley, we decided a potentially dispositive threshold issue raised for the first time in this court by an amicus curiae (the validity under federal antitrust law of Berkeley\u2019s rent control ordinance) because it was an issue of law not turning on disputed facts and because it was an important question of public policy. (Fisher v. City of Berkeley (1984) 37 Cal.3d 644, 654, fn. 3 [209 Cal.Rptr. 682, 693 P.2d 261] [\u201cparties may advance new theories on appeal when the issue posed is purely a question of law based on undisputed facts, and involves important questions of public policy\u201d]; see also Ford v. Gouin (1992) 3 Cal.4th 339, 346-350, fn. 2 [11 Cal.Rptr.2d 30, 834 P.2d 724, 34 A.L.R.Sth 769] (plur. opn. of Arabian, J.) [deciding case by applying Harbors and Navigation Code section 658, a ground never raised in the trial court, appellate court, or this court]; 3 Cal.4th at pp. 364-369 (cone, and dis. opn. of George, J., joined by Lucas, C. J.) [same]; id. at p. 369 (dis. opn. of Mosk, J.) [same].) Moreover, here the trial court was bound by prior appellate decisions recognizing the tort of spoliation (see Auto Equity Sales, Inc. v. Superior Court (1962) 57 Cal.2d 450, 455 [20 Cal.Rptr. 321, 369 P.2d 937]) and it would therefore have been pointless to raise the issue there (see Moradi-Shalal v. Fireman\u2019s Fund Ins. Companies (1988) 46 Cal.3d 287, 292, fn. 1 [250 Cal.Rptr. 116, 758 P.2d 58] [deciding issue raised for the first time in this court]; Fisher v. City of Berkeley, supra, 37 Cal.3d at p. 655, fn. 3 [same]). Finally, for this court to decide the application of Code of Civil Procedure section 425.13\u2019s pleading rule to the tort of intentional first party spoliation without deciding whether the tort itself exists would risk rendering a purely academic and hypothetical decision.\nIn considering whether to create a tort remedy for intentional first party spoliation that is or reasonably should have been discovered before trial of the underlying action, we begin with certain general principles of tort law. \u201cA tort, whether intentional or negligent, involves a violation of a legal duty, imposed by statute, contract or otherwise, owed by the defendant to the person injured.\u201d (5 Witkin, Summary of Cal. Law (9th ed. 1988) Torts, \u00a7 6, p. 61.) At issue here is whether to impose on parties to a lawsuit a duty to avoid the intentional destruction of evidence relevant to the lawsuit. As we have stated, the concept of duty \u201c \u2018is a shorthand statement of a conclusion, rather than an aid to analysis in itself.\u2019 \u201d (Dillon v. Legg (1968) 68 Cal.2d 728, 734 [69 Cal.Rptr. 72, 441 P.2d 912, 29 A.L.R.3d 1316].) It is \u201c \u2018only an expression of the sum total of those considerations of policy which lead the law to say that the particular plaintiff is entitled to protection.\u2019 \u201d (Ibid.) Thus, we must examine and weigh the relevant \u201cconsiderations of policy\u201d that favor or oppose a tort remedy for intentional first party spoliation.\nNo one doubts that the intentional destruction of evidence should be condemned. Destroying evidence can destroy fairness and justice, for it increases the risk of an erroneous decision on the merits of the underlying cause of action. Destroying evidence can also increase the costs of litigation as parties attempt to reconstruct the destroyed evidence or to develop other evidence, which may be less accessible, less persuasive, or both.\nThat alone, however, is not enough to justify creating tort liability for such conduct. We must also determine whether a tort remedy for the intentional first party spoliation of evidence would ultimately create social benefits exceeding those created by existing remedies for such conduct, and outweighing any costs and burdens it would impose. Three concerns in particular stand out here: the conflict between a tort remedy for intentional first party spoliation and the policy against creating derivative tort remedies for litigation-related misconduct; the strength of existing nontort remedies for spoliation; and the uncertainty of the fact of harm in spoliation cases.\nOur inquiry into whether to create a tort remedy for the intentional spoliation of evidence must begin with a recognition that using tort law to correct misconduct arising during litigation raises policy considerations not present in deciding whether to create tort remedies for harms arising in other contexts. In the past, we have favored remedying litigation-related misconduct by sanctions imposed within the underlying lawsuit rather than by creating new derivative torts. In Sheldon Appel Co. v. Albert & Oliker (1989) 47 Cal.3d 863, 873 [254 Cal.Rptr. 336, 765 P.2d 498], we rejected a proposed expansion of the tort of malicious prosecution with the following observation: \u201cWhile the filing of frivolous lawsuits is certainly improper and cannot in any way be condoned, in our view the better means of addressing the problem of unjustified litigation is through the adoption of measures facilitating the speedy resolution of the initial lawsuit and authorizing the imposition of sanctions for frivolous or delaying conduct within that first action itself, rather than through an expansion of the opportunities for initiating one or more additional rounds of malicious prosecution litigation after the first action has been concluded.\u201d\nOn other occasions as well, we have warned of the dangers of creating new torts to remedy litigation-related misconduct. In Rubin v. Green (1993) 4 Cal.4th 1187 [17 Cal.Rptr.2d 828, 847 P.2d 1044], in the course of balancing the utility of a tort remedy for litigation-related misconduct (improper attorney solicitation of clients) against the burdens it would impose, we noted: \u201c[I]t does not follow [from the existence of litigation-related misconduct] that we should adopt a remedy that itself encourages a spiral of lawsuits. fi[] . . . fi[] . . . [W]e [have] specifically discounted another round of litigation as an antidote for the fevers of litigiousness, preferring instead the increased use of sanctions within the underlying lawsuit and legislative measures.\u201d (Id. at p. 1199.) And, in Silberg v. Anderson (1990) 50 Cal.3d 205 [266 Cal.Rptr. 638, 786 P.2d 365], in the course of discussing the litigation communications privilege (Civ. Code, \u00a7 47, subd. 2), we observed: \u201c[T]he law places upon litigants the burden of exposing during trial the bias of witnesses and the falsity of evidence, thereby enhancing the finality of judgments and avoiding an unending roundelay of litigation . . . . fi[] For our justice system to function, it is necessary that litigants assume responsibility for the complete litigation of their cause during the proceedings. To allow a litigant to attack the integrity of evidence after the proceedings have concluded, except in the most narrowly circumscribed situations, such as extrinsic fraud, would impermissibly burden, if not inundate, our justice system.\u201d (50 Cal.3d at p. 214.)\nPerjury, like spoliation, undermines the search for truth and fairness by creating a false picture of the evidence before the trier of fact. Perjury does so by creating false evidence; spoliation does so by destroying authentic evidence. Yet we have held that there is no civil remedy in damages against a witness who commits perjury when testifying. (Taylor v. Bidwell (1884) 65 Cal. 489, 490 [4 P. 491].) In reaching that conclusion, we relied on a New York case that concluded \u201cit would be productive of endless litigation\u201d to permit the victim of a judgment allegedly based on false testimony to bring an action for damages. {Smith v. Lewis (N.Y. 1808) 3 Johns. 157, 168 (Kent, C. J.).)\nIn reliance on our decision in Taylor v. Bidwell, supra, 65 Cal. 489, one Court of Appeal later held that there can be no tort action for the concealment or withholding of evidence. {Agnew v. Parks (1959) 172 Cal.App.2d 756, 765-766 [343 P.2d 118].) Other Court of Appeal decisions have rejected other attempts, put forward under a variety of legal theories, to seek damages for the presentation of false evidence. {Mercury Casualty Co. v. Superior Court (1986) 179 Cal.App.3d 1027, 1034-35 [225 Cal.Rptr. 100] [rejecting fraud action based on allegations that insurer of opposing party in underlying action had presented false testimony in that action]; Rios v. Allstate Ins. Co. (1977) 68 Cal.App.3d 811, 817-819 [137 Cal.Rptr. 441] [rejecting insured\u2019s action for bad faith alleging that, in arbitration between insurer and insured, insurer had presented false evidence and testimony]; Kachig v. Boothe (1971) 22 Cal.App.3d 626, 636, 640-641 [99 Cal.Rptr. 393] [rejecting action for fraud and intentional infliction of emotional distress arising out of prior judgment that rested on false testimony and false documentary evidence].)\nThese cases denying a tort remedy for the presentation of false evidence or the suppression of evidence rest on a concern for the finality of adjudication. This same concern underlies another line of cases that forbid direct or collateral attack on a judgment on the ground that evidence was falsified, concealed, or suppressed. After the time for seeking a new trial has expired and any appeals have been exhausted, a final judgment may not be directly attacked and set aside on the ground that evidence has been suppressed, concealed, or falsified; in the language of the cases, such fraud is \u201cintrinsic\u201d rather than \u201cextrinsic.\u201d {La Salle v. Peterson (1934) 220 Cal. 739, 740-742 [32 P.2d 612]; Pico v. Cohn (1891) 91 Cal. 129, 133-135 [25 P. 970]; Burch v. Hibernia Bank (1956) 146 Cal.App.2d 422, 432-433 [304 P.2d 212]; 8 Witkin, Cal. Procedure, supra, Attack on Judgment in Trial Court, \u00a7 242, p. 757 [\u201cfraud occurring in the course of the proceeding is not a ground for equitable relief\u2019].) Similarly, under the doctrines of res judicata and collateral estoppel, a judgment may not be collaterally attacked on the ground that evidence was falsified or destroyed. {Jorgensen v. Jorgensen (1948) 32 Cal.2d 13,18-19 [193 P.2d 728]; Adams v. Martin (1935) 3 Cal.2d 246, 248-249 [44 P.2d 572]; Eichman v. Fotomat Corp. (1983) 147 Cal.App.3d 1170, 1175-1176 [197 Cal.Rptr. 612].)\nAs we explained more than a century ago, the rule against vacating judgments on the ground of false evidence or other intrinsic fraud serves the important interest of finality in adjudication: \u201c[W]e think it is settled beyond controversy that a decree will not be vacated merely because it was obtained by forged documents or perjured testimony. The reason of this rule is, that there must be an end of litigation; and when parties have once submitted a matter ... for investigation and determination, and when they have exhausted every means for reviewing such determination in the same proceeding, it must be regarded as final and conclusive . . . . [f] . . . [W]hen [the aggrieved party] has a trial, he must be prepared to meet and expose perjury then and there. . . . The trial is his opportunity for making the truth appear. If, unfortunately, he fails, being overborne by perjured testimony, and if he likewise fails to show the injustice that has been done him on motion for a new trial, and the judgment is affirmed on appeal, he is without remedy. The wrong, in such case, is of course a most grievous one, and no doubt the legislature and the courts would be glad to redress it if a rule could be devised that would remedy the evil without producing mischiefs far worse than the evil to be remedied. Endless litigation, in which nothing was ever finally determined, would be worse than occasional miscarriages of justice . . . .\u201d (Pico v. Cohn, supra, 91 Cal. 129, 133-134; accord, United States v. Throckmorton (1878) 98 U.S. 61, 68-69 [25 L.Ed. 93].)\nWeighing against our recognition of a tort cause of action for spoliation in this case are both the strong policy favoring use of nontort remedies rather than derivative tort causes of action to punish and correct litigation misconduct and the prohibition against attacking adjudications on the ground that evidence was falsified or destroyed. In particular, there are a number of nontort remedies that seek to punish and deter the intentional spoliation of evidence.\nChief among these is the evidentiary inference that evidence which one party has destroyed or rendered unavailable was unfavorable to that party. This evidentiary inference, currently set forth in Evidence Code section 413 and in the standard civil jury instructions, has a long common law history. (See The Pizarra (1817) 15 U.S. (2 Wheat.) 227, 240 [4 L.Ed. 226] (per Story, J.); 2 McCormick on Evidence (4th ed. 1992) \u00a7 265, pp. 191-192; 2 Wigmore on Evidence (Chadboum rev. 1979) \u00a7\u00a7 278, 291, pp. 133, 221; Maguire & Vincent, Admissions Implied From Spoliation or Related Conduct (1935) 45 Yale L.J. 226.) For example, in the case of Armory v. Delamirie (1722 K.B.) 93 Eng. Rep. 664, a chimney sweep sought to recover a jewel he had given to a jeweler for appraisal. When the jeweler failed to produce the jewel at trial, the court instructed the jury \u201cthat unless the [jeweler] did produce the jewel, and shew it not to be of the finest water, they should presume the strongest against him, and make the value of the best jewels the measure of their damages . . . .\u201d (Ibid.) This court, too, has long recognized the appropriateness of this inference. (Fox v. Hale & Norcross S. M. Co. (1895) 108 Cal. 369, 415-417 [41 P. 308].)\nAs presently set forth in Evidence Code section 413, this inference is as follows: \u201cIn determining what inferences to draw from the evidence or facts in the case against a party, the trier of fact may consider, among other things, the party\u2019s . . . willful suppression of evidence relating thereto . . . The standard California jury instructions include an instruction on this inference as well: \u201cIf you find that a party willfully suppressed evidence in order to prevent its being presented in this trial, you may consider that fact in determining what inferences to draw from the evidence.\u201d (BAJI No. 2.03 (8th ed. 1994).) Trial courts, of course, are not bound by the suggested language of the standard BAJI instruction and are free to adapt it to fit the circumstances of the case, including the egregiousness of the spoliation and the strength and nature of the inference arising from the spoliation.\nIn addition to the evidentiary inference, our discovery laws provide a broad range of sanctions for conduct that amounts to a \u201cmisuse of the discovery process.\u201d (Code Civ. Proc., \u00a7 2023, subd. (b).) Section 2023 of the Code of Civil Procedure gives examples of misuses of discovery, including \u201c[flailing to respond or to submit to an authorized method of discovery\u201d (id., subd. (a)(4)) or \u201c[mjaking an evasive response to discovery.\u201d (Id., subd. (a)(6).) Destroying evidence in response to a discovery request after litigation has commenced would surely be a misuse of discovery within the meaning of section 2023, as would such destruction in anticipation of a discovery request.\nThe sanctions under Code of Civil Procedure section 2023 are potent. They include monetary sanctions, contempt sanctions, issue sanctions ordering that designated facts be taken as established or precluding the offending party from supporting or opposing designated claims or defenses, evidence sanctions prohibiting the offending party from introducing designated matters into evidence, and terminating sanctions that include striking part or all of the pleadings, dismissing part or all of the action, or granting a default judgment against the offending party. Plaintiff remains free to seek these remedies in this case.\nAnother important deterrent to spoliation is the customary involvement of lawyers in the preservation of their clients\u2019 evidence and the State Bar of California disciplinary sanctions that can be imposed on attorneys who participate in the spoliation of evidence. As a practical matter, modem civil discovery statutes encourage a lawyer to marshal and take charge of the client\u2019s evidence, most often at an early stage of the litigation. In doing so, a lawyer customarily instructs the client to preserve and maintain any potentially relevant evidence, not only because it is right for the client to do so but also because the lawyer recognizes that, even if the evidence is unfavorable, the negative inferences that would flow from its intentional destruction are likely to harm the client as much as or more than the evidence itself.\nIn addition, the risk that a client\u2019s act of spoliation may suggest that the lawyer was also somehow involved encourages lawyers to take steps to protect against the spoliation of evidence. Lawyers are subject to discipline, including suspension and disbarment, for participating in the suppression or destruction of evidence. (Bus. & Prof. Code, \u00a7 6106 [\u201cThe commission of any act involving moral turpitude, dishonesty or corruption . . . constitutes a cause for disbarment or suspension.\u201d]; id., \u00a7 6077 [attorneys subject to discipline for breach of Rules of Professional Conduct]; Rules Prof. Conduct, rule 5-220 [\u201cA member shall not suppress any evidence that the member or the member\u2019s client has a legal obligation to reveal or to produce.\u201d].) The purposeful destruction of evidence by a client while represented by a lawyer may raise suspicions that the lawyer participated as well. Even if these suspicions are incorrect, a prudent lawyer will wish to avoid them and the burden of disciplinary proceedings to which they may give rise and will take affirmative steps to preserve and safeguard relevant evidence.\nFinally, Penal Code section 135 creates criminal penalties for spoliation. \u201cEvery person who, knowing that any book, paper, record, instrument in writing, or other matter or thing, is about to be produced in evidence upon any trial, inquiry, or investigation whatever, authorized by law, willfully destroys or conceals the same, with intent thereby to prevent it from being produced, is guilty of a misdemeanor.\u201d (Ibid)\nThese nontort remedies for spoliation are both extensive and apparently effective for, although real, the problem of spoliation does not appear to be widespread. The committee of distinguished judges and attorneys in charge of preparing the standard California jury instructions describes as \u201crelatively rare [the] case in which evidence has been willfully suppressed.\u201d (Use Note to BAJI No. 2.03, supra, p. 22.) The reported California cases describing instances of intentional spoliation are not numerous. The infrequency of spoliation suggests that existing remedies are generally effective at deterring spoliation.\nIII\nAnother consideration weighing against recognition of a tort remedy for intentional first party spoliation is the uncertainty of the fact of harm in spoliation cases. It seems likely that in a substantial proportion of spoliation cases the fact of harm will be irreducibly uncertain. In such cases, even if the jury infers from the act of spoliation that the spoliated evidence was somehow unfavorable to the spoliator, there will typically be no way of telling what precisely the evidence would have shown and how much it would have weighed in the spoliation victim\u2019s favor. Without knowing the content and weight of the spoliated evidence, it would be impossible for the jury to meaningfully assess what role the missing evidence would have played in the determination of the underlying action. The jury could only speculate as to what the nature of the spoliated evidence was and what effect it might have had on the outcome of the underlying litigation.\nOne court considering the question has observed the following: \u201c[I]t is impossible to know what the destroyed evidence would have shown. ... It would seem to be sheer guesswork, even presuming that the destroyed evidence went against the spoliator, to calculate what it would have contributed to the plaintiff\u2019s success on the merits of the underlying lawsuit. . . . The lost evidence may have concerned a relevant, but relatively trivial matter. If evidence would not have helped to establish plaintiff\u2019s case an award of damages for its destruction would work a windfall for the plaintiff.\u201d (Petrik v. Monarch Printing Corp. (1986) 150 Ill.App.3d 248, 260-261 [103 Ill.Dec. 774, 501 N.E.2d 1312, 1320].)\nIn the many spoliation cases in which the fact of harm is uncertain, a tort remedy for first party spoliation would not accurately compensate for losses caused by spoliation or correct errors in the determination of the issues in the underlying litigation. In the past, we have considered the uncertainty of determining hypothetically whether a particular plaintiff would have prevailed on a legal claim as sufficient reason for refusing to recognize a tort remedy for other forms of wrongful conduct. (Taylor v. Hopper (1929) 207 Cal. 102, 103-105 [276 P. 990] [refusing to recognize a cause of action for fraudulent inducement of a settlement of a legal claim because, given the uncertainty of whether the plaintiff would have prevailed on the legal claim, \u201cthere is no practicable measure of damages for the action sought to be maintained\u201d]; see also Agnew v. Parks, supra, 172 Cal.App.2d 756, 768-769 [rejecting action for fraud that allegedly caused plaintiff to lose a prior lawsuit because of uncertainty as to whether plaintiff would have prevailed in the absence of the alleged fraud].)\nIV\nThe costs that a tort remedy would impose also weigh against creation of a spoliation tort remedy. The uncertainty of the fact of harm, in addition to making a tort remedy a poor instrument for compensating spoliation victims, would create the risk of erroneous determinations of spoliation liability (that is, findings of liability in cases in which availability of the spoliated evidence would not have changed the outcome of the underlying litigation). An erroneous determination of spoliation liability would enable the spoliation victim to recover damages, or avoid liability, for the underlying cause of action when the spoliation victim would not have done so had the evidence been in existence. The availability of punitive damages would only magnify the cost of erroneous liability determinations. The risk of erroneous spoliation liability could also impose indirect costs by causing persons or entities to take extraordinary measures to preserve for an indefinite period documents and things of no apparent value solely to avoid the possibility of spoliation liability if years later those items turn out to have some potential relevance to future litigation.\nThere is also the cost to defendants and courts of litigating meritless spoliation actions. A separate tort remedy would be subject to abuse, for in many cases potentially relevant evidence will no longer exist at the time of trial, not because it was intentionally destroyed but simply because it has been discarded or misplaced in the ordinary course of events. (Comment, Spoliation of Evidence: A Troubling New Tort (1989) 37 U. Kan. L.Rev. 563, 592 [\u201cA new cause of action could accrue each time a plaintiff loses a lawsuit, for in most cases there is likely to be some piece of potential evidence that is not available at the time of trial.\u201d].) Many corporations and other entities, for example, have document retention policies under which they destroy at stated intervals documents for which they anticipate having no further need. (See Willard v. Caterpillar, Inc., supra, 40 Cal.App.4th 892, 919-924; Akiona v. U.S. (9th Cir. 1991) 938 F.2d 158, 161; Lewy v. Remington Arms Co., Inc. (8th Cir. 1988) 836 F.2d 1104, 1111-1112; Fedders & Guttenplan, Document Retention and Destruction: Practical, Legal and Ethical Considerations (1980) 56 Notre Dame L.Rev. 5, 7, 11-17, 53-55.) The mere fact of destruction, however, would permit a disappointed litigant to sue the prevailing party for spoliation, and in many cases the issue of the defendant\u2019s purpose in destroying the evidence, like many other issues turning on intent and state of mind, could only be resolved at trial. In this case, for example, plaintiff contends that \u201ca trier of fact could easily find intentional spoliation of evidence\u201d from the mere fact that defendant hospital no longer possesses the records in question.\nMoreover, if, as plaintiff seeks to do here, a spoliation tort cause of action were tried jointly with the claims in the underlying action, a significant potential for jury confusion and inconsistency would arise. The jury in such a case logically would first consider the underlying claims; for if it awards the spoliation victim complete relief on the underlying claims, then the spoliation has caused no harm to the spoliation victim\u2019s position in the underlying litigation. In doing so, the jury would consider any acts of spoliation by applying the evidentiary inference of Evidence Code section 413. If the jury rejects the spoliation victim\u2019s position on the underlying claims, it has either rejected application of the evidentiary inference to the case before it (e.g., because the spoliation victim has not demonstrated that the spoliation was intentional), or has determined that, even applying the inference in favor of the spoliation victim, the other evidence in the case compels a different result. The jury would then consider and decide the spoliation tort claim; in doing so, however, it would necessarily be reconsidering its adjudication that either no intentional spoliation occurred or that the spoliated evidence would not have led to a different result. At the least, this would be confusing to the jury; at most, it would lead to inconsistent results.\nOn the other hand, pursuing a spoliation tort remedy in a proceeding separate from the underlying action would result in duplicative proceedings without avoiding the potential for inconsistent results. The spoliation action would require a \u201cretrial within a trial,\u201d for all of the evidence in the underlying action would have to be presented again so that the spoliation jury could determine what effect the spoliated evidence would have ha.d in light of all the other evidence. (Federated Mut. v. Litchfield Prec. Comp., supra, 456 N.W.2d 434, 438; 2 Dobbs, Law of Remedies (2d ed. 1993) \u00a7 6.6(2), p. 139 [\u201cIn some cases proof adequate to show prospective economic loss with reasonable certainty may entail a very elaborate presentation which is a burden to the courts. For instance, in a spoliation of evidence claim, the plaintiff can only prove the loss of his personal injury case by showing that the evidence the defendant lost or altered would have resulted in a favorable verdict at certain fixed damages; and this in turn can only be shown by presenting to the jury in the [spoliation] case all of the proof that would have gone to the jury in the personal injury trial.\u201d].) This duplication of effort would be burdensome both to the parties and to the judicial system, and it would also produce an even greater risk of inconsistent results than would deciding a spoliation tort cause of action as part of the underlying litigation.\nNor would an intentional first party spoliation tort cause of action offset these costs by significantly increasing deterrence of the destruction of evidence beyond that afforded by existing remedies. It seems dubious that a tort remedy would increase the frequency with which destruction comes to light and thereby increase deterrence. As discussed above, the motive and opportunity to discover instances of spoliation are at their greatest during discovery in the underlying action. There is no reason to conclude that instances of spoliation that remain hidden during discovery in the underlying action would come to light afterward solely by reason of the existence of a tort remedy. Nor, given the uncertainty of harm from acts of evidence destruction, would a tort remedy increase deterrence by more accurately compensating the spoliation victim and thus reducing the benefit to the spoliator.\nConclusion\nAs we noted at the outset, the intentional spoliation of evidence by a party to the litigation to which it is relevant is an unqualified wrong. We conclude, however, that it is the rare case in which a tort remedy for an intentionally caused harm is not appropriate. The remedies already available in first party spoliation cases to the spoliation victim, especially the evidentiary inference provided by Evidence Code section 413 and the discovery remedies of Code of Civil Procedure section 2023, provide a substantial deterrent to acts of spoliation, and substantial protection to the spoliation victim. Given that existing remedies will in most cases be effective at ensuring that the issues in the underlying litigation are fairly decided, whatever incremental additional benefits a tort remedy might create are outweighed by the policy considerations and costs described above. By opening up the decision on the merits of the underlying causes of action to speculative reconsideration regarding how the presence of the spoliated evidence might have changed the outcome, a tort remedy would not only create a significant risk of erroneous findings of spoliation liability but would impair the fundamental interest in the finality of adjudication and the stability of judgments.\nAccordingly, we hold that there is no tort remedy for the intentional spoliation of evidence by a party to the cause of action to which the spoliated evidence is relevant, in cases in which, as here, the spoliation victim knows or should have known of the alleged spoliation before the trial or other decision on the merits of the underlying action. We reverse the decision of the Court of Appeal denying the petition for a writ of mandate and remand the cause with directions to that court to issue a writ instructing the trial court to vacate its order granting plaintiff leave to file his third amended complaint.\nGeorge, C. J., Mosk, J., Werdegar, J., Chin, J., and Brown, J., concurred.\nContrary to plaintiff\u2019s contention, we did not recognize the existence of a spoliation tort remedy in Williams v. State of California (1983) 34 Cal.3d 18 [192 Cal.Rptr. 233, 664 P.2d 137]. There, a person injured in an auto accident claimed that law enforcement officers who responded to the accident were negligent for failing to gather and preserve evidence for that person\u2019s use in civil litigation against the responsible party. We held that the officers had no tort duty to gather evidence on the injured person\u2019s behalf, noting that the officers had not voluntarily assumed any responsibility to do so and that there was no special relationship between the injured person and the officers. (Id. at pp. 27-28.)\nNor do we find the concurrence\u2019s arguments for refusing to reach the issue persuasive. There are sound policy reasons supporting our discretion to consider all of the issues presented by a case, and we have used this discretion in the past to resolve issues of public importance. For example, in an opinion authored by Justice Baxter, we concluded in Dix v. Superior Court (1991) 53 Cal.3d 442 [279 Cal.Rptr. 834, 807 P.2d 1063] that the party who had commenced the proceedings we were reviewing lacked standing to bring those proceedings, and that the judgment should therefore be reversed and the action dismissed; we recognized that the conclusion that standing was lacking was all that was \u201cnecessary to our holding.\u201d {Id. at p. 454.) We nonetheless exercised our \u201cdiscretion\u201d to decide on the merits the other issue presented in the case because the issue was \u201csignificant\u201d and \u201cfully briefed,\u201d notwithstanding that there was no party properly before us raising the issue. {Ibid.) It is a greater departure from ordinary procedure to decide, as in Dix, an issue on the merits when the action itself is defective and is dismissed because the party bringing it lacks standing, than it is to decide in an action properly before us a dispositive issue not raised in the Court of Appeal. Nor is Dix distinguishable, as the concurrence maintains, merely because there we decided several issues rather than just one. Moreover, the issue of whether a cause of action is stated is not waived by the failure to raise it in the trial court, and it may be raised for the first time on appeal. (See Code Civ. Proc., \u00a7 430.80, subd. (a); Goodley v. Sullivant (1973) 32 Cal.App.3d 619, 625-626 [108 Cal.Rptr. 451]; 5 Witkin, Cal. Procedure (4th ed. 1997) Pleading, \u00a7 911, p. 370 [failure to state a cause of action \u201cmay be raised at any time at the trial or on appeal\u201d]; 9 Witkin, Cal. Procedure, supra, Appeal, \u00a7 398, p. 450.)\nThe concurrence also attempts to distinguish Fisher v. City of Berkeley, supra, 37 Cal.3d 644, by suggesting that the subsequent revision to section 12, subdivision (c) of article VI of the California Constitution, which authorizes us to review decisions by the Courts of Appeal, \u00bb greatly circumscribed the scope of this court\u2019s jurisdiction, limiting us to deciding only the correctness of those grounds on which the Court of Appeal bases its decision. We have never so construed that provision. In any event, here we do decide the same ultimate question as did the trial court and the Court of Appeal: whether plaintiff was properly permitted to amend his complaint to add a claim for punitive damages based on defendant\u2019s alleged spoliation of evidence. We consider only a different argument bearing on that question: whether such a claim is defective as a matter of law, making the order granting leave to amend erroneous, because there is no cause of action for intentional first party spoliation. Nor is our conclusion that no tort exists dictum, for it is the ground on which we decide that the trial court\u2019s order granting leave to amend was erroneous.\nFinally, after maintaining that the issue we should decide is the applicability of Code of Civil Procedure section 425.13 to punitive damages claims based on spoliation of alleged medical malpractice evidence, the concurrence unaccountably fails to decide it. Instead, the concurrence erroneously asserts that this case can be resolved by determining the sufficiency of plaintiff\u2019s evidentiary showing under section 425.13 without deciding whether section 425.13 applies to plaintiff\u2019s punitive damages claim: \u201cAssuming, but not deciding, that section 425.13 applies to the spoliation cause of action, I do not believe that [plaintiff\u2019s] showing is adequate to demonstrate a substantial probability that he will prevail . . . .\u201d (Cone. opn. of Baxter, J., post, at p. 23, italics added.) The concurrence\u2019s reasoning is defective because plaintiff has no obligation to make such an evidentiary showing at the pleading stage unless section 425.13 does apply. Thus, the concurrence fails to decide an issue necessary to its proposed resolution of this case: whether section 425.13 applies to plaintiff\u2019s punitive damages claim.\nIt is here that we part company with the court in Smith v. Superior Court, supra, 151 Cal.App.3d 491, the first California case to recognize the tort of spoliation. In concluding that the uncertainty of the spoliation victim\u2019s damages was no barrier.to creating a tort remedy for spoliation, the Smith court failed to clearly distinguish between uncertainty as to the fact of harm and uncertainty as to the amount of damage. (See Federated Mut. v. Litchfield Prec. Comp. (Minn. 1990) 456 N.W.2d 434, 438 [criticizing Smith on this ground].) While courts in many contexts have upheld determinations of the amount of damages even where the evidence of the amount of damage is very thin, they have been careful to distinguish uncertainty in the amount of damage from uncertainty in the fact of harm. (See, e.g., Stott v. Johnston (1951) 36 Cal.2d 864, 875 [229 P.2d 348, 28 A.L.R.2d 580]; Ventura County Humane Society v. Holloway (1974) 40 Cal.App.3d 897, 907 [115 Cal.Rptr. 464] [\u201cAs often emphasized, it is the uncertainty as to the fact of damage rather than its amount which negatives the existence of a cause of action . . . .\u201d]; Engle v. City of Oroville (1965) 238 Cal.App.2d 266, 272-273 [47 Cal.Rptr. 630].)\nWe do not decide here whether a tort cause of action for spoliation should be recognized in cases of \u201cthird party\u201d spoliation (spoliation by a nonparty to any cause of action to which the evidence is relevant) or in cases of first party spoliation in which the spoliation victim neither knows nor should have known of the spoliation until after a decision on the merits of the underlying action.\nWe disapprove of Willard v. Caterpillar, Inc., supra, 40 Cal.App.4th 892 and Smith v. Superior Court, supra, 151 Cal.App.3d 491 to the extent they are inconsistent with our decision here.",
+        "type": "majority",
+        "author": "KENNARD, J."
+      },
+      {
+        "text": "BAXTER, J.\nI concur in the judgment.\nIf the issue addressed by the majority were properly before the court I might well join my colleagues in concluding that we should not recognize a spoliation of evidence tort. I cannot do so, however, because I am not persuaded that the issue was properly raised in the petition for review which this court granted.\nThis matter arises on a petition for writ of mandate by Cedars-Sinai Medical Center (Cedars-Sinai). That petition asked the Court of Appeal to order the Los Angeles County Superior Court to set aside an order granting plaintiffs in the underlying spoliation action leave to add a punitive damages claim. Cedars-Sinai argued that Code of Civil Procedure section 425.13 applied to the tort action, making court permission to add the claim necessary, and that real party in interest Kristopher Schon Bowyer (Bowyer) failed to make the evidentiary showing required by section 425.13. Other than a general prayer for such further relief as the Court of Appeal deemed proper, the only relief sought was a writ compelling the trial court to vacate the order granting Bowyer\u2019s motion for leave to file his third amended complaint and to enter an order denying that motion. The only argument made in support of the petition for writ of mandate was that section 425.13 was not satisfied only by the affidavits of Bowyer\u2019s counsel that they believed the loss of fetal monitoring strips they sought in discovery was caused by the deliberate conduct of Cedars-Sinai.\nBowyer opposed the petition. He argued that section 425.13 was inapplicable as his spoliation claim did not arise out of the professional negligence of Cedars-Sinai employees, but if the section were applicable the petition should nonetheless be denied because the circumstantial evidence he offered in support of the motion to amend was sufficient to substantiate his punitive damages claim. The Court of Appeal summarily denied the petition for writ of mandate and Cedars-Sinai sought review of the denial in this court. On November 2, 1995, this court granted review and transferred the matter to the Court of Appeal with directions to decide the merits of those arguments. The Court of Appeal did so and again denied relief. Cedars-Sinai again sought review in this court, and for the first time added a claim that, if section 425.13 was not applicable, this court should consider whether a separate cause of action for spoliation of evidence should be permitted.\nI do not agree with the majority that this issue may or should be considered in this procedural context. A petition for writ of mandate lies to compel a lower court to perform \u201can act which the law specially enjoins.\u201d (\u00a7 1085.) This court has long construed section 1085 as authorizing review of asserted abuse of discretion by a lower court in making an interlocutory order. (See 8 Witkin, Cal. Procedure (4th ed. 1997) Extraordinary Writs, \u00a7 99, p. 889.) Thus, when there is no other adequate remedy, mandamus is available to review rulings on the pleadings when an issue of sufficient importance to warrant extraordinary relief is presented. (Babb v. Superior Court (1971) 3 Cal.3d 841, 851 [92 Cal.Rptr. 179, 479 P.2d 379]; 8 Witkin, supra, at \u00a7\u00a7 106, 107, pp. 894-895.) When this court returned the matter to the Court of Appeal with directions to consider the merits of the petition for writ of mandate, we implicitly determined that the questions of applicability of section 425.13 and sufficiency of the evidentiary showing were sufficiently important to warrant pretrial review of those questions by extraordinary writ and that Cedars-Sinai had no other adequate remedy from the order granting leave to amend the complaint to add a claim for punitive damages. However, the section 425.13 issues were the only issues raised by the petition for writ of mandamus, this court\u2019s order returning the matter to the Court of Appeal, and the Court of Appeal opinion. Moreover, the only dispositions available in this mandate proceeding are denial of the petition for writ of mandate or issuance of a peremptory writ directing the superior court to set aside its order granting leave to amend the complaint. (See generally, Palma v. U.S. Industrial Fasteners, Inc. (1984) 36 Cal.3d 171 [203 Cal.Rptr. 626, 681 P.2d 893].) The majority recognizes this, as the judgment of this court orders only that the Court of Appeal issue a writ directing the superior court to set aside that order. Bowyer\u2019s existing complaint will not be affected in any way by denial of the right to amend to add a punitive damages claim. This court\u2019s discussion of the viability of the spoliation cause of action itself is, therefore, dicta.\nThe majority attempts to justify reaching out to decide an issue not raised in the superior court or presented by the petition for writ of mandamus on the ground that this court\u2019s power of review extends to the entire case. California Rules of Court, rule 29(a) (rule 29(a)), on which the majority relies, does not support the action taken here, however. The rule implements article VI, section 12 of the California Constitution which grants review jurisdiction to this court. Rule 29(a) may not, and does not, expand that constitutional grant of jurisdiction. Under article VI, section 12, this court reviews the decision of the Court of Appeal for error. The decision of the Court of Appeal here may have erred in concluding that leave to amend was properly granted, but it did not address and thus did not err in any holding addressing the viability of the spoliation claim itself.\nPrior to 1985 when this court granted a petition for hearing after the Court of Appeal decided a matter, the Court of Appeal order or opinion ceased to exist and the matter before it was transferred to this court for decision anew. Fisher v. City of Berkeley (1984) 37 Cal.3d 644 [209 Cal.Rptr. 682, 693 P.2d 261], which the majority suggests supports their action, was decided prior to the 1985 change in this court\u2019s review jurisdiction. Under the pre-1985 practice, if the matter before the Court of Appeal was an appeal from a superior court judgment, the entire appeal was before this court. All issues properly raised by the parties to the appeal and any additional issues on which this court requested additional briefing might be addressed. Fisher reflects this pre-1985 practice.\nIn 1984, however, article VI, section 12 of the California Constitution was amended. As a result of that amendment, after the operative date, May 6, 1985, the court reviews the decision of the Court of Appeal. It no longer reviews the judgment of the superior court for error as it does not transfer to itself and decide the appeal. The same is trae in writ proceedings. We review only the decision of the Court of Appeal which disposes of the writ petition. Thus the question before us in this matter is whether the Court of Appeal properly determined that the petition for writ of mandate to set aside the superior court order permitting amendment of Bowyer\u2019s complaint to add a claim of punitive damages should be denied. Whether the complaint itself states a cause of action is not encompassed within that question.\nHowever, assuming arguendo that this court may still reach out in an appeal and request briefing on an issue related to the propriety of a superior court judgment that was not raised in the Court of Appeal by the parties, it may not do so in this writ proceeding. There is as yet no judgment in the superior court. The only superior court action under review is an interlocutory order granting leave to amend a complaint. Even were the petition for writ of mandate itself before this court as an original petition, rather than the Court of Appeal decision, whether the superior court erred in permitting amendment of the complaint to add the punitive damage claim would be the only question presented. Whether the trial court properly granted a motion for leave to amend a complaint has nothing to do with whether the complaint states a cause of action, the issue the majority addresses. It is irrelevant therefore that the viability of a cause of action may be raised on appeal. This writ of mandate is not an appeal. It addresses only the propriety of an interlocutory order, and the only relief available to the petitioner is a writ setting aside that order. The underlying complaint is unaffected.\nThe majority offer as further justification for this unprecedented departure from past procedure an assertion that it would have been futile for Cedars-Sinai to argue in the superior court that the spoliation cause of action should not be recognized because the superior court was bound by contrary Court of Appeal authority. I am not persuaded that the existence of contrary authority excuses a litigant from compliance with applicable procedural rales. For instance, a litigant who plans to argue that a case which governs admission or exclusion of evidence should be reconsidered is not excused from objecting to admission or making an offer of proof in the trial court. The party must do so regardless of the contrary authority in order to preserve the issue for appeal. Even were that not the rale there is no excuse for failing to raise the issue in the Court of Appeal, which was not bound by prior precedent to reject the argument. A Court of Appeal panel is free to disagree with a decision by another panel, division, or district, and may even reconsider its own prior decisions. Cedars-Sinai could and should have made its argument that the spoliation cause of action should not be recognized in the Court of Appeal.\nCedars-Sinai may well have recognized, however, as the majority does not, that attempting to assert that the complaint failed to state a cause of action in a petition for writ of mandate challenging an interlocutory order granting leave to add a punitive damages claim to a complaint would have been futile for an entirely different reason. The Legislature has provided the means by which such claims are to be raised\u2014by demurrer (\u00a7 430.10, subd. (c)), by motion for judgment on the pleadings (\u00a7 438, subd. (c)(B)(ii)), by motion for summary judgment (\u00a7 437c), and by appeal (\u00a7 430.80). By entertaining the claim in this mandate proceeding which does not seek review of a ruling made in any of those statutorily authorized means of raising the issue, the majority creates a nonstatutory procedure which relieves a defendant from compliance with the statutes and procedural rules otherwise applicable. It is not enough to say, as does the majority, that it is proper to consider the issue in this proceeding because it could be raised on appeal. The Legislature has also expressly provided that there may be no appeal from interlocutory orders such as this. (\u00a7 904.1.) Review would be available, and may yet be available, by petition for writ of mandate if Cedars-Sinai makes its claim by demurrer, motion for judgment on the pleadings, or summary judgment. It is not available here, however.\nFinally, Dix v. Superior Court (1991) 53 Cal.3d 442 [279 Cal.Rptr. 834, 807 P.2d 1063], to which the majority seeks to analogize its action here, is easily distinguished. There the only issue raised by petition for writ of mandate, an issue that was addressed by the Court of Appeal, was whether the trial court had authority to recall the sentence imposed on the real party in interest and substitute a new sentence. Because the real party in interest challenged the standing of the petitioner to seek the relief sought, the Court of Appeal also addressed that issue, concluding that standing existed. Although our conclusion that the petitioner lacked standing to challenge the superior court action could have disposed of the matter, we elected to address both of the issues which were raised in and resolved by the Court of Appeal. Doing so was unquestionably proper under California Constitution article VI, section 12, and rule 29(a). In Dix, as the majority recognizes (maj. opn., ante, at p. 7, fn. 2), we decided other issues presented in that case. Here the majority decides an issue not presented in the case, does so in dicta, and renders a judgment that has no present effect on the underlying litigation.\nI nonetheless concur in the judgment insofar as it directs the Court of Appeal to order the superior court to set aside the order granting Bowyer leave to amend his complaint. Section 425.13, subdivision (a) permits a trial court to approve a punitive damage claim against a health care provider only if the affidavits in support of a motion to amend to add the claim demonstrate \u201cthat there is a substantial probability that the plaintiff will prevail on the claim pursuant to section 3294 of the Civil Code.\u201d Subdivision (a) of Civil Code section 3294 permits exemplary (punitive) damages in tort actions if clear and convincing evidence is produced to establish that the defendant is guilty of oppression, fraud, or malice. It also provides, however: \u201c(b) An employer shall not be liable for damages pursuant to subdivision (a), based upon acts of an employee of the employer, unless the employer had advance knowledge of the unfitness of the employee and employed him or her with a conscious disregard of the right or safety of others or authorized or ratified the wrongful conduct for which the damages are awarded or was personally guilty of oppression, fraud, or malice. With respect to a corporate employer, the advance knowledge and conscious disregard, authorization, ratification or act of oppression, fraud, or malice must be on the part of an officer, director, or managing agent of the corporation.\u201d (Italics added.)\nCedars-Sinai is a corporation. Assuming, but not deciding, that section 425.13 applies to the spoliation cause of action, I do not believe that Bowyer\u2019s showing is adequate to demonstrate a substantial probability that he will prevail either on his claim that the records he seeks were lost or destroyed under circumstances that rise to the level of \u201coppression, fraud, or malice,\u201d or to demonstrate that a corporate officer, director, or managing agent was involved in any way in the loss or destruction of the records sought by plaintiff.\nAll statutory references are to the Code of Civil Procedure unless otherwise indicated.\nSection 425.13 provides in pertinent part: \u201c(a) In any action for damages arising out of the professional negligence of a health care provider, no claim for punitive damages shall be included in a complaint or other pleading unless the court enters an order allowing an amended pleading that includes a claim for punitive damages to be filed. The court may allow the filing of an amended pleading claiming punitive damages on a motion by the party seeking the amended pleading and on the basis of the supporting and opposing affidavits presented that the plaintiff has established that there is a substantial probability that the plaintiff will prevail on the claim pursuant to Section 3294 of the Civil Code. . . .\u201d\nRule 29(a) does not purport to grant any greater review jurisdiction than that vested in this court by article VI, section 12. Rule 29(a) provides: \u201cReview by the Supreme Court of a decision of a Court of Appeal will be ordered (1) where it appears necessary to secure uniformity of decision or the settlement of important questions of law; (2) where the Court of Appeal was without jurisdiction of the cause; or (3) where, because of disqualification or other reason, the decision of the Court of Appeal lacks the concurrence of the required majority of qualified judges.\u201d (Italics added.)\nThis court continues to have original appellate jurisdiction when a sentence of death has been pronounced. (Cal. Const., art. VI, \u00a7 11.)",
+        "type": "concurrence",
+        "author": "BAXTER, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "O\u2019Flaherty & Belgum, O\u2019Flaherty, Cross, Martinez, Ovando & Hatton and Robert M. Dato for Petitioner.",
+      "Paul N. Halvonik, Fred J. Hiestand, Marcus M. Kaufman, Musick, Peeler & Garrett, R. Joseph De Briyn, Harry W. R. Chamberlain II, Horvitz & Levy, David S. Ettinger and Julie L. Woods as Amici Curiae on behalf of Petitioner.",
+      "No appearance for Respondent.",
+      "Nathaniel J. Friedman, Howard Smith, Alik Segal and R. Wayne Patterson for Real Party in Interest.",
+      "Ian Herzog, Douglas Devries, Roland Wrinkle, Tony Tanke, Leonard Sacks, William D. Turley, Mary E. Alexander, Bruce Broillet, Steven J. Kleifield, David Casey, Harvey Levine, David A. Rosen and Robert B. Steinberg as Amici Curiae on behalf of Real Party in Interest."
+    ],
+    "corrections": "",
+    "head_matter": "[No. S048596.\nMay 11, 1998.]\nCEDARS-SINAI MEDICAL CENTER, Petitioner, v. THE SUPERIOR COURT OF LOS ANGELES COUNTY, Respondent; KRISTOPHER SCHON BOWYER, a Minor, etc., Real Party in Interest.\nCounsel\nO\u2019Flaherty & Belgum, O\u2019Flaherty, Cross, Martinez, Ovando & Hatton and Robert M. Dato for Petitioner.\nPaul N. Halvonik, Fred J. Hiestand, Marcus M. Kaufman, Musick, Peeler & Garrett, R. Joseph De Briyn, Harry W. R. Chamberlain II, Horvitz & Levy, David S. Ettinger and Julie L. Woods as Amici Curiae on behalf of Petitioner.\nNo appearance for Respondent.\nNathaniel J. Friedman, Howard Smith, Alik Segal and R. Wayne Patterson for Real Party in Interest.\nIan Herzog, Douglas Devries, Roland Wrinkle, Tony Tanke, Leonard Sacks, William D. Turley, Mary E. Alexander, Bruce Broillet, Steven J. Kleifield, David Casey, Harvey Levine, David A. Rosen and Robert B. Steinberg as Amici Curiae on behalf of Real Party in Interest."
+  },
+  "file_name": "0001-01",
+  "first_page_order": 23,
+  "last_page_order": 45
+}

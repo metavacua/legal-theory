@@ -1,0 +1,776 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <act name="wageOrder">
+    <meta>
+      <identification source="#editor">
+        <FRBRWork>
+          <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/!main"/>
+          <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001"/>
+          <FRBRalias name="ccr" value="Cal. Code Regs., tit. 8, § 11150"/>
+          <FRBRdate date="2002-01-01" name="effective"/>
+          <FRBRauthor href="#iwc"/>
+          <FRBRcountry value="us-ca"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/!main"/>
+          <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01"/>
+          <FRBRdate date="2027-01-01" name="effective"/>
+          <FRBRauthor href="#iwc"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/!main.xml"/>
+          <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/main.xml"/>
+          <FRBRdate date="2026-12-26" name="transformation"/>
+          <FRBRauthor href="#editor"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#editor">
+        <TLCOrganization eId="iwc" href="/akn/ontology/organizations/us-ca/iwc" showAs="Industrial Welfare Commission"/>
+        <TLCPerson eId="editor" href="/akn/ontology/persons/mclean" showAs="Ian D.L.N. McLean"/>
+      </references>
+      <notes source="#editor">
+        <note eId="note_source">
+          <p>Text of IWC Form 1115 (Rev. 12/2026), https://www.dir.ca.gov/IWC/IWCArticle15.pdf, SHA-256 bce7d34f5bbfe3d7c5faa239053350e8ec8eb763988610a9ef7a9d22ecefc907: the executive, administrative and professional exemptions of Section 1(A), the definitions of Section 2 that bear on them, and Sections 13 to 21, which still apply to exempt employees, without Section 15(B), which concerns overtime. The notice, Sections 1(B) to 1(D), the other definitions, and Sections 3 to 12 are left out.</p>
+        </note>
+        <note eId="note_wages">
+          <p>Editor’s note (unofficial): see the editor’s notes attached to this document, Part 4 (pay floors) and Part 5 (a valid salary).</p>
+        </note>
+      </notes>
+    </meta>
+    <preface>
+      <p><docStatus>Unofficial text</docStatus>: a selection from the official order; not an official publication of the State of California.</p>
+      <p><docAuthority>INDUSTRIAL WELFARE COMMISSION</docAuthority></p>
+      <p><docNumber>ORDER NO. 15-2001</docNumber></p>
+      <p>REGULATING</p>
+      <p><docTitle>WAGES, HOURS AND WORKING CONDITIONS IN THE HOUSEHOLD OCCUPATIONS</docTitle></p>
+      <p>(Order No. 15-2001, Effective 1-1-2001, as amended. Sections 4(A) and 10(C) amended and republished by the Department of Industrial Relations, effective January 1, 2027, pursuant to SB 3 (Chapter 4, Statutes of 2016), and section 1182.13 of the Labor Code. Section 1(A) amended pursuant to section 515.5(a)(4) of the Labor Code. Section 6 amended pursuant to SB 639 (Ch. 339, Stats. 2021).)</p>
+    </preface>
+    <body>
+      <section eId="sec_1">
+        <num>1.</num>
+        <heading>APPLICABILITY OF ORDER</heading>
+        <intro>
+          <p>This order shall apply to all persons employed in household occupations whether paid on a time, piece rate, commission, or other basis, unless such occupation is performed for an industry covered by an industry order of this Commission, except that:</p>
+        </intro>
+        <subsection eId="sec_1__subsec_A">
+          <num>(A)</num>
+          <intro>
+            <p>Provisions of Sections 3 through 12 of this order shall not apply to persons employed in administrative, executive, or professional capacities. The following requirements shall apply in determining whether an employee’s duties meet the test to qualify for an exemption from those sections:</p>
+          </intro>
+          <paragraph eId="sec_1__subsec_A__para_1">
+            <num>(1)</num>
+            <heading>Executive Exemption</heading>
+            <intro>
+              <p>A person employed in an executive capacity means any employee:</p>
+            </intro>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_a">
+              <num>(a)</num>
+              <content>
+                <p>Whose duties and responsibilities involve the management of the enterprise in which they are employed or of a customarily recognized department or subdivision thereof; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_b">
+              <num>(b)</num>
+              <content>
+                <p>Who customarily and regularly directs the work of two or more other employees therein; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_c">
+              <num>(c)</num>
+              <content>
+                <p>Who has the authority to hire or fire other employees or whose suggestions and recommendations as to the hiring or firing and as to the advancement and promotion or any other change of status of other employees will be given particular weight; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_d">
+              <num>(d)</num>
+              <content>
+                <p>Who customarily and regularly exercises discretion and independent judgment; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_e">
+              <num>(e)</num>
+              <content>
+                <p>Who is primarily engaged in duties which meet the test of the exemption. The activities constituting exempt work and non-exempt work shall be construed in the same manner as such items are construed in the following regulations under the Fair Labor Standards Act effective as of the date of this order: 29 C.F.R. Sections 541.102, 541.104-111, and 541.115-116. Exempt work shall include, for example, all work that is directly and closely related to exempt work and work which is properly viewed as a means for carrying out exempt functions. The work actually performed by the employee during the course of the workweek must, first and foremost, be examined and the amount of time the employee spends on such work, together with the employer’s realistic expectations and the realistic requirements of the job, shall be considered in determining whether the employee satisfies this requirement.</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_1__subpara_f">
+              <num>(f)</num>
+              <content>
+                <p>Such an employee must also earn a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. Full-time employment is defined in Labor Code Section 515(c) as 40 hours per week.<noteRef href="#note_wages" marker="*"/></p>
+              </content>
+            </subparagraph>
+          </paragraph>
+          <paragraph eId="sec_1__subsec_A__para_2">
+            <num>(2)</num>
+            <heading>Administrative Exemption.</heading>
+            <intro>
+              <p>A person employed in an administrative capacity means any employee:</p>
+            </intro>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_a">
+              <num>(a)</num>
+              <intro>
+                <p>Whose duties and responsibilities involve either:</p>
+              </intro>
+              <clause eId="sec_1__subsec_A__para_2__subpara_a__clause_i">
+                <num>(i)</num>
+                <content>
+                  <p>The performance of office or non-manual work directly related to management policies or general business operations of their employer or their employer’s customers; or</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_2__subpara_a__clause_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The performance of functions in the administration of a school system, or educational establishment or institution, or of a department or subdivision thereof, in work directly related to the academic instruction or training carried on therein; and</p>
+                </content>
+              </clause>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_b">
+              <num>(b)</num>
+              <content>
+                <p>Who customarily and regularly exercises discretion and independent judgment; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_c">
+              <num>(c)</num>
+              <content>
+                <p>Who regularly and directly assists a proprietor, or an employee employed in a bona fide executive or administrative capacity (as such terms are defined for purposes of this section); or</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_d">
+              <num>(d)</num>
+              <content>
+                <p>Who performs under only general supervision work along specialized or technical lines requiring special training, experience, or knowledge; or</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_e">
+              <num>(e)</num>
+              <content>
+                <p>Who executes under only general supervision special assignments and tasks; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_f">
+              <num>(f)</num>
+              <content>
+                <p>Who is primarily engaged in duties which meet the test of the exemption. The activities constituting exempt work and non-exempt work shall be construed in the same manner as such terms are construed in the following regulations under the Fair Labor Standards Act effective as of the date of this order 29 C.F.R. Sections 541.201-205, 541.207-208, 541.210, and 541.215. Exempt work shall include, for example, all work that is directly and closely related to exempt work and work which is properly viewed as a means for carrying out exempt functions. The work actually performed by the employee during the course of the workweek must, first and foremost, be examined and the amount of time the employee spends on such work, together with the employer’s realistic expectations and the realistic requirements of the job, shall be considered in determining whether the employee satisfies this requirement.</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_2__subpara_g">
+              <num>(g)</num>
+              <content>
+                <p>Such employee must also earn a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment. Full-time employment is defined in Labor Code Section 515(c) as 40 hours per week.<noteRef href="#note_wages" marker="*"/></p>
+              </content>
+            </subparagraph>
+          </paragraph>
+          <paragraph eId="sec_1__subsec_A__para_3">
+            <num>(3)</num>
+            <heading>Professional Exemption</heading>
+            <intro>
+              <p>A person employed in a professional capacity means any employee who meets all of the following requirements:</p>
+            </intro>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_a">
+              <num>(a)</num>
+              <content>
+                <p>Who is licensed or certified by the State of California and is primarily engaged in the practice of one of the following recognized professions: law, medicine, dentistry, optometry, architecture, engineering, teaching, or accounting; or</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_b">
+              <num>(b)</num>
+              <intro>
+                <p>Who is primarily engaged in an occupation commonly recognized as a learned or artistic profession. For the purposes of this subsection, “learned or artistic profession” means an employee who is primarily engaged in the performance of:</p>
+              </intro>
+              <clause eId="sec_1__subsec_A__para_3__subpara_b__clause_i">
+                <num>(i)</num>
+                <content>
+                  <p>Work requiring knowledge of an advanced type in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction and study, as distinguished from a general academic education and from an apprenticeship, and from training in the performance of routine mental, manual, or physical processes, or work that is an essential part of or necessarily incident to any of the above work; or</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_b__clause_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Work that is original and creative in character in a recognized field of artistic endeavor (as opposed to work which can be produced by a person endowed with general manual or intellectual ability and training), and the result of which depends primarily on the invention, imagination, or talent of the employee or work that is an essential part of or necessarily incident to any of the above work; and</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_b__clause_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>Whose work is predominantly intellectual and varied in character (as opposed to routine mental, manual, mechanical, or physical work) and is of such character that the output produced or the result accomplished cannot be standardized in relation to a given period of time.</p>
+                </content>
+              </clause>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_c">
+              <num>(c)</num>
+              <content>
+                <p>Who customarily and regularly exercises discretion and independent judgment in the performance of duties set forth in subparagraphs (a) and (b).</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_d">
+              <num>(d)</num>
+              <content>
+                <p>Who earns a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment.<noteRef href="#note_wages" marker="*"/></p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_e">
+              <num>(e)</num>
+              <content>
+                <p>Subparagraph (b) above is intended to be construed in accordance with the following provisions of federal law as they existed as of the date of this order: 29 C.F.R. Sections 541.207, 541.301(a)-(d), 541.302, 541.306, 541.307, 541.308, and 541.310.</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_f">
+              <num>(f)</num>
+              <content>
+                <p>Notwithstanding the provisions of this subparagraph, pharmacists employed to engage in the practice of pharmacy, and registered nurses employed to engage in the practice of nursing, shall not be considered exempt professional employees, nor shall they be considered exempt from coverage for the purposes of this subparagraph unless they individually meet the criteria established for exemption as executive or administrative employees.</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_g">
+              <num>(g)</num>
+              <intro>
+                <p>Subparagraph (f) above shall not apply to the following advanced practice nurses:</p>
+              </intro>
+              <clause eId="sec_1__subsec_A__para_3__subpara_g__clause_i">
+                <num>(i)</num>
+                <content>
+                  <p>Certified nurse midwives who are primarily engaged in performing duties for which certification is required pursuant to Article 2.5 (commencing with Section 2746) of Chapter 6 of Division 2 of the Business and Professions Code.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_g__clause_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Certified nurse anesthetists who are primarily engaged in performing duties for which certification is required pursuant to Article 7 (commencing with Section 2825) of Chapter 6 of Division 2 of the Business and Professions Code.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_g__clause_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>Certified nurse practitioners who are primarily engaged in performing duties for which certification is required pursuant to Article 8 (commencing with Section 2834) of Chapter 6 of Division 2 of the Business and Professions Code.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_g__clause_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>Nothing in this subparagraph shall exempt the occupations set forth in clauses (i), (ii), and (iii) from meeting the requirements of subsection 1(A)(3)(a)-(d) above.</p>
+                </content>
+              </clause>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_h">
+              <num>(h)</num>
+              <intro>
+                <p>Except, as provided in subparagraph (i), an employee in the computer software field who is paid on an hourly basis shall be exempt, if all of the following apply:</p>
+              </intro>
+              <clause eId="sec_1__subsec_A__para_3__subpara_h__clause_i">
+                <num>(i)</num>
+                <content>
+                  <p>The employee is primarily engaged in work that is intellectual or creative and requires the exercise of discretion and independent judgment.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_h__clause_ii">
+                <num>(ii)</num>
+                <content>
+                  <blockList eId="sec_1__subsec_A__para_3__subpara_h__clause_ii__list_1">
+                    <listIntroduction>The employee is primarily engaged in duties that consist of one or more of the following:</listIntroduction>
+                    <item eId="sec_1__subsec_A__para_3__subpara_h__clause_ii__list_1__item_1">
+                      <num>–</num>
+                      <p>The application of systems analysis techniques and procedures, including consulting with users, to determine hardware, software, or system functional specifications.</p>
+                    </item>
+                    <item eId="sec_1__subsec_A__para_3__subpara_h__clause_ii__list_1__item_2">
+                      <num>–</num>
+                      <p>The design, development, documentation, analysis, creation, testing, or modification of computer systems or programs, including prototypes, based on and related to user or system design specifications.</p>
+                    </item>
+                    <item eId="sec_1__subsec_A__para_3__subpara_h__clause_ii__list_1__item_3">
+                      <num>–</num>
+                      <p>The documentation, testing, creation, or modification of computer programs related to the design of software or hardware for computer operating systems.</p>
+                    </item>
+                  </blockList>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_h__clause_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>The employee is highly skilled and is proficient in the theoretical and practical application of highly specialized information to computer systems analysis, programming, and software engineering. A job title shall not be determinative of the applicability of this exemption.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_h__clause_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>The employee’s hourly rate of pay is not less than sixty-one dollars and three cents ($61.03), effective January 1, 2027 The Office of the Director, Department of Industrial Relations shall adjust this pay rate on October 1 of each year to be effective on January 1 of the following year by an amount equal to the percentage increase in the California Consumer Price Index for Urban Wage Earners and Clerical Workers.<authorialNote marker="1" placement="bottom" eId="sec_1__subsec_A__para_3__subpara_h__clause_iv__authorialNote_1"><p>Pursuant to Labor Code section 515.5, subdivision (a)(4), the Office of the Director - Research, Department of Industrial Relations, adjusts this hourly rate on October 1 of each year to be effective on January 1, of the following year, and may be obtained at https://www.dir.ca.gov/oprl/ComputerSoftware.htm or by mail from the Department of Industrial Relations.</p></authorialNote><noteRef href="#note_wages" marker="*"/></p>
+                </content>
+              </clause>
+            </subparagraph>
+            <subparagraph eId="sec_1__subsec_A__para_3__subpara_i">
+              <num>(i)</num>
+              <intro>
+                <p>The exemption provided in subparagraph (h) does not apply to an employee if any of the following apply:</p>
+              </intro>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_i">
+                <num>(i)</num>
+                <content>
+                  <p>The employee is a trainee or employee in an entry-level position who is learning to become proficient in the theoretical and practical application of highly specialized information to computer systems analysis, programming, and software engineering.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The employee is in a computer-related occupation but has not attained the level of skill and expertise necessary to work independently and without close supervision.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>The employee is engaged in the operation of computers or in the manufacture, repair, or maintenance of computer hardware and related equipment.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>The employee is an engineer, drafter, machinist, or other professional whose work is highly dependent upon or facilitated by the use of computers and computer software programs and who is skilled in computer-aided design software, including CAD/CAM, but who is not in a computer systems analysis or programming occupation.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_v">
+                <num>(v)</num>
+                <content>
+                  <p>The employee is a writer engaged in writing material, including box labels, product descriptions, documentation, promotional material, setup and installation instructions, and other similar written information, either for print or for on screen media or who writes or provides content material intended to be read by customers, subscribers, or visitors to computer-related media such as the World Wide Web or CD-ROMs.</p>
+                </content>
+              </clause>
+              <clause eId="sec_1__subsec_A__para_3__subpara_i__clause_vi">
+                <num>(vi)</num>
+                <content>
+                  <p>The employee is engaged in any of the activities set forth in subparagraph (h) for the purpose of creating imagery for effects used in the motion picture, television, or theatrical industry.</p>
+                </content>
+              </clause>
+            </subparagraph>
+          </paragraph>
+        </subsection>
+      </section>
+      <section eId="sec_2">
+        <num>2.</num>
+        <heading>DEFINITIONS</heading>
+        <subsection eId="sec_2__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>“<def>Commission</def>” means the Industrial Welfare Commission of the State of California.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_C">
+          <num>(C)</num>
+          <content>
+            <p>“<def>Division</def>” means the Division of Labor Standards Enforcement of the State of California.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_E">
+          <num>(E)</num>
+          <content>
+            <p>“<def>Employ</def>” means to engage, suffer, or permit to work.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_F">
+          <num>(F)</num>
+          <content>
+            <p>“<def>Employee</def>” means any person employed by an employer.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_G">
+          <num>(G)</num>
+          <content>
+            <p>”<def>Employer</def>” means any person as defined in Section 18 of the Labor Code, who directly or indirectly, or through an agent or any other person, employs or exercises control over the wages, hours, or working conditions of any person.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_I">
+          <num>(I)</num>
+          <content>
+            <p>“<def>Household Occupations</def>” means all services related to the care of persons or maintenance of a private household or its premises by an employee of a private householder. Said occupations shall include but not be limited to the following: butlers, chauffeurs, companions, cooks, day workers, gardeners, graduate nurses, grooms, house cleaners, housekeepers, maids, practical nurses, tutors, valets, and other similar occupations.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_L">
+          <num>(L)</num>
+          <content>
+            <p>“<def>Primarily</def>” as used in Section 1, Applicability, means more than one-half the employee’s work time.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_O">
+          <num>(O)</num>
+          <content>
+            <p>“<def>Teaching</def>” means, for the purpose of Section 1 of this order, the profession of teaching under a certificate from the Commission for Teacher Preparation and Licensing or teaching in an accredited college or university.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_P">
+          <num>(P)</num>
+          <content>
+            <p>“<def>Wages</def>” includes all amounts for labor performed by employees of every description, whether the amount is fixed or ascertained by the standard of time, task, piece, commission basis, or other method of calculation.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_Q">
+          <num>(Q)</num>
+          <content>
+            <p>“<def>Workday</def>” and “day” mean any consecutive 24-hour period beginning at the same time each calendar day.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_R">
+          <num>(R)</num>
+          <content>
+            <p>“<def>Workweek</def>” and “week” mean any seven (7) consecutive days, starting with the same calendar day each week. “Workweek” is a fixed and regularly recurring period of 168 hours, seven (7) consecutive 24-hour periods.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_13">
+        <num>13.</num>
+        <heading>CHANGE ROOMS AND RESTING FACILITIES</heading>
+        <subsection eId="sec_13__subsec_A">
+          <num>(A)</num>
+          <content>
+            <p>Employers shall provide suitable lockers, closets, or equivalent for the safekeeping of employees’ outer clothing during working hours, and when required, for their work clothing during non-working hours. When the occupation requires a change of clothing, change rooms or equivalent space shall be provided in order that employees may change their clothing in reasonable privacy and comfort. These rooms or spaces may be adjacent to but shall be separate from toilet rooms and shall be kept clean.</p>
+            <p>NOTE: This section shall not apply to change rooms and storage facilities regulated by the Occupational Safety and Health Standards Board.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_13__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>Suitable resting facilities shall be provided in an area separate from the toilet rooms and shall be available to employees during work hours.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_14">
+        <num>14.</num>
+        <heading>SEATS</heading>
+        <subsection eId="sec_14__subsec_A">
+          <num>(A)</num>
+          <content>
+            <p>All working employees shall be provided with suitable seats when the nature of the work reasonably permits the use of seats.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_14__subsec_B">
+          <num>(B)</num>
+          <content>
+            <p>When employees are not engaged in the active duties of their employment and the nature of the work requires standing, an adequate number of suitable seats shall be placed in reasonable proximity to the work area and employees shall be permitted to use such seats when it does not interfere with the performance of their duties.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_15">
+        <num>15.</num>
+        <heading>PENALTIES</heading>
+        <subheading>(See Labor Code Section 1199)</subheading>
+        <subsection eId="sec_15__subsec_A">
+          <num>(A)</num>
+          <intro>
+            <p>In addition to any other civil penalties provided by law, any employer or any other person acting on behalf of the employer who violates, or causes to be violated, the provisions of this order, shall be subject to the civil penalty of:</p>
+          </intro>
+          <paragraph eId="sec_15__subsec_A__para_1">
+            <num>(1)</num>
+            <content>
+              <p>Initial Violation — $50.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to the amount which is sufficient to recover unpaid wages.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_15__subsec_A__para_2">
+            <num>(2)</num>
+            <content>
+              <p>Subsequent Violations — $100.00 for each underpaid employee for each pay period during which the employee was underpaid in addition to an amount which is sufficient to recover unpaid wages.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="sec_15__subsec_A__para_3">
+            <num>(3)</num>
+            <content>
+              <p>The affected employee shall receive payment of all wages recovered.</p>
+            </content>
+          </paragraph>
+        </subsection>
+      </section>
+      <section eId="sec_16">
+        <num>16.</num>
+        <heading>ELEVATORS</heading>
+        <content>
+          <p>Adequate elevator, escalator or similar service consistent with industry-wide standards for the nature of the process and the work performed shall be provided when employees are employed four floors or more above or below ground level.</p>
+        </content>
+      </section>
+      <section eId="sec_17">
+        <num>17.</num>
+        <heading>EXEMPTIONS</heading>
+        <content>
+          <p>If, in the opinion of the Division after due investigation, it is found that the enforcement of any provision contained in Section 7, Records; Section 12, Rest Periods; Section 13, Change Rooms and Resting Facilities; Section 14, Seats; or Section 16, Elevators, would not materially affect the welfare or comfort of employees and would work an undue hardship on the employer, exemption may be made at the discretion of the Division. Such exemptions shall be in writing to be effective and may be revoked after reasonable notice is given in writing. Application for exemption shall be made by the employer or by the employee and/or the employee’s representative to the Division in writing. A copy of the application shall be posted at the place of employment at the time the application is filed with the Division.</p>
+        </content>
+      </section>
+      <section eId="sec_18">
+        <num>18.</num>
+        <heading>FILING REPORTS</heading>
+        <content>
+          <p>(See Labor Code Section 1174(a))</p>
+        </content>
+      </section>
+      <section eId="sec_19">
+        <num>19.</num>
+        <heading>INSPECTION</heading>
+        <content>
+          <p>(See Labor Code Section 1174)</p>
+        </content>
+      </section>
+      <section eId="sec_20">
+        <num>20.</num>
+        <heading>SEPARABILITY</heading>
+        <content>
+          <p>If the application of any provision of this order, or any section, subsection, subdivision, sentence, clause, phrase, word, or portion of this order should be held invalid or unconstitutional or unauthorized or prohibited by statute, the remaining provisions thereof shall not be affected thereby, but shall continue to be given full force and effect as if the part so held invalid or unconstitutional had not been included herein.</p>
+        </content>
+      </section>
+      <section eId="sec_21">
+        <num>21.</num>
+        <heading>POSTING OF ORDER</heading>
+        <content>
+          <p>Every employer shall keep a copy of this order posted in an area frequented by employees where it may be easily read during the workday. Where the location of work or other conditions make this impractical, every employer shall keep a copy of this order and make it available to every employee upon request.</p>
+        </content>
+      </section>
+    </body>
+    <attachments>
+      <attachment eId="att_1">
+        <doc name="editorsNotes">
+          <meta>
+            <identification source="#editor">
+              <FRBRWork>
+                <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/!editorsNotes"/>
+                <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001"/>
+                <FRBRdate date="2026-12-28" name="written"/>
+                <FRBRauthor href="#editor"/>
+                <FRBRcountry value="us-ca"/>
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/!editorsNotes"/>
+                <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01"/>
+                <FRBRdate date="2026-12-28" name="written"/>
+                <FRBRauthor href="#editor"/>
+                <FRBRlanguage language="eng"/>
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/!editorsNotes.xml"/>
+                <FRBRuri value="/akn/us-ca/act/wageOrder/iwc/2001/15-2001/eng@2027-01-01/main.xml"/>
+                <FRBRdate date="2026-12-28" name="transformation"/>
+                <FRBRauthor href="#editor"/>
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p><docStatus>Unofficial</docStatus>: editor’s notes on the selection above; not part of the order and not an official publication of the State of California.</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="hcontainer_scope" name="editorsNote">
+              <heading>Part 1. Scope and sources</heading>
+              <content>
+                <p>These unofficial notes explain what makes a household employee (Section 2(I)) exempt under Order 15-2001 and the Labor Code, and what pay fits that status. The order does not reach household work “performed for an industry covered by an industry order of this Commission” (Section 1).</p>
+                <p>Statutes are as in force in December 2026, the order is IWC Form 1115 (Rev. 12/2026), and federal regulations are the 2025 edition. The DLSE Manual (revised through December 2022) states enforcement positions and is not a regulation (see DLSE Manual, § 1.1.2); these notes follow statute and order over it.</p>
+                <p>Sections in this selection are cited as “Section”; those outside it (1(B)–(D), 2(J), 3–12) as “Order 15-2001, §”.</p>
+                <p>A long-standing or tolerated arrangement is not thereby valid. No private agreement can set aside the wage article (Lab. Code, § 219, subd. (a)) or contravene “a law established for a public reason” (Civ. Code, § 3513), and for wage-order claims section 2775 “is declaratory of, existing law” (Lab. Code, § 2785, subd. (a)), reaching earlier arrangements.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="hcontainer_employee" name="editorsNote">
+              <heading>Part 2. An employee first</heading>
+              <hcontainer eId="hcontainer_employee__status" name="editorsNote">
+                <heading>Employee or contractor</heading>
+                <content>
+                  <p>To employ is “to engage, suffer, or permit to work” (Section 2(E)). Read with the definition of employer (Section 2(G)), it has three alternatives: “It means: (a) to exercise control over the wages, hours or working conditions, or (b) to suffer or permit to work, or (c) to engage, thereby creating a common law employment relationship” (Martinez v. Combs (2010) 49 Cal.4th 35).</p>
+                  <p>A person paid for labor or services is an employee “unless the hiring entity demonstrates” that the person is (A) free of its control “both under the contract for the performance of the work and in fact”, (B) working outside its usual business, and (C) customarily engaged in an independently established trade of that kind (Lab. Code, § 2775, subd. (b)(1)).</p>
+                  <p>Express statutory and wage-order exceptions remain (§ 2775, subd. (b)(2)). S. G. Borello &amp; Sons, Inc. v. Department of Industrial Relations (1989) 48 Cal.3d 341 (Borello) decides status where an entity shows compliance with one of sections 2776-2784 (§ 2785, subd. (d)) or a court holds the test inapplicable (§ 2775, subd. (b)(3)). Borello treats the right to control work details as “the ‘most important’ or ‘most significant’ consideration,” but warns that the control test, “applied rigidly and in isolation, is often of little use,” and weighs “secondary” indicia.</p>
+                  <p>Apart from wage-order claims (Part 1), the article governs work from January 1, 2020 (§ 2785, subd. (c)); sections 2776-2784 apply retroactively to existing claims and actions, to the maximum extent permitted by law, insofar as they would relieve an employer of liability (id., subd. (b)).</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_employee__outside" name="editorsNote">
+                <heading>Classes outside all or most of the order</heading>
+                <content>
+                  <p>Personal attendants keep only Sections 1, 2, 4 (minimum wage), 10 and 15 (Order 15-2001, § 1(B)). A personal attendant, employed by a householder or a health-care third-party employer in a private household, supervises, feeds or dresses a child or a person needing supervision “by reason of advanced age, physical disability, or mental deficiency”, when “no significant amount of work other than the foregoing is required” (id., § 2(J)). By statute, the attendant earns time and a half past nine hours a day or 45 a week (Lab. Code, § 1454, quoted in DLSE Manual, § 55.3).</p>
+                  <p>The order excludes baby sitters under 18 caring for the employer’s minor child at home (Order 15-2001, § 1(B)), the employer’s “parent, spouse, child, or legally adopted child” (id., § 1(C)), and national service participants (id., § 1(D); Lab. Code, § 1171, subd. (a)(2)); the wage-and-hour chapter also excludes outside salespersons and conservation corps members (id., subd. (a)(1), (3)). None is an exempt class.</p>
+                </content>
+              </hcontainer>
+            </hcontainer>
+            <hcontainer eId="hcontainer_defense" name="editorsNote">
+              <heading>Part 3. The exemption: a defense the employer must prove</heading>
+              <content>
+                <p>Section 1(A) exempts executive, administrative and professional employees from overtime (Lab. Code, §§ 510, subd. (a), 515, subd. (a)).</p>
+                <p>An exemption “is considered to be an affirmative defense, and therefore the employer bears the burden of proving the employee’s exemption” (Ramirez v. Yosemite Water Co. (1999) 20 Cal.4th 785; see DLSE Manual, § 50.2). Exemptions “are narrowly construed” (Ramirez), but that “is not a directive to render them nonexistent” (United Parcel Service Wage &amp; Hour Cases (2010) 190 Cal.App.4th 1001).</p>
+                <p>The work actually performed “must, first and foremost, be examined,” with the employer’s realistic expectations and the job’s realistic requirements also considered (Section 1(A)(1)(e), (2)(f)). Ramirez asks “whether the employee’s practice diverges from the employer’s realistic expectations”.</p>
+                <p>“Primarily” means “more than one-half the employee’s work time” (Section 2(L); see Lab. Code, § 515, subd. (e)), a test that “differs substantially from the federal test” of primary duty (DLSE Manual, § 51.2). Work “directly and closely related to exempt work” counts as exempt (Section 1(A)(1)(e)); occasional unrelated tasks do not (DLSE Manual, § 51.4.2.2).</p>
+                <p>The order adopts the listed federal regulations “effective as of the date of this order” (Section 1(A)(1)(e)). Construing Order 7-2001, Heyen v. Safeway Inc. (2013) 216 Cal.App.4th 795 upheld classifying time spent on concurrent exempt and nonexempt work “depending on the primary purpose for which the employee undertook the activity at that time”, and would not apply the 2004 federal concurrent-duties rule, which “neither the California Legislature nor the IWC has elected to follow”.</p>
+                <p>Discretion and independent judgment means “the authority or power to make an independent choice, free from immediate direction or supervision and with respect to matters of significance” (DLSE Manual, § 52.3.8.1), not mere skill in applying set standards (id., § 52.3.8.2).</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="hcontainer_classes" name="editorsNote">
+              <heading>Part 4. The exempt classes and their pay floors</heading>
+              <hcontainer eId="hcontainer_classes__executive" name="editorsNote">
+                <heading>Executive</heading>
+                <content>
+                  <p>An executive (Section 1(A)(1)) manages the enterprise or a recognized department, directs two or more employees, can hire and fire or is heeded on it, uses discretion, works primarily on exempt duties, and earns the floor. The manager “must be in charge of the unit” (DLSE Manual, § 53.3.1). Where “internal employer policies and procedures simply channel the exercise of discretion and judgment, as opposed to eliminating it entirely,” the exemption may still apply (United Parcel Service, construing Order 9-2001).</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_classes__administrative" name="editorsNote">
+                <heading>Administrative</heading>
+                <content>
+                  <p>An administrative employee (Section 1(A)(2)) does office or non-manual work directly related to management policies or general business operations of the employer or the employer’s customers, or school administration; uses discretion; assists an exempt manager or does specialized work or special assignments under only general supervision; and works mostly on exempt tasks. Under Order 4-2001, such work must be administrative in kind and of substantial importance to the business (Harris v. Superior Court (2011) 53 Cal.4th 170).</p>
+                  <p>Harris held that the Court of Appeal erred in applying the judge-made administrative/production dichotomy as a dispositive test, reasoning that it had been “effectively superseded in this context by the more specific and detailed statutory and regulatory enactments”; the court did not hold that the dichotomy “can never be used as an analytical tool”.</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_classes__professional" name="editorsNote">
+                <heading>Professional: licensed, learned, artistic; teachers</heading>
+                <content>
+                  <p>A professional (Section 1(A)(3)) is (a) licensed or certified by the State of California and primarily engaged in law, medicine, dentistry, optometry, architecture, engineering, teaching or accounting, or (b) primarily engaged in a learned or artistic profession; uses discretion; and earns the salary floor. Teaching is certificated or accredited-college teaching (Section 2(O)).</p>
+                  <p>Section 515.8 lifts section 510 for a K-12 private-school teacher who teaches primarily, uses discretion, earns a floor tied to public-school pay (prorated for part-time work), and holds a baccalaureate or higher degree or meets the requirements for a preliminary or alternative teaching credential (Lab. Code, § 515.8, subds. (a), (b)(1)-(4); DLSE Manual, § 54.10.7.2). It excludes tutors (§ 515.8, subd. (d)), a household occupation (Section 2(I)).</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_classes__nurses" name="editorsNote">
+                <heading>Nurses and pharmacists</heading>
+                <content>
+                  <p>Pharmacists and registered nurses in practice “shall not be considered exempt professional employees” unless they meet the executive or administrative test (Section 1(A)(3)(f); as to registered nurses, Lab. Code, § 515, subd. (f)(1)). Graduate and practical nurses are household occupations (Section 2(I)), so the rule reaches nurses employed in a household. Certified nurse midwives, anesthetists and practitioners must instead meet Section 1(A)(3)(a)-(d) (Section 1(A)(3)(g)).</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_classes__computer" name="editorsNote">
+                <heading>Computer software, at an hourly rate</heading>
+                <content>
+                  <p>An hourly computer software employee is exempt (Section 1(A)(3)(h)) if highly skilled and primarily engaged in intellectual or creative work requiring discretion, in systems analysis or programming, at $61.03 an hour or more in 2027. Excluded are trainees and entry-level employees, those not yet able to work independently without close supervision, computer operators and hardware repairers, CAD-skilled engineers, drafters and machinists not in a computer systems analysis or programming occupation, writers, and effects-imagery creators for film, television or theater (Section 1(A)(3)(i)).</p>
+                  <p>The statute’s bases are $36.00 an hour or a $75,000 salary paid at least $6,250 monthly, both adjusted yearly (Lab. Code, § 515.5, subd. (a)(4)); the order republishes only the hourly rate (Section 1(A)(3)(h)(iv), note 1). Here and for physicians, “the employee must receive at least the required hourly rate for each hour they are employed by the employer” (DLSE Manual, § 54.7).</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_classes__statutory" name="editorsNote">
+                <heading>Physicians</heading>
+                <content>
+                  <p>Section 510 does not apply to a licensed physician or surgeon primarily engaged in duties that require licensure and paid at least $55.00 an hour, adjusted each October 1 for the next year (Lab. Code, § 515.6, subd. (a)), other than interns, residents and physicians covered by a valid collective bargaining agreement under section 514 (id., subd. (b)). The manual’s $84.79 is an earlier year’s figure (DLSE Manual, § 54.6).</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_classes__floors" name="editorsNote">
+                <heading>Pay floors</heading>
+                <content>
+                  <p>The minimum wage is $17.40 an hour from January 1, 2027 (Order 15-2001, § 4(A)(1); see Lab. Code, § 1182.12, subd. (c)) and full-time is 40 hours a week (§ 515, subd. (c)), so the salary floor is 2 × $17.40 × 40 × 52 ÷ 12 = $6,032 a month. The Division’s 2023 figure, $5,373.33 on a $15.50 minimum wage, agrees with this formula (DLSE Manual, § 51.6.5.2).</p>
+                  <p>Each floor is a condition of the exemption, not the pay the class is owed; if it is not met, the employee “must be paid the applicable premium pay for any overtime hours” (DLSE Manual, § 51.6.23).</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_classes__effect" name="editorsNote">
+                <heading>What the exemption removes and keeps</heading>
+                <content>
+                  <p>Section 1(A) lifts only Sections 3 through 12 (overtime, minimum wage, reporting time, records, uniforms, meals and lodging, meal and rest periods; DLSE Manual, § 51.1). Sections 1, 2 and 13 through 21 and the Labor Code, including expense indemnity (Lab. Code, § 2802), still apply.</p>
+                  <p>Section 226’s wage-statement rules do not bind an employer of a person employed by a dwelling’s owner or occupant in duties incidental to the dwelling, including child care, or in personal duties outside the owner’s business (§ 226, subd. (d)); where they apply, a salaried exempt employee’s statement need not show hours (id., subd. (j)(1)).</p>
+                  <p>Section 17 differs: after investigation the Division may, in writing, waive Section 7, 12, 13, 14 or 16 where enforcement would not materially affect employees’ welfare or comfort and would work an undue hardship on the employer. That exempts no employee.</p>
+                </content>
+              </hcontainer>
+            </hcontainer>
+            <hcontainer eId="hcontainer_valid" name="editorsNote">
+              <heading>Part 5. A valid salary, and how wages may not be paid</heading>
+              <content>
+                <p>Wages are “all amounts for labor performed by employees of every description” (Lab. Code, § 200, subd. (a); Section 2(P)). A salary is “a predetermined amount constituting all or part of the employee’s compensation” (29 C.F.R. § 541.602(a)), paid on regular paydays, at least twice the minimum wage monthly, “which amount is not subject to reduction because of variations in the quality or quantity of the work performed” (DLSE Manual, § 51.6.8).</p>
+                <p>The order does not adopt that regulation, but the Division follows the federal salary guidelines “so far as possible” absent conflict with California law (DLSE Manual, § 51.6.4), and courts “use the federal salary basis test unless some other provision of California law calls for a more protective standard” (Rhea v. General Atomics (2014) 227 Cal.App.4th 1560).</p>
+                <p>Hourly pay “with no guaranteed minimum” is not a salary (Negri v. Koning &amp; Associates (2013) 216 Cal.App.4th 392), though a fixed salary may be computed from an hourly rate (Kettenring v. Los Angeles Unified School Dist. (2008) 167 Cal.App.4th 507).</p>
+                <p>The floor “could not be prorated for part-time work” (DLSE Manual, § 51.6.3), cut by a furlough or fewer required hours, or withheld for a week with any work (id., §§ 51.6.1, 51.6.7, 51.6.3.1). Only full-day personal absences may be deducted, though accrued leave may be charged for partial days; employer-caused absences and safety penalties may not (id., §§ 51.6.14, 51.6.14.3, 51.6.15, 51.6.19; Rhea). Willful improper deductions defeat the exemption; an inadvertent, good-faith deduction does not if reimbursed with a written promise to comply (DLSE Manual, §§ 51.6.22.1, 51.6.22.2).</p>
+                <p>A bonus is paid on top of wages, never instead of them: money promised “in addition to the monthly salary, hourly wage, commission or piece rate usually due as compensation” (DLSE Manual, § 2.5.5), “paid over and above wages earned” (id., § 2.5.5.2). For section 2751’s writing rule only, bonus and profit-sharing plans are not commissions absent an offer “to pay a fixed percentage of sales or profits as compensation for work to be performed” (Lab. Code, § 2751, subd. (c)(3)).</p>
+                <p>Federal law lets nondiscretionary bonuses, incentives and commissions paid at least annually satisfy up to ten percent of the federal salary level (29 C.F.R. § 541.602(a)(3)). The order instead requires a “monthly salary equivalent to no less than two (2) times the state minimum wage” (Section 1(A)(1)(f), (2)(g), (3)(d)); in these notes’ view, no bonus can make up any part of it.</p>
+                <p>An employee’s wages may not be paid:</p>
+                <ol>
+                  <li><p>Below the minimum. A lower wage is unlawful (Lab. Code, § 1197) and recoverable “Notwithstanding any agreement to work for a lesser wage” (§ 1194, subd. (a)). If the exemption fails, the minimum wage is owed “for all hours worked in the payroll period” (Order 15-2001, § 4(B)).</p></li>
+                  <li><p>Late or deferred. Wages are due twice a month on posted paydays (Lab. Code, §§ 204, subd. (a), 207); salaries of executive, administrative and professional employees of employers covered by the Fair Labor Standards Act, as defined in 29 C.F.R. Part 541, may be paid monthly, by the 26th, with the whole month paid then (§ 204, subd. (a)). Final wages are due at once on discharge (§ 201, subd. (a)) and, absent a written contract for a definite period, within 72 hours of quitting, or at once after 72 hours’ notice (§ 202, subd. (a)), with a penalty for willful delay (§ 203, subd. (a)).</p></li>
+                  <li><p>Other than in money or an instrument negotiable and payable in cash. The instrument must also be payable on demand, without discount, in the state, and funded for 30 days (Lab. Code, § 212, subd. (a)(1)). Scrip and other things “redeemable, in merchandise” are barred (id., subd. (a)(2)); a bonus in catalog scrip violated sections 212 and 450 (DLSE Manual, § 9.1.2.1).</p></li>
+                  <li><p>Contingent on performance or results. A salary may not vary with the quality or quantity of the work (above). In these notes’ view, it also cannot vary with the employer’s profit, since an amount that moves with profit is not predetermined.</p></li>
+                  <li><p>Taken back or secretly reduced. Employers may not “collect or receive from an employee any part of wages theretofore paid” (Lab. Code, § 221) or secretly underpay a required wage scale (§ 223). Section 224 allows only deductions required by law, deductions “expressly authorized in writing” for insurance premiums, medical dues or similar items that are not a rebate from a statutory or agreed wage, and plan contributions authorized by a bargaining or wage agreement.</p></li>
+                  <li><p>Under a private agreement that departs from these rules (§ 219, subd. (a); Part 1). A release of a wage claim before payment is void (§ 206.5, subd. (a)), and commission contracts must be written (§ 2751, subd. (a)).</p></li>
+                </ol>
+              </content>
+            </hcontainer>
+            <hcontainer eId="hcontainer_notwages" name="editorsNote">
+              <heading>Part 6. What is not a valid wage or salary</heading>
+              <content>
+                <p>For these notes, a valid wage or salary is one paid as Part 5 requires. None of the following is one or can replace wages owed for labor; each item ends with the payment’s relationship:</p>
+                <ol>
+                  <li><p>Distributions, a transfer “to its shareholders without consideration” (Corp. Code, § 166): shareholder.</p></li>
+                  <li><p>Shares, stock options and other business interests: not money (Part 5, item 3), and section 407 bars holding them out “in any way as a part of the consideration for any employment.” Stock is a security (Corp. Code, § 25019): owner or investor.</p></li>
+                  <li><p>Bonds, notes and other debt, unless they meet section 212, subdivision (a)(1): creditor.</p></li>
+                  <li><p>A bona fide loan and its repayment. “Wages does not include a loan made by an employer to an employee”, a loan being repayable in full irrespective of earnings; an officer’s living-expense payments are wages unless shown to be a bona fide loan (EDD, DE 231PC, citing Cal. Code Regs., tit. 22, § 926-6): lender and borrower.</p></li>
+                  <li><p>A royalty or licence fee, paid for property, not “for labor” (Lab. Code, § 200, subd. (a)). A duty to assign inventions does not reach one made “entirely on his or her own time without using the employer’s equipment, supplies, facilities, or trade secret information,” unless it relates to the employer’s business or research or results from work for it (§ 2870, subd. (a)): owner and licensor.</p></li>
+                  <li><p>A contract price, but only if the hiring entity proves contractor status (Part 2): independent contractor.</p></li>
+                </ol>
+                <p>A label does not change a payment’s class: “The law respects form less than substance” (Civ. Code, § 3528), and the parties’ “actions determine the relationship, not the labels they use” (People v. Uber Technologies, Inc. (Oct. 22, 2020, A160701, A160706) __ Cal.App.5th __). By analogy, a payroll-tax decision in EDD, DE 231PC held wages an unsecured demand loan the corporation never called.</p>
+                <p>Payroll-tax wages (EDD, DE 231A), which include nonstatutory stock option income (EDD, DE 231SK), are not thereby valid wages under the Labor Code.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="hcontainer_compensating" name="editorsNote">
+              <heading>Part 7. Compensated and compensating classes</heading>
+              <content>
+                <p>In these notes’ own terms, a compensated class is paid for its labor (employees in wages, contractors in a contract price); a compensating class pays for what it receives (clients, patrons, customers, consumers, users).</p>
+                <p>For every class, the test is whether the arrangement, as written and carried out, lawfully fits the class it claims. That is not lawful which is “[c]ontrary to an express provision of law”, “[c]ontrary to the policy of express law, though not expressly prohibited”, or “[o]therwise contrary to good morals” (Civ. Code, § 1667). A contract with several distinct objects, at least one lawful and at least one unlawful, “is void as to the latter and valid as to the rest” (§ 1599); contracts to escape responsibility for one’s own violation of law “are against the policy of the law” (§ 1668).</p>
+                <p>In these notes’ view, paying for the chance to do a business’s work is not a valid employment relation; they call it the <i>Tom Sawyer</i> swindle, after Mark Twain’s fence-whitewashing episode. On that view, a compensating-class member not meant to be an employee should not pay to do the business’s labor, for employment is a contract to do something “for the benefit of the employer or a third person” (Lab. Code, § 2750). Such a payer is:</p>
+                <ol>
+                  <li><p>Not a volunteer. The Division’s non-employee volunteers are those “who intend to donate their services to religious, charitable, or similar non-profit corporations without contemplation of pay and for public service, religious, or humanitarian objectives” (DLSE Manual, § 43.6.7). A business’s customer is not.</p></li>
+                  <li><p>Not a customer merely because the contract says so. Work for remuneration is presumed employment (Part 2), and the “suffer, or permit” language “was commonly understood to reach irregular working arrangements that fell outside the common law” (Dynamex Operations West, Inc. v. Superior Court (2018) 4 Cal.5th 903, quoting Martinez). Affirming a preliminary injunction, the Court of Appeal held the record supported the conclusion that, “whether or not drivers purchase a service from defendants, they perform services for them in the usual course of defendants’ businesses” (People v. Uber, supra).</p></li>
+                  <li><p>Not an employee at negative wages. No one may “compel or coerce any employee, or applicant for employment, to patronize his or her employer” (Lab. Code, § 450); selling stock or a business interest to secure a position is illegal (§ 407); and the Division bars any purchase of stock or interest in a business as a condition of continued employment (DLSE Manual, § 21.1.1). Necessary expenditures must be indemnified (Lab. Code, § 2802, subd. (a)), unwaivably (§ 2804), and federally wages must be paid “finally and unconditionally” (29 C.F.R. § 531.35).</p></li>
+                </ol>
+                <p>On these notes’ reading, if such a person is suffered or permitted to work, the work is employment: wages are owed as Part 5 requires, no agreement for less is a defense (§ 1194, subd. (a)), and the person’s payments cannot offset them (§§ 221, 450, 2802).</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="hcontainer_mixed" name="editorsNote">
+              <heading>Part 8. Mixed classes</heading>
+              <content>
+                <p>One person may be at once an employee and a shareholder, owner, creditor, lender or borrower, licensor, contractor or customer, each position governed by its own law. Pay for shares, property or a loan alone neither makes the recipient an employee (Lab. Code, §§ 200, subd. (a), 2775, subd. (b)(1)) nor counts toward wages (Part 6). In these notes’ terms, a working customer is a customer as to purchases and, if the work is employment (Part 2), an employee as to the labor.</p>
+                <p>The employee and shareholder positions combine four ways:</p>
+                <ol>
+                  <li><p>Both, as with a shareholding corporate officer, an employee for unemployment insurance (Unemp. Ins. Code, § 621, subd. (a)): the Labor Code governs the wages, distributions are as defined in Corporations Code section 166, and exempt status turns on the labor alone.</p></li>
+                  <li><p>Employee only: Parts 3 to 5 decide exemption.</p></li>
+                  <li><p>Shareholder only, paid distributions: the Corporations Code governs (Corp. Code, §§ 166, 25019), not the Labor Code or the order. Work for remuneration would be presumed employment (Lab. Code, § 2775, subd. (b)(1)), making this combination 1.</p></li>
+                  <li><p>Neither: a customer (governed by contract law; see Civ. Code, §§ 1667, 3513), a contractor proved under Part 2, or a volunteer (Part 7). With no employment, no exemption question arises.</p></li>
+                </ol>
+              </content>
+            </hcontainer>
+            <hcontainer eId="hcontainer_summary" name="editorsNote">
+              <heading>Part 9. Conclusion: the test in steps</heading>
+              <content>
+                <p>Every step must be met. The hiring entity must prove contractor status at step 1 (Lab. Code, § 2775, subd. (b)(1)), and the employer must prove each step from 3 on (Ramirez).</p>
+                <ol>
+                  <li><p>The person is employed (Section 2(E)), and contractor status has not been proved (Part 2).</p></li>
+                  <li><p>The work is a household occupation not performed for an industry covered by another order (Sections 1, 2(I)), and the person is not excluded (baby sitter under 18, family member, national service participant, conservation corps member, outside salesperson) or a personal attendant, who keeps the minimum wage and section 1454 overtime (Part 2).</p></li>
+                  <li><p>The work actually done, with the employer’s realistic expectations, meets one class’s duties for over half the time, with discretion and independent judgment (Parts 3 and 4).</p></li>
+                  <li><p>The pay meets that class’s floor: for Section 1(A)(1)-(3), a predetermined salary of at least $6,032 a month in 2027, not prorated or reduced for the work’s quality or quantity; for computer software, $61.03 for every hour or the adjusted section 515.5 salary; for physicians, the adjusted section 515.6 rate for every hour; for private-school teachers, the section 515.8 scale (Parts 4 and 5).</p></li>
+                  <li><p>The pay is wages lawfully paid (in money, on time, not taken back or offset), with no non-wage payment or, on the view in Part 5, bonus counted toward the floor (Parts 5 to 7).</p></li>
+                </ol>
+                <p>If any step fails, Sections 3 through 12 apply. In short, exempt status belongs only to an employee whose actual work meets one class’s duties more than half the time and who is paid at least that class’s floor in lawful wages. Whatever else the person receives, holds or pays is judged under the law of its own relationship and counts for nothing toward the exemption, whatever the label, practice or agreement (Parts 1 and 6).</p>
+              </content>
+            </hcontainer>
+<hcontainer eId="hcontainer_authorities" name="editorsNote">
+              <heading>Part 10. Table of authorities</heading>
+              <hcontainer eId="hcontainer_authorities__statutes" name="editorsNote">
+                <heading>Statutes</heading>
+                <content>
+                  <p>Civ. Code, §§ 1599, 1667, 1668, 3513, 3528.</p>
+                  <p>Corp. Code, §§ 166, 25019.</p>
+                  <p>Lab. Code, §§ 200, 201, 202, 203, 204, 206.5, 207, 212, 219, 221, 223, 224, 226, 407, 450, 510, 515, 515.5, 515.6, 515.8, 1171, 1182.12, 1194, 1197, 1454, 2750, 2751, 2775, 2776-2784, 2785, 2802, 2804, 2870.</p>
+                  <p>Unemp. Ins. Code, § 621.</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_authorities__regulations" name="editorsNote">
+                <heading>Regulations</heading>
+                <content>
+                  <p>29 C.F.R. §§ 531.35, 541.602 (2025).</p>
+                  <p>Cal. Code Regs., tit. 22, § 926-6.</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_authorities__orders" name="editorsNote">
+                <heading>Wage orders</heading>
+                <content>
+                  <p>IWC Order No. 15-2001, Household Occupations (IWC Form 1115, Rev. 12/2026).</p>
+                  <p>IWC Orders No. 4-2001, 7-2001 and 9-2001, as construed in Harris, Heyen and United Parcel Service.</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_authorities__cases" name="editorsNote">
+                <heading>Cases</heading>
+                <content>
+                  <p>Dynamex Operations West, Inc. v. Superior Court (2018) 4 Cal.5th 903.</p>
+                  <p>Harris v. Superior Court (2011) 53 Cal.4th 170.</p>
+                  <p>Heyen v. Safeway Inc. (2013) 216 Cal.App.4th 795.</p>
+                  <p>Kettenring v. Los Angeles Unified School Dist. (2008) 167 Cal.App.4th 507.</p>
+                  <p>Martinez v. Combs (2010) 49 Cal.4th 35.</p>
+                  <p>Negri v. Koning &amp; Associates (2013) 216 Cal.App.4th 392.</p>
+                  <p>People v. Uber Technologies, Inc. (Oct. 22, 2020, A160701, A160706) __ Cal.App.5th __.</p>
+                  <p>Ramirez v. Yosemite Water Co. (1999) 20 Cal.4th 785.</p>
+                  <p>Rhea v. General Atomics (2014) 227 Cal.App.4th 1560.</p>
+                  <p>S. G. Borello &amp; Sons, Inc. v. Department of Industrial Relations (1989) 48 Cal.3d 341.</p>
+                  <p>United Parcel Service Wage &amp; Hour Cases (2010) 190 Cal.App.4th 1001.</p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="hcontainer_authorities__agency" name="editorsNote">
+                <heading>Agency materials</heading>
+                <content>
+                  <p>Div. of Labor Stds. Enforcement, The 2002 Update of the DLSE Enforcement Policies and Interpretations Manual (Revised) (pages revised through Dec. 2022).</p>
+                  <p>Employment Development Dept., information sheets DE 231A, Rev. 18 (12-23); DE 231PC, Rev. 6 (9-19); DE 231SK, Rev. 5 (10-12).</p>
+                </content>
+              </hcontainer>
+            </hcontainer>
+          </mainBody></doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

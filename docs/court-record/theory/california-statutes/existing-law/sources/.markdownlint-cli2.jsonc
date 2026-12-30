@@ -1,0 +1,15 @@
+// markdownlint-cli2 configuration for the converted sources in this folder (the structural part of the
+// standard; check.py covers the rest). Run from the repository root:
+//   npx markdownlint-cli2 "docs/court-record/theory/california-statutes/existing-law/sources/*/*.md"
+{
+  "config": {
+    "default": false,
+    "MD001": true,                                   // heading levels go down one at a time
+    "MD003": { "style": "atx" },                     // "#" headings only
+    "MD018": true, "MD019": true,                    // one space after the "#"
+    "MD022": true, "MD023": true,                    // headings stand alone and start the line
+    "MD025": { "front_matter_title": "" },           // one level-1 heading: the editorial title
+    "MD041": { "front_matter_title": "" },           // the first line after the front matter is that heading
+    "MD047": true                                    // files end with a newline
+  }
+}

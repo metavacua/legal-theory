@@ -1,0 +1,5 @@
+United States Reports opinions from the U.S. Government Publishing Office (official PDF, not committed); the text layer is
+extracted unchanged with pdftotext -layout (poppler). Read 2026-12-30.
+USREPORTS-576-644.txt  c827cfa0c0961babf6c9537143f8fec41666fa7eca152f5a74f1781c6b17a02b
+    Obergefell v. Hodges (2015) 576 U.S. 644; No. 14-556, decided June 26, 2015.
+    https://www.govinfo.gov/content/pkg/USREPORTS-576/pdf/USREPORTS-576-644.pdf  SHA-256 of the PDF c928ebdd3454f37d39ffded5b89eb7eb927a9508c8a46db15c21012cb43a8a89

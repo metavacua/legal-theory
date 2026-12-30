@@ -1,0 +1,103 @@
+Industrial Welfare Commission orders of the 2001 series, as posted by the Department of Industrial Relations,
+downloaded 2026-12-27 from https://www.dir.ca.gov/IWC/IWCArticle<n>.pdf. Order 15-2001 is in ../iwc-order-15-2001/.
+The PDFs are not kept. Each .md is a conversion of the PDF's own structure tags (tagged PDF): text by marked content (pdfminer.six 20260107), structure by the StructTreeRoot (pikepdf 10.19.0), HTML to Markdown by pandoc 3.1.3.
+Text the exporter left outside the tags, or marked as a layout artifact, is kept and placed by its position on the
+page; page numbers and other pagination artifacts are omitted.
+
+Note: the posted forms of Orders 1-9 are Rev. 11/2018 and carry the figures of that year; Orders 10-17 are Rev.
+12/2026. The exemption text of Section 1 is the subject of the exempt-labor reference; the rest is kept whole.
+
+file           order    form                            PDF modified               SHA-256 of the PDF
+IWCArticle1.md 1-2001  IWC FORM 1101 (Rev. 11/2018)    Wed Aug 26 07:43:34 2020 UTC b455a0ed78c077c209bbd26ce3f55d69095feaff325b000a1b6a247136574e43
+    Manufacturing Industry
+IWCArticle2.md 2-2001  IWC FORM 1102 (Rev. 11/2018)    Thu Aug 27 20:48:18 2020 UTC 07277d43408c97f371525974c16dbe3dd4ce7f86924127cf4ae8de54e865cc3e
+    Personal Service Industry
+IWCArticle3.md 3-2001  IWC FORM 1103 (Rev. 11/2018)    Thu Aug 27 20:14:40 2020 UTC 61e0a7c4087174ea7012cf16575ac2ff38934d4a52418c97956a193b657e4caf
+    Canning, Freezing and Preserving Industry
+IWCArticle4.md 4-2001  IWC FORM 1104 (Rev. 11/2018)    Thu Aug 27 22:09:20 2020 UTC cc4fb0d2acd6b710f1a9b729f7b6ea975228abb780b8c853861631da07d8e3a7
+    Professional, Technical, Clerical, Mechanical and Similar Occupations
+IWCArticle5.md 5-2001  IWC FORM 1105 (Rev. 11/2018)    Thu Aug 27 22:01:18 2020 UTC d32c2d4426e2cd79f9750c7064512bafb25bee69d0a771c049e468d82dd723a1
+    Public Housekeeping Industry
+IWCArticle6.md 6-2001  IWC FORM 1106 (Rev. 11/2018)    Thu Aug 27 22:04:12 2020 UTC c68896646a22c4e47e168ffe37a7c5bb0fd38213b6869067236d69c1dd54c51d
+    Laundry, Linen Supply, Dry Cleaning and Dyeing Industry
+IWCArticle7.md 7-2001  IWC FORM 1107 (Rev.11/2018)     Wed Aug 26 08:12:13 2020 UTC c5ba096eacaedf2cd79bd00d6be9b22ea96ce720e2bb292fb785d9659f43cb2f
+    Mercantile Industry
+IWCArticle8.md 8-2001  IWC FORM 1108 (Rev. 11/2018)    Wed Aug 26 08:21:22 2020 UTC 7374d38340e0ba602b9b29ec0d99982fe8c541ca2a72fe237aa2951399af72ba
+    Industries Handling Products After Harvest
+IWCArticle9.md 9-2001  IWC FORM 1109 (Rev. 11/2018)    Wed Aug 26 08:14:23 2020 UTC 63335fc10aea18edb373a74d3712fd97a05576de83e049545376b4156806a9c5
+    Transportation Industry
+IWCArticle10.md 10-2001  IWC FORM 1110 (Rev.12/2026)     Tue Dec  8 23:56:02 2026 UTC 3f0f8bcb6cd6f3bb0e8add243ddb0045f7292d1734c0442a84d1fe5e380c05b1
+    Amusement and Recreation Industry
+IWCArticle11.md 11-2001  IWC FORM 1111 (Rev.12/2026)     Thu Dec 10 22:55:01 2026 UTC 4661adf0b7049114a42d771204f89722cbc162296fac8db995ca63e75b056569
+    Broadcasting Industry
+IWCArticle12.md 12-2001  IWC FORM 1112 (Rev.12/2026)     Wed Dec  9 00:04:17 2026 UTC b7a3e325d96221419eacc2ccad55bc474c918290f49c3da11f9b22220c5a7406
+    Motion Picture Industry
+IWCArticle13.md 13-2001  IWC FORM 1113 (Rev.12/2026)     Thu Dec 10 22:22:53 2026 UTC 71dede055ab4dada1c3dea5d1ea2b1ee71fdc78d27ae67d54d60172496ee9349
+    Industries Preparing Agricultural Products for Market, on the Farm
+IWCArticle14.md 14-2001  IWC FORM 1114 (Rev. 12/2026)    Thu Dec 10 22:23:30 2026 UTC c80a949843c54ba57eb54ffa86701c920643a6e9a594f19461fa50a5d643ad80
+    Agricultural Occupations
+IWCArticle16.md 16-2001  IWC FORM 1114 (Rev. 12/2026)    Wed Dec  9 00:22:40 2026 UTC e45efdb4572ca2f15def0452cf7fb301643a47f62a2bcc1763042face2f30134
+    Certain On-Site Occupations in the Construction, Drilling, Logging and Mining Industries
+IWCArticle17.md 17-2001  IWC FORM 1117 (Rev. 12-2026)    Wed Dec  9 00:26:50 2026 UTC 0249042a710cd7ee9f22f91defcef9cab1429e8501fdd2d6e620ba6a535f6cac
+    Miscellaneous Employees
+
+Known defects of the source PDFs and how each conversion handles them:
+IWCArticle1.md: 12 stray space glyphs drawn back over earlier text (dropped).
+IWCArticle2.md: 4 stray space glyphs drawn back over earlier text (dropped).
+IWCArticle3.md: 2 stray space glyphs drawn back over earlier text (dropped).
+IWCArticle4.md: 1 stray space glyph drawn back over earlier text (dropped); line-end hyphen kept by dictionary: the-job.
+IWCArticle5.md: 1 stray space glyph drawn back over earlier text (dropped).
+IWCArticle6.md: 24 stray space glyphs drawn back over earlier text (dropped).
+IWCArticle7.md: 20 stray space glyphs drawn back over earlier text (dropped).
+IWCArticle8.md: 18 stray space glyphs drawn back over earlier text (dropped).
+IWCArticle9.md: a garbled text layer outside the structure tree (omitted).
+IWCArticle12.md: line-end hyphen kept by dictionary: off-production.
+IWCArticle14.md: 1 stray space glyph drawn back over earlier text (dropped).
+IWCArticle16.md: structure tree root has no /K (rebuilt from the ParentTree); tag order runs back up pages 2, 7 (left as tagged); 5 passages referenced twice in the tags (kept once).
+
+SHA-256 of the converted files as first committed, before revision:
+9642e9f1bb0521033534581a9f66418ea547318bc62533a9981fafef1f7cea22  IWCArticle1.md
+ba69272e6689716567b104f4bba9433de8205b2df9b3b007da1565c448d7e95a  IWCArticle2.md
+18e7d5ec219f0270bd717a949a87d0c98183a8e179a492c32556e7e1f568e227  IWCArticle3.md
+dbf70839859f31f1b26ac384c3e8a0166d85e32a08c0262f747d41ec3ca1a0c9  IWCArticle4.md
+923a09ed9f54471d9f39ed54831b7b94be1e7a461de11291e364543efe20aaf0  IWCArticle5.md
+5bbd39a58e62596c1acdded66ed23221158130c532682aa342ffc9bd139cf1d0  IWCArticle6.md
+33b34f5f021f034c22da806edd3f6cd0e9944deb8e99195deb834827601229b7  IWCArticle7.md
+d378077b69b6b159feee8d7b66c68cce22d6d4764b7c969db5e3521d90e3de47  IWCArticle8.md
+64f24cd89493d6e86c5547e5e0520b327c8ac30213a4ccd4e07feb15ece8743f  IWCArticle9.md
+b5f558e36476cbc4a4e46732cfb5522ef9709d265b9250c5fc55452c004c210f  IWCArticle10.md
+0a91c5b1207ebbfd46b9e9a2f44c761e905c67da2b57dbc87e93e968f237437b  IWCArticle11.md
+c3fa73ccf7674d782123930d3881136d45a6d61715664238862445510ffb89e3  IWCArticle12.md
+0c3f012608783372466b594bc5e00cd88766ca5ac1a7bcfbe808e82a70e48820  IWCArticle13.md
+eedd0610721e396985f5c7cad104153f88a3ea2b2d4618ab8f141bf3a508753a  IWCArticle14.md
+4b03e06cd31fea079e60999bdac0bedc90022c8e07b4ef8eae7f659002978200  IWCArticle16.md
+479a03000a486a3f50983190747b436d84abfe878455d6916c7905feed902104  IWCArticle17.md
+
+Revisions (unofficial). Each .md is the conversion above, revised in separate commits; the file history shows
+every change. Each file opens with front matter and an "Unofficial text" notice linking the official PDF.
+  1. Headings: one level-1 heading (the front-matter title); the State's headings from level 2.
+     The numbered sections are level 2 and nothing else is a heading.
+  2. Typography, in running text only: curly quotation marks and apostrophes; a hyphen used as a dash between
+     words becomes a spaced en dash; "Rev." is followed by a space; an opening quotation mark printed as a
+     closing one is turned; ligature characters become their letters. Number ranges are left as printed.
+     Orders 4-12, exported from Word, map their quotation marks to U+2015 and U+2016 ("―Meal‖ means"); these
+     become curly quotation marks, as printed.
+  3. Text-layer restorations, where the printed page reads correctly but its text layer does not; made without
+     brackets:
+       IWCArticle4.md, Section 12: "andpermit" and "totakerest" read "and permit" and "to take rest";
+       IWCArticle5.md, Section 12: "dailyat" reads "daily at". The PDFs set a narrow word space (0.06-0.07 em)
+       but draw no space character there.
+  5. Corrections of errors the State printed, in brackets (The Bluebook, rule 5.2): added or changed characters
+     are bracketed; a word run together or split is bracketed whole; an error kept as printed is marked [sic].
+       IWCArticle3.md, Section 7:     "beaggregated"            -> "[be aggregated]"
+       IWCArticle4.md, Section 2(U):  "Workweek”" (no opening)  -> "[“]Workweek”"
+       IWCArticle5.md, Section 2:     "prescrip tions"          -> "[prescriptions]"
+       IWCArticle6.md, back matter:   "Cinese Language" (alt)   -> "C[h]inese Language"
+       IWCArticle10.md, Section 3:    "affected ... unit”"      -> "[“]affected employees in the work unit”"
+       IWCArticle13.md, Section 1(A): "re- quired"              -> "[required]"
+       IWCArticle14.md, Section 4:    "seven-day-aweek"         -> "seven-day-a[-]week"
+       IWCArticle14.md, Section 10:   "Meals and Lodging."      -> "[MEALS AND LODGING]." (the other headings' capitals)
+       IWCArticle16.md, form line:    "IWC FORM 1114"           -> "IWC FORM 1114 [sic]" (Order 14's number; the
+                                       series implies 1116, which DIR doesn't state; the front matter keeps the form
+                                       line as printed, since it identifies the source)
+       IWCArticle17.md, form line:    "(Rev. 12-2026)"          -> "(Rev. 12[/]2026)"

@@ -1,0 +1,9 @@
+Code of Federal Regulations, title 29, sections 541.602 (salary basis) and 531.35 ("free and clear" payment;
+"kickbacks"), annual edition of July 1, 2025, taken unchanged from the Government Publishing Office's govinfo bulk XML:
+https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec541-602.xml (read 2026-12-27)
+and https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xml/CFR-2025-title29-vol3-sec531-35.xml (read 2026-12-28).
+Labor Code section 204, subdivision (a) refers to Part 541 for the salaries of exempt employees.
+
+SHA-256 of the files:
+f406ee372e88409cff04c16861265cace01907c9ad5a3f59fcf77b05b4951e0f  CFR-2025-title29-vol3-sec541-602.xml
+2bb45a82d790236e4e83b3b84f8050bd935cf18b6b5b8fee89b1bb1c1d212247  CFR-2025-title29-vol3-sec531-35.xml

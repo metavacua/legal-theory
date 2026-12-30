@@ -1,0 +1,317 @@
+{
+  "id": 5729969,
+  "name": "ERNEST KETTENRING, Plaintiff and Appellant, v. LOS ANGELES UNIFIED SCHOOL DISTRICT, Defendant and Respondent",
+  "name_abbreviation": "Kettenring v. Los Angeles Unified School District",
+  "decision_date": "2008-10-09",
+  "docket_number": "No. B197513",
+  "first_page": "507",
+  "last_page": "517",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "167 Cal. App. 4th 507"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "621 P.2d 856",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "170 Cal.Rptr. 817",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "28 Cal.3d 692",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2259823
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/28/0692-01"
+      ]
+    },
+    {
+      "cite": "61 P.3d 1130",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "pin_cites": [
+        {
+          "page": "1136-1137"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "148 Wn.2d 528",
+      "category": "reporters:state",
+      "reporter": "Wash. 2d",
+      "case_ids": [
+        609212
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-2d/148/0528-01"
+      ]
+    },
+    {
+      "cite": "155 P.3d 284",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "56 Cal.Rptr.3d 880",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "40 Cal.4th 1094",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        3159384
+      ],
+      "pin_cites": [
+        {
+          "page": "1102, fn. 4"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/40/1094-01"
+      ]
+    },
+    {
+      "cite": "523 P.2d 629",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "114 Cal.Rptr. 589",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "11 Cal.3d 821",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2302319
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/11/0821-01"
+      ]
+    },
+    {
+      "cite": "595 P.2d 113",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "155 Cal.Rptr. 679",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "24 Cal.3d 369",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2265671
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/24/0369-01"
+      ]
+    },
+    {
+      "cite": "134 Cal.Rptr.2d 179",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "108 Cal.App.4th 788",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        282424
+      ],
+      "pin_cites": [
+        {
+          "page": "794"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/108/0788-01"
+      ]
+    },
+    {
+      "cite": "29 C.F.R. \u00a7 541.602",
+      "category": "laws:admin_compilation",
+      "reporter": "C.F.R.",
+      "weight": 2,
+      "year": 2007,
+      "pin_cites": [
+        {
+          "page": "(a)"
+        },
+        {
+          "page": "(a)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "72 Cal.Rptr.3d 763",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "160 Cal.App.4th 362",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        3918425
+      ],
+      "pin_cites": [
+        {
+          "page": "369-370"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/160/0362-01"
+      ]
+    },
+    {
+      "cite": "29 U.S.C. \u00a7 201",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "et seq."
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "978 P.2d 2",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "85 Cal.Rptr.2d 844",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "20 Cal.4th 785",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        829704
+      ],
+      "pin_cites": [
+        {
+          "page": "794-795"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/20/0785-01"
+      ]
+    },
+    {
+      "cite": "42 Cal.Rptr.3d 191",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "138 Cal.App.4th 1135",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        6051314
+      ],
+      "pin_cites": [
+        {
+          "page": "1155"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/138/1135-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 938,
+    "char_count": 23438,
+    "ocr_confidence": 0.915,
+    "pagerank": {
+      "raw": 7.117871488192324e-08,
+      "percentile": 0.4273637188886302
+    },
+    "sha256": "20377091c12e39856fb32b4cc6f53619a6aad0c9c238abd53e45ca25b95adba1",
+    "simhash": "1:3709ad092df74ef0",
+    "word_count": 3592
+  },
+  "last_updated": "2024-02-27T20:22:39.289894+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "ERNEST KETTENRING, Plaintiff and Appellant, v. LOS ANGELES UNIFIED SCHOOL DISTRICT, Defendant and Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nHASTINGS, J.\nThe Los Angeles Unified School District (LAUSD or District) pays adult education teachers a regular periodic amount, identified as a \u201csalary\u201d in the applicable collective bargaining agreement, calculated by multiplying a flat hourly rate for each hour of classroom teaching. LAUSD does not pay for additional time spent outside of classroom instruction for preparation, grading or other tasks in connection with the class. Ernest Kettenring, an adult education teacher in the District, filed a class action lawsuit alleging that the compensation structure violates state minimum wage laws. At the parties\u2019 request, the trial court ruled on \u201cthreshold legal issues\u201d based on stipulated facts, and determined that the Labor Code\u2019s minimum wage provisions did not apply to the District. Kettenring then filed a petition for a writ of mandate arguing that the structure as applied to part-time adult education teachers violated the Education Code. The trial court denied the petition. Kettenring appealed.\nWe conclude that adult education teachers fall within the professional exemption to Industrial Welfare Commission wage order No. 4-2001. We also affirm the court\u2019s conclusion that the salary structure does not violate Education Code section 45025, which requires proportional compensation for part-time employees.\nBACKGROUND\nWe base these facts on the joint stipulated facts filed by the parties and on the collective bargaining agreement (CBA) between LAUSD and United Teachers Los Angeles (UTLA), which represents both regular and adult education teachers.\nLAUSD provides regular instruction to more than 900,000 children throughout Los Angeles in kindergarten through 12th grade, and also teaches approximately 90,000 adult students. The District\u2019s adult education program includes basic and secondary education, citizenship preparation, English as a second language, literacy, parenting and family education, and programs for adults with disabilities.\nUnder the CBA, \u201cregular education teachers generally receive an annual salary according to a salary schedule\u201d which increases based on years of experience and education. Article XXI of the CBA governs \u201cAdult and Career Education,\u201d and provides that adult education teachers assigned more than 10 hours per week are within the bargaining unit. Pursuant to appendix E of the CBA, titled \u201cSalary Tables and Rates,\u201d adult education teachers are compensated on a flat hourly rate for each unit-hour of classroom instruction. The rate includes step advancement and pay increases based on years of teaching experience. In 2004-2005, the hourly rate was between $35.58 and $46.46.\nArticle IX, section 3.0 provides that regular education teachers have a minimum uniform onsite obligation. Section 3.3 requires adult education teachers to be on site 10 minutes before and after their first and last classes of each day. Section 4.0 requires that all teachers, regular education and adult education alike, perform related professional duties outside of classroom hours, such as preparation, planning, grading, supervising students, or participating in District programs. These sections, and the practice of paying adult education teachers according to an hourly rate multiplied by the number of unit-hours taught, have been part of the bargaining agreement between the District and the UTLA since 1978.\nErnest Kettenring and Veta Patrick, both adult education teachers, filed a complaint against the District on November 29, 2005, asserting a putative class action on behalf of themselves and other adult education teachers to recover what they term as \u201cunpaid hourly wages\u201d for time spent working outside of classroom instruction. (Patrick did not join Kettenring in this appeal.) Kettenring contended the compensation structure required him and other adult education teachers to work without pay for the mandated time spent before and after classroom instruction, including meetings, preparation, and grading. He asserted claims under Labor Code section 1194 for unpaid minimum wages and failure to pay wages timely under Labor Code section 204. He also asserted claims for waiting time penalties under Labor Code section 203 on behalf of adult education teachers no longer working for the District.\nThe District answered, and the parties stipulated that the trial court hear a preliminary motion to determine \u201cdifficult and novel . . . threshold legal issues\u201d:\n1. Does Labor Code section 203 or 204 apply to the District?\n2. Is the District\u2019s payment arrangement for adult education teachers authorized under Government Code section 3540 (the Educational Employment Relations Act) and the Education Code, irrespective of Labor Code section 1194 and wage order No. 4-2001?\n3. Does the payment system qualify as a piece-rate system under wage order No. 4-2001, assuming the wage order applies?\n4. Are adult education teachers exempt under the professional exemption?\nThe parties filed a \u201cJoint Stipulation and Statement\u201d and stipulated to relevant facts, including that \u201c[ujnder the existing CBA . . . adult education teachers are paid a salary based on a flat hourly rate that corresponds to each hour of classroom instruction. The salary structure provides for an increasing rate based on years of teaching experience.\u201d (Italics added.) The CBA also required the adult education teachers to be present 10 minutes before and after their first and last classes of the day, and required the teachers to perform a variety of related professional duties outside the classroom.\nThe trial court heard argument on the motion and issued its ruling on June 16, 2006. The court concluded:\n1. Labor Code sections 203 and 204 did not apply to the District.\n2. The payment schedule for adult education teachers was authorized by Government Code section 3540 and the Education Code.\n3. The payment system was a \u201ctask-based\u201d compensation under wage order No. 4-2001, and\n4. Whether adult education teachers were exempt from, wage order-No. 4-2001 called for a premature factual determination.\nIn a joint statement, the parties agreed that the ruling was equivalent to a decision that Kettenring\u2019s complaint did not state facts sufficient to constitute a cause of action under the Labor Code, and/or that Kettenring had no remedy against the District under the code. The statement also announced that Kettenring planned to pursue claims against the District for a violation of Education Code section 45025. The court allowed Kettenring to proceed with a petition for a writ of mandate, which Kettenring filed on July 28, 2006.\nAfter oral argument, the trial court issued a ruling and order regarding petition for a writ of mandate on October 31, 2006, concluding that Kettenring had not demonstrated that LAUSD had violated Education Code section 45025. The court entered judgment for the District on January 9, 2007, and Kettenring filed this timely appeal.\nSTANDARD OF REVIEW\nWe review de novo the trial court\u2019s application of law to stipulated facts, and may affirm the decision if it is correct on any ground, so long as the parties have had an opportunity to address the issue on appeal. (Syngenta Crop Protection, Inc. v. Helliker (2006) 138 Cal.App.4th 1135, 1155 [42 Cal.Rptr.3d 191].)\nDISCUSSION\nI. Adult Education Teachers Qualify for the Professional Exemption from Wage Order No. 4-2001\nKettenring\u2019s complaint alleged that the District violated Labor Code section 1197 and California\u2019s Industrial Welfare Commission (IWC) wage order No. 4-2001 by failing to pay adult education teachers at least the hourly minimum wage for the hours they work outside of classroom instruction. Labor Code section 1197 requires employers to pay the minimum wage, and Labor Code section 1194 authorizes an employee who receives less than the applicable legal minimum wage, or who has not been paid for overtime, to sue the employer.\nLabor Code section 515, subdivision (a), authorizes the IWC to create an exemption from overtime pay for \u201cexecutive, administrative, and professional employees.\u201d The IWC adopted wage order No. 4-2001 (Cal. Code Regs., tit. 8, \u00a7 11040), which provides that employers must pay employees \u201cnot less than the applicable minimum wage for all hours worked in the payroll period, whether the remuneration is measured by time, piece, commission, or otherwise.\u201d (Wage order No. 4-2001, \u00a7 4(B).) The wage order includes a \u201cprofessional exemption\u201d which applies to anyone \u201clicensed or certified by the State of California and . . . primarily engaged in the practice of . . . teaching,\u201d who \u201ccustomarily and regularly exercises discretion and independent judgment in the performance of duties,\u201d and who \u201cearns a monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment\u201d (40 hours per week). (Wage order No. 4-2001, \u00a7 1(A)(3)(a), (c), (d), italics added.) The employer claiming the professional exemption\u2014here, the District\u2014has the burden to prove that the employees are exempt. (Ramirez v. Yosemite Water Co. (1999) 20 Cal.4th 785, 794-795 [85 Cal.Rptr.2d 844, 978 P.2d 2].)\nNo party disputes that the adult education teachers are certified by the State of California, are engaged in teaching, exercise independent judgment, and earn, as reflected in the \u201csalary\u201d schedule in the CBA, a monthly compensation far higher than two times the state minimum wage for full-time employment. Their job duties and pay amount therefore qualify the adult education teachers for the professional exemption. Kettenring argues, however, that despite the parties\u2019 continuing use of the term \u201csalary,\u201d the compensation structure is not a true \u201csalary\u201d for application of the professional exemption to the wage order. We disagree.\nThe federal Fair Labor Standards Act of 1938 (29 U.S.C. \u00a7 201 et seq.) applies a \u201csalary basis test\u201d to determine whether employees who are classified by their employers as \u201csalaried,\u201d and therefore exempt from minimum wage and overtime requirements, are in fact properly subject to exemption. (See Service Employees Internat. Union, Local 250 v. Colcord (2008) 160 Cal.App.4th 362, 369-370 [72 Cal.Rptr.3d 763].) State law must meet or exceed standards adopted under federal law, and California follows the federal salary basis test to a substantial degree. (Id. at p. 370, fn. 5.) Federal regulations provide that \u201cAn employee will be considered to be paid on a \u2018salary basis\u2019 within the meaning of these regulations if the employee regularly receives each pay period on a weekly, or less frequent basis, a predetermined amount constituting all or part of the employee\u2019s compensation, which amount is not subject to reduction because of variations in the quality or quantity of the work performed. . . . [A]n exempt employee must receive the full salary for any week in which the employee performs any work without regard to the number of days or hours worked.\u201d (29 C.F.R. \u00a7 541.602(a) (2007).)\nWe are limited to considering the facts stipulated to by the parties for the purpose of determining this \u201cthreshold legal issue,\u201d as well as the terms of the CBA, which was attached to the stipulation as an exhibit. The stipulation states that Kettenring does not assert that LAUSD has violated the CBA. According to article XIV (\u201cSalaries\u201d), section 32.1 of the CBA, the compensation for all teachers is \u201cannualized and paid in twelve (12) equal monthly installments.\u201d The language of the CBA establishes that the adult education teachers receive a \u201cpredetermined amount constituting all or part of [their] compensation, which amount is not subject to reduction because of variations in the . . . quantity of the work performed.\u201d (29 C.F.R. \u00a7 541.602(a) (2007).) The District has thus met its burden to show that the adult education teachers are paid on a \u201csalary basis,\u201d and nothing in the stipulated facts indicates that the District has paid the adult education teachers less some months than others.\nOn this record, we conclude that the adult education teachers are paid on a \u201csalary basis\u201d and thus qualify for application of the professional exemption from wage order No. 4-2001. The fact that the CBA takes into consideration as part of the calculation a negotiated hourly rate does not make it other than a salary.\nII. The Education Code Does Not Prohibit the Payment Structure for Part-time Adult Education\nKettenring\u2019s writ petition requested that the trial court issue a peremptory writ of mandate commanding the District to pay part-time adult education teachers for each hour actually spent working rather than for classroom hours only, and damages for back wages during the applicable limitations period. Where, as here, the trial court\u2019s mling on a writ petition determined questions of law where the facts are undisputed, we are not bound by the trial court\u2019s decision but may make our own determination. (Lomeli v. Department of Corrections (2003) 108 Cal.App.4th 788, 794 [134 Cal.Rptr.2d 179].)\nEducation Code section 45025 (formerly \u00a7 13503.1) provides: \u201cAny person employed by a district in a position requiring certification qualifications who serves less than the minimum schoolday . . . may specifically contract to serve as a part-time employee. In fixing the compensation of part-time employees, governing boards shall provide an amount which bears the same ratio to the amount provided full-time employees as the time actually served by such part-time employees bears to the time actually served , by full-time employees of the same grade or assignment. This section shall not apply to any person classified as a temporary employee under Sections 44919 and [44929.25],[] or any person employed as a part-time employee above and beyond his employment as a full-time employee in the same school district.\u201d Kettenring argues that section 45025 requires that the wages of part-time adult education teachers be proportionate to the wages of full-time adult education teachers, and that paying part-time adult education teachers by the hour for only classroom instruction means that their wages are not proportionate.\nThe District contends that the part-time adult education teachers are temporary employees exempt from the proportionality requirements of Education Code section 45025, which explicitly provides that it does not apply to \u201cany person classified as a temporary employee under Sections 44919 and [44929.25].\u201d\nA. Under Education Code section 44929.25, part-time adult education teachers are temporary employees\nEducation Code section 44929.25, provides: \u201cNotwithstanding any other provision to the contrary, any person who is employed to teach adults for not more than 60 percent of the hours per week considered a full-time assignment for permanent employees having comparable duties shall be classified as a temporary employee, and shall not become a probationary employee under the provisions of Section 44954.\u201d (Italics added.) Education Code section 44954 describes the circumstances under which temporary employees requiring certification may be released, and is not in issue here. The question before us is whether part-time adult education teachers work no more than 60 percent of full time. If so, they are temporary employees under section 44929.25, and are not covered by Education Code section 45025\u2019s requirement that their wages be strictly proportional to those of full-time teachers.\nKettenring describes part-time adult education teachers as those teaching up to 18 hours a week. Under the CBA, a full-time assignment is 30 hours a week. Eighteen hours is 60 percent of 30 hours; therefore, the part-time adult education teachers on whose behalf Kettenring argues are working \u201cnot more than 60 percent of the hours per week considered a full-time assignment for permanent employees having comparable duties.\u201d (Ed. Code, \u00a7 44929.25.) The part-time adult education teachers are thus \u201ctemporary employees\u201d under section 44929.25, and are not subject to the proportionality requirement of Education Code section 45025.\nB. Education Code section 44919 need not be considered because Education Code section 44929.25 applies\nKettenring argues that before part-time adult education teachers can be exempt from Education Code section 45025, they must qualify as temporary employees not under Education Code section 44929.25 alone, but also under Education Code section 44919, which classifies as temporary employees certified adult education teachers who teach \u201cfor not more than four school months of any school term.\u201d He points to section 45025\u2019s provision that the proportionality requirement does not apply \u201cto any person classified as a temporary employee under Sections 44919 and [44929.25].\u201d (Italics added.)\nIn Peralta Federation of Teachers v. Peralta Community College Dist. (1979) 24 Cal.3d 369 [155 Cal.Rptr. 679, 595 P.2d 113], our Supreme Court held that the word \u201cand\u201d in the statute did not require that both sections apply before a teacher qualified as a temporary employee. Teachers who met the 60 percent rule of what is now Education Code section 44929.25 qualified as temporary employees whether or not they also met the description of what is now Education Code section 44919: \u201cSince section 13337 [44919] and section 13337.5 [44929.25] each contains its own provisions for temporary classification, not dependent on those of any other section, we construe section 13503.l\u2019s [45025] exclusion to apply to employees such as plaintiffs who are classified under section 13337.5 [44929.25] alone.\u201d (Peralta Federation of Teachers v. Peralta Community College Dist., supra, 24 Cal.3d at p. 385.) This conclusion is consistent with Balen v. Peralta Junior College Dist. (1974) 11 Cal.3d 821 [114 Cal.Rptr. 589, 523 P.2d 629], in which the court held that a long-term teacher who taught 40 percent time was entitled to probationary, not temporary, status because he was hired before the Legislature enacted Education Code former section 13337.5, which is now section 44929.25.\nIt follows that Kettenring\u2019s proposed class of part-time adult education teachers who work no more than 60 percent of full time qualify as temporary employees under Education Code section 44929.25, without regard to whether they are temporary employees under Education Code section 44919\u2019s definition. Education Code section 45025 does not apply to the adult education teachers.\nDISPOSITION\nThe judgment is affirmed. The District is entitled to its costs on appeal.\nMallano, P. J., and Rothschild, J., concurred.\nA petition for a rehearing was denied October 27, 2008, and appellant\u2019s petition for review by the Supreme Court was denied January 14, 2009, SI68295. George, C. J., did not participate therein.\nRetired Associate Justice of the Court of Appeal, Second Appellate District, Division Five, assigned by the Chief Justice pursuant to article VI, section 6 of the California Constitution.\n\u201c3.3 Adult education employees shall be at their assigned duty station at least ten (10) minutes before the first daily class or other assignment begins, shall remain at their assigned duty station at least ten (10) minutes after the last class or other scheduled period of work ends and shall also remain on-site beyond the minimum on-site hours as reasonably necessary to perform duties described in Section 4.0, below. [*\u00a10 ... H]\n\u201c4.0 Other Professional Duties: Each employee is responsible not only for classroom duties (or, in the case of non-classroom teachers, scheduled duties) for which properly credentialed, but also for all related professional duties. Such professional duties include the following examples: instructional planning; preparing lesson plans in a format appropriate to the teacher\u2019s assignment; preparing and selecting instructional materials; reviewing and evaluating the work of pupils; communicating and conferring with pupils, parents, staff and administrators; maintaining appropriate records; providing leadership and supervision of student activities and organizations; supervising pupils both within and outside the classroom; supervising teacher aides when assigned; cooperating in parent, community and open house activities; participating in staff development programs, professional activities related to their assignment, independent study and otherwise keeping current with developments within their areas or subjects of assignment; assuming reasonable responsibility for the proper use and control of District property, equipment, material and supplies; and attending faculty, departmental, grade level and other meetings called or approved by the immediate administrator.\u201d\nAlthough the Legislature defunded the IWC in 2004, its wage orders remain in effect. *(Murphy v. Kenneth Cole Productions, Inc. (2007) 40 Cal.4th 1094, 1102, fn. 4 [56 Cal.Rptr.3d 880, 155 P.3d 284].)\nOn appeal, Kettenring does not claim that any part-time adult education teachers teach so little that they earn a monthly salary less than twice the state minimum wage (which was $6.75 at the time of his lawsuit) for full-time employment.\nThe Division of Labor Standards Enforcement (DLSE) has interpreted \u201csalary\u201d in wage order No. 4-2001 to mean \u201ca predetermined amount constituting all or part of [the employee\u2019s] compensation, which totals at least two times the California minimum wage per month, which amount is not subject to reduction because of variations in the quality or quantity of work performed.\u201d (DLSE Enforcement Policies and Interpretations Manual (2002) \u00a7 51.6.8, p. 51-7.)\nElsewhere, Kettenring concedes that he is paid \u201cin accordance with the applicable CBA.\u201d\n(Cf. Clawson v. Grays Harbor Coll. Dist. (2003) 148 Wn.2d 528 [61 P.3d 1130, 1136-1137] [applying Washington law and the Fair Labor Standards Act to similar teacher pay system and concluding payment method is consistent with salary basis rate of pay].)\nAt oral argument, Kettenring\u2019s counsel conceded that if Kettenring qualified for the professional exemption to wage order No. 4-2001, we did not need to reach the issue whether Labor Code sections 203 and 204 apply to LAUSD. Under those sections, Kettenring sought additional penalties if he prevailed on his claim that LAUSD must pay adult education teachers for the hours they work outside of classroom instruction. Because we hold that the adult education teachers qualify for the professional exemption, we do not address whether Labor Code sections 203 and 204 apply to LAUSD.\nThe text of the statute cites to section \u201c44888,\u201d an Education Code section that does not exist. The intended reference is to Education Code section 44887, which dealt with tenure of teachers of classes for adults and later became section 44929.25.\nBecause the part-time adult education teachers are temporary employees exempt from Education Code section 45025, the statute\u2019s requirement that employees must be compensated proportionally for \u201ctime actually served\u201d does not apply in this case. (Cf. California Teachers Assn. v. San Diego Community College Dist. (1981) 28 Cal.3d 692 [170 Cal.Rptr. 817, 621 P.2d 856] [applying \u201ctime actually served\u201d language of \u00a7 45025 to teachers who were not temporary employees].)",
+        "type": "majority",
+        "author": "HASTINGS, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Spiro Moss Harness and Gregory N. Karasik for Plaintiff and Appellant.",
+      "Littler Mendelson, Connie L. Michaels and Barrett K. Green for Defendant and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[No. B197513.\nSecond Dist., Div. One.\nOct. 9, 2008.]\nERNEST KETTENRING, Plaintiff and Appellant, v. LOS ANGELES UNIFIED SCHOOL DISTRICT, Defendant and Respondent.\nCounsel\nSpiro Moss Harness and Gregory N. Karasik for Plaintiff and Appellant.\nLittler Mendelson, Connie L. Michaels and Barrett K. Green for Defendant and Respondent."
+  },
+  "file_name": "0507-01",
+  "first_page_order": 531,
+  "last_page_order": 541
+}

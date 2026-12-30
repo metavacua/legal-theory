@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="cfr.xsl"?>
+<CFRGRANULE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="CFRMergedXML.xsd">
+    <FDSYS>
+        <CFRTITLE>29</CFRTITLE>
+        <CFRTITLETEXT>Labor</CFRTITLETEXT>
+        <VOL>3</VOL>
+        <DATE>2025-07-01</DATE>
+        <COVERONLY>false</COVERONLY>
+        <ORIGINALDATE>2025-07-01</ORIGINALDATE>
+        <TITLE>Payment Where Additions or Deductions Are Involved</TITLE>
+        <ANCESTORS>
+            <PARENT HEADING="Title 29" SEQ="6">Labor</PARENT>
+            <PARENT HEADING="Subtitle B" SEQ="5">Regulations Relating to Labor (Continued)</PARENT>
+            <PARENT HEADING="CHAPTER V" SEQ="4">WAGE AND HOUR DIVISION, DEPARTMENT OF LABOR</PARENT>
+            <PARENT HEADING="SUBCHAPTER A" SEQ="3">REGULATIONS</PARENT>
+            <PARENT HEADING="PART 531" SEQ="2">WAGE PAYMENTS UNDER THE FAIR LABOR STANDARDS ACT OF 1938</PARENT>
+            <PARENT HEADING="Subpart C" SEQ="1">Interpretations</PARENT>
+            <PARENT HEADING="" SEQ="0">How Payments May Be Made</PARENT>
+        </ANCESTORS>
+    </FDSYS>
+    <SECTION>
+        <SECTNO>§ 531.35</SECTNO>
+        <SUBJECT>“Free and clear” payment; “kickbacks.”</SUBJECT>
+        <P>
+            Whether in cash or in facilities, “wages” cannot be considered to have been paid by the employer and received by the employee unless they are paid finally and unconditionally or “free and clear.” The wage requirements of the Act will not be met where the employee “kicks-back” directly or indirectly to the employer or to another person for the employer's benefit the whole or part of the wage delivered to the employee. This is true whether the “kick-back” is made in cash or in other than cash. For example, if it is a requirement of the employer that the 
+            <PRTPAGE P="214"/>
+            employee must provide tools of the trade which will be used in or are specifically required for the performance of the employer's particular work, there would be a violation of the Act in any workweek when the cost of such tools purchased by the employee cuts into the minimum or overtime wages required to be paid him under the Act. See also in this connection, § 531.32(c).
+        </P>
+    </SECTION>
+    <SUBJGRP>
+        <HD SOURCE="HED">Payment Where Additions or Deductions Are Involved</HD>
+    </SUBJGRP>
+</CFRGRANULE>

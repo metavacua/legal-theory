@@ -1,0 +1,6 @@
+California Constitution sections as currently in force, in the Legislature's own markup (CaML), taken unchanged from the
+official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table LAW_SECTION_TBL, code CONS).
+Read 2026-12-29.
+CONS-VI-15.xml    LAW_SECTION_TBL_163224.lob 1ccc39ddefb1902c9f2e181af4167843b205f38621f38e4e2a0ac921df3bff40
+    Sec. 15 amended Nov. 5, 2002, by Prop. 48. Res.Ch. 88, 2002.
+Saved for the qualification of judges: art. VI, sec. 15 (ten years as a member of the State Bar or a judge of a court of record).

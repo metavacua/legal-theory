@@ -1,0 +1,342 @@
+{
+  "id": 6054808,
+  "name": "MARK NEGRI, Plaintiff and Appellant, v. KONING & ASSOCIATES, Defendant and Respondent",
+  "name_abbreviation": "Negri v. Koning & Associates",
+  "decision_date": "2013-05-16",
+  "docket_number": "No. H037804",
+  "first_page": "392",
+  "last_page": "401",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "216 Cal. App. 4th 392"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "29 C.F.R. \u00a7 541.118",
+      "category": "laws:admin_compilation",
+      "reporter": "C.F.R.",
+      "year": 2002,
+      "pin_cites": [
+        {
+          "page": "(a)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "84 Cal.Rptr.3d 196",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 C.F.R. \u00a7 541.603",
+      "category": "laws:admin_compilation",
+      "reporter": "C.F.R.",
+      "year": 2012,
+      "pin_cites": [
+        {
+          "page": "(a)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "566 F.3d 618",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        3646333
+      ],
+      "pin_cites": [
+        {
+          "page": "627"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/566/0618-01"
+      ]
+    },
+    {
+      "cite": "410 F.3d 365",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        8951100
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "370"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/410/0365-01"
+      ]
+    },
+    {
+      "cite": "167 Cal.App.4th 507",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        5729969
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "512, fn. 2"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/167/0507-01"
+      ]
+    },
+    {
+      "cite": "29 C.F.R. \u00a7 541.602",
+      "category": "laws:admin_compilation",
+      "reporter": "C.F.R.",
+      "weight": 2,
+      "year": 2012,
+      "pin_cites": [
+        {
+          "page": "(a)"
+        },
+        {
+          "page": "(a)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 C.F.R. \u00a7 541.200",
+      "category": "laws:admin_compilation",
+      "reporter": "C.F.R.",
+      "year": 2012,
+      "pin_cites": [
+        {
+          "page": "(a)(1)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 U.S.C. \u00a7 201",
+      "category": "laws:leg_statute",
+      "reporter": "U.S.C.",
+      "pin_cites": [
+        {
+          "page": "et seq."
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "273 P.3d 513",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "139 Cal.Rptr.3d 315",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "53 Cal.4th 1004",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        5719335
+      ],
+      "pin_cites": [
+        {
+          "page": "1028"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/53/1004-01"
+      ]
+    },
+    {
+      "cite": "978 P.2d 2",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "weight": 5,
+      "opinion_index": 0
+    },
+    {
+      "cite": "85 Cal.Rptr.2d 844",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "20 Cal.4th 785",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        829704
+      ],
+      "pin_cites": [
+        {
+          "page": "794"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/20/0785-01"
+      ]
+    },
+    {
+      "cite": "883 P.2d 960",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "35 Cal.Rptr.2d 418",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.4th 791",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1985974
+      ],
+      "pin_cites": [
+        {
+          "page": "801"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/8/0791-01"
+      ]
+    },
+    {
+      "cite": "512 F.3d. 865",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        4069516
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/512/0865-01"
+      ]
+    },
+    {
+      "cite": "465 F.3d 578",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        3262767
+      ],
+      "year": 2008,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/465/0578-01"
+      ]
+    },
+    {
+      "cite": "481 F.3d 1119",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        3869581
+      ],
+      "weight": 2,
+      "year": 2006,
+      "opinion_index": 0,
+      "case_paths": [
+        "/f3d/481/1119-01"
+      ]
+    },
+    {
+      "cite": "266 P.3d 953",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "135 Cal.Rptr.3d 247",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "53 Cal.4th 170",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        6050899
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/53/0170-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 762,
+    "char_count": 17576,
+    "ocr_confidence": 0.913,
+    "pagerank": {
+      "raw": 5.67683038770863e-08,
+      "percentile": 0.3533536125079107
+    },
+    "sha256": "29809d4c5f277469255a7749a5c9dd2b55b7d8c672cc522f5c1a490e85b08e20",
+    "simhash": "1:a6fdeba09046963d",
+    "word_count": 2874
+  },
+  "last_updated": "2024-02-27T17:29:37.201790+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "MARK NEGRI, Plaintiff and Appellant, v. KONING & ASSOCIATES, Defendant and Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nPREMO, J.\nCalifornia law provides that, absent an exemption, an employee must be paid time and a half for work in excess of 40 hours per week. To be exempt from that requirement the employee must perform specified duties in a particular manner and be paid \u201ca monthly salary equivalent to no less than two times the state minimum wage for full-time employment.\u201d (Lab. Code, \u00a7 515, subd. (a).)\nThe question presented in this case is whether a compensation scheme based solely upon the number of hours worked, with no guaranteed minimum, can be considered a \u201csalary\u201d within the meaning of the pertinent wage and hour laws. We conclude that such a payment schedule is not a salary and, therefore, does not qualify the employee as exempt. Since the trial court found the employee was exempt, we shall reverse.\nA. Factual and Procedural Background\nPlaintiff Mark Negri is an insurance claims adjuster who was employed by defendant Koning & Associates from May 2004 through October 2005. He was paid $29 per hour with no minimum guarantee. When he worked more than 40 hours in a week he still received only $29 per hour. Plaintiff sued defendant for overtime pay. Defendant denied that plaintiff was owed any overtime since he was classified as an exempt employee under the administrative exemption of Industrial Welfare Commission (IWC) wage order no. 4-2001 (Wage Order 4; Cal. Code Regs., tit. 8, \u00a7 11040 (regulations, section 11040)).\nThe matter was tried on undisputed facts submitted in the form of a written stipulation. The stipulation contained 30 separate facts, about half of which related to plaintiff\u2019s job duties. For example, the parties agreed that plaintiff \u201cmade his own schedule\u201d and that he \u201cwas never supervised in the field\u201d by defendant\u2019s managers. He spent most of his time \u201crecording and tabulating data\u201d and \u201ctransmitting that data to insurance carriers.\u201d\nThe stipulation also explained that plaintiff \u201cwas paid based on the total hours he submitted to Defendant for each client.\u201d \u201cEach month, Plaintiff was provided with a billing ledger of all hours that he billed and for which he was compensated.\u201d Plaintiff received \u201call invoices extended to clients based upon Plaintiff\u2019s billed hours.\u201d Plaintiff\u2019s \u201chourly rate of pay was $29 per hour.\u201d \u201c[Defendant] never paid [plaintiff] a guaranteed salary, rather he was paid on an hourly rate of $29.00 per hour per claim basis. That is to say if he worked less claims [szc] in a pay period he made less money than if he worked more claims.\u201d But no matter how much he worked, he did not receive overtime pay; \u201cplaintiff was paid $29 per hour for work done on each claim.\u201d Plaintiff estimated that he worked an \u201caverage 20 hours a week of overtime\u201d during all 66 weeks he worked for defendant.\nPlaintiff\u2019s theory of the case was that since he was compensated based upon the hours he worked he did not receive a salary and, therefore, he could not be categorized as exempt. The trial court did not base its decision on the compensation issue, however. At the time the trial court issued its statement of decision, Harris v. Superior Court (2011) 53 Cal.4th 170 [135 Cal.Rptr.3d 247, 266 P.3d 953] (Harris), which concerned the classification of insurance claims adjusters, was pending before the Supreme Court. The issue in Harris was whether insurance adjusters \u201care not exempt employees as a matter of law.\u201d (Id. at p. 175.) Since the issue had not been decided as a matter of state law, the trial court turned to federal law, noting that Department of Labor regulations state that \u201cinsurance claims adjusters generally meet the duties requirements for the administrative exemption . . . .\u201d The court also cited several federal cases (In re Farmers Ins. Exchange (9th Cir. 2007) 481 F.3d 1119; Cheatham v. Allstate Ins. Co. (5th Cir. 2006) 465 F.3d 578; Roe-Midgett v. CC Services, Inc. (7th Cir. 2008) 512 F.3d. 865), which had held that insurance claims adjusters are exempt employees. Although the trial court found that plaintiff had worked \u201c20 hours of overtime a week,\u201d the court nevertheless concluded that plaintiff was an exempt employee.\nThe trial court entered a judgment in defendant\u2019s favor. Plaintiff has timely appealed.\nB. Discussion\n1. Issue and Standard of Review\nThe only issue on appeal is whether the trial court erred in finding plaintiff to have been an exempt employee notwithstanding the manner in which he was paid. There are no disputed factual issues. Accordingly, the question is one of law subject to our independent review. (Ghirardo v. Antonioli (1994) 8 Cal.4th 791, 801 [35 Cal.Rptr.2d 418, 883 P.2d 960].)\n2. Analysis\nExemptions from the overtime pay requirement are proper only where \u201cthe employee is primarily engaged in the duties that meet the test of the exemption, customarily and regularly exercises discretion and independent judgment in performing those duties, and earns a monthly salary equivalent to no less than two times the state minimum wage for full-time employment.\u201d (Lab. Code, \u00a7 515, subd. (a).) Such exemptions are narrowly construed. (Ramirez v. Yosemite Water Co. (1999) 20 Cal.4th 785, 794 [85 Cal.Rptr.2d 844, 978 P.2d 2].) \u201c[T]he assertion of an exemption from the overtime laws is considered to be an affirmative defense, and therefore the employer bears the burden of proving the employee\u2019s exemption.\u201d (Id. at pp. 794-795.)\nThe parties agree that Wage Order 4, which governs \u201cpersons employed in professional, technical, clerical, mechanical, and similar occupations . . .\u201d (regs., \u00a7 11040, subd. 1), is the regulation that applies here. Wage Order 4 sets forth detailed requirements for the three allowable exemptions; executive, administrative, and professional. (Regs., \u00a7 11040, subd. 1(A)(1), (2), (3).) Among other things, Wage Order 4 provides that to qualify as exempt under any one of these three categories the employee must be primarily engaged in exempt duties (id., subd. 1(A)(1)(e); id., subd. 1(A)(2)(f); id., subd. 1(A)(3)(b)), and earn \u201ca monthly salary equivalent to no less than two (2) times the state minimum wage for full-time employment\u201d (id., subd. 1(A)(1)(f); id., subd. 1(A)(2)(g); id., subd. 1(A)(3)(d)).\nHarris, supra, 53 Cal.4th at page 175, involved the job-duties prong of the exemption test. As the Supreme Court explained, \u201cThe essence of our holding is that, in resolving whether work qualifies as administrative, courts must consider the particular facts before them and apply the language of the statutes and wage orders at issue.\u201d (Id. at p. 190.) Here, however, the question does not relate to the duties prong of the exemption test but to the compensation prong. There is no question that the amount plaintiff was paid exceeded the minimum amount required for exemption. The question is whether the manner in which plaintiff was paid qualifies as a salary within the meaning of Wage Order 4.\nWage Order 4 refers to compensation in the form of a \u201csalary.\u201d It does not define the term. The regulation does not use a more generic term, such as \u201ccompensation\u201d or \u201cpay.\u201d Either of these terms would encompass hourly wages, a fixed annual salary, and anything in between. \u201cSalary\u201d is a more specific form of compensation. A salary is generally understood to be a fixed rate of pay as distinguished from an hourly wage. Thus, use of the word \u201csalary\u201d implies that an exempt employee\u2019s pay must be something other than an hourly wage. California\u2019s Labor Commission noted in an opinion letter dated March 1, 2002, that the Division of Labor Standards Enforcement (DLSE) construes the IWC wage orders to incorporate the federal salary-basis test for purposes of determining whether an employee is exempt or nonexempt. (Dept. of Industrial Relations, DLSE Opn. Letter No. 2002.03.01 (Mar. 1, 2002) <http://www.dir.ca.gov/dlse/opinions/2002-0301.pdf> [as of May 16, 2013].) Although DLSE opinion letters are not controlling authority, we properly rely upon them to inform our interpretation of IWC wage orders. (Brinker Restaurant Corp. v. Superior Court (2012) 53 Cal.4th 1004, 1028 [139 Cal.Rptr.3d 315, 273 P.3d 513].) Accordingly, we turn to federal law for the definition of \u201csalary.\u201d\nThe federal salary-basis test is found in the regulations implementing the Fair Labor Standards Act of 1938. (29 U.S.C. \u00a7 201 et seq.) Those regulations explain that, in order to be exempt from the federal overtime pay requirement, an administrative employee must be engaged in specified administrative job duties and be paid on a \u201csalary or fee basis.\u201d (29 C.F.R. \u00a7 541.200(a)(1) (2012).) An employee is paid on a \u201csalary basis\u201d if the employee \u201cregularly receives each pay period on a weekly, or less frequent basis, a predetermined amount constituting all or part of the employee\u2019s compensation, which amount is not subject to reduction because of variations in the quality or quantity of the work performed. Subject to the exceptions provided in paragraph (b) of this section [(relating to absences from work)], an exempt employee must receive the full salary for any week in which the employee performs any work without regard to the number of days or hours worked. Exempt employees need not be paid for any workweek in which they perform no work. An employee is not paid on a salary basis if deductions from the employee\u2019s predetermined compensation are made for absences occasioned by the employer or by the operating requirements of the business. If the employee is ready, willing and able to work, deductions may not be made for time when work is not available.\u201d (29 C.F.R. \u00a7 541.602(a) (2012), italics added.)\nThe rule is that state law requirements for exemption from overtime pay must be at least as protective of the employee as the corresponding federal standards. (Ramirez v. Yosemite Water Co., 20 Cal.4th at p. 795.) Since federal law requires that, in order to meet the salary basis test for exemption the employee would have to be paid a predetermined amount that is not subject to reduction based upon the number of hours worked, state law requirements must be at least as protective. Defendant has stipulated to the very opposite.\nIt is true that in each of the federal cases cited by the trial court the reviewing court concluded that the insurance adjusters\u2019 duties qualified for the administrative exemption. But the federal administrative exemption, like that of Wage Order 4, requires both a finding that the employee performed specified duties and a finding that the employee received compensation as specified. In each of the cases cited by the trial court, the only issue was whether the adjusters\u2019 duties were administrative. There was no question that the plaintiffs\u2019 compensation met the federal requirements. (In re Farmers Ins. Exchange, supra, 481 F.3d at p. 1127; Cheatham v. Allstate Ins. Co., supra, 465 F.3d at p. 584; Roe-Midgett v. CC Services, Inc., supra, 512 F.3d at p. 868.) Thus, these cases do not apply to the issue before us.\nCiting Kettenring, supra, 167 Cal.App.4th 507, defendant argues that an employer may calculate a salary based upon hours worked. While this is so, the resulting salary must still be a predetermined amount that is not subject to reduction based upon the quantity or quality of work. In Kettenring, the appellate court considered whether a school district\u2019s compensation for adult education teachers, calculated by multiplying a flat rate by the number of classroom hours taught, was a \u201csalary\u201d for the purposes of Wage Order 4. Referring to the federal salary-basis test and DLSE interpretation of \u201csalary,\u201d the appellate court found that the teachers were paid on a salary basis. As in this case, the appellate court was limited to considering the stipulated facts, which included the plaintiffs\u2019 acknowledgement that the defendant had not violated the collective bargaining agreement, which, in turn, established that the teachers received a predetermined amount that was \u201c \u2018not subject to reduction because of variations in the . . . quantity of the work performed.\u2019 \u201d (167 Cal.App.4th at pp. 513-514.)\nDefendant argues that Kettenring supports its claim that plaintiff was properly classified as exempt because plaintiff\u2019s \u201cworkload\u201d was not subject to reduction or variation and he \u201cworked substantially the same number of hours each week of his employment.\u201d In effect, it is defendant\u2019s position that, even though it paid plaintiff by the hour, because there was always enough work to occupy him for 60 hours per week, the resulting compensation was a salary because it did not vary. But in Kettenring, although the teachers\u2019 pay was determined by estimating the number of hours of teaching involved, the result was a salary because the amount was not \u201csubject to\u201d reduction; the teachers were paid the predetermined rate regardless of how many hours they actually put in. Plaintiff\u2019s pay did vary according to the amount of time he put in. He was not paid a predetermined amount.\nDefendant further maintains that \u201csome sort of reduction in workload\u201d must actually occur in order for an employee to lose his exemption. In support defendant cites Kennedy v. Commonwealth Edison Co. (7th Cir. 2005) 410 F.3d 365, 370 (Kennedy), in which the appellate court observed, with regard to salaried employees, that \u201c \u2018a reduction of salary must have actually occurred for an employee to lose the exemption.\u2019 \u201d Defendant takes the comment out of context. Under the current and pre-2004 regulations, a defendant claiming that an employee was exempt from the federal overtime law had the burden of proving that the employee was paid: \u201c(1) a predetermined amount, which (2) was not subject to reduction (3) based on quality or quantity of work performed.\u201d (Baden-Winterwood v. Life Time Fitness, Inc. (6th Cir. 2009) 566 F.3d 618, 627, citing 29 C.F.R. \u00a7 541.602(a) (2012) and former \u00a7 541.118(a) (2002).) That exemption can be lost under 29 Code of Federal Regulations part 541.603 (2012), if the employer makes improper deductions from the salary. \u201cAn actual practice of making improper deductions demonstrates that the employer did not intend to pay employees on a salary basis.\u201d (29 C.F.R. \u00a7 541.603(a) (2012).) But the actual deduction issue does not arise unless the employer at least attempted to pay the employee on a salary basis. Here, defendant affirmatively states that it did not pay a \u201cguaranteed salary.\u201d\nWe recognize that, in practice, defendant always paid plaintiff the equivalent $29 per hour for 40 hours per week so that he, in effect, received an unvarying minimum amount of pay. We also recognize that, as a general matter, an exempt employee may be paid extra for extra work without losing the exemption. (See Kennedy, supra, 410 F.3d at p. 371.) The problem here is that defendant stipulated to the fact that it \u201cnever paid [plaintiff] a guaranteed salary\u201d; if he worked fewer claims \u201che made less money than if he worked more claims.\u201d That is the same thing as saying that plaintiff was not paid \u201ca predetermined amount\u201d that \u201cwas not subject to reduction based upon the quantity of work performed.\u201d He was not paid a salary. For that reason, defendant did not prove that the administrative exemption of Wage Order 4 applies in this case.\nC. Disposition\nThe judgment is reversed.\nRushing, R J., and Elia, J., concurred.\nRespondent\u2019s petition for review by the Supreme Court was denied August 21, 2013, S211598. Corrigan, J., did not particpate therein.\nThe most current Wage Order 4 was effective in 2001. (See regs., \u00a7 11040.) The Legislature defunded the IWC in 2004, but its wage orders remain in effect. (Kettenring v. Los Angeles Unified School Dist. (2008) 167 Cal.App.4th 507, 512, fn. 2 [84 Cal.Rptr.3d 196] (Kettenring).)\nSee, for example, Oxford English Dictionary Online (3d ed. 2000; online version Mar. 2012) (<http://oxforddictionaries.com/definition/english/salary> [as of May 16, 2013]), defining \u201csalary\u201d as \u201ca fixed regular payment, typically paid on a monthly basis but often expressed as an annual sum, made by an employer to an employee, especially a professional or white-collar worker.\u201d\nTitle 29 Code of Federal Regulations part 541.602 became effective in August 2004. (69 Fed.Reg. 22122, 22260-22274 (Apr. 23, 2004).) However, the italicized language is identical to that found in the version of the regulation in effect in 2002 (see former 29 C.F.R. \u00a7 541.118(a) (2002)) when the Labor Commissioner issued the aforementioned opinion letter.\n29 Code of Federal Regulations part 541.603 (2012) provides, in pertinent part: \u201c(a) An employer who makes improper deductions from salary shall lose the exemption if the facts demonstrate that the employer did not intend to pay employees on a salary basis. An actual practice of making improper deductions demonstrates that the employer did not intend to pay employees on a salary basis. ...[]\u25a1 (b) If the facts demonstrate that the employer has an actual practice of making improper deductions, the exemption is lost during the time period in which the improper deductions were made for employees in the same job classification working for the same managers responsible for the actual improper deductions. Employees in different job classifications or who work for different managers do not lose their status as exempt employees. . . .\u201d",
+        "type": "majority",
+        "author": "PREMO, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel .",
+      "Law Offices of Ari Moss, Ari E. Moss; and Dennis F. Moss for Plaintiff and Appellant.",
+      "Matheny, Sears, Linkert & Jaime, Michael A. Bishop and N. Kate Jeffries for Defendant and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[No. H037804.\nSixth Dist.\nMay 16, 2013.]\nMARK NEGRI, Plaintiff and Appellant, v. KONING & ASSOCIATES, Defendant and Respondent.\nCounsel .\nLaw Offices of Ari Moss, Ari E. Moss; and Dennis F. Moss for Plaintiff and Appellant.\nMatheny, Sears, Linkert & Jaime, Michael A. Bishop and N. Kate Jeffries for Defendant and Respondent."
+  },
+  "file_name": "0392-01",
+  "first_page_order": 374,
+  "last_page_order": 383
+}

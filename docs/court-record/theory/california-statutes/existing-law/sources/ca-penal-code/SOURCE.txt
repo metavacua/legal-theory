@@ -1,0 +1,59 @@
+California Penal Code sections as currently in force, in the Legislature's own markup (CaML), taken unchanged
+from the official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table
+LAW_SECTION_TBL; each file is the section's content record, named by its LOB file below). Read 2026-12-28.
+
+Sections: 181 (involuntary servitude; buying or selling control of a person), 236.1 (human trafficking; forced labor; debt
+bondage), 327 (endless chain schemes).
+
+file              record                 SHA-256 of the file
+    history
+PEN-181.xml       LAW_SECTION_TBL_118935.lob 2b5e7b693f773832f759d6d12e32de1331f7371a598839744b7ce9210a258b1d
+    Amended by Stats. 2011, Ch. 15, Sec. 271.   (AB 109)   Effective April 4, 2011.   Operative October 1, 2011, by Sec. 636 of Ch. 15, as amended by Stats. 2011, Ch. 39, Sec. 68.
+PEN-236.1.xml     LAW_SECTION_TBL_34593.lob 386eb7271be5b4426b5dab885e1f616ddab2b0f9a811b44f5de01facbf863db1
+    Amended by Stats. 2024, Ch. 226, Sec. 6.   (AB 3278)   Effective January 1, 2025.
+PEN-327.xml       LAW_SECTION_TBL_125440.lob a55d0e855cc3d116df3d4108120860aadea39259ea0f4b46315d6596630823d0
+    Amended by Stats. 1989, Ch. 436, Sec. 2.
+Added for false and destroyed evidence: 132 (offering false evidence), 134 (preparing false evidence), 135 (destroying or concealing evidence).
+PEN-132.xml       LAW_SECTION_TBL_34382.lob b52a1fbf465f6ca17652841a89a08b17e656c8a5795c29e6b95c5c9e2ef65e02
+    Enacted 1872.
+PEN-134.xml       LAW_SECTION_TBL_118870.lob 69dd3b1b5b67c941b01aa5354203b462192267ead885edc55d05c00a8922434c
+    Enacted 1872.
+PEN-135.xml       LAW_SECTION_TBL_118871.lob 5fabe668f573372147a74c84479b0b2695d829ff18b1ee4a91b5153f9900177a
+    Amended by Stats. 2015, Ch. 463, Sec. 1.   (AB 256)   Effective January 1, 2016.
+Added for the criminal law of prostitution as an employment arrangement: 647 (subd. (b), prostitution), 266h (pimping), 266i (pandering), 316 (disorderly house).
+PEN-647.xml       LAW_SECTION_TBL_34848.lob 641b833976fab37e559cd387920ceba92250da6c1486977396fcaddcf51abcad
+    Amended by Stats. 2025, Ch. 82, Sec. 4.   (AB 379)   Effective January 1, 2026.
+PEN-266h.xml      LAW_SECTION_TBL_124889.lob a9b95a37cfaf1412a1f7cbe348ed266224a36f82c7cdbc0ad84ef37c3a554ecd
+    Amended by Stats. 2010, Ch. 709, Sec. 8.   (SB 1062)   Effective January 1, 2011.
+PEN-266i.xml      LAW_SECTION_TBL_34501.lob ba9cd916fec18c5db08d6cea4f003bd824bf593355ecc0a4e4245c8051e55488
+    Amended by Stats. 2010, Ch. 709, Sec. 9.   (SB 1062)   Effective January 1, 2011.
+PEN-316.xml       LAW_SECTION_TBL_125302.lob 36b87d858c80afc72c7976228e271f4021a25e4da7085cfecb63eefc3d16075a
+    Amended by Stats. 1989, Ch. 1360, Sec. 108.
+Added for obscenity and the criminal employment of minors: 311 (definitions; obscene matter, the Miller test as codified), 311.4 (hiring or employing a minor in obscene matter or sexual conduct), 266j (procurement of a child under 16 for lewd acts), 236.1 (human trafficking, forced labor and commercial sex acts).
+PEN-311.xml       LAW_SECTION_TBL_34553.lob 9b4863066654c781601be57ba5544d182b8259ac6f5b357f610f7b4b15fb1b8a
+    Amended by Stats. 2024, Ch. 926, Sec. 2.   (AB 1831)   Effective January 1, 2025.
+PEN-311.4.xml     LAW_SECTION_TBL_34473.lob a73d375533fcdd7d70d276a5181e73ab6eb881d6d4e2f3035807252969d3c140
+    Amended by Stats. 2024, Ch. 929, Sec. 3.   (SB 1381)   Effective January 1, 2025.
+PEN-266j.xml      LAW_SECTION_TBL_118974.lob 0e180884bc1e50542882eef2b99d5cef9d24143f8194d5ae2a631982d5d59788
+    Amended by Stats. 1987, Ch. 1068, Sec. 1.
+Added for polygamy: 281 (bigamy), 283 (punishment), 284 (knowingly marrying the spouse of another).
+PEN-281.xml       LAW_SECTION_TBL_124296.lob faf339954d030a64cfab96357bf8dd5acbf9c54619612b8f72b05ffc420ffa0a
+    Amended by Stats. 2016, Ch. 50, Sec. 70.   (SB 1005)   Effective January 1, 2017.
+PEN-283.xml       LAW_SECTION_TBL_119000.lob 463186283df5b85d6a971483a867bdcf3970d0992c87c411f79aa824e9bb4db5
+    Amended by Stats. 1983, Ch. 1092, Sec. 264.   Effective September 27, 1983.   Operative January 1, 1984, by Sec. 427 of Ch. 1092.
+PEN-284.xml       LAW_SECTION_TBL_119001.lob 94ab04eff4e368e50164a197e0f9079c68d65e961fb6adffc7257bec18356184
+    Amended by Stats. 2016, Ch. 50, Sec. 72.   (SB 1005)   Effective January 1, 2017.
+Added for the established law that parentage is a fiduciary relationship (duties of care and loyalty to the child):
+PEN-270.xml       LAW_SECTION_TBL_34502.lob 055e99618b1b56152d0b864e760037e7e0a12f2ffa9f5190ceeeede6521bb199
+    Amended by Stats. 1984, Ch. 1432, Sec. 1.
+PEN-273a.xml      LAW_SECTION_TBL_34604.lob 6293c1b5a042d6474794d9abcff6d16d9ac69cb284923022386800f5d3b2113f
+    Amended by Stats. 1997, Ch. 134, Sec. 1.   Effective January 1, 1998.
+Added for the separation of the parents', marital, family and minors' estates (commingling, embezzlement by a fiduciary, identity theft, money laundering, voidable transfers):
+PEN-503.xml       LAW_SECTION_TBL_34825.lob 192aa9aba9969f8c5d1d439db7542f995e057b54f134ffca72837cc719479223
+    Enacted 1872.
+PEN-506.xml       LAW_SECTION_TBL_150599.lob decad2b5a385326629996c624b2d8db93984e2fd7f11c870f65ebaea4447ac9c
+    Amended by Stats. 1919, Ch. 518.
+PEN-530.5.xml     LAW_SECTION_TBL_34876.lob a5547a6c50b81766018a28ac5cc64f8629293cb7b7566d9f0c8123aed959c935
+    Amended by Stats. 2011, Ch. 15, Sec. 383.   (AB 109)   Effective April 4, 2011.   Operative October 1, 2011, by Sec. 636 of Ch. 15, as amended by Stats. 2011, Ch. 39, Sec. 68.
+PEN-186.10.xml    LAW_SECTION_TBL_34496.lob 3e42746b5a6a03019dc828a6f29e285c1cba2a15d1080aef762fc03b2782b9e3
+    Repealed (in Sec. 4) and added by Stats. 2026, Ch. 483, Sec. 5.   (SB 1208)   Effective January 1, 2027.   Operative January 1, 2032, by its own provisions.

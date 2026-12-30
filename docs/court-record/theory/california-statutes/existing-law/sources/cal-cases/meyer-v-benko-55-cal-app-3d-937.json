@@ -1,0 +1,348 @@
+{
+  "id": 6041993,
+  "name": "WILLIAM H. MEYER et al., Plaintiffs and Appellants, v. HOWARD BENKO et al., Defendants and Respondents",
+  "name_abbreviation": "Meyer v. Benko",
+  "decision_date": "1976-02-27",
+  "docket_number": "Civ. No. 46466",
+  "first_page": "937",
+  "last_page": "947",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "55 Cal. App. 3d 937"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "229 P.2d 809",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "103 Cal.App.2d 453",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2289494
+      ],
+      "pin_cites": [
+        {
+          "page": "461"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/103/0453-01"
+      ]
+    },
+    {
+      "cite": "300 P. 100",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "114 Cal.App. 591",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2188646
+      ],
+      "pin_cites": [
+        {
+          "page": "594"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/114/0591-01"
+      ]
+    },
+    {
+      "cite": "384 P.2d 7",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "32 Cal.Rptr. 415",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "60 Cal.2d 206",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2339444
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "220"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/60/0206-01"
+      ]
+    },
+    {
+      "cite": "25 P.2d 888",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "134 Cal.App. 554",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2197749
+      ],
+      "pin_cites": [
+        {
+          "page": "560"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/134/0554-01"
+      ]
+    },
+    {
+      "cite": "181 P.2d 410",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "80 Cal.App.2d 70",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4455358
+      ],
+      "pin_cites": [
+        {
+          "page": "76"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/80/0070-01"
+      ]
+    },
+    {
+      "cite": "54 Cal.Rptr. 30",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "245 Cal.App.2d 582",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2212141
+      ],
+      "pin_cites": [
+        {
+          "page": "589"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/245/0582-01"
+      ]
+    },
+    {
+      "cite": "46 Cal.Rptr. 173",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "236 Cal.App.2d 468",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2157471
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "474"
+        },
+        {
+          "page": "474"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/236/0468-01"
+      ]
+    },
+    {
+      "cite": "330 P.2d 625",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1975,
+      "opinion_index": 0
+    },
+    {
+      "cite": "51 Cal.2d 119",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2343851
+      ],
+      "year": 1975,
+      "pin_cites": [
+        {
+          "page": "122"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/51/0119-01"
+      ]
+    },
+    {
+      "cite": "86 Cal.Rptr. 744",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Cal.App.3d 491",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4386437
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "501"
+        },
+        {
+          "page": "503"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/7/0491-01"
+      ]
+    },
+    {
+      "cite": "131 P.2d 825",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "21 Cal.2d 343",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2228945
+      ],
+      "pin_cites": [
+        {
+          "page": "352"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/21/0343-01"
+      ]
+    },
+    {
+      "cite": "402 P.2d 839",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "44 Cal.Rptr. 767",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "62 Cal.2d 861",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2334039
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "865"
+        },
+        {
+          "page": "865"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/62/0861-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 816,
+    "char_count": 16594,
+    "ocr_confidence": 0.929,
+    "pagerank": {
+      "raw": 4.3980181504822103e-07,
+      "percentile": 0.9198238970689024
+    },
+    "sha256": "b44bb2bc2de16df25b021067086107a1ed3d3432919b0ed9c9b5b8f9430ba7ce",
+    "simhash": "1:b6c6e63b1ec6ae83",
+    "word_count": 2678
+  },
+  "last_updated": "2024-02-27T16:54:44.527296+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "WILLIAM H. MEYER et al., Plaintiffs and Appellants, v. HOWARD BENKO et al., Defendants and Respondents."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nSTEPHENS, J.\nThis is an action for specific performance of a contract of sale of real property, or in the alternative, damages. Plaintiffs William and Deborah Meyer, purchasers, appeal from a judgment that no contract existed or was created between them and, the defendants, Howard and Irene Benko, sellers.\nFacts\nOn December 28, 1972, plaintiffs and defendants executed a document entitled \u201cDeposit Receipt and Agreement Of Sale (hereinafter, Deposit Receipt). Under its terms, the Deposit Receipt required plaintiffs to deposit $250 of a total of $23,500 purchase price for a residence owned by defendants and, in pertinent part, further specified:\n\u201cBuyer to obtain and qualify for a new (_VA 2014 yr._FHA X FHA Vet 30 yr.) loan in the amount of $ 22,650 at the prevailing (_VA_X FHA) interest rate at close of escrow (plus 14% to FHA Mutual mortgage insurance). Buyer to pay 1 pt. loan origination fee and 14% VA funding fee, if applicable, and those costs required by (_VA X FHA) lender including an impound account for taxes and hazard insurance. Payments to be approximately $214.00 per month including principle [\u00bf7c] interest and impounds for taxes and hazard insurance. Seller to pay no more than 4.5 loan discount points for new loan. (_X_ Seller_Buyer) to pay for (_VA X FHA) appraisal and seller to do any necessary work at his expense. ...\u201d (Italics added.)\nThe defendants signed this document on the lines prefaced by the word \u201cSeller,\u201d immediately below a statement acknowledging that the sellers \u201chave read, understood, approved and received [a] copy of this agreement. . . .\u201d Plaintiffs\u2019 signatures appear on the lines labeled \u201cBuyer,\u201d immediately below the following statement:\nWe, the undersigned, agree to purchase the above described property for the price and terms outlined above. We have read and understood this agreement and acknowledge receipt of a copy of this contract. (Italics added.)\nThe parties also executed' escrow instructions, the substance of which essentially duplicates the Deposit Receipt.\nFollowing the execution of these documents, the plaintiffs procured a loan commitment from Colonial Associates Incorporated in the amount of $22,650, guaranteed by the Federal Housing Authority, payable over a 30-year period at an interest rate of 7!4 percent per annum. However, as a condition to guaranteeing the loan, the FHA required that a new roof be installed on the residence. Both the plaintiffs and the defendants refused to pay the $515 cost of a new roof. As a result, the loan commitment lapsed and the defendants never conveyed possession or title to the residence.\nPlaintiffs instituted this action, alleging that the aforementioned Deposit Receipt constituted an enforceable contract, and that despite the fact that the plaintiffs had performed all conditions precedent to conveyance, the defendants refused to convey the subject property. After a trial without a jury, the court concluded that no contract existed between the parties. This conclusion was based upon findings that the Deposit Receipt merely constituted an offer subject to various unsatisfied contingencies.\nDiscussion\nIn considering the merits of this appeal, we heed certain guidelines:\n\u201cThe interpretation of a written instrument ... is essentially a judicial function to be exercised according to the generally accepted canons of interpretation so that the purpose of the instrument may be given effect. [Citations.] Extrinsic evidence is \u2018admissible to interpret the instrument, but not to give it a meaning to which it is not reasonably susceptible\u2019 [citations], and it is the instrument itself that must be given effect.\u201d (Parsons v. Bristol Dev. Co., 62 Cal.2d 861, 865 [44 Cal.Rptr. 767, 402 P.2d 839]) In addition, it is \u201csolely a judicial function to interpret a written instrument unless the interpretation turns upon the credibility of extrinsic evidence. Accordingly, \u2018An appellate court is not bound by a construction of the contract based solely upon the terms of the written instrument without the aid of evidence [citations], where there is no conflict in the evidence [citations], or a determination has been made upon incompetent evidence [citation].\u2019 (Estate of Platt, 21 Cal.2d 343, 352 [131 P.2d 825].)\u201d (Parsons v. Bristol Dev. Co., supra, 62 Cal.2d 861, 865). In the case at bar, we have determined that there is no conflict in the relevant evidence. Therefore, we are not bound by the trial court\u2019s construction of the Deposit Receipt.\nEveiy contract requires the mutual assent or consent of the parties. (Civ. Code, \u00a7\u00a7 1550, 1565.) The existence of mutual consent is determined by objective rather than subjective criteria, the test being what the outward manifestations of consent would lead a reasonable person to believe. (1 Witkin, Summary of Cal. Law (8th ed. 1973) Contracts, \u00a7 88, pp. 92-93.) Accordingly, the primary focus in determining the existence of mutual consent is upon the acts of the parties involved. In the case at bar, this focus is directed toward the Deposit Receipt and related documents, and the actions of the parties during the period of time encompassing the execution of these documents.\nThe utilization of the objective test of mutual consent demonstrates that the Deposit Receipt is in fact a contract. The fact that this document was signed by both parties indicates that the parties entered into an enforceable agreement. \u201cOrdinarily, one who accepts or signs an instrument, which on its face is a contract, is deemed to assent to all its terms . ...\u201d (1 Witkin, Summary of Cal. Law (8 th ed. 1973) Contracts, \u00a7 89, p. 93.) Although the parties introduced conflicting testimony as to whether or not the terms of the Deposit Receipt were explained to the defendants before they signed that document, this evidence was not sufficient to establish a lack of mutual consent. \u201cThe general rule is that when a person with the capacity of reading and understanding an instrument signs it, he is, in the absence of fraud and imposition, bound by its contents, and is estopped from saying that its explicit provisions are contrary to his intentions or understanding.\u201d (Larsen v. Johannes, 7 Cal.App.3d 491, 501 [86 Cal.Rptr. 744].) In addition, the material factors common to a contract for the sale of real property are contained within the terms of the Deposit Receipt. The Deposit Receipt named the sellers, named the buyers, identified the property being sold, and specified the price for which that property was being sold. Further, it detailed the method of financing the transaction, as well as providing an allocation of various incidental costs and duties. The presence of these material factors upon the face of the document raises two inferences, both of which indicate the existence of mutual consent. First, these factors indicate that the parties had proceeded beyond the stage of mere preliminary negotiations and into the stage of actual contract formation. Moreover, the presence of this material in the document gave notice to the subscribing parties, notably the defendants, that they were entering into a binding contract by subscribing their signatures upon that document. The evidence introduced by the defendants relating to their lack of knowledge about the implications of the terms contained in the Deposit Receipt fails to rebut these inferences. Finally, the execution of the escrow instructions, whose terms substantially mirrored those found in the Deposit Receipt, further demonstrates the mutual consent of the parties to those terms as a binding commitment.\nIn to to, the various facts discussed above lead to the inescapable conclusion that, based upon an objective test of contract formation, the parties mutually assented to the formation of a contract on the terms and conditions set forth in the Deposit Receipt. Accordingly,, pursuant to the term obligating the seller \u201cto pay for . . . FHA appraisal and ... to do any necessary work at his expense,\u201d the defendants were bound to pay for the new roof.\nWe take note of the fact that our resolution of this case is consistent with the general view that such deposit receipts constitute binding and enforceable contracts. (Mattei v. Hopper, 51 Cal.2d 119, 122 [330 P.2d 625]; Miller & Starr, 1 Current Law of Cal. Real Estate (Part 1, revised 1975) \u00a7 2.24, p. 234 fn. 11.)\nDefendants contend that a material mistake of fact\u2014namely, the defendants\u2019 belief that they would not be obligated to install a new roof upon the residence\u2014prevented contract formation. A unilateral mistake of fact may be the basis of relief. (1 Witkin, Summary of Cal. Law (8th ed. 1973) Contracts, \u00a7 295, p. 248.) However, such a unilateral mistake may not invalidate a contract without a showing that the other party to the contract was aware of the mistaken belief and unfairly utilized that mistaken belief in a manner enabling him to take advantage of the other party. (Larsen v. Johannes, supra, 7 Cal.App.3d 491, 503.) Defendants have failed to present any evidence in support of either requirement.\nHaving established that the Deposit Receipt constitutes a valid enforceable contract, we proceed to a determination of the proper remedy in this case.\nThe trial court found that there was inadequate consideration to justify specific performance. \u201cThe proper time, for testing the adequacy of consideration is as of the formation of the contract.\u201d (Henderson v. Fisher, 236 Cal.App.2d 468, 474 [46 Cal.Rptr. 173]) Various items of testimonial evidence were presented regarding the market value of the residence at the time the Deposit Receipt was executed. The listing real estate sales agent testified that she believed the value of the property to be \u201cdown a little\u201d from the earlier listing price of $24,950. On the other hand, defendant Irene Benko testified that she believed that the residence was then worth $30,000 to her, although conceding that she was unaware of its market value. Defendant Howard Benko testified that he believed the residence had a market value of $29,000 or $30,000 at that time. However, he also testified that he signed the Deposit Receipt at the sales price of $23,500 in order to sell the residence more quickly. \u201cIn determining whether consideration was fair and adequate, all circumstances surrounding the transfer of the property as they existed at that time, must be considered.\u201d (Lundgren v. Lundgren, 245 Cal.App.2d 582, 589 [54 Cal.Rptr. 30].) \u201cA consideration, to be adequate, need not amount to the full value of the property.\u201d (Foley v. Cowan, 80 Cal.App.2d 70, 76 [181 P.2d 410].) The test \u201cis not whether the [vendor] received the highest price obtainable for his property, but whether the price he received is fair and reasonable under the circumstances.\u201d (Henderson v. Fisher, supra, 236 Cal.App.2d 468, 474.) Defendants\u2019 desire to quickly consummate a sale explains the difference between the sale price agreed to and the alleged full value of the property. (Williams v. Rush, 134 Cal.App. 554, 560 [25 P.2d 888].) Therefore, the trial court\u2019s finding of inadequate consideration was clearly erroneous and unsupported by the evidence adduced at the trial.\nBecause the trial court determined that there was no contract, it failed to make any findings as to various items of damages also alleged by the plaintiffs. The case must be reversed. Since one item of damages appears to present an issue of first impression, we have formulated some guidelines for the trial court. By this statement we do not exclude other proper items of damages.\nPlaintiffs seek an award compensating them for loss of use of the property, measured by the fair rental value of the property from the time when the conveyance should have occurred under the terms of the contract. In Ellis v. Mihelis (60 Cal.2d 206 [32 Cal.Rptr. 415, 384 P.2d 7]), the Supreme Court observed that \u201cA party to a contract for the purchase or exchange of land who is entitled to a decree of specific performance is also ordinarily entitled to a judgment for the rents and profits from the time he was entitled to a conveyance.\u201d (Id., at p. 219.) While Ellis differs from the case at bar in that Ellis involved a conveyance of income-producing property, the basis of the Ellis conclusion logically embraces a case involving a conveyance of nonincome producing, residential property. \u201cThe guiding principle with respect to the calculation of the damages incident to the decree of specific performance ... is to relate the performance back to the date set in the contract. Timely performance of the contract would result in the purchaser\u2019s receiving the rents and profits of.the land . . . .\u201d (Id., at p. 220.) In the immediate case, the plaintiffs have been deprived of the use of the residential property which is the subject of the contract of sale. The value of this loss may be properly measured by the fair rental value of the subject property. In the case at bar, the only evidence introduced concerning the fair rental value of this property was the testimony of the plaintiff, William Meyer, who testified that he believed the rental value was $300 a month. This valuation apparently related to the rental value of the property at the time of trial. Because rental values may fluctuate tremendously over relatively short periods of time, the rental value of this property should be more accurately assessed over the entire period of time. Moreover, on retrial, the court must determine the specific time when the conveyance should have occurred under the terms of the contract, and measure the rental value from that date. Finally, defendants are entitled to an offset against the total rental value figure in an amount equal to the interest upon the total purchase price from the date on which the conveyance should have occurred. (Ellis v. Mihelis, supra, 60 Cal.2d 206, 220.) While plaintiffs have been deprived of the use of the subject property, defendants have been deprived of the use of the purchase funds. The trial court must also determine the amount of this offset to which defendants are entitled.\nThe judgment is reversed.\nKaus, P. J., and Hastings, J., concurred.\nA petition for a rehearing was denied March 22, 1976, and respondents\u2019 petition for a hearing by the Supreme Court was denied April 22, 1976.\nOn this appeal defendants contend that plaintiffs\u2019 failure to introduce the Deposit Receipt into evidence at the trial estops plaintiffs from arguing that that document is a contract. However, in presenting this argument, defendants fail to recognize the effect of their answer to plaintiffs\u2019 amended complaint. In admitting the joint execution of the Deposit Receipt, the answer made it unnecessary for plaintiffs to introduce that document into evidence.\nDefendants fail to' characterize the alleged mistake of fact as either unilateral or mutual. However, their reliance upon the following testimony indicates that they contend that the mistake was mutual:\n\u201cDefense Counsel: is it your understanding that you were to receive as a part of that purchase a roof, a new roof provided for and paid for by the Benkos?\u2019\n\u201cPlaintiff William Meyer: No.\u201d\nThis testimony fails to establish that plaintiffs entered into the contract with the mistaken belief that defendants would not have to pay for a new roof if the FHA imposed such a condition to its guaranteeing of the loan. Rather, this testimony merely establishes that plaintiffs did not believe that defendants were obligated to provide for and pay for a new roof regardless of what the FHA might require.\nThis opinion evidence was admitted on the basis of plaintiffs\u2019 contention that the witness was an \u201cequitable owner\u201d of the realty in question, and thereby competent to testify as to its value. (Cf. Chamberlain v. Chamberlain, 114 Cal.App. 591, 594 [300 P. 100].) We have been unable to discover any authority delineating the relevant parameters''1 of this long-established exception to the general rule prohibiting the admission of opinion evidence. Accordingly, we have concluded that this evidence was properly admitted, determining that the witness\u2019 familiarity with such values goes to the weight rather than the admissibility of the testimony. (Cf. City of Fresno v. Hedstrom, 103 Cal.App.2d 453, 461 [229 P.2d 809].)",
+        "type": "majority",
+        "author": "STEPHENS, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Kasem & Rech and George A. Kasem for Plaintiffs and Appellants.",
+      "Ingram & Baker, Richard J. Griffiths, Bollen, Suttner & Gekas and Ernest J. Gekas for Defendants and Respondents."
+    ],
+    "corrections": "",
+    "head_matter": "[Civ. No. 46466.\nSecond Dist., Div. Five.\nFeb. 27, 1976.]\nWILLIAM H. MEYER et al., Plaintiffs and Appellants, v. HOWARD BENKO et al., Defendants and Respondents.\nCounsel\nKasem & Rech and George A. Kasem for Plaintiffs and Appellants.\nIngram & Baker, Richard J. Griffiths, Bollen, Suttner & Gekas and Ernest J. Gekas for Defendants and Respondents."
+  },
+  "file_name": "0937-01",
+  "first_page_order": 771,
+  "last_page_order": 781
+}

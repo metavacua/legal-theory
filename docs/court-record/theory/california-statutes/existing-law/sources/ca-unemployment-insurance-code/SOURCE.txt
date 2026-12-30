@@ -1,0 +1,13 @@
+California Unemployment Insurance Code sections as currently in force, in the Legislature's own markup (CaML), taken
+unchanged from the official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table
+LAW_SECTION_TBL; each file is the section's content record, named by its LOB file below). Read 2026-12-27.
+
+Sections: 621 ("employee": any officer of a corporation, and the ABC test).
+
+file            record                 SHA-256 of the file
+    history
+UIC-621.xml     LAW_SECTION_TBL_353.lob f3117b029d6b021e765a3bb964c460b7347d2e60ebec32877f0417767bb8c30e
+    Amended by Stats. 2019, Ch. 296, Sec. 5.   (AB 5)   Effective January 1, 2020.
+Added for registration of employees: 1088.5 (report of new employees).
+UIC-1088.5.xml    LAW_SECTION_TBL_608.lob c0ed3153dd0a061da31f4948e1a6dd4291639d5dad91f532cc509bbcf392142a
+    Amended by Stats. 2012, Ch. 815, Sec. 3.3.   (AB 174)   Effective January 1, 2013.

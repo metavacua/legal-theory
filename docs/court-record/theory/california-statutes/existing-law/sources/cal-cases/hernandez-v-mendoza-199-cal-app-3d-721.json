@@ -1,0 +1,274 @@
+{
+  "id": 4403124,
+  "name": "WILFREDO TOVAR HERNANDEZ, Plaintiff and Appellant, v. RAYMOND J. MENDOZA et al., Defendants and Respondents",
+  "name_abbreviation": "Hernandez v. Mendoza",
+  "decision_date": "1988-02-18",
+  "docket_number": "No. B021361",
+  "first_page": "721",
+  "last_page": "728",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "199 Cal. App. 3d 721"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "211 Cal.Rptr. 792",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "165 Cal.App.3d 239",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2128912
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/165/0239-01"
+      ]
+    },
+    {
+      "cite": "328 U.S. 693",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "250 P.2d 347",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "114 Cal.App.2d 375",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2242771
+      ],
+      "pin_cites": [
+        {
+          "page": "384"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/114/0375-01"
+      ]
+    },
+    {
+      "cite": "790 F.2d 1447",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "year": 1952,
+      "opinion_index": 0
+    },
+    {
+      "cite": "616 F.2d 1342",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1392224
+      ],
+      "pin_cites": [
+        {
+          "page": "1351"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/616/1342-01"
+      ]
+    },
+    {
+      "cite": "328 U.S. 687",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "weight": 2,
+      "year": 1980,
+      "opinion_index": 0
+    },
+    {
+      "cite": "328 U.S. 680",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        377256
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "688"
+        },
+        {
+          "page": "1523"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/328/0680-01"
+      ]
+    },
+    {
+      "cite": "790 F.2d 1446",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        1579078
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "1448"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/790/1446-01"
+      ]
+    },
+    {
+      "cite": "193 Cal.Rptr. 422",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "145 Cal.App.3d 369",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2101409
+      ],
+      "pin_cites": [
+        {
+          "page": "376"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/145/0369-01"
+      ]
+    },
+    {
+      "cite": "510 F.2d 84",
+      "category": "reporters:federal",
+      "reporter": "F.2d",
+      "case_ids": [
+        147127
+      ],
+      "pin_cites": [
+        {
+          "page": "86"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f2d/510/0084-01"
+      ]
+    },
+    {
+      "cite": "227 Cal.Rptr. 453",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1975,
+      "opinion_index": 0
+    },
+    {
+      "cite": "182 Cal.App.3d 546",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2173953
+      ],
+      "year": 1975,
+      "pin_cites": [
+        {
+          "page": "550-551"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/182/0546-01"
+      ]
+    },
+    {
+      "cite": "153 Cal.Rptr. 690",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "90 Cal.App.3d 757",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2048472
+      ],
+      "pin_cites": [
+        {
+          "page": "762-763"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/90/0757-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 685,
+    "char_count": 12587,
+    "ocr_confidence": 0.97,
+    "pagerank": {
+      "raw": 3.1409599924056395e-07,
+      "percentile": 0.8620438875007771
+    },
+    "sha256": "f3ce5b7c40ee6eebe11f29626467460f1c21454ded4b69a8d91a3ec1c4334726",
+    "simhash": "1:a67a65a25e64c5fa",
+    "word_count": 2069
+  },
+  "last_updated": "2024-02-27T20:39:50.578982+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "WILFREDO TOVAR HERNANDEZ, Plaintiff and Appellant, v. RAYMOND J. MENDOZA et al., Defendants and Respondents."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nSTONE (S. J.), P. J.\nWilfredo Tovar Hernandez appeals from a superior court judgment granting Raymond and Delia Mendoza\u2019s (respondents) motion for judgment pursuant to Code of Civil Procedure section 631.8. The judgment follows a trial de novo in superior court under Labor Code section 98.2, which was requested by respondents to challenge an award of overtime wages to appellant by the Labor Commissioner.\nWe reverse.\nBackground\nAppellant was hired as the butcher in respondents\u2019 grocery store on November 2, 1983.\nRespondents agreed to pay appellant a fixed weekly salary of $300. Appellant\u2019s employment with respondents was terminated in May 1985. It was undisputed in the trial court that respondents maintained lawful time records for appellant pursuant to state labor regulations from August 1, 1984, until his termination. During this period, appellant apparently worked a 40-hour week and was compensated by the hour rather than by the prior fixed salary.\nThe period in dispute was from the commencement of appellant\u2019s employment in November 1983 through July 31, 1984. Appellant testified that he orally agreed to work for $300 per week and there was no discussion between the parties about the hours he would work or about an hourly wage. Appellant also testified that during the disputed period he worked 7 days every week for 13 hours every day (from 8 a.m. to 9 p.m., the store\u2019s hours), except for a few days off to visit relatives and a few hours off now and then for personal business. Appellant further presented to the trial court a calendar he filled out at the Labor Commissioner\u2019s office in May 1985, almost a year after the disputed period ended, showing the days and hours he worked. The calendar was solely from appellant\u2019s memory.\nRespondent Raymond Mendoza testified that when appellant was hired, the parties orally agreed he would receive the minimum hourly wage of $3.35. Respondent also testified that during the disputed period, appellant agreed to work nine hours a day seven days a week (excluding break periods). Respondent contended that he paid appellant an hourly overtime wage of $5.02, or one and one-half times the minimum wage, for hours in excess of forty hours per week and double time for the seventh day of the week. Since the regular and overtime wages for 63 weekly hours fell below the $300 weekly salary, respondent stated that he paid appellant $300 anyway as a \u201cbonus\u201d because appellant insisted on that salary. Respondents attempted to support their position by introducing time cards allegedly maintained by them during the subject period.\nHowever, respondent admitted that appellant may have worked 12 hours per day for an 8-day period when he was first hired. Respondent further admitted to the trial judge that he utilized false figures as to the hours appellant worked since appellant worked irregular hours and respondent wanted the time cards to be consistent with the $300 per week salary.\nThe trial court found that the time cards presented by respondents for the period November 1983 through July 1984 were \u201cclearly made up\u201d by respondents. Nonetheless, the judge declared that the issue of respondents\u2019 credibility was moot in view of the unbelievability of appellant\u2019s calendar.\nThe judge concluded: \u201cThe court finds that the [appellant] has not carried his burden of proof with regard to certainty. . . . Whereas it is and does appear reasonable that the [appellant] has in fact worked some overtime, the court just cannot tell from the evidence submitted how much overtime and the court is not allowed to guess.\u201d\nDiscussion\nAppellant contends the trial court erred as a matter of law in concluding that he failed to carry his burden of proof with regard to the number of overtime hours he accrued. We agree.\nOur review of this case is guided by the principle that Labor Code section 98.2 provides for a de novo trial in superior court on appeal from an order or decision by the Labor Commissioner. This means that superior court proceedings constitute a new trial in the fullest sense and the parties may introduce any relevant evidence not presented at the administrative hearing. (Sales Dimensions v. Superior Court (1979) 90 Cal.App.3d 757, 762-763 [153 Cal.Rptr. 690].) The findings of the Labor Commissioner are entitled to no weight, and review is accorded to the facts presented to the superior court and not to the decision of the commissioner. (Id., p. 763.)\nRespondents hired appellant under an oral agreement that he would work as their butcher and receive compensation of $300 per week. No evidence existed that the parties specifically and mutually agreed at any time prior to August 1, 1984, to the number of hours per day or per week appellant would work or to an hourly wage. Respondents\u2019 testimony that appellant agreed to work nine hours per day seven days per week at the minimum wage was unsupported by any independent, objective evidence and flatly contradicted by appellant.\nAs such, the $300 per week compensation earned by appellant from November 1983 through July 1984 must be construed as the payment he received for a regular workweek. Absent an explicit, mutual wage agreement, a fixed salary does not serve to compensate an employee for the number of hours worked under statutory overtime requirements. (Lab. Code, \u00a7 510; Alcala v. Western Ag Enterprises (1986) 182 Cal.App.3d 546, 550-551 [227 Cal.Rptr. 453], citing Brennan v. Elmer\u2019s Disposal Service, Inc. (9th Cir. 1975) 510 F.2d 84, 86.)\nWage order No. 7-80, effective January 1, 1980, covers the mercantile industry in California. It expressly provides in pertinent part in subdivision (3)(A), that \u201cemployees shall not be employed more than eight (8) hours in any workday or more than forty (40) hours in any workweek unless the employee receives one and one-half (1 1/2) times such employee\u2019s regular rate of pay for all hours worked over forty (40) in the workweek.\u201d (Cal. Code Regs., tit. 8, \u00a7 11070.)\nIt was undisputed in the trial court that appellant worked more than 8 hours per day and more than 40 hours per week from November 1983 through July 1984. According to respondents\u2019 own testimony, appellant at least worked 63 hours per week during the disputed period and 12 hours per day in one 8-day period. Since there was no evidence of a wage agreement between the parties that appellant\u2019s $300 per week compensation represented the payment of minimum wage or included remuneration for hours worked in excess of 40 hours per week, the record shows without question that appellant incurred damages of uncompensated overtime during the disputed period. Indeed, the trial judge so suggested.\nIt is a fundamental principle of American jurisprudence that for every wrong there is a remedy, and that, unless countered by public policy, an injured party should be compensated for all damage proximately caused by the wrongdoer. (Barbara A. v. John G. (1983) 145 Cal.App.3d 369, 376 [193 Cal.Rptr. 422]; Civ. Code, \u00a7 3523.) In light of the uncompensated overtime hours accrued by appellant, the trial court failed to fulfill its duty to ascertain and award the amount of damages owed to appellant.\nWe disagree with respondents that the trial court\u2019s finding that appellant did not carry his burden of proof involved a factual decision which is not to be disturbed on appeal. The trial court\u2019s conclusion that appellant\u2019s offer of proof of the number of overtime hours would cause the court to guess at the amount of damages was an error of law. (See Brock v. Seto (9th Cir. 1986) 790 F.2d 1446, 1448.) Once an employee shows that he performed work for which he was not paid, the fact of damage is certain; the only uncertainty is the amount of damage. (Ibid., citing Anderson v. Mt. Clemens Pottery Co. (1945) 328 U.S. 680, 688 [90 L.Ed. 1515, 1523, 66 S.Ct. 1187].) In such a case, it would be a perversion of justice to deny all relief to the injured person, thereby relieving the wrongdoer from making any restitution for his wrongful act. (Brock v. Seto, supra.)\nWe reject respondents\u2019 further contention that appellant failed to meet his burden of proof in showing the amount of overtime hours. The trial court found that respondents\u2019 time records during the disputed period were false. Respondents were thus in violation of wage order No. 7-80, requiring every employer to \u201ckeep accurate information with respect to each employee including the following: . . . Time records showing when the employee begins and ends each work period.\u201d (Cal. Code Regs., tit. 8, \u00a7 11070, subd. 7(A)(3).) The United States Supreme Court decided in Anderson v. Mt. Clemens Pottery Co., supra, that in cases such as the present one, where the employer has failed to keep records required by statute, the consequences for such failure should fall on the employer, not the employee. In such a situation, imprecise evidence by the employee can provide a sufficient basis for damages. (328 U.S. 687; Reeves v. International Tel. and Tel. Corp. (9th Cir. 1980) 616 F.2d 1342, 1351.)\nAlthough the employee has the burden of proving that he performed work for which he was not compensated, public policy prohibits making that burden an impossible hurdle for the employee. (Anderson v. Mt. Clemens Pottery Co., supra, 328 U.S. 687.) \u201c[Wjhere the employer\u2019s records are inaccurate or inadequate and the employee cannot offer convincing substitutes a . . . difficult problem arises. The solution, however, is not to penalize the employee by denying him any recovery on the ground that he is unable to prove the precise extent of uncompensated work. Such a result would place a premium on an employer\u2019s failure to keep proper records in conformity with his statutory duty; it would allow the employer to keep the benefits of an employee\u2019s labors without paying due compensation .... In such a situation we hold that an employee has carried out his burden if he proves that he has in fact performed work for which he was improperly compensated and if he produces sufficient evidence to show the amount and extent of that work as a matter of just and reasonable inference. The burden then shifts to the employer to come forward with evidence of the precise amount of work performed or with evidence to negative the reasonableness of the inference to be drawn from the employee\u2019s evidence. If the employer fails to produce such evidence, the court may then award damages to the employee, even though the result be only approximate.\u201d (Id., pp. 687-688 [90 L.Ed. at p. 1523].) (See also Brock v. Seto, supra, 790 F.2d 1447-1448; Romaca v. Meyer (1952) 114 Cal.App.2d 375, 384 [250 P.2d 347].)\nHere, appellant testified that on most days from November 1983 through July 1984 he was required to be on his employers\u2019 premises from 8 a.m. until 9 p.m. or during the store\u2019s regular hours. In concluding that appellant\u2019s evidence compelled it to perform guesswork as to the amount of damages, the trial court ignored the legal standard established in Anderson. (See Brock v. Seto, supra, p. 1448.) It is the trier of fact\u2019s duty to draw whatever reasonable inferences it can from the employee\u2019s evidence where the employer cannot provide accurate information. (Id., pp. 1448-1449; Anderson v. Mt. Clemens Pottery Co., supra, 328 U.S. 693.)\nWe need not discuss appellant\u2019s final contentions concerning the correct method of calculating his overtime pay. Since no such calculations have yet been made by the trial court, a discussion of the subject would be premature. We, however, agree with appellant that the law governing the appropriate method of calculating overtime wages is contained in Skyline Homes, Inc. v. Department of Industrial Relations (1985) 165 Cal.App.3d 239 [211 Cal.Rptr. 792]; accord, Alcala v. Western Ag Enterprises, supra, 182 Cal.App.3d at p. 551.\nThe judgment is reversed and vacated. The case is remanded to the superior court to permit the trial judge to award damages to appellant consistent with the views expressed herein.\nCosts on appeal are awarded to appellant.\nGilbert, J., and Abbe, J., concurred.\nThe Alcala court noted that, since California\u2019s wage laws are patterned on federal statutes, federal cases construing those federal statutes provide persuasive guidance to state courts. (Id., p. 550.)",
+        "type": "majority",
+        "author": "STONE (S. J.), P. J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "James R. Christiansen for Plaintiff and Appellant.",
+      "Mullen, McCaughey & Henzell, George L. Wittenburg and William E. Degen for Defendants and Respondents."
+    ],
+    "corrections": "",
+    "head_matter": "[No. B021361.\nSecond Dist., Div. Six.\nFeb. 18, 1988.]\nWILFREDO TOVAR HERNANDEZ, Plaintiff and Appellant, v. RAYMOND J. MENDOZA et al., Defendants and Respondents.\nCounsel\nJames R. Christiansen for Plaintiff and Appellant.\nMullen, McCaughey & Henzell, George L. Wittenburg and William E. Degen for Defendants and Respondents."
+  },
+  "file_name": "0721-01",
+  "first_page_order": 597,
+  "last_page_order": 604
+}

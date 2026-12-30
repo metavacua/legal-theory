@@ -1,0 +1,212 @@
+California Probate Code sections as currently in force, in the Legislature's own markup (CaML), taken unchanged from the
+official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table LAW_SECTION_TBL). Read 2026-12-29.
+
+Sections: 2101 (guardianship is a fiduciary relationship governed by the law of trusts), 16002 (trustee's duty of loyalty),
+2351 (guardian of the person), 3300 (a parent receiving a minor's money or property accounts to the minor at majority), 3400.
+
+PROB-2101.xml     LAW_SECTION_TBL_115131.lob b6681954f5d003e651486aa1b9d1fea4de8109c449735b8d43f329cc62b4bcfe
+    Amended by Stats. 1993, Ch. 293, Sec. 2.   Effective January 1, 1994.
+PROB-16002.xml    LAW_SECTION_TBL_101125.lob b879a55d02d1244f8c74c02b75aa853fd5006667f662575c07eb82561a55d6a2
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2351.xml     LAW_SECTION_TBL_100597.lob 30d0462481a6fbf2396022ef8b63c3fa0fc83cfcac5a22765cc85b586846fe91
+    Amended by Stats. 2015, Ch. 92, Sec. 2.   (AB 1085)   Effective January 1, 2016.
+PROB-3300.xml     LAW_SECTION_TBL_115326.lob add5844985e0c55bed126a03861746a52877a11e47351c19c37310870962848c
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3400.xml     LAW_SECTION_TBL_114452.lob fd965cedb3d81e5311072f8698b35a06bd923fd62bf7f3ae122647dd04c0838a
+    Enacted by Stats. 1990, Ch. 79.
+Added for the established law that parentage is a fiduciary relationship (duties of care and loyalty to the child):
+PROB-39.xml       LAW_SECTION_TBL_115058.lob e1ca9ce0ebb4806939beedc75ac7d081767939848fc9484af78b0577333be5ef
+    Amended by Stats. 1997, Ch. 724, Sec. 2.   Effective January 1, 1998.
+PROB-16040.xml    LAW_SECTION_TBL_101223.lob f19c94d4b3eb664189a605213d5b6b2e2d275b23db5ca3e65d1d887e938456f5
+    Amended by Stats. 1995, Ch. 63, Sec. 4.   Effective January 1, 1996.
+Added for the estate of a minor and of a living person (a guardian's care and accounts; breach of trust and the trustee's liability for loss; personal rights; ownership):
+PROB-2401.xml     LAW_SECTION_TBL_99995.lob 8241cce3d77bc33b1bd23883c38cf4b78d8f56136ab45014ae67e7f124922428
+    Amended by Stats. 2021, Ch. 417, Sec. 21.   (AB 1194)   Effective January 1, 2022.
+PROB-2620.xml     LAW_SECTION_TBL_114682.lob 10057913f05b888615b6daa70e710906a0916dff7e841ab7c01b52700a264a60
+    Amended by Stats. 2021, Ch. 417, Sec. 22.   (AB 1194)   Effective January 1, 2022.
+PROB-16400.xml    LAW_SECTION_TBL_101084.lob f27a03bc365e6a194e19f1ffd92c000e168d62f5031926e023b1714885e7cae6
+    Enacted by Stats. 1990, Ch. 79.
+PROB-16440.xml    LAW_SECTION_TBL_101227.lob 5c6793d61354b9ba784bd9144c17722b96fab4f9fd14378917cf2b64cfac32c2
+    Enacted by Stats. 1990, Ch. 79.
+Added for the separation of the parents', marital, family and minors' estates (commingling, embezzlement by a fiduciary, identity theft, money laundering, voidable transfers):
+PROB-16009.xml    LAW_SECTION_TBL_101178.lob 7ee795c765eb3e34d325f4491810acb1b149d72526c38e28d622554b652cd708
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3912.xml     LAW_SECTION_TBL_100083.lob e9404cb2c686efe048a18f45e939e1240bb0fa9c7353fb76ec87fabcb1d9d001
+    Enacted by Stats. 1990, Ch. 79.
+Added for the independent administration of a minor's estate by the minor and non-parental fiduciaries (guardianship of the estate and its independent powers, money of minors, compromise of minors' claims, the Uniform Transfers to Minors Act, the Independent Administration of Estates Act's scope, emancipation, guardians ad litem):
+PROB-10400.xml    LAW_SECTION_TBL_100112.lob 6e96760017a442f56934e2093b8c14f03b5ec7bae853694a4d1dfe9fb4ad0444
+    Enacted by Stats. 1990, Ch. 79.
+PROB-10401.xml    LAW_SECTION_TBL_100113.lob 832105d6bc5a5c945e5984e913cf6b36f884846f7aa1b9a9df018e679d952a3f
+    Enacted by Stats. 1990, Ch. 79.
+PROB-10402.xml    LAW_SECTION_TBL_120972.lob 6f4c2f29a91f1eda6fda4aad625d910607fc014369c6ecb7ecd3a033c1f2f114
+    Enacted by Stats. 1990, Ch. 79.
+PROB-10403.xml    LAW_SECTION_TBL_120968.lob 4dfabc704c8e93bc6ed00fef7f09dbc643155dca0e2c9cc351da0c4e122a3bcd
+    Enacted by Stats. 1990, Ch. 79.
+PROB-10450.xml    LAW_SECTION_TBL_121018.lob 07239c54333831c9391154c5c2c49c6877936988968532bc603232da2a1f5344
+    Enacted by Stats. 1990, Ch. 79.
+PROB-10500.xml    LAW_SECTION_TBL_120975.lob 95dd8f97949a849d09d1ed1723e4f7c454f167ec5691e1b9f99874405d4d9ce0
+    Enacted by Stats. 1990, Ch. 79.
+PROB-10502.xml    LAW_SECTION_TBL_120976.lob 100ba0eea7135fc6dab3ee930e221cd34a8870246b611c35800734c3adea8771
+    Enacted by Stats. 1990, Ch. 79.
+PROB-1500.xml     LAW_SECTION_TBL_115185.lob e0e0a8c09ca17561606d74d5d1b6c79384de9edf08c2c4b2b6fd7a088a6676d3
+    Enacted by Stats. 1990, Ch. 79.
+PROB-1501.xml     LAW_SECTION_TBL_100550.lob 8841c57d0e5dbf3e6970e32258647096c9175cf5bf767b42ecf3bc21e907344f
+    Enacted by Stats. 1990, Ch. 79.
+PROB-1502.xml     LAW_SECTION_TBL_115186.lob b7c3be793f4741ff5a45821f5cd51528ad4bc8ea7263db6fca110d84efffde4e
+    Amended by Stats. 2025, Ch. 664, Sec. 7.   (AB 495)   Effective January 1, 2026.
+PROB-1510.1.xml   LAW_SECTION_TBL_100548.lob a8581a6837a21bb3b05d87b29708a1a33caabf5424229bc7e4583b7d8d478ba9
+    Amended by Stats. 2024, Ch. 955, Sec. 2.   (AB 2224)   Effective January 1, 2025.
+PROB-1510.xml     LAW_SECTION_TBL_100547.lob d9cb91657195a2bb0e9ed138887586116320df9431ec7a3c016d52f2978e644e
+    Amended by Stats. 2026, Ch. 454, Sec. 17.   (AB 1824)   Effective January 1, 2027.
+PROB-1513.xml     LAW_SECTION_TBL_100551.lob 2be2dd9e0361523b8ade556030d16dc350243888581519b7c0de9058bf690f47
+    Amended by Stats. 2026, Ch. 454, Sec. 19.   (AB 1824)   Effective January 1, 2027.
+PROB-1514.xml     LAW_SECTION_TBL_100553.lob 1cf8a0c30df8d302dcea3aec190e4021f8c6ddb402acf6e0fdd24b723199eb5b
+    Amended by Stats. 2024, Ch. 955, Sec. 3.   (AB 2224)   Effective January 1, 2025.
+PROB-1600.xml     LAW_SECTION_TBL_114489.lob 7fd62023162d5b9dfffab99fb24f55db1228f8443e4dd609777d031006179af6
+    Amended by Stats. 2018, Ch. 73, Sec. 1.   (AB 2113)   Effective January 1, 2019.
+PROB-1601.xml     LAW_SECTION_TBL_100557.lob f7e19d1869197e519ddd173c132e7374efbff06974532a33acbdeee92a3d93d4
+    Amended by Stats. 2015, Ch. 694, Sec. 5.   (AB 900)   Effective January 1, 2016.
+PROB-1800.xml     LAW_SECTION_TBL_114606.lob 93a142a714f6d1fae02babca4c9a552ce26433a0bae4e0a91942edf531803ef1
+    Amended by Stats. 2022, Ch. 894, Sec. 4.   (AB 1663)   Effective January 1, 2023.
+PROB-1801.xml     LAW_SECTION_TBL_100636.lob 3370d544179671dd1c6d8e889e1b24f3cdba2f57e7142f7534ef8cc56be6c8b6
+    Amended by Stats. 1995, Ch. 842, Sec. 7.   Effective January 1, 1996.
+PROB-1840.xml     LAW_SECTION_TBL_99564.lob 050dff6ba5943284225331e46183e6e5ee7cf1e358ce7a818f0605d3d8855ec5
+    Amended by Stats. 2014, Ch. 553, Sec. 8.   (SB 940)   Effective January 1, 2015.   Operative January 1, 2016, by Stats. 2014, Ch. 553, Sec. 29.
+PROB-2200.xml     LAW_SECTION_TBL_100044.lob c1904c38805516bc0271a45ea2a4fe8c21a31fa545bf2a46f64f53ba7f832ccd
+    Amended by Stats. 2014, Ch. 553, Sec. 22.   (SB 940)   Effective January 1, 2015.   Operative January 1, 2016, by Stats. 2014, Ch. 553, Sec. 29.
+PROB-2400.xml     LAW_SECTION_TBL_115306.lob dd35defcd06c4b02131fe2be9b923105fbbfb59f61a40e4fca154172b38d47aa
+    Amended by Stats. 2008, Ch. 52, Sec. 2.   Effective January 1, 2009.
+PROB-2402.xml     LAW_SECTION_TBL_115374.lob 5abc31557761b2c2bd0b06aad7d71f7646e33ce745ecf3c00df132d231020c97
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2408.xml     LAW_SECTION_TBL_114553.lob 88040e8028fd297ee2c0a5dcb1fa09266cbc18a39898f339097b135d4466cda5
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2410.xml     LAW_SECTION_TBL_114554.lob 41d092013f5199f123156facb017908f1270c50ab3e089b24b1bafb956b58988
+    Added by Stats. 2006, Ch. 493, Sec. 22.   Effective January 1, 2007.
+PROB-2420.xml     LAW_SECTION_TBL_100686.lob 6222ac79cafb4013f8cd1c74ec8766184c974a4932cacf1559c658cf5f730fc4
+    Amended by Stats. 2012, Ch. 440, Sec. 44.   (AB 1488)   Effective September 22, 2012.
+PROB-2421.xml     LAW_SECTION_TBL_114555.lob b8849552af563615b858dae4e23601ea8d705a4604361587ab5948021a30f276
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2422.xml     LAW_SECTION_TBL_114556.lob 96cde05d6c4dd31ba8c47666cc70874a776f3fcfbb32a13536509c135b247e4a
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2423.xml     LAW_SECTION_TBL_99600.lob aca52e3aa6af7cf34db1090155afa085f020267d37fb70c073538e22c84ae372
+    Amended by Stats. 2001, Ch. 893, Sec. 34.   Effective January 1, 2002.
+PROB-2430.xml     LAW_SECTION_TBL_99601.lob 21497272eada724bc62f47e60b64e8ed5feb8ec1002768b0b145b4cf644c9190
+    Amended by Stats. 2001, Ch. 893, Sec. 35.   Effective January 1, 2002.
+PROB-2450.xml     LAW_SECTION_TBL_114616.lob 2d4ac728612161167c053756c642c8001744160f3de4e4cfdc9bbe99c0f895d6
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2500.xml     LAW_SECTION_TBL_114862.lob de98d4665c5d08bd5b5dff13d5ac91a6e72d610d1f3fa9709d36c842ff1edd05
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2590.xml     LAW_SECTION_TBL_115375.lob 1b3bcbad0fd4d8806c5a10ef9bb69fa0476f32958cc738f90218e9468a750c5a
+    Amended by Stats. 2007, Ch. 553, Sec. 18.   Effective January 1, 2008.
+PROB-2591.5.xml   LAW_SECTION_TBL_115376.lob b913e93353db568e7143796bbf62babfbdb769cff039e66c45a4ff9d9d72d81c
+    Amended by Stats. 2019, Ch. 847, Sec. 5.   (SB 303)   Effective January 1, 2020.
+PROB-2591.xml     LAW_SECTION_TBL_99748.lob dbc075bcc2359d0623e49156eb039b9747aa013ffcc169a5495bae7efbf7f97f
+    Amended by Stats. 2022, Ch. 91, Sec. 5.   (SB 1005)   Effective January 1, 2023.
+PROB-2592.xml     LAW_SECTION_TBL_114500.lob 9aa0e1a76a7b6c68cce8f93c35187637834e2d765268a61ffb7f0842ba12831b
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2593.xml     LAW_SECTION_TBL_99749.lob 1738e436e11ee463e9281bcbd7307f362db4f2872d89ab6efcdffb91f29bea58
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2594.xml     LAW_SECTION_TBL_114498.lob 8f65ec83a6b0f227134eba8413096daf502719e13784ebbe4d0a34ca1f189c0e
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2595.xml     LAW_SECTION_TBL_114499.lob 66b4df51728c1a1cc708a21d79d00553435f18e638764401f2fb8ea768fbb97a
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2626.xml     LAW_SECTION_TBL_114804.lob 6071396a2bbcb9cbcb3af79a2c9b98fe203192eaf960463b6764ac338043820e
+    Enacted by Stats. 1990, Ch. 79.
+PROB-2627.xml     LAW_SECTION_TBL_114805.lob 3e341475a9078a68227ac990fb516b56bb5b39f3ac8d90ed5d72865c532a4c40
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3401.xml     LAW_SECTION_TBL_114453.lob 277ef67cdecd2aa28d281e0315548f63d053c7ed7e25dd50d01eec92fed6f438
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3402.xml     LAW_SECTION_TBL_100149.lob c26c01fa074bbb2f53e802027676eb738e397d629be484432f9a6cc828efa6f3
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3410.xml     LAW_SECTION_TBL_114508.lob 71582a87c02fb18e280e34fdaf0790ea07d5a03e5759b884539f04c26dba1268
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3411.xml     LAW_SECTION_TBL_114569.lob 5602817a1977dbd63cbbe8bdeacc5fbe2758c34824ec58efd04cdf318fe67aa2
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3412.xml     LAW_SECTION_TBL_100630.lob 98e86f5a338abfd0237a0e0c2e88f6ff3cb44f8da22813c5c4e07504eafa5568
+    Amended by Stats. 2004, Ch. 67, Sec. 1.   Effective January 1, 2005.
+PROB-3413.xml     LAW_SECTION_TBL_100631.lob 80246e4cabf77ef39ba8280796c80c07fa64476fdeb22c6ec2deac1605c1e1d8
+    Amended by Stats. 2004, Ch. 67, Sec. 2.   Effective January 1, 2005.
+PROB-3500.xml     LAW_SECTION_TBL_100634.lob d460076e58104f563439a3022910276f8c8df90799b603694520746e949f301d
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3600.xml     LAW_SECTION_TBL_114570.lob 49ca8d4b415463045ee24f45d5fc685bece7322288ad879f22263101eb91b1f7
+    Amended by Stats. 2004, Ch. 67, Sec. 3.   Effective January 1, 2005.
+PROB-3601.xml     LAW_SECTION_TBL_114571.lob ab36bbb2dc9747a1a3b610ca005d2591e72a26b9464e6fd87966e923acb3c751
+    Amended by Stats. 2004, Ch. 67, Sec. 4.   Effective January 1, 2005.
+PROB-3602.xml     LAW_SECTION_TBL_100715.lob 58f52f861331127c450ef63b549a2ebc570f8555cf367255f75bf7a089005186
+    Amended by Stats. 2017, Ch. 319, Sec. 59.   (AB 976)   Effective January 1, 2018.
+PROB-3610.xml     LAW_SECTION_TBL_114632.lob 6ab60677a543441fb1924892daf51c4ba5f442e5f013694b321334acc1c291d2
+    Amended by Stats. 2004, Ch. 67, Sec. 8.   Effective January 1, 2005.
+PROB-3611.xml     LAW_SECTION_TBL_100718.lob c9c296d61547d1f25754deb20192eb5d24c3aff6d84c364ecf84751835625554
+    Amended by Stats. 2012, Ch. 440, Sec. 57.   (AB 1488)   Effective September 22, 2012.
+PROB-3612.xml     LAW_SECTION_TBL_114633.lob db7d88f184503a2dfb415da47495a91205e72ba0febc78caace67c8e1e004901
+    Amended by Stats. 2004, Ch. 67, Sec. 10.   Effective January 1, 2005.
+PROB-3613.xml     LAW_SECTION_TBL_99703.lob 24b0271ac50e0a7bef5a3f4708c7f93f0ded3f58fce1cf3e2c1dcac1643b81ed
+    Added by Stats. 2004, Ch. 67, Sec. 11.   Effective January 1, 2005.
+PROB-3901.xml     LAW_SECTION_TBL_100077.lob b50d34122bc14838209a7f746e6fabb814400ccd613313fcdcc825320acf2a72
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3902.xml     LAW_SECTION_TBL_115044.lob 4abd8df681f7fae2f2c56d90104cc41688ba7949366045605024188adc0fd63f
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3903.xml     LAW_SECTION_TBL_115045.lob 45bd966e507334de2fd49e265b74ca6ac79e1d441f13d0676b0f495ee9788823
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3904.xml     LAW_SECTION_TBL_100078.lob 5b5d13faeb10606e0f16debd79dfa5e901640d47b9502c7dbbd389b57c63e806
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3909.xml     LAW_SECTION_TBL_100080.lob a1b638693cf2d6819d74b58475d4b537b40954b8ffc2f55b99f8ca0ab7458e83
+    Amended by Stats. 1991, Ch. 1055, Sec. 17.
+PROB-3910.xml     LAW_SECTION_TBL_100081.lob c62a7c57c89a9b516d86f6c2575928a2eb4928192b743bf3323a22a3f6f63b55
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3911.xml     LAW_SECTION_TBL_100082.lob 4563826bb4f49629f8d77a6929e0820290483b147333404a0f5ccca2ae19b366
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3913.xml     LAW_SECTION_TBL_114510.lob 7ba468a53a6984e39a67665d89597447f254b8639f3068c332c744e8f778a2a4
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3914.xml     LAW_SECTION_TBL_100084.lob d1277c9c511e1f5a339d0ae7e5b136191c2037c57e4977a7caa1575fdbbad6b2
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3915.xml     LAW_SECTION_TBL_114511.lob 2ae0f69b49d85a2ca958327175e4d48f8b89b5cea902ca0457b162e410f40207
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3916.xml     LAW_SECTION_TBL_116928.lob 22cafecdc9718db67e87d699a91682061123b4f2448145aa6a0ac283aa830024
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3917.xml     LAW_SECTION_TBL_116929.lob 8b411ff445a170d42a3f30197b3a6703f25a969f73f79328e2dd587fd7eec620
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3918.xml     LAW_SECTION_TBL_100085.lob 62fce8285c3e42b8ac7a740ce3b49e24ac2660923e5a3ad17cf52834eb9820bd
+    Amended by Stats. 2017, Ch. 319, Sec. 62.   (AB 976)   Effective January 1, 2018.
+PROB-3919.xml     LAW_SECTION_TBL_116975.lob 66d450ec610dcbdfc30451a5381cbabdedba9ba7d2a825627d92ef41b35ebe37
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3920.5.xml   LAW_SECTION_TBL_100086.lob ea20c04806edfdb9e1ee97a2078a0750a06896802c3cbec6675383be6ec031a4
+    Amended by Stats. 1996, Ch. 862, Sec. 14.   Effective January 1, 1997.
+PROB-3920.xml     LAW_SECTION_TBL_116976.lob 9424a4245dddfe4c47eb321571fc10e7a7568480bff223b45503ca40f15a993f
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3921.xml     LAW_SECTION_TBL_116768.lob b5921ad97f6935c0836da884f5ed554eb6f568d224846571089d23ba68e93779
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3922.xml     LAW_SECTION_TBL_100087.lob 55a209af154d1cf1ee08565fc2f7c24afb26abcce67dc7b8be6103ae57149c44
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3923.xml     LAW_SECTION_TBL_116770.lob a698c692afca3036bc8371b6e2414b705a4001b60700f5004212d8d2bfe4e584
+    Enacted by Stats. 1990, Ch. 79.
+Added for a parent's or other guardian's compensation for administering a minor's estate:
+PROB-2640.xml     LAW_SECTION_TBL_99945.lob 3ec7b116e423dff5fda747249c08f12f28572eedc3a2cc20bc9a1e004056ba23
+    Amended by Stats. 2021, Ch. 417, Sec. 24.   (AB 1194)   Effective January 1, 2022.
+PROB-2641.xml     LAW_SECTION_TBL_100213.lob d89c2a70884255da72b49e1422bb5546b149388af72999be3a5184519cbc4ada
+    Amended by Stats. 2021, Ch. 417, Sec. 25.   (AB 1194)   Effective January 1, 2022.
+PROB-2643.xml     LAW_SECTION_TBL_114976.lob 2b7e50f42cde3120be62e0631ebb67972fa88d651b0489a3c979aff886075b49
+    Amended by Stats. 2013, Ch. 248, Sec. 6.   (AB 1339)   Effective January 1, 2014.
+PROB-2645.xml     LAW_SECTION_TBL_115086.lob 4734a109b2993fc1586e2574653ce49ef179f91c5b4f88882c6d7daef02df429
+    Added by Stats. 1993, Ch. 293, Sec. 4.   Effective January 1, 1994.
+Added for the legal personhood of a child's or family's estate and who may employ a parent (persons defined; trusts and trustees' contracts; limited liability companies; employer defined):
+PROB-18000.xml    LAW_SECTION_TBL_101334.lob fb744458df66e1519d05a22b382adf0131b75c9d860c1c769d2db42125cea4dc
+    Enacted by Stats. 1990, Ch. 79.
+PROB-18004.xml    LAW_SECTION_TBL_100741.lob 7f5e6038a0881f5c7d77395c1517761b54fca0028462985f234a51710fa1f0a2
+    Enacted by Stats. 1990, Ch. 79.
+PROB-82.xml       LAW_SECTION_TBL_115224.lob c585447486253f6b5ad15eab72730910005feeb27823758e26971a8b88a02f4f
+    Enacted by Stats. 1990, Ch. 79.
+PROB-56.xml       LAW_SECTION_TBL_56944.lob 22ba4bf6fd574ba26fae4f9830e9b1f0321439b83450972b19f5dda361971e58
+    Amended by Stats. 1994, Ch. 1010, Sec. 202.   Effective January 1, 1995.
+Added for revocable and irrevocable trusts and involuntary (constructive) trusts, on which structures can employ a parent:
+PROB-15400.xml    LAW_SECTION_TBL_101322.lob ef5689ffe4c035e2dd81353d0a045b49b5dfccf6f20df2286953f788f6fb152d
+    Enacted by Stats. 1990, Ch. 79.
+PROB-15800.xml    LAW_SECTION_TBL_114763.lob d64dac8f8da885a29b8d71efa7c0472bcbfb60cdd910521f1c2a30eb75055378
+    Amended by Stats. 2022, Ch. 420, Sec. 42.   (AB 2960)   Effective January 1, 2023.
+PROB-18200.xml    LAW_SECTION_TBL_100839.lob 5447482036b24f83119735e84caf61b4a9bacf5b70f246a1a6708a36e21899bb
+    Enacted by Stats. 1990, Ch. 79.
+Added for the ascertainable standard of health, education, support or maintenance in trust law, against the parent's decisions on a child's health, education and welfare (Fam. Code 3003, 3006):
+PROB-16081.xml    LAW_SECTION_TBL_114834.lob bec7183511bcc5250573391a905c8f1a9bb62e332b92c998728e2a4c49e7c106
+    Amended by Stats. 1996, Ch. 410, Sec. 1.   Effective January 1, 1997.
+PROB-16082.xml    LAW_SECTION_TBL_114882.lob ab1367d9efe73a76e3163faad4df7082a637c91bcff0810e05c15d658143e779
+    Enacted by Stats. 1990, Ch. 79.

@@ -1,0 +1,103 @@
+California Civil Code sections as currently in force, in the Legislature's own markup (CaML), taken unchanged
+from the official database download https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip (table
+LAW_SECTION_TBL; each file is the section's content record, named by its LOB file below). Read 2026-12-28.
+
+Sections: 1599 (partial illegality), 1667 (what is unlawful), 1668 (no exemption from fraud or violation of law), 3513 (a law
+established for a public reason cannot be contravened by private agreement), 1689.2 (rescission of an endless chain),
+1812.200 and 1812.201 (seller assisted marketing plans), 1812.501 and 1812.508 (employment agencies paid by jobseekers).
+
+file              record                 SHA-256 of the file
+    history
+CIV-1599.xml      LAW_SECTION_TBL_10388.lob c23bbbe03f9d2ca6701ab5d808917578415df4c976f6ab320a7c77064c3a2744
+    Enacted 1872.
+CIV-1667.xml      LAW_SECTION_TBL_45698.lob 120e96fceddfc48aa0963d3a2268e20641722ea2b70f76f65a015a9454f62ecf
+    Enacted 1872.
+CIV-1668.xml      LAW_SECTION_TBL_45699.lob 50eae14bacd12ecc32711da5019f1176ef1b318bc990eb40ec67469d689d7582
+    Enacted 1872.
+CIV-3513.xml      LAW_SECTION_TBL_47596.lob 29be63816de5375998adeab1d9439c5bb773b812fb8a0fcad09f47c35d7ebe86
+    Amended by Stats. 2024, Ch. 812, Sec. 2.   (AB 1899)   Effective January 1, 2025.
+CIV-1689.2.xml    LAW_SECTION_TBL_45778.lob d7a9accadb2fdaa9dfe669343dab1d5b3c87e1227392844f7c1a536e7af18e86
+    Added by Stats. 1989, Ch. 436, Sec. 1.
+CIV-1812.200.xml  LAW_SECTION_TBL_31677.lob 0cce352aa76f17e7bffe410270ac26116a5f01e9430da37e04140bf27f2b629d
+    Added by Stats. 1978, Ch. 876.
+CIV-1812.201.xml  LAW_SECTION_TBL_31678.lob dcfa20daf1aa10a067011b11592324e4e13c1e9cd5e9a0751dbf7bc171ecb25c
+    Amended by Stats. 2022, Ch. 452, Sec. 26.   (SB 1498)   Effective January 1, 2023.
+CIV-1812.501.xml  LAW_SECTION_TBL_31505.lob efc424d034c8e20fc987e3304626b0b2f3c2d42e527a81b8d615397d3c8641f3
+    Amended by Stats. 2006, Ch. 538, Sec. 52.   Effective January 1, 2007.
+CIV-1812.508.xml  LAW_SECTION_TBL_31512.lob bcf6245f03bfdb1e0bcfb1baef309cbeaf7341eeeff08c1d0b7a08d25be84ec1
+    Amended by Stats. 1990, Ch. 761, Sec. 1.
+Added for substance over form and hiring of lodging: 3528 (form and substance), 1925 (hiring), 1940 (persons who hire
+dwelling units, "however denominated"; transient occupancy excluded).
+CIV-3528.xml      LAW_SECTION_TBL_47605.lob 5819c85c0870a01762456d843e9646f495c936282e3a07bf1947f8b36b9c2f26
+    Enacted 1872.
+CIV-1925.xml      LAW_SECTION_TBL_33834.lob 19f9355b6c26694deab5bd31d4815cfe784f8f719dae5560fd4cb7e51a2de1d1
+    Enacted 1872.
+CIV-1940.xml      LAW_SECTION_TBL_33947.lob d897d938668e85a2cab7ad2abf362f53ce48e1220eb8ba380664e94fe6855e7f
+    Amended by Stats. 1996, Ch. 1023, Sec. 28.   Effective September 29, 1996.
+Added for contracts formed by conduct and the maxims of jurisprudence: 1621 (implied contract), 1636 (mutual intention), 3517 (own wrong), 3519 (not forbidding what is done on one's behalf), 3521 (benefit and burden), 3523 (a remedy for every wrong).
+CIV-1621.xml      LAW_SECTION_TBL_45621.lob 51169d4d07876cd4681d550cbc2cff1e055d180f18178ef6e524a379ae4aa933
+    Enacted 1872.
+CIV-1636.xml      LAW_SECTION_TBL_45487.lob c2bf81f68e2979a5922ccf579cfcb0d8b0d6e0ce7fadc540d59113261de5179a
+    Enacted 1872.
+CIV-3517.xml      LAW_SECTION_TBL_47598.lob d4f1354d8fb39acdb57604834f2a63e9612647b15b49e016a8bdf8deb030ed89
+    Amended by Stats. 2024, Ch. 812, Sec. 4.   (AB 1899)   Effective January 1, 2025.
+CIV-3519.xml      LAW_SECTION_TBL_47599.lob e3a80e9ac5deb8c143e1ef9d8bef42c78e721b8e23dd9d4894d65c0b8584a111
+    Amended by Stats. 2024, Ch. 812, Sec. 6.   (AB 1899)   Effective January 1, 2025.
+CIV-3521.xml      LAW_SECTION_TBL_47602.lob 622b1f0b4d0c767d0f93e3deb77c04a9a36f94e4f86328cc822cbe7016fa8901
+    Amended by Stats. 2024, Ch. 812, Sec. 7.   (AB 1899)   Effective January 1, 2025.
+CIV-3523.xml      LAW_SECTION_TBL_47603.lob b9bab4206162a28098fc28030bafaa3789910c986fc8ea54a9ad9e1653bb346b
+    Enacted 1872.
+Added for contract formation and manifested consent: 1550 (essential elements), 1565 (consent free, mutual and communicated), 1580 (mutual consent), 1581 (communication by act or omission), 1619 (express or implied), 1620 (express contract).
+CIV-1550.xml      LAW_SECTION_TBL_45247.lob 41534ef5a16761be1f5e84b3c2ef5f9c3861215c84c1f3179d985f377d56a265
+    Enacted 1872.
+CIV-1565.xml      LAW_SECTION_TBL_10328.lob 04b43e086ddfc9ed2eaa9d19667293871c370cb321df1eb6f04e5eb64db554d8
+    Enacted 1872.
+CIV-1580.xml      LAW_SECTION_TBL_45399.lob cc607c04885685944b41ffca563154cd5a00fcb0a5d7174e1502613c7100e36d
+    Enacted 1872.
+CIV-1581.xml      LAW_SECTION_TBL_45400.lob d8b8402405145318bd62fbd41f7bb2e81fe5328c003dae8c479ac5a0b6ea1b62
+    Enacted 1872.
+CIV-1619.xml      LAW_SECTION_TBL_10392.lob 8078c75a9beb2ecbbe37b89c07f96a38554311840aa540f8abe75c0424e47f01
+    Enacted 1872.
+CIV-1620.xml      LAW_SECTION_TBL_45620.lob d3411ae9c0c8ff259146b69bc8c5392455cea12da130d331d843682293112b51
+    Enacted 1872.
+Added for what a contract is and when it is void in whole or in part: 1549 (definition), 1596 (object lawful, possible and ascertainable), 1597 (possibility), 1598 (single object: entire contract void), 1608 (unlawful consideration), 1643 (interpretation making a contract lawful and reasonable), 3542 (interpretation must be reasonable).
+CIV-1549.xml      LAW_SECTION_TBL_10325.lob f5d837a6f2d45de0208d49e0d7df23f6477da3895d1ad30710a12e0e01151674
+    Enacted 1872.
+CIV-1596.xml      LAW_SECTION_TBL_45558.lob e22397c1909bf4cb953e6ca1144eded33bb01f7664fc6ba382284976ff963a23
+    Enacted 1872.
+CIV-1597.xml      LAW_SECTION_TBL_10386.lob 07ac5040eae71f9a60cf290b3666ef7e4f4005a14b02c8685d61556b72afe714
+    Enacted 1872.
+CIV-1598.xml      LAW_SECTION_TBL_45559.lob 194a960feab0243b903efe8578460bc9037a2762757186d5c4a6da2688b55f26
+    Enacted 1872.
+CIV-1608.xml      LAW_SECTION_TBL_45557.lob c0fa9df6ef3b6fbb6d166534d7685d1414d6b5f69d225411d8f0ca59e71f27a4
+    Enacted 1872.
+CIV-1643.xml      LAW_SECTION_TBL_45565.lob 2ecce4aa64c0425e601597946025e1625499f72ff3e82f4d18e3b502f136a54d
+    Enacted 1872.
+CIV-3542.xml      LAW_SECTION_TBL_43534.lob 3f88ce6214bf3929562b963b2dd9d973fc274c3444e4a6023d0894a04f5e42ec
+    Enacted 1872.
+Added for parties and third persons: 1558 (the parties must exist and be identifiable), 1559 (a contract made expressly for the benefit of a third person may be enforced by that person).
+CIV-1558.xml      LAW_SECTION_TBL_10327.lob 36a3c7f292b78c89e5269564388223d043fbeeae144524221f389c29346c7cae
+    Enacted 1872.
+CIV-1559.xml      LAW_SECTION_TBL_45251.lob 1b7a8d3394b020cb263c43c9081ab30f58ca11de88e3794450fe638209e00cec
+    Enacted 1872.
+Added for capacity: 1556 (all persons may contract except minors, persons of unsound mind and persons deprived of civil rights), 1557 (a minor's capacity is governed by the Family Code).
+CIV-1556.xml      LAW_SECTION_TBL_45249.lob 147e173662629a27212c86a91cfa0d7caae96a335f43b519ad22babd5cbcec97
+    Enacted 1872.
+CIV-1557.xml      LAW_SECTION_TBL_45250.lob 1cdc06365dd7f71115b6acf411d47fb43a76aad272b5094ed683e0a0edad52bd
+    Repealed and added by Stats. 1992, Ch. 163, Sec. 9.   Effective January 1, 1993.   Operative January 1, 1994, by Sec. 161 of Ch. 163.
+Added for the estate of a minor and of a living person (a guardian's care and accounts; breach of trust and the trustee's liability for loss; personal rights; ownership):
+CIV-43.xml        LAW_SECTION_TBL_43849.lob cb8dccf2298a758aede94d2d06f3db09692c02b1475c79ef2bc16dc31c323d63
+    Amended by Stats. 1953, Ch. 604.
+CIV-654.xml       LAW_SECTION_TBL_9642.lob d3ef5019b6a1f9491ed906f8688bce5c39dc95a9a2d94269760e689b8d98fd0a
+    Enacted 1872.
+Added for the separation of the parents', marital, family and minors' estates (commingling, embezzlement by a fiduciary, identity theft, money laundering, voidable transfers):
+CIV-3439.04.xml   LAW_SECTION_TBL_43602.lob fad7b2ac7e40f914e93d61e8f37cec85b14532dfb355d33779cd9a977c687e4a
+    Amended by Stats. 2015, Ch. 44, Sec. 6.   (SB 161)   Effective January 1, 2016.
+Added for the legal personhood of a child's or family's estate and who may employ a parent (persons defined; trusts and trustees' contracts; limited liability companies; employer defined):
+CIV-14.xml        LAW_SECTION_TBL_9722.lob 02d00fd6901b90789ba5a94a55572be3dab381947c984dbce44b25e3333e8fef
+    Amended by Stats. 2016, Ch. 50, Sec. 3.   (SB 1005)   Effective January 1, 2017.
+Added for revocable and irrevocable trusts and involuntary (constructive) trusts, on which structures can employ a parent:
+CIV-2223.xml      LAW_SECTION_TBL_37046.lob f8d5876a05dd3e83f6c2458efaeb8c2f2af1bb04eeb6ddd55518465ddc1aa911
+    Repealed and added by Stats. 1986, Ch. 820, Sec. 8.   Operative July 1, 1987, by Sec. 43 of Ch. 820.
+CIV-2224.xml      LAW_SECTION_TBL_47064.lob 0f117cef6ebccdade2aebd6ef965eaa1c7b65a1a73a34094025e3428cbeee8c7
+    Repealed and added by Stats. 1986, Ch. 820, Sec. 8.   Operative July 1, 1987, by Sec. 43 of Ch. 820.

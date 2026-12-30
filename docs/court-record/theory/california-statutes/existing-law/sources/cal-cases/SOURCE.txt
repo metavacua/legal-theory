@@ -1,0 +1,188 @@
+California appellate opinions, as their unrevised text layer (pdftotext, poppler 24.02.0); the PDFs are not committed.
+
+dynamex-S222732.txt  Dynamex Operations West, Inc. v. Superior Court (2018) 4 Cal.5th 903, slip opinion filed 4/30/18,
+                     85 pages, from the California courts' opinion archive (www.courts.ca.gov, S222732.PDF), read 2026-12-26.
+    SHA-256 of the PDF: 475b786ea3244264256cdee1482a1bdde204ff16a181ecb65e6fccba66b0a354
+    SHA-256 of the text: 3cabf9f3cf19320caf0359949c8d2057f84eb4d69e77b38809bf7b5ee9f8de45
+
+people-v-uber-A160701.txt  People v. Uber Technologies, Inc. (Cal. Ct. App., 1st Dist., Div. 4, Oct. 22, 2020, A160701,
+                     A160706), certified for publication, 74 pages, from https://www.courts.ca.gov/opinions/archive/A160701.PDF,
+                     read 2026-12-28. Affirms the San Francisco Superior Court's preliminary injunction of August 10, 2020.
+    SHA-256 of the PDF: 2e87db52027d3e213faa8b8fdb6176c0c5d57bab771277b1943fa1af4e5691bb
+    SHA-256 of the text: daebb1106beacb58766d2a85ac1e502821464786633e907a0373812186050f85
+
+Caselaw Access Project (Harvard Law School Library), static bulk data, https://static.case.law/, read 2026-12-29.
+Each file is the case's JSON record as published (metadata, cites_to, and casebody with the opinion text), unchanged.
+silver-hills-55-cal-2d-811.json
+    https://static.case.law/cal-2d/55/cases/0811-01.json
+    SHA-256 5457a8a07df976d9d258fc87610e9f8fad3dd4f750d05337b19ec4d2ddf4898a
+borello-48-cal-3d-341.json
+    https://static.case.law/cal-3d/48/cases/0341-01.json
+    SHA-256 217deeaa4729c1c8a631b3db3814d239fc0f1b1bd300cbf93f18447eef67f704
+martinez-v-combs-49-cal-4th-35.json
+    https://static.case.law/cal-4th/49/cases/0035-01.json
+    SHA-256 11b5cf362b8398ca16a023c2d1058578d82700c3355062764d6cffc647968be1
+ramirez-v-yosemite-water-20-cal-4th-785.json
+    Ramirez v. Yosemite Water Company
+    https://static.case.law/cal-4th/20/cases/0785-01.json
+    SHA-256 2876ef6f73f0bbe8b346ed1f11e5977020299a005544e50b682eb9827f86a85f
+harris-v-superior-court-53-cal-4th-170.json
+    Harris v. Superior Court
+    https://static.case.law/cal-4th/53/cases/0170-01.json
+    SHA-256 259f45ef8e007d5933f36f4e5de4ea146bad7381945938e3dd16769036a37f4f
+heyen-v-safeway-216-cal-app-4th-795.json
+    Heyen v. Safeway Inc.
+    https://static.case.law/cal-app-4th/216/cases/0795-01.json
+    SHA-256 b049f6f5274c2532830b9f86c8a4f3d5c743c9c5f4bad8fdee801be76d90d8d3
+ups-wage-and-hour-cases-190-cal-app-4th-1001.json
+    Taylor v. United Parcel Service Inc.
+    https://static.case.law/cal-app-4th/190/cases/1001-01.json
+    SHA-256 69254106623597c47d8a5b1cf5948a93c05eca234c30d825264bc48c7c99beba
+rhea-v-general-atomics-227-cal-app-4th-1560.json
+    Rhea v. General Atomics
+    https://static.case.law/cal-app-4th/227/cases/1560-01.json
+    SHA-256 585023b940801cd8aff36ec423876a4f5c2c18c599f34bfcb768ea631138a2a9
+negri-v-koning-216-cal-app-4th-392.json
+    Negri v. Koning & Associates
+    https://static.case.law/cal-app-4th/216/cases/0392-01.json
+    SHA-256 2c544658403a86db55542820434c07e85870e82909c63a03d467e54124415f46
+kettenring-v-lausd-167-cal-app-4th-507.json
+    Kettenring v. Los Angeles Unified School District
+    https://static.case.law/cal-app-4th/167/cases/0507-01.json
+    SHA-256 6b84e5403e670121f5ddc35e112147b726d85cdd3e455813fc76a223840db208
+morillion-v-royal-packing-22-cal-4th-575.json
+    Morillion v. Royal Packing Co.
+    https://static.case.law/cal-4th/22/cases/0575-01.json
+    SHA-256 3b7e1cbb5b0922586c8511ac35153a6c9b0845a939ce5cb851d32e3d1334fce3
+brinker-v-superior-court-53-cal-4th-1004.json
+    Brinker Restaurant Corp. v. Superior Court
+    https://static.case.law/cal-4th/53/cases/1004-01.json
+    SHA-256 b1bfa4286006b2b5a994183d4238ad0bd005026bed8bd41a13791ee63afb9181
+anderson-v-mt-clemens-pottery-328-us-680.json
+    Anderson v. Mt. Clemens Pottery Co.
+    https://static.case.law/us/328/cases/0680-01.json
+    SHA-256 b9ffb1a67e9c7a3a1c2f286222cf41c0a4988a0c9e46f8cbe3fb3b73ef71dac7
+hernandez-v-mendoza-199-cal-app-3d-721.json
+    Hernandez v. Mendoza
+    https://static.case.law/cal-app-3d/199/cases/0721-01.json
+    SHA-256 b7132327b83b8643db5efa50003f39de962150666b3d50f54d6a512e499e7a62
+Added for negligent hiring, supervision and retention (the tort; CACI No. 426) and for consent manifested objectively in contract formation:
+doe-v-capital-cities-50-cal-app-4th-1038.json
+    JOHN DOE, Plaintiff and Appellant, v. CAPITAL CITIES et al., Defendants and Respondents
+    https://static.case.law/cal-app-4th/50/cases/1038-01.json
+    SHA-256 8c3b4740b2fa4fe2440f9a156e4d8d75056e47c707436ade00a00738baafe30f
+federico-v-superior-court-59-cal-app-4th-1207.json
+    JAMES FEDERICO et al., Petitioners, v. THE SUPERIOR COURT OF SACRAMENTO COUNTY, Respondent; JENRY G., Real Party in Interest
+    https://static.case.law/cal-app-4th/59/cases/1207-01.json
+    SHA-256 64de72ae577c8a992bf61a0c0cc4ebb95e1210555cb4b10aab618ce5aa650865
+delfino-v-agilent-145-cal-app-4th-790.json
+    MICHELANGELO DELFINO et al., Plaintiffs and Appellants, v. AGILENT TECHNOLOGIES, INC., Defendant and Respondent
+    https://static.case.law/cal-app-4th/145/cases/0790-01.json
+    SHA-256 ddec2fa786f1b8b41f6f2d9ec67e84847e2ab1660f31b8a0d317de8966f6262b
+juarez-v-boy-scouts-81-cal-app-4th-377.json
+    MARIO R. JUAREZ, Plaintiff and Appellant, v. BOY SCOUTS OF AMERICA, INC., et al., Defendants and Respondents
+    https://static.case.law/cal-app-4th/81/cases/0377-01.json
+    SHA-256 2bb308248abba837994d319a224c2530ee3d3af59005598ccef3a62d95022c22
+meyer-v-benko-55-cal-app-3d-937.json
+    WILLIAM H. MEYER et al., Plaintiffs and Appellants, v. HOWARD BENKO et al., Defendants and Respondents
+    https://static.case.law/cal-app-3d/55/cases/0937-01.json
+    SHA-256 cd9a7c35482a3b34b4b4506bf8d6632c8833f1f316b6d0c0d468d74b30457dc8
+founding-members-v-newport-beach-cc-109-cal-app-4th-944.json
+    FOUNDING MEMBERS OF THE NEWPORT BEACH COUNTRY CLUB, Plaintiff and Appellant, v. NEWPORT BEACH COUNTRY CLUB, INCORPORATED, Defendant and Respondent
+    https://static.case.law/cal-app-4th/109/cases/0944-01.json
+    SHA-256 26d1fe4e63dc2743bcabaf9ea66b71dda6ee8ffc99bef9e7b6f572671366f628
+Added for what a contract is, and severable and inseverable consideration (cited in the repository's consent-and-contract essays):
+marvin-v-marvin-18-cal-3d-660.json
+    Marvin v. Marvin
+    https://static.case.law/cal-3d/18/cases/0660-01.json
+    SHA-256 759c5f83a290088d888f79b4614d3d7655f72420cdffc03cf7ab2e546eb76226
+jones-v-daly-122-cal-app-3d-500.json
+    Jones v. Daly
+    https://static.case.law/cal-app-3d/122/cases/0500-01.json
+    SHA-256 0aca9c8e153db83bd9acb1dd6079dd735e4e30b03d11742fa4363dd45df1f834
+whorton-v-dillingham-202-cal-app-3d-447.json
+    Whorton v. Dillingham
+    https://static.case.law/cal-app-3d/202/cases/0447-01.json
+    SHA-256 dee02c76f0098de5406738848c1f7c45d64f88fbbae96ac93dfdf70220a977ac
+Added for spoliation and suppression of evidence:
+cedars-sinai-v-superior-court-18-cal-4th-1.json
+    Cedars-Sinai Medical Center v. Superior Court
+    https://static.case.law/cal-4th/18/cases/0001-01.json
+    SHA-256 9e5dd53788d527182f3801518aa9de58476e0d103d7b91c8d090196bf9129225
+Added for the law in force as part of every contract:
+swenson-v-file-3-cal-3d-389.json
+    Swenson v. File
+    https://static.case.law/cal-3d/3/cases/0389-01.json
+    SHA-256 a2b465ae7d7ed8f914123bcadafd86598cf4472f9b827cf1b9206ef08ab3f66c
+Added for the meretricious-consideration restriction, obscenity and dominant purpose (cited in the repository's consent-and-contract essays):
+miller-v-california-413-us-15.json
+    Miller v. California
+    https://static.case.law/us/413/cases/0015-01.json
+    SHA-256 409fdf5b70bb2e97d564d3c9626b78113afe10d6bf79187d8f7de073115bb028
+people-v-freeman-46-cal-3d-419.json
+    People v. Freeman
+    https://static.case.law/cal-3d/46/cases/0419-01.json
+    SHA-256 dbbd89747bfe79d6d9674e2dddb941310d76e31bfb1cf3ee30326913824dce54
+Added for secular parentage and marriage as a civil contract (the issues on reversal-of-law arguments):
+in-re-marriage-cases-43-cal-4th-757.json
+    In re Marriage Cases
+    https://static.case.law/cal-4th/43/cases/0757-01.json
+    SHA-256 9c2e5aaad340451c35c4d37ded1bc58fd3c9114e056b581407a4faa0442e489e
+united-states-v-windsor-570-us-744.json
+    United States v. Windsor
+    https://static.case.law/us/570/cases/0744-01.json
+    SHA-256 bb0fb8deaf231ef7b1705fb69ff8fd2cc2a36f1f00571fbe39613b5118d3572e
+troxel-v-granville-530-us-57.json
+    Troxel v. Granville
+    https://static.case.law/us/530/cases/0057-01.json
+    SHA-256 7903faa9c5e854a71498e1904be900d15e8c5be4882bb9dd2c458d3612d512b1
+meyer-v-nebraska-262-us-390.json
+    Meyer v. Nebraska
+    https://static.case.law/us/262/cases/0390-01.json
+    SHA-256 d85eca7ed922dbb0d6e20b0f18c5bf5aea8183a893939179e0ff2b1c2a75f532
+pierce-v-society-of-sisters-268-us-510.json
+    Pierce v. Society of Sisters
+    https://static.case.law/us/268/cases/0510-01.json
+    SHA-256 42e7b6b663099959296c6e70b76fe046d4abdea9f0e6d77cdae9f1aa70fd334a
+prince-v-massachusetts-321-us-158.json
+    Prince v. Massachusetts
+    https://static.case.law/us/321/cases/0158-01.json
+    SHA-256 183bd1941e287ee828a3fbba92359600ee30f005332ac3f115b7a627c8aeeae4
+wisconsin-v-yoder-406-us-205.json
+    Wisconsin v. Yoder
+    https://static.case.law/us/406/cases/0205-01.json
+    SHA-256 2552109a6a0808165057c2bbc10893fe3fa09b72655da7e875388cf91bfd577f
+johnson-v-calvert-5-cal-4th-84.json
+    Johnson v. Calvert
+    https://static.case.law/cal-4th/5/cases/0084-01.json
+    SHA-256 7fb7b7256d6fcf3d75e352139fddd665c8456c8dff2a5c534f0a62a0469b237a
+Added for polygamy as inconsistent with the law:
+reynolds-v-united-states-98-us-145.json
+    Reynolds v. States
+    https://static.case.law/us/98/cases/0145-01.json
+    SHA-256 486158e0589517dec11d076d49a568f700869a286d78c90bdb888228b7059f48
+Added for the chain of decisions holding that the State may not institute marriage in a religious form (Proposition 8 litigation):
+perry-v-schwarzenegger-704-f-supp-2d-921.json
+    Perry v. Schwarzenegger
+    https://static.case.law/f-supp-2d/704/cases/0921-01.json
+    SHA-256 0fe8f3df83c0ed558de64130ec446bbcc2887ed413e576e1ba2ed554bee499e6
+perry-v-brown-671-f3d-1052.json
+    Perry v. Brown
+    https://static.case.law/f3d/671/cases/1052-01.json
+    SHA-256 98484557ebd1f2e642e8fc7305abc0dd2e1e1512c1c6dbdef777ca324b5567b8
+hollingsworth-v-perry-570-us-693.json
+    Hollingsworth v. Perry
+    https://static.case.law/us/570/cases/0693-01.json
+    SHA-256 175f7a037bb9488502645afcb4eae8ff57b6267f1e62adb49a3d1452a76d3d27
+strauss-v-horton-46-cal-4th-364.json
+    Strauss v. Horton
+    https://static.case.law/cal-4th/46/cases/0364-01.json
+    SHA-256 9b87a30b583fe34939bce151f02f17dc3041099d74a93a7b819e6658073696cc
+perry-v-brown-52-cal-4th-1116.json
+    Perry v. Brown
+    https://static.case.law/cal-4th/52/cases/1116-01.json
+    SHA-256 c61599599cbf012211f4c0ff1d0d757ee41e43ee9dea0ec41b753988b792cf32
+lockyer-v-san-francisco-33-cal-4th-1055.json
+    Lockyer v. City & County of San Francisco
+    https://static.case.law/cal-4th/33/cases/1055-01.json
+    SHA-256 889bca8265f1f20ffd32e81f7a0eb03df2f4d7be82a4eb42ed24744e8d459e53

@@ -1,0 +1,7 @@
+Code of Civil Procedure sections, as published in the Legislature's bulk download (downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip, LAW_SECTION_TBL), each section's XML taken unchanged.
+
+Added for the independent administration of a minor's estate by the minor and non-parental fiduciaries (guardianship of the estate and its independent powers, money of minors, compromise of minors' claims, the Uniform Transfers to Minors Act, the Independent Administration of Estates Act's scope, emancipation, guardians ad litem):
+CCP-372.xml       LAW_SECTION_TBL_5154.lob f4e6416044439edc34fd5d998c328092fcc2ba85d868e44138dd916ee939042d
+    Amended by Stats. 2022, Ch. 843, Sec. 1.   (SB 1279)   Effective January 1, 2023.
+CCP-373.xml       LAW_SECTION_TBL_21703.lob 9c032cf10328130dde07f630d39e17500ad4780c1a56126c716296e31b761c0d
+    Amended by Stats. 2014, Ch. 144, Sec. 6.   (AB 1847)   Effective January 1, 2015.
