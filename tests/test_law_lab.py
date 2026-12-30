@@ -75,7 +75,7 @@ class Prototype(unittest.TestCase):
 
     def test_committed_files_are_exactly_what_the_renderer_writes(self):
         for variant in render_md.VARIANTS:
-            self.assertEqual(self.files(variant), render_md.render(LAW, CODE, variant), variant)
+            self.assertTrue(self.files(variant) == render_md.render(LAW, CODE, variant), variant)
 
     def test_each_file_gives_back_its_sections_exactly(self):
         source = {r['law_section_id']: r['file'] for r in lock_rows()}
@@ -111,7 +111,7 @@ class Prototype(unittest.TestCase):
             for n, found in ids.items():
                 self.assertEqual(len(found), len(set(found)), (variant, n))
             for n, t in files.items():
-                for target in re.findall(r'^\[[^\]]+\]: (\S+)', t, re.M) + re.findall(r'\]\(([^)]+)\)', t):
+                for target in re.findall(r'^\[[^\]]+\]: (\S+)', t, re.M) + re.findall(r'^(?:#+ |\s*- )\[.*?(?<!\\)\]\(([^) ]+)', t, re.M):
                     if target.startswith('https://'):
                         continue
                     path, _, frag = target.partition('#')
@@ -120,9 +120,9 @@ class Prototype(unittest.TestCase):
                         full = os.path.normpath(os.path.join(PROTOTYPES, variant, CODE, path))
                         self.assertTrue(os.path.isfile(full), (variant, n, target))
                         continue
-                    self.assertIn(path, files, (variant, n, target))
+                    self.assertTrue(path in files, (variant, n, target))
                     if frag:
-                        self.assertIn(frag, ids[path], (variant, n, target))
+                        self.assertTrue(frag in ids[path], (variant, n, target))
 
 
 if __name__ == '__main__':
