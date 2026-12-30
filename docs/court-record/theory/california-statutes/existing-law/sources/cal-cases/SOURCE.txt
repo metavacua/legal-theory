@@ -123,3 +123,36 @@ people-v-freeman-46-cal-3d-419.json
     People v. Freeman
     https://static.case.law/cal-3d/46/cases/0419-01.json
     SHA-256 dbbd89747bfe79d6d9674e2dddb941310d76e31bfb1cf3ee30326913824dce54
+Added for secular parentage and marriage as a civil contract (the issues on reversal-of-law arguments):
+in-re-marriage-cases-43-cal-4th-757.json
+    In re Marriage Cases
+    https://static.case.law/cal-4th/43/cases/0757-01.json
+    SHA-256 9c2e5aaad340451c35c4d37ded1bc58fd3c9114e056b581407a4faa0442e489e
+united-states-v-windsor-570-us-744.json
+    United States v. Windsor
+    https://static.case.law/us/570/cases/0744-01.json
+    SHA-256 bb0fb8deaf231ef7b1705fb69ff8fd2cc2a36f1f00571fbe39613b5118d3572e
+troxel-v-granville-530-us-57.json
+    Troxel v. Granville
+    https://static.case.law/us/530/cases/0057-01.json
+    SHA-256 7903faa9c5e854a71498e1904be900d15e8c5be4882bb9dd2c458d3612d512b1
+meyer-v-nebraska-262-us-390.json
+    Meyer v. Nebraska
+    https://static.case.law/us/262/cases/0390-01.json
+    SHA-256 d85eca7ed922dbb0d6e20b0f18c5bf5aea8183a893939179e0ff2b1c2a75f532
+pierce-v-society-of-sisters-268-us-510.json
+    Pierce v. Society of Sisters
+    https://static.case.law/us/268/cases/0510-01.json
+    SHA-256 42e7b6b663099959296c6e70b76fe046d4abdea9f0e6d77cdae9f1aa70fd334a
+prince-v-massachusetts-321-us-158.json
+    Prince v. Massachusetts
+    https://static.case.law/us/321/cases/0158-01.json
+    SHA-256 183bd1941e287ee828a3fbba92359600ee30f005332ac3f115b7a627c8aeeae4
+wisconsin-v-yoder-406-us-205.json
+    Wisconsin v. Yoder
+    https://static.case.law/us/406/cases/0205-01.json
+    SHA-256 2552109a6a0808165057c2bbc10893fe3fa09b72655da7e875388cf91bfd577f
+johnson-v-calvert-5-cal-4th-84.json
+    Johnson v. Calvert
+    https://static.case.law/cal-4th/5/cases/0084-01.json
+    SHA-256 7fb7b7256d6fcf3d75e352139fddd665c8456c8dff2a5c534f0a62a0469b237a

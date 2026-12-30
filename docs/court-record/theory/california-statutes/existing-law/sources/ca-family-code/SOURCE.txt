@@ -57,3 +57,24 @@ FAM-7507.xml      LAW_SECTION_TBL_27165.lob fff7a4b66ff27a48d8df0fcd18465b49dfe9
     Added by Stats. 1993, Ch. 219, Sec. 170.   Effective January 1, 1994.
 FAM-771.xml       LAW_SECTION_TBL_21932.lob 26edae8224b9e1d68d246cf40b70421064ac6870c866f293208878300640462f
     Amended by Stats. 2016, Ch. 114, Sec. 2.   (SB 1255)   Effective January 1, 2017.
+Added for marriage as a civil contract and parentage: 300 (marriage arises out of a civil contract), 400 (a civil, and not a religious, contract), 420, 297.5 (registered domestic partners), 7540, 7601, 7602 (the parent and child relationship extends equally to every child and parent), 7611, 7612, 7613 (assisted reproduction).
+FAM-300.xml       LAW_SECTION_TBL_21559.lob 61c1b8ec7e7083be19f288fc4b05088c64f2d592450d7d63cf4e7c3eab1f2b1c
+    Amended by Stats. 2014, Ch. 82, Sec. 2.   (SB 1306)   Effective January 1, 2015.
+FAM-400.xml       LAW_SECTION_TBL_180.lob 40a09c3138cd97506535e28d5322fb91008196371a5f38b32fbc64851bd12001
+    Amended by Stats. 2019, Ch. 115, Sec. 8.   (AB 1817)   Effective January 1, 2020.
+FAM-420.xml       LAW_SECTION_TBL_21980.lob 27fccdae4abebbe3f16247f031c132548160eed9eade446a979d06817f3a3c09
+    Amended by Stats. 2016, Ch. 130, Sec. 1.   (AB 2128)   Effective January 1, 2017.
+FAM-297.5.xml     LAW_SECTION_TBL_189.lob b2b11ff79a62b19a60982b373bf58ef2b7aaf7e55fdf1c5e5b6f8621b16c6a6b
+    Amended by Stats. 2006, Ch. 802, Sec. 2.   Effective January 1, 2007.
+FAM-7540.xml      LAW_SECTION_TBL_27166.lob d2f54de014d34d05d3e82a9915311dbd49dea7a8244a7b2f8c546a3b31e94db8
+    Repealed and added by Stats. 2018, Ch. 876, Sec. 5.   (AB 2684)   Effective January 1, 2019.
+FAM-7601.xml      LAW_SECTION_TBL_27311.lob 49db82147b695769e34ffdae4d02d0a6b9f740c7881ee31e9d740dd0ad612b12
+    Amended by Stats. 2013, Ch. 564, Sec. 5.5.   (SB 274)   Effective January 1, 2014.
+FAM-7602.xml      LAW_SECTION_TBL_20075.lob 3c317410fb2ab04bd226f3e11f7b76449a55c157bc954a95d74e5e0131f7364d
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-7611.xml      LAW_SECTION_TBL_20114.lob 9e5e7fcf9745ebb62be94056e0a22644f5d39bf0e4c0b89ff2b4b8ea5f15cfe7
+    Amended by Stats. 2019, Ch. 115, Sec. 87.   (AB 1817)   Effective January 1, 2020.
+FAM-7612.xml      LAW_SECTION_TBL_20111.lob 8db8ec2ecfd2e7e25de98775badef009a77df5b3e8d86c1e22c2716202964ade
+    Repealed and added by Stats. 2018, Ch. 876, Sec. 48.   (AB 2684)   Effective January 1, 2019.   Section operative January 1, 2020, by its own provisions.
+FAM-7613.xml      LAW_SECTION_TBL_20115.lob e0b314975d10067c8bd6d66c647b83e7e09cd6d146f8efdeb4bf6150cedcad71
+    Amended by Stats. 2023, Ch. 851, Sec. 5.   (AB 1650)   Effective January 1, 2024.

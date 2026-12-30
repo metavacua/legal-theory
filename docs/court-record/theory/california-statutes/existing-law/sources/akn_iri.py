@@ -82,6 +82,17 @@ for p in [q for q in glob.glob(os.path.join(SRC, 'cal-cases', '*.txt')) if not q
     date = '20%s-%02d-%02d' % (f.group(3), int(f.group(1)), int(f.group(2)))
     add('/akn/us-ca/judgment/%s/%s/%s' % (camel(court), date, dk.group(1)), p, '%s; filed %s; %s' % (court, date, dk.group(1)))
 
+# United States Reports from govinfo: docket and decision date read from the opinion's syllabus
+for p in glob.glob(os.path.join(SRC, 'us-cases', 'USREPORTS-*.txt')):
+    t = open(p, encoding='utf-8').read(6000)
+    m = re.search(r'No\. (\d+)[\u2013-](\d+)\..*?Decided (\w+) (\d{1,2}), (\d{4})', t, re.S)
+    if not m:
+        problems.append('cannot read %s' % p)
+        continue
+    months = 'January February March April May June July August September October November December'.split()
+    date = '%s-%02d-%02d' % (m.group(5), months.index(m.group(3)) + 1, int(m.group(4)))
+    add('/akn/us/judgment/supremeCourtOfTheUnitedStates/%s/%s-%s' % (date, m.group(1), m.group(2)), p, 'U.S. Reports (govinfo); No. %s-%s; decided %s' % (m.group(1), m.group(2), date))
+
 # federal regulations: govinfo file names
 for p in glob.glob(os.path.join(SRC, 'cfr-29', '*.xml')) + glob.glob(os.path.join(SRC, 'cfr-17', '*.xml')):
     m = re.search(r'CFR-(\d{4})-title(\d+)-vol\d+-sec(\d+)-([0-9A-Za-z]+(?:-\d+)?)\.xml', p)
