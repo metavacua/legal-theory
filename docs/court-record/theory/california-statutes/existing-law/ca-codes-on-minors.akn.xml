@@ -488,6 +488,260 @@
           </body>
         </act>
       </component>
+      <component eId="cmp_civ">
+        <act name="code">
+          <meta>
+            <identification source="#editor">
+              <FRBRWork>
+                <FRBRthis value="/akn/us-ca/act/code/civ/!main"/>
+                <FRBRuri value="/akn/us-ca/act/code/civ"/>
+                <FRBRdate date="2026-12-21" name="archive"/>
+                <FRBRauthor href="#legislature"/>
+                <FRBRcountry value="us-ca"/>
+                <FRBRname value="Civil Code"/>
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/us-ca/act/code/civ/eng@2026-12-21/!main"/>
+                <FRBRuri value="/akn/us-ca/act/code/civ/eng@2026-12-21"/>
+                <FRBRdate date="2026-12-21" name="archive"/>
+                <FRBRauthor href="#legislature"/>
+                <FRBRlanguage language="eng"/>
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/us-ca/act/code/civ/eng@2026-12-21/!main.xml"/>
+                <FRBRuri value="/akn/us-ca/act/code/civ/eng@2026-12-21/main.xml"/>
+                <FRBRdate date="2026-12-26" name="transformation"/>
+                <FRBRauthor href="#editor"/>
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p><docTitle>Civil Code</docTitle></p>
+          </preface>
+          <body>
+            <section eId="civ__sec_2223">
+              <num>2223.</num>
+              <content>
+                <p>One who wrongfully detains a thing is an involuntary trustee thereof, for the benefit of the owner.</p>
+                <p class="history">Repealed and added by Stats. 1986, Ch. 820, Sec. 8. Operative July 1, 1987, by Sec. 43 of Ch. 820.</p>
+              </content>
+            </section>
+            <section eId="civ__sec_2224">
+              <num>2224.</num>
+              <content>
+                <p>One who gains a thing by fraud, accident, mistake, undue influence, the violation of a trust, or other wrongful act, is, unless he or she has some other and better right thereto, an involuntary trustee of the thing gained, for the benefit of the person who would otherwise have had it.</p>
+                <p class="history">Repealed and added by Stats. 1986, Ch. 820, Sec. 8. Operative July 1, 1987, by Sec. 43 of Ch. 820.</p>
+              </content>
+            </section>
+          </body>
+        </act>
+      </component>
+      <component eId="cmp_cons">
+        <act name="constitution">
+          <meta>
+            <identification source="#editor">
+              <FRBRWork>
+                <FRBRthis value="/akn/us-ca/act/code/cons/!main"/>
+                <FRBRuri value="/akn/us-ca/act/code/cons"/>
+                <FRBRdate date="2026-12-21" name="archive"/>
+                <FRBRauthor href="#legislature"/>
+                <FRBRcountry value="us-ca"/>
+                <FRBRname value="California Constitution"/>
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/us-ca/act/code/cons/eng@2026-12-21/!main"/>
+                <FRBRuri value="/akn/us-ca/act/code/cons/eng@2026-12-21"/>
+                <FRBRdate date="2026-12-21" name="archive"/>
+                <FRBRauthor href="#legislature"/>
+                <FRBRlanguage language="eng"/>
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/us-ca/act/code/cons/eng@2026-12-21/!main.xml"/>
+                <FRBRuri value="/akn/us-ca/act/code/cons/eng@2026-12-21/main.xml"/>
+                <FRBRdate date="2026-12-26" name="transformation"/>
+                <FRBRauthor href="#editor"/>
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p><docTitle>California Constitution</docTitle></p>
+          </preface>
+          <body>
+            <section eId="cons__sec_I-1">
+              <num>Article I, Section 1.</num>
+              <content>
+                <p>All people are by nature free and independent and have inalienable rights. Among these are enjoying and defending life and liberty, acquiring, possessing, and protecting property, and pursuing and obtaining safety, happiness, and privacy.</p>
+                <p class="history">Sec. 1 added Nov. 5, 1974, by Proposition 7. Resolution Chapter 90, 1974.</p>
+              </content>
+            </section>
+            <section eId="cons__sec_I-7">
+              <num>Article I, Section 7.</num>
+              <content>
+                <p>(a) A person may not be deprived of life, liberty, or property without due process of law or denied equal protection of the laws; provided, that nothing contained herein or elsewhere in this Constitution imposes upon the State of California or any public entity, board, or official any obligations or responsibilities which exceed those imposed by the Equal Protection Clause of the 14th Amendment to the United States Constitution with respect to the use of pupil school assignment or pupil transportation. In enforcing this
+subdivision or any other provision of this Constitution, no court of this State may impose upon the State of California or any public entity, board, or official any obligation or responsibility with respect to the use of pupil school assignment or pupil transportation, (1) except to remedy a specific violation by such party that would also constitute a violation of the Equal Protection Clause of the 14th Amendment to the United States Constitution, and (2) unless a federal court would be permitted under federal decisional law to impose that obligation or responsibility upon such party to remedy the specific violation of the Equal Protection Clause of the 14th Amendment of the United States Constitution.</p>
+                <p>Except as may be precluded by the Constitution of the United States, every existing judgment, decree, writ, or other order of a court of this State, whenever rendered, which includes provisions regarding pupil school assignment or pupil transportation, or which
+requires a plan including any such provisions shall, upon application to a court having jurisdiction by any interested person, be modified to conform to the provisions of this subdivision as amended, as applied to the facts which exist at the time of such modification.</p>
+                <p>In all actions or proceedings arising under or seeking application of the amendments to this subdivision proposed by the Legislature at its 1979–80 Regular Session, all courts, wherein such actions or proceedings are or may hereafter be pending, shall give such actions or proceedings first precedence over all other civil actions therein.</p>
+                <p>Nothing herein shall prohibit the governing board of a school district from voluntarily continuing or commencing a school integration plan after the effective date of this subdivision as amended.</p>
+                <p>In amending this subdivision, the Legislature and people of the State of California find
+and declare that this amendment is necessary to serve compelling public interests, including those of making the most effective use of the limited financial resources now and prospectively available to support public education, maximizing the educational opportunities and protecting the health and safety of all public school pupils, enhancing the ability of parents to participate in the educational process, preserving harmony and tranquility in this State and its public schools, preventing the waste of scarce fuel resources, and protecting the environment.</p>
+                <p>(b) A citizen or class of citizens may not be granted privileges or immunities not granted on the same terms to all citizens. Privileges or immunities granted by the Legislature may be altered or revoked.</p>
+                <p class="history">Subdivision (a) amended Nov. 6, 1979, by Prop. 1. Res.Ch. 18, 1979. Other Source: Entire Sec. 7 was added Nov. 5, 1974, by Prop. 7; Res.Ch. 90, 1974.</p>
+              </content>
+            </section>
+          </body>
+        </act>
+      </component>
+      <component eId="cmp_corp">
+        <act name="code">
+          <meta>
+            <identification source="#editor">
+              <FRBRWork>
+                <FRBRthis value="/akn/us-ca/act/code/corp/!main"/>
+                <FRBRuri value="/akn/us-ca/act/code/corp"/>
+                <FRBRdate date="2026-12-21" name="archive"/>
+                <FRBRauthor href="#legislature"/>
+                <FRBRcountry value="us-ca"/>
+                <FRBRname value="Corporations Code"/>
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/us-ca/act/code/corp/eng@2026-12-21/!main"/>
+                <FRBRuri value="/akn/us-ca/act/code/corp/eng@2026-12-21"/>
+                <FRBRdate date="2026-12-21" name="archive"/>
+                <FRBRauthor href="#legislature"/>
+                <FRBRlanguage language="eng"/>
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/us-ca/act/code/corp/eng@2026-12-21/!main.xml"/>
+                <FRBRuri value="/akn/us-ca/act/code/corp/eng@2026-12-21/main.xml"/>
+                <FRBRdate date="2026-12-26" name="transformation"/>
+                <FRBRauthor href="#editor"/>
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p><docTitle>Corporations Code</docTitle></p>
+          </preface>
+          <body>
+            <section eId="corp__sec_17701-02">
+              <num>17701.02.</num>
+              <content>
+                <p>In this title:</p>
+                <p>(a) “Acknowledged” means that an instrument is either of the following:</p>
+                <p>(1) Formally acknowledged as provided in Article 3 (commencing with Section 1180) of Chapter 4 of Title 4 of Part 4 of Division 2 of the Civil Code.</p>
+                <p>(2) Executed to include substantially the following wording preceding the signature:</p>
+                <p>“It is hereby declared that I am the person who executed this instrument which execution is my act and deed.”</p>
+                <p>Any certificate of acknowledgment taken without this state
+						before a notary public or a judge or clerk of a court of record having an official seal need not be further authenticated.</p>
+                <p>(b) “Articles of organization” means the articles required by Section 17702.01. The term includes the articles of organization as amended or restated.</p>
+                <p>(c) “Contribution” means any benefit provided by a person to a limited liability company:</p>
+                <p>(1) In order to become a member upon formation of the limited liability company and in accordance with an agreement between or among the persons that have agreed to become the initial members of the limited liability company.</p>
+                <p>(2) In order to become a member after formation of the limited liability
+						company and in accordance with an agreement between the person and the limited liability company.</p>
+                <p>(3) In the person’s capacity as a member and in accordance with the operating agreement or an agreement between the member and the limited liability company.</p>
+                <p>(d) “Debtor in bankruptcy” means a person that is the subject of either of the following:</p>
+                <p>(1) An order for relief under Title 11 of the United States Code or a successor statute of general application.</p>
+                <p>(2) A comparable order under federal, state, or foreign law governing bankruptcy or insolvency, an assignment for the benefit of creditors, or an order appointing a trustee, receiver, or liquidator of
+						the person or of all or substantially all of the person’s property.</p>
+                <p>(e) “Designated office” means either of the following:</p>
+                <p>(1) The office that a limited liability company is required to designate and maintain under Section 17701.13.</p>
+                <p>(2) The principal office of a foreign limited liability company.</p>
+                <p>(f) “Distribution,” except as otherwise provided in subdivision (g) of Section 17704.05, means a transfer of money or other property from a limited liability company to another person on account of a transferable interest.</p>
+                <p>(g) “Domestic” means organized under the laws of this state when used in relation to any limited
+						liability company, other business entity, or person other than a natural person.</p>
+                <p>(h) “Effective,” with respect to a record required or permitted to be delivered to the Secretary of State for filing under this title, means effective under subdivision (c) of Section 17702.05.</p>
+                <p>(i) (1) “Electronic transmission by the limited liability company” means a communication delivered by any of the following means:</p>
+                <p>(A) Facsimile telecommunication or electronic mail when directed to the facsimile number or electronic mail address, respectively, for that recipient on record with the limited liability company.</p>
+                <p>(B) Posting on an electronic message board
+						or network that the limited liability company has designated for those communications, together with a separate notice to the recipient of the posting, which transmission shall be validly delivered upon the later of the posting or delivery of the separate notice thereof.</p>
+                <p>(C) Other means of electronic communication to which both of the following apply:</p>
+                <p>(i) The communication is delivered to a recipient who has provided an unrevoked consent to the use of those means of transmission.</p>
+                <p>(ii) The communication creates a record that is capable of retention, retrieval, and review, and that may thereafter be rendered into clearly legible tangible form.</p>
+                <p>(2) “Electronic transmission to the limited liability company” means a communication delivered by any of the following means:</p>
+                <p>(A) Facsimile telecommunication or electronic mail when directed to the facsimile number or electronic mail address, respectively, that the limited liability company has provided from time to time to members or managers for sending communications to the limited liability company.</p>
+                <p>(B) Posting on an electronic message board or network that the limited liability company has designated for those communications, which transmission shall be validly delivered upon the posting.</p>
+                <p>(C) Other means of electronic communication to which both of the following apply:</p>
+                <p>(i) The limited liability company has placed in effect reasonable measures to verify that the sender is the member or manager, in person or by proxy, purporting to send the transmission.</p>
+                <p>(ii) The communication creates a record that is capable of retention, retrieval, and review, and that may thereafter be rendered into clearly legible tangible form.</p>
+                <p>(j) “Foreign limited liability company” means an unincorporated entity formed under the law of a jurisdiction other than this state and denominated by that law as a limited liability company.</p>
+                <p>(k) “Limited liability company,” except in the phrase “foreign limited liability company,” means a domestic entity formed under this title or an entity that becomes subject to this
+						title pursuant to Article 13 (commencing with Section 17713.01).</p>
+                <p>(l) “Majority of the managers” unless otherwise provided in the operating agreement, means more than 50 percent of the managers of the limited liability company.</p>
+                <p>(m) “Majority of the members” unless otherwise provided in the operating agreement, means more than 50 percent of the membership interests of members in current profits of the limited liability company.</p>
+                <p>(n) “Manager” means a person that under the operating agreement of a manager-managed limited liability company is responsible, alone or in concert with others, for performing the management functions stated in subdivision (c) of Section 17704.07.</p>
+                <p>(o) “Manager-managed limited liability company” means a limited liability company that qualifies under subdivision (a) of Section 17704.07.</p>
+                <p>(p) “Member” means a person that has become a member of a limited liability company under Section 17704.01 and has not dissociated under Section 17706.02.</p>
+                <p>(q) “Member-managed limited liability company” means a limited liability company that is not a manager-managed limited liability company.</p>
+                <p>(r) “Membership interest” means a member’s rights in the limited liability company, including the member’s transferable interest, any right to vote or participate in management, and any right to information concerning the business and affairs of the limited liability company
+						provided by this title.</p>
+                <p>(s) “Operating agreement” means the agreement, whether or not referred to as an operating agreement and whether oral, in a record, implied, or in any combination thereof, of all the members of a limited liability company, including a sole member, concerning the matters described in subdivision (a) of Section 17701.10. The term “operating agreement” may include, without more, an agreement of all members to organize a limited liability company pursuant to this title. An operating agreement of a limited liability company having only one member shall not be unenforceable by reason of there being only one person who is a party to the operating agreement. The term includes the agreement as amended or restated.</p>
+                <p>(t) “Organization” means, whether domestic or
+						foreign, a partnership whether general or limited, limited liability company, association, corporation, professional corporation, professional association, nonprofit corporation, business trust, or statutory business trust having a governing statute.</p>
+                <p>(u) “Organizer” means a person that acts under Section 17702.01 to form a limited liability company.</p>
+                <p>(v) “Person” means an individual, partnership, limited partnership, trust, a trustee of a trust, including, but not limited to, a trust described under Division 9 (commencing with Section 15000) of the Probate Code, estate, association, corporation, limited liability company, or other entity, whether domestic or foreign. Nothing in this subdivision shall be construed to confer any rights under the California Constitution or the
+						United States Constitution.</p>
+                <p>(w) “Principal office” means the principal office of a limited liability company or foreign limited liability company, whether or not the office is located in this state.</p>
+                <p>(x) “Record” means information that is inscribed on a tangible medium or that is stored in an electronic or other medium and is retrievable in perceivable form.</p>
+                <p>(y) “State” means a state of the United States, the District of Columbia, Puerto Rico, the United States Virgin Islands, or any territory or insular possession subject to the jurisdiction of the United States.</p>
+                <p>(z) “Transfer” includes an assignment, conveyance, deed, bill of sale, lease, mortgage,
+						security interest, encumbrance, gift, and
+						transfer by operation of law.</p>
+                <p>(aa) “Transferable interest” means the right, as originally associated with a person’s capacity as a member, to receive distributions from a limited liability company in accordance with the operating agreement, whether or not the person remains a member or continues to own any part of the right.</p>
+                <p>(ab) “Transferee” means a person to which all or part of a transferable interest has been transferred, whether or not the transferor is a member.</p>
+                <p>(ac) “Vote” includes authorization by written consent or consent given by electronic transmission to the limited liability company.</p>
+                <p class="history">Amended by Stats. 2022, Ch. 617, Sec. 117. (SB 1202) Effective January 1, 2023.</p>
+              </content>
+            </section>
+            <section eId="corp__sec_17701-10">
+              <num>17701.10.</num>
+              <content>
+                <p>(a) Except as otherwise provided in this section, the operating agreement governs all of the following:</p>
+                <p>(1) Relations among the members as members and between the members and the limited liability company.</p>
+                <p>(2) The rights and duties under this title of a person in the capacity of manager.</p>
+                <p>(3) The activities of the limited liability company and the conduct of those activities.</p>
+                <p>(4) The means and conditions for amending the operating agreement.</p>
+                <p>(b) To the extent the
+				  operating agreement does not otherwise provide for a matter described in subdivision (a), this title governs the matter.</p>
+                <p>(c) In addition to the matters specified in paragraphs (1) to (4), inclusive, of subdivision (d), an operating agreement shall not do any of the following:</p>
+                <p>(1) Vary a limited liability company’s capacity under Section 17701.05 to sue and be sued in its own name.</p>
+                <p>(2) Vary the law applicable under Section 17701.06.</p>
+                <p>(3) Vary the power of the court under Section 17702.04.</p>
+                <p>(4) Subject to paragraphs (14) and (15) of this subdivision and subdivisions (d) to (g), inclusive, eliminate the duty of loyalty, the duty of care, or any other fiduciary duty.</p>
+                <p>(5) Subject to subdivisions (d) to (g), inclusive, eliminate the contractual obligation of good faith and fair dealing under subdivision (d) of Section 17704.09, but the operating agreement may prescribe the standards by which the performance of the obligation is to be measured, if the standards are not manifestly unreasonable as determined at the time the standards are prescribed.</p>
+                <p>(6) Vary the requirements of Section 17701.13 to 17701.16, inclusive, or any provision under Article 8 (commencing with Section 17708.01).</p>
+                <p>(7) Vary the power of a court to decree dissolution in the circumstances specified in subdivision (a) of Section 17707.03 or the provisions for avoidance of dissolution in subdivision (c) of Section 17707.03.</p>
+                <p>(8) Except as provided therein,
+				  vary the requirements of Article 2 (commencing with Section 17702.01) or Article 7 (commencing with Section 17707.01).</p>
+                <p>(9) Unreasonably restrict the right of a member to maintain an action under Article 9 (commencing with Section 17709.01).</p>
+                <p>(10) Restrict the right of a member that will have personal liability with respect to a surviving or converted organization to approve a merger or conversion under Article 10 (commencing with Section 17710.01).</p>
+                <p>(11) Except as otherwise provided in subdivision (b) of Section 17701.12, restrict the rights under this title of a person other than a member or manager.</p>
+                <p>(12) Except as provided therein, vary any provision under Article 10 (commencing with Section 17710.01).</p>
+                <p>(13) Vary any provision under Article 11 (commencing with Section 17711.01), Article 12 (commencing with Section 17712.01), or Article 13 (commencing with Section 17713.01).</p>
+                <p>(14) Eliminate the duty of loyalty under subdivision (b) of Section 17704.09, but the operating agreement may do any of the following:</p>
+                <p>(A) Identify specific types or categories of activities that do not violate the duty of loyalty, if not manifestly unreasonable.</p>
+                <p>(B) Specify the number or percentage of members that may authorize or ratify, after full disclosure to all members of all material facts, a specific act or transaction that otherwise would violate the duty of loyalty.</p>
+                <p>(15) Unreasonably reduce the duty of care under
+				  subdivision (c) of Section 17704.09.</p>
+                <p>(d) Except as provided in subdivision (c) and subdivisions (e) to (g), inclusive, the effects of the provisions of this title may be varied as among the members or as between the members and the limited liability company by the operating agreement; provided, however, that the provisions of Sections 17701.13, 17703.01, and 17704.08 and subdivisions (f) to (r), inclusive, and (u) to (w), inclusive, of Section 17704.07 shall only be varied by a written operating agreement. Notwithstanding the first sentence of this subdivision and in addition to the matters specified in subdivision (c), the operating agreement shall not do any of the following:</p>
+                <p>(1) Vary the definitions of Section 17701.02, except as specifically provided therein.</p>
+                <p>(2) Vary a member’s rights under Section 17704.10.</p>
+                <p>(3) Vary any of the provisions of this section or Section 17701.12, except as provided therein.</p>
+                <p>(4) Vary any of the provisions of subdivisions (s) and (t) of Section 17704.07.</p>
+                <p>(e) The fiduciary duties of a manager to a manager-managed limited liability company and to the members of the limited liability company and of a member to a member-managed limited liability company and to the members of such limited liability company shall only be modified in a written operating agreement with the informed consent of the members. Assenting to the operating agreement pursuant to subdivision (b) of Section 17701.11 shall not constitute informed consent.</p>
+                <p>(f) To the extent the operating agreement of a member-managed limited liability company expressly relieves a member
+				  of a responsibility that the member would otherwise have under this title and imposes the responsibility on one or more other members, the operating agreement may, to the benefit of the member that the operating agreement relieves of the responsibility, also eliminate or limit any fiduciary duty that would have pertained to the responsibility.</p>
+                <p>(g) The operating agreement may alter or eliminate the indemnification for a member or manager provided by subdivision (a) of Section 17704.08 and may eliminate or limit a member or manager’s liability to the limited liability company and members for money damages, except for the following:</p>
+                <p>(1) Breach of the duty of loyalty.</p>
+                <p>(2) A financial benefit received by the member or manager to which the member or manager is not entitled.</p>
+                <p>(3) A member’s liability for excess distributions under Section 17704.06.</p>
+                <p>(4) Intentional infliction of harm on the limited liability company or a member.</p>
+                <p>(5) An intentional violation of criminal law.</p>
+                <p class="history">Amended by Stats. 2015, Ch. 775, Sec. 2. (AB 506) Effective January 1, 2016.</p>
+              </content>
+            </section>
+          </body>
+        </act>
+      </component>
       <component eId="cmp_edc">
         <act name="code">
           <meta>
@@ -601,11 +855,626 @@
                 <p class="history">Amended by Stats. 2016, Ch. 114, Sec. 2. (SB 1255) Effective January 1, 2017.</p>
               </content>
             </section>
+            <section eId="fam__sec_1612">
+              <num>1612.</num>
+              <content>
+                <p>(a) Parties to a premarital agreement may contract with respect to all of the following:</p>
+                <p>(1) The rights and obligations of each of the parties in any of the property of either or both of them whenever and wherever acquired or located.</p>
+                <p>(2) The right to buy, sell, use, transfer, exchange, abandon, lease, consume, expend, assign, create a security interest in, mortgage, encumber, dispose of, or otherwise manage and control property.</p>
+                <p>(3) The disposition of property upon separation, marital dissolution, death, or the occurrence or nonoccurrence of any other event.</p>
+                <p>(4) The making of a will, trust, or other arrangement to carry out the provisions of the agreement.</p>
+                <p>(5) The ownership rights in and disposition of the death benefit from a life insurance policy.</p>
+                <p>(6) The choice of law governing the
+						construction of the agreement.</p>
+                <p>(7) Any other matter, including their personal rights and obligations, not in violation of public policy or a statute imposing a criminal penalty.</p>
+                <p>(b) The right of a child to support may not be adversely affected by a premarital agreement.</p>
+                <p>(c) Any provision in a premarital agreement regarding spousal support, including, but not limited to, a waiver of it, is not enforceable if the party against whom enforcement of the spousal support provision is sought was not represented by independent counsel at the time the agreement containing the provision was signed, or if the provision regarding spousal support is unconscionable at the time of enforcement. An otherwise unenforceable provision in a premarital agreement regarding spousal support may not become enforceable solely because the party against whom enforcement is sought was represented by independent counsel.</p>
+                <p class="history">Amended by Stats. 2001, Ch. 286, Sec. 1. Effective January 1, 2002.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_3003">
+              <num>3003.</num>
+              <content>
+                <p>“Joint legal custody” means that both parents shall share the right and the responsibility to make the decisions relating to the health, education, and welfare of a child.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_3006">
+              <num>3006.</num>
+              <content>
+                <p>“Sole legal custody” means that one parent shall have the right and the responsibility to make the decisions relating to the health, education, and welfare of a child.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_3011">
+              <num>3011.</num>
+              <content>
+                <p>(a) In making a determination of the best interests of the child in a proceeding described in Section 3021, the court shall, among any other factors it finds relevant and consistent with Section 3020, consider all of the following:</p>
+                <p>(1) The health, safety, and welfare of the child.</p>
+                <p>(2) (A) A history of abuse by one parent or another person seeking custody against any of the following:</p>
+                <p>(i) A child to whom the parent or person seeking custody is related by blood or affinity or with whom the parent or person seeking custody has had a caretaking relationship,
+						no matter how temporary.</p>
+                <p>(ii) The other parent, including abuse that resulted in conception of the child.</p>
+                <p>(iii) A parent, current spouse, or cohabitant of the parent or person seeking custody, or a person with whom the parent or person seeking custody has a dating or engagement relationship.</p>
+                <p>(B) (i) As a prerequisite to considering an allegation
+						of abuse, the court may require independent corroboration, including, but not limited to, written reports by law enforcement agencies, child protective services or other social welfare agencies, courts, medical facilities, or other public agencies or private nonprofit organizations providing services to victims of sexual assault or domestic violence.</p>
+                <p>(ii) As used in this paragraph, the following definitions shall apply:</p>
+                <p>(I) “Abuse against a
+						child” means “child abuse or neglect” as defined in Section 11165.6 of the Penal Code.</p>
+                <p>(II) “Abuse against any other person”
+						described in clause (ii) or (iii) of subparagraph (A) means “abuse” as defined in Section 6203.</p>
+                <p>(3) The nature and amount of contact with both parents, including as provided in Sections 3046 and 3100.</p>
+                <p>(4) (A) The habitual or continual illegal use of controlled substances, the habitual or continual abuse of alcohol, or the habitual or continual abuse of prescribed controlled substances by either parent. Before considering these allegations, the court may first require independent corroboration, including, but not limited to, written reports from law enforcement agencies, courts, probation departments, social welfare agencies, medical facilities,
+						rehabilitation facilities, or other public agencies or nonprofit organizations providing drug and alcohol abuse services.</p>
+                <p>(B) As used in this paragraph, “controlled substances” has the same meaning as defined in the California Uniform Controlled Substances Act (Division 10 (commencing with Section 11000) of the Health and Safety Code).</p>
+                <p>(5) (A) If an allegation about a parent pursuant to paragraph (2) or (4) has been brought to the attention of the court in the current proceeding and the court makes an order for sole or joint custody or unsupervised visitation to that parent, the court shall state its reasons in writing or on the record that the order is in the best
+						interests of the child and protects the safety of the parties and the child. In these circumstances, the court shall ensure that an order regarding custody or visitation is specific as to time, day, place, and manner of transfer of the child as set forth in subdivision (c) of Section 6323.</p>
+                <p>(B) This paragraph does not eliminate the requirement that the contents of the stipulation be in the best interests of the child and be specific as to time, day, place, and manner of transfer of the child if the parties stipulate in writing or on the record
+						regarding custody or visitation.</p>
+                <p>(b) Notwithstanding subdivision (a), the court shall not consider the sex, gender identity, gender expression, or sexual orientation of a parent, legal guardian, or relative in determining the best interests of the child.</p>
+                <p class="history">Amended by Stats. 2026, Ch. 848, Sec. 1. (SB 1364) Effective January 1, 2027.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_3585">
+              <num>3585.</num>
+              <content>
+                <p>The provisions of an agreement between the parents for child support shall be deemed to be separate and severable from all other provisions of the agreement relating to property and support of either spouse. An order for child support based on the agreement shall be imposed by law and shall be made under the power of the court to order child support.</p>
+                <p class="history">Amended by Stats. 2014, Ch. 82, Sec. 34. (SB 1306) Effective January 1, 2015.</p>
+              </content>
+            </section>
             <section eId="fam__sec_3900">
               <num>3900.</num>
               <content>
                 <p>Subject to this division, the father and mother of a minor child have an equal responsibility to support their child in the manner suitable to the child’s circumstances.</p>
                 <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_3901">
+              <num>3901.</num>
+              <content>
+                <p>(a) (1) The duty of support imposed by Section 3900 continues as to an unmarried child who has attained 18 years of age, is a full-time high school student, unless excused pursuant to paragraph (2), and who is not self-supporting, until the time the child completes the 12th grade or attains 19 years of age, whichever occurs first.</p>
+                <p>(2) A child is excused from the requirement to be a full-time high school student for purposes of paragraph (1) if the child has a medical condition documented by a physician that prevents full-time school attendance.</p>
+                <p>(b) This section does not limit a parent’s ability to agree to provide additional support or the
+				  court’s power to inquire whether an agreement to provide additional support has been made.</p>
+                <p class="history">Amended by Stats. 2018, Ch. 504, Sec. 2. (AB 3248) Effective January 1, 2019.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_3902">
+              <num>3902.</num>
+              <content>
+                <p>The court may direct that an allowance be made to the parent of a child for whom support may be ordered out of the child’s property for the child’s past or future support, on conditions that are proper, if the direction is for the child’s benefit.</p>
+                <p class="history">Amended by Stats. 1993, Ch. 219, Sec. 131. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4050">
+              <num>4050.</num>
+              <content>
+                <p>In adopting the statewide uniform guideline provided in this article, it is the intention of the Legislature to ensure that this state remains in compliance with federal regulations for child support guidelines.</p>
+                <p class="history">Repealed and added by Stats. 1993, Ch. 219, Sec. 138. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4052">
+              <num>4052.</num>
+              <content>
+                <p>The court shall adhere to the statewide uniform guideline and may depart from the guideline only in the special circumstances set forth in this article.</p>
+                <p class="history">Repealed and added by Stats. 1993, Ch. 219, Sec. 138. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4052-5">
+              <num>4052.5.</num>
+              <content>
+                <p>(a) The statewide uniform guideline, as required by federal regulations, shall apply in any case in which a child has more than two parents. The court shall apply the guideline by dividing child support obligations among the parents based on income and amount of time spent with the child by each parent, pursuant to Section 4053.</p>
+                <p>(b) Consistent with federal regulations, after calculating the amount of support owed by each parent under the guideline, the presumption that the guideline amount of support is correct may be rebutted if the court finds that the application of the guideline in that case would be unjust or inappropriate due to special circumstances, pursuant to Section 4057. If the court makes that finding, the
+				  court shall divide child support obligations among the parents in a manner that is just and appropriate based on income and amount of time spent with the child by each parent, applying the principles set forth in Section 4053 and this article.</p>
+                <p>(c) Nothing in this section shall be construed to require reprogramming of the California Child Support Enforcement System, a change to the statewide uniform guideline for determining child support set forth in Section 4055, or a revision by the Department of Child Support Services of its regulations, policies, procedures, forms, or training materials.</p>
+                <p class="history">Amended by Stats. 2016, Ch. 474, Sec. 9. (AB 2882) Effective January 1, 2017.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4053">
+              <num>4053.</num>
+              <content>
+                <p>In implementing the statewide uniform guideline, the courts shall adhere to the following principles:</p>
+                <p>(a) A parent’s first and principal obligation is to support the parent’s minor children according to the parent’s circumstances and station in life.</p>
+                <p>(b) Both parents are mutually responsible for the support of their children.</p>
+                <p>(c) The guideline takes into account each parent’s actual income and level of responsibility for the children.</p>
+                <p>(d) Each parent should pay for the support of the children according
+						to the parent’s ability.</p>
+                <p>(e) The guideline seeks to place the interests of children as the state’s top priority.</p>
+                <p>(f) Children should share in the standard of living of both parents. Child support may therefore appropriately improve the standard of living of the custodial household to improve the lives of the children.</p>
+                <p>(g) Child support orders in cases in which both parents have high levels of responsibility for the children should reflect the increased costs of raising the children in two homes and should minimize significant disparities in the children’s living standards in the two homes.</p>
+                <p>(h) The financial needs of the children should be met through private
+						financial resources as much as possible.</p>
+                <p>(i) It is presumed that a parent having primary physical responsibility for the children contributes a significant portion of available resources for the support of the children.</p>
+                <p>(j) The guideline seeks to encourage fair and efficient settlements of conflicts between parents and seeks to minimize the need for litigation.</p>
+                <p>(k) The guideline is intended to be presumptively correct in all cases, and only under special circumstances should child support orders fall below the child support mandated by the guideline formula.</p>
+                <p>(l) Child support orders shall ensure that children actually receive fair, timely, and sufficient
+						support reflecting the state’s high standard of living and high costs of raising children compared to other states.</p>
+                <p class="history">Amended by Stats. 2019, Ch. 115, Sec. 44. (AB 1817) Effective January 1, 2020.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4054">
+              <num>4054.</num>
+              <content>
+                <p>(a) The Judicial Council shall periodically review the statewide uniform guideline to recommend to the Legislature appropriate revisions.</p>
+                <p>(b) The review shall include all of the following:</p>
+                <p>(1) Economic data on the cost of raising children.</p>
+                <p>(2) Labor market data, such as unemployment rates, employment rates, hours worked, and earnings, by occupation and skill level for the state and local job markets.</p>
+                <p>(3) The impact of guideline policies and amounts on custodial and noncustodial parents who have family incomes below 200 percent of the federal poverty level.</p>
+                <p>(4) Factors that influence employment rates among custodial and noncustodial parents and compliance with child support orders.</p>
+                <p> (5) An analysis of case data, gathered through sampling or other methods, on the actual application
+						of, and deviations from, the guideline after the guideline’s operative date, as well as the rates of orders entered by default, orders entered based on presumed income and earning capacity, and orders determined using the low-income adjustment.</p>
+                <p>(6) An
+						analysis of guidelines and studies from other states, and other research and studies available to or undertaken by the Judicial Council.</p>
+                <p>(7) A comparison of payments on child support orders by case characteristics, including whether the order was entered by default, based on earning capacity or presumed income, or determined using the low-income adjustment.</p>
+                <p>(8) Any additional factors required by federal regulations.</p>
+                <p>(c) Any recommendations for revisions to the guideline shall be made to ensure that the guideline results in appropriate child support orders, to limit deviations from the
+						guideline, or otherwise to help ensure that the guideline is in compliance with federal law.</p>
+                <p>(d) The Judicial Council may also review and report on other matters, including, but not limited to, the following:</p>
+                <p>(1) The treatment of the income of a subsequent spouse or nonmarital partner.</p>
+                <p>(2) The treatment of children from prior or subsequent relationships.</p>
+                <p>(3) The application of the guideline in a case where a payer parent has extraordinarily low or extraordinarily high income, or where each parent has primary physical custody of one or more of the children of the marriage.</p>
+                <p>(4) The benefits and limitations of a uniform statewide spousal support guideline and the interrelationship of that
+						guideline with the state child support guideline.</p>
+                <p>(5) Whether the use of gross or net income in the guideline is preferable.</p>
+                <p>(6) Whether the guideline affects child custody litigation or the efficiency of the judicial process.</p>
+                <p>(7) Whether the various assumptions used in computer software used by some courts to calculate child support comport with state law and should be made available to parties and counsel.</p>
+                <p>(e) The initial review by the Judicial Council shall be submitted to the Legislature and to the Department of Child Support Services on or before December 31, 1993, and subsequent reviews shall occur at least every four years thereafter unless federal law requires a different interval.</p>
+                <p>(f) In developing its recommendations, the Judicial Council shall consult with a broad cross-section of groups involved in child support issues, including, but not limited to, the following:</p>
+                <p>(1) Custodial and noncustodial parents.</p>
+                <p>(2) Representatives of established women’s rights and fathers’ rights groups.</p>
+                <p>(3) Representatives of established organizations that advocate for the economic well-being of children.</p>
+                <p>(4) Members of the judiciary, district attorney’s offices, the Attorney General’s office, and the Department of Child Support Services.</p>
+                <p>(5) Certified family law specialists.</p>
+                <p>(6) Academicians specializing in
+						family law.</p>
+                <p>(7) Persons representing low-income parents.</p>
+                <p>(8) Persons representing recipients of assistance under the CalWORKs program seeking child support services.</p>
+                <p>(9) Persons representing currently or formerly incarcerated parents.</p>
+                <p>(g) In developing its recommendations, the Judicial Council shall seek public comment and shall be guided by the legislative intent that children share in the standard of living of both of their parents.</p>
+                <p class="history">Amended by Stats. 2022, Ch. 573, Sec. 3. (AB 207) Effective September 27, 2022.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4055">
+              <num>4055.</num>
+              <content>
+                <p>(a) The statewide uniform guideline for determining child support orders is as follows: CS = K[HN - (H%)(TN)].</p>
+                <p>(b) (1) The components of the formula are as follows:</p>
+                <p>(A) CS = child support amount.</p>
+                <p>(B) K = amount of both parents’ income to be allocated for
+						child support as set forth in paragraph (3).</p>
+                <p>(C) HN = high earner’s net monthly disposable income.</p>
+                <p>(D) H% = approximate percentage of time that the high earner has or will have primary physical responsibility for the children compared to the other parent. In cases in which parents have different time-sharing arrangements for different children, H% equals the average of the approximate percentages of time the high earner parent spends with each child.</p>
+                <p>(E) TN = total net monthly disposable income of both parties.</p>
+                <p>(2) To compute net disposable income, see Section 4059.</p>
+                <p>(3) K (amount of both parents’ income allocated for child support) equals one plus H% (if H% is less than or equal to 50 percent) or two minus H% (if H% is greater than 50 percent) times the following fraction:</p>
+                <table class="convertedTable">
+                  <tr>
+                    <td>
+                      <p class="HeaderLeft">Total Net Disposable<eol/> Income Per Month</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">    K</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point">$0–2,900</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">0.165 + TN/82,857</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point">$2,901–5,000</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">0.131 + TN/42,149</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point">$5,001–10,000</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">0.250</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point"> $10,001–15,000</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">0.10 + 1,499/TN</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point">Over $15,000</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">0.12 + 1,200/TN</p>
+                    </td>
+                  </tr>
+                </table>
+                <p>For example, if H% equals 20 percent and the total monthly net disposable income of the
+						parents is $1,000, K = (1 + 0.20) × (0.165 + 1,000/82,857), or 0.21. If H% equals 80 percent and the total monthly net disposable income of the parents is $1,000, K = (2 - 0.80) × (0.165 + 1,000/82,857), or 0.21.</p>
+                <p>(4) For more than one child, multiply CS by:</p>
+                <table class="convertedTable">
+                  <tr>
+                    <td>
+                      <p class="Left10Point"> 2 children</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">1.6</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point"> 3 children</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">2</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point"> 4 children</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">2.3</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point"> 5 children</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">2.5</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point"> 6 children</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">2.625</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point"> 7 children</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">2.75</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point"> 8 children</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">2.813</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point"> 9 children</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">2.844</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p class="Left10Point">10 children</p>
+                    </td>
+                    <td>
+                      <p class="Left10Point">2.86</p>
+                    </td>
+                  </tr>
+                </table>
+                <p>(5) If the amount calculated under the formula results in a positive number, the higher earner shall pay that amount to the lower earner. If the amount calculated under the formula results in a negative number, the lower earner shall pay the absolute value of that amount to the higher earner.</p>
+                <p>(6) In any default proceeding where proof is by affidavit pursuant to Section 2336, or in any proceeding
+						for child support in which a party fails to appear after being duly noticed, H% shall be set at zero in the formula if the noncustodial parent is the higher earner or at 100 if the custodial parent is the higher earner, where there is no evidence presented demonstrating the percentage of time that the noncustodial parent has primary physical responsibility for the children. H% shall not be set as described in paragraph (3) if the moving party in a default proceeding is the noncustodial parent or if the party who fails to appear after being duly noticed is the custodial parent. A statement by the party who is not in default as to the percentage of time that the noncustodial parent has primary physical responsibility for the children shall be deemed sufficient evidence.</p>
+                <p>(7) In all cases in which the net disposable income per month of the obligor is less than the amount of monthly gross income earned from full-time minimum wage, established by Section 1182.12 of the Labor Code, at 40 hours per week, 52 weeks per year, there is a rebuttable presumption that the obligor is entitled to a low-income adjustment. The presumption may be rebutted by evidence showing that the application of the lowest amount of child support permitted pursuant to this paragraph would be unjust and inappropriate in the particular case. In determining whether the presumption is rebutted, the court shall consider the principles provided in Section 4053, and the impact of the contemplated adjustment on the respective net incomes of the obligor and the obligee. The low-income adjustment shall reduce the child support amount
+						otherwise determined under this section by an amount that is no greater than the amount calculated by multiplying the child support amount otherwise determined under this section by a fraction, the numerator of which is the amount of monthly gross income earned from full-time minimum wage, established by Section 1182.12 of the Labor Code, at 40 hours per week, 52 weeks per year, minus the obligor’s net disposable income per month, and the denominator of which is the amount of monthly gross income earned from full-time minimum wage, established by Section 1182.12 of the Labor Code, at 40 hours per week, 52 weeks per year.</p>
+                <p>(8) Unless the court orders otherwise, the order for child support shall allocate the support amount so that the amount of support for the youngest child is the amount of support for one child, and the amount for the next
+						youngest child is the difference between that amount and the amount for two children, with similar allocations for additional children. However, this paragraph does not apply to cases in which there are different time-sharing arrangements for different children or where the court determines that the allocation would be inappropriate in the particular case.</p>
+                <p>(c) If a court uses a computer to calculate the child support order and the obligor’s income qualifies for a low-income adjustment, the computer program shall provide the range of the adjustment permitted by paragraph (7) of subdivision (b).</p>
+                <p>(d) This section shall be operative September 1, 2024.</p>
+                <p class="history">Repealed (in Sec. 2) and added by Stats. 2023, Ch. 213, Sec. 3. (SB 343) Effective January 1, 2024. Operative September 1, 2024, by its own provisions.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4056">
+              <num>4056.</num>
+              <content>
+                <p>(a) To comply with federal law, the court shall state, in writing or on the record, the following information whenever the court is ordering an amount for support that differs from the statewide uniform guideline formula amount under this article:</p>
+                <p>(1) The amount of support that would have been ordered under the guideline formula.</p>
+                <p>(2) The reasons the amount of support ordered differs from the guideline formula
+				amount.</p>
+                <p>(3) The reasons the amount of support ordered is consistent with the best interests of the children.</p>
+                <p>(b) At the request of any party, the court shall state in writing or on the record the following information used in determining the guideline amount under this article:</p>
+                <p>(1) The net monthly disposable income of each parent.</p>
+                <p>(2) The actual federal income tax filing status of each parent (for example, single, married, married filing separately, or head of household and number of exemptions).</p>
+                <p>(3) Deductions from gross income for each parent.</p>
+                <p>(4) The approximate percentage of time pursuant to paragraph (1) of subdivision
+				(b) of Section 4055 that each parent has primary physical responsibility for the children compared to the other parent.</p>
+                <p class="history">Amended (as added by Stats. 1993, Ch. 219, Sec. 138) by Stats. 1993, Ch. 1156, Sec. 2. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4057">
+              <num>4057.</num>
+              <content>
+                <p>(a) The amount of child support established by the formula provided in subdivision (a) of Section 4055 is presumed to be the correct amount of child support to be ordered.</p>
+                <p>(b) The presumption of subdivision (a) is a rebuttable presumption affecting the burden of proof and may be rebutted by admissible evidence showing that application of the formula would be unjust or inappropriate in the particular case, consistent with the principles set forth in Section 4053, because one or more of the following factors is found to be applicable by a preponderance of the evidence, and the court states in writing or on the record
+						the information required in subdivision (a) of Section 4056:</p>
+                <p>(1) The parties have stipulated to a different amount of child support under subdivision (a) of Section 4065.</p>
+                <p>(2) The sale of the family residence is deferred pursuant to Chapter 8 (commencing with Section 3800) of Part 1 and the rental value of the family residence where the children reside exceeds the mortgage payments, homeowner’s insurance, and property taxes. The amount of any adjustment pursuant to this paragraph shall not be greater than the excess amount.</p>
+                <p>(3) The parent being ordered to
+						pay child support has an extraordinarily high income and the amount determined under the formula would exceed the needs of the children.</p>
+                <p>(4) A party is not contributing to the needs of the children at a level commensurate with that party’s custodial time.</p>
+                <p>(5) A support obligor qualifies for the low-income adjustment pursuant to paragraph (7) of subdivision (b) of Section 4055 and the amount of child support established by the formula exceeds 50 percent of the support obligor’s net disposable income as defined in Section 4059 after application of the low-income adjustment. The amount of any adjustment pursuant to this paragraph shall not be greater than the amount
+						exceeding 50 percent of the support obligor’s net disposable income.</p>
+                <p>(6) Application of the formula would be unjust or inappropriate due to special circumstances in the particular case. These special circumstances include, but are not limited to, the following:</p>
+                <p>(A) Cases in which the parents have different time-sharing arrangements for different children.</p>
+                <p>(B) Cases in which both parents have substantially equal time-sharing of the children and one parent has a much lower or higher percentage of income used for housing than the other parent.</p>
+                <p>(C) Cases in which the children have special medical or other needs that could require child support that would be greater than the formula amount.</p>
+                <p>(D) Cases in which a child is found to have more than two parents. </p>
+                <p>(c) If the court is made aware that a parent is subject to multiple court orders to pay child support arising from a different case or cases, the court may take steps to determine how
+						to allocate the parent’s income and support obligation appropriately across the cases. A court that continues a hearing based on a party’s representation that it will file an appropriate request to modify support in a related case may issue a temporary support order. </p>
+                <p>(d) This section shall be operative September 1, 2024.</p>
+                <p class="history">Repealed (in Sec. 4) and added by Stats. 2023, Ch. 213, Sec. 3. (SB 343) Effective January 1, 2024. Operative September 1, 2024, by its own provisions.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4057-5">
+              <num>4057.5.</num>
+              <content>
+                <p>(a) (1) The income of the obligor parent’s subsequent spouse or nonmarital partner shall not be considered when determining or modifying child support, except in an extraordinary case where excluding that income would lead to extreme and severe hardship to any child subject to the child support award, in which case the court shall also consider whether including that income would lead to extreme and severe hardship to any child supported by the obligor or by the obligor’s subsequent spouse or nonmarital partner.</p>
+                <p>(2) The income of the obligee parent’s subsequent spouse or nonmarital partner shall not be considered when determining or modifying child support, except in an extraordinary case where excluding that income would lead to extreme and severe hardship to any child subject to the child support award, in which case the court shall also consider whether including that income would lead to extreme and severe hardship to any child supported by the obligee or by the obligee’s subsequent spouse or nonmarital partner.</p>
+                <p>(b) For purposes of this section, an extraordinary case may include a parent who voluntarily or intentionally quits work or reduces income, or who intentionally remains unemployed or underemployed and relies on a subsequent spouse’s income.</p>
+                <p>(c) If any portion of the income of either parent’s subsequent spouse or
+				nonmarital partner is allowed to be considered pursuant to this section, discovery for the purposes of determining income shall be based on W2 and 1099 income tax forms, except where the court determines that application would be unjust or inappropriate.</p>
+                <p>(d) If any portion of the income of either parent’s subsequent spouse or nonmarital partner is allowed to be considered pursuant to this section, the court shall allow a hardship deduction based on the minimum living expenses for one or more stepchildren of the party subject to the order.</p>
+                <p>(e) The enactment of this section constitutes cause to bring an action for modification of a child support order entered prior to the operative date of this section.</p>
+                <p class="history">Amended by Stats. 1994, Ch. 1269, Sec. 47.5. Effective January 1, 1995.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4058">
+              <num>4058.</num>
+              <content>
+                <p>(a) The annual gross income of each parent means income from whatever source derived, except as specified in subdivision (c) and includes, but is not limited to, the following:</p>
+                <p>(1) Income such as commissions, salaries, royalties, wages, bonuses, rents, dividends, pensions, interest, trust income, annuities, workers’ compensation benefits, unemployment insurance benefits, disability insurance benefits, social security benefits, severance pay, veterans benefits that are not based on need, military allowances for housing and food, and spousal support actually received from a person not a party to the proceeding
+						to establish a child support order pursuant to this article.</p>
+                <p>(2) Income from the proprietorship of a business, such as gross receipts from the business reduced by expenditures required for the operation of the business.</p>
+                <p>(3) In the discretion of the court, employee benefits or self-employment benefits, taking into consideration the benefit to the employee, any corresponding reduction in living expenses, and other relevant facts.</p>
+                <p>(b) (1) (A) In a case when a parent’s annual gross income is unknown, the court shall consider the earning capacity of the parent.</p>
+                <p>(B) In a case when a parent’s annual gross income is known, the court may, in its discretion, consider the earning capacity of a parent in lieu of the parent’s income, consistent with the best interests of the children, taking into consideration the overall welfare and developmental needs of the children, and the time that parent spends with the children.</p>
+                <p>(2) When determining the earning capacity of the parent pursuant to this subdivision, the court shall consider the specific circumstances of the parent, to the extent known. Those circumstances include, but are not limited to, evidence of the parent’s assets, residence, employment and earnings history, job skills, educational attainment, literacy, age, health, criminal record and other employment barriers, and record of seeking
+						work, as well as the local job market, the availability of employers willing to hire the parent, prevailing earnings levels in the local community, and other relevant background factors affecting the parent’s ability to earn.</p>
+                <p>(3) Notwithstanding any other law, the incarceration or involuntary institutionalization of a parent shall not be treated as voluntary unemployment in establishing or modifying support orders regardless of the nature of the offense. “Incarcerated or involuntarily institutionalized” has the same meaning as subdivision (e) of Section 4007.5.</p>
+                <p>(c) Annual gross income does not include any income derived from child support payments actually received,
+						and income derived from any public assistance program, eligibility for which is based on a determination of need. Child support received by a party for children from another relationship shall not be included as part of that party’s gross or net income. </p>
+                <p>(d) This section shall be operative September 1, 2024.</p>
+                <p class="history">Repealed (in Sec. 6) and added by Stats. 2023, Ch. 213, Sec. 3. (SB 343) Effective January 1, 2024. Operative September 1, 2024, by its own provisions.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4059">
+              <num>4059.</num>
+              <content>
+                <p>The annual net disposable income of each parent shall be computed by deducting from the parent’s annual gross income the actual amounts attributable to the following items or other items permitted under this article:</p>
+                <p>(a) The state and federal income tax liability resulting from the parties’ taxable income. Federal and state income tax deductions shall bear an accurate relationship to the tax status of the parties (that is, single, married, married filing separately, or head of household) and number of dependents. State and federal income taxes shall be those actually payable (not necessarily current withholding) after considering appropriate filing status, all available exclusions,
+						deductions, and credits. Unless the parties stipulate otherwise, the tax effects of spousal support shall not be considered in determining the net disposable income of the parties for determining child support, but shall be considered in determining spousal support consistent with Chapter 3 (commencing with Section 4330) of Part 3.</p>
+                <p>(b) Deductions attributed to the employee’s contribution or the self-employed worker’s contribution pursuant to the Federal Insurance Contributions Act (FICA), or an amount not to exceed that allowed under FICA for persons not subject to FICA, provided that the deducted amount is used to secure retirement or disability benefits for the parent.</p>
+                <p>(c) Deductions for mandatory union dues and retirement benefits, provided that they are required as a
+						condition of employment.</p>
+                <p>(d) Deductions for health insurance or health plan premiums for the parent and for any children the parent has an obligation to support and deductions for state disability insurance premiums.</p>
+                <p>(e) Any child or spousal support actually being paid by the parent pursuant to a court order, to or for the benefit of a person who is not a subject of the order to be established by the court. In the absence of a court order, child support actually being paid, not to exceed the amount established by the guideline, for natural or adopted children of the parent not residing in that parent’s home, who are not the subject of the order to be established by the court, and of whom the parent has a duty of support. Unless the parent proves payment of the support, a
+						deduction shall not be allowed under this subdivision.</p>
+                <p>(f) Job-related expenses, if allowed by the court after consideration of whether the expenses are necessary, the benefit to the employee, and any other relevant facts.</p>
+                <p>(g) A deduction for hardship, as defined by Sections 4070 to 4073, inclusive, and applicable published appellate court decisions. The amount of the hardship shall not be deducted from the amount of child support, but shall be deducted from the income of the party to whom it applies. In applying any hardship under paragraph (2) of subdivision (a) of Section 4071, the court shall seek to provide equity between competing child support orders. The Judicial Council shall develop a formula for calculating the maximum hardship deduction and shall submit it to the Legislature
+						for its consideration on or before July 1, 1995.</p>
+                <p class="history">Amended by Stats. 2019, Ch. 115, Sec. 45. (AB 1817) Effective January 1, 2020.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4060">
+              <num>4060.</num>
+              <content>
+                <p>The monthly net disposable income shall be computed by dividing the annual net disposable income by 12. If the monthly net disposable income figure does not accurately reflect the actual or prospective earnings of the parties at the time the determination of support is made, the court may adjust the amount appropriately.</p>
+                <p class="history">Repealed and added by Stats. 1993, Ch. 219, Sec. 138. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4061">
+              <num>4061.</num>
+              <content>
+                <p>The amounts in Section 4062 shall be considered additional support for the children and shall be computed in accordance with the following:</p>
+                <p>(a) If there needs to be an apportionment of expenses pursuant to Section 4062, the expenses shall be divided in proportion to the parents’ net incomes as adjusted pursuant to subdivisions (c) and (d), unless a party requests or the court finds on its own motion that expenses should be divided in a different manner.</p>
+                <p>(b) (1) The basic child support obligation shall first be computed using the formula set forth in
+						subdivision (a) of Section 4055, as adjusted for any appropriate rebuttal factors in subdivision (b) of Section 4057.</p>
+                <p>(2) Any additional child support required for expenses pursuant to Section 4062 shall thereafter be ordered to be paid by the parents in proportion to their net disposable incomes as adjusted pursuant to subdivisions (c) and (d).</p>
+                <p>(c) In cases when spousal support is or has been ordered to be paid by one parent to the other, for purposes of allocating additional expenses pursuant to Section 4062, the gross income of the parent paying spousal support shall be decreased by the amount of the spousal support paid and the gross income of the parent receiving the spousal support shall be increased by the amount of the spousal support received for as long as the spousal
+						support order is in effect and is paid.</p>
+                <p>(d) For purposes of computing the adjusted net disposable income of the parent paying child support for allocating any additional expenses pursuant to Section 4062, the net disposable income of the parent paying child support shall be reduced by the amount of any basic child support ordered to be paid under subdivision (a) of Section 4055. However, the net disposable income of the parent receiving child support shall not be increased by any amount of child support received. </p>
+                <p>(e) This section shall be operative September 1, 2024.</p>
+                <p class="history">Repealed (in Sec. 8) and added by Stats. 2023, Ch. 213, Sec. 3. (SB 343) Effective January 1, 2024. Operative September 1, 2024, by its own provisions.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4062">
+              <num>4062.</num>
+              <content>
+                <p>(a) The court shall order the following as additional child support:</p>
+                <p>(1) Childcare costs, if those expenses are actually incurred, related to employment or to reasonably necessary education or training for employment skills, as described in Section 4063, unless those costs are specifically included in the guideline calculation itself.</p>
+                <p>(2) The reasonable uninsured health care costs for the children as provided in Section 4063.</p>
+                <p>(b) The court may order the following as additional child support:</p>
+                <p>(1) Costs related to the educational or other special needs of the children.</p>
+                <p>(2) Travel expenses for visitation. </p>
+                <p>(c) This section shall be operative September 1, 2024.</p>
+                <p class="history">Repealed (in Sec. 10) and added by Stats. 2023, Ch. 213, Sec. 3. (SB 343) Effective January 1, 2024. Operative September 1, 2024, by its own provisions.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4063">
+              <num>4063.</num>
+              <content>
+                <p>(a) When making an order pursuant to subdivision (a) of Section 4062, the court shall:</p>
+                <p>(1) Advise each parent, in writing or on the record, of the parent’s rights and liabilities, including financial responsibilities.</p>
+                <p>(2) Include in its order the time period for a parent to reimburse the other parent for the reimbursing parent’s share of the reasonable additional child support costs subject to the requirements of this section.</p>
+                <p>(b) Unless there has been an assignment of rights pursuant to
+						Section 11477 of the Welfare and Institutions Code, when either parent accrues or pays costs pursuant to an order under this section, that parent shall provide the other parent with an itemized statement of the costs within a reasonable time, but not more than 90 days after accruing the costs. These costs shall then be paid as follows:</p>
+                <p>(1) If a parent has already paid all of these costs, that parent shall provide proof of payment and a request for reimbursement of that parent’s court-ordered share to the other parent.</p>
+                <p>(2) If a parent has paid the parent’s court-ordered share of the costs only, that parent shall provide proof of payment to the other parent, request the other parent to pay the remainder of the costs directly
+						to the provider, and provide the reimbursing parent with any necessary information about how to make the payment to the provider.</p>
+                <p>(3) The other parent shall make the reimbursement or pay the remaining costs within the time period specified by the court, or, if no period is specified, within a reasonable time not to exceed 30 days from notification of the amount due, or according to any payment schedule set by the health care provider for either parent unless the parties agree in writing to another payment schedule or the court finds good cause for setting another payment schedule.</p>
+                <p>(4) If the reimbursing parent disputes a request for payment, that parent shall pay the
+						requested amount and thereafter may seek judicial relief under this section and Section 290. If the reimbursing parent fails to pay the other parent as required by this subdivision, the other parent may seek judicial relief under this section and Section 290.</p>
+                <p>(c) Either parent may file a noticed motion to enforce an order issued pursuant to this section. In addition to the court’s powers under Section 290, the court may award filing costs and reasonable attorney’s fees if it finds that either party acted without reasonable cause regarding the party’s obligations pursuant to this section.</p>
+                <p>(d) There is a rebuttable presumption that the costs actually paid for the
+						uninsured health care needs of the children and for childcare that is for employment or reasonably necessary for education or training for employment skills are reasonable, except as provided in subdivision (e).</p>
+                <p>(e) Except as provided in subdivision (g):</p>
+                <p>(1) The health care insurance coverage, including, but not limited to, coverage for emergency treatment, provided by a parent pursuant to a court order, shall be the coverage to be utilized at all times, consistent with the requirements of that coverage, unless the other parent can show that the health care insurance coverage is inadequate to meet the child’s needs.</p>
+                <p>(2) If either parent obtains health care insurance coverage in addition to that provided pursuant to the court order, that parent shall bear sole financial responsibility for the costs of that additional coverage and the costs of any care or treatment obtained pursuant thereto in excess of the costs that would have been incurred under the health care insurance coverage provided for in the court order.</p>
+                <p>(f) Except as provided in subdivision (g):</p>
+                <p>(1) If the health care insurance coverage provided by a parent pursuant to a court order designates a preferred health care provider, that preferred provider shall be used at all times, consistent with the terms and requirements of that coverage.</p>
+                <p>(2) If either parent uses a health care provider other than the preferred provider inconsistent with the terms and requirements of the court-ordered health care insurance coverage, the parent obtaining that care shall bear the sole responsibility for any nonreimbursable health care costs in excess of the costs that would have been incurred under the court-ordered health care insurance coverage had the preferred provider been used.</p>
+                <p>(g) When ruling on a motion made pursuant to this section, in order to ensure that the health care needs of the child and the need for childcare for employment or reasonably necessary for education or training for employment skills pursuant to this section are met, the court shall consider all
+						relevant facts, on both of the following categories:</p>
+                <p>(1) With regard to health care, the court shall consider all relevant facts, including, but not limited to, the following:</p>
+                <p>(A) The geographic access and reasonable availability of necessary health care for the child that complies with the terms of the health care insurance coverage paid for by either parent pursuant to a court order. Health insurance shall be rebuttably presumed to be accessible if services to be provided are within 50 miles of the residence of the child subject to the support order. If the court determines that health insurance is not accessible, the court shall state the reason on the record.</p>
+                <p>(B) The necessity of emergency medical treatment that may have precluded the use of the health care insurance, or the preferred health care provider required under the insurance, provided by either parent pursuant to a court order.</p>
+                <p>(C) The special medical needs of the child.</p>
+                <p>(D) The reasonable inability of a parent to pay the full amount
+						of reimbursement within a 30-day period and the resulting necessity for a court-ordered payment schedule. </p>
+                <p>(2) With regard to childcare costs for employment or that are reasonably necessary for education or training for employment skills, the court shall consider all relevant facts, including, but not limited to, the following:</p>
+                <p>(A) The nature and extent of job-related childcare needs, including, but not limited to, work schedule needs and the duration of education or training for employment skills.</p>
+                <p>(B) The necessity and reasonableness of the cost under the circumstances of the case.</p>
+                <p>(C) The special needs of the child.</p>
+                <p>(D) The reasonable inability of a parent to pay the full amount of reimbursement within a 30-day period and the resulting necessity for a court-ordered payment schedule. </p>
+                <p>(h) This section shall become operative September 1, 2024.</p>
+                <p class="history">Repealed (in Sec. 12) and added by Stats. 2023, Ch. 213, Sec. 3. (SB 343) Effective January 1, 2024. Operative September 1, 2024, by its own provisions.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4064">
+              <num>4064.</num>
+              <content>
+                <p>The court may adjust the child support order as appropriate to accommodate seasonal or fluctuating income of either parent.</p>
+                <p class="history">Repealed and added by Stats. 1993, Ch. 219, Sec. 138. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4065">
+              <num>4065.</num>
+              <content>
+                <p>(a) Unless prohibited by applicable federal law, the parties may stipulate to a child support amount subject to approval of the court. However, the court shall not approve a stipulated agreement for child support below the guideline formula amount unless the parties declare all of the following:</p>
+                <p>(1) They are fully informed of their rights concerning child support.</p>
+                <p>(2) The order is being agreed to without coercion or
+				duress.</p>
+                <p>(3) The agreement is in the best interests of the children involved.</p>
+                <p>(4) The needs of the children will be adequately met by the stipulated amount.</p>
+                <p>(5) The right to support has not been assigned to the county pursuant to Section 11477 of the Welfare and Institutions Code and no public assistance application is pending.</p>
+                <p>(b) The parties may, by stipulation, require the child support obligor to designate an account for the purpose of paying the child support obligation by electronic funds transfer pursuant to Section 4508.</p>
+                <p>(c) A stipulated agreement of child support is not valid unless the local child support agency has joined in the stipulation by signing it in any case in which the
+				local child support agency is providing services pursuant to Section 17400. The local child support agency shall not stipulate to a child support order below the guideline amount if the children are receiving assistance under the CalWORKs program, if an application for public assistance is pending, or if the parent receiving support has not consented to the order.</p>
+                <p>(d) If the parties to a stipulated agreement stipulate to a child support order below the amount established by the statewide uniform guideline, no change of circumstances need be demonstrated to obtain a modification of the child support order to the applicable guideline level or above.</p>
+                <p class="history">Amended by Stats. 2000, Ch. 808, Sec. 35. Effective September 28, 2000.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4066">
+              <num>4066.</num>
+              <content>
+                <p>Orders and stipulations otherwise in compliance with the statewide uniform guideline may designate as “family support” an unallocated total sum for support of the spouse and any children without specifically labeling all or any portion as “child support” as long as the amount is adjusted to reflect the effect of additional deductibility. The amount of the order shall be adjusted to maximize the tax benefits for both parents.</p>
+                <p class="history">Repealed and added by Stats. 1993, Ch. 219, Sec. 138. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4067">
+              <num>4067.</num>
+              <content>
+                <p>It is the intent of the Legislature that the statewide uniform guideline shall be reviewed by the Legislature at least every four years and shall be revised by the Legislature as appropriate to ensure that its application results in the determination of appropriate child support amounts. The review shall include consideration of changes required by applicable federal laws and regulations or recommended from time to time by the Judicial Council pursuant to Section 4054.</p>
+                <p class="history">Repealed and added by Stats. 1993, Ch. 219, Sec. 138. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4068">
+              <num>4068.</num>
+              <content>
+                <p>(a) The Judicial Council may develop the following:</p>
+                <p>(1) Model worksheets to assist parties in determining the approximate amount of child support due under the formula provided in subdivision (a) of Section 4055 and the approximate percentage of time each parent has primary physical responsibility for the children.</p>
+                <p>(2) A form to assist the courts in making the findings and orders required by this article.</p>
+                <p>(b) The Judicial Council, in consultation with representatives of the State Department of Social Services, the California Family Support Council, the Senate Judiciary Committee, the Assembly Judiciary Committee, the Family Law Section of the State Bar of California, a legal services organization providing representation on child support matters, a custodial parent group, and a noncustodial parent group, shall develop a simplified income and expense form for determining child support under the formula provided in subdivision (a) of Section 4055, by June 1, 1995. The Judicial Council, also in consultation with these groups, shall develop factors to use to determine when the simplified income and expense form may be used and when the standard income and expense form must be used.</p>
+                <p class="history">Amended by Stats. 1994, Ch. 953, Sec. 1. Effective January 1, 1995.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4069">
+              <num>4069.</num>
+              <content>
+                <p>The establishment of the statewide uniform guideline constitutes a change of circumstances.</p>
+                <p class="history">Amended (as added by Stats. 1993, Ch. 219, Sec. 138) by Stats. 1993, Ch. 1156, Sec. 5. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4070">
+              <num>4070.</num>
+              <content>
+                <p>If a parent is experiencing extreme financial hardship due to justifiable expenses resulting from the circumstances enumerated in Section 4071, on the request of a party, the court may allow the income deductions under Section 4059 that may be necessary to accommodate those circumstances.</p>
+                <p class="history">Added by Stats. 1993, Ch. 219, Sec. 138. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4071">
+              <num>4071.</num>
+              <content>
+                <p>(a) Circumstances evidencing hardship include the following:</p>
+                <p>(1) Extraordinary health expenses for which the parent is financially responsible, and uninsured catastrophic losses.</p>
+                <p>(2) The minimum basic living expenses of either parent’s natural or adopted children for whom the parent has the obligation to support from other marriages or relationships who reside with the parent. The court, on its own motion or on the
+				request of a party, may allow these income deductions as necessary to accommodate these expenses after making the deductions allowable under paragraph (1).</p>
+                <p>(b) The maximum hardship deduction under paragraph (2) of subdivision (a) for each child who resides with the parent may be equal to, but shall not exceed, the support allocated each child subject to the order. For purposes of calculating this deduction, the amount of support per child established by the statewide uniform guideline shall be the total amount ordered divided by the number of children and not the amount established under paragraph (8) of subdivision (b) of Section 4055.</p>
+                <p>(c) The Judicial Council may develop tables in accordance with this section to reflect the maximum hardship deduction, taking into consideration the parent’s net disposable income before the hardship deduction, the number of children for whom the
+				deduction is being given, and the number of children for whom the support award is being made.</p>
+                <p class="history">Amended (as added by Stats. 1993, Ch. 219, Sec. 138) by Stats. 1993, Ch. 1156, Sec. 6. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4072">
+              <num>4072.</num>
+              <content>
+                <p>(a) If a deduction for hardship expenses is allowed, the court shall do both of the following:</p>
+                <p>(1) State the reasons supporting the deduction in writing or on the record.</p>
+                <p>(2) Document the amount of the deduction and the underlying facts and circumstances.</p>
+                <p>(b) Whenever possible, the court shall specify the duration of the deduction.</p>
+                <p class="history">Added by Stats. 1993, Ch. 219, Sec. 138. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4073">
+              <num>4073.</num>
+              <content>
+                <p>The court shall be guided by the goals set forth in this article when considering whether or not to allow a financial hardship deduction, and, if allowed, when determining the amount of the deduction.</p>
+                <p class="history">Added by Stats. 1993, Ch. 219, Sec. 138. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4074">
+              <num>4074.</num>
+              <content>
+                <p>This article applies to an award for the support of children, including those awards designated as “family support,” that contain provisions for the support of children as well as for the support of the spouse.</p>
+                <p class="history">Added by Stats. 1993, Ch. 219, Sec. 138. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4075">
+              <num>4075.</num>
+              <content>
+                <p>This article shall not be construed to affect the treatment of spousal support and separate maintenance payments pursuant to Section 71 of the Internal Revenue Code of 1954 (26 U.S.C. Sec. 71).</p>
+                <p class="history">Added by Stats. 1993, Ch. 219, Sec. 138. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_4076">
+              <num>4076.</num>
+              <content>
+                <p>(a) When the court is requested to modify a child support order issued prior to July 1, 1992, for the purpose of conforming to the statewide child support guideline, and it is not using its discretionary authority to depart from the guideline pursuant to paragraph (3), (4), or (5) of subdivision (b) of Section 4057, and the amount of child support to be ordered is the amount provided under the guideline formula in subdivision (a) of Section 4055, the court may, in its discretion, order a two-step phase-in of the formula amount of
+						support to provide the obligor with time for transition to the full formula amount if all of the following are true:</p>
+                <p>(1) The period of the phase-in is carefully limited to the time necessary for the obligor to rearrange the obligor’s financial obligations in order to meet the full formula amount of support.</p>
+                <p>(2) The obligor is immediately being ordered to pay not less than 30 percent of the amount of the child support increase, in addition to the amount of child support required under the prior order.</p>
+                <p>(3) The obligor has not unreasonably
+						increased their financial obligations following notice of the motion for modification of support, has no arrearages owing, and has a history of good faith compliance with prior support orders.</p>
+                <p>(b) When the court grants a request for a phase-in pursuant to this section, the court shall state the following in writing:</p>
+                <p>(1) The specific reasons why (A) the immediate imposition of the full formula amount of support would place an extraordinary hardship on the obligor, and (B) this extraordinary hardship on the obligor would outweigh the hardship caused the supported children by the temporary
+						phase-in of the full formula amount of support.</p>
+                <p>(2) The full guideline amount of support, the date and amount of each phase-in, and the date that the obligor must commence paying the full formula amount of support, which shall not be later than one year after the filing of the motion for modification of support.</p>
+                <p>(c) When the court orders a phase-in pursuant to this section, and the court
+						thereafter determines that the obligor has violated the phase-in schedule or has intentionally lowered the income available for the payment of child support during the phase-in period, the court may order the immediate payment of the full formula amount of child support and the difference in the amount of support that would have been due without the phase-in and the amount
+						of support due with the phase-in, in addition to any other penalties provided for by law.</p>
+                <p class="history">Amended by Stats. 2019, Ch. 115, Sec. 47. (AB 1817) Effective January 1, 2020.</p>
               </content>
             </section>
             <section eId="fam__sec_4400">
@@ -949,6 +1818,470 @@
               <content>
                 <p>The abuse of parental authority is the subject of judicial cognizance in a civil action brought by the child, or by the child’s relative within the third degree, or by the supervisors of the county where the child resides; and when the abuse is established, the child may be freed from the dominion of the parent, and the duty of support and education enforced.</p>
                 <p class="history">Added by Stats. 1993, Ch. 219, Sec. 170. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7601">
+              <num>7601.</num>
+              <content>
+                <p>(a) “Natural parent” as used in this code means a nonadoptive parent established under this part, whether biologically related to the child or not.</p>
+                <p>(b) “Parent and child relationship” as used in this part means the legal relationship existing between a child and the child’s natural or adoptive parents incident to which the law confers or imposes rights, privileges, duties, and obligations. The term includes the mother and child relationship and the father and child relationship.</p>
+                <p>(c) This part does not preclude a finding that a child has a parent and child relationship with more than two parents.</p>
+                <p>(d) For purposes of state law, administrative regulations, court rules, government policies, common law, and any other provision or source of law governing the rights, protections, benefits, responsibilities, obligations, and duties of parents, any reference to two parents shall be interpreted to apply to every parent of a child where that child has been found to have more than two parents under this part.</p>
+                <p class="history">Amended by Stats. 2013, Ch. 564, Sec. 5.5. (SB 274) Effective January 1, 2014.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7602">
+              <num>7602.</num>
+              <content>
+                <p>The parent and child relationship extends equally to every child and to every parent, regardless of the marital status of the parents.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7632">
+              <num>7632.</num>
+              <content>
+                <p>Regardless of its terms, an agreement between an alleged father or a presumed parent and the other parent or child does not bar an action under this chapter.</p>
+                <p class="history">Amended by Stats. 2013, Ch. 510, Sec. 9. (AB 1403) Effective January 1, 2014.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7800">
+              <num>7800.</num>
+              <content>
+                <p>The purpose of this part is to serve the welfare and best interest of a child by providing the stability and security of an adoptive home when those conditions are otherwise missing from the child’s life.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7801">
+              <num>7801.</num>
+              <content>
+                <p>This part shall be liberally construed to serve and protect the interests and welfare of the child.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7802">
+              <num>7802.</num>
+              <content>
+                <p>A proceeding may be brought under this part for the purpose of having a minor child declared free from the custody and control of either or both parents.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7803">
+              <num>7803.</num>
+              <content>
+                <p>A declaration of freedom from parental custody and control pursuant to this part terminates all parental rights and responsibilities with regard to the child.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7804">
+              <num>7804.</num>
+              <content>
+                <p>In a proceeding under this part, the court may appoint a suitable party to act in behalf of the child and may order such further notice of the proceedings to be given as the court deems proper.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7805">
+              <num>7805.</num>
+              <content>
+                <p>(a) A petition filed in a proceeding under this part, or a report of the probation officer or county department designated by the board of supervisors to administer the public social services program filed in a proceeding under this part, may be inspected only by the following persons:</p>
+                <p>(1) Court personnel.</p>
+                <p>(2) The child who is the subject of the proceeding.</p>
+                <p>(3) The parents or guardian of the child.</p>
+                <p>(4) The attorneys for the parties.</p>
+                <p>(5) Any other person designated by the judge.</p>
+                <p>(b) In a proceeding before the court of appeal or Supreme Court to review a judgment or order entered in a proceeding under this part, the court record and briefs filed by the parties may be inspected only by the following persons:</p>
+                <p>(1) Court personnel.</p>
+                <p>(2) A party to
+					 the proceeding.</p>
+                <p>(3) The attorneys for the parties.</p>
+                <p>(4) Any other person designated by the presiding judge of the court before which the matter is pending.</p>
+                <p>(c) Notwithstanding any other provision of law, if it is believed that the welfare of the child will be promoted thereby, the court and the probation officer may furnish information, pertaining to a petition under this part, to any of the following:</p>
+                <p>(1) The State Department of Social Services.</p>
+                <p>(2) A county welfare department.</p>
+                <p>(3) A public welfare agency.</p>
+                <p>(4) A private welfare agency licensed by the State Department of Social Services.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7806">
+              <num>7806.</num>
+              <content>
+                <p>There shall be no filing fee charged for a proceeding brought under this part.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7807">
+              <num>7807.</num>
+              <content>
+                <p>(a) Sections 3020, 3022, 3040 to 3043, inclusive, and 3409 do not apply in a proceeding under this part.</p>
+                <p>(b) Except as provided in this subdivision and subdivision (c), all proceedings affecting a child, including proceedings under Divisions 8 (commencing with Section 3000) to 11 (commencing with Section 6500), inclusive, Part 1 (commencing with Section 7500) to Part 3 (commencing with Section 7600), inclusive, of this division, and Part 1 (commencing with Section 1400), Part 2 (commencing with Section 1500), and Part 4 (commencing with Section 2100) of Division 4 of the Probate Code, and any motion or petition for custody or visitation filed in a
+						proceeding under this part, shall be stayed. The petition to free the minor from parental custody and control under this section is the only matter that may be heard during the stay until the court issues a final ruling on the petition.</p>
+                <p>(c) This section does not limit the jurisdiction of the court pursuant to Part 3 (commencing with Section 6240) and Part 4 (commencing with Section 6300) of Division 10 with respect to domestic violence orders, or pursuant to Article 6 (commencing with Section 300) of Chapter 2 of Part 1 of Division 2 of the Welfare and Institutions Code with respect to dependency proceedings.</p>
+                <p class="history">Amended by Stats. 2014, Ch. 763, Sec. 5. (AB 1701) Effective January 1, 2015.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7808">
+              <num>7808.</num>
+              <content>
+                <p>This part does not apply to a minor adjudged a dependent child of the juvenile court pursuant to subdivision (c) of Section 360 of the Welfare and Institutions Code on and after January 1, 1989, during the period in which the minor is a dependent child of the court. For those minors, the exclusive means for the termination of parental rights are provided in the following statutes:</p>
+                <p>(a) Section 366.26 of the Welfare and Institutions Code.</p>
+                <p>(b) Sections 8604 to 8606, inclusive, and 8700 of this code.</p>
+                <p>(c) Chapter 5 (commencing with Section 7660) of Part 3 of this division of this code.</p>
+                <p class="history">Amended by Stats. 1994, Ch. 1269, Sec. 55.4. Effective January 1, 1995.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7820">
+              <num>7820.</num>
+              <content>
+                <p>A proceeding may be brought under this part for the purpose of having a child under the age of 18 years declared free from the custody and control of either or both parents if the child comes within any of the descriptions set out in this chapter.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7821">
+              <num>7821.</num>
+              <content>
+                <p>A finding pursuant to this chapter shall be supported by clear and convincing evidence, except as otherwise provided.</p>
+                <p class="history">Amended by Stats. 2006, Ch. 838, Sec. 4. Effective January 1, 2007.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7822">
+              <num>7822.</num>
+              <content>
+                <p>(a) A proceeding under this part may be brought if any of the following occur:</p>
+                <p>(1) The child has been left without provision for the child’s identification by the child’s parent or parents.</p>
+                <p>(2) The child has been left by both parents or the sole parent in the care and custody of another person for a period of six months without any provision for the child’s support, or without communication from the parent or parents, with the intent on the part of the parent or parents to abandon the child.</p>
+                <p>(3) One parent has left the
+						child in the care and custody of the other parent for a period of one year without any provision for the child’s support, or without communication from the parent, with the intent on the part of the parent to abandon the child.</p>
+                <p>(b) The failure to provide identification, failure to provide support, or failure to communicate is presumptive evidence of the intent to abandon. If the parent or parents have made only token efforts to support or communicate with the child, the court may declare the child abandoned by the parent or parents. In the event that a guardian has been appointed for the child, the court may still declare the child abandoned if the parent or parents have failed to communicate with or support the child within the meaning of this section.</p>
+                <p>(c) If the child has been left
+						without provision for the child’s identification and the whereabouts of the parents are unknown, a petition may be filed after the 120th day following the discovery of the child and citation by publication may be commenced. The petition may not be heard until after the 180th day following the discovery of the child.</p>
+                <p>(d) If the parent has agreed for the child to be in the physical custody of another person or persons for adoption and has not signed an adoption placement agreement pursuant to Section 8801.3, a consent to adoption pursuant to Section 8814, or a relinquishment to a licensed adoption agency pursuant to Section 8700, evidence of the adoptive placement shall not in itself preclude the court from finding an intent on the part of that parent to abandon the child. If the parent has placed the child for adoption pursuant to
+						Section 8801.3, consented to adoption pursuant to Section 8814, or relinquished the child to a licensed adoption agency pursuant to Section 8700, and has then either revoked the consent or rescinded the relinquishment, but has not taken reasonable action to obtain custody of the child, evidence of the adoptive placement shall not in itself preclude the court from finding an intent on the part of that parent to abandon the child.</p>
+                <p>(e) Notwithstanding subdivisions (a), (b), (c), and (d), if the parent of an Indian child has transferred physical care, custody, and control of the child to an Indian custodian, that action shall not be deemed to constitute an abandonment of
+						the child, unless the parent manifests the intent to abandon the child by either of the following:</p>
+                <p>(1) Failing to resume physical care, custody, and control of the child upon the request of the Indian custodian provided that, if the Indian custodian is unable to make a request because the parent has failed to keep the Indian custodian apprised of the parent’s whereabouts and the Indian custodian has made reasonable efforts to determine the whereabouts of the parent without success, there may be evidence of intent to abandon.</p>
+                <p>(2) Failing to substantially comply with any obligations assumed by the parent in the agreement with the Indian custodian despite the Indian custodian’s objection to the noncompliance.</p>
+                <p class="history">Amended by Stats. 2019, Ch. 115, Sec. 100. (AB 1817) Effective January 1, 2020.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7823">
+              <num>7823.</num>
+              <content>
+                <p>(a) A proceeding under this part may be brought if all of the following requirements are satisfied:</p>
+                <p>(1) The child has been neglected or cruelly treated by either or both parents. A finding that a parent committed severe sexual abuse, as described in paragraph (6) of subdivision (b) of Section 361.5 of the Welfare and Institutions Code, against the child shall be prima facie evidence that the parent has neglected or cruelly treated the child within the meaning of this subdivision.</p>
+                <p>(2) The child has been a dependent child of the juvenile court under any subdivision of Section 300 of the Welfare
+						and Institutions Code and the parent or parents have been deprived of the child’s custody for one year before the filing of a petition pursuant to this part.</p>
+                <p>(b) Physical custody by the parent or parents for insubstantial periods of time does not interrupt the running of the one-year period.</p>
+                <p class="history">Amended by Stats. 2018, Ch. 83, Sec. 1. (AB 2792) Effective January 1, 2019.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7824">
+              <num>7824.</num>
+              <content>
+                <p>(a) “Disability” as used in this section means any physical or mental incapacity which renders the parent or parents unable to care for and control the child adequately.</p>
+                <p>(b) A proceeding under this part may be brought where all of the following requirements are satisfied:</p>
+                <p>(1) The child is one whose parent or parents (A) suffer a disability because of the habitual use of alcohol, or any of the controlled substances specified in Schedules I to V, inclusive, of Division 10 (commencing with Section 11000) of the Health and Safety Code, except when these controlled substances are used as part of a medically prescribed plan, or (B) are morally depraved.</p>
+                <p>(2) The child has been a dependent child of the juvenile court, and the parent or parents have been deprived of the child’s custody continuously for one year immediately before the filing of a petition pursuant to this part.</p>
+                <p>(c) Physical custody by the parent or parents for insubstantial periods of time does not interrupt the running of the one-year period.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7825">
+              <num>7825.</num>
+              <content>
+                <p>(a) A proceeding under this part may be brought if both of the following requirements are satisfied:</p>
+                <p>(1) The child is one whose parent or parents are convicted of a felony.</p>
+                <p>(2) The facts of the crime of which the parent or parents were convicted are of such a nature so as to prove the unfitness of the parent or parents to have the future custody and control of the child. In making a determination pursuant to this section, the court may consider the
+						parent’s criminal record prior to the felony conviction to the extent that the criminal record demonstrates a pattern of behavior substantially related to the welfare of the child or the parent’s ability to exercise custody and control regarding the child.</p>
+                <p>(b) The mother of a child may bring a proceeding under this part against the father of the child,
+						as follows:</p>
+                <p>(1) (A) If the child was conceived as a result of an act in violation of Section 261 of the Penal Code, and the father was convicted of that violation.</p>
+                <p>(B) For purposes of this paragraph, there is a conclusive presumption that the father is unfit to have custody or control of the child.</p>
+                <p>(2) (A) If the father is found, by clear and convincing evidence, to have committed an act of sexual assault against the mother of the child and either of the following are true:</p>
+                <p>(i) The child was conceived as a result of the act of sexual assault.</p>
+                <p>(ii) The child was born within 300 days after the act of sexual assault, and the act was one that could
+						result in the conception of a child.</p>
+                <p>(B) For purposes of this paragraph, there is a conclusive presumption that the father is unfit to have custody or control of the child unless, after the date of the sexual assault, the child’s natural mother and father voluntarily share the rights and responsibilities of rearing the child, including frequent and continuing contact with the child.</p>
+                <p>(c) As used in this section, “sexual assault” has the same meaning as defined in Section 11165.1 of the Penal Code or a similar statute in another jurisdiction where the act occurred.</p>
+                <p class="history">Amended by Stats. 2026, Ch. 848, Sec. 6. (SB 1364) Effective January 1, 2027.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7826">
+              <num>7826.</num>
+              <content>
+                <p>A proceeding under this part may be brought where both of the following requirements are satisfied:</p>
+                <p>(a) The child is one whose parent or parents have been declared by a court of competent jurisdiction, wherever situated, to be developmentally disabled or mentally ill.</p>
+                <p>(b) In the state or country in which the parent or parents reside or are hospitalized, the Director of State Hospitals or the Director of Developmental Services, or their equivalent, if any, and the executive director of the hospital, if any, of which the parent or parents are inmates or patients, certify that the parent or parents so declared to be developmentally disabled or
+				  mentally ill will not be capable of supporting or controlling the child in a proper manner.</p>
+                <p class="history">Amended by Stats. 2012, Ch. 440, Sec. 6. (AB 1488) Effective September 22, 2012.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7827">
+              <num>7827.</num>
+              <content>
+                <p>(a) “Mentally disabled” as used in this section means that a parent or parents suffer a mental incapacity or disorder that renders the parent or parents unable to care for and control the child adequately.</p>
+                <p>(b) A proceeding under this part may be brought if the child is one whose parent or parents are mentally disabled and are likely to remain so in the foreseeable future.</p>
+                <p>(c) Except as provided in subdivision (d), the evidence of any two experts, each of whom shall be a physician and surgeon, certified either by the American Board of Psychiatry and Neurology or under Section 6750 of the
+						Welfare and Institutions Code, a licensed psychologist who has a doctoral degree in psychology and at least five years of postgraduate experience in the diagnosis and treatment of emotional and mental disorders, is required to support a finding under this section. In addition to this requirement, the court shall have the discretion to call a licensed marriage and family therapist, a licensed professional clinical counselor, or a licensed clinical social worker, either of whom shall have at least five years of relevant postlicensure experience, in circumstances in which the court determines that this testimony is in the best interest of the child and is warranted by the circumstances of the particular family or parenting issues involved. However, the court may not call a licensed marriage and family therapist, licensed professional clinical counselor, or licensed clinical social worker
+						pursuant to this section who is the adoption service provider, as defined in Section 8502, of the child who is the subject of the petition to terminate parental rights.</p>
+                <p>(d) If the parent or parents reside in another state or in a foreign country, the evidence required by this section may be supplied by the affidavits of two experts, each of whom shall be either of the following:</p>
+                <p>(1) A physician and surgeon who is a resident of that state or foreign country, and who has been certified by a medical organization or society of that state or foreign country to practice psychiatric or neurological medicine.</p>
+                <p>(2) A licensed psychologist who has a doctoral degree in psychology and at least five years of postgraduate
+						experience in the diagnosis and treatment of emotional and mental disorders and who is licensed in that state or authorized to practice in that country.</p>
+                <p>(e) If the rights of a parent are sought to be terminated pursuant to this section, and the parent does not have an attorney, the court shall appoint an attorney for the parent pursuant to Article 4 (commencing with Section 7860) of Chapter 3, whether or not a request for the appointment is made by the parent.</p>
+                <p class="history">Amended by Stats. 2018, Ch. 389, Sec. 13. (AB 2296) Effective January 1, 2019.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7840">
+              <num>7840.</num>
+              <content>
+                <p>(a) A petition may be filed under this part for an order or judgment declaring a child free from the custody and control of either or both parents by any of the following:</p>
+                <p>(1) The State Department of Social Services, a county welfare department, a licensed private or public adoption agency, a county adoption department, or a county probation department which is planning adoptive placement of the child with a licensed adoption agency.</p>
+                <p>(2) The State Department of Social Services acting as an adoption agency in counties which are not served by a county adoption agency.</p>
+                <p>(b) The fact that a child is in a foster care home subject to the requirements of Chapter 3 (commencing with Section 1500) of Division 2 of the Health and Safety Code does not prevent the filing of a petition under subdivision (a).</p>
+                <p>(c) The county counsel or, if there is no county counsel,
+						the district attorney of the county specified in Section 7845 shall, in a proper case, institute the proceeding upon the request of any of the state or county agencies mentioned in subdivision (a). The proceeding shall be instituted pursuant to this part within 30 days of the request.</p>
+                <p>(d) If, at the time of the filing of a petition by a department or agency specified in subdivision (a), the child is in the custody of the petitioner, the petitioner may continue to have custody of the child pending the hearing on the petition unless the court, in its discretion, makes such other order regarding custody pending the hearing as it finds will best serve and protect the interest and welfare of the child.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7841">
+              <num>7841.</num>
+              <content>
+                <p>(a) An interested person may file a petition under this part for an order or judgment declaring a child free from the custody and control of either or both parents.</p>
+                <p>(b) For purposes of this section, an “interested person” is one who has a direct interest in the action, and includes, but is not limited to, a person who has filed, or who intends to file within a period of 6 months, an adoption petition under Section 8714, 8802, or 9000, or a licensed adoption agency to whom the child has been relinquished by the other parent.</p>
+                <p class="history">Amended by Stats. 2007, Ch. 47, Sec. 3. Effective January 1, 2008.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7842">
+              <num>7842.</num>
+              <content>
+                <p>A single petition may be filed under this part to free a child, or more than one child if the children are biological siblings, from the custody and control of both parents. A petition filed in accordance with this section may be granted in whole or in part in accordance with the procedures set forth in this chapter. The court shall retain discretion to bifurcate any case in which the petition was filed in accordance with this section, and shall do so whenever it is necessary to protect the interests of a party or a child who is the subject of the proceeding.</p>
+                <p class="history">Added by Stats. 2014, Ch. 763, Sec. 6. (AB 1701) Effective January 1, 2015.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7845">
+              <num>7845.</num>
+              <content>
+                <p>The petition shall be filed in any of the following:</p>
+                <p>(a) The county in which a minor described in Chapter 2 (commencing with Section 7820) resides or is found.</p>
+                <p>(b) The county in which any of the acts which are set forth in Chapter 2 (commencing with Section 7820) are alleged to have occurred.</p>
+                <p>(c) The county in which a petition for the adoption of the child has been filed or the adoption agency to which the child has been relinquished or proposed to be relinquished has an office.</p>
+                <p class="history">Amended by Stats. 2009, Ch. 492, Sec. 2. (AB 941) Effective January 1, 2010.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7850">
+              <num>7850.</num>
+              <content>
+                <p>Upon the filing of a petition under Section 7841, the clerk of the court shall, in accordance with the direction of the court, immediately notify the juvenile probation officer, qualified court investigator, licensed clinical social worker, licensed marriage and family therapist, licensed professional clinical counselor, or the county department designated by the board of supervisors to administer the public social services program, who shall immediately investigate the circumstances of the child and the circumstances which are alleged to bring the child within any
+						provision of Chapter 2 (commencing with Section 7820).</p>
+                <p class="history">Amended by Stats. 2018, Ch. 389, Sec. 14. (AB 2296) Effective January 1, 2019.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7851">
+              <num>7851.</num>
+              <content>
+                <p>(a) The juvenile probation officer, qualified court investigator, licensed clinical social worker, licensed marriage and family therapist, licensed professional clinical counselor, or the county department shall render to the court a written report of the investigation with a recommendation of the proper disposition to be made in the proceeding in the best interest of the child.</p>
+                <p>(b) The report shall include all of the following:</p>
+                <p>(1) A statement that the person making the report explained to the child the nature of the proceeding to end parental custody and control.</p>
+                <p>(2) A
+						statement of the child’s feelings and thoughts concerning the pending proceeding.</p>
+                <p>(3) A statement of the child’s attitude towards the child’s parent or parents and particularly whether or not the child would prefer living with the parent or parents.</p>
+                <p>(4) A statement that the child was informed of the child’s right to attend the hearing on the petition and the child’s feelings concerning attending the hearing.</p>
+                <p>(c) If the age, or the physical, emotional, or other condition of the child precludes the child’s meaningful response to the explanations, inquiries, and information required by subdivision (b), a description of the condition shall satisfy the requirement of that subdivision.</p>
+                <p>(d) The court shall receive the report in evidence and shall read and consider its contents in rendering the court’s judgment.</p>
+                <p class="history">Amended by Stats. 2019, Ch. 115, Sec. 102. (AB 1817) Effective January 1, 2020.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7851-5">
+              <num>7851.5.</num>
+              <content>
+                <p>The petitioner shall be liable for all reasonable costs incurred in connection with the termination of parental rights, including, but not limited to, costs incurred for the investigation required by this article. However, public agencies and nonprofit organizations are exempt from payment of the costs of the investigation. The liability of a petitioner for costs under this section shall not exceed nine hundred dollars ($900). The court may defer, waive, or reduce the costs when the payment would cause an economic hardship which would be detrimental to the welfare of the child.</p>
+                <p class="history">Added by Stats. 1994, Ch. 1286, Sec. 1. Effective January 1, 1995.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7852">
+              <num>7852.</num>
+              <content>
+                <p>“Qualified court investigator,” as used in this article, has the meaning provided by Section 8543.</p>
+                <p class="history">Added by Stats. 1993, Ch. 219, Sec. 182. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7860">
+              <num>7860.</num>
+              <content>
+                <p>At the beginning of the proceeding on a petition filed pursuant to this part, counsel shall be appointed as provided in this article. The public defender or private counsel may be appointed as counsel pursuant to this article. The same counsel shall not be appointed to represent both the child and the child’s parent.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7861">
+              <num>7861.</num>
+              <content>
+                <p>The court shall consider whether the interests of the child require the appointment of counsel. If the court finds that the interests of the child require representation by counsel, the court shall appoint counsel to represent the child, whether or not the child is able to afford counsel. The child shall not be present in court unless the child so requests or the court so orders.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7862">
+              <num>7862.</num>
+              <content>
+                <p>If a parent appears without counsel and is unable to afford counsel, the court shall appoint counsel for the parent, unless that representation is knowingly and intelligently waived.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7863">
+              <num>7863.</num>
+              <content>
+                <p>Private counsel appointed under this article shall receive a reasonable sum for compensation and expenses, the amount of which shall be determined by the court. The amount so determined shall be paid by the real parties in interest, other than the child, in proportions the court deems just. However, if the court finds that any of the real parties in interest are unable to afford counsel, the amount shall be paid out of the general fund of the county.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7864">
+              <num>7864.</num>
+              <content>
+                <p>The court may continue the proceeding for not to exceed 30 days as necessary to appoint counsel and to enable counsel to become acquainted with the case.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7870">
+              <num>7870.</num>
+              <content>
+                <p>(a) It is the public policy of this state that judicial proceedings to declare a child free from parental custody and control shall be fully determined as expeditiously as possible.</p>
+                <p>(b) Notwithstanding any other provision of law, a proceeding to declare a child free from parental custody and control pursuant to this part shall be set for hearing not more than 45 days after the filing of the petition. If, at the time set for hearing, or at any continuance thereof, service has been completed and no interested person appears to contest, the court may issue an order based on the verified pleadings and any other evidence as may be submitted. If any interested person appears to contest the
+				  matter, the court shall set the matter for trial. The matter so set has precedence over all other civil matters on the date set for trial.</p>
+                <p>(c) The court may continue the proceeding as provided in Section 7864 or Section 7871.</p>
+                <p class="history">Amended by Stats. 2012, Ch. 638, Sec. 4. (AB 1757) Effective January 1, 2013.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7871">
+              <num>7871.</num>
+              <content>
+                <p>(a) A continuance may be granted only upon a showing of good cause. Neither a stipulation between counsel nor the convenience of the parties is in and of itself a good cause.</p>
+                <p>(b) Unless the court for good cause entertains an oral motion for continuance, written notice of a motion for a continuance of the hearing shall be filed within two court days of the date set for the hearing, together with affidavits or declarations detailing specific facts showing that a continuance is necessary.</p>
+                <p>(c) A continuance shall be granted only for that period of time shown to be necessary by the evidence considered at the hearing on the motion. Whenever a continuance is granted, the facts proven which require the continuance shall be entered upon the minutes of the court.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7880">
+              <num>7880.</num>
+              <content>
+                <p>(a) Upon the filing of the petition, a citation shall issue requiring any person having the custody or control of the child, or the person with whom the child is, to appear at a time and place stated in the citation.</p>
+                <p>(b) The citation shall also require the person to appear with the child except that, if the child is under the age of 10 years, appearance with the child is required only upon order of the court after necessity has been shown.</p>
+                <p>(c) Service of the citation shall be made in the manner prescribed by law for service of civil process at least 10 days before the time stated in the citation for the appearance. The
+				  party or attorney responsible for serving the citation shall do so in a timely manner in order to maximize the response time available to the party being served.</p>
+                <p class="history">Amended by Stats. 2012, Ch. 638, Sec. 5. (AB 1757) Effective January 1, 2013.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7881">
+              <num>7881.</num>
+              <content>
+                <p>(a) Notice of the proceeding shall be given by service of a citation on the father or mother of the child, if the place of residence of the father or mother is known to the petitioner. If the place of residence of the father or mother is not known to the petitioner, then the citation shall be served on the grandparents and adult brothers, sisters, uncles, aunts, and first cousins of the child, if there are any and if their residences and relationships to the child are known to the petitioner.</p>
+                <p>(b) The citation shall advise the person or persons that they may appear at the time and place stated in the citation. The citation shall also advise the person or persons of the rights and procedures set forth in Article 4 (commencing with Section 7860). If the petition is filed for the purpose of freeing the child for placement for adoption, the citation shall so state.</p>
+                <p>(c) The citation shall be served in the manner
+						provided by law for the service of a summons in a civil action, other than by publication. If one parent has relinquished the child for the purpose of adoption, or has signed a consent for adoption as provided in Sections 8700, 8814, or 9003, notice as provided in this section need not be given to the parent who has signed the relinquishment or consent.</p>
+                <p>(d) Service of the citations required by this section shall be made at least 10 days before the time stated in the citation for the appearance.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7882">
+              <num>7882.</num>
+              <content>
+                <p>(a) If the parent of the child or a person alleged to be or claiming to be the parent cannot, with reasonable diligence, be served as provided for in Section 7881, or if the parent’s place of residence is not known to the petitioner, the petitioner or the petitioner’s agent or attorney shall make and file an affidavit stating the name of the parent or alleged parent and their place of residence, if known to the petitioner, and the name of the parent or alleged parent whose place of residence is unknown to the petitioner.</p>
+                <p>(b) Upon the filing of the affidavit, the court shall make an order that (1) the service shall be made by the publication of a
+						citation requiring the parent or alleged parent to appear at the time and place stated in the citation and (2) the citation shall be published pursuant to Section 6064 of the Government Code in a newspaper to be named and designated in the order as most likely to give notice to the parent or alleged parent to be served.</p>
+                <p>(c) In case of publication where the residence of a parent or alleged parent is known, the court shall also direct a copy of the citation to be forthwith served upon that parent or alleged parent by mail by deposit in the post office properly addressed and with the postage thereon fully prepaid, directed to that parent or alleged parent at the place of residence. When publication is ordered, service of a copy of the citation in the manner provided for in Section 7881 is equivalent to publication and deposit in the post office.</p>
+                <p>(d) If one or both of the parents of the child are unknown or if the names of one or both of the child’s parents are uncertain, that fact shall be set forth in the affidavit and the court shall order the citation to be directed to either or both of the child’s parents, naming and otherwise describing the child, and to all persons claiming to be a parent of the child.</p>
+                <p>(e) Service is complete at the expiration of the time prescribed by the order for publication or when service is made as provided for in Section 7881, whichever event first occurs.</p>
+                <p class="history">Amended by Stats. 2019, Ch. 115, Sec. 103. (AB 1817) Effective January 1, 2020.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7883">
+              <num>7883.</num>
+              <content>
+                <p>If a person personally served with a citation within this state as provided in Section 7880 fails without reasonable cause to appear and abide by the order of the court, or to bring the child before the court if so required in the citation, the failure constitutes a contempt of court.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7884">
+              <num>7884.</num>
+              <content>
+                <p>(a) Unless requested by the child concerning whom the petition has been filed and any parent or guardian present, the public shall not be admitted to a proceeding under this part.</p>
+                <p>(b) Notwithstanding subdivision (a), the judge may admit those persons the judge determines have a direct and legitimate interest in the particular case or in the work of the court.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7890">
+              <num>7890.</num>
+              <content>
+                <p>In a proceeding under this part, the court shall consider the wishes of the child, bearing in mind the age of the child, and shall act in the best interest of the child.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7891">
+              <num>7891.</num>
+              <content>
+                <p>(a) Except as otherwise provided in this section, if the child who is the subject of the petition is 10 years of age or older, the child shall be heard by the court in chambers on at least the following matters:</p>
+                <p>(1) The feelings and thoughts of the child concerning the custody proceeding about to take place.</p>
+                <p>(2) The feelings and thoughts of the child about the child’s parent or parents.</p>
+                <p>(3) The child’s preference as to custody, according to Section 3042.</p>
+                <p>(b) The court shall inform the child of the child’s right to attend the hearing. However, counsel for the child may waive the hearing in chambers by the court.</p>
+                <p>(c) This section does not apply if the child is confined because of illness or other incapacity to an institution or residence and is therefore unable to attend.</p>
+                <p class="history">Amended by Stats. 1993, Ch. 219, Sec. 182.5. Effective January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7892">
+              <num>7892.</num>
+              <content>
+                <p>(a) The testimony of the child may be taken in chambers and outside the presence of the child’s parent or parents if the child’s parent or parents are represented by counsel, the counsel is present, and any of the following circumstances exist:</p>
+                <p>(1) The court determines that testimony in chambers is necessary to ensure truthful testimony.</p>
+                <p>(2) The child is likely to be intimidated by a formal courtroom setting.</p>
+                <p>(3) The child is afraid to testify in front of the child’s parent or parents.</p>
+                <p>(b) The testimony of a child also may be taken in chambers and outside the presence of the guardian or guardians of a child under the circumstances specified in subdivision (a).</p>
+                <p>(c) A finding pursuant to this section shall be supported by clear and convincing evidence.</p>
+                <p>(d) After testimony in chambers, the parent
+						or parents of the child may elect to have the court reporter read back the testimony or have the testimony summarized by counsel for the parent or parents.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7892-5">
+              <num>7892.5.</num>
+              <content>
+                <p>The court shall not declare an Indian child free from the custody or control of a parent, unless both of the following apply:</p>
+                <p>(a) The court finds, supported by clear and convincing evidence, that active efforts were made in accordance with Section 361.7 of the Welfare and Institutions Code.</p>
+                <p>(b) The court finds, supported by evidence beyond a reasonable doubt, including testimony of one or more “qualified expert witnesses” as described in Section 224.5 of the Welfare and Institutions Code, that the continued custody of the child by the parent is likely to result in serious emotional or physical damage to the child.</p>
+                <p>(c) This section shall only apply to proceedings involving an Indian child.</p>
+                <p class="history">Added by Stats. 2006, Ch. 838, Sec. 6. Effective January 1, 2007.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7893">
+              <num>7893.</num>
+              <content>
+                <p>(a) If the court, by order or judgment, declares a child free from the custody and control of both parents under this part, or one parent if the other no longer has custody and control, the court shall at the same time take one of the following actions:</p>
+                <p>(1) Appoint a guardian for the child.</p>
+                <p>(2) At the request of the State Department of Social Services or a licensed adoption agency, or where the court finds it is in the child’s best interest, refer the child to a licensed adoption agency for adoptive placement by the agency.</p>
+                <p>(b) When the court refers the child to a licensed adoption agency for adoptive placement by the agency:</p>
+                <p>(1) The agency is responsible for the care of the child and is entitled to the exclusive custody and control of the child at all times until a petition for adoption has been granted.</p>
+                <p>(2) After the
+						referral, no petition for guardianship may be filed without the consent of the agency.</p>
+                <p>(3) No petition for adoption may be heard until the appellate rights of the natural parents have been exhausted.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7894">
+              <num>7894.</num>
+              <content>
+                <p>(a) An order and judgment of the court declaring a child free from the custody and control of a parent or parents under this part is conclusive and binding upon the child, upon the parent or parents, and upon all other persons who have been served with citations by publication or otherwise as provided in this part.</p>
+                <p>(b) After making the order and judgment, the court has no power to set aside, change, or modify it.</p>
+                <p>(c) Nothing in this section limits the right to appeal from the order and judgment.</p>
+                <p class="history">Enacted by Stats. 1992, Ch. 162, Sec. 10. Operative January 1, 1994.</p>
+              </content>
+            </section>
+            <section eId="fam__sec_7895">
+              <num>7895.</num>
+              <content>
+                <p>(a) Upon appeal from a judgment freeing a child who is a dependent child of the juvenile court from parental custody and control, the appellate court shall appoint counsel for the appellant as provided by this section.</p>
+                <p>(b) Upon motion by the appellant and a finding that the appellant is unable to afford counsel, the appellate court shall appoint counsel for the indigent appellant, and appellant’s counsel shall be provided a free copy of the reporter’s and clerk’s transcript. All of those costs are a charge against the court.</p>
+                <p>(c) The reporter’s and clerk’s transcripts shall be prepared and transmitted immediately after filing of the notice of appeal, at court expense and without advance payment of fees. If the appellant is able to afford counsel, the court may seek reimbursement from the appellant for the cost of the transcripts under subdivision (c) of Section 68511.3 of the Government Code as though the
+						appellant had been granted permission to proceed in forma pauperis.</p>
+                <p class="history">Amended by Stats. 2001, Ch. 754, Sec. 3. Effective January 1, 2002.</p>
               </content>
             </section>
             <section eId="fam__sec_8521">
@@ -2484,6 +3817,37 @@
             <p><docTitle>Probate Code</docTitle></p>
           </preface>
           <body>
+            <section eId="prob__sec_56">
+              <num>56.</num>
+              <content>
+                <p>“Person” means an individual, corporation, government or governmental subdivision or agency, business trust, estate, trust, partnership, limited liability company, association, or other entity.</p>
+                <p class="history">Amended by Stats. 1994, Ch. 1010, Sec. 202. Effective January 1, 1995.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_82">
+              <num>82.</num>
+              <content>
+                <p>(a) “Trust” includes the following:</p>
+                <p>(1) An express trust, private or charitable, with additions thereto, wherever and however created.</p>
+                <p>(2) A trust created or determined by a judgment or decree under which the trust is to be administered in the manner of an express trust.</p>
+                <p>(b) “Trust” excludes the following:</p>
+                <p>(1) Constructive trusts, other than those described in paragraph (2) of subdivision (a), and resulting trusts.</p>
+                <p>(2) Guardianships and conservatorships.</p>
+                <p>(3) Personal representatives.</p>
+                <p>(4) Totten trust accounts.</p>
+                <p>(5) Custodial arrangements pursuant to the Uniform Gifts to Minors Act or the  Uniform Transfers to Minors Act of any state.</p>
+                <p>(6) Business trusts that are taxed as partnerships or corporations.</p>
+                <p>(7) Investment trusts subject to regulation under the laws of this state or any other jurisdiction.</p>
+                <p>(8) Common trust funds.</p>
+                <p>(9) Voting trusts.</p>
+                <p>(10) Security arrangements.</p>
+                <p>(11) Transfers in trust for purpose of suit or enforcement of a claim or right.</p>
+                <p>(12) Liquidation trusts.</p>
+                <p>(13) Trusts for the primary purpose of paying debts, dividends, interest, salaries, wages, profits, pensions, or employee benefits of any kind.</p>
+                <p>(14) Any arrangement under which a person is nominee or escrowee for another.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
             <section eId="prob__sec_1500">
               <num>1500.</num>
               <content>
@@ -2503,6 +3867,13 @@
                 <p>(d) A limited conservator of the person or of the estate, or both, may be appointed for a developmentally disabled adult.  A limited conservatorship may be utilized only as necessary to promote and protect the well-being  of the individual, shall be designed to encourage the development of maximum self-reliance and independence of the individual, and shall be ordered only to the extent necessitated by the individual’s proven mental and adaptive limitations.  The conservatee of the limited conservator shall not be presumed to be incompetent and shall retain all legal and civil rights except those which by court order have been designated as legal disabilities and have been specifically granted to the limited conservator.  The intent of the Legislature, as expressed in Section 4501 of the Welfare and Institutions Code, that developmentally disabled citizens of this state receive services resulting in more independent, productive, and normal lives is the underlying mandate of this division in its application to adults alleged to be developmentally disabled.</p>
                 <p>(e) The standard of proof for the appointment of a conservator pursuant to this section shall be clear and convincing evidence.</p>
                 <p class="history">Amended by Stats. 1995, Ch. 842, Sec. 7. Effective January 1, 1996.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_2101">
+              <num>2101.</num>
+              <content>
+                <p>The relationship of guardian and ward and of conservator and conservatee is a fiduciary relationship that is governed by the law of trusts, except as provided in this division.</p>
+                <p class="history">Amended by Stats. 1993, Ch. 293, Sec. 2. Effective January 1, 1994.</p>
               </content>
             </section>
             <section eId="prob__sec_2351">
@@ -2597,6 +3968,24 @@
               <content>
                 <p>(a) The grant of a power or powers pursuant to this article does not affect the right of the guardian or conservator to petition the court as provided in Section 2403 or to petition the court under other provisions of this code, as to a particular transaction or matter, in the same manner as if the power or powers had not been granted pursuant to this article.</p>
                 <p>(b) Where authority exists under other provisions of law, either general or specific, for the guardian or conservator to do any act or to enter into any transaction described in Section 2591, the guardian or conservator may proceed under such other provisions of law and is not required to obtain authority under this article.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_3300">
+              <num>3300.</num>
+              <content>
+                <p>A parent who receives any money or property belonging to a minor under any provision of this part shall account to the minor for the money or other property when the minor reaches the age of majority.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_3401">
+              <num>3401.</num>
+              <content>
+                <p>(a) Where a minor does not have a guardian of the estate, money or other property belonging to the minor may be paid or delivered to a parent of the minor entitled to the custody of the minor to be held in trust for the minor until the minor reaches majority if the requirements of subdivision (c) are satisfied.</p>
+                <p>(b) Where the minor has a guardian of the estate, all the money and other property belonging to the guardianship estate may be paid or delivered to a parent entitled to the custody of the minor to be held in trust for the minor until the  minor reaches majority if the requirements of subdivision (c) are satisfied.</p>
+                <p>(c) This section applies only if both of the following requirements are satisfied:</p>
+                <p>(1) The total estate of the minor, including the money and other property to be paid or delivered to the parent, does not exceed five thousand dollars ($5,000) in value.</p>
+                <p>(2) The parent to whom the money or other property is to be paid or delivered gives the person making the payment or delivery written assurance, verified by the oath of such parent, that the total estate of the minor, including the money or other property to be paid or delivered to the parent, does not exceed five thousand dollars ($5,000) in value.</p>
                 <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
               </content>
             </section>
@@ -3693,6 +5082,213 @@
                 <p>(3) Obtains a consent to the proposed action as provided in this chapter.</p>
                 <p>(b) The court in its discretion may remove the personal representative from office if the personal representative takes a proposed action in violation of Section 10589.</p>
                 <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_15002">
+              <num>15002.</num>
+              <content>
+                <p>Except to the extent that the common law rules governing trusts are modified by statute, the common law as to trusts is the law of this state.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_15003">
+              <num>15003.</num>
+              <content>
+                <p>(a) Nothing in this division affects the substantive law relating to constructive  or resulting trusts.</p>
+                <p>(b) The repeal of Title 8 (commencing with Section 2215) of Part 4 of Division 3 of the Civil Code by Chapter 820 of the Statutes of 1986 was not intended to  alter the rules applied by the courts to fiduciary and confidential relationships, except as to express trusts governed by this division.</p>
+                <p>(c) Nothing in this division or in Section 82 is intended to prevent the application of all or part of the principles or procedures of this division to an entity or relationship that is excluded from the definition of “trust” provided by Section 82 where these principles or procedures are applied pursuant to statutory or common law principles, by court order or rule, or by contract.</p>
+                <p class="history">Amended by Stats. 1990, Ch. 710, Sec. 43. Operative July 1, 1991, by Sec. 48 of Ch. 710.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_15200">
+              <num>15200.</num>
+              <content>
+                <p>Subject to other provisions of this chapter, a trust may be created by any of the following methods:</p>
+                <p>(a) A declaration by the owner of property that the owner holds the property as trustee.</p>
+                <p>(b) A transfer of property by the owner during the owner’s lifetime to another person as trustee.</p>
+                <p>(c) A transfer of property by the owner, by will or by other instrument taking effect upon the death of the owner, to another person as trustee.</p>
+                <p>(d) An exercise of a power of appointment to another person as trustee.</p>
+                <p>(e) An enforceable promise to create a trust.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_15201">
+              <num>15201.</num>
+              <content>
+                <p>A trust is created only if the settlor properly manifests an intention to create a trust.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_15202">
+              <num>15202.</num>
+              <content>
+                <p>A trust is created only if there is trust property.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_15203">
+              <num>15203.</num>
+              <content>
+                <p>A trust may be created for any purpose that is not illegal or against public policy.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_15204">
+              <num>15204.</num>
+              <content>
+                <p>A trust created for an indefinite or general purpose is not invalid for that reason if it can be determined with reasonable certainty that a particular use of the trust property comes within that purpose.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_15205">
+              <num>15205.</num>
+              <content>
+                <p>(a) A trust, other than a charitable trust, is created only if there is a beneficiary.</p>
+                <p>(b) The requirement of subdivision (a) is satisfied if the trust instrument provides for either of the following:</p>
+                <p>(1) A beneficiary or class of beneficiaries that is ascertainable with reasonable certainty or that is sufficiently described so it can be determined that some person meets the description or is within the class.</p>
+                <p>(2) A grant of a power to the trustee or some other person to select the beneficiaries based on a standard or in the discretion of the trustee or other person.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_15400">
+              <num>15400.</num>
+              <content>
+                <p>Unless a trust is expressly made irrevocable by the trust instrument, the trust is revocable by the settlor. This section applies only where the settlor is domiciled in this state when the trust is created, where the trust instrument is executed in this state, or where the trust instrument provides that the law of this state governs the trust.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_15401">
+              <num>15401.</num>
+              <content>
+                <p>(a) A trust that is revocable by the settlor or any other person may be revoked in whole or in part by any of the following methods:</p>
+                <p>(1) By compliance with any method of revocation provided in the trust instrument.</p>
+                <p>(2) By a writing, other than a will, signed by the settlor or any other person holding the power of revocation and delivered to the trustee during the lifetime of the settlor or the person holding the power of revocation. If the trust instrument explicitly makes the method of revocation provided in the trust instrument the exclusive method of revocation, the trust may not be
+						revoked pursuant to this paragraph.</p>
+                <p>(b) (1) Unless otherwise provided in the instrument, if a trust is created by more than one settlor, each settlor may revoke the trust as to the portion of the trust contributed by that settlor, except as provided in Section 761 of the Family Code.</p>
+                <p>(2) Notwithstanding paragraph (1), a settlor
+						may grant to another person, including, but not limited to, his or her spouse, a power to revoke all or part of that portion of the trust contributed by that settlor, regardless of whether that portion was separate property or community property of that settlor, and regardless of whether that power to revoke is exercisable during the lifetime of that settlor or continues after the death of that settlor, or both.</p>
+                <p>(c) A trust may not be modified or revoked by an attorney in fact under a power of attorney unless it is expressly permitted by the trust instrument.</p>
+                <p>(d) This section shall not limit the authority to modify or terminate a trust pursuant to Section 15403 or 15404 in an appropriate case.</p>
+                <p>(e) The manner of revocation of a trust revocable by the settlor or any other person that was created by an instrument executed before July 1, 1987, is governed by prior law and not by this section.</p>
+                <p class="history">Amended by Stats. 2012, Ch. 55, Sec. 1. (AB 1683) Effective January 1, 2013.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_16002">
+              <num>16002.</num>
+              <content>
+                <p>(a) The trustee has a duty to administer the trust solely in the interest of the beneficiaries.</p>
+                <p>(b) It is not a violation of the duty provided in subdivision (a) for a trustee who administers two trusts to sell, exchange, or participate in the sale or exchange of trust property between the trusts, if both of the following requirements are met:</p>
+                <p>(1) The sale or exchange is fair and reasonable with respect to the beneficiaries of both trusts.</p>
+                <p>(2) The trustee gives to the beneficiaries of both trusts notice of all material facts related to the sale or exchange that the trustee knows or should know.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_16004">
+              <num>16004.</num>
+              <content>
+                <p>(a) The trustee has a duty not to use or deal with trust property for the trustee’s own profit or for any other purpose unconnected with the trust, nor to take part in any transaction in which the trustee has an interest adverse to the beneficiary.</p>
+                <p>(b) The trustee may not enforce any claim against the trust property that the trustee purchased after or in contemplation of appointment as trustee, but the court may allow the trustee to be reimbursed from trust property the amount that the trustee paid in good faith for the claim.</p>
+                <p>(c) A transaction between the trustee and a beneficiary which occurs during the existence of the trust or while the trustee’s influence with the beneficiary remains and by which the trustee obtains an advantage from the beneficiary is presumed to be a violation of the trustee’s fiduciary duties.  This presumption is  a presumption affecting the burden of proof.  This subdivision does not apply to the provisions of an agreement between a trustee and a beneficiary relating to the hiring or compensation of the trustee.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_16009">
+              <num>16009.</num>
+              <content>
+                <p>The trustee has a duty to do the following:</p>
+                <p>(a) To keep the trust property separate from other property not subject to the trust.</p>
+                <p>(b) To see that the trust property is designated as property of the trust.</p>
+                <p class="history">Enacted by Stats. 1990, Ch. 79.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_16040">
+              <num>16040.</num>
+              <content>
+                <p>(a) The trustee shall administer the trust with reasonable care, skill, and caution under the circumstances then prevailing that a prudent person acting in a like capacity would use in the conduct of an enterprise of like character and with like aims to accomplish the purposes of the trust as determined from the trust instrument.</p>
+                <p>(b) The settlor may expand or restrict the standard provided in subdivision (a) by express provisions in the trust instrument.  A trustee is not liable to a beneficiary for the trustee’s good faith reliance on these express provisions.</p>
+                <p>(c) This section does not apply to investment and management functions governed by the Uniform Prudent Investor Act, Article 2.5 (commencing with Section 16045).</p>
+                <p class="history">Amended by Stats. 1995, Ch. 63, Sec. 4. Effective January 1, 1996.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_16081">
+              <num>16081.</num>
+              <content>
+                <p>(a) Subject to the additional requirements of subdivisions (b), (c), and (d), if a trust instrument confers “absolute,” “sole,” or “uncontrolled” discretion on a trustee, the trustee shall act in accordance with fiduciary principles and shall not act in bad faith or in disregard of the purposes of the trust.</p>
+                <p>(b) Notwithstanding the use of terms like “absolute,” “sole,” or “uncontrolled” by a settlor or a testator, a person who is a beneficiary of a trust that permits the person, either individually or as trustee or cotrustee, to make discretionary distributions of income or principal to or for the benefit of himself or herself pursuant to a standard, shall exercise that power reasonably and in accordance with the standard.</p>
+                <p>(c) Unless a settlor or a testator clearly indicates that a broader power is intended by express reference to this subdivision, a person who is a beneficiary of a trust that permits the person, as trustee or cotrustee, to make discretionary distributions of income or principal to or for the benefit of himself or herself may exercise that power in his or her favor only for his or her health, education, support, or maintenance within the meaning of Sections 2041 and 2514 of the Internal Revenue Code.  Notwithstanding the foregoing and the provisions of Section 15620, if a power to make discretionary distributions of income or principal is conferred upon two or more trustees, the power may be exercised by any trustee who is not a current permissible beneficiary of that power ; and provided further that if there is no trustee who is not a current permissible beneficiary of that power, any party in interest may apply to a court of competent jurisdiction to appoint a trustee who is not a  current permissible beneficiary of that power, and the power may be exercised by the trustee appointed by the court.</p>
+                <p>(d) Subdivision (c) does not apply to either of the following:</p>
+                <p>(1) Any power held by the settlor of a revocable or amendable trust.</p>
+                <p>(2) Any power held by a settlor’s spouse  or a testator’s spouse who is the trustee of a trust for which a marital deduction, as defined in Section 21520, has been allowed.</p>
+                <p>(e) Subdivision (c) applies to any of the following:</p>
+                <p>(1) Any trust executed on or after January 1, 1997.</p>
+                <p>(2) Any testamentary trust created under a will executed on or after January 1, 1997.</p>
+                <p>(3) Any irrevocable trust created under a document executed before January 1, 1997, or any revocable trust executed before that date if the settlor was incapacitated as of that date, unless all parties in interest elect affirmatively not to be subject to the application of subdivision (c) through a written instrument delivered to the trustee.  That election shall be made on or before the latest of January 1, 1998, three years after the date on which the trust became irrevocable, or, in the case of a revocable trust where the settlor was incapacitated, three years after the date on which the settlor became incapacitated.</p>
+                <p>(f) Notwithstanding the foregoing, the provisions of subdivision (c) neither create a new cause of action nor impair an existing cause of action that, in either case, relates to any power limited by subdivision (c) that was exercised before January 1, 1997.</p>
+                <p>(g) For purposes of this section, the term “party in interest” means any of the following persons:</p>
+                <p>(1) If the trust is revocable and the settlor is incapacitated, the settlor’s legal representative under applicable law, or the settlor’s attorney-in-fact under a durable power of attorney that is sufficient to grant the authority required under subdivision (c) or (e), as applicable.</p>
+                <p>(2) If the trust is irrevocable, each trustee, each beneficiary then entitled or authorized to receive income distributions from the trust, or each remainder beneficiary who would be entitled to receive notice of a trust proceeding under Section 15804.  Any beneficiary who lacks legal capacity may be represented by the beneficiary’s legal representative, attorney-in-fact under a durable power of attorney that is sufficient to grant the authority required under subdivision (c) or (e), as applicable, or in the absence of a legal representative or attorney-in-fact, a guardian ad litem appointed for that  purpose.</p>
+                <p class="history">Amended by Stats. 1996, Ch. 410, Sec. 1. Effective January 1, 1997.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_21310">
+              <num>21310.</num>
+              <content>
+                <p>As used in this part:</p>
+                <p>(a) “Contest” means a pleading filed with the court by a beneficiary that would result in a penalty under a no contest clause, if the no contest clause is enforced.</p>
+                <p>(b) “Direct contest” means a contest that alleges the invalidity of a protected instrument or one or more of its terms, based on one or more of the following grounds:</p>
+                <p>(1) Forgery.</p>
+                <p>(2) Lack of due execution.</p>
+                <p>(3) Lack of capacity.</p>
+                <p>(4) Menace, duress, fraud, or undue influence.</p>
+                <p>(5) Revocation of a will pursuant to Section 6120, revocation of a trust pursuant to Section 15401, or revocation of an instrument other than a will or trust pursuant to the procedure for revocation that is provided by statute or by the instrument.</p>
+                <p>(6) Disqualification of a beneficiary under Section 6112, 21350, or 21380.</p>
+                <p>(c) “No contest clause” means a provision in an otherwise valid instrument that, if enforced, would penalize a beneficiary for filing a pleading in any court.</p>
+                <p>(d) “Pleading” means a petition, complaint, cross-complaint,
+				  objection, answer, response, or claim.</p>
+                <p>(e) “Protected instrument” means all of the following instruments:</p>
+                <p>(1) The instrument that contains the no contest clause.</p>
+                <p>(2) An instrument that is in existence on the date that the instrument containing the no contest clause is executed and is expressly identified in the no contest clause, either individually or as part of an identifiable class of instruments, as being governed by the no contest clause.</p>
+                <p class="history">Amended by Stats. 2010, Ch. 620, Sec. 5. (SB 105) Effective January 1, 2011.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_21311">
+              <num>21311.</num>
+              <content>
+                <p>(a) A no contest clause shall only be enforced against the following types of contests:</p>
+                <p>(1) A direct contest that is brought without probable cause.</p>
+                <p>(2) A pleading to challenge a transfer of property on the grounds that it was not the transferor’s property at the time of the transfer. A no contest clause shall only be enforced under this paragraph if the no contest clause expressly provides for that application.</p>
+                <p>(3) The filing of a creditor’s claim or prosecution of an action based on it. A no contest clause shall only be enforced under this paragraph if the no contest clause expressly provides for that application.</p>
+                <p>(b) For the purposes of this section, probable cause exists if, at the time of filing a contest, the facts known to the contestant would cause a reasonable person to believe that there is a reasonable likelihood that the requested relief will be granted after an opportunity for further investigation or discovery.</p>
+                <p class="history">Added by Stats. 2008, Ch. 174, Sec. 2. Effective January 1, 2009. Operative January 1, 2010, by Sec. 3 of Ch. 174.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_21312">
+              <num>21312.</num>
+              <content>
+                <p>In determining the intent of the transferor, a no contest clause shall be strictly construed.</p>
+                <p class="history">Added by Stats. 2008, Ch. 174, Sec. 2. Effective January 1, 2009. Operative January 1, 2010, by Sec. 3 of Ch. 174.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_21313">
+              <num>21313.</num>
+              <content>
+                <p>This part is not intended as a complete codification of the law governing enforcement of a no contest clause. The common law governs enforcement of a no contest clause to the extent this part does not apply.</p>
+                <p class="history">Added by Stats. 2008, Ch. 174, Sec. 2. Effective January 1, 2009. Operative January 1, 2010, by Sec. 3 of Ch. 174.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_21314">
+              <num>21314.</num>
+              <content>
+                <p>This part applies notwithstanding a contrary provision in the instrument.</p>
+                <p class="history">Added by Stats. 2008, Ch. 174, Sec. 2. Effective January 1, 2009. Operative January 1, 2010, by Sec. 3 of Ch. 174.</p>
+              </content>
+            </section>
+            <section eId="prob__sec_21315">
+              <num>21315.</num>
+              <content>
+                <p>(a) This part applies to any instrument, whenever executed, that became irrevocable on or after January 1, 2001.</p>
+                <p>(b) This part does not apply to an instrument that became irrevocable before January 1, 2001.</p>
+                <p class="history">Added by Stats. 2008, Ch. 174, Sec. 2. Effective January 1, 2009. Operative January 1, 2010, by Sec. 3 of Ch. 174.</p>
               </content>
             </section>
           </body>
