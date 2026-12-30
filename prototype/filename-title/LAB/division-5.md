@@ -177,7 +177,7 @@ Neither the issuance of, or failure to issue, a citation by the division shall h
 
 (A) Household domestic service that is publicly funded, including publicly funded household domestic service provided to a recipient, client, or beneficiary with a share of cost in that service, unless subject to Section 3342 or 5199 of Title 8 of the California Code of Regulations.
 
-(B) Family daycare homes as defined in subdivision (a) of [Section 1596.78 of the Health and Safety Code][HSC 1596.78] and subdivisions (d) and (f) of [Section 1596.792 of the Health and Safety Code][HSC 1596.792].&#x20;
+(B) Family daycare homes as defined in subdivision (a) of [Section 1596.78 of the Health and Safety Code][HSC 1596.78] and subdivisions (d) and (f) of [Section 1596.792 of the Health and Safety Code][HSC 1596.792].
 
 (b) The advisory committee shall be geographically and demographically diverse, shall include an equal number of representatives of domestic workers and employers, and shall be comprised of no fewer than 13 and no more than 18 individuals.
 
@@ -485,7 +485,7 @@ The bureau shall, not later than February 15, annually submit to the division fo
 
 (c) A summary of the dispositions in the calendar year of cases referred by the bureau to appropriate prosecuting authorities. The summary shall be divided into the types of cases, as described in subdivision (b), and shall show at least the violation, the statute for which the case was referred for prosecution, and the dates of referral to the bureau for investigation, referral from the bureau for prosecution, and the final court action if the case was prosecuted.
 
-(d) If a case involving a fatality is referred by the bureau to the appropriate prosecuting authority but the prosecuting authority declines to prosecute because the bureau’s referral report submitted pursuant to subdivision (g) of [Section 6315][LAB 6315] fails to include sufficient evidence of a criminal violation of the law, the bureau shall report that decision and the reason therefor to the Legislature. The specifics contained in that report shall be kept confidential and not publicly available.&#x20;
+(d) If a case involving a fatality is referred by the bureau to the appropriate prosecuting authority but the prosecuting authority declines to prosecute because the bureau’s referral report submitted pursuant to subdivision (g) of [Section 6315][LAB 6315] fails to include sufficient evidence of a criminal violation of the law, the bureau shall report that decision and the reason therefor to the Legislature. The specifics contained in that report shall be kept confidential and not publicly available.
 
 (e) A summary of investigations completed in the calendar year that did not result in a referral for prosecution, divided into the types of cases as described in subdivision (b), showing the violation and the reasons for nonreferral.
 
@@ -517,7 +517,7 @@ Except as limited by Chapter 6 (commencing with [Section 140][LAB 140]) of Divis
 
 (b) (1) If an employer has multiple worksites and either of the following is true, there shall be a rebuttable presumption that a violation is enterprise-wide:
 
-&#x20;(A) The employer has a written policy or procedure that violates [Section 25910 of the Health and Safety Code][HSC 25910], any standard, rule, order, or regulation established pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1, or any standard, rule, order, or regulation established pursuant to this division. Such a written policy or procedure shall not form the basis for an enterprise-wide citation if it violates an emergency regulation adopted or amended within the last 30 days, commencing from the date of the vote of the standards board to adopt or amend the emergency regulation.
+(A) The employer has a written policy or procedure that violates [Section 25910 of the Health and Safety Code][HSC 25910], any standard, rule, order, or regulation established pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1, or any standard, rule, order, or regulation established pursuant to this division. Such a written policy or procedure shall not form the basis for an enterprise-wide citation if it violates an emergency regulation adopted or amended within the last 30 days, commencing from the date of the vote of the standards board to adopt or amend the emergency regulation.
 
 (B) The division has evidence of a pattern or practice of the same violation or violations committed by that employer involving more than one of the employer’s worksites.
 
@@ -535,9 +535,9 @@ Except as limited by Chapter 6 (commencing with [Section 140][LAB 140]) of Divis
 
 (2) A notice shall not be issued in lieu of a citation if either of the following are true:
 
-&#x20;(A) The violations are serious, repeated, willful, or arise from a failure to abate.
+(A) The violations are serious, repeated, willful, or arise from a failure to abate.
 
-(B) The number of first instance violations found in the inspection, other than serious, willful, or repeated violations, is 10 or more violations.&#x20;
+(B) The number of first instance violations found in the inspection, other than serious, willful, or repeated violations, is 10 or more violations.
 
 (3) The director shall prescribe guidelines for the issuance of these notices.
 
@@ -1039,13 +1039,13 @@ On or before January 1, 1995, the Occupational Safety and Health Standards Board
 
 For purposes of this chapter, the following definitions apply:
 
-(a) “Artificial stone” means any reconstituted, artificial, synthetic, composite, engineered, or manufactured stone product. It is commonly made by combining natural stone or other crystalline silica-containing materials with adhesives, polymers, epoxies, resins, or other binding materials to form a slab. Fired ceramic and porcelain tiles and panels are not artificial stone.&#x20;
+(a) “Artificial stone” means any reconstituted, artificial, synthetic, composite, engineered, or manufactured stone product. It is commonly made by combining natural stone or other crystalline silica-containing materials with adhesives, polymers, epoxies, resins, or other binding materials to form a slab. Fired ceramic and porcelain tiles and panels are not artificial stone.
 
 (b) “Department” means the Department of Industrial Relations.
 
 (c) “Director” means the Director of Industrial Relations.
 
-(d) “Division” means the Division of Occupational Safety \& Health.
+(d) “Division” means the Division of Occupational Safety & Health.
 
 (e) “Dry methods” means the undertaking of high-exposure trigger tasks without the use of wet methods that effectively suppress dust.
 
@@ -1285,7 +1285,7 @@ For the purposes of this chapter, the director, pursuant to [Section 6382][LAB 6
 
 #### [6380.5.](../../../src/law/us-ca/LAB/6380.5.xml "LAB6380.5.199593878")
 
-(a) Prior to the director’s adoption of the list of hazardous substances, the director shall submit the list to the Occupational Safety and Health Standards Board for its approval. Within 90 days of receiving the list from the director, the board, after holding a hearing and considering the recommendations of the employers and employees who may be affected, shall do the following:&#x20;
+(a) Prior to the director’s adoption of the list of hazardous substances, the director shall submit the list to the Occupational Safety and Health Standards Board for its approval. Within 90 days of receiving the list from the director, the board, after holding a hearing and considering the recommendations of the employers and employees who may be affected, shall do the following:
 
 <p class="Boundary10"> (1) Determine whether the substances listed are properly listed as hazardous substances pursuant to the criteria of Section 6382.</p>
 
@@ -1351,7 +1351,7 @@ The director shall prepare and amend the list of hazardous substances according 
 
 (2) Two percent of the mixture or product if the hazardous substance exists as an impurity in the mixture.
 
-(3) One-tenth of 1 percent of the mixture or product if the hazardous substance in the mixture or product is designated as a carcinogen pursuant to the Occupational Carcinogens Control Act of 1976 (Ch. 2 (commencing with Section 24200), Div. 20, H.\& S.C.) or the federal Hazard Communication Standard (29 C.F.R. Sec. 1910.1200).
+(3) One-tenth of 1 percent of the mixture or product if the hazardous substance in the mixture or product is designated as a carcinogen pursuant to the Occupational Carcinogens Control Act of 1976 (Ch. 2 (commencing with Section 24200), Div. 20, H.& S.C.) or the federal Hazard Communication Standard (29 C.F.R. Sec. 1910.1200).
 
 The director may, by regulation, raise the concentration requirement for a hazardous substance which the director finds is not hazardous at the threshold levels; and, lower the concentration requirement for a hazardous substance for which there is valid and substantial evidence that the substance is extraordinarily hazardous.
 
@@ -1527,9 +1527,9 @@ The preparer of an MSDS shall provide the department with a copy of the MSDS on 
 
 #### [6397.](../../../src/law/us-ca/LAB/6397.xml "LAB6397.19912744")
 
-(a) Any person other than a manufacturer who sells a mixture or any hazardous substance shall provide its direct purchasers of the mixture or hazardous substance at the time of sale with a copy of the most recent MSDS or equivalent information prepared and supplied to the person pursuant to either [Section 6390][LAB 6390] or subdivision (b) whenever it is foreseeable that the provisions of this chapter may apply to the purchaser.&#x20;
+(a) Any person other than a manufacturer who sells a mixture or any hazardous substance shall provide its direct purchasers of the mixture or hazardous substance at the time of sale with a copy of the most recent MSDS or equivalent information prepared and supplied to the person pursuant to either [Section 6390][LAB 6390] or subdivision (b) whenever it is foreseeable that the provisions of this chapter may apply to the purchaser.
 
-(b) Any person who produces a mixture may, for the purposes of this section, prepare and use a mixture MSDS, subject to the provisions of [Section 6395][LAB 6395].&#x20;
+(b) Any person who produces a mixture may, for the purposes of this section, prepare and use a mixture MSDS, subject to the provisions of [Section 6395][LAB 6395].
 
 (c) Any person subject to the provisions of subdivision (a) shall be relieved of the obligation to provide a specific purchaser of a hazardous substance with an MSDS if he or she has a record of having provided the specific purchaser with the most recent version of the MSDS, or if the product is one sold at retail and is incidentally sold to an employer or the employer’s employees, in the same form, approximate amount, concentration, and manner as it is sold to consumers, and, to the seller’s knowledge, employee exposure to the product is not significantly greater than the consumer exposure occurring during the principal consumer use of the product.
 
@@ -1715,7 +1715,7 @@ For this purpose salvage does not include removal of material from premises sole
 
 (k) With respect to any county, city, city and county, or district, or any public or quasi-public corporation or public agency therein, including any public entity, other than a state agency, that is a member of, or created by, a joint powers agreement, subdivision (d) shall not apply.
 
-(<i>l</i>) Every workers’ compensation insurer shall conduct a review, including a written report as specified below, of the injury and illness prevention program (IIPP) of each of its insureds with an experience modification of 2.0 or greater within six months of the commencement of the initial insurance policy term. The review shall determine whether the insured has implemented all of the required components of the IIPP, and evaluate their effectiveness. The training component of the IIPP shall be evaluated to determine whether training is provided to line employees, supervisors, and upper level management, and effectively imparts the information and skills each of these groups needs to ensure that all of the insured’s specific health and safety issues are fully addressed by the insured. The reviewer shall prepare a detailed written report specifying the findings of the review and all recommended changes deemed necessary to make the IIPP effective. The reviewer shall be or work under the direction of a licensed California professional engineer, certified safety professional, or a certified industrial hygienist.
+(*l*) Every workers’ compensation insurer shall conduct a review, including a written report as specified below, of the injury and illness prevention program (IIPP) of each of its insureds with an experience modification of 2.0 or greater within six months of the commencement of the initial insurance policy term. The review shall determine whether the insured has implemented all of the required components of the IIPP, and evaluate their effectiveness. The training component of the IIPP shall be evaluated to determine whether training is provided to line employees, supervisors, and upper level management, and effectively imparts the information and skills each of these groups needs to ensure that all of the insured’s specific health and safety issues are fully addressed by the insured. The reviewer shall prepare a detailed written report specifying the findings of the review and all recommended changes deemed necessary to make the IIPP effective. The reviewer shall be or work under the direction of a licensed California professional engineer, certified safety professional, or a certified industrial hygienist.
 
 <p class="history">Amended by Stats. 2024, Ch. 80, Sec. 100.   (SB 1525)   Effective January 1, 2025.</p>
 
@@ -2039,7 +2039,7 @@ No employer shall fail or neglect to do any of the following:
 
 (2) (A) “Health care employer” means a person or organization that employs workers in the public or private sector to provide direct patient care in a general acute care hospital setting as defined in subdivision (a) of [Section 1250 of the Health and Safety Code][HSC 1250], a health facility as defined in paragraphs (1) and (2) of subdivision (c) of [Section 1250 of the Health and Safety Code][HSC 1250], a medical practice that is operated or maintained as part of an integrated health system or health facility, or a dialysis clinic licensed in accordance with paragraph (2) of subdivision (b) of [Section 1204 of the Health and Safety Code][HSC 1204].
 
-(B) “Health care employer” does not include an independent medical practice that is owned and operated, or maintained as a clinic or office, by one or more licensed physicians and used as an office for the practice of their profession, within the scope of their license, regardless of the name used publicly to identify the place or establishment unless the medical practice is operated or maintained exclusively as part of an integrated health system or health facility or is an entity described in subdivision (<i>l</i>) of [Section 1206 of the Health and Safety Code][HSC 1206].
+(B) “Health care employer” does not include an independent medical practice that is owned and operated, or maintained as a clinic or office, by one or more licensed physicians and used as an office for the practice of their profession, within the scope of their license, regardless of the name used publicly to identify the place or establishment unless the medical practice is operated or maintained exclusively as part of an integrated health system or health facility or is an entity described in subdivision (*l*) of [Section 1206 of the Health and Safety Code][HSC 1206].
 
 (3) “PPE” and “health care worker” have the same meanings as defined in subdivision (c) of [Section 131021 of the Health and Safety Code][HSC 131021].
 
@@ -2067,13 +2067,13 @@ No employer shall fail or neglect to do any of the following:
 
 ### [6403.3.](../../../src/law/us-ca/LAB/6403.3.xml "LAB6403.3.20203132")
 
-(a) For purposes of this section:&#x20;
+(a) For purposes of this section:
 
 (1) “Employer” means a person or organization that employs workers in the public or private sector to provide direct patient care in a general acute care hospital, as defined in subdivision (a) of [Section 1250 of the Health and Safety Code][HSC 1250].
 
 (2) “Personal protective equipment” means the equipment and devices necessary to comply with Sections 3380 and 5199 of Title 8 of the California Code of Regulations, provided that those requirements are at least as protective as those sections read on May 4, 2020.
 
-(b) An employer shall supply personal protective equipment to employees who provide direct patient care or provide services that directly support patient care in a general acute care hospital. An employer shall ensure that employees use the personal protective equipment supplied to them.&#x20;
+(b) An employer shall supply personal protective equipment to employees who provide direct patient care or provide services that directly support patient care in a general acute care hospital. An employer shall ensure that employees use the personal protective equipment supplied to them.
 
 (c) (1) Beginning April 1, 2021, an employer shall maintain a stockpile of the following equipment in the amount equal to three months of normal consumption:
 
@@ -2101,7 +2101,7 @@ No employer shall fail or neglect to do any of the following:
 
 (g) The division may enforce an alleged violation of this section through the issuance of a citation, pursuant to [Section 6317][LAB 6317].
 
-(h) Subdivision (b) is declaratory of existing law.&#x20;
+(h) Subdivision (b) is declaratory of existing law.
 
 <p class="history">Added by Stats. 2020, Ch. 313, Sec. 2.   (AB 2537)   Effective January 1, 2021.</p>
 
@@ -2109,15 +2109,15 @@ No employer shall fail or neglect to do any of the following:
 
 ### [6403.5.](../../../src/law/us-ca/LAB/6403.5.xml "LAB6403.5.20115543")
 
-(a) As part of the injury and illness prevention programs required by Section 3203 of Title 8 of the California Code of Regulations, or any successor law or regulation, employers shall adopt a patient protection and health care worker back and musculoskeletal injury prevention plan. The plan shall include a safe patient handling policy component reflected in professional occupational safety guidelines for the protection of patients and health care workers in health care facilities.&#x20;
+(a) As part of the injury and illness prevention programs required by Section 3203 of Title 8 of the California Code of Regulations, or any successor law or regulation, employers shall adopt a patient protection and health care worker back and musculoskeletal injury prevention plan. The plan shall include a safe patient handling policy component reflected in professional occupational safety guidelines for the protection of patients and health care workers in health care facilities.
 
 (b) An employer shall maintain a safe patient handling policy at all times for all patient care units, and shall provide trained lift teams or other support staff trained in safe lifting techniques in each general acute care hospital. The employer shall provide training to health care workers that includes, but is not limited to, the following:
 
-&#x20;(1) The appropriate use of lifting devices and equipment.
+(1) The appropriate use of lifting devices and equipment.
 
 (2) The five areas of body exposure: vertical, lateral, bariatric, repositioning, and ambulation.
 
-&#x20;(3) The use of lifting devices to handle patients safely.
+(3) The use of lifting devices to handle patients safely.
 
 (c) As the coordinator of care, the registered nurse shall be responsible for the observation and direction of patient lifts and mobilization, and shall participate as needed in patient handling in accordance with the nurse’s job description and professional judgment.
 
@@ -2217,7 +2217,7 @@ No person shall do any of the following:
 
 (b) Interfere in any way with the use thereof by any other person.
 
-(c) Interfere with the use of any method or process adopted for the protection of any employee, including himself, in such employment, or place of employment.&#x20;
+(c) Interfere with the use of any method or process adopted for the protection of any employee, including himself, in such employment, or place of employment.
 
 (d) Fail or neglect to do every other thing reasonably necessary to protect the life, safety, and health of employees.
 
@@ -2293,7 +2293,7 @@ In no case shall the treatment administered for pesticide poisoning or a conditi
 
 (a) Whenever any local public fire agency has knowledge that a place of employment where garment manufacturing operations take place contains fire or safety hazards for which fire and injury prevention measures have not been taken in accordance with local fire and life safety ordinances, the agency may notify the Division of Occupational Safety and Health. This referral shall be made only after the garment manufacturing employer has been given a reasonable amount of time to correct violations.
 
-(b) Whenever the Division of Occupational Safety and Health has knowledge or reasonable suspicion that a place of employment where garment manufacturing operations take place contains fire or safety hazards for which fire and injury prevention measures have not been taken in accordance with local fire and life safety ordinances, the division shall notify the appropriate local public fire agency.&#x20;
+(b) Whenever the Division of Occupational Safety and Health has knowledge or reasonable suspicion that a place of employment where garment manufacturing operations take place contains fire or safety hazards for which fire and injury prevention measures have not been taken in accordance with local fire and life safety ordinances, the division shall notify the appropriate local public fire agency.
 
 (c) Whenever the Division of Occupational Safety and Health receives a referral by a local public fire agency pursuant to subdivision (a) which informs the division that a place of employment where garment manufacturing operations take place is not safe or is injurious to the welfare of any employee, it shall constitute a complaint for purposes of [Section 6309][LAB 6309] and shall be investigated.
 
@@ -2333,7 +2333,7 @@ It is the intent of the Legislature that the division maintain strong workplace 
 
 (a) The division shall monitor rulemaking and implementation of the United States Department of Labor’s Occupational Safety and Health Administration’s Improve Tracking of Workplace Injuries and Illnesses rule as published in the federal Register (81 FR 29624) with respect to the electronic submission of workplace injury and illness data.
 
-(b) If the division determines that the Occupational Safety and Health Administration (OSHA) has eliminated or substantially diminished the requirement that employers electronically submit OSHA injury and illness data pursuant to 81 FR 29624, the division shall, within 120 days of the determination, convene an advisory committee to evaluate how to implement the changes necessary to protect the goals of the Improve Tracking of Workplace Injuries and Illnesses rule, as issued May 12, 2016. The committee shall be composed of parties in both management and labor and include parties that are required to keep injury and illness records under Article 2 (commencing with Section 14300) of Subchapter 1 of Chapter 7 of Division 1 of Title 8 of the California Code of Regulations.&#x20;
+(b) If the division determines that the Occupational Safety and Health Administration (OSHA) has eliminated or substantially diminished the requirement that employers electronically submit OSHA injury and illness data pursuant to 81 FR 29624, the division shall, within 120 days of the determination, convene an advisory committee to evaluate how to implement the changes necessary to protect the goals of the Improve Tracking of Workplace Injuries and Illnesses rule, as issued May 12, 2016. The committee shall be composed of parties in both management and labor and include parties that are required to keep injury and illness records under Article 2 (commencing with Section 14300) of Subchapter 1 of Chapter 7 of Division 1 of Title 8 of the California Code of Regulations.
 
 (c) This section does not require the disclosure of information prohibited under [Section 6412][LAB 6412].
 
@@ -2775,7 +2775,7 @@ An application for registration shall contain such information and attachments, 
 
 Should any change be necessary, the employer or contractor shall so inform the division at or before the time of the change. Any oral notification shall be confirmed in writing.
 
-(c) Post the location where any asbestos-related work occurs so as to be readable at 20 feet stating, “Danger—Asbestos. Cancer and Lung Hazard. Keep Out.”&#x20;
+(c) Post the location where any asbestos-related work occurs so as to be readable at 20 feet stating, “Danger—Asbestos. Cancer and Lung Hazard. Keep Out.”
 
 (d) A copy of the registration shall be provided before the start of the job to the prime contractor or other employers on the site and shall be posted on the jobsite beside the Cal-OSHA poster.
 
@@ -2917,7 +2917,7 @@ Any person, or agent or officer thereof, who violates this chapter is guilty of 
 
 ### [6509.5.](../../../src/law/us-ca/LAB/6509.5.xml "LAB6509.5.198814912")
 
-(a) If an asbestos consultant has made an inspection for the purpose of determining the presence of asbestos or the need for related remedial action with knowledge that the report has been required by a person as a condition of making a loan of money secured by the property, or is required by a public entity as a condition of issuing a permit concerning the property, the asbestos consultant or any employee, subsidiary, or any company with common ownership, shall not require, as a condition of performing the inspection, that the consultant also perform any corrective work on the property that was recommended in the report.&#x20;
+(a) If an asbestos consultant has made an inspection for the purpose of determining the presence of asbestos or the need for related remedial action with knowledge that the report has been required by a person as a condition of making a loan of money secured by the property, or is required by a public entity as a condition of issuing a permit concerning the property, the asbestos consultant or any employee, subsidiary, or any company with common ownership, shall not require, as a condition of performing the inspection, that the consultant also perform any corrective work on the property that was recommended in the report.
 
 (b) This section does not prohibit an asbestos consultant that has contracted to perform corrective work after the report of another company has indicated the presence of asbestos or the need for related remedial action from making its own inspection prior to performing that corrective work or from making an inspection to determine whether the corrective measures were successful and, if not, thereafter performing additional corrective work.
 
@@ -3283,15 +3283,15 @@ The filing of a petition for, or the pendency of, a writ of mandate shall not of
 
 ### [6650.](../../../src/law/us-ca/LAB/6650.xml "LAB6650.2000135130")
 
-(a) After the expiration of the period during which a penalty may be appealed, no appeal having been filed, the department may file with the clerk of the superior court in any county a certified copy of the citation and notice of civil penalty, the certification by the department that the penalty remains unpaid, and the division’s proof of service on the employer of the items filed with the clerk of the court.&#x20;
+(a) After the expiration of the period during which a penalty may be appealed, no appeal having been filed, the department may file with the clerk of the superior court in any county a certified copy of the citation and notice of civil penalty, the certification by the department that the penalty remains unpaid, and the division’s proof of service on the employer of the items filed with the clerk of the court.
 
 (b) After the exhaustion of the review procedures provided for in Chapter 7 (commencing with [Section 6600][LAB 6600]), an appeal having been filed, the department may file with the clerk of the superior court in any county a certified copy of the citation and notice of civil penalty, a certified copy of the order, findings or decision of the appeals board, the certification of the department that the penalty remains unpaid, and proof of service on the employer at the employer’s address as shown on the official address record by the appeals board.
 
-(c) The clerk, immediately upon the filing of a notice of civil penalty by the department pursuant to subdivision (a) or (b), shall enter judgment for the state against the person assessed the civil penalty in the amount of the penalty, plus interest due for each day from the date of issuance of the notice of civil penalty that the penalty remains unpaid.&#x20;
+(c) The clerk, immediately upon the filing of a notice of civil penalty by the department pursuant to subdivision (a) or (b), shall enter judgment for the state against the person assessed the civil penalty in the amount of the penalty, plus interest due for each day from the date of issuance of the notice of civil penalty that the penalty remains unpaid.
 
 (d) The department shall serve the notice of entry of judgment provided by Section 664.5 of the Code of Civil Procedure on the employer.
 
-(e) A judgment entered pursuant to this section shall bear the same rate of interest, have the same effect as other judgments, and be given the same preference allowed by law on other judgments rendered for claims for taxes pursuant to [Section 7170 of the Government Code][GOV 7170].&#x20;
+(e) A judgment entered pursuant to this section shall bear the same rate of interest, have the same effect as other judgments, and be given the same preference allowed by law on other judgments rendered for claims for taxes pursuant to [Section 7170 of the Government Code][GOV 7170].
 
 (f) No fees shall be charged by the clerk of any court for the performance of any official service required by this chapter.
 
@@ -3313,9 +3313,9 @@ The filing of a petition for, or the pendency of, a writ of mandate shall not of
 
 The division shall provide the Contractors’ State License Board with a certified copy of every notice of civil penalty deemed to be a final order pursuant to [Section 6601][LAB 6601] or after the exhaustion of all other review procedures pursuant to Chapter 7 (commencing with [Section 6600][LAB 6600]) when both of the following have occurred:
 
-(a) The employer served with the notice of civil penalty is, or is thought to be, a licensee licensed by the Contractors’ State License Board.&#x20;
+(a) The employer served with the notice of civil penalty is, or is thought to be, a licensee licensed by the Contractors’ State License Board.
 
-(b) The employer referred to in subdivision (a) has failed to pay the civil penalty after a period of 60 days following that employer’s receipt of the notice of civil penalty.&#x20;
+(b) The employer referred to in subdivision (a) has failed to pay the civil penalty after a period of 60 days following that employer’s receipt of the notice of civil penalty.
 
 (c) When the employer has paid the civil penalty referenced in the certified copy of notice of civil penalty that was provided to the Contractors’ State License Board, including all interest owed thereon, then the division shall provide to the employer who was the subject of the certified copy of notice a written confirmation or receipt stating that the employer has paid the amount owed that was the subject of the certified notice provided to the board.
 
@@ -3631,7 +3631,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 (e) As used in this section:
 
-(1) “AQI” means air quality index.&#x20;
+(1) “AQI” means air quality index.
 
 (2) “PM2.5” means solid particles and liquid droplets suspended in air, known as particulate matter, with an aerodynamic diameter of 2.5 micrometers or smaller.
 
@@ -3643,7 +3643,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 (a) (1) The standards board, before December 1, 2025, shall draft a rulemaking proposal to consider revising Section 1526 of Title 8 of the California Code of Regulations to require at least one single-user toilet facility on all construction jobsites, designed for employees who self-identify as female or nonbinary.
 
-(2) The standards board shall consider adopting revised standards for the standards described in paragraph (1) on or before December 31, 2025.&#x20;
+(2) The standards board shall consider adopting revised standards for the standards described in paragraph (1) on or before December 31, 2025.
 
 (b) A construction jobsite described in paragraph (1) of subdivision (a) shall not be subject to the requirements set forth in [Section 118600 of the Health and Safety Code][HSC 118600].
 
@@ -3657,7 +3657,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 (b) The division, in drafting the rulemaking proposal, shall consider, and provide guidance to employers on, proper storage of the opioid antagonist in accordance with the manufacturer’s instructions.
 
-(c) The standards board shall consider for adoption revised standards for the standards described in this section on or before December 1, 2028.&#x20;
+(c) The standards board shall consider for adoption revised standards for the standards described in this section on or before December 1, 2028.
 
 (d) (1) An individual who administers naloxone hydrochloride or another opioid antagonist approved by the United States Food and Drug Administration to reverse opioid overdose in a suspected opioid overdose emergency shall not be liable for civil damages as provided in [Section 1799.113 of the Health and Safety Code][HSC 1799.113] if the conditions in that section are met.
 
@@ -3693,7 +3693,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 (b) Commencing on the effective date of this section, the division shall disseminate, in both English and Spanish, information on best practices for COVID-19 infection prevention, consistent with the Guidance Documents. The information shall be designed to be easily understood by agricultural employees from a variety of ethnic and cultural backgrounds, including by using pictograms. The information shall, where possible, provide contact information for the division that employees can use to report workplace safety complaints. The information shall be made widely and easily accessible, including in both digital and physical formats and via the division’s internet website.
 
-&#x20;(c) The division, working collaboratively with community organizations and organizations representing employees and employers, shall conduct a statewide outreach campaign, targeted at agricultural employees, to assist with the statewide dissemination of the best practices information described in subdivision (b) and to educate employees on any COVID-19-related employment benefits to which they are entitled, including access to paid sick leave and workers’ compensation. The campaign shall include, but shall not be limited to, public service announcements on local Spanish radio stations and the distribution of workplace signs. Nothing in this subdivision shall authorize access to the worksite by an individual who is not employed by the division.
+(c) The division, working collaboratively with community organizations and organizations representing employees and employers, shall conduct a statewide outreach campaign, targeted at agricultural employees, to assist with the statewide dissemination of the best practices information described in subdivision (b) and to educate employees on any COVID-19-related employment benefits to which they are entitled, including access to paid sick leave and workers’ compensation. The campaign shall include, but shall not be limited to, public service announcements on local Spanish radio stations and the distribution of workplace signs. Nothing in this subdivision shall authorize access to the worksite by an individual who is not employed by the division.
 
 (d) The division shall routinely compile and report, via its internet website, information relating to the subject matter, findings, and results of any investigation by the division relating to practices or conditions prescribed in the Guidance Documents or a COVID-19 illness or injury at a workplace of agricultural employees. This information shall include, but shall not be limited to, all of the following:
 
@@ -3855,7 +3855,7 @@ Nothing contained in the laws of this State or in any order of any regulatory ag
 
 (b) This section does not apply to any diesel locomotive weighing 45 tons or less.
 
-(c) Paragraph (4) of subdivision (a) does not apply where its application would conflict with the terms of a collective bargaining agreement.&#x20;
+(c) Paragraph (4) of subdivision (a) does not apply where its application would conflict with the terms of a collective bargaining agreement.
 
 (d) Subdivision (a) does not apply to the San Diego Metropolitan Transit Development Board or the North San Diego County Transit Development Board.
 
@@ -3925,7 +3925,7 @@ This chapter shall not apply to any relief or wrecking train in any case where a
 
 No common carrier shall employ any person as:
 
-(a) A locomotive engineer who has not had at least three years’ actual service as a locomotive fireman or one year’s actual service as a locomotive engineer.&#x20;
+(a) A locomotive engineer who has not had at least three years’ actual service as a locomotive fireman or one year’s actual service as a locomotive engineer.
 
 (b) A conductor who has not had at least two years’ actual service as a railroad brakeman in road service on steam or electric railroad other than street railway, or one year’s actual service as a railroad conductor in road service.
 
@@ -4005,7 +4005,7 @@ The provisions of this section shall not apply to any railroad company which iss
 
 Any electric car operated in interurban service and any electric locomotive shall be equipped exclusively with laminated safety glass in the compartment of the motorman or engineer, or if there is no compartment, the window in front of the motorman shall be so equipped, if the following conditions concur:
 
-(a) The car or locomotive is built after the effective date of this section.&#x20;
+(a) The car or locomotive is built after the effective date of this section.
 
 (b) The car or locomotive is operated by an overhead wire.
 
@@ -4513,7 +4513,7 @@ As used in this chapter:
 
 (k) “Dormant elevator, dumbwaiter, or escalator” means an installation placed out of service as specified in ASME A17.1 and ASME A18.1.
 
-(<i>l</i>) “Elevator” means an installation defined as an “elevator” in ASME A17.1.
+(*l*) “Elevator” means an installation defined as an “elevator” in ASME A17.1.
 
 (m) “Conveyance inspector” means any conveyance safety inspector of the division or other conveyance inspector determined by the division to be qualified pursuant to this chapter.
 
@@ -4595,7 +4595,7 @@ Equipment not covered by this chapter includes the following:
 
 (k) Railroad car lifts or dumpers.
 
-(<i>l</i>) Line jacks, false cars, shafters, moving platforms, and similar equipment used for installing a conveyance by a contractor licensed in this state.
+(*l*) Line jacks, false cars, shafters, moving platforms, and similar equipment used for installing a conveyance by a contractor licensed in this state.
 
 <p class="history">Amended by Stats. 2004, Ch. 503, Sec. 2.   Effective January 1, 2005.</p>
 
@@ -5727,7 +5727,7 @@ The following steam boilers are not subject to this part:
 
 (a) Boilers under the jurisdiction or inspection of the United States Government, and all other boilers operated by employers not subject to Division 4 of this code.
 
-(b) Boilers on which the pressure does not exceed 15 pounds per square inch.&#x20;
+(b) Boilers on which the pressure does not exceed 15 pounds per square inch.
 
 (c) Automobile boilers and boilers on road motor vehicles.
 
@@ -5859,7 +5859,7 @@ External inspection shall be made of all boilers at the time of the internal ins
 
 ### [7683.](../../../src/law/us-ca/LAB/7683.xml "LAB7683.19801279")
 
-(a) If a tank or boiler is found to be in a safe condition for operation, a permit shall be issued by or on behalf of the division for its operation.&#x20;
+(a) If a tank or boiler is found to be in a safe condition for operation, a permit shall be issued by or on behalf of the division for its operation.
 
 (b) In the case of a tank, the permit shall continue in effect for not longer than five years, except for any tank specified in subdivision (b) of [Section 7681][LAB 7681].
 
@@ -5989,7 +5989,7 @@ The division shall not charge an inspection fee where an inspection is made by a
 
 As used in this chapter, the following terms shall have the meaning therein given them.
 
-(a) “Small tank” shall mean any tank 1,200 gallons water capacity or less.&#x20;
+(a) “Small tank” shall mean any tank 1,200 gallons water capacity or less.
 
 (b) “Large tank” shall mean any tank of more than 1,200 gallons water capacity.
 
@@ -6411,7 +6411,7 @@ The division or a public entity shall not issue the original certificate of insp
 
 (a) The division shall fix and collect all fees necessary to cover the cost of administering this part. Fees shall be charged to a person or entity receiving the division’s services as provided by this part, as set out in regulations adopted pursuant to this part, including, but not limited to, approvals, determinations, permits, investigations, inspections and reinspections, certifications and recertifications, receipt and review of certificates, and reports and inspections. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this part. All fees collected by the division under this section shall be deposited into the Occupational Safety and Health Fund to support the division’s portable amusement ride inspection program.
 
-(b) Any fees required pursuant to this section shall be set forth in regulations. For the 2016–17 fiscal year, those regulations shall be adopted as emergency regulations. These emergency regulations shall not be subject to the review and approval of the Office of Administrative Law pursuant to the rulemaking provisions of the Administrative Procedure Act provided for in Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code. These emergency regulations shall become effective immediately upon filing with the Secretary of State.&#x20;
+(b) Any fees required pursuant to this section shall be set forth in regulations. For the 2016–17 fiscal year, those regulations shall be adopted as emergency regulations. These emergency regulations shall not be subject to the review and approval of the Office of Administrative Law pursuant to the rulemaking provisions of the Administrative Procedure Act provided for in Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code. These emergency regulations shall become effective immediately upon filing with the Secretary of State.
 
 (c) The division shall annually prepare and post on its Internet Web site a report summarizing all inspections of amusement rides and accidents occurring on amusement rides. This report may contain route location information submitted to the division by permit applicants.
 
@@ -6511,7 +6511,7 @@ Nothing contained in this part shall prevent cities, counties, and cities and co
 
 (d) A division inspector may inspect an amusement ride upon receipt of the report of an incident.
 
-&#x20;(e) Whenever a state, county, or local fire or police agency is called to an accident involving an amusement ride covered by this part in which a serious injury or illness, or death occurs, the nearest office of the division shall be notified by telephone immediately by the responding agency.
+(e) Whenever a state, county, or local fire or police agency is called to an accident involving an amusement ride covered by this part in which a serious injury or illness, or death occurs, the nearest office of the division shall be notified by telephone immediately by the responding agency.
 
 <p class="history">Amended by Stats. 2007, Ch. 478, Sec. 2.   Effective January 1, 2008.</p>
 
@@ -6519,11 +6519,11 @@ Nothing contained in this part shall prevent cities, counties, and cities and co
 
 ## [7915.](../../../src/law/us-ca/LAB/7915.xml "LAB7915.20074783")
 
-&#x20;(a) Any owner or operator of any amusement ride who fails to comply with any provision of this part or any rule, regulation, or safety order adopted pursuant to this part shall be guilty of a misdemeanor.
+(a) Any owner or operator of any amusement ride who fails to comply with any provision of this part or any rule, regulation, or safety order adopted pursuant to this part shall be guilty of a misdemeanor.
 
 (b) Whenever an owner or operator of any amusement ride fails to pay any fee required under [Section 7904][LAB 7904] within 60 days after notification, the owner or operator shall pay, in addition to the fee required, a penalty fee equal to 100 percent of the required fee. For purposes of this section, the date of the invoice shall be considered the date of notification.
 
-&#x20;(c) The division shall not issue any permit to any owner or operator of any amusement ride who fails to pay any fee until the fee is paid.
+(c) The division shall not issue any permit to any owner or operator of any amusement ride who fails to pay any fee until the fee is paid.
 
 <p class="history">Amended by Stats. 2007, Ch. 478, Sec. 3.   Effective January 1, 2008.</p>
 
@@ -6645,7 +6645,7 @@ This part does not apply to any of the following:
 
 (e) For the purposes of satisfying this section, a qualified safety inspector shall meet the requirements in subdivision (c) of [Section 7921][LAB 7921] and shall be certified by the division. A qualified safety inspector shall be recertified every two years following his or her initial certification. A qualified safety inspector may be an in-house, full-time safety inspector of the owner of the permanent amusement ride, an employee or agent of the insurance underwriter or insurance broker of the permanent amusement ride, an employee or agent of the manufacturer of the amusement ride, or an independent consultant or contractor.
 
-(f) The owner of a permanent amusement ride shall maintain all of the records necessary to demonstrate that the requirements of this section have been met, including, but not limited to, employee training records, maintenance, repair, and inspection records for each permanent amusement ride, and records of accidents of which the operator has knowledge, that resulted from the failure, malfunction, or operation of a permanent amusement ride and that required medical service other than ordinary first aid, and shall make those records available to a division inspector upon request. The owner shall make those records available for inspection by the division during normal business hours at the owner’s permanent place of business. The owner or representative of the owner may be present when the division inspects the records. The division shall conduct an inspection of the operation of each ride at the permanent amusement park in conjunction with an inspection of records conducted pursuant to this subdivision, except that the division is not required to conduct an operational inspection of a ride pursuant to this subdivision if a qualified safety inspector employed by the division has already inspected the operation of that ride in connection with the execution of the current annual certificate of compliance pursuant to subdivision (a).&#x20;
+(f) The owner of a permanent amusement ride shall maintain all of the records necessary to demonstrate that the requirements of this section have been met, including, but not limited to, employee training records, maintenance, repair, and inspection records for each permanent amusement ride, and records of accidents of which the operator has knowledge, that resulted from the failure, malfunction, or operation of a permanent amusement ride and that required medical service other than ordinary first aid, and shall make those records available to a division inspector upon request. The owner shall make those records available for inspection by the division during normal business hours at the owner’s permanent place of business. The owner or representative of the owner may be present when the division inspects the records. The division shall conduct an inspection of the operation of each ride at the permanent amusement park in conjunction with an inspection of records conducted pursuant to this subdivision, except that the division is not required to conduct an operational inspection of a ride pursuant to this subdivision if a qualified safety inspector employed by the division has already inspected the operation of that ride in connection with the execution of the current annual certificate of compliance pursuant to subdivision (a).
 
 (g) Upon receipt of a certificate of compliance, the division shall notify the owner of the permanent amusement ride or rides for which a certificate is submitted whether the certificate meets all the requirements of this section, and if not, what requirements must still be met.
 
@@ -7751,7 +7751,7 @@ As used in this part:
 
 (3) Completion of an OSHA 30-hour training for general industry.
 
-(<i>l</i>) “Specific risk assessment” means a risk assessment for identified high-risk activities or situations prepared in accordance with [Section 9152.5][LAB 9152.5].
+(*l*) “Specific risk assessment” means a risk assessment for identified high-risk activities or situations prepared in accordance with [Section 9152.5][LAB 9152.5].
 
 <p class="history">Added by Stats. 2023, Ch. 56, Sec. 3.   (SB 132)   Effective July 10, 2023.   Operative January 1, 2025, pursuant to Section 9161.</p>
 
@@ -7973,27 +7973,27 @@ For purposes of this part, the following definitions apply:
 
 (e) “Entertainment events vendor” means a private employer that contracts to set up, operate, or tear down a live event and includes any subcontractor employer involved in the event’s setting up, operation, or tearing down.
 
-(f) “Entertainment Services and Technology Association” means the nonprofit trade association based in North America for the entertainment technology industry that develops standards for entertainment crafts through an accredited American National Standards Institute technical standards program.&#x20;
+(f) “Entertainment Services and Technology Association” means the nonprofit trade association based in North America for the entertainment technology industry that develops standards for entertainment crafts through an accredited American National Standards Institute technical standards program.
 
 (g) “Entertainment Technician Certification Program” means the industry and labor nongovernmental program of the Entertainment Services and Technology Association that grants certification to a worker who has demonstrated mastery as an entertainment technician.
 
 (h) “Heads of departments” and “leads” means any worker that leads, supervises, or directs one or more workers in that same occupation and is employed in an occupation that may be certified by the Entertainment Technician Certification Program.
 
-(i) “Cal/OSHA-10” means a 10-hour course offered by a training provider that is authorized by an OSHA Training Institute Education Center to provide the course.&#x20;
+(i) “Cal/OSHA-10” means a 10-hour course offered by a training provider that is authorized by an OSHA Training Institute Education Center to provide the course.
 
 (j) “OSHA-10” means the United States Department of Labor’s Occupational Safety and Health Administration’s 10-hour course on workplace health and safety.
 
 (k) “OSHA-10/General Entertainment Safety” means the United States Department of Labor’s Occupational Safety and Health Administration’s 10-hour course on workplace health and safety specific to the entertainment and exhibition industries.
 
-(<i>l</i>) “Cal/OSHA-30” means a 30-hour course offered by a training provider that is authorized by an OSHA Training Institute Education Center to provide the course.&#x20;
+(*l*) “Cal/OSHA-30” means a 30-hour course offered by a training provider that is authorized by an OSHA Training Institute Education Center to provide the course.
 
 (m) “OSHA-30” means the United States Department of Labor’s Occupational Safety and Health Administration’s 30-hour course on workplace health and safety.
 
 (n) “OSHA-30/General Entertainment Safety” means the United States Department of Labor’s Occupational Safety and Health Administration’s 30-hour course on workplace health and safety specific to the entertainment and exhibition industries.
 
-(o) “Public events venue” means a state-operated fairground, county fairground, state park, California State University, University of California, or auxiliary organization-run facility that hosts live events.&#x20;
+(o) “Public events venue” means a state-operated fairground, county fairground, state park, California State University, University of California, or auxiliary organization-run facility that hosts live events.
 
-(p) “Operate” means to operate effects on an event set, including, but not limited to, lighting, sound, pyrotechnics, machinery, electrical apparatus, scenery, audiovisual, or rigging.&#x20;
+(p) “Operate” means to operate effects on an event set, including, but not limited to, lighting, sound, pyrotechnics, machinery, electrical apparatus, scenery, audiovisual, or rigging.
 
 (q) “Skilled and trained workforce” has the same meaning as defined in [Section 2601 of the Public Contract Code][PCC 2601].
 

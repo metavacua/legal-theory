@@ -204,7 +204,7 @@ Except as otherwise provided, the provisions of Divisions 4 and 4.5 of this code
 
 ### [60.5.](../../../src/law/us-ca/LAB/60.5.xml "LAB60.5.197972")
 
-(a) The provisions of Part 1 of Division 5 of this code shall be administered and enforced by the department through the Division of Occupational Safety and Health, subject to the direction of the director pursuant to [Section 50.7][LAB 50.7].&#x20;
+(a) The provisions of Part 1 of Division 5 of this code shall be administered and enforced by the department through the Division of Occupational Safety and Health, subject to the direction of the director pursuant to [Section 50.7][LAB 50.7].
 
 (b) The Division of Occupational Safety and Health succeeds to, and is vested with, all of the powers, duties, purposes, responsibilities, and jurisdiction of the Division of Industrial Safety, which is hereby abolished, and any other jurisdiction conferred by law.
 
@@ -326,7 +326,7 @@ The department may expend money appropriated for the administration of the provi
 
 ### [62.8.](../../../src/law/us-ca/LAB/62.8.xml "LAB62.8.20132835")
 
-Five million dollars (\$5,000,000) is hereby appropriated for transfer by the State Controller upon order of the Director of Finance from the Cal-OSHA Targeted Inspection and Consultation Fund as a loan to the State Public Works Enforcement Fund. This loan shall be repaid to the Occupational Safety and Health Fund by June 30, 2015. This loan shall be repaid with interest calculated at the rate earned by the Pooled Money Investment Account at the time of the transfer.&#x20;
+Five million dollars (\$5,000,000) is hereby appropriated for transfer by the State Controller upon order of the Director of Finance from the Cal-OSHA Targeted Inspection and Consultation Fund as a loan to the State Public Works Enforcement Fund. This loan shall be repaid to the Occupational Safety and Health Fund by June 30, 2015. This loan shall be repaid with interest calculated at the rate earned by the Pooled Money Investment Account at the time of the transfer.
 
 <p class="history">Added by Stats. 2013, Ch. 28, Sec. 35.   (SB 71)   Effective June 27, 2013.</p>
 
@@ -750,7 +750,7 @@ When the division determines that an employer has violated [Section 226.2][LAB 2
 
 (e) Unless the lien is satisfied or released, a lien under this section shall continue until 10 years from the date of its creation. The lien may be renewed for additional periods of 10 years by recording a renewal of certificate of lien or a copy of a renewed judgment at any time prior to its expiration.
 
-(f) The provisions of Section 697.410 of the Code of Civil Procedure shall apply to a lien created under this section as if the lien had been created by a recorded abstract of a money judgment or certified copy of a money judgment.&#x20;
+(f) The provisions of Section 697.410 of the Code of Civil Procedure shall apply to a lien created under this section as if the lien had been created by a recorded abstract of a money judgment or certified copy of a money judgment.
 
 <p class="history">Added by Stats. 2021, Ch. 335, Sec. 1.   (SB 572)   Effective January 1, 2022.</p>
 
@@ -1352,7 +1352,7 @@ For purposes of this chapter, all of the following definitions shall apply:
 
 (b) “Director” means the Director of Industrial Relations.
 
-(c) “Registered” means registered with the Division of Apprenticeship Standards.&#x20;
+(c) “Registered” means registered with the Division of Apprenticeship Standards.
 
 (d) “Unit” means the Women in Construction Priority Unit.
 
@@ -1562,7 +1562,7 @@ The Division of Labor Standards Enforcement shall do all of the following:
 
 ### [108.6.](../../../src/law/us-ca/LAB/108.6.xml "LAB108.6.20265443")
 
-(a) This chapter shall apply to any applications received on or before July 1, 2028. The Labor Commissioner shall have continuing authority under this chapter to perform any necessary action on such applications received, including, but not limited to, approving the applications, denying the applications, and participating in any hearings regarding the denial of those applications.&#x20;
+(a) This chapter shall apply to any applications received on or before July 1, 2028. The Labor Commissioner shall have continuing authority under this chapter to perform any necessary action on such applications received, including, but not limited to, approving the applications, denying the applications, and participating in any hearings regarding the denial of those applications.
 
 (b) This chapter shall remain in effect until July 1, 2029, and as of that date is repealed, unless an appropriation by the Legislature was not authorized pursuant to Section 7192.6.
 
@@ -1906,7 +1906,7 @@ These reports shall not identify the particular claim file that resulted in a pa
 
 (3) Discharged or administered compensation obligations in a dishonest manner.
 
-(4) Discharged or administered compensation obligations in a manner as to cause injury to the public or those dealing with the employer or insurer.&#x20;
+(4) Discharged or administered compensation obligations in a manner as to cause injury to the public or those dealing with the employer or insurer.
 
 Any employer, insurer, or third-party administrator that fails to meet the full compliance audit performance standards in two consecutive full compliance audits shall be rebuttably presumed to have engaged in a general business practice of discharging and administering its compensation obligations in a manner causing injury to those dealing with it.
 
@@ -1952,7 +1952,7 @@ The superior court in and for the county in which any proceeding is held by the 
 
 It is the declared policy of this state that there should not be discrimination against workers who are injured in the course and scope of their employment.
 
-(1) Any employer who discharges, or threatens to discharge, or in any manner discriminates against any employee because he or she has filed or made known his or her intention to file a claim for compensation with his or her employer or an application for adjudication, or because the employee has received a rating, award, or settlement, is guilty of a misdemeanor and the employee’s compensation shall be increased by one-half, but in no event more than ten thousand dollars (\$10,000), together with costs and expenses not in excess of two hundred fifty dollars (\$250). Any such employee shall also be entitled to reinstatement and reimbursement for lost wages and work benefits caused by the acts of the employer.&#x20;
+(1) Any employer who discharges, or threatens to discharge, or in any manner discriminates against any employee because he or she has filed or made known his or her intention to file a claim for compensation with his or her employer or an application for adjudication, or because the employee has received a rating, award, or settlement, is guilty of a misdemeanor and the employee’s compensation shall be increased by one-half, but in no event more than ten thousand dollars (\$10,000), together with costs and expenses not in excess of two hundred fifty dollars (\$250). Any such employee shall also be entitled to reinstatement and reimbursement for lost wages and work benefits caused by the acts of the employer.
 
 (2) Any insurer that advises, directs, or threatens an insured under penalty of cancellation or a raise in premium or for any other reason, to discharge an employee because he or she has filed or made known his or her intention to file a claim for compensation with his or her employer or an application for adjudication, or because the employee has received a rating, award, or settlement, is guilty of a misdemeanor and subject to the increased compensation and costs provided in paragraph (1).
 
@@ -2236,7 +2236,7 @@ The process of sharing information with regard to applicants for and recipients 
 
 If the evaluator does not meet any one of these criteria, the administrative director may, in his or her discretion, reappoint or deny reappointment according to regulations adopted by the administrative director. A physician who does not currently meet the requirements for initial appointment or who has been terminated under subdivision (e) because his or her license has been revoked or terminated by the licensing authority shall not be reappointed.
 
-(e) The administrative director may, in his or her discretion, suspend or terminate a qualified medical evaluator during his or her term of appointment without a hearing as provided under subdivision (k) or (<i>l</i>) whenever either of the following conditions occurs:
+(e) The administrative director may, in his or her discretion, suspend or terminate a qualified medical evaluator during his or her term of appointment without a hearing as provided under subdivision (k) or (*l*) whenever either of the following conditions occurs:
 
 (1) The evaluator’s license to practice in California has been suspended by the relevant licensing authority so as to preclude practice, or has been revoked or terminated by the licensing authority.
 
@@ -2296,7 +2296,7 @@ If the evaluator does not meet any one of these criteria, the administrative dir
 
 (6) Any additional medical or professional standards that a medical evaluator shall meet as a condition of appointment, reappointment, or maintenance in the status of a medical evaluator.
 
-(k) Except as provided in this subdivision, the administrative director may, in his or her discretion, suspend or terminate the privilege of a physician to serve as a qualified medical evaluator if the administrative director, after hearing pursuant to subdivision (<i>l</i>), determines, based on substantial evidence, that a qualified medical evaluator:
+(k) Except as provided in this subdivision, the administrative director may, in his or her discretion, suspend or terminate the privilege of a physician to serve as a qualified medical evaluator if the administrative director, after hearing pursuant to subdivision (*l*), determines, based on substantial evidence, that a qualified medical evaluator:
 
 (1) Has violated any material statutory or administrative duty.
 
@@ -2316,7 +2316,7 @@ A hearing shall not be required prior to the suspension or termination of a phys
 
 (B) Had his or her license to practice in California suspended by the relevant licensing authority so as to preclude practice, or had the license revoked or terminated by the licensing authority.
 
-(<i>l</i>) The administrative director shall cite the qualified medical evaluator for a violation listed in subdivision (k) and shall set a hearing on the alleged violation within 30 days of service of the citation on the qualified medical evaluator. In addition to the authority to terminate or suspend the qualified medical evaluator upon finding a violation listed in subdivision (k), the administrative director may, in his or her discretion, place a qualified medical evaluator on probation subject to appropriate conditions, including ordering continuing education or training. The administrative director shall report to the appropriate licensing board the name of any qualified medical evaluator who is disciplined pursuant to this subdivision.
+(*l*) The administrative director shall cite the qualified medical evaluator for a violation listed in subdivision (k) and shall set a hearing on the alleged violation within 30 days of service of the citation on the qualified medical evaluator. In addition to the authority to terminate or suspend the qualified medical evaluator upon finding a violation listed in subdivision (k), the administrative director may, in his or her discretion, place a qualified medical evaluator on probation subject to appropriate conditions, including ordering continuing education or training. The administrative director shall report to the appropriate licensing board the name of any qualified medical evaluator who is disciplined pursuant to this subdivision.
 
 (m) The administrative director shall terminate from the list of medical evaluators any physician where licensure has been terminated by the relevant licensing board, or who has been convicted of a misdemeanor or felony related to the conduct of his or her medical practice, or of a crime of moral turpitude. The administrative director shall suspend or terminate as a medical evaluator any physician who has been suspended or placed on probation by the relevant licensing board. If a physician is suspended or terminated as a qualified medical evaluator under this subdivision, a report prepared by the physician that is not complete, signed, and furnished to one or more of the parties prior to the date of conviction or action of the licensing board, whichever is earlier, shall not be admissible in any proceeding before the appeals board nor shall there be any liability for payment for the report and any expense incurred by the physician in connection with the report.
 
@@ -2422,7 +2422,7 @@ A hearing shall not be required prior to the suspension or termination of a phys
 
 (A) Each physician who is a member of the group provides substantially the full range of services that the physician routinely provides, including medical care, consultation, diagnosis, or treatment, through the joint use of shared office space, facilities, equipment, and personnel.
 
-(B) Substantially all of the services of the physicians who are members of the group are provided through the group and are billed in the name of the group and amounts so received are treated as receipts of the group, and except that in the case of multispecialty clinics, as defined in subdivision (<i>l</i>) of [Section 1206 of the Health and Safety Code][HSC 1206], physician services are billed in the name of the multispecialty clinic and amounts so received are treated as receipts of the multispecialty clinic.
+(B) Substantially all of the services of the physicians who are members of the group are provided through the group and are billed in the name of the group and amounts so received are treated as receipts of the group, and except that in the case of multispecialty clinics, as defined in subdivision (*l*) of [Section 1206 of the Health and Safety Code][HSC 1206], physician services are billed in the name of the multispecialty clinic and amounts so received are treated as receipts of the multispecialty clinic.
 
 (C) The overhead expenses of, and the income from, the practice are distributed in accordance with methods previously determined by members of the group.
 
@@ -2498,7 +2498,7 @@ The prohibition of [Section 139.3][LAB 139.3] shall not apply to or restrict any
 
 (e) The prohibition of [Section 139.3][LAB 139.3] shall not apply to any service for a specific patient that is performed within, or goods that are supplied by, a physician’s office, or the office of a group practice. Further, the provisions of [Section 139.3][LAB 139.3] shall not alter, limit, or expand a physician’s ability to deliver, or to direct or supervise the delivery of, in-office goods or services according to the laws, rules, and regulations governing his or her scope of practice. With respect to diagnostic imaging services performed with equipment that, when new, had a commercial retail price of four hundred thousand dollars (\$400,000) or more, or for physical therapy services, or for psychometric testing that exceeds the routine screening battery protocols, with a time limit of two to five hours, established by the administrative director, the referring physician obtains a service preauthorization from the insurer or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
 
-(f) The prohibition of [Section 139.3][LAB 139.3] shall not apply where the physician is in a group practice as defined in [Section 139.3][LAB 139.3] and refers a person for services specified in [Section 139.3][LAB 139.3] to a multispecialty clinic, as defined in subdivision (<i>l</i>) of [Section 1206 of the Health and Safety Code][HSC 1206]. For diagnostic imaging services performed with equipment that, when new, had a commercial retail price of four hundred thousand dollars (\$400,000) or more, or physical therapy services, or psychometric testing that exceeds the routine screening battery protocols, with a time limit of two to five hours, established by the administrative director, performed at the multispecialty facility, the referring physician shall obtain a service preauthorization from the insurer or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
+(f) The prohibition of [Section 139.3][LAB 139.3] shall not apply where the physician is in a group practice as defined in [Section 139.3][LAB 139.3] and refers a person for services specified in [Section 139.3][LAB 139.3] to a multispecialty clinic, as defined in subdivision (*l*) of [Section 1206 of the Health and Safety Code][HSC 1206]. For diagnostic imaging services performed with equipment that, when new, had a commercial retail price of four hundred thousand dollars (\$400,000) or more, or physical therapy services, or psychometric testing that exceeds the routine screening battery protocols, with a time limit of two to five hours, established by the administrative director, performed at the multispecialty facility, the referring physician shall obtain a service preauthorization from the insurer or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
 
 (g) The requirement for preauthorization in Sections (c), (e), and (f) shall not apply to a patient for whom the physician or group accepts payment on a capitated risk basis.
 
@@ -2614,7 +2614,7 @@ The prohibition of [Section 139.3][LAB 139.3] shall not apply to or restrict any
 
 (d) Proceedings to determine whether a violation of this section has occurred shall be conducted pursuant to Chapter 4 (commencing with Section 11370) of Part 1 of Division 3 of Title 2 of the Government Code.
 
-(e) The administrative director shall adopt regulations governing advertising by physicians with respect to industrial injuries or illnesses.&#x20;
+(e) The administrative director shall adopt regulations governing advertising by physicians with respect to industrial injuries or illnesses.
 
 (f) Subdivision (a) shall not be construed to alter the application of [Section 651 of the Business and Professions Code][BPC 651].
 

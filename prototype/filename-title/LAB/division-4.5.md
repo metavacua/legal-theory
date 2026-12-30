@@ -171,7 +171,7 @@ The state, acting by or through any state agency, or when the consent of the opp
 
 In acting as arbitrator, the appeals board has all the powers which it has in compensation cases, and its findings and award upon an arbitration have the same conclusiveness and are subject to the same mode of reopening, review, and enforcement as in compensation cases.
 
-No fee or cost shall be charged by the appeals board for acting as arbitrator.&#x20;
+No fee or cost shall be charged by the appeals board for acting as arbitrator.
 
 <p class="history">Amended by Stats. 1965, Ch. 1513.</p>
 

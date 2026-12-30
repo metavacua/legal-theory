@@ -438,7 +438,7 @@ The inclusion of acupuncturists in [Section 3209.3][LAB 3209.3] does not imply a
 
 #### [3209.11.](../../../src/law/us-ca/LAB/3209.11.xml "LAB3209.11.20226093")
 
-(a) An employer, workers’ compensation insurer, self-insured employer, or agent of an employer, insurer, or self-insured employer may provide an employee with access to the services of a licensed clinical social worker acting within their scope of practice.&#x20;
+(a) An employer, workers’ compensation insurer, self-insured employer, or agent of an employer, insurer, or self-insured employer may provide an employee with access to the services of a licensed clinical social worker acting within their scope of practice.
 
 (b) Medical provider networks may add licensed clinical social workers to the physician providers listing in the networks established or modified pursuant to [Section 4616][LAB 4616].
 
@@ -822,7 +822,7 @@ This section shall only apply to lifeguards employed for more than three consecu
 
 #### [3212.12.](../../../src/law/us-ca/LAB/3212.12.xml "LAB3212.12.20028761")
 
-(a) This section applies to peace officers, as defined in subdivision (b) of [Section 830.1 of the Penal Code][PEN 830.1], subdivisions (e), (f), and (g) of [Section 830.2 of the Penal Code][PEN 830.2], and corpsmembers, as defined by [Section 14302 of the Public Resources Code][PRC 14302], and other employees at the California Conservation Corps classified as any of the following:&#x20;
+(a) This section applies to peace officers, as defined in subdivision (b) of [Section 830.1 of the Penal Code][PEN 830.1], subdivisions (e), (f), and (g) of [Section 830.2 of the Penal Code][PEN 830.2], and corpsmembers, as defined by [Section 14302 of the Public Resources Code][PRC 14302], and other employees at the California Conservation Corps classified as any of the following:
 
 <table class="convertedTable" id="id_8D781351-C1B9-4FE1-A81B-8C3FECDDA991"><colgroup><col width="311.0"/><col width="104.0"/></colgroup><tbody><tr><td valign="bottom"><p class="Left10Point">Title</p></td><td valign="bottom"><p class="Center10Point">Class</p></td></tr><tr><td><p class="Left10Point">Backcounty Trails Camp Supervisor,</p><p class="HangingIndent1">California Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 1030</p></td></tr><tr><td><p class="Left10Point">Conservationist I, California</p><p class="HangingIndent1">Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 1029</p></td></tr><tr><td><p class="Left10Point">Conservationist II, California</p><p class="HangingIndent1">Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 1003</p></td></tr><tr><td><p class="Left10Point">Conservationist II, Nursery</p><p class="HangingIndent1">California Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 7370</p></td></tr></tbody></table>
 
@@ -888,9 +888,9 @@ Except as otherwise permitted by law, any person acting individually or through 
 
 #### [3217.](../../../src/law/us-ca/LAB/3217.xml "LAB3217.19958864")
 
-(a) [Section 3215][LAB 3215] shall not be construed to prevent the recommendation of professional employment where that recommendation is not prohibited by the Rules of Professional Conduct of the State Bar.&#x20;
+(a) [Section 3215][LAB 3215] shall not be construed to prevent the recommendation of professional employment where that recommendation is not prohibited by the Rules of Professional Conduct of the State Bar.
 
-(b) [Section 3215][LAB 3215] shall not be construed to prohibit a public defender or assigned counsel from making known his or her availability as a criminal defense attorney to persons unable to afford legal counsel, whether or not those persons are in custody.&#x20;
+(b) [Section 3215][LAB 3215] shall not be construed to prohibit a public defender or assigned counsel from making known his or her availability as a criminal defense attorney to persons unable to afford legal counsel, whether or not those persons are in custody.
 
 (c) Any person who commits an act that violates both [Section 3215][LAB 3215] and either [Section 650 of the Business and Professions Code][BPC 650] or [Section 750 of the Insurance Code][INS 750] shall, upon conviction, have judgment and sentence imposed for only one violation for any act.
 
@@ -1290,7 +1290,7 @@ Notwithstanding Sections 3351 and 3352, juvenile traffic offenders pursuant to [
 
 Notwithstanding Sections 3351 and 3352, a ward of the juvenile court committed to a regional youth educational facility pursuant to Article 24.5 (commencing with Section 894), engaged in rehabilitative work without pay on public property within the jurisdiction of any governmental entity, including the federal government, shall, upon the adoption of a resolution of the board of supervisors declaring that such wards shall be deemed employees of the county for purposes of this division, be entitled to the workers’ compensation benefits provided by this division for injury sustained while in the performance of such public work project, provided:
 
-(a) That the ward shall not be entitled to any disability indemnity benefits.&#x20;
+(a) That the ward shall not be entitled to any disability indemnity benefits.
 
 (b) That in determining permanent disability benefits, average weekly earnings shall be taken at the minimum provided therefor in [Section 4453][LAB 4453].
 
@@ -1422,7 +1422,7 @@ For purposes of this subdivision, “dependents” means the inmate’s spouse o
 
 (2) For purposes of this subdivision, “dependents” means the patient’s spouse or children, including a patient’s former spouse due to divorce and the patient’s children from that marriage.
 
-(e) Notwithstanding any other provision of this division, a patient who is an employee, as defined in subdivision (h) of [Section 3351][LAB 3351], is eligible for supplemental job displacement benefits as defined in [Section 4658.7][LAB 4658.7].&#x20;
+(e) Notwithstanding any other provision of this division, a patient who is an employee, as defined in subdivision (h) of [Section 3351][LAB 3351], is eligible for supplemental job displacement benefits as defined in [Section 4658.7][LAB 4658.7].
 
 <p class="history">Added by Stats. 2019, Ch. 38, Sec. 34.   (SB 78)   Effective June 27, 2019.</p>
 
@@ -2346,7 +2346,7 @@ The director, an investigator for the Department of Insurance Fraud Bureau or it
 
 (a) Any employee, except an employee as defined in subdivision (d) of [Section 3351][LAB 3351], whose employer has failed to secure the payment of compensation as required by this division, or his or her dependents in case death has ensued, may, in addition to proceeding against his or her employer by civil action in the courts as provided in [Section 3706][LAB 3706], file his or her application with the appeals board for compensation and the appeals board shall hear and determine the application for compensation in like manner as in other claims and shall make the award to the claimant as he or she would be entitled to receive if the employer had secured the payment of compensation as required, and the employer shall pay the award in the manner and amount fixed thereby or shall furnish to the appeals board a bond, in any amount and with any sureties as the appeals board requires, to pay the employee the award in the manner and amount fixed thereby.
 
-(b) Notwithstanding this section or any other provision of this chapter except [Section 3708][LAB 3708], any person described in subdivision (d) of [Section 3351][LAB 3351] who is (1) engaged in household domestic service who is employed by one employer for over 52 hours per week, (2) engaged as a part-time gardener in connection with a private dwelling, if the number of hours devoted to the gardening work for any individual regularly exceeds 44 hours per month, or (3) engaged in casual employment where the work contemplated is to be completed in not less than 10 working days, without regard to the number of persons employed, and where the total labor cost of the work is not less than one hundred dollars (\$100) (which amount shall not include charges other than for personal services), shall be entitled, in addition to proceeding against his or her employer by civil action in the courts as provided in [Section 3706][LAB 3706], to file his or her application with the appeals board for compensation. The appeals board shall hear and determine the application for compensation in like manner as in other claims, and shall make the award to the claimant as he or she would be entitled to receive if the person’s employer had secured the payment of compensation as required, and the employer shall pay the award in the manner and amount fixed thereby, or shall furnish to the appeals board a bond, in any amount and with any sureties as the appeals board requires, to pay the employee the award in the manner and amount fixed thereby.&#x20;
+(b) Notwithstanding this section or any other provision of this chapter except [Section 3708][LAB 3708], any person described in subdivision (d) of [Section 3351][LAB 3351] who is (1) engaged in household domestic service who is employed by one employer for over 52 hours per week, (2) engaged as a part-time gardener in connection with a private dwelling, if the number of hours devoted to the gardening work for any individual regularly exceeds 44 hours per month, or (3) engaged in casual employment where the work contemplated is to be completed in not less than 10 working days, without regard to the number of persons employed, and where the total labor cost of the work is not less than one hundred dollars (\$100) (which amount shall not include charges other than for personal services), shall be entitled, in addition to proceeding against his or her employer by civil action in the courts as provided in [Section 3706][LAB 3706], to file his or her application with the appeals board for compensation. The appeals board shall hear and determine the application for compensation in like manner as in other claims, and shall make the award to the claimant as he or she would be entitled to receive if the person’s employer had secured the payment of compensation as required, and the employer shall pay the award in the manner and amount fixed thereby, or shall furnish to the appeals board a bond, in any amount and with any sureties as the appeals board requires, to pay the employee the award in the manner and amount fixed thereby.
 
 It is the intent of the Legislature that the amendments to this section by Chapter 17 of the Statutes of 1977, make no change in the law as it applied to those types of employees covered by this subdivision prior to the effective date of Chapter 1263 of the 1975 Regular Session.
 
@@ -2636,7 +2636,7 @@ If an employer desires to contest a penalty assessment order, the employer shall
 
 (b) When findings are made affirming or modifying a penalty assessment order after hearing, a certified copy of such order and a certified copy of such findings may be filed by the director in the office of the clerk of the superior court in any county in which the employer has property or in which the employer has or had a place of business. The clerk, immediately upon such filing, shall enter judgment for the state against the employer in the amount shown on the penalty assessment order or in the amount shown in the findings if the order has been modified.
 
-(c) A judgment entered pursuant to the provisions of this section may be filed by the clerk in a looseleaf book entitled “Special Judgments for State Uninsured Employers Fund.” Such judgment shall bear the same rate of interest and shall have the same effect as other judgments and be given the same preference allowed by law on other judgments rendered for claims for taxes. The clerk shall make no charge for the service provided by this section to be performed by him.&#x20;
+(c) A judgment entered pursuant to the provisions of this section may be filed by the clerk in a looseleaf book entitled “Special Judgments for State Uninsured Employers Fund.” Such judgment shall bear the same rate of interest and shall have the same effect as other judgments and be given the same preference allowed by law on other judgments rendered for claims for taxes. The clerk shall make no charge for the service provided by this section to be performed by him.
 
 <p class="history">Amended by Stats. 1980, Ch. 852.</p>
 
@@ -2708,7 +2708,7 @@ Any stop order or penalty assessment order may be personally served upon the emp
 
 (k) In the trial of the director’s action for damages, and in the allowance of his or her lien in an action by the employee, guardian, executor, personal representative, survivors, or heirs, the compensation paid from the Uninsured Employers Fund pursuant to an award as provided in [Section 3716][LAB 3716] is conclusively presumed to be reasonable in amount and to be proximately caused by the event or events which caused the employee’s injury or death.
 
-(<i>l</i>) In the action for damages the director shall be entitled to recover, if he or she prevails, the entire amount of the damages recoverable by the director pursuant to subdivision (a), regardless of whether the damages recoverable by the employee, guardian, conservator, personal representative, survivors, or heirs are of lesser amount.
+(*l*) In the action for damages the director shall be entitled to recover, if he or she prevails, the entire amount of the damages recoverable by the director pursuant to subdivision (a), regardless of whether the damages recoverable by the employee, guardian, conservator, personal representative, survivors, or heirs are of lesser amount.
 
 <p class="history">Amended by Stats. 1989, Ch. 461, Sec. 3.</p>
 
@@ -3542,7 +3542,7 @@ This article shall become operative for injuries occurring on and after January 
 
 (a) Upon determining that a treating physician’s report contains opinions that are the result of conjecture, are not supported by adequate evidence, or that indicate bias, the appeals board shall so notify the administrative director in writing in a manner he or she has specified.
 
-(b) If the administrative director believes that any treating physician’s reports show a pattern of unsupported opinions, he or she shall notify in writing the physician’s applicable licensing body of his or her findings.&#x20;
+(b) If the administrative director believes that any treating physician’s reports show a pattern of unsupported opinions, he or she shall notify in writing the physician’s applicable licensing body of his or her findings.
 
 <p class="history">Amended by Stats. 2003, Ch. 639, Sec. 22.   Effective January 1, 2004.</p>
 
@@ -4016,7 +4016,7 @@ The administrative director shall appoint at least two information and assistanc
 
 (e) The account shall terminate the payment of benefits to any employee who fails to cooperate fully in determining the responsible employer or insurance carrier.
 
-(f) The Asbestos Workers’ Account may, at any time, commence or join in proceedings before the Workers’ Compensation Appeals Board by filing an application on its own behalf. In any case in which the Asbestos Workers’ Account has been joined as a party or has filed an application on its own behalf, the Asbestos Workers’ Account shall have all of the rights and privileges of a party applicant.&#x20;
+(f) The Asbestos Workers’ Account may, at any time, commence or join in proceedings before the Workers’ Compensation Appeals Board by filing an application on its own behalf. In any case in which the Asbestos Workers’ Account has been joined as a party or has filed an application on its own behalf, the Asbestos Workers’ Account shall have all of the rights and privileges of a party applicant.
 
 <p class="history">Added by Stats. 1980, Ch. 1041.   Provisions inoperative January 1, 1989, as prescribed in Section 4418.</p>
 
@@ -4292,11 +4292,11 @@ Where the injury is caused by the serious and willful misconduct of the injured 
 
 (a) Where the injury results in death.
 
-(b) Where the injury results in a permanent disability of 70 percent or over.&#x20;
+(b) Where the injury results in a permanent disability of 70 percent or over.
 
 (c) Where the injury is caused by the failure of the employer to comply with any provision of law, or any safety order of the Division of Occupational Safety and Health, with reference to the safety of places of employment.
 
-(d) Where the injured employee is under 16 years of age at the time of injury.&#x20;
+(d) Where the injured employee is under 16 years of age at the time of injury.
 
 <p class="history">Amended by Stats. 1980, Ch. 676.</p>
 
@@ -4628,7 +4628,7 @@ Disclosure of peer review proceedings and records to the administrative director
 
 (3) Services under the plan are not being provided in accordance with the terms of a certified plan.
 
-(<i>l</i>) (1) When an injured employee requests chiropractic treatment for work-related injuries, the health care organization shall provide the injured worker with access to the services of a chiropractor pursuant to guidelines for chiropractic care established by paragraph (2). Within five working days of the employee’s request to see a chiropractor, the health care organization and any person or entity who directs the kind or manner of health care services for the plan shall refer an injured employee to an affiliated chiropractor for work-related injuries that are within the guidelines for chiropractic care established by paragraph (2). Chiropractic care rendered in accordance with guidelines for chiropractic care established pursuant to paragraph (2) shall be provided by duly licensed chiropractors affiliated with the plan.
+(*l*) (1) When an injured employee requests chiropractic treatment for work-related injuries, the health care organization shall provide the injured worker with access to the services of a chiropractor pursuant to guidelines for chiropractic care established by paragraph (2). Within five working days of the employee’s request to see a chiropractor, the health care organization and any person or entity who directs the kind or manner of health care services for the plan shall refer an injured employee to an affiliated chiropractor for work-related injuries that are within the guidelines for chiropractic care established by paragraph (2). Chiropractic care rendered in accordance with guidelines for chiropractic care established pursuant to paragraph (2) shall be provided by duly licensed chiropractors affiliated with the plan.
 
 (2) The health care organization shall establish guidelines for chiropractic care in consultation with affiliated chiropractors who are participants in the health care organization’s utilization review process for chiropractic care, which may include qualified medical evaluators knowledgeable in the treatment of chiropractic conditions. The guidelines for chiropractic care shall, at a minimum, explicitly require the referral of any injured employee who so requests to an affiliated chiropractor for the evaluation or treatment, or both, of neuromusculoskeletal conditions.
 
@@ -4774,7 +4774,7 @@ The above prohibition relating to discovery or testimony does not apply to the s
 
 This section shall not be construed to confer immunity from liability on any workers’ compensation health care organization. In any case in which, but for the enactment of the preceding provisions of this section, a cause of action would arise against an organization, the cause of action shall exist notwithstanding the provisions of this section.
 
-(<i>l</i>) Nothing in this chapter shall be construed to prevent an organization from utilizing subcommittees to participate in peer review activities, nor to prevent an organization from delegating the responsibilities required by subdivision (i) as it determines to be appropriate, to subcommittees including subcommittees composed of a majority of nonphysician health care providers licensed pursuant to the Business and Professions Code, as long as the organization controls the scope of authority delegated and may revoke all or part of this authority at any time. Persons who participate in the subcommittees shall be entitled to the same immunity from monetary liability and actions for civil damages as persons who participate in organization or provider peer review committees pursuant to subdivision (i).
+(*l*) Nothing in this chapter shall be construed to prevent an organization from utilizing subcommittees to participate in peer review activities, nor to prevent an organization from delegating the responsibilities required by subdivision (i) as it determines to be appropriate, to subcommittees including subcommittees composed of a majority of nonphysician health care providers licensed pursuant to the Business and Professions Code, as long as the organization controls the scope of authority delegated and may revoke all or part of this authority at any time. Persons who participate in the subcommittees shall be entitled to the same immunity from monetary liability and actions for civil damages as persons who participate in organization or provider peer review committees pursuant to subdivision (i).
 
 (m) Every organization shall have and shall demonstrate to the administrative director that it has all of the following:
 
@@ -4816,7 +4816,7 @@ This section shall not be construed to confer immunity from liability on any wor
 
 ##### [4600.7.](../../../src/law/us-ca/LAB/4600.7.xml "LAB4600.7.19982821")
 
-(a) The Workers’ Compensation Managed Care Fund is hereby created in the State Treasury for the administration of Sections 4600.3 and 4600.5 by the Division of Workers’ Compensation. The administrative director shall establish a schedule of fees and revenues to be charged to certified health care organizations and applicants for certification to fully fund the administration of these provisions and to repay amounts received as a loan from the General Fund. All fees and revenues shall be deposited in the Workers’ Compensation Managed Care Fund and shall be used when appropriated by the Legislature solely for the purpose of carrying out the responsibilities of the Division of Workers’ Compensation under [Section 4600.3][LAB 4600.3] or 4600.5.&#x20;
+(a) The Workers’ Compensation Managed Care Fund is hereby created in the State Treasury for the administration of Sections 4600.3 and 4600.5 by the Division of Workers’ Compensation. The administrative director shall establish a schedule of fees and revenues to be charged to certified health care organizations and applicants for certification to fully fund the administration of these provisions and to repay amounts received as a loan from the General Fund. All fees and revenues shall be deposited in the Workers’ Compensation Managed Care Fund and shall be used when appropriated by the Legislature solely for the purpose of carrying out the responsibilities of the Division of Workers’ Compensation under [Section 4600.3][LAB 4600.3] or 4600.5.
 
 (b) On and after July 1, 1998, no funds received as a loan from the General Fund shall be used to support the administration of Sections 4600.3 and 4600.5. The loan amount shall be repaid to the General Fund by assessing a surcharge on the enrollment fee for each of the next five fiscal years. In the event the surcharge does not produce sufficient revenue over this period, the surcharge shall be adjusted to fully repay the loan over the following three fiscal years, with the final assessment calculated by dividing the balance of the loan by the enrollees at the end of the final fiscal year.
 
@@ -5098,7 +5098,7 @@ A provider shall not be excluded from any list of contracted providers that is s
 
 (B) Identifies the contracting agent with whom the payor has a written agreement whereby the payor is not required to actively encourage employees to use the list of contracted providers pursuant to paragraph (5) of subdivision (b).
 
-(d)  For the purposes of this section, the following terms have the following meanings:
+\(d\)  For the purposes of this section, the following terms have the following meanings:
 
 (1) “Contracting agent” means an insurer licensed under the Insurance Code to provide workers’ compensation insurance, a health care service plan, including a specialized health care service plan, a preferred provider organization, or a self-insured employer, while engaged, for monetary or other consideration, in the act of selling, leasing, transferring, assigning, or conveying a provider or provider panel to provide health care services to employees for work-related injuries.
 
@@ -5122,7 +5122,7 @@ A provider shall not be excluded from any list of contracted providers that is s
 
 (E) Any entity exempt from licensure pursuant to [Section 1206 of the Health and Safety Code][HSC 1206].
 
-(e)  This section shall become operative on July 1, 2000.
+\(e\)  This section shall become operative on July 1, 2000.
 
 <p class="history">Amended by Stats. 2001, Ch. 159, Sec. 159.   Effective January 1, 2002.</p>
 
@@ -5236,7 +5236,7 @@ A provider shall not be excluded from any list of contracted providers that is s
 
 (k) A utilization review decision to modify or deny a treatment recommendation shall remain effective for 12 months from the date of the decision without further action by the employer with regard to a further recommendation by the same physician, or another physician within the requesting physician’s practice group, for the same treatment unless the further recommendation is supported by a documented change in the facts material to the basis of the utilization review decision.
 
-(<i>l</i>) Utilization review of a treatment recommendation shall not be required while the employer is disputing liability for injury or treatment of the condition for which treatment is recommended pursuant to [Section 4062][LAB 4062].
+(*l*) Utilization review of a treatment recommendation shall not be required while the employer is disputing liability for injury or treatment of the condition for which treatment is recommended pursuant to [Section 4062][LAB 4062].
 
 (m) If utilization review is deferred pursuant to subdivision (l), and it is finally determined that the employer is liable for treatment of the condition for which treatment is recommended, the time for the employer to conduct retrospective utilization review in accordance with paragraph (2) of subdivision (i) shall begin on the date the determination of the employer’s liability becomes final, and the time for the employer to conduct prospective utilization review shall commence from the date of the employer’s receipt of a treatment recommendation after the determination of the employer’s liability.
 
@@ -5734,7 +5734,7 @@ All medical-legal expenses for which the employer is liable shall, upon receipt 
 
 (2) The penalty provided for in paragraph (1) shall not apply if both of the following occur:
 
-&#x20;(A) The employer pays the provider that portion of his or her charges that do not exceed the amount deemed reasonable pursuant to subdivision (e) within 60 days of receipt of the report and itemized billing.
+(A) The employer pays the provider that portion of his or her charges that do not exceed the amount deemed reasonable pursuant to subdivision (e) within 60 days of receipt of the report and itemized billing.
 
 (B) The employer prevails.
 
@@ -5820,7 +5820,7 @@ The board and the administrative director may promulgate such reasonable rules a
 
 (f) Knowing failure to comply with the requirements of this section shall subject the physician to a civil penalty of up to one thousand dollars (\$1,000) for each violation to be assessed by a workers’ compensation judge or the appeals board. All civil penalties collected under this section shall be deposited in the Workers’ Compensation Administration Revolving Fund.
 
-(g) A physician who is assessed a civil penalty under this section may be terminated, suspended, or placed on probation as a qualified medical evaluator pursuant to subdivisions (k) and (<i>l</i>) of [Section 139.2][LAB 139.2].
+(g) A physician who is assessed a civil penalty under this section may be terminated, suspended, or placed on probation as a qualified medical evaluator pursuant to subdivisions (k) and (*l*) of [Section 139.2][LAB 139.2].
 
 (h) Knowing failure to comply with the requirements of this section shall subject the physician to contempt pursuant to the judicial powers vested in the appeals board.
 
@@ -6832,13 +6832,13 @@ Nothing in this article shall impair the right of the Attorney General or the De
 
 (b) For claims described in subdivision (a), all of the following provisions shall apply in lieu of Sections 4751, 4753, 4753.5, and 4754, as those sections were amended by the act that added this section:
 
-(1) If an employee who is permanently partially disabled receives a subsequent compensable injury resulting in additional permanent partial disability so that the degree of disability caused by the combination of both disabilities is greater than that which would have resulted from the subsequent injury alone, and the combined effect of the last injury and the previous disability or impairment is a permanent disability equal to 70 percent or more of total, they shall be paid in addition to the compensation due under this code for the permanent partial disability caused by the last injury compensation for the remainder of the combined permanent disability existing after the last injury as provided in this article; provided, that either (a) the previous disability or impairment affected a hand, an arm, a foot, a leg, or an eye, and the permanent disability resulting from the subsequent injury affects the opposite and corresponding member, and such latter permanent disability, when considered alone and without regard to, or adjustment for, the occupation or age of the employee, is equal to 5 percent or more of total, or (b) the permanent disability resulting from the subsequent injury, when considered alone and without regard to or adjustment for the occupation or the age of the employee, is equal to 35 percent or more of total.&#x20;
+(1) If an employee who is permanently partially disabled receives a subsequent compensable injury resulting in additional permanent partial disability so that the degree of disability caused by the combination of both disabilities is greater than that which would have resulted from the subsequent injury alone, and the combined effect of the last injury and the previous disability or impairment is a permanent disability equal to 70 percent or more of total, they shall be paid in addition to the compensation due under this code for the permanent partial disability caused by the last injury compensation for the remainder of the combined permanent disability existing after the last injury as provided in this article; provided, that either (a) the previous disability or impairment affected a hand, an arm, a foot, a leg, or an eye, and the permanent disability resulting from the subsequent injury affects the opposite and corresponding member, and such latter permanent disability, when considered alone and without regard to, or adjustment for, the occupation or age of the employee, is equal to 5 percent or more of total, or (b) the permanent disability resulting from the subsequent injury, when considered alone and without regard to or adjustment for the occupation or the age of the employee, is equal to 35 percent or more of total.
 
 (2) Such additional compensation is not in addition to but shall be reduced to the extent of any monetary payments received by the employee, from any source whatsoever, for or on account of such preexisting disability or impairment, except as to payments being made to the employee or to which they are entitled as a pension or other compensation for disability incurred in service in the Armed Forces of the United States, and except as to payments being made to the employee or to which the employee is entitled as assistance under the provisions of Chapter 2 (commencing with Section 11200), Chapter 3 (commencing with Section 12000), Chapter 4 (commencing with Section 12500), Chapter 5 (commencing with Section 13000), or Chapter 6 (commencing with Section 13500) of Part 3, or Part 5 (commencing with Section 17000), of Division 9 of the Welfare and Institutions Code, and excluding from such monetary payments received by the employee for or on account of such preexisting disability or impairment a sum equal to all sums reasonably and necessarily expended by the employee for or on account of attorney’s fees, costs, and expenses incidental to the recovery of such monetary payments.
 
-(3) In any hearing, investigation, or proceeding, the state shall be represented by the Attorney General, or the attorneys of the Department of Industrial Relations, as appointed by the director. Expenses incident to representation, including costs for investigation, medical examinations, other expert reports, fees for witnesses, and other necessary and proper expenses, but excluding the salary of any of the Attorney General’s deputies, shall be reimbursed from the Workers’ Compensation Administration Revolving Fund. No witness fees or fees for medical services shall exceed those fees prescribed by the appeals board for the same services in those cases where the appeals board, by rule, has prescribed fees. Reimbursement pursuant to this section shall be in addition to, and in augmentation of, any other appropriations made or funds available for the use or support of the legal representation.&#x20;
+(3) In any hearing, investigation, or proceeding, the state shall be represented by the Attorney General, or the attorneys of the Department of Industrial Relations, as appointed by the director. Expenses incident to representation, including costs for investigation, medical examinations, other expert reports, fees for witnesses, and other necessary and proper expenses, but excluding the salary of any of the Attorney General’s deputies, shall be reimbursed from the Workers’ Compensation Administration Revolving Fund. No witness fees or fees for medical services shall exceed those fees prescribed by the appeals board for the same services in those cases where the appeals board, by rule, has prescribed fees. Reimbursement pursuant to this section shall be in addition to, and in augmentation of, any other appropriations made or funds available for the use or support of the legal representation.
 
-(4) The appeals board shall fix and award the amounts of special additional compensation to be paid under this article, and shall direct the director, as trustee or administrator of SIBTF, to pay the additional compensation so awarded. Such additional compensation may be paid only from funds appropriated for such purpose. Out of any such appropriation the fund may reimburse itself for the cost of service rendered in payment of compensation awards pursuant to this article and maintenance of accounts and records pertaining thereto, which cost shall not exceed 5 percent of the amount of award paid.&#x20;
+(4) The appeals board shall fix and award the amounts of special additional compensation to be paid under this article, and shall direct the director, as trustee or administrator of SIBTF, to pay the additional compensation so awarded. Such additional compensation may be paid only from funds appropriated for such purpose. Out of any such appropriation the fund may reimburse itself for the cost of service rendered in payment of compensation awards pursuant to this article and maintenance of accounts and records pertaining thereto, which cost shall not exceed 5 percent of the amount of award paid.
 
 (c) Sections 4750, 4754.1, 4754.2, 4754.3, and 4757, as amended by the act that added this section, shall not apply to claims described in subdivision (a).
 
@@ -7414,9 +7414,9 @@ The appeals board may determine, and allow as liens against any sum to be paid a
 
 Where a lien claimant is reimbursed pursuant to subdivision (f) or (g) of [Section 4903][LAB 4903] or [Section 4903.1][LAB 4903.1], for benefits paid or services provided, the appeals board may award an attorney’s fee to the applicant’s attorney out of the lien claimant’s recovery if the appeals board determines that all of the following occurred:
 
-(a) The lien claimant received notice of all hearings following the filing of the lien and received notice of intent to award the applicant’s attorney a fee.&#x20;
+(a) The lien claimant received notice of all hearings following the filing of the lien and received notice of intent to award the applicant’s attorney a fee.
 
-(b) An attorney or other representative of the lien claimant did not participate in the proceedings before the appeals board with respect to the lien claim.&#x20;
+(b) An attorney or other representative of the lien claimant did not participate in the proceedings before the appeals board with respect to the lien claim.
 
 (c) There were bona fide issues respecting compensability, or respecting allowability of the lien, such that the services of an attorney were reasonably required to effectuate recovery on the claim of lien and were instrumental in effecting the recovery.
 
@@ -8310,7 +8310,7 @@ The schedule shall consist of a series of procedure codes, relative values, and 
 
 (c) In the event of a dispute between the provider and the employer, employee, or carrier concerning the fees charged, the provider may be allowed a reasonable fee for testimony if the provider testified pursuant to the employer’s or carrier’s subpoena and the judge or referee determines that the fee charged was reasonable and justified by extraordinary circumstances.
 
-(d) (1) No provider may request nor accept any compensation, including, but not limited to, any kind of remuneration, discount, rebate, refund, dividend, distribution, subsidy, or other form of direct or indirect payment, whether in money or otherwise, from any source for medical-legal expenses if such compensation is in addition to the fees authorized by this section. In addition to being subject to discipline pursuant to the provisions of subdivision (k) of [Section 139.2][LAB 139.2], any provider violating this subdivision is subject to disciplinary action by the appropriate licensing board.&#x20;
+(d) (1) No provider may request nor accept any compensation, including, but not limited to, any kind of remuneration, discount, rebate, refund, dividend, distribution, subsidy, or other form of direct or indirect payment, whether in money or otherwise, from any source for medical-legal expenses if such compensation is in addition to the fees authorized by this section. In addition to being subject to discipline pursuant to the provisions of subdivision (k) of [Section 139.2][LAB 139.2], any provider violating this subdivision is subject to disciplinary action by the appropriate licensing board.
 
 (2) This subdivision does not apply to medical-legal expenses for which the administrative director has not adopted a fee schedule.
 
@@ -8482,7 +8482,7 @@ Except as provided by sections 5402 and 5403, no claim to recover compensation u
 
 (A) You have a right to disagree with decisions affecting your claim.
 
-(B) To obtain important information about the workers’ compensation claims process and your rights and obligations, go to \[applicable Internet Web site(s)\], or contact an information and assistance (I\&A) officer of the state Division of Workers’ Compensation. You can also hear recorded information and a list of local I\&A offices by calling \[applicable information and assistance telephone number(s)\].
+(B) To obtain important information about the workers’ compensation claims process and your rights and obligations, go to \[applicable Internet Web site(s)\], or contact an information and assistance (I&A) officer of the state Division of Workers’ Compensation. You can also hear recorded information and a list of local I&A offices by calling \[applicable information and assistance telephone number(s)\].
 
 (C) You can consult an attorney. Most attorneys offer one free consultation. If you decide to hire an attorney, his or her fee will be taken out of some of your benefits. For names of workers’ compensation attorneys, call the State Bar of California at \[telephone number of the State Bar of California’s legal specialization program, or its equivalent\].
 
@@ -8736,7 +8736,7 @@ The purpose of this chapter is to assure truthful and adequate disclosure of all
 
 #### [5432.](../../../src/law/us-ca/LAB/5432.xml "LAB5432.19929041")
 
-(a) Any advertisement which solicits persons to file workers’ compensation claims or to engage or consult counsel or a medical care provider or clinic to consider a workers’ compensation claim in any newspaper, magazine, circular, form letter, or open publication, published, distributed, or circulated in this state, or on any billboard, card, label, transit advertisement or other written advertising medium shall state at the top or bottom on the front side or surface of the document in at least 12-point roman boldface type font, except for any billboard which shall be in type whose letters are 12 inches in height or any transit advertisement which shall be in type whose letters are seven inches in height and for any television announcement which shall be in 12-point roman boldface type font and appear in a dark background and remain on the screen for a minimum of five seconds and for any radio announcement which shall be read at an understandable pace with no loud music or sound effects, or both, to compete for the listener’s attention, the following:<p><h1>NOTICE</h1></p>
+<p>(a) Any advertisement which solicits persons to file workers’ compensation claims or to engage or consult counsel or a medical care provider or clinic to consider a workers’ compensation claim in any newspaper, magazine, circular, form letter, or open publication, published, distributed, or circulated in this state, or on any billboard, card, label, transit advertisement or other written advertising medium shall state at the top or bottom on the front side or surface of the document in at least 12-point roman boldface type font, except for any billboard which shall be in type whose letters are 12 inches in height or any transit advertisement which shall be in type whose letters are seven inches in height and for any television announcement which shall be in 12-point roman boldface type font and appear in a dark background and remain on the screen for a minimum of five seconds and for any radio announcement which shall be read at an understandable pace with no loud music or sound effects, or both, to compete for the listener’s attention, the following:<p><h1>NOTICE</h1></p></p>
 
 <p class="Boundary10"> Making a false or fraudulent workers’ compensation claim is a felony subject to up to 5 years in prison or a fine of up to $50,000 or double the value of the fraud, whichever is greater, or by both imprisonment and fine.</p>
 
@@ -8862,7 +8862,7 @@ Notwithstanding [Section 5401][LAB 5401], except where a claim form has been fil
 
 #### [5500.5.](../../../src/law/us-ca/LAB/5500.5.xml "LAB5500.5.198532620")
 
-(a) Except as otherwise provided in [Section 5500.6][LAB 5500.6], liability for occupational disease or cumulative injury claims filed or asserted on or after January 1, 1978, shall be limited to those employers who employed the employee during a period of four years immediately preceding either the date of injury, as determined pursuant to [Section 5412][LAB 5412], or the last date on which the employee was employed in an occupation exposing him or her to the hazards of the occupational disease or cumulative injury, whichever occurs first. Commencing January 1, 1979, and thereafter on the first day of January for each of the next two years, the liability period for occupational disease or cumulative injury shall be decreased by one year so that liability is limited in the following manner:&#x20;
+(a) Except as otherwise provided in [Section 5500.6][LAB 5500.6], liability for occupational disease or cumulative injury claims filed or asserted on or after January 1, 1978, shall be limited to those employers who employed the employee during a period of four years immediately preceding either the date of injury, as determined pursuant to [Section 5412][LAB 5412], or the last date on which the employee was employed in an occupation exposing him or her to the hazards of the occupational disease or cumulative injury, whichever occurs first. Commencing January 1, 1979, and thereafter on the first day of January for each of the next two years, the liability period for occupational disease or cumulative injury shall be decreased by one year so that liability is limited in the following manner:
 
 <table class="convertedTable" id="id_97668E0E-BF48-4D53-925D-954A23F9F567"><colgroup><col width="221.0"/><col width="126.0"/></colgroup><tbody><tr><td valign="bottom"><p class="Left10Point">For claims filed or<br/>asserted on or after:</p></td><td valign="bottom"><p class="Center10Point">The period shall be:</p></td></tr><tr><td><p class="Left10Point">January 1, 1979<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> three years</p></td></tr><tr><td><p class="Left10Point">January 1, 1980<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> two years</p></td></tr><tr><td><p class="Left10Point">January 1, 1981 and thereafter<span class="DottedLeaders"></span></p></td><td><p class="Center10Point">one year</p></td></tr></tbody></table>
 
@@ -9644,7 +9644,7 @@ The review by the court shall not be extended further than to determine, based u
 
 (c) The order, decision, or award was unreasonable.
 
-(d) The order, decision, or award was not supported by substantial evidence.&#x20;
+(d) The order, decision, or award was not supported by substantial evidence.
 
 (e) If findings of fact are made, such findings of fact support the order, decision, or award under review.
 

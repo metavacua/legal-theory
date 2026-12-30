@@ -48,7 +48,7 @@ The contract of employment is a contract by which one, who is called the employe
 
 There is a rebuttable presumption affecting the burden of proof that a worker performing services for which a license is required pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code, or who is performing such services for a person who is required to obtain such a license is an employee rather than an independent contractor. Proof of independent contractor status includes satisfactory proof of these factors:
 
-(a) That the individual has the right to control and discretion as to the manner of performance of the contract for services in that the result of the work and not the means by which it is accomplished is the primary factor bargained for.&#x20;
+(a) That the individual has the right to control and discretion as to the manner of performance of the contract for services in that the result of the work and not the means by which it is accomplished is the primary factor bargained for.
 
 (b) That the individual is customarily engaged in an independently established business.
 
@@ -176,7 +176,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 #### [2750.9.](../../../src/law/us-ca/LAB/2750.9.xml "LAB2750.9.20256591")
 
-(a) &#x2002;The Labor Commissioner and the Employment Development Department shall administer the Construction Trucking Employer Amnesty Program pursuant to which, notwithstanding any other law, an eligible construction contractor shall be relieved of liability for statutory or civil penalties associated with the misclassification of construction drivers as independent contractors, as provided by this program, if the eligible construction contractor executes a settlement agreement negotiated with, or approved by, the Labor Commissioner whereby the eligible construction contractor agrees to, among other things, properly classify all drivers performing construction work on its behalf as employees.
+(a) <span>&#x2002;</span>The Labor Commissioner and the Employment Development Department shall administer the Construction Trucking Employer Amnesty Program pursuant to which, notwithstanding any other law, an eligible construction contractor shall be relieved of liability for statutory or civil penalties associated with the misclassification of construction drivers as independent contractors, as provided by this program, if the eligible construction contractor executes a settlement agreement negotiated with, or approved by, the Labor Commissioner whereby the eligible construction contractor agrees to, among other things, properly classify all drivers performing construction work on its behalf as employees.
 
 (b) As used in this section, the following terms shall have the following meanings:
 
@@ -258,7 +258,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (i) The Labor Commissioner and the department may share any information necessary to carry out the program. Sharing information pursuant to this subdivision shall not constitute a waiver of any applicable confidentiality requirements and the party receiving the information shall be subject to any existing confidentiality requirements for that information.
 
-(j) (1)&#x2002;Notwithstanding any other law and pursuant to the program, an eligible construction contractor that executed and performed its obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any civil or statutory penalties under this code or the Unemployment Insurance Code resulting from the misclassification of employees, including, but not limited to, remedies available under subdivision (e) of [Section 226][LAB 226], that might have become due and payable for the time period covered by the settlement agreement, except for the following penalties:
+(j) (1)<span>&#x2002;</span>Notwithstanding any other law and pursuant to the program, an eligible construction contractor that executed and performed its obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any civil or statutory penalties under this code or the Unemployment Insurance Code resulting from the misclassification of employees, including, but not limited to, remedies available under subdivision (e) of [Section 226][LAB 226], that might have become due and payable for the time period covered by the settlement agreement, except for the following penalties:
 
 (A) A penalty assessed by the department under [Section 1128 of the Unemployment Insurance Code][UIC 1128] that is final on the date of the settlement agreement is executed, unless the penalty is reversed by the California Unemployment Insurance Appeals Board.
 
@@ -270,7 +270,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (ii) A criminal court proceeding has already been initiated against the eligible construction contractor.
 
-(2) (A)&#x2002;Notwithstanding any other law and pursuant to the program, an eligible construction contractor that executed and performed their obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any unpaid penalties or interest owed on unpaid penalties for which an eligible construction contractor may have been liable but that were not yet assessed by the department or by a court of competent jurisdiction on or before the date the settlement agreement was executed, pursuant to Sections 1112, 1112.5, 1126, and 1127 of the Unemployment Insurance Code for the tax reporting periods for which the settlement agreement is applicable, that may be owed as a result of the nonpayment of tax liabilities due to the misclassification of one or more construction drivers as independent contractors and the reclassification of these construction drivers as employees. Any penalties, and interest owed on penalties, established as a result of an assessment issued by the department or by a court of competent jurisdiction before the date the settlement agreement was executed shall not be waived pursuant to the program.
+(2) (A)<span>&#x2002;</span>Notwithstanding any other law and pursuant to the program, an eligible construction contractor that executed and performed their obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any unpaid penalties or interest owed on unpaid penalties for which an eligible construction contractor may have been liable but that were not yet assessed by the department or by a court of competent jurisdiction on or before the date the settlement agreement was executed, pursuant to Sections 1112, 1112.5, 1126, and 1127 of the Unemployment Insurance Code for the tax reporting periods for which the settlement agreement is applicable, that may be owed as a result of the nonpayment of tax liabilities due to the misclassification of one or more construction drivers as independent contractors and the reclassification of these construction drivers as employees. Any penalties, and interest owed on penalties, established as a result of an assessment issued by the department or by a court of competent jurisdiction before the date the settlement agreement was executed shall not be waived pursuant to the program.
 
 (B) For purposes of paragraph (1), state personal income taxes required to be withheld by [Section 13020 of the Unemployment Insurance Code][UIC 13020] and owed by the construction contractor pursuant to [Section 13070 of the Unemployment Insurance Code][UIC 13070] shall not be collected, if the eligible construction contractor issued an information return pursuant to Section 6041A of the Internal Revenue Code reporting payment or if the construction driver certifies that the state personal income tax has been paid or that the construction driver has reported to the Franchise Tax Board the payment against which the state personal income tax would have been imposed.
 
@@ -288,9 +288,9 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (B) If a construction driver does not accept the terms of a settlement agreement, the construction contractor shall be excused from performing their requirement under the settlement agreement to pay the amount acknowledged in the settlement agreement to be due to that construction driver.
 
-(m) (1)&#x2002;If the Labor Commissioner determines an eligible construction contractor violated or failed to perform any of their obligations under a settlement agreement, the Labor Commissioner may file a civil action to enforce the settlement agreement.
+(m) (1)<span>&#x2002;</span>If the Labor Commissioner determines an eligible construction contractor violated or failed to perform any of their obligations under a settlement agreement, the Labor Commissioner may file a civil action to enforce the settlement agreement.
 
-(2) (A)&#x2002;If the Labor Commissioner files a civil action seeking only recovery of the amounts due to construction drivers under the settlement agreement, the Labor Commissioner may obtain judicial enforcement by filing a petition for entry of judgment for the liabilities due and remaining pursuant to the settlement agreement.
+(2) (A)<span>&#x2002;</span>If the Labor Commissioner files a civil action seeking only recovery of the amounts due to construction drivers under the settlement agreement, the Labor Commissioner may obtain judicial enforcement by filing a petition for entry of judgment for the liabilities due and remaining pursuant to the settlement agreement.
 
 (B) After filing a petition pursuant to subparagraph (A), the Labor Commissioner may file an application for an order to show cause and serve it on the eligible construction contractor. Within 60 days of the date the Labor Commissioner filed the order to show cause, the court shall hold a hearing and enter a judgment. The judgment shall be in amounts which are due and owing to construction drivers pursuant to the settlement agreement with credits, if any, for applicable payments the eligible construction contractor made under the settlement agreement. A judgment entered pursuant to this paragraph shall not preclude subsequent action to recover civil penalties or statutory penalties by the Labor Commissioner, or by an employee pursuant to Sections 2698 to 2699.5, inclusive.
 
@@ -372,7 +372,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (1) “Dynamex” means Dynamex Operations W. Inc. v. Superior Court (2018) 4 Cal.5th 903.
 
-(2) “Borello” means the California Supreme Court’s decision in S. G. Borello \& Sons, Inc. v. Department of Industrial Relations (1989) 48 Cal.3d 341.
+(2) “Borello” means the California Supreme Court’s decision in S. G. Borello & Sons, Inc. v. Department of Industrial Relations (1989) 48 Cal.3d 341.
 
 (b) (1) For purposes of this code and the Unemployment Insurance Code, and for the purposes of wage orders of the Industrial Welfare Commission, a person providing labor or services for remuneration shall be considered an employee rather than an independent contractor unless the hiring entity demonstrates that all of the following conditions are satisfied:
 
@@ -384,7 +384,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (2) Notwithstanding paragraph (1), any exceptions to the terms “employee,” “employer,” “employ,” or “independent contractor,” and any extensions of employer status or liability, that are expressly made by a provision of this code, the Unemployment Insurance Code, or in an applicable order of the Industrial Welfare Commission, including, but not limited to, the definition of “employee” in subdivision 2(E) of Wage Order No. 2, shall remain in effect for the purposes set forth therein.
 
-(3) If a court of law rules that the three-part test in paragraph (1) cannot be applied to a particular context based on grounds other than an express exception to employment status as provided under paragraph (2), then the determination of employee or independent contractor status in that context shall instead be governed by the California Supreme Court’s decision in S. G. Borello \& Sons, Inc. v. Department of Industrial Relations (1989) 48 Cal.3d 341 (Borello).
+(3) If a court of law rules that the three-part test in paragraph (1) cannot be applied to a particular context based on grounds other than an express exception to employment status as provided under paragraph (2), then the determination of employee or independent contractor status in that context shall instead be governed by the California Supreme Court’s decision in S. G. Borello & Sons, Inc. v. Department of Industrial Relations (1989) 48 Cal.3d 341 (Borello).
 
 <p class="history">Added by Stats. 2020, Ch. 38, Sec. 2.   (AB 2257)   Effective September 4, 2020.</p>
 
@@ -782,7 +782,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (1) “Data aggregator” is a business, research institution, or organization that requests and gathers feedback on user interface, products, services, people, concepts, ideas, offerings, or experiences from research subjects willing to provide it.
 
-(2) “Research subject” is any person who willingly engages with a data aggregator in order to provide individualized feedback on user interface, products, services, people, concepts, ideas, offerings, or experiences, and does not engage solely for the purposes of completing individual tasks, except as the tasks relate to providing such feedback.&#x20;
+(2) “Research subject” is any person who willingly engages with a data aggregator in order to provide individualized feedback on user interface, products, services, people, concepts, ideas, offerings, or experiences, and does not engage solely for the purposes of completing individual tasks, except as the tasks relate to providing such feedback.
 
 <p class="history">Amended by Stats. 2021, Ch. 422, Sec. 3.   (AB 1561)   Effective January 1, 2022.</p>
 
@@ -988,7 +988,7 @@ No contract, or regulation, shall exempt the employer from any provisions of thi
 
 (a) (1) [Section 2802][LAB 2802] applies to any expense or cost of any employer-provided or employer-required educational program or training for an employee providing direct patient care or an applicant for direct patient care employment. Those expenses or costs shall constitute a necessary expenditure or loss incurred by the employee in direct consequence of the discharge of the employee’s duties, as that phrase is used in [Section 2802][LAB 2802].
 
-(2)  For purposes of this section, “employer-provided or employer-required educational program or training” includes, but is not limited to, residencies, orientations, or competency validations necessary for direct patient care employment. “Employer-provided or employer-required educational program or training” does not include either of the following:
+\(2\)  For purposes of this section, “employer-provided or employer-required educational program or training” includes, but is not limited to, residencies, orientations, or competency validations necessary for direct patient care employment. “Employer-provided or employer-required educational program or training” does not include either of the following:
 
 (A) Requirements for a license, registration, or certification necessary to legally practice in a specific employee classification to provide direct patient care.
 
@@ -1308,9 +1308,9 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 (b) On and after January 1, 2025, a customer that, as part of its business, engages or uses a port drayage motor carrier shall share with the motor carrier or the motor carrier’s successor all civil legal responsibility and civil liability owed to a port drayage driver or the state arising out of the motor carrier’s misclassification of the driver as an independent contractor, regardless of whether or not the port drayage motor carrier is on the list established pursuant to paragraph (1) of subdivision (c). The customer shall have no liability pursuant to this subdivision under either of the following circumstances:
 
-(1) The motor carrier utilizes its own employee drivers to perform services for the &#x2002;customer.
+(1) The motor carrier utilizes its own employee drivers to perform services for the <span>&#x2002;</span>customer.
 
-(2) The motor carrier utilizes bona fide independent contractors to perform &#x2002;&#x2002;&#x2002;&#x2002;&#x2002;&#x2002;&#x2002;services for the customer where each independent contractor possesses their &#x2002;&#x2002;&#x2002;&#x2002;&#x2002;&#x2002;&#x2002;&#x2002;own operating authority and has a business relationship with the motor carrier that meets the California legal standard for being determined an independent contractor.
+(2) The motor carrier utilizes bona fide independent contractors to perform <span>&#x2002;</span><span>&#x2002;</span><span>&#x2002;</span><span>&#x2002;</span><span>&#x2002;</span><span>&#x2002;</span><span>&#x2002;</span>services for the customer where each independent contractor possesses their <span>&#x2002;</span><span>&#x2002;</span><span>&#x2002;</span><span>&#x2002;</span><span>&#x2002;</span><span>&#x2002;</span><span>&#x2002;</span><span>&#x2002;</span>own operating authority and has a business relationship with the motor carrier that meets the California legal standard for being determined an independent contractor.
 
 (c) (1) (A) The Division of Labor Standards Enforcement shall post on its internet web page the names, addresses, and essential information for a port drayage motor carrier with an unsatisfied final court judgment, tax assessment, or tax lien that may be released to the public under federal and state disclosure laws, including any order, decision, or award obtained by a public or private person or entity pursuant to [Section 98.1][LAB 98.1] finding that a port drayage motor carrier has engaged in illegal conduct including failure to pay wages, imposing unlawful expenses on employees, failure to remit payroll taxes, failure to provide workers’ compensation insurance, or misclassification of employees as independent contractors with regard to a port drayage commercial driver.
 
@@ -1330,7 +1330,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 (B) The alleged conduct and a copy of the citation, unsatisfied court judgment, assessment, order, decision, or award.
 
-(C) A copy of the regulations or rules of practice or procedure adopted pursuant to subdivision (<i>l</i>) or (m) for removal of the posting.
+(C) A copy of the regulations or rules of practice or procedure adopted pursuant to subdivision (*l*) or (m) for removal of the posting.
 
 (3) A customer that, as part of its business, engages or uses a port drayage motor carrier that is on the list established pursuant to paragraph (1) to perform port drayage services shall share with the motor carrier or the motor carrier’s successor all civil legal responsibility and civil liability owed to a port drayage driver or to the state for port drayage services obtained after the date the motor carrier appeared on the list, meaning joint and several liability with the motor carrier for the full amount of unpaid wages, unreimbursed expenses, damages, and penalties, including applicable interest and all other amounts that are found due for all of the following:
 
@@ -1422,7 +1422,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 (H) That an employee: may accrue and use sick leave; has a right to request and use accrued paid sick leave; may not be terminated or retaliated against for using or requesting the use of accrued paid sick leave; and has the right to file a complaint against an employer who retaliates.
 
-(I) The existence of a federal or state emergency or disaster declaration applicable to the county or counties where the employee is to be employed, and that was issued within 30 days before the employee’s first day of employment, that may affect their health and safety during their employment.&#x20;
+(I) The existence of a federal or state emergency or disaster declaration applicable to the county or counties where the employee is to be employed, and that was issued within 30 days before the employee’s first day of employment, that may affect their health and safety during their employment.
 
 (J) Any other information the Labor Commissioner deems material and necessary.
 
@@ -1788,11 +1788,11 @@ Where service is to be rendered by two or more persons jointly, and one of them 
 
 #### [2870.](../../../src/law/us-ca/LAB/2870.xml "LAB2870.19916475")
 
-(a) Any provision in an employment agreement which provides that an employee shall assign, or offer to assign, any of his or her rights in an invention to his or her employer shall not apply to an invention that the employee developed entirely on his or her own time without using the employer’s equipment, supplies, facilities, or trade secret information except for those inventions that either:&#x20;
+(a) Any provision in an employment agreement which provides that an employee shall assign, or offer to assign, any of his or her rights in an invention to his or her employer shall not apply to an invention that the employee developed entirely on his or her own time without using the employer’s equipment, supplies, facilities, or trade secret information except for those inventions that either:
 
-(1) Relate at the time of conception or reduction to practice of the invention to the employer’s business, or actual or demonstrably anticipated research or development of the employer; or&#x20;
+(1) Relate at the time of conception or reduction to practice of the invention to the employer’s business, or actual or demonstrably anticipated research or development of the employer; or
 
-(2) Result from any work performed by the employee for the employer.&#x20;
+(2) Result from any work performed by the employee for the employer.
 
 (b) To the extent a provision in an employment agreement purports to require an employee to assign an invention otherwise excluded from being required to be assigned under subdivision (a), the provision is against the public policy of this state and is unenforceable.
 
@@ -1920,7 +1920,7 @@ No deduction from the wages of an employee on account of his coming late to work
 
 (d) Nothing in this section affects any other rights the employee may have against his employer.
 
-(e) This section is intended to aid in the enforcement of the prohibition against discharge for garnishment of earnings provided in the Consumer Credit Protection Act of 1968 (15 U.S.C. Secs. 1671–1677) and shall be interpreted and applied in a manner which is consistent with the corresponding provisions of such act.&#x20;
+(e) This section is intended to aid in the enforcement of the prohibition against discharge for garnishment of earnings provided in the Consumer Credit Protection Act of 1968 (15 U.S.C. Secs. 1671–1677) and shall be interpreted and applied in a manner which is consistent with the corresponding provisions of such act.
 
 <p class="history">Added by Stats. 1971, Ch. 1607.</p>
 
@@ -2016,9 +2016,9 @@ There is also in the Division of Apprenticeship Standards the Interagency Adviso
 
 (a) For purposes of this section:
 
-(1) “Current foster youth” means a child or nonminor dependent, as defined by Section 675(8) of Title 42 of the United States Code and subdivision (v) of [Section 11400 of the Welfare and Institutions Code][WIC 11400], who is between the ages of 13 and 21 years, has been removed from the custody of their parent, legal guardian, or Indian custodian, pursuant to Section 361 or [Section 726 of the Welfare and Institutions Code][WIC 726], and is under an order of foster care placement by the juvenile court.&#x20;
+(1) “Current foster youth” means a child or nonminor dependent, as defined by Section 675(8) of Title 42 of the United States Code and subdivision (v) of [Section 11400 of the Welfare and Institutions Code][WIC 11400], who is between the ages of 13 and 21 years, has been removed from the custody of their parent, legal guardian, or Indian custodian, pursuant to Section 361 or [Section 726 of the Welfare and Institutions Code][WIC 726], and is under an order of foster care placement by the juvenile court.
 
-(2) “Former foster youth” means a person between the ages of 18 and 26 years who previously met the definition of “current foster youth.” “Former foster youth” does not include a child or nonminor dependent whose placement was terminated by reunification with a parent, legal guardian, Indian custodian, appointment of a legal guardian, or adoption.&#x20;
+(2) “Former foster youth” means a person between the ages of 18 and 26 years who previously met the definition of “current foster youth.” “Former foster youth” does not include a child or nonminor dependent whose placement was terminated by reunification with a parent, legal guardian, Indian custodian, appointment of a legal guardian, or adoption.
 
 (3) “Foster youth” means current foster youth and former foster youth.
 
@@ -2030,13 +2030,13 @@ There is also in the Division of Apprenticeship Standards the Interagency Adviso
 
 (2) Evaluate the success rate of apprenticeships and preapprenticeships among homeless youth and foster youth.
 
-(3) Identify existing challenges related to identifying, reaching, and recruiting homeless youth and foster youth, along with potential opportunities to improve the rate of successful apprenticeship completion.&#x20;
+(3) Identify existing challenges related to identifying, reaching, and recruiting homeless youth and foster youth, along with potential opportunities to improve the rate of successful apprenticeship completion.
 
 (4) Prepare recommendations on how to address the challenges identified in paragraph (3), which may include considerations relative to the need for additional services or specialized training programs.
 
-(c) On and after July 1, 2023, the findings and recommendations identified in subdivision (b) shall be included in the annual report to the Legislature required by [Section 3073.5][LAB 3073.5].&#x20;
+(c) On and after July 1, 2023, the findings and recommendations identified in subdivision (b) shall be included in the annual report to the Legislature required by [Section 3073.5][LAB 3073.5].
 
-(d) At the request of any member of the subcommittee, the duties of the subcommittee described in subdivision (b) may be expanded to include issues related to minority populations.&#x20;
+(d) At the request of any member of the subcommittee, the duties of the subcommittee described in subdivision (b) may be expanded to include issues related to minority populations.
 
 <p class="history">Added by Stats. 2021, Ch. 194, Sec. 2.   (AB 565)   Effective January 1, 2022.</p>
 
@@ -2484,7 +2484,7 @@ It is the public policy of this state to encourage the utilization of apprentice
 
 (4) The applicant shall submit to the chief a plan for the recruitment and selection of the new apprentices. The plan shall include advertising of the new apprenticeship opportunities within the geographic area and outreach to organizations that promote apprenticeship opportunities to women and underrepresented minorities.
 
-(c) The chief shall not approve an application that fails to meet any of the requirements of this section. If the chief does not approve an application because of its failure to comply with this section, the chief shall within 90 days provide the applicant with a detailed explanation of the deficiencies in the application and recommendations for addressing those deficiencies to obtain program approval. The applicant may submit a new or amended application to the chief within 90 days of receipt of the chief’s recommendations. The chief shall provide a detailed response to a new or amended application within 90 days of its receipt.&#x20;
+(c) The chief shall not approve an application that fails to meet any of the requirements of this section. If the chief does not approve an application because of its failure to comply with this section, the chief shall within 90 days provide the applicant with a detailed explanation of the deficiencies in the application and recommendations for addressing those deficiencies to obtain program approval. The applicant may submit a new or amended application to the chief within 90 days of receipt of the chief’s recommendations. The chief shall provide a detailed response to a new or amended application within 90 days of its receipt.
 
 <p class="history">Added by Stats. 2011, Ch. 696, Sec. 2.   (SB 56)   Effective January 1, 2012.</p>
 
@@ -2760,7 +2760,7 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 (k)  “Journeyperson,” as used in this section, means a person who has either (1) completed an accredited apprenticeship in the person’s craft, or (2) who has completed the equivalent of an apprenticeship in length and content of work experience and all other requirements in the apprenticeship standards for the craft which has workers classified as journeypersons in an apprenticeable occupation.
 
-(<i>l</i>) This section shall not be construed to require prior approval, ratification, or reference of any training program to the Division of Apprenticeship Standards or the Department of Industrial Relations.
+(*l*) This section shall not be construed to require prior approval, ratification, or reference of any training program to the Division of Apprenticeship Standards or the Department of Industrial Relations.
 
 <p class="history">Amended by Stats. 2022, Ch. 67, Sec. 16.   (SB 191)   Effective June 30, 2022.</p>
 
@@ -2780,7 +2780,7 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 (2) The request for approval shall include documentation evidencing that the program’s preapprenticeship training activities meet either of the following requirements:
 
-&#x20;(A) The activities are conducted in partnership with one or more apprenticeship programs approved by the Division of Apprenticeship Standards.
+(A) The activities are conducted in partnership with one or more apprenticeship programs approved by the Division of Apprenticeship Standards.
 
 (B) The activities are conducted with the approval by a local building and construction trades council of the use of the multicraft core curriculum for the preapprenticeships program.
 
@@ -2788,7 +2788,7 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 (A) Verifies either of the following, as applicable:
 
-&#x20;(i) The apprenticeship program’s support for the preapprenticeship program.
+(i) The apprenticeship program’s support for the preapprenticeship program.
 
 (ii) The local building and construction trades council’s approval of the use of the multicraft core curriculum for the preapprenticeship program.
 
@@ -3040,7 +3040,7 @@ Grant funds may be used for eligible purposes that include, but are not limited 
 
 (e) Education or training equipment, uniforms, tools, graduation fees, and union fees.
 
-(f) Mental health services, trauma-informed care, and wraparound support services, including child or dependent care.&#x20;
+(f) Mental health services, trauma-informed care, and wraparound support services, including child or dependent care.
 
 <p class="history">Added by Stats. 2022, Ch. 67, Sec. 18.   (SB 191)   Effective June 30, 2022.</p>
 

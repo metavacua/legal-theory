@@ -31,7 +31,7 @@ source: ../../../src/law/us-ca/SOURCE.txt
 
 As used in this article: (a) “Wages” includes all amounts for labor performed by employees of every description, whether the amount is fixed or ascertained by the standard of time, task, piece, commission basis, or other method of calculation.
 
-(b) “Labor” includes labor, work, or service whether rendered or performed under contract, subcontract, partnership, station plan, or other agreement if the labor to be paid for is performed personally by the person demanding payment.&#x20;
+(b) “Labor” includes labor, work, or service whether rendered or performed under contract, subcontract, partnership, station plan, or other agreement if the labor to be paid for is performed personally by the person demanding payment.
 
 <p class="history">Enacted by Stats. 1937, Ch. 90.</p>
 
@@ -291,7 +291,7 @@ Notwithstanding subdivision (a) of [Section 201][LAB 201], if employees are empl
 
 (B) Payments shall be tendered under this section no later than February 1 in the year following the employee’s last day of employment.
 
-&#x20;(d) This section is not intended to authorize contributions in excess of the annual deferral limits imposed under federal and state law or the provisions of the supplemental retirement plan itself.
+(d) This section is not intended to authorize contributions in excess of the annual deferral limits imposed under federal and state law or the provisions of the supplemental retirement plan itself.
 
 <p class="history">Amended by Stats. 2018, Ch. 903, Sec. 20.   (SB 1504)   Effective January 1, 2019.</p>
 
@@ -851,11 +851,11 @@ The employing agency is empowered to determine the equitable application of this
 
 The employing agency shall make payments only to plans which meet the following standards:
 
-1\. A plan office is located within the State of California.
+1. A plan office is located within the State of California.
 
-2\. Any fund connected with the plan is required to be audited at least annually by an independent, licensed certified public accountant.
+2. Any fund connected with the plan is required to be audited at least annually by an independent, licensed certified public accountant.
 
-3\. Each trustee or administrator of the fund or plan authorized to receive, handle, deal with or draw upon the assets of the fund or plan is required to be bonded.
+3. Each trustee or administrator of the fund or plan authorized to receive, handle, deal with or draw upon the assets of the fund or plan is required to be bonded.
 
 <p class="history">Amended by Stats. 1969, Ch. 1230.</p>
 
@@ -1465,7 +1465,7 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 (2) For purposes of this section, “emergency rescue personnel” means any person who is an officer, employee, or member of a fire department or fire protection or firefighting agency of the federal government, the State of California, a city, county, city and county, district, or other public or municipal corporation or political subdivision of this state, or of a sheriff’s department, police department, or a private fire department, or of a disaster medical response entity sponsored or requested by this state, whether that person is a volunteer or partly paid or fully paid, while he or she is actually engaged in providing emergency services as defined by [Section 1799.107 of the Health and Safety Code][HSC 1799.107].
 
-(3) For purposes of this section, “health care provider” means any person licensed or certified pursuant to Division 2 (commencing with [Section 500][LAB 500]) of the Business and Professions Code, or licensed pursuant to the Osteopathic Initiative Act, or the Chiropractic Initiative Act.&#x20;
+(3) For purposes of this section, “health care provider” means any person licensed or certified pursuant to Division 2 (commencing with [Section 500][LAB 500]) of the Business and Professions Code, or licensed pursuant to the Osteopathic Initiative Act, or the Chiropractic Initiative Act.
 
 <p class="history">Amended by Stats. 2014, Ch. 343, Sec. 1.   (AB 2536)   Effective January 1, 2015.</p>
 
@@ -1543,7 +1543,7 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 #### [230.7.](../../../src/law/us-ca/LAB/230.7.xml "LAB230.7.19892132")
 
-(a) No employer shall discharge or in any manner discriminate against an employee who is the parent or guardian of a pupil for taking time off to appear in the school of a pupil pursuant to a request made under [Section 48900.1 of the Education Code][EDC 48900.1], if the employee, prior to taking the time off, gives reasonable notice to the employer that he or she is requested to appear in the school.&#x20;
+(a) No employer shall discharge or in any manner discriminate against an employee who is the parent or guardian of a pupil for taking time off to appear in the school of a pupil pursuant to a request made under [Section 48900.1 of the Education Code][EDC 48900.1], if the employee, prior to taking the time off, gives reasonable notice to the employer that he or she is requested to appear in the school.
 
 (b) Any employee who is discharged, threatened with discharge, demoted, suspended, or in any other manner discriminated against in the terms and conditions of employment by his or her employer because the employee has taken time off to appear in the school of a pupil pursuant to a request made under [Section 48900.1 of the Education Code][EDC 48900.1] shall be entitled to reinstatement and reimbursement for lost wages and work benefits caused by those acts of the employer.
 
@@ -1673,7 +1673,7 @@ An employer absence control policy that counts sick leave taken pursuant to [Sec
 
 (c) (1) The bond required by this section shall be in favor of, and payable to, the people of the State of California, and shall be for the benefit of any employee damaged by his or her employer’s failure to pay wages, including any interest, penalties, and attorney’s fees.
 
-(2) This section shall not require a bond in favor of employees covered by a bona fide collective bargaining agreement, if the agreement expressly provides for wages, hours of work, working conditions, a process to resolve disputes concerning nonpayment of wages, and a waiver of the bond required by this section.&#x20;
+(2) This section shall not require a bond in favor of employees covered by a bona fide collective bargaining agreement, if the agreement expressly provides for wages, hours of work, working conditions, a process to resolve disputes concerning nonpayment of wages, and a waiver of the bond required by this section.
 
 (3) Thirty days prior to the cancellation or termination of any bond required by this section, the surety shall send written notice to both the employer and the Labor Commissioner, identifying the bond and the date of the cancellation or termination. If the bond is terminated or canceled, the employer shall obtain a new surety bond and file a copy of that bond with the Labor Commissioner to remain in compliance with this section.
 
@@ -1739,7 +1739,7 @@ The court shall award a prevailing plaintiff all reasonable attorney’s fees an
 
 (f) The Labor Commissioner may serve the notice with and in the same manner as the order, decision, and award in accordance with [Section 98.1][LAB 98.1].
 
-(g) A lien created pursuant to this section is in addition to any other lien rights available to an employee or to the Labor Commissioner and shall not be construed to limit those rights.&#x20;
+(g) A lien created pursuant to this section is in addition to any other lien rights available to an employee or to the Labor Commissioner and shall not be construed to limit those rights.
 
 <p class="history">Added by Stats. 2015, Ch. 803, Sec. 6.   (SB 588)   Effective January 1, 2016.</p>
 
@@ -1777,7 +1777,7 @@ The court shall award a prevailing plaintiff all reasonable attorney’s fees an
 
 (j) Upon entry of a final order, decision, or award issued in an appeal pursuant to [Section 98.2][LAB 98.2] against the employer for unpaid wages, or entry of a final judgment against the employer for unpaid wages in an action filed in the superior court, the Labor Commissioner may bring an action to foreclose on any lien created pursuant to this section.
 
-(k) A lien created pursuant to this section in addition to any other lien rights available to an employee or to the Labor Commissioner shall not be construed to limit those rights.&#x20;
+(k) A lien created pursuant to this section in addition to any other lien rights available to an employee or to the Labor Commissioner shall not be construed to limit those rights.
 
 <p class="history">Added by Stats. 2015, Ch. 803, Sec. 7.   (SB 588)   Effective January 1, 2016.</p>
 
@@ -1789,7 +1789,7 @@ The court shall award a prevailing plaintiff all reasonable attorney’s fees an
 
 (b) If the Labor Commissioner finds that an employer in the long-term care industry is conducting business in violation of [Section 238][LAB 238], the Labor Commissioner shall notify the State Department of Public Health or the State Department of Social Services.
 
-&#x20;(c) For purposes of this section “long-term care” means the operation of a skilled nursing facility, intermediate care facility, congregate living health facility, hospice facility, adult residential facility, residential care facility for persons with chronic life-threatening illness, residential care facility for the elderly, continuing care retirement community, home health agency, or home care organization, as those terms are used in Division 2 (commencing with [Section 1200][LAB 1200]) of the Health and Safety Code.
+(c) For purposes of this section “long-term care” means the operation of a skilled nursing facility, intermediate care facility, congregate living health facility, hospice facility, adult residential facility, residential care facility for persons with chronic life-threatening illness, residential care facility for the elderly, continuing care retirement community, home health agency, or home care organization, as those terms are used in Division 2 (commencing with [Section 1200][LAB 1200]) of the Health and Safety Code.
 
 <p class="history">Added by Stats. 2015, Ch. 803, Sec. 8.   (SB 588)   Effective January 1, 2016.</p>
 
@@ -1951,7 +1951,7 @@ As used in this article:
 
 (3) Twenty-four hours or three days in each year of employment, calendar year, or 12-month period beginning when the minimum wage, as set forth in paragraph (1) of subdivision (b) of [Section 1182.12][LAB 1182.12] and accounting for any years postponed under subparagraph (D) of paragraph (3) of subdivision (d) of [Section 1182.12][LAB 1182.12], has reached fifteen dollars (\$15) per hour.
 
-(4) Forty hours or five days in each year of employment, calendar year, or 12-month period beginning January 1, 2024.&#x20;
+(4) Forty hours or five days in each year of employment, calendar year, or 12-month period beginning January 1, 2024.
 
 (f) An employer is not required to provide additional paid sick days pursuant to this section if the employer has a paid leave policy or paid time off policy, the employer makes available an amount of leave applicable to employees that may be used for the same purposes and under the same conditions as specified in this section, and the policy satisfies one of the following:
 
@@ -1973,7 +1973,7 @@ As used in this article:
 
 (k) An employee may determine how much paid sick leave they need to use, provided that an employer may set a reasonable minimum increment, not to exceed two hours, for the use of paid sick leave.
 
-(<i>l</i>) For the purposes of this section, an employer shall calculate paid sick leave using any of the following calculations:
+(*l*) For the purposes of this section, an employer shall calculate paid sick leave using any of the following calculations:
 
 (1) Paid sick time for nonexempt employees shall be calculated in the same manner as the regular rate of pay for the workweek in which the employee uses paid sick time, whether or not the employee actually works overtime in that workweek.
 
@@ -3155,7 +3155,7 @@ Cash put up as a bond shall be accompanied by an agreement in writing made by th
 
 Any money put up as a bond under Sections 401, 402 and 403:
 
-(a)  Is not subject to enforcement of a money judgment except in an action between the employer and the employee or applicant, or their successors or assigns.&#x20;
+(a)  Is not subject to enforcement of a money judgment except in an action between the employer and the employee or applicant, or their successors or assigns.
 
 (b)  Shall be returned to the employee or applicant together with accrued interest thereon, immediately upon the return of the money or property entrusted to the employee or applicant and upon the fulfillment of the agreement, subject only to the deduction necessary to balance accounts between the employer and employee or applicant.
 
@@ -3321,7 +3321,7 @@ No employer, or agent, manager, superintendent, or officer thereof, shall requir
 
 (h) This section applies to contracts for employment entered into, modified, or extended on or after January 1, 2020.
 
-(i) The provisions of this section are severable. If any provision of this section or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.&#x20;
+(i) The provisions of this section are severable. If any provision of this section or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
 
 <p class="history">Added by Stats. 2019, Ch. 711, Sec. 3.   (AB 51)   Effective January 1, 2020.</p>
 
@@ -3391,7 +3391,7 @@ No employer, or agent, manager, superintendent, or officer thereof, shall requir
 
 (E) “Control” means the possession, direct or indirect, of the power to direct, or cause the direction of, the management or policies of the controlled individual or entity.
 
-(<i>l</i>) (1) Subdivision (a) does not prohibit a public agency, or any officer or official thereof, from denying consent to, or approval of, a prospective concessionaire’s application for, or acquisition of, any beneficial interest in a concession, lease, or other property interest based on the criminal history information of the prospective concessionaire or the affiliates or associates of the prospective concessionaire that show any criminal conviction for offenses involving moral turpitude. Criminal history information for purposes of this subdivision includes any criminal history information obtained pursuant to Section 11105 or 13300 of the Penal Code.
+(*l*) (1) Subdivision (a) does not prohibit a public agency, or any officer or official thereof, from denying consent to, or approval of, a prospective concessionaire’s application for, or acquisition of, any beneficial interest in a concession, lease, or other property interest based on the criminal history information of the prospective concessionaire or the affiliates or associates of the prospective concessionaire that show any criminal conviction for offenses involving moral turpitude. Criminal history information for purposes of this subdivision includes any criminal history information obtained pursuant to Section 11105 or 13300 of the Penal Code.
 
 (2) In considering criminal history information, a public agency shall consider the crime for which the prospective concessionaire or the affiliates or associates of the prospective concessionaire was convicted only if that crime relates to the specific business that is proposed to be conducted by the prospective concessionaire.
 
@@ -4795,7 +4795,7 @@ No person, or agent or officer thereof, directly or indirectly, shall influence,
 
 (c) The sanitary or housing conditions relating to or surrounding the work;
 
-(d) The existence or nonexistence of any strike, lockout, or other labor dispute affecting it and pending between the proposed employer and the persons then or last engaged in the performance of the labor for which the employee is sought.&#x20;
+(d) The existence or nonexistence of any strike, lockout, or other labor dispute affecting it and pending between the proposed employer and the persons then or last engaged in the performance of the labor for which the employee is sought.
 
 <p class="history">Enacted by Stats. 1937, Ch. 90.</p>
 
@@ -4985,7 +4985,7 @@ Any person who willfully wears the button of any labor union of this state, unle
 
 (3) Informing a person of their potential rights and remedies under any local, state, or federal statute or regulation applicable to employees, and assisting them in asserting those rights.
 
-(b) It is unlawful for an employer or any other person to engage in any other conduct, related to any person’s perceived immigration status, that would reasonably tend to dissuade a person from engaging in conduct that the person has a legal right to engage in under any local, state, or federal statute or regulation applicable to employees, or to induce a person to engage in conduct that the person has a legal right to abstain from under any local, state, or federal statute or regulation applicable to employees.&#x20;
+(b) It is unlawful for an employer or any other person to engage in any other conduct, related to any person’s perceived immigration status, that would reasonably tend to dissuade a person from engaging in conduct that the person has a legal right to engage in under any local, state, or federal statute or regulation applicable to employees, or to induce a person to engage in conduct that the person has a legal right to abstain from under any local, state, or federal statute or regulation applicable to employees.
 
 (c) (1) As used in this chapter, “unfair immigration-related practice” means any of the following practices, when undertaken for the retaliatory purposes prohibited by subdivision (a):
 
@@ -5001,7 +5001,7 @@ Any person who willfully wears the button of any labor union of this state, unle
 
 (d) Engaging in a violation of this section against a person within 90 days of the person’s exercise of rights protected under any local, state, or federal statute or regulation applicable to employees shall raise a rebuttable presumption of having done so in retaliation for the exercise of those rights.
 
-(e) Actual immigration status is irrelevant to the determination of liability under this section, consistent with [Section 1171.5][LAB 1171.5].&#x20;
+(e) Actual immigration status is irrelevant to the determination of liability under this section, consistent with [Section 1171.5][LAB 1171.5].
 
 (f) (1) An employee or other person who is subjected to conduct prohibited by this section, or a representative of that employee or person, may bring a civil action for equitable relief, any applicable damages, or penalties.
 
@@ -5035,7 +5035,7 @@ Any person who willfully wears the button of any labor union of this state, unle
 
 ### [1019.1.](../../../src/law/us-ca/LAB/1019.1.xml "LAB1019.1.20167821")
 
-(a) It is unlawful for an employer, in the course of satisfying the requirements of Section 1324a(b) of Title 8 of the United States Code, to do any of the following:&#x20;
+(a) It is unlawful for an employer, in the course of satisfying the requirements of Section 1324a(b) of Title 8 of the United States Code, to do any of the following:
 
 (1) Request more or different documents than are required under Section 1324a(b) of Title 8 of the United States Code.
 
@@ -5193,7 +5193,7 @@ If upon inspection or investigation the Labor Commissioner determines that any p
 
 (8) A position that involves regular access to cash totaling ten thousand dollars (\$10,000) or more of the employer, a customer, or client, during the workday.
 
-(b) This section does not apply to a person or business subject to Sections 6801 to 6809, inclusive, of Title 15 of the United States Code and state and federal statutes or regulations implementing those sections if the person or business is subject to compliance oversight by a state or federal regulatory agency with respect to those laws.&#x20;
+(b) This section does not apply to a person or business subject to Sections 6801 to 6809, inclusive, of Title 15 of the United States Code and state and federal statutes or regulations implementing those sections if the person or business is subject to compliance oversight by a state or federal regulatory agency with respect to those laws.
 
 (c) The following definitions apply to this section:
 
@@ -5361,7 +5361,7 @@ This chapter shall be known and may be cited as the Employee Literacy Education 
 
 ### [1041.](../../../src/law/us-ca/LAB/1041.xml "LAB1041.19913392")
 
-(a) Every private employer regularly employing 25 or more employees shall reasonably accommodate and assist any employee who reveals a problem of illiteracy and requests employer assistance in enrolling in an adult literacy education program, provided that this reasonable accommodation does not impose an undue hardship on the employer.&#x20;
+(a) Every private employer regularly employing 25 or more employees shall reasonably accommodate and assist any employee who reveals a problem of illiteracy and requests employer assistance in enrolling in an adult literacy education program, provided that this reasonable accommodation does not impose an undue hardship on the employer.
 
 (b) For purposes of this section, employer assistance includes, but is not limited to, providing the employee with the locations of local literacy education programs or arranging for a literacy education provider to visit the jobsite.
 
@@ -5947,7 +5947,7 @@ For purposes of this chapter:
 
 (j) (1) This section does not impair or limit the applicability of [Section 1102.5][LAB 1102.5], including with respect to the rights of employees who are not covered employees to report violations of this chapter or Chapter 25.1 (commencing with Section 22757.10) of Division 8 of the Business and Professions Code.
 
-&#x20;(2) The remedies provided by this section are cumulative to each other and the remedies or penalties available under all other laws of this state.
+(2) The remedies provided by this section are cumulative to each other and the remedies or penalties available under all other laws of this state.
 
 <p class="history">Added by Stats. 2025, Ch. 138, Sec. 4.   (SB 53)   Effective January 1, 2026.</p>
 
@@ -6361,7 +6361,7 @@ Sections 1138.1, 1138.2, and 1138.3 shall not apply to any peace officer as defi
 
 (1) (A) “Emergency condition” means the existence of either of the following:
 
-(i) Conditions of disaster or extreme peril to the safety of persons or property at the workplace or worksite caused by natural forces or a criminal act.&#x20;
+(i) Conditions of disaster or extreme peril to the safety of persons or property at the workplace or worksite caused by natural forces or a criminal act.
 
 (ii) An order to evacuate a workplace, a worksite, a worker’s home, or the school of a worker’s child due to natural disaster or a criminal act.
 
@@ -6735,7 +6735,7 @@ Nothing in this part, or in any other statute of this state, shall preclude an a
 
 (e) To refuse to bargain collectively in good faith with labor organizations certified pursuant to the provisions of Chapter 5 (commencing with Section 1156) of this part.
 
-(f) To recognize, bargain with, or sign a collective-bargaining agreement with any labor organization not certified pursuant to the provisions of this part.&#x20;
+(f) To recognize, bargain with, or sign a collective-bargaining agreement with any labor organization not certified pursuant to the provisions of this part.
 
 <p class="history">Added by Stats. 1975, 3rd Ex. Sess., Ch. 1.</p>
 
@@ -6763,7 +6763,7 @@ It shall be an unfair labor practice for a labor organization or its agents to d
 
 (3) Forcing or requiring any employer to recognize or bargain with a particular labor organization as the representative of his agricultural employees if another labor organization has been certified as the representative of such employees under the provisions of Chapter 5 (commencing with Section 1156) of this part.
 
-(4) Forcing or requiring any employer to assign particular work to employees in a particular labor organization or in a particular trade, craft, or class, unless such employer is failing to conform to an order or certification of the board determining the bargaining representative for employees performing such work.&#x20;
+(4) Forcing or requiring any employer to assign particular work to employees in a particular labor organization or in a particular trade, craft, or class, unless such employer is failing to conform to an order or certification of the board determining the bargaining representative for employees performing such work.
 
 Nothing contained in this subdivision (d) shall be construed to prohibit publicity, including picketing for the purpose of truthfully advising the public, including consumers, that a product or products or ingredients thereof are produced by an agricultural employer with whom the labor organization has a primary dispute and are distributed by another employer, as long as such publicity does not have an effect of inducing any individual employed by any person other than the primary employer in the course of his employment to refuse to pick up, deliver, or transport any goods, or not to perform any services at the establishment of the employer engaged in such distribution, and as long as such publicity does not have the effect of requesting the public to cease patronizing such other employer.
 
@@ -7055,7 +7055,7 @@ In this connection, the peak agricultural employment for the prior season shall 
 
 ### [1156.5.](../../../src/law/us-ca/LAB/1156.5~2023711.xml "LAB1156.5.2023711")
 
-(a) The board shall not direct an election in any bargaining unit where a valid election has been held in the immediately preceding 12-month period.&#x20;
+(a) The board shall not direct an election in any bargaining unit where a valid election has been held in the immediately preceding 12-month period.
 
 (b) This section shall be operative January 1, 2028.
 
@@ -7091,7 +7091,7 @@ However, such a petition shall not be deemed timely unless it is filed during th
 
 (2) That no valid election pursuant to this section has been conducted among the agricultural employees of the employer named in the petition within the 12 months immediately preceding the filing thereof.
 
-(3) That a labor organization, certified for an appropriate unit, has a collective-bargaining agreement with the employer which would otherwise bar the holding of an election and that this agreement will expire within the next 12 months.&#x20;
+(3) That a labor organization, certified for an appropriate unit, has a collective-bargaining agreement with the employer which would otherwise bar the holding of an election and that this agreement will expire within the next 12 months.
 
 <p class="history">Added by Stats. 1975, 3rd Ex. Sess., Ch. 1.</p>
 
@@ -7101,7 +7101,7 @@ However, such a petition shall not be deemed timely unless it is filed during th
 
 (a) All agricultural employees of the employer whose names appear on the payroll applicable to the payroll period immediately preceding the filing of a petition under this chapter shall be eligible to vote or have their submitted authorization card or other proof of support deemed valid. An economic striker shall be eligible to vote or have their authorization card or other proof of support deemed valid under such regulations as the board shall find are consistent with the purposes and provisions of this part in any election or certification proceeding, provided that the striker who has been permanently replaced shall not be eligible to vote in any election conducted more than 12 months after the commencement of the strike or to submit an authorization card or other proof of support after this time.
 
-&#x20;(b) In the case of elections conducted within 18 months of the effective date of this part which involve labor disputes which commenced prior to such effective date, the board shall have the jurisdiction to adopt fair, equitable, and appropriate eligibility rules, which shall effectuate the policies of this part, with respect to the eligibility of economic strikers who were paid for work performed or for paid vacation during the payroll period immediately preceding the expiration of a collective-bargaining agreement or the commencement of a strike; provided, however, that in no event shall the board afford eligibility to any such striker who has not performed any services for the employer during the 36-month period immediately preceding the effective date of this part.
+(b) In the case of elections conducted within 18 months of the effective date of this part which involve labor disputes which commenced prior to such effective date, the board shall have the jurisdiction to adopt fair, equitable, and appropriate eligibility rules, which shall effectuate the policies of this part, with respect to the eligibility of economic strikers who were paid for work performed or for paid vacation during the payroll period immediately preceding the expiration of a collective-bargaining agreement or the commencement of a strike; provided, however, that in no event shall the board afford eligibility to any such striker who has not performed any services for the employer during the 36-month period immediately preceding the effective date of this part.
 
 (c) This section shall remain in effect only until January 1, 2028, and as of that date is repealed.
 
@@ -7193,7 +7193,7 @@ Until the record in a case shall have been filed in a court, as provided in this
 
 (2) When the alleged unfair labor practice is such that, by its nature, it would interfere with the free choice of employees to choose or not choose an exclusive bargaining representative, appropriate temporary relief or a restraining order shall issue on a showing that reasonable cause exists to believe that the unfair labor practice has occurred. The order shall remain in effect until an election has been held or for 30 days, whichever occurs first. Thereafter, a preliminary injunction may issue if it is shown to be just and proper.
 
-(c) Notwithstanding Section 916 of the Code of Civil Procedure, temporary relief or restraining orders granted pursuant to this section shall not be stayed pending appeal.&#x20;
+(c) Notwithstanding Section 916 of the Code of Civil Procedure, temporary relief or restraining orders granted pursuant to this section shall not be stayed pending appeal.
 
 <p class="history">Amended by Stats. 2011, Ch. 697, Sec. 3.   (SB 126)   Effective January 1, 2012.</p>
 
@@ -7245,9 +7245,9 @@ The procedures set forth in this chapter shall be the exclusive method of redres
 
 ### [1160.10.](../../../src/law/us-ca/LAB/1160.10.xml "LAB1160.10.20226734")
 
-(a) (1) Any employer who commits an unfair labor practice shall, in addition to any remedy ordered by the board, be subject to a civil penalty in an amount not to exceed ten thousand dollars (\$10,000) for each violation.&#x20;
+(a) (1) Any employer who commits an unfair labor practice shall, in addition to any remedy ordered by the board, be subject to a civil penalty in an amount not to exceed ten thousand dollars (\$10,000) for each violation.
 
-(2) In cases involving violations of subdivision (c) or (d) of [Section 1153][LAB 1153], or involving any violation of [Section 1153][LAB 1153] that results in the discharge of an employee or other serious economic harm to an employee, the board shall double the amount of the penalty to an amount not to exceed twenty-five thousand dollars (\$25,000).&#x20;
+(2) In cases involving violations of subdivision (c) or (d) of [Section 1153][LAB 1153], or involving any violation of [Section 1153][LAB 1153] that results in the discharge of an employee or other serious economic harm to an employee, the board shall double the amount of the penalty to an amount not to exceed twenty-five thousand dollars (\$25,000).
 
 (b) In determining the amount of any civil penalty to be imposed under this section, the board shall consider the following:
 
@@ -7655,7 +7655,7 @@ Any interested party may petition the commission requesting the adoption, amendm
 
 (a) Within 120 days of the receipt of a petition requesting the adoption, amendment, or repeal of a regulation, the commission shall notify the petitioner in writing of the receipt of the petition, set the matter for consideration at a public meeting, and issue a written decision taking one of the following actions:
 
-(1) Setting the matter for public hearing pursuant to [Section 1178][LAB 1178] or 1178.5.&#x20;
+(1) Setting the matter for public hearing pursuant to [Section 1178][LAB 1178] or 1178.5.
 
 (2) Denying the petition. A decision denying a petition shall include a statement explaining the reasons for the denial.
 
@@ -8421,7 +8421,7 @@ Nothing in this chapter shall prevent a review or other action permitted by the 
 
 (4) Data collection and reporting requirements for tracking the following outcomes for the individual employees with disabilities who are transitioned out of subminimum wage employment:
 
-(A) Wages earned.&#x20;
+(A) Wages earned.
 
 (B) Hours worked each month.
 
@@ -8441,7 +8441,7 @@ Nothing in this chapter shall prevent a review or other action permitted by the 
 
 (D) The number of individuals who move from subminimum wage positions to nonpaying activities.
 
-(E) The number of individuals who move from subminimum wage positions to positions that are paid at or above minimum wage.&#x20;
+(E) The number of individuals who move from subminimum wage positions to positions that are paid at or above minimum wage.
 
 (e) In developing the multiyear phaseout plan pursuant to subdivisions (c) and (d), the State Council on Developmental Disabilities shall engage with and seek input from people with developmental disabilities who have experience working for subminimum wage and stakeholder organizations, including, but not limited to, the protection and advocacy agency designated by the Governor in this state to fulfill the requirements and assurances of the federal Developmental Disabilities Assistance and Bill of Rights Act of 2000, other self-advocate and family organizations, provider organizations, including representatives of organizations utilizing the special minimum wage license and those who previously utilized special minimum wage licenses and have successfully transitioned to other employment models, employer and business organizations, and vocational training programs representing those impacted by the changes made to wages for individuals with disabilities.
 
@@ -8813,7 +8813,7 @@ Upon request, the Chief of the Division of Labor Standards Enforcement shall mak
 
 (k) If an employer fails to permit a current or former employee, or their representative, to inspect or copy personnel records within the times specified in this section, or times agreed to by mutual agreement as provided in this section, the current or former employee or the Labor Commissioner may recover a penalty of seven hundred fifty dollars (\$750) from the employer.
 
-(<i>l</i>) A current or former employee may also bring an action for injunctive relief to obtain compliance with this section, and may recover costs and reasonable attorney’s fees in such an action.
+(*l*) A current or former employee may also bring an action for injunctive relief to obtain compliance with this section, and may recover costs and reasonable attorney’s fees in such an action.
 
 (m) Notwithstanding [Section 1199][LAB 1199], a violation of this section is an infraction. Impossibility of performance, not caused by or resulting from a violation of law, may be asserted as an affirmative defense by an employer in any action alleging a violation of this section.
 
@@ -8943,13 +8943,13 @@ In any instance in which an employer is required to physically post information,
 
 ### [1208.](../../../src/law/us-ca/LAB/1208.xml "LAB1208.20269561")
 
-(a) The minimum hourly wage for an approved agricultural employee and corresponding employee shall be nineteen dollars and seventy-five cents (\$19.75) per hour.&#x20;
+(a) The minimum hourly wage for an approved agricultural employee and corresponding employee shall be nineteen dollars and seventy-five cents (\$19.75) per hour.
 
-(b) Commencing on January 1, 2027, and each January 1 thereafter, the wage specified in subdivision (a) shall be adjusted by an amount equal to the cost-of-living adjustment for social security benefits for that year as published by the Social Security Administration based on changes in the United States Consumer Price Index, and be applied to the previous year’s amount in the same manner as social security adjustments are applied.&#x20;
+(b) Commencing on January 1, 2027, and each January 1 thereafter, the wage specified in subdivision (a) shall be adjusted by an amount equal to the cost-of-living adjustment for social security benefits for that year as published by the Social Security Administration based on changes in the United States Consumer Price Index, and be applied to the previous year’s amount in the same manner as social security adjustments are applied.
 
 (c) For purposes of this section:
 
-(1) “Agricultural employer” has the same meaning as defined in subdivision (c) of [Section 1140.4][LAB 1140.4].&#x20;
+(1) “Agricultural employer” has the same meaning as defined in subdivision (c) of [Section 1140.4][LAB 1140.4].
 
 (2) “Agriculture” has the same meaning as defined in subdivision (a) of [Section 1140.4][LAB 1140.4].
 
@@ -8957,7 +8957,7 @@ In any instance in which an employer is required to physically post information,
 
 (4) “Corresponding employee” means an employee engaged in agriculture who is a resident of the state and who performs the same, or substantially similar, work during the same time period as an approved agricultural employee employed by the same employer in the same county.
 
-(5) “Temporary or seasonal basis” means employment of a temporary nature where the employer’s need to fill the position with a temporary worker shall, except in extraordinary circumstances, last no longer than one year.&#x20;
+(5) “Temporary or seasonal basis” means employment of a temporary nature where the employer’s need to fill the position with a temporary worker shall, except in extraordinary circumstances, last no longer than one year.
 
 <p class="history">Added by Stats. 2026, Ch. 956, Sec. 1.   (AB 2646)   Effective January 1, 2027.</p>
 
@@ -8975,7 +8975,7 @@ For purposes of this chapter, the following definitions apply:
 
 (a) “Child” means a natural person under 18 years of age.
 
-(b) “Child labor” means any work performed by a child in violation of state or federal law.&#x20;
+(b) “Child labor” means any work performed by a child in violation of state or federal law.
 
 (c) “Clear and conspicuous” means in larger type than the surrounding text, or in contrasting type, font, or color to the surrounding text of the same size, or set off from the surrounding text of the same size by symbols or other marks that call attention to the language.
 
@@ -10063,7 +10063,7 @@ The provisions of this chapter are severable. If any provision of this chapter o
 
 (b) The appropriate agency, after receiving a written request from a call center employer detailing the reasons for waiving the call center employer’s ineligibility under subdivision (a), and after consulting the list described in subdivision (b) of [Section 1410][LAB 1410], may waive the ineligibility provisions prescribed in subdivision (a) if the agency determines that the applicant call center employer demonstrates good cause to do so, which may include job loss or adverse impact on the state.
 
-(c) As used in this section, “appropriate agency” means the agency that administers the relevant direct or indirect state grants, state-guaranteed loans, or tax credits referenced in subdivision (a).&#x20;
+(c) As used in this section, “appropriate agency” means the agency that administers the relevant direct or indirect state grants, state-guaranteed loans, or tax credits referenced in subdivision (a).
 
 <p class="history">Added by Stats. 2022, Ch. 752, Sec. 4.   (AB 1601)   Effective January 1, 2023.</p>
 
@@ -10095,7 +10095,7 @@ The Labor Commissioner and the Employment Development Department may adopt rules
 
 For purposes of this part:
 
-(a) “Commissioner” means the Labor Commissioner of the Division of Labor Standards Enforcement of the department.&#x20;
+(a) “Commissioner” means the Labor Commissioner of the Division of Labor Standards Enforcement of the department.
 
 (b) (1) “Covered worker” means a janitor, including any individual predominantly working, whether as an employee, independent contractor, or franchisee, as a janitor, as that term is defined in the Service Contract Act Directory of Occupations maintained by the United States Department of Labor.
 
@@ -10107,7 +10107,7 @@ For purposes of this part:
 
 (e) “Director” means the Director of Industrial Relations.
 
-(f) “Division” means the Division of Labor Standards Enforcement.&#x20;
+(f) “Division” means the Division of Labor Standards Enforcement.
 
 (g) (1) “Employer” means any person or entity that employs at least one covered worker or otherwise engages by contract, subcontract, or franchise agreement for the provision of janitorial services by one or more covered workers. The term “employer” includes the term “covered successor employer,” but does not include an entity that is the recipient of the janitorial services.
 
@@ -10123,11 +10123,11 @@ For purposes of this part:
 
 (C) Is an immediate family member of any owner, partner, officer, licensee, or director of the predecessor employer or of any person who had a financial interest in the predecessor employer. “Immediate family member” means a spouse, parent, sibling, son, daughter, uncle, aunt, niece, nephew, grandparent, grandson, granddaughter, mother-in-law, father-in-law, brother-in-law, sister-in-law, or cousin.
 
-(h) “Production rates” means the average number of square feet the employee cleaned each hour during their shift, calculated by dividing the cleanable square footage of the property cleaned by the total hours worked to clean that square footage.&#x20;
+(h) “Production rates” means the average number of square feet the employee cleaned each hour during their shift, calculated by dividing the cleanable square footage of the property cleaned by the total hours worked to clean that square footage.
 
 (i) “Shift” means designated hours of work by an employee, with a designated beginning time and quitting time.
 
-(j) “Square footage” means a unit of area equal to a square one foot long on each side.&#x20;
+(j) “Square footage” means a unit of area equal to a square one foot long on each side.
 
 (k) “Supervisor” has the same meaning as in subdivision (t) of [Section 12926 of the Government Code][GOV 12926].
 
@@ -10429,7 +10429,7 @@ A successor employer is liable for any wages, damages, and penalties its predece
 
 ### [1450.](../../../src/law/us-ca/LAB/1450.xml "LAB1450.20133741")
 
-This part shall be known and may be cited as the Domestic Worker Bill of Rights.&#x20;
+This part shall be known and may be cited as the Domestic Worker Bill of Rights.
 
 <p class="history">Added by Stats. 2013, Ch. 374, Sec. 1.   (AB 241)   Effective January 1, 2014.</p>
 
@@ -10471,7 +10471,7 @@ As used in this part, the following definitions apply:
 
 (C) A licensed health facility, as defined in [Section 1250 of the Health and Safety Code][HSC 1250].
 
-(d) “Personal attendant” means any person employed by a private householder or by any third-party employer recognized in the health care industry to work in a private household, to supervise, feed, or dress a child, or a person who by reason of advanced age, physical disability, or mental deficiency needs supervision. The status of personal attendant shall apply when no significant amount of work other than the foregoing is required. For purposes of this subdivision, “no significant amount of work” means work other than the foregoing did not exceed 20 percent of the total weekly hours worked.&#x20;
+(d) “Personal attendant” means any person employed by a private householder or by any third-party employer recognized in the health care industry to work in a private household, to supervise, feed, or dress a child, or a person who by reason of advanced age, physical disability, or mental deficiency needs supervision. The status of personal attendant shall apply when no significant amount of work other than the foregoing is required. For purposes of this subdivision, “no significant amount of work” means work other than the foregoing did not exceed 20 percent of the total weekly hours worked.
 
 <p class="history">Added by Stats. 2013, Ch. 374, Sec. 1.   (AB 241)   Effective January 1, 2014.</p>
 
@@ -10565,7 +10565,7 @@ For purposes of this part:
 
 (5) Connected to or operated in conjunction with a public or private museum, within the meaning of [Section 1899.1 of the Civil Code][CIV 1899.1].
 
-(6) Connected to or operated in conjunction with a gambling establishment, as defined in subdivision (o) of [Section 19805 of the Business and Professions Code][BPC 19805].&#x20;
+(6) Connected to or operated in conjunction with a gambling establishment, as defined in subdivision (o) of [Section 19805 of the Business and Professions Code][BPC 19805].
 
 (7) A restaurant that is all of the following:
 
@@ -11087,7 +11087,7 @@ An employer shall, upon expiration of a leave authorized by this part, restore a
 
 (1) Exercises a right provided under this part.
 
-(2) Opposes a practice made unlawful by this part.&#x20;
+(2) Opposes a practice made unlawful by this part.
 
 <p class="history">Added by Stats. 2010, Ch. 646, Sec. 1.   (SB 1304)   Effective January 1, 2011.</p>
 
@@ -11281,7 +11281,7 @@ The provisions of this part shall not apply to parties covered by a collective b
 
 (a) This part shall not apply to the use of an automated decision system to the extent that use of the system is required by, or reasonably necessary to comply with, a federal statute, federal regulation, or binding federal contract relating to either of the following:
 
-(1) The development of aircraft for use in the national airspace.&#x20;
+(1) The development of aircraft for use in the national airspace.
 
 (2) The development of products or services for national security, military, space, or defense purposes.
 
@@ -11347,7 +11347,7 @@ For purposes of this part, “authorized representative” means an exclusive co
 
 (b) The notice shall also contain both of the following:
 
-(1) A description of new legal developments pertaining to laws enforced by the Labor and Workforce Development Agency that the Labor Commissioner deems material and necessary. The Labor Commissioner shall include a list of those developments, if any, in the template notice described in paragraph (a) of [Section 1554][LAB 1554].&#x20;
+(1) A description of new legal developments pertaining to laws enforced by the Labor and Workforce Development Agency that the Labor Commissioner deems material and necessary. The Labor Commissioner shall include a list of those developments, if any, in the template notice described in paragraph (a) of [Section 1554][LAB 1554].
 
 (2) A list, developed by the Labor Commissioner, of the enforcement agencies that may enforce the underlying rights in the notice. The Labor Commissioner shall include this list in the template notice described in paragraph (a) of [Section 1554][LAB 1554].
 
@@ -11467,17 +11467,17 @@ As used in this part:
 
 (a) Unless directed by a court order, an employer shall not use a workplace surveillance tool to monitor or surveil employees in a bathroom located in the workplace.
 
-(b) (1) An employee shall have the right to leave behind workplace surveillance tools that are on their person or in their possession when entering a bathroom.&#x20;
+(b) (1) An employee shall have the right to leave behind workplace surveillance tools that are on their person or in their possession when entering a bathroom.
 
-(2) Paragraph (1) does not apply if an employee is required to remain available during meal or rest periods pursuant to federal law or existing state law.&#x20;
+(2) Paragraph (1) does not apply if an employee is required to remain available during meal or rest periods pursuant to federal law or existing state law.
 
 (3) Notwithstanding subdivision (a), an employer may check workplace surveillance tools for the one-time entry and exit of bathrooms in the workplace.
 
 (c) An employer is not in violation of this section in either of the following circumstances:
 
-&#x20;(1) An employee voluntarily chooses to bring a workplace surveillance tool into a bathroom in the workplace.
+(1) An employee voluntarily chooses to bring a workplace surveillance tool into a bathroom in the workplace.
 
-&#x20;(2) An employee brings a workplace surveillance tool, including a badge or personal alarm system, into a bathroom in the workplace because the employer has a policy that requires that workplace surveillance tool to be in the employee’s possession while on work premises for identification or safety purposes or if the tool is required to access a locked or secured bathroom, if the workplace surveillance tool meets both of the following conditions:
+(2) An employee brings a workplace surveillance tool, including a badge or personal alarm system, into a bathroom in the workplace because the employer has a policy that requires that workplace surveillance tool to be in the employee’s possession while on work premises for identification or safety purposes or if the tool is required to access a locked or secured bathroom, if the workplace surveillance tool meets both of the following conditions:
 
 (A) Does not detect or record audio or video.
 
@@ -11507,7 +11507,7 @@ As used in this part:
 
 (a) This part is not intended to limit any other state or local law, including, but not limited to, [Section 435][LAB 435], that provides equal or greater protection to employees.
 
-(b) The provisions of this part are severable. If any provision of this part or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.&#x20;
+(b) The provisions of this part are severable. If any provision of this part or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
 
 (c) This part does not prohibit any employer from using workplace surveillance tools as required by federal law, existing state law, federal regulation, or existing state regulation.
 
@@ -12337,7 +12337,7 @@ A farm labor contractor successor to any predecessor farm labor contractor that 
 
 (2) The licensed farm labor contractor asserting the defense has not had any interest in, or connection with, the operation, ownership, management, or control of the business of the predecessor farm labor contractor within the preceding three years.
 
-&#x20;(3) The licensed farm labor contractor asserting the defense has not been determined to have violated any provision of the Labor Code within the preceding three years.
+(3) The licensed farm labor contractor asserting the defense has not been determined to have violated any provision of the Labor Code within the preceding three years.
 
 (b) Shares in the ownership, management, control of the workforce, or interrelations of business operations with the predecessor farm labor contractor.
 
@@ -12947,15 +12947,15 @@ As part of the application for license renewal, in order to establish that the r
 
 #### [1700.54.](../../../src/law/us-ca/LAB/1700.54.xml "LAB1700.54.20189671")
 
-(a) It is a violation of this article for a licensee to do any of the following:&#x20;
+(a) It is a violation of this article for a licensee to do any of the following:
 
 (1) Fail to ensure that educational materials are made available to an adult artist.
 
-(2) Fail to make available educational materials in a language understood by the artist.&#x20;
+(2) Fail to make available educational materials in a language understood by the artist.
 
 (3) Fail to request and retain a minor’s entertainment work permit.
 
-(b) If, upon inspection or investigation, the Labor Commissioner determines that a violation of any of the provisions listed in subdivision (a) has occurred, the Labor Commissioner may assess a civil penalty recoverable by the Labor Commissioner in the amount of one hundred dollars (\$100) for each violation. In enforcing this section, the Labor Commissioner shall take into consideration whether the violation was inadvertent, and in his or her discretion, may decide not to penalize the licensee when that violation was due to a clerical error or inadvertent mistake.&#x20;
+(b) If, upon inspection or investigation, the Labor Commissioner determines that a violation of any of the provisions listed in subdivision (a) has occurred, the Labor Commissioner may assess a civil penalty recoverable by the Labor Commissioner in the amount of one hundred dollars (\$100) for each violation. In enforcing this section, the Labor Commissioner shall take into consideration whether the violation was inadvertent, and in his or her discretion, may decide not to penalize the licensee when that violation was due to a clerical error or inadvertent mistake.
 
 <p class="history">Added by Stats. 2018, Ch. 967, Sec. 1.   (AB 2338)   Effective January 1, 2019.</p>
 
@@ -12987,7 +12987,7 @@ For purposes of this chapter, the following terms have the following meanings:
 
 (1) A fee calculated as a percentage of the income earned by the artist for his or her employment as an artist.
 
-(2) (A)&#x2002;Reimbursements for out-of-pocket costs actually incurred by the payee on behalf of the artist for services rendered or goods provided to the artist by an independent third party if all of the following conditions are met:
+(2) (A)<span>&#x2002;</span>Reimbursements for out-of-pocket costs actually incurred by the payee on behalf of the artist for services rendered or goods provided to the artist by an independent third party if all of the following conditions are met:
 
 (i) The payee has no direct or indirect financial interest in the third party.
 
@@ -12997,7 +12997,7 @@ For purposes of this chapter, the following terms have the following meanings:
 
 (iv) The payee maintains adequate records to establish that the amount to be reimbursed was actually advanced or owed to a third party and that the third party is not a person with whom the payee has a direct or indirect financial interest or from whom the payee receives any consideration for referring the artist. To satisfy this condition, the payee shall maintain the records for at least three years and make them available for inspection and copying within 24 hours of a written request by the Labor Commissioner, the Attorney General, a district attorney, a city attorney, or a state or local enforcement agency.
 
-(B) A person asserting a defense based upon this paragraph has the burden of producing evidence to support the defense.&#x20;
+(B) A person asserting a defense based upon this paragraph has the burden of producing evidence to support the defense.
 
 (3) Appearances, marketing, or similar activities by an artist rendered in the context of promoting that artist’s career.
 
@@ -13005,7 +13005,7 @@ For purposes of this chapter, the following terms have the following meanings:
 
 (e) “Person” means an individual, company, society, firm, partnership, association, corporation, limited liability company, trust, or other organization.
 
-(f) “Talent counseling service” means a person who does not manage or direct the development of an artist’s career and who, for a fee from, or on behalf of, an artist, provides or offers to provide, or advertises or represents itself as providing, that artist, directly or by referral to another person, with career counseling, vocational guidance, aptitude testing, or career evaluation as an artist.&#x20;
+(f) “Talent counseling service” means a person who does not manage or direct the development of an artist’s career and who, for a fee from, or on behalf of, an artist, provides or offers to provide, or advertises or represents itself as providing, that artist, directly or by referral to another person, with career counseling, vocational guidance, aptitude testing, or career evaluation as an artist.
 
 (g) “Talent listing service” means a person who, for a fee from, or on behalf of, an artist, provides or offers to provide, or advertises or represents itself as providing, an artist, directly or by referral to another person, with any of the following:
 
@@ -13371,7 +13371,7 @@ If any provision of this chapter or the application thereof to any person or cir
 
 #### [1705.4.](../../../src/law/us-ca/LAB/1705.4.xml "LAB1705.4.20092863")
 
-Compliance with this chapter does not satisfy and is not a substitute for the requirements mandated by any other applicable law, including the obligation to obtain a license under the Talent Agencies Act (Chapter 4 (commencing with [Section 1700][LAB 1700])), prior to procuring, offering, promising, or attempting to procure employment or engagements for artists.&#x20;
+Compliance with this chapter does not satisfy and is not a substitute for the requirements mandated by any other applicable law, including the obligation to obtain a license under the Talent Agencies Act (Chapter 4 (commencing with [Section 1700][LAB 1700])), prior to procuring, offering, promising, or attempting to procure employment or engagements for artists.
 
 <p class="history">Added by Stats. 2009, Ch. 286, Sec. 3.   (AB 1319)   Effective January 1, 2010.</p>
 
@@ -13459,7 +13459,7 @@ Compliance with this chapter does not satisfy and is not a substitute for the re
 
 ### [1706.1.](../../../src/law/us-ca/LAB/1706.1.xml "LAB1706.1.20126341")
 
-A person who willfully violates any provision of this chapter is guilty of a misdemeanor. Each violation is punishable by a fine not exceeding ten thousand dollars (\$10,000), by imprisonment in a county jail for not more than one year, or by both that fine and imprisonment.&#x20;
+A person who willfully violates any provision of this chapter is guilty of a misdemeanor. Each violation is punishable by a fine not exceeding ten thousand dollars (\$10,000), by imprisonment in a county jail for not more than one year, or by both that fine and imprisonment.
 
 <p class="history">Added by Stats. 2012, Ch. 634, Sec. 1.   (AB 1660)   Effective January 1, 2013.</p>
 
@@ -13467,7 +13467,7 @@ A person who willfully violates any provision of this chapter is guilty of a mis
 
 ### [1706.2.](../../../src/law/us-ca/LAB/1706.2.xml "LAB1706.2.20126341")
 
-The Attorney General, any district attorney, or any city attorney may institute an action for a violation of this chapter, including an action to restrain and enjoin a violation.&#x20;
+The Attorney General, any district attorney, or any city attorney may institute an action for a violation of this chapter, including an action to restrain and enjoin a violation.
 
 <p class="history">Added by Stats. 2012, Ch. 634, Sec. 1.   (AB 1660)   Effective January 1, 2013.</p>
 
@@ -13475,7 +13475,7 @@ The Attorney General, any district attorney, or any city attorney may institute 
 
 ### [1706.3.](../../../src/law/us-ca/LAB/1706.3.xml "LAB1706.3.20126341")
 
-A person who is injured as a result of any violation of this chapter committed by a person required to obtain a permit pursuant to paragraph (1) of subdivision (a) of [Section 1706][LAB 1706] may bring an action to recover damages or to restrain and enjoin a violation, or both. The amount of damages that may be awarded for a violation of this chapter is up to three times the damages actually incurred. A final judgment may be satisfied from the bond or deposit maintained by the Labor Commissioner, if any. A person bringing an action under this chapter who prevails shall be awarded reasonable attorney’s fees and costs. The court may award punitive damages in addition to any other amounts if it determines, by clear and convincing evidence, that the violation of this chapter was willful.&#x20;
+A person who is injured as a result of any violation of this chapter committed by a person required to obtain a permit pursuant to paragraph (1) of subdivision (a) of [Section 1706][LAB 1706] may bring an action to recover damages or to restrain and enjoin a violation, or both. The amount of damages that may be awarded for a violation of this chapter is up to three times the damages actually incurred. A final judgment may be satisfied from the bond or deposit maintained by the Labor Commissioner, if any. A person bringing an action under this chapter who prevails shall be awarded reasonable attorney’s fees and costs. The court may award punitive damages in addition to any other amounts if it determines, by clear and convincing evidence, that the violation of this chapter was willful.
 
 <p class="history">Added by Stats. 2012, Ch. 634, Sec. 1.   (AB 1660)   Effective January 1, 2013.</p>
 
@@ -13483,7 +13483,7 @@ A person who is injured as a result of any violation of this chapter committed b
 
 ### [1706.4.](../../../src/law/us-ca/LAB/1706.4.xml "LAB1706.4.20126341")
 
-The provisions of this chapter are not exclusive and do not relieve any person subject to this chapter from the duty to comply with all other laws.&#x20;
+The provisions of this chapter are not exclusive and do not relieve any person subject to this chapter from the duty to comply with all other laws.
 
 <p class="history">Added by Stats. 2012, Ch. 634, Sec. 1.   (AB 1660)   Effective January 1, 2013.</p>
 
@@ -13491,7 +13491,7 @@ The provisions of this chapter are not exclusive and do not relieve any person s
 
 ### [1706.5.](../../../src/law/us-ca/LAB/1706.5.xml "LAB1706.5.20126341")
 
-The remedies provided in this chapter are not exclusive and are in addition to any other remedies or procedures provided in any other law.&#x20;
+The remedies provided in this chapter are not exclusive and are in addition to any other remedies or procedures provided in any other law.
 
 <p class="history">Added by Stats. 2012, Ch. 634, Sec. 1.   (AB 1660)   Effective January 1, 2013.</p>
 
@@ -13697,7 +13697,7 @@ For the limited purposes of Article 2 (commencing with [Section 1770][LAB 1770])
 
 (d) For purposes of this section, the applicable prevailing wage rate shall be the current prevailing wage, as determined by the director, for the geographic area in which the factory or batching plant is located.
 
-(e) The entity hauling or delivering ready-mixed concrete to carry out a public works contract shall enter into a written subcontract agreement with the party that engaged the entity to supply the ready-mixed concrete. The written agreement shall require compliance with the requirements of this chapter. The entity hauling or delivering ready-mixed concrete shall be considered a subcontractor solely for the purposes of this chapter. Nothing in this section shall cause any entity to be treated as a contractor or subcontractor for any purpose other than the application of this chapter.&#x20;
+(e) The entity hauling or delivering ready-mixed concrete to carry out a public works contract shall enter into a written subcontract agreement with the party that engaged the entity to supply the ready-mixed concrete. The written agreement shall require compliance with the requirements of this chapter. The entity hauling or delivering ready-mixed concrete shall be considered a subcontractor solely for the purposes of this chapter. Nothing in this section shall cause any entity to be treated as a contractor or subcontractor for any purpose other than the application of this chapter.
 
 (f) The entity hauling or delivering ready-mixed concrete to carry out a public works contract shall submit a certified copy of the payroll records required by subdivision (a) of [Section 1776][LAB 1776] to the party that engaged the entity and to the general contractor within five working days after the employee has been paid, accompanied by a written time record that shall be certified by each driver for the performance of job duties in subdivision (c).
 
@@ -14041,23 +14041,23 @@ The director shall adopt regulations setting forth procedures for hearings under
 
 #### [1750.](../../../src/law/us-ca/LAB/1750.xml "LAB1750.19919061")
 
-(a) (1) The second lowest bidder, and any person, firm, association, trust, partnership, labor organization, corporation, or other legal entity which has, prior to the letting of the bids on the public works project in question, entered into a contract with the second lowest bidder, that suffers damage as a proximate result of a competitive bid for a public works project, as defined in subdivision (b), not being accepted due to the successful bidder’s violation, as evidenced by the conviction of the successful bidder therefor, of any provision of Division 4 (commencing with [Section 3200][LAB 3200]) or of the Unemployment Insurance Code, may bring an action for damages in the appropriate state court against the violating person or legal entity.&#x20;
+(a) (1) The second lowest bidder, and any person, firm, association, trust, partnership, labor organization, corporation, or other legal entity which has, prior to the letting of the bids on the public works project in question, entered into a contract with the second lowest bidder, that suffers damage as a proximate result of a competitive bid for a public works project, as defined in subdivision (b), not being accepted due to the successful bidder’s violation, as evidenced by the conviction of the successful bidder therefor, of any provision of Division 4 (commencing with [Section 3200][LAB 3200]) or of the Unemployment Insurance Code, may bring an action for damages in the appropriate state court against the violating person or legal entity.
 
-(2) There shall be a rebuttable presumption that a successful bidder who has been convicted of a violation of any provision of Division 4 (commencing with [Section 3200][LAB 3200]) of this code or of the Unemployment Insurance Code, or of both, was awarded the bid because that successful bidder was able to lower the bid due to this violation or these violations occurring on the contract for public work awarded by the public agency.&#x20;
+(2) There shall be a rebuttable presumption that a successful bidder who has been convicted of a violation of any provision of Division 4 (commencing with [Section 3200][LAB 3200]) of this code or of the Unemployment Insurance Code, or of both, was awarded the bid because that successful bidder was able to lower the bid due to this violation or these violations occurring on the contract for public work awarded by the public agency.
 
-(b) For purposes of this article:&#x20;
+(b) For purposes of this article:
 
-(1) “Public works project” means the construction, repair, remodeling, alteration, conversion, modernization, improvement, rehabilitation, replacement, or renovation of a public building or structure.&#x20;
+(1) “Public works project” means the construction, repair, remodeling, alteration, conversion, modernization, improvement, rehabilitation, replacement, or renovation of a public building or structure.
 
-(2) “Second lowest bidder” means the second lowest qualified bidder deemed responsive by the public agency awarding the contract for public work.&#x20;
+(2) “Second lowest bidder” means the second lowest qualified bidder deemed responsive by the public agency awarding the contract for public work.
 
-(3) The “second lowest bidder” and the “successful bidder” may include any person, firm, association, corporation, or other legal entity.&#x20;
+(3) The “second lowest bidder” and the “successful bidder” may include any person, firm, association, corporation, or other legal entity.
 
-(c) In an action brought pursuant to this section, the court may award costs and reasonable attorney’s fees, in an amount to be determined in the court’s discretion, to the prevailing party.&#x20;
+(c) In an action brought pursuant to this section, the court may award costs and reasonable attorney’s fees, in an amount to be determined in the court’s discretion, to the prevailing party.
 
-(d) For purposes of an action brought pursuant to this section, employee status shall be determined pursuant to Division 4 (commencing with [Section 3200][LAB 3200]) with respect to alleged violations of that division, pursuant to the Unemployment Insurance Code with respect to alleged violations of that code, and pursuant to [Section 2750.5][LAB 2750.5] with respect to alleged violations of either Division 4 (commencing with [Section 3200][LAB 3200]) or of the Unemployment Insurance Code.&#x20;
+(d) For purposes of an action brought pursuant to this section, employee status shall be determined pursuant to Division 4 (commencing with [Section 3200][LAB 3200]) with respect to alleged violations of that division, pursuant to the Unemployment Insurance Code with respect to alleged violations of that code, and pursuant to [Section 2750.5][LAB 2750.5] with respect to alleged violations of either Division 4 (commencing with [Section 3200][LAB 3200]) or of the Unemployment Insurance Code.
 
-(e) The right of action established pursuant to this article shall not be construed to diminish rights of action established pursuant to Section 19102 of, and Article 1.8 (commencing with Section 20104.70) of Chapter 1 of Part 3 of Division 2 of, the Public Contract Code.&#x20;
+(e) The right of action established pursuant to this article shall not be construed to diminish rights of action established pursuant to Section 19102 of, and Article 1.8 (commencing with Section 20104.70) of Chapter 1 of Part 3 of Division 2 of, the Public Contract Code.
 
 (f) A second lowest bidder who has been convicted of a violation of any provision of Division 4 (commencing with [Section 3200][LAB 3200]) of the Labor Code or of the Unemployment Insurance Code, or both, within one year prior to filing the bid for public work, and who has failed to take affirmative steps to correct that violation or those violations, is prohibited from taking any action authorized by this section.
 
@@ -14139,7 +14139,7 @@ This section is applicable only to work performed under contract, and is not app
 
 (k) Failure of a contractor or subcontractor, owner, director, officer, or managing agent of the contractor or subcontractor to observe a stop order issued and served upon them pursuant to subdivision (j) is guilty of a misdemeanor punishable by imprisonment in county jail not exceeding 60 days or by a fine not exceeding ten thousand dollars (\$10,000), or both.
 
-(<i>l</i>) This section shall apply to any bid proposal submitted on or after March 1, 2015, and any contract for public work entered into on or after April 1, 2015. This section shall also apply to the performance of any public work, as defined in this chapter, on or after January 1, 2018, regardless of when the contract for public work was entered.
+(*l*) This section shall apply to any bid proposal submitted on or after March 1, 2015, and any contract for public work entered into on or after April 1, 2015. This section shall also apply to the performance of any public work, as defined in this chapter, on or after January 1, 2018, regardless of when the contract for public work was entered.
 
 (m) Penalties received pursuant to this section shall be deposited in the State Public Works Enforcement Fund established by [Section 1771.3][LAB 1771.3] and shall be used only for the purposes specified in that section.
 
@@ -15945,9 +15945,9 @@ All employers shall comply with standards relating to the ready availability of 
 
 For purposes of this part, the following definitions shall apply:
 
-(a) “Change in control” means any sale, purchase, assignment, acquisition, transfer, contribution, or other disposition of all or substantially all of the assets, cash on hand, or a controlling interest, including by consolidation, merger, or reorganization, of or by the incumbent grocery employer or any person who controls the incumbent grocery employer or any grocery establishment under the operation or control of either the incumbent grocery employer or any person who controls the incumbent grocery employer.&#x20;
+(a) “Change in control” means any sale, purchase, assignment, acquisition, transfer, contribution, or other disposition of all or substantially all of the assets, cash on hand, or a controlling interest, including by consolidation, merger, or reorganization, of or by the incumbent grocery employer or any person who controls the incumbent grocery employer or any grocery establishment under the operation or control of either the incumbent grocery employer or any person who controls the incumbent grocery employer.
 
-(b) “Eligible grocery worker” means any individual whose primary place of employment is at the grocery establishment subject to a change in control, and who has worked for the incumbent grocery employer for at least six months prior to the execution of the transfer document. “Eligible grocery worker” does not include a managerial, supervisory, or confidential employee.&#x20;
+(b) “Eligible grocery worker” means any individual whose primary place of employment is at the grocery establishment subject to a change in control, and who has worked for the incumbent grocery employer for at least six months prior to the execution of the transfer document. “Eligible grocery worker” does not include a managerial, supervisory, or confidential employee.
 
 (c) “Employment commencement date” means the date on which an eligible grocery worker retained by the successor grocery employer pursuant to this part commences work for the successor grocery employer in exchange for benefits and compensation under the terms and conditions established by the successor grocery employer and as required by law.
 
@@ -16143,7 +16143,7 @@ As used in this part:
 
 (e) “Division” means the Division of Labor Standards Enforcement.
 
-(f) “Industrial homeworker” means any person who does industrial homework.&#x20;
+(f) “Industrial homeworker” means any person who does industrial homework.
 
 (g) “To employ” means to engage, suffer or permit any person to do industrial homework, or to tolerate, suffer, or permit articles or materials under one’s custody or control to be manufactured in a home by industrial homework.
 
@@ -16319,15 +16319,15 @@ Every person who employs or otherwise avails himself of the services of industri
 
 (b) Keep in a manner approved by the division, accurate information as follows:
 
-1\. Full name and home address of each industrial homeworker employed by him;&#x20;
+1. Full name and home address of each industrial homeworker employed by him;
 
-2\. Amount and description of materials delivered to each industrial homeworker employed by him with date of delivery, and rate of compensation;
+2. Amount and description of materials delivered to each industrial homeworker employed by him with date of delivery, and rate of compensation;
 
-3\. Gross amount of compensation paid to each industrial homeworker employed by him and date of payment;
+3. Gross amount of compensation paid to each industrial homeworker employed by him and date of payment;
 
-4\. Names and addresses of all agents or independent contractors to whom he has delivered materials or articles for manufacture by industrial homework together with quantity, description of materials and date of delivery;
+4. Names and addresses of all agents or independent contractors to whom he has delivered materials or articles for manufacture by industrial homework together with quantity, description of materials and date of delivery;
 
-5\. Names and addresses of all manufacturers or independent contractors from whom he has received articles or materials for industrial homework together with quantity, description of materials and date of receipt.
+5. Names and addresses of all manufacturers or independent contractors from whom he has received articles or materials for industrial homework together with quantity, description of materials and date of receipt.
 
 (c) Furnish to the division at its request reports or information which the division requires to carry out the provisions of this part. Such reports and information shall be verified as requested by the division.
 
@@ -16377,7 +16377,7 @@ Several manufacturers, however, have attempted to avoid liability as a guarantor
 
 This act, therefore, revises this part to make clear that a person contracting to have garments made is liable for the full amount of unpaid minimum, regular, overtime, and other premium wages, as well as reimbursement for expenses owed to the workers who manufacture those garments regardless of how many layers of contracting that person may use.
 
-&#x20;Assembly Bill 633 was also designed to ensure that underpaid, and unpaid, garment workers would be able to recoup their stolen wages, even when factories shut down, declared bankruptcy, or otherwise shirked their obligations to lawfully pay their workers. In order to make sure that these workers were made whole, Assembly Bill 633 required that a portion of garment manufacturers’ annual registration or renewal fees be deposited into a fund. However, in the last 20 years, registration and renewal fees have remained frozen in place, while minimum wage and worker claims have risen steadily, meaning the revenues flowing into the fund have not kept up with the demands on the fund. As a result, workers who have already proven that they are owed stolen wages are on a waiting list, waiting anywhere from 5 to 20 years, to be paid. While the Legislature recently passed a budget with a one-time appropriation of funds temporarily eliminating the waiting list, structural change is necessary in order to permanently eliminate the hardship placed on garment workers who are unable to recoup their stolen wages within a reasonable amount of time.
+Assembly Bill 633 was also designed to ensure that underpaid, and unpaid, garment workers would be able to recoup their stolen wages, even when factories shut down, declared bankruptcy, or otherwise shirked their obligations to lawfully pay their workers. In order to make sure that these workers were made whole, Assembly Bill 633 required that a portion of garment manufacturers’ annual registration or renewal fees be deposited into a fund. However, in the last 20 years, registration and renewal fees have remained frozen in place, while minimum wage and worker claims have risen steadily, meaning the revenues flowing into the fund have not kept up with the demands on the fund. As a result, workers who have already proven that they are owed stolen wages are on a waiting list, waiting anywhere from 5 to 20 years, to be paid. While the Legislature recently passed a budget with a one-time appropriation of funds temporarily eliminating the waiting list, structural change is necessary in order to permanently eliminate the hardship placed on garment workers who are unable to recoup their stolen wages within a reasonable amount of time.
 
 (b) By restoring the original intent of this part, the Legislature will be able to more effectively establish and regulate a system of registration, penalties, confiscation, bonding requirements, and misdemeanors for the imposition of prompt and effective criminal and civil sanctions against violations of, and especially patterns and practices of violations of, any of the laws as set forth herein and regulations of this state applicable to the employment of workers in the garment industry. The civil penalties provided for in this part are in addition to any other penalty provided by law. This part shall be deemed an exercise of the police power of the state for the protection of the public welfare, prosperity, health, safety, and peace of the people of the State of California. Nothing herein shall prohibit a local municipality from enacting its own protections for workers employed in the garment industry, so long as those protections are equal to, or in addition to, the protections provided herein.
 
@@ -16431,7 +16431,7 @@ The commissioner shall promulgate all regulations and rules necessary to carry o
 
 (6) All contracts, invoices, purchase orders, work or job orders, and style or cut sheets. This documentation shall include the business names, addresses, and contact information of the contracting parties.
 
-(7) A copy of the garment license of every person engaged in garment manufacturing who is required to register with the Labor Commissioner pursuant to [Section 2675][LAB 2675], and with whom the employer has entered into a contract for the performance of garment manufacturing.&#x20;
+(7) A copy of the garment license of every person engaged in garment manufacturing who is required to register with the Labor Commissioner pursuant to [Section 2675][LAB 2675], and with whom the employer has entered into a contract for the performance of garment manufacturing.
 
 (8) The ages of all minor employees.
 
@@ -16497,7 +16497,7 @@ The Labor Commissioner shall present their assessment of the amount of wages, an
 
 (k) The payment of the wages provided in this section shall not be used as a basis for finding that the brand guarantor or registered garment manufacturer making the payment is a joint employer, coemployer, or single employer of any employees of a contractor that is also a registered garment manufacturer.
 
-(<i>l</i>) The Labor Commissioner may, in their discretion, revoke, deny, or suspend the registration under this part of any registrant that fails to pay, on a timely basis, any wages awarded pursuant to this section, after the award has become final. This subdivision is declaratory of existing law.
+(*l*) The Labor Commissioner may, in their discretion, revoke, deny, or suspend the registration under this part of any registrant that fails to pay, on a timely basis, any wages awarded pursuant to this section, after the award has become final. This subdivision is declaratory of existing law.
 
 (m) The Labor Commissioner may also enforce this section by issuing stop orders or citations. The procedures for issuing, contesting, and enforcing judgments for citations issued by the Labor Commissioner under this section shall be the same as those set forth in subdivisions (b) to (k), inclusive, of [Section 1197.1][LAB 1197.1].
 
@@ -16719,7 +16719,7 @@ It shall be illegal for any person registered pursuant to this chapter and contr
 
 (b) The order imposing the penalty may be served personally or by registered mail in accordance with subdivision (c) of [Section 11505 of the Government Code][GOV 11505]. The order shall be in writing and shall describe the nature of the violation, including reference to the statutory provisions, rules, or regulations alleged to have been violated.
 
-(c) The penalties shall be a civil penalty of one hundred dollars (\$100) for each affected employee for the initial violation and a civil penalty of two hundred dollars (\$200) for each affected employee for the second or subsequent violation.&#x20;
+(c) The penalties shall be a civil penalty of one hundred dollars (\$100) for each affected employee for the initial violation and a civil penalty of two hundred dollars (\$200) for each affected employee for the second or subsequent violation.
 
 (d) If a person is subject to civil penalties for a violation described in subdivision (a), but does not employ one or more workers, the civil penalty shall be five hundred dollars (\$500), and the person shall not be guilty of a misdemeanor as specified in [Section 2676][LAB 2676].
 
@@ -16851,7 +16851,7 @@ To facilitate the conduct of the hearing, the following procedures shall govern:
 
 (a) Upon good cause shown by a party, the chairperson shall be empowered to issue subpoenae duces tecum and ad testificandum.
 
-(b) Each party may be represented by an attorney at the party’s own expense.&#x20;
+(b) Each party may be represented by an attorney at the party’s own expense.
 
 (c) The formal rules of evidence shall not be applicable, but any relevant evidence shall be admitted if it is evidence upon which responsible persons would rely in the conduct of serious business affairs.
 
@@ -16945,11 +16945,11 @@ The Legislature finds and declares that the garment industry is rife with both e
 
 (3) Prevent sheep from wandering or becoming lost.
 
-&#x20;(4) Protect sheep against predators and the eating of poisonous plants.
+(4) Protect sheep against predators and the eating of poisonous plants.
 
-&#x20;(5) Assist in the lambing, docking, or shearing of sheep.
+(5) Assist in the lambing, docking, or shearing of sheep.
 
-&#x20;(6) Provide water or feed supplementary rations to sheep.
+(6) Provide water or feed supplementary rations to sheep.
 
 <p class="history">Amended by Stats. 2022, Ch. 569, Sec. 41.   (AB 156)   Effective September 27, 2022.</p>
 
