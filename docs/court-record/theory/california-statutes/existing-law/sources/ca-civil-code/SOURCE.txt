@@ -85,3 +85,8 @@ CIV-1556.xml      LAW_SECTION_TBL_45249.lob 147e173662629a27212c86a91cfa0d7caae9
     Enacted 1872.
 CIV-1557.xml      LAW_SECTION_TBL_45250.lob 1cdc06365dd7f71115b6acf411d47fb43a76aad272b5094ed683e0a0edad52bd
     Repealed and added by Stats. 1992, Ch. 163, Sec. 9.   Effective January 1, 1993.   Operative January 1, 1994, by Sec. 161 of Ch. 163.
+Added for the estate of a minor and of a living person (a guardian's care and accounts; breach of trust and the trustee's liability for loss; personal rights; ownership):
+CIV-43.xml        LAW_SECTION_TBL_43849.lob cb8dccf2298a758aede94d2d06f3db09692c02b1475c79ef2bc16dc31c323d63
+    Amended by Stats. 1953, Ch. 604.
+CIV-654.xml       LAW_SECTION_TBL_9642.lob d3ef5019b6a1f9491ed906f8688bce5c39dc95a9a2d94269760e689b8d98fd0a
+    Enacted 1872.

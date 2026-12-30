@@ -19,3 +19,12 @@ PROB-39.xml       LAW_SECTION_TBL_115058.lob e1ca9ce0ebb4806939beedc75ac7d081767
     Amended by Stats. 1997, Ch. 724, Sec. 2.   Effective January 1, 1998.
 PROB-16040.xml    LAW_SECTION_TBL_101223.lob f19c94d4b3eb664189a605213d5b6b2e2d275b23db5ca3e65d1d887e938456f5
     Amended by Stats. 1995, Ch. 63, Sec. 4.   Effective January 1, 1996.
+Added for the estate of a minor and of a living person (a guardian's care and accounts; breach of trust and the trustee's liability for loss; personal rights; ownership):
+PROB-2401.xml     LAW_SECTION_TBL_99995.lob 8241cce3d77bc33b1bd23883c38cf4b78d8f56136ab45014ae67e7f124922428
+    Amended by Stats. 2021, Ch. 417, Sec. 21.   (AB 1194)   Effective January 1, 2022.
+PROB-2620.xml     LAW_SECTION_TBL_114682.lob 10057913f05b888615b6daa70e710906a0916dff7e841ab7c01b52700a264a60
+    Amended by Stats. 2021, Ch. 417, Sec. 22.   (AB 1194)   Effective January 1, 2022.
+PROB-16400.xml    LAW_SECTION_TBL_101084.lob f27a03bc365e6a194e19f1ffd92c000e168d62f5031926e023b1714885e7cae6
+    Enacted by Stats. 1990, Ch. 79.
+PROB-16440.xml    LAW_SECTION_TBL_101227.lob 5c6793d61354b9ba784bd9144c17722b96fab4f9fd14378917cf2b64cfac32c2
+    Enacted by Stats. 1990, Ch. 79.
