@@ -150,3 +150,14 @@ FAM-4560.xml      LAW_SECTION_TBL_25691.lob 2797b01800e58e3f9c7650cecc0347239853
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
 FAM-4561.xml      LAW_SECTION_TBL_25692.lob cb72ed08aa1f77cae0a5909c9fb393b5086856789cab479ae7d4b5d8260d5072
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+Added for the parent's decision-making powers coupled with responsibility, and parentage that agreements cannot bar (the trust created by parentage, and its irrevocability):
+FAM-3003.xml      LAW_SECTION_TBL_8659.lob 32319b79055bb42b7a6d0b6070d7a672321136130860bd927082e89c47f2b595
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-3006.xml      LAW_SECTION_TBL_23605.lob 93f516b6d7f5249fbc3ff373c6cc1c3ec9bb37deed020eb9af55dda71a79cd54
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-6903.xml      LAW_SECTION_TBL_27181.lob fa2d30dbeb8ebde4a8321af9563ea21a8ffbe8e964143e4f819383b1b8e2ed6c
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-6910.xml      LAW_SECTION_TBL_20158.lob 60a978fbdc9b4d1b66deeb41060070d48ca3b46c969d3ca6b4b55bef3180b11a
+    Amended by Stats. 1996, Ch. 563, Sec. 2.   Effective January 1, 1997.
+FAM-7632.xml      LAW_SECTION_TBL_20119.lob 453002a720aa31eb4af9f657411ddd0446111519a779f1b97a193097f1747aae
+    Amended by Stats. 2013, Ch. 510, Sec. 9.   (AB 1403)   Effective January 1, 2014.
