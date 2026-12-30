@@ -12,10 +12,12 @@ Structure, all from the Legislature's tables (LAW_TOC_TBL, LAW_TOC_SECTIONS_TBL,
   headings  each lower node at the level of its NODE_LEVEL, each section one level below its node; every node and
             section preceded by an anchor: toc-<treepath>, sec-<section file name without .xml>
   section   heading: the section number as the table gives it, linked to the section's file, with its
-            LAW_SECTION_TBL id as the link title; its text by tools/caml_md (one line per paragraph); its history line
+            LAW_SECTION_TBL id as the link title; its text by pandoc with tools/caml.lua (tools/pandoc_md: one
+            line per paragraph, one pandoc run per file); its history line
   links     cross-references in the text matched by LINK_PATTERNS, written as reference links whose words are the
             text's own words; the definitions are at the end of the file. Nothing else is linked.
-sections(text) reads a file back into (LAW_SECTION_TBL id, caml:Content) pairs.
+Headings: the Legislature's heading text with each Markdown punctuation character backslash-escaped (CommonMark
+allows a backslash before any ASCII punctuation). tools/md_inverse.sections reads a file back with GitHub's parser.
 """
 import csv
 import os
@@ -24,7 +26,7 @@ import sys
 
 from lxml import etree
 
-from tools import caml_md, pubinfo
+from tools import caml_md, pandoc_md, pubinfo
 
 VARIANTS = ('h1-node-heading', 'filename-title')
 LEGINFO = 'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=%s&sectionNum=%s.'
@@ -38,7 +40,7 @@ def _xml_text(s):
 
 
 def _md(s):
-    return caml_md._md_text(s)
+    return re.sub(r'([\\`*_\[\]<>#|~&!$])', r'\\\1', s)
 
 
 def load(law_dir, code):
@@ -105,9 +107,7 @@ def plan(law_dir, code):
 
 
 def link_line(line, code, p, here, found):
-    """Reference links for the cross-references in one inline line; found collects (label, target)."""
-    if caml_md._raw(line) is not None:
-        return line
+    """Reference links for the cross-references in one paragraph line; found collects (label, target)."""
     pattern = re.compile(r'Section %s((?:\([A-Za-z0-9]+\))*)( of (?:this code|the ([A-Z][A-Za-z ]*? Code)))?(?![\w.]*\d)'
                          % NUM)
     out, last = [], 0
@@ -150,6 +150,11 @@ def render_file(p, code, top, variant):
         out.append('title: "%s"' % top_heading.replace('\\', '\\\\').replace('"', '\\"'))
     out += ['code: %s' % code, 'treepath: "%s"' % top, 'source: %sSOURCE.txt' % src, '---', '']
     found = {}
+    texts = {}
+    for r in nodes:
+        for i in p['in_node'].get(r[pubinfo.T_TREEPATH], []):
+            texts[i] = etree.parse(os.path.join(p['law_dir'], p['lock'][i]['file'])).getroot()
+    markdown = pandoc_md.to_markdown(texts)
     for r in nodes:
         path, level = r[pubinfo.T_TREEPATH], int(r[pubinfo.T_LEVEL])
         h = level + shift
@@ -166,9 +171,12 @@ def render_file(p, code, top, variant):
             out += ['<a id="sec-%s"></a>' % stem, '']
             out += ['%s [%s](%s%s "%s")' % ('#' * (level + 1 + shift), _md(row['section'] + '.'), src, row['file'], i),
                     '']
-            x = etree.parse(os.path.join(p['law_dir'], row['file'])).getroot()
-            for line in caml_md.to_md(x):
-                out += [link_line(line, code, p, name, found), '']
+            blocks = list(caml_md.normalize(texts[i]))
+            lines = markdown[i]
+            if len(lines) != len(blocks):
+                raise SystemExit('%s: %d blocks but %d Markdown lines' % (i, len(blocks), len(lines)))
+            for b, line in zip(blocks, lines):
+                out += [link_line(line, code, p, name, found) if caml_md.is_inline(b) else line, '']
             out += ['<p class="history">%s</p>' % _xml_text(row['history']), '']
     if found:
         out += [LINKS_NOTE, '']
@@ -199,47 +207,6 @@ def render(law_dir, code, variant):
     files = {p['names_of'][top]: render_file(p, code, top, variant) for top in p['files']}
     files['README.md'] = render_readme(p, code, variant)
     return files
-
-
-def _strip_links(line):
-    out, i = [], 0
-    while i < len(line):
-        if line[i] == '\\':
-            out.append(line[i:i + 2])
-            i += 2
-            continue
-        if line[i] == '[':
-            j = i + 1
-            while line[j] != ']':
-                j += 2 if line[j] == '\\' else 1
-            k = line.index(']', j + 2)
-            out.append(line[i + 1:j])
-            i = k + 1
-            continue
-        out.append(line[i])
-        i += 1
-    return ''.join(out)
-
-
-HEADING = re.compile(r'^#{1,6} \[[^\]]*\]\([^ )]+ "([^"]+)"\)$')
-
-
-def sections(text):
-    lines = [l for l in text.split('\n') if l]
-    out, i = [], 0
-    while i < len(lines):
-        m = HEADING.match(lines[i])
-        if not m:
-            i += 1
-            continue
-        j = i + 1
-        body = []
-        while not lines[j].startswith('<p class="history">'):
-            body.append(lines[j] if caml_md._raw(lines[j]) is not None else _strip_links(lines[j]))
-            j += 1
-        out.append((m.group(1), caml_md.from_md(body)))
-        i = j + 1
-    return out
 
 
 if __name__ == '__main__':

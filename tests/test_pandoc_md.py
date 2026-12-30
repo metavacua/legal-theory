@@ -65,7 +65,7 @@ class Mapping(unittest.TestCase):
         roundtrip(self, '<p>a*b_c [d] &lt;e&gt; #f `g` \\h | ~i &amp; $50 !j *k* __l__</p>')
 
     def test_line_start_that_markdown_would_read_as_a_block(self):
-        for text in ('1. item', '2) item', '- dash', '+ plus', '= eq', '---', '> quote', '# hash', '    indented'):
+        for text in ('1. item', '2) item', '- dash', '+ plus', '= eq', '---', '-----', '--', '===', '~~~', '> quote', '# hash', '    indented'):
             roundtrip(self, '<p>%s</p>' % text.replace('>', '&gt;'))
 
     def test_leading_and_trailing_space_kept(self):
