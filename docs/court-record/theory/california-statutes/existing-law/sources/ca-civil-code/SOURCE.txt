@@ -96,3 +96,8 @@ CIV-3439.04.xml   LAW_SECTION_TBL_43602.lob fad7b2ac7e40f914e93d61e8f37cec85b145
 Added for the legal personhood of a child's or family's estate and who may employ a parent (persons defined; trusts and trustees' contracts; limited liability companies; employer defined):
 CIV-14.xml        LAW_SECTION_TBL_9722.lob 02d00fd6901b90789ba5a94a55572be3dab381947c984dbce44b25e3333e8fef
     Amended by Stats. 2016, Ch. 50, Sec. 3.   (SB 1005)   Effective January 1, 2017.
+Added for revocable and irrevocable trusts and involuntary (constructive) trusts, on which structures can employ a parent:
+CIV-2223.xml      LAW_SECTION_TBL_37046.lob f8d5876a05dd3e83f6c2458efaeb8c2f2af1bb04eeb6ddd55518465ddc1aa911
+    Repealed and added by Stats. 1986, Ch. 820, Sec. 8.   Operative July 1, 1987, by Sec. 43 of Ch. 820.
+CIV-2224.xml      LAW_SECTION_TBL_47064.lob 0f117cef6ebccdade2aebd6ef965eaa1c7b65a1a73a34094025e3428cbeee8c7
+    Repealed and added by Stats. 1986, Ch. 820, Sec. 8.   Operative July 1, 1987, by Sec. 43 of Ch. 820.

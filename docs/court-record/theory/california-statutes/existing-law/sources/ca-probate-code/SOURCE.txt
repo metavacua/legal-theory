@@ -198,3 +198,10 @@ PROB-82.xml       LAW_SECTION_TBL_115224.lob c585447486253f6b5ad15eab72730910005
     Enacted by Stats. 1990, Ch. 79.
 PROB-56.xml       LAW_SECTION_TBL_56944.lob 22ba4bf6fd574ba26fae4f9830e9b1f0321439b83450972b19f5dda361971e58
     Amended by Stats. 1994, Ch. 1010, Sec. 202.   Effective January 1, 1995.
+Added for revocable and irrevocable trusts and involuntary (constructive) trusts, on which structures can employ a parent:
+PROB-15400.xml    LAW_SECTION_TBL_101322.lob ef5689ffe4c035e2dd81353d0a045b49b5dfccf6f20df2286953f788f6fb152d
+    Enacted by Stats. 1990, Ch. 79.
+PROB-15800.xml    LAW_SECTION_TBL_114763.lob d64dac8f8da885a29b8d71efa7c0472bcbfb60cdd910521f1c2a30eb75055378
+    Amended by Stats. 2022, Ch. 420, Sec. 42.   (AB 2960)   Effective January 1, 2023.
+PROB-18200.xml    LAW_SECTION_TBL_100839.lob 5447482036b24f83119735e84caf61b4a9bacf5b70f246a1a6708a36e21899bb
+    Enacted by Stats. 1990, Ch. 79.
