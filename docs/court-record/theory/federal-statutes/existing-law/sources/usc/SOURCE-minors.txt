@@ -29,3 +29,7 @@ Downloaded 2026-12-30.
     29 U.S.C. § 213(a)(1), (a)(15) (Fair Labor Standards Act, minimum wage and overtime exemptions)
     https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec213.htm
     SHA-256 cb6c30589da686c39310a3333f7219ff098b929e21e358a5044a961d23371e8a
+42-usc-666.htm
+    42 U.S.C. § 666
+    https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapIV-partD-sec666.htm
+    SHA-256 9cb0d88471b8fc50726b4b21c808f9e3dd57f38b232dba65652e6d61a26010d8

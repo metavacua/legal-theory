@@ -2,6 +2,11 @@ Opinions on minors, parents and families, mainly of the California courts.
 Files ending in .json are Caselaw Access Project records (Harvard Law School Library, https://static.case.law/), unchanged.
 Downloaded 2026-12-30.
 
+adoption-of-eb-C092765.txt
+    Adoption of E.B. (2022) 76 Cal.App.5th 359
+    https://www4.courts.ca.gov/opinions/archive/C092765.PDF
+    text made with pdftotext -layout (Poppler); SHA-256 of the PDF 237a16085a7facdd8fc470c6c31cfcb1bffcb27131eef50b4d874e8771e85b5a
+    SHA-256 f1748c468a2bc46da47cb1309b1ce509f31fe4662394e151cb18aee47cc4f9ac
 adoption-of-kelsey-s-1-cal-4th-816.json
     Adoption of Kelsey S. (1992) 1 Cal.4th 816
     https://static.case.law/cal-4th/1/cases/0816-01.json
@@ -34,10 +39,19 @@ burnand-v-irigoyen-30-cal-2d-861.json
     Burnand v. Irigoyen (1947) 30 Cal.2d 861
     https://static.case.law/cal-2d/30/cases/0861-01.json
     SHA-256 3b3a704798b6a6e0204d4a09debd424c8575da5f8f96d1ab881f161251538de1
+ca-v-cp-C084473.txt
+    C.A. v. C.P. (2018) 29 Cal.App.5th 27
+    https://www4.courts.ca.gov/opinions/archive/C084473.PDF
+    text made with pdftotext -layout (Poppler); SHA-256 of the PDF 409c26e7fee729f89c61a1d5c80b0db84624a9b45945a3a1ed5eb2645dd987e1
+    SHA-256 8c3d6f4cc8f9c215d2dfffe6706c0baf010d6c6854a1468ca9242c35f69641e1
 city-of-hope-v-genentech-43-cal-4th-375.json
     City of Hope National Medical Center v. Genentech, Inc. (2008) 43 Cal.4th 375
     https://static.case.law/cal-4th/43/cases/0375-01.json
     SHA-256 ce66f62821bb68dba0e1b4345562fb833ff62ee4ae843379f9b093c70910c94a
+cm-v-mc-7-cal-app-5th-1188.json
+    C.M. v. M.C. (2017) 7 Cal.App.5th 1188
+    https://static.case.law/cal-app-5th/7/cases/1188-01.json
+    SHA-256 d9544ea4afad1a6f4c44b599aaa7da170c0a061dc7e7b7cd06442aa3668a3bfb
 committee-on-childrens-television-35-cal-3d-197.json
     Committee on Children's Television, Inc. v. General Foods Corp. (1983) 35 Cal.3d 197
     https://static.case.law/cal-3d/35/cases/0197-01.json
@@ -78,6 +92,10 @@ doyle-v-giuliucci-62-cal-2d-606.json
     Doyle v. Giuliucci (1965) 62 Cal.2d 606, 609–610
     https://static.case.law/cal-2d/62/cases/0606-01.json
     SHA-256 3f81beb28b2a5298829c45a6bc69432efdedec672e03144ab5b587538a9a0895
+dunkin-v-boskey-82-cal-app-4th-171.json
+    Dunkin v. Boskey (2000) 82 Cal.App.4th 171
+    https://static.case.law/cal-app-4th/82/cases/0171-01.json
+    SHA-256 7ac00fa303c7399912ffac3675456f92dc0a9c055ec0616b671a4c31abbe5098
 elisa-b-v-superior-court-37-cal-4th-108.json
     Elisa B. v. Superior Court (2005) 37 Cal.4th 108
     https://static.case.law/cal-4th/37/cases/0108-01.json
@@ -147,10 +165,22 @@ in-re-carboni-46-cal-app-2d-605.json
     In re Carboni (1941) 46 Cal.App.2d 605, 613
     https://static.case.law/cal-app-2d/46/cases/0605-01.json
     SHA-256 84b69e57ab3e510864c09fd5a32677ddfd5c767c2acd4011350068fdf9810cb1
+in-re-cheryl-e-161-cal-app-3d-587.json
+    In re Cheryl E. (1984) 161 Cal.App.3d 587
+    https://static.case.law/cal-app-3d/161/cases/0587-01.json
+    SHA-256 7dde39662e286852689a36be5dfb83a6e8b314ef7fb0154038a44361bac6b0ba
+in-re-donovan-l-244-cal-app-4th-1075.json
+    In re Donovan L. (2016) 244 Cal.App.4th 1075
+    https://static.case.law/cal-app-4th/244/cases/1075-01.json
+    SHA-256 ffa18849348e4cd269ba6f2e4ab2f35d0cfa3ad4301643f51e1722bf7b555655
 in-re-jasmon-o-8-cal-4th-398.json
     In re Jasmon O. (1994) 8 Cal.4th 398
     https://static.case.law/cal-4th/8/cases/0398-01.json
     SHA-256 51717ae327d58648f749b4f348ff7bcabad0f80c278987b8c4c61f47da475942
+in-re-jl-159-cal-app-4th-1010.json
+    In re J.L. (2008) 159 Cal.App.4th 1010
+    https://static.case.law/cal-app-4th/159/cases/1010-01.json
+    SHA-256 6a5d7f4e3160a6d26b6f55c60c25e5244c755313948c1488b0b77448d1b47df3
 in-re-keck-100-cal-app-513.json
     In re Guardianship of Keck (1929) 100 Cal.App. 513 (Keck v. Keck)
     https://static.case.law/cal-app/100/cases/0513-01.json
@@ -195,6 +225,10 @@ in-re-marriage-of-jackson-136-cal-app-4th-980.json
     In re Marriage of Jackson (2006) 136 Cal.App.4th 980
     https://static.case.law/cal-app-4th/136/cases/0980-01.json
     SHA-256 cc93749e24be3d6dcb0fc3870a449aba3c2d54cb2df082212ee7f6c23f14c8fb
+in-re-marriage-of-moschetta-25-cal-app-4th-1218.json
+    In re Marriage of Moschetta (1994) 25 Cal.App.4th 1218
+    https://static.case.law/cal-app-4th/25/cases/1218-01.json
+    SHA-256 b277494cf22dbe59e7f8d1d3ae36bb6d2a9e5dabbc90f286b67ee61c6dd99667
 in-re-nicholas-h-28-cal-4th-56.json
     In re Nicholas H. (2002) 28 Cal.4th 56
     https://static.case.law/cal-4th/28/cases/0056-01.json
@@ -212,6 +246,10 @@ j-r-v-electronic-arts-E080414.txt
     https://www.courts.ca.gov/opinions/archive/E080414.PDF
     text made with pdftotext -layout (Poppler); SHA-256 of the PDF bbc6d70a2968d20b7ca146e01a05e5937eb99ac5b64b51eb035b90b9cac8baa9
     SHA-256 2b05bcd75e1058e165db2dd7c9170bdf0210b72d2dbfcc16ff933eb7df908c55
+jhordan-c-v-mary-k-179-cal-app-3d-386.json
+    Jhordan C. v. Mary K. (1986) 179 Cal.App.3d 386
+    https://static.case.law/cal-app-3d/179/cases/0386-01.json
+    SHA-256 a4b4ca5a61936f551f3148f745460156a365b9a9969d70273ef7b54d02c0ba25
 johnson-v-calvert-5-cal-4th-84.json
     Johnson v. Calvert (1993) 5 Cal.4th 84
     https://static.case.law/cal-4th/5/cases/0084-01.json
@@ -240,6 +278,10 @@ kristine-m-v-david-p-135-cal-app-4th-783.json
     Kristine M. v. David P. (2006) 135 Cal.App.4th 783
     https://static.case.law/cal-app-4th/135/cases/0783-01.json
     SHA-256 e3f43eb1d20a1cb702a873debe33317e778ea59f00c27bfbb44f92dbcb4fd4c8
+kyne-v-kyne-38-cal-app-2d-122.json
+    Kyne v. Kyne (1940) 38 Cal.App.2d 122
+    https://static.case.law/cal-app-2d/38/cases/0122-01.json
+    SHA-256 08dbc8888db65e55fd80862699f3586deb2635b45804fd0fd7c509d507d4bf01
 lakenan-v-lakenan-256-cal-app-2d-615.json
     Lakenan v. Lakenan (1967) 256 Cal.App.2d 615
     https://static.case.law/cal-app-2d/256/cases/0615-01.json
@@ -260,10 +302,19 @@ marriage-of-utigard-126-cal-app-3d-133.json
     In re Marriage of Utigard (1981) 126 Cal.App.3d 133
     https://static.case.law/cal-app-3d/126/cases/0133-01.json
     SHA-256 832e100f23428ab4bffc73e06661bc6ef68b964069664535e47c3ae04c20639c
+marvin-v-marvin-18-cal-3d-660.json
+    Marvin v. Marvin (1976) 18 Cal.3d 660
+    https://static.case.law/cal-3d/18/cases/0660-01.json
+    SHA-256 759c5f83a290088d888f79b4614d3d7655f72420cdffc03cf7ab2e546eb76226
 mcmurray-v-sivertsen-28-cal-app-2d-541.json
     McMurray v. Sivertsen (1938) 28 Cal.App.2d 541
     https://static.case.law/cal-app-2d/28/cases/0541-01.json
     SHA-256 b51da331e7248273e1981e2db4dc0c4fe1e3966a31ae2a0dd2fc6a96e7f89ff1
+miles-v-gerstein-C099438M.txt
+    Miles v. Gerstein (2025) 110 Cal.App.5th 88, as modified April 11, 2025
+    https://www4.courts.ca.gov/opinions/archive/C099438M.PDF
+    text made with pdftotext -layout (Poppler); SHA-256 of the PDF 83debd7b220d08876559d22f14714683dd05805163c7a6da16727906a904004a
+    SHA-256 30a20aca6e26668bcc1f10487f607a9a41f57842ad1a9da6ccf411477f5bc840
 morgan-v-morgan-220-cal-app-2d-665.json
     Morgan v. Morgan (1963) 220 Cal.App.2d 665
     https://static.case.law/cal-app-2d/220/cases/0665-01.json
@@ -308,6 +359,10 @@ safai-v-safai-164-cal-app-4th-233.json
     Safai v. Safai (2008) 164 Cal.App.4th 233
     https://static.case.law/cal-app-4th/164/cases/0233-01.json
     SHA-256 ea4df226f110b30b640558303933de193a390a786d901e23944d6a6f7d6b6397
+salas-v-cortez-24-cal-3d-22.json
+    Salas v. Cortez (1979) 24 Cal.3d 22
+    https://static.case.law/cal-3d/24/cases/0022-01.json
+    SHA-256 7208684fce35a5c7bf7b02a9989d5ffc060ed8647b603a0e875111e7ad506857
 selfridge-v-paxton-145-cal-713.json
     Selfridge v. Paxton (1905) 145 Cal. 713
     https://static.case.law/cal/145/cases/0713-01.json
@@ -340,6 +395,10 @@ troxel-v-granville-530-us-57.json
     Troxel v. Granville (2000) 530 U.S. 57
     https://static.case.law/us/530/cases/0057-01.json
     SHA-256 7903faa9c5e854a71498e1904be900d15e8c5be4882bb9dd2c458d3612d512b1
+tyler-v-childrens-home-society-29-cal-app-4th-511.json
+    Tyler v. Children’s Home Society (1994) 29 Cal.App.4th 511
+    https://static.case.law/cal-app-4th/29/cases/0511-01.json
+    SHA-256 792467262a8b0a54dd06f4a2f42a3f4a58b077adc9e63e235c17f7540d3a26e1
 vai-v-bank-of-america-56-cal-2d-329.json
     Vai v. Bank of America National Trust & Savings Assn. (1961) 56 Cal.2d 329
     https://static.case.law/cal-2d/56/cases/0329-01.json
