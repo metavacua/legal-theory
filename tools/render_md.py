@@ -12,10 +12,12 @@ Structure, all from the Legislature's tables (LAW_TOC_TBL, LAW_TOC_SECTIONS_TBL,
   headings  each lower node at the level of its NODE_LEVEL, each section one level below its node; every node and
             section preceded by an anchor: toc-<treepath>, sec-<section file name without .xml>
   section   heading: the section number as the table gives it, linked to the section's file, with its
-            LAW_SECTION_TBL id as the link title; its text by pandoc with tools/caml.lua (tools/pandoc_md: one
-            line per paragraph, one pandoc run per file); its history line
-  links     cross-references in the text matched by LINK_PATTERNS, written as reference links whose words are the
-            text's own words; the definitions are at the end of the file. Nothing else is linked.
+            LAW_SECTION_TBL id as the link title, then a link to the section's page on leginfo.legislature.ca.gov;
+            its text by pandoc with tools/caml.lua (tools/pandoc_md: one line per paragraph, one pandoc run per
+            file); its history line
+  links     cross-references in the text to a section of the code being rendered, written as reference links whose
+            words are the text's own words, to the section's anchor in the repository's Markdown; the definitions are
+            at the end of the file. A reference to another code is not linked until that code is rendered here.
 Headings: the Legislature's heading text with each Markdown punctuation character backslash-escaped (CommonMark
 allows a backslash before any ASCII punctuation). tools/md_inverse.sections reads a file back with GitHub's parser.
 """
@@ -120,16 +122,13 @@ def link_line(line, code, p, here, found):
         number, other = m.group(1), m.group(4)
         if m.group(3) is None and (after.startswith(' of ') or after.startswith('(')):
             continue
-        if other is not None and other not in p['codes']:
+        target_code = p['codes'].get(other) if other else code
+        if target_code != code:
             continue
-        target_code = p['codes'][other] if other else code
-        if target_code == code:
-            ids = p['numbers'].get(number, [])
-            if len(ids) != 1:
-                continue
-            target = ('' if p['home'][ids[0]] == here else p['home'][ids[0]]) + '#sec-' + p['stems'][ids[0]]
-        else:
-            target = LEGINFO % (target_code, number)
+        ids = p['numbers'].get(number, [])
+        if len(ids) != 1:
+            continue
+        target = ('' if p['home'][ids[0]] == here else p['home'][ids[0]]) + '#sec-' + p['stems'][ids[0]]
         label = '%s %s' % (target_code, number)
         found[label] = target
         out.append(line[last:m.start()])
@@ -169,8 +168,8 @@ def render_file(p, code, top, variant):
             row = p['lock'][i]
             stem = p['stems'][i]
             out += ['<a id="sec-%s"></a>' % stem, '']
-            out += ['%s [%s](%s%s "%s")' % ('#' * (level + 1 + shift), _md(row['section'] + '.'), src, row['file'], i),
-                    '']
+            out += ['%s [%s](%s%s "%s") · [leginfo](%s)' % ('#' * (level + 1 + shift), _md(row['section'] + '.'), src,
+                                                         row['file'], i, LEGINFO % (code, row['section'])), '']
             blocks = list(caml_md.normalize(texts[i]))
             lines = markdown[i]
             if len(lines) != len(blocks):
