@@ -156,3 +156,8 @@ johnson-v-calvert-5-cal-4th-84.json
     Johnson v. Calvert
     https://static.case.law/cal-4th/5/cases/0084-01.json
     SHA-256 7fb7b7256d6fcf3d75e352139fddd665c8456c8dff2a5c534f0a62a0469b237a
+Added for polygamy as inconsistent with the law:
+reynolds-v-united-states-98-us-145.json
+    Reynolds v. States
+    https://static.case.law/us/98/cases/0145-01.json
+    SHA-256 486158e0589517dec11d076d49a568f700869a286d78c90bdb888228b7059f48

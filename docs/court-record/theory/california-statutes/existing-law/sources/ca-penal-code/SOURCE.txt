@@ -36,3 +36,10 @@ PEN-311.4.xml     LAW_SECTION_TBL_34473.lob a73d375533fcdd7d70d276a5181e73ab6eb8
     Amended by Stats. 2024, Ch. 929, Sec. 3.   (SB 1381)   Effective January 1, 2025.
 PEN-266j.xml      LAW_SECTION_TBL_118974.lob 0e180884bc1e50542882eef2b99d5cef9d24143f8194d5ae2a631982d5d59788
     Amended by Stats. 1987, Ch. 1068, Sec. 1.
+Added for polygamy: 281 (bigamy), 283 (punishment), 284 (knowingly marrying the spouse of another).
+PEN-281.xml       LAW_SECTION_TBL_124296.lob faf339954d030a64cfab96357bf8dd5acbf9c54619612b8f72b05ffc420ffa0a
+    Amended by Stats. 2016, Ch. 50, Sec. 70.   (SB 1005)   Effective January 1, 2017.
+PEN-283.xml       LAW_SECTION_TBL_119000.lob 463186283df5b85d6a971483a867bdcf3970d0992c87c411f79aa824e9bb4db5
+    Amended by Stats. 1983, Ch. 1092, Sec. 264.   Effective September 27, 1983.   Operative January 1, 1984, by Sec. 427 of Ch. 1092.
+PEN-284.xml       LAW_SECTION_TBL_119001.lob 94ab04eff4e368e50164a197e0f9079c68d65e961fb6adffc7257bec18356184
+    Amended by Stats. 2016, Ch. 50, Sec. 72.   (SB 1005)   Effective January 1, 2017.

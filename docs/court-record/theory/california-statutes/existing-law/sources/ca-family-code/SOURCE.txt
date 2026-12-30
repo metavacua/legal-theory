@@ -85,3 +85,11 @@ FAM-1500.xml      LAW_SECTION_TBL_8168.lob 14a7be445582652c62191b69863c21956ed62
     Amended by Stats. 2014, Ch. 82, Sec. 19.   (SB 1306)   Effective January 1, 2015.
 FAM-1612.xml      LAW_SECTION_TBL_8171.lob 1e4a50d1cf6abd4e719d574e15da6230f3855ccb1100acb958372f300556f46e
     Amended by Stats. 2001, Ch. 286, Sec. 1.   Effective January 1, 2002.
+Added for parentage by agreement: 7613.5 (statutory forms for intended parents in assisted reproduction).
+FAM-7613.5.xml    LAW_SECTION_TBL_20116.lob 521b7d5dea53897b9af1cc2ec110d65603a034d2542a6ab47b68a3befbe54ff8
+    Amended by Stats. 2019, Ch. 115, Sec. 89.   (AB 1817)   Effective January 1, 2020.
+Added for polygamy: 2200 (incestuous marriages void), 2201 (a subsequent marriage during the life of a former spouse is illegal and void, with exceptions).
+FAM-2200.xml      LAW_SECTION_TBL_22273.lob 1fe614f277fdde3753f75caee781ead6a2b5adf969ee7f4e9a4fcfd32b5fd35b
+    Amended by Stats. 2014, Ch. 82, Sec. 23.   (SB 1306)   Effective January 1, 2015.
+FAM-2201.xml      LAW_SECTION_TBL_22193.lob 0a4e5cd384fee1bda53ea028520f4584bd6985da052dd207cae687c97b472181
+    Amended by Stats. 2014, Ch. 82, Sec. 24.   (SB 1306)   Effective January 1, 2015.
