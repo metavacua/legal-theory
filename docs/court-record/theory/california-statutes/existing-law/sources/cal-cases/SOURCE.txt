@@ -1,0 +1,9 @@
+Opinions of the California Court of Appeal, as posted by the Judicial Council of California.
+Downloaded 2026-12-30. Text made with pdftotext -layout (Poppler 24.02.0).
+
+key-v-tyler-B283979M.pdf: Key v. Tyler (2019) 34 Cal.App.5th 505, Second Dist., Div. Two, No. B283979, filed 4/19/19, modified 5/7/19 (unmodified opinion attached), from https://www.courts.ca.gov/opinions/archive/B283979M.PDF
+key-v-tyler-B322246.pdf: Key v. Tyler (2024) 102 Cal.App.5th 365, Second Dist., Div. Two, No. B322246, filed 5/28/24, from https://www.courts.ca.gov/opinions/archive/B322246.PDF
+c94f2ca98baf1df7f7ea6e464ab10a07464d77bf075913e897444d4e0c6bb7d7  key-v-tyler-B283979M.pdf
+af9659088de66640c7145069e36bbd98dbb8c9a7782d85ede9853f39195b93ce  key-v-tyler-B322246.pdf
+563cb1036ebb2613663d6dec31415e76d3e553d6def4713794054bab3508af74  key-v-tyler-B283979M.txt
+84760d5359521e929aee2079617c8bba90799423876e03a2414022d8a1c70a8f  key-v-tyler-B322246.txt
