@@ -93,6 +93,11 @@ for p in glob.glob(os.path.join(SRC, 'us-cases', 'USREPORTS-*.txt')):
     date = '%s-%02d-%02d' % (m.group(5), months.index(m.group(3)) + 1, int(m.group(4)))
     add('/akn/us/judgment/supremeCourtOfTheUnitedStates/%s/%s-%s' % (date, m.group(1), m.group(2)), p, 'U.S. Reports (govinfo); No. %s-%s; decided %s' % (m.group(1), m.group(2), date))
 
+# United States Code from govinfo HTML: edition year, title and section from the file name
+for p in glob.glob(os.path.join(SRC, 'usc-*', 'USCODE-*.htm')):
+    m = re.search(r'USCODE-(\d{4})-title(\d+)-.*-sec(\w+)\.htm$', p)
+    add('/akn/us/act/code/%s/usc-%s/!main~sec_%s' % m.groups(), p, os.path.basename(p))
+
 # federal regulations: govinfo file names
 for p in glob.glob(os.path.join(SRC, 'cfr-29', '*.xml')) + glob.glob(os.path.join(SRC, 'cfr-17', '*.xml')):
     m = re.search(r'CFR-(\d{4})-title(\d+)-vol\d+-sec(\d+)-([0-9A-Za-z]+(?:-\d+)?)\.xml', p)

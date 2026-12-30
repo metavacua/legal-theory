@@ -108,3 +108,10 @@ FAM-3080.xml      LAW_SECTION_TBL_8374.lob 4c889362989b792b66a0de1631f50a9d68fcb
     Amended by Stats. 1993, Ch. 219, Sec. 116.70.   Effective January 1, 1994.
 FAM-3083.xml      LAW_SECTION_TBL_23617.lob 6a65062173d980bfdd4f4bf4c48716b5e19553eacc8f90a3a317a8d5bf107e2a
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+Added for the argument that obligating a minor to serve the parents' estates is inconsistent with labor, anti-slavery and minors' law: 760 (community property), 770 (separate property), 3901 (duty of support continues for certain adult children).
+FAM-760.xml       LAW_SECTION_TBL_211.lob 32aed5cc0424ea52cbdd0777da1cd0574db7e027cc9908c4a21243e77c010989
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-770.xml       LAW_SECTION_TBL_21931.lob 8b33a3bfc1c64f54a5aa407ec8f632c06946f96e15a26758fd0adc1d9754a70a
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-3901.xml      LAW_SECTION_TBL_25734.lob 1f404f1fab15bbb53b79184bdcf1d012e7b54af5c60a5d956911c0bac4813a8b
+    Amended by Stats. 2018, Ch. 504, Sec. 2.   (AB 3248)   Effective January 1, 2019.
