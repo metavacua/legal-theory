@@ -48,3 +48,12 @@ PEN-270.xml       LAW_SECTION_TBL_34502.lob 055e99618b1b56152d0b864e760037e7e0a1
     Amended by Stats. 1984, Ch. 1432, Sec. 1.
 PEN-273a.xml      LAW_SECTION_TBL_34604.lob 6293c1b5a042d6474794d9abcff6d16d9ac69cb284923022386800f5d3b2113f
     Amended by Stats. 1997, Ch. 134, Sec. 1.   Effective January 1, 1998.
+Added for the separation of the parents', marital, family and minors' estates (commingling, embezzlement by a fiduciary, identity theft, money laundering, voidable transfers):
+PEN-503.xml       LAW_SECTION_TBL_34825.lob 192aa9aba9969f8c5d1d439db7542f995e057b54f134ffca72837cc719479223
+    Enacted 1872.
+PEN-506.xml       LAW_SECTION_TBL_150599.lob decad2b5a385326629996c624b2d8db93984e2fd7f11c870f65ebaea4447ac9c
+    Amended by Stats. 1919, Ch. 518.
+PEN-530.5.xml     LAW_SECTION_TBL_34876.lob a5547a6c50b81766018a28ac5cc64f8629293cb7b7566d9f0c8123aed959c935
+    Amended by Stats. 2011, Ch. 15, Sec. 383.   (AB 109)   Effective April 4, 2011.   Operative October 1, 2011, by Sec. 636 of Ch. 15, as amended by Stats. 2011, Ch. 39, Sec. 68.
+PEN-186.10.xml    LAW_SECTION_TBL_34496.lob 3e42746b5a6a03019dc828a6f29e285c1cba2a15d1080aef762fc03b2782b9e3
+    Repealed (in Sec. 4) and added by Stats. 2026, Ch. 483, Sec. 5.   (SB 1208)   Effective January 1, 2027.   Operative January 1, 2032, by its own provisions.

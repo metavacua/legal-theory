@@ -28,3 +28,8 @@ PROB-16400.xml    LAW_SECTION_TBL_101084.lob f27a03bc365e6a194e19f1ffd92c000e168
     Enacted by Stats. 1990, Ch. 79.
 PROB-16440.xml    LAW_SECTION_TBL_101227.lob 5c6793d61354b9ba784bd9144c17722b96fab4f9fd14378917cf2b64cfac32c2
     Enacted by Stats. 1990, Ch. 79.
+Added for the separation of the parents', marital, family and minors' estates (commingling, embezzlement by a fiduciary, identity theft, money laundering, voidable transfers):
+PROB-16009.xml    LAW_SECTION_TBL_101178.lob 7ee795c765eb3e34d325f4491810acb1b149d72526c38e28d622554b652cd708
+    Enacted by Stats. 1990, Ch. 79.
+PROB-3912.xml     LAW_SECTION_TBL_100083.lob e9404cb2c686efe048a18f45e939e1240bb0fa9c7353fb76ec87fabcb1d9d001
+    Enacted by Stats. 1990, Ch. 79.
