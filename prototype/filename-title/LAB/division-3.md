@@ -15,7 +15,7 @@ source: ../../../src/law/us-ca/SOURCE.txt
 
 <a id="sec-2700"></a>
 
-## [2700.](../../../src/law/us-ca/LAB/2700.xml "LAB2700.195748")
+## [2700.](../../../src/law/us-ca/LAB/2700.xml "LAB2700.195748") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2700.)
 
 The provisions of this division shall not limit, change, or in any way qualify the provisions of Divisions 4 and 4.5 of this code, but shall be fully operative and effective in all cases where the provisions of Divisions 4 and 4.5 are not applicable.
 
@@ -35,7 +35,7 @@ The provisions of this division shall not limit, change, or in any way qualify t
 
 <a id="sec-2750"></a>
 
-### [2750.](../../../src/law/us-ca/LAB/2750.xml "LAB2750.193790")
+### [2750.](../../../src/law/us-ca/LAB/2750.xml "LAB2750.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2750.)
 
 The contract of employment is a contract by which one, who is called the employer, engages another, who is called the employee, to do something for the benefit of the employer or a third person.
 
@@ -43,7 +43,7 @@ The contract of employment is a contract by which one, who is called the employe
 
 <a id="sec-2750.5"></a>
 
-### [2750.5.](../../../src/law/us-ca/LAB/2750.5.xml "LAB2750.5.1979605")
+### [2750.5.](../../../src/law/us-ca/LAB/2750.5.xml "LAB2750.5.1979605") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2750.5.)
 
 There is a rebuttable presumption affecting the burden of proof that a worker performing services for which a license is required pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code, or who is performing such services for a person who is required to obtain such a license is an employee rather than an independent contractor. Proof of independent contractor status includes satisfactory proof of these factors:
 
@@ -61,15 +61,15 @@ For purposes of workers’ compensation law, this presumption is a supplement to
 
 <a id="sec-2750.6"></a>
 
-### [2750.6.](../../../src/law/us-ca/LAB/2750.6.xml "LAB2750.6.19847831")
+### [2750.6.](../../../src/law/us-ca/LAB/2750.6.xml "LAB2750.6.19847831") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2750.6.)
 
-There is a rebuttable presumption affecting the burden of proof that a physician and surgeon, licensed pursuant to Division 2 (commencing with [Section 500][LAB 500]) of the Business and Professions Code, who enters into a contract for the performance of health services on behalf of a licensed primary care clinic, as defined in paragraph (1) of subdivision (a) of [Section 1204 of the Health and Safety Code][HSC 1204], is an independent contractor rather than an employee. Nothing in this section shall authorize the employment of a physician and surgeon to provide professional services when the employment would violate any other provision of law.
+There is a rebuttable presumption affecting the burden of proof that a physician and surgeon, licensed pursuant to Division 2 (commencing with [Section 500][LAB 500]) of the Business and Professions Code, who enters into a contract for the performance of health services on behalf of a licensed primary care clinic, as defined in paragraph (1) of subdivision (a) of Section 1204 of the Health and Safety Code, is an independent contractor rather than an employee. Nothing in this section shall authorize the employment of a physician and surgeon to provide professional services when the employment would violate any other provision of law.
 
 <p class="history">Added by Stats. 1984, Ch. 783, Sec. 1.</p>
 
 <a id="sec-2750.8"></a>
 
-### [2750.8.](../../../src/law/us-ca/LAB/2750.8.xml "LAB2750.8.201686216")
+### [2750.8.](../../../src/law/us-ca/LAB/2750.8.xml "LAB2750.8.201686216") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2750.8.)
 
 (a) The Labor Commissioner and the Employment Development Department shall administer the Motor Carrier Employer Amnesty Program pursuant to which, notwithstanding any law, an eligible motor carrier performing drayage services at any port shall be relieved of liability for statutory or civil penalties associated with the misclassification of commercial drivers as independent contractors, as provided by this program, if the eligible motor carrier executes a settlement agreement with the Labor Commissioner whereby the eligible motor carrier agrees to, among other things, properly classify all of its commercial drivers as employees.
 
@@ -83,9 +83,9 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (A) A civil lawsuit that was filed on or before December 31, 2015, pending against it in a state or federal court that alleges or involves a misclassification of a commercial driver.
 
-(B) A penalty assessed by the department pursuant to [Section 1128 of the Unemployment Insurance Code][UIC 1128] that is final imposition of that penalty.
+(B) A penalty assessed by the department pursuant to Section 1128 of the Unemployment Insurance Code that is final imposition of that penalty.
 
-(4) “Motor carrier” means a registered owner, lessee, licensee, or bailee of a commercial motor vehicle, as set forth in subdivision (b) of [Section 15210 of the Vehicle Code][VEH 15210], that operates or directs the operation of a commercial motor vehicle on a for-hire or not-for-hire basis to perform port drayage services.
+(4) “Motor carrier” means a registered owner, lessee, licensee, or bailee of a commercial motor vehicle, as set forth in subdivision (b) of Section 15210 of the Vehicle Code, that operates or directs the operation of a commercial motor vehicle on a for-hire or not-for-hire basis to perform port drayage services.
 
 (5) “Port” means any sea or river port located in this state.
 
@@ -139,7 +139,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (k) (1) Notwithstanding any other law and pursuant to the program, an eligible motor carrier that executed and performed its obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any civil or statutory penalties, including, but not limited to, remedies available under subdivision (e) of [Section 226][LAB 226], that might have become due and payable for the time period covered by the settlement agreement, except for the following penalties:
 
-(A) A penalty charged under [Section 1128 of the Unemployment Insurance Code][UIC 1128] that is final on the date of the settlement agreement is executed, unless the penalty is reversed by the California Unemployment Insurance Appeals Board.
+(A) A penalty charged under Section 1128 of the Unemployment Insurance Code that is final on the date of the settlement agreement is executed, unless the penalty is reversed by the California Unemployment Insurance Appeals Board.
 
 (B) A penalty for an amount an eligible motor carrier admitted was based on fraud or made with the intent to evade the reporting requirements set forth in this division or authorized regulations.
 
@@ -151,11 +151,11 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (2) (A) Notwithstanding any other law and pursuant to the program, an eligible motor carrier that executed and performed its obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any unpaid penalties, and interest owed on unpaid penalties, on or before the date the settlement agreement was executed, pursuant to Sections 1112.5, 1126, and 1127 of the Unemployment Insurance Code for the tax reporting periods for which the settlement agreement is applicable, that are owed as a result of the nonpayment of tax liabilities due to the misclassification of one or more commercial drivers as independent contractors and the reclassification of these commercial drivers as employees, except that penalties, and interest owed on penalties, established as a result of an assessment issued by the department before the date the settlement agreement was executed shall not be waived pursuant to the program.
 
-(B) For purposes of paragraph (1), state personal income taxes required to be withheld by [Section 13020 of the Unemployment Insurance Code][UIC 13020] and owed by the motor carrier pursuant to [Section 13070 of the Unemployment Insurance Code][UIC 13070] shall not be collected, if the eligible motor carrier issued an information return pursuant to Section 6041A of the Internal Revenue Code reporting payment or if the commercial driver certifies that the state personal tax has been paid or that he or she has reported to the Franchise Tax Board the payment against which the state personal income tax would have been imposed.
+(B) For purposes of paragraph (1), state personal income taxes required to be withheld by Section 13020 of the Unemployment Insurance Code and owed by the motor carrier pursuant to Section 13070 of the Unemployment Insurance Code shall not be collected, if the eligible motor carrier issued an information return pursuant to Section 6041A of the Internal Revenue Code reporting payment or if the commercial driver certifies that the state personal tax has been paid or that he or she has reported to the Franchise Tax Board the payment against which the state personal income tax would have been imposed.
 
 (3) A refund or credit for any penalty or interest paid prior to the date an eligible motor carrier applied to participate in the program shall not be granted.
 
-(4) Except for violations described in [Section 2119 of the Unemployment Insurance Code][UIC 2119], the department shall not bring a criminal action for failing to report tax liabilities against an eligible motor carrier that executed and performed its obligations pursuant to a settlement agreement for the tax reporting periods subject to the settlement agreement.
+(4) Except for violations described in Section 2119 of the Unemployment Insurance Code, the department shall not bring a criminal action for failing to report tax liabilities against an eligible motor carrier that executed and performed its obligations pursuant to a settlement agreement for the tax reporting periods subject to the settlement agreement.
 
 (l) The statute of limitations on any claim or liability that might have been asserted against a motor carrier based on the motor carrier having misclassified a commercial driver as an independent contractor shall be tolled from the date a motor carrier applies for participation in the program through the date the Labor Commissioner either denies the motor carrier participation in the program or the motor carrier, as an eligible motor carrier, has failed to perform an obligation under the settlement agreement, whichever is later.
 
@@ -173,7 +173,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2750.9"></a>
 
-### [2750.9.](../../../src/law/us-ca/LAB/2750.9.xml "LAB2750.9.20256591")
+### [2750.9.](../../../src/law/us-ca/LAB/2750.9.xml "LAB2750.9.20256591") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2750.9.)
 
 (a) <span>&#x2002;</span>The Labor Commissioner and the Employment Development Department shall administer the Construction Trucking Employer Amnesty Program pursuant to which, notwithstanding any other law, an eligible construction contractor shall be relieved of liability for statutory or civil penalties associated with the misclassification of construction drivers as independent contractors, as provided by this program, if the eligible construction contractor executes a settlement agreement negotiated with, or approved by, the Labor Commissioner whereby the eligible construction contractor agrees to, among other things, properly classify all drivers performing construction work on its behalf as employees.
 
@@ -205,7 +205,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (A) A civil lawsuit that was filed on or before December 31, 2025, pending against it in a state or federal court that alleges or involves a misclassification of a construction driver.
 
-(B) A penalty assessed by the department pursuant to [Section 1128 of the Unemployment Insurance Code][UIC 1128] that is final imposition of that penalty.
+(B) A penalty assessed by the department pursuant to Section 1128 of the Unemployment Insurance Code that is final imposition of that penalty.
 
 (6) “Program” means the Construction Trucking Employer Amnesty Program established by this section.
 
@@ -237,7 +237,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (f) A settlement agreement executed or approved by the Labor Commissioner involving an eligible construction contractor pursuant to the program shall require an eligible construction contractor to do all of the following:
 
-(1) Pay all wages, benefits, and taxes owed, if any, to or in relation to all of its construction drivers reclassified from independent contractors to employees for the period of time from the first date of misclassification to the date the settlement agreement is executed, but not exceeding the applicable statute of limitations. The settlement shall include interest on unpaid taxes at the adjusted annual rate and by the method established pursuant to [Section 19521 of the Revenue and Taxation Code][RTC 19521] and interest for unpaid wages at the rate of interest specified in subdivision (b) of [Section 3289 of the Civil Code][CIV 3289].
+(1) Pay all wages, benefits, and taxes owed, if any, to or in relation to all of its construction drivers reclassified from independent contractors to employees for the period of time from the first date of misclassification to the date the settlement agreement is executed, but not exceeding the applicable statute of limitations. The settlement shall include interest on unpaid taxes at the adjusted annual rate and by the method established pursuant to Section 19521 of the Revenue and Taxation Code and interest for unpaid wages at the rate of interest specified in subdivision (b) of Section 3289 of the Civil Code.
 
 (2) Maintain any converted construction driver positions as employee positions.
 
@@ -253,13 +253,13 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (g) A settlement agreement may require an eligible construction contractor to pay the reasonable, actual costs of the Labor Commissioner and the department for their respective review, approval, and compliance monitoring of the settlement agreement. The costs shall be deposited into the Labor Enforcement and Compliance Fund. The portion of the costs attributable to the department shall be transferred to the department upon appropriation by the Legislature.
 
-(h) The settlement agreement may include provisions for an eligible construction contractor to make installment payments of amounts due pursuant to paragraphs (1) and (6) of subdivision (f) in lieu of a full payment. The period of installment payments shall not exceed 24 months from the date the settlement agreement is signed. An installment payment agreement shall be included within the settlement agreement and charge interest on the outstanding amounts due for unpaid taxes at the adjusted annual rate and by the method established pursuant to [Section 19521 of the Revenue and Taxation Code][RTC 19521] and due for unpaid wages at the rate of interest specified in subdivision (b) of [Section 3289 of the Civil Code][CIV 3289]. Interest on amounts due shall be charged from the day after the date the settlement agreement is executed, which will be the new date of delinquency, until paid. The settlement agreement shall contain a provision that if a construction contractor fails, without good cause, to fully comply with terms of the settlement agreement authorizing installment payments, the settlement agreement shall be null and void and the total amount of tax, interest, and penalties for the time period covered by the settlement agreement shall be immediately due and payable.
+(h) The settlement agreement may include provisions for an eligible construction contractor to make installment payments of amounts due pursuant to paragraphs (1) and (6) of subdivision (f) in lieu of a full payment. The period of installment payments shall not exceed 24 months from the date the settlement agreement is signed. An installment payment agreement shall be included within the settlement agreement and charge interest on the outstanding amounts due for unpaid taxes at the adjusted annual rate and by the method established pursuant to Section 19521 of the Revenue and Taxation Code and due for unpaid wages at the rate of interest specified in subdivision (b) of Section 3289 of the Civil Code. Interest on amounts due shall be charged from the day after the date the settlement agreement is executed, which will be the new date of delinquency, until paid. The settlement agreement shall contain a provision that if a construction contractor fails, without good cause, to fully comply with terms of the settlement agreement authorizing installment payments, the settlement agreement shall be null and void and the total amount of tax, interest, and penalties for the time period covered by the settlement agreement shall be immediately due and payable.
 
 (i) The Labor Commissioner and the department may share any information necessary to carry out the program. Sharing information pursuant to this subdivision shall not constitute a waiver of any applicable confidentiality requirements and the party receiving the information shall be subject to any existing confidentiality requirements for that information.
 
 (j) (1)<span>&#x2002;</span>Notwithstanding any other law and pursuant to the program, an eligible construction contractor that executed and performed its obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any civil or statutory penalties under this code or the Unemployment Insurance Code resulting from the misclassification of employees, including, but not limited to, remedies available under subdivision (e) of [Section 226][LAB 226], that might have become due and payable for the time period covered by the settlement agreement, except for the following penalties:
 
-(A) A penalty assessed by the department under [Section 1128 of the Unemployment Insurance Code][UIC 1128] that is final on the date of the settlement agreement is executed, unless the penalty is reversed by the California Unemployment Insurance Appeals Board.
+(A) A penalty assessed by the department under Section 1128 of the Unemployment Insurance Code that is final on the date of the settlement agreement is executed, unless the penalty is reversed by the California Unemployment Insurance Appeals Board.
 
 (B) A penalty for an amount an eligible construction contractor admitted was based on fraud or made with the intent to evade the reporting requirements set forth in this division, Division 1 (commencing with [Section 100][LAB 100]) of the Unemployment Insurance Code, or authorized regulations.
 
@@ -271,11 +271,11 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (2) (A)<span>&#x2002;</span>Notwithstanding any other law and pursuant to the program, an eligible construction contractor that executed and performed their obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any unpaid penalties or interest owed on unpaid penalties for which an eligible construction contractor may have been liable but that were not yet assessed by the department or by a court of competent jurisdiction on or before the date the settlement agreement was executed, pursuant to Sections 1112, 1112.5, 1126, and 1127 of the Unemployment Insurance Code for the tax reporting periods for which the settlement agreement is applicable, that may be owed as a result of the nonpayment of tax liabilities due to the misclassification of one or more construction drivers as independent contractors and the reclassification of these construction drivers as employees. Any penalties, and interest owed on penalties, established as a result of an assessment issued by the department or by a court of competent jurisdiction before the date the settlement agreement was executed shall not be waived pursuant to the program.
 
-(B) For purposes of paragraph (1), state personal income taxes required to be withheld by [Section 13020 of the Unemployment Insurance Code][UIC 13020] and owed by the construction contractor pursuant to [Section 13070 of the Unemployment Insurance Code][UIC 13070] shall not be collected, if the eligible construction contractor issued an information return pursuant to Section 6041A of the Internal Revenue Code reporting payment or if the construction driver certifies that the state personal income tax has been paid or that the construction driver has reported to the Franchise Tax Board the payment against which the state personal income tax would have been imposed.
+(B) For purposes of paragraph (1), state personal income taxes required to be withheld by Section 13020 of the Unemployment Insurance Code and owed by the construction contractor pursuant to Section 13070 of the Unemployment Insurance Code shall not be collected, if the eligible construction contractor issued an information return pursuant to Section 6041A of the Internal Revenue Code reporting payment or if the construction driver certifies that the state personal income tax has been paid or that the construction driver has reported to the Franchise Tax Board the payment against which the state personal income tax would have been imposed.
 
 (3) A refund or credit for any penalty or interest paid prior to the date an eligible construction contractor applied to participate in the program shall not be granted.
 
-(4) Except for violations described in [Section 2119 of the Unemployment Insurance Code][UIC 2119], the department shall not bring a criminal action for failing to report tax liabilities against an eligible construction contractor that executed and performed their obligations pursuant to a settlement agreement for the tax reporting periods subject to the settlement agreement.
+(4) Except for violations described in Section 2119 of the Unemployment Insurance Code, the department shall not bring a criminal action for failing to report tax liabilities against an eligible construction contractor that executed and performed their obligations pursuant to a settlement agreement for the tax reporting periods subject to the settlement agreement.
 
 (k) The statute of limitations on any claim or liability that might have been asserted against a construction contractor based on the construction contractor having misclassified a construction driver as an independent contractor shall be tolled from the date a construction contractor applies for participation in the program through the date the Labor Commissioner either denies the construction contractor participation in the program or the construction contractor, as an eligible construction contractor, has failed to perform an obligation under the settlement agreement, whichever is later.
 
@@ -299,7 +299,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2751"></a>
 
-### [2751.](../../../src/law/us-ca/LAB/2751.xml "LAB2751.20128261")
+### [2751.](../../../src/law/us-ca/LAB/2751.xml "LAB2751.20128261") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2751.)
 
 (a) Whenever an employer enters into a contract of employment with an employee for services to be rendered within this state and the contemplated method of payment of the employee involves commissions, the contract shall be in writing and shall set forth the method by which the commissions shall be computed and paid.
 
@@ -317,7 +317,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2753"></a>
 
-### [2753.](../../../src/law/us-ca/LAB/2753.xml "LAB2753.20117062")
+### [2753.](../../../src/law/us-ca/LAB/2753.xml "LAB2753.20117062") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2753.)
 
 (a) A person who, for money or other valuable consideration, knowingly advises an employer to treat an individual as an independent contractor to avoid employee status for that individual shall be jointly and severally liable with the employer if the individual is found not to be an independent contractor.
 
@@ -331,7 +331,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2754"></a>
 
-### [2754.](../../../src/law/us-ca/LAB/2754.xml "LAB2754.20151021")
+### [2754.](../../../src/law/us-ca/LAB/2754.xml "LAB2754.20151021") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2754.)
 
 (a) For the purposes of this section, the following definitions shall apply:
 
@@ -349,9 +349,9 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2755"></a>
 
-### [2755.](../../../src/law/us-ca/LAB/2755.xml "LAB2755.202169617")
+### [2755.](../../../src/law/us-ca/LAB/2755.xml "LAB2755.202169617") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2755.)
 
-(a) For purposes of implementing [Section 12316.1 of the Welfare and Institutions Code][WIC 12316.1], the state, counties, and public authorities are not the employer or joint employer of any In-Home Supportive Services provider, except as explicitly set forth under state law.
+(a) For purposes of implementing Section 12316.1 of the Welfare and Institutions Code, the state, counties, and public authorities are not the employer or joint employer of any In-Home Supportive Services provider, except as explicitly set forth under state law.
 
 (b) It is the intent of the Legislature that, to the extent allowable under state and federal law, the Career Pathways Program shall be a separate and voluntary benefit and shall not produce an adverse effect to recipients or providers.
 
@@ -365,7 +365,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2775"></a>
 
-### [2775.](../../../src/law/us-ca/LAB/2775.xml "LAB2775.2020382")
+### [2775.](../../../src/law/us-ca/LAB/2775.xml "LAB2775.2020382") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2775.)
 
 (a) As used in this article:
 
@@ -389,7 +389,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2775.5"></a>
 
-### [2775.5.](../../../src/law/us-ca/LAB/2775.5.xml "LAB2775.5.20256592")
+### [2775.5.](../../../src/law/us-ca/LAB/2775.5.xml "LAB2775.5.20256592") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2775.5.)
 
 (a) Mere ownership of a vehicle, including a personal vehicle or a commercial vehicle, used by a person in providing labor or services for remuneration does not make that person an independent contractor. A person who owns a vehicle they use to provide labor or services, either as an individual or through a business entity they own, may be either an employee or an independent contractor depending on whether the conditions in paragraph (1) of subdivision (b) of [Section 2775][LAB 2775] are satisfied. If the conditions are not satisfied and the owner of the vehicle is an employee, the employee shall be reimbursed for use of the vehicle as described in Sections 2802 and 2802.2.
 
@@ -399,7 +399,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2776"></a>
 
-### [2776.](../../../src/law/us-ca/LAB/2776.xml "LAB2776.2020382")
+### [2776.](../../../src/law/us-ca/LAB/2776.xml "LAB2776.2020382") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2776.)
 
 [Section 2775][LAB 2775] and the holding in Dynamex do not apply to a bona fide business-to-business contracting relationship, as defined below, under the following conditions:
 
@@ -437,7 +437,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2777"></a>
 
-### [2777.](../../../src/law/us-ca/LAB/2777.xml "LAB2777.2020382")
+### [2777.](../../../src/law/us-ca/LAB/2777.xml "LAB2777.2020382") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2777.)
 
 [Section 2775][LAB 2775] and the holding in Dynamex do not apply to the relationship between a referral agency and a service provider, as defined below, under the following conditions:
 
@@ -501,7 +501,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (8) “Consulting” means providing substantive insight, information, advice, opinions, or analysis that requires the exercise of discretion and independent judgment and is based on an individual’s knowledge or expertise of a particular subject matter or field of study.
 
-(9) “Animal services” means services related to daytime and nighttime pet care including pet boarding under [Section 122380 of the Health and Safety Code][HSC 122380].
+(9) “Animal services” means services related to daytime and nighttime pet care including pet boarding under Section 122380 of the Health and Safety Code.
 
 (c) The determination of whether an individual worker is an employee of a service provider or whether an individual worker is an employee of a client is governed by [Section 2775][LAB 2775].
 
@@ -509,7 +509,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2778"></a>
 
-### [2778.](../../../src/law/us-ca/LAB/2778.xml "LAB2778.20253051")
+### [2778.](../../../src/law/us-ca/LAB/2778.xml "LAB2778.20253051") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2778.)
 
 (a) [Section 2775][LAB 2775] and the holding in Dynamex do not apply to a contract for “professional services” as defined below, and instead the determination of whether the individual is an employee or independent contractor shall be governed by Borello if the hiring entity demonstrates that all of the following factors are satisfied:
 
@@ -539,7 +539,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (i) A person regulated by the Attorney General under Article 2.6 (commencing with Section 17550) of Chapter 1 of Part 3 of Division 7 of the Business and Professions Code.
 
-(ii) An individual who is a seller of travel within the meaning of subdivision (a) of [Section 17550.1 of the Business and Professions Code][BPC 17550.1] and who is exempt from the registration under subdivision (g) of [Section 17550.20 of the Business and Professions Code][BPC 17550.20].
+(ii) An individual who is a seller of travel within the meaning of subdivision (a) of Section 17550.1 of the Business and Professions Code and who is exempt from the registration under subdivision (g) of Section 17550.20 of the Business and Professions Code.
 
 (D) Graphic design.
 
@@ -581,7 +581,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (V) If the individual is performing services at the location of the hiring entity, then the individual issues a Form 1099 to the salon or business owner from which they rent their business space.
 
-(ii) The Employment Development Department and the Division of Labor Standards Enforcement shall report to the Legislature by June 1, 2026, in compliance with [Section 9795 of the Government Code][GOV 9795], the annual number of allegations of misclassification or other violations of this code involving licensed manicurists since January 1, 2020, including the number of investigations undertaken, the number of workers impacted, and the number and outcomes of enforcement actions initiated.
+(ii) The Employment Development Department and the Division of Labor Standards Enforcement shall report to the Legislature by June 1, 2026, in compliance with Section 9795 of the Government Code, the annual number of allegations of misclassification or other violations of this code involving licensed manicurists since January 1, 2020, including the number of investigations undertaken, the number of workers impacted, and the number and outcomes of enforcement actions initiated.
 
 (iii) This subparagraph shall become inoperative, with respect to licensed manicurists, on January 1, 2029.
 
@@ -593,23 +593,23 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (c) [Section 2775][LAB 2775] and the holding in Dynamex do not apply to the following, which are subject to the Business and Professions Code:
 
-(1) A real estate licensee licensed by the State of California pursuant to Division 4 (commencing with [Section 10000][LAB 10000]) of the Business and Professions Code, for whom the determination of employee or independent contractor status shall be governed by subdivision (b) of [Section 10032 of the Business and Professions Code][BPC 10032]. If that section is not applicable, then this determination shall be governed as follows:
+(1) A real estate licensee licensed by the State of California pursuant to Division 4 (commencing with [Section 10000][LAB 10000]) of the Business and Professions Code, for whom the determination of employee or independent contractor status shall be governed by subdivision (b) of Section 10032 of the Business and Professions Code. If that section is not applicable, then this determination shall be governed as follows:
 
-(A) For purposes of unemployment insurance by [Section 650 of the Unemployment Insurance Code][UIC 650].
+(A) For purposes of unemployment insurance by Section 650 of the Unemployment Insurance Code.
 
 (B) For purposes of workers’ compensation by [Section 3200][LAB 3200] et seq.
 
-(C) For all other purposes in the Labor Code by Borello. The statutorily imposed duties of a responsible broker under [Section 10015.1 of the Business and Professions Code][BPC 10015.1] are not factors to be considered under the Borello test.
+(C) For all other purposes in the Labor Code by Borello. The statutorily imposed duties of a responsible broker under Section 10015.1 of the Business and Professions Code are not factors to be considered under the Borello test.
 
-(2) A home inspector, as defined in [Section 7195 of the Business and Professions Code][BPC 7195], and subject to the provisions of Chapter 9.3 (commencing with Section 7195) of Division 3 of that code.
+(2) A home inspector, as defined in Section 7195 of the Business and Professions Code, and subject to the provisions of Chapter 9.3 (commencing with Section 7195) of Division 3 of that code.
 
-(3) A repossession agency licensed pursuant to [Section 7500.2 of the Business and Professions Code][BPC 7500.2], for whom the determination of employee or independent contractor status shall be governed by [Section 7500.2 of the Business and Professions Code][BPC 7500.2], if the repossession agency is free from the control and direction of the hiring person or entity in connection with the performance of the work, both under the contract for the performance of the work and in fact.
+(3) A repossession agency licensed pursuant to Section 7500.2 of the Business and Professions Code, for whom the determination of employee or independent contractor status shall be governed by Section 7500.2 of the Business and Professions Code, if the repossession agency is free from the control and direction of the hiring person or entity in connection with the performance of the work, both under the contract for the performance of the work and in fact.
 
 <p class="history">Amended by Stats. 2025, Ch. 305, Sec. 1.   (AB 1514)   Effective January 1, 2026.</p>
 
 <a id="sec-2779"></a>
 
-### [2779.](../../../src/law/us-ca/LAB/2779.xml "LAB2779.2020382")
+### [2779.](../../../src/law/us-ca/LAB/2779.xml "LAB2779.2020382") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2779.)
 
 (a)[Section 2775][LAB 2775] and the holding in Dynamex do not apply to the relationship between two individuals wherein each individual is acting as a sole proprietor or separate business entity formed as a partnership, limited liability company, limited liability partnership, or corporation performing work pursuant to a contract for purposes of providing services at the location of a single-engagement event, as defined below, under the following conditions:
 
@@ -637,7 +637,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2780"></a>
 
-### [2780.](../../../src/law/us-ca/LAB/2780.xml "LAB2780.2020382")
+### [2780.](../../../src/law/us-ca/LAB/2780.xml "LAB2780.2020382") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2780.)
 
 (a) (1) [Section 2775][LAB 2775] and the holding in Dynamex do not apply to the following occupations in connection with creating, marketing, promoting, or distributing sound recordings or musical compositions, and instead the holding in Borello shall apply to all of the following:
 
@@ -727,7 +727,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2781"></a>
 
-### [2781.](../../../src/law/us-ca/LAB/2781.xml "LAB2781.20214222")
+### [2781.](../../../src/law/us-ca/LAB/2781.xml "LAB2781.20214222") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2781.)
 
 [Section 2775][LAB 2775] and the holding in Dynamex do not apply to the relationship between a contractor and an individual performing work pursuant to a subcontract in the construction industry, and instead the determination of whether the individual is an employee of the contractor shall be governed by [Section 2750.5][LAB 2750.5] and by Borello, if the contractor demonstrates that all the following criteria are satisfied:
 
@@ -767,7 +767,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2782"></a>
 
-### [2782.](../../../src/law/us-ca/LAB/2782.xml "LAB2782.20214223")
+### [2782.](../../../src/law/us-ca/LAB/2782.xml "LAB2782.20214223") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2782.)
 
 (a) [Section 2775][LAB 2775] and the holding in Dynamex do not apply to the relationship between a data aggregator and a research subject, and instead the holding in Borello shall apply, if all of the following conditions are satisfied:
 
@@ -787,13 +787,13 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2783"></a>
 
-### [2783.](../../../src/law/us-ca/LAB/2783.xml "LAB2783.20253052")
+### [2783.](../../../src/law/us-ca/LAB/2783.xml "LAB2783.20253052") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2783.)
 
 [Section 2775][LAB 2775] and the holding in Dynamex do not apply to the following occupations as defined in the paragraphs below, and instead, the determination of employee or independent contractor status for individuals in those occupations shall be governed by Borello:
 
 (a) A person or organization that is licensed by the Department of Insurance pursuant to Chapter 5 (commencing with Section 1621), Chapter 6 (commencing with Section 1760), or Chapter 8 (commencing with Section 1831) of Part 2 of Division 1 of the Insurance Code or a person who provides underwriting inspections, premium audits, risk management, claims adjusting, third-party administration consistent with use of the term “third-party administrator,” as defined in subdivision (cc) of Section 10112.1 of Title 8 of the California Code of Regulations, or loss control work for the insurance and financial service industries.
 
-(b) A physician and surgeon, dentist, podiatrist, psychologist, or veterinarian licensed by the State of California pursuant to Division 2 (commencing with [Section 500][LAB 500]) of the Business and Professions Code, performing professional or medical services provided to or by a health care entity, including an entity organized as a sole proprietorship, partnership, or professional corporation as defined in [Section 13401 of the Corporations Code][CORP 13401]. Nothing in this subdivision shall circumvent, undermine, or restrict the rights under federal law to organize and collectively bargain.
+(b) A physician and surgeon, dentist, podiatrist, psychologist, or veterinarian licensed by the State of California pursuant to Division 2 (commencing with [Section 500][LAB 500]) of the Business and Professions Code, performing professional or medical services provided to or by a health care entity, including an entity organized as a sole proprietorship, partnership, or professional corporation as defined in Section 13401 of the Corporations Code. Nothing in this subdivision shall circumvent, undermine, or restrict the rights under federal law to organize and collectively bargain.
 
 (c) An individual who holds an active license from the State of California and is practicing one of the following recognized professions: lawyer, architect, landscape architect, engineer, private investigator, or accountant.
 
@@ -803,23 +803,23 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (2) Licensed by the State of California under Chapter 2 (commencing with Section 25210) or Chapter 3 (commencing with Section 25230) of Division 1 of Part 3 of Title 4 of the Corporations Code.
 
-(e) A direct sales salesperson as described in [Section 650 of the Unemployment Insurance Code][UIC 650], so long as the conditions for exclusion from employment under that section are met.
+(e) A direct sales salesperson as described in Section 650 of the Unemployment Insurance Code, so long as the conditions for exclusion from employment under that section are met.
 
-(f) A manufactured housing salesperson, subject to all obligations under Part 2 (commencing with Section 18000) of Division 13 of the Health and Safety Code, including all regulations promulgated by the Department of Housing and Community Development relating to manufactured home salespersons and all other obligations of manufactured housing salespersons to members of the public. The statutorily imposed duties of a manufactured housing dealer under [Section 18060.5 of the Health and Safety Code][HSC 18060.5] are not factors to be considered under the Borello test.
+(f) A manufactured housing salesperson, subject to all obligations under Part 2 (commencing with Section 18000) of Division 13 of the Health and Safety Code, including all regulations promulgated by the Department of Housing and Community Development relating to manufactured home salespersons and all other obligations of manufactured housing salespersons to members of the public. The statutorily imposed duties of a manufactured housing dealer under Section 18060.5 of the Health and Safety Code are not factors to be considered under the Borello test.
 
 (g) A commercial fisher working on an American vessel.
 
 (1) For the purposes of this subdivision:
 
-(A) “American vessel” has the same meaning as defined in [Section 125.5 of the Unemployment Insurance Code][UIC 125.5].
+(A) “American vessel” has the same meaning as defined in Section 125.5 of the Unemployment Insurance Code.
 
 (B) “Commercial fisher” means a person who has a valid, unrevoked commercial fishing license issued pursuant to Article 3 (commencing with [Section 7850][LAB 7850]) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code.
 
 (C) “Working on an American vessel” means the taking or the attempt to take fish, shellfish, or other fishery resources of the state by any means, and includes each individual aboard an American vessel operated for fishing purposes who participates directly or indirectly in the taking of these raw fishery products, including maintaining the vessel or equipment used aboard the vessel. However, “working on an American vessel” does not apply to anyone aboard a licensed commercial fishing vessel as a visitor or guest who does not directly or indirectly participate in the taking.
 
-(2) For the purposes of this subdivision, a commercial fisher working on an American vessel is eligible for unemployment insurance benefits if they meet the definition of “employment” in [Section 609 of the Unemployment Insurance Code][UIC 609] and are otherwise eligible for those benefits pursuant to the provisions of the Unemployment Insurance Code.
+(2) For the purposes of this subdivision, a commercial fisher working on an American vessel is eligible for unemployment insurance benefits if they meet the definition of “employment” in Section 609 of the Unemployment Insurance Code and are otherwise eligible for those benefits pursuant to the provisions of the Unemployment Insurance Code.
 
-(3) (A) Notwithstanding [Section 10231.5 of the Government Code][GOV 10231.5], on or before March 1, 2021, and each June 30 thereafter, the Employment Development Department shall issue an annual report to the Legislature on the use of unemployment insurance in the commercial fishing industry. This report shall include, but not be limited to, all of the following:
+(3) (A) Notwithstanding Section 10231.5 of the Government Code, on or before March 1, 2021, and each June 30 thereafter, the Employment Development Department shall issue an annual report to the Legislature on the use of unemployment insurance in the commercial fishing industry. This report shall include, but not be limited to, all of the following:
 
 (i) Reporting the number of commercial fishers who apply for unemployment insurance benefits.
 
@@ -829,7 +829,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (iv) The number of commercial fishers who receive unemployment insurance benefits.
 
-(B) The report required by this subparagraph shall be submitted in compliance with [Section 9795 of the Government Code][GOV 9795].
+(B) The report required by this subparagraph shall be submitted in compliance with Section 9795 of the Government Code.
 
 (4) This subdivision shall become inoperative on January 1, 2031, unless extended by the Legislature.
 
@@ -855,7 +855,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (B) For the March 1, 2025, reporting date only, every newspaper publisher and distributor shall also report the number of carrier wage claims filed with the Labor Commissioner or in a court of law for the preceding three years.
 
-(C) Information that is submitted shall only be disclosed in accordance with [Section 7927.705 of the Government Code][GOV 7927.705], relating to trade secrets or other proprietary business information.
+(C) Information that is submitted shall only be disclosed in accordance with Section 7927.705 of the Government Code, relating to trade secrets or other proprietary business information.
 
 (4) This subdivision shall become inoperative on January 1, 2030, unless extended by the Legislature.
 
@@ -867,7 +867,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2784"></a>
 
-### [2784.](../../../src/law/us-ca/LAB/2784.xml "LAB2784.2020382")
+### [2784.](../../../src/law/us-ca/LAB/2784.xml "LAB2784.2020382") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2784.)
 
 [Section 2775][LAB 2775] and the holding in Dynamex do not apply to the relationship between a motor club holding a certificate of authority issued pursuant to Chapter 2 (commencing with Section 12160) of Part 5 of Division 2 of the Insurance Code and an individual performing services pursuant to a contract between the motor club and a third party to provide motor club services utilizing the employees and vehicles of the third party and, instead, the determination of whether such an individual is an employee of the motor club shall be governed by Borello, if the motor club demonstrates that the third party is a separate and independent business from the motor club.
 
@@ -875,7 +875,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2785"></a>
 
-### [2785.](../../../src/law/us-ca/LAB/2785.xml "LAB2785.2020382")
+### [2785.](../../../src/law/us-ca/LAB/2785.xml "LAB2785.2020382") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2785.)
 
 (a) [Section 2775][LAB 2775] does not constitute a change in, but is declaratory of, existing law with regard to wage orders of the Industrial Welfare Commission and violations of this code relating to wage orders.
 
@@ -889,7 +889,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2786"></a>
 
-### [2786.](../../../src/law/us-ca/LAB/2786.xml "LAB2786.2020382")
+### [2786.](../../../src/law/us-ca/LAB/2786.xml "LAB2786.2020382") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2786.)
 
 In addition to any other remedies available, an action for injunctive relief to prevent the continued misclassification of employees as independent contractors may be prosecuted against the putative employer in a court of competent jurisdiction by the Attorney General, by a district attorney, or by a city attorney of a city having a population in excess of 750,000, or by a city attorney in a city and county or, with the consent of the district attorney, by a city prosecutor in a city having a full-time city prosecutor in the name of the people of the State of California upon their own complaint or upon the complaint of a board, officer, person, corporation, or association.
 
@@ -897,7 +897,7 @@ In addition to any other remedies available, an action for injunctive relief to 
 
 <a id="sec-2787"></a>
 
-### [2787.](../../../src/law/us-ca/LAB/2787.xml "LAB2787.2020382")
+### [2787.](../../../src/law/us-ca/LAB/2787.xml "LAB2787.2020382") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2787.)
 
 The provisions of this Article are severable. If any provision of this Article or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
 
@@ -911,7 +911,7 @@ The provisions of this Article are severable. If any provision of this Article o
 
 <a id="sec-2800"></a>
 
-### [2800.](../../../src/law/us-ca/LAB/2800.xml "LAB2800.193790")
+### [2800.](../../../src/law/us-ca/LAB/2800.xml "LAB2800.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2800.)
 
 An employer shall in all cases indemnify his employee for losses caused by the employer’s want of ordinary care.
 
@@ -919,7 +919,7 @@ An employer shall in all cases indemnify his employee for losses caused by the e
 
 <a id="sec-2800.1"></a>
 
-### [2800.1.](../../../src/law/us-ca/LAB/2800.1.xml "LAB2800.1.1973497")
+### [2800.1.](../../../src/law/us-ca/LAB/2800.1.xml "LAB2800.1.1973497") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2800.1.)
 
 An employer shall in all cases take reasonable and necessary precautions to safeguard musical instruments and equipment, belonging to an employed musician, located on premises under the employer’s control. In the event such equipment is damaged or stolen as a result of the employer’s failure or refusal to take such reasonable and necessary precautions, the employer shall be liable to the owner for repair or replacement thereof if the employed musician has taken reasonable and necessary precautions to safeguard the musical instruments and equipment.
 
@@ -929,11 +929,11 @@ For the purposes of this section: (a) “employer” includes a purchaser of ser
 
 <a id="sec-2800.2"></a>
 
-### [2800.2.](../../../src/law/us-ca/LAB/2800.2.xml "LAB2800.2.20055268")
+### [2800.2.](../../../src/law/us-ca/LAB/2800.2.xml "LAB2800.2.20055268") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2800.2.)
 
-(a) Any employer, employee association, or other entity otherwise providing hospital, surgical, or major medical benefits to its employees or members is solely responsible for notification of its employees or members of the conversion coverage made available pursuant to Part 6.1 (commencing with Section 12670) of Division 2 of the Insurance Code or [Section 1373.6 of the Health and Safety Code][HSC 1373.6].
+(a) Any employer, employee association, or other entity otherwise providing hospital, surgical, or major medical benefits to its employees or members is solely responsible for notification of its employees or members of the conversion coverage made available pursuant to Part 6.1 (commencing with Section 12670) of Division 2 of the Insurance Code or Section 1373.6 of the Health and Safety Code.
 
-(b) Any employer, employee association, or other entity, whether private or public, that provides hospital, medical, or surgical expense coverage that a former employee may continue under Section 4980B of Title 26 of the United States Code, [Section 1161][LAB 1161] et seq. of Title 29 of the United States Code, or Section 300bb of Title 42 of the United States Code, as added by the Consolidated Omnibus Budget Reconciliation Act of 1985 (Public Law 99-272), and as may be later amended (hereafter “COBRA”), shall, in conjunction with the notification required by COBRA that COBRA continuation coverage will cease and conversion coverage is available, and as a part of the notification required by subdivision (a), also notify the former employee, spouse, or former spouse of the availability of the continuation coverage under [Section 1373.621 of the Health and Safety Code][HSC 1373.621], and Sections 10116.5 and 11512.03 of the Insurance Code.
+(b) Any employer, employee association, or other entity, whether private or public, that provides hospital, medical, or surgical expense coverage that a former employee may continue under Section 4980B of Title 26 of the United States Code, [Section 1161][LAB 1161] et seq. of Title 29 of the United States Code, or Section 300bb of Title 42 of the United States Code, as added by the Consolidated Omnibus Budget Reconciliation Act of 1985 (Public Law 99-272), and as may be later amended (hereafter “COBRA”), shall, in conjunction with the notification required by COBRA that COBRA continuation coverage will cease and conversion coverage is available, and as a part of the notification required by subdivision (a), also notify the former employee, spouse, or former spouse of the availability of the continuation coverage under Section 1373.621 of the Health and Safety Code, and Sections 10116.5 and 11512.03 of the Insurance Code.
 
 (c) On or after July 1, 2006, notification provided to employees, members, former employees, spouses, or former spouses under subdivisions (a) and (b) shall also include the following notification:
 
@@ -943,15 +943,15 @@ For the purposes of this section: (a) “employer” includes a purchaser of ser
 
 <a id="sec-2800.3"></a>
 
-### [2800.3.](../../../src/law/us-ca/LAB/2800.3.xml "LAB2800.3.198110964")
+### [2800.3.](../../../src/law/us-ca/LAB/2800.3.xml "LAB2800.3.198110964") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2800.3.)
 
-Any employer, other than a self-insurer, employee association or other entity otherwise providing hospital, surgical or major medical benefits to its employees or members shall also make available conversion coverage which complies with the provisions of Part 6.1 (commencing with Section 12670) of Division 2 of the Insurance Code and [Section 1373.6 of the Health and Safety Code][HSC 1373.6].
+Any employer, other than a self-insurer, employee association or other entity otherwise providing hospital, surgical or major medical benefits to its employees or members shall also make available conversion coverage which complies with the provisions of Part 6.1 (commencing with Section 12670) of Division 2 of the Insurance Code and Section 1373.6 of the Health and Safety Code.
 
 <p class="history">Added by Stats. 1981, Ch. 1096, Sec. 4.   Operative January 1, 1983, by Sec. 5 of Ch. 1096.</p>
 
 <a id="sec-2801"></a>
 
-### [2801.](../../../src/law/us-ca/LAB/2801.xml "LAB2801.193790")
+### [2801.](../../../src/law/us-ca/LAB/2801.xml "LAB2801.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2801.)
 
 In any action to recover damages for a personal injury sustained within this State by an employee while engaged in the line of his duty or the course of his employment as such, or for death resulting from personal injury so sustained, in which recovery is sought upon the ground of want of ordinary or reasonable care of the employer, or of any officer, agent or servant of the employer, the fact that such employee has been guilty of contributory negligence shall not bar a recovery therein where his contributory negligence was slight and that of the employer was gross, in comparison, but the damages may be diminished by the jury in proportion to the amount of negligence attributable to such employee.
 
@@ -969,7 +969,7 @@ No contract, or regulation, shall exempt the employer from any provisions of thi
 
 <a id="sec-2802"></a>
 
-### [2802.](../../../src/law/us-ca/LAB/2802.xml "LAB2802.20157834")
+### [2802.](../../../src/law/us-ca/LAB/2802.xml "LAB2802.20157834") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2802.)
 
 (a) An employer shall indemnify his or her employee for all necessary expenditures or losses incurred by the employee in direct consequence of the discharge of his or her duties, or of his or her obedience to the directions of the employer, even though unlawful, unless the employee, at the time of obeying the directions, believed them to be unlawful.
 
@@ -983,7 +983,7 @@ No contract, or regulation, shall exempt the employer from any provisions of thi
 
 <a id="sec-2802.1"></a>
 
-### [2802.1.](../../../src/law/us-ca/LAB/2802.1.xml "LAB2802.1.20203512")
+### [2802.1.](../../../src/law/us-ca/LAB/2802.1.xml "LAB2802.1.20203512") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2802.1.)
 
 (a) (1) [Section 2802][LAB 2802] applies to any expense or cost of any employer-provided or employer-required educational program or training for an employee providing direct patient care or an applicant for direct patient care employment. Those expenses or costs shall constitute a necessary expenditure or loss incurred by the employee in direct consequence of the discharge of the employee’s duties, as that phrase is used in [Section 2802][LAB 2802].
 
@@ -995,7 +995,7 @@ No contract, or regulation, shall exempt the employer from any provisions of thi
 
 (b) An employer, or any person acting on behalf of the employer, shall not retaliate against an applicant for employment or employee for refusing to enter into a contract or agreement that violates subdivision (a).
 
-(c) This section shall only apply to applicants for employment and employees providing direct patient care for an employer for a “general acute care hospital,” as defined in subdivision (a) of [Section 1250 of the Health and Safety Code][HSC 1250].
+(c) This section shall only apply to applicants for employment and employees providing direct patient care for an employer for a “general acute care hospital,” as defined in subdivision (a) of Section 1250 of the Health and Safety Code.
 
 (d) In addition to injunctive relief and any other remedies available, a court shall award, in any action brought pursuant to this section, a prevailing plaintiff reasonable attorney’s fees and costs.
 
@@ -1005,7 +1005,7 @@ No contract, or regulation, shall exempt the employer from any provisions of thi
 
 <a id="sec-2802.2"></a>
 
-### [2802.2.](../../../src/law/us-ca/LAB/2802.2.xml "LAB2802.2.20256593")
+### [2802.2.](../../../src/law/us-ca/LAB/2802.2.xml "LAB2802.2.20256593") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2802.2.)
 
 (a) [Section 2802][LAB 2802] applies to the use of a vehicle, including a personal vehicle or a commercial vehicle, owned by an employee and used by that employee in the discharge of their duties. This subdivision is declarative of existing law.
 
@@ -1019,7 +1019,7 @@ No contract, or regulation, shall exempt the employer from any provisions of thi
 
 <a id="sec-2803"></a>
 
-### [2803.](../../../src/law/us-ca/LAB/2803.xml "LAB2803.19761171")
+### [2803.](../../../src/law/us-ca/LAB/2803.xml "LAB2803.19761171") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2803.)
 
 When death, whether instantaneously or otherwise, results from an injury to an employee caused by the want of ordinary or reasonable care of an employer or of any officer, agent, a servant of the employer, the personal representative of such employee shall have a right of action therefor against such employer, and may recover damages in respect thereof, for and on behalf of the surviving spouse, children, dependent parents, and dependent brothers and sisters, in order of precedence as stated, but no more than one action shall be brought for such recovery.
 
@@ -1027,7 +1027,7 @@ When death, whether instantaneously or otherwise, results from an injury to an e
 
 <a id="sec-2803.4"></a>
 
-### [2803.4.](../../../src/law/us-ca/LAB/2803.4.xml "LAB2803.4.199414716")
+### [2803.4.](../../../src/law/us-ca/LAB/2803.4.xml "LAB2803.4.199414716") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2803.4.)
 
 (a) Any employer providing health benefits under the Employee Retirement Income Security Act of 1974 (29 U.S.C. Sec. 1001, et seq.) shall not provide an exception for other coverage where the other coverage is entitlement to Medi-Cal benefits under Chapter 7 (commencing with Section 14000) or Chapter 8 (commencing with Section 14200) of Part 3 of Division 9 of the Welfare and Institutions Code, or medicaid benefits under Subchapter 19 (commencing with Section 1396) of Chapter 7 of Title 42 of the United States Code. Any employer providing health benefits under the Employee Retirement Income Security Act of 1974 shall not provide an exception for the Medi-Cal or medicaid benefits.
 
@@ -1035,21 +1035,21 @@ When death, whether instantaneously or otherwise, results from an injury to an e
 
 (c) Any employer providing health benefits under the Employee Retirement Income Security Act of 1974 shall not provide an exception for enrollment for benefits because of an applicant’s entitlement to Medi-Cal benefits under Chapter 7 (commencing with Section 14000) or Chapter 8 (commencing with Section 14200) of Part 3 of Division 9 of the Welfare and Institutions Code, or medicaid benefits under Subchapter 19 (commencing with Section 1396) of Chapter 7 of Title 42 of the United States Code.
 
-(d) The State Department of Health Services shall consider health benefits available under the Employee Retirement Income Security Act of 1974 in determining legal liability of any third party for medical expenses incurred by a Medi-Cal or medicaid recipient under [Section 14124.90 of the Welfare and Institutions Code][WIC 14124.90] and Subchapter 19 (commencing with Section 1396) of Chapter 7 of Title 42 of the United States Code.
+(d) The State Department of Health Services shall consider health benefits available under the Employee Retirement Income Security Act of 1974 in determining legal liability of any third party for medical expenses incurred by a Medi-Cal or medicaid recipient under Section 14124.90 of the Welfare and Institutions Code and Subchapter 19 (commencing with Section 1396) of Chapter 7 of Title 42 of the United States Code.
 
 <p class="history">Added by Stats. 1994, Ch. 147, Sec. 16.   Effective July 11, 1994.</p>
 
 <a id="sec-2803.5"></a>
 
-### [2803.5.](../../../src/law/us-ca/LAB/2803.5.xml "LAB2803.5.1996106228")
+### [2803.5.](../../../src/law/us-ca/LAB/2803.5.xml "LAB2803.5.1996106228") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2803.5.)
 
-Any employer who offers health care coverage, including employers and insurers, shall comply with the standards set forth in Chapter 7 (commencing with [Section 3750][LAB 3750]) of Part 1 of Division 9 of the Family Code and [Section 14124.94 of the Welfare and Institutions Code][WIC 14124.94].
+Any employer who offers health care coverage, including employers and insurers, shall comply with the standards set forth in Chapter 7 (commencing with [Section 3750][LAB 3750]) of Part 1 of Division 9 of the Family Code and Section 14124.94 of the Welfare and Institutions Code.
 
 <p class="history">Amended by Stats. 1996, Ch. 1062, Sec. 28.   Effective January 1, 1997.</p>
 
 <a id="sec-2804"></a>
 
-### [2804.](../../../src/law/us-ca/LAB/2804.xml "LAB2804.193790")
+### [2804.](../../../src/law/us-ca/LAB/2804.xml "LAB2804.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2804.)
 
 Any contract or agreement, express or implied, made by any employee to waive the benefits of this article or any part thereof, is null and void, and this article shall not deprive any employee or his personal representative of any right or remedy to which he is entitled under the laws of this State.
 
@@ -1057,7 +1057,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2806"></a>
 
-### [2806.](../../../src/law/us-ca/LAB/2806.xml "LAB2806.19927228")
+### [2806.](../../../src/law/us-ca/LAB/2806.xml "LAB2806.19927228") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2806.)
 
 (a) No employer, whether private or public, shall discontinue coverage for medical, surgical, or hospital benefits for employees unless the employer has notified and advised all covered employees in writing of any discontinuation of coverage, inclusive of nonrenewal and cancellation, but not inclusive of employment termination or cases in which substitute coverage has been provided, at least 15 days in advance of such discontinuation.
 
@@ -1069,9 +1069,9 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2807"></a>
 
-### [2807.](../../../src/law/us-ca/LAB/2807.xml "LAB2807.19961023381")
+### [2807.](../../../src/law/us-ca/LAB/2807.xml "LAB2807.19961023381") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2807.)
 
-(a) All employers, whether private or public, shall provide notification to former employees, along with the notification required by federal law pursuant to the Consolidated Omnibus Budget Reconciliation Act of 1985 (Public Law 99-272), of the availability of continued coverage for medical, surgical, or hospital benefits, a standardized written description of the Health Insurance Premium Program established by the State Department of Health Services pursuant to [Section 120835 of the Health and Safety Code][HSC 120835] and [Section 14124.91 of the Welfare and Institutions Code][WIC 14124.91]. The employer shall utilize the standardized written description prepared by the State Department of Health Services pursuant to subdivision (b).
+(a) All employers, whether private or public, shall provide notification to former employees, along with the notification required by federal law pursuant to the Consolidated Omnibus Budget Reconciliation Act of 1985 (Public Law 99-272), of the availability of continued coverage for medical, surgical, or hospital benefits, a standardized written description of the Health Insurance Premium Program established by the State Department of Health Services pursuant to Section 120835 of the Health and Safety Code and Section 14124.91 of the Welfare and Institutions Code. The employer shall utilize the standardized written description prepared by the State Department of Health Services pursuant to subdivision (b).
 
 (b) The State Department of Health Services shall prepare and make available, on request, a standardized written description of the Health Insurance Premium Program, at cost.
 
@@ -1079,7 +1079,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2808"></a>
 
-### [2808.](../../../src/law/us-ca/LAB/2808.xml "LAB2808.1993121012")
+### [2808.](../../../src/law/us-ca/LAB/2808.xml "LAB2808.1993121012") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2808.)
 
 (a) It is the responsibility of all employers, whether public or private, to provide to all eligible employees an outline of coverage or similar explanation of all benefits provided under employer-sponsored health coverage, including, but not limited to, provider information for health maintenance organizations and preferred provider organizations.
 
@@ -1089,23 +1089,23 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2808.1"></a>
 
-### [2808.1.](../../../src/law/us-ca/LAB/2808.1.xml "LAB2808.1.20225624")
+### [2808.1.](../../../src/law/us-ca/LAB/2808.1.xml "LAB2808.1.20225624") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2808.1.)
 
 (a) Commencing January 1, 2023, the Department of Industrial Relations shall post on its internet website information regarding abortion and contraception benefits or services that may be available at no cost through the California Reproductive Health Equity Program to employees whose employer-sponsored health coverage does not include coverage for both abortion and contraception.
 
 (b) For purposes of this section:
 
-(1) “Abortion” has the same meaning as defined in [Section 123464 of the Health and Safety Code][HSC 123464].
+(1) “Abortion” has the same meaning as defined in Section 123464 of the Health and Safety Code.
 
-(2) “California Reproductive Health Equity Program” means the program established pursuant to [Section 127632 of the Health and Safety Code][HSC 127632].
+(2) “California Reproductive Health Equity Program” means the program established pursuant to Section 127632 of the Health and Safety Code.
 
-(3) “Contraception” means the services and contraceptive methods described in paragraph (1) of subdivision (b) of [Section 1367.25 of the Health and Safety Code][HSC 1367.25].
+(3) “Contraception” means the services and contraceptive methods described in paragraph (1) of subdivision (b) of Section 1367.25 of the Health and Safety Code.
 
 <p class="history">Added by Stats. 2022, Ch. 562, Sec. 4.   (AB 2134)   Effective January 1, 2023.</p>
 
 <a id="sec-2809"></a>
 
-### [2809.](../../../src/law/us-ca/LAB/2809.xml "LAB2809.199611601")
+### [2809.](../../../src/law/us-ca/LAB/2809.xml "LAB2809.199611601") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2809.)
 
 (a) Any employer, whether private or public, that offers its employees an employer-managed deferred compensation plan shall provide to each employee, prior to the employee’s enrollment in the plan, written notice of the reasonably foreseeable financial risks accompanying participation in the plan, historical information to date as to the performance of the investments or funds available under the plan, and an annual balance sheet, annual audit, or similar document that describes the employer’s financial condition as of a date no earlier than the immediately preceding year.
 
@@ -1119,7 +1119,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2810"></a>
 
-### [2810.](../../../src/law/us-ca/LAB/2810.xml "LAB2810.20247391")
+### [2810.](../../../src/law/us-ca/LAB/2810.xml "LAB2810.20247391") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2810.)
 
 (a) A person or entity shall not enter into a contract or agreement for labor or services with a construction, farm labor, garment, janitorial, security guard, port drayage motor carrier, or warehouse contractor, if the person or entity knows or should know that the contract or agreement does not include funds sufficient to allow the contractor to comply with all applicable local, state, and federal laws or regulations governing the labor or services to be provided.
 
@@ -1185,7 +1185,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2810.3"></a>
 
-### [2810.3.](../../../src/law/us-ca/LAB/2810.3.xml "LAB2810.3.20196431")
+### [2810.3.](../../../src/law/us-ca/LAB/2810.3.xml "LAB2810.3.20196431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2810.3.)
 
 (a) As used in this section:
 
@@ -1207,7 +1207,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 (B) A bona fide labor organization or apprenticeship program or hiring hall operated pursuant to a collective bargaining agreement.
 
-(C) A motion picture payroll services company, as defined in subparagraph (A) of paragraph (4) of subdivision (f) of [Section 679 of the Unemployment Insurance Code][UIC 679].
+(C) A motion picture payroll services company, as defined in subparagraph (A) of paragraph (4) of subdivision (f) of Section 679 of the Unemployment Insurance Code.
 
 (D) A third party who is a party to an employee leasing arrangement, as defined by Rule 4 of Section V of the California Workers’ Compensation Experience Rating Plan-1995 (Section 2353.1 of Title 10 of the California Code of Regulations), as it read on January 1, 2014, except those arrangements described in subrule d of Rule 4 of Section V, if the employee leasing arrangement contractually obligates the client employer to assume all civil legal responsibility and civil liability under this act.
 
@@ -1253,13 +1253,13 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 (1) A client employer that is not a motor carrier of property based solely on the employer’s use of a third-party motor carrier of property with interstate or intrastate operating authority to ship or receive freight.
 
-(2) A client employer that is a motor carrier of property subcontracting with, or otherwise engaging, another motor carrier of property to provide transportation services using its own employees and commercial motor vehicles, as defined in [Section 34601 of the Vehicle Code][VEH 34601].
+(2) A client employer that is a motor carrier of property subcontracting with, or otherwise engaging, another motor carrier of property to provide transportation services using its own employees and commercial motor vehicles, as defined in Section 34601 of the Vehicle Code.
 
 (3) A client employer that is not a household mover based solely on the employer’s use of a third-party household mover permitted by the Bureau of Household Goods and Services pursuant to Chapter 3.1 (commencing with Section 19225) of Division 8 of the Business and Professions Code to move household goods.
 
-(4) A client employer that is a household mover permitted by the Bureau of Household Goods and Services pursuant to Chapter 3.1 (commencing with Section 19225) of Division 8 of the Business and Professions Code subcontracting with, or otherwise engaging, another permitted household mover to provide transportation of household goods using its own employees and motor vehicles, as defined in former [Section 5108 of the Public Utilities Code][PUC 5108].
+(4) A client employer that is a household mover permitted by the Bureau of Household Goods and Services pursuant to Chapter 3.1 (commencing with Section 19225) of Division 8 of the Business and Professions Code subcontracting with, or otherwise engaging, another permitted household mover to provide transportation of household goods using its own employees and motor vehicles, as defined in former Section 5108 of the Public Utilities Code.
 
-(5) A client employer that is a cable operator, as defined by [Section 5830 of the Public Utilities Code][PUC 5830], a direct-to-home satellite service provider, or a telephone corporation, as defined by [Section 234 of the Public Utilities Code][PUC 234], based upon its contracting with a company to build, install, maintain, or perform repair work utilizing the employees and vehicles of the contractor if the name of the contractor is visible on employee uniforms and vehicles.
+(5) A client employer that is a cable operator, as defined by Section 5830 of the Public Utilities Code, a direct-to-home satellite service provider, or a telephone corporation, as defined by Section 234 of the Public Utilities Code, based upon its contracting with a company to build, install, maintain, or perform repair work utilizing the employees and vehicles of the contractor if the name of the contractor is visible on employee uniforms and vehicles.
 
 (6) A motor club holding a certificate of authority issued pursuant to Chapter 2 (commencing with Section 12160) of Part 5 of Division 2 of the Insurance Code when it contracts with third parties to provide motor club services utilizing the employees and vehicles of the third-party contractor if the name of the contractor is visible on the contractor’s vehicles.
 
@@ -1267,7 +1267,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2810.4"></a>
 
-### [2810.4.](../../../src/law/us-ca/LAB/2810.4.xml "LAB2810.4.20247392")
+### [2810.4.](../../../src/law/us-ca/LAB/2810.4.xml "LAB2810.4.20247392") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2810.4.)
 
 (a) As used in this section:
 
@@ -1289,7 +1289,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 (5) (A) “Port drayage motor carrier” means an individual or entity that hires or engages commercial drivers in the port drayage industry.
 
-(B) “Port drayage motor carrier” also means a registered owner, lessee, licensee, or bailee of a commercial motor vehicle, as defined in subdivision (b) of [Section 15210 of the Vehicle Code][VEH 15210], that operates or directs the operation of a commercial motor vehicle by a commercial driver on a for-hire or not-for-hire basis to perform port drayage services in the port drayage industry.
+(B) “Port drayage motor carrier” also means a registered owner, lessee, licensee, or bailee of a commercial motor vehicle, as defined in subdivision (b) of Section 15210 of the Vehicle Code, that operates or directs the operation of a commercial motor vehicle by a commercial driver on a for-hire or not-for-hire basis to perform port drayage services in the port drayage industry.
 
 (C) “Port drayage motor carrier” also means an entity or individual who succeeds in the interest and operation of a predecessor port drayage motor carrier consistent with the provisions of [Section 2684][LAB 2684].
 
@@ -1401,7 +1401,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2810.5"></a>
 
-### [2810.5.](../../../src/law/us-ca/LAB/2810.5.xml "LAB2810.5.20234512")
+### [2810.5.](../../../src/law/us-ca/LAB/2810.5.xml "LAB2810.5.20234512") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2810.5.)
 
 (a) (1) At the time of hiring, an employer shall provide to each employee a written notice, in the language the employer normally uses to communicate employment-related information to the employee, containing the following information:
 
@@ -1455,7 +1455,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2810.7"></a>
 
-### [2810.7.](../../../src/law/us-ca/LAB/2810.7.xml "LAB2810.7.20191951")
+### [2810.7.](../../../src/law/us-ca/LAB/2810.7.xml "LAB2810.7.20191951") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2810.7.)
 
 (a) An employer shall notify an employee who participates in a flexible spending account, including, but not limited to, a dependent care flexible spending account, a health flexible spending account, or adoption assistance flexible spending account, of any deadline to withdraw funds before the end of the plan year. Notice shall be by two different forms, one of which may be electronic.
 
@@ -1475,7 +1475,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2810.8"></a>
 
-### [2810.8.](../../../src/law/us-ca/LAB/2810.8.xml "LAB2810.8.20265799")
+### [2810.8.](../../../src/law/us-ca/LAB/2810.8.xml "LAB2810.8.20265799") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2810.8.)
 
 (a) For purposes of this section, the following definitions apply:
 
@@ -1553,7 +1553,7 @@ occurred on or after March 4, 2020, and was due to a reason related to the COVID
 
 (5) In an action brought by the Labor Commissioner for enforcement of this section, the court may issue preliminary and permanent injunctive relief to vindicate the rights of employees.
 
-(6) In an administrative or civil action brought under this section, the Labor Commissioner or court, as the case may be, shall award interest on all amounts due and unpaid at the rate of interest specified in subdivision (b) of [Section 3289 of the Civil Code][CIV 3289].
+(6) In an administrative or civil action brought under this section, the Labor Commissioner or court, as the case may be, shall award interest on all amounts due and unpaid at the rate of interest specified in subdivision (b) of Section 3289 of the Civil Code.
 
 (7) The remedies, penalties, and procedures provided under this section are cumulative.
 
@@ -1579,7 +1579,7 @@ occurred on or after March 4, 2020, and was due to a reason related to the COVID
 
 <a id="sec-2811"></a>
 
-### [2811.](../../../src/law/us-ca/LAB/2811.xml "LAB2811.20116912")
+### [2811.](../../../src/law/us-ca/LAB/2811.xml "LAB2811.20116912") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2811.)
 
 This article shall be known and may be cited as the Employment Acceleration Act of 2011.
 
@@ -1587,7 +1587,7 @@ This article shall be known and may be cited as the Employment Acceleration Act 
 
 <a id="sec-2812"></a>
 
-### [2812.](../../../src/law/us-ca/LAB/2812.xml "LAB2812.20116912")
+### [2812.](../../../src/law/us-ca/LAB/2812.xml "LAB2812.20116912") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2812.)
 
 Except as required by federal law, or as a condition of receiving federal funds, neither the state nor a city, county, city and county, or special district shall require an employer to use an electronic employment verification system, including under the following circumstances:
 
@@ -1601,7 +1601,7 @@ Except as required by federal law, or as a condition of receiving federal funds,
 
 <a id="sec-2813"></a>
 
-### [2813.](../../../src/law/us-ca/LAB/2813.xml "LAB2813.20116912")
+### [2813.](../../../src/law/us-ca/LAB/2813.xml "LAB2813.20116912") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2813.)
 
 For purposes of this article, the following terms have the following meanings:
 
@@ -1613,7 +1613,7 @@ For purposes of this article, the following terms have the following meanings:
 
 <a id="sec-2814"></a>
 
-### [2814.](../../../src/law/us-ca/LAB/2814.xml "LAB2814.20156961")
+### [2814.](../../../src/law/us-ca/LAB/2814.xml "LAB2814.20156961") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2814.)
 
 (a) (1) Except as required by federal law or as a condition of receiving federal funds, it shall be unlawful for an employer, or any other person or entity to use the federal electronic employment verification system known as E-Verify to check the employment authorization status of an existing employee or an applicant who has not been offered employment at a time or in a manner not required under subsection (b) of Section 1324a of Title 8 of the United States Code or not authorized under any federal agency memorandum of understanding governing the use of a federal electronic employment verification system.
 
@@ -1635,7 +1635,7 @@ For purposes of this article, the following terms have the following meanings:
 
 <a id="sec-2850"></a>
 
-### [2850.](../../../src/law/us-ca/LAB/2850.xml "LAB2850.193790")
+### [2850.](../../../src/law/us-ca/LAB/2850.xml "LAB2850.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2850.)
 
 One who, without consideration, undertakes to do a service for another, is not bound to perform the same but if he actually enters upon its performance, he shall use at least slight care and diligence therein.
 
@@ -1643,7 +1643,7 @@ One who, without consideration, undertakes to do a service for another, is not b
 
 <a id="sec-2851"></a>
 
-### [2851.](../../../src/law/us-ca/LAB/2851.xml "LAB2851.193790")
+### [2851.](../../../src/law/us-ca/LAB/2851.xml "LAB2851.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2851.)
 
 One who, by his own special request, induces another to intrust him with the performance of a service, shall perform the same fully. In other cases, one who undertakes a gratuitous service may relinquish it at any time.
 
@@ -1651,7 +1651,7 @@ One who, by his own special request, induces another to intrust him with the per
 
 <a id="sec-2852"></a>
 
-### [2852.](../../../src/law/us-ca/LAB/2852.xml "LAB2852.193790")
+### [2852.](../../../src/law/us-ca/LAB/2852.xml "LAB2852.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2852.)
 
 A gratuitous employee, who accepts a written power of attorney, shall act under it so long as it remains in force, or until he gives notice to his employer that he will not do so.
 
@@ -1659,7 +1659,7 @@ A gratuitous employee, who accepts a written power of attorney, shall act under 
 
 <a id="sec-2853"></a>
 
-### [2853.](../../../src/law/us-ca/LAB/2853.xml "LAB2853.193790")
+### [2853.](../../../src/law/us-ca/LAB/2853.xml "LAB2853.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2853.)
 
 One who is employed at his own request to do that which is more for his own advantage than for that of his employer, shall use great care and diligence therein to protect the interest of the employer.
 
@@ -1667,7 +1667,7 @@ One who is employed at his own request to do that which is more for his own adva
 
 <a id="sec-2854"></a>
 
-### [2854.](../../../src/law/us-ca/LAB/2854.xml "LAB2854.193790")
+### [2854.](../../../src/law/us-ca/LAB/2854.xml "LAB2854.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2854.)
 
 One who, for a good consideration, agrees to serve another, shall perform the service, and shall use ordinary care and diligence therein, so long as he is thus employed.
 
@@ -1675,7 +1675,7 @@ One who, for a good consideration, agrees to serve another, shall perform the se
 
 <a id="sec-2855"></a>
 
-### [2855.](../../../src/law/us-ca/LAB/2855.xml "LAB2855.2006538487")
+### [2855.](../../../src/law/us-ca/LAB/2855.xml "LAB2855.2006538487") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2855.)
 
 (a) Except as otherwise provided in subdivision (b), a contract to render personal service, other than a contract of apprenticeship as provided in Chapter 4 (commencing with [Section 3070][LAB 3070]), may not be enforced against the employee beyond seven years from the commencement of service under it. Any contract, otherwise valid, to perform or render service of a special, unique, unusual, extraordinary, or intellectual character, which gives it peculiar value and the loss of which cannot be reasonably or adequately compensated in damages in an action at law, may nevertheless be enforced against the person contracting to render the service, for a term not to exceed seven years from the commencement of service under it. If the employee voluntarily continues to serve under it beyond that time, the contract may be referred to as affording a presumptive measure of the compensation.
 
@@ -1691,7 +1691,7 @@ One who, for a good consideration, agrees to serve another, shall perform the se
 
 <a id="sec-2856"></a>
 
-### [2856.](../../../src/law/us-ca/LAB/2856.xml "LAB2856.193790")
+### [2856.](../../../src/law/us-ca/LAB/2856.xml "LAB2856.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2856.)
 
 An employee shall substantially comply with all the directions of his employer concerning the service on which he is engaged, except where such obedience is impossible or unlawful, or would impose new and unreasonable burdens upon the employee.
 
@@ -1699,7 +1699,7 @@ An employee shall substantially comply with all the directions of his employer c
 
 <a id="sec-2857"></a>
 
-### [2857.](../../../src/law/us-ca/LAB/2857.xml "LAB2857.193790")
+### [2857.](../../../src/law/us-ca/LAB/2857.xml "LAB2857.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2857.)
 
 An employee shall perform his service in conformity to the usage of the place of performance, unless otherwise directed by his employer, or unless it is impracticable or manifestly injurious to his employer to do so.
 
@@ -1707,7 +1707,7 @@ An employee shall perform his service in conformity to the usage of the place of
 
 <a id="sec-2858"></a>
 
-### [2858.](../../../src/law/us-ca/LAB/2858.xml "LAB2858.193790")
+### [2858.](../../../src/law/us-ca/LAB/2858.xml "LAB2858.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2858.)
 
 An employee is bound to exercise a reasonable degree of skill, unless his employer has notice, before employing him, of his want of skill.
 
@@ -1715,7 +1715,7 @@ An employee is bound to exercise a reasonable degree of skill, unless his employ
 
 <a id="sec-2859"></a>
 
-### [2859.](../../../src/law/us-ca/LAB/2859.xml "LAB2859.193790")
+### [2859.](../../../src/law/us-ca/LAB/2859.xml "LAB2859.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2859.)
 
 An employee is always bound to use such skill as he possesses, so far as the same is required, for the service specified.
 
@@ -1723,7 +1723,7 @@ An employee is always bound to use such skill as he possesses, so far as the sam
 
 <a id="sec-2860"></a>
 
-### [2860.](../../../src/law/us-ca/LAB/2860.xml "LAB2860.193790")
+### [2860.](../../../src/law/us-ca/LAB/2860.xml "LAB2860.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2860.)
 
 Everything which an employee acquires by virtue of his employment, except the compensation which is due to him from his employer, belongs to the employer, whether acquired lawfully or unlawfully, or during or after the expiration of the term of his employment.
 
@@ -1731,7 +1731,7 @@ Everything which an employee acquires by virtue of his employment, except the co
 
 <a id="sec-2861"></a>
 
-### [2861.](../../../src/law/us-ca/LAB/2861.xml "LAB2861.193790")
+### [2861.](../../../src/law/us-ca/LAB/2861.xml "LAB2861.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2861.)
 
 An employee shall, on demand, render to his employer just accounts of all his transactions in the course of his service, as often as is reasonable, and shall, without demand, give prompt notice to his employer of everything which he receives for the account of the employer.
 
@@ -1739,7 +1739,7 @@ An employee shall, on demand, render to his employer just accounts of all his tr
 
 <a id="sec-2862"></a>
 
-### [2862.](../../../src/law/us-ca/LAB/2862.xml "LAB2862.193790")
+### [2862.](../../../src/law/us-ca/LAB/2862.xml "LAB2862.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2862.)
 
 An employee who receives anything on account of his employer, in any capacity other than that of a mere servant, is not bound to deliver it to the employer until demanded, and is not at liberty to send it to the employer from a distance, without demand, in any mode involving greater risk than its retention by the employee himself.
 
@@ -1747,7 +1747,7 @@ An employee who receives anything on account of his employer, in any capacity ot
 
 <a id="sec-2863"></a>
 
-### [2863.](../../../src/law/us-ca/LAB/2863.xml "LAB2863.193790")
+### [2863.](../../../src/law/us-ca/LAB/2863.xml "LAB2863.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2863.)
 
 An employee who has any business to transact on his own account, similar to that intrusted to him by his employer, shall always give the preference to the business of the employer.
 
@@ -1755,7 +1755,7 @@ An employee who has any business to transact on his own account, similar to that
 
 <a id="sec-2864"></a>
 
-### [2864.](../../../src/law/us-ca/LAB/2864.xml "LAB2864.193790")
+### [2864.](../../../src/law/us-ca/LAB/2864.xml "LAB2864.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2864.)
 
 An employee who is expressly authorized to employ a substitute is liable to his principal only for want of ordinary care in his selection. The substitute is directly responsible to the principal.
 
@@ -1763,7 +1763,7 @@ An employee who is expressly authorized to employ a substitute is liable to his 
 
 <a id="sec-2865"></a>
 
-### [2865.](../../../src/law/us-ca/LAB/2865.xml "LAB2865.193790")
+### [2865.](../../../src/law/us-ca/LAB/2865.xml "LAB2865.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2865.)
 
 An employee who is guilty of a culpable degree of negligence is liable to his employer for the damage thereby caused to the employer. The employer is liable to the employee if the service is not gratuitous, for the value of the services only as are properly rendered.
 
@@ -1771,7 +1771,7 @@ An employee who is guilty of a culpable degree of negligence is liable to his em
 
 <a id="sec-2866"></a>
 
-### [2866.](../../../src/law/us-ca/LAB/2866.xml "LAB2866.193790")
+### [2866.](../../../src/law/us-ca/LAB/2866.xml "LAB2866.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2866.)
 
 Where service is to be rendered by two or more persons jointly, and one of them dies, the survivor shall act alone, if the service to be rendered is such as he can rightly perform without the aid of the deceased person, but not otherwise.
 
@@ -1785,7 +1785,7 @@ Where service is to be rendered by two or more persons jointly, and one of them 
 
 <a id="sec-2870"></a>
 
-### [2870.](../../../src/law/us-ca/LAB/2870.xml "LAB2870.19916475")
+### [2870.](../../../src/law/us-ca/LAB/2870.xml "LAB2870.19916475") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2870.)
 
 (a) Any provision in an employment agreement which provides that an employee shall assign, or offer to assign, any of his or her rights in an invention to his or her employer shall not apply to an invention that the employee developed entirely on his or her own time without using the employer’s equipment, supplies, facilities, or trade secret information except for those inventions that either:
 
@@ -1799,7 +1799,7 @@ Where service is to be rendered by two or more persons jointly, and one of them 
 
 <a id="sec-2871"></a>
 
-### [2871.](../../../src/law/us-ca/LAB/2871.xml "LAB2871.19791001")
+### [2871.](../../../src/law/us-ca/LAB/2871.xml "LAB2871.19791001") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2871.)
 
 No employer shall require a provision made void and unenforceable by [Section 2870][LAB 2870] as a condition of employment or continued employment. Nothing in this article shall be construed to forbid or restrict the right of an employer to provide in contracts of employment for disclosure, provided that any such disclosures be received in confidence, of all of the employee’s inventions made solely or jointly with others during the term of his or her employment, a review process by the employer to determine such issues as may arise, and for full title to certain patents and inventions to be in the United States, as required by contracts between the employer and the United States or any of its agencies.
 
@@ -1807,7 +1807,7 @@ No employer shall require a provision made void and unenforceable by [Section 28
 
 <a id="sec-2872"></a>
 
-### [2872.](../../../src/law/us-ca/LAB/2872.xml "LAB2872.19791001")
+### [2872.](../../../src/law/us-ca/LAB/2872.xml "LAB2872.19791001") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2872.)
 
 If an employment agreement entered into after January 1, 1980, contains a provision requiring the employee to assign or offer to assign any of his or her rights in any invention to his or her employer, the employer must also, at the time the agreement is made, provide a written notification to the employee that the agreement does not apply to an invention which qualifies fully under the provisions of [Section 2870][LAB 2870]. In any suit or action arising thereunder, the burden of proof shall be on the employee claiming the benefits of its provisions.
 
@@ -1821,7 +1821,7 @@ If an employment agreement entered into after January 1, 1980, contains a provis
 
 <a id="sec-2920"></a>
 
-### [2920.](../../../src/law/us-ca/LAB/2920.xml "LAB2920.193790")
+### [2920.](../../../src/law/us-ca/LAB/2920.xml "LAB2920.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2920.)
 
 Every employment is terminated by any of the following:
 
@@ -1837,7 +1837,7 @@ Every employment is terminated by any of the following:
 
 <a id="sec-2921"></a>
 
-### [2921.](../../../src/law/us-ca/LAB/2921.xml "LAB2921.193790")
+### [2921.](../../../src/law/us-ca/LAB/2921.xml "LAB2921.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2921.)
 
 Every employment in which the power of the employee is not coupled with an interest in its subject is terminated by notice to the employee of either of the following:
 
@@ -1849,7 +1849,7 @@ Every employment in which the power of the employee is not coupled with an inter
 
 <a id="sec-2922"></a>
 
-### [2922.](../../../src/law/us-ca/LAB/2922.xml "LAB2922.19711607")
+### [2922.](../../../src/law/us-ca/LAB/2922.xml "LAB2922.19711607") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2922.)
 
 An employment, having no specified term, may be terminated at the will of either party on notice to the other. Employment for a specified term means an employment for a period greater than one month.
 
@@ -1857,7 +1857,7 @@ An employment, having no specified term, may be terminated at the will of either
 
 <a id="sec-2923"></a>
 
-### [2923.](../../../src/law/us-ca/LAB/2923.xml "LAB2923.193790")
+### [2923.](../../../src/law/us-ca/LAB/2923.xml "LAB2923.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2923.)
 
 An employee, unless the term of his service has expired or unless he has a right to discontinue it at any time without notice, shall continue his service after notice of the death or incapacity of his employer, so far as is necessary to protect from serious injury the interests of the employer’s successor in interest, until a reasonable time after notice of the facts has been communicated to such successor. The successor shall compensate the employee for such service according to the terms of the contract of employment.
 
@@ -1865,7 +1865,7 @@ An employee, unless the term of his service has expired or unless he has a right
 
 <a id="sec-2924"></a>
 
-### [2924.](../../../src/law/us-ca/LAB/2924.xml "LAB2924.19711607")
+### [2924.](../../../src/law/us-ca/LAB/2924.xml "LAB2924.19711607") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2924.)
 
 An employment for a specified term may be terminated at any time by the employer in case of any willful breach of duty by the employee in the course of his employment, or in case of his habitual neglect of his duty or continued incapacity to perform it.
 
@@ -1873,7 +1873,7 @@ An employment for a specified term may be terminated at any time by the employer
 
 <a id="sec-2925"></a>
 
-### [2925.](../../../src/law/us-ca/LAB/2925.xml "LAB2925.193790")
+### [2925.](../../../src/law/us-ca/LAB/2925.xml "LAB2925.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2925.)
 
 An employment for a specified term may be terminated by the employee at any time in case of any wilful or permanent breach of the obligations of his employer to him as an employee.
 
@@ -1881,7 +1881,7 @@ An employment for a specified term may be terminated by the employee at any time
 
 <a id="sec-2926"></a>
 
-### [2926.](../../../src/law/us-ca/LAB/2926.xml "LAB2926.193790")
+### [2926.](../../../src/law/us-ca/LAB/2926.xml "LAB2926.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2926.)
 
 An employee who is not employed for a specified term and who is dismissed by his employer is entitled to compensation for services rendered up to the time of such dismissal.
 
@@ -1889,7 +1889,7 @@ An employee who is not employed for a specified term and who is dismissed by his
 
 <a id="sec-2927"></a>
 
-### [2927.](../../../src/law/us-ca/LAB/2927.xml "LAB2927.193790")
+### [2927.](../../../src/law/us-ca/LAB/2927.xml "LAB2927.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2927.)
 
 An employee who is not employed for a specified term and who quits the service of his employer is entitled to compensation for services rendered up to the time of such quitting.
 
@@ -1897,7 +1897,7 @@ An employee who is not employed for a specified term and who quits the service o
 
 <a id="sec-2928"></a>
 
-### [2928.](../../../src/law/us-ca/LAB/2928.xml "LAB2928.193790")
+### [2928.](../../../src/law/us-ca/LAB/2928.xml "LAB2928.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2928.)
 
 No deduction from the wages of an employee on account of his coming late to work shall be made in excess of the proportionate wage which would have been earned during the time actually lost, but for a loss of time less than thirty minutes, a half hour’s wage may be deducted.
 
@@ -1905,7 +1905,7 @@ No deduction from the wages of an employee on account of his coming late to work
 
 <a id="sec-2929"></a>
 
-### [2929.](../../../src/law/us-ca/LAB/2929.xml "LAB2929.19711607")
+### [2929.](../../../src/law/us-ca/LAB/2929.xml "LAB2929.19711607") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2929.)
 
 (a) As used in this section:
 
@@ -1931,7 +1931,7 @@ No deduction from the wages of an employee on account of his coming late to work
 
 <a id="sec-2930"></a>
 
-### [2930.](../../../src/law/us-ca/LAB/2930.xml "LAB2930.1980370")
+### [2930.](../../../src/law/us-ca/LAB/2930.xml "LAB2930.1980370") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2930.)
 
 (a) Any employer who disciplines or discharges an employee on the basis of a shopping investigator’s report of the employee’s conduct, performance, or honesty performed by a person licensed pursuant to Chapter 11 (commencing with [Section 7500][LAB 7500]) of Division 3 of the Business and Professions Code shall provide the employee with a copy of the investigation report prior to discharging or disciplining the employee. Where an interview occurs which might result in the termination of an employee for dishonesty, the employee shall be handed a copy of the latest investigation report on which the interview was based during the course of the interview prior to its conclusion. This section shall not be applicable if the licensee conducting the investigation is employed exclusively and regularly by one employer in connection with the affairs of only that employer and where there exists an employer-employee relationship and the entire investigation is conducted solely for such employer by such licensee.
 
@@ -1953,7 +1953,7 @@ No deduction from the wages of an employee on account of his coming late to work
 
 <a id="sec-3070"></a>
 
-### [3070.](../../../src/law/us-ca/LAB/3070.xml "LAB3070.201870421")
+### [3070.](../../../src/law/us-ca/LAB/3070.xml "LAB3070.201870421") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3070.)
 
 There is in the Division of Apprenticeship Standards the California Apprenticeship Council, which shall be appointed by the Governor, composed of six representatives each from employers or employer organizations and employee organizations, that sponsor apprenticeship programs under [Section 3071][LAB 3071], respectively, geographically selected, and of two representatives of the general public. The Director of Industrial Relations, or his or her permanent and best qualified designee, and the Superintendent of Public Instruction, or his or her permanent and best qualified designee, and the Chancellor of the California Community Colleges, or his or her permanent and best qualified designee, and the Chairperson of the California Firefighter Joint Apprenticeship Committee (Cal-JAC), or his or her permanent and best qualified designee, shall also be members of the California Apprenticeship Council. The chairperson shall be elected by vote of the California Apprenticeship Council. Beginning with appointments in 1985, three representatives each of employers and employees, and one public representative shall serve until January 15, 1989. In 1987, three representatives each of the employers and employees, and one public representative shall serve until January 15, 1991. Any member whose term expires on January 15, 1986, shall continue to serve until January 15, 1987. Thereafter each member shall serve for a term of four years. Any member appointed to fill a vacancy occurring prior to the expiration of the term of his or her predecessor shall be appointed for the remainder of that term. Each member of the council shall receive the sum of one hundred dollars (\$100) for each day of actual attendance at meetings of the council, for each day of actual attendance at hearings by the council or a committee thereof pursuant to [Section 3082][LAB 3082], and for each day of actual attendance at meetings of other committees established by the council and approved by the Director of Industrial Relations, together with his or her actual and necessary traveling expenses incurred in connection therewith.
 
@@ -1961,7 +1961,7 @@ There is in the Division of Apprenticeship Standards the California Apprenticesh
 
 <a id="sec-3071"></a>
 
-### [3071.](../../../src/law/us-ca/LAB/3071.xml "LAB3071.201870422")
+### [3071.](../../../src/law/us-ca/LAB/3071.xml "LAB3071.201870422") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3071.)
 
 (a) The California Apprenticeship Council shall meet quarterly at a designated date and special meetings may be held at the call of the chair. The council shall issue rules and regulations which establish standards for minimum wages, maximum hours, and working conditions for apprentice agreements in the building and construction trades and for firefighter occupations, hereinafter in this chapter referred to as apprenticeship standards, which in no case shall be lower than those prescribed by this chapter; and shall issue rules and regulations governing equal opportunities in apprenticeship, affirmative action programs which include women and minorities in apprenticeship, and other on-the-job training, and criteria for selection procedures with a view particularly toward eliminating criteria not relevant to qualification for training employment or more stringent than is reasonably necessary.
 
@@ -1973,7 +1973,7 @@ There is in the Division of Apprenticeship Standards the California Apprenticesh
 
 <a id="sec-3071.5"></a>
 
-### [3071.5.](../../../src/law/us-ca/LAB/3071.5.xml "LAB3071.5.20214774.5")
+### [3071.5.](../../../src/law/us-ca/LAB/3071.5.xml "LAB3071.5.20214774.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3071.5.)
 
 There is also in the Division of Apprenticeship Standards the Interagency Advisory Committee on Apprenticeship. The membership and duties of this committee shall be as follows:
 
@@ -2011,11 +2011,11 @@ There is also in the Division of Apprenticeship Standards the Interagency Adviso
 
 <a id="sec-3071.7"></a>
 
-### [3071.7.](../../../src/law/us-ca/LAB/3071.7.xml "LAB3071.7.20211942")
+### [3071.7.](../../../src/law/us-ca/LAB/3071.7.xml "LAB3071.7.20211942") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3071.7.)
 
 (a) For purposes of this section:
 
-(1) “Current foster youth” means a child or nonminor dependent, as defined by Section 675(8) of Title 42 of the United States Code and subdivision (v) of [Section 11400 of the Welfare and Institutions Code][WIC 11400], who is between the ages of 13 and 21 years, has been removed from the custody of their parent, legal guardian, or Indian custodian, pursuant to Section 361 or [Section 726 of the Welfare and Institutions Code][WIC 726], and is under an order of foster care placement by the juvenile court.
+(1) “Current foster youth” means a child or nonminor dependent, as defined by Section 675(8) of Title 42 of the United States Code and subdivision (v) of Section 11400 of the Welfare and Institutions Code, who is between the ages of 13 and 21 years, has been removed from the custody of their parent, legal guardian, or Indian custodian, pursuant to Section 361 or Section 726 of the Welfare and Institutions Code, and is under an order of foster care placement by the juvenile court.
 
 (2) “Former foster youth” means a person between the ages of 18 and 26 years who previously met the definition of “current foster youth.” “Former foster youth” does not include a child or nonminor dependent whose placement was terminated by reunification with a parent, legal guardian, Indian custodian, appointment of a legal guardian, or adoption.
 
@@ -2041,7 +2041,7 @@ There is also in the Division of Apprenticeship Standards the Interagency Adviso
 
 <a id="sec-3072"></a>
 
-### [3072.](../../../src/law/us-ca/LAB/3072.xml "LAB3072.201246100")
+### [3072.](../../../src/law/us-ca/LAB/3072.xml "LAB3072.201246100") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3072.)
 
 The Director of Industrial Relations is ex officio the Administrator of Apprenticeship and is authorized to appoint assistants as necessary to effectuate the purposes of this chapter.
 
@@ -2049,7 +2049,7 @@ The Director of Industrial Relations is ex officio the Administrator of Apprenti
 
 <a id="sec-3073"></a>
 
-### [3073.](../../../src/law/us-ca/LAB/3073.xml "LAB3073.20224868")
+### [3073.](../../../src/law/us-ca/LAB/3073.xml "LAB3073.20224868") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3073.)
 
 (a) The Chief of the Division of Apprenticeship Standards, or their duly authorized representative, shall administer the provisions of this chapter; act as secretary of the California Apprenticeship Council and the Interagency Advisory Committee on Apprenticeship; shall foster, promote, and develop the welfare of the apprentice and industry, improve the working conditions of apprentices, and advance their opportunities for profitable employment; shall ensure that selection procedures are impartially administered to all applicants for apprenticeship; shall gather and promptly disseminate information through apprenticeship and training information centers; shall maintain on public file in all high schools and field offices of the Employment Development Department the name and location of the local area apprenticeship committees, the filing date, and minimum requirements for application of all registered apprenticeship programs; shall cooperate in the development of apprenticeship programs and may advise with them on problems affecting apprenticeship standards; shall audit all selection and disciplinary proceedings of apprentices or prospective apprentices; may enter joint agreements with the Employment Development Department outreach education and employment programs, and educational institutions on the operation of apprenticeship information centers, including positive efforts to achieve information on equal opportunity and affirmative action programs for women and minorities; and shall supervise and recommend apprenticeship agreements as to these standards and perform such other duties associated therewith as the California Apprenticeship Council may recommend. The chief shall coordinate the exchange, by the California Apprenticeship Council, the Interagency Advisory Committee on Apprenticeship, apprenticeship program sponsors, the Civil Rights Council, community organizations, and other interested persons, of information on available minorities and women who may serve as apprentices.
 
@@ -2061,7 +2061,7 @@ The Director of Industrial Relations is ex officio the Administrator of Apprenti
 
 <a id="sec-3073.1"></a>
 
-### [3073.1.](../../../src/law/us-ca/LAB/3073.1.xml "LAB3073.1.2023131142")
+### [3073.1.](../../../src/law/us-ca/LAB/3073.1.xml "LAB3073.1.2023131142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3073.1.)
 
 (a) The division shall evaluate apprenticeship and preapprenticeship programs to ensure that the program evaluated is complying with its standards, that all on-the-job training is supervised by journeypersons, that all classroom instruction required by the apprenticeship or preapprenticeship standards is being provided, that all work processes in the standards are being covered, that graduates have completed the program’s requirements, and that any funds received under this chapter were properly obtained and are being expended appropriately. The division shall examine each apprenticeship program to determine whether apprentices are graduating from or completing the program on schedule or dropping out and to determine whether graduates of the apprenticeship program have obtained employment as journeypersons. During the evaluation, the division shall attempt to contact a statistically valid sample of apprentices who have dropped out of the program prior to completion to determine their reasons for leaving the program. Every program sponsor shall have a duty to cooperate with the division in conducting an evaluation.
 
@@ -2095,9 +2095,9 @@ The Director of Industrial Relations is ex officio the Administrator of Apprenti
 
 <a id="sec-3073.2"></a>
 
-### [3073.2.](../../../src/law/us-ca/LAB/3073.2.xml "LAB3073.2.20226713")
+### [3073.2.](../../../src/law/us-ca/LAB/3073.2.xml "LAB3073.2.20226713") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3073.2.)
 
-(a) The division may fund the programs established pursuant to this chapter by means of grants, reimbursements, or other appropriate funding mechanisms rather than contracts. The grants shall not be subject to the review or approval specified in [Section 10295 of the Public Contract Code][PCC 10295]. The division may provide grants, reimbursements, or funding through other appropriate funding mechanisms for any purpose consistent with this chapter, including for training of apprentices or the establishment or ongoing support of an apprenticeship program. The division may enter into contracts or interagency agreements to carry out this function.
+(a) The division may fund the programs established pursuant to this chapter by means of grants, reimbursements, or other appropriate funding mechanisms rather than contracts. The grants shall not be subject to the review or approval specified in Section 10295 of the Public Contract Code. The division may provide grants, reimbursements, or funding through other appropriate funding mechanisms for any purpose consistent with this chapter, including for training of apprentices or the establishment or ongoing support of an apprenticeship program. The division may enter into contracts or interagency agreements to carry out this function.
 
 (b) The division may apply for, receive, and use federal funding for the administration of its functions under this chapter.
 
@@ -2105,7 +2105,7 @@ The Director of Industrial Relations is ex officio the Administrator of Apprenti
 
 <a id="sec-3073.3"></a>
 
-### [3073.3.](../../../src/law/us-ca/LAB/3073.3.xml "LAB3073.3.20191642")
+### [3073.3.](../../../src/law/us-ca/LAB/3073.3.xml "LAB3073.3.20191642") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3073.3.)
 
 It is the intent of the Legislature that the Department of Industrial Relations will encourage greater participation for women, ethnic minorities, and the disabled in programs administered pursuant to this chapter.
 
@@ -2113,7 +2113,7 @@ It is the intent of the Legislature that the Department of Industrial Relations 
 
 <a id="sec-3073.5"></a>
 
-### [3073.5.](../../../src/law/us-ca/LAB/3073.5.xml "LAB3073.5.20226714")
+### [3073.5.](../../../src/law/us-ca/LAB/3073.5.xml "LAB3073.5.20226714") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3073.5.)
 
 The Chief of the Division of Apprenticeship Standards, the California Apprenticeship Council, and the Interagency Advisory Committee on Apprenticeship shall annually report separately through the Director of Industrial Relations to the Legislature and the public on their activities. The report shall contain information including, but not limited to, analyses of the following:
 
@@ -2133,7 +2133,7 @@ The Chief of the Division of Apprenticeship Standards, the California Apprentice
 
 (g) The number of apprenticeship programs receiving reimbursement for related and supplemental instruction pursuant to Section 8152 or 79149.3 of the Education Code including the amounts reimbursed to each program, as reported to the Division of Apprenticeship Standards by the Chancellor’s Office of the California Community Colleges.
 
-(h) The number of apprenticeship programs receiving reimbursement as part of the budget formula developed pursuant to paragraph (2) of subdivision (d) of [Section 84750.5 of the Education Code][EDC 84750.5] or its successor section, as described in [Section 79149.1 of the Education Code][EDC 79149.1] including the amounts reimbursed to each program, as reported to the Division of Apprenticeship Standards by the Chancellor’s Office of the California Community Colleges.
+(h) The number of apprenticeship programs receiving reimbursement as part of the budget formula developed pursuant to paragraph (2) of subdivision (d) of Section 84750.5 of the Education Code or its successor section, as described in Section 79149.1 of the Education Code including the amounts reimbursed to each program, as reported to the Division of Apprenticeship Standards by the Chancellor’s Office of the California Community Colleges.
 
 (i) The activities of the division in expanding youth apprenticeships and outcomes related to the Youth Apprenticeships Grant Program, including:
 
@@ -2149,7 +2149,7 @@ The Chief of the Division of Apprenticeship Standards, the California Apprentice
 
 (k) For purposes of this section:
 
-(1) “Current foster youth” means a child or nonminor dependent, as defined by Section 675(8) of Title 42 of the United States Code and subdivision (v) of [Section 11400 of the Welfare and Institutions Code][WIC 11400], who is between the ages of 13 and 21 years, has been removed from the custody of their parent, legal guardian, or Indian custodian, pursuant to Section 361 or [Section 726 of the Welfare and Institutions Code][WIC 726], and is under an order of foster care placement by the juvenile court.
+(1) “Current foster youth” means a child or nonminor dependent, as defined by Section 675(8) of Title 42 of the United States Code and subdivision (v) of Section 11400 of the Welfare and Institutions Code, who is between the ages of 13 and 21 years, has been removed from the custody of their parent, legal guardian, or Indian custodian, pursuant to Section 361 or Section 726 of the Welfare and Institutions Code, and is under an order of foster care placement by the juvenile court.
 
 (2) “Former foster youth” means a person between the ages of 18 and 26 years who previously met the definition of “current foster youth.” “Former foster youth” does not include a child or nonminor dependent whose placement was terminated by reunification with a parent, legal guardian, Indian custodian, appointment of a legal guardian, or adoption.
 
@@ -2165,15 +2165,15 @@ The Chief of the Division of Apprenticeship Standards, the California Apprentice
 
 <a id="sec-3073.6"></a>
 
-### [3073.6.](../../../src/law/us-ca/LAB/3073.6.xml "LAB3073.6.201870428")
+### [3073.6.](../../../src/law/us-ca/LAB/3073.6.xml "LAB3073.6.201870428") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3073.6.)
 
-Every person who willfully discriminates in any recruitment or apprenticeship program on any basis listed in subdivision (a) of [Section 12940 of the Government Code][GOV 12940], as those bases are defined in Sections 12926 and 12926.1 of the Government Code, except as otherwise provided in [Section 12940 of the Government Code][GOV 12940], is guilty of a misdemeanor punishable by a fine of not more than one thousand dollars (\$1,000) or by imprisonment for not more than six months, or both.
+Every person who willfully discriminates in any recruitment or apprenticeship program on any basis listed in subdivision (a) of Section 12940 of the Government Code, as those bases are defined in Sections 12926 and 12926.1 of the Government Code, except as otherwise provided in Section 12940 of the Government Code, is guilty of a misdemeanor punishable by a fine of not more than one thousand dollars (\$1,000) or by imprisonment for not more than six months, or both.
 
 <p class="history">Added by Stats. 2018, Ch. 704, Sec. 28.   (AB 235)   Effective September 22, 2018.</p>
 
 <a id="sec-3073.7"></a>
 
-### [3073.7.](../../../src/law/us-ca/LAB/3073.7.xml "LAB3073.7.201870429")
+### [3073.7.](../../../src/law/us-ca/LAB/3073.7.xml "LAB3073.7.201870429") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3073.7.)
 
 (a) The Division of Apprenticeship Standards may cooperate in the provision of, or provide, services to the Employment Development Department, and to service delivery areas, as designated pursuant to the federal Workforce Innovation and Opportunity Act (Public Law 113-128), and Division 7 (commencing with Section 14000) of the Unemployment Insurance Code. The Division of Apprenticeship Standards may enter into any agreements as may be necessary for this purpose.
 
@@ -2183,7 +2183,7 @@ Every person who willfully discriminates in any recruitment or apprenticeship pr
 
 <a id="sec-3073.9"></a>
 
-### [3073.9.](../../../src/law/us-ca/LAB/3073.9.xml "LAB3073.9.20224869")
+### [3073.9.](../../../src/law/us-ca/LAB/3073.9.xml "LAB3073.9.20224869") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3073.9.)
 
 (a) No building and construction trades apprenticeship program shall discriminate against any apprentice or applicant for apprenticeship on the basis of race, religious creed, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex, gender, gender identity, gender expression, age for individuals over forty years of age, military or veteran status, or sexual orientation with regard to all of the following:
 
@@ -2281,7 +2281,7 @@ Every person who willfully discriminates in any recruitment or apprenticeship pr
 
 <a id="sec-3074"></a>
 
-### [3074.](../../../src/law/us-ca/LAB/3074.xml "LAB3074.201870430")
+### [3074.](../../../src/law/us-ca/LAB/3074.xml "LAB3074.201870430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3074.)
 
 The preparation of trade analyses and development of curriculum for instruction, and the administration and supervision of related and supplemental instruction for apprentices, coordination of instruction with job experiences, and the selection and training of teachers and coordinators for this instruction shall be the responsibility of, and shall be provided by, state and local boards responsible for vocational education upon agreement with the program sponsor. This responsibility shall not preclude the establishment of off-campus related and supplemental instruction when approved, developed, and operated in cooperation with state and local school boards responsible for vocational education, and when the instruction meets all other requirements of this chapter. It is the intent of this chapter that the instruction shall be made available to apprentices through classroom instruction, correspondence courses, self-study, or other means of instruction approved by state and local public education agencies authorized to provide vocational education.
 
@@ -2297,7 +2297,7 @@ Community colleges, and other public school districts, shall refuse to provide r
 
 <a id="sec-3074.1"></a>
 
-### [3074.1.](../../../src/law/us-ca/LAB/3074.1.xml "LAB3074.1.19761175")
+### [3074.1.](../../../src/law/us-ca/LAB/3074.1.xml "LAB3074.1.19761175") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3074.1.)
 
 In compliance with the affirmative action requirements of California’s plan for equal opportunity in apprenticeship, school districts maintaining high schools, community colleges districts, and apprenticeship program sponsors, shall provide students with information as to the availability of apprenticeship programs.
 
@@ -2305,7 +2305,7 @@ In compliance with the affirmative action requirements of California’s plan fo
 
 <a id="sec-3074.2"></a>
 
-### [3074.2.](../../../src/law/us-ca/LAB/3074.2.xml "LAB3074.2.20213242")
+### [3074.2.](../../../src/law/us-ca/LAB/3074.2.xml "LAB3074.2.20213242") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3074.2.)
 
 (a) For the purposes of this section:
 
@@ -2331,7 +2331,7 @@ In compliance with the affirmative action requirements of California’s plan fo
 
 <a id="sec-3074.3"></a>
 
-### [3074.3.](../../../src/law/us-ca/LAB/3074.3.xml "LAB3074.3.19842851")
+### [3074.3.](../../../src/law/us-ca/LAB/3074.3.xml "LAB3074.3.19842851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3074.3.)
 
 In providing related and supplemental instruction pursuant to [Section 3074][LAB 3074], and notwithstanding any provisions of the Education Code, the Superintendent of Public Instruction and the Chancellor of the California Community Colleges shall recognize registration in an apprenticeship program approved by the Division of Apprenticeship Standards in the Department of Industrial Relations as an acceptable prerequisite to enrollment into such related and supplemental classes.
 
@@ -2339,7 +2339,7 @@ In providing related and supplemental instruction pursuant to [Section 3074][LAB
 
 <a id="sec-3074.7"></a>
 
-### [3074.7.](../../../src/law/us-ca/LAB/3074.7.xml "LAB3074.7.1968961")
+### [3074.7.](../../../src/law/us-ca/LAB/3074.7.xml "LAB3074.7.1968961") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3074.7.)
 
 Notwithstanding any other provision of law, the governing board of a school district which offers classroom instruction in postgraduate and upgrading courses pursuant to subdivision (d) of [Section 3093 of this code][LAB 3093] may impose a fee upon individuals receiving instruction in such postgraduate and upgrading courses. Such fee shall be not more than the amount necessary, as determined by the governing board, to cover the total cost of all such classroom instruction given the individuals.
 
@@ -2353,7 +2353,7 @@ Notwithstanding any other provision of law, the governing board of a school dist
 
 <a id="sec-3075"></a>
 
-### [3075.](../../../src/law/us-ca/LAB/3075.xml "LAB3075.201870432")
+### [3075.](../../../src/law/us-ca/LAB/3075.xml "LAB3075.201870432") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3075.)
 
 (a) An apprenticeship program may be administered by a joint apprenticeship committee, unilateral management or labor apprenticeship committee, or an individual employer. Programs may be approved by the chief in any trade in the state or in a city or trade area, whenever the apprentice training needs justify the establishment. Where a collective bargaining agreement exists, a program shall be jointly sponsored unless either party to the agreement waives its right to representation in writing. Joint apprenticeship committees shall be composed of an equal number of employer and employee representatives.
 
@@ -2393,7 +2393,7 @@ Notwithstanding any other provision of law, the governing board of a school dist
 
 <a id="sec-3075.1"></a>
 
-### [3075.1.](../../../src/law/us-ca/LAB/3075.1.xml "LAB3075.1.19761179")
+### [3075.1.](../../../src/law/us-ca/LAB/3075.1.xml "LAB3075.1.19761179") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3075.1.)
 
 It is the public policy of this state to encourage the utilization of apprenticeship as a form of on-the-job training, when such training is cost-effective in developing skills needed to perform public services. State and local public agencies shall make a diligent effort to establish apprenticeship programs for apprenticeable occupations in their respective work forces. In furtherance of this policy, public agencies shall take into consideration (a) the extent to which a continuous supply of trained personnel is readily available to public agencies to meet their skill requirements in the various occupations which are determined to be apprenticeable, and (b) the application of established programs in the private sector, where appropriate. Public sector apprenticeship programs should be fully compatible with affirmative action goals for the participation of minorities and women in apprenticeship programs.
 
@@ -2401,21 +2401,21 @@ It is the public policy of this state to encourage the utilization of apprentice
 
 <a id="sec-3075.4"></a>
 
-### [3075.4.](../../../src/law/us-ca/LAB/3075.4.xml "LAB3075.4.20269064")
+### [3075.4.](../../../src/law/us-ca/LAB/3075.4.xml "LAB3075.4.20269064") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3075.4.)
 
 (a) An applicant for a new credentialed educator apprenticeship program or for the expansion of an existing credentialed educator apprenticeship program into a new geographic or credential area shall submit documentation showing all of the following to the Chief of the Division of Apprenticeship Standards:
 
 (1) The applicant is, or is partnering with, an educator professional preparation program and, if applicable, an induction program, accredited by the commission to offer the program or programs with no major or probationary stipulations that it is proposing to offer educator apprentices.
 
-(2) The proposed credentialed educator apprenticeship program includes at least 300 hours of paid on-the-job training before the educator apprentices may serve as educators of record, in compliance with standards set by the commission and as required by [Section 44377 of the Education Code][EDC 44377].
+(2) The proposed credentialed educator apprenticeship program includes at least 300 hours of paid on-the-job training before the educator apprentices may serve as educators of record, in compliance with standards set by the commission and as required by Section 44377 of the Education Code.
 
 (3) The proposed credentialed educator apprenticeship program requires educator apprentices to earn their baccalaureate degree from a regionally accredited institution of higher education before serving as educators of record.
 
-(4) The proposed credentialed educator apprenticeship program provides mentorship to apprentices throughout their apprenticeship, as required by [Section 44377 of the Education Code][EDC 44377].
+(4) The proposed credentialed educator apprenticeship program provides mentorship to apprentices throughout their apprenticeship, as required by Section 44377 of the Education Code.
 
-(b) (1) Before approving an application for a credentialed educator apprenticeship program, the division shall present the apprenticeship program application to the commission for its review pursuant to [Section 44377 of the Education Code][EDC 44377].
+(b) (1) Before approving an application for a credentialed educator apprenticeship program, the division shall present the apprenticeship program application to the commission for its review pursuant to Section 44377 of the Education Code.
 
-(2) If the commission confirms that the requirements of [Section 44377 of the Education Code][EDC 44377] have been met, it shall provide written notice of that fact to the chief.
+(2) If the commission confirms that the requirements of Section 44377 of the Education Code have been met, it shall provide written notice of that fact to the chief.
 
 (3) If the commission does not provide written notice pursuant to paragraph (2), the chief shall not approve the credentialed educator apprenticeship program.
 
@@ -2449,29 +2449,29 @@ It is the public policy of this state to encourage the utilization of apprentice
 
 (f) The requirements of this section are in addition to other requirements that may be imposed by statute or by regulation.
 
-(g) This section does not apply to existing or future apprenticeship programs in the education field that do not result in a credential issued by the commission, including, but not limited to, permits issued pursuant to [Section 8301 of the Education Code][EDC 8301].
+(g) This section does not apply to existing or future apprenticeship programs in the education field that do not result in a credential issued by the commission, including, but not limited to, permits issued pursuant to Section 8301 of the Education Code.
 
 <p class="history">Added by Stats. 2026, Ch. 906, Sec. 4.   (AB 1904)   Effective January 1, 2027.</p>
 
 <a id="sec-3075.45"></a>
 
-### [3075.45.](../../../src/law/us-ca/LAB/3075.45.xml "LAB3075.45.20269065")
+### [3075.45.](../../../src/law/us-ca/LAB/3075.45.xml "LAB3075.45.20269065") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3075.45.)
 
 (a) The division may initiate deregistration proceedings to withdraw state approval of a credentialed educator apprenticeship program if its associated educator preparation program or induction program fails to maintain accreditation from the Commission on Teacher Credentialing.
 
-(b) The division shall partner with the Commission on Teacher Credentialing in the dissemination, approval, and monitoring of credentialed educator apprenticeship programs in California, as described in [Section 44377 of the Education Code][EDC 44377].
+(b) The division shall partner with the Commission on Teacher Credentialing in the dissemination, approval, and monitoring of credentialed educator apprenticeship programs in California, as described in Section 44377 of the Education Code.
 
 (c) The division may enter into a memorandum of understanding with the Commission on Teacher Credentialing to establish processes and procedures for information sharing, application review, and data collection and reporting.
 
 (d) (1) The chief, in consultation with the Commission on Teacher Credentialing, may issue rules and regulations that govern credentialed educator apprenticeship programs, including the approval and denial of programs, registration of agreements, program administration and procedures, evaluations, working conditions, and minimum standards.
 
-(2) All rules and regulations adopted pursuant to paragraph (1) shall be consistent with [Section 44377 of the Education Code][EDC 44377] and the rules and regulations adopted by the Commission on Teacher Credentialing.
+(2) All rules and regulations adopted pursuant to paragraph (1) shall be consistent with Section 44377 of the Education Code and the rules and regulations adopted by the Commission on Teacher Credentialing.
 
 <p class="history">Added by Stats. 2026, Ch. 906, Sec. 5.   (AB 1904)   Effective January 1, 2027.</p>
 
 <a id="sec-3075.5"></a>
 
-### [3075.5.](../../../src/law/us-ca/LAB/3075.5.xml "LAB3075.5.20116962")
+### [3075.5.](../../../src/law/us-ca/LAB/3075.5.xml "LAB3075.5.20116962") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3075.5.)
 
 (a) This section applies when a building and construction trades industry program applies to the Chief of the Division of Apprenticeship Standards for approval of a new apprenticeship program or for the expansion of an existing apprenticeship program into a new occupation or geographic area. The requirements of this section are in addition to other requirements that may be imposed by statute or regulation.
 
@@ -2489,7 +2489,7 @@ It is the public policy of this state to encourage the utilization of apprentice
 
 <a id="sec-3075.6"></a>
 
-### [3075.6.](../../../src/law/us-ca/LAB/3075.6.xml "LAB3075.6.20116963")
+### [3075.6.](../../../src/law/us-ca/LAB/3075.6.xml "LAB3075.6.20116963") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3075.6.)
 
 Each building and construction trades apprenticeship program shall provide to each apprentice, on at least a semiannual basis, a statement showing the number of hours of on-the-job training and related and supplemental instruction that the apprentice has acquired toward graduation, the total number of hours of on-the-job training and related and supplemental instruction that are necessary for graduation, and the apprentice’s expected graduation date.
 
@@ -2497,7 +2497,7 @@ Each building and construction trades apprenticeship program shall provide to ea
 
 <a id="sec-3075.7"></a>
 
-### [3075.7.](../../../src/law/us-ca/LAB/3075.7.xml "LAB3075.7.20116964")
+### [3075.7.](../../../src/law/us-ca/LAB/3075.7.xml "LAB3075.7.20116964") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3075.7.)
 
 Every building and construction trades industry apprenticeship program shall submit apprentice registration, change of address, graduation, and termination data to the Division of Apprenticeship Standards on a monthly basis in an electronic format acceptable to the division.
 
@@ -2505,7 +2505,7 @@ Every building and construction trades industry apprenticeship program shall sub
 
 <a id="sec-3076"></a>
 
-### [3076.](../../../src/law/us-ca/LAB/3076.xml "LAB3076.201870433")
+### [3076.](../../../src/law/us-ca/LAB/3076.xml "LAB3076.201870433") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3076.)
 
 The function of a joint apprenticeship committee, when specific written authority is delegated by the parent organizations represented, shall be to establish work processes, wage rates, working conditions for apprentices, the number of apprentices which shall be employed in the trade under apprentice agreements, and aid in the adjustment of apprenticeship disputes in accordance with standards for apprenticeship set up by the California Apprenticeship Council for programs in the building and construction trades and for firefighters or by the Chief of the Division of Apprenticeship Standards for other programs. Disciplinary proceedings resulting from disputes shall be duly noticed to the involved individuals.
 
@@ -2513,7 +2513,7 @@ The function of a joint apprenticeship committee, when specific written authorit
 
 <a id="sec-3076.3"></a>
 
-### [3076.3.](../../../src/law/us-ca/LAB/3076.3.xml "LAB3076.3.201870434")
+### [3076.3.](../../../src/law/us-ca/LAB/3076.3.xml "LAB3076.3.201870434") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3076.3.)
 
 Program sponsors shall establish selection procedures which specify minimum requirements for formal education or equivalency, physical examination, if any, subject matter of written tests and oral interviews, and any other criteria pertinent to the selection process; shall specify the relative weights of all factors which determine selection to an apprenticeship program; shall submit in writing to the chief an official statement of each selection procedure including the filing date and location of the program sponsor; shall make a copy of the selection procedures available to each applicant; shall provide in writing to each applicant not selected an official explanation setting forth the reason or reasons for the nonselection, copies of which shall be retained as a public record in the files of the program sponsor for a period of five years; and shall implement affirmative action programs for minorities and women in accordance with the rules, regulations, and guidelines of the California Apprenticeship Council for programs in the building and construction trades and for firefighters or of the Chief of the Division of Apprenticeship Standards for other programs.
 
@@ -2521,7 +2521,7 @@ Program sponsors shall establish selection procedures which specify minimum requ
 
 <a id="sec-3076.5"></a>
 
-### [3076.5.](../../../src/law/us-ca/LAB/3076.5.xml "LAB3076.5.19843305")
+### [3076.5.](../../../src/law/us-ca/LAB/3076.5.xml "LAB3076.5.19843305") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3076.5.)
 
 A program sponsor may provide in its selection procedures for an additional 10 points credit in the selection of veteran applicants for apprenticeship.
 
@@ -2531,7 +2531,7 @@ A program sponsor may provide in its selection procedures for an additional 10 p
 
 <a id="sec-3077"></a>
 
-### [3077.](../../../src/law/us-ca/LAB/3077.xml "LAB3077.201870435")
+### [3077.](../../../src/law/us-ca/LAB/3077.xml "LAB3077.201870435") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3077.)
 
 The term “apprentice” as used in this chapter, means a person at least 16 years of age who has entered into a written agreement, in this chapter called an “apprentice agreement,” with an employer or program sponsor. The term of apprenticeship for each apprenticeable occupation shall be approved by the chief in accordance with the standards set forth in [Section 3078.5][LAB 3078.5].
 
@@ -2539,7 +2539,7 @@ The term “apprentice” as used in this chapter, means a person at least 16 ye
 
 <a id="sec-3077.5"></a>
 
-### [3077.5.](../../../src/law/us-ca/LAB/3077.5.xml "LAB3077.5.19843307")
+### [3077.5.](../../../src/law/us-ca/LAB/3077.5.xml "LAB3077.5.19843307") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3077.5.)
 
 A program sponsor administering an apprenticeship program under this chapter shall not provide a maximum age for apprentices.
 
@@ -2547,7 +2547,7 @@ A program sponsor administering an apprenticeship program under this chapter sha
 
 <a id="sec-3078"></a>
 
-### [3078.](../../../src/law/us-ca/LAB/3078.xml "LAB3078.201870436")
+### [3078.](../../../src/law/us-ca/LAB/3078.xml "LAB3078.201870436") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3078.)
 
 Every apprentice agreement entered into under this chapter shall directly, or by reference, contain:
 
@@ -2577,7 +2577,7 @@ Every apprentice agreement entered into under this chapter shall directly, or by
 
 <a id="sec-3078.5"></a>
 
-### [3078.5.](../../../src/law/us-ca/LAB/3078.5.xml "LAB3078.5.201870437")
+### [3078.5.](../../../src/law/us-ca/LAB/3078.5.xml "LAB3078.5.201870437") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3078.5.)
 
 (a) The term of apprenticeship may be measured either through the completion of the industry standard for hours of on-the-job learning and related and supplemental instruction, attainment of competency, or a hybrid blend of the time-based and competency-based approaches. However, programs in the building and construction trades and for firefighters shall use the time-based approach.
 
@@ -2595,7 +2595,7 @@ Every apprentice agreement entered into under this chapter shall directly, or by
 
 <a id="sec-3079"></a>
 
-### [3079.](../../../src/law/us-ca/LAB/3079.xml "LAB3079.201870438")
+### [3079.](../../../src/law/us-ca/LAB/3079.xml "LAB3079.201870438") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3079.)
 
 Every apprentice agreement under this chapter shall be approved by the local joint apprenticeship committee or the parties to a collective bargaining agreement, or by the administrator where there is no collective bargaining agreement or joint committee, a copy of which shall be filed with the Division of Apprenticeship Standards. Every apprentice agreement shall be signed by the employer, or his or her agent, or by a program sponsor, as provided in [Section 3080][LAB 3080], and by the apprentice, and if the apprentice is a minor, by the minor’s parent or guardian. Where a minor enters into an apprentice agreement under this chapter for a period of training extending into his or her majority, the apprentice agreement shall likewise be binding for such a period as may be covered during the apprentice’s majority.
 
@@ -2603,7 +2603,7 @@ Every apprentice agreement under this chapter shall be approved by the local joi
 
 <a id="sec-3080"></a>
 
-### [3080.](../../../src/law/us-ca/LAB/3080.xml "LAB3080.201870439")
+### [3080.](../../../src/law/us-ca/LAB/3080.xml "LAB3080.201870439") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3080.)
 
 (a) For the purpose of providing greater diversity of training or continuity of employment, any apprentice agreement made under this chapter may in the discretion of the California Apprenticeship Council for programs in the building and construction trades and for firefighters or of the Chief of the Division of Apprenticeship Standards for other programs, be signed by an association of employers or an organization of employees instead of by an individual employer. In that case, the apprentice agreement shall expressly provide that the association of employers or organization of employees does not assume the obligation of an employer but agrees to use its best endeavors to procure employment and training for an apprentice with one or more employers who will accept full responsibility, as herein provided, for all the terms and conditions of employment and training set forth in the agreement between the apprentice and employer association or employee organization during the period of the apprentice’s employment. The apprentice agreement shall also expressly provide for the transfer of the apprentice, subject to the approval of the California Apprenticeship Council for programs in the building and construction trades and for firefighters or of the Chief of the Division of Apprenticeship Standards for other programs, to an employer or employers who shall sign a written agreement with the apprentice, and if the apprentice is a minor, with the apprentice’s parent or guardian, as specified in [Section 3079][LAB 3079], contracting to employ the apprentice for the whole or a definite part of the total period of apprenticeship under the terms and conditions of employment and training set forth in the apprentice agreement.
 
@@ -2613,7 +2613,7 @@ Every apprentice agreement under this chapter shall be approved by the local joi
 
 <a id="sec-3080.5"></a>
 
-### [3080.5.](../../../src/law/us-ca/LAB/3080.5.xml "LAB3080.5.201870440")
+### [3080.5.](../../../src/law/us-ca/LAB/3080.5.xml "LAB3080.5.201870440") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3080.5.)
 
 An apprentice registered in an approved apprenticeship program in any of the building and construction trades shall be employed only as an apprentice when performing any construction work for an employer that is a party, individually or through an employer association, to any apprenticeship agreement or standards covering that individual.
 
@@ -2621,7 +2621,7 @@ An apprentice registered in an approved apprenticeship program in any of the bui
 
 <a id="sec-3081"></a>
 
-### [3081.](../../../src/law/us-ca/LAB/3081.xml "LAB3081.201870441")
+### [3081.](../../../src/law/us-ca/LAB/3081.xml "LAB3081.201870441") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3081.)
 
 Upon the complaint of any interested person or upon his or her own initiative, the administrator may investigate to determine if there has been a violation of the terms of an apprentice agreement, made under this chapter, and he or she may hold hearings, inquiries, and other proceedings necessary to such investigations and determinations. The parties to such agreement shall be given a fair and impartial hearing, after reasonable notice thereof. All such hearings, investigations, and determinations shall be made under authority of reasonable rules and procedures prescribed by the California Apprenticeship Council for programs in the building and construction trades and for firefighters or by the Chief of the Division of Apprenticeship Standards for other programs.
 
@@ -2629,7 +2629,7 @@ Upon the complaint of any interested person or upon his or her own initiative, t
 
 <a id="sec-3082"></a>
 
-### [3082.](../../../src/law/us-ca/LAB/3082.xml "LAB3082.201870442")
+### [3082.](../../../src/law/us-ca/LAB/3082.xml "LAB3082.201870442") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3082.)
 
 (a) The determination of the administrator shall be in writing and sent by regular mail to the parties’ last known addresses, with proof of service in accordance with Sections 1013a and 2015.5 of the Code of Civil Procedure.
 
@@ -2641,7 +2641,7 @@ Upon the complaint of any interested person or upon his or her own initiative, t
 
 <a id="sec-3083"></a>
 
-### [3083.](../../../src/law/us-ca/LAB/3083.xml "LAB3083.201870443")
+### [3083.](../../../src/law/us-ca/LAB/3083.xml "LAB3083.201870443") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3083.)
 
 All findings of fact in a final determination or decision issued pursuant to [Section 3082][LAB 3082] shall be conclusive if supported by substantial evidence, and all orders and decisions shall be prima facie lawful and reasonable.
 
@@ -2649,7 +2649,7 @@ All findings of fact in a final determination or decision issued pursuant to [Se
 
 <a id="sec-3084"></a>
 
-### [3084.](../../../src/law/us-ca/LAB/3084.xml "LAB3084.201870444")
+### [3084.](../../../src/law/us-ca/LAB/3084.xml "LAB3084.201870444") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3084.)
 
 Any party to an apprentice agreement aggrieved by final order, determination, or decision of the council issued pursuant to [Section 3082][LAB 3082], may maintain appropriate proceedings in the courts on questions of law. The final order, determination, or decision shall be conclusive if the proceeding is not filed within 30 days after the date the aggrieved party is given notification of the order, determination, or decision.
 
@@ -2657,7 +2657,7 @@ Any party to an apprentice agreement aggrieved by final order, determination, or
 
 <a id="sec-3084.5"></a>
 
-### [3084.5.](../../../src/law/us-ca/LAB/3084.5.xml "LAB3084.5.20226715")
+### [3084.5.](../../../src/law/us-ca/LAB/3084.5.xml "LAB3084.5.20226715") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3084.5.)
 
 In any case in which a person or persons have willfully violated any of the laws, regulations, or orders governing apprenticeship programs, funding provided to apprenticeship programs and associated entities, applicants for apprenticeship, or apprentices registered under this chapter, the Division of Apprenticeship Standards may obtain in a court of competent jurisdiction, an injunction against any further violations of any such laws, regulations, or orders by such person or persons. The division shall be awarded reasonable attorney’s fees and costs in seeking an injunction.
 
@@ -2665,7 +2665,7 @@ In any case in which a person or persons have willfully violated any of the laws
 
 <a id="sec-3085"></a>
 
-### [3085.](../../../src/law/us-ca/LAB/3085.xml "LAB3085.201870445")
+### [3085.](../../../src/law/us-ca/LAB/3085.xml "LAB3085.201870445") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3085.)
 
 No person shall institute any action for the enforcement of any apprentice agreement, or damages for the breach of any apprentice agreement, made under this chapter, unless all administrative remedies provided by this chapter have first been exhausted.
 
@@ -2673,7 +2673,7 @@ No person shall institute any action for the enforcement of any apprentice agree
 
 <a id="sec-3086"></a>
 
-### [3086.](../../../src/law/us-ca/LAB/3086.xml "LAB3086.201870446")
+### [3086.](../../../src/law/us-ca/LAB/3086.xml "LAB3086.201870446") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3086.)
 
 Nothing in this chapter or in any apprentice agreement approved under this chapter shall operate to invalidate any apprenticeship provision in any collective bargaining agreement between employers and employees setting up higher apprenticeship standards.
 
@@ -2681,7 +2681,7 @@ Nothing in this chapter or in any apprentice agreement approved under this chapt
 
 <a id="sec-3088"></a>
 
-### [3088.](../../../src/law/us-ca/LAB/3088.xml "LAB3088.1939220")
+### [3088.](../../../src/law/us-ca/LAB/3088.xml "LAB3088.1939220") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3088.)
 
 If any provision of this chapter or the application thereof to any person or circumstances is held invalid, the remainder of the chapter and the application of such provision to other persons and circumstances, shall not be affected thereby.
 
@@ -2689,7 +2689,7 @@ If any provision of this chapter or the application thereof to any person or cir
 
 <a id="sec-3089"></a>
 
-### [3089.](../../../src/law/us-ca/LAB/3089.xml "LAB3089.201870447")
+### [3089.](../../../src/law/us-ca/LAB/3089.xml "LAB3089.201870447") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3089.)
 
 This chapter shall be known and may be cited as the Shelley-Maloney Apprentice Labor Standards Act of 1939, as amended.
 
@@ -2697,7 +2697,7 @@ This chapter shall be known and may be cited as the Shelley-Maloney Apprentice L
 
 <a id="sec-3090"></a>
 
-### [3090.](../../../src/law/us-ca/LAB/3090.xml "LAB3090.194742")
+### [3090.](../../../src/law/us-ca/LAB/3090.xml "LAB3090.194742") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3090.)
 
 The Division of Apprenticeship Standards shall investigate, approve or reject applications from establishments for apprenticeship and other on-the-job training, and for that purpose, may cooperate, or contract with, and receive reimbursements from the appropriate agencies of the Federal Government.
 
@@ -2705,7 +2705,7 @@ The Division of Apprenticeship Standards shall investigate, approve or reject ap
 
 <a id="sec-3091"></a>
 
-### [3091.](../../../src/law/us-ca/LAB/3091.xml "LAB3091.19681124")
+### [3091.](../../../src/law/us-ca/LAB/3091.xml "LAB3091.19681124") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3091.)
 
 Acceptance of an application for entrance into an apprenticeship training program shall not be predicated on the payment of any fee. Reasonable costs for expense incurred may be charged after an applicant has been accepted into the program.
 
@@ -2713,15 +2713,15 @@ Acceptance of an application for entrance into an apprenticeship training progra
 
 <a id="sec-3091.5"></a>
 
-### [3091.5.](../../../src/law/us-ca/LAB/3091.5.xml "LAB3091.5.1985154619")
+### [3091.5.](../../../src/law/us-ca/LAB/3091.5.xml "LAB3091.5.1985154619") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3091.5.)
 
-Pursuant to [Section 16370 of the Government Code][GOV 16370], there is hereby authorized in the State Treasury a Special Deposit Fund Account, which shall consist of moneys collected from the sale of instructional material to persons enrolled in any apprenticeship training program under this chapter. All of the moneys collected are hereby appropriated without regard to fiscal year for the support of the Department of Education to be used for the development and production of apprenticeship instructional material.
+Pursuant to Section 16370 of the Government Code, there is hereby authorized in the State Treasury a Special Deposit Fund Account, which shall consist of moneys collected from the sale of instructional material to persons enrolled in any apprenticeship training program under this chapter. All of the moneys collected are hereby appropriated without regard to fiscal year for the support of the Department of Education to be used for the development and production of apprenticeship instructional material.
 
 <p class="history">Added by Stats. 1985, Ch. 1546, Sec. 19.</p>
 
 <a id="sec-3092"></a>
 
-### [3092.](../../../src/law/us-ca/LAB/3092.xml "LAB3092.198433011")
+### [3092.](../../../src/law/us-ca/LAB/3092.xml "LAB3092.198433011") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3092.)
 
 A successful graduate of a training program in a particular apprenticeable occupation of a vocational education program meeting the standards of the California State Plan for Vocational Education may receive credit toward a term of apprenticeship if the program is jointly established and approved by a school district, a county superintendent of schools, a public entity conducting a regional occupational center or program, or a private postsecondary vocational school accredited by a regional or national accrediting agency recognized by the United States Office of Education and the program sponsor of the particular apprenticeable occupation.
 
@@ -2735,7 +2735,7 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 <a id="sec-3093"></a>
 
-### [3093.](../../../src/law/us-ca/LAB/3093.xml "LAB3093.20226716")
+### [3093.](../../../src/law/us-ca/LAB/3093.xml "LAB3093.20226716") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3093.)
 
 (a) This section applies only when voluntarily requested by the parties to a collective bargaining agreement or by an employer, an employer’s association, or a union, or its representative where there is no collective bargaining agreement.
 
@@ -2771,7 +2771,7 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 <a id="sec-3100"></a>
 
-### [3100.](../../../src/law/us-ca/LAB/3100.xml "LAB3100.202665326")
+### [3100.](../../../src/law/us-ca/LAB/3100.xml "LAB3100.202665326") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3100.)
 
 (a) On or before January 1, 2019, the Division of Apprenticeship Standards shall develop a process to approve preapprenticeship programs for purposes of establishing eligibility for any state programs.
 
@@ -2833,7 +2833,7 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 <a id="sec-3100.5"></a>
 
-### [3100.5.](../../../src/law/us-ca/LAB/3100.5.xml "LAB3100.5.202665327")
+### [3100.5.](../../../src/law/us-ca/LAB/3100.5.xml "LAB3100.5.202665327") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3100.5.)
 
 (a) Preapprenticeship programs approved pursuant to [Section 3100][LAB 3100] may coordinate with and be offered in conjunction with work-based learning activities, work experience education programs, career technical education courses, cooperative career technical education programs, community classrooms, dual enrollment, and other educational pathway programs consistent with Article 7 (commencing with Section 51759) of Chapter 5 of Part 28 of Division 4 of Title 2 of the Education Code.
 
@@ -2851,13 +2851,13 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 <a id="sec-3110"></a>
 
-### [3110.](../../../src/law/us-ca/LAB/3110.xml "LAB3110.20226717")
+### [3110.](../../../src/law/us-ca/LAB/3110.xml "LAB3110.20226717") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3110.)
 
 (a) The provisions of this article shall be operative and implemented only upon appropriation of sufficient funds by the Legislature for that purpose. This article applies only to programs that are not within the jurisdiction of the council established pursuant to [Section 3070][LAB 3070].
 
 (b) The division shall establish and administer the Apprenticeship Innovation Funding Program to provide grants, reimbursements, or funding through other appropriate funding mechanisms to an apprenticeship program for the support of apprenticeship programs or for the training of apprentices. Grants, reimbursements, or funding from other appropriate funding mechanisms pursuant to the Apprenticeship Innovation Funding Program shall be awarded using funding appropriated by the Legislature for this purpose.
 
-(c) An apprenticeship program or eligible entity may submit an application to the division to request funds under this article in a manner specified by the division. An “eligible entity” is an entity that has registered apprentices with the division, including, but not limited to, public educational institutions, public and private nonprofit organizations, local workforce development boards specified in [Section 14200 of the Unemployment Insurance Code][UIC 14200], labor organizations, as defined in [Section 1117][LAB 1117], private for-profit organizations, education and training providers, tribal organizations, faith-based organizations, community-based organizations, industry associations, and parties to a collective bargaining agreement.
+(c) An apprenticeship program or eligible entity may submit an application to the division to request funds under this article in a manner specified by the division. An “eligible entity” is an entity that has registered apprentices with the division, including, but not limited to, public educational institutions, public and private nonprofit organizations, local workforce development boards specified in Section 14200 of the Unemployment Insurance Code, labor organizations, as defined in [Section 1117][LAB 1117], private for-profit organizations, education and training providers, tribal organizations, faith-based organizations, community-based organizations, industry associations, and parties to a collective bargaining agreement.
 
 (d) Funding provided to the entities in subdivision (c) can be passed on to whichever entity is performing eligible activities pursuant to the funding that are consistent with this article, including the eligible activities described in Sections 3111.1 and 3112.1, provided that the entities are associated with an approved apprenticeship program.
 
@@ -2867,13 +2867,13 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 (g) If a program or other entity is found to be using apprenticeship innovation funding for purposes other than those for which the funds were granted or is found to have obtained the funds improperly, then the program or other entity shall not be eligible to receive any apprenticeship innovation funding and the division or entity authorized to provide funding shall cease providing funds.
 
-(h) The division shall require that recipients of apprenticeship innovation funding demonstrate a commitment to high road principles, as described in subdivision (s) of [Section 14005 of the Unemployment Insurance Code][UIC 14005], and shall evaluate the performance of recipients based on those principles.
+(h) The division shall require that recipients of apprenticeship innovation funding demonstrate a commitment to high road principles, as described in subdivision (s) of Section 14005 of the Unemployment Insurance Code, and shall evaluate the performance of recipients based on those principles.
 
 <p class="history">Added by Stats. 2022, Ch. 67, Sec. 17.   (SB 191)   Effective June 30, 2022.</p>
 
 <a id="sec-3111"></a>
 
-### [3111.](../../../src/law/us-ca/LAB/3111.xml "LAB3111.202256945")
+### [3111.](../../../src/law/us-ca/LAB/3111.xml "LAB3111.202256945") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3111.)
 
 (a) The division may provide apprenticeship innovation funding support funds for the organizing, running, and sustaining of, an apprenticeship program that is not within the jurisdiction of the council established pursuant to [Section 3070][LAB 3070]. To be eligible for support funds, an apprenticeship program or eligible entity must submit to the division an application to request funds.
 
@@ -2885,7 +2885,7 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 <a id="sec-3111.1"></a>
 
-### [3111.1.](../../../src/law/us-ca/LAB/3111.1.xml "LAB3111.1.202256946")
+### [3111.1.](../../../src/law/us-ca/LAB/3111.1.xml "LAB3111.1.202256946") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3111.1.)
 
 Eligible activities for support funds shall include, but are not limited to, all of the following:
 
@@ -2907,7 +2907,7 @@ Eligible activities for support funds shall include, but are not limited to, all
 
 <a id="sec-3112"></a>
 
-### [3112.](../../../src/law/us-ca/LAB/3112.xml "LAB3112.202256947")
+### [3112.](../../../src/law/us-ca/LAB/3112.xml "LAB3112.202256947") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3112.)
 
 (a) The division may provide apprenticeship innovation funding training funds either directly to public educational institutions for the training of apprentices, provided that an apprenticeship program is providing the training pursuant to a contract with the public educational institution, or to apprenticeship programs. The funds shall be provided for each apprentice training hour at the rate described in subdivision (c).
 
@@ -2927,7 +2927,7 @@ Eligible activities for support funds shall include, but are not limited to, all
 
 <a id="sec-3112.1"></a>
 
-### [3112.1.](../../../src/law/us-ca/LAB/3112.1.xml "LAB3112.1.20226717")
+### [3112.1.](../../../src/law/us-ca/LAB/3112.1.xml "LAB3112.1.20226717") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3112.1.)
 
 Eligible activities for apprenticeship innovation funding training funds shall include, but are not limited to, all of the following:
 
@@ -2953,7 +2953,7 @@ Eligible activities for apprenticeship innovation funding training funds shall i
 
 <a id="sec-3120"></a>
 
-### [3120.](../../../src/law/us-ca/LAB/3120.xml "LAB3120.20226718")
+### [3120.](../../../src/law/us-ca/LAB/3120.xml "LAB3120.20226718") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3120.)
 
 Youth apprenticeship shall be a key priority for the Division of Apprenticeship Standards. Youth apprenticeship will complement the state’s existing registered apprenticeship and preapprenticeship programs. The goals and objectives of the division in expanding youth apprenticeships shall include all of the following:
 
@@ -2971,7 +2971,7 @@ Youth apprenticeship shall be a key priority for the Division of Apprenticeship 
 
 <a id="sec-3121"></a>
 
-### [3121.](../../../src/law/us-ca/LAB/3121.xml "LAB3121.20226718")
+### [3121.](../../../src/law/us-ca/LAB/3121.xml "LAB3121.20226718") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3121.)
 
 (a) The Chief of the Division of Apprenticeship Standards shall convene a committee to develop recommendations to the division on the expansion of youth apprenticeships in California.
 
@@ -2993,7 +2993,7 @@ Youth apprenticeship shall be a key priority for the Division of Apprenticeship 
 
 <a id="sec-3122"></a>
 
-### [3122.](../../../src/law/us-ca/LAB/3122.xml "LAB3122.20226718")
+### [3122.](../../../src/law/us-ca/LAB/3122.xml "LAB3122.20226718") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3122.)
 
 (a) The Youth Apprenticeship Grant Program is hereby established, to be administered by the division, for the purposes of awarding grant funds to eligible applicants to provide funding for existing apprenticeship and preapprenticeship programs or to develop new apprenticeship and preapprenticeship programs to serve the target population and satisfy the goals and objectives of the grant program as specified in this article. The grant program does not apply to building and construction trades programs that are within the jurisdiction of the council established pursuant to [Section 3070][LAB 3070].
 
@@ -3003,7 +3003,7 @@ Youth apprenticeship shall be a key priority for the Division of Apprenticeship 
 
 (d) The division shall solicit proposals and select grant recipients from eligible applicants, including local educational agencies, county offices of education, regional consortia of community college districts, local intermediaries, regional and local workforce development boards, apprenticeship program sponsors, and organizations who contract with employers, local educational agencies, community-based organizations, labor, and other workforce development stakeholders.
 
-(e) The division shall require that grant recipients demonstrate a commitment to high road principles, as described in subdivision (r) of [Section 14005 of the Unemployment Insurance Code][UIC 14005], and shall evaluate the performance of recipients based on those principles.
+(e) The division shall require that grant recipients demonstrate a commitment to high road principles, as described in subdivision (r) of Section 14005 of the Unemployment Insurance Code, and shall evaluate the performance of recipients based on those principles.
 
 (f) The division shall complete the planning process to implement the program by October 31, 2023, and shall begin soliciting grant proposals no later than March 31, 2024.
 
@@ -3025,7 +3025,7 @@ Youth apprenticeship shall be a key priority for the Division of Apprenticeship 
 
 <a id="sec-3122.1"></a>
 
-### [3122.1.](../../../src/law/us-ca/LAB/3122.1.xml "LAB3122.1.20226718")
+### [3122.1.](../../../src/law/us-ca/LAB/3122.1.xml "LAB3122.1.20226718") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3122.1.)
 
 Grant funds may be used for eligible purposes that include, but are not limited to:
 
@@ -3045,7 +3045,7 @@ Grant funds may be used for eligible purposes that include, but are not limited 
 
 <a id="sec-3122.2"></a>
 
-### [3122.2.](../../../src/law/us-ca/LAB/3122.2.xml "LAB3122.2.20226718")
+### [3122.2.](../../../src/law/us-ca/LAB/3122.2.xml "LAB3122.2.20226718") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3122.2.)
 
 The grant proposal shall include, but is not limited to, the following information:
 
@@ -3067,7 +3067,7 @@ The grant proposal shall include, but is not limited to, the following informati
 
 <a id="sec-3122.3"></a>
 
-### [3122.3.](../../../src/law/us-ca/LAB/3122.3.xml "LAB3122.3.202256948")
+### [3122.3.](../../../src/law/us-ca/LAB/3122.3.xml "LAB3122.3.202256948") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3122.3.)
 
 The Youth Apprenticeship Grant Program shall have an explicit focus on equity and aims to ensure that race, income, geography, gender, citizenship status, ability, and other demographics and student characteristics no longer predict the outcomes of California’s youth. To measure success towards that goal, the grant program shall do both of the following:
 
@@ -3079,7 +3079,7 @@ The Youth Apprenticeship Grant Program shall have an explicit focus on equity an
 
 <a id="sec-3122.4"></a>
 
-### [3122.4.](../../../src/law/us-ca/LAB/3122.4.xml "LAB3122.4.20226718")
+### [3122.4.](../../../src/law/us-ca/LAB/3122.4.xml "LAB3122.4.20226718") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3122.4.)
 
 (a) The division shall monitor and audit grant recipients to ensure compliance with policies, procedures, and requirements for use of the grant funds. Grant recipients shall provide necessary data to the division for purposes of evaluating achievement of the goals and objectives of the grant program.
 
@@ -3091,33 +3091,6 @@ The Youth Apprenticeship Grant Program shall have an explicit focus on equity an
 
 <!-- Cross-reference links: generated by tools/render_md.py (LINK_PATTERNS); not part of the Legislature's text. -->
 
-[BPC 10015.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=10015.1.
-[BPC 10032]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=10032.
-[BPC 17550.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=17550.1.
-[BPC 17550.20]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=17550.20.
-[BPC 7195]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7195.
-[BPC 7500.2]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7500.2.
-[CIV 3289]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3289.
-[CORP 13401]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CORP&sectionNum=13401.
-[EDC 44377]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=44377.
-[EDC 79149.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=79149.1.
-[EDC 8301]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=8301.
-[EDC 84750.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=84750.5.
-[GOV 10231.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=10231.5.
-[GOV 12940]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=12940.
-[GOV 16370]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=16370.
-[GOV 7927.705]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7927.705.
-[GOV 9795]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=9795.
-[HSC 1204]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1204.
-[HSC 120835]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=120835.
-[HSC 122380]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=122380.
-[HSC 123464]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=123464.
-[HSC 1250]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1250.
-[HSC 127632]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=127632.
-[HSC 1367.25]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1367.25.
-[HSC 1373.6]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1373.6.
-[HSC 1373.621]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1373.621.
-[HSC 18060.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=18060.5.
 [LAB 100]: division-1.md#sec-100
 [LAB 10000]: division-6.md#sec-10000
 [LAB 1117]: division-2.md#sec-1117
@@ -3171,26 +3144,3 @@ The Youth Apprenticeship Grant Program shall have an explicit focus on equity an
 [LAB 98.2]: division-1.md#sec-98.2
 [LAB 98.3]: division-1.md#sec-98.3
 [LAB 98.74]: division-1.md#sec-98.74
-[PCC 10295]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=10295.
-[PUC 234]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=234.
-[PUC 5108]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5108.
-[PUC 5830]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=5830.
-[RTC 19521]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=19521.
-[UIC 1128]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=1128.
-[UIC 125.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=125.5.
-[UIC 13020]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=13020.
-[UIC 13070]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=13070.
-[UIC 14005]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=14005.
-[UIC 14200]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=14200.
-[UIC 2119]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=2119.
-[UIC 609]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=609.
-[UIC 650]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=650.
-[UIC 679]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=679.
-[VEH 15210]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=15210.
-[VEH 34601]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=34601.
-[WIC 11400]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=11400.
-[WIC 12316.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=12316.1.
-[WIC 14124.90]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.90.
-[WIC 14124.91]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.91.
-[WIC 14124.94]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14124.94.
-[WIC 726]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=726.

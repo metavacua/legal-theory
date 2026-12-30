@@ -15,7 +15,7 @@ source: ../../../src/law/us-ca/SOURCE.txt
 
 <a id="sec-10000"></a>
 
-## [10000.](../../../src/law/us-ca/LAB/10000.xml "LAB10000.20228081")
+## [10000.](../../../src/law/us-ca/LAB/10000.xml "LAB10000.20228081") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=10000.)
 
 This act shall be known, and may be cited, as the Promote Ownership by Workers for Economic Recovery Act.
 
@@ -23,7 +23,7 @@ This act shall be known, and may be cited, as the Promote Ownership by Workers f
 
 <a id="sec-10001"></a>
 
-## [10001.](../../../src/law/us-ca/LAB/10001.xml "LAB10001.20228081")
+## [10001.](../../../src/law/us-ca/LAB/10001.xml "LAB10001.20228081") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=10001.)
 
 (a) On August 14, 2019, the Governor signed Executive Order No. N-17-19 establishing the Future of Work Commission tasked with studying, among other matters, “the potential jobs of the future and opportunities to shape those jobs for the improvement of life for all of California,” “policies and practices that will help California’s businesses, workers, and communities thrive economically, while responding to rapid changes in technology and workplace structures and practices,” “policies and practices that will close the employment and wage gap for Californians,” “strategies for engaging employers in the creation of good, high-wage jobs of the future,” and “workforce development, training, education, and apprenticeship programs for the jobs of the future.”
 
@@ -41,7 +41,7 @@ This act shall be known, and may be cited, as the Promote Ownership by Workers f
 
 <a id="sec-10005"></a>
 
-## [10005.](../../../src/law/us-ca/LAB/10005.xml "LAB10005.20228081")
+## [10005.](../../../src/law/us-ca/LAB/10005.xml "LAB10005.20228081") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=10005.)
 
 For purposes of this division, the following terms have the following meanings:
 
@@ -59,7 +59,7 @@ For purposes of this division, the following terms have the following meanings:
 
 <a id="sec-10010"></a>
 
-## [10010.](../../../src/law/us-ca/LAB/10010.xml "LAB10010.20228081")
+## [10010.](../../../src/law/us-ca/LAB/10010.xml "LAB10010.20228081") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=10010.)
 
 (a) There is hereby established in state government a panel to conduct a study regarding the creation of an Association of Cooperative Labor Contractors for the purpose of facilitating the growth of democratically run high-road cooperative labor contractors. The panel shall be assisted in this task by staff from the Labor and Workforce Development Agency or a subsidiary department thereof selected by the Secretary of Labor and Workforce Development.
 

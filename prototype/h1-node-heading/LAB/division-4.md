@@ -22,7 +22,7 @@ source: ../../../src/law/us-ca/SOURCE.txt
 
 <a id="sec-3200"></a>
 
-#### [3200.](../../../src/law/us-ca/LAB/3200.xml "LAB3200.1981215")
+#### [3200.](../../../src/law/us-ca/LAB/3200.xml "LAB3200.1981215") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3200.)
 
 The Legislature hereby declares its intent that the term “workmen’s compensation” shall hereafter also be known as “workers’ compensation, ” and that the “Workmen’s Compensation Appeals Board” shall hereafter be known as the “Workers’ Compensation Appeals Board.” In furtherance of this policy it is the desire of the Legislature that references to the terms “workmen’s compensation” and “Workmen’s Compensation Appeals Board” in this code or elsewhere be changed to “workers’ compensation” and “Workers’ Compensation Appeals Board” when such laws are being amended for any purpose. This act is declaratory and not amendatory of existing law.
 
@@ -30,7 +30,7 @@ The Legislature hereby declares its intent that the term “workmen’s compensa
 
 <a id="sec-3201"></a>
 
-#### [3201.](../../../src/law/us-ca/LAB/3201.xml "LAB3201.1986248157")
+#### [3201.](../../../src/law/us-ca/LAB/3201.xml "LAB3201.1986248157") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3201.)
 
 This division and Division 5 (commencing with [Section 6300][LAB 6300]) are an expression of the police power and are intended to make effective and apply to a complete system of workers’ compensation the provisions of Section 4 of Article XIV of the California Constitution.
 
@@ -38,7 +38,7 @@ This division and Division 5 (commencing with [Section 6300][LAB 6300]) are an e
 
 <a id="sec-3201.5"></a>
 
-#### [3201.5.](../../../src/law/us-ca/LAB/3201.5.xml "LAB3201.5.20123638")
+#### [3201.5.](../../../src/law/us-ca/LAB/3201.5.xml "LAB3201.5.20123638") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3201.5.)
 
 (a) Except as provided in subdivisions (b) and (c), the Department of Industrial Relations and the courts of this state shall recognize as valid and binding any provision in a collective bargaining agreement between a private employer or groups of employers engaged in construction, construction maintenance, or activities limited to rock, sand, gravel, cement and asphalt operations, heavy-duty mechanics, surveying, and construction inspection and a union that is the recognized or certified exclusive bargaining representative that establishes any of the following:
 
@@ -98,7 +98,7 @@ This division and Division 5 (commencing with [Section 6300][LAB 6300]) are an e
 
 <a id="sec-3201.7"></a>
 
-#### [3201.7.](../../../src/law/us-ca/LAB/3201.7.xml "LAB3201.7.20123639")
+#### [3201.7.](../../../src/law/us-ca/LAB/3201.7.xml "LAB3201.7.20123639") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3201.7.)
 
 (a) Except as provided in subdivision (b), the Department of Industrial Relations and the courts of this state shall recognize as valid and binding any labor-management agreement that meets all of the following requirements:
 
@@ -160,15 +160,15 @@ This division and Division 5 (commencing with [Section 6300][LAB 6300]) are an e
 
 <a id="sec-3201.81"></a>
 
-#### [3201.81.](../../../src/law/us-ca/LAB/3201.81.xml "LAB3201.81.2007130184")
+#### [3201.81.](../../../src/law/us-ca/LAB/3201.81.xml "LAB3201.81.2007130184") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3201.81.)
 
-In the horse racing industry, the organization certified by the California Horse Racing Board to represent the majority of licensed jockeys pursuant to subdivision (b) of [Section 19612.9 of the Business and Professions Code][BPC 19612.9] is the labor organization authorized to negotiate the collective bargaining agreement establishing an alternative dispute resolution system for licensed jockeys pursuant to [Section 3201.7][LAB 3201.7].
+In the horse racing industry, the organization certified by the California Horse Racing Board to represent the majority of licensed jockeys pursuant to subdivision (b) of Section 19612.9 of the Business and Professions Code is the labor organization authorized to negotiate the collective bargaining agreement establishing an alternative dispute resolution system for licensed jockeys pursuant to [Section 3201.7][LAB 3201.7].
 
 <p class="history">Amended by Stats. 2007, Ch. 130, Sec. 184.   Effective January 1, 2008.</p>
 
 <a id="sec-3201.9"></a>
 
-#### [3201.9.](../../../src/law/us-ca/LAB/3201.9.xml "LAB3201.9.2004348")
+#### [3201.9.](../../../src/law/us-ca/LAB/3201.9.xml "LAB3201.9.2004348") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3201.9.)
 
 (a) On or before June 30, 2004, and biannually thereafter, the report required in subdivision (i) of [Section 3201.5][LAB 3201.5] and subdivision (h) of [Section 3201.7][LAB 3201.7] shall include updated loss experience for all employers and groups of employers participating in a program established under those sections. The report shall include updated data on each item set forth in subdivision (i) of [Section 3201.5][LAB 3201.5] and subdivision (h) of [Section 3201.7][LAB 3201.7] for the previous year for injuries in 2003 and beyond. Updates for each program shall be done for the original program year and for subsequent years. The insurers, the Department of Insurance, and the rating organization designated by the Insurance Commissioner pursuant to Article 3 (commencing with Section 11750) of Chapter 3 of Part 3 of Division 2 of the Insurance Code, shall provide the administrative director with any information that the administrative director determines is reasonably necessary to conduct the study.
 
@@ -186,7 +186,7 @@ In the horse racing industry, the organization certified by the California Horse
 
 <a id="sec-3202"></a>
 
-#### [3202.](../../../src/law/us-ca/LAB/3202.xml "LAB3202.1986248158")
+#### [3202.](../../../src/law/us-ca/LAB/3202.xml "LAB3202.1986248158") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3202.)
 
 This division and Division 5 (commencing with [Section 6300][LAB 6300]) shall be liberally construed by the courts with the purpose of extending their benefits for the protection of persons injured in the course of their employment.
 
@@ -194,7 +194,7 @@ This division and Division 5 (commencing with [Section 6300][LAB 6300]) shall be
 
 <a id="sec-3202.5"></a>
 
-#### [3202.5.](../../../src/law/us-ca/LAB/3202.5.xml "LAB3202.5.2004349")
+#### [3202.5.](../../../src/law/us-ca/LAB/3202.5.xml "LAB3202.5.2004349") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3202.5.)
 
 All parties and lien claimants shall meet the evidentiary burden of proof on all issues by a preponderance of the evidence in order that all parties are considered equal before the law. “Preponderance of the evidence” means that evidence that, when weighed with that opposed to it, has more convincing force and the greater probability of truth. When weighing the evidence, the test is not the relative number of witnesses, but the relative convincing force of the evidence.
 
@@ -202,7 +202,7 @@ All parties and lien claimants shall meet the evidentiary burden of proof on all
 
 <a id="sec-3203"></a>
 
-#### [3203.](../../../src/law/us-ca/LAB/3203.xml "LAB3203.1986248159")
+#### [3203.](../../../src/law/us-ca/LAB/3203.xml "LAB3203.1986248159") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3203.)
 
 This division and Division 5 (commencing with [Section 6300][LAB 6300]) do not apply to employers or employments which, according to law, are so engaged in interstate commerce as not to be subject to the legislative power of the state, nor to employees injured while they are so engaged, except in so far as these divisions are permitted to apply under the Constitution or laws of the United States.
 
@@ -210,7 +210,7 @@ This division and Division 5 (commencing with [Section 6300][LAB 6300]) do not a
 
 <a id="sec-3204"></a>
 
-#### [3204.](../../../src/law/us-ca/LAB/3204.xml "LAB3204.193790")
+#### [3204.](../../../src/law/us-ca/LAB/3204.xml "LAB3204.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3204.)
 
 Unless the context otherwise requires, the definitions hereinafter set forth in this chapter shall govern the construction and meaning of the terms and phrases used in this division.
 
@@ -218,7 +218,7 @@ Unless the context otherwise requires, the definitions hereinafter set forth in 
 
 <a id="sec-3205"></a>
 
-#### [3205.](../../../src/law/us-ca/LAB/3205.xml "LAB3205.1994109710")
+#### [3205.](../../../src/law/us-ca/LAB/3205.xml "LAB3205.1994109710") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3205.)
 
 “Division” means the Division of Workers’ Compensation.
 
@@ -226,7 +226,7 @@ Unless the context otherwise requires, the definitions hereinafter set forth in 
 
 <a id="sec-3205.5"></a>
 
-#### [3205.5.](../../../src/law/us-ca/LAB/3205.5.xml "LAB3205.5.1994109711")
+#### [3205.5.](../../../src/law/us-ca/LAB/3205.5.xml "LAB3205.5.1994109711") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3205.5.)
 
 “Appeals board” means the Workers’ Compensation Appeals Board of the Division of Workers’ Compensation.
 
@@ -234,7 +234,7 @@ Unless the context otherwise requires, the definitions hereinafter set forth in 
 
 <a id="sec-3206"></a>
 
-#### [3206.](../../../src/law/us-ca/LAB/3206.xml "LAB3206.1994109712")
+#### [3206.](../../../src/law/us-ca/LAB/3206.xml "LAB3206.1994109712") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3206.)
 
 “Administrative director” means the Director of the Division of Workers’ Compensation.
 
@@ -242,15 +242,15 @@ Unless the context otherwise requires, the definitions hereinafter set forth in 
 
 <a id="sec-3206.5"></a>
 
-#### [3206.5.](../../../src/law/us-ca/LAB/3206.5.xml "LAB3206.5.20243922")
+#### [3206.5.](../../../src/law/us-ca/LAB/3206.5.xml "LAB3206.5.20243922") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3206.5.)
 
-For the purpose of this division and subject to restrictions or requirements that may be adopted by the administrative director or the Workers’ Compensation Appeals Board, documents that require a signature, including the signature of a notary on an acknowledgment, may be filed with an “electronic signature,” defined as an electronic sound, symbol, or process attached to or logically associated with an electronic record and executed or adopted by a person with the intent to sign the electronic record, where the electronic signature is attributable to a person per the requirements of Title 2.5 (commencing with Section 1633.1) of Part 2 of Division 3 of the Civil Code or [Section 16.5 of the Government Code][GOV 16.5].
+For the purpose of this division and subject to restrictions or requirements that may be adopted by the administrative director or the Workers’ Compensation Appeals Board, documents that require a signature, including the signature of a notary on an acknowledgment, may be filed with an “electronic signature,” defined as an electronic sound, symbol, or process attached to or logically associated with an electronic record and executed or adopted by a person with the intent to sign the electronic record, where the electronic signature is attributable to a person per the requirements of Title 2.5 (commencing with Section 1633.1) of Part 2 of Division 3 of the Civil Code or Section 16.5 of the Government Code.
 
 <p class="history">Added by Stats. 2024, Ch. 392, Sec. 2.   (AB 2337)   Effective January 1, 2025.</p>
 
 <a id="sec-3207"></a>
 
-#### [3207.](../../../src/law/us-ca/LAB/3207.xml "LAB3207.20043410")
+#### [3207.](../../../src/law/us-ca/LAB/3207.xml "LAB3207.20043410") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3207.)
 
 “Compensation” means compensation under this division and includes every benefit or payment conferred by this division upon an injured employee, or in the event of his or her death, upon his or her dependents, without regard to negligence.
 
@@ -258,7 +258,7 @@ For the purpose of this division and subject to restrictions or requirements tha
 
 <a id="sec-3208"></a>
 
-#### [3208.](../../../src/law/us-ca/LAB/3208.xml "LAB3208.19711064")
+#### [3208.](../../../src/law/us-ca/LAB/3208.xml "LAB3208.19711064") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3208.)
 
 “Injury” includes any injury or disease arising out of the employment, including injuries to artificial members, dentures, hearing aids, eyeglasses and medical braces of all types; provided, however, that eyeglasses and hearing aids will not be replaced, repaired, or otherwise compensated for, unless injury to them is incident to an injury causing disability.
 
@@ -266,19 +266,19 @@ For the purpose of this division and subject to restrictions or requirements tha
 
 <a id="sec-3208.05"></a>
 
-#### [3208.05.](../../../src/law/us-ca/LAB/3208.05.xml "LAB3208.05.201344419")
+#### [3208.05.](../../../src/law/us-ca/LAB/3208.05.xml "LAB3208.05.201344419") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3208.05.)
 
 (a) “Injury” includes a reaction to or a side effect arising from health care provided by an employer to a health care worker, which health care is intended to prevent the development or manifestation of any bloodborne disease, illness, syndrome, or condition recognized as occupationally incurred by Cal-OSHA, the federal Centers for Disease Control and Prevention, or other appropriate governmental entities. This section shall apply only to preventive health care that the employer provided to a health care worker under the following circumstances: (1) prior to an exposure because of risk of occupational exposure to such a disease, illness, syndrome, or condition, or (2) where the preventive care is provided as a consequence of a documented exposure to blood or bodily fluid containing blood that arose out of and in the course of employment. Such a disease, illness, syndrome, or condition includes, but is not limited to, hepatitis, and the human immunodeficiency virus. Such preventive health care, and any disability indemnity or other benefits required as a result of the preventive health care provided by the employer, shall be compensable under the workers’ compensation system. The employer may require the health care worker to document that the employer provided the preventive health care and that the reaction or side effects arising from the preventive health care resulted in lost work time, health care costs, or other costs normally compensable under workers’ compensation.
 
 (b) The benefits of this section shall not be provided to a health care worker for a reaction to or side effect from health care intended to prevent the development of the human immunodeficiency virus if the worker claims a work-related exposure and if the worker tests positive within 48 hours of that exposure to a test to determine the presence of the human immunodeficiency virus.
 
-(c) For purposes of this section, “health care worker” includes any person who is an employee of a provider of health care as defined in [Section 56.05 of the Civil Code][CIV 56.05], and who is exposed to human blood or other bodily fluids contaminated with blood in the course of employment, including, but not limited to, a registered nurse, a licensed vocational nurse, a certified nurse aide, clinical laboratory technologist, dental hygienist, physician, janitor, and housekeeping worker. “Health care worker” does not include an employee who provides employee health services for an employer primarily engaged in a business other than providing health care.
+(c) For purposes of this section, “health care worker” includes any person who is an employee of a provider of health care as defined in Section 56.05 of the Civil Code, and who is exposed to human blood or other bodily fluids contaminated with blood in the course of employment, including, but not limited to, a registered nurse, a licensed vocational nurse, a certified nurse aide, clinical laboratory technologist, dental hygienist, physician, janitor, and housekeeping worker. “Health care worker” does not include an employee who provides employee health services for an employer primarily engaged in a business other than providing health care.
 
 <p class="history">Amended by Stats. 2013, Ch. 444, Sec. 19.   (SB 138)   Effective January 1, 2014.</p>
 
 <a id="sec-3208.1"></a>
 
-#### [3208.1.](../../../src/law/us-ca/LAB/3208.1.xml "LAB3208.1.19731024")
+#### [3208.1.](../../../src/law/us-ca/LAB/3208.1.xml "LAB3208.1.19731024") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3208.1.)
 
 An injury may be either: (a) “specific,” occurring as the result of one incident or exposure which causes disability or need for medical treatment; or (b) “cumulative,” occurring as repetitive mentally or physically traumatic activities extending over a period of time, the combined effect of which causes any disability or need for medical treatment. The date of a cumulative injury shall be the date determined under [Section 5412][LAB 5412].
 
@@ -286,7 +286,7 @@ An injury may be either: (a) “specific,” occurring as the result of one inci
 
 <a id="sec-3208.2"></a>
 
-#### [3208.2.](../../../src/law/us-ca/LAB/3208.2.xml "LAB3208.2.19684")
+#### [3208.2.](../../../src/law/us-ca/LAB/3208.2.xml "LAB3208.2.19684") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3208.2.)
 
 When disability, need for medical treatment, or death results from the combined effects of two or more injuries, either specific, cumulative, or both, all questions of fact and law shall be separately determined with respect to each such injury, including, but not limited to, the apportionment between such injuries of liability for disability benefits, the cost of medical treatment, and any death benefit.
 
@@ -294,7 +294,7 @@ When disability, need for medical treatment, or death results from the combined 
 
 <a id="sec-3208.3"></a>
 
-#### [3208.3.](../../../src/law/us-ca/LAB/3208.3.xml "LAB3208.3.20193832")
+#### [3208.3.](../../../src/law/us-ca/LAB/3208.3.xml "LAB3208.3.20193832") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3208.3.)
 
 (a) A psychiatric injury shall be compensable if it is a mental disorder which causes disability or need for medical treatment, and it is diagnosed pursuant to procedures promulgated under paragraph (4) of subdivision (j) of [Section 139.2][LAB 139.2] or, until these procedures are promulgated, it is diagnosed using the terminology and criteria of the American Psychiatric Association’s Diagnostic and Statistical Manual of Mental Disorders, Third Edition-Revised, or the terminology and diagnostic criteria of other psychiatric diagnostic manuals generally approved and accepted nationally by practitioners in the field of psychiatric medicine.
 
@@ -336,17 +336,17 @@ When disability, need for medical treatment, or death results from the combined 
 
 <a id="sec-3208.4"></a>
 
-#### [3208.4.](../../../src/law/us-ca/LAB/3208.4.xml "LAB3208.4.199312124")
+#### [3208.4.](../../../src/law/us-ca/LAB/3208.4.xml "LAB3208.4.199312124") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3208.4.)
 
 In any proceeding under this division involving an injury arising out of alleged conduct that constitutes sexual harassment, sexual assault, or sexual battery, any party seeking discovery concerning sexual conduct of the applicant with any person other than the defendant, whether consensual or nonconsensual or prior or subsequent to the alleged act complained of, shall establish specific facts showing good cause for that discovery on a noticed motion to the appeals board. The motion shall not be made or considered at an ex parte hearing.
 
-The procedures set forth in [Section 783 of the Evidence Code][EVID 783] shall be followed if evidence of sexual conduct of the applicant is offered to attack his or her credibility. Opinion evidence, evidence of reputation, and evidence of specific instances of sexual conduct of the applicant with any person other than the defendant, or any of such evidence, is not admissible by the defendant to prove consent by or the absence of injury to the applicant, unless the injury alleged by the applicant is in the nature of loss of consortium.
+The procedures set forth in Section 783 of the Evidence Code shall be followed if evidence of sexual conduct of the applicant is offered to attack his or her credibility. Opinion evidence, evidence of reputation, and evidence of specific instances of sexual conduct of the applicant with any person other than the defendant, or any of such evidence, is not admissible by the defendant to prove consent by or the absence of injury to the applicant, unless the injury alleged by the applicant is in the nature of loss of consortium.
 
 <p class="history">Added by Stats. 1993, Ch. 121, Sec. 24.   Effective July 16, 1993.</p>
 
 <a id="sec-3209"></a>
 
-#### [3209.](../../../src/law/us-ca/LAB/3209.xml "LAB3209.193790")
+#### [3209.](../../../src/law/us-ca/LAB/3209.xml "LAB3209.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3209.)
 
 “Damages” means the recovery allowed in an action at law as contrasted with compensation.
 
@@ -354,23 +354,23 @@ The procedures set forth in [Section 783 of the Evidence Code][EVID 783] shall b
 
 <a id="sec-3209.3"></a>
 
-#### [3209.3.](../../../src/law/us-ca/LAB/3209.3.xml "LAB3209.3.1997981")
+#### [3209.3.](../../../src/law/us-ca/LAB/3209.3.xml "LAB3209.3.1997981") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3209.3.)
 
 (a) “Physician” includes physicians and surgeons holding an M.D. or D.O. degree, psychologists, acupuncturists, optometrists, dentists, podiatrists, and chiropractic practitioners licensed by California state law and within the scope of their practice as defined by California state law.
 
-(b) “Psychologist” means a licensed psychologist with a doctoral degree in psychology, or a doctoral degree deemed equivalent for licensure by the Board of Psychology pursuant to [Section 2914 of the Business and Professions Code][BPC 2914], and who either has at least two years of clinical experience in a recognized health setting or has met the standards of the National Register of the Health Service Providers in Psychology.
+(b) “Psychologist” means a licensed psychologist with a doctoral degree in psychology, or a doctoral degree deemed equivalent for licensure by the Board of Psychology pursuant to Section 2914 of the Business and Professions Code, and who either has at least two years of clinical experience in a recognized health setting or has met the standards of the National Register of the Health Service Providers in Psychology.
 
 (c) When treatment or evaluation for an injury is provided by a psychologist, provision shall be made for appropriate medical collaboration when requested by the employer or the insurer.
 
 (d) “Acupuncturist” means a person who holds an acupuncturist’s certificate issued pursuant to Chapter 12 (commencing with Section 4925) of Division 2 of the Business and Professions Code.
 
-(e) Nothing in this section shall be construed to authorize acupuncturists to determine disability for the purposes of Article 3 (commencing with [Section 4650][LAB 4650]) of Chapter 2 of Part 2, or under [Section 2708 of the Unemployment Insurance Code][UIC 2708].
+(e) Nothing in this section shall be construed to authorize acupuncturists to determine disability for the purposes of Article 3 (commencing with [Section 4650][LAB 4650]) of Chapter 2 of Part 2, or under Section 2708 of the Unemployment Insurance Code.
 
 <p class="history">Amended (as amended by Stats. 1996, Ch. 26, Sec. 1) by Stats. 1997, Ch. 98, Sec. 1.   Effective January 1, 1998.</p>
 
 <a id="sec-3209.4"></a>
 
-#### [3209.4.](../../../src/law/us-ca/LAB/3209.4.xml "LAB3209.4.19471404")
+#### [3209.4.](../../../src/law/us-ca/LAB/3209.4.xml "LAB3209.4.19471404") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3209.4.)
 
 The inclusion of optometrists in [Section 3209.3][LAB 3209.3] does not imply any right or entitle any optometrist to represent, advertise, or hold himself out as a physician.
 
@@ -378,7 +378,7 @@ The inclusion of optometrists in [Section 3209.3][LAB 3209.3] does not imply any
 
 <a id="sec-3209.5"></a>
 
-#### [3209.5.](../../../src/law/us-ca/LAB/3209.5.xml "LAB3209.5.20226092")
+#### [3209.5.](../../../src/law/us-ca/LAB/3209.5.xml "LAB3209.5.20226092") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3209.5.)
 
 Medical, surgical, and hospital treatment, including nursing, medicines, medical and surgical supplies, crutches, and apparatus, includes, but is not limited to, services and supplies by physical therapists, licensed clinical social workers, chiropractic practitioners, and acupuncturists, as licensed by California state law and within the scope of their practice as defined by law.
 
@@ -386,7 +386,7 @@ Medical, surgical, and hospital treatment, including nursing, medicines, medical
 
 <a id="sec-3209.6"></a>
 
-#### [3209.6.](../../../src/law/us-ca/LAB/3209.6.xml "LAB3209.6.1945629")
+#### [3209.6.](../../../src/law/us-ca/LAB/3209.6.xml "LAB3209.6.1945629") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3209.6.)
 
 The inclusion of chiropractors in Sections 3209.3 and 3209.5 does not imply any right or entitle any chiropractor to represent, advertise, or hold himself out as a physician.
 
@@ -394,7 +394,7 @@ The inclusion of chiropractors in Sections 3209.3 and 3209.5 does not imply any 
 
 <a id="sec-3209.7"></a>
 
-#### [3209.7.](../../../src/law/us-ca/LAB/3209.7.xml "LAB3209.7.19701250")
+#### [3209.7.](../../../src/law/us-ca/LAB/3209.7.xml "LAB3209.7.19701250") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3209.7.)
 
 Treatment of injuries at the expense of the employer may also include, either in addition to or in place of medical, surgical, and hospital services, as specified in [Section 3209.5][LAB 3209.5], any other form of therapy, treatment, or healing practice agreed upon voluntarily in writing, between the employee and his employer. Such agreement may be entered into at any time after employment and shall be in a form approved by the Department of Industrial Relations, and shall include at least the following items:
 
@@ -410,7 +410,7 @@ No liability shall be incurred by the employer under the provisions of this sect
 
 <a id="sec-3209.8"></a>
 
-#### [3209.8.](../../../src/law/us-ca/LAB/3209.8.xml "LAB3209.8.201838918")
+#### [3209.8.](../../../src/law/us-ca/LAB/3209.8.xml "LAB3209.8.201838918") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3209.8.)
 
 Treatment reasonably required to cure or relieve from the effects of an injury shall include the services of marriage and family therapists, professional clinical counselors, and clinical social workers licensed by California state law and within the scope of their practice as defined by California state law if the injured person is referred to the marriage and family therapist, the professional clinical counselor, or the clinical social worker by a licensed physician and surgeon, with the approval of the employer, for treatment of a condition arising out of the injury. This section does not authorize marriage and family therapists, professional clinical counselors, or clinical social workers to determine disability for the purposes of Article 3 (commencing with [Section 4650][LAB 4650]) of Chapter 2 of Part 2. The requirement of this section that the employer approve the referral by a licensed physician or surgeon shall not be construed to preclude reimbursement for self-procured treatment, found by the appeals board to be otherwise compensable pursuant to this division, if the employer has refused to authorize any treatment for the condition arising from the injury treated by the marriage and family therapist, professional clinical counselor, or clinical social worker.
 
@@ -418,7 +418,7 @@ Treatment reasonably required to cure or relieve from the effects of an injury s
 
 <a id="sec-3209.9"></a>
 
-#### [3209.9.](../../../src/law/us-ca/LAB/3209.9.xml "LAB3209.9.1997983")
+#### [3209.9.](../../../src/law/us-ca/LAB/3209.9.xml "LAB3209.9.1997983") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3209.9.)
 
 The inclusion of acupuncturists in [Section 3209.3][LAB 3209.3] does not imply any right or entitle any acupuncturist to represent, advertise, or hold himself or herself out as a physician or surgeon holding an M.D. or D.O. degree.
 
@@ -426,7 +426,7 @@ The inclusion of acupuncturists in [Section 3209.3][LAB 3209.3] does not imply a
 
 <a id="sec-3209.10"></a>
 
-#### [3209.10.](../../../src/law/us-ca/LAB/3209.10.xml "LAB3209.10.20041001")
+#### [3209.10.](../../../src/law/us-ca/LAB/3209.10.xml "LAB3209.10.20041001") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3209.10.)
 
 (a) Medical treatment of a work-related injury required to cure or relieve the effects of the injury may be provided by a state licensed physician assistant or nurse practitioner, acting under the review or supervision of a physician and surgeon pursuant to standardized procedures or protocols within their lawfully authorized scope of practice. The reviewing or supervising physician and surgeon of the physician assistant or nurse practitioner shall be deemed to be the treating physician. For the purposes of this section, “medical treatment” includes the authority of the nurse practitioner or physician assistant to authorize the patient to receive time off from work for a period not to exceed three calendar days if that authority is included in a standardized procedure or protocol approved by the supervising physician. The nurse practitioner or physician assistant may cosign the Doctor’s First Report of Occupational Injury or Illness. The treating physician shall make any determination of temporary disability and shall sign the report.
 
@@ -436,7 +436,7 @@ The inclusion of acupuncturists in [Section 3209.3][LAB 3209.3] does not imply a
 
 <a id="sec-3209.11"></a>
 
-#### [3209.11.](../../../src/law/us-ca/LAB/3209.11.xml "LAB3209.11.20226093")
+#### [3209.11.](../../../src/law/us-ca/LAB/3209.11.xml "LAB3209.11.20226093") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3209.11.)
 
 (a) An employer, workers’ compensation insurer, self-insured employer, or agent of an employer, insurer, or self-insured employer may provide an employee with access to the services of a licensed clinical social worker acting within their scope of practice.
 
@@ -444,7 +444,7 @@ The inclusion of acupuncturists in [Section 3209.3][LAB 3209.3] does not imply a
 
 (c) For purposes of this section, “licensed clinical social worker” means a licensed clinical social worker with a master’s degree in clinical social work, or a degree deemed equivalent for licensure by the Board of Behavioral Sciences pursuant to Article 4 (commencing with Section 4996) of Chapter 14 of Division 2 of the Business and Professions Code, and who either has at least two years of clinical experience in a recognized health setting or has met the standards of the Association of Social Work Boards.
 
-(d) This section does not authorize licensed clinical social workers to determine disability for the purposes of Article 3 (commencing with [Section 4650][LAB 4650]) of Chapter 2 of Part 2, or under [Section 2708 of the Unemployment Insurance Code][UIC 2708].
+(d) This section does not authorize licensed clinical social workers to determine disability for the purposes of Article 3 (commencing with [Section 4650][LAB 4650]) of Chapter 2 of Part 2, or under Section 2708 of the Unemployment Insurance Code.
 
 (e) This section authorizes a licensed clinical social worker to treat or evaluate an injured worker only upon referral from a physician as defined in [Section 3209.3][LAB 3209.3].
 
@@ -452,7 +452,7 @@ The inclusion of acupuncturists in [Section 3209.3][LAB 3209.3] does not imply a
 
 <a id="sec-3210"></a>
 
-#### [3210.](../../../src/law/us-ca/LAB/3210.xml "LAB3210.193790")
+#### [3210.](../../../src/law/us-ca/LAB/3210.xml "LAB3210.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3210.)
 
 “Person” includes an individual, firm, voluntary association, or a public, quasi public, or private corporation.
 
@@ -460,7 +460,7 @@ The inclusion of acupuncturists in [Section 3209.3][LAB 3209.3] does not imply a
 
 <a id="sec-3211"></a>
 
-#### [3211.](../../../src/law/us-ca/LAB/3211.xml "LAB3211.193790")
+#### [3211.](../../../src/law/us-ca/LAB/3211.xml "LAB3211.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3211.)
 
 “Insurer” includes the State Compensation Insurance Fund and any private company, corporation, mutual association, reciprocal or interinsurance exchange authorized under the laws of this State to insure employers against liability for compensation and any employer to whom a certificate of consent to self-insure has been issued.
 
@@ -468,7 +468,7 @@ The inclusion of acupuncturists in [Section 3209.3][LAB 3209.3] does not imply a
 
 <a id="sec-3211.5"></a>
 
-#### [3211.5.](../../../src/law/us-ca/LAB/3211.5.xml "LAB3211.5.20028702")
+#### [3211.5.](../../../src/law/us-ca/LAB/3211.5.xml "LAB3211.5.20028702") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3211.5.)
 
 For purposes of this division, whenever the term “firefighter,” “firefighting member,” and “member of a fire department” is used, the term shall include, but shall not be limited to, unless the context expressly provides otherwise, a person engaged in providing firefighting services who is an apprentice, volunteer, or employee on a partly paid or fully paid basis.
 
@@ -476,7 +476,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3211.9"></a>
 
-#### [3211.9.](../../../src/law/us-ca/LAB/3211.9.xml "LAB3211.9.197138")
+#### [3211.9.](../../../src/law/us-ca/LAB/3211.9.xml "LAB3211.9.197138") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3211.9.)
 
 “Disaster council” means a public agency established by ordinance which is empowered to register and direct the activities of disaster service workers within the area of the county, city, city and county, or any part thereof, and is thus, because of such registration and direction, acting as an instrumentality of the state in aid of the carrying out of the general governmental functions and policy of the state.
 
@@ -484,7 +484,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3211.91"></a>
 
-#### [3211.91.](../../../src/law/us-ca/LAB/3211.91.xml "LAB3211.91.2013352400")
+#### [3211.91.](../../../src/law/us-ca/LAB/3211.91.xml "LAB3211.91.2013352400") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3211.91.)
 
 “Accredited disaster council” means a disaster council that is certified by the Office of Emergency Services as conforming with the rules and regulations established by the office pursuant to Article 10 (commencing with Section 8610) of Chapter 7 of Division 1 of Title 2 of the Government Code. A disaster council remains accredited only while the certification of the Office of Emergency Services is in effect and is not revoked.
 
@@ -492,7 +492,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3211.92"></a>
 
-#### [3211.92.](../../../src/law/us-ca/LAB/3211.92.xml "LAB3211.92.200050633")
+#### [3211.92.](../../../src/law/us-ca/LAB/3211.92.xml "LAB3211.92.200050633") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3211.92.)
 
 (a) “Disaster service worker” means any natural person who is registered with an accredited disaster council or a state agency for the purpose of engaging in disaster service pursuant to the California Emergency Services Act without pay or other consideration.
 
@@ -506,7 +506,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3211.93"></a>
 
-#### [3211.93.](../../../src/law/us-ca/LAB/3211.93.xml "LAB3211.93.1971438")
+#### [3211.93.](../../../src/law/us-ca/LAB/3211.93.xml "LAB3211.93.1971438") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3211.93.)
 
 “Disaster service” means all activities authorized by and carried on pursuant to the California Emergency Services Act, including training necessary or proper to engage in such activities.
 
@@ -514,7 +514,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3211.93a"></a>
 
-#### [3211.93a.](../../../src/law/us-ca/LAB/3211.93a.xml "LAB3211.93a.200050634")
+#### [3211.93a.](../../../src/law/us-ca/LAB/3211.93a.xml "LAB3211.93a.200050634") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3211.93a.)
 
 “Disaster service” does not include any activities or functions performed by a person if the accredited disaster council with which that person is registered receives a fee or other compensation for the performance of those activities or functions by that person.
 
@@ -522,7 +522,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3212"></a>
 
-#### [3212.](../../../src/law/us-ca/LAB/3212.xml "LAB3212.20261625")
+#### [3212.](../../../src/law/us-ca/LAB/3212.xml "LAB3212.20261625") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.)
 
 (a) (1) In the case of members of a sheriff’s office or the California Highway Patrol, district attorney’s staff of inspectors and investigators or of police or fire departments of cities, counties, cities and counties, districts or other public or municipal corporations or political subdivisions, whether those members are volunteer, partly paid, or fully paid, and in the case of active firefighting members of the Department of Forestry and Fire Protection whose duties require firefighting or of any county forestry or firefighting department or unit, whether voluntary, fully paid, or partly paid, and in the case of members of the warden service of the Wildlife Protection Branch of the Department of Fish and Wildlife whose principal duties consist of active law enforcement service, excepting those whose principal duties are clerical or otherwise do not clearly fall within the scope of active law enforcement service such as stenographers, telephone operators, and other officeworkers, the term “injury” as used in this act includes hernia when any part of the hernia develops or manifests itself during a period while the member is in the service in the office, staff, division, department, or unit, and in the case of members of fire departments, except those whose principal duties are clerical, such as stenographers, telephone operators, and other officeworkers, and in the case of county forestry or firefighting departments, except those whose principal duties are clerical, such as stenographers, telephone operators, and other officeworkers, and in the case of active firefighting members of the Department of Forestry and Fire Protection whose duties require firefighting, and in the case of members of the warden service of the Wildlife Protection Branch of the Department of Fish and Wildlife whose principal duties consist of active law enforcement service, excepting those whose principal duties are clerical or otherwise do not clearly fall within the scope of active law enforcement service such as stenographers, telephone operators, and other officeworkers, the term “injury” includes pneumonia and heart trouble that develops or manifests itself during a period while the member is in the service of the office, staff, department, or unit. In the case of regular salaried county or city and county peace officers, the term “injury” also includes any hernia that manifests itself or develops during a period while the officer is in the service. The compensation that is awarded for the hernia, heart trouble, or pneumonia shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits, as provided by the workers’ compensation laws of this state.
 
@@ -542,7 +542,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3212.1"></a>
 
-#### [3212.1.](../../../src/law/us-ca/LAB/3212.1.xml "LAB3212.1.20261626")
+#### [3212.1.](../../../src/law/us-ca/LAB/3212.1.xml "LAB3212.1.20261626") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.1.)
 
 (a) This section applies to all of the following:
 
@@ -582,7 +582,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3212.15"></a>
 
-#### [3212.15.](../../../src/law/us-ca/LAB/3212.15.xml "LAB3212.15.20261627")
+#### [3212.15.](../../../src/law/us-ca/LAB/3212.15.xml "LAB3212.15.20261627") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.15.)
 
 (a) This section applies to all of the following:
 
@@ -624,7 +624,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 (2) The Commission on Health and Safety and Workers’ Compensation shall submit a report to the Legislature analyzing claims filed for post-traumatic stress disorder injury for which compensation is claimed by public safety dispatchers, public safety telecommunicators, and emergency response communication employees, from January 1, 2020, through December 31, 2023. The study shall review data, including, but not limited to, the total number of claims, frequency of claim acceptance, frequency of claim denial, the initial claim determination, and the average time between the filing of a claim and the final determination of compensability. The report shall be provided to the Senate Committee on Labor, Public Employment and Retirement and the Assembly Committee on Insurance no later than January 1, 2025. For purposes of this subdivision, a “public safety dispatcher,” “public safety telecommunicator,” or “emergency response communication employee” means an individual employed by a public safety agency whose primary responsibility is to receive, process, transmit, or dispatch emergency and nonemergency calls for law enforcement, fire, emergency medical, and other public safety services by telephone, radio, or other communication device, and includes an individual who supervises other individuals who perform these functions.
 
-(3) A report submitted pursuant to this subdivision shall be submitted in compliance with [Section 9795 of the Government Code][GOV 9795].
+(3) A report submitted pursuant to this subdivision shall be submitted in compliance with Section 9795 of the Government Code.
 
 (g) This section shall remain in effect only until January 1, 2029, and as of that date is repealed.
 
@@ -632,9 +632,9 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3212.2"></a>
 
-#### [3212.2.](../../../src/law/us-ca/LAB/3212.2.xml "LAB3212.2.20252911")
+#### [3212.2.](../../../src/law/us-ca/LAB/3212.2.xml "LAB3212.2.20252911") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.2.)
 
-(a) For an officer and employee in the Department of Corrections and Rehabilitation having custodial duties and for a peace officer, as defined in [Section 830.38 of the Penal Code][PEN 830.38], employed by the State Department of State Hospitals, the term “injury” includes heart trouble that develops or manifests itself during a period while such officer or employee is in the service of such department or hospital.
+(a) For an officer and employee in the Department of Corrections and Rehabilitation having custodial duties and for a peace officer, as defined in Section 830.38 of the Penal Code, employed by the State Department of State Hospitals, the term “injury” includes heart trouble that develops or manifests itself during a period while such officer or employee is in the service of such department or hospital.
 
 (b) The compensation that is awarded for heart trouble includes full hospital, surgical, medical treatment, disability indemnity, and death benefits, as provided by the workers’ compensation laws of this state.
 
@@ -644,21 +644,21 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3212.3"></a>
 
-#### [3212.3.](../../../src/law/us-ca/LAB/3212.3.xml "LAB3212.3.199630541")
+#### [3212.3.](../../../src/law/us-ca/LAB/3212.3.xml "LAB3212.3.199630541") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.3.)
 
-In the case of a peace officer who is designated under subdivision (a) of [Section 2250.1 of the Vehicle Code][VEH 2250.1] and who has graduated from an academy certified by the Commission on Peace Officer Standards and Training, when that officer is employed upon a regular, full-time salary, the term “injury,” as used in this division, includes heart trouble and pneumonia which develops or manifests itself during a period while that officer is in the service of the Department of the California Highway Patrol. The compensation which is awarded for the heart trouble or pneumonia shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by this division.
+In the case of a peace officer who is designated under subdivision (a) of Section 2250.1 of the Vehicle Code and who has graduated from an academy certified by the Commission on Peace Officer Standards and Training, when that officer is employed upon a regular, full-time salary, the term “injury,” as used in this division, includes heart trouble and pneumonia which develops or manifests itself during a period while that officer is in the service of the Department of the California Highway Patrol. The compensation which is awarded for the heart trouble or pneumonia shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by this division.
 
-The heart trouble or pneumonia so developing or manifesting itself shall be presumed to arise out of and in the course of the employment. However, a peace officer of the Department of the California Highway Patrol, as designated under subdivision (a) of [Section 2250.1 of the Vehicle Code][VEH 2250.1], shall have served five years or more in that capacity or as a peace officer with the former California State Police Division, or in both capacities, before the presumption shall arise as to the compensability of heart trouble so developing or manifesting itself. This presumption is disputable and may be controverted by other evidence, but unless so controverted, the appeals board is bound to find in accordance with it. This presumption shall be extended to a member following termination of service for a period of three calendar months for each full year of the requisite service, but not to exceed 60 months in any circumstance, commencing with the last date actually worked in the specified capacity.
+The heart trouble or pneumonia so developing or manifesting itself shall be presumed to arise out of and in the course of the employment. However, a peace officer of the Department of the California Highway Patrol, as designated under subdivision (a) of Section 2250.1 of the Vehicle Code, shall have served five years or more in that capacity or as a peace officer with the former California State Police Division, or in both capacities, before the presumption shall arise as to the compensability of heart trouble so developing or manifesting itself. This presumption is disputable and may be controverted by other evidence, but unless so controverted, the appeals board is bound to find in accordance with it. This presumption shall be extended to a member following termination of service for a period of three calendar months for each full year of the requisite service, but not to exceed 60 months in any circumstance, commencing with the last date actually worked in the specified capacity.
 
 The heart trouble or pneumonia so developing or manifesting itself in these cases shall in no case be attributed to any disease existing prior to that development or manifestation.
 
-The term “peace officers” as used herein shall be limited to those employees of the Department of the California Highway Patrol who are designated as peace officers under subdivision (a) of [Section 2250.1 of the Vehicle Code][VEH 2250.1].
+The term “peace officers” as used herein shall be limited to those employees of the Department of the California Highway Patrol who are designated as peace officers under subdivision (a) of Section 2250.1 of the Vehicle Code.
 
 <p class="history">Amended by Stats. 1996, Ch. 305, Sec. 41.   Effective January 1, 1997.</p>
 
 <a id="sec-3212.4"></a>
 
-#### [3212.4.](../../../src/law/us-ca/LAB/3212.4.xml "LAB3212.4.1976466")
+#### [3212.4.](../../../src/law/us-ca/LAB/3212.4.xml "LAB3212.4.1976466") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.4.)
 
 In the case of a member of a University of California fire department located at a campus or other facility administered by the Regents of University of California, when any such member is employed by such a department upon a regular, full-time salary, on a nonprobationary basis, the term “injury” as used in this division includes heart trouble, hernia, or pneumonia which develops or manifests itself during a period while such member is in the service of such a University of California fire department. The compensation which is awarded for such heart trouble, hernia, or pneumonia shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by the provisions of this division.
 
@@ -672,7 +672,7 @@ The term “member” as used herein shall exclude those employees of a Universi
 
 <a id="sec-3212.5"></a>
 
-#### [3212.5.](../../../src/law/us-ca/LAB/3212.5.xml "LAB3212.5.1976466")
+#### [3212.5.](../../../src/law/us-ca/LAB/3212.5.xml "LAB3212.5.1976466") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.5.)
 
 In the case of a member of a police department of a city or municipality, or a member of the State Highway Patrol, when any such member is employed upon a regular, full-time salary, and in the case of a sheriff or deputy sheriff, or an inspector or investigator in a district attorney’s office of any county, employed upon a regular, full-time salary, the term “injury” as used in this division includes heart trouble and pneumonia which develops or manifests itself during a period while such member, sheriff, or deputy sheriff, inspector or investigator is in the service of the police department, the State Highway Patrol, the sheriff’s office or the district attorney’s office, as the case may be. The compensation which is awarded for such heart trouble or pneumonia shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by the provisions of this division.
 
@@ -686,7 +686,7 @@ The term “members” as used herein shall be limited to those employees of pol
 
 <a id="sec-3212.6"></a>
 
-#### [3212.6.](../../../src/law/us-ca/LAB/3212.6.xml "LAB3212.6.20261628")
+#### [3212.6.](../../../src/law/us-ca/LAB/3212.6.xml "LAB3212.6.20261628") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.6.)
 
 (a) (1) In the case of a member of a police department of a city or county, or a member of the sheriff’s office of a county, or a member of the California Highway Patrol, or an inspector or investigator in a district attorney’s office of any county whose principal duties consist of active law enforcement service, or a prison or jail guard or correctional officer who is employed by a public agency, when that person is employed upon a regular, full-time salary, or in the case of members of fire departments of any city, county, or district, or other public or municipal corporations or political subdivisions, when those members are employed on a regular fully paid basis, and in the case of active firefighting members of the Department of Forestry and Fire Protection whose duties require firefighting and first-aid response services, or of any county forestry or firefighting department or unit, where those members are employed on a regular fully paid basis, excepting those whose principal duties are clerical or otherwise do not clearly fall within the scope of active law enforcement, firefighting, or emergency first-aid response service such as stenographers, telephone operators, and other officeworkers, the term “injury” includes tuberculosis that develops or manifests itself during a period while that member is in the service of that department or office. The compensation that is awarded for the tuberculosis shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by the provisions of this division.
 
@@ -706,7 +706,7 @@ The term “members” as used herein shall be limited to those employees of pol
 
 <a id="sec-3212.7"></a>
 
-#### [3212.7.](../../../src/law/us-ca/LAB/3212.7.xml "LAB3212.7.1976466")
+#### [3212.7.](../../../src/law/us-ca/LAB/3212.7.xml "LAB3212.7.1976466") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.7.)
 
 In the case of an employee in the Department of Justice falling within the “state safety” class, when any such individual is employed under civil service upon a regular, full-time salary, the term “injury,” as used in this division, includes heart trouble or hernia or pneumonia or tuberculosis which develops or manifests itself during the period while such individual is in the service of the Department of Justice. The compensation which is awarded for any such injury shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by the provisions of this division.
 
@@ -718,7 +718,7 @@ Such heart trouble, hernia, pneumonia, or tuberculosis developing or manifesting
 
 <a id="sec-3212.8"></a>
 
-#### [3212.8.](../../../src/law/us-ca/LAB/3212.8.xml "LAB3212.8.20261629")
+#### [3212.8.](../../../src/law/us-ca/LAB/3212.8.xml "LAB3212.8.20261629") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.8.)
 
 (a) In the case of members of a sheriff’s office, of police or fire departments of cities, counties, cities and counties, districts, or other public or municipal corporations or political subdivisions, or individuals described in Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, whether those persons are volunteer, partly paid, or fully paid, and in the case of active firefighting members of the Department of Forestry and Fire Protection, or of any county forestry or firefighting department or unit, whether voluntary, fully paid, or partly paid, excepting those whose principal duties are clerical or otherwise do not clearly fall within the scope of active law enforcement service or active firefighting services, such as stenographers, telephone operators, and other officeworkers, the term “injury” as used in this division, includes a blood-borne infectious disease or methicillin-resistant Staphylococcus aureus skin infection when any part of the blood-borne infectious disease or methicillin-resistant Staphylococcus aureus skin infection develops or manifests itself during a period while that person is in the service of that office, staff, division, department, or unit. The compensation that is awarded for a blood-borne infectious disease or methicillin-resistant Staphylococcus aureus skin infection shall include, but not be limited to, full hospital, surgical, medical treatment, disability indemnity, and death benefits, as provided by the workers’ compensation laws of this state.
 
@@ -744,7 +744,7 @@ Such heart trouble, hernia, pneumonia, or tuberculosis developing or manifesting
 
 <a id="sec-3212.85"></a>
 
-#### [3212.85.](../../../src/law/us-ca/LAB/3212.85.xml "LAB3212.85.202616210")
+#### [3212.85.](../../../src/law/us-ca/LAB/3212.85.xml "LAB3212.85.202616210") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.85.)
 
 (a) This section applies to peace officers described in Sections 830.1 to 830.5, inclusive, of the Penal Code, and members of a fire department.
 
@@ -756,7 +756,7 @@ Such heart trouble, hernia, pneumonia, or tuberculosis developing or manifesting
 
 (e) For purposes of this section, the following definitions apply:
 
-(1) “Biochemical substance” means any biological or chemical agent that may be used as a weapon of mass destruction, including, but not limited to, any chemical warfare agent, weaponized biological agent, or nuclear or radiological agent, as these terms are defined in [Section 11417 of the Penal Code][PEN 11417].
+(1) “Biochemical substance” means any biological or chemical agent that may be used as a weapon of mass destruction, including, but not limited to, any chemical warfare agent, weaponized biological agent, or nuclear or radiological agent, as these terms are defined in Section 11417 of the Penal Code.
 
 (2) “Members of a fire department” includes, but is not limited to, an apprentice, volunteer, partly paid, or fully paid member of any of the following:
 
@@ -778,7 +778,7 @@ Such heart trouble, hernia, pneumonia, or tuberculosis developing or manifesting
 
 <a id="sec-3212.9"></a>
 
-#### [3212.9.](../../../src/law/us-ca/LAB/3212.9.xml "LAB3212.9.202616211")
+#### [3212.9.](../../../src/law/us-ca/LAB/3212.9.xml "LAB3212.9.202616211") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.9.)
 
 (a) (1) In the case of a member of a police department of a city, county, or city and county, or a member of the sheriff’s office of a county, or a member of the California Highway Patrol, or a county probation officer, or an inspector or investigator in a district attorney’s office of any county whose principal duties consist of active law enforcement service, when that person is employed on a regular, full-time salary, or in the case of a member of a fire department of any city, county, or district, or other public or municipal corporation or political subdivision, or any county forestry or firefighting department or unit, when those members are employed on a regular full-time salary, excepting those whose principal duties are clerical or otherwise do not clearly fall within the scope of active law enforcement or firefighting, such as stenographers, telephone operators, and other officeworkers, the term “injury” includes meningitis that develops or manifests itself during a period while that person is in the service of that department, office, or unit. The compensation that is awarded for the meningitis shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by the provisions of this division.
 
@@ -796,9 +796,9 @@ Such heart trouble, hernia, pneumonia, or tuberculosis developing or manifesting
 
 <a id="sec-3212.10"></a>
 
-#### [3212.10.](../../../src/law/us-ca/LAB/3212.10.xml "LAB3212.10.2002664165")
+#### [3212.10.](../../../src/law/us-ca/LAB/3212.10.xml "LAB3212.10.2002664165") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.10.)
 
-In the case of a peace officer of the Department of Corrections who has custodial or supervisory duties of inmates or parolees, or a peace officer of the Department of the Youth Authority who has custodial or supervisory duties of wards or parolees, or a peace officer as defined in [Section 830.5 of the Penal Code][PEN 830.5] and employed by a local agency, the term “injury” as used in this division includes heart trouble, pneumonia, tuberculosis, and meningitis that develops or manifests itself during a period in which any peace officer covered under this section is in the service of the department or unit. The compensation that is awarded for that injury shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by the provisions of this division.
+In the case of a peace officer of the Department of Corrections who has custodial or supervisory duties of inmates or parolees, or a peace officer of the Department of the Youth Authority who has custodial or supervisory duties of wards or parolees, or a peace officer as defined in Section 830.5 of the Penal Code and employed by a local agency, the term “injury” as used in this division includes heart trouble, pneumonia, tuberculosis, and meningitis that develops or manifests itself during a period in which any peace officer covered under this section is in the service of the department or unit. The compensation that is awarded for that injury shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by the provisions of this division.
 
 The heart trouble, pneumonia, tuberculosis, and meningitis so developing or manifesting itself shall be presumed to arise out of and in the course of employment. This presumption is disputable and may be controverted by other evidence, but unless so controverted, the appeals board is bound to find in accordance with it. This presumption shall be extended to a member following termination of service for a period of three calendar months for each full year of requisite service, but not to exceed 60 months in any circumstance, commencing with the last date actually worked in the specified capacity.
 
@@ -806,7 +806,7 @@ The heart trouble, pneumonia, tuberculosis, and meningitis so developing or mani
 
 <a id="sec-3212.11"></a>
 
-#### [3212.11.](../../../src/law/us-ca/LAB/3212.11.xml "LAB3212.11.20018461")
+#### [3212.11.](../../../src/law/us-ca/LAB/3212.11.xml "LAB3212.11.20018461") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.11.)
 
 This section applies to both of the following: (a) active lifeguards employed by a city, county, city and county, district, or other public or municipal corporation or political subdivision, and (b) active state lifeguards employed by the Department of Parks and Recreation. The term “injury,” as used in this division, includes skin cancer that develops or manifests itself during the period of the lifeguard’s employment. The compensation awarded for that injury shall include full hospital, surgical, and medical treatment, disability indemnity, and death benefits, as provided by the provisions of this division.
 
@@ -820,9 +820,9 @@ This section shall only apply to lifeguards employed for more than three consecu
 
 <a id="sec-3212.12"></a>
 
-#### [3212.12.](../../../src/law/us-ca/LAB/3212.12.xml "LAB3212.12.20028761")
+#### [3212.12.](../../../src/law/us-ca/LAB/3212.12.xml "LAB3212.12.20028761") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.12.)
 
-(a) This section applies to peace officers, as defined in subdivision (b) of [Section 830.1 of the Penal Code][PEN 830.1], subdivisions (e), (f), and (g) of [Section 830.2 of the Penal Code][PEN 830.2], and corpsmembers, as defined by [Section 14302 of the Public Resources Code][PRC 14302], and other employees at the California Conservation Corps classified as any of the following:
+(a) This section applies to peace officers, as defined in subdivision (b) of Section 830.1 of the Penal Code, subdivisions (e), (f), and (g) of Section 830.2 of the Penal Code, and corpsmembers, as defined by Section 14302 of the Public Resources Code, and other employees at the California Conservation Corps classified as any of the following:
 
 <table class="convertedTable" id="id_8D781351-C1B9-4FE1-A81B-8C3FECDDA991"><colgroup><col width="311.0"/><col width="104.0"/></colgroup><tbody><tr><td valign="bottom"><p class="Left10Point">Title</p></td><td valign="bottom"><p class="Center10Point">Class</p></td></tr><tr><td><p class="Left10Point">Backcounty Trails Camp Supervisor,</p><p class="HangingIndent1">California Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 1030</p></td></tr><tr><td><p class="Left10Point">Conservationist I, California</p><p class="HangingIndent1">Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 1029</p></td></tr><tr><td><p class="Left10Point">Conservationist II, California</p><p class="HangingIndent1">Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 1003</p></td></tr><tr><td><p class="Left10Point">Conservationist II, Nursery</p><p class="HangingIndent1">California Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 7370</p></td></tr></tbody></table>
 
@@ -836,7 +836,7 @@ This section shall only apply to lifeguards employed for more than three consecu
 
 <a id="sec-3213"></a>
 
-#### [3213.](../../../src/law/us-ca/LAB/3213.xml "LAB3213.1976466")
+#### [3213.](../../../src/law/us-ca/LAB/3213.xml "LAB3213.1976466") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3213.)
 
 In the case of a member of the University of California Police Department who has graduated from an academy certified by the Commission on Peace Officer Standards and Training, when he and all members of the campus department of which he is a member have graduated from such an academy, and when any such member is employed upon a regular, full-time salary, the term “injury” as used in this division includes heart trouble and pneumonia which develops or manifests itself during a period while such member is in the service of such campus department of the University of California Police Department. The compensation which is awarded for such heart trouble or pneumonia shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by the provisions of this division.
 
@@ -846,7 +846,7 @@ Such heart trouble or pneumonia so developing or manifesting itself in such case
 
 As used in this section:
 
-(a) “Members” shall be limited to those employees of the University of California Police Department who are defined as peace officers in [Section 830.2 of the Penal Code][PEN 830.2].
+(a) “Members” shall be limited to those employees of the University of California Police Department who are defined as peace officers in Section 830.2 of the Penal Code.
 
 (b) “Campus” shall include any campus or other installation maintained under the jurisdiction of the Regents of the University of California.
 
@@ -856,7 +856,7 @@ As used in this section:
 
 <a id="sec-3213.2"></a>
 
-#### [3213.2.](../../../src/law/us-ca/LAB/3213.2.xml "LAB3213.2.20018341")
+#### [3213.2.](../../../src/law/us-ca/LAB/3213.2.xml "LAB3213.2.20018341") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3213.2.)
 
 (a) In the case of a member of a police department of a city, county, or city and county, or a member of the sheriff’s office of a county, or a peace officer employed by the Department of the California Highway Patrol, or a peace officer employed by the University of California, who has been employed for at least five years as a peace officer on a regular, full-time salary and has been required to wear a duty belt as a condition of employment, the term “injury,” as used in this division, includes lower back impairments. The compensation that is awarded for lower back impairments shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by the provisions of this division.
 
@@ -868,7 +868,7 @@ As used in this section:
 
 <a id="sec-3214"></a>
 
-#### [3214.](../../../src/law/us-ca/LAB/3214.xml "LAB3214.2001745157")
+#### [3214.](../../../src/law/us-ca/LAB/3214.xml "LAB3214.2001745157") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3214.)
 
 (a) The Department of Corrections and the Department of the Youth Authority shall, in conjunction with all recognized employee representative associations, develop policy and implement the workers’ compensation early intervention program by December 31, 1989, for all department employees who sustain an injury. The program shall include, but not be limited to, counseling by an authorized independent early intervention counselor and the services of an agreed medical panel to assist in timely decisions regarding compensability. Costs of services through early intervention shall be borne by the departments.
 
@@ -878,7 +878,7 @@ As used in this section:
 
 <a id="sec-3215"></a>
 
-#### [3215.](../../../src/law/us-ca/LAB/3215.xml "LAB3215.199111626")
+#### [3215.](../../../src/law/us-ca/LAB/3215.xml "LAB3215.199111626") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3215.)
 
 Except as otherwise permitted by law, any person acting individually or through his or her employees or agents, who offers, delivers, receives, or accepts any rebate, refund, commission, preference, patronage, dividend, discount or other consideration, whether in the form of money or otherwise, as compensation or inducement for referring clients or patients to perform or obtain services or benefits pursuant to this division, is guilty of a crime.
 
@@ -886,17 +886,17 @@ Except as otherwise permitted by law, any person acting individually or through 
 
 <a id="sec-3217"></a>
 
-#### [3217.](../../../src/law/us-ca/LAB/3217.xml "LAB3217.19958864")
+#### [3217.](../../../src/law/us-ca/LAB/3217.xml "LAB3217.19958864") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3217.)
 
 (a) [Section 3215][LAB 3215] shall not be construed to prevent the recommendation of professional employment where that recommendation is not prohibited by the Rules of Professional Conduct of the State Bar.
 
 (b) [Section 3215][LAB 3215] shall not be construed to prohibit a public defender or assigned counsel from making known his or her availability as a criminal defense attorney to persons unable to afford legal counsel, whether or not those persons are in custody.
 
-(c) Any person who commits an act that violates both [Section 3215][LAB 3215] and either [Section 650 of the Business and Professions Code][BPC 650] or [Section 750 of the Insurance Code][INS 750] shall, upon conviction, have judgment and sentence imposed for only one violation for any act.
+(c) Any person who commits an act that violates both [Section 3215][LAB 3215] and either Section 650 of the Business and Professions Code or Section 750 of the Insurance Code shall, upon conviction, have judgment and sentence imposed for only one violation for any act.
 
-(d) [Section 3215][LAB 3215] shall not be construed to prohibit the payment or receipt of consideration or services that is lawful pursuant to [Section 650 of the Business and Professions Code][BPC 650].
+(d) [Section 3215][LAB 3215] shall not be construed to prohibit the payment or receipt of consideration or services that is lawful pursuant to Section 650 of the Business and Professions Code.
 
-(e) Notwithstanding Sections 3215 and 3219, and [Section 750 of the Insurance Code][INS 750], nothing shall prevent an attorney at law or a law firm from providing any person or entity with legal advice, information, or legal services, including the providing of printed, copied, or written documents, either without charge or for an otherwise lawfully agreed upon attorney fee.
+(e) Notwithstanding Sections 3215 and 3219, and Section 750 of the Insurance Code, nothing shall prevent an attorney at law or a law firm from providing any person or entity with legal advice, information, or legal services, including the providing of printed, copied, or written documents, either without charge or for an otherwise lawfully agreed upon attorney fee.
 
 (f) [Section 3215][LAB 3215] shall not be construed to prohibit a workers’ compensation insurer from offering, and an employer from accepting, a workers’ compensation insurance policy with rates that reflect premium discounts based upon the employer securing coverage for occupational or nonoccupational illnesses or injuries from a health care service plan or disability insurer that is owned by, affiliated with, or has a contractual relationship with, the workers’ compensation insurer.
 
@@ -904,7 +904,7 @@ Except as otherwise permitted by law, any person acting individually or through 
 
 <a id="sec-3218"></a>
 
-#### [3218.](../../../src/law/us-ca/LAB/3218.xml "LAB3218.199111628")
+#### [3218.](../../../src/law/us-ca/LAB/3218.xml "LAB3218.199111628") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3218.)
 
 A violation of [Section 3215][LAB 3215] is a public offense punishable upon a first conviction by incarceration in the county jail for not more than one year, or by incarceration in the state prison, or by a fine not exceeding ten thousand dollars (\$10,000), or by both incarceration and fine. A second or subsequent conviction is punishable by incarceration in state prison.
 
@@ -912,13 +912,13 @@ A violation of [Section 3215][LAB 3215] is a public offense punishable upon a fi
 
 <a id="sec-3219"></a>
 
-#### [3219.](../../../src/law/us-ca/LAB/3219.xml "LAB3219.19931204")
+#### [3219.](../../../src/law/us-ca/LAB/3219.xml "LAB3219.19931204") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3219.)
 
 (a) (1) Except as otherwise permitted by law, any person acting individually or through his or her employees or agents, who offers or delivers any rebate, refund, commission, preference, patronage, dividend, discount, or other consideration to any adjuster of claims for compensation, as defined in [Section 3207][LAB 3207], as compensation, inducement, or reward for the referral or settlement of any claim, is guilty of a felony.
 
 (2) Except as otherwise permitted by law, any adjuster of claims for compensation, as defined in [Section 3207][LAB 3207], who accepts or receives any rebate, refund, commission, preference, patronage, dividend, discount, or other consideration, as compensation, inducement, or reward for the referral or settlement of any claim, is guilty of a felony.
 
-(b) Any contract for professional services secured by any medical clinic, laboratory, physician or other health care provider in this state in violation of [Section 550 of the Penal Code][PEN 550], [Section 1871.4 of the Insurance Code][INS 1871.4], Section 650 or 651 of the Business and Professions Code, or [Section 3215][LAB 3215] or subdivision (a) of [Section 3219 of this code][LAB 3219] is void. In any action against any medical clinic, laboratory, physician, or other health care provider, or the owners or operators thereof, under Chapter 4 (commencing with Section 17000) or Chapter 5 (commencing with Section 17200) of Division 7 of the Business and Professions Code, any judgment shall include an order divesting the medical clinic, laboratory, physician, or other health care provider, and the owners and operators thereof, of any fees and other compensation received pursuant to any such void contract. Those fees and compensation shall be recoverable as additional civil penalties under Chapter 4 (commencing with Section 17000) or Chapter 5 (commencing with Section 17200) of Division 7 of the Business and Professions Code. The judgment may also include an order prohibiting the person from further participating in any manner in the entity in which that person directly or indirectly owned or operated for a time period that the court deems appropriate. For the purpose of this section, “operated” means participated in the management, direction, or control of the entity.
+(b) Any contract for professional services secured by any medical clinic, laboratory, physician or other health care provider in this state in violation of Section 550 of the Penal Code, Section 1871.4 of the Insurance Code, Section 650 or 651 of the Business and Professions Code, or [Section 3215][LAB 3215] or subdivision (a) of [Section 3219 of this code][LAB 3219] is void. In any action against any medical clinic, laboratory, physician, or other health care provider, or the owners or operators thereof, under Chapter 4 (commencing with Section 17000) or Chapter 5 (commencing with Section 17200) of Division 7 of the Business and Professions Code, any judgment shall include an order divesting the medical clinic, laboratory, physician, or other health care provider, and the owners and operators thereof, of any fees and other compensation received pursuant to any such void contract. Those fees and compensation shall be recoverable as additional civil penalties under Chapter 4 (commencing with Section 17000) or Chapter 5 (commencing with Section 17200) of Division 7 of the Business and Professions Code. The judgment may also include an order prohibiting the person from further participating in any manner in the entity in which that person directly or indirectly owned or operated for a time period that the court deems appropriate. For the purpose of this section, “operated” means participated in the management, direction, or control of the entity.
 
 (c) Notwithstanding Section 17206 or any other provision of law, any fees recovered pursuant to subdivision (b) in an action involving professional services related to the provision of workers’ compensation shall be allocated as follows: if the action is brought by the Attorney General, one-half of the penalty collected shall be paid to the State General Fund, and one-half of the penalty collected shall be paid to the Workers’ Compensation Fraud Account in the Insurance Fund; if the action is brought by a district attorney, one-half of the penalty collected shall be paid to the treasurer of the county in which the judgment was entered, and one-half of the penalty collected shall be paid to the Workers’ Compensation Fraud Account in the Insurance Fund; if the action is brought by a city attorney or city prosecutor, one-half of the penalty collected shall be paid to the treasurer of the city in which the judgment was entered, and one-half of the penalty collected shall be paid to the Workers’ Compensation Fraud Account in the Insurance Fund. Moneys deposited into the Workers’ Compensation Fraud Account pursuant to this subdivision shall be used in the investigation and prosecution of workers’ compensation fraud, as appropriated by the Legislature.
 
@@ -938,7 +938,7 @@ A violation of [Section 3215][LAB 3215] is a public offense punishable upon a fi
 
 <a id="sec-3300"></a>
 
-##### [3300.](../../../src/law/us-ca/LAB/3300.xml "LAB3300.193790")
+##### [3300.](../../../src/law/us-ca/LAB/3300.xml "LAB3300.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3300.)
 
 As used in this division, “employer” means:
 
@@ -954,7 +954,7 @@ As used in this division, “employer” means:
 
 <a id="sec-3301"></a>
 
-##### [3301.](../../../src/law/us-ca/LAB/3301.xml "LAB3301.1981217")
+##### [3301.](../../../src/law/us-ca/LAB/3301.xml "LAB3301.1981217") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3301.)
 
 As used in this division, “employer” excludes the following:
 
@@ -968,7 +968,7 @@ The exclusions of this section do not exclude any person or organization from th
 
 <a id="sec-3302"></a>
 
-##### [3302.](../../../src/law/us-ca/LAB/3302.xml "LAB3302.200210981")
+##### [3302.](../../../src/law/us-ca/LAB/3302.xml "LAB3302.200210981") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3302.)
 
 (a) (1) When a licensed contractor enters an agreement with a temporary employment agency, employment referral service, labor contractor, or other similar entity for the entity to supply the contractor with an individual to perform acts or contracts for which the contractor’s license is required under Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code and the licensed contractor is responsible for supervising the employee’s work, the temporary employment agency, employment referral service, labor contractor, or other similar entity shall pay workers’ compensation premiums based on the contractor’s experience modification rating.
 
@@ -982,7 +982,7 @@ The exclusions of this section do not exclude any person or organization from th
 
 (b) The temporary employment agency, employment referral service, labor contractor, or other similar entity supplying the individual under the conditions specified in subdivision (a) shall be solely responsible for the individual’s workers’ compensation, as specified in subdivision (a).
 
-(c) Nothing in this section is intended to change existing law in effect on December 31, 2002, as it relates to the sole remedy provisions of this division and the special employer provisions of [Section 11663 of the Insurance Code][INS 11663].
+(c) Nothing in this section is intended to change existing law in effect on December 31, 2002, as it relates to the sole remedy provisions of this division and the special employer provisions of Section 11663 of the Insurance Code.
 
 (d) A licensed contractor that is using a temporary worker supplied pursuant to subdivision (a) shall notify the temporary employment agency, employment referral service, labor contractor, or other similar entity that supplied that temporary worker when either of the following occurs:
 
@@ -1002,7 +1002,7 @@ The exclusions of this section do not exclude any person or organization from th
 
 <a id="sec-3350"></a>
 
-##### [3350.](../../../src/law/us-ca/LAB/3350.xml "LAB3350.193790")
+##### [3350.](../../../src/law/us-ca/LAB/3350.xml "LAB3350.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3350.)
 
 Unless the context otherwise requires, the definitions set forth in this article shall govern the construction and meaning of the terms and phrases used in this division.
 
@@ -1010,7 +1010,7 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 <a id="sec-3351"></a>
 
-##### [3351.](../../../src/law/us-ca/LAB/3351.xml "LAB3351.20231331")
+##### [3351.](../../../src/law/us-ca/LAB/3351.xml "LAB3351.20231331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3351.)
 
 “Employee” means every person in the service of an employer under any appointment or contract of hire or apprenticeship, express or implied, oral or written, whether lawfully or unlawfully employed, and includes:
 
@@ -1028,7 +1028,7 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 (g) A person who holds the power to revoke a trust, with respect to shares of a private corporation held in trust or general partnership or limited liability company interests held in trust. To the extent that this person is deemed to be an employee described in subdivision (c) or (f), as applicable, the person may also elect to be excluded from coverage as described in subdivision (c) or (f), as applicable, if that person otherwise meets the criteria for exclusion, as described in [Section 3352][LAB 3352].
 
-(h) A person committed to a state hospital facility under the State Department of State Hospitals, as defined in [Section 4100 of the Welfare and Institutions Code][WIC 4100], while engaged in and assigned work in a vocation rehabilitation program, including a sheltered workshop.
+(h) A person committed to a state hospital facility under the State Department of State Hospitals, as defined in Section 4100 of the Welfare and Institutions Code, while engaged in and assigned work in a vocation rehabilitation program, including a sheltered workshop.
 
 (i) Beginning on July 1, 2020, any individual who is an employee pursuant to [Section 2775][LAB 2775]. This subdivision shall not apply retroactively.
 
@@ -1036,13 +1036,13 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 <a id="sec-3351.5"></a>
 
-##### [3351.5.](../../../src/law/us-ca/LAB/3351.5.xml "LAB3351.5.198213321")
+##### [3351.5.](../../../src/law/us-ca/LAB/3351.5.xml "LAB3351.5.198213321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3351.5.)
 
 “Employee” includes:
 
 (a) Any person whose employment training is arranged by the State Department of Rehabilitation with any employer. Such person shall be deemed an employee of such employer for workers’ compensation purposes; provided that, the department shall bear the full amount of any additional workers’ compensation insurance premium expense incurred by the employer due to the provisions of this section.
 
-(b) Any person defined in subdivision (d) of [Section 3351][LAB 3351] who performs domestic service comprising in-home supportive services under Article 7 (commencing with Section 12300), Chapter 3, Part 3, Division 9 of the Welfare and Institutions Code. For purposes of [Section 3352][LAB 3352], such person shall be deemed an employee of the recipient of such services for workers’ compensation purposes if the state or county makes or provides for direct payment to such person or to the recipient of in-home supportive services for the purchase of services, subject to the provisions of [Section 12302.2 of the Welfare and Institutions Code][WIC 12302.2].
+(b) Any person defined in subdivision (d) of [Section 3351][LAB 3351] who performs domestic service comprising in-home supportive services under Article 7 (commencing with Section 12300), Chapter 3, Part 3, Division 9 of the Welfare and Institutions Code. For purposes of [Section 3352][LAB 3352], such person shall be deemed an employee of the recipient of such services for workers’ compensation purposes if the state or county makes or provides for direct payment to such person or to the recipient of in-home supportive services for the purchase of services, subject to the provisions of Section 12302.2 of the Welfare and Institutions Code.
 
 (c) Any person while engaged by contract for the creation of a specially ordered or commissioned work of authorship in which the parties expressly agree in a written instrument signed by them that the work shall be considered a work made for hire, as defined in Section 101 of Title 17 of the United States Code, and the ordering or commissioning party obtains ownership of all the rights comprised in the copyright in the work.
 
@@ -1050,7 +1050,7 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 <a id="sec-3352"></a>
 
-##### [3352.](../../../src/law/us-ca/LAB/3352.xml "LAB3352.20177704")
+##### [3352.](../../../src/law/us-ca/LAB/3352.xml "LAB3352.20177704") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3352.)
 
 (a) “Employee,” excludes the following:
 
@@ -1080,13 +1080,13 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 (11) A student participating as an athlete in amateur sporting events sponsored by a public agency or public or private nonprofit college, university, or school, who does not receive remuneration for the participation, other than the use of athletic equipment, uniforms, transportation, travel, meals, lodgings, scholarships, grants-in-aid, or other expenses incidental thereto.
 
-(12) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to paragraph (4) of subdivision (a) of [Section 832.6 of the Penal Code][PEN 832.6].
+(12) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to paragraph (4) of subdivision (a) of Section 832.6 of the Penal Code.
 
-(13) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to subdivision (a) of [Section 830.39 of the Penal Code][PEN 830.39].
+(13) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to subdivision (a) of Section 830.39 of the Penal Code.
 
 (14) A person, other than a regular employee, performing services as a sports official for an entity sponsoring an intercollegiate or interscholastic sports event, or any person performing services as a sports official for a public agency, public entity, or a private nonprofit organization, which public agency, public entity, or private nonprofit organization sponsors an amateur sports event. For purposes of this subdivision, “sports official” includes an umpire, referee, judge, scorekeeper, timekeeper, or other person who is a neutral participant in a sports event.
 
-(15) A person who is an owner-builder, as defined in subdivision (a) of [Section 50692 of the Health and Safety Code][HSC 50692], who is participating in a mutual self-help housing program, as defined in [Section 50087 of the Health and Safety Code][HSC 50087], sponsored by a nonprofit corporation.
+(15) A person who is an owner-builder, as defined in subdivision (a) of Section 50692 of the Health and Safety Code, who is participating in a mutual self-help housing program, as defined in Section 50087 of the Health and Safety Code, sponsored by a nonprofit corporation.
 
 (16) (A) (i) An officer or member of the board of directors, as described in subdivision (c) of [Section 3351][LAB 3351], if he or she owns at least 10 percent of the issued and outstanding stock of the corporation, or at least 1 percent of the issued and outstanding stock of the corporation if that officer’s or member’s parent, grandparent, sibling, spouse, or child owns at least 10 percent of the issued and outstanding stock of the corporation and that officer or member is covered by a health insurance policy or a health care service plan, and executes a written waiver of his or her rights under this chapter stating under penalty of perjury that the person is a qualifying officer or director. The waiver shall be effective upon the date of receipt and acceptance by the corporation’s insurance carrier. The insurance carrier, with the consent of the individual executing the waiver, may elect to backdate the acceptance of the waiver up to 15 days prior to the date of receipt of the waiver. The insurance carrier, insurance agent, or insurance broker is not required to investigate, verify, or confirm the accuracy of the facts contained in the waiver. There is a conclusive presumption that a person who executes a waiver pursuant to this subdivision is not covered by workers’ compensation benefits.
 
@@ -1098,7 +1098,7 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 (B) A written waiver that is executed pursuant to this paragraph, including, but not limited to, a written waiver that was executed prior to January 1, 2017, and is accepted by the insurance carrier on or before December 31, 2017, may be deemed to be accepted by the insurance carrier as of January 1, 2017. The written waiver shall remain in effect until the general partner provides the partnership’s insurance carrier or the managing member provides the limited liability company’s insurance carrier with a written withdrawal of the waiver.
 
-(18) (A) (i) An owner of a professional corporation, as defined in [Section 13401 of the Corporations Code][CORP 13401], who is a practitioner rendering the professional services for which the professional corporation is organized and who executes a document, in writing and under penalty of perjury, both waiving his or her rights under this chapter and stating that he or she is covered by a health insurance policy or a health care service plan. The owner shall provide a copy of the waiver to all other owners of the professional corporation and the professional corporation shall keep a copy of the waiver on file. The waiver is effective upon the date of receipt and acceptance by the professional corporation’s insurance carrier. The insurance carrier, with the consent of the individual executing the waiver, may elect to backdate the acceptance of the waiver up to 15 days prior to the date of receipt of the waiver. The insurance carrier, insurance agent, or insurance broker is not required to investigate, verify, or confirm the accuracy of the facts contained in the waiver. There is a conclusive presumption that a person who executes a waiver pursuant to this subdivision is not covered by workers’ compensation benefits.
+(18) (A) (i) An owner of a professional corporation, as defined in Section 13401 of the Corporations Code, who is a practitioner rendering the professional services for which the professional corporation is organized and who executes a document, in writing and under penalty of perjury, both waiving his or her rights under this chapter and stating that he or she is covered by a health insurance policy or a health care service plan. The owner shall provide a copy of the waiver to all other owners of the professional corporation and the professional corporation shall keep a copy of the waiver on file. The waiver is effective upon the date of receipt and acceptance by the professional corporation’s insurance carrier. The insurance carrier, with the consent of the individual executing the waiver, may elect to backdate the acceptance of the waiver up to 15 days prior to the date of receipt of the waiver. The insurance carrier, insurance agent, or insurance broker is not required to investigate, verify, or confirm the accuracy of the facts contained in the waiver. There is a conclusive presumption that a person who executes a waiver pursuant to this subdivision is not covered by workers’ compensation benefits.
 
 (ii) A written waiver that is executed pursuant to this subparagraph and is accepted by the insurance carrier on or before December 31, 2017, may be deemed to be accepted by the insurance carrier as of January 1, 2017. The written waiver shall remain in effect until the owner provides the professional corporation’s insurance carrier with a written withdrawal of the waiver.
 
@@ -1118,7 +1118,7 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 <a id="sec-3352.94"></a>
 
-##### [3352.94.](../../../src/law/us-ca/LAB/3352.94.xml "LAB3352.94.19511440")
+##### [3352.94.](../../../src/law/us-ca/LAB/3352.94.xml "LAB3352.94.19511440") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3352.94.)
 
 “Employee” excludes a disaster service worker while performing services as a disaster service worker except as provided in Chapter 10 of this part. “Employee” excludes any unregistered person performing like services as a disaster service worker without pay or other consideration, except as provided by [Section 3211.92 of this code][LAB 3211.92].
 
@@ -1126,7 +1126,7 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 <a id="sec-3353"></a>
 
-##### [3353.](../../../src/law/us-ca/LAB/3353.xml "LAB3353.193790")
+##### [3353.](../../../src/law/us-ca/LAB/3353.xml "LAB3353.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3353.)
 
 “Independent contractor” means any person who renders service for a specified recompense for a specified result, under the control of his principal as to the result of his work only and not as to the means by which such result is accomplished.
 
@@ -1134,7 +1134,7 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 <a id="sec-3354"></a>
 
-##### [3354.](../../../src/law/us-ca/LAB/3354.xml "LAB3354.197717")
+##### [3354.](../../../src/law/us-ca/LAB/3354.xml "LAB3354.197717") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3354.)
 
 Employers of employees defined by subdivision (d) of [Section 3351][LAB 3351] shall not be subject to the provisions of Sections 3710, 3710.1, 3710.2, 3711, 3712, and 3722, or any other penalty provided by law, for failure to secure the payment of compensation for such employees.
 
@@ -1144,7 +1144,7 @@ This section shall not apply to employers of employees specified in subdivision 
 
 <a id="sec-3355"></a>
 
-##### [3355.](../../../src/law/us-ca/LAB/3355.xml "LAB3355.197717")
+##### [3355.](../../../src/law/us-ca/LAB/3355.xml "LAB3355.197717") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3355.)
 
 As used in subdivision (d) of [Section 3351][LAB 3351], the term “course of trade, business, profession, or occupation” includes all services tending toward the preservation, maintenance, or operation of the business, business premises, or business property of the employer.
 
@@ -1152,7 +1152,7 @@ As used in subdivision (d) of [Section 3351][LAB 3351], the term “course of tr
 
 <a id="sec-3356"></a>
 
-##### [3356.](../../../src/law/us-ca/LAB/3356.xml "LAB3356.197717")
+##### [3356.](../../../src/law/us-ca/LAB/3356.xml "LAB3356.197717") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3356.)
 
 As used in subdivision (d) of [Section 3351][LAB 3351] and in [Section 3355][LAB 3355], the term “trade, business, profession, or occupation” includes any undertaking actually engaged in by the employer with some degree of regularity, irrespective of the trade name, articles of incorporation, or principal business of the employer.
 
@@ -1160,7 +1160,7 @@ As used in subdivision (d) of [Section 3351][LAB 3351] and in [Section 3355][LAB
 
 <a id="sec-3357"></a>
 
-##### [3357.](../../../src/law/us-ca/LAB/3357.xml "LAB3357.193790")
+##### [3357.](../../../src/law/us-ca/LAB/3357.xml "LAB3357.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3357.)
 
 Any person rendering service for another, other than as an independent contractor, or unless expressly excluded herein, is presumed to be an employee.
 
@@ -1168,7 +1168,7 @@ Any person rendering service for another, other than as an independent contracto
 
 <a id="sec-3358"></a>
 
-##### [3358.](../../../src/law/us-ca/LAB/3358.xml "LAB3358.193790")
+##### [3358.](../../../src/law/us-ca/LAB/3358.xml "LAB3358.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3358.)
 
 Watchmen for nonindustrial establishments, paid by subscription by several persons, are not employees under this division. In other cases where watchmen, paid by subscription by several persons, have at the time of the injury sustained by them taken out and maintained in force insurance upon themselves as self-employing persons, conferring benefits equal to those conferred by this division, the employer is not liable under this division.
 
@@ -1176,7 +1176,7 @@ Watchmen for nonindustrial establishments, paid by subscription by several perso
 
 <a id="sec-3360"></a>
 
-##### [3360.](../../../src/law/us-ca/LAB/3360.xml "LAB3360.193790")
+##### [3360.](../../../src/law/us-ca/LAB/3360.xml "LAB3360.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3360.)
 
 Workmen associating themselves under a partnership agreement, the principal purpose of which is the performance of the labor on a particular piece of work are employees of the person having such work executed. In respect to injuries which occur while such workmen maintain in force insurance in an insurer, insuring to themselves and all persons employed by them benefits identical with those conferred by this division the person for whom such work is to be done is not liable as an employer under this division.
 
@@ -1184,7 +1184,7 @@ Workmen associating themselves under a partnership agreement, the principal purp
 
 <a id="sec-3361"></a>
 
-##### [3361.](../../../src/law/us-ca/LAB/3361.xml "LAB3361.19841143")
+##### [3361.](../../../src/law/us-ca/LAB/3361.xml "LAB3361.19841143") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3361.)
 
 Each member registered as an active firefighting member of any regularly organized volunteer fire department, having official recognition, and full or partial support of the government of the county, city, town, or district in which the volunteer fire department is located, is an employee of that county, city, town, or district for the purposes of this division, and is entitled to receive compensation from the county, city, town or district in accordance with the provisions thereof.
 
@@ -1192,7 +1192,7 @@ Each member registered as an active firefighting member of any regularly organiz
 
 <a id="sec-3361.5"></a>
 
-##### [3361.5.](../../../src/law/us-ca/LAB/3361.5.xml "LAB3361.5.1982454134")
+##### [3361.5.](../../../src/law/us-ca/LAB/3361.5.xml "LAB3361.5.1982454134") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3361.5.)
 
 Notwithstanding [Section 3351][LAB 3351], a volunteer, unsalaried person authorized by the governing board of a recreation and park district to perform volunteer services for the district shall, upon the adoption of a resolution of the governing board of the district so declaring, be deemed an employee of the district for the purposes of this division and shall be entitled to the workers’ compensation benefits provided by this division for any injury sustained by him or her while engaged in the performance of any service under the direction and control of the governing board of the recreation and park district.
 
@@ -1200,7 +1200,7 @@ Notwithstanding [Section 3351][LAB 3351], a volunteer, unsalaried person authori
 
 <a id="sec-3362"></a>
 
-##### [3362.](../../../src/law/us-ca/LAB/3362.xml "LAB3362.19591650")
+##### [3362.](../../../src/law/us-ca/LAB/3362.xml "LAB3362.19591650") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3362.)
 
 Each male or female member registered as an active policeman or policewoman of any regularly organized police department having official recognition and full or partial support of the government of the county, city, town or district in which such police department is located, shall, upon the adoption of a resolution by the governing body of the county, city, town or district so declaring, be deemed an employee of such county, city, town or district for the purpose of this division and shall be entitled to receive compensation from such county, city, town or district in accordance with the provisions thereof.
 
@@ -1208,7 +1208,7 @@ Each male or female member registered as an active policeman or policewoman of a
 
 <a id="sec-3362.5"></a>
 
-##### [3362.5.](../../../src/law/us-ca/LAB/3362.5.xml "LAB3362.5.198989225.5")
+##### [3362.5.](../../../src/law/us-ca/LAB/3362.5.xml "LAB3362.5.198989225.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3362.5.)
 
 Whenever any qualified person is deputized or appointed by the proper authority as a reserve or auxiliary sheriff or city police officer, a deputy sheriff, or a reserve police officer of a regional park district or a transit district, and is assigned specific police functions by that authority, the person is an employee of the county, city, city and county, town, or district for the purposes of this division while performing duties as a peace officer if the person is not performing services as a disaster service worker for purposes of Chapter 10 (commencing with [Section 4351][LAB 4351]).
 
@@ -1216,7 +1216,7 @@ Whenever any qualified person is deputized or appointed by the proper authority 
 
 <a id="sec-3363"></a>
 
-##### [3363.](../../../src/law/us-ca/LAB/3363.xml "LAB3363.19611394")
+##### [3363.](../../../src/law/us-ca/LAB/3363.xml "LAB3363.19611394") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3363.)
 
 Each member registered with the Department of Fish and Game as an active member of the reserve fish and game warden program of the department is an employee of the department for the purposes of this division, and is entitled to receive compensation from the department in accordance with the provisions thereof.
 
@@ -1224,7 +1224,7 @@ Each member registered with the Department of Fish and Game as an active member 
 
 <a id="sec-3363.5"></a>
 
-##### [3363.5.](../../../src/law/us-ca/LAB/3363.5.xml "LAB3363.5.197976")
+##### [3363.5.](../../../src/law/us-ca/LAB/3363.5.xml "LAB3363.5.197976") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3363.5.)
 
 (a) Notwithstanding Sections 3351, 3352, and 3357, a person who performs voluntary service without pay for a public agency, as designated and authorized by the governing body of the agency or its designee, shall, upon adoption of a resolution by the governing body of the agency so declaring, be deemed to be an employee of the agency for purposes of this division while performing such service.
 
@@ -1234,7 +1234,7 @@ Each member registered with the Department of Fish and Game as an active member 
 
 <a id="sec-3363.6"></a>
 
-##### [3363.6.](../../../src/law/us-ca/LAB/3363.6.xml "LAB3363.6.197976")
+##### [3363.6.](../../../src/law/us-ca/LAB/3363.6.xml "LAB3363.6.197976") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3363.6.)
 
 (a) Notwithstanding Sections 3351, 3352, and 3357, a person who performs voluntary service without pay for a private, nonprofit organization, as designated and authorized by the board of directors of the organization, shall, when the board of directors of the organization, in its sole discretion, so declares in writing and prior to the injury, be deemed an employee of the organization for purposes of this division while performing such service.
 
@@ -1246,7 +1246,7 @@ Each member registered with the Department of Fish and Game as an active member 
 
 <a id="sec-3364"></a>
 
-##### [3364.](../../../src/law/us-ca/LAB/3364.xml "LAB3364.20177705")
+##### [3364.](../../../src/law/us-ca/LAB/3364.xml "LAB3364.20177705") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3364.)
 
 Notwithstanding paragraph (3) of subdivision (a) of [Section 3352][LAB 3352], a volunteer, unsalaried member of a sheriff’s reserve in any county who is not deemed an employee of the county under [Section 3362.5][LAB 3362.5], shall, upon the adoption of a resolution of the board of supervisors declaring that the member is deemed an employee of the county for the purposes of this division, be entitled to the workers’ compensation benefits provided by this division for any injury sustained by him or her while engaged in the performance of any active law enforcement service under the direction and control of the sheriff.
 
@@ -1254,7 +1254,7 @@ Notwithstanding paragraph (3) of subdivision (a) of [Section 3352][LAB 3352], a 
 
 <a id="sec-3364.5"></a>
 
-##### [3364.5.](../../../src/law/us-ca/LAB/3364.5.xml "LAB3364.5.19681146")
+##### [3364.5.](../../../src/law/us-ca/LAB/3364.5.xml "LAB3364.5.19681146") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3364.5.)
 
 Notwithstanding [Section 3351 of the Labor Code][LAB 3351], a volunteer, unsalaried person authorized by the governing board of a school district or the county superintendent of schools to perform volunteer services for the school district or the county superintendent shall, upon the adoption of a resolution of the governing board of the school district or the county board of education so declaring, be deemed an employee of the district or the county superintendent for the purposes of this division and shall be entitled to the workmen’s compensation benefits provided by this division for any injury sustained by him while engaged in the performance of any service under the direction and control of the governing board of the school district or the county superintendent.
 
@@ -1262,7 +1262,7 @@ Notwithstanding [Section 3351 of the Labor Code][LAB 3351], a volunteer, unsalar
 
 <a id="sec-3364.55"></a>
 
-##### [3364.55.](../../../src/law/us-ca/LAB/3364.55.xml "LAB3364.55.19761347")
+##### [3364.55.](../../../src/law/us-ca/LAB/3364.55.xml "LAB3364.55.19761347") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3364.55.)
 
 A ward of the juvenile court engaged in rehabilitative work without pay, under an assignment by order of the juvenile court to a work project on public property within the jurisdiction of any governmental entity, including the federal government, shall, upon the adoption of a resolution of the board of supervisors declaring that such ward is deemed an employee of the county for purposes of this division, be entitled to the workers’ compensation benefits provided by this division for injury sustained while in the performance of such assigned work project, provided:
 
@@ -1274,9 +1274,9 @@ A ward of the juvenile court engaged in rehabilitative work without pay, under a
 
 <a id="sec-3364.6"></a>
 
-##### [3364.6.](../../../src/law/us-ca/LAB/3364.6.xml "LAB3364.6.1976428")
+##### [3364.6.](../../../src/law/us-ca/LAB/3364.6.xml "LAB3364.6.1976428") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3364.6.)
 
-Notwithstanding Sections 3351 and 3352, juvenile traffic offenders pursuant to [Section 564 of the Welfare and Institutions Code][WIC 564], or juvenile probationers pursuant to subdivision (a) of [Section 725 of the Welfare and Institutions Code][WIC 725], engaged in rehabilitative work without pay, under an assignment by order of the juvenile court to a work project on public property within the jurisdiction of any governmental entity, including the federal government, shall, upon the adoption of a resolution of the board of supervisors declaring that such traffic offenders or probationers, or both such groups, shall be deemed employees of the county for purposes of this division, be entitled to the workers’ compensation benefits provided by this division for injury sustained while in the performance of such assigned work project, provided:
+Notwithstanding Sections 3351 and 3352, juvenile traffic offenders pursuant to Section 564 of the Welfare and Institutions Code, or juvenile probationers pursuant to subdivision (a) of Section 725 of the Welfare and Institutions Code, engaged in rehabilitative work without pay, under an assignment by order of the juvenile court to a work project on public property within the jurisdiction of any governmental entity, including the federal government, shall, upon the adoption of a resolution of the board of supervisors declaring that such traffic offenders or probationers, or both such groups, shall be deemed employees of the county for purposes of this division, be entitled to the workers’ compensation benefits provided by this division for injury sustained while in the performance of such assigned work project, provided:
 
 (a) That such traffic offender or probationer shall not be entitled to any temporary disability indemnity benefits.
 
@@ -1286,7 +1286,7 @@ Notwithstanding Sections 3351 and 3352, juvenile traffic offenders pursuant to [
 
 <a id="sec-3364.7"></a>
 
-##### [3364.7.](../../../src/law/us-ca/LAB/3364.7.xml "LAB3364.7.198414554")
+##### [3364.7.](../../../src/law/us-ca/LAB/3364.7.xml "LAB3364.7.198414554") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3364.7.)
 
 Notwithstanding Sections 3351 and 3352, a ward of the juvenile court committed to a regional youth educational facility pursuant to Article 24.5 (commencing with Section 894), engaged in rehabilitative work without pay on public property within the jurisdiction of any governmental entity, including the federal government, shall, upon the adoption of a resolution of the board of supervisors declaring that such wards shall be deemed employees of the county for purposes of this division, be entitled to the workers’ compensation benefits provided by this division for injury sustained while in the performance of such public work project, provided:
 
@@ -1298,7 +1298,7 @@ Notwithstanding Sections 3351 and 3352, a ward of the juvenile court committed t
 
 <a id="sec-3365"></a>
 
-##### [3365.](../../../src/law/us-ca/LAB/3365.xml "LAB3365.19761347")
+##### [3365.](../../../src/law/us-ca/LAB/3365.xml "LAB3365.19761347") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3365.)
 
 For the purposes of this division:
 
@@ -1312,43 +1312,43 @@ For the purposes of this division:
 
 <a id="sec-3366"></a>
 
-##### [3366.](../../../src/law/us-ca/LAB/3366.xml "LAB3366.19895943")
+##### [3366.](../../../src/law/us-ca/LAB/3366.xml "LAB3366.19895943") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3366.)
 
 (a) For the purposes of this division, each person engaged in the performance of active law enforcement service as part of the posse comitatus or power of the county, and each person (other than an independent contractor or an employee of an independent contractor) engaged in assisting any peace officer in active law enforcement service at the request of such peace officer, is deemed to be an employee of the public entity that he or she is serving or assisting in the enforcement of the law, and is entitled to receive compensation from the public entity in accordance with the provisions of this division.
 
 (b) Nothing in this section shall be construed to provide workers’ compensation benefits to a person who is any of the following:
 
-(1) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to paragraph (4) of subdivision (a) of [Section 832.6 of the Penal Code][PEN 832.6].
+(1) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to paragraph (4) of subdivision (a) of Section 832.6 of the Penal Code.
 
-(2) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Motor Vehicles and Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to subdivision (a) of [Section 830.32 of the Penal Code][PEN 830.32].
+(2) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Motor Vehicles and Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to subdivision (a) of Section 830.32 of the Penal Code.
 
 <p class="history">Amended by Stats. 1989, Ch. 594, Sec. 3.</p>
 
 <a id="sec-3367"></a>
 
-##### [3367.](../../../src/law/us-ca/LAB/3367.xml "LAB3367.19895944")
+##### [3367.](../../../src/law/us-ca/LAB/3367.xml "LAB3367.19895944") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3367.)
 
 (a) For purposes of this division any person voluntarily rendering technical assistance to a public entity to prevent a fire, explosion, or other hazardous occurrence, at the request of a duly authorized fire or law enforcement officer of that public entity is deemed an employee of the public entity to whom the technical assistance was rendered, and is entitled to receive compensation benefits in accordance with the provisions of this division. Rendering technical assistance shall include the time that person is traveling to, or returning from, the location of the potentially hazardous condition for which he or she has been requested to volunteer his or her assistance.
 
 (b) Nothing in this section shall be construed to provide workers’ compensation benefits to a person who is any of the following:
 
-(1) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to paragraph (4) of subdivision (a) of [Section 832.6 of the Penal Code][PEN 832.6].
+(1) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to paragraph (4) of subdivision (a) of Section 832.6 of the Penal Code.
 
-(2) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Motor Vehicles and Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to subdivision (a) of [Section 830.32 of the Penal Code][PEN 830.32].
+(2) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Motor Vehicles and Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to subdivision (a) of Section 830.32 of the Penal Code.
 
 <p class="history">Amended by Stats. 1989, Ch. 594, Sec. 4.</p>
 
 <a id="sec-3368"></a>
 
-##### [3368.](../../../src/law/us-ca/LAB/3368.xml "LAB3368.19985411")
+##### [3368.](../../../src/law/us-ca/LAB/3368.xml "LAB3368.19985411") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3368.)
 
-Notwithstanding any provision of this code or the Education Code to the contrary, the school district, county superintendent of schools, or any school administered by the State Department of Education under whose supervision work experience education, cooperative vocational education, or community classrooms, as defined by regulations adopted by the Superintendent of Public Instruction, or student apprenticeship programs registered by the Division of Apprenticeship Standards for registered student apprentices, are provided, shall be considered the employer under Division 4 (commencing with [Section 3200][LAB 3200]) of persons receiving this training unless the persons during the training are being paid a cash wage or salary by a private employer. However, in the case of students being paid a cash wage or salary by a private employer in supervised work experience education or cooperative vocational education, or in the case of registered student apprentices, the school district, county superintendent of schools, or any school administered by the State Department of Education may elect to provide workers’ compensation coverage, unless the person or firm under whom the persons are receiving work experience or occupational training elects to provide workers’ compensation coverage. If the school district or other educational agency elects to provide workers’ compensation coverage for students being paid a cash wage or salary by a private employer in supervised work experience education or cooperative vocational education, it may only be for a transitional period not to exceed three months. A registered student apprentice is a registered apprentice who is (1) at least 16 years of age, (2) a full-time high school student in the 10th, 11th, or 12th grade, and (3) in an apprenticeship program for registered student apprentices registered with the Division of Apprenticeship Standards. An apprentice, while attending related and supplemental instruction classes, shall be considered to be in the employ of the apprentice’s employer and not subject to this section, unless the apprentice is unemployed. Whenever this work experience education, cooperative vocational education, community classroom education, or student apprenticeship program registered by the Division of Apprenticeship Standards for registered student apprentices, is under the supervision of a regional occupational center or program operated by two or more school districts pursuant to [Section 52301 of the Education Code][EDC 52301], the district of residence of the persons receiving the training shall be deemed the employer for the purposes of this section.
+Notwithstanding any provision of this code or the Education Code to the contrary, the school district, county superintendent of schools, or any school administered by the State Department of Education under whose supervision work experience education, cooperative vocational education, or community classrooms, as defined by regulations adopted by the Superintendent of Public Instruction, or student apprenticeship programs registered by the Division of Apprenticeship Standards for registered student apprentices, are provided, shall be considered the employer under Division 4 (commencing with [Section 3200][LAB 3200]) of persons receiving this training unless the persons during the training are being paid a cash wage or salary by a private employer. However, in the case of students being paid a cash wage or salary by a private employer in supervised work experience education or cooperative vocational education, or in the case of registered student apprentices, the school district, county superintendent of schools, or any school administered by the State Department of Education may elect to provide workers’ compensation coverage, unless the person or firm under whom the persons are receiving work experience or occupational training elects to provide workers’ compensation coverage. If the school district or other educational agency elects to provide workers’ compensation coverage for students being paid a cash wage or salary by a private employer in supervised work experience education or cooperative vocational education, it may only be for a transitional period not to exceed three months. A registered student apprentice is a registered apprentice who is (1) at least 16 years of age, (2) a full-time high school student in the 10th, 11th, or 12th grade, and (3) in an apprenticeship program for registered student apprentices registered with the Division of Apprenticeship Standards. An apprentice, while attending related and supplemental instruction classes, shall be considered to be in the employ of the apprentice’s employer and not subject to this section, unless the apprentice is unemployed. Whenever this work experience education, cooperative vocational education, community classroom education, or student apprenticeship program registered by the Division of Apprenticeship Standards for registered student apprentices, is under the supervision of a regional occupational center or program operated by two or more school districts pursuant to Section 52301 of the Education Code, the district of residence of the persons receiving the training shall be deemed the employer for the purposes of this section.
 
 <p class="history">Amended by Stats. 1998, Ch. 541, Sec. 1.   Effective January 1, 1999.</p>
 
 <a id="sec-3369"></a>
 
-##### [3369.](../../../src/law/us-ca/LAB/3369.xml "LAB3369.1974966")
+##### [3369.](../../../src/law/us-ca/LAB/3369.xml "LAB3369.1974966") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3369.)
 
 The inclusion of any person or groups of persons within the coverage of this division shall not cause any such person or group of persons to be within the coverage of any other statute unless any other such statute expressly so provides.
 
@@ -1356,7 +1356,7 @@ The inclusion of any person or groups of persons within the coverage of this div
 
 <a id="sec-3370"></a>
 
-##### [3370.](../../../src/law/us-ca/LAB/3370.xml "LAB3370.19944973")
+##### [3370.](../../../src/law/us-ca/LAB/3370.xml "LAB3370.19944973") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3370.)
 
 (a) Each inmate of a state penal or correctional institution shall be entitled to the workers’ compensation benefits provided by this division for injury arising out of and in the course of assigned employment and for the death of the inmate if the injury proximately causes death, subject to all of the following conditions:
 
@@ -1392,7 +1392,7 @@ For purposes of this subdivision, “dependents” means the inmate’s spouse o
 
 <a id="sec-3370.1"></a>
 
-##### [3370.1.](../../../src/law/us-ca/LAB/3370.1.xml "LAB3370.1.20193834")
+##### [3370.1.](../../../src/law/us-ca/LAB/3370.1.xml "LAB3370.1.20193834") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3370.1.)
 
 (a) Each patient in a State Department of State Hospital facility shall be entitled to the workers’ compensation benefits provided by this division for injury arising out of and in the course of a vocational rehabilitation program work assignment, including a sheltered workshop work assignment, and for the death of the patient if the injury proximately causes death, subject to all of the following conditions:
 
@@ -1400,9 +1400,9 @@ For purposes of this subdivision, “dependents” means the inmate’s spouse o
 
 (2) The patient shall not be entitled to any temporary disability indemnity benefits while committed in a state hospital facility or reincarcerated in a city or county jail or state penal or correctional institution.
 
-(3) Benefits shall not be paid to a patient while the patient is committed in a state hospital facility. The period of benefit payment shall instead commence upon release from a state hospital. If a patient who has been released from a state hospital facility, and has been receiving benefits under this section, is recommitted to a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under [Section 4100 of the Welfare and Institutions Code][WIC 4100], or if the patient is reincarcerated in a city or county jail or state penal or correctional institution, the benefits shall cease immediately upon the patient’s recommitment or reincarceration and shall not be paid for the duration of the recommitment or reincarceration.
+(3) Benefits shall not be paid to a patient while the patient is committed in a state hospital facility. The period of benefit payment shall instead commence upon release from a state hospital. If a patient who has been released from a state hospital facility, and has been receiving benefits under this section, is recommitted to a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under Section 4100 of the Welfare and Institutions Code, or if the patient is reincarcerated in a city or county jail or state penal or correctional institution, the benefits shall cease immediately upon the patient’s recommitment or reincarceration and shall not be paid for the duration of the recommitment or reincarceration.
 
-(4) This section shall not be construed to provide for the payment to a patient, upon release from a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under [Section 4100 of the Welfare and Institutions Code][WIC 4100], or upon release from incarceration, of temporary disability benefits that were not paid due to the prohibition of paragraph (2).
+(4) This section shall not be construed to provide for the payment to a patient, upon release from a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under Section 4100 of the Welfare and Institutions Code, or upon release from incarceration, of temporary disability benefits that were not paid due to the prohibition of paragraph (2).
 
 (5) In determining temporary and permanent disability indemnity benefits for the patient, the average weekly earnings shall be taken at not more than the minimum amount set forth in [Section 4453][LAB 4453].
 
@@ -1418,7 +1418,7 @@ For purposes of this subdivision, “dependents” means the inmate’s spouse o
 
 (c) Notwithstanding any other provision of this division, the State Department of State Hospitals shall provide medical care for its patients, which may include medical services at an outside facility.
 
-(d) (1) Paragraphs (2), (3), and (4) of subdivision (a) shall also be applicable to a patient who would otherwise be entitled to receive workers’ compensation benefits based on an injury sustained prior to their commitment to a state hospital facility. However, temporary and permanent disability benefits which, except for this subdivision, would otherwise be payable to a patient based on an injury sustained prior to commitment to a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under [Section 4100 of the Welfare and Institutions Code][WIC 4100], shall be paid to the dependents of the patient. If the patient has no dependents, the temporary disability benefits which, except for this subdivision, would otherwise be payable during the patient’s commitment shall be paid to the State Treasury to the credit of the Uninsured Employers Benefits Trust Fund, and the permanent disability benefits that would otherwise be payable during the patient’s commitment shall be held in trust for the patient by the State Department of State Hospitals during the period of commitment.
+(d) (1) Paragraphs (2), (3), and (4) of subdivision (a) shall also be applicable to a patient who would otherwise be entitled to receive workers’ compensation benefits based on an injury sustained prior to their commitment to a state hospital facility. However, temporary and permanent disability benefits which, except for this subdivision, would otherwise be payable to a patient based on an injury sustained prior to commitment to a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under Section 4100 of the Welfare and Institutions Code, shall be paid to the dependents of the patient. If the patient has no dependents, the temporary disability benefits which, except for this subdivision, would otherwise be payable during the patient’s commitment shall be paid to the State Treasury to the credit of the Uninsured Employers Benefits Trust Fund, and the permanent disability benefits that would otherwise be payable during the patient’s commitment shall be held in trust for the patient by the State Department of State Hospitals during the period of commitment.
 
 (2) For purposes of this subdivision, “dependents” means the patient’s spouse or children, including a patient’s former spouse due to divorce and the patient’s children from that marriage.
 
@@ -1428,7 +1428,7 @@ For purposes of this subdivision, “dependents” means the inmate’s spouse o
 
 <a id="sec-3371"></a>
 
-##### [3371.](../../../src/law/us-ca/LAB/3371.xml "LAB3371.19944975")
+##### [3371.](../../../src/law/us-ca/LAB/3371.xml "LAB3371.19944975") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3371.)
 
 If the issues are complex or if the inmate applicant requests, the Department of Corrections shall furnish a list of qualified workers’ compensation attorneys to permit the inmate applicant to choose an attorney to represent him or her before the appeals board.
 
@@ -1436,7 +1436,7 @@ If the issues are complex or if the inmate applicant requests, the Department of
 
 <a id="sec-3371.1"></a>
 
-##### [3371.1.](../../../src/law/us-ca/LAB/3371.1.xml "LAB3371.1.20193835")
+##### [3371.1.](../../../src/law/us-ca/LAB/3371.1.xml "LAB3371.1.20193835") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3371.1.)
 
 If the issues are complex or if the patient applicant requests, the State Department of State Hospitals shall furnish a list of qualified workers’ compensation attorneys to permit the patient applicant to choose an attorney to represent them before the workers’ compensation appeals board.
 
@@ -1450,7 +1450,7 @@ If the issues are complex or if the patient applicant requests, the State Depart
 
 <a id="sec-3501"></a>
 
-##### [3501.](../../../src/law/us-ca/LAB/3501.xml "LAB3501.20137861")
+##### [3501.](../../../src/law/us-ca/LAB/3501.xml "LAB3501.20137861") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3501.)
 
 (a) A child under the age of 18 years, or a child of any age found by any trier of fact, whether contractual, administrative, regulatory, or judicial, to be physically or mentally incapacitated from earning, shall be conclusively presumed to be wholly dependent for support upon a deceased employee-parent with whom that child is living at the time of injury resulting in death of the parent or for whose maintenance the parent was legally liable at the time of injury resulting in death of the parent.
 
@@ -1460,7 +1460,7 @@ If the issues are complex or if the patient applicant requests, the State Depart
 
 <a id="sec-3502"></a>
 
-##### [3502.](../../../src/law/us-ca/LAB/3502.xml "LAB3502.193790")
+##### [3502.](../../../src/law/us-ca/LAB/3502.xml "LAB3502.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3502.)
 
 In all other cases, questions of entire or partial dependency and questions as to who are dependents and the extent of their dependency shall be determined in accordance with the facts as they exist at the time of the injury of the employee.
 
@@ -1468,7 +1468,7 @@ In all other cases, questions of entire or partial dependency and questions as t
 
 <a id="sec-3503"></a>
 
-##### [3503.](../../../src/law/us-ca/LAB/3503.xml "LAB3503.20165063")
+##### [3503.](../../../src/law/us-ca/LAB/3503.xml "LAB3503.20165063") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3503.)
 
 No person is a dependent of any deceased employee unless in good faith a member of the family or household of the employee, or unless the person bears to the employee the relation of spouse, child, posthumous child, adopted child or stepchild, grandchild, father or mother, father-in-law or mother-in-law, grandfather or grandmother, brother or sister, uncle or aunt, brother-in-law or sister-in-law, or nephew or niece.
 
@@ -1482,7 +1482,7 @@ No person is a dependent of any deceased employee unless in good faith a member 
 
 <a id="sec-3550"></a>
 
-##### [3550.](../../../src/law/us-ca/LAB/3550.xml "LAB3550.2024871")
+##### [3550.](../../../src/law/us-ca/LAB/3550.xml "LAB3550.2024871") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3550.)
 
 (a) Every employer subject to the compensation provisions of this division shall post and keep posted in a conspicuous location frequented by employees, and where the notice may be easily read by employees during the hours of the workday, a notice that states the name of the current compensation insurance carrier of the employer, or when appropriate, that the employer is self-insured, and who is responsible for claims adjustment.
 
@@ -1520,7 +1520,7 @@ No person is a dependent of any deceased employee unless in good faith a member 
 
 <a id="sec-3551"></a>
 
-##### [3551.](../../../src/law/us-ca/LAB/3551.xml "LAB3551.2002645")
+##### [3551.](../../../src/law/us-ca/LAB/3551.xml "LAB3551.2002645") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3551.)
 
 (a) Every employer subject to the compensation provisions of this code, except employers of employees defined in subdivision (d) of [Section 3351][LAB 3351], shall give every new employee, either at the time the employee is hired or by the end of the first pay period, written notice of the information contained in [Section 3550][LAB 3550]. The content of the notice required by this section shall be prescribed by the administrative director after consultation with the Commission on Health and Safety and Workers’ Compensation.
 
@@ -1538,7 +1538,7 @@ No person is a dependent of any deceased employee unless in good faith a member 
 
 <a id="sec-3553"></a>
 
-##### [3553.](../../../src/law/us-ca/LAB/3553.xml "LAB3553.19975273")
+##### [3553.](../../../src/law/us-ca/LAB/3553.xml "LAB3553.19975273") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3553.)
 
 Every employer subject to the compensation provisions of this code shall give any employee who is a victim of a crime that occurred at the employee’s place of employment written notice that the employee is eligible for workers’ compensation for injuries, including psychiatric injuries, that may have resulted from the place of employment crime. The employer shall provide this notice, either personally or by first-class mail, within one working day of the place of employment crime, or within one working day of the date the employer reasonably should have known of the crime.
 
@@ -1552,7 +1552,7 @@ Every employer subject to the compensation provisions of this code shall give an
 
 <a id="sec-3600"></a>
 
-#### [3600.](../../../src/law/us-ca/LAB/3600.xml "LAB3600.201171929")
+#### [3600.](../../../src/law/us-ca/LAB/3600.xml "LAB3600.201171929") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3600.)
 
 (a) Liability for the compensation provided by this division, in lieu of any other liability whatsoever to any person except as otherwise specifically provided in Sections 3602, 3706, and 4558, shall, without regard to negligence, exist against an employer for any injury sustained by his or her employees arising out of and in the course of the employment and for the death of any employee if the injury proximately causes death, in those cases where the following conditions of compensation concur:
 
@@ -1562,7 +1562,7 @@ Every employer subject to the compensation provisions of this code shall give an
 
 (3) Where the injury is proximately caused by the employment, either with or without negligence.
 
-(4) Where the injury is not caused by the intoxication, by alcohol or the unlawful use of a controlled substance, of the injured employee. As used in this paragraph, “controlled substance” shall have the same meaning as prescribed in [Section 11007 of the Health and Safety Code][HSC 11007].
+(4) Where the injury is not caused by the intoxication, by alcohol or the unlawful use of a controlled substance, of the injured employee. As used in this paragraph, “controlled substance” shall have the same meaning as prescribed in Section 11007 of the Health and Safety Code.
 
 (5) Where the injury is not intentionally self-inflicted.
 
@@ -1570,7 +1570,7 @@ Every employer subject to the compensation provisions of this code shall give an
 
 (7) Where the injury does not arise out of an altercation in which the injured employee is the initial physical aggressor.
 
-(8) Where the injury is not caused by the commission of a felony, or a crime which is punishable as specified in subdivision (b) of [Section 17 of the Penal Code][PEN 17], by the injured employee, for which he or she has been convicted.
+(8) Where the injury is not caused by the commission of a felony, or a crime which is punishable as specified in subdivision (b) of Section 17 of the Penal Code, by the injured employee, for which he or she has been convicted.
 
 (9) Where the injury does not arise out of voluntary participation in any off-duty recreational, social, or athletic activity not constituting part of the employee’s work-related duties, except where these activities are a reasonable expectancy of, or are expressly or impliedly required by, the employment. The administrative director shall promulgate reasonable rules and regulations requiring employers to post and keep posted in a conspicuous place or places a notice advising employees of the provisions of this subdivision. Failure of the employer to post the notice shall not constitute an expression of intent to waive the provisions of this subdivision.
 
@@ -1596,9 +1596,9 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 <a id="sec-3600.1"></a>
 
-#### [3600.1.](../../../src/law/us-ca/LAB/3600.1.xml "LAB3600.1.200522143")
+#### [3600.1.](../../../src/law/us-ca/LAB/3600.1.xml "LAB3600.1.200522143") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3600.1.)
 
-(a) Whenever any firefighter of the state, as defined in [Section 19886 of the Government Code][GOV 19886], is injured, dies, or is disabled from performing his or her duties as a firefighter by reason of his or her proceeding to or engaging in a fire-suppression or rescue operation, or the protection or preservation of life or property, anywhere in this state, including the jurisdiction in which he or she is employed, but is not at the time acting under the immediate direction of his or her employer, he or she or his or her dependents, as the case may be, shall be accorded by his or her employer all of the same benefits of this division that he, she, or they would have received had that firefighter been acting under the immediate direction of his or her employer. Any injury, disability, or death incurred under the circumstances described in this section shall be deemed to have arisen out of, and been sustained in, the course of employment for purposes of workers’ compensation and all other benefits.
+(a) Whenever any firefighter of the state, as defined in Section 19886 of the Government Code, is injured, dies, or is disabled from performing his or her duties as a firefighter by reason of his or her proceeding to or engaging in a fire-suppression or rescue operation, or the protection or preservation of life or property, anywhere in this state, including the jurisdiction in which he or she is employed, but is not at the time acting under the immediate direction of his or her employer, he or she or his or her dependents, as the case may be, shall be accorded by his or her employer all of the same benefits of this division that he, she, or they would have received had that firefighter been acting under the immediate direction of his or her employer. Any injury, disability, or death incurred under the circumstances described in this section shall be deemed to have arisen out of, and been sustained in, the course of employment for purposes of workers’ compensation and all other benefits.
 
 (b) Nothing in this section shall be deemed to do either of the following:
 
@@ -1606,15 +1606,15 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 (2) Require the extension of any benefits to a firefighter employed by the state where by departmental regulation, whether now in force or hereafter enacted or promulgated, the activity giving rise to the injury, disability, or death is expressly prohibited.
 
-(c) If the provisions of this section are in conflict with the provisions of a memorandum of understanding reached pursuant to [Section 3517.5 of the Government Code][GOV 3517.5], the memorandum of understanding shall be controlling without further legislative action, except that if the provisions of a memorandum of understanding require the expenditure of funds, the provisions shall not become effective unless approved by the Legislature in the annual Budget Act.
+(c) If the provisions of this section are in conflict with the provisions of a memorandum of understanding reached pursuant to Section 3517.5 of the Government Code, the memorandum of understanding shall be controlling without further legislative action, except that if the provisions of a memorandum of understanding require the expenditure of funds, the provisions shall not become effective unless approved by the Legislature in the annual Budget Act.
 
 <p class="history">Amended by Stats. 2005, Ch. 22, Sec. 143.   Effective January 1, 2006.</p>
 
 <a id="sec-3600.2"></a>
 
-#### [3600.2.](../../../src/law/us-ca/LAB/3600.2.xml "LAB3600.2.20187071")
+#### [3600.2.](../../../src/law/us-ca/LAB/3600.2.xml "LAB3600.2.20187071") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3600.2.)
 
-(a) Whenever any peace officer, as defined in [Section 50920 of the Government Code][GOV 50920], is injured, dies, or is disabled from performing his or her duties as a peace officer by reason of engaging in the apprehension or attempted apprehension of law violators or suspected law violators, or protection or preservation of life or property, or the preservation of the peace, anywhere in this state, including the local jurisdiction in which he or she is employed, but is not at the time acting under the immediate direction of his or her employer, the peace officer or his or her dependents, as the case may be, shall be accorded by the peace officer’s employer all of the same benefits, including the benefits of this division, that the peace officer or his or her dependents would have received had that peace officer been acting under the immediate direction of his or her employer. Any injury, disability, or death incurred under the circumstances described in this section shall be deemed to have arisen out of and been sustained in the course of employment for purposes of workers’ compensation and all other benefits.
+(a) Whenever any peace officer, as defined in Section 50920 of the Government Code, is injured, dies, or is disabled from performing his or her duties as a peace officer by reason of engaging in the apprehension or attempted apprehension of law violators or suspected law violators, or protection or preservation of life or property, or the preservation of the peace, anywhere in this state, including the local jurisdiction in which he or she is employed, but is not at the time acting under the immediate direction of his or her employer, the peace officer or his or her dependents, as the case may be, shall be accorded by the peace officer’s employer all of the same benefits, including the benefits of this division, that the peace officer or his or her dependents would have received had that peace officer been acting under the immediate direction of his or her employer. Any injury, disability, or death incurred under the circumstances described in this section shall be deemed to have arisen out of and been sustained in the course of employment for purposes of workers’ compensation and all other benefits.
 
 (b) Nothing in this section shall be deemed to:
 
@@ -1624,17 +1624,17 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 (3) Enlarge or extend the authority of any peace officer to make an arrest; provided, however, that illegality of the arrest shall not affect the extension of benefits by reason of this act if the peace officer reasonably believed that the arrest was not illegal.
 
-(4) Preclude an employer, at its discretion or in accordance with written policies adopted by resolution of the employer’s governing body, from accepting liability for compensation under this division for an injury sustained by a peace officer, as defined in [Section 50920 of the Government Code][GOV 50920], by reason of engaging in the apprehension or attempted apprehension of law violators or suspected law violators, or protection or preservation of life or property, or the preservation of the peace, outside the state of California, but who was not at the time acting under the immediate direction of his or her employer, including any claims for injuries sustained by peace officers during the October 1, 2017, mass shooting in Las Vegas, Nevada, if the employer determines that providing compensation serves the public purposes of the employer. For claims filed pursuant to this paragraph by peace officers for injuries sustained during the October 1, 2017, mass shooting in Las Vegas, Nevada, the date of injury for purposes of subdivision (a) of [Section 5405][LAB 5405] shall be deemed the operative date of the act adding this paragraph. Acceptance of liability under this subdivision shall not affect the determination of whether or not the peace officer acted within the scope of his or her employment for any other purpose.
+(4) Preclude an employer, at its discretion or in accordance with written policies adopted by resolution of the employer’s governing body, from accepting liability for compensation under this division for an injury sustained by a peace officer, as defined in Section 50920 of the Government Code, by reason of engaging in the apprehension or attempted apprehension of law violators or suspected law violators, or protection or preservation of life or property, or the preservation of the peace, outside the state of California, but who was not at the time acting under the immediate direction of his or her employer, including any claims for injuries sustained by peace officers during the October 1, 2017, mass shooting in Las Vegas, Nevada, if the employer determines that providing compensation serves the public purposes of the employer. For claims filed pursuant to this paragraph by peace officers for injuries sustained during the October 1, 2017, mass shooting in Las Vegas, Nevada, the date of injury for purposes of subdivision (a) of [Section 5405][LAB 5405] shall be deemed the operative date of the act adding this paragraph. Acceptance of liability under this subdivision shall not affect the determination of whether or not the peace officer acted within the scope of his or her employment for any other purpose.
 
 <p class="history">Amended by Stats. 2018, Ch. 707, Sec. 1.   (AB 1749)   Effective January 1, 2019.</p>
 
 <a id="sec-3600.3"></a>
 
-#### [3600.3.](../../../src/law/us-ca/LAB/3600.3.xml "LAB3600.3.1992427122")
+#### [3600.3.](../../../src/law/us-ca/LAB/3600.3.xml "LAB3600.3.1992427122") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3600.3.)
 
 (a) For the purposes of [Section 3600][LAB 3600], an off-duty peace officer, as defined in subdivision (b), who is performing, within the jurisdiction of his or her employing agency, a service he or she would, in the course of his or her employment, have been required to perform if he or she were on duty, is performing a service growing out of and incidental to his or her employment and is acting within the course of his or her employment if, as a condition of his or her employment, he or she is required to be on call within the jurisdiction during off-duty hours.
 
-(b) As used in subdivision (a), “peace officer” means those employees of the Department of Forestry and Fire Protection named as peace officers for purposes of subdivision (b) of [Section 830.37 of the Penal Code][PEN 830.37].
+(b) As used in subdivision (a), “peace officer” means those employees of the Department of Forestry and Fire Protection named as peace officers for purposes of subdivision (b) of Section 830.37 of the Penal Code.
 
 (c) This section does not apply to any off-duty peace officer while he or she is engaged, either as an employee or as an independent contractor, in any capacity other than as a peace officer.
 
@@ -1642,7 +1642,7 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 <a id="sec-3600.4"></a>
 
-#### [3600.4.](../../../src/law/us-ca/LAB/3600.4.xml "LAB3600.4.19986172")
+#### [3600.4.](../../../src/law/us-ca/LAB/3600.4.xml "LAB3600.4.19986172") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3600.4.)
 
 (a) Whenever any firefighter of a city, county, city and county, district, or other public or municipal corporation or political subdivision, or any firefighter employed by a private entity, is injured, dies, or is disabled from performing his or her duties as a firefighter by reason of his or her proceeding to or engaging in a fire suppression or rescue operation, or the protection or preservation of life or property, anywhere in this state, including the local jurisdiction in which he or she is employed, but is not at the time acting under the immediate direction of his or her employer, he or she or his or her dependents, as the case may be, shall be accorded by his or her employer all of the same benefits of this division which he or she or they would have received had that firefighter been acting under the immediate direction of his or her employer. Any injury, disability, or death incurred under the circumstances described in this section shall be deemed to have arisen out of and been sustained in the course of employment for purposes of workers’ compensation and all other benefits.
 
@@ -1650,13 +1650,13 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 (1) Require the extension of any benefits to a firefighter who at the time of his or her injury, death, or disability is acting for compensation from one other than the city, county, city and county, district, or other public or municipal corporation or political subdivision, or private entity, of his or her primary employment or enrollment.
 
-(2) Require the extension of any benefits to a firefighter employed by a city, county, city and county, district, or other public or municipal corporation or political subdivision, or private entity, which by charter, ordinance, departmental regulation, or private employer policy, whether now in force or hereafter enacted or promulgated, expressly prohibits the activity giving rise to the injury, disability, or death. However, this paragraph shall not apply to relieve the employer from liability for benefits for any injury, disability, or death of a firefighter when the firefighter is acting pursuant to [Section 1799.107 of the Health and Safety Code][HSC 1799.107].
+(2) Require the extension of any benefits to a firefighter employed by a city, county, city and county, district, or other public or municipal corporation or political subdivision, or private entity, which by charter, ordinance, departmental regulation, or private employer policy, whether now in force or hereafter enacted or promulgated, expressly prohibits the activity giving rise to the injury, disability, or death. However, this paragraph shall not apply to relieve the employer from liability for benefits for any injury, disability, or death of a firefighter when the firefighter is acting pursuant to Section 1799.107 of the Health and Safety Code.
 
 <p class="history">Amended by Stats. 1998, Ch. 617, Sec. 2.   Effective January 1, 1999.</p>
 
 <a id="sec-3600.5"></a>
 
-#### [3600.5.](../../../src/law/us-ca/LAB/3600.5.xml "LAB3600.5.20136531")
+#### [3600.5.](../../../src/law/us-ca/LAB/3600.5.xml "LAB3600.5.20136531") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3600.5.)
 
 (a) If an employee who has been hired or is regularly working in the state receives personal injury by accident arising out of and in the course of employment outside of this state, he or she, or his or her dependents, in the case of his or her death, shall be entitled to compensation according to the law of this state.
 
@@ -1708,7 +1708,7 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 <a id="sec-3600.6"></a>
 
-#### [3600.6.](../../../src/law/us-ca/LAB/3600.6.xml "LAB3600.6.19865541")
+#### [3600.6.](../../../src/law/us-ca/LAB/3600.6.xml "LAB3600.6.19865541") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3600.6.)
 
 Disaster service workers registered by a disaster council while performing services under the general direction of the disaster council shall be entitled to all of the same benefits of this division as any other injured employee, except as provided by Chapter 10 (commencing with [Section 4351][LAB 4351]) of Part 1. For purposes of this section, an unregistered person impressed into performing service as a disaster service worker during a state of war emergency, a state of emergency, or a local emergency by a person having authority to command the aid of citizens in the execution of his or her duties shall also be deemed a disaster service worker and shall be entitled to the same benefits of this division as any other disaster service worker.
 
@@ -1716,7 +1716,7 @@ Disaster service workers registered by a disaster council while performing servi
 
 <a id="sec-3600.8"></a>
 
-#### [3600.8.](../../../src/law/us-ca/LAB/3600.8.xml "LAB3600.8.19946221")
+#### [3600.8.](../../../src/law/us-ca/LAB/3600.8.xml "LAB3600.8.19946221") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3600.8.)
 
 (a) No employee who voluntarily participates in an alternative commute program that is sponsored or mandated by a governmental entity shall be considered to be acting within the course of his or her employment while utilizing that program to travel to or from his or her place of employment, unless he or she is paid a regular wage or salary in compensation for those periods of travel. An employee who is injured while acting outside the course of his or her employment, or his or her dependents in the event of the employee’s death, shall not be barred from bringing an action at law for damages against his or her employer as a result of this section.
 
@@ -1732,7 +1732,7 @@ Disaster service workers registered by a disaster council while performing servi
 
 <a id="sec-3601"></a>
 
-#### [3601.](../../../src/law/us-ca/LAB/3601.xml "LAB3601.19829225")
+#### [3601.](../../../src/law/us-ca/LAB/3601.xml "LAB3601.19829225") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3601.)
 
 (a) Where the conditions of compensation set forth in [Section 3600][LAB 3600] concur, the right to recover such compensation, pursuant to the provisions of this division is, except as specifically provided in this section, the exclusive remedy for injury or death of an employee against any other employee of the employer acting within the scope of his or her employment, except that an employee, or his or her dependents in the event of his or her death, shall, in addition to the right to compensation against the employer, have a right to bring an action at law for damages against the other employee, as if this division did not apply, in either of the following cases:
 
@@ -1748,7 +1748,7 @@ Disaster service workers registered by a disaster council while performing servi
 
 <a id="sec-3602"></a>
 
-#### [3602.](../../../src/law/us-ca/LAB/3602.xml "LAB3602.20128681")
+#### [3602.](../../../src/law/us-ca/LAB/3602.xml "LAB3602.20128681") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3602.)
 
 (a) Where the conditions of compensation set forth in [Section 3600][LAB 3600] concur, the right to recover compensation is, except as specifically provided in this section and Sections 3706 and 4558, the sole and exclusive remedy of the employee or his or her dependents against the employer. The fact that either the employee or the employer also occupied another or dual capacity prior to, or at the time of, the employee’s industrial injury shall not permit the employee or his or her dependents to bring an action at law for damages against the employer.
 
@@ -1762,17 +1762,17 @@ Disaster service workers registered by a disaster council while performing servi
 
 (c) In all cases where the conditions of compensation set forth in [Section 3600][LAB 3600] do not concur, the liability of the employer shall be the same as if this division had not been enacted.
 
-(d) (1) For the purposes of this division, including Sections 3700 and 3706, an employer may secure the payment of compensation on employees provided to it by agreement by another employer by entering into a valid and enforceable agreement with that other employer under which the other employer agrees to obtain, and has, in fact, obtained workers’ compensation coverage for those employees. In those cases, both employers shall be considered to have secured the payment of compensation within the meaning of this section and Sections 3700 and 3706 if there is a valid and enforceable agreement between the employers to obtain that coverage, and that coverage, as specified in subdivision (a) or (b) of [Section 3700][LAB 3700], has been in fact obtained, and the coverage remains in effect for the duration of the employment providing legally sufficient coverage to the employee or employees who form the subject matter of the coverage. That agreement shall not be made for the purpose of avoiding an employer’s appropriate experience rating as defined in subdivision (c) of [Section 11730 of the Insurance Code][INS 11730].
+(d) (1) For the purposes of this division, including Sections 3700 and 3706, an employer may secure the payment of compensation on employees provided to it by agreement by another employer by entering into a valid and enforceable agreement with that other employer under which the other employer agrees to obtain, and has, in fact, obtained workers’ compensation coverage for those employees. In those cases, both employers shall be considered to have secured the payment of compensation within the meaning of this section and Sections 3700 and 3706 if there is a valid and enforceable agreement between the employers to obtain that coverage, and that coverage, as specified in subdivision (a) or (b) of [Section 3700][LAB 3700], has been in fact obtained, and the coverage remains in effect for the duration of the employment providing legally sufficient coverage to the employee or employees who form the subject matter of the coverage. That agreement shall not be made for the purpose of avoiding an employer’s appropriate experience rating as defined in subdivision (c) of Section 11730 of the Insurance Code.
 
 (2) Employers who have complied with this subdivision shall not be subject to civil, criminal, or other penalties for failure to provide workers’ compensation coverage or tort liability in the event of employee injury, but may, in the absence of compliance, be subject to all three.
 
-(e) As provided in paragraph (12) of subdivision (f) of [Section 1202.4 of the Penal Code][PEN 1202.4], in cases where an employer is convicted of a crime against an employee, a payment to the employee or the employee’s dependent that is paid by the employer’s workers’ compensation insurance carrier shall not be used to offset the amount of the restitution order unless the court finds that the defendant substantially met the obligation to pay premiums for that insurance coverage.
+(e) As provided in paragraph (12) of subdivision (f) of Section 1202.4 of the Penal Code, in cases where an employer is convicted of a crime against an employee, a payment to the employee or the employee’s dependent that is paid by the employer’s workers’ compensation insurance carrier shall not be used to offset the amount of the restitution order unless the court finds that the defendant substantially met the obligation to pay premiums for that insurance coverage.
 
 <p class="history">Amended by Stats. 2012, Ch. 868, Sec. 1.   (SB 1177)   Effective January 1, 2013.</p>
 
 <a id="sec-3603"></a>
 
-#### [3603.](../../../src/law/us-ca/LAB/3603.xml "LAB3603.1971438")
+#### [3603.](../../../src/law/us-ca/LAB/3603.xml "LAB3603.1971438") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3603.)
 
 Payment of compensation in accordance with the order and direction of the appeals board shall discharge the employer from all claims therefor.
 
@@ -1780,7 +1780,7 @@ Payment of compensation in accordance with the order and direction of the appeal
 
 <a id="sec-3604"></a>
 
-#### [3604.](../../../src/law/us-ca/LAB/3604.xml "LAB3604.193790")
+#### [3604.](../../../src/law/us-ca/LAB/3604.xml "LAB3604.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3604.)
 
 It is not a defense to the State, any county, city, district or institution thereof, or any public or quasi-public corporation, that a person injured while rendering service for it was not lawfully employed by reason of the violation of any civil service or other law or regulation respecting the hiring of employees.
 
@@ -1788,7 +1788,7 @@ It is not a defense to the State, any county, city, district or institution ther
 
 <a id="sec-3605"></a>
 
-#### [3605.](../../../src/law/us-ca/LAB/3605.xml "LAB3605.1939648")
+#### [3605.](../../../src/law/us-ca/LAB/3605.xml "LAB3605.1939648") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3605.)
 
 The compensation due an injured minor may be paid to him until his parent or guardian gives the employer or the latter’s compensation insurance carrier written notice that he claims such compensation.
 
@@ -1810,7 +1810,7 @@ Compensation paid to such injured minor prior to receipt of such written notice 
 
 <a id="sec-3700"></a>
 
-##### [3700.](../../../src/law/us-ca/LAB/3700.xml "LAB3700.200290510")
+##### [3700.](../../../src/law/us-ca/LAB/3700.xml "LAB3700.200290510") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3700.)
 
 Every employer except the state shall secure the payment of compensation in one or more of the following ways:
 
@@ -1826,7 +1826,7 @@ For purposes of this section, “state” shall include the superior courts of C
 
 <a id="sec-3700.1"></a>
 
-##### [3700.1.](../../../src/law/us-ca/LAB/3700.1.xml "LAB3700.1.201236310")
+##### [3700.1.](../../../src/law/us-ca/LAB/3700.1.xml "LAB3700.1.201236310") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3700.1.)
 
 As used in this article:
 
@@ -1844,7 +1844,7 @@ As used in this article:
 
 <a id="sec-3700.5"></a>
 
-##### [3700.5.](../../../src/law/us-ca/LAB/3700.5.xml "LAB3700.5.200423")
+##### [3700.5.](../../../src/law/us-ca/LAB/3700.5.xml "LAB3700.5.200423") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3700.5.)
 
 (a) The failure to secure the payment of compensation as required by this article by one who knew, or because of his or her knowledge or experience should be reasonably expected to have known, of the obligation to secure the payment of compensation, is a misdemeanor punishable by imprisonment in the county jail for up to one year, or by a fine of up to double the amount of premium, as determined by the court, that would otherwise have been due to secure the payment of compensation during the time compensation was not secured, but not less than ten thousand dollars (\$10,000), or by both that imprisonment and fine.
 
@@ -1856,7 +1856,7 @@ As used in this article:
 
 <a id="sec-3701"></a>
 
-##### [3701.](../../../src/law/us-ca/LAB/3701.xml "LAB3701.201236311")
+##### [3701.](../../../src/law/us-ca/LAB/3701.xml "LAB3701.201236311") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3701.)
 
 (a) Each year every private self-insuring employer shall secure incurred liabilities for the payment of compensation and the performance of the obligations of employers imposed under this chapter by renewing the prior year’s security deposit or by making a new deposit of security. If a new deposit is made, it shall be posted within 60 days of the filing of the self-insured employer’s annual report with the director, but in no event later than May 1.
 
@@ -1890,7 +1890,7 @@ The private self-insured employer loses all right, title, and interest in, and a
 
 <a id="sec-3701.3"></a>
 
-##### [3701.3.](../../../src/law/us-ca/LAB/3701.3.xml "LAB3701.3.201236312")
+##### [3701.3.](../../../src/law/us-ca/LAB/3701.3.xml "LAB3701.3.201236312") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3701.3.)
 
 The director shall return to a private self-insured employer all individual security determined, with the consent of the Self-Insurers’ Security Fund, to be in excess of that needed to ensure the administration of the employer’s self insuring, including legal fees, and the payment of any future claims. This section shall not apply to any security posted as part of the composite deposit, or to any security turned over to the Self-Insurers’ Security Fund following an order of default under [Section 3701.5][LAB 3701.5].
 
@@ -1898,7 +1898,7 @@ The director shall return to a private self-insured employer all individual secu
 
 <a id="sec-3701.5"></a>
 
-##### [3701.5.](../../../src/law/us-ca/LAB/3701.5.xml "LAB3701.5.201236313")
+##### [3701.5.](../../../src/law/us-ca/LAB/3701.5.xml "LAB3701.5.201236313") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3701.5.)
 
 (a) If the director determines that a private self-insured employer has failed to pay workers’ compensation as required by this division, the security deposit shall be utilized to administer and pay the employer’s compensation obligations.
 
@@ -1916,7 +1916,7 @@ The director shall return to a private self-insured employer all individual secu
 
 <a id="sec-3701.7"></a>
 
-##### [3701.7.](../../../src/law/us-ca/LAB/3701.7.xml "LAB3701.7.201236314")
+##### [3701.7.](../../../src/law/us-ca/LAB/3701.7.xml "LAB3701.7.201236314") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3701.7.)
 
 Where any employer requesting coverage under a new or existing certificate of consent to self-insure has had a period of unlawful uninsurance, either for an applicant in its entirety or for a subsidiary or member of a joint powers authority legally responsible for its own workers’ compensation obligations, the following special conditions shall apply before the director may determine if the requesting employer can operate under a certificate of consent to self-insure:
 
@@ -1954,7 +1954,7 @@ The penalties to be paid to the Uninsured Employers Fund shall consist of a one-
 
 <a id="sec-3701.8"></a>
 
-##### [3701.8.](../../../src/law/us-ca/LAB/3701.8.xml "LAB3701.8.201236315")
+##### [3701.8.](../../../src/law/us-ca/LAB/3701.8.xml "LAB3701.8.201236315") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3701.8.)
 
 (a) As an alternative to each private self-insuring employer securing its own incurred liabilities as provided in [Section 3701][LAB 3701], the director may provide by regulation for an alternative security system whereby all private self-insureds designated for full participation by the director shall collectively secure their aggregate incurred liabilities through the Self-Insurers’ Security Fund. The regulations shall provide for the director to set a total security requirement for these participating self-insured employers based on a review of their annual reports and any other self-insurer information as may be specified by the director. The Self-Insurers’ Security Fund shall propose to the director a combination of cash and securities, surety bonds, irrevocable letters of credit, insurance, or other financial instruments or guarantees satisfactory to the director sufficient to meet the security requirement set by the director. Upon approval by the director and posting by the Self-Insurers’ Security Fund on or before the date set by the director, that combination shall be the composite deposit. The noncash elements of the composite deposit may be one-year or multiple-year instruments. If the Self-Insurers’ Security Fund fails to post the required composite deposit by the date set by the director, then within 30 days after that date, each private self-insuring employer shall secure its incurred liabilities in the manner required by [Section 3701][LAB 3701]. Self-insured employers not designated for full participation by the director shall meet all requirements as may be set by the director pursuant to subdivision (g).
 
@@ -1988,15 +1988,15 @@ The penalties to be paid to the Uninsured Employers Fund shall consist of a one-
 
 <a id="sec-3701.9"></a>
 
-##### [3701.9.](../../../src/law/us-ca/LAB/3701.9.xml "LAB3701.9.201236316")
+##### [3701.9.](../../../src/law/us-ca/LAB/3701.9.xml "LAB3701.9.201236316") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3701.9.)
 
 (a) A certificate of consent to self-insure shall not be issued after January 1, 2013, to any of the following:
 
 (1) A professional employer organization.
 
-(2) A leasing employer, as defined in [Section 606.5 of the Unemployment Insurance Code][UIC 606.5].
+(2) A leasing employer, as defined in Section 606.5 of the Unemployment Insurance Code.
 
-(3) A temporary services employer, as defined in [Section 606.5 of the Unemployment Insurance Code][UIC 606.5].
+(3) A temporary services employer, as defined in Section 606.5 of the Unemployment Insurance Code.
 
 (4) Any employer, regardless of name or form of organization, which the director determines to be in the business of providing employees to other employers.
 
@@ -2006,7 +2006,7 @@ The penalties to be paid to the Uninsured Employers Fund shall consist of a one-
 
 <a id="sec-3702"></a>
 
-##### [3702.](../../../src/law/us-ca/LAB/3702.xml "LAB3702.201236317")
+##### [3702.](../../../src/law/us-ca/LAB/3702.xml "LAB3702.201236317") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3702.)
 
 (a) A certificate of consent to self-insure may be revoked by the director at any time for good cause after a hearing. Good cause includes, among other things, a recommendation by the Self-Insurers’ Security Fund to revoke the certificate of consent, the impairment of the solvency of the employer to the extent that there is a marked reduction of the employer’s financial strength, failure to maintain a security deposit as required by [Section 3701][LAB 3701], failure to pay assessments of the Self-Insurers’ Security Fund, frequent or flagrant violations of state safety and health orders, the failure or inability of the employer to fulfill his or her obligations, or any of the following practices by the employer or his or her agent in charge of the administration of obligations under this division:
 
@@ -2028,7 +2028,7 @@ The penalties to be paid to the Uninsured Employers Fund shall consist of a one-
 
 <a id="sec-3702.1"></a>
 
-##### [3702.1.](../../../src/law/us-ca/LAB/3702.1.xml "LAB3702.1.2009140137")
+##### [3702.1.](../../../src/law/us-ca/LAB/3702.1.xml "LAB3702.1.2009140137") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3702.1.)
 
 (a) No person, firm, or corporation, other than an insurer admitted to transact workers’ compensation insurance in this state, shall contract to administer claims of self-insured employers as a third-party administrator unless in possession of a certificate of consent to administer self-insured employers’ workers’ compensation claims.
 
@@ -2042,7 +2042,7 @@ The penalties to be paid to the Uninsured Employers Fund shall consist of a one-
 
 <a id="sec-3702.2"></a>
 
-##### [3702.2.](../../../src/law/us-ca/LAB/3702.2.xml "LAB3702.2.20185383")
+##### [3702.2.](../../../src/law/us-ca/LAB/3702.2.xml "LAB3702.2.20185383") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3702.2.)
 
 (a) All self-insured employers shall file a self-insurer’s annual report in a form prescribed by the director. Public self-insured employers shall provide detailed information as the director determines necessary to evaluate the costs of administration, workers’ compensation benefit expenditures, and solvency and performance of the public self-insured employer workers’ compensation programs, on a schedule established by the director. The director may grant deferrals to public self-insured employers that are not yet capable of accurately reporting the information required, giving priority to bringing larger programs into compliance with the more detailed reporting.
 
@@ -2056,7 +2056,7 @@ The penalties to be paid to the Uninsured Employers Fund shall consist of a one-
 
 <a id="sec-3702.3"></a>
 
-##### [3702.3.](../../../src/law/us-ca/LAB/3702.3.xml "LAB3702.3.19925321")
+##### [3702.3.](../../../src/law/us-ca/LAB/3702.3.xml "LAB3702.3.19925321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3702.3.)
 
 Failure to submit reports or information as deemed necessary by the director to implement the purposes of [Section 3701][LAB 3701], 3702, or 3702.2 may result in the assessment of a civil penalty as set forth in subdivision (a) of [Section 3702.9][LAB 3702.9]. Moneys collected shall be used for the administration of self-insurance plans.
 
@@ -2064,7 +2064,7 @@ Failure to submit reports or information as deemed necessary by the director to 
 
 <a id="sec-3702.5"></a>
 
-##### [3702.5.](../../../src/law/us-ca/LAB/3702.5.xml "LAB3702.5.201236320")
+##### [3702.5.](../../../src/law/us-ca/LAB/3702.5.xml "LAB3702.5.201236320") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3702.5.)
 
 (a) (1) The cost of administration of the public self-insured program by the Director of Industrial Relations shall be borne by the Workers’ Compensation Administration Revolving Fund.
 
@@ -2072,13 +2072,13 @@ Failure to submit reports or information as deemed necessary by the director to 
 
 (b) All revenues from fees and penalties paid by private self-insured employers shall be deposited into the Self-Insurance Plans Fund, which is hereby created for the administration of the private self-insurance program. Any unencumbered balance in subdivision (a) of Item 8350-001-001 of the Budget Act of 1983 shall be transferred to the Self-Insurance Plans Fund. The director shall annually eliminate any unused surplus in the Self-Insurance Plans Fund by reducing certificate fee assessments by an appropriate amount in the subsequent year. Moneys paid into the Self-Insurance Plans Fund for administration of the private self-insured program shall not be used by any other department or agency or for any purpose other than administration of the private self-insurance program. Detailed accountability shall be maintained by the director for any security deposit or other funds held in trust for the Self-Insurer’s Security Fund in the Self-Insurance Plans Fund.
 
-Moneys held by the director shall be invested in the Surplus Money Investment Fund. Interest shall be paid on all moneys transferred to the General Fund in accordance with [Section 16310 of the Government Code][GOV 16310]. The Treasurer’s and Controller’s administrative costs may be charged to the interest earnings upon approval of the director.
+Moneys held by the director shall be invested in the Surplus Money Investment Fund. Interest shall be paid on all moneys transferred to the General Fund in accordance with Section 16310 of the Government Code. The Treasurer’s and Controller’s administrative costs may be charged to the interest earnings upon approval of the director.
 
 <p class="history">Amended by Stats. 2012, Ch. 363, Sec. 20.   (SB 863)   Effective January 1, 2013.</p>
 
 <a id="sec-3702.6"></a>
 
-##### [3702.6.](../../../src/law/us-ca/LAB/3702.6.xml "LAB3702.6.19925323")
+##### [3702.6.](../../../src/law/us-ca/LAB/3702.6.xml "LAB3702.6.19925323") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3702.6.)
 
 (a) The director shall establish an audit program addressing the adequacy of estimates of future liability of claims for all private self-insured employers, and shall ensure that all private self-insured employers are audited within a three-year cycle by the Office of Self Insurance Plans.
 
@@ -2092,7 +2092,7 @@ Moneys held by the director shall be invested in the Surplus Money Investment Fu
 
 <a id="sec-3702.7"></a>
 
-##### [3702.7.](../../../src/law/us-ca/LAB/3702.7.xml "LAB3702.7.198415214")
+##### [3702.7.](../../../src/law/us-ca/LAB/3702.7.xml "LAB3702.7.198415214") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3702.7.)
 
 A certificate of consent to administer claims of self-insured employers may be revoked by the director at any time for good cause after a hearing. Good cause includes, but is not limited to, the violation of subsection (1), (2), (3), (4), or (5) of subdivision (a) of [Section 3702][LAB 3702]. In lieu of revocation of a certificate of consent, the director may impose a fine of not less than fifty dollars (\$50) nor more than five hundred dollars (\$500) for each violation.
 
@@ -2100,7 +2100,7 @@ A certificate of consent to administer claims of self-insured employers may be r
 
 <a id="sec-3702.8"></a>
 
-##### [3702.8.](../../../src/law/us-ca/LAB/3702.8.xml "LAB3702.8.201236321")
+##### [3702.8.](../../../src/law/us-ca/LAB/3702.8.xml "LAB3702.8.201236321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3702.8.)
 
 (a) Employers who have ceased to be self-insured employers shall discharge their continuing obligations to secure the payment of workers’ compensation that accrued during the period of self-insurance, for purposes of Sections 3700, 3700.5, 3706, and 3715, and shall comply with all of the following obligations of current certificate holders:
 
@@ -2116,7 +2116,7 @@ A certificate of consent to administer claims of self-insured employers may be r
 
 (1) The special excess workers’ compensation insurance policy shall be issued by an insurer authorized to transact workers’ compensation insurance in this state.
 
-(2) Each carrier’s special excess workers’ compensation policy shall be approved as to form and substance by the Insurance Commissioner, and rates for special excess workers’ compensation insurance shall be subject to the filing requirements set forth in [Section 11735 of the Insurance Code][INS 11735].
+(2) Each carrier’s special excess workers’ compensation policy shall be approved as to form and substance by the Insurance Commissioner, and rates for special excess workers’ compensation insurance shall be subject to the filing requirements set forth in Section 11735 of the Insurance Code.
 
 (3) Each special excess workers’ compensation insurance policy shall be submitted by the employer to the director. The director shall adopt and publish minimum insurer financial rating standards for companies issuing special excess workers’ compensation policies.
 
@@ -2136,7 +2136,7 @@ A certificate of consent to administer claims of self-insured employers may be r
 
 <a id="sec-3702.9"></a>
 
-##### [3702.9.](../../../src/law/us-ca/LAB/3702.9.xml "LAB3702.9.2026835")
+##### [3702.9.](../../../src/law/us-ca/LAB/3702.9.xml "LAB3702.9.2026835") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3702.9.)
 
 (a) In addition to remedies and penalties otherwise provided for a failure to secure the payment of compensation, the director may, after a determination that an obligation created in this article has been violated, also enter an order against any self-insured employer, including employers who are no longer self-insured, but who are required to comply with [Section 3702.8][LAB 3702.8], directing compliance, restitution for any losses, and a civil penalty in an amount not to exceed the following:
 
@@ -2158,7 +2158,7 @@ A certificate of consent to administer claims of self-insured employers may be r
 
 <a id="sec-3702.10"></a>
 
-##### [3702.10.](../../../src/law/us-ca/LAB/3702.10.xml "LAB3702.10.201236322")
+##### [3702.10.](../../../src/law/us-ca/LAB/3702.10.xml "LAB3702.10.201236322") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3702.10.)
 
 The director, in accordance with Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code, may adopt, amend, and repeal rules and regulations reasonably necessary to carry out the purposes of [Section 129][LAB 129] and Article 1 (commencing with [Section 3700][LAB 3700]), Article 2 (commencing with [Section 3710][LAB 3710]), and Article 2.5 (commencing with [Section 3740][LAB 3740]). This authorization includes, but is not limited to, the adoption of regulations to do all of the following:
 
@@ -2180,13 +2180,13 @@ The director, in accordance with Chapter 3.5 (commencing with Section 11340) of 
 
 (i) Requiring an amount to be added to each security deposit to secure the cost of administration of claims and to pay all legal costs.
 
-(j) Regulating the workers’ compensation self-insurance obligations of self-insurance groups and professional employer organizations, leasing employers as defined in [Section 606.5 of the Unemployment Insurance Code][UIC 606.5], or temporary services employers, as defined in [Section 606.5 of the Unemployment Insurance Code][UIC 606.5], holding certificates of consent to self-insure.
+(j) Regulating the workers’ compensation self-insurance obligations of self-insurance groups and professional employer organizations, leasing employers as defined in Section 606.5 of the Unemployment Insurance Code, or temporary services employers, as defined in Section 606.5 of the Unemployment Insurance Code, holding certificates of consent to self-insure.
 
 <p class="history">Amended by Stats. 2012, Ch. 363, Sec. 22.   (SB 863)   Effective January 1, 2013.</p>
 
 <a id="sec-3703"></a>
 
-##### [3703.](../../../src/law/us-ca/LAB/3703.xml "LAB3703.1959951")
+##### [3703.](../../../src/law/us-ca/LAB/3703.xml "LAB3703.1959951") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3703.)
 
 So long as the certificate has not been revoked, and the self-insurer maintains on deposit the requisite bond or securities, the self-insurer shall not be required or obliged to pay into the State Compensation Insurance Fund any sums covering liability for compensation excepting life pensions; and the self-insurer may fully administer any compensation benefits assessed against the self-insurer.
 
@@ -2194,7 +2194,7 @@ So long as the certificate has not been revoked, and the self-insurer maintains 
 
 <a id="sec-3705"></a>
 
-##### [3705.](../../../src/law/us-ca/LAB/3705.xml "LAB3705.1986112814")
+##### [3705.](../../../src/law/us-ca/LAB/3705.xml "LAB3705.1986112814") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3705.)
 
 The Self-Insurers’ Security Fund or the surety making payment of compensation hereunder shall have the same preference over the other debts of the principal or his or her estate as is given by law to the person directly entitled to the compensation.
 
@@ -2202,7 +2202,7 @@ The Self-Insurers’ Security Fund or the surety making payment of compensation 
 
 <a id="sec-3706"></a>
 
-##### [3706.](../../../src/law/us-ca/LAB/3706.xml "LAB3706.19711598")
+##### [3706.](../../../src/law/us-ca/LAB/3706.xml "LAB3706.19711598") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3706.)
 
 If any employer fails to secure the payment of compensation, any injured employee or his dependents may bring an action at law against such employer for damages, as if this division did not apply.
 
@@ -2210,7 +2210,7 @@ If any employer fails to secure the payment of compensation, any injured employe
 
 <a id="sec-3706.5"></a>
 
-##### [3706.5.](../../../src/law/us-ca/LAB/3706.5.xml "LAB3706.5.20177706")
+##### [3706.5.](../../../src/law/us-ca/LAB/3706.5.xml "LAB3706.5.20177706") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3706.5.)
 
 The provisions of this article and Sections 4553, 4554, and 4555, and any other penalty provided by law for failure to secure the payment of compensation for employees, shall not apply to individual members of a board or governing body of a public agency or to members of a private, nonprofit organization, if the agency or organization performs officiating services relating to amateur sporting events and those members are excluded from the definition of “employee” pursuant to paragraph (10) of subdivision (a) of [Section 3352][LAB 3352].
 
@@ -2218,7 +2218,7 @@ The provisions of this article and Sections 4553, 4554, and 4555, and any other 
 
 <a id="sec-3707"></a>
 
-##### [3707.](../../../src/law/us-ca/LAB/3707.xml "LAB3707.193790")
+##### [3707.](../../../src/law/us-ca/LAB/3707.xml "LAB3707.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3707.)
 
 The injured employee or his dependents may in such action attach the property of the employer, at any time upon or after the institution of such action, in an amount fixed by the court, to secure the payment of any judgment which is ultimately obtained. The provisions of the Code of Civil Procedure, not inconsistent with this division, shall govern the issuance of, and proceedings upon such attachment.
 
@@ -2226,7 +2226,7 @@ The injured employee or his dependents may in such action attach the property of
 
 <a id="sec-3708"></a>
 
-##### [3708.](../../../src/law/us-ca/LAB/3708.xml "LAB3708.197717")
+##### [3708.](../../../src/law/us-ca/LAB/3708.xml "LAB3708.197717") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3708.)
 
 In such action it is presumed that the injury to the employee was a direct result and grew out of the negligence of the employer, and the burden of proof is upon the employer, to rebut the presumption of negligence. It is not a defense to the employer that the employee was guilty of contributory negligence, or assumed the risk of the hazard complained of, or that the injury was caused by the negligence of a fellow servant. No contract or regulation shall restore to the employer any of the foregoing defenses.
 
@@ -2236,7 +2236,7 @@ This section shall not apply to any employer of an employee, as defined in subdi
 
 <a id="sec-3708.5"></a>
 
-##### [3708.5.](../../../src/law/us-ca/LAB/3708.5.xml "LAB3708.5.19801091")
+##### [3708.5.](../../../src/law/us-ca/LAB/3708.5.xml "LAB3708.5.19801091") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3708.5.)
 
 If an employee brings such an action for damages, the employee shall forthwith give a copy of the complaint to the Uninsured Employers Fund of the action by personal service or certified mail. Proof of such service shall be filed in such action. If a civil action has been initiated against the employer pursuant to [Section 3717][LAB 3717], the actions shall be consolidated.
 
@@ -2244,7 +2244,7 @@ If an employee brings such an action for damages, the employee shall forthwith g
 
 <a id="sec-3709"></a>
 
-##### [3709.](../../../src/law/us-ca/LAB/3709.xml "LAB3709.19801091")
+##### [3709.](../../../src/law/us-ca/LAB/3709.xml "LAB3709.19801091") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3709.)
 
 If, as a result of such action for damages, a judgment is obtained against the employer, any compensation awarded, paid, or secured by the employer shall be credited against the judgment. The court shall allow as a first lien against such judgment the amount of compensation paid by the director from the Uninsured Employers Fund pursuant to [Section 3716][LAB 3716].
 
@@ -2256,7 +2256,7 @@ No satisfaction of a judgment in such action, in whole or in part, shall be vali
 
 <a id="sec-3709.5"></a>
 
-##### [3709.5.](../../../src/law/us-ca/LAB/3709.5.xml "LAB3709.5.19801091")
+##### [3709.5.](../../../src/law/us-ca/LAB/3709.5.xml "LAB3709.5.19801091") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3709.5.)
 
 After the payment of attorney’s fees fixed by the court, the employer shall be relieved from the obligation to pay further compensation to or on behalf of the employee under this division up to the entire amount of the balance of the judgment, if satisfied, or such portion as has been satisfied.
 
@@ -2274,7 +2274,7 @@ The appeals board shall allow as a credit to the employer and to the Uninsured E
 
 <a id="sec-3710"></a>
 
-##### [3710.](../../../src/law/us-ca/LAB/3710.xml "LAB3710.1980852")
+##### [3710.](../../../src/law/us-ca/LAB/3710.xml "LAB3710.1980852") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3710.)
 
 (a) The Director of Industrial Relations shall enforce the provisions of this article. The director may employ necessary investigators, clerks, and other employees, and make use of the services of any employee of the department whom he may assign to assist him in the enforcement of this article. Prosecutions for criminal violations of this division may be conducted by the appropriate public official of the county in which the offense is committed, by the Attorney General, or by any attorney in the civil service of the Department of Industrial Relations designated by the director for such purpose.
 
@@ -2286,7 +2286,7 @@ The appeals board shall allow as a credit to the employer and to the Uninsured E
 
 <a id="sec-3710.1"></a>
 
-##### [3710.1.](../../../src/law/us-ca/LAB/3710.1.xml "LAB3710.1.1980852")
+##### [3710.1.](../../../src/law/us-ca/LAB/3710.1.xml "LAB3710.1.1980852") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3710.1.)
 
 Where an employer has failed to secure the payment of compensation as required by [Section 3700][LAB 3700], the director shall issue and serve on such employer a stop order prohibiting the use of employee labor by such employer until the employer’s compliance with the provisions of [Section 3700][LAB 3700]. Such stop order shall become effective immediately upon service. Any employee so affected by such work stoppage shall be paid by the employer for such time lost, not exceeding 10 days, pending compliance by the employer. Such employer may protest the stop order by making and filing with the director a written request for a hearing within 20 days after service of such stop order. Such hearing shall be held within 5 days from the date of filing such request. The director shall notify the employer of the time and place of the hearing by mail. At the conclusion of the hearing the stop order shall be immediately affirmed or dismissed, and within 24 hours thereafter the director shall issue and serve on all parties to the hearing by registered or certified mail a written notice of findings and findings. A writ of mandate may be taken from the findings to the appropriate superior court. Such writ must be taken within 45 days after the mailing of the notice of findings and findings.
 
@@ -2294,7 +2294,7 @@ Where an employer has failed to secure the payment of compensation as required b
 
 <a id="sec-3710.2"></a>
 
-##### [3710.2.](../../../src/law/us-ca/LAB/3710.2.xml "LAB3710.2.19916001")
+##### [3710.2.](../../../src/law/us-ca/LAB/3710.2.xml "LAB3710.2.19916001") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3710.2.)
 
 Failure of an employer, officer, or anyone having direction, management, or control of any place of employment or of employees to observe a stop order issued and served upon him or her pursuant to [Section 3710.1][LAB 3710.1] is a misdemeanor punishable by imprisonment in the county jail not exceeding 60 days or by a fine not exceeding ten thousand dollars (\$10,000), or both. Fines shall be paid into the State Treasury to the credit of the Uninsured Employers Fund. The director may also obtain injunctive and other relief from the courts to carry out the purposes of [Section 3710.1][LAB 3710.1]. The failure to obtain a policy of workers’ compensation insurance or a certificate of consent to self-insure as required by [Section 3700][LAB 3700] is a misdemeanor in accordance with [Section 3700.5][LAB 3700.5].
 
@@ -2302,7 +2302,7 @@ Failure of an employer, officer, or anyone having direction, management, or cont
 
 <a id="sec-3710.3"></a>
 
-##### [3710.3.](../../../src/law/us-ca/LAB/3710.3.xml "LAB3710.3.1998485123")
+##### [3710.3.](../../../src/law/us-ca/LAB/3710.3.xml "LAB3710.3.1998485123") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3710.3.)
 
 Whenever a stop order has been issued pursuant to [Section 3710.1][LAB 3710.1] to a motor carrier of property subject to the jurisdiction and control of the Department of Motor Vehicles or to a household goods carrier, passenger stage corporation, or charter-party carrier of passengers subject to the jurisdiction and control of the Public Utilities Commission, the director shall transmit the stop order to the Public Utilities Commission or the Department of Motor Vehicles, whichever has jurisdiction over the affected carrier, within 30 days.
 
@@ -2310,7 +2310,7 @@ Whenever a stop order has been issued pursuant to [Section 3710.1][LAB 3710.1] t
 
 <a id="sec-3711"></a>
 
-##### [3711.](../../../src/law/us-ca/LAB/3711.xml "LAB3711.200424")
+##### [3711.](../../../src/law/us-ca/LAB/3711.xml "LAB3711.200424") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3711.)
 
 The director, an investigator for the Department of Insurance Fraud Bureau or its successor, or a district attorney investigator assigned to investigate workers’ compensation fraud may, at any time, require an employer to furnish a written statement showing the name of his or her insurer or the manner in which the employer has complied with [Section 3700][LAB 3700]. Failure of the employer for a period of 10 days to furnish the written statement is prima facie evidence that he or she has failed or neglected in respect to the matters so required. The 10-day period may not be construed to allow an uninsured employer, so found by the director, any extension of time from the application of the provisions of [Section 3710.1][LAB 3710.1]. An insured employer who fails to respond to an inquiry respecting his or her status as to his or her workers’ compensation security shall be assessed and required to pay a penalty of five hundred dollars (\$500) to the director for deposit in the State Treasury to the credit of the Uninsured Employers Fund. In any prosecution under this article, the burden of proof is upon the defendant to show that he or she has secured the payment of compensation in one of the two ways set forth in [Section 3700][LAB 3700].
 
@@ -2318,7 +2318,7 @@ The director, an investigator for the Department of Insurance Fraud Bureau or it
 
 <a id="sec-3712"></a>
 
-##### [3712.](../../../src/law/us-ca/LAB/3712.xml "LAB3712.1982517309")
+##### [3712.](../../../src/law/us-ca/LAB/3712.xml "LAB3712.1982517309") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3712.)
 
 (a) The securing of the payment of compensation in a way provided in this division is essential to the functioning of the expressly declared social public policy of this state in the matter of workers’ compensation. The conduct or operation of any business or undertaking without full compensation security, in continuing violation of social policy, shall be subject to imposition of business strictures and monetary penalties by the director, including, but not limited to, resort to the superior court of any county in which all or some part of the business is being thus unlawfully conducted or operated, for carrying out the intent of this article.
 
@@ -2328,7 +2328,7 @@ The director, an investigator for the Department of Insurance Fraud Bureau or it
 
 <a id="sec-3714"></a>
 
-##### [3714.](../../../src/law/us-ca/LAB/3714.xml "LAB3714.19926111")
+##### [3714.](../../../src/law/us-ca/LAB/3714.xml "LAB3714.19926111") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3714.)
 
 (a) All cases involving the Uninsured Employers Fund or the Subsequent Injuries Fund as a party or involving death without dependents shall only be heard for conference, mandatory settlement conference pursuant to subdivision (d) of [Section 5502][LAB 5502], standby conference, or rating calendar at the district Workers’ Compensation Appeals Board located in San Francisco, Los Angeles, Van Nuys, Anaheim, Sacramento, or San Diego, except for good cause shown and with the consent of the director. This subdivision shall not apply to trials or hearings pursuant to [Section 5309][LAB 5309] or to expedited hearings pursuant to subdivision (b) of [Section 5502][LAB 5502].
 
@@ -2342,7 +2342,7 @@ The director, an investigator for the Department of Insurance Fraud Bureau or it
 
 <a id="sec-3715"></a>
 
-##### [3715.](../../../src/law/us-ca/LAB/3715.xml "LAB3715.19894611")
+##### [3715.](../../../src/law/us-ca/LAB/3715.xml "LAB3715.19894611") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3715.)
 
 (a) Any employee, except an employee as defined in subdivision (d) of [Section 3351][LAB 3351], whose employer has failed to secure the payment of compensation as required by this division, or his or her dependents in case death has ensued, may, in addition to proceeding against his or her employer by civil action in the courts as provided in [Section 3706][LAB 3706], file his or her application with the appeals board for compensation and the appeals board shall hear and determine the application for compensation in like manner as in other claims and shall make the award to the claimant as he or she would be entitled to receive if the employer had secured the payment of compensation as required, and the employer shall pay the award in the manner and amount fixed thereby or shall furnish to the appeals board a bond, in any amount and with any sureties as the appeals board requires, to pay the employee the award in the manner and amount fixed thereby.
 
@@ -2380,7 +2380,7 @@ If the appeals board does not find good cause for the objection, and the comprom
 
 <a id="sec-3716"></a>
 
-##### [3716.](../../../src/law/us-ca/LAB/3716.xml "LAB3716.200322828")
+##### [3716.](../../../src/law/us-ca/LAB/3716.xml "LAB3716.200322828") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3716.)
 
 (a) If the employer fails to pay the compensation required by [Section 3715][LAB 3715] to the person entitled thereto, or fails to furnish the bond required by [Section 3715][LAB 3715] within a period of 10 days after notification of the award, the award, upon application by the person entitled thereto, shall be paid by the director from the Uninsured Employers Benefits Trust Fund. The expenses of the director in administering these provisions, directly or by contract pursuant to [Section 3716.1][LAB 3716.1], shall be paid from the Workers’ Compensation Administration Revolving Fund. Refunds may be paid from the Uninsured Employers Benefits Trust Fund for amounts remitted erroneously to the fund, or the director may authorize offsetting subsequent remittances to the fund.
 
@@ -2402,7 +2402,7 @@ If the appeals board does not find good cause for the objection, and the comprom
 
 <a id="sec-3716.1"></a>
 
-##### [3716.1.](../../../src/law/us-ca/LAB/3716.1.xml "LAB3716.1.2012728120")
+##### [3716.1.](../../../src/law/us-ca/LAB/3716.1.xml "LAB3716.1.2012728120") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3716.1.)
 
 (a) In any hearing, investigation, or proceeding, the Attorney General, or attorneys of the Department of Industrial Relations, shall represent the director and the state. Expenses incident to representation of the director and the state, before the appeals board and in civil court, by the Attorney General or Department of Industrial Relations attorneys, shall be reimbursed from the Workers’ Compensation Administration Revolving Fund. Expenses incident to representation by the Attorney General or attorneys of the Department of Industrial Relations incurred in attempts to recover moneys pursuant to [Section 3717 of the Labor Code][LAB 3717] shall not exceed the total amounts recovered by the director on behalf of the Uninsured Employers Benefits Trust Fund pursuant to this chapter.
 
@@ -2412,7 +2412,7 @@ If the appeals board does not find good cause for the objection, and the comprom
 
 <a id="sec-3716.2"></a>
 
-##### [3716.2.](../../../src/law/us-ca/LAB/3716.2.xml "LAB3716.2.199983133")
+##### [3716.2.](../../../src/law/us-ca/LAB/3716.2.xml "LAB3716.2.199983133") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3716.2.)
 
 Notwithstanding the precise elements of an award of compensation benefits, and notwithstanding the claim and demand for payment being made therefor to the director, the director, as administrator of the Uninsured Employers Fund, shall pay the claimant only such benefits allowed, recognizing proper liens thereon, that would have accrued against an employer properly insured for workers’ compensation liability. The Uninsured Employers Fund shall not be liable for any penalties or for the payment of interest on any awards. However, in civil suits by the director to enforce payment of an award, including procedures pursuant to [Section 3717][LAB 3717], the total amount of the award, including interest, other penalties, and attorney’s fees granted by the award, shall be sought. Recovery by the director, in a civil suit or by other means, of awarded benefits in excess of amounts paid to the claimant by the Uninsured Employers Fund shall be paid over to the injured employee or his representative, as the case may be.
 
@@ -2420,7 +2420,7 @@ Notwithstanding the precise elements of an award of compensation benefits, and n
 
 <a id="sec-3716.3"></a>
 
-##### [3716.3.](../../../src/law/us-ca/LAB/3716.3.xml "LAB3716.3.19907702")
+##### [3716.3.](../../../src/law/us-ca/LAB/3716.3.xml "LAB3716.3.19907702") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3716.3.)
 
 (a) Notwithstanding any other provision of law to the contrary, when the director obtains a judgment against an uninsured employer, the director may, in addition to any other remedies provided by law, enforce the judgment by nonjudicial foreclosure. This enforcement shall not be subject to Chapter 4 (commencing with Section 703.010) of Division 2 of Title 9 of Part 2 of the Code of Civil Procedure relating to claiming exemptions after levy.
 
@@ -2448,7 +2448,7 @@ Notwithstanding the precise elements of an award of compensation benefits, and n
 
 <a id="sec-3716.4"></a>
 
-##### [3716.4.](../../../src/law/us-ca/LAB/3716.4.xml "LAB3716.4.199610422.5")
+##### [3716.4.](../../../src/law/us-ca/LAB/3716.4.xml "LAB3716.4.199610422.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3716.4.)
 
 Whenever a final judgment has been entered against a motor carrier of property subject to the jurisdiction and control of the Department of Motor Vehicles or a passenger stage corporation, charter-party carrier of passengers, or a household goods carrier subject to the jurisdiction and control of the Public Utilities Commission as a result of an award having been made pursuant to [Section 3716.2][LAB 3716.2], the director may transmit to the Public Utilities Commission or the Department of Motor Vehicles, whichever has jurisdiction over the affected carrier, a copy of the judgment along with the name and address of the regulated entity and any other persons, corporations, or entities named in the judgment which are jointly and severally liable for the debt to the State Treasury with a complaint requesting that the Public Utilities Commission or the Department of Motor Vehicles immediately revoke the carrier’s Public Utilities Commission certificate of public convenience and necessity or Department of Motor Vehicles motor carrier permit.
 
@@ -2456,7 +2456,7 @@ Whenever a final judgment has been entered against a motor carrier of property s
 
 <a id="sec-3716.5"></a>
 
-##### [3716.5.](../../../src/law/us-ca/LAB/3716.5.xml "LAB3716.5.19898271")
+##### [3716.5.](../../../src/law/us-ca/LAB/3716.5.xml "LAB3716.5.19898271") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3716.5.)
 
 In the payment of workers’ compensation benefits from the Uninsured Employers Fund, the director shall do the following:
 
@@ -2468,11 +2468,11 @@ In the payment of workers’ compensation benefits from the Uninsured Employers 
 
 <a id="sec-3717"></a>
 
-##### [3717.](../../../src/law/us-ca/LAB/3717.xml "LAB3717.1994146148")
+##### [3717.](../../../src/law/us-ca/LAB/3717.xml "LAB3717.1994146148") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3717.)
 
 (a) A findings and award that is the subject of a demand on the Uninsured Employers Fund or an approved compromise and release or stipulated findings and award entered into by the director pursuant to subdivision (e) of [Section 3715][LAB 3715], or a decision and order of the rehabilitation unit of the Division of Workers’ Compensation, that has become final, shall constitute a liquidated claim for damages against an employer in the amount so ascertained and fixed by the appeals board, and the appeals board shall certify the same to the director who may institute a civil action against the employer in the name of the director, as administrator of the Uninsured Employers Fund, for the collection of the award, or may obtain a judgment against the employer pursuant to [Section 5806][LAB 5806]. In the event that the appeals board finds that a corporation is the employer of an injured employee, and that the corporation has not secured the payment of compensation as required by this chapter, the following persons shall be jointly and severally liable with the corporation to the director in the action:
 
-(1) All persons who are a parent, as defined in [Section 175 of the Corporations Code][CORP 175], of the corporation.
+(1) All persons who are a parent, as defined in Section 175 of the Corporations Code, of the corporation.
 
 (2) All persons who are substantial shareholders, as defined in subdivision (b), of the corporation or its parent. In the action it shall be sufficient for plaintiff to set forth a copy of the findings and award of the appeals board relative to the claims as certified by the appeals board to the director and to state that there is due to plaintiff on account of the finding and award of the appeals board a specified sum which plaintiff claims with interest. The director shall be further entitled to costs and reasonable attorney fees, and to his or her investigation and litigation expenses for the appeals board proceedings, and a reasonable attorney fee for litigating the appeals board proceedings. A certified copy of the findings and award in the claim shall be attached to the complaint. The contents of the findings and award shall be deemed proved. The answer or demurrer to the complaint shall be filed within 10 days, the reply or demurrer to the answer within 20 days, and the demurrer to the reply within 30 days after the return day of the summons or service by publication. All motions and demurrers shall be submitted to the court within 10 days after they are filed. At the time the civil action filed pursuant to this section is at issue, it shall be placed at the head of the trial docket and shall be first in order for trial.
 
@@ -2480,21 +2480,21 @@ Nothing in this chapter shall be construed to preclude informal adjustment by th
 
 (b) As used in this section, “substantial shareholder” means a shareholder who owns at least 15 percent of the total value of all classes of stock, or, if no stock has been issued, who owns at least 15 percent of the beneficial interests in the corporation.
 
-(c) For purposes of this section, in determining the ownership of stock or beneficial interest in the corporation, in the determination of whether a person is a substantial shareholder of the corporation, the rules of attribution of ownership of [Section 17384 of the Revenue and Taxation Code][RTC 17384] shall be applied.
+(c) For purposes of this section, in determining the ownership of stock or beneficial interest in the corporation, in the determination of whether a person is a substantial shareholder of the corporation, the rules of attribution of ownership of Section 17384 of the Revenue and Taxation Code shall be applied.
 
 (d) For purposes of this section, “corporation” shall not include:
 
-(1) Any corporation which is the issuer of any security which is exempted by [Section 25101 of the Corporations Code][CORP 25101] from [Section 25130 of the Corporations Code][CORP 25130].
+(1) Any corporation which is the issuer of any security which is exempted by Section 25101 of the Corporations Code from Section 25130 of the Corporations Code.
 
-(2) Any corporation which is the issuer of any security exempted by subdivision (c), (d), or (i) of [Section 25100 of the Corporations Code][CORP 25100] from Sections 25110, 25120, and 25130 of the Corporations Code.
+(2) Any corporation which is the issuer of any security exempted by subdivision (c), (d), or (i) of Section 25100 of the Corporations Code from Sections 25110, 25120, and 25130 of the Corporations Code.
 
-(3) Any corporation which is the issuer of any security which has qualified either by coordination, as provided by [Section 25111 of the Corporations Code][CORP 25111], or by notification, as provided by [Section 25112 of the Corporations Code][CORP 25112].
+(3) Any corporation which is the issuer of any security which has qualified either by coordination, as provided by Section 25111 of the Corporations Code, or by notification, as provided by Section 25112 of the Corporations Code.
 
 <p class="history">Amended by Stats. 1994, Ch. 146, Sec. 148.   Effective January 1, 1995.</p>
 
 <a id="sec-3717.1"></a>
 
-##### [3717.1.](../../../src/law/us-ca/LAB/3717.1.xml "LAB3717.1.198515473")
+##### [3717.1.](../../../src/law/us-ca/LAB/3717.1.xml "LAB3717.1.198515473") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3717.1.)
 
 In any claim in which an alleged uninsured employer is a corporation, the director may cause substantial shareholders and parents, as defined by [Section 3717][LAB 3717], to be joined as parties. Substantial shareholders may be served as provided in this division for service on adverse parties, or if they cannot be found with reasonable diligence, by serving the corporation. The corporation, upon this service, shall notify the shareholder of the service, and mail the served document to him or her at the shareholder’s last address known to the corporation.
 
@@ -2502,7 +2502,7 @@ In any claim in which an alleged uninsured employer is a corporation, the direct
 
 <a id="sec-3717.2"></a>
 
-##### [3717.2.](../../../src/law/us-ca/LAB/3717.2.xml "LAB3717.2.198515474")
+##### [3717.2.](../../../src/law/us-ca/LAB/3717.2.xml "LAB3717.2.198515474") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3717.2.)
 
 Upon request of the director, the appeals board shall make findings of whether persons are substantial shareholders or parents, as defined in [Section 3717][LAB 3717]. The director may in his or her discretion proceed against substantial shareholders and parents pursuant to [Section 3717][LAB 3717] without those findings of the appeals board.
 
@@ -2510,7 +2510,7 @@ Upon request of the director, the appeals board shall make findings of whether p
 
 <a id="sec-3718"></a>
 
-##### [3718.](../../../src/law/us-ca/LAB/3718.xml "LAB3718.19761036")
+##### [3718.](../../../src/law/us-ca/LAB/3718.xml "LAB3718.19761036") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3718.)
 
 The cause of action provided in [Section 3717][LAB 3717] and any cause of action arising out of [Section 3722][LAB 3722] may be joined in one action against an employer. The amount recovered in such action from such employer shall be paid into the State Treasury to the credit of the Uninsured Employers Fund.
 
@@ -2518,7 +2518,7 @@ The cause of action provided in [Section 3717][LAB 3717] and any cause of action
 
 <a id="sec-3719"></a>
 
-##### [3719.](../../../src/law/us-ca/LAB/3719.xml "LAB3719.1980852")
+##### [3719.](../../../src/law/us-ca/LAB/3719.xml "LAB3719.1980852") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3719.)
 
 Any suit, action, proceeding, or award brought or made against any employer under [Section 3717][LAB 3717] may be compromised by the director, or such suit, action, or proceeding may be prosecuted to final judgment as in the discretion of the director may best subserve the interests of the Uninsured Employers Fund.
 
@@ -2526,7 +2526,7 @@ Any suit, action, proceeding, or award brought or made against any employer unde
 
 <a id="sec-3720"></a>
 
-##### [3720.](../../../src/law/us-ca/LAB/3720.xml "LAB3720.199212262")
+##### [3720.](../../../src/law/us-ca/LAB/3720.xml "LAB3720.199212262") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3720.)
 
 (a) When the appeals board or the director determines under [Section 3715][LAB 3715] or 3716 that an employer has not secured the payment of compensation as required by this division or when the director has determined that the employer is prima facie illegally uninsured, the director may file for record in the office of the county recorder in the counties where the employer’s property is possibly located, a certificate of lien showing the date that the employer was determined to be illegally uninsured or the date that the director has determined that the employer was prima facie illegally uninsured. The certificate shall show the name and address of the employer against whom it was filed, and the fact that the employer has not secured the payment of compensation as required by this division. Upon the recordation, the certificate shall constitute a valid lien in favor of the director, and shall have the same force, effect and priority as a judgment lien and shall continue for 10 years from the time of the recording of the certificate unless sooner released or otherwise discharged. A copy of the certificate shall be served upon the employer by mail, by the director. A facsimile signature of the director accompanied by the seal imprint of the department shall be sufficient for recording purposes of liens and releases or cancellations thereof considered herein. Certificates of liens may be filed in any or all counties of the state, depending upon the information the director obtains concerning the employer’s assets.
 
@@ -2540,7 +2540,7 @@ Any suit, action, proceeding, or award brought or made against any employer unde
 
 <a id="sec-3720.1"></a>
 
-##### [3720.1.](../../../src/law/us-ca/LAB/3720.1.xml "LAB3720.1.198515476")
+##### [3720.1.](../../../src/law/us-ca/LAB/3720.1.xml "LAB3720.1.198515476") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3720.1.)
 
 (a) In any claim in which the alleged uninsured employer is a corporation, for purposes of filing certificates of lien pursuant to [Section 3720][LAB 3720], the director may determine, according to the evidence available to him or her, whether a person is prima facie a parent or substantial shareholder, as defined in [Section 3717][LAB 3717]. A finding that a person was prima facie a parent or substantial shareholder shall be made when the director determines that there is sufficient evidence to constitute a prima facie case that the person was a parent or substantial shareholder.
 
@@ -2552,7 +2552,7 @@ Any suit, action, proceeding, or award brought or made against any employer unde
 
 <a id="sec-3720.2"></a>
 
-##### [3720.2.](../../../src/law/us-ca/LAB/3720.2.xml "LAB3720.2.20257901")
+##### [3720.2.](../../../src/law/us-ca/LAB/3720.2.xml "LAB3720.2.20257901") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3720.2.)
 
 (a) In a claim in which the uninsured employer or a substantial shareholder, as determined pursuant to this article, has caused to be recorded in a county a vesting deed conveying an ownership interest in real property after the date of the employee’s injury and prior to the recording of a certificate of lien in the county by the director pursuant to [Section 3720][LAB 3720], and provided that such property has not subsequently been transferred to a bona fide purchaser, the director may determine according to the evidence available to the director whether the transferor of such real property intended to retain a beneficial interest in the real property, such that a resulting trust for the benefit of the uninsured employer or substantial shareholder was created. A prima facie finding that the transaction created a resulting trust for the benefit of the uninsured employer or substantial shareholder may be made when the director determines that there is sufficient evidence to show either of the following circumstances are present:
 
@@ -2586,7 +2586,7 @@ Any suit, action, proceeding, or award brought or made against any employer unde
 
 <a id="sec-3721"></a>
 
-##### [3721.](../../../src/law/us-ca/LAB/3721.xml "LAB3721.198515477")
+##### [3721.](../../../src/law/us-ca/LAB/3721.xml "LAB3721.198515477") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3721.)
 
 The director shall provide the employer with a certificate of cancellation of lien after the employer has paid to the claimant or to the Uninsured Employers Fund the amount of the compensation or benefits which has been ordered paid to the claimant, or when the application has finally been denied after the claimant has exhausted the remedies provided by law in those cases, or when the employer has filed a bond in the amount and with such surety as the appeals board approves conditioned on the payment of all sums ordered paid to the claimant, or when, after a finding that the employer was prima facie illegally uninsured, it is finally determined that the finding was in error. The recorder shall make no charge for filing the certificates of lien, for filing amended certificates of lien, or for cancellation when liens are filed in error. Cancellation of lien certificates provided to the employer may be filed for recordation by the employer at his or her expense.
 
@@ -2594,7 +2594,7 @@ The director shall provide the employer with a certificate of cancellation of li
 
 <a id="sec-3722"></a>
 
-##### [3722.](../../../src/law/us-ca/LAB/3722.xml "LAB3722.20096401")
+##### [3722.](../../../src/law/us-ca/LAB/3722.xml "LAB3722.20096401") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3722.)
 
 (a) At the time the stop order is issued and served pursuant to [Section 3710.1][LAB 3710.1], the director shall also issue and serve a penalty assessment order requiring the uninsured employer to pay to the director, for deposit in the State Treasury to the credit of the Uninsured Employers Fund, the sum of one thousand five hundred dollars (\$1,500) per employee employed at the time the order is issued and served, as an additional penalty for being uninsured at that time or issue and serve a penalty assessment order pursuant to subdivision (b).
 
@@ -2622,7 +2622,7 @@ After the time for any appeal has expired and the adjudication of the claim has 
 
 <a id="sec-3725"></a>
 
-##### [3725.](../../../src/law/us-ca/LAB/3725.xml "LAB3725.19889613")
+##### [3725.](../../../src/law/us-ca/LAB/3725.xml "LAB3725.19889613") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3725.)
 
 If an employer desires to contest a penalty assessment order, the employer shall file with the director a written request for a hearing within 15 days after service of the order. Upon receipt of the request, the director shall set the matter for a hearing within 30 days thereafter and shall notify the employer of the time and place of the hearing by mail at least 10 days prior to the date of the hearing. The decision of the director shall consist of a notice of findings and findings which shall be served on all parties to the hearing by registered or certified mail within 15 days after the hearing. Any amount found due by the director as a result of a hearing shall become due and payable 45 days after notice of the findings and written findings have been mailed by registered or certified mail to the party assessed. A writ of mandate may be taken from these findings to the appropriate superior court upon the execution by the party assessed of a bond to the state in double the amount found due and ordered paid by the director, as long as the party agrees to pay any judgment and costs rendered against the party for the assessment. The writ shall be taken within 45 days after mailing the notice of findings and findings.
 
@@ -2630,7 +2630,7 @@ If an employer desires to contest a penalty assessment order, the employer shall
 
 <a id="sec-3726"></a>
 
-##### [3726.](../../../src/law/us-ca/LAB/3726.xml "LAB3726.1980852")
+##### [3726.](../../../src/law/us-ca/LAB/3726.xml "LAB3726.1980852") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3726.)
 
 (a) When no petition objecting to a penalty assessment order is filed, a certified copy of the order may be filed by the director in the office of the clerk of the superior court in any county in which the employer has property or in which the employer has or had a place of business. The clerk, immediately upon such filing, shall enter judgment for the state against the employer in the amount shown on the penalty assessment order.
 
@@ -2642,7 +2642,7 @@ If an employer desires to contest a penalty assessment order, the employer shall
 
 <a id="sec-3727"></a>
 
-##### [3727.](../../../src/law/us-ca/LAB/3727.xml "LAB3727.1980852")
+##### [3727.](../../../src/law/us-ca/LAB/3727.xml "LAB3727.1980852") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3727.)
 
 If the director determines pursuant to [Section 3722][LAB 3722] that an employer has failed to secure the payment of compensation as required by this division, the director may file with the county recorder of any counties in which such employer’s property may be located his certificate of the amount of penalty due from such employer and such amount shall be a lien in favor of the director from the date of such filing against the real property and personal property of the employer within the county in which such certificate is filed. The recorder shall accept and file such certificate and record the same as a mortgage on real estate and shall file the same as a security interest and he shall index the same as mortgage on real estate and as a security interest. Certificates of liens may be filed in any and all counties of the state, depending upon the information the director obtains concerning the employer’s assets. The recorder shall make no charge for the services provided by this section to be performed by him. Upon payment of the penalty assessment, the director shall issue a certificate of cancellation of penalty assessment, which may be recorded by the employer at his expense.
 
@@ -2650,7 +2650,7 @@ If the director determines pursuant to [Section 3722][LAB 3722] that an employer
 
 <a id="sec-3727.1"></a>
 
-##### [3727.1.](../../../src/law/us-ca/LAB/3727.1.xml "LAB3727.1.1980852")
+##### [3727.1.](../../../src/law/us-ca/LAB/3727.1.xml "LAB3727.1.1980852") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3727.1.)
 
 The director may withdraw a stop order or a penalty assessment order where investigation reveals the employer had secured the payment of compensation as required by [Section 3700][LAB 3700] on the date and at the time of service of such order. The director also may withdraw a penalty assessment order where investigation discloses that the employer was insured on the date and at the time of an injury or claimed injury, or where an insured employer responded in writing to a request to furnish the status of his workers’ compensation coverage within the time prescribed.
 
@@ -2658,17 +2658,17 @@ The director may withdraw a stop order or a penalty assessment order where inves
 
 <a id="sec-3728"></a>
 
-##### [3728.](../../../src/law/us-ca/LAB/3728.xml "LAB3728.200322830")
+##### [3728.](../../../src/law/us-ca/LAB/3728.xml "LAB3728.200322830") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3728.)
 
-(a) The director may draw from the State Treasury out of the Uninsured Employers Benefits Trust Fund for the purposes of Sections 3716 and 3716.1, without at the time presenting vouchers and itemized statements, a sum not to exceed in the aggregate the level provided for pursuant to [Section 16400 of the Government Code][GOV 16400], to be used as a cash revolving fund. The revolving fund shall be deposited in any banks and under any conditions as the Department of General Services determines. The Controller shall draw his or her warrants in favor of the Director of Industrial Relations for the amounts so withdrawn and the Treasurer shall pay these warrants.
+(a) The director may draw from the State Treasury out of the Uninsured Employers Benefits Trust Fund for the purposes of Sections 3716 and 3716.1, without at the time presenting vouchers and itemized statements, a sum not to exceed in the aggregate the level provided for pursuant to Section 16400 of the Government Code, to be used as a cash revolving fund. The revolving fund shall be deposited in any banks and under any conditions as the Department of General Services determines. The Controller shall draw his or her warrants in favor of the Director of Industrial Relations for the amounts so withdrawn and the Treasurer shall pay these warrants.
 
-(b) Expenditures made from the revolving fund in payment of claims for compensation due from the Uninsured Employers Benefits Trust Fund and from the Workers’ Compensation Administration Revolving Fund for administrative and adjusting services rendered are exempted from the operation of [Section 925.6 of the Government Code][GOV 925.6]. Reimbursement of the revolving fund from the Uninsured Employers Benefits Trust Fund or the Workers’ Compensation Administration Revolving Fund for expenditures shall be made upon presentation to the Controller of an abstract or statement of the expenditures. The abstract or statement shall be in any form as the Controller requires.
+(b) Expenditures made from the revolving fund in payment of claims for compensation due from the Uninsured Employers Benefits Trust Fund and from the Workers’ Compensation Administration Revolving Fund for administrative and adjusting services rendered are exempted from the operation of Section 925.6 of the Government Code. Reimbursement of the revolving fund from the Uninsured Employers Benefits Trust Fund or the Workers’ Compensation Administration Revolving Fund for expenditures shall be made upon presentation to the Controller of an abstract or statement of the expenditures. The abstract or statement shall be in any form as the Controller requires.
 
 <p class="history">Amended by Stats. 2003, Ch. 228, Sec. 30.   Effective August 11, 2003.</p>
 
 <a id="sec-3730"></a>
 
-##### [3730.](../../../src/law/us-ca/LAB/3730.xml "LAB3730.1980852")
+##### [3730.](../../../src/law/us-ca/LAB/3730.xml "LAB3730.1980852") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3730.)
 
 When the last day for filing any instrument or other document pursuant to this chapter falls upon a Saturday, Sunday or other holiday, such act may be performed upon the next business day with the same effect as if it had been performed upon the day appointed.
 
@@ -2676,7 +2676,7 @@ When the last day for filing any instrument or other document pursuant to this c
 
 <a id="sec-3731"></a>
 
-##### [3731.](../../../src/law/us-ca/LAB/3731.xml "LAB3731.1980852")
+##### [3731.](../../../src/law/us-ca/LAB/3731.xml "LAB3731.1980852") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3731.)
 
 Any stop order or penalty assessment order may be personally served upon the employer either by (1) manual delivery of the order to the employer personally or by (2) leaving signed copies of the order during usual office hours with the person who is apparently in charge of the office and by thereafter mailing copies of the order by first class mail, postage prepaid to the employer at the place where signed copies of the order were left.
 
@@ -2684,7 +2684,7 @@ Any stop order or penalty assessment order may be personally served upon the emp
 
 <a id="sec-3732"></a>
 
-##### [3732.](../../../src/law/us-ca/LAB/3732.xml "LAB3732.19894613")
+##### [3732.](../../../src/law/us-ca/LAB/3732.xml "LAB3732.19894613") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3732.)
 
 (a) If compensation is paid or becomes payable from the Uninsured Employers Fund, whether as a result of a findings and award, award based upon stipulations, compromise and release executed on behalf of the director, or payments voluntarily furnished by the director pursuant to [Section 4903.3][LAB 4903.3], the director may recover damages from any person or entity, other than the employer, whose tortious act or omission proximately caused the injury or death of the employee. The damages shall include any compensation, including additional compensation by way of interest or penalty, paid or payable by the director, plus the expense incurred by the director in investigating and litigating the workers’ compensation claim and a reasonable attorney fee for litigating the workers’ compensation claim. The director may compromise, or settle and release any claim, and may waive any claim, including the lien allowed by this section, in whole or in part, for the convenience of the director.
 
@@ -2714,7 +2714,7 @@ Any stop order or penalty assessment order may be personally served upon the emp
 
 <a id="sec-3733"></a>
 
-##### [3733.](../../../src/law/us-ca/LAB/3733.xml "LAB3733.20152901")
+##### [3733.](../../../src/law/us-ca/LAB/3733.xml "LAB3733.20152901") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3733.)
 
 (a) The Legislature finds and declares that it is in the best interest of the State of California to provide a person, regardless of his or her citizenship or immigration status, with the benefits provided pursuant to this article, and therefore enacts this section pursuant to Section 1621(d) of Title 8 of the United States Code.
 
@@ -2734,7 +2734,7 @@ Any stop order or penalty assessment order may be personally served upon the emp
 
 <a id="sec-3740"></a>
 
-##### [3740.](../../../src/law/us-ca/LAB/3740.xml "LAB3740.1986112815")
+##### [3740.](../../../src/law/us-ca/LAB/3740.xml "LAB3740.1986112815") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3740.)
 
 It is the intent of the Legislature in enacting this article and Article 1 (commencing with [Section 3700][LAB 3700]) to provide for the continuation of workers’ compensation benefits delayed due to the failure of a private self-insured employer to meet its compensation obligations when the employers’ security deposit is either inadequate or not immediately accessible for the payment of benefits. With respect to the continued liability of a surety for claims that arose under a bond after termination of that bond and to a surety’s liability for the cost of administration of claims, it is the intent of the Legislature to clarify existing law. The Legislature finds and declares that the establishment of the Self-Insurers’ Security Fund is a necessary component of a complete system of workers’ compensation, required by Section 4 of Article XIV of the California Constitution, to have adequate provisions for the comfort, health and safety, and general welfare of any and all workers and their dependents to the extent of relieving the consequences of any industrial injury or death, and full provision for securing the payment of compensation.
 
@@ -2742,7 +2742,7 @@ It is the intent of the Legislature in enacting this article and Article 1 (comm
 
 <a id="sec-3741"></a>
 
-##### [3741.](../../../src/law/us-ca/LAB/3741.xml "LAB3741.19842525")
+##### [3741.](../../../src/law/us-ca/LAB/3741.xml "LAB3741.19842525") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3741.)
 
 As used in this article:
 
@@ -2762,7 +2762,7 @@ As used in this article:
 
 <a id="sec-3742"></a>
 
-##### [3742.](../../../src/law/us-ca/LAB/3742.xml "LAB3742.201236323")
+##### [3742.](../../../src/law/us-ca/LAB/3742.xml "LAB3742.201236323") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3742.)
 
 (a) The Self-Insurers’ Security Fund shall be established as a Nonprofit Mutual Benefit Corporation pursuant to Part 3 (commencing with [Section 7110][LAB 7110]) of Division 2 of Title 1 of the Corporations Code and this article. If any provision of the Nonprofit Mutual Benefit Corporation Law conflicts with any provision of this article, the provisions of this article shall apply. Each private self-insurer shall participate as a member in the fund, unless its liabilities have been turned over to the fund pursuant to [Section 3701.5][LAB 3701.5], at which time its membership in the fund is relinquished.
 
@@ -2776,7 +2776,7 @@ As used in this article:
 
 <a id="sec-3743"></a>
 
-##### [3743.](../../../src/law/us-ca/LAB/3743.xml "LAB3743.19842525")
+##### [3743.](../../../src/law/us-ca/LAB/3743.xml "LAB3743.19842525") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3743.)
 
 (a) Upon order of the director pursuant to [Section 3701.5][LAB 3701.5], the fund shall assume the workers’ compensation obligations of an insolvent self-insurer.
 
@@ -2794,7 +2794,7 @@ As used in this article:
 
 <a id="sec-3744"></a>
 
-##### [3744.](../../../src/law/us-ca/LAB/3744.xml "LAB3744.201236324")
+##### [3744.](../../../src/law/us-ca/LAB/3744.xml "LAB3744.201236324") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3744.)
 
 (a) (1) The fund shall have the right and obligation to obtain reimbursement from an insolvent self-insurer up to the amount of the self-insurer’s workers’ compensation obligations paid and assumed by the fund, including reasonable administrative and legal costs. This right includes, but is not limited to, a right to claim for wages and other necessities of life advanced to claimants as subrogee of the claimants in any action to collect against the self-insured as debtor. For purposes of this section, “insolvent self-insurer” includes the entity to which the certificate of consent to self-insure was issued, any guarantor of the entity’s liabilities under the certificate, any member of a self-insurance group to which the certificate was issued, and any employer who obtained employees from a self-insured employer under subdivision (d) of [Section 3602][LAB 3602].
 
@@ -2812,7 +2812,7 @@ As used in this article:
 
 <a id="sec-3745"></a>
 
-##### [3745.](../../../src/law/us-ca/LAB/3745.xml "LAB3745.201236325")
+##### [3745.](../../../src/law/us-ca/LAB/3745.xml "LAB3745.201236325") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3745.)
 
 (a) The fund shall maintain cash, readily marketable securities, or other assets, or a line of credit, approved by the director, sufficient to immediately continue the payment of the compensation obligations of an insolvent self-insurer pending assessment of the members. The director may establish the minimum amount to be maintained by, or immediately available to, the fund for this purpose.
 
@@ -2824,7 +2824,7 @@ As used in this article:
 
 <a id="sec-3746"></a>
 
-##### [3746.](../../../src/law/us-ca/LAB/3746.xml "LAB3746.201236326")
+##### [3746.](../../../src/law/us-ca/LAB/3746.xml "LAB3746.201236326") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3746.)
 
 The fund shall annually contract for an independent certified audit of the financial activities of the fund. An annual report on the financial status of the fund as of June 30 shall be submitted to the director and to each member, or at the election of the fund, posted on the fund’s Internet Web site.
 
@@ -2832,7 +2832,7 @@ The fund shall annually contract for an independent certified audit of the finan
 
 <a id="sec-3747"></a>
 
-##### [3747.](../../../src/law/us-ca/LAB/3747.xml "LAB3747.19842525")
+##### [3747.](../../../src/law/us-ca/LAB/3747.xml "LAB3747.19842525") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3747.)
 
 This article shall be known and may be referred to as the “Young-La Follette Self-Insurers’ Security Act.”
 
@@ -2846,7 +2846,7 @@ This article shall be known and may be referred to as the “Young-La Follette
 
 <a id="sec-3750"></a>
 
-##### [3750.](../../../src/law/us-ca/LAB/3750.xml "LAB3750.193790")
+##### [3750.](../../../src/law/us-ca/LAB/3750.xml "LAB3750.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3750.)
 
 Nothing in this division shall affect:
 
@@ -2864,7 +2864,7 @@ Nothing in this division shall affect:
 
 <a id="sec-3751"></a>
 
-##### [3751.](../../../src/law/us-ca/LAB/3751.xml "LAB3751.19909971")
+##### [3751.](../../../src/law/us-ca/LAB/3751.xml "LAB3751.19909971") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3751.)
 
 (a) No employer shall exact or receive from any employee any contribution, or make or take any deduction from the earnings of any employee, either directly or indirectly, to cover the whole or any part of the cost of compensation under this division. Violation of this subdivision is a misdemeanor.
 
@@ -2874,7 +2874,7 @@ Nothing in this division shall affect:
 
 <a id="sec-3752"></a>
 
-##### [3752.](../../../src/law/us-ca/LAB/3752.xml "LAB3752.193790")
+##### [3752.](../../../src/law/us-ca/LAB/3752.xml "LAB3752.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3752.)
 
 Liability for compensation shall not be reduced or affected by any insurance, contribution or other benefit whatsoever due to or received by the person entitled to such compensation, except as otherwise provided by this division.
 
@@ -2882,7 +2882,7 @@ Liability for compensation shall not be reduced or affected by any insurance, co
 
 <a id="sec-3753"></a>
 
-##### [3753.](../../../src/law/us-ca/LAB/3753.xml "LAB3753.193790")
+##### [3753.](../../../src/law/us-ca/LAB/3753.xml "LAB3753.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3753.)
 
 The person entitled to compensation may, irrespective of any insurance or other contract, except as otherwise provided in this division, recover such compensation directly from the employer. In addition thereto, he may enforce in his own name, in the manner provided by this division the liability of any insurer either by making the insurer a party to the original application or by filing a separate application for any portion of such compensation.
 
@@ -2890,15 +2890,15 @@ The person entitled to compensation may, irrespective of any insurance or other 
 
 <a id="sec-3754"></a>
 
-##### [3754.](../../../src/law/us-ca/LAB/3754.xml "LAB3754.20128682")
+##### [3754.](../../../src/law/us-ca/LAB/3754.xml "LAB3754.20128682") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3754.)
 
-Except as provided in paragraph (12) of subdivision (f) of [Section 1202.4 of the Penal Code][PEN 1202.4], payment, in whole or in part, of compensation by either the employer or the insurer shall, to the extent thereof, be a bar to recovery against each of them of the amount so paid.
+Except as provided in paragraph (12) of subdivision (f) of Section 1202.4 of the Penal Code, payment, in whole or in part, of compensation by either the employer or the insurer shall, to the extent thereof, be a bar to recovery against each of them of the amount so paid.
 
 <p class="history">Amended by Stats. 2012, Ch. 868, Sec. 2.   (SB 1177)   Effective January 1, 2013.</p>
 
 <a id="sec-3755"></a>
 
-##### [3755.](../../../src/law/us-ca/LAB/3755.xml "LAB3755.19651513")
+##### [3755.](../../../src/law/us-ca/LAB/3755.xml "LAB3755.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3755.)
 
 If the employer is insured against liability for compensation, and if after the suffering of any injury the insurer causes to be served upon any compensation claimant a notice that it has assumed and agreed to pay any compensation to the claimant for which the employer is liable, such employer shall be relieved from liability for compensation to such claimant upon the filing of a copy of such notice with the appeals board. The insurer shall, without further notice, be substituted in place of the employer in any proceeding theretofore or thereafter instituted by such claimant to recover such compensation, and the employer shall be dismissed therefrom.
 
@@ -2908,7 +2908,7 @@ Such proceedings shall not abate on account of such substitution but shall be co
 
 <a id="sec-3756"></a>
 
-##### [3756.](../../../src/law/us-ca/LAB/3756.xml "LAB3756.19651513")
+##### [3756.](../../../src/law/us-ca/LAB/3756.xml "LAB3756.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3756.)
 
 If at the time of the suffering of a compensable injury, the employer is insured against liability for the full amount of compensation payable, he may cause to be served upon the compensation claimant and upon the insurer a notice that the insurer has agreed to pay any compensation for which the employer is liable. The employer may also file a copy of such notice with the appeals board.
 
@@ -2916,7 +2916,7 @@ If at the time of the suffering of a compensable injury, the employer is insured
 
 <a id="sec-3757"></a>
 
-##### [3757.](../../../src/law/us-ca/LAB/3757.xml "LAB3757.19651513")
+##### [3757.](../../../src/law/us-ca/LAB/3757.xml "LAB3757.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3757.)
 
 If it thereafter appears to the satisfaction of the appeals board that the insurer has assumed the liability for compensation, the employer shall thereupon be relieved from liability for compensation to the claimant. The insurer shall, after notice, be substituted in place of the employer in any proceeding instituted by the claimant to recover compensation, and the employer shall be dismissed therefrom.
 
@@ -2924,7 +2924,7 @@ If it thereafter appears to the satisfaction of the appeals board that the insur
 
 <a id="sec-3758"></a>
 
-##### [3758.](../../../src/law/us-ca/LAB/3758.xml "LAB3758.193790")
+##### [3758.](../../../src/law/us-ca/LAB/3758.xml "LAB3758.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3758.)
 
 A proceeding to obtain compensation shall not abate on account of substitution of the insurer in place of the employer and on account of the dismissal of the employer, but shall be continued against such insurer.
 
@@ -2932,7 +2932,7 @@ A proceeding to obtain compensation shall not abate on account of substitution o
 
 <a id="sec-3759"></a>
 
-##### [3759.](../../../src/law/us-ca/LAB/3759.xml "LAB3759.19651513")
+##### [3759.](../../../src/law/us-ca/LAB/3759.xml "LAB3759.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3759.)
 
 The appeals board may enter its order relieving the employer from liability where it appears from the pleadings, stipulations, or proof that an insurer joined as party to the proceeding is liable for the full compensation for which the employer in such proceeding is liable.
 
@@ -2940,7 +2940,7 @@ The appeals board may enter its order relieving the employer from liability wher
 
 <a id="sec-3760"></a>
 
-##### [3760.](../../../src/law/us-ca/LAB/3760.xml "LAB3760.198710194")
+##### [3760.](../../../src/law/us-ca/LAB/3760.xml "LAB3760.198710194") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3760.)
 
 Every employer who is insured against any liability imposed by this division shall file with the insurer a complete report of every injury to each employee as specified in [Section 6409.1][LAB 6409.1]. If not so filed, the insurer may petition the appeals board for an order, or the appeals board may of its own motion issue an order, directing the employer to submit a report of the injury within five days after service of the order. Failure of the employer to comply with the appeals board’s order may be punished by the appeals board as a contempt.
 
@@ -2948,7 +2948,7 @@ Every employer who is insured against any liability imposed by this division sha
 
 <a id="sec-3761"></a>
 
-##### [3761.](../../../src/law/us-ca/LAB/3761.xml "LAB3761.20228351")
+##### [3761.](../../../src/law/us-ca/LAB/3761.xml "LAB3761.20228351") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3761.)
 
 (a) An insurer securing an employer’s liability under this division shall notify the employer, within 15 days, of each claim for indemnity filed against the employer directly with the insurer if the employer has not timely provided to the insurer a report of occupational injury or occupational illness pursuant to [Section 6409.1][LAB 6409.1]. The insurer shall furnish an employer who has not filed this report with an opportunity to provide to the insurer, prior to the expiration of the applicable time period specified in subdivision (b) of [Section 5402][LAB 5402] for rejecting a claim, all relevant information available to the employer concerning the claim.
 
@@ -2970,13 +2970,13 @@ Every employer who is insured against any liability imposed by this division sha
 
 <a id="sec-3762"></a>
 
-##### [3762.](../../../src/law/us-ca/LAB/3762.xml "LAB3762.201344420")
+##### [3762.](../../../src/law/us-ca/LAB/3762.xml "LAB3762.201344420") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3762.)
 
 (a) Except as provided in subdivisions (b) and (c), the insurer shall discuss all elements of the claim file that affect the employer’s premium with the employer, and shall supply copies of the documents that affect the premium at the employer’s expense during reasonable business hours.
 
-(b) The right provided by this section shall not extend to any document that the insurer is prohibited from disclosing to the employer under the attorney-client privilege, any other applicable privilege, or statutory prohibition upon disclosure, or under [Section 1877.4 of the Insurance Code][INS 1877.4].
+(b) The right provided by this section shall not extend to any document that the insurer is prohibited from disclosing to the employer under the attorney-client privilege, any other applicable privilege, or statutory prohibition upon disclosure, or under Section 1877.4 of the Insurance Code.
 
-(c) An insurer, third-party administrator retained by a self-insured employer pursuant to [Section 3702.1][LAB 3702.1] to administer the employer’s workers’ compensation claims, and those employees and agents specified by a self-insured employer to administer the employer’s workers’ compensation claims, are prohibited from disclosing or causing to be disclosed to an employer, any medical information, as defined in [Section 56.05 of the Civil Code][CIV 56.05], about an employee who has filed a workers’ compensation claim, except as follows:
+(c) An insurer, third-party administrator retained by a self-insured employer pursuant to [Section 3702.1][LAB 3702.1] to administer the employer’s workers’ compensation claims, and those employees and agents specified by a self-insured employer to administer the employer’s workers’ compensation claims, are prohibited from disclosing or causing to be disclosed to an employer, any medical information, as defined in Section 56.05 of the Civil Code, about an employee who has filed a workers’ compensation claim, except as follows:
 
 (1) Medical information limited to the diagnosis of the mental or physical condition for which workers’ compensation is claimed and the treatment provided for this condition.
 
@@ -2992,9 +2992,9 @@ Every employer who is insured against any liability imposed by this division sha
 
 <a id="sec-3800"></a>
 
-##### [3800.](../../../src/law/us-ca/LAB/3800.xml "LAB3800.19999828")
+##### [3800.](../../../src/law/us-ca/LAB/3800.xml "LAB3800.19999828") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3800.)
 
-(a) Every county or city which requires the issuance of a permit as a condition precedent to the construction, alteration, improvement, demolition, or repair of any building or structure shall require that each applicant for the permit sign a declaration under penalty of perjury verifying workers’ compensation coverage or exemption from coverage, as required by [Section 19825 of the Health and Safety Code][HSC 19825].
+(a) Every county or city which requires the issuance of a permit as a condition precedent to the construction, alteration, improvement, demolition, or repair of any building or structure shall require that each applicant for the permit sign a declaration under penalty of perjury verifying workers’ compensation coverage or exemption from coverage, as required by Section 19825 of the Health and Safety Code.
 
 (b) At the time of permit issuance, contractors shall show their valid workers’ compensation insurance certificate, or the city or county may verify the workers’ compensation coverage by electronic means.
 
@@ -3008,7 +3008,7 @@ Every employer who is insured against any liability imposed by this division sha
 
 <a id="sec-3820"></a>
 
-##### [3820.](../../../src/law/us-ca/LAB/3820.xml "LAB3820.2002649")
+##### [3820.](../../../src/law/us-ca/LAB/3820.xml "LAB3820.2002649") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3820.)
 
 (a) In enacting this section, the Legislature declares that there exists a compelling interest in eliminating fraud in the workers’ compensation system. The Legislature recognizes that the conduct prohibited by this section is, for the most part, already subject to criminal penalties pursuant to other provisions of law. However, the Legislature finds and declares that the addition of civil money penalties will provide necessary enforcement flexibility. The Legislature, in exercising its plenary authority related to workers’ compensation, declares that these sections are both necessary and carefully tailored to combat the fraud and abuse that is rampant in the workers’ compensation system.
 
@@ -3018,7 +3018,7 @@ Every employer who is insured against any liability imposed by this division sha
 
 (2) Present or cause to be presented any knowingly false or fraudulent written or oral material statement in support of, or in opposition to, any claim for compensation for the purpose of obtaining or denying any compensation, as defined in [Section 3207][LAB 3207].
 
-(3) Knowingly solicit, receive, offer, pay, or accept any rebate, refund, commission, preference, patronage, dividend, discount, or other consideration, whether in the form of money or otherwise, as compensation or inducement for soliciting or referring clients or patients to obtain services or benefits pursuant to Division 4 (commencing with [Section 3200][LAB 3200]) unless the payment or receipt of consideration for services other than the referral of clients or patients is lawful pursuant to [Section 650 of the Business and Professions Code][BPC 650] or expressly permitted by the Rules of Professional Conduct of the State Bar.
+(3) Knowingly solicit, receive, offer, pay, or accept any rebate, refund, commission, preference, patronage, dividend, discount, or other consideration, whether in the form of money or otherwise, as compensation or inducement for soliciting or referring clients or patients to obtain services or benefits pursuant to Division 4 (commencing with [Section 3200][LAB 3200]) unless the payment or receipt of consideration for services other than the referral of clients or patients is lawful pursuant to Section 650 of the Business and Professions Code or expressly permitted by the Rules of Professional Conduct of the State Bar.
 
 (4) Knowingly operate or participate in a service that, for profit, refers or recommends clients or patients to obtain medical or medical-legal services or benefits pursuant to Division 4 (commencing with [Section 3200][LAB 3200]).
 
@@ -3028,27 +3028,27 @@ Every employer who is insured against any liability imposed by this division sha
 
 (d) Any person who violates any provision of this section shall be subject, in addition to any other penalties that may be prescribed by law, to a civil penalty of not less than four thousand dollars (\$4,000) nor more than ten thousand dollars (\$10,000), plus an assessment of not more than three times the amount of the medical treatment expenses paid pursuant to Article 2 (commencing with [Section 4600][LAB 4600]) and medical-legal expenses paid pursuant to Article 2.5 (commencing with [Section 4620][LAB 4620]) for each claim for compensation submitted in violation of this section.
 
-(e) Any person who violates subdivision (b) and who has a prior felony conviction of an offense set forth in Section 1871.1 or 1871.4 of the Insurance Code, or in [Section 549 of the Penal Code][PEN 549], shall be subject, in addition to the penalties set forth in subdivision (d), to a civil penalty of four thousand dollars (\$4,000) for each item or service with respect to which a violation of subdivision (b) occurred.
+(e) Any person who violates subdivision (b) and who has a prior felony conviction of an offense set forth in Section 1871.1 or 1871.4 of the Insurance Code, or in Section 549 of the Penal Code, shall be subject, in addition to the penalties set forth in subdivision (d), to a civil penalty of four thousand dollars (\$4,000) for each item or service with respect to which a violation of subdivision (b) occurred.
 
 (f) The penalties provided for in subdivisions (d) and (e) shall be assessed and recovered in a civil action brought in the name of the people of the State of California by any district attorney.
 
 (g) In assessing the amount of the civil penalty the court shall consider any one or more of the relevant circumstances presented by any of the parties to the case, including, but not limited to, the following: the nature and seriousness of the misconduct, the number of violations, the persistence of the misconduct, the length of time over which the misconduct occurred, the willfulness of the defendant’s misconduct, and the defendant’s assets, liabilities, and net worth.
 
-(h) All penalties collected pursuant to this section shall be paid to the Workers’ Compensation Fraud Account in the Insurance Fund pursuant to [Section 1872.83 of the Insurance Code][INS 1872.83]. All costs incurred by district attorneys in carrying out this article shall be funded from the Workers’ Compensation Fraud Account. It is the intent of the Legislature that the program instituted by this article be supported entirely from funds produced by moneys deposited into the Workers’ Compensation Fraud Account from the imposition of civil money penalties for workers’ compensation fraud collected pursuant to this section. All moneys claimed by district attorneys as costs of carrying out this article shall be paid pursuant to a determination by the Fraud Assessment Commission established by [Section 1872.83 of the Insurance Code][INS 1872.83] and on appropriation by the Legislature.
+(h) All penalties collected pursuant to this section shall be paid to the Workers’ Compensation Fraud Account in the Insurance Fund pursuant to Section 1872.83 of the Insurance Code. All costs incurred by district attorneys in carrying out this article shall be funded from the Workers’ Compensation Fraud Account. It is the intent of the Legislature that the program instituted by this article be supported entirely from funds produced by moneys deposited into the Workers’ Compensation Fraud Account from the imposition of civil money penalties for workers’ compensation fraud collected pursuant to this section. All moneys claimed by district attorneys as costs of carrying out this article shall be paid pursuant to a determination by the Fraud Assessment Commission established by Section 1872.83 of the Insurance Code and on appropriation by the Legislature.
 
 <p class="history">Amended by Stats. 2002, Ch. 6, Sec. 49.   Effective January 1, 2003.</p>
 
 <a id="sec-3822"></a>
 
-##### [3822.](../../../src/law/us-ca/LAB/3822.xml "LAB3822.2002650")
+##### [3822.](../../../src/law/us-ca/LAB/3822.xml "LAB3822.2002650") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3822.)
 
-The administrative director shall, on an annual basis, provide to every employer, claims adjuster, third party administrator, physician, and attorney who participates in the workers’ compensation system, a notice that warns the recipient against committing workers’ compensation fraud. The notice shall specify the penalties that are applied for committing workers’ compensation fraud. The Fraud Assessment Commission, established by [Section 1872.83 of the Insurance Code][INS 1872.83], shall provide the administrative director with all funds necessary to carry out this section.
+The administrative director shall, on an annual basis, provide to every employer, claims adjuster, third party administrator, physician, and attorney who participates in the workers’ compensation system, a notice that warns the recipient against committing workers’ compensation fraud. The notice shall specify the penalties that are applied for committing workers’ compensation fraud. The Fraud Assessment Commission, established by Section 1872.83 of the Insurance Code, shall provide the administrative director with all funds necessary to carry out this section.
 
 <p class="history">Added by Stats. 2002, Ch. 6, Sec. 50.   Effective January 1, 2003.</p>
 
 <a id="sec-3823"></a>
 
-##### [3823.](../../../src/law/us-ca/LAB/3823.xml "LAB3823.20215547")
+##### [3823.](../../../src/law/us-ca/LAB/3823.xml "LAB3823.20215547") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3823.)
 
 (a) The administrative director, in coordination with the Bureau of Fraudulent Claims of the Department of Insurance, the Medi-Cal Fraud Task Force, and the Division of Medi-Cal Fraud and Elder Abuse of the Department of Justice, or their successor entities, shall adopt protocols, to the extent that these protocols are applicable to achieve the purpose of subdivision (b), similar to those adopted by the Department of Insurance concerning medical billing and provider fraud.
 
@@ -3066,7 +3066,7 @@ The administrative director shall, on an annual basis, provide to every employer
 
 <a id="sec-3850"></a>
 
-#### [3850.](../../../src/law/us-ca/LAB/3850.xml "LAB3850.19842526")
+#### [3850.](../../../src/law/us-ca/LAB/3850.xml "LAB3850.19842526") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3850.)
 
 As used in this chapter:
 
@@ -3080,7 +3080,7 @@ As used in this chapter:
 
 <a id="sec-3851"></a>
 
-#### [3851.](../../../src/law/us-ca/LAB/3851.xml "LAB3851.193790")
+#### [3851.](../../../src/law/us-ca/LAB/3851.xml "LAB3851.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3851.)
 
 The death of the employee or of any other person, does not abate any right of action established by this chapter.
 
@@ -3088,7 +3088,7 @@ The death of the employee or of any other person, does not abate any right of ac
 
 <a id="sec-3852"></a>
 
-#### [3852.](../../../src/law/us-ca/LAB/3852.xml "LAB3852.20257631")
+#### [3852.](../../../src/law/us-ca/LAB/3852.xml "LAB3852.20257631") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3852.)
 
 (a) The claim of an employee, including, but not limited to, any peace officer or firefighter, for compensation does not affect their claim or right of action for all damages proximately resulting from the injury or death against any person other than the employer. Except as provided in subdivision (b), an employer who pays, or becomes obligated to pay compensation, or who pays, or becomes obligated to pay salary in lieu of compensation, or who pays or becomes obligated to pay an amount to the Department of Industrial Relations pursuant to [Section 4706.5][LAB 4706.5], may likewise make a claim or bring an action against the third person. In the latter event the employer may recover in the same suit, in addition to the total amount of compensation, damages for which they were liable including all salary, wage, pension, or other emolument paid to the employee or to their dependents. The respective rights against the third person of the heirs of an employee claiming under Section 377.60 of the Code of Civil Procedure, and an employer claiming pursuant to this section, shall be determined by the court.
 
@@ -3116,7 +3116,7 @@ The death of the employee or of any other person, does not abate any right of ac
 
 <a id="sec-3853"></a>
 
-#### [3853.](../../../src/law/us-ca/LAB/3853.xml "LAB3853.1980582")
+#### [3853.](../../../src/law/us-ca/LAB/3853.xml "LAB3853.1980582") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3853.)
 
 If either the employee or the employer brings an action against such third person, he shall forthwith give to the other a copy of the complaint by personal service or certified mail. Proof of such service shall be filed in such action. If the action is brought by either the employer or employee, the other may, at any time before trial on the facts, join as party plaintiff or shall consolidate his action, if brought independently.
 
@@ -3124,7 +3124,7 @@ If either the employee or the employer brings an action against such third perso
 
 <a id="sec-3854"></a>
 
-#### [3854.](../../../src/law/us-ca/LAB/3854.xml "LAB3854.19591255")
+#### [3854.](../../../src/law/us-ca/LAB/3854.xml "LAB3854.19591255") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3854.)
 
 If the action is prosecuted by the employer alone, evidence of any amount which the employer has paid or become obligated to pay by reason of the injury or death of the employee is admissible, and such expenditures or liability shall be considered as proximately resulting from such injury or death in addition to any other items of damage proximately resulting therefrom.
 
@@ -3132,7 +3132,7 @@ If the action is prosecuted by the employer alone, evidence of any amount which 
 
 <a id="sec-3855"></a>
 
-#### [3855.](../../../src/law/us-ca/LAB/3855.xml "LAB3855.193790")
+#### [3855.](../../../src/law/us-ca/LAB/3855.xml "LAB3855.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3855.)
 
 If the employee joins in or prosecutes such action, either the evidence of the amount of disability indemnity or death benefit paid or to be paid by the employer or the evidence of loss of earning capacity by the employee shall be admissible, but not both. Proof of all other items of damage to either the employer or employee proximately resulting from such injury or death is admissible and is part of the damages.
 
@@ -3140,7 +3140,7 @@ If the employee joins in or prosecutes such action, either the evidence of the a
 
 <a id="sec-3856"></a>
 
-#### [3856.](../../../src/law/us-ca/LAB/3856.xml "LAB3856.19591255")
+#### [3856.](../../../src/law/us-ca/LAB/3856.xml "LAB3856.19591255") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3856.)
 
 In the event of suit against such third party:
 
@@ -3156,7 +3156,7 @@ In the event of suit against such third party:
 
 <a id="sec-3857"></a>
 
-#### [3857.](../../../src/law/us-ca/LAB/3857.xml "LAB3857.193790")
+#### [3857.](../../../src/law/us-ca/LAB/3857.xml "LAB3857.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3857.)
 
 The court shall, upon further application at any time before the judgment is satisfied, allow as a further lien the amount of any expenditures of the employer for compensation subsequent to the original order.
 
@@ -3164,7 +3164,7 @@ The court shall, upon further application at any time before the judgment is sat
 
 <a id="sec-3858"></a>
 
-#### [3858.](../../../src/law/us-ca/LAB/3858.xml "LAB3858.20257632")
+#### [3858.](../../../src/law/us-ca/LAB/3858.xml "LAB3858.20257632") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3858.)
 
 (a) Except as provided in subdivision (b), after payment of litigation expenses and attorney’s fees fixed by the court pursuant to [Section 3856][LAB 3856] and payment of the employer’s lien, the employer shall be relieved from the obligation to pay further compensation to or on behalf of the employee under this division up to the entire amount of the balance of the judgment, if satisfied, without any deduction. No satisfaction of such judgment in whole or in part, shall be valid without giving the employer notice and a reasonable opportunity to perfect and satisfy their lien.
 
@@ -3174,7 +3174,7 @@ The court shall, upon further application at any time before the judgment is sat
 
 <a id="sec-3859"></a>
 
-#### [3859.](../../../src/law/us-ca/LAB/3859.xml "LAB3859.20257633")
+#### [3859.](../../../src/law/us-ca/LAB/3859.xml "LAB3859.20257633") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3859.)
 
 (a) (1) Except as provided in paragraph (2), a release or settlement of any claim under this chapter as to either the employee or the employer is not valid without the written consent of both. Proof of service filed with the court is sufficient in any action or proceeding where such approval is required by law.
 
@@ -3188,7 +3188,7 @@ The court shall, upon further application at any time before the judgment is sat
 
 <a id="sec-3860"></a>
 
-#### [3860.](../../../src/law/us-ca/LAB/3860.xml "LAB3860.20257634")
+#### [3860.](../../../src/law/us-ca/LAB/3860.xml "LAB3860.20257634") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3860.)
 
 (a) (1) Except as provided in paragraph (2), a release or settlement under this chapter, with or without suit, is not valid or binding as to any party thereto without notice to both the employer and the employee, with opportunity to the employer to recover the amount of compensation the employer has paid or become obligated to pay and any special damages to which the employer may be entitled under [Section 3852][LAB 3852], and opportunity to the employee to recover all damages the employee has suffered and with provision for determination of expenses and attorney’s fees as herein provided.
 
@@ -3210,7 +3210,7 @@ The court shall, upon further application at any time before the judgment is sat
 
 <a id="sec-3861"></a>
 
-#### [3861.](../../../src/law/us-ca/LAB/3861.xml "LAB3861.20257635")
+#### [3861.](../../../src/law/us-ca/LAB/3861.xml "LAB3861.20257635") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3861.)
 
 (a) Except as provided in subdivision (b), the appeals board is empowered to and shall allow, as a credit to the employer to be applied against their liability for compensation, such amount of any recovery by the employee for their injury, either by settlement or after judgment, as has not theretofore been applied to the payment of expenses or attorneys’ fees, pursuant to the provisions of Sections 3856, 3858, and 3860, or has not been applied to reimburse the employer.
 
@@ -3220,7 +3220,7 @@ The court shall, upon further application at any time before the judgment is sat
 
 <a id="sec-3862"></a>
 
-#### [3862.](../../../src/law/us-ca/LAB/3862.xml "LAB3862.20257636")
+#### [3862.](../../../src/law/us-ca/LAB/3862.xml "LAB3862.20257636") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3862.)
 
 (a) Except as provided in subdivision (b), an employer entitled to and who has been allowed and has perfected a lien upon the judgment or award in favor of an employee against any third party for damages occasioned to the same employer by payment of compensation, expenses of medical treatment, and any other charges under this act, may enforce payment of the lien against the third party, or, in case the damages recovered by the employee have been paid to the employee, against the employee to the extent of the lien, in the manner provided for enforcement of money judgments generally.
 
@@ -3230,7 +3230,7 @@ The court shall, upon further application at any time before the judgment is sat
 
 <a id="sec-3864"></a>
 
-#### [3864.](../../../src/law/us-ca/LAB/3864.xml "LAB3864.1959955")
+#### [3864.](../../../src/law/us-ca/LAB/3864.xml "LAB3864.1959955") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3864.)
 
 If an action as provided in this chapter prosecuted by the employee, the employer, or both jointly against the third person results in judgment against such third person, or settlement by such third person, the employer shall have no liability to reimburse or hold such third person harmless on such judgment or settlement in absence of a written agreement so to do executed prior to the injury.
 
@@ -3238,7 +3238,7 @@ If an action as provided in this chapter prosecuted by the employee, the employe
 
 <a id="sec-3865"></a>
 
-#### [3865.](../../../src/law/us-ca/LAB/3865.xml "LAB3865.198912801")
+#### [3865.](../../../src/law/us-ca/LAB/3865.xml "LAB3865.198912801") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3865.)
 
 Any judgment or settlement of an action as provided for in this chapter is, upon notice to the court, subject to the same lien claims of the Employment Development Department as are provided for in Chapter 1 (commencing with [Section 4900][LAB 4900]) of Part 3, and shall be allowed by the court as it determines necessary to avoid a duplication of payment as compensation to the employee for lost earnings.
 
@@ -3252,7 +3252,7 @@ Any judgment or settlement of an action as provided for in this chapter is, upon
 
 <a id="sec-4050"></a>
 
-#### [4050.](../../../src/law/us-ca/LAB/4050.xml "LAB4050.19651513")
+#### [4050.](../../../src/law/us-ca/LAB/4050.xml "LAB4050.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4050.)
 
 Whenever the right to compensation under this division exists in favor of an employee, he shall, upon the written request of his employer, submit at reasonable intervals to examination by a practicing physician, provided and paid for by the employer, and shall likewise submit to examination at reasonable intervals by any physician selected by the administrative director or appeals board or referee thereof.
 
@@ -3260,7 +3260,7 @@ Whenever the right to compensation under this division exists in favor of an emp
 
 <a id="sec-4051"></a>
 
-#### [4051.](../../../src/law/us-ca/LAB/4051.xml "LAB4051.193790")
+#### [4051.](../../../src/law/us-ca/LAB/4051.xml "LAB4051.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4051.)
 
 The request or order for the medical examination shall fix a time and place therefor, due consideration being given to the convenience of the employee and his physical condition and ability to attend at the time and place fixed.
 
@@ -3268,7 +3268,7 @@ The request or order for the medical examination shall fix a time and place ther
 
 <a id="sec-4052"></a>
 
-#### [4052.](../../../src/law/us-ca/LAB/4052.xml "LAB4052.193790")
+#### [4052.](../../../src/law/us-ca/LAB/4052.xml "LAB4052.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4052.)
 
 The employee may employ at his own expense a physician, to be present at any examination required by his employer.
 
@@ -3276,7 +3276,7 @@ The employee may employ at his own expense a physician, to be present at any exa
 
 <a id="sec-4053"></a>
 
-#### [4053.](../../../src/law/us-ca/LAB/4053.xml "LAB4053.193790")
+#### [4053.](../../../src/law/us-ca/LAB/4053.xml "LAB4053.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4053.)
 
 So long as the employee, after written request of the employer, fails or refuses to submit to such examination or in any way obstructs it, his right to begin or maintain any proceeding for the collection of compensation shall be suspended.
 
@@ -3284,7 +3284,7 @@ So long as the employee, after written request of the employer, fails or refuses
 
 <a id="sec-4054"></a>
 
-#### [4054.](../../../src/law/us-ca/LAB/4054.xml "LAB4054.19651513")
+#### [4054.](../../../src/law/us-ca/LAB/4054.xml "LAB4054.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4054.)
 
 If the employee fails or refuses to submit to examination after direction by the appeals board, or a referee thereof, or in any way obstructs the examination, his right to the disability payments which accrue during the period of such failure, refusal or obstruction, shall be barred.
 
@@ -3292,7 +3292,7 @@ If the employee fails or refuses to submit to examination after direction by the
 
 <a id="sec-4055"></a>
 
-#### [4055.](../../../src/law/us-ca/LAB/4055.xml "LAB4055.193790")
+#### [4055.](../../../src/law/us-ca/LAB/4055.xml "LAB4055.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4055.)
 
 Any physician who makes or is present at any such examination may be required to report or testify as to the results thereof.
 
@@ -3300,7 +3300,7 @@ Any physician who makes or is present at any such examination may be required to
 
 <a id="sec-4055.2"></a>
 
-#### [4055.2.](../../../src/law/us-ca/LAB/4055.2.xml "LAB4055.2.19994447")
+#### [4055.2.](../../../src/law/us-ca/LAB/4055.2.xml "LAB4055.2.19994447") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4055.2.)
 
 Any party who subpoenas records in any proceeding under this division shall concurrent with service of the subpoena upon the person who has possession of the records, send a copy of the subpoena to all parties of record in the proceeding.
 
@@ -3308,7 +3308,7 @@ Any party who subpoenas records in any proceeding under this division shall conc
 
 <a id="sec-4056"></a>
 
-#### [4056.](../../../src/law/us-ca/LAB/4056.xml "LAB4056.19651513")
+#### [4056.](../../../src/law/us-ca/LAB/4056.xml "LAB4056.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4056.)
 
 No compensation is payable in case of the death or disability of an employee when his death is caused, or when and so far as his disability is caused, continued, or aggravated, by an unreasonable refusal to submit to medical treatment, or to any surgical treatment, if the risk of the treatment is, in the opinion of the appeals board, based upon expert medical or surgical advice, inconsiderable in view of the seriousness of the injury.
 
@@ -3322,7 +3322,7 @@ No compensation is payable in case of the death or disability of an employee whe
 
 <a id="sec-4060"></a>
 
-##### [4060.](../../../src/law/us-ca/LAB/4060.xml "LAB4060.20115443")
+##### [4060.](../../../src/law/us-ca/LAB/4060.xml "LAB4060.20115443") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4060.)
 
 (a) This section shall apply to disputes over the compensability of any injury. This section shall not apply where injury to any part or parts of the body is accepted as compensable by the employer.
 
@@ -3338,7 +3338,7 @@ No compensation is payable in case of the death or disability of an employee whe
 
 <a id="sec-4061"></a>
 
-##### [4061.](../../../src/law/us-ca/LAB/4061.xml "LAB4061.20132874")
+##### [4061.](../../../src/law/us-ca/LAB/4061.xml "LAB4061.20132874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4061.)
 
 This section shall not apply to the employee’s dispute of a utilization review decision under [Section 4610][LAB 4610], nor to the employee’s dispute of the medical provider network treating physician’s diagnosis or treatment recommendations under Sections 4616.3 and 4616.4.
 
@@ -3372,7 +3372,7 @@ This section shall not apply to the employee’s dispute of a utilization review
 
 <a id="sec-4061.5"></a>
 
-##### [4061.5.](../../../src/law/us-ca/LAB/4061.5.xml "LAB4061.5.199312131")
+##### [4061.5.](../../../src/law/us-ca/LAB/4061.5.xml "LAB4061.5.199312131") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4061.5.)
 
 The treating physician primarily responsible for managing the care of the injured worker or the physician designated by that treating physician shall, in accordance with rules promulgated by the administrative director, render opinions on all medical issues necessary to determine eligibility for compensation. In the event that there is more than one treating physician, a single report shall be prepared by the physician primarily responsible for managing the injured worker’s care that incorporates the findings of the various treating physicians.
 
@@ -3380,7 +3380,7 @@ The treating physician primarily responsible for managing the care of the injure
 
 <a id="sec-4062"></a>
 
-##### [4062.](../../../src/law/us-ca/LAB/4062.xml "LAB4062.201236328")
+##### [4062.](../../../src/law/us-ca/LAB/4062.xml "LAB4062.201236328") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4062.)
 
 (a) If either the employee or employer objects to a medical determination made by the treating physician concerning any medical issues not covered by [Section 4060][LAB 4060] or 4061 and not subject to [Section 4610][LAB 4610], the objecting party shall notify the other party in writing of the objection within 20 days of receipt of the report if the employee is represented by an attorney or within 30 days of receipt of the report if the employee is not represented by an attorney. These time limits may be extended for good cause or by mutual agreement. If the employee is represented by an attorney, a medical evaluation to determine the disputed medical issue shall be obtained as provided in [Section 4062.2][LAB 4062.2], and no other medical evaluation shall be obtained. If the employee is not represented by an attorney, the employer shall immediately provide the employee with a form prescribed by the medical director with which to request assignment of a panel of three qualified medical evaluators, the evaluation shall be obtained as provided in [Section 4062.1][LAB 4062.1], and no other medical evaluation shall be obtained.
 
@@ -3392,7 +3392,7 @@ The treating physician primarily responsible for managing the care of the injure
 
 <a id="sec-4062.1"></a>
 
-##### [4062.1.](../../../src/law/us-ca/LAB/4062.1.xml "LAB4062.1.20043416")
+##### [4062.1.](../../../src/law/us-ca/LAB/4062.1.xml "LAB4062.1.20043416") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4062.1.)
 
 (a) If an employee is not represented by an attorney, the employer shall not seek agreement with the employee on an agreed medical evaluator, nor shall an agreed medical evaluator prepare the formal medical evaluation on any issues in dispute.
 
@@ -3408,7 +3408,7 @@ The treating physician primarily responsible for managing the care of the injure
 
 <a id="sec-4062.2"></a>
 
-##### [4062.2.](../../../src/law/us-ca/LAB/4062.2.xml "LAB4062.2.201236329")
+##### [4062.2.](../../../src/law/us-ca/LAB/4062.2.xml "LAB4062.2.201236329") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4062.2.)
 
 (a) Whenever a comprehensive medical evaluation is required to resolve any dispute arising out of an injury or a claimed injury occurring on or after January 1, 2005, and the employee is represented by an attorney, the evaluation shall be obtained only as provided in this section.
 
@@ -3426,7 +3426,7 @@ The treating physician primarily responsible for managing the care of the injure
 
 <a id="sec-4062.3"></a>
 
-##### [4062.3.](../../../src/law/us-ca/LAB/4062.3.xml "LAB4062.3.201236330")
+##### [4062.3.](../../../src/law/us-ca/LAB/4062.3.xml "LAB4062.3.201236330") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4062.3.)
 
 (a) Any party may provide to the qualified medical evaluator selected from a panel any of the following information:
 
@@ -3466,7 +3466,7 @@ The treating physician primarily responsible for managing the care of the injure
 
 <a id="sec-4062.4"></a>
 
-##### [4062.4.](../../../src/law/us-ca/LAB/4062.4.xml "LAB4062.4.20252981")
+##### [4062.4.](../../../src/law/us-ca/LAB/4062.4.xml "LAB4062.4.20252981") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4062.4.)
 
 (a) (1) The administrative director shall develop and make available a template qualified medical evaluator (QME) report form, which shall include all necessary statutory and regulatory requirements for a QME report.
 
@@ -3482,7 +3482,7 @@ The treating physician primarily responsible for managing the care of the injure
 
 <a id="sec-4062.5"></a>
 
-##### [4062.5.](../../../src/law/us-ca/LAB/4062.5.xml "LAB4062.5.20043420")
+##### [4062.5.](../../../src/law/us-ca/LAB/4062.5.xml "LAB4062.5.20043420") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4062.5.)
 
 If a qualified medical evaluator selected from a panel fails to complete the formal medical evaluation within the timeframes established by the administrative director pursuant to paragraph (1) of subdivision (j) of [Section 139.2][LAB 139.2], a new evaluation may be obtained upon the request of either party, as provided in Sections 4062.1 or 4062.2. Neither the employee nor the employer shall have any liability for payment for the formal medical evaluation which was not completed within the required timeframes unless the employee or employer, on forms prescribed by the administrative director, each waive the right to a new evaluation and elects to accept the original evaluation even though it was not completed within the required timeframes.
 
@@ -3490,7 +3490,7 @@ If a qualified medical evaluator selected from a panel fails to complete the for
 
 <a id="sec-4062.8"></a>
 
-##### [4062.8.](../../../src/law/us-ca/LAB/4062.8.xml "LAB4062.8.20043421")
+##### [4062.8.](../../../src/law/us-ca/LAB/4062.8.xml "LAB4062.8.20043421") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4062.8.)
 
 The administrative director shall develop, not later than January 1, 2004, and periodically revise as necessary thereafter, educational materials to be used to provide treating physicians, as described in [Section 3209.3][LAB 3209.3], or other providers, as described in [Section 3209.5][LAB 3209.5], with information and training in basic concepts of workers’ compensation, the role of the treating physician, the conduct of permanent and stationary evaluations, and report writing, as appropriate.
 
@@ -3498,7 +3498,7 @@ The administrative director shall develop, not later than January 1, 2004, and p
 
 <a id="sec-4063"></a>
 
-##### [4063.](../../../src/law/us-ca/LAB/4063.xml "LAB4063.201236331")
+##### [4063.](../../../src/law/us-ca/LAB/4063.xml "LAB4063.201236331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4063.)
 
 If a formal medical evaluation from an agreed medical evaluator or a qualified medical evaluator selected from a three member panel resolves any issue so as to require an employer to provide compensation, the employer shall, except as provided pursuant to paragraph (2) of subdivision (b) of [Section 4650][LAB 4650], commence the payment of compensation or file a declaration of readiness to proceed.
 
@@ -3506,7 +3506,7 @@ If a formal medical evaluation from an agreed medical evaluator or a qualified m
 
 <a id="sec-4064"></a>
 
-##### [4064.](../../../src/law/us-ca/LAB/4064.xml "LAB4064.201236332")
+##### [4064.](../../../src/law/us-ca/LAB/4064.xml "LAB4064.201236332") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4064.)
 
 (a) The employer shall be liable for the cost of each reasonable and necessary comprehensive medical-legal evaluation obtained by the employee pursuant to Sections 4060, 4061, and 4062. Each comprehensive medical-legal evaluation shall address all contested medical issues arising from all injuries reported on one or more claim forms, except medical treatment recommendations, which are subject to utilization review as provided by [Section 4610][LAB 4610], and objections to utilization review determinations, which are subject to independent medical review as provided by [Section 4610.5][LAB 4610.5].
 
@@ -3520,7 +3520,7 @@ If a formal medical evaluation from an agreed medical evaluator or a qualified m
 
 <a id="sec-4067"></a>
 
-##### [4067.](../../../src/law/us-ca/LAB/4067.xml "LAB4067.2002656")
+##### [4067.](../../../src/law/us-ca/LAB/4067.xml "LAB4067.2002656") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4067.)
 
 If the jurisdiction of the appeals board is invoked pursuant to [Section 5803][LAB 5803] upon the grounds that the effects of the injury have recurred, increased, diminished, or terminated, a formal medical evaluation shall be obtained pursuant to this article.
 
@@ -3530,7 +3530,7 @@ When an agreed medical evaluator or a qualified medical evaluator selected by an
 
 <a id="sec-4067.5"></a>
 
-##### [4067.5.](../../../src/law/us-ca/LAB/4067.5.xml "LAB4067.5.1990155028")
+##### [4067.5.](../../../src/law/us-ca/LAB/4067.5.xml "LAB4067.5.1990155028") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4067.5.)
 
 This article shall become operative for injuries occurring on and after January 1, 1991.
 
@@ -3538,7 +3538,7 @@ This article shall become operative for injuries occurring on and after January 
 
 <a id="sec-4068"></a>
 
-##### [4068.](../../../src/law/us-ca/LAB/4068.xml "LAB4068.200363922")
+##### [4068.](../../../src/law/us-ca/LAB/4068.xml "LAB4068.200363922") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4068.)
 
 (a) Upon determining that a treating physician’s report contains opinions that are the result of conjecture, are not supported by adequate evidence, or that indicate bias, the appeals board shall so notify the administrative director in writing in a manner he or she has specified.
 
@@ -3554,7 +3554,7 @@ This article shall become operative for injuries occurring on and after January 
 
 <a id="sec-4150"></a>
 
-#### [4150.](../../../src/law/us-ca/LAB/4150.xml "LAB4150.193790")
+#### [4150.](../../../src/law/us-ca/LAB/4150.xml "LAB4150.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4150.)
 
 When an employer has in his employment any person not included within the term “employee” as defined by Article 2 of Chapter 2 of Part 1 of this division or a person not entitled to compensation under this division, such employer and such person employed by him may, by their joint election, come under the compensation provisions of this division in the manner hereinafter provided.
 
@@ -3562,7 +3562,7 @@ When an employer has in his employment any person not included within the term �
 
 <a id="sec-4151"></a>
 
-#### [4151.](../../../src/law/us-ca/LAB/4151.xml "LAB4151.19651513")
+#### [4151.](../../../src/law/us-ca/LAB/4151.xml "LAB4151.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4151.)
 
 Election on the part of the employer shall be made in one of the following ways:
 
@@ -3574,7 +3574,7 @@ Election on the part of the employer shall be made in one of the following ways:
 
 <a id="sec-4152"></a>
 
-#### [4152.](../../../src/law/us-ca/LAB/4152.xml "LAB4152.1982454136")
+#### [4152.](../../../src/law/us-ca/LAB/4152.xml "LAB4152.1982454136") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4152.)
 
 The statement, when filed, shall operate, within the meaning of Chapter 3 (commencing with [Section 3600][LAB 3600]), to subject him or her to the compensation provisions thereof for the term of one year from the date of filing. Thereafter, without further act on his or her part, he or she shall be so subject for successive terms of one year each, unless at least 60 days prior to the expiration of such first or succeeding year, he or she files with the administrative director a notice that he or she withdraws his or her election.
 
@@ -3582,7 +3582,7 @@ The statement, when filed, shall operate, within the meaning of Chapter 3 (comme
 
 <a id="sec-4153"></a>
 
-#### [4153.](../../../src/law/us-ca/LAB/4153.xml "LAB4153.193790")
+#### [4153.](../../../src/law/us-ca/LAB/4153.xml "LAB4153.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4153.)
 
 Such statement of acceptance includes persons whose employment is both casual and not in the course of the trade, business, profession, or occupation of the employer, unless expressly excluded therefrom.
 
@@ -3590,7 +3590,7 @@ Such statement of acceptance includes persons whose employment is both casual an
 
 <a id="sec-4154"></a>
 
-#### [4154.](../../../src/law/us-ca/LAB/4154.xml "LAB4154.193790")
+#### [4154.](../../../src/law/us-ca/LAB/4154.xml "LAB4154.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4154.)
 
 Where any employer has made an election in either of the modes above prescribed, any person in his service is deemed to have accepted the compensation provisions of this division if, at the time of the injury for which liability is claimed:
 
@@ -3604,7 +3604,7 @@ In case of such acceptance, the person employed becomes subject to the compensat
 
 <a id="sec-4155"></a>
 
-#### [4155.](../../../src/law/us-ca/LAB/4155.xml "LAB4155.193790")
+#### [4155.](../../../src/law/us-ca/LAB/4155.xml "LAB4155.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4155.)
 
 The State and each county, city, district, and public agency thereof and all State institutions are conclusively presumed to have elected to come within the provisions of this division as to all employments otherwise excluded from this division.
 
@@ -3612,7 +3612,7 @@ The State and each county, city, district, and public agency thereof and all Sta
 
 <a id="sec-4156"></a>
 
-#### [4156.](../../../src/law/us-ca/LAB/4156.xml "LAB4156.20177707")
+#### [4156.](../../../src/law/us-ca/LAB/4156.xml "LAB4156.20177707") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4156.)
 
 Liability for compensation does not attach to any employer of a person excluded by paragraph (8) of subdivision (a) of [Section 3352][LAB 3352] from the definition of “employee” for an injury to or the death of a person so excluded which occurs on or after the effective date of this section if the employer elected to come under the compensation provisions of this division pursuant to subdivision (a) of [Section 4151][LAB 4151] prior to the effective date of this section by purchasing or renewing a policy providing comprehensive personal liability insurance containing a provision for coverage against liability for the payment of compensation, as defined in [Section 3207 of the Labor Code][LAB 3207], to any person defined as an employee by subdivision (d) of [Section 3351 of the Labor Code][LAB 3351], however, this section does not prohibit an employer from providing compensation pursuant to the provisions of this chapter.
 
@@ -3620,7 +3620,7 @@ Liability for compensation does not attach to any employer of a person excluded 
 
 <a id="sec-4157"></a>
 
-#### [4157.](../../../src/law/us-ca/LAB/4157.xml "LAB4157.1978672")
+#### [4157.](../../../src/law/us-ca/LAB/4157.xml "LAB4157.1978672") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4157.)
 
 Where any employer has made an election pursuant to this chapter to include under the compensation provisions of this division an independent contractor engaged in vending, selling, offering for sale, or delivering directly to the public any newspaper, magazine, or periodical, the status of such person as an independent contractor for all other purposes shall not be affected by such election.
 
@@ -3640,7 +3640,7 @@ Where any employer has made an election pursuant to this chapter to include unde
 
 <a id="sec-4201"></a>
 
-##### [4201.](../../../src/law/us-ca/LAB/4201.xml "LAB4201.19651685")
+##### [4201.](../../../src/law/us-ca/LAB/4201.xml "LAB4201.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4201.)
 
 It is the intent of this chapter to apply to all enrollees in economic opportunity programs, including, but not limited to, work training or work study authorized by or financed in whole or in part through provisions of Public Law 88-452 (Economic Opportunity Act of 1964).
 
@@ -3648,7 +3648,7 @@ It is the intent of this chapter to apply to all enrollees in economic opportuni
 
 <a id="sec-4202"></a>
 
-##### [4202.](../../../src/law/us-ca/LAB/4202.xml "LAB4202.19651685")
+##### [4202.](../../../src/law/us-ca/LAB/4202.xml "LAB4202.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4202.)
 
 “Economic Opportunity Program” means any program adopted pursuant to Public Law 88-452, including, but not limited to, work training and work study.
 
@@ -3656,7 +3656,7 @@ It is the intent of this chapter to apply to all enrollees in economic opportuni
 
 <a id="sec-4203"></a>
 
-##### [4203.](../../../src/law/us-ca/LAB/4203.xml "LAB4203.19651685")
+##### [4203.](../../../src/law/us-ca/LAB/4203.xml "LAB4203.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4203.)
 
 “Enrollee” means any person enrolled in an economic opportunity program.
 
@@ -3664,7 +3664,7 @@ It is the intent of this chapter to apply to all enrollees in economic opportuni
 
 <a id="sec-4204"></a>
 
-##### [4204.](../../../src/law/us-ca/LAB/4204.xml "LAB4204.19651685")
+##### [4204.](../../../src/law/us-ca/LAB/4204.xml "LAB4204.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4204.)
 
 “Sponsoring agency” means any agency, entity, or institution, public or private, receiving grants or financial assistance, either directly or as a subcontractor, pursuant to Public Law 88-452.
 
@@ -3672,7 +3672,7 @@ It is the intent of this chapter to apply to all enrollees in economic opportuni
 
 <a id="sec-4205"></a>
 
-##### [4205.](../../../src/law/us-ca/LAB/4205.xml "LAB4205.19651685")
+##### [4205.](../../../src/law/us-ca/LAB/4205.xml "LAB4205.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4205.)
 
 “Participating agency” means any agency, entity or institution, public or private, taking part in an economic opportunity program, other than a sponsoring agency.
 
@@ -3680,7 +3680,7 @@ It is the intent of this chapter to apply to all enrollees in economic opportuni
 
 <a id="sec-4206"></a>
 
-##### [4206.](../../../src/law/us-ca/LAB/4206.xml "LAB4206.19651685")
+##### [4206.](../../../src/law/us-ca/LAB/4206.xml "LAB4206.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4206.)
 
 Except as provided in this chapter, an enrollee within a given economic opportunity program shall have no right to receive compensation from sponsoring or participating agencies, entities, and institutions, public or private.
 
@@ -3688,7 +3688,7 @@ Except as provided in this chapter, an enrollee within a given economic opportun
 
 <a id="sec-4207"></a>
 
-##### [4207.](../../../src/law/us-ca/LAB/4207.xml "LAB4207.19651685")
+##### [4207.](../../../src/law/us-ca/LAB/4207.xml "LAB4207.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4207.)
 
 Compensation shall be furnished an enrollee for injury or to dependents if injury causes death, suffered within or without the state occurring in the course of his duties for a sponsoring agency within an economic opportunity program if the following conditions occur:
 
@@ -3704,7 +3704,7 @@ Compensation shall be furnished an enrollee for injury or to dependents if injur
 
 <a id="sec-4208"></a>
 
-##### [4208.](../../../src/law/us-ca/LAB/4208.xml "LAB4208.19651685")
+##### [4208.](../../../src/law/us-ca/LAB/4208.xml "LAB4208.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4208.)
 
 Where the conditions of compensation exist, the right to recover such compensation pursuant to the provisions of this chapter is the exclusive remedy for injury or death of an enrollee against the sponsoring agency, or the participating agency.
 
@@ -3712,7 +3712,7 @@ Where the conditions of compensation exist, the right to recover such compensati
 
 <a id="sec-4209"></a>
 
-##### [4209.](../../../src/law/us-ca/LAB/4209.xml "LAB4209.19651685")
+##### [4209.](../../../src/law/us-ca/LAB/4209.xml "LAB4209.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4209.)
 
 Insofar as not inconsistent with the provisions of this chapter, all of the provisions of this division shall pertain to enrollees and their dependents and the furnishing of compensation benefits thereto.
 
@@ -3726,7 +3726,7 @@ Insofar as not inconsistent with the provisions of this chapter, all of the prov
 
 <a id="sec-4211"></a>
 
-##### [4211.](../../../src/law/us-ca/LAB/4211.xml "LAB4211.19651685")
+##### [4211.](../../../src/law/us-ca/LAB/4211.xml "LAB4211.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4211.)
 
 Where liability for compensation exists, such compensation shall be provided as limited by this chapter.
 
@@ -3734,7 +3734,7 @@ Where liability for compensation exists, such compensation shall be provided as 
 
 <a id="sec-4212"></a>
 
-##### [4212.](../../../src/law/us-ca/LAB/4212.xml "LAB4212.19651685")
+##### [4212.](../../../src/law/us-ca/LAB/4212.xml "LAB4212.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4212.)
 
 If an enrollee suffers injury or death in the performance of his duties under an economic opportunity program, then, irrespective of his remuneration from this or other employment, his average weekly earnings for the purpose of determining temporary and permanent disability indemnity shall be determined in accordance with [Section 4453][LAB 4453], provided that for the purpose of this chapter only, there shall be no statutory minimum average weekly earnings for temporary disability indemnity. If the injury sustained by an enrollee causes death, death benefits shall be determined in accordance with Sections 4701 and 4702 of this code.
 
@@ -3742,7 +3742,7 @@ If an enrollee suffers injury or death in the performance of his duties under an
 
 <a id="sec-4213"></a>
 
-##### [4213.](../../../src/law/us-ca/LAB/4213.xml "LAB4213.19671364")
+##### [4213.](../../../src/law/us-ca/LAB/4213.xml "LAB4213.19671364") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4213.)
 
 If the injury sustained by an enrollee causes permanent disability, the percentage of disability to total disability shall be determined for the occupation of a laborer of like age by applying the schedule for the determination of the percentage of permanent disabilities prepared and adopted by the appeals board.
 
@@ -3750,7 +3750,7 @@ If the injury sustained by an enrollee causes permanent disability, the percenta
 
 <a id="sec-4214"></a>
 
-##### [4214.](../../../src/law/us-ca/LAB/4214.xml "LAB4214.19651685")
+##### [4214.](../../../src/law/us-ca/LAB/4214.xml "LAB4214.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4214.)
 
 In addition to death benefit in the event of fatal injury, the reasonable expenses of the enrollee’s burial shall be paid not to exceed six hundred dollars (\$600).
 
@@ -3764,7 +3764,7 @@ In addition to death benefit in the event of fatal injury, the reasonable expens
 
 <a id="sec-4226"></a>
 
-##### [4226.](../../../src/law/us-ca/LAB/4226.xml "LAB4226.19651685")
+##### [4226.](../../../src/law/us-ca/LAB/4226.xml "LAB4226.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4226.)
 
 Should the United States government or any agent thereof, pursuant to federal statute, rule or regulations furnish benefits to enrollees or dependents of enrollees under an economic opportunity program, then the amount of indemnity which an enrollee or his dependents are entitled to receive under this chapter shall be reduced by the amount of monetary benefits the enrollee or his dependents have and will receive from the above source as a result of injury.
 
@@ -3772,7 +3772,7 @@ Should the United States government or any agent thereof, pursuant to federal st
 
 <a id="sec-4227"></a>
 
-##### [4227.](../../../src/law/us-ca/LAB/4227.xml "LAB4227.19651685")
+##### [4227.](../../../src/law/us-ca/LAB/4227.xml "LAB4227.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4227.)
 
 If the United States government or any agent thereof furnishes medical treatment to an injured enrollee, the enrollee will have no right to receive the same or similar treatment under this chapter.
 
@@ -3780,7 +3780,7 @@ If the United States government or any agent thereof furnishes medical treatment
 
 <a id="sec-4228"></a>
 
-##### [4228.](../../../src/law/us-ca/LAB/4228.xml "LAB4228.19651685")
+##### [4228.](../../../src/law/us-ca/LAB/4228.xml "LAB4228.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4228.)
 
 If the furnishing of medical treatment by the United States government or its agent takes the form of reimbursement of the enrollee, he shall have no right to receive the same or similar treatment under this chapter.
 
@@ -3788,7 +3788,7 @@ If the furnishing of medical treatment by the United States government or its ag
 
 <a id="sec-4229"></a>
 
-##### [4229.](../../../src/law/us-ca/LAB/4229.xml "LAB4229.19651685")
+##### [4229.](../../../src/law/us-ca/LAB/4229.xml "LAB4229.19651685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4229.)
 
 If the furnishing of compensation benefits to an enrollee or his dependents under this chapter prevents such enrollee or his dependents from receiving benefits under the provisions of federal statute, rule or regulations, then the enrollee or his dependents shall have no right and shall not receive compensation benefits under this chapter.
 
@@ -3802,7 +3802,7 @@ If the furnishing of compensation benefits to an enrollee or his dependents unde
 
 <a id="sec-4350"></a>
 
-#### [4350.](../../../src/law/us-ca/LAB/4350.xml "LAB4350.2013352401")
+#### [4350.](../../../src/law/us-ca/LAB/4350.xml "LAB4350.2013352401") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4350.)
 
 The Office of Emergency Services shall administer this chapter as it relates to volunteer disaster service workers.
 
@@ -3810,7 +3810,7 @@ The Office of Emergency Services shall administer this chapter as it relates to 
 
 <a id="sec-4351"></a>
 
-#### [4351.](../../../src/law/us-ca/LAB/4351.xml "LAB4351.19865543")
+#### [4351.](../../../src/law/us-ca/LAB/4351.xml "LAB4351.19865543") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4351.)
 
 Compensation provided by this division is the exclusive remedy of a disaster service worker, or his or her dependents, for injury or death arising out of, and in the course of, his or her activities as a disaster service worker as against the state, the disaster council with which he or she is registered, and the county or city which has empowered the disaster council to register and direct his or her activities. Liability for compensation provided by this division is in lieu of any other liability whatsoever to a disaster service worker or his or her dependents or any other person on his or her behalf against the state, the disaster council with which the disaster service worker is registered, and the county or city which has empowered the disaster council to register and direct his or her activities, for any injury or death arising out of, and in the course of, his or her activities as a disaster service worker.
 
@@ -3818,7 +3818,7 @@ Compensation provided by this division is the exclusive remedy of a disaster ser
 
 <a id="sec-4352"></a>
 
-#### [4352.](../../../src/law/us-ca/LAB/4352.xml "LAB4352.20091225")
+#### [4352.](../../../src/law/us-ca/LAB/4352.xml "LAB4352.20091225") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4352.)
 
 (a) No compensation shall be paid or furnished to a disaster service worker or a dependent of a disaster service worker pursuant to this division absent an initial appropriation of funds for the purpose of furnishing compensation to a disaster service worker or a dependent of a disaster service worker. Liability for the initial payment or furnishing of compensation is dependent upon and limited to the availability of money so appropriated.
 
@@ -3834,7 +3834,7 @@ Compensation provided by this division is the exclusive remedy of a disaster ser
 
 <a id="sec-4353"></a>
 
-#### [4353.](../../../src/law/us-ca/LAB/4353.xml "LAB4353.19865543")
+#### [4353.](../../../src/law/us-ca/LAB/4353.xml "LAB4353.19865543") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4353.)
 
 If a disaster service worker suffers injury or death while in the performance of duties as a disaster service worker, then, irrespective of his or her remuneration from this or other employment or from both, the average weekly earnings for the purposes of determining temporary and permanent disability indemnity shall be taken at the maximum fixed for each, respectively, in [Section 4453][LAB 4453].
 
@@ -3842,7 +3842,7 @@ If a disaster service worker suffers injury or death while in the performance of
 
 <a id="sec-4354"></a>
 
-#### [4354.](../../../src/law/us-ca/LAB/4354.xml "LAB4354.19865543")
+#### [4354.](../../../src/law/us-ca/LAB/4354.xml "LAB4354.19865543") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4354.)
 
 If the injury sustained by a disaster service worker causes permanent disability, the percentage of disability to total disability shall be determined as for the occupation of a laborer of like age by applying the schedule for the determination of the percentages of permanent disabilities prepared and adopted by the administrative director. The amount of the weekly payment for permanent disability shall be the same as the weekly benefit which would be paid for temporary total disability pursuant to [Section 4353][LAB 4353].
 
@@ -3850,7 +3850,7 @@ If the injury sustained by a disaster service worker causes permanent disability
 
 <a id="sec-4355"></a>
 
-#### [4355.](../../../src/law/us-ca/LAB/4355.xml "LAB4355.200322834")
+#### [4355.](../../../src/law/us-ca/LAB/4355.xml "LAB4355.200322834") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4355.)
 
 (a) Should the United States Government or any agent thereof, in accordance with any federal statute, rule, or regulation, furnish monetary assistance, benefits, or other temporary or permanent relief to disaster service workers or to disaster service workers and their dependents for injuries arising out of and occurring in the course of their activities as disaster service workers, the amount of compensation that any disaster service worker or his or her dependents are otherwise entitled to receive from the State of California under this division for any injury shall be reduced by the amount of monetary assistance, benefits, or other temporary or permanent relief the disaster service worker or his or her dependents have received and will receive from the United States or any agent thereof as a result of the injury.
 
@@ -3876,7 +3876,7 @@ If the injury sustained by a disaster service worker causes permanent disability
 
 <a id="sec-4401"></a>
 
-##### [4401.](../../../src/law/us-ca/LAB/4401.xml "LAB4401.198210771")
+##### [4401.](../../../src/law/us-ca/LAB/4401.xml "LAB4401.198210771") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4401.)
 
 It is the declared policy of the state that qualified injured workers with asbestosis which arises out of and occurs in the course of employment shall receive workers’ compensation asbestos workers’ benefits promptly and not be subjected to delays of litigation to determine the responsible employer.
 
@@ -3884,7 +3884,7 @@ It is the declared policy of the state that qualified injured workers with asbes
 
 <a id="sec-4402"></a>
 
-##### [4402.](../../../src/law/us-ca/LAB/4402.xml "LAB4402.198210771.5")
+##### [4402.](../../../src/law/us-ca/LAB/4402.xml "LAB4402.198210771.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4402.)
 
 (a) “Asbestosis” means any pathology, whether or not combined with preexisting pathology, which results in disability or need for medical treatment from inhalation of asbestos fibers.
 
@@ -3898,7 +3898,7 @@ It is the declared policy of the state that qualified injured workers with asbes
 
 <a id="sec-4403"></a>
 
-##### [4403.](../../../src/law/us-ca/LAB/4403.xml "LAB4403.19801041")
+##### [4403.](../../../src/law/us-ca/LAB/4403.xml "LAB4403.19801041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4403.)
 
 The Asbestos Workers’ Account is hereby created in the Uninsured Employers Fund in the State Treasury, and shall be administered by the Director of Industrial Relations. The money in the Asbestos Workers’ Account is hereby continuously appropriated for the purposes of this chapter, and to pay the expenses of the director in administering these provisions.
 
@@ -3906,7 +3906,7 @@ The Asbestos Workers’ Account is hereby created in the Uninsured Employers Fun
 
 <a id="sec-4404"></a>
 
-##### [4404.](../../../src/law/us-ca/LAB/4404.xml "LAB4404.198210772")
+##### [4404.](../../../src/law/us-ca/LAB/4404.xml "LAB4404.198210772") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4404.)
 
 Insofar as not inconsistent with the provisions of this chapter, all of the provisions of this division shall pertain to asbestos workers and their dependents for purposes of furnishing workers’ compensation asbestos workers’ benefits thereto.
 
@@ -3914,7 +3914,7 @@ Insofar as not inconsistent with the provisions of this chapter, all of the prov
 
 <a id="sec-4405"></a>
 
-##### [4405.](../../../src/law/us-ca/LAB/4405.xml "LAB4405.198210773")
+##### [4405.](../../../src/law/us-ca/LAB/4405.xml "LAB4405.198210773") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4405.)
 
 Where the conditions of compensation exist under this division the right to recover workers’ compensation asbestos workers’ benefits pursuant to the provisions of this chapter is a temporary remedy for injury to an asbestos worker against the Asbestos Workers’ Account, and such asbestos worker or his or her dependents shall make all reasonable effort to establish the identity of the employer responsible for securing the payment of compensation.
 
@@ -3922,7 +3922,7 @@ Where the conditions of compensation exist under this division the right to reco
 
 <a id="sec-4406"></a>
 
-##### [4406.](../../../src/law/us-ca/LAB/4406.xml "LAB4406.198210774")
+##### [4406.](../../../src/law/us-ca/LAB/4406.xml "LAB4406.198210774") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4406.)
 
 (a) Payments as advances on workers’ compensation asbestos workers’ benefits shall be furnished an asbestos worker for injury resulting in asbestosis, or the dependents of the asbestos worker in the case of his or her death due to asbestosis, subject to the provisions of this division, if all of the following conditions occur:
 
@@ -3948,7 +3948,7 @@ Where the conditions of compensation exist under this division the right to reco
 
 <a id="sec-4407"></a>
 
-##### [4407.](../../../src/law/us-ca/LAB/4407.xml "LAB4407.198210775")
+##### [4407.](../../../src/law/us-ca/LAB/4407.xml "LAB4407.198210775") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4407.)
 
 When the account determines that the conditions in [Section 4406][LAB 4406] have occurred, payments as advances on workers’ compensation asbestos workers’ benefits shall be provided in accordance with this chapter, notwithstanding the right of the asbestos worker to secure compensation as otherwise provided for in this division.
 
@@ -3956,7 +3956,7 @@ When the account determines that the conditions in [Section 4406][LAB 4406] have
 
 <a id="sec-4407.3"></a>
 
-##### [4407.3.](../../../src/law/us-ca/LAB/4407.3.xml "LAB4407.3.198210776")
+##### [4407.3.](../../../src/law/us-ca/LAB/4407.3.xml "LAB4407.3.198210776") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4407.3.)
 
 For purposes of this chapter, the death benefit shall be paid in installments in the same manner and amounts as temporary disability indemnity.
 
@@ -3964,7 +3964,7 @@ For purposes of this chapter, the death benefit shall be paid in installments in
 
 <a id="sec-4407.5"></a>
 
-##### [4407.5.](../../../src/law/us-ca/LAB/4407.5.xml "LAB4407.5.198210777")
+##### [4407.5.](../../../src/law/us-ca/LAB/4407.5.xml "LAB4407.5.198210777") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4407.5.)
 
 Benefits provided by this chapter shall not be commuted into a lump-sum payment.
 
@@ -3972,7 +3972,7 @@ Benefits provided by this chapter shall not be commuted into a lump-sum payment.
 
 <a id="sec-4408"></a>
 
-##### [4408.](../../../src/law/us-ca/LAB/4408.xml "LAB4408.198210778")
+##### [4408.](../../../src/law/us-ca/LAB/4408.xml "LAB4408.198210778") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4408.)
 
 Prior to seeking compensation benefits under this chapter, the asbestos worker shall first make claim on the employer or its workers’ compensation insurance carrier for payment of compensation under this division. If the asbestos worker is unable to locate the responsible employer or insurance carrier, or if the employer or insurance carrier fails to pay or denies liability for the compensation required by this division to the person entitled thereto, within a period of 30 days after the assertion of such a claim, the asbestos worker may seek payment of workers’ compensation asbestos workers’ benefits required by this division from the Asbestos Workers’ Account.
 
@@ -3980,7 +3980,7 @@ Prior to seeking compensation benefits under this chapter, the asbestos worker s
 
 <a id="sec-4409"></a>
 
-##### [4409.](../../../src/law/us-ca/LAB/4409.xml "LAB4409.1994109713")
+##### [4409.](../../../src/law/us-ca/LAB/4409.xml "LAB4409.1994109713") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4409.)
 
 The Director of Industrial Relations, or his or her representative, shall assign investigative and claims adjustment services respecting matters concerning Asbestos Workers’ Account cases. Those assignments may be made within the department, including the Division of Workers’ Compensation, and excluding the State Compensation Insurance Fund.
 
@@ -3988,7 +3988,7 @@ The Director of Industrial Relations, or his or her representative, shall assign
 
 <a id="sec-4409.5"></a>
 
-##### [4409.5.](../../../src/law/us-ca/LAB/4409.5.xml "LAB4409.5.198532612")
+##### [4409.5.](../../../src/law/us-ca/LAB/4409.5.xml "LAB4409.5.198532612") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4409.5.)
 
 The administrative director shall appoint workers’ compensation judges and support staff who shall give priority to the processing of the claims of asbestos workers.
 
@@ -3996,7 +3996,7 @@ The administrative director shall appoint workers’ compensation judges and sup
 
 <a id="sec-4410"></a>
 
-##### [4410.](../../../src/law/us-ca/LAB/4410.xml "LAB4410.19801041")
+##### [4410.](../../../src/law/us-ca/LAB/4410.xml "LAB4410.19801041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4410.)
 
 The administrative director shall appoint at least two information and assistance officers who shall give priority to assisting asbestos workers pursuant to the provisions of this chapter. The information and assistance officer shall assist to the fullest extent possible any asbestos worker seeking benefits under this chapter. In assisting the asbestos worker, the information and assistance officer shall conduct necessary investigation and procure those records, reports, and information which are necessary to the early identification of responsible employers and insurance carriers, and to facilitate in the expediting of payments of benefits that may be due under this division.
 
@@ -4004,7 +4004,7 @@ The administrative director shall appoint at least two information and assistanc
 
 <a id="sec-4411"></a>
 
-##### [4411.](../../../src/law/us-ca/LAB/4411.xml "LAB4411.19801041")
+##### [4411.](../../../src/law/us-ca/LAB/4411.xml "LAB4411.19801041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4411.)
 
 (a) When a claim is made against the Asbestos Workers’ Account, the account shall secure appropriate information, adjust the claim, and pay benefits provided by this chapter in accordance with the provisions of this division.
 
@@ -4028,7 +4028,7 @@ The administrative director shall appoint at least two information and assistanc
 
 <a id="sec-4412"></a>
 
-##### [4412.](../../../src/law/us-ca/LAB/4412.xml "LAB4412.19801041")
+##### [4412.](../../../src/law/us-ca/LAB/4412.xml "LAB4412.19801041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4412.)
 
 The Asbestos Workers’ Account shall take all reasonable and appropriate action to insure that recovery is made by the account for all moneys paid as compensation benefits and as costs.
 
@@ -4038,7 +4038,7 @@ In the event that the responsible employer is uninsured, the account shall not b
 
 <a id="sec-4413"></a>
 
-##### [4413.](../../../src/law/us-ca/LAB/4413.xml "LAB4413.1982454138")
+##### [4413.](../../../src/law/us-ca/LAB/4413.xml "LAB4413.1982454138") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4413.)
 
 No limitation of time provided by this division shall run against the Asbestos Workers’ Account to initiate proceedings before the Workers’ Compensation Appeals Board when the account has made any payment of moneys, incurred any costs for services, or encumbered any liability of the account.
 
@@ -4046,7 +4046,7 @@ No limitation of time provided by this division shall run against the Asbestos W
 
 <a id="sec-4414"></a>
 
-##### [4414.](../../../src/law/us-ca/LAB/4414.xml "LAB4414.19801041")
+##### [4414.](../../../src/law/us-ca/LAB/4414.xml "LAB4414.19801041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4414.)
 
 Immediately following the receipt of knowledge of initiation of proceedings before the Workers’ Compensation Appeals Board, or any other jurisdiction providing benefits for the same injury, the Asbestos Workers’ Account shall file a lien and may invoke such other remedies as are available to recover moneys expended for compensation benefits.
 
@@ -4054,7 +4054,7 @@ Immediately following the receipt of knowledge of initiation of proceedings befo
 
 <a id="sec-4415"></a>
 
-##### [4415.](../../../src/law/us-ca/LAB/4415.xml "LAB4415.19801041")
+##### [4415.](../../../src/law/us-ca/LAB/4415.xml "LAB4415.19801041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4415.)
 
 In any hearing or proceeding, the Director of Industrial Relations may use attorneys from within the department, or the Attorney General, to represent the director and the state.
 
@@ -4062,7 +4062,7 @@ In any hearing or proceeding, the Director of Industrial Relations may use attor
 
 <a id="sec-4416"></a>
 
-##### [4416.](../../../src/law/us-ca/LAB/4416.xml "LAB4416.19801041")
+##### [4416.](../../../src/law/us-ca/LAB/4416.xml "LAB4416.19801041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4416.)
 
 Once an agreement as to the responsible employer is reached, or a decision is issued by the Workers’ Compensation Appeals Board and becomes final, the Asbestos Workers’ Account shall notify the responsible employer or insurance carrier of the amount of payment necessary to satisfy the lien in full. Full payment of the lien shall be made by the responsible employer or insurance carrier within 30 days of the issue of such notification. The account may grant a reasonable extension of time for payment of the lien beyond 30 days. This payment shall be for all moneys expended for compensation benefits, and for all recoverable costs including the cost of independent medical examination and all costs reasonably incidental thereto, including, but not limited to, costs of transportation, hospitalization, consultative evaluation, X-rays, laboratory tests, and other diagnostic procedures. The payment shall bear interest, as provided in [Section 5800][LAB 5800], from the date of the agreement or decision through the date of payment.
 
@@ -4072,7 +4072,7 @@ The lien of the Asbestos Workers’ Account shall be allowed as a first lien aga
 
 <a id="sec-4417"></a>
 
-##### [4417.](../../../src/law/us-ca/LAB/4417.xml "LAB4417.19801041")
+##### [4417.](../../../src/law/us-ca/LAB/4417.xml "LAB4417.19801041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4417.)
 
 Nothing in this chapter shall be construed to preclude the filing by an asbestos worker of a claim or suit for damages or indemnity against any person other than his or her employer. The Asbestos Workers’ Account shall be entitled to recover from, and shall have a first lien against, any amount which is recoverable by the injured employee pursuant to civil judgment or settlement in relation to a claim for damages or indemnity for the effect of exposure to asbestos, for all compensation benefits paid to the injured employee by the Asbestos Workers’ Account which have not previously been recovered from the responsible employer or employers by the Asbestos Workers’ Account. Recovery by the Asbestos Workers’ Account pursuant to the provisions of this section shall not have the effect of extinguishing or diminishing the liability of the responsible employer or employers to the injured employee for compensation payable under the provisions of this division.
 
@@ -4080,7 +4080,7 @@ Nothing in this chapter shall be construed to preclude the filing by an asbestos
 
 <a id="sec-4418"></a>
 
-##### [4418.](../../../src/law/us-ca/LAB/4418.xml "LAB4418.198511564")
+##### [4418.](../../../src/law/us-ca/LAB/4418.xml "LAB4418.198511564") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4418.)
 
 The provisions of this chapter providing for the payment of workers’ compensation asbestos workers’ benefits from the Asbestos Workers’ Account shall be operative only until January 1, 1989, and as of that date all payments from the fund shall be terminated, and the state shall have no further obligation to pay asbestos workers’ benefits, unless a later enacted statute which is chaptered before January 1, 1989, deletes or extends that date. However, if no statute is enacted to delete or extend that date prior to January 1, 1989, the authority of the Asbestos Workers’ Account under this chapter to recover the benefits and costs paid to asbestos workers prior to that date shall continue until the benefits and costs have been recovered.
 
@@ -4100,7 +4100,7 @@ The provisions of this chapter providing for the payment of workers’ compensat
 
 <a id="sec-4451"></a>
 
-#### [4451.](../../../src/law/us-ca/LAB/4451.xml "LAB4451.193790")
+#### [4451.](../../../src/law/us-ca/LAB/4451.xml "LAB4451.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4451.)
 
 Average annual earnings shall be taken as fifty-two times the average weekly earnings referred to in this chapter.
 
@@ -4108,7 +4108,7 @@ Average annual earnings shall be taken as fifty-two times the average weekly ear
 
 <a id="sec-4452"></a>
 
-#### [4452.](../../../src/law/us-ca/LAB/4452.xml "LAB4452.19571996")
+#### [4452.](../../../src/law/us-ca/LAB/4452.xml "LAB4452.19571996") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4452.)
 
 Four times the average annual earnings shall be taken at not less than four thousand eight hundred dollars and sixty-four cents (\$4,800.64) nor more than fifteen thousand two hundred dollars and sixty-four cents (\$15,200.64) in disability cases, and in death cases shall be taken at not less than the minimum nor more than the maximum limits as provided in [Section 4702 of this code][LAB 4702].
 
@@ -4116,7 +4116,7 @@ Four times the average annual earnings shall be taken at not less than four thou
 
 <a id="sec-4452.5"></a>
 
-#### [4452.5.](../../../src/law/us-ca/LAB/4452.5.xml "LAB4452.5.19731023")
+#### [4452.5.](../../../src/law/us-ca/LAB/4452.5.xml "LAB4452.5.19731023") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4452.5.)
 
 As used in this division:
 
@@ -4128,7 +4128,7 @@ As used in this division:
 
 <a id="sec-4453"></a>
 
-#### [4453.](../../../src/law/us-ca/LAB/4453.xml "LAB4453.201236334")
+#### [4453.](../../../src/law/us-ca/LAB/4453.xml "LAB4453.201236334") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4453.)
 
 (a) In computing average annual earnings for the purposes of temporary disability indemnity and permanent total disability indemnity only, the average weekly earnings shall be taken at:
 
@@ -4194,7 +4194,7 @@ As used in this division:
 
 <a id="sec-4453.5"></a>
 
-#### [4453.5.](../../../src/law/us-ca/LAB/4453.5.xml "LAB4453.5.1972460")
+#### [4453.5.](../../../src/law/us-ca/LAB/4453.5.xml "LAB4453.5.1972460") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4453.5.)
 
 Benefits payable on account of an injury shall not be affected by a subsequent statutory change in amounts of indemnity payable under this division, and shall be continued as authorized, and in the amounts provided for, by the law in effect at the time the injury giving rise to the right to such benefits occurred.
 
@@ -4202,7 +4202,7 @@ Benefits payable on account of an injury shall not be affected by a subsequent s
 
 <a id="sec-4454"></a>
 
-#### [4454.](../../../src/law/us-ca/LAB/4454.xml "LAB4454.19684")
+#### [4454.](../../../src/law/us-ca/LAB/4454.xml "LAB4454.19684") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4454.)
 
 In determining average weekly earnings within the limits fixed in [Section 4453][LAB 4453], there shall be included overtime and the market value of board, lodging, fuel, and other advantages received by the injured employee as part of his remuneration, which can be estimated in money, but such average weekly earnings shall not include any sum which the employer pays to or for the injured employee to cover any special expenses entailed on the employee by the nature of his employment, nor shall there be included either the cost or the market value of any savings, wage continuation, wage replacement, or stock acquisition program or of any employee benefit programs for which the employer pays or contributes to persons other than the employee or his family.
 
@@ -4210,7 +4210,7 @@ In determining average weekly earnings within the limits fixed in [Section 4453]
 
 <a id="sec-4455"></a>
 
-#### [4455.](../../../src/law/us-ca/LAB/4455.xml "LAB4455.2002658")
+#### [4455.](../../../src/law/us-ca/LAB/4455.xml "LAB4455.2002658") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4455.)
 
 If the injured employee is under 18 years of age, and his or her incapacity is permanent, his or her average weekly earnings shall be deemed, within the limits fixed in [Section 4453][LAB 4453], to be the weekly sum that under ordinary circumstances he or she would probably be able to earn at the age of 18 years, in the occupation in which he or she was employed at the time of the injury or in any occupation to which he or she would reasonably have been promoted if he or she had not been injured. If the probable earnings at the age of 18 years cannot reasonably be determined, his or her average weekly earnings shall be taken at the maximum limit established in [Section 4453][LAB 4453].
 
@@ -4218,7 +4218,7 @@ If the injured employee is under 18 years of age, and his or her incapacity is p
 
 <a id="sec-4456"></a>
 
-#### [4456.](../../../src/law/us-ca/LAB/4456.xml "LAB4456.193790")
+#### [4456.](../../../src/law/us-ca/LAB/4456.xml "LAB4456.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4456.)
 
 Where any employee is injured while engaged on any unemployment work relief program conducted by the State, or a political subdivision, or any State or governmental agency, the disability payments due under this division shall be determined solely on the monthly earnings or anticipated earnings of such person from such program, such payments to be within the minimum and maximum limits set forth in section 4453.
 
@@ -4226,7 +4226,7 @@ Where any employee is injured while engaged on any unemployment work relief prog
 
 <a id="sec-4457"></a>
 
-#### [4457.](../../../src/law/us-ca/LAB/4457.xml "LAB4457.1961903")
+#### [4457.](../../../src/law/us-ca/LAB/4457.xml "LAB4457.1961903") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4457.)
 
 In the event the average weekly earnings of workmen associating themselves under a partnership agreement, the principal purpose of which is the performance of labor on a particular piece of work, are not otherwise ascertainable, they shall be deemed to be forty dollars (\$40).
 
@@ -4234,7 +4234,7 @@ In the event the average weekly earnings of workmen associating themselves under
 
 <a id="sec-4458"></a>
 
-#### [4458.](../../../src/law/us-ca/LAB/4458.xml "LAB4458.19761347")
+#### [4458.](../../../src/law/us-ca/LAB/4458.xml "LAB4458.19761347") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4458.)
 
 If a member registered as an active firefighting member of any regularly organized volunteer fire department as described in [Section 3361][LAB 3361] suffers injury or death while in the performance of his duty as fireman, or if a person engaged in fire suppression as described in [Section 3365][LAB 3365] suffers injury or death while so engaged, then, irrespective of his remuneration from this or other employment or from both, his average weekly earnings for the purposes of determining temporary disability indemnity and permanent disability indemnity shall be taken at the maximum fixed for each, respectively, in [Section 4453][LAB 4453]. Four times his average annual earnings in disability cases and in death cases shall be taken at the maximum limits provided in Sections 4452 and 4702 respectively.
 
@@ -4242,7 +4242,7 @@ If a member registered as an active firefighting member of any regularly organiz
 
 <a id="sec-4458.2"></a>
 
-#### [4458.2.](../../../src/law/us-ca/LAB/4458.2.xml "LAB4458.2.198989230.5")
+#### [4458.2.](../../../src/law/us-ca/LAB/4458.2.xml "LAB4458.2.198989230.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4458.2.)
 
 If an active peace officer of any department as described in [Section 3362][LAB 3362] suffers injury or death while in the performance of his or her duties as a peace officer, or if a person engaged in the performance of active law enforcement service as described in [Section 3366][LAB 3366] suffers injury or death while in the performance of that active law enforcement service, or if a person registered as a reserve peace officer of any regularly organized police or sheriff’s department as described in [Section 3362.5][LAB 3362.5] suffers injury or death while in the performance of his or her duties as a peace officer, then, irrespective of his or her remuneration from this or other employment or from both, his or her average weekly earnings for the purposes of determining temporary disability indemnity and permanent disability indemnity shall be taken at the maximum fixed for each, respectively, in [Section 4453][LAB 4453]. Four times his or her average annual earnings in disability cases and in death cases shall be taken at the maximum limits provided in Sections 4452 and 4702 respectively.
 
@@ -4250,7 +4250,7 @@ If an active peace officer of any department as described in [Section 3362][LAB 
 
 <a id="sec-4458.5"></a>
 
-#### [4458.5.](../../../src/law/us-ca/LAB/4458.5.xml "LAB4458.5.1978380")
+#### [4458.5.](../../../src/law/us-ca/LAB/4458.5.xml "LAB4458.5.1978380") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4458.5.)
 
 If a member suffers “an injury” following termination of active service, and within the time prescribed in [Section 3212][LAB 3212], 3212.2, 3212.3, 3212.4, 3212.5, 3212.6, 3212.7, or 3213, then, irrespective of his remuneration from any postactive service employment, his average weekly earnings for the purposes of determining temporary disability indemnity, permanent total disability indemnity, and permanent partial disability indemnity, shall be taken at the maximum fixed for each such disability, respectively, in [Section 4453][LAB 4453].
 
@@ -4258,7 +4258,7 @@ If a member suffers “an injury” following termination of active service, and
 
 <a id="sec-4459"></a>
 
-#### [4459.](../../../src/law/us-ca/LAB/4459.xml "LAB4459.193790")
+#### [4459.](../../../src/law/us-ca/LAB/4459.xml "LAB4459.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4459.)
 
 The fact that an employee has suffered a previous disability, or received compensation therefor, does not preclude him from compensation for a later injury, or his dependents from compensation for death resulting therefrom, but in determining compensation for the later injury, or death resulting therefrom, his average weekly earnings shall be fixed at the sum which reasonably represents his earning capacity at the time of the later injury.
 
@@ -4278,7 +4278,7 @@ The fact that an employee has suffered a previous disability, or received compen
 
 <a id="sec-4550"></a>
 
-##### [4550.](../../../src/law/us-ca/LAB/4550.xml "LAB4550.193790")
+##### [4550.](../../../src/law/us-ca/LAB/4550.xml "LAB4550.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4550.)
 
 Where liability for compensation exists under this division, such compensation shall be furnished or paid by the employer and shall be as provided in this chapter.
 
@@ -4286,7 +4286,7 @@ Where liability for compensation exists under this division, such compensation s
 
 <a id="sec-4551"></a>
 
-##### [4551.](../../../src/law/us-ca/LAB/4551.xml "LAB4551.1980676")
+##### [4551.](../../../src/law/us-ca/LAB/4551.xml "LAB4551.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4551.)
 
 Where the injury is caused by the serious and willful misconduct of the injured employee, the compensation otherwise recoverable therefor shall be reduced one-half, except:
 
@@ -4302,7 +4302,7 @@ Where the injury is caused by the serious and willful misconduct of the injured 
 
 <a id="sec-4552"></a>
 
-##### [4552.](../../../src/law/us-ca/LAB/4552.xml "LAB4552.19651513")
+##### [4552.](../../../src/law/us-ca/LAB/4552.xml "LAB4552.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4552.)
 
 The reduction of compensation because of the serious and willful misconduct of an employee is not enforceable, valid, or binding in any respect until the appeals board has so determined by its findings and award as provided in Chapter 6 of Part 4 of this division.
 
@@ -4310,7 +4310,7 @@ The reduction of compensation because of the serious and willful misconduct of a
 
 <a id="sec-4553"></a>
 
-##### [4553.](../../../src/law/us-ca/LAB/4553.xml "LAB4553.198292210")
+##### [4553.](../../../src/law/us-ca/LAB/4553.xml "LAB4553.198292210") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4553.)
 
 The amount of compensation otherwise recoverable shall be increased one-half, together with costs and expenses not to exceed two hundred fifty dollars (\$250), where the employee is injured by reason of the serious and willful misconduct of any of the following:
 
@@ -4324,7 +4324,7 @@ The amount of compensation otherwise recoverable shall be increased one-half, to
 
 <a id="sec-4553.1"></a>
 
-##### [4553.1.](../../../src/law/us-ca/LAB/4553.1.xml "LAB4553.1.198292211")
+##### [4553.1.](../../../src/law/us-ca/LAB/4553.1.xml "LAB4553.1.198292211") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4553.1.)
 
 In order to support a holding of serious and willful misconduct by an employer based upon violation of a safety order, the appeals board must specifically find all of the following:
 
@@ -4338,7 +4338,7 @@ In order to support a holding of serious and willful misconduct by an employer b
 
 <a id="sec-4554"></a>
 
-##### [4554.](../../../src/law/us-ca/LAB/4554.xml "LAB4554.19591189")
+##### [4554.](../../../src/law/us-ca/LAB/4554.xml "LAB4554.19591189") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4554.)
 
 In case of the willful failure by an employer to secure the payment of compensation, the amount of compensation otherwise recoverable for injury or death as provided in this division shall be increased 10 percent. Failure of the employer to secure the payment of compensation as provided in Article 1 (commencing at [Section 3700][LAB 3700]) of Chapter 4 of Part 1 of this division is prima facie evidence of willfulness on his part.
 
@@ -4346,7 +4346,7 @@ In case of the willful failure by an employer to secure the payment of compensat
 
 <a id="sec-4555"></a>
 
-##### [4555.](../../../src/law/us-ca/LAB/4555.xml "LAB4555.19651513")
+##### [4555.](../../../src/law/us-ca/LAB/4555.xml "LAB4555.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4555.)
 
 In case of failure by an employer to secure the payment of compensation, the appeals board may award a reasonable attorney’s fee in addition to the amount of compensation recoverable. When a fee is awarded under this section no further fee shall be allowed under [Section 4903][LAB 4903] but the provisions of [Section 4903][LAB 4903] shall be applicable to secure the payment of any fee awarded under this section.
 
@@ -4354,7 +4354,7 @@ In case of failure by an employer to secure the payment of compensation, the app
 
 <a id="sec-4555.5"></a>
 
-##### [4555.5.](../../../src/law/us-ca/LAB/4555.5.xml "LAB4555.5.19651513")
+##### [4555.5.](../../../src/law/us-ca/LAB/4555.5.xml "LAB4555.5.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4555.5.)
 
 Whenever a petition to reduce an award, based upon a permanent disability rating which has become final, is denied, the appeals board may order the petitioner to pay to the injured employee all costs incident to the furnishing of X-rays, laboratory services, medical reports, and medical testimony incurred by such employee in connection with the proceeding on such petition.
 
@@ -4362,7 +4362,7 @@ Whenever a petition to reduce an award, based upon a permanent disability rating
 
 <a id="sec-4556"></a>
 
-##### [4556.](../../../src/law/us-ca/LAB/4556.xml "LAB4556.1945520")
+##### [4556.](../../../src/law/us-ca/LAB/4556.xml "LAB4556.1945520") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4556.)
 
 The increases provided for by this article shall not be limited by the provisions of Chapter 1 of this part relating to maximum amounts in the computation of average earnings.
 
@@ -4370,7 +4370,7 @@ The increases provided for by this article shall not be limited by the provision
 
 <a id="sec-4557"></a>
 
-##### [4557.](../../../src/law/us-ca/LAB/4557.xml "LAB4557.19611621")
+##### [4557.](../../../src/law/us-ca/LAB/4557.xml "LAB4557.19611621") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4557.)
 
 Where the injury is to an employee under 16 years of age and illegally employed at the time of injury, the entire compensation otherwise recoverable shall be increased fifty percent (50%), and such additional sum shall be paid by the employer at the same time and in the same manner as the normal compensation benefits.
 
@@ -4380,7 +4380,7 @@ An employer shall not be held liable for the additional compensation provided by
 
 <a id="sec-4558"></a>
 
-##### [4558.](../../../src/law/us-ca/LAB/4558.xml "LAB4558.198292212")
+##### [4558.](../../../src/law/us-ca/LAB/4558.xml "LAB4558.198292212") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4558.)
 
 (a) As used in this section:
 
@@ -4412,7 +4412,7 @@ An employer shall not be held liable for the additional compensation provided by
 
 <a id="sec-4600"></a>
 
-##### [4600.](../../../src/law/us-ca/LAB/4600.xml "LAB4600.20226094")
+##### [4600.](../../../src/law/us-ca/LAB/4600.xml "LAB4600.20226094") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4600.)
 
 (a) Medical, surgical, chiropractic, acupuncture, licensed clinical social worker, and hospital treatment, including nursing, medicines, medical and surgical supplies, crutches, and apparatuses, including orthotic and prosthetic devices and services, that is reasonably required to cure or relieve the injured worker from the effects of the worker’s injury shall be provided by the employer. In the case of the employer’s neglect or refusal reasonably to do so, the employer is liable for the reasonable expense incurred by or on behalf of the employee in providing treatment.
 
@@ -4440,11 +4440,11 @@ An employer shall not be held liable for the additional compensation provided by
 
 (e) (1) When at the request of the employer, the employer’s insurer, the administrative director, the appeals board, or a workers’ compensation administrative law judge, the employee submits to examination by a physician, the employee is entitled to receive, in addition to all other benefits herein provided, all reasonable expenses of transportation, meals, and lodging incident to reporting for the examination, together with one day of temporary disability indemnity for each day of wages lost in submitting to the examination.
 
-(2) Regardless of the date of injury, “reasonable expenses of transportation” includes mileage fees from the employee’s home to the place of the examination and back at the rate of twenty-one cents (\$0.21) a mile or the mileage rate adopted by the Director of Human Resources pursuant to [Section 19820 of the Government Code][GOV 19820], whichever is higher, plus any bridge tolls. The mileage and tolls shall be paid to the employee at the time the employee is given notification of the time and place of the examination.
+(2) Regardless of the date of injury, “reasonable expenses of transportation” includes mileage fees from the employee’s home to the place of the examination and back at the rate of twenty-one cents (\$0.21) a mile or the mileage rate adopted by the Director of Human Resources pursuant to Section 19820 of the Government Code, whichever is higher, plus any bridge tolls. The mileage and tolls shall be paid to the employee at the time the employee is given notification of the time and place of the examination.
 
 (f) When at the request of the employer, the employer’s insurer, the administrative director, the appeals board, or a workers’ compensation administrative law judge, an employee submits to examination by a physician and the employee does not proficiently speak or understand the English language, the employee shall be entitled to the services of a qualified interpreter in accordance with conditions and a fee schedule prescribed by the administrative director. These services shall be provided by the employer. For purposes of this section, “qualified interpreter” means a language interpreter certified, or deemed certified, pursuant to Article 8 (commencing with Section 11435.05) of Chapter 4.5 of Part 1 of Division 3 of Title 2 of, or Section 68566 of, the Government Code.
 
-(g) If the injured employee cannot effectively communicate with the employee’s treating physician because the employee cannot proficiently speak or understand the English language, the injured employee is entitled to the services of a qualified interpreter during medical treatment appointments. To be a qualified interpreter for purposes of medical treatment appointments, an interpreter is not required to meet the requirements of subdivision (f), but shall meet any requirements established by rule by the administrative director that are substantially similar to the requirements set forth in [Section 1367.04 of the Health and Safety Code][HSC 1367.04]. The administrative director shall adopt a fee schedule for qualified interpreter fees in accordance with this section. Upon request of the injured employee, the employer or insurance carrier shall pay for interpreter services. An employer shall not be required to pay for the services of an interpreter who is not certified or is provisionally certified by the person conducting the medical treatment or examination unless either the employer consents in advance to the selection of the individual who provides the interpreting service or the injured worker requires interpreting service in a language other than the languages designated pursuant to [Section 11435.40 of the Government Code][GOV 11435.40].
+(g) If the injured employee cannot effectively communicate with the employee’s treating physician because the employee cannot proficiently speak or understand the English language, the injured employee is entitled to the services of a qualified interpreter during medical treatment appointments. To be a qualified interpreter for purposes of medical treatment appointments, an interpreter is not required to meet the requirements of subdivision (f), but shall meet any requirements established by rule by the administrative director that are substantially similar to the requirements set forth in Section 1367.04 of the Health and Safety Code. The administrative director shall adopt a fee schedule for qualified interpreter fees in accordance with this section. Upon request of the injured employee, the employer or insurance carrier shall pay for interpreter services. An employer shall not be required to pay for the services of an interpreter who is not certified or is provisionally certified by the person conducting the medical treatment or examination unless either the employer consents in advance to the selection of the individual who provides the interpreting service or the injured worker requires interpreting service in a language other than the languages designated pursuant to Section 11435.40 of the Government Code.
 
 (h) Home health care services shall be provided as medical treatment only if reasonably required to cure or relieve the injured employee from the effects of the employee’s injury and prescribed by a physician and surgeon licensed pursuant to Chapter 5 (commencing with Section 2000) of Division 2 of the Business and Professions Code, and subject to [Section 5307.1][LAB 5307.1] or 5307.8. The employer is not liable for home health care services that are provided more than 14 days prior to the date of the employer’s receipt of the physician’s prescription.
 
@@ -4452,11 +4452,11 @@ An employer shall not be held liable for the additional compensation provided by
 
 <a id="sec-4600.05"></a>
 
-##### [4600.05.](../../../src/law/us-ca/LAB/4600.05.xml "LAB4600.05.20177362")
+##### [4600.05.](../../../src/law/us-ca/LAB/4600.05.xml "LAB4600.05.20177362") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4600.05.)
 
 (a) An employer, as defined in [Section 3300][LAB 3300], shall provide immediate support from a nurse case manager for employees injured by an act of domestic terrorism, as defined in Section 2331 of Title 18 of the United States Code, whose injuries arise out of and in the course of employment, to assist injured employees in obtaining medically necessary medical treatment, as defined by the medical treatment utilization schedule adopted pursuant to [Section 5307.27][LAB 5307.27], and to assist providers of medical services in seeking authorization of medical treatment.
 
-(b) (1) This section shall apply only if the Governor has declared a state of emergency pursuant to subdivision (b) of [Section 8558 of the Government Code][GOV 8558] in connection with the act of domestic terrorism.
+(b) (1) This section shall apply only if the Governor has declared a state of emergency pursuant to subdivision (b) of Section 8558 of the Government Code in connection with the act of domestic terrorism.
 
 (2) Upon the issuance of a declaration pursuant to paragraph (1), an employer that has been notified of a claim for compensation arising out of the acts that resulted in the declaration shall provide a notice within three days to the claimant advising the claimant of medically necessary services provided pursuant to subdivision (a). In the case of a claim for compensation subject to this section that is filed after the declaration, the employer shall provide the notice to the claimant within three days. The notice shall be in the form adopted by the administrative director pursuant to subdivision (d).
 
@@ -4468,7 +4468,7 @@ An employer shall not be held liable for the additional compensation provided by
 
 <a id="sec-4600.1"></a>
 
-##### [4600.1.](../../../src/law/us-ca/LAB/4600.1.xml "LAB4600.1.20155252")
+##### [4600.1.](../../../src/law/us-ca/LAB/4600.1.xml "LAB4600.1.20155252") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4600.1.)
 
 (a) Subject to subdivision (b), any person or entity that dispenses medicines and medical supplies, as required by [Section 4600][LAB 4600], shall dispense the generic drug equivalent.
 
@@ -4478,7 +4478,7 @@ An employer shall not be held liable for the additional compensation provided by
 
 (2) When the prescribing physician specifically provides in writing that a nongeneric drug must be dispensed.
 
-(c) For purposes of this section, “dispense” has the same meaning as the definition contained in [Section 4024 of the Business and Professions Code][BPC 4024].
+(c) For purposes of this section, “dispense” has the same meaning as the definition contained in Section 4024 of the Business and Professions Code.
 
 (d) Nothing in this section shall be construed to preclude a prescribing physician, who is also the dispensing physician, from dispensing a generic drug equivalent.
 
@@ -4488,7 +4488,7 @@ An employer shall not be held liable for the additional compensation provided by
 
 <a id="sec-4600.2"></a>
 
-##### [4600.2.](../../../src/law/us-ca/LAB/4600.2.xml "LAB4600.2.20155253")
+##### [4600.2.](../../../src/law/us-ca/LAB/4600.2.xml "LAB4600.2.20155253") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4600.2.)
 
 (a) Notwithstanding [Section 4600][LAB 4600], if a self-insured employer, group of self-insured employers, insurer of an employer, or group of insurers contracts with a pharmacy, group of pharmacies, or pharmacy benefit network to provide medicines and medical supplies required by this article to be provided to injured employees, those injured employees that are subject to the contract shall be provided medicines and medical supplies in the manner prescribed in the contract for as long as medicines or medical supplies are reasonably required to cure or relieve the injured employee from the effects of the injury. Medicines provided pursuant to the contract shall be subject to the drug formulary adopted by the administrative director pursuant to [Section 5307.27][LAB 5307.27], and such contracts may not limit the availability of medications otherwise prescribed pursuant to the formulary based on whether the pharmacy services are provided within or outside a medical provider network.
 
@@ -4500,9 +4500,9 @@ An employer shall not be held liable for the additional compensation provided by
 
 <a id="sec-4600.3"></a>
 
-##### [4600.3.](../../../src/law/us-ca/LAB/4600.3.xml "LAB4600.3.20226095")
+##### [4600.3.](../../../src/law/us-ca/LAB/4600.3.xml "LAB4600.3.20226095") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4600.3.)
 
-(a) (1) Notwithstanding [Section 4600][LAB 4600], when a self-insured employer, group of self-insured employers, or the insurer of an employer contracts with a health care organization certified pursuant to [Section 4600.5][LAB 4600.5] for health care services required by this article to be provided to injured employees, those employees who are subject to the contract shall receive medical services in the manner prescribed in the contract, providing that the employee may choose to be treated by a personal physician, personal chiropractor, or personal acupuncturist that they have designated prior to the injury, in which case the employee shall not be treated by the health care organization. Every employee shall be given an affirmative choice at the time of employment and at least annually thereafter to designate or change the designation of a health care organization or a personal physician, personal chiropractor, or personal acupuncturist. The choice shall be memorialized in writing and maintained in the employee’s personnel records. The employee who has designated a personal physician, personal chiropractor, or personal acupuncturist may change their designated caregiver at any time prior to the injury. Any employee who fails to designate a personal physician, personal chiropractor, or personal acupuncturist shall be treated by the health care organization selected by the employer. If the health care organization offered by the employer is the workers’ compensation insurer that covers the employee or is an entity that controls or is controlled by that insurer, as defined by [Section 1215 of the Insurance Code][INS 1215], this information shall be included in the notice of contract with a health care organization.
+(a) (1) Notwithstanding [Section 4600][LAB 4600], when a self-insured employer, group of self-insured employers, or the insurer of an employer contracts with a health care organization certified pursuant to [Section 4600.5][LAB 4600.5] for health care services required by this article to be provided to injured employees, those employees who are subject to the contract shall receive medical services in the manner prescribed in the contract, providing that the employee may choose to be treated by a personal physician, personal chiropractor, or personal acupuncturist that they have designated prior to the injury, in which case the employee shall not be treated by the health care organization. Every employee shall be given an affirmative choice at the time of employment and at least annually thereafter to designate or change the designation of a health care organization or a personal physician, personal chiropractor, or personal acupuncturist. The choice shall be memorialized in writing and maintained in the employee’s personnel records. The employee who has designated a personal physician, personal chiropractor, or personal acupuncturist may change their designated caregiver at any time prior to the injury. Any employee who fails to designate a personal physician, personal chiropractor, or personal acupuncturist shall be treated by the health care organization selected by the employer. If the health care organization offered by the employer is the workers’ compensation insurer that covers the employee or is an entity that controls or is controlled by that insurer, as defined by Section 1215 of the Insurance Code, this information shall be included in the notice of contract with a health care organization.
 
 (2) Each contract described in paragraph (1) shall comply with the certification standards provided in [Section 4600.5][LAB 4600.5], and shall provide all medical, surgical, chiropractic, acupuncture, licensed clinical social worker, and hospital treatment, including nursing, medicines, medical and surgical supplies, crutches, and apparatus, including artificial members, that is reasonably required to cure or relieve the effects of the injury, as required by this division, without any payment by the employee of deductibles, copayments, or any share of the premium. However, an employee may receive immediate emergency medical treatment that is compensable from a medical service or health care provider who is not a member of the health care organization.
 
@@ -4528,7 +4528,7 @@ An employer shall not be held liable for the additional compensation provided by
 
 <a id="sec-4600.35"></a>
 
-##### [4600.35.](../../../src/law/us-ca/LAB/4600.35.xml "LAB4600.35.2002661.5")
+##### [4600.35.](../../../src/law/us-ca/LAB/4600.35.xml "LAB4600.35.2002661.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4600.35.)
 
 Any entity seeking to reimburse health care providers for health care services rendered to injured workers on a capitated, or per person per month basis, shall be licensed pursuant to the Knox-Keene Health Care Service Plan Act of 1975 (Chapter 2.2 (commencing with Section 1340) of Division 2 of the Health and Safety Code).
 
@@ -4536,7 +4536,7 @@ Any entity seeking to reimburse health care providers for health care services r
 
 <a id="sec-4600.4"></a>
 
-##### [4600.4.](../../../src/law/us-ca/LAB/4600.4.xml "LAB4600.4.20196474")
+##### [4600.4.](../../../src/law/us-ca/LAB/4600.4.xml "LAB4600.4.20196474") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4600.4.)
 
 (a) A workers’ compensation insurer, third-party administrator, or other entity that requires, or pursuant to regulation requires, a treating physician to obtain either utilization review or prior authorization in order to diagnose or treat injuries or diseases compensable under this article, shall ensure the availability of those services from 9 a.m. to 5:30 p.m. Pacific standard time of each normal business day.
 
@@ -4546,7 +4546,7 @@ Any entity seeking to reimburse health care providers for health care services r
 
 <a id="sec-4600.5"></a>
 
-##### [4600.5.](../../../src/law/us-ca/LAB/4600.5.xml "LAB4600.5.2022452202")
+##### [4600.5.](../../../src/law/us-ca/LAB/4600.5.xml "LAB4600.5.2022452202") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4600.5.)
 
 (a) Any health care service plan licensed pursuant to the Knox-Keene Health Care Service Plan Act, a disability insurer licensed by the Department of Insurance, or any entity, including, but not limited to, workers’ compensation insurers and third-party administrators authorized by the administrative director under subdivision (e), may make written application to the administrative director to become certified as a health care organization to provide health care to injured employees for injuries and diseases compensable under this article.
 
@@ -4578,7 +4578,7 @@ Disclosure of peer review proceedings and records to the administrative director
 
 (4) Agrees to provide the administrative director with information, reports, and records prepared and submitted to the Department of Insurance in compliance with the Insurance Code relating to financial solvency, provider accessibility, peer review, utilization review, and quality assurance, upon request, if the administrative director determines the information is necessary to verify that the plan is providing medical treatment to injured employees consistent with the intent of this article.
 
-Disclosure of peer review proceedings and records to the administrative director shall not alter the status of the proceedings or records as privileged and confidential communications pursuant to subdivision (d) of [Section 10133 of the Insurance Code][INS 10133].
+Disclosure of peer review proceedings and records to the administrative director shall not alter the status of the proceedings or records as privileged and confidential communications pursuant to subdivision (d) of Section 10133 of the Insurance Code.
 
 (5) Demonstrates the capability to provide occupational medicine and related disciplines.
 
@@ -4594,7 +4594,7 @@ Disclosure of peer review proceedings and records to the administrative director
 
 (4) Agrees to provide the administrative director with information, reports, and records relating to provider accessibility, peer review, utilization review, quality assurance, advertising, disclosure, medical and financial audits, and grievance systems, upon request, if the administrative director determines the information is necessary to verify that the plan is providing medical treatment to injured employees consistent with the intent of this article.
 
-Disclosure of peer review proceedings and records to the administrative director shall not alter the status of the proceedings or records as privileged and confidential communications pursuant to subdivision (d) of [Section 10133 of the Insurance Code][INS 10133].
+Disclosure of peer review proceedings and records to the administrative director shall not alter the status of the proceedings or records as privileged and confidential communications pursuant to subdivision (d) of Section 10133 of the Insurance Code.
 
 (5) Demonstrates the capability to provide occupational medicine and related disciplines.
 
@@ -4658,7 +4658,7 @@ Acupuncture utilization review for work-related injuries shall be conducted in a
 
 <a id="sec-4600.6"></a>
 
-##### [4600.6.](../../../src/law/us-ca/LAB/4600.6.xml "LAB4600.6.20086829")
+##### [4600.6.](../../../src/law/us-ca/LAB/4600.6.xml "LAB4600.6.20086829") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4600.6.)
 
 Any workers’ compensation insurer, third-party administrator, or other entity seeking certification as a health care organization under subdivision (e) of [Section 4600.5][LAB 4600.5] shall be subject to the following rules and procedures:
 
@@ -4726,9 +4726,9 @@ Any workers’ compensation insurer, third-party administrator, or other entity 
 
 (f) When the administrative director finds it necessary in the interest of full and fair disclosure, all advertising and other consumer information disseminated by an organization for the purpose of influencing persons to become members of an organization shall contain any supplemental disclosure information that the administrative director may require.
 
-(g) (1) An organization may not refuse to enter into any contract, or may not cancel or decline to renew or reinstate any contract, because of the age or any characteristic listed or defined in subdivision (b) or (e) of [Section 51 of the Civil Code][CIV 51] of any contracting party, prospective contracting party, or person reasonably expected to benefit from that contract as an employee or otherwise.
+(g) (1) An organization may not refuse to enter into any contract, or may not cancel or decline to renew or reinstate any contract, because of the age or any characteristic listed or defined in subdivision (b) or (e) of Section 51 of the Civil Code of any contracting party, prospective contracting party, or person reasonably expected to benefit from that contract as an employee or otherwise.
 
-(2) The terms of any contract shall not be modified, and the benefits or coverage of any contract shall not be subject to any limitations, exceptions, exclusions, reductions, copayments, coinsurance, deductibles, reservations, or premium, price, or charge differentials, or other modifications because of the age or any characteristic listed or defined in subdivision (b) or (e) of [Section 51 of the Civil Code][CIV 51] of any contracting party, potential contracting party, or person reasonably expected to benefit from that contract as an employee or otherwise; except that premium, price, or charge differentials because of the sex or age of any individual when based on objective, valid, and up-to-date statistical and actuarial data are not prohibited. Nothing in this section shall be construed to permit an organization to charge different rates to individual employees within the same group solely on the basis of the employee’s sex.
+(2) The terms of any contract shall not be modified, and the benefits or coverage of any contract shall not be subject to any limitations, exceptions, exclusions, reductions, copayments, coinsurance, deductibles, reservations, or premium, price, or charge differentials, or other modifications because of the age or any characteristic listed or defined in subdivision (b) or (e) of Section 51 of the Civil Code of any contracting party, potential contracting party, or person reasonably expected to benefit from that contract as an employee or otherwise; except that premium, price, or charge differentials because of the sex or age of any individual when based on objective, valid, and up-to-date statistical and actuarial data are not prohibited. Nothing in this section shall be construed to permit an organization to charge different rates to individual employees within the same group solely on the basis of the employee’s sex.
 
 (3) It shall be deemed a violation of subdivision (a) for any organization to utilize marital status, living arrangements, occupation, gender, beneficiary designation, ZIP Codes or other territorial classification, or any combination thereof for the purpose of establishing sexual orientation. Nothing in this section shall be construed to alter in any manner the existing law prohibiting organizations from conducting tests for the presence of human immunodeficiency virus or evidence thereof.
 
@@ -4736,7 +4736,7 @@ Any workers’ compensation insurer, third-party administrator, or other entity 
 
 (h) (1) An organization may not use in its name any of the words “insurance,” “casualty,” “health care service plan,” “health plan,” “surety,” “mutual,” or any other words descriptive of the health plan, insurance, casualty, or surety business or use any name similar to the name or description of any health care service plan, insurance, or surety corporation doing business in this state unless that organization controls or is controlled by an entity licensed as a health care service plan or insurer pursuant to the Health and Safety Code or the Insurance Code and the organization employs a name related to that of the controlled or controlling entity.
 
-(2) [Section 2415 of the Business and Professions Code][BPC 2415], pertaining to fictitious names, does not apply to organizations certified under this section.
+(2) Section 2415 of the Business and Professions Code, pertaining to fictitious names, does not apply to organizations certified under this section.
 
 (3) An organization or solicitor firm may not adopt a name style that is deceptive, or one that could cause the public to believe the organization is affiliated with or recommended by any governmental or private entity unless this affiliation or endorsement exists.
 
@@ -4814,7 +4814,7 @@ This section shall not be construed to confer immunity from liability on any wor
 
 <a id="sec-4600.7"></a>
 
-##### [4600.7.](../../../src/law/us-ca/LAB/4600.7.xml "LAB4600.7.19982821")
+##### [4600.7.](../../../src/law/us-ca/LAB/4600.7.xml "LAB4600.7.19982821") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4600.7.)
 
 (a) The Workers’ Compensation Managed Care Fund is hereby created in the State Treasury for the administration of Sections 4600.3 and 4600.5 by the Division of Workers’ Compensation. The administrative director shall establish a schedule of fees and revenues to be charged to certified health care organizations and applicants for certification to fully fund the administration of these provisions and to repay amounts received as a loan from the General Fund. All fees and revenues shall be deposited in the Workers’ Compensation Managed Care Fund and shall be used when appropriated by the Legislature solely for the purpose of carrying out the responsibilities of the Division of Workers’ Compensation under [Section 4600.3][LAB 4600.3] or 4600.5.
 
@@ -4824,7 +4824,7 @@ This section shall not be construed to confer immunity from liability on any wor
 
 <a id="sec-4601"></a>
 
-##### [4601.](../../../src/law/us-ca/LAB/4601.xml "LAB4601.19984405")
+##### [4601.](../../../src/law/us-ca/LAB/4601.xml "LAB4601.19984405") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4601.)
 
 (a) If the employee so requests, the employer shall tender the employee one change of physician. The employee at any time may request that the employer tender this one-time change of physician. Upon request of the employee for a change of physician, the maximum amount of time permitted by law for the employer or insurance carrier to provide the employee an alternative physician or, if requested by the employee, a chiropractor, or an acupuncturist shall be five working days from the date of the request. Notwithstanding the 30-day time period specified in [Section 4600][LAB 4600], a request for a change of physician pursuant to this section may be made at any time. The employee is entitled, in any serious case, upon request, to the services of a consulting physician, chiropractor, or acupuncturist of his or her choice at the expense of the employer. The treatment shall be at the expense of the employer.
 
@@ -4836,7 +4836,7 @@ This section shall not be construed to confer immunity from liability on any wor
 
 <a id="sec-4602"></a>
 
-##### [4602.](../../../src/law/us-ca/LAB/4602.xml "LAB4602.19651513")
+##### [4602.](../../../src/law/us-ca/LAB/4602.xml "LAB4602.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4602.)
 
 If the employee so requests, the employer shall procure certification by either the administrative director or the appeals board as the case may be of the competency, for the particular case, of the consulting or additional physicians.
 
@@ -4844,7 +4844,7 @@ If the employee so requests, the employer shall procure certification by either 
 
 <a id="sec-4603"></a>
 
-##### [4603.](../../../src/law/us-ca/LAB/4603.xml "LAB4603.19751259")
+##### [4603.](../../../src/law/us-ca/LAB/4603.xml "LAB4603.19751259") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4603.)
 
 If the employer desires a change of physicians or chiropractor, he may petition the administrative director who, upon a showing of good cause by the employer, may order the employer to provide a panel of five physicians, or if requested by the employee, four physicians and one chiropractor competent to treat the particular case, from which the employee must select one.
 
@@ -4852,7 +4852,7 @@ If the employer desires a change of physicians or chiropractor, he may petition 
 
 <a id="sec-4603.2"></a>
 
-##### [4603.2.](../../../src/law/us-ca/LAB/4603.2.xml "LAB4603.2.20196475")
+##### [4603.2.](../../../src/law/us-ca/LAB/4603.2.xml "LAB4603.2.20196475") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4603.2.)
 
 (a) (1) Upon selecting a physician pursuant to [Section 4600][LAB 4600], the employee or physician shall notify the employer of the name and address, including the name of the medical group, if applicable, of the physician. The physician shall submit a report to the employer within five working days from the date of the initial examination, as required by [Section 6409][LAB 6409], and shall submit periodic reports at intervals that may be prescribed by rules and regulations adopted by the administrative director.
 
@@ -4916,7 +4916,7 @@ An employer’s liability to a physician or another provider under this section 
 
 <a id="sec-4603.3"></a>
 
-##### [4603.3.](../../../src/law/us-ca/LAB/4603.3.xml "LAB4603.3.201236337")
+##### [4603.3.](../../../src/law/us-ca/LAB/4603.3.xml "LAB4603.3.201236337") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4603.3.)
 
 (a) Upon payment, adjustment, or denial of a complete or incomplete itemization of medical services, an employer shall provide an explanation of review in the manner prescribed by the administrative director that shall include all of the following:
 
@@ -4938,7 +4938,7 @@ An employer’s liability to a physician or another provider under this section 
 
 <a id="sec-4603.4"></a>
 
-##### [4603.4.](../../../src/law/us-ca/LAB/4603.4.xml "LAB4603.4.20162142")
+##### [4603.4.](../../../src/law/us-ca/LAB/4603.4.xml "LAB4603.4.20162142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4603.4.)
 
 (a) The administrative director shall adopt rules and regulations to do all of the following:
 
@@ -4960,7 +4960,7 @@ An employer’s liability to a physician or another provider under this section 
 
 <a id="sec-4603.5"></a>
 
-##### [4603.5.](../../../src/law/us-ca/LAB/4603.5.xml "LAB4603.5.19751259")
+##### [4603.5.](../../../src/law/us-ca/LAB/4603.5.xml "LAB4603.5.19751259") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4603.5.)
 
 The administrative director shall adopt rules pertaining to the format and content of notices required by this article; define reasonable geographic areas for the purposes of [Section 4600][LAB 4600]; specify time limits for all such notices, and responses thereto; and adopt any other rules necessary to make effective the requirements of this article.
 
@@ -4970,7 +4970,7 @@ Employers shall notify all employees of their rights under this section.
 
 <a id="sec-4603.6"></a>
 
-##### [4603.6.](../../../src/law/us-ca/LAB/4603.6.xml "LAB4603.6.201236339")
+##### [4603.6.](../../../src/law/us-ca/LAB/4603.6.xml "LAB4603.6.201236339") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4603.6.)
 
 (a) If the only dispute is the amount of payment and the provider has received a second review that did not resolve the dispute, the provider may request an independent bill review within 30 calendar days of service of the second review pursuant to [Section 4603.2][LAB 4603.2] or 4622. If the provider fails to request an independent bill review within 30 days, the bill shall be deemed satisfied, and neither the employer nor the employee shall be liable for any further payment. If the employer has contested liability for any issue other than the reasonable amount payable for services, that issue shall be resolved prior to filing a request for independent bill review, and the time limit for requesting independent bill review shall not begin to run until the resolution of that issue becomes final, except as provided for in [Section 4622][LAB 4622].
 
@@ -5002,7 +5002,7 @@ Employers shall notify all employees of their rights under this section.
 
 <a id="sec-4604"></a>
 
-##### [4604.](../../../src/law/us-ca/LAB/4604.xml "LAB4604.201236340")
+##### [4604.](../../../src/law/us-ca/LAB/4604.xml "LAB4604.201236340") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4604.)
 
 Controversies between employer and employee arising under this chapter shall be determined by the appeals board, upon the request of either party, except as otherwise provided by [Section 4610.5][LAB 4610.5].
 
@@ -5010,7 +5010,7 @@ Controversies between employer and employee arising under this chapter shall be 
 
 <a id="sec-4604.5"></a>
 
-##### [4604.5.](../../../src/law/us-ca/LAB/4604.5.xml "LAB4604.5.201236341")
+##### [4604.5.](../../../src/law/us-ca/LAB/4604.5.xml "LAB4604.5.201236341") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4604.5.)
 
 (a) The recommended guidelines set forth in the medical treatment utilization schedule adopted by the administrative director pursuant to [Section 5307.27][LAB 5307.27] shall be presumptively correct on the issue of extent and scope of medical treatment. The presumption is rebuttable and may be controverted by a preponderance of the scientific medical evidence establishing that a variance from the guidelines reasonably is required to cure or relieve the injured worker from the effects of his or her injury. The presumption created is one affecting the burden of proof.
 
@@ -5030,7 +5030,7 @@ Controversies between employer and employee arising under this chapter shall be 
 
 <a id="sec-4605"></a>
 
-##### [4605.](../../../src/law/us-ca/LAB/4605.xml "LAB4605.201236342")
+##### [4605.](../../../src/law/us-ca/LAB/4605.xml "LAB4605.201236342") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4605.)
 
 Nothing contained in this chapter shall limit the right of the employee to provide, at his or her own expense, a consulting physician or any attending physicians whom he or she desires. Any report prepared by consulting or attending physicians pursuant to this section shall not be the sole basis of an award of compensation. A qualified medical evaluator or authorized treating physician shall address any report procured pursuant to this section and shall indicate whether he or she agrees or disagrees with the findings or opinions stated in the report, and shall identify the bases for this opinion.
 
@@ -5038,7 +5038,7 @@ Nothing contained in this chapter shall limit the right of the employee to provi
 
 <a id="sec-4606"></a>
 
-##### [4606.](../../../src/law/us-ca/LAB/4606.xml "LAB4606.1972451")
+##### [4606.](../../../src/law/us-ca/LAB/4606.xml "LAB4606.1972451") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4606.)
 
 Any county, city and county, city, school district, or other public corporation within the state which was a self-insured employer under the “Workmen’s Compensation, Insurance and Safety Act,” enacted by Chapter 176 of the Statutes of 1913, may provide such medical, and hospital treatment, including nursing, medicines, medical and surgical supplies, crutches, and apparatus, including artificial members, which is reasonably required to cure or relieve from the effects of an injury to a former employee who was covered under such act, without regard to the 90-day limitation of subdivision (a) of Section 15 of such act for medical treatment. The provisions of this section shall not be operative in any such county, city and county, city, school district, or other public corporation unless adopted by a resolution of the governing body of such public entity.
 
@@ -5046,7 +5046,7 @@ Any county, city and county, city, school district, or other public corporation 
 
 <a id="sec-4607"></a>
 
-##### [4607.](../../../src/law/us-ca/LAB/4607.xml "LAB4607.1973663")
+##### [4607.](../../../src/law/us-ca/LAB/4607.xml "LAB4607.1973663") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4607.)
 
 Where a party to a proceeding institutes proceedings to terminate an award made by the appeals board to an applicant for continuing medical treatment and is unsuccessful in such proceedings, the appeals board may determine the amount of attorney’s fees reasonably incurred by the applicant in resisting the proceeding to terminate the medical treatment, and may assess such reasonable attorney’s fees as a cost upon the party instituting the proceedings to terminate the award of the appeals board.
 
@@ -5054,7 +5054,7 @@ Where a party to a proceeding institutes proceedings to terminate an award made 
 
 <a id="sec-4608"></a>
 
-##### [4608.](../../../src/law/us-ca/LAB/4608.xml "LAB4608.19841371")
+##### [4608.](../../../src/law/us-ca/LAB/4608.xml "LAB4608.19841371") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4608.)
 
 No workers’ compensation insurer, self-insured employer, or agent of an insurer or self-insured employer, shall refuse to pay pharmacy benefits solely because the claim form utilized is reproduced by the person providing the pharmacy benefits, provided the reproduced form is an exact copy of that used by the insurer, self-insured employer, or agent.
 
@@ -5062,7 +5062,7 @@ No workers’ compensation insurer, self-insured employer, or agent of an insure
 
 <a id="sec-4609"></a>
 
-##### [4609.](../../../src/law/us-ca/LAB/4609.xml "LAB4609.2001159159")
+##### [4609.](../../../src/law/us-ca/LAB/4609.xml "LAB4609.2001159159") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4609.)
 
 (a) In order to prevent the improper selling, leasing, or transferring of a health care provider’s contract, it is the intent of the Legislature that every arrangement that results in any payor paying a health care provider a reduced rate for health care services based on the health care provider’s participation in a network or panel shall be disclosed by the contracting agent to the provider in advance and shall actively encourage employees to use the network, unless the health care provider agrees to provide discounts without that active encouragement.
 
@@ -5120,7 +5120,7 @@ A provider shall not be excluded from any list of contracted providers that is s
 
 (D) A clinic, health dispensary, or health facility licensed pursuant to Division 2 (commencing with [Section 1200][LAB 1200]) of the Health and Safety Code.
 
-(E) Any entity exempt from licensure pursuant to [Section 1206 of the Health and Safety Code][HSC 1206].
+(E) Any entity exempt from licensure pursuant to Section 1206 of the Health and Safety Code.
 
 \(e\)  This section shall become operative on July 1, 2000.
 
@@ -5128,7 +5128,7 @@ A provider shall not be excluded from any list of contracted providers that is s
 
 <a id="sec-4610"></a>
 
-##### [4610.](../../../src/law/us-ca/LAB/4610.xml "LAB4610.2023131143")
+##### [4610.](../../../src/law/us-ca/LAB/4610.xml "LAB4610.2023131143") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4610.)
 
 (a) For purposes of this section, “utilization review” means utilization review or utilization management functions that prospectively, retrospectively, or concurrently review and approve, modify, or deny, based in whole or in part on medical necessity to cure and relieve, treatment recommendations by physicians, as defined in [Section 3209.3][LAB 3209.3], prior to, retrospectively, or concurrent with the provision of medical treatment services pursuant to [Section 4600][LAB 4600].
 
@@ -5156,7 +5156,7 @@ A provider shall not be excluded from any list of contracted providers that is s
 
 (2) (A) In the case of emergency treatment services, any request for payment for treatment provided under subdivision (b) shall comply with [Section 4603.2][LAB 4603.2] and be submitted to the employer, or its insurer or claims administrator, within 180 days of the date the service was provided.
 
-(B) For the purposes of this subdivision, “emergency treatment services” means treatment for an emergency medical condition defined in subdivision (b) of [Section 1317.1 of the Health and Safety Code][HSC 1317.1] and provided in a licensed general acute care hospital, as defined in [Section 1250 of the Health and Safety Code][HSC 1250].
+(B) For the purposes of this subdivision, “emergency treatment services” means treatment for an emergency medical condition defined in subdivision (b) of Section 1317.1 of the Health and Safety Code and provided in a licensed general acute care hospital, as defined in Section 1250 of the Health and Safety Code.
 
 (e) If a physician fails to submit the report required under [Section 6409][LAB 6409] and a complete request for authorization, as described in subdivision (b), an employer may remove the physician’s ability under this subdivision to provide further medical treatment to the employee that is exempt from prospective utilization review.
 
@@ -5246,13 +5246,13 @@ A provider shall not be excluded from any list of contracted providers that is s
 
 (p) If the administrative director determines that the employer, insurer, or other entity subject to this section has failed to meet any of the timeframes in this section, or has failed to meet any other requirement of this section, the administrative director may assess, by order, administrative penalties for each failure. A proceeding for the issuance of an order assessing administrative penalties shall be subject to appropriate notice to, and an opportunity for a hearing with regard to, the person affected. The administrative penalties shall not be deemed to be an exclusive remedy for the administrative director. These penalties shall be deposited in the Workers’ Compensation Administration Revolving Fund.
 
-(q) The administrative director shall contract with an outside, independent research organization to evaluate the impact of the provision of medical treatment within the first 30 days after a claim is filed, for a claim filed on or after January 1, 2017, and before January 1, 2021. The report shall be provided to the administrative director, the Senate Committee on Labor and Industrial Relations, and the Assembly Committee on Insurance, pursuant to [Section 9795 of the Government Code][GOV 9795], before July 1, 2023.
+(q) The administrative director shall contract with an outside, independent research organization to evaluate the impact of the provision of medical treatment within the first 30 days after a claim is filed, for a claim filed on or after January 1, 2017, and before January 1, 2021. The report shall be provided to the administrative director, the Senate Committee on Labor and Industrial Relations, and the Assembly Committee on Insurance, pursuant to Section 9795 of the Government Code, before July 1, 2023.
 
 <p class="history">Amended by Stats. 2023, Ch. 131, Sec. 143.   (AB 1754)   Effective January 1, 2024.</p>
 
 <a id="sec-4610.1"></a>
 
-##### [4610.1.](../../../src/law/us-ca/LAB/4610.1.xml "LAB4610.1.201236344")
+##### [4610.1.](../../../src/law/us-ca/LAB/4610.1.xml "LAB4610.1.201236344") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4610.1.)
 
 An employee shall not be entitled to an increase in compensation under [Section 5814][LAB 5814] for unreasonable delay in the provision of medical treatment for periods of time necessary to complete the utilization review process in compliance with [Section 4610][LAB 4610]. A determination by the appeals board or a final determination of the administrative director pursuant to independent medical review that medical treatment is appropriate shall not be conclusive evidence that medical treatment was unreasonably delayed or denied for purposes of penalties under [Section 5814][LAB 5814]. In no case shall this section preclude an employee from entitlement to an increase in compensation under [Section 5814][LAB 5814] when an employer has unreasonably delayed or denied medical treatment due to an unreasonable delay in completion of the utilization review process set forth in [Section 4610][LAB 4610].
 
@@ -5260,7 +5260,7 @@ An employee shall not be entitled to an increase in compensation under [Section 
 
 <a id="sec-4610.3"></a>
 
-##### [4610.3.](../../../src/law/us-ca/LAB/4610.3.xml "LAB4610.3.20094361")
+##### [4610.3.](../../../src/law/us-ca/LAB/4610.3.xml "LAB4610.3.20094361") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4610.3.)
 
 (a) Regardless of whether an employer has established a medical provider network pursuant to [Section 4616][LAB 4616] or entered into a contract with a health care organization pursuant to [Section 4600.5][LAB 4600.5], an employer that authorizes medical treatment shall not rescind or modify that authorization after the medical treatment has been provided based on that authorization for any reason, including, but not limited to, the employer’s subsequent determination that the physician who treated the employee was not eligible to treat that injured employee. If the authorized medical treatment consists of a series of treatments or services, the employer may rescind or modify the authorization only for the treatments or services that have not already been provided.
 
@@ -5274,7 +5274,7 @@ An employee shall not be entitled to an increase in compensation under [Section 
 
 <a id="sec-4610.5"></a>
 
-##### [4610.5.](../../../src/law/us-ca/LAB/4610.5.xml "LAB4610.5.20168685")
+##### [4610.5.](../../../src/law/us-ca/LAB/4610.5.xml "LAB4610.5.20168685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4610.5.)
 
 (a) This section applies to the following disputes:
 
@@ -5364,7 +5364,7 @@ An employee shall not be entitled to an increase in compensation under [Section 
 
 (m) Any newly developed or discovered relevant medical records in the possession of the employer after the initial documents are provided to the independent medical review organization shall be forwarded immediately to the independent medical review organization. The employer shall concurrently provide a copy of medical records required by this subdivision to the employee or the employee’s treating physician, unless the offer of medical records is declined or otherwise prohibited by law. The confidentiality of medical records shall be maintained pursuant to applicable state and federal laws.
 
-(n) If there is an imminent and serious threat to the health of the employee, as specified in subdivision (c) of [Section 1374.33 of the Health and Safety Code][HSC 1374.33], all necessary information and documents required by subdivision (l) shall be delivered to the independent medical review organization within 24 hours of approval of the request for review.
+(n) If there is an imminent and serious threat to the health of the employee, as specified in subdivision (c) of Section 1374.33 of the Health and Safety Code, all necessary information and documents required by subdivision (l) shall be delivered to the independent medical review organization within 24 hours of approval of the request for review.
 
 (o) The employer shall promptly issue a notification to the employee, after submitting all of the required material to the independent medical review organization, that lists documents submitted and includes copies of material not previously provided to the employee or the employee’s designee.
 
@@ -5374,7 +5374,7 @@ An employee shall not be entitled to an increase in compensation under [Section 
 
 <a id="sec-4610.6"></a>
 
-##### [4610.6.](../../../src/law/us-ca/LAB/4610.6.xml "LAB4610.6.20168686")
+##### [4610.6.](../../../src/law/us-ca/LAB/4610.6.xml "LAB4610.6.20168686") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4610.6.)
 
 (a) Upon receipt of a case pursuant to [Section 4610.5][LAB 4610.5], an independent medical review organization shall conduct the review in accordance with this article and any regulations or orders of the administrative director. The organization’s review shall be limited to an examination of the medical necessity of the disputed medical treatment.
 
@@ -5426,7 +5426,7 @@ An employee shall not be entitled to an increase in compensation under [Section 
 
 <a id="sec-4611"></a>
 
-##### [4611.](../../../src/law/us-ca/LAB/4611.xml "LAB4611.2004183264")
+##### [4611.](../../../src/law/us-ca/LAB/4611.xml "LAB4611.2004183264") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4611.)
 
 (a) When a contracting agent sells, leases, or transfers a health provider’s contract to a payor, the rights and obligations of the provider shall be governed by the underlying contract between the health care provider and the contracting agent.
 
@@ -5440,7 +5440,7 @@ An employee shall not be entitled to an increase in compensation under [Section 
 
 <a id="sec-4614"></a>
 
-##### [4614.](../../../src/law/us-ca/LAB/4614.xml "LAB4614.200286611")
+##### [4614.](../../../src/law/us-ca/LAB/4614.xml "LAB4614.200286611") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4614.)
 
 (a) (1) Notwithstanding [Section 5307.1][LAB 5307.1], where the employee’s individual or organizational provider of health care services rendered under this division and paid on a fee-for-service basis is also the provider of health care services under contract with the employee’s health benefit program, and the service or treatment provided is included within the range of benefits of the employee’s health benefit program, and paid on a fee-for-service basis, the amount of payment for services provided under this division, for a work-related occurrence or illness, shall be no more than the amount that would have been paid for the same services under the health benefit plan, for a non-work-related occurrence or illness.
 
@@ -5458,15 +5458,15 @@ An employee shall not be entitled to an increase in compensation under [Section 
 
 <a id="sec-4614.1"></a>
 
-##### [4614.1.](../../../src/law/us-ca/LAB/4614.1.xml "LAB4614.1.1993124235")
+##### [4614.1.](../../../src/law/us-ca/LAB/4614.1.xml "LAB4614.1.1993124235") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4614.1.)
 
-Notwithstanding subdivision (f) of [Section 1345 of the Health and Safety Code][HSC 1345], a health care service plan licensed pursuant to the Knox-Keene Health Care Service Plan Act and certified by the administrative director pursuant to [Section 4600.5][LAB 4600.5] to provide health care pursuant to [Section 4600.3][LAB 4600.3] shall be permitted to accept payment from a self-insured employer, a group of self-insured employers, or the insurer of an employer on a fee-for-service basis for the provision of such health care as long as the health care service plan is not both the health care organization in which the employee is enrolled and the plan through which the employee receives regular health benefits.
+Notwithstanding subdivision (f) of Section 1345 of the Health and Safety Code, a health care service plan licensed pursuant to the Knox-Keene Health Care Service Plan Act and certified by the administrative director pursuant to [Section 4600.5][LAB 4600.5] to provide health care pursuant to [Section 4600.3][LAB 4600.3] shall be permitted to accept payment from a self-insured employer, a group of self-insured employers, or the insurer of an employer on a fee-for-service basis for the provision of such health care as long as the health care service plan is not both the health care organization in which the employee is enrolled and the plan through which the employee receives regular health benefits.
 
 <p class="history">Amended by Stats. 1993, Ch. 1242, Sec. 35.   Effective January 1, 1994.</p>
 
 <a id="sec-4615"></a>
 
-##### [4615.](../../../src/law/us-ca/LAB/4615.xml "LAB4615.20173003")
+##### [4615.](../../../src/law/us-ca/LAB/4615.xml "LAB4615.20173003") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4615.)
 
 (a) Upon the filing of criminal charges against a physician, practitioner, or provider for any crime described in subparagraph (A) of paragraph (1) of subdivision (a) of [Section 139.21][LAB 139.21], the following shall occur:
 
@@ -5496,7 +5496,7 @@ Notwithstanding subdivision (f) of [Section 1345 of the Health and Safety Code][
 
 <a id="sec-4616"></a>
 
-##### [4616.](../../../src/law/us-ca/LAB/4616.xml "LAB4616.20226096")
+##### [4616.](../../../src/law/us-ca/LAB/4616.xml "LAB4616.20226096") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4616.)
 
 (a) (1) An insurer, employer, or entity that provides physician network services may establish or modify a medical provider network for the provision of medical treatment to injured employees. The network shall include physicians primarily engaged in the treatment of occupational injuries. The administrative director shall encourage the integration of occupational and nonoccupational providers. Subject to [Section 3209.11][LAB 3209.11], the number of physicians in the medical provider network shall be sufficient to enable treatment for injuries or conditions to be provided in a timely manner. The provider network shall include an adequate number and type of physicians, as described in [Section 3209.3][LAB 3209.3], or other providers, as described in [Section 3209.5][LAB 3209.5], to treat common injuries experienced by injured employees based on the type of occupation or industry in which the employee is engaged, and the geographic area where the employees are employed.
 
@@ -5538,7 +5538,7 @@ Notwithstanding subdivision (f) of [Section 1345 of the Health and Safety Code][
 
 <a id="sec-4616.1"></a>
 
-##### [4616.1.](../../../src/law/us-ca/LAB/4616.1.xml "LAB4616.1.201236348")
+##### [4616.1.](../../../src/law/us-ca/LAB/4616.1.xml "LAB4616.1.201236348") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4616.1.)
 
 (a) An insurer, employer, or entity that provides physician network services that offers a medical provider network under this division and that uses economic profiling shall file with the administrative director a description of any policies and procedures related to economic profiling utilized. The filing shall describe how these policies and procedures are used in utilization review, peer review, incentive and penalty programs, and in provider retention and termination decisions. The insurer, employer, or entity that provides physician network services shall provide a copy of the filing to an individual physician, provider, medical group, or individual practice association.
 
@@ -5550,7 +5550,7 @@ Notwithstanding subdivision (f) of [Section 1345 of the Health and Safety Code][
 
 <a id="sec-4616.2"></a>
 
-##### [4616.2.](../../../src/law/us-ca/LAB/4616.2.xml "LAB4616.2.20155422")
+##### [4616.2.](../../../src/law/us-ca/LAB/4616.2.xml "LAB4616.2.20155422") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4616.2.)
 
 (a) A medical provider network shall file a written continuity of care policy with the administrative director.
 
@@ -5578,7 +5578,7 @@ Notwithstanding subdivision (f) of [Section 1345 of the Health and Safety Code][
 
 (5) An employer or its claims administrator shall ensure that the requirements of this section are met.
 
-(6) This section shall not require an employer or its claims administrator to provide for completion of treatment by a provider whose contract with the medical provider network has been terminated or not renewed for reasons relating to a medical disciplinary cause or reason, as defined in paragraph (6) of subdivision (a) of [Section 805 of the Business and Professions Code][BPC 805], or fraud or other criminal activity.
+(6) This section shall not require an employer or its claims administrator to provide for completion of treatment by a provider whose contract with the medical provider network has been terminated or not renewed for reasons relating to a medical disciplinary cause or reason, as defined in paragraph (6) of subdivision (a) of Section 805 of the Business and Professions Code, or fraud or other criminal activity.
 
 (7) Nothing in this section shall preclude an employer or its claims administrator from providing continuity of care beyond the requirements of this section.
 
@@ -5586,7 +5586,7 @@ Notwithstanding subdivision (f) of [Section 1345 of the Health and Safety Code][
 
 <a id="sec-4616.3"></a>
 
-##### [4616.3.](../../../src/law/us-ca/LAB/4616.3.xml "LAB4616.3.201236350")
+##### [4616.3.](../../../src/law/us-ca/LAB/4616.3.xml "LAB4616.3.201236350") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4616.3.)
 
 (a) If the injured employee notifies the employer of the injury or files a claim for workers’ compensation with the employer, the employer shall arrange an initial medical evaluation and begin treatment as required by [Section 4600][LAB 4600].
 
@@ -5602,7 +5602,7 @@ Notwithstanding subdivision (f) of [Section 1345 of the Health and Safety Code][
 
 <a id="sec-4616.4"></a>
 
-##### [4616.4.](../../../src/law/us-ca/LAB/4616.4.xml "LAB4616.4.2017561174")
+##### [4616.4.](../../../src/law/us-ca/LAB/4616.4.xml "LAB4616.4.2017561174") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4616.4.)
 
 (a) (1) The administrative director shall contract with individual physicians, as described in paragraph (2), or an independent medical review organization to perform medical provider network (MPN) independent medical reviews pursuant to this section.
 
@@ -5652,7 +5652,7 @@ Notwithstanding subdivision (f) of [Section 1345 of the Health and Safety Code][
 
 <a id="sec-4616.5"></a>
 
-##### [4616.5.](../../../src/law/us-ca/LAB/4616.5.xml "LAB4616.5.20196478")
+##### [4616.5.](../../../src/law/us-ca/LAB/4616.5.xml "LAB4616.5.20196478") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4616.5.)
 
 (a) For purposes of this article, “employer” means a self-insured employer, joint powers authority, or the state.
 
@@ -5664,7 +5664,7 @@ Notwithstanding subdivision (f) of [Section 1345 of the Health and Safety Code][
 
 <a id="sec-4616.6"></a>
 
-##### [4616.6.](../../../src/law/us-ca/LAB/4616.6.xml "LAB4616.6.20043427")
+##### [4616.6.](../../../src/law/us-ca/LAB/4616.6.xml "LAB4616.6.20043427") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4616.6.)
 
 No additional examinations shall be ordered by the appeals board and no other reports shall be admissable to resolve any controversy arising out of this article.
 
@@ -5672,13 +5672,13 @@ No additional examinations shall be ordered by the appeals board and no other re
 
 <a id="sec-4616.7"></a>
 
-##### [4616.7.](../../../src/law/us-ca/LAB/4616.7.xml "LAB4616.7.201236351")
+##### [4616.7.](../../../src/law/us-ca/LAB/4616.7.xml "LAB4616.7.201236351") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4616.7.)
 
 (a) A health care organization certified pursuant to [Section 4600.5][LAB 4600.5] shall be deemed approved pursuant to this article if the requirements of this article are met, as determined by the administrative director.
 
 (b) A health care service plan, licensed pursuant to Chapter 2.2 (commencing with Section 1340) of Division 2 of the Health and Safety Code, shall be deemed approved for purposes of this article if it has a reasonable number of physicians with competency in occupational medicine, as determined by the administrative director.
 
-(c) A group disability insurance policy, as defined in subdivision (b) of [Section 106 of the Insurance Code][INS 106], that covers hospital, surgical, and medical care expenses shall be deemed approved for purposes of this article if it has a reasonable number of physicians with competency in occupational medicine, as determined by the administrative director. For the purposes of this section, a group disability insurance policy shall not include Medicare supplement, vision-only, dental-only, and Champus-supplement insurance. For purposes of this section, a group disability insurance policy shall not include hospital indemnity, accident-only, and specified disease insurance that pays benefits on a fixed benefit, cash-payment-only basis.
+(c) A group disability insurance policy, as defined in subdivision (b) of Section 106 of the Insurance Code, that covers hospital, surgical, and medical care expenses shall be deemed approved for purposes of this article if it has a reasonable number of physicians with competency in occupational medicine, as determined by the administrative director. For the purposes of this section, a group disability insurance policy shall not include Medicare supplement, vision-only, dental-only, and Champus-supplement insurance. For purposes of this section, a group disability insurance policy shall not include hospital indemnity, accident-only, and specified disease insurance that pays benefits on a fixed benefit, cash-payment-only basis.
 
 (d) Any Taft-Hartley health and welfare fund shall be deemed approved for purposes of this article if it has a reasonable number of physicians with competency in occupational medicine, as determined by the administrative director.
 
@@ -5692,7 +5692,7 @@ No additional examinations shall be ordered by the appeals board and no other re
 
 <a id="sec-4620"></a>
 
-##### [4620.](../../../src/law/us-ca/LAB/4620.xml "LAB4620.201236352")
+##### [4620.](../../../src/law/us-ca/LAB/4620.xml "LAB4620.201236352") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4620.)
 
 (a) For purposes of this article, a medical-legal expense means any costs and expenses incurred by or on behalf of any party, the administrative director, or the board, which expenses may include X-rays, laboratory fees, other diagnostic tests, medical reports, medical records, medical testimony, and, as needed, interpreter’s fees by a certified interpreter pursuant to Article 8 (commencing with Section 11435.05) of Chapter 4.5 of Part 1 of Division 3 of Title 2 of, or Section 68566 of, the Government Code, for the purpose of proving or disproving a contested claim.
 
@@ -5706,13 +5706,13 @@ No additional examinations shall be ordered by the appeals board and no other re
 
 (c) Costs of medical evaluations, diagnostic tests, and interpreters incidental to the production of a medical report do not constitute medical-legal expenses unless the medical report is capable of proving or disproving a disputed medical fact, the determination of which is essential to an adjudication of the employee’s claim for benefits. In determining whether a report meets the requirements of this subdivision, a judge shall give full consideration to the substance as well as the form of the report, as required by applicable statutes and regulations.
 
-(d) If the injured employee cannot effectively communicate with an examining physician because he or she cannot proficiently speak or understand the English language, the injured employee is entitled to the services of a qualified interpreter during the medical examination. Upon request of the injured employee, the employer or insurance carrier shall pay the costs of the interpreter services, as set forth in the fee schedule adopted by the administrative director pursuant to [Section 5811][LAB 5811]. An employer shall not be required to pay for the services of an interpreter who is provisionally certified unless either the employer consents in advance to the selection of the individual who provides the interpreting service or the injured worker requires interpreting service in a language other than the languages designated pursuant to [Section 11435.40 of the Government Code][GOV 11435.40].
+(d) If the injured employee cannot effectively communicate with an examining physician because he or she cannot proficiently speak or understand the English language, the injured employee is entitled to the services of a qualified interpreter during the medical examination. Upon request of the injured employee, the employer or insurance carrier shall pay the costs of the interpreter services, as set forth in the fee schedule adopted by the administrative director pursuant to [Section 5811][LAB 5811]. An employer shall not be required to pay for the services of an interpreter who is provisionally certified unless either the employer consents in advance to the selection of the individual who provides the interpreting service or the injured worker requires interpreting service in a language other than the languages designated pursuant to Section 11435.40 of the Government Code.
 
 <p class="history">Amended by Stats. 2012, Ch. 363, Sec. 52.   (SB 863)   Effective January 1, 2013.</p>
 
 <a id="sec-4621"></a>
 
-##### [4621.](../../../src/law/us-ca/LAB/4621.xml "LAB4621.199312143")
+##### [4621.](../../../src/law/us-ca/LAB/4621.xml "LAB4621.199312143") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4621.)
 
 (a) In accordance with the rules of practice and procedure of the appeals board, the employee, or the dependents of a deceased employee, shall be reimbursed for his or her medical-legal expenses and reasonably, actually, and necessarily incurred, except as provided in [Section 4064][LAB 4064]. The reasonableness of, and necessity for, incurring these expenses shall be determined with respect to the time when the expenses were actually incurred. Costs for medical evaluations, diagnostic tests, and interpreters’ services incidental to the production of a medical report shall not be incurred earlier than the date of receipt by the employer, the employer’s insurance carrier, or, if represented, the attorney of record, of all reports and documents required by the administrative director incidental to the services. This subdivision is not applicable unless there has been compliance with [Section 4620][LAB 4620].
 
@@ -5726,7 +5726,7 @@ No additional examinations shall be ordered by the appeals board and no other re
 
 <a id="sec-4622"></a>
 
-##### [4622.](../../../src/law/us-ca/LAB/4622.xml "LAB4622.201236353")
+##### [4622.](../../../src/law/us-ca/LAB/4622.xml "LAB4622.201236353") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4622.)
 
 All medical-legal expenses for which the employer is liable shall, upon receipt by the employer of all reports and documents required by the administrative director incident to the services, be paid to whom the funds and expenses are due, as follows:
 
@@ -5772,7 +5772,7 @@ All medical-legal expenses for which the employer is liable shall, upon receipt 
 
 <a id="sec-4625"></a>
 
-##### [4625.](../../../src/law/us-ca/LAB/4625.xml "LAB4625.20162143")
+##### [4625.](../../../src/law/us-ca/LAB/4625.xml "LAB4625.20162143") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4625.)
 
 (a) Effective for services provided on or after January 1, 2017, all bills for medical-legal evaluation or medical-legal expense shall be submitted to the employer within 12 months of the date of service in the manner prescribed by the administrative director. The administrative director shall adopt rules to define circumstances that constitute good cause for an exception to the 12-month period. Bills for medical-legal charges are barred unless timely submitted.
 
@@ -5784,7 +5784,7 @@ All medical-legal expenses for which the employer is liable shall, upon receipt 
 
 <a id="sec-4626"></a>
 
-##### [4626.](../../../src/law/us-ca/LAB/4626.xml "LAB4626.19845964")
+##### [4626.](../../../src/law/us-ca/LAB/4626.xml "LAB4626.19845964") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4626.)
 
 All charges for X-rays, laboratory services, and other diagnostic tests provided in connection with an industrial medical-legal evaluation shall be billed in accordance with the official medical fee schedule adopted by the administrative director pursuant to [Section 5307.1][LAB 5307.1] and shall be itemized separately in accordance with rules promulgated by the administrative director.
 
@@ -5792,7 +5792,7 @@ All charges for X-rays, laboratory services, and other diagnostic tests provided
 
 <a id="sec-4627"></a>
 
-##### [4627.](../../../src/law/us-ca/LAB/4627.xml "LAB4627.19845964")
+##### [4627.](../../../src/law/us-ca/LAB/4627.xml "LAB4627.19845964") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4627.)
 
 The board and the administrative director may promulgate such reasonable rules and regulations as may be necessary to interpret this article and compel compliance with its provisions.
 
@@ -5800,7 +5800,7 @@ The board and the administrative director may promulgate such reasonable rules a
 
 <a id="sec-4628"></a>
 
-##### [4628.](../../../src/law/us-ca/LAB/4628.xml "LAB4628.200363929")
+##### [4628.](../../../src/law/us-ca/LAB/4628.xml "LAB4628.200363929") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4628.)
 
 (a) Except as provided in subdivision (c), no person, other than the physician who signs the medical-legal report, except a nurse performing those functions routinely performed by a nurse, such as taking blood pressure, shall examine the injured employee or participate in the nonclerical preparation of the report, including all of the following:
 
@@ -5844,7 +5844,7 @@ The foregoing declaration shall be dated and signed by the reporting physician a
 
 <a id="sec-4650"></a>
 
-##### [4650.](../../../src/law/us-ca/LAB/4650.xml "LAB4650.201236354")
+##### [4650.](../../../src/law/us-ca/LAB/4650.xml "LAB4650.201236354") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4650.)
 
 (a) If an injury causes temporary disability, the first payment of temporary disability indemnity shall be made not later than 14 days after knowledge of the injury and disability, on which date all indemnity then due shall be paid, unless liability for the injury is earlier denied.
 
@@ -5870,7 +5870,7 @@ The foregoing declaration shall be dated and signed by the reporting physician a
 
 <a id="sec-4650.5"></a>
 
-##### [4650.5.](../../../src/law/us-ca/LAB/4650.5.xml "LAB4650.5.1983142102")
+##### [4650.5.](../../../src/law/us-ca/LAB/4650.5.xml "LAB4650.5.1983142102") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4650.5.)
 
 Notwithstanding [Section 4650][LAB 4650], in the case of state civil service employees, employees of the Regents of the University of California, and employees of the Board of Trustees of the California State University, the disability payment shall be made from the first day the injured employee leaves work as a result of the injury, if the injury is the result of a criminal act of violence against the employee.
 
@@ -5878,13 +5878,13 @@ Notwithstanding [Section 4650][LAB 4650], in the case of state civil service emp
 
 <a id="sec-4651"></a>
 
-##### [4651.](../../../src/law/us-ca/LAB/4651.xml "LAB4651.2026591")
+##### [4651.](../../../src/law/us-ca/LAB/4651.xml "LAB4651.2026591") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4651.)
 
 (a) (1) A disability indemnity payment shall not be made by any written instrument unless it is immediately negotiable and payable in cash, on demand, without discount, at some established place of business in the state.
 
 (2) This section does not prohibit an employer from depositing the disability indemnity payment in an account in any bank, savings and loan association, or credit union of the employee’s choice in this state, provided the employee has voluntarily authorized the deposit, nor does it prohibit an employer from electronically depositing the disability indemnity payment in an account in any bank, savings and loan association, or credit union, that the employee has previously authorized to receive electronic deposits of payroll, unless the employee has requested, in writing, that disability indemnity benefits not be electronically deposited in the account.
 
-(3) (A) An employer may commence a program under which disability indemnity payments are deposited in a prepaid card account for the employee. The employee shall provide written consent to the employer to use a prepaid card account for the employee’s disability payments. The prepaid card account shall meet the applicable requirements of [Section 1339.1 of the Unemployment Insurance Code][UIC 1339.1]. For purposes of this section, the terms “prepaid card” and “prepaid card account” have the same meanings as defined in [Section 1339.1 of the Unemployment Insurance Code][UIC 1339.1]. For purposes of this section, a prepaid card shall also meet all of the following requirements:
+(3) (A) An employer may commence a program under which disability indemnity payments are deposited in a prepaid card account for the employee. The employee shall provide written consent to the employer to use a prepaid card account for the employee’s disability payments. The prepaid card account shall meet the applicable requirements of Section 1339.1 of the Unemployment Insurance Code. For purposes of this section, the terms “prepaid card” and “prepaid card account” have the same meanings as defined in Section 1339.1 of the Unemployment Insurance Code. For purposes of this section, a prepaid card shall also meet all of the following requirements:
 
 (i) Allow the employee to withdraw the entire balance on the card in one transaction without incurring fees.
 
@@ -5908,7 +5908,7 @@ Notwithstanding [Section 4650][LAB 4650], in the case of state civil service emp
 
 <a id="sec-4651.1"></a>
 
-##### [4651.1.](../../../src/law/us-ca/LAB/4651.1.xml "LAB4651.1.19651513")
+##### [4651.1.](../../../src/law/us-ca/LAB/4651.1.xml "LAB4651.1.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4651.1.)
 
 Where a petition is filed with the appeals board concerning a continuing award of such appeals board, in which it is alleged that the disability has decreased or terminated, there shall be a rebuttable presumption that such temporary disability continues for at least one week following the filing of such petition. In such case, payment for such week shall be made in accordance with the provisions of Sections 4650 and 4651 of this code.
 
@@ -5920,7 +5920,7 @@ Service of a copy of such petition on the employee shall be made as provided by 
 
 <a id="sec-4651.2"></a>
 
-##### [4651.2.](../../../src/law/us-ca/LAB/4651.2.xml "LAB4651.2.19651513")
+##### [4651.2.](../../../src/law/us-ca/LAB/4651.2.xml "LAB4651.2.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4651.2.)
 
 No petitions filed under [Section 4651.1][LAB 4651.1] shall be granted while the injured workman is pursuing a rehabilitation plan under [Section 139.5 of this code][LAB 139.5].
 
@@ -5928,7 +5928,7 @@ No petitions filed under [Section 4651.1][LAB 4651.1] shall be granted while the
 
 <a id="sec-4651.3"></a>
 
-##### [4651.3.](../../../src/law/us-ca/LAB/4651.3.xml "LAB4651.3.19711558")
+##### [4651.3.](../../../src/law/us-ca/LAB/4651.3.xml "LAB4651.3.19711558") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4651.3.)
 
 Where a petition is filed with the appeals board pursuant to the provisions of [Section 4651.1][LAB 4651.1], and is subsequently denied wholly by the appeals board, the board may determine the amount of attorney’s fees reasonably incurred by the applicant in resisting the petition and may assess such reasonable attorney’s fees as a cost upon the party filing the petition to decrease or terminate the award of the appeals board.
 
@@ -5936,7 +5936,7 @@ Where a petition is filed with the appeals board pursuant to the provisions of [
 
 <a id="sec-4652"></a>
 
-##### [4652.](../../../src/law/us-ca/LAB/4652.xml "LAB4652.198989236")
+##### [4652.](../../../src/law/us-ca/LAB/4652.xml "LAB4652.198989236") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4652.)
 
 Except as otherwise provided by [Section 4650.5][LAB 4650.5], no temporary disability indemnity is recoverable for the disability suffered during the first three days after the employee leaves work as a result of the injury unless temporary disability continues for more than 14 days or the employee is hospitalized as an inpatient for treatment required by the injury, in either of which cases temporary disability indemnity shall be payable from the date of disability. For purposes of calculating the waiting period, the day of the injury shall be included unless the employee was paid full wages for that day.
 
@@ -5944,7 +5944,7 @@ Except as otherwise provided by [Section 4650.5][LAB 4650.5], no temporary disab
 
 <a id="sec-4653"></a>
 
-##### [4653.](../../../src/law/us-ca/LAB/4653.xml "LAB4653.19731023")
+##### [4653.](../../../src/law/us-ca/LAB/4653.xml "LAB4653.19731023") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4653.)
 
 If the injury causes temporary total disability, the disability payment is two-thirds of the average weekly earnings during the period of such disability, consideration being given to the ability of the injured employee to compete in an open labor market.
 
@@ -5952,7 +5952,7 @@ If the injury causes temporary total disability, the disability payment is two-t
 
 <a id="sec-4654"></a>
 
-##### [4654.](../../../src/law/us-ca/LAB/4654.xml "LAB4654.19731023")
+##### [4654.](../../../src/law/us-ca/LAB/4654.xml "LAB4654.19731023") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4654.)
 
 If the injury causes temporary partial disability, the disability payment is two-thirds of the weekly loss in wages during the period of such disability. However, such disability payment shall be reduced by the sum of unemployment compensation benefits and extended duration benefits received by the employee during the period of temporary partial disability.
 
@@ -5960,7 +5960,7 @@ If the injury causes temporary partial disability, the disability payment is two
 
 <a id="sec-4655"></a>
 
-##### [4655.](../../../src/law/us-ca/LAB/4655.xml "LAB4655.193790")
+##### [4655.](../../../src/law/us-ca/LAB/4655.xml "LAB4655.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4655.)
 
 If the injury causes temporary disability which is at times total and at times partial, the weekly disability payment during the period of each total or partial disability is in accordance with sections 4653 and 4654 respectively.
 
@@ -5968,7 +5968,7 @@ If the injury causes temporary disability which is at times total and at times p
 
 <a id="sec-4656"></a>
 
-##### [4656.](../../../src/law/us-ca/LAB/4656.xml "LAB4656.20228352")
+##### [4656.](../../../src/law/us-ca/LAB/4656.xml "LAB4656.20228352") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4656.)
 
 (a) Aggregate disability payments for a single injury occurring prior to January 1, 1979, causing temporary disability shall not extend for more than 240 compensable weeks within a period of five years from the date of the injury.
 
@@ -6004,7 +6004,7 @@ If the injury causes temporary disability which is at times total and at times p
 
 <a id="sec-4657"></a>
 
-##### [4657.](../../../src/law/us-ca/LAB/4657.xml "LAB4657.193790")
+##### [4657.](../../../src/law/us-ca/LAB/4657.xml "LAB4657.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4657.)
 
 In case of temporary partial disability the weekly loss in wages shall consist of the difference between the average weekly earnings of the injured employee and the weekly amount which the injured employee will probably be able to earn during the disability, to be determined in view of the nature and extent of the injury. In computing such probable earnings, due regard shall be given to the ability of the injured employee to compete in an open labor market. If evidence of exact loss of earnings is lacking, such weekly loss in wages may be computed from the proportionate loss of physical ability or earning power caused by the injury.
 
@@ -6012,7 +6012,7 @@ In case of temporary partial disability the weekly loss in wages shall consist o
 
 <a id="sec-4658"></a>
 
-##### [4658.](../../../src/law/us-ca/LAB/4658.xml "LAB4658.201236355")
+##### [4658.](../../../src/law/us-ca/LAB/4658.xml "LAB4658.201236355") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4658.)
 
 (a) For injuries occurring prior to January 1, 1992, if the injury causes permanent disability, the percentage of disability to total disability shall be determined, and the disability payment computed and allowed, according to paragraph (1). However, in no event shall the disability payment allowed be less than the disability payment computed according to paragraph (2).
 
@@ -6074,7 +6074,7 @@ The numbers set forth in column 2 above are based upon the percentage of permane
 
 <a id="sec-4658.1"></a>
 
-##### [4658.1.](../../../src/law/us-ca/LAB/4658.1.xml "LAB4658.1.20043431")
+##### [4658.1.](../../../src/law/us-ca/LAB/4658.1.xml "LAB4658.1.20043431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4658.1.)
 
 As used in this article, the following definitions apply:
 
@@ -6094,7 +6094,7 @@ As used in this article, the following definitions apply:
 
 <a id="sec-4658.5"></a>
 
-##### [4658.5.](../../../src/law/us-ca/LAB/4658.5.xml "LAB4658.5.201236356")
+##### [4658.5.](../../../src/law/us-ca/LAB/4658.5.xml "LAB4658.5.201236356") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4658.5.)
 
 (a) This section shall apply to injuries occurring on or after January 1, 2004, and before January 1, 2013.
 
@@ -6118,7 +6118,7 @@ As used in this article, the following definitions apply:
 
 <a id="sec-4658.6"></a>
 
-##### [4658.6.](../../../src/law/us-ca/LAB/4658.6.xml "LAB4658.6.201236357")
+##### [4658.6.](../../../src/law/us-ca/LAB/4658.6.xml "LAB4658.6.201236357") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4658.6.)
 
 The employer shall not be liable for the supplemental job displacement benefit pursuant to [Section 4658.5][LAB 4658.5] if the employer meets either of the following conditions:
 
@@ -6138,7 +6138,7 @@ The employer shall not be liable for the supplemental job displacement benefit p
 
 <a id="sec-4658.7"></a>
 
-##### [4658.7.](../../../src/law/us-ca/LAB/4658.7.xml "LAB4658.7.201236358")
+##### [4658.7.](../../../src/law/us-ca/LAB/4658.7.xml "LAB4658.7.201236358") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4658.7.)
 
 (a) This section shall apply to injuries occurring on or after January 1, 2013.
 
@@ -6186,7 +6186,7 @@ The employer shall not be liable for the supplemental job displacement benefit p
 
 <a id="sec-4659"></a>
 
-##### [4659.](../../../src/law/us-ca/LAB/4659.xml "LAB4659.2002667")
+##### [4659.](../../../src/law/us-ca/LAB/4659.xml "LAB4659.2002667") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4659.)
 
 (a) If the permanent disability is at least 70 percent, but less than 100 percent, 1.5 percent of the average weekly earnings for each 1 percent of disability in excess of 60 percent is to be paid during the remainder of life, after payment for the maximum number of weeks specified in [Section 4658][LAB 4658] has been made. For the purposes of this subdivision only, average weekly earnings shall be taken at not more than one hundred seven dollars and sixty-nine cents (\$107.69). For injuries occurring on or after July 1, 1994, average weekly wages shall not be taken at more than one hundred fifty-seven dollars and sixty-nine cents (\$157.69). For injuries occurring on or after July 1, 1995, average weekly wages shall not be taken at more than two hundred seven dollars and sixty-nine cents (\$207.69). For injuries occurring on or after July 1, 1996, average weekly wages shall not be taken at more than two hundred fifty-seven dollars and sixty-nine cents (\$257.69). For injuries occurring on or after January 1, 2006, average weekly wages shall not be taken at more than five hundred fifteen dollars and thirty-eight cents (\$515.38).
 
@@ -6198,7 +6198,7 @@ The employer shall not be liable for the supplemental job displacement benefit p
 
 <a id="sec-4660"></a>
 
-##### [4660.](../../../src/law/us-ca/LAB/4660.xml "LAB4660.201236359")
+##### [4660.](../../../src/law/us-ca/LAB/4660.xml "LAB4660.201236359") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4660.)
 
 This section shall only apply to injuries occurring before January 1, 2013.
 
@@ -6218,7 +6218,7 @@ This section shall only apply to injuries occurring before January 1, 2013.
 
 <a id="sec-4660.1"></a>
 
-##### [4660.1.](../../../src/law/us-ca/LAB/4660.1.xml "LAB4660.1.2019497189")
+##### [4660.1.](../../../src/law/us-ca/LAB/4660.1.xml "LAB4660.1.2019497189") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4660.1.)
 
 This section applies to injuries occurring on or after January 1, 2013.
 
@@ -6250,7 +6250,7 @@ This section applies to injuries occurring on or after January 1, 2013.
 
 <a id="sec-4661"></a>
 
-##### [4661.](../../../src/law/us-ca/LAB/4661.xml "LAB4661.1949107")
+##### [4661.](../../../src/law/us-ca/LAB/4661.xml "LAB4661.1949107") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4661.)
 
 Where an injury causes both temporary and permanent disability, the injured employee is entitled to compensation for any permanent disability sustained by him in addition to any payment received by such injured employee for temporary disability.
 
@@ -6260,7 +6260,7 @@ Every computation made pursuant to this section shall be made only with referenc
 
 <a id="sec-4661.5"></a>
 
-##### [4661.5.](../../../src/law/us-ca/LAB/4661.5.xml "LAB4661.5.198989238")
+##### [4661.5.](../../../src/law/us-ca/LAB/4661.5.xml "LAB4661.5.198989238") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4661.5.)
 
 Notwithstanding any other provision of this division, when any temporary total disability indemnity payment is made two years or more from the date of injury, the amount of this payment shall be computed in accordance with the temporary disability indemnity average weekly earnings amount specified in [Section 4453][LAB 4453] in effect on the date each temporary total disability payment is made unless computing the payment on this basis produces a lower payment because of a reduction in the minimum average weekly earnings applicable under [Section 4453][LAB 4453].
 
@@ -6268,7 +6268,7 @@ Notwithstanding any other provision of this division, when any temporary total d
 
 <a id="sec-4662"></a>
 
-##### [4662.](../../../src/law/us-ca/LAB/4662.xml "LAB4662.201414446")
+##### [4662.](../../../src/law/us-ca/LAB/4662.xml "LAB4662.201414446") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4662.)
 
 (a) Any of the following permanent disabilities shall be conclusively presumed to be total in character:
 
@@ -6286,7 +6286,7 @@ Notwithstanding any other provision of this division, when any temporary total d
 
 <a id="sec-4663"></a>
 
-##### [4663.](../../../src/law/us-ca/LAB/4663.xml "LAB4663.201686218")
+##### [4663.](../../../src/law/us-ca/LAB/4663.xml "LAB4663.201686218") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4663.)
 
 (a) Apportionment of permanent disability shall be based on causation.
 
@@ -6302,7 +6302,7 @@ Notwithstanding any other provision of this division, when any temporary total d
 
 <a id="sec-4664"></a>
 
-##### [4664.](../../../src/law/us-ca/LAB/4664.xml "LAB4664.20043435")
+##### [4664.](../../../src/law/us-ca/LAB/4664.xml "LAB4664.20043435") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4664.)
 
 (a) The employer shall only be liable for the percentage of permanent disability directly caused by the injury arising out of and occurring in the course of employment.
 
@@ -6336,7 +6336,7 @@ Notwithstanding any other provision of this division, when any temporary total d
 
 <a id="sec-4700"></a>
 
-##### [4700.](../../../src/law/us-ca/LAB/4700.xml "LAB4700.1983142103")
+##### [4700.](../../../src/law/us-ca/LAB/4700.xml "LAB4700.1983142103") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4700.)
 
 The death of an injured employee does not affect the liability of the employer under Articles 2 (commencing with [Section 4600][LAB 4600]) and 3 (commencing with [Section 4650][LAB 4650]). Neither temporary nor permanent disability payments shall be made for any period of time subsequent to the death of the employee. Any accrued and unpaid compensation shall be paid to the dependents, or, if there are no dependents, to the personal representative of the deceased employee or heirs or other persons entitled thereto, without administration.
 
@@ -6344,7 +6344,7 @@ The death of an injured employee does not affect the liability of the employer u
 
 <a id="sec-4701"></a>
 
-##### [4701.](../../../src/law/us-ca/LAB/4701.xml "LAB4701.201236361")
+##### [4701.](../../../src/law/us-ca/LAB/4701.xml "LAB4701.201236361") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4701.)
 
 If an injury causes death, either with or without disability, the employer shall be liable, in addition to any other benefits provided by this division, for all of the following:
 
@@ -6362,7 +6362,7 @@ If an injury causes death, either with or without disability, the employer shall
 
 <a id="sec-4702"></a>
 
-##### [4702.](../../../src/law/us-ca/LAB/4702.xml "LAB4702.20061192")
+##### [4702.](../../../src/law/us-ca/LAB/4702.xml "LAB4702.20061192") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4702.)
 
 (a) Except as otherwise provided in this section and Sections 4553, 4554, 4557, and 4558, and notwithstanding any amount of compensation paid or otherwise owing to the surviving dependent, personal representative, heir, or other person entitled to a deceased employee’s accrued and unpaid compensation, the death benefit in cases of total dependency shall be as follows:
 
@@ -6392,7 +6392,7 @@ If an injury causes death, either with or without disability, the employer shall
 
 <a id="sec-4703"></a>
 
-##### [4703.](../../../src/law/us-ca/LAB/4703.xml "LAB4703.19812101")
+##### [4703.](../../../src/law/us-ca/LAB/4703.xml "LAB4703.19812101") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4703.)
 
 Subject to the provisions of [Section 4704][LAB 4704], this section shall determine the right to a death benefit.
 
@@ -6408,7 +6408,7 @@ If there is more than one person partially dependent for support upon a deceased
 
 <a id="sec-4703.5"></a>
 
-##### [4703.5.](../../../src/law/us-ca/LAB/4703.5.xml "LAB4703.5.20137862")
+##### [4703.5.](../../../src/law/us-ca/LAB/4703.5.xml "LAB4703.5.20137862") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4703.5.)
 
 (a) In the case of one or more totally dependent children, as defined in [Section 3501][LAB 3501], after payment of the amount specified in [Section 4702][LAB 4702], and notwithstanding the maximum limitations specified in Sections 4702 and 4703, payment of death benefits shall continue until the youngest child attains 18 years of age, or until the death of a child physically or mentally incapacitated from earning, in the same manner and amount as temporary total disability indemnity would have been paid to the employee, except that no payment shall be made at a weekly rate of less than two hundred twenty-four dollars (\$224).
 
@@ -6420,15 +6420,15 @@ If there is more than one person partially dependent for support upon a deceased
 
 <a id="sec-4703.6"></a>
 
-##### [4703.6.](../../../src/law/us-ca/LAB/4703.6.xml "LAB4703.6.20022961")
+##### [4703.6.](../../../src/law/us-ca/LAB/4703.6.xml "LAB4703.6.20022961") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4703.6.)
 
-The provisions of [Section 4703.5][LAB 4703.5] shall also apply to a totally dependent minor child of a local safety member as defined in Article 4 (commencing with Section 20420) of Chapter 4 of Part 3 of Division 5 of Title 2 of the Government Code, or a safety member as defined in [Section 31469.3 of the Government Code][GOV 31469.3], other than a member performing duties related to juvenile hall group counseling and group supervision, or a safety member subject to any public retirement system, or a patrol member as defined in [Section 20390 of the Government Code][GOV 20390], if that member was killed in the line of duty prior to January 1, 1990, and the totally dependent minor child is otherwise entitled to benefits under [Section 4703.5][LAB 4703.5].
+The provisions of [Section 4703.5][LAB 4703.5] shall also apply to a totally dependent minor child of a local safety member as defined in Article 4 (commencing with Section 20420) of Chapter 4 of Part 3 of Division 5 of Title 2 of the Government Code, or a safety member as defined in Section 31469.3 of the Government Code, other than a member performing duties related to juvenile hall group counseling and group supervision, or a safety member subject to any public retirement system, or a patrol member as defined in Section 20390 of the Government Code, if that member was killed in the line of duty prior to January 1, 1990, and the totally dependent minor child is otherwise entitled to benefits under [Section 4703.5][LAB 4703.5].
 
 <p class="history">Amended by Stats. 2002, Ch. 296, Sec. 1.   Effective August 28, 2002.   Applicable from January 1, 2002, by Sec. 2 of Ch. 296.</p>
 
 <a id="sec-4704"></a>
 
-##### [4704.](../../../src/law/us-ca/LAB/4704.xml "LAB4704.19651513")
+##### [4704.](../../../src/law/us-ca/LAB/4704.xml "LAB4704.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4704.)
 
 The appeals board may set apart or reassign the death benefit to any one or more of the dependents in accordance with their respective needs and in a just and equitable manner, and may order payment to a dependent subsequent in right, or not otherwise entitled thereto, upon good cause being shown therefor. The death benefit shall be paid to such one or more of the dependents of the deceased or to a trustee appointed by the appeals board for the benefit of the person entitled thereto, as determined by the appeals board.
 
@@ -6436,7 +6436,7 @@ The appeals board may set apart or reassign the death benefit to any one or more
 
 <a id="sec-4705"></a>
 
-##### [4705.](../../../src/law/us-ca/LAB/4705.xml "LAB4705.19651513")
+##### [4705.](../../../src/law/us-ca/LAB/4705.xml "LAB4705.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4705.)
 
 The person to whom the death benefit is paid for the use of the several beneficiaries shall apply it in compliance with the findings and directions of the appeals board.
 
@@ -6444,7 +6444,7 @@ The person to whom the death benefit is paid for the use of the several benefici
 
 <a id="sec-4706"></a>
 
-##### [4706.](../../../src/law/us-ca/LAB/4706.xml "LAB4706.19721334")
+##### [4706.](../../../src/law/us-ca/LAB/4706.xml "LAB4706.19721334") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4706.)
 
 (a) If a dependent beneficiary of any deceased employee dies and there is no surviving dependent, the payments of the death benefit accrued and payable at the time of the death of the sole remaining dependent shall be paid upon the order of the appeals board to the heirs of the dependent or, if none, to the heirs of the deceased employee, without administration.
 
@@ -6454,7 +6454,7 @@ The person to whom the death benefit is paid for the use of the several benefici
 
 <a id="sec-4706.5"></a>
 
-##### [4706.5.](../../../src/law/us-ca/LAB/4706.5.xml "LAB4706.5.2026836")
+##### [4706.5.](../../../src/law/us-ca/LAB/4706.5.xml "LAB4706.5.2026836") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4706.5.)
 
 (a) Whenever any fatal injury is suffered by an employee under circumstances that would entitle the employee to compensation benefits, but for their death, and the employee does not leave surviving any person entitled to a dependency death benefit, the employer shall pay a sum to the Department of Industrial Relations equal to the total dependency death benefit that would be payable to a surviving spouse with no dependent minor children.
 
@@ -6476,21 +6476,21 @@ The person to whom the death benefit is paid for the use of the several benefici
 
 <a id="sec-4707"></a>
 
-##### [4707.](../../../src/law/us-ca/LAB/4707.xml "LAB4707.20234481")
+##### [4707.](../../../src/law/us-ca/LAB/4707.xml "LAB4707.20234481") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4707.)
 
 (a) Except as provided in subdivision (b), no benefits, except reasonable expenses of burial not exceeding one thousand dollars (\$1,000), shall be awarded under this division on account of the death of an employee who is an active member of the Public Employees’ Retirement System unless it is determined that a special death benefit, as defined in the Public Employees’ Retirement Law, or the benefit provided in lieu of the special death benefit in Sections 21547 and 21548 of the Government Code, will not be paid by the Public Employees’ Retirement System to the surviving spouse or children under 18 years of age, of the deceased, on account of the death, but if the total death allowance paid to the surviving spouse and children is less than the benefit otherwise payable under this division the surviving spouse and children are entitled, under this division, to the difference.
 
 The amendments to this section during the 1977–78 Regular Session shall be applied retroactively to July 1, 1976.
 
-(b) The limitation prescribed by subdivision (a) does not apply to local safety members, or patrol members, as defined in [Section 20390 of the Government Code][GOV 20390], of the Public Employees’ Retirement System. This subdivision shall be applied retroactively.
+(b) The limitation prescribed by subdivision (a) does not apply to local safety members, or patrol members, as defined in Section 20390 of the Government Code, of the Public Employees’ Retirement System. This subdivision shall be applied retroactively.
 
-(c) The limitation prescribed by subdivision (a) does not apply to state safety members, as defined in [Section 20400 of the Government Code][GOV 20400], peace officers, as defined in Sections 830, 830.1, 830.2, subdivision (e) of Section 830.3, 830.4, and 830.5 of the Penal Code, firefighters for the Department of Forestry and Fire Protection who are members of Bargaining Unit 8 of the Public Employees’ Retirement System. This subdivision shall be applied retroactively to January 1, 2019, for injuries not previously claimed or resolved, and shall not supersede any statutes of limitations otherwise provided by the Labor Code.
+(c) The limitation prescribed by subdivision (a) does not apply to state safety members, as defined in Section 20400 of the Government Code, peace officers, as defined in Sections 830, 830.1, 830.2, subdivision (e) of Section 830.3, 830.4, and 830.5 of the Penal Code, firefighters for the Department of Forestry and Fire Protection who are members of Bargaining Unit 8 of the Public Employees’ Retirement System. This subdivision shall be applied retroactively to January 1, 2019, for injuries not previously claimed or resolved, and shall not supersede any statutes of limitations otherwise provided by the Labor Code.
 
 <p class="history">Amended by Stats. 2023, Ch. 448, Sec. 1.   (AB 621)   Effective January 1, 2024.</p>
 
 <a id="sec-4708"></a>
 
-##### [4708.](../../../src/law/us-ca/LAB/4708.xml "LAB4708.1969639")
+##### [4708.](../../../src/law/us-ca/LAB/4708.xml "LAB4708.1969639") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4708.)
 
 Upon application of any party in interest for a death benefit provided by this division on the death of an employee member of the Public Employees’ Retirement System, the latter shall be joined as a defendant, and the appeals board shall determine whether the death resulted from injury or illness arising out of and in the course of his employment, for the purpose of enabling the appeals board to apply the provision of this division and the board of administration to apply the provisions of the Public Employees’ Retirement Law.
 
@@ -6498,11 +6498,11 @@ Upon application of any party in interest for a death benefit provided by this d
 
 <a id="sec-4709"></a>
 
-##### [4709.](../../../src/law/us-ca/LAB/4709.xml "LAB4709.2022851")
+##### [4709.](../../../src/law/us-ca/LAB/4709.xml "LAB4709.2022851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4709.)
 
-(a) Notwithstanding any other law, a dependent of a peace officer, as defined in Section 830.1, 830.2, 830.3, 830.31, 830.32, 830.33, 830.34, 830.35, 830.36, 830.37, 830.38, 830.39, 830.4, 830.5, or 830.6 of the Penal Code, or a Sheriff’s Special Officer of the County of Orange, who is killed in the performance of duty or who dies or is totally disabled as a result of an accident or an injury caused by external violence or physical force, incurred in the performance of duty, if the death, accident, or injury is compensable under this division or Division 4.5 (commencing with [Section 6100][LAB 6100]) shall be entitled to a scholarship at a qualifying institution described in subdivision (l) of [Section 69432.7 of the Education Code][EDC 69432.7]. The scholarship shall be in an amount equal to the amount provided a student who has been awarded a Cal Grant scholarship as specified in Chapter 1.7 (commencing with Section 69430) of Part 42 of Division 5 of Title 3 of the Education Code.
+(a) Notwithstanding any other law, a dependent of a peace officer, as defined in Section 830.1, 830.2, 830.3, 830.31, 830.32, 830.33, 830.34, 830.35, 830.36, 830.37, 830.38, 830.39, 830.4, 830.5, or 830.6 of the Penal Code, or a Sheriff’s Special Officer of the County of Orange, who is killed in the performance of duty or who dies or is totally disabled as a result of an accident or an injury caused by external violence or physical force, incurred in the performance of duty, if the death, accident, or injury is compensable under this division or Division 4.5 (commencing with [Section 6100][LAB 6100]) shall be entitled to a scholarship at a qualifying institution described in subdivision (l) of Section 69432.7 of the Education Code. The scholarship shall be in an amount equal to the amount provided a student who has been awarded a Cal Grant scholarship as specified in Chapter 1.7 (commencing with Section 69430) of Part 42 of Division 5 of Title 3 of the Education Code.
 
-(b) A dependent of an officer or employee of the Department of Corrections and Rehabilitation or the Department of Corrections and Rehabilitation, Division of Juvenile Justice, described in [Section 20403 of the Government Code][GOV 20403], who is killed in the performance of duty, or who dies or is totally disabled as a result of an accident or an injury incurred in the performance of duty, if the death, accident, or injury is caused by the direct action of an inmate, and is compensable under this division or Division 4.5 (commencing with [Section 6100][LAB 6100]), shall also be entitled to a scholarship specified in this section.
+(b) A dependent of an officer or employee of the Department of Corrections and Rehabilitation or the Department of Corrections and Rehabilitation, Division of Juvenile Justice, described in Section 20403 of the Government Code, who is killed in the performance of duty, or who dies or is totally disabled as a result of an accident or an injury incurred in the performance of duty, if the death, accident, or injury is caused by the direct action of an inmate, and is compensable under this division or Division 4.5 (commencing with [Section 6100][LAB 6100]), shall also be entitled to a scholarship specified in this section.
 
 (c) Notwithstanding any other law, a dependent of a firefighter employed by a county, city, city and county, district, or other political subdivision of the state, who is killed in the performance of duty or who dies or is totally disabled as a result of an accident or injury incurred in the performance of duty, if the death, accident, or injury is compensable under this division or Division 4.5 (commencing with [Section 6100][LAB 6100]), shall also be entitled to a scholarship specified in this section.
 
@@ -6516,7 +6516,7 @@ Upon application of any party in interest for a death benefit provided by this d
 
 (h) As used in this section, “dependent” means the children (natural or adopted) or spouse, at the time of the death or injury, of the peace officer, law enforcement officer, or firefighter.
 
-(i) Eligibility for a scholarship under this section shall be limited to a person who demonstrates financial need as determined by the Student Aid Commission pursuant to Article 1.5 (commencing with Section 69503) of Chapter 2 of Part 42 of Division 5 of Title 3 of the Education Code. For purposes of determining financial need, the proceeds of death benefits received by the dependent, including, but not limited to, a continuation of income received from the Public Employees’ Retirement System, the proceeds from the federal Public Safety Officers’ Benefits Act, life insurance policies, proceeds from Sections 4702 and 4703.5, a private scholarship if receipt is predicated upon the recipient being the survivor of a deceased public safety officer, the scholarship awarded pursuant to [Section 68120 of the Education Code][EDC 68120], and any interest received from these benefits, shall not be considered.
+(i) Eligibility for a scholarship under this section shall be limited to a person who demonstrates financial need as determined by the Student Aid Commission pursuant to Article 1.5 (commencing with Section 69503) of Chapter 2 of Part 42 of Division 5 of Title 3 of the Education Code. For purposes of determining financial need, the proceeds of death benefits received by the dependent, including, but not limited to, a continuation of income received from the Public Employees’ Retirement System, the proceeds from the federal Public Safety Officers’ Benefits Act, life insurance policies, proceeds from Sections 4702 and 4703.5, a private scholarship if receipt is predicated upon the recipient being the survivor of a deceased public safety officer, the scholarship awarded pursuant to Section 68120 of the Education Code, and any interest received from these benefits, shall not be considered.
 
 <p class="history">Amended by Stats. 2022, Ch. 85, Sec. 1.   (AB 2661)   Effective January 1, 2023.</p>
 
@@ -6528,7 +6528,7 @@ Upon application of any party in interest for a death benefit provided by this d
 
 <a id="sec-4720"></a>
 
-##### [4720.](../../../src/law/us-ca/LAB/4720.xml "LAB4720.1979983")
+##### [4720.](../../../src/law/us-ca/LAB/4720.xml "LAB4720.1979983") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4720.)
 
 As used in this article:
 
@@ -6540,7 +6540,7 @@ As used in this article:
 
 <a id="sec-4721"></a>
 
-##### [4721.](../../../src/law/us-ca/LAB/4721.xml "LAB4721.1983142106")
+##### [4721.](../../../src/law/us-ca/LAB/4721.xml "LAB4721.1983142106") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4721.)
 
 The surviving spouse or dependent minor children of an elected public official who is killed by assassination shall be entitled to a special death benefit which shall be in addition to any other benefits provided for by this division or Division 4.5 (commencing with [Section 6100][LAB 6100]).
 
@@ -6548,7 +6548,7 @@ The surviving spouse or dependent minor children of an elected public official w
 
 <a id="sec-4722"></a>
 
-##### [4722.](../../../src/law/us-ca/LAB/4722.xml "LAB4722.1979983")
+##### [4722.](../../../src/law/us-ca/LAB/4722.xml "LAB4722.1979983") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4722.)
 
 If the deceased elected public official is survived by a spouse with or without dependent minor children, such special death benefit shall be payable to the surviving spouse. If the deceased elected public official leaves no surviving spouse but one or more dependent minor children, benefits shall be paid to a guardian ad litem and trustee for such child or children appointed by the Workers’ Compensation Appeals Board. In the absence of a surviving spouse and dependent minor children, the benefit shall be payable to any legally recognized dependent parent of the deceased elected public official.
 
@@ -6556,7 +6556,7 @@ If the deceased elected public official is survived by a spouse with or without 
 
 <a id="sec-4723"></a>
 
-##### [4723.](../../../src/law/us-ca/LAB/4723.xml "LAB4723.1983142107")
+##### [4723.](../../../src/law/us-ca/LAB/4723.xml "LAB4723.1983142107") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4723.)
 
 The person or persons to whom the special death benefit is payable pursuant to [Section 4722][LAB 4722] shall, within one year of the date of death of the elected public official, choose either of the following benefits:
 
@@ -6568,7 +6568,7 @@ The person or persons to whom the special death benefit is payable pursuant to [
 
 <a id="sec-4724"></a>
 
-##### [4724.](../../../src/law/us-ca/LAB/4724.xml "LAB4724.201631192")
+##### [4724.](../../../src/law/us-ca/LAB/4724.xml "LAB4724.201631192") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4724.)
 
 The person or persons to whom the special death benefit is payable pursuant to [Section 4722][LAB 4722] shall file a claim therefor with the Department of General Services, which shall be processed pursuant to the provisions of Chapter 3 (commencing with Section 900) of Part 2 of Division 3.6 of Title 1 of the Government Code.
 
@@ -6576,7 +6576,7 @@ The person or persons to whom the special death benefit is payable pursuant to [
 
 <a id="sec-4725"></a>
 
-##### [4725.](../../../src/law/us-ca/LAB/4725.xml "LAB4725.201631193")
+##### [4725.](../../../src/law/us-ca/LAB/4725.xml "LAB4725.201631193") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4725.)
 
 The State Compensation Insurance Fund shall be the disbursing agent for payments made pursuant to this article and shall receive a fee for its services to be negotiated by the Department of General Services. Unless otherwise provided herein, payments shall be made in accordance with the provisions of this division.
 
@@ -6584,7 +6584,7 @@ The State Compensation Insurance Fund shall be the disbursing agent for payments
 
 <a id="sec-4726"></a>
 
-##### [4726.](../../../src/law/us-ca/LAB/4726.xml "LAB4726.201631194")
+##### [4726.](../../../src/law/us-ca/LAB/4726.xml "LAB4726.201631194") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4726.)
 
 The Department of General Services and the Administrative Director of the Division of Workers’ Compensation shall jointly adopt rules and regulations as may be necessary to carry out the provisions of this article.
 
@@ -6592,7 +6592,7 @@ The Department of General Services and the Administrative Director of the Divisi
 
 <a id="sec-4727"></a>
 
-##### [4727.](../../../src/law/us-ca/LAB/4727.xml "LAB4727.1979983")
+##### [4727.](../../../src/law/us-ca/LAB/4727.xml "LAB4727.1979983") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4727.)
 
 Any person who is convicted of any crime in connection with the assassination of an elected public official shall not be eligible for any benefits pursuant to this article.
 
@@ -6600,9 +6600,9 @@ Any person who is convicted of any crime in connection with the assassination of
 
 <a id="sec-4728"></a>
 
-##### [4728.](../../../src/law/us-ca/LAB/4728.xml "LAB4728.19956463")
+##### [4728.](../../../src/law/us-ca/LAB/4728.xml "LAB4728.19956463") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4728.)
 
-(a) A dependent of an elected public official, who was intentionally killed while holding office, in retaliation for, or to prevent the performance of, an official duty, shall be entitled to a scholarship at any institution described in subdivision (k) of [Section 69535 of the Education Code][EDC 69535]. The scholarship shall be in an amount equal to the amount provided a student who has been awarded a Cal Grant scholarship as specified in Article 3 (commencing with Section 69530) of Chapter 2 of Part 42 of the Education Code. Eligibility for a scholarship under this section shall be limited to a person who demonstrates financial need as determined by the Student Aid Commission pursuant to Article 1.5 (commencing with Section 69503) of Chapter 2 of Part 42 of the Education Code.
+(a) A dependent of an elected public official, who was intentionally killed while holding office, in retaliation for, or to prevent the performance of, an official duty, shall be entitled to a scholarship at any institution described in subdivision (k) of Section 69535 of the Education Code. The scholarship shall be in an amount equal to the amount provided a student who has been awarded a Cal Grant scholarship as specified in Article 3 (commencing with Section 69530) of Chapter 2 of Part 42 of the Education Code. Eligibility for a scholarship under this section shall be limited to a person who demonstrates financial need as determined by the Student Aid Commission pursuant to Article 1.5 (commencing with Section 69503) of Chapter 2 of Part 42 of the Education Code.
 
 (b) The scholarship provided for by this section shall be paid out of funds annually appropriated in the Budget Act to the Student Aid Commission established by Article 2 (commencing with Section 69510) of Chapter 2 of Part 42 of the Education Code.
 
@@ -6622,7 +6622,7 @@ Any person who is convicted of any crime in connection with the assassination of
 
 <a id="sec-4750"></a>
 
-##### [4750.](../../../src/law/us-ca/LAB/4750.xml "LAB4750.2026837")
+##### [4750.](../../../src/law/us-ca/LAB/4750.xml "LAB4750.2026837") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4750.)
 
 For the purposes of this article, the following terms have the following meanings:
 
@@ -6668,7 +6668,7 @@ For the purposes of this article, the following terms have the following meaning
 
 <a id="sec-4751"></a>
 
-##### [4751.](../../../src/law/us-ca/LAB/4751.xml "LAB4751.2026838")
+##### [4751.](../../../src/law/us-ca/LAB/4751.xml "LAB4751.2026838") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4751.)
 
 (a) If an employee who is permanently partially disabled receives a subsequent compensable injury resulting in additional permanent partial disability so that the degree of disability caused by the combination of both disabilities is greater than that which would have resulted from the subsequent injury alone, and the combined effect of the last injury and the preexisting disability or impairment is a permanent disability equal to 70 percent or more of total, the employee shall be paid in addition to the compensation due under this code for the permanent partial disability caused by the last injury compensation for the remainder of the combined permanent disability existing after the last injury as provided in this article, provided that one of the following circumstances exist:
 
@@ -6688,7 +6688,7 @@ For the purposes of this article, the following terms have the following meaning
 
 <a id="sec-4753"></a>
 
-##### [4753.](../../../src/law/us-ca/LAB/4753.xml "LAB4753.2026839")
+##### [4753.](../../../src/law/us-ca/LAB/4753.xml "LAB4753.2026839") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4753.)
 
 (a) (1) SIBTF benefits are not in addition to but shall be reduced to the extent of any monetary payments received by the employee, from any source whatsoever, for or on account of the preexisting disability or impairment.
 
@@ -6708,7 +6708,7 @@ For the purposes of this article, the following terms have the following meaning
 
 <a id="sec-4753.5"></a>
 
-##### [4753.5.](../../../src/law/us-ca/LAB/4753.5.xml "LAB4753.5.20268310")
+##### [4753.5.](../../../src/law/us-ca/LAB/4753.5.xml "LAB4753.5.20268310") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4753.5.)
 
 In any hearing, investigation, or proceeding, the state shall be represented by the Attorney General, or the attorneys of the Department of Industrial Relations, as appointed by the director. Expenses incident to representation, including costs for investigation, medical examinations, other expert reports, fees for witnesses, and other necessary and proper expenses, but excluding the salary of any of the Attorney General’s deputies, shall be reimbursed from the Workers’ Compensation Administration Revolving Fund. No witness fees or fees for medical or medical-legal services shall exceed those fees for the same services prescribed by the appeals board or the administrative director by rule or regulation. Reimbursement pursuant to this section shall be in addition to, and in augmentation of, any other appropriations made or funds available for the use or support of the legal representation.
 
@@ -6716,7 +6716,7 @@ In any hearing, investigation, or proceeding, the state shall be represented by 
 
 <a id="sec-4754"></a>
 
-##### [4754.](../../../src/law/us-ca/LAB/4754.xml "LAB4754.20268311")
+##### [4754.](../../../src/law/us-ca/LAB/4754.xml "LAB4754.20268311") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4754.)
 
 (a) The appeals board shall fix and award the amounts of SIBTF benefits to be paid under this article, and shall direct the director, as trustee or administrator of SIBTF, to pay the additional compensation awarded.
 
@@ -6732,7 +6732,7 @@ In any hearing, investigation, or proceeding, the state shall be represented by 
 
 <a id="sec-4754.1"></a>
 
-##### [4754.1.](../../../src/law/us-ca/LAB/4754.1.xml "LAB4754.1.20268312")
+##### [4754.1.](../../../src/law/us-ca/LAB/4754.1.xml "LAB4754.1.20268312") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4754.1.)
 
 (a) This section shall apply to all compensable subsequent injuries for which there has not been a final determination of SIBTF liability as of the date this section is operative.
 
@@ -6750,7 +6750,7 @@ In any hearing, investigation, or proceeding, the state shall be represented by 
 
 <a id="sec-4754.2"></a>
 
-##### [4754.2.](../../../src/law/us-ca/LAB/4754.2.xml "LAB4754.2.20268313")
+##### [4754.2.](../../../src/law/us-ca/LAB/4754.2.xml "LAB4754.2.20268313") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4754.2.)
 
 An application for SIBTF benefits under this article shall be made five years from the date of the subsequent industrial injury described in subdivision (a) of [Section 4751][LAB 4751] or six months from a resolution of the issue of permanent disability in the subsequent injury claim whether by compromise and release, stipulations with request for award, or findings and award, whichever date is later. [Section 3202][LAB 3202] shall not be applied to extend the time for filing an application for SIBTF benefits beyond the limitations period established by this section.
 
@@ -6758,7 +6758,7 @@ An application for SIBTF benefits under this article shall be made five years fr
 
 <a id="sec-4754.3"></a>
 
-##### [4754.3.](../../../src/law/us-ca/LAB/4754.3.xml "LAB4754.3.20268314")
+##### [4754.3.](../../../src/law/us-ca/LAB/4754.3.xml "LAB4754.3.20268314") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4754.3.)
 
 (a) SIBTF shall not be liable for the payment of interest on any awards or order for payment of attorney’s fees.
 
@@ -6770,7 +6770,7 @@ An application for SIBTF benefits under this article shall be made five years fr
 
 <a id="sec-4754.5"></a>
 
-##### [4754.5.](../../../src/law/us-ca/LAB/4754.5.xml "LAB4754.5.19818948")
+##### [4754.5.](../../../src/law/us-ca/LAB/4754.5.xml "LAB4754.5.19818948") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4754.5.)
 
 Nothing in this article shall impair the right of the Attorney General or the Department of Industrial Relations to release by compromise any claims brought under the provisions of this article. No such compromise and release agreement is valid unless it is approved by the appeals board; however, the provisions of Sections 5000 to 5004, inclusive, of this code, shall not apply to such compromise and release agreements.
 
@@ -6778,11 +6778,11 @@ Nothing in this article shall impair the right of the Attorney General or the De
 
 <a id="sec-4755"></a>
 
-##### [4755.](../../../src/law/us-ca/LAB/4755.xml "LAB4755.20268315")
+##### [4755.](../../../src/law/us-ca/LAB/4755.xml "LAB4755.20268315") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4755.)
 
 (a) The director may draw from the State Treasury out of the Subsequent Injuries Benefits Trust Fund for the purposes specified in [Section 4751][LAB 4751], without at the time presenting vouchers and itemized statements, a sum not to exceed in the aggregate fifty thousand dollars (\$50,000), to be used as a cash revolving fund. The revolving fund shall be deposited in any banks and under any conditions as the Department of Finance determines. The Controller shall draw their warrants in favor of the director for the amounts so withdrawn and the Treasurer shall pay these warrants.
 
-(b) Expenditures made from the revolving fund in payments on claims for any additional compensation and for adjusting services are exempted from the operation of [Section 16003 of the Government Code][GOV 16003]. Reimbursement of the revolving fund for these expenditures shall be made upon presentation to the Controller of an abstract or statement of the expenditures. The abstract or statement shall be in any form as the Controller requires.
+(b) Expenditures made from the revolving fund in payments on claims for any additional compensation and for adjusting services are exempted from the operation of Section 16003 of the Government Code. Reimbursement of the revolving fund for these expenditures shall be made upon presentation to the Controller of an abstract or statement of the expenditures. The abstract or statement shall be in any form as the Controller requires.
 
 (c) The director shall assign claims adjustment services and legal representation services respecting matters concerning subsequent injuries. The director or their representative may make these service assignments within the department, or they may contract for these services with the State Compensation Insurance Fund or outside vendors, for a fee in addition to that authorized by [Section 4754][LAB 4754], except insofar as these matters might conflict with the interests of the State Compensation Insurance Fund. The administrative costs associated with these services shall be reimbursed from the Workers’ Compensation Administration Revolving Fund, except when a budget impasse requires advances as provided in subdivision (d) of [Section 62.5][LAB 62.5]. To the extent permitted by state law, the director may contract for audits or reports of services under this section.
 
@@ -6790,7 +6790,7 @@ Nothing in this article shall impair the right of the Attorney General or the De
 
 <a id="sec-4756"></a>
 
-##### [4756.](../../../src/law/us-ca/LAB/4756.xml "LAB4756.20268316")
+##### [4756.](../../../src/law/us-ca/LAB/4756.xml "LAB4756.20268316") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4756.)
 
 (a) The Legislature finds and declares that it is in the best interest of the State of California to provide a person, regardless of their citizenship or immigration status, with the benefits provided pursuant to this article, and therefore enacts this section pursuant to Section 1621(d) of Title 8 of the United States Code.
 
@@ -6804,7 +6804,7 @@ Nothing in this article shall impair the right of the Attorney General or the De
 
 <a id="sec-4757"></a>
 
-##### [4757.](../../../src/law/us-ca/LAB/4757.xml "LAB4757.20268317")
+##### [4757.](../../../src/law/us-ca/LAB/4757.xml "LAB4757.20268317") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4757.)
 
 (a) The Legislature finds and declares that the changes made by the act that added this section are procedural and shall apply to all claims for SIBTF benefits, as defined in [Section 4750 of the Labor Code][LAB 4750], for which there is not a final determination as of the date this section is operative.
 
@@ -6814,7 +6814,7 @@ Nothing in this article shall impair the right of the Attorney General or the De
 
 <a id="sec-4758"></a>
 
-##### [4758.](../../../src/law/us-ca/LAB/4758.xml "LAB4758.20268318")
+##### [4758.](../../../src/law/us-ca/LAB/4758.xml "LAB4758.20268318") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4758.)
 
 (a) This section applies to a claim for SIBTF benefits that meets any of the following criteria:
 
@@ -6854,13 +6854,13 @@ Nothing in this article shall impair the right of the Attorney General or the De
 
 <a id="sec-4800"></a>
 
-##### [4800.](../../../src/law/us-ca/LAB/4800.xml "LAB4800.2017561175")
+##### [4800.](../../../src/law/us-ca/LAB/4800.xml "LAB4800.2017561175") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4800.)
 
 (a) Whenever any member of the Department of Justice falling within the “state peace officer/firefighter” class is disabled by injury arising out of and in the course of his or her duties, he or she shall become entitled, regardless of his or her period of service with the Department of Justice to leave of absence while so disabled without loss of salary, in lieu of disability payments under this chapter, for a period not exceeding one year. This section applies only to members of the Department of Justice whose principal duties consist of active law enforcement and does not apply to persons employed in the Department of Justice whose principal duties are those of telephone operator, clerk, stenographer, machinist, mechanic, or otherwise clearly not falling within the scope of active law enforcement service, even though this person is subject to occasional call or is occasionally called upon to perform duties within the scope of active law enforcement service.
 
-(b) This section applies to law enforcement officers employed by the Department of Fish and Wildlife who are described in subdivision (e) of [Section 830.2 of the Penal Code][PEN 830.2].
+(b) This section applies to law enforcement officers employed by the Department of Fish and Wildlife who are described in subdivision (e) of Section 830.2 of the Penal Code.
 
-(c) This section applies to harbor police officers employed by the San Francisco Port Commission who are described in [Section 20402 of the Government Code][GOV 20402].
+(c) This section applies to harbor police officers employed by the San Francisco Port Commission who are described in Section 20402 of the Government Code.
 
 (d) This section shall does not apply to periods of disability that occur subsequent to termination of employment by resignation, retirement, or dismissal. When this section does not apply, the employee shall be eligible for those benefits that would apply if this section had not been enacted.
 
@@ -6868,7 +6868,7 @@ Nothing in this article shall impair the right of the Attorney General or the De
 
 <a id="sec-4800.5"></a>
 
-##### [4800.5.](../../../src/law/us-ca/LAB/4800.5.xml "LAB4800.5.199630542")
+##### [4800.5.](../../../src/law/us-ca/LAB/4800.5.xml "LAB4800.5.199630542") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4800.5.)
 
 (a) Whenever any sworn member of the Department of the California Highway Patrol is disabled by a single injury, excluding disabilities that are the result of cumulative trauma or cumulative injuries, arising out of and in the course of his or her duties, he or she shall become entitled, regardless of his or her period of service with the patrol, to leave of absence while so disabled without loss of salary, in lieu of disability payments under this chapter, for a period of not exceeding one year. This section shall apply only to members of the Department of the California Highway Patrol whose principal duties consist of active law enforcement and shall not apply to persons employed in the Department of the California Highway Patrol whose principal duties are those of telephone operator, clerk, stenographer, machinist, mechanic, or otherwise clearly not falling within the scope of active law enforcement service, even though this person is subject to occasional call or is occasionally called upon to perform the duties of active law enforcement service.
 
@@ -6880,7 +6880,7 @@ Nothing in this article shall impair the right of the Attorney General or the De
 
 (e) Except as provided in subdivision (g), this section shall apply for periods of disability commencing on or after January 1, 1995.
 
-(f) This section does not apply to peace officers designated under subdivision (a) of [Section 2250.1 of the Vehicle Code][VEH 2250.1].
+(f) This section does not apply to peace officers designated under subdivision (a) of Section 2250.1 of the Vehicle Code.
 
 (g) Peace officers of the California State Police Division who become sworn members of the Department of the California Highway Patrol as a result of the Governor’s Reorganization Plan No. 1 of 1995, other than those officers described in subdivision (f), shall be eligible for injury benefits accruing to sworn members of the Department of the California Highway Patrol under this division only for injuries occurring on or after July 12, 1995.
 
@@ -6888,7 +6888,7 @@ Nothing in this article shall impair the right of the Attorney General or the De
 
 <a id="sec-4801"></a>
 
-##### [4801.](../../../src/law/us-ca/LAB/4801.xml "LAB4801.19711089")
+##### [4801.](../../../src/law/us-ca/LAB/4801.xml "LAB4801.19711089") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4801.)
 
 It shall be the duty of the appeals board to determine in the case of members of the California Highway Patrol, upon request of the Department of the California Highway Patrol or Department of Justice, and, in the case of the harbor policemen, upon the request of the San Francisco Port Commission, whether or not the disability referred to in [Section 4800][LAB 4800] arose out of and in the course of duty. The appeals board shall, also, in any disputed case, determine when such disability ceases.
 
@@ -6896,7 +6896,7 @@ It shall be the duty of the appeals board to determine in the case of members of
 
 <a id="sec-4802"></a>
 
-##### [4802.](../../../src/law/us-ca/LAB/4802.xml "LAB4802.19721377")
+##### [4802.](../../../src/law/us-ca/LAB/4802.xml "LAB4802.19721377") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4802.)
 
 Any such member of the California Highway Patrol or Department of Justice, or any such harbor policeman, so disabled is entitled from the date of injury and regardless of retirement under the Public Employees’ Retirement System, to the medical, surgical and hospital benefits prescribed by this division as part of the compensation for persons injured in the course of and arising out of their employment, at the expense of the Department of the California Highway Patrol, the Department of Justice, or the San Francisco Port Commission, as the case may be, and such expense shall be charged upon the fund out of which the compensation of the member is paid.
 
@@ -6904,7 +6904,7 @@ Any such member of the California Highway Patrol or Department of Justice, or an
 
 <a id="sec-4803"></a>
 
-##### [4803.](../../../src/law/us-ca/LAB/4803.xml "LAB4803.19721377")
+##### [4803.](../../../src/law/us-ca/LAB/4803.xml "LAB4803.19721377") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4803.)
 
 Whenever such disability of such member of the California Highway Patrol, or Department of Justice, or of such harbor policeman, continues for a period beyond one year, such member or harbor policeman shall thereafter be subject, as to disability indemnity, to the provisions of this division other than [Section 4800][LAB 4800], which refers to temporary disability only, during the remainder of the disability, except that such compensation shall be paid out of funds available for the support of the Department of the California Highway Patrol, the Department of Justice, or the San Francisco Port Commission, as the case may be, and the leave of absence shall continue.
 
@@ -6912,7 +6912,7 @@ Whenever such disability of such member of the California Highway Patrol, or Dep
 
 <a id="sec-4804"></a>
 
-##### [4804.](../../../src/law/us-ca/LAB/4804.xml "LAB4804.19671553")
+##### [4804.](../../../src/law/us-ca/LAB/4804.xml "LAB4804.19671553") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4804.)
 
 No disability indemnity shall be paid to said member of the California Highway Patrol or harbor policeman as temporary disability concurrently with wages or salary payments.
 
@@ -6920,7 +6920,7 @@ No disability indemnity shall be paid to said member of the California Highway P
 
 <a id="sec-4804.1"></a>
 
-##### [4804.1.](../../../src/law/us-ca/LAB/4804.1.xml "LAB4804.1.19721149")
+##### [4804.1.](../../../src/law/us-ca/LAB/4804.1.xml "LAB4804.1.19721149") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4804.1.)
 
 Whenever any member of a University of California fire department specified in [Section 3212.4][LAB 3212.4] falling within the active “firefighting and prevention service” class is disabled by injury arising out of and in the course of his duties, he shall become entitled, regardless of his period of service with a University of California fire department, to leave of absence while so disabled without loss of salary, in lieu of disability payments under this chapter, for a period of not exceeding one year. This section shall apply only to members of a University of California fire department whose principal duties consist of active firefighting and prevention service and shall not apply to persons employed in a University of California fire department whose principal duties are those of telephone operator, clerk, stenographer, machinist, mechanic, or otherwise clearly not falling within the scope of active firefighting and prevention service, even though such person is subject to occasional call or is occasionally called upon to perform duties within the scope of active firefighting and prevention service.
 
@@ -6928,7 +6928,7 @@ Whenever any member of a University of California fire department specified in [
 
 <a id="sec-4804.2"></a>
 
-##### [4804.2.](../../../src/law/us-ca/LAB/4804.2.xml "LAB4804.2.19721149")
+##### [4804.2.](../../../src/law/us-ca/LAB/4804.2.xml "LAB4804.2.19721149") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4804.2.)
 
 It shall be the duty of the appeals board to determine in the case of members of a University of California fire department specified in [Section 4804][LAB 4804]. 1, upon request of the Regents of the University of California, whether or not the disability referred to in [Section 4804.1][LAB 4804.1] arose out of and in the course of duty. The appeals board shall, also in any disputed case, determine when such disability ceases.
 
@@ -6936,7 +6936,7 @@ It shall be the duty of the appeals board to determine in the case of members of
 
 <a id="sec-4804.3"></a>
 
-##### [4804.3.](../../../src/law/us-ca/LAB/4804.3.xml "LAB4804.3.19721149")
+##### [4804.3.](../../../src/law/us-ca/LAB/4804.3.xml "LAB4804.3.19721149") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4804.3.)
 
 Any such member of a University of California fire department specified in [Section 4804.1][LAB 4804.1], so disabled is entitled from the date of injury and regardless of retirement under the Public Employees’ Retirement System, or other retirement system, to the medical, surgical, and hospital benefits prescribed by this division as part of the compensation for persons injured in the course of and arising out of their employment, at the expense of the Regents of the University of California, and such expense shall be charged upon the fund out of which the compensation of the member is paid.
 
@@ -6944,7 +6944,7 @@ Any such member of a University of California fire department specified in [Sect
 
 <a id="sec-4804.4"></a>
 
-##### [4804.4.](../../../src/law/us-ca/LAB/4804.4.xml "LAB4804.4.19721149")
+##### [4804.4.](../../../src/law/us-ca/LAB/4804.4.xml "LAB4804.4.19721149") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4804.4.)
 
 Whenever such disability of such member of a University of California fire department, specified in [Section 4804.1][LAB 4804.1], continues for a period beyond one year, such member shall thereafter be subject, as to disability indemnity, to the provisions of this division other than [Section 4804.1][LAB 4804.1], which refers to temporary disability only, during the remainder of the disability, except that such compensation shall be paid out of funds available for the support of the Regents of the University of California, and the leave of absence shall continue.
 
@@ -6952,7 +6952,7 @@ Whenever such disability of such member of a University of California fire depar
 
 <a id="sec-4804.5"></a>
 
-##### [4804.5.](../../../src/law/us-ca/LAB/4804.5.xml "LAB4804.5.19721149")
+##### [4804.5.](../../../src/law/us-ca/LAB/4804.5.xml "LAB4804.5.19721149") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4804.5.)
 
 No disability indemnity shall be paid to said member of a University of California fire department, specified in [Section 4804.1][LAB 4804.1], as temporary disability concurrently with wages or salary payments.
 
@@ -6960,7 +6960,7 @@ No disability indemnity shall be paid to said member of a University of Californ
 
 <a id="sec-4806"></a>
 
-##### [4806.](../../../src/law/us-ca/LAB/4806.xml "LAB4806.1971918")
+##### [4806.](../../../src/law/us-ca/LAB/4806.xml "LAB4806.1971918") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4806.)
 
 Whenever any member of the University of California Police Department falling within the “law enforcement” class is disabled by injury arising out of and in the course of his duties, he shall become entitled, regardless of his period of service with the police department, to leave of absence while so disabled without loss of salary, in lieu of disability payments under this chapter, for a period of not exceeding one year. This section shall apply only to members of the University of California Police Department whose principal duties consist of active law enforcement, and shall not apply to persons employed in the University of California Police Department whose principal duties are those of telephone operator, clerk, stenographer, machinist, mechanic or otherwise clearly not falling within the scope of active law enforcement service, even though such person is subject to occasional call or is occasionally called upon to perform duties within the scope of active law enforcement service.
 
@@ -6970,7 +6970,7 @@ This section shall apply only to those members of the University of California P
 
 <a id="sec-4807"></a>
 
-##### [4807.](../../../src/law/us-ca/LAB/4807.xml "LAB4807.1971918")
+##### [4807.](../../../src/law/us-ca/LAB/4807.xml "LAB4807.1971918") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4807.)
 
 It shall be the duty of the appeals board to determine, in the case of members of the University of California Police Department, upon the request of the Regents of the University of California, whether or not the disability referred to in [Section 4806][LAB 4806] arose out of and in the course of duty. The appeals board shall, also in any disputed case, determine when such disability ceases.
 
@@ -6978,7 +6978,7 @@ It shall be the duty of the appeals board to determine, in the case of members o
 
 <a id="sec-4808"></a>
 
-##### [4808.](../../../src/law/us-ca/LAB/4808.xml "LAB4808.1971918")
+##### [4808.](../../../src/law/us-ca/LAB/4808.xml "LAB4808.1971918") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4808.)
 
 Any such member of the University of California Police Department so disabled is entitled from the date of injury, and regardless of retirement under either the University of California Retirement System or Public Employees’ Retirement System, to the medical, surgical, and hospital benefits prescribed by this division as part of the compensation for persons injured in the course of and arising out of their employment, at the expense of the Regents of the University of California, and such expense shall be charged upon the fund out of which the compensation of the member is paid.
 
@@ -6986,7 +6986,7 @@ Any such member of the University of California Police Department so disabled is
 
 <a id="sec-4809"></a>
 
-##### [4809.](../../../src/law/us-ca/LAB/4809.xml "LAB4809.1971918")
+##### [4809.](../../../src/law/us-ca/LAB/4809.xml "LAB4809.1971918") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4809.)
 
 Whenever such disability of such member of the University of California Police Department continues for a period beyond one year, such member shall thereafter be subject, as to disability indemnity, to the provisions of this division other than [Section 4806][LAB 4806], which refers to temporary disability only, during the remainder of the disability, except that such compensation shall be paid out of funds available for the support of the Regents of the University of California and the leave of absence shall continue.
 
@@ -6994,7 +6994,7 @@ Whenever such disability of such member of the University of California Police D
 
 <a id="sec-4810"></a>
 
-##### [4810.](../../../src/law/us-ca/LAB/4810.xml "LAB4810.1971918")
+##### [4810.](../../../src/law/us-ca/LAB/4810.xml "LAB4810.1971918") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4810.)
 
 No disability indemnity shall be paid to such member of the University of California Police Department as temporary disability concurrently with wages or salary payments.
 
@@ -7002,7 +7002,7 @@ No disability indemnity shall be paid to such member of the University of Califo
 
 <a id="sec-4811"></a>
 
-##### [4811.](../../../src/law/us-ca/LAB/4811.xml "LAB4811.202225014")
+##### [4811.](../../../src/law/us-ca/LAB/4811.xml "LAB4811.202225014") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4811.)
 
 (a) Whenever any member of State Bargaining Unit 8 employed by the Department of Forestry and Fire Protection is disabled by injury arising out of and in the course of their duties, they shall become entitled, regardless of their period of service with the Department of Forestry and Fire Protection, to leave of absence while disabled without loss of salary, in lieu of disability payments under this chapter, for a period not exceeding one year.
 
@@ -7012,7 +7012,7 @@ No disability indemnity shall be paid to such member of the University of Califo
 
 (d) This section shall not apply to periods of disability that occur subsequent to termination of employment by resignation, retirement, or dismissal. When this section does not apply, the employee shall be eligible for those benefits that would apply if this section had not been enacted.
 
-(e) This section shall also apply to an employee related to State Bargaining Unit 8 and employed by the Department of Forestry and Fire Protection who is excepted from the definition of “state employee” in subdivision (c) of [Section 3513 of the Government Code][GOV 3513].
+(e) This section shall also apply to an employee related to State Bargaining Unit 8 and employed by the Department of Forestry and Fire Protection who is excepted from the definition of “state employee” in subdivision (c) of Section 3513 of the Government Code.
 
 (f) This section shall apply to injuries sustained on or after November 1, 2022.
 
@@ -7020,7 +7020,7 @@ No disability indemnity shall be paid to such member of the University of Califo
 
 <a id="sec-4816"></a>
 
-##### [4816.](../../../src/law/us-ca/LAB/4816.xml "LAB4816.1994501")
+##### [4816.](../../../src/law/us-ca/LAB/4816.xml "LAB4816.1994501") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4816.)
 
 Pursuant to a collective bargaining agreement applicable to members of the California State University Police Department, whenever any member of that police department falling within the “law enforcement” class is disabled by injury or illness arising out of and in the course of his or her duties, he or she shall become entitled, regardless of his or her period of service with the police department, to enhanced industrial disability leave equivalent to the injured employee’s net take home salary on the date of occurrence of the injury. For the purposes of this section, “net take home salary” means the amount of salary received after federal income tax, state income tax, and the employee’s retirement contribution has been deducted from the employee’s gross salary, in lieu of disability payments under this chapter, for a period of not exceeding one year. No benefits shall be paid under this section for any psychiatric disability or any physical disability arising from a psychiatric injury.
 
@@ -7030,7 +7030,7 @@ This section shall apply only to members of the California State University Poli
 
 <a id="sec-4817"></a>
 
-##### [4817.](../../../src/law/us-ca/LAB/4817.xml "LAB4817.1994502")
+##### [4817.](../../../src/law/us-ca/LAB/4817.xml "LAB4817.1994502") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4817.)
 
 It shall be the duty of the appeals board to determine, in the case of members of the California State University Police Department, upon the request of the Board of Trustees of the California State University, whether or not the disability referred to in [Section 4816][LAB 4816] arose out of and in the course of duty. The appeals board shall, also in any disputed case, determine when such disability ceases.
 
@@ -7038,7 +7038,7 @@ It shall be the duty of the appeals board to determine, in the case of members o
 
 <a id="sec-4819"></a>
 
-##### [4819.](../../../src/law/us-ca/LAB/4819.xml "LAB4819.1994503")
+##### [4819.](../../../src/law/us-ca/LAB/4819.xml "LAB4819.1994503") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4819.)
 
 Whenever the disability of a member of the California State University Police Department continues for a period beyond one year, that member shall thereafter be subject, as to disability indemnity, to the provisions of this division other than [Section 4816][LAB 4816], which refers to temporary disability only, during the remainder of the disability.
 
@@ -7046,7 +7046,7 @@ Whenever the disability of a member of the California State University Police De
 
 <a id="sec-4820"></a>
 
-##### [4820.](../../../src/law/us-ca/LAB/4820.xml "LAB4820.1994504")
+##### [4820.](../../../src/law/us-ca/LAB/4820.xml "LAB4820.1994504") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4820.)
 
 No disability indemnity shall be paid to a member of the California State University Police Department as temporary disability concurrently with wages or salary payments.
 
@@ -7060,7 +7060,7 @@ No disability indemnity shall be paid to a member of the California State Univer
 
 <a id="sec-4850"></a>
 
-##### [4850.](../../../src/law/us-ca/LAB/4850.xml "LAB4850.20257331")
+##### [4850.](../../../src/law/us-ca/LAB/4850.xml "LAB4850.20257331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4850.)
 
 (a) Whenever any person listed in subdivision (b), who is employed on a regular, full-time basis, and is disabled, whether temporarily or permanently, by injury or illness arising out of and in the course of the person’s duties, the person shall become entitled, regardless of the person’s period of service with the city, county, or district, to a leave of absence while so disabled without loss of salary in lieu of temporary disability payments or maintenance allowance payments, if any, that would be payable under this chapter, for the period of the disability, but not exceeding one year, or until that earlier date as the person is retired on permanent disability pension, and is actually receiving disability pension payments, or advanced disability pension payments pursuant to [Section 4850.3][LAB 4850.3].
 
@@ -7080,17 +7080,17 @@ No disability indemnity shall be paid to a member of the California State Univer
 
 (7) Officers or employees of a probation office.
 
-(8) Peace officers under [Section 830.31 of the Penal Code][PEN 830.31] employed on a regular, full-time basis by a county of the first class.
+(8) Peace officers under Section 830.31 of the Penal Code employed on a regular, full-time basis by a county of the first class.
 
 (9) Lifeguards employed year round on a regular, full-time basis by a county of the first class or by the City of San Diego.
 
-(10) Airport law enforcement officers under subdivision (d) of [Section 830.33 of the Penal Code][PEN 830.33].
+(10) Airport law enforcement officers under subdivision (d) of Section 830.33 of the Penal Code.
 
-(11) Harbor or port police officers, wardens, or special officers of a harbor or port district or city or county harbor department under subdivision (a) of Section 830.1 or subdivision (b) of [Section 830.33 of the Penal Code][PEN 830.33].
+(11) Harbor or port police officers, wardens, or special officers of a harbor or port district or city or county harbor department under subdivision (a) of Section 830.1 or subdivision (b) of Section 830.33 of the Penal Code.
 
 (12) Police officers of the Los Angeles Unified School District.
 
-(13) Peace officers, as defined in subdivision (b) of [Section 830.31 of the Penal Code][PEN 830.31], who are employed on a regular, full-time basis by a county of the eighth class as defined by Sections 28020 and 28029 of the Government Code.
+(13) Peace officers, as defined in subdivision (b) of Section 830.31 of the Penal Code, who are employed on a regular, full-time basis by a county of the eighth class as defined by Sections 28020 and 28029 of the Government Code.
 
 (c) This section shall apply only to persons listed in subdivision (b) who meet the requirements of subdivision (a), and shall not include any of the following:
 
@@ -7104,7 +7104,7 @@ No disability indemnity shall be paid to a member of the California State Univer
 
 (d) If the employer is insured, the payments that, except for this section, the insurer would be obligated to make as disability indemnity to the injured, the insurer may pay to the insured.
 
-(e) No leave of absence taken pursuant to this section by a peace officer, as defined by Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, or by a city, county, or district firefighter, shall be deemed to constitute family care and medical leave, as defined in [Section 12945.2 of the Government Code][GOV 12945.2], or to reduce the time authorized for family care and medical leave by [Section 12945.2 of the Government Code][GOV 12945.2].
+(e) No leave of absence taken pursuant to this section by a peace officer, as defined by Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, or by a city, county, or district firefighter, shall be deemed to constitute family care and medical leave, as defined in Section 12945.2 of the Government Code, or to reduce the time authorized for family care and medical leave by Section 12945.2 of the Government Code.
 
 (f) This section shall not apply to any persons described in paragraph (1) or (2) of subdivision (b) who are employees of the City and County of San Francisco.
 
@@ -7114,15 +7114,15 @@ No disability indemnity shall be paid to a member of the California State Univer
 
 <a id="sec-4850.3"></a>
 
-##### [4850.3.](../../../src/law/us-ca/LAB/4850.3.xml "LAB4850.3.20009202")
+##### [4850.3.](../../../src/law/us-ca/LAB/4850.3.xml "LAB4850.3.20009202") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4850.3.)
 
-A city, county, special district, or harbor district that is a member of the Public Employees’ Retirement System, is subject to the County Employees Retirement Law of 1937, or is subject to the Los Angeles City Employees’ Retirement System, may make advanced disability pension payments to any local safety officer who has qualified for benefits under [Section 4850][LAB 4850] and is approved for a disability allowance. The payments shall be no less than 50 percent of the estimated highest average annual compensation earnable by the local safety officer during the three consecutive years of employment immediately preceding the effective date of his or her disability retirement, unless the local safety officer chooses an optional settlement in the permanent disability retirement application process which would reduce the pension allowance below 50 percent. In the case where the local safety officer’s choice lowers the disability pension allowance below 50 percent of average annual compensation as calculated, the advanced pension payments shall be set at an amount equal to the disability pension allowance. If a local agency has an adopted policy of paying for any accumulated sick leave after the safety officer is eligible for a disability allowance, the advanced disability pension payments under this section may only be made when the local safety officer has exhausted all sick leave payments. Advanced disability pension payments shall not be considered a salary under this or any other provision of law. All advanced disability pension payments made by a local agency with membership in the Public Employees’ Retirement System shall be reimbursed by the Public Employees’ Retirement System pursuant to [Section 21293.1 of the Government Code][GOV 21293.1].
+A city, county, special district, or harbor district that is a member of the Public Employees’ Retirement System, is subject to the County Employees Retirement Law of 1937, or is subject to the Los Angeles City Employees’ Retirement System, may make advanced disability pension payments to any local safety officer who has qualified for benefits under [Section 4850][LAB 4850] and is approved for a disability allowance. The payments shall be no less than 50 percent of the estimated highest average annual compensation earnable by the local safety officer during the three consecutive years of employment immediately preceding the effective date of his or her disability retirement, unless the local safety officer chooses an optional settlement in the permanent disability retirement application process which would reduce the pension allowance below 50 percent. In the case where the local safety officer’s choice lowers the disability pension allowance below 50 percent of average annual compensation as calculated, the advanced pension payments shall be set at an amount equal to the disability pension allowance. If a local agency has an adopted policy of paying for any accumulated sick leave after the safety officer is eligible for a disability allowance, the advanced disability pension payments under this section may only be made when the local safety officer has exhausted all sick leave payments. Advanced disability pension payments shall not be considered a salary under this or any other provision of law. All advanced disability pension payments made by a local agency with membership in the Public Employees’ Retirement System shall be reimbursed by the Public Employees’ Retirement System pursuant to Section 21293.1 of the Government Code.
 
 <p class="history">Amended by Stats. 2000, Ch. 920, Sec. 2.   Effective January 1, 2001.</p>
 
 <a id="sec-4850.4"></a>
 
-##### [4850.4.](../../../src/law/us-ca/LAB/4850.4.xml "LAB4850.4.20028773")
+##### [4850.4.](../../../src/law/us-ca/LAB/4850.4.xml "LAB4850.4.20028773") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4850.4.)
 
 (a) A city, county, special district, or harbor district that is a member of the Public Employees’ Retirement System, is subject to the County Employees Retirement Law of 1937, or is subject to the Los Angeles City Employees’ Retirement Systems, shall make advanced disability pension payments in accordance with [Section 4850.3][LAB 4850.3] unless any of the following is applicable:
 
@@ -7158,7 +7158,7 @@ A city, county, special district, or harbor district that is a member of the Pub
 
 <a id="sec-4850.5"></a>
 
-##### [4850.5.](../../../src/law/us-ca/LAB/4850.5.xml "LAB4850.5.19999702")
+##### [4850.5.](../../../src/law/us-ca/LAB/4850.5.xml "LAB4850.5.19999702") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4850.5.)
 
 Any firefighter employed by the County of San Luis Obispo, and the sheriff or any officer or employee of the sheriff’s office of the County of San Luis Obispo, and any county probation officer, group counselor, or juvenile services officer, or any officer or employee of a probation office, employed by the County of San Luis Obispo, shall, upon the adoption of a resolution of the board of supervisors so declaring, be entitled to the benefits of this article, if otherwise entitled to these benefits, even though the employee is not a member of the Public Employees’ Retirement System or subject to the County Employees Retirement Law of 1937 (Chapter 3 (commencing with Section 31450) of Part 3 of Division 4 of Title 3 of the Government Code).
 
@@ -7166,7 +7166,7 @@ Any firefighter employed by the County of San Luis Obispo, and the sheriff or an
 
 <a id="sec-4850.7"></a>
 
-##### [4850.7.](../../../src/law/us-ca/LAB/4850.7.xml "LAB4850.7.19909051")
+##### [4850.7.](../../../src/law/us-ca/LAB/4850.7.xml "LAB4850.7.19909051") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4850.7.)
 
 (a) Any firefighter employed by a dependent or independent fire district may be entitled to the benefits of this article, if otherwise entitled to these benefits, even though the employee is not a member of the Public Employees’ Retirement System or subject to the County Employees Retirement Law of 1937 (Chapter 3 (commencing with Section 31450) of Part 3 of Division 4 of Title 3 of the Government Code).
 
@@ -7178,7 +7178,7 @@ Any firefighter employed by the County of San Luis Obispo, and the sheriff or an
 
 <a id="sec-4851"></a>
 
-##### [4851.](../../../src/law/us-ca/LAB/4851.xml "LAB4851.198510501")
+##### [4851.](../../../src/law/us-ca/LAB/4851.xml "LAB4851.198510501") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4851.)
 
 The governing body of any city, county, or city and county, in addition to anyone else properly entitled, including the Public Employees’ Retirement System, may request the appeals board to determine in any case, and the appeals board shall determine, whether or not the disability referred to in [Section 4850][LAB 4850] arose out of and in the course of duty. The appeals board shall also, in any disputed case, determine when the disability commenced and ceased, and the amount of benefits provided by this division to which the employee is entitled during the period of the disability. The appeals board shall have jurisdiction to award and enforce payment of these benefits pursuant to Part 4 (commencing with [Section 5300][LAB 5300]).
 
@@ -7186,7 +7186,7 @@ The governing body of any city, county, or city and county, in addition to anyon
 
 <a id="sec-4852"></a>
 
-##### [4852.](../../../src/law/us-ca/LAB/4852.xml "LAB4852.19491143")
+##### [4852.](../../../src/law/us-ca/LAB/4852.xml "LAB4852.19491143") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4852.)
 
 The provisions of this article do not diminish or affect the right of any such officer or employee to the medical, surgical, and hospital benefits prescribed by this division.
 
@@ -7194,7 +7194,7 @@ The provisions of this article do not diminish or affect the right of any such o
 
 <a id="sec-4853"></a>
 
-##### [4853.](../../../src/law/us-ca/LAB/4853.xml "LAB4853.1969639")
+##### [4853.](../../../src/law/us-ca/LAB/4853.xml "LAB4853.1969639") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4853.)
 
 Whenever such disability of any such officer or employee continues for a period beyond one year, such member shall thereafter be subject as to disability indemnity to the provisions of this division other than [Section 4850][LAB 4850] during the remainder of the period of said disability or until the effective date of his retirement under the Public Employees’ Retirement Act, and the leave of absence shall continue.
 
@@ -7202,7 +7202,7 @@ Whenever such disability of any such officer or employee continues for a period 
 
 <a id="sec-4854"></a>
 
-##### [4854.](../../../src/law/us-ca/LAB/4854.xml "LAB4854.19511378")
+##### [4854.](../../../src/law/us-ca/LAB/4854.xml "LAB4854.19511378") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4854.)
 
 No disability indemnity shall be paid to any such officer or employee concurrently with wages or salary payments.
 
@@ -7210,7 +7210,7 @@ No disability indemnity shall be paid to any such officer or employee concurrent
 
 <a id="sec-4855"></a>
 
-##### [4855.](../../../src/law/us-ca/LAB/4855.xml "LAB4855.19681178")
+##### [4855.](../../../src/law/us-ca/LAB/4855.xml "LAB4855.19681178") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4855.)
 
 This article shall not be applicable to individuals who are appointed as reserve public safety employees and are deemed to be employees of a county, city, town or district for workmen’s compensation purposes pursuant to [Section 3362][LAB 3362].
 
@@ -7218,9 +7218,9 @@ This article shall not be applicable to individuals who are appointed as reserve
 
 <a id="sec-4856"></a>
 
-##### [4856.](../../../src/law/us-ca/LAB/4856.xml "LAB4856.20256531")
+##### [4856.](../../../src/law/us-ca/LAB/4856.xml "LAB4856.20256531") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4856.)
 
-(a) Whenever any local employee who is a firefighter, peace officer as described in Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, or a Sheriff’s Special Officer of the County of Orange, is killed in the performance of their duty or dies as a result of an accident or injury caused by external violence or physical force incurred in the performance of their duty, the employer shall continue providing health benefits to the deceased employee’s spouse under the same terms and conditions provided prior to the death, or prior to the accident or injury that caused the death, of the employee unless the surviving spouse elects to receive a lump-sum survivors benefit in lieu of monthly benefits. Minor dependents shall continue to receive benefits under the coverage provided the surviving spouse or, if there is no surviving spouse, until 26 years of age. However, pursuant to [Section 22822 of the Government Code][GOV 22822], the surviving spouse may not add the new spouse or stepchildren as family members under the continued health benefits coverage of the surviving spouse.
+(a) Whenever any local employee who is a firefighter, peace officer as described in Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, or a Sheriff’s Special Officer of the County of Orange, is killed in the performance of their duty or dies as a result of an accident or injury caused by external violence or physical force incurred in the performance of their duty, the employer shall continue providing health benefits to the deceased employee’s spouse under the same terms and conditions provided prior to the death, or prior to the accident or injury that caused the death, of the employee unless the surviving spouse elects to receive a lump-sum survivors benefit in lieu of monthly benefits. Minor dependents shall continue to receive benefits under the coverage provided the surviving spouse or, if there is no surviving spouse, until 26 years of age. However, pursuant to Section 22822 of the Government Code, the surviving spouse may not add the new spouse or stepchildren as family members under the continued health benefits coverage of the surviving spouse.
 
 (b) Subdivision (a) also applies to the employer of any local employee who is a firefighter, or peace officer as described in Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, who was killed in the performance of their duty or who died as a result of an accident or injury caused by external violence or physical force incurred in the performance of their duty prior to September 30, 1996.
 
@@ -7240,7 +7240,7 @@ This article shall not be applicable to individuals who are appointed as reserve
 
 <a id="sec-4900"></a>
 
-#### [4900.](../../../src/law/us-ca/LAB/4900.xml "LAB4900.1953555")
+#### [4900.](../../../src/law/us-ca/LAB/4900.xml "LAB4900.1953555") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4900.)
 
 No claim for compensation, except as provided in [Section 96][LAB 96], is assignable before payment, but this provision does not affect the survival thereof.
 
@@ -7248,7 +7248,7 @@ No claim for compensation, except as provided in [Section 96][LAB 96], is assign
 
 <a id="sec-4901"></a>
 
-#### [4901.](../../../src/law/us-ca/LAB/4901.xml "LAB4901.193790")
+#### [4901.](../../../src/law/us-ca/LAB/4901.xml "LAB4901.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4901.)
 
 No claim for compensation nor compensation awarded, adjudged, or paid, is subject to be taken for the debts of the party entitled to such compensation except as hereinafter provided.
 
@@ -7256,7 +7256,7 @@ No claim for compensation nor compensation awarded, adjudged, or paid, is subjec
 
 <a id="sec-4902"></a>
 
-#### [4902.](../../../src/law/us-ca/LAB/4902.xml "LAB4902.19651513")
+#### [4902.](../../../src/law/us-ca/LAB/4902.xml "LAB4902.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4902.)
 
 No compensation, whether awarded or voluntarily paid, shall be paid to any attorney at law or in fact or other agent, but shall be paid directly to the claimant entitled thereto unless otherwise ordered by the appeals board. No payment made to an attorney at law or in fact or other agent in violation of this section shall be credited to the employer.
 
@@ -7264,7 +7264,7 @@ No compensation, whether awarded or voluntarily paid, shall be paid to any attor
 
 <a id="sec-4903"></a>
 
-#### [4903.](../../../src/law/us-ca/LAB/4903.xml "LAB4903.20142173")
+#### [4903.](../../../src/law/us-ca/LAB/4903.xml "LAB4903.20142173") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.)
 
 The appeals board may determine, and allow as liens against any sum to be paid as compensation, any amount determined as hereinafter set forth in subdivisions (a) through (i). If more than one lien is allowed, the appeals board may determine the priorities, if any, between the liens allowed. The liens that may be allowed hereunder are as follows:
 
@@ -7276,7 +7276,7 @@ The appeals board may determine, and allow as liens against any sum to be paid a
 
 (d) The reasonable burial expenses of the deceased employee, not to exceed the amount provided for by [Section 4701][LAB 4701].
 
-(e) The reasonable living expenses of the spouse or minor children of the injured employee, or both, subsequent to the date of the injury, where the employee has deserted or is neglecting his or her family. These expenses shall be allowed in the proportion that the appeals board deems proper, under application of the spouse, guardian of the minor children, or the assignee, pursuant to subdivision (a) of [Section 11477 of the Welfare and Institutions Code][WIC 11477], of the spouse, a former spouse, or minor children. A collection received as a result of a lien against a workers’ compensation award imposed pursuant to this subdivision for payment of child support ordered by a court shall be credited as provided in Section 695.221 of the Code of Civil Procedure.
+(e) The reasonable living expenses of the spouse or minor children of the injured employee, or both, subsequent to the date of the injury, where the employee has deserted or is neglecting his or her family. These expenses shall be allowed in the proportion that the appeals board deems proper, under application of the spouse, guardian of the minor children, or the assignee, pursuant to subdivision (a) of Section 11477 of the Welfare and Institutions Code, of the spouse, a former spouse, or minor children. A collection received as a result of a lien against a workers’ compensation award imposed pursuant to this subdivision for payment of child support ordered by a court shall be credited as provided in Section 695.221 of the Code of Civil Procedure.
 
 (f) The amount of unemployment compensation disability benefits that have been paid under or pursuant to the Unemployment Insurance Code in those cases where, pending a determination under this division there was uncertainty whether the benefits were payable under the Unemployment Insurance Code or payable hereunder; provided, however, that any lien under this subdivision shall be allowed and paid as provided in [Section 4904][LAB 4904].
 
@@ -7290,7 +7290,7 @@ The appeals board may determine, and allow as liens against any sum to be paid a
 
 <a id="sec-4903.05"></a>
 
-#### [4903.05.](../../../src/law/us-ca/LAB/4903.05.xml "LAB4903.05.20168688")
+#### [4903.05.](../../../src/law/us-ca/LAB/4903.05.xml "LAB4903.05.20168688") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.05.)
 
 (a) Every lien claimant shall file its lien with the appeals board in writing upon a form approved by the appeals board. The lien shall be accompanied by a full statement or itemized voucher supporting the lien and justifying the right to reimbursement and proof of service upon the injured worker or, if deceased, upon the worker’s dependents, the employer, the insurer, and the respective attorneys or other agents of record. For liens filed on or after January 1, 2017, the lien shall also be accompanied by an original bill in addition to either the full statement or itemized voucher supporting the lien. Medical records shall be filed only if they are relevant to the issues being raised by the lien.
 
@@ -7308,7 +7308,7 @@ The appeals board may determine, and allow as liens against any sum to be paid a
 
 (E) Has documentation that medical treatment has been neglected or unreasonably refused to the employee as provided by [Section 4600][LAB 4600].
 
-(F) Can show that the expense was incurred for an emergency medical condition, as defined by subdivision (b) of [Section 1317.1 of the Health and Safety Code][HSC 1317.1].
+(F) Can show that the expense was incurred for an emergency medical condition, as defined by subdivision (b) of Section 1317.1 of the Health and Safety Code.
 
 (G) Is a certified interpreter rendering services during a medical-legal examination, a copy service providing medical-legal services, or has an expense allowed as a lien under rules adopted by the administrative director.
 
@@ -7330,13 +7330,13 @@ The appeals board may determine, and allow as liens against any sum to be paid a
 
 (6) Any lien filed for goods or services that are not the proper subject of a lien may be dismissed upon request of a party by verified petition or on the appeals board’s own motion. If the lien is dismissed, the lien claimant will not be entitled to reimbursement of the filing fee.
 
-(7) No filing fee shall be required for a lien filed by a health care service plan licensed pursuant to [Section 1349 of the Health and Safety Code][HSC 1349], a group disability insurer under a policy issued in this state pursuant to the provisions of [Section 10270.5 of the Insurance Code][INS 10270.5], a self-insured employee welfare benefit plan, as defined in [Section 10121 of the Insurance Code][INS 10121], that is issued in this state, a Taft-Hartley health and welfare fund, or a publicly funded program providing medical benefits on a nonindustrial basis.
+(7) No filing fee shall be required for a lien filed by a health care service plan licensed pursuant to Section 1349 of the Health and Safety Code, a group disability insurer under a policy issued in this state pursuant to the provisions of Section 10270.5 of the Insurance Code, a self-insured employee welfare benefit plan, as defined in Section 10121 of the Insurance Code, that is issued in this state, a Taft-Hartley health and welfare fund, or a publicly funded program providing medical benefits on a nonindustrial basis.
 
 <p class="history">Amended by Stats. 2016, Ch. 868, Sec. 8.   (SB 1160)   Effective January 1, 2017.</p>
 
 <a id="sec-4903.06"></a>
 
-#### [4903.06.](../../../src/law/us-ca/LAB/4903.06.xml "LAB4903.06.201236364")
+#### [4903.06.](../../../src/law/us-ca/LAB/4903.06.xml "LAB4903.06.201236364") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.06.)
 
 (a) Any lien filed pursuant to subdivision (b) of [Section 4903][LAB 4903] prior to January 1, 2013, and any cost that was filed as a lien prior to January 1, 2013, shall be subject to a lien activation fee unless the lien claimant provides proof of having paid a filing fee as previously required by former [Section 4903.05][LAB 4903.05] as added by Chapter 639 of the Statutes of 2003.
 
@@ -7350,13 +7350,13 @@ The appeals board may determine, and allow as liens against any sum to be paid a
 
 (5) Any lien filed pursuant to subdivision (b) of [Section 4903][LAB 4903] prior to January 1, 2013, and any cost that was filed as a lien prior to January 1, 2013, for which the filing fee or lien activation fee has not been paid by January 1, 2014, is dismissed by operation of law.
 
-(b) This section shall not apply to any lien filed by a health care service plan licensed pursuant to [Section 1349 of the Health and Safety Code][HSC 1349], a group disability insurer under a policy issued in this state pursuant to the provisions of [Section 10270.5 of the Insurance Code][INS 10270.5], a self-insured employee welfare benefit plan, as defined in [Section 10121 of the Insurance Code][INS 10121], that is issued in this state, a Taft-Hartley health and welfare fund, or a publicly funded program providing medical benefits on a nonindustrial basis.
+(b) This section shall not apply to any lien filed by a health care service plan licensed pursuant to Section 1349 of the Health and Safety Code, a group disability insurer under a policy issued in this state pursuant to the provisions of Section 10270.5 of the Insurance Code, a self-insured employee welfare benefit plan, as defined in Section 10121 of the Insurance Code, that is issued in this state, a Taft-Hartley health and welfare fund, or a publicly funded program providing medical benefits on a nonindustrial basis.
 
 <p class="history">Added by Stats. 2012, Ch. 363, Sec. 64.   (SB 863)   Effective January 1, 2013.</p>
 
 <a id="sec-4903.07"></a>
 
-#### [4903.07.](../../../src/law/us-ca/LAB/4903.07.xml "LAB4903.07.20142174")
+#### [4903.07.](../../../src/law/us-ca/LAB/4903.07.xml "LAB4903.07.20142174") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.07.)
 
 (a) A lien claimant shall be entitled to an order or award for reimbursement from the employer of a lien filing fee or lien activation fee, together with interest at the rate allowed on civil judgments, only if all of the following conditions are satisfied:
 
@@ -7372,7 +7372,7 @@ The appeals board may determine, and allow as liens against any sum to be paid a
 
 <a id="sec-4903.1"></a>
 
-#### [4903.1.](../../../src/law/us-ca/LAB/4903.1.xml "LAB4903.1.20127121.5")
+#### [4903.1.](../../../src/law/us-ca/LAB/4903.1.xml "LAB4903.1.20127121.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.1.)
 
 (a) The appeals board or arbitrator, before issuing an award or approval of any compromise of claim, shall determine, on the basis of liens filed with it pursuant to [Section 4903.05][LAB 4903.05], whether any benefits have been paid or services provided by a health care provider, a health care service plan, a group disability policy, including a loss-of-income policy or a self-insured employee welfare benefit plan, and its award or approval shall provide for reimbursement for benefits paid or services provided under these plans as follows:
 
@@ -7396,7 +7396,7 @@ The appeals board may determine, and allow as liens against any sum to be paid a
 
 (2) The expense was incurred for services furnished while the employer failed or refused to furnish treatment as required by subdivision (c) of [Section 5402][LAB 5402].
 
-(3) The expense was necessarily incurred for an emergency medical condition, as defined by subdivision (b) of [Section 1317.1 of the Health and Safety Code][HSC 1317.1].
+(3) The expense was necessarily incurred for an emergency medical condition, as defined by subdivision (b) of Section 1317.1 of the Health and Safety Code.
 
 (c) The changes made to this section by Senate Bill 457 of the 2011–12 Regular Session do not modify in any way the rights or obligations of the following:
 
@@ -7410,7 +7410,7 @@ The appeals board may determine, and allow as liens against any sum to be paid a
 
 <a id="sec-4903.2"></a>
 
-#### [4903.2.](../../../src/law/us-ca/LAB/4903.2.xml "LAB4903.2.1983142108")
+#### [4903.2.](../../../src/law/us-ca/LAB/4903.2.xml "LAB4903.2.1983142108") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.2.)
 
 Where a lien claimant is reimbursed pursuant to subdivision (f) or (g) of [Section 4903][LAB 4903] or [Section 4903.1][LAB 4903.1], for benefits paid or services provided, the appeals board may award an attorney’s fee to the applicant’s attorney out of the lien claimant’s recovery if the appeals board determines that all of the following occurred:
 
@@ -7428,7 +7428,7 @@ The amount of the attorney’s fee out of the lien claimant’s recovery shall b
 
 <a id="sec-4903.3"></a>
 
-#### [4903.3.](../../../src/law/us-ca/LAB/4903.3.xml "LAB4903.3.19818949")
+#### [4903.3.](../../../src/law/us-ca/LAB/4903.3.xml "LAB4903.3.19818949") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.3.)
 
 The director, as administrator of the Uninsured Employers Fund, may, in his discretion, provide compensation, including medical treatment, from the Uninsured Employers Fund in cases to which the director is a party before the issuance of any award, if such compensation is not being provided to the applicant.
 
@@ -7438,7 +7438,7 @@ The appeals board shall determine and allow as a first lien against any sum to b
 
 <a id="sec-4903.4"></a>
 
-#### [4903.4.](../../../src/law/us-ca/LAB/4903.4.xml "LAB4903.4.20132876")
+#### [4903.4.](../../../src/law/us-ca/LAB/4903.4.xml "LAB4903.4.20132876") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.4.)
 
 (a) If a dispute arises concerning a lien for expenses incurred by or on behalf of the injured employee as provided by Article 2 (commencing with [Section 4600][LAB 4600]) of Chapter 2 of Part 2, the appeals board may resolve the dispute in a separate proceeding, which may include binding arbitration upon agreement of the employer, lien claimant, and the employee, if the employee remains a party to the dispute, according to the rules of practice and procedure.
 
@@ -7448,11 +7448,11 @@ The appeals board shall determine and allow as a first lien against any sum to b
 
 <a id="sec-4903.5"></a>
 
-#### [4903.5.](../../../src/law/us-ca/LAB/4903.5.xml "LAB4903.5.201236368")
+#### [4903.5.](../../../src/law/us-ca/LAB/4903.5.xml "LAB4903.5.201236368") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.5.)
 
 (a) A lien claim for expenses as provided in subdivision (b) of [Section 4903][LAB 4903] shall not be filed after three years from the date the services were provided, nor more than 18 months after the date the services were provided, if the services were provided on or after July 1, 2013.
 
-(b) Notwithstanding subdivision (a), any health care service plan licensed pursuant to [Section 1349 of the Health and Safety Code][HSC 1349], group disability insurer under a policy issued in this state pursuant to the provisions of [Section 10270.5 of the Insurance Code][INS 10270.5], self-insured employee welfare benefit plan issued in this state as defined in [Section 10121 of the Insurance Code][INS 10121], Taft-Hartley health and welfare fund, or publicly funded program providing medical benefits on a nonindustrial basis, may file a lien claim for expenses as provided in subdivision (b) of [Section 4903][LAB 4903] within 12 months after the entity first knew or in the exercise of reasonable diligence should have known that an industrial injury is being claimed, but in no event later than five years from the date the services were provided to the employee.
+(b) Notwithstanding subdivision (a), any health care service plan licensed pursuant to Section 1349 of the Health and Safety Code, group disability insurer under a policy issued in this state pursuant to the provisions of Section 10270.5 of the Insurance Code, self-insured employee welfare benefit plan issued in this state as defined in Section 10121 of the Insurance Code, Taft-Hartley health and welfare fund, or publicly funded program providing medical benefits on a nonindustrial basis, may file a lien claim for expenses as provided in subdivision (b) of [Section 4903][LAB 4903] within 12 months after the entity first knew or in the exercise of reasonable diligence should have known that an industrial injury is being claimed, but in no event later than five years from the date the services were provided to the employee.
 
 (c) The injured worker shall not be liable for any underlying obligation if a lien claim has not been filed and served within the allowable period. Except when the lien claimant is the applicant as provided in [Section 5501][LAB 5501] or as otherwise permitted by rules of practice and procedure adopted by the appeals board, a lien claimant shall not file a declaration of readiness to proceed in any case until the case-in-chief has been resolved.
 
@@ -7462,7 +7462,7 @@ The appeals board shall determine and allow as a first lien against any sum to b
 
 <a id="sec-4903.6"></a>
 
-#### [4903.6.](../../../src/law/us-ca/LAB/4903.6.xml "LAB4903.6.2023131144")
+#### [4903.6.](../../../src/law/us-ca/LAB/4903.6.xml "LAB4903.6.2023131144") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.6.)
 
 (a) Except as necessary to meet the requirements of [Section 4903.5][LAB 4903.5], a lien claim or application for adjudication shall not be filed or served under subdivision (b) of [Section 4903][LAB 4903] until both of the following have occurred:
 
@@ -7478,7 +7478,7 @@ The appeals board shall determine and allow as a first lien against any sum to b
 
 (c) A declaration of readiness to proceed shall not be filed for a lien under subdivision (b) of [Section 4903][LAB 4903] until the underlying case has been resolved or where the applicant chooses not to proceed with the applicant’s case.
 
-(d) With the exception of a lien for services provided by a physician as defined in [Section 3209.3][LAB 3209.3], a lien claimant shall not be entitled to any medical information, as defined in subdivision (i) of [Section 56.05 of the Civil Code][CIV 56.05], about an injured worker without prior written approval of the appeals board. Any order authorizing disclosure of medical information to a lien claimant other than a physician shall specify the information to be provided to the lien claimant and include a finding that the information is relevant to the proof of the matter for which the information is sought. The appeals board shall adopt reasonable regulations to ensure compliance with this section, and shall take any further steps as may be necessary to enforce the regulations, including, but not limited to, impositions of sanctions pursuant to [Section 5813][LAB 5813].
+(d) With the exception of a lien for services provided by a physician as defined in [Section 3209.3][LAB 3209.3], a lien claimant shall not be entitled to any medical information, as defined in subdivision (i) of Section 56.05 of the Civil Code, about an injured worker without prior written approval of the appeals board. Any order authorizing disclosure of medical information to a lien claimant other than a physician shall specify the information to be provided to the lien claimant and include a finding that the information is relevant to the proof of the matter for which the information is sought. The appeals board shall adopt reasonable regulations to ensure compliance with this section, and shall take any further steps as may be necessary to enforce the regulations, including, but not limited to, impositions of sanctions pursuant to [Section 5813][LAB 5813].
 
 (e) The prohibitions of this section do not apply to lien claims, applications for adjudication, or declarations of readiness to proceed filed by or on behalf of the employee, or to the filings by or on behalf of the employer.
 
@@ -7486,7 +7486,7 @@ The appeals board shall determine and allow as a first lien against any sum to b
 
 <a id="sec-4903.8"></a>
 
-#### [4903.8.](../../../src/law/us-ca/LAB/4903.8.xml "LAB4903.8.20168689")
+#### [4903.8.](../../../src/law/us-ca/LAB/4903.8.xml "LAB4903.8.20168689") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.8.)
 
 (a) (1) Any order or award for payment of a lien filed pursuant to subdivision (b) of [Section 4903][LAB 4903] shall be made for payment only to the person who was entitled to payment for the expenses as provided in subdivision (b) of [Section 4903][LAB 4903] at the time the expenses were incurred, who is the lien owner, and not to an assignee unless the person has ceased doing business in the capacity held at the time the expenses were incurred and has assigned all right, title, and interest in the remaining accounts receivable to the assignee.
 
@@ -7520,15 +7520,15 @@ The appeals board shall determine and allow as a first lien against any sum to b
 
 <a id="sec-4904"></a>
 
-#### [4904.](../../../src/law/us-ca/LAB/4904.xml "LAB4904.201236371")
+#### [4904.](../../../src/law/us-ca/LAB/4904.xml "LAB4904.201236371") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4904.)
 
 (a) If notice is given in writing to the insurer, or to the employer if uninsured, setting forth the nature and extent of any claim that is allowable as a lien in favor of the Employment Development Department, the claim is a lien against any amount thereafter payable as temporary or permanent disability compensation, subject to the determination of the amount and approval of the lien by the appeals board. When the Employment Development Department has served an insurer or employer with a lien claim, the insurer or employer shall notify the Employment Development Department, in writing, as soon as possible, but in no event later than 15 working days after commencing disability indemnity payments. When a lien has been served on an insurer or an employer by the Employment Development Department, the insurer or employer shall notify the Employment Development Department, in writing, within 10 working days of filing an application for adjudication, a stipulated award, or a compromise and release with the appeals board.
 
-(b) (1) In determining the amount of lien to be allowed for unemployment compensation disability benefits under subdivision (f) of [Section 4903][LAB 4903], the appeals board shall allow the lien in the amount of benefits which it finds were paid for the same day or days of disability for which an award of compensation for any permanent disability indemnity resulting solely from the same injury or illness or temporary disability indemnity, or both, is made and for which the employer has not reimbursed the Employment Development Department pursuant to [Section 2629.1 of the Unemployment Insurance Code][UIC 2629.1].
+(b) (1) In determining the amount of lien to be allowed for unemployment compensation disability benefits under subdivision (f) of [Section 4903][LAB 4903], the appeals board shall allow the lien in the amount of benefits which it finds were paid for the same day or days of disability for which an award of compensation for any permanent disability indemnity resulting solely from the same injury or illness or temporary disability indemnity, or both, is made and for which the employer has not reimbursed the Employment Development Department pursuant to Section 2629.1 of the Unemployment Insurance Code.
 
 (2) In determining the amount of lien to be allowed for unemployment compensation benefits and extended duration benefits under subdivision (g) of [Section 4903][LAB 4903], the appeals board shall allow the lien in the amount of benefits which it finds were paid for the same day or days for which an award of compensation for temporary total disability is made.
 
-(3) In determining the amount of lien to be allowed for family temporary disability insurance benefits under subdivision (h) of [Section 4903][LAB 4903], the appeals board shall allow the lien in the amount of benefits that it finds were paid for the same day or days for which an award of compensation for temporary total disability is made and for which the employer has not reimbursed the Employment Development Department pursuant to [Section 2629.1 of the Unemployment Insurance Code][UIC 2629.1].
+(3) In determining the amount of lien to be allowed for family temporary disability insurance benefits under subdivision (h) of [Section 4903][LAB 4903], the appeals board shall allow the lien in the amount of benefits that it finds were paid for the same day or days for which an award of compensation for temporary total disability is made and for which the employer has not reimbursed the Employment Development Department pursuant to Section 2629.1 of the Unemployment Insurance Code.
 
 (c) In the case of agreements for the compromise and release of a disputed claim for compensation, the applicant and defendant may propose to the appeals board, as part of the compromise and release agreement, an amount out of the settlement to be paid to any lien claimant claiming under subdivision (f), (g), or (h) of [Section 4903][LAB 4903]. If the lien claimant objects to the amount proposed for payment of its lien under a compromise and release settlement or stipulation, the appeals board shall determine the extent of the lien claimant’s entitlement to reimbursement on its lien and make and file findings on all facts involved in the controversy over this issue in accordance with [Section 5313][LAB 5313]. The appeals board may approve a compromise and release agreement or stipulation which proposes the disallowance of a lien, in whole or in part, only where there is proof of service upon the lien claimant by the defendant, not less than 15 days prior to the appeals board action, of all medical and rehabilitation documents and a copy of the proposed compromise and release agreement or stipulation. The determination of the appeals board, subject to petition for reconsideration and to the right of judicial review, as to the amount of lien allowed under subdivision (f), (g), or (h) of [Section 4903][LAB 4903], whether in connection with an award of compensation or the approval of a compromise and release agreement, shall be binding on the lien claimant, the applicant, and the defendant, insofar as the right to benefits paid under the Unemployment Insurance Code for which the lien was claimed. The appeals board may order the amount of any lien claim, as determined and allowed by it, to be paid directly to the person entitled, either in a lump sum or in installments.
 
@@ -7542,7 +7542,7 @@ The appeals board shall determine and allow as a first lien against any sum to b
 
 <a id="sec-4904.1"></a>
 
-#### [4904.1.](../../../src/law/us-ca/LAB/4904.1.xml "LAB4904.1.19571241")
+#### [4904.1.](../../../src/law/us-ca/LAB/4904.1.xml "LAB4904.1.19571241") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4904.1.)
 
 The payment of liens as provided in [Section 4904][LAB 4904], shall in no way affect the commencement of immediate payments on any balance of the award to the injured claimant where an installment payment for his disability has been determined.
 
@@ -7550,7 +7550,7 @@ The payment of liens as provided in [Section 4904][LAB 4904], shall in no way af
 
 <a id="sec-4905"></a>
 
-#### [4905.](../../../src/law/us-ca/LAB/4905.xml "LAB4905.201236372")
+#### [4905.](../../../src/law/us-ca/LAB/4905.xml "LAB4905.201236372") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4905.)
 
 Except with regard to liens as permitted by subdivision (b) of [Section 4903][LAB 4903], if it appears in any proceeding pending before the appeals board that a lien should be allowed if it had been duly requested by the party entitled thereto, the appeals board may, without any request for such lien having been made, order the payment of the claim to be made directly to the person entitled, in the same manner and with the same effect as though the lien had been regularly requested, and the award to such person shall constitute a lien against unpaid compensation due at the time of service of the award.
 
@@ -7558,7 +7558,7 @@ Except with regard to liens as permitted by subdivision (b) of [Section 4903][LA
 
 <a id="sec-4906"></a>
 
-#### [4906.](../../../src/law/us-ca/LAB/4906.xml "LAB4906.20168522")
+#### [4906.](../../../src/law/us-ca/LAB/4906.xml "LAB4906.20168522") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4906.)
 
 (a) A charge, claim, or agreement for the legal services or disbursements mentioned in subdivision (a) of [Section 4903][LAB 4903], or for the expense mentioned in subdivision (b) of [Section 4903][LAB 4903], is not enforceable, valid, or binding in excess of a reasonable amount. The appeals board may determine what constitutes a reasonable amount, but payment pursuant to subdivision (a) of [Section 4903][LAB 4903] or [Section 5710][LAB 5710] shall not be allowed for any services or expenses incurred prior to the filing of the disclosure form described in subdivision (e) with the appeals board and the sending of that form to the employer, or to the insurer or third-party administrator, if either is known, by the attorney.
 
@@ -7598,7 +7598,7 @@ Except with regard to liens as permitted by subdivision (b) of [Section 4903][LA
 
 <a id="sec-4907"></a>
 
-#### [4907.](../../../src/law/us-ca/LAB/4907.xml "LAB4907.201236373")
+#### [4907.](../../../src/law/us-ca/LAB/4907.xml "LAB4907.201236373") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4907.)
 
 (a) The privilege of any person, except attorneys admitted to practice in the Supreme Court of the state, to appear in any proceeding as a representative of any party before the appeals board, or any of its workers’ compensation administrative law judges, may, after a hearing, be removed, denied, or suspended by the appeals board for either of the following:
 
@@ -7612,7 +7612,7 @@ Except with regard to liens as permitted by subdivision (b) of [Section 4903][LA
 
 <a id="sec-4908"></a>
 
-#### [4908.](../../../src/law/us-ca/LAB/4908.xml "LAB4908.1939649")
+#### [4908.](../../../src/law/us-ca/LAB/4908.xml "LAB4908.1939649") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4908.)
 
 A claim for compensation for the injury or death of any employee, or any award or judgment entered thereon, has the same preference over the other debts of the employer, or his estate and of the insurer which is given by the law to claims for wages. Such preference is for the entire amount of the compensation to be paid. This section shall not impair the lien of any previous award.
 
@@ -7620,7 +7620,7 @@ A claim for compensation for the injury or death of any employee, or any award o
 
 <a id="sec-4909"></a>
 
-#### [4909.](../../../src/law/us-ca/LAB/4909.xml "LAB4909.19651513")
+#### [4909.](../../../src/law/us-ca/LAB/4909.xml "LAB4909.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4909.)
 
 Any payment, allowance, or benefit received by the injured employee during the period of his incapacity, or by his dependents in the event of his death, which by the terms of this division was not then due and payable or when there is any dispute or question concerning the right to compensation, shall not, in the absence of any agreement, be an admission of liability for compensation on the part of the employer, but any such payment, allowance, or benefit may be taken into account by the appeals board in fixing the amount of the compensation to be paid. The acceptance of any such payment, allowance, or benefit shall not operate as a waiver of any right or claim which the employee or his dependents has against the employer.
 
@@ -7628,7 +7628,7 @@ Any payment, allowance, or benefit received by the injured employee during the p
 
 <a id="sec-4909.1"></a>
 
-#### [4909.1.](../../../src/law/us-ca/LAB/4909.1.xml "LAB4909.1.198812333")
+#### [4909.1.](../../../src/law/us-ca/LAB/4909.1.xml "LAB4909.1.198812333") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4909.1.)
 
 Authorized representatives of the Department of Corrections, and the Department of the Youth Authority may request the State Compensation Insurance Fund to provide any payment, allowance, or benefit as described in [Section 4909][LAB 4909]. When requested by an authorized representative, the State Compensation Insurance Fund shall administer the benefits in a timely fashion.
 
@@ -7642,7 +7642,7 @@ Authorized representatives of the Department of Corrections, and the Department 
 
 <a id="sec-5000"></a>
 
-#### [5000.](../../../src/law/us-ca/LAB/5000.xml "LAB5000.193790")
+#### [5000.](../../../src/law/us-ca/LAB/5000.xml "LAB5000.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5000.)
 
 No contract, rule, or regulation shall exempt the employer from liability for the compensation fixed by this division, but nothing in this division shall:
 
@@ -7654,7 +7654,7 @@ No contract, rule, or regulation shall exempt the employer from liability for th
 
 <a id="sec-5001"></a>
 
-#### [5001.](../../../src/law/us-ca/LAB/5001.xml "LAB5001.19651513")
+#### [5001.](../../../src/law/us-ca/LAB/5001.xml "LAB5001.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5001.)
 
 Compensation is the measure of the responsibility which the employer has assumed for injuries or deaths which occur to employees in his employment when subject to this division. No release of liability or compromise agreement is valid unless it is approved by the appeals board or referee.
 
@@ -7662,7 +7662,7 @@ Compensation is the measure of the responsibility which the employer has assumed
 
 <a id="sec-5002"></a>
 
-#### [5002.](../../../src/law/us-ca/LAB/5002.xml "LAB5002.19651513")
+#### [5002.](../../../src/law/us-ca/LAB/5002.xml "LAB5002.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5002.)
 
 A copy of the release or compromise agreement signed by both parties shall forthwith be filed with the appeals board. Upon filing with and approval by the appeals board, it may, without notice, of its own motion or on the application of either party, enter its award based upon the release or compromise agreement.
 
@@ -7670,7 +7670,7 @@ A copy of the release or compromise agreement signed by both parties shall forth
 
 <a id="sec-5003"></a>
 
-#### [5003.](../../../src/law/us-ca/LAB/5003.xml "LAB5003.19671721")
+#### [5003.](../../../src/law/us-ca/LAB/5003.xml "LAB5003.19671721") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5003.)
 
 Every release or compromise agreement shall be in writing and duly executed, and the signature of the employee or other beneficiary shall be attested by two disinterested witnesses or acknowledged before a notary public. The document shall specify:
 
@@ -7690,7 +7690,7 @@ Every release or compromise agreement shall be in writing and duly executed, and
 
 <a id="sec-5004"></a>
 
-#### [5004.](../../../src/law/us-ca/LAB/5004.xml "LAB5004.193790")
+#### [5004.](../../../src/law/us-ca/LAB/5004.xml "LAB5004.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5004.)
 
 In case of death there shall also be stated in the release or compromise agreement:
 
@@ -7710,7 +7710,7 @@ In case of death there shall also be stated in the release or compromise agreeme
 
 <a id="sec-5005"></a>
 
-#### [5005.](../../../src/law/us-ca/LAB/5005.xml "LAB5005.19741164")
+#### [5005.](../../../src/law/us-ca/LAB/5005.xml "LAB5005.19741164") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5005.)
 
 In any case involving a claim of occupational disease or cumulative injury, as set forth in [Section 5500.5][LAB 5500.5], the employee and any employer, or any insurance carrier for any employer, may enter into a compromise and release agreement settling either all or any part of the employee’s claim, including a part of his claim against any employer. Such compromise and release agreement, upon approval by the appeals board or a referee, shall be a total release as to such employer or insurance carrier for the portion or portions of the claim released, but shall not constitute a bar to a recovery from any one or all of the remaining employers or insurance carriers for the periods of exposure not so released.
 
@@ -7722,7 +7722,7 @@ In approving a compromise and release agreement under this section, the appeals 
 
 <a id="sec-5006"></a>
 
-#### [5006.](../../../src/law/us-ca/LAB/5006.xml "LAB5006.19951581")
+#### [5006.](../../../src/law/us-ca/LAB/5006.xml "LAB5006.19951581") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5006.)
 
 A determination of facts by the appeals board under this chapter has no collateral estoppel effect on a subsequent criminal prosecution and does not preclude litigation of those same facts in the criminal proceeding.
 
@@ -7736,7 +7736,7 @@ A determination of facts by the appeals board under this chapter has no collater
 
 <a id="sec-5100"></a>
 
-#### [5100.](../../../src/law/us-ca/LAB/5100.xml "LAB5100.198210151")
+#### [5100.](../../../src/law/us-ca/LAB/5100.xml "LAB5100.198210151") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5100.)
 
 At the time of making its award, or at any time thereafter, the appeals board, on its own motion either upon notice, or upon application of either party with due notice to the other, may commute the compensation payable under this division to a lump sum and order it to be paid forthwith or at some future time if any of the following conditions appear:
 
@@ -7752,7 +7752,7 @@ At the time of making its award, or at any time thereafter, the appeals board, o
 
 <a id="sec-5100.5"></a>
 
-#### [5100.5.](../../../src/law/us-ca/LAB/5100.5.xml "LAB5100.5.19651513")
+#### [5100.5.](../../../src/law/us-ca/LAB/5100.5.xml "LAB5100.5.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5100.5.)
 
 Notwithstanding the provisions of [Section 5100][LAB 5100], the appeals board shall not commute the compensation payable under this division to a lump sum when such compensation is payable under [Section 4751 of the Labor Code][LAB 4751].
 
@@ -7760,7 +7760,7 @@ Notwithstanding the provisions of [Section 5100][LAB 5100], the appeals board sh
 
 <a id="sec-5100.6"></a>
 
-#### [5100.6.](../../../src/law/us-ca/LAB/5100.6.xml "LAB5100.6.19985242")
+#### [5100.6.](../../../src/law/us-ca/LAB/5100.6.xml "LAB5100.6.19985242") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5100.6.)
 
 Notwithstanding the provisions of [Section 5100][LAB 5100], the appeals board shall not permit the commutation or settlement of prospective compensation or indemnity payments or other benefits to which the employee is entitled under vocational rehabilitation.
 
@@ -7768,7 +7768,7 @@ Notwithstanding the provisions of [Section 5100][LAB 5100], the appeals board sh
 
 <a id="sec-5101"></a>
 
-#### [5101.](../../../src/law/us-ca/LAB/5101.xml "LAB5101.19651513")
+#### [5101.](../../../src/law/us-ca/LAB/5101.xml "LAB5101.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5101.)
 
 The amount of the lump sum shall be determined as follows:
 
@@ -7780,7 +7780,7 @@ The amount of the lump sum shall be determined as follows:
 
 <a id="sec-5102"></a>
 
-#### [5102.](../../../src/law/us-ca/LAB/5102.xml "LAB5102.19651513")
+#### [5102.](../../../src/law/us-ca/LAB/5102.xml "LAB5102.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5102.)
 
 The appeals board may order the lump sum paid directly to the injured employee or his dependents, or deposited with any savings bank or trust company authorized to transact business in this state, which agrees to accept the same as a deposit bearing interest; or the appeals board may order the lump sum deposited with the State Compensation Insurance Fund. Any lump sum so deposited, together with all interest derived therefrom, shall thereafter be held in trust for the injured employee, or in the event of his death, for his dependents. In the event of the employee’s death, his dependents shall have no further recourse against the employer under this chapter.
 
@@ -7788,7 +7788,7 @@ The appeals board may order the lump sum paid directly to the injured employee o
 
 <a id="sec-5103"></a>
 
-#### [5103.](../../../src/law/us-ca/LAB/5103.xml "LAB5103.19651513")
+#### [5103.](../../../src/law/us-ca/LAB/5103.xml "LAB5103.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5103.)
 
 Payments from the lump sum so deposited shall be made by the trustee only in the amounts and at the time fixed by order of the appeals board and until the lump sum and interest thereon are exhausted.
 
@@ -7796,7 +7796,7 @@ Payments from the lump sum so deposited shall be made by the trustee only in the
 
 <a id="sec-5104"></a>
 
-#### [5104.](../../../src/law/us-ca/LAB/5104.xml "LAB5104.193790")
+#### [5104.](../../../src/law/us-ca/LAB/5104.xml "LAB5104.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5104.)
 
 In the appointment of the trustee, preference may be given to the choice of the injured employee or his dependents.
 
@@ -7804,7 +7804,7 @@ In the appointment of the trustee, preference may be given to the choice of the 
 
 <a id="sec-5105"></a>
 
-#### [5105.](../../../src/law/us-ca/LAB/5105.xml "LAB5105.19651513")
+#### [5105.](../../../src/law/us-ca/LAB/5105.xml "LAB5105.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5105.)
 
 Upon the payment of a lump sum, the employer shall present to the appeals board a proper receipt evidencing the same, executed either by the injured employee or his dependents, or by the trustee. The appeals board shall thereupon issue its certificate in proper form evidencing such payment. Such certificate, upon filing with the clerk of the superior court in which any judgment upon an award has been entered, operates as a satisfaction of the award and fully discharges the employer from any further liability on account thereof.
 
@@ -7812,7 +7812,7 @@ Upon the payment of a lump sum, the employer shall present to the appeals board 
 
 <a id="sec-5106"></a>
 
-#### [5106.](../../../src/law/us-ca/LAB/5106.xml "LAB5106.19872023")
+#### [5106.](../../../src/law/us-ca/LAB/5106.xml "LAB5106.19872023") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5106.)
 
 The appeals board shall, upon the request of the Director of Industrial Relations, where the employer is uninsured and the installments of compensation awarded are to be paid in the future, determine the present worth of the future payments, discounted at the rate of 3 percent per annum, and order the present worth paid into the Uninsured Employers Fund, which fund shall thereafter pay to the beneficiaries of the award the future payments as they become due.
 
@@ -7826,7 +7826,7 @@ The appeals board shall, upon the request of the Director of Industrial Relation
 
 <a id="sec-5270"></a>
 
-### [5270.](../../../src/law/us-ca/LAB/5270.xml "LAB5270.1990155049")
+### [5270.](../../../src/law/us-ca/LAB/5270.xml "LAB5270.1990155049") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5270.)
 
 This part shall not apply in cases where an injured employee or dependent is involved unless the employee or dependent is represented by an attorney.
 
@@ -7834,7 +7834,7 @@ This part shall not apply in cases where an injured employee or dependent is inv
 
 <a id="sec-5270.5"></a>
 
-### [5270.5.](../../../src/law/us-ca/LAB/5270.5.xml "LAB5270.5.198989244")
+### [5270.5.](../../../src/law/us-ca/LAB/5270.5.xml "LAB5270.5.198989244") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5270.5.)
 
 (a) The presiding workers’ compensation judge at each district office shall prepare a list of all eligible attorneys who apply to be placed on the list of eligible arbitrators. Attorneys are eligible to become arbitrators if they are active members of the California State Bar Association and are one of the following:
 
@@ -7852,7 +7852,7 @@ This part shall not apply in cases where an injured employee or dependent is inv
 
 <a id="sec-5271"></a>
 
-### [5271.](../../../src/law/us-ca/LAB/5271.xml "LAB5271.1990155050")
+### [5271.](../../../src/law/us-ca/LAB/5271.xml "LAB5271.1990155050") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5271.)
 
 (a) The parties to a dispute submitted for arbitration may select any eligible attorney from the list prepared by the presiding workers’ compensation judge to serve as arbitrator. However, when the disputed issue involves insurance coverage, the parties may select any attorney as arbitrator upon agreement of the parties.
 
@@ -7868,7 +7868,7 @@ This part shall not apply in cases where an injured employee or dependent is inv
 
 <a id="sec-5272"></a>
 
-### [5272.](../../../src/law/us-ca/LAB/5272.xml "LAB5272.1990155051")
+### [5272.](../../../src/law/us-ca/LAB/5272.xml "LAB5272.1990155051") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5272.)
 
 Arbitrators shall have all of the statutory and regulatory duties and responsibilities of a workers’ compensation judge, as set forth in Chapter 1 (commencing with [Section 5300][LAB 5300]) of Part 4, except for the following:
 
@@ -7880,7 +7880,7 @@ Arbitrators shall have all of the statutory and regulatory duties and responsibi
 
 <a id="sec-5273"></a>
 
-### [5273.](../../../src/law/us-ca/LAB/5273.xml "LAB5273.1990155052")
+### [5273.](../../../src/law/us-ca/LAB/5273.xml "LAB5273.1990155052") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5273.)
 
 (a) In disputes between an employee and an employer, the employer shall pay all costs related to the arbitration proceeding, including use of facilities, hearing reporter per diems and transcript costs.
 
@@ -7898,7 +7898,7 @@ Arbitrators shall have all of the statutory and regulatory duties and responsibi
 
 <a id="sec-5275"></a>
 
-### [5275.](../../../src/law/us-ca/LAB/5275.xml "LAB5275.2002670.5")
+### [5275.](../../../src/law/us-ca/LAB/5275.xml "LAB5275.2002670.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5275.)
 
 (a) Disputes involving the following issues shall be submitted for arbitration:
 
@@ -7912,7 +7912,7 @@ Arbitrators shall have all of the statutory and regulatory duties and responsibi
 
 <a id="sec-5276"></a>
 
-### [5276.](../../../src/law/us-ca/LAB/5276.xml "LAB5276.198989244")
+### [5276.](../../../src/law/us-ca/LAB/5276.xml "LAB5276.198989244") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5276.)
 
 (a) Arbitration proceedings may commence at any place and time agreed upon by all parties.
 
@@ -7924,7 +7924,7 @@ Arbitrators shall have all of the statutory and regulatory duties and responsibi
 
 <a id="sec-5277"></a>
 
-### [5277.](../../../src/law/us-ca/LAB/5277.xml "LAB5277.2006538490")
+### [5277.](../../../src/law/us-ca/LAB/5277.xml "LAB5277.2006538490") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5277.)
 
 (a) The arbitrator’s findings and award shall be served on all parties within 30 days of submission of the case for decision.
 
@@ -7942,7 +7942,7 @@ Arbitrators shall have all of the statutory and regulatory duties and responsibi
 
 <a id="sec-5278"></a>
 
-### [5278.](../../../src/law/us-ca/LAB/5278.xml "LAB5278.199593875")
+### [5278.](../../../src/law/us-ca/LAB/5278.xml "LAB5278.199593875") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5278.)
 
 (a) No disclosure of any offers of settlement made by any party shall be made to the arbitrator prior to the filing of the award.
 
@@ -7964,7 +7964,7 @@ Arbitrators shall have all of the statutory and regulatory duties and responsibi
 
 <a id="sec-5300"></a>
 
-#### [5300.](../../../src/law/us-ca/LAB/5300.xml "LAB5300.1994146152")
+#### [5300.](../../../src/law/us-ca/LAB/5300.xml "LAB5300.1994146152") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5300.)
 
 All the following proceedings shall be instituted before the appeals board and not elsewhere, except as otherwise provided in Division 4:
 
@@ -7984,7 +7984,7 @@ All the following proceedings shall be instituted before the appeals board and n
 
 <a id="sec-5301"></a>
 
-#### [5301.](../../../src/law/us-ca/LAB/5301.xml "LAB5301.19651513")
+#### [5301.](../../../src/law/us-ca/LAB/5301.xml "LAB5301.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5301.)
 
 The appeals board is vested with full power, authority and jurisdiction to try and determine finally all the matters specified in [Section 5300][LAB 5300] subject only to the review by the courts as specified in this division.
 
@@ -7992,7 +7992,7 @@ The appeals board is vested with full power, authority and jurisdiction to try a
 
 <a id="sec-5302"></a>
 
-#### [5302.](../../../src/law/us-ca/LAB/5302.xml "LAB5302.19651513")
+#### [5302.](../../../src/law/us-ca/LAB/5302.xml "LAB5302.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5302.)
 
 All orders, rules, findings, decisions, and awards of the appeals board shall be prima facie lawful and conclusively presumed to be reasonable and lawful, until and unless they are modified or set aside by the appeals board or upon a review by the courts within the time and in the manner specified in this division.
 
@@ -8000,7 +8000,7 @@ All orders, rules, findings, decisions, and awards of the appeals board shall be
 
 <a id="sec-5303"></a>
 
-#### [5303.](../../../src/law/us-ca/LAB/5303.xml "LAB5303.19684")
+#### [5303.](../../../src/law/us-ca/LAB/5303.xml "LAB5303.19684") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5303.)
 
 There is but one cause of action for each injury coming within the provisions of this division. All claims brought for medical expense, disability payments, death benefits, burial expense, liens, or any other matter arising out of such injury may, in the discretion of the appeals board, be joined in the same proceeding at any time; provided, however, that no injury, whether specific or cumulative, shall, for any purpose whatsoever, merge into or form a part of another injury; nor shall any award based on a cumulative injury include disability caused by any specific injury or by any other cumulative injury causing or contributing to the existing disability, need for medical treatment or death.
 
@@ -8008,7 +8008,7 @@ There is but one cause of action for each injury coming within the provisions of
 
 <a id="sec-5304"></a>
 
-#### [5304.](../../../src/law/us-ca/LAB/5304.xml "LAB5304.19651513")
+#### [5304.](../../../src/law/us-ca/LAB/5304.xml "LAB5304.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5304.)
 
 The appeals board has jurisdiction over any controversy relating to or arising out of Sections 4600 to 4605 inclusive, unless an express agreement fixing the amounts to be paid for medical, surgical or hospital treatment as such treatment is described in those sections has been made between the persons or institutions rendering such treatment and the employer or insurer.
 
@@ -8016,7 +8016,7 @@ The appeals board has jurisdiction over any controversy relating to or arising o
 
 <a id="sec-5305"></a>
 
-#### [5305.](../../../src/law/us-ca/LAB/5305.xml "LAB5305.2002671")
+#### [5305.](../../../src/law/us-ca/LAB/5305.xml "LAB5305.2002671") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5305.)
 
 The Division of Workers’ Compensation, including the administrative director, and the appeals board have jurisdiction over all controversies arising out of injuries suffered outside the territorial limits of this state in those cases where the injured employee is a resident of this state at the time of the injury and the contract of hire was made in this state. Any employee described by this section, or his or her dependents, shall be entitled to the compensation or death benefits provided by this division.
 
@@ -8024,7 +8024,7 @@ The Division of Workers’ Compensation, including the administrative director, 
 
 <a id="sec-5306"></a>
 
-#### [5306.](../../../src/law/us-ca/LAB/5306.xml "LAB5306.19651513")
+#### [5306.](../../../src/law/us-ca/LAB/5306.xml "LAB5306.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5306.)
 
 The death of an employer subsequent to the sustaining of an injury by an employee shall not impair the right of the employee to proceed before the appeals board against the estate of the employer, and the failure of the employee or his dependents to cause the claim to be presented to the executor or administrator of the estate shall not in any way bar or suspend such right.
 
@@ -8032,7 +8032,7 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 <a id="sec-5307"></a>
 
-#### [5307.](../../../src/law/us-ca/LAB/5307.xml "LAB5307.201155911")
+#### [5307.](../../../src/law/us-ca/LAB/5307.xml "LAB5307.201155911") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.)
 
 (a) The appeals board may, by an order signed by four members, do all of the following:
 
@@ -8050,9 +8050,9 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 <a id="sec-5307.1"></a>
 
-#### [5307.1.](../../../src/law/us-ca/LAB/5307.1.xml "LAB5307.1.201236374")
+#### [5307.1.](../../../src/law/us-ca/LAB/5307.1.xml "LAB5307.1.201236374") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.1.)
 
-(a) (1) The administrative director, after public hearings, shall adopt and revise periodically an official medical fee schedule that shall establish reasonable maximum fees paid for medical services other than physician services, drugs and pharmacy services, health care facility fees, home health care, and all other treatment, care, services, and goods described in [Section 4600][LAB 4600] and provided pursuant to this section. Except for physician services, all fees shall be in accordance with the fee-related structure and rules of the relevant Medicare and Medi-Cal payment systems, provided that employer liability for medical treatment, including issues of reasonableness, necessity, frequency, and duration, shall be determined in accordance with [Section 4600][LAB 4600]. Commencing January 1, 2004, and continuing until the time the administrative director has adopted an official medical fee schedule in accordance with the fee-related structure and rules of the relevant Medicare payment systems, except for the components listed in subdivision (j), maximum reasonable fees shall be 120 percent of the estimated aggregate fees prescribed in the relevant Medicare payment system for the same class of services before application of the inflation factors provided in subdivision (g), except that for pharmacy services and drugs that are not otherwise covered by a Medicare fee schedule payment for facility services, the maximum reasonable fees shall be 100 percent of fees prescribed in the relevant Medi-Cal payment system. Upon adoption by the administrative director of an official medical fee schedule pursuant to this section, the maximum reasonable fees paid shall not exceed 120 percent of estimated aggregate fees prescribed in the Medicare payment system for the same class of services before application of the inflation factors provided in subdivision (g). Pharmacy services and drugs shall be subject to the requirements of this section, whether furnished through a pharmacy or dispensed directly by the practitioner pursuant to subdivision (b) of [Section 4024 of the Business and Professions Code][BPC 4024].
+(a) (1) The administrative director, after public hearings, shall adopt and revise periodically an official medical fee schedule that shall establish reasonable maximum fees paid for medical services other than physician services, drugs and pharmacy services, health care facility fees, home health care, and all other treatment, care, services, and goods described in [Section 4600][LAB 4600] and provided pursuant to this section. Except for physician services, all fees shall be in accordance with the fee-related structure and rules of the relevant Medicare and Medi-Cal payment systems, provided that employer liability for medical treatment, including issues of reasonableness, necessity, frequency, and duration, shall be determined in accordance with [Section 4600][LAB 4600]. Commencing January 1, 2004, and continuing until the time the administrative director has adopted an official medical fee schedule in accordance with the fee-related structure and rules of the relevant Medicare payment systems, except for the components listed in subdivision (j), maximum reasonable fees shall be 120 percent of the estimated aggregate fees prescribed in the relevant Medicare payment system for the same class of services before application of the inflation factors provided in subdivision (g), except that for pharmacy services and drugs that are not otherwise covered by a Medicare fee schedule payment for facility services, the maximum reasonable fees shall be 100 percent of fees prescribed in the relevant Medi-Cal payment system. Upon adoption by the administrative director of an official medical fee schedule pursuant to this section, the maximum reasonable fees paid shall not exceed 120 percent of estimated aggregate fees prescribed in the Medicare payment system for the same class of services before application of the inflation factors provided in subdivision (g). Pharmacy services and drugs shall be subject to the requirements of this section, whether furnished through a pharmacy or dispensed directly by the practitioner pursuant to subdivision (b) of Section 4024 of the Business and Professions Code.
 
 (2) (A) The administrative director, after public hearings, shall adopt and review periodically an official medical fee schedule based on the resource-based relative value scale for physician services and nonphysician practitioner services, as defined by the administrative director, provided that all of the following apply:
 
@@ -8106,13 +8106,13 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 (6) For the purposes of this subdivision, the following definitions apply:
 
-(A) “Administer” or “administered” has the meaning defined by [Section 4016 of the Business and Professions Code][BPC 4016].
+(A) “Administer” or “administered” has the meaning defined by Section 4016 of the Business and Professions Code.
 
 (B) “Compounded drug product” means any drug product subject to Article 4.5 (commencing with [Section 1735][LAB 1735]) of Division 17 of Title 16 of the California Code of Regulations or other regulation adopted by the State Board of Pharmacy to govern the practice of compounding.
 
-(C) “Dispensed” means furnished to or for a patient as contemplated by [Section 4024 of the Business and Professions Code][BPC 4024] and does not include “administered.”
+(C) “Dispensed” means furnished to or for a patient as contemplated by Section 4024 of the Business and Professions Code and does not include “administered.”
 
-(D) “Dangerous drug” and “dangerous device” have the meanings defined by [Section 4022 of the Business and Professions Code][BPC 4022].
+(D) “Dangerous drug” and “dangerous device” have the meanings defined by Section 4022 of the Business and Professions Code.
 
 (E) “Documented paid cost” means the unit price paid for the specific product or for each component used in the product as documented by invoices, proof of payment, and inventory records as applicable, or as documented in accordance with regulations that may be adopted by the administrative director, net of rebates, discounts, and any other immediate or anticipated cost adjustments.
 
@@ -8134,7 +8134,7 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 (B) The update factors contained in clauses (i) and (ii) of subparagraph (A) shall be applied beginning with the first update in the Medicare fee schedule payment amounts after December 31, 2003, and the adjustment factor in clause (iii) of subparagraph (A) shall be applied beginning with the first update in the Medicare fee schedule payment amounts after December 31, 2012.
 
-(C) The maximum reasonable fees paid for pharmacy services and drugs shall not include any reductions in the relevant Medi-Cal payment system implemented pursuant to [Section 14105.192 of the Welfare and Institutions Code][WIC 14105.192].
+(C) The maximum reasonable fees paid for pharmacy services and drugs shall not include any reductions in the relevant Medi-Cal payment system implemented pursuant to Section 14105.192 of the Welfare and Institutions Code.
 
 (2) The administrative director shall determine the effective date of the changes, and shall issue an order, exempt from Sections 5307.3 and 5307.4 and the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), informing the public of the changes and their effective date. All orders issued pursuant to this paragraph shall be published on the Internet Web site of the Division of Workers’ Compensation.
 
@@ -8164,7 +8164,7 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 (k) Except as revised by the administrative director, the official medical fee schedule rates for physician services in effect on December 31, 2012, shall remain in effect until January 1, 2014.
 
-(l) Notwithstanding subdivision (a), any explicit reductions in the Medi-Cal fee schedule for pharmacy services and drugs to meet the budgetary targets provided in [Section 14105.192 of the Welfare and Institutions Code][WIC 14105.192] shall not be reflected in the official medical fee schedule.
+(l) Notwithstanding subdivision (a), any explicit reductions in the Medi-Cal fee schedule for pharmacy services and drugs to meet the budgetary targets provided in Section 14105.192 of the Welfare and Institutions Code shall not be reflected in the official medical fee schedule.
 
 (m) On or before July 1, 2013, the administrative director shall adopt a regulation specifying an additional reimbursement for MS-DRGs Medicare Severity Diagnostic Related Groups (MS-DRGs) 028, 029, 030, 453, 454, 455, and 456 to ensure that the aggregate reimbursement is sufficient to cover costs, including the implantable medical device, hardware, and instrumentation. This regulation shall be repealed as of January 1, 2014, unless extended by the administrative director.
 
@@ -8172,17 +8172,17 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 <a id="sec-5307.11"></a>
 
-#### [5307.11.](../../../src/law/us-ca/LAB/5307.11.xml "LAB5307.11.20012521")
+#### [5307.11.](../../../src/law/us-ca/LAB/5307.11.xml "LAB5307.11.20012521") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.11.)
 
-A health care provider or health facility licensed pursuant to [Section 1250 of the Health and Safety Code][HSC 1250], and a contracting agent, employer, or carrier may contract for reimbursement rates different from those in the fee schedule adopted and revised pursuant to [Section 5307.1][LAB 5307.1]. When a health care provider or health facility licensed pursuant to [Section 1250 of the Health and Safety Code][HSC 1250], and a contracting agent, employer, or carrier contract for reimbursement rates different from those in the fee schedule, the medical fee schedule for that health care provider or health facility licensed pursuant to [Section 1250 of the Health and Safety Code][HSC 1250] shall not apply to the contracted reimbursement rates. Except as provided in subdivision (b) of [Section 5307.1][LAB 5307.1], the official medical fee schedule shall establish maximum reimbursement rates for all medical services for injuries subject to this division provided by a health care provider or health care facility licensed pursuant to [Section 1250 of the Health and Safety Code][HSC 1250] other than those specified in contracts subject to this section.
+A health care provider or health facility licensed pursuant to Section 1250 of the Health and Safety Code, and a contracting agent, employer, or carrier may contract for reimbursement rates different from those in the fee schedule adopted and revised pursuant to [Section 5307.1][LAB 5307.1]. When a health care provider or health facility licensed pursuant to Section 1250 of the Health and Safety Code, and a contracting agent, employer, or carrier contract for reimbursement rates different from those in the fee schedule, the medical fee schedule for that health care provider or health facility licensed pursuant to Section 1250 of the Health and Safety Code shall not apply to the contracted reimbursement rates. Except as provided in subdivision (b) of [Section 5307.1][LAB 5307.1], the official medical fee schedule shall establish maximum reimbursement rates for all medical services for injuries subject to this division provided by a health care provider or health care facility licensed pursuant to Section 1250 of the Health and Safety Code other than those specified in contracts subject to this section.
 
 <p class="history">Added by Stats. 2001, Ch. 252, Sec. 1.   Effective January 1, 2002.</p>
 
 <a id="sec-5307.12"></a>
 
-#### [5307.12.](../../../src/law/us-ca/LAB/5307.12.xml "LAB5307.12.20196479")
+#### [5307.12.](../../../src/law/us-ca/LAB/5307.12.xml "LAB5307.12.20196479") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.12.)
 
-(a) If a health care provider or health facility, licensed pursuant to [Section 1250 of the Health and Safety Code][HSC 1250], and an entity that provides physician network services, as defined in subdivision (b) of [Section 4616.5][LAB 4616.5], or an entity that provides ancillary network services, as defined in subdivision (c) of [Section 4616.5][LAB 4616.5], contract for a reimbursement rate that is more than 20 percent below the official medical fee schedule, excluding goods and pharmaceuticals, the entity that provides physician or ancillary network services shall provide the payor with a written disclosure, on a form promulgated by the administrative director, of the reimbursement amount paid to the provider.
+(a) If a health care provider or health facility, licensed pursuant to Section 1250 of the Health and Safety Code, and an entity that provides physician network services, as defined in subdivision (b) of [Section 4616.5][LAB 4616.5], or an entity that provides ancillary network services, as defined in subdivision (c) of [Section 4616.5][LAB 4616.5], contract for a reimbursement rate that is more than 20 percent below the official medical fee schedule, excluding goods and pharmaceuticals, the entity that provides physician or ancillary network services shall provide the payor with a written disclosure, on a form promulgated by the administrative director, of the reimbursement amount paid to the provider.
 
 (b) Before providing the disclosure required pursuant to subdivision (a), the entity that provides physician or ancillary network services may require the payor to sign a nondisclosure agreement with the entity that provides physician or ancillary network services agreeing to maintain the confidentiality of the disclosed information.
 
@@ -8196,7 +8196,7 @@ A health care provider or health facility licensed pursuant to [Section 1250 of 
 
 <a id="sec-5307.2"></a>
 
-#### [5307.2.](../../../src/law/us-ca/LAB/5307.2.xml "LAB5307.2.20081931")
+#### [5307.2.](../../../src/law/us-ca/LAB/5307.2.xml "LAB5307.2.20081931") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.2.)
 
 The administrative director shall contract with an independent consulting firm, to the extent permitted by state law, to perform an annual study of access to medical treatment for injured workers. The study shall analyze whether there is adequate access to quality health care and products, including prescription drugs and pharmacy services, for injured workers and make recommendations to ensure continued access. If the administrative director determines, based on this study, that there is insufficient access to quality health care or products for injured workers, including access to prescription drugs and pharmacy services, the administrative director may make appropriate adjustments to medical, prescription drugs and pharmacy services, and facilities’ fees. When there has been a determination that substantial access problems exist, the administrative director may, in accordance with the notification and hearing requirements of [Section 5307.1][LAB 5307.1], adopt fees in excess of 120 percent of the applicable Medicare payment system fee, or in excess of 100 percent of the fees prescribed in the relevant Medi-Cal payment system, for the applicable services or products.
 
@@ -8204,7 +8204,7 @@ The administrative director shall contract with an independent consulting firm, 
 
 <a id="sec-5307.27"></a>
 
-#### [5307.27.](../../../src/law/us-ca/LAB/5307.27.xml "LAB5307.27.201686810")
+#### [5307.27.](../../../src/law/us-ca/LAB/5307.27.xml "LAB5307.27.201686810") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.27.)
 
 (a) The administrative director, in consultation with the Commission on Health and Safety and Workers’ Compensation, shall adopt, after public hearings, a medical treatment utilization schedule, that shall incorporate the evidence-based, peer-reviewed, nationally recognized standards of care recommended by the commission pursuant to [Section 77.5][LAB 77.5], and that shall address, at a minimum, the frequency, duration, intensity, and appropriateness of all treatment procedures and modalities commonly performed in workers’ compensation cases. Evidence-based updates to the utilization schedule shall be made through an order exempt from Sections 5307.3 and 5307.4, and the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), but the administrative director shall allow at least a 30-day period for public comment and a public hearing. The administrative director shall provide responses to submitted comments prior to the effective date of the updates. All orders issued pursuant to this subdivision shall be published on the Internet Web site of the Division of Workers’ Compensation.
 
@@ -8218,7 +8218,7 @@ The administrative director shall contract with an independent consulting firm, 
 
 <a id="sec-5307.28"></a>
 
-#### [5307.28.](../../../src/law/us-ca/LAB/5307.28.xml "LAB5307.28.20155255")
+#### [5307.28.](../../../src/law/us-ca/LAB/5307.28.xml "LAB5307.28.20155255") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.28.)
 
 (a)  Prior to the adoption of a drug formulary as required by [Section 5307.27][LAB 5307.27], the administrative director shall meet and consult regarding the establishment of a formulary with stakeholders, including, but not limited to, employers, insurers, private sector employee representatives, public sector employee representatives, treating physicians actively practicing medicine, pharmacists, pharmacy benefit managers, attorneys who represent applicants, and injured workers.
 
@@ -8228,7 +8228,7 @@ The administrative director shall contract with an independent consulting firm, 
 
 <a id="sec-5307.29"></a>
 
-#### [5307.29.](../../../src/law/us-ca/LAB/5307.29.xml "LAB5307.29.20155256")
+#### [5307.29.](../../../src/law/us-ca/LAB/5307.29.xml "LAB5307.29.20155256") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.29.)
 
 (a) The administrative director shall make provision for no less than quarterly updates to the drug formulary to allow for the provision of all appropriate medications, including those new to the market.
 
@@ -8256,7 +8256,7 @@ The administrative director shall contract with an independent consulting firm, 
 
 <a id="sec-5307.3"></a>
 
-#### [5307.3.](../../../src/law/us-ca/LAB/5307.3.xml "LAB5307.3.201155912")
+#### [5307.3.](../../../src/law/us-ca/LAB/5307.3.xml "LAB5307.3.201155912") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.3.)
 
 The administrative director may adopt, amend, or repeal any rules and regulations that are reasonably necessary to enforce this division, except where this power is specifically reserved to the appeals board.
 
@@ -8266,7 +8266,7 @@ No rule or regulation of the administrative director pursuant to this section sh
 
 <a id="sec-5307.4"></a>
 
-#### [5307.4.](../../../src/law/us-ca/LAB/5307.4.xml "LAB5307.4.1977517")
+#### [5307.4.](../../../src/law/us-ca/LAB/5307.4.xml "LAB5307.4.1977517") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.4.)
 
 (a) Public hearings required under Sections 5307 and 5307.3 shall be subject to the provisions of this section except to the extent that there is involved a matter relating to the management, or to personnel, or to public property, loans, grants, benefits, or to contracts, of the appeals board or the administrative director.
 
@@ -8288,7 +8288,7 @@ No rule or regulation of the administrative director pursuant to this section sh
 
 <a id="sec-5307.5"></a>
 
-#### [5307.5.](../../../src/law/us-ca/LAB/5307.5.xml "LAB5307.5.198532613")
+#### [5307.5.](../../../src/law/us-ca/LAB/5307.5.xml "LAB5307.5.198532613") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.5.)
 
 The appeals board or a workers’ compensation judge may:
 
@@ -8300,7 +8300,7 @@ The appeals board or a workers’ compensation judge may:
 
 <a id="sec-5307.6"></a>
 
-#### [5307.6.](../../../src/law/us-ca/LAB/5307.6.xml "LAB5307.6.1993124238")
+#### [5307.6.](../../../src/law/us-ca/LAB/5307.6.xml "LAB5307.6.1993124238") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.6.)
 
 (a) The administrative director shall adopt and revise a fee schedule for medical-legal expenses as defined by [Section 4620][LAB 4620], which shall be prima facie evidence of the reasonableness of fees charged for medical-legal expenses at the same time he or she adopts and revises the medical fee schedule pursuant to [Section 5307.1][LAB 5307.1].
 
@@ -8318,7 +8318,7 @@ The schedule shall consist of a series of procedure codes, relative values, and 
 
 <a id="sec-5307.7"></a>
 
-#### [5307.7.](../../../src/law/us-ca/LAB/5307.7.xml "LAB5307.7.201236375")
+#### [5307.7.](../../../src/law/us-ca/LAB/5307.7.xml "LAB5307.7.201236375") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.7.)
 
 (a) On or before January 1, 2013, the administrative director shall adopt, after public hearings, a fee schedule that shall establish reasonable fees paid for services provided by vocational experts, including, but not limited to, vocational evaluations and expert testimony determined to be reasonable, actual, and necessary by the appeals board.
 
@@ -8328,7 +8328,7 @@ The schedule shall consist of a series of procedure codes, relative values, and 
 
 <a id="sec-5307.8"></a>
 
-#### [5307.8.](../../../src/law/us-ca/LAB/5307.8.xml "LAB5307.8.20155425")
+#### [5307.8.](../../../src/law/us-ca/LAB/5307.8.xml "LAB5307.8.20155425") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.8.)
 
 (a) Notwithstanding [Section 5307.1][LAB 5307.1], the administrative director shall adopt, after public hearings, a schedule for payment of home health care services provided in accordance with [Section 4600][LAB 4600] that are not covered by a Medicare fee schedule and are not otherwise covered by the official medical fee schedule adopted pursuant to [Section 5307.1][LAB 5307.1]. The schedule shall set forth fees and requirements for service providers, and may be based upon, but is not limited to, being based upon, either of the following:
 
@@ -8342,7 +8342,7 @@ The schedule shall consist of a series of procedure codes, relative values, and 
 
 <a id="sec-5307.9"></a>
 
-#### [5307.9.](../../../src/law/us-ca/LAB/5307.9.xml "LAB5307.9.201236377")
+#### [5307.9.](../../../src/law/us-ca/LAB/5307.9.xml "LAB5307.9.201236377") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.9.)
 
 On or before December 31, 2013, the administrative director, in consultation with the Commission on Health and Safety and Workers’ Compensation, shall adopt, after public hearings, a schedule of reasonable maximum fees payable for copy and related services, including, but not limited to, records or documents that have been reproduced or recorded in paper, electronic, film, digital, or other format. The schedule shall specify the services allowed and shall require specificity in billing for these services, and shall not allow for payment for services provided within 30 days of a request by an injured worker or his or her authorized representative to an employer, claims administrator, or workers’ compensation insurer for copies of records in the employer’s, claims administrator’s, or workers’ compensation insurer’s possession that are relevant to the employee’s claim. The schedule shall be applicable regardless of whether payments of copy service costs are claimed under the authority of [Section 4600][LAB 4600], 4620, or 5811, or any other authority except a contract between the employer and the copy service provider.
 
@@ -8350,7 +8350,7 @@ On or before December 31, 2013, the administrative director, in consultation wit
 
 <a id="sec-5308"></a>
 
-#### [5308.](../../../src/law/us-ca/LAB/5308.xml "LAB5308.1967125")
+#### [5308.](../../../src/law/us-ca/LAB/5308.xml "LAB5308.1967125") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5308.)
 
 The appeals board has jurisdiction to determine controversies arising out of insurance policies issued to self-employing persons, conferring benefits identical with those prescribed by this division.
 
@@ -8364,7 +8364,7 @@ In acting as arbitrator under this section, the appeals board has all the powers
 
 <a id="sec-5309"></a>
 
-#### [5309.](../../../src/law/us-ca/LAB/5309.xml "LAB5309.19882221")
+#### [5309.](../../../src/law/us-ca/LAB/5309.xml "LAB5309.19882221") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5309.)
 
 The appeals board may, in accordance with rules of practice and procedure which it shall adopt and upon the agreement of the parties, on the application of either, or of its own motion, and with or without notice, direct and order a workers’ compensation judge:
 
@@ -8378,7 +8378,7 @@ The appeals board may, in accordance with rules of practice and procedure which 
 
 <a id="sec-5310"></a>
 
-#### [5310.](../../../src/law/us-ca/LAB/5310.xml "LAB5310.201155913")
+#### [5310.](../../../src/law/us-ca/LAB/5310.xml "LAB5310.201155913") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5310.)
 
 The appeals board may appoint one or more workers’ compensation administrative law judges in any proceeding, as it may deem necessary or advisable, and may refer, remove to itself, or transfer to a workers’ compensation administrative law judge the proceedings on any claim. The administrative director may appoint workers’ compensation administrative law judges. Any workers’ compensation administrative law judge appointed by the administrative director has the powers, jurisdiction, and authority granted by law, by the order of appointment, and by the rules of the appeals board.
 
@@ -8386,7 +8386,7 @@ The appeals board may appoint one or more workers’ compensation administrative
 
 <a id="sec-5311"></a>
 
-#### [5311.](../../../src/law/us-ca/LAB/5311.xml "LAB5311.198532616")
+#### [5311.](../../../src/law/us-ca/LAB/5311.xml "LAB5311.198532616") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5311.)
 
 Any party to the proceeding may object to the reference of the proceeding to a particular workers’ compensation judge upon any one or more of the grounds specified in Section 641 of the Code of Civil Procedure and the objection shall be heard and disposed of by the appeals board. Affidavits may be read and witnesses examined as to the objections.
 
@@ -8394,7 +8394,7 @@ Any party to the proceeding may object to the reference of the proceeding to a p
 
 <a id="sec-5311.5"></a>
 
-#### [5311.5.](../../../src/law/us-ca/LAB/5311.5.xml "LAB5311.5.201155914")
+#### [5311.5.](../../../src/law/us-ca/LAB/5311.5.xml "LAB5311.5.201155914") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5311.5.)
 
 The administrative director shall require all workers’ compensation administrative law judges to participate in continuing education to further their abilities as workers’ compensation administrative law judges, including courses in ethics and conflict of interest. The director may coordinate the requirements with those imposed upon attorneys by the State Bar in order that the requirements may be consistent.
 
@@ -8402,7 +8402,7 @@ The administrative director shall require all workers’ compensation administra
 
 <a id="sec-5312"></a>
 
-#### [5312.](../../../src/law/us-ca/LAB/5312.xml "LAB5312.198532617")
+#### [5312.](../../../src/law/us-ca/LAB/5312.xml "LAB5312.198532617") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5312.)
 
 Before entering upon his or her duties, the workers’ compensation judge shall be sworn, before an officer authorized to administer oaths, faithfully and fairly to hear and determine the matters and issues referred to him or her, to make just findings and to report according to his or her understanding.
 
@@ -8410,7 +8410,7 @@ Before entering upon his or her duties, the workers’ compensation judge shall 
 
 <a id="sec-5313"></a>
 
-#### [5313.](../../../src/law/us-ca/LAB/5313.xml "LAB5313.198532618")
+#### [5313.](../../../src/law/us-ca/LAB/5313.xml "LAB5313.198532618") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5313.)
 
 The appeals board or the workers’ compensation judge shall, within 30 days after the case is submitted, make and file findings upon all facts involved in the controversy and an award, order, or decision stating the determination as to the rights of the parties. Together with the findings, decision, order or award there shall be served upon all the parties to the proceedings a summary of the evidence received and relied upon and the reasons or grounds upon which the determination was made.
 
@@ -8418,7 +8418,7 @@ The appeals board or the workers’ compensation judge shall, within 30 days aft
 
 <a id="sec-5315"></a>
 
-#### [5315.](../../../src/law/us-ca/LAB/5315.xml "LAB5315.198532619")
+#### [5315.](../../../src/law/us-ca/LAB/5315.xml "LAB5315.198532619") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5315.)
 
 Within 60 days after the filing of the findings, decision, order or award, the appeals board may confirm, adopt, modify or set aside the findings, order, decision, or award of a workers’ compensation judge and may, with or without further proceedings, and with or without notice, enter its order, findings, decision, or award based upon the record in the case.
 
@@ -8426,7 +8426,7 @@ Within 60 days after the filing of the findings, decision, order or award, the a
 
 <a id="sec-5316"></a>
 
-#### [5316.](../../../src/law/us-ca/LAB/5316.xml "LAB5316.19651513")
+#### [5316.](../../../src/law/us-ca/LAB/5316.xml "LAB5316.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5316.)
 
 Any notice, order, or decision required by this division to be served upon any person either before, during, or after the institution of any proceeding before the appeals board, may be served in the manner provided by Chapter 5, Title 14 of Part 2 of the Code of Civil Procedure, unless otherwise directed by the appeals board. In the latter event the document shall be served in accordance with the order or direction of the appeals board. The appeals board may, in the cases mentioned in the Code of Civil Procedure, order service to be made by publication of notice of time and place of hearing. Where service is ordered to be made by publication the date of the hearing may be fixed at more than 30 days from the date of filing the application.
 
@@ -8434,7 +8434,7 @@ Any notice, order, or decision required by this division to be served upon any p
 
 <a id="sec-5317"></a>
 
-#### [5317.](../../../src/law/us-ca/LAB/5317.xml "LAB5317.193790")
+#### [5317.](../../../src/law/us-ca/LAB/5317.xml "LAB5317.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5317.)
 
 Any such notice, order or decision affecting the State or any county, city, school district, or public corporation therein, shall be served upon the person upon whom the service of similar notices, orders, or decisions is authorized by law.
 
@@ -8448,7 +8448,7 @@ Any such notice, order or decision affecting the State or any county, city, scho
 
 <a id="sec-5400"></a>
 
-#### [5400.](../../../src/law/us-ca/LAB/5400.xml "LAB5400.193790")
+#### [5400.](../../../src/law/us-ca/LAB/5400.xml "LAB5400.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5400.)
 
 Except as provided by sections 5402 and 5403, no claim to recover compensation under this division shall be maintained unless within thirty days after the occurrence of the injury which is claimed to have caused the disability or death, there is served upon the employer notice in writing, signed by the person injured or someone in his behalf, or in case of the death of the person injured, by a dependent or someone in the dependent’s behalf.
 
@@ -8456,7 +8456,7 @@ Except as provided by sections 5402 and 5403, no claim to recover compensation u
 
 <a id="sec-5401"></a>
 
-#### [5401.](../../../src/law/us-ca/LAB/5401.xml "LAB5401.20115446")
+#### [5401.](../../../src/law/us-ca/LAB/5401.xml "LAB5401.20115446") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5401.)
 
 (a) Within one working day of receiving notice or knowledge of injury under [Section 5400][LAB 5400] or 5402, which injury results in lost time beyond the employee’s work shift at the time of injury or which results in medical treatment beyond first aid, the employer shall provide, personally or by first-class mail, a claim form and a notice of potential eligibility for benefits under this division to the injured employee, or in the case of death, to his or her dependents. As used in this subdivision, “first aid” means any one-time treatment, and any followup visit for the purpose of observation of minor scratches, cuts, burns, splinters, or other minor industrial injury, which do not ordinarily require medical care. This one-time treatment, and followup visit for the purpose of observation, is considered first aid even though provided by a physician or registered professional personnel. “Minor industrial injury” shall not include serious exposure to a hazardous substance as defined in subdivision (i) of [Section 6302][LAB 6302]. The claim form shall request the injured employee’s name and address, social security number, the time and address where the injury occurred, and the nature of and part of the body affected by the injury. Claim forms shall be available at district offices of the Employment Development Department and the division. Claim forms may be made available to the employee from any other source.
 
@@ -8494,19 +8494,19 @@ Except as provided by sections 5402 and 5403, no claim to recover compensation u
 
 <a id="sec-5401.7"></a>
 
-#### [5401.7.](../../../src/law/us-ca/LAB/5401.7.xml "LAB5401.7.202242430")
+#### [5401.7.](../../../src/law/us-ca/LAB/5401.7.xml "LAB5401.7.202242430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5401.7.)
 
 The claim form shall contain, prominently stated, the following statement:
 
 “Any person who makes or causes to be made any knowingly false or fraudulent material statement or material representation for the purpose of obtaining or denying workers’ compensation benefits or payments is guilty of a felony.”
 
-The statements required to be printed or displayed pursuant to [Section 1871.2 of the Insurance Code][INS 1871.2] may, but are not required to, appear on the claim form.
+The statements required to be printed or displayed pursuant to Section 1871.2 of the Insurance Code may, but are not required to, appear on the claim form.
 
 <p class="history">Amended by Stats. 2022, Ch. 424, Sec. 30.   (SB 1242)   Effective January 1, 2023.</p>
 
 <a id="sec-5402"></a>
 
-#### [5402.](../../../src/law/us-ca/LAB/5402.xml "LAB5402.20228353")
+#### [5402.](../../../src/law/us-ca/LAB/5402.xml "LAB5402.20228353") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5402.)
 
 (a) Knowledge of an injury, obtained from any source, on the part of an employer, the employer’s managing agent, superintendent, foreman, or other person in authority, or knowledge of the assertion of a claim of injury sufficient to afford opportunity to the employer to make an investigation into the facts, is equivalent to service under [Section 5400][LAB 5400].
 
@@ -8524,7 +8524,7 @@ The statements required to be printed or displayed pursuant to [Section 1871.2 o
 
 <a id="sec-5403"></a>
 
-#### [5403.](../../../src/law/us-ca/LAB/5403.xml "LAB5403.193790")
+#### [5403.](../../../src/law/us-ca/LAB/5403.xml "LAB5403.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5403.)
 
 The failure to give notice under section 5400, or any defect or inaccuracy in a notice is not a bar to recovery under this division if it is found as a fact in the proceedings for the collection of the claim that the employer was not in fact misled or prejudiced by such failure.
 
@@ -8532,7 +8532,7 @@ The failure to give notice under section 5400, or any defect or inaccuracy in a 
 
 <a id="sec-5404"></a>
 
-#### [5404.](../../../src/law/us-ca/LAB/5404.xml "LAB5404.19651513")
+#### [5404.](../../../src/law/us-ca/LAB/5404.xml "LAB5404.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5404.)
 
 Unless compensation is paid within the time limited in this chapter for the institution of proceedings for its collection, the right to institute such proceedings is barred. The timely filing of an application with the appeals board by any party in interest for any part of the compensation defined by [Section 3207][LAB 3207] renders this chapter inoperative as to all further claims by such party against the defendants therein named for compensation arising from that injury, and the right to present such further claims is governed by Sections 5803 to 5805, inclusive.
 
@@ -8540,7 +8540,7 @@ Unless compensation is paid within the time limited in this chapter for the inst
 
 <a id="sec-5404.5"></a>
 
-#### [5404.5.](../../../src/law/us-ca/LAB/5404.5.xml "LAB5404.5.1993124240")
+#### [5404.5.](../../../src/law/us-ca/LAB/5404.5.xml "LAB5404.5.1993124240") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5404.5.)
 
 (a) Where a claim form has been filed prior to January 1, 1994, and where the claim is denied by the employer, the claim may be dismissed if there has been no activity for the previous 180 days and if the claims adjuster has served notice pursuant to Article 3 (commencing with Section 415.10) of Chapter 4 of Title 5 of the Code of Civil Procedure. The notice shall specify that the claim will be dismissed by operation of law unless an application for adjudication of the claim is filed within 180 days of service of the notice.
 
@@ -8556,7 +8556,7 @@ Unless compensation is paid within the time limited in this chapter for the inst
 
 <a id="sec-5405"></a>
 
-#### [5405.](../../../src/law/us-ca/LAB/5405.xml "LAB5405.2002678")
+#### [5405.](../../../src/law/us-ca/LAB/5405.xml "LAB5405.2002678") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5405.)
 
 The period within which proceedings may be commenced for the collection of the benefits provided by Article 2 (commencing with [Section 4600][LAB 4600]) or Article 3 (commencing with [Section 4650][LAB 4650]), or both, of Chapter 2 of Part 2 is one year from any of the following:
 
@@ -8570,7 +8570,7 @@ The period within which proceedings may be commenced for the collection of the b
 
 <a id="sec-5406"></a>
 
-#### [5406.](../../../src/law/us-ca/LAB/5406.xml "LAB5406.2015303378")
+#### [5406.](../../../src/law/us-ca/LAB/5406.xml "LAB5406.2015303378") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5406.)
 
 (a) Except as provided in [Section 5406.5][LAB 5406.5], 5406.6, or 5406.7, the period within which may be commenced proceedings for the collection of the benefits provided by Article 4 (commencing with [Section 4700][LAB 4700]) of Chapter 2 of Part 2 is one year from:
 
@@ -8586,7 +8586,7 @@ The period within which proceedings may be commenced for the collection of the b
 
 <a id="sec-5406.5"></a>
 
-#### [5406.5.](../../../src/law/us-ca/LAB/5406.5.xml "LAB5406.5.20038311")
+#### [5406.5.](../../../src/law/us-ca/LAB/5406.5.xml "LAB5406.5.20038311") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5406.5.)
 
 In the case of the death of an asbestos worker or firefighter from asbestosis, the period within which proceedings may be commenced for the collection of the benefits provided by Article 4 (commencing with [Section 4700][LAB 4700]) of Chapter 2 of Part 2 is one year from the date of death.
 
@@ -8594,9 +8594,9 @@ In the case of the death of an asbestos worker or firefighter from asbestosis, t
 
 <a id="sec-5406.6"></a>
 
-#### [5406.6.](../../../src/law/us-ca/LAB/5406.6.xml "LAB5406.6.201344421")
+#### [5406.6.](../../../src/law/us-ca/LAB/5406.6.xml "LAB5406.6.201344421") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5406.6.)
 
-(a) In the case of the death of a health care worker, a worker described in [Section 3212][LAB 3212], or a worker described in [Section 830.5 of the Penal Code][PEN 830.5] from an HIV-related disease, the period within which proceedings may be commenced for the collection of benefits provided by Article 4 (commencing with [Section 4700][LAB 4700]) of Chapter 2 of Part 2 is one year from the date of death, providing that one or more of the following events has occurred:
+(a) In the case of the death of a health care worker, a worker described in [Section 3212][LAB 3212], or a worker described in Section 830.5 of the Penal Code from an HIV-related disease, the period within which proceedings may be commenced for the collection of benefits provided by Article 4 (commencing with [Section 4700][LAB 4700]) of Chapter 2 of Part 2 is one year from the date of death, providing that one or more of the following events has occurred:
 
 (1) A report of the injury or exposure was made to the employer or to a governmental agency authorized to administer industrial injury claims, within one year of the date of the injury.
 
@@ -8604,13 +8604,13 @@ In the case of the death of an asbestos worker or firefighter from asbestosis, t
 
 (3) The employer provided, or was ordered to provide, workers’ compensation benefits for the injury prior to the date of death.
 
-(b) For the purposes of this section, “health care worker” means an employee who has direct contact, in the course of his or her employment, with blood or other bodily fluids contaminated with blood, or with other bodily fluids identified by the Division of Occupational Safety and Health as capable of transmitting HIV, who is either (1) any person who is an employee of a provider of health care, as defined in [Section 56.05 of the Civil Code][CIV 56.05], including, but not limited to, a registered nurse, licensed vocational nurse, certified nurse aide, clinical laboratory technologist, dental hygienist, physician, janitor, or housekeeping worker, or (2) an employee who provides direct patient care.
+(b) For the purposes of this section, “health care worker” means an employee who has direct contact, in the course of his or her employment, with blood or other bodily fluids contaminated with blood, or with other bodily fluids identified by the Division of Occupational Safety and Health as capable of transmitting HIV, who is either (1) any person who is an employee of a provider of health care, as defined in Section 56.05 of the Civil Code, including, but not limited to, a registered nurse, licensed vocational nurse, certified nurse aide, clinical laboratory technologist, dental hygienist, physician, janitor, or housekeeping worker, or (2) an employee who provides direct patient care.
 
 <p class="history">Amended by Stats. 2013, Ch. 444, Sec. 21.   (SB 138)   Effective January 1, 2014.</p>
 
 <a id="sec-5406.7"></a>
 
-#### [5406.7.](../../../src/law/us-ca/LAB/5406.7.xml "LAB5406.7.20187342")
+#### [5406.7.](../../../src/law/us-ca/LAB/5406.7.xml "LAB5406.7.20187342") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5406.7.)
 
 (a) In addition to the timelines established pursuant to [Section 5406][LAB 5406], proceedings for the collection of the benefits provided by Article 4 (commencing with [Section 4700][LAB 4700]) of Chapter 2 of Part 2 may be commenced after 240 weeks from the date of injury and no later than 420 weeks from the date of injury, but in no event more than one year after the date of death, if all of the following criteria are met:
 
@@ -8634,7 +8634,7 @@ In the case of the death of an asbestos worker or firefighter from asbestosis, t
 
 <a id="sec-5407"></a>
 
-#### [5407.](../../../src/law/us-ca/LAB/5407.xml "LAB5407.1972618")
+#### [5407.](../../../src/law/us-ca/LAB/5407.xml "LAB5407.1972618") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5407.)
 
 The period within which may be commenced proceedings for the collection of compensation on the ground of serious and willful misconduct of the employer, under provisions of [Section 4553][LAB 4553], is as follows:
 
@@ -8644,7 +8644,7 @@ Twelve months from the date of injury. This period shall not be extended by paym
 
 <a id="sec-5407.5"></a>
 
-#### [5407.5.](../../../src/law/us-ca/LAB/5407.5.xml "LAB5407.5.1972618")
+#### [5407.5.](../../../src/law/us-ca/LAB/5407.5.xml "LAB5407.5.1972618") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5407.5.)
 
 The period within which may be commenced proceedings for the reduction of compensation on the ground of serious and willful misconduct of the employee, under provisions of [Section 4551][LAB 4551], is as follows:
 
@@ -8654,7 +8654,7 @@ Twelve months from the date of injury. However, this limitation shall not apply 
 
 <a id="sec-5408"></a>
 
-#### [5408.](../../../src/law/us-ca/LAB/5408.xml "LAB5408.1979730")
+#### [5408.](../../../src/law/us-ca/LAB/5408.xml "LAB5408.1979730") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5408.)
 
 If an injured employee or, in the case of the employee’s death, any of the employee’s dependents, is under 18 years of age or incompetent at any time when any right or privilege accrues to such employee or dependent under this division, a guardian or conservator of the estate appointed by the court, or a guardian ad litem or trustee appointed by the appeals board, may, on behalf of the employee or dependent, claim and exercise any right or privilege with the same force and effect as if no disability existed.
 
@@ -8664,7 +8664,7 @@ No limitation of time provided by this division shall run against any person und
 
 <a id="sec-5409"></a>
 
-#### [5409.](../../../src/law/us-ca/LAB/5409.xml "LAB5409.193790")
+#### [5409.](../../../src/law/us-ca/LAB/5409.xml "LAB5409.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5409.)
 
 The running of the period of limitations prescribed by this chapter is an affirmative defense and operates to bar the remedy and not to extinguish the right of the employee. Such defense may be waived. Failure to present such defense prior to the submission of the cause for decision is a sufficient waiver.
 
@@ -8672,7 +8672,7 @@ The running of the period of limitations prescribed by this chapter is an affirm
 
 <a id="sec-5410"></a>
 
-#### [5410.](../../../src/law/us-ca/LAB/5410.xml "LAB5410.20142176")
+#### [5410.](../../../src/law/us-ca/LAB/5410.xml "LAB5410.20142176") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5410.)
 
 Nothing in this chapter shall bar the right of any injured worker to institute proceedings for the collection of compensation within five years after the date of the injury upon the ground that the original injury has caused new and further disability. The jurisdiction of the appeals board in these cases shall be a continuing jurisdiction within this period. This section does not extend the limitation provided in [Section 5407][LAB 5407].
 
@@ -8680,7 +8680,7 @@ Nothing in this chapter shall bar the right of any injured worker to institute p
 
 <a id="sec-5410.1"></a>
 
-#### [5410.1.](../../../src/law/us-ca/LAB/5410.1.xml "LAB5410.1.19711558")
+#### [5410.1.](../../../src/law/us-ca/LAB/5410.1.xml "LAB5410.1.19711558") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5410.1.)
 
 Should any party to a proceeding institute proceedings to reduce the amount of permanent disability awarded to an applicant by the appeals board and be unsuccessful in such proceeding, the board may make a finding as to the amount of a reasonable attorney’s fee incurred by the applicant in resisting such proceeding to reduce permanent disability benefits previously awarded by the appeals board and assess the same as costs upon the party instituting the proceeding for the reduction of permanent disability benefits.
 
@@ -8688,7 +8688,7 @@ Should any party to a proceeding institute proceedings to reduce the amount of p
 
 <a id="sec-5411"></a>
 
-#### [5411.](../../../src/law/us-ca/LAB/5411.xml "LAB5411.19731024")
+#### [5411.](../../../src/law/us-ca/LAB/5411.xml "LAB5411.19731024") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5411.)
 
 The date of injury, except in cases of occupational disease or cumulative injury, is that date during the employment on which occurred the alleged incident or exposure, for the consequences of which compensation is claimed.
 
@@ -8696,7 +8696,7 @@ The date of injury, except in cases of occupational disease or cumulative injury
 
 <a id="sec-5412"></a>
 
-#### [5412.](../../../src/law/us-ca/LAB/5412.xml "LAB5412.19731024")
+#### [5412.](../../../src/law/us-ca/LAB/5412.xml "LAB5412.19731024") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5412.)
 
 The date of injury in cases of occupational diseases or cumulative injuries is that date upon which the employee first suffered disability therefrom and either knew, or in the exercise of reasonable diligence should have known, that such disability was caused by his present or prior employment.
 
@@ -8704,7 +8704,7 @@ The date of injury in cases of occupational diseases or cumulative injuries is t
 
 <a id="sec-5413"></a>
 
-#### [5413.](../../../src/law/us-ca/LAB/5413.xml "LAB5413.19951582")
+#### [5413.](../../../src/law/us-ca/LAB/5413.xml "LAB5413.19951582") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5413.)
 
 A determination of facts by the appeals board under this chapter has no collateral estoppel effect on a subsequent criminal prosecution and does not preclude litigation of those same facts in the criminal proceeding.
 
@@ -8718,7 +8718,7 @@ A determination of facts by the appeals board under this chapter has no collater
 
 <a id="sec-5430"></a>
 
-#### [5430.](../../../src/law/us-ca/LAB/5430.xml "LAB5430.19929041")
+#### [5430.](../../../src/law/us-ca/LAB/5430.xml "LAB5430.19929041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5430.)
 
 This chapter shall be known and may be cited as the Workers’ Compensation Truth in Advertising Act of 1992.
 
@@ -8726,7 +8726,7 @@ This chapter shall be known and may be cited as the Workers’ Compensation Trut
 
 <a id="sec-5431"></a>
 
-#### [5431.](../../../src/law/us-ca/LAB/5431.xml "LAB5431.19929041")
+#### [5431.](../../../src/law/us-ca/LAB/5431.xml "LAB5431.19929041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5431.)
 
 The purpose of this chapter is to assure truthful and adequate disclosure of all material and relevant information in the advertising which solicits persons to file workers’ compensation claims or to engage or consult counsel or a medical care provider or clinic to consider a workers’ compensation claim.
 
@@ -8734,7 +8734,7 @@ The purpose of this chapter is to assure truthful and adequate disclosure of all
 
 <a id="sec-5432"></a>
 
-#### [5432.](../../../src/law/us-ca/LAB/5432.xml "LAB5432.19929041")
+#### [5432.](../../../src/law/us-ca/LAB/5432.xml "LAB5432.19929041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5432.)
 
 <p>(a) Any advertisement which solicits persons to file workers’ compensation claims or to engage or consult counsel or a medical care provider or clinic to consider a workers’ compensation claim in any newspaper, magazine, circular, form letter, or open publication, published, distributed, or circulated in this state, or on any billboard, card, label, transit advertisement or other written advertising medium shall state at the top or bottom on the front side or surface of the document in at least 12-point roman boldface type font, except for any billboard which shall be in type whose letters are 12 inches in height or any transit advertisement which shall be in type whose letters are seven inches in height and for any television announcement which shall be in 12-point roman boldface type font and appear in a dark background and remain on the screen for a minimum of five seconds and for any radio announcement which shall be read at an understandable pace with no loud music or sound effects, or both, to compete for the listener’s attention, the following:<p><h1>NOTICE</h1></p></p>
 
@@ -8752,7 +8752,7 @@ The purpose of this chapter is to assure truthful and adequate disclosure of all
 
 <a id="sec-5433"></a>
 
-#### [5433.](../../../src/law/us-ca/LAB/5433.xml "LAB5433.199983135")
+#### [5433.](../../../src/law/us-ca/LAB/5433.xml "LAB5433.199983135") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5433.)
 
 (a) Any advertisement or other device designed to produce leads based on a response from a person to file a workers’ compensation claim or to engage or consult counsel or a medical care provider or clinic shall disclose that an agent may contact the individual if that is the fact. In addition, an individual who makes contact with a person as a result of acquiring that individual’s name from a lead generating device shall disclose that fact in the initial contact with that person.
 
@@ -8776,7 +8776,7 @@ The purpose of this chapter is to assure truthful and adequate disclosure of all
 
 <a id="sec-5434"></a>
 
-#### [5434.](../../../src/law/us-ca/LAB/5434.xml "LAB5434.19929041")
+#### [5434.](../../../src/law/us-ca/LAB/5434.xml "LAB5434.19929041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5434.)
 
 (a) Any advertiser who violates [Section 5431][LAB 5431] or 5432 is guilty of a misdemeanor.
 
@@ -8792,7 +8792,7 @@ The purpose of this chapter is to assure truthful and adequate disclosure of all
 
 <a id="sec-5450"></a>
 
-#### [5450.](../../../src/law/us-ca/LAB/5450.xml "LAB5450.1994109719")
+#### [5450.](../../../src/law/us-ca/LAB/5450.xml "LAB5450.1994109719") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5450.)
 
 The Division of Workers’ Compensation shall make available to employees, employers and other interested parties information, assistance, and advice to assure the proper and timely furnishing of benefits and to assist in the resolution of disputes on an informal basis.
 
@@ -8800,7 +8800,7 @@ The Division of Workers’ Compensation shall make available to employees, emplo
 
 <a id="sec-5451"></a>
 
-#### [5451.](../../../src/law/us-ca/LAB/5451.xml "LAB5451.1994109720")
+#### [5451.](../../../src/law/us-ca/LAB/5451.xml "LAB5451.1994109720") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5451.)
 
 Any party may consult with, or seek the advice of, an information and assistance officer within the Division of Workers’ Compensation as designated by the administrative director. If no application is filed, if the employee is not represented, or upon agreement of the parties, the information and assistance officer shall consider the contentions of the parties and may refer the matter to the appropriate bureau or unit within the Division of Workers’ Compensation for review and recommendations. The information and assistance officer shall advise the employer and the employee of their rights, benefits, and obligations under this division. Upon making a referral, the information and assistance officer shall arrange for a copy of any pertinent material submitted to be served upon the parties or their representatives, if any. The procedures to be followed by the information and assistance officer shall be governed by the rules and regulations of the administrative director adopted after public hearings.
 
@@ -8808,7 +8808,7 @@ Any party may consult with, or seek the advice of, an information and assistance
 
 <a id="sec-5453"></a>
 
-#### [5453.](../../../src/law/us-ca/LAB/5453.xml "LAB5453.1994109722")
+#### [5453.](../../../src/law/us-ca/LAB/5453.xml "LAB5453.1994109722") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5453.)
 
 After consideration of the information submitted, including the reports of any bureau or unit within the Division of Workers’ Compensation which have been received, the information and assistance officer shall make a recommendation which shall be served on the parties or their representatives, if any.
 
@@ -8816,7 +8816,7 @@ After consideration of the information submitted, including the reports of any b
 
 <a id="sec-5454"></a>
 
-#### [5454.](../../../src/law/us-ca/LAB/5454.xml "LAB5454.1994109723")
+#### [5454.](../../../src/law/us-ca/LAB/5454.xml "LAB5454.1994109723") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5454.)
 
 Submission of any matter to an information and assistance officer of the Division of Workers’ Compensation shall toll any applicable statute of limitations for the period that the matter is under consideration by the information and assistance officer, and for 60 days following the issuance of his or her recommendation.
 
@@ -8824,7 +8824,7 @@ Submission of any matter to an information and assistance officer of the Divisio
 
 <a id="sec-5455"></a>
 
-#### [5455.](../../../src/law/us-ca/LAB/5455.xml "LAB5455.1983142109")
+#### [5455.](../../../src/law/us-ca/LAB/5455.xml "LAB5455.1983142109") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5455.)
 
 Nothing in this chapter shall prohibit any party from filing an application for benefits under this division. In any proceeding pursuant to such application, the admissibility of written evidence or reports submitted by any party pursuant to this chapter, or [Section 5502][LAB 5502], shall be governed by Chapter 5 (commencing with [Section 5700][LAB 5700]).
 
@@ -8838,7 +8838,7 @@ Nothing in this chapter shall prohibit any party from filing an application for 
 
 <a id="sec-5500"></a>
 
-#### [5500.](../../../src/law/us-ca/LAB/5500.xml "LAB5500.199411189")
+#### [5500.](../../../src/law/us-ca/LAB/5500.xml "LAB5500.199411189") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5500.)
 
 No pleadings other than the application and answer shall be required. Both shall be in writing and shall conform to forms prescribed by the appeals board in its rules of practice and procedure, simply but clearly and completely delineating all relevant matters of agreement and all issues of disagreement within the jurisdiction of the appeals board, and providing for the furnishing of any additional information as the appeals board may properly determine necessary to expedite its hearing and determination of the claim.
 
@@ -8850,7 +8850,7 @@ Notwithstanding [Section 5401][LAB 5401], except where a claim form has been fil
 
 <a id="sec-5500.3"></a>
 
-#### [5500.3.](../../../src/law/us-ca/LAB/5500.3.xml "LAB5500.3.201155915")
+#### [5500.3.](../../../src/law/us-ca/LAB/5500.3.xml "LAB5500.3.201155915") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5500.3.)
 
 (a) The appeals board shall establish uniform district office procedures, uniform forms, and uniform time of court settings for all district offices of the appeals board. No district office of the appeals board or workers’ compensation administrative law judge shall require forms or procedures other than as established by the appeals board. A workers’ compensation administrative law judge who violates this section may be subject to disciplinary proceedings.
 
@@ -8860,7 +8860,7 @@ Notwithstanding [Section 5401][LAB 5401], except where a claim form has been fil
 
 <a id="sec-5500.5"></a>
 
-#### [5500.5.](../../../src/law/us-ca/LAB/5500.5.xml "LAB5500.5.198532620")
+#### [5500.5.](../../../src/law/us-ca/LAB/5500.5.xml "LAB5500.5.198532620") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5500.5.)
 
 (a) Except as otherwise provided in [Section 5500.6][LAB 5500.6], liability for occupational disease or cumulative injury claims filed or asserted on or after January 1, 1978, shall be limited to those employers who employed the employee during a period of four years immediately preceding either the date of injury, as determined pursuant to [Section 5412][LAB 5412], or the last date on which the employee was employed in an occupation exposing him or her to the hazards of the occupational disease or cumulative injury, whichever occurs first. Commencing January 1, 1979, and thereafter on the first day of January for each of the next two years, the liability period for occupational disease or cumulative injury shall be decreased by one year so that liability is limited in the following manner:
 
@@ -8914,7 +8914,7 @@ If, based upon all the evidence presented, the appeals board or workers’ compe
 
 <a id="sec-5500.6"></a>
 
-#### [5500.6.](../../../src/law/us-ca/LAB/5500.6.xml "LAB5500.6.198532621")
+#### [5500.6.](../../../src/law/us-ca/LAB/5500.6.xml "LAB5500.6.198532621") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5500.6.)
 
 Liability for occupational disease or cumulative injury which results from exposure solely during employment as an employee, as defined in subdivision (d) of [Section 3351][LAB 3351], shall be limited to those employers in whose employment the employee was exposed to the hazards of the occupational disease or cumulative injury during the last day on which the employee was employed in an occupation exposing the employee to the hazards of the disease or injury. In the event that none of the employers of the last day of hazardous employment is insured for workers’ compensation liability, that liability, shall be imposed upon the last employer exposing the employee to the hazards of the occupational disease or cumulative injury who has secured workers’ compensation insurance coverage or an approved alternative thereto. If, based upon all the evidence presented, the appeals board or the workers’ compensation judge finds the existence of cumulative injury or occupational disease, liability for the cumulative injury or occupational disease shall not be apportioned to prior employers. However, in determining liability, evidence of disability due to specific injury, disability due to non-work-related causes, or disability previously compensated for by way of a findings and award or order approving compromise and release, or a voluntary payment of disability, may be admissible for purposes of apportionment.
 
@@ -8922,7 +8922,7 @@ Liability for occupational disease or cumulative injury which results from expos
 
 <a id="sec-5501"></a>
 
-#### [5501.](../../../src/law/us-ca/LAB/5501.xml "LAB5501.199193417")
+#### [5501.](../../../src/law/us-ca/LAB/5501.xml "LAB5501.199193417") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5501.)
 
 The application may be filed with the appeals board by any party in interest, his attorney, or other representative authorized in writing. A representative who is not an attorney licensed by the State Bar of this state shall notify the appeals board in writing that he or she is not an attorney licensed by the State Bar of this state. Upon the filing of the application, the appeals board shall, where the applicant is represented by an attorney or other representative, serve a conformed copy of the application showing the date of filing and the case number upon applicant’s attorney or representative. The applicant’s attorney or representative shall, upon receipt of the conformed copy, forthwith serve a copy of the conformed application upon all other parties to the claim. If the applicant is unrepresented, a copy thereof shall forthwith be served upon all adverse parties by the appeals board.
 
@@ -8930,7 +8930,7 @@ The application may be filed with the appeals board by any party in interest, hi
 
 <a id="sec-5501.5"></a>
 
-#### [5501.5.](../../../src/law/us-ca/LAB/5501.5.xml "LAB5501.5.1990155059")
+#### [5501.5.](../../../src/law/us-ca/LAB/5501.5.xml "LAB5501.5.1990155059") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5501.5.)
 
 (a) The application for adjudication of claim shall be filed in any of the following locations:
 
@@ -8950,7 +8950,7 @@ The application may be filed with the appeals board by any party in interest, hi
 
 <a id="sec-5501.6"></a>
 
-#### [5501.6.](../../../src/law/us-ca/LAB/5501.6.xml "LAB5501.6.1990155060")
+#### [5501.6.](../../../src/law/us-ca/LAB/5501.6.xml "LAB5501.6.1990155060") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5501.6.)
 
 (a) An applicant or defendant may petition the appeals board for a change of venue and a change of venue shall be granted for good cause. The reasons for the change of venue shall be specifically set forth in the request for change of venue.
 
@@ -8960,7 +8960,7 @@ The application may be filed with the appeals board by any party in interest, hi
 
 <a id="sec-5502"></a>
 
-#### [5502.](../../../src/law/us-ca/LAB/5502.xml "LAB5502.20141561")
+#### [5502.](../../../src/law/us-ca/LAB/5502.xml "LAB5502.20141561") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5502.)
 
 (a) Except as provided in subdivisions (b) and (d), the hearing shall be held not less than 10 days, and not more than 60 days, after the date a declaration of readiness to proceed, on a form prescribed by the appeals board, is filed. If a claim form has been filed for an injury occurring on or after January 1, 1990, and before January 1, 1994, an application for adjudication shall accompany the declaration of readiness to proceed.
 
@@ -8994,7 +8994,7 @@ The application may be filed with the appeals board by any party in interest, hi
 
 <a id="sec-5502.5"></a>
 
-#### [5502.5.](../../../src/law/us-ca/LAB/5502.5.xml "LAB5502.5.1990155062")
+#### [5502.5.](../../../src/law/us-ca/LAB/5502.5.xml "LAB5502.5.1990155062") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5502.5.)
 
 A continuance of any conference or hearing required by [Section 5502][LAB 5502] shall not be favored, but may be granted by a workers’ compensation judge upon any terms as are just upon a showing of good cause. When determining a request for continuance, the workers’ compensation judge shall take into consideration the complexity of the issues, the diligence of the parties, and the prejudice incurred on the part of any party by reasons of granting or denying a continuance.
 
@@ -9002,7 +9002,7 @@ A continuance of any conference or hearing required by [Section 5502][LAB 5502] 
 
 <a id="sec-5503"></a>
 
-#### [5503.](../../../src/law/us-ca/LAB/5503.xml "LAB5503.193790")
+#### [5503.](../../../src/law/us-ca/LAB/5503.xml "LAB5503.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5503.)
 
 The person so applying shall be known as the applicant and the adverse party shall be known as the defendant.
 
@@ -9010,7 +9010,7 @@ The person so applying shall be known as the applicant and the adverse party sha
 
 <a id="sec-5504"></a>
 
-#### [5504.](../../../src/law/us-ca/LAB/5504.xml "LAB5504.1971393")
+#### [5504.](../../../src/law/us-ca/LAB/5504.xml "LAB5504.1971393") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5504.)
 
 A notice of the time and place of hearing shall be served upon the applicant and all adverse parties and may be served either in the manner of service of a summons in a civil action or in the same manner as any notice that is authorized or required to be served under the provisions of this division.
 
@@ -9018,7 +9018,7 @@ A notice of the time and place of hearing shall be served upon the applicant and
 
 <a id="sec-5505"></a>
 
-#### [5505.](../../../src/law/us-ca/LAB/5505.xml "LAB5505.19651513")
+#### [5505.](../../../src/law/us-ca/LAB/5505.xml "LAB5505.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5505.)
 
 If any defendant desires to disclaim any interest in the subject matter of the claim in controversy, or considers that the application is in any respect inaccurate or incomplete, or desires to bring any fact, paper, or document to the attention of the appeals board as a defense to the claim or otherwise, he may, within 10 days after the service of the application upon him, file with or mail to the appeals board his answer in such form as the appeals board may prescribe, setting forth the particulars in which the application is inaccurate or incomplete, and the facts upon which he intends to rely. A copy of the answer shall be forthwith served upon all adverse parties. Evidence upon matters not pleaded by answer shall be allowed only upon the terms and conditions imposed by the appeals board or referee holding the hearing.
 
@@ -9026,7 +9026,7 @@ If any defendant desires to disclaim any interest in the subject matter of the c
 
 <a id="sec-5506"></a>
 
-#### [5506.](../../../src/law/us-ca/LAB/5506.xml "LAB5506.19651513")
+#### [5506.](../../../src/law/us-ca/LAB/5506.xml "LAB5506.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5506.)
 
 If the defendant fails to appear or answer, no default shall be taken against him, but the appeals board shall proceed to the hearing of the matter upon the terms and conditions which it deems proper. A defendant failing to appear or answer, or subsequently contending that no service was made upon him, or claiming to be aggrieved in any other manner by want of notice of the pendency of the proceedings, may apply to the appeals board for relief substantially in accordance with the provisions of Section 473 of the Code of Civil Procedure. The appeals board may afford such relief. No right to relief, including the claim that the findings and award of the appeals board or judgment entered thereon are void upon their face, shall accrue to such defendant in any court unless prior application is made to the appeals board in accordance with this section. In no event shall any petition to any court be allowed except as prescribed in Sections 5950 and 5951.
 
@@ -9034,7 +9034,7 @@ If the defendant fails to appear or answer, no default shall be taken against hi
 
 <a id="sec-5507"></a>
 
-#### [5507.](../../../src/law/us-ca/LAB/5507.xml "LAB5507.19651513")
+#### [5507.](../../../src/law/us-ca/LAB/5507.xml "LAB5507.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5507.)
 
 If an application shows upon its face that the applicant is not entitled to compensation, the appeals board may, after opportunity to the applicant to be heard orally or to submit his claim or argument in writing dismiss the application without any hearing thereon. Such dismissal may be upon the motion of the appeals board or upon motion of the adverse party. The pendency of such motion or notice of intended dismissal shall not, unless otherwise ordered by the appeals board, delay the hearing on the application upon its merits.
 
@@ -9048,7 +9048,7 @@ If an application shows upon its face that the applicant is not entitled to comp
 
 <a id="sec-5600"></a>
 
-#### [5600.](../../../src/law/us-ca/LAB/5600.xml "LAB5600.2002784526")
+#### [5600.](../../../src/law/us-ca/LAB/5600.xml "LAB5600.2002784526") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5600.)
 
 The appeals board may, upon the filing of an application by or on behalf of an injured employee, the employee’s dependents, or any other party in interest, direct the clerk of the superior court of any county to issue writs of attachment authorizing the sheriff to attach the property of the defendant as security for the payment of any compensation which may be awarded in any of the following cases:
 
@@ -9062,7 +9062,7 @@ The attachment shall be in an amount fixed by the appeals board, not exceeding t
 
 <a id="sec-5601"></a>
 
-#### [5601.](../../../src/law/us-ca/LAB/5601.xml "LAB5601.19741516")
+#### [5601.](../../../src/law/us-ca/LAB/5601.xml "LAB5601.19741516") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5601.)
 
 The provisions of Title 6.5 (commencing with Section 481.010) of Part 2 of the Code of Civil Procedure, as far as applicable, shall govern the proceedings upon attachment, the appeals board being substituted therein for the proper court.
 
@@ -9070,7 +9070,7 @@ The provisions of Title 6.5 (commencing with Section 481.010) of Part 2 of the C
 
 <a id="sec-5602"></a>
 
-#### [5602.](../../../src/law/us-ca/LAB/5602.xml "LAB5602.19651513")
+#### [5602.](../../../src/law/us-ca/LAB/5602.xml "LAB5602.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5602.)
 
 No writ of attachment shall be issued except upon the order of the appeals board. Such order shall not be made where it appears from the application or affidavit in support thereof that the employer was, at the time of the injury to the employee, insured against liability imposed by this division by any insurer. If, at any time after the levying of an attachment, it appears that such employer was so insured, and the requisites for dismissing the employer from the proceeding and substituting the insurer as defendant under any method prescribed by this division are established, the appeals board shall forthwith discharge the attachment.
 
@@ -9078,7 +9078,7 @@ No writ of attachment shall be issued except upon the order of the appeals board
 
 <a id="sec-5603"></a>
 
-#### [5603.](../../../src/law/us-ca/LAB/5603.xml "LAB5603.193790")
+#### [5603.](../../../src/law/us-ca/LAB/5603.xml "LAB5603.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5603.)
 
 In levying attachments preference shall be given to the real property of the employer.
 
@@ -9092,7 +9092,7 @@ In levying attachments preference shall be given to the real property of the emp
 
 <a id="sec-5700"></a>
 
-#### [5700.](../../../src/law/us-ca/LAB/5700.xml "LAB5700.198532622")
+#### [5700.](../../../src/law/us-ca/LAB/5700.xml "LAB5700.198532622") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5700.)
 
 The hearing on the application may be adjourned from time to time and from place to place in the discretion of the appeals board or the workers’ compensation judge holding the hearing. Any hearing adjourned by the workers’ compensation judge shall be continued to be heard by and shall be concluded and the decision made by the workers’ compensation judge who previously heard it. Either party may be present at any hearing, in person, by attorney, or by any other agent, and may present testimony pertinent under the pleadings.
 
@@ -9100,7 +9100,7 @@ The hearing on the application may be adjourned from time to time and from place
 
 <a id="sec-5701"></a>
 
-#### [5701.](../../../src/law/us-ca/LAB/5701.xml "LAB5701.198532623")
+#### [5701.](../../../src/law/us-ca/LAB/5701.xml "LAB5701.198532623") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5701.)
 
 The appeals board may, with or without notice to either party, cause testimony to be taken, or inspection of the premises where the injury occurred to be made, or the timebooks and payroll of the employer to be examined by any member of the board or a workers’ compensation judge appointed by the appeals board. The appeals board may also from time to time direct any employee claiming compensation to be examined by a regular physician. The testimony so taken and the results of any inspection or examination shall be reported to the appeals board for its consideration.
 
@@ -9108,7 +9108,7 @@ The appeals board may, with or without notice to either party, cause testimony t
 
 <a id="sec-5702"></a>
 
-#### [5702.](../../../src/law/us-ca/LAB/5702.xml "LAB5702.19651513")
+#### [5702.](../../../src/law/us-ca/LAB/5702.xml "LAB5702.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5702.)
 
 The parties to a controversy may stipulate the facts relative thereto in writing and file such stipulation with the appeals board. The appeals board may thereupon make its findings and award based upon such stipulation, or may set the matter down for hearing and take further testimony or make the further investigation necessary to enable it to determine the matter in controversy.
 
@@ -9116,7 +9116,7 @@ The parties to a controversy may stipulate the facts relative thereto in writing
 
 <a id="sec-5703"></a>
 
-#### [5703.](../../../src/law/us-ca/LAB/5703.xml "LAB5703.201236381")
+#### [5703.](../../../src/law/us-ca/LAB/5703.xml "LAB5703.201236381") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5703.)
 
 The appeals board may receive as evidence either at or subsequent to a hearing, and use as proof of any fact in dispute, the following matters, in addition to sworn testimony presented in open hearing:
 
@@ -9152,7 +9152,7 @@ The appeals board may receive as evidence either at or subsequent to a hearing, 
 
 <a id="sec-5703.5"></a>
 
-#### [5703.5.](../../../src/law/us-ca/LAB/5703.5.xml "LAB5703.5.1990155063")
+#### [5703.5.](../../../src/law/us-ca/LAB/5703.5.xml "LAB5703.5.1990155063") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5703.5.)
 
 (a) The appeals board, at any time after an application is filed and prior to the expiration of its jurisdiction may, upon the agreement of a party to pay the cost, direct an unrepresented employee to be examined by a qualified medical evaluator selected by the appeals board, within the scope of the qualified medical evaluator’s professional training, upon any clinical question then at issue before the appeals board.
 
@@ -9164,7 +9164,7 @@ The appeals board may receive as evidence either at or subsequent to a hearing, 
 
 <a id="sec-5704"></a>
 
-#### [5704.](../../../src/law/us-ca/LAB/5704.xml "LAB5704.19511003")
+#### [5704.](../../../src/law/us-ca/LAB/5704.xml "LAB5704.19511003") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5704.)
 
 Transcripts of all testimony taken without notice and copies of all reports and other matters added to the record, otherwise than during the course of an open hearing, shall be served upon the parties to the proceeding, and an opportunity shall be given to produce evidence in explanation or rebuttal thereof before decision is rendered.
 
@@ -9172,7 +9172,7 @@ Transcripts of all testimony taken without notice and copies of all reports and 
 
 <a id="sec-5705"></a>
 
-#### [5705.](../../../src/law/us-ca/LAB/5705.xml "LAB5705.199349")
+#### [5705.](../../../src/law/us-ca/LAB/5705.xml "LAB5705.199349") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5705.)
 
 The burden of proof rests upon the party or lien claimant holding the affirmative of the issue. The following are affirmative defenses, and the burden of proof rests upon the employer to establish them:
 
@@ -9190,7 +9190,7 @@ The burden of proof rests upon the party or lien claimant holding the affirmativ
 
 <a id="sec-5706"></a>
 
-#### [5706.](../../../src/law/us-ca/LAB/5706.xml "LAB5706.19651513")
+#### [5706.](../../../src/law/us-ca/LAB/5706.xml "LAB5706.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5706.)
 
 Where it is represented to the appeals board, either before or after the filing of an application, that an employee has died as a result of injuries sustained in the course of his employment, the appeals board may require an autopsy. The report of the physician performing the autopsy may be received in evidence in any proceedings theretofore or thereafter brought. If at the time the autopsy is requested, the body of the employee is in the custody of the coroner, the coroner shall, upon the request of the appeals board or of any party interested, afford reasonable opportunity for the attendance of any physicians named by the appeals board at any autopsy ordered by him. If the coroner does not require, or has already performed the autopsy, he shall permit an autopsy or reexamination to be performed by physicians named by the appeals board. No fee shall be charged by the coroner for any service, arrangement, or permission given by him.
 
@@ -9198,7 +9198,7 @@ Where it is represented to the appeals board, either before or after the filing 
 
 <a id="sec-5707"></a>
 
-#### [5707.](../../../src/law/us-ca/LAB/5707.xml "LAB5707.19651513")
+#### [5707.](../../../src/law/us-ca/LAB/5707.xml "LAB5707.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5707.)
 
 If the body of a deceased employee is not in the custody of the coroner, the appeals board may authorize the performance of such autopsy and, if necessary, the exhumation of the body therefor. If the dependents, or a majority thereof, of any such deceased employee, having the custody of the body refuse to allow the autopsy, it shall not be performed. In such case, upon the hearing of any application for compensation it is a disputable presumption that the injury or death was not due to causes entitling the claimants to benefits under this division.
 
@@ -9206,7 +9206,7 @@ If the body of a deceased employee is not in the custody of the coroner, the app
 
 <a id="sec-5708"></a>
 
-#### [5708.](../../../src/law/us-ca/LAB/5708.xml "LAB5708.198532625")
+#### [5708.](../../../src/law/us-ca/LAB/5708.xml "LAB5708.198532625") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5708.)
 
 All hearings and investigations before the appeals board or a workers’ compensation judge are governed by this division and by the rules of practice and procedures adopted by the appeals board. In the conduct thereof they shall not be bound by the common law or statutory rules of evidence and procedure, but may make inquiry in the manner, through oral testimony and records, which is best calculated to ascertain the substantial rights of the parties and carry out justly the spirit and provisions of this division. All oral testimony, objections, and rulings shall be taken down in shorthand by a competent phonographic reporter.
 
@@ -9214,7 +9214,7 @@ All hearings and investigations before the appeals board or a workers’ compens
 
 <a id="sec-5709"></a>
 
-#### [5709.](../../../src/law/us-ca/LAB/5709.xml "LAB5709.1951778")
+#### [5709.](../../../src/law/us-ca/LAB/5709.xml "LAB5709.1951778") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5709.)
 
 No informality in any proceeding or in the manner of taking testimony shall invalidate any order, decision, award, or rule made and filed as specified in this division. No order, decision, award, or rule shall be invalidated because of the admission into the record, and use as proof of any fact in dispute, of any evidence not admissible under the common law or statutory rules of evidence and procedure.
 
@@ -9222,7 +9222,7 @@ No informality in any proceeding or in the manner of taking testimony shall inva
 
 <a id="sec-5710"></a>
 
-#### [5710.](../../../src/law/us-ca/LAB/5710.xml "LAB5710.201686811")
+#### [5710.](../../../src/law/us-ca/LAB/5710.xml "LAB5710.201686811") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5710.)
 
 (a) The appeals board, a workers’ compensation judge, or any party to the action or proceeding, may, in any investigation or hearing before the appeals board, cause the deposition of witnesses residing within or without the state to be taken in the manner prescribed by law for like depositions in civil actions in the superior courts of this state under Title 4 (commencing with Section 2016.010) of Part 4 of the Code of Civil Procedure. To that end the attendance of witnesses and the production of records may be required. Depositions may be taken outside the state before any officer authorized to administer oaths. The appeals board or a workers’ compensation judge in any proceeding before the appeals board may cause evidence to be taken in other jurisdictions before the agency authorized to hear workers’ compensation matters in those other jurisdictions.
 
@@ -9248,7 +9248,7 @@ No informality in any proceeding or in the manner of taking testimony shall inva
 
 <a id="sec-5800"></a>
 
-#### [5800.](../../../src/law/us-ca/LAB/5800.xml "LAB5800.19651513")
+#### [5800.](../../../src/law/us-ca/LAB/5800.xml "LAB5800.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5800.)
 
 All awards of the appeals board either for the payment of compensation or for the payment of death benefits, shall carry interest at the same rate as judgments in civil actions on all due and unpaid payments from the date of the making and filing of said award. Such interest shall run from the date of making and filing of an award, as to amounts which by the terms of the award are payable forthwith. As to amounts which under the terms of the award subsequently become due in installments or otherwise, such interest shall run from the date when each such amount becomes due and payable.
 
@@ -9256,7 +9256,7 @@ All awards of the appeals board either for the payment of compensation or for th
 
 <a id="sec-5800.5"></a>
 
-#### [5800.5.](../../../src/law/us-ca/LAB/5800.5.xml "LAB5800.5.19531256")
+#### [5800.5.](../../../src/law/us-ca/LAB/5800.5.xml "LAB5800.5.19531256") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5800.5.)
 
 The 30-day period specified in [Section 5313][LAB 5313], shall run from the date of the submission of the application for decision and the provisions requiring the decision within such 30-day period shall be deemed mandatory and not merely directive.
 
@@ -9264,7 +9264,7 @@ The 30-day period specified in [Section 5313][LAB 5313], shall run from the date
 
 <a id="sec-5801"></a>
 
-#### [5801.](../../../src/law/us-ca/LAB/5801.xml "LAB5801.19651513")
+#### [5801.](../../../src/law/us-ca/LAB/5801.xml "LAB5801.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5801.)
 
 The appeals board in its award may fix and determine the total amount of compensation to be paid and specify the manner of payment, or may fix and determine the weekly disability payment to be made and order payment thereof during the continuance of disability.
 
@@ -9274,7 +9274,7 @@ In the event the injured employee or the dependent of a deceased employee prevai
 
 <a id="sec-5802"></a>
 
-#### [5802.](../../../src/law/us-ca/LAB/5802.xml "LAB5802.19651513")
+#### [5802.](../../../src/law/us-ca/LAB/5802.xml "LAB5802.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5802.)
 
 If, in any proceeding under this division, it is proved that an injury has been suffered for which the employer would be liable to pay compensation if disability had resulted therefrom, but it is not proved that any disability has resulted, the appeals board may, instead of dismissing the application, award a nominal disability indemnity, if it appears that disability is likely to result at a future time.
 
@@ -9282,7 +9282,7 @@ If, in any proceeding under this division, it is proved that an injury has been 
 
 <a id="sec-5803"></a>
 
-#### [5803.](../../../src/law/us-ca/LAB/5803.xml "LAB5803.198292216")
+#### [5803.](../../../src/law/us-ca/LAB/5803.xml "LAB5803.198292216") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5803.)
 
 The appeals board has continuing jurisdiction over all its orders, decisions, and awards made and entered under the provisions of this division, and the decisions and orders of the rehabilitation unit established under [Section 139.5][LAB 139.5]. At any time, upon notice and after an opportunity to be heard is given to the parties in interest, the appeals board may rescind, alter, or amend any order, decision, or award, good cause appearing therefor.
 
@@ -9292,15 +9292,15 @@ This power includes the right to review, grant or regrant, diminish, increase, o
 
 <a id="sec-5803.5"></a>
 
-#### [5803.5.](../../../src/law/us-ca/LAB/5803.5.xml "LAB5803.5.199111633")
+#### [5803.5.](../../../src/law/us-ca/LAB/5803.5.xml "LAB5803.5.199111633") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5803.5.)
 
-Any conviction pursuant to [Section 1871.4 of the Insurance Code][INS 1871.4] that materially affects the basis of any order, decision, or award of the appeals board shall be sufficient grounds for a reconsideration of that order, decision, or award.
+Any conviction pursuant to Section 1871.4 of the Insurance Code that materially affects the basis of any order, decision, or award of the appeals board shall be sufficient grounds for a reconsideration of that order, decision, or award.
 
 <p class="history">Added by Stats. 1991, Ch. 116, Sec. 33.</p>
 
 <a id="sec-5804"></a>
 
-#### [5804.](../../../src/law/us-ca/LAB/5804.xml "LAB5804.19651513")
+#### [5804.](../../../src/law/us-ca/LAB/5804.xml "LAB5804.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5804.)
 
 No award of compensation shall be rescinded, altered, or amended after five years from the date of the injury except upon a petition by a party in interest filed within such five years and any counterpetition seeking other relief filed by the adverse party within 30 days of the original petition raising issues in addition to those raised by such original petition. Provided, however, that after an award has been made finding that there was employment and the time to petition for a rehearing or reconsideration or review has expired or such petition if made has been determined, the appeals board upon a petition to reopen shall not have the power to find that there was no employment.
 
@@ -9308,7 +9308,7 @@ No award of compensation shall be rescinded, altered, or amended after five year
 
 <a id="sec-5805"></a>
 
-#### [5805.](../../../src/law/us-ca/LAB/5805.xml "LAB5805.193790")
+#### [5805.](../../../src/law/us-ca/LAB/5805.xml "LAB5805.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5805.)
 
 Any order, decision, or award rescinding, altering or amending a prior order, decision, or award shall have the effect herein provided for original orders, decisions, and awards.
 
@@ -9316,7 +9316,7 @@ Any order, decision, or award rescinding, altering or amending a prior order, de
 
 <a id="sec-5806"></a>
 
-#### [5806.](../../../src/law/us-ca/LAB/5806.xml "LAB5806.199212264")
+#### [5806.](../../../src/law/us-ca/LAB/5806.xml "LAB5806.199212264") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5806.)
 
 Any party affected thereby may file a certified copy of the findings and order, decision, or award of the appeals board with the clerk of the superior court of any county. Judgment shall be entered immediately by the clerk in conformity therewith. The words “any party affected thereby” include the Uninsured Employers Fund. In any case in which the findings and order, decision, or award of the appeals board is against an employer that has failed to secure the payment of compensation, the State of California on behalf of the Uninsured Employers Fund shall be entitled to have judgment entered not only against the employer, but also against any person found to be parents or substantial shareholders under [Section 3717][LAB 3717].
 
@@ -9324,7 +9324,7 @@ Any party affected thereby may file a certified copy of the findings and order, 
 
 <a id="sec-5807"></a>
 
-#### [5807.](../../../src/law/us-ca/LAB/5807.xml "LAB5807.19651513")
+#### [5807.](../../../src/law/us-ca/LAB/5807.xml "LAB5807.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5807.)
 
 The certified copy of the findings and order, decision, or award of the appeals board and a copy of the judgment constitute the judgment-roll. The pleadings, all orders of the appeals board, its original findings and order, decision, or award, and all other papers and documents filed in the cause shall remain on file in the office of the appeals board.
 
@@ -9332,7 +9332,7 @@ The certified copy of the findings and order, decision, or award of the appeals 
 
 <a id="sec-5808"></a>
 
-#### [5808.](../../../src/law/us-ca/LAB/5808.xml "LAB5808.19651513")
+#### [5808.](../../../src/law/us-ca/LAB/5808.xml "LAB5808.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5808.)
 
 The appeals board or a member thereof may stay the execution of any judgment entered upon an order, decision, or award of the appeals board, upon good cause appearing therefor and may impose the terms and conditions of the stay of execution. A certified copy of such order shall be filed with the clerk entering judgment. Where it is desirable to stay the enforcement of an order, decision, or award and a certified copy thereof and of the findings has not been issued, the appeals board or a member thereof may order the certified copy to be withheld with the same force and under the same conditions as it might issue a stay of execution if the certified copy had been issued and judgment entered thereon.
 
@@ -9340,7 +9340,7 @@ The appeals board or a member thereof may stay the execution of any judgment ent
 
 <a id="sec-5809"></a>
 
-#### [5809.](../../../src/law/us-ca/LAB/5809.xml "LAB5809.19651513")
+#### [5809.](../../../src/law/us-ca/LAB/5809.xml "LAB5809.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5809.)
 
 When a judgment is satisfied in fact, otherwise than upon an execution, the appeals board may, upon motion of either party or of its own motion, order the entry of satisfaction of the judgment. The clerk shall enter satisfaction of judgment only upon the filing of a certified copy of such order.
 
@@ -9348,7 +9348,7 @@ When a judgment is satisfied in fact, otherwise than upon an execution, the appe
 
 <a id="sec-5810"></a>
 
-#### [5810.](../../../src/law/us-ca/LAB/5810.xml "LAB5810.19651513")
+#### [5810.](../../../src/law/us-ca/LAB/5810.xml "LAB5810.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5810.)
 
 The orders, findings, decisions, or awards of the appeals board made and entered under this division may be reviewed by the courts specified in Sections 5950 to 5956 within the time and in the manner therein specified and not otherwise.
 
@@ -9356,7 +9356,7 @@ The orders, findings, decisions, or awards of the appeals board made and entered
 
 <a id="sec-5811"></a>
 
-#### [5811.](../../../src/law/us-ca/LAB/5811.xml "LAB5811.201686812")
+#### [5811.](../../../src/law/us-ca/LAB/5811.xml "LAB5811.201686812") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5811.)
 
 (a) No fees shall be charged by the clerk of any court for the performance of any official service required by this division, except for the docketing of awards as judgments and for certified copies of transcripts thereof. In all proceedings under this division before the appeals board, costs as between the parties may be allowed by the appeals board.
 
@@ -9382,7 +9382,7 @@ A qualified interpreter may render services during the following:
 
 <a id="sec-5813"></a>
 
-#### [5813.](../../../src/law/us-ca/LAB/5813.xml "LAB5813.1993124241")
+#### [5813.](../../../src/law/us-ca/LAB/5813.xml "LAB5813.1993124241") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5813.)
 
 (a) The workers’ compensation referee or appeals board may order a party, the party’s attorney, or both, to pay any reasonable expenses, including attorney’s fees and costs, incurred by another party as a result of bad-faith actions or tactics that are frivolous or solely intended to cause unnecessary delay. In addition, a workers’ compensation referee or the appeals board, in its sole discretion, may order additional sanctions not to exceed two thousand five hundred dollars (\$2,500) to be transmitted to the General Fund.
 
@@ -9394,7 +9394,7 @@ A qualified interpreter may render services during the following:
 
 <a id="sec-5814"></a>
 
-#### [5814.](../../../src/law/us-ca/LAB/5814.xml "LAB5814.20043443")
+#### [5814.](../../../src/law/us-ca/LAB/5814.xml "LAB5814.20043443") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5814.)
 
 (a) When payment of compensation has been unreasonably delayed or refused, either prior to or subsequent to the issuance of an award, the amount of the payment unreasonably delayed or refused shall be increased up to 25 percent or up to ten thousand dollars (\$10,000), whichever is less. In any proceeding under this section, the appeals board shall use its discretion to accomplish a fair balance and substantial justice between the parties.
 
@@ -9418,7 +9418,7 @@ A qualified interpreter may render services during the following:
 
 <a id="sec-5814.1"></a>
 
-#### [5814.1.](../../../src/law/us-ca/LAB/5814.1.xml "LAB5814.1.198189410")
+#### [5814.1.](../../../src/law/us-ca/LAB/5814.1.xml "LAB5814.1.198189410") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5814.1.)
 
 When the payment of compensation has been unreasonably delayed or refused prior to the issuance of an award, and the director has provided discretionary compensation pursuant to [Section 4903.3][LAB 4903.3], the appeals board shall award to the director a penalty to be paid by the employer in the amount of 10 percent of the compensation so provided by the director, such penalty to be in addition to the penalty imposed by [Section 5814][LAB 5814]. The question of delay and the reasonableness of the cause therefor shall be determined by the appeals board in accordance with the facts.
 
@@ -9426,7 +9426,7 @@ When the payment of compensation has been unreasonably delayed or refused prior 
 
 <a id="sec-5814.3"></a>
 
-#### [5814.3.](../../../src/law/us-ca/LAB/5814.3.xml "LAB5814.3.2023131145")
+#### [5814.3.](../../../src/law/us-ca/LAB/5814.3.xml "LAB5814.3.2023131145") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5814.3.)
 
 (a) Notwithstanding [Section 5814][LAB 5814], when liability has been unreasonably rejected for claims of injury or illness as defined in Sections 3212 to 3213.2, inclusive, the amount of the penalty shall be five times the amount of the benefits unreasonably delayed due to the rejection of liability, but in no case shall the penalty exceed fifty thousand dollars (\$50,000). The question of rejection and the reasonableness of the cause shall be determined by the appeals board in accordance with the facts.
 
@@ -9438,7 +9438,7 @@ When the payment of compensation has been unreasonably delayed or refused prior 
 
 <a id="sec-5814.5"></a>
 
-#### [5814.5.](../../../src/law/us-ca/LAB/5814.5.xml "LAB5814.5.2002682")
+#### [5814.5.](../../../src/law/us-ca/LAB/5814.5.xml "LAB5814.5.2002682") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5814.5.)
 
 When the payment of compensation has been unreasonably delayed or refused subsequent to the issuance of an award by an employer that has secured the payment of compensation pursuant to [Section 3700][LAB 3700], the appeals board shall, in addition to increasing the order, decision, or award pursuant to [Section 5814][LAB 5814], award reasonable attorneys’ fees incurred in enforcing the payment of compensation awarded.
 
@@ -9446,7 +9446,7 @@ When the payment of compensation has been unreasonably delayed or refused subseq
 
 <a id="sec-5814.6"></a>
 
-#### [5814.6.](../../../src/law/us-ca/LAB/5814.6.xml "LAB5814.6.20043444")
+#### [5814.6.](../../../src/law/us-ca/LAB/5814.6.xml "LAB5814.6.20043444") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5814.6.)
 
 (a) Any employer or insurer that knowingly violates [Section 5814][LAB 5814] with a frequency that indicates a general business practice is liable for administrative penalties of not to exceed four hundred thousand dollars (\$400,000). Penalty payments shall be imposed by the administrative director and deposited into the Return-to-Work Fund established pursuant to [Section 139.48][LAB 139.48].
 
@@ -9458,7 +9458,7 @@ When the payment of compensation has been unreasonably delayed or refused subseq
 
 <a id="sec-5815"></a>
 
-#### [5815.](../../../src/law/us-ca/LAB/5815.xml "LAB5815.19651513")
+#### [5815.](../../../src/law/us-ca/LAB/5815.xml "LAB5815.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5815.)
 
 Every order, decision or award, other than an order merely appointing a trustee or guardian, shall contain a determination of all issues presented for determination by the appeals board prior thereto and not theretofore determined. Any issue not so determined will be deemed decided adversely as to the party in whose interest such issue was raised.
 
@@ -9466,7 +9466,7 @@ Every order, decision or award, other than an order merely appointing a trustee 
 
 <a id="sec-5816"></a>
 
-#### [5816.](../../../src/law/us-ca/LAB/5816.xml "LAB5816.19951583")
+#### [5816.](../../../src/law/us-ca/LAB/5816.xml "LAB5816.19951583") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5816.)
 
 A determination of facts by the appeals board under this chapter has no collateral estoppel effect on a subsequent criminal prosecution and does not preclude litigation of those same facts in the criminal proceeding.
 
@@ -9486,7 +9486,7 @@ A determination of facts by the appeals board under this chapter has no collater
 
 <a id="sec-5900"></a>
 
-##### [5900.](../../../src/law/us-ca/LAB/5900.xml "LAB5900.198532627")
+##### [5900.](../../../src/law/us-ca/LAB/5900.xml "LAB5900.198532627") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5900.)
 
 (a) Any person aggrieved directly or indirectly by any final order, decision, or award made and filed by the appeals board or a workers’ compensation judge under any provision contained in this division, may petition the appeals board for reconsideration in respect to any matters determined or covered by the final order, decision, or award, and specified in the petition for reconsideration. The petition shall be made only within the time and in the manner specified in this chapter.
 
@@ -9496,7 +9496,7 @@ A determination of facts by the appeals board under this chapter has no collater
 
 <a id="sec-5901"></a>
 
-##### [5901.](../../../src/law/us-ca/LAB/5901.xml "LAB5901.198532628")
+##### [5901.](../../../src/law/us-ca/LAB/5901.xml "LAB5901.198532628") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5901.)
 
 No cause of action arising out of any final order, decision or award made and filed by the appeals board or a workers’ compensation judge shall accrue in any court to any person until and unless the appeals board on its own motion sets aside the final order, decision, or award and removes the proceeding to itself or if the person files a petition for reconsideration, and the reconsideration is granted or denied. Nothing herein contained shall prevent the enforcement of any final order, decision, or award, in the manner provided in this division.
 
@@ -9504,7 +9504,7 @@ No cause of action arising out of any final order, decision or award made and fi
 
 <a id="sec-5902"></a>
 
-##### [5902.](../../../src/law/us-ca/LAB/5902.xml "LAB5902.198532629")
+##### [5902.](../../../src/law/us-ca/LAB/5902.xml "LAB5902.198532629") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5902.)
 
 The petition for reconsideration shall set forth specifically and in full detail the grounds upon which the petitioner considers the final order, decision or award made and filed by the appeals board or a workers’ compensation judge to be unjust or unlawful, and every issue to be considered by the appeals board. The petition shall be verified upon oath in the manner required for verified pleadings in courts of record and shall contain a general statement of any evidence or other matters upon which the applicant relies in support thereof.
 
@@ -9512,7 +9512,7 @@ The petition for reconsideration shall set forth specifically and in full detail
 
 <a id="sec-5903"></a>
 
-##### [5903.](../../../src/law/us-ca/LAB/5903.xml "LAB5903.198532630")
+##### [5903.](../../../src/law/us-ca/LAB/5903.xml "LAB5903.198532630") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5903.)
 
 At any time within 20 days after the service of any final order, decision, or award made and filed by the appeals board or a workers’ compensation judge granting or denying compensation, or arising out of or incidental thereto, any person aggrieved thereby may petition for reconsideration upon one or more of the following grounds and no other:
 
@@ -9532,7 +9532,7 @@ Nothing contained in this section shall limit the grant of continuing jurisdicti
 
 <a id="sec-5904"></a>
 
-##### [5904.](../../../src/law/us-ca/LAB/5904.xml "LAB5904.1951778")
+##### [5904.](../../../src/law/us-ca/LAB/5904.xml "LAB5904.1951778") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5904.)
 
 The petitioner for reconsideration shall be deemed to have finally waived all objections, irregularities, and illegalities concerning the matter upon which the reconsideration is sought other than those set forth in the petition for reconsideration.
 
@@ -9540,7 +9540,7 @@ The petitioner for reconsideration shall be deemed to have finally waived all ob
 
 <a id="sec-5905"></a>
 
-##### [5905.](../../../src/law/us-ca/LAB/5905.xml "LAB5905.19651513")
+##### [5905.](../../../src/law/us-ca/LAB/5905.xml "LAB5905.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5905.)
 
 A copy of the petition for reconsideration shall be served forthwith upon all adverse parties by the person petitioning for reconsideration. Any adverse party may file an answer thereto within 10 days thereafter. Such answer shall likewise be verified. The appeals board may require the petition for reconsideration to be served on other persons designated by it.
 
@@ -9548,7 +9548,7 @@ A copy of the petition for reconsideration shall be served forthwith upon all ad
 
 <a id="sec-5906"></a>
 
-##### [5906.](../../../src/law/us-ca/LAB/5906.xml "LAB5906.198532631")
+##### [5906.](../../../src/law/us-ca/LAB/5906.xml "LAB5906.198532631") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5906.)
 
 Upon the filing of a petition for reconsideration, or having granted reconsideration upon its own motion, the appeals board may, with or without further proceedings and with or without notice affirm, rescind, alter, or amend the order, decision, or award made and filed by the appeals board or the workers’ compensation judge on the basis of the evidence previously submitted in the case, or may grant reconsideration and direct the taking of additional evidence. Notice of the time and place of any hearing on reconsideration shall be given to the petitioner and adverse parties and to other persons as the appeals board orders.
 
@@ -9556,7 +9556,7 @@ Upon the filing of a petition for reconsideration, or having granted reconsidera
 
 <a id="sec-5907"></a>
 
-##### [5907.](../../../src/law/us-ca/LAB/5907.xml "LAB5907.2006538492")
+##### [5907.](../../../src/law/us-ca/LAB/5907.xml "LAB5907.2006538492") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5907.)
 
 If, at the time of granting reconsideration, it appears to the satisfaction of the appeals board that no sufficient reason exists for taking further testimony, the appeals board may affirm, rescind, alter, or amend the order, decision, or award made and filed by the appeals board or the workers’ compensation judge and may, without further proceedings, without notice, and without setting a time and place for further hearing, enter its findings, order, decision, or award based upon the record in the case.
 
@@ -9564,7 +9564,7 @@ If, at the time of granting reconsideration, it appears to the satisfaction of t
 
 <a id="sec-5908"></a>
 
-##### [5908.](../../../src/law/us-ca/LAB/5908.xml "LAB5908.198989254")
+##### [5908.](../../../src/law/us-ca/LAB/5908.xml "LAB5908.198989254") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5908.)
 
 (a) After the taking of additional evidence and a consideration of all of the facts the appeals board may affirm, rescind, alter, or amend the original order, decision, or award. An order, decision, or award made following reconsideration which affirms, rescinds, alters, or amends the original order, decision, or award shall be made by the appeals board but shall not affect any right or the enforcement of any right arising from or by virtue of the original order, decision, or award, unless so ordered by the appeals board.
 
@@ -9574,7 +9574,7 @@ If, at the time of granting reconsideration, it appears to the satisfaction of t
 
 <a id="sec-5908.5"></a>
 
-##### [5908.5.](../../../src/law/us-ca/LAB/5908.5.xml "LAB5908.5.198532633")
+##### [5908.5.](../../../src/law/us-ca/LAB/5908.5.xml "LAB5908.5.198532633") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5908.5.)
 
 Any decision of the appeals board granting or denying a petition for reconsideration or affirming, rescinding, altering, or amending the original findings, order, decision, or award following reconsideration shall be made by the appeals board and not by a workers’ compensation judge and shall be in writing, signed by a majority of the appeals board members assigned thereto, and shall state the evidence relied upon and specify in detail the reasons for the decision.
 
@@ -9584,7 +9584,7 @@ The requirements of this section shall in no way be construed so as to broaden t
 
 <a id="sec-5909"></a>
 
-##### [5909.](../../../src/law/us-ca/LAB/5909.xml "LAB5909.20268319")
+##### [5909.](../../../src/law/us-ca/LAB/5909.xml "LAB5909.20268319") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5909.)
 
 (a) A petition for reconsideration is deemed to have been denied by the appeals board unless it is acted upon within 60 days from the date a trial judge transmits a case to the appeals board.
 
@@ -9596,7 +9596,7 @@ The requirements of this section shall in no way be construed so as to broaden t
 
 <a id="sec-5910"></a>
 
-##### [5910.](../../../src/law/us-ca/LAB/5910.xml "LAB5910.19651513")
+##### [5910.](../../../src/law/us-ca/LAB/5910.xml "LAB5910.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5910.)
 
 The filing of a petition for reconsideration shall suspend for a period of 10 days the order, decision, or award affected, insofar as it applies to the parties to the petition, unless otherwise ordered by the appeals board. The appeals board upon the terms and conditions which it by order directs, may stay, suspend, or postpone the order, decision, or award during the pendency of the reconsideration.
 
@@ -9604,7 +9604,7 @@ The filing of a petition for reconsideration shall suspend for a period of 10 da
 
 <a id="sec-5911"></a>
 
-##### [5911.](../../../src/law/us-ca/LAB/5911.xml "LAB5911.19651513")
+##### [5911.](../../../src/law/us-ca/LAB/5911.xml "LAB5911.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5911.)
 
 Nothing contained in this article shall be construed to prevent the appeals board, on petition of an aggrieved party or on its own motion, from granting reconsideration of an original order, decision, or award made and filed by the appeals board within the same time specified for reconsideration of an original order, decision, or award.
 
@@ -9618,7 +9618,7 @@ Nothing contained in this article shall be construed to prevent the appeals boar
 
 <a id="sec-5950"></a>
 
-##### [5950.](../../../src/law/us-ca/LAB/5950.xml "LAB5950.1978661")
+##### [5950.](../../../src/law/us-ca/LAB/5950.xml "LAB5950.1978661") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5950.)
 
 Any person affected by an order, decision, or award of the appeals board may, within the time limit specified in this section, apply to the Supreme Court or to the court of appeal for the appellate district in which he resides, for a writ of review, for the purpose of inquiring into and determining the lawfulness of the original order, decision, or award or of the order, decision, or award following reconsideration. The application for writ of review must be made within 45 days after a petition for reconsideration is denied, or, if a petition is granted or reconsideration is had on the appeal board’s own motion, within 45 days after the filing of the order, decision, or award following reconsideration.
 
@@ -9626,7 +9626,7 @@ Any person affected by an order, decision, or award of the appeals board may, wi
 
 <a id="sec-5951"></a>
 
-##### [5951.](../../../src/law/us-ca/LAB/5951.xml "LAB5951.19651513")
+##### [5951.](../../../src/law/us-ca/LAB/5951.xml "LAB5951.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5951.)
 
 The writ of review shall be made returnable at a time and place then or thereafter specified by court order and shall direct the appeals board to certify its record in the case to the court within the time therein specified. No new or additional evidence shall be introduced in such court, but the cause shall be heard on the record of the appeals board, as certified to by it.
 
@@ -9634,7 +9634,7 @@ The writ of review shall be made returnable at a time and place then or thereaft
 
 <a id="sec-5952"></a>
 
-##### [5952.](../../../src/law/us-ca/LAB/5952.xml "LAB5952.19651513")
+##### [5952.](../../../src/law/us-ca/LAB/5952.xml "LAB5952.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5952.)
 
 The review by the court shall not be extended further than to determine, based upon the entire record which shall be certified by the appeals board, whether:
 
@@ -9654,7 +9654,7 @@ Nothing in this section shall permit the court to hold a trial de novo, to take 
 
 <a id="sec-5953"></a>
 
-##### [5953.](../../../src/law/us-ca/LAB/5953.xml "LAB5953.19651513")
+##### [5953.](../../../src/law/us-ca/LAB/5953.xml "LAB5953.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5953.)
 
 The findings and conclusions of the appeals board on questions of fact are conclusive and final and are not subject to review. Such questions of fact shall include ultimate facts and the findings and conclusions of the appeals board. The appeals board and each party to the action or proceeding before the appeals board shall have the right to appear in the review proceeding. Upon the hearing, the court shall enter judgment either affirming or annulling the order, decision, or award, or the court may remand the case for further proceedings before the appeals board.
 
@@ -9662,7 +9662,7 @@ The findings and conclusions of the appeals board on questions of fact are concl
 
 <a id="sec-5954"></a>
 
-##### [5954.](../../../src/law/us-ca/LAB/5954.xml "LAB5954.19651513")
+##### [5954.](../../../src/law/us-ca/LAB/5954.xml "LAB5954.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5954.)
 
 The provisions of the Code of Civil Procedure relating to writs of review shall, so far as applicable, apply to proceedings in the courts under the provisions of this article. A copy of every pleading filed pursuant to the terms of this article shall be served on the appeals board and upon every party who entered an appearance in the action before the appeals board and whose interest therein is adverse to the party filing such pleading.
 
@@ -9670,7 +9670,7 @@ The provisions of the Code of Civil Procedure relating to writs of review shall,
 
 <a id="sec-5955"></a>
 
-##### [5955.](../../../src/law/us-ca/LAB/5955.xml "LAB5955.196717")
+##### [5955.](../../../src/law/us-ca/LAB/5955.xml "LAB5955.196717") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5955.)
 
 No court of this state, except the Supreme Court and the courts of appeal to the extent herein specified, has jurisdiction to review, reverse, correct, or annul any order, rule, decision, or award of the appeals board, or to suspend or delay the operation or execution thereof, or to restrain, enjoin, or interfere with the appeals board in the performance of its duties but a writ of mandate shall lie from the Supreme Court or a court of appeal in all proper cases.
 
@@ -9678,7 +9678,7 @@ No court of this state, except the Supreme Court and the courts of appeal to the
 
 <a id="sec-5956"></a>
 
-##### [5956.](../../../src/law/us-ca/LAB/5956.xml "LAB5956.19651513")
+##### [5956.](../../../src/law/us-ca/LAB/5956.xml "LAB5956.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5956.)
 
 The filing of a petition for, or the pendency of, a writ of review shall not of itself stay or suspend the operation of any order, rule, decision, or award of the appeals board, but the court before which the petition is filed may stay or suspend, in whole or in part, the operation of the order, decision, or award of the appeals board subject to review, upon the terms and conditions which it by order directs, except as provided in Article 3 of this chapter.
 
@@ -9692,7 +9692,7 @@ The filing of a petition for, or the pendency of, a writ of review shall not of 
 
 <a id="sec-6000"></a>
 
-##### [6000.](../../../src/law/us-ca/LAB/6000.xml "LAB6000.1982517310")
+##### [6000.](../../../src/law/us-ca/LAB/6000.xml "LAB6000.1982517310") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6000.)
 
 The operation of any order, decision, or award of the appeals board under the provisions of this division or any judgment entered thereon, shall not at any time be stayed by the court to which petition is made for a writ of review, unless an undertaking is executed on the part of the petitioner.
 
@@ -9700,7 +9700,7 @@ The operation of any order, decision, or award of the appeals board under the pr
 
 <a id="sec-6001"></a>
 
-##### [6001.](../../../src/law/us-ca/LAB/6001.xml "LAB6001.19651513")
+##### [6001.](../../../src/law/us-ca/LAB/6001.xml "LAB6001.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6001.)
 
 The undertaking shall provide that:
 
@@ -9714,7 +9714,7 @@ The undertaking shall provide that:
 
 <a id="sec-6002"></a>
 
-##### [6002.](../../../src/law/us-ca/LAB/6002.xml "LAB6002.19651513")
+##### [6002.](../../../src/law/us-ca/LAB/6002.xml "LAB6002.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6002.)
 
 The undertaking shall be filed with the appeals board. The certificate of the appeals board, or any proper officer thereof, of the filing and approval of such undertaking, is sufficient evidence of the compliance of the petitioner with the provisions of this article.
 
@@ -9722,74 +9722,6 @@ The undertaking shall be filed with the appeals board. The certificate of the ap
 
 <!-- Cross-reference links: generated by tools/render_md.py (LINK_PATTERNS); not part of the Legislature's text. -->
 
-[BPC 19612.9]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=19612.9.
-[BPC 2415]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=2415.
-[BPC 2914]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=2914.
-[BPC 4016]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=4016.
-[BPC 4022]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=4022.
-[BPC 4024]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=4024.
-[BPC 650]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=650.
-[BPC 805]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=805.
-[CIV 51]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=51.
-[CIV 56.05]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=56.05.
-[CORP 13401]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CORP&sectionNum=13401.
-[CORP 175]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CORP&sectionNum=175.
-[CORP 25100]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CORP&sectionNum=25100.
-[CORP 25101]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CORP&sectionNum=25101.
-[CORP 25111]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CORP&sectionNum=25111.
-[CORP 25112]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CORP&sectionNum=25112.
-[CORP 25130]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CORP&sectionNum=25130.
-[EDC 52301]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=52301.
-[EDC 68120]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=68120.
-[EDC 69432.7]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=69432.7.
-[EDC 69535]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=69535.
-[EVID 783]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=783.
-[GOV 11435.40]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=11435.40.
-[GOV 12945.2]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=12945.2.
-[GOV 16.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=16.5.
-[GOV 16003]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=16003.
-[GOV 16310]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=16310.
-[GOV 16400]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=16400.
-[GOV 19820]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=19820.
-[GOV 19886]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=19886.
-[GOV 20390]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=20390.
-[GOV 20400]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=20400.
-[GOV 20402]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=20402.
-[GOV 20403]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=20403.
-[GOV 21293.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=21293.1.
-[GOV 22822]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=22822.
-[GOV 31469.3]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=31469.3.
-[GOV 3513]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=3513.
-[GOV 3517.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=3517.5.
-[GOV 50920]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=50920.
-[GOV 8558]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=8558.
-[GOV 925.6]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=925.6.
-[GOV 9795]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=9795.
-[HSC 11007]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11007.
-[HSC 1206]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1206.
-[HSC 1250]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1250.
-[HSC 1317.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1317.1.
-[HSC 1345]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1345.
-[HSC 1349]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1349.
-[HSC 1367.04]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1367.04.
-[HSC 1374.33]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1374.33.
-[HSC 1799.107]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1799.107.
-[HSC 19825]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=19825.
-[HSC 50087]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=50087.
-[HSC 50692]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=50692.
-[INS 10121]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=10121.
-[INS 10133]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=10133.
-[INS 10270.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=10270.5.
-[INS 106]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=106.
-[INS 11663]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11663.
-[INS 11730]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11730.
-[INS 11735]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11735.
-[INS 1215]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=1215.
-[INS 1871.2]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=1871.2.
-[INS 1871.4]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=1871.4.
-[INS 1872.83]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=1872.83.
-[INS 1877.4]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=1877.4.
-[INS 750]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=750.
 [LAB 1200]: division-2.md#sec-1200
 [LAB 129]: division-1.md#sec-129
 [LAB 129.5]: division-1.md#sec-129.5
@@ -10017,31 +9949,3 @@ The undertaking shall be filed with the appeals board. The certificate of the ap
 [LAB 7110]: division-5.md#sec-7110
 [LAB 77.5]: division-1.md#sec-77.5
 [LAB 96]: division-1.md#sec-96
-[PEN 11417]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=11417.
-[PEN 1202.4]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1202.4.
-[PEN 17]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=17.
-[PEN 549]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=549.
-[PEN 550]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=550.
-[PEN 830.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=830.1.
-[PEN 830.2]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=830.2.
-[PEN 830.31]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=830.31.
-[PEN 830.32]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=830.32.
-[PEN 830.33]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=830.33.
-[PEN 830.37]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=830.37.
-[PEN 830.38]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=830.38.
-[PEN 830.39]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=830.39.
-[PEN 830.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=830.5.
-[PEN 832.6]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=832.6.
-[PRC 14302]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=14302.
-[RTC 17384]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=17384.
-[UIC 1339.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=1339.1.
-[UIC 2629.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=2629.1.
-[UIC 2708]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=2708.
-[UIC 606.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=606.5.
-[VEH 2250.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=2250.1.
-[WIC 11477]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=11477.
-[WIC 12302.2]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=12302.2.
-[WIC 14105.192]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14105.192.
-[WIC 4100]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4100.
-[WIC 564]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=564.
-[WIC 725]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=725.

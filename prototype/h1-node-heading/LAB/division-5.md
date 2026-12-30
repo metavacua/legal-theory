@@ -22,7 +22,7 @@ source: ../../../src/law/us-ca/SOURCE.txt
 
 <a id="sec-6300"></a>
 
-#### [6300.](../../../src/law/us-ca/LAB/6300.xml "LAB6300.1973993")
+#### [6300.](../../../src/law/us-ca/LAB/6300.xml "LAB6300.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6300.)
 
 The California Occupational Safety and Health Act of 1973 is hereby enacted for the purpose of assuring safe and healthful working conditions for all California working men and women by authorizing the enforcement of effective standards, assisting and encouraging employers to maintain safe and healthful working conditions, and by providing for research, information, education, training, and enforcement in the field of occupational safety and health.
 
@@ -30,7 +30,7 @@ The California Occupational Safety and Health Act of 1973 is hereby enacted for 
 
 <a id="sec-6301"></a>
 
-#### [6301.](../../../src/law/us-ca/LAB/6301.xml "LAB6301.1973993")
+#### [6301.](../../../src/law/us-ca/LAB/6301.xml "LAB6301.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6301.)
 
 The definitions set forth in this chapter shall govern the construction and interpretation of this part.
 
@@ -38,7 +38,7 @@ The definitions set forth in this chapter shall govern the construction and inte
 
 <a id="sec-6302"></a>
 
-#### [6302.](../../../src/law/us-ca/LAB/6302.xml "LAB6302.20257342")
+#### [6302.](../../../src/law/us-ca/LAB/6302.xml "LAB6302.20257342") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6302.)
 
 As used in this division:
 
@@ -54,7 +54,7 @@ As used in this division:
 
 (f) “Appeals board” means the Occupational Safety and Health Appeals Board, within the department.
 
-(g) “Aquaculture” means a form of agriculture as defined in [Section 17 of the Fish and Game Code][FGC 17].
+(g) “Aquaculture” means a form of agriculture as defined in Section 17 of the Fish and Game Code.
 
 (h) “Serious injury or illness” means any injury or illness occurring in a place of employment or in connection with any employment that requires inpatient hospitalization, for other than medical observation or diagnostic testing, or in which an employee suffers an amputation, the loss of an eye, or any serious degree of permanent disfigurement, but does not include any injury or illness or death caused by an accident on a public street or highway, unless the accident occurred in a construction zone. “Serious injury or illness” includes silicosis and silica-related lung cancer.
 
@@ -64,7 +64,7 @@ As used in this division:
 
 <a id="sec-6303"></a>
 
-#### [6303.](../../../src/law/us-ca/LAB/6303.xml "LAB6303.20248951")
+#### [6303.](../../../src/law/us-ca/LAB/6303.xml "LAB6303.20248951") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6303.)
 
 (a) “Place of employment” means any place, and the premises appurtenant thereto, where employment is carried on, except a place where the health and safety jurisdiction is vested by law in, and actively exercised by, any state or federal agency other than the division.
 
@@ -72,7 +72,7 @@ As used in this division:
 
 (1) Household domestic service that is publicly funded, including publicly funded household domestic service provided to a recipient, client, or beneficiary with a share of cost in that service.
 
-(2) Employment in family daycare homes, as defined in subdivision (a) of [Section 1596.78 of the Health and Safety Code][HSC 1596.78].
+(2) Employment in family daycare homes, as defined in subdivision (a) of Section 1596.78 of the Health and Safety Code.
 
 (3) Individuals who, in their own residences, privately employ persons to perform for the benefit of such individuals what are commonly regarded as ordinary domestic household tasks, including housecleaning, cooking, and caregiving.
 
@@ -88,7 +88,7 @@ As used in this division:
 
 <a id="sec-6303.5"></a>
 
-#### [6303.5.](../../../src/law/us-ca/LAB/6303.5.xml "LAB6303.5.1988")
+#### [6303.5.](../../../src/law/us-ca/LAB/6303.5.xml "LAB6303.5.1988") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6303.5.)
 
 Nothing in this division shall be construed to limit the jurisdiction of the state over any employmment or place of employment by reason of the exercise of occupational safety and health jurisdiction by any federal agency if federal jurisdiction is being exercised under a federal law which expressly authorizes concurrent state jurisdiction over occupational safety or health issues.
 
@@ -96,7 +96,7 @@ Nothing in this division shall be construed to limit the jurisdiction of the sta
 
 <a id="sec-6304"></a>
 
-#### [6304.](../../../src/law/us-ca/LAB/6304.xml "LAB6304.19711751")
+#### [6304.](../../../src/law/us-ca/LAB/6304.xml "LAB6304.19711751") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6304.)
 
 “Employer” shall have the same meaning as in [Section 3300][LAB 3300].
 
@@ -104,7 +104,7 @@ Nothing in this division shall be construed to limit the jurisdiction of the sta
 
 <a id="sec-6304.1"></a>
 
-#### [6304.1.](../../../src/law/us-ca/LAB/6304.1.xml "LAB6304.1.20023682")
+#### [6304.1.](../../../src/law/us-ca/LAB/6304.1.xml "LAB6304.1.20023682") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6304.1.)
 
 (a) “Employee” means every person who is required or directed by any employer to engage in any employment or to go to work or be at any time in any place of employment.
 
@@ -118,7 +118,7 @@ Nothing in this division shall be construed to limit the jurisdiction of the sta
 
 <a id="sec-6304.2"></a>
 
-#### [6304.2.](../../../src/law/us-ca/LAB/6304.2.xml "LAB6304.2.19771215")
+#### [6304.2.](../../../src/law/us-ca/LAB/6304.2.xml "LAB6304.2.19771215") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6304.2.)
 
 Notwithstanding [Section 6413][LAB 6413], and except as provided in Sections 6304. 3 and 6304.4, any state prisoner engaged in correctional industry, as defined by the Department of Corrections, shall be deemed to be an “employee,” and the Department of Corrections shall be deemed to be an “employer,” with regard to such prisoners for the purposes of this part.
 
@@ -126,7 +126,7 @@ Notwithstanding [Section 6413][LAB 6413], and except as provided in Sections 630
 
 <a id="sec-6304.3"></a>
 
-#### [6304.3.](../../../src/law/us-ca/LAB/6304.3.xml "LAB6304.3.1980676")
+#### [6304.3.](../../../src/law/us-ca/LAB/6304.3.xml "LAB6304.3.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6304.3.)
 
 (a) A Correctional Industry Safety Committee shall be established in accordance with Department of Corrections administrative procedures at each facility maintaining a correctional industry, as defined by the Department of Corrections. The Division of Occupational Safety and Health shall promulgate, and the Department of Corrections shall implement, regulations concerning the duties and functions which shall govern the operation of each such committee.
 
@@ -142,7 +142,7 @@ If a complaint is not resolved by the committee within 15 calendar days, the com
 
 <a id="sec-6304.4"></a>
 
-#### [6304.4.](../../../src/law/us-ca/LAB/6304.4.xml "LAB6304.4.1983142111")
+#### [6304.4.](../../../src/law/us-ca/LAB/6304.4.xml "LAB6304.4.1983142111") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6304.4.)
 
 A prisoner engaged in correctional industry, as defined by the Department of Corrections, shall not be considered an employee for purposes of the provisions relating to appeal proceedings set forth in Chapter 7 (commencing with [Section 6600][LAB 6600]).
 
@@ -150,7 +150,7 @@ A prisoner engaged in correctional industry, as defined by the Department of Cor
 
 <a id="sec-6304.5"></a>
 
-#### [6304.5.](../../../src/law/us-ca/LAB/6304.5.xml "LAB6304.5.19996152")
+#### [6304.5.](../../../src/law/us-ca/LAB/6304.5.xml "LAB6304.5.19996152") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6304.5.)
 
 It is the intent of the Legislature that the provisions of this division, and the occupational safety and health standards and orders promulgated under this code, are applicable to proceedings against employers for the exclusive purpose of maintaining and enforcing employee safety.
 
@@ -160,7 +160,7 @@ Neither the issuance of, or failure to issue, a citation by the division shall h
 
 <a id="sec-6305"></a>
 
-#### [6305.](../../../src/law/us-ca/LAB/6305.xml "LAB6305.1981714319")
+#### [6305.](../../../src/law/us-ca/LAB/6305.xml "LAB6305.1981714319") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6305.)
 
 (a) “Occupational safety and health standards and orders” means standards and orders adopted by the standards board pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1 and general orders heretofore adopted by the Industrial Safety Board or the Industrial Accident Commission.
 
@@ -170,7 +170,7 @@ Neither the issuance of, or failure to issue, a citation by the division shall h
 
 <a id="sec-6305.1"></a>
 
-#### [6305.1.](../../../src/law/us-ca/LAB/6305.1.xml "LAB6305.1.20213321")
+#### [6305.1.](../../../src/law/us-ca/LAB/6305.1.xml "LAB6305.1.20213321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6305.1.)
 
 (a) (1) The Chief of the Division of Occupational Safety and Health, or a representative of the chief, shall convene an advisory committee for the purposes of creating voluntary guidance and making recommendations to the Department of Industrial Relations and the Legislature on policies the state may adopt to protect the health and safety of privately funded household domestic service employees.
 
@@ -178,7 +178,7 @@ Neither the issuance of, or failure to issue, a citation by the division shall h
 
 (A) Household domestic service that is publicly funded, including publicly funded household domestic service provided to a recipient, client, or beneficiary with a share of cost in that service, unless subject to Section 3342 or 5199 of Title 8 of the California Code of Regulations.
 
-(B) Family daycare homes as defined in subdivision (a) of [Section 1596.78 of the Health and Safety Code][HSC 1596.78] and subdivisions (d) and (f) of [Section 1596.792 of the Health and Safety Code][HSC 1596.792].
+(B) Family daycare homes as defined in subdivision (a) of Section 1596.78 of the Health and Safety Code and subdivisions (d) and (f) of Section 1596.792 of the Health and Safety Code.
 
 (b) The advisory committee shall be geographically and demographically diverse, shall include an equal number of representatives of domestic workers and employers, and shall be comprised of no fewer than 13 and no more than 18 individuals.
 
@@ -228,13 +228,13 @@ Neither the issuance of, or failure to issue, a citation by the division shall h
 
 (5) How to conduct training and outreach to employers and employees in the industry.
 
-(h) The Division of Occupational Safety and Health shall release and publicly post the report of the advisory committee on its internet website and submit, in compliance with [Section 9795 of the Government Code][GOV 9795], a copy of the report to the appropriate policy committees of the Legislature no later than January 1, 2023.
+(h) The Division of Occupational Safety and Health shall release and publicly post the report of the advisory committee on its internet website and submit, in compliance with Section 9795 of the Government Code, a copy of the report to the appropriate policy committees of the Legislature no later than January 1, 2023.
 
 <p class="history">Added by Stats. 2021, Ch. 332, Sec. 1.   (SB 321)   Effective January 1, 2022.</p>
 
 <a id="sec-6306"></a>
 
-#### [6306.](../../../src/law/us-ca/LAB/6306.xml "LAB6306.1973993")
+#### [6306.](../../../src/law/us-ca/LAB/6306.xml "LAB6306.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6306.)
 
 (a) “Safe,” “safety,” and “health” as applied to an employment or a place of employment mean such freedom from danger to the life, safety, or health of employees as the nature of the employment reasonably permits.
 
@@ -244,7 +244,7 @@ Neither the issuance of, or failure to issue, a citation by the division shall h
 
 <a id="sec-6307"></a>
 
-#### [6307.](../../../src/law/us-ca/LAB/6307.xml "LAB6307.1973993")
+#### [6307.](../../../src/law/us-ca/LAB/6307.xml "LAB6307.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6307.)
 
 The division has the power, jurisdiction, and supervision over every employment and place of employment in this state, which is necessary adequately to enforce and administer all laws and lawful standards and orders, or special orders requiring such employment and place of employment to be safe, and requiring the protection of the life, safety, and health of every employee in such employment or place of employment.
 
@@ -252,21 +252,21 @@ The division has the power, jurisdiction, and supervision over every employment 
 
 <a id="sec-6307.1"></a>
 
-#### [6307.1.](../../../src/law/us-ca/LAB/6307.1.xml "LAB6307.1.1980676")
+#### [6307.1.](../../../src/law/us-ca/LAB/6307.1.xml "LAB6307.1.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6307.1.)
 
-The State Department of Health Services shall assist the division in the enforcement of [Section 25910 of the Health and Safety Code][HSC 25910] in the manner prescribed by a written agreement between the State Department of Health Services and the Department of Industrial Relations, pursuant to [Section 144][LAB 144].
+The State Department of Health Services shall assist the division in the enforcement of Section 25910 of the Health and Safety Code in the manner prescribed by a written agreement between the State Department of Health Services and the Department of Industrial Relations, pursuant to [Section 144][LAB 144].
 
 <p class="history">Amended by Stats. 1980, Ch. 676.</p>
 
 <a id="sec-6308"></a>
 
-#### [6308.](../../../src/law/us-ca/LAB/6308.xml "LAB6308.198411381")
+#### [6308.](../../../src/law/us-ca/LAB/6308.xml "LAB6308.198411381") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6308.)
 
 The division, in enforcing occupational safety and health standards and orders and special orders may do any of the following:
 
 (a) Declare and prescribe what safety devices, safeguards, or other means or methods of protection are well adapted to render the employees of every employment and place of employment safe as required by law or lawful order.
 
-(b) Enforce [Section 25910 of the Health and Safety Code][HSC 25910] and standards and orders adopted by the standards board pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1 of the Labor Code, for the installation, use, maintenance, and operation of reasonable uniform safety devices, safeguards, and other means or methods of protection, which are necessary to carry out all laws and lawful standards or special orders relative to the protection of the life and safety of employees in employments and places of employment.
+(b) Enforce Section 25910 of the Health and Safety Code and standards and orders adopted by the standards board pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1 of the Labor Code, for the installation, use, maintenance, and operation of reasonable uniform safety devices, safeguards, and other means or methods of protection, which are necessary to carry out all laws and lawful standards or special orders relative to the protection of the life and safety of employees in employments and places of employment.
 
 (c) Require the performance of any other act which the protection of the life and safety of the employees in employments and places of employment reasonably demands.
 
@@ -278,7 +278,7 @@ All orders, rules, regulations, findings, and decisions of the division made or 
 
 <a id="sec-6308.5"></a>
 
-#### [6308.5.](../../../src/law/us-ca/LAB/6308.5.xml "LAB6308.5.19741284")
+#### [6308.5.](../../../src/law/us-ca/LAB/6308.5.xml "LAB6308.5.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6308.5.)
 
 Hearings conducted by the division pursuant to this part shall give any affected employer or other affected person the opportunity to submit facts or arguments, but may be conducted informally, either orally or in writing.
 
@@ -286,7 +286,7 @@ Hearings conducted by the division pursuant to this part shall give any affected
 
 <a id="sec-6309"></a>
 
-#### [6309.](../../../src/law/us-ca/LAB/6309.xml "LAB6309.20192002")
+#### [6309.](../../../src/law/us-ca/LAB/6309.xml "LAB6309.20192002") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6309.)
 
 (a) If the division learns or has reason to believe that an employment or place of employment is not safe or is injurious to the welfare of an employee, it may, on its own motion, or upon complaint, summarily investigate the employment or place of employment, with or without notice or hearings. However, if the division receives a complaint from an employee, an employee’s representative, including, but not limited to, an attorney, health or safety professional, union representative, or government agency representative, or an employer of an employee directly involved in an unsafe place of employment, that their employment or place of employment is not safe, it shall, with or without notice or hearing, summarily investigate the complaint as soon as possible, but not later than three working days after receipt of a complaint charging a serious violation, and not later than 14 calendar days after receipt of a complaint charging a nonserious violation. The division shall attempt to determine the period of time in the future that the complainant believes the unsafe condition may continue to exist, and shall allocate inspection resources so as to respond first to those situations in which time is of the essence. For purposes of this section, a complaint is deemed to allege a serious violation if the division determines that the complaint charges that there is a realistic possibility that death or serious physical harm could result from the actual hazard created by a condition that exists, or from one or more practices, means, methods, operations, or processes that have been adopted or are in use in a place of employment. When a complaint charging a serious violation is received from a state or local prosecutor, or a local law enforcement agency, the division shall summarily investigate the employment or place of employment within 24 hours of receipt of the complaint. All other complaints are deemed to allege nonserious violations. The division may enter and serve any necessary order relative thereto. The division is not required to respond to a complaint within this period where, from the facts stated in the complaint, it determines that the complaint is intended to willfully harass an employer or is without any reasonable basis.
 
@@ -302,7 +302,7 @@ Hearings conducted by the division pursuant to this part shall give any affected
 
 <a id="sec-6310"></a>
 
-#### [6310.](../../../src/law/us-ca/LAB/6310.xml "LAB6310.20202881")
+#### [6310.](../../../src/law/us-ca/LAB/6310.xml "LAB6310.20202881") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6310.)
 
 (a) No person shall discharge or in any manner discriminate against any employee because the employee has done any of the following:
 
@@ -326,7 +326,7 @@ Hearings conducted by the division pursuant to this part shall give any affected
 
 <a id="sec-6311"></a>
 
-#### [6311.](../../../src/law/us-ca/LAB/6311.xml "LAB6311.20202882")
+#### [6311.](../../../src/law/us-ca/LAB/6311.xml "LAB6311.20202882") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6311.)
 
 No employee shall be laid off or discharged for refusing to perform work in the performance of which this code, including [Section 6400][LAB 6400], any occupational safety or health standard, or any safety order of the division or standards board will be violated, where the violation would create a real and apparent hazard to the employee or their fellow employees. Any employee who is laid off or discharged in violation of this section or is otherwise not paid because the employee refused to perform work in the performance of which this code, any occupational safety or health standard, or any safety order of the division or standards board will be violated and where the violation would create a real and apparent hazard to the employee or their fellow employees shall have a right of action for wages for the time the employee is without work as a result of the layoff or discharge. Notwithstanding [Section 6303][LAB 6303] or other law, as used in this section, “employee” includes a domestic work employee, except for a person who performs household domestic service that is publicly funded, including publicly funded household domestic service provided to a recipient, client, or beneficiary with a share of cost in that service.
 
@@ -334,11 +334,11 @@ No employee shall be laid off or discharged for refusing to perform work in the 
 
 <a id="sec-6311.5"></a>
 
-#### [6311.5.](../../../src/law/us-ca/LAB/6311.5.xml "LAB6311.5.20202883")
+#### [6311.5.](../../../src/law/us-ca/LAB/6311.5.xml "LAB6311.5.20202883") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6311.5.)
 
-(a) (1) Except as noted in paragraph (2), a person who, after receiving notice to evacuate or leave, willfully and knowingly directs an employee to remain in, or enter, an area closed due to a menace to the public health or safety as set forth in [Section 409.5 of the Penal Code][PEN 409.5] shall be guilty of a misdemeanor.
+(a) (1) Except as noted in paragraph (2), a person who, after receiving notice to evacuate or leave, willfully and knowingly directs an employee to remain in, or enter, an area closed due to a menace to the public health or safety as set forth in Section 409.5 of the Penal Code shall be guilty of a misdemeanor.
 
-(2) This section shall not apply to persons authorized to close an area, or to enter an area that has been closed, pursuant to subdivision (a) or (b) of [Section 409.5 of the Penal Code][PEN 409.5]. This exemption includes persons listed in subdivision (d) of [Section 409.5 of the Penal Code][PEN 409.5].
+(2) This section shall not apply to persons authorized to close an area, or to enter an area that has been closed, pursuant to subdivision (a) or (b) of Section 409.5 of the Penal Code. This exemption includes persons listed in subdivision (d) of Section 409.5 of the Penal Code.
 
 (b) Notwithstanding [Section 6303][LAB 6303] or other law, as used in this section, the term “employee” includes a person employed for household domestic service, including a person who performs household domestic service that is publicly funded, including publicly funded household domestic service provided to a recipient, client, or other beneficiary with a share of cost in that service.
 
@@ -346,7 +346,7 @@ No employee shall be laid off or discharged for refusing to perform work in the 
 
 <a id="sec-6312"></a>
 
-#### [6312.](../../../src/law/us-ca/LAB/6312.xml "LAB6312.198514797")
+#### [6312.](../../../src/law/us-ca/LAB/6312.xml "LAB6312.198514797") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6312.)
 
 Any employee who believes that he or she has been discharged or otherwise discriminated against by any person in violation of [Section 6310][LAB 6310] or 6311 may file a complaint with the Labor Commissioner pursuant to [Section 98.7][LAB 98.7].
 
@@ -354,7 +354,7 @@ Any employee who believes that he or she has been discharged or otherwise discri
 
 <a id="sec-6313"></a>
 
-#### [6313.](../../../src/law/us-ca/LAB/6313.xml "LAB6313.20028853")
+#### [6313.](../../../src/law/us-ca/LAB/6313.xml "LAB6313.20028853") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6313.)
 
 (a) The division shall investigate the causes of any employment accident that is fatal to one or more employees or that results in a serious injury or illness, or a serious exposure, unless it determines that an investigation is unnecessary. If the division determines that an investigation of an accident is unnecessary, it shall summarize the facts indicating that the accident need not be investigated and the means by which the facts were determined. The division shall establish guidelines for determining the circumstances under which an investigation of these accidents and exposures is unnecessary.
 
@@ -364,7 +364,7 @@ Any employee who believes that he or she has been discharged or otherwise discri
 
 <a id="sec-6313.5"></a>
 
-#### [6313.5.](../../../src/law/us-ca/LAB/6313.5.xml "LAB6313.5.20163724")
+#### [6313.5.](../../../src/law/us-ca/LAB/6313.5.xml "LAB6313.5.20163724") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6313.5.)
 
 The division, after consultation with the Contractors’ State License Board, shall transmit to the Contractors’ State License Board copies of any citations or other actions taken by the division against a contractor as defined in the Contractors’ State License Law (Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code).
 
@@ -372,7 +372,7 @@ The division, after consultation with the Contractors’ State License Board, sh
 
 <a id="sec-6314"></a>
 
-#### [6314.](../../../src/law/us-ca/LAB/6314.xml "LAB6314.20269361")
+#### [6314.](../../../src/law/us-ca/LAB/6314.xml "LAB6314.20269361") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6314.)
 
 (a) To make an investigation or inspection, the chief of the division and all qualified divisional inspectors and investigators authorized by the chief shall, upon presenting appropriate credentials to the employer, have free access to any place of employment to investigate and inspect during regular working hours, and at other reasonable times when necessary for the protection of safety and health, and within reasonable limits and in a reasonable manner. The chief or their authorized representative may, during the course of any investigation or inspection, obtain any statistics, information, or any physical materials in the possession of the employer that are directly related to the purpose of the investigation or inspection, conduct any tests necessary to the investigation or inspection, and take photographs. Photographs taken by the division during the course of any investigation or inspection shall be considered to be confidential information pursuant to the provisions of [Section 6322][LAB 6322], and shall not be deemed to be public records for purposes of the California Public Records Act.
 
@@ -394,9 +394,9 @@ The division, after consultation with the Contractors’ State License Board, sh
 
 <a id="sec-6314.1"></a>
 
-#### [6314.1.](../../../src/law/us-ca/LAB/6314.1.xml "LAB6314.1.199312168")
+#### [6314.1.](../../../src/law/us-ca/LAB/6314.1.xml "LAB6314.1.199312168") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6314.1.)
 
-(a) The division shall establish a program for targeting employers in high hazardous industries with the highest incidence of preventable occupational injuries and illnesses and workers’ compensation losses. The employers shall be identified from any or all of the following data sources: the California Work Injury and Illness program, the Occupational Injuries and Illness Survey, the federal hazardous employers’ list, experience modification and other relevant data maintained and furnished by all rating organizations as defined in [Section 11750.1 of the Insurance Code][INS 11750.1], histories of violations of Occupational Safety and Health Act standards, and any other source deemed to be appropriate that identifies injury and illness rates.
+(a) The division shall establish a program for targeting employers in high hazardous industries with the highest incidence of preventable occupational injuries and illnesses and workers’ compensation losses. The employers shall be identified from any or all of the following data sources: the California Work Injury and Illness program, the Occupational Injuries and Illness Survey, the federal hazardous employers’ list, experience modification and other relevant data maintained and furnished by all rating organizations as defined in Section 11750.1 of the Insurance Code, histories of violations of Occupational Safety and Health Act standards, and any other source deemed to be appropriate that identifies injury and illness rates.
 
 (b) The division shall establish procedures for ensuring that the highest hazardous employers in the most hazardous industries are inspected on a priority basis. The division may send a letter to the high hazard employers who are identified pursuant to this section informing them of their status and directing them to submit a plan, including the establishment of joint labor-management health and safety committees, within a time determined by the division for reducing their occupational injury and illness rates. Employers who submit plans that meet the requirements of the division may be placed on a secondary inspection schedule. Employers on that schedule shall be inspected on a random basis as determined by the division. Employers who do not submit plans meeting the requirements of the division within the time specified by the division shall be placed on the primary inspection list. Every employer on the primary inspection list shall be subject to an inspection. The division shall employ sufficient personnel to meet minimum federal targeted inspection standards.
 
@@ -408,7 +408,7 @@ The division, after consultation with the Contractors’ State License Board, sh
 
 <a id="sec-6314.5"></a>
 
-#### [6314.5.](../../../src/law/us-ca/LAB/6314.5.xml "LAB6314.5.198913695")
+#### [6314.5.](../../../src/law/us-ca/LAB/6314.5.xml "LAB6314.5.198913695") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6314.5.)
 
 (a) Every inspection conducted by the division shall include an evaluation of the employer’s injury prevention program established pursuant to [Section 6401.7][LAB 6401.7]. The division shall evaluate injury prevention programs using the criteria for substantial compliance determined by the standards board. The evaluation shall include interviews with a sample of employees and the members of any employer-employee occupational safety and health committee. In any inspection which includes work for which a permit is required pursuant to [Section 6500][LAB 6500] and for which a permit has been issued pursuant to [Section 6502][LAB 6502], the evaluation of the employer’s injury prevention program shall be limited to the implementation of the plan approved by the division in the issuance of the permit. Before any inspection is concluded, the division shall notify the employer of the services available from the department to assist the employer to establish, maintain, improve, and evaluate the employer’s injury prevention program.
 
@@ -430,11 +430,11 @@ The division, after consultation with the Contractors’ State License Board, sh
 
 <a id="sec-6315"></a>
 
-#### [6315.](../../../src/law/us-ca/LAB/6315.xml "LAB6315.20269362")
+#### [6315.](../../../src/law/us-ca/LAB/6315.xml "LAB6315.20269362") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6315.)
 
 (a) There is within the division a Bureau of Investigations.
 
-(1) The bureau shall promptly investigate violations of standards, orders, special orders, or [Section 25910 of the Health and Safety Code][HSC 25910], in which there is a serious injury or illness or a serious exposure to five or more employees, death, or request for prosecution by a division representative.
+(1) The bureau shall promptly investigate violations of standards, orders, special orders, or Section 25910 of the Health and Safety Code, in which there is a serious injury or illness or a serious exposure to five or more employees, death, or request for prosecution by a division representative.
 
 (2) The bureau shall investigate any accident in which there is a serious injury or illness or a serious exposure for which the division issues a citation of a willful violation.
 
@@ -472,9 +472,9 @@ The division, after consultation with the Contractors’ State License Board, sh
 
 <a id="sec-6315.3"></a>
 
-#### [6315.3.](../../../src/law/us-ca/LAB/6315.3.xml "LAB6315.3.20269363")
+#### [6315.3.](../../../src/law/us-ca/LAB/6315.3.xml "LAB6315.3.20269363") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6315.3.)
 
-The bureau shall, not later than February 15, annually submit to the division for submission to the director, and to the Legislature pursuant to [Section 9795 of the Government Code][GOV 9795], a report on the activities of the bureau, including, but not limited to, the following:
+The bureau shall, not later than February 15, annually submit to the division for submission to the director, and to the Legislature pursuant to Section 9795 of the Government Code, a report on the activities of the bureau, including, but not limited to, the following:
 
 (a) Totals of each type of report provided the bureau under each category in subdivision (b) of [Section 6315][LAB 6315].
 
@@ -496,15 +496,15 @@ The bureau shall, not later than February 15, annually submit to the division fo
 
 <a id="sec-6315.5"></a>
 
-#### [6315.5.](../../../src/law/us-ca/LAB/6315.5.xml "LAB6315.5.1973993")
+#### [6315.5.](../../../src/law/us-ca/LAB/6315.5.xml "LAB6315.5.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6315.5.)
 
-All occupational safety and health standards and orders, rules, regulations, findings, and decisions of the division made and entered pursuant to this part are admissible as evidence in any prosecution for the violation of any provision of this part, and shall, in every such prosecution, be presumed to be reasonable and lawful and to fix a reasonable and proper standard and requirement of safety unless, prior to the institution of the prosecution for such violation, proceedings for a hearing on a special order are instituted, or a petition is filed under [Section 11426 of the Government Code][GOV 11426].
+All occupational safety and health standards and orders, rules, regulations, findings, and decisions of the division made and entered pursuant to this part are admissible as evidence in any prosecution for the violation of any provision of this part, and shall, in every such prosecution, be presumed to be reasonable and lawful and to fix a reasonable and proper standard and requirement of safety unless, prior to the institution of the prosecution for such violation, proceedings for a hearing on a special order are instituted, or a petition is filed under Section 11426 of the Government Code.
 
 <p class="history">Added by Stats. 1973, Ch. 993.</p>
 
 <a id="sec-6316"></a>
 
-#### [6316.](../../../src/law/us-ca/LAB/6316.xml "LAB6316.1973993")
+#### [6316.](../../../src/law/us-ca/LAB/6316.xml "LAB6316.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6316.)
 
 Except as limited by Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1, nothing in this part shall deprive the governing body of any county, city, or public corporation, board, or department, of any power or jurisdiction over or relative to any place of employment.
 
@@ -512,13 +512,13 @@ Except as limited by Chapter 6 (commencing with [Section 140][LAB 140]) of Divis
 
 <a id="sec-6317"></a>
 
-#### [6317.](../../../src/law/us-ca/LAB/6317.xml "LAB6317.20213361")
+#### [6317.](../../../src/law/us-ca/LAB/6317.xml "LAB6317.20213361") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6317.)
 
-(a) If, upon inspection or investigation, the division believes that an employer has violated [Section 25910 of the Health and Safety Code][HSC 25910], any standard, rule, order, or regulation established pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1 of the Labor Code, or any standard, rule, order, or regulation established pursuant to this part, it shall with reasonable promptness issue a citation to the employer. Each citation shall be in writing and shall describe with particularity the nature of the violation, including a reference to the provision of the code, standard, rule, regulation, or order alleged to have been violated. In addition, the citation shall fix a reasonable time for the abatement of the alleged violation. The period specified for abatement shall not commence running until the date the citation or notice is received by certified mail and the certified mail receipt is signed, or if not signed, the date the return is made to the post office. If the division officially and directly delivers the citation or notice to the employer, the period specified for abatement shall commence running on the date of the delivery.
+(a) If, upon inspection or investigation, the division believes that an employer has violated Section 25910 of the Health and Safety Code, any standard, rule, order, or regulation established pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1 of the Labor Code, or any standard, rule, order, or regulation established pursuant to this part, it shall with reasonable promptness issue a citation to the employer. Each citation shall be in writing and shall describe with particularity the nature of the violation, including a reference to the provision of the code, standard, rule, regulation, or order alleged to have been violated. In addition, the citation shall fix a reasonable time for the abatement of the alleged violation. The period specified for abatement shall not commence running until the date the citation or notice is received by certified mail and the certified mail receipt is signed, or if not signed, the date the return is made to the post office. If the division officially and directly delivers the citation or notice to the employer, the period specified for abatement shall commence running on the date of the delivery.
 
 (b) (1) If an employer has multiple worksites and either of the following is true, there shall be a rebuttable presumption that a violation is enterprise-wide:
 
-(A) The employer has a written policy or procedure that violates [Section 25910 of the Health and Safety Code][HSC 25910], any standard, rule, order, or regulation established pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1, or any standard, rule, order, or regulation established pursuant to this division. Such a written policy or procedure shall not form the basis for an enterprise-wide citation if it violates an emergency regulation adopted or amended within the last 30 days, commencing from the date of the vote of the standards board to adopt or amend the emergency regulation.
+(A) The employer has a written policy or procedure that violates Section 25910 of the Health and Safety Code, any standard, rule, order, or regulation established pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1, or any standard, rule, order, or regulation established pursuant to this division. Such a written policy or procedure shall not form the basis for an enterprise-wide citation if it violates an emergency regulation adopted or amended within the last 30 days, commencing from the date of the vote of the standards board to adopt or amend the emergency regulation.
 
 (B) The division has evidence of a pattern or practice of the same violation or violations committed by that employer involving more than one of the employer’s worksites.
 
@@ -554,7 +554,7 @@ Except as limited by Chapter 6 (commencing with [Section 140][LAB 140]) of Divis
 
 <a id="sec-6317.5"></a>
 
-#### [6317.5.](../../../src/law/us-ca/LAB/6317.5.xml "LAB6317.5.19935802")
+#### [6317.5.](../../../src/law/us-ca/LAB/6317.5.xml "LAB6317.5.19935802") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6317.5.)
 
 (a) If, upon inspection or investigation, the division finds that an employer has falsified any materials posted in the workplace or distributed to employees related to the California Occupational Safety and Health Act, the division shall issue a citation to the employer.
 
@@ -568,7 +568,7 @@ Except as limited by Chapter 6 (commencing with [Section 140][LAB 140]) of Divis
 
 <a id="sec-6317.7"></a>
 
-#### [6317.7.](../../../src/law/us-ca/LAB/6317.7.xml "LAB6317.7.19935803")
+#### [6317.7.](../../../src/law/us-ca/LAB/6317.7.xml "LAB6317.7.19935803") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6317.7.)
 
 If, upon inspection or investigation, the division finds no violations pursuant to this chapter, the division with reasonable promptness shall issue a written notice to the employer specifying the areas inspected and stating that no violations were found.
 
@@ -578,7 +578,7 @@ The director shall prescribe procedures for the issuance of this notice.
 
 <a id="sec-6317.8"></a>
 
-#### [6317.8.](../../../src/law/us-ca/LAB/6317.8.xml "LAB6317.8.20213362")
+#### [6317.8.](../../../src/law/us-ca/LAB/6317.8.xml "LAB6317.8.20213362") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6317.8.)
 
 (a) Notwithstanding any other law, if, upon inspection or investigation, the division believes that an employer has willfully and egregiously violated an occupational safety or health standard, order, special order, or regulation, the division, with reasonable promptness, shall issue a citation to that employer for each egregious violation, and each instance of an employee exposed to that violation shall be considered a separate violation for purposes of the issuance of fines and penalties.
 
@@ -600,7 +600,7 @@ The director shall prescribe procedures for the issuance of this notice.
 
 (c) The conduct underlying a violation determined to be egregious shall have occurred within the five years preceding a citation for an egregious violation. Once a violation is determined to be egregious, that determination shall remain in effect for only five years. After that five-year period has elapsed, additional evidence as described in subdivision (b) shall be required to support any subsequent citation for an egregious violation.
 
-(d) Notwithstanding subdivision (a), each employee exposed to a violation described in subdivision (a) shall not be considered a separate violation for purposes of a questionnaire described by [Section 20101 of the Public Contract Code][PCC 20101].
+(d) Notwithstanding subdivision (a), each employee exposed to a violation described in subdivision (a) shall not be considered a separate violation for purposes of a questionnaire described by Section 20101 of the Public Contract Code.
 
 (e) This section shall not apply to the Department of Corrections and Rehabilitation, the California Correctional Health Care Services, or the State Department of State Hospitals.
 
@@ -608,7 +608,7 @@ The director shall prescribe procedures for the issuance of this notice.
 
 <a id="sec-6317.9"></a>
 
-#### [6317.9.](../../../src/law/us-ca/LAB/6317.9.xml "LAB6317.9.20213363")
+#### [6317.9.](../../../src/law/us-ca/LAB/6317.9.xml "LAB6317.9.20213363") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6317.9.)
 
 In the investigation of the policies and practices of an employer or a related employer entity, the division may issue a subpoena if the employer or the related employer entity fails to promptly provide the requested information, and may enforce the subpoena if the employer or the related employer entity fails to provide the requested information within a reasonable period of time.
 
@@ -616,7 +616,7 @@ In the investigation of the policies and practices of an employer or a related e
 
 <a id="sec-6318"></a>
 
-#### [6318.](../../../src/law/us-ca/LAB/6318.xml "LAB6318.20224852")
+#### [6318.](../../../src/law/us-ca/LAB/6318.xml "LAB6318.20224852") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6318.)
 
 (a) Each citation issued under [Section 6317][LAB 6317], and each special order or action ordered pursuant to [Section 6308][LAB 6308], or a copy or copies thereof, shall be prominently posted, as prescribed in regulations issued by the director, at or near each place a violation referred to in the citation or order occurred. All postings shall be maintained for three working days, or until the unsafe condition is abated, whichever is longer. Following each investigation of an industrial accident or occupational illness, if no violations are found, the employer shall post a notice prepared by the division so indicating for three working days.
 
@@ -644,7 +644,7 @@ In the investigation of the policies and practices of an employer or a related e
 
 <a id="sec-6319"></a>
 
-#### [6319.](../../../src/law/us-ca/LAB/6319.xml "LAB6319.2015303379")
+#### [6319.](../../../src/law/us-ca/LAB/6319.xml "LAB6319.2015303379") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6319.)
 
 (a) If, after an inspection or investigation, the division issues a citation pursuant to [Section 6317][LAB 6317] or an order pursuant to [Section 6308][LAB 6308], it shall, within a reasonable time after the termination of the inspection or investigation, notify the employer by certified mail of the citation or order, and that the employer has 15 working days from receipt of the notice within which to notify the appeals board that he or she wishes to contest the citation or order for any reason set forth in [Section 6600][LAB 6600] or 6600.5.
 
@@ -678,7 +678,7 @@ In the investigation of the policies and practices of an employer or a related e
 
 <a id="sec-6319.3"></a>
 
-#### [6319.3.](../../../src/law/us-ca/LAB/6319.3.xml "LAB6319.3.19939281")
+#### [6319.3.](../../../src/law/us-ca/LAB/6319.3.xml "LAB6319.3.19939281") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6319.3.)
 
 (a) Except as provided in subdivision (b) of this section and subdivision (j) of [Section 6401.7][LAB 6401.7], no civil penalty shall be assessed against any new employer in the state for a violation of any standard developed pursuant to subdivision (a) of [Section 6401.7][LAB 6401.7] for a period of one year after the date the new employer establishes a business in the state.
 
@@ -688,7 +688,7 @@ In the investigation of the policies and practices of an employer or a related e
 
 <a id="sec-6319.5"></a>
 
-#### [6319.5.](../../../src/law/us-ca/LAB/6319.5.xml "LAB6319.5.1973993")
+#### [6319.5.](../../../src/law/us-ca/LAB/6319.5.xml "LAB6319.5.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6319.5.)
 
 Upon a showing by an employer of a good-faith effort to comply with the abatement requirement of a citation, and that abatement has not been completed because of factors beyond his reasonable control, the division, after an opportunity for a hearing, shall issue an order affirming or modifying the abatement requirements in such citation.
 
@@ -696,7 +696,7 @@ Upon a showing by an employer of a good-faith effort to comply with the abatemen
 
 <a id="sec-6320"></a>
 
-#### [6320.](../../../src/law/us-ca/LAB/6320.xml "LAB6320.20144972")
+#### [6320.](../../../src/law/us-ca/LAB/6320.xml "LAB6320.20144972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6320.)
 
 (a) If, after inspection or investigation, the division issues a special order, order to take special action, or a citation for a serious violation, and if at the time of inspection the order is not complied with or the violation is not abated, the division shall conduct a reinspection in the following cases:
 
@@ -710,7 +710,7 @@ Upon a showing by an employer of a good-faith effort to comply with the abatemen
 
 <a id="sec-6321"></a>
 
-#### [6321.](../../../src/law/us-ca/LAB/6321.xml "LAB6321.1973993")
+#### [6321.](../../../src/law/us-ca/LAB/6321.xml "LAB6321.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6321.)
 
 No person or employer shall be given advance warning of an inspection or investigation by any authorized representative of the division unless authorized under provisions of this part.
 
@@ -722,7 +722,7 @@ Any person who gives advance notice of any inspection to be conducted, without a
 
 <a id="sec-6322"></a>
 
-#### [6322.](../../../src/law/us-ca/LAB/6322.xml "LAB6322.20269364")
+#### [6322.](../../../src/law/us-ca/LAB/6322.xml "LAB6322.20269364") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6322.)
 
 All information reported to or otherwise obtained by the chief or representatives of the chief in connection with any inspection or proceeding of the division that contains or that might reveal a trade secret referred to in Section 1905 of Title 18 of the United States Code, or other information that is confidential pursuant to Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code, shall be considered confidential, except that this information may be disclosed to other officers or employees of the division concerned with carrying out the purposes of the division or when relevant in any proceeding of the division, or to law enforcement officers or prosecutors in any law enforcement investigation or prosecution. The appeals board, standards board, the courts, or the director shall in that type of proceeding issue orders as may be appropriate to protect the confidentiality of trade secrets. Violation of this section is a misdemeanor.
 
@@ -730,7 +730,7 @@ All information reported to or otherwise obtained by the chief or representative
 
 <a id="sec-6323"></a>
 
-#### [6323.](../../../src/law/us-ca/LAB/6323.xml "LAB6323.20213364")
+#### [6323.](../../../src/law/us-ca/LAB/6323.xml "LAB6323.20213364") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6323.)
 
 If the division has grounds to issue a citation pursuant to [Section 6317][LAB 6317], or if the condition of any employment or place of employment or the operation of any machine, device, apparatus, or equipment constitutes a serious menace to the lives or safety of persons about it, the division may apply to the superior court of the county in which such place of employment, machine, device, apparatus, or equipment is situated, for an injunction restraining the use or operation thereof until such condition is corrected.
 
@@ -738,15 +738,15 @@ If the division has grounds to issue a citation pursuant to [Section 6317][LAB 6
 
 <a id="sec-6324"></a>
 
-#### [6324.](../../../src/law/us-ca/LAB/6324.xml "LAB6324.20213365")
+#### [6324.](../../../src/law/us-ca/LAB/6324.xml "LAB6324.20213365") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6324.)
 
-The application to the superior court accompanied by affidavit showing that the division has grounds to issue a citation pursuant to [Section 6317][LAB 6317] or a place of employment, machine, device, apparatus, or equipment is being operated in violation of a safety order or standard or in violation of [Section 25910 of the Health and Safety Code][HSC 25910], that the use or operation constitutes a menace to the life or safety of any person employed thereabout, and accompanied by a copy of the statute, order, or standard applicable thereto is a sufficient prima facie showing to warrant, in the discretion of the court, the immediate granting of a temporary restraining order. A bond shall not be required from the division as a prerequisite to the granting of any restraining order.
+The application to the superior court accompanied by affidavit showing that the division has grounds to issue a citation pursuant to [Section 6317][LAB 6317] or a place of employment, machine, device, apparatus, or equipment is being operated in violation of a safety order or standard or in violation of Section 25910 of the Health and Safety Code, that the use or operation constitutes a menace to the life or safety of any person employed thereabout, and accompanied by a copy of the statute, order, or standard applicable thereto is a sufficient prima facie showing to warrant, in the discretion of the court, the immediate granting of a temporary restraining order. A bond shall not be required from the division as a prerequisite to the granting of any restraining order.
 
 <p class="history">Amended by Stats. 2021, Ch. 336, Sec. 5.   (SB 606)   Effective January 1, 2022.</p>
 
 <a id="sec-6325"></a>
 
-#### [6325.](../../../src/law/us-ca/LAB/6325.xml "LAB6325.20227992")
+#### [6325.](../../../src/law/us-ca/LAB/6325.xml "LAB6325.20227992") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6325.)
 
 (a) When, in the opinion of the division, a place of employment, machine, device, apparatus, or equipment or any part thereof is in a dangerous condition, is not properly guarded or is dangerously placed so as to constitute an imminent hazard to employees, entry therein, or the use thereof, as the case may be, shall be prohibited by the division, and a conspicuous notice to that effect shall be attached thereto. Such prohibition of use shall be limited to the immediate area in which the imminent hazard exists, and the division shall not prohibit any entry in or use of a place of employment, machine, device, apparatus, or equipment, or any part thereof, which is outside such area of imminent hazard. Such notice shall not be removed except by an authorized representative of the division, nor until the place of employment, machine, device, apparatus, or equipment is made safe and the required safeguards or safety appliances or devices are provided. This section shall not prevent the entry or use with the division’s knowledge and permission for the sole purpose of eliminating the dangerous conditions.
 
@@ -756,7 +756,7 @@ The application to the superior court accompanied by affidavit showing that the 
 
 <a id="sec-6325.5"></a>
 
-#### [6325.5.](../../../src/law/us-ca/LAB/6325.5.xml "LAB6325.5.198515877.4")
+#### [6325.5.](../../../src/law/us-ca/LAB/6325.5.xml "LAB6325.5.198515877.4") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6325.5.)
 
 If the division has reasonable cause to believe that any workplace contains friable asbestos, and if there appears to be inadequate protection for employees at that workplace to the hazards from airborne asbestos fibers, the division may issue an order prohibiting use.
 
@@ -764,7 +764,7 @@ If the division has reasonable cause to believe that any workplace contains fria
 
 <a id="sec-6326"></a>
 
-#### [6326.](../../../src/law/us-ca/LAB/6326.xml "LAB6326.1973993")
+#### [6326.](../../../src/law/us-ca/LAB/6326.xml "LAB6326.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6326.)
 
 Every person who, after such notice is attached as provided in [Section 6325][LAB 6325], enters any such place of employment, or uses or operates any such place of employment, machine, device, apparatus, or equipment before it is made safe and the required safeguards or safety appliances or devices are provided, or who defaces, destroys or removes any such notice without the authority of the division, is guilty of a misdemeanor punishable by a fine of up to one thousand dollars (\$1,000), or up to one year in the county jail, or both.
 
@@ -772,7 +772,7 @@ Every person who, after such notice is attached as provided in [Section 6325][LA
 
 <a id="sec-6327"></a>
 
-#### [6327.](../../../src/law/us-ca/LAB/6327.xml "LAB6327.198611782")
+#### [6327.](../../../src/law/us-ca/LAB/6327.xml "LAB6327.198611782") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6327.)
 
 Once an authorized representative of the division has prohibited entry in or use of a place of employment, machine, device, apparatus, or equipment, as specified in [Section 6325][LAB 6325], the employer may contest the order and shall be granted, upon request, a hearing by the division to review the validity of the representative’s order. The hearing shall be held within 24 hours following the employer’s request.
 
@@ -780,7 +780,7 @@ Once an authorized representative of the division has prohibited entry in or use
 
 <a id="sec-6327.5"></a>
 
-#### [6327.5.](../../../src/law/us-ca/LAB/6327.5.xml "LAB6327.5.1973993")
+#### [6327.5.](../../../src/law/us-ca/LAB/6327.5.xml "LAB6327.5.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6327.5.)
 
 If the division arbitrarily or capriciously fails to take action to prevent or prohibit any conditions or practices in any employment or place of employment which are such that danger exists which could reasonably be expected to cause death or serious physical harm immediately or before the imminence of such danger can be eliminated through other available means, any employee who may be injured by reason of such failure, or the representatives of such employees, may bring an action against the chief of the division in any appropriate court for a writ of mandate to compel the division to prevent or prohibit the condition. Nothing contained in this section shall be deemed to prevent the bringing of a writ of mandate against any appropriate person or entity as may be provided by law.
 
@@ -788,7 +788,7 @@ If the division arbitrarily or capriciously fails to take action to prevent or p
 
 <a id="sec-6328"></a>
 
-#### [6328.](../../../src/law/us-ca/LAB/6328.xml "LAB6328.19845071")
+#### [6328.](../../../src/law/us-ca/LAB/6328.xml "LAB6328.19845071") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6328.)
 
 The division shall prepare a notice containing pertinent information regarding safety rules and regulations. The notice shall contain the address and telephone number of the nearest division office; a clear explanation of an employee’s right to report any unsafe working conditions; the right to request a safety inspection by the division for unsafe conditions; the right to refuse to work under conditions which endanger his life or health; the right to receive information under the Hazardous Substances Information and Training Act (Ch. 2.5 (commencing with [Section 6360][LAB 6360])); posting and notice requirements of employers and the division; and any other information the division deems necessary. It shall be supplied to employers as soon as practical. The division shall promulgate regulations on the content and the required location and number of notices which must be posted by employers. Sufficient posters in both English and Spanish shall be printed to supply employers in this state.
 
@@ -796,7 +796,7 @@ The division shall prepare a notice containing pertinent information regarding s
 
 <a id="sec-6329"></a>
 
-#### [6329.](../../../src/law/us-ca/LAB/6329.xml "LAB6329.1973993")
+#### [6329.](../../../src/law/us-ca/LAB/6329.xml "LAB6329.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6329.)
 
 All money collected for violation of standards, orders, or special orders of, or for fees paid pursuant to this division shall be paid into the state treasury to the credit of the General Fund.
 
@@ -806,7 +806,7 @@ The Department of Industrial Relations shall account to the Department of Financ
 
 <a id="sec-6330"></a>
 
-#### [6330.](../../../src/law/us-ca/LAB/6330.xml "LAB6330.198413178")
+#### [6330.](../../../src/law/us-ca/LAB/6330.xml "LAB6330.198413178") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6330.)
 
 The director shall prepare and submit to the Legislature, not later than March 1, an annual report on the division activities. The report shall include, but need not be limited to, the following information for the previous calendar year:
 
@@ -816,7 +816,7 @@ The director shall prepare and submit to the Legislature, not later than March 1
 
 (c) The number of civil penalties assessed, total amount of fines collected and the number of appeals heard.
 
-(d) The number of contractors referred to the Contractor’s State License Board for hearing, pursuant to [Section 7109.5 of the Business and Professions Code][BPC 7109.5], and the total number of these cases resulting in suspension or revocation of a license.
+(d) The number of contractors referred to the Contractor’s State License Board for hearing, pursuant to Section 7109.5 of the Business and Professions Code, and the total number of these cases resulting in suspension or revocation of a license.
 
 (e) The report from the division prepared by the Bureau of Investigations for submission to the director pursuant to [Section 6315.3][LAB 6315.3].
 
@@ -828,7 +828,7 @@ The report shall be made to the Speaker of the Assembly and the Chairman of the 
 
 <a id="sec-6331"></a>
 
-#### [6331.](../../../src/law/us-ca/LAB/6331.xml "LAB6331.198415711")
+#### [6331.](../../../src/law/us-ca/LAB/6331.xml "LAB6331.198415711") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6331.)
 
 The division shall enter into a contract for the development and execution of tests to define safety standards for the use of positive pressure, closed circuit, breathing apparatus in interior structural fires. The testing shall define numerically what constitutes positive pressure in breathing apparatus. The testing shall also address the issues of the heat of the oxygen coming into the mask, the condensation inside the mask, the possibility of, and effect of, moisture condensation in the lungs of the wearer of the mask, and the risks associated with a dislodgement of the mask in an interior structural fire situation. The development of these tests shall utilize the resources of recognized specialists in fire research to design, conduct, and execute the tests and develop the standards. The standards board shall adopt or revise safety standards based on the results of these tests.
 
@@ -838,7 +838,7 @@ The test parameters, the location where the testing will take place, and the lev
 
 <a id="sec-6332"></a>
 
-#### [6332.](../../../src/law/us-ca/LAB/6332.xml "LAB6332.201246107")
+#### [6332.](../../../src/law/us-ca/LAB/6332.xml "LAB6332.201246107") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6332.)
 
 (a) For purposes of this section, the following terms have the following meanings:
 
@@ -860,7 +860,7 @@ The test parameters, the location where the testing will take place, and the lev
 
 <a id="sec-6350"></a>
 
-#### [6350.](../../../src/law/us-ca/LAB/6350.xml "LAB6350.1973993")
+#### [6350.](../../../src/law/us-ca/LAB/6350.xml "LAB6350.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6350.)
 
 The division shall maintain an education and research program for the purpose of providing in-service training of division personnel, safety education for employees and employers, research and consulting safety services.
 
@@ -868,7 +868,7 @@ The division shall maintain an education and research program for the purpose of
 
 <a id="sec-6351"></a>
 
-#### [6351.](../../../src/law/us-ca/LAB/6351.xml "LAB6351.1973993")
+#### [6351.](../../../src/law/us-ca/LAB/6351.xml "LAB6351.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6351.)
 
 The division shall be responsible for preparation and distribution of information concerning occupational safety and health programs, methods, techniques or devices. Such information may include but is not limited to safety publications, films and audiovisual material, speeches and conferences on safety.
 
@@ -876,7 +876,7 @@ The division shall be responsible for preparation and distribution of informatio
 
 <a id="sec-6352"></a>
 
-#### [6352.](../../../src/law/us-ca/LAB/6352.xml "LAB6352.1973993")
+#### [6352.](../../../src/law/us-ca/LAB/6352.xml "LAB6352.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6352.)
 
 The division shall provide safety training programs, upon request, for employees and employers. Priority for the development of safety training programs shall be in those occupations which pose the greatest hazard to the safety and health of employees.
 
@@ -884,7 +884,7 @@ The division shall provide safety training programs, upon request, for employees
 
 <a id="sec-6353"></a>
 
-#### [6353.](../../../src/law/us-ca/LAB/6353.xml "LAB6353.1973993")
+#### [6353.](../../../src/law/us-ca/LAB/6353.xml "LAB6353.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6353.)
 
 The division shall conduct continuing research into methods, means, operations, techniques, processes and practices necessary for improvement of occupational safety and health of employees.
 
@@ -892,7 +892,7 @@ The division shall conduct continuing research into methods, means, operations, 
 
 <a id="sec-6354"></a>
 
-#### [6354.](../../../src/law/us-ca/LAB/6354.xml "LAB6354.19959039")
+#### [6354.](../../../src/law/us-ca/LAB/6354.xml "LAB6354.19959039") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6354.)
 
 The division shall, upon request, provide a full range of occupational safety and health consulting services to any employer or employee group. These consulting services shall include:
 
@@ -910,7 +910,7 @@ The division shall establish model injury and illness prevention training progra
 
 <a id="sec-6354.5"></a>
 
-#### [6354.5.](../../../src/law/us-ca/LAB/6354.5.xml "LAB6354.5.2002683")
+#### [6354.5.](../../../src/law/us-ca/LAB/6354.5.xml "LAB6354.5.2002683") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6354.5.)
 
 (a) Any insurer desiring to write workers’ compensation insurance shall maintain or provide occupational safety and health loss control consultation services. The insurer may employ qualified personnel to provide these services or provide the services through another entity.
 
@@ -932,9 +932,9 @@ The division shall establish model injury and illness prevention training progra
 
 <a id="sec-6354.7"></a>
 
-#### [6354.7.](../../../src/law/us-ca/LAB/6354.7.xml "LAB6354.7.200286615")
+#### [6354.7.](../../../src/law/us-ca/LAB/6354.7.xml "LAB6354.7.200286615") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6354.7.)
 
-(a) The Workers’ Occupational Safety and Health Education Fund is hereby created as a special account in the State Treasury. Proceeds of the fund may be expended, upon appropriation by the Legislature, by the Commission on Health and Safety and Workers’ Compensation for the purpose of establishing and maintaining a worker occupational safety and health training and education program and an insurance loss control services coordinator. The director shall levy and collect fees to fund these purposes from insurers subject to [Section 6354.5][LAB 6354.5]. However, the fee assessed against any insurer shall not exceed the greater of one hundred dollars (\$100) or 0.0286 percent of paid workers’ compensation indemnity amounts for claims as reported for the previous calendar year to the designated rating organization for the analysis required under subdivisions (b) and (c) of [Section 11759.1 of the Insurance Code][INS 11759.1]. All fees shall be deposited in the fund.
+(a) The Workers’ Occupational Safety and Health Education Fund is hereby created as a special account in the State Treasury. Proceeds of the fund may be expended, upon appropriation by the Legislature, by the Commission on Health and Safety and Workers’ Compensation for the purpose of establishing and maintaining a worker occupational safety and health training and education program and an insurance loss control services coordinator. The director shall levy and collect fees to fund these purposes from insurers subject to [Section 6354.5][LAB 6354.5]. However, the fee assessed against any insurer shall not exceed the greater of one hundred dollars (\$100) or 0.0286 percent of paid workers’ compensation indemnity amounts for claims as reported for the previous calendar year to the designated rating organization for the analysis required under subdivisions (b) and (c) of Section 11759.1 of the Insurance Code. All fees shall be deposited in the fund.
 
 (b) The commission shall establish and maintain a worker safety and health training and education program. The purpose of the worker occupational safety and health training and education program shall be to promote awareness of the need for prevention education programs, to develop and provide injury and illness prevention education programs for employees and their representatives, and to deliver those awareness and training programs through a network of providers throughout the state. The commission may conduct the program directly or by means of contracts or interagency agreements.
 
@@ -962,7 +962,7 @@ The division shall establish model injury and illness prevention training progra
 
 <a id="sec-6355"></a>
 
-#### [6355.](../../../src/law/us-ca/LAB/6355.xml "LAB6355.199312170")
+#### [6355.](../../../src/law/us-ca/LAB/6355.xml "LAB6355.199312170") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6355.)
 
 If the employer requests or accepts consulting services offered pursuant to [Section 6354][LAB 6354], the division in providing such services at the employer’s employment or place of employment shall neither institute any prosecution under [Section 6423][LAB 6423] nor issue any citations for a violation of any standard or order adopted pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1. In any instance in which the division representative providing the consulting service finds that the conditions of employment, place of employment, any work procedure, or the operation of any machine, device, apparatus, or equipment constitutes an imminent hazard or danger, within the meaning of [Section 6325][LAB 6325], to the lives, safety, or health of employees, entry therein, or the use thereof, as the case may be, shall be prohibited by the division pursuant to [Section 6325][LAB 6325]. The employer shall not, however, be liable to prosecution under [Section 6423][LAB 6423], nor shall the division issue any citations or assess any civil penalties, except in any case where the employer fails to comply with the division’s prohibition of entry or use, or in any case where the provisions of [Section 6326][LAB 6326] apply.
 
@@ -970,7 +970,7 @@ If the employer requests or accepts consulting services offered pursuant to [Sec
 
 <a id="sec-6356"></a>
 
-#### [6356.](../../../src/law/us-ca/LAB/6356.xml "LAB6356.20028855")
+#### [6356.](../../../src/law/us-ca/LAB/6356.xml "LAB6356.20028855") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6356.)
 
 (a) There is hereby created, in the General Fund, the Worker Safety Bilingual Investigative Support, Enforcement, and Training Account. The moneys in the account may be expended by the department, upon appropriation by the Legislature, for the purposes of this part.
 
@@ -982,7 +982,7 @@ If the employer requests or accepts consulting services offered pursuant to [Sec
 
 <a id="sec-6357"></a>
 
-#### [6357.](../../../src/law/us-ca/LAB/6357.xml "LAB6357.199312171")
+#### [6357.](../../../src/law/us-ca/LAB/6357.xml "LAB6357.199312171") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6357.)
 
 On or before January 1, 1995, the Occupational Safety and Health Standards Board shall adopt standards for ergonomics in the workplace designed to minimize the instances of injury from repetitive motion.
 
@@ -990,7 +990,7 @@ On or before January 1, 1995, the Occupational Safety and Health Standards Board
 
 <a id="sec-6359"></a>
 
-#### [6359.](../../../src/law/us-ca/LAB/6359.xml "LAB6359.20005981")
+#### [6359.](../../../src/law/us-ca/LAB/6359.xml "LAB6359.20005981") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6359.)
 
 (a) The Legislature finds and declares the following:
 
@@ -1036,7 +1036,7 @@ On or before January 1, 1995, the Occupational Safety and Health Standards Board
 
 <a id="sec-6359.1"></a>
 
-#### [6359.1.](../../../src/law/us-ca/LAB/6359.1.xml "LAB6359.1.20257343")
+#### [6359.1.](../../../src/law/us-ca/LAB/6359.1.xml "LAB6359.1.20257343") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6359.1.)
 
 For purposes of this chapter, the following definitions apply:
 
@@ -1070,7 +1070,7 @@ For purposes of this chapter, the following definitions apply:
 
 <a id="sec-6359.1.5"></a>
 
-#### [6359.1.5.](../../../src/law/us-ca/LAB/6359.1.5.xml "LAB6359.1.5.20257343")
+#### [6359.1.5.](../../../src/law/us-ca/LAB/6359.1.5.xml "LAB6359.1.5.20257343") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6359.1.5.)
 
 (a) A person or entity engaged in high-exposure trigger tasks shall not use dry methods when engaging in any high-exposure trigger tasks.
 
@@ -1084,7 +1084,7 @@ For purposes of this chapter, the following definitions apply:
 
 <a id="sec-6359.2"></a>
 
-#### [6359.2.](../../../src/law/us-ca/LAB/6359.2.xml "LAB6359.2.20257343")
+#### [6359.2.](../../../src/law/us-ca/LAB/6359.2.xml "LAB6359.2.20257343") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6359.2.)
 
 (a) The owner or operator of a fabrication shop, or any individual who will employ another individual to perform high-exposure trigger tasks in a fabrication shop, shall do both of the following:
 
@@ -1100,7 +1100,7 @@ For purposes of this chapter, the following definitions apply:
 
 <a id="sec-6359.3"></a>
 
-#### [6359.3.](../../../src/law/us-ca/LAB/6359.3.xml "LAB6359.3.20257343")
+#### [6359.3.](../../../src/law/us-ca/LAB/6359.3.xml "LAB6359.3.20257343") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6359.3.)
 
 This part, or any related health and safety standard, does not prevent or limit an employer, contractor, or fabrication shop from adopting stricter safety standards.
 
@@ -1108,7 +1108,7 @@ This part, or any related health and safety standard, does not prevent or limit 
 
 <a id="sec-6359.4"></a>
 
-#### [6359.4.](../../../src/law/us-ca/LAB/6359.4.xml "LAB6359.4.20257343")
+#### [6359.4.](../../../src/law/us-ca/LAB/6359.4.xml "LAB6359.4.20257343") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6359.4.)
 
 (a) The State Department of Public Health shall consider a report of silicosis related to occupational exposure to artificial stone as a serious illness and shall report that case to the division within three business days of receiving the report. The report shall include, if available, the name and contact information for the worker with silicosis and the name and address of their workplace or workplaces.
 
@@ -1124,7 +1124,7 @@ This part, or any related health and safety standard, does not prevent or limit 
 
 <a id="sec-6359.5"></a>
 
-#### [6359.5.](../../../src/law/us-ca/LAB/6359.5.xml "LAB6359.5.20257343")
+#### [6359.5.](../../../src/law/us-ca/LAB/6359.5.xml "LAB6359.5.20257343") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6359.5.)
 
 The State Department of Public Health shall conduct all of the following activities to address silicosis risk exposure in fabrication shops:
 
@@ -1150,7 +1150,7 @@ The State Department of Public Health shall conduct all of the following activit
 
 <a id="sec-6360"></a>
 
-##### [6360.](../../../src/law/us-ca/LAB/6360.xml "LAB6360.1980874")
+##### [6360.](../../../src/law/us-ca/LAB/6360.xml "LAB6360.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6360.)
 
 This chapter shall be known and may be cited as the Hazardous Substances Information and Training Act.
 
@@ -1158,7 +1158,7 @@ This chapter shall be known and may be cited as the Hazardous Substances Informa
 
 <a id="sec-6361"></a>
 
-##### [6361.](../../../src/law/us-ca/LAB/6361.xml "LAB6361.1980874")
+##### [6361.](../../../src/law/us-ca/LAB/6361.xml "LAB6361.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6361.)
 
 (a) The Legislature finds and declares the following:
 
@@ -1176,7 +1176,7 @@ This chapter shall be known and may be cited as the Hazardous Substances Informa
 
 <a id="sec-6362"></a>
 
-##### [6362.](../../../src/law/us-ca/LAB/6362.xml "LAB6362.1980874")
+##### [6362.](../../../src/law/us-ca/LAB/6362.xml "LAB6362.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6362.)
 
 The rights and duties set forth in this chapter apply to all employers who use hazardous substances in this state, to any person who sells a hazardous substance to any employer in this state, and to manufacturers who produce or sell hazardous substances in this state. The provisions of this chapter apply to hazardous substances which are present in the workplace as a result of workplace operations in such a manner that employees may be exposed under normal conditions of work or in a reasonably foreseeable emergency resulting from workplace operations. For purposes of this chapter, an emergency includes, but is not limited to, equipment failure, rupture of containers, or failure of control equipment, which may or do result in a release of a hazardous substance into the workplace.
 
@@ -1184,7 +1184,7 @@ The rights and duties set forth in this chapter apply to all employers who use h
 
 <a id="sec-6363"></a>
 
-##### [6363.](../../../src/law/us-ca/LAB/6363.xml "LAB6363.1980874")
+##### [6363.](../../../src/law/us-ca/LAB/6363.xml "LAB6363.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6363.)
 
 Nothing in this chapter shall be construed to require a manufacturer or employer to conduct studies to develop new information.
 
@@ -1198,7 +1198,7 @@ Nothing in this chapter shall be construed to require a manufacturer or employer
 
 <a id="sec-6365"></a>
 
-##### [6365.](../../../src/law/us-ca/LAB/6365.xml "LAB6365.1980874")
+##### [6365.](../../../src/law/us-ca/LAB/6365.xml "LAB6365.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6365.)
 
 Unless the context otherwise requires, the definitions in this article and the provisions of Article 1 shall govern the construction of provisions of this chapter.
 
@@ -1206,7 +1206,7 @@ Unless the context otherwise requires, the definitions in this article and the p
 
 <a id="sec-6366"></a>
 
-##### [6366.](../../../src/law/us-ca/LAB/6366.xml "LAB6366.1980874")
+##### [6366.](../../../src/law/us-ca/LAB/6366.xml "LAB6366.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6366.)
 
 “CAS number” means the unique identification number assigned by the Chemical Abstracts Service to specific chemical substances.
 
@@ -1214,7 +1214,7 @@ Unless the context otherwise requires, the definitions in this article and the p
 
 <a id="sec-6367"></a>
 
-##### [6367.](../../../src/law/us-ca/LAB/6367.xml "LAB6367.1980874")
+##### [6367.](../../../src/law/us-ca/LAB/6367.xml "LAB6367.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6367.)
 
 “Chemical name” is the scientific designation of a substance in accordance with the nomenclature system developed by the International Union of Pure and Applied Chemistry or the system developed by the Chemical Abstracts Service.
 
@@ -1222,7 +1222,7 @@ Unless the context otherwise requires, the definitions in this article and the p
 
 <a id="sec-6368"></a>
 
-##### [6368.](../../../src/law/us-ca/LAB/6368.xml "LAB6368.1980874")
+##### [6368.](../../../src/law/us-ca/LAB/6368.xml "LAB6368.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6368.)
 
 “Common name” means any designation or identification such as code name, code number, trade name, or brand name used to identify a substance other than by its chemical name.
 
@@ -1230,7 +1230,7 @@ Unless the context otherwise requires, the definitions in this article and the p
 
 <a id="sec-6370"></a>
 
-##### [6370.](../../../src/law/us-ca/LAB/6370.xml "LAB6370.1980874")
+##### [6370.](../../../src/law/us-ca/LAB/6370.xml "LAB6370.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6370.)
 
 “Expose” or “exposure” means any situation arising from work operation where an employee may ingest, inhale, absorb through the skin or eyes, or otherwise come into contact with a hazardous substance; provided, that such contact shall not be deemed to constitute exposure if the hazardous substance present is in a physical state, volume, or concentration for which it has been determined pursuant to Sections 6382 and 6390 that there is no valid and substantial evidence that any adverse acute or chronic risk to human health may occur from such contact.
 
@@ -1238,7 +1238,7 @@ Unless the context otherwise requires, the definitions in this article and the p
 
 <a id="sec-6371"></a>
 
-##### [6371.](../../../src/law/us-ca/LAB/6371.xml "LAB6371.1980874")
+##### [6371.](../../../src/law/us-ca/LAB/6371.xml "LAB6371.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6371.)
 
 “Impurity” means a hazardous substance which is unintentionally present with another substance or mixture.
 
@@ -1246,7 +1246,7 @@ Unless the context otherwise requires, the definitions in this article and the p
 
 <a id="sec-6372"></a>
 
-##### [6372.](../../../src/law/us-ca/LAB/6372.xml "LAB6372.1980874")
+##### [6372.](../../../src/law/us-ca/LAB/6372.xml "LAB6372.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6372.)
 
 “Manufacturer” means a person who produces, synthesizes, extracts, or otherwise makes a hazardous substance.
 
@@ -1254,7 +1254,7 @@ Unless the context otherwise requires, the definitions in this article and the p
 
 <a id="sec-6373"></a>
 
-##### [6373.](../../../src/law/us-ca/LAB/6373.xml "LAB6373.1980874")
+##### [6373.](../../../src/law/us-ca/LAB/6373.xml "LAB6373.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6373.)
 
 “Mixture” means any solution or intimate admixture of two or more substances, at least one of which is present as a hazardous substance, as designated pursuant to Sections 6382 and 6383, which do not react chemically with each other.
 
@@ -1262,7 +1262,7 @@ Unless the context otherwise requires, the definitions in this article and the p
 
 <a id="sec-6374"></a>
 
-##### [6374.](../../../src/law/us-ca/LAB/6374.xml "LAB6374.1980874")
+##### [6374.](../../../src/law/us-ca/LAB/6374.xml "LAB6374.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6374.)
 
 “MSDS” means a material safety data sheet prepared pursuant to [Section 6390][LAB 6390]. A label in 8-point or larger type, prepared pursuant to [Section 6390][LAB 6390], shall constitute an MSDS for the purposes of this chapter.
 
@@ -1276,7 +1276,7 @@ Unless the context otherwise requires, the definitions in this article and the p
 
 <a id="sec-6380"></a>
 
-##### [6380.](../../../src/law/us-ca/LAB/6380.xml "LAB6380.1980874")
+##### [6380.](../../../src/law/us-ca/LAB/6380.xml "LAB6380.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6380.)
 
 For the purposes of this chapter, the director, pursuant to [Section 6382][LAB 6382], shall establish a list of hazardous substances and shall make the list available to manufacturers, employers, and the public. Substances on the list shall be designated by their chemical and common name or names. The director shall adopt, amend, and repeal regulations for the establishment of the list of hazardous substances pursuant to the provisions of Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code.
 
@@ -1284,7 +1284,7 @@ For the purposes of this chapter, the director, pursuant to [Section 6382][LAB 6
 
 <a id="sec-6380.5"></a>
 
-##### [6380.5.](../../../src/law/us-ca/LAB/6380.5.xml "LAB6380.5.199593878")
+##### [6380.5.](../../../src/law/us-ca/LAB/6380.5.xml "LAB6380.5.199593878") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6380.5.)
 
 (a) Prior to the director’s adoption of the list of hazardous substances, the director shall submit the list to the Occupational Safety and Health Standards Board for its approval. Within 90 days of receiving the list from the director, the board, after holding a hearing and considering the recommendations of the employers and employees who may be affected, shall do the following:
 
@@ -1310,7 +1310,7 @@ For the purposes of this chapter, the director, pursuant to [Section 6382][LAB 6
 
 <a id="sec-6381"></a>
 
-##### [6381.](../../../src/law/us-ca/LAB/6381.xml "LAB6381.1980874")
+##### [6381.](../../../src/law/us-ca/LAB/6381.xml "LAB6381.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6381.)
 
 Substances not present on the list of hazardous substances adopted pursuant to [Section 6380][LAB 6380] shall not be subject to the provisions of this chapter. However, the absence of designation as a hazardous substance in the list adopted pursuant to [Section 6380][LAB 6380] shall not in any way affect any other liability of an employer with regard to safeguarding the health and safety of an employee or other persons exposed to a toxic or hazardous substance; nor shall it affect any other duty or responsibility of a manufacturer, producer, or other maker to warn ultimate users of a substance pursuant to other provisions of law.
 
@@ -1318,7 +1318,7 @@ Substances not present on the list of hazardous substances adopted pursuant to [
 
 <a id="sec-6382"></a>
 
-##### [6382.](../../../src/law/us-ca/LAB/6382.xml "LAB6382.1986248160")
+##### [6382.](../../../src/law/us-ca/LAB/6382.xml "LAB6382.1986248160") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6382.)
 
 The director shall prepare and amend the list of hazardous substances according to the following procedure:
 
@@ -1332,7 +1332,7 @@ The director shall prepare and amend the list of hazardous substances according 
 
 (3) Substances listed by the Occupational Safety and Health Standards Board as an airborne chemical contaminant pursuant to [Section 142.3][LAB 142.3].
 
-(4) Those substances designated by the Director of Food and Agriculture as restricted materials pursuant to [Section 14004.5 of the Food and Agricultural Code][FAC 14004.5] which have known, adverse human health risks.
+(4) Those substances designated by the Director of Food and Agriculture as restricted materials pursuant to Section 14004.5 of the Food and Agricultural Code which have known, adverse human health risks.
 
 (5) Substances for which an information alert has been issued by the repository of current data established pursuant to [Section 147.2][LAB 147.2].
 
@@ -1344,7 +1344,7 @@ The director shall prepare and amend the list of hazardous substances according 
 
 <a id="sec-6383"></a>
 
-##### [6383.](../../../src/law/us-ca/LAB/6383.xml "LAB6383.198510002")
+##### [6383.](../../../src/law/us-ca/LAB/6383.xml "LAB6383.198510002") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6383.)
 
 (a) For the purposes of this chapter, a hazardous substance is present in any mixture or product if it is present in any of the following concentrations:
 
@@ -1362,7 +1362,7 @@ The director may, by regulation, raise the concentration requirement for a hazar
 
 <a id="sec-6384"></a>
 
-##### [6384.](../../../src/law/us-ca/LAB/6384.xml "LAB6384.1980874")
+##### [6384.](../../../src/law/us-ca/LAB/6384.xml "LAB6384.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6384.)
 
 This chapter does not apply to impurities which develop as intermediate materials during chemical processing but are not present in the final product, and to which employee exposure is unlikely.
 
@@ -1370,7 +1370,7 @@ This chapter does not apply to impurities which develop as intermediate material
 
 <a id="sec-6385"></a>
 
-##### [6385.](../../../src/law/us-ca/LAB/6385.xml "LAB6385.1980874")
+##### [6385.](../../../src/law/us-ca/LAB/6385.xml "LAB6385.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6385.)
 
 The provisions of this chapter do not apply to hazardous substances contained in either of the following:
 
@@ -1382,7 +1382,7 @@ The provisions of this chapter do not apply to hazardous substances contained in
 
 <a id="sec-6386"></a>
 
-##### [6386.](../../../src/law/us-ca/LAB/6386.xml "LAB6386.198510003")
+##### [6386.](../../../src/law/us-ca/LAB/6386.xml "LAB6386.198510003") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6386.)
 
 (a) A laboratory in which a hazardous substance is used by or under the direct supervision of a technically qualified individual is not an employer or manufacturer for the purposes of this chapter.
 
@@ -1406,7 +1406,7 @@ The provisions of this chapter do not apply to hazardous substances contained in
 
 <a id="sec-6390"></a>
 
-##### [6390.](../../../src/law/us-ca/LAB/6390.xml "LAB6390.1980874")
+##### [6390.](../../../src/law/us-ca/LAB/6390.xml "LAB6390.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6390.)
 
 The manufacturer of any hazardous substance listed pursuant to the provisions of [Section 6380][LAB 6380] shall prepare and provide its direct purchasers of the hazardous substance with an MSDS containing the information specified in [Section 6391][LAB 6391] which, to the best of the manufacturer’s knowledge, is current, accurate, and complete, based on information then reasonably available to the manufacturer. For purposes of this section, a substance, mixture, or product shall not be considered a hazardous substance if present in a physical state, volume, or concentration for which there is no valid and substantial evidence that any adverse acute or chronic risk to human health may occur from exposure. The manufacturer shall revise an MSDS on a timely basis as appropriate to the importance of any new information which would affect the contents of the existing MSDS, and in any event within one year of such information becoming available to the manufacturer. If the new information indicates significantly increased risks to, or measures necessary to protect, employee health, as compared to those stated on the MSDS previously provided, the manufacturer shall provide such new information to persons who have purchased the product directly from the manufacturer within the last year.
 
@@ -1414,9 +1414,9 @@ The manufacturer of any hazardous substance listed pursuant to the provisions of
 
 <a id="sec-6390.2"></a>
 
-##### [6390.2.](../../../src/law/us-ca/LAB/6390.2.xml "LAB6390.2.20193051")
+##### [6390.2.](../../../src/law/us-ca/LAB/6390.2.xml "LAB6390.2.20193051") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6390.2.)
 
-(a) An entity that manufactures or imports a hazardous substance or mixture of substances that constitutes a cosmetic, as defined in [Section 109900 of the Health and Safety Code][HSC 109900], not excluded by [Section 6385][LAB 6385], or any substance or mixture of substances that constitutes a disinfectant, as defined in Section 977 of Article 12 of Division 9 of Title 16 of the California Code of Regulations, that is required to develop or obtain an SDS in accordance with this chapter and Section 5194 of Title 8 of the California Code of Regulations, shall post and maintain the SDS in accordance with [Section 6390][LAB 6390] on the entity’s internet website by its brand name or other commonly known name in a manner generally accessible to the public. If a separate SDS based on color or tint exists, the entity shall post and translate each SDS. The entity shall translate the SDS into Spanish, Vietnamese, Chinese, and Korean, and other languages that the director may determine to be common for the beauty care industry. These translations shall also be publicly available on the entity’s internet website.
+(a) An entity that manufactures or imports a hazardous substance or mixture of substances that constitutes a cosmetic, as defined in Section 109900 of the Health and Safety Code, not excluded by [Section 6385][LAB 6385], or any substance or mixture of substances that constitutes a disinfectant, as defined in Section 977 of Article 12 of Division 9 of Title 16 of the California Code of Regulations, that is required to develop or obtain an SDS in accordance with this chapter and Section 5194 of Title 8 of the California Code of Regulations, shall post and maintain the SDS in accordance with [Section 6390][LAB 6390] on the entity’s internet website by its brand name or other commonly known name in a manner generally accessible to the public. If a separate SDS based on color or tint exists, the entity shall post and translate each SDS. The entity shall translate the SDS into Spanish, Vietnamese, Chinese, and Korean, and other languages that the director may determine to be common for the beauty care industry. These translations shall also be publicly available on the entity’s internet website.
 
 (b) This section shall become operative on July 1, 2020.
 
@@ -1424,7 +1424,7 @@ The manufacturer of any hazardous substance listed pursuant to the provisions of
 
 <a id="sec-6390.5"></a>
 
-##### [6390.5.](../../../src/law/us-ca/LAB/6390.5.xml "LAB6390.5.198510004")
+##### [6390.5.](../../../src/law/us-ca/LAB/6390.5.xml "LAB6390.5.198510004") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6390.5.)
 
 The manufacturer, importer, and distributor of any hazardous substance, and the employer, shall label each container of a hazardous substance in a manner consistent with the federal Hazard Communication Standard (29 C.F.R. Sec. 1910.1200) and as set forth in applicable occupational safety and health standards adopted by the standards board.
 
@@ -1432,7 +1432,7 @@ The manufacturer, importer, and distributor of any hazardous substance, and the 
 
 <a id="sec-6391"></a>
 
-##### [6391.](../../../src/law/us-ca/LAB/6391.xml "LAB6391.19884231")
+##### [6391.](../../../src/law/us-ca/LAB/6391.xml "LAB6391.19884231") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6391.)
 
 The information which manufacturers shall provide to their purchasers pursuant to the provisions of [Section 6390][LAB 6390] shall include the following, if pertinent:
 
@@ -1460,7 +1460,7 @@ The information which manufacturers shall provide to their purchasers pursuant t
 
 <a id="sec-6392"></a>
 
-##### [6392.](../../../src/law/us-ca/LAB/6392.xml "LAB6392.199212142")
+##### [6392.](../../../src/law/us-ca/LAB/6392.xml "LAB6392.199212142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6392.)
 
 Provision of a federal Material Safety Data Sheet or equivalent shall constitute prima facie proof of compliance with [Section 6390][LAB 6390].
 
@@ -1468,7 +1468,7 @@ Provision of a federal Material Safety Data Sheet or equivalent shall constitute
 
 <a id="sec-6393"></a>
 
-##### [6393.](../../../src/law/us-ca/LAB/6393.xml "LAB6393.1992427123")
+##### [6393.](../../../src/law/us-ca/LAB/6393.xml "LAB6393.1992427123") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6393.)
 
 The manufacturer shall be relieved of the obligation to provide a specific purchaser of a hazardous substance with an MSDS pursuant to [Section 6390][LAB 6390] if the manufacturer has a record of having provided the specific purchaser with the most current version of the MSDS, or if the product is one sold at retail and is incidentally sold to an employer or the employer’s employees, in the same form, approximate amount, concentration, and manner as it is sold to consumers, and, to the seller’s knowledge, employee exposure to the product is not significantly greater than the consumer exposure occurring during the principal consumer use of the product. Except for products so labeled, this section does not relieve the manufacturer of the requirement to provide direct purchasers with new, revised, or later information or an MSDS pursuant to [Section 6390][LAB 6390].
 
@@ -1476,7 +1476,7 @@ The manufacturer shall be relieved of the obligation to provide a specific purch
 
 <a id="sec-6394"></a>
 
-##### [6394.](../../../src/law/us-ca/LAB/6394.xml "LAB6394.19993661")
+##### [6394.](../../../src/law/us-ca/LAB/6394.xml "LAB6394.19993661") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6394.)
 
 The preparer of an MSDS shall provide the department with a copy of the MSDS on each hazardous substance it manufactures. The preparer may transmit the MSDS to the department in either paper or electronic form. In the electronic filing of an MSDS, it is the responsibility of the preparer to protect any trade secret information contained in the MSDS during transmission to the department. Upon receipt by the department of the MSDS, it is the responsibility of the department to protect any trade secret information.
 
@@ -1484,7 +1484,7 @@ The preparer of an MSDS shall provide the department with a copy of the MSDS on 
 
 <a id="sec-6395"></a>
 
-##### [6395.](../../../src/law/us-ca/LAB/6395.xml "LAB6395.1980874")
+##### [6395.](../../../src/law/us-ca/LAB/6395.xml "LAB6395.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6395.)
 
 (a) The manufacturer may provide the information required by [Section 6390][LAB 6390] on an entire product mixture, instead of on each hazardous substance in it, when all of the following conditions exist:
 
@@ -1500,9 +1500,9 @@ The preparer of an MSDS shall provide the department with a copy of the MSDS on 
 
 <a id="sec-6396"></a>
 
-##### [6396.](../../../src/law/us-ca/LAB/6396.xml "LAB6396.2021615326")
+##### [6396.](../../../src/law/us-ca/LAB/6396.xml "LAB6396.2021615326") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6396.)
 
-(a) The Director of Industrial Relations shall protect from disclosure any and all trade secrets coming into the director’s possession, as defined in subdivision (f) of [Section 7924.510 of the Government Code][GOV 7924.510], when requested in writing or by appropriate stamping or marking of documents by the manufacturer or producer of a mixture.
+(a) The Director of Industrial Relations shall protect from disclosure any and all trade secrets coming into the director’s possession, as defined in subdivision (f) of Section 7924.510 of the Government Code, when requested in writing or by appropriate stamping or marking of documents by the manufacturer or producer of a mixture.
 
 (b) Any information reported to or otherwise obtained by the Director of Industrial Relations, or any of the director’s representatives or employees, which is exempt from disclosure under subdivision (a), shall not be disclosed to anyone except an officer or employee of the state or of the United States of America, in connection with the official duties of that officer or employee under any law for the protection of health, or to contractors with the state and their employees if in the opinion of the director the disclosure is necessary and required for the satisfactory performance of a contract for performance of work in connection with this act.
 
@@ -1526,7 +1526,7 @@ The preparer of an MSDS shall provide the department with a copy of the MSDS on 
 
 <a id="sec-6397"></a>
 
-##### [6397.](../../../src/law/us-ca/LAB/6397.xml "LAB6397.19912744")
+##### [6397.](../../../src/law/us-ca/LAB/6397.xml "LAB6397.19912744") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6397.)
 
 (a) Any person other than a manufacturer who sells a mixture or any hazardous substance shall provide its direct purchasers of the mixture or hazardous substance at the time of sale with a copy of the most recent MSDS or equivalent information prepared and supplied to the person pursuant to either [Section 6390][LAB 6390] or subdivision (b) whenever it is foreseeable that the provisions of this chapter may apply to the purchaser.
 
@@ -1538,7 +1538,7 @@ The preparer of an MSDS shall provide the department with a copy of the MSDS on 
 
 <a id="sec-6398"></a>
 
-##### [6398.](../../../src/law/us-ca/LAB/6398.xml "LAB6398.1980874")
+##### [6398.](../../../src/law/us-ca/LAB/6398.xml "LAB6398.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6398.)
 
 The Occupational Safety and Health Standards Board shall adopt a standard setting forth an employer’s duties toward its employees under this chapter, on or before July 1, 1981, consistent with the following guidelines:
 
@@ -1552,15 +1552,15 @@ The Occupational Safety and Health Standards Board shall adopt a standard settin
 
 <a id="sec-6398.5"></a>
 
-##### [6398.5.](../../../src/law/us-ca/LAB/6398.5.xml "LAB6398.5.20178302")
+##### [6398.5.](../../../src/law/us-ca/LAB/6398.5.xml "LAB6398.5.20178302") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6398.5.)
 
-An employer that is required to maintain safety data sheets and ensure that those safety data sheets are readily accessible in accordance with this chapter and Section 5194 of Title 8 of the California Code of Regulations shall, in the same manner and to the same persons, make readily available the printable information described in subdivision (c) of [Section 108954.5 of the Health and Safety Code][HSC 108954.5] for designated products, as defined in subdivision (f) of [Section 108952 of the Health and Safety Code][HSC 108952], in the workplace.
+An employer that is required to maintain safety data sheets and ensure that those safety data sheets are readily accessible in accordance with this chapter and Section 5194 of Title 8 of the California Code of Regulations shall, in the same manner and to the same persons, make readily available the printable information described in subdivision (c) of Section 108954.5 of the Health and Safety Code for designated products, as defined in subdivision (f) of Section 108952 of the Health and Safety Code, in the workplace.
 
 <p class="history">Added by Stats. 2017, Ch. 830, Sec. 2.   (SB 258)   Effective January 1, 2018.</p>
 
 <a id="sec-6399"></a>
 
-##### [6399.](../../../src/law/us-ca/LAB/6399.xml "LAB6399.1980874")
+##### [6399.](../../../src/law/us-ca/LAB/6399.xml "LAB6399.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6399.)
 
 Upon request, the manufacturer of a hazardous substance or the producer of a mixture who has produced a mixture MSDS pursuant to the provisions of subdivision (b) of [Section 6397][LAB 6397] shall make available to any employer, whose employees may be exposed to its product in the workplace, an MSDS on its product. If the employer does not already have an MSDS and has not already made written inquiry within 12 months as to whether a substance or product is subject to the requirements of this chapter or if the employer has not already made written inquiry within 6 months as to whether any new, revised, or later information has been issued for a hazardous substance, the employer shall do so within seven working days of a request to do so by an employee or employee’s collective bargaining representative or physician. The employer may adopt reasonable procedures for acting upon such employee requests to avoid interruption of normal work operations. The manufacturer or the producer of a mixture MSDS pursuant to the provisions of [Section 6397][LAB 6397] shall answer such inquiries within 15 working days of their receipt, stating that the substance or product is subject to the requirements of this chapter and furnishing the most current MSDS or a statement that the MSDS is under development and the estimated completion date, or stating that it is not subject to the requirements of this chapter, with a brief explanation of why the chapter is not applicable. If an employer has not received a response from a manufacturer within 25 working days of the date the request was made, the employer shall send a copy of the request made of the manufacturer to the director with the notation that no response has been received.
 
@@ -1568,15 +1568,15 @@ Upon request, the manufacturer of a hazardous substance or the producer of a mix
 
 <a id="sec-6399.1"></a>
 
-##### [6399.1.](../../../src/law/us-ca/LAB/6399.1.xml "LAB6399.1.1980874")
+##### [6399.1.](../../../src/law/us-ca/LAB/6399.1.xml "LAB6399.1.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6399.1.)
 
-Compliance with regulations of the Director of Food and Agriculture issued pursuant to [Section 12981 of the Food and Agricultural Code][FAC 12981] shall be deemed compliance with the obligations of an employer toward his or her employees under this chapter.
+Compliance with regulations of the Director of Food and Agriculture issued pursuant to Section 12981 of the Food and Agricultural Code shall be deemed compliance with the obligations of an employer toward his or her employees under this chapter.
 
 <p class="history">Added by Stats. 1980, Ch. 874.   Became operative on date prescribed in Section 6399.2.   Note: See this section as modified on July 17, 1991, in Governor's Reorganization Plan No. 1 of 1991.</p>
 
 <a id="sec-6399.2"></a>
 
-##### [6399.2.](../../../src/law/us-ca/LAB/6399.2.xml "LAB6399.2.1980874")
+##### [6399.2.](../../../src/law/us-ca/LAB/6399.2.xml "LAB6399.2.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6399.2.)
 
 This article shall become operative 180 days after adoption of the initial list of hazardous substances pursuant to Article 3 (commencing with [Section 6380][LAB 6380]).
 
@@ -1590,7 +1590,7 @@ This article shall become operative 180 days after adoption of the initial list 
 
 <a id="sec-6399.5"></a>
 
-##### [6399.5.](../../../src/law/us-ca/LAB/6399.5.xml "LAB6399.5.1980874")
+##### [6399.5.](../../../src/law/us-ca/LAB/6399.5.xml "LAB6399.5.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6399.5.)
 
 The provisions of this chapter regarding manufacturers, employers, and persons subject to the provisions of [Section 6397][LAB 6397], shall be enforced pursuant to the provisions of this division pertaining to enforcement of standards adopted under [Section 142.3][LAB 142.3].
 
@@ -1598,7 +1598,7 @@ The provisions of this chapter regarding manufacturers, employers, and persons s
 
 <a id="sec-6399.6"></a>
 
-##### [6399.6.](../../../src/law/us-ca/LAB/6399.6.xml "LAB6399.6.1980874")
+##### [6399.6.](../../../src/law/us-ca/LAB/6399.6.xml "LAB6399.6.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6399.6.)
 
 The provision of information to an employee pursuant to the provisions of this chapter shall not in any way affect any other liability of an employer with regard to safeguarding the health and safety of an employee or other persons exposed to a toxic or hazardous substance; nor shall it affect any other duty or responsibility of a manufacturer, producer, or other maker to warn ultimate users of a substance pursuant to other provisions of law.
 
@@ -1606,7 +1606,7 @@ The provision of information to an employee pursuant to the provisions of this c
 
 <a id="sec-6399.7"></a>
 
-##### [6399.7.](../../../src/law/us-ca/LAB/6399.7.xml "LAB6399.7.20202884")
+##### [6399.7.](../../../src/law/us-ca/LAB/6399.7.xml "LAB6399.7.20202884") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6399.7.)
 
 No person shall discharge or in any manner discriminate against, any employee because such employee has filed any complaint or has instituted, or caused to be instituted, any proceeding under or related to the provisions of this chapter, or has testified, or is about to testify, in any such proceeding, or because of the exercise of any right afforded pursuant to the provisions of this chapter on such employee’s behalf or on behalf of others, nor shall any pay, seniority, or other benefits be lost for exercise of any such right. A violation of the provisions of this section shall be a violation of the provisions of [Section 6310][LAB 6310]. Notwithstanding [Section 6303][LAB 6303] or other law, as used in this section, “employee” includes a domestic work employee, except for a person who performs household domestic service that is publicly funded, including publicly funded household domestic service provided to a recipient, client, or beneficiary with a share of cost in that service.
 
@@ -1620,7 +1620,7 @@ No person shall discharge or in any manner discriminate against, any employee be
 
 <a id="sec-6400"></a>
 
-#### [6400.](../../../src/law/us-ca/LAB/6400.xml "LAB6400.19996154")
+#### [6400.](../../../src/law/us-ca/LAB/6400.xml "LAB6400.19996154") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6400.)
 
 (a) Every employer shall furnish employment and a place of employment that is safe and healthful for the employees therein.
 
@@ -1642,7 +1642,7 @@ The employers listed in paragraphs (2) to (4), inclusive, of this subdivision ma
 
 <a id="sec-6401"></a>
 
-#### [6401.](../../../src/law/us-ca/LAB/6401.xml "LAB6401.1973993")
+#### [6401.](../../../src/law/us-ca/LAB/6401.xml "LAB6401.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6401.)
 
 Every employer shall furnish and use safety devices and safeguards, and shall adopt and use practices, means, methods, operations, and processes which are reasonably adequate to render such employment and place of employment safe and healthful. Every employer shall do every other thing reasonably necessary to protect the life, safety, and health of employees.
 
@@ -1650,7 +1650,7 @@ Every employer shall furnish and use safety devices and safeguards, and shall ad
 
 <a id="sec-6401.5"></a>
 
-#### [6401.5.](../../../src/law/us-ca/LAB/6401.5.xml "LAB6401.5.197633")
+#### [6401.5.](../../../src/law/us-ca/LAB/6401.5.xml "LAB6401.5.197633") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6401.5.)
 
 No salvage of materials shall be permitted while demolition is in progress on any building, structure, falsework, or scaffold more than three stories high or the equivalent height for which a permit is required under subdivision (c) of [Section 6500][LAB 6500].
 
@@ -1660,7 +1660,7 @@ For this purpose salvage does not include removal of material from premises sole
 
 <a id="sec-6401.7"></a>
 
-#### [6401.7.](../../../src/law/us-ca/LAB/6401.7.xml "LAB6401.7.202480100")
+#### [6401.7.](../../../src/law/us-ca/LAB/6401.7.xml "LAB6401.7.202480100") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6401.7.)
 
 (a) Every employer shall establish, implement, and maintain an effective injury prevention program. The program shall be written, except as provided in subdivision (e), and shall include, but not be limited to, the following elements:
 
@@ -1710,7 +1710,7 @@ For this purpose salvage does not include removal of material from premises sole
 
 (j) (1) The division shall prepare a Model Injury and Illness Prevention Program for Non-High-Hazard Employment, and shall make copies of the model program prepared pursuant to this subdivision available to employers, upon request, for posting in the workplace. An employer who adopts and implements the model program prepared by the division pursuant to this paragraph in good faith shall not be assessed a civil penalty for the first citation for a violation of this section issued after the employer’s adoption and implementation of the model program.
 
-(2) For purposes of this subdivision, the division shall establish a list of non-high-hazard industries in California. These industries, identified by their Standard Industrial Classification Codes, as published by the United States Office of Management and Budget in the Manual of Standard Industrial Classification Codes, 1987 Edition, are apparel and accessory stores (Code 56), eating and drinking places (Code 58), miscellaneous retail (Code 59), finance, insurance, and real estate (Codes 60–67), personal services (Code 72), business services (Code 73), motion pictures (Code 78) except motion picture production and allied services (Code 781), legal services (Code 81), educational services (Code 82), social services (Code 83), museums, art galleries, and botanical and zoological gardens (Code 84), membership organizations (Code 86), engineering, accounting, research, management, and related services (Code 87), private households (Code 88), and miscellaneous services (Code 89). To further identify industries that may be included on the list, the division shall also consider data from a rating organization, as defined in [Section 11750.1 of the Insurance Code][INS 11750.1], and all other appropriate information. The list shall be established by June 30, 1994, and shall be reviewed, and as necessary revised, biennially.
+(2) For purposes of this subdivision, the division shall establish a list of non-high-hazard industries in California. These industries, identified by their Standard Industrial Classification Codes, as published by the United States Office of Management and Budget in the Manual of Standard Industrial Classification Codes, 1987 Edition, are apparel and accessory stores (Code 56), eating and drinking places (Code 58), miscellaneous retail (Code 59), finance, insurance, and real estate (Codes 60–67), personal services (Code 72), business services (Code 73), motion pictures (Code 78) except motion picture production and allied services (Code 781), legal services (Code 81), educational services (Code 82), social services (Code 83), museums, art galleries, and botanical and zoological gardens (Code 84), membership organizations (Code 86), engineering, accounting, research, management, and related services (Code 87), private households (Code 88), and miscellaneous services (Code 89). To further identify industries that may be included on the list, the division shall also consider data from a rating organization, as defined in Section 11750.1 of the Insurance Code, and all other appropriate information. The list shall be established by June 30, 1994, and shall be reviewed, and as necessary revised, biennially.
 
 (3) The division shall prepare a Model Injury and Illness Prevention Program for Employers with Seasonal or Intermittent Workers, and shall determine which industries have historically utilized seasonal or intermittent employees. An employer in an industry determined by the division to have historically utilized seasonal or intermittent employees shall be deemed to have complied with the requirements of subdivision (a) with respect to a written injury prevention program if the employer adopts the model program prepared by the division pursuant to this paragraph and complies with any instructions relating thereto.
 
@@ -1722,9 +1722,9 @@ For this purpose salvage does not include removal of material from premises sole
 
 <a id="sec-6401.8"></a>
 
-#### [6401.8.](../../../src/law/us-ca/LAB/6401.8.xml "LAB6401.8.202524122")
+#### [6401.8.](../../../src/law/us-ca/LAB/6401.8.xml "LAB6401.8.202524122") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6401.8.)
 
-(a) The standards board, no later than July 1, 2016, shall adopt standards developed by the division that require a hospital licensed pursuant to subdivision (a), (b), or (f) of [Section 1250 of the Health and Safety Code][HSC 1250], except as exempted by subdivision (e), to adopt a workplace violence prevention plan as a part of its injury and illness prevention plan to protect health care workers and other facility personnel from aggressive and violent behavior.
+(a) The standards board, no later than July 1, 2016, shall adopt standards developed by the division that require a hospital licensed pursuant to subdivision (a), (b), or (f) of Section 1250 of the Health and Safety Code, except as exempted by subdivision (e), to adopt a workplace violence prevention plan as a part of its injury and illness prevention plan to protect health care workers and other facility personnel from aggressive and violent behavior.
 
 (b) The standards adopted pursuant to subdivision (a) shall include all of the following:
 
@@ -1788,7 +1788,7 @@ For this purpose salvage does not include removal of material from premises sole
 
 (i) “Main public entrance” means a singular entrance, as designated by the hospital, that serves as the primary point of access that patients and visitors use to enter the main hospital building.
 
-(ii) “Small and rural hospital” has the same meaning as in subdivision (d) of [Section 130076 of the Health and Safety Code][HSC 130076] for purposes of the Small and Rural Hospital Relief Program.
+(ii) “Small and rural hospital” has the same meaning as in subdivision (d) of Section 130076 of the Health and Safety Code for purposes of the Small and Rural Hospital Relief Program.
 
 (C) The requirement described in this paragraph may not apply to the ambulance entrance.
 
@@ -1830,7 +1830,7 @@ For this purpose salvage does not include removal of material from premises sole
 
 <a id="sec-6401.9"></a>
 
-#### [6401.9.](../../../src/law/us-ca/LAB/6401.9.xml "LAB6401.9.20232894")
+#### [6401.9.](../../../src/law/us-ca/LAB/6401.9.xml "LAB6401.9.20232894") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6401.9.)
 
 (a) For purposes of this section, the following definitions apply:
 
@@ -1992,7 +1992,7 @@ For this purpose salvage does not include removal of material from premises sole
 
 (3) Violent incident logs required by subdivision (d) shall be maintained for a minimum of five years.
 
-(4) Records of workplace violence incident investigations conducted pursuant to subparagraph (K) of paragraph (2) of subdivision (c) shall be maintained for a minimum of five years. These records shall not contain “medical information,” as defined in subdivision (j) of [Section 56.05 of the Civil Code][CIV 56.05].
+(4) Records of workplace violence incident investigations conducted pursuant to subparagraph (K) of paragraph (2) of subdivision (c) shall be maintained for a minimum of five years. These records shall not contain “medical information,” as defined in subdivision (j) of Section 56.05 of the Civil Code.
 
 (5) All records required by this subdivision shall be made available to the division upon request for examination and copying.
 
@@ -2008,7 +2008,7 @@ For this purpose salvage does not include removal of material from premises sole
 
 <a id="sec-6402"></a>
 
-#### [6402.](../../../src/law/us-ca/LAB/6402.xml "LAB6402.1973993")
+#### [6402.](../../../src/law/us-ca/LAB/6402.xml "LAB6402.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6402.)
 
 No employer shall require, or permit any employee to go or be in any employment or place of employment which is not safe and healthful.
 
@@ -2016,7 +2016,7 @@ No employer shall require, or permit any employee to go or be in any employment 
 
 <a id="sec-6403"></a>
 
-#### [6403.](../../../src/law/us-ca/LAB/6403.xml "LAB6403.1983142113")
+#### [6403.](../../../src/law/us-ca/LAB/6403.xml "LAB6403.1983142113") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6403.)
 
 No employer shall fail or neglect to do any of the following:
 
@@ -2030,7 +2030,7 @@ No employer shall fail or neglect to do any of the following:
 
 <a id="sec-6403.1"></a>
 
-#### [6403.1.](../../../src/law/us-ca/LAB/6403.1.xml "LAB6403.1.202228122")
+#### [6403.1.](../../../src/law/us-ca/LAB/6403.1.xml "LAB6403.1.202228122") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6403.1.)
 
 (a) The Legislature hereby finds that having access to a health care employer-level inventory of personal protective equipment in the event of a pandemic or other health emergency is vital to the health and safety of its health care workforce, as well as the general population, who both rely on the state’s health care workforce for care and are susceptible to disease transmission should members of the health care workforce needlessly be infected with transmissible disease.
 
@@ -2038,11 +2038,11 @@ No employer shall fail or neglect to do any of the following:
 
 (1) “Department” means the Department of Industrial Relations.
 
-(2) (A) “Health care employer” means a person or organization that employs workers in the public or private sector to provide direct patient care in a general acute care hospital setting as defined in subdivision (a) of [Section 1250 of the Health and Safety Code][HSC 1250], a health facility as defined in paragraphs (1) and (2) of subdivision (c) of [Section 1250 of the Health and Safety Code][HSC 1250], a medical practice that is operated or maintained as part of an integrated health system or health facility, or a dialysis clinic licensed in accordance with paragraph (2) of subdivision (b) of [Section 1204 of the Health and Safety Code][HSC 1204].
+(2) (A) “Health care employer” means a person or organization that employs workers in the public or private sector to provide direct patient care in a general acute care hospital setting as defined in subdivision (a) of Section 1250 of the Health and Safety Code, a health facility as defined in paragraphs (1) and (2) of subdivision (c) of Section 1250 of the Health and Safety Code, a medical practice that is operated or maintained as part of an integrated health system or health facility, or a dialysis clinic licensed in accordance with paragraph (2) of subdivision (b) of Section 1204 of the Health and Safety Code.
 
-(B) “Health care employer” does not include an independent medical practice that is owned and operated, or maintained as a clinic or office, by one or more licensed physicians and used as an office for the practice of their profession, within the scope of their license, regardless of the name used publicly to identify the place or establishment unless the medical practice is operated or maintained exclusively as part of an integrated health system or health facility or is an entity described in subdivision (*l*) of [Section 1206 of the Health and Safety Code][HSC 1206].
+(B) “Health care employer” does not include an independent medical practice that is owned and operated, or maintained as a clinic or office, by one or more licensed physicians and used as an office for the practice of their profession, within the scope of their license, regardless of the name used publicly to identify the place or establishment unless the medical practice is operated or maintained exclusively as part of an integrated health system or health facility or is an entity described in subdivision (*l*) of Section 1206 of the Health and Safety Code.
 
-(3) “PPE” and “health care worker” have the same meanings as defined in subdivision (c) of [Section 131021 of the Health and Safety Code][HSC 131021].
+(3) “PPE” and “health care worker” have the same meanings as defined in subdivision (c) of Section 131021 of the Health and Safety Code.
 
 (c) Except as provided in paragraphs (1) and (2) of subdivision (h), a health care employer shall maintain an inventory of unexpired PPE, as specified in this section, for use in the event of a state of emergency declaration by the Governor, or a local emergency for a pandemic or other health emergency. Personal protective equipment in the inventory shall be new and not previously worn or used. A health care employer who violates the requirement to maintain an inventory of unexpired personal protective equipment prescribed by this section shall be assessed a civil penalty of up to twenty-five thousand dollars (\$25,000) for each violation, as specified in [Section 6428][LAB 6428].
 
@@ -2052,7 +2052,7 @@ No employer shall fail or neglect to do any of the following:
 
 (e) (1) If a health care employer provides services in a facility or other setting controlled or owned by another health care employer who is obligated to maintain a PPE inventory, the health care employer who controls or owns the facility or other setting shall be required to maintain the required PPE for the health care employer providing services in that facility or setting.
 
-(2) A health care employer may apply for a waiver of some or all of the PPE inventory requirements of subdivision (d) by writing to the department, which may approve the waiver if the facility has 25 or fewer employees and the employer agrees to close in-person operations during a public health emergency in which increased use of PPE is recommended by the public health officer until sufficient PPE becomes available to return to in-person operations. This provision does not apply to health facilities as described in subdivisions (a), (b), and (c) of [Section 1250 of the Health and Safety Code][HSC 1250].
+(2) A health care employer may apply for a waiver of some or all of the PPE inventory requirements of subdivision (d) by writing to the department, which may approve the waiver if the facility has 25 or fewer employees and the employer agrees to close in-person operations during a public health emergency in which increased use of PPE is recommended by the public health officer until sufficient PPE becomes available to return to in-person operations. This provision does not apply to health facilities as described in subdivisions (a), (b), and (c) of Section 1250 of the Health and Safety Code.
 
 (3) If a health care employer’s inventory of a type of PPE dips below the mandated level of supplies as a result of the health care employer’s distribution of that type of PPE to its health care workers or another health care employer’s workers during a state of emergency declared by the Governor or a declared local emergency for a pandemic or other health emergency, the health care employer shall not be subject to the civil penalty established by subdivision (c) for 30 days, provided the health care employer replenishes its inventory to the mandated level within 30 days if the department has determined there is not a supply limitation.
 
@@ -2060,17 +2060,17 @@ No employer shall fail or neglect to do any of the following:
 
 (g) Consistent with existing law, a designated health care employer shall supply appropriate PPE to its health care workers, ensure that its health care workers use the PPE supplied to them, and provide appropriate PPE to its health care workers upon their request. This paragraph is declaratory of existing law.
 
-(h) The department, by regulation and in consultation with the State Department of Public Health, shall set forth requirements for determining 45-day surge capacity levels for health care employer inventory as required by paragraph (1) of subdivision (d), including, but not limited to, the types and amount of PPE to be maintained by the health care employer based on the type and size of each health care employer, as well as the composition of health care workers in its workforce. The regulations shall require each health care employer to maintain sufficient PPE for all health care workers. The regulations shall consider the recommendations of the Personal Protective Equipment Advisory Committee established pursuant to [Section 131021 of the Health and Safety Code][HSC 131021].
+(h) The department, by regulation and in consultation with the State Department of Public Health, shall set forth requirements for determining 45-day surge capacity levels for health care employer inventory as required by paragraph (1) of subdivision (d), including, but not limited to, the types and amount of PPE to be maintained by the health care employer based on the type and size of each health care employer, as well as the composition of health care workers in its workforce. The regulations shall require each health care employer to maintain sufficient PPE for all health care workers. The regulations shall consider the recommendations of the Personal Protective Equipment Advisory Committee established pursuant to Section 131021 of the Health and Safety Code.
 
 <p class="history">Amended by Stats. 2022, Ch. 28, Sec. 122.   (SB 1380)   Effective January 1, 2023.</p>
 
 <a id="sec-6403.3"></a>
 
-#### [6403.3.](../../../src/law/us-ca/LAB/6403.3.xml "LAB6403.3.20203132")
+#### [6403.3.](../../../src/law/us-ca/LAB/6403.3.xml "LAB6403.3.20203132") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6403.3.)
 
 (a) For purposes of this section:
 
-(1) “Employer” means a person or organization that employs workers in the public or private sector to provide direct patient care in a general acute care hospital, as defined in subdivision (a) of [Section 1250 of the Health and Safety Code][HSC 1250].
+(1) “Employer” means a person or organization that employs workers in the public or private sector to provide direct patient care in a general acute care hospital, as defined in subdivision (a) of Section 1250 of the Health and Safety Code.
 
 (2) “Personal protective equipment” means the equipment and devices necessary to comply with Sections 3380 and 5199 of Title 8 of the California Code of Regulations, provided that those requirements are at least as protective as those sections read on May 4, 2020.
 
@@ -2096,7 +2096,7 @@ No employer shall fail or neglect to do any of the following:
 
 (d) If an employer provides health care services in a facility or other setting controlled by another employer who is obligated to maintain a stockpile pursuant to subdivision (c), the employer who controls the facility or other setting shall maintain the required equipment for the employer providing health care services in that facility or setting.
 
-(e) On or before January 15, 2021, an employer licensed under subdivision (a) of [Section 1250 of the Health and Safety Code][HSC 1250] shall be prepared to report to the department, under penalty of perjury, its highest seven-day consecutive daily average consumption of personal protective equipment during the 2019 calendar year, upon request by the department. General acute care hospitals under the jurisdiction of the State Department of State Hospitals are exempt from this requirement. State hospitals shall make their highest seven-day consecutive daily average consumption of personal protective equipment during the 2019 calendar year available upon request to the Division of Occupational Safety and Health.
+(e) On or before January 15, 2021, an employer licensed under subdivision (a) of Section 1250 of the Health and Safety Code shall be prepared to report to the department, under penalty of perjury, its highest seven-day consecutive daily average consumption of personal protective equipment during the 2019 calendar year, upon request by the department. General acute care hospitals under the jurisdiction of the State Department of State Hospitals are exempt from this requirement. State hospitals shall make their highest seven-day consecutive daily average consumption of personal protective equipment during the 2019 calendar year available upon request to the Division of Occupational Safety and Health.
 
 (f) An employer shall establish and implement effective written procedures for periodically determining the quantity and types of equipment used in its normal consumption.
 
@@ -2108,7 +2108,7 @@ No employer shall fail or neglect to do any of the following:
 
 <a id="sec-6403.5"></a>
 
-#### [6403.5.](../../../src/law/us-ca/LAB/6403.5.xml "LAB6403.5.20115543")
+#### [6403.5.](../../../src/law/us-ca/LAB/6403.5.xml "LAB6403.5.20115543") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6403.5.)
 
 (a) As part of the injury and illness prevention programs required by Section 3203 of Title 8 of the California Code of Regulations, or any successor law or regulation, employers shall adopt a patient protection and health care worker back and musculoskeletal injury prevention plan. The plan shall include a safe patient handling policy component reflected in professional occupational safety guidelines for the protection of patients and health care workers in health care facilities.
 
@@ -2136,7 +2136,7 @@ No employer shall fail or neglect to do any of the following:
 
 <a id="sec-6404"></a>
 
-#### [6404.](../../../src/law/us-ca/LAB/6404.xml "LAB6404.1973993")
+#### [6404.](../../../src/law/us-ca/LAB/6404.xml "LAB6404.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6404.)
 
 No employer shall occupy or maintain any place of employment that is not safe and healthful.
 
@@ -2144,7 +2144,7 @@ No employer shall occupy or maintain any place of employment that is not safe an
 
 <a id="sec-6404.5"></a>
 
-#### [6404.5.](../../../src/law/us-ca/LAB/6404.5.xml "LAB6404.5.20231823")
+#### [6404.5.](../../../src/law/us-ca/LAB/6404.5.xml "LAB6404.5.20231823") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6404.5.)
 
 (a) The Legislature finds and declares that regulation of smoking in the workplace is a matter of statewide interest and concern. It is the intent of the Legislature in enacting this section to prohibit the smoking of tobacco products in all (100 percent of) enclosed places of employment in this state, as covered by this section, thereby eliminating the need of local governments to enact workplace smoking restrictions within their respective jurisdictions. It is further the intent of the Legislature to create a uniform statewide standard to restrict and prohibit the smoking of tobacco products in enclosed places of employment, as specified in this section, in order to reduce employee exposure to environmental tobacco smoke to a level that will prevent anything other than insignificantly harmful effects to exposed employees, and also to eliminate the confusion and hardship that can result from enactment or enforcement of disparate local workplace smoking restrictions. Notwithstanding any other provision of this section, it is the intent of the Legislature that an area not defined as a “place of employment” pursuant to subdivision (e) is subject to local regulation of smoking of tobacco products.
 
@@ -2172,15 +2172,15 @@ For purposes of this subdivision, “reasonable steps” does not include (A) th
 
 (B) “Retail or wholesale tobacco shop” means any business establishment, the main purpose of which is the sale of tobacco products, including, but not limited to, cigars, pipe tobacco, and smoking accessories.
 
-(2) Cabs of motortrucks, as defined in [Section 410 of the Vehicle Code][VEH 410], or truck tractors, as defined in [Section 655 of the Vehicle Code][VEH 655], if nonsmoking employees are not present.
+(2) Cabs of motortrucks, as defined in Section 410 of the Vehicle Code, or truck tractors, as defined in Section 655 of the Vehicle Code, if nonsmoking employees are not present.
 
 (3) Theatrical production sites, if smoking is an integral part of the story in the theatrical production.
 
 (4) Medical research or treatment sites, if smoking is integral to the research and treatment being conducted.
 
-(5) Private residences, except for private residences licensed as family day care homes where smoking is prohibited pursuant to [Section 1596.795 of the Health and Safety Code][HSC 1596.795].
+(5) Private residences, except for private residences licensed as family day care homes where smoking is prohibited pursuant to Section 1596.795 of the Health and Safety Code.
 
-(6) Patient smoking areas in long-term health care facilities, as defined in [Section 1418 of the Health and Safety Code][HSC 1418].
+(6) Patient smoking areas in long-term health care facilities, as defined in Section 1418 of the Health and Safety Code.
 
 (f) The smoking prohibition set forth in this section constitutes a uniform statewide standard for regulating the smoking of tobacco products in enclosed places of employment and owner-operated businesses and supersedes and renders unnecessary the local enactment or enforcement of local ordinances regulating the smoking of tobacco products in enclosed places of employment and owner-operated businesses. Insofar as the smoking prohibition set forth in this section is applicable to all (100 percent) places of employment and owner-operated businesses within this state and, therefore, provides the maximum degree of coverage, the practical effect of this section is to eliminate the need of local governments to enact enclosed workplace smoking restrictions within their respective jurisdictions.
 
@@ -2194,15 +2194,15 @@ For purposes of this subdivision, “reasonable steps” does not include (A) th
 
 (k) If a provision of this section or the application thereof to any person or circumstances is held invalid, that invalidity shall not affect other provisions or applications of the section that can be given effect without the invalid provision or application, and to this end the provisions of this section are severable.
 
-(l) For purposes of this section, “smoking” has the same meaning as in subdivision (c) of [Section 22950.5 of the Business and Professions Code][BPC 22950.5].
+(l) For purposes of this section, “smoking” has the same meaning as in subdivision (c) of Section 22950.5 of the Business and Professions Code.
 
-(m) For purposes of this section, “tobacco product” means a product or device as defined in subdivision (d) of [Section 22950.5 of the Business and Professions Code][BPC 22950.5].
+(m) For purposes of this section, “tobacco product” means a product or device as defined in subdivision (d) of Section 22950.5 of the Business and Professions Code.
 
 <p class="history">Amended by Stats. 2023, Ch. 182, Sec. 3.   (SB 626)   Effective January 1, 2024.</p>
 
 <a id="sec-6405"></a>
 
-#### [6405.](../../../src/law/us-ca/LAB/6405.xml "LAB6405.1973993")
+#### [6405.](../../../src/law/us-ca/LAB/6405.xml "LAB6405.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6405.)
 
 No employer, owner, or lessee of any real property shall construct or cause to be constructed any place of employment that is not safe and healthful.
 
@@ -2210,7 +2210,7 @@ No employer, owner, or lessee of any real property shall construct or cause to b
 
 <a id="sec-6406"></a>
 
-#### [6406.](../../../src/law/us-ca/LAB/6406.xml "LAB6406.1973993")
+#### [6406.](../../../src/law/us-ca/LAB/6406.xml "LAB6406.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6406.)
 
 No person shall do any of the following:
 
@@ -2226,15 +2226,15 @@ No person shall do any of the following:
 
 <a id="sec-6407"></a>
 
-#### [6407.](../../../src/law/us-ca/LAB/6407.xml "LAB6407.197762")
+#### [6407.](../../../src/law/us-ca/LAB/6407.xml "LAB6407.197762") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6407.)
 
-Every employer and every employee shall comply with occupational safety and health standards, with [Section 25910 of the Health and Safety Code][HSC 25910], and with all rules, regulations, and orders pursuant to this division which are applicable to his own actions and conduct.
+Every employer and every employee shall comply with occupational safety and health standards, with Section 25910 of the Health and Safety Code, and with all rules, regulations, and orders pursuant to this division which are applicable to his own actions and conduct.
 
 <p class="history">Amended by Stats. 1977, Ch. 62.</p>
 
 <a id="sec-6408"></a>
 
-#### [6408.](../../../src/law/us-ca/LAB/6408.xml "LAB6408.1973993")
+#### [6408.](../../../src/law/us-ca/LAB/6408.xml "LAB6408.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6408.)
 
 All employers shall provide information to employees in the following ways, as prescribed by authorized regulations:
 
@@ -2252,7 +2252,7 @@ All employers shall provide information to employees in the following ways, as p
 
 <a id="sec-6409"></a>
 
-#### [6409.](../../../src/law/us-ca/LAB/6409.xml "LAB6409.201686813")
+#### [6409.](../../../src/law/us-ca/LAB/6409.xml "LAB6409.201686813") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6409.)
 
 (a) Every physician as defined in [Section 3209.3][LAB 3209.3] who attends any injured employee shall file a complete report of that occupational injury or occupational illness in a manner prescribed by the administrative director of the Division of Workers’ Compensation. The report shall include a diagnosis, the injured employee’s description of how the injury or illness occurred, any treatment rendered at the time of the examination, any work restrictions resulting from the injury or illness, a treatment plan, and other content as prescribed by the administrative director. The form shall be filed electronically with the Division of Workers’ Compensation and the employer, or if insured, with the employer’s insurer, within five days of the initial examination. If the treatment is for pesticide poisoning or a condition suspected to be pesticide poisoning, the physician shall also, within 24 hours of the initial examination, file a complete report with the local health officer by facsimile transmission or other means. If the treatment is for pesticide poisoning or a condition suspected to be pesticide poisoning, the physician shall not be compensated for the initial diagnosis and treatment unless the report is filed with the Division of Workers’ Compensation, the employer, or if insured, with the employer’s insurer, and includes or is accompanied by a signed affidavit which certifies that a copy of the report was filed with the local health officer pursuant to this section.
 
@@ -2262,7 +2262,7 @@ All employers shall provide information to employees in the following ways, as p
 
 <a id="sec-6409.1"></a>
 
-#### [6409.1.](../../../src/law/us-ca/LAB/6409.1.xml "LAB6409.1.20191991")
+#### [6409.1.](../../../src/law/us-ca/LAB/6409.1.xml "LAB6409.1.20191991") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6409.1.)
 
 (a) Every employer shall file a complete report of every occupational injury or occupational illness, as defined in subdivision (b) of [Section 6409][LAB 6409], of each employee which results in lost time beyond the date of the injury or illness, or which requires medical treatment beyond first aid, with the Department of Industrial Relations or, if an insured employer, with the insurer, on a form prescribed for that purpose by the department. A report shall be filed concerning each injury and illness which has, or is alleged to have, arisen out of and in the course of employment, within five days after the employer obtains knowledge of the injury or illness. Each report of occupational injury or occupational illness shall indicate the social security number of the injured employee. In the case of an insured employer, the insurer shall file with the division immediately upon receipt, a copy of the employer’s report, which has been received from the insured employer. In the event an employer has filed a report of injury or illness pursuant to this subdivision and the employee subsequently dies as a result of the reported injury or illness, the employer shall file an amended report indicating the death with the department or, if an insured employer, with the insurer, within five days after the employer is notified or learns of the death. A copy of any amended reports received by the insurer shall be filed with the division immediately upon receipt.
 
@@ -2272,7 +2272,7 @@ All employers shall provide information to employees in the following ways, as p
 
 <a id="sec-6409.2"></a>
 
-#### [6409.2.](../../../src/law/us-ca/LAB/6409.2.xml "LAB6409.2.20269365")
+#### [6409.2.](../../../src/law/us-ca/LAB/6409.2.xml "LAB6409.2.20269365") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6409.2.)
 
 (a) Whenever a state, county, or local fire or police agency is called to an accident involving an employee covered by this part in which a serious injury or illness, or serious exposure, or death occurs, the responding agency shall immediately notify the nearest office of the Division of Occupational Safety and Health by telephone, as well as the district attorney’s office in the county where the incident occurred.
 
@@ -2282,7 +2282,7 @@ All employers shall provide information to employees in the following ways, as p
 
 <a id="sec-6409.3"></a>
 
-#### [6409.3.](../../../src/law/us-ca/LAB/6409.3.xml "LAB6409.3.1979889")
+#### [6409.3.](../../../src/law/us-ca/LAB/6409.3.xml "LAB6409.3.1979889") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6409.3.)
 
 In no case shall the treatment administered for pesticide poisoning or a condition suspected as pesticide poisoning be deemed to be first aid treatment.
 
@@ -2290,7 +2290,7 @@ In no case shall the treatment administered for pesticide poisoning or a conditi
 
 <a id="sec-6409.5"></a>
 
-#### [6409.5.](../../../src/law/us-ca/LAB/6409.5.xml "LAB6409.5.199172")
+#### [6409.5.](../../../src/law/us-ca/LAB/6409.5.xml "LAB6409.5.199172") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6409.5.)
 
 (a) Whenever any local public fire agency has knowledge that a place of employment where garment manufacturing operations take place contains fire or safety hazards for which fire and injury prevention measures have not been taken in accordance with local fire and life safety ordinances, the agency may notify the Division of Occupational Safety and Health. This referral shall be made only after the garment manufacturing employer has been given a reasonable amount of time to correct violations.
 
@@ -2310,7 +2310,7 @@ In no case shall the treatment administered for pesticide poisoning or a conditi
 
 <a id="sec-6410"></a>
 
-#### [6410.](../../../src/law/us-ca/LAB/6410.xml "LAB6410.201246111")
+#### [6410.](../../../src/law/us-ca/LAB/6410.xml "LAB6410.201246111") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6410.)
 
 (a) The reports required by subdivision (a) of [Section 6409][LAB 6409] and [Section 6413][LAB 6413] shall be made in the form and detail and within the time limits prescribed by reasonable rules and regulations adopted by the Department of Industrial Relations in accordance with Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code.
 
@@ -2322,7 +2322,7 @@ In no case shall the treatment administered for pesticide poisoning or a conditi
 
 <a id="sec-6410.1"></a>
 
-#### [6410.1.](../../../src/law/us-ca/LAB/6410.1.xml "LAB6410.1.20185385")
+#### [6410.1.](../../../src/law/us-ca/LAB/6410.1.xml "LAB6410.1.20185385") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6410.1.)
 
 It is the intent of the Legislature that the division maintain strong workplace injury and illness reporting standards.
 
@@ -2330,7 +2330,7 @@ It is the intent of the Legislature that the division maintain strong workplace 
 
 <a id="sec-6410.2"></a>
 
-#### [6410.2.](../../../src/law/us-ca/LAB/6410.2.xml "LAB6410.2.20185386")
+#### [6410.2.](../../../src/law/us-ca/LAB/6410.2.xml "LAB6410.2.20185386") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6410.2.)
 
 (a) The division shall monitor rulemaking and implementation of the United States Department of Labor’s Occupational Safety and Health Administration’s Improve Tracking of Workplace Injuries and Illnesses rule as published in the federal Register (81 FR 29624) with respect to the electronic submission of workplace injury and illness data.
 
@@ -2342,7 +2342,7 @@ It is the intent of the Legislature that the division maintain strong workplace 
 
 <a id="sec-6410.5"></a>
 
-#### [6410.5.](../../../src/law/us-ca/LAB/6410.5.xml "LAB6410.5.199111634")
+#### [6410.5.](../../../src/law/us-ca/LAB/6410.5.xml "LAB6410.5.199111634") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6410.5.)
 
 The reports required by subdivision (a) of [Section 6409][LAB 6409], subdivision (a) of [Section 6409.1][LAB 6409.1], and [Section 6413][LAB 6413] shall contain, prominently stated, the statement set forth in [Section 5401.7][LAB 5401.7].
 
@@ -2350,7 +2350,7 @@ The reports required by subdivision (a) of [Section 6409][LAB 6409], subdivision
 
 <a id="sec-6411"></a>
 
-#### [6411.](../../../src/law/us-ca/LAB/6411.xml "LAB6411.201246112")
+#### [6411.](../../../src/law/us-ca/LAB/6411.xml "LAB6411.201246112") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6411.)
 
 Every employer or insurer receiving forms with directions from the Department of Industrial Relations to complete them shall cause them to be properly filled out so as to answer fully and correctly each question propounded therein. In case of inability to answer any questions, a good and sufficient reason shall be given for such failure.
 
@@ -2358,7 +2358,7 @@ Every employer or insurer receiving forms with directions from the Department of
 
 <a id="sec-6412"></a>
 
-#### [6412.](../../../src/law/us-ca/LAB/6412.xml "LAB6412.198710197")
+#### [6412.](../../../src/law/us-ca/LAB/6412.xml "LAB6412.198710197") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6412.)
 
 No report of injury or illness required by subdivision (a) of [Section 6409.1][LAB 6409.1] shall be open to public inspection or made public, nor shall those reports be admissible as evidence in any adversary proceeding before the Workers’ Compensation Appeals Board. However, the reports required of physicians by subdivision (a) of [Section 6409][LAB 6409] shall be admissible as evidence in the proceeding, except that no physician’s report shall be admissible as evidence to bar proceedings for the collection of compensation, and the portion of any physician’s report completed by an employee shall not be admissible as evidence in any proceeding before the Workers’ Compensation Appeals Board.
 
@@ -2366,7 +2366,7 @@ No report of injury or illness required by subdivision (a) of [Section 6409.1][L
 
 <a id="sec-6413"></a>
 
-#### [6413.](../../../src/law/us-ca/LAB/6413.xml "LAB6413.201246113")
+#### [6413.](../../../src/law/us-ca/LAB/6413.xml "LAB6413.201246113") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6413.)
 
 (a) The Department of Corrections and Rehabilitation, and every physician or surgeon who attends any injured state prisoner, shall file with the Division of Occupational Safety and Health a complete report, on forms prescribed under Sections 6409 and 6409.1, of every injury to each state prisoner, resulting from any labor performed by the prisoner unless disability resulting from such injury does not last through the day or does not require medical service other than ordinary first aid treatment.
 
@@ -2380,7 +2380,7 @@ No report of injury or illness required by subdivision (a) of [Section 6409.1][L
 
 <a id="sec-6413.2"></a>
 
-#### [6413.2.](../../../src/law/us-ca/LAB/6413.2.xml "LAB6413.2.201246114")
+#### [6413.2.](../../../src/law/us-ca/LAB/6413.2.xml "LAB6413.2.201246114") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6413.2.)
 
 (a) With regard to any report required by [Section 6413][LAB 6413], the Division of Occupational Safety and Health may make recommendations to the Department of Corrections and Rehabilitation of ways in which the department might improve the safety of the working conditions and work areas of state prisoners, and other safety matters. The Department of Corrections and Rehabilitation shall not be required to comply with these recommendations.
 
@@ -2390,7 +2390,7 @@ No report of injury or illness required by subdivision (a) of [Section 6409.1][L
 
 <a id="sec-6413.5"></a>
 
-#### [6413.5.](../../../src/law/us-ca/LAB/6413.5.xml "LAB6413.5.198710198")
+#### [6413.5.](../../../src/law/us-ca/LAB/6413.5.xml "LAB6413.5.198710198") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6413.5.)
 
 Any employer or physician who fails to comply with any provision of subdivision (a) of [Section 6409][LAB 6409], or [Section 6409.1][LAB 6409.1], 6409.2, 6409.3, or 6410 may be assessed a civil penalty of not less than fifty dollars (\$50) nor more than two hundred dollars (\$200) by the director or his or her designee if he or she finds a pattern or practice of violations, or a willful violation of any of these provisions. Penalty assessments may be contested in the manner provided in [Section 3725][LAB 3725]. Penalties assessed pursuant to this section shall be deposited in the General Fund.
 
@@ -2404,7 +2404,7 @@ Any employer or physician who fails to comply with any provision of subdivision 
 
 <a id="sec-6423"></a>
 
-#### [6423.](../../../src/law/us-ca/LAB/6423.xml "LAB6423.20028858")
+#### [6423.](../../../src/law/us-ca/LAB/6423.xml "LAB6423.20028858") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6423.)
 
 (a) Except where another penalty is specifically provided, every employer and every officer, management official, or supervisor having direction, management, control, or custody of any employment, place of employment, or of any other employee, who does any of the following is guilty of a misdemeanor:
 
@@ -2430,25 +2430,25 @@ Any employer or physician who fails to comply with any provision of subdivision 
 
 <a id="sec-6425"></a>
 
-#### [6425.](../../../src/law/us-ca/LAB/6425.xml "LAB6425.20269366")
+#### [6425.](../../../src/law/us-ca/LAB/6425.xml "LAB6425.20269366") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6425.)
 
-(a) Any employer and any employee having direction, management, control, or custody of any employment, place of employment, or of any other employee, who willfully violates any occupational safety or health standard, order, or special order, or [Section 25910 of the Health and Safety Code][HSC 25910], and that violation caused death to any employee, caused permanent or prolonged impairment of the body of any employee, or caused serious injury or illness or serious exposure, is guilty of a public offense punishable by imprisonment in a county jail for a term not exceeding one year, or by a fine not exceeding one hundred thousand dollars (\$100,000), or by both that imprisonment and fine; or by imprisonment in the state prison for 16 months, or two or three years, or by a fine of not more than two hundred fifty thousand dollars (\$250,000), or by both that imprisonment and fine; and in either case, if the defendant is a corporation or a limited liability company, the fine may not exceed one million five hundred thousand dollars (\$1,500,000).
+(a) Any employer and any employee having direction, management, control, or custody of any employment, place of employment, or of any other employee, who willfully violates any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, and that violation caused death to any employee, caused permanent or prolonged impairment of the body of any employee, or caused serious injury or illness or serious exposure, is guilty of a public offense punishable by imprisonment in a county jail for a term not exceeding one year, or by a fine not exceeding one hundred thousand dollars (\$100,000), or by both that imprisonment and fine; or by imprisonment in the state prison for 16 months, or two or three years, or by a fine of not more than two hundred fifty thousand dollars (\$250,000), or by both that imprisonment and fine; and in either case, if the defendant is a corporation or a limited liability company, the fine may not exceed one million five hundred thousand dollars (\$1,500,000).
 
 (b) If the conviction is for a violation committed within seven years after a conviction under subdivision (b), (c), or (d) of [Section 6423][LAB 6423] or subdivision (c) of [Section 6430][LAB 6430], punishment shall be by imprisonment in state prison for a term of 16 months, two, or three years, or by a fine not exceeding two hundred fifty thousand dollars (\$250,000), or by both that fine and imprisonment, but if the defendant is a corporation or limited liability company, the fine may not be less than five hundred thousand dollars (\$500,000) or more than two million five hundred thousand dollars (\$2,500,000).
 
-(c) If the conviction is for a violation committed within seven years after a first conviction of the defendant for any crime involving a violation of subdivision (a), punishment shall be by imprisonment pursuant to subdivision (h) of [Section 1170 of the Penal Code][PEN 1170] for two, three, or four years, or by a fine not exceeding two hundred fifty thousand dollars (\$250,000), or by both that fine and imprisonment, but if the defendant is a corporation or a limited liability company, the fine shall not be less than one million dollars (\$1,000,000) but may not exceed three million five hundred thousand dollars (\$3,500,000).
+(c) If the conviction is for a violation committed within seven years after a first conviction of the defendant for any crime involving a violation of subdivision (a), punishment shall be by imprisonment pursuant to subdivision (h) of Section 1170 of the Penal Code for two, three, or four years, or by a fine not exceeding two hundred fifty thousand dollars (\$250,000), or by both that fine and imprisonment, but if the defendant is a corporation or a limited liability company, the fine shall not be less than one million dollars (\$1,000,000) but may not exceed three million five hundred thousand dollars (\$3,500,000).
 
 (d) In determining the amount of fine to be imposed under this section, the court shall consider all relevant circumstances, including, but not limited to, the nature, circumstance, extent, and gravity of the violation, any prior history of violations by the defendant, the ability of the defendant to pay, and any other matters the court determines the interests of justice require.
 
-(e) As used in this section, “willfully” has the same definition as it has in [Section 7 of the Penal Code][PEN 7]. This subdivision is intended to be a codification of existing law.
+(e) As used in this section, “willfully” has the same definition as it has in Section 7 of the Penal Code. This subdivision is intended to be a codification of existing law.
 
-(f) This section does not prohibit a prosecution under [Section 192 of the Penal Code][PEN 192].
+(f) This section does not prohibit a prosecution under Section 192 of the Penal Code.
 
 <p class="history">Amended by Stats. 2026, Ch. 936, Sec. 6.   (AB 2321)   Effective January 1, 2027.</p>
 
 <a id="sec-6426"></a>
 
-#### [6426.](../../../src/law/us-ca/LAB/6426.xml "LAB6426.19915993")
+#### [6426.](../../../src/law/us-ca/LAB/6426.xml "LAB6426.19915993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6426.)
 
 Whoever knowingly makes any false statement, representation, or certification in any application, record, report, plan, or other document filed or required to be maintained pursuant to this division shall, upon conviction, be punished by a fine of not more than seventy thousand dollars (\$70,000), or by imprisonment for not more than six months, or by both.
 
@@ -2456,9 +2456,9 @@ Whoever knowingly makes any false statement, representation, or certification in
 
 <a id="sec-6427"></a>
 
-#### [6427.](../../../src/law/us-ca/LAB/6427.xml "LAB6427.20172830")
+#### [6427.](../../../src/law/us-ca/LAB/6427.xml "LAB6427.20172830") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6427.)
 
-(a) Any employer who violates any occupational safety or health standard, order, or special order, or [Section 25910 of the Health and Safety Code][HSC 25910], and the violation is specifically determined not to be of a serious nature, may be assessed a civil penalty of up to twelve thousand four hundred seventy-one dollars (\$12,471) for each violation.
+(a) Any employer who violates any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, and the violation is specifically determined not to be of a serious nature, may be assessed a civil penalty of up to twelve thousand four hundred seventy-one dollars (\$12,471) for each violation.
 
 (b) Commencing on January 1, 2018, and each January 1 thereafter, the maximum penalty amount specified in this section shall be increased based on the percentage increase in the Consumer Price Index for All Urban Consumers (CPI-U), not seasonally adjusted, for the month of October immediately preceding the date of the adjustment, as compared to the prior year’s October CPI-U. Any regulation issued pursuant to this section increasing penalty amounts based on the annual increase in the CPI-U shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), except that the regulation shall be filed with the Office of Administrative Law for publication in the California Code of Regulations. Any penalty shall be calculated using the penalty amounts in effect during the calendar year in which the citation was issued.
 
@@ -2466,15 +2466,15 @@ Whoever knowingly makes any false statement, representation, or certification in
 
 <a id="sec-6428"></a>
 
-#### [6428.](../../../src/law/us-ca/LAB/6428.xml "LAB6428.19996157")
+#### [6428.](../../../src/law/us-ca/LAB/6428.xml "LAB6428.19996157") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6428.)
 
-Any employer who violates any occupational safety or health standard, order, or special order, or [Section 25910 of the Health and Safety Code][HSC 25910], if that violation is a serious violation, shall be assessed a civil penalty of up to twenty-five thousand dollars (\$25,000) for each violation. Employers who do not have an operative injury prevention program shall receive no adjustment for good faith of the employer or history of previous violations as provided in paragraphs (3) and (4) of subdivision (c) of [Section 6319][LAB 6319].
+Any employer who violates any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, if that violation is a serious violation, shall be assessed a civil penalty of up to twenty-five thousand dollars (\$25,000) for each violation. Employers who do not have an operative injury prevention program shall receive no adjustment for good faith of the employer or history of previous violations as provided in paragraphs (3) and (4) of subdivision (c) of [Section 6319][LAB 6319].
 
 <p class="history">Amended by Stats. 1999, Ch. 615, Sec. 7.   Effective January 1, 2000.</p>
 
 <a id="sec-6428.5"></a>
 
-#### [6428.5.](../../../src/law/us-ca/LAB/6428.5.xml "LAB6428.5.1989136913")
+#### [6428.5.](../../../src/law/us-ca/LAB/6428.5.xml "LAB6428.5.1989136913") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6428.5.)
 
 An employer’s injury prevention program shall be deemed to be operative for the purposes of Sections 6427 and 6428 if it meets the criteria for substantial compliance established by the standards board pursuant to [Section 6401.7][LAB 6401.7].
 
@@ -2482,13 +2482,13 @@ An employer’s injury prevention program shall be deemed to be operative for th
 
 <a id="sec-6429"></a>
 
-#### [6429.](../../../src/law/us-ca/LAB/6429.xml "LAB6429.20213366")
+#### [6429.](../../../src/law/us-ca/LAB/6429.xml "LAB6429.20213366") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6429.)
 
-(a) (1) Any employer who willfully or repeatedly violates any occupational safety or health standard, order, or special order, or [Section 25910 of the Health and Safety Code][HSC 25910], or any employer who commits an enterprise-wide violation as specified in [Section 6317][LAB 6317], may be assessed a civil penalty of not more than one hundred twenty-four thousand seven hundred nine dollars (\$124,709) for each violation, but in no case less than eight thousand nine hundred eight dollars (\$8,908) for each willful violation.
+(a) (1) Any employer who willfully or repeatedly violates any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, or any employer who commits an enterprise-wide violation as specified in [Section 6317][LAB 6317], may be assessed a civil penalty of not more than one hundred twenty-four thousand seven hundred nine dollars (\$124,709) for each violation, but in no case less than eight thousand nine hundred eight dollars (\$8,908) for each willful violation.
 
 (2) Commencing on January 1, 2018, and each January 1 thereafter, the penalty amounts specified in this section shall be increased based on the percentage increase in the Consumer Price Index for All Urban Consumers (CPI-U), not seasonally adjusted, for the month of October immediately preceding the date of the adjustment, as compared to the prior year’s October CPI-U. Any regulation issued pursuant to this section increasing penalty amounts based on the annual increase in the CPI-U shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), except that the regulation shall be filed with the Office of Administrative Law for publication in the California Code of Regulations. Any penalty shall be calculated using the penalty amounts in effect during the calendar year in which the citation was issued.
 
-(b) Any employer who repeatedly violates any occupational safety or health standard, order, or special order, or [Section 25910 of the Health and Safety Code][HSC 25910], shall not receive any adjustment of a penalty assessed pursuant to this section on the basis of the regulations promulgated pursuant to subdivision (c) of [Section 6319][LAB 6319] pertaining to the good faith of the employer or the history of previous violations of the employer.
+(b) Any employer who repeatedly violates any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, shall not receive any adjustment of a penalty assessed pursuant to this section on the basis of the regulations promulgated pursuant to subdivision (c) of [Section 6319][LAB 6319] pertaining to the good faith of the employer or the history of previous violations of the employer.
 
 (c) The division shall preserve and maintain records of its investigations and inspections and citations for a period of not less than seven years.
 
@@ -2496,9 +2496,9 @@ An employer’s injury prevention program shall be deemed to be operative for th
 
 <a id="sec-6430"></a>
 
-#### [6430.](../../../src/law/us-ca/LAB/6430.xml "LAB6430.19996159")
+#### [6430.](../../../src/law/us-ca/LAB/6430.xml "LAB6430.19996159") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6430.)
 
-(a) Any employer who fails to correct a violation of any occupational safety or health standard, order, or special order, or [Section 25910 of the Health and Safety Code][HSC 25910], within the period permitted for its correction shall be assessed a civil penalty of not more than fifteen thousand dollars (\$15,000) for each day during which the failure or violation continues.
+(a) Any employer who fails to correct a violation of any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, within the period permitted for its correction shall be assessed a civil penalty of not more than fifteen thousand dollars (\$15,000) for each day during which the failure or violation continues.
 
 (b) Notwithstanding subdivision (a), for any employer who submits a signed statement affirming compliance with the abatement terms pursuant to [Section 6320][LAB 6320], and is found upon a reinspection not to have abated the violation, any adjustment to the civil penalty based on abatement shall be rescinded and the additional civil penalty assessed for failure to abate shall not be adjusted for good faith of the employer or history of previous violations as provided in paragraphs (3) and (4) of subdivision (c) of [Section 6319][LAB 6319].
 
@@ -2508,7 +2508,7 @@ An employer’s injury prevention program shall be deemed to be operative for th
 
 <a id="sec-6431"></a>
 
-#### [6431.](../../../src/law/us-ca/LAB/6431.xml "LAB6431.20224853")
+#### [6431.](../../../src/law/us-ca/LAB/6431.xml "LAB6431.20224853") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6431.)
 
 (a) Any employer who violates any of the posting or recordkeeping requirements as prescribed by regulations adopted pursuant to Sections 6408 and 6410, or who fails to post any notice required by [Section 3550][LAB 3550] or 6318, shall be assessed a civil penalty of up to twelve thousand four hundred seventy-one dollars (\$12,471) for each violation.
 
@@ -2518,7 +2518,7 @@ An employer’s injury prevention program shall be deemed to be operative for th
 
 <a id="sec-6432"></a>
 
-#### [6432.](../../../src/law/us-ca/LAB/6432.xml "LAB6432.20257344")
+#### [6432.](../../../src/law/us-ca/LAB/6432.xml "LAB6432.20257344") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6432.)
 
 (a) There shall be a rebuttable presumption that a “serious violation” exists in a place of employment if the division demonstrates that there is a realistic possibility that death or serious physical harm could result from the actual hazard created by the violation. The demonstration of a violation by the division is not sufficient by itself to establish that the violation is serious. The actual hazard may consist of, among other things:
 
@@ -2578,7 +2578,7 @@ An employer’s injury prevention program shall be deemed to be operative for th
 
 <a id="sec-6433"></a>
 
-#### [6433.](../../../src/law/us-ca/LAB/6433.xml "LAB6433.1973993")
+#### [6433.](../../../src/law/us-ca/LAB/6433.xml "LAB6433.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6433.)
 
 The civil penalties set forth in Sections 6427 to 6431, inclusive, shall not be considered as other penalties specifically provided within the meaning of [Section 6423][LAB 6423].
 
@@ -2586,7 +2586,7 @@ The civil penalties set forth in Sections 6427 to 6431, inclusive, shall not be 
 
 <a id="sec-6434"></a>
 
-#### [6434.](../../../src/law/us-ca/LAB/6434.xml "LAB6434.2000135129")
+#### [6434.](../../../src/law/us-ca/LAB/6434.xml "LAB6434.2000135129") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6434.)
 
 (a) Any civil or administrative penalty assessed pursuant to this chapter against a school district, county board of education, county superintendent of schools, charter school, community college district, California State University, University of California, or joint powers agency performing education functions shall be deposited with the Workplace Health and Safety Revolving Fund established pursuant to [Section 78][LAB 78].
 
@@ -2596,7 +2596,7 @@ The civil penalties set forth in Sections 6427 to 6431, inclusive, shall not be 
 
 <a id="sec-6434.5"></a>
 
-#### [6434.5.](../../../src/law/us-ca/LAB/6434.5.xml "LAB6434.5.20051411")
+#### [6434.5.](../../../src/law/us-ca/LAB/6434.5.xml "LAB6434.5.20051411") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6434.5.)
 
 (a) Any civil or administrative penalty assessed pursuant to this chapter against a public police or city, county, or special district fire department or the California Department of Forestry and Fire Protection shall be deposited into the Workers’ Compensation Administration Revolving Fund established pursuant to [Section 62.5][LAB 62.5].
 
@@ -2612,7 +2612,7 @@ The civil penalties set forth in Sections 6427 to 6431, inclusive, shall not be 
 
 <a id="sec-6435"></a>
 
-#### [6435.](../../../src/law/us-ca/LAB/6435.xml "LAB6435.198611783")
+#### [6435.](../../../src/law/us-ca/LAB/6435.xml "LAB6435.198611783") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6435.)
 
 (a) Any employer who violates any of the requirements of Chapter 6 (commencing with [Section 6500][LAB 6500]) of this part shall be assessed a civil penalty under the appropriate provisions of Sections 6427 to 6430, inclusive.
 
@@ -2622,7 +2622,7 @@ The civil penalties set forth in Sections 6427 to 6431, inclusive, shall not be 
 
 <a id="sec-6436"></a>
 
-#### [6436.](../../../src/law/us-ca/LAB/6436.xml "LAB6436.200344930")
+#### [6436.](../../../src/law/us-ca/LAB/6436.xml "LAB6436.200344930") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6436.)
 
 The criminal complaint regarding a violation of [Section 6505.5][LAB 6505.5] may be brought by the Attorney General or by the district attorney or prosecuting attorney of any city, in the superior court of any county in the state with jurisdiction over the contractor or employer, by reason of the contractor’s or employer’s act or failure to act within that county. Any penalty assessed by the court shall be paid to the office of the prosecutor bringing the complaint, but if the case was referred to the prosecutor by the division, or some other governmental unit, one-half of the civil or criminal penalty assessed shall be paid to that governmental unit.
 
@@ -2636,7 +2636,7 @@ The criminal complaint regarding a violation of [Section 6505.5][LAB 6505.5] may
 
 <a id="sec-6450"></a>
 
-#### [6450.](../../../src/law/us-ca/LAB/6450.xml "LAB6450.1973993")
+#### [6450.](../../../src/law/us-ca/LAB/6450.xml "LAB6450.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6450.)
 
 (a) Any employer may apply to the division for a temporary order granting a variance from an occupational safety or health standard. Such temporary order shall be granted only if the employer files an application which meets the requirements of [Section 6451][LAB 6451], and establishes that (1) he is unable to comply with a standard by its effective date because of unavailability of professional or technical personnel or of materials and equipment needed to come into compliance with the standard or because necessary construction or alteration of facilities cannot be completed by the effective date, (2) he is taking all available steps to safeguard his employees against the hazards covered by the standard, and (3) he has an effective program for coming into compliance with the standard as quickly as practicable.
 
@@ -2646,7 +2646,7 @@ The criminal complaint regarding a violation of [Section 6505.5][LAB 6505.5] may
 
 <a id="sec-6451"></a>
 
-#### [6451.](../../../src/law/us-ca/LAB/6451.xml "LAB6451.1973993")
+#### [6451.](../../../src/law/us-ca/LAB/6451.xml "LAB6451.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6451.)
 
 An application for a temporary order under [Section 6450][LAB 6450] shall contain all of the following:
 
@@ -2664,7 +2664,7 @@ An application for a temporary order under [Section 6450][LAB 6450] shall contai
 
 <a id="sec-6452"></a>
 
-#### [6452.](../../../src/law/us-ca/LAB/6452.xml "LAB6452.1973993")
+#### [6452.](../../../src/law/us-ca/LAB/6452.xml "LAB6452.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6452.)
 
 The division is authorized to grant a temporary variance from any standard or portion thereof whenever it determines such variance is necessary to permit an employer to participate in an experiment approved by the director designed to demonstrate or validate new and improved techniques to safeguard the health or safety of workers.
 
@@ -2672,7 +2672,7 @@ The division is authorized to grant a temporary variance from any standard or po
 
 <a id="sec-6454"></a>
 
-#### [6454.](../../../src/law/us-ca/LAB/6454.xml "LAB6454.1983142116")
+#### [6454.](../../../src/law/us-ca/LAB/6454.xml "LAB6454.1983142116") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6454.)
 
 The division may, in accordance with Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code, make such rules and regulations as are reasonably necessary to carry out the provisions of this chapter and to establish rules and regulations relating to the granting or denial of temporary variances.
 
@@ -2680,7 +2680,7 @@ The division may, in accordance with Chapter 3.5 (commencing with Section 11340)
 
 <a id="sec-6455"></a>
 
-#### [6455.](../../../src/law/us-ca/LAB/6455.xml "LAB6455.1973993")
+#### [6455.](../../../src/law/us-ca/LAB/6455.xml "LAB6455.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6455.)
 
 Any employer or other person adversely affected by the granting or denial of a temporary variance may appeal to the standards board within 15 working days from receipt of the notice granting or denying the variance. The 15-day period may be extended by the standards board for good cause.
 
@@ -2688,7 +2688,7 @@ Any employer or other person adversely affected by the granting or denial of a t
 
 <a id="sec-6456"></a>
 
-#### [6456.](../../../src/law/us-ca/LAB/6456.xml "LAB6456.1973993")
+#### [6456.](../../../src/law/us-ca/LAB/6456.xml "LAB6456.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6456.)
 
 A decision of the standards board on a variance appeal is binding on the director and the division with respect to the parties involved in the particular appeal. The director shall have the right to seek judicial review of a standards board decision irrespective of whether he appeared or participated in the appeal to the standards board.
 
@@ -2696,7 +2696,7 @@ A decision of the standards board on a variance appeal is binding on the directo
 
 <a id="sec-6457"></a>
 
-#### [6457.](../../../src/law/us-ca/LAB/6457.xml "LAB6457.1973993")
+#### [6457.](../../../src/law/us-ca/LAB/6457.xml "LAB6457.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6457.)
 
 The standards board shall conduct hearings and render decisions on appeals of decisions of the division relating to allowance or denial of temporary variances. All board decisions on such variance appeals shall be in writing and shall be final except for any rehearing or judicial review.
 
@@ -2710,7 +2710,7 @@ The standards board shall conduct hearings and render decisions on appeals of de
 
 <a id="sec-6500"></a>
 
-#### [6500.](../../../src/law/us-ca/LAB/6500.xml "LAB6500.19971792")
+#### [6500.](../../../src/law/us-ca/LAB/6500.xml "LAB6500.19971792") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6500.)
 
 (a) For those employments or places of employment that by their nature involve a substantial risk of injury, the division shall require the issuance of a permit prior to the initiation of any practices, work, method, operation, or process of employment. The permit requirement of this section is limited to employment or places of employment that are any of the following:
 
@@ -2732,7 +2732,7 @@ An annual permit shall be required for employers who construct or dismantle moti
 
 <a id="sec-6501"></a>
 
-#### [6501.](../../../src/law/us-ca/LAB/6501.xml "LAB6501.1973993")
+#### [6501.](../../../src/law/us-ca/LAB/6501.xml "LAB6501.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6501.)
 
 Any employer subject to [Section 6500][LAB 6500] shall apply to the division for a permit pursuant to [Section 6500][LAB 6500]. Such application for a permit shall contain such information as the division may deem necessary to evaluate the safety of the proposed employment or place of employment.
 
@@ -2742,7 +2742,7 @@ An application by an employer shall include a provision that the applicant has k
 
 <a id="sec-6501.5"></a>
 
-#### [6501.5.](../../../src/law/us-ca/LAB/6501.5.xml "LAB6501.5.1986145110")
+#### [6501.5.](../../../src/law/us-ca/LAB/6501.5.xml "LAB6501.5.1986145110") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6501.5.)
 
 Effective January 1, 1987, any employer or contractor who engages in asbestos-related work, as defined in [Section 6501.8][LAB 6501.8], and which involves 100 square feet or more of surface area of asbestos-containing material, shall register with the division.
 
@@ -2752,7 +2752,7 @@ An application for registration shall contain such information and attachments, 
 
 (a) Every employer shall meet each of the following criteria:
 
-(1) If the employer is a contractor, the contractor shall be certified pursuant to [Section 7058.5 of the Business and Professions Code][BPC 7058.5].
+(1) If the employer is a contractor, the contractor shall be certified pursuant to Section 7058.5 of the Business and Professions Code.
 
 (2) Provide health insurance coverage to cover the entire cost of medical examinations and monitoring required by law and be insured for workers’ compensation, or provide a five hundred dollar (\$500) trust account for each employee engaged in asbestos-related work. The health insurance coverage may be provided through a union, association, or employer.
 
@@ -2790,7 +2790,7 @@ The Division of Occupational Safety and Health shall also propose a regulation t
 
 <a id="sec-6501.7"></a>
 
-#### [6501.7.](../../../src/law/us-ca/LAB/6501.7.xml "LAB6501.7.1985158711")
+#### [6501.7.](../../../src/law/us-ca/LAB/6501.7.xml "LAB6501.7.1985158711") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6501.7.)
 
 “Asbestos” means fibrous forms of various hydrated minerals, including chrysotile (fibrous serpentine), crocidolite (fibrous riebecktite), amosite (fibrous cummingtonite—grunerite), fibrous tremolite, fibrous actinolite, and fibrous anthophyllite.
 
@@ -2798,7 +2798,7 @@ The Division of Occupational Safety and Health shall also propose a regulation t
 
 <a id="sec-6501.8"></a>
 
-#### [6501.8.](../../../src/law/us-ca/LAB/6501.8.xml "LAB6501.8.199310751")
+#### [6501.8.](../../../src/law/us-ca/LAB/6501.8.xml "LAB6501.8.199310751") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6501.8.)
 
 (a) For purposes of this chapter, “asbestos-related work” means any activity which by disturbing asbestos-containing construction materials may release asbestos fibers into the air and which is not related to its manufacture, the mining or excavation of asbestos-bearing ore or materials, or the installation or repair of automotive materials containing asbestos.
 
@@ -2810,7 +2810,7 @@ The Division of Occupational Safety and Health shall also propose a regulation t
 
 <a id="sec-6501.9"></a>
 
-#### [6501.9.](../../../src/law/us-ca/LAB/6501.9.xml "LAB6501.9.1986145112")
+#### [6501.9.](../../../src/law/us-ca/LAB/6501.9.xml "LAB6501.9.1986145112") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6501.9.)
 
 The owner of a commercial or industrial building or structure, employer, or contractor who engages in, or contracts for, asbestos-related work shall make a good faith effort to determine if asbestos is present before the work is begun. The contractor or employer shall first inquire of the owner if asbestos is present in any building or structure built prior to 1978.
 
@@ -2818,7 +2818,7 @@ The owner of a commercial or industrial building or structure, employer, or cont
 
 <a id="sec-6502"></a>
 
-#### [6502.](../../../src/law/us-ca/LAB/6502.xml "LAB6502.1973993")
+#### [6502.](../../../src/law/us-ca/LAB/6502.xml "LAB6502.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6502.)
 
 The division may issue a permit based on a determination the employer has demonstrated evidence that the conditions, practices, means, methods, operations or processes used or proposed to be used will provide a safe and healthful place of employment. The division may issue a single permit for two or more projects to be performed by a single employer if similar conditions exist on each project and the chief or his representative is satisfied an adequate safety program has been developed for all the projects. The division may, upon its motion, conduct any investigation or hearing it deems necessary for the purpose of this section, and may require a safety conference prior to the start of actual work.
 
@@ -2826,7 +2826,7 @@ The division may issue a permit based on a determination the employer has demons
 
 <a id="sec-6503"></a>
 
-#### [6503.](../../../src/law/us-ca/LAB/6503.xml "LAB6503.1973993")
+#### [6503.](../../../src/law/us-ca/LAB/6503.xml "LAB6503.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6503.)
 
 A safety conference shall include representatives of the owner or contracting agency, the contractor, the employer, employees and employee representatives. The safety conference shall include a discussion of the employer’s safety program and such means, methods, devices, processes, practices, conditions or operations as he intends to use in providing safe employment and a safe place of employment.
 
@@ -2834,7 +2834,7 @@ A safety conference shall include representatives of the owner or contracting ag
 
 <a id="sec-6503.5"></a>
 
-#### [6503.5.](../../../src/law/us-ca/LAB/6503.5.xml "LAB6503.5.1985158713")
+#### [6503.5.](../../../src/law/us-ca/LAB/6503.5.xml "LAB6503.5.1985158713") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6503.5.)
 
 A safety conference shall be held for all asbestos handling jobs prior to the start of actual work. It shall include representatives of the owner or contracting agency, the contractor, the employer, employees, and employee representatives. It shall include a discussion of the employer’s safety program and such means, methods, devices, processes, practices, conditions, or operations as the employer intends to use in providing a safe place of employment.
 
@@ -2842,7 +2842,7 @@ A safety conference shall be held for all asbestos handling jobs prior to the st
 
 <a id="sec-6504"></a>
 
-#### [6504.](../../../src/law/us-ca/LAB/6504.xml "LAB6504.1973993")
+#### [6504.](../../../src/law/us-ca/LAB/6504.xml "LAB6504.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6504.)
 
 Any employer issued a permit pursuant to this chapter shall post a copy or copies of the permit pursuant to subdivision (a) of [Section 6408][LAB 6408].
 
@@ -2850,7 +2850,7 @@ Any employer issued a permit pursuant to this chapter shall post a copy or copie
 
 <a id="sec-6505"></a>
 
-#### [6505.](../../../src/law/us-ca/LAB/6505.xml "LAB6505.1973993")
+#### [6505.](../../../src/law/us-ca/LAB/6505.xml "LAB6505.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6505.)
 
 The division may at any time, upon good cause being shown therefor, and after notice and an opportunity to be heard revoke any permit issued pursuant to this chapter.
 
@@ -2858,7 +2858,7 @@ The division may at any time, upon good cause being shown therefor, and after no
 
 <a id="sec-6505.5"></a>
 
-#### [6505.5.](../../../src/law/us-ca/LAB/6505.5.xml "LAB6505.5.20172833")
+#### [6505.5.](../../../src/law/us-ca/LAB/6505.5.xml "LAB6505.5.20172833") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6505.5.)
 
 (a) The division may, upon good cause shown, and after notice to the employer or contractor by the division and an opportunity to be heard, revoke or suspend any registration issued to the employer or contractor to do asbestos-related work until certain specified written conditions are met.
 
@@ -2874,7 +2874,7 @@ The division may at any time, upon good cause being shown therefor, and after no
 
 <a id="sec-6506"></a>
 
-#### [6506.](../../../src/law/us-ca/LAB/6506.xml "LAB6506.19781222")
+#### [6506.](../../../src/law/us-ca/LAB/6506.xml "LAB6506.19781222") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6506.)
 
 (a) Any employer denied a permit upon application, or whose permit is revoked, may appeal such denial or revocation to the director.
 
@@ -2884,7 +2884,7 @@ The division may at any time, upon good cause being shown therefor, and after no
 
 <a id="sec-6507"></a>
 
-#### [6507.](../../../src/law/us-ca/LAB/6507.xml "LAB6507.201631195")
+#### [6507.](../../../src/law/us-ca/LAB/6507.xml "LAB6507.201631195") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6507.)
 
 The division shall set fees to be charged for permits and registrations in amounts reasonably necessary to cover the costs involved in administering the permitting and registration programs in this chapter. All permit and registration fees collected under this chapter shall be deposited in the Occupational Safety and Health Fund.
 
@@ -2892,7 +2892,7 @@ The division shall set fees to be charged for permits and registrations in amoun
 
 <a id="sec-6508"></a>
 
-#### [6508.](../../../src/law/us-ca/LAB/6508.xml "LAB6508.1973993")
+#### [6508.](../../../src/law/us-ca/LAB/6508.xml "LAB6508.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6508.)
 
 No permit shall be required of the State of California, a city, city and county, county, district, or public utility subject to the jurisdiction of the Public Utilities Commission.
 
@@ -2900,7 +2900,7 @@ No permit shall be required of the State of California, a city, city and county,
 
 <a id="sec-6508.5"></a>
 
-#### [6508.5.](../../../src/law/us-ca/LAB/6508.5.xml "LAB6508.5.1985158715")
+#### [6508.5.](../../../src/law/us-ca/LAB/6508.5.xml "LAB6508.5.1985158715") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6508.5.)
 
 No entity shall be exempt from registration. The State of California, a city, city and county, county, district, or public utility subject to the jurisdiction of the Public Utilities Commission, shall be required to apply for a registration through the designated chief executive officer of that body. No registration fees shall be required of any public agencies.
 
@@ -2908,7 +2908,7 @@ No entity shall be exempt from registration. The State of California, a city, ci
 
 <a id="sec-6509"></a>
 
-#### [6509.](../../../src/law/us-ca/LAB/6509.xml "LAB6509.197633")
+#### [6509.](../../../src/law/us-ca/LAB/6509.xml "LAB6509.197633") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6509.)
 
 Any person, or agent or officer thereof, who violates this chapter is guilty of a misdemeanor.
 
@@ -2916,7 +2916,7 @@ Any person, or agent or officer thereof, who violates this chapter is guilty of 
 
 <a id="sec-6509.5"></a>
 
-#### [6509.5.](../../../src/law/us-ca/LAB/6509.5.xml "LAB6509.5.198814912")
+#### [6509.5.](../../../src/law/us-ca/LAB/6509.5.xml "LAB6509.5.198814912") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6509.5.)
 
 (a) If an asbestos consultant has made an inspection for the purpose of determining the presence of asbestos or the need for related remedial action with knowledge that the report has been required by a person as a condition of making a loan of money secured by the property, or is required by a public entity as a condition of issuing a permit concerning the property, the asbestos consultant or any employee, subsidiary, or any company with common ownership, shall not require, as a condition of performing the inspection, that the consultant also perform any corrective work on the property that was recommended in the report.
 
@@ -2936,7 +2936,7 @@ Any person, or agent or officer thereof, who violates this chapter is guilty of 
 
 <a id="sec-6510"></a>
 
-#### [6510.](../../../src/law/us-ca/LAB/6510.xml "LAB6510.19781222")
+#### [6510.](../../../src/law/us-ca/LAB/6510.xml "LAB6510.19781222") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6510.)
 
 (a) If, after inspection or investigation, the division finds that an employer, without a valid permit, is engaging in activity for which a permit is required, it may, through its attorneys, apply to the superior court of the county in which such activity is taking place for an injunction restraining such activity.
 
@@ -2952,7 +2952,7 @@ Any person, or agent or officer thereof, who violates this chapter is guilty of 
 
 <a id="sec-6600"></a>
 
-#### [6600.](../../../src/law/us-ca/LAB/6600.xml "LAB6600.19761404")
+#### [6600.](../../../src/law/us-ca/LAB/6600.xml "LAB6600.19761404") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6600.)
 
 Any employer served with a citation or notice pursuant to [Section 6317][LAB 6317], or a notice of proposed penalty under this part, or any other person obligated to the employer as specified in subdivision (b) of [Section 6319][LAB 6319], may appeal to the appeals board within 15 working days from the receipt of such citation or such notice with respect to violations alleged by the division, abatement periods, amount of proposed penalties, and the reasonableness of the changes required by the division to abate the condition.
 
@@ -2960,7 +2960,7 @@ Any employer served with a citation or notice pursuant to [Section 6317][LAB 631
 
 <a id="sec-6600.5"></a>
 
-#### [6600.5.](../../../src/law/us-ca/LAB/6600.5.xml "LAB6600.5.198411384")
+#### [6600.5.](../../../src/law/us-ca/LAB/6600.5.xml "LAB6600.5.198411384") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6600.5.)
 
 Any employer served with a special order or any action order by the division pursuant to [Section 6308][LAB 6308], or any other person obligated to the employer as specified in subdivision (b) of [Section 6319][LAB 6319], may appeal to the appeals board within 15 working days from the receipt of the order with respect to the action ordered by the division, abatement periods, the reasonableness of the changes required by the division to abate the condition.
 
@@ -2968,7 +2968,7 @@ Any employer served with a special order or any action order by the division pur
 
 <a id="sec-6601"></a>
 
-#### [6601.](../../../src/law/us-ca/LAB/6601.xml "LAB6601.19741284")
+#### [6601.](../../../src/law/us-ca/LAB/6601.xml "LAB6601.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6601.)
 
 If within 15 working days from receipt of the citation or notice of civil penalty issued by the division, the employer fails to notify the appeals board that he intends to contest the citation or notice of proposed penalty, and no notice contesting the abatement period is filed by any employee or representative of the employee within such time, the citation or notice of proposed penalty shall be deemed a final order of the appeals board and not subject to review by any court or agency. The 15-day period may be extended by the appeals board for good cause.
 
@@ -2976,7 +2976,7 @@ If within 15 working days from receipt of the citation or notice of civil penalt
 
 <a id="sec-6601.5"></a>
 
-#### [6601.5.](../../../src/law/us-ca/LAB/6601.5.xml "LAB6601.5.198411385")
+#### [6601.5.](../../../src/law/us-ca/LAB/6601.5.xml "LAB6601.5.198411385") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6601.5.)
 
 If, within 15 working days from receipt of a special order, or action order by the division, the employer fails to notify the appeals board that he or she intends to contest the order, and no notice contesting the abatement period is filed by any employee or representative of the employee within that time, the order shall be deemed a final order of the appeals board and not subject to review by any court or agency. The 15-day period may be extended by the appeals board for good cause.
 
@@ -2984,7 +2984,7 @@ If, within 15 working days from receipt of a special order, or action order by t
 
 <a id="sec-6602"></a>
 
-#### [6602.](../../../src/law/us-ca/LAB/6602.xml "LAB6602.20213367")
+#### [6602.](../../../src/law/us-ca/LAB/6602.xml "LAB6602.20213367") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6602.)
 
 If an employer notifies the appeals board that they intend to contest a citation issued under [Section 6317][LAB 6317], or notice of proposed penalty issued under [Section 6319][LAB 6319], or order issued under [Section 6308][LAB 6308], or if, within 15 working days of the issuance of a citation or order an employee or representative of an employee files a notice with the division or appeals board alleging that the period of time fixed in the citation or order for the abatement of the violation is unreasonable, the appeals board shall afford an opportunity for a hearing. The appeals board shall thereafter issue a decision, based on findings of fact, affirming, modifying, or vacating the division’s citation, order, or proposed penalty, or directing other appropriate relief. If the division establishes an enterprise-wide violation, the appeals board shall include in its decision an enterprise-wide abatement order.
 
@@ -2992,7 +2992,7 @@ If an employer notifies the appeals board that they intend to contest a citation
 
 <a id="sec-6603"></a>
 
-#### [6603.](../../../src/law/us-ca/LAB/6603.xml "LAB6603.199593878.5")
+#### [6603.](../../../src/law/us-ca/LAB/6603.xml "LAB6603.199593878.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6603.)
 
 (a) The rules of practice and procedure adopted by the appeals board shall be consistent with Article 8 (commencing with Section 11435.05) of Chapter 4.5 of Part 1 of Division 3 of Title 2 of, and Sections 11507, 11507.6, 11507.7, 11513, 11514, 11515, and 11516 of, the Government Code, and shall provide affected employees or representatives of affected employees an opportunity to participate as parties to a hearing under [Section 6602][LAB 6602].
 
@@ -3002,7 +3002,7 @@ If an employer notifies the appeals board that they intend to contest a citation
 
 <a id="sec-6604"></a>
 
-#### [6604.](../../../src/law/us-ca/LAB/6604.xml "LAB6604.1973993")
+#### [6604.](../../../src/law/us-ca/LAB/6604.xml "LAB6604.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6604.)
 
 The appeals board may, in accordance with rules of practice and procedure which it shall adopt, direct and order a hearing officer:
 
@@ -3014,7 +3014,7 @@ The appeals board may, in accordance with rules of practice and procedure which 
 
 <a id="sec-6605"></a>
 
-#### [6605.](../../../src/law/us-ca/LAB/6605.xml "LAB6605.1973993")
+#### [6605.](../../../src/law/us-ca/LAB/6605.xml "LAB6605.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6605.)
 
 The appeals board may appoint one or more hearing officers in any proceeding, as it may deem necessary or advisable, and may defer, remove to itself, or transfer to a hearing officer the proceedings on any appeal. Any hearing officer appointed by the appeals board has the powers, jurisdiction, and authority granted by law, by the order of appointment, and by the rules of the appeals board.
 
@@ -3022,7 +3022,7 @@ The appeals board may appoint one or more hearing officers in any proceeding, as
 
 <a id="sec-6606"></a>
 
-#### [6606.](../../../src/law/us-ca/LAB/6606.xml "LAB6606.1973993")
+#### [6606.](../../../src/law/us-ca/LAB/6606.xml "LAB6606.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6606.)
 
 Any party to the proceeding may object to the reference of the proceeding to a particular hearing officer upon any one or more of the grounds specified in Section 641 of the Code of Civil Procedure and such objection shall be heard and disposed of by the appeals board. Affidavits may be read and witnesses examined as to such objections.
 
@@ -3030,7 +3030,7 @@ Any party to the proceeding may object to the reference of the proceeding to a p
 
 <a id="sec-6607"></a>
 
-#### [6607.](../../../src/law/us-ca/LAB/6607.xml "LAB6607.1973993")
+#### [6607.](../../../src/law/us-ca/LAB/6607.xml "LAB6607.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6607.)
 
 Before entering upon his duties, the hearing officer shall be sworn, before an officer authorized to administer oaths, faithfully and fairly to hear and determine the matters and issues referred to him, to make just findings and to report according to his understanding. In any proceedings under this chapter, the hearing officer shall have the power to administer oaths and affirmations and to certify official acts.
 
@@ -3038,7 +3038,7 @@ Before entering upon his duties, the hearing officer shall be sworn, before an o
 
 <a id="sec-6608"></a>
 
-#### [6608.](../../../src/law/us-ca/LAB/6608.xml "LAB6608.1973993")
+#### [6608.](../../../src/law/us-ca/LAB/6608.xml "LAB6608.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6608.)
 
 The appeals board or a hearing officer shall, within 30 days after the case is submitted, make and file findings upon all facts involved in the appeal and file an order or decision. Together with the findings or the decision, there shall be served upon all the parties to the proceedings a summary of the evidence received and relied upon and the reasons or grounds upon which the decision was made.
 
@@ -3046,7 +3046,7 @@ The appeals board or a hearing officer shall, within 30 days after the case is s
 
 <a id="sec-6609"></a>
 
-#### [6609.](../../../src/law/us-ca/LAB/6609.xml "LAB6609.1973993")
+#### [6609.](../../../src/law/us-ca/LAB/6609.xml "LAB6609.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6609.)
 
 Within 30 days after the filing of the findings, decision, or order, the appeals board may confirm, adopt, modify or set aside the findings, order, or decision of a hearing officer and may, with or without further proceedings, and with or without notice, enter its order, findings, or decision based upon the record in the case.
 
@@ -3054,7 +3054,7 @@ Within 30 days after the filing of the findings, decision, or order, the appeals
 
 <a id="sec-6610"></a>
 
-#### [6610.](../../../src/law/us-ca/LAB/6610.xml "LAB6610.1973993")
+#### [6610.](../../../src/law/us-ca/LAB/6610.xml "LAB6610.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6610.)
 
 Any notice, order, or decision required by this part to be served upon any person either before, during, or after the institution of any proceeding before the appeals board, shall be served in the manner provided by Chapter 5 (commencing with [Section 1010][LAB 1010]) of Title 14 of Part 2 of the Code of Civil Procedure, unless otherwise directed by the appeals board. In the latter event the document shall be served in accordance with the order or direction of the appeals board. The appeals board may, in the cases mentioned in the Code of Civil Procedure, order service to be made by publication of notice of time and place of hearing. Where service is ordered to be made by publication the date of the hearing shall be fixed at more than 30 days from the date of filing the application.
 
@@ -3062,7 +3062,7 @@ Any notice, order, or decision required by this part to be served upon any perso
 
 <a id="sec-6611"></a>
 
-#### [6611.](../../../src/law/us-ca/LAB/6611.xml "LAB6611.19741284")
+#### [6611.](../../../src/law/us-ca/LAB/6611.xml "LAB6611.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6611.)
 
 (a) If the employer fails to appear, the appeals board may dismiss the appeal or may take action upon the employer’s express admissions or upon other evidence, and affidavits may be used without any notice to the employer. Where the burden of proof is upon the employer to establish the appeals board action sought, the appeals board may act without taking evidence. Nothing in this section shall be construed to deprive the employer of the right to make any showing by way of mitigation.
 
@@ -3072,7 +3072,7 @@ Any notice, order, or decision required by this part to be served upon any perso
 
 <a id="sec-6612"></a>
 
-#### [6612.](../../../src/law/us-ca/LAB/6612.xml "LAB6612.1973993")
+#### [6612.](../../../src/law/us-ca/LAB/6612.xml "LAB6612.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6612.)
 
 No informality in any proceeding or in the manner of taking testimony shall invalidate any order, decision, or finding made and filed as specified in this division. No order, decision, or finding shall be invalidated because of the admission into the record, and use as proof of any fact in dispute of any evidence not admissible under the common law or statutory rules of evidence and procedure.
 
@@ -3080,7 +3080,7 @@ No informality in any proceeding or in the manner of taking testimony shall inva
 
 <a id="sec-6613"></a>
 
-#### [6613.](../../../src/law/us-ca/LAB/6613.xml "LAB6613.200418248")
+#### [6613.](../../../src/law/us-ca/LAB/6613.xml "LAB6613.200418248") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6613.)
 
 The appeals board, a hearing officer, or any party to the action or proceeding, may, in any investigation or hearing before the appeals board, cause the deposition of witnesses residing within or without the state to be taken in the manner prescribed by law for like depositions in civil actions in the superior courts of this state under Title 4 (commencing with Section 2016.010) of Part 4 of the Code of Civil Procedure. To that end the attendance of witnesses and the production of records may be required. Depositions may be taken outside the state before any officer authorized to administer oaths. The appeals board or a hearing officer in any proceeding before the appeals board may cause evidence to be taken in other jurisdictions before the agency authorized to hear similar matters in such other jurisdictions.
 
@@ -3088,7 +3088,7 @@ The appeals board, a hearing officer, or any party to the action or proceeding, 
 
 <a id="sec-6614"></a>
 
-#### [6614.](../../../src/law/us-ca/LAB/6614.xml "LAB6614.19741284")
+#### [6614.](../../../src/law/us-ca/LAB/6614.xml "LAB6614.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6614.)
 
 (a) At any time within 30 days after the service of any final order or decision made and filed by the appeals board or a hearing officer, any party aggrieved directly or indirectly by any final order or decision, made and filed by the appeals board or a hearing officer under any provision contained in this division, may petition the appeals board for reconsideration in respect to any matters determined or covered by the final order or decision and specified in the petition for reconsideration. Such petition shall be made only within the time and in the manner specified in this chapter.
 
@@ -3098,7 +3098,7 @@ The appeals board, a hearing officer, or any party to the action or proceeding, 
 
 <a id="sec-6615"></a>
 
-#### [6615.](../../../src/law/us-ca/LAB/6615.xml "LAB6615.1973993")
+#### [6615.](../../../src/law/us-ca/LAB/6615.xml "LAB6615.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6615.)
 
 No cause of action arising out of any final order or decision made and filed by the appeals board or a hearing officer shall accrue in any court to any person until and unless the appeals board on its own motion sets aside such final order or decision and removes such proceeding to itself or such person files a petition for reconsideration, and such reconsideration is granted or denied. Nothing herein contained shall prevent the enforcement of any such final order or decision, in the manner provided in this division.
 
@@ -3106,7 +3106,7 @@ No cause of action arising out of any final order or decision made and filed by 
 
 <a id="sec-6616"></a>
 
-#### [6616.](../../../src/law/us-ca/LAB/6616.xml "LAB6616.1973993")
+#### [6616.](../../../src/law/us-ca/LAB/6616.xml "LAB6616.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6616.)
 
 The petition for reconsideration shall set forth specifically and in full detail the grounds upon which the petitioner considers the final order or decision made and filed by the appeals board or a hearing officer to be unjust or unlawful, and every issue to be considered by the appeals board. The petition shall be verified upon oath in the manner required for verified pleadings in courts of record and shall contain a general statement of any evidence or other matters upon which the applicant relies in support thereof.
 
@@ -3114,7 +3114,7 @@ The petition for reconsideration shall set forth specifically and in full detail
 
 <a id="sec-6617"></a>
 
-#### [6617.](../../../src/law/us-ca/LAB/6617.xml "LAB6617.19741284")
+#### [6617.](../../../src/law/us-ca/LAB/6617.xml "LAB6617.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6617.)
 
 The petition for reconsideration may be based upon one or more of the following grounds and no other:
 
@@ -3132,7 +3132,7 @@ The petition for reconsideration may be based upon one or more of the following 
 
 <a id="sec-6618"></a>
 
-#### [6618.](../../../src/law/us-ca/LAB/6618.xml "LAB6618.1973993")
+#### [6618.](../../../src/law/us-ca/LAB/6618.xml "LAB6618.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6618.)
 
 The petitioner for reconsideration shall be deemed to have finally waived all objections, irregularities, and illegalities concerning the matter upon which the reconsideration is sought other than those set forth in the petition for reconsideration.
 
@@ -3140,7 +3140,7 @@ The petitioner for reconsideration shall be deemed to have finally waived all ob
 
 <a id="sec-6619"></a>
 
-#### [6619.](../../../src/law/us-ca/LAB/6619.xml "LAB6619.1979344")
+#### [6619.](../../../src/law/us-ca/LAB/6619.xml "LAB6619.1979344") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6619.)
 
 A copy of the petition for reconsideration shall be served forthwith upon all parties by the person petitioning for reconsideration. Any party may file an answer thereto within 30 days thereafter. Such answer shall likewise be verified. The appeals board may require the petition for reconsideration to be served on other persons designated by it.
 
@@ -3148,7 +3148,7 @@ A copy of the petition for reconsideration shall be served forthwith upon all pa
 
 <a id="sec-6620"></a>
 
-#### [6620.](../../../src/law/us-ca/LAB/6620.xml "LAB6620.1973993")
+#### [6620.](../../../src/law/us-ca/LAB/6620.xml "LAB6620.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6620.)
 
 Upon the filing of a petition for reconsideration, or having granted reconsideration upon its own motion, the appeals board may, with or without further proceedings and with or without notice affirm, rescind, alter, or amend the order or decision made and filed by the appeals board or hearing officer on the basis of the evidence previously submitted in the case, or may grant reconsideration and direct the taking of additional evidence. Notice of the time and place of any hearing on reconsideration shall be given to the petitioner and adverse parties and to such other persons as the appeals board orders.
 
@@ -3156,7 +3156,7 @@ Upon the filing of a petition for reconsideration, or having granted reconsidera
 
 <a id="sec-6621"></a>
 
-#### [6621.](../../../src/law/us-ca/LAB/6621.xml "LAB6621.1973993")
+#### [6621.](../../../src/law/us-ca/LAB/6621.xml "LAB6621.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6621.)
 
 If at the time of granting reconsideration, it appears to the satisfaction of the appeals board that no sufficient reason exists for taking further testimony, the appeals board may affirm, rescind, alter or amend the order or decision made and filed by the appeals board or hearing officer and may, without further proceedings, without notice, and without setting a time and place for further hearing, enter its findings, order or decision based upon the record in the case.
 
@@ -3164,7 +3164,7 @@ If at the time of granting reconsideration, it appears to the satisfaction of th
 
 <a id="sec-6622"></a>
 
-#### [6622.](../../../src/law/us-ca/LAB/6622.xml "LAB6622.1973993")
+#### [6622.](../../../src/law/us-ca/LAB/6622.xml "LAB6622.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6622.)
 
 After the taking of additional evidence and a consideration of all of the facts the appeals board may affirm, rescind, alter, or amend the original order or decision. An order or decision made following reconsideration which affirms, rescinds, alters, or amends the original order or decision shall be made by the appeals board but shall not affect any right or the enforcement of any right arising from or by virture of the original order or decision unless so ordered by the appeals board.
 
@@ -3172,7 +3172,7 @@ After the taking of additional evidence and a consideration of all of the facts 
 
 <a id="sec-6623"></a>
 
-#### [6623.](../../../src/law/us-ca/LAB/6623.xml "LAB6623.1973993")
+#### [6623.](../../../src/law/us-ca/LAB/6623.xml "LAB6623.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6623.)
 
 Any decision of the appeals board granting or denying a petition for reconsideration or affirming, rescinding, altering, or amending the original findings, order, or decision following reconsideration shall be made by the appeals board and not by a hearing officer and shall be in writing, signed by a majority of the appeals board members assigned thereto, and shall state the evidence relied upon and specify in detail the reasons for the decision.
 
@@ -3180,7 +3180,7 @@ Any decision of the appeals board granting or denying a petition for reconsidera
 
 <a id="sec-6624"></a>
 
-#### [6624.](../../../src/law/us-ca/LAB/6624.xml "LAB6624.19917341")
+#### [6624.](../../../src/law/us-ca/LAB/6624.xml "LAB6624.19917341") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6624.)
 
 A petition for reconsideration is deemed to have been denied by the appeals board unless it is acted upon within 45 days from the date of filing. The appeals board may, upon good cause being shown therefor, extend the time within which it may act upon that petition for not exceeding 15 days.
 
@@ -3188,7 +3188,7 @@ A petition for reconsideration is deemed to have been denied by the appeals boar
 
 <a id="sec-6625"></a>
 
-#### [6625.](../../../src/law/us-ca/LAB/6625.xml "LAB6625.2015303381")
+#### [6625.](../../../src/law/us-ca/LAB/6625.xml "LAB6625.2015303381") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6625.)
 
 (a) (1) Except as provided in subdivision (b), the filing of a petition for reconsideration suspends for a period of 10 days the order or decision affected, insofar as it applies to the parties to the petition, unless otherwise ordered by the appeals board.
 
@@ -3200,7 +3200,7 @@ A petition for reconsideration is deemed to have been denied by the appeals boar
 
 <a id="sec-6626"></a>
 
-#### [6626.](../../../src/law/us-ca/LAB/6626.xml "LAB6626.1973993")
+#### [6626.](../../../src/law/us-ca/LAB/6626.xml "LAB6626.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6626.)
 
 Nothing contained in this chapter shall be construed to prevent the appeals board, on petition of an aggrieved party or on its own motion, from granting reconsideration of an original order or decision made and filed by the appeals board within the same time specified for reconsideration of an original order or decision.
 
@@ -3208,7 +3208,7 @@ Nothing contained in this chapter shall be construed to prevent the appeals boar
 
 <a id="sec-6627"></a>
 
-#### [6627.](../../../src/law/us-ca/LAB/6627.xml "LAB6627.1973993")
+#### [6627.](../../../src/law/us-ca/LAB/6627.xml "LAB6627.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6627.)
 
 Any person affected by an order or decision of the appeals board may, within the time limit specified in this section, apply to the superior court of the county in which he resides, for a writ of mandate, for the purpose of inquiring into and determining the lawfulness of the original order or decision or of the order or decision following reconsideration. The application for writ of mandate must be made within 30 days after a petition for reconsideration is denied, or, if a petition is granted or reconsideration is had on the appeals board’s own motion, within 30 days after the filing of the order or decision following reconsideration.
 
@@ -3216,7 +3216,7 @@ Any person affected by an order or decision of the appeals board may, within the
 
 <a id="sec-6628"></a>
 
-#### [6628.](../../../src/law/us-ca/LAB/6628.xml "LAB6628.1973993")
+#### [6628.](../../../src/law/us-ca/LAB/6628.xml "LAB6628.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6628.)
 
 The writ of mandate shall be made returnable at a time and place then or thereafter specified by court order and shall direct the appeals board to certify its record in the case to the court within the time therein specified. No new or additional evidence shall be introduced in such court, but the cause shall be heard on the record of the appeals board, as certified to by it.
 
@@ -3224,7 +3224,7 @@ The writ of mandate shall be made returnable at a time and place then or thereaf
 
 <a id="sec-6629"></a>
 
-#### [6629.](../../../src/law/us-ca/LAB/6629.xml "LAB6629.1973993")
+#### [6629.](../../../src/law/us-ca/LAB/6629.xml "LAB6629.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6629.)
 
 The review by the court shall not be extended further than to determine, based upon the entire record which shall be certified by the appeals board, whether:
 
@@ -3244,7 +3244,7 @@ Nothing in this section shall permit the court to hold a trial de novo, to take 
 
 <a id="sec-6630"></a>
 
-#### [6630.](../../../src/law/us-ca/LAB/6630.xml "LAB6630.19741284")
+#### [6630.](../../../src/law/us-ca/LAB/6630.xml "LAB6630.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6630.)
 
 The findings and conclusions of the appeals board on questions of fact are conclusive and final and are not subject to review. Such questions of fact shall include ultimate facts and the findings and conclusions of the appeals board. The appeals board and each party to the action or proceeding before the appeals board shall have the right to appear in the mandate proceeding. Upon the hearing, the court shall enter judgment either affirming or annulling the order or decision, or the court may remand the case for further proceedings before the appeals board.
 
@@ -3252,7 +3252,7 @@ The findings and conclusions of the appeals board on questions of fact are concl
 
 <a id="sec-6631"></a>
 
-#### [6631.](../../../src/law/us-ca/LAB/6631.xml "LAB6631.1973993")
+#### [6631.](../../../src/law/us-ca/LAB/6631.xml "LAB6631.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6631.)
 
 The provisions of the Code of Civil Procedure relating to writs of mandate shall, so far as applicable, apply to proceedings in the courts under the provisions of this part. A copy of every pleading filed pursuant to the terms of this part shall be served on the appeals board and upon every party who entered an appearance in the action before the appeals board and whose interest therein is adverse to the party filing such pleading.
 
@@ -3260,7 +3260,7 @@ The provisions of the Code of Civil Procedure relating to writs of mandate shall
 
 <a id="sec-6632"></a>
 
-#### [6632.](../../../src/law/us-ca/LAB/6632.xml "LAB6632.19741284")
+#### [6632.](../../../src/law/us-ca/LAB/6632.xml "LAB6632.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6632.)
 
 No court of this state, except the Supreme Court, the courts of appeal, and the superior court to the extent herein specified, has jurisdiction to review, reverse, correct, or annul any order or rule, or decision of the appeals board, or to suspend or delay the operation or execution thereof, or to restrain, enjoin, or interfere with the appeals board in the performance of its duties.
 
@@ -3268,7 +3268,7 @@ No court of this state, except the Supreme Court, the courts of appeal, and the 
 
 <a id="sec-6633"></a>
 
-#### [6633.](../../../src/law/us-ca/LAB/6633.xml "LAB6633.19741284")
+#### [6633.](../../../src/law/us-ca/LAB/6633.xml "LAB6633.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6633.)
 
 The filing of a petition for, or the pendency of, a writ of mandate shall not of itself stay or suspend the operation of any order, rule or decision of the appeals board, but the court before which the petition is filed may stay or suspend, in whole or in part, the operation of the order or decision of the appeals board subject to review, upon the terms and conditions which it by order directs.
 
@@ -3282,7 +3282,7 @@ The filing of a petition for, or the pendency of, a writ of mandate shall not of
 
 <a id="sec-6650"></a>
 
-#### [6650.](../../../src/law/us-ca/LAB/6650.xml "LAB6650.2000135130")
+#### [6650.](../../../src/law/us-ca/LAB/6650.xml "LAB6650.2000135130") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6650.)
 
 (a) After the expiration of the period during which a penalty may be appealed, no appeal having been filed, the department may file with the clerk of the superior court in any county a certified copy of the citation and notice of civil penalty, the certification by the department that the penalty remains unpaid, and the division’s proof of service on the employer of the items filed with the clerk of the court.
 
@@ -3292,7 +3292,7 @@ The filing of a petition for, or the pendency of, a writ of mandate shall not of
 
 (d) The department shall serve the notice of entry of judgment provided by Section 664.5 of the Code of Civil Procedure on the employer.
 
-(e) A judgment entered pursuant to this section shall bear the same rate of interest, have the same effect as other judgments, and be given the same preference allowed by law on other judgments rendered for claims for taxes pursuant to [Section 7170 of the Government Code][GOV 7170].
+(e) A judgment entered pursuant to this section shall bear the same rate of interest, have the same effect as other judgments, and be given the same preference allowed by law on other judgments rendered for claims for taxes pursuant to Section 7170 of the Government Code.
 
 (f) No fees shall be charged by the clerk of any court for the performance of any official service required by this chapter.
 
@@ -3300,7 +3300,7 @@ The filing of a petition for, or the pendency of, a writ of mandate shall not of
 
 <a id="sec-6651"></a>
 
-#### [6651.](../../../src/law/us-ca/LAB/6651.xml "LAB6651.19939982")
+#### [6651.](../../../src/law/us-ca/LAB/6651.xml "LAB6651.19939982") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6651.)
 
 (a) Notwithstanding Section 340 of the Code of Civil Procedure, an action to collect any civil penalty, fee, or penalty fee under this division shall be commenced within three years from the date the penalty or fee became final.
 
@@ -3310,7 +3310,7 @@ The filing of a petition for, or the pendency of, a writ of mandate shall not of
 
 <a id="sec-6652"></a>
 
-#### [6652.](../../../src/law/us-ca/LAB/6652.xml "LAB6652.199112104")
+#### [6652.](../../../src/law/us-ca/LAB/6652.xml "LAB6652.199112104") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6652.)
 
 The division shall provide the Contractors’ State License Board with a certified copy of every notice of civil penalty deemed to be a final order pursuant to [Section 6601][LAB 6601] or after the exhaustion of all other review procedures pursuant to Chapter 7 (commencing with [Section 6600][LAB 6600]) when both of the following have occurred:
 
@@ -3330,7 +3330,7 @@ The division shall provide the Contractors’ State License Board with a certifi
 
 <a id="sec-6700"></a>
 
-#### [6700.](../../../src/law/us-ca/LAB/6700.xml "LAB6700.1973993")
+#### [6700.](../../../src/law/us-ca/LAB/6700.xml "LAB6700.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6700.)
 
 (a) Any employer who causes or allows the use of any flammable or combustible material for the installation acceptance pressure test of any gas houseline or piping shall be conclusively presumed to be maintaining an unsafe place of employment.
 
@@ -3340,7 +3340,7 @@ The division shall provide the Contractors’ State License Board with a certifi
 
 <a id="sec-6701"></a>
 
-#### [6701.](../../../src/law/us-ca/LAB/6701.xml "LAB6701.1973993")
+#### [6701.](../../../src/law/us-ca/LAB/6701.xml "LAB6701.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6701.)
 
 It shall be the duty of the standards board to determine by the maximum allowable standards of emissions of contaminants from portable and from mobile internal combustion engines used inside factories, manufacturing plants, warehouses, buildings and other enclosed structures, which standards are compatible with the safety and health of employees.
 
@@ -3348,7 +3348,7 @@ It shall be the duty of the standards board to determine by the maximum allowabl
 
 <a id="sec-6702"></a>
 
-#### [6702.](../../../src/law/us-ca/LAB/6702.xml "LAB6702.1980676")
+#### [6702.](../../../src/law/us-ca/LAB/6702.xml "LAB6702.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6702.)
 
 All portable and all mobile internal combustion engines that are used inside factories, manufacturing plants, warehouses, buildings and other enclosed structures shall be equipped with a certified exhaust purifier device after the certification of the device by the State Air Resources Board.
 
@@ -3358,7 +3358,7 @@ The Division of Occupational Safety and Health shall be responsible for the enfo
 
 <a id="sec-6703"></a>
 
-#### [6703.](../../../src/law/us-ca/LAB/6703.xml "LAB6703.19741284")
+#### [6703.](../../../src/law/us-ca/LAB/6703.xml "LAB6703.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6703.)
 
 Sections 6701 and 6702 shall apply to all portable and all mobile internal combustion engines used inside factories, manufacturing plants, warehouses, buildings and other enclosed structures unless the operation of such an engine used inside a particular factory, plant, warehouse, building or enclosed structure does not result in harmful exposure to concentrations of dangerous gases or fumes in excess of maximum acceptable concentrations as determined by the standards board.
 
@@ -3366,7 +3366,7 @@ Sections 6701 and 6702 shall apply to all portable and all mobile internal combu
 
 <a id="sec-6704"></a>
 
-#### [6704.](../../../src/law/us-ca/LAB/6704.xml "LAB6704.1973993")
+#### [6704.](../../../src/law/us-ca/LAB/6704.xml "LAB6704.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6704.)
 
 All crawler and wheel cranes with cable-controlled booms and with rated lifting capacity of more than 10 tons sold or operated in this state shall be equipped with boomstops that meet standards that shall be established therefor by the standards board.
 
@@ -3374,7 +3374,7 @@ All crawler and wheel cranes with cable-controlled booms and with rated lifting 
 
 <a id="sec-6705"></a>
 
-#### [6705.](../../../src/law/us-ca/LAB/6705.xml "LAB6705.1973993")
+#### [6705.](../../../src/law/us-ca/LAB/6705.xml "LAB6705.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6705.)
 
 No contract for public works involving an estimated expenditure in excess of twenty-five thousand dollars (\$25,000), for the excavation of any trench or trenches five feet or more in depth, shall be awarded unless it contains a clause requiring submission by the contractor and acceptance by the awarding body or by a registered civil or structural engineer, employed by the awarding body, to whom authority to accept has been delegated, in advance of excavation, of a detailed plan showing the design of shoring, bracing, sloping, or other provisions to be made for worker protection from the hazard of caving ground during the excavation of such trench or trenches. If such plan varies from the shoring system standards, the plan shall be prepared by a registered civil or structural engineer.
 
@@ -3388,7 +3388,7 @@ The terms “public works” and “awarding body”, as used in this section, s
 
 <a id="sec-6705.5"></a>
 
-#### [6705.5.](../../../src/law/us-ca/LAB/6705.5.xml "LAB6705.5.19858151")
+#### [6705.5.](../../../src/law/us-ca/LAB/6705.5.xml "LAB6705.5.19858151") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6705.5.)
 
 Regulations of the department requiring the shoring, bracing, or sloping of excavations, or which contain similar requirements for excavations, shall only apply to the excavation of swimming pools where a reasonable examination by a qualified person reveals recognizable conditions which would expose employees to injury from possible moving ground. If these conditions are found to exist with respect to a swimming pool excavation, employees shall not be permitted to enter the excavation until the condition is abated or otherwise no longer exists.
 
@@ -3396,15 +3396,15 @@ Regulations of the department requiring the shoring, bracing, or sloping of exca
 
 <a id="sec-6706"></a>
 
-#### [6706.](../../../src/law/us-ca/LAB/6706.xml "LAB6706.1973993")
+#### [6706.](../../../src/law/us-ca/LAB/6706.xml "LAB6706.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6706.)
 
-For the purposes of subdivision (a) of [Section 6500][LAB 6500], only one permit shall be required for a project involving several trenches or excavations. The provisions of [Section 6500][LAB 6500] shall not apply to the construction of trenches or excavations for the purpose of performing emergency repair work to underground facilities, or the construction of swimming pools, or the construction of “graves” as defined in [Section 7014 of the Health and Safety Code][HSC 7014] or to the construction or final use of excavations or trenches where the construction or final use does not require a person to descend into the excavations or trenches.
+For the purposes of subdivision (a) of [Section 6500][LAB 6500], only one permit shall be required for a project involving several trenches or excavations. The provisions of [Section 6500][LAB 6500] shall not apply to the construction of trenches or excavations for the purpose of performing emergency repair work to underground facilities, or the construction of swimming pools, or the construction of “graves” as defined in Section 7014 of the Health and Safety Code or to the construction or final use of excavations or trenches where the construction or final use does not require a person to descend into the excavations or trenches.
 
 <p class="history">Added by Stats. 1973, Ch. 993.</p>
 
 <a id="sec-6707"></a>
 
-#### [6707.](../../../src/law/us-ca/LAB/6707.xml "LAB6707.1973993")
+#### [6707.](../../../src/law/us-ca/LAB/6707.xml "LAB6707.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6707.)
 
 Whenever the state, a county, city and county, or city issues a call for bids for the construction of a pipeline, sewer, sewage disposal system, boring and jacking pits, or similar trenches or open excavations, which are five feet or deeper, such call shall specify that each bid submitted in response thereto shall contain, as a bid item, adequate sheeting, shoring, and bracing, or equivalent method, for the protection of life or limb, which shall conform to applicable safety orders. Nothing in this section shall be construed to impose tort liability on the body awarding the contract or any of its employees. This section shall not apply to contracts awarded pursuant to the provisions of Chapter 3 (commencing with Section 14250) of Part 5 of Division 3 of Title 2 of the Government Code.
 
@@ -3412,7 +3412,7 @@ Whenever the state, a county, city and county, or city issues a call for bids fo
 
 <a id="sec-6708"></a>
 
-#### [6708.](../../../src/law/us-ca/LAB/6708.xml "LAB6708.1973993")
+#### [6708.](../../../src/law/us-ca/LAB/6708.xml "LAB6708.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6708.)
 
 Every contractor on a construction project, including but not limited to any public works, shall maintain adequate emergency first aid treatment for his employees. As used in this section, “adequate” shall be construed to mean sufficient to comply with the Federal Occupational Safety and Health Act of 1970 (P.L. 91-596).
 
@@ -3420,7 +3420,7 @@ Every contractor on a construction project, including but not limited to any pub
 
 <a id="sec-6709"></a>
 
-#### [6709.](../../../src/law/us-ca/LAB/6709.xml "LAB6709.2020370225")
+#### [6709.](../../../src/law/us-ca/LAB/6709.xml "LAB6709.2020370225") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6709.)
 
 (a) The Legislature finds and declares that Valley Fever is caused by a microscopic fungus known as Coccidioides immitis, which lives in the top 2 to 12 inches of soil in many parts of the state. When soil is disturbed by activities such as digging, grading, or driving, or is disturbed by environmental conditions such as high winds, fungal spores can become airborne and can potentially be inhaled.
 
@@ -3454,7 +3454,7 @@ Every contractor on a construction project, including but not limited to any pub
 
 <a id="sec-6710"></a>
 
-#### [6710.](../../../src/law/us-ca/LAB/6710.xml "LAB6710.19859581")
+#### [6710.](../../../src/law/us-ca/LAB/6710.xml "LAB6710.19859581") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6710.)
 
 (a) At every place of employment where explosives are used in the course of employment, there shall be a person licensed pursuant to the provisions of Chapter 3 (commencing with [Section 7990][LAB 7990]) of Part 9 of Division 5, to supervise and visually direct the blasting operation.
 
@@ -3466,7 +3466,7 @@ Every contractor on a construction project, including but not limited to any pub
 
 <a id="sec-6711"></a>
 
-#### [6711.](../../../src/law/us-ca/LAB/6711.xml "LAB6711.19859582")
+#### [6711.](../../../src/law/us-ca/LAB/6711.xml "LAB6711.19859582") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6711.)
 
 (a) The division shall develop and administer an oral and written examination for persons using explosives, as defined in [Section 6710][LAB 6710], while engaged in snow avalanche blasting. Any person engaged in snow avalanche blasting shall pass this examination prior to being licensed by the division.
 
@@ -3476,7 +3476,7 @@ Every contractor on a construction project, including but not limited to any pub
 
 <a id="sec-6712"></a>
 
-#### [6712.](../../../src/law/us-ca/LAB/6712.xml "LAB6712.19961023383")
+#### [6712.](../../../src/law/us-ca/LAB/6712.xml "LAB6712.19961023383") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6712.)
 
 (a) The standards board shall, no later than December 1, 1991, adopt an occupational safety and health standard for field sanitation. The standard shall comply with all of the following:
 
@@ -3508,7 +3508,7 @@ Every contractor on a construction project, including but not limited to any pub
 
 <a id="sec-6713"></a>
 
-#### [6713.](../../../src/law/us-ca/LAB/6713.xml "LAB6713.20262408")
+#### [6713.](../../../src/law/us-ca/LAB/6713.xml "LAB6713.20262408") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6713.)
 
 (a) On or before July 1, 2029, the Division of Occupational Safety and Health, in consultation with any other state or local governmental agency as necessary, shall propose to the Occupational Safety and Health Standards Board for its consideration and possible adoption regulations to protect the health and safety of employees performing work on residential properties that have sustained smoke or fire damage as a result of a wildfire. The regulations shall include requirements for the certification of individuals who perform that work.
 
@@ -3520,13 +3520,13 @@ Every contractor on a construction project, including but not limited to any pub
 
 (1) “Smoke damage” means exposure of residential property or its contents including structural elements, building systems, contents, and indoor environment, but excluding exterior elements such as vegetation and soil, to wildfire smoke, ash, soot, char, combustion byproducts, and the chemicals and contaminants contained within the wildfire smoke. Wildfire smoke damage does not include smoke, soot, ash, char, fumes, or particulate matter resulting from agricultural, industrial, or commercial operations or routine residential activities unrelated to a covered wildfire.
 
-(2) “Wildfire” means a wildland-urban interface fire, an urban conflagration, or a forest fire as defined in [Section 4103 of the Public Resources Code][PRC 4103].
+(2) “Wildfire” means a wildland-urban interface fire, an urban conflagration, or a forest fire as defined in Section 4103 of the Public Resources Code.
 
 <p class="history">Added by Stats. 2026, Ch. 240, Sec. 8.   (AB 1795)   Effective January 1, 2027.</p>
 
 <a id="sec-6716"></a>
 
-#### [6716.](../../../src/law/us-ca/LAB/6716.xml "LAB6716.199311224")
+#### [6716.](../../../src/law/us-ca/LAB/6716.xml "LAB6716.199311224") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6716.)
 
 For the purposes of this division, “lead-related construction work” means any of the following:
 
@@ -3538,7 +3538,7 @@ For the purposes of this division, “lead-related construction work” means an
 
 <a id="sec-6717"></a>
 
-#### [6717.](../../../src/law/us-ca/LAB/6717.xml "LAB6717.19961023384")
+#### [6717.](../../../src/law/us-ca/LAB/6717.xml "LAB6717.19961023384") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6717.)
 
 (a) On or before February 1, 1994, the division shall propose to the standards board for its review and adoption, a standard that protects the health and safety of employees who engage in lead-related construction work and meets all requirements imposed by the federal Occupational Safety and Health Administration. The standards board shall adopt the standard on or before December 31, 1994. The standard shall at least prescribe protective measures appropriate to the work activity and the lead content of materials to be disturbed by the activity, and shall include requirements and specifications pertaining to the following:
 
@@ -3556,7 +3556,7 @@ For the purposes of this division, “lead-related construction work” means an
 
 (7) Recordkeeping.
 
-(8) Training of employees engaged in lead-related construction work and their supervisors, that shall consist of current certification as required by regulations adopted under subdivision (c) of [Section 105250 of the Health and Safety Code][HSC 105250] and include training with respect to at least the following:
+(8) Training of employees engaged in lead-related construction work and their supervisors, that shall consist of current certification as required by regulations adopted under subdivision (c) of Section 105250 of the Health and Safety Code and include training with respect to at least the following:
 
 (A) Health effects of lead exposure, including symptoms of overexposure.
 
@@ -3572,7 +3572,7 @@ For the purposes of this division, “lead-related construction work” means an
 
 <a id="sec-6717.2"></a>
 
-#### [6717.2.](../../../src/law/us-ca/LAB/6717.2.xml "LAB6717.2.2025236")
+#### [6717.2.](../../../src/law/us-ca/LAB/6717.2.xml "LAB6717.2.2025236") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6717.2.)
 
 Notwithstanding any other provision in law or regulation, the work performed under any construction contract, including subcontracts thereof, on the Golden Gate Bridge for the Suspension Bridge Seismic Retrofit Project that is awarded after January 1, 2025, and before December 31, 2025, is subject to the lead standards of the construction safety orders, found at Section 1532.1 of Title 8 of the California Code of Regulations, and the general industry safety orders, found at Section 5198 of Title 8 of the California Code of Regulations, that were in effect on December 31, 2024.
 
@@ -3580,7 +3580,7 @@ Notwithstanding any other provision in law or regulation, the work performed und
 
 <a id="sec-6717.5"></a>
 
-#### [6717.5.](../../../src/law/us-ca/LAB/6717.5.xml "LAB6717.5.20192434")
+#### [6717.5.](../../../src/law/us-ca/LAB/6717.5.xml "LAB6717.5.20192434") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6717.5.)
 
 The division shall submit to the board a rulemaking proposal to revise the lead standards of the general industry safety orders, found at Section 5198 of Title 8 of the California Code of Regulations, and the construction safety orders, found at Section 1532.1 of Title 8 of the California Code of Regulations, consistent with scientific research and findings. The board shall vote on the proposed changes on or before September 30, 2020.
 
@@ -3588,7 +3588,7 @@ The division shall submit to the board a rulemaking proposal to revise the lead 
 
 <a id="sec-6718"></a>
 
-#### [6718.](../../../src/law/us-ca/LAB/6718.xml "LAB6718.1997841")
+#### [6718.](../../../src/law/us-ca/LAB/6718.xml "LAB6718.1997841") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6718.)
 
 Notwithstanding any other provision of law, any test procedures adopted by a state agency to determine compliance with vapor emission standards, by vapor recovery systems of cargo tanks on tank vehicles used to transport gasoline, shall not require any person to climb upon the cargo tank during loading operations.
 
@@ -3596,7 +3596,7 @@ Notwithstanding any other provision of law, any test procedures adopted by a sta
 
 <a id="sec-6719"></a>
 
-#### [6719.](../../../src/law/us-ca/LAB/6719.xml "LAB6719.199961512")
+#### [6719.](../../../src/law/us-ca/LAB/6719.xml "LAB6719.199961512") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6719.)
 
 The Legislature reaffirms its concern over the prevalence of repetitive motion injuries in the workplace and reaffirms the Occupational Safety and Health Standards Board’s continuing duty to carry out [Section 6357][LAB 6357].
 
@@ -3604,7 +3604,7 @@ The Legislature reaffirms its concern over the prevalence of repetitive motion i
 
 <a id="sec-6720"></a>
 
-#### [6720.](../../../src/law/us-ca/LAB/6720.xml "LAB6720.20168391")
+#### [6720.](../../../src/law/us-ca/LAB/6720.xml "LAB6720.20168391") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6720.)
 
 By January 1, 2019, the division shall propose to the standards board for the board’s review and adoption a standard that minimizes heat-related illness and injury among workers working in indoor places of employment. The standard shall be based on environmental temperatures, work activity levels, and other factors. In developing the standard, the division shall take into consideration heat stress and heat strain guidelines in the 2016 Threshold Limit Values and Biological Exposure Indices developed by the American Conference of Governmental Industrial Hygienists. This section does not prohibit the division from proposing, or the standards board from adopting, a standard that limits the application of high heat provisions to certain industry sectors.
 
@@ -3612,7 +3612,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 <a id="sec-6721"></a>
 
-#### [6721.](../../../src/law/us-ca/LAB/6721.xml "LAB6721.20227781")
+#### [6721.](../../../src/law/us-ca/LAB/6721.xml "LAB6721.20227781") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6721.)
 
 (a) The heat illness prevention standards set forth in Section 3395 of Title 8 of the California Code of Regulations shall be known, and may be cited, as the Maria Isabel Vasquez Jimenez heat illness standard.
 
@@ -3640,19 +3640,19 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 <a id="sec-6722"></a>
 
-#### [6722.](../../../src/law/us-ca/LAB/6722.xml "LAB6722.20235293")
+#### [6722.](../../../src/law/us-ca/LAB/6722.xml "LAB6722.20235293") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6722.)
 
 (a) (1) The standards board, before December 1, 2025, shall draft a rulemaking proposal to consider revising Section 1526 of Title 8 of the California Code of Regulations to require at least one single-user toilet facility on all construction jobsites, designed for employees who self-identify as female or nonbinary.
 
 (2) The standards board shall consider adopting revised standards for the standards described in paragraph (1) on or before December 31, 2025.
 
-(b) A construction jobsite described in paragraph (1) of subdivision (a) shall not be subject to the requirements set forth in [Section 118600 of the Health and Safety Code][HSC 118600].
+(b) A construction jobsite described in paragraph (1) of subdivision (a) shall not be subject to the requirements set forth in Section 118600 of the Health and Safety Code.
 
 <p class="history">Added by Stats. 2023, Ch. 529, Sec. 3.   (AB 521)   Effective January 1, 2024.</p>
 
 <a id="sec-6723"></a>
 
-#### [6723.](../../../src/law/us-ca/LAB/6723.xml "LAB6723.20246891")
+#### [6723.](../../../src/law/us-ca/LAB/6723.xml "LAB6723.20246891") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6723.)
 
 (a) The division, before December 1, 2027, shall submit a draft rulemaking proposal to revise Sections 1512 and 3400 of Title 8 of the California Code of Regulations to require first aid materials in a workplace to include naloxone hydrochloride or another opioid antagonist approved by the United States Food and Drug Administration to reverse opioid overdose and instructions for using the opioid antagonist.
 
@@ -3660,7 +3660,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 (c) The standards board shall consider for adoption revised standards for the standards described in this section on or before December 1, 2028.
 
-(d) (1) An individual who administers naloxone hydrochloride or another opioid antagonist approved by the United States Food and Drug Administration to reverse opioid overdose in a suspected opioid overdose emergency shall not be liable for civil damages as provided in [Section 1799.113 of the Health and Safety Code][HSC 1799.113] if the conditions in that section are met.
+(d) (1) An individual who administers naloxone hydrochloride or another opioid antagonist approved by the United States Food and Drug Administration to reverse opioid overdose in a suspected opioid overdose emergency shall not be liable for civil damages as provided in Section 1799.113 of the Health and Safety Code if the conditions in that section are met.
 
 (2) In accordance with paragraph (1), an individual who is licensed as part of a local emergency medical services agency shall not be held responsible for administering nasal naloxone hydrochloride or another opioid antagonist approved by the United States Food and Drug Administration to reverse opioid overdose, regardless of whether the individual was certified for that activity, unless the individual was acting as a paid first responder at the time of the action.
 
@@ -3668,7 +3668,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 <a id="sec-6725"></a>
 
-#### [6725.](../../../src/law/us-ca/LAB/6725.xml "LAB6725.20202122")
+#### [6725.](../../../src/law/us-ca/LAB/6725.xml "LAB6725.20202122") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6725.)
 
 (a) For purposes of this section, the following terms have the following meanings:
 
@@ -3704,13 +3704,13 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 (3) For each investigation, a description of the division’s response, including, but not limited to, whether the response involved an onsite inspection of the facility, a virtual or remote inspection, a letter to the employer, or any other type of action by the division.
 
-(e) This section shall remain in effect until the state of emergency has been terminated by proclamation of the Governor or by concurrent resolution of the Legislature declaring it at an end, pursuant to [Section 8629 of the Government Code][GOV 8629], and as of that date is repealed.
+(e) This section shall remain in effect until the state of emergency has been terminated by proclamation of the Governor or by concurrent resolution of the Legislature declaring it at an end, pursuant to Section 8629 of the Government Code, and as of that date is repealed.
 
 <p class="history">Added by Stats. 2020, Ch. 212, Sec. 2.   (AB 2043)   Effective September 28, 2020.   Conditionally repealed by its own provisions.</p>
 
 <a id="sec-6726"></a>
 
-#### [6726.](../../../src/law/us-ca/LAB/6726.xml "LAB6726.20266722")
+#### [6726.](../../../src/law/us-ca/LAB/6726.xml "LAB6726.20266722") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6726.)
 
 (a) For purposes of this section, the following definitions apply:
 
@@ -3760,7 +3760,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 (f) The division may develop the standard described in subdivision (b) in consultation with lifeguards, park rangers, trade and labor unions, cities, counties, private and public sector employers, air districts, local environmental and public health agencies, universities and academic institutions, the Department of Parks and Recreation, the State Air Resources Board, the State Water Resources Control Board, regional water quality control boards, and the Office of Environmental Health Hazard Assessment.
 
-(g) The standards board may adopt emergency regulations to implement this section. Any emergency regulation adopted pursuant to this section shall be adopted in accordance with the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), and, for purposes of that chapter, including [Section 11349.6 of the Government Code][GOV 11349.6], the adoption of the regulation is an emergency and shall be considered by the Office of Administrative Law as necessary for the immediate preservation of public peace, health, safety, or general welfare.
+(g) The standards board may adopt emergency regulations to implement this section. Any emergency regulation adopted pursuant to this section shall be adopted in accordance with the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), and, for purposes of that chapter, including Section 11349.6 of the Government Code, the adoption of the regulation is an emergency and shall be considered by the Office of Administrative Law as necessary for the immediate preservation of public peace, health, safety, or general welfare.
 
 <p class="history">Added by Stats. 2026, Ch. 672, Sec. 2.   (SB 1046)   Effective January 1, 2027.</p>
 
@@ -3778,7 +3778,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 <a id="sec-6800"></a>
 
-#### [6800.](../../../src/law/us-ca/LAB/6800.xml "LAB6800.19823382")
+#### [6800.](../../../src/law/us-ca/LAB/6800.xml "LAB6800.19823382") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6800.)
 
 The division has jurisdiction over:
 
@@ -3792,7 +3792,7 @@ The division has jurisdiction over:
 
 <a id="sec-6801"></a>
 
-#### [6801.](../../../src/law/us-ca/LAB/6801.xml "LAB6801.1953699")
+#### [6801.](../../../src/law/us-ca/LAB/6801.xml "LAB6801.1953699") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6801.)
 
 The jurisdiction vested in the division shall in no instance, except those affecting exclusively the safety of employees, impair, diminish, or in any way affect the jurisdiction of the Public Utilities Commission over the construction, reconstruction, replacement, maintenance, or operation of the properties of public utilities or over any matter affecting the relationship between public utilities and their customers or the general public.
 
@@ -3800,7 +3800,7 @@ The jurisdiction vested in the division shall in no instance, except those affec
 
 <a id="sec-6802"></a>
 
-#### [6802.](../../../src/law/us-ca/LAB/6802.xml "LAB6802.1953699")
+#### [6802.](../../../src/law/us-ca/LAB/6802.xml "LAB6802.1953699") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6802.)
 
 If the division makes or issues any order, decision, ruling or direction under this chapter which, in the judgment of the Public Utilities Commission, unduly and prejudicially interferes with the construction or operation of any public utility affected thereby, or with the public, or with a consumer or other patron of a public utility affected thereby, the Public Utilities Commission, of its own motion, or upon application of any utility or person so affected, may suspend, modify, alter, or annul such order, decision, ruling, or direction of the commission. The action of the Public Utilities Commission shall supersede and control the order, decision, ruling, or direction of the division previously made.
 
@@ -3814,7 +3814,7 @@ If the division makes or issues any order, decision, ruling or direction under t
 
 <a id="sec-6900"></a>
 
-#### [6900.](../../../src/law/us-ca/LAB/6900.xml "LAB6900.19592187")
+#### [6900.](../../../src/law/us-ca/LAB/6900.xml "LAB6900.19592187") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6900.)
 
 Notwithstanding [Section 6800][LAB 6800], the Public Utilities Commission shall enforce the provisions of this chapter.
 
@@ -3822,7 +3822,7 @@ Notwithstanding [Section 6800][LAB 6800], the Public Utilities Commission shall 
 
 <a id="sec-6900.1"></a>
 
-#### [6900.1.](../../../src/law/us-ca/LAB/6900.1.xml "LAB6900.1.1964")
+#### [6900.1.](../../../src/law/us-ca/LAB/6900.1.xml "LAB6900.1.1964") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6900.1.)
 
 This Act shall be known and cited as the Railroad Anti-Featherbedding Law of 1964.
 
@@ -3830,7 +3830,7 @@ This Act shall be known and cited as the Railroad Anti-Featherbedding Law of 196
 
 <a id="sec-6900.5"></a>
 
-#### [6900.5.](../../../src/law/us-ca/LAB/6900.5.xml "LAB6900.5.1964")
+#### [6900.5.](../../../src/law/us-ca/LAB/6900.5.xml "LAB6900.5.1964") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6900.5.)
 
 It is the policy of the people of the State of California that featherbedding practices in the railroad industry should be eliminated and that national settlement of labor controversies relating to the manning of trains should be made effective in California. Accordingly the award of the Federal Arbitration Board No. 282 appointed by President John F. Kennedy pursuant to Congressional Public Law 88-108 of August 28, 1963, providing for the elimination of excess firemen and brakemen on diesel powered freight trains, or awards made pursuant thereto, shall be made effective in this State. Said award was the culmination of the proceedings originating with the Presidential Railroad Commission which was appointed by President Dwight D. Eisenhower at the request of both railroad labor and management and reported to President Kennedy on February 26, 1962.
 
@@ -3840,7 +3840,7 @@ Nothing contained in the laws of this State or in any order of any regulatory ag
 
 <a id="sec-6901"></a>
 
-#### [6901.](../../../src/law/us-ca/LAB/6901.xml "LAB6901.19936811")
+#### [6901.](../../../src/law/us-ca/LAB/6901.xml "LAB6901.19936811") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6901.)
 
 (a) No common carrier operating more than four trains each way per day of 24 hours on any main track or branch line of railroad within this state, or on any part of a main track or branch line, shall run or permit to be run, on any part of a main track or branch line, any passenger, mail, or express train on which there is not employed at least one conductor, one brakeman, and the following:
 
@@ -3866,7 +3866,7 @@ Nothing contained in the laws of this State or in any order of any regulatory ag
 
 <a id="sec-6902"></a>
 
-#### [6902.](../../../src/law/us-ca/LAB/6902.xml "LAB6902.19949761")
+#### [6902.](../../../src/law/us-ca/LAB/6902.xml "LAB6902.19949761") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6902.)
 
 (a) For purposes of this section, “revenue service” means passenger train service during which passengers are carried or are scheduled to be carried.
 
@@ -3886,7 +3886,7 @@ Nothing contained in the laws of this State or in any order of any regulatory ag
 
 <a id="sec-6903"></a>
 
-#### [6903.](../../../src/law/us-ca/LAB/6903.xml "LAB6903.20152831")
+#### [6903.](../../../src/law/us-ca/LAB/6903.xml "LAB6903.20152831") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6903.)
 
 (a) Effective February 1, 2016, a train or light engine used in connection with the movement of freight shall not be operated unless it has a crew consisting of at least two individuals.
 
@@ -3906,7 +3906,7 @@ Nothing contained in the laws of this State or in any order of any regulatory ag
 
 <a id="sec-6904"></a>
 
-#### [6904.](../../../src/law/us-ca/LAB/6904.xml "LAB6904.193790")
+#### [6904.](../../../src/law/us-ca/LAB/6904.xml "LAB6904.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6904.)
 
 Nothing in this chapter shall apply to a locomotive or locomotives without cars, except that each locomotive shall have one engineer and one fireman when being moved in train under steam, unless the engine is disabled.
 
@@ -3914,7 +3914,7 @@ Nothing in this chapter shall apply to a locomotive or locomotives without cars,
 
 <a id="sec-6905"></a>
 
-#### [6905.](../../../src/law/us-ca/LAB/6905.xml "LAB6905.193790")
+#### [6905.](../../../src/law/us-ca/LAB/6905.xml "LAB6905.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6905.)
 
 This chapter shall not apply to any relief or wrecking train in any case where a number of employees sufficient to comply with this chapter is not available for service on such relief or wrecking train.
 
@@ -3922,7 +3922,7 @@ This chapter shall not apply to any relief or wrecking train in any case where a
 
 <a id="sec-6906"></a>
 
-#### [6906.](../../../src/law/us-ca/LAB/6906.xml "LAB6906.1957180")
+#### [6906.](../../../src/law/us-ca/LAB/6906.xml "LAB6906.1957180") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6906.)
 
 No common carrier shall employ any person as:
 
@@ -3936,7 +3936,7 @@ No common carrier shall employ any person as:
 
 <a id="sec-6907"></a>
 
-#### [6907.](../../../src/law/us-ca/LAB/6907.xml "LAB6907.193790")
+#### [6907.](../../../src/law/us-ca/LAB/6907.xml "LAB6907.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6907.)
 
 Nothing in this chapter shall apply to the running or operating of locomotives or motor power cars to and from trains at terminals by hostlers or of steam locomotives or motive power cars to and from engine houses or to the doing of work on steam locomotives or motive power cars at shops or engine-houses.
 
@@ -3944,7 +3944,7 @@ Nothing in this chapter shall apply to the running or operating of locomotives o
 
 <a id="sec-6908"></a>
 
-#### [6908.](../../../src/law/us-ca/LAB/6908.xml "LAB6908.193790")
+#### [6908.](../../../src/law/us-ca/LAB/6908.xml "LAB6908.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6908.)
 
 Any violation of this chapter is a misdemeanor.
 
@@ -3952,7 +3952,7 @@ Any violation of this chapter is a misdemeanor.
 
 <a id="sec-6909"></a>
 
-#### [6909.](../../../src/law/us-ca/LAB/6909.xml "LAB6909.193790")
+#### [6909.](../../../src/law/us-ca/LAB/6909.xml "LAB6909.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6909.)
 
 Nothing in this chapter shall apply to the operation of any train by a common carrier during times of strikes or walkouts, participated in by any of the employees mentioned in this chapter.
 
@@ -3960,7 +3960,7 @@ Nothing in this chapter shall apply to the operation of any train by a common ca
 
 <a id="sec-6910"></a>
 
-#### [6910.](../../../src/law/us-ca/LAB/6910.xml "LAB6910.193790")
+#### [6910.](../../../src/law/us-ca/LAB/6910.xml "LAB6910.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6910.)
 
 Nothing in this chapter shall apply to gasoline motor cars operated exclusively on branch lines or to trains of less than three cars propelled by electricity.
 
@@ -3974,7 +3974,7 @@ Nothing in this chapter shall apply to gasoline motor cars operated exclusively 
 
 <a id="sec-6950"></a>
 
-#### [6950.](../../../src/law/us-ca/LAB/6950.xml "LAB6950.193790")
+#### [6950.](../../../src/law/us-ca/LAB/6950.xml "LAB6950.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6950.)
 
 On any railroad train where the engine is accompanied by a tender of the Vanderbilt or similar type of construction and where the clearance between the overhang of the roof of the cab of the engine and the top of the tender accompanying the engine is less than twenty-eight inches, an opening not less than twenty-four inches square shall be cut out in the overhang of the roof of the cab, for the purpose of enabling an engineman with safety to go from the cab of the engine to the top of the tender.
 
@@ -3982,7 +3982,7 @@ On any railroad train where the engine is accompanied by a tender of the Vanderb
 
 <a id="sec-6951"></a>
 
-#### [6951.](../../../src/law/us-ca/LAB/6951.xml "LAB6951.19831092220")
+#### [6951.](../../../src/law/us-ca/LAB/6951.xml "LAB6951.19831092220") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6951.)
 
 Any railroad company operating a line in whole or in part within this state, or any receiver of any railroad, that fails to comply with any provision of section 6950 is guilty of a misdemeanor, punishable by a fine of not less than one hundred dollars (\$100) for each offense. Each day that such failure continues is a separate offense.
 
@@ -3990,7 +3990,7 @@ Any railroad company operating a line in whole or in part within this state, or 
 
 <a id="sec-6952"></a>
 
-#### [6952.](../../../src/law/us-ca/LAB/6952.xml "LAB6952.19831092221")
+#### [6952.](../../../src/law/us-ca/LAB/6952.xml "LAB6952.19831092221") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6952.)
 
 Every railroad company operating engines within any part of this state shall provide each engine cab with a substantial and safe handrail along the top on each side of the cab extending from the front to the rear of the cab. Every engine cab other than one having front windows of not less than 14 inches in width and 42 inches in height shall be provided and equipped with a substantial and safe footboard, of not less than one and one-half inches, projecting outward from each side of the cab level with the floor and extending from the front to the rear of the cab.
 
@@ -4002,7 +4002,7 @@ The provisions of this section shall not apply to any railroad company which iss
 
 <a id="sec-6953"></a>
 
-#### [6953.](../../../src/law/us-ca/LAB/6953.xml "LAB6953.1941292")
+#### [6953.](../../../src/law/us-ca/LAB/6953.xml "LAB6953.1941292") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6953.)
 
 Any electric car operated in interurban service and any electric locomotive shall be equipped exclusively with laminated safety glass in the compartment of the motorman or engineer, or if there is no compartment, the window in front of the motorman shall be so equipped, if the following conditions concur:
 
@@ -4016,7 +4016,7 @@ Any electric car operated in interurban service and any electric locomotive shal
 
 <a id="sec-6954"></a>
 
-#### [6954.](../../../src/law/us-ca/LAB/6954.xml "LAB6954.1941292")
+#### [6954.](../../../src/law/us-ca/LAB/6954.xml "LAB6954.1941292") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6954.)
 
 On and after the first day of September, 1946, it shall be unlawful to operate any electric car in interurban service or any electric locomotive which is not so equipped with laminated safety glass.
 
@@ -4024,7 +4024,7 @@ On and after the first day of September, 1946, it shall be unlawful to operate a
 
 <a id="sec-6955"></a>
 
-#### [6955.](../../../src/law/us-ca/LAB/6955.xml "LAB6955.1941292")
+#### [6955.](../../../src/law/us-ca/LAB/6955.xml "LAB6955.1941292") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6955.)
 
 Laminated safety glass is glass so treated or combined with other materials as to reduce, in comparison with ordinary sheet glass or plate glass, the likelihood of injury to persons, by objects from external sources, or by glass when the glass is cracked or broken.
 
@@ -4032,7 +4032,7 @@ Laminated safety glass is glass so treated or combined with other materials as t
 
 <a id="sec-6956"></a>
 
-#### [6956.](../../../src/law/us-ca/LAB/6956.xml "LAB6956.19831092222")
+#### [6956.](../../../src/law/us-ca/LAB/6956.xml "LAB6956.19831092222") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6956.)
 
 Any common carrier violating Sections 6953 or 6954 is guilty of a misdemeanor for each violation, punishable by a fine of not less than two hundred dollars (\$200) for each offense. Each day that any electric car is operated in interurban service or that any electric locomotive is operated, is a separate offense.
 
@@ -4046,7 +4046,7 @@ Any common carrier violating Sections 6953 or 6954 is guilty of a misdemeanor fo
 
 <a id="sec-7000"></a>
 
-#### [7000.](../../../src/law/us-ca/LAB/7000.xml "LAB7000.19391060")
+#### [7000.](../../../src/law/us-ca/LAB/7000.xml "LAB7000.19391060") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7000.)
 
 As used in this section “caboose” means a caboose forming a part of a train and occupied by employees or caretakers, or both.
 
@@ -4080,7 +4080,7 @@ This section shall not apply in any case of casualty, unavoidable accident, or a
 
 <a id="sec-7100"></a>
 
-##### [7100.](../../../src/law/us-ca/LAB/7100.xml "LAB7100.19701498")
+##### [7100.](../../../src/law/us-ca/LAB/7100.xml "LAB7100.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7100.)
 
 As used in this article, “building” means any multifloor building, other than structural steel framed building, more than two stories high in the course of construction.
 
@@ -4088,7 +4088,7 @@ As used in this article, “building” means any multifloor building, other tha
 
 <a id="sec-7101"></a>
 
-##### [7101.](../../../src/law/us-ca/LAB/7101.xml "LAB7101.19701498")
+##### [7101.](../../../src/law/us-ca/LAB/7101.xml "LAB7101.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7101.)
 
 Every building shall have the joists, beams, or girders of floors below the floor or level where any work is being done, or about to be done, covered with flooring laid close together, or with other suitable material to protect workmen engaged in such building from falling through joists or girders, and from falling substances, whereby life or safety is endangered.
 
@@ -4096,7 +4096,7 @@ Every building shall have the joists, beams, or girders of floors below the floo
 
 <a id="sec-7102"></a>
 
-##### [7102.](../../../src/law/us-ca/LAB/7102.xml "LAB7102.19701498")
+##### [7102.](../../../src/law/us-ca/LAB/7102.xml "LAB7102.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7102.)
 
 Every building which is of reinforced concrete construction, with reinforced concrete floors, shall have the floor filled in, either with forms or concrete, on each floor before the commencement of work upon the walls of the second floor above or the commencement of work upon the floor of the next floor above.
 
@@ -4104,7 +4104,7 @@ Every building which is of reinforced concrete construction, with reinforced con
 
 <a id="sec-7103"></a>
 
-##### [7103.](../../../src/law/us-ca/LAB/7103.xml "LAB7103.19701498")
+##### [7103.](../../../src/law/us-ca/LAB/7103.xml "LAB7103.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7103.)
 
 Every building having wooden floors other than a steel frame building shall have the underflooring, if double flooring is to be used, laid on each floor within the time prescribed above for reinforced concrete floors. Where single wooden floors are to be used, each floor shall be planked over within the time prescribed above for reinforced concrete floors.
 
@@ -4112,7 +4112,7 @@ Every building having wooden floors other than a steel frame building shall have
 
 <a id="sec-7104"></a>
 
-##### [7104.](../../../src/law/us-ca/LAB/7104.xml "LAB7104.19701498")
+##### [7104.](../../../src/law/us-ca/LAB/7104.xml "LAB7104.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7104.)
 
 If a span of a floor on a building exceeds 13 feet, an intermediate beam shall be used to support the temporary flooring, but spans not to exceed 16 feet may be covered by three-inch planks without an intermediate beam. The intermediate beam shall be of a sufficient strength to sustain a live load of 50 pounds per square foot of the area supported.
 
@@ -4120,7 +4120,7 @@ If a span of a floor on a building exceeds 13 feet, an intermediate beam shall b
 
 <a id="sec-7105"></a>
 
-##### [7105.](../../../src/law/us-ca/LAB/7105.xml "LAB7105.19701498")
+##### [7105.](../../../src/law/us-ca/LAB/7105.xml "LAB7105.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7105.)
 
 If building operations are suspended and the temporary flooring required by this article is removed, the building shall be replanked upon the resumption of work so that every man at work has a covered floor not more than two stories below.
 
@@ -4128,7 +4128,7 @@ If building operations are suspended and the temporary flooring required by this
 
 <a id="sec-7106"></a>
 
-##### [7106.](../../../src/law/us-ca/LAB/7106.xml "LAB7106.19701498")
+##### [7106.](../../../src/law/us-ca/LAB/7106.xml "LAB7106.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7106.)
 
 Where a building is being constructed in sections each section constitutes a building for the purpose of this article.
 
@@ -4136,7 +4136,7 @@ Where a building is being constructed in sections each section constitutes a bui
 
 <a id="sec-7107"></a>
 
-##### [7107.](../../../src/law/us-ca/LAB/7107.xml "LAB7107.19701498")
+##### [7107.](../../../src/law/us-ca/LAB/7107.xml "LAB7107.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7107.)
 
 Planked floors on buildings shall be tightly laid together of proper thickness, grade and span to carry the working load; such working load to be assumed as at least 25 pounds per square foot.
 
@@ -4144,7 +4144,7 @@ Planked floors on buildings shall be tightly laid together of proper thickness, 
 
 <a id="sec-7108"></a>
 
-##### [7108.](../../../src/law/us-ca/LAB/7108.xml "LAB7108.1980676")
+##### [7108.](../../../src/law/us-ca/LAB/7108.xml "LAB7108.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7108.)
 
 Safety belts and nets shall be required in accordance with Article 24 (commencing with Section 1669) of subchapter 4 of Chapter 4 of Part 1 of Title 8 of the California Administrative Code, Construction Safety Orders of the Division of Occupational Safety and Health.
 
@@ -4152,7 +4152,7 @@ Safety belts and nets shall be required in accordance with Article 24 (commencin
 
 <a id="sec-7109"></a>
 
-##### [7109.](../../../src/law/us-ca/LAB/7109.xml "LAB7109.19701498")
+##### [7109.](../../../src/law/us-ca/LAB/7109.xml "LAB7109.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7109.)
 
 No person shall proceed with any work assigned to or undertaken by him, or require or permit any other person to proceed with work assigned to or undertaken by either, unless the planking or nets required by this article are in place. Violation of this section is a misdemeanor.
 
@@ -4160,7 +4160,7 @@ No person shall proceed with any work assigned to or undertaken by him, or requi
 
 <a id="sec-7110"></a>
 
-##### [7110.](../../../src/law/us-ca/LAB/7110.xml "LAB7110.1980676")
+##### [7110.](../../../src/law/us-ca/LAB/7110.xml "LAB7110.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7110.)
 
 The Division of Occupational Safety and Health shall enforce this article.
 
@@ -4174,7 +4174,7 @@ The Division of Occupational Safety and Health shall enforce this article.
 
 <a id="sec-7150"></a>
 
-##### [7150.](../../../src/law/us-ca/LAB/7150.xml "LAB7150.193790")
+##### [7150.](../../../src/law/us-ca/LAB/7150.xml "LAB7150.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7150.)
 
 As used in this article, “scaffolding” includes scaffolding and staging.
 
@@ -4182,7 +4182,7 @@ As used in this article, “scaffolding” includes scaffolding and staging.
 
 <a id="sec-7151"></a>
 
-##### [7151.](../../../src/law/us-ca/LAB/7151.xml "LAB7151.1980676")
+##### [7151.](../../../src/law/us-ca/LAB/7151.xml "LAB7151.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7151.)
 
 If the working platform of any scaffolding swung or suspended from an overhead support is more than 10 feet above the ground, floor or area to which an employee on the scaffolding might fall, it shall have a safety rail of wood or other equally rigid material of adequate strength. The rail shall comply with the applicable orders of the Division of Occupational Safety and Health.
 
@@ -4192,7 +4192,7 @@ Suspended scaffolding shall be fastened so as to prevent the scaffolding from sw
 
 <a id="sec-7152"></a>
 
-##### [7152.](../../../src/law/us-ca/LAB/7152.xml "LAB7152.19819051")
+##### [7152.](../../../src/law/us-ca/LAB/7152.xml "LAB7152.19819051") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7152.)
 
 In addition to the duties imposed by any law regulating or relating to scaffolding, an employer who uses or permits the use of scaffolding described in [Section 7151][LAB 7151] in connection with construction, alteration, repairing, painting, cleaning or doing of any work upon any building or structure, shall:
 
@@ -4206,7 +4206,7 @@ The standards board may adopt occupational safety and health standards different
 
 <a id="sec-7153"></a>
 
-##### [7153.](../../../src/law/us-ca/LAB/7153.xml "LAB7153.1947700")
+##### [7153.](../../../src/law/us-ca/LAB/7153.xml "LAB7153.1947700") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7153.)
 
 Platforms or floors of such scaffolding shall be not less than 14 inches in width and shall be free from knots or fractures impairing their strength.
 
@@ -4214,7 +4214,7 @@ Platforms or floors of such scaffolding shall be not less than 14 inches in widt
 
 <a id="sec-7154.1"></a>
 
-##### [7154.1.](../../../src/law/us-ca/LAB/7154.1.xml "LAB7154.1.1943257")
+##### [7154.1.](../../../src/law/us-ca/LAB/7154.1.xml "LAB7154.1.1943257") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7154.1.)
 
 The use of lean-to scaffolds, sometimes known as jack scaffolds, as support for scaffolds is hereby prohibited.
 
@@ -4222,7 +4222,7 @@ The use of lean-to scaffolds, sometimes known as jack scaffolds, as support for 
 
 <a id="sec-7155"></a>
 
-##### [7155.](../../../src/law/us-ca/LAB/7155.xml "LAB7155.193790")
+##### [7155.](../../../src/law/us-ca/LAB/7155.xml "LAB7155.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7155.)
 
 Violation of any provision of section 7151 to 7154 inclusive is a misdemeanor.
 
@@ -4230,7 +4230,7 @@ Violation of any provision of section 7151 to 7154 inclusive is a misdemeanor.
 
 <a id="sec-7156"></a>
 
-##### [7156.](../../../src/law/us-ca/LAB/7156.xml "LAB7156.1980676")
+##### [7156.](../../../src/law/us-ca/LAB/7156.xml "LAB7156.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7156.)
 
 Any person employing or directing another to do or perform any labor in the construction, alteration, repairing, painting, or cleaning of any house, building, or structure within this state is guilty of a misdemeanor who does any of the following:
 
@@ -4244,7 +4244,7 @@ Any person employing or directing another to do or perform any labor in the cons
 
 <a id="sec-7157"></a>
 
-##### [7157.](../../../src/law/us-ca/LAB/7157.xml "LAB7157.19451431")
+##### [7157.](../../../src/law/us-ca/LAB/7157.xml "LAB7157.19451431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7157.)
 
 The division may make and enforce safety orders in the manner prescribed by law, to supplement and carry into effect the purposes and provisions of this article.
 
@@ -4252,7 +4252,7 @@ The division may make and enforce safety orders in the manner prescribed by law,
 
 <a id="sec-7158"></a>
 
-##### [7158.](../../../src/law/us-ca/LAB/7158.xml "LAB7158.19451431")
+##### [7158.](../../../src/law/us-ca/LAB/7158.xml "LAB7158.19451431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7158.)
 
 The division shall enforce the provisions of this article.
 
@@ -4266,7 +4266,7 @@ The division shall enforce the provisions of this article.
 
 <a id="sec-7200"></a>
 
-##### [7200.](../../../src/law/us-ca/LAB/7200.xml "LAB7200.193790")
+##### [7200.](../../../src/law/us-ca/LAB/7200.xml "LAB7200.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7200.)
 
 As used in this article:
 
@@ -4278,7 +4278,7 @@ As used in this article:
 
 <a id="sec-7201"></a>
 
-##### [7201.](../../../src/law/us-ca/LAB/7201.xml "LAB7201.193790")
+##### [7201.](../../../src/law/us-ca/LAB/7201.xml "LAB7201.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7201.)
 
 Every construction elevator used in buildings shall have a system of signals for the purpose of signaling the person operating or controlling the machinery which operates or controls the construction elevator.
 
@@ -4286,7 +4286,7 @@ Every construction elevator used in buildings shall have a system of signals for
 
 <a id="sec-7202"></a>
 
-##### [7202.](../../../src/law/us-ca/LAB/7202.xml "LAB7202.193790")
+##### [7202.](../../../src/law/us-ca/LAB/7202.xml "LAB7202.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7202.)
 
 The person in charge of a building shall appoint one or more persons to give such signals. Such person shall be selected from those most familiar with the work for which the construction elevator is being used. The signaling devices provided shall be protected against unauthorized or accidental operation.
 
@@ -4294,7 +4294,7 @@ The person in charge of a building shall appoint one or more persons to give suc
 
 <a id="sec-7203"></a>
 
-##### [7203.](../../../src/law/us-ca/LAB/7203.xml "LAB7203.19451431")
+##### [7203.](../../../src/law/us-ca/LAB/7203.xml "LAB7203.19451431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7203.)
 
 The board shall make, and may from time to time amend, general safety orders in the manner prescribed by law. Such orders shall specify and fix the nature and methods of signals and signaling devices and uniform signals to be used in this State under this article.
 
@@ -4302,7 +4302,7 @@ The board shall make, and may from time to time amend, general safety orders in 
 
 <a id="sec-7204"></a>
 
-##### [7204.](../../../src/law/us-ca/LAB/7204.xml "LAB7204.19451431")
+##### [7204.](../../../src/law/us-ca/LAB/7204.xml "LAB7204.19451431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7204.)
 
 The division shall inspect all construction elevators. If any part of the construction or system of signals used on a construction elevator is defective or endangers the lives of the persons working in the immediate vicinity of the construction elevator, the division shall direct the person in charge thereof to remedy such defect. Such construction elevator shall not be used again until the order of the division is complied with.
 
@@ -4310,7 +4310,7 @@ The division shall inspect all construction elevators. If any part of the constr
 
 <a id="sec-7205"></a>
 
-##### [7205.](../../../src/law/us-ca/LAB/7205.xml "LAB7205.19831092223")
+##### [7205.](../../../src/law/us-ca/LAB/7205.xml "LAB7205.19831092223") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7205.)
 
 Any person, or the agent or officer thereof, who violates any provision of this article is guilty of a misdemeanor, punishable by a fine of not less than one hundred dollars (\$100) and not more than one thousand dollars (\$1,000), or imprisonment in the county jail for not less than 30 days and not more than six months, or both.
 
@@ -4324,7 +4324,7 @@ Any person, or the agent or officer thereof, who violates any provision of this 
 
 <a id="sec-7250"></a>
 
-##### [7250.](../../../src/law/us-ca/LAB/7250.xml "LAB7250.19701498")
+##### [7250.](../../../src/law/us-ca/LAB/7250.xml "LAB7250.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7250.)
 
 As used in this article “building” means any multifloor structural steel framed building more than two stories high in the course of construction.
 
@@ -4332,7 +4332,7 @@ As used in this article “building” means any multifloor structural steel fra
 
 <a id="sec-7251"></a>
 
-##### [7251.](../../../src/law/us-ca/LAB/7251.xml "LAB7251.19701498")
+##### [7251.](../../../src/law/us-ca/LAB/7251.xml "LAB7251.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7251.)
 
 As defined above, these provisions shall apply to buildings erected in tiers or stories and shall not apply to steel framed buildings having large open spans or areas such as, mill buildings, gymnasiums, auditoriums, hangars, arenas, or stadiums.
 
@@ -4340,7 +4340,7 @@ As defined above, these provisions shall apply to buildings erected in tiers or 
 
 <a id="sec-7252"></a>
 
-##### [7252.](../../../src/law/us-ca/LAB/7252.xml "LAB7252.19701498")
+##### [7252.](../../../src/law/us-ca/LAB/7252.xml "LAB7252.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7252.)
 
 The derrick or working floor of every building shall be solidly decked over its entire surface except for access openings.
 
@@ -4348,7 +4348,7 @@ The derrick or working floor of every building shall be solidly decked over its 
 
 <a id="sec-7253"></a>
 
-##### [7253.](../../../src/law/us-ca/LAB/7253.xml "LAB7253.19701498")
+##### [7253.](../../../src/law/us-ca/LAB/7253.xml "LAB7253.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7253.)
 
 There shall be a tight and substantial temporary floor within two floors below and directly under that portion of each tier of beams on which erection, riveting, bolting, welding or painting is being done. For operations of short duration of exposure to falling, safety belts shall be required as set forth in [Section 7265][LAB 7265].
 
@@ -4356,7 +4356,7 @@ There shall be a tight and substantial temporary floor within two floors below a
 
 <a id="sec-7254"></a>
 
-##### [7254.](../../../src/law/us-ca/LAB/7254.xml "LAB7254.19701498")
+##### [7254.](../../../src/law/us-ca/LAB/7254.xml "LAB7254.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7254.)
 
 Temporary floors shall be wood planking of proper thickness, grade and span to carry the working load, but shall not be less than two inches thick, full size undressed.
 
@@ -4364,7 +4364,7 @@ Temporary floors shall be wood planking of proper thickness, grade and span to c
 
 <a id="sec-7255"></a>
 
-##### [7255.](../../../src/law/us-ca/LAB/7255.xml "LAB7255.19701498")
+##### [7255.](../../../src/law/us-ca/LAB/7255.xml "LAB7255.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7255.)
 
 Provision shall be made to secure temporary flooring against displacement by strong winds or other forces.
 
@@ -4372,7 +4372,7 @@ Provision shall be made to secure temporary flooring against displacement by str
 
 <a id="sec-7256"></a>
 
-##### [7256.](../../../src/law/us-ca/LAB/7256.xml "LAB7256.19701498")
+##### [7256.](../../../src/law/us-ca/LAB/7256.xml "LAB7256.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7256.)
 
 Planks shall extend a minimum of 12 inches beyond centerline of their supports at each end.
 
@@ -4380,7 +4380,7 @@ Planks shall extend a minimum of 12 inches beyond centerline of their supports a
 
 <a id="sec-7257"></a>
 
-##### [7257.](../../../src/law/us-ca/LAB/7257.xml "LAB7257.19701498")
+##### [7257.](../../../src/law/us-ca/LAB/7257.xml "LAB7257.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7257.)
 
 Wire mesh or plywood (exterior grade) shall be used to cover openings adjacent to columns where planks do not fit tightly.
 
@@ -4388,7 +4388,7 @@ Wire mesh or plywood (exterior grade) shall be used to cover openings adjacent t
 
 <a id="sec-7258"></a>
 
-##### [7258.](../../../src/law/us-ca/LAB/7258.xml "LAB7258.19701498")
+##### [7258.](../../../src/law/us-ca/LAB/7258.xml "LAB7258.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7258.)
 
 Metal decking where used in lieu of wood planking shall be of equivalent strength and shall be laid tightly and secured to prevent movement.
 
@@ -4396,7 +4396,7 @@ Metal decking where used in lieu of wood planking shall be of equivalent strengt
 
 <a id="sec-7259"></a>
 
-##### [7259.](../../../src/law/us-ca/LAB/7259.xml "LAB7259.19701498")
+##### [7259.](../../../src/law/us-ca/LAB/7259.xml "LAB7259.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7259.)
 
 Floor planks that are temporarily removed for any reason whatsoever shall be replaced as soon as work requiring their removal is completed or the open area shall be properly guarded.
 
@@ -4404,7 +4404,7 @@ Floor planks that are temporarily removed for any reason whatsoever shall be rep
 
 <a id="sec-7260"></a>
 
-##### [7260.](../../../src/law/us-ca/LAB/7260.xml "LAB7260.19701498")
+##### [7260.](../../../src/law/us-ca/LAB/7260.xml "LAB7260.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7260.)
 
 Prior to removal of temporary floor plank, employees shall be instructed by assigned supervision the steps to be taken to perform the work safely and in proper sequence.
 
@@ -4412,7 +4412,7 @@ Prior to removal of temporary floor plank, employees shall be instructed by assi
 
 <a id="sec-7261"></a>
 
-##### [7261.](../../../src/law/us-ca/LAB/7261.xml "LAB7261.19701498")
+##### [7261.](../../../src/law/us-ca/LAB/7261.xml "LAB7261.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7261.)
 
 When gathering and stacking temporary floor plank on a lower floor, in preparation for transferring such plank for use on an upper working floor, the steel erector’s personnel shall remove such plank successively, working toward the last panel of such floor, so that the work is always being done from the planked floor.
 
@@ -4420,7 +4420,7 @@ When gathering and stacking temporary floor plank on a lower floor, in preparati
 
 <a id="sec-7262"></a>
 
-##### [7262.](../../../src/law/us-ca/LAB/7262.xml "LAB7262.19701498")
+##### [7262.](../../../src/law/us-ca/LAB/7262.xml "LAB7262.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7262.)
 
 When gathering and stacking temporary floor planks from the last panel, the steel erector’s personnel assigned to such work shall be protected by safety belts with life lines attached to a catenary line or other substantial anchorage.
 
@@ -4428,7 +4428,7 @@ When gathering and stacking temporary floor planks from the last panel, the stee
 
 <a id="sec-7263"></a>
 
-##### [7263.](../../../src/law/us-ca/LAB/7263.xml "LAB7263.19701498")
+##### [7263.](../../../src/law/us-ca/LAB/7263.xml "LAB7263.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7263.)
 
 The sequence of erection, bolting, temporary guying, riveting and welding shall be such as to maintain the stability of the structural frame at all times during construction. This applies to the dead weight of the structure, plus weight and working reactions of all construction equipment placed thereon plus any external forces that may be applied.
 
@@ -4436,7 +4436,7 @@ The sequence of erection, bolting, temporary guying, riveting and welding shall 
 
 <a id="sec-7264"></a>
 
-##### [7264.](../../../src/law/us-ca/LAB/7264.xml "LAB7264.19701498")
+##### [7264.](../../../src/law/us-ca/LAB/7264.xml "LAB7264.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7264.)
 
 Where a building is being constructed in sections, each section constitutes a building as defined in [Section 7250][LAB 7250].
 
@@ -4444,7 +4444,7 @@ Where a building is being constructed in sections, each section constitutes a bu
 
 <a id="sec-7265"></a>
 
-##### [7265.](../../../src/law/us-ca/LAB/7265.xml "LAB7265.1980676")
+##### [7265.](../../../src/law/us-ca/LAB/7265.xml "LAB7265.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7265.)
 
 Safety belts and nets shall be required in accordance with Article 24 (commencing with Section 1669) of subchapter 4 of Chapter 4 of Part 1 of Title 8 of the California Administrative Code, Construction Safety Orders of the Division of Occupational Safety and Health.
 
@@ -4452,7 +4452,7 @@ Safety belts and nets shall be required in accordance with Article 24 (commencin
 
 <a id="sec-7266"></a>
 
-##### [7266.](../../../src/law/us-ca/LAB/7266.xml "LAB7266.19701498")
+##### [7266.](../../../src/law/us-ca/LAB/7266.xml "LAB7266.19701498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7266.)
 
 No person shall proceed with any work assigned to or undertaken by him, or require or permit any other person to proceed with work assigned to or undertaken by either, unless the planking or nets required by this article are in place. Violation of this section is a misdemeanor.
 
@@ -4460,7 +4460,7 @@ No person shall proceed with any work assigned to or undertaken by him, or requi
 
 <a id="sec-7267"></a>
 
-##### [7267.](../../../src/law/us-ca/LAB/7267.xml "LAB7267.1980676")
+##### [7267.](../../../src/law/us-ca/LAB/7267.xml "LAB7267.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7267.)
 
 The Division of Occupational Safety and Health shall enforce this article.
 
@@ -4474,7 +4474,7 @@ The Division of Occupational Safety and Health shall enforce this article.
 
 <a id="sec-7300"></a>
 
-#### [7300.](../../../src/law/us-ca/LAB/7300.xml "LAB7300.200211493")
+#### [7300.](../../../src/law/us-ca/LAB/7300.xml "LAB7300.200211493") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7300.)
 
 The Legislature finds and declares all of the following:
 
@@ -4488,7 +4488,7 @@ The Legislature finds and declares all of the following:
 
 <a id="sec-7300.1"></a>
 
-#### [7300.1.](../../../src/law/us-ca/LAB/7300.1.xml "LAB7300.1.20045031")
+#### [7300.1.](../../../src/law/us-ca/LAB/7300.1.xml "LAB7300.1.20045031") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7300.1.)
 
 As used in this chapter:
 
@@ -4542,7 +4542,7 @@ As used in this chapter:
 
 <a id="sec-7300.2"></a>
 
-#### [7300.2.](../../../src/law/us-ca/LAB/7300.2.xml "LAB7300.2.200211495")
+#### [7300.2.](../../../src/law/us-ca/LAB/7300.2.xml "LAB7300.2.200211495") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7300.2.)
 
 Except as provided in [Section 7300.3][LAB 7300.3], this chapter covers the design, erection, construction, installation, material alteration, inspection, testing, maintenance, repair, service, and operation of the following conveyances and their associated parts and hoistways:
 
@@ -4570,7 +4570,7 @@ Except as provided in [Section 7300.3][LAB 7300.3], this chapter covers the desi
 
 <a id="sec-7300.3"></a>
 
-#### [7300.3.](../../../src/law/us-ca/LAB/7300.3.xml "LAB7300.3.20045032")
+#### [7300.3.](../../../src/law/us-ca/LAB/7300.3.xml "LAB7300.3.20045032") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7300.3.)
 
 Equipment not covered by this chapter includes the following:
 
@@ -4602,7 +4602,7 @@ Equipment not covered by this chapter includes the following:
 
 <a id="sec-7300.4"></a>
 
-#### [7300.4.](../../../src/law/us-ca/LAB/7300.4.xml "LAB7300.4.20045033")
+#### [7300.4.](../../../src/law/us-ca/LAB/7300.4.xml "LAB7300.4.20045033") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7300.4.)
 
 This chapter does not apply to work that is not related to standards for conveyances that are (a) incorporated in codes promulgated by the American National Standards Institute or the American Society of Mechanical Engineers or (b) included in regulations of the division, in effect immediately prior to January 1, 2003, prescribing conveyance safety orders. Work exempted pursuant to this section includes, but is not limited to, routine nonmechanical maintenance, such as cleaning panels and changing light fixtures.
 
@@ -4610,7 +4610,7 @@ This chapter does not apply to work that is not related to standards for conveya
 
 <a id="sec-7301"></a>
 
-#### [7301.](../../../src/law/us-ca/LAB/7301.xml "LAB7301.200211498")
+#### [7301.](../../../src/law/us-ca/LAB/7301.xml "LAB7301.200211498") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7301.)
 
 No conveyance shall be operated in this state unless a permit for its operation is issued by or in behalf of the division, and unless the permit remains in effect and is kept posted conspicuously on the conveyance. Operation of a conveyance without a permit or failure to post the permit conspicuously shall constitute cause for the division to prohibit use of the conveyance, unless it can be shown that a request for issuance or renewal of a permit has been made and the request has not been acted upon by the division.
 
@@ -4618,7 +4618,7 @@ No conveyance shall be operated in this state unless a permit for its operation 
 
 <a id="sec-7301.1"></a>
 
-#### [7301.1.](../../../src/law/us-ca/LAB/7301.1.xml "LAB7301.1.20045034")
+#### [7301.1.](../../../src/law/us-ca/LAB/7301.1.xml "LAB7301.1.20045034") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7301.1.)
 
 (a) On and after June 30, 2003, no conveyance may be erected, constructed, installed, or materially altered, as defined by regulation of the division, unless a permit has been obtained from the division before the work is commenced. A copy of the permit shall be kept at the construction site at all times while the work is in progress and shall be made available for inspection upon request. This section shall not apply to platform lifts and stairway chairlifts installed in a private residence as provided in paragraph (2) or (3) of subdivision (a) of [Section 7317][LAB 7317].
 
@@ -4660,7 +4660,7 @@ No conveyance shall be operated in this state unless a permit for its operation 
 
 <a id="sec-7301.5"></a>
 
-#### [7301.5.](../../../src/law/us-ca/LAB/7301.5.xml "LAB7301.5.20045035")
+#### [7301.5.](../../../src/law/us-ca/LAB/7301.5.xml "LAB7301.5.20045035") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7301.5.)
 
 (a) The standards board shall adopt regulations pertaining to conveyances, including, but not limited to, conveyance emergency and signal devices, and the operation of conveyances under fire and other emergency conditions.
 
@@ -4672,7 +4672,7 @@ No conveyance shall be operated in this state unless a permit for its operation 
 
 <a id="sec-7302"></a>
 
-#### [7302.](../../../src/law/us-ca/LAB/7302.xml "LAB7302.2002114912")
+#### [7302.](../../../src/law/us-ca/LAB/7302.xml "LAB7302.2002114912") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7302.)
 
 The operation of a conveyance without a permit by any person owning or having the custody, management, or control of the operation of the conveyance, is a misdemeanor, punishable by a fine of not more than one thousand dollars (\$1,000), imprisonment in the county jail for not more than 10 days, or by both that fine and imprisonment. Each day of operation for each conveyance without a permit is a separate offense. Any person who has requested the issuance or renewal of a permit if the request has not been acted upon by the division may not be prosecuted for a violation of this section.
 
@@ -4680,7 +4680,7 @@ The operation of a conveyance without a permit by any person owning or having th
 
 <a id="sec-7302.1"></a>
 
-#### [7302.1.](../../../src/law/us-ca/LAB/7302.1.xml "LAB7302.1.2002114913")
+#### [7302.1.](../../../src/law/us-ca/LAB/7302.1.xml "LAB7302.1.2002114913") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7302.1.)
 
 (a) Any person who contracts for or authorizes the erection, construction, installation, or material alteration of a conveyance without a permit in violation of [Section 7301.1][LAB 7301.1] is guilty of a misdemeanor punishable by a fine of not more than seventy thousand dollars (\$70,000), imprisonment in the county jail for not more than one year, or by both that fine and imprisonment.
 
@@ -4690,7 +4690,7 @@ The operation of a conveyance without a permit by any person owning or having th
 
 <a id="sec-7302.2"></a>
 
-#### [7302.2.](../../../src/law/us-ca/LAB/7302.2.xml "LAB7302.2.2002114914")
+#### [7302.2.](../../../src/law/us-ca/LAB/7302.2.xml "LAB7302.2.2002114914") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7302.2.)
 
 The division may assess a civil penalty of not more than seventy thousand dollars (\$70,000) against any person, and against any employer or contractor, who contracts for or authorizes the erection, construction, installation, or material alteration of a conveyance without a permit issued pursuant to [Section 7301.1][LAB 7301.1].
 
@@ -4698,7 +4698,7 @@ The division may assess a civil penalty of not more than seventy thousand dollar
 
 <a id="sec-7303"></a>
 
-#### [7303.](../../../src/law/us-ca/LAB/7303.xml "LAB7303.2002114915")
+#### [7303.](../../../src/law/us-ca/LAB/7303.xml "LAB7303.2002114915") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7303.)
 
 (a) Whenever any conveyance is operated without a current valid permit issued pursuant to [Section 7304][LAB 7304], and is in a condition that its use is dangerous to the life or safety of any person, the division or any affected person may apply to the superior court of the county in which the conveyance is located for an injunction restraining the operation of the conveyance until the condition is corrected. Proof by certification of the division that a permit has not been issued, has expired, or has been revoked, together with the affidavit of any safety inspector of the division or other expert that the operation of the conveyance is dangerous to the life or safety of any person, is sufficient ground, in the discretion of the court, for the immediate granting of a temporary restraining order.
 
@@ -4710,7 +4710,7 @@ The division may assess a civil penalty of not more than seventy thousand dollar
 
 <a id="sec-7304"></a>
 
-#### [7304.](../../../src/law/us-ca/LAB/7304.xml "LAB7304.2004183265")
+#### [7304.](../../../src/law/us-ca/LAB/7304.xml "LAB7304.2004183265") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7304.)
 
 (a) Except as provided in subdivision (b), the division shall cause all conveyances to be inspected at least once each year. If a conveyance is found upon inspection to be in a safe condition for operation, a permit for operation for not longer than one year shall be issued by the division.
 
@@ -4720,7 +4720,7 @@ The division may assess a civil penalty of not more than seventy thousand dollar
 
 <a id="sec-7305"></a>
 
-#### [7305.](../../../src/law/us-ca/LAB/7305.xml "LAB7305.2002114917")
+#### [7305.](../../../src/law/us-ca/LAB/7305.xml "LAB7305.2002114917") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7305.)
 
 If inspection shows that a conveyance is in an unsafe condition, the division may issue a preliminary order requiring repairs or alterations to be made to the conveyance that are necessary to render it safe, and may prohibit its operation or use until the repairs or alterations are made or the unsafe conditions are removed.
 
@@ -4728,7 +4728,7 @@ If inspection shows that a conveyance is in an unsafe condition, the division ma
 
 <a id="sec-7306"></a>
 
-#### [7306.](../../../src/law/us-ca/LAB/7306.xml "LAB7306.2002114918")
+#### [7306.](../../../src/law/us-ca/LAB/7306.xml "LAB7306.2002114918") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7306.)
 
 Unless the preliminary order is complied with, a hearing before the division shall be allowed, upon request, at which the owner, operator, or other person in charge of the conveyance may appear and show cause why he or she should not comply with the order.
 
@@ -4736,7 +4736,7 @@ Unless the preliminary order is complied with, a hearing before the division sha
 
 <a id="sec-7307"></a>
 
-#### [7307.](../../../src/law/us-ca/LAB/7307.xml "LAB7307.2002114919")
+#### [7307.](../../../src/law/us-ca/LAB/7307.xml "LAB7307.2002114919") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7307.)
 
 (a) If it thereafter appears to the division that the conveyance is unsafe and that the requirements contained in the preliminary order should be complied with, or that other things should be done to make the conveyance safe, the division may order or confirm the withholding of the permit and may impose requirements as it deems proper for the repair or alteration of the conveyance or for the correction of the unsafe condition. The order may thereafter be reheard by the division or reviewed by the courts in the manner specified for safety orders by Part 1 (commencing with [Section 6300][LAB 6300]) of this division, and not otherwise.
 
@@ -4746,7 +4746,7 @@ Unless the preliminary order is complied with, a hearing before the division sha
 
 <a id="sec-7308"></a>
 
-#### [7308.](../../../src/law/us-ca/LAB/7308.xml "LAB7308.2002114920")
+#### [7308.](../../../src/law/us-ca/LAB/7308.xml "LAB7308.2002114920") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7308.)
 
 If the operation of a conveyance during the making of repairs or alterations is not immediately dangerous to the safety of persons, the division may issue a temporary permit for its operation for a period not to exceed 30 days during the making of repairs or alterations.
 
@@ -4754,7 +4754,7 @@ If the operation of a conveyance during the making of repairs or alterations is 
 
 <a id="sec-7309"></a>
 
-#### [7309.](../../../src/law/us-ca/LAB/7309.xml "LAB7309.19451431")
+#### [7309.](../../../src/law/us-ca/LAB/7309.xml "LAB7309.19451431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7309.)
 
 The division may cause the inspection herein provided for to be made either by its safety inspectors or by any qualified elevator inspector employed by an insurance company.
 
@@ -4762,7 +4762,7 @@ The division may cause the inspection herein provided for to be made either by i
 
 <a id="sec-7309.1"></a>
 
-#### [7309.1.](../../../src/law/us-ca/LAB/7309.1.xml "LAB7309.1.20045036")
+#### [7309.1.](../../../src/law/us-ca/LAB/7309.1.xml "LAB7309.1.20045036") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7309.1.)
 
 (a) On and after June 30, 2003, no conveyance subject to this chapter shall be reinspected by any person unless the person is a conveyance inspector employed by the division or certified as qualified by the division.
 
@@ -4772,7 +4772,7 @@ The division may cause the inspection herein provided for to be made either by i
 
 <a id="sec-7310"></a>
 
-#### [7310.](../../../src/law/us-ca/LAB/7310.xml "LAB7310.20045037")
+#### [7310.](../../../src/law/us-ca/LAB/7310.xml "LAB7310.20045037") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7310.)
 
 The division may also issue its permit or a permit may be issued on its behalf based upon a certificate of inspection issued by a conveyance inspector of any municipality, upon proof to the satisfaction of the division that the safety requirements of the municipality are equal to the minimum safety requirements for conveyances adopted by the board.
 
@@ -4780,7 +4780,7 @@ The division may also issue its permit or a permit may be issued on its behalf b
 
 <a id="sec-7311"></a>
 
-#### [7311.](../../../src/law/us-ca/LAB/7311.xml "LAB7311.20045038")
+#### [7311.](../../../src/law/us-ca/LAB/7311.xml "LAB7311.20045038") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7311.)
 
 All persons inspecting conveyances shall first secure from the division a certificate of competency to make those inspections. The division may determine the competency of any applicant for the certificate, either by examination or by other satisfactory proof of qualifications. The division may rescind at any time, upon good cause being shown therefor, and after hearing, if requested, any certificate of competency issued by it to a conveyance inspector.
 
@@ -4788,7 +4788,7 @@ All persons inspecting conveyances shall first secure from the division a certif
 
 <a id="sec-7311.1"></a>
 
-#### [7311.1.](../../../src/law/us-ca/LAB/7311.1.xml "LAB7311.1.20091961")
+#### [7311.1.](../../../src/law/us-ca/LAB/7311.1.xml "LAB7311.1.20091961") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7311.1.)
 
 (a) On and after June 30, 2003, no conveyance subject to this chapter shall be erected, constructed, installed, materially altered, tested, maintained, repaired, or serviced by any person, firm, or corporation unless the person, firm, or corporation is certified by the division as a certified qualified conveyance company. A copy of the certificate shall be kept at the site of the conveyance at all times while any work is in progress, and shall be made available for inspection upon request. However, certification under this section is not required for removing or dismantling conveyances that are destroyed as a result of the complete demolition of a secured building or structure or where the hoistway or wellway is demolished back to the basic support structure and no access is permitted that would endanger the safety of any person. This section does not apply to platform lifts and stairway chairlifts installed in a private residence as provided in paragraph (2) or (3) of subdivision (a) of [Section 7317][LAB 7317].
 
@@ -4818,7 +4818,7 @@ All persons inspecting conveyances shall first secure from the division a certif
 
 <a id="sec-7311.2"></a>
 
-#### [7311.2.](../../../src/law/us-ca/LAB/7311.2.xml "LAB7311.2.200450310")
+#### [7311.2.](../../../src/law/us-ca/LAB/7311.2.xml "LAB7311.2.200450310") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7311.2.)
 
 (a) On and after June 30, 2003, except as provided in subdivisions (b) and (c) of [Section 7301.5][LAB 7301.5], any person who, without supervision, erects, constructs, installs, alters, tests, maintains, services or repairs, removes, or dismantles any conveyance covered by this chapter, shall be certified as a certified competent conveyance mechanic by the division. This section does not apply to platform lifts and stairway chairlifts installed in a private residence as provided in paragraph (2) or (3) of subdivision (a) of [Section 7317][LAB 7317].
 
@@ -4846,7 +4846,7 @@ All persons inspecting conveyances shall first secure from the division a certif
 
 <a id="sec-7311.25"></a>
 
-#### [7311.25.](../../../src/law/us-ca/LAB/7311.25.xml "LAB7311.25.20091962")
+#### [7311.25.](../../../src/law/us-ca/LAB/7311.25.xml "LAB7311.25.20091962") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7311.25.)
 
 (a) The following meanings apply for purposes of this section:
 
@@ -4860,7 +4860,7 @@ All persons inspecting conveyances shall first secure from the division a certif
 
 <a id="sec-7311.3"></a>
 
-#### [7311.3.](../../../src/law/us-ca/LAB/7311.3.xml "LAB7311.3.200450311")
+#### [7311.3.](../../../src/law/us-ca/LAB/7311.3.xml "LAB7311.3.200450311") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7311.3.)
 
 (a) A certificate issued by the division to the certified qualified conveyance inspector, certified qualified conveyance company, or certified competent conveyance mechanic as set forth in Sections 7309.1, 7311.1, and 7311.2, shall have a term of two years. The fee for biennial renewal shall be established by the division in an amount sufficient to defray the division’s costs of administering this chapter.
 
@@ -4876,7 +4876,7 @@ All persons inspecting conveyances shall first secure from the division a certif
 
 <a id="sec-7311.4"></a>
 
-#### [7311.4.](../../../src/law/us-ca/LAB/7311.4.xml "LAB7311.4.201631196")
+#### [7311.4.](../../../src/law/us-ca/LAB/7311.4.xml "LAB7311.4.201631196") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7311.4.)
 
 (a) The division shall establish fees for initial and renewal applications for certification under this chapter as a certified qualified conveyance inspector, certified qualified conveyance company, or certified competent conveyance mechanic based upon the costs to the division of administering the certification and licensing program in this chapter, including the cost of developing and administering any tests as well as any costs related to continuing education, investigation, revocation, or other associated costs. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this chapter.
 
@@ -4886,7 +4886,7 @@ All persons inspecting conveyances shall first secure from the division a certif
 
 <a id="sec-7311.5"></a>
 
-#### [7311.5.](../../../src/law/us-ca/LAB/7311.5.xml "LAB7311.5.20064481")
+#### [7311.5.](../../../src/law/us-ca/LAB/7311.5.xml "LAB7311.5.20064481") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7311.5.)
 
 (a) A person, firm, or corporation that maintains and repairs solely special purpose personnel elevators on cranes that utilize a rack and pinion system in marine terminals as part of crane maintenance activities qualifies as a certified qualified conveyance company under [Section 7311.1][LAB 7311.1] if the individual qualifying individually or on behalf of the firm or corporation has five years’ work experience at a journeyperson level in the crane maintenance industry, including experience in the maintenance and repair of crane elevators. This experience shall be verified by a person, firm, or corporation in the business of maintaining and repairing cranes in marine terminals.
 
@@ -4920,7 +4920,7 @@ All persons inspecting conveyances shall first secure from the division a certif
 
 <a id="sec-7312"></a>
 
-#### [7312.](../../../src/law/us-ca/LAB/7312.xml "LAB7312.2002114928")
+#### [7312.](../../../src/law/us-ca/LAB/7312.xml "LAB7312.2002114928") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7312.)
 
 The division may at any time, upon good cause being shown therefor, and after notice and an opportunity to be heard, revoke any permit to operate a conveyance.
 
@@ -4928,7 +4928,7 @@ The division may at any time, upon good cause being shown therefor, and after no
 
 <a id="sec-7313"></a>
 
-#### [7313.](../../../src/law/us-ca/LAB/7313.xml "LAB7313.200450313")
+#### [7313.](../../../src/law/us-ca/LAB/7313.xml "LAB7313.200450313") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7313.)
 
 Each conveyance inspector shall, within 21 days after he or she makes an inspection, forward to the division on forms provided by it, a report of the inspection. Failure to comply with this section shall be grounds for the division to cancel his or her certificate.
 
@@ -4936,11 +4936,11 @@ Each conveyance inspector shall, within 21 days after he or she makes an inspect
 
 <a id="sec-7314"></a>
 
-#### [7314.](../../../src/law/us-ca/LAB/7314.xml "LAB7314.201631197")
+#### [7314.](../../../src/law/us-ca/LAB/7314.xml "LAB7314.201631197") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7314.)
 
 (a) The division shall, subject to subdivision (f), fix and collect fees for the inspection of conveyances as it determines to be necessary to cover the costs to the division of administering the inspection and permitting programs in this chapter, including fees for necessary subsequent inspections to determine if applicable safety orders have been complied with and for field consultations. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this chapter, including the costs related to regulatory development as required by [Section 7323][LAB 7323].
 
-(b) Notwithstanding [Section 6103 of the Government Code][GOV 6103], the division may collect the fees authorized by subdivision (a) from the state or any county, city, district, or other political subdivision.
+(b) Notwithstanding Section 6103 of the Government Code, the division may collect the fees authorized by subdivision (a) from the state or any county, city, district, or other political subdivision.
 
 (c) Whenever a person owning or having the custody, management, or operation of a conveyance fails to pay the fees required under this chapter within 60 days after the date of notification, he or she shall pay, in addition to the fees required under this chapter, a penalty fee equal to 100 percent of the fee. Failure to pay fees within 60 days after the date of notification constitutes cause for the division to prohibit use of the conveyance.
 
@@ -4958,7 +4958,7 @@ Each conveyance inspector shall, within 21 days after he or she makes an inspect
 
 <a id="sec-7315"></a>
 
-#### [7315.](../../../src/law/us-ca/LAB/7315.xml "LAB7315.201631198")
+#### [7315.](../../../src/law/us-ca/LAB/7315.xml "LAB7315.201631198") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7315.)
 
 Fees shall be paid before the issuance of any permit to operate a conveyance, but a temporary permit may be issued pending receipt of fee payment. The division shall not charge an inspection fee if an inspection has been made by an inspector of an insurance company or municipality who holds a certificate as a conveyance inspector and an inspection report is filed with the division within 21 days after inspection is made. The division may charge a fee for processing and issuing the permit to operate.
 
@@ -4966,7 +4966,7 @@ Fees shall be paid before the issuance of any permit to operate a conveyance, bu
 
 <a id="sec-7316"></a>
 
-#### [7316.](../../../src/law/us-ca/LAB/7316.xml "LAB7316.200450315")
+#### [7316.](../../../src/law/us-ca/LAB/7316.xml "LAB7316.200450315") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7316.)
 
 All fees collected by the division under this chapter shall be paid into the Elevator Safety Account which is hereby created for the administration of the division’s conveyance safety program. The division shall establish criteria upon which fee charges are based and prepare an annual report concerning revenues obtained and expenditures appropriated for the conveyance safety program. The division shall file the report with the Legislative Analyst, the Joint Legislative Audit Committee, and the Department of Finance.
 
@@ -4974,7 +4974,7 @@ All fees collected by the division under this chapter shall be paid into the Ele
 
 <a id="sec-7317"></a>
 
-#### [7317.](../../../src/law/us-ca/LAB/7317.xml "LAB7317.2002114933")
+#### [7317.](../../../src/law/us-ca/LAB/7317.xml "LAB7317.2002114933") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7317.)
 
 (a) Except as provided in subdivision (b), the following conveyances are exempt from this chapter:
 
@@ -4990,7 +4990,7 @@ All fees collected by the division under this chapter shall be paid into the Ele
 
 <a id="sec-7318"></a>
 
-#### [7318.](../../../src/law/us-ca/LAB/7318.xml "LAB7318.2002114934")
+#### [7318.](../../../src/law/us-ca/LAB/7318.xml "LAB7318.2002114934") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7318.)
 
 Nothing in this chapter limits the authority of the division to prescribe or enforce general or special safety orders.
 
@@ -4998,7 +4998,7 @@ Nothing in this chapter limits the authority of the division to prescribe or enf
 
 <a id="sec-7319"></a>
 
-#### [7319.](../../../src/law/us-ca/LAB/7319.xml "LAB7319.19831092224")
+#### [7319.](../../../src/law/us-ca/LAB/7319.xml "LAB7319.19831092224") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7319.)
 
 All elevators used for the carriage of passengers shall be provided with a suitable seat for the operator in charge. Failure to comply with this section is a misdemeanor punishable by a fine not exceeding fifty dollars (\$50) for each offense.
 
@@ -5006,7 +5006,7 @@ All elevators used for the carriage of passengers shall be provided with a suita
 
 <a id="sec-7320"></a>
 
-#### [7320.](../../../src/law/us-ca/LAB/7320.xml "LAB7320.2002114935")
+#### [7320.](../../../src/law/us-ca/LAB/7320.xml "LAB7320.2002114935") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7320.)
 
 The division may assess a civil penalty not to exceed one thousand dollars (\$1,000) against any person owning or having custody, management, or control of the operation of a conveyance, who operates the conveyance without a permit or who fails to conspicuously post the permit in the conveyance. No penalty shall be assessed against any person who has requested the issuance or renewal of a permit and the request has not been acted upon by the division.
 
@@ -5014,7 +5014,7 @@ The division may assess a civil penalty not to exceed one thousand dollars (\$1,
 
 <a id="sec-7321"></a>
 
-#### [7321.](../../../src/law/us-ca/LAB/7321.xml "LAB7321.2002114936")
+#### [7321.](../../../src/law/us-ca/LAB/7321.xml "LAB7321.2002114936") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7321.)
 
 (a) The division may assess a civil penalty not to exceed seventy thousand dollars (\$70,000) against any person owning or having custody, management, or control of the operation of a conveyance, who operates or permits the operation of the conveyance in a condition that is dangerous to the life or safety of any person, or who operates or permits the operation of the conveyance in violation of an order prohibiting use issued pursuant to [Section 7301][LAB 7301], 7305, or 7314.
 
@@ -5024,7 +5024,7 @@ The division may assess a civil penalty not to exceed one thousand dollars (\$1,
 
 <a id="sec-7321.5"></a>
 
-#### [7321.5.](../../../src/law/us-ca/LAB/7321.5.xml "LAB7321.5.2002114937")
+#### [7321.5.](../../../src/law/us-ca/LAB/7321.5.xml "LAB7321.5.2002114937") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7321.5.)
 
 The division shall enforce Sections 7320 and 7321 by issuance of a citation and notice of civil penalty in a manner consistent with Sections 6317 and 6319. Any person owning or having custody, management, or control of the operation of a conveyance who receives a citation and notice of civil penalty may appeal to the Occupational Safety and Health Appeals Board in a manner consistent with [Section 6319][LAB 6319].
 
@@ -5032,7 +5032,7 @@ The division shall enforce Sections 7320 and 7321 by issuance of a citation and 
 
 <a id="sec-7322"></a>
 
-#### [7322.](../../../src/law/us-ca/LAB/7322.xml "LAB7322.2002114938")
+#### [7322.](../../../src/law/us-ca/LAB/7322.xml "LAB7322.2002114938") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7322.)
 
 (a) Once an authorized representative of the division has issued an order prohibiting the use of a conveyance as specified in Sections 7301, 7305, 7314, or subdivision (b) of [Section 7321][LAB 7321], the person owning or having custody, management, or operation of the conveyance may contest the order and shall be granted, upon request, a hearing to review the validity of the order. The hearing shall be held no later than 10 working days following receipt of the request for hearing.
 
@@ -5044,15 +5044,15 @@ The division shall enforce Sections 7320 and 7321 by issuance of a citation and 
 
 <a id="sec-7323"></a>
 
-#### [7323.](../../../src/law/us-ca/LAB/7323.xml "LAB7323.2002114939")
+#### [7323.](../../../src/law/us-ca/LAB/7323.xml "LAB7323.2002114939") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7323.)
 
-The division shall propose to the standards board for review, and the standards board shall adopt, regulations for the equipment covered by this chapter. Not later than December 31, 2003, the division shall propose final rulemaking proposals to the standards board for review and adoption, which shall include provisions at least as effective as ASME A17.1, ASME A17.3, ASME A18.1, and ASCE 21, as in effect prior to September 30, 2002. Not later than nine months after the effective date of any revision or any substantive revision to any addendum to these codes, the division shall propose additional final rulemaking proposals to the standards board for review and adoption at least as effective as those in the revised code or addendum. The standards board shall notice the division’s final rulemaking proposals for public hearing within three months of their receipt and shall adopt the proposed regulations promptly and in accordance with subdivision (b) of [Section 11346.4 of the Government Code][GOV 11346.4].
+The division shall propose to the standards board for review, and the standards board shall adopt, regulations for the equipment covered by this chapter. Not later than December 31, 2003, the division shall propose final rulemaking proposals to the standards board for review and adoption, which shall include provisions at least as effective as ASME A17.1, ASME A17.3, ASME A18.1, and ASCE 21, as in effect prior to September 30, 2002. Not later than nine months after the effective date of any revision or any substantive revision to any addendum to these codes, the division shall propose additional final rulemaking proposals to the standards board for review and adoption at least as effective as those in the revised code or addendum. The standards board shall notice the division’s final rulemaking proposals for public hearing within three months of their receipt and shall adopt the proposed regulations promptly and in accordance with subdivision (b) of Section 11346.4 of the Government Code.
 
 <p class="history">Added by Stats. 2002, Ch. 1149, Sec. 39.   Effective January 1, 2003.</p>
 
 <a id="sec-7324"></a>
 
-#### [7324.](../../../src/law/us-ca/LAB/7324.xml "LAB7324.200450316")
+#### [7324.](../../../src/law/us-ca/LAB/7324.xml "LAB7324.200450316") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7324.)
 
 Individuals, firms, or companies certified as described in this chapter shall ensure that installation, service, and maintenance of conveyances are performed in compliance with the provisions contained in the State Fire Prevention and Building Code and with generally accepted standards referenced in that code.
 
@@ -5060,7 +5060,7 @@ Individuals, firms, or companies certified as described in this chapter shall en
 
 <a id="sec-7324.1"></a>
 
-#### [7324.1.](../../../src/law/us-ca/LAB/7324.1.xml "LAB7324.1.2002114941")
+#### [7324.1.](../../../src/law/us-ca/LAB/7324.1.xml "LAB7324.1.2002114941") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7324.1.)
 
 This chapter shall not be construed to relieve or lessen the responsibility or liability of any person, firm, or corporation owning, operating, controlling, maintaining, erecting, constructing, installing, altering, testing, or repairing any conveyance or other related mechanisms covered by this chapter for damages to any person or property caused by any defect therein.
 
@@ -5068,7 +5068,7 @@ This chapter shall not be construed to relieve or lessen the responsibility or l
 
 <a id="sec-7324.2"></a>
 
-#### [7324.2.](../../../src/law/us-ca/LAB/7324.2.xml "LAB7324.2.2002114942")
+#### [7324.2.](../../../src/law/us-ca/LAB/7324.2.xml "LAB7324.2.2002114942") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7324.2.)
 
 The provisions of this chapter added or amended by the act enacting this section shall not be applied retroactively. Equipment subject to this chapter shall be required to comply with the applicable standards in effect on the date of its installation or within the period determined by the board for compliance with ASME A17.3, whichever is more stringent.
 
@@ -5082,7 +5082,7 @@ The provisions of this chapter added or amended by the act enacting this section
 
 <a id="sec-7325"></a>
 
-#### [7325.](../../../src/law/us-ca/LAB/7325.xml "LAB7325.19451431")
+#### [7325.](../../../src/law/us-ca/LAB/7325.xml "LAB7325.19451431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7325.)
 
 “Building,” as used in this chapter, means any building three stories or more in height, and whether heretofore constructed or hereafter to be constructed, including commercial buildings of all types, office buildings, apartment houses, hotels and buildings used for manufacturing purposes, but excluding dwelling houses occupied by not more than three families, and excluding all buildings constructed with windows that may be, and are, entirely washed and cleaned from inside the building or from a sitting position on the window sill in the manner provided by safety orders issued, or which may be issued from time to time, by the division.
 
@@ -5090,15 +5090,15 @@ The provisions of this chapter added or amended by the act enacting this section
 
 <a id="sec-7326"></a>
 
-#### [7326.](../../../src/law/us-ca/LAB/7326.xml "LAB7326.19791152")
+#### [7326.](../../../src/law/us-ca/LAB/7326.xml "LAB7326.19791152") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7326.)
 
-There shall be securely attached to the outside window sills or frames of the window of any building, rings, bolts, lugs, fittings, or other devices to which may be fastened safety belts or other devices to be used, or which may hereafter be used by persons engaged in cleaning windows. The division shall, prior to the installation of any such bolts, lugs, rings, fittings, or other devices, approve such bolts, lugs, rings, fittings, or other devices as to their design, durability, and safety. Except as provided in [Section 18930 of the Health and Safety Code][HSC 18930], the division shall by appropriate rules and orders designate the manner in which said safety devices are to be attached, installed, and used.
+There shall be securely attached to the outside window sills or frames of the window of any building, rings, bolts, lugs, fittings, or other devices to which may be fastened safety belts or other devices to be used, or which may hereafter be used by persons engaged in cleaning windows. The division shall, prior to the installation of any such bolts, lugs, rings, fittings, or other devices, approve such bolts, lugs, rings, fittings, or other devices as to their design, durability, and safety. Except as provided in Section 18930 of the Health and Safety Code, the division shall by appropriate rules and orders designate the manner in which said safety devices are to be attached, installed, and used.
 
 <p class="history">Amended by Stats. 1979, Ch. 1152.</p>
 
 <a id="sec-7327"></a>
 
-#### [7327.](../../../src/law/us-ca/LAB/7327.xml "LAB7327.19451431")
+#### [7327.](../../../src/law/us-ca/LAB/7327.xml "LAB7327.19451431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7327.)
 
 In lieu of the safety devices enumerated in [Section 7326][LAB 7326], the division may approve the installation or use of any other devices or means which will effectively safeguard persons engaged in cleaning windows.
 
@@ -5106,7 +5106,7 @@ In lieu of the safety devices enumerated in [Section 7326][LAB 7326], the divisi
 
 <a id="sec-7328"></a>
 
-#### [7328.](../../../src/law/us-ca/LAB/7328.xml "LAB7328.1941544")
+#### [7328.](../../../src/law/us-ca/LAB/7328.xml "LAB7328.1941544") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7328.)
 
 Any person employing, directing or permitting another to do or perform any labor upon any windows which have not the safety devices as provided for in Sections 7326 and 7327 shall be guilty of a misdemeanor.
 
@@ -5114,7 +5114,7 @@ Any person employing, directing or permitting another to do or perform any labor
 
 <a id="sec-7329"></a>
 
-#### [7329.](../../../src/law/us-ca/LAB/7329.xml "LAB7329.1941544")
+#### [7329.](../../../src/law/us-ca/LAB/7329.xml "LAB7329.1941544") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7329.)
 
 Every person owning or entitled to possession, under any lease, sublease, or agreement for a longer period than one year, or under any renewal lease, sublease, or agreement for a period of less than one year, of any building heretofore constructed shall, within six months following the effective date of this chapter, install and provide the safety devices as provided for in this chapter, and thereafter maintain such safety devices in good condition. Any person failing to install or provide and maintain said safety devices as provided for in this chapter shall be guilty of a misdemeanor.
 
@@ -5122,7 +5122,7 @@ Every person owning or entitled to possession, under any lease, sublease, or agr
 
 <a id="sec-7330"></a>
 
-#### [7330.](../../../src/law/us-ca/LAB/7330.xml "LAB7330.1941544")
+#### [7330.](../../../src/law/us-ca/LAB/7330.xml "LAB7330.1941544") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7330.)
 
 Every person who fails to provide the safety devices as set forth in this chapter upon any building hereafter to be constructed, and who thereafter fails to maintain such devices in good condition, shall be guilty of a misdemeanor.
 
@@ -5130,7 +5130,7 @@ Every person who fails to provide the safety devices as set forth in this chapte
 
 <a id="sec-7331"></a>
 
-#### [7331.](../../../src/law/us-ca/LAB/7331.xml "LAB7331.19451431")
+#### [7331.](../../../src/law/us-ca/LAB/7331.xml "LAB7331.19451431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7331.)
 
 The division may make and enforce such safety orders and rules as it considers necessary and proper to carry into effect the purposes and provisions of this chapter.
 
@@ -5140,7 +5140,7 @@ The division shall give notice to the owner or person entitled to possession of 
 
 <a id="sec-7332"></a>
 
-#### [7332.](../../../src/law/us-ca/LAB/7332.xml "LAB7332.19451431")
+#### [7332.](../../../src/law/us-ca/LAB/7332.xml "LAB7332.19451431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7332.)
 
 The division shall enforce the provisions of this chapter.
 
@@ -5154,7 +5154,7 @@ The division shall enforce the provisions of this chapter.
 
 <a id="sec-7340"></a>
 
-#### [7340.](../../../src/law/us-ca/LAB/7340.xml "LAB7340.201631200")
+#### [7340.](../../../src/law/us-ca/LAB/7340.xml "LAB7340.201631200") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7340.)
 
 As used in this chapter:
 
@@ -5166,7 +5166,7 @@ As used in this chapter:
 
 <a id="sec-7341"></a>
 
-#### [7341.](../../../src/law/us-ca/LAB/7341.xml "LAB7341.201631201")
+#### [7341.](../../../src/law/us-ca/LAB/7341.xml "LAB7341.201631201") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7341.)
 
 A passenger tramway shall not be operated in any place in this state unless a permit for the operation of the tramway is issued by the division, and unless the permit remains in effect and is kept posted conspicuously in the main operating terminal of the tramway.
 
@@ -5174,7 +5174,7 @@ A passenger tramway shall not be operated in any place in this state unless a pe
 
 <a id="sec-7342"></a>
 
-#### [7342.](../../../src/law/us-ca/LAB/7342.xml "LAB7342.201631202")
+#### [7342.](../../../src/law/us-ca/LAB/7342.xml "LAB7342.201631202") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7342.)
 
 The operation of a passenger tramway by any person owning or having the custody, management, or operation thereof without a permit is a misdemeanor, and each day of operation without a permit is a separate offense. No prosecution shall be maintained where the issuance or renewal of a permit has been requested and remains unacted upon.
 
@@ -5182,7 +5182,7 @@ The operation of a passenger tramway by any person owning or having the custody,
 
 <a id="sec-7343"></a>
 
-#### [7343.](../../../src/law/us-ca/LAB/7343.xml "LAB7343.201631203")
+#### [7343.](../../../src/law/us-ca/LAB/7343.xml "LAB7343.201631203") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7343.)
 
 Whenever a passenger tramway in any place is being operated without the permit herein required, and is in such condition that its use is dangerous to the life or safety of any person, the division, or any person affected thereby, may apply to the superior court of the county in which the passenger tramway is located for an injunction restraining the operation of the passenger tramway until the condition is corrected. Proof by certification of the division that a permit has not been issued, together with the affidavit of any safety engineer of the division that the operation of the passenger tramway is dangerous to the life or safety of any person, is sufficient ground, in the discretion of the court, for the immediate granting of a temporary restraining order.
 
@@ -5190,7 +5190,7 @@ Whenever a passenger tramway in any place is being operated without the permit h
 
 <a id="sec-7344"></a>
 
-#### [7344.](../../../src/law/us-ca/LAB/7344.xml "LAB7344.201631204")
+#### [7344.](../../../src/law/us-ca/LAB/7344.xml "LAB7344.201631204") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7344.)
 
 (a) The division shall cause all passenger tramways to be inspected at least two times each year.
 
@@ -5202,7 +5202,7 @@ Whenever a passenger tramway in any place is being operated without the permit h
 
 <a id="sec-7345"></a>
 
-#### [7345.](../../../src/law/us-ca/LAB/7345.xml "LAB7345.201631205")
+#### [7345.](../../../src/law/us-ca/LAB/7345.xml "LAB7345.201631205") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7345.)
 
 If inspection shows a passenger tramway to be in an unsafe condition, the division may issue a preliminary order requiring repairs or alterations to be made to the passenger tramway that are necessary to render it safe, and may order the operation or use thereof discontinued until the repairs or alterations are made or the unsafe conditions are removed.
 
@@ -5210,7 +5210,7 @@ If inspection shows a passenger tramway to be in an unsafe condition, the divisi
 
 <a id="sec-7346"></a>
 
-#### [7346.](../../../src/law/us-ca/LAB/7346.xml "LAB7346.201631206")
+#### [7346.](../../../src/law/us-ca/LAB/7346.xml "LAB7346.201631206") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7346.)
 
 Unless the preliminary order is complied with, a hearing before the division shall be allowed, upon request, at which the owner, operator, or other person in charge of the passenger tramway may appear and show cause why he should not comply with the order.
 
@@ -5218,7 +5218,7 @@ Unless the preliminary order is complied with, a hearing before the division sha
 
 <a id="sec-7347"></a>
 
-#### [7347.](../../../src/law/us-ca/LAB/7347.xml "LAB7347.201631207")
+#### [7347.](../../../src/law/us-ca/LAB/7347.xml "LAB7347.201631207") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7347.)
 
 If it thereafter appears to the division that the passenger tramway is unsafe and that the requirements contained in the preliminary order should be complied with, or that other things should be done to make the passenger tramway safe, the division may order or confirm the withholding of the permit and may make requirements as it determines to be proper for its repair or alteration or for the correction of the unsafe condition. The order may thereafter be reheard by the division or reviewed by the courts only in the manner specified for safety orders by Part 1 (commencing with [Section 6300][LAB 6300]).
 
@@ -5226,7 +5226,7 @@ If it thereafter appears to the division that the passenger tramway is unsafe an
 
 <a id="sec-7348"></a>
 
-#### [7348.](../../../src/law/us-ca/LAB/7348.xml "LAB7348.201631208")
+#### [7348.](../../../src/law/us-ca/LAB/7348.xml "LAB7348.201631208") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7348.)
 
 If the operation of a passenger tramway during the making of repairs or alterations is not immediately dangerous to the safety of employees or others, the division may issue a temporary permit for the operation of the tramway for a term not to exceed 30 days during the making of repairs or alterations.
 
@@ -5234,7 +5234,7 @@ If the operation of a passenger tramway during the making of repairs or alterati
 
 <a id="sec-7349"></a>
 
-#### [7349.](../../../src/law/us-ca/LAB/7349.xml "LAB7349.1974863")
+#### [7349.](../../../src/law/us-ca/LAB/7349.xml "LAB7349.1974863") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7349.)
 
 The inspection herein provided for shall be made by a division safety engineer or, on ski lifts, by a certified tramway inspector qualified under [Section 7354.5][LAB 7354.5] and employed by a licensed insurance company. A temporary permit for operation may be issued by a division engineer or by the qualified insurance inspector, on a form furnished by the division, under conditions of Sections 7348 and 7351.
 
@@ -5242,9 +5242,9 @@ The inspection herein provided for shall be made by a division safety engineer o
 
 <a id="sec-7350"></a>
 
-#### [7350.](../../../src/law/us-ca/LAB/7350.xml "LAB7350.201631209")
+#### [7350.](../../../src/law/us-ca/LAB/7350.xml "LAB7350.201631209") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7350.)
 
-(a) The division shall fix and collect fees for the inspection of passenger tramways as it deems necessary to cover the costs of the division in administering this chapter. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this chapter. The division shall not charge an inspection fee for inspections performed by certified insurance inspectors, but may charge a fee for processing the permit when issued by the division as a result of the inspection. Notwithstanding [Section 6103 of the Government Code][GOV 6103], the division may collect the fees authorized by this section from the state or any county, city, district, or other political subdivision.
+(a) The division shall fix and collect fees for the inspection of passenger tramways as it deems necessary to cover the costs of the division in administering this chapter. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this chapter. The division shall not charge an inspection fee for inspections performed by certified insurance inspectors, but may charge a fee for processing the permit when issued by the division as a result of the inspection. Notwithstanding Section 6103 of the Government Code, the division may collect the fees authorized by this section from the state or any county, city, district, or other political subdivision.
 
 (b) Whenever a person owning or having custody, management, or operation of a passenger tramway fails to pay any fee required under this chapter within 60 days after the date of notification by the division, the division shall assess a penalty fee equal to 100 percent of the initial fee. For purposes of this section, the date of the invoice fixing the fee shall be considered the date of notification.
 
@@ -5252,7 +5252,7 @@ The inspection herein provided for shall be made by a division safety engineer o
 
 <a id="sec-7351"></a>
 
-#### [7351.](../../../src/law/us-ca/LAB/7351.xml "LAB7351.201631210")
+#### [7351.](../../../src/law/us-ca/LAB/7351.xml "LAB7351.201631210") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7351.)
 
 Fees shall be paid before issuance of a permit to operate a passenger tramway, except that the division, at its own discretion, may issue a temporary operating permit not to exceed 30 days, pending receipt of payment of fees.
 
@@ -5260,7 +5260,7 @@ Fees shall be paid before issuance of a permit to operate a passenger tramway, e
 
 <a id="sec-7352"></a>
 
-#### [7352.](../../../src/law/us-ca/LAB/7352.xml "LAB7352.201631211")
+#### [7352.](../../../src/law/us-ca/LAB/7352.xml "LAB7352.201631211") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7352.)
 
 (a) All fees collected by the division under this chapter shall be deposited into the Occupational Safety and Health Fund to support the division’s passenger tramway inspection program.
 
@@ -5270,7 +5270,7 @@ Fees shall be paid before issuance of a permit to operate a passenger tramway, e
 
 <a id="sec-7353"></a>
 
-#### [7353.](../../../src/law/us-ca/LAB/7353.xml "LAB7353.201631212")
+#### [7353.](../../../src/law/us-ca/LAB/7353.xml "LAB7353.201631212") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7353.)
 
 (a) A passenger tramway shall not be constructed or altered until the plans and design information have been properly certified to the division by an engineer qualified under the Professional Engineers Act (Chapter 7 (commencing with [Section 6700][LAB 6700]) of Division 3 of the Business and Professions Code).
 
@@ -5280,7 +5280,7 @@ Fees shall be paid before issuance of a permit to operate a passenger tramway, e
 
 <a id="sec-7354"></a>
 
-#### [7354.](../../../src/law/us-ca/LAB/7354.xml "LAB7354.201631213")
+#### [7354.](../../../src/law/us-ca/LAB/7354.xml "LAB7354.201631213") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7354.)
 
 The division shall not issue an operating permit to operate a passenger tramway until it receives certification in writing by an engineer qualified under the Professional Engineers Act (Chapter 7 (commencing with [Section 6700][LAB 6700]) of Division 3 of the Business and Professions Code) that the erection work on the tramway has been completed in accordance with the design and erection plans for the tramway.
 
@@ -5288,7 +5288,7 @@ The division shall not issue an operating permit to operate a passenger tramway 
 
 <a id="sec-7354.5"></a>
 
-#### [7354.5.](../../../src/law/us-ca/LAB/7354.5.xml "LAB7354.5.201631214")
+#### [7354.5.](../../../src/law/us-ca/LAB/7354.5.xml "LAB7354.5.201631214") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7354.5.)
 
 (a) Notwithstanding any other provision of this chapter, in any case in which an insurer admitted to transact insurance in this state has inspected or caused to be inspected, by a qualified, licensed professional engineer registered in California pursuant to Chapter 7 (commencing with [Section 6700][LAB 6700]) of Division 3 of the Business and Professions Code, any passenger tramway used as a ski lift, the division may, if it finds those inspections were made according to subdivisions (a) and (b) of [Section 7344][LAB 7344], accept the inspections in lieu of any other inspections for that year, except that the initial inspection of a new ski lift or of a major alteration to an existing ski lift shall be performed by a division safety engineer. A private inspector shall, before commencing his or her duties therein, secure from the division a certificate of competency to make inspections. The division may determine the competency of any applicant for a certificate, either by examination or by other satisfactory proof of qualification.
 
@@ -5298,7 +5298,7 @@ The division shall not issue an operating permit to operate a passenger tramway 
 
 <a id="sec-7355"></a>
 
-#### [7355.](../../../src/law/us-ca/LAB/7355.xml "LAB7355.19651047")
+#### [7355.](../../../src/law/us-ca/LAB/7355.xml "LAB7355.19651047") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7355.)
 
 Nothing in the foregoing sections of this chapter shall limit the authority of the division to prescribe or enforce general or special safety orders.
 
@@ -5306,7 +5306,7 @@ Nothing in the foregoing sections of this chapter shall limit the authority of t
 
 <a id="sec-7356"></a>
 
-#### [7356.](../../../src/law/us-ca/LAB/7356.xml "LAB7356.201631215")
+#### [7356.](../../../src/law/us-ca/LAB/7356.xml "LAB7356.201631215") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7356.)
 
 The division shall, under the authority of [Section 7355][LAB 7355], promulgate and cause to be published safety orders directing each owner or operator of a passenger tramway to report to the division each known incident where the maintenance, operation, or use of the tramway results in injury to any person, unless the injury does not require medical service other than ordinary first aid treatment.
 
@@ -5314,7 +5314,7 @@ The division shall, under the authority of [Section 7355][LAB 7355], promulgate 
 
 <a id="sec-7357"></a>
 
-#### [7357.](../../../src/law/us-ca/LAB/7357.xml "LAB7357.201631216")
+#### [7357.](../../../src/law/us-ca/LAB/7357.xml "LAB7357.201631216") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7357.)
 
 The division shall establish standards for the qualification of persons engaged in the operation of passenger tramways, whether as employees or otherwise. The standards shall be consistent with the general objective of this chapter in providing for the safety of members of the public who use passenger tramways and those engaged in their operation.
 
@@ -5322,7 +5322,7 @@ The division shall establish standards for the qualification of persons engaged 
 
 <a id="sec-7358"></a>
 
-#### [7358.](../../../src/law/us-ca/LAB/7358.xml "LAB7358.20231332")
+#### [7358.](../../../src/law/us-ca/LAB/7358.xml "LAB7358.20231332") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7358.)
 
 (a) The division shall formulate and propose rules and regulations for adoption by the Occupational Safety and Health Standards Board for the safe design, manufacture, installation, repair, maintenance, use, operation, and inspection of all passenger tramways as the division finds necessary for the protection of the general public using passenger tramways.
 
@@ -5346,7 +5346,7 @@ The division shall establish standards for the qualification of persons engaged 
 
 <a id="sec-7370"></a>
 
-##### [7370.](../../../src/law/us-ca/LAB/7370.xml "LAB7370.199010331")
+##### [7370.](../../../src/law/us-ca/LAB/7370.xml "LAB7370.199010331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7370.)
 
 (a) The Legislature finds and declares that recent statewide spot inspections of cranes have uncovered a pattern of numerous safety violations so serious and pervasive that safety inspections shall be a continuing priority with regard to all tower cranes in the state.
 
@@ -5354,7 +5354,7 @@ The division shall establish standards for the qualification of persons engaged 
 
 <a id="sec-7371"></a>
 
-##### [7371.](../../../src/law/us-ca/LAB/7371.xml "LAB7371.19922541")
+##### [7371.](../../../src/law/us-ca/LAB/7371.xml "LAB7371.19922541") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7371.)
 
 As used in this chapter, the following definitions shall apply:
 
@@ -5374,7 +5374,7 @@ As used in this chapter, the following definitions shall apply:
 
 <a id="sec-7372"></a>
 
-##### [7372.](../../../src/law/us-ca/LAB/7372.xml "LAB7372.199010331")
+##### [7372.](../../../src/law/us-ca/LAB/7372.xml "LAB7372.199010331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7372.)
 
 (a) The division shall employ safety engineers trained to inspect tower cranes.
 
@@ -5390,7 +5390,7 @@ As used in this chapter, the following definitions shall apply:
 
 <a id="sec-7373"></a>
 
-##### [7373.](../../../src/law/us-ca/LAB/7373.xml "LAB7373.201631217")
+##### [7373.](../../../src/law/us-ca/LAB/7373.xml "LAB7373.201631217") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7373.)
 
 (a) A tower crane shall not be operated at any worksite unless an employer obtains a permit from the division. The division shall conduct an investigation for purposes of issuing a permit in an expeditious manner. If the division does not issue a permit within 10 days after being requested to do so by a crane employer, the crane employer may operate the crane without a permit.
 
@@ -5404,7 +5404,7 @@ As used in this chapter, the following definitions shall apply:
 
 <a id="sec-7374"></a>
 
-##### [7374.](../../../src/law/us-ca/LAB/7374.xml "LAB7374.199010331")
+##### [7374.](../../../src/law/us-ca/LAB/7374.xml "LAB7374.199010331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7374.)
 
 (a) The division may suspend or revoke the permit of a crane where the employer engages in gross negligence, gross incompetence, or willful or repeated disregard of any occupational safety standard or order involving the crane.
 
@@ -5420,7 +5420,7 @@ As used in this chapter, the following definitions shall apply:
 
 <a id="sec-7375"></a>
 
-##### [7375.](../../../src/law/us-ca/LAB/7375.xml "LAB7375.19946041")
+##### [7375.](../../../src/law/us-ca/LAB/7375.xml "LAB7375.19946041") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7375.)
 
 (a) The division shall adopt regulations for the certification of all cranes and derricks used in lifting service, exceeding three tons rated capacity. Tower cranes shall be certified annually and whenever they are erected on a new site.
 
@@ -5440,7 +5440,7 @@ As used in this chapter, the following definitions shall apply:
 
 <a id="sec-7376"></a>
 
-##### [7376.](../../../src/law/us-ca/LAB/7376.xml "LAB7376.199010331")
+##### [7376.](../../../src/law/us-ca/LAB/7376.xml "LAB7376.199010331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7376.)
 
 (a) The division shall suspend or revoke a license to certify for the following reasons:
 
@@ -5458,7 +5458,7 @@ As used in this chapter, the following definitions shall apply:
 
 <a id="sec-7377"></a>
 
-##### [7377.](../../../src/law/us-ca/LAB/7377.xml "LAB7377.199010331")
+##### [7377.](../../../src/law/us-ca/LAB/7377.xml "LAB7377.199010331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7377.)
 
 Revocation of a license to certify may be appealed to the Director of Industrial Relations.
 
@@ -5466,7 +5466,7 @@ Revocation of a license to certify may be appealed to the Director of Industrial
 
 <a id="sec-7378"></a>
 
-##### [7378.](../../../src/law/us-ca/LAB/7378.xml "LAB7378.199010331")
+##### [7378.](../../../src/law/us-ca/LAB/7378.xml "LAB7378.199010331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7378.)
 
 A licensed certifier who fraudulently certifies that a crane is in compliance with the criteria established by the division under subdivision (a) of [Section 7375][LAB 7375] is guilty of a misdemeanor punishable by imprisonment in the county jail for a period not to exceed six months, or by a fine not to exceed one thousand dollars (\$1,000), or both.
 
@@ -5474,7 +5474,7 @@ A licensed certifier who fraudulently certifies that a crane is in compliance wi
 
 <a id="sec-7379"></a>
 
-##### [7379.](../../../src/law/us-ca/LAB/7379.xml "LAB7379.199010331")
+##### [7379.](../../../src/law/us-ca/LAB/7379.xml "LAB7379.199010331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7379.)
 
 It shall be a misdemeanor for an individual to engage in the certification of a crane as specified in this chapter if that individual is not licensed pursuant to this chapter. Any violation of this section shall be punishable by imprisonment in the county jail for a period not to exceed six months, or by a fine not to exceed one thousand dollars (\$1,000), or both.
 
@@ -5482,7 +5482,7 @@ It shall be a misdemeanor for an individual to engage in the certification of a 
 
 <a id="sec-7380"></a>
 
-##### [7380.](../../../src/law/us-ca/LAB/7380.xml "LAB7380.201631219")
+##### [7380.](../../../src/law/us-ca/LAB/7380.xml "LAB7380.201631219") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7380.)
 
 (a) The division shall set fees for the examination and licensing of crane certifiers as necessary to cover the costs of administering this article. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this article.
 
@@ -5492,7 +5492,7 @@ It shall be a misdemeanor for an individual to engage in the certification of a 
 
 <a id="sec-7381"></a>
 
-##### [7381.](../../../src/law/us-ca/LAB/7381.xml "LAB7381.20172834")
+##### [7381.](../../../src/law/us-ca/LAB/7381.xml "LAB7381.20172834") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7381.)
 
 (a) Notwithstanding Sections 6319 and 6425, if serious injury or death is caused by any serious or willful repeated violation of a crane standard, order, or special order, or by any failure to correct a serious violation of a crane standard, order, or special order within the time specified for its correction, the employer shall be assessed a civil penalty in an amount equal to double the maximum penalty allowable for each violation contributing to the injury or death.
 
@@ -5502,7 +5502,7 @@ It shall be a misdemeanor for an individual to engage in the certification of a 
 
 <a id="sec-7382"></a>
 
-##### [7382.](../../../src/law/us-ca/LAB/7382.xml "LAB7382.199010331")
+##### [7382.](../../../src/law/us-ca/LAB/7382.xml "LAB7382.199010331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7382.)
 
 No person shall install or dismantle a tower crane, or increase the height of a crane, known in the construction trade as “jumping or climbing a crane,” without a safety representative of the crane manufacturer, distributor, or a representative of a licensed crane certifier being present on site for consultation during the procedure. The standards board shall adopt a regulation making failure to provide the designated safety representative a serious violation of a safety order. Local governmental entities may restrict the hours during which these procedures may be performed.
 
@@ -5510,7 +5510,7 @@ No person shall install or dismantle a tower crane, or increase the height of a 
 
 <a id="sec-7383"></a>
 
-##### [7383.](../../../src/law/us-ca/LAB/7383.xml "LAB7383.199010331")
+##### [7383.](../../../src/law/us-ca/LAB/7383.xml "LAB7383.199010331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7383.)
 
 (a) The division shall require all crane employers to disclose all of their previous business identities within the previous 10 years. The disclosure shall be made to the division on forms provided by the division. The division shall maintain the confidentiality of this information.
 
@@ -5524,7 +5524,7 @@ No person shall install or dismantle a tower crane, or increase the height of a 
 
 <a id="sec-7384"></a>
 
-##### [7384.](../../../src/law/us-ca/LAB/7384.xml "LAB7384.2006538494")
+##### [7384.](../../../src/law/us-ca/LAB/7384.xml "LAB7384.2006538494") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7384.)
 
 The division shall prepare an annual report concerning revenues obtained from all funding sources and expenditures. The division shall file the report with the Legislative Analyst, the Joint Legislative Audit Committee, the Department of Finance, and the appropriate policy committees of the Legislature.
 
@@ -5544,7 +5544,7 @@ The division shall prepare an annual report concerning revenues obtained from al
 
 <a id="sec-7500"></a>
 
-#### [7500.](../../../src/law/us-ca/LAB/7500.xml "LAB7500.193790")
+#### [7500.](../../../src/law/us-ca/LAB/7500.xml "LAB7500.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7500.)
 
 In all mines operated in the State where a depth of more than five hundred feet underground has been reached, a telephone system shall be established, equipped and maintained by the owners or lessees of the mine with stations at each working level below the depth aforesaid, communicating with a station on the surface of the mine.
 
@@ -5552,7 +5552,7 @@ In all mines operated in the State where a depth of more than five hundred feet 
 
 <a id="sec-7501"></a>
 
-#### [7501.](../../../src/law/us-ca/LAB/7501.xml "LAB7501.193790")
+#### [7501.](../../../src/law/us-ca/LAB/7501.xml "LAB7501.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7501.)
 
 The failure or refusal of any owner or lessee to install or maintain such telephone system is a misdemeanor.
 
@@ -5566,7 +5566,7 @@ The failure or refusal of any owner or lessee to install or maintain such teleph
 
 <a id="sec-7600"></a>
 
-### [7600.](../../../src/law/us-ca/LAB/7600.xml "LAB7600.19711748")
+### [7600.](../../../src/law/us-ca/LAB/7600.xml "LAB7600.19711748") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7600.)
 
 Every person who is engaged in the business of loading or unloading ships or vessels, or who is authorized or contracts to load or unload a ship or vessel, or who is in charge of a ship or vessel while it is being loaded or unloaded, and such ship or vessel has a carrying capacity of 50 tons or greater, shall employ and supply upon every ship or vessel while being loaded or unloaded, a person over the age of 18 years to act as signalman or hatch-tender whose sole duty it shall be to observe the operations of loading or unloading of each working hatch on such ship or vessel, and to warn all persons engaged in the operation of loading or unloading of any possibility of injury to any of the articles of which the cargo is composed, or of danger to any person in or about the ship or vessel while it is being loaded or unloaded.
 
@@ -5574,7 +5574,7 @@ Every person who is engaged in the business of loading or unloading ships or ves
 
 <a id="sec-7601"></a>
 
-### [7601.](../../../src/law/us-ca/LAB/7601.xml "LAB7601.1967398")
+### [7601.](../../../src/law/us-ca/LAB/7601.xml "LAB7601.1967398") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7601.)
 
 Handtrucks shall be maintained in a safe condition by the employer. Handles shall be maintained free of hazardous burrs, splinters, cracks or splits.
 
@@ -5582,7 +5582,7 @@ Handtrucks shall be maintained in a safe condition by the employer. Handles shal
 
 <a id="sec-7602"></a>
 
-### [7602.](../../../src/law/us-ca/LAB/7602.xml "LAB7602.1967398")
+### [7602.](../../../src/law/us-ca/LAB/7602.xml "LAB7602.1967398") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7602.)
 
 Handtools shall be kept in good condition and be safely stored by the employer. Unsafe handtools shall not be used.
 
@@ -5590,7 +5590,7 @@ Handtools shall be kept in good condition and be safely stored by the employer. 
 
 <a id="sec-7603"></a>
 
-### [7603.](../../../src/law/us-ca/LAB/7603.xml "LAB7603.1967398")
+### [7603.](../../../src/law/us-ca/LAB/7603.xml "LAB7603.1967398") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7603.)
 
 The maximum weight of materials stored on building floors or load-carrying platforms, except those built directly on the ground, shall not exceed their safe carrying capacity.
 
@@ -5600,7 +5600,7 @@ Material, when stored, shall be piled, stacked, or racked in a manner designed t
 
 <a id="sec-7604"></a>
 
-### [7604.](../../../src/law/us-ca/LAB/7604.xml "LAB7604.1967398")
+### [7604.](../../../src/law/us-ca/LAB/7604.xml "LAB7604.1967398") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7604.)
 
 Adequate and substantial bull rails, stringer rails or curbs shall be installed at the waterside of all flush aprons on such wharves, docks or piers as are in active service for movement of cargo therefrom to vessels. This section shall not apply to any pier designed with depressed spur tracks on at least one side, on which cargo is worked between rail cars and ships but not in the narrow wharf area between depressed tracks and pier edge.
 
@@ -5608,7 +5608,7 @@ Adequate and substantial bull rails, stringer rails or curbs shall be installed 
 
 <a id="sec-7605"></a>
 
-### [7605.](../../../src/law/us-ca/LAB/7605.xml "LAB7605.1967398")
+### [7605.](../../../src/law/us-ca/LAB/7605.xml "LAB7605.1967398") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7605.)
 
 The employer shall require that tools, machinery, gear and other equipment subject to wear be inspected at adequate intervals and unsafe conditions corrected. If tools, machinery, gear or equipment are found to be defective or otherwise unsafe, employees shall report the same to the person in charge of work who shall have it discarded, marked and so placed that it cannot be used again until made safe.
 
@@ -5616,7 +5616,7 @@ The employer shall require that tools, machinery, gear and other equipment subje
 
 <a id="sec-7606"></a>
 
-### [7606.](../../../src/law/us-ca/LAB/7606.xml "LAB7606.1967398")
+### [7606.](../../../src/law/us-ca/LAB/7606.xml "LAB7606.1967398") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7606.)
 
 Every dock plate shall be constructed and maintained with strength sufficient to support the load carried thereon.
 
@@ -5628,7 +5628,7 @@ The dock plates shall be so constructed and maintained that when they are secure
 
 <a id="sec-7607"></a>
 
-### [7607.](../../../src/law/us-ca/LAB/7607.xml "LAB7607.1967398")
+### [7607.](../../../src/law/us-ca/LAB/7607.xml "LAB7607.1967398") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7607.)
 
 Internal combustion engine-driven equipment shall be operated inside of buildings or enclosed structures only when such operation does not result in harmful exposure to concentration of dangerous gases or fumes in excess of maximum acceptable concentrations. Exhaust pipes shall be installed in such a manner that the exhaust products shall be discharged so as not to be a hazard to the operators.
 
@@ -5636,7 +5636,7 @@ Internal combustion engine-driven equipment shall be operated inside of building
 
 <a id="sec-7608"></a>
 
-### [7608.](../../../src/law/us-ca/LAB/7608.xml "LAB7608.1963928")
+### [7608.](../../../src/law/us-ca/LAB/7608.xml "LAB7608.1963928") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7608.)
 
 Any person who violates any provisions of this part is guilty of a misdemeanor.
 
@@ -5644,7 +5644,7 @@ Any person who violates any provisions of this part is guilty of a misdemeanor.
 
 <a id="sec-7609"></a>
 
-### [7609.](../../../src/law/us-ca/LAB/7609.xml "LAB7609.1967398")
+### [7609.](../../../src/law/us-ca/LAB/7609.xml "LAB7609.1967398") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7609.)
 
 The provisions of Sections 7601 to 7607, inclusive, shall be applicable to longshore and stevedore operations.
 
@@ -5652,7 +5652,7 @@ The provisions of Sections 7601 to 7607, inclusive, shall be applicable to longs
 
 <a id="sec-7611"></a>
 
-### [7611.](../../../src/law/us-ca/LAB/7611.xml "LAB7611.1967398")
+### [7611.](../../../src/law/us-ca/LAB/7611.xml "LAB7611.1967398") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7611.)
 
 Nothing in the foregoing sections of this part shall limit the authority of the division to prescribe or enforce general or special safety orders.
 
@@ -5672,7 +5672,7 @@ Nothing in the foregoing sections of this part shall limit the authority of the 
 
 <a id="sec-7620"></a>
 
-#### [7620.](../../../src/law/us-ca/LAB/7620.xml "LAB7620.1980676")
+#### [7620.](../../../src/law/us-ca/LAB/7620.xml "LAB7620.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7620.)
 
 “Division,” as used in this part, means the Division of Occupational Safety and Health.
 
@@ -5680,7 +5680,7 @@ Nothing in the foregoing sections of this part shall limit the authority of the 
 
 <a id="sec-7621"></a>
 
-#### [7621.](../../../src/law/us-ca/LAB/7621.xml "LAB7621.19491530")
+#### [7621.](../../../src/law/us-ca/LAB/7621.xml "LAB7621.19491530") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7621.)
 
 “Boiler” as used in this part means any fired or unfired pressure vessel used to generate steam pressure by the application of heat subject to this part.
 
@@ -5688,7 +5688,7 @@ Nothing in the foregoing sections of this part shall limit the authority of the 
 
 <a id="sec-7622"></a>
 
-#### [7622.](../../../src/law/us-ca/LAB/7622.xml "LAB7622.19491530")
+#### [7622.](../../../src/law/us-ca/LAB/7622.xml "LAB7622.19491530") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7622.)
 
 “Tank” as used in this part, means any unfired pressure vessel, subject to this part, used for the storage of air pressure or liquefied petroleum gases; provided, however, that for the purpose of shop inspection, “tank” shall mean any unfired pressure vessel built according to the rules of any nationally recognized pressure vessel code.
 
@@ -5696,7 +5696,7 @@ Nothing in the foregoing sections of this part shall limit the authority of the 
 
 <a id="sec-7623"></a>
 
-#### [7623.](../../../src/law/us-ca/LAB/7623.xml "LAB7623.19491530")
+#### [7623.](../../../src/law/us-ca/LAB/7623.xml "LAB7623.19491530") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7623.)
 
 This part applies to all boilers and tanks which are not specifically exempted in this chapter, or by the general safety orders of the division now in effect or which may be hereafter adopted.
 
@@ -5704,7 +5704,7 @@ This part applies to all boilers and tanks which are not specifically exempted i
 
 <a id="sec-7624"></a>
 
-#### [7624.](../../../src/law/us-ca/LAB/7624.xml "LAB7624.1970518")
+#### [7624.](../../../src/law/us-ca/LAB/7624.xml "LAB7624.1970518") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7624.)
 
 The following tanks are not subject to this part:
 
@@ -5722,7 +5722,7 @@ The following tanks are not subject to this part:
 
 <a id="sec-7625"></a>
 
-#### [7625.](../../../src/law/us-ca/LAB/7625.xml "LAB7625.19451142")
+#### [7625.](../../../src/law/us-ca/LAB/7625.xml "LAB7625.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7625.)
 
 The following steam boilers are not subject to this part:
 
@@ -5736,7 +5736,7 @@ The following steam boilers are not subject to this part:
 
 <a id="sec-7626"></a>
 
-#### [7626.](../../../src/law/us-ca/LAB/7626.xml "LAB7626.19451142")
+#### [7626.](../../../src/law/us-ca/LAB/7626.xml "LAB7626.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7626.)
 
 This part does not limit the authority of the division to prescribe or enforce general or special safety orders.
 
@@ -5750,7 +5750,7 @@ This part does not limit the authority of the division to prescribe or enforce g
 
 <a id="sec-7650"></a>
 
-#### [7650.](../../../src/law/us-ca/LAB/7650.xml "LAB7650.19491530")
+#### [7650.](../../../src/law/us-ca/LAB/7650.xml "LAB7650.19491530") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7650.)
 
 Inspections required by this part shall be made either by qualified safety engineers employed by the division or by certified inspectors; provided, however, that shop inspections shall be made by the division, acting through its qualified safety engineers when request therefor is made by any manufacturer of tanks or boilers.
 
@@ -5770,7 +5770,7 @@ Inspections required by this part shall be made either by qualified safety engin
 
 <a id="sec-7651"></a>
 
-#### [7651.](../../../src/law/us-ca/LAB/7651.xml "LAB7651.19451142")
+#### [7651.](../../../src/law/us-ca/LAB/7651.xml "LAB7651.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7651.)
 
 A certificate of competency may be obtained by application made to the division.
 
@@ -5778,7 +5778,7 @@ A certificate of competency may be obtained by application made to the division.
 
 <a id="sec-7652"></a>
 
-#### [7652.](../../../src/law/us-ca/LAB/7652.xml "LAB7652.19451142")
+#### [7652.](../../../src/law/us-ca/LAB/7652.xml "LAB7652.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7652.)
 
 The division may determine by examination the competency of an applicant for a certificate of competency.
 
@@ -5786,7 +5786,7 @@ The division may determine by examination the competency of an applicant for a c
 
 <a id="sec-7652.5"></a>
 
-#### [7652.5.](../../../src/law/us-ca/LAB/7652.5.xml "LAB7652.5.19571347")
+#### [7652.5.](../../../src/law/us-ca/LAB/7652.5.xml "LAB7652.5.19571347") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7652.5.)
 
 Notwithstanding any other provision of the law, a certified inspector employed by an insurer or by an employer for the purpose of inspecting only tanks and boilers under his jurisdiction need not be a citizen or an elector.
 
@@ -5794,7 +5794,7 @@ Notwithstanding any other provision of the law, a certified inspector employed b
 
 <a id="sec-7653"></a>
 
-#### [7653.](../../../src/law/us-ca/LAB/7653.xml "LAB7653.19451142")
+#### [7653.](../../../src/law/us-ca/LAB/7653.xml "LAB7653.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7653.)
 
 Upon good cause being shown therefor, the division may revoke a certificate of competency.
 
@@ -5802,7 +5802,7 @@ Upon good cause being shown therefor, the division may revoke a certificate of c
 
 <a id="sec-7654"></a>
 
-#### [7654.](../../../src/law/us-ca/LAB/7654.xml "LAB7654.19491530")
+#### [7654.](../../../src/law/us-ca/LAB/7654.xml "LAB7654.19491530") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7654.)
 
 Where serious conditions are found by certified inspectors that would jeopardize the life, limb, or safety of employees, the reports of inspection shall be made forthwith to the division by telegraph or telephone within twenty-four hours.
 
@@ -5812,7 +5812,7 @@ Within twenty-one days after each routine inspection, every certified inspector 
 
 <a id="sec-7655"></a>
 
-#### [7655.](../../../src/law/us-ca/LAB/7655.xml "LAB7655.1983142119")
+#### [7655.](../../../src/law/us-ca/LAB/7655.xml "LAB7655.1983142119") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7655.)
 
 The division shall prepare and adopt regulations in accordance with the Administrative Procedure Act provided for in Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code, designed to promote safety with respect to the installation and operation of vendor facilities for the storage and pumping of compressed or liquefied natural gas and liquefied petroleum gas into vehicles.
 
@@ -5826,7 +5826,7 @@ The division shall prepare and adopt regulations in accordance with the Administ
 
 <a id="sec-7680"></a>
 
-#### [7680.](../../../src/law/us-ca/LAB/7680.xml "LAB7680.1976467")
+#### [7680.](../../../src/law/us-ca/LAB/7680.xml "LAB7680.1976467") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7680.)
 
 No tank or boiler shall be operated unless a permit for its operation has been issued by or in behalf of the division.
 
@@ -5834,7 +5834,7 @@ No tank or boiler shall be operated unless a permit for its operation has been i
 
 <a id="sec-7681"></a>
 
-#### [7681.](../../../src/law/us-ca/LAB/7681.xml "LAB7681.198712161")
+#### [7681.](../../../src/law/us-ca/LAB/7681.xml "LAB7681.198712161") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7681.)
 
 (a) The division shall inspect or cause to be inspected each installed tank at least every five years, except for any tank specified in subdivision (b).
 
@@ -5846,7 +5846,7 @@ No tank or boiler shall be operated unless a permit for its operation has been i
 
 <a id="sec-7682"></a>
 
-#### [7682.](../../../src/law/us-ca/LAB/7682.xml "LAB7682.19886841")
+#### [7682.](../../../src/law/us-ca/LAB/7682.xml "LAB7682.19886841") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7682.)
 
 The division shall inspect or cause to be inspected each installed fired boiler internally and externally at least every year, except that the division may grant extensions to permit the interval between internal inspections to be increased to a maximum interval of 36 months where operating experience and design of the boiler has demonstrated to the satisfaction of the division that equivalent safety will be maintained.
 
@@ -5858,7 +5858,7 @@ External inspection shall be made of all boilers at the time of the internal ins
 
 <a id="sec-7683"></a>
 
-#### [7683.](../../../src/law/us-ca/LAB/7683.xml "LAB7683.19801279")
+#### [7683.](../../../src/law/us-ca/LAB/7683.xml "LAB7683.19801279") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7683.)
 
 (a) If a tank or boiler is found to be in a safe condition for operation, a permit shall be issued by or on behalf of the division for its operation.
 
@@ -5874,7 +5874,7 @@ This subdivision applies to any permit in effect on the effective date of this s
 
 <a id="sec-7684"></a>
 
-#### [7684.](../../../src/law/us-ca/LAB/7684.xml "LAB7684.19854132")
+#### [7684.](../../../src/law/us-ca/LAB/7684.xml "LAB7684.19854132") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7684.)
 
 Each permit or a clear reproduced copy thereof shall be posted in a protective container in a conspicuous place on or near the tank or boiler covered by it.
 
@@ -5882,7 +5882,7 @@ Each permit or a clear reproduced copy thereof shall be posted in a protective c
 
 <a id="sec-7685"></a>
 
-#### [7685.](../../../src/law/us-ca/LAB/7685.xml "LAB7685.19451142")
+#### [7685.](../../../src/law/us-ca/LAB/7685.xml "LAB7685.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7685.)
 
 The division may issue and renew temporary permits for not to exceed 30 days each, pending the making of replacements or repairs.
 
@@ -5890,7 +5890,7 @@ The division may issue and renew temporary permits for not to exceed 30 days eac
 
 <a id="sec-7686"></a>
 
-#### [7686.](../../../src/law/us-ca/LAB/7686.xml "LAB7686.19451142")
+#### [7686.](../../../src/law/us-ca/LAB/7686.xml "LAB7686.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7686.)
 
 Upon good cause being shown therefor, and after notice and an opportunity to be heard, the division may revoke any permit.
 
@@ -5898,7 +5898,7 @@ Upon good cause being shown therefor, and after notice and an opportunity to be 
 
 <a id="sec-7687"></a>
 
-#### [7687.](../../../src/law/us-ca/LAB/7687.xml "LAB7687.19451142")
+#### [7687.](../../../src/law/us-ca/LAB/7687.xml "LAB7687.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7687.)
 
 If the inspection shows a tank or boiler to be in an unsafe or dangerous condition, the division may issue a preliminary order requiring such repairs or alterations to be made to it as are necessary to render it safe, and may order its use discontinued until the repairs or alterations are made or the dangerous or unsafe condition is remedied.
 
@@ -5906,7 +5906,7 @@ If the inspection shows a tank or boiler to be in an unsafe or dangerous conditi
 
 <a id="sec-7688"></a>
 
-#### [7688.](../../../src/law/us-ca/LAB/7688.xml "LAB7688.19451142")
+#### [7688.](../../../src/law/us-ca/LAB/7688.xml "LAB7688.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7688.)
 
 Unless the preliminary order is complied with, a hearing before the division shall be allowed, upon request, at which the owner, operator, or other person in charge of the tank or boiler may appear and show cause why he should not comply with the order.
 
@@ -5914,7 +5914,7 @@ Unless the preliminary order is complied with, a hearing before the division sha
 
 <a id="sec-7689"></a>
 
-#### [7689.](../../../src/law/us-ca/LAB/7689.xml "LAB7689.19451142")
+#### [7689.](../../../src/law/us-ca/LAB/7689.xml "LAB7689.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7689.)
 
 If it thereafter appears to the division that the tank or boiler is unsafe and that the requirements contained in the preliminary order should be complied with, or that other things should be done to make the tank or boiler safe, the division may order or confirm the withholding of the permit and may make such requirements as it deems proper for the repair or alteration of the tank or boiler, or the correction of the dangerous and unsafe conditions.
 
@@ -5922,7 +5922,7 @@ If it thereafter appears to the division that the tank or boiler is unsafe and t
 
 <a id="sec-7690"></a>
 
-#### [7690.](../../../src/law/us-ca/LAB/7690.xml "LAB7690.19451142")
+#### [7690.](../../../src/law/us-ca/LAB/7690.xml "LAB7690.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7690.)
 
 The order may be reheard by the division, or reviewed by the courts, in the manner specified by this code for safety orders, and not otherwise.
 
@@ -5930,7 +5930,7 @@ The order may be reheard by the division, or reviewed by the courts, in the mann
 
 <a id="sec-7691"></a>
 
-#### [7691.](../../../src/law/us-ca/LAB/7691.xml "LAB7691.19491530")
+#### [7691.](../../../src/law/us-ca/LAB/7691.xml "LAB7691.19491530") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7691.)
 
 If the operation of a tank or boiler constitutes a serious menace to the life or safety of any person employed about it, the division or any of its safety engineers or any person affected thereby, may apply to the superior court of the county in which the tank or boiler is situated for an injunction restraining its operation until the condition has been corrected.
 
@@ -5938,7 +5938,7 @@ If the operation of a tank or boiler constitutes a serious menace to the life or
 
 <a id="sec-7692"></a>
 
-#### [7692.](../../../src/law/us-ca/LAB/7692.xml "LAB7692.19491530")
+#### [7692.](../../../src/law/us-ca/LAB/7692.xml "LAB7692.19491530") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7692.)
 
 The certification of the division that no valid permit exists for the operation of a tank or boiler, and the affidavit of any safety engineer of the division that its operation constitutes a menace to the life or safety of any person employed about it, is sufficient proof to warrant the immediate granting of a temporary restraining order.
 
@@ -5952,7 +5952,7 @@ The certification of the division that no valid permit exists for the operation 
 
 <a id="sec-7720"></a>
 
-#### [7720.](../../../src/law/us-ca/LAB/7720.xml "LAB7720.201631220")
+#### [7720.](../../../src/law/us-ca/LAB/7720.xml "LAB7720.201631220") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7720.)
 
 The division shall not charge an inspection fee where an inspection is made by a certified inspector if the inspection has been made and reports have been submitted within the time limits specified in this part.
 
@@ -5960,7 +5960,7 @@ The division shall not charge an inspection fee where an inspection is made by a
 
 <a id="sec-7721"></a>
 
-#### [7721.](../../../src/law/us-ca/LAB/7721.xml "LAB7721.201631221")
+#### [7721.](../../../src/law/us-ca/LAB/7721.xml "LAB7721.201631221") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7721.)
 
 (a) The division shall fix and collect fees for the shop, field, and resale inspection of tanks and boilers and for consultations, surveys, audits, and other activities required or related to national standards concerning the design or construction of boilers or pressure vessels or for evaluating fabricator’s plant facilities when these services are requested of the division by entities desiring these services. The division shall fix and collect the fees for the inspection of pressure vessels by a division safety engineer. The division may charge an additional fee for necessary subsequent inspections to determine if applicable safety orders have been complied with.
 
@@ -5976,7 +5976,7 @@ The division shall not charge an inspection fee where an inspection is made by a
 
 <a id="sec-7722"></a>
 
-#### [7722.](../../../src/law/us-ca/LAB/7722.xml "LAB7722.201631222")
+#### [7722.](../../../src/law/us-ca/LAB/7722.xml "LAB7722.201631222") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7722.)
 
 (a) The fees collected under this part shall be paid into the Pressure Vessel Account, which is hereby created, to be used for the administration of the division pressure vessel safety program.
 
@@ -5986,7 +5986,7 @@ The division shall not charge an inspection fee where an inspection is made by a
 
 <a id="sec-7725"></a>
 
-#### [7725.](../../../src/law/us-ca/LAB/7725.xml "LAB7725.1976467")
+#### [7725.](../../../src/law/us-ca/LAB/7725.xml "LAB7725.1976467") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7725.)
 
 As used in this chapter, the following terms shall have the meaning therein given them.
 
@@ -6004,7 +6004,7 @@ As used in this chapter, the following terms shall have the meaning therein give
 
 <a id="sec-7726"></a>
 
-#### [7726.](../../../src/law/us-ca/LAB/7726.xml "LAB7726.19491530")
+#### [7726.](../../../src/law/us-ca/LAB/7726.xml "LAB7726.19491530") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7726.)
 
 All inspection fees shall be paid before the issuance of a permit.
 
@@ -6012,7 +6012,7 @@ All inspection fees shall be paid before the issuance of a permit.
 
 <a id="sec-7728"></a>
 
-#### [7728.](../../../src/law/us-ca/LAB/7728.xml "LAB7728.19651191")
+#### [7728.](../../../src/law/us-ca/LAB/7728.xml "LAB7728.19651191") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7728.)
 
 Whenever an owner or user of any apparatus or equipment fails to pay the fees required under this chapter within 60 days after notification, said owner or user shall pay, in addition to the fees required under this chapter, a penalty fee equal to 100 percent of such fee. For the purposes of this section, the date of the invoice shall be considered the date of notification.
 
@@ -6026,7 +6026,7 @@ Whenever an owner or user of any apparatus or equipment fails to pay the fees re
 
 <a id="sec-7750"></a>
 
-#### [7750.](../../../src/law/us-ca/LAB/7750.xml "LAB7750.19451142")
+#### [7750.](../../../src/law/us-ca/LAB/7750.xml "LAB7750.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7750.)
 
 Except during the time that a request for a permit remains unacted upon, every person owning or having the custody, management, or operation of a tank or boiler who operates it without a permit issued pursuant to this part is guilty of a misdemeanor.
 
@@ -6042,7 +6042,7 @@ The operation of a tank or boiler without a permit constitutes a separate offens
 
 <a id="sec-7770"></a>
 
-#### [7770.](../../../src/law/us-ca/LAB/7770.xml "LAB7770.19451142")
+#### [7770.](../../../src/law/us-ca/LAB/7770.xml "LAB7770.19451142") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7770.)
 
 Every engineer or other person having charge of any steam-boiler, steam-engine, or other apparatus for generating or employing steam, used in any manufactory, railway, or other mechanical works, who wilfully, or from ignorance or from gross neglect, creates, or allows to be created, such an undue quantity of steam as to burst or break the boiler, engine or apparatus, or to cause any other accident whereby human life is endangered, is guilty of a felony.
 
@@ -6050,9 +6050,9 @@ Every engineer or other person having charge of any steam-boiler, steam-engine, 
 
 <a id="sec-7771"></a>
 
-#### [7771.](../../../src/law/us-ca/LAB/7771.xml "LAB7771.201115223")
+#### [7771.](../../../src/law/us-ca/LAB/7771.xml "LAB7771.201115223") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7771.)
 
-Every person having charge of any steam boiler, steam engine, or other apparatus for generating or employing steam, used in any manufactory, railroad, vessel, or other mechanical works, who willfully, or from ignorance or neglect, creates, or allows to be created, such an undue quantity of steam as to burst or break the boiler, engine, or apparatus, or to cause any other accident whereby the death of a human being is caused, is punishable by imprisonment pursuant to subdivision (h) of [Section 1170 of the Penal Code][PEN 1170] for two, three, or four years.
+Every person having charge of any steam boiler, steam engine, or other apparatus for generating or employing steam, used in any manufactory, railroad, vessel, or other mechanical works, who willfully, or from ignorance or neglect, creates, or allows to be created, such an undue quantity of steam as to burst or break the boiler, engine, or apparatus, or to cause any other accident whereby the death of a human being is caused, is punishable by imprisonment pursuant to subdivision (h) of Section 1170 of the Penal Code for two, three, or four years.
 
 <p class="history">Amended by Stats. 2011, Ch. 15, Sec. 223.   (AB 109)   Effective April 4, 2011.   Operative October 1, 2011, by Sec. 636 of Ch. 15, as amended by Stats. 2011, Ch. 39, Sec. 68.</p>
 
@@ -6064,7 +6064,7 @@ Every person having charge of any steam boiler, steam engine, or other apparatus
 
 <a id="sec-7800"></a>
 
-### [7800.](../../../src/law/us-ca/LAB/7800.xml "LAB7800.1953922")
+### [7800.](../../../src/law/us-ca/LAB/7800.xml "LAB7800.1953922") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7800.)
 
 “Volatile flammable liquids” as used in this part means any petroleum or liquid product of petroleum or natural gas having a flash point below 100 degrees Fahrenheit, and includes any petroleum or liquid product of petroleum or natural gas while at a temperature above its flash point. Flash points shall be as determined by means of the Tag Closed Tester, Designation D56-36 American Society for Testing Materials, or the Pensky-Martens Closed Tester, Designation D93-42 American Society for Testing Materials.
 
@@ -6072,7 +6072,7 @@ Every person having charge of any steam boiler, steam engine, or other apparatus
 
 <a id="sec-7801"></a>
 
-### [7801.](../../../src/law/us-ca/LAB/7801.xml "LAB7801.1980676")
+### [7801.](../../../src/law/us-ca/LAB/7801.xml "LAB7801.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7801.)
 
 “Occupational Safety and Health Standards Board” as used in this part means the Occupational Safety and Health Standards Board of the Division of Occupational Safety and Health, Department of Industrial Relations, State of California.
 
@@ -6080,7 +6080,7 @@ Every person having charge of any steam boiler, steam engine, or other apparatus
 
 <a id="sec-7802"></a>
 
-### [7802.](../../../src/law/us-ca/LAB/7802.xml "LAB7802.1980676")
+### [7802.](../../../src/law/us-ca/LAB/7802.xml "LAB7802.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7802.)
 
 The Occupational Safety and Health Standards Board shall adopt general orders pursuant to [Section 6500][LAB 6500], to make effective the provisions of this part.
 
@@ -6088,7 +6088,7 @@ The Occupational Safety and Health Standards Board shall adopt general orders pu
 
 <a id="sec-7803"></a>
 
-### [7803.](../../../src/law/us-ca/LAB/7803.xml "LAB7803.1953922")
+### [7803.](../../../src/law/us-ca/LAB/7803.xml "LAB7803.1953922") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7803.)
 
 Every employer who engages in any business requiring any employee to handle or use any volatile flammable liquid or to work in the close proximity of any such liquid in sufficient quantity and under conditions affording opportunity for the person or clothing becoming ignited shall provide adequate means of extinguishment whereby such employee may extinguish flames on his person or clothing.
 
@@ -6108,7 +6108,7 @@ Every employer who engages in any business requiring any employee to handle or u
 
 <a id="sec-7850"></a>
 
-#### [7850.](../../../src/law/us-ca/LAB/7850.xml "LAB7850.199016321")
+#### [7850.](../../../src/law/us-ca/LAB/7850.xml "LAB7850.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7850.)
 
 This part shall be known and cited as the California Refinery and Chemical Plant Worker Safety Act of 1990.
 
@@ -6116,7 +6116,7 @@ This part shall be known and cited as the California Refinery and Chemical Plant
 
 <a id="sec-7851"></a>
 
-#### [7851.](../../../src/law/us-ca/LAB/7851.xml "LAB7851.20249781")
+#### [7851.](../../../src/law/us-ca/LAB/7851.xml "LAB7851.20249781") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7851.)
 
 The Legislature finds and declares that because of the potentially hazardous nature of handling large quantities of chemicals and recent disasters involving chemical handling in other states, a greater state effort is required to ensure worker safety. The Legislature also recognizes that a key element for ensuring workplace safety is adequate employee training. The potential consequences of explosions, fires, and releases of dangerous chemicals may be catastrophic. Thus, immediate and comprehensive government action must be taken to ensure that workers in refineries, chemical plants, and other related facilities are thoroughly trained and that adequate process safety management practices are implemented.
 
@@ -6124,7 +6124,7 @@ The Legislature finds and declares that because of the potentially hazardous nat
 
 <a id="sec-7852"></a>
 
-#### [7852.](../../../src/law/us-ca/LAB/7852.xml "LAB7852.20249782")
+#### [7852.](../../../src/law/us-ca/LAB/7852.xml "LAB7852.20249782") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7852.)
 
 (a) It is the intent of the Legislature, in enacting this part, that the Occupational Safety and Health Standards Board and the Division of Occupational Safety and Health promote worker safety through implementation of training and process safety management practices in refineries and chemical plants and other facilities deemed appropriate.
 
@@ -6136,7 +6136,7 @@ The Legislature finds and declares that because of the potentially hazardous nat
 
 <a id="sec-7853"></a>
 
-#### [7853.](../../../src/law/us-ca/LAB/7853.xml "LAB7853.20249783")
+#### [7853.](../../../src/law/us-ca/LAB/7853.xml "LAB7853.20249783") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7853.)
 
 For the purposes of this part:
 
@@ -6156,7 +6156,7 @@ For the purposes of this part:
 
 <a id="sec-7855"></a>
 
-#### [7855.](../../../src/law/us-ca/LAB/7855.xml "LAB7855.20249784")
+#### [7855.](../../../src/law/us-ca/LAB/7855.xml "LAB7855.20249784") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7855.)
 
 The purpose of this chapter is to prevent or minimize the consequences of catastrophic releases of toxic, flammable, or explosive chemicals. The establishment of process safety management standards are intended to eliminate, to a substantial degree, the risks to which workers are exposed in refineries, chemical plants, and other related manufacturing facilities.
 
@@ -6164,9 +6164,9 @@ The purpose of this chapter is to prevent or minimize the consequences of catast
 
 <a id="sec-7856"></a>
 
-#### [7856.](../../../src/law/us-ca/LAB/7856.xml "LAB7856.20249785")
+#### [7856.](../../../src/law/us-ca/LAB/7856.xml "LAB7856.20249785") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7856.)
 
-(a) By March 31, 2014, the board shall adopt process safety management standards for refineries, chemical plants, and other manufacturing facilities, as specified in Codes 28 (Chemical and Allied Products) and 29 (Petroleum Refining and Related Industries) of the Manual of Standard Industrial Classification Codes, published by the United States Office of Management and Budget, 1987 Edition, that handle regulated substances as defined in subdivision (i) of [Section 25532 of the Health and Safety Code][HSC 25532] and pose a significant likelihood of accident risk, as determined by the board. Alternately, upon making a finding that there is a significant likelihood of risk to employees at a facility not included in Codes 28 and 29 resulting from the presence of acutely hazardous materials or explosives as identified in Part 172 (commencing with Section 172.1) of Title 49 of the Code of Federal Regulations, the board may require that these facilities be subject to the jurisdiction of the standards provided for in this section. When adopting these standards, the board shall give priority to facilities and areas of facilities where the potential is greatest for preventing severe or catastrophic accidents because of the size or nature of the process or business. The standards adopted pursuant to this section shall require that injury prevention programs of employers subject to this part and implemented pursuant to [Section 6401.7][LAB 6401.7] include the requirements of this part.
+(a) By March 31, 2014, the board shall adopt process safety management standards for refineries, chemical plants, and other manufacturing facilities, as specified in Codes 28 (Chemical and Allied Products) and 29 (Petroleum Refining and Related Industries) of the Manual of Standard Industrial Classification Codes, published by the United States Office of Management and Budget, 1987 Edition, that handle regulated substances as defined in subdivision (i) of Section 25532 of the Health and Safety Code and pose a significant likelihood of accident risk, as determined by the board. Alternately, upon making a finding that there is a significant likelihood of risk to employees at a facility not included in Codes 28 and 29 resulting from the presence of acutely hazardous materials or explosives as identified in Part 172 (commencing with Section 172.1) of Title 49 of the Code of Federal Regulations, the board may require that these facilities be subject to the jurisdiction of the standards provided for in this section. When adopting these standards, the board shall give priority to facilities and areas of facilities where the potential is greatest for preventing severe or catastrophic accidents because of the size or nature of the process or business. The standards adopted pursuant to this section shall require that injury prevention programs of employers subject to this part and implemented pursuant to [Section 6401.7][LAB 6401.7] include the requirements of this part.
 
 (b) By January 1, 2026, the division shall propose, and the board shall consider for adoption, regulations that implement this part for refineries.
 
@@ -6174,7 +6174,7 @@ The purpose of this chapter is to prevent or minimize the consequences of catast
 
 <a id="sec-7857"></a>
 
-#### [7857.](../../../src/law/us-ca/LAB/7857.xml "LAB7857.199016321")
+#### [7857.](../../../src/law/us-ca/LAB/7857.xml "LAB7857.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7857.)
 
 The process safety management standards shall include provisions dealing with the items prescribed by Sections 7858 to 7868, inclusive, of this chapter.
 
@@ -6182,7 +6182,7 @@ The process safety management standards shall include provisions dealing with th
 
 <a id="sec-7858"></a>
 
-#### [7858.](../../../src/law/us-ca/LAB/7858.xml "LAB7858.199016321")
+#### [7858.](../../../src/law/us-ca/LAB/7858.xml "LAB7858.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7858.)
 
 The employer shall develop and maintain a compilation of written safety information to enable the employer and the employees operating the process to identify and understand the hazards posed by processes involving acutely hazardous and flammable material. The employer shall provide for employee participation in this process. This safety information shall be communicated to employees involved in the processes, and shall include information pertaining to hazards of acutely hazardous and flammable materials used in the process, information pertaining to the technology of the process, and information pertaining to the equipment in the process. A copy of this information and communication shall be accessible to all workers who perform any duties in or near the process area.
 
@@ -6190,7 +6190,7 @@ The employer shall develop and maintain a compilation of written safety informat
 
 <a id="sec-7859"></a>
 
-#### [7859.](../../../src/law/us-ca/LAB/7859.xml "LAB7859.199016321")
+#### [7859.](../../../src/law/us-ca/LAB/7859.xml "LAB7859.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7859.)
 
 The employer shall perform a hazard analysis for identifying, evaluating, and controlling hazards involved in the process. The employer shall provide for the participation of knowledgeable operating employees in these analyses. The final report containing the results of the hazardous analysis for each process shall be available, in the respective work area, for review by any person working in that area. Upon request of any worker or any labor union representative of any worker in the area, the employer shall provide or make available a copy of any risk management prevention program prepared for that facility pursuant to Article 2 (commencing with Section 25531) of Chapter 6.95 of Division 20 of the Health and Safety Code. The board, when adopting a standard or standards pertaining to this section, may authorize employers to submit risk management prevention programs prepared pursuant to Article 2 (commencing with Section 25531) of Chapter 6.95 of Division 20 of the Health and Safety Code to satisfy related requirements in whole or in part.
 
@@ -6198,7 +6198,7 @@ The employer shall perform a hazard analysis for identifying, evaluating, and co
 
 <a id="sec-7860"></a>
 
-#### [7860.](../../../src/law/us-ca/LAB/7860.xml "LAB7860.199016321")
+#### [7860.](../../../src/law/us-ca/LAB/7860.xml "LAB7860.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7860.)
 
 (a) The employer shall develop and implement written operating procedures that provide clear instructions for safely conducting activities involved in each process consistent with the process safety information.
 
@@ -6210,7 +6210,7 @@ The employer shall perform a hazard analysis for identifying, evaluating, and co
 
 <a id="sec-7861"></a>
 
-#### [7861.](../../../src/law/us-ca/LAB/7861.xml "LAB7861.199016321")
+#### [7861.](../../../src/law/us-ca/LAB/7861.xml "LAB7861.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7861.)
 
 (a) Each employee whose primary duties include the operating or maintenance of a process, and each employee prior to assuming operations and maintenance duties in a newly assigned process, shall be trained in an overview of the process and in the operating procedures as specified in [Section 7860][LAB 7860]. The training shall include emphasis on the specific safety and health hazards, procedures, and safe practices applicable to the employee’s job tasks.
 
@@ -6222,7 +6222,7 @@ The employer shall perform a hazard analysis for identifying, evaluating, and co
 
 <a id="sec-7862"></a>
 
-#### [7862.](../../../src/law/us-ca/LAB/7862.xml "LAB7862.199016321")
+#### [7862.](../../../src/law/us-ca/LAB/7862.xml "LAB7862.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7862.)
 
 (a) The employer shall inform contractors performing work on, or near, a process of the known potential fire, explosion, or toxic release hazards related to the contractor’s work and the process, and require that contractors have trained their employees to a level adequate to safely perform their job. The employer shall also inform contractors of any applicable safety rules of the facility, and assure that the contractors have so informed their employees.
 
@@ -6234,7 +6234,7 @@ The employer shall perform a hazard analysis for identifying, evaluating, and co
 
 <a id="sec-7863"></a>
 
-#### [7863.](../../../src/law/us-ca/LAB/7863.xml "LAB7863.199016321")
+#### [7863.](../../../src/law/us-ca/LAB/7863.xml "LAB7863.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7863.)
 
 The employer shall perform a prestartup safety review for new facilities and for modified facilities for which the modification necessitates a change in the process safety information. These reviews shall include knowledgeable operating employees.
 
@@ -6242,7 +6242,7 @@ The employer shall perform a prestartup safety review for new facilities and for
 
 <a id="sec-7864"></a>
 
-#### [7864.](../../../src/law/us-ca/LAB/7864.xml "LAB7864.199016321")
+#### [7864.](../../../src/law/us-ca/LAB/7864.xml "LAB7864.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7864.)
 
 The employer shall establish and implement written procedures and inspection and testing programs to maintain the ongoing integrity of process equipment. These programs shall include a process for allowing employees to identify and report potentially faulty or unsafe equipment, and to record their observations and suggestions in writing. The employer shall respond regarding the disposition of the employee’s concerns contained in the reports in a timely manner.
 
@@ -6250,7 +6250,7 @@ The employer shall establish and implement written procedures and inspection and
 
 <a id="sec-7865"></a>
 
-#### [7865.](../../../src/law/us-ca/LAB/7865.xml "LAB7865.199016321")
+#### [7865.](../../../src/law/us-ca/LAB/7865.xml "LAB7865.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7865.)
 
 The employer shall develop and implement a written procedure governing the issuance of “hot work” permits. “Hot work” includes electric or gas welding, cutting, brazing, or similar flame- or spark-producing operations.
 
@@ -6258,7 +6258,7 @@ The employer shall develop and implement a written procedure governing the issua
 
 <a id="sec-7866"></a>
 
-#### [7866.](../../../src/law/us-ca/LAB/7866.xml "LAB7866.199016321")
+#### [7866.](../../../src/law/us-ca/LAB/7866.xml "LAB7866.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7866.)
 
 The employer shall establish and implement written procedures to manage changes, except for replacements in kind, to process chemicals, technology, and equipment, and to make changes to facilities.
 
@@ -6266,7 +6266,7 @@ The employer shall establish and implement written procedures to manage changes,
 
 <a id="sec-7867"></a>
 
-#### [7867.](../../../src/law/us-ca/LAB/7867.xml "LAB7867.199016321")
+#### [7867.](../../../src/law/us-ca/LAB/7867.xml "LAB7867.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7867.)
 
 The employer shall establish a written procedure for investigating every incident which results in, or, as determined by board criteria, could reasonably have resulted in, a major accident in the workplace. The procedure shall, at a minimum, require that a written report be prepared and be provided to all employees whose work assignments are within the facility where the incident occurred at the time the incident occurred and shall also include establishing a method for dealing with findings and recommendations.
 
@@ -6274,15 +6274,15 @@ The employer shall establish a written procedure for investigating every inciden
 
 <a id="sec-7868"></a>
 
-#### [7868.](../../../src/law/us-ca/LAB/7868.xml "LAB7868.199016321")
+#### [7868.](../../../src/law/us-ca/LAB/7868.xml "LAB7868.199016321") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7868.)
 
-The employer shall establish and implement an emergency action plan. The employer may use the business plan for emergency response submitted pursuant to subdivision (a) of Section 25503.5 and subdivision (b) of [Section 25505 of the Health and Safety Code][HSC 25505] if it meets the standards adopted by the board.
+The employer shall establish and implement an emergency action plan. The employer may use the business plan for emergency response submitted pursuant to subdivision (a) of Section 25503.5 and subdivision (b) of Section 25505 of the Health and Safety Code if it meets the standards adopted by the board.
 
 <p class="history">Added by Stats. 1990, Ch. 1632, Sec. 1.</p>
 
 <a id="sec-7870"></a>
 
-#### [7870.](../../../src/law/us-ca/LAB/7870.xml "LAB7870.20132844")
+#### [7870.](../../../src/law/us-ca/LAB/7870.xml "LAB7870.20132844") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7870.)
 
 Notwithstanding the availability of federal funds to carry out the purposes of this part, the division shall annually fix and collect reasonable fees for consultation, inspection, adoption of standards, and other duties conducted pursuant to this part. The fees shall be adopted by March 31, 2014. All revenue collected from these fees shall be deposited into the Occupational Safety and Health Fund. The fees shall be sufficient to support, at a minimum, the annual cost of 15 positions. The expenditure of these funds shall be subject to appropriation by the Legislature in the annual Budget Act or other measure.
 
@@ -6290,7 +6290,7 @@ Notwithstanding the availability of federal funds to carry out the purposes of t
 
 <a id="sec-7872"></a>
 
-#### [7872.](../../../src/law/us-ca/LAB/7872.xml "LAB7872.20249786")
+#### [7872.](../../../src/law/us-ca/LAB/7872.xml "LAB7872.20249786") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7872.)
 
 (a) As used in this section and in [Section 7873][LAB 7873], “turnaround” means a planned, periodic shutdown, total or partial, of a refinery process unit or plant to perform maintenance, overhaul, and repair operations and to inspect, test, and replace process materials and equipment. “Turnaround” does not include unplanned shutdowns that occur due to emergencies or other unexpected maintenance matters in a process unit or plant. “Turnaround” also does not include routine maintenance, where routine maintenance consists of regular, periodic maintenance on one or more pieces of equipment at a refinery process unit or plant that may require shutdown of that equipment.
 
@@ -6328,9 +6328,9 @@ Notwithstanding the availability of federal funds to carry out the purposes of t
 
 <a id="sec-7873"></a>
 
-#### [7873.](../../../src/law/us-ca/LAB/7873.xml "LAB7873.20249787")
+#### [7873.](../../../src/law/us-ca/LAB/7873.xml "LAB7873.20249787") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7873.)
 
-(a) As used in this section, “trade secret” means a trade secret as defined in subdivision (f) of [Section 7924.510 of the Government Code][GOV 7924.510] or [Section 1061 of the Evidence Code][EVID 1061], and shall include the schedule submitted to the division pursuant to subdivision (b) of [Section 7872 of this code][LAB 7872], and the scheduling, duration, layout, configuration, and type of work to be performed during a turnaround. Upon completion of a turnaround, the scheduling and duration of that turnaround shall no longer be considered a trade secret. The wages, hours, benefits, job classifications, and training standards for employees performing work for refinery employers is not a trade secret.
+(a) As used in this section, “trade secret” means a trade secret as defined in subdivision (f) of Section 7924.510 of the Government Code or Section 1061 of the Evidence Code, and shall include the schedule submitted to the division pursuant to subdivision (b) of [Section 7872 of this code][LAB 7872], and the scheduling, duration, layout, configuration, and type of work to be performed during a turnaround. Upon completion of a turnaround, the scheduling and duration of that turnaround shall no longer be considered a trade secret. The wages, hours, benefits, job classifications, and training standards for employees performing work for refinery employers is not a trade secret.
 
 (b) (1) If a refinery employer believes that information submitted to the division pursuant to [Section 7872][LAB 7872] may involve the release of a trade secret, the refinery employer shall nevertheless provide this information to the division. The refinery employer, at the time of submission, may identify all or a portion of the information submitted to the division as trade secret and, to the extent feasible, segregate records designated as trade secret from the other records.
 
@@ -6370,7 +6370,7 @@ Notwithstanding the availability of federal funds to carry out the purposes of t
 
 <a id="sec-7900"></a>
 
-### [7900.](../../../src/law/us-ca/LAB/7900.xml "LAB7900.19681113")
+### [7900.](../../../src/law/us-ca/LAB/7900.xml "LAB7900.19681113") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7900.)
 
 This part shall be known and may be cited as the Amusement Rides Safety Law.
 
@@ -6378,7 +6378,7 @@ This part shall be known and may be cited as the Amusement Rides Safety Law.
 
 <a id="sec-7901"></a>
 
-### [7901.](../../../src/law/us-ca/LAB/7901.xml "LAB7901.19925201")
+### [7901.](../../../src/law/us-ca/LAB/7901.xml "LAB7901.19925201") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7901.)
 
 As used in this part:
 
@@ -6392,7 +6392,7 @@ As used in this part:
 
 <a id="sec-7902"></a>
 
-### [7902.](../../../src/law/us-ca/LAB/7902.xml "LAB7902.19837052")
+### [7902.](../../../src/law/us-ca/LAB/7902.xml "LAB7902.19837052") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7902.)
 
 The division shall promulgate and formulate rules and regulations for adoption by the Occupational Safety and Health Standards Board for the safe installation, repair, maintenance, use, operation, and inspection of all amusement rides as the division finds necessary for the protection of the general public using amusement rides. The rules and regulations shall be in addition to the existing applicable safety orders and will be concerned with engineering force stresses, safety devices, and preventative maintenance. Nothing in this chapter shall limit the authority of the division to prescribe or enforce general or special safety orders.
 
@@ -6400,7 +6400,7 @@ The division shall promulgate and formulate rules and regulations for adoption b
 
 <a id="sec-7903"></a>
 
-### [7903.](../../../src/law/us-ca/LAB/7903.xml "LAB7903.19681113")
+### [7903.](../../../src/law/us-ca/LAB/7903.xml "LAB7903.19681113") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7903.)
 
 The division or a public entity shall not issue the original certificate of inspection for an amusement ride until it receives certification in writing by an engineer qualified under the Civil and Professional Engineers Act (Chapter 7 (commencing with [Section 6700][LAB 6700]) of Division 3 of the Business and Professions Code) that such amusement ride meets the requirements established by the division for amusement rides.
 
@@ -6408,7 +6408,7 @@ The division or a public entity shall not issue the original certificate of insp
 
 <a id="sec-7904"></a>
 
-### [7904.](../../../src/law/us-ca/LAB/7904.xml "LAB7904.201631223")
+### [7904.](../../../src/law/us-ca/LAB/7904.xml "LAB7904.201631223") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7904.)
 
 (a) The division shall fix and collect all fees necessary to cover the cost of administering this part. Fees shall be charged to a person or entity receiving the division’s services as provided by this part, as set out in regulations adopted pursuant to this part, including, but not limited to, approvals, determinations, permits, investigations, inspections and reinspections, certifications and recertifications, receipt and review of certificates, and reports and inspections. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this part. All fees collected by the division under this section shall be deposited into the Occupational Safety and Health Fund to support the division’s portable amusement ride inspection program.
 
@@ -6420,7 +6420,7 @@ The division or a public entity shall not issue the original certificate of insp
 
 <a id="sec-7905"></a>
 
-### [7905.](../../../src/law/us-ca/LAB/7905.xml "LAB7905.19837055")
+### [7905.](../../../src/law/us-ca/LAB/7905.xml "LAB7905.19837055") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7905.)
 
 The division may hire inspectors to inspect amusement rides. The division shall cause the inspection provided by this part to be made by its safety inspectors, or by a qualified inspector who is approved by the division and employed by an insurance company or a public entity.
 
@@ -6428,7 +6428,7 @@ The division may hire inspectors to inspect amusement rides. The division shall 
 
 <a id="sec-7906"></a>
 
-### [7906.](../../../src/law/us-ca/LAB/7906.xml "LAB7906.19837056")
+### [7906.](../../../src/law/us-ca/LAB/7906.xml "LAB7906.19837056") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7906.)
 
 No person shall operate an amusement ride without a permit issued by the division or a public entity. On or before March 1 of each year an operator shall apply for a permit to the division or a public entity on a form furnished by the division and containing such information as the division may require. Each application shall specifically include a route list for the ride for the permit year, which shall include the name of each town or city, street location, and dates of operation of the ride at each location. A route list may be revised at any time, but a ride may not be operated at a particular location unless notification of the revision has been given previously to the division or public entity issuing the permit.
 
@@ -6438,7 +6438,7 @@ All amusement rides shall be inspected before they are originally put into opera
 
 <a id="sec-7907"></a>
 
-### [7907.](../../../src/law/us-ca/LAB/7907.xml "LAB7907.19681113")
+### [7907.](../../../src/law/us-ca/LAB/7907.xml "LAB7907.19681113") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7907.)
 
 If, after inspection, an amusement ride is found to comply with the rules and regulations of the division, the division or a public entity shall issue a permit to operate.
 
@@ -6446,7 +6446,7 @@ If, after inspection, an amusement ride is found to comply with the rules and re
 
 <a id="sec-7908"></a>
 
-### [7908.](../../../src/law/us-ca/LAB/7908.xml "LAB7908.19681113")
+### [7908.](../../../src/law/us-ca/LAB/7908.xml "LAB7908.19681113") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7908.)
 
 Before a new amusement ride is erected, or whenever any additions or alterations are made which change the structure, mechanism, classification, or capacity of any amusement ride, the operator shall file with the division or a public entity a notice of his intention and any plans or diagrams requested by the division.
 
@@ -6454,7 +6454,7 @@ Before a new amusement ride is erected, or whenever any additions or alterations
 
 <a id="sec-7909"></a>
 
-### [7909.](../../../src/law/us-ca/LAB/7909.xml "LAB7909.19837057")
+### [7909.](../../../src/law/us-ca/LAB/7909.xml "LAB7909.19837057") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7909.)
 
 The division may order cessation of operation of an amusement ride and permit revocation if it has been determined after inspection to be hazardous or unsafe. Operation shall not resume until such conditions are corrected to the satisfaction of the division
 
@@ -6462,7 +6462,7 @@ The division may order cessation of operation of an amusement ride and permit re
 
 <a id="sec-7910"></a>
 
-### [7910.](../../../src/law/us-ca/LAB/7910.xml "LAB7910.19681113")
+### [7910.](../../../src/law/us-ca/LAB/7910.xml "LAB7910.19681113") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7910.)
 
 This part shall not be construed to prevent the use of any existing installation which upon inspection is found to be in a safe condition and in conformance with the rules and regulations of the division.
 
@@ -6470,7 +6470,7 @@ This part shall not be construed to prevent the use of any existing installation
 
 <a id="sec-7911"></a>
 
-### [7911.](../../../src/law/us-ca/LAB/7911.xml "LAB7911.19681113")
+### [7911.](../../../src/law/us-ca/LAB/7911.xml "LAB7911.19681113") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7911.)
 
 If there are practical difficulties or unnecessary hardships for an operator to comply with the rules and regulations under this part, the division may modify the application of such rules or regulations if the spirit of the rules and regulations shall be observed and the public safety is secure. Any operator may make a written request to the division stating his grounds and applying for such modification. Any authorization by the division shall be in writing and shall describe the conditions under which the modifications are permitted. A record of all modifications shall be kept in the division and open to the public.
 
@@ -6478,7 +6478,7 @@ If there are practical difficulties or unnecessary hardships for an operator to 
 
 <a id="sec-7912"></a>
 
-### [7912.](../../../src/law/us-ca/LAB/7912.xml "LAB7912.20074781")
+### [7912.](../../../src/law/us-ca/LAB/7912.xml "LAB7912.20074781") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7912.)
 
 No person shall operate an amusement ride unless there is in existence and on file with the division a policy of insurance, issued by a company licensed by the Department of Insurance to do business in the state, or by a nonadmitted insurer employed by a surplus lines broker licensed by the Department of Insurance, in an amount of not less than five hundred thousand dollars (\$500,000) until January 1, 2009, and, effective on and after January 1, 2009, one million dollars (\$1,000,000) per occurrence insuring the owner or operator against liability for injury suffered by persons riding the amusement ride.
 
@@ -6486,7 +6486,7 @@ No person shall operate an amusement ride unless there is in existence and on fi
 
 <a id="sec-7913"></a>
 
-### [7913.](../../../src/law/us-ca/LAB/7913.xml "LAB7913.19681113")
+### [7913.](../../../src/law/us-ca/LAB/7913.xml "LAB7913.19681113") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7913.)
 
 Nothing contained in this part shall prevent cities, counties, and cities and counties from regulating carnivals or amusement rides, nor prevent them from enacting legislation more restrictive than this part with respect to carnivals or amusement rides.
 
@@ -6494,7 +6494,7 @@ Nothing contained in this part shall prevent cities, counties, and cities and co
 
 <a id="sec-7914"></a>
 
-### [7914.](../../../src/law/us-ca/LAB/7914.xml "LAB7914.20074782")
+### [7914.](../../../src/law/us-ca/LAB/7914.xml "LAB7914.20074782") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7914.)
 
 (a) An operator of an amusement ride shall report or cause to be reported to the division immediately by telephone each known incident where the maintenance, operation, or use of the amusement ride results in any of the following:
 
@@ -6518,7 +6518,7 @@ Nothing contained in this part shall prevent cities, counties, and cities and co
 
 <a id="sec-7915"></a>
 
-### [7915.](../../../src/law/us-ca/LAB/7915.xml "LAB7915.20074783")
+### [7915.](../../../src/law/us-ca/LAB/7915.xml "LAB7915.20074783") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7915.)
 
 (a) Any owner or operator of any amusement ride who fails to comply with any provision of this part or any rule, regulation, or safety order adopted pursuant to this part shall be guilty of a misdemeanor.
 
@@ -6530,7 +6530,7 @@ Nothing contained in this part shall prevent cities, counties, and cities and co
 
 <a id="sec-7916"></a>
 
-### [7916.](../../../src/law/us-ca/LAB/7916.xml "LAB7916.20074784")
+### [7916.](../../../src/law/us-ca/LAB/7916.xml "LAB7916.20074784") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7916.)
 
 (a) An owner of an amusement ride shall provide training for its employees in the safe operation and maintenance of amusement rides, as required by Sections 4, 6, 7, and 8 of ASTM F770-06, Standard Practice for Ownership and Operation of Amusement Rides and Devices, adopted by the American Society for Testing and Materials, as amended or as may be amended from time to time and as the division deems appropriate, and the injury prevention program required under [Section 6401.7][LAB 6401.7].
 
@@ -6540,7 +6540,7 @@ Nothing contained in this part shall prevent cities, counties, and cities and co
 
 <a id="sec-7917"></a>
 
-### [7917.](../../../src/law/us-ca/LAB/7917.xml "LAB7917.20074785")
+### [7917.](../../../src/law/us-ca/LAB/7917.xml "LAB7917.20074785") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7917.)
 
 If the division determines that an owner or operator of an amusement ride subject to this part has willfully or intentionally violated this part or a rule or regulation promulgated under this part, and that the violation resulted in a death or reportable injury as specified in [Section 7914][LAB 7914], the division shall impose on that owner or operator a civil penalty of not less than five thousand dollars (\$5,000) and not more than twenty-five thousand dollars (\$25,000).
 
@@ -6548,7 +6548,7 @@ If the division determines that an owner or operator of an amusement ride subjec
 
 <a id="sec-7918"></a>
 
-### [7918.](../../../src/law/us-ca/LAB/7918.xml "LAB7918.20074786")
+### [7918.](../../../src/law/us-ca/LAB/7918.xml "LAB7918.20074786") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7918.)
 
 The division shall enforce this part by the issuance of a citation and notice of civil penalty in a manner consistent with that specified in [Section 6317][LAB 6317] or in some other manner as deemed appropriate by the division. An owner or operator who receives a citation and penalty may appeal the citation and penalty to the Occupational Safety and Health Appeals Board in a manner consistent with that specified in [Section 6319][LAB 6319].
 
@@ -6556,7 +6556,7 @@ The division shall enforce this part by the issuance of a citation and notice of
 
 <a id="sec-7919"></a>
 
-### [7919.](../../../src/law/us-ca/LAB/7919.xml "LAB7919.20074787")
+### [7919.](../../../src/law/us-ca/LAB/7919.xml "LAB7919.20074787") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7919.)
 
 The division shall adopt rules and regulations necessary for the administration of this part, including, the reporting requirements established under [Section 7914][LAB 7914].
 
@@ -6570,7 +6570,7 @@ The division shall adopt rules and regulations necessary for the administration 
 
 <a id="sec-7920"></a>
 
-### [7920.](../../../src/law/us-ca/LAB/7920.xml "LAB7920.19995851")
+### [7920.](../../../src/law/us-ca/LAB/7920.xml "LAB7920.19995851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7920.)
 
 It is the intent of the Legislature in enacting this part to create a state system for the inspection of permanent amusement rides. This part shall be known and may be cited as the Permanent Amusement Ride Safety Inspection Program.
 
@@ -6578,7 +6578,7 @@ It is the intent of the Legislature in enacting this part to create a state syst
 
 <a id="sec-7921"></a>
 
-### [7921.](../../../src/law/us-ca/LAB/7921.xml "LAB7921.19995851")
+### [7921.](../../../src/law/us-ca/LAB/7921.xml "LAB7921.19995851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7921.)
 
 As used in this part:
 
@@ -6602,7 +6602,7 @@ As used in this part:
 
 <a id="sec-7922"></a>
 
-### [7922.](../../../src/law/us-ca/LAB/7922.xml "LAB7922.19995851")
+### [7922.](../../../src/law/us-ca/LAB/7922.xml "LAB7922.19995851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7922.)
 
 This part does not apply to any of the following:
 
@@ -6618,7 +6618,7 @@ This part does not apply to any of the following:
 
 <a id="sec-7923"></a>
 
-### [7923.](../../../src/law/us-ca/LAB/7923.xml "LAB7923.19995851")
+### [7923.](../../../src/law/us-ca/LAB/7923.xml "LAB7923.19995851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7923.)
 
 (a) The division shall formulate and propose rules and regulations for adoption by the Occupational Safety and Health Standards Board for the safe installation, repair, maintenance, use, operation, and inspection of all permanent amusement rides as the division finds necessary for the protection of the general public using permanent amusement rides. The rules and regulations shall be in addition to the existing applicable safety orders and will be concerned with engineering force stresses, safety devices, and preventative maintenance. Nothing in this part shall limit the authority of the division to prescribe or enforce general or special safety orders.
 
@@ -6628,7 +6628,7 @@ This part does not apply to any of the following:
 
 <a id="sec-7924"></a>
 
-### [7924.](../../../src/law/us-ca/LAB/7924.xml "LAB7924.201631224")
+### [7924.](../../../src/law/us-ca/LAB/7924.xml "LAB7924.201631224") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7924.)
 
 (a) On an annual basis, an owner of a permanent amusement ride shall submit to the division a certificate of compliance on a form prescribed by the division, which shall include the following:
 
@@ -6662,7 +6662,7 @@ This part does not apply to any of the following:
 
 <a id="sec-7925"></a>
 
-### [7925.](../../../src/law/us-ca/LAB/7925.xml "LAB7925.19995851")
+### [7925.](../../../src/law/us-ca/LAB/7925.xml "LAB7925.19995851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7925.)
 
 (a) Each operator of a permanent amusement ride shall report or cause to be reported to the division immediately by telephone each known accident where maintenance, operation, or use of the permanent amusement ride results in a death or serious injury to any person unless the injury does not require medical service other than ordinary first aid. If a death or serious injury results from the failure, malfunction, or operation of a permanent amusement ride, the equipment or conditions that caused the accident shall be preserved for the purpose of an investigation by the division.
 
@@ -6674,7 +6674,7 @@ This part does not apply to any of the following:
 
 <a id="sec-7926"></a>
 
-### [7926.](../../../src/law/us-ca/LAB/7926.xml "LAB7926.19995851")
+### [7926.](../../../src/law/us-ca/LAB/7926.xml "LAB7926.19995851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7926.)
 
 (a) A person may operate a permanent amusement ride only if, at the time of operation, one of the following is in existence:
 
@@ -6690,7 +6690,7 @@ This part does not apply to any of the following:
 
 <a id="sec-7927"></a>
 
-### [7927.](../../../src/law/us-ca/LAB/7927.xml "LAB7927.19995851")
+### [7927.](../../../src/law/us-ca/LAB/7927.xml "LAB7927.19995851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7927.)
 
 Each owner of a permanent amusement ride shall provide training for its employees in the safe operation and maintenance of amusement rides, as required by the standards adopted by the American Society for Testing Materials, Committee F770-03, Section 4.1.3, and Committee F853-93, Section 6.2, as amended or as may be amended from time to time, and the injury prevention program required under [Section 6401.7][LAB 6401.7].
 
@@ -6698,7 +6698,7 @@ Each owner of a permanent amusement ride shall provide training for its employee
 
 <a id="sec-7928"></a>
 
-### [7928.](../../../src/law/us-ca/LAB/7928.xml "LAB7928.19995851")
+### [7928.](../../../src/law/us-ca/LAB/7928.xml "LAB7928.19995851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7928.)
 
 The division shall adopt rules and regulations necessary for the administration of this part. The division may employ qualified safety inspectors as necessary for the purposes of this part.
 
@@ -6706,9 +6706,9 @@ The division shall adopt rules and regulations necessary for the administration 
 
 <a id="sec-7929"></a>
 
-### [7929.](../../../src/law/us-ca/LAB/7929.xml "LAB7929.201631225")
+### [7929.](../../../src/law/us-ca/LAB/7929.xml "LAB7929.201631225") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7929.)
 
-(a) The division shall fix and collect all fees necessary to cover the cost to the division of administering this part. Fees shall be charged to a person or entity receiving the division’s services as provided by this part, as set out in regulations adopted pursuant to this part, including, but not limited to, approvals, determinations, certifications and recertifications, receipt and review of certificates, and inspections. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this part. Notwithstanding [Section 6103 of the Government Code][GOV 6103], the division may collect these fees from the state or any county, city, district, or other political subdivision.
+(a) The division shall fix and collect all fees necessary to cover the cost to the division of administering this part. Fees shall be charged to a person or entity receiving the division’s services as provided by this part, as set out in regulations adopted pursuant to this part, including, but not limited to, approvals, determinations, certifications and recertifications, receipt and review of certificates, and inspections. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this part. Notwithstanding Section 6103 of the Government Code, the division may collect these fees from the state or any county, city, district, or other political subdivision.
 
 (b) All fees collected pursuant to this section shall be deposited into the Occupational Safety and Health Fund to support the Permanent Amusement Ride Safety Inspection Program.
 
@@ -6718,7 +6718,7 @@ The division shall adopt rules and regulations necessary for the administration 
 
 <a id="sec-7930"></a>
 
-### [7930.](../../../src/law/us-ca/LAB/7930.xml "LAB7930.19995851")
+### [7930.](../../../src/law/us-ca/LAB/7930.xml "LAB7930.19995851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7930.)
 
 If the division determines that any owner or operator of a permanent amusement ride subject to this part has willfully or intentionally violated this part or any rule or regulation promulgated under this part, and that violation results in a death or serious injury as specified in [Section 7925][LAB 7925], the division shall impose on that owner or operator a civil penalty of not less than twenty-five thousand dollars (\$25,000) and not more than seventy thousand dollars (\$70,000).
 
@@ -6726,7 +6726,7 @@ If the division determines that any owner or operator of a permanent amusement r
 
 <a id="sec-7931"></a>
 
-### [7931.](../../../src/law/us-ca/LAB/7931.xml "LAB7931.19995851")
+### [7931.](../../../src/law/us-ca/LAB/7931.xml "LAB7931.19995851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7931.)
 
 The division shall enforce this part by the issuance of a citation and notice of civil penalty in a manner consistent with [Section 6317][LAB 6317]. Any owner or operator who receives a citation and penalty may appeal the citation and penalty to the Occupational Safety and Health Appeals Board in a manner consistent with [Section 6319][LAB 6319].
 
@@ -6734,7 +6734,7 @@ The division shall enforce this part by the issuance of a citation and notice of
 
 <a id="sec-7932"></a>
 
-### [7932.](../../../src/law/us-ca/LAB/7932.xml "LAB7932.19995851")
+### [7932.](../../../src/law/us-ca/LAB/7932.xml "LAB7932.19995851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7932.)
 
 (a) The provisions of this part relating to annual division inspections shall not apply to any permanent amusement ride located within a county or other political subdivision of the state that, as of April 1, 1998, has adopted the provisions of Chapter 66 (commencing with Section 6601.1) of the 1994 Uniform Building Code providing for the routine inspection of permanent amusement rides by the county or other political subdivision of the state, provided that the division determines that these inspections meet or exceed the inspection standards set forth in this part.
 
@@ -6756,7 +6756,7 @@ The division shall enforce this part by the issuance of a citation and notice of
 
 <a id="sec-7950"></a>
 
-#### [7950.](../../../src/law/us-ca/LAB/7950.xml "LAB7950.19721430")
+#### [7950.](../../../src/law/us-ca/LAB/7950.xml "LAB7950.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7950.)
 
 This part shall be known and may be cited as “The Tom Carrell Memorial Tunnel and Mine Safety Act of 1972.”
 
@@ -6764,7 +6764,7 @@ This part shall be known and may be cited as “The Tom Carrell Memorial Tunnel 
 
 <a id="sec-7951"></a>
 
-#### [7951.](../../../src/law/us-ca/LAB/7951.xml "LAB7951.1980676")
+#### [7951.](../../../src/law/us-ca/LAB/7951.xml "LAB7951.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7951.)
 
 As used in this part:
 
@@ -6794,7 +6794,7 @@ As used in this part:
 
 <a id="sec-7952"></a>
 
-#### [7952.](../../../src/law/us-ca/LAB/7952.xml "LAB7952.19721430")
+#### [7952.](../../../src/law/us-ca/LAB/7952.xml "LAB7952.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7952.)
 
 There shall be within the division a separate unit of safety engineers trained to inspect all tunnel construction and mine operations.
 
@@ -6802,7 +6802,7 @@ There shall be within the division a separate unit of safety engineers trained t
 
 <a id="sec-7953"></a>
 
-#### [7953.](../../../src/law/us-ca/LAB/7953.xml "LAB7953.19721430")
+#### [7953.](../../../src/law/us-ca/LAB/7953.xml "LAB7953.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7953.)
 
 Sufficient manpower shall be maintained to provide for four annual inspections of underground mines, one inspection of surface mines or quarries annually, and six inspections of tunnels under construction annually.
 
@@ -6810,7 +6810,7 @@ Sufficient manpower shall be maintained to provide for four annual inspections o
 
 <a id="sec-7954"></a>
 
-#### [7954.](../../../src/law/us-ca/LAB/7954.xml "LAB7954.19721430")
+#### [7954.](../../../src/law/us-ca/LAB/7954.xml "LAB7954.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7954.)
 
 To assist the unit of safety engineers in determining the safety of tunnel construction and mine operation, the division shall make available at least one industrial hygiene engineer and one chemist. A laboratory for analysis of dust, gas, vapors, soil, or other materials shall be available to members of this unit. Contracts to provide for geological and other services may be signed by the division whenever it is necessary to assure safety for employees engaged in mining or tunnel work.
 
@@ -6818,7 +6818,7 @@ To assist the unit of safety engineers in determining the safety of tunnel const
 
 <a id="sec-7955"></a>
 
-#### [7955.](../../../src/law/us-ca/LAB/7955.xml "LAB7955.19721430")
+#### [7955.](../../../src/law/us-ca/LAB/7955.xml "LAB7955.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7955.)
 
 The division and the owner of a mine, if he is not the operator of the mine, shall be notified before any initial mining operation or construction may be started at any mines or tunnels. A prejob safety conference shall be held with an authorized representative of the division for all underground operations. Representatives of the tunnel or mine owner, the employer, and employees shall be included in the prejob safety conference.
 
@@ -6838,7 +6838,7 @@ The division shall not be required to reclassify any tunnel or underground mine 
 
 <a id="sec-7956"></a>
 
-#### [7956.](../../../src/law/us-ca/LAB/7956.xml "LAB7956.19721430")
+#### [7956.](../../../src/law/us-ca/LAB/7956.xml "LAB7956.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7956.)
 
 All personnel, including both employees working above ground and those in the tunnel or underground mine, shall be informed of the classification designated by the division for that job. A notice of the classification and any special orders, rules, or regulations to be used in construction, remodeling, demolition, or operation of the tunnel or underground mine shall be prominently posted at the site.
 
@@ -6846,7 +6846,7 @@ All personnel, including both employees working above ground and those in the tu
 
 <a id="sec-7957"></a>
 
-#### [7957.](../../../src/law/us-ca/LAB/7957.xml "LAB7957.19721430")
+#### [7957.](../../../src/law/us-ca/LAB/7957.xml "LAB7957.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7957.)
 
 An emergency rescue plan shall be developed by the employer for every tunnel or underground mine. Such plan, including a current map of the tunnel or underground mine, shall be provided to local fire and rescue units, to the division, and to every employee at the place of employment.
 
@@ -6854,7 +6854,7 @@ An emergency rescue plan shall be developed by the employer for every tunnel or 
 
 <a id="sec-7958"></a>
 
-#### [7958.](../../../src/law/us-ca/LAB/7958.xml "LAB7958.19721430")
+#### [7958.](../../../src/law/us-ca/LAB/7958.xml "LAB7958.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7958.)
 
 A trained rescue crew of at least five men shall be provided at underground mines with more than 25 men or tunnels with 10 or more men underground at any one time. Smaller mines shall have one man for each 10 men underground who receives annual training in the use of breathing apparatus. Two trained crews shall be provided at mines with more than 50 men underground and at tunnels with more than 25 men underground.
 
@@ -6862,7 +6862,7 @@ A trained rescue crew of at least five men shall be provided at underground mine
 
 <a id="sec-7959"></a>
 
-#### [7959.](../../../src/law/us-ca/LAB/7959.xml "LAB7959.19721430")
+#### [7959.](../../../src/law/us-ca/LAB/7959.xml "LAB7959.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7959.)
 
 Rescue crews shall be familiar with all emergency equipment necessary to effect a rescue or search for missing employees in case of an accident or explosion. Such rescue crews shall hold practices with equipment and using emergency rescue plan procedures at least once monthly during construction or operation of the tunnel or underground mines. At least one rescue crew shall be maintained above ground at all times and within 30 minutes travel of the tunnel or underground mine site classified as gassy or extrahazardous.
 
@@ -6870,7 +6870,7 @@ Rescue crews shall be familiar with all emergency equipment necessary to effect 
 
 <a id="sec-7960"></a>
 
-#### [7960.](../../../src/law/us-ca/LAB/7960.xml "LAB7960.19721430")
+#### [7960.](../../../src/law/us-ca/LAB/7960.xml "LAB7960.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7960.)
 
 In any tunnel or underground mine classified as potentially gassy, tests for gas or vapors shall be made prior to start of work at each shift. If any concentration of gas at or above 10 percent of the lower explosive limit is recorded, the division shall be notified immediately.
 
@@ -6878,7 +6878,7 @@ In any tunnel or underground mine classified as potentially gassy, tests for gas
 
 <a id="sec-7961"></a>
 
-#### [7961.](../../../src/law/us-ca/LAB/7961.xml "LAB7961.19721430")
+#### [7961.](../../../src/law/us-ca/LAB/7961.xml "LAB7961.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7961.)
 
 The division shall investigate immediately any notification of a gas reading 10 percent of the lower explosive limit or higher by an employer in a tunnel or underground mine classified as potentially gassy. If the inspection determines the likelihood of encountering more gas or vapor, the division may halt operations until the tunnel or mine can be reclassified.
 
@@ -6886,7 +6886,7 @@ The division shall investigate immediately any notification of a gas reading 10 
 
 <a id="sec-7962"></a>
 
-#### [7962.](../../../src/law/us-ca/LAB/7962.xml "LAB7962.19721430")
+#### [7962.](../../../src/law/us-ca/LAB/7962.xml "LAB7962.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7962.)
 
 A safety representative qualified to recognize hazardous conditions and certified by the division shall be designated by the employer in any tunnel or underground mine. He shall have the authority to correct unsafe conditions and unsafe practices, and shall be responsible for directing the required safety programs.
 
@@ -6894,7 +6894,7 @@ A safety representative qualified to recognize hazardous conditions and certifie
 
 <a id="sec-7963"></a>
 
-#### [7963.](../../../src/law/us-ca/LAB/7963.xml "LAB7963.19721430")
+#### [7963.](../../../src/law/us-ca/LAB/7963.xml "LAB7963.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7963.)
 
 All underground mines and tunnels with more than five men underground at one time shall have telephone or other communication systems to the surface in operation at any time there are persons underground. Such systems shall be installed in such a manner that destruction or removal of one phone or communication device does not make other phones or communication devices inoperative.
 
@@ -6902,7 +6902,7 @@ All underground mines and tunnels with more than five men underground at one tim
 
 <a id="sec-7964"></a>
 
-#### [7964.](../../../src/law/us-ca/LAB/7964.xml "LAB7964.19721430")
+#### [7964.](../../../src/law/us-ca/LAB/7964.xml "LAB7964.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7964.)
 
 Whenever an access shaft is used as the normal means of entrance or exit to an underground mine or tunnel, it shall be constructed of fireproof material or fireproofed by chemical or other means.
 
@@ -6910,7 +6910,7 @@ Whenever an access shaft is used as the normal means of entrance or exit to an u
 
 <a id="sec-7964.5"></a>
 
-#### [7964.5.](../../../src/law/us-ca/LAB/7964.5.xml "LAB7964.5.19721430")
+#### [7964.5.](../../../src/law/us-ca/LAB/7964.5.xml "LAB7964.5.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7964.5.)
 
 Nothing contained in this part shall restrict the division in contracting with the Secretary of the Interior for an approved state plan for mines under P.L. 89-577 (30 U.S.C. 721 et seq.).
 
@@ -6924,7 +6924,7 @@ Nothing contained in this part shall restrict the division in contracting with t
 
 <a id="sec-7965"></a>
 
-#### [7965.](../../../src/law/us-ca/LAB/7965.xml "LAB7965.19721430")
+#### [7965.](../../../src/law/us-ca/LAB/7965.xml "LAB7965.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7965.)
 
 Any tunnel or underground mine classified by the division as gassy shall operate under special procedures adopted by the board, as well as rules, regulations, special orders, or general orders for nongassy underground mines and tunnels.
 
@@ -6932,7 +6932,7 @@ Any tunnel or underground mine classified by the division as gassy shall operate
 
 <a id="sec-7966"></a>
 
-#### [7966.](../../../src/law/us-ca/LAB/7966.xml "LAB7966.19721430")
+#### [7966.](../../../src/law/us-ca/LAB/7966.xml "LAB7966.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7966.)
 
 In any tunnel classified as gassy by the division, there shall be tests for gas or vapors taken prior to each shift and at least hourly during actual operation. If a mechanical excavator is used, gas tests shall be made prior to removal of muck or material and before any cutting or drilling in tunnels or underground mines where explosives are used. A log shall be maintained for inspection by the division showing results of each test. Whenever a tunnel excavation or underground mine operation approaches a geologic formation in which there is a likelihood of encountering gas or water, a probe hole at least 20 feet ahead of the tunnel face or area where material is being mined shall be maintained.
 
@@ -6940,7 +6940,7 @@ In any tunnel classified as gassy by the division, there shall be tests for gas 
 
 <a id="sec-7967"></a>
 
-#### [7967.](../../../src/law/us-ca/LAB/7967.xml "LAB7967.19721430")
+#### [7967.](../../../src/law/us-ca/LAB/7967.xml "LAB7967.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7967.)
 
 Whenever gas levels in excess of 10 percent of the lower explosive limit are encountered initially in a tunnel or underground mine classified as gassy, the division shall be notified immediately by telephone or telegraph. The chief of the division or his authorized representative may waive subsequent notification for gas readings less than 20 percent of the lower explosive limits upon a finding that adequate ventilation and other safety measures are provided to assure employee safety.
 
@@ -6948,7 +6948,7 @@ Whenever gas levels in excess of 10 percent of the lower explosive limit are enc
 
 <a id="sec-7968"></a>
 
-#### [7968.](../../../src/law/us-ca/LAB/7968.xml "LAB7968.19721430")
+#### [7968.](../../../src/law/us-ca/LAB/7968.xml "LAB7968.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7968.)
 
 In any gassy tunnel or underground mine, the division may order work halted until adequate testing can be completed to determine the level of hazard from gases or vapors. A notice of such shutdown shall be filed by the division inspector with his superiors as soon as practicable. Any overruling of such order must be made by the chief or his designated representative and must be in writing. An onsite inspection must be made by the person overruling an inspector’s order prior to resumption of work.
 
@@ -6956,7 +6956,7 @@ In any gassy tunnel or underground mine, the division may order work halted unti
 
 <a id="sec-7969"></a>
 
-#### [7969.](../../../src/law/us-ca/LAB/7969.xml "LAB7969.19721430")
+#### [7969.](../../../src/law/us-ca/LAB/7969.xml "LAB7969.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7969.)
 
 In any gassy tunnel or underground mine the division shall review plans for electrical lighting and power for equipment. When it is necessary for safety, the inspector may require changes in the amount and type of lighting, and may require permissive-type wiring, switches, tools, and equipment.
 
@@ -6964,7 +6964,7 @@ In any gassy tunnel or underground mine the division shall review plans for elec
 
 <a id="sec-7970"></a>
 
-#### [7970.](../../../src/law/us-ca/LAB/7970.xml "LAB7970.19721430")
+#### [7970.](../../../src/law/us-ca/LAB/7970.xml "LAB7970.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7970.)
 
 In any tunnel or underground mine classified gassy, smoking shall be prohibited and the employer shall be responsible for collecting all personal sources of ignition such as lighters and matches from employees entering the tunnel.
 
@@ -6972,7 +6972,7 @@ In any tunnel or underground mine classified gassy, smoking shall be prohibited 
 
 <a id="sec-7971"></a>
 
-#### [7971.](../../../src/law/us-ca/LAB/7971.xml "LAB7971.19721430")
+#### [7971.](../../../src/law/us-ca/LAB/7971.xml "LAB7971.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7971.)
 
 Whenever there is any ignition of gas or vapor in a tunnel or underground mine, all work shall cease, employees shall be removed, and reentry except for rescue purposes shall be prohibited until the division has conducted an inspection and authorized reentry for maintenance or production in writing.
 
@@ -6980,7 +6980,7 @@ Whenever there is any ignition of gas or vapor in a tunnel or underground mine, 
 
 <a id="sec-7972"></a>
 
-#### [7972.](../../../src/law/us-ca/LAB/7972.xml "LAB7972.19721430")
+#### [7972.](../../../src/law/us-ca/LAB/7972.xml "LAB7972.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7972.)
 
 If the level of gas in any tunnel or underground mine reaches 20 percent of its lower explosive limit at any time all men shall be removed, the division notified immediately by telephone or telegram, and no one shall reenter the tunnel or underground mine until approval is given by the division.
 
@@ -6988,7 +6988,7 @@ If the level of gas in any tunnel or underground mine reaches 20 percent of its 
 
 <a id="sec-7973"></a>
 
-#### [7973.](../../../src/law/us-ca/LAB/7973.xml "LAB7973.19721430")
+#### [7973.](../../../src/law/us-ca/LAB/7973.xml "LAB7973.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7973.)
 
 In any tunnel or underground mine classified as gassy, all employees shall be informed of any special orders made by the division following an inspection. Such notice shall be given before entering the tunnel or underground mine. A copy of any orders subsequently written by the division shall be posted and all employees shall be notified at a safety meeting called by the safety representative before they are permitted to start work.
 
@@ -6996,7 +6996,7 @@ In any tunnel or underground mine classified as gassy, all employees shall be in
 
 <a id="sec-7974"></a>
 
-#### [7974.](../../../src/law/us-ca/LAB/7974.xml "LAB7974.19721430")
+#### [7974.](../../../src/law/us-ca/LAB/7974.xml "LAB7974.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7974.)
 
 In any tunnel classified as gassy by the division, ventilation shall include continuous exhausting of fumes and air, unless an alternative ventilation plan which is as effective or better is approved by the division. Fans for this purpose shall be located at the surface, and shall be reversible from a single switch at the portal or shaft. These requirements shall not preclude the use of auxiliary fans to supply more air or greater exhaust to a tunnel or underground mine.
 
@@ -7004,7 +7004,7 @@ In any tunnel classified as gassy by the division, ventilation shall include con
 
 <a id="sec-7975"></a>
 
-#### [7975.](../../../src/law/us-ca/LAB/7975.xml "LAB7975.19721430")
+#### [7975.](../../../src/law/us-ca/LAB/7975.xml "LAB7975.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7975.)
 
 A “kill” button capable of cutting off all electrical equipment shall be maintained in any gassy tunnel or underground mine. The safety representative or his designated representative shall cut off power at any time gas or vapor levels reach 20 percent of the lower explosive limit or more. Before work is restarted every employee underground shall be informed of the level of gas or vapor recorded, and a permanent record shall be called to the surface and retained in a special log.
 
@@ -7012,7 +7012,7 @@ A “kill” button capable of cutting off all electrical equipment shall be mai
 
 <a id="sec-7976"></a>
 
-#### [7976.](../../../src/law/us-ca/LAB/7976.xml "LAB7976.19721430")
+#### [7976.](../../../src/law/us-ca/LAB/7976.xml "LAB7976.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7976.)
 
 In any tunnel or underground mine classified as gassy, the division shall determine the number of fire extinguishers necessary and their locations.
 
@@ -7020,7 +7020,7 @@ In any tunnel or underground mine classified as gassy, the division shall determ
 
 <a id="sec-7977"></a>
 
-#### [7977.](../../../src/law/us-ca/LAB/7977.xml "LAB7977.19721430")
+#### [7977.](../../../src/law/us-ca/LAB/7977.xml "LAB7977.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7977.)
 
 Any tunnel or underground mine classified as extrahazardous by the division shall comply with the provisions for gassy tunnels in this chapter, as well as regulations, rules, special orders, and general orders of the division or board.
 
@@ -7028,7 +7028,7 @@ Any tunnel or underground mine classified as extrahazardous by the division shal
 
 <a id="sec-7978"></a>
 
-#### [7978.](../../../src/law/us-ca/LAB/7978.xml "LAB7978.19721430")
+#### [7978.](../../../src/law/us-ca/LAB/7978.xml "LAB7978.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7978.)
 
 In any extrahazardous tunnel or underground mine smoking by employees or open flame shall be prohibited. Welding or cutting with arc or flame underground in other than fresh air shall be done under the direct supervision of qualified persons who shall test for gas and vapors before welding or cutting starts and continuously during such an operation. No cutting or welding shall be permitted in atmospheres where any concentration of gas or vapor reaches 20 percent of the lower explosive limit or more while a probe hole is being drilled or when the tunnel face or material from a mine is being excavated.
 
@@ -7036,7 +7036,7 @@ In any extrahazardous tunnel or underground mine smoking by employees or open fl
 
 <a id="sec-7979"></a>
 
-#### [7979.](../../../src/law/us-ca/LAB/7979.xml "LAB7979.19721430")
+#### [7979.](../../../src/law/us-ca/LAB/7979.xml "LAB7979.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7979.)
 
 In tunnels or underground mines classified extrahazardous, sufficient air shall be supplied to maintain an atmosphere of all of the following conditions:
 
@@ -7052,7 +7052,7 @@ In tunnels or underground mines classified extrahazardous, sufficient air shall 
 
 <a id="sec-7980"></a>
 
-#### [7980.](../../../src/law/us-ca/LAB/7980.xml "LAB7980.19721430")
+#### [7980.](../../../src/law/us-ca/LAB/7980.xml "LAB7980.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7980.)
 
 All electrical equipment and machines, including diesel engines, used in tunnels or underground mines classified extrahazardous shall be permissible equipment. The division may, however, permit the use of nonpermissive equipment in a tunnel or underground mine in areas where it finds there is no longer danger from gas or other hazards.
 
@@ -7060,7 +7060,7 @@ All electrical equipment and machines, including diesel engines, used in tunnels
 
 <a id="sec-7981"></a>
 
-#### [7981.](../../../src/law/us-ca/LAB/7981.xml "LAB7981.19721430")
+#### [7981.](../../../src/law/us-ca/LAB/7981.xml "LAB7981.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7981.)
 
 An escape chamber or alternate escape route shall be maintained within 5,000 feet of the tunnel face or areas being used to excavate material in an underground mine classified as gassy or extrahazardous. Workers shall be provided with emergency rescue equipment and trained in its use.
 
@@ -7068,7 +7068,7 @@ An escape chamber or alternate escape route shall be maintained within 5,000 fee
 
 <a id="sec-7982"></a>
 
-#### [7982.](../../../src/law/us-ca/LAB/7982.xml "LAB7982.19721430")
+#### [7982.](../../../src/law/us-ca/LAB/7982.xml "LAB7982.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7982.)
 
 Records of air flow and air sample tests to assure compliance with required standards shall be maintained by the employer at the site of any tunnel or underground mine classified extrahazardous. Such records shall be made available to any division representative upon request.
 
@@ -7076,7 +7076,7 @@ Records of air flow and air sample tests to assure compliance with required stan
 
 <a id="sec-7983"></a>
 
-#### [7983.](../../../src/law/us-ca/LAB/7983.xml "LAB7983.19721430")
+#### [7983.](../../../src/law/us-ca/LAB/7983.xml "LAB7983.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7983.)
 
 The main fan line used for ventilation in any tunnel or underground mine classified extrahazardous shall contain a cutoff switch capable of halting all machinery underground automatically should the fan fail or its performance fall below minimum power needed to maintain a safe atmosphere.
 
@@ -7084,7 +7084,7 @@ The main fan line used for ventilation in any tunnel or underground mine classif
 
 <a id="sec-7984"></a>
 
-#### [7984.](../../../src/law/us-ca/LAB/7984.xml "LAB7984.19721430")
+#### [7984.](../../../src/law/us-ca/LAB/7984.xml "LAB7984.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7984.)
 
 In any tunnel or underground mine classified extrahazardous a device or devices which automatically and continuously test the atmosphere for gases or vapors shall be maintained. Such device or devices shall be placed as near the face or area of operation as practical, but never more than 50 feet from such point. The division shall determine if additional monitors are necessary and where they should be located. This requirement shall apply only to tunnels or underground mines where excavation of material is by mechanical means.
 
@@ -7092,7 +7092,7 @@ In any tunnel or underground mine classified extrahazardous a device or devices 
 
 <a id="sec-7985"></a>
 
-#### [7985.](../../../src/law/us-ca/LAB/7985.xml "LAB7985.19721430")
+#### [7985.](../../../src/law/us-ca/LAB/7985.xml "LAB7985.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7985.)
 
 All such testing device or devices shall be U.S. Bureau of Mines approved or acceptable to other authorities recognized by the division and shall automatically sound an alarm and activate flashing red signals visible to employees underground whenever the concentration of gases or vapors reaches or exceeds permissible levels. Permissible levels may be established lower than the limits set in division rules, regulations, or general orders whenever a division inspector considers such action necessary to make the operation safe for employees.
 
@@ -7106,7 +7106,7 @@ All such testing device or devices shall be U.S. Bureau of Mines approved or acc
 
 <a id="sec-7990"></a>
 
-#### [7990.](../../../src/law/us-ca/LAB/7990.xml "LAB7990.19721430")
+#### [7990.](../../../src/law/us-ca/LAB/7990.xml "LAB7990.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7990.)
 
 In any tunnel or mine under jurisdiction of the division, the use of explosives shall be limited to persons licensed by the division.
 
@@ -7114,7 +7114,7 @@ In any tunnel or mine under jurisdiction of the division, the use of explosives 
 
 <a id="sec-7991"></a>
 
-#### [7991.](../../../src/law/us-ca/LAB/7991.xml "LAB7991.201631226")
+#### [7991.](../../../src/law/us-ca/LAB/7991.xml "LAB7991.201631226") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7991.)
 
 (a) To obtain a license under [Section 7990][LAB 7990], and to renew that license, a person shall pass an oral and written examination given by the division. The division shall offer the examination in Spanish, or any other language, when requested by the applicant. The division shall administer an examination orally when requested by an applicant who cannot write. Licenses shall be renewable every five years.
 
@@ -7124,7 +7124,7 @@ In any tunnel or mine under jurisdiction of the division, the use of explosives 
 
 <a id="sec-7992"></a>
 
-#### [7992.](../../../src/law/us-ca/LAB/7992.xml "LAB7992.19721430")
+#### [7992.](../../../src/law/us-ca/LAB/7992.xml "LAB7992.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7992.)
 
 The board shall determine qualifications for persons seeking an “explosive blaster’s license” and rules and regulations for use of explosives in tunnels or mines.
 
@@ -7132,7 +7132,7 @@ The board shall determine qualifications for persons seeking an “explosive bla
 
 <a id="sec-7993"></a>
 
-#### [7993.](../../../src/law/us-ca/LAB/7993.xml "LAB7993.19721430")
+#### [7993.](../../../src/law/us-ca/LAB/7993.xml "LAB7993.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7993.)
 
 Any person holding an “explosive blaster’s license” who is convicted of violating any safety order involving the use or handling of explosives shall have his license suspended for not less than 30 days upon hearing by the division, in addition to any other penalties he may be assessed.
 
@@ -7140,7 +7140,7 @@ Any person holding an “explosive blaster’s license” who is convicted of vi
 
 <a id="sec-7994"></a>
 
-#### [7994.](../../../src/law/us-ca/LAB/7994.xml "LAB7994.2006538495")
+#### [7994.](../../../src/law/us-ca/LAB/7994.xml "LAB7994.2006538495") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7994.)
 
 Any person holding an “explosive blaster’s license” who is convicted of violating safety orders involving use or handling of explosives in which the violation is judged to be responsible for an accident involving serious injury or death shall have his or her license revoked for at least one year, in addition to any other penalties he or she may be assessed. Any person who has had his or her “explosive blaster’s license” revoked may apply for a new license after the minimum period of revocation expires. He or she shall be required to pass all examinations before a new license is granted.
 
@@ -7148,7 +7148,7 @@ Any person holding an “explosive blaster’s license” who is convicted of vi
 
 <a id="sec-7995"></a>
 
-#### [7995.](../../../src/law/us-ca/LAB/7995.xml "LAB7995.19721430")
+#### [7995.](../../../src/law/us-ca/LAB/7995.xml "LAB7995.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7995.)
 
 Any person who has had his “explosive blaster’s license” revoked who is subsequently convicted of violations of a safety order involving the use or handling of explosives shall have his license permanently revoked in addition to other penalties he may be assessed.
 
@@ -7156,7 +7156,7 @@ Any person who has had his “explosive blaster’s license” revoked who is su
 
 <a id="sec-7996"></a>
 
-#### [7996.](../../../src/law/us-ca/LAB/7996.xml "LAB7996.19721430")
+#### [7996.](../../../src/law/us-ca/LAB/7996.xml "LAB7996.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7996.)
 
 All safety equipment required to provide safe employment in tunnels or underground mines shall be U.S. Bureau of Mines approved, or acceptable to other authorities recognized by the division, and acceptable by the division.
 
@@ -7164,7 +7164,7 @@ All safety equipment required to provide safe employment in tunnels or undergrou
 
 <a id="sec-7997"></a>
 
-#### [7997.](../../../src/law/us-ca/LAB/7997.xml "LAB7997.19721430")
+#### [7997.](../../../src/law/us-ca/LAB/7997.xml "LAB7997.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7997.)
 
 The board shall review and update general orders for tunnels and mines at least every two years. Representatives of the unit inspecting tunnels and mines shall be consulted during each review and shall be permitted to submit suggested changes to the general orders at any time.
 
@@ -7172,7 +7172,7 @@ The board shall review and update general orders for tunnels and mines at least 
 
 <a id="sec-7998"></a>
 
-#### [7998.](../../../src/law/us-ca/LAB/7998.xml "LAB7998.19741284")
+#### [7998.](../../../src/law/us-ca/LAB/7998.xml "LAB7998.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7998.)
 
 The division shall also develop tests, available in English, Spanish, or other languages where a sufficient portion of employees exists to show need, to qualify gas testers and safety representatives in tunnels and mines.
 
@@ -7180,7 +7180,7 @@ The division shall also develop tests, available in English, Spanish, or other l
 
 <a id="sec-7999"></a>
 
-#### [7999.](../../../src/law/us-ca/LAB/7999.xml "LAB7999.19741284")
+#### [7999.](../../../src/law/us-ca/LAB/7999.xml "LAB7999.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7999.)
 
 No person shall be qualified to operate as a gas tester, or serve as a safety representative in a tunnel or underground mine unless he holds a certificate issued by the division. No certificate may be issued or renewed unless the applicant or licensee, as the case may be, has passed an examination given by the division.
 
@@ -7188,7 +7188,7 @@ No person shall be qualified to operate as a gas tester, or serve as a safety re
 
 <a id="sec-8000"></a>
 
-#### [8000.](../../../src/law/us-ca/LAB/8000.xml "LAB8000.19721430")
+#### [8000.](../../../src/law/us-ca/LAB/8000.xml "LAB8000.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=8000.)
 
 Requirements established by the board shall preempt local government rules, regulations, and laws requiring certification or licensing as gas testers or safety representatives. However, local governments may contract with the division for testing applicants and issuing certifications.
 
@@ -7196,7 +7196,7 @@ Requirements established by the board shall preempt local government rules, regu
 
 <a id="sec-8001"></a>
 
-#### [8001.](../../../src/law/us-ca/LAB/8001.xml "LAB8001.201631227")
+#### [8001.](../../../src/law/us-ca/LAB/8001.xml "LAB8001.201631227") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=8001.)
 
 The division shall charge a fee sufficient to cover the direct and indirect costs of the division to administer the examination and certification of gas testers and safety representatives for tunnels and mines. Renewals shall be made every five years.
 
@@ -7204,7 +7204,7 @@ The division shall charge a fee sufficient to cover the direct and indirect cost
 
 <a id="sec-8002"></a>
 
-#### [8002.](../../../src/law/us-ca/LAB/8002.xml "LAB8002.201631228")
+#### [8002.](../../../src/law/us-ca/LAB/8002.xml "LAB8002.201631228") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=8002.)
 
 All fees from applications shall be nonrefundable. Those fees shall be deposited into the Occupational Safety and Health Fund.
 
@@ -7212,7 +7212,7 @@ All fees from applications shall be nonrefundable. Those fees shall be deposited
 
 <a id="sec-8003"></a>
 
-#### [8003.](../../../src/law/us-ca/LAB/8003.xml "LAB8003.19721430")
+#### [8003.](../../../src/law/us-ca/LAB/8003.xml "LAB8003.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=8003.)
 
 Violation of regulations, rules, orders, or special orders adopted by the board or division as a condition of certification shall be punishable by suspension or revocation of certification, unless such violation is responsible for death or injury to employees, in which case it shall be punishable as a misdemeanor.
 
@@ -7220,9 +7220,9 @@ Violation of regulations, rules, orders, or special orders adopted by the board 
 
 <a id="sec-8004"></a>
 
-#### [8004.](../../../src/law/us-ca/LAB/8004.xml "LAB8004.19721430")
+#### [8004.](../../../src/law/us-ca/LAB/8004.xml "LAB8004.19721430") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=8004.)
 
-The provisions of this part shall not apply to the normal operation, maintenance, or repair of any completed tunnels owned or operated by a utility as defined in [Section 229 of the Public Utilities Code][PUC 229]. However, it shall apply to the initial construction or substantial modification of such a tunnel.
+The provisions of this part shall not apply to the normal operation, maintenance, or repair of any completed tunnels owned or operated by a utility as defined in Section 229 of the Public Utilities Code. However, it shall apply to the initial construction or substantial modification of such a tunnel.
 
 <p class="history">Added by Stats. 1972, Ch. 1430.</p>
 
@@ -7240,7 +7240,7 @@ The provisions of this part shall not apply to the normal operation, maintenance
 
 <a id="sec-9000"></a>
 
-#### [9000.](../../../src/law/us-ca/LAB/9000.xml "LAB9000.19859472")
+#### [9000.](../../../src/law/us-ca/LAB/9000.xml "LAB9000.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9000.)
 
 This part shall be known and may be cited as the Occupational Carcinogens Control Act of 1976.
 
@@ -7248,7 +7248,7 @@ This part shall be known and may be cited as the Occupational Carcinogens Contro
 
 <a id="sec-9001"></a>
 
-#### [9001.](../../../src/law/us-ca/LAB/9001.xml "LAB9001.19859472")
+#### [9001.](../../../src/law/us-ca/LAB/9001.xml "LAB9001.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9001.)
 
 The purpose of this part is to clarify and strengthen the provisions of state law applicable to the use of carcinogens in California. It is the intent of the Legislature to provide for effective implementation of the provisions of this part.
 
@@ -7256,7 +7256,7 @@ The purpose of this part is to clarify and strengthen the provisions of state la
 
 <a id="sec-9002"></a>
 
-#### [9002.](../../../src/law/us-ca/LAB/9002.xml "LAB9002.19859472")
+#### [9002.](../../../src/law/us-ca/LAB/9002.xml "LAB9002.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9002.)
 
 The following definitions shall govern the construction of this part. Additionally, except where the context otherwise requires, the definitions contained in Part 1 (commencing with [Section 6300][LAB 6300]) shall also be applicable to this part.
 
@@ -7264,7 +7264,7 @@ The following definitions shall govern the construction of this part. Additional
 
 <a id="sec-9003"></a>
 
-#### [9003.](../../../src/law/us-ca/LAB/9003.xml "LAB9003.19859472")
+#### [9003.](../../../src/law/us-ca/LAB/9003.xml "LAB9003.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9003.)
 
 “Affected employee” means an employee who, as part of his or her employment, is involved in the use of a carcinogen, or an employee with respect to whom there is a substantial probability that he or she will become so involved as the result of his or her employer’s use of a carcinogen.
 
@@ -7272,7 +7272,7 @@ The following definitions shall govern the construction of this part. Additional
 
 <a id="sec-9004"></a>
 
-#### [9004.](../../../src/law/us-ca/LAB/9004.xml "LAB9004.19859472")
+#### [9004.](../../../src/law/us-ca/LAB/9004.xml "LAB9004.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9004.)
 
 “Carcinogen” means and includes the following recognized cancer-causing substances for which standards have been adopted pursuant to Chapter 3 (commencing with [Section 9020][LAB 9020]):
 
@@ -7316,7 +7316,7 @@ The following definitions shall govern the construction of this part. Additional
 
 <a id="sec-9005"></a>
 
-#### [9005.](../../../src/law/us-ca/LAB/9005.xml "LAB9005.19859472")
+#### [9005.](../../../src/law/us-ca/LAB/9005.xml "LAB9005.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9005.)
 
 “Division” means the Division of Occupational Safety and Health.
 
@@ -7324,7 +7324,7 @@ The following definitions shall govern the construction of this part. Additional
 
 <a id="sec-9006"></a>
 
-#### [9006.](../../../src/law/us-ca/LAB/9006.xml "LAB9006.19859472")
+#### [9006.](../../../src/law/us-ca/LAB/9006.xml "LAB9006.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9006.)
 
 “Employer” means any of the following:
 
@@ -7340,7 +7340,7 @@ The following definitions shall govern the construction of this part. Additional
 
 <a id="sec-9007"></a>
 
-#### [9007.](../../../src/law/us-ca/LAB/9007.xml "LAB9007.19859472")
+#### [9007.](../../../src/law/us-ca/LAB/9007.xml "LAB9007.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9007.)
 
 “Standards” means standards and orders adopted by the standards board pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1.
 
@@ -7348,7 +7348,7 @@ The following definitions shall govern the construction of this part. Additional
 
 <a id="sec-9008"></a>
 
-#### [9008.](../../../src/law/us-ca/LAB/9008.xml "LAB9008.19859472")
+#### [9008.](../../../src/law/us-ca/LAB/9008.xml "LAB9008.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9008.)
 
 “Standards board” means the Occupational Safety and Health Standards Board.
 
@@ -7356,7 +7356,7 @@ The following definitions shall govern the construction of this part. Additional
 
 <a id="sec-9009"></a>
 
-#### [9009.](../../../src/law/us-ca/LAB/9009.xml "LAB9009.19859472")
+#### [9009.](../../../src/law/us-ca/LAB/9009.xml "LAB9009.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9009.)
 
 “Use” means any use of a carcinogen by an employer, including, but not limited to, the following:
 
@@ -7380,7 +7380,7 @@ The following definitions shall govern the construction of this part. Additional
 
 <a id="sec-9015"></a>
 
-#### [9015.](../../../src/law/us-ca/LAB/9015.xml "LAB9015.19859472")
+#### [9015.](../../../src/law/us-ca/LAB/9015.xml "LAB9015.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9015.)
 
 Except where in conflict with [Section 142.3][LAB 142.3], or other applicable provisions of law, the standards board may exempt from the provisions of this part and its standards uses of carcinogens which it determines have been shown by a preponderance of the evidence to present no substantial threat to employee health and which may include, but need not be limited to, any of the following:
 
@@ -7388,7 +7388,7 @@ Except where in conflict with [Section 142.3][LAB 142.3], or other applicable pr
 
 (b) Use of asbestos, except where there is a material risk of substantial and repeated exposure of employees to this carcinogen.
 
-Except as provided in [Section 18930 of the Health and Safety Code][HSC 18930], the standards board shall adopt regulations for the implementation of the provisions of this section.
+Except as provided in Section 18930 of the Health and Safety Code, the standards board shall adopt regulations for the implementation of the provisions of this section.
 
 <p class="history">Added by Stats. 1985, Ch. 947, Sec. 2.</p>
 
@@ -7400,7 +7400,7 @@ Except as provided in [Section 18930 of the Health and Safety Code][HSC 18930], 
 
 <a id="sec-9020"></a>
 
-#### [9020.](../../../src/law/us-ca/LAB/9020.xml "LAB9020.19859472")
+#### [9020.](../../../src/law/us-ca/LAB/9020.xml "LAB9020.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9020.)
 
 (a) Pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1, the standards board shall adopt standards for carcinogens at least as restrictive as the federal requirements for use of carcinogens promulgated under Section 6 of the Occupational Safety and Health Act of 1970 (P.L. 91-596), as these federal requirements may be revised from time to time. Within six months after the effective date of any change in the federal requirements, the standards board shall amend its standards as necessary to comply with this subdivision.
 
@@ -7410,7 +7410,7 @@ Except as provided in [Section 18930 of the Health and Safety Code][HSC 18930], 
 
 <a id="sec-9021"></a>
 
-#### [9021.](../../../src/law/us-ca/LAB/9021.xml "LAB9021.19859472")
+#### [9021.](../../../src/law/us-ca/LAB/9021.xml "LAB9021.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9021.)
 
 All standards relating to the use of carcinogens which are in effect on January 1, 1986, including standards set forth in Sections 5208, 5209, and 5210 of Title 8 of the California Administrative Code, shall remain in effect until amended or repealed by the standards board.
 
@@ -7418,21 +7418,21 @@ All standards relating to the use of carcinogens which are in effect on January 
 
 <a id="sec-9021.5"></a>
 
-#### [9021.5.](../../../src/law/us-ca/LAB/9021.5.xml "LAB9021.5.199012552")
+#### [9021.5.](../../../src/law/us-ca/LAB/9021.5.xml "LAB9021.5.199012552") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9021.5.)
 
 (a)  Not later than January 1, 1987, the Division of Occupational Safety and Health shall propose a regulation concerning asbestos-related work, as defined in [Section 6501.8][LAB 6501.8], to the Occupational Safety and Health Standards Board for review and adoption so as to protect most effectively the health and safety of employees. The regulation shall also include, but not be limited to, specific work practices and specific requirements for certification of all employees engaged in asbestos-related work.
 
-(b) (1) Not later than July 1, 1991, the Division of Occupational Safety and Health shall propose regulations for the certification of asbestos consultants and site surveillance technicians to the Occupational Safety and Health Standards Board for consideration and action. By January 1, 1992, the board shall adopt regulations regarding certification. The regulations shall address and encompass procedures to determine the requirements for the certification provided for by Article 11 (commencing with Section 7180) of Chapter 9 of Division 3 of the Business and Professions Code. The division shall prepare and administer an examination to determine qualifications for certification pursuant to subdivision (b) of Section 7184 and subdivision (c) of [Section 7185 of the Business and Professions Code][BPC 7185]. The examination shall be administered on a periodic, regularly scheduled basis.
+(b) (1) Not later than July 1, 1991, the Division of Occupational Safety and Health shall propose regulations for the certification of asbestos consultants and site surveillance technicians to the Occupational Safety and Health Standards Board for consideration and action. By January 1, 1992, the board shall adopt regulations regarding certification. The regulations shall address and encompass procedures to determine the requirements for the certification provided for by Article 11 (commencing with Section 7180) of Chapter 9 of Division 3 of the Business and Professions Code. The division shall prepare and administer an examination to determine qualifications for certification pursuant to subdivision (b) of Section 7184 and subdivision (c) of Section 7185 of the Business and Professions Code. The examination shall be administered on a periodic, regularly scheduled basis.
 
-(2) The division may, in lieu of preparing and administering its own certification examination, approve one or more public or private institutions which offer programs in asbestos abatement training to prepare and administer the examination described in subdivision (b) of Section 7184 and subdivision (c) of [Section 7185 of the Business and Professions Code][BPC 7185]. However, the division shall not approve any institution, organization, individual, or other entity for administering a certification examination if that institution, organization, individual or other entity engages, for compensation, in any aspect of asbestos abatement work. For purposes of developing or approving a certification examination pursuant to this section, the division shall consult with an advisory committee of individuals who have academic and professional experience in asbestos abatement work, including a certified industrial hygienist, representatives of asbestos abatement workers, and asbestos abatement contractors.
+(2) The division may, in lieu of preparing and administering its own certification examination, approve one or more public or private institutions which offer programs in asbestos abatement training to prepare and administer the examination described in subdivision (b) of Section 7184 and subdivision (c) of Section 7185 of the Business and Professions Code. However, the division shall not approve any institution, organization, individual, or other entity for administering a certification examination if that institution, organization, individual or other entity engages, for compensation, in any aspect of asbestos abatement work. For purposes of developing or approving a certification examination pursuant to this section, the division shall consult with an advisory committee of individuals who have academic and professional experience in asbestos abatement work, including a certified industrial hygienist, representatives of asbestos abatement workers, and asbestos abatement contractors.
 
-(c) This section does not exempt any employer from complying with the Hazardous Substances Information and Training Act (Chapter 2.5 (commencing with [Section 6360][LAB 6360]) of Part 1 of Division 5 of this code) and regulations adopted thereunder, nor does it exempt any employer from complying with Section 5208 of Title 8 of the California Administrative Code. For products not requiring contractor certification pursuant to subdivision (a) of [Section 7058.5 of the Business and Professions Code][BPC 7058.5], training and certification of employees shall be done by the employer.
+(c) This section does not exempt any employer from complying with the Hazardous Substances Information and Training Act (Chapter 2.5 (commencing with [Section 6360][LAB 6360]) of Part 1 of Division 5 of this code) and regulations adopted thereunder, nor does it exempt any employer from complying with Section 5208 of Title 8 of the California Administrative Code. For products not requiring contractor certification pursuant to subdivision (a) of Section 7058.5 of the Business and Professions Code, training and certification of employees shall be done by the employer.
 
 <p class="history">Amended by Stats. 1990, Ch. 1255, Sec. 2.</p>
 
 <a id="sec-9021.6"></a>
 
-#### [9021.6.](../../../src/law/us-ca/LAB/9021.6.xml "LAB9021.6.201631229")
+#### [9021.6.](../../../src/law/us-ca/LAB/9021.6.xml "LAB9021.6.201631229") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9021.6.)
 
 (a) The division shall charge a fee to each asbestos consultant and site surveillance technician who applies for certification pursuant to subdivision (b) of [Section 9021.5][LAB 9021.5] and Article 11 (commencing with Section 7180) of Chapter 9 of Division 3 of the Business and Professions Code. The fee shall be sufficient to cover the direct and indirect costs to the division for administering the certification process, including preparation and administration of the examination. The fees collected shall be deposited in the Occupational Safety and Health Fund. Establishment of any fee pursuant to this section shall be accomplished through the regulatory process required by subdivision (b) of [Section 9021.5][LAB 9021.5].
 
@@ -7442,7 +7442,7 @@ All standards relating to the use of carcinogens which are in effect on January 
 
 <a id="sec-9021.8"></a>
 
-#### [9021.8.](../../../src/law/us-ca/LAB/9021.8.xml "LAB9021.8.199012555")
+#### [9021.8.](../../../src/law/us-ca/LAB/9021.8.xml "LAB9021.8.199012555") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9021.8.)
 
 All asbestos consultant and site surveillance technician certifications shall be renewed annually. The division shall require asbestos consultants and site surveillance technicians to complete the annual refresher courses as required under the Asbestos Hazard Emergency Response Act (Subchapter II (commencing with Section 2641) of Chapter 53 of Title 15 of the United States Code) or the equivalent, as determined by the division.
 
@@ -7450,7 +7450,7 @@ All asbestos consultant and site surveillance technician certifications shall be
 
 <a id="sec-9021.9"></a>
 
-#### [9021.9.](../../../src/law/us-ca/LAB/9021.9.xml "LAB9021.9.201631231")
+#### [9021.9.](../../../src/law/us-ca/LAB/9021.9.xml "LAB9021.9.201631231") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9021.9.)
 
 (a) The division shall establish an advisory committee to develop and recommend by September 30, 1994, for action by the standards board in accordance with [Section 142.3][LAB 142.3], specific requirements for hands-on, task-specific training programs for all craft employees who may be exposed to asbestos-containing construction materials and all employees and supervisors involved in operations pertaining to asbestos cement pipe, as specified in subdivision (c) of [Section 6501.8][LAB 6501.8]. The training programs shall include, but not be limited to, the following information:
 
@@ -7472,7 +7472,7 @@ All asbestos consultant and site surveillance technician certifications shall be
 
 <a id="sec-9022"></a>
 
-#### [9022.](../../../src/law/us-ca/LAB/9022.xml "LAB9022.19859472")
+#### [9022.](../../../src/law/us-ca/LAB/9022.xml "LAB9022.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9022.)
 
 The division shall have primary responsibility for enforcement of standards relating to carcinogens. However, the State Department of Health Services shall assist the division in the enforcement of the standards, in the manner prescribed by this chapter, and as shall be further defined by a written agreement between the State Department of Health Services and the department, pursuant to [Section 144][LAB 144].
 
@@ -7486,7 +7486,7 @@ The division shall have primary responsibility for enforcement of standards rela
 
 <a id="sec-9030"></a>
 
-#### [9030.](../../../src/law/us-ca/LAB/9030.xml "LAB9030.19859472")
+#### [9030.](../../../src/law/us-ca/LAB/9030.xml "LAB9030.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9030.)
 
 The standards board shall adopt one or more standards requiring each employer which uses any carcinogen, including asbestos and vinyl chloride, to submit a written report regarding the use or any incident which results in the release of a potentially hazardous amount of a carcinogen into any area where employees may be exposed. The reporting requirements set forth in Sections 5209 and 5210 of Title 8 of the California Administrative Code on January 1, 1986, shall remain in effect until amended or repealed by the standards board, and any subsequent reporting requirements shall provide for reports which are at least as detailed as those required on that date. For asbestos and vinyl chloride, the standards board shall adopt a standard which requires each employer who uses vinyl chloride or asbestos to report in a manner similar to the reporting required pursuant to Section 5209 of Title 8 of the California Administrative Code.
 
@@ -7494,7 +7494,7 @@ The standards board shall adopt one or more standards requiring each employer wh
 
 <a id="sec-9031"></a>
 
-#### [9031.](../../../src/law/us-ca/LAB/9031.xml "LAB9031.19859472")
+#### [9031.](../../../src/law/us-ca/LAB/9031.xml "LAB9031.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9031.)
 
 The division shall transmit a copy of each report specified in [Section 9030][LAB 9030] to any bargaining representatives, and other representatives known to the division, of affected employees of the reporting employer. A copy of each report shall be posted by the employer in the location or locations where the carcinogen is used, which shall be conspicuous to affected employees, as shall be provided in the standards.
 
@@ -7502,7 +7502,7 @@ The division shall transmit a copy of each report specified in [Section 9030][LA
 
 <a id="sec-9032"></a>
 
-#### [9032.](../../../src/law/us-ca/LAB/9032.xml "LAB9032.19859472")
+#### [9032.](../../../src/law/us-ca/LAB/9032.xml "LAB9032.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9032.)
 
 The division shall make every effort to ascertain the identities of existing users of carcinogens and to notify, inform, and educate them about the requirements of this part. The division shall utilize all appropriate means of communication and education, including direct mailings to employers, the use of courses, workshops, and seminars, advertising in mass media, trade and employee publications, and professional and scientific journals, contact with trade associations, employee representatives, and professional and scientific societies, and cooperation with other governmental agencies to inform affected employees, employers, and the public of the requirements of this part.
 
@@ -7516,7 +7516,7 @@ The division shall make every effort to ascertain the identities of existing use
 
 <a id="sec-9040"></a>
 
-#### [9040.](../../../src/law/us-ca/LAB/9040.xml "LAB9040.2020370226")
+#### [9040.](../../../src/law/us-ca/LAB/9040.xml "LAB9040.2020370226") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9040.)
 
 Every employer using carcinogens shall provide for medical examinations of affected employees where required by standards adopted pursuant to subdivision (c) of [Section 142.3][LAB 142.3]. The standards board shall continue to require medical examinations in at least as effective a manner as provided in Sections 5208, 5209, and 5210 of Title 8 of the California Administrative Code on January 1, 1986.
 
@@ -7530,7 +7530,7 @@ Every employer using carcinogens shall provide for medical examinations of affec
 
 <a id="sec-9050"></a>
 
-#### [9050.](../../../src/law/us-ca/LAB/9050.xml "LAB9050.19859472")
+#### [9050.](../../../src/law/us-ca/LAB/9050.xml "LAB9050.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9050.)
 
 The division shall establish priorities for the performance of inspections of premises for which uses have been reported pursuant to [Section 9030][LAB 9030] and shall perform as many of these inspections as possible within the limits of the resources available to it for that purpose.
 
@@ -7538,7 +7538,7 @@ The division shall establish priorities for the performance of inspections of pr
 
 <a id="sec-9051"></a>
 
-#### [9051.](../../../src/law/us-ca/LAB/9051.xml "LAB9051.19859472")
+#### [9051.](../../../src/law/us-ca/LAB/9051.xml "LAB9051.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9051.)
 
 If an authorized representative of the division determines on the basis of an inspection that an employer is using a carcinogen in violation of the standards pertaining to its use, he or she shall immediately notify the employer and affected employees.
 
@@ -7546,7 +7546,7 @@ If an authorized representative of the division determines on the basis of an in
 
 <a id="sec-9052"></a>
 
-#### [9052.](../../../src/law/us-ca/LAB/9052.xml "LAB9052.19859472")
+#### [9052.](../../../src/law/us-ca/LAB/9052.xml "LAB9052.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9052.)
 
 Upon request of any employer or any employee, or upon its own initiative, the OSHA Consultation Unit of the department shall provide consultation services regarding the use of a carcinogen and may offer educational programs to inform employers and employees of the provisions of this part.
 
@@ -7560,7 +7560,7 @@ Upon request of any employer or any employee, or upon its own initiative, the OS
 
 <a id="sec-9060"></a>
 
-#### [9060.](../../../src/law/us-ca/LAB/9060.xml "LAB9060.20172835")
+#### [9060.](../../../src/law/us-ca/LAB/9060.xml "LAB9060.20172835") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9060.)
 
 The civil penalties prescribed by Chapter 4 (commencing with [Section 6423][LAB 6423]) of Part 1 shall be applicable to violations of standards and special orders regulating the use of carcinogens, except as modified by the following:
 
@@ -7576,7 +7576,7 @@ The maximum limitations on civil penalties specified in Chapter 4 (commencing wi
 
 <a id="sec-9061"></a>
 
-#### [9061.](../../../src/law/us-ca/LAB/9061.xml "LAB9061.19859472")
+#### [9061.](../../../src/law/us-ca/LAB/9061.xml "LAB9061.19859472") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9061.)
 
 (a) For purposes of this part, “serious violation” shall have the meaning specified in [Section 6432][LAB 6432] and, except as provided in subdivision (b), shall additionally include any violation of a standard or special order respecting the use of a carcinogen.
 
@@ -7598,7 +7598,7 @@ The maximum limitations on civil penalties specified in Chapter 4 (commencing wi
 
 <a id="sec-9100"></a>
 
-#### [9100.](../../../src/law/us-ca/LAB/9100.xml "LAB9100.20018561")
+#### [9100.](../../../src/law/us-ca/LAB/9100.xml "LAB9100.20018561") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9100.)
 
 For purposes of this chapter, “sales floor” means any area where the public is invited to shop, whether indoors or outdoors.
 
@@ -7606,7 +7606,7 @@ For purposes of this chapter, “sales floor” means any area where the public 
 
 <a id="sec-9101"></a>
 
-#### [9101.](../../../src/law/us-ca/LAB/9101.xml "LAB9101.20018561")
+#### [9101.](../../../src/law/us-ca/LAB/9101.xml "LAB9101.20018561") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9101.)
 
 For purposes of this chapter, “working warehouse” means a wholesale or retail establishment in which both of the following occur:
 
@@ -7618,7 +7618,7 @@ For purposes of this chapter, “working warehouse” means a wholesale or retai
 
 <a id="sec-9102"></a>
 
-#### [9102.](../../../src/law/us-ca/LAB/9102.xml "LAB9102.2002664166")
+#### [9102.](../../../src/law/us-ca/LAB/9102.xml "LAB9102.2002664166") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9102.)
 
 (a) The owner, manager, or operator of a working warehouse shall secure merchandise stored on shelves higher than 12 feet above the sales floor. Methods of securing merchandise shall include rails, fencing, netting, security doors, gates, cables, or the binding of items on a pallet into one unit by shrink-wrapping, metal or plastic banding, or by tying items together with a cord.
 
@@ -7628,7 +7628,7 @@ For purposes of this chapter, “working warehouse” means a wholesale or retai
 
 <a id="sec-9103"></a>
 
-#### [9103.](../../../src/law/us-ca/LAB/9103.xml "LAB9103.2002664167")
+#### [9103.](../../../src/law/us-ca/LAB/9103.xml "LAB9103.2002664167") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9103.)
 
 (a) When heavy machinery is used to move merchandise from a shelf, there shall be a safety zone established to temporarily block customers from entering areas where merchandise could fall during removal from a shelf.
 
@@ -7638,7 +7638,7 @@ For purposes of this chapter, “working warehouse” means a wholesale or retai
 
 <a id="sec-9104"></a>
 
-#### [9104.](../../../src/law/us-ca/LAB/9104.xml "LAB9104.20018561")
+#### [9104.](../../../src/law/us-ca/LAB/9104.xml "LAB9104.20018561") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9104.)
 
 An owner, manager, or operator of a working warehouse who employs more than 50 employees shall submit to the division, a report of all known injuries requiring hospitalization, including emergency room medical treatment, or deaths occurring to customers as the result of falling merchandise. The report shall be filed within 30 days of December 31, 2002, and within 30 days of December 31, 2003. Each year, a corporation owning, managing, or operating more than one working warehouse may submit a single report on behalf of all of the corporation’s working warehouses in the state, provided that the report identifies the location of the warehouse where each reportable incident occurred.
 
@@ -7652,7 +7652,7 @@ An owner, manager, or operator of a working warehouse who employs more than 50 e
 
 <a id="sec-9110"></a>
 
-### [9110.](../../../src/law/us-ca/LAB/9110.xml "LAB9110.20213222")
+### [9110.](../../../src/law/us-ca/LAB/9110.xml "LAB9110.20213222") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9110.)
 
 (a) For purposes of this section, the following terms have the following meanings:
 
@@ -7682,7 +7682,7 @@ An owner, manager, or operator of a working warehouse who employs more than 50 e
 
 <a id="sec-9150"></a>
 
-### [9150.](../../../src/law/us-ca/LAB/9150.xml "LAB9150.2023563")
+### [9150.](../../../src/law/us-ca/LAB/9150.xml "LAB9150.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9150.)
 
 (a) The Legislature finds and declares the following:
 
@@ -7714,7 +7714,7 @@ An owner, manager, or operator of a working warehouse who employs more than 50 e
 
 <a id="sec-9151"></a>
 
-### [9151.](../../../src/law/us-ca/LAB/9151.xml "LAB9151.2023563")
+### [9151.](../../../src/law/us-ca/LAB/9151.xml "LAB9151.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9151.)
 
 As used in this part:
 
@@ -7758,7 +7758,7 @@ As used in this part:
 
 <a id="sec-9152"></a>
 
-### [9152.](../../../src/law/us-ca/LAB/9152.xml "LAB9152.2023563")
+### [9152.](../../../src/law/us-ca/LAB/9152.xml "LAB9152.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9152.)
 
 (a) The Safety on Productions Pilot Program is hereby established. Commencing July 1, 2025, until June 30, 2030, inclusive, an employer for a motion picture production that receives a motion picture tax credit pursuant to a tax credit program that succeeds, on or after July 1, 2025, the tax credit program established in Section 17053.98 or 23698 of the Revenue and Taxation Code shall, for that motion picture production, hire or assign a safety advisor for California filming activities by the time the department heads start the preproduction process of planning for construction or high-risk activities to perform a risk assessment and, if required under this part, a specific risk assessment, to be completed in collaboration and consultation with appropriate production personnel, including, but not limited to, department heads and those with specialized knowledge. There shall be a dedicated safety advisor present on every motion picture production in the pilot program who is assigned exclusively to that motion picture production. The safety advisor shall have the authority to determine which worksite is most appropriate to have a physical presence on when multiple production-related activities are taking place in multiple locations.
 
@@ -7778,7 +7778,7 @@ As used in this part:
 
 (i) (1) The Industry-Wide Labor-Management Safety Committee and the California Film Commission shall jointly select an organization or firm to perform a written evaluation of the pilot program. The selected organization or firm shall review and assess the final safety evaluation reports on or before June 30, 2029, and make a nonbinding set of recommendations to the Legislature as to whether the pilot program should be implemented on a permanent basis and to what other motion pictures productions in this state it should, or should not, be extended. The California Film Commission shall not be responsible for the cost of the written evaluation.
 
-(2) The report submitted pursuant to paragraph (1) shall be submitted in compliance with [Section 9795 of the Government Code][GOV 9795].
+(2) The report submitted pursuant to paragraph (1) shall be submitted in compliance with Section 9795 of the Government Code.
 
 (j)  This section shall remain in effect only until January 1, 2031, and as of that date is repealed.
 
@@ -7786,7 +7786,7 @@ As used in this part:
 
 <a id="sec-9152.5"></a>
 
-### [9152.5.](../../../src/law/us-ca/LAB/9152.5.xml "LAB9152.5.2023563")
+### [9152.5.](../../../src/law/us-ca/LAB/9152.5.xml "LAB9152.5.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9152.5.)
 
 Risk assessments shall be performed in accordance with the following:
 
@@ -7844,7 +7844,7 @@ Risk assessments shall be performed in accordance with the following:
 
 <a id="sec-9153"></a>
 
-### [9153.](../../../src/law/us-ca/LAB/9153.xml "LAB9153.2023563")
+### [9153.](../../../src/law/us-ca/LAB/9153.xml "LAB9153.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9153.)
 
 (a) A firearm or blank shall only be permitted on motion picture productions, for the purposes of rehearsal, actor training, the filming of an on-camera sequence, or other development of content of the motion picture production with individuals of the performers or crew, under the following conditions:
 
@@ -7876,7 +7876,7 @@ Risk assessments shall be performed in accordance with the following:
 
 <a id="sec-9154"></a>
 
-### [9154.](../../../src/law/us-ca/LAB/9154.xml "LAB9154.2023563")
+### [9154.](../../../src/law/us-ca/LAB/9154.xml "LAB9154.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9154.)
 
 (a) Employers engaged in motion picture production shall report to the division any serious injury or illness, or death, of an employee occurring in a place of employment or in connection with any employment pursuant to Section 342 of Title 8 of the California Code of Regulations. Pursuant to [Section 6309][LAB 6309], if the division learns or has reason to believe that an employment or place of employment is not safe or is injurious to the welfare of an employee, the division, on its own motion or upon complaint, may summarily investigate the employment or place of employment. Every inspection conducted by the division shall include an evaluation of the employer’s injury prevention program established pursuant to [Section 6401.7][LAB 6401.7] and any risk assessment for those participating in the pilot program established pursuant to Sections 9152 and 9152.5.
 
@@ -7886,7 +7886,7 @@ Risk assessments shall be performed in accordance with the following:
 
 <a id="sec-9155"></a>
 
-### [9155.](../../../src/law/us-ca/LAB/9155.xml "LAB9155.2023563")
+### [9155.](../../../src/law/us-ca/LAB/9155.xml "LAB9155.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9155.)
 
 (a) Ammunition shall not be permitted on a motion picture production, except as follows:
 
@@ -7902,7 +7902,7 @@ Risk assessments shall be performed in accordance with the following:
 
 <a id="sec-9156"></a>
 
-### [9156.](../../../src/law/us-ca/LAB/9156.xml "LAB9156.2023563")
+### [9156.](../../../src/law/us-ca/LAB/9156.xml "LAB9156.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9156.)
 
 Every employer shall require that any employee responsible for handling, or in proximity to, firearms on set completes a Contract Services Administration Trust Fund (CSATF) Firearms Safety Course for the Entertainment Industry, or an equivalent training, as determined by the Industry-Wide Labor-Management Safety Committee. This training requirement shall be paid for by the employer and is not limited to crew or guild members.
 
@@ -7910,7 +7910,7 @@ Every employer shall require that any employee responsible for handling, or in p
 
 <a id="sec-9157"></a>
 
-### [9157.](../../../src/law/us-ca/LAB/9157.xml "LAB9157.2023563")
+### [9157.](../../../src/law/us-ca/LAB/9157.xml "LAB9157.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9157.)
 
 An employer shall comply with this part and any applicable safety standard.
 
@@ -7918,7 +7918,7 @@ An employer shall comply with this part and any applicable safety standard.
 
 <a id="sec-9158"></a>
 
-### [9158.](../../../src/law/us-ca/LAB/9158.xml "LAB9158.2023563")
+### [9158.](../../../src/law/us-ca/LAB/9158.xml "LAB9158.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9158.)
 
 This part does not apply to the following persons when they are on the perimeter of a set where motion picture production is happening:
 
@@ -7930,7 +7930,7 @@ This part does not apply to the following persons when they are on the perimeter
 
 <a id="sec-9159"></a>
 
-### [9159.](../../../src/law/us-ca/LAB/9159.xml "LAB9159.2023563")
+### [9159.](../../../src/law/us-ca/LAB/9159.xml "LAB9159.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9159.)
 
 The division shall enforce this part.
 
@@ -7938,7 +7938,7 @@ The division shall enforce this part.
 
 <a id="sec-9160"></a>
 
-### [9160.](../../../src/law/us-ca/LAB/9160.xml "LAB9160.2023563")
+### [9160.](../../../src/law/us-ca/LAB/9160.xml "LAB9160.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9160.)
 
 This part shall not prevent or limit employer adoption of stricter safety standards.
 
@@ -7946,7 +7946,7 @@ This part shall not prevent or limit employer adoption of stricter safety standa
 
 <a id="sec-9161"></a>
 
-### [9161.](../../../src/law/us-ca/LAB/9161.xml "LAB9161.2023563")
+### [9161.](../../../src/law/us-ca/LAB/9161.xml "LAB9161.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9161.)
 
 This part shall become operative on January 1, 2025.
 
@@ -7960,11 +7960,11 @@ This part shall become operative on January 1, 2025.
 
 <a id="sec-9250"></a>
 
-### [9250.](../../../src/law/us-ca/LAB/9250.xml "LAB9250.20227592")
+### [9250.](../../../src/law/us-ca/LAB/9250.xml "LAB9250.20227592") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9250.)
 
 For purposes of this part, the following definitions apply:
 
-(a) “Auxiliary organization” means an entity that is included as an auxiliary organization pursuant to [Section 89901 of the Education Code][EDC 89901].
+(a) “Auxiliary organization” means an entity that is included as an auxiliary organization pursuant to Section 89901 of the Education Code.
 
 (b) “Contract” means an existing event and reservation agreement between a contracting entity and an entertainment events vendor to set up, operate, or tear down a live event at a public events venue.
 
@@ -7996,13 +7996,13 @@ For purposes of this part, the following definitions apply:
 
 (p) “Operate” means to operate effects on an event set, including, but not limited to, lighting, sound, pyrotechnics, machinery, electrical apparatus, scenery, audiovisual, or rigging.
 
-(q) “Skilled and trained workforce” has the same meaning as defined in [Section 2601 of the Public Contract Code][PCC 2601].
+(q) “Skilled and trained workforce” has the same meaning as defined in Section 2601 of the Public Contract Code.
 
 <p class="history">Added by Stats. 2022, Ch. 759, Sec. 2.   (AB 1775)   Effective January 1, 2023.</p>
 
 <a id="sec-9251"></a>
 
-### [9251.](../../../src/law/us-ca/LAB/9251.xml "LAB9251.20249692")
+### [9251.](../../../src/law/us-ca/LAB/9251.xml "LAB9251.20249692") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9251.)
 
 (a) A contracting entity shall require an entertainment events vendor to certify for its employees, and any subcontractors’ employees, as part of the contract for production of any live event at its public events venue, both of the following:
 
@@ -8022,7 +8022,7 @@ For purposes of this part, the following definitions apply:
 
 (B) What training or certification the employee has completed and the date of certification, as specified by this section.
 
-(2) The contract is subject to [Section 7928.801 of the Government Code][GOV 7928.801].
+(2) The contract is subject to Section 7928.801 of the Government Code.
 
 (3) The contracting entity may use or disclose to third parties the information provided pursuant to paragraph (1) for the purpose of carrying out the contracting entity’s duties under the contract, including, but not limited to, verifying an employee’s training and certification, but shall not use or disclose the information for purposes unrelated to the contracting entity’s duties under the contract.
 
@@ -8032,7 +8032,7 @@ For purposes of this part, the following definitions apply:
 
 <a id="sec-9252"></a>
 
-### [9252.](../../../src/law/us-ca/LAB/9252.xml "LAB9252.20249693")
+### [9252.](../../../src/law/us-ca/LAB/9252.xml "LAB9252.20249693") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9252.)
 
 (a) The division shall enforce this part by the issuance of a citation alleging a violation of this part and a notice of civil penalty in a manner consistent with [Section 6317][LAB 6317]. Any person who receives a citation and penalty may appeal the citation and penalty to the appeals board in a manner consistent with [Section 6319][LAB 6319].
 
@@ -8046,7 +8046,7 @@ For purposes of this part, the following definitions apply:
 
 <a id="sec-9252.1"></a>
 
-### [9252.1.](../../../src/law/us-ca/LAB/9252.1.xml "LAB9252.1.20249694")
+### [9252.1.](../../../src/law/us-ca/LAB/9252.1.xml "LAB9252.1.20249694") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9252.1.)
 
 This part may also alternatively be enforced by a public prosecutor pursuant to Chapter 8 (commencing with [Section 180][LAB 180]) of Division 1. If this part is enforced by a public prosecutor, then the public prosecutor may seek injunctive relief to prevent continued violations of [Section 9251][LAB 9251] and a maximum penalty of five hundred dollars (\$500) per violation shall apply in lieu of [Section 9252][LAB 9252] or any other division enforcement requirements or appeals process.
 
@@ -8054,7 +8054,7 @@ This part may also alternatively be enforced by a public prosecutor pursuant to 
 
 <a id="sec-9253"></a>
 
-### [9253.](../../../src/law/us-ca/LAB/9253.xml "LAB9253.20227592")
+### [9253.](../../../src/law/us-ca/LAB/9253.xml "LAB9253.20227592") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9253.)
 
 This part, or any related health and safety standard, does not prevent or limit an employer, contracting entity, or entertainment events vendor from adopting stricter safety standards.
 
@@ -8062,7 +8062,7 @@ This part, or any related health and safety standard, does not prevent or limit 
 
 <a id="sec-9254"></a>
 
-### [9254.](../../../src/law/us-ca/LAB/9254.xml "LAB9254.20227592")
+### [9254.](../../../src/law/us-ca/LAB/9254.xml "LAB9254.20227592") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9254.)
 
 Nothing in this part relieves an employer from conducting any other training required under Title 8 of the California Code of Regulations and complying with any other occupational safety and health law or regulation, as applicable.
 
@@ -8070,47 +8070,6 @@ Nothing in this part relieves an employer from conducting any other training req
 
 <!-- Cross-reference links: generated by tools/render_md.py (LINK_PATTERNS); not part of the Legislature's text. -->
 
-[BPC 22950.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22950.5.
-[BPC 7058.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7058.5.
-[BPC 7109.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7109.5.
-[BPC 7185]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7185.
-[CIV 56.05]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=56.05.
-[EDC 89901]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=89901.
-[EVID 1061]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=1061.
-[FAC 12981]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAC&sectionNum=12981.
-[FAC 14004.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAC&sectionNum=14004.5.
-[FGC 17]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FGC&sectionNum=17.
-[GOV 11346.4]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=11346.4.
-[GOV 11349.6]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=11349.6.
-[GOV 11426]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=11426.
-[GOV 6103]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6103.
-[GOV 7170]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7170.
-[GOV 7924.510]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7924.510.
-[GOV 7928.801]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7928.801.
-[GOV 8629]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=8629.
-[GOV 9795]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=9795.
-[HSC 105250]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=105250.
-[HSC 108952]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=108952.
-[HSC 108954.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=108954.5.
-[HSC 109900]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=109900.
-[HSC 118600]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=118600.
-[HSC 1204]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1204.
-[HSC 1206]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1206.
-[HSC 1250]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1250.
-[HSC 130076]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=130076.
-[HSC 131021]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=131021.
-[HSC 1418]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1418.
-[HSC 1596.78]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1596.78.
-[HSC 1596.792]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1596.792.
-[HSC 1596.795]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1596.795.
-[HSC 1799.113]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1799.113.
-[HSC 18930]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=18930.
-[HSC 25505]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=25505.
-[HSC 25532]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=25532.
-[HSC 25910]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=25910.
-[HSC 7014]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=7014.
-[INS 11750.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11750.1.
-[INS 11759.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11759.1.
 [LAB 1010]: division-2.md#sec-1010
 [LAB 132a]: division-1.md#sec-132a
 [LAB 140]: division-1.md#sec-140
@@ -8243,13 +8202,3 @@ Nothing in this part relieves an employer from conducting any other training req
 [LAB 9251]: #sec-9251
 [LAB 9252]: #sec-9252
 [LAB 98.7]: division-1.md#sec-98.7
-[PCC 20101]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=20101.
-[PCC 2601]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=2601.
-[PEN 1170]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1170.
-[PEN 192]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=192.
-[PEN 409.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=409.5.
-[PEN 7]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=7.
-[PRC 4103]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4103.
-[PUC 229]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=229.
-[VEH 410]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=410.
-[VEH 655]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=655.

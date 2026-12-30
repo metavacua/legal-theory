@@ -16,7 +16,7 @@ source: ../../../src/law/us-ca/SOURCE.txt
 
 <a id="sec-50"></a>
 
-### [50.](../../../src/law/us-ca/LAB/50.xml "LAB50.200285911")
+### [50.](../../../src/law/us-ca/LAB/50.xml "LAB50.200285911") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=50.)
 
 There is in the Labor and Workforce Development Agency the Department of Industrial Relations.
 
@@ -24,7 +24,7 @@ There is in the Labor and Workforce Development Agency the Department of Industr
 
 <a id="sec-50.5"></a>
 
-### [50.5.](../../../src/law/us-ca/LAB/50.5.xml "LAB50.5.1939276")
+### [50.5.](../../../src/law/us-ca/LAB/50.5.xml "LAB50.5.1939276") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=50.5.)
 
 One of the functions of the Department of Industrial Relations is to foster, promote, and develop the welfare of the wage earners of California, to improve their working conditions, and to advance their opportunities for profitable employment.
 
@@ -32,7 +32,7 @@ One of the functions of the Department of Industrial Relations is to foster, pro
 
 <a id="sec-50.6"></a>
 
-### [50.6.](../../../src/law/us-ca/LAB/50.6.xml "LAB50.6.195331")
+### [50.6.](../../../src/law/us-ca/LAB/50.6.xml "LAB50.6.195331") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=50.6.)
 
 The Department of Industrial Relations may assist and cooperate with the Wage and Hour Division, and the Children’s Bureau, United States Department of Labor, in the enforcement within this State of the Fair Labor Standards Act of 1938, and, subject to the regulations of the Administrator of the Wage and Hour Division, or the Chief of the Children’s Bureau, and subject to the laws of the State applicable to the receipt and expenditures of money, may be reimbursed by the division or the bureau for the reasonable cost of such assistance and cooperation.
 
@@ -40,7 +40,7 @@ The Department of Industrial Relations may assist and cooperate with the Wage an
 
 <a id="sec-50.7"></a>
 
-### [50.7.](../../../src/law/us-ca/LAB/50.7.xml "LAB50.7.1988")
+### [50.7.](../../../src/law/us-ca/LAB/50.7.xml "LAB50.7.1988") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=50.7.)
 
 (a) The Department of Industrial Relations is the state agency designated to be responsible for administering the state plan for the development and enforcement of occupational safety and health standards relating to issues covered by corresponding standards promulgated under the federal Occupational Safety and Health Act of 1970 (Public Law 91-596). The state plan shall be consistent with the provisions of state law governing occupational safety and health, including, but not limited to, Chapter 6 (commencing with [Section 140][LAB 140]) and Chapter 6.5 (commencing with [Section 148][LAB 148]) of Division 1, and Division 5 (commencing with [Section 6300][LAB 6300]), of this code.
 
@@ -54,7 +54,7 @@ The Department of Industrial Relations may assist and cooperate with the Wage an
 
 <a id="sec-50.8"></a>
 
-### [50.8.](../../../src/law/us-ca/LAB/50.8.xml "LAB50.8.19781245")
+### [50.8.](../../../src/law/us-ca/LAB/50.8.xml "LAB50.8.19781245") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=50.8.)
 
 The department shall develop a long range program for upgrading and expanding the resources of the State of California in the area of occupational health and medicine. The program shall include a contractual agreement with the University of California for the creation of occupational health centers affiliated with regional schools of medicine and public health. One such occupational health center shall be situated in the northern part of the state and one in the southern part. The primary function of these occupational health centers shall be the training of occupational physicians and nurses, toxicologists, epidemiologists, and industrial hygienists. In addition, the centers shall serve as referral centers for occupational illnesses and shall engage in research on the causes, diagnosis, and prevention of occupational illnesses.
 
@@ -64,7 +64,7 @@ The centers shall also inform the Division of Occupational Safety and Health Adm
 
 <a id="sec-50.9"></a>
 
-### [50.9.](../../../src/law/us-ca/LAB/50.9.xml "LAB50.9.1979880")
+### [50.9.](../../../src/law/us-ca/LAB/50.9.xml "LAB50.9.1979880") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=50.9.)
 
 In furtherance of the provisions of [Section 50.5][LAB 50.5], the director, or the Director of Employment Development, may comment on the impact of actions or projects proposed by public agencies on opportunities for profitable employment, and such agencies shall consider such comments in their decisions.
 
@@ -72,7 +72,7 @@ In furtherance of the provisions of [Section 50.5][LAB 50.5], the director, or t
 
 <a id="sec-51"></a>
 
-### [51.](../../../src/law/us-ca/LAB/51.xml "LAB51.198314297")
+### [51.](../../../src/law/us-ca/LAB/51.xml "LAB51.198314297") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=51.)
 
 The department shall be conducted under the control of an executive officer known as Director of Industrial Relations. The Director of Industrial Relations shall be appointed by the Governor with the advice and consent of the Senate and hold office at the pleasure of the Governor and shall receive an annual salary provided for by Chapter 6 (commencing with Section 11550) of Part 1 of Division 3 of Title 2 of the Government Code.
 
@@ -80,7 +80,7 @@ The department shall be conducted under the control of an executive officer know
 
 <a id="sec-52"></a>
 
-### [52.](../../../src/law/us-ca/LAB/52.xml "LAB52.1949211")
+### [52.](../../../src/law/us-ca/LAB/52.xml "LAB52.1949211") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=52.)
 
 Except as otherwise prescribed in this code, the provisions of the Government Code relating to departments of the State shall govern and apply to the conduct of the department.
 
@@ -88,7 +88,7 @@ Except as otherwise prescribed in this code, the provisions of the Government Co
 
 <a id="sec-53"></a>
 
-### [53.](../../../src/law/us-ca/LAB/53.xml "LAB53.199410972")
+### [53.](../../../src/law/us-ca/LAB/53.xml "LAB53.199410972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=53.)
 
 Whenever in Section 1001 or in Part 1 (commencing with [Section 11000][LAB 11000]) of Division 3 of Title 2 of the Government Code “head of the department” or similar designation occurs, the same shall, for the purposes of this code, mean the director, except that in respect to matters which by the express provisions of this code are committed to or retained under the jurisdiction of the Division of Workers’ Compensation, the State Compensation Insurance Fund, the Occupational Safety and Health Standards Board, the Occupational Safety and Health Appeals Board, or the Industrial Welfare Commission the designation shall mean the Division of Workers’ Compensation, the Administrative Director of the Division of Workers’ Compensation, the Workers’ Compensation Appeals Board, the State Compensation Insurance Fund, the Occupational Safety and Health Standards Board, the Occupational Safety and Health Appeals Board, or the Industrial Welfare Commission, as the case may be.
 
@@ -96,7 +96,7 @@ Whenever in Section 1001 or in Part 1 (commencing with [Section 11000][LAB 11000
 
 <a id="sec-54"></a>
 
-### [54.](../../../src/law/us-ca/LAB/54.xml "LAB54.193790")
+### [54.](../../../src/law/us-ca/LAB/54.xml "LAB54.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=54.)
 
 The director shall perform all duties, exercise all powers and jurisdiction, assume and discharge all responsibilities, and carry out and effect all purposes vested by law in the department, except as otherwise expressly provided by this code.
 
@@ -104,7 +104,7 @@ The director shall perform all duties, exercise all powers and jurisdiction, ass
 
 <a id="sec-54.5"></a>
 
-### [54.5.](../../../src/law/us-ca/LAB/54.5.xml "LAB54.5.199410973")
+### [54.5.](../../../src/law/us-ca/LAB/54.5.xml "LAB54.5.199410973") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=54.5.)
 
 The director may appoint an attorney and assistants licensed to practice law in this state. In the absence of an appointment, the attorney for the Division of Workers’ Compensation shall also perform legal services for the department as the Director of Industrial Relations may direct.
 
@@ -112,15 +112,15 @@ The director may appoint an attorney and assistants licensed to practice law in 
 
 <a id="sec-55"></a>
 
-### [55.](../../../src/law/us-ca/LAB/55.xml "LAB55.199410974")
+### [55.](../../../src/law/us-ca/LAB/55.xml "LAB55.199410974") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=55.)
 
-For the purpose of administration the director shall organize the department subject to the approval of the Governor, in the manner he deems necessary properly to segregate and conduct the work of the department. Notwithstanding any provision in this code to the contrary, the director may require any division in the department to assist in the enforcement of any or all laws within the jurisdiction of the department. Except as provided in [Section 18930 of the Health and Safety Code][HSC 18930], the director may, in accordance with the provisions of Chapter 4.5 (commencing with Section 11371), Part 1, Division 3, Title 2 of the Government Code, make rules and regulations that are reasonably necessary to carry out the provisions of this chapter and to effectuate its purposes. The provisions of this section, however, shall not apply to the Division of Workers’ Compensation or the State Compensation Insurance Fund, except as to any power or jurisdiction within those divisions as may have been specifically conferred upon the director by law.
+For the purpose of administration the director shall organize the department subject to the approval of the Governor, in the manner he deems necessary properly to segregate and conduct the work of the department. Notwithstanding any provision in this code to the contrary, the director may require any division in the department to assist in the enforcement of any or all laws within the jurisdiction of the department. Except as provided in Section 18930 of the Health and Safety Code, the director may, in accordance with the provisions of Chapter 4.5 (commencing with Section 11371), Part 1, Division 3, Title 2 of the Government Code, make rules and regulations that are reasonably necessary to carry out the provisions of this chapter and to effectuate its purposes. The provisions of this section, however, shall not apply to the Division of Workers’ Compensation or the State Compensation Insurance Fund, except as to any power or jurisdiction within those divisions as may have been specifically conferred upon the director by law.
 
 <p class="history">Amended by Stats. 1994, Ch. 1097, Sec. 4.   Effective January 1, 1995.</p>
 
 <a id="sec-56"></a>
 
-### [56.](../../../src/law/us-ca/LAB/56.xml "LAB56.20124677")
+### [56.](../../../src/law/us-ca/LAB/56.xml "LAB56.20124677") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=56.)
 
 The work of the department shall be divided into at least five divisions known as the Division of Workers’ Compensation, the Division of Occupational Safety and Health, the Division of Labor Standards Enforcement, the Division of Apprenticeship Standards, and the State Compensation Insurance Fund.
 
@@ -128,7 +128,7 @@ The work of the department shall be divided into at least five divisions known a
 
 <a id="sec-57"></a>
 
-### [57.](../../../src/law/us-ca/LAB/57.xml "LAB57.1973993")
+### [57.](../../../src/law/us-ca/LAB/57.xml "LAB57.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=57.)
 
 Each division shall be in charge of a chief who shall be appointed by the Governor and shall receive a salary fixed in accordance with law, and shall serve at the pleasure of the director.
 
@@ -136,7 +136,7 @@ Each division shall be in charge of a chief who shall be appointed by the Govern
 
 <a id="sec-57.1"></a>
 
-### [57.1.](../../../src/law/us-ca/LAB/57.1.xml "LAB57.1.197972")
+### [57.1.](../../../src/law/us-ca/LAB/57.1.xml "LAB57.1.197972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=57.1.)
 
 (a) The Chief of the Division of Occupational Safety and Health shall receive an annual salary as provided by Chapter 6 (commencing with Section 11550) of Part 1 of Division 3 of Title 2 of the Government Code.
 
@@ -146,7 +146,7 @@ Each division shall be in charge of a chief who shall be appointed by the Govern
 
 <a id="sec-57.2"></a>
 
-### [57.2.](../../../src/law/us-ca/LAB/57.2.xml "LAB57.2.20256241")
+### [57.2.](../../../src/law/us-ca/LAB/57.2.xml "LAB57.2.20256241") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=57.2.)
 
 (a) (1) Upon appropriation by the Legislature and notwithstanding any other law, upon intake of a complaint from an agricultural employee by any department, division, or board within the Labor and Workforce Development Agency, the appropriate entity shall collaborate with each other and take all reasonable efforts to transmit the complaint to the appropriate entity for processing and investigation.
 
@@ -170,7 +170,7 @@ Each division shall be in charge of a chief who shall be appointed by the Govern
 
 <a id="sec-57.5"></a>
 
-### [57.5.](../../../src/law/us-ca/LAB/57.5.xml "LAB57.5.19451431")
+### [57.5.](../../../src/law/us-ca/LAB/57.5.xml "LAB57.5.19451431") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=57.5.)
 
 All duties, powers, and jurisdiction relating to the administration of the State Compensation Insurance Fund shall be vested in the Board of Directors of the State Compensation Insurance Fund.
 
@@ -178,7 +178,7 @@ All duties, powers, and jurisdiction relating to the administration of the State
 
 <a id="sec-58"></a>
 
-### [58.](../../../src/law/us-ca/LAB/58.xml "LAB58.193790")
+### [58.](../../../src/law/us-ca/LAB/58.xml "LAB58.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=58.)
 
 The department shall have possession and control of all records, books, papers, offices, equipment, supplies, moneys, funds, appropriations, land, and other property, real or personal, held for the benefit or use of all commissions, divisions, and offices of the department and the title to all such property held for the use and benefit of the State is hereby transferred to the State.
 
@@ -186,7 +186,7 @@ The department shall have possession and control of all records, books, papers, 
 
 <a id="sec-59"></a>
 
-### [59.](../../../src/law/us-ca/LAB/59.xml "LAB59.193790")
+### [59.](../../../src/law/us-ca/LAB/59.xml "LAB59.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=59.)
 
 The department through its appropriate officers shall administer and enforce all laws imposing any duty, power, or function upon the offices or officers of the department.
 
@@ -194,7 +194,7 @@ The department through its appropriate officers shall administer and enforce all
 
 <a id="sec-60"></a>
 
-### [60.](../../../src/law/us-ca/LAB/60.xml "LAB60.1994146137")
+### [60.](../../../src/law/us-ca/LAB/60.xml "LAB60.1994146137") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=60.)
 
 Except as otherwise provided, the provisions of Divisions 4 and 4.5 of this code shall be administered and enforced by the Division of Workers’ Compensation.
 
@@ -202,7 +202,7 @@ Except as otherwise provided, the provisions of Divisions 4 and 4.5 of this code
 
 <a id="sec-60.5"></a>
 
-### [60.5.](../../../src/law/us-ca/LAB/60.5.xml "LAB60.5.197972")
+### [60.5.](../../../src/law/us-ca/LAB/60.5.xml "LAB60.5.197972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=60.5.)
 
 (a) The provisions of Part 1 of Division 5 of this code shall be administered and enforced by the department through the Division of Occupational Safety and Health, subject to the direction of the director pursuant to [Section 50.7][LAB 50.7].
 
@@ -218,15 +218,15 @@ Except as otherwise provided, the provisions of Divisions 4 and 4.5 of this code
 
 <a id="sec-60.6"></a>
 
-### [60.6.](../../../src/law/us-ca/LAB/60.6.xml "LAB60.6.197972")
+### [60.6.](../../../src/law/us-ca/LAB/60.6.xml "LAB60.6.197972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=60.6.)
 
-All persons serving in the state civil service in the Division of Industrial Safety or in the Occupational Health Branch of the State Department of Health Services, and engaged in the performance of a function transferred to the Division of Occupational Safety and Health shall, in accordance with [Section 19370 of the Government Code][GOV 19370], remain in the state civil service and are hereby transferred to the Department of Industrial Relations. The status, positions, and rights of such persons shall not be affected by their transfer and shall continue to be retained by them pursuant to the State Civil Service Act, except as to positions the duties of which are vested in a position that is exempt from civil service.
+All persons serving in the state civil service in the Division of Industrial Safety or in the Occupational Health Branch of the State Department of Health Services, and engaged in the performance of a function transferred to the Division of Occupational Safety and Health shall, in accordance with Section 19370 of the Government Code, remain in the state civil service and are hereby transferred to the Department of Industrial Relations. The status, positions, and rights of such persons shall not be affected by their transfer and shall continue to be retained by them pursuant to the State Civil Service Act, except as to positions the duties of which are vested in a position that is exempt from civil service.
 
 <p class="history">Added by Stats. 1979, Ch. 72.</p>
 
 <a id="sec-60.7"></a>
 
-### [60.7.](../../../src/law/us-ca/LAB/60.7.xml "LAB60.7.197972")
+### [60.7.](../../../src/law/us-ca/LAB/60.7.xml "LAB60.7.197972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=60.7.)
 
 The Division of Occupational Safety and Health shall have possession and control of all records, books, papers, offices, equipment, supplies, moneys, funds, appropriations, land, licenses, permits, agreements, contracts, claims, judgments, and other property, real or personal, held for the benefit or use of the Division of Industrial Safety and the Occupational Health Branch of the State Department of Health Services with respect to the functions of those organizations that are transferred to the Division of Occupational Safety and Health.
 
@@ -234,7 +234,7 @@ The Division of Occupational Safety and Health shall have possession and control
 
 <a id="sec-60.8"></a>
 
-### [60.8.](../../../src/law/us-ca/LAB/60.8.xml "LAB60.8.197972")
+### [60.8.](../../../src/law/us-ca/LAB/60.8.xml "LAB60.8.197972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=60.8.)
 
 The Division of Occupational Safety and Health may expend money appropriated for the administration of the laws the enforcement of which is committed to the division. Such expenditures by the division shall be made in accordance with law in carrying out the purposes for which the appropriations were made.
 
@@ -242,7 +242,7 @@ The Division of Occupational Safety and Health may expend money appropriated for
 
 <a id="sec-60.9"></a>
 
-### [60.9.](../../../src/law/us-ca/LAB/60.9.xml "LAB60.9.19892991")
+### [60.9.](../../../src/law/us-ca/LAB/60.9.xml "LAB60.9.19892991") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=60.9.)
 
 There is within the Division of Occupational Safety and Health an occupational health unit and an occupational safety unit, which shall assist in the performance of occupational health functions and occupational safety functions, respectively, assigned to the division by law. There is also within the occupational health unit an occupational carcinogen control unit responsible for implementing the division’s obligations pursuant to the Occupational Carcinogens Control Act of 1976 (Part 10 (commencing with Sec. 9000)). The division, in performing its responsibilities under this code, shall provide for laboratory services and service personnel with respect to occupational health matters by interagency agreement with the State Department of Health Services or another public entity, by contract with a private sector laboratory, or by establishment of a laboratory within the division, or by a combination thereof. In the event that the division contracts with the private sector for laboratory services, the division shall enter into an interagency agreement with the State Department of Health Services for quality control and performance evaluation of the contract laboratory as well as analysis of nonroutine laboratory samples.
 
@@ -250,7 +250,7 @@ There is within the Division of Occupational Safety and Health an occupational h
 
 <a id="sec-61"></a>
 
-### [61.](../../../src/law/us-ca/LAB/61.xml "LAB61.1976746")
+### [61.](../../../src/law/us-ca/LAB/61.xml "LAB61.1976746") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=61.)
 
 The provisions of Chapter 1 (commencing with [Section 1171][LAB 1171]) of Part 4 of Division 2 shall be administered and enforced by the department through the Division of Labor Standards Enforcement.
 
@@ -258,7 +258,7 @@ The provisions of Chapter 1 (commencing with [Section 1171][LAB 1171]) of Part 4
 
 <a id="sec-62"></a>
 
-### [62.](../../../src/law/us-ca/LAB/62.xml "LAB62.193790")
+### [62.](../../../src/law/us-ca/LAB/62.xml "LAB62.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=62.)
 
 The department may expend money appropriated for the administration of the provisions of the laws, the enforcement of which is committed to the department. The department may expend such money for the use, support, or maintenance of any commission or office of the department. Such expenditures by the department shall be made in accordance with law in carrying on the work for which such appropriations were made.
 
@@ -266,7 +266,7 @@ The department may expend money appropriated for the administration of the provi
 
 <a id="sec-62.5"></a>
 
-### [62.5.](../../../src/law/us-ca/LAB/62.5.xml "LAB62.5.2026833")
+### [62.5.](../../../src/law/us-ca/LAB/62.5.xml "LAB62.5.2026833") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=62.5.)
 
 (a) (1) The Workers’ Compensation Administration Revolving Fund is hereby created as a special account in the State Treasury. Money in the fund may be expended by the department, upon appropriation by the Legislature, for all of the following purposes, and may not be used or borrowed for any other purpose:
 
@@ -278,7 +278,7 @@ The department may expend money appropriated for the administration of the provi
 
 (2) The fund shall consist of surcharges made pursuant to subparagraph (A) of paragraph (1) of subdivision (f).
 
-(b) (1) The Uninsured Employers Benefits Trust Fund is hereby created as a special trust fund account in the State Treasury, of which the director is trustee, and its sources of funds are as provided in subparagraph (A) of paragraph (1) of subdivision (f). Notwithstanding [Section 13340 of the Government Code][GOV 13340], the fund is continuously appropriated for the payment of nonadministrative expenses of the workers’ compensation program for workers injured while employed by uninsured employers in accordance with Article 2 (commencing with [Section 3710][LAB 3710]) of Chapter 4 of Part 1 of Division 4, and shall not be used for any other purpose. All moneys collected shall be retained in the trust fund until paid as benefits to workers injured while employed by uninsured employers. Nonadministrative expenses include audits and reports of services prepared pursuant to subdivision (b) of [Section 3716.1][LAB 3716.1]. The surcharge amount for this fund shall be stated separately.
+(b) (1) The Uninsured Employers Benefits Trust Fund is hereby created as a special trust fund account in the State Treasury, of which the director is trustee, and its sources of funds are as provided in subparagraph (A) of paragraph (1) of subdivision (f). Notwithstanding Section 13340 of the Government Code, the fund is continuously appropriated for the payment of nonadministrative expenses of the workers’ compensation program for workers injured while employed by uninsured employers in accordance with Article 2 (commencing with [Section 3710][LAB 3710]) of Chapter 4 of Part 1 of Division 4, and shall not be used for any other purpose. All moneys collected shall be retained in the trust fund until paid as benefits to workers injured while employed by uninsured employers. Nonadministrative expenses include audits and reports of services prepared pursuant to subdivision (b) of [Section 3716.1][LAB 3716.1]. The surcharge amount for this fund shall be stated separately.
 
 (2) Notwithstanding any other provision of law, all references to the Uninsured Employers Fund shall mean the Uninsured Employers Benefits Trust Fund.
 
@@ -286,7 +286,7 @@ The department may expend money appropriated for the administration of the provi
 
 (4) Any moneys from penalties collected pursuant to [Section 3722][LAB 3722] as a result of the insurance coverage program established under [Section 90.3][LAB 90.3] shall be deposited in the State Treasury to the credit of the Workers’ Compensation Administration Revolving Fund created under this section, to cover expenses incurred by the director under the insurance coverage program. The amount of any penalties in excess of payment of administrative expenses incurred by the director for the insurance coverage program established under [Section 90.3][LAB 90.3] shall be deposited in the State Treasury to the credit of the Uninsured Employers Benefits Trust Fund for nonadministrative expenses, as prescribed in paragraph (1), and notwithstanding paragraph (1), shall only be available upon appropriation by the Legislature.
 
-(c) (1) The Subsequent Injuries Benefits Trust Fund is hereby created as a special trust fund account in the State Treasury, of which the director is trustee, and its sources of funds are as provided in subparagraph (A) of paragraph (1) of subdivision (f). Notwithstanding [Section 13340 of the Government Code][GOV 13340], the fund is continuously appropriated for the nonadministrative expenses of the workers’ compensation program for workers who have suffered serious injury and who are suffering from previous and serious permanent disabilities or physical impairments, in accordance with Article 5 (commencing with [Section 4750][LAB 4750]) of Chapter 2 of Part 2 of Division 4, and Section 4 of Article XIV of the California Constitution, and shall not be used for any other purpose. All moneys collected shall be retained in the trust fund until paid as benefits to workers who have suffered serious injury and who are suffering from previous and serious permanent disabilities or physical impairments. Nonadministrative expenses include audits and reports of services pursuant to subdivision (c) of [Section 4755][LAB 4755]. The surcharge amount for this fund shall be stated separately.
+(c) (1) The Subsequent Injuries Benefits Trust Fund is hereby created as a special trust fund account in the State Treasury, of which the director is trustee, and its sources of funds are as provided in subparagraph (A) of paragraph (1) of subdivision (f). Notwithstanding Section 13340 of the Government Code, the fund is continuously appropriated for the nonadministrative expenses of the workers’ compensation program for workers who have suffered serious injury and who are suffering from previous and serious permanent disabilities or physical impairments, in accordance with Article 5 (commencing with [Section 4750][LAB 4750]) of Chapter 2 of Part 2 of Division 4, and Section 4 of Article XIV of the California Constitution, and shall not be used for any other purpose. All moneys collected shall be retained in the trust fund until paid as benefits to workers who have suffered serious injury and who are suffering from previous and serious permanent disabilities or physical impairments. Nonadministrative expenses include audits and reports of services pursuant to subdivision (c) of [Section 4755][LAB 4755]. The surcharge amount for this fund shall be stated separately.
 
 (2) Notwithstanding any other law, all references to the Subsequent Injuries Fund shall mean the Subsequent Injuries Benefits Trust Fund.
 
@@ -300,7 +300,7 @@ The department may expend money appropriated for the administration of the provi
 
 (f) (1) (A)  Separate surcharges shall be levied by the director upon all employers, as defined in [Section 3300][LAB 3300], for purposes of deposit in the Workers’ Compensation Administration Revolving Fund, the Uninsured Employers Benefits Trust Fund, the Subsequent Injuries Benefits Trust Fund, the Labor Enforcement and Compliance Fund, and the Occupational Safety and Health Fund. The total amount of the surcharges shall be allocated between self-insured employers and insured employers in proportion to payroll respectively paid in the most recent year for which payroll information is available. The director shall adopt reasonable regulations governing the manner of collection of the surcharges. The regulations shall require the surcharges to be paid by self-insurers to be expressed as a percentage of indemnity paid during the most recent year for which information is available, and the surcharges to be paid by insured employers to be expressed as a percentage of premium. In no event shall the surcharges paid by insured employers be considered a premium for computation of a gross premium tax or agents’ commission. In no event shall the total amount of the surcharges paid by insured and self-insured employers exceed the amounts reasonably necessary to carry out the purposes of this section.
 
-(B) Assessments shall be levied by the director upon all employers, as defined in [Section 3300][LAB 3300], as necessary, to collect the aggregate amount determined by the Fraud Assessment Commission pursuant to [Section 1872.83 of the Insurance Code][INS 1872.83]. Revenues derived from the assessments shall be deposited in the Workers’ Compensation Fraud Account in the Insurance Fund and shall only be expended, upon appropriation by the Legislature, for the investigation and prosecution of workers’ compensation fraud and the willful failure to secure payment of workers’ compensation, as prescribed by [Section 1872.83 of the Insurance Code][INS 1872.83]. The total amount of the assessment shall be allocated between self-insured employers and insured employers in proportion to payroll respectively paid in the most recent year for which payroll information is available. The director shall promulgate reasonable rules and regulations governing the manner of collection of the assessment. The rules and regulations shall require the assessment to be paid by self-insurers to be expressed as a percentage of indemnity paid during the most recent year for which information is available, and the assessment to be paid by insured employers to be expressed as a percentage of premium. In no event shall the assessment paid by insured employers be considered a premium for computation of a gross premium tax or agents’ commission.
+(B) Assessments shall be levied by the director upon all employers, as defined in [Section 3300][LAB 3300], as necessary, to collect the aggregate amount determined by the Fraud Assessment Commission pursuant to Section 1872.83 of the Insurance Code. Revenues derived from the assessments shall be deposited in the Workers’ Compensation Fraud Account in the Insurance Fund and shall only be expended, upon appropriation by the Legislature, for the investigation and prosecution of workers’ compensation fraud and the willful failure to secure payment of workers’ compensation, as prescribed by Section 1872.83 of the Insurance Code. The total amount of the assessment shall be allocated between self-insured employers and insured employers in proportion to payroll respectively paid in the most recent year for which payroll information is available. The director shall promulgate reasonable rules and regulations governing the manner of collection of the assessment. The rules and regulations shall require the assessment to be paid by self-insurers to be expressed as a percentage of indemnity paid during the most recent year for which information is available, and the assessment to be paid by insured employers to be expressed as a percentage of premium. In no event shall the assessment paid by insured employers be considered a premium for computation of a gross premium tax or agents’ commission.
 
 (C) Any employer or insurer on behalf of its insured employers who fails to timely or completely make payment as required by this section shall pay a penalty of 10 percent of the unpaid amount, unless it is shown that the failure to timely or completely make payment was for reasonable cause and was not the result of willful neglect, in which case the director may waive or reduce the penalty. The director may also waive or reduce the penalty if imposition of the penalty would otherwise be unjust. If the director waives or reduces the penalty, the director has the sole discretion to determine the terms and conditions under which the penalty is waived or reduced. The director shall return any penalty the director determines has been paid by mistake.
 
@@ -310,7 +310,7 @@ The department may expend money appropriated for the administration of the provi
 
 (iii) Any employer or insurer on behalf of its insured employers required to remit payment by electronic funds transfer pursuant to this section may request a waiver of the requirement from the director to allow for an alternate manner of payment. The director has the sole discretion to decide whether to grant a waiver and the sole discretion to determine the terms, conditions, and duration of a waiver.
 
-(iv) For purposes of this section, “electronic funds transfer” has the same meaning as defined in [Section 20027.5 of the Government Code][GOV 20027.5], except any reference in that section to the board shall mean the director. “Electronic funds transfer” also includes transfers authorized under [Section 11255 of the Government Code][GOV 11255].
+(iv) For purposes of this section, “electronic funds transfer” has the same meaning as defined in Section 20027.5 of the Government Code, except any reference in that section to the board shall mean the director. “Electronic funds transfer” also includes transfers authorized under Section 11255 of the Government Code.
 
 (E) Penalties collected under this section shall be deposited into the Workers’ Compensation Administration Revolving Fund, except for penalties collected from private self-insured employers, which shall be deposited into the Self-Insurance Plans Fund as provided in subdivision (b) of [Section 3702.5][LAB 3702.5].
 
@@ -324,7 +324,7 @@ The department may expend money appropriated for the administration of the provi
 
 <a id="sec-62.8"></a>
 
-### [62.8.](../../../src/law/us-ca/LAB/62.8.xml "LAB62.8.20132835")
+### [62.8.](../../../src/law/us-ca/LAB/62.8.xml "LAB62.8.20132835") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=62.8.)
 
 Five million dollars (\$5,000,000) is hereby appropriated for transfer by the State Controller upon order of the Director of Finance from the Cal-OSHA Targeted Inspection and Consultation Fund as a loan to the State Public Works Enforcement Fund. This loan shall be repaid to the Occupational Safety and Health Fund by June 30, 2015. This loan shall be repaid with interest calculated at the rate earned by the Pooled Money Investment Account at the time of the transfer.
 
@@ -332,7 +332,7 @@ Five million dollars (\$5,000,000) is hereby appropriated for transfer by the St
 
 <a id="sec-63"></a>
 
-### [63.](../../../src/law/us-ca/LAB/63.xml "LAB63.1941947")
+### [63.](../../../src/law/us-ca/LAB/63.xml "LAB63.1941947") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=63.)
 
 The Director may authorize the refund of moneys received or collected by the department in payment of license fees or for other services in cases where the license can not lawfully be issued or the service rendered to the applicant.
 
@@ -340,7 +340,7 @@ The Director may authorize the refund of moneys received or collected by the dep
 
 <a id="sec-64"></a>
 
-### [64.](../../../src/law/us-ca/LAB/64.xml "LAB64.1988961")
+### [64.](../../../src/law/us-ca/LAB/64.xml "LAB64.1988961") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=64.)
 
 The Labor Commissioner may enter into reciprocal agreements with the labor department or corresponding agency of any other state or with the person, board, officer, or commission authorized to act for and on behalf of that department or agency, for the collection in that other state of claims or judgments for wages and other demands based upon claims previously assigned to the Division of Labor Standards Enforcement.
 
@@ -348,7 +348,7 @@ The Labor Commissioner may enter into reciprocal agreements with the labor depar
 
 <a id="sec-64.5"></a>
 
-### [64.5.](../../../src/law/us-ca/LAB/64.5.xml "LAB64.5.20083061")
+### [64.5.](../../../src/law/us-ca/LAB/64.5.xml "LAB64.5.20083061") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=64.5.)
 
 When requested by the State Board of Equalization, the department may permit any duly authorized representative of that agency to transmit to the State Board of Equalization information available in the department’s records that indicates a retail establishment is operating without a seller’s permit required by the State Board of Equalization, to assist the State Board of Equalization in determining compliance with the Sales and Use Tax Law (Part 1 (commencing with [Section 6001][LAB 6001]) of Division 2 of the Revenue and Taxation Code).
 
@@ -362,7 +362,7 @@ When requested by the State Board of Equalization, the department may permit any
 
 <a id="sec-66"></a>
 
-### [66.](../../../src/law/us-ca/LAB/66.xml "LAB66.1978133")
+### [66.](../../../src/law/us-ca/LAB/66.xml "LAB66.1978133") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=66.)
 
 The services of the department pursuant to Section 65 shall be conducted by a unit within the department to be known as the California State Mediation and Conciliation Service.
 
@@ -370,7 +370,7 @@ The services of the department pursuant to Section 65 shall be conducted by a un
 
 <a id="sec-67"></a>
 
-### [67.](../../../src/law/us-ca/LAB/67.xml "LAB67.20091224")
+### [67.](../../../src/law/us-ca/LAB/67.xml "LAB67.20091224") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=67.)
 
 (a) Notwithstanding any other law, the director may seek and collect reimbursement from private and public sector employers, labor unions, and employee organizations for election, arbitration, and training and facilitation services provided by the California State Mediation and Conciliation Service pursuant to Section 65 and for representation services, including the provision of hearing officers, related to public transit labor relations provided by the California State Mediation and Conciliation Service pursuant to the Public Utilities Code.
 
@@ -386,7 +386,7 @@ The services of the department pursuant to Section 65 shall be conducted by a un
 
 <a id="sec-70"></a>
 
-### [70.](../../../src/law/us-ca/LAB/70.xml "LAB70.19801083")
+### [70.](../../../src/law/us-ca/LAB/70.xml "LAB70.19801083") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=70.)
 
 There is in the Department of Industrial Relations the Industrial Welfare Commission which consists of five members. The members of the commission shall be appointed by the Governor, with the consent of the Senate.
 
@@ -394,7 +394,7 @@ There is in the Department of Industrial Relations the Industrial Welfare Commis
 
 <a id="sec-70.1"></a>
 
-### [70.1.](../../../src/law/us-ca/LAB/70.1.xml "LAB70.1.19905131")
+### [70.1.](../../../src/law/us-ca/LAB/70.1.xml "LAB70.1.19905131") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=70.1.)
 
 The Industrial Welfare Commission shall be composed of two representatives of organized labor who are members of recognized labor organizations, two representatives of employers, and one representative of the general public. The membership shall include members of both sexes.
 
@@ -402,7 +402,7 @@ The Industrial Welfare Commission shall be composed of two representatives of or
 
 <a id="sec-71"></a>
 
-### [71.](../../../src/law/us-ca/LAB/71.xml "LAB71.193790")
+### [71.](../../../src/law/us-ca/LAB/71.xml "LAB71.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=71.)
 
 The term of office of the members of the Industrial Welfare Commission shall be four years and they shall hold office until the appointment and qualification of their successors. The terms of the members of the commission in office at the time this code takes effect shall expire on January 15th of that year which for the particular member has heretofore been determined. Vacancies shall be filled by appointment for the unexpired terms.
 
@@ -410,7 +410,7 @@ The term of office of the members of the Industrial Welfare Commission shall be 
 
 <a id="sec-72"></a>
 
-### [72.](../../../src/law/us-ca/LAB/72.xml "LAB72.19801083")
+### [72.](../../../src/law/us-ca/LAB/72.xml "LAB72.19801083") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=72.)
 
 The members of the commission shall receive one hundred dollars (\$100) for each day’s actual attendance at meetings and other official business of the commission and shall receive their actual and necessary expenses incurred in the performance of their duties.
 
@@ -418,7 +418,7 @@ The members of the commission shall receive one hundred dollars (\$100) for each
 
 <a id="sec-73"></a>
 
-### [73.](../../../src/law/us-ca/LAB/73.xml "LAB73.19801083")
+### [73.](../../../src/law/us-ca/LAB/73.xml "LAB73.19801083") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=73.)
 
 The Industrial Welfare Commission may employ necessary assistants, officers, experts, and such other employees as it deems necessary. All such personnel of the commission shall be under the supervision of the chairman or an executive officer to whom the chairman delegates such responsibility. All such personnel shall be appointed pursuant to the State Civil Service Act (Part 1 (commencing with Section 18000) of Division 5 of Title 2 of the Government Code), except for the one exempt deputy or employee allowed by subdivision (e) of Section 4 of Article VII of the California Constitution.
 
@@ -426,7 +426,7 @@ The Industrial Welfare Commission may employ necessary assistants, officers, exp
 
 <a id="sec-74"></a>
 
-### [74.](../../../src/law/us-ca/LAB/74.xml "LAB74.1976746")
+### [74.](../../../src/law/us-ca/LAB/74.xml "LAB74.1976746") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=74.)
 
 The Chief of the Division of Labor Standards Enforcement, for the purpose of enforcing Industrial Welfare Commission orders and provisions of this code, may issue subpoenas to compel the attendance of witnesses and production of books, papers, and records. Obedience to subpoenas issued by the chief of the division shall be enforced by the courts.
 
@@ -442,7 +442,7 @@ The Chief and enforcement deputies of the Division of Labor Standards Enforcemen
 
 <a id="sec-75"></a>
 
-### [75.](../../../src/law/us-ca/LAB/75.xml "LAB75.2002619")
+### [75.](../../../src/law/us-ca/LAB/75.xml "LAB75.2002619") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=75.)
 
 (a) There is in the department the Commission on Health and Safety and Workers’ Compensation. The commission shall be composed of eight voting members. Four voting members shall represent organized labor, and four voting members shall represent employers. Not more than one employer member shall represent public agencies. Two of the employer and two of the labor members shall be appointed by the Governor. The Senate Committee on Rules and the Speaker of the Assembly shall each appoint one employer and one labor representative. The public employer representative shall be appointed by the Governor. No action of the commission shall be valid unless agreed to by a majority of the membership and by not less than two members representing organized labor and two members representing employers.
 
@@ -456,7 +456,7 @@ The Chief and enforcement deputies of the Division of Labor Standards Enforcemen
 
 <a id="sec-76"></a>
 
-### [76.](../../../src/law/us-ca/LAB/76.xml "LAB76.19932272")
+### [76.](../../../src/law/us-ca/LAB/76.xml "LAB76.19932272") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=76.)
 
 The commission may employ officers, assistants, experts, and other employees it deems necessary. All personnel of the commission shall be under the supervision of the chair or an executive officer to whom he or she delegates this responsibility. All personnel shall be appointed pursuant to the State Civil Service Act (Part 2 (commencing with Section 18500) of Division 5 of Title 2 of the Government Code), except for the one exemption allowed by subdivision (e) of Section 4 of Article VII of the California Constitution.
 
@@ -464,7 +464,7 @@ The commission may employ officers, assistants, experts, and other employees it 
 
 <a id="sec-77"></a>
 
-### [77.](../../../src/law/us-ca/LAB/77.xml "LAB77.2002620")
+### [77.](../../../src/law/us-ca/LAB/77.xml "LAB77.2002620") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=77.)
 
 (a) The commission shall conduct a continuing examination of the workers’ compensation system, as defined in Section 4 of Article XIV of the California Constitution, and of the state’s activities to prevent industrial injuries and occupational diseases. The commission may conduct or contract for studies it deems necessary to carry out its responsibilities. In carrying out its duties, the commission shall examine other states’ workers’ compensation programs and activities to prevent industrial injuries and occupational diseases. All state departments and agencies, and any rating organization licensed by the Insurance Commissioner pursuant to Article 3 (commencing with Section 11750) of Chapter 3 of Part 3 of Division 2 of the Insurance Code, shall cooperate with the commission and upon reasonable request provide information and data in their possession that the commission deems necessary for the purpose of carrying out its responsibilities. The commission shall issue an annual report on the state of the workers’ compensation system, including recommendations for administrative or legislative modifications which would improve the operation of the system. The report shall be made available to the Governor, the Legislature, and the public on request.
 
@@ -476,7 +476,7 @@ The commission may employ officers, assistants, experts, and other employees it 
 
 <a id="sec-77.5"></a>
 
-### [77.5.](../../../src/law/us-ca/LAB/77.5.xml "LAB77.5.20036393")
+### [77.5.](../../../src/law/us-ca/LAB/77.5.xml "LAB77.5.20036393") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=77.5.)
 
 (a) On or before July 1, 2004, the commission shall conduct a survey and evaluation of evidence-based, peer-reviewed, nationally recognized standards of care, including existing medical treatment utilization standards, including independent medical review, as used in other states, at the national level, and in other medical benefit systems. The survey shall be updated periodically.
 
@@ -486,15 +486,15 @@ The commission may employ officers, assistants, experts, and other employees it 
 
 <a id="sec-77.8"></a>
 
-### [77.8.](../../../src/law/us-ca/LAB/77.8.xml "LAB77.8.2020851")
+### [77.8.](../../../src/law/us-ca/LAB/77.8.xml "LAB77.8.2020851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=77.8.)
 
-The Commission on Health and Safety and Workers’ Compensation shall conduct a study of the impacts claims of COVID-19 have had on the workers’ compensation system, including overall impacts on indemnity benefits, medical benefits, and death benefits, including differences in the impacts across differing occupational groups, and including the effect of Sections 3212.87 and 3212.88. A preliminary report or a final report shall be delivered to the Legislature, pursuant to [Section 9795 of the Government Code][GOV 9795], and the Governor by December 31, 2021, and the final report shall be delivered to the Legislature, pursuant to [Section 9795 of the Government Code][GOV 9795], and the Governor no later than April 30, 2022.
+The Commission on Health and Safety and Workers’ Compensation shall conduct a study of the impacts claims of COVID-19 have had on the workers’ compensation system, including overall impacts on indemnity benefits, medical benefits, and death benefits, including differences in the impacts across differing occupational groups, and including the effect of Sections 3212.87 and 3212.88. A preliminary report or a final report shall be delivered to the Legislature, pursuant to Section 9795 of the Government Code, and the Governor by December 31, 2021, and the final report shall be delivered to the Legislature, pursuant to Section 9795 of the Government Code, and the Governor no later than April 30, 2022.
 
 <p class="history">Added by Stats. 2020, Ch. 85, Sec. 1.   (SB 1159)   Effective September 17, 2020.</p>
 
 <a id="sec-78"></a>
 
-### [78.](../../../src/law/us-ca/LAB/78.xml "LAB78.20028661")
+### [78.](../../../src/law/us-ca/LAB/78.xml "LAB78.20028661") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=78.)
 
 (a) The commission shall review and approve applications from employers and employee organizations, as well as applications submitted jointly by an employer organization and an employee organization, for grants to assist in establishing effective occupational injury and illness prevention programs. The commission shall establish policies for the evaluation of these applications and shall give priority to applications proposing to target high-risk industries and occupations, including those with high injury or illness rates, and those in which employees are exposed to one or more hazardous substances or conditions or where there is a demonstrated need for research to determine effective strategies for the prevention of occupational illnesses or injuries.
 
@@ -510,7 +510,7 @@ The Commission on Health and Safety and Workers’ Compensation shall conduct a 
 
 <a id="sec-79"></a>
 
-### [79.](../../../src/law/us-ca/LAB/79.xml "LAB79.1976746")
+### [79.](../../../src/law/us-ca/LAB/79.xml "LAB79.1976746") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=79.)
 
 There is in the Department of Industrial Relations the Division of Labor Standards Enforcement. The Division of Labor Standards Enforcement shall be under the direction of an executive officer known as the Chief, Division of Labor Standards Enforcement, who shall be appointed by the Governor, subject to confirmation of the Senate, and shall hold office at the pleasure of the Director of Industrial Relations. The annual salary of the chief shall be determined by the Department of Finance.
 
@@ -518,7 +518,7 @@ There is in the Department of Industrial Relations the Division of Labor Standar
 
 <a id="sec-80"></a>
 
-### [80.](../../../src/law/us-ca/LAB/80.xml "LAB80.1976746")
+### [80.](../../../src/law/us-ca/LAB/80.xml "LAB80.1976746") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=80.)
 
 The headquarters of the Division of Labor Standards Enforcement, hereafter in this chapter referred to as the division, shall be located in San Francisco.
 
@@ -526,7 +526,7 @@ The headquarters of the Division of Labor Standards Enforcement, hereafter in th
 
 <a id="sec-81"></a>
 
-### [81.](../../../src/law/us-ca/LAB/81.xml "LAB81.1976746")
+### [81.](../../../src/law/us-ca/LAB/81.xml "LAB81.1976746") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=81.)
 
 The employees of the division shall devote their full time to the work of the division and shall receive their actual necessary traveling expenses. The division shall maintain offices in San Francisco, Los Angeles, Sacramento, San Diego, Oakland, Fresno, San Jose, and in such other places as the Labor Commissioner may deem necessary.
 
@@ -534,7 +534,7 @@ The employees of the division shall devote their full time to the work of the di
 
 <a id="sec-82"></a>
 
-### [82.](../../../src/law/us-ca/LAB/82.xml "LAB82.1976746")
+### [82.](../../../src/law/us-ca/LAB/82.xml "LAB82.1976746") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=82.)
 
 (a) The Division of Labor Standards Enforcement succeeds to, and is vested with, all of the powers, duties, purposes, responsibilities, and jurisdiction of the Division of Labor Law Enforcement, which is hereby abolished.
 
@@ -548,7 +548,7 @@ The employees of the division shall devote their full time to the work of the di
 
 <a id="sec-83"></a>
 
-### [83.](../../../src/law/us-ca/LAB/83.xml "LAB83.1976746")
+### [83.](../../../src/law/us-ca/LAB/83.xml "LAB83.1976746") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=83.)
 
 (a) The Division of Labor Standards Enforcement succeeds to, and is vested with, all of the powers, duties, purposes, responsibilities, and jurisdiction of the Division of Industrial Welfare, which is hereby abolished.
 
@@ -562,15 +562,15 @@ The employees of the division shall devote their full time to the work of the di
 
 <a id="sec-87"></a>
 
-### [87.](../../../src/law/us-ca/LAB/87.xml "LAB87.2009140135")
+### [87.](../../../src/law/us-ca/LAB/87.xml "LAB87.2009140135") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=87.)
 
-All persons, other than temporary employees, serving in the state civil service and engaged in the performance of a function transferred pursuant to this chapter, or engaged in the administration of a law, the administration of which is transferred pursuant to this chapter, shall, in accordance with [Section 19050.9 of the Government Code][GOV 19050.9], remain in the state civil service and are hereby transferred to the Division of Labor Standards Enforcement. The status, positions, and rights of those persons shall not be affected by their transfer and shall continue to be retained by them pursuant to the State Civil Service Act (Part 2 (commencing with Section 18500) of Division 5 of Title 5 of the Government Code), except as to positions the duties of which are vested in a position that is exempt from civil service.
+All persons, other than temporary employees, serving in the state civil service and engaged in the performance of a function transferred pursuant to this chapter, or engaged in the administration of a law, the administration of which is transferred pursuant to this chapter, shall, in accordance with Section 19050.9 of the Government Code, remain in the state civil service and are hereby transferred to the Division of Labor Standards Enforcement. The status, positions, and rights of those persons shall not be affected by their transfer and shall continue to be retained by them pursuant to the State Civil Service Act (Part 2 (commencing with Section 18500) of Division 5 of Title 5 of the Government Code), except as to positions the duties of which are vested in a position that is exempt from civil service.
 
 <p class="history">Amended by Stats. 2009, Ch. 140, Sec. 135.   (AB 1164)   Effective January 1, 2010.</p>
 
 <a id="sec-88"></a>
 
-### [88.](../../../src/law/us-ca/LAB/88.xml "LAB88.1976746")
+### [88.](../../../src/law/us-ca/LAB/88.xml "LAB88.1976746") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=88.)
 
 The personnel records of all employees transferred pursuant to [Section 87][LAB 87] shall remain in the Department of Industrial Relations.
 
@@ -578,7 +578,7 @@ The personnel records of all employees transferred pursuant to [Section 87][LAB 
 
 <a id="sec-89"></a>
 
-### [89.](../../../src/law/us-ca/LAB/89.xml "LAB89.1976746")
+### [89.](../../../src/law/us-ca/LAB/89.xml "LAB89.1976746") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=89.)
 
 The Division of Labor Standards Enforcement shall have possession and control of all records, books, papers, offices, equipment, supplies, moneys, funds, appropriations, land, and other property, real or personal, held for the benefit or use of the Division of Labor Law Enforcement and the Division of Industrial Welfare with respect to the functions transferred pursuant to this chapter.
 
@@ -586,7 +586,7 @@ The Division of Labor Standards Enforcement shall have possession and control of
 
 <a id="sec-89.5"></a>
 
-### [89.5.](../../../src/law/us-ca/LAB/89.5.xml "LAB89.5.1976746")
+### [89.5.](../../../src/law/us-ca/LAB/89.5.xml "LAB89.5.1976746") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=89.5.)
 
 The Division of Labor Standards Enforcement may expend the money in any appropriation or in any special fund in the State Treasury made available by law for the administration of the statutes the administration of which is committed to it pursuant to this chapter, or for the use, support, or maintenance of any board, bureau, commission, department, office, or officer whose duties, powers, and functions have been transferred to, and conferred upon, the Division of Labor Standards Enforcement pursuant to this chapter. Such expenditures by the Division of Labor Standards Enforcement shall be made in accordance with law in carrying out the purposes for which the appropriations were made or the special funds created.
 
@@ -594,7 +594,7 @@ The Division of Labor Standards Enforcement may expend the money in any appropri
 
 <a id="sec-90"></a>
 
-### [90.](../../../src/law/us-ca/LAB/90.xml "LAB90.19831092188")
+### [90.](../../../src/law/us-ca/LAB/90.xml "LAB90.19831092188") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=90.)
 
 The Labor Commissioner, his deputies and agents, shall have free access to all places of labor. Any person, or agent or officer thereof, who refuses admission to the Labor Commissioner or his deputy or agent or who, upon request, willfully neglects or refuses to furnish them any statistics or information, pertaining to their lawful duties, which are in his possession or under his control, is guilty of a misdemeanor, punishable by a fine of not more than one thousand dollars (\$1,000).
 
@@ -602,7 +602,7 @@ The Labor Commissioner, his deputies and agents, shall have free access to all p
 
 <a id="sec-90.2"></a>
 
-### [90.2.](../../../src/law/us-ca/LAB/90.2.xml "LAB90.2.20174924")
+### [90.2.](../../../src/law/us-ca/LAB/90.2.xml "LAB90.2.20174924") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=90.2.)
 
 (a) (1) Except as otherwise required by federal law, an employer shall provide a notice to each current employee, by posting in the language the employer normally uses to communicate employment-related information to the employee, of any inspections of I-9 Employment Eligibility Verification forms or other employment records conducted by an immigration agency within 72 hours of receiving notice of the inspection. Written notice shall also be given within 72 hours to the employee’s authorized representative, if any. The posted notice shall contain the following information:
 
@@ -642,7 +642,7 @@ The Labor Commissioner, his deputies and agents, shall have free access to all p
 
 <a id="sec-90.3"></a>
 
-### [90.3.](../../../src/law/us-ca/LAB/90.3.xml "LAB90.3.20076622")
+### [90.3.](../../../src/law/us-ca/LAB/90.3.xml "LAB90.3.20076622") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=90.3.)
 
 (a) It is the policy of this state to vigorously enforce the laws requiring employers to secure the payment of compensation as required by [Section 3700][LAB 3700] and to protect employers who comply with the law from those who attempt to gain a competitive advantage at the expense of their workers by failing to secure the payment of compensation.
 
@@ -674,7 +674,7 @@ The Labor Commissioner, his deputies and agents, shall have free access to all p
 
 <a id="sec-90.5"></a>
 
-### [90.5.](../../../src/law/us-ca/LAB/90.5.xml "LAB90.5.2002623")
+### [90.5.](../../../src/law/us-ca/LAB/90.5.xml "LAB90.5.2002623") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=90.5.)
 
 (a) It is the policy of this state to vigorously enforce minimum labor standards in order to ensure employees are not required or permitted to work under substandard unlawful conditions or for employers that have not secured the payment of compensation, and to protect employers who comply with the law from those who attempt to gain a competitive advantage at the expense of their workers by failing to comply with minimum labor standards.
 
@@ -696,7 +696,7 @@ The Labor Commissioner, his deputies and agents, shall have free access to all p
 
 <a id="sec-90.6"></a>
 
-### [90.6.](../../../src/law/us-ca/LAB/90.6.xml "LAB90.6.2017288")
+### [90.6.](../../../src/law/us-ca/LAB/90.6.xml "LAB90.6.2017288") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=90.6.)
 
 (a) In the case of an investigation by the field enforcement unit, the date of a written notice by the Labor Commissioner to an employer, or other person or entity that may be liable under a provision of this code, that an investigation has commenced shall be deemed the date an action has commenced for purposes of any statute of limitations applicable to determining the period of time for which wages, penalties, damages, or other amounts may be assessed by the Labor Commissioner, which will then be tolled for a period of 12 months. After expiration of the 12-month period, the time under the applicable statute of limitations will resume running. The notice provided by the Labor Commissioner pursuant to this section shall identify the employer or other person or entity subject to investigation, the time period covered by the investigation, and a reference to this section that shall constitute notice of the potential claims under the identified investigation.
 
@@ -730,19 +730,19 @@ The Labor Commissioner, his deputies and agents, shall have free access to all p
 
 <a id="sec-90.7"></a>
 
-### [90.7.](../../../src/law/us-ca/LAB/90.7.xml "LAB90.7.198713862")
+### [90.7.](../../../src/law/us-ca/LAB/90.7.xml "LAB90.7.198713862") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=90.7.)
 
-When the division determines that an employer has violated [Section 226.2][LAB 226.2], 1021, 1021.5, 1197, or 1771, or otherwise determines that an employer may have failed to report all the payroll of the employer’s employees as required by law, the division shall advise the Insurance Commissioner and request that an audit be ordered pursuant to [Section 11736.5 of the Insurance Code][INS 11736.5].
+When the division determines that an employer has violated [Section 226.2][LAB 226.2], 1021, 1021.5, 1197, or 1771, or otherwise determines that an employer may have failed to report all the payroll of the employer’s employees as required by law, the division shall advise the Insurance Commissioner and request that an audit be ordered pursuant to Section 11736.5 of the Insurance Code.
 
 <p class="history">Added by Stats. 1987, Ch. 1386, Sec. 2.</p>
 
 <a id="sec-90.8"></a>
 
-### [90.8.](../../../src/law/us-ca/LAB/90.8.xml "LAB90.8.20213351")
+### [90.8.](../../../src/law/us-ca/LAB/90.8.xml "LAB90.8.20213351") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=90.8.)
 
 (a) As an alternative to a judgment lien, the Labor Commissioner may create a lien on real property to secure the amount due to the Labor Commissioner under any citation, findings, or decision that has become final and may be entered as a judgment, including those that have become final under Sections 1197.1, 226.5, 1023, and 1289. The lien on real property may be created by the Labor Commissioner recording a certificate of lien, for amounts due from the cited parties named in the final citation, findings, or decision, with the county recorder of any county in which the parties’ real property may be located. The lien attaches to all interests in real property of those parties located in the county where the lien is created to which a judgment lien may attach pursuant to Section 697.340 of the Code of Civil Procedure, with the same priority as a judgment lien.
 
-(b) The certificate of lien shall include information as prescribed by [Section 27288.1 of the Government Code][GOV 27288.1].
+(b) The certificate of lien shall include information as prescribed by Section 27288.1 of the Government Code.
 
 (c) The recorder shall accept and record the certificate of lien and shall index it as prescribed by law.
 
@@ -756,7 +756,7 @@ When the division determines that an employer has violated [Section 226.2][LAB 2
 
 <a id="sec-91"></a>
 
-### [91.](../../../src/law/us-ca/LAB/91.xml "LAB91.19831092189")
+### [91.](../../../src/law/us-ca/LAB/91.xml "LAB91.19831092189") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=91.)
 
 Any person who willfully impedes or prevents the Labor Commissioner or his deputies or agents in the performance of duty, is guilty of a misdemeanor, punishable by a fine of not less than one hundred dollars (\$100) nor more than one thousand dollars (\$1,000), or imprisonment for not less than seven nor more than 30 days in the county jail, or both.
 
@@ -764,7 +764,7 @@ Any person who willfully impedes or prevents the Labor Commissioner or his deput
 
 <a id="sec-92"></a>
 
-### [92.](../../../src/law/us-ca/LAB/92.xml "LAB92.20248097")
+### [92.](../../../src/law/us-ca/LAB/92.xml "LAB92.20248097") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=92.)
 
 The Labor Commissioner, his deputies and agents, may issue subpoenas to compel the attendance of witnesses and parties and the production of books, papers and records; administer oaths; examine witnesses under oath; take the verification, acknowledgment, or proof of written instruments; and take depositions and affidavits for the purpose of carrying out the provisions of this code and all laws which the division is to enforce.
 
@@ -772,7 +772,7 @@ The Labor Commissioner, his deputies and agents, may issue subpoenas to compel t
 
 <a id="sec-93"></a>
 
-### [93.](../../../src/law/us-ca/LAB/93.xml "LAB93.19761190")
+### [93.](../../../src/law/us-ca/LAB/93.xml "LAB93.19761190") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=93.)
 
 Obedience to subpoenas issued by the Labor Commissioner, or his deputies or agents shall be enforced by the courts. It is a misdemeanor to ignore willfully such a subpoena if it calls for an appearance at a distance from the place of service of 100 miles, or less.
 
@@ -780,7 +780,7 @@ Obedience to subpoenas issued by the Labor Commissioner, or his deputies or agen
 
 <a id="sec-94"></a>
 
-### [94.](../../../src/law/us-ca/LAB/94.xml "LAB94.193790")
+### [94.](../../../src/law/us-ca/LAB/94.xml "LAB94.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=94.)
 
 The office of the division shall be open for business from 9 o'clock a.m. until 5 o'clock p.m. every day except nonjudicial days, and the officers thereof shall give to all persons requesting it all needed information which they may possess.
 
@@ -788,7 +788,7 @@ The office of the division shall be open for business from 9 o'clock a.m. until 
 
 <a id="sec-95"></a>
 
-### [95.](../../../src/law/us-ca/LAB/95.xml "LAB95.1971701")
+### [95.](../../../src/law/us-ca/LAB/95.xml "LAB95.1971701") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=95.)
 
 (a) The division may enforce the provisions of this code and all labor laws of the state the enforcement of which is not specifically vested in any other officer, board or commission. Except as provided in subdivision (d), in the enforcement of such provisions and laws, the director, deputy director, and such officers and employees as the director may designate, shall only have the authority, as public officers, to arrest without a warrant, any person who, in his presence, has violated or as to whom there is probable cause to believe has violated any of such provisions and laws.
 
@@ -804,7 +804,7 @@ In any case in which an arrest authorized by this subdivision is made for an off
 
 <a id="sec-96"></a>
 
-### [96.](../../../src/law/us-ca/LAB/96.xml "LAB96.20222463")
+### [96.](../../../src/law/us-ca/LAB/96.xml "LAB96.20222463") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=96.)
 
 The Labor Commissioner and the deputies and representatives authorized by the commissioner in writing shall, upon the filing of a claim therefor by an employee, or an employee representative authorized in writing by an employee, with the Labor Commissioner, take assignments of:
 
@@ -836,7 +836,7 @@ The Labor Commissioner and the deputies and representatives authorized by the co
 
 <a id="sec-96.1"></a>
 
-### [96.1.](../../../src/law/us-ca/LAB/96.1.xml "LAB96.1.2020146")
+### [96.1.](../../../src/law/us-ca/LAB/96.1.xml "LAB96.1.2020146") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=96.1.)
 
 (a) By March 1, 2022, and by that date annually thereafter, the division shall submit a report to the Department of Finance and the budget committees and relevant policy committees of the Legislature that includes the following information pertaining to the prior calendar year:
 
@@ -856,7 +856,7 @@ The Labor Commissioner and the deputies and representatives authorized by the co
 
 (c) The division shall also include in each annual report a discussion of the major challenges to adjudicating wage claims, ongoing efforts to address those challenges, and options to improve the state’s wage claim process.
 
-(d) A report to be submitted pursuant to this section shall be submitted in compliance with [Section 9795 of the Government Code][GOV 9795].
+(d) A report to be submitted pursuant to this section shall be submitted in compliance with Section 9795 of the Government Code.
 
 (e) This section shall remain in effect only until January 1, 2031, and as of that date is repealed.
 
@@ -864,7 +864,7 @@ The Labor Commissioner and the deputies and representatives authorized by the co
 
 <a id="sec-96.3"></a>
 
-### [96.3.](../../../src/law/us-ca/LAB/96.3.xml "LAB96.3.19761029")
+### [96.3.](../../../src/law/us-ca/LAB/96.3.xml "LAB96.3.19761029") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=96.3.)
 
 In cases where employees are covered by a collective bargaining agreement, the collective bargaining representative by virtue of such agreement may be the assignee of all such covered employees for purposes of filing claims for wages with the Labor Commissioner, subject to the option of the employee to reject such representation and to represent himself or herself.
 
@@ -872,15 +872,15 @@ In cases where employees are covered by a collective bargaining agreement, the c
 
 <a id="sec-96.5"></a>
 
-### [96.5.](../../../src/law/us-ca/LAB/96.5.xml "LAB96.5.1974201")
+### [96.5.](../../../src/law/us-ca/LAB/96.5.xml "LAB96.5.1974201") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=96.5.)
 
-The Labor Commissioner shall conduct such hearings as may be necessary for the purpose of [Section 7071.11 of the Business and Professions Code][BPC 7071.11]. In any action to recover upon a cash deposit after a determination made under Section 7071.11, the Labor Commissioner shall certify in writing to the appropriate court that he has heard and determined the validity of claims and demands and that the sum specified therein is the amount found due and payable. The certificate of the commissioner shall be considered by the court but shall not, by itself, be sufficient evidence to support a judgment.
+The Labor Commissioner shall conduct such hearings as may be necessary for the purpose of Section 7071.11 of the Business and Professions Code. In any action to recover upon a cash deposit after a determination made under Section 7071.11, the Labor Commissioner shall certify in writing to the appropriate court that he has heard and determined the validity of claims and demands and that the sum specified therein is the amount found due and payable. The certificate of the commissioner shall be considered by the court but shall not, by itself, be sufficient evidence to support a judgment.
 
 <p class="history">Added by Stats. 1974, Ch. 201.</p>
 
 <a id="sec-96.6"></a>
 
-### [96.6.](../../../src/law/us-ca/LAB/96.6.xml "LAB96.6.1975714")
+### [96.6.](../../../src/law/us-ca/LAB/96.6.xml "LAB96.6.1975714") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=96.6.)
 
 The Industrial Relations Unpaid Wage Fund is hereby created as a special fund in the State Treasury, which is continuously appropriated for the purposes of subdivision (c) of [Section 96.7][LAB 96.7].
 
@@ -888,7 +888,7 @@ The Industrial Relations Unpaid Wage Fund is hereby created as a special fund in
 
 <a id="sec-96.7"></a>
 
-### [96.7.](../../../src/law/us-ca/LAB/96.7.xml "LAB96.7.20057454")
+### [96.7.](../../../src/law/us-ca/LAB/96.7.xml "LAB96.7.20057454") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=96.7.)
 
 The Labor Commissioner, after investigation and upon determination that wages or monetary benefits are due and unpaid to any worker in the State of California, may collect such wages or benefits on behalf of the worker without assignment of such wages or benefits to the commissioner.
 
@@ -908,7 +908,7 @@ The Labor Commissioner, after investigation and upon determination that wages or
 
 <a id="sec-96.8"></a>
 
-### [96.8.](../../../src/law/us-ca/LAB/96.8.xml "LAB96.8.20158032")
+### [96.8.](../../../src/law/us-ca/LAB/96.8.xml "LAB96.8.20158032") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=96.8.)
 
 (a) Notwithstanding any other law, beginning 20 days after a judgment is entered by a court of competent jurisdiction in favor of the Labor Commissioner, or in favor of any employee pursuant to subdivision (e) of [Section 98.2][LAB 98.2], the Labor Commissioner may, with the consent of any employee in whose favor the judgment is entered, collect any outstanding amount of the judgment by mailing a notice of levy upon all persons having in their possession, or who will have in their possession or under their control, any credits, money, or property belonging to the judgment debtor, or who owe any debt to the judgment debtor at the time they receive the notice of levy.
 
@@ -932,7 +932,7 @@ The Labor Commissioner, after investigation and upon determination that wages or
 
 <a id="sec-97"></a>
 
-### [97.](../../../src/law/us-ca/LAB/97.xml "LAB97.19391114")
+### [97.](../../../src/law/us-ca/LAB/97.xml "LAB97.19391114") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=97.)
 
 The Labor Commissioner, his deputies and representatives shall not be bound by any rule requiring the consent of the spouse of a married claimant, the filing of a lien for record before it is assigned, or prohibiting the assignment of a claim for penalty before the claim has been incurred or any other technical rule with reference to the validity of assignments.
 
@@ -940,7 +940,7 @@ The Labor Commissioner, his deputies and representatives shall not be bound by a
 
 <a id="sec-98"></a>
 
-### [98.](../../../src/law/us-ca/LAB/98.xml "LAB98.20261622")
+### [98.](../../../src/law/us-ca/LAB/98.xml "LAB98.20261622") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.)
 
 (a) The Labor Commissioner is authorized to investigate employee complaints. The Labor Commissioner may provide for a hearing in any action to recover wages, penalties, and other demands for compensation, including liquidated damages if the complaint alleges payment of a wage less than the minimum wage fixed by an order of the Industrial Welfare Commission or by statute, properly before the division or the Labor Commissioner, including orders of the Industrial Welfare Commission, and shall determine all matters arising under their jurisdiction. The Labor Commissioner may also provide for a hearing to recover civil penalties due pursuant to [Section 558][LAB 558] against any employer or other person acting on behalf of an employer, including, but not limited to, an individual liable pursuant to [Section 558.1][LAB 558.1]. It is within the jurisdiction of the Labor Commissioner to accept and determine claims from holders of payroll checks or payroll drafts returned unpaid because of insufficient funds, if, after a diligent search, the holder is unable to return the dishonored check or draft to the payee and recover the sums paid out. Within 30 days of the filing of the complaint, the Labor Commissioner shall notify the parties as to whether a hearing will be held, whether action will be taken in accordance with [Section 98.3][LAB 98.3], or whether no further action will be taken on the complaint. If the determination is made by the Labor Commissioner to hold a hearing, the hearing shall be held within 90 days of the date of that determination. However, the Labor Commissioner may postpone or grant additional time before setting a hearing if the Labor Commissioner finds that it would lead to an equitable and just resolution of the dispute. A party who has received actual notice of a claim before the Labor Commissioner shall, while the matter is before the Labor Commissioner, notify the Labor Commissioner in writing of any change in that party’s business address, personal address, or electronic address within 10 days after the change in address occurs.
 
@@ -958,7 +958,7 @@ It is the intent of the Legislature that hearings held pursuant to this section 
 
 (g) All hearings conducted pursuant to this chapter are governed by the division and by the rules of practice and procedure adopted by the Labor Commissioner.
 
-(h) (1) Whenever a claim is filed under this chapter against a person operating or doing business under a fictitious business name, as defined in [Section 17900 of the Business and Professions Code][BPC 17900], which relates to the person’s business, the division shall inquire at the time of the hearing whether the name of the person is the legal name under which the business or person has been licensed, registered, incorporated, or otherwise authorized to do business.
+(h) (1) Whenever a claim is filed under this chapter against a person operating or doing business under a fictitious business name, as defined in Section 17900 of the Business and Professions Code, which relates to the person’s business, the division shall inquire at the time of the hearing whether the name of the person is the legal name under which the business or person has been licensed, registered, incorporated, or otherwise authorized to do business.
 
 (2) The division may amend an order, decision, or award to conform to the legal name of the business or the person who is the defendant to a wage claim, if it can be shown that proper service was made on the defendant or their agent, unless a judgment had been entered on the order, decision, or award pursuant to subdivision (d) of [Section 98.2][LAB 98.2]. The Labor Commissioner may apply to the clerk of the superior court to amend a judgment that has been issued pursuant to a final order, decision, or award to conform to the legal name of the defendant, if it can be shown that proper service was made on the defendant or their agent.
 
@@ -970,7 +970,7 @@ It is the intent of the Legislature that hearings held pursuant to this section 
 
 <a id="sec-98.1"></a>
 
-### [98.1.](../../../src/law/us-ca/LAB/98.1.xml "LAB98.1.20261623")
+### [98.1.](../../../src/law/us-ca/LAB/98.1.xml "LAB98.1.20261623") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.1.)
 
 (a) (1) Within 15 days after the hearing is concluded, the Labor Commissioner shall file in the office of the division a copy of the order, decision, or award. The order, decision, or award shall include a summary of the hearing and the reasons for the decision. Upon filing of the order, decision, or award, the Labor Commissioner shall serve a copy of the decision in compliance with paragraph (2). The notice shall also advise the parties of their right to appeal the decision or award and further advise the parties that failure to do so within the period prescribed by this chapter shall result in the decision or award becoming final and enforceable as a judgment by the superior court.
 
@@ -980,15 +980,15 @@ It is the intent of the Legislature that hearings held pursuant to this section 
 
 (b) For the purpose of this section, an award shall include any sums found owing, damages proved, and any penalties awarded pursuant to this code.
 
-(c) All awards granted pursuant to a hearing under this chapter shall accrue interest on all due and unpaid wages at the same rate as prescribed by subdivision (b) of [Section 3289 of the Civil Code][CIV 3289]. The interest shall accrue until the wages are paid from the date that the wages were due and payable as provided in Part 1 (commencing with [Section 200][LAB 200]) of Division 2.
+(c) All awards granted pursuant to a hearing under this chapter shall accrue interest on all due and unpaid wages at the same rate as prescribed by subdivision (b) of Section 3289 of the Civil Code. The interest shall accrue until the wages are paid from the date that the wages were due and payable as provided in Part 1 (commencing with [Section 200][LAB 200]) of Division 2.
 
 <p class="history">Amended by Stats. 2026, Ch. 162, Sec. 3.   (SB 1444)   Effective January 1, 2027.</p>
 
 <a id="sec-98.2"></a>
 
-### [98.2.](../../../src/law/us-ca/LAB/98.2.xml "LAB98.2.20261571")
+### [98.2.](../../../src/law/us-ca/LAB/98.2.xml "LAB98.2.20261571") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.2.)
 
-(a) Within 10 days after service of notice of an order, decision, or award, the parties may seek review by filing an appeal to the superior court, where the appeal shall be heard de novo. The court shall charge the first paper filing fee under [Section 70611 of the Government Code][GOV 70611] to the party seeking review. The fee shall be distributed as provided in [Section 68085.3 of the Government Code][GOV 68085.3]. A copy of the appeal request shall be served upon the Labor Commissioner by the appellant. For purposes of computing the 10-day period after service, Section 1013 of the Code of Civil Procedure is applicable.
+(a) Within 10 days after service of notice of an order, decision, or award, the parties may seek review by filing an appeal to the superior court, where the appeal shall be heard de novo. The court shall charge the first paper filing fee under Section 70611 of the Government Code to the party seeking review. The fee shall be distributed as provided in Section 68085.3 of the Government Code. A copy of the appeal request shall be served upon the Labor Commissioner by the appellant. For purposes of computing the 10-day period after service, Section 1013 of the Code of Civil Procedure is applicable.
 
 (b) As a condition to filing an appeal pursuant to this section, an employer shall first post an undertaking with the reviewing court in the amount of the order, decision, or award. The undertaking shall consist of an appeal bond issued by a licensed surety or a cash deposit with the court in the amount of the order, decision, or award. The employer shall provide written notification to the other parties and the Labor Commissioner of the posting of the undertaking. The undertaking shall be on the condition that, if any judgment is entered in favor of the employee, the employer shall pay the amount owed pursuant to the judgment, and if the appeal is withdrawn or dismissed without entry of judgment, the employer shall pay the amount owed pursuant to the order, decision, or award of the Labor Commissioner unless the parties have executed a settlement agreement for payment of some other amount, in which case the employer shall pay the amount that the employer is obligated to pay under the terms of the settlement agreement. If the employer fails to pay the amount owed within 10 days of entry of the judgment, dismissal, or withdrawal of the appeal, or the execution of a settlement agreement, a portion of the undertaking equal to the amount owed, or the entire undertaking if the amount owed exceeds the undertaking, is forfeited to the employee.
 
@@ -1004,7 +1004,7 @@ It is the intent of the Legislature that hearings held pursuant to this section 
 
 (g) (1) As an alternative to a judgment lien, upon the order becoming final pursuant to subdivision (d), a lien on real property may be created by the Labor Commissioner recording a certificate of lien, for amounts due under the final order and in favor of the employee or employees named in the order, with the county recorder of any county in which the employer’s real property may be located, at the Labor Commissioner’s discretion and depending upon information the Labor Commissioner obtains concerning the employer’s assets. The lien attaches to all interests in real property of the employer located in the county where the lien is created to which a judgment lien may attach pursuant to Section 697.340 of the Code of Civil Procedure.
 
-(2) The certificate of lien shall include information as prescribed by [Section 27288.1 of the Government Code][GOV 27288.1].
+(2) The certificate of lien shall include information as prescribed by Section 27288.1 of the Government Code.
 
 (3) The recorder shall accept and record the certificate of lien and shall index it as prescribed by law.
 
@@ -1024,7 +1024,7 @@ It is the intent of the Legislature that hearings held pursuant to this section 
 
 <a id="sec-98.3"></a>
 
-### [98.3.](../../../src/law/us-ca/LAB/98.3.xml "LAB98.3.19761190")
+### [98.3.](../../../src/law/us-ca/LAB/98.3.xml "LAB98.3.19761190") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.3.)
 
 (a) The Labor Commissioner may prosecute all actions for the collection of wages, penalties, and demands of persons who in the judgment of the Labor Commissioner are financially unable to employ counsel and the Labor Commissioner believes have claims which are valid and enforceable.
 
@@ -1038,7 +1038,7 @@ The Labor Commissioner may also prosecute actions for the return of worker’s t
 
 <a id="sec-98.4"></a>
 
-### [98.4.](../../../src/law/us-ca/LAB/98.4.xml "LAB98.4.20202391")
+### [98.4.](../../../src/law/us-ca/LAB/98.4.xml "LAB98.4.20202391") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.4.)
 
 (a) The Labor Commissioner may, upon the request of a claimant financially unable to afford counsel, represent such claimant in the de novo proceedings provided for in [Section 98.2][LAB 98.2], notwithstanding whether such proceedings are held in a judicial or arbitral forum. In the event that such claimant is attempting to uphold the amount awarded by the Labor Commissioner and is not objecting to any part of the Labor Commissioner’s final order, the Labor Commissioner shall represent the claimant.
 
@@ -1050,7 +1050,7 @@ The Labor Commissioner may also prosecute actions for the return of worker’s t
 
 <a id="sec-98.5"></a>
 
-### [98.5.](../../../src/law/us-ca/LAB/98.5.xml "LAB98.5.19761190")
+### [98.5.](../../../src/law/us-ca/LAB/98.5.xml "LAB98.5.19761190") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.5.)
 
 The Labor Commissioner shall have the right to intervene in any court proceedings conducted pursuant to [Section 98.2][LAB 98.2] where questions of the interpretation of statutes or administrative regulations are present.
 
@@ -1058,7 +1058,7 @@ The Labor Commissioner shall have the right to intervene in any court proceeding
 
 <a id="sec-98.6"></a>
 
-### [98.6.](../../../src/law/us-ca/LAB/98.6.xml "LAB98.6.20236121")
+### [98.6.](../../../src/law/us-ca/LAB/98.6.xml "LAB98.6.20236121") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.6.)
 
 (a) A person shall not discharge an employee or in any manner discriminate, retaliate, or take any adverse action against any employee or applicant for employment because the employee or applicant engaged in any conduct delineated in this chapter, including the conduct described in subdivision (k) of [Section 96][LAB 96], and Chapter 5 (commencing with [Section 1101][LAB 1101]) of Part 3 of Division 2, or because the employee or applicant for employment has filed a bona fide complaint or claim or instituted or caused to be instituted any proceeding under or relating to their rights that are under the jurisdiction of the Labor Commissioner, made a written or oral complaint that they are owed unpaid wages, or because the employee has initiated any action or notice pursuant to [Section 2699][LAB 2699], or has testified or is about to testify in a proceeding pursuant to that section, or because of the exercise by the employee or applicant for employment on behalf of themselves or others of any rights afforded them.
 
@@ -1076,7 +1076,7 @@ The Labor Commissioner shall have the right to intervene in any court proceeding
 
 (B) A firefighter against any disease that is presumed to arise in the course and scope of employment, by limiting their consumption of tobacco products on and off the job.
 
-(d) The provisions of this section creating new actions or remedies that are effective on January 1, 2002, to employees or applicants for employment do not apply to any state or local law enforcement agency, any religious association or corporation specified in subdivision (d) of [Section 12926 of the Government Code][GOV 12926], except as provided in [Section 12926.2 of the Government Code][GOV 12926.2], or any person described in [Section 1070 of the Evidence Code][EVID 1070].
+(d) The provisions of this section creating new actions or remedies that are effective on January 1, 2002, to employees or applicants for employment do not apply to any state or local law enforcement agency, any religious association or corporation specified in subdivision (d) of Section 12926 of the Government Code, except as provided in Section 12926.2 of the Government Code, or any person described in Section 1070 of the Evidence Code.
 
 (e) An employer, or a person acting on behalf of the employer, shall not retaliate against an employee because the employee is a family member of a person who has, or is perceived to have, engaged in any conduct delineated in this chapter.
 
@@ -1088,7 +1088,7 @@ The Labor Commissioner shall have the right to intervene in any court proceeding
 
 <a id="sec-98.7"></a>
 
-### [98.7.](../../../src/law/us-ca/LAB/98.7.xml "LAB98.7.20203441")
+### [98.7.](../../../src/law/us-ca/LAB/98.7.xml "LAB98.7.20203441") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.7.)
 
 (a) (1) Any person who believes that they have been discharged or otherwise discriminated against in violation of any law under the jurisdiction of the Labor Commissioner may file a complaint with the division within one year after the occurrence of the violation. The one-year period may be extended for good cause. The complaint shall be investigated by a discrimination complaint investigator in accordance with this section. The Labor Commissioner shall establish procedures for the investigation of discrimination complaints, including, but not limited to, relief pursuant to paragraph (2) of subdivision (b). A summary of the procedures shall be provided to each complainant and respondent at the time of initial contact. The Labor Commissioner shall inform complainants charging a violation of [Section 6310][LAB 6310] or 6311, at the time of initial contact, of the complainant’s right to file a separate, concurrent complaint with the United States Department of Labor within 30 days after the occurrence of the violation.
 
@@ -1128,7 +1128,7 @@ The Labor Commissioner shall have the right to intervene in any court proceeding
 
 <a id="sec-98.74"></a>
 
-### [98.74.](../../../src/law/us-ca/LAB/98.74.xml "LAB98.74.20197211")
+### [98.74.](../../../src/law/us-ca/LAB/98.74.xml "LAB98.74.20197211") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.74.)
 
 (a) If the Labor Commissioner determines, after an investigation of a retaliation or discrimination complaint filed in accordance with [Section 98.7][LAB 98.7], that a violation has occurred and the Labor Commissioner proceeds with a citation, the Labor Commissioner shall issue, with reasonable promptness, a citation to the person who has been determined to be responsible for the violation. The citation shall be in writing, shall describe the nature of the violation and the amount of wages and penalties due, and shall include any and all appropriate relief. Appropriate relief includes directing the person cited to cease and desist from the violation and take any action necessary to remedy the violation, including, where appropriate, rehiring or reinstatement, reimbursement of lost wages and interest thereon, and posting notices to employees. Service of the citation shall be completed pursuant to Section 1013 of the Code of Civil Procedure by first-class and certified mail to the person cited. The citation shall advise the person cited of the procedure for obtaining review of the citation.
 
@@ -1162,7 +1162,7 @@ The Labor Commissioner shall have the right to intervene in any court proceeding
 
 <a id="sec-98.75"></a>
 
-### [98.75.](../../../src/law/us-ca/LAB/98.75.xml "LAB98.75.198514793")
+### [98.75.](../../../src/law/us-ca/LAB/98.75.xml "LAB98.75.198514793") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.75.)
 
 The Labor Commissioner shall submit a report to the Legislature by February 15, 1987, and annually thereafter by February 15, providing the following information with respect to discrimination complaints for the previous calendar year:
 
@@ -1176,7 +1176,7 @@ The Labor Commissioner shall submit a report to the Legislature by February 15, 
 
 <a id="sec-98.8"></a>
 
-### [98.8.](../../../src/law/us-ca/LAB/98.8.xml "LAB98.8.19761190")
+### [98.8.](../../../src/law/us-ca/LAB/98.8.xml "LAB98.8.19761190") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.8.)
 
 The Labor Commissioner shall promulgate all regulations and rules of practice and procedure necessary to carry out the provisions of this chapter.
 
@@ -1184,7 +1184,7 @@ The Labor Commissioner shall promulgate all regulations and rules of practice an
 
 <a id="sec-98.9"></a>
 
-### [98.9.](../../../src/law/us-ca/LAB/98.9.xml "LAB98.9.19781247")
+### [98.9.](../../../src/law/us-ca/LAB/98.9.xml "LAB98.9.19781247") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.9.)
 
 Upon a finding by the Labor Commissioner that a willful or deliberate violation of any of the provisions of the Labor Code, within the jurisdiction of the Labor Commissioner, has been committed by a person licensed as a contractor pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code, in the course of such licensed activity, the Labor Commissioner shall immediately, upon expiration of the period for review specified in [Section 98.2][LAB 98.2], or other applicable section, deliver a certified copy of the finding of the violation to the registrar of the Contractors’ State License Board.
 
@@ -1192,9 +1192,9 @@ Upon a finding by the Labor Commissioner that a willful or deliberate violation 
 
 <a id="sec-98.10"></a>
 
-### [98.10.](../../../src/law/us-ca/LAB/98.10.xml "LAB98.10.20163572")
+### [98.10.](../../../src/law/us-ca/LAB/98.10.xml "LAB98.10.20163572") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.10.)
 
-(a) On or before June 1, 2017, the Labor Commissioner shall develop a model notice pertaining to workplace rights and wage and hour laws for employees of establishments licensed under Chapter 10 (commencing with [Section 7301][LAB 7301]) of Division 3 of the Business and Professions Code. The model posting notice shall be developed using plain language, and in all languages listed in subdivision (c), and be accessible on the Labor Commissioner’s Internet Web site so that it is reasonably accessible to an establishment that must comply with [Section 7353.4 of the Business and Professions Code][BPC 7353.4].
+(a) On or before June 1, 2017, the Labor Commissioner shall develop a model notice pertaining to workplace rights and wage and hour laws for employees of establishments licensed under Chapter 10 (commencing with [Section 7301][LAB 7301]) of Division 3 of the Business and Professions Code. The model posting notice shall be developed using plain language, and in all languages listed in subdivision (c), and be accessible on the Labor Commissioner’s Internet Web site so that it is reasonably accessible to an establishment that must comply with Section 7353.4 of the Business and Professions Code.
 
 (b) The model notice shall include information, including, but not limited to, all of the following:
 
@@ -1216,7 +1216,7 @@ Upon a finding by the Labor Commissioner that a willful or deliberate violation 
 
 <a id="sec-98.11"></a>
 
-### [98.11.](../../../src/law/us-ca/LAB/98.11.xml "LAB98.11.20241051")
+### [98.11.](../../../src/law/us-ca/LAB/98.11.xml "LAB98.11.20241051") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.11.)
 
 The Labor Commissioner shall develop a model list of employees’ rights and responsibilities under the whistleblower laws that complies with the requirements of subdivision (a) of [Section 1102.8][LAB 1102.8]. The model list shall be accessible on the Labor Commissioner’s internet website so that it is reasonably accessible to an employer.
 
@@ -1224,7 +1224,7 @@ The Labor Commissioner shall develop a model list of employees’ rights and res
 
 <a id="sec-99"></a>
 
-### [99.](../../../src/law/us-ca/LAB/99.xml "LAB99.193790")
+### [99.](../../../src/law/us-ca/LAB/99.xml "LAB99.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=99.)
 
 The division may file preferred claims, mechanics’ liens, and other liens of employees in the name of the Labor Commissioner, his deputy or representative or in the names of the employees, whenever the facts have been investigated and found to support the claims. A statement that such facts have been found shall be alleged in the preferred claim or lien if it is filed in the name of the Labor Commissioner, his deputy or representative.
 
@@ -1232,7 +1232,7 @@ The division may file preferred claims, mechanics’ liens, and other liens of e
 
 <a id="sec-100"></a>
 
-### [100.](../../../src/law/us-ca/LAB/100.xml "LAB100.193790")
+### [100.](../../../src/law/us-ca/LAB/100.xml "LAB100.193790") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=100.)
 
 The division may join various claimants in one preferred claim or lien as well as list them with the data regarding their claims in an exhibit and join them, in case of suit, in one cause of action in cases where no valid reason exists for making separate causes of action for each individual employee.
 
@@ -1240,7 +1240,7 @@ The division may join various claimants in one preferred claim or lien as well a
 
 <a id="sec-100.5"></a>
 
-### [100.5.](../../../src/law/us-ca/LAB/100.5.xml "LAB100.5.1988119922.5")
+### [100.5.](../../../src/law/us-ca/LAB/100.5.xml "LAB100.5.1988119922.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=100.5.)
 
 Preferred claims for work performed or personal services rendered are provided for in Sections 1204, 1205, 1206, 1207, and 1208 of the Code of Civil Procedure, and Part 9 (commencing with Section 11400) of Division 7 of the Probate Code.
 
@@ -1248,7 +1248,7 @@ Preferred claims for work performed or personal services rendered are provided f
 
 <a id="sec-101"></a>
 
-### [101.](../../../src/law/us-ca/LAB/101.xml "LAB101.1996872103")
+### [101.](../../../src/law/us-ca/LAB/101.xml "LAB101.1996872103") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=101.)
 
 No court costs of any nature shall be payable by the division, in any civil action to which the division is a party. Any sheriff or marshal requested by the Labor Commissioner or a deputy or representative of the Labor Commissioner shall serve the summons in the action upon any person within the jurisdiction of the sheriff or marshal or levy under a writ of attachment or execution in the action upon the property of any defendant without cost to the division except for keeper’s fees, service fees, and storage charges.
 
@@ -1256,7 +1256,7 @@ No court costs of any nature shall be payable by the division, in any civil acti
 
 <a id="sec-101.5"></a>
 
-### [101.5.](../../../src/law/us-ca/LAB/101.5.xml "LAB101.5.19761190")
+### [101.5.](../../../src/law/us-ca/LAB/101.5.xml "LAB101.5.19761190") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=101.5.)
 
 No fees shall be payable for the filing or recording of any document or paper in the performance of any official service by the Labor Commissioner. The amount ordinarily charged for such filing or recording shall be made a part of any judgment recovered by the Labor Commissioner and shall be paid by the Labor Commissioner if sufficient money is collected over and above the wages, penalties, or demands actually due the claimants.
 
@@ -1264,7 +1264,7 @@ No fees shall be payable for the filing or recording of any document or paper in
 
 <a id="sec-102"></a>
 
-### [102.](../../../src/law/us-ca/LAB/102.xml "LAB102.1996872104")
+### [102.](../../../src/law/us-ca/LAB/102.xml "LAB102.1996872104") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=102.)
 
 The sheriff or marshal shall specify when the summons or process is returned, what costs he or she would ordinarily have been entitled to for such service, and those costs and the other regular court costs that would have accrued if the action was not by the Labor Commissioner shall be made a part of any judgment recovered by the Labor Commissioner and shall be paid by the Labor Commissioner if sufficient money is collected over and above the wages, penalties, or demands actually due the claimants.
 
@@ -1272,7 +1272,7 @@ The sheriff or marshal shall specify when the summons or process is returned, wh
 
 <a id="sec-103"></a>
 
-### [103.](../../../src/law/us-ca/LAB/103.xml "LAB103.198314298")
+### [103.](../../../src/law/us-ca/LAB/103.xml "LAB103.198314298") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=103.)
 
 The Labor Commissioner shall, to the extent provided for by any reciprocal agreement entered into pursuant to [Section 64][LAB 64], or by the laws of any other state, maintain actions in the courts of the other state for the collection of the claims for wages, judgments, and other demands and may assign the claims, judgments, and demands to the labor department or agency of the other state for collection to the extent that they may be permitted or provided for by the laws of that state or by reciprocal agreement.
 
@@ -1280,7 +1280,7 @@ The Labor Commissioner shall, to the extent provided for by any reciprocal agree
 
 <a id="sec-104"></a>
 
-### [104.](../../../src/law/us-ca/LAB/104.xml "LAB104.19761190")
+### [104.](../../../src/law/us-ca/LAB/104.xml "LAB104.19761190") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=104.)
 
 The Labor Commissioner shall, upon the written request of the labor department or other corresponding agency of any other state or of any person, board, officer or commission of such state authorized to act for and on behalf of such labor department or corresponding agency, maintain actions in the courts of this state upon assigned claims for wages, judgments and demands arising in such other state in the same manner and to the same extent that such actions by the Labor Commissioner are authorized when arising in this state; provided, however, that such actions may be commenced and maintained only in those cases where such other state by appropriate legislation or by reciprocal agreement extends a like comity to cases arising in this state.
 
@@ -1288,21 +1288,21 @@ The Labor Commissioner shall, upon the written request of the labor department o
 
 <a id="sec-105"></a>
 
-### [105.](../../../src/law/us-ca/LAB/105.xml "LAB105.198410892")
+### [105.](../../../src/law/us-ca/LAB/105.xml "LAB105.198410892") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=105.)
 
 (a) The Labor Commissioner shall provide qualified bilingual persons in public contact positions or as interpreters to assist those in such positions to provide information and services in the language of a limited- or non-English-speaking person, with the primary effort being exerted towards the largest segments of the non-English-speaking persons in this state.
 
 (b) The Labor Commissioner shall provide that an interpreter be present at all hearings and interviews where appropriate.
 
-(c) The Labor Commissioner shall prepare and distribute to the public, through its local offices, materials explaining services available in non-English languages, as well as in English. In addition, the commissioner shall prepare and use written materials in non-English languages as well as in English for use by local offices if the local office serves a substantial number of non-English-speaking people, as defined in [Section 7296.2 of the Government Code][GOV 7296.2]. The commissioner shall prepare and use such complaint processing forms and form letters in the language of non-English speaking people as the commissioner deems necessary and appropriate for the filing, investigation, and resolution of wage claims, giving due consideration to the rights and obligations of all parties. The commissioner may, from time to time, at his or her discretion, eliminate, modify, amend, or add to the complaint processing forms and form letters which are the subject of bilingual or multilingual treatment or application.
+(c) The Labor Commissioner shall prepare and distribute to the public, through its local offices, materials explaining services available in non-English languages, as well as in English. In addition, the commissioner shall prepare and use written materials in non-English languages as well as in English for use by local offices if the local office serves a substantial number of non-English-speaking people, as defined in Section 7296.2 of the Government Code. The commissioner shall prepare and use such complaint processing forms and form letters in the language of non-English speaking people as the commissioner deems necessary and appropriate for the filing, investigation, and resolution of wage claims, giving due consideration to the rights and obligations of all parties. The commissioner may, from time to time, at his or her discretion, eliminate, modify, amend, or add to the complaint processing forms and form letters which are the subject of bilingual or multilingual treatment or application.
 
 <p class="history">Amended by Stats. 1984, Ch. 1089, Sec. 2.</p>
 
 <a id="sec-106"></a>
 
-### [106.](../../../src/law/us-ca/LAB/106.xml "LAB106.20046851")
+### [106.](../../../src/law/us-ca/LAB/106.xml "LAB106.20046851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=106.)
 
-(a) The Labor Commissioner may authorize an employee of any of the agencies that participate in the Joint Enforcement Strike Force on the Underground Economy, as defined in [Section 329 of the Unemployment Insurance Code][UIC 329], to issue citations pursuant to Sections 226.4 and 1022 and issue and serve a penalty assessment order pursuant to subdivision (a) of [Section 3722][LAB 3722].
+(a) The Labor Commissioner may authorize an employee of any of the agencies that participate in the Joint Enforcement Strike Force on the Underground Economy, as defined in Section 329 of the Unemployment Insurance Code, to issue citations pursuant to Sections 226.4 and 1022 and issue and serve a penalty assessment order pursuant to subdivision (a) of [Section 3722][LAB 3722].
 
 (b) No employees shall issue citations or penalty assessment orders pursuant to this section unless they have been specifically designated, authorized, and trained by the Labor Commissioner for this purpose. Appeals of all citations or penalty assessment orders shall follow the procedures prescribed in [Section 226.5][LAB 226.5], 1023, or 3725, whichever is applicable.
 
@@ -1310,11 +1310,11 @@ The Labor Commissioner shall, upon the written request of the labor department o
 
 <a id="sec-107"></a>
 
-### [107.](../../../src/law/us-ca/LAB/107.xml "LAB107.200289818")
+### [107.](../../../src/law/us-ca/LAB/107.xml "LAB107.200289818") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=107.)
 
-(a) The enforcement of [Section 14110.65 of the Welfare and Institutions Code][WIC 14110.65] is vested with the State Department of Health Services.
+(a) The enforcement of Section 14110.65 of the Welfare and Institutions Code is vested with the State Department of Health Services.
 
-(b) Any claim made under [Section 14110.65 of the Welfare and Institutions Code][WIC 14110.65] shall not constitute a wage claim as provided in subdivision (a) of [Section 96][LAB 96], and shall not be subject to this chapter.
+(b) Any claim made under Section 14110.65 of the Welfare and Institutions Code shall not constitute a wage claim as provided in subdivision (a) of [Section 96][LAB 96], and shall not be subject to this chapter.
 
 <p class="history">Added by Stats. 2002, Ch. 898, Sec. 18.   Effective January 1, 2003.</p>
 
@@ -1326,13 +1326,13 @@ The Labor Commissioner shall, upon the written request of the labor department o
 
 <a id="sec-107.5"></a>
 
-### [107.5.](../../../src/law/us-ca/LAB/107.5.xml "LAB107.5.20224858")
+### [107.5.](../../../src/law/us-ca/LAB/107.5.xml "LAB107.5.20224858") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=107.5.)
 
-(a) The Division of Labor Standards Enforcement shall develop recommendations for an industry-specific harassment and discrimination prevention policy and training standard for use by employers in the construction industry. For purposes of this subdivision, “in the construction industry” means performing work associated with construction, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, repair work, and any other work as described by Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code. The training standard shall focus on preventing harassment and discrimination in the construction industry on the basis of sex, race, and national origin, in addition to the other categories protected under [Section 12940 of the Government Code][GOV 12940].
+(a) The Division of Labor Standards Enforcement shall develop recommendations for an industry-specific harassment and discrimination prevention policy and training standard for use by employers in the construction industry. For purposes of this subdivision, “in the construction industry” means performing work associated with construction, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, repair work, and any other work as described by Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code. The training standard shall focus on preventing harassment and discrimination in the construction industry on the basis of sex, race, and national origin, in addition to the other categories protected under Section 12940 of the Government Code.
 
-(b) To assist in developing this standard, the Director of Industrial Relations shall convene an advisory committee to recommend minimum standards for a harassment and discrimination prevention policy and training program specific to the construction industry. The advisory committee shall be composed of representatives from recognized or certified collective bargaining agents that represent construction workers, construction industry employers or employer associations, labor-management groups in the construction industry, nonprofit organizations that represent women in the construction industry, and other related subject matter experts, and shall also include representatives of the Division of Labor Standards Enforcement, the Division of Occupational Safety and Health, and the Civil Rights Department. The director shall convene the advisory committee no later than March 1, 2020. The advisory committee shall consider the requirements of [Section 12950.1 of the Government Code][GOV 12950.1] when developing the recommended minimum standard.
+(b) To assist in developing this standard, the Director of Industrial Relations shall convene an advisory committee to recommend minimum standards for a harassment and discrimination prevention policy and training program specific to the construction industry. The advisory committee shall be composed of representatives from recognized or certified collective bargaining agents that represent construction workers, construction industry employers or employer associations, labor-management groups in the construction industry, nonprofit organizations that represent women in the construction industry, and other related subject matter experts, and shall also include representatives of the Division of Labor Standards Enforcement, the Division of Occupational Safety and Health, and the Civil Rights Department. The director shall convene the advisory committee no later than March 1, 2020. The advisory committee shall consider the requirements of Section 12950.1 of the Government Code when developing the recommended minimum standard.
 
-(c) The Division of Labor Standards Enforcement shall provide a report to the Legislature by no later than January 1, 2021, in compliance with [Section 9795 of the Government Code][GOV 9795], with recommendations for an industry-specific harassment and discrimination prevention policy and training standard for use by employers in the construction industry and recommendations for legislation that would need to be enacted to implement such a standard.
+(c) The Division of Labor Standards Enforcement shall provide a report to the Legislature by no later than January 1, 2021, in compliance with Section 9795 of the Government Code, with recommendations for an industry-specific harassment and discrimination prevention policy and training standard for use by employers in the construction industry and recommendations for legislation that would need to be enacted to implement such a standard.
 
 <p class="history">Amended by Stats. 2022, Ch. 48, Sec. 58.   (SB 189)   Effective June 30, 2022.</p>
 
@@ -1344,7 +1344,7 @@ The Labor Commissioner shall, upon the written request of the labor department o
 
 <a id="sec-107.7"></a>
 
-### [107.7.](../../../src/law/us-ca/LAB/107.7.xml "LAB107.7.20265661")
+### [107.7.](../../../src/law/us-ca/LAB/107.7.xml "LAB107.7.20265661") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=107.7.)
 
 For purposes of this chapter, all of the following definitions shall apply:
 
@@ -1360,7 +1360,7 @@ For purposes of this chapter, all of the following definitions shall apply:
 
 <a id="sec-107.7.1"></a>
 
-### [107.7.1.](../../../src/law/us-ca/LAB/107.7.1.xml "LAB107.7.1.2022677")
+### [107.7.1.](../../../src/law/us-ca/LAB/107.7.1.xml "LAB107.7.1.2022677") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=107.7.1.)
 
 (a) Upon appropriation by the Legislature, the department shall establish a Women in Construction Priority Unit, overseen by the director, to coordinate and help ensure collaboration across the department’s divisions, and maximize state and federal funding to support women and nonbinary individuals in the construction workforce.
 
@@ -1372,7 +1372,7 @@ For purposes of this chapter, all of the following definitions shall apply:
 
 <a id="sec-107.7.2"></a>
 
-### [107.7.2.](../../../src/law/us-ca/LAB/107.7.2.xml "LAB107.7.2.202319617")
+### [107.7.2.](../../../src/law/us-ca/LAB/107.7.2.xml "LAB107.7.2.202319617") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=107.7.2.)
 
 The unit shall do all of the following:
 
@@ -1388,7 +1388,7 @@ The unit shall do all of the following:
 
 <a id="sec-107.7.3"></a>
 
-### [107.7.3.](../../../src/law/us-ca/LAB/107.7.3.xml "LAB107.7.3.20265662")
+### [107.7.3.](../../../src/law/us-ca/LAB/107.7.3.xml "LAB107.7.3.20265662") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=107.7.3.)
 
 (a) Upon appropriation by the Legislature of funds to the department, the department, through its Division of Apprenticeship Standards, shall establish and administer the Equal Representation in Construction Apprenticeships Grant Program.
 
@@ -1416,7 +1416,7 @@ The unit shall do all of the following:
 
 <a id="sec-108"></a>
 
-### [108.](../../../src/law/us-ca/LAB/108.xml "LAB108.20124679")
+### [108.](../../../src/law/us-ca/LAB/108.xml "LAB108.20124679") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=108.)
 
 (a) The Division of Labor Standards Enforcement shall do all of the following:
 
@@ -1438,7 +1438,7 @@ The unit shall do all of the following:
 
 (E) References to former Section 3099.5 refer to current [Section 108.5][LAB 108.5].
 
-(5) Issue certification cards to electricians who have been certified pursuant to this section. Notwithstanding [Section 13340 of the Government Code][GOV 13340], fees collected pursuant to paragraph (3) are continuously appropriated in an amount sufficient to pay the costs of issuing certification cards, and that amount may be expended for that purpose by the division.
+(5) Issue certification cards to electricians who have been certified pursuant to this section. Notwithstanding Section 13340 of the Government Code, fees collected pursuant to paragraph (3) are continuously appropriated in an amount sufficient to pay the costs of issuing certification cards, and that amount may be expended for that purpose by the division.
 
 (6) Maintain an electrical certification curriculum committee comprised of representatives of the State Department of Education, the California Community Colleges, and the division. The electrical certification curriculum committee shall do all of the following:
 
@@ -1452,21 +1452,21 @@ The unit shall do all of the following:
 
 (b) There shall be no discrimination for or against any person based on membership or nonmembership in a union.
 
-(c) As used in this section, “electricians” includes all persons who engage in the connection of electrical devices for electrical contractors licensed pursuant to [Section 7058 of the Business and Professions Code][BPC 7058], specifically, contractors classified as electrical contractors in the Contractors’ State License Board Rules and Regulations. This section does not apply to electrical connections under 100 volt-amperes. This section does not apply to persons performing work to which [Section 7042.5 of the Business and Professions Code][BPC 7042.5] is applicable, or to electrical work ordinarily and customarily performed by stationary engineers. This section does not apply to electrical work in connection with the installation, operation, or maintenance of temporary or portable electrical equipment performed by technicians in the theatrical, motion picture production, television, hotel, exhibition, or trade show industries.
+(c) As used in this section, “electricians” includes all persons who engage in the connection of electrical devices for electrical contractors licensed pursuant to Section 7058 of the Business and Professions Code, specifically, contractors classified as electrical contractors in the Contractors’ State License Board Rules and Regulations. This section does not apply to electrical connections under 100 volt-amperes. This section does not apply to persons performing work to which Section 7042.5 of the Business and Professions Code is applicable, or to electrical work ordinarily and customarily performed by stationary engineers. This section does not apply to electrical work in connection with the installation, operation, or maintenance of temporary or portable electrical equipment performed by technicians in the theatrical, motion picture production, television, hotel, exhibition, or trade show industries.
 
 <p class="history">Added by Stats. 2012, Ch. 46, Sec. 79.   (SB 1038)   Effective June 27, 2012.   Conditionally repealed as of July 1, 2029, pursuant to Section 108.6.</p>
 
 <a id="sec-108.2"></a>
 
-### [108.2.](../../../src/law/us-ca/LAB/108.2.xml "LAB108.2.20265442")
+### [108.2.](../../../src/law/us-ca/LAB/108.2.xml "LAB108.2.20265442") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=108.2.)
 
 (a) Persons who perform work as electricians shall become certified pursuant to [Section 108][LAB 108]. Uncertified persons shall not perform electrical work for which certification is required.
 
 (b) (1) Certification is required only for those persons who perform work as electricians for contractors licensed as class C-10 electrical contractors under the Contractors’ State License Board Rules and Regulations.
 
-(2) Certification is not required for persons performing work for contractors licensed as class C-7 low voltage systems or class C-45 electric sign contractors as long as the work performed is within the scope of the class C-7 or class C-45 license, including incidental and supplemental work as defined in [Section 7059 of the Business and Professions Code][BPC 7059], and regardless of whether the same contractor is also licensed as a class C-10 contractor.
+(2) Certification is not required for persons performing work for contractors licensed as class C-7 low voltage systems or class C-45 electric sign contractors as long as the work performed is within the scope of the class C-7 or class C-45 license, including incidental and supplemental work as defined in Section 7059 of the Business and Professions Code, and regardless of whether the same contractor is also licensed as a class C-10 contractor.
 
-(3) Certification is not required for work performed by a worker on a high-voltage electrical transmission or distribution system owned by a local publicly owned electric utility, as defined in [Section 224.3 of the Public Utilities Code][PUC 224.3]; an electrical corporation, as defined in [Section 218 of the Public Utilities Code][PUC 218]; a person, as defined in [Section 205 of the Public Utilities Code][PUC 205]; or a corporation, as defined in [Section 204 of the Public Utilities Code][PUC 204]; when the worker is employed by the utility or a licensed contractor principally engaged in installing or maintaining transmission or distribution systems.
+(3) Certification is not required for work performed by a worker on a high-voltage electrical transmission or distribution system owned by a local publicly owned electric utility, as defined in Section 224.3 of the Public Utilities Code; an electrical corporation, as defined in Section 218 of the Public Utilities Code; a person, as defined in Section 205 of the Public Utilities Code; or a corporation, as defined in Section 204 of the Public Utilities Code; when the worker is employed by the utility or a licensed contractor principally engaged in installing or maintaining transmission or distribution systems.
 
 (4) An individual desiring to be certified shall submit an application for certification and examination that includes an employment history report from the Social Security Administration. The individual may redact their social security number from the employment history report before it is submitted.
 
@@ -1500,13 +1500,13 @@ The unit shall do all of the following:
 
 <a id="sec-108.3"></a>
 
-### [108.3.](../../../src/law/us-ca/LAB/108.3.xml "LAB108.3.20124679")
+### [108.3.](../../../src/law/us-ca/LAB/108.3.xml "LAB108.3.20124679") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=108.3.)
 
 The Division of Labor Standards Enforcement shall do all of the following:
 
-(a) Make information about electrician certification available in non-English languages spoken by a substantial number of construction workers, as defined in [Section 7296.2 of the Government Code][GOV 7296.2].
+(a) Make information about electrician certification available in non-English languages spoken by a substantial number of construction workers, as defined in Section 7296.2 of the Government Code.
 
-(b) Provide for the administration of certification tests in Spanish and, to the extent practicable, other non-English languages spoken by a substantial number of applicants, as defined in [Section 7296.2 of the Government Code][GOV 7296.2], except insofar as the ability to understand warning signs, instructions, and certain other information in English is necessary for safety reasons.
+(b) Provide for the administration of certification tests in Spanish and, to the extent practicable, other non-English languages spoken by a substantial number of applicants, as defined in Section 7296.2 of the Government Code, except insofar as the ability to understand warning signs, instructions, and certain other information in English is necessary for safety reasons.
 
 (c) Ensure, in conjunction with the California Apprenticeship Council, that all electrician apprenticeship programs approved under Chapter 4 (commencing with [Section 3070][LAB 3070]) of Division 3 that impose minimum formal education requirements as a condition of entry provide for reasonable alternative means of satisfying those requirements.
 
@@ -1516,7 +1516,7 @@ The Division of Labor Standards Enforcement shall do all of the following:
 
 <a id="sec-108.4"></a>
 
-### [108.4.](../../../src/law/us-ca/LAB/108.4.xml "LAB108.4.20124679")
+### [108.4.](../../../src/law/us-ca/LAB/108.4.xml "LAB108.4.20124679") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=108.4.)
 
 (a) An uncertified person may perform electrical work for which certification is required under [Section 108][LAB 108] in order to acquire the necessary on-the-job experience for certification, if all of the following requirements are met:
 
@@ -1538,7 +1538,7 @@ The Division of Labor Standards Enforcement shall do all of the following:
 
 (g) For purposes of verifying the information provided by a person registered with the division, an educational provider of an approved curriculum of classroom instruction shall, upon the division’s request, provide the division with information regarding the enrollment status and instruction completed by a person registered. By registering with the division in accordance with this section, a person consents to the release of this information.
 
-(h) The division shall establish registration fees necessary to implement this section, not to exceed twenty-five dollars (\$25) for the initial registration. There shall be no fee for annual renewal of registration. Notwithstanding [Section 13340 of the Government Code][GOV 13340], fees collected are continuously appropriated in an amount sufficient to administer this section and that amount may be expended by the division for this purpose.
+(h) The division shall establish registration fees necessary to implement this section, not to exceed twenty-five dollars (\$25) for the initial registration. There shall be no fee for annual renewal of registration. Notwithstanding Section 13340 of the Government Code, fees collected are continuously appropriated in an amount sufficient to administer this section and that amount may be expended by the division for this purpose.
 
 (i) The division shall issue regulations to implement this section.
 
@@ -1550,7 +1550,7 @@ The Division of Labor Standards Enforcement shall do all of the following:
 
 <a id="sec-108.5"></a>
 
-### [108.5.](../../../src/law/us-ca/LAB/108.5.xml "LAB108.5.20124679")
+### [108.5.](../../../src/law/us-ca/LAB/108.5.xml "LAB108.5.20124679") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=108.5.)
 
 (a) The Electrician Certification Fund is established as a special account in the State Treasury. Proceeds of the fund may be expended by the department, upon appropriation by the Legislature, for the costs of the Division of Labor Standards Enforcement program to validate and certify electricians as provided by [Section 108][LAB 108], and shall not be used for any other purpose.
 
@@ -1560,7 +1560,7 @@ The Division of Labor Standards Enforcement shall do all of the following:
 
 <a id="sec-108.6"></a>
 
-### [108.6.](../../../src/law/us-ca/LAB/108.6.xml "LAB108.6.20265443")
+### [108.6.](../../../src/law/us-ca/LAB/108.6.xml "LAB108.6.20265443") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=108.6.)
 
 (a) This chapter shall apply to any applications received on or before July 1, 2028. The Labor Commissioner shall have continuing authority under this chapter to perform any necessary action on such applications received, including, but not limited to, approving the applications, denying the applications, and participating in any hearings regarding the denial of those applications.
 
@@ -1576,7 +1576,7 @@ The Division of Labor Standards Enforcement shall do all of the following:
 
 <a id="sec-110"></a>
 
-### [110.](../../../src/law/us-ca/LAB/110.xml "LAB110.20115592")
+### [110.](../../../src/law/us-ca/LAB/110.xml "LAB110.20115592") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=110.)
 
 As used in this chapter:
 
@@ -1594,15 +1594,15 @@ As used in this chapter:
 
 <a id="sec-110.5"></a>
 
-### [110.5.](../../../src/law/us-ca/LAB/110.5.xml "LAB110.5.20243921")
+### [110.5.](../../../src/law/us-ca/LAB/110.5.xml "LAB110.5.20243921") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=110.5.)
 
-For the purpose of this chapter and subject to restrictions or requirements that may be adopted by the administrative director or the Workers’ Compensation Appeals Board, documents that require a signature, including the signature of a notary on an acknowledgment, may be filed with an “electronic signature,” defined as an electronic sound, symbol, or process attached to or logically associated with an electronic record and executed or adopted by a person with the intent to sign the electronic record, where the electronic signature is attributable to a person per the requirements of Title 2.5 (commencing with Section 1633.1) of Part 2 of Division 3 of the Civil Code or [Section 16.5 of the Government Code][GOV 16.5].
+For the purpose of this chapter and subject to restrictions or requirements that may be adopted by the administrative director or the Workers’ Compensation Appeals Board, documents that require a signature, including the signature of a notary on an acknowledgment, may be filed with an “electronic signature,” defined as an electronic sound, symbol, or process attached to or logically associated with an electronic record and executed or adopted by a person with the intent to sign the electronic record, where the electronic signature is attributable to a person per the requirements of Title 2.5 (commencing with Section 1633.1) of Part 2 of Division 3 of the Civil Code or Section 16.5 of the Government Code.
 
 <p class="history">Added by Stats. 2024, Ch. 392, Sec. 1.   (AB 2337)   Effective January 1, 2025.</p>
 
 <a id="sec-111"></a>
 
-### [111.](../../../src/law/us-ca/LAB/111.xml "LAB111.2012728117")
+### [111.](../../../src/law/us-ca/LAB/111.xml "LAB111.2012728117") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=111.)
 
 The Workers’ Compensation Appeals Board, consisting of seven members, shall exercise all judicial powers vested in it under this code. In all other respects, the Division of Workers’ Compensation is under the control of the administrative director and, except as to those duties, powers, jurisdiction, responsibilities, and purposes as are specifically vested in the appeals board, the administrative director shall exercise the powers of the head of a department within the meaning of Article 1 (commencing with Section 11150) of Chapter 2 of Part 1 of Division 3 of Title 2 of the Government Code with respect to the Division of Workers’ Compensation which shall include supervision of, and responsibility for, personnel, and the coordination of the work of the division, except personnel of the appeals board.
 
@@ -1610,7 +1610,7 @@ The Workers’ Compensation Appeals Board, consisting of seven members, shall ex
 
 <a id="sec-112"></a>
 
-### [112.](../../../src/law/us-ca/LAB/112.xml "LAB112.199015508.5")
+### [112.](../../../src/law/us-ca/LAB/112.xml "LAB112.199015508.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=112.)
 
 The members of the appeals board shall be appointed by the Governor with the advice and consent of the Senate. The term of office of the members appointed prior to January 1, 1990, shall be four years, and the term of office of members appointed on or after January 1, 1990, shall be six years and they shall hold office until the appointment and qualification of their successors.
 
@@ -1620,7 +1620,7 @@ Five of the members of the appeals board shall be experienced attorneys at law a
 
 <a id="sec-113"></a>
 
-### [113.](../../../src/law/us-ca/LAB/113.xml "LAB113.19651513")
+### [113.](../../../src/law/us-ca/LAB/113.xml "LAB113.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=113.)
 
 The Governor shall designate the chairman of the appeals board from the membership of the appeals board. The person so designated shall hold the office of chairman at the pleasure of the Governor.
 
@@ -1630,7 +1630,7 @@ The chairman may designate in writing one of the other members of the appeals bo
 
 <a id="sec-115"></a>
 
-### [115.](../../../src/law/us-ca/LAB/115.xml "LAB115.19651513")
+### [115.](../../../src/law/us-ca/LAB/115.xml "LAB115.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=115.)
 
 Actions of the appeals board shall be taken by decision of a majority of the appeals board except as otherwise expressly provided.
 
@@ -1640,7 +1640,7 @@ The chairman shall assign pending cases in which reconsideration is sought to an
 
 <a id="sec-116"></a>
 
-### [116.](../../../src/law/us-ca/LAB/116.xml "LAB116.1981214")
+### [116.](../../../src/law/us-ca/LAB/116.xml "LAB116.1981214") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=116.)
 
 The seal of the appeals board bearing the inscription “Workers’ Compensation Appeals Board, Seal” shall be affixed to all writs and authentications of copies of records and to such other instruments as the appeals board directs.
 
@@ -1648,7 +1648,7 @@ The seal of the appeals board bearing the inscription “Workers’ Compensation
 
 <a id="sec-117"></a>
 
-### [117.](../../../src/law/us-ca/LAB/117.xml "LAB117.198989213")
+### [117.](../../../src/law/us-ca/LAB/117.xml "LAB117.198989213") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=117.)
 
 The administrative director may appoint an attorney licensed to practice law in the state as counsel to the division.
 
@@ -1656,7 +1656,7 @@ The administrative director may appoint an attorney licensed to practice law in 
 
 <a id="sec-119"></a>
 
-### [119.](../../../src/law/us-ca/LAB/119.xml "LAB119.199410976")
+### [119.](../../../src/law/us-ca/LAB/119.xml "LAB119.199410976") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=119.)
 
 The attorney shall:
 
@@ -1672,7 +1672,7 @@ The attorney shall:
 
 <a id="sec-120"></a>
 
-### [120.](../../../src/law/us-ca/LAB/120.xml "LAB120.19651513")
+### [120.](../../../src/law/us-ca/LAB/120.xml "LAB120.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=120.)
 
 The administrative director and the chairman of the appeals board may each respectively appoint a secretary and assistant secretaries to perform such services as shall be prescribed.
 
@@ -1680,7 +1680,7 @@ The administrative director and the chairman of the appeals board may each respe
 
 <a id="sec-121"></a>
 
-### [121.](../../../src/law/us-ca/LAB/121.xml "LAB121.198111501")
+### [121.](../../../src/law/us-ca/LAB/121.xml "LAB121.198111501") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=121.)
 
 The chairman of the appeals board may authorize its secretary and any two assistant secretaries to act as deputy appeals board members and may delegate authority and duties to these deputies. Not more than three deputies may act as appeals board members at any one time. No act of any deputy shall be valid unless it is concurred in by at least one member of the appeals board.
 
@@ -1688,7 +1688,7 @@ The chairman of the appeals board may authorize its secretary and any two assist
 
 <a id="sec-122"></a>
 
-### [122.](../../../src/law/us-ca/LAB/122.xml "LAB122.2012665176")
+### [122.](../../../src/law/us-ca/LAB/122.xml "LAB122.2012665176") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=122.)
 
 The administrative director shall appoint a medical director who shall possess a physician’s and surgeon’s certificate granted under Chapter 5 (commencing with Section 2000) of Division 2 of the Business and Professions Code. The medical director shall employ medical assistants who shall also possess physicians’ and surgeons’ certificates and other staff necessary to the performance of his or her duties. The salaries for the medical director and his or her assistants shall be fixed by the Department of Human Resources, commensurate with the salaries paid by private industry to medical directors and assistant medical directors.
 
@@ -1696,7 +1696,7 @@ The administrative director shall appoint a medical director who shall possess a
 
 <a id="sec-123"></a>
 
-### [123.](../../../src/law/us-ca/LAB/123.xml "LAB123.2012665177")
+### [123.](../../../src/law/us-ca/LAB/123.xml "LAB123.2012665177") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=123.)
 
 The administrative director may employ necessary assistants, officers, experts, statisticians, actuaries, accountants, workers’ compensation administrative law judges, stenographic shorthand reporters, legal secretaries, disability evaluation raters, program technicians, and other employees to implement new, efficient court management systems. The salaries of the workers’ compensation administrative law judges shall be fixed by the Department of Human Resources for a class of positions which perform judicial functions.
 
@@ -1704,7 +1704,7 @@ The administrative director may employ necessary assistants, officers, experts, 
 
 <a id="sec-123.3"></a>
 
-### [123.3.](../../../src/law/us-ca/LAB/123.3.xml "LAB123.3.2002626")
+### [123.3.](../../../src/law/us-ca/LAB/123.3.xml "LAB123.3.2002626") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=123.3.)
 
 Any official reporter employed by the administrative director shall render stenographic or clerical assistance as directed by the presiding workers’ compensation administrative law judge of the office to which the reporter is assigned, when the presiding workers’ compensation administrative law judge determines that the reporter is not engaged in the performance of any other duty imposed by law.
 
@@ -1712,7 +1712,7 @@ Any official reporter employed by the administrative director shall render steno
 
 <a id="sec-123.5"></a>
 
-### [123.5.](../../../src/law/us-ca/LAB/123.5.xml "LAB123.5.20115593")
+### [123.5.](../../../src/law/us-ca/LAB/123.5.xml "LAB123.5.20115593") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=123.5.)
 
 (a) Workers’ compensation administrative law judges employed by the administrative director shall be taken from an eligible list of attorneys licensed to practice law in this state, who have the qualifications prescribed by the State Personnel Board. In establishing eligible lists for this purpose, state civil service examinations shall be conducted in accordance with the State Civil Service Act (Part 2 (commencing with Section 18500) of Division 5 of Title 2 of the Government Code). Every workers’ compensation judge shall maintain membership in the State Bar of California during his or her tenure.
 
@@ -1724,7 +1724,7 @@ A workers’ compensation administrative law judge may not receive his or her sa
 
 <a id="sec-123.6"></a>
 
-### [123.6.](../../../src/law/us-ca/LAB/123.6.xml "LAB123.6.20115594")
+### [123.6.](../../../src/law/us-ca/LAB/123.6.xml "LAB123.6.20115594") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=123.6.)
 
 (a) All workers’ compensation administrative law judges employed by the administrative director shall subscribe to the Code of Judicial Ethics adopted by the Supreme Court pursuant to subdivision (m) of Section 18 of Article VI of the California Constitution for the conduct of judges and shall not otherwise, directly or indirectly, engage in conduct contrary to that code or to the commentary to the Code of Judicial Ethics.
 
@@ -1736,7 +1736,7 @@ In consultation with the Commission on Judicial Performance, the administrative 
 
 <a id="sec-123.7"></a>
 
-### [123.7.](../../../src/law/us-ca/LAB/123.7.xml "LAB123.7.19853266")
+### [123.7.](../../../src/law/us-ca/LAB/123.7.xml "LAB123.7.19853266") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=123.7.)
 
 The appeals board may, by rule or regulation, establish procedures whereby attorneys who are either certified specialists in workers’ compensation by the California State Bar, or are eligible for this certification, may be appointed by the presiding workers’ compensation judge of each board office to serve as a pro tempore workers’ compensation judge in a particular case, upon the stipulation of the employee or his or her representative, and the employer or the insurance carrier. Service in this capacity by an attorney shall be voluntary and without pay. It is the intent of the Legislature that the use of pro tempore workers’ compensation judges pursuant to this section shall not result in a reduction of the number of permanent civil service employees or the number of authorized full-time equivalent positions.
 
@@ -1744,7 +1744,7 @@ The appeals board may, by rule or regulation, establish procedures whereby attor
 
 <a id="sec-124"></a>
 
-### [124.](../../../src/law/us-ca/LAB/124.xml "LAB124.20155151")
+### [124.](../../../src/law/us-ca/LAB/124.xml "LAB124.20155151") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=124.)
 
 (a) In administering and enforcing this division and Division 4 (commencing with [Section 3200][LAB 3200]), the division shall protect the interests of injured workers who are entitled to the timely provision of compensation.
 
@@ -1782,7 +1782,7 @@ The appeals board may, by rule or regulation, establish procedures whereby attor
 
 <a id="sec-125"></a>
 
-### [125.](../../../src/law/us-ca/LAB/125.xml "LAB125.1994146139")
+### [125.](../../../src/law/us-ca/LAB/125.xml "LAB125.1994146139") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=125.)
 
 The administrative director shall cause to be printed and furnished free of charge to any person blank forms that may facilitate or promote the efficient performance of the duties of the Division of Workers’ Compensation.
 
@@ -1790,7 +1790,7 @@ The administrative director shall cause to be printed and furnished free of char
 
 <a id="sec-126"></a>
 
-### [126.](../../../src/law/us-ca/LAB/126.xml "LAB126.1994146140")
+### [126.](../../../src/law/us-ca/LAB/126.xml "LAB126.1994146140") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=126.)
 
 The Division of Workers’ Compensation, including the administrative director and the appeals board, shall keep minutes of all their proceedings and other books or records requisite for proper and efficient administration. All records shall be kept in their respective offices.
 
@@ -1798,7 +1798,7 @@ The Division of Workers’ Compensation, including the administrative director a
 
 <a id="sec-127"></a>
 
-### [127.](../../../src/law/us-ca/LAB/127.xml "LAB127.20115595")
+### [127.](../../../src/law/us-ca/LAB/127.xml "LAB127.20115595") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=127.)
 
 The administrative director may do all of the following:
 
@@ -1814,19 +1814,19 @@ The administrative director may do all of the following:
 
 <a id="sec-127.1"></a>
 
-### [127.1.](../../../src/law/us-ca/LAB/127.1.xml "LAB127.1.20196471")
+### [127.1.](../../../src/law/us-ca/LAB/127.1.xml "LAB127.1.20196471") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=127.1.)
 
 (a) The administrative director, with input from the Commission on Health and Safety and Workers’ Compensation, shall issue a report to the Legislature, on or before January 1, 2023, comparing potential payment alternatives for providers to the official medical fee schedule, including, but not limited to, capitation, bundled payments, quality incentives, and value-based payment systems.
 
 (b) The report shall address advantages and disadvantages of each alternative payment system to the official medical fee schedule and make recommendations to the Legislature on alternative payment pilot programs.
 
-(c) The report shall be submitted in compliance with [Section 9795 of the Government Code][GOV 9795]. The requirement for submitting a report imposed by this section shall be inoperative on January 1, 2024, pursuant to [Section 10231.5 of the Government Code][GOV 10231.5].
+(c) The report shall be submitted in compliance with Section 9795 of the Government Code. The requirement for submitting a report imposed by this section shall be inoperative on January 1, 2024, pursuant to Section 10231.5 of the Government Code.
 
 <p class="history">Added by Stats. 2019, Ch. 647, Sec. 1.   (SB 537)   Effective January 1, 2020.</p>
 
 <a id="sec-128"></a>
 
-### [128.](../../../src/law/us-ca/LAB/128.xml "LAB128.19651513")
+### [128.](../../../src/law/us-ca/LAB/128.xml "LAB128.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=128.)
 
 The appeals board may accept appointment as deputy commissioner under, or any delegation of authority to enforce, the United States Longshoremen’s and Harbor Worker’s Compensation Act. The appeals board may enter into arrangements with the United States, subject to the approval of the Department of Finance, for the payment of any expenses incurred in the performance of services under said act. In the performance of any duties under said act, appointment, or authority, the appeals board may, subject to the provisions thereof, exercise any authority conferred upon the appeals board by the laws of this state.
 
@@ -1834,7 +1834,7 @@ The appeals board may accept appointment as deputy commissioner under, or any de
 
 <a id="sec-129"></a>
 
-### [129.](../../../src/law/us-ca/LAB/129.xml "LAB129.2002633")
+### [129.](../../../src/law/us-ca/LAB/129.xml "LAB129.2002633") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=129.)
 
 (a) To make certain that injured workers, and their dependents in the event of their death, receive promptly and accurately the full measure of compensation to which they are entitled, the administrative director shall audit insurers, self-insured employers, and third-party administrators to determine if they have met their obligations under this code. Each audit subject shall be audited at least once every five years. The audit subjects shall be selected and the audits conducted pursuant to subdivision (b). The results of audits of insurers shall be provided to the Insurance Commissioner, and the results of audits of self-insurers and third-party administrators shall be provided to the Director of Industrial Relations. Nothing in this section shall restrict the authority of the Director of Industrial Relations or the Insurance Commissioner to audit their licensees.
 
@@ -1846,7 +1846,7 @@ The appeals board may accept appointment as deputy commissioner under, or any de
 
 (3) A targeted profile audit review or a full compliance audit may be conducted at any time in accordance with target audit criteria adopted by the administrative director. The target audit criteria shall be based on information obtained from benefit notices, from information and assistance officers, and from other reliable sources providing factual information that indicates an insurer, self-insured employer, or third-party administrator is failing to meet its obligations under this division or Division 4 (commencing with [Section 3200][LAB 3200]) or the regulations of the administrative director.
 
-(c) If, as a result of a profile audit review or a full compliance audit, the administrative director determines that any compensation, interest, or penalty is due and unpaid to an employee or dependent, the administrative director shall issue and cause to be served upon the insurer, self-insured employer, or third-party administrator a notice of assessment detailing the amounts due and unpaid in each case, and shall order the amounts paid to the person entitled thereto. The notice of assessment shall be served personally or by registered mail in accordance with subdivision (c) of [Section 11505 of the Government Code][GOV 11505]. A copy of the notice of assessment shall also be sent to the affected employee or dependent.
+(c) If, as a result of a profile audit review or a full compliance audit, the administrative director determines that any compensation, interest, or penalty is due and unpaid to an employee or dependent, the administrative director shall issue and cause to be served upon the insurer, self-insured employer, or third-party administrator a notice of assessment detailing the amounts due and unpaid in each case, and shall order the amounts paid to the person entitled thereto. The notice of assessment shall be served personally or by registered mail in accordance with subdivision (c) of Section 11505 of the Government Code. A copy of the notice of assessment shall also be sent to the affected employee or dependent.
 
 If the amounts are not paid within 30 days after service of the notice of assessment, the employer shall also be liable for reasonable attorney’s fees necessarily incurred by the employee or dependent to obtain amounts due. The administrative director shall advise each employee or dependent still owed compensation after this 30-day period of his or her rights with respect to the commencement of proceedings to collect the compensation owed. Amounts unpaid because the person entitled thereto cannot be located shall be paid to the Workers’ Compensation Administration Revolving Fund. The Director of Industrial Relations shall promulgate rules and regulations establishing standards and procedures for the payment of compensation from moneys deposited in the Workers’ Compensation Administration Revolving Fund whenever the person entitled thereto applies for compensation.
 
@@ -1862,7 +1862,7 @@ These reports shall not identify the particular claim file that resulted in a pa
 
 <a id="sec-129.5"></a>
 
-### [129.5.](../../../src/law/us-ca/LAB/129.5.xml "LAB129.5.2002634")
+### [129.5.](../../../src/law/us-ca/LAB/129.5.xml "LAB129.5.2002634") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=129.5.)
 
 (a) The administrative director may assess an administrative penalty against an insurer, self-insured employer, or third-party administrator for any of the following:
 
@@ -1896,7 +1896,7 @@ These reports shall not identify the particular claim file that resulted in a pa
 
 (3) If, after a full compliance audit, the administrative director determines that the audit subject failed to meet the full compliance audit performance standards, penalties shall be assessed as provided in a full compliance audit failure penalty schedule to be adopted by the administrative director. The full compliance audit failure penalty schedule shall adjust penalty levels relative to the size of the audit location to mitigate inequality between total penalties assessed against small and large audit subjects. The penalty amounts provided in the full compliance audit failure penalty schedule for the most serious type of violations shall not be limited by subdivision (b), but in no event shall the penalty for a single violation exceed forty thousand dollars (\$40,000).
 
-(d) The notice of penalty assessment shall be served personally or by registered mail in accordance with subdivision (c) of [Section 11505 of the Government Code][GOV 11505]. The notice shall be in writing and shall describe the nature of the violation, including reference to the statutory provision or rule or regulation alleged to have been violated. The notice shall become final and the assessment shall be paid unless contested within 15 days of receipt by the insurer, self-insured employer, or third-party administrator.
+(d) The notice of penalty assessment shall be served personally or by registered mail in accordance with subdivision (c) of Section 11505 of the Government Code. The notice shall be in writing and shall describe the nature of the violation, including reference to the statutory provision or rule or regulation alleged to have been violated. The notice shall become final and the assessment shall be paid unless contested within 15 days of receipt by the insurer, self-insured employer, or third-party administrator.
 
 (e) In addition to the penalty assessments permitted by subdivisions (a), (b), and (c), the administrative director may assess a civil penalty, not to exceed one hundred thousand dollars (\$100,000), upon finding, after hearing, that an employer, insurer, or third-party administrator for an employer has knowingly committed or performed with sufficient frequency so as to indicate a general business practice any of the following:
 
@@ -1924,7 +1924,7 @@ Upon a second or subsequent finding, the administrative director shall refer the
 
 <a id="sec-130"></a>
 
-### [130.](../../../src/law/us-ca/LAB/130.xml "LAB130.19853268")
+### [130.](../../../src/law/us-ca/LAB/130.xml "LAB130.19853268") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=130.)
 
 The appeals board and each of its members, its secretary, assistant secretaries, and workers’ compensation judges, may administer oaths, certify to all official acts, and issue subpoenas for the attendance of witnesses and the production of papers, books, accounts, documents and testimony in any inquiry, investigation, hearing or proceeding in any part of the state.
 
@@ -1932,7 +1932,7 @@ The appeals board and each of its members, its secretary, assistant secretaries,
 
 <a id="sec-131"></a>
 
-### [131.](../../../src/law/us-ca/LAB/131.xml "LAB131.19853269")
+### [131.](../../../src/law/us-ca/LAB/131.xml "LAB131.19853269") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=131.)
 
 Each witness who appears by order of the appeals board or any of its members, or a workers’ compensation judge, shall receive, if demanded, for his or her attendance the same fees and mileage allowed by law to a witness in civil cases, paid by the party at whose request the witness is subpoenaed, unless otherwise ordered by the appeals board. When any witness who has not been required to attend at the request of any party is subpoenaed by the appeals board, his or her fees and mileage may be paid from the funds appropriated for the use of the appeals board in the same manner as other expenses of the appeals board are paid. Any witness subpoenaed, except one whose fees and mileage are paid from the funds of the appeals board, may, at the time of service, demand the fee to which he or she is entitled for travel to and from the place at which he or she is required to appear, and one day’s attendance. If a witness demands his or her fees at the time of service, and they are not at that time paid or tendered, he or she shall not be required to attend as directed in the subpoena. All fees and mileage to which any witness is entitled under this section may be collected by action therefor instituted by the person to whom the fees are payable.
 
@@ -1940,7 +1940,7 @@ Each witness who appears by order of the appeals board or any of its members, or
 
 <a id="sec-132"></a>
 
-### [132.](../../../src/law/us-ca/LAB/132.xml "LAB132.198532610")
+### [132.](../../../src/law/us-ca/LAB/132.xml "LAB132.198532610") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=132.)
 
 The superior court in and for the county in which any proceeding is held by the appeals board or a workers’ compensation judge may compel the attendance of witnesses, the giving of testimony and the production of papers, including books, accounts, and documents, as required by any subpoena regularly issued hereunder. In case of the refusal of any witness to obey the subpoena the appeals board or the workers’ compensation judge, before whom the testimony is to be given or produced, may report to the superior court in and for the county in which the proceeding is pending, by petition, setting forth that due notice has been given of the time and place of attendance of the witness, or the production of the papers, that the witness has been subpoenaed in the prescribed manner, and that the witness has failed and refused to obey the subpoena, or has refused to answer questions propounded to him or her in the course of the proceeding, and ask an order of the court, compelling the witness to attend and testify or produce the papers before the appeals board. The court shall thereupon enter an order directing the witness to appear before the court at a time and place fixed in the order, the time to be not more than 10 days from the date of the order, and then and there show cause why he or she had not attended and testified or produced the papers before the appeals board or the workers’ compensation judge. A copy of the order shall be served upon the witness. If it appears to the court that the subpoena was regularly issued hereunder and that the witness was legally bound to comply therewith, the court shall thereupon enter an order that the witness appear before the appeals board or the workers’ compensation judge at a time and place fixed in the order, and testify or produce the required papers, and upon failure to obey the order, the witness shall be dealt with as for contempt of court. The remedy provided in this section is cumulative, and shall not impair or interfere with the power of the appeals board or a member thereof to enforce the attendance of witnesses and the production of papers, and to punish for contempt in the same manner and to the same extent as courts of record.
 
@@ -1948,7 +1948,7 @@ The superior court in and for the county in which any proceeding is held by the 
 
 <a id="sec-132a"></a>
 
-### [132a.](../../../src/law/us-ca/LAB/132a.xml "LAB132a.1990155013")
+### [132a.](../../../src/law/us-ca/LAB/132a.xml "LAB132a.1990155013") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=132a.)
 
 It is the declared policy of this state that there should not be discrimination against workers who are injured in the course and scope of their employment.
 
@@ -1966,7 +1966,7 @@ Proceedings for increased compensation as provided in paragraph (1), or for rein
 
 <a id="sec-133"></a>
 
-### [133.](../../../src/law/us-ca/LAB/133.xml "LAB133.20115597")
+### [133.](../../../src/law/us-ca/LAB/133.xml "LAB133.20115597") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=133.)
 
 The Division of Workers’ Compensation, including the administrative director and the appeals board, shall have power and jurisdiction to do all things necessary or convenient in the exercise of any power or jurisdiction conferred upon it under this code.
 
@@ -1974,7 +1974,7 @@ The Division of Workers’ Compensation, including the administrative director a
 
 <a id="sec-134"></a>
 
-### [134.](../../../src/law/us-ca/LAB/134.xml "LAB134.19651513")
+### [134.](../../../src/law/us-ca/LAB/134.xml "LAB134.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=134.)
 
 The appeals board or any member thereof may issue writs or summons, warrants of attachment, warrants of commitment and all necessary process in proceedings for contempt, in like manner and to the same extent as courts of record. The process issued by the appeals board or any member thereof shall extend to all parts of the state and may be served by any persons authorized to serve process of courts of record or by any person designated for that purpose by the appeals board or any member thereof. The person executing process shall receive compensation allowed by the appeals board, not to exceed the fees prescribed by law for similar services. Such fees shall be paid in the same manner as provided herein for the fees of witnesses.
 
@@ -1982,7 +1982,7 @@ The appeals board or any member thereof may issue writs or summons, warrants of 
 
 <a id="sec-135"></a>
 
-### [135.](../../../src/law/us-ca/LAB/135.xml "LAB135.20142861")
+### [135.](../../../src/law/us-ca/LAB/135.xml "LAB135.20142861") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=135.)
 
 In accordance with rules of practice and procedure that it may adopt, the appeals board may, with the approval of the Secretary of State, destroy or otherwise dispose of any file kept by it in connection with any proceeding under Division 4 (commencing with [Section 3200][LAB 3200]) or Division 4.5 (commencing with [Section 6100][LAB 6100]).
 
@@ -1990,7 +1990,7 @@ In accordance with rules of practice and procedure that it may adopt, the appeal
 
 <a id="sec-138"></a>
 
-### [138.](../../../src/law/us-ca/LAB/138.xml "LAB138.20115598")
+### [138.](../../../src/law/us-ca/LAB/138.xml "LAB138.20115598") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=138.)
 
 The administrative director may appoint a deputy to act when he or she is absent from the state due to official business, vacation, or illness.
 
@@ -1998,7 +1998,7 @@ The administrative director may appoint a deputy to act when he or she is absent
 
 <a id="sec-138.1"></a>
 
-### [138.1.](../../../src/law/us-ca/LAB/138.1.xml "LAB138.1.2026834")
+### [138.1.](../../../src/law/us-ca/LAB/138.1.xml "LAB138.1.2026834") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=138.1.)
 
 The administrative director shall be appointed by the Governor with the advice and consent of the Senate and shall hold office at the pleasure of the Governor.
 
@@ -2006,7 +2006,7 @@ The administrative director shall be appointed by the Governor with the advice a
 
 <a id="sec-138.2"></a>
 
-### [138.2.](../../../src/law/us-ca/LAB/138.2.xml "LAB138.2.201155910")
+### [138.2.](../../../src/law/us-ca/LAB/138.2.xml "LAB138.2.201155910") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=138.2.)
 
 (a) The headquarters of the Division of Workers’ Compensation shall be based at and operated from a centrally located city.
 
@@ -2020,7 +2020,7 @@ The administrative director shall have an office in that city with suitable room
 
 <a id="sec-138.3"></a>
 
-### [138.3.](../../../src/law/us-ca/LAB/138.3.xml "LAB138.3.19751099")
+### [138.3.](../../../src/law/us-ca/LAB/138.3.xml "LAB138.3.19751099") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=138.3.)
 
 The administrative director shall, with respect to all injuries, prescribe, pursuant to [Section 5402][LAB 5402], reasonable rules and regulations requiring the employer to serve notice on the injured employee that he may be entitled to benefits under this division.
 
@@ -2028,7 +2028,7 @@ The administrative director shall, with respect to all injuries, prescribe, purs
 
 <a id="sec-138.4"></a>
 
-### [138.4.](../../../src/law/us-ca/LAB/138.4.xml "LAB138.4.20168681")
+### [138.4.](../../../src/law/us-ca/LAB/138.4.xml "LAB138.4.20168681") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=138.4.)
 
 (a) For the purpose of this section, “claims administrator” means a self-administered workers’ compensation insurer; or a self-administered self-insured employer; or a self-administered legally uninsured employer; or a self-administered joint powers authority; or a third-party claims administrator for an insurer, a self-insured employer, a legally uninsured employer, or a joint powers authority.
 
@@ -2056,9 +2056,9 @@ The administrative director shall, with respect to all injuries, prescribe, purs
 
 <a id="sec-138.5"></a>
 
-### [138.5.](../../../src/law/us-ca/LAB/138.5.xml "LAB138.5.2000808110")
+### [138.5.](../../../src/law/us-ca/LAB/138.5.xml "LAB138.5.2000808110") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=138.5.)
 
-The Division of Workers’ Compensation shall cooperate in the enforcement of child support obligations. At the request of the Department of Child Support Services, the administrative director shall assist in providing to the State Department of Child Support Services information concerning persons who are receiving permanent disability benefits or who have filed an application for adjudication of a claim which the Department of Child Support Services determines is necessary to carry out its responsibilities pursuant to [Section 17510 of the Family Code][FAM 17510].
+The Division of Workers’ Compensation shall cooperate in the enforcement of child support obligations. At the request of the Department of Child Support Services, the administrative director shall assist in providing to the State Department of Child Support Services information concerning persons who are receiving permanent disability benefits or who have filed an application for adjudication of a claim which the Department of Child Support Services determines is necessary to carry out its responsibilities pursuant to Section 17510 of the Family Code.
 
 The process of sharing information with regard to applicants for and recipients of permanent disability benefits required by this section shall be known as the Workers’ Compensation Notification Project.
 
@@ -2066,7 +2066,7 @@ The process of sharing information with regard to applicants for and recipients 
 
 <a id="sec-138.6"></a>
 
-### [138.6.](../../../src/law/us-ca/LAB/138.6.xml "LAB138.6.20168682")
+### [138.6.](../../../src/law/us-ca/LAB/138.6.xml "LAB138.6.20168682") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=138.6.)
 
 (a) The administrative director, in consultation with the Insurance Commissioner and the Workers’ Compensation Insurance Rating Bureau, shall develop a cost-efficient workers’ compensation information system, which shall be administered by the division. The administrative director shall adopt regulations specifying the data elements to be collected by electronic data interchange.
 
@@ -2112,7 +2112,7 @@ The process of sharing information with regard to applicants for and recipients 
 
 <a id="sec-138.7"></a>
 
-### [138.7.](../../../src/law/us-ca/LAB/138.7.xml "LAB138.7.202228120")
+### [138.7.](../../../src/law/us-ca/LAB/138.7.xml "LAB138.7.202228120") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=138.7.)
 
 (a) Except as expressly permitted in subdivision (b), a person or public or private entity not a party to a claim for workers’ compensation benefits shall not obtain individually identifiable information obtained or maintained by the division regarding that claim. For purposes of this section, “individually identifiable information” means any data concerning an injury or claim that is linked to a uniquely identifiable employee, employer, claims administrator, or any other person or entity.
 
@@ -2122,7 +2122,7 @@ The process of sharing information with regard to applicants for and recipients 
 
 (C) The administrative director shall use individually identifiable information for purposes of creating provider medical utilization data as specified in [Section 138.8][LAB 138.8].
 
-(2) (A) The State Department of Public Health may use individually identifiable information for purposes of establishing and maintaining a program on occupational health and occupational disease prevention as specified in [Section 105175 of the Health and Safety Code][HSC 105175].
+(2) (A) The State Department of Public Health may use individually identifiable information for purposes of establishing and maintaining a program on occupational health and occupational disease prevention as specified in Section 105175 of the Health and Safety Code.
 
 (B) (i) The State Department of Health Care Services may use individually identifiable information for purposes of seeking recovery of Medi-Cal costs incurred by the state for treatment provided to injured workers that should have been incurred by employers and insurance carriers pursuant to Article 3.5 (commencing with Section 14124.70) of Chapter 7 of Part 3 of Division 9 of the Welfare and Institutions Code.
 
@@ -2158,7 +2158,7 @@ The process of sharing information with regard to applicants for and recipients 
 
 <a id="sec-138.8"></a>
 
-### [138.8.](../../../src/law/us-ca/LAB/138.8.xml "LAB138.8.20196473")
+### [138.8.](../../../src/law/us-ca/LAB/138.8.xml "LAB138.8.20196473") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=138.8.)
 
 (a) On or before January 1, 2024, and annually thereafter, the administrative director shall publish on the division’s internet website provider utilization data, as reported to the Division of Workers’ Compensation, for physicians who treated 10 or more injured workers during the 12 months before July 1 of the previous year. The provider utilization data shall include all of the following:
 
@@ -2188,7 +2188,7 @@ The process of sharing information with regard to applicants for and recipients 
 
 <a id="sec-139.2"></a>
 
-### [139.2.](../../../src/law/us-ca/LAB/139.2.xml "LAB139.2.201686214")
+### [139.2.](../../../src/law/us-ca/LAB/139.2.xml "LAB139.2.201686214") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.2.)
 
 (a) The administrative director shall appoint qualified medical evaluators in each of the respective specialties as required for the evaluation of medical-legal issues. The appointments shall be for two-year terms.
 
@@ -2214,7 +2214,7 @@ The process of sharing information with regard to applicants for and recipients 
 
 (A) Is board certified in clinical psychology by a board recognized by the administrative director.
 
-(B) Holds a doctoral degree in psychology, or a doctoral degree deemed equivalent for licensure by the Board of Psychology pursuant to [Section 2914 of the Business and Professions Code][BPC 2914], from a university or professional school recognized by the administrative director and has not less than five years’ postdoctoral experience in the diagnosis and treatment of emotional and mental disorders.
+(B) Holds a doctoral degree in psychology, or a doctoral degree deemed equivalent for licensure by the Board of Psychology pursuant to Section 2914 of the Business and Professions Code, from a university or professional school recognized by the administrative director and has not less than five years’ postdoctoral experience in the diagnosis and treatment of emotional and mental disorders.
 
 (C) Has not less than five years’ postdoctoral experience in the diagnosis and treatment of emotional and mental disorders, and has served as an agreed medical evaluator on eight or more occasions prior to January 1, 1990.
 
@@ -2328,7 +2328,7 @@ A hearing shall not be required prior to the suspension or termination of a phys
 
 <a id="sec-139.21"></a>
 
-### [139.21.](../../../src/law/us-ca/LAB/139.21.xml "LAB139.21.20173001")
+### [139.21.](../../../src/law/us-ca/LAB/139.21.xml "LAB139.21.20173001") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.21.)
 
 (a) (1) The administrative director shall promptly suspend, pursuant to subdivision (b), any physician, practitioner, or provider from participating in the workers’ compensation system as a physician, practitioner, or provider if the individual or entity meets any of the following criteria:
 
@@ -2398,7 +2398,7 @@ A hearing shall not be required prior to the suspension or termination of a phys
 
 <a id="sec-139.3"></a>
 
-### [139.3.](../../../src/law/us-ca/LAB/139.3.xml "LAB139.3.20115452")
+### [139.3.](../../../src/law/us-ca/LAB/139.3.xml "LAB139.3.20115452") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.3.)
 
 (a) Notwithstanding any other law, to the extent those services are paid pursuant to Division 4 (commencing with [Section 3200][LAB 3200]), it is unlawful for a physician to refer a person for clinical laboratory, diagnostic nuclear medicine, radiation oncology, physical therapy, physical rehabilitation, psychometric testing, home infusion therapy, outpatient surgery, diagnostic imaging goods or services, or pharmacy goods, whether for treatment or medical-legal purposes, if the physician or his or her immediate family has a financial interest with the person or in the entity that receives the referral.
 
@@ -2418,21 +2418,21 @@ A hearing shall not be required prior to the suspension or termination of a phys
 
 (B) An office in which the services or goods are personally provided by the physician or by employees in that office, or personally by independent contractors in that office, in accordance with other provisions of law. Employees and independent contractors shall be licensed or certified when that licensure or certification is required by law.
 
-(6) The “office of a group practice” is an office or offices in which two or more physicians are legally organized as a partnership, professional corporation, or not-for-profit corporation licensed according to subdivision (a) of [Section 1204 of the Health and Safety Code][HSC 1204] for which all of the following are applicable:
+(6) The “office of a group practice” is an office or offices in which two or more physicians are legally organized as a partnership, professional corporation, or not-for-profit corporation licensed according to subdivision (a) of Section 1204 of the Health and Safety Code for which all of the following are applicable:
 
 (A) Each physician who is a member of the group provides substantially the full range of services that the physician routinely provides, including medical care, consultation, diagnosis, or treatment, through the joint use of shared office space, facilities, equipment, and personnel.
 
-(B) Substantially all of the services of the physicians who are members of the group are provided through the group and are billed in the name of the group and amounts so received are treated as receipts of the group, and except that in the case of multispecialty clinics, as defined in subdivision (*l*) of [Section 1206 of the Health and Safety Code][HSC 1206], physician services are billed in the name of the multispecialty clinic and amounts so received are treated as receipts of the multispecialty clinic.
+(B) Substantially all of the services of the physicians who are members of the group are provided through the group and are billed in the name of the group and amounts so received are treated as receipts of the group, and except that in the case of multispecialty clinics, as defined in subdivision (*l*) of Section 1206 of the Health and Safety Code, physician services are billed in the name of the multispecialty clinic and amounts so received are treated as receipts of the multispecialty clinic.
 
 (C) The overhead expenses of, and the income from, the practice are distributed in accordance with methods previously determined by members of the group.
 
 (7) Outpatient surgery includes both of the following:
 
-(A) Any procedure performed on an outpatient basis in the operating rooms, ambulatory surgery rooms, endoscopy units, cardiac catheterization laboratories, or other sections of a freestanding ambulatory surgery clinic, whether or not licensed under paragraph (1) of subdivision (b) of [Section 1204 of the Health and Safety Code][HSC 1204].
+(A) Any procedure performed on an outpatient basis in the operating rooms, ambulatory surgery rooms, endoscopy units, cardiac catheterization laboratories, or other sections of a freestanding ambulatory surgery clinic, whether or not licensed under paragraph (1) of subdivision (b) of Section 1204 of the Health and Safety Code.
 
 (B) The ambulatory surgery itself.
 
-(8) “Pharmacy goods” means any dangerous drug or dangerous device as defined by [Section 4022 of the Business and Professions Code][BPC 4022], any medical food as defined by [Section 109971 of the Health and Safety Code][HSC 109971], and any over-the-counter drug as classified by the federal Food and Drug Administration, except over-the-counter drugs sold at commercially reasonable rates in physical retail outlets commonly accessed by the public.
+(8) “Pharmacy goods” means any dangerous drug or dangerous device as defined by Section 4022 of the Business and Professions Code, any medical food as defined by Section 109971 of the Health and Safety Code, and any over-the-counter drug as classified by the federal Food and Drug Administration, except over-the-counter drugs sold at commercially reasonable rates in physical retail outlets commonly accessed by the public.
 
 (c) (1) It is unlawful for a licensee to enter into an arrangement or scheme, such as a cross-referral arrangement, that the licensee knows, or should know, has a principal purpose of ensuring referrals by the licensee to a particular entity that, if the licensee directly made referrals to that entity, would be in violation of this section.
 
@@ -2450,7 +2450,7 @@ A hearing shall not be required prior to the suspension or termination of a phys
 
 <a id="sec-139.31"></a>
 
-### [139.31.](../../../src/law/us-ca/LAB/139.31.xml "LAB139.31.20115453")
+### [139.31.](../../../src/law/us-ca/LAB/139.31.xml "LAB139.31.20115453") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.31.)
 
 The prohibition of [Section 139.3][LAB 139.3] shall not apply to or restrict any of the following:
 
@@ -2488,17 +2488,17 @@ The prohibition of [Section 139.3][LAB 139.3] shall not apply to or restrict any
 
 (G) The services to be performed under the arrangement do not involve the counseling or promotion of a business arrangement or other activity that violates any state or federal law.
 
-(c) (1) A physician may refer a person to a health facility as defined in [Section 1250 of the Health and Safety Code][HSC 1250], to any facility owned or leased by a health facility, or to an outpatient surgical center, if the recipient of the referral does not compensate the physician for the patient referral, and any equipment lease arrangement between the physician and the referral recipient complies with the requirements of paragraph (2) of subdivision (b).
+(c) (1) A physician may refer a person to a health facility as defined in Section 1250 of the Health and Safety Code, to any facility owned or leased by a health facility, or to an outpatient surgical center, if the recipient of the referral does not compensate the physician for the patient referral, and any equipment lease arrangement between the physician and the referral recipient complies with the requirements of paragraph (2) of subdivision (b).
 
 (2) Nothing shall preclude this subdivision from applying to a physician solely because the physician has an ownership or leasehold interest in an entire health facility or an entity that owns or leases an entire health facility.
 
-(3) A physician may refer a person to a health facility for any service classified as an emergency under subdivision (a) or (b) of [Section 1317.1 of the Health and Safety Code][HSC 1317.1]. For nonemergency outpatient diagnostic imaging services performed with equipment for which, when new, has a commercial retail price of four hundred thousand dollars (\$400,000) or more, the referring physician shall obtain a service preauthorization from the insurer, or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
+(3) A physician may refer a person to a health facility for any service classified as an emergency under subdivision (a) or (b) of Section 1317.1 of the Health and Safety Code. For nonemergency outpatient diagnostic imaging services performed with equipment for which, when new, has a commercial retail price of four hundred thousand dollars (\$400,000) or more, the referring physician shall obtain a service preauthorization from the insurer, or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
 
 (d) A physician compensated or employed by a university may refer a person to any facility owned or operated by the university, or for a physician service, to another physician employed by the university, provided that the facility or university does not compensate the referring physician for the patient referral. For nonemergency diagnostic imaging services performed with equipment that, when new, has a commercial retail price of four hundred thousand dollars (\$400,000) or more, the referring physician shall obtain a service preauthorization from the insurer or self-insured employer. An oral authorization shall be memorialized in writing within five business days. In the case of a facility which is totally or partially owned by an entity other than the university, but which is staffed by university physicians, those physicians may not refer patients to the facility if the facility compensates the referring physician for those referrals.
 
 (e) The prohibition of [Section 139.3][LAB 139.3] shall not apply to any service for a specific patient that is performed within, or goods that are supplied by, a physician’s office, or the office of a group practice. Further, the provisions of [Section 139.3][LAB 139.3] shall not alter, limit, or expand a physician’s ability to deliver, or to direct or supervise the delivery of, in-office goods or services according to the laws, rules, and regulations governing his or her scope of practice. With respect to diagnostic imaging services performed with equipment that, when new, had a commercial retail price of four hundred thousand dollars (\$400,000) or more, or for physical therapy services, or for psychometric testing that exceeds the routine screening battery protocols, with a time limit of two to five hours, established by the administrative director, the referring physician obtains a service preauthorization from the insurer or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
 
-(f) The prohibition of [Section 139.3][LAB 139.3] shall not apply where the physician is in a group practice as defined in [Section 139.3][LAB 139.3] and refers a person for services specified in [Section 139.3][LAB 139.3] to a multispecialty clinic, as defined in subdivision (*l*) of [Section 1206 of the Health and Safety Code][HSC 1206]. For diagnostic imaging services performed with equipment that, when new, had a commercial retail price of four hundred thousand dollars (\$400,000) or more, or physical therapy services, or psychometric testing that exceeds the routine screening battery protocols, with a time limit of two to five hours, established by the administrative director, performed at the multispecialty facility, the referring physician shall obtain a service preauthorization from the insurer or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
+(f) The prohibition of [Section 139.3][LAB 139.3] shall not apply where the physician is in a group practice as defined in [Section 139.3][LAB 139.3] and refers a person for services specified in [Section 139.3][LAB 139.3] to a multispecialty clinic, as defined in subdivision (*l*) of Section 1206 of the Health and Safety Code. For diagnostic imaging services performed with equipment that, when new, had a commercial retail price of four hundred thousand dollars (\$400,000) or more, or physical therapy services, or psychometric testing that exceeds the routine screening battery protocols, with a time limit of two to five hours, established by the administrative director, performed at the multispecialty facility, the referring physician shall obtain a service preauthorization from the insurer or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
 
 (g) The requirement for preauthorization in Sections (c), (e), and (f) shall not apply to a patient for whom the physician or group accepts payment on a capitated risk basis.
 
@@ -2512,7 +2512,7 @@ The prohibition of [Section 139.3][LAB 139.3] shall not apply to or restrict any
 
 <a id="sec-139.32"></a>
 
-### [139.32.](../../../src/law/us-ca/LAB/139.32.xml "LAB139.32.20256401")
+### [139.32.](../../../src/law/us-ca/LAB/139.32.xml "LAB139.32.20256401") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.32.)
 
 (a) For the purpose of this section, the following definitions apply:
 
@@ -2604,9 +2604,9 @@ The prohibition of [Section 139.3][LAB 139.3] shall not apply to or restrict any
 
 <a id="sec-139.4"></a>
 
-### [139.4.](../../../src/law/us-ca/LAB/139.4.xml "LAB139.4.200363913")
+### [139.4.](../../../src/law/us-ca/LAB/139.4.xml "LAB139.4.200363913") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.4.)
 
-(a) The administrative director may review advertising copy to ensure compliance with [Section 651 of the Business and Professions Code][BPC 651] and may require qualified medical evaluators to maintain a file of all advertising copy for a period of 90 days from the date of its use. Any file so required to be maintained shall be available to the administrative director upon the administrative director’s request for review.
+(a) The administrative director may review advertising copy to ensure compliance with Section 651 of the Business and Professions Code and may require qualified medical evaluators to maintain a file of all advertising copy for a period of 90 days from the date of its use. Any file so required to be maintained shall be available to the administrative director upon the administrative director’s request for review.
 
 (b) No advertising copy shall be used after its use has been disapproved by the administrative director and the qualified medical evaluator has been notified in writing of the disapproval.
 
@@ -2616,13 +2616,13 @@ The prohibition of [Section 139.3][LAB 139.3] shall not apply to or restrict any
 
 (e) The administrative director shall adopt regulations governing advertising by physicians with respect to industrial injuries or illnesses.
 
-(f) Subdivision (a) shall not be construed to alter the application of [Section 651 of the Business and Professions Code][BPC 651].
+(f) Subdivision (a) shall not be construed to alter the application of Section 651 of the Business and Professions Code.
 
 <p class="history">Amended by Stats. 2003, Ch. 639, Sec. 13.   Effective January 1, 2004.</p>
 
 <a id="sec-139.43"></a>
 
-### [139.43.](../../../src/law/us-ca/LAB/139.43.xml "LAB139.43.2004193138")
+### [139.43.](../../../src/law/us-ca/LAB/139.43.xml "LAB139.43.2004193138") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.43.)
 
 (a) No person or entity shall advertise, print, display, publish, distribute, or broadcast, or cause or permit to be advertised, printed, displayed, published, distributed, or broadcast in any manner, any statement concerning services or benefits to be provided to an injured worker, that is paid for directly or indirectly by that person or entity and is false, misleading, or deceptive, or that omits material information necessary to make the statement therein not false, misleading, or deceptive.
 
@@ -2636,7 +2636,7 @@ The prohibition of [Section 139.3][LAB 139.3] shall not apply to or restrict any
 
 <a id="sec-139.45"></a>
 
-### [139.45.](../../../src/law/us-ca/LAB/139.45.xml "LAB139.45.200363914")
+### [139.45.](../../../src/law/us-ca/LAB/139.45.xml "LAB139.45.200363914") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.45.)
 
 (a) In promulgating regulations pursuant to Sections 139.4 and 139.43, the administrative director shall take particular care to preclude any advertisements with respect to industrial injuries or illnesses that are false or mislead the public with respect to workers’ compensation. In promulgating rules with respect to advertising, the State Bar and physician licensing boards shall also take particular care to achieve the same goal.
 
@@ -2656,7 +2656,7 @@ The prohibition of [Section 139.3][LAB 139.3] shall not apply to or restrict any
 
 <a id="sec-139.47"></a>
 
-### [139.47.](../../../src/law/us-ca/LAB/139.47.xml "LAB139.47.2002640")
+### [139.47.](../../../src/law/us-ca/LAB/139.47.xml "LAB139.47.2002640") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.47.)
 
 The Director of Industrial Relations shall establish and maintain a program to encourage, facilitate, and educate employers to provide early and sustained return to work after occupational injury or illness. The program shall do both of the following:
 
@@ -2668,7 +2668,7 @@ The Director of Industrial Relations shall establish and maintain a program to e
 
 <a id="sec-139.48"></a>
 
-### [139.48.](../../../src/law/us-ca/LAB/139.48.xml "LAB139.48.20132837")
+### [139.48.](../../../src/law/us-ca/LAB/139.48.xml "LAB139.48.20132837") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.48.)
 
 (a) There is in the department a return-to-work program administered by the director, funded by one hundred twenty million dollars (\$120,000,000) annually derived from non-General Funds of the Workers’ Compensation Administration Revolving Fund, for the purpose of making supplemental payments to workers whose permanent disability benefits are disproportionately low in comparison to their earnings loss. Moneys shall remain available for use by the return-to-work program without respect to the fiscal year.
 
@@ -2680,11 +2680,11 @@ The Director of Industrial Relations shall establish and maintain a program to e
 
 <a id="sec-139.5"></a>
 
-### [139.5.](../../../src/law/us-ca/LAB/139.5.xml "LAB139.5.201471107")
+### [139.5.](../../../src/law/us-ca/LAB/139.5.xml "LAB139.5.201471107") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.5.)
 
 (a) (1) The administrative director shall contract with one or more independent medical review organizations and one or more independent bill review organizations to conduct reviews pursuant to Article 2 (commencing with [Section 4600][LAB 4600]) of Chapter 2 of Part 2 of Division 4. The independent review organizations shall be independent of any workers’ compensation insurer or workers’ compensation claims administrator doing business in this state. The administrative director may establish additional requirements, including conflict-of-interest standards, consistent with the purposes of Article 2 (commencing with [Section 4600][LAB 4600]) of Chapter 2 of Part 2 of Division 4, that an organization shall be required to meet in order to qualify as an independent review organization and to assist the division in carrying out its responsibilities.
 
-(2) To enable the independent review program to go into effect for injuries occurring on or after January 1, 2013, and until the administrative director establishes contracts as otherwise specified by this section, independent review organizations under contract with the Department of Managed Health Care pursuant to [Section 1374.32 of the Health and Safety Code][HSC 1374.32] may be designated by the administrative director to conduct reviews pursuant to Article 2 (commencing with [Section 4600][LAB 4600]) of Chapter 2 of Part 2 of Division 4. The administrative director may use an interagency agreement to implement the independent review process beginning January 1, 2013. The administrative director may initially contract directly with the same organizations that are under contract with the Department of Managed Health Care on substantially the same terms without competitive bidding until January 1, 2015.
+(2) To enable the independent review program to go into effect for injuries occurring on or after January 1, 2013, and until the administrative director establishes contracts as otherwise specified by this section, independent review organizations under contract with the Department of Managed Health Care pursuant to Section 1374.32 of the Health and Safety Code may be designated by the administrative director to conduct reviews pursuant to Article 2 (commencing with [Section 4600][LAB 4600]) of Chapter 2 of Part 2 of Division 4. The administrative director may use an interagency agreement to implement the independent review process beginning January 1, 2013. The administrative director may initially contract directly with the same organizations that are under contract with the Department of Managed Health Care on substantially the same terms without competitive bidding until January 1, 2015.
 
 (b) (1) The independent medical review organizations and the medical professionals retained to conduct reviews shall be deemed to be consultants for purposes of this section.
 
@@ -2784,13 +2784,13 @@ The Director of Industrial Relations shall establish and maintain a program to e
 
 (e) The division shall provide, upon the request of any interested person, a copy of all nonproprietary information, as determined by the administrative director, filed with it by an independent review organization under contract pursuant to this section. The division may charge a fee to the interested person for copying the requested information.
 
-(f) The Legislature finds and declares that the services described in this section are of such a special and unique nature that they must be contracted out pursuant to paragraph (3) of subdivision (b) of [Section 19130 of the Government Code][GOV 19130]. The Legislature further finds and declares that the services described in this section are a new state function pursuant to paragraph (2) of subdivision (b) of [Section 19130 of the Government Code][GOV 19130].
+(f) The Legislature finds and declares that the services described in this section are of such a special and unique nature that they must be contracted out pursuant to paragraph (3) of subdivision (b) of Section 19130 of the Government Code. The Legislature further finds and declares that the services described in this section are a new state function pursuant to paragraph (2) of subdivision (b) of Section 19130 of the Government Code.
 
 <p class="history">Amended by Stats. 2014, Ch. 71, Sec. 107.   (SB 1304)   Effective January 1, 2015.</p>
 
 <a id="sec-139.6"></a>
 
-### [139.6.](../../../src/law/us-ca/LAB/139.6.xml "LAB139.6.199312123")
+### [139.6.](../../../src/law/us-ca/LAB/139.6.xml "LAB139.6.199312123") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.6.)
 
 (a) The administrative director shall establish and effect within the Division of Workers’ Compensation a continuing program to provide information and assistance concerning the rights, benefits, and obligations of the workers’ compensation law to employees and employers subject thereto. The program shall include, but not be limited to, the following:
 
@@ -2820,7 +2820,7 @@ The Director of Industrial Relations shall establish and maintain a program to e
 
 <a id="sec-140"></a>
 
-### [140.](../../../src/law/us-ca/LAB/140.xml "LAB140.1973993")
+### [140.](../../../src/law/us-ca/LAB/140.xml "LAB140.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=140.)
 
 (a) There is in the Department of Industrial Relations, the Occupational Safety and Health Standards Board which consists of seven members who shall be appointed by the Governor. Two members shall be from the field of management, two members shall be from the field of labor, one member shall be from the field of occupational health, one member shall be from the field of occupational safety and one member shall be from the general public. Members representing occupational safety and health fields and the public member shall be selected from other than the fields of management or labor.
 
@@ -2836,7 +2836,7 @@ The Director of Industrial Relations shall establish and maintain a program to e
 
 <a id="sec-141"></a>
 
-### [141.](../../../src/law/us-ca/LAB/141.xml "LAB141.2004183254")
+### [141.](../../../src/law/us-ca/LAB/141.xml "LAB141.2004183254") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=141.)
 
 (a) The terms of office of the members of the board shall be four years and they shall hold office until the appointment and qualification of a successor. The terms of the members of the board first appointed shall expire as follows: three members, one representative from management, one representative from labor, and one representative from occupational health, on June 1, 1974; three members, one representative from management, one representative from labor, and one representative from occupational safety, on June 1, 1975; one member June 1, 1976. The terms shall thereafter expire in the same relative order. Vacancies occurring shall be filled by appointment to the unexpired term.
 
@@ -2846,7 +2846,7 @@ The Director of Industrial Relations shall establish and maintain a program to e
 
 <a id="sec-142"></a>
 
-### [142.](../../../src/law/us-ca/LAB/142.xml "LAB142.2002112440")
+### [142.](../../../src/law/us-ca/LAB/142.xml "LAB142.2002112440") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=142.)
 
 The Division of Occupational Safety and Health shall enforce all occupational safety and health standards adopted pursuant to this chapter, and those heretofore adopted by the Industrial Accident Commission or the Industrial Safety Board. General safety orders heretofore adopted by the Industrial Accident Commission or the Industrial Safety Board shall continue to remain in effect, but they may be amended or repealed pursuant to this chapter.
 
@@ -2854,7 +2854,7 @@ The Division of Occupational Safety and Health shall enforce all occupational sa
 
 <a id="sec-142.1"></a>
 
-### [142.1.](../../../src/law/us-ca/LAB/142.1.xml "LAB142.1.19856571")
+### [142.1.](../../../src/law/us-ca/LAB/142.1.xml "LAB142.1.19856571") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=142.1.)
 
 The board shall meet at least monthly. The meetings shall be rotated throughout the state at locations designated by the chairman. All meetings held by the board shall be open and public. Written notice of all meetings and a proposed agenda shall be given to all persons who make request for the notice in writing to the board.
 
@@ -2862,7 +2862,7 @@ The board shall meet at least monthly. The meetings shall be rotated throughout 
 
 <a id="sec-142.2"></a>
 
-### [142.2.](../../../src/law/us-ca/LAB/142.2.xml "LAB142.2.1973993")
+### [142.2.](../../../src/law/us-ca/LAB/142.2.xml "LAB142.2.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=142.2.)
 
 At each of its meetings, the board shall make time available to interested persons to propose new or revised orders or standards appropriate for adoption pursuant to this chapter or other items concerning occupational safety and health. The board shall consider such proposed orders or standards and report its decision no later than six months following receipt of such proposals.
 
@@ -2870,7 +2870,7 @@ At each of its meetings, the board shall make time available to interested perso
 
 <a id="sec-142.3"></a>
 
-### [142.3.](../../../src/law/us-ca/LAB/142.3.xml "LAB142.3.2002112441")
+### [142.3.](../../../src/law/us-ca/LAB/142.3.xml "LAB142.3.2002112441") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=142.3.)
 
 (a) (1) The board, by an affirmative vote of at least four members, may adopt, amend or repeal occupational safety and health standards and orders. The board shall be the only agency in the state authorized to adopt occupational safety and health standards.
 
@@ -2888,7 +2888,7 @@ At each of its meetings, the board shall make time available to interested perso
 
 (D) Any standard adopted pursuant to subparagraph (A), (B), or (C), shall be published in Title 8 of the California Code of Regulations in a manner similar to any other standards adopted pursuant to paragraphs (1) and (2) of subdivision (a) of this section.
 
-(b) The State Building Standards Commission shall codify and publish in a semiannual supplement to the California Building Standards Code, or in a more frequent supplement if required by federal law, all occupational safety and health standards that would otherwise meet the definition of a building standard described in [Section 18909 of the Health and Safety Code][HSC 18909] adopted by the board in the State Building Standards Code without reimbursement from the board. These occupational safety and health standards may also be published by the Occupational Safety and Health Standards Board in other provisions in Title 8 of the California Code of Regulations prior to publication in the California Building Standards Code if that other publication includes an appropriate identification of occupational safety and health standards contained in the other publication.
+(b) The State Building Standards Commission shall codify and publish in a semiannual supplement to the California Building Standards Code, or in a more frequent supplement if required by federal law, all occupational safety and health standards that would otherwise meet the definition of a building standard described in Section 18909 of the Health and Safety Code adopted by the board in the State Building Standards Code without reimbursement from the board. These occupational safety and health standards may also be published by the Occupational Safety and Health Standards Board in other provisions in Title 8 of the California Code of Regulations prior to publication in the California Building Standards Code if that other publication includes an appropriate identification of occupational safety and health standards contained in the other publication.
 
 (c) Any occupational safety or health standard or order promulgated under this section shall prescribe the use of labels or other appropriate forms of warning as are necessary to ensure that employees are apprised of all hazards to which they are exposed, relevant symptoms and appropriate emergency treatment, and proper conditions and precautions for safe use or exposure. Where appropriate, these standards or orders shall also prescribe suitable protective equipment and control or technological procedures to be used in connection with these hazards and shall provide for monitoring or measuring employee exposure at such locations and intervals and in a manner as may be necessary for the protection of employees. In addition, where appropriate, the occupational safety or health standard or order shall prescribe the type and frequency of medical examinations or other tests which shall be made available, by the employer or at his or her cost, to employees exposed to such hazards in order to most effectively determine whether the health of such employee is adversely affected by this exposure.
 
@@ -2898,23 +2898,23 @@ At each of its meetings, the board shall make time available to interested perso
 
 <a id="sec-142.4"></a>
 
-### [142.4.](../../../src/law/us-ca/LAB/142.4.xml "LAB142.4.2006538478")
+### [142.4.](../../../src/law/us-ca/LAB/142.4.xml "LAB142.4.2006538478") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=142.4.)
 
 (a) Occupational safety and health standards and orders shall be adopted, amended, or repealed as provided in Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code, except as modified by this chapter.
 
-(b) If an emergency regulation is based upon an emergency temporary standard published in the Federal Register by the Secretary of Labor pursuant to Section 6(c)(1) of the Federal Occupational Safety and Health Act of 1970 (P.L. 91-596; 29 U.S.C. Sec. 655(c)(1)), the 120-day period specified in [Section 11346.1 of the Government Code][GOV 11346.1] shall be deemed not to expire until 120 days after a permanent standard is promulgated by the Secretary of Labor pursuant to Section 6(c)(3) of the Federal Occupational Safety and Health Act of 1970 (29 U.S.C. Sec. 655(c)(3)).
+(b) If an emergency regulation is based upon an emergency temporary standard published in the Federal Register by the Secretary of Labor pursuant to Section 6(c)(1) of the Federal Occupational Safety and Health Act of 1970 (P.L. 91-596; 29 U.S.C. Sec. 655(c)(1)), the 120-day period specified in Section 11346.1 of the Government Code shall be deemed not to expire until 120 days after a permanent standard is promulgated by the Secretary of Labor pursuant to Section 6(c)(3) of the Federal Occupational Safety and Health Act of 1970 (29 U.S.C. Sec. 655(c)(3)).
 
 <p class="history">Amended by Stats. 2006, Ch. 538, Sec. 478.   Effective January 1, 2007.</p>
 
 <a id="sec-142.7"></a>
 
-### [142.7.](../../../src/law/us-ca/LAB/142.7.xml "LAB142.7.2022258114")
+### [142.7.](../../../src/law/us-ca/LAB/142.7.xml "LAB142.7.2022258114") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=142.7.)
 
 (a) On or before October 1, 1987, the board shall adopt an occupational safety and health standard concerning hazardous substance removal work, so as to protect most effectively the health and safety of employees. The standard shall include, but not be limited to, requirements for all of the following:
 
 (1) Specific work practices.
 
-(2) Certification of all employees engaged in hazardous substance removal-related work, except that no certification shall be required for an employee whose only activity is the transportation of hazardous substances which are subject to the requirement for a certificate under [Section 12804.1 of the Vehicle Code][VEH 12804.1].
+(2) Certification of all employees engaged in hazardous substance removal-related work, except that no certification shall be required for an employee whose only activity is the transportation of hazardous substances which are subject to the requirement for a certificate under Section 12804.1 of the Vehicle Code.
 
 (3) Certification of supervisors with sufficient experience and authority to be responsible for hazardous substance removal work.
 
@@ -2934,7 +2934,7 @@ At each of its meetings, the board shall make time available to interested perso
 
 (3) A site where cleanup of a discharge of a hazardous substance is required pursuant to Division 7 (commencing with Section 13000) of the Water Code.
 
-(4) A site where removal or remedial action is taken because a hazardous substance has been discharged or released in an amount that is reportable pursuant to [Section 13271 of the Water Code][WAT 13271] or the federal Comprehensive Environmental Response, Compensation, and Liability Act of 1980 (42 U.S.C. Sec. 9601 et seq.). “Hazardous substance removal work” does not include work related to a hazardous substance spill on a highway.
+(4) A site where removal or remedial action is taken because a hazardous substance has been discharged or released in an amount that is reportable pursuant to Section 13271 of the Water Code or the federal Comprehensive Environmental Response, Compensation, and Liability Act of 1980 (42 U.S.C. Sec. 9601 et seq.). “Hazardous substance removal work” does not include work related to a hazardous substance spill on a highway.
 
 (c) Until the occupational safety and health standard required by subdivision (a) is adopted by the board and becomes effective, the occupational safety and health standard concerning hazardous substance removal work shall be the standard adopted by the federal government and codified in Section 1910.120 of Title 29 of the Code of Federal Regulations. In addition, before actual work is started on a hazardous substance removal job, a safety and health conference shall be held that shall include the participants and involve a discussion of the subjects described in paragraph (5) of subdivision (a).
 
@@ -2942,7 +2942,7 @@ At each of its meetings, the board shall make time available to interested perso
 
 <a id="sec-143"></a>
 
-### [143.](../../../src/law/us-ca/LAB/143.xml "LAB143.19741284")
+### [143.](../../../src/law/us-ca/LAB/143.xml "LAB143.19741284") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=143.)
 
 (a) Any employer may apply to the board for a permanent variance from an occupational safety and health standard, order, special order, or portion thereof, upon a showing of an alternate program, method, practice, means, device, or process which will provide equal or superior safety for employees.
 
@@ -2956,7 +2956,7 @@ At each of its meetings, the board shall make time available to interested perso
 
 <a id="sec-143.1"></a>
 
-### [143.1.](../../../src/law/us-ca/LAB/143.1.xml "LAB143.1.1973993")
+### [143.1.](../../../src/law/us-ca/LAB/143.1.xml "LAB143.1.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=143.1.)
 
 The board shall conduct hearings on such requests for a permanent variance after employees or employee representatives are properly notified and given an opportunity to appear. All board decisions on permanent variance requests shall be final except for any rehearing or judicial review provided for by law.
 
@@ -2964,7 +2964,7 @@ The board shall conduct hearings on such requests for a permanent variance after
 
 <a id="sec-143.2"></a>
 
-### [143.2.](../../../src/law/us-ca/LAB/143.2.xml "LAB143.2.2004183255")
+### [143.2.](../../../src/law/us-ca/LAB/143.2.xml "LAB143.2.2004183255") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=143.2.)
 
 The board, acting as a whole, may adopt, amend, or repeal rules of practice and procedure pertaining to hearings on applications for permanent variances, variance appeals, and other matters within its jurisdiction. All rules of practice and procedure amendments thereto, or repeal thereof, shall be made in accordance with the provisions of Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code.
 
@@ -2972,7 +2972,7 @@ The board, acting as a whole, may adopt, amend, or repeal rules of practice and 
 
 <a id="sec-144"></a>
 
-### [144.](../../../src/law/us-ca/LAB/144.xml "LAB144.197972")
+### [144.](../../../src/law/us-ca/LAB/144.xml "LAB144.197972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=144.)
 
 (a) The authority of any agency, department, division, bureau or any other political subdivision other than the Division of Occupational Safety and Health to assist in the administration or enforcement of any occupational safety or health standard, order, or rule adopted pursuant to this chapter shall be contained in a written agreement with the Department of Industrial Relations or an agency authorized by the department to enter into such agreement.
 
@@ -2988,7 +2988,7 @@ The board, acting as a whole, may adopt, amend, or repeal rules of practice and 
 
 <a id="sec-144.5"></a>
 
-### [144.5.](../../../src/law/us-ca/LAB/144.5.xml "LAB144.5.197972")
+### [144.5.](../../../src/law/us-ca/LAB/144.5.xml "LAB144.5.197972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=144.5.)
 
 (a) The Division of Occupational Safety and Health in connection with the enforcement of occupational safety and health standards adopted pursuant to this chapter shall do all of the following:
 
@@ -3012,7 +3012,7 @@ The board, acting as a whole, may adopt, amend, or repeal rules of practice and 
 
 <a id="sec-144.6"></a>
 
-### [144.6.](../../../src/law/us-ca/LAB/144.6.xml "LAB144.6.1976963")
+### [144.6.](../../../src/law/us-ca/LAB/144.6.xml "LAB144.6.1976963") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=144.6.)
 
 In promulgating standards dealing with toxic materials or harmful physical agents, the board shall adopt that standard which most adequately assures, to the extent feasible, that no employee will suffer material impairment of health or functional capacity even if such employee has regular exposure to a hazard regulated by such standard for the period of his working life. Development of standards under this section shall be based upon research, demonstrations, experiments, and such other information as may be appropriate. In addition to the attainment of the highest degree of health and safety protection for the employee, other considerations shall be the latest available scientific data in the field, the reasonableness of the standards, and experience gained under this and other health and safety laws. Whenever practicable, the standard promulgated shall be expressed in terms of objective criteria and of the performance desired.
 
@@ -3020,9 +3020,9 @@ In promulgating standards dealing with toxic materials or harmful physical agent
 
 <a id="sec-144.7"></a>
 
-### [144.7.](../../../src/law/us-ca/LAB/144.7.xml "LAB144.7.20013702")
+### [144.7.](../../../src/law/us-ca/LAB/144.7.xml "LAB144.7.20013702") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=144.7.)
 
-(a) The board shall, no later than January 15, 1999, adopt an emergency regulation revising the bloodborne pathogen standard currently set forth in Section 5193 of Title 8 of the California Code of Regulations in accordance with subdivision (b). Following adoption of the emergency regulation, the board shall complete the regulation adoption process and shall formally adopt a regulation embodying a bloodborne pathogen standard meeting the requirements of subdivision (b), which regulation shall become operative no later than August 1, 1999. Notwithstanding [Section 11346.1 of the Government Code][GOV 11346.1], the emergency regulation adopted pursuant to this subdivision shall remain in effect until the nonemergency regulation becomes operative or until August 1, 1999, whichever first occurs.
+(a) The board shall, no later than January 15, 1999, adopt an emergency regulation revising the bloodborne pathogen standard currently set forth in Section 5193 of Title 8 of the California Code of Regulations in accordance with subdivision (b). Following adoption of the emergency regulation, the board shall complete the regulation adoption process and shall formally adopt a regulation embodying a bloodborne pathogen standard meeting the requirements of subdivision (b), which regulation shall become operative no later than August 1, 1999. Notwithstanding Section 11346.1 of the Government Code, the emergency regulation adopted pursuant to this subdivision shall remain in effect until the nonemergency regulation becomes operative or until August 1, 1999, whichever first occurs.
 
 (b) The board shall adopt a standard, as described in subdivision (a), to be developed by the Division of Occupational Safety and Health. The standard shall include, but not be limited to, the following:
 
@@ -3044,7 +3044,7 @@ In promulgating standards dealing with toxic materials or harmful physical agent
 
 <a id="sec-144.8"></a>
 
-### [144.8.](../../../src/law/us-ca/LAB/144.8.xml "LAB144.8.20136782")
+### [144.8.](../../../src/law/us-ca/LAB/144.8.xml "LAB144.8.20136782") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=144.8.)
 
 (a) As used in this section the following definitions shall apply:
 
@@ -3058,7 +3058,7 @@ In promulgating standards dealing with toxic materials or harmful physical agent
 
 <a id="sec-144.9"></a>
 
-### [144.9.](../../../src/law/us-ca/LAB/144.9.xml "LAB144.9.20233522")
+### [144.9.](../../../src/law/us-ca/LAB/144.9.xml "LAB144.9.20233522") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=144.9.)
 
 (a) As used in this section, the following definitions apply:
 
@@ -3072,7 +3072,7 @@ In promulgating standards dealing with toxic materials or harmful physical agent
 
 (5) “Energy-based device” means a device that uses energy to ablate, cauterize, or mechanically manipulate target human tissue including lasers, electrosurgical generators, broadband light sources, ultrasonic instruments, plasma generators, bone saws, and drills.
 
-(6) “Health facility” means a health facility as defined in subdivision (a) of [Section 1250 of the Health and Safety Code][HSC 1250].
+(6) “Health facility” means a health facility as defined in subdivision (a) of Section 1250 of the Health and Safety Code.
 
 (7) “Plume” means noxious airborne contaminants generated as byproducts of the use of energy-based devices, electrosurgical devices, electrocautery devices, or mechanical tools during surgical, diagnostic, or therapeutic procedures.
 
@@ -3110,7 +3110,7 @@ In promulgating standards dealing with toxic materials or harmful physical agent
 
 <a id="sec-145"></a>
 
-### [145.](../../../src/law/us-ca/LAB/145.xml "LAB145.1973993")
+### [145.](../../../src/law/us-ca/LAB/145.xml "LAB145.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=145.)
 
 The board may employ necessary assistants, officers, experts, and such other employees as it deems necessary. All such personnel of the board shall be under the supervision of the chairman of the board or an executive officer to whom he delegates such responsibility. All such personnel shall be appointed pursuant to the State Civil Service Act (Part 1 (commencing with Section 18000) of Division 5 of Title 2 of the Government Code), except for the one exempt deputy or employee allowed by subdivision (e) of Section 4 of Article XXIV of the California Constitution.
 
@@ -3118,7 +3118,7 @@ The board may employ necessary assistants, officers, experts, and such other emp
 
 <a id="sec-145.1"></a>
 
-### [145.1.](../../../src/law/us-ca/LAB/145.1.xml "LAB145.1.1973993")
+### [145.1.](../../../src/law/us-ca/LAB/145.1.xml "LAB145.1.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=145.1.)
 
 The board and its duly authorized representatives in the performance of its duties shall have the powers of a head of a department as set forth in Article 2 (commencing with Section 11180) of Chapter 2 of Part 1 of Division 3 of Title 2 of the Government Code.
 
@@ -3126,7 +3126,7 @@ The board and its duly authorized representatives in the performance of its duti
 
 <a id="sec-146"></a>
 
-### [146.](../../../src/law/us-ca/LAB/146.xml "LAB146.199593872.8")
+### [146.](../../../src/law/us-ca/LAB/146.xml "LAB146.199593872.8") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=146.)
 
 In the conduct of hearings related to permanent variances, the board and its representatives are not bound by common law or statutory rules of evidence or by technical or formal rules of procedure but shall conduct the hearings in accordance with Article 8 (commencing with Section 11435.05) of Chapter 4.5 of Part 1 of Division 3 of Title 2 of, and Section 11513 of, the Government Code. A full and complete record shall be kept of all proceedings.
 
@@ -3134,7 +3134,7 @@ In the conduct of hearings related to permanent variances, the board and its rep
 
 <a id="sec-147"></a>
 
-### [147.](../../../src/law/us-ca/LAB/147.xml "LAB147.197972")
+### [147.](../../../src/law/us-ca/LAB/147.xml "LAB147.197972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=147.)
 
 The board shall refer to the Division of Occupational Safety and Health for evaluation any proposed occupational safety or health standard or variance from adopted standards received by the board from sources other than the division. The division shall submit a report on the proposed standard or variance within 60 days of receipt thereof.
 
@@ -3142,7 +3142,7 @@ The board shall refer to the Division of Occupational Safety and Health for eval
 
 <a id="sec-147.1"></a>
 
-### [147.1.](../../../src/law/us-ca/LAB/147.1.xml "LAB147.1.197972")
+### [147.1.](../../../src/law/us-ca/LAB/147.1.xml "LAB147.1.197972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=147.1.)
 
 In connection with the development and promulgation of occupational health standards the Division of Occupational Safety and Health shall perform all of the following functions:
 
@@ -3160,11 +3160,11 @@ In connection with the development and promulgation of occupational health stand
 
 <a id="sec-147.2"></a>
 
-### [147.2.](../../../src/law/us-ca/LAB/147.2.xml "LAB147.2.2021615319")
+### [147.2.](../../../src/law/us-ca/LAB/147.2.xml "LAB147.2.2021615319") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=147.2.)
 
 (a) As used in this section, “Hazard Evaluation System and Information Service” or “HESIS” means the repository established pursuant to subdivision (b).
 
-(b) In accordance with Chapter 2 (commencing with [Section 6350][LAB 6350]) of Part 1 of Division 5 of this code and [Section 105175 of the Health and Safety Code][HSC 105175], the Department of Industrial Relations, by interagency agreement with the State Department of Public Health, shall establish a repository of current data on toxic materials and harmful physical agents in use or potentially in use in places of employment in the state, known as the Hazard Evaluation System and Information Service, or HESIS.
+(b) In accordance with Chapter 2 (commencing with [Section 6350][LAB 6350]) of Part 1 of Division 5 of this code and Section 105175 of the Health and Safety Code, the Department of Industrial Relations, by interagency agreement with the State Department of Public Health, shall establish a repository of current data on toxic materials and harmful physical agents in use or potentially in use in places of employment in the state, known as the Hazard Evaluation System and Information Service, or HESIS.
 
 (c) HESIS shall fulfill all of the following functions:
 
@@ -3198,17 +3198,17 @@ In connection with the development and promulgation of occupational health stand
 
 <a id="sec-147.3"></a>
 
-### [147.3.](../../../src/law/us-ca/LAB/147.3.xml "LAB147.3.20197102")
+### [147.3.](../../../src/law/us-ca/LAB/147.3.xml "LAB147.3.20197102") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=147.3.)
 
-(a) When the Division of Occupational Safety and Health receives a report from the State Department of Public Health pursuant to subdivision (c) of [Section 105185 of the Health and Safety Code][HSC 105185], the report shall constitute a complaint from a government agency representative charging a serious violation and shall subject the employer or place of employment to the requirements of subdivision (a) of [Section 6309][LAB 6309] for the Division of Occupational Safety and Health to initiate an investigation within three working days. Upon the completion of the investigation, any citations and fines imposed by the division shall be made publicly available on an annual basis pursuant to subdivision (d) of [Section 6309][LAB 6309].
+(a) When the Division of Occupational Safety and Health receives a report from the State Department of Public Health pursuant to subdivision (c) of Section 105185 of the Health and Safety Code, the report shall constitute a complaint from a government agency representative charging a serious violation and shall subject the employer or place of employment to the requirements of subdivision (a) of [Section 6309][LAB 6309] for the Division of Occupational Safety and Health to initiate an investigation within three working days. Upon the completion of the investigation, any citations and fines imposed by the division shall be made publicly available on an annual basis pursuant to subdivision (d) of [Section 6309][LAB 6309].
 
-(b) The blood lead level established in subdivision (c) of [Section 105185 of the Health and Safety Code][HSC 105185] is not intended to supersede any lower blood lead level that may be actionable under the Division of Occupational Safety and Health’s lead standards in its general industry safety order (Section 5198 of Title 8 of the California Code of Regulations) or construction safety order (Section 1532.1 of Title 8 of the California Code of Regulations). For purposes of this section, an actionable employee blood lead level means a level that triggers an employer obligation to reduce lead exposure in the workplace or an investigation by the division.
+(b) The blood lead level established in subdivision (c) of Section 105185 of the Health and Safety Code is not intended to supersede any lower blood lead level that may be actionable under the Division of Occupational Safety and Health’s lead standards in its general industry safety order (Section 5198 of Title 8 of the California Code of Regulations) or construction safety order (Section 1532.1 of Title 8 of the California Code of Regulations). For purposes of this section, an actionable employee blood lead level means a level that triggers an employer obligation to reduce lead exposure in the workplace or an investigation by the division.
 
 <p class="history">Added by Stats. 2019, Ch. 710, Sec. 2.   (AB 35)   Effective January 1, 2020.</p>
 
 <a id="sec-147.4"></a>
 
-### [147.4.](../../../src/law/us-ca/LAB/147.4.xml "LAB147.4.20253922")
+### [147.4.](../../../src/law/us-ca/LAB/147.4.xml "LAB147.4.20253922") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=147.4.)
 
 (a) By January 1, 2016, the department shall convene an advisory committee to evaluate whether changes are needed to align the general industry safety orders in Sections 3403 to 3411, inclusive, of Article 10.1 (commencing with Section 3401) of Group 2 of Subchapter 7 of Chapter 4 of Division 1 of Title 8 of the California Code of Regulations with the applicable and most recently promulgated standards of the National Fire Protection Association. The committee shall be composed of parties in both management and labor, represent a cross section of the fire protection industry and community, and be competent and knowledgeable regarding personal protective clothing and equipment for firefighters and firefighting practices generally.
 
@@ -3228,9 +3228,9 @@ In connection with the development and promulgation of occupational health stand
 
 (e) (1) By July 1, 2026, the Division of Occupational Safety and Health shall provide a report to the Governor and Legislature on progress toward implementation of the modified PPE safety standards.
 
-(2) The requirement for submitting a report imposed under this subdivision is inoperative on July 1, 2030, pursuant to [Section 10231.5 of the Government Code][GOV 10231.5].
+(2) The requirement for submitting a report imposed under this subdivision is inoperative on July 1, 2030, pursuant to Section 10231.5 of the Government Code.
 
-(3) A report to be submitted pursuant to this subdivision shall be submitted in compliance with [Section 9795 of the Government Code][GOV 9795].
+(3) A report to be submitted pursuant to this subdivision shall be submitted in compliance with Section 9795 of the Government Code.
 
 (f) For purposes of this section, the following definitions apply:
 
@@ -3242,7 +3242,7 @@ In connection with the development and promulgation of occupational health stand
 
 <a id="sec-147.5"></a>
 
-### [147.5.](../../../src/law/us-ca/LAB/147.5.xml "LAB147.5.20156897")
+### [147.5.](../../../src/law/us-ca/LAB/147.5.xml "LAB147.5.20156897") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=147.5.)
 
 (a) By January 1, 2017, the Division of Occupational Safety and Health shall convene an advisory committee to evaluate whether there is a need to develop industry-specific regulations related to the activities of facilities issued a license pursuant to Chapter 3.5 (commencing with Section 19300) of Division 8 of the Business and Professions Code.
 
@@ -3252,9 +3252,9 @@ In connection with the development and promulgation of occupational health stand
 
 <a id="sec-147.6"></a>
 
-### [147.6.](../../../src/law/us-ca/LAB/147.6.xml "LAB147.6.20166.2")
+### [147.6.](../../../src/law/us-ca/LAB/147.6.xml "LAB147.6.20166.2") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=147.6.)
 
-(a) By March 1, 2018, the Division of Occupational Safety and Health shall convene an advisory committee to evaluate whether there is a need to develop industry-specific regulations related to the activities of licensees under Division 10 (commencing with Section 26000) of the Business and Professions Code, including but not limited to, whether specific requirements are needed to address exposure to second-hand marijuana smoke by employees at facilities where on-site consumption of marijuana is permitted under subdivision (d) of [Section 26200 of the Business and Professions Code][BPC 26200], and whether specific requirements are needed to address the potential risks of combustion, inhalation, armed robberies or repetitive strain injuries.
+(a) By March 1, 2018, the Division of Occupational Safety and Health shall convene an advisory committee to evaluate whether there is a need to develop industry-specific regulations related to the activities of licensees under Division 10 (commencing with Section 26000) of the Business and Professions Code, including but not limited to, whether specific requirements are needed to address exposure to second-hand marijuana smoke by employees at facilities where on-site consumption of marijuana is permitted under subdivision (d) of Section 26200 of the Business and Professions Code, and whether specific requirements are needed to address the potential risks of combustion, inhalation, armed robberies or repetitive strain injuries.
 
 (b) By October 1, 2018, the advisory committee shall present to the board its findings and recommendations for consideration by the board. By October 1, 2018, the board shall render a decision regarding the adoption of industry-specific regulations pursuant to this section.
 
@@ -3262,9 +3262,9 @@ In connection with the development and promulgation of occupational health stand
 
 <a id="sec-147.7"></a>
 
-### [147.7.](../../../src/law/us-ca/LAB/147.7.xml "LAB147.7.20263455")
+### [147.7.](../../../src/law/us-ca/LAB/147.7.xml "LAB147.7.20263455") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=147.7.)
 
-(a) Notwithstanding any requirement of this chapter, any device used for dispensing flammable liquids with an ethanol content of up to 10 percent, for which a manufacturer of the equipment has submitted a statement of compatibility pursuant to subdivision (a) of [Section 41954.1 of the Health and Safety Code][HSC 41954.1], shall be deemed approved for purposes of this chapter for use with gasoline and ethanol blends containing more than 10 percent and up to 15 percent ethanol.
+(a) Notwithstanding any requirement of this chapter, any device used for dispensing flammable liquids with an ethanol content of up to 10 percent, for which a manufacturer of the equipment has submitted a statement of compatibility pursuant to subdivision (a) of Section 41954.1 of the Health and Safety Code, shall be deemed approved for purposes of this chapter for use with gasoline and ethanol blends containing more than 10 percent and up to 15 percent ethanol.
 
 (b) This section shall remain in effect only until January 1, 2029, and as of that date is repealed.
 
@@ -3278,7 +3278,7 @@ In connection with the development and promulgation of occupational health stand
 
 <a id="sec-148"></a>
 
-### [148.](../../../src/law/us-ca/LAB/148.xml "LAB148.1973993")
+### [148.](../../../src/law/us-ca/LAB/148.xml "LAB148.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.)
 
 (a) There is in the Department of Industrial Relations the Occupational Safety and Health Appeals Board, consisting of three members appointed by the Governor, subject to the approval of the Senate. One member shall be from the field of management, one shall be from the field of labor and one member shall be from the general public. The public member shall be chosen from other than the fields of management and labor. Each member of the appeals board shall devote his full time to the performance of his duties.
 
@@ -3290,7 +3290,7 @@ In connection with the development and promulgation of occupational health stand
 
 <a id="sec-148.1"></a>
 
-### [148.1.](../../../src/law/us-ca/LAB/148.1.xml "LAB148.1.1973993")
+### [148.1.](../../../src/law/us-ca/LAB/148.1.xml "LAB148.1.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.1.)
 
 Each member of the appeals board shall serve for a term of four years and until his successor is appointed and qualifies. The terms of the first three members appointed to the appeals board shall expire on the second, third, and fourth January 15th following the date of the appointment of the first appointed member. A vacancy shall be filled by the Governor, subject to the approval of the Senate by appointment for the unexpired term.
 
@@ -3298,7 +3298,7 @@ Each member of the appeals board shall serve for a term of four years and until 
 
 <a id="sec-148.2"></a>
 
-### [148.2.](../../../src/law/us-ca/LAB/148.2.xml "LAB148.2.1973993")
+### [148.2.](../../../src/law/us-ca/LAB/148.2.xml "LAB148.2.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.2.)
 
 The appeals board may employ necessary assistants, officers, experts, hearing officers, and such other employees as it deems necessary. All such personnel of the appeals board shall be under the supervision of the chairman of the appeals board or an executive officer to whom the chairman delegates such responsibility. All such personnel shall be appointed pursuant to the State Civil Service Act (Part 2 (commencing with Section 18500) of Division 5 of Title 2 of the Government Code), except for the one exempt deputy or employee allowed by subdivision (e) of Section 4 of Article XXIV of the California Constitution. The salaries of the hearing officers shall be fixed by the State Personnel Board at a rate comparable to that of other referees or hearing officers in state service whose duties and responsibilities are comparable, without regard to whether such other positions have membership in the State Bar of California as a prerequisite to appointment.
 
@@ -3306,7 +3306,7 @@ The appeals board may employ necessary assistants, officers, experts, hearing of
 
 <a id="sec-148.4"></a>
 
-### [148.4.](../../../src/law/us-ca/LAB/148.4.xml "LAB148.4.1973993")
+### [148.4.](../../../src/law/us-ca/LAB/148.4.xml "LAB148.4.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.4.)
 
 All decisions and orders of the appeals board shall be in writing.
 
@@ -3314,7 +3314,7 @@ All decisions and orders of the appeals board shall be in writing.
 
 <a id="sec-148.5"></a>
 
-### [148.5.](../../../src/law/us-ca/LAB/148.5.xml "LAB148.5.1973993")
+### [148.5.](../../../src/law/us-ca/LAB/148.5.xml "LAB148.5.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.5.)
 
 A decision of the appeals board is final, except for any rehearing or judicial review as permitted by Chapter 4 (commencing with [Section 6600][LAB 6600]) of Part 1 of Division 5.
 
@@ -3322,7 +3322,7 @@ A decision of the appeals board is final, except for any rehearing or judicial r
 
 <a id="sec-148.6"></a>
 
-### [148.6.](../../../src/law/us-ca/LAB/148.6.xml "LAB148.6.19891360101")
+### [148.6.](../../../src/law/us-ca/LAB/148.6.xml "LAB148.6.19891360101") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.6.)
 
 A decision of the appeals board is binding on the director and the Division of Occupational Safety and Health with respect to the parties involved in the particular appeal. The director shall have the right to seek judicial review of an appeals board decision irrespective of whether or not he or she appeared or participated in the appeal to the appeals board or its hearing officer.
 
@@ -3330,7 +3330,7 @@ A decision of the appeals board is binding on the director and the Division of O
 
 <a id="sec-148.7"></a>
 
-### [148.7.](../../../src/law/us-ca/LAB/148.7.xml "LAB148.7.1982454130")
+### [148.7.](../../../src/law/us-ca/LAB/148.7.xml "LAB148.7.1982454130") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.7.)
 
 The appeals board, acting as a whole, may adopt, amend, or repeal rules of practice and procedure pertaining to hearing appeals and other matters falling within its jurisdiction. All such rules, amendments thereto, or repeals thereof shall be made in accordance with the provisions of Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code.
 
@@ -3338,15 +3338,15 @@ The appeals board, acting as a whole, may adopt, amend, or repeal rules of pract
 
 <a id="sec-148.8"></a>
 
-### [148.8.](../../../src/law/us-ca/LAB/148.8.xml "LAB148.8.1973993")
+### [148.8.](../../../src/law/us-ca/LAB/148.8.xml "LAB148.8.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.8.)
 
-The appeals board and its duly authorized representatives in the performance of its duties shall have the powers of a head of a department as set forth in Article 2 (commencing with Section 11180) of Chapter 2 of Part 1 of Division 3 of Title 2 of the Government Code, except for [Section 11185 of the Government Code][GOV 11185].
+The appeals board and its duly authorized representatives in the performance of its duties shall have the powers of a head of a department as set forth in Article 2 (commencing with Section 11180) of Chapter 2 of Part 1 of Division 3 of Title 2 of the Government Code, except for Section 11185 of the Government Code.
 
 <p class="history">Added by Stats. 1973, Ch. 993.</p>
 
 <a id="sec-148.9"></a>
 
-### [148.9.](../../../src/law/us-ca/LAB/148.9.xml "LAB148.9.1973993")
+### [148.9.](../../../src/law/us-ca/LAB/148.9.xml "LAB148.9.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.9.)
 
 Decisions of the appeals board shall be made by a majority of the appeals board, except as otherwise expressly provided.
 
@@ -3354,7 +3354,7 @@ Decisions of the appeals board shall be made by a majority of the appeals board,
 
 <a id="sec-149"></a>
 
-### [149.](../../../src/law/us-ca/LAB/149.xml "LAB149.1973993")
+### [149.](../../../src/law/us-ca/LAB/149.xml "LAB149.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=149.)
 
 The chairman of the appeals board may authorize its executive officer to act as deputy appeals board member, and may delegate authority and duties to the executive officer in the event of the absence of a member of the appeals board.
 
@@ -3362,7 +3362,7 @@ The chairman of the appeals board may authorize its executive officer to act as 
 
 <a id="sec-149.5"></a>
 
-### [149.5.](../../../src/law/us-ca/LAB/149.5.xml "LAB149.5.19791077")
+### [149.5.](../../../src/law/us-ca/LAB/149.5.xml "LAB149.5.19791077") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=149.5.)
 
 The appeals board may award reasonable costs, including attorney’s fees, consultant’s fees, and witness’ fees, not to exceed five thousand dollars (\$5,000) in the aggregate, to any employer who appeals a citation resulting from an inspection or investigation conducted on or after January 1, 1980, issued for violation of an occupational safety and health standard, rule, order, or regulation established pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1, if (1) either the employer prevails in the appeal, or the citation is withdrawn, and (2) the appeals board finds that the issuance of the citation was the result of arbitrary or capricious action or conduct by the division.
 
@@ -3384,7 +3384,7 @@ The payment of costs pursuant to this section shall be from funds in the regular
 
 <a id="sec-150"></a>
 
-### [150.](../../../src/law/us-ca/LAB/150.xml "LAB150.20124683")
+### [150.](../../../src/law/us-ca/LAB/150.xml "LAB150.20124683") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=150.)
 
 (a) The department shall collect, compile, and present facts and statistics relating to the condition of labor in the state, including information as to cost of living, labor supply and demand, industrial relations, industrial disputes, industrial accidents and safety, labor productivity, sanitary and other conditions, prison labor, and such other matters in relation to labor as the Director of Industrial Relations deems desirable.
 
@@ -3394,7 +3394,7 @@ The payment of costs pursuant to this section shall be from funds in the regular
 
 <a id="sec-151"></a>
 
-### [151.](../../../src/law/us-ca/LAB/151.xml "LAB151.2022678")
+### [151.](../../../src/law/us-ca/LAB/151.xml "LAB151.2022678") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=151.)
 
 (a) The department shall conduct an annual survey of the ethnic derivation and gender of the individuals who are parties to apprentice agreements described in [Section 3077][LAB 3077]. In conducting this survey, the division shall use any pertinent data which the federal government may provide to avoid duplication of effort.
 
@@ -3408,7 +3408,7 @@ The payment of costs pursuant to this section shall be from funds in the regular
 
 <a id="sec-152"></a>
 
-### [152.](../../../src/law/us-ca/LAB/152.xml "LAB152.20124685")
+### [152.](../../../src/law/us-ca/LAB/152.xml "LAB152.20124685") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=152.)
 
 The Director of Industrial Relations and authorized employees of the department may issue subpoenas to compel the attendance of witnesses and production of books, papers, and records; administer oaths; examine witnesses under oath; take the verification or proof of written instruments; and take depositions and affidavits for the purpose of carrying out the provisions of this code and performing the duties required by this chapter. They shall have free access to all places of labor. Any person, or agent or officer thereof, who willfully neglects or refuses to furnish statistics requested by the division, which are in his or her possession, or under his or her control, or who refuses to admit the director or his or her authorized employee to a place of labor, is guilty of a misdemeanor. The director may direct the chief and the employees of other divisions of the department to transmit any statistical information in their possession, or to conduct investigations and otherwise assist in the gathering of whatever statistics the director deems desirable.
 
@@ -3416,7 +3416,7 @@ The Director of Industrial Relations and authorized employees of the department 
 
 <a id="sec-153"></a>
 
-### [153.](../../../src/law/us-ca/LAB/153.xml "LAB153.20124686")
+### [153.](../../../src/law/us-ca/LAB/153.xml "LAB153.20124686") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=153.)
 
 Except as provided in [Section 151][LAB 151] no use shall be made in the statistical or other reports prepared pursuant to this chapter of the names of persons supplying the information required under this code. Any agent or employee of the department who violates this section is guilty of a misdemeanor.
 
@@ -3424,7 +3424,7 @@ Except as provided in [Section 151][LAB 151] no use shall be made in the statist
 
 <a id="sec-156"></a>
 
-### [156.](../../../src/law/us-ca/LAB/156.xml "LAB156.20124687")
+### [156.](../../../src/law/us-ca/LAB/156.xml "LAB156.20124687") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=156.)
 
 An annual report containing statistics on California work injuries and occupational diseases and fatalities by industry classifications shall be completed and published by the department no later than December 31 of the following calendar year. All of the reports and statistics shall be available to the public.
 
@@ -3432,7 +3432,7 @@ An annual report containing statistics on California work injuries and occupatio
 
 <a id="sec-157"></a>
 
-### [157.](../../../src/law/us-ca/LAB/157.xml "LAB157.20224583")
+### [157.](../../../src/law/us-ca/LAB/157.xml "LAB157.20224583") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=157.)
 
 (a) The Department of Industrial Relations shall provide the Department of Transportation with links to existing public registries and databases related to drayage trucks.
 
@@ -3452,7 +3452,7 @@ An annual report containing statistics on California work injuries and occupatio
 
 <a id="sec-175"></a>
 
-### [175.](../../../src/law/us-ca/LAB/175.xml "LAB175.1980676")
+### [175.](../../../src/law/us-ca/LAB/175.xml "LAB175.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=175.)
 
 The Division of Occupational Safety and Health shall be the lead agency in providing for public health and safety as well as worker health and safety in the construction, maintenance, and operation of any liquefied petroleum gas storage facility, other than a facility owned or maintained by a public utility, having a capacity of 100,000 barrels or more, including storage vessels, and related piping, pumping, distribution, and transfer apparatus. As the lead agency, the division shall request any state or local agency having statutory public health and safety jurisdiction over any part of the construction, maintenance, or operation of any such liquefied petroleum gas storage facility, other than a facility owned or maintained by a public utility, to exercise its statutory jurisdiction in relation to such facility, and shall report to the Legislature any instance in which such jurisdiction was not exercised.
 
@@ -3460,7 +3460,7 @@ The Division of Occupational Safety and Health shall be the lead agency in provi
 
 <a id="sec-176"></a>
 
-### [176.](../../../src/law/us-ca/LAB/176.xml "LAB176.200362203")
+### [176.](../../../src/law/us-ca/LAB/176.xml "LAB176.200362203") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=176.)
 
 (a) The Legislature hereby finds and declares that the Dymally-Alatorre Bilingual Services Act, Chapter 17.5 (commencing with Section 7290) of Division 7 of Title 1 of the Government Code, was enacted in 1973 to provide for the removal of language barriers that prevent the people of this state who are not proficient in English from effectively accessing government services and otherwise communicating with their government.
 
@@ -3478,7 +3478,7 @@ The Legislature further finds and declares that federal statistics show that fro
 
 (f) On July 30, 2004, the Division of Occupational Safety and Health shall issue a progress report to the Legislature on the implementation of this section that shall, at a minimum, include all of the following:
 
-(1) The most recent information provided to the California State Personnel Board pursuant to [Section 7299.4 of the Government Code][GOV 7299.4].
+(1) The most recent information provided to the California State Personnel Board pursuant to Section 7299.4 of the Government Code.
 
 (2) The number of bilingual employees in public contact and investigative positions in each local office of the division and the languages they speak, other than English.
 
@@ -3498,7 +3498,7 @@ The Legislature further finds and declares that federal statistics show that fro
 
 <a id="sec-180"></a>
 
-### [180.](../../../src/law/us-ca/LAB/180.xml "LAB180.20236592")
+### [180.](../../../src/law/us-ca/LAB/180.xml "LAB180.20236592") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=180.)
 
 As used in this chapter, “public prosecutor” means the Attorney General, a district attorney, a city attorney, a county counsel, or any other city or county prosecutor.
 
@@ -3506,9 +3506,9 @@ As used in this chapter, “public prosecutor” means the Attorney General, a d
 
 <a id="sec-181"></a>
 
-### [181.](../../../src/law/us-ca/LAB/181.xml "LAB181.20249691")
+### [181.](../../../src/law/us-ca/LAB/181.xml "LAB181.20249691") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=181.)
 
-(a) In addition to any other remedies available, a public prosecutor may prosecute an action, either civil or criminal, for a violation of Division 2 (commencing with [Section 200][LAB 200]), but excluding Part 3.5 (commencing with [Section 1140][LAB 1140]) and Part 13 (commencing with [Section 2698][LAB 2698]), or Division 3 (commencing with [Section 2700][LAB 2700]), but excluding Chapter 4 (commencing with [Section 3070][LAB 3070]), or to enforce those provisions of this code independently, or to enforce any other provisions of this code as specifically authorized. All remedies available for violations of this code, including, but not limited to, wages, liquidated damages, and other civil penalties, may be recovered in an action by a public prosecutor under this chapter. Remedies recovered shall go first to workers to cover any unpaid wages, damages, or penalties owed to those workers, and any remaining civil penalties shall go to the General Fund of the state in an action under this chapter. An action of a public prosecutor under this chapter shall be limited to redressing violations occurring within the public prosecutor’s geographic jurisdiction, unless the public prosecutor has statewide authority or has enforcement authority pursuant to [Section 17204 of the Business and Professions Code][BPC 17204]. Nothing in this section shall divest the division of its authority to enforce this code and all labor laws of the state for the purposes of [Section 95][LAB 95]. Nothing in this chapter shall be read to limit or restrict a public prosecutor’s existing authority pursuant to [Section 17204 of the Business and Professions Code][BPC 17204].
+(a) In addition to any other remedies available, a public prosecutor may prosecute an action, either civil or criminal, for a violation of Division 2 (commencing with [Section 200][LAB 200]), but excluding Part 3.5 (commencing with [Section 1140][LAB 1140]) and Part 13 (commencing with [Section 2698][LAB 2698]), or Division 3 (commencing with [Section 2700][LAB 2700]), but excluding Chapter 4 (commencing with [Section 3070][LAB 3070]), or to enforce those provisions of this code independently, or to enforce any other provisions of this code as specifically authorized. All remedies available for violations of this code, including, but not limited to, wages, liquidated damages, and other civil penalties, may be recovered in an action by a public prosecutor under this chapter. Remedies recovered shall go first to workers to cover any unpaid wages, damages, or penalties owed to those workers, and any remaining civil penalties shall go to the General Fund of the state in an action under this chapter. An action of a public prosecutor under this chapter shall be limited to redressing violations occurring within the public prosecutor’s geographic jurisdiction, unless the public prosecutor has statewide authority or has enforcement authority pursuant to Section 17204 of the Business and Professions Code. Nothing in this section shall divest the division of its authority to enforce this code and all labor laws of the state for the purposes of [Section 95][LAB 95]. Nothing in this chapter shall be read to limit or restrict a public prosecutor’s existing authority pursuant to Section 17204 of the Business and Professions Code.
 
 (b) In addition to any other remedies available, a public prosecutor may seek injunctive relief to prevent continued violations of Division 2 (commencing with [Section 200][LAB 200]), but excluding Part 3.5 (commencing with [Section 1140][LAB 1140]) and Part 13 (commencing with [Section 2698][LAB 2698]), or Division 3 (commencing with [Section 2700][LAB 2700]), but excluding Chapter 4 (commencing with [Section 3070][LAB 3070]).
 
@@ -3516,7 +3516,7 @@ As used in this chapter, “public prosecutor” means the Attorney General, a d
 
 (d) (1) A public prosecutor shall provide a 14-day notice to the Division of Labor Standards Enforcement prior to prosecuting an action under this section. A public prosecutor’s failure to provide this notice shall not constitute a defense to the action.
 
-(2) The Division of Labor Standards Enforcement shall have the right to intervene in any court proceedings brought pursuant to this section by a public prosecutor unless the public prosecutor has statewide authority or has enforcement authority pursuant to [Section 17204 of the Business and Professions Code][BPC 17204], in which case intervention in a proceeding brought pursuant to this section shall be permissive.
+(2) The Division of Labor Standards Enforcement shall have the right to intervene in any court proceedings brought pursuant to this section by a public prosecutor unless the public prosecutor has statewide authority or has enforcement authority pursuant to Section 17204 of the Business and Professions Code, in which case intervention in a proceeding brought pursuant to this section shall be permissive.
 
 (e) This section shall remain in effect only until January 1, 2029, and as of that date is repealed. This subdivision shall not apply to any action initiated in court by a public prosecutor prior to January 1, 2029.
 
@@ -3524,7 +3524,7 @@ As used in this chapter, “public prosecutor” means the Attorney General, a d
 
 <a id="sec-182"></a>
 
-### [182.](../../../src/law/us-ca/LAB/182.xml "LAB182.20236592")
+### [182.](../../../src/law/us-ca/LAB/182.xml "LAB182.20236592") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=182.)
 
 In any action initiated by a public prosecutor or the Labor Commissioner to enforce this code, any individual agreement between a worker and employer that purports to limit representative actions or to mandate private arbitration shall have no effect on the authority of the public prosecutor or the Labor Commissioner to enforce the code. Any subsequent appeal of the denial of any motion or other court filing to impose such restrictions on a public prosecutor or the Labor Commissioner shall not stay the trial court proceedings, notwithstanding Section 916 of the Code of Civil Procedure. An individual agreement does not include a collective bargaining agreement.
 
@@ -3532,54 +3532,6 @@ In any action initiated by a public prosecutor or the Labor Commissioner to enfo
 
 <!-- Cross-reference links: generated by tools/render_md.py (LINK_PATTERNS); not part of the Legislature's text. -->
 
-[BPC 17204]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=17204.
-[BPC 17900]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=17900.
-[BPC 26200]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=26200.
-[BPC 2914]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=2914.
-[BPC 4022]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=4022.
-[BPC 651]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=651.
-[BPC 7042.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7042.5.
-[BPC 7058]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7058.
-[BPC 7059]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7059.
-[BPC 7071.11]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7071.11.
-[BPC 7353.4]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=7353.4.
-[CIV 3289]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3289.
-[EVID 1070]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=1070.
-[FAM 17510]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=17510.
-[GOV 10231.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=10231.5.
-[GOV 11185]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=11185.
-[GOV 11255]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=11255.
-[GOV 11346.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=11346.1.
-[GOV 11505]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=11505.
-[GOV 12926]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=12926.
-[GOV 12926.2]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=12926.2.
-[GOV 12940]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=12940.
-[GOV 12950.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=12950.1.
-[GOV 13340]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=13340.
-[GOV 16.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=16.5.
-[GOV 19050.9]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=19050.9.
-[GOV 19130]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=19130.
-[GOV 19370]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=19370.
-[GOV 20027.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=20027.5.
-[GOV 27288.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=27288.1.
-[GOV 68085.3]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=68085.3.
-[GOV 70611]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=70611.
-[GOV 7296.2]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7296.2.
-[GOV 7299.4]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7299.4.
-[GOV 9795]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=9795.
-[HSC 105175]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=105175.
-[HSC 105185]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=105185.
-[HSC 109971]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=109971.
-[HSC 1204]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1204.
-[HSC 1206]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1206.
-[HSC 1250]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1250.
-[HSC 1317.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1317.1.
-[HSC 1374.32]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1374.32.
-[HSC 18909]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=18909.
-[HSC 18930]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=18930.
-[HSC 41954.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=41954.1.
-[INS 11736.5]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=11736.5.
-[INS 1872.83]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=1872.83.
 [LAB 108]: #sec-108
 [LAB 108.2]: #sec-108.2
 [LAB 108.3]: #sec-108.3
@@ -3680,11 +3632,3 @@ In any action initiated by a public prosecutor or the Labor Commissioner to enfo
 [LAB 98.3]: #sec-98.3
 [LAB 98.7]: #sec-98.7
 [LAB 98.74]: #sec-98.74
-[PUC 204]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=204.
-[PUC 205]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=205.
-[PUC 218]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=218.
-[PUC 224.3]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PUC&sectionNum=224.3.
-[UIC 329]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=329.
-[VEH 12804.1]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=12804.1.
-[WAT 13271]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=13271.
-[WIC 14110.65]: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=14110.65.
