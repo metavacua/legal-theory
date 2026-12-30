@@ -43,3 +43,8 @@ PEN-283.xml       LAW_SECTION_TBL_119000.lob 463186283df5b85d6a971483a867bdcf397
     Amended by Stats. 1983, Ch. 1092, Sec. 264.   Effective September 27, 1983.   Operative January 1, 1984, by Sec. 427 of Ch. 1092.
 PEN-284.xml       LAW_SECTION_TBL_119001.lob 94ab04eff4e368e50164a197e0f9079c68d65e961fb6adffc7257bec18356184
     Amended by Stats. 2016, Ch. 50, Sec. 72.   (SB 1005)   Effective January 1, 2017.
+Added for the established law that parentage is a fiduciary relationship (duties of care and loyalty to the child):
+PEN-270.xml       LAW_SECTION_TBL_34502.lob 055e99618b1b56152d0b864e760037e7e0a12f2ffa9f5190ceeeede6521bb199
+    Amended by Stats. 1984, Ch. 1432, Sec. 1.
+PEN-273a.xml      LAW_SECTION_TBL_34604.lob 6293c1b5a042d6474794d9abcff6d16d9ac69cb284923022386800f5d3b2113f
+    Amended by Stats. 1997, Ch. 134, Sec. 1.   Effective January 1, 1998.

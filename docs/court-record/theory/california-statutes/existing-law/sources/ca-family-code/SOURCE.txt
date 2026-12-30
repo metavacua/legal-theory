@@ -115,3 +115,6 @@ FAM-770.xml       LAW_SECTION_TBL_21931.lob 8b33a3bfc1c64f54a5aa407ec8f632c06946
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
 FAM-3901.xml      LAW_SECTION_TBL_25734.lob 1f404f1fab15bbb53b79184bdcf1d012e7b54af5c60a5d956911c0bac4813a8b
     Amended by Stats. 2018, Ch. 504, Sec. 2.   (AB 3248)   Effective January 1, 2019.
+Added for the established law that parentage is a fiduciary relationship (duties of care and loyalty to the child):
+FAM-3010.xml      LAW_SECTION_TBL_23606.lob da8e3c593717e464c5ab75c43ff67e8ff426b26a63423eae3e9c962a9cc09e03
+    Repealed and added by Stats. 1993, Ch. 219, Sec. 115.5.   Effective January 1, 1994.

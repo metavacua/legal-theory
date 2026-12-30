@@ -1,0 +1,5 @@
+Welfare and Institutions Code sections, as published in the Legislature's bulk download (downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip, LAW_SECTION_TBL), each section's XML taken unchanged.
+
+Added for the established law that parentage is a fiduciary relationship (duties of care and loyalty to the child):
+WIC-300.xml       LAW_SECTION_TBL_3017.lob bce6ea57d2e538b5b05052add903a4042a44340084c750f56b181796512c7938
+    Amended by Stats. 2022, Ch. 832, Sec. 1.   (SB 1085)   Effective January 1, 2023.

@@ -14,3 +14,8 @@ PROB-3300.xml     LAW_SECTION_TBL_115326.lob add5844985e0c55bed126a03861746a5287
     Enacted by Stats. 1990, Ch. 79.
 PROB-3400.xml     LAW_SECTION_TBL_114452.lob fd965cedb3d81e5311072f8698b35a06bd923fd62bf7f3ae122647dd04c0838a
     Enacted by Stats. 1990, Ch. 79.
+Added for the established law that parentage is a fiduciary relationship (duties of care and loyalty to the child):
+PROB-39.xml       LAW_SECTION_TBL_115058.lob e1ca9ce0ebb4806939beedc75ac7d081767939848fc9484af78b0577333be5ef
+    Amended by Stats. 1997, Ch. 724, Sec. 2.   Effective January 1, 1998.
+PROB-16040.xml    LAW_SECTION_TBL_101223.lob f19c94d4b3eb664189a605213d5b6b2e2d275b23db5ca3e65d1d887e938456f5
+    Amended by Stats. 1995, Ch. 63, Sec. 4.   Effective January 1, 1996.
