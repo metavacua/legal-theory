@@ -1,0 +1,29 @@
+Industrial Welfare Commission Order No. 15-2001, Household Occupations, as posted: IWC Form 1115 (Rev. 12/2026).
+Downloaded 2026-12-26 from https://www.dir.ca.gov/IWC/IWCArticle15.pdf (Department of Industrial Relations).
+IWCArticle15.txt is the output of: pdftotext -layout IWCArticle15.pdf IWCArticle15.txt (Poppler pdftotext 24.02.0).
+bce7d34f5bbfe3d7c5faa239053350e8ec8eb763988610a9ef7a9d22ecefc907  IWCArticle15.pdf
+4cfa078a00f64d550ba044e1641f838a172af870c5129f6d126425e7b915257b  IWCArticle15.txt
+
+IWCArticle15.md is a conversion of IWCArticle15.pdf from the PDF's own structure tags (tagged PDF, exported by
+Acrobat PDFMaker 26 for Word): text by marked content (pdfminer.six 20260107), structure by the StructTreeRoot
+(pikepdf 10.19.0), HTML to Markdown by pandoc 3.1.3. Unlike the Akoma Ntoso file it keeps the posted form's front
+and back matter (notice, effective line, form number, enforcement contacts, office directory). Page numbers are
+tagged as artifacts and omitted. Known defect in the source's tags: the 10(C) meals-and-lodging table is tagged
+after 10(D) and 10(E), so it appears there; the order as printed places it in 10(C).
+1338095673ed19cefdcb326952c28efcf699430dccb48f6460d174606231457c  IWCArticle15.md (as first committed, before revision)
+
+Revisions (unofficial). Each .md is the conversion above, revised in separate commits; the file history shows
+every change. Each file opens with front matter and an "Unofficial text" notice linking the official PDF.
+  1. Headings: one level-1 heading (the front-matter title); the State's headings from level 2.
+     The numbered sections are level 2 and nothing else is a heading.
+  2. Typography, in running text only: curly quotation marks and apostrophes; a hyphen used as a dash between
+     words becomes a spaced en dash; "Rev." is followed by a space; an opening quotation mark printed as a
+     closing one is turned; ligature characters become their letters. Number ranges are left as printed.
+  3. Text-layer restorations, where the printed page reads correctly but its text layer does not; made without
+     brackets: none needed.
+  5. Corrections of errors the State printed, in brackets (The Bluebook, rule 5.2): added or changed characters
+     are bracketed; a word run together or split is bracketed whole; an error kept as printed is marked [sic].
+       none found.
+
+iwc-order-15-2001.akn.xml: the whole order in Akoma Ntoso (unofficial), as first committed in 88d18bc, kept as a
+reference file so that citations to any provision resolve to an eId. SHA-256 f52614ac11ce8dccb5e93d2102d7206f3542b8958ba7034e5ce387a2136ceb74

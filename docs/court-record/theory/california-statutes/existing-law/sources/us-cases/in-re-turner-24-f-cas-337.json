@@ -1,0 +1,94 @@
+{
+  "id": 6595180,
+  "name": "In re TURNER",
+  "name_abbreviation": "In re Turner",
+  "decision_date": "1867-10-13",
+  "docket_number": "",
+  "first_page": "337",
+  "last_page": "340",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "24 F. Cas. 337"
+    },
+    {
+      "type": "parallel",
+      "cite": "1 Abb. U. S. 84; Chase. 157; 6 Int. Rev. Rec. 147; 1 Am. Law T. Rep. U. S. Cts. 7"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "C.C.D. Md.",
+    "id": 9447,
+    "name": "United States Circuit Court for the District of Maryland"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "0 Int. Rev. Rec. 147",
+      "category": "reporters:federal",
+      "reporter": "Int. Rev. Rec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "14 Stat. 27",
+      "category": "laws:leg_session",
+      "reporter": "Stat.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "1 Am. Law T. Rep. U. S. Cts. 7",
+      "category": "reporters:federal",
+      "reporter": "Am. Law T. Rep. U.S. Cts.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "6 Int. Rev. Rec. 147",
+      "category": "reporters:federal",
+      "reporter": "Int. Rev. Rec.",
+      "opinion_index": -1
+    }
+  ],
+  "analysis": {
+    "cardinality": 612,
+    "char_count": 13107,
+    "ocr_confidence": 0.459,
+    "pagerank": {
+      "raw": 4.9103505596116965e-08,
+      "percentile": 0.30923829922130597
+    },
+    "sha256": "df39ed94d9bb20f82c196f35a7bbd05a7b51fcb18968ac0c223529650e505e00",
+    "simhash": "1:11dd7fa135180620",
+    "word_count": 2218
+  },
+  "last_updated": "2024-02-27T16:58:52.418420+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "In re TURNER."
+    ],
+    "opinions": [
+      {
+        "text": "CHASE, Circuit Justice.\nThe petitioner in this case seeks relief from restraint and detention by Philemon T. Hambleton, of Talbot county, in Maryland, in alleged contravention of the constitution . and laws of the United States. The facts, as they appear \u2022from the return made by Mr. Hambleton to -the writ, and by his verbal statement made in court, and admitted as part of tbe return, \u2022are substantially as follows:\nThe petitioner, Elizabeth Turner, a young person of color, and her mother, were, prior to the adoption of the Maryland constitution of 1864, slaves of the respondent. That \u25a0constitution went into operation on November 1, 1864, and prohibited slavery. Almost immediately thereafter many of the freed people of Talbot county were collected together under some local authority, the nature of which does not clearly appear, and the younger persons were bound as apprentices. usually, if not always, to their late masters. Among others, Elizabeth, the petitioner, was indentured to Hambleton by an indenture dated November 3, two days after the new constitution went into operation.\nUpon comparing the terms of this indenture . (which is claimed to have been executed under the laws of Maryland relating to negro apprentices) with those required by the law of Maryland in the indentures for the apprenticeship of white persons, the variance is manifest The petitioner, under this indenture, is not entitled to any education; a white apprentice must be taught reading, writing, and arithmetic. The petitioner is liable to be assigned and transferred at the will of the master to any person in the same county; the white apprentice is not so liable. The authority of the master over the petitioner is described in the law as a \u201cproperty and interest;\u201d no such description is applied to authority over a white apprentice. It is unnecessary to mention other particulars.\nSuch is the ease. I regret that I have been obliged to consider it without the benefit of any argument in support of the claim of the respondent to the writ. But I have considered it with care, and an earnest desire p) reach right conclusions. For the present,\u2019! shall restrict myself to a brief statement of these conclusions, without going into the grounds of them. The time does not allow more. The following propositions,' then, seem to me to be sound law, and they decide the ease:\n1. The first clause of the thirteenth amendment to the constitution of the United States interdicts slavery and involuntary servitude, except as a punishment for crime, and establishes freedom as the constitutional right of all persons in the United States.\n2. The alleged apprenticeship in the present case is involuntary servitude, within the meaning of these words in the amendment.\n3. If this were otherwise, the indenture set forth in the return does not contain important provisions for the security and benefit of the apprentice which are required by the laws of Maryland in indenture of white apprentices, and is, therefore, in contravention of that clause of the first section of the civil rights law enacted by congress on April 9, 1866, which assures to all citizens without regard to race.or color, \u201cfull and equal benefit of all laws and proceedings for the security of persons and property as is enjoyed by white citizens.\u201d\n4. This law having been enacted under the second clause of the thirteenth amendment, in enforcement of the first- clause of the same amendment, is constitutional, and applies to all conditions prohibited by it, whether originating in transactions before or since its enactment.\n5. Colored persons equally with white persons are citizens of the United States.\nThe petitioner, therefore, must be discharged from restraint by the respondent.\nThe chief justice passed the following order: Ordered by the court, this loth day of October, A. D. 18GT, that Elizabeth Turner be discharged from the custody of Philemon T. Hambleton, upon the ground that the detention and restraint complained of is in violation of the constitution and laws of the United States; and it is further ordered that the costs of this proceeding be paid by the petitioner.",
+        "type": "majority",
+        "author": "CHASE, Circuit Justice."
+      }
+    ],
+    "attorneys": [
+      "Mr. Stockbridge and Nathan M. Pusey, for petitioner."
+    ],
+    "corrections": "",
+    "head_matter": "Case No. 14,247.\nIn re TURNER.\n[1 Abb. U. S. 84; Chase. 157; 6 Int. Rev. Rec. 147; 1 Am. Law T. Rep. U. S. Cts. 7.]\nCircuit Court, D. Maryland.\nOct. 13, 1867.\nConstitutional Law \u2014 Civil Rights Bill \u2014 Ap-pbenticeship \u2014 Negro.\n1. An indenture purporting to bind a child of negro descent apprentice, which does not contain important provisions for the security and benefit of the apprentice, which are required by the general laws of the state in indentures of white apprentices, is void, under section 1 of the civil rights bill of 1866 [14 Stat. 27].\n[Cited in Slaughter House Cases, 16 Wall. (83 U. S.) 69.]\n2. The civil rights bill of 1866 is constitutional, and applies to all conditions prohibited by it. whether originating in transactions before or since its enactment.\n3. Colored persons, equally with white persons, are citizens of the United States. So held, of one who was formerly held as a slave, and was emancipated in the general abolition of slavery throughout the state, accomplished by a new state constitution.\nHearing upon a writ of habeas corpus. The petition in this case was preferred in behalf of Elizabeth Turner, by her next friend, Charles Henry Minoky. It alleged that Elizabeth Turner was the daughter of Elizabeth Minoky, formerly Elizabeth Turner; and that she was restrained of her liberty, and held in custody by Philemon T. Hambleton, of Saint Michael\u2019s, Talbot county. Maryland, in violation of the constitution and laws of the United States. The petition further showed that this restraint was claimed and exercised by virtue of certain alleged indentures of apprenticeship; but alleged that these indentures were not made in accordance with the laws of the state of Maryland, as applicable to the binding of white children; and, in particular, .that at the time of making the alleged indentures of apprenticeship the mother of the petitioner was able, ready, and willing to support her; that the petitioner was not summoned to appear before the orphans\u2019 court of Talbot county on the day of making the said alleged indentures of apprenticeship; and that Hambleton, as master, was not bound by the alleged indentures of apprenticeship to give the petitioner any education, in reading, writing, and arithmetic; all of which requirements are made necessary by the laws of the state of Maryland in the case of the binding of white children. [The petition' was filed September 20, and endorsed \u201cWrit granted as prayed, returnable October 15. 1807.\u201d Signed. S. P. Chase, Chief Justice of the United States.]\nThe respondent, P. T. Hambleton-. made the following return to the writ: \u201cIn obedience to the command of the within writ, I herewith produce the body of Elizabeth Turner, together with a copy of the indenture of apprenticeship, showing the cause of her capture and detention, and respectfully await the action of your honor.\u201d The indentures of apprenticeship filed by the respondent, provided that Elizabeth Turner shall be taught the art or calling of a house servant; and that the master shall provide said apprentice with food, clothing, lodging, and other necessaries, and shall pay to Bet-sey Turner, her mother, ten dollars at the end of her sixteenth year, twelve dollars and fifty cents at another period, and fifteen dollars to the girl at the end of her term of service, on the 18th of October, 1874, she having been born October 18, 1850. They recited that the child was apprenticed \u201cby the consent of her mother, present in court,\u201d on November 3. 1804. They provided that in the event of the death of her mother the wages should be paid to the child. It further appeared, on the argument, that the child and her mother were formerly held as his slaves by the respondent. They were emancipated by the new constitution of the state, which took effect November 1, 1804.\n[Slavery had existed by the common law of Maryland since its first settlement, and under its later state constitutions, the general assembly had been prohibited from passing la\u2019ws interfering with it. _ So the laws and institutions of that state continued until 1S04, when a convention was held to frame a new constitution, which was done. A clause in the new instrument abolished slavery in Maryland, and prohibited its future existence or introduction. -This constitution was submitted to the people for ratification by popular vote, which being had. it appeared that a majority of the votes cast at the regular voting places was against the adoption of it, but by counting certain votes returned as cast in' their camps, \u25a0 some of which were not in Maryland, by certain Maryland troops then engaged in the armies of the United States in the Civil War a majority of votes appeared to have been in favor of the ratification of it. The constitution was thereupon declared by proclamation of the then governor to have been adopted, and was put in operation.]\nThe child was bound apprentice to the respondent, November 3, 1804, two days after she became free; and the indentures were made in pursuance of a general law of the state regulating the apprenticing of children previously held as slaves, and differing in many provisions from the law governing the apprenticing of white children.\nMr. Stockbridge and Nathan M. Pusey, for petitioner.\n[The law of congress, called the \u201cCivil Rights Bill,\" was passed since the child was indentured (April 9, 1866], and everybody told him that the law did not interfere with this ease.\n[Mr. Stockbridge, for the petitioner, said the return made to the writ does not traverse any of the allegations of the petition. It was manifest upon the face of the paper that the allegations were true, and that the law of the state has not been complied with. The petition and return disposes of the whole case.\n[The Chief Justice: State the points upon which you claim a discharge.\n[Mr. Stockbridge then read the law relating to white apprentices, to show that its various provisions had not been complied with in the indentures in this case. Under the law of congress, he said, there can be no distinction between blacks and whites, and therefore the law relating to white apprentices only is applicable. The chief justice said he desired that the whole case should be fully discussed, and would prefer that the respondent should be represented by counsel. The questions in the case, said the chief justice, are: Is this indenture in conformity with the general law of the state? Is said general law consistent with the act of congress to protect the colored people in their civil rights? Does said act of congress apply to this case? Was the passage of said act a constitutional exercise of the power of congress? The court inquired of the\" respondent if he desired to retain the girl, and, if so. if he had not better procure counsel?\n[The respondent said he wished to retain the girl, but he did not feel sufficient inter\u25a0est in tbe case to spend any money on it. He was satisfied to leave the ease with the -court. The counsel for petitioner then proceeded to argue the questions in the case. Mr. Stockbridge said the sort of apprenticeship adopted in Maryland was an evasion of the constitutional amendment abolishing slavery and involuntary servitude, and the constitution by its own powers executes itself. The civil rights bill was passed to remedy existing wrongs, and was designed to extinguish all existing institutions, and divers existing rights to hold persons to slavery in any form. Although the indentures were made in 18(34. and the law was passed in 1866, it was retroactive to that extent that it would reach this case. It was not a law impairing the obligation of contracts, although there is no prohibition upon the power of congress to pass such a law. Congress is itself the judge of its power to pass such a law. and is alone the judge of the existing necessity for it. The decision of this case would affect the condition of thousands of colored minors whose term of \u25a0 slavery had been protracted from five to ten years by this illegal mode of apprenticing them. He quoted Chief Justice Marshall, in McCulloch v. Maryland, 4 Wheat. [17 U. S.] 316, on the powers of congress, and other authorities, and discussed -other points of the case.]\nThe respondent appeared on the hearing. in person, and stated that he desired simply to submit the case to the judgment of the court. The chief justice said that the questions in the case were so grave and important that he should prefer to be advised by the argument of counsel on the part of the claimant. He would adjourn the court until next day at nine o\u2019clock, in order to give the claimant or any person interested in the decision of the case an opportunity to appear. If no person appeared he would then dispose of the case. The child was retained in the custody of the court until the next day, when the following opinion was filed-\n[Prom 0 Int. Itev. Kec. 147.]\n[Prom Chime. 157.)\n[From (! Int. Rev. Rec. 147.]\n[From 0 Int. Rev. Rec. 147.]"
+  },
+  "file_name": "0337-01",
+  "first_page_order": 339,
+  "last_page_order": 342
+}

@@ -1,0 +1,359 @@
+Opinions on minors, parents and families, mainly of the California courts.
+Files ending in .json are Caselaw Access Project records (Harvard Law School Library, https://static.case.law/), unchanged.
+Downloaded 2026-12-30.
+
+adoption-of-kelsey-s-1-cal-4th-816.json
+    Adoption of Kelsey S. (1992) 1 Cal.4th 816
+    https://static.case.law/cal-4th/1/cases/0816-01.json
+    SHA-256 495b32efebe5091507a57076e481a8978f51714dbd8054ee023ce7fefda9cade
+aetna-life-v-iac-175-cal-91.json
+    Aetna Life Insurance Co. v. Industrial Accident Commission (1917) 175 Cal. 91
+    https://static.case.law/cal/175/cases/0091-01.json
+    SHA-256 e19371f7e161333e1e93620da8c3e5392a76c537fd8657e2e3a13b542e56c631
+american-academy-of-pediatrics-v-lungren-16-cal-4th-307.json
+    American Academy of Pediatrics v. Lungren (1997) 16 Cal.4th 307
+    https://static.case.law/cal-4th/16/cases/0307-01.json
+    SHA-256 ced350be6501fdc8eafaaf57f48d0c2d72848465e7e10fb5029d265a90d62026
+armstrong-v-armstrong-15-cal-3d-942.json
+    Armstrong v. Armstrong (1976) 15 Cal.3d 942
+    https://static.case.law/cal-3d/15/cases/0942-01.json
+    SHA-256 c5480b9a5e298bb28a2099dddd1551d521a8bfb4725557b98f3d1141df76787c
+baxter-v-superior-court-19-cal-3d-461.json
+    Baxter v. Superior Court (1977) 19 Cal.3d 461
+    https://static.case.law/cal-3d/19/cases/0461-01.json
+    SHA-256 6c31e7604b73cb4e698a61a1882432bc7568677024e47276cf5b2df8a5feff42
+berg-v-traylor-148-cal-app-4th-809.json
+    Berg v. Traylor (2007) 148 Cal.App.4th 809
+    https://static.case.law/cal-app-4th/148/cases/0809-01.json
+    SHA-256 c3c6105c26dc525347e0d6ea921e8e1d88b48dd8cb7bd738e80fbaf7e1eb7114
+brenham-v-story-39-cal-179.json
+    Brenham v. Story (1870) 39 Cal. 179
+    https://static.case.law/cal/39/cases/0179-01.json
+    SHA-256 cba2e3bedfa7d854d45533547715c20f5471c3cc854289b6f35e05287425d91e
+burnand-v-irigoyen-30-cal-2d-861.json
+    Burnand v. Irigoyen (1947) 30 Cal.2d 861
+    https://static.case.law/cal-2d/30/cases/0861-01.json
+    SHA-256 3b3a704798b6a6e0204d4a09debd424c8575da5f8f96d1ab881f161251538de1
+city-of-hope-v-genentech-43-cal-4th-375.json
+    City of Hope National Medical Center v. Genentech, Inc. (2008) 43 Cal.4th 375
+    https://static.case.law/cal-4th/43/cases/0375-01.json
+    SHA-256 ce66f62821bb68dba0e1b4345562fb833ff62ee4ae843379f9b093c70910c94a
+committee-on-childrens-television-35-cal-3d-197.json
+    Committee on Children's Television, Inc. v. General Foods Corp. (1983) 35 Cal.3d 197
+    https://static.case.law/cal-3d/35/cases/0197-01.json
+    SHA-256 2fd9e1095750d17c69ac2195410e4db984acdf5a298e4f4909dc0a6f5fd9bd94
+county-of-alameda-v-kaiser-238-cal-app-2d-815.json
+    County of Alameda v. Kaiser (1965) 238 Cal.App.2d 815
+    https://static.case.law/cal-app-2d/238/cases/0815-01.json
+    SHA-256 a6ede3ec75a56de0d74c14763d85986e80dc8e803c9add81667f2efcb4cfbc28
+county-of-san-diego-v-sierra-217-cal-app-3d-126.json
+    County of San Diego v. Sierra (1990) 217 Cal.App.3d 126
+    https://static.case.law/cal-app-3d/217/cases/0126-01.json
+    SHA-256 4228a67f60f381f680b36237df9ea9647ee65ac4d91fa341cb31ad2a84afe26c
+county-of-san-luis-obispo-v-nathaniel-j-50-cal-app-4th-842.json
+    County of San Luis Obispo v. Nathaniel J. (1996) 50 Cal.App.4th 842
+    https://static.case.law/cal-app-4th/50/cases/0842-01.json
+    SHA-256 a479ba1d70ed3e8c02c15ea6f730eda5b53fb481bfdc316baa18fd035e037fa7
+county-of-shasta-v-caruthers-31-cal-app-4th-1838.json
+    County of Shasta v. Caruthers (1995) 31 Cal.App.4th 1838
+    https://static.case.law/cal-app-4th/31/cases/1838-01.json
+    SHA-256 3cb48fa41ff69b426a51c6c5225c199a9e7468d0ed9ebcdf26e0398d73c2ddaf
+county-of-ventura-v-gonzales-88-cal-app-4th-1120.json
+    County of Ventura v. Gonzales (2001) 88 Cal.App.4th 1120
+    https://static.case.law/cal-app-4th/88/cases/1120-01.json
+    SHA-256 256e91cd04ca3b281c1b663b4b62ec3e7bdae12a8e1eb111a98acb432c04ac25
+cynthia-d-v-superior-court-5-cal-4th-242.json
+    Cynthia D. v. Superior Court (1993) 5 Cal.4th 242
+    https://static.case.law/cal-4th/5/cases/0242-01.json
+    SHA-256 03b9ecbd967b86da516bd168602e3d741f0957f66c2a1ad0c99b62b024cb3b83
+dawn-d-v-superior-court-17-cal-4th-932.json
+    Dawn D. v. Superior Court (1998) 17 Cal.4th 932
+    https://static.case.law/cal-4th/17/cases/0932-01.json
+    SHA-256 b51788f6a3dab4fff4c69c99866b58eace7c16b9e72e481b4c15cd0850ba4b40
+donkin-v-donkin-58-cal-4th-412.json
+    Donkin v. Donkin (2013) 58 Cal.4th 412
+    https://static.case.law/cal-4th/58/cases/0412-01.json
+    SHA-256 174d0803eb64420e358f09ecd9aed9305bb459791f6ccb58e27a0da2cdfdc17c
+doyle-v-giuliucci-62-cal-2d-606.json
+    Doyle v. Giuliucci (1965) 62 Cal.2d 606, 609–610
+    https://static.case.law/cal-2d/62/cases/0606-01.json
+    SHA-256 3f81beb28b2a5298829c45a6bc69432efdedec672e03144ab5b587538a9a0895
+elisa-b-v-superior-court-37-cal-4th-108.json
+    Elisa B. v. Superior Court (2005) 37 Cal.4th 108
+    https://static.case.law/cal-4th/37/cases/0108-01.json
+    SHA-256 b15135a0cc8621b3913527e62c68000e1d15847bb2342eae06f7df5ab6ae9d46
+emery-v-emery-45-cal-2d-421.json
+    Emery v. Emery (1955) 45 Cal.2d 421, 432
+    https://static.case.law/cal-2d/45/cases/0421-01.json
+    SHA-256 1164411c7bdbfb29726f124c5ccc79f0af1ad15fd17d1b8deab790422f7f9fce
+estate-of-ashlock-F078083.txt
+    Estate of Ashlock (2020) 45 Cal.App.5th 1066
+    https://www.courts.ca.gov/opinions/archive/F078083.PDF
+    text made with pdftotext -layout (Poppler); SHA-256 of the PDF 88ff14fb95035050eb93d71cd1cc92f691166f4e4872a60261d443676bd8da5d
+    SHA-256 274797cf1db7d50979005e0081dd08182adb105236cc376d7c3c8103da03268a
+estate-of-ceas-134-cal-114.json
+    In re Estate of Ceas (1901) 134 Cal. 114
+    https://static.case.law/cal/134/cases/0114-01.json
+    SHA-256 07e532c54c43d77b19ebb97147c26f3707f9e9ba077ce171393e56e27700e0ca
+estate-of-ford-32-cal-4th-160.json
+    Estate of Ford (2004) 32 Cal.4th 160
+    https://static.case.law/cal-4th/32/cases/0160-01.json
+    SHA-256 84ba4ed70a48bceab2df1a94aaddfb5fa426175afda49a53c0b5c24a497d34c9
+estate-of-harootenian-38-cal-2d-242.json
+    In re Estate of Harootenian (1951) 38 Cal.2d 242
+    https://static.case.law/cal-2d/38/cases/0242-01.json
+    SHA-256 c50d3fdb589fbed805cbb62db112522401d1b60c27706dc7ea4e4c3e104f53a2
+estate-of-yano-188-cal-645.json
+    Estate of Yano (1922) 188 Cal. 645, 649
+    https://static.case.law/cal/188/cases/0645-01.json
+    SHA-256 a1ca13ec7f3b12660fd7b83de7a89f99a1f7cac676295b028ba205eb25f8c545
+estates-of-beisel-110-cal-267.json
+    In re Estates of Beisel (1895) 110 Cal. 267
+    https://static.case.law/cal/110/cases/0267-01.json
+    SHA-256 5ab3dafb03338cccec311f34e8d867ecfd3cf559628fa536b93acbaafb5223d1
+federal-mutual-v-iac-195-cal-283.json
+    Federal Mutual Liability Insurance Co. v. Industrial Accident Commission (1925) 195 Cal. 283
+    https://static.case.law/cal/195/cases/0283-01.json
+    SHA-256 8d40b72a71f1c44ef269ea78163b05478597ed799c497e108aca2761dfc0a18c
+gibson-v-gibson-3-cal-3d-914.json
+    Gibson v. Gibson (1971) 3 Cal.3d 914
+    https://static.case.law/cal-3d/3/cases/0914-01.json
+    SHA-256 14dfe437eaf0084e993c889cd5fa58d595c18cbc01636c93b917b2d809682248
+hill-v-ncaa-7-cal-4th-1.json
+    Hill v. National Collegiate Athletic Assn. (1994) 7 Cal.4th 1
+    https://static.case.law/cal-4th/7/cases/0001-01.json
+    SHA-256 432ded952ec42670627f675e17beda90ba3807c4d22b7c03d03d54f0fd5bb7e8
+hohe-v-san-diego-unified-224-cal-app-3d-1559.json
+    Hohe v. San Diego Unified School Dist. (1990) 224 Cal.App.3d 1559, 1565
+    https://static.case.law/cal-app-3d/224/cases/1559-01.json
+    SHA-256 5252715746ce5aa35a898101103833cc1eb83cca523c8048226cda78dccdd9c2
+hoover-reynolds-v-superior-court-50-cal-app-4th-1273.json
+    Hoover-Reynolds v. Superior Court (1996) 50 Cal.App.4th 1273
+    https://static.case.law/cal-app-4th/50/cases/1273-01.json
+    SHA-256 808331cac0a73f39bc8cc2d73dbee87353de15532279d8adabc18827c15b7baa
+in-re-angelia-p-28-cal-3d-908.json
+    In re Angelia P. (1981) 28 Cal.3d 908
+    https://static.case.law/cal-3d/28/cases/0908-01.json
+    SHA-256 eadf8ed1f7ecd3360cc66e40aa6849eb1d538b174133f7e24ca3ccabf9674cfa
+in-re-ann-s-45-cal-4th-1110.json
+    In re Ann S. (2009) 45 Cal.4th 1110
+    https://static.case.law/cal-4th/45/cases/1110-01.json
+    SHA-256 e713dcf3c8499425bac051647796c78eee98e65aa41d67833793308bea1e4d83
+in-re-b-g-11-cal-3d-679.json
+    In re B. G. (1974) 11 Cal.3d 679
+    https://static.case.law/cal-3d/11/cases/0679-01.json
+    SHA-256 e331fc9ff9d24f77f5b471992128dcb7cc15bb4edc1172a0960e0bb22abfe93d
+in-re-carboni-46-cal-app-2d-605.json
+    In re Carboni (1941) 46 Cal.App.2d 605, 613
+    https://static.case.law/cal-app-2d/46/cases/0605-01.json
+    SHA-256 84b69e57ab3e510864c09fd5a32677ddfd5c767c2acd4011350068fdf9810cb1
+in-re-jasmon-o-8-cal-4th-398.json
+    In re Jasmon O. (1994) 8 Cal.4th 398
+    https://static.case.law/cal-4th/8/cases/0398-01.json
+    SHA-256 51717ae327d58648f749b4f348ff7bcabad0f80c278987b8c4c61f47da475942
+in-re-keck-100-cal-app-513.json
+    In re Guardianship of Keck (1929) 100 Cal.App. 513 (Keck v. Keck)
+    https://static.case.law/cal-app/100/cases/0513-01.json
+    SHA-256 ec31924fe5d319d7168ff2cb4252e448c879a927c6770c358aff6f1e38d87601
+in-re-marilyn-h-5-cal-4th-295.json
+    In re Marilyn H. (1993) 5 Cal.4th 295
+    https://static.case.law/cal-4th/5/cases/0295-01.json
+    SHA-256 d7cdfc065b59251964abf9d80d11de137966fe79938b5820ae1a1b740043d302
+in-re-marriage-of-ayo-190-cal-app-3d-442.json
+    In re Marriage of Ayo (1987) 190 Cal.App.3d 442
+    https://static.case.law/cal-app-3d/190/cases/0442-01.json
+    SHA-256 09ceeeeccc8bcf7712c3f8ad828837e9e307e1a147bc31183dd1beef95a8f115
+in-re-marriage-of-buzzanca-61-cal-app-4th-1410.json
+    In re Marriage of Buzzanca (1998) 61 Cal.App.4th 1410
+    https://static.case.law/cal-app-4th/61/cases/1410-01.json
+    SHA-256 25019d9afb5d724d4bb86be034351f0499f1795e115d4122b2bdfde96fddba11
+in-re-marriage-of-cheriton-92-cal-app-4th-269.json
+    In re Marriage of Cheriton (2001) 92 Cal.App.4th 269
+    https://static.case.law/cal-app-4th/92/cases/0269-01.json
+    SHA-256 e30e020bd1fc1363b7306e54205b021b5ee620e6af9771c4af1d69eaf6006d1f
+in-re-marriage-of-comer-14-cal-4th-504.json
+    In re Marriage of Comer (1996) 14 Cal.4th 504
+    https://static.case.law/cal-4th/14/cases/0504-01.json
+    SHA-256 36db8e6dcc25ec13bebbee0a597d5d1eddfdc30d280c5114583cb8a9682cd080
+in-re-marriage-of-damico-7-cal-4th-673.json
+    In re Marriage of Damico (1994) 7 Cal.4th 673
+    https://static.case.law/cal-4th/7/cases/0673-01.json
+    SHA-256 0b1ef838d672cb5876cd15725a6122778bf8139defa8f4ae5e2bc9059c8a89a5
+in-re-marriage-of-dick-15-cal-app-4th-144.json
+    In re Marriage of Dick (1993) 15 Cal.App.4th 144
+    https://static.case.law/cal-app-4th/15/cases/0144-01.json
+    SHA-256 142b5fcd84e77af7b1ebe5ac8d03b2fc582baf903747209a2e4c005ee188a3e9
+in-re-marriage-of-dunmore-83-cal-app-4th-1.json
+    In re Marriage of Dunmore (2000) 83 Cal.App.4th 1
+    https://static.case.law/cal-app-4th/83/cases/0001-01.json
+    SHA-256 cb373e2d62db2e740bccc7d682e013264a0565cf692e2634e5c59c8a0f0d124f
+in-re-marriage-of-goodarzirad-185-cal-app-3d-1020.json
+    In re Marriage of Goodarzirad (1986) 185 Cal.App.3d 1020
+    https://static.case.law/cal-app-3d/185/cases/1020-01.json
+    SHA-256 d14d6a4651cd82834a3e96e6c415a9df24670f705df157db9526663754634030
+in-re-marriage-of-jackson-136-cal-app-4th-980.json
+    In re Marriage of Jackson (2006) 136 Cal.App.4th 980
+    https://static.case.law/cal-app-4th/136/cases/0980-01.json
+    SHA-256 cc93749e24be3d6dcb0fc3870a449aba3c2d54cb2df082212ee7f6c23f14c8fb
+in-re-nicholas-h-28-cal-4th-56.json
+    In re Nicholas H. (2002) 28 Cal.4th 56
+    https://static.case.law/cal-4th/28/cases/0056-01.json
+    SHA-256 395ef2d05a1040d0d7be49e6b1e135c30d65308dc9a3c27cf9753db48c976982
+in-re-roger-s-19-cal-3d-921.json
+    In re Roger S. (1977) 19 Cal.3d 921
+    https://static.case.law/cal-3d/19/cases/0921-01.json
+    SHA-256 0bb05de1a65a265fb6e2bf196425a12b9d3ddd4a239147005b227517069378d8
+in-re-scott-k-24-cal-3d-395.json
+    In re Scott K. (1979) 24 Cal.3d 395
+    https://static.case.law/cal-3d/24/cases/0395-01.json
+    SHA-256 80a742ace392ee6e26106d325de9f7e5defa6d9643c2a6f25b426ca0ed4edf0f
+j-r-v-electronic-arts-E080414.txt
+    J.R. v. Electronic Arts Inc. (2024) 98 Cal.App.5th 1107
+    https://www.courts.ca.gov/opinions/archive/E080414.PDF
+    text made with pdftotext -layout (Poppler); SHA-256 of the PDF bbc6d70a2968d20b7ca146e01a05e5937eb99ac5b64b51eb035b90b9cac8baa9
+    SHA-256 2b05bcd75e1058e165db2dd7c9170bdf0210b72d2dbfcc16ff933eb7df908c55
+johnson-v-calvert-5-cal-4th-84.json
+    Johnson v. Calvert (1993) 5 Cal.4th 84
+    https://static.case.law/cal-4th/5/cases/0084-01.json
+    SHA-256 7fb7b7256d6fcf3d75e352139fddd665c8456c8dff2a5c534f0a62a0469b237a
+johnson-v-clark-7-cal-2d-529.json
+    Johnson v. Clark (1936) 7 Cal.2d 529
+    https://static.case.law/cal-2d/7/cases/0529-01.json
+    SHA-256 8c232b128f6ac4a73c8dc94e87b7f8c4dfd19440ea820537294889f0f553c5e2
+keeler-v-superior-court-2-cal-3d-619.json
+    Keeler v. Superior Court (1970) 2 Cal.3d 619
+    https://static.case.law/cal-3d/2/cases/0619-01.json
+    SHA-256 98dbfd8d384f9c58d2baf6d6c5cea694b730d5d7f340d4b13dc1d4c1463505c7
+kendall-v-miller-9-cal-591.json
+    Kendall v. Miller (1858) 9 Cal. 591
+    https://static.case.law/cal/9/cases/0591-01.json
+    SHA-256 553d8a9509b55809d15dd6d42b49634d66099bd1d789d282db5f3b0036083df6
+km-v-eg-37-cal-4th-130.json
+    K. M. v. E. G. (2005) 37 Cal.4th 130
+    https://static.case.law/cal-4th/37/cases/0130-01.json
+    SHA-256 21cb02f9ba7e9f809b8e707c5dd4a693b834fb987550af228b9d1779a94a0a9e
+kristine-h-v-lisa-r-37-cal-4th-156.json
+    Kristine H. v. Lisa R. (2005) 37 Cal.4th 156
+    https://static.case.law/cal-4th/37/cases/0156-01.json
+    SHA-256 41f054e1a462e61ad81c89b20e6beff9e482daff403f0e8d362c60597b8bd479
+kristine-m-v-david-p-135-cal-app-4th-783.json
+    Kristine M. v. David P. (2006) 135 Cal.App.4th 783
+    https://static.case.law/cal-app-4th/135/cases/0783-01.json
+    SHA-256 e3f43eb1d20a1cb702a873debe33317e778ea59f00c27bfbb44f92dbcb4fd4c8
+lakenan-v-lakenan-256-cal-app-2d-615.json
+    Lakenan v. Lakenan (1967) 256 Cal.App.2d 615
+    https://static.case.law/cal-app-2d/256/cases/0615-01.json
+    SHA-256 e38d7fdf9b16d8483cf3803125407bb47acb83dff95d063122fd64bd57493428
+lewis-v-lewis-174-cal-336.json
+    Lewis v. Lewis (1917) 174 Cal. 336
+    https://static.case.law/cal/174/cases/0336-01.json
+    SHA-256 b4378ce977b85a00d392d0e2967ae5bc73d99e9ae2188bbefaf94ad0115deae8
+macchi-v-la-rocca-54-cal-app-98.json
+    Macchi v. La Rocca (1921) 54 Cal.App. 98
+    https://static.case.law/cal-app/54/cases/0098-01.json
+    SHA-256 28024a9379e0550ec708241b607ed1abd8f6e68ac9fb5daca3909f2e64985a91
+marriage-of-perry-58-cal-app-4th-1104.json
+    In re Marriage of Perry (1997) 58 Cal.App.4th 1104
+    https://static.case.law/cal-app-4th/58/cases/1104-01.json
+    SHA-256 918603d7305b5d0eb6c1fb29fbfc6a5305171596cefc96bb9a5745db531b68a0
+marriage-of-utigard-126-cal-app-3d-133.json
+    In re Marriage of Utigard (1981) 126 Cal.App.3d 133
+    https://static.case.law/cal-app-3d/126/cases/0133-01.json
+    SHA-256 832e100f23428ab4bffc73e06661bc6ef68b964069664535e47c3ae04c20639c
+mcmurray-v-sivertsen-28-cal-app-2d-541.json
+    McMurray v. Sivertsen (1938) 28 Cal.App.2d 541
+    https://static.case.law/cal-app-2d/28/cases/0541-01.json
+    SHA-256 b51da331e7248273e1981e2db4dc0c4fe1e3966a31ae2a0dd2fc6a96e7f89ff1
+morgan-v-morgan-220-cal-app-2d-665.json
+    Morgan v. Morgan (1963) 220 Cal.App.2d 665
+    https://static.case.law/cal-app-2d/220/cases/0665-01.json
+    SHA-256 639ca520bc343db7eb7d4ba838e897fa3927f702d47c160df35f6233c6fafea8
+moss-v-superior-court-17-cal-4th-396.json
+    Moss v. Superior Court (1998) 17 Cal.4th 396
+    https://static.case.law/cal-4th/17/cases/0396-01.json
+    SHA-256 c2e20caba7eee44de3bd42ebbbec58ceb0019a0a2a02ae633812a68483247f59
+myers-v-harrington-70-cal-app-680.json
+    Myers v. Harrington (1925) 70 Cal.App. 680
+    https://static.case.law/cal-app/70/cases/0680-01.json
+    SHA-256 b66f8e5c2e35ce44215d78dde5078c3aba3a87c3288af23aa304cfb35db2f887
+newman-v-burwell-216-cal-608.json
+    Newman v. Burwell (1932) 216 Cal. 608
+    https://static.case.law/cal/216/cases/0608-01.json
+    SHA-256 6b788db41825364dcc4b3cbc9beba0c7c8c06bdd0e1331d1bfbddc92cfebe281
+olson-v-toy-46-cal-app-4th-818.json
+    Olson v. Toy (1996) 46 Cal.App.4th 818
+    https://static.case.law/cal-app-4th/46/cases/0818-01.json
+    SHA-256 5289b82442ab23593ca9e1f84e4288df0f076a316dc628c02e000a39067ed901
+people-v-davis-7-cal-4th-797.json
+    People v. Davis (1994) 7 Cal.4th 797
+    https://static.case.law/cal-4th/7/cases/0797-01.json
+    SHA-256 47bf9bc9abbcca8294c64c886289481bd1d173bec769dbcaaaf963b1dca246e1
+people-v-sorensen-68-cal-2d-280.json
+    People v. Sorensen (1968) 68 Cal.2d 280
+    https://static.case.law/cal-2d/68/cases/0280-01.json
+    SHA-256 954dedb670af4f9ad25fb8f1e13241a9d2cc08181f4b41e19e3a04cc833c7755
+prince-v-massachusetts-321-us-158.json
+    Prince v. Massachusetts (1944) 321 U.S. 158
+    https://static.case.law/us/321/cases/0158-01.json
+    SHA-256 183bd1941e287ee828a3fbba92359600ee30f005332ac3f115b7a627c8aeeae4
+richelle-l-v-archbishop-106-cal-app-4th-257.json
+    Richelle L. v. Roman Catholic Archbishop (2003) 106 Cal.App.4th 257
+    https://static.case.law/cal-app-4th/106/cases/0257-01.json
+    SHA-256 622f5daa8971e4598778ac6a67749c8a58460b6ef5f00595d8073599f0680439
+ringwalt-v-bank-of-america-3-cal-2d-680.json
+    Ringwalt v. Bank of America National Trust & Savings Assn. (1935) 3 Cal.2d 680
+    https://static.case.law/cal-2d/3/cases/0680-01.json
+    SHA-256 1041491775cce97a8c2efb9b64f2ecdb77d7776b74fa0e6393b68b3527d697f3
+safai-v-safai-164-cal-app-4th-233.json
+    Safai v. Safai (2008) 164 Cal.App.4th 233
+    https://static.case.law/cal-app-4th/164/cases/0233-01.json
+    SHA-256 ea4df226f110b30b640558303933de193a390a786d901e23944d6a6f7d6b6397
+selfridge-v-paxton-145-cal-713.json
+    Selfridge v. Paxton (1905) 145 Cal. 713
+    https://static.case.law/cal/145/cases/0713-01.json
+    SHA-256 0c944cf64da0428747c5691c353d86cbeef57ba2fc0e71df66527ea986c5bf87
+sharon-s-v-superior-court-31-cal-4th-417.json
+    Sharon S. v. Superior Court (2003) 31 Cal.4th 417
+    https://static.case.law/cal-4th/31/cases/0417-01.json
+    SHA-256 c8eb62a9105f59460cd3d9378eca5a9fe4bbdcc10c8f186569cfbe4d28579792
+sohler-v-sohler-135-cal-323.json
+    Sohler v. Sohler (1902) 135 Cal. 323
+    https://static.case.law/cal/135/cases/0323-01.json
+    SHA-256 7be6f88b1ff5a659d272a37a7c9bb6c920959711f41cc561746379a6cdcfd5c9
+stull-v-benedict-10-cal-app-619.json
+    Stull v. Benedict (1909) 10 Cal.App. 619
+    https://static.case.law/cal-app/10/cases/0619-01.json
+    SHA-256 1b47f0996ab9616ac427337adfc5ba99222aae72c93326c314c294ef76b5662b
+sulzberger-v-sulzberger-50-cal-385.json
+    Sulzberger v. Sulzberger (1875) 50 Cal. 385
+    https://static.case.law/cal/50/cases/0385-01.json
+    SHA-256 b927d0731c31d64a0c7a812faee6a1f7e55be46eb2fac0a4c51e9bd4a2ba7768
+swartz-v-hazlett-8-cal-118.json
+    Swartz v. Hazlett (1857) 8 Cal. 118
+    https://static.case.law/cal/8/cases/0118-01.json
+    SHA-256 705cece94454f971dc663e94d545263407c4b2f528158874c51f6d15d564295c
+taylor-v-george-34-cal-2d-552.json
+    Taylor v. George (1949) 34 Cal.2d 552
+    https://static.case.law/cal-2d/34/cases/0552-01.json
+    SHA-256 c411c12a817db0f9c1da9ff5e001a5cca5d7b1df16bec78bd1301653a878bd05
+troxel-v-granville-530-us-57.json
+    Troxel v. Granville (2000) 530 U.S. 57
+    https://static.case.law/us/530/cases/0057-01.json
+    SHA-256 7903faa9c5e854a71498e1904be900d15e8c5be4882bb9dd2c458d3612d512b1
+vai-v-bank-of-america-56-cal-2d-329.json
+    Vai v. Bank of America National Trust & Savings Assn. (1961) 56 Cal.2d 329
+    https://static.case.law/cal-2d/56/cases/0329-01.json
+    SHA-256 2ed370428a89cad6dc357c48936b1c8fdda38f1b8e10464e743e70928f549314
+wisconsin-v-yoder-406-us-205.json
+    Wisconsin v. Yoder (1972) 406 U.S. 205
+    https://static.case.law/us/406/cases/0205-01.json
+    SHA-256 2552109a6a0808165057c2bbc10893fe3fa09b72655da7e875388cf91bfd577f
+
+Key v. Tyler, two opinions as posted by the Judicial Council of California. Text made with pdftotext -layout (Poppler 24.02.0).
+
+key-v-tyler-B283979M.pdf: Key v. Tyler (2019) 34 Cal.App.5th 505, Second Dist., Div. Two, No. B283979, filed 4/19/19, modified 5/7/19 (unmodified opinion attached), from https://www.courts.ca.gov/opinions/archive/B283979M.PDF
+key-v-tyler-B322246.pdf: Key v. Tyler (2024) 102 Cal.App.5th 365, Second Dist., Div. Two, No. B322246, filed 5/28/24, from https://www.courts.ca.gov/opinions/archive/B322246.PDF
+c94f2ca98baf1df7f7ea6e464ab10a07464d77bf075913e897444d4e0c6bb7d7  key-v-tyler-B283979M.pdf
+af9659088de66640c7145069e36bbd98dbb8c9a7782d85ede9853f39195b93ce  key-v-tyler-B322246.pdf
+563cb1036ebb2613663d6dec31415e76d3e553d6def4713794054bab3508af74  key-v-tyler-B283979M.txt
+84760d5359521e929aee2079617c8bba90799423876e03a2414022d8a1c70a8f  key-v-tyler-B322246.txt

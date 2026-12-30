@@ -1,0 +1,73 @@
+{
+  "id": 2295868,
+  "name": "KENDALL v. MILLER et al.",
+  "name_abbreviation": "Kendall v. Miller",
+  "decision_date": "1858",
+  "docket_number": "",
+  "first_page": "591",
+  "last_page": "593",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "9 Cal. 591"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "7 Cal. 268",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": 0
+    }
+  ],
+  "analysis": {
+    "cardinality": 256,
+    "char_count": 3625,
+    "ocr_confidence": 0.432,
+    "pagerank": {
+      "raw": 7.941078059372576e-07,
+      "percentile": 0.9731698643434424
+    },
+    "sha256": "25bd88f359e28cd0349d288244b06adf04b95c0b0cc81f6f56383063da89d91b",
+    "simhash": "1:3bc0fa2b5e06b952",
+    "word_count": 636
+  },
+  "last_updated": "2024-02-27T19:21:19.604426+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "KENDALL v. MILLER et al."
+    ],
+    "opinions": [
+      {
+        "text": "Burnett, J., delivered the opinion of the Court\u2014Terry, C. J., concurring.\nL. W. Sanders died, leaving a widow, and three children underage, the issue of the marriage. The widow afterwards intermarried with A. Husted, who used some of the property of the infant heirs. For the purpose of compensating the children, he conveyed to their mother, in trust for them, a certain proportionate interest in certain mining-claims. One of the children, having intermarried with McKay, united in a deed with her mother, conveying the property to the plaintiff. The defendants claimed under a subsequent sheriff's sale. The case was tried before the Court sitting as a jury; a nonsuit was entered, and the plaintiff appealed.\nIt is not necessary to the decision of this case, to determine whether the husband could convey the property to his wife, in trust, for the benefit of the children of the former marriage.\nBy the fifth section of the act for the appointment of guardians, (Wood\u2019s Digest, 427,) the father of the minor, if living\u2014 and, in case of his decease, the mother, while she remains unmarried\u2014being competent to transact their own business, shall be entitled to the guardianship of the minor. The guardianship mentioned by this section is that which is contemplated, and the duties and powers of which are prescribed by the act itself.\nThe guardianship by nature extends only to the custody of the person of the ward, and not to his property. But to entitle the guardian to manage the property of his ward, he must be duly appointed by some competent public authority. (2 Kent, 218 ; 6 Georgia Rep., 404.) So, guardianship by nurture extends only to the pier son, and determines when the infant arrives at the age of fourteen. (2 Kent, 221.)\nThe sale of the property by Mrs. Husted, conveyed no title to the purchaser. A guardian can not sell even the personal property of his ward without, an order of Court. (\u00a7 19.)\nThe interest of Mrs. McKay did not pass by the deed, as it was not properly acknowledged. There was no privy examination, and it was acknowledged before a justice of the peace, when it could only be acknowledged before a Justice of the Supremo Court, Judge of the District Court, County Judge, or notary public. (Wood\u2019s Digest, 488, \u00a7 6; Selover v. Russian Am. Com. Co., 7 Cal. 268.\nA married woman may, no doubt, execute a power of authority without her husband. (Reeves\u2019 Domestic Relations, 120.) But if she be a trustee for infants, she can not dispose of the trust-property, except by the order of the proper Court. The infants can not give a binding consent, and the Court is bound to protect their rights.\nWe see no error in the decision of the District Court, and the judgment is, therefore, affirmed.",
+        "type": "majority",
+        "author": "Burnett, J., delivered the opinion of the Court\u2014Terry, C. J., concurring."
+      }
+    ],
+    "attorneys": [
+      "Francis J. Dunn for Appellant.",
+      "W. S. Spear and R. H. Taylor for Respondents."
+    ],
+    "corrections": "",
+    "head_matter": "KENDALL v. MILLER et al.\nThe guardianship hy nature extends only to the custody of the person of the ward, and not to his property. To entitle the guardian to manage the property of his ward, he must be duly appointed by some competent public authority.\nA guardian can not sell even the personal property of his ward without an order of Court.\nIn the acknowledgment of a married woman to a deed, there must be a privy examination.\nA justice of the peace can not take and certify the acknowledgment of a mamed woman\u00bb It must be done by a Justice of the Supreme Court, Judge of a District Court, County Judge, or notary public.\nAppeal from the District Court of the Fourteenth Judicial District, County of Sierra.\nA statement of the facts, sufficient to understand the points decided, appears in the opinion of the Court.\nFrancis J. Dunn for Appellant.\nW. S. Spear and R. H. Taylor for Respondents."
+  },
+  "file_name": "0591-01",
+  "first_page_order": 605,
+  "last_page_order": 607
+}

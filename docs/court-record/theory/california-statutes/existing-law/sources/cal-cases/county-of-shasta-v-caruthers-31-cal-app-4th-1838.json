@@ -1,0 +1,249 @@
+{
+  "id": 1125805,
+  "name": "COUNTY OF SHASTA, Plaintiff and Appellant, v. TIMOTHY LEO CARUTHERS, Defendant and Respondent",
+  "name_abbreviation": "County of Shasta v. Caruthers",
+  "decision_date": "1995-02-03",
+  "docket_number": "No. C016683",
+  "first_page": "1838",
+  "last_page": "1850",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "31 Cal. App. 4th 1838"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "169 P.2d 442",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "74 Cal.App.2d 652",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        6044192
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/74/0652-01"
+      ]
+    },
+    {
+      "cite": "168 Cal.Rptr. 438",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "111 Cal.App.3d 234",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6043422
+      ],
+      "pin_cites": [
+        {
+          "page": "240"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/111/0234-01"
+      ]
+    },
+    {
+      "cite": "584 N.E.2d 533",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "pin_cites": [
+        {
+          "page": "535"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "165 Ill.Dec. 354",
+      "category": "reporters:state",
+      "reporter": "Ill. Dec.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "222 Ill.App.3d 1008",
+      "category": "reporters:state",
+      "reporter": "Ill. App. 3d",
+      "case_ids": [
+        5261862
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill-app-3d/222/1008-01"
+      ]
+    },
+    {
+      "cite": "447 N.W.2d 871",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.2d",
+      "case_ids": [
+        10606036
+      ],
+      "weight": 5,
+      "year": 1991,
+      "opinion_index": 0,
+      "case_paths": [
+        "/nw2d/447/0871-01"
+      ]
+    },
+    {
+      "cite": "154 Cal.Rptr. 87",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "91 Cal.App.3d 271",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4230481
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "277-278"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/91/0271-01"
+      ]
+    },
+    {
+      "cite": "626 N.E.2d 848",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "case_ids": [
+        10904824
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "852"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ne2d/626/0848-01"
+      ]
+    },
+    {
+      "cite": "183 P. 366",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1993,
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Cal.App. 131",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2044482
+      ],
+      "weight": 2,
+      "year": 1993,
+      "pin_cites": [
+        {
+          "page": "132"
+        },
+        {
+          "page": "132"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/42/0131-01"
+      ]
+    },
+    {
+      "cite": "129 Cal.Rptr. 8",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1919,
+      "opinion_index": 0
+    },
+    {
+      "cite": "57 Cal.App.3d 65",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4445080
+      ],
+      "weight": 2,
+      "year": 1919,
+      "pin_cites": [
+        {
+          "page": "69"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/57/0065-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 992,
+    "char_count": 26410,
+    "ocr_confidence": 0.901,
+    "pagerank": {
+      "raw": 1.967855538710913e-07,
+      "percentile": 0.7389338142880145
+    },
+    "sha256": "e6ed787155c68f08999fcfc5ff5eed6f25c8a3483660c4964bee7772ab63b909",
+    "simhash": "1:14f7ff6732c08ab8",
+    "word_count": 4315
+  },
+  "last_updated": "2024-02-27T21:47:44.045624+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "COUNTY OF SHASTA, Plaintiff and Appellant, v. TIMOTHY LEO CARUTHERS, Defendant and Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nPUGLIA, P. J.\nThis appeal presents the question whether an alleged father can \u201cbuy out\u201d his duty to support his minor child by a \u201csettlement\u201d with the child\u2019s mother. Defendant, the alleged father, paid Regina Todrzak, the mother, $15,000 in consideration for which Regina signed a covenant not to sue and dismissed with prejudice her pending paternity action against defendant.\nThis appeal is from the judgment in a later action against defendant brought by the Shasta County District Attorney (plaintiff) on behalf of the minor child, Savannah, to establish defendant\u2019s paternity and obtain an order for child support payable through the district attorney\u2019s office. (Fam. Code, \u00a7 4002; Welf. & Inst. Code, \u00a7 11350.1, 11475.1 [see also former Civ. Code, \u00a7\u00a7 196a, 248; Stats. 1992, ch. 162, \u00a7 2].) Defendant answered and, alleging the previous settlement and dismissal with prejudice, pleaded collateral estoppel, i.e., \u201cissue preclusion\u201d as an affirmative defense. Thereafter, defendant\u2019s motion for summary judgment, based on issue preclusion, was granted by the trial court. Plaintiff appeals from the ensuing judgment. We shall reverse.\nCalifornia law provides that every child has a right to support from both parents. (Fam. Code, \u00a7\u00a7 3900, 3901 [former Civ. Code, \u00a7\u00a7 196, 196a, 242].) A child has rights independent of its mother, including the right to establish a parent-child relationship with its father and to enforce the father\u2019s duty of support. (Fam. Code, \u00a7\u00a7 4000, 7600 et seq. [former Civ. Code, \u00a7\u00a7 196a, 7000 et seq.].) The trial court\u2019s ruling that the underlying action is barred by the settlement and judgment of dismissal in the earlier action between Regina and defendant is contrary to California law prohibiting a parent or guardian from unilaterally compromising a child\u2019s right to parental support. (Everett v. Everett (1976) 57 Cal.App.3d 65, 69 [129 Cal.Rptr. 8] [hereafter Everett]; Fernandez v. Aburrea (1919) 42 Cal.App. 131, 132 [183 P. 366]; see also Straub v. B.M.T. by Todd (Ind.Ct.App. 1993) 626 N.E.2d 848, 852.) Moreover, the trial court\u2019s order conflicts with Savannah\u2019s due process right to a full and fair opportunity to establish that defendant is in fact her father, an issue left unresolved by the settlement and dismissal with prejudice in Regina\u2019s action. (See Fam. Code, \u00a7 7570, subd. (a) [former Evid. Code, \u00a7 621.1] [\u201cThere is a compelling state interest in establishing paternity for all children.\u201d]; see also Ruddock v. Ohls (1979) 91 Cal.App.3d 271, 277-278 [154 Cal.Rptr. 87] [the establishment of the parent-child relationship is the most fundamental right a child possesses].)\nSavannah was bom on November 28, 1986. At the time of Savannah\u2019s birth, Regina was married to, but separated from, Frank Upton.\nIn March 1987, Regina filed an action against defendant in Los Angeles County Superior Court (the Los Angeles action) pursuant to the Uniform Parentage Act. (Fam. Code, \u00a7 7600 et seq. [former Civ. Code, \u00a7 7000 et seq.].) Defendant answered and denied paternity and the duty to support. Defendant alleged Upton was the father of Savannah and, in any event, Regina had engaged in intercourse with unknown others \u201cbetween June 1, 1985 and June 1, 1986 . . . .\u201d The Los Angeles Superior Court directed defendant to pay support pendente lite in the amount of $100 per month.\nBoth Regina and defendant were represented by counsel. In April 1990, defendant informed his attorney that he and Regina had opened negotiations to settle the action. In August 1990, Regina released her attorney and substituted herself in propria persona. Regina and defendant signed a seven-page document drawn up by defendant\u2019s attorney entitled \u201cMutual General Release and Settlement Agreement\u201d (the agreement). In the agreement defendant promised to pay Regina $15,000, $10,000 to be paid immediately and $1,000 each year thereafter for five years beginning in August 1991. In return, Regina promised to dismiss her paternity suit with prejudice and not to refile the action. The issue of paternity was left unresolved by the settlement agreement.\nRegina received a check for $10,000 together with a letter from defendant\u2019s counsel reciting the parties\u2019 agreement that \u201cupon timely payment of the balance, the case would be closed and all rights terminated.\u201d In September 1990, Regina filed a request for dismissal with prejudice and judgment was entered accordingly. In July 1991, Regina received a $1,000 payment from defendant.\nThe action underlying this appeal was filed in June 1992 following Regina\u2019s request to plaintiff district attorney for child support services. Regina named defendant as Savannah\u2019s father on a confidential form she was required to complete by plaintiff\u2019s family support division. Regina claimed she had not had sexual relations with anyone other than defendant during the period when Savannah was conceived.\nDefendant demurred to the complaint on the ground plaintiff lacked standing to bring the action because of the dismissal with prejudice of the Los Angeles action. The trial court overruled the demurrer without prejudice to defendant\u2019s right to raise the issue in his answer.\nDefendant answered, denied paternity and the duty to support and pleaded collateral estoppel as an affirmative defense. Defendant then moved for summary judgment, contending \u201cthe doctrine of collateral estoppel precludes relitigation of the paternity issue\u201d and plaintiff \u201clacks standing to establish paternity . . . .\u201d Defendant argued Savannah is the real party in interest in both of the actions to establish paternity and support and, as representative plaintiffs, Regina and plaintiff are in privity.\nIn granting defendant summary judgment, the trial court concluded the Los Angeles action and the underlying action present the identical issue of paternity, and because the Los Angeles action was dismissed with prejudice, plaintiff is precluded from prosecuting this patemity/support action on behalf of Savannah.\nWe first address defendant\u2019s contention the underlying action is precluded by the dismissal with prejudice. Generally collateral estoppel precludes relitigation of an issue that has been litigated in a prior action between the same parties on a different cause of action. (7 Witkin, Cal. Procedure (3d ed. 1985) Judgment, \u00a7 193, pp. 627-628.) The doctrine has no application here, because the issue of paternity was not litigated or determined in the Los Angeles action.\nCollateral estoppel is simply one aspect of the doctrine of res judicata, which operates to bar a second action on the same cause of action between the same parties. (Ruddock v. Ohls, supra, 91 Cal.App.3d at p. 279 [hereafter Ruddock].) Res judicata does not apply here because Regina and the district attorney are different parties and there is no privity between them. Moreover, as to the Los Angeles action, there was no privity between Regina and Savannah because the interests of the child and her unwed mother were not identical. (See Johnson v. Hunter (Minn. 1989) 447 N.W.2d 871, 874 and authorities cited therein; In re Parentage of Mayberry (1991) 222 Ill.App.3d 1008 [165 Ill.Dec. 354, 584 N.E.2d 533, 535].) In any event, \u201c[t]he parent-child relationship ... is traditionally excluded from privity notions for res judicata purposes.\u201d (Johnson v. Hunter, supra, 447 N.W.2d at p. 874.)\nMore importantly, Savannah was not a party to the Los Angeles action and thus her interests were not fully protected and considered there. As a result, she did not have a full and fair opportunity to litigate the issue of paternity in that action. Accordingly, Savannah is not bound by the dismissal with prejudice. (Cf. Johnson v. Hunter, supra, 447 N.W.2d at p. 876 [\u201cThe opportunity to be heard in a prior action [] is an underlying policy reason allowing the application of res judicata.\u201d]; In re Parentage of Mayberry, supra, 584 N.E.2d at p. 535.)\nRegina brought the prior paternity action against defendant in her own name, pursuant to the Uniform Parentage Act (UPA) (Fam. Code, \u00a7 7600 et seq. [former Civ. Code, \u00a7 7000 et seq.].) Family Code section 7635, subdivision (a) (former Civil Code section 7008) provides: \u201cThe child may, if under the age of 12 years, and shall, if 12 years of age or older, be made a party to the action. If the child is a minor and a party to the action, the child shall be represented by a guardian ad litem appointed by the court. . . .\u201d\nSavannah was not a party to the Los Angeles action. Had she been, a guardian ad litem would have been required to be appointed for Savannah. (Fam. Code, \u00a7 7635, subd. (a).) More importantly, the guardian ad litem would not have been authorized to settle or compromise a claim on behalf of Savannah without court approval. (Code Civ. Proc., \u00a7 372; Fam. Code, \u00a76601; Prob. Code, \u00a73500, subds. (a), (b).) Because Savannah was not named as a party and was unrepresented in the Los Angeles action, and because the issue of parentage has never been litigated, it is obvious Savannah has not had any opportunity, let alone an adequate opportunity, to be heard regarding her claim of paternity. (Cf. Johnson v. Hunter, supra, 447 N.W.2d at p. 876.) Accordingly, her rights cannot now be limited or diminished by the dismissal with prejudice of the Los Angeles action. (See Ernest P. v. Superior Court (1980) 111 Cal.App.3d 234, 240 [168 Cal.Rptr. 438]; Everett, supra, 57 Cal.App.3d at pp. 69-71.)\nDefendant notes Family Code section 7635 as originally enacted required that all minors be joined in an action to establish paternity under the UPA. (See former Civ. Code, \u00a7 7008, enacted Stats. 1975, ch. 1244, \u00a7 11, p. 3199.) However, this section was amended in 1977, and since then has provided that only children over the age of 12 must be made parties to the action. For children under 12, joinder in the action is discretionary. (Fam. Code, \u00a7 7635, subd. (a); see former Civ. Code, \u00a7 7008, amended by Stats. 1977, ch. 207, \u00a7 1, p. 729.)\nAt defendant\u2019s request, we take judicial notice of the legislative history of the 1977 amendment. (Evid. Code, \u00a7 459, subd. (d).) Defendant claims the legislative history shows the effect of the amendment is twofold: (1) if the mother joins a child under age 12 in the action, a guardian ad litem must be appointed for the child and no settlement or compromise of the child\u2019s claim can be made jvithout court approval; or (2) the mother, in her discretion, may decide not to join a child under age 12 in the action, and thus bring the action in her name only; since no guardian ad litem need be appointed, the mother has the unfettered right to settle or compromise the action without court approval, and any such disposition forever bars any subsequent action on behalf of the child to establish paternity and the right to support.\nOur understanding of the amendment\u2019s effect differs from defendant\u2019s. Neither Family Code section 7635 nor the legislative history of the 1977 amendment to its predecessor (former Civ. Code, \u00a7 7008) supports defendant\u2019s interpretation. Family Code section 7635 provides that a minor child under age 12 may be joined in an action to establish paternity under the UPA. Nothing contained in section 7635 or the legislative history suggests a child who is not so joined would thereafter forever be barred by, as here, a dismissal with prejudice of a paternity action brought by the mother and against the alleged father. \u201c[T]he establishment of the parent-child relationship is the most fundamental right a child possesses to be equated in importance with personal liberty and the most basic of constitutional rights.\u201d (Ruddock, supra, 91 Cal.App.3d at pp. 277-278.) Even assuming the Legislature were competent to erect a statutory bar against the child, there is nothing in Family Code section 7635 which suggests the Legislature intended to empower the mother to obliterate her child\u2019s fundamental rights simply by failing to join the child in an action to establish the child\u2019s paternity. Although a decree in a paternity action prosecuted by the mother in her name only presumptively binds the mother and the alleged father reciprocally, we hold it does not foreclose a nonparty child from prosecuting an action to establish paternity against the alleged father in his or her own right.\nThe legislative history of the 1977 amendment to the predecessor section to Family Code section 7635 is not inconsistent with our conclusion. According to a report of the Senate Committee on Judiciary:\n\u201cThe Uniform Parentage Act (UPA) specifies procedures for determining the existence of a father-and-child relationship. It requires that the child be made a party to such an action, and prohibits either parent from representing the child as guardian. . . .\n\u201c[Tjhis bill would require a child to be made a party in such proceedings only if he is 12 years of age or older, and would merely permit such child to be made a party if he is under 12 years of age. [Original italics.]\n\u201cThis would be consistent with existing law which requires that a child over the age of 12 years consent to his adoption .... [Original italics.]\n\u201cWhat Is the Purpose of Not Requiring That a Child Under 12 Years of Age Be Made a Party?\n\u201c[T]his bill would delete the provision in existing law which prohibits a mother or a father from acting as guardian or otherwise in such an action.\n\"In any case, the court would still have to grant a petition for anyone, including a mother or a father, to be a minor\u2019s guardian ad litem.\u201d (Italics added.)\nThus the Legislature recognized there were parentage cases in which a minor under 12 would have to be joined as a party; moreover, by authorizing a parent to act as guardian ad litem, the Legislature contemplated that a parent undertaking to act in the minor\u2019s interest would act not simply in an informal representative capacity but as a properly appointed guardian ad litem. Certainly there is nothing in the quoted history indicating a legislative design to vest unfettered, dispositive control of fundamental rights personal to the minor in the minor\u2019s parent.\nDefendant cites Ruddock, supra, 91 Cal.App.3d 271, in support of his claim a mother may proceed in an action against the alleged father in her name only and bind the child by the resulting judgment. Ruddock held that an Oregon divorce decree containing a finding of nonpaternity for a child bom out of wedlock did not preclude the mother\u2019s subsequent paternity/ support action brought on behalf of the minor. The court first noted the child was not a party to the divorce proceeding. Equally important, according to the court, was that a mother and child do not always have the same interests in such a proceeding. The Ruddock court held: \u201c[I]n dealing with the prospective rights of a minor child to establish paternity, the child, if not formally a party, is not bound by a paternity determination in a marital dissolution action.\u201d (91 Cal.App.3d at p. 278, italics added.) However, in dicta the court then noted, \u201c[i]n contrast, in an action . . . under the Uniform Parentage Act [citation] formally brought on behalf of the child, the judgment may be shown to be binding without actual joinder if the mother acted in a proper representative capacity.\u201d (Id., at p. 285.)\nNevertheless, the mother and child do not always have identical interests when the issue of paternity is raised outside a dissolution action. \u201cThe unwed mother and the child have different interests and obstacles in filing a paternity suit even though the child\u2019s birth is a shared event. [Citations.] While the child may be concerned with monies for support, health and education, an unwed mother may be concerned with a desire to maintain independence and avoid public disapproval.\u201d (In re Parentage of Mayberry, supra, 584 N.E.2d at p. 535.) There may also be psychological and emotional benefits to the child from an establishment of paternity. (Johnson v. Hunter, supra, 447 N.W.2d at p. 875.) Another court has observed: \u201c[T]he interests of children are not necessarily the same as those of their mother. [Citation.] Although securing support and education expenses for children is the primary purpose of a paternity action, the interests of the children are not limited to child support. [Citation.] ... \u2018A child bom out of wedlock who establishes paternity in a timely fashion has certain rights to inherit from the father [citation], as well as certain rights to claim other economic benefits upon the death of the father. [Citation.] These rights, in addition to the right to receive child support, are of constitutional dimensions and are entitled to protection under the equal protection clause of the United States Constitution. [Citation.]\u2019 \u201d (Straub v. B.M.T. by Todd, supra, 626 N.E.2d at p. 851.)\nIn fact, we question whether a child\u2019s best interests can ever be adequately represented if the child is not a party to the action. By joining the child, the appointment of a guardian ad item becomes a legal necessity. (Fam. Code, \u00a7 7635, subd. (a) [former Civ. Code, \u00a7 7008].) Once a guardian ad litem is appointed, the action may not thereafter be compromised, settled or dismissed without court approval, thus insuring the interests of the child have been fully and fairly considered. (Code Civ. Proc., \u00a7 372; Fam. Code, \u00a7 6601; Prob. Code, \u00a7 3500.)\nEven though Family Code section 7635 does not mandate a child under 12 be made a party to an action to establish paternity, it does not logically follow that it therefore authorizes the child\u2019s mother to compromise or foreclose the right of the child to establish paternity and prospectively to obtain support simply by prosecuting a paternity action in her own name without joining the minor as a party. \u201cTo bind the child by the discretion or indiscretion, as the case may be, of the mother in choosing counsel or trial tactics . . . without formal joinder, is to confer upon the mother the right to determine a child\u2019s most fundamental right next to life itself.\u201d (Ruddock, supra, 91 Cal.App.3d at p. 278.)\nThe relevant case law, although not directly on point, supports our conclusion. In Everett, supra, 57 Cal.App.3d 65, the mother\u2019s prior action for child support resulted in a judgment declaring defendant not the father of plaintiff\u2019s minor son. The Everett court held the judgment was not res judicata in a subsequent paternity action brought by the minor through his guardian ad litem. The court based its decision on the fact that although the mother had a right to file the prior action in her own name, the child was the real party in interest and under former Probate Code section 1431 (now Prob. Code, \u00a7 3500), the child\u2019s claim could not be compromised without court approval. The child, through his guardian ad litem, claimed the judgment in the first action was the product of collusion between the child\u2019s mother and defendant induced by a settlement between the parties which was not approved by the court. (57 Cal.App.3d at pp. 67-68.)\nThe Everett court stated: \u201cThe prior action brought by plaintiff\u2019s mother against defendant was not res judicata on the issue whether defendant is plaintiff\u2019s father.\n\u201cAlthough the parent may file an action for support in her own name under [Civil Code] section 196a, the child is the real party in interest in an action to establish paternity and obtain support. [Citations.] However, it \u2018is settled law in this state that a minor\u2019s right to support and maintenance by his father may not be limited or contracted away by his parents.\u2019 [Citations.]\n\u201cProbate Code section 1431 provides that when a minor has a disputed claim for damages, money or other property against a third person, any compromise of that claim to be valid must be approved by the court. Such approval is required where the minor\u2019s representative enters into a stipulation which involves the waiver of any material right of the minor. [Citations.]\n\u201cAlthough, as defendant points out, the trial court did enter judgment in his favor in the previous action, the face of the judgment indicates a stipulation involving the substantial rights of the minor [citation] that was not submitted to the court for its approval. [Citation.] In brief, the compromise judgment \u2018although valid between the parties, had not been approved by the court and was therefore not binding upon the minor.\u2019 [Citation.]\u201d (57 Cal.App.3d at pp. 68-69, fns. omitted.)\nThe Everett court cited with approval Berry v. Chaplain (1946) 74 Cal.App.2d 652 [169 P.2d 442], wherein the court held invalid a stipulation in an action brought by a guardian ad litem because the court had not approved it as required by then Probate Code section 1431.\nAlthough Everett preceded the UPA, the court was prescient in concluding that issues of paternity and the right to support cannot be foreclosed by a mother who sues in her own name only and then settles or compromises the action without court approval: \u201cIt cannot be the law that if the mother decides to proceed in the name of the child through a guardian, the interests of the child are protected . . . but that if she sues in her own name, she may compromise the claim of the child without judicial inquiry into the question of whether the compromise is \u2018improvidently made . . . [or] prejudicial to the rights and interests of the minor.\u2019 [Citation.]\u201d (Everett, supra, 57 Cal.App.3d at p. 71.)\nHaving determined the dismissal with prejudice does not bar the underlying action, we address defendant\u2019s claim it is precluded by the settlement with Regina. It has long been the law in this state that a minor\u2019s right to support and maintenance by its father may not be limited or contracted away by the parents. (Everett, supra, 57 Cal.App.3d at p. 69; Fernandez v. Aburrea, supra, 42 Cal.App. 131, 132.) California\u2019s adoption of the UPA codified this principle, stating a mother and alleged father may not compromise the rights of the child. Thus, Family Code section 7632 (former Civ. Code, \u00a7 7006, subd. (e)), provides that any private agreement between a mother and an alleged father, \u201cregardless of its terms,\u201d does not bar a paternity action under the UPA.\nThe UPA protects the child\u2019s right to establish paternity and obtain support from its natural father against foreclosure by the mother\u2019s unilateral acts. Whatever the intention of the agreement between Regina and defendant, it could not foreclose Savannah\u2019s right to establish paternity in her own action. (See Everett, supra, 57 Cal.App.3d at p. 71, fn. 9 [Noting that under the UPA, \u201c[improvident agreements [between the alleged father and the mother] provide no defense . . . .\u201d].)\nOur decision is both obvious and necessary. \u201c[T]he establishment of the parent-child relationship is the most fundamental right a child possesses to be equated in importance with personal liberty and the most basic of constitutional rights.\u201d (Ruddock, supra, 91 Cal.App.3d at pp. 277-278.) The duty to support one\u2019s child is one of the oldest provisions of California law. (See Fam. Code, \u00a7\u00a7 3900, 3901 [former Civ. Code, \u00a7\u00a7 206, 242, 248].) California assigns to both the father and the mother of any child an equal and continuing responsibility to support their child. (Fam. Code, \u00a7 3900 [former Civ. Code, \u00a7\u00a7 196, 196a, 242].)\nThe California statutes collectively manifest this state\u2019s commitment to protect the rights of any child, whether bom in or out of wedlock, to establish parentage and to enforce the duty of both parents to support that child. (See Fam. Code, \u00a7 7570, subd. (a).) These fundamental rights cannot be foreclosed by a prior action in which the interests of the child, not a party thereto, were not represented.\nThe judgment is reversed and the matter remanded with directions to the trial court to vacate its order granting defendant\u2019s motion for summary judgment, to deny the same and to proceed thereafter in accordance with the views expressed herein. Plaintiff is to recover its costs on appeal.\nSims, J., and Davis, J., concurred.\nRespondent\u2019s petition for review by the Supreme Court was denied May 25, 1995.\nThe agreement states in relevant part: \u201c[Regina] agrees to execute a dismissal with prejudice in this case and acknowledge [i/c] that she cannot ever open this case or seek to establish paternity from [defendant] in any manner whatsoever.\u201d\nIn this regard the Ruddock court commented: \u201cConsidering present-day realities, not every question of paternity raised and decided in a marital dissolution action involves a full adversary hearing on the subject. It is not uncommon for such an issue raised in the pleadings to be decided pro forma because the mother is reticent to be subjected to scrutiny about past dalliances. The emotional experience and psychological trauma of having one\u2019s personal life unveiled can act as a deterrent. Guilt feelings over the dissolution, favorable concessions on support or property can influence the vigor with which the paternity question is presented to the court. [Citation.] The availability of aid to families with dependent children (AFDC) may relieve the financial motivation for energetic pursuit of the responsible father. Lastly, the mother may have ambivalent feelings about having the child tied to a past relationship or about having to deal with the father on visitation and support. These considerations would require a review of the record to determine whether the mother acted in a proper representative capacity and while not requiring a reweighing of the evidence, would nevertheless be a form of collateral attack.\u201d (91 Cal.App.3d at p. 278.)\nIn any event, it is obvious from the record Savannah\u2019s interests were not represented or considered in the Los Angeles action, i.e., Regina was not acting \u201cin a proper representative capacity.\u201d (Ruddock, supra, 91 Cal.App.3d at p. 285.) That Savannah\u2019s interests were not even considered appears from the terms of the settlement which left the issue of paternity unresolved and gave Regina the unrestricted use of the $15,000 she received in consideration for dismissing her action with prejudice.",
+        "type": "majority",
+        "author": "PUGLIA, P. J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Daniel E. Lungren, Attorney General, Roderick E.Walston, Chief Assistant Attorney General, Carol Ann White and Mary Jane Hamilton, Deputy Attorneys General for Plaintiff and Appellant.",
+      "Suzy C. Moore and Frank S. Moore for Defendant and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[No. C016683.\nThird Dist.\nFeb. 3, 1995.]\nCOUNTY OF SHASTA, Plaintiff and Appellant, v. TIMOTHY LEO CARUTHERS, Defendant and Respondent.\nCounsel\nDaniel E. Lungren, Attorney General, Roderick E.Walston, Chief Assistant Attorney General, Carol Ann White and Mary Jane Hamilton, Deputy Attorneys General for Plaintiff and Appellant.\nSuzy C. Moore and Frank S. Moore for Defendant and Respondent."
+  },
+  "file_name": "1838-01",
+  "first_page_order": 1226,
+  "last_page_order": 1238
+}

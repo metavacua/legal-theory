@@ -1,0 +1,2153 @@
+{
+  "id": 11594972,
+  "name": "M. L. B. v. S. L. J., individually and as next friend of the minor children, S. L. J. and M. L. J., et ux.",
+  "name_abbreviation": "M. L. B. v. S. L. J.",
+  "decision_date": "1996-12-16",
+  "docket_number": "No. 95-853",
+  "first_page": "102",
+  "last_page": "144",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "519 U.S. 102"
+    },
+    {
+      "type": "parallel",
+      "cite": "136 L. Ed. 2d 473"
+    },
+    {
+      "type": "parallel",
+      "cite": "117 S. Ct. 555"
+    },
+    {
+      "type": "vendor",
+      "cite": "1996 U.S. LEXIS 7647"
+    },
+    {
+      "type": "vendor",
+      "cite": "SCDB 1996-010"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "U.S.",
+    "id": 9009,
+    "name": "Supreme Court of the United States"
+  },
+  "jurisdiction": {
+    "id": 39,
+    "name_long": "United States",
+    "name": "U.S."
+  },
+  "cites_to": [
+    {
+      "cite": "429 U. S. 252",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6951
+      ],
+      "year": 1977,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/429/0252-01"
+      ]
+    },
+    {
+      "cite": "442 U. S. 256",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1532186
+      ],
+      "year": 1979,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/442/0256-01"
+      ]
+    },
+    {
+      "cite": "118 U. S. 356",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3519298
+      ],
+      "year": 1886,
+      "pin_cites": [
+        {
+          "page": "370"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/118/0356-01"
+      ]
+    },
+    {
+      "cite": "415 U. S. 709",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6180289
+      ],
+      "weight": 2,
+      "year": 1974,
+      "pin_cites": [
+        {
+          "page": "710, 718",
+          "parenthetical": "invalidating California statute requiring payment of a ballot-access fee fixed at a percentage of the salary for the office sought"
+        },
+        {
+          "page": "718"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/415/0709-01"
+      ]
+    },
+    {
+      "cite": "405 U. S. 134",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11721475
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "135, 145, 149",
+          "parenthetical": "invalidating Texas scheme under which candidates for local office had to pay fees as high as $8,900 to get on the ballot"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/405/0134-01"
+      ]
+    },
+    {
+      "cite": "383 U. S. 663",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6174691
+      ],
+      "weight": 4,
+      "year": 1966,
+      "pin_cites": [
+        {
+          "page": "664, 666",
+          "parenthetical": "invalidating, as a denial of equal protection, an annual $1.50 poll tax imposed by Virginia on all residents over 21"
+        },
+        {
+          "page": "668"
+        },
+        {
+          "page": "667"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/383/0663-01"
+      ]
+    },
+    {
+      "cite": "291 S. C. 465",
+      "category": "reporters:state",
+      "reporter": "S.C.",
+      "case_ids": [
+        2182671
+      ],
+      "weight": 2,
+      "year": 1987,
+      "opinion_index": 0,
+      "case_paths": [
+        "/sc/291/0465-01"
+      ]
+    },
+    {
+      "cite": "399 N. E. 2d 66",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 1980,
+      "opinion_index": 0
+    },
+    {
+      "cite": "61 Ohio St. 2d 6",
+      "category": "reporters:state",
+      "reporter": "Ohio St. 2d",
+      "case_ids": [
+        1803344
+      ],
+      "year": 1980,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ohio-st-2d/61/0006-01"
+      ]
+    },
+    {
+      "cite": "367 A. 2d 1160",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "year": 1976,
+      "opinion_index": 0
+    },
+    {
+      "cite": "72 N. J. 112",
+      "category": "reporters:state",
+      "reporter": "N.J.",
+      "case_ids": [
+        1945126
+      ],
+      "year": 1976,
+      "opinion_index": 0,
+      "case_paths": [
+        "/nj/72/0112-01"
+      ]
+    },
+    {
+      "cite": "280 Minn. 377",
+      "category": "reporters:state",
+      "reporter": "Minn.",
+      "case_ids": [
+        297732
+      ],
+      "weight": 2,
+      "year": 1968,
+      "opinion_index": 0,
+      "case_paths": [
+        "/minn/280/0377-01"
+      ]
+    },
+    {
+      "cite": "Kan. Stat. Ann. \u00a7 38-1593",
+      "category": "laws:leg_statute",
+      "reporter": "Kan. Stat. Ann.",
+      "year": 1986,
+      "opinion_index": 0
+    },
+    {
+      "cite": "261 Iowa 31",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2348007
+      ],
+      "weight": 2,
+      "year": 1967,
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/261/0031-01"
+      ]
+    },
+    {
+      "cite": "225 S. E. 2d 306",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.2d",
+      "year": 1976,
+      "opinion_index": 0
+    },
+    {
+      "cite": "236 Ga. 794",
+      "category": "reporters:state",
+      "reporter": "Ga.",
+      "case_ids": [
+        1145610
+      ],
+      "year": 1976,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ga/236/0794-01"
+      ]
+    },
+    {
+      "cite": "Colo. Rev. Stat. \u00a7 19-3-609",
+      "category": "laws:leg_statute",
+      "reporter": "Colo. Rev. Stat.",
+      "year": 1996,
+      "opinion_index": 0
+    },
+    {
+      "cite": "112 Ariz. 170",
+      "category": "reporters:state",
+      "reporter": "Ariz.",
+      "case_ids": [
+        584743
+      ],
+      "weight": 2,
+      "year": 1975,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ariz/112/0170-01"
+      ]
+    },
+    {
+      "cite": "155 Wis. 2d 148",
+      "category": "reporters:state",
+      "reporter": "Wis. 2d",
+      "case_ids": [
+        8668085
+      ],
+      "weight": 2,
+      "year": 1990,
+      "opinion_index": 0,
+      "case_paths": [
+        "/wis-2d/155/0148-01"
+      ]
+    },
+    {
+      "cite": "W. Va. Code \u00a7 59-2-1",
+      "category": "laws:leg_statute",
+      "reporter": "W. Va. Code",
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "(a)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "Nev. Rev. Stat. \u00a712.015.2",
+      "category": "laws:leg_statute",
+      "reporter": "Nev. Rev. Stat.",
+      "year": 1995,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Neb. Rev. Stat. \u00a725-2306",
+      "category": "laws:leg_statute",
+      "reporter": "Neb. Rev. Stat.",
+      "year": 1995,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Mo. Rev. Stat. \u00a7512.150",
+      "category": "laws:leg_statute",
+      "reporter": "Mo. Rev. Stat.",
+      "year": 1994,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Minn. Stat. \u00a7563.01",
+      "category": "laws:leg_statute",
+      "reporter": "Minn. Stat.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "Ky. Rev. Stat. Ann. \u00a7453.190",
+      "category": "laws:leg_statute",
+      "reporter": "Ky. Rev. Stat. Ann.",
+      "year": 1991,
+      "opinion_index": 0
+    },
+    {
+      "cite": "Idaho Code \u00a731-3220",
+      "category": "laws:leg_statute",
+      "reporter": "Idaho Code",
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "(5)"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "483 U. S. 574",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        28206
+      ],
+      "weight": 3,
+      "year": 1987,
+      "pin_cites": [
+        {
+          "page": "579-582"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/483/0574-01"
+      ]
+    },
+    {
+      "cite": "363 U. S. 603",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6166718
+      ],
+      "year": 1960,
+      "pin_cites": [
+        {
+          "page": "606, 611",
+          "parenthetical": "The right to receive benefits under the Social Security Act is not \"an accrued property right,\" but Congress may not take away benefits arbitrarily."
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/363/0603-01"
+      ]
+    },
+    {
+      "cite": "397 U. S. 471",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12055070
+      ],
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "483, 487",
+          "parenthetical": "Maryland \"maximum grant regulation\" limiting family welfare benefits is economic, social welfare regulation that is \"rationally based and free from invidious discrimination.\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/397/0471-01"
+      ]
+    },
+    {
+      "cite": "404 U. S. 78",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6171025
+      ],
+      "year": 1971,
+      "pin_cites": [
+        {
+          "parenthetical": "federal statute mandating reductions in Social Security benefits to reflect workers' compensation payments is social welfare regulation that survives rational-basis review"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/404/0078-01"
+      ]
+    },
+    {
+      "cite": "406 U. S. 535",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6172329
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "546",
+          "parenthetical": "Texas scheme for allocating limited welfare benefits is a rational legislative \"effor[t] to tackle the problems of the poor and the needy.\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/406/0535-01"
+      ]
+    },
+    {
+      "cite": "381 U. S. 479",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6172057
+      ],
+      "year": 1965,
+      "pin_cites": [
+        {
+          "page": "485-486",
+          "parenthetical": "marital relationship \"is an association that promotes a way of life,... a harmony in living,... a bilateral loyalty,\" and the use of contraception within marriage is protected against government intrusion"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/381/0479-01"
+      ]
+    },
+    {
+      "cite": "405 U. S. 438",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11722742
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "453",
+          "parenthetical": "right to be free from government interference in deciding whether to bear or beget a child is \"fundamental^],\" and may not be burdened based upon marital status"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/405/0438-01"
+      ]
+    },
+    {
+      "cite": "372 U. S. 487",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1765175
+      ],
+      "weight": 2,
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "498-500"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/372/0487-01"
+      ]
+    },
+    {
+      "cite": "360 U. S. 252",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8919
+      ],
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "253, 257-258",
+          "parenthetical": "filing fee for motion for leave to appeal from judgment of intermediate appellate court to State Supreme Court must be waived when defendant is indigent"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/360/0252-01"
+      ]
+    },
+    {
+      "cite": "365 U. S. 708",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6170393
+      ],
+      "year": 1961,
+      "pin_cites": [
+        {
+          "page": "708-709",
+          "parenthetical": "filing fee to process state habeas corpus application must be waived for indigent prisoner"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/365/0708-01"
+      ]
+    },
+    {
+      "cite": "385 U. S. 192",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11335800
+      ],
+      "year": 1966,
+      "pin_cites": [
+        {
+          "page": "192-194",
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/385/0192-01"
+      ]
+    },
+    {
+      "cite": "395 U. S. 458",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1771682
+      ],
+      "year": 1969,
+      "pin_cites": [
+        {
+          "page": "458-459",
+          "parenthetical": "per curiam"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/395/0458-01"
+      ]
+    },
+    {
+      "cite": "Miss. Code Ann. \u00a741-21-85",
+      "category": "laws:leg_statute",
+      "reporter": "Miss. Code Ann.",
+      "year": 1972,
+      "pin_cites": [
+        {
+          "parenthetical": "all costs of hearing or appeal shall be borne by state board of mental health when patient is indigent"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "Miss. Code Ann. \u00a7 41-21-83",
+      "category": "laws:leg_statute",
+      "reporter": "Miss. Code Ann.",
+      "year": 1996,
+      "pin_cites": [
+        {
+          "parenthetical": "record on appeal shall include transcript of commitment hearing"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "399 U. S. 235",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6169466
+      ],
+      "weight": 3,
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "242"
+        },
+        {
+          "page": "242",
+          "parenthetical": "emphasis \u25a0 added"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/399/0235-01"
+      ]
+    },
+    {
+      "cite": "426 U. S. 229",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6175698
+      ],
+      "weight": 6,
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "242"
+        },
+        {
+          "page": "237"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/426/0229-01"
+      ]
+    },
+    {
+      "cite": "489 U. S. 189",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12031841
+      ],
+      "year": 1989,
+      "pin_cites": [
+        {
+          "page": "196"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/489/0189-01"
+      ]
+    },
+    {
+      "cite": "448 U. S. 297",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1787609
+      ],
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "321-326",
+          "parenthetical": "Medicaid funding need not be provided for women seeking medically necessary abortions"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/448/0297-01"
+      ]
+    },
+    {
+      "cite": "461 U. S. 540",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11298910
+      ],
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "543-544, 550-551",
+          "parenthetical": "rejecting nonprofit organization's claims of free speech and equal protection rights to receive tax deductible contributions to support its lobbying activity"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/461/0540-01"
+      ]
+    },
+    {
+      "cite": "485 U. S. 360",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        13296
+      ],
+      "year": 1988,
+      "pin_cites": [
+        {
+          "page": "363, n. 2, 370-374",
+          "parenthetical": "rejecting equal protection attack on amendment to Food Stamp Act providing that no household could become eligible for benefits while a household member was on strike"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/485/0360-01"
+      ]
+    },
+    {
+      "cite": "Miss. Code Ann. \u00a793-15-109",
+      "category": "laws:leg_statute",
+      "reporter": "Miss. Code Ann.",
+      "year": 1996,
+      "opinion_index": 0
+    },
+    {
+      "cite": "441 U. S. 418",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1780484
+      ],
+      "weight": 2,
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "424"
+        },
+        {
+          "page": "431-432"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/441/0418-01"
+      ]
+    },
+    {
+      "cite": "461 U. S. 660",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11299177
+      ],
+      "weight": 5,
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "665"
+        },
+        {
+          "page": "666"
+        },
+        {
+          "page": "665"
+        },
+        {
+          "page": "666-667"
+        },
+        {
+          "page": "664-665",
+          "parenthetical": "adhering in 1983 to \"Griffin's principle of 'equal justice' \""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/461/0660-01"
+      ]
+    },
+    {
+      "cite": "387 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11333627
+      ],
+      "weight": 2,
+      "year": 1967,
+      "pin_cites": [
+        {
+          "page": "50, 55",
+          "parenthetical": "resisting \"feeble enticement of the 'civil' label-of-convenience,\" and holding that Fifth Amendment's safeguard against self-incrimination applies in juvenile proceedings"
+        },
+        {
+          "page": "50"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/387/0001-01"
+      ]
+    },
+    {
+      "cite": "405 U. S. 645",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11723248
+      ],
+      "weight": 2,
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "651"
+        },
+        {
+          "page": "651"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/405/0645-01"
+      ]
+    },
+    {
+      "cite": "411 U. S. 778",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        10343
+      ],
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "790"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/411/0778-01"
+      ]
+    },
+    {
+      "cite": "452 U. S. 18",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1313768
+      ],
+      "weight": 8,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "31-32"
+        },
+        {
+          "page": "27"
+        },
+        {
+          "page": "27"
+        },
+        {
+          "page": "39",
+          "parenthetical": "Black-mun, J., dissenting"
+        },
+        {
+          "page": "31-32"
+        },
+        {
+          "page": "27"
+        },
+        {
+          "page": "27, n. 3"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/452/0018-01"
+      ]
+    },
+    {
+      "cite": "262 U. S. 390",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6141776
+      ],
+      "weight": 3,
+      "year": 1923,
+      "pin_cites": [
+        {
+          "parenthetical": "raising children"
+        },
+        {
+          "page": "399"
+        },
+        {
+          "page": "399",
+          "parenthetical": "recognizing liberty interest in raising children"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/262/0390-01"
+      ]
+    },
+    {
+      "cite": "268 U. S. 510",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        13076
+      ],
+      "year": 1925,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/268/0510-01"
+      ]
+    },
+    {
+      "cite": "316 U. S. 535",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        368014
+      ],
+      "weight": 2,
+      "year": 1942,
+      "pin_cites": [
+        {
+          "parenthetical": "procreation"
+        },
+        {
+          "page": "541",
+          "parenthetical": "Because the power to sterilize affects \"a basic liberty[,]... strict scrutiny of the classification which a State makes in a sterilization law is essential.\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/316/0535-01"
+      ]
+    },
+    {
+      "cite": "388 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6167184
+      ],
+      "weight": 2,
+      "year": 1967,
+      "pin_cites": [
+        {
+          "parenthetical": "marriage"
+        },
+        {
+          "page": "12",
+          "parenthetical": "\"Marriage is [a] 'basic civil righ[t"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/388/0001-01"
+      ]
+    },
+    {
+      "cite": "434 U. S. 374",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6183806
+      ],
+      "year": 1978,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/434/0374-01"
+      ]
+    },
+    {
+      "cite": "482 U. S. 78",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6210045
+      ],
+      "year": 1987,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/482/0078-01"
+      ]
+    },
+    {
+      "cite": "431 U. S. 494",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1688
+      ],
+      "year": 1977,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/431/0494-01"
+      ]
+    },
+    {
+      "cite": "410 U. S. 656",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11957942
+      ],
+      "weight": 5,
+      "year": 1973,
+      "pin_cites": [
+        {
+          "parenthetical": "per curiam"
+        },
+        {
+          "page": "659"
+        },
+        {
+          "page": "660"
+        },
+        {
+          "page": "661"
+        },
+        {
+          "page": "660"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/410/0656-01"
+      ]
+    },
+    {
+      "cite": "409 U. S. 434",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6176458
+      ],
+      "weight": 9,
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "436"
+        },
+        {
+          "page": "444"
+        },
+        {
+          "page": "445"
+        },
+        {
+          "page": "445-446"
+        },
+        {
+          "page": "445"
+        },
+        {
+          "page": "444"
+        },
+        {
+          "page": "445-446"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/409/0434-01"
+      ]
+    },
+    {
+      "cite": "405 U. S. 56",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11721238
+      ],
+      "weight": 4,
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "77"
+        },
+        {
+          "page": "79"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/405/0056-01"
+      ]
+    },
+    {
+      "cite": "452 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1313950
+      ],
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "13-17",
+          "parenthetical": "State must pay for blood grouping tests sought by an indigent defendant to enable him to contest a paternity suit"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/452/0001-01"
+      ]
+    },
+    {
+      "cite": "401 U. S. 371",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11712525
+      ],
+      "weight": 4,
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "374"
+        },
+        {
+          "page": "376"
+        },
+        {
+          "page": "376"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/401/0371-01"
+      ]
+    },
+    {
+      "cite": "372 U. S. 353",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1765282
+      ],
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "357"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/372/0353-01"
+      ]
+    },
+    {
+      "cite": "440 U. S. 367",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6182780
+      ],
+      "weight": 2,
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "373-374"
+        },
+        {
+          "page": "373-374"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/440/0367-01"
+      ]
+    },
+    {
+      "cite": "372 U. S. 335",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1765333
+      ],
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "339"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/372/0335-01"
+      ]
+    },
+    {
+      "cite": "384 U. S. 305",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12044709
+      ],
+      "year": 1966,
+      "pin_cites": [
+        {
+          "page": "310"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/384/0305-01"
+      ]
+    },
+    {
+      "cite": "417 U. S. 600",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1519804
+      ],
+      "weight": 6,
+      "year": 1974,
+      "pin_cites": [
+        {
+          "page": "607",
+          "parenthetical": "Griffin and succeeding decisions \"stand for the proposition that a State cannot arbitrarily cut off appeal rights for indigents while leaving open avenues of appeal for more affluent persons.\""
+        },
+        {
+          "page": "610, 612, 616-618"
+        },
+        {
+          "page": "608-609"
+        },
+        {
+          "page": "609"
+        },
+        {
+          "page": "608"
+        },
+        {
+          "page": "612",
+          "parenthetical": "opinion of the Court by Rehnquist, J."
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/417/0600-01"
+      ]
+    },
+    {
+      "cite": "351 U. S. 12",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1105068
+      ],
+      "weight": 14,
+      "year": 1956,
+      "pin_cites": [
+        {
+          "page": "16"
+        },
+        {
+          "page": "13-14"
+        },
+        {
+          "page": "18"
+        },
+        {
+          "page": "24",
+          "parenthetical": "Frankfurter, J., concurring in judgment"
+        },
+        {
+          "page": "18"
+        },
+        {
+          "page": "19"
+        },
+        {
+          "page": "13, 18"
+        },
+        {
+          "page": "23"
+        },
+        {
+          "page": "23",
+          "parenthetical": "Frankfurter, J., concurring in judgment"
+        },
+        {
+          "page": "23",
+          "parenthetical": "Frankfurter, J., concurring in judgment"
+        },
+        {
+          "page": "24",
+          "parenthetical": "Frankfurter, J., concurring in judgment"
+        },
+        {
+          "page": "17, n. 11"
+        },
+        {
+          "page": "17, n. 11",
+          "parenthetical": "\"[A] law nondiscriminatory on its face may be grossly discriminatory in its operation.\""
+        },
+        {
+          "page": "20",
+          "parenthetical": "State need not purchase a stenographer's transcript in every case where an indigent defendant cannot buy it; State \"Supreme Court may find other means of affording adequate and effective appellate review to indigent defendants.\""
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/351/0012-01"
+      ]
+    },
+    {
+      "cite": "Miss. Code Ann. \u00a711-51-29",
+      "category": "laws:leg_statute",
+      "reporter": "Miss. Code Ann.",
+      "weight": 2,
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "18"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "Miss. Code Ann. \u00a7\u00a711-51-3",
+      "category": "laws:leg_statute",
+      "reporter": "Miss. Code Ann.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "Miss. Code Ann. \u00a7 93",
+      "category": "laws:leg_statute",
+      "reporter": "Miss. Code Ann.",
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "10"
+        },
+        {
+          "page": "15"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "404 U. S. 189",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6171662
+      ],
+      "weight": 17,
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "195-196"
+        },
+        {
+          "page": "197"
+        },
+        {
+          "page": "196"
+        },
+        {
+          "page": "197"
+        },
+        {
+          "page": "196"
+        },
+        {
+          "page": "198",
+          "parenthetical": "internal quotation marks omitted"
+        },
+        {
+          "page": "190"
+        },
+        {
+          "page": "197"
+        },
+        {
+          "page": "196",
+          "parenthetical": "citation and internal quotation marks omitted"
+        },
+        {
+          "page": "198"
+        },
+        {
+          "page": "194",
+          "parenthetical": "\"A record of sufficient completeness does not translate automatically into a complete verbatim transcript.\" (internal quotation marks omitted)"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/404/0189-01"
+      ]
+    },
+    {
+      "cite": "455 U. S. 745",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11307633
+      ],
+      "weight": 13,
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "758-759"
+        },
+        {
+          "page": "769-770"
+        },
+        {
+          "page": "759",
+          "parenthetical": "emphasis in original"
+        },
+        {
+          "page": "758-759"
+        },
+        {
+          "page": "774",
+          "parenthetical": "Rehnquist, J., dissenting"
+        },
+        {
+          "page": "787"
+        },
+        {
+          "page": "756, 760",
+          "parenthetical": "recognizing stigmatic effect of parental status termination decree: \"[I]t entails a judicial determination that [a parent is] unfit to raise [her] own children.\""
+        },
+        {
+          "page": "756"
+        },
+        {
+          "page": "753"
+        },
+        {
+          "page": "759"
+        },
+        {
+          "page": "749-750"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/455/0745-01"
+      ]
+    },
+    {
+      "cite": "424 U. S. 319",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12026449
+      ],
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "335"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/424/0319-01"
+      ]
+    },
+    {
+      "cite": "452 U. S. 18",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1313768
+      ],
+      "year": 1981,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/452/0018-01"
+      ]
+    },
+    {
+      "cite": "401 U. S. 371",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11712525
+      ],
+      "year": 1971,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/401/0371-01"
+      ]
+    },
+    {
+      "cite": "351 U. S. 12",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1105068
+      ],
+      "year": 1956,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/351/0012-01"
+      ]
+    },
+    {
+      "cite": "404 U. S. 189",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6171662
+      ],
+      "year": 1971,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/404/0189-01"
+      ]
+    },
+    {
+      "cite": "455 U. S. 745",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11307633
+      ],
+      "year": 1982,
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/455/0745-01"
+      ]
+    },
+    {
+      "cite": "87 F. 3d 1011",
+      "category": "reporters:federal",
+      "reporter": "F.3d",
+      "case_ids": [
+        539
+      ],
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "1013-1014",
+          "parenthetical": "father's \"fundamental\" \"liberty interest in the care, custody and management of his son has been substantially reduced by the terms of the divorce decree and Nebraska law\""
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/f3d/87/1011-01"
+      ]
+    },
+    {
+      "cite": "Mo. Rev. Stat. \u00a7485.100",
+      "category": "laws:leg_statute",
+      "reporter": "Mo. Rev. Stat.",
+      "year": 1994,
+      "pin_cites": [
+        {
+          "parenthetical": "$1.50/page"
+        }
+      ],
+      "opinion_index": 3
+    },
+    {
+      "cite": "Idaho Code \u00a71-1105",
+      "category": "laws:leg_statute",
+      "reporter": "Idaho Code",
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "(2)",
+          "parenthetical": "$2/page"
+        }
+      ],
+      "opinion_index": 3
+    },
+    {
+      "cite": "Ariz. Rev. Stat. Ann. \u00a712-224",
+      "category": "laws:leg_statute",
+      "reporter": "Ariz. Rev. Stat. Ann.",
+      "year": 1992,
+      "pin_cites": [
+        {
+          "page": "(B)",
+          "parenthetical": "$2.50/page"
+        }
+      ],
+      "opinion_index": 3
+    },
+    {
+      "cite": "432 U. S. 464",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6180749
+      ],
+      "weight": 2,
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "470-471"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/432/0464-01"
+      ]
+    },
+    {
+      "cite": "430 U. S. 817",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12128115
+      ],
+      "weight": 2,
+      "year": 1977,
+      "pin_cites": [
+        {
+          "parenthetical": "requiring prison authorities to provide prisoners with adequate law libraries or legal assistance"
+        },
+        {
+          "page": "822",
+          "parenthetical": "right to prison law libraries or legal assistance"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/430/0817-01"
+      ]
+    },
+    {
+      "cite": "281 U. S. 74",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3911866
+      ],
+      "year": 1930,
+      "pin_cites": [
+        {
+          "page": "80"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/281/0074-01"
+      ]
+    },
+    {
+      "cite": "518 U. S. 343",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1729949
+      ],
+      "weight": 5,
+      "year": 1996,
+      "pin_cites": [
+        {
+          "page": "368-373"
+        },
+        {
+          "page": "371",
+          "parenthetical": "Thomas, J., concurring"
+        },
+        {
+          "page": "373-378"
+        },
+        {
+          "page": "375",
+          "parenthetical": "concurring opinion"
+        },
+        {
+          "page": "375",
+          "parenthetical": "concurring opinion"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/518/0343-01"
+      ]
+    },
+    {
+      "cite": "153 U. S. 684",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3576671
+      ],
+      "year": 1894,
+      "pin_cites": [
+        {
+          "page": "687"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/153/0684-01"
+      ]
+    },
+    {
+      "cite": "442 U. S. 256",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1532186
+      ],
+      "weight": 2,
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "273"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/442/0256-01"
+      ]
+    },
+    {
+      "cite": "383 U. S. 663",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6174691
+      ],
+      "year": 1966,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/383/0663-01"
+      ]
+    },
+    {
+      "cite": "483 U. S. 574",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        28206
+      ],
+      "year": 1987,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/483/0574-01"
+      ]
+    },
+    {
+      "cite": "399 U. S. 235",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6169466
+      ],
+      "weight": 2,
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "242"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/399/0235-01"
+      ]
+    },
+    {
+      "cite": "426 U. S. 229",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6175698
+      ],
+      "weight": 5,
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "242"
+        },
+        {
+          "page": "239",
+          "parenthetical": "emphasis in original"
+        },
+        {
+          "page": "248",
+          "parenthetical": "footnote omitted"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/426/0229-01"
+      ]
+    },
+    {
+      "cite": "448 U. S. 297",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1787609
+      ],
+      "weight": 2,
+      "year": 1980,
+      "pin_cites": [
+        {
+          "page": "324, n. 26"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/448/0297-01"
+      ]
+    },
+    {
+      "cite": "461 U. S. 660",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11299177
+      ],
+      "weight": 2,
+      "year": 1983,
+      "pin_cites": [
+        {
+          "page": "666"
+        },
+        {
+          "page": "665"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/461/0660-01"
+      ]
+    },
+    {
+      "cite": "405 U. S. 645",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11723248
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "651"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/405/0645-01"
+      ]
+    },
+    {
+      "cite": "452 U. S. 18",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1313768
+      ],
+      "weight": 6,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "27",
+          "parenthetical": "quoting Stanley v. Illinois, 405 U. S. 645, 651 (1972)"
+        },
+        {
+          "page": "24"
+        },
+        {
+          "page": "31-32"
+        },
+        {
+          "page": "26-27"
+        },
+        {
+          "page": "58"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/452/0018-01"
+      ]
+    },
+    {
+      "cite": "431 U. S. 494",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1688
+      ],
+      "year": 1977,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/431/0494-01"
+      ]
+    },
+    {
+      "cite": "410 U. S. 656",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11957942
+      ],
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "659"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/410/0656-01"
+      ]
+    },
+    {
+      "cite": "405 U. S. 56",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11721238
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "89-90",
+          "parenthetical": "Douglas, J., dissenting in part"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/405/0056-01"
+      ]
+    },
+    {
+      "cite": "452 U. S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1313950
+      ],
+      "weight": 3,
+      "year": 1981,
+      "pin_cites": [
+        {
+          "page": "13",
+          "parenthetical": "citations omitted"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/452/0001-01"
+      ]
+    },
+    {
+      "cite": "401 U. S. 371",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11712525
+      ],
+      "weight": 6,
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "377"
+        },
+        {
+          "page": "390"
+        },
+        {
+          "page": "389",
+          "parenthetical": "Black, J., dissenting"
+        },
+        {
+          "page": "382-383"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/401/0371-01"
+      ]
+    },
+    {
+      "cite": "372 U. S. 353",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1765282
+      ],
+      "weight": 3,
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "359",
+          "parenthetical": "dissenting opinion"
+        },
+        {
+          "page": "356",
+          "parenthetical": "right to free appellate counsel"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/372/0353-01"
+      ]
+    },
+    {
+      "cite": "440 U. S. 367",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6182780
+      ],
+      "weight": 2,
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "373"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/440/0367-01"
+      ]
+    },
+    {
+      "cite": "351 U. S. 12",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1105068
+      ],
+      "weight": 5,
+      "year": 1956,
+      "pin_cites": [
+        {
+          "page": "18",
+          "parenthetical": "plurality opinion"
+        },
+        {
+          "page": "18",
+          "parenthetical": "plurality opinion"
+        },
+        {
+          "page": "35"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/351/0012-01"
+      ]
+    },
+    {
+      "cite": "404 U. S. 189",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6171662
+      ],
+      "year": 1971,
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/404/0189-01"
+      ]
+    },
+    {
+      "cite": "455 U. S. 745",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11307633
+      ],
+      "year": 1982,
+      "pin_cites": [
+        {
+          "page": "769"
+        }
+      ],
+      "opinion_index": 3,
+      "case_paths": [
+        "/us/455/0745-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 2691,
+    "char_count": 81428,
+    "ocr_confidence": 0.635,
+    "pagerank": {
+      "raw": 3.5593967336493262e-06,
+      "percentile": 0.9980450597698939
+    },
+    "sha256": "a764f9a91a0dfd2857eecb945bde213270d18be7ee05c3f8c54972e7e5f443b7",
+    "simhash": "1:1d02e41cf1a2108c",
+    "word_count": 13228
+  },
+  "last_updated": "2024-02-27T21:32:37.820799+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "with whom Justice Scalia joins, and with whom The Chief Justice joins except as to Part II,"
+    ],
+    "parties": [
+      "M. L. B. v. S. L. J., individually and as next friend of the minor children, S. L. J. and M. L. J., et ux."
+    ],
+    "opinions": [
+      {
+        "text": "Justice Ginsburg\ndelivered the opinion of the Court.\nBy order of a Mississippi Chancery Court, petitioner M. L. B.\u2019s parental rights to her two minor children were forever terminated. M. L. B. sought to appeal from the termination decree, but Mississippi required that she pay in advance record preparation fees estimated at $2,352.36. Because M. L. B. lacked funds to pay the fees, her appeal was dismissed.\nwas Urging that the size of her pocketbook should not be dis-positive when \u201can interest far more precious than any property right\u201d is at stake, Santosky v. Kramer, 455 U. S. 745, 758-759 (1982), M. L. B. tenders this question, which we agreed to hear and decide: May a State, consistent with the Due Process and Equal Protection Clauses of the Fourteenth Amendment, condition appeals from trial court decrees terminating parental rights on the affected parent\u2019s ability to pay record preparation fees? We hold that, just as a State may not block an indigent petty offender\u2019s access to an appeal afforded others, see Mayer v. Chicago, 404 U. S. 189, 195-196 (1971), so Mississippi may not deny M. L. B., because of her poverty, appellate review of the sufficiency of the evidence on which the trial court found her unfit to remain a parent.\nI\nPetitioner M. L. B. and respondent S. L. J. are, respectively, the biological mother and father of two children, a boy born in April 1985, and a girl born in February 1987. In June 1992, after a marriage that endured nearly eight years, M. L. B. and S. L. J. were divorced. The children remained in their father\u2019s custody, as M. L. B. and S. L. J. had agreed at the time of the divorce.\nS. L. J. married respondent J. P. J. in September 1992. In November of the following year, S. L. J. and J. P. J. filed suit in Chancery Court in Mississippi, seeking to terminate the parental rights of M. L. B. and to gain court approval for adoption of the children by their stepmother, J. P. J. The complaint alleged that M. L. B. had not maintained reasonable visitation and was in arrears on child support payments. M. L. B. counterclaimed, seeking primary custody of both children and contending that S. L. J. had not permitted her reasonable visitation, despite a provision in the divorce decree that he do so.\nAfter taking evidence on August 18, November 2, and December 12, 1994, the Chancellor, in a decree filed December 14, 1994, terminated all parental rights of the natural mother, approved the adoption, and ordered that J. P. J., the adopting parent, be shown as the mother of the children on their birth certificates. Twice reciting a segment of the governing Mississippi statute, Miss. Code Ann. \u00a7 93 \u2014 15\u2014 103(3)(e) (1994), the Chancellor declared that there had been a \u201csubstantial erosion of the relationship between the natural mother, [M. L. BJ, and the minor children,\u201d which had been caused \u201cat least in part by [M. L. B.\u2019s] serious neglect, abuse, prolonged and unreasonable absence or unreasonable failure to visit or communicate with her minor children.\u201d App. to Pet. for Cert. 9, 10.\nThe Chancellor stated, without elaboration, that the natural father and his second wife had met their burden of proof by \u201cclear and convincing evidence.\u201d Id., at 10. Nothing in the Chancellor\u2019s order describes the evidence, however, or otherwise reveals precisely why M. L. B. was decreed, forevermore, a stranger to her children.\nIn January 1995, M. L. B. filed a timely appeal and paid the $100 filing fee. The Clerk of the Chancery Court, several days later, estimated the costs for preparing and transmitting the record: $1,900 for the transcript (950 pages at $2 per page); $438 for other documents in the record (219 pages at $2 per page); $4.36 for binders; and $10 for mailing. Id., at 15.\nMississippi grants civil litigants a right to appeal, but conditions that right on prepayment of costs. Miss. Code Ann. \u00a7\u00a711-51-3, 11-51-29 (Supp. 1996). Relevant portions of a transcript' must be ordered, and its preparation costs advanced by the appellant, if the appellant \u201cintends to urge on appeal,\u201d as M. L. B. did, \u201cthat a finding or conclusion is unsupported by the evidence or is contrary to the evidence.\u201d Miss. Rule of App. Proc. 10(b)(2) (1995); see also Miss. Code Ann. \u00a711-51-29 (Supp. 1996).\nUnable to pay $2,352.36, M. L. B. sought leave to appeal in forma pauperis. The Supreme Court of Mississippi denied her application in August 1995. Under its precedent, the court said, \u201c[t]he right to proceed in forma pauperis in civil cases exists only at the trial level.\u201d App. to Pet. for Cert. 3.\nM. L. B. had urged in Chancery Court and in the Supreme Court of Mississippi, and now urges in this Court, that\n\u201cwhere the State\u2019s judicial processes are invoked to secure so severe an alteration of a litigant\u2019s fundamental rights \u2014 the termination of the parental relationship with one\u2019s natural child \u2014 basic notions of fairness [and] of equal protection under the law,... guaranteed by [the Mississippi and Federal Constitutions], require that a person be afforded the right of appellate review though one is unable to pay the costs of such review in advance.\u201d Id., at 18.\nII\nCourts have confronted, in diverse settings, the age-old problem\u201d of \u201c[providing equal justice for poor and rich, weak and powerful alike.\u201d Griffin v. Illinois, 351 U. S. 12, 16 (1956). Concerning access to appeal in general, and transcripts needed to pursue appeals in particular, Griffin is the foundation case.\nGriffin involved an Illinois rule that effectively conditioned thoroughgoing appeals from criminal convictions on the defendant\u2019s procurement of a transcript of trial proceedings. See id., at 13-14, and nn. 2, 3 (noting, inter alia, that \u201cmandatory record,\u201d which an indigent defendant could obtain free of charge, did not afford the defendant an opportunity to seek review of trial errors). Indigent defendants, other than those sentenced to death, were not excepted from the rule, so in most cases, defendants without means to pay for a transcript had no access to appellate review at all. Although the Federal Constitution guarantees no right to appellate review, id., at 18, once a State affords that right, Griffin held, the State may not \u201cbolt the door to equal justice,\u201d id., at 24 (Frankfurter, J., concurring in judgment).\nThe plurality in Griffin recognized \u201cthe importance of appellate review to a correct adjudication of guilt or innocence.\u201d Id., at 18. \u201c[T]o deny adequate review to the poor,\u201d the plurality observed, \u201cmeans that many of them may lose their life, liberty or property because of unjust convictions which appellate courts would set aside.\u201d Id., at 19. Judging the Illinois rule inconsonant with the Fourteenth Amendment, the Griffin plurality drew support from the Due Process and Equal Protection Clauses. Id., at 13, 18.\nJustice Frankfurter, concurring in the judgment in Griffin, emphasized and explained the decision\u2019s equal protection underpinning:\n\u201cOf course a State need not equalize economic conditions. . . . But when a State deems it wise and just that convictions be susceptible to review by an appellate court, it cannot by force of its exactions draw a line which precludes convicted indigent persons, forsooth erroneously convicted, from securing such a review . . . Id., at 23.\nSee also Ross v. Moffitt, 417 U. S. 600, 607 (1974) (Griffin and succeeding decisions \u201cstand for the proposition that a State cannot arbitrarily cut off appeal rights for indigents while leaving open avenues of appeal for more affluent persons.\u201d). Summarizing the Griffin line of decisions regarding an indigent defendant\u2019s access to appellate review of a conviction, we said in Rinaldi v. Yeager, 384 U. S. 305, 310 (1966): \u201cThis Court has never held that the States are required to establish avenues of appellate review, but it is now fundamental that, once established, these avenues must be kept free of unreasoned distinctions that can only impede open and equal access to the courts.\u201d\nOf prime relevance to the question presented by M. L. B.\u2019s petition, Griffin\u2019s principle has not been confined to cases in which imprisonment is at stake. The key case is Mayer v. Chicago, 404 U. S. 189 (1971). Mayer involved an indigent defendant convicted on nonfelony charges of violating two city ordinances. Fined $250 for each offense, the defendant petitioned for a transcript to support his appeal. He alleged prosecutorial misconduct and insufficient evidence to convict. The State provided free transcripts for indigent appellants in felony cases only. We declined to limit Griffin to cases in which the defendant faced incarceration. \u201cThe invidiousness of the discrimination that exists when criminal procedures are made available only to those who can pay,\u201d the Court said in Mayer, \u201cis not erased by any differences in the sentences that may be imposed.\u201d 404 U. S., at 197. Petty offenses could entail serious collateral consequences, the Mayer Court noted. Ibid. The Griffin principle, Mayer underscored, \u201cis a flat prohibition,\u201d 404 U. S., at 196, against \u201cmaking access to appellate processes from even [the State\u2019s] most inferior courts depend upon the [convicted] defendant\u2019s ability to pay,\u201d id., at 197. An impecunious party, the Court ruled, whether found guilty of a felony or conduct only \u201cquasi criminal in nature,\u201d id., at 196, \u201ccannot be denied a record of sufficient completeness to permit proper [appellate] consideration of his claims,\u201d id., at 198 (internal quotation marks omitted).\nIn contrast to the \u201cflat prohibition\u201d of \u201cbolted doors\u201d that the Griffin line of cases securely established, the right to counsel at state expense,, as delineated in our decisions, is less encompassing. A State must provide trial counsel for an indigent defendant charged with a felony, Gideon v. Wainwright, 372 U. S. 335, 339 (1963), but that right does not extend to nonfelony trials if no term of imprisonment is actually imposed, Scott v. Illinois, 440 U. S. 367, 373-374 (1979). A State\u2019s obligation to provide appellate counsel to poor defendants faced with incarceration applies to appeals of right. Douglas v. California, 372 U. S. 353, 357 (1963). In Ross v. Moffitt, however, we held that neither the Due Process Clause nor the Equal Protection Clause requires a State to provide counsel at state expense to an indigent prisoner pursuing a discretionary appeal in the state system or petitioning for review in this Court. 417 U. S., at 610, 612, 616-618.\nIll\nWe have also recognized a narrow category of civil cases in which the State must provide access to its judicial processes without regard to a party\u2019s ability to pay court fees. In Boddie v. Connecticut, 401 U. S. 371 (1971), we held that the State could not deny a divorce to a married couple based on their inability to pay approximately $60 in court costs. Crucial to our decision in Boddie was the fundamental interest at stake. \u201c[Gjiven the basic position of the marriage relationship in this society\u2019s hierarchy of values and the concomitant state monopolization of the means for legally dissolving this relationship,\u201d we said, due process \u201cprohibit[s] a State from denying, solely because of inability to pay, access to its courts to individuals who seek judicial dissolution of their marriages.\u201d Id., at 374; see also Little v. Streater, 452 U. S. 1, 13-17 (1981) (State must pay for blood grouping tests sought by an indigent defendant to enable him to contest a paternity suit).\nSoon after Boddie, in Lindsey v. Normet, 405 U. S. 56 (1972), the Court confronted a double-bond requirement imposed by Oregon law only on tenants seeking to appeal adverse decisions in eviction actions. We referred first to precedent recognizing that, \u201cif a full and fair trial on the merits is provided, the Due Process Clause of the Fourteenth Amendment does not require a State to provide appellate review.\u201d Id., at 77. We next stated, however, that \u201c[w]hen an appeal is afforded, ... it cannot be granted to some litigants and capriciously or arbitrarily denied to others without violating the Equal Protection Clause.\u201d Ibid. Oregon\u2019s double-bond requirement failed equal protection measurement, we concluded, because it raised a substantial barrier to appeal for a particular class of litigants \u2014 tenants facing eviction \u2014 a barrier \u201cfaced by no other civil litigant in Oregon.\u201d Id., at 79. The Court pointed out in Lindsey that the classification there at issue disadvantaged nonindigent as well as indigent appellants, ibid.; the Lindsey decision, therefore, does not guide our inquiry here.\nThe following year, in United States v. Kras, 409 U. S. 434 (1973), the Court clarified that a constitutional requirement to waive court fees in civil cases is the exception, not the general rule.- Kras concerned fees, totaling $50, required to secure a discharge in bankruptcy. Id., at 436. The Court recalled in Kras that \u201c[o]n many occasions we have recognized the fundamental importance . . . under our Constitution\u201d of \u201cthe associational interests that surround the establishment and dissolution of th[e] [marital] relationship.\u201d Id., at 444. But bankruptcy discharge entails no \u201cfundamental interest,\u201d we said. Id., at 445. Although \u201cobtaining [a] desired new start in life [is] important,\u201d that interest, the Court explained, \u201cdoes not rise to the same constitutional level\u201d as the interest in establishing or dissolving a marriage. Ibid. Nor is resort to court the sole path to securing debt forgiveness, we stressed; in contrast, termination of a marriage, we reiterated, requires access to the State\u2019s judicial machinery. Id., at 445-446; see Boddie, 401 U. S., at 376.\nIn Ortwein v. Schwab, 410 U. S. 656 (1973) (per curiam), the Court adhered to the line drawn in Kras. The appellants in Ortwein sought court review of agency determinations reducing their welfare benefits. Alleging poverty, they challenged, as applied to them, an Oregon statute requiring appellants in civil cases to pay a $25 fee. We summarily affirmed the Oregon Supreme Court\u2019s judgment rejecting appellants\u2019 challenge. As in Kras, the Court saw no \u201c \u2018fundamental interest. . . gained or lost depending on the availability\u2019 of the relief sought by [the complainants].\u201d 410 U. S., at 659 (quoting Kras, 409 U. S., at 445). Absent a fundamental interest or classification attracting heightened scrutiny, we said, the applicable equal protection standard \u201cis that of rational justification,\u201d a requirement we found satisfied by Oregon\u2019s need for revenue to offset the expenses of its court system. 410 U. S., at 660. We expressly rejected the Ortwein appellants\u2019 argument that a fee waiver was required for all civil appeals simply because the State chose to permit in forma pauperis filings in special classes of civil appeals, including appeals from terminations of parental rights. Id., at 661.\nIn sum, as Ortwein underscored, this Court has 61. tended Griffin to the broad array of civil cases. But tellingly, the Court has consistently set apart from the mine run of cases those involving state controls or intrusions on family relationships. In that domain, to guard against undue official intrusion, the Court has examined closely and contextually the importance of the governmental interest advanced in defense of the intrusion. Cf. Moore v. East Cleveland, 431 U. S. 494 (1977).\nIV\nChoices about marriage, family life, and the upbringing of children are among associational rights this Court has ranked as \u201cof basic importance in our society,\u201d Boddie, 401 U. S., at 376, rights sheltered by the Fourteenth Amendment against the State\u2019s unwarranted usurpation, disregard, or disrespect. See, for example, Turner v. Safley, 482 U. S. 78 (1987), Zablocki v. Redhail, 434 U. S. 374 (1978), and Loving v. Virginia, 388 U. S. 1 (1967) (marriage); Skinner v. Oklahoma ex rel. Williamson, 316 U. S. 535 (1942) (procreation); Pierce v. Society of Sisters, 268 U. S. 510 (1925), and Meyer v. Nebraska, 262 U. S. 390 (1923) (raising children). M. L. B.\u2019s case, involving the State\u2019s authority to sever permanently a parent-child bond, demands the close consideration the Court has long required when a family association so undeniably important is at stake. We approach M. L. B.\u2019s petition mindful of the gravity of the sanction imposed on her and in light of two prior decisions most immediately in point: Lassiter v. Department of Social Servs. of Durham Cty., 452 U. S. 18 (1981), and Santosky v. Kramer, 455 U. S. 745 (1982).\nLassiter concerned the appointment of counsel for indigent persons seeking to defend against the State\u2019s termination of their parental status. The Court held that appointed counsel was not routinely required to assure a fair adjudication; instead, a case-by-case determination of the need for counsel would suffice, an assessment to be made \u201cin the first instance by the trial court, subject ... to appellate review.\u201d 452 U. S., at 32.\nFor probation-revocation hearings where loss of conditional liberty is at issue, the Lassiter Court observed, our precedent is not doctrinaire; due process is provided, we have held, when the decision whether counsel should be appointed is made on a case-by-case basis. See Gagnon v. Scarpelli, 411 U. S. 778, 790 (1973). In criminal prosecutions that do not lead to the defendant\u2019s incarceration, however, our precedent recognizes no right to appointed counsel. See Scott v. Illinois, 440 U. S., at 373-374. Parental termination cases, the Lassiter Court concluded, are most appropriately ranked with probation-revocation hearings: While the Court declined to recognize an automatic right to appointed counsel, it said that an appointment would be due when warranted by the character and difficulty of the case. See Lassiter, 452 U. S., at 31-32.\nSignificant to the disposition of M. L. B.\u2019s case, the Las-siter Court considered it \u201cplain . .. that a parent\u2019s desire for and right to \u2018the companionship, care, custody, and management of his or her children\u2019 is an important interest,\u201d one that \u201c \u2018undeniably warrants deference and, absent a powerful countervailing interest, protection.\u2019\u201d Id., at 27 (quoting Stanley v. Illinois, 405 U. S. 645, 651 (1972)). The object of the proceeding is \u201cnot simply to infringe upon [the parent\u2019s] interest,\u201d the Court recognized, \u201cbut to end it\u201d; thus, a decision against the parent \u201cwork[s] a unique kind of deprivation.\u201d Lassiter, 452 U. S., at 27. For that reason, \u201c[a] parent\u2019s interest in the accuracy and justice of the decision . . . is ... a commanding one.\u201d Ibid.; see also id., at 39 (Black-mun, J., dissenting) (\u201cA termination of parental rights is both total and irrevocable. Unlike other custody proceedings, it leaves the parent with no right to visit or communicate with the child . . . .\u201d (footnote omitted)).\n. . . Santosky held that a \u201cclear and convincing\u201d proof standard is constitutionally required in parental termination proceedings. 455 U. S., at 769-770. In so ruling, the Court again emphasized that a termination decree is \u201cfinal and irrevocable.\u201d Id., at 759 (emphasis in original). \u201cFew forms of state action,\u201d the Court said, \u201care both so severe and so irreversible.\u201d Ibid. As in Lassiter, the Court characterized the parent\u2019s interest as \u201ccommanding,\u201d indeed, \u201cfar more precious than any property right.\u201d 455 U. S., at 758-759.\nAlthough both Lassiter and Santosky yielded divided opinions, the Court was unanimously of the view that \u201cthe interest of parents in their relationship with their children is sufficiently fundamental to come within the finite class of liberty interests protected by the Fourteenth Amendment.\u201d 455 U. S., at 774 (Rehnquist, J., dissenting). It was also the Court\u2019s unanimous view that \u201c[f]ew consequences of judicial action are so grave as the severance of natural family ties.\u201d Id., at 787.\nV\nGuided by this Court\u2019s precedent on an indigent\u2019s access to judicial processes in criminal and civil cases, and on proceedings to terminate parental status, we turn to the classification question this case presents: Does the Fourteenth Amendment require Mississippi to accord M. L. B. access to an appeal \u2014 available but for her inability to advance required costs \u2014 before she is forever branded unfit for affiliation with her children? Respondents urge us to classify M. L. B.\u2019s case with the generality of civil cases, in which indigent persons have no constitutional right to proceed in forma pauperis. See supra, at 114-116. M. L. B., on the other hand, maintains that the accusatory state action she is trying to fend off is barely distinguishable from criminal condemnation in view of the magnitude and permanence of the loss she faces. Cf. In re Gault, 387 U. S. 1, 50, 55 (1967) (resisting \u201cfeeble enticement of the \u2018civil\u2019 label-of-convenience,\u201d and holding that Fifth Amendment\u2019s safeguard against self-incrimination applies in juvenile proceedings). See also Santosky, 455 U. S., at 756, 760 (recognizing stigmatic effect of parental status termination decree: \u201c[I]t entails a judicial determination that [a parent is] unfit to raise [her] own children.\u201d). For the purpose at hand, M. L. B. asks us to treat her parental termination appeal as we have treated petty offense appeals; she urges us to adhere to the reasoning in Mayer v. Chicago, 404 U. S. 189 (1971), see supra, at 111-112, and rule that Mississippi may not withhold the transcript M. L. B. needs to gain review of the order ending her parental status. Guided by Lassiter and San-to sky, and other decisions acknowledging the primacy of the parent-child relationship, e. g., Stanley v. Illinois, 405 U. S., at 651; Meyer v. Nebraska, 262 U. S., at 399, we agree that the Mayer decision points to the disposition proper in this case.\nWe observe first that the Court\u2019s decisions concerning access to judicial processes, commencing with Griffin and running through Mayer, reflect both equal protection and due process concerns. See Ross v. Moffitt, 417 U. S., at 608-609. As we said in Bearden v. Georgia, 461 U. S. 660, 665 (1983), in the Court\u2019s Griffin-line cases, \u201c[d]ue process and equal protection principles converge.\u201d The equal protection concern relates to the legitimacy of fencing out would-be appellants based solely on their inability to pay core costs. See Griffin, 351 U. S., at 23 (Frankfurter, J., concurring in judgment) (cited supra, at 110-111). The due process concern homes in on the essential fairness of the state-ordered proceedings anterior to adverse state action. See Ross, 417 U. S., at 609. A \u201cprecise rationale\u201d has not been composed, id., at 608, because cases of this order \u201ccannot be resolved by resort to easy slogans or pigeonhole analysis,\u201d Bearden, 461 U. S., at 666. Nevertheless, \u201c[m]ost decisions in this area,\u201d we have recognized, \u201cres[t] on an equal protection framework,\u201d id., at 665, as M. L. B.\u2019s plea heavily does, for, as we earlier observed, see supra, at 110, due process does not independently require that the State provide a right to appeal. We place this case within the framework established by our past decisions in this area. In line with those decisions, we inspect the character and intensity of the individual interest at stake, on the one hand, and the State\u2019s justification for its exaction, on the other. See Bearden, 461 U. S., at 666-667.\nWe now focus on Mayer and the considerations linking that decision to M. L. B.\u2019s case. Mayer, described supra, at 111-112, applied Griffin to a petty offender, fined a total of $500, who sought to appeal from the trial court\u2019s judgment. See Mayer, 404 U. S., at 190. An \u201cimpecunious medical student,\u201d id., at 197, the defendant in Mayer could not pay for a transcript. We held that the State must afford him a record complete enough to allow fair appellate consideration of his claims. The defendant in Mayer faced no term of confinement, but the conviction, we observed, could affect his professional prospects and, possibly, even bar him from the practice of medicine. Ibid. The State\u2019s pocketbook interest in advance payment for a transcript, we concluded, was unimpressive when measured against the stakes for the defendant. Ibid.\nSimilarly here, the stakes for petitioner M. L. B. \u2014 forced dissolution of her parental rights \u2014 are large, \u201c \u2018more substantial than mere loss of money.\u2019\u201d Santosky, 455 U. S., at 756 (quoting Addington v. Texas, 441 U. S. 418, 424 (1979)). In contrast to loss of custody, which does not sever the parent-child bond, parental status termination is \u201cirretrievably] destructive]\u201d of the most fundamental family relationship. Santosky, 455 U. S., at 753. And the risk of error, Mississippi\u2019s experience shows, is considerable. See supra, at 109, n. 3.\nConsistent with Santosky, Mississippi has, by statute, adopted a \u201cclear and convincing proof\u201d standard for parental status termination cases. Miss. Code Ann. \u00a793-15-109 (Supp. 1996). Nevertheless, the Chancellor\u2019s termination order in this case simply recites statutory language; it describes no evidence, and otherwise details no reasons for finding M. L. B. \u201cclear[ly] and eonvincing[ly]\u201d unfit to be a parent. See supra, at 107-108. Only a transcript can reveal to judicial minds other than the Chancellor\u2019s the sufficiency, or insufficiency, of the evidence to support his stern judgment. is\nThe countervailing government interest, as in Mayer, is financial. Mississippi urges, as the justification for its appeal cost prepayment requirement, the State\u2019s legitimate interest in offsetting the costs of its court system. Brief for Respondents 4, 8, n. 1, 27-30. But in the tightly circumscribed category of parental status termination cases, cf. supra, at 118, n. 11, appeals are few, and not likely to impose an undue' burden on the State. See Brief for Petitioner 20, 25 (observing that only 16 reported appeals, in Mississippi from 1980 until 1996 referred to the State\u2019s termination statute, and only 12 of those decisions addressed the merits of the grant or denial of parental rights); cf. Brief for Respondents 28 (of 63,765 civil actions filed in Mississippi Chancery Courts in 1995, 194 involved termination of parental rights; of cases decided on appeal in Mississippi in 1995 (including Court of Appeals and Supreme Court cases), 492 were first appeals of criminal convictions, 67 involved domestic relations, 16 involved child custody). Mississippi\u2019s experience with criminal appeals is noteworthy in this regard. In 1995, the Mississippi Court of Appeals disposed of 298 first appeals from criminal convictions, Sup. Ct. of Miss. Ann. Rep. 42 (1995); of those appeals, only seven were appeals from misdemeanor convictions, ibid., notwithstanding our holding in Mayer requiring in forma pauperis transcript access in petty offense prosecutions.\nIn States providing criminal appeals, as we earlier recounted, an indigent\u2019s access to appeal, through a transcript of relevant trial proceedings, is secure under our precedent. See supra, at 110-112. That equal access right holds for petty offenses as well as for felonies. But counsel at state expense, we have held, is a constitutional requirement, even in the first instance, only when the defendant faces time in confinement. See supra, at 113. When deprivation of parental status is at stake, however, counsel is sometimes part of the process that is due. See Lassiter, 452 U. S., at 31-32. It would be anomalous to recognize a right to a transcript needed to appeal a misdemeanor conviction \u2014 though trial counsel may be flatly denied \u2014 but hold, at the same time, that a transcript need not be prepared for M. L. B. \u2014 though were her defense sufficiently complex, state-paid counsel, as Lassiter instructs, would be designated for her.\nIn aligning M. L. B.\u2019s case and Mayer \u2014 parental status termination decrees and criminal convictions that carry no jail time \u2014 for appeal access purposes, we do not question the general rule, stated in Ortwein, that fee requirements ordinarily are examined only for rationality. See supra, at 115-116. The State\u2019s need for revenue to offset costs, in the mine run of cases, satisfies the rationality requirement, see Ortwein, 410 U. S., at 660; States are not forced by the Constitution to adjust all tolls to account for \u201cdisparity in material circumstances.\u201d Griffin, 351 U. S., at 23 (Frankfurter, J., concurring in judgment).\nBut our cases solidly establish two exceptions to that general rule. The basic right to participate in political processes as voters and candidates cannot be limited to those who can pay for a license. Nor may access to judicial processes in cases criminal or \u201cquasi criminal in nature,\u201d Mayer, 404 U. S., at 196 (citation and internal quotation marks omitted), turn on ability to pay. In accord with the substance and sense of our decisions in Lassiter and Santosky, see supra, at 117-120, we place decrees forever terminating parental rights in the category of cases in which the State may not \u201cbolt the door to equal justice,\u201d Griffin, 351 U. S., at 24 (Frankfurter, J., concurring in judgment); see supra, at 110.\n>\nIn numerous cases, respondents point out, the Court has held that government \u201cneed not provide funds so that people can exercise even fundamental rights.\u201d Brief for Respondents 12; see, e. g., Lyng v. Automobile Workers, 485 U. S. 360, 363, n. 2, 370-374 (1988) (rejecting equal protection attack on amendment to Food Stamp Act providing that no household could become eligible for benefits while a household member was on strike); Regan v. Taxation with Representation of Wash., 461 U. S. 540, 543-544, 550-551 (1983) (rejecting nonprofit organization\u2019s claims of free speech and equal protection rights to receive tax deductible contributions to support its lobbying activity); Harris v. McRae, 448 U. S. 297, 321-326 (1980) (Medicaid funding need not be provided for women seeking medically necessary abortions). A decision for M. L. B., respondents contend, would dishonor our cases recognizing that the Constitution \u201cgenerally eonfer[s] no affirmative right to governmental aid, even where such aid may be necessary to secure life, liberty, or property interests of which the government itself may not deprive the individual.\u201d DeShaney v. Winnebago County Dept. of Social Servs., 489 U. S. 189, 196 (1989).\nComplainants in the cases on which respondents rely sought state aid to subsidize their privately initiated action or to alleviate the consequences of differences in economic circumstances that existed apart from state action. M. L. B.\u2019s complaint is of a different order. She is endeavoring to defend against the State\u2019s destruction of her family bonds, and to resist the brand associated with a parental unfitness adjudication.. Like a defendant resisting criminal conviction, she seeks to be spared from the State\u2019s devastatingly adverse action. That is the very reason we have paired her case with Mayer, not with Ortwein or Kras, discussed supra, at 114-116.\nRespondents also suggest that Washington v. Davis, 426 U. S. 229 (1976), is instructive because it rejects the notion \u201cthat a law, neutral on its face and serving ends otherwise within the power of government to pursue, the Equal Protection Clause simply because it may affect a greater proportion of one race than of another,\u201d id., at 242. \u201cThis must be all the more true,\u201d respondents urge, \u201cwith respect to an allegedly disparate impact on a class [here, the poor] that, unlike race, is not suspect.\u201d Brief for Respondents 31.\nents 31. Washington v. Davis, however, does not have the sweeping effect respondents attribute to it. That ease involved a verbal skill test administered to prospective Government employees. \u201c[A] far greater proportion of blacks \u2014 four times as many \u2014 failed the test than did whites.\u201d 426 U. S., at 237. But the successful test takers included members of both races, as did the unsuccessful examinees. Disproportionate impact, standing alone, the Court held, was insufficient to prove unconstitutional racial discrimination. Were it otherwise, a host of laws would be called into question, \u201ca whole range of tax, welfare, public service, regulatory, and licensing statutes that may be more burdensome to the poor and to the average black than to the more affluent white.\u201d Id., at 2case at hand\nId., at To comprehend the difference between the case at hand and cases controlled by Washington v. Davis, one need look no further than this Court\u2019s opinion in Williams v. Illinois, 399 U. S. 235 (1970). Williams held unconstitutional an Illinois law under which an indigent offender could be continued in confinement beyond the maximum prison term specified by statute if his indigency prevented him from satisfying the monetary portion of the sentence. The Court described that law as \u201c\u2018nondiscriminatory on its face,\u2019\u201d and recalled that the law found incompatible with the Constitution in Griffin had been so characterized. 399 U. S., at 242 (quoting Griffin, 351 U. S., at 17, n. 11); see Griffin, 351 U. S., at 17, n. 11 (\u201c[A] law nondiscriminatory on its face may be grossly discriminatory in its operation.\u201d). But the Williams Court went on to explain that \u201cthe Illinois statute in operative effect exposes only indigents to the risk of imprisonment beyond the statutory maximum.\u201d 399 U. S., at 242 (emphasis \u25a0 added). Sanctions of the Williams genre, like the Mississippi prescription here at issue, are not merely disproportionate in impact. Rather, they are wholly contingent on one\u2019s ability to pay, and thus \u201cvisi[t] different consequences on two categories of persons,\u201d ibid.; they apply to all indigents and do not reach anyone outside that class.\nIn sum, under respondents\u2019 reading of Washington v. Davis, our overruling of the Griffin line of cases would be two decades overdue. It suffices to point out that this Court has not so conceived the meaning and effect of our 1976 \u201cdisproportionate impact\u201d precedent. See Bearden v. Georgia, 461 U. S., at 664-665 (adhering in 1983 to \u201cGriffin\u2019s principle of \u2018equal justice\u2019 \u201d).\nRespondents and the dissenters urge that we will open floodgates if we do not rigidly restrict Griffin to cases typed \u201ccriminal.\u201d See post, at 141-144 (Thomas, J., dissenting); Brief for Respondents 27-28. But we have repeatedly noticed what sets parental status termination decrees apart from mine run civil actions, even from other domestic relations matters such as divorce, paternity, and child custody. See supra, at 117-120, and n. 11. To recapitulate, termination decrees \u201cwor[k] a unique kind of deprivation.\u201d Lassiter, 452 U. S., at 27. In contrast to matters modifiable at the parties\u2019 will or based on changed circumstances, termination adjudications involve the awesome authority of the State \u201cto destroy permanently all legal recognition of the parental relationship.\u201d Rivera, 483 U. S., at 580. Our Las-siter and Santosky decisions, recognizing that parental termination decrees are among the most severe forms of state action, Santosky, 455 U. S., at 759, have not served as precedent in other areas. See supra, at 118, n. 11. We are therefore satisfied that the label \u201ccivil\u201d should not entice us to leave undisturbed the Mississippi courts\u2019 disposition of this case. Cf. In re Gault, 387 U. S., at 50.\n* * *\nFor the reasons stated, we hold that Mississippi may not withhold from M. L. B. \u201ca \u2018record of sufficient completeness\u2019 to permit proper [appellate] consideration of [her] claims.\u201d Mayer, 404 U. S., at 198. Accordingly, we reverse the judgment of the Supreme Court of Mississippi and remand the ease for further proceedings not inconsistent with this opinion. ordered.\nIt is so ordered.\nMississippi Code Ann. \u00a7 93-15-103(3) (1994) sets forth several grounds for termination of parental rights, including, in subsection (3)(e), \u201cwhen there is [a] substantial erosion of the relationship between the parent and child which was caused at least in part by the parent\u2019s serious neglect, abuse, prolonged and unreasonable absence, unreasonable failure to visit or communicate, or prolonged imprisonment.\u201d\nM. L. B. notes that, \u201cin repeating the catch-all language of [the statute], the Chancellor said that [she] was guilty of \u2018serious . . . abuse.\u2019 \u201d Reply Brief 6, n. 1. \u201cHowever,\u201d M. L. B. adds, \u201cthere was no allegation of abuse in the complaint in this case or at any other stage of the proceedings.\u201d Ibid.\nIn fact, Mississippi, by statute, provides for coverage of transcript fees and other costs for indigents in civil commitment appeals. Miss. Code Ann. \u00a7 41-21-83 (Supp. 1996) (record on appeal shall include transcript of commitment hearing); Miss. Code Ann. \u00a741-21-85 (1972) (all costs of hearing or appeal shall be borne by state board of mental health when patient is indigent).\nOn the efficacy of appellate review in parental status termination cases, M. L. B. notes that of the eight reported appellate challenges to Mississippi trial court termination orders from 1980 through May 1996, three were reversed by the Mississippi Supreme Court for failure to meet the \u201cclear and convincing\u201d proof standard. Brief for Petitioner 20; see also Reply Brief 6 (\u201c[I]n civil cases generally, the Mississippi Court of Appeals reversed or vacated nearly 39% of the trial court decisions it reviewed in 1995 and the Mississippi Supreme Court reversed or vacated nearly 37%. Supreme Court of Mississippi, 1995 Annual Report, pp. 22, 41.\u201d).\nSee, e.g., Williams v. Oklahoma City, 395 U. S. 458, 458-459 (1969) (per curiam) (transcript needed to perfect appeal must be furnished at state expense to indigent defendant sentenced to 90 days in jail and a $50 fine for drunk driving); Long v. District Court of Iowa, Lee Cty., 385 U. S. 192, 192-194 (1966) (per curiam) (transcript must be furnished at state expense to enable indigent state habeas corpus petitioner to appeal denial of relief); Smith v. Bennett, 365 U. S. 708, 708-709 (1961) (filing fee to process state habeas corpus application must be waived for indigent prisoner); Burns v. Ohio, 360 U. S. 252, 253, 257-258 (1959) (filing fee for motion for leave to appeal from judgment of intermediate appellate court to State Supreme Court must be waived when defendant is indigent).\nGriffin did not impose an inflexible requirement that a State provide a full trial transcript to an indigent defendant pursuing an appeal. See Griffin v. Illinois, 351 U. S. 12, 20 (1956) (State need not purchase a stenographer\u2019s transcript in every case where an indigent defendant cannot buy it; State \u201cSupreme Court may find other means of affording adequate and effective appellate review to indigent defendants.\u201d). In Draper v. Washington, 372 U. S. 487 (1963), we invalidated a state rule that tied an indigent defendant\u2019s ability to obtain a transcript at public expense to the trial judge\u2019s finding that the defendant\u2019s appeal was not frivolous. Id., at 498-500. We emphasized, however, that the Griffin requirement is not rigid. \u201cAlternative methods of reporting trial proceedings,\u201d we observed, \u201care permissible if they place before the appellate court an equivalent report of the events at trial from which the appellant\u2019s contentions arise.\u201d 372 U. S., at 495. Moreover, we held, an indigent defendant is entitled only to those parts of the trial record that are \u201cgermane to consideration of the appeal.\u201d Ibid.; see also Mayer v. Chicago, 404 U. S. 189, 194 (1971) (\u201cA record of sufficient completeness does not translate automatically into a complete verbatim transcript.\u201d (internal quotation marks omitted)).\nAs examples, the Court listed: Eisenstadt v. Baird, 405 U. S. 438, 453 (1972) (right to be free from government interference in deciding whether to bear or beget a child is \u201cfundamental^],\u201d and may not be burdened based upon marital status); Loving v. Virginia, 388 U. S. 1, 12 (1967) (\u201cMarriage is [a] \u2018basic civil righ[t),\u201d\u2019 and cannot be denied based on a racial classification, (citations omitted)); Griswold v. Connecticut, 381 U. S. 479, 485-486 (1965) (marital relationship \u201cis an association that promotes a way of life,... a harmony in living,... a bilateral loyalty,\u201d and the use of contraception within marriage is protected against government intrusion); Skinner v. Oklahoma ex rel. Williamson, 316 U. S. 535, 541 (1942) (Because the power to sterilize affects \u201ca basic liberty[,]... strict scrutiny of the classification which a State makes in a sterilization law is essential.\u201d); Meyer v. Nebraska, 262 U. S. 390, 399 (1923) (recognizing liberty interest in raising children). See Kras, 409 U. S., at 444.\nThe Court ranked the prescription in Kras with economic and social welfare legislation generally, and cited among examples: Jefferson v. Hackney, 406 U. S. 535, 546 (1972) (Texas scheme for allocating limited welfare benefits is a rational legislative \u201ceffor[t] to tackle the problems of the poor and the needy.\u201d); Richardson v. Belcher, 404 U. S. 78 (1971) (federal statute mandating reductions in Social Security benefits to reflect workers\u2019 compensation payments is social welfare regulation that survives rational-basis review); Dandridge v. Williams, 397 U. S. 471, 483, 487 (1970) (Maryland \u201cmaximum grant regulation\u201d limiting family welfare benefits is economic, social welfare regulation that is \u201crationally based and free from invidious discrimination.\u201d); Flemming v. Nestor, 363 U. S. 603, 606, 611 (1960) (The right to receive benefits under the Social Security Act is not \u201can accrued property right,\u201d but Congress may not take away benefits arbitrarily.). See Kras, 409 U. S., at 445-446.\nAlthough the termination proceeding in this case was initiated by private parties as a prelude to an adoption petition, rather than by a state agency, the challenged state action remains essentially the same: M. L. B. resists the imposition of an official decree extinguishing, as no power other than the State can, her parent-child relationships.\nThe Court noted, among other considerations, that petitions to terminate parental rights may charge criminal activity and that \u201c[pjarents so accused may need legal counsel to guide them in understanding the problems such petitions may create.\u201d Lassiter, 452 U. S., at 27, n. 3.\nEarlier, in Addington v. Texas, 441 U. S. 418,431-432 (1979), the Court concluded that the Fourteenth Amendment requires a \u201cclear and convincing\u201d standard of proof in civil commitment proceedings.\nIn Rivera v. Minnich, 483 U. S. 574 (1987), the Court declined to extend Santosky to paternity proceedings. The Court distinguished the State\u2019s imposition of the legal obligations attending a biological relationship between parent and child from the State\u2019s termination of a fully existing parent-child relationship. See Rivera, 483 U. S., at 579-582. In drawing this distinction, the Court found it enlightening that state legislatures had similarly separated the two proceedings: Most jurisdictions applied a \u201cpreponderance of the evidence\u201d standard in paternity cases, while 38 jurisdictions, at the time Santosky was decided, required a higher standard of proof in proceedings to terminate parental rights. See Rivera, 483 U. S., at 578-579 (citing Santosky, 455 U. S., at 749-750).\nSee supra, at 116, n. 8.\nMany States provide for in forma pauperis appeals, including transcripts, in civil eases generally. See, e.g., Alaska Rule App. Proc. 209(a)(3) (1996); Conn. Rule App. Proc. 4017 (1996); D. C. Code Ann. \u00a7 15-712 (1995); Idaho Code \u00a731-3220(5) (1996); Ill. Comp. Stat., ch. 735, \u00a75/ 5 \u2014 105.5(b) (Supp. 1996); Ky. Rev. Stat. Ann. \u00a7453.190 (Baldwin 1991); La. Code Civ. Proc. Ann., Art. 5185 (West Supp. 1996); Me. Rule Civ. Proc. 91(f) (1996); Minn. Stat. \u00a7563.01, subd. 7 (1994); Mo. Rev. Stat. \u00a7512.150 (1994); Neb. Rev. Stat. \u00a725-2306 (1995); Nev. Rev. Stat. \u00a712.015.2 (1995); N. M. Stat. Ann. \u00a739-3-12 (1991); N. Y. Civ. Prac. Law \u00a7 1102(b) (McKinney 1976); Ore. Rev. Stat. \u00a7 21.605(3)(a) (1991); Pa. Rule Jud. Admin. 5000.2(h) (1996); Tex. Rule App. Proc. 53(j)(l) (1996); Vt. Rule App. Proc. 10(b)(4) (1996); Wash. Rule App. Proe. 15.4(d) (1996); W. Va. Code \u00a7 59-2-1(a) (Supp. 1996); State ex rel. Girouard v. Circuit Court for Jackson County, 155 Wis. 2d 148, 454 N. W. 2d 792 (1990).\nSeveral States deal discretely with informa pauperis appeals, including transcripts, in parental status termination cases. See, e. g., In re Appeal in Pima County v. Howard, 112 Ariz. 170, 540 P. 2d 642 (1975); Cal. Family Code Ann. \u00a7 7895(c) (West 1994); Colo. Rev. Stat. \u00a7 19-3-609 (Supp. 1996); Nix v. Department of Human Resources, 236 Ga. 794, 225 S. E. 2d 306 (1976); In re Chambers, 261 Iowa 31, 152 N. W. 2d 818 (1967); Kan. Stat. Ann. \u00a7 38-1593 (1986); In re Karren, 280 Minn. 377, 159 N. W. 2d 402 (1968); Mich. Rule P. Ct. 5.974(H)(3) (1996); In re Dotson, 72 N. J. 112, 367 A. 2d 1160 (1976); State ex rel. Heller v. Miller, 61 Ohio St. 2d 6, 399 N. E. 2d 66 (1980); Ex parte Cauthen, 291 S. C. 465, 354 S. E. 2d 381 (1987).\nThe pathmarking voting and ballot access decisions are Harper v. Virginia Bd. of Elections, 383 U. S. 663, 664, 666 (1966) (invalidating, as a denial of equal protection, an annual $1.50 poll tax imposed by Virginia on all residents over 21); Bullock v. Carter, 405 U. S. 134, 135, 145, 149 (1972) (invalidating Texas scheme under which candidates for local office had to pay fees as high as $8,900 to get on the ballot); Lubin v. Panish, 415 U. S. 709, 710, 718 (1974) (invalidating California statute requiring payment of a ballot-access fee fixed at a percentage of the salary for the office sought). exact fees\nNotably, the Court in Harper recognized that \u201ca State may exact fees from citizens for many different kinds of licenses.\u201d 383 U. S., at 668. For example, the State \u201ccan demand from all an equal fee for a driver\u2019s license.\u201d Ibid. But voting cannot hinge on ability to pay, the Court explained, for it is a \u2018\u201cfundamental political right . . . preservative of all rights.\u2019\u201d Id., at 667 (quoting Yick Wo v. Hopkins, 118 U. S. 356, 370 (1886)). Bullock rejected as justifications for excluding impecunious persons, the State\u2019s concern about unwieldy ballots and its interest in financing elections. 405 U. S., at 144-149. Lubin reaffirmed that a State may not require from an indigent candidate \u201cfees he cannot pay.\u201d 415 U. S., at 718.\nSee Personnel Administrator of Mass. v. Feeney, 442 U. S. 256 (1979); Arlington Heights v. Metropolitan Housing Development Corp., 429 U. S. 252 (1977).\nSix of the seven Justices in the majority in Washington v. Davis, 426 U. S. 229 (1976), had two Terms before Davis read our decisions in Griffin and related cases to hold that \u201c[t]he State cannot adopt procedures which leave an indigent defendant \u2018entirely cut off from any appeal at all,\u2019 by virtue of his indigency, or extend to such indigent defendants merely a \u2018meaningless ritual\u2019 while others in better economic circumstances have a \u2018meaningful appeal.\u2019\u201d Ross v. Moffitt, 417 U. S. 600, 612 (1974) (opinion of the Court by Rehnquist, J.) (citations omitted).",
+        "type": "majority",
+        "author": "Justice Ginsburg"
+      },
+      {
+        "text": "Justice Kennedy,\nconcurring in the judgment.\nThe Court gives a most careful and comprehensive recitation of the precedents from Griffin v. Illinois, 351 U. S. 12 (1956), through Mayer v. Chicago, 404 U. S. 189 (1971), and beyond, a line of decisions which invokes both equal protection and due process principles. The duality, as the Court notes, stems from Griffin itself, which produced no opinion for the Court and invoked strands of both constitutional doctrines.\nIn my view the cases most on point, and the ones which persuade me we must reverse the judgment now reviewed, are the decisions addressing procedures involving the rights and privileges inherent in family and personal relations. These are Boddie v. Connecticut, 401 U. S. 371 (1971); Lassiter v. Department of Social Servs. of Durham Cty., 452 U. S. 18 (1981); and Santosky v. Kramer, 455 U. S. 745 (1982), all eases resting exclusively upon the Due Process Clause. Here, due process is quite a sufficient basis for our holding.\nI acknowledge the authorities do not hold that an appeal is required, even in a criminal case; but given the existing appellate structure in Mississippi, the realities of the litigation process, and the fundamental interests at stake in this particular proceeding, the State may not erect a bar in the form of transcript and filing costs beyond this petitioner\u2019s means. The Court well describes the fundamental interests the petitioner has in ensuring that the order which terminated all her parental ties was based upon a fair assessment of the facts and the law. See Mathews v. Eldridge, 424 U. S. 319, 335 (1976). With these observations, I concur in the judgment.",
+        "type": "concurrence",
+        "author": "Justice Kennedy,"
+      },
+      {
+        "text": "Chief Justice Rehnquist,\ndissenting.\nI join all but Part II of Justice Thomas\u2019 dissenting opinion. For the reasons stated in that opinion, I would not extend the Griffin-Mayer line of cases to invalidate Mississippi\u2019s refusal to pay for petitioner\u2019s transcript on appeal in this ease.",
+        "type": "dissent",
+        "author": "Chief Justice Rehnquist,"
+      },
+      {
+        "text": "Justice Thomas,\nwith whom Justice Scalia joins, and with whom The Chief Justice joins except as to Part II,\ndissenting.\nToday the majority holds that the Fourteenth Amendment requires Mississippi to afford petitioner a free transcript because her civil case involves a \u201cfundamental\u201d right. The majority seeks to limit the reach of its holding to the type of case we confront here, one involving the termination of parental rights. I do not think, however, that the new-found constitutional right to free transcripts in civil appeals can be effectively restricted to this case. The inevitable consequence will be greater demands on the States to provide free assistance to would-be appellants in all manner of civil cases involving interests that cannot, based on the test established by the majority, be distinguished from the admittedly important interest at issue here. The cases on which the majority relies, primarily cases requiring appellate assistance for indigent criminal defendants, were questionable when decided, and have, in my view, been undermined since. Even accepting those cases, however, I am of the view that the majority takes them too far. I therefore dissent.\nI\nPetitioner requests relief under both the Due Process and Equal Protection Clauses, though she does not' specify how either Clause affords it. The majority accedes to petitioner\u2019s request. But, carrying forward the ambiguity in the cases on which it relies, the majority does not specify the source of the relief it grants. Those decisions are said to \u201creflect both equal protection and due process concerns.\u201d Ante, at 120. And, while we are told that \u201ccases of this order \u2018cannot be resolved by resort to easy slogans or pigeonhole analysis,\u2019 \u201d ibid, (quoting Bearden v. Georgia, 461 U. S. 660, 666 (1983)), the majority nonetheless acknowledges that \u201c \u2018[m]ost decisions in this area . . . res[t] on an equal protection framework,\u2019 \u201d ante, at 120 (quoting Bearden, supra, at 665). It then purports to \u201cplace this case within the framework established by our past decisions in this area.\u201d Ante, at 120. It is not clear to me whether the majority disavows any due process support for its holding. (Despite the murky disclaimer, the majority discusses numerous cases that squarely relied on due process considerations.) I therefore analyze petitioner\u2019s claim under both the Due Process and Equal Protection Clauses. If neither Clause affords petitioner the right to a free, civil-appeal transcript, I assume that no amalgam of the two does.\nA\nWe have indicated on several occasions in this century that the interest of parents in maintaining their relationships with their children is \u201can important interest that \u2018undeniably warrants deference and, absent a powerful countervailing interest, protection.\u2019\u201d Lassiter v. Department of Social Servs. of Durham Cty., 452 U. S. 18, 27 (1981) (quoting Stanley v. Illinois, 405 U. S. 645, 651 (1972)). Assuming that petitioner\u2019s interest may not be impinged without due process of law, I do not think that the Due Process Clause requires the result the majority reaches.\nPetitioner\u2019s largest obstacle to a due process appeal gratis is our oft-affirmed view that due process does not oblige States to provide for any appeal, even from a criminal conviction. See, e. g., Griffin v. Illinois, 351 U. S. 12, 18 (1956) (plurality opinion) (noting that \u201ca State is not required by the Federal Constitution to provide appellate courts or a right to appellate review at all\u201d (citation omitted)); McKane v. Durston, 153 U. S. 684, 687 (1894) (\u201cA review by an appellate court of the final judgment in a criminal case, however grave the offence of which the accused is convicted, was not at common law and is not now a necessary element of due process of law. It is wholly within the discretion of the State to allow or not to allow such a review. A citation of authorities upon the point is unnecessary\u201d). To be sure, we have indicated, beginning with Griffin v. Illinois, that where an appeal is provided, States may be prohibited from erecting barriers to those unable to pay. As I described last Term in my concurring opinion in Lewis v. Casey, 518 U. S. 343, 368-373 (1996), however, I believe that these cases are best understood as grounded in equal protection analysis, and thus make no inroads on our longstanding rule that States that accord due process in a hearing-level tribunal need not provide further review.\nThe majority reaffirms that due process does not require an appeal. Ante, at 110, 120. Indeed, as I noted above, it is not clear that the. majority relies on the Due Process Clause at all. The majority does discuss, however, one case in which the Court stated its holding in terms of due process: Boddie v. Connecticut, 401 U. S. 371 (1971). In Boddie, the Court held violative of due process a Connecticut statute that exacted fees averaging $60 from persons seeking marital dissolution. Citing the importance of the interest in ending a marriage, and the State\u2019s monopoly over the mechanisms to accomplish it, we explained that, \u201cat a minimum\u201d and \u201cabsent a countervailing state interest of overriding significance, persons forced to settle their claims of right and duty through the judicial process must be given a meaningful opportunity to be heard.\u201d Id., at 377. Boddie has little to do with this case. It, \u201cof course, was not concerned with post-hearing review.\u201d Ortwein v. Schwab, 410 U. S. 656, 659 (1973). Rather, the concern in Boddie was that indigent persons were deprived of \u201cfundamental rights\u201d with no hearing whatsoever. Petitioner, in contrast, received not merely a hearing, but in fact enjoyed procedural protections above and beyond what our parental termination cases have required. She received both notice and a hearing before a neutral, legally trained decisionmaker. She was represented by counsel \u2014 even though due process does not in every case require the appointment of counsel. See Lassiter, supra, at 24. Through her attorney, petitioner was able to confront the evidence and witnesses against her. And, in accordance with Santosky v. Kramer, 455 U. S. 745, 769 (1982), the Chancery Court was required to find that petitioner\u2019s parental unfitness was proved by clear and convincing evidence. Indeed, petitioner points to no hearing-level process to which she was entitled that she did not receive.\nreceive. Given the many procedural protections afforded petitioner, I have little difficulty concluding that \u201cdue process has . . . been accorded in the tribunal of first instance.\u201d Ohio ex rel. Bryant v. Akron Metropolitan Park Dist., 281 U. S. 74, 80 (1930). Due process has never compelled an appeal where, as here, its rigors are satisfied by an adequate hearing. Those cases in which the Court has required States to alleviate financial obstacles to process beyond a hearing \u2014 though sometimes couched in due process terms \u2014 have been based on the equal protection proposition that if the State chooses to provide for appellate review, it \u201c \u2018can no more discriminate on account of poverty than on account of religion, race, or color.\u2019\u201d Lewis v. Casey, supra, at 371 (Thomas, J., concurring) (quoting Griffin v. Illinois, supra, at 17 (plurality opinion)) (footnote omitted). There seems, then, no place in the Due Process Clause \u2014 certainly as an original matter, and even as construed by this Court \u2014 for the constitutional \u201cright\u201d crafted by the majority today. I turn now to the other possible source: The Equal Protection Clause.\nB\nAs I stated last Term in Lewis v. Casey, I do not think that the equal protection theory underlying the Griffin line of cases remains viable. See 518 U. S., at 373-378. There, I expressed serious reservations as to the continuing vitality of Bounds v. Smith, 430 U. S. 817 (1977) (requiring prison authorities to provide prisoners with adequate law libraries or legal assistance). As it did in Bounds, the Court today not only adopts the equal protection theory of Griffin v. Illinois \u2014 which was dubious ab initio and which has been undermined since \u2014 but extends it. Thus, much of what I said in Lewis v. Casey bears repeating here.\nIn Griffin, the State of Illinois required all criminal appellants whose claims on appeal required review of a trial transcript to obtain it themselves. The plurality thought that this \u201cdiscriminate[d] against some convicted defendants on account of their poverty,\u201d 351 U. S., at 18 (plurality opinion). Justice Harlan, in dissent, perceived a troubling shift in this Court\u2019s equal protection jurisprudence. The Court, he noted, did not \u201cdispute either the necessity for a bill of exceptions or the reasonableness of the general requirement that the trial transcript, if used in its preparation, be paid for by the appealing party.\u201d Id., at 35. But, because requiring each would-be appellant to bear the costs of appeal hit the poor harder, the majority divined \u201can invidious classification between the \u2018rich\u2019 and the \u2018poor.\u2019\u201d Ibid. Disputing this early manifestation of the \u201cdisparate impact\u201d theory of equal protection, Justice Harlan argued:\n\u201c[N]o economic burden attendant upon the exercise of a privilege bears equally upon all, and in other circumstances the resulting differentiation is not treated as an invidious classification by the State, even though discrimination against \u2018indigents\u2019 by name would be unconstitutional.\u201d Ibid.\nJustice Harlan offered the example of a state university that conditions an education on the payment of tuition. If charging tuition did not create a discriminatory classification, then, Justice Harlan wondered, how did any other reasonable exaction by a State for a service it provides? \u201cThe resulting classification would be invidious in all cases, and an invidious classification offends equal protection regardless of the seriousness of the consequences.\u201d Ibid, (emphasis deleted). The issue in Griffin was not whether Illinois had made a reasonable classification, but whether the State acted reasonably in failing to remove disabilities that existed wholly independently of state action. To Justice Harlan this was not an inquiry typically posed under the Equal Protection Clause.\nIn Douglas v. California, 372 U. S. 353 (1963), Justice Harlan again confronted what Justice Clark termed the Court\u2019s \u201cfetish for indigency,\u201d id., at 359 (dissenting opinion). Regarding a law limiting the appointment of appellate counsel for indigents, Justice Harlan pointed out that \u201c[l]aws such as these do not deny equal protection to the less fortunate for one essential reason: the Equal Protection Clause does not impose on the States \u2018an affirmative duty to lift the handicaps flowing from differences in economic circumstances.\u2019\u201d Id., at 862 (dissenting opinion) (footnote omitted).\nJustice Harlan\u2019s views were accepted by the Court in Washington v. Davis, 426 U. S. 229 (1976), in which \u201c[w]e rejected a disparate impact theory of the Equal Protection Clause altogether.\u201d Lewis v. Casey, supra, at 375 (concurring opinion). We spurned the claim that \u201ca law, neutral on its face and serving ends otherwise within the power of government to pursue, is invalid under the Equal Protection Clause simply because it may affect a greater proportion of one race than of another.\u201d 426 U. S., at 242. Absent proof of discriminatory purpose, official action did not violate the Fourteenth Amendment \u201csolely because it has a racially disparate impact.\u201d Id., at 239 (emphasis in original). Hearkening back to Justice Harlan\u2019s dissents in Griffin and Douglas, we recognized that\n\u201c[a] rule that a statute designed to serve neutral ends is nevertheless invalid, absent compelling justification, if in practice it benefits or burdens one race more than another would be far reaching and would raise serious questions about, and perhaps invalidate, a whole range of tax, welfare, public service, regulatory, and licensing statutes that may be more burdensome to the poor and to the average black than to the more affluent white.\u201d 426 U. S., at 248 (footnote omitted).\nThe lesson of Davis is that the Equal Protection Clause shields only against purposeful discrimination: A disparate impact, even upon members of a racial minority, the classification of which we have been most suspect, does not violate equal protection. The Clause is not a panacea for perceived social or economic inequity; it seeks to \u201cguarante[e] equal laws, not equal results.\u201d Personnel Administrator of Mass. v. Feeney, 442 U. S. 256, 273 (1979).\nSince Davis, we have regularly required more of an equal protection claimant than a showing that state action has a harsher effect on him or her than on others. See, e. g., Harris v. McRae, 448 U. S. 297, 324, n. 26 (1980) (\u201cThe equal protection component of the Fifth Amendment prohibits only purposeful discrimination, and when a facially neutral federal statute is challenged on equal protection grounds, it is incumbent upon the challenger to prove that Congress selected or reaffirmed a particular course of action at least in part because of, not merely in spite of, its adverse effects upon an identifiable group\u201d (internal quotation marks and citations omitted)); see also Lewis v. Casey, 518 U. S., at 375 (concurring opinion) (citing cases). Our frequent pronouncements that the Fourteenth Amendment is not violated by disparate impact have spanned challenges to statutes alleged to affect disproportionately members of one race, Washington v. Davis, supra; members of one sex, Personnel Administrator v. Feeney, supra; and poor persons seeking to exercise protected rights, Harris v. McRae, supra; Maher v. Roe, 432 U. S. 464, 470-471 (1977).\nThe majority attempts to avoid what I regard as 77). sistible force of the Davis line of cases, but I am unconvinced by the effort. The majority states that persons in cases like those cited above \u201csought state aid to subsidize their privately initiated action or to alleviate the consequences of differences in economic circumstances that existed apart from state action.\u201d Ante, at 125. Petitioner, in apparent contrast, \u201cis endeavoring to defend against the State\u2019s destruction of her family bonds, and to resist the brand associated with a parental unfitness adjudication.\u201d Ibid, She, \u201c[l]ike a defendant resisting criminal conviction, . . . seeks to be spared from the State\u2019s devastatingly adverse action.\u201d Ibid. But, also like a defendant resisting criminal conviction, petitioner is not constitutionally entitled to post-trial process. See ante, at 110, 120. She defended against the \u201cdestruction of her family bonds\u201d in the Chancery Court hearing at which she was accorded all the process this Court has required of the States in parental termination cases. She now desires \u201cstate aid to subsidize [her] privately initiated\u201d appeal \u2014 an appeal that neither petitioner nor the majority claims Mississippi is required to provide \u2014 to overturn the determination that resulted from that hearing. I see no principled difference between a facially neutral rule that serves in some cases to prevent persons from availing themselves of state employment, or a state-funded education, or a state-funded abortion \u2014 each of which the State may, but is not required to, provide \u2014 and a facially neutral rule that prevents a person from taking an appeal that is available only because the State chooses to provide it.\nNor does Williams v. Illinois, 399 U. S. 235 (1970), a case decided six years earlier, operate to limit Washington v. Davis. Williams was yet another manifestation of the \u201cequalizing\u201d notion of equal protection that this Court began to question in Davis. See Williams, supra, at 260 (Harlan, J., concurring in result). To the extent its reasoning survives Davis, I think that Williams is distinguishable. Petitioner Williams was incarcerated beyond the maximum statutory sentence because he was unable to pay the fine imposed as part of his sentence. We found the law that permitted prisoners to avoid extrastatutory imprisonment only by paying their fines to violate the Equal Protection Clause. Even though it was \u201c \u2018noudiscriminatory on its face,\u2019 \u201d the law \u201cwork[ed] an invidious discrimination\u201d as to Williams and all other indigents because they could not afford to pay their fines. 399 U. S., at 242. The majority concludes that the sanctions involved in Williams are analogous to \u201cthe Mississippi prescription here at issue,\u201d in that both do not have merely a disparate impact, \u201cthey apply to all indigents and do not reach anyone outside that class.\u201d Ante, at 127. Even assuming that Williams\u2019 imprisonment gave rise to an equal protection violation, however, M. L. B.\u2019s circumstances are not comparable. M. L. B.\u2019s parental rights were terminated \u2014 the analog to Williams\u2019 extended imprisonment \u2014 because the Chancery Court found, after a hearing, that she was unfit to remain her children\u2019s mother, not because she was indigent. Her indigency only prevented her from taking advantage of procedures above and beyond those required by the Constitution \u2014 in the same way that indigency frequently prevents persons from availing themselves of a variety of state services. an-\nThe Griffin line of cases ascribed to \u2014 one might say announced \u2014 an equalizing notion of the Equal Protection Clause that would, I think, have startled the Fourteenth Amendment\u2019s Framers. In those cases, the Court did not find, nor did it seek, any purposeful discrimination on the part of the state defendants. That their statutes had disproportionate effect on poor persons was sufficient for us to find a constitutional violation. In Davis, among other cases, we began to recognize the potential mischief of a disparate impact theory writ large, and endeavored to contain it. In this case, I would continue that enterprise. Mississippi\u2019s requirement of prepaid transcripts in civil appeals seeking to contest the sufficiency of the evidence adduced at trial is facially neutral; it creates no classification. The transcript rule reasonably obliges would-be appellants to bear the costs of availing themselves of a service that the State chooses, but is not constitutionally required, to provide. Any adverse impact that the transcript requirement has on any person seeking to appeal arises not out of the State\u2019s action, but out of factors entirely unrelated to it.\nII\nIf this case squarely presented the question, I would be inclined to vote to overrule Griffin and its progeny. Even were I convinced that the cases on which the majority today relies ought to be retained, I could not agree with the majority\u2019s extension of them.\nThe interest at stake in this case differs in several important respects from that at issue in cases such as Griffin. Petitioner\u2019s interest in maintaining a relationship with her children is the subject of a civil, not criminal, action. While certain civil suits may tend at the margin toward criminal cases, and criminal cases may likewise drift toward civil suits, the basic distinction between the two finds root in the Constitution and has largely retained its vitality in our jurisprudence. In dissent in Boddie v. Connecticut, Justice Black stated that \u201cin Griffin the Court studiously and carefully refrained from saying one word or one sentence suggesting that the rule there announced to control rights of criminal defendants would control in the quite different field of civil cases.\u201d 401 U. S., at 390. The Constitution provides for a series of protections of the unadorned liberty interest at stake in criminal proceedings. These express protections include the Fifth Amendment\u2019s guarantee of grand jury indictment, and protection against double jeopardy and self-incrimination; the Sixth Amendment\u2019s guarantees of a speedy and public jury trial, of the ability to confront witnesses, and of compulsory process and assistance of counsel; and the Eighth Amendment\u2019s protections against excessive bail and fines, and against cruel and unusual punishment. This Court has given content to these textual protections, and has identified others contained in the Due Process Clause. These protections are not available to the typical civil litigant. Even where the interest in a civil suit has been labeled \u201cfundamental,\u201d as with the interest in parental termination suits, the protections extended pale by comparison. A party whose parental rights are subject to termination is entitled to appointed counsel, but only in certain circumstances. See Lassiter, 452 U. S., at 31-32. His or her rights cannot be terminated unless the evidence meets a standard higher than the preponderance standard applied in the typical civil suit, but the standard is still lower than that required before a guilty verdict. See Santosky v. Kramer, 455 U. S., at 769criminal cases\n455 U. S., That said, it is true enough that civil and criminal cases do not always stand in bold relief to one another. Mayer v. Chicago, 404 U. S. 189 (1971), marks a particularly discomfiting point along the border between the civil and criminal areas. Based on Griffin, the Court determined there that an indigent defendant had a constitutional right to a free transcript in aid of appealing his conviction for violating city ordinances, which resulted in a $500 fine and no imprisonment. In Scott v. Illinois, 440 U. S. 367 (1979), we concluded that an indigent defendant charged with a crime that was not punishable by imprisonment was not entitled to appointed counsel. And yet, in Lassiter, supra, we held that, in some cases, due process required provision of assistance of counsel before the termination of parental rights. The assertion that civil litigants have no right to the free transcripts that all criminal defendants enjoy is difficult to sustain in the face of our holding that some civil litigants are entitled to the assistance of counsel to which some criminal defendants are not. It is at this unsettled (and unsettling) place that the majority lays the foundation of its holding. See ante, at 120-124. The majority\u2019s solution to the \u201canamol[y]\u201d that a misdemeanant receives a free transcript but no trial counsel, while a parental-rights terminee receives (sometimes) trial counsel, but no transcript, works an extension of Mayer. I would answer the conundrum differently: Even if the Griffin line were sound, Mayer was an unjustified extension that should be limited to its facts, if not overruled.\nUnlike in Scott and Lassiter, the Court gave short shrift in Mayer to the distinction, as old as our Constitution, between crimes punishable by imprisonment and crimes punishable merely by fines. See Lassiter, supra, at 26-27; Scott, supra, at 373. Even though specific text-based constitutional protections have been withheld in cases not involving the prospect of imprisonment, the Court found the difference of no moment in Mayer. The Court reasoned that \u201c[t]he invidiousness of the discrimination that exists when criminal procedures are made available only to those who can pay is not erased by any differences in the sentences that may be imposed.\u201d 404 U. S., at 197. We reap today what we sowed then. If requiring payment for procedures (e. g., appeals) that are not themselves required is invidious discrimination no matter what sentence results, it is difficult to imagine why it is not invidious discrimination no matter what results and no matter whether the procedures involve a criminal or civil case. See supra, at 135. To me this points up the difficulty underlying the entire Griffin line. Taking the Griffin line as a given, however, and in the absence of any obvious limiting principle, I would restrict it to the criminal appeals to which its authors, see Boddie v. Connecticut, 401 U. S., at 389 (Black, J., dissenting), sought to limit it.\nThe distinction between criminal and civil cases \u2014 if blurred at the margins \u2014 has persisted throughout the law. The distinction that the majority seeks to draw between the case we confront today and the other civil cases that we will surely face tomorrow is far more ephemeral. If all that is required to trigger the right to a free appellate transcript is that the interest at stake appear to us to be as fundamental as the interest of a convicted misdemeanant, several kinds of civil suits involving interests that seem fundamental enough leap to mind; Will the Court, for example, now extend the right to a free transcript to an indigent seeking to appeal the outcome of a paternity suit? To those who wish to appeal custody determinations? How about persons against whom divorce decrees are entered? Civil suits that arise out of challenges to zoning ordinances with an impact on families? Why not foreclosure actions \u2014 or at least foreclosure actions seeking to oust persons from their homes of many years?\nThe majority seeks to provide assurances that its holding will not extend beyond parental termination suits. The holdings of Santosky and Lassiter \u2014 both of which involved parental termination \u2014 have not, we are told, been applied to other areas of law. Ante, at 128. This is not comforting. Both Santosky and Lassiter are cases that determined the requirements of due process (not equal protection) in the parental rights termination area. As the Court has said countless times, the requirements of due process vary considerably with the interest involved and the action to which it is subject. It is little wonder, then, that the specific due process requirements for one sort of action are not readily transferable to others. I have my doubts that today\u2019s opinion will be so confined. In the first place, it is not clear whether it is an equal protection or a due process opinion. Moreover, the principle on which it appears to rest hardly seems capable of stemming the tide. Petitioner is permitted a free appellate transcript because the interest that underlies her civil claim compares favorably to the interest of the misdemeanant facing a $500 fine and unknown professional difficulties in Mayer v. Chicago. Under the rule announced today, I do not see how a civil litigant could constitutionally be denied a free transcript in any case that involves an interest that is arguably as important as the interest in Mayer (which would appear to include all the types of cases that I mention above, and perhaps many others). What is more, it must be remembered that Griffin did not merely invent the free transcript right for criminal appellants; it was also the launching pad for the discovery of a host of other rights. See, e. g., Bounds, 430 U. S., at 822 (right to prison law libraries or legal assistance); Douglas, 372 U. S., at 356 (right to free appellate counsel). I fear that the growth of Griffin in the criminal area may be mirrored in the civil area. and\nIn brushing aside the distinction between criminal and civil cases \u2014 the distinction that has constrained Griffin for 40 years \u2014 the Court has eliminated the last meaningful limit on the free-floating right to appellate assistance. From Mayer, an unfortunate outlier in the Griffin line, has sprung the M. L. B. line, and I have no confidence that the majority\u2019s assurances that the line starts and ends with this case will hold true.\nIll\nAs the majority points out, many States already provide for in forma pauperis civil appeals, with some making special allowances for parental termination cases. I do not dispute the wisdom or charity of these heretofore voluntary allocations of the various States\u2019 scarce resources. I agree that, for many \u2014 if not most \u2014 parents, the termination of their right to raise their children would be an exaction more dear than any other. It seems perfectly reasonable for States to choose to provide extraconstitutional procedures to ensure that any such termination is undertaken with care. I do not agree, however, that a State that has taken the step, not required by the Constitution, of permitting appeals from termination decisions somehow violates the Constitution when it charges reasonable fees of all would-be appellants. I respectfully dissent.\nSimilarly, Harper v. Virginia Bd. of Elections, 383 U. S. 663 (1966), struck down a poll tax that directly restricted the exercise of a right found in that case to be fundamental \u2014 the right to vote in state elections. The fee that M. L. B. is unable to pay does not prevent the exercise of a fundamental right directly: The fundamental interest identified by the majority is not the right to a civil appeal, it is rather the right to maintain the parental relationship.\nPetitioner actual cost of transcription. See Reply Brief for Petitioner 8. She stops short of asserting that the charge is unreasonable or irrational. While not conclusive, I note that Mississippi\u2019s transcript charge falls comfortably within the range of charges throughout the Nation. See, e. g., Ariz. Rev. Stat. Ann. \u00a712-224(B) (1992) ($2.50/page); Idaho Code \u00a71-1105(2) (1990) ($2/page); Mass. Gen. Laws \u00a7221:88 (1994) ($3/page); Mo. Rev. Stat. \u00a7485.100 (1994) ($1.50/page); N. M. Stat. Ann. \u00a734-6-20(0 (1996) ($1.65/page); R. I. Gen. Laws \u00a78-5-5 (Supp. 1995) (family court transcripts, $3/page); S. C. App. Ct. Rule 508 ($2/page).\nIn Little v. Streater, 452 U. S. 1 (1981), we held that the Due Process Clause required the States to provide a free blood grouping test to an indigent defendant in a paternity action. The Court observed that \u201c[a]part from the putative father\u2019s pecuniary interest in avoiding a substantial support obligation and liberty interest threatened by the possible sanctions for noncompliance, at issue is the creation of a parent-child relationship. This Court frequently has stressed the importance of familial bonds, whether or not legitimized by marriage, and accorded them constitutional protection. Just as the termination of such bonds demands procedural fairness, so too does their imposition.\u201d Id., at 13 (citations omitted). Little\u2019s, description of the interest at stake in a paternity suit seems to place it on par with the interest here. Social Servs.\nto place it on par Justice Blackmun, dissenting in Lassiter v. Department of Social Servs. of Durham Cty., 452 U. S. 18, 58 (1981), recognized as much: \u201cI deem it not a little ironic that the Court on this very day grants, on due process grounds, an indigent putative father\u2019s claim for state-paid blood grouping tests in the interest of according him a meaningful opportunity to disprove his paternity, Little v. Streater, [supra,] but in the present case rejects, on due process grounds, an indigent mother\u2019s claim for state-paid legal assistance when the State seeks to take her own child away from her in a termination proceeding.\u201d (Emphasis deleted.) have distinguished\u2014\ntermination As the majority indicates, ante, at 118, n. 11, we have distinguished\u2014 in my view unpersuasively \u2014 between the requirements of due process in paternity suits and in termination suits. See Rivera v. Minnich, 483 U. S. 574 (1987). Whether we will distinguish between paternity appellants and misdemeanor appellants remains to be seen. 1013-1014 (CA8 1996) (fa-\nSee, e. g., Zakrzewski v. Fox, 87 F. 3d 1011, 1013-1014 (CA8 1996) (father\u2019s \u201cfundamental\u201d \u201cliberty interest in the care, custody and management of his son has been substantially reduced by the terms of the divorce decree and Nebraska law\u201d).\nIn Boddie v. Connecticut, 401 U. S. 371 (1971), we reffered to a dovorce as the \u201cadjustment of a fundamental human relationship.\u201d Id., at 382-383.\nSee, e. g., Moore v. East Cleveland, 431 U. S. 494 (1977).\nCf. Lindsey v. Normet, 405 U. S. 56, 89-90 (1972) (Douglas, J., dissenting in part) (\u201c[Wjhere the right is so fundamental as the tenant\u2019s claim to his home, the requirements of due process should be more embracing\u201d).\nAccordingly, Mississippi will no doubt find little solace in the fact that, as the majority notes, of 63,765 civil actions filed in Mississippi Chancery Court in 1995, 194 were parental termination cases. Ante, at 122. Mississippi pointed out in its brief that of these civil actions, \u201c39,475 were domestic relations cases,\u201d \u201c1027 involved custody or visitation, and 6080 were paternity cases.\u201d Brief for Respondents 28.",
+        "type": "dissent",
+        "author": "Justice Thomas,"
+      }
+    ],
+    "attorneys": [
+      "Robert B. McDuff argued the cause for petitioner. With him on the briefs were Danny Lampley and Steven R. Shapiro.",
+      "Rickey T. Moore, Special Assistant Attorney General of Mississippi, argued the cause for respondents. With him on the brief was Mike Moore, Attorney General."
+    ],
+    "corrections": "",
+    "head_matter": "M. L. B. v. S. L. J., individually and as next friend of the minor children, S. L. J. and M. L. J., et ux.\nNo. 95-853.\nArgued October 7, 1996\nDecided December 16, 1996\nRobert B. McDuff argued the cause for petitioner. With him on the briefs were Danny Lampley and Steven R. Shapiro.\nRickey T. Moore, Special Assistant Attorney General of Mississippi, argued the cause for respondents. With him on the brief was Mike Moore, Attorney General.\nMartha Matthews filed a brief for the National Center for Youth Law et al. as amici curiae."
+  },
+  "file_name": "0102-01",
+  "first_page_order": 272,
+  "last_page_order": 314
+}

@@ -1,0 +1,187 @@
+Opinions on minors, parents and families of the United States Supreme Court, other federal courts and courts of other states.
+Files ending in .json are Caselaw Access Project records (Harvard Law School Library, https://static.case.law/), unchanged.
+Downloaded 2026-12-30.
+
+bailey-v-alabama-219-us-219.html
+    Bailey v. Alabama (1911) 219 U.S. 219
+    https://www.law.cornell.edu/supremecourt/text/219/219
+    SHA-256 c45b4cc9aa1b6fc1b8c3baf510f3af1281e1a9312683e429abce644924ba068c
+civil-rights-cases-109-us-3.json
+    Civil Rights Cases (1883) 109 U.S. 3
+    https://static.case.law/us/109/cases/0003-01.json
+    SHA-256 bee6babff2b1160d2b0f7a8151a5a143b52306980fda568ec56eb1893bc6c61d
+colautti-v-franklin-439-us-379.json
+    Colautti v. Franklin (1979) 439 U.S. 379
+    https://static.case.law/us/439/cases/0379-01.json
+    SHA-256 173577ce3713f14a5889e821cb22d79dc067ff8b4adaac3e43095dbeef3f4923
+dartmouth-college-v-woodward-17-us-518.html
+    Trustees of Dartmouth College v. Woodward (1819) 17 U.S. (4 Wheat.) 518
+    https://www.law.cornell.edu/supremecourt/text/17/518
+    SHA-256 49dca6eb268332e95a2a32718fa6de46f1d7211363c037cb12bb64c87fe789a2
+deshaney-v-winnebago-489-us-189.json
+    DeShaney v. Winnebago County Dept. of Social Services (1989) 489 U.S. 189
+    https://static.case.law/us/489/cases/0189-01.json
+    SHA-256 19b354785283df39737182b5e4afc1ddf7de3c0ef53ab6994c1d42bf65123c8d
+elk-grove-v-newdow-542-us-1.json
+    Elk Grove Unified School Dist. v. Newdow (2004) 542 U.S. 1
+    https://static.case.law/us/542/cases/0001-01.json
+    SHA-256 6ff016d199914b523199ce946649e66d8f558acde8ddba3492459e54392323cb
+ex-parte-crouse-4-whart-9.json
+    Ex parte Crouse (Pa. 1839) 4 Whart. 9
+    https://static.case.law/whart/4/cases/0009-01.json
+    SHA-256 b2606880d243f22d46e980581a59660e6e56773ecf4d99e2733f41f7d1e453d8
+ford-v-ford-371-us-187.json
+    Ford v. Ford (1962) 371 U.S. 187
+    https://static.case.law/us/371/cases/0187-01.json
+    SHA-256 2ecbac31691a277630a4f5470454680055746c79ba8a0cd7c5cb2daa3012ef0e
+gomez-v-perez-409-us-535.json
+    Gomez v. Perez (1973) 409 U.S. 535
+    https://static.case.law/us/409/cases/0535-01.json
+    SHA-256 e68dcf5b8e60c6ed81a80962197946a4e13bce69732e7a8e3b232ba447eacc65
+haaland-v-brackeen-599-us-255.txt
+    Haaland v. Brackeen (2023) 599 U.S. 255 (slip opinion)
+    https://www.supremecourt.gov/opinions/22pdf/21-376_7l48.pdf
+    text made with pdftotext -layout (Poppler); SHA-256 of the PDF 6e71588a47efb1824466a8dcc59973b52051ee27428049b7a6a8f1c6faba16fd
+    SHA-256 597a5bfcc7512362e677547b7f4eac994b8799f04a3f85f6ae9b21cb57fd74b9
+in-re-ac-573-a2d-1235.json
+    In re A.C. (D.C. 1990) 573 A.2d 1235
+    https://static.case.law/a2d/573/cases/1235-01.json
+    SHA-256 69bf1efd4a5ecaa3126fe6acc1c8520046128c7791f2617fbca2a1c38d95597a
+in-re-baby-m-109-nj-396.json
+    In re Baby M (1988) 109 N.J. 396
+    https://static.case.law/nj/109/cases/0396-01.json
+    SHA-256 291f160cb8c8acc30da3a0c97b40f3b09a943895e70ee44f871d9a7bc097e94e
+in-re-burrus-136-us-586.json
+    In re Burrus (1890) 136 U.S. 586 (reproducing the opinion of Judge Betts in Barry's case, 42 F. 113)
+    https://static.case.law/us/136/cases/0586-01.json
+    SHA-256 184f000b873d0726c3bdc50f4e59f78bd3df0008a8f6514909d9a76d4b2be8dc
+in-re-gault-387-us-1.json
+    In re Gault (1967) 387 U.S. 1
+    https://static.case.law/us/387/cases/0001-01.json
+    SHA-256 814f27a2b58131ff2f65b3a43a65abe95a977a8b49b698f7dc91b57046dda6e7
+in-re-turner-24-f-cas-337.json
+    In re Turner (C.C.D. Md. 1867) 24 F. Cas. 337 (No. 14,247) (Chase, Circuit Justice)
+    https://static.case.law/f-cas/24/cases/0337-01.json
+    SHA-256 b0c6ac7c84c782974a4cd5263a9662b214c0ccfe1389dd571078071722a9b32d
+jefferson-v-griffin-spalding-247-ga-86.json
+    Jefferson v. Griffin Spalding County Hospital Authority (1981) 247 Ga. 86
+    https://static.case.law/ga/247/cases/0086-01.json
+    SHA-256 07627950d5cb2a8af452951b7b0660b9d1ed5c6ee7d6803f2dad0ddcfe1c4f69
+lassiter-v-department-of-social-services-452-us-18.json
+    Lassiter v. Department of Social Services (1981) 452 U.S. 18
+    https://static.case.law/us/452/cases/0018-01.json
+    SHA-256 dbc89d9387373340365b03ab062c1ef0a41840e0d2b656d325ba3c16deddb5fd
+lehr-v-robertson-463-us-248.json
+    Lehr v. Robertson (1983) 463 U.S. 248
+    https://static.case.law/us/463/cases/0248-01.json
+    SHA-256 65649073a4c5485da994ccbddbf488ee432b0e59ec79cd0d6c2f198dc1b1d7bb
+levy-v-louisiana-391-us-68.json
+    Levy v. Louisiana (1968) 391 U.S. 68
+    https://static.case.law/us/391/cases/0068-01.json
+    SHA-256 363397ab366a7bc08c626dd53104f0a7f6f36d315157120a31d5ea0f3809e88b
+m-l-b-v-s-l-j-519-us-102.json
+    M. L. B. v. S. L. J. (1996) 519 U.S. 102
+    https://static.case.law/us/519/cases/0102-01.json
+    SHA-256 7a805981d284bd44804ceb821e803739c3c023f4586db05aa6c04af3b95d634e
+mahmoud-v-taylor-606-us-522.txt
+    Mahmoud v. Taylor (2025) 606 U.S. 522 (preliminary print)
+    https://www.supremecourt.gov/opinions/24pdf/606us2r63_n648.pdf
+    text made with pdftotext -layout (Poppler); SHA-256 of the PDF 0a28233df1d708765ce3398e2897d44e11bbf1875ee13100d18920c542b8273b
+    SHA-256 dd37cea76963025c1a5b37d630c0266656cc455734d223449d30f3107669f7d9
+may-v-anderson-345-us-528.json
+    May v. Anderson (1953) 345 U.S. 528
+    https://static.case.law/us/345/cases/0528-01.json
+    SHA-256 e7299c5dc6ecc4ed256a3cabcda6ba6f8989b5376653c48e1a03d3a387a659a6
+maynard-v-hill-125-us-190.html
+    Maynard v. Hill (1888) 125 U.S. 190
+    https://www.law.cornell.edu/supremecourt/text/125/190
+    SHA-256 839e34b2ec62377a9dd93e6b70852f6ca79c044d79f57b993c93477eaa299996
+michael-h-v-gerald-d-491-us-110.json
+    Michael H. v. Gerald D. (1989) 491 U.S. 110
+    https://static.case.law/us/491/cases/0110-01.json
+    SHA-256 d441824e21f36a651e448945b6cb475caec865c9993ea05318904916096614a6
+mirabelli-v-bonta-607-us-25a810.txt
+    Mirabelli v. Bonta (2026) 607 U.S. 492
+    https://www.supremecourt.gov/opinions/25pdf/607us2r17_bqmc.pdf
+    text made with pdftotext -layout (Poppler); SHA-256 of the PDF 67445d688c203991bc64f94594c1f67ddffbe7a2014bbe7006146389402fff17
+    SHA-256 030cd58f0f1d4a889127bbe0dabc2931330a9f416736d69cbbb5a7b008bfac3f
+moore-v-east-cleveland-431-us-494.json
+    Moore v. City of East Cleveland (1977) 431 U.S. 494
+    https://static.case.law/us/431/cases/0494-01.json
+    SHA-256 0828c973aa585c827a2e105314fafca6bbfe3c73632b9fa389cc7ede62089d81
+norman-v-baltimore-and-ohio-294-us-240.json
+    Norman v. Baltimore & Ohio R. Co. (1935) 294 U.S. 240
+    https://static.case.law/us/294/cases/0240-01.json
+    SHA-256 49a33c4fb2ad425f99901ae04f268930752e976efca7b1c44eec953b604da629
+oyama-v-california-332-us-633.json
+    Oyama v. California (1948) 332 U.S. 633
+    https://static.case.law/us/332/cases/0633-01.json
+    SHA-256 91fc4309f818f3fdfe8b0c04d907b02e44604fb618a68e78478aeed0d9482b97
+parham-v-j-r-442-us-584.json
+    Parham v. J. R. (1979) 442 U.S. 584
+    https://static.case.law/us/442/cases/0584-01.json
+    SHA-256 39de6b2f0616b076fc974fede740016ee34dd273588ce2aaac142c677f2c7ca3
+people-v-turner-55-ill-280.json
+    People ex rel. O’Connell v. Turner (1870) 55 Ill. 280
+    https://static.case.law/ill/55/cases/0280-01.json
+    SHA-256 0653e94515e1f5e6990cbffdfa08576a4e8bdce3b73096b040ea404e1021fa81
+planned-parenthood-v-danforth-428-us-52.json
+    Planned Parenthood of Central Missouri v. Danforth (1976) 428 U.S. 52
+    https://static.case.law/us/428/cases/0052-01.json
+    SHA-256 a348cfeeb5630075e18fe054a4b481bf17780101f5f2f3f074f161a10cb17f4e
+pollock-v-williams-322-us-4.json
+    Pollock v. Williams (1944) 322 U.S. 4
+    https://static.case.law/us/322/cases/0004-01.json
+    SHA-256 a55faa7a90769c05fc4757c6f2185f9c0a295262548df8257b25325d1f15d8f5
+reno-v-flores-507-us-292.json
+    Reno v. Flores (1993) 507 U.S. 292
+    https://static.case.law/us/507/cases/0292-01.json
+    SHA-256 5cec35fd8bc6c397218f020cfb8dfb2e0677f3ed3cae06fccaae2ffd273ff0ef
+robertson-v-baldwin-165-us-275.json
+    Robertson v. Baldwin (1897) 165 U.S. 275
+    https://static.case.law/us/165/cases/0275-01.json
+    SHA-256 8b6eeeaf12e1e6a9d5b8d2e59e217a9cd827e21cc44eb8ac52a2c4cf1f0b4b3a
+roe-v-wade-410-us-113.json
+    Roe v. Wade (1973) 410 U.S. 113
+    https://static.case.law/us/410/cases/0113-01.json
+    SHA-256 07320e29d33a564ca5c383a7ca5374e6b004a0836c556cf13b258985e47f0ef3
+santosky-v-kramer-455-us-745.json
+    Santosky v. Kramer (1982) 455 U.S. 745
+    https://static.case.law/us/455/cases/0745-01.json
+    SHA-256 a5a32f4b209065c5990585cedaee0f9bc462a1782763886d681715e0916e648b
+slaughter-house-cases-83-us-36.json
+    Slaughter-House Cases (1873) 83 U.S. (16 Wall.) 36
+    https://static.case.law/us/83/cases/0036-01.json
+    SHA-256 0f9f0182649af9a741be4d60642c9d754df19f96c7b7cedfdc2b4841ba35fc82
+smith-v-offer-431-us-816.json
+    Smith v. Organization of Foster Families for Equality & Reform (1977) 431 U.S. 816
+    https://static.case.law/us/431/cases/0816-01.json
+    SHA-256 2bcec0dea070f79b39a19eb93b37656d12bf3830a164cd40e75ed2ad5fdfaef1
+stanley-v-illinois-405-us-645.json
+    Stanley v. Illinois (1972) 405 U.S. 645
+    https://static.case.law/us/405/cases/0645-01.json
+    SHA-256 4da9bc87049d6cd647d10fcf7beddffeaf034ccfa92820da54665cb3dffe57c1
+sveen-v-melin-584-us-811.html
+    Sveen v. Melin (2018) 584 U.S. 811
+    https://www.law.cornell.edu/supremecourt/text/16-1432
+    SHA-256 cff8c15a851e3e8290bcaf4fc95d1e2d90e31b32565b01e2a3ec294753a09e16
+united-states-v-ancarola-1-f-676.json
+    United States v. Ancarola (C.C.S.D.N.Y. 1880) 1 F. 676
+    https://static.case.law/f/1/cases/0676-01.json
+    SHA-256 262853e03c54409b77fe4f22a4d5ea1983cf130f8a1101fc63faeaf46a74426b
+united-states-v-bainbridge-24-f-cas-946.json
+    United States v. Bainbridge (C.C.D. Mass. 1816) 24 F. Cas. 946 (Story, Circuit Justice)
+    https://static.case.law/f-cas/24/cases/0946-01.json
+    SHA-256 03952f296572ee23f26788d3af7cd4ac46fb64da2a6be34ff2420caf8fb24a1a
+united-states-v-darby-312-us-100.json
+    United States v. Darby (1941) 312 U.S. 100, overruling Hammer v. Dagenhart (1918) 247 U.S. 251
+    https://static.case.law/us/312/cases/0100-01.json
+    SHA-256 ff0fd7a86fad5be9e46b8d86f94a5f09049b0ce1a1426688495996acd167f8bb
+united-states-v-kozminski-487-us-931.json
+    United States v. Kozminski (1988) 487 U.S. 931
+    https://static.case.law/us/487/cases/0931-01.json
+    SHA-256 aa86b947cef70db5bd9e9514efac6dffb0d0bc8a5415272178883ffe5afec594
+united-states-v-toviave-761-f3d-623.json
+    United States v. Toviave (6th Cir. 2014) 761 F.3d 623
+    https://static.case.law/f3d/761/cases/0623-01.json
+    SHA-256 df056be2fd275f1ba97571d87634a30c6415bb14466ee813ca18cc494ddee70e

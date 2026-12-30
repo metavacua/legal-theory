@@ -1,0 +1,97 @@
+{
+  "id": 1835019,
+  "name": "Exparte CROUSE",
+  "name_abbreviation": "Exparte Crouse",
+  "decision_date": "1839-01-03",
+  "docket_number": "",
+  "first_page": "9",
+  "last_page": "12",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "4 Whart. 9"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Pa.",
+    "id": 8832,
+    "name": "Supreme Court of Pennsylvania"
+  },
+  "jurisdiction": {
+    "id": 6,
+    "name_long": "Pennsylvania",
+    "name": "Pa."
+  },
+  "cites_to": [
+    {
+      "cite": "4 Binn. 492",
+      "category": "reporters:state",
+      "reporter": "Binn.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "2 Serg. & Rawle, 174",
+      "category": "reporters:state",
+      "reporter": "Serg. & Rawle",
+      "case_ids": [
+        1798223
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/serg-rawl/2/0174-01"
+      ]
+    },
+    {
+      "cite": "5 Binn. 520",
+      "category": "reporters:state",
+      "reporter": "Binn.",
+      "case_ids": [
+        1793663
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/binn/5/0520-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 408,
+    "char_count": 6692,
+    "ocr_confidence": 0.503,
+    "pagerank": {
+      "raw": 9.416807563575926e-07,
+      "percentile": 0.9806179819750109
+    },
+    "sha256": "a20a40dc6ee4a188d3fbc02a22cb2a115d47cb28819775bc84642502d2005783",
+    "simhash": "1:9e638b7517914e67",
+    "word_count": 1154
+  },
+  "last_updated": "2024-02-27T18:09:47.819045+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "Exparte CROUSE."
+    ],
+    "opinions": [
+      {
+        "text": "Per Curiam.\n\u2014 The Plouse of Refuge is not a prison, but a school. Where reformation, and not punishment, is the end, it may indeed be used as a prison for juvenile convicts who would else be committed to a common gaol; and in respect to these, the constitutigM^ ality of the act which incorporated it, stands clear of controi^^^^H It is only in respect of the application of its discipline to suljj^^^V admitted on the order of a courts a magistrate, or the ma-nagcn^Mp the Alms-house, that a doubt is entertained. The object of the charity is reformation, by training its inmates to industry; by imbuing their minds with principles of morality and religion; by-furnishing them with means to earn a living; and, above all, by separating them from the corrupting influence of- improper associates. To this end, may not the natural parents, when unequal to the task of education, or unworthy of it, be superseded by the parens patrice, or common guardian of the community ? It is to be remembered that the public has a paramount, interest in the virtue and knowledge of its members, and that, of strict right, the business of education belongs to it That parents are ordinarily entrusted with it, is because it can seldom be put into better hands.; but where they are incompetent or corrupt, what is there to prevent . the public from withdrawing their faculties, held, as they obviously are, at its sufferance ? The right of parental control is a natural, but not an unalienable one. It is not excepted by the declaration of rights out of the subjects of ordinary legislation; and it consequently remains subject to the ordinary legislative power, which, if wantonly or inconveniently used, would soon be constitutionally restricted, but the competency of which, as the government is constituted, cannot be doubted. As to abridgment of indefeasible rights by confinement of the person, it is no more than what is borne, to a greater or less extent, in every school; and we know of no natural right to exemption from restraints which conduce to an infant\u2019s welfare. Nor is there a doubt of the propriety of their application in the particular instance. The infant has been snatched from a course which must have -ended in confirmed depravity; and, not only is the restraint of her person lawful, but it would be an act of extreme cruelty to release her from it.\nRemanded.",
+        "type": "majority",
+        "author": "Per Curiam."
+      }
+    ],
+    "attorneys": [
+      "Mr. W. L. Hirst, for the petitioner,",
+      "Mr. Barclay and Mr. J. R. Ingersoll,"
+    ],
+    "corrections": "",
+    "head_matter": "[Philadelphia,\nJanuary 3rd, 1839.]\nExparte CROUSE.\nHABEAS CORPUS.\nThe provisions of the acts of 23rd of March 1826, and 10th of April, 1835, which authorise the committal of infants to the House of Refuge, under certain circumstances, and their detention there, without a previous trial by jury, are not unconstitutional.\nThis was a habeas corpus directed to the keeper and managers of the \u201cHouse of Refuge,\u201d in the county of Philadelphia, requiring them to produce before the Court one Mary Ann Crouse, an infant, detained in that institution. The petition for the habeas corpus was in the name of her father.\nBy the return to the writ it appeared, that the girl had been committed to the custody of the managers by virtue of a warrant under the hand and seal of Morton M'Michael, Esq., a justice of the-peace of the county of Philadelphia, which recited that complaint and-due proof had been made before him by Mary Crouse, the mother of the said Mary Ann Crouse, \u201cthat the said infant by reason of vicious conduct, has rendered her control beyond the power of the said complainant, and made it manifestly requisite that from regard to the moral and future welfare of the said infant she should be placed under the guardianship of the managers of the House of Refuge;\u201d and the said alderman certified that in his opinion the said infant was \u201c a proper subject for the said-House of Refuge.\u201d Appended, to the warrant of commitment were the names and places of fesidenceof the witnesses examined, and the substance of the testimony given-by them respectively, upon which the adjudication of the magistrate was founded.\nThe House of Refuge was established in pursuance- of an act of assembly passed on the 23rd day of March, 1826. The 6th section of that act declared that the managers should, \u201c at their discretion, receive into the said House of Refuge, such children who. shall be taken up or committed as vagrants, or upon any criminal charge, or duly convicted of criminal offences,\"as may be in the judgment of the Court of Oyer and Terminer, or of the Court of Quarter Sessions of the peace of the county, or of the Mayor\u2019s Court of the city of Philadelphia, or of any alderman or justice of the peace, or of the managers of the Alms-house and house of employment, be deemed-proper objects.\u201d By a supplement to the act passed on the 10th day of April 1835, it was declared, that in lieu of the provisions of the act of 1826, it should be lawful for the managers of the House of Refuge \u201cat their discretion, to receive-into their care and guardianship, infants, males under the age of twenty-one years,andfemalesunder the age of eighteen years, committed to their custody in either of the following modes, viz. First: infants committed by an alderman or justice of the peace on the complaint and due proof made to him by the parent, guardian or next friend of such infant, that by reason of incorrigible or vicious conduct such infant has rendered his or her control beyond the power of such parent, guardian or next friend, and made it manifestly requisite that from regard for the morals and future welfare of such infant, he or she should be placed under the guardianship of the managers of the House of Refuge. Second: infants committed by the- authority aforesaid, where complaint and due proof have been made that such infant is a proper subject for the guardianship of the managers of the House of Refuge, in consequence of vagrancy, or of incorrigible or vicious conduct, and that from the moral depravity or otherwise of the parent or next friend in whose custody such infant may be, such parent or next friend is: incapable or unwilling to exercise the proper care and discipline over such incorrigible or vicious infant. Third: infants committed by the Courts of this commonwealth in the mode provided by. the act to which this is a supplement.\u201d\nMr. W. L. Hirst, for the petitioner,\nnow contended, that these provisions so far as they authorised the committal and detention of an infant without a trial by jury, were unconstitutional. He referred to the sixth and ninth sections of the Bill of Rights; and cited The Commonwealth v. Addicks, (5 Binn. 520; S. C. 2 Serg. & Rawle, 174.) Commonwealth v. Murray, (4 Binn. 492. 494.)\nMr. Barclay and Mr. J. R. Ingersoll,\nfor the managers of the House of Refuge."
+  },
+  "file_name": "0009-01",
+  "first_page_order": 9,
+  "last_page_order": 12
+}

@@ -1,0 +1,420 @@
+{
+  "id": 1182669,
+  "name": "JEFFERSON v. GRIFFIN SPALDING COUNTY HOSPITAL AUTHORITY et al. In the interest of JOHN OR MARY DOE, A THIRTY-NINE WEEK OLD UNBORN CHILD",
+  "name_abbreviation": "Jefferson v. Griffin Spalding County Hospital Authority",
+  "decision_date": "1981-02-03",
+  "docket_number": "37244",
+  "first_page": "86",
+  "last_page": "92",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "247 Ga. 86"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Ga.",
+    "id": 8796,
+    "name": "Supreme Court of Georgia"
+  },
+  "jurisdiction": {
+    "id": 3,
+    "name_long": "Georgia",
+    "name": "Ga."
+  },
+  "cites_to": [
+    {
+      "cite": "445 SW2d 145",
+      "category": "reporters:state_regional",
+      "reporter": "S.W.2d",
+      "case_ids": [
+        10139111
+      ],
+      "year": 1969,
+      "opinion_index": 0,
+      "case_paths": [
+        "/sw2d/445/0145-01"
+      ]
+    },
+    {
+      "cite": "377 U. S. 985",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6295492,
+        6294604,
+        6295247,
+        6294875,
+        6294302
+      ],
+      "year": 1964,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/377/0985-05",
+        "/us/377/0985-02",
+        "/us/377/0985-04",
+        "/us/377/0985-03",
+        "/us/377/0985-01"
+      ]
+    },
+    {
+      "cite": "201 A2d 537",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "year": 1964,
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 N. J. 421",
+      "category": "reporters:state",
+      "reporter": "N.J.",
+      "case_ids": [
+        1922090
+      ],
+      "year": 1964,
+      "opinion_index": 0,
+      "case_paths": [
+        "/nj/42/0421-01"
+      ]
+    },
+    {
+      "cite": "93 SC 705",
+      "category": "reporters:state",
+      "reporter": "S.C.",
+      "weight": 2,
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "732"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "410 U. S. 113",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11957048
+      ],
+      "weight": 4,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/410/0113-01"
+      ]
+    },
+    {
+      "cite": "62 Pa. D&C2d 619",
+      "category": "reporters:state",
+      "reporter": "Pa. D. & C.2d",
+      "case_ids": [
+        1744629
+      ],
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "623"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/pa-d-c2d/62/0619-01"
+      ]
+    },
+    {
+      "cite": "88 Misc. 2d 974",
+      "category": "reporters:state",
+      "reporter": "Misc. 2d",
+      "case_ids": [
+        1897192
+      ],
+      "year": 1976,
+      "opinion_index": 1,
+      "case_paths": [
+        "/misc2d/88/0974-01"
+      ]
+    },
+    {
+      "cite": "390 NYS2d 523",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "93 ALR3d 67",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 3d",
+      "year": 1979,
+      "pin_cites": [
+        {
+          "page": "\u00a7 3"
+        }
+      ],
+      "opinion_index": 1
+    },
+    {
+      "cite": "93 SC 705",
+      "category": "reporters:state",
+      "reporter": "S.C.",
+      "year": 1973,
+      "pin_cites": [
+        {
+          "page": "730, 732"
+        }
+      ],
+      "opinion_index": 1
+    },
+    {
+      "cite": "410 U. S. 113",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11957048
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "160, 164-165"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/410/0113-01"
+      ]
+    },
+    {
+      "cite": "470 P2d 617",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1970,
+      "opinion_index": 2
+    },
+    {
+      "cite": "87 Cal. Rptr. 481",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1970,
+      "opinion_index": 2
+    },
+    {
+      "cite": "2 Cal3d 619",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2310806
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/cal-3d/2/0619-01"
+      ]
+    },
+    {
+      "cite": "249 SE2d 365",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.2d",
+      "year": 1978,
+      "opinion_index": 2
+    },
+    {
+      "cite": "147 Ga. App. 569",
+      "category": "reporters:state",
+      "reporter": "Ga. App.",
+      "case_ids": [
+        794296
+      ],
+      "pin_cites": [
+        {
+          "page": "570"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/ga-app/147/0569-01"
+      ]
+    },
+    {
+      "cite": "247 SE2d 867",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.2d",
+      "year": 1978,
+      "opinion_index": 2
+    },
+    {
+      "cite": "242 Ga. 71",
+      "category": "reporters:state",
+      "reporter": "Ga.",
+      "case_ids": [
+        1166702
+      ],
+      "pin_cites": [
+        {
+          "page": "72"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/ga/242/0071-01"
+      ]
+    },
+    {
+      "cite": "269 SE2d 30",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.2d",
+      "year": 1980,
+      "opinion_index": 2
+    },
+    {
+      "cite": "154 Ga. App. 455",
+      "category": "reporters:state",
+      "reporter": "Ga. App.",
+      "case_ids": [
+        815047
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/ga-app/154/0455-01"
+      ]
+    },
+    {
+      "cite": "292 A2d 387",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "year": 1972,
+      "opinion_index": 2
+    },
+    {
+      "cite": "448 Pa. 338",
+      "category": "reporters:state",
+      "reporter": "Pa.",
+      "case_ids": [
+        1944729
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/pa/448/0338-01"
+      ]
+    },
+    {
+      "cite": "60 SC 900",
+      "category": "reporters:state",
+      "reporter": "S.C.",
+      "year": 1940,
+      "opinion_index": 2
+    },
+    {
+      "cite": "310 U. S. 296",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6138344
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "303-304"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/310/0296-01"
+      ]
+    },
+    {
+      "cite": "317 NYS2d 641",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.2d",
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "649"
+        }
+      ],
+      "opinion_index": 2
+    },
+    {
+      "cite": "133 U. S. 333",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1129252
+      ],
+      "weight": 3,
+      "year": 1970,
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/133/0333-01"
+      ]
+    },
+    {
+      "cite": "98 U. S. 145",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11293
+      ],
+      "weight": 3,
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "166"
+        }
+      ],
+      "opinion_index": 2,
+      "case_paths": [
+        "/us/98/0145-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 855,
+    "char_count": 16950,
+    "ocr_confidence": 0.867,
+    "pagerank": {
+      "raw": 2.2298887619092182e-07,
+      "percentile": 0.7788745598681622
+    },
+    "sha256": "47ed91487878b065b0ef327aae8b9bb96a5769162292bc27575725d628ea842a",
+    "simhash": "1:0791a3ff8e11dba0",
+    "word_count": 2842
+  },
+  "last_updated": "2024-02-27T16:45:42.742523+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "All the Justices concur."
+    ],
+    "parties": [
+      "JEFFERSON v. GRIFFIN SPALDING COUNTY HOSPITAL AUTHORITY et al. In the interest of JOHN OR MARY DOE, A THIRTY-NINE WEEK OLD UNBORN CHILD."
+    ],
+    "opinions": [
+      {
+        "text": "Per curiam.\nOn Thursday, January 22, 1981, the Griffin Spalding County Hospital Authority petitioned the Superior Court of Butts County, as a court of equity, for an order authorizing it to perform a caesarean section and any necessary blood transfusions upon the defendant, an out-patient resident of Butts County, in the event she presented herself to the hospital for delivery of her unborn child, which was due on or about Monday, January 26. The superior court conducted an emergency hearing on Thursday, January 22, and entered the following order:\n\u201cThis petition and rule nisi were filed and served on defendant today. When the Court convened at the appointed hour, defendant did not appear, in spite of the fact that both she and her husband had notice of the hearing.\n\u201cDefendant is in the thirty-ninth week of pregnancy. In the past few weeks she has presented herself to Griffin Spalding County Hospital for pre-natal care. The examining physician has found and defendant has been advised that she has a complete placenta previa; that the afterbirth is between the baby and the birth canal; that it is virtually impossible that this condition will correct itself prior to delivery; and that it is a 99% certainty that the child cannot survive natural childbirth (vaginal delivery). The chances of defendant surviving vaginal delivery are no better than 50%.\n\u201cThe examining physician is of the opinion that a delivery by caesarean section prior to labor beginning would have an almost 100% chance of preserving the life of the child, along with that of defendant.\n\u201cOn the basis of religious beliefs, defendant has advised the Hospital that she does not need surgical removal of the child and will not submit to it. Further, she refuses to take any transfusion of blood.\n\u201cThe Hospital is required by its own policies to treat any patient seeking emergency treatment. It seeks authority of the Court to administer medical treatment to defendant to save the life of herself and her unborn child.\n\u201cThe child is, as a matter of fact, viable and fully capable of sustaining life independent of the mother (defendant). The issue is whether this unborn child has any legal right to the protection of the Court.\n\u201cTo abort this child would be a criminal offense in Georgia. Ga. Code Ann., \u00a7\u00a7 26-1201; 26-1202. A viable unborn child has the right under the U. S. Constitution to the protection of the State through such statutes prohibiting the arbitrary termination of the life of an unborn fetus. Roe v. Wade, 410 U. S. 113 (93 SC 705, 732, 35 LE2d 147) (1973).\n\u201cBecause the life of defendant and of the unborn child are, at the moment, inseparable, the Court deems it appropriate to infringe upon the wishes of the mother to the extent it is necessary to give the child an opportunity to live.\n\u201cAccordingly, the plaintiff hospitals are hereby authorized to administer to defendant all medical procedures deemed necessary by the attending physician to preserve the life of defendant\u2019s unborn child. This authority shall be effective only if defendant voluntarily seeks admission to either of plaintiff\u2019s hospitals for the emergency delivery of the child.\n\u201cThe Court has been requested to order defendant to submit to surgery before the natural childbirth process (labor) begins. The Court is reluctant to grant this request and does not do so at this time. However, should some agency of the State seek such relief through intervention in this suit or in a separate proceeding, the Court will promptly consider such request.\u201d\nOn Friday, January 23, the Georgia Department of Human Resources, acting through the Butts County Department of Family and Children Services, petitioned the Juvenile Court of Butts County for temporary custody of the unborn child, alleging that the child was a deprived child without proper parental care necessary for his or her physical health (see Code Ann. \u00a7 24A-401 (h) (1)), and praying for an order requiring the mother to submit to a caesarean section. After appointing counsel for the parents and for the child, the court conducted a joint hearing in both the superior court and juvenile court cases and entered the following order on the afternoon of January 23:\n\u201cThis action in the Superior Court of Butts County was heard and decided yesterday, January 22, 1981.\n\u201cThis morning, the Georgia Department of Human Resources, acting through the Butts County Department of Family and Children Services, filed a complaint in the Juvenile Court of Butts County alleging deprivation and seeking temporary custody of Jessie Mae Jefferson\u2019s unborn child.\n\u201cBecause of the unusual nature of the relief sought in these cases and because the Juvenile Court of Butts County may not have the authority needed effectively to grant the relief sought, the Court consolidates these cases and renders the following judgment both as a Juvenile Court and under the broad powers of the Superior Court of Butts County. The Court readopts its findings contained in the Order dated January 22, 1981.\n\u201cAt the proceeding held today, Jessie Mae Jefferson and her husband, John W. Jefferson, were present and represented by counsel, Hugh Glidewell, Jr., Richard Milam, Attorney at Law, represented the interests of the unborn child.\n\u201cBased on the evidence presented, the Court finds that Jessie Mae Jefferson is due to begin labor at any moment. There is a 99 to 100 percent certainty that the unborn child will die if she attempts to have the child by vaginal delivery. There is a 99 to 100 percent chance that the child will live if the baby is delivered by Caesarean section prior to the beginning of labor. There is a 50 percent chance that Mrs. Jefferson herself will die if vaginal delivery is attempted. There is an almost 100 percent chance that Mrs. Jefferson will survive if a delivery by Caeserean section is done prior to the beginning of labor. The Court finds that as a matter of fact the child is a human being fully capable of sustaining life independent of the mother.\n\u201cMrs. Jefferson and her husband have refused and continue to refuse to give consent to a Caeserean section. This refusal is based entirely on the religious beliefs of Mr. and Mrs. Jefferson. They are of the view that the Lord has healed her body and that whatever happens to the child will be the Lord\u2019s will.\n\u201cBased on these findings, the Court concludes and finds as a matter of law that this child is a viable human being and entitled to the protection of the Juvenile Court Code of Georgia. The Court concludes that this child is without the proper parental care and subsistence necessary for his or her physical life and health.\n\u201cTemporary custody of the unborn child is hereby granted to the State of Georgia Department of Human Resources and the Butts County Department of Family and Children Services. The Department shall have full authority to make all decisions, including giving consent to the surgical delivery appertaining to the birth of this child. The temporary custody of the Department shall terminate when the child has been successfully brought from its mother\u2019s body into the world or until the child dies, whichever shall happen.\n\u201cBecause of the unique nature of these cases, the powers of the Superior Court of Butts County are invoked and the defendant, Jessie Mae Jefferson, is hereby Ordered to submit to a sonogram (ultrasound) at the Griffin Spalding County Hospital or some other place which may be chosen by her where such procedure can be given. Should said sonogram indicate to the attending physician that the complete placenta previa is still blocking the child\u2019s passage into this world, Jessie Mae Jefferson, is Ordered to submit to a Caeserean section and related procedures considered necessary by the attending physician to sustain the life of this child.\nDecided February 3, 1981.\nHugh Glidewell, Jr., for appellants.\nArthur K. Bolton, Attorney General, Carol A. Cosgrove, Assistant Attorney General, Eugene W. Dabbs, IV, Special Assistant Attorney General, Richard Milam, for appellee.\n\u201cThe Court finds that the State has an interest in the life of this unborn, living human being. The Court finds that the intrusion involved into the life of Jessie Mae Jefferson and her husband, John W. Jefferson, is outweighed by the duty of the State to protect a living, unborn human being from meeting his or her death before being given the opportunity to live.\n\u201cThis Order shall be effective at 10:00 a.m. on Saturday, January 24,1981, unless a stay is granted by the Supreme Court of Georgia or some other Court having the authority to stay an Order of this Court.\u201d\nThe parents filed their motion for stay in this court at about 5:30 p.m. on January 23 and after hearing oral argument from the attorneys for the parents, the child, the Department of Human Resources and the Butts County Department of Family and Children\u2019s Services, and after considering additional authorities located by our law assistants, this court entered the following order on the evening of January 23:\n\u201cIt is ordered that the Motion for Stay filed in this matter is hereby denied. The trial court\u2019s orders are effective immediately. Roe v. Wade, 410 U. S. 113 (93 SC 705, 35 LE2d 147) (1973); Raleigh Fitkin-Paul Morgan Memorial Hospital v. Anderson, 42 N. J. 421, 201 A2d 537, cert. den. 377 U. S. 985 (1964); Strunk v. Strunk, Ky., 445 SW2d 145 (1969).\u201d\nMotion for stay denied.\nAll the Justices concur.",
+        "type": "majority",
+        "author": "Per curiam."
+      },
+      {
+        "text": "Hill, Presiding Justice,\nconcurring.\nThe power of a court to order a competent adult to submit to surgery is exceedingly limited. Indeed, until this unique case arose, I would have thought such power to be nonexistent. Research shows that the courts generally have held that a competent adult has the right to refuse necessary lifesaving surgery and medical treatment (i.e., has the right to die) where no state interest other than saving the life of the patient is involved. Annot., Patient\u2019s Right to Refuse Treatment, 93 ALR3d 67, \u00a7 3 (1979).\nOn the other hand, one court has held that an expectant mother in the last weeks of pregnancy lacks the right to refuse necessary lifesaving surgery and medical treatment where the life of the unborn child is at stake. Raleigh Fitkin-Paul Morgan Memorial Hospital v. Anderson, supra; see also In the Matter of Melideo, 390 NYS2d 523 (88 Misc. 2d 974) (1976); Re Yetter, 62 Pa. D&C2d 619, 623 (1973).\nThe Supreme Court has recognized that the state has an interest in protecting the lives of unborn, viable children (viability usually occurring at about 7 months, or 28 weeks). Roe v. Wade, 410 U. S. 113, 160, 164-165 (93 SC 705, 730, 732, 35 LE2d 147) (1973).\nThe mother here was in her last week of normal pregnancy (the 39th week). She had diligently sought prenatal care for her child and herself, except for her refusal to consent to a caesarean section. She was due to deliver on Monday, January 26, and the medical testimony showed that the birth could occur at any time within 2 weeks of that date. The medical testimony showed further that the child\u2019s chances for survival decreased once labor commenced and that a 30 minute delay after bleeding commenced could be fatal to the child.\nIn denying the stay of the trial court\u2019s order and thereby clearing the way for immediate reexamination by sonogram and probably for surgery, we weighed the right of the mother to practice her religion and to refuse surgery on herself, against her unborn child\u2019s right to live. We found in favor of her child\u2019s right to live.\nAlthough we are not called upon here to decide whether the intervention of the juvenile court was necessary, I for one approve the trial court\u2019s action in exercising jurisdiction over the unborn child as juvenile judge and over the mother as judge of a court of equity. According to the testimony, this child was facing almost certain death, and was being deprived of the opportunity to live. For this reason, Code Ann. \u00a7 24A-401 (h) (5) is inapplicable.\nI am authorized to state that Justice Marshall joins in this concurring opinion.\nAccording to newspaper reports, \u201c... a third ultrasound test performed Friday night showed the placenta had moved \u2014 a most unusual occurrence . . .\u201d Atlanta Journal/Constitution, January 25, 1981.",
+        "type": "concurrence",
+        "author": "Hill, Presiding Justice,"
+      },
+      {
+        "text": "Smith, Justice,\nconcurring.\n1. \u201cThe free exercise of religion is, of course, one of our most precious freedoms ... The courts have, however, drawn a distinction between the free exercise of religious belief which is constitutionally protected against any infringement and religious practices that are inimical or detrimental to public health or welfare which are not (Reynolds v. United States, 98 U. S. 145, 25 L.Ed. 244; Davis v. Beason, 133 U. S. 333, 10 S.Ct. 299, 33 L.Ed. 637).\u201d In the Matter of Sampson, 317 NYS2d 641, 649 (1970). As stated in Cantwell v. Connecticut, 310 U. S. 296, 303-304 (60 SC 900, 84 LE 1213) (1940): \u201cThe [First] Amendment embraces two concepts, \u2014 freedom to believe and freedom to act. The first is absolute but, in the nature of things, the second cannot be. Conduct remains subject to regulation for the protection of society.\u201d\nNevertheless, the power of the state to restrict conduct based on religious belief is by no means absolute. \u201c[H]owever compelling, a purpose approximately attainable without burdening religion must be pursued along that path. But there are numerous situations in which no such less restrictive path exists.\u201d Tribe, American Constitutional Law, \u00a7 14-10, pp. 849-850. \u201cSuppose one believed that human sacrifices were a necessary part of religious worship, would it be seriously contended that the civil government under which he lived could not interfere to prevent a sacrifice?\u201d Reynolds v. United States, supra at 166.\nIn the instant case, it appears that there is no less burdensome alternative for preserving the life of a fully developed fetus than requiring its mother to undergo surgery against her religious convictions. Such an intrusion by the state would be extraordinary, presenting some medical risk to both the mother and the fetus. However, the state\u2019s compelling interest in preserving the life of this fetus is beyond dispute. See Roe v. Wade, supra; Code \u00a7 26-1202 et seq. Moreover, the medical evidence indicates that the risk to the fetus and the mother presented by a Caesarean section would be minimal, whereas, in the absence of surgery, the fetus would almost certainly die and the mother\u2019s chance of survival would be no better than 50 percent. Under these circumstances, I must conclude that the trial court\u2019s order is not violative of the First Amendment, notwithstanding that it may require the mother to submit to surgery against her religious beliefs. See Raleigh Fitkin-Paul Morgan Memorial Hospital v. Anderson, supra; see also In re Green, 448 Pa. 338 (292 A2d 387) (1972).\n2. We deal here with an apparent life and death emergency; questions relating to the jurisdiction of the lower court are not our primary concern.\nCode \u00a7 24A-301 sets forth the jurisdiction of the juvenile courts. It provides in pertinent part: \u201c(a) The court shall have exclusive original jurisdiction over juvenile matters and shall be the sole court for initiating action: (1) Concerning any child... (C) Who is alleged to be deprived . . .\u201d (Emphasis supplied.) Code \u00a7 24A-401 defines the term \u201cchild\u201d as \u201cany individual under the age of 17 years.\u201d I believe the legislature intended that the juvenile courts exercise jurisdiction only where a child has seen the light of day. I am aware of no \u201cchild deprivation\u201d proceeding wherein the \u201cchild\u201d was unborn. See Patty v. Dept. of Human Resources, 154 Ga. App. 455 (269 SE2d 30) (1980).\nThis is a case of first impression, and the trial court, in an attempt to cover all possible ground, rendered its judgment \u201cboth as a Juvenile Court and under the broad powers of the Superior Court of Butts County.\u201d As the trial court\u2019s action was a proper exercise of its equitable jurisdiction with respect to both the mother and the fetus (see Raleigh Fitkin-Paul Morgan Memorial Hospital v. Anderson, supra), and its decision on the merits a correct one, I fully concur in the denial of appellant\u2019s motion for stay. \u201cA judgment correct for any reason will be affirmed. [Cits.]\u201d McLean v. McLean, 242 Ga. 71, 72 (247 SE2d 867) (1978).\nWhat is the \u201cage\u201d of a fetus? Does the instant case present a \u201cjuvenile matter\u201d? Code \u00a7 102-102 (1) provides: \u201cThe ordinary signification shall be applied to all words, except words of art, or words connected with a particular trade or subect-matter, when they shall have the signification attached to them by experts in such trade, or with reference to such subject matter.\u201d See State of Ga. v. Brantley, 147 Ga. App. 569, 570 (249 SE2d 365) (1978); see also Keeler v. Superior Court of Amador County, 2 Cal3d 619 (87 Cal. Rptr. 481, 470 P2d 617) (1970).",
+        "type": "concurrence",
+        "author": "Smith, Justice,"
+      }
+    ],
+    "attorneys": [
+      "Hugh Glidewell, Jr., for appellants.",
+      "Arthur K. Bolton, Attorney General, Carol A. Cosgrove, Assistant Attorney General, Eugene W. Dabbs, IV, Special Assistant Attorney General, Richard Milam, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "37244.\nJEFFERSON v. GRIFFIN SPALDING COUNTY HOSPITAL AUTHORITY et al. In the interest of JOHN OR MARY DOE, A THIRTY-NINE WEEK OLD UNBORN CHILD."
+  },
+  "file_name": "0086-01",
+  "first_page_order": 156,
+  "last_page_order": 162
+}

@@ -1,0 +1,1301 @@
+{
+  "id": 2265639,
+  "name": "In re SCOTT K., a Person Coming Under the Juvenile Court Law. KENNETH F. FARE, as Acting Chief Probation Officer, etc., Plaintiff and Respondent, v. SCOTT K., Defendant and Appellant",
+  "name_abbreviation": "Fare v. Scott K.",
+  "decision_date": "1979-05-25",
+  "docket_number": "Crim. No. 20361",
+  "first_page": "395",
+  "last_page": "409",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "24 Cal. 3d 395"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "431 U.S. 678",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        1976
+      ],
+      "weight": 9,
+      "pin_cites": [
+        {
+          "page": "692, fn. 14"
+        },
+        {
+          "page": "689"
+        },
+        {
+          "page": "2020"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/431/0678-01"
+      ]
+    },
+    {
+      "cite": "387 U.S. 1",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11333627
+      ],
+      "weight": 10,
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "13"
+        },
+        {
+          "page": "538"
+        },
+        {
+          "page": "18, 26, 51-52"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/387/0001-01"
+      ]
+    },
+    {
+      "cite": "528 P.2d 1",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "117 Cal.Rptr. 393",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "12 Cal.3d 731",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "pin_cites": [
+        {
+          "page": "767-769"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "545 P.2d 1333",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "127 Cal.Rptr. 629",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "16 Cal.3d 263",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2295095
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/16/0263-01"
+      ]
+    },
+    {
+      "cite": "466 P.2d 961",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "85 Cal.Rptr. 409",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "2 Cal.3d 362",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2310773
+      ],
+      "pin_cites": [
+        {
+          "page": "392"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/2/0362-01"
+      ]
+    },
+    {
+      "cite": "389 U.S. 347",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11339173
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "350"
+        },
+        {
+          "page": "581"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/389/0347-01"
+      ]
+    },
+    {
+      "cite": "529 P.2d 590",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "118 Cal.Rptr. 166",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "13 Cal.3d 238",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2317619
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/13/0238-01"
+      ]
+    },
+    {
+      "cite": "75 Cal.Rptr. 220",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "269 Cal.App.2d 509",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2229999
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/269/0509-01"
+      ]
+    },
+    {
+      "cite": "102 Cal.Rptr. 682",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1969,
+      "opinion_index": 0
+    },
+    {
+      "cite": "26 Cal.App.3d 320",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4421167
+      ],
+      "year": 1969,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/26/0320-01"
+      ]
+    },
+    {
+      "cite": "105 Cal.Rptr. 775",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1972,
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 Cal.App.3d 777",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2345795
+      ],
+      "year": 1972,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/29/0777-01"
+      ]
+    },
+    {
+      "cite": "144 Cal.Rptr. 565",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1973,
+      "opinion_index": 0
+    },
+    {
+      "cite": "78 Cal.App.3d 894",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2013769
+      ],
+      "year": 1973,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/78/0894-01"
+      ]
+    },
+    {
+      "cite": "106 Cal.Rptr. 729",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1978,
+      "opinion_index": 0
+    },
+    {
+      "cite": "30 Cal.App.3d 880",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6037002
+      ],
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "883-884"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/30/0880-01"
+      ]
+    },
+    {
+      "cite": "434 S.W.2d 948",
+      "category": "reporters:state_regional",
+      "reporter": "S.W.2d",
+      "case_ids": [
+        10149536
+      ],
+      "pin_cites": [
+        {
+          "page": "950"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/sw2d/434/0948-01"
+      ]
+    },
+    {
+      "cite": "295 A.2d 93",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "96-97"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "222 Pa. Super. 222",
+      "category": "reporters:state",
+      "reporter": "Pa. Super.",
+      "case_ids": [
+        801772
+      ],
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "229"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/pa-super/222/0222-01"
+      ]
+    },
+    {
+      "cite": "278 N.E.2d 701",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "702"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 Ohio Misc. 71",
+      "category": "reporters:state",
+      "reporter": "Ohio Misc.",
+      "case_ids": [
+        1442130
+      ],
+      "year": 1972,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ohio-misc/29/0071-01"
+      ]
+    },
+    {
+      "cite": "267 N.Y.S.2d 91",
+      "category": "reporters:state",
+      "reporter": "N.Y.S.2d",
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "109-110"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "49 Misc.2d 154",
+      "category": "reporters:state",
+      "reporter": "Misc. 2d",
+      "case_ids": [
+        1167354
+      ],
+      "year": 1971,
+      "pin_cites": [
+        {
+          "page": "169-170"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/misc2d/49/0154-01"
+      ]
+    },
+    {
+      "cite": "230 A.2d 907",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "year": 1966,
+      "pin_cites": [
+        {
+          "page": "910-912"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "95 N.J. Super. 307",
+      "category": "reporters:state",
+      "reporter": "N.J. Super.",
+      "case_ids": [
+        332598
+      ],
+      "year": 1966,
+      "pin_cites": [
+        {
+          "page": "313-317"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nj-super/95/0307-01"
+      ]
+    },
+    {
+      "cite": "92 L.Ed. 224",
+      "category": "reporters:federal",
+      "reporter": "L. Ed.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "332 U.S. 596",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        365086
+      ],
+      "weight": 2,
+      "year": 1948,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/332/0596-01"
+      ]
+    },
+    {
+      "cite": "370 U.S. 49",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6165284
+      ],
+      "weight": 3,
+      "year": 1962,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/370/0049-01"
+      ]
+    },
+    {
+      "cite": "421 U.S. 519",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        541745
+      ],
+      "weight": 3,
+      "year": 1975,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/421/0519-01"
+      ]
+    },
+    {
+      "cite": "98 L.Ed. 873",
+      "category": "reporters:federal",
+      "reporter": "L. Ed.",
+      "year": 1975,
+      "opinion_index": 0
+    },
+    {
+      "cite": "347 U.S. 483",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11301409
+      ],
+      "weight": 2,
+      "year": 1954,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/347/0483-01"
+      ]
+    },
+    {
+      "cite": "319 U.S. 624",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        366560
+      ],
+      "weight": 3,
+      "year": 1943,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/319/0624-01"
+      ]
+    },
+    {
+      "cite": "531 P.2d 1099",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "119 Cal.Rptr. 315",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "13 Cal.3d 528",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2317630
+      ],
+      "pin_cites": [
+        {
+          "page": "548"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/13/0528-01"
+      ]
+    },
+    {
+      "cite": "289 P.2d 218",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 Cal.2d 421",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4391560
+      ],
+      "pin_cites": [
+        {
+          "page": "432"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/45/0421-01"
+      ]
+    },
+    {
+      "cite": "206 P. 995",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "188 Cal. 645",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2255725
+      ],
+      "pin_cites": [
+        {
+          "page": "649"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/188/0645-01"
+      ]
+    },
+    {
+      "cite": "93 Cal.Rptr. 628",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "16 Cal.App.3d 36",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4431668
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/16/0036-01"
+      ]
+    },
+    {
+      "cite": "58 Cal.Rptr. 627",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "250 Cal.App.2d 433",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2193972
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/250/0433-01"
+      ]
+    },
+    {
+      "cite": "50 Cal.Rptr. 290",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "241 Cal.App.2d 173",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2159187
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "176-180"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/241/0173-01"
+      ]
+    },
+    {
+      "cite": "395 P.2d 889",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "40 Cal.Rptr. 841",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "61 Cal.2d 861",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2337776
+      ],
+      "pin_cites": [
+        {
+          "page": "866-867"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/61/0861-01"
+      ]
+    },
+    {
+      "cite": "415 U.S. 164",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6172884
+      ],
+      "weight": 6,
+      "pin_cites": [
+        {
+          "page": "171"
+        },
+        {
+          "page": "250"
+        },
+        {
+          "page": "171, fn. 7"
+        },
+        {
+          "page": "250"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/415/0164-01"
+      ]
+    },
+    {
+      "cite": "468 P.2d 204",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "86 Cal.Rptr. 76",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "2 Cal.3d 513",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2310757
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/2/0513-01"
+      ]
+    },
+    {
+      "cite": "582 P.2d 957",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "148 Cal.Rptr. 366",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "21 Cal.3d 888",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2284123
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/21/0888-01"
+      ]
+    },
+    {
+      "cite": "50 A.L.R.2d 513",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "282 P.2d 905",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "44 Cal.2d 434",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4373278
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/44/0434-01"
+      ]
+    },
+    {
+      "cite": "545 P.2d 1345",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "127 Cal.Rptr. 641",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "16 Cal.3d 226",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2295056
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/16/0226-01"
+      ]
+    },
+    {
+      "cite": "397 U.S. 358",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        12054393
+      ],
+      "weight": 6,
+      "year": 1976,
+      "pin_cites": [
+        {
+          "page": "367"
+        },
+        {
+          "page": "377"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/397/0358-01"
+      ]
+    },
+    {
+      "cite": "419 U.S. 565",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6177671
+      ],
+      "weight": 6,
+      "year": 1970,
+      "pin_cites": [
+        {
+          "page": "574"
+        },
+        {
+          "page": "734"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/419/0565-01"
+      ]
+    },
+    {
+      "cite": "539 P.2d 807",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "124 Cal.Rptr. 47",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "15 Cal.3d 271",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2272269
+      ],
+      "pin_cites": [
+        {
+          "page": "274"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/15/0271-01"
+      ]
+    },
+    {
+      "cite": "390 U.S. 629",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6176239
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "638"
+        },
+        {
+          "page": "203"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/390/0629-01"
+      ]
+    },
+    {
+      "cite": "321 U.S. 158",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        302055
+      ],
+      "weight": 3,
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "168-170"
+        },
+        {
+          "page": "653-655"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/321/0158-01"
+      ]
+    },
+    {
+      "cite": "569 P.2d 1286",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "141 Cal.Rptr. 298",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "19 Cal.3d 921",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2291136
+      ],
+      "weight": 4,
+      "pin_cites": [
+        {
+          "page": "928"
+        },
+        {
+          "page": "930"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/19/0921-01"
+      ]
+    },
+    {
+      "cite": "428 U.S. 52",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6176125
+      ],
+      "weight": 6,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/428/0052-01"
+      ]
+    },
+    {
+      "cite": "393 U.S. 503",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11318417
+      ],
+      "weight": 6,
+      "pin_cites": [
+        {
+          "page": "511"
+        },
+        {
+          "page": "740"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/393/0503-01"
+      ]
+    },
+    {
+      "cite": "87 Cal.Rptr. 876",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "8 Cal.App.3d 1048",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4397061
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-app-3d/8/1048-01"
+      ]
+    },
+    {
+      "cite": "406 U.S. 205",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6170178
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "234"
+        },
+        {
+          "page": "35"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/406/0205-01"
+      ]
+    },
+    {
+      "cite": "39 A.L.R. 468",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "268 U.S. 510",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        13076
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "534-535"
+        },
+        {
+          "page": "1078"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/268/0510-01"
+      ]
+    },
+    {
+      "cite": "29 A.L.R. 1446",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "262 U.S. 390",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6141776
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "399"
+        },
+        {
+          "page": "1045"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/262/0390-01"
+      ]
+    },
+    {
+      "cite": "88 L.Ed.2d 645",
+      "category": "reporters:federal",
+      "reporter": "L. Ed. 2d",
+      "pin_cites": [
+        {
+          "page": "655"
+        }
+      ],
+      "opinion_index": 1
+    },
+    {
+      "cite": "75 Cal.Rptr. 220",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "269 Cal.App.2d 509",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2229999
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-app-2d/269/0509-01"
+      ]
+    },
+    {
+      "cite": "102 Cal.Rptr. 682",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "weight": 2,
+      "year": 1969,
+      "opinion_index": 1
+    },
+    {
+      "cite": "26 Cal.App.3d 320",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4421167
+      ],
+      "weight": 2,
+      "year": 1969,
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-app-3d/26/0320-01"
+      ]
+    },
+    {
+      "cite": "105 Cal.Rptr. 775",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "weight": 2,
+      "year": 1972,
+      "opinion_index": 1
+    },
+    {
+      "cite": "29 Cal.App.3d 777",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2345795
+      ],
+      "weight": 2,
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "780"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-app-3d/29/0777-01"
+      ]
+    },
+    {
+      "cite": "390 U.S. 629",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6176239
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "638"
+        },
+        {
+          "page": "203"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/390/0629-01"
+      ]
+    },
+    {
+      "cite": "321 U.S. 158",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        302055
+      ],
+      "weight": 2,
+      "year": 1968,
+      "pin_cites": [
+        {
+          "page": "170"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/321/0158-01"
+      ]
+    },
+    {
+      "cite": "569 P.2d 1286",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 1
+    },
+    {
+      "cite": "141 Cal.Rptr. 298",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 1
+    },
+    {
+      "cite": "19 Cal.3d 921",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2291136
+      ],
+      "pin_cites": [
+        {
+          "page": "928"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/cal-3d/19/0921-01"
+      ]
+    },
+    {
+      "cite": "428 U.S. 52",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6176125
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "74"
+        },
+        {
+          "page": "807"
+        }
+      ],
+      "opinion_index": 1,
+      "case_paths": [
+        "/us/428/0052-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1471,
+    "char_count": 30806,
+    "ocr_confidence": 0.916,
+    "pagerank": {
+      "raw": 2.7071307816871596e-07,
+      "percentile": 0.8289848172615469
+    },
+    "sha256": "49bed0316a122eed47ad3227b80ebb446f879c9b4c23e90c66f31443a9eb933e",
+    "simhash": "1:58f3f90e22b03156",
+    "word_count": 5095
+  },
+  "last_updated": "2024-02-27T23:15:37.086365+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "In re SCOTT K., a Person Coming Under the Juvenile Court Law. KENNETH F. FARE, as Acting Chief Probation Officer, etc., Plaintiff and Respondent, v. SCOTT K., Defendant and Appellant."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nNEWMAN, J.\n\u2014 A 17-year-old defendant appeals from an order declaring him a juvenile court ward and placing him on probation. (See Welf. & Inst. Code, \u00a7 602.) The order was based on the court\u2019s finding that defendant unlawfully possessed marijuana for purpose of sale in violation of section 11359 of the Health and Safety Code. The question is whether a warrantless, parent-approved, police search of defendant\u2019s personal property was permissible.\nDefendant\u2019s mother found marijuana in his desk drawer. She gave it to an off-duty police officer who lived in the neighborhood and told him that conversations with other parents led her to believe that her son might be selling marijuana. A week later that officer\u2019s report was given to Narcotics Officer Schian for a follow-up. He telephoned the father to advise that he was about to arrest defendant. The conversation was as follows: \u201cIn substance, I advised the father that I was in charge of the follow-up investigation of the marijuana that his wife had turned over to the police officer; that an arrest would result from this situation, arrest of the son; that I intended to come out and arrest his son if his son was home, and then I received the information that he was working on his motorcycle in the garage.\n\u201cAnd I asked him, \u2018Is it all right with you then that I go to the garage and arrest your boy there and do you wish to join us out there then, or what shall we do to make it easy on maybe the rest of the family?\u2019\n\u201cAnd he indicated, \u2018Why don\u2019t you just come on inside after you have arrested him?\u2019 \u201d\nWithout warrant, Schian and other officers went to the garage. Schian arrested defendant and took him to the house, where the father gave permission to search defendant\u2019s bedroom. The search disclosed a locked toolbox. The father told Schian that he had no key and that it was defendant\u2019s box. When asked about the key, defendant replied he had lost it. Schian said, \u201cYour father already told me I could break the toolbox open if I couldn\u2019t find a key, but it\u2019s not in my interest to destroy the lock. Let me see the keys you have in your pocket.\u201d Defendant gave Schian his keys, one of which opened the box. Inside were nine baggies of marijuana.\nThe trial court ruled the arrest illegal for noncompliance with People v. Ramey (1976) 16 Cal.3d 263 [127 Cal.Rptr. 629, 545 P.2d 1333] because no exigent circumstances existed and there was sufficient time for the officer to secure an arrest warrant. The court nonetheless denied a motion to suppress as evidence the marijuana found in the toolbox. It concluded that search of the box was independent from the arrest and was pursuant to a valid consent. The court reasoned that, because the father owned the house and had a duty to control his son\u2019s activities, he could permit the search at any time, whether or not his son was present or under arrest.\nAfter hearing the trial court\u2019s ruling, defendant admitted possessing marijuana for sale on the date of his arrest as charged and was adjudged a juvenile court ward. He contends on appeal that denial of his motion to suppress was erroneous. If so, he is entitled to withdraw his admission. (People v. Hill (1974) 12 Cal.3d 731, 767-769 [117 Cal.Rptr. 393, 528 P.2d 1].)\nThe People contend that a father has authority to inspect the belongings of a minor child to promote the child\u2019s health and welfare; also, that in consenting to the search this father was \u201cmerely using the police as an instrumentality to assist him in complying with his parental duty.\u201d\nThe formulation of issues in both the trial court\u2019s ruling and the People\u2019s argument seems misleading. Is not an important distinction obscured \u2014 the distinction between the parent-child relation and a constitutionally prescribed relation between people and government? A minor\u2019s interest in both those relations is identifiable even when, as here, his or her assertion of privacy rights against the government appears to conflict with parental authority. The primary issue in this case involves the minor\u2019s rights regarding his government.\nSearch and Seizure\nArticle I, section 13 of the California Constitution provides: \u201cThe right of the people to be secure in their persons, houses, papers, and effects against unreasonable seizures and searches may not be violated; and a warrant may not issue except on probable cause, supported by oath or affirmation, particularly describing the place to be searched and the persons and things to be seized.\u201d\nWe are assisted when we interpret those words by United States Supreme Court opinions on the federal Constitution\u2019s Fourth Amendment, which of course prescribes minimum standards that may not be violated. That court apparently has not yet considered the Fourth Amendment in a juvenile context. Further, the justices seem to have been reluctant to define the \u201ctotality of the relationship\u201d of minors and the state. (In re Gault (1967) 387 U.S. 1, 13 [18 L.Ed.2d 527, 538, 87 S.Ct. 1428]; Carey v. Population Services International (1977) 431 U.S. 678 [52 L.Ed.2d 675, 97 S.Ct. 2010].) Minors are, however, \u201cpersons\u201d under our _ Constitution possessed of rights that governments must respect. (Tinker v. Des Moines School Dist. (1969) 393 U.S. 503, 511 [21 L.Ed.2d 731, 740, 89 S.Ct. 733].) Fourth Amendment protection may be inferrable from the court\u2019s recognition of minors\u2019 rights to privacy; e.g., a state may not condition a minor\u2019s decision' to have an abortion on parental consent (Planned Parenthood of Missouri v. Danforth (1976) 428 U.S. 52 [49 L.Ed.2d 788, 96 S.Ct. 2831]); nor may it because of youth restrict one\u2019s access to contraceptives (Carey v. Population Services International, supra, 431 U.S. 678). Contraceptives are property, inherently personal. Since Carey prevents the state from restricting access to that property, it may indeed also protect the minor from arbitrary search and seizure once the property is obtained.\nBy no means are the rights of juveniles coextensive with those of adults. (See In re Roger S. (1977) 19 Cal.3d 921, 928 [141 Cal.Rptr. 298, 569 P.2d 1286].) Minors\u2019 rights are often legitimately curtailed when the restriction serves a state\u2019s interest in promoting the health and growth of children. (See Prince v. Massachusetts (1944) 321 U.S. 158, 168-170 [88 L.Ed. 645, 653-655, 64 S.Ct. 438]; Ginsberg v. New York (1968) 390 U.S. 629, 638 [20 L.Ed.2d 195, 203, 88 S.Ct. 1274].) In juvenile court proceedings rights may not be asserted if they might disrupt unique features of the proceedings; for example, jury trial is not required. (People v. Superior Court (Carl W.) (1975) 15 Cal.3d 271, 274 [124 Cal.Rptr. 47, 539 P.2d 807].) Search and seizure laws, however, hardly seem disruptive or otherwise inconsistent with the state\u2019s interest in child welfare. It is established that minors have a liberty interest that entitles them to due process whenever a state initiates action to deprive them of liberty. (In re Gault, supra, 387 U.S. 1; Goss v. Lopez (1975) 419 U.S. 565, 574 [42 L.Ed.2d 725, 734, 95 S.Ct. 729]; In re Winship (1970) 397 U.S. 358, 367 [25 L.Ed.2d 368, 377, 90 S.Ct. 1068]; In re Roger S., supra, 19 Cal.3d 921; In re Arthur N. (1976) 16 Cal.3d 226 [127 Cal.Rptr. 641, 545 P.2d 1345].) Enforcement of search and seizure protection helps ensure that the factfinding process conforms with standards of due process.\nJustice should not be compromised by well-intentioned aims to correct transgressing youths, and the rehabilitative value of treating juveniles with fairness must not be underrated. (In re Gault, supra, 387 U.S. 1, 18, 26, 51-52; In re Roger S., supra, 19 Cal.3d 921, 930.) Among sister states the extension of Fourth Amendment protections to minors is widespread. California Courts of Appeal have correctly, we believe, assumed that juveniles do enjoy the rights pronounced in People v. Cahan (1955) 44 Cal.2d 434 [282 P.2d 905, 50 A.L.R.2d 513], and thus have focused their inquires on whether the search in question was reasonable. Only recently we endorsed that assumption sub silentio. (In re Tony C. (1978) 21 Cal.3d 888 [148 Cal.Rptr. 366, 582 P.2d 957].)\nThe minor here contends that, because the toolbox was his own property, warrantless police search violated both his right to privacy and his right to be free from unreasonable search and seizure. He was age 17, old enough to assert his rights. When the police asked him for the key he did not consent to the search; instead the father gave consent.\nThough the record discloses some discord in the parent-child relation, no evidence suggests that the discord concerned control of the box. The facts rather support the son\u2019s claim that the box was his own. His constitutional rights were at stake; and we need only consult the words of article I, section 13 of the California Constitution to see that its protection applies.\nParental Control and Minors\u2019 Rights\nThe People argue that, because a parent is responsible for minor children and may himself inspect their property, police search of that property when pursuant to parental consent is reasonable and accordingly constitutional. Implicit is the notion that the father here could effectively waive his son\u2019s right to be secure in the son\u2019s effects. We reject that view.\nIn Planned Parenthood of Missouri v. Danforth (1976) 428 U.S. 52 [49 L.Ed.2d 788, 96 S.Ct. 2831] the United States Supreme Court rejected the argument that parental authority should prevail over a minor\u2019s decision to terminate pregnancy. \u201cAny independent interest the parent may have in the termination of the minor daughter\u2019s pregnancy is no more weighty than the right of privacy of the competent minor mature enough to become pregnant.\u201d (Id., at p. 75 [49 L.Ed.2d at p. 808].)\nThis court has insisted that a minor\u2019s due process right be protected even when the right imposes a burden on parents or limits parental control. (In re Ricky H. (1970) 2 Cal.3d 513 [86 Cal.Rptr. 76, 468 P.2d 204]; In re Roger S., supra, 19 Cal.3d 921.) In Ricky H. the trial court\u2019s decision accepting a minor\u2019s waiver of the right to counsel was reversed because the waiver was influenced by the fact that the nonindigent parents were obliged by statute to pay counsel fees. Roger S. held that, regarding admission to a mental hospital, a minor of 14 years or more possesses due process rights that may not be waived by the parent or guardian. It would be incongruous to conclude that parents, for good reason or no reason, may summarily waive their child\u2019s right to search and seizure protections.\nThird Party Consent to Search\nOur final question is whether the toolbox search was reasonable because the father\u2019s consent qualified under the third-party-consent exception to warrant requirements. A warrantless search is reasonable when consent is granted by one who has a protectible interest in the property. Valid consent may come from the sole owner of property or from \u201ca third party who possessed common authority over or other sufficient relationship to the premises or effects sought to be inspected.\u201d (United States v. Matlock (1974) 415 U.S. 164, 171 [39 L.Ed.2d 242, 250, 94 S.Ct. 988].\nCalifornia case law prior to Matlock is consistent with that \u201ccommon authority\u201d principle. Third-party-consent searches were held invalid in People v. Cruz (1964) 61 Cal.2d 861, 866-867 [40 Cal.Rptr. 841, 395 P.2d 889] (apartment guests could not consent to search of property of others jointly residing there); People v. Murillo (1966) 241 Cal.App.2d 173, 176-180 [50 Cal.Rptr. 290] (roommate\u2019s consent to search residence was not a valid consent to search attach\u00e9 case); People v. Egan (1967) 250 Cal.App.2d 433 [58 Cal.Rptr. 627] (stepfather\u2019s consent invalid for search of adult stepson\u2019s personal effects though they were located in bedroom of stepfather\u2019s home); People v. Daniels (1971) 16 Cal.App.3d 36 [93 Cal.Rptr. 628] (mother could not consent to search of adult son\u2019s suitcase in her home).\nThe trial court here held that, the father\u2019s authority was based on the combined circumstance of his ownership of the home and his duty to control his son. Yet neither fact shows the requisite link between the father\u2019s interest and the property inspected. Common authority over personal property may not be implied from the father\u2019s proprietary interest in the premises. (United States v. Matlock, supra, 415 U.S. 164, 171, fn. 7 [39 L.Ed.2d 242, 250].) Neither may it be premised on the nature of the parent-child relation.\nJuveniles are entitled \u201cto acquire and hold property, real and personal\u201d (Estate of Yano (1922) 188 Cal. 645, 649 [206 P. 995]); and \u201ca minor child\u2019s property is his own . . . not that of his parents.\u201d (Emery v. Emery (1955) 45 Cal.2d 421, 432 [289 P.2d 218]; see also Civ. Code, \u00a7 202.) Parents may have a protectible interest in property belonging to children, but that fact may not be assumed. When a warrantless search is challenged the People must show that it was reasonable. Here the People did not establish that the consenting parent had a sufficient interest under search and seizure law. The father claimed no interest in the box or its contents. He acknowledged that the son was owner, and the son did not consent to the search. Because those facts were known to the police there was no justification either for their relying on the father\u2019s consent to conduct the search or for their failure to seek the warrant required by law.\nThe trial court\u2019s order is reversed.\nBird, C. J., Tobriner, J., Mosk, J., and Manuel, J., concurred.\nThese comments of the trial judge are pertinent:\n\u201cI find that the father . . . because of the evidence elicited as relates the relationship vis-a-vis the father, the minor and the home, had the right to conduct a search through whatever means were efficacious of the entirety of his own home and anything therein contained, whether placed there by his son or any other person; that it is not an overextension of the father\u2019s rights to use the instrumentality of the Narcotics Division of the Los Angeles Police Department to assist him in doing so.\n\u2022 \u201c[T]he possessory rights to the contents of the entirety of the home . . . are at least joint possessory rights residing equally with the father and the minor. . . .\u201d\nThe People appear to confuse search by a private party with a warrantless police search validated by third-party consent. The marijuana that defendant\u2019s mother found appears to have been the product of search by a private party. But the baggies found in the toolbox were the product of a search initiated and conducted by the police. Defendant\u2019s father did not search; nor did h,e ask the police to search. Rather he consented to a request that the police be permitted to search.\n\u201cThis court has always assumed the independent vitality of our state Constitution. In the search and seizure area our decisions have often comported with federal law, yet there has never been any question that this similarity was a matter of choice and not compulsion.\u201d (People v. Brisendine (1975) 13 Cal.3d 528, 548 [119 Cal.Rptr. 315, 531 P.2d 1099].)\nMinors are \u201centitled to constitutional protection for freedom of speech, Tinker v. Des Moines School District, 393 U.S. 503 (1969) [21 L.Ed.2d 731, 89 S.Ct. 733], West Virginia State Board of Education v. Barnette, 319 U.S. 624 (1943) [87 L.Ed. 1628, 63 S.Ct. 1178]; equal protection against racial discrimination, Brown v. Board of Education, 347 U.S. 483 (1954) [98 L.Ed. 873, 74 S.Ct. 686]; due process in civil contexts, Goss v. Lopez, 419 U.S. 565 (1975) [42 L.Ed.2d 725, 95 S.Ct. 729]; and a variety of rights of defendants in criminal proceedings, including the requirement of proof beyond a reasonable doubt, In re Winship, 397 U.S. 358 (1970) [25 L.Ed.2d 368, 90 S.Ct. 1068], the prohibition of double jeopardy, Breed v. Jones, 421 U.S. 519 (1975) [44 L.Ed.2d 346, 95 S.Ct. 1779], the rights to notice, counsel, confrontation and cross-examination, and not to incriminate oneself, In re Gault, 387 U.S. 1 (1967) [18 L.Ed.2d 527, 87 S.Ct. 1428], and the protection against coerced confessions, Gallegos v. Colorado, 370 U.S. 49 (1962) [8 L.Ed.2d 325, 82 S.Ct. 1209]; Haley v. Ohio, 332 U.S. 596, (1948) [92 L.Ed. 224, 68 S.Ct. 302].\u201d (Carey v. Population Services International, supra, 431 U.S. 678, 692, fn. 14 [52 L.Ed.2d 675, 689, 97 S.Ct. 2010, 2020].)\nSee for example judicial extension of those protections to juveniles in State v. Lowry (1967) 95 N.J. Super. 307, 313-317 [230 A.2d 907, 910-912]; In re Williams (1966) 49 Misc.2d 154, 169-170 [267 N.Y.S.2d 91, 109-110]; In re Morris (1971) 29 Ohio Misc. 71 [278 N.E.2d 701, 702]; In re Harvey (1972) 222 Pa. Super. 222, 229 [295 A.2d 93, 96-97]; Ciulla v. State (Tex.Civ.App. 1968) 434 S.W.2d 948, 950.\nA number of states have statutes that give juveniles the same fourth amendment protection as adults. See Uniform Juvenile Court Act, section 27, subdivision (b) (1968) and state statutes cited in Levitt, Preadjudicatory Confessions And Consent Searches: Placing The Juvenile On The Same Constitutional Footing As An Adult (1977) 57 B.U.L.Rev,778, 781, footnote 24.\nIn re Joseph A. (1973) 30 Cal.App.3d 880, 883-884 [106 Cal.Rptr. 729]; In re Robert H. (1978) 78 Cal.App.3d 894 [144 Cal.Rptr. 565]; In re Christopher W. (1973) 29 Cal.App.3d 777 [105 Cal.Rptr. 775]; In re Fred C. (1972) 26 Cal.App.3d 320 [102 Cal.Rptr. 682]; In re Donaldson (1969) 269 Cal.App.2d 509 [75 Cal.Rptr. 220].\nThe father told the police that the box belonged to his son. It was locked and the son had the key. The father later testified that the son obtained the box from a father-in-law and, though he (the father) had borrowed tools, he had never opened the box himself but always obtained the tools directly from the son.\nThough the trial court discussed the minor\u2019s expectation of privacy we need not do so. Most often the expectation-of-privacy test has been applied in circumstances where the words of the Constitution are not clearly applicable. (See, e.g., Burrows v. Superior Court (1974) 13 Cal.3d 238 [118 Cal.Rptr. 166, 529 P.2d 590] (seizure of individual\u2019s bank records).) Search and seizure laws protect privacy, but the \u201cprotections go further, and often have nothing to do with privacy at all.\u201d (Katz v. United States (1967) 389 U.S. 347, 350 [19 L.Ed.2d 576, 581, 88 S.Ct. 507].)\nAs explained by the court, \u201c[cjommon authority is . . . not to be implied from the mere property interest a third party has in the property . . . but rests rather on mutual use of the property by persons generally having joint access or control for most purposes, so .that it is reasonable to recognize that any of the co-inhabitants has the right to permit the' inspection in his own right and that the others have assumed the risk that one of their number might permit the common area to be searched.\u201d (415 (U.S. at p. 171, fn. 7 [39 L.Ed.2d at p. 250].)\nCourts have not previously embraced the notion that the government can use the relationship between parties to impute \u201ccommon authority\u201d to the consenting party when none in fact existed. (Cf. People v. Daniels (1971) 16 Cal.App.3d 36 [93 Cal.Rptr. 628]; People v. Murillo (1966) 241 Cal.App.2d 173 [50 Cal.Rptr. 290]; also see dictum in People v. Terry (1970) 2 Cal.3d 362, 392 [85 Cal.Rptr. 409, 466 P.2d 961], where this court held the wife could give valid consent to police search of her husband\u2019s property because \u201c[t]here is no evidence that the murder weapon was in a sealed box or other container belonging to Terry (the husband), which Mrs. Terry might not have had authority to permit to be searched.\u201d",
+        "type": "majority",
+        "author": "NEWMAN, J."
+      },
+      {
+        "text": "CLARK, J.,\nDissenting. \u2014 Scott\u2019s right under the California Constitution to be free from unreasonable searches and seizures was not violated when his father and mother enlisted police assistance in discharging their parental responsibilities and consented to the search of Scott\u2019s toolbox. But his parents\u2019 right to care for, discipline and control their minor children \u2014 a liberty interest protected by the due process clause of the Fourteenth Amendment to the United States Constitution \u2014 is violated by the decision reached by this court\u2019s majority today.\nAdmittedly, minors as well as adults possess constitutional rights. (Planned Parenthood of Missouri v. Danforth (1976) 428 U.S. 52, 74 [49 L.Ed.2d 788, 807, 96 S.Ct. 2831].) However, as the majority concede, the rights of minors are by no means coextensive with those of adults. (Ante, p. 401.) In particular, the right to be free from unreasonable searches and seizures does not extend as far when a minor is involved. (In re Christopher W. (1973) 29 Cal.App.3d 777, 780 [105 Cal.Rptr. 775].)\n\u201c[E]yen where there is an invasion of protected freedoms \u2018the power of the state to control the conduct of children reaches beyond the scope of its authority over adults.\u2019 \u201d (Ginsberg v. New York (1968) 390 U.S. 629, 638 [20 L.Ed.2d 195, 203, 88 S.Ct. 1274]; Prince v. Massachusetts (1944) 321 U.S. 158, 170 [88 L.Ed.2d 645, 655, 64 S.Ct. 438].) Moreover, parents have powers greater than those of the state to curtail a child\u2019s exercise of the constitutional rights he may otherwise enjoy, for a parent\u2019s own constitutionally protected liberty includes the right to \u201cbring up children\u201d (Meyer v. Nebraska (1923) 262 U.S. 390, 399 [67 L.Ed. 1042, 1045, 43 S.Ct. 625, 29 A.L.R. 1446]), and to \u201cdirect the upbringing and education of children\u201d (Pierce v. Society of Sisters (1925) 268 U.S. 510, 534-535 [69 L.Ed. 1070, 1078, 45 S.Ct. 571, 39 A.L.R. 468]). (In re Roger S. (1977) 19 Cal.3d 921, 928 [141 Cal.Rptr. 298, 569 P.2d 1286].) As against the state, this parental duty and right is subject to limitation only \u201cif it appears that parental decisions will jeopardize the health or safety of the child, or have a potential for significant social burdens.\u201d (Wisconsin v. Yoder (1972) 406 U.S. 205, 234 [32 L.Ed.2d 15, 35, 92 S.Ct. 1526].)\nBy bringing Scott\u2019s possession and possible sale of marijuana to the attention of the authorities, and by cooperating with them in the investigation .of these offenses, Scott\u2019s parents certainly did not jeopardize his health or safety, nor did their actions \u201chave a potential for significant social burdens.\u201d Quite the contrary. However, the majority\u2019s decision very likely will have such deleterious effects by diminishing the authority of parents to discipline and control their children.\nThe issue presented by this case was correctly analyzed in the majority opinion prepared for the Court of Appeal by Justice Kingsley. \u201cThere is a strong public policy protecting the interest of a parent in the care, discipline and control of a minor child. A parent who, as in this case, has reasonable grounds to believe that a minor child is engaged in serious criminal activity, must be allowed to investigate that belief, in order to determine the proper discipline and corrective action to be taken. If that investigation involves the search, with or without the minor\u2019s consent, of locked items, the search is justified as conduct in aid of the parental power of care and discipline. It follows that, if the father in this case had himself opened the toolbox, or if the father, exerting his parental authority, had secured the key from the minor and then opened the box, the search would have been lawful. That conclusion is supported by the cases involving searches of locked containers by school authorities. (In re Christopher W. (1973) 29 Cal.App.3d 777 [105 Cal.Rptr. 775]; In re Fred C. (1972) 26 Cal.App.3d 320 [102 Cal.Rptr. 682]; In re Donaldson (1969) 269 Cal.App.2d 509 [75 Cal.Rptr. 220].) If the loco parentis status of a school official permits a search of a locked container in order to protect against and prevent violations of the criminal laws, a fortiori, a parent has an equal right.\n\u201cThe minor argues, however, that if the father, instead of securing the key himself and using it himself, involves a police officer in the process, the search thereby becomes tainted. We reject that theory. The material fact is not who actually secured the key and used it, but under whose authority the key was obtained and used. The record before us makes it clear that the authority here was that of the father. The police made it clear that they would not search the box unless the father consented; they acted only on that consent. What the father could do himself, he could do by an agent, whether that agent be a locksmith or a policeman.\u201d (See also In re Fred C. (1972) 26 Cal.App.3d 320 [102 Cal.Rptr. 682] (when high school student physically resisted a reasonable search of his pockets by vice principals, the school authorities were justified in having the search conducted by a police officer).)\nThe reasoning of the Court of Appeal is supported by Vandenberg v. Superior Court (1970) 8 Cal.App.3d 1048 [87 Cal.Rptr. 876], a decision the majority of this court fail to mention. The petitioner in Vandenberg, like Scott, was a minor \u201cliving with his father, in the father\u2019s home, and subject to the ordinary rules regulating the relationship of parent and minor child.\u201d (8 Cal.App.3d at p. 1054.) A deputy sheriff went to the Vandenberg residence, advised the father he was conducting a narcotics investigation, and received the father\u2019s permission to enter the home. After demonstrating to the father that his son had puncture wounds on his arms possibly indicative of narcotics usage, the deputy asked for the father\u2019s permission to search the house for narcotics. The father consented, despite his son\u2019s objection. In searching the bedroom jointly occupied by the father and son, the deputy found a paper containing a substance resembling heroin hidden among some towels.\nThe Court of Appeal held: \u201c[A] father may grant permission to enter and search a bedroom jointly occupied by the father and his son and such consent is valid although the son may protest the search.\u201d (8 Cal.App.3d at p. 1055.) Explaining its decision, the court stated: \u201cIn his capacity as the head of the household, a father has the responsibility and authority for the discipline, training and control of his children. In the exercise of his parental authority a father has full access to the room set aside for his son for purposes of fulfilling his right and duty to control his son\u2019s social behavior and to obtain obedience. [Citation.] Permitting an officer to search a bedroom in order to determine if his son is using or trafficking in narcotics appears to us to be a reasonable and necessary extension of a father\u2019s authority and control over his children\u2019s moral training, health and personal hygiene.\u201d {Id.)\nThe judgment should be affirmed.",
+        "type": "dissent",
+        "author": "CLARK, J.,"
+      },
+      {
+        "text": "RICHARDSON, J.\n\u2014 I concur in part and respectfully dissent in part. On the one hand, parents, in my view, have both the right and the responsibility to preserve the lawful nature of activities in their home. Both generally, as law-abiding citizens, and particularly, as model-setting parents, their obligation, assuredly, is to control and eliminate any criminal activity in the home. Children in a home setting are more than tenants at will of the rooms which they occupy, and a parent is more than a landlord. On the other hand, a minor child no less than an adult retains substantial Fourth Amendment rights, but I do not view these as absolute or unconditional in a home environment.\nHow may we reconcile the seemingly conflicting interests and obligations? The Fourth Amendment proscription against \u201cunreasonable\u201d searches and seizures provides the key. I would hold that a minor child living in a home situation is not powerless before an unrestricted exploratory police search even though undertaken with parental consent. However, both the child\u2019s Fourth Amendment and privacy rights are not unrestricted. Bearing in mind the dual relationships involved herein, namely, the minor-citizen versus the officer-state invoking Fourth Amendment rights,, and the private parent-child familial relationship, I would adopt the following principles. A parent may validly consent, over the objection of his dependent minor child living in the family home, to a police search of the premises and possessions used or owned by the child on the premises, if reasonable grounds (not necessarily amounting to probable cause) support a belief that the place or thing searched will yield criminal evidence. In this situation I would not elevate a child\u2019s Fourth Amendment or privacy rights above a parent\u2019s right to maintain a lawful, stable home environment free from criminal activity. The minor has no \u201creasonable expectation of privacy\u201d in these limited circumstances where the police act reasonably in good faith reliance on the parents\u2019 consent.\nThe evidence here clearly supports the instant search. Scott\u2019s parents had already discovered marijuana in his room. Their own discussions with other parents established the substantial possibility that Scott was trafficking in the substance. On that basis, they initiated contact with the police. After further independent investigation, the authorities became convinced there was probable cause for Scott\u2019s arrest. Detective Schian, one of the arresting officers, testified he told the parents that a search of Scott\u2019s bedroom was the best way to prove or disprove Scott\u2019s involvement. This was reasonable. The parents had a legitimate purpose in seeking to ferret out the existence of any criminal activity conducted in any part of their home. Their responsibility to themselves, and as parents of Scott and of any other children in the family required that they do so. Parents in certain situations have a right to be suspicious, and to act reasonably in accordance with those suspicions. They do not help their children if they do otherwise. A locked container controlled solely by the suspect minor and found in his room would, of course, be one of the most logical places for concealment of contraband or criminal evidence.\nUnder the foregoing conditions, I would not recognize a child\u2019s right of \u201csanctuary\u201d vis-\u00e1-vis the responsible parent. I therefore conclude that the search was proper, and that the judgment should be affirmed.",
+        "type": "concurrence",
+        "author": "RICHARDSON, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Wilbur F. Littlefield, Public Defender, Dennis A. Fischer, Harold E. Shabo, Kenneth I. Clayman, Michael Allensworth and Albert J. Menaster, Deputy Public Defenders, for Defendant and Appellant.",
+      "D. Heather Werthmuller as Amicus Curiae on behalf of Defendant and Appellant.",
+      "Evelle J. Younger, Attorney General, Jack R. Winkler, Chief Assistant Attorney General, S. Clark Moore, Assistant Attorney General, Norman H. Sokolow and Roy C. Preminger, Deputy Attorneys General, for Plaintiff and Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[Crim. No. 20361.\nMay 25, 1979.]\nIn re SCOTT K., a Person Coming Under the Juvenile Court Law. KENNETH F. FARE, as Acting Chief Probation Officer, etc., Plaintiff and Respondent, v. SCOTT K., Defendant and Appellant.\nCounsel\nWilbur F. Littlefield, Public Defender, Dennis A. Fischer, Harold E. Shabo, Kenneth I. Clayman, Michael Allensworth and Albert J. Menaster, Deputy Public Defenders, for Defendant and Appellant.\nD. Heather Werthmuller as Amicus Curiae on behalf of Defendant and Appellant.\nEvelle J. Younger, Attorney General, Jack R. Winkler, Chief Assistant Attorney General, S. Clark Moore, Assistant Attorney General, Norman H. Sokolow and Roy C. Preminger, Deputy Attorneys General, for Plaintiff and Respondent."
+  },
+  "file_name": "0395-01",
+  "first_page_order": 423,
+  "last_page_order": 437
+}

@@ -1,0 +1,463 @@
+{
+  "id": 2208343,
+  "name": "In re the Marriage of PATRICIA A. and LARRY L. AYO. PATRICIA A. AYO, Appellant, v. LARRY L. AYO, Respondent",
+  "name_abbreviation": "Ayo v. Ayo",
+  "decision_date": "1987-03-19",
+  "docket_number": "No. D004067",
+  "first_page": "442",
+  "last_page": "453",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "190 Cal. App. 3d 442"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "240 P.2d 319",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "109 Cal.App.2d 280",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2232656
+      ],
+      "pin_cites": [
+        {
+          "page": "283"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/109/0280-01"
+      ]
+    },
+    {
+      "cite": "132 Cal.Rptr. 48",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "61 Cal.App.3d 327",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4499569
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/61/0327-01"
+      ]
+    },
+    {
+      "cite": "691 P.2d 1020",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "209 Cal.Rptr. 354",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 Cal.3d 762",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        1949145
+      ],
+      "pin_cites": [
+        {
+          "page": "768"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/37/0762-01"
+      ]
+    },
+    {
+      "cite": "230 Cal.Rptr. 203",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "185 Cal.App.3d 1020",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2183816
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/185/1020-01"
+      ]
+    },
+    {
+      "cite": "8 Cal.Rptr. 412",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1986,
+      "opinion_index": 0
+    },
+    {
+      "cite": "185 Cal.App.2d 566",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2340146
+      ],
+      "year": 1986,
+      "pin_cites": [
+        {
+          "page": "572"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/185/0566-01"
+      ]
+    },
+    {
+      "cite": "26 P.2d 300",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "219 Cal. 316",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2218621
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/219/0316-01"
+      ]
+    },
+    {
+      "cite": "87 Cal.Rptr. 754",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1933,
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.App.3d 636",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4396791
+      ],
+      "year": 1933,
+      "pin_cites": [
+        {
+          "page": "639"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/8/0636-01"
+      ]
+    },
+    {
+      "cite": "128 P.2d 43",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "53 Cal.App.2d 602",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        6044822
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "608"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/53/0602-01"
+      ]
+    },
+    {
+      "cite": "339 P.2d 247",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "170 Cal.App.2d 576",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2342798
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/170/0576-01"
+      ]
+    },
+    {
+      "cite": "87 Cal.Rptr. 453",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1959,
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.App.3d 563",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6037038
+      ],
+      "weight": 2,
+      "year": 1959,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/8/0563-01"
+      ]
+    },
+    {
+      "cite": "163 P. 42",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "174 Cal. 336",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2098341
+      ],
+      "pin_cites": [
+        {
+          "page": "339"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/174/0336-01"
+      ]
+    },
+    {
+      "cite": "136 P.2d 1",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "21 Cal.2d 833",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2228963
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/21/0833-01"
+      ]
+    },
+    {
+      "cite": "183 P. 366",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1943,
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Cal.App. 131",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2044482
+      ],
+      "year": 1943,
+      "pin_cites": [
+        {
+          "page": "132"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/42/0131-01"
+      ]
+    },
+    {
+      "cite": "56 Cal.Rptr. 771",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "248 Cal.App.2d 545",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2192220
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "546-548"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/248/0545-01"
+      ]
+    },
+    {
+      "cite": "396 P.2d 37",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "41 Cal.Rptr. 5",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "62 Cal.2d 33",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2334059
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "39"
+        },
+        {
+          "page": "39"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/62/0033-01"
+      ]
+    },
+    {
+      "cite": "142 Cal.Rptr. 449",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "75 Cal.App.3d 829",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2038410
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "840"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/75/0829-01"
+      ]
+    },
+    {
+      "cite": "544 P.2d 941",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1977,
+      "opinion_index": 0
+    },
+    {
+      "cite": "126 Cal.Rptr. 805",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1977,
+      "opinion_index": 0
+    },
+    {
+      "cite": "15 Cal.3d 942",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2272255
+      ],
+      "year": 1977,
+      "pin_cites": [
+        {
+          "page": "947"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/15/0942-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1058,
+    "char_count": 23633,
+    "ocr_confidence": 0.92,
+    "pagerank": {
+      "raw": 2.4751336400815825e-07,
+      "percentile": 0.806939516550965
+    },
+    "sha256": "279c7096d181dfa262157e9c7e3736a3394e8e093c627e651dc8b9474fa29482",
+    "simhash": "1:952cc5463caddfad",
+    "word_count": 3877
+  },
+  "last_updated": "2024-02-27T20:47:43.596169+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "In re the Marriage of PATRICIA A. and LARRY L. AYO. PATRICIA A. AYO, Appellant, v. LARRY L. AYO, Respondent."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nTODD, J.\nThis appeal arises from a postdissolution family law proceeding involving a postjudgment stipulation in which the wife, Patricia A. Ayo (Patricia), agreed to hold the husband, Larry L. Ayo (Larry), harmless \u201cfrom any claims of any kind\u201d regarding their minor child, Troy. Insofar as we find the postjudgment agreement contravenes public policy, we declare it void, and, accordingly, we reverse the trial court in the instant action.\nFacts\nLarry and Patricia were married in 1974. Within a year, Larry adopted Troy, then four years old, who was Patricia\u2019s son from a previous marriage. Larry and Patricia separated in July 1977, and the marriage was dissolved in March 1978. Patricia was awarded custody of Troy, with Larry having visitation rights. Larry was ordered to pay $ 125 per month in spousal support until June 1978, and $125 per month in child support. Larry also was directed to pay Patricia $5,000 for her half of the community property.\nIn 1978 disputes arose between Larry and Patricia regarding visitation and support payments. In August 1978 Patricia obtained a writ of execution for $125 in unpaid child support and for $2,500\u2014her unpaid share of the community property. The following month Larry brought a contempt proceeding against Patricia for disobeying the visitation order in the interlocutory judgment. In September 1978 Larry and Patricia made a new stipulation regarding visitation. A subsequent stipulation further modified visitation and provided that Larry pay the remaining balance due from the community distribution in installments of $50 per month beginning in January 1979.\nIn 1979, after Troy\u2019s natural father started visiting Troy, Larry proposed to Patricia a \u201crescission or unwinding\u201d of the adoption, which would terminate the child support payments. In November 1979 Patricia agreed, accepting $1,800 from Larry in satisfaction of arrearages in the division of the community property and in child support for Troy. Patricia also agreed to hold Larry harmless from any claims regarding Troy. The agreement, signed by the parties and their counsel, stipulated to a court order incorporating the agreement, which was signed and entered by the superior court on November 28, 1979.\nPatricia filed an order to show cause in May 1985, seeking to renew Larry\u2019s child support obligation and attorney\u2019s fees. The trial court bifurcated the proceeding into two issues: (1) child support for Troy; and (2) the validity of the 1979 agreement. The trial court awarded Troy $300 per month in child support from Larry beginning June 1985, and awarded Patricia $750 in attorney\u2019s fees. With regard to the second issue, the parties stipulated that the superior court\u2019s domestic law and motion department could decide the validity of the 1979 agreement. In an October 4, 1985, letter, the trial court issued its opinion, ruling: (1) the 1979 agreement to hold Larry harmless is valid; (2) Larry is still obligated to pay child support; and (3) Patricia is not entitled to attorney\u2019s fees relating to the legal interpretation of the 1979 agreement to hold Larry harmless. Patricia appealed the ruling on the validity of the agreement and the denial of her request for attorney\u2019s fees in connection with that issue.\nThat, however, was not the end of the matter. Subsequent to the trial court\u2019s ruling, the parties disputed how it should be implemented. Patricia claimed she was entitled to collect $300 per month in child support from Larry, while Larry maintained that because Patricia had to indemnify him for child support as it was paid, no money should change hands. Hence, Larry did not make any payments. In November 1985, Patricia filed a motion (1) to set arrearages for child support, (2) for payment of the support by wage assignment, and (3) for attorney\u2019s fees. The trial court found Larry was in arrears in the amount of $2,100. It ordered a wage assignment, which Larry\u2019s business disregarded. Patricia then filed an order to show cause for contempt. Larry responded by filing a show cause proceeding for sanctions against Patricia, claiming her attempts to collect the court-ordered child support were bad-faith acts in violation of the 1979 agreement that the court had ratified.\nIn August 1986 the parties stipulated to a suspension of the contempt and sanction proceedings pending this appeal, and Larry agreed to post a performance bond of $3,900.\nDiscussion\nAs a preliminary matter, we set out certain basic principles that govern our analysis.\nFirst, when children are adopted, the law treats them the same as natural children. Civil Code section 228 provides: \u201cA child, when adopted, may take the family name of the person adopting. After adoption, the two shall sustain towards each other the legal relation of parent and child, and have all the rights and be subject to all the duties of that relation.\u201d Troy stands to Larry no differently than if he were Larry\u2019s natural son.\nSecond, parents have a statutory obligation to provide for the support of their minor child. (Armstrong v. Armstrong (1976) 15 Cal.3d 942, 947 [126 Cal.Rptr. 805, 544 P.2d 941]; Lyons v. Municipal Court (1977) 75 Cal.App.3d 829, 840 [142 Cal.Rptr. 449]; \u00a7\u00a7 196, 242, 4700, 4703; Pen. Code, \u00a7 270.) The trial court has the authority to order either the father or the mother or both to contribute to the minor child\u2019s support. (Nunes v. Nunes, supra, 62 Cal.2d 33, 39 [41 Cal.Rptr. 5, 396 P.2d 37]; Kresteller v. Superior Court, supra, 248 Cal.App.2d 545 [56 Cal.Rptr. 771].) Larry\u2019s obligation to support Troy did not end by virtue of his lack of custody. The trial court\u2019s order that Larry pay $300 per month in child support for Troy was proper.\nWith these principles in mind, we turn to the November 28, 1979, agreement between Larry and Patricia. The agreement reads: \u201cComes now Patricia Ayo, petitioner herein, and through her attorney William R. O\u2019Connell and stipulates and agrees with respondent Larry Ayo, individually and through his attorney Robert T. Dierdorff as follows:\n\u201c 1. That petitioner Patricia Ayo accepts the sum of One Thousand Eight Hundred Dollars ($ 1,800.00) as payment in full for any and all claims whatsoever against respondent Larry Ayo. Petitioner, Patricia Ayo covenants, promises and agrees to hold respondent Larry Ayo harmless from any claims of any kind regarding her minor child Troy.\n\u201c2. Respondent Larry Ayo upon the payment of One Thousand Eight Hundred Dollars ($1,800.00) and in consideration thereof forever forsakes and abandons any rights, claims, interest in or rights to petitioner\u2019s minor child Troy.\n\u201c3. Each party agrees to execute any papers or documents reflecting the intention of the agreement herein.\n\u201c[signatures of each party and each party\u2019s attorney follow]\n\u201cIt Is So Ordered.\n\u201cDate: Nov. 28, 1979 (signed,)\nG. Dennis Adams,\nJudge of the Superior Court\u201d\nSection 4802 provides in pertinent part: \u201c[A] husband and wife cannot, by any contract with each other, alter their legal relations, except as to property, and except that they may agree, in writing, to an immediate separation, and may make provision for the support of either of them and of their children during such separation or upon the dissolution of their marriage. The mutual consent of the parties is a sufficient consideration for such an agreement.\u201d\nNotwithstanding the right of parents to enter into agreements regarding child support and custody, such agreements are not the last word on the subject, for the law views the welfare of the children as a paramount concern. \u201c[I]t is settled law in this state that a minor\u2019s right to support and maintenance by his father may not be limited or contracted away by his parents. [Citation.]\u201d (Fernandez v. Aburrea (1919) 42 Cal.App. 131, 132 [183 P. 366].) In Puckettv. Puckett (1943) 21 Cal.2d 833 [136 P.2d 1], our Supreme Court noted that divorced parents may contract with each other with respect to custody and support of their minor children. However, the Puckett court added: \u201cBut inasmuch as the children\u2019s welfare is the factor of paramount concern, the children are not bound by the contract, and the law vests in the court power to provide for the custody and control of minor children. No such contract may, insofar as the children are concerned, abridge the power of the court in appropriate proceedings to provide for the support of the children by their parents or for their custody.\u201d (Id. at p. 839.)\nIt is clear that the law imposes upon parents the obligation of supporting their children and the children\u2019s right to such support cannot be limited or abrogated by their parents. As the Supreme Court observed in Lewis v. Lewis (1917) 174 Cal. 336, 339 [163 P. 42]: \u201cAs a general proposition, no one would doubt that parents are under an obligation to support their minor children. This duty rests on fundamental natural laws and has always been recognized by the courts in the absence of any statute declaring it.\u201d\nLarry on appeal does not dispute that Troy\u2019s right to support cannot be abridged by his parents. However, Larry contends, under the authority of Kaminski v. Kaminski (1970) 8 Cal.App.3d 563 [87 Cal.Rptr. 453] and Hunter v. Hunter (1959) 170 Cal.App.2d 576 [339 P.2d 247], that while the 1979 agreement did not bind Troy, it did bind Larry and Patricia. Larry argues that between him and Patricia the agreement is a valid contract of indemnity to save him free from liability for the support of Troy. He proposes the contract should be carried out by (1) evaluating Patricia\u2019s ability to presently make indemnity payments, (2) allowing unpaid indemnity to accrue until Patricia\u2019s circumstances improve and (3) that all unpaid indemnity come due when Troy reaches his majority. In other words, Larry proposes a creditor/debtor relationship between him and Patricia regarding Troy\u2019s child support.\nIn Hunter, supra, 170 Cal.App.2d 576, the husband was ordered to pay $120 per month for the support of two minor children in a default divorce judgment. Apparently dissatisfied with California\u2019s one-year delay before the final decree, the wife instituted divorce proceedings in Nevada, where she executed a document that \u201creleased and relinquished\u201d for one year her claim to child support. Thereafter she obtained a writ of execution on the California judgment for the one-year period. A successful motion to quash the writ was made, and the wife appealed. The appellate court in Hunter affirmed, saying the wife was \u201cattempting on her account\u201d\u2014as opposed to acting on the children\u2019s behalf\u2014and was seeking reimbursement for funds she had already expended. The Hunter court concluded: \u201cThe parents by their agreement subsequent to the interlocutory decree could not have limited or abridged the rights of the children, but between themselves the agreement was binding.\u201d (Id. at p. 583.)\nWe find Hunter distinguishable from the instant case because it clearly involved a claim for reimbursement by the wife. Here, Patricia is not seeking arrearages for the five-year period; she is seeking support payments to resume because of Troy\u2019s present needs.\nIn Kaminski, supra, 8 Cal.App.3d 563, husband and wife married in California and wife obtained a default judgment of divorce in Wisconsin, which provided the husband pay $ 10 per week in child support and have reasonable visitation rights. When the husband tried to contact their son by telephone, the wife told him: \u201c \u2018As far as you\u2019re concerned, you\u2019re dead. He has no father and he thinks you\u2019re dead. Let\u2019s leave it that way.\u2019 \u201d The father insisted the son come to the phone and when he did, he told the father: \u201c \u2018Hello, I don\u2019t want to talk to you.\u2019 \u201d The wife came back on the line and said: \u201c \u2018See? Now, just stay out of my life and leave me alone. I don\u2019t want anything from you at all.\u2019 \u201d (Id. at p. 565.) The wife remarried and the second husband adopted the son. The following year the wife sued the first husband to enforce collection of child support and alimony. The court found that the wife had waived any claim for money under the divorce payment when she said, \u201cI don\u2019t want anything from you at all,\u201d and was therefore estopped from seeking collection.\nKaminski is inapposite to the instant case, which does not involve waiver issues.\nWe find the case of Avila v. Leonardo (1942) 53 Cal.App.2d 602 [128 P.2d 43] more on point and the principles therein espoused controlling. In Avila, husband and wife upon separation entered into an agreement whereby the father would pay monthly support for two children in the mother\u2019s custody. The separation agreement provided that if the mother remarried she would thereafter support the two children at her own expense and hold the father harmless from his support obligation. When the couple divorced, the court approved and confirmed the agreement, but did not make it part of the interlocutory decree. After the mother remarried, the father stopped paying child support and the mother instituted execution proceedings to recover the arrearage. The father sued to enjoin the sheriff from giving the wife the money levied upon the execution.\nThe Avila trial court ruled that in executing the agreement the wife did not forfeit the claim of the minor children for support and held the hold-harmless provision was not an offset against the amount due her under the divorce decree. The appellate court in Avila affirmed, rejecting the husband\u2019s argument that the hold-harmless provision created an offset that would not affect the right of the children for support. The appellate court called the husband\u2019s argument \u201cspecious but unsound.\u201d (Avila v. Leonardo, supra, 53 Cal.App.2d 602, 608.) The court added: \u201cIf [husband] can set off the assumed liability of the wife against the installments now accrued he can defeat the collection of all future installments by the simple expedient of refusing payment as they became due, and, offsetting the assumed liability of the wife thereafter as he seeks to do here. Such an evasion of the law and the orders of the court cannot be countenanced.\u201d (Ibid.)\nIn response to Avila, Larry insists in his appellate brief that he does not seek an offset, but rather indemnification from Patricia. He cites cases dealing with the inability of creditors to exercise a right of setoff and notes \u25a0 that none of these cases hold the underlying debt was invalid. But under the circumstances of this case, Larry is drawing a distinction without a difference between setoff and indemnification.\nFirst of all, the parental obligation to pay child support is not an ordinary debt; it is a court-imposed obligation to provide for one\u2019s child. (Williams v. Williams (1970) 8 Cal.App.3d 636, 639 [87 Cal.Rptr. 754]; see also Keck v. Keck (1933) 219 Cal. 316 [26 P.2d 300], which discusses the obligation to pay alimony.) Second, to uphold Larry\u2019s contention would mean that the broad powers of the courts regarding the support of minor children could be thwarted by the subterfuge of an indemnity provision in a contract between the parties. Third, under such a provision a parent could find himself or herself allocating resources for indemnification that would otherwise be used to support the child, thereby harming the child\u2019s welfare. In sum, the 1979 agreement fails on public policy grounds.\nThis state has long espoused a policy that the welfare of children is of upmost importance. \u201cIn any proceedings involving custody and support it is axiomatic that the \u2018court should always adopt the course that is for the best interests of the child.\u2019 \u201d (Evans v. Evans (1960) 185 Cal.App.2d 566, 572 [8 Cal.Rptr. 412].) Recently, the court in In re Marriage of Goodarzirad (1986) 185 Cal.App.3d 1020 [230 Cal.Rptr. 203](a case involving a postdissolution stipulation similar to Larry and Patricia\u2019s 1979 agreement) observed: \u201cThe entire scheme underlying custody decrees is that primary consideration must be given to the welfare of the child. [Citation.] The ultimate aim of the court is to serve the best interests and welfare of the minor child. [Citation.]\u201d (Id. at p. 1028.) We, of course, are not unmindful of the solemnity and obligation of contracts. However, it is clear the rights of the contracting parties under agreements such as this one affecting children must yield to the welfare of the children.\nWe conclude the 1979 agreement was an attempt to completely obviate the clear and strong policy of this state that a parent must support his children. It follows as a corollary that children can receive support only from parents who have the resources to provide it. Agreements such as the one in the instant case fail because they necessarily contemplate the parent who assumes the entire support obligation will remain solvent throughout the child\u2019s minority\u2014something for which there is usually no guaranty. Based on these overriding public policy reasons, such agreements between parents seeking to relieve one parent of his or her obligation of child support are void.\nWe are not without sympathy for Larry\u2019s situation. Here, he entered into a contract in which both sides enjoyed the advice of counsel and the contract was ratified by a superior court judge, who made it part of a court order. Further, for more than five years he was led to believe that this court order, which in effect provided that the mother alone was responsible for child support, was valid. Now, with our decision, he finds himself obliged to provide support for Troy until he reaches majority.\nWe do, however, want to make clear that we are not suggesting Patricia is entitled to the child support from 1979 to 1985 or that that period of time is ripe for further claims. Patricia in instituting the instant action did not seek any such arrearages, making that issue beyond the scope of this case. We note that if she did pursue such a claim in a later proceeding, the issues of waiver and estoppel would undoubtedly have to be addressed.\nFinally, we address the issue of attorney\u2019s fees. The trial court bifurcated this proceeding: first deciding the issue of child support; and then ruling on the validity of the 1979 agreement. The trial court awarded Patricia $750 in attorney\u2019s fees for the child support proceeding, but declined to award fees for the proceeding involving contract interpretation. The trial court viewed the latter proceeding as separate from the first, and consequently found itself unauthorized to award attorney\u2019s fees under section 4370. Section 4370 provides in part that: \u201cIn respect to services rendered or costs incurred after the entry of judgment, the court may award such costs and attorneys\u2019 fees as may be reasonably necessary to maintain or defend any subsequent proceeding____\u201d The purpose of the award of fees under section 4370 is to provide one of the parties, if necessary, with an amount adequate to properly litigate the controversy. (In re Marriage of Sullivan (1984) 37 Cal.3d 762, 768 [209 Cal.Rptr. 354, 691 P.2d 1020].) Rather than being separate, the interpretation of the 1979 agreement was intimately related to the child support issue. In fact, it was determinative of whether Troy received support. It clearly was a proceeding that is covered by section 4370. Hence, the trial court did have authority under section 4370 to award attorney\u2019s fees for the second part of the proceeding.\nDisposition\nThe judgment filed November 6, 1985, declaring valid the hold-harmless' provision in the order of November 28,1979, and denying Patricia\u2019s petition for attorney fees is reversed. The case is remanded to the trial court for further proceedings concerning the allowance of attorney fees for the trial below and this appeal. Patricia is awarded costs on appeal.\nButler, Acting P. J., and Lewis, J., concurred.\nOn appeal, Larry has changed his position somewhat. He now maintains that he \u201cis willing to insure that Troy has the necessary support during his minority.\u201d Larry proposes that the trial court determine Patricia\u2019s ability to indemnify Larry. Under Larry\u2019s proposal, if the trial court finds that Patricia is able to make indemnity payments equal to the child support the court has ordered, then the child support payments should be suspended. If the trial court finds that Patricia is unable to make indemnity payments, then (1) Larry would pay the child support and have the same rights of any other judgment creditor to any financial windfall Patricia receives, and (2) when Troy reaches his majority (Nov. 2, 1988), Larry could obtain a writ of execution under the 1979 agreement for all accrued and unpaid indemnity amounts owed by Patricia.\nThe factual material in the two preceding paragraphs is taken from portions of the trial court file not included in the record on appeal. We judicially notice these documents, included in appendices to Patricia\u2019s appellate briefs, pursuant to Evidence Code sections 452 and 459.\nAll statutory references are to the Civil Code unless otherwise specified.\nSection 196 provides: \u201cThe father and mother of a child have an equal responsibility to support and educate their child in the manner suitable to the child\u2019s circumstances, taking into consideration the respective earnings or earning capacities of the parents.\u201d (Stats. 1980, ch. 1341, \u00a7 2.) Until January 1,1981, section 196 provided: \u201cThe parent entitled to the custody of a child must give him support and education suitable to his circumstances. If the support and education which the father of a child is able to give are inadequate, the mother must assist him to the extent of her ability.\u201d Despite the language regarding custody, case law construing the legislative intent behind former section 196 made it clear that the support obligation did not rest solely with the custodial parent. (Nunes v. Nunes, (1964) 62 Cal.2d 33, 39; Kresteller v. Superior Court (1967) 248 Cal.App.2d 545, 546-548; In re Marriage of Muldrow (1976) 61 Cal.App.3d 327 [132 Cal.Rptr. 48].) Further, the court in Lyons v. Municipal Court, supra, 75 Cal.App.3d 829, noted in discussing the legislative intent behind former section 196: \u201cIf any doubt remained concerning the legislative intent to impose upon both parties the obligation of child support, that doubt was removed with the enactment of the Family Law Act. (Stats. 1969, ch. 1608, \u00a7 8, p. 3314, operative Jan. 1,1970.) Civil Code section 4700 expressly provides that the court may order \u2018either or both parents to pay any amount necessary for support, maintenance, and education of the child.\u2019 Clearly the child support obligation imposed by law upon each of the parents continues notwithstanding the parent\u2019s lack of custody. [Citation.]\u201d (Id. at p. 841.)\n\u201cThe extent of the parental support obligation is left to the sound discretion of the court [citations] and the trial court\u2019s order will not be disturbed on appeal unless that discretion is abused. [Citation.]\u201d (Armstrong v. Armstrong, supra, 15 Cal.3d at p. 947.) Since neither side has questioned the $300 figure, it is obvious the trial court did not abuse its discretion.\nAlthough the statutory time period to attack the 1979 order by direct appeal has long since passed, a court order void on its face is always subject to being declared a nullity. The stipulated order adopting the parties\u2019 agreement in 1979 was such an order \u201cand may be set aside directly or collaterally.\u201d (Vasquez v. Vasquez (1952) 109 Cal.App.2d 280, 283 [240 P.2d 319].)",
+        "type": "majority",
+        "author": "TODD, J."
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "[No. D004067.\nFourth Dist., Div. One.\nMar. 19, 1987.]\nIn re the Marriage of PATRICIA A. and LARRY L. AYO. PATRICIA A. AYO, Appellant, v. LARRY L. AYO, Respondent.\nCounsel\nJames Scott Veltmann for Appellant.\nRobert Dierdorff and Suuzen Ty Anderson for Responcl\u00e9nt."
+  },
+  "file_name": "0442-01",
+  "first_page_order": 388,
+  "last_page_order": 399
+}

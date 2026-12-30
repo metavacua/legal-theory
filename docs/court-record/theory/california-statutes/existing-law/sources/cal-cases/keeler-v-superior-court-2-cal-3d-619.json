@@ -1,0 +1,1250 @@
+{
+  "id": 2310806,
+  "name": "ROBERT HARRISON KEELER, Petitioner, v. THE SUPERIOR COURT OF AMADOR COUNTY, Respondent; THE PEOPLE, Real Party in Interest",
+  "name_abbreviation": "Keeler v. Superior Court",
+  "decision_date": "1970-06-12",
+  "docket_number": "Sac. No. 7853",
+  "first_page": "619",
+  "last_page": "646",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "2 Cal. 3d 619"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "458 P.2d 194",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "80 Cal.Rptr. 354",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "109 P. 89",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "157 Cal. 698",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2014191
+      ],
+      "pin_cites": [
+        {
+          "page": "701-702"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/157/0698-01"
+      ]
+    },
+    {
+      "cite": "157 P. 608",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1910,
+      "opinion_index": 0
+    },
+    {
+      "cite": "172 Cal. 525",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2068722
+      ],
+      "year": 1910,
+      "pin_cites": [
+        {
+          "page": "534-535"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/172/0525-01"
+      ]
+    },
+    {
+      "cite": "170 P. 1122",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1916,
+      "opinion_index": 0
+    },
+    {
+      "cite": "177 Cal. 458",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2016709
+      ],
+      "year": 1916,
+      "pin_cites": [
+        {
+          "page": "465"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/177/0458-01"
+      ]
+    },
+    {
+      "cite": "55 A.L.R.2d 705",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 2d",
+      "year": 1918,
+      "opinion_index": 0
+    },
+    {
+      "cite": "302 P.2d 5",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1918,
+      "opinion_index": 0
+    },
+    {
+      "cite": "47 Cal.2d 167",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2341374
+      ],
+      "year": 1918,
+      "pin_cites": [
+        {
+          "page": "175-176"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/47/0167-01"
+      ]
+    },
+    {
+      "cite": "49 N.Y. 86",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        2057475
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny/49/0086-01"
+      ]
+    },
+    {
+      "cite": "8 Phila. 623",
+      "category": "reporters:state",
+      "reporter": "Phila.",
+      "year": 1872,
+      "opinion_index": 0
+    },
+    {
+      "cite": "350 P.2d 116",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "3 Cal.Rptr. 364",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "398 P.2d 391",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Cal.Rptr. 199",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "62 Cal.2d 280",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2334069
+      ],
+      "pin_cites": [
+        {
+          "page": "299"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/62/0280-01"
+      ]
+    },
+    {
+      "cite": "43 Iowa 519",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2310729
+      ],
+      "pin_cites": [
+        {
+          "page": "523"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/43/0519-01"
+      ]
+    },
+    {
+      "cite": "74 P. 766",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "70 P. 663",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "141 Cal. 116",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2105773
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "122-123"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/141/0116-01"
+      ]
+    },
+    {
+      "cite": "234 P. 883",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "195 Cal. 605",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2154871
+      ],
+      "pin_cites": [
+        {
+          "page": "614, 621"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/195/0605-01"
+      ]
+    },
+    {
+      "cite": "363 P.2d 305",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "14 Cal.Rptr. 289",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "56 Cal.2d 308",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4379137
+      ],
+      "pin_cites": [
+        {
+          "page": "312"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/56/0308-01"
+      ]
+    },
+    {
+      "cite": "117 A.2d 549",
+      "category": "reporters:state_regional",
+      "reporter": "A.2d",
+      "year": 1958,
+      "pin_cites": [
+        {
+          "page": "552"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "208 Md. 210",
+      "category": "reporters:state",
+      "reporter": "Md.",
+      "case_ids": [
+        2209135
+      ],
+      "year": 1958,
+      "opinion_index": 0,
+      "case_paths": [
+        "/md/208/0210-01"
+      ]
+    },
+    {
+      "cite": "44 S.E.2d 242",
+      "category": "reporters:state_regional",
+      "reporter": "S.E.2d",
+      "year": 1955,
+      "pin_cites": [
+        {
+          "page": "243-244"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "202 Ga. 678",
+      "category": "reporters:state",
+      "reporter": "Ga.",
+      "case_ids": [
+        239919
+      ],
+      "year": 1955,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ga/202/0678-01"
+      ]
+    },
+    {
+      "cite": "33 Ala.App. 536",
+      "category": "reporters:state",
+      "reporter": "Ala. App.",
+      "case_ids": [
+        1688106
+      ],
+      "weight": 2,
+      "year": 1947,
+      "pin_cites": [
+        {
+          "page": "378"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ala-app/33/0536-01"
+      ]
+    },
+    {
+      "cite": "90 N.E.2d 23",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 1948,
+      "pin_cites": [
+        {
+          "page": "24"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "300 N.Y. 171",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        2078702
+      ],
+      "year": 1948,
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny/300/0171-01"
+      ]
+    },
+    {
+      "cite": "138 N.E.2d 516",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.2d",
+      "year": 1949,
+      "pin_cites": [
+        {
+          "page": "518-520"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "377 P.2d 634",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "case_ids": [
+        10576952
+      ],
+      "year": 1956,
+      "pin_cites": [
+        {
+          "page": "635-637"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/p2d/377/0634-01"
+      ]
+    },
+    {
+      "cite": "71 Cal.2d 954",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        8712042
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "968-969"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/71/0954-01"
+      ]
+    },
+    {
+      "cite": "93 P.2d 562",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "92 P.2d 678",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.App.2d 629",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        6041952
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "635"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/33/0629-01"
+      ]
+    },
+    {
+      "cite": "176 P.2d 92",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "77 Cal.App.2d 621",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4452162
+      ],
+      "weight": 4,
+      "pin_cites": [
+        {
+          "page": "626"
+        },
+        {
+          "page": "625-626"
+        },
+        {
+          "page": "625-626"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/77/0621-01"
+      ]
+    },
+    {
+      "cite": "86 P. 832",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "3 Cal.App. 648",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        1952583
+      ],
+      "pin_cites": [
+        {
+          "page": "649"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/3/0648-01"
+      ]
+    },
+    {
+      "cite": "153 P.2d 758",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "67 Cal.App.2d 197",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4574981
+      ],
+      "pin_cites": [
+        {
+          "page": "202"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/67/0197-01"
+      ]
+    },
+    {
+      "cite": "23 Cal.Rptr. 502",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "213 Cal.App.2d 160",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2311074
+      ],
+      "pin_cites": [
+        {
+          "page": "167"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/213/0160-01"
+      ]
+    },
+    {
+      "cite": "55 Cal.Rptr. 89",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1963,
+      "opinion_index": 0
+    },
+    {
+      "cite": "246 Cal.App.2d 600",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        464357
+      ],
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "604"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/246/0600-01"
+      ]
+    },
+    {
+      "cite": "283 U.S. 553",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        434248
+      ],
+      "weight": 3,
+      "year": 1960,
+      "pin_cites": [
+        {
+          "page": "565"
+        },
+        {
+          "page": "1273"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/283/0553-01"
+      ]
+    },
+    {
+      "cite": "1 L.Ed. 648",
+      "category": "reporters:federal",
+      "reporter": "L. Ed.",
+      "case_ids": [
+        11738091
+      ],
+      "pin_cites": [
+        {
+          "page": "650"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/3/0386-01"
+      ]
+    },
+    {
+      "cite": "378 U.S. 347",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6166404
+      ],
+      "weight": 3,
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/378/0347-01"
+      ]
+    },
+    {
+      "cite": "53 Cal.2d 786",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4384848
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "792"
+        },
+        {
+          "page": "792"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/53/0786-01"
+      ]
+    },
+    {
+      "cite": "306 U.S. 451",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        6140919
+      ],
+      "weight": 5,
+      "pin_cites": [
+        {
+          "page": "453"
+        },
+        {
+          "page": "890"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/306/0451-01"
+      ]
+    },
+    {
+      "cite": "269 U.S. 385",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        186255
+      ],
+      "weight": 4,
+      "pin_cites": [
+        {
+          "page": "391"
+        },
+        {
+          "page": "328"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/269/0385-01"
+      ]
+    },
+    {
+      "cite": "51 Cal.Rptr. 702",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "242 Cal.App.2d 645",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2168559
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "650-651"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/242/0645-01"
+      ]
+    },
+    {
+      "cite": "5 L.Ed. 37",
+      "category": "reporters:federal",
+      "reporter": "L. Ed.",
+      "case_ids": [
+        1442088
+      ],
+      "pin_cites": [
+        {
+          "page": "42"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/18/0076-01"
+      ]
+    },
+    {
+      "cite": "19 P. 237",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "77 Cal. 164",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2325517
+      ],
+      "pin_cites": [
+        {
+          "page": "168"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/77/0164-01"
+      ]
+    },
+    {
+      "cite": "175 A.L.R. 382",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "187 P.2d 769",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 Cal.2d 139",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2345792
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/31/0139-01"
+      ]
+    },
+    {
+      "cite": "442 P.2d 675",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "69 Cal.Rptr. 595",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "69 Cal.2d 44",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2304299
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "50"
+        },
+        {
+          "page": "48-49"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/69/0044-01"
+      ]
+    },
+    {
+      "cite": "279 P. 1008",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "100 Cal.App. 261",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        2129730
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "262"
+        },
+        {
+          "page": "262"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/100/0261-01"
+      ]
+    },
+    {
+      "cite": "49 P.2d 304",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "9 Cal.App.2d 153",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2261460
+      ],
+      "pin_cites": [
+        {
+          "page": "155"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/9/0153-01"
+      ]
+    },
+    {
+      "cite": "12 Cal.Rptr. 916",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1935,
+      "opinion_index": 0
+    },
+    {
+      "cite": "191 Cal.App.2d 754",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2329559
+      ],
+      "year": 1935,
+      "pin_cites": [
+        {
+          "page": "758"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/191/0754-01"
+      ]
+    },
+    {
+      "cite": "55 Cal.Rptr. 195",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1961,
+      "opinion_index": 0
+    },
+    {
+      "cite": "246 Cal.App.2d 852",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        464364
+      ],
+      "year": 1961,
+      "pin_cites": [
+        {
+          "page": "862"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/246/0852-01"
+      ]
+    },
+    {
+      "cite": "81 P. 1041",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "1 Cal.App. 198",
+      "category": "reporters:state",
+      "reporter": "Cal. App.",
+      "case_ids": [
+        1180132
+      ],
+      "pin_cites": [
+        {
+          "page": "201"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app/1/0198-01"
+      ]
+    },
+    {
+      "cite": "234 P.2d 65",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1905,
+      "opinion_index": 0
+    },
+    {
+      "cite": "104 Cal.App.2d 642",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2263897
+      ],
+      "year": 1905,
+      "pin_cites": [
+        {
+          "page": "685"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/104/0642-01"
+      ]
+    },
+    {
+      "cite": "26 P. 375",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1951,
+      "opinion_index": 0
+    },
+    {
+      "cite": "88 Cal. 491",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1968071
+      ],
+      "year": 1951,
+      "pin_cites": [
+        {
+          "page": "493"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/88/0491-01"
+      ]
+    },
+    {
+      "cite": "217 P.2d 1",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1891,
+      "opinion_index": 0
+    },
+    {
+      "cite": "35 Cal.2d 175",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4399318
+      ],
+      "year": 1891,
+      "pin_cites": [
+        {
+          "page": "181"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/35/0175-01"
+      ]
+    },
+    {
+      "cite": "382 P.2d 337",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "31 Cal.Rptr. 297",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "59 Cal.2d 757",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4392015
+      ],
+      "pin_cites": [
+        {
+          "page": "764-765"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/59/0757-01"
+      ]
+    },
+    {
+      "cite": "437 P.2d 508",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "66 Cal.Rptr. 20",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "68 Cal.2d 245",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2306123
+      ],
+      "pin_cites": [
+        {
+          "page": "249-250"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/68/0245-01"
+      ]
+    },
+    {
+      "cite": "169 P.2d 1",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "28 Cal.2d 121",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2209218
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "138, 142-144"
+        },
+        {
+          "page": "142"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/28/0121-01"
+      ]
+    },
+    {
+      "cite": "3 Iowa 274",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2270078
+      ],
+      "pin_cites": [
+        {
+          "page": "278"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/3/0274-01"
+      ]
+    },
+    {
+      "cite": "22 N.J.L. 52",
+      "category": "reporters:state",
+      "reporter": "N.J.L.",
+      "case_ids": [
+        399156
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "54-55"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/njl/22/0052-01"
+      ]
+    },
+    {
+      "cite": "49 Geo.L.J. 395",
+      "category": "journals:journal",
+      "reporter": "Geo. L.J.",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "32 Cal.Rptr. 88",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "217 Cal.App.2d 864",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2114942
+      ],
+      "pin_cites": [
+        {
+          "page": "870"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/217/0864-01"
+      ]
+    },
+    {
+      "cite": "13 Cal. 87",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2217592
+      ],
+      "year": 1963,
+      "pin_cites": [
+        {
+          "page": "95-96"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/13/0087-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 2464,
+    "char_count": 68615,
+    "ocr_confidence": 0.876,
+    "pagerank": {
+      "raw": 2.755403705448313e-06,
+      "percentile": 0.9970421055436051
+    },
+    "sha256": "81ad349ba1650422ddf3299abde8d19f58af0237246dc553181d9eb3c566eeca",
+    "simhash": "1:3dc7bbb97f0cc04e",
+    "word_count": 11774
+  },
+  "last_updated": "2024-02-27T22:18:55.028194+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "ROBERT HARRISON KEELER, Petitioner, v. THE SUPERIOR COURT OF AMADOR COUNTY, Respondent; THE PEOPLE, Real Party in Interest."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nMOSK, J.\nIn this proceeding for writ of prohibition we are called upon to decide whether an unborn but viable fetus is a \u201chuman being\u201d within the meaning of the California statute defining murder (Pen. Code, \u00a7 187). We conclude that the Legislature did not intend such a meaning, and that for us to construe the statute to the contrary and apply it to this petitioner would exceed our judicial power and deny petitioner due process of law.\nThe evidence received at the preliminary examination may be summarized as follows: Petitioner and Teresa Keeler obtained an interlocutory decree of divorce on September 27, 1968. They had been married for 16 years. Unknown to petitioner, Mrs. Keeler was then pregnant by one Ernest Vogt, whom she had met earlier that summer. She subsequently began living with Vogt in Stockton, but concealed the fact from petitioner. Petitioner was given custody of their two daughters, aged 12 and 13 years, and under the decree Mrs. Keeler had the right to take the girls on alternate weekends.\nOn February 23, 1969, Mrs. Keeler was driving on a narrow mountain road in Amador County after delivering the girls to their home. She met petitioner driving in the opposite direction; he blocked the road with his car, and she pulled over to the side. He walked to her vehicle and began speaking to her. He seemed calm, and she rolled down her window to hear him. He said, \u201cI hear you\u2019re pregnant. If you are you had better stay away from the girls and from here.\u201d She did not reply, and he opened the car door; as she later testified, \u201cHe assisted me out of the car. . . . [I]t wasn\u2019t roughly at this time.\u201d Petitioner then looked at her abdomen and became \u201cextremely upset.\u201d He said, \u201cYou sure are. I\u2019m going to stomp it out of you.\u201d He pushed her against the car, shoved his knee into her abdomen, and struck her in the face with several blows. She fainted, and when she regained consciousness petitioner had departed.\nMrs. Keeler drove back to Stockton, and the police and medical assistance were summoned. She had suffered substantial facial injuries, as well as extensive bruising of the abdominal wall. A Caesarian section was performed and the fetus was examined in \u00fatero. Its head was found to be severely fractured, and it was delivered stillborn. The pathologist gave as his opinion that the cause of death was skull fracture with consequent cerebral hemorrhaging, that death would have been immediate, and that the injury could have been the result of force applied to the mother\u2019s abdomen. There was no air in the fetus\u2019 lungs, and the umbilical cord was intact.\nUpon delivery the fetus weighed five pounds and was 18 inches in length. Both Mrs. Keeler and her obstetrician testified that fetal movements had been observed prior to February 23, 1969. The evidence was in conflict as to the estimated age of the fetus; the expert testimony on the point, however, concluded \u201cwith reasonable medical certainty\u201d that the fetus had developed to the stage of viability, i.e., that in the event of premature birth on the date in question it would have had a 75 percent to 96 percent chance of survival.\nAn information was filed charging petitioner, in count I, with committing the crime of murder (Pen. Code, \u00a7 187) in that he did \u201cunlawfully kill a human being, to wit Baby Girl Vogt, with malice aforethought.\u201d In count II petitioner was charged with wilful infliction of traumatic injury upon his wife (Pen. Code, \u00a7 273d), and in count III, with assault on Mrs. Keeler by means of force likely to produce great bodily injury (Pen. Code, 5 245). His motion to set aside the information for lack of probable cause (Pen. Code, \u00a7 995) was denied, and he now seeks a writ of prohibition; as will appear, only the murder count is actually in issue. Pending our disposition of the matter, petitioner is free on bail.\nI\nPenal Code section 187 provides: \u201cMurder is the unlawful killing of a human being, with malice aforethought.\u201d The dispositive question is whether the fetus which petitioner is accused of killing was, on February 23, 1969, a \u201chuman being\u201d within the meaning of the statute. If it was not, petitioner cannot be charged with its \u201cmurder\u201d and prohibition will lie.\nSection 187 was enacted as part of the Penal Code of 1872. Inasmuch as the provision has not been amended since that date, we must determine the intent of the Legislature at the time of its enactment. But section 187 was, in turn, taken verbatim from the first California statute defining murder, part of the Crimes and Punishments Act of 1850. (Stats. 1850, ch. 99, \u00a7 19, p. 231.) Penal Code section 5 (also enacted in 1872) declares: \u201cThe provisions of this code, so far as they are substantially the same as existing statutes, must be construed as continuations thereof, and not as new enactments.\u201d We begin, accordingly, by inquiring into the intent of the Legislature in 1850 when it first defined murder as the unlawful and malicious killing of a \u201chuman being.\u201d\nIt will be presumed, of course, that in enacting a statute the Legislature was familiar with the relevant rules of the common law, and, when it couches its enactment in common law language, that its intent was to continue those rules in statutory form. (Baker v. Baker (1859) 13 Cal. 87, 95-96; Morris v. Oney (1963) 217 Cal.App.2d 864, 870 [32 Cal.Rptr. 88].) This is particularly appropriate in considering the work of the first session of our Legislature: its precedents were necessarily drawn from the common law, as modified in certain respects by the Constitution and by legislation of our sister states.* *\nWe therefore undertake a brief review of the origins and development of the common law of abortional homicide. (For a more detailed treatment, see Means, The Law of New York Concerning Abortion and the Status of the Foetus, 1664\u20141968: A Case of Cessation of Constitutionality (1968) 14 N.Y.L.F. 411 [hereinafter cited as Means]; Stern, Abortion: Reform and the Law (1968) 59 J.Crim.L., C. & P.S. 84; Quay, Justifiable Abortion\u2014 Medical and Legal Foundations II (1961) 49 Geo.L.J. 395.) From that inquiry it appears that by the year 1850\u2014the date with which we are concerned\u2014an infant could not be the subject of homicide at common law unless it had been born alive. Perhaps the most influential statement of the \u201cborn alive\u201d rule is that of Coke, in mid-17th century: \u201cIf a woman be quick with childe, and by a potion or otherwise killeth it in her wombe, or if a man beat her, whereby the childe dyeth in her body, and she is delivered of a dead childe, this is a great misprision [i.e., misdemeanor], and no murder; but if the childe be born alive and dyeth of the potion, battery, or other cause, this is murder; for in law it is accounted a reasonable creature, in rerum natura, when it is born alive.\u201d (3 Coke, Institutes *50 (1648).) In short, \u201cBy Coke\u2019s time, the common law regarded abortion as murder only if the foetus is (1) quickened, (2) bom alive, (3) lives for a brief interval, and (4) then dies.\u201d (Means, at p. 420.) Whatever intrinsic defects there may have been in Coke\u2019s work (see 3 Stephen, A History of the Criminal Law of England (1883) pp. 52-60), the common law accepted his views as authoritative. In the 18th century, for example, Coke\u2019s requirement that an infant be bom alive in order to be the subject of homicide was reiterated and expanded by both Blackstone and Hale.\nAgainst this background, a series of infanticide prosecutions were brought in the English courts in mid-19th century. In each, a woman or her accomplice was charged with murdering a newborn child, and it was uniformly declared to be the law that a verdict of murder could not be returned unless it was proved the infant had been born alive. Thus in Rex v. Brain (1834) 6 Car. & P. 349, 350, 172 Eng.Reprint 1272, the court instructed the jury that \u201cA child must be actually wholly in the world in a living state to be the subject of a charge of murder; but if it has been wholly born, and is alive, it is not essential that it should have breathed at the time it was killed; as many children are bom alive, and yet do not breathe for some time after their birth. But you must be satisfied that the child was wholly born into the world at the time it was killed, or you ought not to find the prisoner guilty of murder.\u201d (Accord, Rex v. Boulton (1832) 5 Car. & P. 329, 172 Eng.Reprint 997; Rex v. Enoch (1833) 5 Car. & P. 539, 172 Eng.Reprint 1089; Rex v. Crutchley (1836) 7 Car. & P. 814, 173 Eng.Reprint 355; Rex v. Sellis (1836) 7 Car. &P. 850,173 Eng.Reprint 370; Reg. v. Reeves (1839) 9 Car. & P. 25, 173 Eng.Reprint 724; Reg. v. Wright (1841) 9 Car. & P. 754, 173 Eng.Reprint 1039; Reg. v. Trilloe (1842) Car. & M. 650, 174 Eng.Reprint 674; see also cases collected in Atkinson, Life, Birth, and Livebirth (1904) 20 L.Q.Rev. 134, 139-145.)\nOf these decisions, some pointed out that evidence of breathing is not conclusive because that function may begin before the infant is fully born (Boulton, Enoch, Sellis), while others observed that the infant can possess an \u201cindependent circulation\u201d\u2014one of the tests used to determine live birth\u2014even though the umbilical cord may not yet be severed (Reeves, Trilloe). But all were in agreement that however live birth was to be proved, unless that event had occurred before the alleged criminal act there could be no conviction of homicide.\nBy the year 1850 this rule of the common law had long been accepted in the United States. As early as 1797 it was held that proof the child was born alive is necessary to support an indictment for murder (State v. McKee (Pa.) Addison 1), and the same rule was reiterated on the eve of the first session of our Legislature (State v. Cooper (1849) 22 N.J.L. 52). Although the precise issue in Cooper was whether an attempted abortion on a woman whose fetus had not yet \u201cquickened\u201d was a common law crime, the opinion begins by a recital of the common law rules on abortional homicide. In its argument the State took the position that attempted abortion was an offense against the person of the child, and the court replied that \u201cthe very point of inquiry is, whether that be at all an offense or not, and whether the child be in esse, so that any crime can be committed against its person. In regard to offences against the person of the child, a distinction is well settled between its condition before and after its birth. Thus, it is not murder to kill a child before it be born, even though it be killed in the very process of delivery.\u201d (Id. at p. 54.) In support of this proposition, the court then set out in full each of the passages of Coke, Blackstone, and Hale quoted hereinabove. (Id. at pp. 54-55.)\nWhile it was thus \u201cwell settled\u201d in American case law that the killing of an unborn child was not homicide, a number of state legislatures in the first half of the 19th century undertook to modify the common law in this respect. The movement began when New York abandoned the common law of abortion in 1830. The revisers\u2019 notes on that legislation recognized the existing rule, but nevertheless proposed a special feticide statute which, as enacted, provided that \u201cThe wilful killing of an unborn quick child, by any injury to the mother of such child, which would be murder if it resulted in the death of such mother, shall be deemed manslaughter in the first degree.\u201d (N.Y. Rev. Stat. 1829, pt. IV, ch. 1, tit. 2, \u00a7 8, quoted in Means, at p. 443.) At the same time the New York Legislature enacted a companion section (\u00a79) which, although punishing a violaton thereof as second degree manslaughter, was in essence an \u201cabortion law\u201d similar to those in force in most states today.\nIn the years between 1830 and 1850 at least five other states followed New York and enacted, as companion provisions, (1) a statute declaring feticide to be a crime, punishable as manslaughter, and (2) a statute prohibiting abortion.* In California, however, the pattern was not repeated. Much of the Crimes and Punishments Act of 1850 was based on existing New York statute law; but although a section proscribing abortion was included in the new Act (\u00a7 45), the Legislature declined to adopt any provision defining and punishing a special crime of feticide.\nWe conclude that in declaring murder to be the unlawful and malicious killing of a \u201chuman being\u201d the Legislature of 1850 intended that term to have the settled common law meaning of a person who had been born alive, and did not intend the act of feticide\u2014as distinguished from abortion\u2014to be an offense under the laws of California.\nNothing occurred between the years 1850 and 1872 to suggest that in adopting the new Penal Code on the latter date the Legislature entertained any different intent. The case law of our sister states, for example, remained consonant with the common law. In Abrams v. Foshee (Cole ed. 1856) 3 Iowa 274, 278, the court noted that Iowa\u2019s feticide statute (Iowa Rev. Stat. 1843, \u00a7 10) had been repealed by the Iowa Code of 1851; it was contended that an unborn child is nevertheless \u201ca human being, within the meaning of [Iowa Code] section 2508, which provides that whoever kills any human being, with malice aforethought, either express or implied, is guilty of murder.\u201d The court observed that \u201cnotwithstanding the infant in ventre sa mere, is treated by the law for some purposes, as born, or as a human being, yet we are not aware that it has been so treated, so far as to make the act of its miscarriage murder, unless so declared by statute. . . . When the child is born, however, it becomes a human being, within the meaning of the law; and if it shall then die, by reason of any potions or bruises it received in the womb, it would be murder in those who administered or gave them, with a view of causing the miscarriage.\u201d (Ibid.) Citing Blackstone, Coke, and other authorities, the court concluded that \u201can infant in ventre sa mere, is not a human being within the meaning of\u201d the statute defining murder. (Id. at p. 279.)\nAny lingering doubt on this subject must be laid to rest by a consideration of the legislative history of the Penal Code of 1872. The Act establishing the California Code Commission (Stats. 1870, ch. 516, \u00a7 2, p. 774) required the commissioners to revise all statutes then in force, correct errors and omissions, and \u201crecommend all such enactments as shall, in the judgment of the Commission, be necessary to supply the defects of and give completeness to the existing legislation of the State. . . .\u201d In discharging this duty the statutory schemes of our sister states were carefully examined, and we must assume the commissioners had knowledge of the feticide laws noted hereinabove. Yet the commissioners proposed no such law for California, and none has been adopted to this day.\nThat such an omission was not an oversight clearly appears, moreover, from the commissioners\u2019 explanatory notes to Penal Code section 187. After quoting the definitions of murder given by Coke, Blackstone, and Hawkins, the commissioners conclude; \u201cA child within its mother\u2019s womb is not a \u2018human being\u2019 within the meaning of that term as used in defining murder. The rule is that it must be born.\u2014Rex vs. Brain, 6 Car. & P., p. 349. That every part of it must have come from the mother before the killing of it will constitute a felonious homicide.\u2014Rex vs. Brain, 6 Car. & P., p. 349; Rex vs. Crutchley, 7 Car. & P., p. 814; Rex vs. Sellis, 7 Car. & P., p. 850; Rex vs. Poulton, 5 Car. & P., p. 329; 2 Bishop\u2019s Cr. Law, Secs. 541, 542.\u201d (Code Commissioners\u2019 Note, Pen. Code of Cal. (1st ed. 1872), p. 81.) The cited cases, of course, are among those we have discussed earlier as representing the settled common law rule that live birth is a prerequisite to a conviction of homicide.\nWhen there is persuasive evidence of a legislative intent contrary to the views expressed in code commissioners\u2019 notes, those views will not be followed in construing the statute. (See, e.g., People v. Valentine (1946) 28 Cal.2d 121, 138, 142-144 [169 P.2d 1] [contrary to commissioners\u2019 note, Legislature omitted important limitation of prior statute in codifying manslaughter provision of Penal Code].) Here, however, the views of the commissioners are in full accord with the history of section 187; and as we have seen, the Legislature made no significant change in that statute when it was codified into the Penal Code. The rule is therefore applicable that \u201cReports of commissions which have proposed statutes that are subsequently adopted are entitled to substantial weight in construing the statutes. [Citations.] This is particularly true where the statute proposed by the commission is adopted by the Legislature without any change whatsoever and where the commission\u2019s comment is brief, because in such a situation there is ordinarily strong reason to believe that the legislators\u2019 votes were based in large measure upon the explanation of the commission proposing the bill.\u201d (Van Arsdale v. Hollinger (1968) 68 Cal.2d 245, 249-250 [66 Cal.Rptr. 20, 437 P.2d 508].)\nIt is the policy of this state to construe a penal statute as favorably to the defendant as its language and the circumstances of its application may reasonably permit; just as in the case of a question of fact, the defendant is entitled to the benefit of every reasonable doubt as to the true interpretation of words or the construction of language used in a statute. (Walsh v. Department of Alcoholic Bev. Control (1963) 59 Cal.2d 757, 764-765 [31 Cal.Rptr. 297, 382 P.2d 337], and cases cited.) We hold that in adopting the definition of murder in Penal Code section 187 the Legislature intended to exclude from its reach the act of killing an unborn fetus.\nII\nThe People urge, however, that the sciences of obstetrics and pediatrics have greatly progressed since 1872, to the point where with proper medical care a normally developed fetus prematurely born at 28 weeks or more has an excellent chance of survival, i.e., is \u201cviable\u201d; that the common law requirement of live birth to prove the fetus had become a \u201chuman being\u201d who may be the victim of murder is no longer in accord with scientific fact, since an unborn but viable fetus is now fully capable of independent life; and that one who unlawfully and maliciously terminates such a life should therefore be liable to prosecution for murder under section 187. We may grant the premises of this argument; indeed, we neither deny nor denigrate the vast progress of medicine in the century since the enactment of the Penal Code. But we cannot join in the conclusion sought to be deduced: we cannot hold this petitioner to answer for murder by reason of his alleged act of killing an unborn\u2014even though viable\u2014fetus. To such a charge there are two insuperable obstacles, one \u201cjurisdictional\u201d and the other constitutional.\nPenal Code section 6 declares in relevant part that \u201cNo act or omission\u201d accomplished after the code has taken effect \u201cis criminal or punishable, except as prescribed or authorized by this code, or by some of the statutes which it specifies as continuing in force and as not affected by its provisions, or by some ordinance, municipal, county, or township regulation. . . .\u201d This section embodies a fundamental principle of our tripartite form of government, i.e., that subject to the constitutional prohibition against cruel and unusual punishment, the power to define crimes and fix penalties is vested exclusively in the legislative branch. (People v. Knowles (1950) 35 Cal.2d 175, 181 [217 P.2d 1]; Harbor Comrs. v. Excelsior Redwood Co. (1891) 88 Cal. 491, 493 [26 P. 375]; People v. Hess (1951) 104 Cal.App.2d 642, 685 [234 P.2d 65]; In re Finley (1905) 1 Cal.App. 198, 201 [81 P. 1041].) Stated differently, there are no common law crimes in California. (People v. Redmond (1966) 246 Cal.App.2d 852, 862 [55 Cal.Rptr. 195]; People v. Harris (1961) 191 Cal.App.2d 754, 758 [12 Cal.Rptr. 916]; In re Harder (1935) 9 Cal.App.2d 153, 155 [49 P.2d 304].) \u201cIn this state the common law is of no effect so far as the specification of what acts or conduct shall constitute a crime is concerned. [Citations.] In order that a public offense be committed, some statute, ordinance or regulation prior in time to the commission of the act, must denounce it; likewise with excuses or justifications\u2014 if no statutory excuse or justification apply as to the commission of the particular offense, neither the common law nor the so-called \u2018unwritten law\u2019 may legally supply it.\u201d (People v. Whipple (1929) 100 Cal.App. 261, 262 [279 P. 1008].)\nSettled rules of construction implement this principle. Although the Penal Code commands us to construe its provisions \u201caccording to the fair import of their terms, with a view to effect its objects and to promote justice\u201d (Pen. Code, \u00a7 4), it is clear the courts cannot go so far as to create an offense by enlarging a statute, by inserting or deleting words, or by giving the terms used false or unusual meanings. (People v. Baker (1968) 69 Cal.2d 44, 50 [69 Cal.Rptr. 595, 442 P.2d 675].) Penal statutes will not be made to reach beyond their plain intent; they include only those offenses coming clearly within the import of their language. (De Mille v. American Fed. of Radio Artists (1947) 31 Cal.2d 139', 156 [187 P.2d 769, 175 A.L.R. 382].) Indeed, \u201cConstructive crimes\u2014 crimes built up by courts with the aid of inference, implication, and strained interpretation-\u2014-are repugnant to the spirit and letter of English and American criminal law.\u201d (Ex parte McNulty (1888) 77 Cal. 164, 168 [19 P. 237].)\nApplying these rules to the case at bar, we would undoubtedly act in excess of the judicial power if we were to adopt the People\u2019s proposed construction of section 187. As we have shown, the Legislature has defined the crime of murder in California to apply only to the unlawful and malicious killing of one who has been bom alive. We recognize that the killing of an unborn but viable fetus may be deemed by some to be an offense of similar nature and gravity; but as Chief Justice Marshall warned long ago, \u201cIt would be dangerous, indeed, to carry the principle, that a case which is within the reason or mischief of a statute, is within its provisions, so far as to punish a crime not enumerated in the statute, because it is of equal atrocity, or of kindred character, with those which are enumerated.\u201d (United States v. Wiltberger (1820) 18 U.S. (5 Wheat.) 76, 96 [5 L.Ed. 37, 42].) Whether to thus extend liability for murder in California is a determination solely within the province of the Legislature. For a court to simply declare, by judicial fiat, that the time has now come to prosecute under section 187 one who kills an unborn but viable fetus would indeed be to rewrite the statute under the guise of construing it. Nor does a need to fill an asserted \u201cgap\u201d in the law between abortion and homicide\u2014as will appear, no such gap in fact exists\u2014justfy judicial legislation of this nature: to make it \u201ca judicial function \u2018to explore such new fields \u00f3f crime as they may appear from time to time\u2019 is wholly foreign to the American concept of criminal justice\u201d and \u201craises very serious questions concerning the principle of separation of powers.\u201d (In re Davis (1966) 242 Cal.App.2d 645, 655-656 & fn. 12 [51 Cal.Rptr. 702].)\nThe second obstacle to the proposed judicial enlargement of section 187 is the guarantee of due process of law. Assuming arguendo that we have the power to adopt the new construction of this statute as the law of California, such a ruling, by constitutional command, could operate only prospectively, and thus could not in any event reach the conduct of petitioner on February 23, 1969.\nThe first essential of due process is fair warning of the act which is made punishable as a crime. \u201cThat the terms of a penal statute creating a new offense must be sufficiently explicit to inform those who are subject to it what conduct on their part will render them liable to its penalties, is a well-recognized requirement, consonant alike with ordinary notions of fair play and the settled rules of law.\u201d (Connally v. General Constr. Co. (1926) 269 U.S. 385, 391 [70 L.Ed. 322, 328, 46 S.Ct. 126].) \u201cNo one may be required at peril of life, liberty or property to speculate as to the meaning of penal statutes. All are entitled to be informed as to what the State commands or forbids.\u201d (Lanzetta v. New Jersey (1939) 306 U.S. 451, 453 [83 L.Ed. 888, 890, 59 S.Ct. 618].) The law of California is in full accord. (In re Newbern, supra, 53 Cal.2d 786, 792; In re Davis, supra, 242 Cal.App.2d 645, 650-651.)\nThis requirement of fair warning is reflected in the constitutional prohibition against the enactment of ex post facto laws (U.S. Const., art. I, \u00a7\u00a7 9, 10; Cal. Const., art. I, \u00a7 16). When a new penal statute is applied retrospectively to make punishable an act which was not criminal at the time it was performed, the defendant has been given no advance notice consistent with due process. And precisely the same effect occurs when such an act is made punishable under a preexisting statute but by means of an unforeseeable judicial enlargement thereof. (Bouie v. City of Columbia (1964) 378 U.S. 347 [12 L.Ed.2d 894, 84 S.Ct. 1697].)\nIn Bouie two Negroes took seats in the restaurant section of a South Carolina drugstore; no notices were posted restricting the area to whites only. When the defendants refused to leave upon demand, they were arrested and convicted of violating a criminal trespass statute which prohibited entry on the property of another \u201cafter notice\u201d forbidding such conduct. Prior South Carolina decisions had emphasized the necessity of proving such notice to support a conviction under the statute. The South Carolina Supreme Court nevertheless affirmed the convictions, construing the statute to prohibit not only the act of entering after notice not to do so but also the wholly different act of remaining on the property after receiving notice to leave.\nThe United States Supreme Court reversed the convictions, holding that the South Carolina court\u2019s ruling was \u201cunforeseeable\u201d and when an \u201cunforeseeable state-court construction of a criminal statute is applied retroactively to subject a person to criminal liability for past conduct, the effect is to deprive him of due process of law in the sense of fair warning that his contemplated conduct constitutes a crime.\u201d (378 U.S. at pp. 354-355 [12 L.Ed.2d at p. 900].) Analogizing to the prohibition against retrospective penal legislation, the high court reasoned \u201cIndeed, an unforeseeable judicial enlargement of a criminal statute, applied retroactively, .operates precisely like an ex post facto law, such as Art. I, \u00a7 10, of the Constitution forbids. An ex post facto law has been defined by this Court as one \u2018that makes an action done before the passing of the law, and which was innocent when done, criminal; and punishes such action,\u2019 or \u2018that aggravates a crime, or makes it greater than it was, when committed.\u2019 Calder v. Bull, 3 Dali. 386, 390,1 L.Ed. 648, 650. If a state legislature is barred by the Ex Post Facto Clause from passing such a law, it must follow that a State Supreme Court is barred by the Due Process Clause from achieving precisely the same result by judicial construction. Cf. Smith v. Gaboon, 283 U.S. 553, 565, 75 L.Ed. 1264, 1273, 51 S.Ct. 582. The fundamental principle that \u2018the required criminal law must have existed when the conduct in issue occurred,\u2019 Hall, General Principles of Criminal Law (2d ed. 1960), at 58-59, must apply to bar retroactive criminal prohibitions emanating from courts as well as from legislatures. If a judicial construction of a criminal statute is \u2018unexpected and indefensible by reference to the law which had been expressed prior to the conduct in issue,\u2019 it must not be given retroactive effect. Id., at 61.\u201d (Fn. omitted.) (Id. at pp. 353-354 [12 L.Ed.2d at pp. 899-900].)\nThe court remarked in conclusion that \u201cApplication of this rule is particularly compelling where, as here, the petitioners\u2019 conduct cannot be deemed improper or immoral.\u201d (Id. at p. 362 [12 L.Ed.2d at p. 905].) In the case at bar the conduct with which petitioner is charged is certainly \u201cimproper\u201d and \u201cimmoral,\u201d and it is not contended he was exercising a constitutionally favored right. But the matter is simply one of degree, and it cannot be denied that the guarantee of due process extends to violent as well as peaceful men. The issue remains, would the judicial enlargement of section 187 now proposed have been foreseeable to this petitioner?\nIt is true that section 187, on its face, is not as \u201cnarrow and precise\u201d as the South Carolina statute involved in Bouie; on the other hand, neither is it as vague as the statutes struck down in Connally and Lanzetta. Rather, section 187 bears a plain, common sense meaning, well settled in the common law and fortified by its legislative history in California. In Bouie, moreover, the court stressed that a breach of the peace statute was also in force in South Carolina at the time of the events, and that the defendants were in fact arrested on that ground and prosecuted (but not convicted) for that offense. Here, too, there was another statute on the books which petitioner could well have believed he was violating: Penal Code section 274 defines the crime of abortion, in relevant part, as the act of \u201cEvery person who . . . uses or employs any instrument or any other means whatever, with intent thereby to procure the miscarriage\u201d of any woman, and does not come within the exceptions provided by law. The gist of the crime is the performance, with the requisite intent, of any of the acts enumerated in the statute. (People v. Root (1966) 246 Cal.App.2d 600, 604 [55 Cal.Rptr. 89]; People v. Moore (1963) 213 Cal.App.2d 160, 167 [23 Cal.Rptr. 502].) It is therefore no defense to a charge of violating section 274 that the act was committed unusually late in the woman\u2019s pregnancy or by a method not commonly employed for that purpose. The prohibition is against \u201cany means which might be used to effect a miscarriage\u201d (People v. Clapp (1944) 67 Cal.App.2d 197, 202 [153 P.2d 758]), and has been applied to instances of beating or other physical violence inflicted upon the person of the woman for this purpose. In the present case, it will be remembered, petitioner\u2019s avowed goal was not primarily to kill the fetus while it was inside his wife\u2019s body, but rather to \u201cstomp it out of\u201d her; although one presumably cannot be done without the other, petitioner\u2019s choice of words is significant and strongly implies an \u201cintent thereby to procure the miscarriage\u201d of his wife in violation of section 274.\nTurning to the case law, we find no reported decision of the California courts which should have given petitioner notice that the killing of an unborn but viable fetus was prohibited by section 187. Indeed, the contrary clearly appears from People v. Eldridge (1906) 3 Cal.App. 648, 649 [86 P. 832], in which the defendant challenged as uncertain an information which charged him with the murder of \u201ca human being,\u201d to wit, the infant child \u201cborn to the said Glover H. Eldridge and said Mabel Eldridge on or about said twentieth day of February, 1905.\u201d It was urged that \u201csuch charge might include the killing before birth, and therefore it cannot be determined from the information whether murder or abortion was intended to be charged.\u201d The Court of Appeal rejected the contention, observing that \u201cThe only reasonable construction which can be given to the language employed in the information is to say that it charges that a child born to the defendant was by him unlawfully killed and murdered. That it was born is clearly stated; that it could be killed after birth of necessity implies that it was born alive, and we think the charge of murder was set forth with the degree of certainty required.\u201d (Italics added.)\nProperly understood, the often cited case of People v. Chavez (1947) 77 Cal.App.2d 621 [176 P.2d 92], does not derogate from this rule. There the defendant was charged with the murder of her newborn child, and convicted of manslaughter. She testified that the baby dropped from her womb into the toilet bowl; that she picked it up two or three minutes later, and cut but did not tie the umbilical cord; that the baby was limp and made no cry; and that after 15 minutes she wrapped it in a newspaper and concealed it, where it was found dead the next day. The autopsy surgeon testified that the baby was a full-term, nine-month child, weighing six and one-half pounds and appearing normal in every respect; that the body had very little blood in it, indicating the child had bled to death through the untied umbilical cord; that such a process would have taken about an hour; and that in his opinion \u201cthe child was born alive, based on conditions he found and the fact that the lungs contained air and the blood was extravasated or pushed back into the tissues, indicating heart action.\u201d (Id. at p. 623.)\nOn appeal, the defendant emphasized that a doctor called by the defense had suggested other tests which the autopsy surgeon could have performed to determine the matter of live birth; on this basis, it was contended that the question of whether the infant was born alive \u201crests entirely on pure speculation.\u201d (Id. at p. 624.) The Court of Appeal found only an insignificant conflict in that regard (id. at p. 627), and focussed its attention instead on testimony of the autopsy surgeon admitting the possibility that the evidence of heart and lung action could have resulted from the child\u2019s breathing \u201cafter presentation of the head but before the birth was completed\u201d (id. at p. 624).\nThe court cited the mid-19th century English infanticide cases mentioned hereinabove, and noted that the decisions had not reached uniformity on whether breathing, heart action, severance of the umbilical cord, or some combination of these or other factors established the status of \u201chuman being\u201d for the purposes of the law of homicide. (Id. at pp. 624-625.) The court then adverted to the state of modern medical knowledge, discussed the phenomenon of viability, and held that \u201ca viable child in the process of being born is a human being within the meeting of the homicide statutes, whether or not the process has been fully completed. It should at least be considered a human being where it is a living baby and where in the natural course of events a birth which is already started would naturally be successfully completed.\u201d (Italics added.) (Id. at p. 626.) Since the testimony of the autopsy surgeon left no doubt in that case that a live birth had at least begun, the court found \u201cthe evidence is sufficient here to support the implied finding of the jury that this child was born alive and became a human being within the meaning of the homicide statutes.\u201d (Italics added.) (Id. at p. 627.)\nChavez thus stands for the proposition\u2014to which we adhere\u2014 that a viable fetus \u201cin the process of being born\u201d is a human being within the meaning of the homicide statutes. But it stands for no more; in particular it does not hold that a fetus, however viable, which is not \u201cin the process of being born\u201d is nevertheless a \u201chuman being\u201d in the law of homicide. On the contrary, the opinion is replete with references to the common law requirement that the child be \u201cborn alive,\u201d however that term as defined, and must accordingly be deemed to reaffirm that requirement as part of the law of California.\nThe Chavez court relied in part on Scott v. McPheeters (1939) 33 Cal.App.2d 629 [92 P.2d 678, 93 P.2d 562], a decision holding that an unborn child is an \u201cexisting person,\u201d within the meaning of Civil Code section 29, for the purpose of bringing a postnatal action for prenatal injuries. In People v. Belous, supra, 71 Cal.2d 954, however, a majority of this court distinguished such civil law rules on the ground they either \u201crequire a live birth or reflect the interest of the parents.\u201d (Id. at p. 968 & fn. 12.) We need not repeat that analysis here; but two further bases of distinction deserve mention. First, Scott emphasized that the child\u2019s right' of action for prenatal injuries was unknown to the common law and would not exist in California but for statutory authorization. By the same token, as we have seen, the fetus\u2019 status as a \u201chuman being\u201d within the definition of murder was unknown to the common law and exists only where special feticide statutes have been enacted. Secondly, the law\u2019s protection of the property interests of an unborn child dates not from Scott but from a far earlier time: for example, in Blackstone\u2019s day it was already well settled that \u201cAn infant in ventre sa mere, or in the mother\u2019s womb, is supposed in law to be born for many purposes. It is capable of having a guardian assigned to it; and it is enabled to have an estate limited to its use, and to take afterwards by such limitation, as if it were then actually born.\u201d (1 Blackstone, Commentaries *130 (1765).) Inasmuch as such rules coexisted for centuries with the common law requirement of live birth to support a conviction of homicide, they cannot reasonably be deemed to have given petitioner notice that the killing of an unborn but viable fetus would now be murder.\nFinally, although a defendant is not bound to know the decisional law of other states, the United States Supreme Court in Bouie (378 U.S. at pp. 360-361 [12 L.Ed.2d at pp. 903-904]) referred to reported cases of jurisdictions other than South Carolina in concluding that the South Carolina Supreme Court\u2019s construction of the statute \u201cis no less inconsistent with the law of other States than it is with the prior case law of South Carolina and, of course, with the language of the statute itself.\u201d Here, too, the cases decided in our sister states from Chavez to the present are unanimous in requiring proof that the child was born alive before a charge of homicide can be sustained. (Bennett v. State (Wyo. 1963) 377 P.2d 634, 635-637; People v. Ryan (1956) 91 I11.2d 467 [138 N.E.2d 516, 518-520]; People v. Hayner (1949) 300 N.Y. 171 [90 N.E.2d 23, 24]; Singleton v. State (1948) 33 Ala.App. 536 [35 So.2d 375, 378]; Montgomery v. State (1947) 202 Ga. 678 [44 S.E.2d 242, 243-244]; cf. Watson v. State (1955) 208 Md. 210 [117 A.2d 549, 552].) And the text writers of the same period are no less unanimous on the point. (Perkins on Criminal Law, supra, pp. 29-30; Clark & Marshall, Crimes (6th ed. 1958) \u00a7 10.00, pp. 534-536; 1 Wharton, Criminal Law and Procedure (Anderson ed. 1957) \u00a7 189; 2 Burdick, Law of Crime (1946) \u00a7 445; 40 Am.Jur.2d, Homicide, \u00a7\u00a7 9, 434; 40 C.J.S., Homicide, \u00a7 2b.)\nWe conclude that the judicial enlargement of section 187 now urged upon us by the People would not have been forseeable to this petitioner, and hence that its adoption at this time would deny him due process of law.\nLet a peremptory writ of prohibition issue restraining respondent court from taking any further proceedings on Count I of the information, charging petitioner with the crime of murder.\nMcComb, J., Peters, J., Tobriner, J., and Peek, J., concurred.\nBURKE, Acting C. J.\nThe majority hold that \u201cBaby Girl\u201d Vogt, who, according to medical testimony, had reached the 35th week of development, had a 96 percent chance of survival, and was \u201cdefinitely\u201d alive and viable at the time of her death, nevertheless was not a \u201chuman being\u201d under California\u2019s homicide statutes. In my view, in so holding, the majority ignore significant common law precedents, frustrate the express intent of the Legislature, and defy reason, logic and common sense.\nPenal Code section 187 defines murder as \u201cthe unlawful killing of a human being, with malice aforethought.\u201d Penal Code section 192 defines manslaughter as \u201cthe unlawful killing of a human being, without malice.\u201d The majority pursue the meaning of the term \u201chuman being\u201d down the ancient hallways of the common law, citing Coke, Blackstone and Hale to the effect that the slaying of a \u201cquickened\u201d (i.e. stirring in the womb) child constituted \u201ca great misprision,\u201d but not murder. Although, as discussed below, I strongly disagree with the premise that the words of our penal statutes must be construed as of 1648 or 1765, nevertheless, there is much common law precedent which would support the view that a viable fetus such as Baby Girl Vogt is a human being under those statutes.\nThe majority cast a passing glance at the common law concept of quickening, but fail to explain the significance of that concept: At common law, the quickened fetus was considered to be a human being, a second life separate and apart from its mother. As stated by Blackstone, in the passage immediately preceding that portion quoted in the majority opinion (fn. 6), \u201cLife is the immediate gift of God, a right inherent by nature in every individual; and it begins in contemplation of law as soon as an infant is able to stir in the mother\u2019s womb.\u201d (Italics added; 1 Blackstone, Commentaries, p. 129; see Rex v. Anonymous (1811) 3 Campb. 73, 170 Eng.Reprint 1310, 1311-1312; State v. Cooper, 22 N.J.L. 52, 54-55.)\nModern scholars have confirmed this aspect of common law jurisprudence. As Means observes, \u201cThe common law itself prohibited abortion after quickening and hanging a pregnant felon after quickening, because the life of a second human being would thereby be taken, although it did not call the offense murder or manslaughter.\u201d (Italics added; Means, The Law of New York Concerning Abortion and the Status of the Foetus, 1664-1968: A Case of Cessation of Constitutionality (1968) 14 N.Y.L.F. 411, 504.)\nThis reasoning explains why the killing of a quickened child was considered \u201ca great misprision,\u201d although the killing of an unquickened child was no crime at all at common law (Means, supra, at p. 420). Moreover, although the common law did not apply the labels of \u201cmurder\u201d or \u201cmanslaughter\u201d to the killing of a quickened fetus, it appears that at common law this \u201cgreat misprision\u201d was severely punished. As late as 1837, the wilful aborting of a woman quick with child was punishable by death in England. (Lord Landsdowne\u2019s Act of 1828 (9 Geo. IV, c. 31; Lord Ellenborough\u2019s Act of 1803 (43 Geo. Ill, c. 58) j see Means, supra, at p. 440, fn. 64.)\nThus, at common law, the killing of a quickened child was severely punished, since that child was considered to be a human being. The majority would have us assume that the Legislature in 1850 and 1872 simply overlooked this \u201cgreat misprision\u201d in codifying and classifying criminal offenses in California, or reduced that offense to the lesser offense of illegal abortion with its relatively lenient penalties (Pen. Code, \u00a7 274).\nIn my view, we cannot assume that the Legislature intended a person such as defendant, charged with the malicious slaying of a fully viable child, to suffer only the mild penalties imposed upon common abortionists who, ordinarily, procure only the miscarriage of a nonviable fetus or embryo. (See Comment, Model Penal Code, \u00a7 207.11, p. 149 (Tent. Draft No. 9, 1959).) To do so would completely ignore the important common law distinction between the quickened and unquickened child.\nOf course, I do not suggest that we should interpret the term \u201chuman being\u201d in our homicide statutes in terms of the common law concept of quickening. At one time, that concept had a value in differentiating, as accurately as was then scientifically possible, between life and nonlife. The analogous concept of viability is clearly more satisfactory, for it has a well defined and medically determinable meaning denoting the ability of the fetus to live or survive apart from its mother.\nThe majority opinion suggests that we are confined to common law concepts, and to the common law definition of murder or manslaughter. However, the Legislature, in Penal Code sections 187 and 192, has defined those offenses for us: homicide is the unlawful killing of a \u201chuman being.\u201d Those words need not be frozen in place as of any particular time, but must be fairly and reasonably interpreted by this court to promote justice and to carry out the evident purposes of the Legislature in adopting a homicide statute. Thus, Penal Code section 4, which was enacted in 1872 along with sections 187 and 192, provides: \u201cThe rule of the common law, that penal statutes are to be strictly construed, has no application to this code. All its provisions are to be construed according to the fair import of their terms, with a view to effect its objects and to promote justice.\u201d (Accord, In re Cregler, 56 Cal.2d 308, 312 [14 Cal.Rptr. 289, 363 P.2d 305]; People v. Valentine, 28 Cal.2d 121, 142 [169 P.2d 1]; In re Haines, 195 Cal. 605, 614, 621 [234 P. 883].)\nAs the majority opinion recognizes, \u201c \u2018In this state the common law is of no effect so far as the specification of what acts or conduct shall constitute a crime is concerned.\u2019 \u201d (Ante, p. 632, quoting from People v. Whipple, 100 Cal.App. 261, 262 [279 P. 1008].) Instead, we must construe penal statutes in accordance with the \u201cfair import\u201d of their terms, rather than restrict those statutes to common law principles. As stated in Katz v. Walkinshaw, 141 Cal. 116, 122-123 [70 P. 663, 74 P. 766], \u201cThe idea that the doctrine ... is a part of the common law adopted by our statute, and beyond the power of the court to change or modify, is founded upon a misconception of the extent to which the common law is adopted by such statutory provisions, and a failure to observe some of the rules and principles of the common law itself. . . . The true doctrine is, that the common law by its own principles adapts itself to varying conditions, and modifies its own rules so as to serve the ends of justice under the different circumstances, a principle adopted into our code by section 3510 of the Civil Code: \u2018When the reason of a rule ceases, so should the rule itself.\u2019 \u201d\nPenal Code section 4, which abolishes the common law principle of the strict construction of penal statutes, embodies the doctrine of Katz v. Walkinshaw, supra, 141 Cal. 116, and permits this court fairly to construe the terms of those statutes to serve the ends of justice. Consequently, nothing should prevent this court from holding that Baby Girl Vogt was a human (\u201cbelonging or relating to man; characteristic of man\u201d). being (\u201cexistence, as opp. to nonexistence; specif, life\u201d) under California\u2019s homicide statutes.\nWe commonly conceive of human existence as a spectrum stretching from birth to death. However, if this court properly might expand the definition of \u201chuman being\u201d at one end of that spectrum, we may do so at the other end. Consider the following example: All would agree that \u201cShooting or otherwise damaging a corpse is not homicide . . . .\u201d (Perkins, Criminal Law (2d ed. 1969) ch. 2, \u00a7 1, p. 31.) In other words, a corpse is not considered to be a \u201chuman being\u201d and thus cannot be the subject of a \u201ckilling\u201d as those terms are used in homicide statutes. However, it is readily apparent that our concepts of what constitutes a \u201ccorpse\u201d have been and are being continually modified by advances in the field of medicine, including new techniques for life revival, restoration and resuscitation such as artificial respiration, open heart massage, transfusions, transplants and a variety of life-restoring stimulants, drugs and new surgical methods. Would this court ignore these developments and exonerate the killer of an apparently \u201cdrowned\u201d child merely because that child would have been pronounced dead in 1648 or 1850? Obviously not. Whether a homicide occurred in that case would be determined by medical testimony regarding the capability of the child to have survived prior to the defendant\u2019s act. And that is precisely the test which this court should adopt in the instant case.\nThe common law reluctance to characterize the killing of a quickened fetus as a homicide was based solely upon a presumption that the fetus would have been born dead. (People v. Chavez, supra, 77 Cal.App.2d 621, 626; Atknson, Life, Birth and Livebirth, 20 L.Q.Rev. 134.) This presumption seems to have persisted in this country at least as late as 1876. (See State v. Winthrop, 43 Iowa 519, 523.) Based upon the state of the medical art in the 17th, 18th and 19th centuries, that presumption may have been well-founded. However, as we approach the 21st century, it has become apparent that \u201cThis presumption is not only contrary to common experience and the ordinary course of nature, but it is contrary to the usual rule with respect to presumptions followed in this state.\u201d (People v. Chavez, supra, at p. 626; see Civ. Code,.\u00a7 3546 [formerly Code Civ. Proc., \u00a7 1963, subd. 28]; cf. Health & Saf. Code, \u00a7 25953, forbidding therapeutic abortion after the 20th week of pregnancy.)\nThere are no accurate statistics disclosing fetal death rates in \u201ccommon law England,\u201d although the foregoing presumption of death indicates a significantly high death experience. On the other hand, in California the fetal death rate in 1968 is estimated to be 12 deaths in 1,000, a ratio which would have given Baby Girl Vogt a 98.8 percent chance of survival. (Cal. Statistical Abstract (1969) Table E-3, p. 65.) If, as I have contended, the term \u201chuman being\u201d in our homicide statutes is a fluid concept to be defined in accordance with present conditions, then there can be no question that the term should include the fully viable fetus.\nThe majority suggest that to do so would improperly create some new offense. However, the offense of murder is no new offense. Contrary to the majority opinion, the Legislature has not \u201cdefined the crime of murder in California to apply only to the unlawful and malicious killing of one who has been born alive.\u201d {Ante, p. 632.) Instead, the Legislature simply used the broad term \u201chuman being\u201d and directed the courts to construe that term according to its \u201cfair import\u201d with a view to effect the objects of the homicide statutes and promote justice. (Pen. Code, \u00a7 4.) What justice will be promoted, what objects effectuated, by construing \u201chuman being\u201d as excluding Baby Girl Vogt and her unfortunate successors? Was defendant\u2019s brutal act of stomping her to death any less an act of homicide than the murder of a newly born baby? No one doubts that the term \u201chuman being\u201d would include the elderly or dying persons whose potential for life has nearly lapsed; their proximity to death is deemed immaterial. There is no sound reason for denying the viable fetus, with its unbounded potential for life, the same status.\nThe majority also suggest that such an interpretation of our homicide statutes would deny defendant \u201cfair warning\u201d that his act was punishable as a crime. (Ante, p. 634.) Aside from the absurdity of the underlying premise that defendant consulted Coke, Blackstone or Hale before kicking Baby Girl Vogt to death, it is clear that defendant had adequate notice that his act could constitute homicide. Due process only precludes prosecution under a new statute insufficiently explicit regarding the specific conduct proscribed, or under a preexisting statute \u201cby means of an unforeseeable judicial enlargement thereof.\u201d (Ante, p. 634.)\nOur homicide statutes have been in effect in this state since 1850. The fact that the California courts have not been called upon to determine the precise question before us does not render \u201cunforeseeable\u201d a decision which determines that a viable fetus is a \u201chuman being\u201d under those statutes. Can defendant really claim suprise that a 5-pound, 18-inch, 34-week-old, living, viable child is considered to be a human being?\nThe fact is that the foregoing construction of our homicide statutes easily could have been anticipated from strong dicta in People v. Chavez, supra, 77 Cal.App.2d 621, 625-626 (hg. den. by S.Ct.), wherein the court reviewed common law precedents but disapproved their requirement that the child be born alive and completely separated from its mother. The court in Chavez held that a viable child killed during, but prior to completion of, the birth process, was a human being under the homicide statutes. However, the court did not hold that partial birth was a prerequisite, for the court expressly set forth its holding \u201cWithout drawing a line of distinction applicable to all cases . . . .\u201d (77 Cal.App.2d at p. 627.) In dicta, the court discussed the question when an unborn infant becomes a human being under the homicide statutes, as follows: \u201cThere is not much change in the child itself between a moment before and a moment after its expulsion from the body of its mother, and normally, while still dependent upon its mother, the child for some time before it is born, has not only the possibility but a strong probability of an ability to live an independent life. . . . While before birth or removal it is in a sense dependent upon its mother for life, there is another sense in which it has started an independent existence after it has reached a state of development where it is capable of living and where it will, in the normal course of nature and with ordinary care, continue to live and grow as a separate being. While it may not be possible to draw an exact line applicable to all cases, the rules of law should recognize and make some attempt to follow the natural and scientific facts to which they relate. . . . [I]t would be a mere fiction to hold that a child is not a human being because the process of birth has not been fully completed, when it has reached that state of viability when the destruction of the life of its mother would not end its existence and when, if separated from the mother naturally or by artificial means, it will live and grow in the normal manner.\u201d (77 Cal. App.2d at pp. 625-626.)\nThus the Chavez case explodes the majority\u2019s premise that a viability test for defining \u201chuman being\u201d under our homicide statutes was unforeseeable; Chavez approved and advocated this interpretation 23 years ago. (See also Scott v. McPheeters, 33 Cal.App.2d 629, 635 [92 P.2d 678, 93 P.2d 562] [\u201cWho may say that such a viable child is not in fact a human being in actual existence?\u201d].) I would conclude that defendant had sufficient notice that the words \u201chuman being\u201d could include a viable fetus. As stated in People v. Victor, 62 Cal.2d 280, 299 [42 Cal.Rptr. 199, 398 P.2d 391], \u201cAdmittedly the word [\u2018imminent\u2019] is to some extent a relative one; but \u2018the law is full of instances where a man\u2019s fate depends on his estimating rightly, that is, as the jury subsequently estimates it, some matter of degree.\u2019 [Citation.]\u201d\nIn summary, I have shown that at common law, the slaying of a quickened fetus was a \u201cgreat misprision\u201d and was severely punished, since that fetus was considered to be a human being. We should not presume that the Legislature ignored these common law developments and intended to punish the malicious killing of a viable fetus as the lesser offense of illegal abortion. Moreover, apart from the common law approach, our Legislature has expressly directed us to construe the homicide statutes in accordance with the fair import of their terms. There is no good reason why a fully viable fetus should not be considered a \u201chuman being\u201d under those statutes. To so construe them would not create any new offense, and would not deny defendant fair warning or due process since the Chavez case anticipated that construction long ago.\nThe trial court\u2019s denial of defendant\u2019s motion to set aside the information was proper, and the peremptory writ of prohibition should be denied.\nSullivan, J., concurred.\nThe petition of the real party in interest for a rehearing was denied September 10, 1970. Burke, J., and Sullivan, J., were of the opinion that the petition should be granted.\nMrs. Keeler testified, in effect, that she had no sexual intercourse with Vogt prior to August 1968, which would have made the fetus some 28 weeks old. She stated that the pregnancy had reached the end of the seventh month and the projected delivery date was April 25, 1969. The obstetrician, however, first estimated she was at least 31% weeks pregnant, then raised the figure to 35 weeks in the light of the autopsy report of the size and weight of the fetus. Finally, on similar evidence an attending pediatrician estimated the gestation period to have been between 34% and 36 weeks. The average full-term pregnancy is 40 weeks.\n\u201cMurder is the unlawful killing of a human being, with malice aforethought, either express or implied. The unlawful killing may be effected by any of the various means by which death may be occasioned.\u201d The revisers of 1872 did no more than transpose the \u201cexpress or implied malice\u201d language of this provision to the following section (\u00a7 188), and delete the second sentence as surplusage. (Code Commissioners\u2019 Note, Pen. Code of Cal. (1st ed. 1872) p. 80.)\nThe common law meaning of a statutory term is also a proper basis for defeating a claim of fatal uncertainty. (In re Newbern (1960) 53 Cal.2d 786, 792 [3 Cal.Rptr. 364, 350 P.2d 116], and cases cited.)\nEarlier common law, possibly reflecting doctrines of medieval canon law, may have been otherwise. Thus in the 13th century Bracton wrote: \u201cIf there be anyone who strikes a pregnant woman or gives her a poison whereby he causes an abortion, if the foetus be already formed or animated, and especially if it be animated, he commits homicide.\u201d (Bracton, The Laws and Customs of England, III, ii, 4, quoted and translated in Means, at p. 419.) Sir James Stephen characterizes this passage, however, as an instance \u201cin which Bracton carries the law as to homicide to a length which was not adopted in later times.\u201d (3 Stephen, A History of the Criminal Law of England (1883), p. 32.) There seem to be no reported cases supporting Bracton\u2019s view, and it need not further detain us.\n\u201cQuickening\u201d is said to occur when movements of the fetus are first sensed or observed, and ordinarily takes place between the 16th and 18th week of pregnancy. Although much of the history of the law of abortion and abortional homicide revolves around this concept, it is of no medical significance and was never adopted into the law of California.\n\u201c[I]f a woman is quick with child, and by a potion or otherwise, killeth it in her womb; or if any one beat her, whereby the child dieth in her body, and she is delivered of a dead child; this, though not murder, was by the ancient law homicide or manslaughter. But the modern law doth not look upon this offence in quite so atrocious a light but merely as a heinous misdemeanor.\u201d (1 Blackstone, Commentaries *129-*130 (1765).)\n\u201cIf a woman be quick or great with child, if she takes, or another gives her any potion to make an abortion, or if a man strikes her, whereby the child within her is killed, it \"is not murder nor manslaughter by the law of England, because it is not yet in rerum natura. . . . But if a man procures a woman with child to destroy her infant, when bom, and the child is bom, and the woman in pursuance of that procurement kills the infant, this is murder. . . .\u201d (1 Hale, Pleas of the Crown (1778), p. 433; see also 1 Hawkins, Pleas of the Crown (1762) ch. 31, \u00a7 16.)\nA feticide statute was enacted in England in 1929. (Infant Life (Preservation) Act, 19 & 20 Geo. 5, ch. 34.)\n\u201cA child not born, is considered as not being in rerum natura, and therefore not the subject of murder, so that the [jv'c] killing such a child is not murder or manslaughter.\u201d (Quoted in Means, at p. 444.)\nThe statute declared punishable \u201cEvery person who shall administer to any woman pregnant with a quick child, any medicine, drug or substance whatever, or shall use or employ any instrument or other means, with intent thereby to destroy such child, unless the same shall have been necessary to preserve the life of such mother, or shall have been advised by two physicians to be necessary for such purpose. . . .\u201d (Quoted in Means, at p. 447.)\nMo. Rev. Stat. 1835, art. II, \u00a7 \u00a7 9, 10; Ark. Rev. Stat. 1838, ch. 44, div. Ill, art. II, \u00a7 \u00a7 5, 6; Mich. Rev. Stat. 1846, ch. 153, \u00a7 \u00a7 32, 33; Miss. Code 1848, \u00a7\u00a7 8, 9; Wis. Rev. Stat. 1849, ch. 133, \u00a7 \u00a7 10, 11. The texts of each of these statutes may be found in Appendix I to Quay, Justifiable Abortion\u2014Medical and Legal Foundations II, supra, 49 Geo.L.J. 395, 447 et seq., from which this compendium is drawn. The relevance of these statutes to the issue before us is underscored by the view recently voiced that \u201ctheir target is probably the person who intends to cause a pregnant woman to abort without her consent and who uses physical violence against her body to achieve the purpose.\u201d (George, Current Abortion Laws: Proposals and Movements for Reform, in Abortion and the Law (Smith ed. 1967) at p. 11.)\nAccord, Commonwealth v. O\u2019Donohue (Pa. 1871) 8 Phila. 623. Although it was decided shortly after the Penal Code of 1872 was approved, mention should also be made of the leading case of Evans v. People (1872) 49 N.Y. 86. In a state which had had a feticide statute on the books for 42 years, the New York Court of Appeal firmly restricted that measure to its terms and turned to the common law for its construction. The court first observed that \u201cCausing the death of an infant in the mother\u2019s womb was at a very early day deemed murder; but is not so regarded at the common law at the present time, and is not made so by statute. Such an infant is not considered a person or a human being, upon whom the crime of murder can be committed. . . . The willful killing of an unborn child is not manslaughter, except as rendered so by statute.\u201d (Id. at p. 88.) Insisting on the common law meaning of the word \u201cquick\u201d in the New York feticide statute, the court concluded: \u201cDeath is the opposite of life; it is the termination of life, and death cannot be caused when there is no life. There must be a living child before its death can be produced. It is not the destruction of the foetus, the interruption of that process by which the human race is propagated and continued, that is punished by the statute as manslaughter, but it is the causing the death of a living child.\u201d (Id. at p. 90.)\nThe report of the advisory committee to the Code Commission stated that its members \u201chave made a careful and critical examination of the Penal Code prepared by the Revision Commission. In doing so they have compared it, section by section, with our existing laws, and also with the Criminal Codes of some of the most populous States. In the performance of this labor they have constantly consulted with the Commissioners and suggested such amendments as they deemed advisable.\u201d (Quoted in Preface, Pen. Code of Cal. (1st ed. 1872) at pp. v-vi.)\nFootnote 11, ante, and accompanying text. In addition, similar statutes had since been enacted in three more jurisdictions. (Minn. (Terr.) Rev. Stat. 1851, ch. 100, \u00a7 \u00a7 10, 11; Kan. (Terr.) Stat. 1855, ch. 48, \u00a7 \u00a7 9, 10; Fla. Acts 1st Sess. 1868, ch. 1637, III, \u00a7\u00a7 10, 11.)\nIn particular, this court has on a number of occasions given effect to the notes of the Code Commission of 1870-1872. (People v. Stuart (1956) 47 Cal.2d 167, 175-176 [302 P.2d 5, 55 A.L.R.2d 705]; Baranov v. Scudder (1918) 177 Cal. 458, 465 [170 P. 1122]; O\u2019Hara v. Wattson (1916) 172 Cal. 525, 534-535 [157 P. 608]; Bettencourt v. Sheehy (1910) 157 Cal. 698, 701-702 [109 P. 89].)\nWe intimate no view whatever on the advisability of such action. It is a matter of historical record, however, that the feticide statutes discussed herein (fns. 11 & 14, ante) all date from the middle of the 19th century; that no such legislation has been adopted in the United States in recent years; and that a number of states formerly with feticide statutes in force have declined to reenact them in revising or codifying their laws (e.g., Iowa, Minnesota, New Mexico, New York, and Wisconsin).\nIndeed, in the latter two jurisdictions the legislatures left no doubt as to their intent in this regard. The draftsmen of the revised New York criminal code redefined the offense of feticide and proposed to reduce its penalty from manslaughter to a \u201cclass D felony.\u201d (Proposed New York Penal Law (1964), \u00a7 130.45 (\u201cKilling an unborn child\u201d).) The legislature, however, deleted the offense entirely, while increasing the penalty for abortion performed after 24 weeks (N.Y. Pen. Law, \u00a7 125.45); apparently to ensure that feticide would no longer be punished as homicide, the legislature also provided that \u201c \u2018Person,\u2019 when referring to the victim of a homicide, means a human being who has been born and is alive\u201d (\u00a7 125.05, subd. 1). Similarly, Wisconsin abandoned its 1849 feticide statute in favor of an abortion law bearing heavier penalties in the case of an \u201cunborn quick child.\u201d (Wis. Stat. Ann. 1958, \u00a7 940.04.) The legislature defined \u201cunborn child,\u201d as used in the abortion statute, as \u201ca human being from the time of conception until it is born alive\u201d (\u00a7 940.04, subd. (6)), but elsewhere was careful to provide that \u201c \u2018Human being\u2019 when used in the homicide sections means one who has been born alive\u201d (italics added; \u00a7 939.22, cl. 16). As no feticide statute has ever been adopted in California, the absence of a specific definition of \u201chuman being\u201d in our Penal Code is not surprising.\nConnally v. General Constr. Co., supra, 269 U.S. 385 [statute requiring minimum wage at \u201ccurrent\u201d rate in the \u201clocality\u201d]; Lanzetta v. New Jersey, supra, 306 U.S. 451 [statute prohibiting membership in a \u201cgang\u201d].\nSee 1 C.J.S., Abortion, section 5c; Means, at page 444, refers to \u201cabortion by blows\u201d as \u201ca technique formerly much favored by ignorant midwives.\u201d\nPenal Code section 192, which the defendant in Chavez was convicted of violating, defines manslaughter as \u201cthe unlawful killing of a human being, without malice.\u201d\nIn People v. Belous (1969) 71 Cal.2d 954, 968-969 [80 Cal.Rptr. 354, 458 P.2d 194], a majority of this court recognized \u201cthere are major and decisive areas where the embryo and fetus are not treated as equivalent to the born child. . . . The intentional destruction of the born child is murder or manslaughter. The intentional destruction of the embryo or fetus is never treated as murder, and only rarely as manslaughter but rather as the lesser offense of abortion.\u201d While the case was decided after the occurrence of the acts with which petitioner is charged, it nonetheless indicates that Chavez did not change California law on this point. Indeed, in footnote 13 we proceeded to distinguish Chavez as a case holding that \u201cfor purposes of the manslaughter and murder statutes, human life may exist where childbirth has commenced but has not been fully completed.\u201d (Accord, Perkins on Criminal Law (2d ed, 1969), p. 30.) In the case at bar, of course, the record is devoid of evidence that \u201cchildbirth\u201d had commenced at the time of the acts charged.\n\u201cAt common law, the weight of authority holds that an unborn child, in contemplation of law, has no existence as a human being separate from its mother, and that it therefore has no right of action for personal injuries inflicted upon it prior to its birth, by the wrongful conduct of another. Section 29 of the Civil Code is diametrically opposed to that theory, for it declares that for certain specified purposes the unborn child shall be deemed to be an existing person.\u201d (33 Cal.App.2d at pp. 632-633.) The court then held this right of action to be among the \u201cspecified purposes\u201d of the statute.\nRetired Associate Justice of the Supreme Court sitting under assignment by the Acting Chairman of the Judicial Council.\nThese statutes are as much the \u201ccommon law\u201d of England as the subsequently decided English decisions cited by the majority. (People v. Baker, 69 Cal.2d 44, 48-49 [69 Cal.Rptr. 595, 442 P.2d 675].)\nSection 274, adopted in 1872, was based upon substantially identical language in 1850 Statutes, chapter 99, section 45, page 233. These sections imposed a prison term of from two to five years for procuring a miscarriage.\nSchmidt, Attorneys\u2019 Dictionary of Medicine, 870; see People v. Chavez, 77 Cal.App.2d 621, 625-626 [176 P.2d 92],\nWebster\u2019s New International Dictionary (2d ed. 1939), page 1211, column 3.\nIbid, at page 247, column 2. > -\nI.e., fetal deaths of 20 weeks or more gestation.",
+        "type": "majority",
+        "author": "MOSK, J. BURKE, Acting C. J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Card Chisholm, Don F. Howard and Richard A. Hunter for Petitioner.",
+      "No appearance for Respondent.",
+      "Thomas C. Lynch, Attorney General, Doris H. Maier, Assistant Attorney General, and Arnold O. Overoye, Deputy Attorney General, for Real Party in Interest."
+    ],
+    "corrections": "",
+    "head_matter": "[Sac. No. 7853.\nIn Bank.\nJune 12, 1970.]\nROBERT HARRISON KEELER, Petitioner, v. THE SUPERIOR COURT OF AMADOR COUNTY, Respondent; THE PEOPLE, Real Party in Interest.\nCounsel\nCard Chisholm, Don F. Howard and Richard A. Hunter for Petitioner.\nNo appearance for Respondent.\nThomas C. Lynch, Attorney General, Doris H. Maier, Assistant Attorney General, and Arnold O. Overoye, Deputy Attorney General, for Real Party in Interest."
+  },
+  "file_name": "0619-01",
+  "first_page_order": 659,
+  "last_page_order": 686
+}

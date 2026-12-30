@@ -1,0 +1,31 @@
+Sections of the United States Code, from the U.S. Government Publishing Office (govinfo).
+Downloaded 2026-12-30.
+
+1-usc-8.htm
+    1 U.S.C. § 8
+    https://www.govinfo.gov/content/pkg/USCODE-2023-title1/html/USCODE-2023-title1-chap1-sec8.htm
+    SHA-256 daa33e8c159537060af9abfd8e8a248a76cb4ca4ab652c6638da8272058c8051
+18-usc-1589.htm
+    18 U.S.C. § 1589(a), (c)(2) (forced labor)
+    https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap77-sec1589.htm
+    SHA-256 cea725e1af3e79d44303fbf56e2d523b06cc39a962ba17155bbc8f389a130665
+18-usc-1841.htm
+    18 U.S.C. § 1841(d)
+    https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap90A-sec1841.htm
+    SHA-256 76728328ed37bf496f9c871d3eeba219ea19ed51b7d3fb87a8a8c4e3801fc0d9
+26-usc-152.htm
+    26 U.S.C. § 152(c), (f)(1) (dependent defined)
+    https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapB-partV-sec152.htm
+    SHA-256 fda759d473b6c342c05819502b8f17a48a9a23b612cfc9edb9da65ab63808ed7
+26-usc-73.htm
+    26 U.S.C. § 73 (services of child)
+    https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapB-partII-sec73.htm
+    SHA-256 88c6194eac4af5ee25e3957071264a5bfd01487dc2185516f9ae43a7a68688e8
+29-usc-203.htm
+    29 U.S.C. § 203(s)(2) (Fair Labor Standards Act, family establishments)
+    https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec203.htm
+    SHA-256 c903f3789ccd19b73277e5ad1829757b88e7c734a9537103d8e8671689650c58
+29-usc-213.htm
+    29 U.S.C. § 213(a)(1), (a)(15) (Fair Labor Standards Act, minimum wage and overtime exemptions)
+    https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap8-sec213.htm
+    SHA-256 cb6c30589da686c39310a3333f7219ff098b929e21e358a5044a961d23371e8a

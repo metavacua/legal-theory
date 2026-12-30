@@ -1,0 +1,705 @@
+{
+  "id": 2070154,
+  "name": "In re the Marriage of MARY LOU and LAWRENCE A. UTIGARD. LAWRENCE A. UTIGARD, Respondent, v. MARY LOU UTIGARD et al., Appellants",
+  "name_abbreviation": "Utigard v. Utigard",
+  "decision_date": "1981-11-25",
+  "docket_number": "Civ. No. 20631",
+  "first_page": "133",
+  "last_page": "146",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "126 Cal. App. 3d 133"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "149 Cal.Rptr. 108",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "84 Cal.App.3d 974",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2044396
+      ],
+      "pin_cites": [
+        {
+          "page": "976, 980-981"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/84/0974-01"
+      ]
+    },
+    {
+      "cite": "51 Cal.Rptr. 362",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1978,
+      "opinion_index": 0
+    },
+    {
+      "cite": "242 Cal.App.2d 259",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2168492
+      ],
+      "year": 1978,
+      "pin_cites": [
+        {
+          "page": "265"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/242/0259-01"
+      ]
+    },
+    {
+      "cite": "103 Cal.Rptr. 205",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "26 Cal.App.3d 294",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6038045
+      ],
+      "pin_cites": [
+        {
+          "page": "298"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/26/0294-01"
+      ]
+    },
+    {
+      "cite": "467 P.2d 537",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 1972,
+      "opinion_index": 0
+    },
+    {
+      "cite": "85 Cal.Rptr. 809",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1972,
+      "opinion_index": 0
+    },
+    {
+      "cite": "2 Cal.3d 448",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2310837
+      ],
+      "year": 1972,
+      "pin_cites": [
+        {
+          "page": "454"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/2/0448-01"
+      ]
+    },
+    {
+      "cite": "289 P.2d 801",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "137 Cal.App.2d 158",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2170235
+      ],
+      "pin_cites": [
+        {
+          "page": "167"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/137/0158-01"
+      ]
+    },
+    {
+      "cite": "266 P. 283",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "203 Cal. 787",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2172005
+      ],
+      "pin_cites": [
+        {
+          "page": "793-794"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/203/0787-01"
+      ]
+    },
+    {
+      "cite": "180 P.2d 345",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "30 Cal.2d 1",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2233614
+      ],
+      "pin_cites": [
+        {
+          "page": "5"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/30/0001-01"
+      ]
+    },
+    {
+      "cite": "173 P.2d 657",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "29 Cal.2d 144",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2211159
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "150"
+        },
+        {
+          "page": "150"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/29/0144-01"
+      ]
+    },
+    {
+      "cite": "135 P.2d 714",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "57 Cal.App.2d 937",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4426656
+      ],
+      "pin_cites": [
+        {
+          "page": "939"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/57/0937-01"
+      ]
+    },
+    {
+      "cite": "287 P.2d 501",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "45 Cal.2d 97",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4390987
+      ],
+      "pin_cites": [
+        {
+          "page": "100"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/45/0097-01"
+      ]
+    },
+    {
+      "cite": "220 P.2d 573",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "98 Cal.App.2d 444",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2283637
+      ],
+      "pin_cites": [
+        {
+          "page": "446"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/98/0444-01"
+      ]
+    },
+    {
+      "cite": "132 P.2d 513",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "56 Cal. App.2d 328",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4424577
+      ],
+      "pin_cites": [
+        {
+          "page": "332"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/56/0328-01"
+      ]
+    },
+    {
+      "cite": "292 P.2d 581",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "138 Cal. App.2d 706",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2168254
+      ],
+      "weight": 2,
+      "pin_cites": [
+        {
+          "page": "708-709"
+        },
+        {
+          "page": "709"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/138/0706-01"
+      ]
+    },
+    {
+      "cite": "191 P.2d 478",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "84 Cal.App.2d 649",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4436145
+      ],
+      "pin_cites": [
+        {
+          "page": "650-651"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/84/0649-01"
+      ]
+    },
+    {
+      "cite": "198 P.2d 510",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "32 Cal.2d 812",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4394518
+      ],
+      "pin_cites": [
+        {
+          "page": "817"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/32/0812-01"
+      ]
+    },
+    {
+      "cite": "110 P.2d 520",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "43 Cal.App.2d 189",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4545842
+      ],
+      "pin_cites": [
+        {
+          "page": "198"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/43/0189-01"
+      ]
+    },
+    {
+      "cite": "89 P. 1083",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "year": 1941,
+      "opinion_index": 0
+    },
+    {
+      "cite": "150 Cal. 667",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2128549
+      ],
+      "year": 1941,
+      "pin_cites": [
+        {
+          "page": "672"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/150/0667-01"
+      ]
+    },
+    {
+      "cite": "181 P.2d 741",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "80 Cal.App.2d 391",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4455538
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/80/0391-01"
+      ]
+    },
+    {
+      "cite": "100 P.2d 806",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "38 Cal.App.2d 122",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        6040880
+      ],
+      "pin_cites": [
+        {
+          "page": "130"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/38/0122-01"
+      ]
+    },
+    {
+      "cite": "87 Cal.Rptr. 754",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "8 Cal.App.3d 636",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4396791
+      ],
+      "pin_cites": [
+        {
+          "page": "640"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/8/0636-01"
+      ]
+    },
+    {
+      "cite": "70 A.L.R.2d 1250",
+      "category": "reporters:specialty",
+      "reporter": "A.L.R. 2d",
+      "pin_cites": [
+        {
+          "page": "1258"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "190 P. 806",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "183 Cal. 167",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2100807
+      ],
+      "pin_cites": [
+        {
+          "page": "171"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/183/0167-01"
+      ]
+    },
+    {
+      "cite": "200 P.2d 529",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.2d 195",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        4395531
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/33/0195-01"
+      ]
+    },
+    {
+      "cite": "318 P.2d 37",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "weight": 2,
+      "opinion_index": 0
+    },
+    {
+      "cite": "155 Cal. App.2d 483",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        4425111
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/155/0483-01"
+      ]
+    },
+    {
+      "cite": "138 Cal.Rptr. 811",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1957,
+      "opinion_index": 0
+    },
+    {
+      "cite": "70 Cal.App.3d 384",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4708008
+      ],
+      "year": 1957,
+      "pin_cites": [
+        {
+          "page": "390"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/70/0384-01"
+      ]
+    },
+    {
+      "cite": "169 Cal.Rptr. 747",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "113 Cal.App.3d 724",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2378390
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/113/0724-01"
+      ]
+    },
+    {
+      "cite": "339 P.2d 247",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "170 Cal.App.2d 576",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2342798
+      ],
+      "pin_cites": [
+        {
+          "page": "581"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/170/0576-01"
+      ]
+    },
+    {
+      "cite": "124 Cal.Rptr. 101",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "51 Cal.App.3d 363",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4455404
+      ],
+      "pin_cites": [
+        {
+          "page": "366"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/51/0363-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 992,
+    "char_count": 22501,
+    "ocr_confidence": 0.96,
+    "pagerank": {
+      "raw": 2.0608262116992284e-07,
+      "percentile": 0.7565190094094288
+    },
+    "sha256": "ac452a40d0930ec82aa116958f6740f6b22a13ed35a7cd40b2062885246ee9be",
+    "simhash": "1:86bed094702019e4",
+    "word_count": 3821
+  },
+  "last_updated": "2024-02-27T19:24:38.546079+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "In re the Marriage of MARY LOU and LAWRENCE A. UTIGARD. LAWRENCE A. UTIGARD, Respondent, v. MARY LOU UTIGARD et al., Appellants."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nBLEASE, J.\nMary Lou Utigard (Mary Lou) and four of her adult children appeal from the judgment (writ of execution) which determined that Lawrence A. Utigard (Lawrence) owed Mary Lou, but not the children, over $12,000 in arrearages for child support. The primary issue is whether the children are entitled to enforce support orders issued to their mother to avoid the bar of a statute of limitations applicable to her. We hold that they are not and affirm the judgment.\nFacts\nMary Lou and Lawrence separated in 1970 and, in 1971, an interlocutory decree of dissolution was entered; Mary Lou was given custody of the children and Lawrence was ordered to provide $300 per month for child support. The eight children of the marriage then ranged from seven to nineteen years of age. Lawrence repeatedly failed to provide child support as ordered and Mary Lou, on four separate occasions, sought issuance of a writ of execution to obtain the arrearages. In May 1975, the court modified the judgment, ordering child support only for the four remaining minor children in the amount of $75 per child per month to be paid to the Business Administration Division of the San Mateo Department of Health and Welfare. Since then, Lawrence has failed to make any child support payments, except for $800 which he paid directly to Mary Lou.\nIn September 1980, Mary Lou and the four adult children (the children who were minors when the judgment was modified in 1975) filed a document entitled \u201ccross-complaint\u201d to enforce the child support order. In addition, Mary Lou moved to join Lawrence\u2019s present wife in the action. On December 22, 1980, they filed an amended cross-complaint for money judgment and for a writ of execution. Their purpose was to bring the children into the action as the real parties in interest.\nOn December 26, 1980, the court ruled in part as follows: \u201cThe motion for joinder is denied.... [\u00b6] The Court finds that the children are not barred by the statute of limitations from enforcing their right to child support not paid under a dissolution judgment, but the children are not parties herein, and the \u2018cross-complaint\u2019 is not authorized to be litigated in a family law act proceeding pursuant to [California Rules of Court] Rule 1212.\u201d\nIn February 1981, Lawrence moved for a modification of child support. Thereafter, the \u201ccomplaint\u201d for money judgment, writ of execution and the motion for modification for child support were consolidated and tried by the court. Judgment was subsequently entered in favor of Mary Lou, granting her a writ of execution in the amount of $12,475, plus interest, representing accrued child support unpaid by Lawrence. Unhappy with the judgment for numerous reasons, Mary Lou and children appeal.\nDiscussion\nI\nTo understand the children\u2019s purpose for seeking execution in their names requires a brief explanation.\nSometime after the final decree of dissolution, Lawrence remarried. In 1975, after Mary Lou sought a writ of execution for then accrued child support, Lawrence quitclaimed his interest in a home owned by himself and his new wife (Andrea) to Andrea. Mary Lou knew of the conveyance, but made no effort to have it set aside. When she filed this action in September 1980, it was her intent to set aside the conveyance pursuant to the Uniform Fraudulent Conveyance Act. (Civ. Code, \u00a7 3439 et seq.) But the trial court ruled that she was barred by the statute of limitations (Code Civ. Proc., \u00a7 338, subd. 4) from moving to set aside the conveyance. It then became imperative for the judgment to be issued in the name of someone who could attempt to set aside the alleged fraudulent conveyance. Apparently, Lawrence has no other assets which can be levied upon to satisfy the writ of execution. Because the children are not barred by the statute of limitations from attempting to set aside the conveyance, both they and Mary Lou want the writ of execution to issue in their names.\nWe are thus presented a case in which no issue is tendered concerning the present or future needs of the children, nor any issue concerning the relation of the unpaid support to the children\u2019s needs. Indeed, \u201c[t]he basic duty of support exists only during the minority of the children] ...(6 Witkin, Summary of Cal. Law (8th ed. 1974) Parent and Child, \u00a7 130, p. 4647.) The children\u2019s intervention arises, so far as this record is concerned, solely from their understandable desire to rescue their mother from the misfortunes of the bar of limitations.\nA.\nThe trial court ruled that the children are not proper parties to the enforcement action because the \u201ccross-complaint\u201d is a \u201cproceeding\u201d pursuant to rule 1212 of the Family Law Act as to which, generally, the only parties are husband and wife. (Cal. Rules of Court, rule 1211.) We disagree. However, for reasons shortly to appear, the children have no standing to enforce the support orders by execution.\nThe family law rules \u201capply to every action and proceeding\u201d under the Family Law Act, \u201cand, unless these rules elsewhere explicitly make them applicable, do not apply to any other action or proceeding.\u201d (Rule 1205.) The term \u201cproceeding,\u201d as used in the rules, \u201cmeans a proceeding pursuant to the Family Law Act for dissolution of marriage, for nullity of marriage, or for legal separation of the parties.\u201d (Rule 1201 (c).) The term \u201caction\u201d is used to refer to other actions contemplated by the Family Law Act, e.g., an action against the parent for support of a child. (Civ. Code \u00a7 4703; 3 Witkin, Cal. Procedure (2d ed. 1971) Pleading, \u00a7 737, pp. 2357-2358.)\nRule 1211 provides: \u201c(a) Except as provided in subdivision (b) or in rules 1250 through 1255, the only persons permitted to be parties to the proceeding are the husband and wife.\u201d (Italics added.) Because this is not a \u201cproceeding,\u201d however, rule 1211 does not apply. Rather, the applicable rule is rule 1207, which provides in part: \u201cIn any action pursuant to the Family Law Act but not otherwise subject to these rules by virtue of subdivision (c) of Rule 1201, including those proceedings authorized by Sections 4600, 4603, and 4703 of the Civil Code, all provisions of law applicable to civil actions generally apply regardless of nomenclature if they would otherwise apply to such actions without reference to this rule .... \u201d (Italics added.)\nThe \u201ccross-complaint,\u201d whatever else it is, is not a proceeding described in rule 1201 (c).\nB.\nThe question remains whether the children may seek a writ of execution in their own names to enforce Lawrence\u2019s duty to pay pursuant to past support orders.\nCivil Code section 4380 provides that a support order may be enforced by execution. That brings into play the provisions of Code of Civil Procedure section 681. \u201c[A] support order, . .. may ... be enforced by the ordinary process of levying execution.\u201d (6 Witkin, Summary of Cal. Law, supra, Parent and Child, \u00a7 138, p. 4653.) Accrued support arrearages are treated as a judgment for money (Jackson v. Jackson (1975) 51 Cal.App.3d 363, 366 [124 Cal.Rptr. 101]) and a writ of execution issues as a matter of right as the amounts become due and are unpaid (Hunter v. Hunter (1959) 170 Cal.App.2d 576, 581 [339 P.2d 247]), subject to equitable considerations (In re Marriage of Sandy (1980) 113 Cal.App.3d 724 [169 Cal.Rptr. 747]).\nHowever, the right of execution is limited by section 681 to \u201cthe party in whose favor judgment \u2018is given ....\u2019\u201d (5 Witkin, Cal. Procedure (2d ed. 1971) Enforcement of Judgment, \u00a7 5, p. 3391.) \u201cThe person in whose favor the judgment is entered may have the writ of execution issued. If the judgment is assigned, the assignee is entitled to have the writ issued. [Code Civ. Proc.,] \u00a7 385; Troy v. Troy (1932) 127 [Cal. App.] 489 ....\u201d (Cal. Debt Collection Practice (Cont.Ed.Bar 1968) \u00a7 17.16, p. 376.) Although support orders are in some respects subject to different rules (see 5 Witkin, Cal. Procedure, supra, \u00a7 9, pp. 3393-3395), these do \u201cnot set them apart from other California judgments in terms of enforcement.\u201d (Wyshak v. Wyshak (1977) 70 Cal.App.3d 384, 390 [138 Cal.Rptr. 811]; see also Dampier v. Dampier (1957) 155 Cal. App.2d 483 [318 P.2d 37].)\nMary Lou is subject to the bar of a statute of limitations on the theory that she is seeking, not funds for the current support of the children, but reimbursement for funds she has already expended for their support.\nC.\nThe children nonetheless claim that, as the real parties in interest in a child support order, they are entitled to enforce the orders for past due support. The issue turns, we believe, upon whether the children are the beneficiaries of the arrearages sought by execution.\nWhere the purpose of securing the arrearages is reimbursement of a parent for having supported the children, the beneficiary is the parent and not the child. In Di Corpo v. Di Corpo (1948) 33 Cal.2d 195 [200 P.2d 529], the court affirmed the denial of a writ of execution to enforce a child support order for failure of the divorced wife to diligently locate her ex-husband\u2019s property within five years (now ten years [Code Civ. Proc., \u00a7 685]) of the judgment. In answer to the argument that the children should not be punished for their mother\u2019s lack of diligence, the court said: \u201cSince, however, she has presumably supported the children out of her own funds since 1931, she is seeking, not funds for the current support of the children, but reimbursement for funds she has already expended for their support. (See Saunders v. Simms, [1920] 183 Cal. 167, 171 [190 P. 806].)\u201d (Id., at p. 200.) In Saunders, in similar circumstances, the court rejected the argument that the child was the \u201creal beneficiary\u201d of the arrearages. (See, generally, Annot., 70 A.L.R.2d 1250, 1258, Alimony or Support Order\u2014Action\u2014Time.)\nHowever, where the children are the direct beneficiaries of the support they are the real parties in interest. In Williams v. Williams (1970) 8 Cal.App.3d 636, 640 [87 Cal.Rptr. 754], it was held: \u201c[T]he [child support] obligation is due to the child rather than the mother. If it be considered a debt it is, in essence, a debt owing to the child since a father\u2019s duty to support his minor children is a continuing obligation \u2018during the minority of the children of the marriage.\u2019 [Citations.] In essence, the parent, to whom such support is paid, is but a mere conduit for the disbursement of the support.\u201d (See also Jackson v. Jackson, supra, 51 Cal.App.3d at p. 367.) In Kyne v. Kyne (1940) 38 Cal.App.2d 122, 130 [100 P.2d 806], the court held: \u201c[Civil Code] [s]ection 196a requires the father and the mother to support their illegitimate children, and provides that: \u2018A civil suit to enforce such obligations may be maintained in behalf of a minor illegitimate child, by his mother or guardian. Obviously, the infant is the real party in interest. Any support money awarded is for his benefit. Even where the mother appears as plaintiff she is not maintaining the action for herself but \u2018in behalf off the child.\u201d And in Wong v. Young (1947) 80 Cal.App.2d 391 [181 P.2d 741], an action was brought by a minor through her mother as guardian ad litem to have the defendant declared her father and to compel him to contribute to the minor\u2019s support.. Judgment was entered in the minor\u2019s favor. On appeal, defendant argued it was error for the trial court to have ordered the support money payable to the mother of the minor child as guardian ad litem. Although rejecting this argument, the court did note: \u201cThe defendant correctly points out that the mother is not a necessary party to such an action, that the award is for the minor, and that the minor is the real party in interest. [Citation.]\u201d (Id. at p. 394.)\nSimilarly, in other cases involving a present duty of child support or other rights involving children, the cases have said that the children are the real parties in interest or held that they are proper parties to the action. (Paxton v. Paxton (1907) 150 Cal. 667, 672 [89 P. 1083] [Civ. Code, \u00a7 206]; Fagan v. Fagan (1941) 43 Cal.App.2d 189, 198 [110 P.2d 520] [Civ. Code, \u00a7 203].)\nThe line dividing these cases was described in Hunter v. Hunter, supra, 170 Cal.App.2d at page 581, in these words: \u201cA child\u2019s right to support cannot be barred by a property settlement agreement between the parents. (Krog v. Krog, [1948] 32 Cal.2d 812, 817 [198 P.2d 510].) The trial court is not bound by the agreement of the parents and may award more or less than the amount agreed upon by them for child support. (Beulac v. Beulac, [1948] 84 Cal.App.2d 649, 650-651 [191 P.2d 478].) Upon an application for an award of child support, the trial court may order the father to pay notwithstanding the existence of an agreement by which the mother purported to release the father from all liability for support of their children. (Allen v. Allen, [1956] 138 Cal. App.2d 706, 708-709 [292 P.2d 581].) In such an application the mother is enforcing the children\u2019s right to support\u2014a right which cannot be limited or abridged by the agreement of the parents. (Allen v. Allen, supra, 138 Cal.App.2d 706, 709; Metson v. Metson, [1942] 56 Cal. App.2d 328, 332 [132 P.2d 513].) In such cases the determinative questions before the trial court are the needs of the children and the ability of the parent to pay. (Gilbert v. Gilbert, [1950] 98 Cal.App.2d 444, 446 [220 P.2d 573]; cf. Pencovic v. Pencovic, [1955] 45 Cal.2d 97, 100 [287 P.2d 501].) [\u00b6] However, these settled principles have no application where, as in the instant case, the mother is attempting on her own account to execute on an order for support contained in a judgment of divorce. An order for support ' . . . may be enforced by execution in the same manner as if it were a judgment.\u2019 (Code Civ. Proc., \u00a7 1007; see Code Civ. Proc., \u00a7 681.) A judgment of divorce providing for support payments is a judgment payable in future installments (Cochrane v. Cochrane, [1943] 57 Cal.App.2d 937, 939 [135 P.2d 714]) and a writ of execution will issue as a matter of right as the amounts become due and are unpaid. (Lohman v. Lohman, [1946] 29 Cal.2d 144, 150 [173 P.2d 657]; see 19 Cal.Jur.2d 317, \u00a7 5.) When the writ issues the burden is on the judgment debtor to establish facts justifying an order quashing the writ. Lohman v. Lohman, supra, 29 Cal.2d 144, 150; cf. Wolfe v. Wolfe, [1947] 30 Cal.2d 1, 5 [180 P.2d 345]; Parker v. Parker, 203 Cal. 787, 793-794 [266 P. 283].)\u201d\nThe courts have presumed that where the action is for accrued child support, it is one for reimbursement to the \u201ccustodial\u201d parent, notwithstanding the fact that the award itself may have been for the benefit of the child. We do not reach the question under what conditions the children might be deemed the beneficiaries of arrearages in child support. No such claim has here been made. Similarly, we do not decide how to resolve a dispute between parent and child as to entitlement to arrearages.\nSince Mary Lou is the apparent beneficiary of the children\u2019s attempt to secure execution in their names, they are not the real parties in interest in the execution action. Accordingly, the children have no right to levy execution in the absence of having acquired a right to such a judgment.\nD.\nThis brings us to the children\u2019s argument that they have an independent action for support under Civil Code section 4703, which would encompass a claim for the arrearages. We disagree.\nCivil Code section 4703, provides that either a parent or the child by his guardian ad litem may bring an action against an errant parent for support. The children argue that once they reach the age of majority there is no reason why an action to enforce the duty to support must be brought by a guardian ad litem\u2014that they should be allowed to bring the action in their own name and in their own right.\nThe short answer to this claim is that an independent action, even if it can be maintained, gives the children no rights in a preexisting judgment.\nII\nMary Lou asserts the trial court erred in refusing to enforce child support arrearages which accrued to Lawrence, Jr. (one of the four children) to the date Lawrence filed his motion for modification for child support.\nIn its order dated March 20, 1981, the court made the following finding: \u201cThat Lawrence Utigard [Jr.] became emancipated by induction into the United States Air Force on or about January 27, 1979, and that as of that date, he became fully self-supporting and emancipated and no longer financially dependent upon [Mary Lou], and [Lawrence\u2019s] obligation for child support from and after February 1, 1979 for Lawrence [Jr.] shall not be enforceable by [Mary Lou] by writ of execution or otherwise.\u201d\nMary Lou correctly asserts the mere fact that Lawrence, Jr., enlisted in the armed forces does not constitute emancipation as to relieve Lawrence from the court\u2019s previous order requiring him to pay child support. (See Argonaut Ins. Exchange v. Kates (1955) 137 Cal.App.2d 158, 167 [289 P.2d 801].) She is equally correct that Civil Code section 4700, subdivision (a), prohibits any retroactive modification or revocation of accrued support. Here, however, the court did not modify the previous order of support, but merely engaged in \u201ca proper exercise of the court\u2019s equitable discretion regarding its enforcement by execution. The court had equitable discretion to determine whether and to what extent the original support provision should be enforced by execution. [Citations.]\u201d (Fn. omitted.) (Italics added.) (In re Marriage of Sandy, supra, 113 Cal.App.3d at p. 728.)\nRecognizing the court\u2019s equitable discretion in this regard, Mary Lou contends the court abused its discretion in refusing to enforce the amount in arrears commencing from the time Lawrence, Jr., entered the armed forces. We disagree. Because Mary Lou has chosen to prosecute the instant action solely on the clerk\u2019s transcript, \u201cevery presumption is in favor of the validity of the judgment and any condition of facts consistent with its validity will be presumed to have existed rather than one which will defeat it. [Citation.]\u201d (Wheelright v. County of Marin (1970) 2 Cal.3d 448, 454 [85 Cal.Rptr. 809, 467 P.2d 537]; see also Skoglie v. Crumley (1972) 26 Cal.App.3d 294, 298 [103 Cal.Rptr. 205].) Here, both Mary Lou and Lawrence testified at the hearing on the various motions. Without benefit of a reporter\u2019s transcript, however, this court is in no position to assert that the trial court, in balancing the equities presented before it, abused its discretion in making its order.\nIII\nMary Lou asserts the court erred in granting Lawrence credit for support payments which were not made in strict compliance with previous order of the court. Lawrence was ordered to make the support payments to the San Mateo Health and Welfare Department. While he did not make any of the required payments, he did give $800 directly to Mary Lou. Mary Lou argues payments made in contravention of the court\u2019s order should not be credited to Lawrence. We disagree.\nThe question whether a parent providing support contrary to the provisions of a court order should be granted credit for the same is one within the sound discretion of the trial court. (Spivey v. Furtado (1966) 242 Cal.App.2d 259, 265 [51 Cal.Rptr. 362]; see In re Marriage of Peet (1978) 84 Cal.App.3d 974, 976, 980-981 [149 Cal.Rptr. 108].) Here, there is nothing in the record to indicate Mary Lou ever objected to the direct payment of child support. (See Spivey v. Furtado, supra, 242 Cal.App.2d at p. 266.) Nor is there anything to suggest that Lawrence made such payments for the purpose of trying to gain some sort of control over his children. (Cf. ibid.) Because of the sparse record before us, this court is in no position to assert the trial court abused its discretion in granting credit to Lawrence for the payments.\nIV\nFinally, Mary Lou contends the trial court erred in \u201ccancelling\u201d child support payments which were found to have been reinstated. This assertion is misplaced.\nIn early 1975, Lawrence moved for a modification of the original order for support. Thereafter, the trial court suspended all support payments commencing March 1976. Upon its order of modification of support, the trial court ordered such payments to resume beginning September 1976. The order made no provision for reinstatement concerning those payments which were suspended.\nThe order of modification of child support was appealable as an order after final judgment. (Code Civ. Proc., \u00a7 904.1, subd. (b).) No appeal was taken from that order, however, and thus Mary Lou is in no position to assert the court erred in refusing to retroactively reinstate payments which had been ordered suspended.\nThe judgment is affirmed.\nReynoso, Acting P. J., and Carr, J., concurred.\nA petition for a rehearing was denied December 21, 1981, and the petition of appellant children for a hearing by the Supreme Court was denied February 17, 1982.\nThe children have a right to appeal from a judgment in which they claim an interest, notwithstanding that they are not parties to the action.\nHereafter, all references to rules are to the California Rules of Court unless otherwise indicated.\nThe children were minors at time of the conveyance. (Code Civ. Proc., \u00a7 352, subd. (a).)\nCode of Civil Procedure section 681 provides: \u201cThe party in whose favor judgment is given may, at any time within 10 years after the entry thereof, have a writ or order issued for the execution or enforcement of the judgment. If, after the entry of the judgment, the issuing of such writ or order is stayed or enjoined by any judgment or order of court, or by operation of law, the time during which it is so stayed or enjoined must be excluded from the computation of the 10 years within which execution or order may issue.\u201d\nAn assignment, if possible (see Dampier v. Dampier (1957) 155 Cal.App.2d 483 [318 P.2d 37]), would place them in no better position than their mother.\nCivil Code section 4703 provides: \u201cWhen a parent has the duty to provide for the support, maintenance, or education of his child and willfully fails to so provide, either parent, or the child by his guardian ad litem, may bring an action in the superior court against the errant parent for the support, maintenance, or education of the child.\u201d",
+        "type": "majority",
+        "author": "BLEASE, J."
+      }
+    ],
+    "attorneys": [
+      "Counsel",
+      "Henry S. H. Fong for Appellants.",
+      "Michael R. Farrah for Respondent."
+    ],
+    "corrections": "",
+    "head_matter": "[Civ. No. 20631.\nThird Dist.\nNov. 25, 1981.]\nIn re the Marriage of MARY LOU and LAWRENCE A. UTIGARD. LAWRENCE A. UTIGARD, Respondent, v. MARY LOU UTIGARD et al., Appellants.\nCounsel\nHenry S. H. Fong for Appellants.\nMichael R. Farrah for Respondent."
+  },
+  "file_name": "0133-01",
+  "first_page_order": 105,
+  "last_page_order": 118
+}

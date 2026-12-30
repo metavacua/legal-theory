@@ -4,4 +4,5 @@ The archive downloaded had SHA-256 d41323b72fd0f5821d9146267278ff101d0ac93787d21
 The archive's address does not always serve the same file, so each section is pinned instead: lock.tsv gives each file's SHA-256.
 Each CODE-SECTION.xml is the archive member named in lock.tsv (the section's text, in the Legislature's CAML markup), byte for byte.
 Only sections that the table marks active (ACTIVE_FLG = Y) were copied. lock.tsv also gives the table's LAW_SECTION_VERSION_ID and its history line.
-Codes: BPC Business and Professions; EDC Education; FAM Family; HSC Health and Safety; LAB Labor; PEN Penal; PROB Probate; UIC Unemployment Insurance; VEH Vehicle; WIC Welfare and Institutions.
+Codes: BPC Business and Professions; CIV Civil; CCP Civil Procedure; CONS California Constitution (article-section); CORP Corporations; EDC Education; FAM Family; GOV Government; HSC Health and Safety; LAB Labor; PEN Penal; PROB Probate; UIC Unemployment Insurance; VEH Vehicle; WIC Welfare and Institutions.
+The table gives Civil Code section 671 as "[671.]"; it is filed here as CIV-671.xml.

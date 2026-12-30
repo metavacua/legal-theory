@@ -1,0 +1,82 @@
+{
+  "id": 2318135,
+  "name": "CHRISTINA SULZBERGER v. ELIZABETH SULZBERGER and THOMAS DOBBINS, Executor of the Estate of FREDERICK SULZBERGER, Deceased",
+  "name_abbreviation": "Sulzberger v. Sulzberger",
+  "decision_date": "1875",
+  "docket_number": "No. 4169",
+  "first_page": "385",
+  "last_page": "388",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "50 Cal. 385"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal.",
+    "id": 9021,
+    "name": "Supreme Court of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "30 Cal. 567",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "43 Cal. 640",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1935267
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/43/0640-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 319,
+    "char_count": 5688,
+    "ocr_confidence": 0.454,
+    "pagerank": {
+      "raw": 6.303058151668876e-07,
+      "percentile": 0.9582535506896348
+    },
+    "sha256": "948991472010a1b7459b25a1aea3b3b1aade7a4fe80b3cc83314e484ddae8f1d",
+    "simhash": "1:277dada474a0574f",
+    "word_count": 1003
+  },
+  "last_updated": "2024-02-27T20:27:25.424557+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "CHRISTINA SULZBERGER v. ELIZABETH SULZBERGER and THOMAS DOBBINS, Executor of the Estate of FREDERICK SULZBERGER, Deceased."
+    ],
+    "opinions": [
+      {
+        "text": "By the Court:\nThe court refused to set apart a homestead to the petitioner as the widow of the deceased, on the ground that the property was the separate property of the deceased, and having been disposed of by his will, was not subject to the homestead-claim of his widow, and on the further ground that the widow, having qualified as the executrix, and being entitled, as one of the residuary devisees to a portion of the estate, cannot question the validity of the disposition made by the will. The estate was valued at more than $28,472. The will directed the sum of $10,000 to be paid to each of his two children, and devised the remainder of his property, after the payment of his debts, to his wife and their two children, share and share alike.\nThe power of testamentary disposition of property, as conferred and defined by the statute, is not paramount, but is subordinate to the authority conferred upon the Probate Court to appropriate the property for the support of the family of the testator, and for a homestead for the widow and minor child or children, as well as for the payment of the debts of the estate. A devise which clearly appeared to have been intended as in lieu of a homestsad, would present a different question from the one at bar.\nThe acceptance by the petitioner of letters testamentary, and the fact that she was, by the will, constituted one of the residuary legatees, does not tend to show that she waived her right to a homestead as prescribed by the statute.\nThe homestead is to be set apart in pursuance of the statute in force at the time when the order is made, and the interest therein which the widow and the surviving child will take, is to be determined by the same statute. (Estate of Boland, 43 Cal. 640.)\nOrder reversed and cause remanded for further proceedings.\nMr. Chief Justice Wallace did not express an opinion.",
+        "type": "majority",
+        "author": "By the Court:"
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "[No. 4169.]\nCHRISTINA SULZBERGER v. ELIZABETH SULZBERGER and THOMAS DOBBINS, Executor of the Estate of FREDERICK SULZBERGER, Deceased.\nHomestead to be Set Apart by Probate Court.\u2014The Probate Court may, after the death of the husband, set apart, out of land which had been his separate estate, a homestead for the surviving widow, notwithstanding that he had disposed of the same by will, and that the wife was one of the residuary legatees, and was nominated and qualified as executrix.\nInterest op Widow and Surviving Children in Homestead.\u2014The homestead to be set apart for the widow, by the Probate Court, is to be thus set apart in pursuance of the statute in force when the order is made, and the interest which the widow and surviving children tahe in the same is to be determined by the same statute.\nWaiver op Right to Homestead.\u2014The acceptance by the widow of letters testamentary, and the fact that she was, by the will, made a residuary legatee, do not show that she waived her right to have a homestead set apart by the Probate Court.\nAppeal from the Probate Court, County of Sutter.\nFrederick Sulzberger married Christina Sulzberger on the 1st day of September, 1870. He died on the 3d day of November, 1872, leaving one-child, Elizabeth. At the time of his death the wife was pregnant. By his will, he devised ten thousand dollars to his daughter Elizabeth, and the same amount to his posthumous child. The child was born in January, 1873, and died in April, 1873. The widow and Thomas Dobbins were named executors. Both qualified, but the widow did not act. The -will was admitted to probate in December, 1872. At the time the will was admitted to probate, the widow filed the following:\n\u201cNow comes Christina Sulzberger, surviving wife of said deceased, and saving and reserving all her legal rights as such surviving wife in and to said estate, to be hereafter claimed and presented to this court, as to the legacies and bequests contained in the will of said deceased, now on file in this court, and as to any decree, sale or distribution that may be made in said estate, waives all other objections to the form and execution of said will.\n\u201cChristina Sulzberger.\n\u201cDated December 16th, 1872.\u201d\nOn the 28th day of August, 1873, the widow filed a petition to have one hundred and sixty acres set apart to her as a homestead, out of land which had been the separate estate of the husband. The daughter Elizabeth resisted the application, and the Probate Court denied it. The widow appealed.\nThe other facts are stated in the opinion.\nC. E. Filkens, for the Appellant.\nThe court erred in its decision in denying the application of the petitioner for a homestead out of the property of the estate. She was entitled to a homestead under the express provisions of sections 1481, 1482, 1483, 1485 and 1486 of the Code of Civil Procedure.\nJ. H. Ray and H. L. Pierson, for the Respondents.\nNot only may the testator dispose of his estate as he wills, but he may withdraw it from the operation of the Probate Act. \u201cWhere the will contains specific directions as to the disposition of the testator\u2019s estate and empowers the executor to proceed in a particular mode without any reference to the mode dictated by the Probate Act, the will so far takes the place of that act, and becomes the executor\u2019s source of power and guide in the premises.\u201d (Larco v. Casaneuava, 30 Cal. 567.)\nAn examination of section one of the act concerning wills (Hittell, Sec. 7326), proves conclusively that the Legislature intended to give, and did give to the testator, the most absolute power to dispose of his estate; so much so that it was deemed necessary for the protection of creditors that the estate should be made chargeable with the payment of the testator\u2019s debts. This section is re-enacted in the code. (Civil Code, Sec. 1270.)"
+  },
+  "file_name": "0385-01",
+  "first_page_order": 399,
+  "last_page_order": 402
+}

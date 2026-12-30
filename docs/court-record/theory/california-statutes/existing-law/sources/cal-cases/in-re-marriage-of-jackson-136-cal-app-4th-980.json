@@ -1,0 +1,865 @@
+{
+  "id": 3726699,
+  "name": "In re the Marriage of DEBORAH and MICHAEL J. JACKSON. DEBORAH ROWE JACKSON, Respondent, v. MICHAEL J. JACKSON, Appellant",
+  "name_abbreviation": "Jackson v. Jackson",
+  "decision_date": "2006-02-15",
+  "docket_number": "No. B180135",
+  "first_page": "980",
+  "last_page": "998",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "136 Cal. App. 4th 980"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Cal. Ct. App.",
+    "id": 8799,
+    "name": "Court of Appeal of the State of California"
+  },
+  "jurisdiction": {
+    "id": 30,
+    "name_long": "California",
+    "name": "Cal."
+  },
+  "cites_to": [
+    {
+      "cite": "896 P.2d 171",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "41 Cal.Rptr.2d 878",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 Cal.4th 578",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1992350
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/10/0578-01"
+      ]
+    },
+    {
+      "cite": "872 P.2d 1190",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "30 Cal.Rptr.2d 265",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Cal.4th 896",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        1981831
+      ],
+      "pin_cites": [
+        {
+          "page": "911"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/7/0896-01"
+      ]
+    },
+    {
+      "cite": "17 Cal.Rptr.3d 96",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "year": 1994,
+      "opinion_index": 0
+    },
+    {
+      "cite": "121 Cal.App.4th 452",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1204700
+      ],
+      "year": 1994,
+      "pin_cites": [
+        {
+          "page": "461"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/121/0452-01"
+      ]
+    },
+    {
+      "cite": "268 Cal.Rptr. 214",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "219 Cal.App.3d 202",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4427056
+      ],
+      "pin_cites": [
+        {
+          "page": "207"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/219/0202-01"
+      ]
+    },
+    {
+      "cite": "86 Cal.Rptr.2d 209",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "73 Cal.App.4th 215",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        194266
+      ],
+      "pin_cites": [
+        {
+          "page": "226"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/73/0215-01"
+      ]
+    },
+    {
+      "cite": "117 Cal.Rptr.2d 842",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "year": 1999,
+      "opinion_index": 0
+    },
+    {
+      "cite": "96 Cal.App.4th 1183",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        987368
+      ],
+      "year": 1999,
+      "pin_cites": [
+        {
+          "page": "1192, fn. 10"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/96/1183-01"
+      ]
+    },
+    {
+      "cite": "801 P.2d 1072",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "276 Cal.Rptr. 321",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "52 Cal.3d 266",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2375462
+      ],
+      "pin_cites": [
+        {
+          "page": "274"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/52/0266-01"
+      ]
+    },
+    {
+      "cite": "90 P.3d 1209",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "year": 1990,
+      "opinion_index": 0
+    },
+    {
+      "cite": "14 Cal.Rptr.3d 50",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "year": 1990,
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.4th 49",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        493343
+      ],
+      "year": 1990,
+      "pin_cites": [
+        {
+          "page": "57"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/33/0049-01"
+      ]
+    },
+    {
+      "cite": "483 P.2d 774",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 2004,
+      "opinion_index": 0
+    },
+    {
+      "cite": "94 Cal.Rptr. 158",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 2004,
+      "opinion_index": 0
+    },
+    {
+      "cite": "4 Cal.3d 545",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        2319616
+      ],
+      "year": 2004,
+      "pin_cites": [
+        {
+          "page": "549"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/4/0545-01"
+      ]
+    },
+    {
+      "cite": "97 Cal.Rptr.2d 707",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "81 Cal.App.4th 1131",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1113212
+      ],
+      "pin_cites": [
+        {
+          "page": "1136, fn. 1"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/81/1131-01"
+      ]
+    },
+    {
+      "cite": "85 P.3d 2",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "10 Cal.Rptr.3d 205",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "32 Cal.4th 588",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        801107
+      ],
+      "pin_cites": [
+        {
+          "page": "624"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/32/0588-01"
+      ]
+    },
+    {
+      "cite": "728 P.2d 1163",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "232 Cal.Rptr. 528",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "42 Cal.3d 1051",
+      "category": "reporters:state",
+      "reporter": "Cal. 3d",
+      "case_ids": [
+        4464788
+      ],
+      "pin_cites": [
+        {
+          "page": "1069"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-3d/42/1051-01"
+      ]
+    },
+    {
+      "cite": "117 P.3d 660",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.Rptr.3d 46",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 Cal.4th 108",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        3772130
+      ],
+      "pin_cites": [
+        {
+          "page": "123"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/37/0108-01"
+      ]
+    },
+    {
+      "cite": "26 Cal.Rptr.3d 831",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "128 Cal.App.4th 262",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        54948
+      ],
+      "pin_cites": [
+        {
+          "page": "278"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/128/0262-01"
+      ]
+    },
+    {
+      "cite": "44 Cal.Rptr.2d 641",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 Cal.App.4th 388",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        4909198
+      ],
+      "pin_cites": [
+        {
+          "page": "392"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/37/0388-01"
+      ]
+    },
+    {
+      "cite": "247 Cal.Rptr. 100",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "201 Cal.App.3d 315",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        4648785
+      ],
+      "pin_cites": [
+        {
+          "page": "320"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/201/0315-01"
+      ]
+    },
+    {
+      "cite": "37 Cal.Rptr.3d 748",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "year": 1988,
+      "opinion_index": 0
+    },
+    {
+      "cite": "135 Cal.App.4th 783",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        5291268
+      ],
+      "pin_cites": [
+        {
+          "page": "791"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/135/0783-01"
+      ]
+    },
+    {
+      "cite": "284 Cal.Rptr. 18",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "232 Cal.App.3d 1239",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        6036303
+      ],
+      "pin_cites": [
+        {
+          "page": "1269"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/232/1239-01"
+      ]
+    },
+    {
+      "cite": "339 P.2d 202",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "170 Cal.App.2d 596",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 2d",
+      "case_ids": [
+        2342617
+      ],
+      "pin_cites": [
+        {
+          "page": "598"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-2d/170/0596-01"
+      ]
+    },
+    {
+      "cite": "286 Cal.Rptr. 216",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "year": 1959,
+      "opinion_index": 0
+    },
+    {
+      "cite": "234 Cal.App.3d 1773",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2337569
+      ],
+      "year": 1959,
+      "pin_cites": [
+        {
+          "page": "1778-1784"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/234/1773-01"
+      ]
+    },
+    {
+      "cite": "431 P.2d 625",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "62 Cal.Rptr. 1",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "67 Cal.2d 343",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2328487
+      ],
+      "pin_cites": [
+        {
+          "page": "346-347"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/67/0343-01"
+      ]
+    },
+    {
+      "cite": "117 P.3d 690",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "year": 1967,
+      "opinion_index": 0
+    },
+    {
+      "cite": "33 Cal.Rptr.3d 81",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "year": 1967,
+      "opinion_index": 0
+    },
+    {
+      "cite": "37 Cal.4th 156",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        3772248
+      ],
+      "year": 1967,
+      "pin_cites": [
+        {
+          "page": "166"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/37/0156-01"
+      ]
+    },
+    {
+      "cite": "926 P.2d 438",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "58 Cal.Rptr.2d 458",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "14 Cal.4th 367",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        341415
+      ],
+      "pin_cites": [
+        {
+          "page": "370-376"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/14/0367-01"
+      ]
+    },
+    {
+      "cite": "8 Cal.Rptr.2d 245",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "6 Cal.App.4th 711",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        2315353
+      ],
+      "pin_cites": [
+        {
+          "page": "718, fn. 2"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/6/0711-01"
+      ]
+    },
+    {
+      "cite": "75 Cal.Rptr.2d 285",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "64 Cal.App.4th 476",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        505070
+      ],
+      "pin_cites": [
+        {
+          "page": "482-483"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/64/0476-01"
+      ]
+    },
+    {
+      "cite": "16 Cal.Rptr.3d 754",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "year": 1998,
+      "opinion_index": 0
+    },
+    {
+      "cite": "121 Cal.App.4th 152",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        1204788
+      ],
+      "year": 1998,
+      "pin_cites": [
+        {
+          "page": "164"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/121/0152-01"
+      ]
+    },
+    {
+      "cite": "20 Cal.Rptr.2d 714",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "16 Cal.App.4th 1451",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        4381778
+      ],
+      "pin_cites": [
+        {
+          "page": "1454-1455"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/16/1451-01"
+      ]
+    },
+    {
+      "cite": "106 P.3d 958",
+      "category": "reporters:state_regional",
+      "reporter": "P.3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "25 Cal.Rptr.3d 298",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 3d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "35 Cal.4th 180",
+      "category": "reporters:state",
+      "reporter": "Cal. 4th",
+      "case_ids": [
+        873227
+      ],
+      "pin_cites": [
+        {
+          "page": "196"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-4th/35/0180-01"
+      ]
+    },
+    {
+      "cite": "109 P.2d 942",
+      "category": "reporters:state_regional",
+      "reporter": "P.2d",
+      "year": 2005,
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 Cal.2d 280",
+      "category": "reporters:state",
+      "reporter": "Cal. 2d",
+      "case_ids": [
+        2205571
+      ],
+      "year": 2005,
+      "pin_cites": [
+        {
+          "page": "288"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-2d/17/0280-01"
+      ]
+    },
+    {
+      "cite": "59 Cal.Rptr.2d 905",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr. 2d",
+      "opinion_index": 0
+    },
+    {
+      "cite": "51 Cal.App.4th 1642",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 4th",
+      "case_ids": [
+        892432
+      ],
+      "pin_cites": [
+        {
+          "page": "1647-1648"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-4th/51/1642-01"
+      ]
+    },
+    {
+      "cite": "230 Cal.Rptr. 203",
+      "category": "reporters:state",
+      "reporter": "Cal. Rptr.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "185 Cal.App.3d 1020",
+      "category": "reporters:state",
+      "reporter": "Cal. App. 3d",
+      "case_ids": [
+        2183816
+      ],
+      "weight": 3,
+      "pin_cites": [
+        {
+          "page": "1026"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal-app-3d/185/1020-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1497,
+    "char_count": 42284,
+    "ocr_confidence": 0.911,
+    "pagerank": {
+      "raw": 1.0355022541792236e-07,
+      "percentile": 0.549298047878467
+    },
+    "sha256": "aabee9dc4cbac8bbf80fe3a048b1fbcedbcbbed81fbfe9f6e2e4f2fa442878d8",
+    "simhash": "1:c9fddea67306de33",
+    "word_count": 6832
+  },
+  "last_updated": "2024-02-27T20:16:16.385840+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [],
+    "parties": [
+      "In re the Marriage of DEBORAH and MICHAEL J. JACKSON. DEBORAH ROWE JACKSON, Respondent, v. MICHAEL J. JACKSON, Appellant."
+    ],
+    "opinions": [
+      {
+        "text": "Opinion\nPERLUSS, P. J.\nThe trial court in October 2001 granted the motion of Deborah Rowe Jackson to terminate her own parental rights to her two children, Michael Joseph Jackson, Jr., and Paris Michael Katherine Jackson, giving sole responsibility for the two children to their father, Michael J. Jackson. In April 2004 the trial court declared the October 2001 termination order void and in October 2004 denied Michael\u2019s motion to vacate that part of the April 2004 order declaring the earlier termination of parental rights void. Michael appeals, contending the trial court properly terminated Deborah\u2019s parental rights in 2001. We affirm.\nFACTUAL AND PROCEDURAL BACKGROUND\n1. Termination of Deborah\u2019s Parental Rights\nIn October 1999 Deborah and Michael, married at the time, entered into a stipulation for judgment providing Michael would have sole legal and physical custody of their two children, Michael, Jr., and Paris; Deborah was granted visitation rights. Deborah and Michael\u2019s marriage was dissolved in April 2000. Approximately six months later Deborah decided to stop visiting the children because, according to her, the visitation \u201cwas not working out for various reasons.\u201d Deborah agreed to a modification of the earlier child custody judgment, relinquishing her visitation rights.\nIn October 2001 Deborah filed a motion to terminate her parental rights. Deborah\u2019s declaration in support of her motion stated, \u201cMICHAEL has been a wonderful father to the children and I do not wish to share parenting responsibilities with MICHAEL because he is doing so well without me. HQ ... I want to forever give up any and all rights pertaining to the children because I believe that by doing so, it is in the children\u2019s best interests.\u201d Deborah also stated she fully understood the implications of relinquishing her parental rights.\nAt the hearing on Deborah\u2019s motion, which Michael did not attend, Michael\u2019s counsel stated Michael did not oppose Deborah\u2019s motion and counsel was there \u201cto facilitate a record that will allow the motion to be not only granted but enforceable.\u201d Deborah was examined under oath by her counsel, as well as by Michael\u2019s counsel, to ensure she in fact wanted her parental rights terminated and fully understood the consequences of her action. The court granted Deborah\u2019s motion, finding that, \u201c[Deborah] has left the minor children in [Michael\u2019s] exclusive custody for a period in excess of one year. During such period, [Deborah] has not communicated with the children. [Deborah] believes that it is in the best interest of the minor children that her parental rights be terminated.. . . [f] . . . Based on [Deborah\u2019s] belief that it is in the best interest of the minor children that they remain in [Michael\u2019s] exclusive custody without contact by [Deborah], the Court finds that there is clear and convincing evidence to terminate [Deborah\u2019s] parental rights pursuant to Family Code \u00a7 7822(b).\u201d\n2. Deborah\u2019s Ex Parte Application for an Order to Show Cause for Modification of Among Other Things, Child Custody and Child Support\nMore than two years after Deborah\u2019s motion to terminate her parental rights had been granted, she filed an ex parte application for an order to show cause seeking, among other things, temporary exclusive custody of the children pending completion of a psychiatric evaluation to assist in determining what permanent custody would be in the best interest of the children. The application stated Deborah now sought temporary custody because of concerns arising from Michael\u2019s criminal prosecution and press reports Michael had associated with the Nation of Islam, whose members Deborah believed do \u201cnot like Jews.\u201d Because she is Jewish, Deborah feared the children might be mistreated if Michael continued his association with the Nation of Islam. Michael opposed Deborah\u2019s ex parte application in part on the ground Deborah lacked standing to request the court make any orders regarding the children because the court had previously terminated her parental rights\nAfter several rounds of extensive briefing on a myriad of legal theories and following oral argument, the court on April 2, 2004 granted in part and denied in part Deborah\u2019s ex parte application. The court found its earlier order terminating Deborah\u2019s parental rights (the termination order) void because it had failed to order an investigation or consider appointment of counsel for the children, as required by Family Code sections 7850 and 7861. However, the court found there was no basis at that time to permit Deborah visitation or contact with the children. The court also ruled Deborah\u2019s request for psychiatric evaluation was not an emergency warranting ex parte relief but could be renewed through a properly noticed motion.\n3. Michael\u2019s Motion to Vacate the Portion of the Court\u2019s Order Declaring the Termination Order Void\nOn September 16, 2004, after retaining new counsel, Michael moved to vacate that portion of the court\u2019s April 2, 2004 order declaring the termination order void on the ground the order was final and could not be directly or collaterally attacked. In response Deborah argued a void order could be collaterally attacked at any time. Relying on In re Marriage of Goodarzirad (1986) 185 Cal.App.3d 1020, 1026 [230 Cal.Rptr. 203] (Goodarzirad) (\u201cstipulations between parents involving the minor children which attempt to divest the court of jurisdiction are void\u201d), Deborah asserted for the first time the termination order was void because it had been impermissibly based on Michael\u2019s and her stipulation to terminate her parental rights.\nThe court denied Michael\u2019s motion to vacate, finding that, even though Michael had not stipulated in writing to the termination of Deborah\u2019s parental rights, the termination proceeding \u201cwas the functional equivalent of a stipulated proceeding/stipulated agreement between the parties\u201d and as such void under Goodarzirad. Notwithstanding its own statement in October 2001 that termination was in the best interest of the children, the court found in fact no best-interest inquiry had been made by the court at that time. The court explained, \u201cNot a single thing was done to enlighten the trier of fact as to the best interests of the children. The children\u2019s interests were not brought forth through any of the means that our codes provide. And [Goodarzirad] stands for the proposition that parties cannot by themselves stipulate to termination of parental rights. If there ever was a case where the parties stipulated to the termination of parent rights and nothing further was done, this was such a case.\u201d\nCONTENTIONS\nMichael contends (1) he did not stipulate to the termination of Deborah\u2019s parental rights and the termination order is therefore not void or otherwise subject to collateral attack; and (2) the failure of the court to follow proper procedures in conducting the inquiry into termination was invited error and, in any event, harmless.\nDISCUSSION\n1. The Trial Court Had Jurisdiction to Decide Deborah\u2019s Collateral Attack on the October 2001 Judgment Terminating Her Parental Rights\nDeborah contends, because the trial court acted in excess of its jurisdiction in entering the October 2001 termination order, that order is void and properly subject to collateral attack. Although collateral attacks on judgments are disfavored (see, e.g., Robert J. v. Leslie M. (1997) 51 Cal.App.4th 1642, 1647-1648 [59 Cal.Rptr.2d 905]), in some cases, if the court has awarded relief to one of the parties the law declares cannot be granted, as Deborah contends occurred here, that judgment may be collaterally attacked.\nLack of jurisdiction in the \u201cmost fundamental or strict sense means an entire absence of power to hear or determine the case, an absence of authority over the subject matter or the parties. [Citation.]\u201d (Abelleira v. District Court of Appeal (1941) 17 Cal.2d 280, 288 [109 P.2d 942]; Varian Medical Systems, Inc. v. Delfino (2005) 35 Cal.4th 180, 196 [25 Cal.Rptr.3d 298, 106 P.3d 958] [\u201cin the absence of subject matter jurisdiction, a trial court has no power \u2018to hear or determine [the] case.\u2019 [Citation.] And any judgment or order rendered by a court lacking subject matter jurisdiction is \u2018void on its face . . . .\u2019 [Citation.]\u201d].) In a broader sense, lack of jurisdiction also exists when a court \u201cmake[s] orders which are not authorized by statute.\u201d (Polin v. Cosio (1993) 16 Cal.App.4th 1451, 1454-1455 [20 Cal.Rptr.2d 714].) \u201c \u2018[I]t seems well settled . . . that when a statute authorizes prescribed procedure, and the court acts contrary to the authority thus conferred, it has exceeded its jurisdiction ....\u2019\u201d (Abelleira, at p. 290; see Polin, at pp. 1455-1457 [judgment awarding custody exceeded statutory authority]; Goodarzirad, supra, 185 Cal.App.3d at pp. 1024-1027 [stipulated judgment to terminate paternity was void and subject to collateral attack].)\nIf the trial court has subject matter jurisdiction to hear or determine a case and personal jurisdiction over the parties, an order or judgment rendered in excess of the court\u2019s jurisdiction, such as by its failure to follow fundamental procedures prescribed by statute, remains valid but voidable. (Neumann v. Melgar (2004) 121 Cal.App.4th 152, 164 [16 Cal.Rptr.3d 754]; In re Andres G. (1998) 64 Cal.App.4th 476, 482-483 [75 Cal.Rptr.2d 285].) A stipulated judgment or other order in excess of the court\u2019s jurisdiction may not be collaterally attacked absent unusual circumstances or compelling policy considerations, (In re Marriage of Hinman (1992) 6 Cal.App.4th 711, 718, fn. 2 [8 Cal.Rptr.2d 245].) Thus, appellate courts have repeatedly allowed acts in excess of jurisdiction to stand when the acts were beneficial to all parties and did not violate public policy (In re Andres G., at p. 482; see, e.g., Cowan v. Superior Court (1996) 14 Cal.4th 367, 370-376 [58 Cal.Rptr.2d 458, 926 P.2d 438] [trial court allowed defendant to plead guilty to a time-barred lesser included offense]) or when allowing objection would countenance a wholly unacceptable trifling with the courts. (See, e.g., Kristine H. v. Lisa R. (2005) 37 Cal.4th 156, 166 [33 Cal.Rptr.3d 81, 117 P.3d 690]; In re Griffin (1967) 67 Cal.2d 343, 346-347 [62 Cal.Rptr. 1, 431 P.2d 625] [trial court as a result of defendant\u2019s actions revoked probation after expiration of probation period].) On the other hand, appellate courts have voided acts in excess of jurisdiction when the irregularity was too great or when the act violated a comprehensive statutory scheme or offended public policy. (Goodarzirad, supra, 185 Cal.App.3d at pp. 1024-1027 [stipulation of parties to deprive court of authority to modify child custody and visitation orders in dissolution proceeding]; People v. Mendez (1991) 234 Cal.App.3d 1773, 1778-1784 [286 Cal.Rptr. 216] [reducing felony conviction to misdemeanor and sealing conviction record]; People v. Blakeman (1959) 170 Cal.App.2d 596, 598 [339 P.2d 202] [banishment as condition of probation].) Whether the voidable order is enforced depends, in large part, on the degree of the procedural irregularity and whether the court\u2019s act violated a comprehensive statutory scheme or offended public policy. (In re Andres G., at p. 483; Adoption of Matthew B. (1991) 232 Cal.App.3d 1239, 1269 [284 Cal.Rptr. 18].)\nAs we discuss below, the termination order exceeded the trial court\u2019s jurisdiction and contravenes \u201cthe public policy favoring that a child has two parents rather than one.\u201d (Kristine H. v. Lisa R., supra, 37 Cal.4th at p. 166.) Accordingly, Deborah\u2019s collateral attack on that order is not precluded.\n2. The Termination Order Was Impermissibly Based on the Parties\u2019 Agreement to Terminate Deborah\u2019s Parental Rights\nA court cannot enter a judgment terminating parental rights based solely upon the parties\u2019 stipulation that the child\u2019s mother or father relinquishes those rights. (Kristine M. v. David P. (2006) 135 Cal.App.4th 783, 791 [37 Cal.Rptr.3d 748] [\u201cthe public policies favoring creation of a father-child relationship as a source of emotional and financial support . . . trump any policy that would favor private ordering of parenthood after the birth of a child\u201d]; Goodarzirad, supra, 185 Cal.App.3d at p. 1026; In re Matthew S. (1988) 201 Cal.App.3d 315, 320 [247 Cal.Rptr. 100].)\nIn Goodarzirad the trial court approved a stipulation in a divorce proceeding in which the husband relinquished his custody and visitation rights in return for the wife\u2019s waiver of her right to collect all child support, both delinquent amounts currently due and any future support. (Goodarzirad, supra, 185 Cal.App.3d at pp. 1023-1024.) After the trial court denied the husband\u2019s subsequent motion to vacate the judgment terminating his parental rights, the Court of Appeal reversed, holding the stipulation attempted to divest the court of jurisdiction over the parties\u2019 minor children and was, therefore, void on public policy grounds. (Id. at pp. 1026-1027.) \u201c \u2018This continuing jurisdiction is vested in the court, and is to be exercised, in the interests of children. It is their right to have the court hear and determine all matters which concern their welfare and they cannot be deprived of this right by any agreement of their parents. The welfare of children is of interest to the state. The Legislature has fixed the period within which such powers may be exercised by the courts as that of the minority of the children, and it is not within the power of the court to fix a shorter period. In every decree of divorce which has provisions respecting the custody and support of children the law becomes a part thereof and the decree is subject to the further order of the court, whether or not it is so stated. . . .\u2019 [Citation.] [][] \u2018While parents have a right to contract with each other as to the custody and control of their offspring and to stipulate away their respective parental rights [citation], this right so to stipulate is subject to the control of the court in which the matter affecting the child is pending, and the court is not required to award the custody in conformity with such stipulation.\u2019 [Citation.] \u2018Where the welfare of children is involved as in divorce cases, parents cannot by contract so bind themselves as to foreclose the court from an inquiry as to what that welfare requires.\u2019 \u201d (Id. at p. 1027; accord, Kristine M. v. David P., supra, 135 Cal.App.4th at p. 789 [\u201cThe [Uniform Parentage Act] protects the child\u2019s right to establish paternity and obtain support irrespective of the parent\u2019s intent to foreclose that right.\u201d]; see also In re Marriage of Lambe & Meehan (1995) 37 Cal.App.4th 388, 392 [44 Cal.Rptr.2d 641] [Goodarzirad and similar cases \u201cconvince us that the policy underlying stipulations involving minor children must be extended to adult indigent children\u201d].)\nMichael contends the public policy underlying Goodarzirad is inapplicable in this case because he did not stipulate to terminate Deborah\u2019s parental rights: He did not sign any document agreeing to the termination; he did not attend the hearing on Deborah\u2019s motion to terminate; and he did not have any advance notice Deborah intended to move to terminate her parental rights. Thus, Michael argues, there is no basis for the court\u2019s finding the termination hearing \u201cwas the functional equivalent of a stipulated proceeding/stipulated agreement between the parties.\u201d\nSubstantial evidence supports the court\u2019s finding the termination hearing was a stipulated proceeding. \u201c \u2018A stipulation is \u201c[a]n agreement between opposing counsel . . . ordinarily entered into for the purpose of avoiding delay, trouble, or expense in the conduct of the action,\u201d [citation] and serves \u201cto obviate need for proof or to narrow [the] range of litigable issues\u201d [citation]\u2019 [Citation.] \u201cA stipulation in proper form is binding upon the parties if it is within the authority of the attorneys.\u201d \u2019 \u201d (Mileikowsky v. Tenet Healthsystem (2005) 128 Cal.App.4th 262, 278 [26 Cal.Rptr.3d 831].) Although Michael did not attend the proceeding, clearly he was aware in advance of the October 17, 2001 hearing date that Deborah sought to terminate her parental rights, he agreed with her decision and he authorized his counsel to attend the hearing and ensure the enforceability of the termination order. At the outset of the hearing Michael\u2019s counsel stated, \u201cWe have not filed any opposition or paperwork. We do not oppose it. And I\u2019m here to facilitate a record that will allow the motion to be not only granted but enforceable.\u201d In fact, Michael\u2019s counsel examined Deborah at the hearing on her motion, testing her resolve to terminate her rights. And significantly, when the court announced its findings, it characterized the hearing as a \u201cstipulated proceeding.\u201d Although Michael\u2019s counsel may not have realized the import of the court\u2019s characterization, he did not object it was inaccurate.\nAdditionally, the same highly experienced retired superior court judge who had granted Deborah\u2019s motion to terminate in October 2001 heard Deborah\u2019s ex parte application in April 2004 and Michael\u2019s October 2004 motion to vacate. That judge was familiar with the history between the parties and fully understood the factual context in which the court had approved the parties\u2019 agreement. At the hearing on Michael\u2019s motion to vacate, the court explained, \u201cIt was an arranged deal from the beginning. The terms of the deal were in flux. They changed. Part of what was happening was that they were changed in a way that Ms. Rowe didn\u2019t like. This was not mom and dad saying, \u2018Hey, let\u2019s have a family that we\u2019re going to raise.\u2019 When you start with an understanding of what went on between Ms. Rowe and Mr. Jackson, you then see what progressed to the October 2001 hearing, and what progressed to the October 2001 hearing was what I would have to find factually was a deemed stipulated hearing, and I do so find. . . . There was never a question in this judge\u2019s mind, in my mind, that I was going to have to make a factual decision based upon any evidence that would be produced at that hearing. There was never a question in my mind that I was going to have to take notes so that I could make sure that I found the right facts in order to support a decision. It was a preordained hearing. The ruling was preordained. How much of this had been worked out by [counsel] in advance, ... I don\u2019t know. I have no idea that is based in fact. I have a good idea based in reality and based in common sense, but I certainly can\u2019t say I have any hard evidence to support it. But there was never a single suspicion that this hearing was going to be anything other than what you might call a gimme. Ms. Rowe was going to come in. She was going to recite the things that she had to recite. [Michael\u2019s counsel], representing bis client, made sure that everything he thought had to be there was going to be there. He didn\u2019t examine her in the sense of trying to have the court come up with a finding contrary to what Ms. Rowe wanted. They were both after the same thing. Ms. Rowe was there seeking termination, and Mr. Jackson was there seeking termination. There is no question about it. So I have to agree with [Ms. Rowe] that this was for all purposes a stipulated hearing, that this was a hearing based upon an agreement of the parties . . . that Ms. Rowe\u2019s parental rights would be terminated, and we did it in a manner that was inconsistent with the law.\u201d\nSubstantial evidence supports the court\u2019s finding, \u201cIf there ever was a case where the parties stipulated to the termination of parental rights and nothing further was done, this was such a case.\u201d\nEven if Michael were correct, however, and he did not effectively stipulate with Deborah for the termination of her parental rights, the result would be no different if, based solely on Deborah\u2019s uncontested motion to terminate her parental rights, the trial court had granted the requested termination without first ordering an investigation of the children\u2019s circumstances by the Department of Children and Family Services or other appropriate agency as required by Family Code section 7850; considering appointment of counsel for the children pursuant to Family Code section 7861; and actually considering the long-term interest of the children involved. (See Kristine M. v. David P., supra, 135 Cal.App.4th at p. 791 [\u201cit is only under specified circumstances, and upon specific findings that include the interests of the child, that a court has authority to terminate parental rights\u201d]; Neumann v. Melgar, supra, 121 Cal.App.4th at p. 162 [\u201cStatutes authorizing an action to free a child from parental custody and control are intended foremost to protect the child.\u201d]; see Fam. Code, \u00a7\u00a7 7800 [\u201cThe purpose of this part is to serve the welfare and best interest of a child by providing the stability and security of an adoptive home when those conditions are otherwise missing from the child\u2019s life.\u201d], 7801 [\u201cThis part shall be liberally construed to serve and protect the interests and welfare of the child.\u201d].)\nThe fundamental problem in Goodarzirad, supra, 185 Cal.App.3d 1020, was not simply that the trial court had entered an order based on the parties\u2019 agreement, but that it did so without itself evaluating what would serve the best interest and welfare of the parties\u2019 minor children. (Id. at pp. 1026, 1029 [\u201c[Former] Civil Code sections 232 et seq. contain very precise criteria and procedures which must be followed before parental custody and control can be terminated. It is clear that the Legislature wanted these specific procedures followed without deviation from the statutory scheme.\u201d; \u201cThe foremost interest in termination proceedings is to serve and protect the welfare and interests of the child. [Citation.] The fundamental rights of the parent and child should not be allowed to be tampered with by a confession of judgment which removes all determinations surrounding the propriety of the action.\u201d].) Indeed, should a mother and father stipulate to terminate one or both parents\u2019 rights, if the court follows all the procedures mandated by the Family Code, orders an independent investigation and then bases its findings of best interest and the order of termination on the investigator\u2019s report and other evidence presented at the hearing, it would be difficult to argue either considerations of policy or the analysis or holding of Goodarzirad authorizes a collateral attack on the court\u2019s judgment. Simply put, it is the court\u2019s total abdication of its responsibilities, not the mere fact that the parties agree, that makes a stipulated judgment to terminate parental rights invalid.\n3. Deborah\u2019s Challenge to the October 2001 Termination Order Is Not Barred by Judicial Estoppel\nThe doctrine of judicial estoppel has frequently been invoked to bar a party from contesting the validity of a judgment procured by that party. (Kristine H. v. Lisa R., supra, 37 Cal.4th at p. 162; see In re Griffin, supra, 61 Cal.2d at p. 347.) Whether estoppel will actually be applied depends on the significance of the procedural irregularities, whether the court\u2019s act violated a comprehensive statutory scheme and considerations of public policy. (Neumann v. Melgar, supra, 121 Cal.App.4th at p. 164; Adoption of Matthew B., supra, 232 Cal.App.3d at p. 1269.) We agree with Michael that Deborah\u2019s actions \u201c \u2018 \u201ctrifle with the courts\u201d \u2019 \u201d and to a limited extent also contravene public policy favoring speedy determinations of parentage and \u201cthe finality of paternity judgments.\u201d (See Adoption of Matthew B., at p. 1269.) Nonetheless, compelling policy considerations militate against applying judicial estoppel here. (Ibid.) As explained by the Goodarzirad court, \u201cThe entire scheme underlying custody decrees is that primary consideration must be given to the welfare of children. [Citation.] The ultimate aim of the court is to serve the best interests and welfare of the minor children. [Citation.] Based on these strong public policy reasons, stipulations between parents involving the minor children which attempt to divest the court of jurisdiction are void and the doctrine of judicial estoppel does not apply.\u201d (Goodarzirad, supra, 185 Cal.App.3d at p. 1026; see Neumann, at p. 164 [refusing to apply principles of waiver or estoppel when trial court ignored procedural protections provided in Fam. Code, \u00a7 7800 et seq., which were \u201call calculated to promote the best interests of the affected children\u201d].)\nA central factor in determining whether to apply judicial estoppel to preclude a party from challenging an order based on an agreement determining parentage is whether the agreed-to order promotes or undermines this state\u2019s public policy \u201cfavoring that a child has two parents rather than one.\u201d (Kristine H. v. Lisa R., supra, 37 Cal.4th at p. 166; see also Elisa B v. Superior Court (2005) 37 Cal.4th 108, 123 [33 Cal.Rptr.3d 46, 117 P.3d 660] [\u201cBy recognizing the value of determining paternity, the Legislature implicitly recognized the value of having two parents, rather than one, as a source of both emotional and financial support, especially when the obligation to support the child would otherwise fall to the public.\u201d]; Fam. Code, \u00a7 3020, subd. (b) [public policy of California is \u201cto assure that children have frequent and continuing contact with both parents after the parents have separated or dissolved their marriage, or ended their relationship . . . except where the contact would not be in the best interest of the child\u201d].) Thus, in Goodarzirad, supra, 185 Cal.App.3d at pages 1026 to 1027, the stipulated judgment at issue would have deprived the child of one of his two parents; the Court of Appeal held judicial estoppel did not bar the husband\u2019s successful challenge to that order although he had previously agreed to it. In Kristine H. v. Lisa R., supra, at page 166, in contrast, the Supreme Court held the biological mother of a child was estopped from attacking the validity of a two-year-old stipulated judgment declaring that she and her lesbian partner were file joint legal parents of the child, which would have deprived the child of one of her two parents following the couple\u2019s separation.\nSimilarly, in Adoption of Matthew B., supra, 232 Cal.App.3d at page 1269, the estoppel doctrine was applied to preclude a party (a surrogate) to a stipulated judgment of paternity, which had assured the child had two parents, from challenging the validity of the judgment. And in In re Marriage of Hinman, supra, 6 Cal.App.4th at page 716, judicial estoppel was invoked to prevent a wife from attacking the validity of a judgment to which she had stipulated as part of dissolution proceedings in which she had listed five minor children of the marriage, including two children who had been bom prior to the marriage and had been fathered by the wife\u2019s former husband. The parties had stipulated wife and husband would share joint physical and legal custody of all five children, and a judgment was entered. The wife\u2019s subsequent attempt to deprive the husband of all custody over the two children fathered by her former husband, based on the argument the stipulated judgment was in excess of the court\u2019s jurisdiction because the husband had no biological connection to the children, was rejected as barred by judicial estoppel: \u201cHaving initially invoked the court\u2019s power to determine custody, [the wife] then stipulated to a judgment giving [the husband] joint custody. A party who participates in or consents to a judgment which otherwise would be beyond the court\u2019s authority is precluded from attacking it collaterally, absent exceptional circumstances. [Citations.]\u201d (Ibid:, see also Kristine M. v. David P., supra, 135 Cal.App.4th at p. 791 [public policy favors creation of father-child relationship, as well as mother-child relationship, \u201cas a source of emotional and financial support\u201d].)\n\u201cIn this case, as in any other child custody or paternity matter, the \u2018ends of justice\u2019 are served when we fulfill our obligation to protect the best interests of the child.\u201d (Robert J. v. Leslie M., supra, 51 Cal.App.4th at p. 1647 [doctrine of res judicata barred father\u2019s action against child\u2019s mother seeking declaration of father\u2019s nonpaternity notwithstanding father had stipulated to paternity].) Regardless of how objectionable it may be for Deborah to invoke the jurisdiction of the court, obtain the precise relief she requested, and now seek to reverse that action by claiming the court failed to inquire into the best interest of her children, the fact remains the trial court has candidly acknowledged it relied entirely on Deborah\u2019s now-recanted declaration and did not inquire on its own into the children\u2019s best interest when it entered its order permanently depriving the children of one of their two parents.\n4. Because the Court Acted in Excess of its Jurisdiction in Entering the Termination Order, the Harmless Error Doctrine Is Inapplicable\nMichael\u2019s final argument, based in substantial part on comments made by the trial court at the hearing on Deborah\u2019s ex parte application, is that the court\u2019s failure to comply with the procedural requirements of the Family Code in October 2001 was at most harmless error because it is unlikely the court would have denied Deborah\u2019s request for termination of her parental rights even if it had ordered an independent investigation or considered appointment of counsel for the children. It is generally true the existence of procedural error alone, even in a termination proceeding, is insufficient to set aside an order or judgment; the party challenging the order or judgment must also demonstrate the error was prejudicial, that is, that it is reasonably probable a result more favorable to that party would have been reached in the absence of the error. (Code Civ. Proc., \u00a7 475; In re Marriage of Goddard, supra, 33 Cal.4th at p. 56 [\u201cthe presumption in the California Constitution is that . . . . any error as to any matter of procedure,\u2019 is subject to harmless error analysis and must have resulted in a \u2018miscarriage of justice\u2019 in order for the judgment to be set aside\u201d]; see generally Pool v. City of Oakland (1986) 42 Cal.3d 1051, 1069 [232 Cal.Rptr. 528, 728 P.2d 1163].)\nThis general rule, however, is inapplicable if the trial court has acted in excess of its jurisdiction in granting the relief being challenged: If jurisdictional error has occurred, the resulting judgment or order is \u201cvoidable and reversible on appeal even where, as here, it is clear from the record [that no prejudice resulted].\u201d (In re Marriage of Goddard, supra, 33 Cal.4th at p. 54; see In re Jesusa V. (2004) 32 Cal.4th 588, 624 [10 Cal.Rptr.3d 205, 85 P.3d 2] [\u201cWe typically apply a harmless-error analysis when a statutory mandate is disobeyed except in a narrow category of circumstances when we deem the error reversible per se.\u201d].) Because the trial court\u2019s October 2001 termination order was an act in excess of its jurisdiction\u2014that is, an act in violation of a clear restriction or limitation on the court\u2019s power to act and not merely an error of law (see In re Marriage of Goddard, at p. 57)\u2014the termination order was properly voided without further inquiry into possible prejudice suffered by Deborah or the minor children affected by it.\nDISPOSITION\nThe portion of the April 2, 2004 order invalidating the October 2001 termination of Deborah Rowe Jackson\u2019s parental rights and the October 21, 2004 order denying the motion to vacate the April 12, 2004 order are affirmed. Deborah Rowe Jackson is to recover her costs on appeal.\nJohnson, J., and Woods, J., concurred.\nAppellant\u2019s petition for review by the Supreme Court was denied May 24, 2006, S142191. George, C. J., did not participate therein.\nBecause Deborah and Michael Jackson share the same last name, we refer to them by their first names not out of disrespect but to avoid confusion. (Rubenstein v. Rubenstein (2000) 81 Cal.App.4th 1131, 1136, fn. 1 [97 Cal.Rptr.2d 707].)\nAll trial court proceedings in this matter were held, pursuant to stipulation, before a retired judge. (See Cal. Const., art. VI, \u00a7 21.)\nIn what now appears to be prescience, Michael\u2019s counsel asked Deborah, \u201cHave you given any thought to somewhere down the road in the future the possibility that you may come across an article or read something about Michael that may cause you to believe that he is not as good a parent as you presently feel he is . . . .\u201d \u201cIf that were to happen, do you understand that regardless of the truth of that article or the concern that you may have at that point in time, there would be nothing that you would have the right to do because if the court terminates your parental right, you can\u2019t come back and say, \u2018Now I want to be a parent.\u2019 \u201d Deborah responded she had thought about that and, \u201cI don\u2019t think he\u2019s capable of being a bad father. He loves his children too much. So, no, . . . if something came up where he couldn\u2019t be a father, I know that he would find someone who would help him to do what he couldn\u2019t do if he were to fall ill. I know he would find a good care taker to help him with the children.\u201d\nDeborah\u2019s ex parte application failed to mention her parental rights had been terminated. In response to Michael\u2019s identification of this significant omission, Deborah contended, \u201cI did not intend to deceive the court with respect to the Parental Termination documents. I truly could not recall if that matter was ever before the court.\u201d Similarly, her counsel asserted, \u201cI could not recall whether or not [Deborah] had actually terminated her parental rights.\u201d\nBoth the April 2004 order granting Deborah\u2019s motion to set aside the October 2001 termination order and the October 2004 order denying Michael\u2019s motion to vacate the set aside order, entered in the family law proceeding subsequent to the judgment of dissolution, are properly appealable as postjudgment orders. (Code Civ. Proc., \u00a7 904.1, subd. (a)(2).)\n\u201c \u2018Not every violation of a statute constitutes excess of jurisdiction on the part of a court. The doctrine relied upon by petitioners applies only where the clear purpose of the statute is to restrict or limit the power of the court to act and where the effective enforcement of such restrictions requires the use of the extraordinary writs of certiorari or prohibition. Where, as here, the statute does not restrict the power of the court but merely sets up a condition precedent to the establishment of plaintiff\u2019s cause of action, we think the violation of the statutory provision constitutes an error of law rather than excess of jurisdiction.\u2019 [Citation.]\u201d (County of Santa Clara v. Superior Court (1971) 4 Cal.3d 545, 549 [94 Cal.Rptr. 158, 483 P.2d 774]; accord, In re Marriage of Goddard (2004) 33 Cal.4th 49, 57 [14 Cal.Rptr.3d 50, 90 P.3d 1209] [quoting County of Santa Clara, at p. 549]; see Poster v. Southern Cal. Rapid Transit Dist. (1990) 52 Cal.3d 266, 274 [276 Cal.Rptr. 321, 801 P.2d 1072] [\u201c \u2018Atypical misuse of the term \u201cjurisdictional\u201d is to treat it as synonymous with \u201cmandatory.\u201d There are many time provisions, e.g., in procedural rules, which are not directory but mandatory; these are binding, and parties must comply with them to avoid default or other penalty. But ffailure to comply does not render the proceeding void . . . .\u2019 [Citation.]\u201d].)\nAt oral argument Deborah\u2019s newly retained counsel suggested the trial court hearing the parties\u2019 family law case in fact lacked subject matter jurisdiction to terminate Deborah\u2019s parental rights, in effect arguing such an order may be entered only in a separate proceeding initiated by a petition under Family Code section 7840 et seq. Because it appears no formal judgment had been entered following the October 2001 termination order as required by Family Code section 7894, Deborah\u2019s counsel also argued the termination order was not final and therefore remained subject to modification by the trial court whether or not it was void or voidable. In light of our affirmance of the trial court\u2019s order of April 2, 2004 invalidating the October 2001 termination of Deborah\u2019s parental rights, as a practical matter neither of these arguments would lead to a different result. Accordingly, although we understand why these arguments were raised for the first time at oral argument, we decline to consider them. (See Trabuco Highlands Community Assn. v. Head (2002) 96 Cal.App.4th 1183, 1192, fn. 10 [117 Cal.Rptr.2d 842] [court need not consider issue raised at oral argument if inadequately raised in briefs]; Sunset Drive Corp. v. City of Redlands (1999) 73 Cal.App.4th 215, 226 [86 Cal.Rptr.2d 209] [same].)\nTrial court findings in support of a judgment terminating parental rights under Family Code section 7800 et seq. are subject to substantial evidence review on appeal (In re Nanette M. (1990) 219 Cal.App.3d 202, 207 [268 Cal.Rptr. 214]), as are virtually all factual disputes resolved by the trial court. (See SFPP v. Burlington Northern & Santa Fe Ry. Co. (2004) 121 Cal.App.4th 452, 461 [17 Cal.Rptr.3d 96] [\u201cGenerally, appellate courts . . . apply the substantial evidence standard to a superior court\u2019s findings of fact.\u201d], fn. omitted; In re Marriage of Assemi (1994) 7 Cal.4th 896, 911 [30 Cal.Rptr.2d 265, 872 P.2d 1190] [standard of review governing ruling upon Civil Procedure \u00a7 664.6 motion for entry of judgment enforcing a settlement agreement and determination whether parties entered into a binding settlement of all or part of case is whether ruling supported by substantial evidence].) Accordingly, although Deborah\u2019s ex parte application for an order to show cause to modify custody and Michael\u2019s motion to vacate were not proceedings under Family Code section 7800, we apply the substantial evidence standard of review to the trial court\u2019s factual findings.\nDeborah\u2019s ex parte application was served on Michael\u2019s counsel by messenger on October 10, 2001.\nMichael\u2019s reliance on Levy v. Superior Court (1995) 10 Cal.4th 578 [41 Cal.Rptr.2d 878, 896 P.2d 171] for the proposition that he, not his attorney, must have personally stipulated\u2014 either orally before the court or in writing\u2014to something as important and conclusive as the termination of Deborah\u2019s parental rights is misplaced. In Levy the court held a litigant must personally sign a written stipulation for settlement of a case to create a settlement enforceable under Civil Procedure Code section 664.6, which provides, \u201c \u2018If parties to pending litigation stipulate, in writing or orally before the court, for settlement of the case, or part thereof, the court, upon motion, may enter judgment pursuant to the terms of the settlement.\u2019 \u201d (Levy, at p. 580.) The court\u2019s conclusion was based not only on the \u201csubstantial right of the litigants themselves\u201d implicated by a decision to end litigation but also \u201cby the circumstances preceding and surrounding the enactment of section 664.6.\u201d (Id. at p. 584.) No comparable legislative enactment exists in this case. Moreover, as we discuss in the body of our opinion, it is essentially irrelevant to our analysis whether there was a stipulation between the parties or simply an unopposed motion to terminate parental rights that led the trial court to enter an order without conducting an adequate investigation into the children\u2019s best interests.\nConsistent with its written findings in support of granting the motion to terminate Deborah\u2019s parental rights, the court stated at the hearing, \u201cThe petitioner has left the minor children in the respondent\u2019s exclusive custody for a period in excess of a year. During that period she has not communicated with the children. She believes it\u2019s in the best interest of the minor children that her parental right be terminated. I believe that I should add that the court in this stipulated proceeding needs to consider as the major consideration the best interest of the children. And it is the conclusion of the court based upon what the petitioner has stated that this would be in the best interest of the children. .. . And under these unusual circumstances, I think that the children will benefit by the court granting this motion.\u201d\nThe court\u2019s discussion of the truncated termination hearing also belies Michael\u2019s attempt to distinguish Goodarzirad, supra, 185 Cal.App.3d 1020, on the ground the court here found by clear and convincing evidence that termination was in the best interests of the children. That finding was predicated solely on Deborah\u2019s testimony in support of her motion. As the court candidly acknowledged, \u201cNot a single thing was done to enlighten the trier of fact as to the best interests of the children.\u201d The court\u2019s inclusion of the boilerplate recitation it had found by clear and convincing evidence that termination was in the best interests of the children does not redeem an otherwise impermissible termination order based on the parties\u2019 stipulation.\nAt the hearing on Deborah\u2019s ex parte application the court stated, \u201cAnd so I\u2019m not sure that I can so easily say that it would have . .. resulted in no different order had the mandatory provision of the statutes been followed. ... I have a good idea as to what it might have been, but I don\u2019t know whether my feeling that nothing would have changed is a substitute for not following what the code requires. . . . Again, when you are looking at children, I think you have to follow what the code requires and not say, well, in my opinion it wouldn\u2019t have made any difference if there had been an investigation or if counsel had been appointed for the kids. Again, it may not have ended up differently, and I doubt very honestly whether it would have ended up differently at the time. I seriously doubt it, but I don\u2019t know whether that can substitute for following what the law requires.\u201d\nMichael\u2019s related contention that Deborah \u201cinvited\u201d the trial court\u2019s procedural errors is simply a repetition of his unsuccessful judicial estoppel argument under a different label.",
+        "type": "majority",
+        "author": "PERLUSS, P. J."
+      }
+    ],
+    "attorneys": [],
+    "corrections": "",
+    "head_matter": "[No. B180135.\nSecond Dist., Div. Seven.\nFeb. 15, 2006.]\nIn re the Marriage of DEBORAH and MICHAEL J. JACKSON. DEBORAH ROWE JACKSON, Respondent, v. MICHAEL J. JACKSON, Appellant.\nCounsel\nLaw Offices of Michael L. Abrams and Thomas Montague Hall for Appellant.\nBrowne Woods & George, Eric M. George; and Iris Joan Finsilver for Respondent."
+  },
+  "file_name": "0980-01",
+  "first_page_order": 816,
+  "last_page_order": 834
+}
