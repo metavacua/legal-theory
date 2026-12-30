@@ -1,1 +1,2 @@
-src/law/** -text -diff linguist-vendored
+src/law/** -text linguist-vendored
+prototype/** linguist-generated
