@@ -1,17 +1,20 @@
 # Minors: core references
 
-This file indexes primary sources on minors. IWC Order 15-2001 (household occupations) starts from a workplace that is also the primary residence. This collection starts from the minor, the start of a family structure and a social structure. Those structures meet the law of work, custody, care, contracts and crime in legal, illegal and criminal ways.
+This file indexes primary sources on minors. [`minors-authorities.md`](minors-authorities.md) sets out constitutions, statutes and opinions by subject. IWC Order 15-2001 (household occupations) starts from a workplace that is also the primary residence.
 
-Every quotation below is from a file in this folder or in `../../federal-statutes/existing-law/sources/`, where it can be checked. Anything that is not a quotation of a source is either a pointer to where a source says something or an argument, and is labeled as one.
+Every quotation below is from a file in this folder or in `../../federal-statutes/existing-law/sources/`, where it can be checked.
 
 ## The files
 
 | File | What it is |
 |---|---|
-| [`ca-codes-on-minors.akn.xml`](ca-codes-on-minors.akn.xml) | 398 sections of twelve California codes and of the California Constitution, in Akoma Ntoso 3.0, validated against the OASIS schema |
+| [`ca-codes-on-minors.akn.xml`](ca-codes-on-minors.akn.xml) | 478 sections of thirteen California codes and of the California Constitution, in Akoma Ntoso 3.0, validated against the OASIS schema |
 | [`sources/ca-codes-pubinfo-2027/`](sources/ca-codes-pubinfo-2027/) | The same sections exactly as the Legislature's archive `pubinfo_2027.zip` holds them, with `lock.tsv` (SHA-256, version id, history line) and `SOURCE.txt` |
 | [`sources/minors-agency-documents/`](sources/minors-agency-documents/) | Official documents of California agencies, as posted, with their text and `SOURCE.txt` |
-| [`sources/cal-cases/`](sources/cal-cases/) | Opinions of the California Court of Appeal, as posted by the Judicial Council, with their text and `SOURCE.txt` |
+| [`minors-authorities.md`](minors-authorities.md) | Quotations of constitutions, statutes and opinions on minors, parents and families, by subject |
+| [`sources/cal-cases/`](sources/cal-cases/) | Opinions, mainly of the California courts, with `SOURCE-minors.txt` |
+| [`sources/us-cases/`](sources/us-cases/) | Opinions of the United States Supreme Court, other federal courts and courts of other states, with `SOURCE-minors.txt` |
+| [`../../federal-statutes/existing-law/sources/usc/`](../../federal-statutes/existing-law/sources/usc/) | Sections of the United States Code, from govinfo, with `SOURCE-minors.txt` |
 | [`../../federal-statutes/existing-law/sources/cfr-29-570/`](../../federal-statutes/existing-law/sources/cfr-29-570/) | 29 C.F.R. part 570, the federal child labor regulations, July 1, 2025 revision, from govinfo |
 
 The agency documents are:
@@ -126,11 +129,9 @@ The agency documents are:
 - Welfare and Institutions Code § 305(a): a peace officer may take a minor into temporary custody where “the fact that the child is left unattended poses an immediate threat to the child’s health or safety.”
 - Penal Code §§ 270 and 273a.
 - Vehicle Code § 15620: a child “6 years of age or younger” left in a motor vehicle without “the supervision of a person who is 12 years of age or older,” where there is significant risk or the engine is running or the keys are in the ignition.
-- In licensed day care the law names supervision by another minor. Health and Safety Code § 1596.99 counts as absence of supervision “a child left unattended, and supervision of a child by a person under 18 years of age.” Section 1597.58 counts “a child left alone with a person under 18 years of age.”
+- Health and Safety Code § 1596.99 counts as absence of supervision “a child left unattended, and supervision of a child by a person under 18 years of age.” Section 1597.58 counts “a child left alone with a person under 18 years of age.”
 
 ## Capacity: who can take responsibility for a child
-
-The sources tie contracting, custody and supervision to adult capacity:
 
 - Family Code § 6500: “A minor is an individual who is under 18 years of age.”
 - Family Code § 6701: “A minor cannot do any of the following,” of which the first is to “Give a delegation of power.” The same section also bars a minor from contracts on real property and on personal property not in the minor's possession or control. Section 6710 lets a minor disaffirm most other contracts.
@@ -140,9 +141,7 @@ The sources tie contracting, custody and supervision to adult capacity:
 
 ## Children left alone and children caring for children
 
-The agencies that place children in homes write down what is common knowledge: whether a child can be left alone, or left with another child, depends on the age, maturity and abilities of each child, and the adult responsible decides and answers for it.
-
-- The Department of Social Services' page for parents, *Home Alone?*, puts the question at a child grown from infancy to middle school: “before you know it, your infant has grown up and is in middle school.” Its checklist asks: “Would she be at home with an older brother or sister? Do siblings get along? Would the older sibling resent caring for the younger one?”
+- The Department of Social Services' page for parents, *Home Alone?*: “before you know it, your infant has grown up and is in middle school.” Its checklist asks: “Would she be at home with an older brother or sister? Do siblings get along? Would the older sibling resent caring for the younger one?”
 - The Department's Written Directives for resource families: a family “may leave a child over age 10 in the home without adult supervision but may not leave a child unsupervised overnight.” On babysitters: “An occasional short-term babysitter may be under 18 years of age, but shall have the maturity, experience, and ability necessary to provide adequate care and supervision to a child,” and “A child or nonminor dependent shall not be required to babysit.”
 - The Title 22 regulations for foster family homes, § 89378, say the same of babysitters, and add: “Under no circumstances shall a “child” be required to babysit.”
 - The Department's answers on the reasonable and prudent parent standard, Welfare and Institutions Code § 362.04, describe it as “careful and sensible parental decisions that maintains the foster child’s health, safety, and best interest.”
@@ -156,12 +155,3 @@ The agencies that place children in homes write down what is common knowledge: w
 - Health and disability care: Health and Safety Code §§ 1250 and 1760.2; Welfare and Institutions Code §§ 4440 and 4620.
 - Schools and camps: Education Code §§ 44807, 48200, 56034, 59002; Health and Safety Code § 18897.
 - Mandated reporters: Penal Code § 11165.7(a) lists who must report child abuse. Its list includes “an adult person whose duties require direct contact with and supervision of minors in the performance of the minors’ duties in the workplace of a business.” DOJ form BCIA 8572 is the report form.
-
-## Arguments, labeled as such
-
-The following are arguments. The sources above are the record they rest on; the sources do not state them.
-
-- **Argument:** yard and construction work at a private residence with power tools and little oversight is hazardous work governed by occupational safety law and contractor licensing, not by generic labor conditions.
-- **Argument:** babysitting, especially minors watching minors, carries duties of the responsible adults that they cannot discharge or disclaim, whatever the arrangement is called.
-- **Argument:** much child abuse and social violence is normalized, and employment can make routine both the offenses and a compensation that would otherwise be the fines for them: classes of servitude.
-- **Argument:** organizing children's labor in a private residence implicates custodial accounts under the Uniform Transfers to Minors Act, trusts and cooperative organization, because of the impossibilities of employment, ownership, contracting and consent for minors.
