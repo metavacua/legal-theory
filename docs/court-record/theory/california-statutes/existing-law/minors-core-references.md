@@ -8,7 +8,7 @@ Every quotation below is from a file in this folder or in `../../federal-statute
 
 | File | What it is |
 |---|---|
-| [`ca-codes-on-minors.akn.xml`](ca-codes-on-minors.akn.xml) | 478 sections of fourteen California codes and of the California Constitution, in Akoma Ntoso 3.0, validated against the OASIS schema |
+| [`ca-codes-on-minors.akn.xml`](ca-codes-on-minors.akn.xml) | 494 sections of fourteen California codes and of the California Constitution, in Akoma Ntoso 3.0, validated against the OASIS schema |
 | [`sources/ca-codes-pubinfo-2027/`](sources/ca-codes-pubinfo-2027/) | The same sections exactly as the Legislature's archive `pubinfo_2027.zip` holds them, with `lock.tsv` (SHA-256, version id, history line) and `SOURCE.txt` |
 | [`sources/minors-agency-documents/`](sources/minors-agency-documents/) | Official documents of California agencies, as posted, with their text and `SOURCE.txt` |
 | [`minors-authorities.md`](minors-authorities.md) | Quotations of constitutions, statutes and opinions on minors, parents and families, by subject |
