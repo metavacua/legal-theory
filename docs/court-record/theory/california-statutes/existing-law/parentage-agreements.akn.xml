@@ -1,0 +1,301 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <doc name="statementOfLaw">
+    <meta>
+      <identification source="#editor">
+        <FRBRWork>
+          <FRBRthis value="/akn/us-ca/doc/statementOfLaw/2026-12-30/parentage-agreements/!main"/>
+          <FRBRuri value="/akn/us-ca/doc/statementOfLaw/2026-12-30/parentage-agreements"/>
+          <FRBRdate date="2026-12-30" name="creation"/>
+          <FRBRauthor href="#editor"/>
+          <FRBRcountry value="us-ca"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/us-ca/doc/statementOfLaw/2026-12-30/parentage-agreements/eng@2026-12-30/!main"/>
+          <FRBRuri value="/akn/us-ca/doc/statementOfLaw/2026-12-30/parentage-agreements/eng@2026-12-30"/>
+          <FRBRdate date="2026-12-30" name="creation"/>
+          <FRBRauthor href="#editor"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/us-ca/doc/statementOfLaw/2026-12-30/parentage-agreements/eng@2026-12-30/!main.xml"/>
+          <FRBRuri value="/akn/us-ca/doc/statementOfLaw/2026-12-30/parentage-agreements/eng@2026-12-30/main.xml"/>
+          <FRBRdate date="2026-12-30" name="markup"/>
+          <FRBRauthor href="#editor"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#editor">
+        <TLCPerson eId="editor" href="/akn/ontology/persons/mclean" showAs="Ian D.L.N. McLean"/>
+      </references>
+    </meta>
+    <preface>
+      <p>
+        <docTitle>Agreements on parentage in California law</docTitle>
+      </p>
+    </preface>
+    <mainBody>
+      <section eId="sec_1">
+        <num>1.</num>
+        <heading>Scope and terms</heading>
+        <content>
+          <p>This document states California law on agreements about who is a child’s parent, in the order in which the questions arise: before conception, before birth, at birth, while parentage is provisionally established, once it is established, and when it ends. It is general information about the law. It is not advice about any family or agreement.</p>
+          <p>Statutes are quoted from the Legislature’s archive, which holds some text effective January 1, 2027. Several opinions construe earlier wording; where that matters the text says so. The later history of the opinions should be checked before they are relied on.</p>
+          <p>Three terms are used here for convenience and are not terms of the Family Code. A prospective parent is a person who may become a parent but has not been established as one. Provisional establishment is the period in which a voluntary declaration of parentage has been made but may still be rescinded as of right. Agreement of the adults means a contract among parents, prospective parents or partners, as distinct from the relationship each has with the child.</p>
+        </content>
+      </section>
+      <section eId="sec_2">
+        <num>2.</num>
+        <heading>Three kinds of agreement</heading>
+        <subsection eId="sec_2__subsec_1">
+          <num>2.1</num>
+          <heading>Between the adults</heading>
+          <content>
+            <p>Adults who share a household may contract with each other. “The courts should enforce express contracts between nonmarital partners except to the extent that the contract is explicitly founded on the consideration of meretricious sexual services.” <ref href="sources/cal-cases/marvin-v-marvin-18-cal-3d-660.json">(Marvin v. Marvin (1976) 18 Cal.3d 660)</ref> That decision concerned property and earnings, not parentage, custody or child support.</p>
+            <p>An agreement made before conception to raise a child together may bind the two adults as between themselves, while it cannot “infringe upon the authority of the court to provide for the appropriate custody and support of the child, or abridge the rights of the child”. <ref href="sources/cal-cases/dunkin-v-boskey-82-cal-app-4th-171.json">(Dunkin v. Boskey (2000) 82 Cal.App.4th 171, 190)</ref> The relief allowed there was limited to unjust enrichment.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_2">
+          <num>2.2</num>
+          <heading>About the child</heading>
+          <content>
+            <p>The codes keep the parents’ agreement about the child apart from their bargain with each other. An agreement for child support is “separate and severable from all other provisions of the agreement relating to property and support of either spouse.” <ref href="sources/ca-codes-pubinfo-2027/FAM-3585.xml">(Fam. Code, § 3585)</ref> Parents “may stipulate to a child support amount subject to approval of the court.” <ref href="sources/ca-codes-pubinfo-2027/FAM-4065.xml">(Fam. Code, § 4065, subd. (a))</ref>
+            </p>
+            <p>Agreements “between parents seeking to relieve one parent of his or her obligation of child support are void.” <ref href="sources/cal-cases/in-re-marriage-of-ayo-190-cal-app-3d-442.json">(In re Marriage of Ayo (1987) 190 Cal.App.3d 442)</ref>
+            </p>
+          </content>
+        </subsection>
+        <subsection eId="sec_2__subsec_3">
+          <num>2.3</num>
+          <heading>About parentage itself</heading>
+          <content>
+            <p>“Regardless of its terms, an agreement between an alleged father or a presumed parent and the other parent or child does not bar an action under this chapter.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7632.xml">(Fam. Code, § 7632)</ref> The section keeps the action open. It does not say that the agreement is void or irrelevant, and other sections give certain agreements effect, as the next two parts show.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_3">
+        <num>3.</num>
+        <heading>Before conception</heading>
+        <subsection eId="sec_3__subsec_1">
+          <num>3.1</num>
+          <heading>The dividing line: assisted reproduction</heading>
+          <content>
+            <p>“‘Assisted reproduction’ means conception by any means other than sexual intercourse.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7606.xml">(Fam. Code, § 7606, subd. (a))</ref> The sections that give an agreement before conception direct effect on parentage are written for assisted reproduction.</p>
+            <p>An intended parent who consents is treated as the natural parent. The consent is to be in writing, but a court may instead find by clear and convincing evidence that “prior to the conception of the child, the woman and the intended parent had an oral agreement that the woman and the intended parent would both be parents of the child.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7613.xml">(Fam. Code, § 7613, subd. (a))</ref>
+            </p>
+            <p>A donor who is not the woman’s spouse, and whose semen goes to a licensed physician or sperm bank, is not a parent unless a written agreement signed before conception says that he is. Without a physician or sperm bank, the donor is not a parent if “The donor and the woman signed a written agreement before conception that the donor would not be a parent”, or if a court finds an oral agreement to that effect by clear and convincing evidence. <ref href="sources/ca-codes-pubinfo-2027/FAM-7613.xml">(Fam. Code, § 7613, subd. (b))</ref>
+            </p>
+            <p>The statutory forms for these agreements “do not affect any presumptions of parentage based on Section 7611”. <ref href="sources/ca-codes-pubinfo-2027/FAM-7613.5.xml">(Fam. Code, § 7613.5, subd. (a))</ref>
+            </p>
+          </content>
+        </subsection>
+        <subsection eId="sec_3__subsec_2">
+          <num>3.2</num>
+          <heading>Gestational carriers</heading>
+          <content>
+            <p>An agreement that meets the statute has the strongest effect. It “is presumptively valid and shall not be rescinded or revoked without a court order.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7962.xml">(Fam. Code, § 7962, subd. (i))</ref> The parties must have separate counsel, and the agreement must be signed and notarized before the medical steps begin. The statute was applied against a carrier who changed her mind during the pregnancy. <ref href="sources/cal-cases/cm-v-mc-7-cal-app-5th-1188.json">(C.M. v. M.C. (2017) 7 Cal.App.5th 1188, 1205)</ref>
+            </p>
+            <p>Before the statute, the Supreme Court used the agreement as evidence of intent. Where genetics and birth “do not coincide in one woman, she who intended to procreate the child—that is, she who intended to bring about the birth of a child that she intended to raise as her own—is the natural mother under California law.” <ref href="sources/cal-cases/johnson-v-calvert-5-cal-4th-84.json">(Johnson v. Calvert (1993) 5 Cal.4th 84, 93)</ref>
+            </p>
+          </content>
+        </subsection>
+        <subsection eId="sec_3__subsec_3">
+          <num>3.3</num>
+          <heading>A birth mother who is also the genetic mother</heading>
+          <content>
+            <p>The decisions are not uniform. One declined to enforce an agreement made before conception, “because enforcement of a traditional surrogacy contract by itself is incompatible with the parentage and adoption statutes already on the books.” <ref href="sources/cal-cases/in-re-marriage-of-moschetta-25-cal-app-4th-1218.json">(In re Marriage of Moschetta (1994) 25 Cal.App.4th 1218, 1222)</ref> A later one, on what it called markedly different facts, held: “We find under the facts of this case the oral agreement is enforceable and affirm the judgment.” <ref href="sources/cal-cases/miles-v-gerstein-C099438M.txt">(Miles v. Gerstein (2025) 110 Cal.App.5th 88)</ref> The agreement had been followed for seven years. Both cases concerned insemination, not intercourse.</p>
+            <p>A waiver signed before conception did not prevent parentage where the genetic mother supplied ova so that a couple could raise the child in their joint home. She “cannot waive her responsibility to support that child. Nor can such a purported waiver effectively cause that woman to relinquish her parental rights.” <ref href="sources/cal-cases/km-v-eg-37-cal-4th-130.json">(K.M. v. E.G. (2005) 37 Cal.4th 130)</ref> Section 7613 has since been amended on ova.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_3__subsec_4">
+          <num>3.4</num>
+          <heading>Conception by intercourse</heading>
+          <content>
+            <p>The sections above do not reach a child conceived by intercourse. Lack of intent does not by itself prevent parentage: “a man who engages in sexual intercourse with a woman who assures him, falsely, that she is incapable of conceiving children is the father of a resulting child, despite his lack of intent to become a father.” <ref href="sources/cal-cases/km-v-eg-37-cal-4th-130.json">(K.M. v. E.G. (2005) 37 Cal.4th 130)</ref>
+            </p>
+            <p>An agreement before such a conception can still record the adults’ intentions, bind them as between themselves within the limits stated above, and be evidence of later conduct. Parentage itself rests on birth, genetics, marriage, declaration, conduct, judgment or adoption.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_4">
+        <num>4.</num>
+        <heading>Before birth</heading>
+        <subsection eId="sec_4__subsec_1">
+          <num>4.1</num>
+          <heading>The child’s position</heading>
+          <content>
+            <p>“A child conceived, but not yet born, is deemed an existing person, so far as necessary for the child’s interests in the event of the child’s subsequent birth.” <ref href="sources/ca-codes-pubinfo-2027/CIV-43.1.xml">(Civ. Code, § 43.1)</ref> An action to establish paternity and support could be begun before birth under earlier statutes, for a child conceived by intercourse. <ref href="sources/cal-cases/kyne-v-kyne-38-cal-app-2d-122.json">(Kyne v. Kyne (1940) 38 Cal.App.2d 122)</ref>
+            </p>
+          </content>
+        </subsection>
+        <subsection eId="sec_4__subsec_2">
+          <num>4.2</num>
+          <heading>Judgment before birth</heading>
+          <content>
+            <p>“An action under this chapter may be brought, an order or judgment may be entered before the birth of the child, and enforcement of that order or judgment shall be stayed until the birth of the child.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7633.xml">(Fam. Code, § 7633)</ref> The section names no method of conception. Who may sue is set by section 7630. A party to an assisted reproduction agreement may sue for a judgment “consistent with the intent expressed in the assisted reproduction agreement.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7630.xml">(Fam. Code, § 7630, subd. (f))</ref> An alleged father may sue where, among other cases, “the natural mother is the only presumed parent”. <ref href="sources/ca-codes-pubinfo-2027/FAM-7630.xml">(Fam. Code, § 7630, subd. (c))</ref>
+            </p>
+            <p>Others with a claim must have notice: “each person alleged to be the genetic parent”, unless precluded from establishing parentage, “shall be given notice of the action”. <ref href="sources/ca-codes-pubinfo-2027/FAM-7635.xml">(Fam. Code, § 7635, subd. (b))</ref> Proof has a limit before birth: “A court shall not order in utero genetic testing.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7551.xml">(Fam. Code, § 7551, subd. (c))</ref>
+            </p>
+            <p>The Supreme Court held that a person who stipulated to a judgment of parentage before birth, and took its benefits, could not later attack it. It did not decide that such a judgment is valid: “we hold only that Kristine may not now challenge the validity of that judgment.” <ref href="sources/cal-cases/kristine-h-v-lisa-r-37-cal-4th-156.json">(Kristine H. v. Lisa R. (2005) 37 Cal.4th 156, 165)</ref> The words allowing an order or judgment before birth were added to section 7633 after that decision.</p>
+            <p>Outside assisted reproduction, one statute expressly allows an agreement before birth for a later judgment. In an agreement with the local child support agency, a noncustodial parent may consent to a judgment that determines paternity, and the agreement “may be executed prior to the birth of the child”. <ref href="sources/ca-codes-pubinfo-2027/FAM-17416.xml">(Fam. Code, § 17416)</ref> It accepts parentage. It does not give parentage up.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_4__subsec_3">
+          <num>4.3</num>
+          <heading>Refusal before birth</heading>
+          <content>
+            <p>Where an adoption is planned, “The alleged father may validly execute a waiver or denial of parentage before or after the birth of the child”. <ref href="sources/ca-codes-pubinfo-2027/FAM-7662.xml">(Fam. Code, § 7662, subd. (b))</ref> A presumed father may waive notice of adoption proceedings, in “a voluntary and informed waiver without undue influence.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7660.5.xml">(Fam. Code, § 7660.5)</ref> That is a waiver of notice and consent, not a denial of parentage.</p>
+            <p>Delay also has consequences. An unwed father who learns of the pregnancy “must promptly attempt to assume his parental responsibilities as fully as the mother will allow and his circumstances permit” to have constitutional protection against an adoption without his consent. <ref href="sources/cal-cases/adoption-of-kelsey-s-1-cal-4th-816.json">(Adoption of Kelsey S. (1992) 1 Cal.4th 816)</ref>
+            </p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_5">
+        <num>5.</num>
+        <heading>At birth</heading>
+        <content>
+          <p>The parent and child relationship may be established “by proof of having given birth to the child”, or under the Uniform Parentage Act. <ref href="sources/ca-codes-pubinfo-2027/FAM-7610.xml">(Fam. Code, § 7610, subd. (a))</ref>
+          </p>
+          <p>“the child of spouses who cohabited at the time of conception and birth is conclusively presumed to be a child of the marriage.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7540.xml">(Fam. Code, § 7540, subd. (a))</ref> The section excepts a husband who was impotent or sterile where the child was not conceived through assisted reproduction. A challenge to the presumption must be filed “not later than two years from the child’s date of birth”. <ref href="sources/ca-codes-pubinfo-2027/FAM-7541.xml">(Fam. Code, § 7541, subd. (b))</ref>
+          </p>
+          <p>A person is presumed to be a parent who “receives the child into their home and openly holds out the child as their natural child.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7611.xml">(Fam. Code, § 7611, subd. (d))</ref> An agreement to raise the child, followed by that conduct, made a birth mother’s former partner a parent with a duty of support. <ref href="sources/cal-cases/elisa-b-v-superior-court-37-cal-4th-108.json">(Elisa B. v. Superior Court (2005) 37 Cal.4th 108)</ref>
+          </p>
+          <p>Refusing to sign a declaration does not decide the matter. An “offer or refusal to sign a voluntary declaration of parentage may be considered as a factor, but shall not be determinative”. <ref href="sources/ca-codes-pubinfo-2027/FAM-7612.xml">(Fam. Code, § 7612, subd. (e))</ref>
+          </p>
+        </content>
+      </section>
+      <section eId="sec_6">
+        <num>6.</num>
+        <heading>Provisional establishment</heading>
+        <subsection eId="sec_6__subsec_1">
+          <num>6.1</num>
+          <heading>Effect at filing</heading>
+          <content>
+            <p>A voluntary declaration of parentage “takes effect on the filing of the document with the Department of Child Support Services.” Subject to the sections on void declarations, rescission, challenge and minors, it “is equivalent to a judgment of parentage of the child and confers on the declarant all rights and duties of a parent.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7573.xml">(Fam. Code, § 7573, subds. (c), (d))</ref> Parentage and its duties therefore exist during this period, but are open to withdrawal.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_6__subsec_2">
+          <num>6.2</num>
+          <heading>The 60-day period</heading>
+          <content>
+            <p>“Either parent may rescind the voluntary declaration of parentage by filing a rescission form with the Department of Child Support Services within 60 days of the date of execution of the declaration by the attesting parents, whichever signature is later, unless a court order for custody, visitation, or child support has been entered in an action in which the signatory seeking to rescind was a party.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7575.xml">(Fam. Code, § 7575, subd. (a))</ref> No ground is required. Rescission removes the declaration; it does not prevent parentage from being proved in another way.</p>
+            <p>Of the earlier statute a court said: “Recognizing the possibility of second thoughts and error, the Act permits a voluntary declaration of paternity to be rescinded by either parent within the first two months.” <ref href="sources/cal-cases/in-re-jl-159-cal-app-4th-1010.json">(In re J.L. (2008) 159 Cal.App.4th 1010)</ref>
+            </p>
+            <p>Federal law requires the same design of the states. A signed acknowledgment is “considered a legal finding of paternity, subject to the right of any signatory to rescind the acknowledgment” within a period of up to 60 days. <ref href="../../federal-statutes/existing-law/sources/usc/42-usc-666.htm">(42 U.S.C. § 666(a)(5)(D)(ii))</ref>
+            </p>
+            <p>One section waits for the period to pass. For custody orders in domestic violence cases, a declaration proves the relationship if it “has been in effect more than 60 days prior to the issuance of the restraining order, and that declaration has not been rescinded or set aside.” <ref href="sources/ca-codes-pubinfo-2027/FAM-6323.xml">(Fam. Code, § 6323)</ref>
+            </p>
+          </content>
+        </subsection>
+        <subsection eId="sec_6__subsec_3">
+          <num>6.3</num>
+          <heading>A parent who is a minor</heading>
+          <content>
+            <p>A declaration signed by a minor parent “does not establish parentage until 60 days after both signatories have reached 18 years of age or are emancipated, whichever first occurs.” Until then it “creates a rebuttable presumption for or against parentage”. <ref href="sources/ca-codes-pubinfo-2027/FAM-7580.xml">(Fam. Code, § 7580, subds. (a), (c))</ref> An adult’s declaration has effect at once and may be withdrawn; a minor’s has only the force of a presumption until the later date.</p>
+            <p>A court may still enter a judgment establishing a minor’s parentage, and support may follow over the minor’s objection. <ref href="sources/cal-cases/county-of-san-luis-obispo-v-nathaniel-j-50-cal-app-4th-842.json">(County of San Luis Obispo v. Nathaniel J. (1996) 50 Cal.App.4th 842)</ref> Paternity was admitted in that case.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_6__subsec_4">
+          <num>6.4</num>
+          <heading>Declarations that are void</heading>
+          <content>
+            <p>A declaration is void if, when it was signed, another person was a presumed parent by marriage or attempted marriage, a court had entered a judgment of parentage, another valid declaration had been signed, the child had another parent under the assisted reproduction sections, the signer was a donor, or the signer claimed parentage through assisted reproduction of a child not conceived in that way. <ref href="sources/ca-codes-pubinfo-2027/FAM-7573.5.xml">(Fam. Code, § 7573.5)</ref> Two people cannot by declaration displace a parent whom the law already recognizes in those ways.</p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_7">
+        <num>7.</num>
+        <heading>Established parentage</heading>
+        <subsection eId="sec_7__subsec_1">
+          <num>7.1</num>
+          <heading>Not the parents’ to rescind</heading>
+          <content>
+            <p>Once parentage is established, the parents cannot end it by their own agreement. A judgment that did so by stipulation “is void as a breach of public policy and as an act in excess of the court’s jurisdiction.” <ref href="sources/cal-cases/kristine-m-v-david-p-135-cal-app-4th-783.json">(Kristine M. v. David P. (2006) 135 Cal.App.4th 783)</ref> Nor may parents “waive or limit by agreement a child’s right to support.” <ref href="sources/cal-cases/kristine-m-v-david-p-135-cal-app-4th-783.json">(Kristine M. v. David P. (2006) 135 Cal.App.4th 783)</ref>
+            </p>
+            <p>The reason is the court’s duty to the child. “Simply put, it is the court’s total abdication of its responsibilities, not the mere fact that the parties agree, that makes a stipulated judgment to terminate parental rights invalid.” <ref href="sources/cal-cases/in-re-marriage-of-jackson-136-cal-app-4th-980.json">(In re Marriage of Jackson (2006) 136 Cal.App.4th 980)</ref> The rule bars the parents from ending the relationship themselves. It does not bar the endings that the law provides.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_7__subsec_2">
+          <num>7.2</num>
+          <heading>Challenge for a limited time</heading>
+          <content>
+            <p>After the 60 days, a signatory may challenge a declaration only “on the basis of fraud, duress, or material mistake of fact”, and within two years of its effective date unless it is void. <ref href="sources/ca-codes-pubinfo-2027/FAM-7576.xml">(Fam. Code, § 7576)</ref> A person who did not sign may petition under a separate section, which turns on “the best interest of the child”. <ref href="sources/ca-codes-pubinfo-2027/FAM-7577.xml">(Fam. Code, § 7577)</ref> While a challenge is pending the duties continue, including support, unless good cause is shown. <ref href="sources/ca-codes-pubinfo-2027/FAM-7578.xml">(Fam. Code, § 7578, subd. (c))</ref>
+            </p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_8">
+        <num>8.</num>
+        <heading>More than two parents</heading>
+        <content>
+          <p>“In an appropriate action, a court may find that more than two persons with a claim to parentage under this division are parents if the court finds that recognizing only two parents would be detrimental to the child.” <ref href="sources/ca-codes-pubinfo-2027/FAM-7612.xml">(Fam. Code, § 7612, subd. (c))</ref> The test is detriment to the child, not the agreement of the adults. The section states no maximum number.</p>
+          <p>The Court of Appeal has read this to require “an existing parent-child relationship between the child and the putative third parent”. <ref href="sources/cal-cases/in-re-donovan-l-244-cal-app-4th-1075.json">(In re Donovan L. (2016) 244 Cal.App.4th 1075)</ref> A married couple and a biological father, whom the couple had allowed to act as a parent, were all held to be parents. <ref href="sources/cal-cases/ca-v-cp-C084473.txt">(C.A. v. C.P. (2018) 29 Cal.App.5th 27)</ref>
+          </p>
+          <p>Adoption is a second route. The ending of the existing parents’ duties “may be waived if both the existing parent or parents and the prospective adoptive parent or parents sign a waiver at any time prior to the finalization of the adoption.” <ref href="sources/ca-codes-pubinfo-2027/FAM-8617.xml">(Fam. Code, § 8617, subd. (b))</ref> The detriment test “does not apply to adoptions like the one at issue here, where an existing parent (or parents) consents to an adoption, but maintains their parental rights.” <ref href="sources/cal-cases/adoption-of-eb-C092765.txt">(Adoption of E.B. (2022) 76 Cal.App.5th 359)</ref> The question there is the child’s best interest. The court treated an agreement before birth as showing the adults’ intention. It did not enforce it.</p>
+          <p>Among three or more parents the court allocates custody “based on the best interest of the child” <ref href="sources/ca-codes-pubinfo-2027/FAM-3040.xml">(Fam. Code, § 3040, subd. (f))</ref> and divides support “among the parents based on income and amount of time spent with the child by each parent”. <ref href="sources/ca-codes-pubinfo-2027/FAM-4052.5.xml">(Fam. Code, § 4052.5, subd. (a))</ref>
+          </p>
+        </content>
+      </section>
+      <section eId="sec_9">
+        <num>9.</num>
+        <heading>Surrender and ending</heading>
+        <intro>
+          <p>Established parentage can end without any finding of abuse, by the forms and before the bodies that the law names.</p>
+        </intro>
+        <subsection eId="sec_9__subsec_1">
+          <num>9.1</num>
+          <heading>Relinquishment to an agency</heading>
+          <content>
+            <p>A relinquishment “has no effect until a certified copy is sent to, and filed with, the department.” Once final it “may be rescinded only by the mutual consent of the department, county adoption agency, or licensed adoption agency to which the child was relinquished and the birth parent or parents relinquishing the child.” <ref href="sources/ca-codes-pubinfo-2027/FAM-8700.xml">(Fam. Code, § 8700)</ref> A court may set one aside for fraud or undue influence. It did so in one case <ref href="sources/cal-cases/in-re-cheryl-e-161-cal-app-3d-587.json">(In re Cheryl E. (1984) 161 Cal.App.3d 587)</ref> and refused in another. <ref href="sources/cal-cases/tyler-v-childrens-home-society-29-cal-app-4th-511.json">(Tyler v. Children’s Home Society (1994) 29 Cal.App.4th 511)</ref>
+            </p>
+          </content>
+        </subsection>
+        <subsection eId="sec_9__subsec_2">
+          <num>9.2</num>
+          <heading>Consent to an independent adoption</heading>
+          <content>
+            <p>A birth parent has 30 days to revoke consent, or to sign a waiver of the right to revoke. After that “The consent may not be revoked”. <ref href="sources/ca-codes-pubinfo-2027/FAM-8814.5.xml">(Fam. Code, § 8814.5)</ref> The adoption, not the consent, ends the relationship: from that time the existing parents are “relieved of all parental duties towards, and all responsibility for, the adopted child”, unless that effect is waived. <ref href="sources/ca-codes-pubinfo-2027/FAM-8617.xml">(Fam. Code, § 8617, subd. (a))</ref>
+            </p>
+          </content>
+        </subsection>
+        <subsection eId="sec_9__subsec_3">
+          <num>9.3</num>
+          <heading>Parents who are minors</heading>
+          <content>
+            <p>A minor parent may relinquish a child or consent to adoption, and the act “is not subject to revocation by the relinquishing parent by reason of the minority”. <ref href="sources/ca-codes-pubinfo-2027/FAM-8700.xml">(Fam. Code, § 8700, subd. (b))</ref> The rule for a consent is the same. <ref href="sources/ca-codes-pubinfo-2027/FAM-8814.xml">(Fam. Code, § 8814, subd. (d))</ref> A minor can therefore bindingly give parentage up by these forms, but cannot bindingly establish it by declaration until after majority or emancipation.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_9__subsec_4">
+          <num>9.4</num>
+          <heading>Safe surrender</heading>
+          <content>
+            <p>A person with lawful custody may surrender a child “30 days of age or younger” at a safe-surrender site, and that surrender “is not in and of itself a sufficient basis for reporting child abuse or neglect.” <ref href="sources/ca-codes-pubinfo-2027/HSC-1255.7.xml">(Health &amp; Saf. Code, § 1255.7, text effective January 1, 2027)</ref> It transfers physical custody and leads to a juvenile court case. It does not by itself end parentage.</p>
+          </content>
+        </subsection>
+        <subsection eId="sec_9__subsec_5">
+          <num>9.5</num>
+          <heading>Ending by a court</heading>
+          <content>
+            <p>A court may free a child from parental custody and control on stated grounds, which include abandonment, <ref href="sources/ca-codes-pubinfo-2027/FAM-7822.xml">(Fam. Code, § 7822)</ref> a felony that proves unfitness, <ref href="sources/ca-codes-pubinfo-2027/FAM-7825.xml">(Fam. Code, § 7825)</ref> and a parent’s disability or mental illness, <ref href="sources/ca-codes-pubinfo-2027/FAM-7827.xml">(Fam. Code, §§ 7826, 7827)</ref> or may terminate parental rights in a dependency case. <ref href="sources/ca-codes-pubinfo-2027/WIC-366.26.xml">(Welf. &amp; Inst. Code, § 366.26)</ref>
+            </p>
+            <p>A court may set an adoption aside on the adoptive parents’ petition, filed within five years, where the child shows a developmental disability or mental illness from conditions that existed before the adoption and were unknown to them, “to an extent that the child cannot be relinquished to an adoption agency on the grounds that a plan of adoption is not currently suitable”. <ref href="sources/ca-codes-pubinfo-2027/FAM-9100.xml">(Fam. Code, § 9100)</ref>
+            </p>
+          </content>
+        </subsection>
+      </section>
+      <section eId="sec_10">
+        <num>10.</num>
+        <heading>Differences in treatment</heading>
+        <content>
+          <p>Courts have considered whether the law may treat families differently by marriage, sex, wealth or method of conception. The results differ by subject.</p>
+          <p>The statutes were held unconstitutional “to the extent that the statutes allow a mother unilaterally to preclude her child’s biological father from becoming a presumed father”, for a father who has shown a full and timely commitment. <ref href="sources/cal-cases/adoption-of-kelsey-s-1-cal-4th-816.json">(Adoption of Kelsey S. (1992) 1 Cal.4th 816)</ref>
+          </p>
+          <p>Where the mother was married to another man, an alleged biological father had “no constitutionally protected liberty interest defeating California’s statutory presumption favoring the husband.” <ref href="sources/cal-cases/dawn-d-v-superior-court-17-cal-4th-932.json">(Dawn D. v. Superior Court (1998) 17 Cal.4th 932)</ref>
+          </p>
+          <p>An equal protection challenge by an unmarried woman to the donor statute of the time was rejected. <ref href="sources/cal-cases/jhordan-c-v-mary-k-179-cal-app-3d-386.json">(Jhordan C. v. Mary K. (1986) 179 Cal.App.3d 386)</ref> The statute has since been changed.</p>
+          <p>On wealth, defendants without means have a right to appointed counsel in paternity proceedings in which the State appears, because otherwise “courts risk finding not the right man, but simply the poorest man to be the father of a child.” <ref href="sources/cal-cases/salas-v-cortez-24-cal-3d-22.json">(Salas v. Cortez (1979) 24 Cal.3d 22)</ref> In the surrogacy case the Supreme Court saw “no proof that surrogacy contracts exploit poor women to any greater degree than economic necessity in general exploits them”. <ref href="sources/cal-cases/johnson-v-calvert-5-cal-4th-84.json">(Johnson v. Calvert (1993) 5 Cal.4th 84)</ref>
+          </p>
+        </content>
+      </section>
+    </mainBody>
+  </doc>
+</akomaNtoso>

@@ -8,9 +8,10 @@ Every quotation below is from a file in this folder or in `../../federal-statute
 
 | File | What it is |
 |---|---|
-| [`ca-codes-on-minors.akn.xml`](ca-codes-on-minors.akn.xml) | 494 sections of fourteen California codes and of the California Constitution, in Akoma Ntoso 3.0, validated against the OASIS schema |
+| [`ca-codes-on-minors.akn.xml`](ca-codes-on-minors.akn.xml) | 502 sections of fourteen California codes and of the California Constitution, in Akoma Ntoso 3.0, validated against the OASIS schema |
 | [`sources/ca-codes-pubinfo-2027/`](sources/ca-codes-pubinfo-2027/) | The same sections exactly as the Legislature's archive `pubinfo_2027.zip` holds them, with `lock.tsv` (SHA-256, version id, history line) and `SOURCE.txt` |
 | [`sources/minors-agency-documents/`](sources/minors-agency-documents/) | Official documents of California agencies, as posted, with their text and `SOURCE.txt` |
+| [`parentage-agreements.akn.xml`](parentage-agreements.akn.xml) | *Agreements on parentage in California law*: the law on agreements about who is a child's parent, from before conception to the end of parentage, in Akoma Ntoso 3.0 |
 | [`minors-authorities.md`](minors-authorities.md) | Quotations of constitutions, statutes and opinions on minors, parents and families, by subject |
 | [`sources/cal-cases/`](sources/cal-cases/) | Opinions, mainly of the California courts, with `SOURCE-minors.txt` |
 | [`sources/us-cases/`](sources/us-cases/) | Opinions of the United States Supreme Court, other federal courts and courts of other states, with `SOURCE-minors.txt` |
