@@ -135,3 +135,18 @@ FAM-7130.xml      LAW_SECTION_TBL_27191.lob 7d3473d4f6aec0d93e758d98c36a26c3d879
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
 FAM-7140.xml      LAW_SECTION_TBL_27148.lob a4700d003fdea43ed8cf583a331a02bb5f915ad47c94b0a723a8447ac25f63ca
     Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+Added because the Family Code states that trusts are created for minors' earnings and support (minor vloggers, child support trust accounts):
+FAM-6650.xml      LAW_SECTION_TBL_26393.lob 4641741caf44a8d047f4bb4b3b5df53b13b96045e6d97ebe3a12ff9473ea8f2d
+    Added by Stats. 2024, Ch. 611, Sec. 1.   (SB 764)   Effective January 1, 2025.
+FAM-6651.xml      LAW_SECTION_TBL_26394.lob 1578ac9e3c028442c4fb790dfc02e5e2f9a494f7861ff68ae562b2f6ddaefefa
+    Added by Stats. 2024, Ch. 611, Sec. 1.   (SB 764)   Effective January 1, 2025.
+FAM-6652.xml      LAW_SECTION_TBL_26390.lob a9f7bba301e8376aa159e3ca2e797ab65ebaed11f948cc73a79af8b6b379c312
+    Added by Stats. 2024, Ch. 611, Sec. 1.   (SB 764)   Effective January 1, 2025.
+FAM-6653.xml      LAW_SECTION_TBL_20149.lob c7373b3bb15fc58926468d0fdfe9da140581ce7eaf94912aa57bf5c8d52dff4f
+    Added by Stats. 2024, Ch. 611, Sec. 1.   (SB 764)   Effective January 1, 2025.
+FAM-4550.xml      LAW_SECTION_TBL_25813.lob 8ac85c8ac195d0db32908ec9aa48be82311354d32deb5972a77204510072e453
+    Amended by Stats. 2001, Ch. 755, Sec. 5.   Effective October 12, 2001.
+FAM-4560.xml      LAW_SECTION_TBL_25691.lob 2797b01800e58e3f9c7650cecc0347239853eec32c757b78473fba000ea67773
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
+FAM-4561.xml      LAW_SECTION_TBL_25692.lob cb72ed08aa1f77cae0a5909c9fb393b5086856789cab479ae7d4b5d8260d5072
+    Enacted by Stats. 1992, Ch. 162, Sec. 10.   Operative January 1, 1994.
