@@ -78,3 +78,10 @@ FAM-7612.xml      LAW_SECTION_TBL_20111.lob 8db8ec2ecfd2e7e25de98775badef009a77d
     Repealed and added by Stats. 2018, Ch. 876, Sec. 48.   (AB 2684)   Effective January 1, 2019.   Section operative January 1, 2020, by its own provisions.
 FAM-7613.xml      LAW_SECTION_TBL_20115.lob e0b314975d10067c8bd6d66c647b83e7e09cd6d146f8efdeb4bf6150cedcad71
     Amended by Stats. 2023, Ch. 851, Sec. 5.   (AB 1650)   Effective January 1, 2024.
+Added for the argument that the marriage contract cannot govern the parent and child relation: 301 (two unmarried persons 18 or older are capable of consenting to marriage), 1500 (spouses' property rights may be altered by a premarital agreement), 1612 (subd. (b): a child's right to support may not be adversely affected by a premarital agreement). The 2027 download has no Section 302.
+FAM-301.xml       LAW_SECTION_TBL_192.lob 92fad3f85d8bed0a5f0e38b797327d1eb902600f5b47fe02497f04324716c9e5
+    Amended by Stats. 2014, Ch. 82, Sec. 3.   (SB 1306)   Effective January 1, 2015.
+FAM-1500.xml      LAW_SECTION_TBL_8168.lob 14a7be445582652c62191b69863c21956ed62834394fa0827b19246374f8f999
+    Amended by Stats. 2014, Ch. 82, Sec. 19.   (SB 1306)   Effective January 1, 2015.
+FAM-1612.xml      LAW_SECTION_TBL_8171.lob 1e4a50d1cf6abd4e719d574e15da6230f3855ccb1100acb958372f300556f46e
+    Amended by Stats. 2001, Ch. 286, Sec. 1.   Effective January 1, 2002.

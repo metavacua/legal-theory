@@ -75,3 +75,8 @@ CIV-1643.xml      LAW_SECTION_TBL_45565.lob 2ecce4aa64c0425e601597946025e1625499
     Enacted 1872.
 CIV-3542.xml      LAW_SECTION_TBL_43534.lob 3f88ce6214bf3929562b963b2dd9d973fc274c3444e4a6023d0894a04f5e42ec
     Enacted 1872.
+Added for parties and third persons: 1558 (the parties must exist and be identifiable), 1559 (a contract made expressly for the benefit of a third person may be enforced by that person).
+CIV-1558.xml      LAW_SECTION_TBL_10327.lob 36a3c7f292b78c89e5269564388223d043fbeeae144524221f389c29346c7cae
+    Enacted 1872.
+CIV-1559.xml      LAW_SECTION_TBL_45251.lob 1b7a8d3394b020cb263c43c9081ab30f58ca11de88e3794450fe638209e00cec
+    Enacted 1872.
