@@ -10,7 +10,7 @@ import unittest
 
 import yaml
 
-from tools import md_inverse, render_md
+from tools import md_inverse, pubinfo, render_md
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LAW = os.path.join(ROOT, 'src', 'law', 'us-ca')
@@ -73,6 +73,25 @@ class FrontMatter(unittest.TestCase):
             rows = list(csv.DictReader(f, delimiter='\t'))
         self.assertEqual(meta['codes_committed'], sorted({r['code'] for r in rows}))
         self.assertEqual(meta['sections_committed'], len(rows))
+
+    def test_says_how_many_sections_take_effect_after_the_download(self):
+        meta = yaml.safe_load(self.text[4:self.text.index('\n---\n', 4)])
+        with open(os.path.join(LAW, 'lock.tsv'), encoding='utf-8', newline='') as f:
+            ids = {r['law_section_id'] for r in csv.DictReader(f, delimiter='\t')}
+        dates = [r[pubinfo.S_EFFECTIVE][:10] for r in pubinfo.read_table(os.path.join(LAW, 'LAW_SECTION_TBL.dat'))
+                 if r[pubinfo.S_ID] in ids]
+        later = [d for d in dates if d != 'NULL' and d > meta['downloaded']]
+        self.assertEqual(meta['sections_effective_after_download'], len(later))
+        self.assertEqual(meta['sections_without_effective_date'], dates.count('NULL'))
+        for d in sorted(set(later)):
+            self.assertIn('%d on %s' % (later.count(d), d), self.text)
+
+    def test_the_copy_is_named_by_its_release_not_called_current(self):
+        root = read(os.path.join(ROOT, 'README.md')).split(BEGIN)[1].split(END)[0]
+        for text in (self.text, root, read(os.path.join(LAW, 'SOURCE.txt'))):
+            self.assertNotRegex(text.lower(), r'\bcurrent\b')
+        self.assertIn('pubinfo_2027.zip', root)
+        self.assertIn('2026-12-30', root)
 
     def test_table_of_contents_lists_every_code_once(self):
         self.assertIn('table-of-contents', heading_ids(self.text))
