@@ -100,6 +100,12 @@ class Mapping(unittest.TestCase):
     def test_heading_inside_paragraph(self):
         roundtrip(self, '<p><h1>NOTICE</h1></p>')
 
+    def test_unknown_attribute_is_refused(self):
+        for inner in ('<p style="x">a</p>', '<p>a<span class="EnSpace" id="b"/>c</p>', '<p class="NewLayout">a</p>',
+                      '<p>a<span class="NewSpace"/>c</p>'):
+            with self.assertRaises(caml_md.Unmapped, msg=inner):
+                caml_md.normalize(content(inner))
+
     def test_unknown_markup_is_refused(self):
         with self.assertRaises(caml_md.Unmapped):
             pandoc_md.to_markdown({'X': content('<p><blink>x</blink></p>')})
