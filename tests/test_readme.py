@@ -5,7 +5,9 @@ Run from the repository root: python3 -I -m unittest discover -s tests -t .
 import csv
 import os
 import re
+import shutil
 import subprocess
+import tempfile
 import unittest
 
 import yaml
@@ -92,6 +94,18 @@ class FrontMatter(unittest.TestCase):
             self.assertNotRegex(text.lower(), r'\bcurrent\b')
         self.assertIn('pubinfo_2027.zip', root)
         self.assertIn('2026-12-30', root)
+
+    def test_does_not_depend_on_the_generated_files(self):
+        with tempfile.TemporaryDirectory() as d:
+            law = os.path.join(d, 'a', 'b', 'c')
+            os.makedirs(law)
+            for name in ('SOURCE.txt', 'lock.tsv') + pubinfo.TABLES:
+                shutil.copy(os.path.join(LAW, name), law)
+            self.assertTrue(render_md.render_index(law) == self.text)
+
+    def test_other_codes_are_said_to_be_absent_without_a_link(self):
+        self.assertEqual(self.text.count('| 0 | not in this repository |'), 29)
+        self.assertNotIn('/issues/', self.text)
 
     def test_table_of_contents_lists_every_code_once(self):
         self.assertIn('table-of-contents', heading_ids(self.text))

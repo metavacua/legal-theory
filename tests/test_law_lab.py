@@ -6,6 +6,7 @@ import csv
 import hashlib
 import os
 import re
+import tempfile
 import unittest
 
 from lxml import etree
@@ -59,6 +60,30 @@ class Vendored(unittest.TestCase):
         self.assertEqual(sha256(os.path.join(LAW, CODE, '1171.xml')),
                          '1aafd629ae8d85829110cf5b22fb1074ae6870847e572046f782811c93a5e06c')
 
+    def test_the_tables_have_the_sha256_of_source_txt(self):
+        with open(os.path.join(LAW, 'SOURCE.txt'), encoding='utf-8') as f:
+            source = f.read()
+        for t in pubinfo.TABLES:
+            self.assertIn('%s  SHA-256 %s ' % (t, sha256(os.path.join(LAW, t))), source)
+
+    def test_lock_has_the_history_lines_of_the_table(self):
+        table = {r[pubinfo.S_ID]: r[pubinfo.S_HISTORY] for r in pubinfo.read_table(os.path.join(LAW, 'LAW_SECTION_TBL.dat'))}
+        for r in lock_rows():
+            self.assertEqual(r['history'], table[r['law_section_id']])
+
+    def test_only_markup_the_sections_use_is_accepted(self):
+        elements, attributes, classes = set(), {}, {}
+        for r in lock_rows():
+            for e in etree.parse(os.path.join(LAW, r['file'])).getroot().iterdescendants():
+                q = etree.QName(e)
+                elements.add((q.namespace, q.localname))
+                for k, v in e.attrib.items():
+                    attributes.setdefault(caml_md.name(e), set()).add(k)
+                    if k == 'class':
+                        classes.setdefault(caml_md.name(e), set()).add(v)
+        self.assertEqual((elements, attributes, classes),
+                         (caml_md.KNOWN, caml_md.KNOWN_ATTRS, caml_md.KNOWN_CLASSES))
+
     def test_the_labor_code_has_no_markup_outside_the_mapping(self):
         for r in lock_rows():
             caml_md.normalize(etree.parse(os.path.join(LAW, r['file'])).getroot())
@@ -76,6 +101,25 @@ class Prototype(unittest.TestCase):
     def test_committed_files_are_exactly_what_the_renderer_writes(self):
         for variant in render_md.VARIANTS:
             self.assertTrue(self.files(variant) == render_md.render(LAW, CODE, variant), variant)
+
+    def test_every_file_ends_with_the_notice(self):
+        for variant in render_md.VARIANTS:
+            for name, text in self.files(variant).items():
+                if name != 'README.md':
+                    self.assertEqual(text.count(render_md.NOTICE), 1, (variant, name))
+
+    def test_the_renderer_refuses_to_write_beside_the_law(self):
+        with tempfile.TemporaryDirectory() as d:
+            law = os.path.join(d, 'src', 'law', 'us-ca')
+            os.makedirs(os.path.join(law, CODE))
+            kept = os.path.join(law, CODE, '1.xml')
+            open(kept, 'w').close()
+            os.symlink(law, os.path.join(d, 'link'))
+            for out in (os.path.join(law, CODE), law, os.path.join(d, 'src', 'law', 'new'), os.path.join(d, 'link', CODE)):
+                with self.assertRaises(SystemExit) as refused:
+                    render_md.write(law, CODE, out, render_md.VARIANTS[0])
+                self.assertIn('law', str(refused.exception))
+            self.assertTrue(os.path.isfile(kept))
 
     def test_each_file_gives_back_its_sections_up_to_whitespace(self):
         source = {r['law_section_id']: r['file'] for r in lock_rows()}

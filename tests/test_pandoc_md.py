@@ -71,8 +71,8 @@ class Mapping(unittest.TestCase):
     def test_leading_and_trailing_space_equal_up_to_whitespace(self):
         roundtrip(self, '<p> (a) text </p>')
 
-    def test_italic_bold_underline(self):
-        roundtrip(self, '<p>the <i>Statutes</i> of <b>this</b> <u>state</u> and <i>Stat</i>utes</p>')
+    def test_italic(self):
+        roundtrip(self, '<p>the <i>Statutes</i> of this state and <i>Stat</i>utes</p>')
 
     def test_fraction(self):
         lines = roundtrip(self, '<p><caml:Fraction><caml:Numerator>1</caml:Numerator>'
