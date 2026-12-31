@@ -1,9 +1,13 @@
 """The normal form of a section's CAML, its vocabulary, and the raw-HTML form of the blocks Markdown cannot hold.
 
 normalize(content): each run of spaces, tabs and line breaks in text becomes one space; space at the start and end
-  of each block (child of caml:Content) is dropped, as HTML and Markdown both drop it; whitespace-only text between
-  blocks is dropped. Nothing else changes. The section's file keeps the bytes this drops.
-canonical(content): the C14N serialization of normalize(content); two sections are the same text when equal.
+  of each block (child of caml:Content) is dropped; whitespace-only text between blocks is dropped. Nothing else
+  changes. The section's file keeps the bytes this drops.
+  This is the repository's own rule, chosen so that each paragraph is one plain Markdown line. XML does not give
+  it: XML passes all whitespace in content to the application, and Canonical XML keeps it. Markdown does not force
+  it: numeric character references could carry the same characters.
+canonical(content): normalize(content) serialized with Canonical XML 1.0 (lxml's method='c14n'). Two sections with
+  equal results are equal up to the whitespace rule above; that is the equality the tests use.
 Markup outside KNOWN raises Unmapped, so nothing is converted by guess.
 
 is_inline(block): a paragraph pandoc writes as Markdown (no attributes, not empty, no block inside it).

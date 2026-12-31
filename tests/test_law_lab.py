@@ -76,7 +76,7 @@ class Prototype(unittest.TestCase):
         for variant in render_md.VARIANTS:
             self.assertTrue(self.files(variant) == render_md.render(LAW, CODE, variant), variant)
 
-    def test_each_file_gives_back_its_sections_exactly(self):
+    def test_each_file_gives_back_its_sections_up_to_whitespace(self):
         source = {r['law_section_id']: r['file'] for r in lock_rows()}
         for variant in render_md.VARIANTS:
             seen = set()

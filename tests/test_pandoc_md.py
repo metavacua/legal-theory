@@ -68,7 +68,7 @@ class Mapping(unittest.TestCase):
         for text in ('1. item', '2) item', '- dash', '+ plus', '= eq', '---', '-----', '--', '===', '~~~', '> quote', '# hash', '    indented'):
             roundtrip(self, '<p>%s</p>' % text.replace('>', '&gt;'))
 
-    def test_leading_and_trailing_space_kept(self):
+    def test_leading_and_trailing_space_equal_up_to_whitespace(self):
         roundtrip(self, '<p> (a) text </p>')
 
     def test_italic_bold_underline(self):
