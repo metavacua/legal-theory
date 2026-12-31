@@ -1,4 +1,4 @@
-"""Copy the current text of California codes from the Legislature's pubinfo archive into src/law/us-ca/.
+"""Copy sections of California codes from the Legislature's pubinfo archive into src/law/us-ca/.
 
 usage: python3 -I -m tools.vendor ARCHIVE OUT_DIR CODE [CODE ...]
   ARCHIVE  path to pubinfo_2027.zip, or its https URL (read by range requests)
@@ -83,7 +83,7 @@ def main(archive, out, codes, now=None):
             whole = 'SHA-256 ' + hashlib.sha256(f.read()).hexdigest()
     today = now or datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d')
     lines = [
-        'The current text of California codes, copied byte for byte from the California Legislature\'s archive',
+        'Sections of California codes, copied byte for byte from the California Legislature\'s archive',
         pubinfo.URL + ' (Legislative Counsel of California).',
         'Downloaded %s. The archive downloaded: %s.' % (today, whole),
         'The archive\'s address does not always serve the same file, so each section file is pinned in lock.tsv',
@@ -91,6 +91,7 @@ def main(archive, out, codes, now=None):
         'Each CODE/<section>.xml is the section\'s text in the Legislature\'s CAML markup. Only sections the table marks',
         'active (ACTIVE_FLG = Y) are copied. A section with two active versions is filed once per version as',
         '<section>~<rest of its LAW_SECTION_TBL id>.xml.',
+        'Some sections take effect after the download: see EFFECTIVE_DATE in LAW_SECTION_TBL.dat, and README.md.',
         'Codes copied: %s.' % ', '.join(sorted({r['code'] for r in rows})),
         'Tables, as in the archive:',
     ] + ['  %s  SHA-256 %s  zip entry time %s' % (t, digest[t][0], digest[t][1]) for t in pubinfo.TABLES]
