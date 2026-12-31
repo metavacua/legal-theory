@@ -8,7 +8,7 @@ normalize(content): each run of spaces, tabs and line breaks in text becomes one
   it: numeric character references could carry the same characters.
 canonical(content): normalize(content) serialized with Canonical XML 1.0 (lxml's method='c14n'). Two sections with
   equal results are equal up to the whitespace rule above; that is the equality the tests use.
-Markup outside KNOWN raises Unmapped, so nothing is converted by guess.
+An element outside KNOWN, an attribute outside KNOWN_ATTRS or a class outside KNOWN_CLASSES raises Unmapped, so nothing is converted by guess.
 
 is_inline(block): a paragraph pandoc writes as Markdown (no attributes, not empty, no block inside it).
 raw_line(block): any other block, as one line of XML/HTML: the EnSpace and EmSpace spans as U+2002 and U+2003,
@@ -23,6 +23,13 @@ CAML = 'http://lc.ca.gov/legalservices/schemas/caml.1#'
 EN, EM, FRAC = '\u2002', '\u2003', '\u2044'
 KNOWN = {(None, n) for n in ('p', 'span', 'br', 'i', 'b', 'u', 'table', 'tbody', 'tr', 'td', 'colgroup', 'col', 'h1',
                             'LabelledField')} | {(CAML, n) for n in ('Fraction', 'Numerator', 'Denominator')}
+# The attributes each element may carry, and the class values, as found in the sections committed so far.
+KNOWN_ATTRS = {'p': {'class'}, 'span': {'class'}, 'col': {'width'},
+               'table': {'border', 'class', 'frame', 'id', 'rules', 'width'},
+               'td': {'align', 'colspan', 'valign', 'width'}}
+KNOWN_CLASSES = {'p': {'Left10Point', 'Center10Point', 'Boundary10', 'Boundary00', 'Indent20', 'HangingIndent1'},
+                 'span': {'EnSpace', 'EmSpace', 'DottedLeaders', 'UnderlinedLeaders'},
+                 'table': {'convertedTable'}}
 BLOCK = {'p', 'table', 'tbody', 'tr', 'td', 'colgroup', 'col', 'h1'}
 VOID = {'br', 'col'}
 WS = re.compile(r'[ \t\r\n]+')
@@ -43,6 +50,13 @@ def name(e):
     if (q.namespace, q.localname) not in KNOWN:
         raise Unmapped('not in the mapping: %r' % e.tag)
     return ('caml:' if q.namespace == CAML else '') + q.localname
+
+
+def check_attributes(e):
+    n = name(e)
+    for k, v in e.attrib.items():
+        if k not in KNOWN_ATTRS.get(n, ()) or (k == 'class' and v not in KNOWN_CLASSES[n]):
+            raise Unmapped('not in the mapping: %s %s="%s"' % (n, k, v))
 
 
 def _strip_edges(block):
@@ -70,7 +84,7 @@ def normalize(content):
         raise Unmapped('the root is not caml:Content')
     for e in x.iter():
         if e is not x:
-            name(e)
+            check_attributes(e)
         for attr in ('text', 'tail'):
             v = getattr(e, attr)
             if v is not None:
