@@ -21,8 +21,8 @@ from lxml import etree
 
 CAML = 'http://lc.ca.gov/legalservices/schemas/caml.1#'
 EN, EM, FRAC = '\u2002', '\u2003', '\u2044'
-KNOWN = {(None, n) for n in ('p', 'span', 'br', 'i', 'b', 'u', 'table', 'tbody', 'tr', 'td', 'colgroup', 'col', 'h1',
-                            'LabelledField')} | {(CAML, n) for n in ('Fraction', 'Numerator', 'Denominator')}
+# The elements found in the sections committed so far. Add one only with a test of its conversion.
+KNOWN = {(None, n) for n in ('p', 'span', 'br', 'i', 'table', 'tbody', 'tr', 'td', 'colgroup', 'col', 'h1')} | {(CAML, n) for n in ('Fraction', 'Numerator', 'Denominator')}
 # The attributes each element may carry, and the class values, as found in the sections committed so far.
 KNOWN_ATTRS = {'p': {'class'}, 'span': {'class'}, 'col': {'width'},
                'table': {'border', 'class', 'frame', 'id', 'rules', 'width'},
