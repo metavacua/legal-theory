@@ -2,7 +2,7 @@
 
 The Markdown is rendered to HTML as GitHub's parser renders it (raw HTML kept: CMARK_OPT_UNSAFE; GitHub's
 sanitizer is not applied), and the HTML is mapped back to CAML by the inverse of tools/caml.lua and
-tools/caml_md.raw_line:
+tools/caml_html.raw_line:
   U+2002, U+2003 in text            -> the empty EnSpace, EmSpace spans
   <span>X</span>, X one of those    -> X as text (the text's own en space, em space or fraction slash)
   <sup>n</sup>U+2044<sub>d</sub>    -> caml:Fraction

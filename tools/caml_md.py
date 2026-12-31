@@ -1,4 +1,4 @@
-"""The normal form of a section's CAML, its vocabulary, and the raw-HTML form of the blocks Markdown cannot hold.
+"""The normal form of a section's CAML, its vocabulary, and which blocks are plain paragraphs.
 
 normalize(content): each run of spaces, tabs and line breaks in text becomes one space; space at the start and end
   of each block (child of caml:Content) is dropped; whitespace-only text between blocks is dropped. Nothing else
@@ -8,12 +8,10 @@ normalize(content): each run of spaces, tabs and line breaks in text becomes one
   it: numeric character references could carry the same characters.
 canonical(content): normalize(content) serialized with Canonical XML 1.0 (lxml's method='c14n'). Two sections with
   equal results are equal up to the whitespace rule above; that is the equality the tests use.
-An element outside KNOWN, an attribute outside KNOWN_ATTRS or a class outside KNOWN_CLASSES raises Unmapped, so nothing is converted by guess.
+An element outside KNOWN, an attribute outside KNOWN_ATTRS or a class outside KNOWN_CLASSES raises
+Unmapped, so nothing is converted by guess.
 
 is_inline(block): a paragraph pandoc writes as Markdown (no attributes, not empty, no block inside it).
-raw_line(block): any other block, as one line of XML/HTML: the EnSpace and EmSpace spans as U+2002 and U+2003,
-  a Fraction as <sup>n</sup>U+2044<sub>d</sub>, and those three characters, where they are the text's own,
-  as <span>&#x2002;</span> (&#x2003;, &#x2044;), the same convention tools/caml.lua uses inside paragraphs.
 """
 import re
 
@@ -22,7 +20,8 @@ from lxml import etree
 CAML = 'http://lc.ca.gov/legalservices/schemas/caml.1#'
 EN, EM, FRAC = '\u2002', '\u2003', '\u2044'
 # The elements found in the sections committed so far. Add one only with a test of its conversion.
-KNOWN = {(None, n) for n in ('p', 'span', 'br', 'i', 'table', 'tbody', 'tr', 'td', 'colgroup', 'col', 'h1')} | {(CAML, n) for n in ('Fraction', 'Numerator', 'Denominator')}
+KNOWN = {(None, n) for n in ('p', 'span', 'br', 'i', 'table', 'tbody', 'tr', 'td', 'colgroup', 'col', 'h1')} | {
+    (CAML, n) for n in ('Fraction', 'Numerator', 'Denominator')}
 # The attributes each element may carry, and the class values, as found in the sections committed so far.
 KNOWN_ATTRS = {'p': {'class'}, 'span': {'class'}, 'col': {'width'},
                'table': {'border', 'class', 'frame', 'id', 'rules', 'width'},
@@ -31,7 +30,6 @@ KNOWN_CLASSES = {'p': {'Left10Point', 'Center10Point', 'Boundary10', 'Boundary00
                  'span': {'EnSpace', 'EmSpace', 'DottedLeaders', 'UnderlinedLeaders'},
                  'table': {'convertedTable'}}
 BLOCK = {'p', 'table', 'tbody', 'tr', 'td', 'colgroup', 'col', 'h1'}
-VOID = {'br', 'col'}
 WS = re.compile(r'[ \t\r\n]+')
 
 
@@ -121,37 +119,3 @@ def is_space(e, cls):
 def is_inline(block):
     return (name(block) == 'p' and not block.attrib and (block.text or len(block))
             and not any(local(d) in BLOCK for d in block.iterdescendants()))
-
-
-def attrs(e):
-    return ''.join(' %s="%s"' % (k, v.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
-                                 .replace('"', '&quot;')) for k, v in e.attrib.items())
-
-
-def _text(s):
-    return ''.join({'&': '&amp;', '<': '&lt;', '>': '&gt;'}.get(ch) or
-                   ('<span>&#x%x;</span>' % ord(ch) if ch in (EN, EM, FRAC) else ch) for ch in s)
-
-
-def _content(e):
-    out = [_text(e.text or '')]
-    for c in e:
-        if is_space(c, 'EnSpace'):
-            out.append(EN)
-        elif is_space(c, 'EmSpace'):
-            out.append(EM)
-        elif fraction(c) is not None:
-            n, d = fraction(c)
-            out.append('<sup>%s</sup>%s<sub>%s</sub>' % (_text(n), FRAC, _text(d)))
-        else:
-            out.append(raw_line(c))
-        out.append(_text(c.tail or ''))
-    return ''.join(out)
-
-
-def raw_line(e):
-    n = name(e)
-    inner = _content(e)
-    if not inner and local(e) in VOID:
-        return '<%s%s/>' % (n, attrs(e))
-    return '<%s%s>%s</%s>' % (n, attrs(e), inner, n)

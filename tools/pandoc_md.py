@@ -1,7 +1,7 @@
 """Write sections of CAML as Markdown with pandoc (HTML reader, gfm writer) and tools/caml.lua.
 
 Python only hands pandoc HTML it can read: each paragraph as it is, a Fraction as <span class="caml-fraction">
-with <sup>/<sub>, and each block Markdown cannot hold (tools/caml_md.raw_line) inside <pre class="caml-raw">,
+with <sup>/<sub>, and each block Markdown cannot hold (tools/caml_html.raw_line) inside <pre class="caml-raw">,
 which the filter writes back as raw HTML. pandoc does the Markdown: escaping, emphasis, line starts.
 The pandoc version is pinned (PANDOC_VERSION): another version may escape differently, and the committed files
 must be what this one writes.
@@ -10,7 +10,7 @@ import html
 import os
 import subprocess
 
-from tools import caml_md
+from tools import caml_html, caml_md
 
 PANDOC_VERSION = '3.1.3'
 FILTER = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'caml.lua')
@@ -50,10 +50,10 @@ def inline_html(e):
         else:
             n = caml_md.name(c)
             inner = inline_html(c)
-            if not inner and caml_md.local(c) in caml_md.VOID:
-                out.append('<%s%s/>' % (n, caml_md.attrs(c)))
+            if not inner and caml_md.local(c) in caml_html.VOID:
+                out.append('<%s%s/>' % (n, caml_html.attrs(c)))
             else:
-                out.append('<%s%s>%s</%s>' % (n, caml_md.attrs(c), inner, n))
+                out.append('<%s%s>%s</%s>' % (n, caml_html.attrs(c), inner, n))
         out.append(esc(c.tail or ''))
     return ''.join(out)
 
@@ -61,7 +61,7 @@ def inline_html(e):
 def blocks_html(content):
     """The HTML pandoc reads for one section's text."""
     x = caml_md.normalize(content)
-    return ''.join('<p>%s</p>' % inline_html(b) if caml_md.is_inline(b) else raw(caml_md.raw_line(b)) for b in x)
+    return ''.join('<p>%s</p>' % inline_html(b) if caml_md.is_inline(b) else raw(caml_html.raw_line(b)) for b in x)
 
 
 def to_markdown(sections):
