@@ -11,7 +11,7 @@ import unittest
 
 from lxml import etree
 
-from tools import caml_md, pubinfo
+from tools import caml_md, md_inverse, pubinfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LAW = os.path.join(ROOT, 'src', 'law', 'us-ca')
@@ -104,6 +104,75 @@ class NothingElseDiffers(unittest.TestCase):
     @staticmethod
     def unescape(s):
         return html.unescape(re.sub(r'\\([!-/:-@\[-`{-~])', r'\1', s))
+
+
+LABEL = re.compile(r'(?:\([A-Za-z0-9]{1,5}\)[ \u25ae]*)+')
+
+
+def substance(content):
+    """What the conversion must keep, one string per block, read without the converter's own normal form.
+
+    Kept: every character of the text in order, emphasis, line breaks, fractions, the blocks and table cells with the
+    cells they span, and the en and em spaces of the markup (shown as U+25AE and U+25AF, so that they stay distinct
+    from the same characters in the text). Not kept, because they are style: the length of a run of spaces, tabs and
+    line breaks, space at the edges of a block, and the attributes for layout (class, width, align, border and the like).
+    """
+    def walk(e):
+        tag = etree.QName(e).localname
+        if tag == 'span' and e.get('class') in ('EnSpace', 'EmSpace'):
+            return '\u25ae' if e.get('class') == 'EnSpace' else '\u25af'
+        inner = (e.text or '') + ''.join(walk(c) + (c.tail or '') for c in e)
+        if tag == 'span':
+            return inner
+        span = '*%s' % e.get('colspan') if e.get('colspan') else ''
+        return '\u27e8%s%s\u27e9%s\u27e8/%s\u27e9' % (tag, span, inner, tag)
+    blocks = []
+    for b in content:
+        s = re.sub(r'[ \t\r\n]+', ' ', walk(b))
+        blocks.append(re.sub(r'^((?:\u27e8[^\u27e9]*\u27e9)+) | ((?:\u27e8/[^\u27e9]*\u27e9)+)$', r'\1\2', s))
+    return blocks
+
+
+def labels(blocks):
+    """The labels at the start of each block, with the space after them: '(h)\u25ae(1)\u25ae'."""
+    found = (LABEL.match(re.sub(r'^(?:\u27e8[^\u27e9]*\u27e9 ?)+', '', b)) for b in blocks)
+    return [m.group(0).rstrip(' ') for m in found if m]
+
+
+class SubstanceIsKept(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.source = {r['law_section_id']: substance(etree.parse(os.path.join(LAW, r['file'])).getroot())
+                      for r in lock_rows()}
+
+    def back(self, variant):
+        d = os.path.join(PROTOTYPES, variant, 'LAB')
+        for name in sorted(os.listdir(d)):
+            if name != 'README.md':
+                with open(os.path.join(d, name), encoding='utf-8', newline='') as f:
+                    yield from md_inverse.sections(f.read())
+
+    def check(self, variant):
+        seen = {}
+        for i, element in self.back(variant):
+            self.assertNotIn(i, seen)
+            seen[i] = substance(element)
+        self.assertEqual(set(seen), set(self.source))
+        for i, blocks in self.source.items():
+            self.assertEqual(labels(seen[i]), labels(blocks), i)
+            self.assertEqual(seen[i], blocks, i)
+
+    def test_in_h1_node_heading(self):
+        self.check('h1-node-heading')
+
+    def test_in_filename_title(self):
+        self.check('filename-title')
+
+    def test_the_labels_are_found(self):
+        found = [l for blocks in self.source.values() for l in labels(blocks)]
+        self.assertGreater(len(found), 10000)
+        i = [r['law_section_id'] for r in lock_rows() if r['section'] == '98'][0]
+        self.assertIn('(h)\u25ae(1)\u25ae', labels(self.source[i]))
 
 
 if __name__ == '__main__':
