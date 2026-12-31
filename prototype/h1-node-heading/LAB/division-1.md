@@ -90,7 +90,7 @@ Except as otherwise prescribed in this code, the provisions of the Government Co
 
 ### [53.](../../../src/law/us-ca/LAB/53.xml "LAB53.199410972") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=53.)
 
-Whenever in Section 1001 or in Part 1 (commencing with [Section 11000][LAB 11000]) of Division 3 of Title 2 of the Government Code “head of the department” or similar designation occurs, the same shall, for the purposes of this code, mean the director, except that in respect to matters which by the express provisions of this code are committed to or retained under the jurisdiction of the Division of Workers’ Compensation, the State Compensation Insurance Fund, the Occupational Safety and Health Standards Board, the Occupational Safety and Health Appeals Board, or the Industrial Welfare Commission the designation shall mean the Division of Workers’ Compensation, the Administrative Director of the Division of Workers’ Compensation, the Workers’ Compensation Appeals Board, the State Compensation Insurance Fund, the Occupational Safety and Health Standards Board, the Occupational Safety and Health Appeals Board, or the Industrial Welfare Commission, as the case may be.
+Whenever in Section 1001 or in Part 1 (commencing with Section 11000) of Division 3 of Title 2 of the Government Code “head of the department” or similar designation occurs, the same shall, for the purposes of this code, mean the director, except that in respect to matters which by the express provisions of this code are committed to or retained under the jurisdiction of the Division of Workers’ Compensation, the State Compensation Insurance Fund, the Occupational Safety and Health Standards Board, the Occupational Safety and Health Appeals Board, or the Industrial Welfare Commission the designation shall mean the Division of Workers’ Compensation, the Administrative Director of the Division of Workers’ Compensation, the Workers’ Compensation Appeals Board, the State Compensation Insurance Fund, the Occupational Safety and Health Standards Board, the Occupational Safety and Health Appeals Board, or the Industrial Welfare Commission, as the case may be.
 
 <p class="history">Amended by Stats. 1994, Ch. 1097, Sec. 2.   Effective January 1, 1995.</p>
 
@@ -350,7 +350,7 @@ The Labor Commissioner may enter into reciprocal agreements with the labor depar
 
 ### [64.5.](../../../src/law/us-ca/LAB/64.5.xml "LAB64.5.20083061") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=64.5.)
 
-When requested by the State Board of Equalization, the department may permit any duly authorized representative of that agency to transmit to the State Board of Equalization information available in the department’s records that indicates a retail establishment is operating without a seller’s permit required by the State Board of Equalization, to assist the State Board of Equalization in determining compliance with the Sales and Use Tax Law (Part 1 (commencing with [Section 6001][LAB 6001]) of Division 2 of the Revenue and Taxation Code).
+When requested by the State Board of Equalization, the department may permit any duly authorized representative of that agency to transmit to the State Board of Equalization information available in the department’s records that indicates a retail establishment is operating without a seller’s permit required by the State Board of Equalization, to assist the State Board of Equalization in determining compliance with the Sales and Use Tax Law (Part 1 (commencing with Section 6001) of Division 2 of the Revenue and Taxation Code).
 
 <p class="history">Added by Stats. 2008, Ch. 306, Sec. 1.   Effective January 1, 2009.</p>
 
@@ -1186,7 +1186,7 @@ The Labor Commissioner shall promulgate all regulations and rules of practice an
 
 ### [98.9.](../../../src/law/us-ca/LAB/98.9.xml "LAB98.9.19781247") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.9.)
 
-Upon a finding by the Labor Commissioner that a willful or deliberate violation of any of the provisions of the Labor Code, within the jurisdiction of the Labor Commissioner, has been committed by a person licensed as a contractor pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code, in the course of such licensed activity, the Labor Commissioner shall immediately, upon expiration of the period for review specified in [Section 98.2][LAB 98.2], or other applicable section, deliver a certified copy of the finding of the violation to the registrar of the Contractors’ State License Board.
+Upon a finding by the Labor Commissioner that a willful or deliberate violation of any of the provisions of the Labor Code, within the jurisdiction of the Labor Commissioner, has been committed by a person licensed as a contractor pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, in the course of such licensed activity, the Labor Commissioner shall immediately, upon expiration of the period for review specified in [Section 98.2][LAB 98.2], or other applicable section, deliver a certified copy of the finding of the violation to the registrar of the Contractors’ State License Board.
 
 <p class="history">Added by Stats. 1978, Ch. 1247.</p>
 
@@ -1194,7 +1194,7 @@ Upon a finding by the Labor Commissioner that a willful or deliberate violation 
 
 ### [98.10.](../../../src/law/us-ca/LAB/98.10.xml "LAB98.10.20163572") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=98.10.)
 
-(a) On or before June 1, 2017, the Labor Commissioner shall develop a model notice pertaining to workplace rights and wage and hour laws for employees of establishments licensed under Chapter 10 (commencing with [Section 7301][LAB 7301]) of Division 3 of the Business and Professions Code. The model posting notice shall be developed using plain language, and in all languages listed in subdivision (c), and be accessible on the Labor Commissioner’s Internet Web site so that it is reasonably accessible to an establishment that must comply with Section 7353.4 of the Business and Professions Code.
+(a) On or before June 1, 2017, the Labor Commissioner shall develop a model notice pertaining to workplace rights and wage and hour laws for employees of establishments licensed under Chapter 10 (commencing with Section 7301) of Division 3 of the Business and Professions Code. The model posting notice shall be developed using plain language, and in all languages listed in subdivision (c), and be accessible on the Labor Commissioner’s Internet Web site so that it is reasonably accessible to an establishment that must comply with Section 7353.4 of the Business and Professions Code.
 
 (b) The model notice shall include information, including, but not limited to, all of the following:
 
@@ -1328,7 +1328,7 @@ The Labor Commissioner shall, upon the written request of the labor department o
 
 ### [107.5.](../../../src/law/us-ca/LAB/107.5.xml "LAB107.5.20224858") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=107.5.)
 
-(a) The Division of Labor Standards Enforcement shall develop recommendations for an industry-specific harassment and discrimination prevention policy and training standard for use by employers in the construction industry. For purposes of this subdivision, “in the construction industry” means performing work associated with construction, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, repair work, and any other work as described by Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code. The training standard shall focus on preventing harassment and discrimination in the construction industry on the basis of sex, race, and national origin, in addition to the other categories protected under Section 12940 of the Government Code.
+(a) The Division of Labor Standards Enforcement shall develop recommendations for an industry-specific harassment and discrimination prevention policy and training standard for use by employers in the construction industry. For purposes of this subdivision, “in the construction industry” means performing work associated with construction, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, repair work, and any other work as described by Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code. The training standard shall focus on preventing harassment and discrimination in the construction industry on the basis of sex, race, and national origin, in addition to the other categories protected under Section 12940 of the Government Code.
 
 (b) To assist in developing this standard, the Director of Industrial Relations shall convene an advisory committee to recommend minimum standards for a harassment and discrimination prevention policy and training program specific to the construction industry. The advisory committee shall be composed of representatives from recognized or certified collective bargaining agents that represent construction workers, construction industry employers or employer associations, labor-management groups in the construction industry, nonprofit organizations that represent women in the construction industry, and other related subject matter experts, and shall also include representatives of the Division of Labor Standards Enforcement, the Division of Occupational Safety and Health, and the Civil Rights Department. The director shall convene the advisory committee no later than March 1, 2020. The advisory committee shall consider the requirements of Section 12950.1 of the Government Code when developing the recommended minimum standard.
 
@@ -3530,14 +3530,13 @@ In any action initiated by a public prosecutor or the Labor Commissioner to enfo
 
 <p class="history">Added by Stats. 2023, Ch. 659, Sec. 2.   (AB 594)   Effective January 1, 2024.</p>
 
-<!-- Cross-reference links: generated by tools/render_md.py (LINK_PATTERNS); not part of the Legislature's text. -->
+<!-- Cross-reference links: generated by tools/render_md.py (link_line); not part of the Legislature's text. -->
 
 [LAB 108]: #sec-108
 [LAB 108.2]: #sec-108.2
 [LAB 108.3]: #sec-108.3
 [LAB 108.4]: #sec-108.4
 [LAB 108.5]: #sec-108.5
-[LAB 11000]: division-7.md#sec-11000
 [LAB 1101]: division-2.md#sec-1101
 [LAB 1102.8]: division-2.md#sec-1102.8
 [LAB 1140]: division-2.md#sec-1140
@@ -3608,7 +3607,6 @@ In any action initiated by a public prosecutor or the Labor Commissioner to enfo
 [LAB 558.1]: division-2.md#sec-558.1
 [LAB 5900]: division-4.md#sec-5900
 [LAB 5950]: division-4.md#sec-5950
-[LAB 6001]: division-4.md#sec-6001
 [LAB 6100]: division-4.5.md#sec-6100
 [LAB 62.5]: #sec-62.5
 [LAB 6300]: division-5.md#sec-6300
@@ -3619,8 +3617,6 @@ In any action initiated by a public prosecutor or the Labor Commissioner to enfo
 [LAB 64]: #sec-64
 [LAB 6400]: division-5.md#sec-6400
 [LAB 6600]: division-5.md#sec-6600
-[LAB 7000]: division-5.md#sec-7000
-[LAB 7301]: division-5.md#sec-7301
 [LAB 87]: #sec-87
 [LAB 90.3]: #sec-90.3
 [LAB 90.5]: #sec-90.5

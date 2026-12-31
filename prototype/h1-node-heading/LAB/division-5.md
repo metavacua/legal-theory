@@ -366,7 +366,7 @@ Any employee who believes that he or she has been discharged or otherwise discri
 
 #### [6313.5.](../../../src/law/us-ca/LAB/6313.5.xml "LAB6313.5.20163724") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6313.5.)
 
-The division, after consultation with the Contractors’ State License Board, shall transmit to the Contractors’ State License Board copies of any citations or other actions taken by the division against a contractor as defined in the Contractors’ State License Law (Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code).
+The division, after consultation with the Contractors’ State License Board, shall transmit to the Contractors’ State License Board copies of any citations or other actions taken by the division against a contractor as defined in the Contractors’ State License Law (Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code).
 
 <p class="history">Amended by Stats. 2016, Ch. 372, Sec. 4.   (SB 465)   Effective January 1, 2017.</p>
 
@@ -1680,9 +1680,9 @@ For this purpose salvage does not include removal of material from premises sole
 
 (b) The employer shall correct unsafe and unhealthy conditions and work practices in a timely manner based on the severity of the hazard.
 
-(c) The employer shall train all employees when the training program is first established, all new employees, and all employees given a new job assignment, and shall train employees whenever new substances, processes, procedures, or equipment are introduced to the workplace and represent a new hazard, and whenever the employer receives notification of a new or previously unrecognized hazard. An employer in the construction industry who is required to be licensed under Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code may use employee training provided to the employer’s employees under a construction industry occupational safety and health training program approved by the division to comply with the requirements of subdivision (a) relating to employee training, and shall only be required to provide training on hazards specific to an employee’s job duties.
+(c) The employer shall train all employees when the training program is first established, all new employees, and all employees given a new job assignment, and shall train employees whenever new substances, processes, procedures, or equipment are introduced to the workplace and represent a new hazard, and whenever the employer receives notification of a new or previously unrecognized hazard. An employer in the construction industry who is required to be licensed under Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code may use employee training provided to the employer’s employees under a construction industry occupational safety and health training program approved by the division to comply with the requirements of subdivision (a) relating to employee training, and shall only be required to provide training on hazards specific to an employee’s job duties.
 
-(d) The employer shall keep appropriate records of steps taken to implement and maintain the program. An employer in the construction industry who is required to be licensed under Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code may use records relating to employee training provided to the employer in connection with an occupational safety and health training program approved by the division to comply with this subdivision, and shall only be required to keep records of those steps taken to implement and maintain the program with respect to hazards specific to an employee’s job duties.
+(d) The employer shall keep appropriate records of steps taken to implement and maintain the program. An employer in the construction industry who is required to be licensed under Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code may use records relating to employee training provided to the employer in connection with an occupational safety and health training program approved by the division to comply with this subdivision, and shall only be required to keep records of those steps taken to implement and maintain the program with respect to hazards specific to an employee’s job duties.
 
 (e) (1) The standards board shall adopt a standard setting forth the employer’s duties under this section, on or before January 1, 1991, consistent with the requirements specified in subdivisions (a), (b), (c), and (d). The standards board, in adopting the standard, shall include substantial compliance criteria for use in evaluating an employer’s injury prevention program. The board may adopt less stringent criteria for employers with few employees and for employers in industries with insignificant occupational safety or health hazards.
 
@@ -1794,7 +1794,7 @@ For this purpose salvage does not include removal of material from premises sole
 
 (2) (A) A requirement that a hospital assign appropriate personnel, other than a health care provider, who meet training standards described in subparagraph (C), to implement the weapon detection screening policy, including the monitoring and operation of the weapons detection devices at each specified public entrance at all times the entrance is open to the public.
 
-(B) A “health care provider” includes any health care professional licensed under Division 2 (commencing with [Section 500][LAB 500]) of the Business and Professions Code.
+(B) A “health care provider” includes any health care professional licensed under Division 2 (commencing with Section 500) of the Business and Professions Code.
 
 (C) (i) A hospital shall implement training for personnel responsible for implementing the weapons detection screening policy that includes a minimum of eight hours of training on all of the following:
 
@@ -3056,7 +3056,7 @@ Within 30 days after the filing of the findings, decision, or order, the appeals
 
 #### [6610.](../../../src/law/us-ca/LAB/6610.xml "LAB6610.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6610.)
 
-Any notice, order, or decision required by this part to be served upon any person either before, during, or after the institution of any proceeding before the appeals board, shall be served in the manner provided by Chapter 5 (commencing with [Section 1010][LAB 1010]) of Title 14 of Part 2 of the Code of Civil Procedure, unless otherwise directed by the appeals board. In the latter event the document shall be served in accordance with the order or direction of the appeals board. The appeals board may, in the cases mentioned in the Code of Civil Procedure, order service to be made by publication of notice of time and place of hearing. Where service is ordered to be made by publication the date of the hearing shall be fixed at more than 30 days from the date of filing the application.
+Any notice, order, or decision required by this part to be served upon any person either before, during, or after the institution of any proceeding before the appeals board, shall be served in the manner provided by Chapter 5 (commencing with Section 1010) of Title 14 of Part 2 of the Code of Civil Procedure, unless otherwise directed by the appeals board. In the latter event the document shall be served in accordance with the order or direction of the appeals board. The appeals board may, in the cases mentioned in the Code of Civil Procedure, order service to be made by publication of notice of time and place of hearing. Where service is ordered to be made by publication the date of the hearing shall be fixed at more than 30 days from the date of filing the application.
 
 <p class="history">Added by Stats. 1973, Ch. 993.</p>
 
@@ -4504,7 +4504,7 @@ As used in this chapter:
 
 (f) “Board” or “standards board” means the Occupational Safety and Health Standards Board.
 
-(g) “Certified qualified conveyance company” means any person, firm, or corporation that (1) possesses a valid contractor’s license if required by Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code and (2) is certified as a qualified conveyance company by the division in accordance with this chapter.
+(g) “Certified qualified conveyance company” means any person, firm, or corporation that (1) possesses a valid contractor’s license if required by Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code and (2) is certified as a qualified conveyance company by the division in accordance with this chapter.
 
 (h) “Certified competent conveyance mechanic” means any person who has been determined by the division to have the qualifications and ability of a competent journey-level conveyance mechanic and is so certified by the division in accordance with this chapter.
 
@@ -4626,7 +4626,7 @@ No conveyance shall be operated in this state unless a permit for its operation 
 
 (1) At a minimum, the applicant for a permit under this section shall meet all of the following requirements:
 
-(A) The applicant shall hold a current elevator contractor’s license issued pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code.
+(A) The applicant shall hold a current elevator contractor’s license issued pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code.
 
 (B) The applicant shall be a certified qualified conveyance company.
 
@@ -5272,7 +5272,7 @@ Fees shall be paid before issuance of a permit to operate a passenger tramway, e
 
 #### [7353.](../../../src/law/us-ca/LAB/7353.xml "LAB7353.201631212") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7353.)
 
-(a) A passenger tramway shall not be constructed or altered until the plans and design information have been properly certified to the division by an engineer qualified under the Professional Engineers Act (Chapter 7 (commencing with [Section 6700][LAB 6700]) of Division 3 of the Business and Professions Code).
+(a) A passenger tramway shall not be constructed or altered until the plans and design information have been properly certified to the division by an engineer qualified under the Professional Engineers Act (Chapter 7 (commencing with Section 6700) of Division 3 of the Business and Professions Code).
 
 (b) Any person who owns, has custody of, manages, or operates a passenger tramway shall notify the division prior to any major repair of the tramway.
 
@@ -5282,7 +5282,7 @@ Fees shall be paid before issuance of a permit to operate a passenger tramway, e
 
 #### [7354.](../../../src/law/us-ca/LAB/7354.xml "LAB7354.201631213") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7354.)
 
-The division shall not issue an operating permit to operate a passenger tramway until it receives certification in writing by an engineer qualified under the Professional Engineers Act (Chapter 7 (commencing with [Section 6700][LAB 6700]) of Division 3 of the Business and Professions Code) that the erection work on the tramway has been completed in accordance with the design and erection plans for the tramway.
+The division shall not issue an operating permit to operate a passenger tramway until it receives certification in writing by an engineer qualified under the Professional Engineers Act (Chapter 7 (commencing with Section 6700) of Division 3 of the Business and Professions Code) that the erection work on the tramway has been completed in accordance with the design and erection plans for the tramway.
 
 <p class="history">Amended by Stats. 2016, Ch. 31, Sec. 213.   (SB 836)   Effective June 27, 2016.</p>
 
@@ -5290,7 +5290,7 @@ The division shall not issue an operating permit to operate a passenger tramway 
 
 #### [7354.5.](../../../src/law/us-ca/LAB/7354.5.xml "LAB7354.5.201631214") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7354.5.)
 
-(a) Notwithstanding any other provision of this chapter, in any case in which an insurer admitted to transact insurance in this state has inspected or caused to be inspected, by a qualified, licensed professional engineer registered in California pursuant to Chapter 7 (commencing with [Section 6700][LAB 6700]) of Division 3 of the Business and Professions Code, any passenger tramway used as a ski lift, the division may, if it finds those inspections were made according to subdivisions (a) and (b) of [Section 7344][LAB 7344], accept the inspections in lieu of any other inspections for that year, except that the initial inspection of a new ski lift or of a major alteration to an existing ski lift shall be performed by a division safety engineer. A private inspector shall, before commencing his or her duties therein, secure from the division a certificate of competency to make inspections. The division may determine the competency of any applicant for a certificate, either by examination or by other satisfactory proof of qualification.
+(a) Notwithstanding any other provision of this chapter, in any case in which an insurer admitted to transact insurance in this state has inspected or caused to be inspected, by a qualified, licensed professional engineer registered in California pursuant to Chapter 7 (commencing with Section 6700) of Division 3 of the Business and Professions Code, any passenger tramway used as a ski lift, the division may, if it finds those inspections were made according to subdivisions (a) and (b) of [Section 7344][LAB 7344], accept the inspections in lieu of any other inspections for that year, except that the initial inspection of a new ski lift or of a major alteration to an existing ski lift shall be performed by a division safety engineer. A private inspector shall, before commencing his or her duties therein, secure from the division a certificate of competency to make inspections. The division may determine the competency of any applicant for a certificate, either by examination or by other satisfactory proof of qualification.
 
 (b) The division may rescind at any time, upon good cause being shown therefor, and after hearing, if requested, any certificate of competency issued by it to a ski lift inspector. The inspection reports made to the division shall be in a form and content as the division finds necessary for acceptance as a proper inspection made by a private inspector.
 
@@ -6402,7 +6402,7 @@ The division shall promulgate and formulate rules and regulations for adoption b
 
 ### [7903.](../../../src/law/us-ca/LAB/7903.xml "LAB7903.19681113") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7903.)
 
-The division or a public entity shall not issue the original certificate of inspection for an amusement ride until it receives certification in writing by an engineer qualified under the Civil and Professional Engineers Act (Chapter 7 (commencing with [Section 6700][LAB 6700]) of Division 3 of the Business and Professions Code) that such amusement ride meets the requirements established by the division for amusement rides.
+The division or a public entity shall not issue the original certificate of inspection for an amusement ride until it receives certification in writing by an engineer qualified under the Civil and Professional Engineers Act (Chapter 7 (commencing with Section 6700) of Division 3 of the Business and Professions Code) that such amusement ride meets the requirements established by the division for amusement rides.
 
 <p class="history">Added by Stats. 1968, Ch. 1113.</p>
 
@@ -8068,9 +8068,8 @@ Nothing in this part relieves an employer from conducting any other training req
 
 <p class="history">Added by Stats. 2022, Ch. 759, Sec. 2.   (AB 1775)   Effective January 1, 2023.</p>
 
-<!-- Cross-reference links: generated by tools/render_md.py (LINK_PATTERNS); not part of the Legislature's text. -->
+<!-- Cross-reference links: generated by tools/render_md.py (link_line); not part of the Legislature's text. -->
 
-[LAB 1010]: division-2.md#sec-1010
 [LAB 132a]: division-1.md#sec-132a
 [LAB 140]: division-1.md#sec-140
 [LAB 142.3]: division-1.md#sec-142.3
@@ -8090,7 +8089,6 @@ Nothing in this part relieves an employer from conducting any other training req
 [LAB 3700]: division-4.md#sec-3700
 [LAB 3702]: division-4.md#sec-3702
 [LAB 3725]: division-4.md#sec-3725
-[LAB 500]: division-2.md#sec-500
 [LAB 5401.7]: division-4.md#sec-5401.7
 [LAB 62.5]: division-1.md#sec-62.5
 [LAB 6300]: #sec-6300
@@ -8150,12 +8148,10 @@ Nothing in this part relieves an employer from conducting any other training req
 [LAB 6600]: #sec-6600
 [LAB 6601]: #sec-6601
 [LAB 6602]: #sec-6602
-[LAB 6700]: #sec-6700
 [LAB 6710]: #sec-6710
 [LAB 6717]: #sec-6717
 [LAB 6800]: #sec-6800
 [LAB 6901]: #sec-6901
-[LAB 7000]: #sec-7000
 [LAB 7151]: #sec-7151
 [LAB 7250]: #sec-7250
 [LAB 7265]: #sec-7265

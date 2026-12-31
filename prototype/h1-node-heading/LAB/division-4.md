@@ -970,7 +970,7 @@ The exclusions of this section do not exclude any person or organization from th
 
 ##### [3302.](../../../src/law/us-ca/LAB/3302.xml "LAB3302.200210981") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3302.)
 
-(a) (1) When a licensed contractor enters an agreement with a temporary employment agency, employment referral service, labor contractor, or other similar entity for the entity to supply the contractor with an individual to perform acts or contracts for which the contractor’s license is required under Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code and the licensed contractor is responsible for supervising the employee’s work, the temporary employment agency, employment referral service, labor contractor, or other similar entity shall pay workers’ compensation premiums based on the contractor’s experience modification rating.
+(a) (1) When a licensed contractor enters an agreement with a temporary employment agency, employment referral service, labor contractor, or other similar entity for the entity to supply the contractor with an individual to perform acts or contracts for which the contractor’s license is required under Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code and the licensed contractor is responsible for supervising the employee’s work, the temporary employment agency, employment referral service, labor contractor, or other similar entity shall pay workers’ compensation premiums based on the contractor’s experience modification rating.
 
 (2) The temporary employment agency, employment referral service, labor contractor, or other similar entity described in paragraph (1) shall report to the insurer both of the following:
 
@@ -1302,7 +1302,7 @@ Notwithstanding Sections 3351 and 3352, a ward of the juvenile court committed t
 
 For the purposes of this division:
 
-(a) Except as provided in subdivisions (b) and (c), each person engaged in suppressing a fire pursuant to [Section 4153][LAB 4153] or 4436 of the Public Resources Code, and each person (other than an independent contractor or an employee of an independent contractor) engaged in suppressing a fire at the request of a public officer or employee charged with the duty of preventing or suppressing fires, is deemed, except when the entity is the United States or an agency thereof, to be an employee of the public entity that he is serving or assisting in the suppression of the fire, and is entitled to receive compensation from such public entity in accordance with the provisions of this division. When the entity being served is the United States or an agency thereof, the State Department of Corrections shall be deemed the employer and the cost of workers’ compensation may be considered in fixing the reimbursement paid by the United States for the service of prisoners. A person is engaged in suppressing a fire only during the period he (1) is actually fighting the fire, (2) is being transported to or from the fire, or (3) is engaged in training exercises for fire suppression.
+(a) Except as provided in subdivisions (b) and (c), each person engaged in suppressing a fire pursuant to Section 4153 or 4436 of the Public Resources Code, and each person (other than an independent contractor or an employee of an independent contractor) engaged in suppressing a fire at the request of a public officer or employee charged with the duty of preventing or suppressing fires, is deemed, except when the entity is the United States or an agency thereof, to be an employee of the public entity that he is serving or assisting in the suppression of the fire, and is entitled to receive compensation from such public entity in accordance with the provisions of this division. When the entity being served is the United States or an agency thereof, the State Department of Corrections shall be deemed the employer and the cost of workers’ compensation may be considered in fixing the reimbursement paid by the United States for the service of prisoners. A person is engaged in suppressing a fire only during the period he (1) is actually fighting the fire, (2) is being transported to or from the fire, or (3) is engaged in training exercises for fire suppression.
 
 (b) A member of the armed forces of the United States while serving under military command in suppressing a fire is not an employee of a public entity.
 
@@ -2436,7 +2436,7 @@ Notwithstanding the precise elements of an award of compensation benefits, and n
 
 (B) All of the owners of the real property which is subject to the foreclosure at their last address as shown on the latest equalized assessment roll.
 
-(c) Upon the expiration of 20 days following recording of the judgment and notice of intent to foreclose, the trustee may proceed to sell the real property. Any sale by the trustee shall be conducted in accordance with Article 1 (commencing with [Section 2920][LAB 2920]) of Chapter 2 of Title 14 of Part 4 of Division 3 of the Civil Code applicable to the exercise of powers of sale of property under powers created by mortgages and deeds of trust.
+(c) Upon the expiration of 20 days following recording of the judgment and notice of intent to foreclose, the trustee may proceed to sell the real property. Any sale by the trustee shall be conducted in accordance with Article 1 (commencing with Section 2920) of Chapter 2 of Title 14 of Part 4 of Division 3 of the Civil Code applicable to the exercise of powers of sale of property under powers created by mortgages and deeds of trust.
 
 (d) The director may authorize any person, including an attorney, corporation, or other business entity, to act as trustee pursuant to subdivision (b).
 
@@ -2764,7 +2764,7 @@ As used in this article:
 
 ##### [3742.](../../../src/law/us-ca/LAB/3742.xml "LAB3742.201236323") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3742.)
 
-(a) The Self-Insurers’ Security Fund shall be established as a Nonprofit Mutual Benefit Corporation pursuant to Part 3 (commencing with [Section 7110][LAB 7110]) of Division 2 of Title 1 of the Corporations Code and this article. If any provision of the Nonprofit Mutual Benefit Corporation Law conflicts with any provision of this article, the provisions of this article shall apply. Each private self-insurer shall participate as a member in the fund, unless its liabilities have been turned over to the fund pursuant to [Section 3701.5][LAB 3701.5], at which time its membership in the fund is relinquished.
+(a) The Self-Insurers’ Security Fund shall be established as a Nonprofit Mutual Benefit Corporation pursuant to Part 3 (commencing with Section 7110) of Division 2 of Title 1 of the Corporations Code and this article. If any provision of the Nonprofit Mutual Benefit Corporation Law conflicts with any provision of this article, the provisions of this article shall apply. Each private self-insurer shall participate as a member in the fund, unless its liabilities have been turned over to the fund pursuant to [Section 3701.5][LAB 3701.5], at which time its membership in the fund is relinquished.
 
 (b) The fund shall be governed by a board of trustees with no more than eight members, as established by the bylaws of the Self-Insurers’ Security Fund. The director shall hold ex officio status, with full powers equal to those of a trustee, except that the director shall not have a vote. The director, or a delegate authorized in writing to act as the director’s representative on the board of trustees, shall carry out exclusively the responsibilities set forth in Division 1 (commencing with [Section 50][LAB 50]) through Division 4 (commencing with [Section 3200][LAB 3200]) and shall not have the obligations of a trustee under the Nonprofit Mutual Benefit Corporation Law. The fund shall adopt bylaws to segregate the director from all matters that may involve fund litigation against the department or fund participation in legal proceedings before the director. Although not voting, the director or a delegate authorized in writing to represent the director, shall be counted toward a quorum of trustees. The remaining trustees shall be representatives of private self-insurers. The self-insurer trustees shall be elected by the members of the fund, each member having one vote. Trustees shall be elected to four-year terms, and shall serve until their successors are elected and assume office pursuant to the bylaws of the fund.
 
@@ -5112,13 +5112,13 @@ A provider shall not be excluded from any list of contracted providers that is s
 
 (5) “Provider” means any of the following:
 
-(A) Any person licensed or certified pursuant to Division 2 (commencing with [Section 500][LAB 500]) of the Business and Professions Code.
+(A) Any person licensed or certified pursuant to Division 2 (commencing with Section 500) of the Business and Professions Code.
 
 (B) Any person licensed pursuant to the Chiropractic Initiative Act or the Osteopathic Initiative Act.
 
 (C) Any person licensed pursuant to Chapter 2.5 (commencing with Section 1440) of Division 2 of the Health and Safety Code.
 
-(D) A clinic, health dispensary, or health facility licensed pursuant to Division 2 (commencing with [Section 1200][LAB 1200]) of the Health and Safety Code.
+(D) A clinic, health dispensary, or health facility licensed pursuant to Division 2 (commencing with Section 1200) of the Health and Safety Code.
 
 (E) Any entity exempt from licensure pursuant to Section 1206 of the Health and Safety Code.
 
@@ -5170,7 +5170,7 @@ A provider shall not be excluded from any list of contracted providers that is s
 
 (1) Each utilization review process that modifies or denies requests for authorization of medical treatment shall be governed by written policies and procedures. These policies and procedures shall ensure that decisions based on the medical necessity to cure and relieve of proposed medical treatment services are consistent with the schedule for medical treatment utilization, including the drug formulary, adopted pursuant to [Section 5307.27][LAB 5307.27].
 
-(2) (A) Unless otherwise indicated in this section, a physician providing treatment under [Section 4600][LAB 4600] shall send any request for authorization for medical treatment, with supporting documentation, to the claims administrator for the employer, insurer, or other entity according to rules adopted by the administrative director. The employer, insurer, or other entity shall employ or designate a medical director who holds an unrestricted license to practice medicine in this state issued pursuant to [Section 2050][LAB 2050] or 2450 of the Business and Professions Code. The medical director shall ensure that the process by which the employer or other entity reviews and approves, modifies, or denies requests by physicians prior to, retrospectively, or concurrent with the provision of medical treatment services complies with the requirements of this section. This section does not limit the existing authority of the Medical Board of California.
+(2) (A) Unless otherwise indicated in this section, a physician providing treatment under [Section 4600][LAB 4600] shall send any request for authorization for medical treatment, with supporting documentation, to the claims administrator for the employer, insurer, or other entity according to rules adopted by the administrative director. The employer, insurer, or other entity shall employ or designate a medical director who holds an unrestricted license to practice medicine in this state issued pursuant to Section 2050 or 2450 of the Business and Professions Code. The medical director shall ensure that the process by which the employer or other entity reviews and approves, modifies, or denies requests by physicians prior to, retrospectively, or concurrent with the provision of medical treatment services complies with the requirements of this section. This section does not limit the existing authority of the Medical Board of California.
 
 (B) A request for authorization, including its supporting documentation, shall not be altered or amended by any entity other than the requesting physician or provider prior to the submission of the request to the claims administrator in accordance with subparagraph (A). This subparagraph is declaratory of existing law.
 
@@ -6930,7 +6930,7 @@ Whenever any member of a University of California fire department specified in [
 
 ##### [4804.2.](../../../src/law/us-ca/LAB/4804.2.xml "LAB4804.2.19721149") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4804.2.)
 
-It shall be the duty of the appeals board to determine in the case of members of a University of California fire department specified in [Section 4804][LAB 4804]. 1, upon request of the Regents of the University of California, whether or not the disability referred to in [Section 4804.1][LAB 4804.1] arose out of and in the course of duty. The appeals board shall, also in any disputed case, determine when such disability ceases.
+It shall be the duty of the appeals board to determine in the case of members of a University of California fire department specified in Section 4804. 1, upon request of the Regents of the University of California, whether or not the disability referred to in [Section 4804.1][LAB 4804.1] arose out of and in the course of duty. The appeals board shall, also in any disputed case, determine when such disability ceases.
 
 <p class="history">Added by Stats. 1972, Ch. 1149.</p>
 
@@ -7338,7 +7338,7 @@ The appeals board may determine, and allow as liens against any sum to be paid a
 
 #### [4903.06.](../../../src/law/us-ca/LAB/4903.06.xml "LAB4903.06.201236364") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=4903.06.)
 
-(a) Any lien filed pursuant to subdivision (b) of [Section 4903][LAB 4903] prior to January 1, 2013, and any cost that was filed as a lien prior to January 1, 2013, shall be subject to a lien activation fee unless the lien claimant provides proof of having paid a filing fee as previously required by former [Section 4903.05][LAB 4903.05] as added by Chapter 639 of the Statutes of 2003.
+(a) Any lien filed pursuant to subdivision (b) of [Section 4903][LAB 4903] prior to January 1, 2013, and any cost that was filed as a lien prior to January 1, 2013, shall be subject to a lien activation fee unless the lien claimant provides proof of having paid a filing fee as previously required by former Section 4903.05 as added by Chapter 639 of the Statutes of 2003.
 
 (1) The lien claimant shall pay a lien activation fee of one hundred dollars (\$100) to the Division of Workers’ Compensation on or before January 1, 2014. The fee shall be collected through an electronic payment system that accepts major credit cards and any additional forms of electronic payment selected by the administrative director. If the administrative director contracts with a service provider for the processing of electronic payments, any processing fee shall be absorbed by the division and not added to the fee charged to the lien filer.
 
@@ -7456,7 +7456,7 @@ The appeals board shall determine and allow as a first lien against any sum to b
 
 (c) The injured worker shall not be liable for any underlying obligation if a lien claim has not been filed and served within the allowable period. Except when the lien claimant is the applicant as provided in [Section 5501][LAB 5501] or as otherwise permitted by rules of practice and procedure adopted by the appeals board, a lien claimant shall not file a declaration of readiness to proceed in any case until the case-in-chief has been resolved.
 
-(d) This section shall not apply to civil actions brought under the Cartwright Act (Chapter 2 (commencing with Section 16700) of Part 2 of Division 7 of the Business and Professions Code), the Unfair Practices Act (Chapter 4 (commencing with Section 17000) of Part 2 of Division 7 of the Business and Professions Code), or the federal Racketeer Influenced and Corrupt Organization Act (Chapter 96 (commencing with [Section 1961][LAB 1961]) of Title 18 of the United States Code) based on concerted action with other insurers that are not parties to the case in which the lien or claim is filed.
+(d) This section shall not apply to civil actions brought under the Cartwright Act (Chapter 2 (commencing with Section 16700) of Part 2 of Division 7 of the Business and Professions Code), the Unfair Practices Act (Chapter 4 (commencing with Section 17000) of Part 2 of Division 7 of the Business and Professions Code), or the federal Racketeer Influenced and Corrupt Organization Act (Chapter 96 (commencing with Section 1961) of Title 18 of the United States Code) based on concerted action with other insurers that are not parties to the case in which the lien or claim is filed.
 
 <p class="history">Amended by Stats. 2012, Ch. 363, Sec. 68.   (SB 863)   Effective January 1, 2013.</p>
 
@@ -8108,7 +8108,7 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 (A) “Administer” or “administered” has the meaning defined by Section 4016 of the Business and Professions Code.
 
-(B) “Compounded drug product” means any drug product subject to Article 4.5 (commencing with [Section 1735][LAB 1735]) of Division 17 of Title 16 of the California Code of Regulations or other regulation adopted by the State Board of Pharmacy to govern the practice of compounding.
+(B) “Compounded drug product” means any drug product subject to Article 4.5 (commencing with Section 1735) of Division 17 of Title 16 of the California Code of Regulations or other regulation adopted by the State Board of Pharmacy to govern the practice of compounding.
 
 (C) “Dispensed” means furnished to or for a patient as contemplated by Section 4024 of the Business and Professions Code and does not include “administered.”
 
@@ -9720,9 +9720,8 @@ The undertaking shall be filed with the appeals board. The certificate of the ap
 
 <p class="history">Amended by Stats. 1965, Ch. 1513.</p>
 
-<!-- Cross-reference links: generated by tools/render_md.py (LINK_PATTERNS); not part of the Legislature's text. -->
+<!-- Cross-reference links: generated by tools/render_md.py (link_line); not part of the Legislature's text. -->
 
-[LAB 1200]: division-2.md#sec-1200
 [LAB 129]: division-1.md#sec-129
 [LAB 129.5]: division-1.md#sec-129.5
 [LAB 132a]: division-1.md#sec-132a
@@ -9733,11 +9732,7 @@ The undertaking shall be filed with the appeals board. The certificate of the ap
 [LAB 139.32]: division-1.md#sec-139.32
 [LAB 139.48]: division-1.md#sec-139.48
 [LAB 139.5]: division-1.md#sec-139.5
-[LAB 1735]: division-2.md#sec-1735
-[LAB 1961]: division-2.md#sec-1961
-[LAB 2050]: division-2.md#sec-2050
 [LAB 2775]: division-3.md#sec-2775
-[LAB 2920]: division-3.md#sec-2920
 [LAB 3200]: #sec-3200
 [LAB 3201.5]: #sec-3201.5
 [LAB 3201.7]: #sec-3201.7
@@ -9814,7 +9809,6 @@ The undertaking shall be filed with the appeals board. The certificate of the ap
 [LAB 4062.3]: #sec-4062.3
 [LAB 4064]: #sec-4064
 [LAB 4151]: #sec-4151
-[LAB 4153]: #sec-4153
 [LAB 4351]: #sec-4351
 [LAB 4353]: #sec-4353
 [LAB 4406]: #sec-4406
@@ -9878,7 +9872,6 @@ The undertaking shall be filed with the appeals board. The certificate of the ap
 [LAB 4754]: #sec-4754
 [LAB 4754.2]: #sec-4754.2
 [LAB 4800]: #sec-4800
-[LAB 4804]: #sec-4804
 [LAB 4804.1]: #sec-4804.1
 [LAB 4806]: #sec-4806
 [LAB 4816]: #sec-4816
@@ -9894,7 +9887,6 @@ The undertaking shall be filed with the appeals board. The certificate of the ap
 [LAB 4906]: #sec-4906
 [LAB 4909]: #sec-4909
 [LAB 50]: division-1.md#sec-50
-[LAB 500]: division-2.md#sec-500
 [LAB 5000]: #sec-5000
 [LAB 5100]: #sec-5100
 [LAB 5101]: #sec-5101
@@ -9945,7 +9937,5 @@ The undertaking shall be filed with the appeals board. The certificate of the ap
 [LAB 6401.7]: division-5.md#sec-6401.7
 [LAB 6409]: division-5.md#sec-6409
 [LAB 6409.1]: division-5.md#sec-6409.1
-[LAB 7000]: division-5.md#sec-7000
-[LAB 7110]: division-5.md#sec-7110
 [LAB 77.5]: division-1.md#sec-77.5
 [LAB 96]: division-1.md#sec-96

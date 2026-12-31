@@ -245,7 +245,7 @@ The Legislature finds and determines that special provision must be made for the
 
 (e) Nothing in this section prohibits the parties to a valid collective bargaining agreement from establishing alternative provisions for payment of wages to events employees covered by this section if those provisions do not exceed the time limitation established in [Section 204][LAB 204].
 
-(f) Nothing in this section should be read to affect the interpretation or application of Article 1 (commencing with [Section 1251][LAB 1251]) of Chapter 5 of Part 1 of Division 1 of the Unemployment Insurance Code, including Section 1253.8 of that article.
+(f) Nothing in this section should be read to affect the interpretation or application of Article 1 (commencing with Section 1251) of Chapter 5 of Part 1 of Division 1 of the Unemployment Insurance Code, including Section 1253.8 of that article.
 
 <p class="history">Added by Stats. 2019, Ch. 700, Sec. 1.   (SB 286)   Effective January 1, 2020.</p>
 
@@ -385,7 +385,7 @@ The provisions of this section shall not apply if there exists a collective barg
 
 #### [204.11.](../../../src/law/us-ca/LAB/204.11.xml "LAB204.11.20178311") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=204.11.)
 
-Commission wages paid to any employee who is licensed pursuant to the Barbering and Cosmetology Act (Chapter 10 (commencing with [Section 7301][LAB 7301]) of Division 3 of the Business and Professions Code) are due and payable at least twice during each calendar month on a day designated in advance by the employer as the regular payday. For any employee who is licensed pursuant to the Barbering and Cosmetology Act (Chapter 10 (commencing with [Section 7301][LAB 7301]) of Division 3 of the Business and Professions Code), wages that are paid to that employee for providing services for which such a license is required, when paid as a percentage or a flat sum portion of the sums paid to the employer by the client recipient of such service, and for selling goods, constitute commissions, provided that the employee is paid, in every pay period in which hours are worked, a regular base hourly rate of at least two times the state minimum wage rate for all hours worked in addition to commissions paid. The employee and employer may agree to a commission in addition to the base hourly rate. An employee may be compensated for rest and recovery periods at a rate of pay not less than the employee’s regular base hourly rate. Nothing in this section shall be interpreted to limit any rights or remedies otherwise available under state or federal law, including the right to overtime compensation.
+Commission wages paid to any employee who is licensed pursuant to the Barbering and Cosmetology Act (Chapter 10 (commencing with Section 7301) of Division 3 of the Business and Professions Code) are due and payable at least twice during each calendar month on a day designated in advance by the employer as the regular payday. For any employee who is licensed pursuant to the Barbering and Cosmetology Act (Chapter 10 (commencing with Section 7301) of Division 3 of the Business and Professions Code), wages that are paid to that employee for providing services for which such a license is required, when paid as a percentage or a flat sum portion of the sums paid to the employer by the client recipient of such service, and for selling goods, constitute commissions, provided that the employee is paid, in every pay period in which hours are worked, a regular base hourly rate of at least two times the state minimum wage rate for all hours worked in addition to commissions paid. The employee and employer may agree to a commission in addition to the base hourly rate. An employee may be compensated for rest and recovery periods at a rate of pay not less than the employee’s regular base hourly rate. Nothing in this section shall be interpreted to limit any rights or remedies otherwise available under state or federal law, including the right to overtime compensation.
 
 <p class="history">Added by Stats. 2017, Ch. 831, Sec. 1.   (SB 490)   Effective January 1, 2018.</p>
 
@@ -393,7 +393,7 @@ Commission wages paid to any employee who is licensed pursuant to the Barbering 
 
 #### [204.2.](../../../src/law/us-ca/LAB/204.2.xml "LAB204.2.19701237") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=204.2.)
 
-Salaries of executive, administrative, and professional employees of employers covered by the Fair Labor Standards Act, as set forth pursuant to Section 13(a)(1) of the Fair Labor Standards Act of 1938, as amended through March 1, 1969, (Title 29, [Section 213(a)(1)][LAB 213], United States Code) in Part 541 of Title 29 of the Code of Federal Regulations, as that part now reads, earned for labor performed in excess of 40 hours in a calendar week are due and payable on or before the 26th day of the calendar month immediately following the month in which such labor was performed. However, when such employees are covered by a collective bargaining agreement that provides different pay arrangements, those arrangements will apply to the covered employees.
+Salaries of executive, administrative, and professional employees of employers covered by the Fair Labor Standards Act, as set forth pursuant to Section 13(a)(1) of the Fair Labor Standards Act of 1938, as amended through March 1, 1969, (Title 29, Section 213(a)(1), United States Code) in Part 541 of Title 29 of the Code of Federal Regulations, as that part now reads, earned for labor performed in excess of 40 hours in a calendar week are due and payable on or before the 26th day of the calendar month immediately following the month in which such labor was performed. However, when such employees are covered by a collective bargaining agreement that provides different pay arrangements, those arrangements will apply to the covered employees.
 
 <p class="history">Added by Stats. 1970, Ch. 1237.</p>
 
@@ -607,7 +607,7 @@ Nothing in this article shall limit the right of any wage claimant to sue direct
 
 #### [218.5.](../../../src/law/us-ca/LAB/218.5.xml "LAB218.5.20131421") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=218.5.)
 
-(a) In any action brought for the nonpayment of wages, fringe benefits, or health and welfare or pension fund contributions, the court shall award reasonable attorney’s fees and costs to the prevailing party if any party to the action requests attorney’s fees and costs upon the initiation of the action. However, if the prevailing party in the court action is not an employee, attorney’s fees and costs shall be awarded pursuant to this section only if the court finds that the employee brought the court action in bad faith. This section shall not apply to an action brought by the Labor Commissioner. This section shall not apply to a surety issuing a bond pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code or to an action to enforce a mechanics lien brought under Chapter 4 (commencing with Section 8400) of Title 2 of Part 6 of Division 4 of the Civil Code.
+(a) In any action brought for the nonpayment of wages, fringe benefits, or health and welfare or pension fund contributions, the court shall award reasonable attorney’s fees and costs to the prevailing party if any party to the action requests attorney’s fees and costs upon the initiation of the action. However, if the prevailing party in the court action is not an employee, attorney’s fees and costs shall be awarded pursuant to this section only if the court finds that the employee brought the court action in bad faith. This section shall not apply to an action brought by the Labor Commissioner. This section shall not apply to a surety issuing a bond pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code or to an action to enforce a mechanics lien brought under Chapter 4 (commencing with Section 8400) of Title 2 of Part 6 of Division 4 of the Civil Code.
 
 (b) This section does not apply to any cause of action for which attorney’s fees are recoverable under [Section 1194][LAB 1194].
 
@@ -977,7 +977,7 @@ The penalty shall be recovered by the Labor Commissioner as part of a hearing he
 
 (E) The exemption for participants, director, and staff of a live-in alternative to an incarceration rehabilitation program with special focus on substance abusers provided in Section 8002 of the Penal Code.
 
-(F) The exemption for any crew member employed on a commercial passenger fishing boat licensed pursuant to Article 5 (commencing with [Section 7920][LAB 7920]) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code provided in any applicable order of the Industrial Welfare Commission.
+(F) The exemption for any crew member employed on a commercial passenger fishing boat licensed pursuant to Article 5 (commencing with Section 7920) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code provided in any applicable order of the Industrial Welfare Commission.
 
 (G) The exemption for any individual participating in a national service program provided in any applicable order of the Industrial Welfare Commission.
 
@@ -1465,7 +1465,7 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 (2) For purposes of this section, “emergency rescue personnel” means any person who is an officer, employee, or member of a fire department or fire protection or firefighting agency of the federal government, the State of California, a city, county, city and county, district, or other public or municipal corporation or political subdivision of this state, or of a sheriff’s department, police department, or a private fire department, or of a disaster medical response entity sponsored or requested by this state, whether that person is a volunteer or partly paid or fully paid, while he or she is actually engaged in providing emergency services as defined by Section 1799.107 of the Health and Safety Code.
 
-(3) For purposes of this section, “health care provider” means any person licensed or certified pursuant to Division 2 (commencing with [Section 500][LAB 500]) of the Business and Professions Code, or licensed pursuant to the Osteopathic Initiative Act, or the Chiropractic Initiative Act.
+(3) For purposes of this section, “health care provider” means any person licensed or certified pursuant to Division 2 (commencing with Section 500) of the Business and Professions Code, or licensed pursuant to the Osteopathic Initiative Act, or the Chiropractic Initiative Act.
 
 <p class="history">Amended by Stats. 2014, Ch. 343, Sec. 1.   (AB 2536)   Effective January 1, 2015.</p>
 
@@ -1785,11 +1785,11 @@ The court shall award a prevailing plaintiff all reasonable attorney’s fees an
 
 #### [238.4.](../../../src/law/us-ca/LAB/238.4.xml "LAB238.4.20158038") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=238.4.)
 
-(a) If an employer in the long-term care industry that is also required to obtain a license from the State Department of Public Health or the State Department of Social Services pursuant to Division 2 (commencing with [Section 1200][LAB 1200]) of the Health and Safety Code, is found to be in violation of [Section 238][LAB 238], the State Department of Public Health or the State Department of Social Services may deny a new license or the renewal of an existing license for that employer.
+(a) If an employer in the long-term care industry that is also required to obtain a license from the State Department of Public Health or the State Department of Social Services pursuant to Division 2 (commencing with Section 1200) of the Health and Safety Code, is found to be in violation of [Section 238][LAB 238], the State Department of Public Health or the State Department of Social Services may deny a new license or the renewal of an existing license for that employer.
 
 (b) If the Labor Commissioner finds that an employer in the long-term care industry is conducting business in violation of [Section 238][LAB 238], the Labor Commissioner shall notify the State Department of Public Health or the State Department of Social Services.
 
-(c) For purposes of this section “long-term care” means the operation of a skilled nursing facility, intermediate care facility, congregate living health facility, hospice facility, adult residential facility, residential care facility for persons with chronic life-threatening illness, residential care facility for the elderly, continuing care retirement community, home health agency, or home care organization, as those terms are used in Division 2 (commencing with [Section 1200][LAB 1200]) of the Health and Safety Code.
+(c) For purposes of this section “long-term care” means the operation of a skilled nursing facility, intermediate care facility, congregate living health facility, hospice facility, adult residential facility, residential care facility for persons with chronic life-threatening illness, residential care facility for the elderly, continuing care retirement community, home health agency, or home care organization, as those terms are used in Division 2 (commencing with Section 1200) of the Health and Safety Code.
 
 <p class="history">Added by Stats. 2015, Ch. 803, Sec. 8.   (SB 588)   Effective January 1, 2016.</p>
 
@@ -1887,7 +1887,7 @@ As used in this article:
 
 (1) Except as provided in subdivision (d) of [Section 246.5][LAB 246.5], an employee covered by a valid collective bargaining agreement if the agreement expressly provides for the wages, hours of work, and working conditions of employees, and expressly provides for paid sick days or a paid leave or paid time off policy that permits the use of sick days for those employees, final and binding arbitration of disputes concerning the application of its paid sick days provisions, premium wage rates for all overtime hours worked, and regular hourly rate of pay of not less than 30 percent more than the state minimum wage rate.
 
-(2) An employee in the construction industry covered by a valid collective bargaining agreement if the agreement expressly provides for the wages, hours of work, and working conditions of employees, premium wage rates for all overtime hours worked, and regular hourly pay of not less than 30 percent more than the state minimum wage rate, and the agreement either (A) was entered into before January 1, 2015, or (B) expressly waives the requirements of this article in clear and unambiguous terms. For purposes of this subparagraph, “employee in the construction industry” means an employee performing work associated with construction, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, repair work, and any other work as described by Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code, and other similar or related occupations or trades.
+(2) An employee in the construction industry covered by a valid collective bargaining agreement if the agreement expressly provides for the wages, hours of work, and working conditions of employees, premium wage rates for all overtime hours worked, and regular hourly pay of not less than 30 percent more than the state minimum wage rate, and the agreement either (A) was entered into before January 1, 2015, or (B) expressly waives the requirements of this article in clear and unambiguous terms. For purposes of this subparagraph, “employee in the construction industry” means an employee performing work associated with construction, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, repair work, and any other work as described by Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, and other similar or related occupations or trades.
 
 (3) An individual employed by an air carrier as a flight deck or cabin crew member that is subject to Title II of the federal Railway Labor Act (45 U.S.C. Sec. 151 et seq.), provided that the individual is provided with compensated time off equal to or exceeding the amount established in paragraph (1) of subdivision (b) of [Section 246][LAB 246].
 
@@ -3339,7 +3339,7 @@ No employer, or agent, manager, superintendent, or officer thereof, shall requir
 
 (B) “Conviction” does not include, and shall not be construed to include, any adjudication by a juvenile court or any other court order or action taken with respect to a person who is under the process and jurisdiction of the juvenile court.
 
-(b) This section does not prohibit the disclosure of the information authorized for release under Sections 13203 and 13300 of the Penal Code, to a government agency employing a peace officer. However, the employer shall not determine any condition of employment other than paid administrative leave based solely on an arrest report. The information contained in an arrest report may be used as the starting point for an independent, internal investigation of a peace officer in accordance with Chapter 9.7 (commencing with [Section 3300][LAB 3300]) of Division 4 of Title 1 of the Government Code.
+(b) This section does not prohibit the disclosure of the information authorized for release under Sections 13203 and 13300 of the Penal Code, to a government agency employing a peace officer. However, the employer shall not determine any condition of employment other than paid administrative leave based solely on an arrest report. The information contained in an arrest report may be used as the starting point for an independent, internal investigation of a peace officer in accordance with Chapter 9.7 (commencing with Section 3300) of Division 4 of Title 1 of the Government Code.
 
 (c) If a person violates this section, or Article 6 (commencing with Section 11140) of Chapter 1 of Title 1 of Part 4 of the Penal Code, the applicant may bring an action to recover from that person actual damages or two hundred dollars (\$200), whichever is greater, plus costs, and reasonable attorney’s fees. An intentional violation of this section shall entitle the applicant to treble actual damages, or five hundred dollars (\$500), whichever is greater, plus costs, and reasonable attorney’s fees. An intentional violation of this section is a misdemeanor punishable by a fine not to exceed five hundred dollars (\$500).
 
@@ -5105,7 +5105,7 @@ It is the intent of the Legislature in enacting this chapter to establish a cita
 
 ### [1021.](../../../src/law/us-ca/LAB/1021.xml "LAB1021.20033296") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1021.)
 
-Any person who does not hold a valid state contractor’s license issued pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code, and who employs any worker to perform services for which a license is required, shall be subject to a civil penalty in the amount of two hundred dollars (\$200) per employee for each day of employment. The civil penalties provided for by this section are in addition to any other penalty provided by law.
+Any person who does not hold a valid state contractor’s license issued pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, and who employs any worker to perform services for which a license is required, shall be subject to a civil penalty in the amount of two hundred dollars (\$200) per employee for each day of employment. The civil penalties provided for by this section are in addition to any other penalty provided by law.
 
 <p class="history">Amended by Stats. 2003, Ch. 329, Sec. 6.   Effective January 1, 2004.</p>
 
@@ -5113,7 +5113,7 @@ Any person who does not hold a valid state contractor’s license issued pursuan
 
 ### [1021.5.](../../../src/law/us-ca/LAB/1021.5.xml "LAB1021.5.20033297") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1021.5.)
 
-Any person who holds a valid state contractor’s license issued pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code, and who willingly and knowingly enters into a contract with any person to perform services for which a license is required as an independent contractor, and that person does not meet the burden of proof of independent contractor status pursuant to [Section 2750.5][LAB 2750.5] or hold a valid state contractor’s license, shall be subject to a civil penalty in the amount of two hundred dollars (\$200) per person so contracted with for each day of the contract. The civil penalties provided for by this section are in addition to any other penalty provided by law.
+Any person who holds a valid state contractor’s license issued pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, and who willingly and knowingly enters into a contract with any person to perform services for which a license is required as an independent contractor, and that person does not meet the burden of proof of independent contractor status pursuant to [Section 2750.5][LAB 2750.5] or hold a valid state contractor’s license, shall be subject to a civil penalty in the amount of two hundred dollars (\$200) per person so contracted with for each day of the contract. The civil penalties provided for by this section are in addition to any other penalty provided by law.
 
 <p class="history">Amended by Stats. 2003, Ch. 329, Sec. 7.   Effective January 1, 2004.</p>
 
@@ -6457,7 +6457,7 @@ As used in this part:
 
 (a) The term “agriculture” includes farming in all its branches, and, among other things, includes the cultivation and tillage of the soil, dairying, the production, cultivation, growing, and harvesting of any agricultural or horticultural commodities (including commodities defined as agricultural commodities in Section 1141j(g) of Title 12 of the United States Code), the raising of livestock, bees, furbearing animals, or poultry, and any practices (including any forestry or lumbering operations) performed by a farmer or on a farm as an incident to or in conjunction with such farming operations, including preparation for market and delivery to storage or to market or to carriers for transportation to market.
 
-(b) The term “agricultural employee” or “employee” shall mean one engaged in agriculture, as such term is defined in subdivision (a). However, nothing in this subdivision shall be construed to include any person other than those employees excluded from the coverage of the National Labor Relations Act, as amended, as agricultural employees, pursuant to Section 2(3) of the Labor Management Relations Act ([Section 152(3)][LAB 152], Title 29, United States Code), and Section 3(f) of the Fair Labor Standards Act ([Section 203(f)][LAB 203], Title 29, United States Code).
+(b) The term “agricultural employee” or “employee” shall mean one engaged in agriculture, as such term is defined in subdivision (a). However, nothing in this subdivision shall be construed to include any person other than those employees excluded from the coverage of the National Labor Relations Act, as amended, as agricultural employees, pursuant to Section 2(3) of the Labor Management Relations Act (Section 152(3), Title 29, United States Code), and Section 3(f) of the Fair Labor Standards Act (Section 203(f), Title 29, United States Code).
 
 Further, nothing in this part shall apply, or be construed to apply, to any employee who performs work to be done at the site of the construction, alteration, painting, or repair of a building, structure, or other work (as these terms have been construed under Section 8(e) of the Labor Management Relations Act, 29 U.S.C. Sec. 158(e)) or logging or timber-clearing operations in initial preparation of land for farming, or who does land leveling or only land surveying for any of the above.
 
@@ -7585,7 +7585,7 @@ Every person employing labor in this state shall:
 
 (2) When the Labor Commissioner provides for less than 15 days to respond, subject to the exceptions under subdivision (c) or (e), if the Labor Commissioner, in their discretion, determines that circumstances exist that make it necessary to require a shorter period of production for the Labor Commissioner to conduct a complete investigation. In this instance, a statement indicating that determination of necessity shall be included with the written request from the Labor Commissioner.
 
-(b) The books, documents, or records to which this section applies are payroll, time, and employment records that are required to be maintained at the place of employment or at a central location within the state by the employer, including, but not limited to, under Sections 226, 247.5, 432.3, 1174, 1197.5, 1198.5, 2052, and 2673, and [Section 6][LAB 6] or 7 (“Records”) of any order of the Industrial Welfare Commission.
+(b) The books, documents, or records to which this section applies are payroll, time, and employment records that are required to be maintained at the place of employment or at a central location within the state by the employer, including, but not limited to, under Sections 226, 247.5, 432.3, 1174, 1197.5, 1198.5, 2052, and 2673, and Section 6 or 7 (“Records”) of any order of the Industrial Welfare Commission.
 
 (c) Subdivision (a) shall not apply in the event that the person or entity subject to the written request by the Labor Commissioner for the production of books, documents, or records opposes such a request in court, prior to the issuance of any citation under [Section 98.74][LAB 98.74], 558, or 1197.1, and a court determines that the books, documents, or records are not required to be produced.
 
@@ -8803,7 +8803,7 @@ Upon request, the Chief of the Division of Labor Standards Enforcement shall mak
 
 (C) Obtained in connection with a promotional examination.
 
-(4) Employees who are subject to the Public Safety Officers Procedural Bill of Rights (Chapter 9.7 (commencing with [Section 3300][LAB 3300]) of Division 4 of Title 1 of the Government Code).
+(4) Employees who are subject to the Public Safety Officers Procedural Bill of Rights (Chapter 9.7 (commencing with Section 3300) of Division 4 of Title 1 of the Government Code).
 
 (5) Employees of agencies subject to the Information Practices Act of 1977 (Title 1.8 (commencing with Section 1798) of Part 4 of Division 3 of the Civil Code).
 
@@ -9997,9 +9997,9 @@ If the court determines that an employer conducted a reasonable investigation in
 
 #### [1407.](../../../src/law/us-ca/LAB/1407.xml "LAB1407.20027801") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1407.)
 
-(a) Payments to a person under subdivision (a) of [Section 1402][LAB 1402] by an employer who has failed to provide the advance notice of facility closure required by this chapter or the federal Worker Adjustment and Retraining Notification Act (29 U.S.C. Sec. 2101 et seq.) may not be construed as wages or compensation for personal services under Article 2 (commencing with [Section 926][LAB 926]) of Chapter 4 of Part 1 of Division 1 of the Unemployment Insurance Code.
+(a) Payments to a person under subdivision (a) of [Section 1402][LAB 1402] by an employer who has failed to provide the advance notice of facility closure required by this chapter or the federal Worker Adjustment and Retraining Notification Act (29 U.S.C. Sec. 2101 et seq.) may not be construed as wages or compensation for personal services under Article 2 (commencing with Section 926) of Chapter 4 of Part 1 of Division 1 of the Unemployment Insurance Code.
 
-(b) Benefits payable under Chapter 5 (commencing with [Section 1251][LAB 1251]) of Part 1 of Division 1 of the Unemployment Insurance Code may not be denied or reduced because of the receipt of payments related to an employer’s violation of this chapter or the federal Worker Adjustment and Retraining Notification Act (29 U.S.C. Sec. 2101 et seq.).
+(b) Benefits payable under Chapter 5 (commencing with Section 1251) of Part 1 of Division 1 of the Unemployment Insurance Code may not be denied or reduced because of the receipt of payments related to an employer’s violation of this chapter or the federal Worker Adjustment and Retraining Notification Act (29 U.S.C. Sec. 2101 et seq.).
 
 <p class="history">Added by Stats. 2002, Ch. 780, Sec. 1.   Effective January 1, 2003.</p>
 
@@ -13761,7 +13761,7 @@ A contractor shall be registered pursuant to this section to be qualified to bid
 
 (A) Workers’ compensation coverage that meets the requirements of Division 4 (commencing with [Section 3200][LAB 3200]) and includes sufficient coverage for any worker whom the contractor employs to perform work that is subject to prevailing wage requirements other than a contractor who is separately registered under this section. Coverage may be evidenced by a current and valid certificate of workers’ compensation insurance or certification of self-insurance required under Section 7125 of the Business and Professions Code.
 
-(B) If applicable, the contractor is licensed in accordance with Chapter 9 (commencing with [Section 7000][LAB 7000]) of the Business and Professions Code.
+(B) If applicable, the contractor is licensed in accordance with Chapter 9 (commencing with Section 7000) of the Business and Professions Code.
 
 (C) The contractor does not have any delinquent liability to an employee or the state for any assessment of back wages or related damages, interest, fines, or penalties pursuant to any final judgment, order, or determination by a court or any federal, state, or local administrative agency, including a confirmed arbitration award. However, for purposes of this paragraph, the contractor shall not be disqualified for any judgment, order, or determination that is under appeal, provided that the contractor has secured the payment of any amount eventually found due through a bond or other appropriate means.
 
@@ -13811,7 +13811,7 @@ A contractor shall be registered pursuant to this section to be qualified to be 
 
 (A) Workers’ compensation coverage that meets the requirements of Division 4 (commencing with [Section 3200][LAB 3200]) and includes sufficient coverage for any worker whom the contractor employs to perform work that is subject to prevailing wage and skilled and trained workforce requirements other than a contractor who is separately registered under this section. Coverage may be evidenced by a current and valid certificate of workers’ compensation insurance or certification of self-insurance required under Section 7125 of the Business and Professions Code.
 
-(B) If applicable, the contractor is licensed in accordance with Chapter 9 (commencing with [Section 7000][LAB 7000]) of the Business and Professions Code.
+(B) If applicable, the contractor is licensed in accordance with Chapter 9 (commencing with Section 7000) of the Business and Professions Code.
 
 (C) The contractor does not have any delinquent liability to an employee or the state for any assessment of back wages or related damages, interest, fines, or penalties pursuant to any final judgment, order, or determination by a court or any federal, state, or local administrative agency, including a confirmed arbitration award. However, for purposes of this paragraph, the contractor shall not be disqualified for any judgment, order, or determination that is under appeal, provided that the contractor has secured the payment of any amount eventually found due through a bond or other appropriate means.
 
@@ -16961,7 +16961,7 @@ The Legislature finds and declares that the garment industry is rife with both e
 
 (2) After July 1, 2002, the amount of the monthly minimum wage permitted under paragraph (1) shall be increased each time that the state minimum wage is increased and shall become effective on the same date as any increase in the state minimum wage. The amount of the increase shall be determined by calculating the percentage increase of the new rate over the previous rate, and then by applying the same percentage increase to the minimum monthly wage rate.
 
-(3) An employer shall not credit meals or lodging against the minimum wage owed to sheepherders under this subdivision. Every employer shall provide to each sheepherder not less than the minimum monthly meal and lodging benefits required to be provided by employers of sheepherders under the provisions of the H-2A visa program of the federal Immigration and Nationality Act (8 U.S.C. [Section 1101][LAB 1101], et seq.) or any successor provisions.
+(3) An employer shall not credit meals or lodging against the minimum wage owed to sheepherders under this subdivision. Every employer shall provide to each sheepherder not less than the minimum monthly meal and lodging benefits required to be provided by employers of sheepherders under the provisions of the H-2A visa program of the federal Immigration and Nationality Act (8 U.S.C. Section 1101, et seq.) or any successor provisions.
 
 (b) (1) When tools or equipment are required by the employer or are necessary to the performance of a job, the tools and equipment shall be provided and maintained by the employer, except that a sheepherder whose wages are at least two times the minimum wage provided herein, or if paid on a monthly basis, at least two times the monthly minimum wage, may be required to provide and maintain handtools and equipment customarily required by the trade or craft.
 
@@ -17365,7 +17365,7 @@ This part shall be known and may be cited as the Labor Code Private Attorneys Ge
 
 (b) Except for a civil action under [Section 2699][LAB 2699], this section does not preclude an employee from pursuing any other civil action against an employer, including, but not limited to, an action for a violation of the California Fair Employment and Housing Act (Part 2.8 (commencing with Section 12900) of Division 3 of Title 2 of the Government Code), Title VII of the Civil Rights Act of 1964 (Public Law 88-352), or any other prohibition of discrimination or harassment.
 
-(c) For purposes of this section, “employee in the construction industry” means an employee performing work associated with construction, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, repair work, and any other work as described by Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code, and other similar or related occupations or trades.
+(c) For purposes of this section, “employee in the construction industry” means an employee performing work associated with construction, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, repair work, and any other work as described by Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, and other similar or related occupations or trades.
 
 (d) This section shall remain in effect only until January 1, 2038, and as of that date is repealed.
 
@@ -17433,7 +17433,7 @@ This part shall be known and may be cited as the Labor Code Private Attorneys Ge
 
 <p class="history">Added by Stats. 2021, Ch. 337, Sec. 1.   (SB 646)   Effective January 1, 2022.   Repealed as of July 1, 2028, by its own provisions.</p>
 
-<!-- Cross-reference links: generated by tools/render_md.py (LINK_PATTERNS); not part of the Legislature's text. -->
+<!-- Cross-reference links: generated by tools/render_md.py (link_line); not part of the Legislature's text. -->
 
 [LAB 1019.1]: #sec-1019.1
 [LAB 1021]: #sec-1021
@@ -17446,7 +17446,6 @@ This part shall be known and may be cited as the Labor Code Private Attorneys Ge
 [LAB 1072]: #sec-1072
 [LAB 1073]: #sec-1073
 [LAB 1074]: #sec-1074
-[LAB 1101]: #sec-1101
 [LAB 1102.5]: #sec-1102.5
 [LAB 1102.62]: #sec-1102.62
 [LAB 1102.7]: #sec-1102.7
@@ -17494,9 +17493,7 @@ This part shall be known and may be cited as the Labor Code Private Attorneys Ge
 [LAB 1198.3]: #sec-1198.3
 [LAB 1199]: #sec-1199
 [LAB 1199.5]: #sec-1199.5
-[LAB 1200]: #sec-1200
 [LAB 1206]: #sec-1206
-[LAB 1251]: #sec-1251
 [LAB 1285]: #sec-1285
 [LAB 1286]: #sec-1286
 [LAB 1288]: #sec-1288
@@ -17531,7 +17528,6 @@ This part shall be known and may be cited as the Labor Code Private Attorneys Ge
 [LAB 1491]: #sec-1491
 [LAB 1492]: #sec-1492
 [LAB 1501]: #sec-1501
-[LAB 152]: division-1.md#sec-152
 [LAB 1522]: #sec-1522
 [LAB 1526.3]: #sec-1526.3
 [LAB 1526.4]: #sec-1526.4
@@ -17682,7 +17678,6 @@ This part shall be known and may be cited as the Labor Code Private Attorneys Ge
 [LAB 3077]: division-3.md#sec-3077
 [LAB 3093]: division-3.md#sec-3093
 [LAB 3200]: division-4.md#sec-3200
-[LAB 3300]: division-4.md#sec-3300
 [LAB 351]: #sec-351
 [LAB 3700]: division-4.md#sec-3700
 [LAB 400]: #sec-400
@@ -17702,15 +17697,12 @@ This part shall be known and may be cited as the Labor Code Private Attorneys Ge
 [LAB 515.5]: #sec-515.5
 [LAB 554]: #sec-554
 [LAB 558]: #sec-558
-[LAB 6]: general-provisions.md#sec-6
 [LAB 6200]: division-4.7.md#sec-6200
 [LAB 6300]: division-5.md#sec-6300
 [LAB 6309]: division-5.md#sec-6309
 [LAB 6317]: division-5.md#sec-6317
 [LAB 6382]: division-5.md#sec-6382
 [LAB 6400]: division-5.md#sec-6400
-[LAB 7000]: division-5.md#sec-7000
-[LAB 7301]: division-5.md#sec-7301
 [LAB 7340]: division-5.md#sec-7340
 [LAB 750]: #sec-750
 [LAB 750.5]: #sec-750.5
@@ -17725,7 +17717,6 @@ This part shall be known and may be cited as the Labor Code Private Attorneys Ge
 [LAB 90.2]: division-1.md#sec-90.2
 [LAB 9110]: division-5.md#sec-9110
 [LAB 923]: #sec-923
-[LAB 926]: #sec-926
 [LAB 96]: division-1.md#sec-96
 [LAB 96.7]: division-1.md#sec-96.7
 [LAB 970]: #sec-970

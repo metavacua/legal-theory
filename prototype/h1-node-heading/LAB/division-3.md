@@ -46,7 +46,7 @@ The contract of employment is a contract by which one, who is called the employe
 
 #### [2750.5.](../../../src/law/us-ca/LAB/2750.5.xml "LAB2750.5.1979605") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2750.5.)
 
-There is a rebuttable presumption affecting the burden of proof that a worker performing services for which a license is required pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code, or who is performing such services for a person who is required to obtain such a license is an employee rather than an independent contractor. Proof of independent contractor status includes satisfactory proof of these factors:
+There is a rebuttable presumption affecting the burden of proof that a worker performing services for which a license is required pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, or who is performing such services for a person who is required to obtain such a license is an employee rather than an independent contractor. Proof of independent contractor status includes satisfactory proof of these factors:
 
 (a) That the individual has the right to control and discretion as to the manner of performance of the contract for services in that the result of the work and not the means by which it is accomplished is the primary factor bargained for.
 
@@ -54,7 +54,7 @@ There is a rebuttable presumption affecting the burden of proof that a worker pe
 
 (c) That the individual’s independent contractor status is bona fide and not a subterfuge to avoid employee status. A bona fide independent contractor status is further evidenced by the presence of cumulative factors such as substantial investment other than personal services in the business, holding out to be in business for oneself, bargaining for a contract to complete a specific project for compensation by project rather than by time, control over the time and place the work is performed, supplying the tools or instrumentalities used in the work other than tools and instrumentalities normally and customarily provided by employees, hiring employees, performing work that is not ordinarily in the course of the principal’s work, performing work that requires a particular skill, holding a license pursuant to the Business and Professions Code, the intent by the parties that the work relationship is of an independent contractor status, or that the relationship is not severable or terminable at will by the principal but gives rise to an action for breach of contract.
 
-In addition to the factors contained in subdivisions (a), (b), and (c), any person performing any function or activity for which a license is required pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code shall hold a valid contractors’ license as a condition of having independent contractor status.
+In addition to the factors contained in subdivisions (a), (b), and (c), any person performing any function or activity for which a license is required pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code shall hold a valid contractors’ license as a condition of having independent contractor status.
 
 For purposes of workers’ compensation law, this presumption is a supplement to the existing statutory definitions of employee and independent contractor, and is not intended to lessen the coverage of employees under Division 4 and Division 5.
 
@@ -64,7 +64,7 @@ For purposes of workers’ compensation law, this presumption is a supplement to
 
 #### [2750.6.](../../../src/law/us-ca/LAB/2750.6.xml "LAB2750.6.19847831") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2750.6.)
 
-There is a rebuttable presumption affecting the burden of proof that a physician and surgeon, licensed pursuant to Division 2 (commencing with [Section 500][LAB 500]) of the Business and Professions Code, who enters into a contract for the performance of health services on behalf of a licensed primary care clinic, as defined in paragraph (1) of subdivision (a) of Section 1204 of the Health and Safety Code, is an independent contractor rather than an employee. Nothing in this section shall authorize the employment of a physician and surgeon to provide professional services when the employment would violate any other provision of law.
+There is a rebuttable presumption affecting the burden of proof that a physician and surgeon, licensed pursuant to Division 2 (commencing with Section 500) of the Business and Professions Code, who enters into a contract for the performance of health services on behalf of a licensed primary care clinic, as defined in paragraph (1) of subdivision (a) of Section 1204 of the Health and Safety Code, is an independent contractor rather than an employee. Nothing in this section shall authorize the employment of a physician and surgeon to provide professional services when the employment would violate any other provision of law.
 
 <p class="history">Added by Stats. 1984, Ch. 783, Sec. 1.</p>
 
@@ -90,7 +90,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (5) “Port” means any sea or river port located in this state.
 
-(6) “Program” means the Motor Carrier Employer Amnesty Program established by this section and as provided by Article 8.6 (commencing with [Section 1160][LAB 1160]) of Chapter 4 of Part 1 of Division 1 of the Unemployment Insurance Code.
+(6) “Program” means the Motor Carrier Employer Amnesty Program established by this section and as provided by Article 8.6 (commencing with Section 1160) of Chapter 4 of Part 1 of Division 1 of the Unemployment Insurance Code.
 
 (c) (1) A motor carrier shall only apply to participate in the program by doing all of the following:
 
@@ -196,7 +196,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (ii) The furnishing of tangible personal property under what is otherwise a construction contract if the person furnishing the property is not responsible under the construction contract for the final affixation or installation of the property furnished.
 
-(2) “Construction contractor” means a person who agrees to perform and does perform a construction contract. Construction contractor includes subcontractors and specialty contractors and those engaged in building trades, including carpentry, bricklaying, cement work, steel work, plastering, drywall installation, sheet metal work, roofing, tile and terrazzo work, electrical work, plumbing, heating, air-conditioning, elevator installation and construction, painting, and persons installing floor coverings, including linoleum, floor tile, and wall-to-wall carpeting, by permanently affixing those coverings to a floor. Construction contractor includes any person required to be licensed under the Contractors’ State License Law (Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code) and any person contracting with the federal government to perform a construction contract.
+(2) “Construction contractor” means a person who agrees to perform and does perform a construction contract. Construction contractor includes subcontractors and specialty contractors and those engaged in building trades, including carpentry, bricklaying, cement work, steel work, plastering, drywall installation, sheet metal work, roofing, tile and terrazzo work, electrical work, plumbing, heating, air-conditioning, elevator installation and construction, painting, and persons installing floor coverings, including linoleum, floor tile, and wall-to-wall carpeting, by permanently affixing those coverings to a floor. Construction contractor includes any person required to be licensed under the Contractors’ State License Law (Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code) and any person contracting with the federal government to perform a construction contract.
 
 (3) “Construction driver” means a person who operates a motor vehicle to perform construction work on behalf of a construction contractor, utilizing a vehicle owned by the driver or a vehicle supplied by the construction contractor.
 
@@ -262,7 +262,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (A) A penalty assessed by the department under Section 1128 of the Unemployment Insurance Code that is final on the date of the settlement agreement is executed, unless the penalty is reversed by the California Unemployment Insurance Appeals Board.
 
-(B) A penalty for an amount an eligible construction contractor admitted was based on fraud or made with the intent to evade the reporting requirements set forth in this division, Division 1 (commencing with [Section 100][LAB 100]) of the Unemployment Insurance Code, or authorized regulations.
+(B) A penalty for an amount an eligible construction contractor admitted was based on fraud or made with the intent to evade the reporting requirements set forth in this division, Division 1 (commencing with Section 100) of the Unemployment Insurance Code, or authorized regulations.
 
 (C) A penalty based on a violation of this division or Division 6 (commencing with Section 13000) of the Unemployment Insurance Code and either of the following:
 
@@ -428,7 +428,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (11) Consistent with the nature of the work, the business service provider can set its own hours and location of work.
 
-(12) The business service provider is not performing the type of work for which a license from the Contractors’ State License Board is required, pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code.
+(12) The business service provider is not performing the type of work for which a license from the Contractors’ State License Board is required, pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code.
 
 (b) When two bona fide businesses are contracting with one another under the conditions set forth in subdivision (a), the determination of whether an individual worker who is not acting as a sole proprietor or formed as a business entity, is an employee or independent contractor of the business service provider or contracting business is governed by [Section 2775][LAB 2775].
 
@@ -452,7 +452,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (B) “Local jurisdiction” means a city, county, or city and county, including charter cities.
 
-(3) If the work for the client requires the service provider to hold a state contractor’s license pursuant to Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code, the service provider has the required contractor’s license.
+(3) If the work for the client requires the service provider to hold a state contractor’s license pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, the service provider has the required contractor’s license.
 
 (4) If there is an applicable professional licensure, permit, certification, or registration administered or recognized by the state available for the type of work being performed for the client, the service provider shall certify to the referral agency that they have the appropriate professional licensure, permit, certification, or registration. The referral agency shall keep the certifications for a period of at least three years.
 
@@ -590,11 +590,11 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (N) Services provided by an appraiser, as defined in Part 3 (commencing with Section 11300) of Division 4 of the Business and Professions Code.
 
-(O) Registered professional foresters licensed pursuant to Article 3 (commencing with [Section 750][LAB 750]) of Chapter 2.5 of Division 1 of the Public Resources Code.
+(O) Registered professional foresters licensed pursuant to Article 3 (commencing with Section 750) of Chapter 2.5 of Division 1 of the Public Resources Code.
 
 (c) [Section 2775][LAB 2775] and the holding in Dynamex do not apply to the following, which are subject to the Business and Professions Code:
 
-(1) A real estate licensee licensed by the State of California pursuant to Division 4 (commencing with [Section 10000][LAB 10000]) of the Business and Professions Code, for whom the determination of employee or independent contractor status shall be governed by subdivision (b) of Section 10032 of the Business and Professions Code. If that section is not applicable, then this determination shall be governed as follows:
+(1) A real estate licensee licensed by the State of California pursuant to Division 4 (commencing with Section 10000) of the Business and Professions Code, for whom the determination of employee or independent contractor status shall be governed by subdivision (b) of Section 10032 of the Business and Professions Code. If that section is not applicable, then this determination shall be governed as follows:
 
 (A) For purposes of unemployment insurance by Section 650 of the Unemployment Insurance Code.
 
@@ -746,7 +746,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (g) The subcontractor is customarily engaged in an independently established business of the same nature as that involved in the work performed.
 
-(h) (1) Subdivision (b) shall not apply to a subcontractor providing construction trucking services for which a contractor’s license is not required by Chapter 9 (commencing with [Section 7000][LAB 7000]) of Division 3 of the Business and Professions Code, provided that all of the following criteria are satisfied:
+(h) (1) Subdivision (b) shall not apply to a subcontractor providing construction trucking services for which a contractor’s license is not required by Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, provided that all of the following criteria are satisfied:
 
 (A) The subcontractor is a business entity formed as a sole proprietorship, partnership, limited liability company, limited liability partnership, or corporation.
 
@@ -794,7 +794,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (a) A person or organization that is licensed by the Department of Insurance pursuant to Chapter 5 (commencing with Section 1621), Chapter 6 (commencing with Section 1760), or Chapter 8 (commencing with Section 1831) of Part 2 of Division 1 of the Insurance Code or a person who provides underwriting inspections, premium audits, risk management, claims adjusting, third-party administration consistent with use of the term “third-party administrator,” as defined in subdivision (cc) of Section 10112.1 of Title 8 of the California Code of Regulations, or loss control work for the insurance and financial service industries.
 
-(b) A physician and surgeon, dentist, podiatrist, psychologist, or veterinarian licensed by the State of California pursuant to Division 2 (commencing with [Section 500][LAB 500]) of the Business and Professions Code, performing professional or medical services provided to or by a health care entity, including an entity organized as a sole proprietorship, partnership, or professional corporation as defined in Section 13401 of the Corporations Code. Nothing in this subdivision shall circumvent, undermine, or restrict the rights under federal law to organize and collectively bargain.
+(b) A physician and surgeon, dentist, podiatrist, psychologist, or veterinarian licensed by the State of California pursuant to Division 2 (commencing with Section 500) of the Business and Professions Code, performing professional or medical services provided to or by a health care entity, including an entity organized as a sole proprietorship, partnership, or professional corporation as defined in Section 13401 of the Corporations Code. Nothing in this subdivision shall circumvent, undermine, or restrict the rights under federal law to organize and collectively bargain.
 
 (c) An individual who holds an active license from the State of California and is practicing one of the following recognized professions: lawyer, architect, landscape architect, engineer, private investigator, or accountant.
 
@@ -814,7 +814,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (A) “American vessel” has the same meaning as defined in Section 125.5 of the Unemployment Insurance Code.
 
-(B) “Commercial fisher” means a person who has a valid, unrevoked commercial fishing license issued pursuant to Article 3 (commencing with [Section 7850][LAB 7850]) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code.
+(B) “Commercial fisher” means a person who has a valid, unrevoked commercial fishing license issued pursuant to Article 3 (commencing with Section 7850) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code.
 
 (C) “Working on an American vessel” means the taking or the attempt to take fish, shellfish, or other fishery resources of the state by any means, and includes each individual aboard an American vessel operated for fishing purposes who participates directly or indirectly in the taking of these raw fishery products, including maintaining the vessel or equipment used aboard the vessel. However, “working on an American vessel” does not apply to anyone aboard a licensed commercial fishing vessel as a visitor or guest who does not directly or indirectly participate in the taking.
 
@@ -838,7 +838,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 (2) For purposes of this subdivision:
 
-(A) “Newspaper” means a newspaper of general circulation, as defined in [Section 6000][LAB 6000] or 6008 of the Government Code, and any other publication circulated to the community in general as an extension of or substitute for that newspaper’s own publication, whether that publication be designated a “shoppers’ guide,” as a zoned edition, or otherwise. “Newspaper” may also be a publication that is published in print and that may be posted in a digital format, and distributed periodically at daily, weekly, or other short intervals, for the dissemination of news of a general or local character and of a general or local interest.
+(A) “Newspaper” means a newspaper of general circulation, as defined in Section 6000 or 6008 of the Government Code, and any other publication circulated to the community in general as an extension of or substitute for that newspaper’s own publication, whether that publication be designated a “shoppers’ guide,” as a zoned edition, or otherwise. “Newspaper” may also be a publication that is published in print and that may be posted in a digital format, and distributed periodically at daily, weekly, or other short intervals, for the dissemination of news of a general or local character and of a general or local interest.
 
 (B) “Publisher” means the natural or corporate person that manages the newspaper’s business operations, including circulation.
 
@@ -934,7 +934,7 @@ For the purposes of this section: (a) “employer” includes a purchaser of ser
 
 (a) Any employer, employee association, or other entity otherwise providing hospital, surgical, or major medical benefits to its employees or members is solely responsible for notification of its employees or members of the conversion coverage made available pursuant to Part 6.1 (commencing with Section 12670) of Division 2 of the Insurance Code or Section 1373.6 of the Health and Safety Code.
 
-(b) Any employer, employee association, or other entity, whether private or public, that provides hospital, medical, or surgical expense coverage that a former employee may continue under Section 4980B of Title 26 of the United States Code, [Section 1161][LAB 1161] et seq. of Title 29 of the United States Code, or Section 300bb of Title 42 of the United States Code, as added by the Consolidated Omnibus Budget Reconciliation Act of 1985 (Public Law 99-272), and as may be later amended (hereafter “COBRA”), shall, in conjunction with the notification required by COBRA that COBRA continuation coverage will cease and conversion coverage is available, and as a part of the notification required by subdivision (a), also notify the former employee, spouse, or former spouse of the availability of the continuation coverage under Section 1373.621 of the Health and Safety Code, and Sections 10116.5 and 11512.03 of the Insurance Code.
+(b) Any employer, employee association, or other entity, whether private or public, that provides hospital, medical, or surgical expense coverage that a former employee may continue under Section 4980B of Title 26 of the United States Code, Section 1161 et seq. of Title 29 of the United States Code, or Section 300bb of Title 42 of the United States Code, as added by the Consolidated Omnibus Budget Reconciliation Act of 1985 (Public Law 99-272), and as may be later amended (hereafter “COBRA”), shall, in conjunction with the notification required by COBRA that COBRA continuation coverage will cease and conversion coverage is available, and as a part of the notification required by subdivision (a), also notify the former employee, spouse, or former spouse of the availability of the continuation coverage under Section 1373.621 of the Health and Safety Code, and Sections 10116.5 and 11512.03 of the Insurance Code.
 
 (c) On or after July 1, 2006, notification provided to employees, members, former employees, spouses, or former spouses under subdivisions (a) and (b) shall also include the following notification:
 
@@ -1044,7 +1044,7 @@ When death, whether instantaneously or otherwise, results from an injury to an e
 
 #### [2803.5.](../../../src/law/us-ca/LAB/2803.5.xml "LAB2803.5.1996106228") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2803.5.)
 
-Any employer who offers health care coverage, including employers and insurers, shall comply with the standards set forth in Chapter 7 (commencing with [Section 3750][LAB 3750]) of Part 1 of Division 9 of the Family Code and Section 14124.94 of the Welfare and Institutions Code.
+Any employer who offers health care coverage, including employers and insurers, shall comply with the standards set forth in Chapter 7 (commencing with Section 3750) of Part 1 of Division 9 of the Family Code and Section 14124.94 of the Welfare and Institutions Code.
 
 <p class="history">Amended by Stats. 1996, Ch. 1062, Sec. 28.   Effective January 1, 1997.</p>
 
@@ -1934,7 +1934,7 @@ No deduction from the wages of an employee on account of his coming late to work
 
 #### [2930.](../../../src/law/us-ca/LAB/2930.xml "LAB2930.1980370") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2930.)
 
-(a) Any employer who disciplines or discharges an employee on the basis of a shopping investigator’s report of the employee’s conduct, performance, or honesty performed by a person licensed pursuant to Chapter 11 (commencing with [Section 7500][LAB 7500]) of Division 3 of the Business and Professions Code shall provide the employee with a copy of the investigation report prior to discharging or disciplining the employee. Where an interview occurs which might result in the termination of an employee for dishonesty, the employee shall be handed a copy of the latest investigation report on which the interview was based during the course of the interview prior to its conclusion. This section shall not be applicable if the licensee conducting the investigation is employed exclusively and regularly by one employer in connection with the affairs of only that employer and where there exists an employer-employee relationship and the entire investigation is conducted solely for such employer by such licensee.
+(a) Any employer who disciplines or discharges an employee on the basis of a shopping investigator’s report of the employee’s conduct, performance, or honesty performed by a person licensed pursuant to Chapter 11 (commencing with Section 7500) of Division 3 of the Business and Professions Code shall provide the employee with a copy of the investigation report prior to discharging or disciplining the employee. Where an interview occurs which might result in the termination of an employee for dishonesty, the employee shall be handed a copy of the latest investigation report on which the interview was based during the course of the interview prior to its conclusion. This section shall not be applicable if the licensee conducting the investigation is employed exclusively and regularly by one employer in connection with the affairs of only that employer and where there exists an employer-employee relationship and the entire investigation is conducted solely for such employer by such licensee.
 
 (b) For purposes of this section, a “shopping investigator” is a person who: shops in commercial, retail, and service establishments to test integrity of sales, warehouse, stockroom, and service personnel, and evaluates sales techniques and services rendered customers; reviews an establishment’s policies and standards to ascertain employee performance requirements; buys merchandise, orders food, or utilizes services to evaluate sales technique and courtesy of employees, carries merchandise to check stand or sales counter and observes employees during sales transaction to detect irregularities in listing or calling prices, itemizing merchandise, or handling cash; or delivers purchases to an agency conducting shopping investigation service; and, following any one or more of the above activities, writes a report of investigations for each establishment visited.
 
@@ -3090,13 +3090,9 @@ The Youth Apprenticeship Grant Program shall have an explicit focus on equity an
 
 <p class="history">Added by Stats. 2022, Ch. 67, Sec. 18.   (SB 191)   Effective June 30, 2022.</p>
 
-<!-- Cross-reference links: generated by tools/render_md.py (LINK_PATTERNS); not part of the Legislature's text. -->
+<!-- Cross-reference links: generated by tools/render_md.py (link_line); not part of the Legislature's text. -->
 
-[LAB 100]: division-1.md#sec-100
-[LAB 10000]: division-6.md#sec-10000
 [LAB 1117]: division-2.md#sec-1117
-[LAB 1160]: division-2.md#sec-1160
-[LAB 1161]: division-2.md#sec-1161
 [LAB 1197.1]: division-2.md#sec-1197.1
 [LAB 1725.5]: division-2.md#sec-1725.5
 [LAB 200]: division-2.md#sec-200
@@ -3129,16 +3125,9 @@ The Youth Apprenticeship Grant Program shall have an explicit focus on equity an
 [LAB 3122]: #sec-3122
 [LAB 3200]: division-4.md#sec-3200
 [LAB 3700]: division-4.md#sec-3700
-[LAB 3750]: division-4.md#sec-3750
-[LAB 500]: division-2.md#sec-500
 [LAB 515]: division-2.md#sec-515
-[LAB 6000]: division-4.md#sec-6000
 [LAB 6300]: division-5.md#sec-6300
 [LAB 6401.7]: division-5.md#sec-6401.7
-[LAB 7000]: division-5.md#sec-7000
-[LAB 750]: division-2.md#sec-750
-[LAB 7500]: division-5.md#sec-7500
-[LAB 7850]: division-5.md#sec-7850
 [LAB 96]: division-1.md#sec-96
 [LAB 98]: division-1.md#sec-98
 [LAB 98.1]: division-1.md#sec-98.1
