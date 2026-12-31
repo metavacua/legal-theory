@@ -226,6 +226,20 @@ def render(law_dir, code, variant):
     return files
 
 
+def write(law_dir, code, out_dir, variant):
+    """Render into out_dir, replacing the files in it. Refuses a folder in or beside the law's own."""
+    law_root = os.path.dirname(os.path.realpath(law_dir))
+    if os.path.commonpath([law_root, os.path.realpath(out_dir)]) == law_root:
+        raise SystemExit('refused: %s is among the law\'s own files' % out_dir)
+    files = render(law_dir, code, variant)
+    os.makedirs(out_dir, exist_ok=True)
+    for old in os.listdir(out_dir):
+        os.remove(os.path.join(out_dir, old))
+    for name, text in files.items():
+        with open(os.path.join(out_dir, name), 'w', encoding='utf-8', newline='') as f:
+            f.write(text)
+
+
 def render_index(law_dir):
     """The library's front matter page: a YAML block from SOURCE.txt and lock.tsv, then source, arrangement and a
     table of contents with one row per code of CODES_TBL."""
@@ -304,10 +318,4 @@ if __name__ == '__main__':
         raise SystemExit(0)
     if len(sys.argv) != 5:
         raise SystemExit(__doc__)
-    law_dir, code, out_dir, variant = sys.argv[1:]
-    os.makedirs(out_dir, exist_ok=True)
-    for old in os.listdir(out_dir):
-        os.remove(os.path.join(out_dir, old))
-    for name, text in render(law_dir, code, variant).items():
-        with open(os.path.join(out_dir, name), 'w', encoding='utf-8', newline='') as f:
-            f.write(text)
+    write(*sys.argv[1:])
