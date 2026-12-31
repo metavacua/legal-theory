@@ -1,0 +1,98 @@
+"""The root README's way into the law, and the library's front matter page src/law/us-ca/README.md.
+
+Run from the repository root: python3 -I -m unittest discover -s tests -t .
+"""
+import csv
+import os
+import re
+import subprocess
+import unittest
+
+import yaml
+
+from tools import md_inverse, render_md
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LAW = os.path.join(ROOT, 'src', 'law', 'us-ca')
+FRONT = os.path.join(LAW, 'README.md')
+BEGIN, END = '<!-- law-library -->', '<!-- /law-library -->'
+
+
+def read(path):
+    with open(path, encoding='utf-8') as f:
+        return f.read()
+
+
+def links(text):
+    """Link destinations as GitHub's parser reads them (cmark-gfm)."""
+    return [a.get('href') for a in md_inverse.render(text).iter('a') if a.get('href')]
+
+
+def heading_ids(text):
+    """GitHub's ids for the headings: lower case, punctuation other than - and _ dropped, spaces to -."""
+    return {re.sub(r'[^\w\- ]', '', h.lower()).replace(' ', '-')
+            for h in re.findall(r'^#{1,6} (.+)$', text, re.M)}
+
+
+class RootReadme(unittest.TestCase):
+    def setUp(self):
+        self.text = read(os.path.join(ROOT, 'README.md'))
+
+    def test_only_a_section_is_added_to_the_text_on_main(self):
+        main = subprocess.run(['git', 'show', 'origin/main:README.md'], cwd=ROOT, capture_output=True, text=True,
+                              check=True).stdout
+        self.assertEqual(self.text.count(BEGIN), 1)
+        before, rest = self.text.split(BEGIN + '\n')
+        _, after = rest.split(END + '\n\n')
+        self.assertEqual(before + after, main)
+
+    def test_links_to_the_table_of_contents_and_the_front_matter(self):
+        found = links(self.text)
+        self.assertIn('src/law/us-ca/README.md', found)
+        self.assertIn('src/law/us-ca/README.md#table-of-contents', found)
+
+    def test_relative_links_resolve(self):
+        check_links(self, self.text, ROOT)
+
+
+class FrontMatter(unittest.TestCase):
+    def setUp(self):
+        self.text = read(FRONT)
+
+    def test_is_what_the_renderer_writes(self):
+        self.assertEqual(self.text, render_md.render_index(LAW))
+
+    def test_metadata_block_equals_the_source_and_the_lock(self):
+        self.assertTrue(self.text.startswith('---\n'))
+        meta = yaml.safe_load(self.text[4:self.text.index('\n---\n', 4)])
+        source = read(os.path.join(LAW, 'SOURCE.txt'))
+        self.assertIn(meta['source'], source)
+        self.assertIn('SHA-256 %s' % meta['archive_sha256'], source)
+        self.assertIn('Downloaded %s.' % meta['downloaded'], source)
+        with open(os.path.join(LAW, 'lock.tsv'), encoding='utf-8', newline='') as f:
+            rows = list(csv.DictReader(f, delimiter='\t'))
+        self.assertEqual(meta['codes_committed'], sorted({r['code'] for r in rows}))
+        self.assertEqual(meta['sections_committed'], len(rows))
+
+    def test_table_of_contents_lists_every_code_once(self):
+        self.assertIn('table-of-contents', heading_ids(self.text))
+        for code in ('LAB', 'GOV', 'PEN', 'CONS'):
+            self.assertEqual(len(re.findall(r'^\| [^|]* \| %s \|' % code, self.text, re.M)), 1, code)
+
+    def test_relative_links_resolve(self):
+        check_links(self, self.text, LAW)
+
+
+def check_links(test, text, base):
+    for href in links(text):
+        if re.match(r'^[a-z]+:', href):
+            continue
+        path, _, frag = href.partition('#')
+        full = os.path.normpath(os.path.join(base, path))
+        test.assertTrue(os.path.exists(full), href)
+        if frag and full.endswith('.md'):
+            test.assertIn(frag, heading_ids(read(full)), href)
+
+
+if __name__ == '__main__':
+    unittest.main()

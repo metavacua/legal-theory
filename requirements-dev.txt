@@ -4,3 +4,4 @@
 # markdownlint: npx markdownlint-cli2@0.17.2
 lxml==6.1.3
 cmarkgfm==2025.10.22
+PyYAML==6.0.3
