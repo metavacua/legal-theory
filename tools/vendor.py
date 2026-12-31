@@ -1,6 +1,6 @@
 """Copy sections of California codes from the Legislature's pubinfo archive into src/law/us-ca/.
 
-usage: python3 -I -m tools.vendor ARCHIVE OUT_DIR CODE [CODE ...]
+usage: python3 -E -s -m tools.vendor ARCHIVE OUT_DIR CODE [CODE ...]
   ARCHIVE  path to pubinfo_2027.zip, or its https URL (read by range requests)
   OUT_DIR  src/law/us-ca
 
