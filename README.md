@@ -8,6 +8,10 @@ The collection is organized around a jurisdictional hierarchy — federal consti
 
 See [docs/index.md](docs/index.md) for a full listing of matters, theory, and proposals.
 
+<!-- law-library -->
+The current text of the California codes and Constitution, as the Legislature publishes it, is being copied into [src/law/us-ca/](src/law/us-ca/README.md); so far the Labor Code. See its [table of contents](src/law/us-ca/README.md#table-of-contents) and its [front matter](src/law/us-ca/README.md): the source archive, its date and SHA-256, and how the copy is arranged.
+<!-- /law-library -->
+
 The collection is presented before a candid world — published as a matter of public record, available for citation and public argument. All works are copyright Ian D.L.N. McLean and licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
 ---
