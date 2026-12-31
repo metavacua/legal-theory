@@ -15,6 +15,7 @@ from tools import caml_md, md_inverse, pubinfo, render_md
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LAW = os.path.join(ROOT, 'src', 'law', 'us-ca')
 CODE = 'LAB'
+LINK = re.compile(r'\[(Section [^\]]*)\]\[LAB [^\]]+\]')
 PROTOTYPES = os.path.join(ROOT, 'prototype')
 
 
@@ -151,6 +152,22 @@ class Prototype(unittest.TestCase):
                     self.assertEqual(url, render_md.LEGINFO % (CODE, r['section']))
                     seen.append(law_section_id)
             self.assertEqual(sorted(seen), sorted(rows), variant)
+
+    def test_references_found_by_reading_to_cite_another_law_are_unlinked(self):
+        # The 2,434 bare "Section N" links of commit 3dcb0fa were read in context; these 67 were wrong, the rest right.
+        with open(os.path.join(ROOT, 'tests', 'data', 'lab-links-to-refuse.tsv'), encoding='utf-8', newline='') as f:
+            refuse = list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
+        self.assertEqual(len(refuse), 67)
+        refuse = {(r['before'], r['reference'], r['after']) for r in refuse}
+        for variant in render_md.VARIANTS:
+            linked = []
+            for text in self.files(variant).values():
+                for line in text.split('\n'):
+                    for m in LINK.finditer(line):
+                        before, after = LINK.sub(r'\1', line[:m.start()]), LINK.sub(r'\1', line[m.end():])
+                        linked.append((before[-40:], m.group(1), after[:60]))
+            self.assertEqual(refuse & set(linked), set(), variant)
+            self.assertEqual(len(linked), 2464 - 67, variant)
 
     def test_references_to_codes_not_in_the_repository_are_left_unlinked(self):
         t = '\n'.join(self.files('h1-node-heading').values())
