@@ -745,9 +745,9 @@ Every underground storage tank installed after January 1, 1984, shall meet all o
 
 <a id="sec-25291-a-7-C"></a>\(C\)  The system is designed to provide early leak detection and response, and to protect the groundwater from releases.
 
-<a id="sec-25291-a-7-D"></a>\(D\)  The monitoring is in accordance with the alternative method identified in [paragraph (4) of subdivision (b) of Section 25292][HSC 25292(b)(4)]. This subparagraph does not apply to tanks designed, constructed, and monitored in accordance with paragraph (6).
+<a id="sec-25291-a-7-D"></a>\(D\)  The monitoring is in accordance with the alternative method identified in [paragraph (4) of subdivision (b) of Section 25292][HSC 25292]. This subparagraph does not apply to tanks designed, constructed, and monitored in accordance with paragraph (6).
 
-<a id="sec-25291-a-7-E"></a>\(E\)  Pressurized piping systems connected to tanks used for the storage of motor vehicle fuels and monitored in accordance with [paragraph (4) of subdivision (b) of Section 25292][HSC 25292(b)(4)] also meet the conditions of this subdivision if the tank meets the conditions of subparagraphs (A) to (D), inclusive. However, any pipe connected to an underground storage tank installed after July 1, 1987, shall be equipped with secondary containment that complies with paragraphs (1) to (6), inclusive.
+<a id="sec-25291-a-7-E"></a>\(E\)  Pressurized piping systems connected to tanks used for the storage of motor vehicle fuels and monitored in accordance with [paragraph (4) of subdivision (b) of Section 25292][HSC 25292] also meet the conditions of this subdivision if the tank meets the conditions of subparagraphs (A) to (D), inclusive. However, any pipe connected to an underground storage tank installed after July 1, 1987, shall be equipped with secondary containment that complies with paragraphs (1) to (6), inclusive.
 
 <a id="sec-25291-b"></a>\(b\)  The underground tank system shall be designed and constructed with a monitoring system capable of detecting the entry of the hazardous substance stored in the primary containment into the secondary containment.
 
@@ -779,25 +779,25 @@ For every underground storage tank installed on or before January 1, 1984, and u
 
 The alternative monitoring methods include, but are not limited to, the following methods:
 
-<a id="sec-25292-b-1"></a>\(1\)  Tank integrity testing for proving the integrity of an underground tank system at time intervals specified by the board.
+\(1\)  Tank integrity testing for proving the integrity of an underground tank system at time intervals specified by the board.
 
-<a id="sec-25292-b-2"></a>\(2\)  A groundwater monitoring well or wells that are downgradient and adjacent to the underground tank system, vapor analysis within a well where appropriate, and analysis of soil borings at the time of initial installation of the well.
+\(2\)  A groundwater monitoring well or wells that are downgradient and adjacent to the underground tank system, vapor analysis within a well where appropriate, and analysis of soil borings at the time of initial installation of the well.
 
-<a id="sec-25292-b-3"></a>\(3\)  A continuous leak detection and alarm system that is located in monitoring wells adjacent to an underground tank system and which is approved by the local agency.
+\(3\)  A continuous leak detection and alarm system that is located in monitoring wells adjacent to an underground tank system and which is approved by the local agency.
 
-<a id="sec-25292-b-4"></a>\(4\)  For monitoring tanks containing motor vehicle fuels, daily gauging and inventory reconciliation by the owner or operator, if all of the following requirements are met:
+\(4\)  For monitoring tanks containing motor vehicle fuels, daily gauging and inventory reconciliation by the owner or operator, if all of the following requirements are met:
 
-<a id="sec-25292-b-4-A"></a>\(A\)  Inventory records are kept on file for one year and are reviewed quarterly.
+\(A\)  Inventory records are kept on file for one year and are reviewed quarterly.
 
-<a id="sec-25292-b-4-B"></a>\(B\)  The tank system is tested, using the tank integrity test at time intervals specified by the board and whenever there is a shortage greater than the amount which the board shall specify by regulation.
+\(B\)  The tank system is tested, using the tank integrity test at time intervals specified by the board and whenever there is a shortage greater than the amount which the board shall specify by regulation.
 
-<a id="sec-25292-b-4-C"></a>\(C\)  If a pressurized pump system is connected to the tank system, the system has a leak detection device to monitor for leaks in the piping. The leak detection device shall be installed in a manner designed to resist unauthorized tampering and to clearly show by visual inspection if tampering has occurred. The leak detection device shall be tested annually, at a minimum, and all devices found to be not performing in conformance with the manufacturer’s leak detection specifications shall be promptly repaired or replaced.
+\(C\)  If a pressurized pump system is connected to the tank system, the system has a leak detection device to monitor for leaks in the piping. The leak detection device shall be installed in a manner designed to resist unauthorized tampering and to clearly show by visual inspection if tampering has occurred. The leak detection device shall be tested annually, at a minimum, and all devices found to be not performing in conformance with the manufacturer’s leak detection specifications shall be promptly repaired or replaced.
 
-<a id="sec-25292-b-5"></a>\(5\)  For monitoring underground tank systems that are located on farms and that store motor vehicle or heating fuels used primarily for agricultural purposes, alternative monitoring methods include the following:
+\(5\)  For monitoring underground tank systems that are located on farms and that store motor vehicle or heating fuels used primarily for agricultural purposes, alternative monitoring methods include the following:
 
-<a id="sec-25292-b-5-A"></a>\(A\)  If the tank has a capacity of greater than 1,100 gallons but of 5,000 gallons or less, the tank shall be tested using the tank integrity test, at least once every three years, and the owner or operator shall utilize tank gauging on a monthly or more frequent basis, as required by the local agency, subject to the specifications provided in paragraph (7) of subdivision (c) of Section 2641 of Title 23 of the California Code of Regulations, as that section read on August 13, 1985.
+\(A\)  If the tank has a capacity of greater than 1,100 gallons but of 5,000 gallons or less, the tank shall be tested using the tank integrity test, at least once every three years, and the owner or operator shall utilize tank gauging on a monthly or more frequent basis, as required by the local agency, subject to the specifications provided in paragraph (7) of subdivision (c) of Section 2641 of Title 23 of the California Code of Regulations, as that section read on August 13, 1985.
 
-<a id="sec-25292-b-5-B"></a>\(B\)  If the tank has a capacity of more than 5,000 gallons, the tank shall be monitored pursuant to the methods for all other tanks specified in this subdivision.
+\(B\)  If the tank has a capacity of more than 5,000 gallons, the tank shall be monitored pursuant to the methods for all other tanks specified in this subdivision.
 
 <a id="sec-25292-c"></a>\(c\)  The board shall develop regulations specifying monitoring alternatives. The local agency, or any other public agency specified by the local agency, shall approve the location and number of wells, the depth of wells, and the sampling frequency, pursuant to these regulations.
 
@@ -1678,7 +1678,7 @@ The repeal and addition of [Section 25292.3][HSC 25292.3] and the amendment of [
 [HSC 25291]: #sec-25291
 [HSC 25291(a)]: #sec-25291-a
 [HSC 25291(a)(7)]: #sec-25291-a-7
-[HSC 25292(b)(4)]: #sec-25292-b-4
+[HSC 25292]: #sec-25292
 [HSC 25292.3]: #sec-25292.3
 [HSC 25292.4]: #sec-25292.4
 [HSC 25292.5]: #sec-25292.5

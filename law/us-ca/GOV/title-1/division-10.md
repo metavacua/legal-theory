@@ -1671,9 +1671,9 @@ This affirmation is required by Article 1 (commencing with [Section 7924.300][GO
 
 I have requested access to information submitted to the Department of Pesticide Regulation (or previously submitted to the Department of Food and Agriculture) by a pesticide applicant or registrant pursuant to the California Food and Agricultural Code. I hereby affirm all of the following statements:
 
-<a id="sec-7924.310-b-1"></a>(1) I do not seek access to the information for purposes of delivering it or offering it for sale to any business or other entity, including the business or entity of which I am an officer, employee, or agent, engaged in the production, sale, or distribution of pesticides in a country other than the United States or in a country in addition to the United States, or to an officer, employee, or agent of such a business or entity.
+(1) I do not seek access to the information for purposes of delivering it or offering it for sale to any business or other entity, including the business or entity of which I am an officer, employee, or agent, engaged in the production, sale, or distribution of pesticides in a country other than the United States or in a country in addition to the United States, or to an officer, employee, or agent of such a business or entity.
 
-<a id="sec-7924.310-b-2"></a>(2) I will not purposefully deliver or negligently cause the data to be delivered to a business or entity specified in paragraph (1) or its officers, employees, or agents.
+(2) I will not purposefully deliver or negligently cause the data to be delivered to a business or entity specified in paragraph (1) or its officers, employees, or agents.
 
 I am aware that I may be subject to criminal penalties under [Section 118][PEN 118] of the Penal Code if I make any statement of material facts knowing that the statement is false or if I willfully conceal any material fact.
 

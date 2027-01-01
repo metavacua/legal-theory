@@ -893,13 +893,13 @@ Notwithstanding any other law, an employment agency, as defined in subparagraph 
 
 The following actions exercised by an employment agency shall not be considered to be the exercise of direction, control, or supervision:
 
-<a id="sec-687.2-e-1"></a>(1) Informing the domestic worker about the services to be provided and the conditions of work specified by the person seeking to hire a domestic worker.
+(1) Informing the domestic worker about the services to be provided and the conditions of work specified by the person seeking to hire a domestic worker.
 
-<a id="sec-687.2-e-2"></a>(2) Contacting the person who has hired the domestic worker to determine whether that person is satisfied with the agency’s referral service. This contact shall not be used to identify improvements needed in a worker’s performance and to then discipline or train the worker regarding the performance of domestic work.
+(2) Contacting the person who has hired the domestic worker to determine whether that person is satisfied with the agency’s referral service. This contact shall not be used to identify improvements needed in a worker’s performance and to then discipline or train the worker regarding the performance of domestic work.
 
-<a id="sec-687.2-e-3"></a>(3) Informing the domestic worker of the time during which new referrals are available.
+(3) Informing the domestic worker of the time during which new referrals are available.
 
-<a id="sec-687.2-e-4"></a>(4) Requesting the domestic worker to inform the employment agency if the domestic worker is unable to perform the work accepted.
+(4) Requesting the domestic worker to inform the employment agency if the domestic worker is unable to perform the work accepted.
 
 <a id="sec-687.2-f"></a>(f) The employment agency does not provide tools, supplies, or equipment necessary to perform the domestic work.
 

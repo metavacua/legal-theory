@@ -205,11 +205,11 @@ If the defendant’s plea of guilty pursuant to [Section 1192.1][PEN 1192.1] or 
 
 As used in this subdivision, the following terms have the following meanings:
 
-<a id="sec-1192.7-d-1"></a>(1) “Bank” means any member of the Federal Reserve System, and any bank, banking association, trust company, savings bank, or other banking institution organized or operating under the laws of the United States, and any bank the deposits of which are insured by the Federal Deposit Insurance Corporation.
+(1) “Bank” means any member of the Federal Reserve System, and any bank, banking association, trust company, savings bank, or other banking institution organized or operating under the laws of the United States, and any bank the deposits of which are insured by the Federal Deposit Insurance Corporation.
 
-<a id="sec-1192.7-d-2"></a>(2) “Savings and loan association” means any federal savings and loan association and any “insured institution” as defined in Section 401 of the National Housing Act, as amended, and any federal credit union as defined in Section 2 of the Federal Credit Union Act.
+(2) “Savings and loan association” means any federal savings and loan association and any “insured institution” as defined in Section 401 of the National Housing Act, as amended, and any federal credit union as defined in Section 2 of the Federal Credit Union Act.
 
-<a id="sec-1192.7-d-3"></a>(3) “Credit union” means any federal credit union and any state-chartered credit union the accounts of which are insured by the Administrator of the National Credit Union administration.
+(3) “Credit union” means any federal credit union and any state-chartered credit union the accounts of which are insured by the Administrator of the National Credit Union administration.
 
 <a id="sec-1192.7-e"></a>(e) The provisions of this section shall not be amended by the Legislature except by statute passed in each house by rollcall vote entered in the journal, two-thirds of the membership concurring, or by a statute that becomes effective only when approved by the electors.
 

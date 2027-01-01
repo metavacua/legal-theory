@@ -137,9 +137,9 @@ A pupil shall not be suspended from school or recommended for expulsion, unless 
 
 The adopted policy shall include the procedures that the district will follow to accomplish the following:
 
-<a id="sec-48900.1-b-1"></a>(1) Ensure that parents or guardians who attend school for the purposes of this section meet with the school administrator or his or her designee after completing the classroom visitation and before leaving the schoolsite.
+(1) Ensure that parents or guardians who attend school for the purposes of this section meet with the school administrator or his or her designee after completing the classroom visitation and before leaving the schoolsite.
 
-<a id="sec-48900.1-b-2"></a>(2) Contact parents or guardians who do not respond to the request to attend school pursuant to this section.
+(2) Contact parents or guardians who do not respond to the request to attend school pursuant to this section.
 
 <a id="sec-48900.1-c"></a>(c) If a teacher imposes the procedure pursuant to subdivision (a), the principal shall send a written notice to the parent or guardian stating that attendance by the parent or guardian is pursuant to law. This section shall apply only to a parent or guardian who is actually living with the pupil.
 

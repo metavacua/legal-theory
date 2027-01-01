@@ -101,13 +101,13 @@ source: ../../../../src/law/us-ca/SOURCE.txt
 
 For purposes of this section, a driving record history means any of the following, if the driving occurred during any period of suspension or revocation:
 
-<a id="sec-14601.3-a-1"></a>(1) Two or more convictions within a 12-month period of an offense given a violation point count of two pursuant to Section 12810.
+(1) Two or more convictions within a 12-month period of an offense given a violation point count of two pursuant to Section 12810.
 
-<a id="sec-14601.3-a-2"></a>(2) Three or more convictions within a 12-month period of an offense given a violation point count of one pursuant to Section 12810.
+(2) Three or more convictions within a 12-month period of an offense given a violation point count of one pursuant to Section 12810.
 
-<a id="sec-14601.3-a-3"></a>(3) Three or more accidents within a 12-month period that are subject to the reporting requirements of [Section 16000][VEH 16000].
+(3) Three or more accidents within a 12-month period that are subject to the reporting requirements of [Section 16000][VEH 16000].
 
-<a id="sec-14601.3-a-4"></a>(4) Any combination of convictions or accidents, as specified in paragraphs (1) to (3), inclusive, which results during any 12-month period in a violation point count of three or more pursuant to Section 12810.
+(4) Any combination of convictions or accidents, as specified in paragraphs (1) to (3), inclusive, which results during any 12-month period in a violation point count of three or more pursuant to Section 12810.
 
 <a id="sec-14601.3-b"></a>(b) Knowledge of suspension or revocation of the driving privilege shall be conclusively presumed if mailed notice has been given by the department to the person pursuant to [Section 13106][VEH 13106]. The presumption established by this subdivision is a presumption affecting the burden of proof.
 

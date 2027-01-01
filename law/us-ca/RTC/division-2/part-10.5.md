@@ -1089,9 +1089,9 @@ If the Controller determines that postponement has been erroneously granted unde
 
 A person shall not be a “tax preparer” merely because the person does any of the following:
 
-<a id="sec-20645.7-b-1"></a>(1) Furnishes typing, reproducing, or other mechanical assistance.
+(1) Furnishes typing, reproducing, or other mechanical assistance.
 
-<a id="sec-20645.7-b-2"></a>(2) Prepares as a fiduciary a claim for assistance for any person.
+(2) Prepares as a fiduciary a claim for assistance for any person.
 
 <a id="sec-20645.7-c"></a>(c) This section does not apply where the tax preparer has advanced the taxpayer an amount of money equal to or greater than the amount of the taxpayer’s tax refund.
 

@@ -3609,31 +3609,31 @@ Each study of potential trail routes for inclusion in the system shall include a
 
 The task force shall include, but not be limited to, a representative of the following entities:
 
-<a id="sec-5075.8-a-1"></a>(1) State Lands Commission.
+(1) State Lands Commission.
 
-<a id="sec-5075.8-a-2"></a>(2) Department of Parks and Recreation.
+(2) Department of Parks and Recreation.
 
-<a id="sec-5075.8-a-3"></a>(3) Department of Fish and Game.
+(3) Department of Fish and Game.
 
-<a id="sec-5075.8-a-4"></a>(4) State Reclamation Board.
+(4) State Reclamation Board.
 
-<a id="sec-5075.8-a-5"></a>(5) County of Fresno.
+(5) County of Fresno.
 
-<a id="sec-5075.8-a-6"></a>(6) County of Madera.
+(6) County of Madera.
 
-<a id="sec-5075.8-a-7"></a>(7) City of Fresno.
+(7) City of Fresno.
 
-<a id="sec-5075.8-a-8"></a>(8) Fresno County and City Chamber of Commerce.
+(8) Fresno County and City Chamber of Commerce.
 
-<a id="sec-5075.8-a-9"></a>(9) Fresno Sand and Gravel Producers.
+(9) Fresno Sand and Gravel Producers.
 
-<a id="sec-5075.8-a-10"></a>(10) San Joaquin River Property Owners Association.
+(10) San Joaquin River Property Owners Association.
 
-<a id="sec-5075.8-a-11"></a>(11) Upper San Joaquin River Association.
+(11) Upper San Joaquin River Association.
 
-<a id="sec-5075.8-a-12"></a>(12) San Joaquin River Parkway and Conservation Trust.
+(12) San Joaquin River Parkway and Conservation Trust.
 
-<a id="sec-5075.8-a-13"></a>(13) San Joaquin River Committee.
+(13) San Joaquin River Committee.
 
 <a id="sec-5075.8-b"></a>(b) The plan shall be submitted to the Legislature not later than June 1, 1991.
 

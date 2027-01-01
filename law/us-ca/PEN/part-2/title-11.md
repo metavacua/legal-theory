@@ -599,11 +599,11 @@ On November 1 of each year, the treasurer of each county shall determine those m
 
 For purposes of this subdivision, “ability to pay” means the overall capability of the defendant to pay the additional penalty authorized by this subdivision, taking into consideration all of the following:
 
-<a id="sec-1463.14-b-1"></a>(1) Present financial obligations, including family support obligations, and fines, penalties, and other obligations to the court.
+(1) Present financial obligations, including family support obligations, and fines, penalties, and other obligations to the court.
 
-<a id="sec-1463.14-b-2"></a>(2) Reasonably discernible future financial position over the next 12 months.
+(2) Reasonably discernible future financial position over the next 12 months.
 
-<a id="sec-1463.14-b-3"></a>(3) Any other factor or factors that may bear upon the defendant’s financial ability to pay the additional penalty.
+(3) Any other factor or factors that may bear upon the defendant’s financial ability to pay the additional penalty.
 
 <a id="sec-1463.14-c"></a>(c) The Department of Justice shall promulgate rules and regulations to implement the provisions of this section.
 

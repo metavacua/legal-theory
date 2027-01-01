@@ -389,11 +389,11 @@ The department may permit any class of vehicles to use the bridge on a credit ba
 
 The San Diego Association of Governments may from time to time, issue bonds in accordance with the Revenue Bond Law of 1941 (Chapter 6 (commencing with [Section 54300][GOV 54300]) of Part 1 of Division 2 of Title 5 of the Government Code), for the purpose of constructing, improving, or equipping the bridge, or for any of the purposes authorized by Section 30796.7 for the expenditure of toll revenues. Operation of the bridge shall constitute an “enterprise” within the meaning of [Section 54309][GOV 54309] of the Government Code, and the San Diego Association of Governments shall constitute a “local agency” within the meaning of [Section 54307][GOV 54307] of the Government Code. Article 3 (commencing with [Section 54380][GOV 54380]) of Chapter 6 of Part 1 of Division 2 of Title 5 of the Government Code shall not apply to the issuance and sale of bonds pursuant to this section. Instead, the San Diego Association of Governments shall authorize the issuance of bonds by resolution, which resolution shall specify all of the following:
 
-<a id="sec-30796.10-d-1"></a>(1) The purposes for which the bonds are to be issued.
+(1) The purposes for which the bonds are to be issued.
 
-<a id="sec-30796.10-d-2"></a>(2) The maximum principal amount of the bonds.
+(2) The maximum principal amount of the bonds.
 
-<a id="sec-30796.10-d-3"></a>(3) The maximum term for the bonds.
+(3) The maximum term for the bonds.
 
 <a id="sec-30796.10-e"></a>(e) The maximum rate of interest to be payable upon the bond which interest rates shall not exceed the maximum rate specified in [Section 53531][GOV 53531] of the Government Code. The rate may be either fixed or variable and shall be payable at the times and in the manner specified in the resolution.
 

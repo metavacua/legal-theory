@@ -45,15 +45,15 @@ As used in this title:
 
 “Rental-purchase agreement” shall not be construed to be, nor be governed by, and shall not apply to, any of the following:
 
-<a id="sec-1812.622-d-1"></a>(1) A retail installment sale, as defined in [Section 1802.5][CIV 1802.5].
+(1) A retail installment sale, as defined in [Section 1802.5][CIV 1802.5].
 
-<a id="sec-1812.622-d-2"></a>(2) A retail installment contract, as defined in [Section 1802.6][CIV 1802.6].
+(2) A retail installment contract, as defined in [Section 1802.6][CIV 1802.6].
 
-<a id="sec-1812.622-d-3"></a>(3) A retail installment account, as defined in [Section 1802.7][CIV 1802.7].
+(3) A retail installment account, as defined in [Section 1802.7][CIV 1802.7].
 
-<a id="sec-1812.622-d-4"></a>(4) A lease or agreement that constitutes a security interest, as defined in [Section 1201][COM 1201] of the Commercial Code.
+(4) A lease or agreement that constitutes a security interest, as defined in [Section 1201][COM 1201] of the Commercial Code.
 
-<a id="sec-1812.622-d-5"></a>(5) A consumer credit contract, as defined in [Section 1799.90][CIV 1799.90].
+(5) A consumer credit contract, as defined in [Section 1799.90][CIV 1799.90].
 
 <a id="sec-1812.622-e"></a>(e) “Cash price” means the price of the personal property described in the rental-purchase agreement that the consumer may pay in cash to the lessor at the inception of the rental-purchase agreement to acquire ownership of that personal property.
 

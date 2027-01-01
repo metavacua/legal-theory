@@ -41,11 +41,11 @@ This act shall be known and may be cited as the “Areias Credit Card Full Discl
 
 <table frame="box" id="id_884F26C0-11A7-4666-B8DF-AC1DAD33770D" rules="all"><tbody><tr><td valign="middle" width="128"><p class="Center10Point"> <br/> <br/> <br/>ANNUAL<br/> PER-<br/>CENTAGE<br/> RATE (1)</p></td><td valign="middle" width="91"><p class="Center10Point"> <br/> <br/> <br/>VARIABLE<br/> RATE <br/> INDEX AND <br/>SPREAD (2)</p></td><td valign="middle" width="116"><p class="Left10Point"> </p><p class="Center10Point">ANNUAL-<br/>IZED<br/> MEMBER-<br/>SHIP<br/> OR PARTICI-<br/>PATION<br/> FEE</p><p class="Left10Point"> </p></td><td valign="middle" width="99"><p class="Center10Point"> <br/> <br/> <br/> <br/>TRANS-<br/>ACTION<br/> FEE</p></td><td valign="middle" width="144"><p class="Center10Point"> <br/> <br/> <br/> <br/> <br/>FREE–RIDE<br/> PERIOD (3)</p></td></tr><tr><td width="128"><p class="Left10Point"><span class="SpacedLeaders"></span></p><p class="Left10Point"> </p><p class="Left10Point"> </p><p class="Left10Point"> </p><p class="Left10Point"> </p><p class="Left10Point"> </p><p class="Left10Point"> </p><p class="Left10Point"> </p></td><td width="91"></td><td width="116"></td><td width="99"></td><td width="144"></td></tr></tbody></table>
 
-<a id="sec-1748.11-b-1"></a>(1) For fixed interest rates. If variable rate, creditor may elect to disclose a rate as of a specified date and indicate that the rate may vary.
+(1) For fixed interest rates. If variable rate, creditor may elect to disclose a rate as of a specified date and indicate that the rate may vary.
 
-<a id="sec-1748.11-b-2"></a>(2) For variable interest rates. If fixed rate, creditor may eliminate the column, leave the column blank, or indicate “No” or “None” or “Does not apply.”
+(2) For variable interest rates. If fixed rate, creditor may eliminate the column, leave the column blank, or indicate “No” or “None” or “Does not apply.”
 
-<a id="sec-1748.11-b-3"></a>(3) For example, “30 days” or “Yes, if full payment is received by next billing date” or “Yes, if full new balance is paid by due date.”
+(3) For example, “30 days” or “Yes, if full payment is received by next billing date” or “Yes, if full new balance is paid by due date.”
 
 <a id="sec-1748.11-c"></a>(c) For purposes of this section, “Regulation Z” has the meaning attributed to it under [Section 1802.18][CIV 1802.18], and all of the terms used in this section have the same meaning as attributed to them in federal Regulation Z (12 C.F.R. 226.1 et seq.). For the purposes of this section, “open-end credit card account” does not include an account accessed by a device described in [paragraph (2) of subdivision (a) of Section 1747.02][CIV 1747.02(a)(2)].
 

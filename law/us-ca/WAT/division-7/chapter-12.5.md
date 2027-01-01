@@ -123,11 +123,11 @@ Grants may be made pursuant to this section to reimburse municipalities for the 
 
 Any contract pursuant to this section may include such provisions as may be agreed upon by the parties thereto, and any such contract concerning an eligible project shall include, in substance, the following provisions:
 
-<a id="sec-13962-b-1"></a>(1) An estimate of the reasonable cost of the eligible project;
+(1) An estimate of the reasonable cost of the eligible project;
 
-<a id="sec-13962-b-2"></a>(2) An agreement by the board to pay to the municipality, during the progress of constuction or following completion of construction as may be agreed upon by the parties, an amount which equals at least 12<sup>1</sup>⁄<sub>2</sub> percent of the eligible project cost determined pursuant to federal and state laws and regulations;
+(2) An agreement by the board to pay to the municipality, during the progress of constuction or following completion of construction as may be agreed upon by the parties, an amount which equals at least 12<sup>1</sup>⁄<sub>2</sub> percent of the eligible project cost determined pursuant to federal and state laws and regulations;
 
-<a id="sec-13962-b-3"></a>(3) An agreement by the municipality, (i) to proceed expeditiously with, and complete, the eligible project, (ii) to commence operation of the treatment works on completion thereof, and to properly operate and maintain such works in accordance with applicable provisions of law, (iii) to apply for and make reasonable efforts to secure federal assistance for the eligible project, (iv) to secure the approval of the board before applying for federal assistance in order to maximize the amounts of such assistance received or to be received for all eligible projects in the state, and (v) to provide for payment of the municipality’s share of the cost of the eligible project.
+(3) An agreement by the municipality, (i) to proceed expeditiously with, and complete, the eligible project, (ii) to commence operation of the treatment works on completion thereof, and to properly operate and maintain such works in accordance with applicable provisions of law, (iii) to apply for and make reasonable efforts to secure federal assistance for the eligible project, (iv) to secure the approval of the board before applying for federal assistance in order to maximize the amounts of such assistance received or to be received for all eligible projects in the state, and (v) to provide for payment of the municipality’s share of the cost of the eligible project.
 
 <a id="sec-13962-c"></a>(c) In addition to the powers set forth in subdivision (b) of this section, the board is authorized to enter into contracts with municipalities for grants for eligible state assisted projects.
 
@@ -135,11 +135,11 @@ Any contract for an eligible state assisted project pursuant to this section may
 
 Any contract concerning an eligible state assisted project shall include, in substance, the following provisions:
 
-<a id="sec-13962-c-1"></a>(1) An estimate of the reasonable cost of the eligible state assisted project;
+(1) An estimate of the reasonable cost of the eligible state assisted project;
 
-<a id="sec-13962-c-2"></a>(2) An agreement by the board to pay to the municipality, during the progress of construction or following completion of construction, as may be agreed upon by the parties, an amount which at least equals the local share of the cost of construction of such projects as determined pursuant to applicable federal and state laws and regulations;
+(2) An agreement by the board to pay to the municipality, during the progress of construction or following completion of construction, as may be agreed upon by the parties, an amount which at least equals the local share of the cost of construction of such projects as determined pursuant to applicable federal and state laws and regulations;
 
-<a id="sec-13962-c-3"></a>(3) An agreement by the municipality (i) to proceed expeditiously with, and complete, such project, (ii) to commence operation of such project on completion thereof, and to properly operate and maintain such project in accordance with applicable provisions of law, (iii) to provide for payment of the municipality’s share of the cost of such project (iv) if appropriate, to apply for and make reasonable efforts to secure federal assistance, other than that available pursuant to Title II of the Federal Water Pollution Control Act, for such project and to secure the approval of the board before applying for federal assistance in order to maximize the amounts of such assistance received or to be received for all eligible state assisted projects.
+(3) An agreement by the municipality (i) to proceed expeditiously with, and complete, such project, (ii) to commence operation of such project on completion thereof, and to properly operate and maintain such project in accordance with applicable provisions of law, (iii) to provide for payment of the municipality’s share of the cost of such project (iv) if appropriate, to apply for and make reasonable efforts to secure federal assistance, other than that available pursuant to Title II of the Federal Water Pollution Control Act, for such project and to secure the approval of the board before applying for federal assistance in order to maximize the amounts of such assistance received or to be received for all eligible state assisted projects.
 
 <a id="sec-13962-d"></a>(d) The board may make direct grants to any municipality or by contract or otherwise undertake plans, surveys, research, development and studies necessary, convenient or desirable to the effectuation of the purposes and powers of the board pursuant to this division and to prepare recommendations with regard thereto, including the preparation of comprehensive statewide or areawide studies and reports on the collection, treatment and disposal of waste under a comprehensive cooperative plan.
 

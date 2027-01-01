@@ -1311,45 +1311,45 @@ Pursuant to provisions of Chapter 581 of the Statutes of 2004, the board of gove
 
 Each community college district shall use its allocation to initially reimburse state-mandated local program costs, and then to implement specified reforms and make authorized program and service improvements as follows:
 
-<a id="sec-84755-b-1"></a>(1) Developing articulated programs provided for in Section 69 of Chapter 973 of the Statutes of 1988 with school districts and campuses of the University of California and California State University.
+(1) Developing articulated programs provided for in Section 69 of Chapter 973 of the Statutes of 1988 with school districts and campuses of the University of California and California State University.
 
-<a id="sec-84755-b-2"></a>(2) Applying minimum qualifications to all newly hired faculty and administrators, including candidates for these positions as required by [Section 87356][EDC 87356].
+(2) Applying minimum qualifications to all newly hired faculty and administrators, including candidates for these positions as required by [Section 87356][EDC 87356].
 
-<a id="sec-84755-b-3"></a>(3) Developing and administering a process for waiver of minimum qualifications as required by [Section 87359][EDC 87359].
+(3) Developing and administering a process for waiver of minimum qualifications as required by [Section 87359][EDC 87359].
 
-<a id="sec-84755-b-4"></a>(4) Establishing and applying local hiring criteria as required by [Section 87360][EDC 87360].
+(4) Establishing and applying local hiring criteria as required by [Section 87360][EDC 87360].
 
-<a id="sec-84755-b-5"></a>(5) Establishing and applying faculty service areas and competency criteria as required by Sections 87743 to 87743.5, inclusive.
+(5) Establishing and applying faculty service areas and competency criteria as required by Sections 87743 to 87743.5, inclusive.
 
-<a id="sec-84755-b-6"></a>(6) Evaluating temporary employees, instituting peer review evaluation, and widely distributing evaluation procedures as required by [Section 87663][EDC 87663].
+(6) Evaluating temporary employees, instituting peer review evaluation, and widely distributing evaluation procedures as required by [Section 87663][EDC 87663].
 
-<a id="sec-84755-b-7"></a>(7) Establishing and applying new processes for tenure evaluation required by [Section 87610.1][EDC 87610.1].
+(7) Establishing and applying new processes for tenure evaluation required by [Section 87610.1][EDC 87610.1].
 
-<a id="sec-84755-b-8"></a>(8) Establishing and applying the tenure denial grievance procedure required by [Section 87610.1][EDC 87610.1].
+(8) Establishing and applying the tenure denial grievance procedure required by [Section 87610.1][EDC 87610.1].
 
-<a id="sec-84755-b-9"></a>(9) Establishing and applying a process for moving administrators into faculty positions as required by Sections 87454 to 87458, inclusive.
+(9) Establishing and applying a process for moving administrators into faculty positions as required by Sections 87454 to 87458, inclusive.
 
-<a id="sec-84755-b-10"></a>(10) Publishing and distributing a report on the affirmative action success rate as required by [Section 87102][EDC 87102].
+(10) Publishing and distributing a report on the affirmative action success rate as required by [Section 87102][EDC 87102].
 
-<a id="sec-84755-b-11"></a>(11) Improving instruction by reducing the ratio of full-time equivalent students to full-time equivalent instructors.
+(11) Improving instruction by reducing the ratio of full-time equivalent students to full-time equivalent instructors.
 
-<a id="sec-84755-b-12"></a>(12) Improving instruction by increasing the hiring of full-time instructors and limiting the practice of hiring part-time instructors.
+(12) Improving instruction by increasing the hiring of full-time instructors and limiting the practice of hiring part-time instructors.
 
-<a id="sec-84755-b-13"></a>(13) Augmenting budgets for college libraries and learning resources.
+(13) Augmenting budgets for college libraries and learning resources.
 
-<a id="sec-84755-b-14"></a>(14) Augmenting budgets for plant maintenance and operations.
+(14) Augmenting budgets for plant maintenance and operations.
 
-<a id="sec-84755-b-15"></a>(15) Adding new courses or programs to serve community need.
+(15) Adding new courses or programs to serve community need.
 
-<a id="sec-84755-b-16"></a>(16) Making progress towards affirmative action goals and timetables established by the district.
+(16) Making progress towards affirmative action goals and timetables established by the district.
 
-<a id="sec-84755-b-17"></a>(17) Developing and maintaining programs and services authorized by [Section 78212.5][EDC 78212.5].
+(17) Developing and maintaining programs and services authorized by [Section 78212.5][EDC 78212.5].
 
-<a id="sec-84755-b-18"></a>(18) Augmenting budgets for student services in the areas of greatest need.
+(18) Augmenting budgets for student services in the areas of greatest need.
 
-<a id="sec-84755-b-19"></a>(19) Providing for release time for faculty and staff as deemed appropriate by the governing board of each community college district, to enable faculty and staff participation in implementing reforms.
+(19) Providing for release time for faculty and staff as deemed appropriate by the governing board of each community college district, to enable faculty and staff participation in implementing reforms.
 
-<a id="sec-84755-b-20"></a>(20) Developing and administering a program that provides for reassignment of up to 20 percent of the time of individual tenured faculty member’s teaching assignments, as determined by the governing board of each community college district, to counsel and assist newly hired faculty acquire teaching and classroom management skills. A governing board shall approve reassignment time for no more than 5 percent of the district’s full-time equivalent tenured faculty in any one fiscal year.
+(20) Developing and administering a program that provides for reassignment of up to 20 percent of the time of individual tenured faculty member’s teaching assignments, as determined by the governing board of each community college district, to counsel and assist newly hired faculty acquire teaching and classroom management skills. A governing board shall approve reassignment time for no more than 5 percent of the district’s full-time equivalent tenured faculty in any one fiscal year.
 
 <a id="sec-84755-c"></a>(c) Except as provided by [Section 87482.6][EDC 87482.6], and except as necessary to reimburse the costs of new state mandates, district governing boards shall have full authority to expend program improvement allocations for any or all of the authorized purposes specified in subdivision (b).
 

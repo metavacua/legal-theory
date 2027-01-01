@@ -103,13 +103,13 @@ source: ../../../../../src/law/us-ca/SOURCE.txt
 
 In addition, the regulations shall do all of the following:
 
-<a id="sec-1275.3-b-1"></a>(1) Include provisions for the completion of a clinical and developmental assessment of placement needs, including medical and other needs, and the degree to which they are being met, of clients placed in an intermediate care facility/developmentally disabled-nursing and an intermediate care facility/developmentally disabled-continuous nursing and for the monitoring of these needs at regular intervals.
+(1) Include provisions for the completion of a clinical and developmental assessment of placement needs, including medical and other needs, and the degree to which they are being met, of clients placed in an intermediate care facility/developmentally disabled-nursing and an intermediate care facility/developmentally disabled-continuous nursing and for the monitoring of these needs at regular intervals.
 
-<a id="sec-1275.3-b-2"></a>(2) Provide for maximum utilization of generic community resources by clients residing in a facility.
+(2) Provide for maximum utilization of generic community resources by clients residing in a facility.
 
-<a id="sec-1275.3-b-3"></a>(3) Require the State Department of Developmental Services to review and approve an applicant’s facility program plan as a prerequisite to the licensing and certification process.
+(3) Require the State Department of Developmental Services to review and approve an applicant’s facility program plan as a prerequisite to the licensing and certification process.
 
-<a id="sec-1275.3-b-4"></a>(4) Require that the physician providing the certification that placement in the intermediate care facility/developmentally disabled-nursing or intermediate care facility/developmentally disabled-continuous nursing is needed, consult with the physician who is the physician of record at the time the person’s proposed placement is being considered by the interdisciplinary team.
+(4) Require that the physician providing the certification that placement in the intermediate care facility/developmentally disabled-nursing or intermediate care facility/developmentally disabled-continuous nursing is needed, consult with the physician who is the physician of record at the time the person’s proposed placement is being considered by the interdisciplinary team.
 
 <a id="sec-1275.3-c"></a>(c) Regulations developed pursuant to this section shall include licensing fee schedules appropriate to facilities which will encourage their development.
 
@@ -985,21 +985,21 @@ Any officer, employee, or agent of the state department may, upon presentation o
 
 The department shall promulgate regulations establishing the criteria to assess an administrative penalty against a health facility licensed pursuant to subdivision (a), (b), or (f) of [Section 1250][HSC 1250]. The criteria shall include, but need not be limited to, the following:
 
-<a id="sec-1280.3-b-1"></a>(1) The patient’s physical and mental condition.
+(1) The patient’s physical and mental condition.
 
-<a id="sec-1280.3-b-2"></a>(2) The probability and severity of the risk that the violation presents to the patient.
+(2) The probability and severity of the risk that the violation presents to the patient.
 
-<a id="sec-1280.3-b-3"></a>(3) The actual financial harm to patients, if any.
+(3) The actual financial harm to patients, if any.
 
-<a id="sec-1280.3-b-4"></a>(4) The nature, scope, and severity of the violation.
+(4) The nature, scope, and severity of the violation.
 
-<a id="sec-1280.3-b-5"></a>(5) The facility’s history of compliance with related state and federal statutes and regulations.
+(5) The facility’s history of compliance with related state and federal statutes and regulations.
 
-<a id="sec-1280.3-b-6"></a>(6) Factors beyond the facility’s control that restrict the facility’s ability to comply with this chapter or the rules and regulations promulgated thereunder.
+(6) Factors beyond the facility’s control that restrict the facility’s ability to comply with this chapter or the rules and regulations promulgated thereunder.
 
-<a id="sec-1280.3-b-7"></a>(7) The demonstrated willfulness of the violation.
+(7) The demonstrated willfulness of the violation.
 
-<a id="sec-1280.3-b-8"></a>(8) The extent to which the facility detected the violation and took steps to immediately correct the violation and prevent the violation from recurring.
+(8) The extent to which the facility detected the violation and took steps to immediately correct the violation and prevent the violation from recurring.
 
 <a id="sec-1280.3-c"></a>(c) The department shall not assess an administrative penalty for minor violations.
 

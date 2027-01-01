@@ -27,13 +27,13 @@ If the map consists of more than one page, the same entitlement shall be on each
 
 The map shall also have thereon legends reading substantially as follows:<br/>
 
-<a id="sec-3110-b-1"></a>(1) Filed in the office of the (clerk of the legislative body) this \_\_\_\_ day of \_\_\_\_, 20\_\_.
+(1) Filed in the office of the (clerk of the legislative body) this \_\_\_\_ day of \_\_\_\_, 20\_\_.
 
 <table class="convertedTable" id="id_61684217-0586-4556-8F41-1A9CFC831FED"><tbody><tr><td valign="top" width="256"></td><td valign="top" width="469"><p class="Left10Point"><span class="LabelledField"><span class="SpacedLeaders"></span>(Clerk of the legislative body)<span class="SpacedLeaders"></span></span></p></td></tr></tbody></table>
 
-<a id="sec-3110-b-2"></a>(2) I hereby certify that the within map showing proposed boundaries of (here insert name or number of district) (here insert name of city, and, if not a county, insert name of county thereafter), State of California, was approved by the city council (or other appropriate legislative body) of the (here insert city) at a regular meeting thereof, held on the \_\_\_\_ day of \_\_\_\_, 20\_\_, by its Resolution No. \_\_\_\_.<br/>
+(2) I hereby certify that the within map showing proposed boundaries of (here insert name or number of district) (here insert name of city, and, if not a county, insert name of county thereafter), State of California, was approved by the city council (or other appropriate legislative body) of the (here insert city) at a regular meeting thereof, held on the \_\_\_\_ day of \_\_\_\_, 20\_\_, by its Resolution No. \_\_\_\_.<br/>
 
-<a id="sec-3110-b-3"></a>(3) Filed this \_\_\_\_ day of \_\_\_\_, 20\_\_, at the hour of \_\_\_\_ o’clock \_m. in Book \_\_\_\_ of Maps of Assessment and Community Facilities Districts at page \_\_\_\_, in the office of the county recorder in the County of \_\_\_\_, State of California.
+(3) Filed this \_\_\_\_ day of \_\_\_\_, 20\_\_, at the hour of \_\_\_\_ o’clock \_m. in Book \_\_\_\_ of Maps of Assessment and Community Facilities Districts at page \_\_\_\_, in the office of the county recorder in the County of \_\_\_\_, State of California.
 
 <table class="convertedTable" id="id_2D8A4674-EB0D-45E2-877F-E58B0986CCFE"><tbody><tr><td valign="top" width="255"></td><td valign="top" width="470"><p class="Left10Point"><span class="LabelledField"><span class="SpacedLeaders"></span>(County Recorder of County of ______)<span class="SpacedLeaders"></span></span></p></td></tr></tbody></table>
 
@@ -105,19 +105,19 @@ The map shall be labeled substantially as follows: Assessment Diagram, (here ins
 
 The map shall also have legends reading substantially as follows: <br/>
 
-<a id="sec-3114-c-1"></a>(1) Filed in the office of the (clerk of the legislative body), this \_\_\_\_ day of \_\_\_\_, 20\_\_.
+(1) Filed in the office of the (clerk of the legislative body), this \_\_\_\_ day of \_\_\_\_, 20\_\_.
 
 <table class="SIGV" id="id_140C198E-00D0-4BCC-80D1-090DBDE5B196" width="100%"><tbody><tr><td valign="top" width="205"></td><td valign="top" width="520"><p class="Left10Point"><span class="LabelledField"><span class="SpacedLeaders"></span>(Clerk of the legislative body)<span class="SpacedLeaders"></span></span></p></td></tr></tbody></table>
 
-<a id="sec-3114-c-2"></a>(2) Recorded in the office of the (superintendent of streets) this \_\_\_\_ day of \_\_\_\_, 20\_\_.
+(2) Recorded in the office of the (superintendent of streets) this \_\_\_\_ day of \_\_\_\_, 20\_\_.
 
 <table class="SIGV" id="id_049C14B2-0FED-4D99-A7F9-8EC77DA44A2E" width="100%"><tbody><tr><td valign="top" width="204"></td><td valign="top" width="521"><p class="Left10Point"><span class="LabelledField"><span class="SpacedLeaders"></span>(Superintendent of Streets)<span class="SpacedLeaders"></span></span></p></td></tr></tbody></table>
 
-<a id="sec-3114-c-3"></a>(3) An assessment was levied by the city council (or other appropriate legislative body) on the lots, pieces, and parcels of land shown on this assessment diagram. The assessment was levied on the \_\_\_\_ day of \_\_\_\_, 20\_\_; the assessment diagram and the assessment roll were recorded in the office of the superintendent of streets of that city on the \_\_\_\_ day of \_\_\_\_, 20\_\_. Reference is made to the assessment roll recorded in the office of the superintendent of streets for the exact amount of each assessment levied against each parcel of land shown on this assessment diagram.
+(3) An assessment was levied by the city council (or other appropriate legislative body) on the lots, pieces, and parcels of land shown on this assessment diagram. The assessment was levied on the \_\_\_\_ day of \_\_\_\_, 20\_\_; the assessment diagram and the assessment roll were recorded in the office of the superintendent of streets of that city on the \_\_\_\_ day of \_\_\_\_, 20\_\_. Reference is made to the assessment roll recorded in the office of the superintendent of streets for the exact amount of each assessment levied against each parcel of land shown on this assessment diagram.
 
 <table class="SIGV" id="id_9853677C-A83E-4BF2-9323-74ABC1D0CD66" width="100%"><tbody><tr><td valign="top" width="204"></td><td valign="top" width="521"><p class="Left10Point"><span class="LabelledField"><span class="SpacedLeaders"></span>(Clerk of the legislative body)<span class="SpacedLeaders"></span></span></p></td></tr></tbody></table>
 
-<a id="sec-3114-c-4"></a>(4) Filed this \_\_\_\_ day of \_\_\_\_, 20\_\_, at the hour of \_\_\_\_ o’clock \_\_m. in Book \_\_\_\_ of Maps of Assessment and Community Facilities Districts at page \_\_\_\_, in the office of the county recorder of the County of \_\_\_\_, State of California.
+(4) Filed this \_\_\_\_ day of \_\_\_\_, 20\_\_, at the hour of \_\_\_\_ o’clock \_\_m. in Book \_\_\_\_ of Maps of Assessment and Community Facilities Districts at page \_\_\_\_, in the office of the county recorder of the County of \_\_\_\_, State of California.
 
 <table class="SIGV" id="id_18E2929A-6D13-4AC5-AF06-4093D5A397F4" width="100%"><tbody><tr><td valign="top" width="203"></td><td valign="top" width="522"><p class="Left10Point"><span class="LabelledField"><span class="SpacedLeaders"></span>(County Recorder of County of ______)<span class="SpacedLeaders"></span></span></p></td></tr></tbody></table>
 

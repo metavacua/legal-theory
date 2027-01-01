@@ -3051,9 +3051,9 @@ He or she is, nevertheless, entitled to medical, surgical, and hospital treatmen
 
 Each fiscal year, the trustees shall identify both of the following:
 
-<a id="sec-89528-a-1"></a>(1) Those academic disciplines for which recruiting and retaining competent faculty has been a problem because the faculty salaries generally applicable are not competitive with salaries offered by industry or by other educational institutions.
+(1) Those academic disciplines for which recruiting and retaining competent faculty has been a problem because the faculty salaries generally applicable are not competitive with salaries offered by industry or by other educational institutions.
 
-<a id="sec-89528-a-2"></a>(2) Those faculty members in the academic disciplines identified pursuant to paragraph (1) who shall qualify for participation in the supplemental salary program.
+(2) Those faculty members in the academic disciplines identified pursuant to paragraph (1) who shall qualify for participation in the supplemental salary program.
 
 The memorandum of understanding between the trustees and the appropriate faculty bargaining unit shall specify the implementation plan for the supplemental salary program.
 

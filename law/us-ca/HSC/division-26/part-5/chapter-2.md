@@ -227,13 +227,13 @@ An action brought pursuant to [Section 43154][HSC 43154] to recover such civil p
 
 For purposes of this subdivision, the age of a motor vehicle shall be determined by the following, in descending order of preference:
 
-<a id="sec-43156-b-1"></a>\(1\)  From the first calendar day of the model year as indicated in the vehicle identification number.
+\(1\)  From the first calendar day of the model year as indicated in the vehicle identification number.
 
-<a id="sec-43156-b-2"></a>\(2\)  From the last calendar day of the month the vehicle was delivered by the manufacturer as shown on the foreign title document.
+\(2\)  From the last calendar day of the month the vehicle was delivered by the manufacturer as shown on the foreign title document.
 
-<a id="sec-43156-b-3"></a>\(3\)  From January 1 of the same calendar year as the model year shown on the foreign title document.
+\(3\)  From January 1 of the same calendar year as the model year shown on the foreign title document.
 
-<a id="sec-43156-b-4"></a>\(4\)  From the last calendar day of the month the foreign title document was issued.
+\(4\)  From the last calendar day of the month the foreign title document was issued.
 
 <p class="history">Amended by Stats. 1989, Ch. 859, Sec. 3.</p>
 

@@ -197,27 +197,27 @@ If the Metropolitan Transportation Commission and the department develop a proje
 
 Except for operating programs that do not have planned funding increases and subject to the 38-percent limit on total operating cost funding in any single year, following the first year of scheduled operations, an escalation factor, not to exceed 1.5 percent per year, shall be added to the operating cost funding through the 2015–16 fiscal year, to partially offset increased operating costs. The escalation factors shall be contained in the operating agreements described in [Section 30914.5][SHC 30914.5]. Subject to the limitations of this paragraph, the Metropolitan Transportation Commission may annually fund the following operating programs as another component of the Regional Traffic Relief Plan:
 
-<a id="sec-30914-d-1"></a>(1) Golden Gate Express Bus Service over the Richmond Bridge (Route 40). Two million one hundred thousand dollars (\$2,100,000).
+(1) Golden Gate Express Bus Service over the Richmond Bridge (Route 40). Two million one hundred thousand dollars (\$2,100,000).
 
-<a id="sec-30914-d-2"></a>(2) Napa VINE Service terminating at the Vallejo Intermodal Terminal. Three hundred ninety thousand dollars (\$390,000).
+(2) Napa VINE Service terminating at the Vallejo Intermodal Terminal. Three hundred ninety thousand dollars (\$390,000).
 
-<a id="sec-30914-d-3"></a>(3) Regional Express Bus North Pool serving the Carquinez and Benicia Bridge Corridors. Three million four hundred thousand dollars (\$3,400,000).
+(3) Regional Express Bus North Pool serving the Carquinez and Benicia Bridge Corridors. Three million four hundred thousand dollars (\$3,400,000).
 
-<a id="sec-30914-d-4"></a>(4) Regional Express Bus South Pool serving the Bay Bridge, San Mateo Bridge, and Dumbarton Bridge Corridors. Six million five hundred thousand dollars (\$6,500,000).
+(4) Regional Express Bus South Pool serving the Bay Bridge, San Mateo Bridge, and Dumbarton Bridge Corridors. Six million five hundred thousand dollars (\$6,500,000).
 
-<a id="sec-30914-d-5"></a>(5) Dumbarton Rail. Five million five hundred thousand dollars (\$5,500,000).
+(5) Dumbarton Rail. Five million five hundred thousand dollars (\$5,500,000).
 
-<a id="sec-30914-d-6"></a>(6) San Francisco Bay Area Water Emergency Transportation Authority, Alameda/Oakland/Harbor Bay, Berkeley/Albany, South San Francisco, Vallejo, or other transbay ferry service. A portion of the operating funds may be dedicated to landside transit operations. Fifteen million three hundred thousand dollars (\$15,300,000). Funds historically made available to the City of Vallejo or the City of Alameda shall continue to be allocated to those cities until the date specified in the adopted transition plan developed by the San Francisco Bay Area Water Emergency Transportation Authority pursuant to [subdivision (b) of Section 66540.32][GOV 66540.32(b)] of the Government Code. The authority may use up to six hundred thousand dollars (\$600,000) to support development of the transition plan and for transition-related costs, including, but not limited to, reasonable administrative costs incurred by the authority and transferring agencies on or after July 1, 2008, in accordance with [subdivision (e) of Section 66540.11][GOV 66540.11(e)] of the Government Code, upon a determination by the Metropolitan Transportation Commission that these costs are reasonable and substantially the result of the transition. After adoption of the transition plan and after formal agreement by the Cities of Alameda and Vallejo to transition their ferry services to the authority in accordance with the transition plan, the authority may use additional funds, above the limits previously referenced in this paragraph, for transition and transition-related activities, incurred before or after the actual transfer of services, as specified in the transition plan and approved by the Metropolitan Transportation Commission. The authority may utilize funds from this section for operation of the services transferred from the City of Vallejo or the City of Alameda if approved by the Metropolitan Transportation Commission.
+(6) San Francisco Bay Area Water Emergency Transportation Authority, Alameda/Oakland/Harbor Bay, Berkeley/Albany, South San Francisco, Vallejo, or other transbay ferry service. A portion of the operating funds may be dedicated to landside transit operations. Fifteen million three hundred thousand dollars (\$15,300,000). Funds historically made available to the City of Vallejo or the City of Alameda shall continue to be allocated to those cities until the date specified in the adopted transition plan developed by the San Francisco Bay Area Water Emergency Transportation Authority pursuant to [subdivision (b) of Section 66540.32][GOV 66540.32(b)] of the Government Code. The authority may use up to six hundred thousand dollars (\$600,000) to support development of the transition plan and for transition-related costs, including, but not limited to, reasonable administrative costs incurred by the authority and transferring agencies on or after July 1, 2008, in accordance with [subdivision (e) of Section 66540.11][GOV 66540.11(e)] of the Government Code, upon a determination by the Metropolitan Transportation Commission that these costs are reasonable and substantially the result of the transition. After adoption of the transition plan and after formal agreement by the Cities of Alameda and Vallejo to transition their ferry services to the authority in accordance with the transition plan, the authority may use additional funds, above the limits previously referenced in this paragraph, for transition and transition-related activities, incurred before or after the actual transfer of services, as specified in the transition plan and approved by the Metropolitan Transportation Commission. The authority may utilize funds from this section for operation of the services transferred from the City of Vallejo or the City of Alameda if approved by the Metropolitan Transportation Commission.
 
-<a id="sec-30914-d-7"></a>(7) Owl Bus Service on BART Corridor. One million eight hundred thousand dollars (\$1,800,000).
+(7) Owl Bus Service on BART Corridor. One million eight hundred thousand dollars (\$1,800,000).
 
-<a id="sec-30914-d-8"></a>(8) MUNI Metro Third Street Light Rail Line. Two million five hundred thousand dollars (\$2,500,000) without escalation.
+(8) MUNI Metro Third Street Light Rail Line. Two million five hundred thousand dollars (\$2,500,000) without escalation.
 
-<a id="sec-30914-d-9"></a>(9) AC Transit Enhanced Bus Service on Telegraph Avenue, International Boulevard, and East 14th Street in Berkeley-Oakland-San Leandro. Three million dollars (\$3,000,000) without escalation.
+(9) AC Transit Enhanced Bus Service on Telegraph Avenue, International Boulevard, and East 14th Street in Berkeley-Oakland-San Leandro. Three million dollars (\$3,000,000) without escalation.
 
-<a id="sec-30914-d-10"></a>(10) TransLink, three-year operating program. Twenty million dollars (\$20,000,000) without escalation.
+(10) TransLink, three-year operating program. Twenty million dollars (\$20,000,000) without escalation.
 
-<a id="sec-30914-d-11"></a>(11) San Francisco Bay Area Water Emergency Transportation Authority, regional planning and operations. Three million dollars (\$3,000,000) without escalation.
+(11) San Francisco Bay Area Water Emergency Transportation Authority, regional planning and operations. Three million dollars (\$3,000,000) without escalation.
 
 <a id="sec-30914-e"></a>(e) For all projects authorized under subdivision (c), the project sponsor shall submit an initial project report to the Metropolitan Transportation Commission before July 1, 2004. This report shall include all information required to describe the project in detail, including the status of any environmental documents relevant to the project, additional funds required to fully fund the project, the amount, if any, of funds expended to date, and a summary of any impediments to the completion of the project. This report, or an updated report, shall include a detailed financial plan and shall notify the commission if the project sponsor will request toll revenue within the subsequent 12 months. The project sponsor shall update this report as needed or requested by the commission. No funds shall be allocated by the commission for any project authorized by subdivision (c) until the project sponsor submits the initial project report, and the report is reviewed and approved by the commission.
 
@@ -235,7 +235,7 @@ If multiple project sponsors are listed for projects listed in subdivision (c), 
 
 ## [30914.1.](../../../../src/law/us-ca/SHC/30914.1.xml "SHC30914.1.20095155") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=SHC&sectionNum=30914.1.)
 
-Funding of the TransLink operating program in the amount of twenty million dollars (\$20,000,000) shall be made pursuant to [paragraph (10) of subdivision (d) of Section 30914][SHC 30914(d)(10)] without regard to the three-year limitation stated therein.
+Funding of the TransLink operating program in the amount of twenty million dollars (\$20,000,000) shall be made pursuant to [paragraph (10) of subdivision (d) of Section 30914][SHC 30914] without regard to the three-year limitation stated therein.
 
 <p class="history">Added by Stats. 2009, Ch. 515, Sec. 5.   (AB 1175)   Effective January 1, 2010.</p>
 
@@ -615,7 +615,6 @@ Any action or proceeding to contest, question, or deny the validity of a toll in
 [SHC 30914(c)(33)]: #sec-30914-c-33
 [SHC 30914(c)(34)]: #sec-30914-c-34
 [SHC 30914(d)]: #sec-30914-d
-[SHC 30914(d)(10)]: #sec-30914-d-10
 [SHC 30914(h)]: #sec-30914-h
 [SHC 30914.5]: #sec-30914.5
 [SHC 30914.5(a)]: #sec-30914.5-a

@@ -809,9 +809,9 @@ The program implemented pursuant to this chapter shall be fully supported from t
 
 To the maximum extent practicable, the fees shall be assessed on the basis of the following criteria:
 
-<a id="sec-105310-b-1"></a>(1) A person’s past and present responsibility for environmental lead contamination.
+(1) A person’s past and present responsibility for environmental lead contamination.
 
-<a id="sec-105310-b-2"></a>(2) A person’s “market share” responsibility for environmental lead contamination.
+(2) A person’s “market share” responsibility for environmental lead contamination.
 
 This section shall not apply to, and no fee shall be assessed upon, any retailer of lead or products containing lead.
 

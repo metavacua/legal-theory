@@ -517,17 +517,17 @@ The Governor shall appoint members representing organized labor, self-insured em
 
 The annual report shall include, but is not limited to, all of the following information for the department and each district attorney’s office:
 
-<a id="sec-1872.83-h-1"></a>(1) All allocations, distributions, and expenditures of funds.
+(1) All allocations, distributions, and expenditures of funds.
 
-<a id="sec-1872.83-h-2"></a>(2) The number of search warrants issued.
+(2) The number of search warrants issued.
 
-<a id="sec-1872.83-h-3"></a>(3) The number of arrests and prosecutions, and the aggregate number of parties involved in each.
+(3) The number of arrests and prosecutions, and the aggregate number of parties involved in each.
 
-<a id="sec-1872.83-h-4"></a>(4) The number of convictions and the names of all convicted fraud perpetrators.
+(4) The number of convictions and the names of all convicted fraud perpetrators.
 
-<a id="sec-1872.83-h-5"></a>(5) The estimated value of all assets frozen, penalties assessed, and restitutions made for each conviction.
+(5) The estimated value of all assets frozen, penalties assessed, and restitutions made for each conviction.
 
-<a id="sec-1872.83-h-6"></a>(6) Any additional items necessary to fully inform the Fraud Assessment Commission and the Legislature of the fraud-fighting efforts financed through this section.
+(6) Any additional items necessary to fully inform the Fraud Assessment Commission and the Legislature of the fraud-fighting efforts financed through this section.
 
 <a id="sec-1872.83-i"></a>(i) In order to meet the requirements of subdivision (h), the department may submit a biannual information request to those district attorneys who have applied for and received funding through the annual assessment process under this section.
 

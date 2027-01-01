@@ -585,13 +585,13 @@ This part does not apply to resident-employment housing provided for faculty or 
 
 The findings of the enforcement agency shall include, but not be limited to, all of the following information:
 
-<a id="sec-17031-b-1"></a>\(1\)  The year the dwellings in the employee housing were constructed.
+\(1\)  The year the dwellings in the employee housing were constructed.
 
-<a id="sec-17031-b-2"></a>\(2\)  The number of years the employee housing has been operated with a valid permit to operate.
+\(2\)  The number of years the employee housing has been operated with a valid permit to operate.
 
-<a id="sec-17031-b-3"></a>\(3\)  The number and character of any complaints received during the time the employee housing has been operating either with or without a permit.
+\(3\)  The number and character of any complaints received during the time the employee housing has been operating either with or without a permit.
 
-<a id="sec-17031-b-4"></a>\(4\)  Any violations cited in the last inspection of the employee housing.
+\(4\)  Any violations cited in the last inspection of the employee housing.
 
 <a id="sec-17031-c"></a>\(c\)  Failure to maintain any permanent housing in accordance with the State Housing Law, or, in the case of mobilehomes or manufactured homes, failure to maintain these mobilehomes or manufactured homes in accordance with the provisions of Part 2.1 (commencing with [Section 18200][HSC 18200]) of Division 13, and the regulations adopted pursuant thereto, in a manner which materially affects the health and safety of the occupants, shall be considered cause for revocation of an exemption.
 

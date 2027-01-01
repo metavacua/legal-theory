@@ -51,11 +51,11 @@ Notwithstanding the preceding provisions for a certificate of authority of indef
 
 Each holder of a certificate of authority shall also be subject to the payment in advance of the following fees, as appropriate:
 
-<a id="sec-11520.5-d-1"></a>(1) Two hundred eighty-three dollars (\$283) for each amended certificate of authority caused by a change of the name of the holder.
+(1) Two hundred eighty-three dollars (\$283) for each amended certificate of authority caused by a change of the name of the holder.
 
-<a id="sec-11520.5-d-2"></a>(2) Two hundred twelve dollars (\$212) for the services and expenses of the commissioner in connection with the filing of amended articles by a holder.
+(2) Two hundred twelve dollars (\$212) for the services and expenses of the commissioner in connection with the filing of amended articles by a holder.
 
-<a id="sec-11520.5-d-3"></a>(3) Eight hundred forty-nine dollars (\$849) for all services and expenses of the commissioner in connection with the withdrawal of a holder of a certificate of authority under this chapter.
+(3) Eight hundred forty-nine dollars (\$849) for all services and expenses of the commissioner in connection with the withdrawal of a holder of a certificate of authority under this chapter.
 
 <a id="sec-11520.5-e"></a>(e) Upon the receipt of a notice of filing of a petition by or against a certificate holder under the United States Bankruptcy Code for bankruptcy or reorganization, the commissioner shall cease imposing, billing, or collecting the annual fees due under this chapter and this section to the certificate holder.
 

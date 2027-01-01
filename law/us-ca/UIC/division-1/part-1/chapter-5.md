@@ -1109,11 +1109,11 @@ If the amount of wages paid an individual for employment by employers exceeds tw
 
 If the amount of wages paid an individual for employment by employers exceeds one thousand eight hundred thirty-two dollars and ninety-nine cents (\$1,832.99) in the quarter of his or her base period in which these wages were highest, the individual’s weekly benefit amount shall be 50 percent of these wages divided by 13, but in no case shall this amount exceed the applicable of the following:
 
-<a id="sec-1280-c-1"></a>(1) For new claims filed with an effective date beginning on or after January 1, 2003, and before January 1, 2004, three hundred seventy dollars (\$370).
+(1) For new claims filed with an effective date beginning on or after January 1, 2003, and before January 1, 2004, three hundred seventy dollars (\$370).
 
-<a id="sec-1280-c-2"></a>(2) For new claims filed with an effective date beginning on or after January 1, 2004, and before January 1, 2005, four hundred ten dollars (\$410).
+(2) For new claims filed with an effective date beginning on or after January 1, 2004, and before January 1, 2005, four hundred ten dollars (\$410).
 
-<a id="sec-1280-c-3"></a>(3) For new claims filed with an effective date beginning on or after January 1, 2005, four hundred fifty dollars (\$450).
+(3) For new claims filed with an effective date beginning on or after January 1, 2005, four hundred fifty dollars (\$450).
 
 If the benefit payable under this subdivision is not a multiple of one dollar (\$1), it shall be computed to the next higher multiple of one dollar (\$1).
 

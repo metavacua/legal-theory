@@ -455,17 +455,17 @@ The Judicial Council shall ensure that allocations to the trial courts recognize
 
 These efficiencies and cost-saving measures shall include, but not be limited to, the following:
 
-<a id="sec-77202-b-1"></a>(1) The sharing or merger of court support staff among trial courts across counties.
+(1) The sharing or merger of court support staff among trial courts across counties.
 
-<a id="sec-77202-b-2"></a>(2) The assignment of any type of case to a judge for all purposes commencing with the filing of the case and regardless of jurisdictional boundaries.
+(2) The assignment of any type of case to a judge for all purposes commencing with the filing of the case and regardless of jurisdictional boundaries.
 
-<a id="sec-77202-b-3"></a>(3) The establishment of a separate calendar or division to hear a particular type of case.
+(3) The establishment of a separate calendar or division to hear a particular type of case.
 
-<a id="sec-77202-b-4"></a>(4) In rural counties, the use of all court facilities for hearings and trials of all types of cases and the acceptance of filing documents in any case.
+(4) In rural counties, the use of all court facilities for hearings and trials of all types of cases and the acceptance of filing documents in any case.
 
-<a id="sec-77202-b-5"></a>(5) The use of alternative dispute resolution programs, such as arbitration.
+(5) The use of alternative dispute resolution programs, such as arbitration.
 
-<a id="sec-77202-b-6"></a>(6) The development and use of automated accounting and case-processing systems.
+(6) The development and use of automated accounting and case-processing systems.
 
 <a id="sec-77202-c"></a><a id="sec-77202-c-1"></a>(c) (1) The Judicial Council shall adopt policies and procedures governing practices and procedures for budgeting in the trial courts in a manner that best ensures the ability of the courts to carry out their functions and may delegate the adoption to the Administrative Director of the Courts. The Administrative Director of the Courts shall establish budget procedures and an annual schedule of budget development and management consistent with these rules.
 

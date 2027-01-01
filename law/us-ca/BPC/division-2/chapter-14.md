@@ -833,19 +833,19 @@ Nothing in this article shall prohibit the acts or practices of a licensed clini
 
 “Supervision” includes, but is not limited to, all of the following:
 
-<a id="sec-4996.20-b-1"></a>(1) Ensuring the extent, kind, and quality of counseling performed is consistent with the education, training, and experience of the supervisee.
+(1) Ensuring the extent, kind, and quality of counseling performed is consistent with the education, training, and experience of the supervisee.
 
-<a id="sec-4996.20-b-2"></a>(2) Monitoring and evaluating the supervisee’s assessment, diagnosis, and treatment decisions and providing regular feedback.
+(2) Monitoring and evaluating the supervisee’s assessment, diagnosis, and treatment decisions and providing regular feedback.
 
-<a id="sec-4996.20-b-3"></a>(3) Monitoring and evaluating the supervisee’s ability to provide services at the site or sites where the supervisee is practicing and to the particular clientele being served.
+(3) Monitoring and evaluating the supervisee’s ability to provide services at the site or sites where the supervisee is practicing and to the particular clientele being served.
 
-<a id="sec-4996.20-b-4"></a>(4) Monitoring and addressing clinical dynamics, including, but not limited to, countertransference-, intrapsychic-, interpersonal-, or trauma-related issues that may affect the supervisory or the practitioner-patient relationship.
+(4) Monitoring and addressing clinical dynamics, including, but not limited to, countertransference-, intrapsychic-, interpersonal-, or trauma-related issues that may affect the supervisory or the practitioner-patient relationship.
 
-<a id="sec-4996.20-b-5"></a>(5) Ensuring the supervisee’s compliance with laws and regulations governing the practice of clinical social work.
+(5) Ensuring the supervisee’s compliance with laws and regulations governing the practice of clinical social work.
 
-<a id="sec-4996.20-b-6"></a>(6) Reviewing the supervisee’s progress notes, process notes, and other patient treatment records, as deemed appropriate by the supervisor.
+(6) Reviewing the supervisee’s progress notes, process notes, and other patient treatment records, as deemed appropriate by the supervisor.
 
-<a id="sec-4996.20-b-7"></a>(7) With the client’s written consent, providing direct observation or review of audio or video recordings of the supervisee’s counseling or therapy, as deemed appropriate by the supervisor.
+(7) With the client’s written consent, providing direct observation or review of audio or video recordings of the supervisee’s counseling or therapy, as deemed appropriate by the supervisor.
 
 <p class="history">Amended by Stats. 2022, Ch. 511, Sec. 30.   (SB 1495)   Effective January 1, 2023.</p>
 

@@ -267,11 +267,11 @@ A license or special permit for a day care center for children may be issued pro
 
 “Records,” for the purposes of this subdivision, mean those types of records requiring information from sources not in the control of the facilities, and include, but are not limited to, all of the following:
 
-<a id="sec-1597.05-b-1"></a>(1) Physical examination reports by physicians and surgeons.
+(1) Physical examination reports by physicians and surgeons.
 
-<a id="sec-1597.05-b-2"></a>(2) Confirmation of required immunizations.
+(2) Confirmation of required immunizations.
 
-<a id="sec-1597.05-b-3"></a>(3) Submission of official data describing the educational qualifications of the facility staff.
+(3) Submission of official data describing the educational qualifications of the facility staff.
 
 <a id="sec-1597.05-c"></a>(c) Within 90 days of employing a facility director, a licensee shall secure verification that the facility director has completed an orientation given by the department and shall maintain a copy of that verification.
 

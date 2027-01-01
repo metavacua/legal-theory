@@ -1719,17 +1719,17 @@ The following provisions shall apply to this act:
 
 <br/>
 
-<a id="sec-10113.3-t-1"></a>(1) The lack of a statement as required by this subdivision does not constitute a defense in any prosecution for a fraudulent life settlement act.
+(1) The lack of a statement as required by this subdivision does not constitute a defense in any prosecution for a fraudulent life settlement act.
 
-<a id="sec-10113.3-t-2"></a>(2) This act shall not:
+(2) This act shall not:
 
-<a id="sec-10113.3-t-2-A"></a>(A) Preempt the authority or relieve the duty of other law enforcement or regulatory agencies to investigate, examine, and prosecute suspected violations of law.
+(A) Preempt the authority or relieve the duty of other law enforcement or regulatory agencies to investigate, examine, and prosecute suspected violations of law.
 
-<a id="sec-10113.3-t-2-B"></a>(B) Preempt, supersede, or limit any provision of any state securities law or any rule, order, or notice issued thereunder.
+(B) Preempt, supersede, or limit any provision of any state securities law or any rule, order, or notice issued thereunder.
 
-<a id="sec-10113.3-t-2-C"></a>(C) Prevent or prohibit a person from disclosing voluntarily information concerning life settlement fraud to a law enforcement or regulatory agency other than the insurance department.
+(C) Prevent or prohibit a person from disclosing voluntarily information concerning life settlement fraud to a law enforcement or regulatory agency other than the insurance department.
 
-<a id="sec-10113.3-t-2-D"></a>(D) Limit the powers granted elsewhere by the laws of this state to the commissioner or an insurance fraud unit to investigate and examine possible violations of law and to take appropriate action against wrongdoers.
+(D) Limit the powers granted elsewhere by the laws of this state to the commissioner or an insurance fraud unit to investigate and examine possible violations of law and to take appropriate action against wrongdoers.
 
 <a id="sec-10113.3-u"></a>(u) A provider lawfully transacting business in this state prior to the effective date of this act may continue to do so, pending approval or disapproval of that person’s application for a license as long as the application is filed with the commissioner not later than 30 days after publication by the commissioner of an application form and instructions for licensure of providers. If the publication of the application form and instructions is prior to the effective date of this chapter, then the filing of the application shall not be later than 30 days after the effective date of this act. During the time that an application is pending with the commissioner, the applicant may use any form of life settlement contract that has been filed with the commissioner pending approval thereof, provided that the form is otherwise in compliance with the provisions of this act. Any person transacting business in this state under this provision shall be obligated to comply with all other requirements of this act. A person who has lawfully acted as a broker and negotiated life settlement contracts between any owner residing in this state and one or more providers for at least one year immediately prior to the effective date of this act may continue to do so pending approval or disapproval of that person’s application for a license, as long as the application is filed with the commissioner not later than 30 days after publication by the commissioner of an application form and instructions for licensure of brokers. If the publication of the application form and instructions is prior to the effective date of this chapter, then the filing of the application shall not be later than 30 days after the effective date of this act. Any person transacting business in this state under this provision shall be obligated to comply with all other requirements of this act.
 

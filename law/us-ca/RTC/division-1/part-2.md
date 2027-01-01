@@ -3729,9 +3729,9 @@ For the purposes of this article:
 
 A scenic restriction shall be for an initial term of 10 years or more, and shall provide for either of the following:
 
-<a id="sec-421-d-1"></a>(1) A method whereby the term may be extended by mutual agreement of the parties.
+(1) A method whereby the term may be extended by mutual agreement of the parties.
 
-<a id="sec-421-d-2"></a>(2) That the initial term shall be subject to annual automatic one-year extensions as provided for contracts in Sections 51244, 51244.5, and 51246 of the Government Code, unless notice of nonrenewal is given as provided in [Section 51245][GOV 51245] of the Government Code.
+(2) That the initial term shall be subject to annual automatic one-year extensions as provided for contracts in Sections 51244, 51244.5, and 51246 of the Government Code, unless notice of nonrenewal is given as provided in [Section 51245][GOV 51245] of the Government Code.
 
 A scenic restriction may not be terminated prior to the expiration of the initial term, and any extension thereof, except as provided for cancellation of contracts in Sections 51281, 51282, 51283 and 51283.3 of the Government Code, and subject to the provisions therein for payment of the cancellation fee.
 
@@ -3861,21 +3861,21 @@ Any city or county may allow land subject to an enforceable restriction under th
 
 For purposes of this subdivision, “prime commercial rangeland” means rangeland that meets all of the following physical-chemical parameters:
 
-<a id="sec-423.3-b-1"></a>(1) Soil depth of 12 inches or more.
+(1) Soil depth of 12 inches or more.
 
-<a id="sec-423.3-b-2"></a>(2) Soil texture of fine sandy loam to clay.
+(2) Soil texture of fine sandy loam to clay.
 
-<a id="sec-423.3-b-3"></a>(3) Soil permeability of rapid to slow.
+(3) Soil permeability of rapid to slow.
 
-<a id="sec-423.3-b-4"></a>(4) Soil with at least 2.5 inches of available water holding capacity in profile.
+(4) Soil with at least 2.5 inches of available water holding capacity in profile.
 
-<a id="sec-423.3-b-5"></a>(5) A slope of less than 30 percent.
+(5) A slope of less than 30 percent.
 
-<a id="sec-423.3-b-6"></a>(6) A climate with 80 or more frost-free days per year.
+(6) A climate with 80 or more frost-free days per year.
 
-<a id="sec-423.3-b-7"></a>(7) Ten inches or more average annual precipitation.
+(7) Ten inches or more average annual precipitation.
 
-<a id="sec-423.3-b-8"></a>(8) When managed at potential, the land generally requires less than 17 acres to support one animal unit per year.
+(8) When managed at potential, the land generally requires less than 17 acres to support one animal unit per year.
 
 Property owners of land specified in this subdivision shall demonstrate that their land falls within the above definition when requested by the city or county.
 
@@ -4103,11 +4103,11 @@ Within 30 days of the effective date of this section, the board shall appoint th
 
 For purposes of this section:
 
-<a id="sec-434.5-a-1"></a>(1) “Redwood Region” means all those timberlands located in Del Norte, Humboldt, Sonoma, Marin, Monterey, Santa Cruz, and San Mateo Counties and that portion of Mendocino County which lies west and south of the main Eel River.
+(1) “Redwood Region” means all those timberlands located in Del Norte, Humboldt, Sonoma, Marin, Monterey, Santa Cruz, and San Mateo Counties and that portion of Mendocino County which lies west and south of the main Eel River.
 
-<a id="sec-434.5-a-2"></a>(2) “Whitewood Subzone of the Redwood Region” means that timberland located within the Redwood Region within which the assessor has determined that redwood did not exist as a species in the composition of the original timber stand, or which has not been replanted with redwood for commercial purposes.
+(2) “Whitewood Subzone of the Redwood Region” means that timberland located within the Redwood Region within which the assessor has determined that redwood did not exist as a species in the composition of the original timber stand, or which has not been replanted with redwood for commercial purposes.
 
-<a id="sec-434.5-a-3"></a>(3) “Pine-Mixed Conifer Region” means all other timberlands outside the Redwood Region.
+(3) “Pine-Mixed Conifer Region” means all other timberlands outside the Redwood Region.
 
 When the assessor, pursuant to [Section 434][RTC 434], designates a timberland parcel or portion thereof as inoperable, that timberland parcel or portion thereof shall be valued as if it is Site V.
 

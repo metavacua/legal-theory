@@ -31,13 +31,13 @@ As used in this article:
 
 Notwithstanding the above, the following persons shall not be considered as MGAs for the purposes of this act:
 
-<a id="sec-769.81-c-1"></a>(1) An employee of the insurer.
+(1) An employee of the insurer.
 
-<a id="sec-769.81-c-2"></a>(2) A United States manager of the United States branch of an alien insurer.
+(2) A United States manager of the United States branch of an alien insurer.
 
-<a id="sec-769.81-c-3"></a>(3) An underwriting manager which, pursuant to contract, manages the insurance operations of the insurer, is under common control with the insurer, subject to the holding company regulatory act, and whose compensation is not based on the volume of premiums written.
+(3) An underwriting manager which, pursuant to contract, manages the insurance operations of the insurer, is under common control with the insurer, subject to the holding company regulatory act, and whose compensation is not based on the volume of premiums written.
 
-<a id="sec-769.81-c-4"></a>(4) The attorney-in-fact authorized by and acting for the subscribers of a reciprocal insurer or interinsurance exchange under powers of attorney.
+(4) The attorney-in-fact authorized by and acting for the subscribers of a reciprocal insurer or interinsurance exchange under powers of attorney.
 
 <a id="sec-769.81-d"></a>(d) “Underwrite” means the authority to accept or reject risk on behalf of the insurer.
 

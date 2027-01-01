@@ -1939,15 +1939,15 @@ The election provided by [Section 24407][RTC 24407] may be made for any taxable 
 
 For purposes of this subdivision:
 
-<a id="sec-24411-c-1"></a>(1) “Construction project” means any activity which meets the following requirements:
+(1) “Construction project” means any activity which meets the following requirements:
 
-<a id="sec-24411-c-1-A"></a>(A) Is undertaken for any entity, including a governmental entity, which is not affiliated with the taxpayer.
+(A) Is undertaken for any entity, including a governmental entity, which is not affiliated with the taxpayer.
 
-<a id="sec-24411-c-1-B"></a>(B) The majority of its cost of performance is attributable to an addition to real property or an alteration of land or any improvement thereto as those terms are utilized for purposes of this code.
+(B) The majority of its cost of performance is attributable to an addition to real property or an alteration of land or any improvement thereto as those terms are utilized for purposes of this code.
 
 “Construction project” does not include the operation, rental, leasing, or depletion of real property, land, or any improvement thereto.
 
-<a id="sec-24411-c-2"></a>(2) “Location of which is not subject to the taxpayer’s control” means that the place at which the majority of the construction takes place results from the nature or character of the construction project and not as a result of the terms of the contract or agreement governing the construction project.
+(2) “Location of which is not subject to the taxpayer’s control” means that the place at which the majority of the construction takes place results from the nature or character of the construction project and not as a result of the terms of the contract or agreement governing the construction project.
 
 <p class="history">Amended by Stats. 1997, Ch. 605, Sec. 94.   Effective January 1, 1998.</p>
 

@@ -2551,27 +2551,27 @@ If an agreement of merger is entered into between a cooperative corporation and 
 
 Notwithstanding the provisions of this section, such a merger may be effected only if:
 
-<a id="sec-12540.1-a-1"></a>(1) In a merger in which a domestic corporation or domestic other business entity is a party, it is authorized by the laws under which it is organized to effect the merger.
+(1) In a merger in which a domestic corporation or domestic other business entity is a party, it is authorized by the laws under which it is organized to effect the merger.
 
-<a id="sec-12540.1-a-2"></a>(2) In a merger in which a foreign corporation is a party, it is authorized by the laws under which it is organized to effect the merger.
+(2) In a merger in which a foreign corporation is a party, it is authorized by the laws under which it is organized to effect the merger.
 
-<a id="sec-12540.1-a-3"></a>(3) In a merger in which a foreign other business entity is a party, it is authorized by the laws under which it is organized to effect the merger.
+(3) In a merger in which a foreign other business entity is a party, it is authorized by the laws under which it is organized to effect the merger.
 
 <a id="sec-12540.1-b"></a>(b) Each corporation, other domestic corporation, foreign corporation, and other business entity which desires to merge shall approve an agreement of merger. The board and the members of each corporation which desires to merge shall approve (Sections 12222 and 12224) the agreement of merger. The agreement of merger shall be approved on behalf of each other constituent party by those persons authorized or required to approve the merger by the laws under which it is organized.
 
 The parties desiring to merge shall be parties to the agreement of merger and other persons, including a parent party ([Section 12242.6][CORP 12242.6]), may be parties to the agreement of merger. The agreement of merger shall state all of the following:
 
-<a id="sec-12540.1-b-1"></a>(1) The terms and conditions of the merger.
+(1) The terms and conditions of the merger.
 
-<a id="sec-12540.1-b-2"></a>(2) The name and place of incorporation or organization of each party and the identity of the surviving party.
+(2) The name and place of incorporation or organization of each party and the identity of the surviving party.
 
-<a id="sec-12540.1-b-3"></a>(3) The amendments, if any, subject to Sections 12500 and 12507, to the articles of the surviving corporation, if applicable, to be effected by the merger. The name of the surviving corporation may be, subject to subdivisions (b) and (c) of [Section 12302][CORP 12302], the same as, or similar to, the name of a disappearing party to the merger.
+(3) The amendments, if any, subject to Sections 12500 and 12507, to the articles of the surviving corporation, if applicable, to be effected by the merger. The name of the surviving corporation may be, subject to subdivisions (b) and (c) of [Section 12302][CORP 12302], the same as, or similar to, the name of a disappearing party to the merger.
 
-<a id="sec-12540.1-b-4"></a>(4) The manner, if any, of converting the memberships or securities of each of the constituent corporations into shares, memberships, interests, or other securities of the surviving party and, if any memberships or securities of any of the constituent corporations are not to be converted solely into shares, memberships, interests, or other securities of the surviving party, the cash, rights, securities, or other property which the holders of those memberships or securities are to receive in exchange for the memberships or securities, which cash, rights, securities, or other property may be in addition to or in lieu of shares, memberships, interests, or other securities of the surviving party.
+(4) The manner, if any, of converting the memberships or securities of each of the constituent corporations into shares, memberships, interests, or other securities of the surviving party and, if any memberships or securities of any of the constituent corporations are not to be converted solely into shares, memberships, interests, or other securities of the surviving party, the cash, rights, securities, or other property which the holders of those memberships or securities are to receive in exchange for the memberships or securities, which cash, rights, securities, or other property may be in addition to or in lieu of shares, memberships, interests, or other securities of the surviving party.
 
-<a id="sec-12540.1-b-5"></a>(5) Any other details or provisions required by the laws under which any party to the merger is organized, including, if a domestic limited partnership is a party to the merger, [subdivision (a) of Section 15911.12][CORP 15911.12(a)], or, if a domestic general partnership is a party to the merger, [subdivision (a) of Section 16911][CORP 16911(a)], or, if a domestic limited liability company is a party to the merger, [subdivision (a) of Section 17710.12][CORP 17710.12(a)].
+(5) Any other details or provisions required by the laws under which any party to the merger is organized, including, if a domestic limited partnership is a party to the merger, [subdivision (a) of Section 15911.12][CORP 15911.12(a)], or, if a domestic general partnership is a party to the merger, [subdivision (a) of Section 16911][CORP 16911(a)], or, if a domestic limited liability company is a party to the merger, [subdivision (a) of Section 17710.12][CORP 17710.12(a)].
 
-<a id="sec-12540.1-b-6"></a>(6) Any other details or provisions as are desired.
+(6) Any other details or provisions as are desired.
 
 <a id="sec-12540.1-c"></a>(c) Each membership of the same class of any constituent corporation (other than the cancellation of memberships held by a party to the merger or its parent or a wholly owned subsidiary of either in another constituent corporation) shall be treated equally with respect to any distribution of cash, property, rights, or securities unless (i) all members of the class consent or (ii) the commissioner has approved the terms and conditions of the transaction and the fairness of those terms pursuant to [Section 25142][CORP 25142].
 

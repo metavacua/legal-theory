@@ -67,17 +67,17 @@ The shipping container of any wine sent into or out of this state under this sec
 
 Before sending any shipment to a resident of California, the wine direct shipper permitholder must:
 
-<a id="sec-23661.3-a-1"></a>(1) File an application with the department.
+(1) File an application with the department.
 
-<a id="sec-23661.3-a-2"></a>(2) Pay the application fee as specified in [subdivision (a) of Section 23320][BPC 23320(a)] if the winegrower is not currently licensed by the department.
+(2) Pay the application fee as specified in [subdivision (a) of Section 23320][BPC 23320(a)] if the winegrower is not currently licensed by the department.
 
-<a id="sec-23661.3-a-3"></a>(3) Provide the department its California alcoholic beverage license number or a true copy of its current alcoholic beverage license issued by another state.
+(3) Provide the department its California alcoholic beverage license number or a true copy of its current alcoholic beverage license issued by another state.
 
-<a id="sec-23661.3-a-4"></a>(4) Obtain from the department a wine direct shipper permit.
+(4) Obtain from the department a wine direct shipper permit.
 
-<a id="sec-23661.3-a-5"></a>(5) Obtain a seller’s permit or register with the State Board of Equalization pursuant to Part 1 (commencing with [Section 6001][RTC 6001]) of Division 2 of the Revenue and Taxation Code.
+(5) Obtain a seller’s permit or register with the State Board of Equalization pursuant to Part 1 (commencing with [Section 6001][RTC 6001]) of Division 2 of the Revenue and Taxation Code.
 
-<a id="sec-23661.3-a-6"></a>(6) Register with the Department of Resources Recycling and Recovery as a beverage manufacturer and distributor, as those terms are defined in the California Beverage Container Recycling and Litter Reduction Act (Division 12.1 (commencing with [Section 14500][PRC 14500]) of the Public Resources Code).
+(6) Register with the Department of Resources Recycling and Recovery as a beverage manufacturer and distributor, as those terms are defined in the California Beverage Container Recycling and Litter Reduction Act (Division 12.1 (commencing with [Section 14500][PRC 14500]) of the Public Resources Code).
 
 <a id="sec-23661.3-b"></a>(b) A wine direct shipper permit authorizes the permitholder to do all of the following:
 

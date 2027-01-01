@@ -637,9 +637,9 @@ The minimum payment shall be determined by the amount of the initial loan advanc
 
 An industrial loan company may provide insurance on the life of one or more borrowers with the borrower’s consent. The form of the insurance shall be approved by the Insurance Commissioner and shall be in an amount not in excess of the indebtedness. The amount charged to the borrower for such insurance shall not exceed the amount provided in paragraph (1) or (2) following, whichever is less:
 
-<a id="sec-18300-g-1"></a>(1) The premium rate filed with the Insurance Commissioner for the coverage provided pursuant to Article 5.9 (commencing with [Section 779.1][INS 779.1]) of Chapter 1 of Part 2 of Division 1 of the Insurance Code and which has not been disapproved by the Insurance Commissioner.
+(1) The premium rate filed with the Insurance Commissioner for the coverage provided pursuant to Article 5.9 (commencing with [Section 779.1][INS 779.1]) of Chapter 1 of Part 2 of Division 1 of the Insurance Code and which has not been disapproved by the Insurance Commissioner.
 
-<a id="sec-18300-g-2"></a>(2) Fifty cents (\$0.50) per year per one hundred dollars (\$100) of indebtedness (and in the same proportion for longer or shorter maturities and larger or smaller amounts) or such different maximum as is fixed by the Insurance Commissioner by a valid and effective regulation hereafter adopted.
+(2) Fifty cents (\$0.50) per year per one hundred dollars (\$100) of indebtedness (and in the same proportion for longer or shorter maturities and larger or smaller amounts) or such different maximum as is fixed by the Insurance Commissioner by a valid and effective regulation hereafter adopted.
 
 Notwithstanding [Section 18291][FIN 18291], any such life insurance shall be in force as soon as the loan is made or coverage is agreed upon, whichever is later.
 

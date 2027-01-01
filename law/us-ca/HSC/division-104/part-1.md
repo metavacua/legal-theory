@@ -255,15 +255,15 @@ Additional training content may include any other primary element or any of the 
 
 The training program shall be integrated into the environmental health specialist trainee’s job assignment and shall include the items described in paragraphs (1) and (2) and may include the items described in paragraphs (3), (4), and (5):
 
-<a id="sec-106665-b-1"></a>(1) A minimum of 20 hours per month of field instruction with direct supervision by a registered environmental health specialist for the first six months of employment. The total minimum requirement in this area shall be 150 hours.
+(1) A minimum of 20 hours per month of field instruction with direct supervision by a registered environmental health specialist for the first six months of employment. The total minimum requirement in this area shall be 150 hours.
 
-<a id="sec-106665-b-2"></a>(2) Independent time with adequate supervision and guidance.
+(2) Independent time with adequate supervision and guidance.
 
-<a id="sec-106665-b-3"></a>(3) Office training with pretesting and posttesting.
+(3) Office training with pretesting and posttesting.
 
-<a id="sec-106665-b-4"></a>(4) Lectures.
+(4) Lectures.
 
-<a id="sec-106665-b-5"></a>(5) Adequate office time to review and study.
+(5) Adequate office time to review and study.
 
 <a id="sec-106665-c"></a>(c) Requirements for certification of training:
 

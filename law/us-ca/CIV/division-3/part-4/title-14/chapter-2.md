@@ -2299,13 +2299,13 @@ Whenever the obligation secured by a mortgage or deed of trust has been fully sa
 
 The bond recorded by the mortgagor or trustor or mortgagor’s or trustor’s successor in interest shall contain the following information describing the mortgage or deed of trust:
 
-<a id="sec-2941.7-a-1"></a>(1) Recording date and instrument number or book and page number of the recorded instrument.
+(1) Recording date and instrument number or book and page number of the recorded instrument.
 
-<a id="sec-2941.7-a-2"></a>(2) Names of original mortgagor and mortgagee or trustor and beneficiary.
+(2) Names of original mortgagor and mortgagee or trustor and beneficiary.
 
-<a id="sec-2941.7-a-3"></a>(3) Amount shown as original principal sum secured thereby.
+(3) Amount shown as original principal sum secured thereby.
 
-<a id="sec-2941.7-a-4"></a>(4) The recording information and new principal amount shown in any recorded amendment thereto.
+(4) The recording information and new principal amount shown in any recorded amendment thereto.
 
 <a id="sec-2941.7-b"></a>(b) The declaration accompanying the corporate bond recorded by the mortgagor or trustor or the mortgagor’s or trustor’s successor in interest shall state:
 

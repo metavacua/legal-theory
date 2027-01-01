@@ -2667,9 +2667,9 @@ The Department of the Youth Authority shall seek federal funds and funds from ot
 
 Community groups recommended pursuant to this subdivision shall meet the following criteria:
 
-<a id="sec-1915-b-1"></a>(1) Serve at-risk youth, ex-offenders, ex-convicts, current and former gang members, or victims of trafficking and prostitution.
+(1) Serve at-risk youth, ex-offenders, ex-convicts, current and former gang members, or victims of trafficking and prostitution.
 
-<a id="sec-1915-b-2"></a>(2) Possess an established record of providing community-based services for at least one year to the persons described in paragraph (1).
+(2) Possess an established record of providing community-based services for at least one year to the persons described in paragraph (1).
 
 <a id="sec-1915-c"></a>(c) Community groups that participate in this program and the operators of the sites of the tattoo removal devices shall solicit the pro bono services of licensed health care providers to participate in the program in order to increase the number of individuals served.
 

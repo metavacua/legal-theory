@@ -207,13 +207,13 @@ The superintendent shall award grants to a local educational agency or consortiu
 
 Each grant application submitted shall include all of the following:
 
-<a id="sec-8804-i-1"></a>(1) A description of the proposed programs, including four or more support services expected to be provided at the schoolsite or at a site near, or adjacent to, the school.
+(1) A description of the proposed programs, including four or more support services expected to be provided at the schoolsite or at a site near, or adjacent to, the school.
 
-<a id="sec-8804-i-2"></a>(2) Documentation of need for participation in the Healthy Start Support Services for Children Grant Program.
+(2) Documentation of need for participation in the Healthy Start Support Services for Children Grant Program.
 
-<a id="sec-8804-i-3"></a>(3) Documentation of need for planning assistance, program operation support, or both.
+(3) Documentation of need for planning assistance, program operation support, or both.
 
-<a id="sec-8804-i-4"></a>(4) As to any operational grant application, a description of the objectives of the program, the amount and sources of required funding, the existing resources to be used or redirected, the priorities for development and timing of the program, the agencies responsible for the implementation of the program, and the procedures for the evaluation of the program.
+(4) As to any operational grant application, a description of the objectives of the program, the amount and sources of required funding, the existing resources to be used or redirected, the priorities for development and timing of the program, the agencies responsible for the implementation of the program, and the procedures for the evaluation of the program.
 
 The program plan submitted with an operational grant application shall include all of the following:
 
@@ -225,17 +225,17 @@ The program plan submitted with an operational grant application shall include a
 
 (D) A specific system for the provision of case management services, including procedures for implementation, identification of the target population, anticipated outcomes, and a list of existing services, resources, and programs that will be used as components of the program.
 
-<a id="sec-8804-i-5"></a>(5) In the case of a consortium, a list of its members.
+(5) In the case of a consortium, a list of its members.
 
-<a id="sec-8804-i-6"></a>(6) The grant application also shall document any procedures that have been, or will be, taken to designate the local educational agency as a Medi-Cal provider pursuant to [Section 14000][WIC 14000], and following, of the Welfare and Institutions Code.
+(6) The grant application also shall document any procedures that have been, or will be, taken to designate the local educational agency as a Medi-Cal provider pursuant to [Section 14000][WIC 14000], and following, of the Welfare and Institutions Code.
 
-<a id="sec-8804-i-7"></a>(7) A description of technical assistance, professional growth, and development needs, if any.
+(7) A description of technical assistance, professional growth, and development needs, if any.
 
-<a id="sec-8804-i-8"></a>(8) A description of the proposed plan for family involvement in the program.
+(8) A description of the proposed plan for family involvement in the program.
 
-<a id="sec-8804-i-9"></a>(9) A description of the population anticipated to be served.
+(9) A description of the population anticipated to be served.
 
-<a id="sec-8804-i-10"></a>(10) As to any planning grant application, a plan describing how the proposed program will be implemented after the grant has expired.
+(10) As to any planning grant application, a plan describing how the proposed program will be implemented after the grant has expired.
 
 <a id="sec-8804-j"></a>(j) Grants awarded pursuant to this article may be used for salaries of staff responsible for developing or implementing the program plan and administrative support staff, equipment and supplies, training, and insurance, pursuant to subdivision (b).
 

@@ -3051,11 +3051,11 @@ Every officer causing telegraphic copies or abstracts of warrants to be sent, mu
 
 The arrestee has the right to free telephone calls within the local calling area, or at his or her own expense if outside the local calling area, to three of the following:
 
-<a id="sec-851.5-b-1"></a>(1) An attorney of his or her choice or, if he or she has no funds, the public defender or other attorney assigned by the court to assist indigents, whose telephone number shall be posted. This telephone call shall not be monitored, eavesdropped upon, or recorded.
+(1) An attorney of his or her choice or, if he or she has no funds, the public defender or other attorney assigned by the court to assist indigents, whose telephone number shall be posted. This telephone call shall not be monitored, eavesdropped upon, or recorded.
 
-<a id="sec-851.5-b-2"></a>(2) A bail bondsman.
+(2) A bail bondsman.
 
-<a id="sec-851.5-b-3"></a>(3) A relative or other person.
+(3) A relative or other person.
 
 <a id="sec-851.5-c"></a>(c) As soon as practicable upon being arrested but, except where physically impossible, no later than three hours after arrest, the arresting or booking officer shall inquire as to whether the arrested person is a custodial parent with responsibility for a minor child. The arresting or booking officer shall notify the arrested person who is a custodial parent with responsibility for a minor child that he or she is entitled to, and may request to, make two additional telephone calls at no expense if the telephone calls are completed to telephone numbers within the local calling area, or at his or her own expense if outside the local calling area, to a relative or other person for the purpose of arranging for the care of the minor child or children in the parent’s absence.
 
@@ -4215,17 +4215,17 @@ For purposes of this subdivision, “good cause” includes, but is not limited 
 
 If the preliminary examination is set or continued beyond the 10-court-day period, the defendant shall be released pursuant to [Section 1318][PEN 1318] unless:
 
-<a id="sec-859b-b-1"></a>(1) The defendant requests the setting of continuance of the preliminary examination beyond the 10-court-day period.
+(1) The defendant requests the setting of continuance of the preliminary examination beyond the 10-court-day period.
 
-<a id="sec-859b-b-2"></a>(2) The defendant is charged with a capital offense in a cause where the proof is evident and the presumption great.
+(2) The defendant is charged with a capital offense in a cause where the proof is evident and the presumption great.
 
-<a id="sec-859b-b-3"></a>(3) A witness necessary for the preliminary examination is unavailable due to the actions of the defendant.
+(3) A witness necessary for the preliminary examination is unavailable due to the actions of the defendant.
 
-<a id="sec-859b-b-4"></a>(4) The illness of counsel.
+(4) The illness of counsel.
 
-<a id="sec-859b-b-5"></a>(5) The unexpected engagement of counsel in a jury trial.
+(5) The unexpected engagement of counsel in a jury trial.
 
-<a id="sec-859b-b-6"></a>(6) Unforeseen conflicts of interest which require appointment of new counsel.
+(6) Unforeseen conflicts of interest which require appointment of new counsel.
 
 The magistrate shall dismiss the complaint if the preliminary examination is set or continued more than 60 days from the date of the arraignment, plea, or reinstatement of criminal proceedings pursuant to Chapter 6 (commencing with [Section 1367][PEN 1367]) of Title 10 of Part 2, unless the defendant personally waives his or her right to a preliminary examination within the 60 days.
 

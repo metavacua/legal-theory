@@ -1489,17 +1489,17 @@ For purposes of this article, the following definitions apply:
 
 Any person, or agent thereof, who violates this subdivision shall do both of the following:
 
-<a id="sec-21672-a-1"></a>(1) Refund to the buyer the full amount paid for the unlicensed or counterfeit sports trading card or the full retail value of any nonmonetary consideration received in exchange for the unlicensed or counterfeit sports trading card, or both.
+(1) Refund to the buyer the full amount paid for the unlicensed or counterfeit sports trading card or the full retail value of any nonmonetary consideration received in exchange for the unlicensed or counterfeit sports trading card, or both.
 
-<a id="sec-21672-a-2"></a>(2) Be liable to the buyer for a civil penalty not to exceed five thousand dollars (\$5,000) for each violation. Each card sold represents a separate and distinct violation.
+(2) Be liable to the buyer for a civil penalty not to exceed five thousand dollars (\$5,000) for each violation. Each card sold represents a separate and distinct violation.
 
 <a id="sec-21672-b"></a>(b) Any person who knowingly sells a cut, unlicensed sports trading card that has been produced by cutting the card from a publication in which unlicensed sports trading cards are bound, without disclosing the source and the means of producing the card, with the intent to deceive, injure, or defraud another, is guilty of a misdemeanor.
 
 Any person who violates this subdivision shall do both of the following:
 
-<a id="sec-21672-b-1"></a>(1) Refund to the buyer the full consideration paid or furnished for the cut, unlicensed sports trading card.
+(1) Refund to the buyer the full consideration paid or furnished for the cut, unlicensed sports trading card.
 
-<a id="sec-21672-b-2"></a>(2) Be liable to the buyer for a civil penalty not to exceed five thousand dollars (\$5,000) for each violation. Each card sold represents a separate and distinct violation.
+(2) Be liable to the buyer for a civil penalty not to exceed five thousand dollars (\$5,000) for each violation. Each card sold represents a separate and distinct violation.
 
 This provision does not apply to a sports trading card that is excluded from the definition of “unlicensed sports trading card” pursuant to [subdivision (d) of Section 21670][BPC 21670(d)] of the Business and Professions Code by reason of being bound in a publication.
 

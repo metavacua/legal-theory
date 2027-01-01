@@ -1503,13 +1503,13 @@ When the Secretary of State receives any campaign statement filed pursuant to th
 
 In addition, slate mailer organizations shall file campaign reports as follows:
 
-<a id="sec-84218~201536414-c-1"></a>(1) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in a state election, or in more than one county, shall file campaign reports in the same manner as state general purpose committees pursuant to subdivision (a) of Section 84215.
+(1) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in a state election, or in more than one county, shall file campaign reports in the same manner as state general purpose committees pursuant to subdivision (a) of Section 84215.
 
-<a id="sec-84218~201536414-c-2"></a>(2) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in only one county, or in more than one jurisdiction within one county, shall file campaign reports in the same manner as county general purpose committees pursuant to subdivision (c) of Section 84215.
+(2) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in only one county, or in more than one jurisdiction within one county, shall file campaign reports in the same manner as county general purpose committees pursuant to subdivision (c) of Section 84215.
 
-<a id="sec-84218~201536414-c-3"></a>(3) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in only one city shall file campaign reports in the same manner as city general purpose committees pursuant to subdivision (d) of Section 84215.
+(3) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in only one city shall file campaign reports in the same manner as city general purpose committees pursuant to subdivision (d) of Section 84215.
 
-<a id="sec-84218~201536414-c-4"></a>(4) Notwithstanding the above, no slate mailer organization shall be required to file more than the original and one copy, or two copies, of a campaign report with any one county or city clerk or with the Secretary of State.
+(4) Notwithstanding the above, no slate mailer organization shall be required to file more than the original and one copy, or two copies, of a campaign report with any one county or city clerk or with the Secretary of State.
 
 <p class="history">Amended by Stats. 2015, Ch. 364, Sec. 14.   (AB 594)   Effective January 1, 2016.   Conditionally superseded; see amendment by Stats. 2025, Ch. 278.</p>
 
@@ -1525,13 +1525,13 @@ In addition, slate mailer organizations shall file campaign reports as follows:
 
 In addition, slate mailer organizations shall file campaign reports as follows:
 
-<a id="sec-84218~202527838-c-1"></a>(1) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in a state election, or in more than one county, shall file campaign reports in the same manner as state general purpose committees pursuant to subdivision (a) of Section 84215.
+(1) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in a state election, or in more than one county, shall file campaign reports in the same manner as state general purpose committees pursuant to subdivision (a) of Section 84215.
 
-<a id="sec-84218~202527838-c-2"></a>(2) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in only one county, or in more than one jurisdiction within one county, shall file campaign reports in the same manner as county general purpose committees pursuant to subdivision (c) of Section 84215.
+(2) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in only one county, or in more than one jurisdiction within one county, shall file campaign reports in the same manner as county general purpose committees pursuant to subdivision (c) of Section 84215.
 
-<a id="sec-84218~202527838-c-3"></a>(3) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in only one city shall file campaign reports in the same manner as city general purpose committees pursuant to subdivision (d) of Section 84215.
+(3) A slate mailer organization which produces one or more slate mailers supporting or opposing candidates or measures voted on in only one city shall file campaign reports in the same manner as city general purpose committees pursuant to subdivision (d) of Section 84215.
 
-<a id="sec-84218~202527838-c-4"></a>(4) Notwithstanding the above, no slate mailer organization shall be required to file more than the original and one copy, or two copies, of a campaign report with any one county or city clerk or with the Secretary of State.
+(4) Notwithstanding the above, no slate mailer organization shall be required to file more than the original and one copy, or two copies, of a campaign report with any one county or city clerk or with the Secretary of State.
 
 <p class="history">Amended by Stats. 2025, Ch. 278, Sec. 38.   (AB 808)   Effective January 1, 2026.   Conditionally operative pursuant to Sec. 78 of Stats. 2025, Ch. 278.</p>
 

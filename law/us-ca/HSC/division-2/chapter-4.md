@@ -207,9 +207,9 @@ The amendments to this section enacted at the 1973–74 Regular Session of the L
 
 Additional exceptions to the requirement of this subdivision are as follows:
 
-<a id="sec-1603.1-a-1"></a>\(1\)  Blood or blood components released for transfusion in emergency circumstances, as determined by the department.
+\(1\)  Blood or blood components released for transfusion in emergency circumstances, as determined by the department.
 
-<a id="sec-1603.1-a-2"></a>\(2\)  Blood or blood components used for autologous purposes.
+\(2\)  Blood or blood components used for autologous purposes.
 
 <a id="sec-1603.1-b"></a>\(b\)  Blood banks and plasma centers shall make laboratory tests of all human whole blood and blood components received to detect the presence of viral hepatitis and HIV in the manner specified in [Section 1603.3][HSC 1603.3]. If the blood bank or plasma center finds the presence of viral hepatitis, or an antigen thereof, in the blood or blood components tested, it shall report that finding, the date of the human whole blood or blood components donation, the name, address, and social security number of the person who donated the blood or blood components, and the name and address of the blood bank or plasma center that received the human whole blood or blood components from the person and any additional information required by the department, to the local health officer within 72 hours of the confirmation of the presence of viral hepatitis, or an antigen thereof, in the blood or blood components tested.
 

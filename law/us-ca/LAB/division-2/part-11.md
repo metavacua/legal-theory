@@ -211,19 +211,19 @@ In the annual budget submitted to the Legislature pursuant to [Section 12][CONS 
 
 The commissioner shall not permit any person to register, nor shall the commissioner allow any person to renew registration, until all the following conditions are satisfied:
 
-<a id="sec-2675-a-1"></a>(1) The person has executed a written application therefor in a form prescribed by the commissioner, subscribed and sworn by the person, and containing:
+(1) The person has executed a written application therefor in a form prescribed by the commissioner, subscribed and sworn by the person, and containing:
 
-<a id="sec-2675-a-1-A"></a>(A) A statement by the person of all facts required by the commissioner concerning the applicant’s character, competency, responsibility, and the manner and method by which the person proposes to engage in the business of garment manufacturing if the registration is issued.
+(A) A statement by the person of all facts required by the commissioner concerning the applicant’s character, competency, responsibility, and the manner and method by which the person proposes to engage in the business of garment manufacturing if the registration is issued.
 
-<a id="sec-2675-a-1-B"></a>(B) The names and addresses of all persons, except bona fide employees on stated salaries, financially interested, either as partners, associates, or profit sharers, in the proposed business of garment manufacturing together with the amount of their respective interests, except that in the case of a publicly traded corporation a listing of principal officers shall suffice.
+(B) The names and addresses of all persons, except bona fide employees on stated salaries, financially interested, either as partners, associates, or profit sharers, in the proposed business of garment manufacturing together with the amount of their respective interests, except that in the case of a publicly traded corporation a listing of principal officers shall suffice.
 
-<a id="sec-2675-a-2"></a>(2) The commissioner, after investigation, is satisfied as to the character, competency, and responsibility of the person.
+(2) The commissioner, after investigation, is satisfied as to the character, competency, and responsibility of the person.
 
-<a id="sec-2675-a-3"></a>(3) In the case of a person who has been cited and penalized within the prior three years under this part, the person has deposited or has on file a surety bond in the sum and form that the commissioner deems sufficient and adequate to ensure future compliance, not to exceed five thousand dollars (\$5,000). The bond shall be payable to the people of California and shall be for the benefit of any employee of a registrant damaged by the registrant’s failure to pay wages and fringe benefits, or for the benefit of any employee of a registrant damaged by a violation of [Section 2677.5][LAB 2677.5].
+(3) In the case of a person who has been cited and penalized within the prior three years under this part, the person has deposited or has on file a surety bond in the sum and form that the commissioner deems sufficient and adequate to ensure future compliance, not to exceed five thousand dollars (\$5,000). The bond shall be payable to the people of California and shall be for the benefit of any employee of a registrant damaged by the registrant’s failure to pay wages and fringe benefits, or for the benefit of any employee of a registrant damaged by a violation of [Section 2677.5][LAB 2677.5].
 
-<a id="sec-2675-a-4"></a>(4) The person has documented that a current workers’ compensation insurance policy is in effect for the employees of the person seeking registration.
+(4) The person has documented that a current workers’ compensation insurance policy is in effect for the employees of the person seeking registration.
 
-<a id="sec-2675-a-5"></a>(5) The person has paid an initial or renewal registration fee to the commissioner. The fee for initial registration and for each registration renewal shall be established in an amount determined by the Labor Commissioner to be sufficient to defray the costs of administering this part and shall be based on the applicant’s annual volume, but shall be not less than two hundred fifty dollars (\$250) and shall be not more than one thousand dollars (\$1,000) for contractors and two thousand five hundred dollars (\$2,500) for all other registrants.
+(5) The person has paid an initial or renewal registration fee to the commissioner. The fee for initial registration and for each registration renewal shall be established in an amount determined by the Labor Commissioner to be sufficient to defray the costs of administering this part and shall be based on the applicant’s annual volume, but shall be not less than two hundred fifty dollars (\$250) and shall be not more than one thousand dollars (\$1,000) for contractors and two thousand five hundred dollars (\$2,500) for all other registrants.
 
 <a id="sec-2675-b"></a>(b) At the time a certificate of registration is originally issued or renewed, the commissioner shall provide related and supplemental information regarding business administration and applicable labor laws. This related and supplemental information, as much as reasonably possible, shall be provided in the primary language of the garment manufacturer. The information shall include all subject matter on which persons seeking registration are examined pursuant to subdivision (c), and shall be available to persons seeking registration prior to taking this examination.
 
@@ -275,7 +275,7 @@ Whenever an application for renewal of registration is received by the Labor Com
 
 ### [2675.5.](../../../../src/law/us-ca/LAB/2675.5.xml "LAB2675.5.202256940") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2675.5.)
 
-<a id="sec-2675.5-a"></a>(a) The commissioner shall deposit seventy-five dollars (\$75) of each registrant’s annual registration fee, required pursuant to [paragraph (5) of subdivision (a) of Section 2675][LAB 2675(a)(5)], into one separate account. Funds from the separate account shall be disbursed by the commissioner only to persons determined by the commissioner to have been damaged by the failure to pay wages and benefits by any garment manufacturer, brand guarantor, or contractor.
+<a id="sec-2675.5-a"></a>(a) The commissioner shall deposit seventy-five dollars (\$75) of each registrant’s annual registration fee, required pursuant to [paragraph (5) of subdivision (a) of Section 2675][LAB 2675], into one separate account. Funds from the separate account shall be disbursed by the commissioner only to persons determined by the commissioner to have been damaged by the failure to pay wages and benefits by any garment manufacturer, brand guarantor, or contractor.
 
 <a id="sec-2675.5-a-1"></a>(1) In making these determinations, the Labor Commissioner shall disburse amounts from the fund to ensure the payment of wages and benefits, interest, and any damages or other monetary relief arising from the violation of orders of the Industrial Welfare Commission or from a violation of this code, including statutory penalties recoverable by an employee, determined to be due to a garment worker by a registered or unregistered garment business.
 
@@ -583,7 +583,6 @@ The Legislature finds and declares that the garment industry is rife with both e
 [LAB 2673.1]: #sec-2673.1
 [LAB 2675]: #sec-2675
 [LAB 2675(a)]: #sec-2675-a
-[LAB 2675(a)(5)]: #sec-2675-a-5
 [LAB 2676]: #sec-2676
 [LAB 2676.5]: #sec-2676.5
 [LAB 2677.5]: #sec-2677.5

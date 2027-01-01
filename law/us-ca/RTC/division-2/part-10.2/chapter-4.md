@@ -2137,11 +2137,11 @@ The following rules shall apply to any penalty imposed under [Section 19166][RTC
 
 A person shall not be a “tax preparer” merely because the person does any of the following:
 
-<a id="sec-19169-b-1"></a>(1) Furnishes typing, reproducing, or other mechanical assistance.
+(1) Furnishes typing, reproducing, or other mechanical assistance.
 
-<a id="sec-19169-b-2"></a>(2) Prepares a return or claim for refund of the employer (or of an officer or employee of the employer) by whom that person is regularly and continuously employed.
+(2) Prepares a return or claim for refund of the employer (or of an officer or employee of the employer) by whom that person is regularly and continuously employed.
 
-<a id="sec-19169-b-3"></a>(3) Prepares as a fiduciary a return or claim for refund for any person.
+(3) Prepares as a fiduciary a return or claim for refund for any person.
 
 <a id="sec-19169-c"></a>(c) This section shall not apply where the tax preparer has advanced the taxpayer an amount of money equal to or greater than the amount of the taxpayer’s refund.
 

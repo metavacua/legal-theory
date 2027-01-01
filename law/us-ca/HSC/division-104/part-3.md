@@ -1423,9 +1423,9 @@ Unless the provisions or the context otherwise requires, these definitions, rule
 
 “Package” does not include the following:
 
-<a id="sec-108680-c-1"></a>(1) Any shipping container or wrapping used solely for the transportation of any household substance in bulk or in quantity to manufacturers, packers, or processors, or to wholesale or retail distributors thereof.
+(1) Any shipping container or wrapping used solely for the transportation of any household substance in bulk or in quantity to manufacturers, packers, or processors, or to wholesale or retail distributors thereof.
 
-<a id="sec-108680-c-2"></a>(2) Any shipping container or outer wrapping used by retailers to ship or deliver any household substance to consumers unless it is the only container or wrapping.
+(2) Any shipping container or outer wrapping used by retailers to ship or deliver any household substance to consumers unless it is the only container or wrapping.
 
 <a id="sec-108680-d"></a>(d) “Special packaging” means packaging that is designed or constructed to be significantly difficult for children under five years of age to open or obtain a toxic or harmful amount of the substance contained therein within a reasonable time and not difficult for normal adults to use properly, but does not mean packaging that all such children cannot open or obtain a toxic or harmful amount of within a reasonable time.
 
@@ -1569,19 +1569,19 @@ As used in this chapter:
 
 “Toxic household product” shall not include any of the following:
 
-<a id="sec-108755-c-1"></a>\(1\)  Products that contain hydrocarbons in which the only known toxicity is through lung aspiration of minute amounts and not absorption through the stomach.
+\(1\)  Products that contain hydrocarbons in which the only known toxicity is through lung aspiration of minute amounts and not absorption through the stomach.
 
-<a id="sec-108755-c-2"></a>\(2\)  Products that are intended for use in or around the mouth or are reasonably expected to be used orally or ingested.
+\(2\)  Products that are intended for use in or around the mouth or are reasonably expected to be used orally or ingested.
 
-<a id="sec-108755-c-3"></a>\(3\)  Economic poisons packaged in containers of more than one gallon liquid or more than 10 pounds dry weight.
+\(3\)  Economic poisons packaged in containers of more than one gallon liquid or more than 10 pounds dry weight.
 
-<a id="sec-108755-c-4"></a>\(4\)  With the exception of products containing 2.5 percent or more by weight camphor in liquid formulations, any drug, as defined in the federal Food, Drug, and Cosmetic Act (21 U.S.C. Sec. 301 et seq.) and the Sherman Food, Drug, and Cosmetic Law (Part 5 (commencing with [Section 109875][HSC 109875])).
+\(4\)  With the exception of products containing 2.5 percent or more by weight camphor in liquid formulations, any drug, as defined in the federal Food, Drug, and Cosmetic Act (21 U.S.C. Sec. 301 et seq.) and the Sherman Food, Drug, and Cosmetic Law (Part 5 (commencing with [Section 109875][HSC 109875])).
 
-<a id="sec-108755-c-5"></a>\(5\)  Products that, immediately upon ingestion, cause severe damage or irritation to the mouth or tongue, or are fatal upon a single taste.
+\(5\)  Products that, immediately upon ingestion, cause severe damage or irritation to the mouth or tongue, or are fatal upon a single taste.
 
-<a id="sec-108755-c-6"></a>\(6\)  Products packaged in pressurized aerosol containers.
+\(6\)  Products packaged in pressurized aerosol containers.
 
-<a id="sec-108755-c-7"></a>\(7\)  Products containing ethylene glycol that are described in paragraphs (7), (9), and (38) of subdivision (a) of Section 1500.83 of Part 1500 of Title 16 of the Code of Federal Regulations.
+\(7\)  Products containing ethylene glycol that are described in paragraphs (7), (9), and (38) of subdivision (a) of Section 1500.83 of Part 1500 of Title 16 of the Code of Federal Regulations.
 
 <p class="history">Added by Stats. 1995, Ch. 415, Sec. 6.   Effective January 1, 1996.</p>
 

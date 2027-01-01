@@ -503,39 +503,39 @@ The following securities are exempted from Sections 25110, 25120, and 25130:
 
 That certification of any exchange shall be made by the commissioner upon the written request of the exchange if the commissioner finds that the exchange, in acting on applications for listing of common stock, substantially applies the minimum standards set forth in either subparagraph (A) or (B) of paragraph (1), and, in considering suspension or removal from listing, substantially applies each of the criteria set forth in paragraph (2).
 
-<a id="sec-25100-o-1"></a>(1) Listing standards:
+(1) Listing standards:
 
-<a id="sec-25100-o-1-A"></a><a id="sec-25100-o-1-A-i"></a>(A) (i) Shareholders’ equity of at least four million dollars (\$4,000,000).
+(A) (i) Shareholders’ equity of at least four million dollars (\$4,000,000).
 
-<a id="sec-25100-o-1-A-ii"></a>(ii) Pretax income of at least seven hundred fifty thousand dollars (\$750,000) in the issuer’s last fiscal year or in two of its last three fiscal years.
+(ii) Pretax income of at least seven hundred fifty thousand dollars (\$750,000) in the issuer’s last fiscal year or in two of its last three fiscal years.
 
-<a id="sec-25100-o-1-A-iii"></a>(iii) Minimum public distribution of 500,000 shares (exclusive of the holdings of officers, directors, controlling shareholders, and other concentrated or family holdings), together with a minimum of 800 public holders or minimum public distribution of 1,000,000 shares together with a minimum of 400 public holders. The exchange may also consider the listing of a company’s securities if the company has a minimum of 500,000 shares publicly held, a minimum of 400 shareholders and daily trading volume in the issue has been approximately 2,000 shares or more for the six months preceding the date of application. In evaluating the suitability of an issue for listing under this trading provision, the exchange shall review the nature and frequency of that activity and any other factors as it may determine to be relevant in ascertaining whether the issue is suitable for trading. A security that trades infrequently shall not be considered for listing under this paragraph even though average daily volume amounts to 2,000 shares per day or more.
+(iii) Minimum public distribution of 500,000 shares (exclusive of the holdings of officers, directors, controlling shareholders, and other concentrated or family holdings), together with a minimum of 800 public holders or minimum public distribution of 1,000,000 shares together with a minimum of 400 public holders. The exchange may also consider the listing of a company’s securities if the company has a minimum of 500,000 shares publicly held, a minimum of 400 shareholders and daily trading volume in the issue has been approximately 2,000 shares or more for the six months preceding the date of application. In evaluating the suitability of an issue for listing under this trading provision, the exchange shall review the nature and frequency of that activity and any other factors as it may determine to be relevant in ascertaining whether the issue is suitable for trading. A security that trades infrequently shall not be considered for listing under this paragraph even though average daily volume amounts to 2,000 shares per day or more.
 
 Companies whose securities are concentrated in a limited geographical area, or whose securities are largely held in block by institutional investors, normally may not be considered eligible for listing unless the public distribution appreciably exceeds 500,000 shares.
 
-<a id="sec-25100-o-1-A-iv"></a>(iv) Minimum price of three dollars (\$3) per share for a reasonable period of time prior to the filing of a listing application; provided, however, in certain instances an exchange may favorably consider listing an issue selling for less than three dollars (\$3) per share after considering all pertinent factors, including market conditions in general, whether historically the issue has sold above three dollars (\$3) per share, the applicant’s capitalization, and the number of outstanding and publicly held shares of the issue.
+(iv) Minimum price of three dollars (\$3) per share for a reasonable period of time prior to the filing of a listing application; provided, however, in certain instances an exchange may favorably consider listing an issue selling for less than three dollars (\$3) per share after considering all pertinent factors, including market conditions in general, whether historically the issue has sold above three dollars (\$3) per share, the applicant’s capitalization, and the number of outstanding and publicly held shares of the issue.
 
-<a id="sec-25100-o-1-A-v"></a>(v) An aggregate market value for publicly held shares of at least three million dollars (\$3,000,000).
+(v) An aggregate market value for publicly held shares of at least three million dollars (\$3,000,000).
 
-<a id="sec-25100-o-1-B"></a><a id="sec-25100-o-1-B-i"></a>(B) (i) Shareholders’ equity of at least four million dollars (\$4,000,000).
+(B) (i) Shareholders’ equity of at least four million dollars (\$4,000,000).
 
-<a id="sec-25100-o-1-B-ii"></a>(ii) Minimum public distribution set forth in clause (iii) of subparagraph (A) of paragraph (1).
+(ii) Minimum public distribution set forth in clause (iii) of subparagraph (A) of paragraph (1).
 
-<a id="sec-25100-o-1-B-iii"></a>(iii) Operating history of at least three years.
+(iii) Operating history of at least three years.
 
-<a id="sec-25100-o-1-B-iv"></a>(iv) An aggregate market value for publicly held shares of at least fifteen million dollars (\$15,000,000).
+(iv) An aggregate market value for publicly held shares of at least fifteen million dollars (\$15,000,000).
 
-<a id="sec-25100-o-2"></a>(2) Criteria for consideration of suspension or removal from listing:
+(2) Criteria for consideration of suspension or removal from listing:
 
-<a id="sec-25100-o-2-A"></a>(A) If a company that (i) has shareholders’ equity of less than one million dollars (\$1,000,000) has sustained net losses in each of its two most recent fiscal years, or (ii) has net tangible assets of less than three million dollars (\$3,000,000) and has sustained net losses in three of its four most recent fiscal years.
+(A) If a company that (i) has shareholders’ equity of less than one million dollars (\$1,000,000) has sustained net losses in each of its two most recent fiscal years, or (ii) has net tangible assets of less than three million dollars (\$3,000,000) and has sustained net losses in three of its four most recent fiscal years.
 
-<a id="sec-25100-o-2-B"></a>(B) If the number of shares publicly held (excluding the holdings of officers, directors, controlling shareholders, and other concentrated or family holdings) is less than 150,000.
+(B) If the number of shares publicly held (excluding the holdings of officers, directors, controlling shareholders, and other concentrated or family holdings) is less than 150,000.
 
-<a id="sec-25100-o-2-C"></a>(C) If the total number of shareholders is less than 400 or if the number of shareholders of lots of 100 shares or more is less than 300.
+(C) If the total number of shareholders is less than 400 or if the number of shareholders of lots of 100 shares or more is less than 300.
 
-<a id="sec-25100-o-2-D"></a>(D) If the aggregate market value of shares publicly held is less than seven hundred fifty thousand dollars (\$750,000).
+(D) If the aggregate market value of shares publicly held is less than seven hundred fifty thousand dollars (\$750,000).
 
-<a id="sec-25100-o-2-E"></a>(E) If shares of common stock sell at a price of less than three dollars (\$3) per share for a substantial period of time and the issuer shall fail to effectuate a reverse stock split of the shares within a reasonable period of time after being requested by the exchange to take that action.
+(E) If shares of common stock sell at a price of less than three dollars (\$3) per share for a substantial period of time and the issuer shall fail to effectuate a reverse stock split of the shares within a reasonable period of time after being requested by the exchange to take that action.
 
 A national securities exchange, certified by rule or order of the commissioner under this subdivision, shall file annual reports when requested to do so by the commissioner. The annual reports shall contain, by issuer: the variances granted to an exchange’s listing standards, including variances from corporate governance and voting rights’ standards, for any security of that issuer; the reasons for the variances; a discussion of the review procedure instituted by the exchange to determine the effect of the variances on investors and whether the variances should be continued; and any other information that the commissioner deems relevant. The purpose of these reports is to assist the commissioner in determining whether the quantitative and qualitative requirements of this subdivision are substantially being met by the exchange in general or with regard to any particular security.
 

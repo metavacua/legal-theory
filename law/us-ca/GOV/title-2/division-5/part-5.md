@@ -1857,17 +1857,17 @@ Any person or entity subject to the requirements of this chapter shall comply wi
 
 This subdivision shall apply only to employees who retire for service and are first employed after this section becomes applicable to their employer, except as otherwise provided in paragraph (6). The application of this subdivision shall be subject to the following provisions:
 
-<a id="sec-22893-a-1"></a>(1) The employer contribution with respect to each annuitant shall be adjusted by the employer each year. Those adjustments shall be based upon the principle that the employer contribution for each annuitant may not be less than the amount equal to 100 percent of the weighted average of the health benefit plan premiums for an employee or annuitant enrolled for self-alone, during the benefit year to which the formula is applied, for the four health benefit plans that had the largest state enrollment, excluding family members, during the previous benefit year. For each annuitant with enrolled family members, the employer shall contribute an additional 90 percent of the weighted average of the additional premiums required for enrollment of those family members, during the benefit year to which the formula is applied, in the four health benefit plans that had the largest state enrollment, excluding family members, during the previous benefit year. Only the enrollment of, and premiums paid by, state employees and annuitants enrolled in basic health benefit plans shall be counted for purposes of calculating the employer contribution under this section.
+(1) The employer contribution with respect to each annuitant shall be adjusted by the employer each year. Those adjustments shall be based upon the principle that the employer contribution for each annuitant may not be less than the amount equal to 100 percent of the weighted average of the health benefit plan premiums for an employee or annuitant enrolled for self-alone, during the benefit year to which the formula is applied, for the four health benefit plans that had the largest state enrollment, excluding family members, during the previous benefit year. For each annuitant with enrolled family members, the employer shall contribute an additional 90 percent of the weighted average of the additional premiums required for enrollment of those family members, during the benefit year to which the formula is applied, in the four health benefit plans that had the largest state enrollment, excluding family members, during the previous benefit year. Only the enrollment of, and premiums paid by, state employees and annuitants enrolled in basic health benefit plans shall be counted for purposes of calculating the employer contribution under this section.
 
-<a id="sec-22893-a-2"></a>(2) The employer shall have, in the case of employees represented by a bargaining unit, reached an agreement with that bargaining unit to be subject to this section.
+(2) The employer shall have, in the case of employees represented by a bargaining unit, reached an agreement with that bargaining unit to be subject to this section.
 
-<a id="sec-22893-a-3"></a>(3) The employer shall certify to the board, in the case of employees not represented by a bargaining unit, that there is not an applicable memorandum of understanding.
+(3) The employer shall certify to the board, in the case of employees not represented by a bargaining unit, that there is not an applicable memorandum of understanding.
 
-<a id="sec-22893-a-4"></a>(4) The credited service of an employee for the purpose of determining the percentage of employer contributions applicable under this section shall mean state service as defined in [Section 20069][GOV 20069], except that at least five years of service shall have been performed entirely with that employer.
+(4) The credited service of an employee for the purpose of determining the percentage of employer contributions applicable under this section shall mean state service as defined in [Section 20069][GOV 20069], except that at least five years of service shall have been performed entirely with that employer.
 
-<a id="sec-22893-a-5"></a>(5) The employer shall provide the board any information requested that the board determines is necessary to implement this section.
+(5) The employer shall provide the board any information requested that the board determines is necessary to implement this section.
 
-<a id="sec-22893-a-6"></a>(6) The employer may, once each year without discrimination, allow all employees who were first employed before this section became applicable to the employer to individually elect to be subject to the provisions of this section, and the employer shall notify the board which employees have made that election.
+(6) The employer may, once each year without discrimination, allow all employees who were first employed before this section became applicable to the employer to individually elect to be subject to the provisions of this section, and the employer shall notify the board which employees have made that election.
 
 <a id="sec-22893-b"></a>(b) Notwithstanding subdivision (a), the contribution payable by an employer subject to this section shall be equal to 100 percent of the amount established pursuant to paragraph (1) of subdivision (a) on behalf of any annuitant who either:
 
@@ -1893,15 +1893,15 @@ This subdivision shall apply only to employees who retire for service and are fi
 
 The application of this subdivision shall be subject to the following:
 
-<a id="sec-22893.1-a-1"></a><a id="sec-22893.1-a-1-A"></a>(1) (A) The employer contribution with respect to each annuitant shall be mutually agreed upon through collective bargaining by the City of Carson and the exclusive representatives of employees of the city. The employer may adjust the amount from time to time through a collectively bargained memorandum of understanding. Changes to the employer contribution shall be ratified by a resolution passed by the city council of the City of Carson and that resolution shall be filed with the board. The employer contribution established by this paragraph shall not be less than the adjusted employer contribution required by [subdivision (b) of Section 22892][GOV 22892(b)].
+(1) (A) The employer contribution with respect to each annuitant shall be mutually agreed upon through collective bargaining by the City of Carson and the exclusive representatives of employees of the city. The employer may adjust the amount from time to time through a collectively bargained memorandum of understanding. Changes to the employer contribution shall be ratified by a resolution passed by the city council of the City of Carson and that resolution shall be filed with the board. The employer contribution established by this paragraph shall not be less than the adjusted employer contribution required by [subdivision (b) of Section 22892][GOV 22892(b)].
 
-<a id="sec-22893.1-a-1-B"></a>(B) In the case of employees not represented by a bargaining unit, the employer contribution with respect to each annuitant shall be determined pursuant to a resolution passed by a majority of the city council of the City of Carson and that resolution shall be filed with the board.
+(B) In the case of employees not represented by a bargaining unit, the employer contribution with respect to each annuitant shall be determined pursuant to a resolution passed by a majority of the city council of the City of Carson and that resolution shall be filed with the board.
 
-<a id="sec-22893.1-a-2"></a>(2) The employer shall certify to the board, in the case of employees not represented by a bargaining unit, that there is not an applicable memorandum of understanding.
+(2) The employer shall certify to the board, in the case of employees not represented by a bargaining unit, that there is not an applicable memorandum of understanding.
 
-<a id="sec-22893.1-a-3"></a>(3) The credited service of an annuitant for the purpose of determining the percentage of employer contributions applicable under this section shall mean credited service performed with the City of Carson.
+(3) The credited service of an annuitant for the purpose of determining the percentage of employer contributions applicable under this section shall mean credited service performed with the City of Carson.
 
-<a id="sec-22893.1-a-4"></a>(4) The employer shall provide the board any information requested that the board determines is necessary to implement this section.
+(4) The employer shall provide the board any information requested that the board determines is necessary to implement this section.
 
 <a id="sec-22893.1-b"></a>(b) This section applies only to the City of Carson and only with regard to an employee of the city who is first hired on or after January 1, 2014.
 
@@ -1961,17 +1961,17 @@ The application of this subdivision shall be subject to the following:
 
 The application of this subdivision shall be subject to the following:
 
-<a id="sec-22896-a-1"></a><a id="sec-22896-a-1-A"></a>(1) (A) In the case of the employees represented by a bargaining unit, the employer contribution with respect to each annuitant shall be determined pursuant to a memorandum of understanding approved through a meet and confer process pursuant to the Meyers-Milias-Brown Act (Chapter 10 (commencing with Section 3500) of Division 4 of Title 1) with any recognized employee organization. The issue shall not be subject to the impasse procedures set forth in Article 9 (commencing with [Section 3548][GOV 3548]) of Chapter 10.7 of Division 4 of Title 1.
+(1) (A) In the case of the employees represented by a bargaining unit, the employer contribution with respect to each annuitant shall be determined pursuant to a memorandum of understanding approved through a meet and confer process pursuant to the Meyers-Milias-Brown Act (Chapter 10 (commencing with Section 3500) of Division 4 of Title 1) with any recognized employee organization. The issue shall not be subject to the impasse procedures set forth in Article 9 (commencing with [Section 3548][GOV 3548]) of Chapter 10.7 of Division 4 of Title 1.
 
-<a id="sec-22896-a-1-B"></a>(B) In the case of employees not represented by a bargaining unit, the employer contribution with respect to each annuitant shall be determined pursuant to a resolution adopted by a majority of the Sacramento Metropolitan Fire District Board of Directors and shall be in accordance with [Section 7522.40][GOV 7522.40].
+(B) In the case of employees not represented by a bargaining unit, the employer contribution with respect to each annuitant shall be determined pursuant to a resolution adopted by a majority of the Sacramento Metropolitan Fire District Board of Directors and shall be in accordance with [Section 7522.40][GOV 7522.40].
 
-<a id="sec-22896-a-1-C"></a>(C) The employer contribution established by this paragraph shall not be less than the adjusted employer contribution required by [subdivision (b) of Section 22892][GOV 22892(b)].
+(C) The employer contribution established by this paragraph shall not be less than the adjusted employer contribution required by [subdivision (b) of Section 22892][GOV 22892(b)].
 
-<a id="sec-22896-a-2"></a>(2) The credited service of an employee for the purpose of determining the percentage of employer contributions applicable under this section shall mean state service as defined in [Section 20069][GOV 20069], except that at least five years of service shall have been performed entirely with the Sacramento Metropolitan Fire District.
+(2) The credited service of an employee for the purpose of determining the percentage of employer contributions applicable under this section shall mean state service as defined in [Section 20069][GOV 20069], except that at least five years of service shall have been performed entirely with the Sacramento Metropolitan Fire District.
 
-<a id="sec-22896-a-3"></a>(3) The Sacramento Metropolitan Fire District shall provide, in the manner prescribed by the board, a notification of the agreement and resolution adopted pursuant to paragraph (1) and any additional information necessary to implement this section.
+(3) The Sacramento Metropolitan Fire District shall provide, in the manner prescribed by the board, a notification of the agreement and resolution adopted pursuant to paragraph (1) and any additional information necessary to implement this section.
 
-<a id="sec-22896-a-4"></a>(4) The Sacramento Metropolitan Fire District shall certify to the board, in the case of employees not represented by a bargaining unit, that there is not an applicable memorandum of understanding.
+(4) The Sacramento Metropolitan Fire District shall certify to the board, in the case of employees not represented by a bargaining unit, that there is not an applicable memorandum of understanding.
 
 <a id="sec-22896-b"></a>(b) Notwithstanding subdivision (a), the contribution payable by the Sacramento Metropolitan Fire District shall be equal to 100 percent of the amount established pursuant to paragraph (1) of subdivision (a) on behalf of any annuitant who either:
 
@@ -2005,13 +2005,13 @@ This section applies only to the North Orange County Community College District 
 
 The application of this subdivision shall be subject to the following:
 
-<a id="sec-22898-a-1"></a>(1) The employer contribution with respect to each annuitant shall be adjusted by the employer each year. Those adjustments shall be based upon the principle that the employer contribution for each annuitant may not be less than the amount equal to 100 percent of the weighted average of the health benefits plan premiums for an employee or annuitant enrolled for self-alone, during the benefit year to which the formula is applied, for the four health benefit plans that had the largest agency enrollment, excluding family members, during the previous benefit year. For each annuitant with enrolled family members, the employer shall not pay an additional contribution.
+(1) The employer contribution with respect to each annuitant shall be adjusted by the employer each year. Those adjustments shall be based upon the principle that the employer contribution for each annuitant may not be less than the amount equal to 100 percent of the weighted average of the health benefits plan premiums for an employee or annuitant enrolled for self-alone, during the benefit year to which the formula is applied, for the four health benefit plans that had the largest agency enrollment, excluding family members, during the previous benefit year. For each annuitant with enrolled family members, the employer shall not pay an additional contribution.
 
-<a id="sec-22898-a-2"></a>(2) The employer shall certify to the board, in the case of employees not represented by a bargaining unit, that there is not an applicable memorandum of understanding.
+(2) The employer shall certify to the board, in the case of employees not represented by a bargaining unit, that there is not an applicable memorandum of understanding.
 
-<a id="sec-22898-a-3"></a>(3) The credited service of an annuitant for the purpose of determining the percentage of employer contributions applicable under this section shall mean state service as defined in [Section 20069][GOV 20069], except that at least five years of credited service shall have been performed with the Alameda County Transportation Improvement Authority.
+(3) The credited service of an annuitant for the purpose of determining the percentage of employer contributions applicable under this section shall mean state service as defined in [Section 20069][GOV 20069], except that at least five years of credited service shall have been performed with the Alameda County Transportation Improvement Authority.
 
-<a id="sec-22898-a-4"></a>(4) The employer shall provide the board any information requested that the board determines is necessary to implement this section.
+(4) The employer shall provide the board any information requested that the board determines is necessary to implement this section.
 
 <a id="sec-22898-b"></a>(b) Notwithstanding subdivision (a), the contribution payable by the employer subject to this section shall be equal to 100 percent of the amount established pursuant to paragraph (1) of subdivision (a) on behalf of any annuitant who either:
 

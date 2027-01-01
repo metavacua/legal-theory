@@ -4781,11 +4781,11 @@ Proof of eligibility labels may, however, continue to be used as such and shall 
 
 This provision shall not apply to:
 
-<a id="sec-14018.2-c-1"></a>(1) Persons 17 years of age and under.
+(1) Persons 17 years of age and under.
 
-<a id="sec-14018.2-c-2"></a>(2) Persons in long-term care.
+(2) Persons in long-term care.
 
-<a id="sec-14018.2-c-3"></a>(3) Persons receiving emergency services.
+(3) Persons receiving emergency services.
 
 <a id="sec-14018.2-d"></a>(d) Notwithstanding subdivision (b) of this section, county welfare departments may provide Medi-Cal eligibility information to other governmental agencies and their designated agents as necessary for proper administration of the Medi-Cal program.
 

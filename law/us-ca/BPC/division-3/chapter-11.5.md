@@ -1961,13 +1961,13 @@ Upon approval by the bureau of a firearms training facility, the chief shall iss
 
 The range instruction for the initial firearms qualification shall not exceed eight hours and shall cover the following subjects:
 
-<a id="sec-7585.6-a-1"></a>(1) Range safety and procedure.
+(1) Range safety and procedure.
 
-<a id="sec-7585.6-a-2"></a>(2) Demonstration and dry firing.
+(2) Demonstration and dry firing.
 
-<a id="sec-7585.6-a-3"></a>(3) Practice rounds.
+(3) Practice rounds.
 
-<a id="sec-7585.6-a-4"></a>(4) Qualification firing.
+(4) Qualification firing.
 
 <a id="sec-7585.6-b"></a>(b) If a person fails to successfully complete the range instruction, that person may, at the discretion of the firearms training facility, continue range instruction for an additional eight hours. However, the person shall, in order to receive a firearms qualification card, be required to successfully pass the range instruction within 30 days of the passage of the classroom instruction.
 

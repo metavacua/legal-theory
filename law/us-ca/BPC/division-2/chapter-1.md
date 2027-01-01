@@ -1319,9 +1319,9 @@ Any financial information contained in the lease submitted to a regulatory entit
 
 components if both of the following conditions are met:
 
-<a id="sec-655.8-d-1"></a>(1) Neither the physician, or any member of his or her medical group, nor the physician entity has ordered the diagnostic imaging services.
+(1) Neither the physician, or any member of his or her medical group, nor the physician entity has ordered the diagnostic imaging services.
 
-<a id="sec-655.8-d-2"></a>(2) The physician, or a member of his or her medical group, or the physician entity provides the professional interpretation of the diagnostic imaging service.
+(2) The physician, or a member of his or her medical group, or the physician entity provides the professional interpretation of the diagnostic imaging service.
 
 <a id="sec-655.8-e"></a>(e) Nothing in subdivision (d) is intended to authorize or permit an imaging center to engage in the practice of medicine or exercise other professional rights, privileges, or powers in violation of [Section 2400][BPC 2400] of the Business and Professions Code.
 

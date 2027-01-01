@@ -79,11 +79,11 @@ That portion of any lien, as provided for in the next preceding section, in exce
 
 The proceeds of the sale shall be applied as follows:
 
-<a id="sec-3051.5-e-1"></a>(1) First, to secured parties having a perfected security interest, in the amounts to which they are respectively entitled.
+(1) First, to secured parties having a perfected security interest, in the amounts to which they are respectively entitled.
 
-<a id="sec-3051.5-e-2"></a>(2) Second, to the discharge of the lien provided by this section and the costs of storage, appropriate security, and of the sale.
+(2) Second, to the discharge of the lien provided by this section and the costs of storage, appropriate security, and of the sale.
 
-<a id="sec-3051.5-e-3"></a>(3) The remainder, if any, to the legal owner of the property.
+(3) The remainder, if any, to the legal owner of the property.
 
 In the event of any violation by the lienholder of any provision of this subdivision the lienholder shall be liable to any secured party for all damages sustained by the secured party as a result thereof plus all expenses reasonably and necessarily incurred in the enforcement of the secured party’s rights, including reasonable attorney’s fees and costs of suit.
 

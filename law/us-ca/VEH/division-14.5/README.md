@@ -55,13 +55,13 @@ This paragraph does not apply to any fire chief of a fire department or fire pro
 
 When establishing the amount of civil liability pursuant to this subdivision, the court shall consider, in addition to other relevant circumstances, the following:
 
-<a id="sec-33002-i-1"></a>(1) The extent of the harm caused by the violation.
+(1) The extent of the harm caused by the violation.
 
-<a id="sec-33002-i-2"></a>(2) The persistence of the violation.
+(2) The persistence of the violation.
 
-<a id="sec-33002-i-3"></a>(3) The number of prior violations by the same violator.
+(3) The number of prior violations by the same violator.
 
-<a id="sec-33002-i-4"></a>(4) The deterrent value of the penalty based on the financial resources of the violator.
+(4) The deterrent value of the penalty based on the financial resources of the violator.
 
 <p class="history">Amended by Stats. 1996, Ch. 124, Sec. 136.   Effective January 1, 1997.</p>
 

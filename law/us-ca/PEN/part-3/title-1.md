@@ -5679,11 +5679,11 @@ The Board of Parole Hearings shall have the power to establish and enforce rules
 
 Compliance with a protective order enjoining the parolee from threatening, stalking, sexually abusing, harassing, or taking further violent acts against the victim and, if appropriate, compliance with any or all of the following:
 
-<a id="sec-3053.2-a-1"></a>(1) An order prohibiting the parolee from having personal, telephonic, electronic, media, or written contact with the victim.
+(1) An order prohibiting the parolee from having personal, telephonic, electronic, media, or written contact with the victim.
 
-<a id="sec-3053.2-a-2"></a>(2) An order prohibiting the parolee from coming within at least 100 yards of the victim or the victim’s residence or workplace.
+(2) An order prohibiting the parolee from coming within at least 100 yards of the victim or the victim’s residence or workplace.
 
-<a id="sec-3053.2-a-3"></a>(3) An order excluding the parolee from the victim’s residence.
+(3) An order excluding the parolee from the victim’s residence.
 
 <a id="sec-3053.2-b"></a>(b) The Board of Parole Hearings or the supervising parole agency may impose the following condition on the parole of a person released from prison for an offense involving threatening, stalking, sexually abusing, harassing, or violent acts in which the victim is a person specified in [Section 6211][FAM 6211] of the Family Code:
 

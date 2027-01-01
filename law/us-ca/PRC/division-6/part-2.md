@@ -219,17 +219,17 @@ If on the effective date of any revocation of a grant of tide or submerged lands
 
 The notice shall contain all of the following information:
 
-<a id="sec-6707-b-1"></a>(1) A description of the dredging to be conducted on those lands, including a map and land description showing the area and project site.
+(1) A description of the dredging to be conducted on those lands, including a map and land description showing the area and project site.
 
-<a id="sec-6707-b-2"></a>(2) A description of the amount of material to be dredged, disposal amount, location, and means of disposal, if available.
+(2) A description of the amount of material to be dredged, disposal amount, location, and means of disposal, if available.
 
-<a id="sec-6707-b-3"></a>(3) The time and manner in which dredging is to occur.
+(3) The time and manner in which dredging is to occur.
 
-<a id="sec-6707-b-4"></a>(4) The relevant permits, authorizations, and approvals that exist or must be obtained to complete dredging, or, if applicable, demonstration of compliance with a dredged materials management office plan that is administered by the United States Army Corps of Engineers.
+(4) The relevant permits, authorizations, and approvals that exist or must be obtained to complete dredging, or, if applicable, demonstration of compliance with a dredged materials management office plan that is administered by the United States Army Corps of Engineers.
 
-<a id="sec-6707-b-5"></a>(5) A declaration that the dredging is necessary for the proper management of the grant consistent with the public trust for commerce, navigation, and fisheries, or a statement of why the dredging is necessary to be undertaken for other purposes and a declaration that the dredging is consistent with the statutory grant.
+(5) A declaration that the dredging is necessary for the proper management of the grant consistent with the public trust for commerce, navigation, and fisheries, or a statement of why the dredging is necessary to be undertaken for other purposes and a declaration that the dredging is consistent with the statutory grant.
 
-<a id="sec-6707-b-6"></a>(6) A statement with supporting documents that explains whether the trustee anticipates receipt of any revenues from the materials to be dredged, and, if so, in what amounts.
+(6) A statement with supporting documents that explains whether the trustee anticipates receipt of any revenues from the materials to be dredged, and, if so, in what amounts.
 
 <a id="sec-6707-c"></a>(c) After submission of the written notice required by this section, a local trustee or applicant for dredging may presume that a dredging lease is not required if all of the following conditions are met:
 

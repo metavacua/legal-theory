@@ -93,11 +93,11 @@ The commission shall appoint and may remove a director in the manner hereafter s
 
 The commission shall prescribe rules for the transaction of its own affairs, subject, however, to all the following requirements and limitations:
 
-<a id="sec-66901-h-1"></a>(1) The votes of all representatives shall be recorded.
+(1) The votes of all representatives shall be recorded.
 
-<a id="sec-66901-h-2"></a>(2) Effective action shall require the affirmative vote of a majority of all the duly appointed members of the commission, not including vacant commission seats.
+(2) Effective action shall require the affirmative vote of a majority of all the duly appointed members of the commission, not including vacant commission seats.
 
-<a id="sec-66901-h-3"></a>(3) The affirmative votes of two-thirds of all the duly appointed members of the commission, not including vacant commission seats, shall be necessary to the appointment of the director.
+(3) The affirmative votes of two-thirds of all the duly appointed members of the commission, not including vacant commission seats, shall be necessary to the appointment of the director.
 
 <p class="history">Amended by Stats. 1993, Ch. 8, Sec. 2.   Effective April 15, 1993.</p>
 

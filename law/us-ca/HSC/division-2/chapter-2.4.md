@@ -685,11 +685,11 @@ No long-term health care facility shall accept or retain any patient for whom it
 
 This assistance may include, but shall not be limited to, all of the following:
 
-<a id="sec-1419-b-1"></a>\(1\)  Offering to provide to consumers education and information about state licensing and federal certification standards, resident rights, name and address of facilities, referral to other entities as appropriate, and facility compliance history.
+\(1\)  Offering to provide to consumers education and information about state licensing and federal certification standards, resident rights, name and address of facilities, referral to other entities as appropriate, and facility compliance history.
 
-<a id="sec-1419-b-2"></a>\(2\)  Offering to participate in telephone conference calls between consumers and providers to resolve concerns within the scope of the authority of the department. If the inquiry or concern is determined to warrant an onsite investigation, the inquiry or concern shall be considered a complaint and handled pursuant to the complaint investigation process set forth in [Section 1420][HSC 1420].
+\(2\)  Offering to participate in telephone conference calls between consumers and providers to resolve concerns within the scope of the authority of the department. If the inquiry or concern is determined to warrant an onsite investigation, the inquiry or concern shall be considered a complaint and handled pursuant to the complaint investigation process set forth in [Section 1420][HSC 1420].
 
-<a id="sec-1419-b-3"></a>\(3\)  Initiating onsite investigations in response to oral or written complaints made pursuant to this section if the unit determines that there is a reasonable basis to believe that the allegations in the complaints describe one or more violations of state law by a long-term care facility.
+\(3\)  Initiating onsite investigations in response to oral or written complaints made pursuant to this section if the unit determines that there is a reasonable basis to believe that the allegations in the complaints describe one or more violations of state law by a long-term care facility.
 
 <a id="sec-1419-c"></a>\(c\)  Nothing in subdivision (a) or (b) shall preclude the department from taking any or all enforcement actions available under state or federal law.
 

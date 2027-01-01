@@ -593,11 +593,11 @@ For the 2021–22 fiscal year, upon order of the Director of Finance, the Contro
 
 The identification card shall contain the following information:
 
-<a id="sec-11013-a-1"></a>(1) Name and address of the recipient.
+(1) Name and address of the recipient.
 
-<a id="sec-11013-a-2"></a>(2) Social security number.
+(2) Social security number.
 
-<a id="sec-11013-a-3"></a>(3) Color photograph and identifying characteristics.
+(3) Color photograph and identifying characteristics.
 
 <a id="sec-11013-b"></a>(b) The department shall determine the need for including additional information and instructions on the identification card.
 

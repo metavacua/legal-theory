@@ -749,9 +749,9 @@ For purposes of this chapter, the 10-year periods specified in this section shal
 
 In any case in which the court or magistrate grants the prosecuting attorney’s motion for a reduction of charges or dismissal of counts because there would be no substantial change in sentence, the court or magistrate shall require the prosecuting attorney to put on the record in open court the following:
 
-<a id="sec-999f-d-1"></a>(1) The charges filed in the complaint or information and the maximum statutory penalty that could be given if the defendant were convicted of all such charges.
+(1) The charges filed in the complaint or information and the maximum statutory penalty that could be given if the defendant were convicted of all such charges.
 
-<a id="sec-999f-d-2"></a>(2) The charges which would be filed against the defendant if the court or magistrate grants the prosecuting attorney’s motion and the maximum statutory penalty which can be given for these charges.
+(2) The charges which would be filed against the defendant if the court or magistrate grants the prosecuting attorney’s motion and the maximum statutory penalty which can be given for these charges.
 
 <a id="sec-999f-e"></a>(e) This section does not prohibit a plea agreement when there are codefendants, and the prosecuting attorney determines that the information or testimony of the defendant making the agreement is necessary for the conviction of one or more of the other codefendants. The court shall condition its acceptance of the plea agreement on the defendant giving the information or testimony.
 
@@ -3157,15 +3157,15 @@ Trial of an infraction shall be by the court, but when a defendant has been char
 
 If there is no authorization pursuant to subdivision (a) of Section 977 and if the defendant fails to appear in person at the time set for trial or during the course of trial, the court, in its discretion, may do one or more of the following, as it deems appropriate:
 
-<a id="sec-1043-e-1"></a>(1) Continue the matter.
+(1) Continue the matter.
 
-<a id="sec-1043-e-2"></a>(2) Order bail forfeited or revoke release on the defendant’s own recognizance.
+(2) Order bail forfeited or revoke release on the defendant’s own recognizance.
 
-<a id="sec-1043-e-3"></a>(3) Issue a bench warrant.
+(3) Issue a bench warrant.
 
-<a id="sec-1043-e-4"></a><a id="sec-1043-e-4-A"></a>(4) (A) If the defendant is in custody, proceed with the trial in the defendant’s absence as authorized in subdivision (f).
+(4) (A) If the defendant is in custody, proceed with the trial in the defendant’s absence as authorized in subdivision (f).
 
-<a id="sec-1043-e-4-B"></a>(B) If the defendant is out of custody, proceed with the trial if the court finds the defendant has absented themselves voluntarily with full knowledge that the trial is to be held or is being held.
+(B) If the defendant is out of custody, proceed with the trial if the court finds the defendant has absented themselves voluntarily with full knowledge that the trial is to be held or is being held.
 
 <a id="sec-1043-f"></a><a id="sec-1043-f-1"></a>(f) (1) A trial shall be deemed to have commenced in the presence of the defendant for purposes of subdivision (b), or may proceed pursuant to paragraph (4) of subdivision (e), if the court finds, by clear and convincing evidence, all of the following to be true:
 

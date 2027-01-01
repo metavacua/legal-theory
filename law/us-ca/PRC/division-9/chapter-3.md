@@ -237,11 +237,11 @@ Once the chief petitioners have filed a sufficient petition or a legislative bod
 
 In selecting the arguments, the elections official shall give preference and priority in the order named to the arguments of the following:
 
-<a id="sec-9184-b-1"></a>(1) Chief petitioners, or the agency filing the resolution.
+(1) Chief petitioners, or the agency filing the resolution.
 
-<a id="sec-9184-b-2"></a>(2) The board of supervisors, or any member or members of the board authorized by the board.
+(2) The board of supervisors, or any member or members of the board authorized by the board.
 
-<a id="sec-9184-b-3"></a>(3) Individual voters, or bona fide associations of citizens or a combination of these voters and associations.
+(3) Individual voters, or bona fide associations of citizens or a combination of these voters and associations.
 
 <a id="sec-9184-c"></a>(c) When the elections official of the principal county has selected the arguments for and against the measure which will be printed and distributed to the voters, he or she shall send copies of the argument in favor of the measure to the authors of the argument against, and copies of the argument against to the authors of the argument in favor. The authors may prepare and submit rebuttal arguments not exceeding 250 words. The rebuttal arguments shall be filed with the elections official of the principal county not more than 10 days after the final date for filing direct arguments. Rebuttal arguments shall be printed in the same manner as the direct arguments. Each rebuttal argument shall immediately follow the direct argument which it seeks to rebut, and shall be titled “Rebuttal to Argument in Favor of Measure (or Proposition) \_\_\_\_” or “Rebuttal to Argument Against Measure (or Proposition) \_\_\_\_,” the blank spaces being filled in only with the letter or number, if any, designating the measure. Words used in the title shall not be counted when determining the length of any rebuttal argument.
 

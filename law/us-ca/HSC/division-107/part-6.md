@@ -247,9 +247,9 @@ A loan shall be eligible for insurance under this chapter if all of the followin
 
 Fair market value shall be determined, for purposes of this subdivision, pursuant to the following procedure, that shall be utilized during the department’s review of a loan guarantee application:
 
-<a id="sec-129050-l-1"></a>(1) Completion of a property appraisal by an appraisal firm qualified to make appraisals, as determined by the department, before closing a loan on the project.
+(1) Completion of a property appraisal by an appraisal firm qualified to make appraisals, as determined by the department, before closing a loan on the project.
 
-<a id="sec-129050-l-2"></a>(2) Evaluation of the appraisal in conjunction with the book value of the acquisition by the department. When acquisitions involve additional construction, the department shall evaluate the proposed construction to determine that the costs are reasonable for the type of construction proposed. In those cases where this procedure reveals that the cost of acquisition exceeds the current value of a facility, including improvements, then the acquisition cost shall be deemed in excess of fair market value.
+(2) Evaluation of the appraisal in conjunction with the book value of the acquisition by the department. When acquisitions involve additional construction, the department shall evaluate the proposed construction to determine that the costs are reasonable for the type of construction proposed. In those cases where this procedure reveals that the cost of acquisition exceeds the current value of a facility, including improvements, then the acquisition cost shall be deemed in excess of fair market value.
 
 <a id="sec-129050-m"></a>(m) Notwithstanding subdivision (i), any loan in the amount of ten million dollars (\$10,000,000) or less may be insured up to 95 percent of the total construction cost.
 

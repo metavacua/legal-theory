@@ -563,11 +563,11 @@ It is, therefore, the intent of the Legislature in enacting this chapter to esta
 
 The Legislature intends that the program consist of all the following:
 
-<a id="sec-124600-d-1"></a>\(1\)  The California Health Services Corps in which health personnel are assigned to health care delivery organizations.
+\(1\)  The California Health Services Corps in which health personnel are assigned to health care delivery organizations.
 
-<a id="sec-124600-d-2"></a>\(2\)  Health services development projects, in which new health care delivery organizations are established.
+\(2\)  Health services development projects, in which new health care delivery organizations are established.
 
-<a id="sec-124600-d-3"></a>\(3\)  An organizational unit within the department to coordinate rural health programs.
+\(3\)  An organizational unit within the department to coordinate rural health programs.
 
 <p class="history">Added by Stats. 1995, Ch. 415, Sec. 8.   Effective January 1, 1996.</p>
 

@@ -19,9 +19,9 @@ As used in this chapter, “health facility” means a facility, place, or build
 
 A “general acute care hospital” includes a “rural general acute care hospital.” However, a “rural general acute care hospital” shall not be required by the department to provide surgery and anesthesia services. A “rural general acute care hospital” shall meet either of the following conditions:
 
-<a id="sec-1250-a-1"></a>(1) The hospital meets criteria for designation within peer group six or eight, as defined in the report entitled Hospital Peer Grouping for Efficiency Comparison, dated December 20, 1982.
+(1) The hospital meets criteria for designation within peer group six or eight, as defined in the report entitled Hospital Peer Grouping for Efficiency Comparison, dated December 20, 1982.
 
-<a id="sec-1250-a-2"></a>(2) The hospital meets the criteria for designation within peer group five or seven, as defined in the report entitled Hospital Peer Grouping for Efficiency Comparison, dated December 20, 1982, and has no more than 76 acute care beds and is located in a census dwelling place of 15,000 or less population according to the 1980 federal census.
+(2) The hospital meets the criteria for designation within peer group five or seven, as defined in the report entitled Hospital Peer Grouping for Efficiency Comparison, dated December 20, 1982, and has no more than 76 acute care beds and is located in a census dwelling place of 15,000 or less population according to the 1980 federal census.
 
 <a id="sec-1250-b"></a>(b) “Acute psychiatric hospital” means a health facility having a duly constituted governing body with overall administrative and professional responsibility and an organized medical staff that provides 24-hour inpatient care for persons with mental health disorders or other patients referred to in Division 5 (commencing with Section 5000) or Division 6 (commencing with [Section 6000][WIC 6000]) of the Welfare and Institutions Code, including the following basic services: medical, nursing, rehabilitative, pharmacy, and dietary services.
 

@@ -25,21 +25,21 @@ source: ../../../../src/law/us-ca/SOURCE.txt
 
 For purposes of this subdivision:
 
-<a id="sec-7280-b-1"></a>(1) “Time-share estate” means a time-share estate, as defined by [paragraph (1) of subdivision (x) of Section 11212][BPC 11212(x)(1)] of the Business and Professions Code.
+(1) “Time-share estate” means a time-share estate, as defined by [paragraph (1) of subdivision (x) of Section 11212][BPC 11212(x)(1)] of the Business and Professions Code.
 
-<a id="sec-7280-b-2"></a>(2) “Membership camping contract” means a right or license as defined by [subdivision (b) of Section 1812.300][CIV 1812.300(b)] of the Civil Code.
+(2) “Membership camping contract” means a right or license as defined by [subdivision (b) of Section 1812.300][CIV 1812.300(b)] of the Civil Code.
 
-<a id="sec-7280-b-3"></a>(3) “Guest of that owner” means a person who does either of the following:
+(3) “Guest of that owner” means a person who does either of the following:
 
-<a id="sec-7280-b-3-A"></a>(A) Occupies real property accompanied by the owner of either of the following:
+(A) Occupies real property accompanied by the owner of either of the following:
 
-<a id="sec-7280-b-3-A-i"></a>(i) A time-share estate in that real property.
+(i) A time-share estate in that real property.
 
-<a id="sec-7280-b-3-A-ii"></a>(ii) A camping site in a campground pursuant to a right or license under a membership camping contract.
+(ii) A camping site in a campground pursuant to a right or license under a membership camping contract.
 
-<a id="sec-7280-b-3-B"></a>(B) Exercises that owner’s right of occupancy without payment of any compensation to the owner.
+(B) Exercises that owner’s right of occupancy without payment of any compensation to the owner.
 
-<a id="sec-7280-b-3-C"></a>(C) “Guest of that owner” specifically includes a person occupying a time-share unit or a camping site in a campground pursuant to any form of exchange program.
+(C) “Guest of that owner” specifically includes a person occupying a time-share unit or a camping site in a campground pursuant to any form of exchange program.
 
 <a id="sec-7280-c"></a>(c) For purposes of this section, “other lodging” includes, but is not limited to, a camping site or a space at a campground or recreational vehicle park, but does not include any of the following:
 

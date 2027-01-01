@@ -201,9 +201,9 @@ No retail license shall be issued for any premises which are located in any terr
 
 For purposes of this subdivision, a break in continuous operation does not include:
 
-<a id="sec-23790-b-1"></a>(1) A closure for not more than 30 days for purposes of repair, if that repair does not change the nature of the licensed premises and does not increase the square footage of the business used for the sale of alcoholic beverages.
+(1) A closure for not more than 30 days for purposes of repair, if that repair does not change the nature of the licensed premises and does not increase the square footage of the business used for the sale of alcoholic beverages.
 
-<a id="sec-23790-b-2"></a>(2) The closure for restoration of premises rendered totally or partially inaccessible by an act of God or a toxic accident, if the restoration does not increase the square footage of the business used for the sale of alcoholic beverages.
+(2) The closure for restoration of premises rendered totally or partially inaccessible by an act of God or a toxic accident, if the restoration does not increase the square footage of the business used for the sale of alcoholic beverages.
 
 <p class="history">Amended by Stats. 1989, Ch. 95, Sec. 1.</p>
 

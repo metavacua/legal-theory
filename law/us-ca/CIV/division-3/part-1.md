@@ -827,9 +827,9 @@ If any conditions are attached to the payment, this section shall not be deemed 
 
 A creditor shall be conclusively presumed to have knowledge of the restriction if a creditor either:
 
-<a id="sec-1526-b-1"></a>(1) Has, previous to the receipt of the check or draft, executed a written consent to the composition or extension agreement.
+(1) Has, previous to the receipt of the check or draft, executed a written consent to the composition or extension agreement.
 
-<a id="sec-1526-b-2"></a>(2) Has been given, not less than 15 days nor more than 90 days prior to receipt of the check or draft, notice, in writing, that a check or draft will be tendered with a restrictive endorsement and that acceptance and cashing of the check or draft will constitute an accord and satisfaction.
+(2) Has been given, not less than 15 days nor more than 90 days prior to receipt of the check or draft, notice, in writing, that a check or draft will be tendered with a restrictive endorsement and that acceptance and cashing of the check or draft will constitute an accord and satisfaction.
 
 <a id="sec-1526-c"></a>(c) Notwithstanding subdivision (a), the acceptance of a check or draft by a creditor constitutes an accord and satisfaction when the check or draft is issued pursuant to or in conjunction with a release of a claim.
 

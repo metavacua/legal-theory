@@ -25,9 +25,9 @@ The following persons are exempt from this chapter:
 
 Advises his or her employer or any employee of his or her employer in any manner concerning life or disability insurance; if:
 
-<a id="sec-1831-d-1"></a>(1) The employer receives no compensation by reason of such transactions or advice; and
+(1) The employer receives no compensation by reason of such transactions or advice; and
 
-<a id="sec-1831-d-2"></a>(2) Such person receives no compensation from any source other than his or her employer for such transactions and advice.
+(2) Such person receives no compensation from any source other than his or her employer for such transactions and advice.
 
 <a id="sec-1831-e"></a>(e) An investment advisor, as defined in [Section 25009][CORP 25009] of the Corporations Code, when acting in that capacity.
 

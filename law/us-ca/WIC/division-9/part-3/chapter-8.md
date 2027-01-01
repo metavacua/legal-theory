@@ -1363,9 +1363,9 @@ The department may negotiate with a prepaid health plan a mutually agreed-to ris
 
 Within 90 days of the receipt of the documentation required under paragraph (2), the department shall pay the reimbursement provided for by this section to the extent that it determines that the services rendered were medically necessary, and that the amount of the payments sought for those services is reasonable. The department may, if a dispute exists as to whether the services rendered were medically necessary or if the amount of the payments for those services was reasonable, delay paying the reimbursement for such services until a final determination of the dispute is made.
 
-<a id="sec-14463-b-1"></a>(1) Each prepaid health plan shall arrange and provide initial payment, at Medi-Cal reimbursement levels, for medically necessary care for any Medi-Cal beneficiary enrolled in the plan when the cost for this care exceeds the 12-month risk limit. No person shall be disenrolled by any prepaid health plan for the sole reason that the cost of his or her care under the plan has exceeded the risk limit.
+(1) Each prepaid health plan shall arrange and provide initial payment, at Medi-Cal reimbursement levels, for medically necessary care for any Medi-Cal beneficiary enrolled in the plan when the cost for this care exceeds the 12-month risk limit. No person shall be disenrolled by any prepaid health plan for the sole reason that the cost of his or her care under the plan has exceeded the risk limit.
 
-<a id="sec-14463-b-2"></a>(2) As a condition of reimbursement for costs of care in excess of the risk limit as to a Medi-Cal beneficiary enrolled in a prepaid health plan, the plan must submit to the department, in a format to be designated by the department, documentation of all costs incurred for services to the beneficiary during the 12-month period.
+(2) As a condition of reimbursement for costs of care in excess of the risk limit as to a Medi-Cal beneficiary enrolled in a prepaid health plan, the plan must submit to the department, in a format to be designated by the department, documentation of all costs incurred for services to the beneficiary during the 12-month period.
 
 <a id="sec-14463-c"></a>(c) No prepaid health plan may enter into any subcontract that would in any way limit its obligation assumed under this chapter to retain the significant risk of the cost of services rendered under this chapter to any Medi-Cal beneficiary enrolled in the plan.
 
@@ -1491,9 +1491,9 @@ A convertible debt includes bonds, notes, debentures, and mortgages.
 
 For purposes of this section, employees of the department who are assigned as contract managers shall not be subject to the provisions of this section unless they are employed by a prepaid health plan or a subcontractor of a prepaid health plan for which, within two years prior to leaving state employment, they were responsible for the development, negotiation, contract management, or direct supervision over the prepaid health plan contract. This section shall not apply to any employee, appointee, or person on contract with the department who is employed, appointed, or contracted with by the department either:
 
-<a id="sec-14479-b-1"></a>(1) To fulfill the purposes of a federal grant, provided that such person does not supervise, develop, manage, or negotiate a prepaid health plan contract; or
+(1) To fulfill the purposes of a federal grant, provided that such person does not supervise, develop, manage, or negotiate a prepaid health plan contract; or
 
-<a id="sec-14479-b-2"></a>(2) To fulfill on a temporary basis, not to exceed 120 days, a specific function for the department which does not include supervising, developing, managing, or negotiating a prepaid health plan contract.
+(2) To fulfill on a temporary basis, not to exceed 120 days, a specific function for the department which does not include supervising, developing, managing, or negotiating a prepaid health plan contract.
 
 <a id="sec-14479-c"></a>(c) The requirements of this section shall apply to any contract entered into on or after the operative date of this section and to any state officer or state employee who is employed by such contractor or subcontractor thereof on or after such operative date. This section shall not apply to any state officer or employee who terminated state employment prior to such operative date.
 

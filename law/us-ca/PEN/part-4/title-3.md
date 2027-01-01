@@ -1115,225 +1115,225 @@ This article shall not apply to supervised persons under the jurisdiction of the
 
 Except as provided in subdivisions (g) and (h), for each case, the following data elements shall be gathered and published as described in this section. For purposes of this article, a case is defined as a collection of charges filed by an agency on a particular date to initiate a criminal prosecution for a felony or a misdemeanor. A case dismissed and later refiled shall only be counted as one case. The collection of charges filed by an agency against multiple defendants in a single charging document shall each be an individual case for each such defendant.
 
-<a id="sec-13370-e-1"></a>(1) The court case number used by the court to identify a case. The court case number shall be assigned to each case and charge within a case prosecuted by the agency.
+(1) The court case number used by the court to identify a case. The court case number shall be assigned to each case and charge within a case prosecuted by the agency.
 
-<a id="sec-13370-e-2"></a>(2) The Internal Case Number (ICN) assigned to each case by the Case Management System (CMS). This number shall be assigned to each case and charge within a case prosecuted by the agency. If the agency does not currently use an ICN, the agency shall create and apply an ICN as directed by the department.
+(2) The Internal Case Number (ICN) assigned to each case by the Case Management System (CMS). This number shall be assigned to each case and charge within a case prosecuted by the agency. If the agency does not currently use an ICN, the agency shall create and apply an ICN as directed by the department.
 
-<a id="sec-13370-e-3"></a>(3) Whether the case is pending, has concluded, is on appeal, or is inactive, such as when a defendant is in warrant status.
+(3) Whether the case is pending, has concluded, is on appeal, or is inactive, such as when a defendant is in warrant status.
 
-<a id="sec-13370-e-4"></a>(4) The ZIP Code where most of the acts comprising the crimes charged occurred.
+(4) The ZIP Code where most of the acts comprising the crimes charged occurred.
 
-<a id="sec-13370-e-5"></a>(5) The date of the crime. If multiple crime dates are alleged, the date of the crime shall be the earliest date alleged in the charging document.
+(5) The date of the crime. If multiple crime dates are alleged, the date of the crime shall be the earliest date alleged in the charging document.
 
-<a id="sec-13370-e-6"></a>(6) The name and Originating Agency Identifier (ORI), as designated by the National Law Enforcement Telecommunications System, of the law enforcement agency that investigated the case for submission to the prosecutor.
+(6) The name and Originating Agency Identifier (ORI), as designated by the National Law Enforcement Telecommunications System, of the law enforcement agency that investigated the case for submission to the prosecutor.
 
-<a id="sec-13370-e-7"></a>(7) The ZIP Code of the arrest.
+(7) The ZIP Code of the arrest.
 
-<a id="sec-13370-e-8"></a>(8) The date of the arrest.
+(8) The date of the arrest.
 
-<a id="sec-13370-e-9"></a>(9) Each charge and enhancement, including any special circumstance or special allegation, referred by law enforcement, including a uniform description, statute number, and level, either felony or misdemeanor.
+(9) Each charge and enhancement, including any special circumstance or special allegation, referred by law enforcement, including a uniform description, statute number, and level, either felony or misdemeanor.
 
-<a id="sec-13370-e-10"></a>(10) The date on which charges were filed, the case was discharged, or the case was returned for further investigation.
+(10) The date on which charges were filed, the case was discharged, or the case was returned for further investigation.
 
-<a id="sec-13370-e-11"></a>(11) Each charge, enhancement, and special circumstance or special allegation filed by the agency in the initial charging document.
+(11) Each charge, enhancement, and special circumstance or special allegation filed by the agency in the initial charging document.
 
-<a id="sec-13370-e-12"></a>(12) For each case declined to prosecute, each charge that the agency declined to prosecute.
+(12) For each case declined to prosecute, each charge that the agency declined to prosecute.
 
-<a id="sec-13370-e-13"></a>(13) The county in which the case was filed.
+(13) The county in which the case was filed.
 
-<a id="sec-13370-e-14"></a>(14) The date on which the defendant initially entered a plea to the charges.
+(14) The date on which the defendant initially entered a plea to the charges.
 
-<a id="sec-13370-e-15"></a>(15) The date on which the defendant first appeared in a case, whether or not an arraignment took place.
+(15) The date on which the defendant first appeared in a case, whether or not an arraignment took place.
 
-<a id="sec-13370-e-16"></a>(16) The date on which bail or bond was set by the court in open court and the amount of bail set.
+(16) The date on which bail or bond was set by the court in open court and the amount of bail set.
 
-<a id="sec-13370-e-17"></a>(17) The agency pretrial release recommendation for each case, as stated in open court, as described in standardized terms developed by the department.
+(17) The agency pretrial release recommendation for each case, as stated in open court, as described in standardized terms developed by the department.
 
-<a id="sec-13370-e-18"></a>(18) The prosecution bail recommendation for each case stated in open court according to standardized terms developed by the department.
+(18) The prosecution bail recommendation for each case stated in open court according to standardized terms developed by the department.
 
-<a id="sec-13370-e-19"></a>(19) The court pretrial detention determination at arraignment as described in standardized terms developed by the department.
+(19) The court pretrial detention determination at arraignment as described in standardized terms developed by the department.
 
-<a id="sec-13370-e-20"></a>(20) Whether the defendant posted bail.
+(20) Whether the defendant posted bail.
 
-<a id="sec-13370-e-21"></a>(21) The date of any release from custody, the reason for release, and the terms of that release. The department shall develop standardized terms for this data element.
+(21) The date of any release from custody, the reason for release, and the terms of that release. The department shall develop standardized terms for this data element.
 
-<a id="sec-13370-e-22"></a>(22) The start and end date for every period of pretrial detention for a defendant in a case and the reason for that detention as described in standardized terms provided by the department.
+(22) The start and end date for every period of pretrial detention for a defendant in a case and the reason for that detention as described in standardized terms provided by the department.
 
-<a id="sec-13370-e-23"></a>(23) The date of any amendments adding charges or enhancements to a charging document, including a complaint, indictment, or information.
+(23) The date of any amendments adding charges or enhancements to a charging document, including a complaint, indictment, or information.
 
-<a id="sec-13370-e-24"></a>(24) The charges, enhancements, special circumstances, or special allegations added to a charging document by amendment.
+(24) The charges, enhancements, special circumstances, or special allegations added to a charging document by amendment.
 
-<a id="sec-13370-e-25"></a>(25) The date on which the first plea bargain offer was made by the agency to each defendant. For purposes of this section, plea bargain offer is defined as the terms of resolution of a case made by the agency that are ultimately transmitted to the defendant by their counsel for consideration, which is commonly called a “bona fide offer” or, if the defendant is in propria persona, the first offer to resolve a case transmitted to the defendant on any given date.
+(25) The date on which the first plea bargain offer was made by the agency to each defendant. For purposes of this section, plea bargain offer is defined as the terms of resolution of a case made by the agency that are ultimately transmitted to the defendant by their counsel for consideration, which is commonly called a “bona fide offer” or, if the defendant is in propria persona, the first offer to resolve a case transmitted to the defendant on any given date.
 
-<a id="sec-13370-e-26"></a>(26) The terms of the initial plea bargain offer communicated to the defendant or the defendant’s counsel. The department shall develop a standardized method to capture the terms of the initial plea bargain offer according to uniform definitions.
+(26) The terms of the initial plea bargain offer communicated to the defendant or the defendant’s counsel. The department shall develop a standardized method to capture the terms of the initial plea bargain offer according to uniform definitions.
 
-<a id="sec-13370-e-27"></a>(27) Whether the prosecutor determined that the defendant was eligible for diversion. For purposes of this section, diversion is defined as a program, either as created and defined by state law or an agency, by which charges are reduced or dismissed as part of participation in alternatives to prosecution such as counseling, therapy, restorative justice principles, or periods of noncriminality.
+(27) Whether the prosecutor determined that the defendant was eligible for diversion. For purposes of this section, diversion is defined as a program, either as created and defined by state law or an agency, by which charges are reduced or dismissed as part of participation in alternatives to prosecution such as counseling, therapy, restorative justice principles, or periods of noncriminality.
 
-<a id="sec-13370-e-28"></a>(28) Whether the defendant was offered a diversion program by the agency.
+(28) Whether the defendant was offered a diversion program by the agency.
 
-<a id="sec-13370-e-29"></a>(29) Whether the court granted or denied a motion for diversion as allowed by law, if such a motion was made.
+(29) Whether the court granted or denied a motion for diversion as allowed by law, if such a motion was made.
 
-<a id="sec-13370-e-30"></a>(30) Whether the defendant agreed to participate in a diversion program.
+(30) Whether the defendant agreed to participate in a diversion program.
 
-<a id="sec-13370-e-31"></a>(31) Whether the agency opposed the defendant’s request for diversion, if that request was made in open court, and the reason for the opposition, if given in open court, using standardized terms, including the following:
+(31) Whether the agency opposed the defendant’s request for diversion, if that request was made in open court, and the reason for the opposition, if given in open court, using standardized terms, including the following:
 
-<a id="sec-13370-e-31-A"></a>(A) “Public safety.”
+(A) “Public safety.”
 
-<a id="sec-13370-e-31-B"></a>(B) “Criminal history.”
+(B) “Criminal history.”
 
-<a id="sec-13370-e-31-C"></a>(C) “Failure of the defendant to consent.”
+(C) “Failure of the defendant to consent.”
 
-<a id="sec-13370-e-31-D"></a>(D) “Failure of the defendant to comply with current or prior diversion program terms.”
+(D) “Failure of the defendant to comply with current or prior diversion program terms.”
 
-<a id="sec-13370-e-31-E"></a>(E) “Statutory ineligibility.”
+(E) “Statutory ineligibility.”
 
-<a id="sec-13370-e-31-F"></a>(F) “Discretion.”
+(F) “Discretion.”
 
-<a id="sec-13370-e-31-G"></a>(G) “Other.”
+(G) “Other.”
 
-<a id="sec-13370-e-32"></a>(32) The type of diversion according to standardized terms to be developed by the department, including terms to describe each of the following:
+(32) The type of diversion according to standardized terms to be developed by the department, including terms to describe each of the following:
 
-<a id="sec-13370-e-32-A"></a>(A) Mental health diversion pursuant to [Section 1001.36][PEN 1001.36].
+(A) Mental health diversion pursuant to [Section 1001.36][PEN 1001.36].
 
-<a id="sec-13370-e-32-B"></a>(B) Veteran diversion pursuant to [Section 1001.80][PEN 1001.80].
+(B) Veteran diversion pursuant to [Section 1001.80][PEN 1001.80].
 
-<a id="sec-13370-e-32-C"></a>(C) Misdemeanor diversion pursuant to [Section 1001.95][PEN 1001.95].
+(C) Misdemeanor diversion pursuant to [Section 1001.95][PEN 1001.95].
 
-<a id="sec-13370-e-32-D"></a>(D) Drug diversion pursuant to [Section 1000][PEN 1000].
+(D) Drug diversion pursuant to [Section 1000][PEN 1000].
 
-<a id="sec-13370-e-32-E"></a>(E) Other diversion.
+(E) Other diversion.
 
-<a id="sec-13370-e-33"></a>(33) Whether the prosecutor determined that the defendant was eligible for collaborative court. For purposes of this section, collaborative court is a program wherein the prosecution of the case is stayed in order to engage in any collaborative process, such as by the agency, the public defender, and the court, to address underlying issues such as chemical dependency or mental health issues.
+(33) Whether the prosecutor determined that the defendant was eligible for collaborative court. For purposes of this section, collaborative court is a program wherein the prosecution of the case is stayed in order to engage in any collaborative process, such as by the agency, the public defender, and the court, to address underlying issues such as chemical dependency or mental health issues.
 
-<a id="sec-13370-e-34"></a>(34) Whether the court granted or denied a motion for collaborative court, if such a motion was made.
+(34) Whether the court granted or denied a motion for collaborative court, if such a motion was made.
 
-<a id="sec-13370-e-35"></a>(35) Whether the defendant agreed to participate in a collaborative court program.
+(35) Whether the defendant agreed to participate in a collaborative court program.
 
-<a id="sec-13370-e-36"></a>(36) Whether the agency opposed the defendant’s request for collaborative court, if that request was made in open court, and the reason, if given in open court, for the opposition, using standardized terms, including the following:
+(36) Whether the agency opposed the defendant’s request for collaborative court, if that request was made in open court, and the reason, if given in open court, for the opposition, using standardized terms, including the following:
 
-<a id="sec-13370-e-36-A"></a>(A) “Public safety.”
+(A) “Public safety.”
 
-<a id="sec-13370-e-36-B"></a>(B) “Criminal history.”
+(B) “Criminal history.”
 
-<a id="sec-13370-e-36-C"></a>(C) “Failure of the defendant to consent.”
+(C) “Failure of the defendant to consent.”
 
-<a id="sec-13370-e-36-D"></a>(D) “Failure of the defendant to comply with current or prior collaborative court program terms.”
+(D) “Failure of the defendant to comply with current or prior collaborative court program terms.”
 
-<a id="sec-13370-e-36-E"></a>(E) “Statutory ineligibility.”
+(E) “Statutory ineligibility.”
 
-<a id="sec-13370-e-36-F"></a>(F) “Discretion.”
+(F) “Discretion.”
 
-<a id="sec-13370-e-36-G"></a>(G) “Other.”
+(G) “Other.”
 
-<a id="sec-13370-e-37"></a>(37) The type of collaborative court according to standardized terms to be developed by the department, including terms to describe each of the following:
+(37) The type of collaborative court according to standardized terms to be developed by the department, including terms to describe each of the following:
 
-<a id="sec-13370-e-37-A"></a>(A) Mental health collaborative court.
+(A) Mental health collaborative court.
 
-<a id="sec-13370-e-37-B"></a>(B) Veteran collaborative court.
+(B) Veteran collaborative court.
 
-<a id="sec-13370-e-37-C"></a>(C) Drug or DUI collaborative court.
+(C) Drug or DUI collaborative court.
 
-<a id="sec-13370-e-37-D"></a>(D) Community or homeless collaborative court.
+(D) Community or homeless collaborative court.
 
-<a id="sec-13370-e-37-E"></a>(E) Other collaborative court.
+(E) Other collaborative court.
 
-<a id="sec-13370-e-38"></a>(38) The date on which a charge was resolved, whether by dismissal, acquittal, conviction, or other grounds.
+(38) The date on which a charge was resolved, whether by dismissal, acquittal, conviction, or other grounds.
 
-<a id="sec-13370-e-39"></a>(39) The disposition of each charge and enhancement, including any special circumstance or special allegation. Specifically, whether the charge or enhancement was resolved by dismissal, acquittal or not true finding, or conviction. If conviction, whether the conviction was by plea or by trial.
+(39) The disposition of each charge and enhancement, including any special circumstance or special allegation. Specifically, whether the charge or enhancement was resolved by dismissal, acquittal or not true finding, or conviction. If conviction, whether the conviction was by plea or by trial.
 
-<a id="sec-13370-e-40"></a>(40) For any special circumstance alleged in the charging document, whether the defendant was alleged to be the actual killer as defined by [paragraph (1) of subdivision (e) of Section 189][PEN 189(e)(1)].
+(40) For any special circumstance alleged in the charging document, whether the defendant was alleged to be the actual killer as defined by [paragraph (1) of subdivision (e) of Section 189][PEN 189(e)(1)].
 
-<a id="sec-13370-e-41"></a>(41) The date a sentence was imposed by the court.
+(41) The date a sentence was imposed by the court.
 
-<a id="sec-13370-e-42"></a>(42) The sentence imposed by the court, including any restitution, fines, and period of incarceration imposed.
+(42) The sentence imposed by the court, including any restitution, fines, and period of incarceration imposed.
 
-<a id="sec-13370-e-43"></a>(43) Whether or not the agency engaged in any postconviction resentencing, defined for purposes of this section as any resentencing where, after judgment and sentencing on a case, the agency revisited the sentence, including, but not limited to, proceedings under [Section 1172.1][PEN 1172.1], and the outcome of that resentencing.
+(43) Whether or not the agency engaged in any postconviction resentencing, defined for purposes of this section as any resentencing where, after judgment and sentencing on a case, the agency revisited the sentence, including, but not limited to, proceedings under [Section 1172.1][PEN 1172.1], and the outcome of that resentencing.
 
-<a id="sec-13370-e-44"></a>(44) Whether or not the agency engaged in any parole proceedings, the formal recommendation of the agency during that proceeding, and the outcome of that proceeding.
+(44) Whether or not the agency engaged in any parole proceedings, the formal recommendation of the agency during that proceeding, and the outcome of that proceeding.
 
-<a id="sec-13370-e-45"></a>(45) Whether or not the agency engaged in any commutation or pardon proceedings, the official recommendation of the agency for those proceedings, and the outcome of those proceedings.
+(45) Whether or not the agency engaged in any commutation or pardon proceedings, the official recommendation of the agency for those proceedings, and the outcome of those proceedings.
 
-<a id="sec-13370-e-46"></a>(46) Whether a motion was made by a party under [Section 231.7][CCP 231.7] of the Code of Civil Procedure, the party making the motion, and the result of that motion.
+(46) Whether a motion was made by a party under [Section 231.7][CCP 231.7] of the Code of Civil Procedure, the party making the motion, and the result of that motion.
 
-<a id="sec-13370-e-47"></a>(47) Whether a criminal informant was used and whether that informant was used in a custodial or noncustodial setting. This paragraph shall apply only if the existence and nature of the informant was disclosed as part of the public proceedings of the case.
+(47) Whether a criminal informant was used and whether that informant was used in a custodial or noncustodial setting. This paragraph shall apply only if the existence and nature of the informant was disclosed as part of the public proceedings of the case.
 
-<a id="sec-13370-e-48"></a>(48) Whether competency proceedings were initiated under [Section 1368][PEN 1368], 1368.1, or 1369 and the result of those proceedings.
+(48) Whether competency proceedings were initiated under [Section 1368][PEN 1368], 1368.1, or 1369 and the result of those proceedings.
 
-<a id="sec-13370-e-49"></a>(49) Whether the last attorney of record at the conclusion of the case was private, publicly retained, or whether the defendant was in propria persona.
+(49) Whether the last attorney of record at the conclusion of the case was private, publicly retained, or whether the defendant was in propria persona.
 
-<a id="sec-13370-e-50"></a>(50) Whether the defendant pled not guilty by reason of insanity.
+(50) Whether the defendant pled not guilty by reason of insanity.
 
-<a id="sec-13370-e-51"></a>(51) Whether conservatorship proceedings were instituted.
+(51) Whether conservatorship proceedings were instituted.
 
-<a id="sec-13370-e-52"></a>(52) For each defendant charged in a case, all of the following:
+(52) For each defendant charged in a case, all of the following:
 
-<a id="sec-13370-e-52-A"></a>(A) Their name.
+(A) Their name.
 
-<a id="sec-13370-e-52-B"></a>(B) The Criminal Identification and Information/State Identification number assigned by the department.
+(B) The Criminal Identification and Information/State Identification number assigned by the department.
 
-<a id="sec-13370-e-52-C"></a>(C) The date of birth.
+(C) The date of birth.
 
-<a id="sec-13370-e-52-D"></a>(D) The defendant’s anonymized identifier created by CMS within the agency. If the agency does not currently use an anonymized identifier created by CMS, the agency shall create and apply an anonymized identifier as directed by the department.
+(D) The defendant’s anonymized identifier created by CMS within the agency. If the agency does not currently use an anonymized identifier created by CMS, the agency shall create and apply an anonymized identifier as directed by the department.
 
-<a id="sec-13370-e-52-E"></a>(E) The defendant’s age at the time of the crime.
+(E) The defendant’s age at the time of the crime.
 
-<a id="sec-13370-e-52-F"></a>(F) The defendant’s race as determined according to standardized definitions developed by the department.
+(F) The defendant’s race as determined according to standardized definitions developed by the department.
 
-<a id="sec-13370-e-52-G"></a>(G) The source of the information regarding the defendant’s race. The department shall develop a standardized list of sources of information regarding a defendant’s race, including, but not limited to, defendant’s advocate or record of arrests and prosecution.
+(G) The source of the information regarding the defendant’s race. The department shall develop a standardized list of sources of information regarding a defendant’s race, including, but not limited to, defendant’s advocate or record of arrests and prosecution.
 
-<a id="sec-13370-e-52-H"></a>(H) The defendant’s ethnicity as determined according to standardized definitions developed by the department.
+(H) The defendant’s ethnicity as determined according to standardized definitions developed by the department.
 
-<a id="sec-13370-e-52-I"></a>(I) The source of the information regarding the defendant’s ethnicity. The department shall develop a standardized list of sources of information regarding a defendant’s ethnicity.
+(I) The source of the information regarding the defendant’s ethnicity. The department shall develop a standardized list of sources of information regarding a defendant’s ethnicity.
 
-<a id="sec-13370-e-52-J"></a>(J) Whether the defendant or their counsel has identified in open court or in a filing with the court that the defendant has a physical disability or a disability as described in the Diagnostic and Statistical Manual of Mental Disorders.
+(J) Whether the defendant or their counsel has identified in open court or in a filing with the court that the defendant has a physical disability or a disability as described in the Diagnostic and Statistical Manual of Mental Disorders.
 
-<a id="sec-13370-e-52-K"></a>(K) The type of disability so identified, if any.
+(K) The type of disability so identified, if any.
 
-<a id="sec-13370-e-52-L"></a>(L) The defendant’s gender.
+(L) The defendant’s gender.
 
-<a id="sec-13370-e-52-M"></a>(M) Whether the defendant has disclosed to the prosecution that they identify as transgender, nonbinary, or intersex.
+(M) Whether the defendant has disclosed to the prosecution that they identify as transgender, nonbinary, or intersex.
 
-<a id="sec-13370-e-52-N"></a>(N) The defendant’s county of residence, if reflected in the court record, including, if the defendant is unhoused, an approximation of the county of residence as determined from direction by the department.
+(N) The defendant’s county of residence, if reflected in the court record, including, if the defendant is unhoused, an approximation of the county of residence as determined from direction by the department.
 
-<a id="sec-13370-e-52-O"></a>(O) Whether the defendant was on probation at the time the acts comprising the crime charged occurred.
+(O) Whether the defendant was on probation at the time the acts comprising the crime charged occurred.
 
-<a id="sec-13370-e-52-P"></a>(P) Whether the defendant was on parole at the time the acts comprising the crime charged occurred.
+(P) Whether the defendant was on parole at the time the acts comprising the crime charged occurred.
 
-<a id="sec-13370-e-52-Q"></a>(Q) Whether or not the defendant was required to register as a sex offender under Sections 290 to 290.024, inclusive, at the time the acts comprising the crime charged occurred.
+(Q) Whether or not the defendant was required to register as a sex offender under Sections 290 to 290.024, inclusive, at the time the acts comprising the crime charged occurred.
 
-<a id="sec-13370-e-53"></a>(53) For each victim, all of the following:
+(53) For each victim, all of the following:
 
-<a id="sec-13370-e-53-A"></a>(A) Whether there was a victim identified.
+(A) Whether there was a victim identified.
 
-<a id="sec-13370-e-53-B"></a>(B) The race.
+(B) The race.
 
-<a id="sec-13370-e-53-C"></a>(C) The ethnicity.
+(C) The ethnicity.
 
-<a id="sec-13370-e-53-D"></a>(D) The age at the time of the crime.
+(D) The age at the time of the crime.
 
-<a id="sec-13370-e-53-E"></a>(E) Gender identification.
+(E) Gender identification.
 
-<a id="sec-13370-e-53-F"></a>(F) Whether the victim made a request to the court to drop the charges or indicated to the court that they would not be willing to testify or that they would be willing to testify.
+(F) Whether the victim made a request to the court to drop the charges or indicated to the court that they would not be willing to testify or that they would be willing to testify.
 
-<a id="sec-13370-e-54"></a>(54) For each agency or division, if only select divisions perform criminal prosecution within an agency, all of the following data shall be reported by July 1 each year:
+(54) For each agency or division, if only select divisions perform criminal prosecution within an agency, all of the following data shall be reported by July 1 each year:
 
-<a id="sec-13370-e-54-A"></a>(A) The number of full-time or full-time equivalent attorneys who carry nonappellate adult criminal caseloads as of the reporting date.
+(A) The number of full-time or full-time equivalent attorneys who carry nonappellate adult criminal caseloads as of the reporting date.
 
-<a id="sec-13370-e-54-B"></a>(B) The number of part-time attorneys who carry nonappellate adult criminal caseloads as of the reporting date.
+(B) The number of part-time attorneys who carry nonappellate adult criminal caseloads as of the reporting date.
 
-<a id="sec-13370-e-54-C"></a>(C) The number of investigators employed by the office as of the reporting date.
+(C) The number of investigators employed by the office as of the reporting date.
 
-<a id="sec-13370-e-54-D"></a>(D) The number of personnel dedicated to providing victim services employed by the office as of the reporting date.
+(D) The number of personnel dedicated to providing victim services employed by the office as of the reporting date.
 
-<a id="sec-13370-e-54-E"></a>(E) The average annual felony caseload for attorneys who carry nonappellate adult criminal caseloads for the preceding calendar year.
+(E) The average annual felony caseload for attorneys who carry nonappellate adult criminal caseloads for the preceding calendar year.
 
-<a id="sec-13370-e-54-F"></a>(F) The average annual misdemeanor caseload for attorneys who carry nonappellate adult criminal caseloads for the preceding calendar year.
+(F) The average annual misdemeanor caseload for attorneys who carry nonappellate adult criminal caseloads for the preceding calendar year.
 
-<a id="sec-13370-e-54-G"></a>(G) The office limits, if any, regarding the number of felony cases a single attorney can carry over a one-year period.
+(G) The office limits, if any, regarding the number of felony cases a single attorney can carry over a one-year period.
 
-<a id="sec-13370-e-54-H"></a>(H) The office limits, if any, regarding the number of misdemeanor cases a single attorney can carry over a one-year period.
+(H) The office limits, if any, regarding the number of misdemeanor cases a single attorney can carry over a one-year period.
 
-<a id="sec-13370-e-54-I"></a>(I) The number of victims the prosecutor’s victim’s services unit contacted, and number of victims the prosecutor’s victim’s services unit provided services to during the reporting period. For purposes of this section, services are defined as tangible resources or assistance with recovering tangible resources including, but not limited to, seeking reimbursement from the California Victim Compensation Board, residence relocation, or application for a U visa. Services do not include informing victims of court dates and relaying case information or offers to plea a case.
+(I) The number of victims the prosecutor’s victim’s services unit contacted, and number of victims the prosecutor’s victim’s services unit provided services to during the reporting period. For purposes of this section, services are defined as tangible resources or assistance with recovering tangible resources including, but not limited to, seeking reimbursement from the California Victim Compensation Board, residence relocation, or application for a U visa. Services do not include informing victims of court dates and relaying case information or offers to plea a case.
 
 <a id="sec-13370-f"></a><a id="sec-13370-f-1"></a>(f) (1) All of the following data shall be collected by the department from the appropriate division within the department with respect to each defendant in the cases identified and reported by a prosecuting agency pursuant to subdivision (e):
 

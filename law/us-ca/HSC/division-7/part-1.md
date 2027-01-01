@@ -1653,33 +1653,33 @@ This chapter shall be known, and may be cited, as the Altruistic Living Donor Re
 
 Data to be considered may include, but not be limited to:
 
-<a id="sec-7160-a-1"></a>\(1\)  The number of persons waiting for organ transplants.
+\(1\)  The number of persons waiting for organ transplants.
 
-<a id="sec-7160-a-2"></a>\(2\)  The number of available organ donors.
+\(2\)  The number of available organ donors.
 
-<a id="sec-7160-a-3"></a>\(3\)  The number of hospitals performing transplants and type of transplants.
+\(3\)  The number of hospitals performing transplants and type of transplants.
 
-<a id="sec-7160-a-4"></a>\(4\)  The percentage of medically insured transplant recipients.
+\(4\)  The percentage of medically insured transplant recipients.
 
-<a id="sec-7160-a-5"></a>\(5\)  The percentage of Medi-Cal funded transplant recipients.
+\(5\)  The percentage of Medi-Cal funded transplant recipients.
 
-<a id="sec-7160-a-6"></a>\(6\)  The waiting time for transplantation.
+\(6\)  The waiting time for transplantation.
 
-<a id="sec-7160-a-7"></a>\(7\)  Factors used to determine eligibility for organ transplantation.
+\(7\)  Factors used to determine eligibility for organ transplantation.
 
-<a id="sec-7160-a-8"></a>\(8\)  Referral rates of patients to transplant centers.
+\(8\)  Referral rates of patients to transplant centers.
 
-<a id="sec-7160-a-9"></a>\(9\)  The number of persons accepted by transplant centers.
+\(9\)  The number of persons accepted by transplant centers.
 
-<a id="sec-7160-a-10"></a>\(10\)  The cost of recovery, processing, and distribution of the donated organs.
+\(10\)  The cost of recovery, processing, and distribution of the donated organs.
 
-<a id="sec-7160-a-11"></a>\(11\)  The cost of transplantation operations.
+\(11\)  The cost of transplantation operations.
 
-<a id="sec-7160-a-12"></a>\(12\)  The financial impact of an organ donation upon the donor and the donor’s family.
+\(12\)  The financial impact of an organ donation upon the donor and the donor’s family.
 
-<a id="sec-7160-a-13"></a>\(13\)  Survival rates of patients receiving organ transplants.
+\(13\)  Survival rates of patients receiving organ transplants.
 
-<a id="sec-7160-a-14"></a>\(14\)  Hospital compliance with [Section 7184][HSC 7184].
+\(14\)  Hospital compliance with [Section 7184][HSC 7184].
 
 <a id="sec-7160-b"></a>\(b\)  In compiling data, the department may utilize various sources, including, but not limited to, the local organ procurement organizations, the United Network for Organ Sharing, and the Association of Organ Procurement Organizations.
 

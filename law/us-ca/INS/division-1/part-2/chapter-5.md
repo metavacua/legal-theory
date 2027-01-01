@@ -369,9 +369,9 @@ An organization may hold any license or licenses necessary to act in the followi
 
 A person is a resident of this state if either of the following applies:
 
-<a id="sec-1638-a-1"></a>(1) A person occupies a dwelling in this state and intends this state to be that person’s domicile.
+(1) A person occupies a dwelling in this state and intends this state to be that person’s domicile.
 
-<a id="sec-1638-a-2"></a>(2) A person maintains that person’s principal place of business in this state.
+(2) A person maintains that person’s principal place of business in this state.
 
 <a id="sec-1638-b"></a>(b) A person licensed under this chapter may designate only one state as that person’s resident state.
 
@@ -1473,11 +1473,11 @@ For the purposes of this chapter and except as provided in this article, an orga
 
 Provided, however, should a change occur in the membership of a copartnership licensed under this chapter, the surviving or continuing copartnership may continue to transact insurance under the license issued to the predecessor copartnership until action is taken by the commissioner on the application herein prescribed if the following requirements are met:
 
-<a id="sec-1711-c-1"></a>(1) The surviving or continuing copartnership within 30 days files an application on a form prescribed by the commissioner for registration of the change in membership, and pays the lawful fee therefor and, if acting as an insurance broker, furnishes the bond required under Article 5 (commencing with [Section 1662][INS 1662]).
+(1) The surviving or continuing copartnership within 30 days files an application on a form prescribed by the commissioner for registration of the change in membership, and pays the lawful fee therefor and, if acting as an insurance broker, furnishes the bond required under Article 5 (commencing with [Section 1662][INS 1662]).
 
-<a id="sec-1711-c-2"></a>(2) At least one person who exercised the agency or brokership powers of the predecessor copartnership continues to exercise the agency or brokership powers of the surviving or continuing copartnership.
+(2) At least one person who exercised the agency or brokership powers of the predecessor copartnership continues to exercise the agency or brokership powers of the surviving or continuing copartnership.
 
-<a id="sec-1711-c-3"></a>(3) That application for registration be signed by a general partner.
+(3) That application for registration be signed by a general partner.
 
 <p class="history">Amended by Stats. 1990, Ch. 1420, Sec. 43.   Operative January 1, 1992, by Sec. 77 of Ch. 1420.</p>
 
@@ -2331,13 +2331,13 @@ The commissioner may, pursuant to Chapter 3.5 (commencing with [Section 11340][G
 
 For the purposes of this section, “direct response provider” means an insurer that meets each of the following criteria:
 
-<a id="sec-1749.8-d-1"></a>(1) The insurer does not initiate telephone contact with insureds or prospective insureds.
+(1) The insurer does not initiate telephone contact with insureds or prospective insureds.
 
-<a id="sec-1749.8-d-2"></a>(2) Agents of the insurer speak with insureds and prospective insureds only by telephone, and at the request of the insureds or prospective insureds.
+(2) Agents of the insurer speak with insureds and prospective insureds only by telephone, and at the request of the insureds or prospective insureds.
 
-<a id="sec-1749.8-d-3"></a>(3) Agents of the insurer are assigned to speak with insureds or prospective insureds on a random basis, when contacted.
+(3) Agents of the insurer are assigned to speak with insureds or prospective insureds on a random basis, when contacted.
 
-<a id="sec-1749.8-d-4"></a>(4) Agents of the insurer are salaried and do not receive commissions for sales or referrals.
+(4) Agents of the insurer are salaried and do not receive commissions for sales or referrals.
 
 <p class="history">Amended by Stats. 2013, Ch. 321, Sec. 19.   (AB 1391)   Effective January 1, 2014.</p>
 

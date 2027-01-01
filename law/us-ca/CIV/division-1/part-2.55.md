@@ -47,11 +47,11 @@ California law requires that you receive this information because the demand let
 
 YOU HAVE IMPORTANT LEGAL OBLIGATIONS. State law requires that businesses charge the same price for the same services, or services of the same or similar kind, regardless of the customer’s gender. In addition, state law requires that certain business establishments clearly and conspicuously disclose to their customers in writing the pricing for each standard service provided. The posting requirement applies to the following businesses:
 
-<a id="sec-55.62-c-1"></a>(1) Tailors or businesses providing aftermarket clothing alterations.
+(1) Tailors or businesses providing aftermarket clothing alterations.
 
-<a id="sec-55.62-c-2"></a>(2) Barbers or hair salons.
+(2) Barbers or hair salons.
 
-<a id="sec-55.62-c-3"></a>(3) Dry cleaners and laundries providing services to individuals.
+(3) Dry cleaners and laundries providing services to individuals.
 
 YOU HAVE IMPORTANT LEGAL RIGHTS. The allegations made in the accompanying demand letter or court complaint do not mean that you are required to pay any money unless and until a court finds you liable. Moreover, RECEIPT OF A DEMAND LETTER OR COURT COMPLAINT AND THIS ADVISORY DOES NOT NECESSARILY MEAN YOU WILL BE FOUND LIABLE FOR ANYTHING.
 

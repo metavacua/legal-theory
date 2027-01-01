@@ -2433,9 +2433,9 @@ The public record shall not include any information that relates to any trade se
 
 An entity or organization shall be deemed to have made a bona fide claim that it is a church or religious entity for purposes of this section if either of the following is established:
 
-<a id="sec-1241-b-1"></a>(1) That it has been recognized as a church or religious organization by any entity of state or federal government.
+(1) That it has been recognized as a church or religious organization by any entity of state or federal government.
 
-<a id="sec-1241-b-2"></a>(2) That the appeals board found that the department has failed to show by a preponderance of the evidence admitted at the proceedings to determine tax liability that the petitioner has not made a bona fide claim of coverage under subdivision (a) as a church or religious entity.
+(2) That the appeals board found that the department has failed to show by a preponderance of the evidence admitted at the proceedings to determine tax liability that the petitioner has not made a bona fide claim of coverage under subdivision (a) as a church or religious entity.
 
 <a id="sec-1241-c"></a>(c) A petition for writ of mandate shall lie to challenge any decision denying eligibility under subdivision (b), and shall not be deemed an action proscribed by or within the meaning of [Section 32][CONS XIII-32] of Article XIII of the California Constitution or Section 1851. The time within which to file any claim or action under subdivision (a) shall be extended during the pendency of any action brought pursuant to this subdivision.
 

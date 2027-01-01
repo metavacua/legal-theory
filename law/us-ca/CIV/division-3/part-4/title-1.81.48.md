@@ -303,13 +303,13 @@ A fund to be known as the “Data Brokers’ Registry Fund” is hereby created 
 
 The Attorney General, a county counsel, or a city attorney may bring a civil action, on behalf of a judge or elected official, against a data broker who violates [Section 1798.99.86][CIV 1798.99.86] with respect to the personal information of that judge or elected official for any of the following relief:
 
-<a id="sec-1798.99.86.5-f-1"></a>(1) Declaratory relief.
+(1) Declaratory relief.
 
-<a id="sec-1798.99.86.5-f-2"></a>(2) Injunctive relief.
+(2) Injunctive relief.
 
-<a id="sec-1798.99.86.5-f-3"></a>(3) Reasonable attorney’s fees.
+(3) Reasonable attorney’s fees.
 
-<a id="sec-1798.99.86.5-f-4"></a>(4) Actual damages.
+(4) Actual damages.
 
 <a id="sec-1798.99.86.5-g"></a>(g) In addition to the other relief provided under this section, if a court finds that a data broker willfully violated [Section 1798.99.86][CIV 1798.99.86] with respect to the personal information of a judge or elected official notified pursuant to this section, the court may award punitive damages.
 

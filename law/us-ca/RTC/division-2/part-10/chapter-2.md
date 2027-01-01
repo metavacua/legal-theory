@@ -787,9 +787,9 @@ For each taxable year beginning on or after January 1, 1987, there shall be allo
 
 The credit under this section shall not apply to an individual unless, on or before the day on which that individual begins work for the employer, the employer:
 
-<a id="sec-17053.7-a-1"></a>(1) Has received a certification from the Employment Development Department, or
+(1) Has received a certification from the Employment Development Department, or
 
-<a id="sec-17053.7-a-2"></a>(2) Has requested in writing that certification from the Employment Development Department.
+(2) Has requested in writing that certification from the Employment Development Department.
 
 For the purposes of this subdivision, if on or before the day on which the individual begins work for the employer, the individual has received from the Employment Development Department a written preliminary determination that he or she is a member of a targeted group, then the requirement of paragraph (1) or (2) shall be applicable on or before the fifth day on which the individual begins work for the employer.
 

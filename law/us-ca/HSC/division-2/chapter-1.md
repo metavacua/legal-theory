@@ -877,9 +877,9 @@ Upon the initial submission to a city or county by the governing authority or ow
 
 If the city or county indicates that its review will include this certification it shall do all of the following:
 
-<a id="sec-1226-c-1"></a>\(1\)  Apply the applicable clinic provisions of the latest edition of the California Building Standards Code.
+\(1\)  Apply the applicable clinic provisions of the latest edition of the California Building Standards Code.
 
-<a id="sec-1226-c-2"></a>\(2\)  Certify in writing, to the applicant within 30 days of completion of construction, whether or not these standards have been met.
+\(2\)  Certify in writing, to the applicant within 30 days of completion of construction, whether or not these standards have been met.
 
 <a id="sec-1226-d"></a>\(d\)  If upon initial submission, the city or county indicates that its plan review will not include this certification, the governing authority or owner of the clinic shall submit the plans to the Department of Health Care Access and Information, which shall review the plans for certification whether or not the clinic project meets the standards, as propounded by the office in the California Building Standards Code.
 

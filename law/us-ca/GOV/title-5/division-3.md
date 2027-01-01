@@ -5663,9 +5663,9 @@ Arguments shall not exceed 300 words in length and shall be filed with the elect
 
 In selecting the arguments, the elections official shall give preference and priority in the order named to the following arguments:
 
-<a id="sec-57145-b-1"></a>(1) The legislative body of an affected agency or any authorized member or members of the legislative body.
+(1) The legislative body of an affected agency or any authorized member or members of the legislative body.
 
-<a id="sec-57145-b-2"></a>(2) Individual voters or association of citizens or a combination of voters and associations.
+(2) Individual voters or association of citizens or a combination of voters and associations.
 
 <p class="history">Amended by Stats. 2000, Ch. 761, Sec. 264.   Effective January 1, 2001.</p>
 
@@ -5705,15 +5705,15 @@ In selecting the arguments, the elections official shall give preference and pri
 
 The ballot pamphlet shall contain all of the following information in the order prescribed:
 
-<a id="sec-57148-a-1"></a>(1) The impartial analysis of the proposition prepared by the commission.
+(1) The impartial analysis of the proposition prepared by the commission.
 
-<a id="sec-57148-a-2"></a>(2) One argument for the proposal, if any.
+(2) One argument for the proposal, if any.
 
-<a id="sec-57148-a-3"></a>(3) One rebuttal to the argument for the proposal, if any.
+(3) One rebuttal to the argument for the proposal, if any.
 
-<a id="sec-57148-a-4"></a>(4) One argument against the proposal, if any.
+(4) One argument against the proposal, if any.
 
-<a id="sec-57148-a-5"></a>(5) One rebuttal to the argument against the proposal, if any.
+(5) One rebuttal to the argument against the proposal, if any.
 
 A copy of the complete text of the proposition shall be made available by the elections official, to any voter upon request.
 
@@ -5881,9 +5881,9 @@ The certificate of completion prepared and executed by the executive officer sha
 
 An effective date shall not be fixed which is either of the following:
 
-<a id="sec-57202-a-1"></a>(1) Earlier than the date of execution of the certificate of completion.
+(1) Earlier than the date of execution of the certificate of completion.
 
-<a id="sec-57202-a-2"></a>(2) Later than nine months after the date of the election in which a majority voted in favor of the change of organization or reorganization.
+(2) Later than nine months after the date of the election in which a majority voted in favor of the change of organization or reorganization.
 
 <a id="sec-57202-b"></a>(b) The change of organization or reorganization shall be complete from the date of execution of the certificate of completion and effective from the dates specified in the terms and conditions of the commission resolution, unless no effective date has been fixed in those terms and conditions.
 

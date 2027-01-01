@@ -219,9 +219,9 @@ On or before October 1, 1976, the board or council shall adopt a list and a deta
 
 The basis for such a finding is limited to either of the following:
 
-<a id="sec-51112-a-1"></a>(1) The parcel is not in fact capable of growing an average annual volume of wood fiber of at least 15 cubic feet per acre;
+(1) The parcel is not in fact capable of growing an average annual volume of wood fiber of at least 15 cubic feet per acre;
 
-<a id="sec-51112-a-2"></a>(2) The use of the parcel has changed subsequent to the lien date in 1976, and that such use no longer meets the definition of timberland, or of compatible uses as defined and as adopted by the board or council pursuant to [Section 51111][GOV 51111].
+(2) The use of the parcel has changed subsequent to the lien date in 1976, and that such use no longer meets the definition of timberland, or of compatible uses as defined and as adopted by the board or council pursuant to [Section 51111][GOV 51111].
 
 <a id="sec-51112-b"></a>(b) On or before March 1, 1977, the board or council by ordinance, after the advice of the planning commission pursuant to [Section 51110.2][GOV 51110.2], and after public hearing, shall zone as timberland production all parcels appearing on list A which are designated as “contested” pursuant to [subdivision (c) of Section 51110][GOV 51110(c)], except those parcels which it finds by a majority vote of the full body to be in the public interest to exclude from such a zone.
 

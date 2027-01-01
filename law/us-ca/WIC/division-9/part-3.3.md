@@ -1303,11 +1303,11 @@ Each health plan contracting with the department pursuant to Article 4 (commenci
 
 Subscriber contributions shall be established to encourage members to select those health plans requiring subsidy funds at or below the program average subsidy. Subscriber contribution amounts shall be established so that no subscriber receives a subsidy greater than the program average subsidy, except that:
 
-<a id="sec-15891-a-1"></a>(1) In all areas of the state, at least one plan shall be available to program participants at an average subscriber contribution of 125 percent of the standard average individual rates for comparable coverage.
+(1) In all areas of the state, at least one plan shall be available to program participants at an average subscriber contribution of 125 percent of the standard average individual rates for comparable coverage.
 
-<a id="sec-15891-a-2"></a>(2) No subscriber contribution shall be increased by more than 10 percent above 125 percent of the standard average individual rates for comparable coverage.
+(2) No subscriber contribution shall be increased by more than 10 percent above 125 percent of the standard average individual rates for comparable coverage.
 
-<a id="sec-15891-a-3"></a>(3) Subscriber contributions for participating health plans joining the program after January 1, 1997, shall be established at 125 percent of the standard average individual rates for comparable coverage for the first two benefit years the plan participates in the program.
+(3) Subscriber contributions for participating health plans joining the program after January 1, 1997, shall be established at 125 percent of the standard average individual rates for comparable coverage for the first two benefit years the plan participates in the program.
 
 <a id="sec-15891-b"></a>(b) The department shall pay program contribution amounts to participating health plans from the Major Risk Medical Insurance Fund.
 

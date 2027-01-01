@@ -1059,21 +1059,21 @@ Every officer who is guilty of willful inhumanity or oppression toward any priso
 
 In order to prove a violation of this subdivision, the prosecution shall establish that the defendant had the specific intent to remove or take the firearm by demonstrating that any of the following direct, but ineffectual, acts occurred:
 
-<a id="sec-148-d-1"></a>(1) The officer’s holster strap was unfastened by the defendant.
+(1) The officer’s holster strap was unfastened by the defendant.
 
-<a id="sec-148-d-2"></a>(2) The firearm was partially removed from the officer’s holster by the defendant.
+(2) The firearm was partially removed from the officer’s holster by the defendant.
 
-<a id="sec-148-d-3"></a>(3) The firearm safety was released by the defendant.
+(3) The firearm safety was released by the defendant.
 
-<a id="sec-148-d-4"></a>(4) An independent witness corroborates that the defendant stated that he or she intended to remove the firearm and the defendant actually touched the firearm.
+(4) An independent witness corroborates that the defendant stated that he or she intended to remove the firearm and the defendant actually touched the firearm.
 
-<a id="sec-148-d-5"></a>(5) An independent witness corroborates that the defendant actually had his or her hand on the firearm and tried to take the firearm away from the officer who was holding it.
+(5) An independent witness corroborates that the defendant actually had his or her hand on the firearm and tried to take the firearm away from the officer who was holding it.
 
-<a id="sec-148-d-6"></a>(6) The defendant’s fingerprint was found on the firearm or holster.
+(6) The defendant’s fingerprint was found on the firearm or holster.
 
-<a id="sec-148-d-7"></a>(7) Physical evidence authenticated by a scientifically verifiable procedure established that the defendant touched the firearm.
+(7) Physical evidence authenticated by a scientifically verifiable procedure established that the defendant touched the firearm.
 
-<a id="sec-148-d-8"></a>(8) In the course of any struggle, the officer’s firearm fell and the defendant attempted to pick it up.
+(8) In the course of any struggle, the officer’s firearm fell and the defendant attempted to pick it up.
 
 <a id="sec-148-e"></a>(e) A person shall not be convicted of a violation of subdivision (a) in addition to a conviction of a violation of subdivision (b), (c), or (d) when the resistance, delay, or obstruction, and the removal or taking of the weapon or firearm or attempt thereof, was committed against the same public officer, peace officer, or emergency medical technician. A person may be convicted of multiple violations of this section if more than one public officer, peace officer, or emergency medical technician are victims.
 

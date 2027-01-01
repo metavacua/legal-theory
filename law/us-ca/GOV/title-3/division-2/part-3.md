@@ -3015,13 +3015,13 @@ The county recorder may use a printed, stamped, photographically reproduced facs
 
 The seal shall:
 
-<a id="sec-27211-a-1"></a>(1) Be circular in shape;
+(1) Be circular in shape;
 
-<a id="sec-27211-a-2"></a>(2) Be not less than 1<sup>1</sup>⁄<sub>4</sub> inches and not more than 2 inches in diameter;
+(2) Be not less than 1<sup>1</sup>⁄<sub>4</sub> inches and not more than 2 inches in diameter;
 
-<a id="sec-27211-a-3"></a>(3) Have in the center any words or design adopted by the recorder;
+(3) Have in the center any words or design adopted by the recorder;
 
-<a id="sec-27211-a-4"></a>(4) Have inscribed around the central words or design, “Recorder, \_\_\_\_ County, California,” inserting therein the name of the county.
+(4) Have inscribed around the central words or design, “Recorder, \_\_\_\_ County, California,” inserting therein the name of the county.
 
 <a id="sec-27211-b"></a>(b) This section does not prohibit a recorder from continuing to use a seal of a design different than that specified in subdivision (a) if that seal has customarily been used.
 
@@ -4701,9 +4701,9 @@ Each county auditor shall certify to the Controller a list of this amount for ea
 
 For purposes of this subdivision, the average annual property tax revenue attributable to timber for a taxing agency formed subsequent to June 30, 1975, shall be calculated as follows:
 
-<a id="sec-27423-d-1"></a>(1) The average annual assessed value attributable to timber shall be the sum of the values of the tax rate areas, as determined by the assessor or the board pursuant to subdivision (a), which correspond to the new agency’s boundaries, as if that agency had actually existed during fiscal years 1972–73 to 1974–75, inclusive, and this sum shall be multiplied by
+(1) The average annual assessed value attributable to timber shall be the sum of the values of the tax rate areas, as determined by the assessor or the board pursuant to subdivision (a), which correspond to the new agency’s boundaries, as if that agency had actually existed during fiscal years 1972–73 to 1974–75, inclusive, and this sum shall be multiplied by
 
-<a id="sec-27423-d-2"></a>(2) A tax rate represented by 80 percent of the maximum tax rate the new taxing agency was authorized by the voters to levy in its first full year of operation.
+(2) A tax rate represented by 80 percent of the maximum tax rate the new taxing agency was authorized by the voters to levy in its first full year of operation.
 
 For purposes of this subdivision, the average annual property tax revenue attributable to timber for a taxing agency formed prior to June 30, 1975, which annexes territory subsequent to that date, shall have added to it the sum of the values of the tax rate areas, as determined by the assessor or the board pursuant to subdivision (a) which corresponds to the territory which was annexed, multiplied by the average total tax rate levied during fiscal years 1972–73 to 1974–75, inclusive, by the taxing agency which annexed the territory.
 
@@ -6267,13 +6267,13 @@ However, if the county financial evaluation officer cannot reach an agreement wi
 
 Failure of any such person who is not in custody to appear after proper notice for his or her financial evaluation before a county financial evaluation officer, or for this hearing, is a sufficient basis for an order directing the person to pay the full cost of his or her court-related costs as determined by the court. Proper notice to the person shall contain all of the following:
 
-<a id="sec-27755-a-1"></a>(1) That he or she has a right to a statement of such cost as soon as it is available.
+(1) That he or she has a right to a statement of such cost as soon as it is available.
 
-<a id="sec-27755-a-2"></a>(2) The person’s procedural rights under this section.
+(2) The person’s procedural rights under this section.
 
-<a id="sec-27755-a-3"></a>(3) The time limit within which the person’s appearance is required.
+(3) The time limit within which the person’s appearance is required.
 
-<a id="sec-27755-a-4"></a>(4) A warning that if the person fails to appear before the county financial evaluation officer, the county financial evaluation officer will recommend that the court order the person to pay such cost in full.
+(4) A warning that if the person fails to appear before the county financial evaluation officer, the county financial evaluation officer will recommend that the court order the person to pay such cost in full.
 
 The order to pay all or a part of such costs may be enforced in the manner provided for enforcement of money judgments generally, including any balance remaining unpaid at the end of the person’s probationary period, but may not be enforced by contempt unless otherwise provided for by law.
 

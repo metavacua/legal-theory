@@ -1211,11 +1211,11 @@ As used in this chapter, the following definitions apply:
 
 “Women business enterprise” means a business concern that is all of the following:
 
-<a id="sec-16851-k-1"></a>(1) A sole proprietorship owned by a woman; a firm or partnership, at least 51 percent of the voting stock or partnership interests of which are owned by one or more women; a subsidiary which is wholly owned by a parent corporation but only if at least 51 percent of the voting stock of the parent corporation is owned by one or more women; or a joint venture in which at least 51 percent of the joint venture’s management of the joint venture business and at least 51 percent of the joint venture’s earnings are controlled or retained by the women participants in the joint venture.
+(1) A sole proprietorship owned by a woman; a firm or partnership, at least 51 percent of the voting stock or partnership interests of which are owned by one or more women; a subsidiary which is wholly owned by a parent corporation but only if at least 51 percent of the voting stock of the parent corporation is owned by one or more women; or a joint venture in which at least 51 percent of the joint venture’s management of the joint venture business and at least 51 percent of the joint venture’s earnings are controlled or retained by the women participants in the joint venture.
 
-<a id="sec-16851-k-2"></a>(2) Management and control of daily business operations by one or more women although not necessarily the same women who are the owners of the business.
+(2) Management and control of daily business operations by one or more women although not necessarily the same women who are the owners of the business.
 
-<a id="sec-16851-k-3"></a>(3) A sole proprietorship, corporation, joint venture, or partnership with its home office located in the United States, which is not a branch or subsidiary of a foreign corporation, foreign firm, or other foreign-based business.
+(3) A sole proprietorship, corporation, joint venture, or partnership with its home office located in the United States, which is not a branch or subsidiary of a foreign corporation, foreign firm, or other foreign-based business.
 
 <a id="sec-16851-l"></a>(*l*) “Minority business enterprise” and “women business enterprise,” include an enterprise of which 50 percent is owned and controlled by one or more minorities and the other 50 percent is owned and controlled by one or more women, or, in the case of a publicly owned business, 50 percent of the stock of which is owned and controlled by one or more minorities and the other 50 percent is owned and controlled by one or more women. Any business enterprise so defined may be counted as either a minority business enterprise or a women business enterprise for purposes of meeting the participation goals, but no one such business enterprise shall be counted as meeting the participation goals in both categories.
 

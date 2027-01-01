@@ -177,17 +177,17 @@ The definitions set forth in this section shall govern the interpretation of thi
 
 Except as provided in [Section 25265][HSC 25265], no agency, other than the administering agency, that has jurisdiction over hazardous materials releases pursuant to those state and local laws, ordinances, or regulations may take action against the responsible party with respect to the hazardous materials release that was the subject of the site investigation and remedial action for which a certificate of completion is issued and the administering agency may take action against the responsible party with respect to the hazardous materials release that was the subject of the site investigation and remedial action for which a certificate of completion is issued only if the administering agency determines that one or more of the following applies:
 
-<a id="sec-25264-c-1"></a>\(1\)  Monitoring, testing, or analysis of the hazardous materials release site subsequent to the issuance of the certificate of completion indicates that the remedial action standards and objectives were not achieved or are not being maintained.
+\(1\)  Monitoring, testing, or analysis of the hazardous materials release site subsequent to the issuance of the certificate of completion indicates that the remedial action standards and objectives were not achieved or are not being maintained.
 
-<a id="sec-25264-c-2"></a>\(2\)  One or more of the conditions, restrictions, or limitations imposed on the site as part of the remedial action or certificate of completion are violated.
+\(2\)  One or more of the conditions, restrictions, or limitations imposed on the site as part of the remedial action or certificate of completion are violated.
 
-<a id="sec-25264-c-3"></a>\(3\)  Site monitoring or operation and maintenance activities that are required as part of the remedial action or certificate of completion for the site are not adequately funded or are not properly carried out.
+\(3\)  Site monitoring or operation and maintenance activities that are required as part of the remedial action or certificate of completion for the site are not adequately funded or are not properly carried out.
 
-<a id="sec-25264-c-4"></a>\(4\)  A hazardous materials release is discovered at the site that was not the subject of the site investigation and remedial action for which the certificate of completion was issued.
+\(4\)  A hazardous materials release is discovered at the site that was not the subject of the site investigation and remedial action for which the certificate of completion was issued.
 
-<a id="sec-25264-c-5"></a>\(5\)  A material change in the facts known to the administering agency at the time the certificate of completion was issued, or new facts, causes the administering agency to find that further site investigation and remedial action are required in order to prevent a significant risk to human health and safety or to the environment.
+\(5\)  A material change in the facts known to the administering agency at the time the certificate of completion was issued, or new facts, causes the administering agency to find that further site investigation and remedial action are required in order to prevent a significant risk to human health and safety or to the environment.
 
-<a id="sec-25264-c-6"></a>\(6\)  The responsible party induced the administering agency to issue the certificate of completion by fraud, negligent or intentional nondisclosure of information, or misrepresentation.
+\(6\)  The responsible party induced the administering agency to issue the certificate of completion by fraud, negligent or intentional nondisclosure of information, or misrepresentation.
 
 <a id="sec-25264-d"></a><a id="sec-25264-d-1"></a>\(d\)  (1)  Except as provided in [Section 25265][HSC 25265], the administering agency shall be the sole agency responsible for determining if any of the conditions described in paragraphs (1) to (6), inclusive, of subdivision (c) are applicable to a hazardous materials release site for which a certificate of completion has been issued pursuant to subdivision (b), and for taking any action that is deemed necessary if that determination is made. Any agency, other than the administering agency, that has information that any of those conditions applies to the hazardous materials site shall provide the administering agency with that information and the administering agency shall, within 45 calendar days of receipt of the request, do all of the following:
 

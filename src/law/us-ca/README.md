@@ -31,6 +31,7 @@ Neither being in this folder nor an effective date shows that a section is opera
 - A search that finds nothing does not show that words are absent. In the pages a label such as (a) is followed by an en space (U+2002), quotation marks are curly, and links and fractions are markup inside the text.
 - In the XML files a fraction is a `caml:Fraction` element. Joining the text alone turns "1 1/2" into "112".
 - Section numbers are text, not numbers: 1308.1 and 1308.10 are different sections.
+- To convert a page with pandoc, read it with `pandoc -f markdown`. The `gfm` reader drops history lines, tables and some paragraphs of the law without a message.
 
 ## Arrangement
 

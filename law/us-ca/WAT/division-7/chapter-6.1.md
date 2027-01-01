@@ -83,11 +83,11 @@ As used in this chapter, and for purposes of this chapter, as used in the State 
 
 Groundwater recharge facilities may include any of the following:
 
-<a id="sec-13452-f-1"></a>(1) Instream facilities for regulation of water levels, but not regulation of streamflow by storage to accomplish diversion from the waterway.
+(1) Instream facilities for regulation of water levels, but not regulation of streamflow by storage to accomplish diversion from the waterway.
 
-<a id="sec-13452-f-2"></a>(2) Agency-owned facilities for extraction.
+(2) Agency-owned facilities for extraction.
 
-<a id="sec-13452-f-3"></a>(3) Conveyance facilities to the recharge site, including devices for flow regulation and measurement of recharge waters.
+(3) Conveyance facilities to the recharge site, including devices for flow regulation and measurement of recharge waters.
 
 Any part or all of the project facilities, including the land under the facilities, may consist of the separable features, or an appropriate share of multipurpose features, of a larger system, or both.
 

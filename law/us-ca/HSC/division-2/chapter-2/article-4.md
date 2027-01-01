@@ -21,15 +21,15 @@ source: ../../../../../src/law/us-ca/SOURCE.txt
 
 In determining the punishment to be imposed upon a conviction under this subdivision, the court shall consider all relevant facts, including, but not limited to, the following:
 
-<a id="sec-1290-c-1"></a>\(1\)  Whether the violation exposed the patient to the risk of death or serious physical harm.
+\(1\)  Whether the violation exposed the patient to the risk of death or serious physical harm.
 
-<a id="sec-1290-c-2"></a>\(2\)  Whether the violation had a direct or immediate relationship to the health, safety, or security of the patient.
+\(2\)  Whether the violation had a direct or immediate relationship to the health, safety, or security of the patient.
 
-<a id="sec-1290-c-3"></a>\(3\)  Evidence, if any, of willfulness.
+\(3\)  Evidence, if any, of willfulness.
 
-<a id="sec-1290-c-4"></a>\(4\)  The number of repeated violations.
+\(4\)  The number of repeated violations.
 
-<a id="sec-1290-c-5"></a>\(5\)  The presence or absence of good faith efforts by the defendant to prevent the violation.
+\(5\)  The presence or absence of good faith efforts by the defendant to prevent the violation.
 
 <a id="sec-1290-d"></a>\(d\)  For the purposes of this section, “willfully” or “willful” means the person doing an act or omitting to do an act intends the act or omission, and knows the relevant circumstances connected therewith.
 

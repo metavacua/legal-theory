@@ -2063,13 +2063,13 @@ The bonds provided for in this article are required for each handler and apply t
 
 The minimum amount of the bond shall be as follows:
 
-<a id="sec-62182-a-1"></a>(1) Five thousand dollars (\$5,000) for any handler that purchases an average daily quantity of less than 1,000 gallons.
+(1) Five thousand dollars (\$5,000) for any handler that purchases an average daily quantity of less than 1,000 gallons.
 
-<a id="sec-62182-a-2"></a>(2) Ten thousand dollars (\$10,000) for any handler that purchases an average daily quantity of at least 1,000 gallons but less than 4,000 gallons.
+(2) Ten thousand dollars (\$10,000) for any handler that purchases an average daily quantity of at least 1,000 gallons but less than 4,000 gallons.
 
-<a id="sec-62182-a-3"></a>(3) Fifteen thousand dollars (\$15,000) for any handler that purchases an average daily quantity of at least 4,000 gallons but less than 8,000 gallons.
+(3) Fifteen thousand dollars (\$15,000) for any handler that purchases an average daily quantity of at least 4,000 gallons but less than 8,000 gallons.
 
-<a id="sec-62182-a-4"></a>(4) Twenty thousand dollars (\$20,000) for any handler that purchases an average daily quantity of 8,000 gallons or more.
+(4) Twenty thousand dollars (\$20,000) for any handler that purchases an average daily quantity of 8,000 gallons or more.
 
 <a id="sec-62182-b"></a>(b) Every handler that operates more than one plant within the state, before purchasing any market milk from a producer, shall execute and deliver to the secretary a surety bond, executed by the applicant as principal and by a surety company qualified and authorized to do business in this state as surety. The bond shall be a single bond covering all plants within the state and shall be in an amount determined by multiplying twenty thousand dollars (\$20,000) by the number of plants operated by the handler in the state.
 

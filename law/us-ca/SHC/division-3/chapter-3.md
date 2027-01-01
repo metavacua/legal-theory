@@ -159,17 +159,17 @@ Notwithstanding [Section 13340][GOV 13340] of the Government Code, in addition t
 
 The amount of apportionment to each county, including a city and county, during a fiscal year shall be calculated as follows:
 
-<a id="sec-2105-a-1"></a>(1) One million dollars (\$1,000,000) for apportionment to all counties, including a city and county, in proportion to each county’s receipts during the prior fiscal year under Sections 2104 and 2106.
+(1) One million dollars (\$1,000,000) for apportionment to all counties, including a city and county, in proportion to each county’s receipts during the prior fiscal year under Sections 2104 and 2106.
 
-<a id="sec-2105-a-2"></a>(2) One million dollars (\$1,000,000) for apportionment to all counties, including a city and county, as follows:
+(2) One million dollars (\$1,000,000) for apportionment to all counties, including a city and county, as follows:
 
-<a id="sec-2105-a-2-A"></a>(A) Seventy-five percent in the proportion that the number of fee-paid and exempt vehicles which are registered in the county bears to the number of fee-paid and exempt vehicles registered in the state.
+(A) Seventy-five percent in the proportion that the number of fee-paid and exempt vehicles which are registered in the county bears to the number of fee-paid and exempt vehicles registered in the state.
 
-<a id="sec-2105-a-2-B"></a>(B) Twenty-five percent in the proportion that the number of miles of maintained county roads in the county bears to the miles of maintained county roads in the state.
+(B) Twenty-five percent in the proportion that the number of miles of maintained county roads in the county bears to the miles of maintained county roads in the state.
 
-<a id="sec-2105-a-3"></a>(3) For each county, determine its factor which is the higher amount calculated pursuant to paragraph (1) or (2) divided by the sum of the higher amounts for all of the counties.
+(3) For each county, determine its factor which is the higher amount calculated pursuant to paragraph (1) or (2) divided by the sum of the higher amounts for all of the counties.
 
-<a id="sec-2105-a-4"></a>(4) The amount to be apportioned to each county is equal to its factor multiplied by the amount available for apportionment.
+(4) The amount to be apportioned to each county is equal to its factor multiplied by the amount available for apportionment.
 
 <a id="sec-2105-b"></a>(b) A sum equal to 5.8 percent of the per gallon tax under [Section 7360][RTC 7360] of the Revenue and Taxation Code, 11.5 percent of any per gallon tax in excess of nine cents (\$0.09) per gallon under Sections 8651, 8651.5, and 8651.6 of the Revenue and Taxation Code, and 6.5 percent of the per gallon tax under Sections 60050 and 60115 of the Revenue and Taxation Code, shall be apportioned to cities, including a city and county, in the proportion that the total population of the city bears to the total population of all the cities in the state.
 

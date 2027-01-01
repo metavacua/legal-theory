@@ -345,23 +345,23 @@ A public agency shall not do any of the following:
 
 The rules and regulations may include provisions for all of the following:
 
-<a id="sec-3507-a-1"></a>(1) Verifying that an organization does in fact represent employees of the public agency.
+(1) Verifying that an organization does in fact represent employees of the public agency.
 
-<a id="sec-3507-a-2"></a>(2) Verifying the official status of employee organization officers and representatives.
+(2) Verifying the official status of employee organization officers and representatives.
 
-<a id="sec-3507-a-3"></a>(3) Recognition of employee organizations.
+(3) Recognition of employee organizations.
 
-<a id="sec-3507-a-4"></a>(4) Exclusive recognition of employee organizations formally recognized pursuant to a vote of the employees of the agency or an appropriate unit thereof, subject to the right of an employee to represent himself or herself as provided in [Section 3502][GOV 3502].
+(4) Exclusive recognition of employee organizations formally recognized pursuant to a vote of the employees of the agency or an appropriate unit thereof, subject to the right of an employee to represent himself or herself as provided in [Section 3502][GOV 3502].
 
-<a id="sec-3507-a-5"></a>(5) Additional procedures for the resolution of disputes involving wages, hours and other terms and conditions of employment.
+(5) Additional procedures for the resolution of disputes involving wages, hours and other terms and conditions of employment.
 
-<a id="sec-3507-a-6"></a>(6) Access of employee organization officers and representatives to work locations.
+(6) Access of employee organization officers and representatives to work locations.
 
-<a id="sec-3507-a-7"></a>(7) Use of official bulletin boards and other means of communication by employee organizations.
+(7) Use of official bulletin boards and other means of communication by employee organizations.
 
-<a id="sec-3507-a-8"></a>(8) Furnishing nonconfidential information pertaining to employment relations to employee organizations.
+(8) Furnishing nonconfidential information pertaining to employment relations to employee organizations.
 
-<a id="sec-3507-a-9"></a>(9) Any other matters that are necessary to carry out the purposes of this chapter.
+(9) Any other matters that are necessary to carry out the purposes of this chapter.
 
 <a id="sec-3507-b"></a>(b) Exclusive recognition of employee organizations formally recognized as majority representatives pursuant to a vote of the employees may be revoked by a majority vote of the employees only after a period of not less than 12 months following the date of recognition.
 

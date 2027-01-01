@@ -60,6 +60,16 @@ def main(archive, out, downloaded, codes):
         with open(os.path.join(out, t), 'rb') as f:
             if f.read() != z.read(t):
                 raise SystemExit('%s is from another archive: copy every code again, or none' % t)
+    # Everything is read and checked before anything is written, so that a code or a
+    # file missing from the archive changes nothing. A run stopped while writing leaves files lock.tsv does not match:
+    # run it again.
+    copies = []
+    for code in codes:
+        rows = [r for r in table if r[pubinfo.S_CODE] == code and r[pubinfo.S_ACTIVE] == 'Y']
+        if not rows:
+            raise SystemExit('no active sections for ' + code)
+        names = file_names(rows)
+        copies.append((code, [(r, code + '/' + names[r[pubinfo.S_ID]], z.read(r[pubinfo.S_LOB])) for r in rows]))
     os.makedirs(out, exist_ok=True)
     digest = {}
     for t in pubinfo.TABLES:
@@ -68,18 +78,12 @@ def main(archive, out, downloaded, codes):
             f.write(data)
         digest[t] = (hashlib.sha256(data).hexdigest(), '%04d-%02d-%02d %02d:%02d' % z.getinfo(t).date_time[:5])
     new = []
-    for code in codes:
-        rows = [r for r in table if r[pubinfo.S_CODE] == code and r[pubinfo.S_ACTIVE] == 'Y']
-        if not rows:
-            raise SystemExit('no active sections for ' + code)
-        names = file_names(rows)
+    for code, sections in copies:
         d = os.path.join(out, code)
         os.makedirs(d, exist_ok=True)
         for old in os.listdir(d):
             os.remove(os.path.join(d, old))
-        for r in rows:
-            data = z.read(r[pubinfo.S_LOB])
-            name = code + '/' + names[r[pubinfo.S_ID]]
+        for r, name, data in sections:
             with open(os.path.join(out, name), 'wb') as f:
                 f.write(data)
             new.append({'file': name, 'sha256': hashlib.sha256(data).hexdigest(), 'code': code,

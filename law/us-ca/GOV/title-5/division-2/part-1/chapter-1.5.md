@@ -259,23 +259,23 @@ A reimbursement agreement shall contain both of the following provisions:
 
 The warrants issued pursuant to this subdivision shall include all of the following provisions:
 
-<a id="sec-53190.5-b-1"></a>(1) A designation of the place at which the warrant shall be paid.
+(1) A designation of the place at which the warrant shall be paid.
 
-<a id="sec-53190.5-b-2"></a>(2) The source of revenue securing the warrant.
+(2) The source of revenue securing the warrant.
 
-<a id="sec-53190.5-b-3"></a>(3) The issuance and expiration date of the warrant.
+(3) The issuance and expiration date of the warrant.
 
-<a id="sec-53190.5-b-4"></a>(4) A specification that the warrant is a negotiable instrument.
+(4) A specification that the warrant is a negotiable instrument.
 
-<a id="sec-53190.5-b-5"></a>(5) The schedule of payments to the investor, including the date of the first payment, the number of payments, and the frequency of payments.
+(5) The schedule of payments to the investor, including the date of the first payment, the number of payments, and the frequency of payments.
 
-<a id="sec-53190.5-b-6"></a>(6) The purpose for which the warrant is issued.
+(6) The purpose for which the warrant is issued.
 
-<a id="sec-53190.5-b-7"></a>(7) The maximum principal amount of the warrant.
+(7) The maximum principal amount of the warrant.
 
-<a id="sec-53190.5-b-8"></a>(8) The rate of interest payable upon the warrant. The interest rate shall not exceed the maximum rate permitted by [Section 53531][GOV 53531] or any other applicable provision of law.
+(8) The rate of interest payable upon the warrant. The interest rate shall not exceed the maximum rate permitted by [Section 53531][GOV 53531] or any other applicable provision of law.
 
-<a id="sec-53190.5-b-9"></a>(9) A statement of findings that, in the opinion of the legislative body, the interest paid on the warrant to the investor is excluded from income in determining the investor’s federal income tax liability.
+(9) A statement of findings that, in the opinion of the legislative body, the interest paid on the warrant to the investor is excluded from income in determining the investor’s federal income tax liability.
 
 <p class="history">Added by Stats. 1986, Ch. 1512, Sec. 1.</p>
 

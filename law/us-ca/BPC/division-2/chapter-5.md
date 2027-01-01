@@ -1143,19 +1143,19 @@ Any medical school or approved acupuncture school conducting research into acupu
 
 As used in this subdivision, “informed consent” means the authorization given by the patient for treatment with DMSO after each of the following conditions have been satisfied:
 
-<a id="sec-2078-c-1"></a>(1) The patient is informed verbally, in nontechnical terms, about all of the following:
+(1) The patient is informed verbally, in nontechnical terms, about all of the following:
 
-<a id="sec-2078-c-1-A"></a>(A) A description of treatment procedures to be used in administering DMSO.
+(A) A description of treatment procedures to be used in administering DMSO.
 
-<a id="sec-2078-c-1-B"></a>(B) A description of any attendant discomfort and risks to the patient that can be reasonably expected from treatment with DMSO.
+(B) A description of any attendant discomfort and risks to the patient that can be reasonably expected from treatment with DMSO.
 
-<a id="sec-2078-c-1-C"></a>(C) An explanation of any benefits to the patient that can be reasonably expected.
+(C) An explanation of any benefits to the patient that can be reasonably expected.
 
-<a id="sec-2078-c-1-D"></a>(D) An explanation of any appropriate alternative procedures, drugs, or devices that might be advantageous to the patient, and their relative risks and benefits.
+(D) An explanation of any appropriate alternative procedures, drugs, or devices that might be advantageous to the patient, and their relative risks and benefits.
 
-<a id="sec-2078-c-1-E"></a>(E) An offer to answer any inquiries concerning the treatment of the procedures involved.
+(E) An offer to answer any inquiries concerning the treatment of the procedures involved.
 
-<a id="sec-2078-c-2"></a>(2) The patient signs and dates a written consent form acknowledging that disclosure has been given pursuant to paragraph (1), and acknowledging consent to treatment with DMSO pursuant to this section. The patient shall be provided with a copy of the signed and dated form.
+(2) The patient signs and dates a written consent form acknowledging that disclosure has been given pursuant to paragraph (1), and acknowledging consent to treatment with DMSO pursuant to this section. The patient shall be provided with a copy of the signed and dated form.
 
 <a id="sec-2078-d"></a>(d) An organized health care system may require that the administration of DMSO within the organized health care system be performed pursuant to standardized procedures developed by the organized health care system through collaboration among administrators and health professionals.
 

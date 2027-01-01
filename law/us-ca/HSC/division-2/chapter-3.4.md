@@ -1963,17 +1963,17 @@ If a licensee or facility is required by law to deny employment or to terminate 
 
 Each child care advocate shall have knowledge of state child care laws, regulations, and programs. The child care advocate’s duties shall include, but not be limited to, all of the following:
 
-<a id="sec-1596.872b-a-1"></a>\(1\)  Providing information to the general public and parents on child care licensing standards and regulations.
+\(1\)  Providing information to the general public and parents on child care licensing standards and regulations.
 
-<a id="sec-1596.872b-a-2"></a>\(2\)  Serving as a liaison to local business, community, law enforcement, labor, and education groups, as well as child care providers and consumers, for the purpose of providing information about licensing standards and regulations.
+\(2\)  Serving as a liaison to local business, community, law enforcement, labor, and education groups, as well as child care providers and consumers, for the purpose of providing information about licensing standards and regulations.
 
-<a id="sec-1596.872b-a-3"></a>\(3\)  Disseminating information on the state’s licensing role and activities, child care resource and referral agencies, and other child care programs.
+\(3\)  Disseminating information on the state’s licensing role and activities, child care resource and referral agencies, and other child care programs.
 
-<a id="sec-1596.872b-a-4"></a>\(4\)  Acting as a liaison to child care resource and referral agencies to provide current information on licensing regulations, procedures, violations, revocations, and activities.
+\(4\)  Acting as a liaison to child care resource and referral agencies to provide current information on licensing regulations, procedures, violations, revocations, and activities.
 
-<a id="sec-1596.872b-a-5"></a>\(5\)  Evaluating and seeking to resolve complaints and concerns communicated on behalf of children served by a child day care facility. Complaints shall be handled in an objective manner to ascertain the pertinent facts. The child care advocate may refer any complaint to the appropriate state or local government agency.
+\(5\)  Evaluating and seeking to resolve complaints and concerns communicated on behalf of children served by a child day care facility. Complaints shall be handled in an objective manner to ascertain the pertinent facts. The child care advocate may refer any complaint to the appropriate state or local government agency.
 
-<a id="sec-1596.872b-a-6"></a>\(6\)  Seeking to mediate disputes between the department and child care licensees, where licensees allege misapplication of licensing regulations and have exercised any initial appeal rights as specified in [Section 1596.842][HSC 1596.842].
+\(6\)  Seeking to mediate disputes between the department and child care licensees, where licensees allege misapplication of licensing regulations and have exercised any initial appeal rights as specified in [Section 1596.842][HSC 1596.842].
 
 <a id="sec-1596.872b-b"></a>\(b\)  The child care advocate shall have access to child day care facilities and shall have the authority to speak with children and staff.
 

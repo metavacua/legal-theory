@@ -63,19 +63,19 @@ As the pupil develops English language skills, the amount of instruction offered
 
 This instruction shall include all of the following:
 
-<a id="sec-52163-b-1"></a>(1) Daily instruction in English language development that shall include:
+(1) Daily instruction in English language development that shall include:
 
-<a id="sec-52163-b-1-A"></a>(A) Listening and speaking skills.
+(A) Listening and speaking skills.
 
-<a id="sec-52163-b-1-B"></a>(B) Reading and writing skills; formal instruction in reading and writing of English shall be introduced when appropriate criteria are met.
+(B) Reading and writing skills; formal instruction in reading and writing of English shall be introduced when appropriate criteria are met.
 
-<a id="sec-52163-b-2"></a>(2) Language development in the pupil’s primary language, including oral and literacy skills.
+(2) Language development in the pupil’s primary language, including oral and literacy skills.
 
-<a id="sec-52163-b-3"></a>(3) Reading in the pupil’s primary language.
+(3) Reading in the pupil’s primary language.
 
-<a id="sec-52163-b-4"></a>(4) Selected subjects taught in the pupil’s primary language.
+(4) Selected subjects taught in the pupil’s primary language.
 
-<a id="sec-52163-b-5"></a>(5) Development of an understanding of the history and culture of California and the United States, as well as an understanding of customs and values of the cultures associated with the languages being taught.
+(5) Development of an understanding of the history and culture of California and the United States, as well as an understanding of customs and values of the cultures associated with the languages being taught.
 
 <a id="sec-52163-c"></a><a id="sec-52163-c-1"></a>(c) (1) “Experimental bilingual programs” are:
 

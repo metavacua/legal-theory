@@ -327,11 +327,11 @@ A district may construct works across or along any street or public highway, or 
 
 Any resolution adopted pursuant to this subdivision shall contain findings concerning:
 
-<a id="sec-12808.5-c-1"></a>(1) The consistency of the proposed facilities with the local agency’s general plan and applicable redevelopment and specific plans.
+(1) The consistency of the proposed facilities with the local agency’s general plan and applicable redevelopment and specific plans.
 
-<a id="sec-12808.5-c-2"></a>(2) Whether there are feasible alternatives to the proposal.
+(2) Whether there are feasible alternatives to the proposal.
 
-<a id="sec-12808.5-c-3"></a>(3) Such other factors related to the public health, safety and welfare as are included within the ordinance adopted by the local agency pursuant to subdivision (e) of this section.
+(3) Such other factors related to the public health, safety and welfare as are included within the ordinance adopted by the local agency pursuant to subdivision (e) of this section.
 
 Failure of a legislative body to render a decision within 60 days shall be deemed to constitute an approval of the proposed facilities.
 

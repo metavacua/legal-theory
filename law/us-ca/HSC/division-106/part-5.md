@@ -1433,67 +1433,67 @@ ICOC Membership; Appointments; Terms of Office
 
 The ICOC shall have 35 members, appointed as follows:
 
-<a id="sec-125290.20-a-1"></a>(1) The Chancellors of the University of California at San Francisco, Davis, San Diego, Los Angeles, Irvine, and Riverside shall each appoint an executive officer from his or her campus. In addition, the Chancellor of the University of California at San Francisco (UCSF) shall also appoint a faculty member, physician/scientist, researcher, or executive officer from the UCSF Fresno/Clovis campus to promote geographic diversity and access.
+(1) The Chancellors of the University of California at San Francisco, Davis, San Diego, Los Angeles, Irvine, and Riverside shall each appoint an executive officer from his or her campus. In addition, the Chancellor of the University of California at San Francisco (UCSF) shall also appoint a faculty member, physician/scientist, researcher, or executive officer from the UCSF Fresno/Clovis campus to promote geographic diversity and access.
 
-<a id="sec-125290.20-a-2"></a>(2) The Governor, the Lieutenant Governor, the Treasurer, and the Controller shall each appoint an executive officer from the following three categories:
+(2) The Governor, the Lieutenant Governor, the Treasurer, and the Controller shall each appoint an executive officer from the following three categories:
 
-<a id="sec-125290.20-a-2-A"></a>(A) A California university, excluding the seven campuses of the University of California described in paragraph (1), that has demonstrated success and leadership in stem cell research, other vital research opportunities, therapy development, or therapy delivery, and that has:
+(A) A California university, excluding the seven campuses of the University of California described in paragraph (1), that has demonstrated success and leadership in stem cell research, other vital research opportunities, therapy development, or therapy delivery, and that has:
 
-<a id="sec-125290.20-a-2-A-i"></a>(i) A nationally ranked research hospital and medical school; this criteria will apply to only two of the four appointments.
+(i) A nationally ranked research hospital and medical school; this criteria will apply to only two of the four appointments.
 
-<a id="sec-125290.20-a-2-A-ii"></a>(ii) A recent proven history of administering scientific and/or medical research grants and contracts in an average annual range exceeding one hundred million dollars (\$100,000,000).
+(ii) A recent proven history of administering scientific and/or medical research grants and contracts in an average annual range exceeding one hundred million dollars (\$100,000,000).
 
-<a id="sec-125290.20-a-2-A-iii"></a>(iii) A ranking, within the past five years, in the top 10 United States universities with the highest number of life science patents or that has research or clinical faculty who are members of the National Academy of Sciences.
+(iii) A ranking, within the past five years, in the top 10 United States universities with the highest number of life science patents or that has research or clinical faculty who are members of the National Academy of Sciences.
 
-<a id="sec-125290.20-a-2-A-iv"></a>(iv) For purposes of this category, the Governor may appoint an executive officer from the California State University system who has an advanced degree in biological sciences.
+(iv) For purposes of this category, the Governor may appoint an executive officer from the California State University system who has an advanced degree in biological sciences.
 
-<a id="sec-125290.20-a-2-B"></a>(B) A California nonprofit academic and research institution that is not a part of the University of California, that has demonstrated success and leadership in stem cell research, other vital research opportunities, therapy development, or therapy delivery and that has:
+(B) A California nonprofit academic and research institution that is not a part of the University of California, that has demonstrated success and leadership in stem cell research, other vital research opportunities, therapy development, or therapy delivery and that has:
 
-<a id="sec-125290.20-a-2-B-i"></a>(i) A nationally ranked research hospital or that has research or clinical faculty who are members of the National Academy of Sciences.
+(i) A nationally ranked research hospital or that has research or clinical faculty who are members of the National Academy of Sciences.
 
-<a id="sec-125290.20-a-2-B-ii"></a>(ii) A proven history in the last five years of managing a research budget in the life sciences exceeding twenty million dollars (\$20,000,000) annually.
+(ii) A proven history in the last five years of managing a research budget in the life sciences exceeding twenty million dollars (\$20,000,000) annually.
 
-<a id="sec-125290.20-a-2-C"></a>(C) A California life science commercial entity that is not actively engaged in researching or developing therapies or therapy delivery with pluripotent or progenitor stem cells or genetic medical treatments that has a background in implementing or developing experimental medical therapies, including conducting human clinical trials, and that has not been awarded, or applied for, funding by the institute at the time of appointment. A board member of that entity who generally meets the same qualifications may be appointed in lieu of an executive officer.
+(C) A California life science commercial entity that is not actively engaged in researching or developing therapies or therapy delivery with pluripotent or progenitor stem cells or genetic medical treatments that has a background in implementing or developing experimental medical therapies, including conducting human clinical trials, and that has not been awarded, or applied for, funding by the institute at the time of appointment. A board member of that entity who generally meets the same qualifications may be appointed in lieu of an executive officer.
 
-<a id="sec-125290.20-a-2-D"></a>(D) Only one member shall be appointed from a single university, institution, or entity for the purposes of paragraph (2). The executive officer of a California university, a nonprofit research institution or life science commercial entity who is appointed as a member, may from time to time delegate those duties to an executive officer of the entity or to the dean of the medical school, if applicable.
+(D) Only one member shall be appointed from a single university, institution, or entity for the purposes of paragraph (2). The executive officer of a California university, a nonprofit research institution or life science commercial entity who is appointed as a member, may from time to time delegate those duties to an executive officer of the entity or to the dean of the medical school, if applicable.
 
-<a id="sec-125290.20-a-3"></a>(3) The Governor, the Lieutenant Governor, the Treasurer, and the Controller shall appoint members from among California representatives of California regional, state, or national disease advocacy groups, as follows:
+(3) The Governor, the Lieutenant Governor, the Treasurer, and the Controller shall appoint members from among California representatives of California regional, state, or national disease advocacy groups, as follows:
 
-<a id="sec-125290.20-a-3-A"></a>(A) The Governor shall appoint three members, one from each of the following disease advocacy groups: spinal cord injury; Alzheimer’s disease; and mental health conditions.
+(A) The Governor shall appoint three members, one from each of the following disease advocacy groups: spinal cord injury; Alzheimer’s disease; and mental health conditions.
 
-<a id="sec-125290.20-a-3-B"></a>(B) The Lieutenant Governor shall appoint three members, one from each of the following disease advocacy groups: type II diabetes; multiple sclerosis or amyotrophic lateral sclerosis; and mental health conditions.
+(B) The Lieutenant Governor shall appoint three members, one from each of the following disease advocacy groups: type II diabetes; multiple sclerosis or amyotrophic lateral sclerosis; and mental health conditions.
 
-<a id="sec-125290.20-a-3-C"></a>(C) The Treasurer shall appoint two members, one from each of the following disease groups: type I diabetes and heart disease.
+(C) The Treasurer shall appoint two members, one from each of the following disease groups: type I diabetes and heart disease.
 
-<a id="sec-125290.20-a-3-D"></a>(D) The Controller shall appoint two members, one from each of the following disease groups: cancer and Parkinson’s disease.
+(D) The Controller shall appoint two members, one from each of the following disease groups: cancer and Parkinson’s disease.
 
-<a id="sec-125290.20-a-4"></a>(4) The Speaker of the Assembly shall appoint a member from among California representatives of a California regional, state, or national mental health disease or mental health conditions advocacy group.
+(4) The Speaker of the Assembly shall appoint a member from among California representatives of a California regional, state, or national mental health disease or mental health conditions advocacy group.
 
-<a id="sec-125290.20-a-5"></a>(5) The President pro Tempore of the Senate shall appoint a member from among California representatives of a California regional, state, or national HIV/AIDS disease advocacy group.
+(5) The President pro Tempore of the Senate shall appoint a member from among California representatives of a California regional, state, or national HIV/AIDS disease advocacy group.
 
-<a id="sec-125290.20-a-6"></a>(6) The Treasurer and Controller shall each appoint a nurse with experience in clinical trial management or stem cell or genetic therapy delivery.
+(6) The Treasurer and Controller shall each appoint a nurse with experience in clinical trial management or stem cell or genetic therapy delivery.
 
-<a id="sec-125290.20-a-7"></a>(7) A chairperson and vice chairperson who shall be elected by the ICOC members. Each constitutional officer shall nominate a candidate for chairperson and another candidate for vice chairperson. The chairperson and vice chairperson shall each be elected for a term of six years. The chairperson and vice chairperson of ICOC shall be full- or part-time employees of the institute and shall meet the following criteria:
+(7) A chairperson and vice chairperson who shall be elected by the ICOC members. Each constitutional officer shall nominate a candidate for chairperson and another candidate for vice chairperson. The chairperson and vice chairperson shall each be elected for a term of six years. The chairperson and vice chairperson of ICOC shall be full- or part-time employees of the institute and shall meet the following criteria:
 
-<a id="sec-125290.20-a-7-A"></a>(A) Mandatory Chairperson Criteria
+(A) Mandatory Chairperson Criteria
 
-<a id="sec-125290.20-a-7-A-i"></a>(i) Documented history in successful stem cell research or other vital research opportunity in therapy development or therapy delivery advocacy.
+(i) Documented history in successful stem cell research or other vital research opportunity in therapy development or therapy delivery advocacy.
 
-<a id="sec-125290.20-a-7-A-ii"></a>(ii) Experience with state and federal legislative processes that must include some experience with medical legislative approvals of standards and/or funding.
+(ii) Experience with state and federal legislative processes that must include some experience with medical legislative approvals of standards and/or funding.
 
-<a id="sec-125290.20-a-7-A-iii"></a>(iii) Qualified for appointment pursuant to paragraph (3), (4), or (5) of subdivision (a).
+(iii) Qualified for appointment pursuant to paragraph (3), (4), or (5) of subdivision (a).
 
-<a id="sec-125290.20-a-7-A-iv"></a>(iv) Cannot be concurrently employed by or on leave from any prospective grant or loan recipient institutions in California.
+(iv) Cannot be concurrently employed by or on leave from any prospective grant or loan recipient institutions in California.
 
-<a id="sec-125290.20-a-7-B"></a>(B) Additional Criteria for Consideration:
+(B) Additional Criteria for Consideration:
 
-<a id="sec-125290.20-a-7-B-i"></a>(i) Experience with governmental agencies or institutions (either executive or board position).
+(i) Experience with governmental agencies or institutions (either executive or board position).
 
-<a id="sec-125290.20-a-7-B-ii"></a>(ii) Experience with the process of establishing government standards and procedures.
+(ii) Experience with the process of establishing government standards and procedures.
 
-<a id="sec-125290.20-a-7-B-iii"></a>(iii) Legal experience with the legal review of proper governmental authority for the exercise of government agency or government institutional powers.
+(iii) Legal experience with the legal review of proper governmental authority for the exercise of government agency or government institutional powers.
 
-<a id="sec-125290.20-a-7-B-iv"></a>(iv) Direct knowledge and experience in bond financing.
+(iv) Direct knowledge and experience in bond financing.
 
 The vice chairperson shall satisfy clauses (i), (iii), and (iv) of subparagraph (A). The vice chairperson shall be selected from among individuals who have attributes and experience complementary to those of the chairperson, preferably covering the criteria not represented by the chairperson’s credentials and experience.
 
@@ -1983,27 +1983,27 @@ Scientific and Medical Accountability Standards Working Group
 
 The Scientific and Medical Accountability Standards Working Group shall have 19 members as follows:
 
-<a id="sec-125290.55-a-1"></a>(1) Five ICOC members from the 10 groups that focus on disease-specific areas described in paragraphs (3), (4), and (5) of [subdivision (a) of Section 125290.20][HSC 125290.20(a)] or from the members appointed pursuant to [paragraph (6) of subdivision (a) of Section 125290.20][HSC 125290.20(a)(6)].
+(1) Five ICOC members from the 10 groups that focus on disease-specific areas described in paragraphs (3), (4), and (5) of [subdivision (a) of Section 125290.20][HSC 125290.20(a)] or from the members appointed pursuant to [paragraph (6) of subdivision (a) of Section 125290.20][HSC 125290.20].
 
-<a id="sec-125290.55-a-2"></a>(2) Nine scientists and clinicians nationally recognized in the field of pluripotent and progenitor cell research.
+(2) Nine scientists and clinicians nationally recognized in the field of pluripotent and progenitor cell research.
 
-<a id="sec-125290.55-a-3"></a>(3) Four medical ethicists.
+(3) Four medical ethicists.
 
-<a id="sec-125290.55-a-4"></a>(4) The Chairperson of the ICOC.
+(4) The Chairperson of the ICOC.
 
 <a id="sec-125290.55-b"></a>(b) Functions
 
 The Scientific and Medical Accountability Standards Working Group shall have the following functions:
 
-<a id="sec-125290.55-b-1"></a>(1) To recommend to the ICOC scientific, medical, and ethical standards.
+(1) To recommend to the ICOC scientific, medical, and ethical standards.
 
-<a id="sec-125290.55-b-2"></a>(2) To recommend to the ICOC standards for all medical, socioeconomic, and financial aspects of clinical trials and therapy delivery to patients, including, among others, standards for safe and ethical procedures for obtaining materials and cells for research and clinical efforts for the appropriate treatment of human subjects in medical research consistent with [paragraph (2) of subdivision (b) of Section 125290.35][HSC 125290.35(b)(2)], and to ensure compliance with patient privacy laws.
+(2) To recommend to the ICOC standards for all medical, socioeconomic, and financial aspects of clinical trials and therapy delivery to patients, including, among others, standards for safe and ethical procedures for obtaining materials and cells for research and clinical efforts for the appropriate treatment of human subjects in medical research consistent with [paragraph (2) of subdivision (b) of Section 125290.35][HSC 125290.35(b)(2)], and to ensure compliance with patient privacy laws.
 
-<a id="sec-125290.55-b-3"></a>(3) To recommend to the ICOC modification of the standards described in paragraphs (1) and (2) as needed.
+(3) To recommend to the ICOC modification of the standards described in paragraphs (1) and (2) as needed.
 
-<a id="sec-125290.55-b-4"></a>(4) To make recommendations to the ICOC on the oversight of funded research to ensure compliance with the standards described in paragraphs (1) and (2).
+(4) To make recommendations to the ICOC on the oversight of funded research to ensure compliance with the standards described in paragraphs (1) and (2).
 
-<a id="sec-125290.55-b-5"></a>(5) To advise the ICOC, the Scientific and Medical Research Funding Working Group, and the Scientific and Medical Research Facilities Working Group, on an ongoing basis, on relevant ethical and regulatory issues.
+(5) To advise the ICOC, the Scientific and Medical Research Funding Working Group, and the Scientific and Medical Research Facilities Working Group, on an ongoing basis, on relevant ethical and regulatory issues.
 
 <p class="history">Amended November 3, 2020, by initiative Proposition 14, Sec. 15.   Effective on December 16, 2020.   Note: This section was added on Nov. 2, 2004, by initiative Prop. 71.</p>
 
@@ -2017,29 +2017,29 @@ Scientific and Medical Research Funding Working Group
 
 The Scientific and Medical Research Funding Working Group shall have at least 23 members as follows:
 
-<a id="sec-125290.60-a-1"></a>(1) Seven ICOC members from the 12 disease advocacy group members described in paragraphs (3), (4), and (5) of [subdivision (a) of Section 125290.20][HSC 125290.20(a)] or from the members described in [paragraph (6) of subdivision (a) of Section 125290.20][HSC 125290.20(a)(6)].
+(1) Seven ICOC members from the 12 disease advocacy group members described in paragraphs (3), (4), and (5) of [subdivision (a) of Section 125290.20][HSC 125290.20(a)] or from the members described in [paragraph (6) of subdivision (a) of Section 125290.20][HSC 125290.20].
 
-<a id="sec-125290.60-a-2"></a>(2) At least 15 scientists nationally recognized in the field of stem cell research or other vital research opportunities, 15 of whom shall be designated to serve on each expert review panel.
+(2) At least 15 scientists nationally recognized in the field of stem cell research or other vital research opportunities, 15 of whom shall be designated to serve on each expert review panel.
 
-<a id="sec-125290.60-a-3"></a>(3) The Chairperson of the ICOC.
+(3) The Chairperson of the ICOC.
 
 <a id="sec-125290.60-b"></a>(b) Functions
 
 The Scientific and Medical Research Funding Working Group shall perform the following functions:
 
-<a id="sec-125290.60-b-1"></a>(1) Recommend to the ICOC interim and final criteria, standards, and requirements for considering funding applications and for awarding research grants and loans.
+(1) Recommend to the ICOC interim and final criteria, standards, and requirements for considering funding applications and for awarding research grants and loans.
 
-<a id="sec-125290.60-b-2"></a>(2) Recommend to the ICOC standards for the scientific and medical oversight of awards.
+(2) Recommend to the ICOC standards for the scientific and medical oversight of awards.
 
-<a id="sec-125290.60-b-3"></a>(3) Recommend to the ICOC any modifications of the criteria, standards, and requirements described in paragraphs (1) and (2) above as needed.
+(3) Recommend to the ICOC any modifications of the criteria, standards, and requirements described in paragraphs (1) and (2) above as needed.
 
-<a id="sec-125290.60-b-4"></a>(4) Review grant and loan applications based on the criteria, requirements, and standards adopted by the ICOC and make recommendations to the ICOC for the award of research, therapy development, clinical trial, and therapy delivery grants and loans.
+(4) Review grant and loan applications based on the criteria, requirements, and standards adopted by the ICOC and make recommendations to the ICOC for the award of research, therapy development, clinical trial, and therapy delivery grants and loans.
 
-<a id="sec-125290.60-b-5"></a>(5) Conduct expert peer review and progress oversight reviews of grantees to ensure compliance with the terms of the award, and report to the ICOC any recommendations for subsequent action.
+(5) Conduct expert peer review and progress oversight reviews of grantees to ensure compliance with the terms of the award, and report to the ICOC any recommendations for subsequent action.
 
-<a id="sec-125290.60-b-6"></a>(6) Recommend to the ICOC standards for the evaluation of grantees to ensure that they comply with all applicable requirements. Such standards shall mandate periodic reporting by grantees and shall authorize the Scientific and Medical Research Funding Working Group to audit a grantee and forward any recommendations for action to the ICOC.
+(6) Recommend to the ICOC standards for the evaluation of grantees to ensure that they comply with all applicable requirements. Such standards shall mandate periodic reporting by grantees and shall authorize the Scientific and Medical Research Funding Working Group to audit a grantee and forward any recommendations for action to the ICOC.
 
-<a id="sec-125290.60-b-7"></a>(7) Recommend its first grant awards within 60 days of the issuance of the interim standards.
+(7) Recommend its first grant awards within 60 days of the issuance of the interim standards.
 
 <a id="sec-125290.60-c"></a>(c) Recommendations for Awards
 
@@ -2047,13 +2047,13 @@ Award recommendations shall be based upon a competitive evaluation as follows:
 
 An expert peer review panel shall consist of both scientists and patient advocates. There shall be 15 scientists on each expert peer review panel. Only the scientist members of the Scientific and Medical Research Funding Working Group shall score grant and loan award applications for scientific merit. Such scoring shall be based on scientific merit in three separate classifications—research, therapy development, and clinical trials, on criteria including the following:
 
-<a id="sec-125290.60-c-1"></a>(1) A demonstrated record of achievement in the areas of pluripotent stem cell and progenitor cell biology and medicine, or in other vital research opportunities.
+(1) A demonstrated record of achievement in the areas of pluripotent stem cell and progenitor cell biology and medicine, or in other vital research opportunities.
 
-<a id="sec-125290.60-c-2"></a>(2) The quality of the research proposal, the potential for achieving significant research, or clinical results, the timetable for realizing such significant results, the importance of the research objectives, and the innovativeness of the proposed research.
+(2) The quality of the research proposal, the potential for achieving significant research, or clinical results, the timetable for realizing such significant results, the importance of the research objectives, and the innovativeness of the proposed research.
 
-<a id="sec-125290.60-c-3"></a>(3) In order to ensure that institute funding does not duplicate or supplant existing funding, a high priority shall be placed on funding pluripotent stem cell and progenitor cell research that cannot, or is unlikely to, receive timely or sufficient federal funding, unencumbered by limitations that would impede the research. In this regard, other research categories funded by the National Institutes of Health shall not be funded by the institute, unless such research funding is not timely or sufficient.
+(3) In order to ensure that institute funding does not duplicate or supplant existing funding, a high priority shall be placed on funding pluripotent stem cell and progenitor cell research that cannot, or is unlikely to, receive timely or sufficient federal funding, unencumbered by limitations that would impede the research. In this regard, other research categories funded by the National Institutes of Health shall not be funded by the institute, unless such research funding is not timely or sufficient.
 
-<a id="sec-125290.60-c-4"></a>(4) Notwithstanding paragraph (3), other scientific and medical research and technologies and/or any stem cell research proposal not actually funded by the institute under paragraph (3) may be funded by the institute if at least two-thirds of a quorum of the members of the Scientific and Medical Research Funding Working Group recommend to the ICOC, or if a majority of a quorum of the members of the ICOC determine, that such a research proposal is a vital research opportunity.
+(4) Notwithstanding paragraph (3), other scientific and medical research and technologies and/or any stem cell research proposal not actually funded by the institute under paragraph (3) may be funded by the institute if at least two-thirds of a quorum of the members of the Scientific and Medical Research Funding Working Group recommend to the ICOC, or if a majority of a quorum of the members of the ICOC determine, that such a research proposal is a vital research opportunity.
 
 <p class="history">Amended November 3, 2020, by initiative Proposition 14, Sec. 16.   Effective on December 16, 2020.   Note: This section was added on Nov. 2, 2004, by initiative Prop. 71.</p>
 
@@ -2067,37 +2067,37 @@ Scientific and Medical Facilities Working Group
 
 The Scientific and Medical Research Facilities Working Group shall have 11 members as follows:
 
-<a id="sec-125290.65-a-1"></a>(1) Six members of the Scientific and Medical Research Funding Working Group.
+(1) Six members of the Scientific and Medical Research Funding Working Group.
 
-<a id="sec-125290.65-a-2"></a>(2) Four real estate specialists. To be eligible to serve on the Scientific and Medical Research Facilities Working Group, a real estate specialist shall be a resident of California, shall be prohibited from receiving compensation from any construction or development entity providing specialized services for medical research facilities, and shall not provide real estate facilities brokerage services for any applicant for, or any funding by the Scientific and Medical Research Facilities Working Group and shall not receive compensation from any recipient of institute funding grants.
+(2) Four real estate specialists. To be eligible to serve on the Scientific and Medical Research Facilities Working Group, a real estate specialist shall be a resident of California, shall be prohibited from receiving compensation from any construction or development entity providing specialized services for medical research facilities, and shall not provide real estate facilities brokerage services for any applicant for, or any funding by the Scientific and Medical Research Facilities Working Group and shall not receive compensation from any recipient of institute funding grants.
 
-<a id="sec-125290.65-a-3"></a>(3) The Chairperson of the ICOC.
+(3) The Chairperson of the ICOC.
 
 <a id="sec-125290.65-b"></a>(b) Functions
 
 The Scientific and Medical Research Facilities Working Group shall perform the following functions:
 
-<a id="sec-125290.65-b-1"></a>(1) Make recommendations to the ICOC on interim and final criteria, requirements, and standards for applications for, and the awarding of, grants and loans for buildings, building leases, and capital equipment; those standards and requirements shall include, among others:
+(1) Make recommendations to the ICOC on interim and final criteria, requirements, and standards for applications for, and the awarding of, grants and loans for buildings, building leases, and capital equipment; those standards and requirements shall include, among others:
 
-<a id="sec-125290.65-b-1-A"></a>(A) Facility milestones and timetables for achieving such milestones.
+(A) Facility milestones and timetables for achieving such milestones.
 
-<a id="sec-125290.65-b-1-B"></a>(B) Priority for applications that provide for facilities that will be available for research no more than two years after the grant award.
+(B) Priority for applications that provide for facilities that will be available for research no more than two years after the grant award.
 
-<a id="sec-125290.65-b-1-C"></a>(C) The requirement that all funded facilities and equipment be located solely within California.
+(C) The requirement that all funded facilities and equipment be located solely within California.
 
-<a id="sec-125290.65-b-1-D"></a>(D) The requirement that grantees comply with reimbursable building cost standards, competitive building leasing standards, capital equipment cost standards, and reimbursement standards and terms recommended by the Scientific and Medical Facilities Funding Working Group, and adopted by the ICOC.
+(D) The requirement that grantees comply with reimbursable building cost standards, competitive building leasing standards, capital equipment cost standards, and reimbursement standards and terms recommended by the Scientific and Medical Facilities Funding Working Group, and adopted by the ICOC.
 
-<a id="sec-125290.65-b-1-E"></a>(E) The requirement that grantees shall pay all workers employed on construction or modification of the facility funded by facilities grants or loans of the institute, the general prevailing rate of per diem wages for work of a similar character in the locality in which work on the facility is performed, and not less than the general prevailing rate of per diem wages for holiday and overtime work fixed as provided in Chapter 1 (commencing with [Section 1720][LAB 1720]) of Part 7 of Division 2 of the Labor Code.
+(E) The requirement that grantees shall pay all workers employed on construction or modification of the facility funded by facilities grants or loans of the institute, the general prevailing rate of per diem wages for work of a similar character in the locality in which work on the facility is performed, and not less than the general prevailing rate of per diem wages for holiday and overtime work fixed as provided in Chapter 1 (commencing with [Section 1720][LAB 1720]) of Part 7 of Division 2 of the Labor Code.
 
-<a id="sec-125290.65-b-1-F"></a>(F) The requirement that grantees be not-for-profit entities.
+(F) The requirement that grantees be not-for-profit entities.
 
-<a id="sec-125290.65-b-1-G"></a>(G) The requirement that awards be made on a competitive basis, with the following minimum requirements:
+(G) The requirement that awards be made on a competitive basis, with the following minimum requirements:
 
-<a id="sec-125290.65-b-1-G-i"></a>(i) That the grantee secure matching funds from sources other than the institute equal to at least 20 percent of the award. Applications of equivalent merit, as determined by the Scientific and Medical Research Funding Working Group, considering research opportunities to be conducted in the proposed research facility, shall receive priority to the extent that they provide higher matching fund amounts. The Scientific and Medical Research Facilities Working Group may recommend waiving the matching fund requirement in extraordinary cases of high merit or urgency.
+(i) That the grantee secure matching funds from sources other than the institute equal to at least 20 percent of the award. Applications of equivalent merit, as determined by the Scientific and Medical Research Funding Working Group, considering research opportunities to be conducted in the proposed research facility, shall receive priority to the extent that they provide higher matching fund amounts. The Scientific and Medical Research Facilities Working Group may recommend waiving the matching fund requirement in extraordinary cases of high merit or urgency.
 
-<a id="sec-125290.65-b-1-G-ii"></a>(ii) That capital equipment costs and capital equipment loans be allocated when equipment costs can be recovered in part by the grantee from other users of the equipment.
+(ii) That capital equipment costs and capital equipment loans be allocated when equipment costs can be recovered in part by the grantee from other users of the equipment.
 
-<a id="sec-125290.65-b-2"></a>(2) Make recommendations to the ICOC on oversight procedures to ensure grantees’ compliance with the terms of an award.
+(2) Make recommendations to the ICOC on oversight procedures to ensure grantees’ compliance with the terms of an award.
 
 <p class="history">Added November 2, 2004, by initiative Proposition 71, Sec. 5.</p>
 
@@ -2237,39 +2237,39 @@ Treatments and Cures Accessibility and Affordability Working Group
 
 The Treatments and Cures Accessibility and Affordability Working Group shall have 17 members, nominated by the chairperson or vice chairperson and approved by the board, as follows:
 
-<a id="sec-125290.75-a-1"></a>(1) Five members of the ICOC (the governing board), with at least two of those members drawn from the appointments made pursuant to paragraph (3), (4), (5), or (6) of [subdivision (a) of Section 125290.20][HSC 125290.20(a)].
+(1) Five members of the ICOC (the governing board), with at least two of those members drawn from the appointments made pursuant to paragraph (3), (4), (5), or (6) of [subdivision (a) of Section 125290.20][HSC 125290.20(a)].
 
-<a id="sec-125290.75-a-2"></a>(2) An individual who has private sector experience in innovative therapy medical coverage terms, qualifications, and the process for reimbursement, including, if possible, experience with coverage negotiations with private insurers, health management organizations, or corporate self-insurance health plans.
+(2) An individual who has private sector experience in innovative therapy medical coverage terms, qualifications, and the process for reimbursement, including, if possible, experience with coverage negotiations with private insurers, health management organizations, or corporate self-insurance health plans.
 
-<a id="sec-125290.75-a-3"></a>(3) An expert or a highly knowledgeable individual with experience in federal therapy coverage, qualifications, and process for reimbursement, including, if possible, experience with the federal Centers for Medicare and Medicaid Services.
+(3) An expert or a highly knowledgeable individual with experience in federal therapy coverage, qualifications, and process for reimbursement, including, if possible, experience with the federal Centers for Medicare and Medicaid Services.
 
-<a id="sec-125290.75-a-4"></a>(4) An expert or a highly knowledgeable individual with experience in California’s public insurance program (Covered California), coverage, qualifications, and the process for reimbursement of innovative therapies.
+(4) An expert or a highly knowledgeable individual with experience in California’s public insurance program (Covered California), coverage, qualifications, and the process for reimbursement of innovative therapies.
 
-<a id="sec-125290.75-a-5"></a>(5) Two representatives from hospitals in California that are participating in stem cell clinical trials or that are treating patients with federal Food and Drug Administration approved stem cell or genetic therapies.
+(5) Two representatives from hospitals in California that are participating in stem cell clinical trials or that are treating patients with federal Food and Drug Administration approved stem cell or genetic therapies.
 
-<a id="sec-125290.75-a-6"></a>(6) A representative from a philanthropic organization who has experience assisting patients with clinical trial access and affordability or with access to, and the affordability of, innovative therapies.
+(6) A representative from a philanthropic organization who has experience assisting patients with clinical trial access and affordability or with access to, and the affordability of, innovative therapies.
 
-<a id="sec-125290.75-a-7"></a>(7) Two representatives from patient advocacy organizations who have technical expertise or experience in coverage, qualifications, and the process for reimbursement of innovative therapies.
+(7) Two representatives from patient advocacy organizations who have technical expertise or experience in coverage, qualifications, and the process for reimbursement of innovative therapies.
 
-<a id="sec-125290.75-a-8"></a>(8) A health care economist with experience in advising or negotiating with private insurers, government insurers, or corporate self-insurance programs on coverage for innovative therapies or human trials, including experience in assisting hospitals and clinics in covering financial gaps in coverage of the direct and indirect costs of innovative therapies.
+(8) A health care economist with experience in advising or negotiating with private insurers, government insurers, or corporate self-insurance programs on coverage for innovative therapies or human trials, including experience in assisting hospitals and clinics in covering financial gaps in coverage of the direct and indirect costs of innovative therapies.
 
-<a id="sec-125290.75-a-9"></a>(9) A patient navigator with training and experience helping patients obtain financial support from private insurers, public support, or nonprofit support, and helping patients obtain social service support to facilitate their participation in federal Food and Drug Administration approved human trials or their qualification for access and financial assistance for innovative therapies.
+(9) A patient navigator with training and experience helping patients obtain financial support from private insurers, public support, or nonprofit support, and helping patients obtain social service support to facilitate their participation in federal Food and Drug Administration approved human trials or their qualification for access and financial assistance for innovative therapies.
 
-<a id="sec-125290.75-a-10"></a>(10) The chairperson and vice chairperson of the governing board.
+(10) The chairperson and vice chairperson of the governing board.
 
 <a id="sec-125290.75-b"></a>(b) Functions
 
 The Treatments and Cures Accessibility and Affordability Working Group shall have the following functions:
 
-<a id="sec-125290.75-b-1"></a>(1) Examine, develop, and assist with the implementation of financial models to enhance the accessibility and affordability of treatments and cures arising from institute-funded research for Californians and to enhance access to clinical trials, including reimbursement alternatives for patient-qualified costs to help achieve the objective that reimbursement covers patient expenses, including, but not limited to, medical expenses, lodging, meals, and travel for research participants and their caregivers.
+(1) Examine, develop, and assist with the implementation of financial models to enhance the accessibility and affordability of treatments and cures arising from institute-funded research for Californians and to enhance access to clinical trials, including reimbursement alternatives for patient-qualified costs to help achieve the objective that reimbursement covers patient expenses, including, but not limited to, medical expenses, lodging, meals, and travel for research participants and their caregivers.
 
-<a id="sec-125290.75-b-2"></a>(2) Recommend to the governing board policies and programs to help Californians obtain access to human clinical trials and to make treatments and cures arising from institute-funded research available to California patients throughout California.
+(2) Recommend to the governing board policies and programs to help Californians obtain access to human clinical trials and to make treatments and cures arising from institute-funded research available to California patients throughout California.
 
-<a id="sec-125290.75-b-3"></a>(3) Recommend to the governing board policies and programs to help Californians afford to participate in human clinical trials and to make treatments and cures arising from institute-funded research affordable to California patients, regardless of their financial means.
+(3) Recommend to the governing board policies and programs to help Californians afford to participate in human clinical trials and to make treatments and cures arising from institute-funded research affordable to California patients, regardless of their financial means.
 
-<a id="sec-125290.75-b-4"></a>(4) Work with the Alpha Stem Cell Clinics and Community Care Centers of Excellence and other California health care institutions, and health care payors, including private insurers, government programs, and foundations, to develop model programs and coverage models to promote the access and affordability of treatments and cures arising from institute-funded research for California patients, regardless of their financial means, or the disease, injury, or health condition from which they suffer.
+(4) Work with the Alpha Stem Cell Clinics and Community Care Centers of Excellence and other California health care institutions, and health care payors, including private insurers, government programs, and foundations, to develop model programs and coverage models to promote the access and affordability of treatments and cures arising from institute-funded research for California patients, regardless of their financial means, or the disease, injury, or health condition from which they suffer.
 
-<a id="sec-125290.75-b-5"></a>(5) Advise the governing board regarding the coverage criteria and the process for reimbursement of innovative therapies and cures arising from institute-funded research and made available to patients through publicly or privately funded programs in California with the goal of expanding access and affordability.
+(5) Advise the governing board regarding the coverage criteria and the process for reimbursement of innovative therapies and cures arising from institute-funded research and made available to patients through publicly or privately funded programs in California with the goal of expanding access and affordability.
 
 <p class="history">Added November 3, 2020, by initiative Proposition 14, Sec. 7.   Effective on December 16, 2020.</p>
 
@@ -2705,7 +2705,7 @@ As used in this chapter and in Article XXXV of the California Constitution, the 
 
 <a id="sec-125292.10-ab"></a>(ab) “Stem cell discovery research” means basic research, early development, and the discovery, evaluation, or improvement of tools and technologies in the fields of stem cell and genetic research and other vital research opportunities.
 
-<a id="sec-125292.10-ac"></a>(ac) “Vital research opportunity” means scientific and medical research and technologies, including, but not limited to, genetics, personalized medicine, and aging as a pathology, and/or any stem cell research not actually funded by the institute under [paragraph (3) of subdivision (c) of Section 125290.60][HSC 125290.60(c)(3)] which provides a substantially superior research opportunity, vital to advance medical science as determined by at least a two-thirds vote of a quorum of the members of the Scientific and Medical Research Funding Working Group and recommended as such by that working group to the ICOC, or as determined by the vote of a majority of a quorum of members of the ICOC. Human reproductive cloning shall not be a vital research opportunity.
+<a id="sec-125292.10-ac"></a>(ac) “Vital research opportunity” means scientific and medical research and technologies, including, but not limited to, genetics, personalized medicine, and aging as a pathology, and/or any stem cell research not actually funded by the institute under [paragraph (3) of subdivision (c) of Section 125290.60][HSC 125290.60] which provides a substantially superior research opportunity, vital to advance medical science as determined by at least a two-thirds vote of a quorum of the members of the Scientific and Medical Research Funding Working Group and recommended as such by that working group to the ICOC, or as determined by the vote of a majority of a quorum of members of the ICOC. Human reproductive cloning shall not be a vital research opportunity.
 
 <p class="history">Amended November 3, 2020, by initiative Proposition 14, Sec. 25.   Effective on December 16, 2020.   Note: This section was added on Nov. 2, 2004, by initiative Prop. 71.</p>
 
@@ -2761,12 +2761,12 @@ As used in this chapter and in Article XXXV of the California Constitution, the 
 [HSC 125210]: #sec-125210
 [HSC 125286.35]: #sec-125286.35
 [HSC 125290.10]: #sec-125290.10
+[HSC 125290.20]: #sec-125290.20
 [HSC 125290.20(a)]: #sec-125290.20-a
-[HSC 125290.20(a)(6)]: #sec-125290.20-a-6
 [HSC 125290.20(b)(2)]: #sec-125290.20-b-2
 [HSC 125290.35(b)(2)]: #sec-125290.35-b-2
 [HSC 125290.35(b)(4)]: #sec-125290.35-b-4
-[HSC 125290.60(c)(3)]: #sec-125290.60-c-3
+[HSC 125290.60]: #sec-125290.60
 [HSC 125290.70]: #sec-125290.70
 [HSC 125290.70.5]: #sec-125290.70.5
 [HSC 125290.70.5(a)(2)(A)]: #sec-125290.70.5-a-2-A

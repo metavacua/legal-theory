@@ -389,9 +389,9 @@ When a president or other community college official releases a minor student of
 
 For the purposes of this section, the following terms are defined as follows:
 
-<a id="sec-87045-a-1"></a>(1) “Catastrophic illness” or “injury” means an illness or injury that is expected to incapacitate the employee for an extended period of time, or that incapacitates a member of the employee’s family which incapacity requires the employee to take time off from work for an extended period of time to care for that family member, and taking extended time off work creates a financial hardship for the employee because he or she has exhausted all of his or her sick leave and other paid time off.
+(1) “Catastrophic illness” or “injury” means an illness or injury that is expected to incapacitate the employee for an extended period of time, or that incapacitates a member of the employee’s family which incapacity requires the employee to take time off from work for an extended period of time to care for that family member, and taking extended time off work creates a financial hardship for the employee because he or she has exhausted all of his or her sick leave and other paid time off.
 
-<a id="sec-87045-a-2"></a>(2) “Eligible leave credits” means vacation leave and sick leave accrued to the donating employee.
+(2) “Eligible leave credits” means vacation leave and sick leave accrued to the donating employee.
 
 <a id="sec-87045-b"></a>(b) Eligible leave credits may be donated to an employee for a catastrophic illness or injury if all of the following requirements are met:
 

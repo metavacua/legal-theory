@@ -1225,11 +1225,11 @@ A person shall not be required to register a time-share plan with the commission
 
 <br/>
 
-<a id="sec-11225-e-1"></a>(1) If an offer of time-share interest in a time-share plan described in this subdivision is not initially made in writing, the foregoing disclaimer shall be received by the offeree in writing prior to a visit to a location, sales presentation, or contact with a person representing the offeror, when the visit or contact was scheduled or arranged by the offeror or its representative. The deposit of the disclaimer in the United States mail, addressed to the offeree and with first-class postage prepaid, at least five days prior to the scheduled or arranged visit or contact, shall be deemed to constitute delivery for purposes of this section.
+(1) If an offer of time-share interest in a time-share plan described in this subdivision is not initially made in writing, the foregoing disclaimer shall be received by the offeree in writing prior to a visit to a location, sales presentation, or contact with a person representing the offeror, when the visit or contact was scheduled or arranged by the offeror or its representative. The deposit of the disclaimer in the United States mail, addressed to the offeree and with first-class postage prepaid, at least five days prior to the scheduled or arranged visit or contact, shall be deemed to constitute delivery for purposes of this section.
 
-<a id="sec-11225-e-2"></a>(2) If any California resident is presented with an agreement or purchase contract to lease or purchase a time-share interest as described in this subdivision, when an offer to lease or purchase that time-share interest was made to that resident in California, a copy of the disclaimer set forth in this subdivision shall be inserted in at least 10-point type at the top of the first page of that agreement or purchase contract and shall be initialed by that California resident.
+(2) If any California resident is presented with an agreement or purchase contract to lease or purchase a time-share interest as described in this subdivision, when an offer to lease or purchase that time-share interest was made to that resident in California, a copy of the disclaimer set forth in this subdivision shall be inserted in at least 10-point type at the top of the first page of that agreement or purchase contract and shall be initialed by that California resident.
 
-<a id="sec-11225-e-3"></a>(3) This subdivision shall not be deemed to exempt from registration in this state a nonspecific time-share interest multisite time-share plan in which any component site in the time-share plan is located in the United States.
+(3) This subdivision shall not be deemed to exempt from registration in this state a nonspecific time-share interest multisite time-share plan in which any component site in the time-share plan is located in the United States.
 
 <p class="history">Amended by Stats. 2021, Ch. 431, Sec. 35.   (SB 800)   Effective January 1, 2022.</p>
 
@@ -1847,25 +1847,25 @@ An estimated operating budget for the time-share plan shall be filed with the co
 
  I/we certify that the budget:
 
-<a id="sec-11240-f-1"></a> (1) Sets forth in detail the terms of the transaction as it relates to the budget and is complete, current, and accurate.
+ (1) Sets forth in detail the terms of the transaction as it relates to the budget and is complete, current, and accurate.
 
-<a id="sec-11240-f-2"></a> (2) Affords potential purchasers an adequate basis upon which to found their judgment.
+ (2) Affords potential purchasers an adequate basis upon which to found their judgment.
 
-<a id="sec-11240-f-3"></a> (3) Does not omit any material fact.
+ (3) Does not omit any material fact.
 
-<a id="sec-11240-f-4"></a> (4) Does not contain any untrue statement of a material fact.
+ (4) Does not contain any untrue statement of a material fact.
 
-<a id="sec-11240-f-5"></a> (5) Does not contain any fraud, deception, concealment, or suppression.
+ (5) Does not contain any fraud, deception, concealment, or suppression.
 
-<a id="sec-11240-f-6"></a> (6) Does not contain any promise or representation as to the future which is beyond reasonable expectation or unwarranted by existing circumstances.
+ (6) Does not contain any promise or representation as to the future which is beyond reasonable expectation or unwarranted by existing circumstances.
 
-<a id="sec-11240-f-7"></a> (7) Does not contain any representation or statement which is false, where I/we:
+ (7) Does not contain any representation or statement which is false, where I/we:
 
-<a id="sec-11240-f-7-A"></a> (A) Knew the truth.
+ (A) Knew the truth.
 
-<a id="sec-11240-f-7-B"></a> (B) With reasonable effort could have known the truth and made no reasonable effort to ascertain the truth.
+ (B) With reasonable effort could have known the truth and made no reasonable effort to ascertain the truth.
 
-<a id="sec-11240-f-7-C"></a> (C) Did not have knowledge concerning the representation or statement made.
+ (C) Did not have knowledge concerning the representation or statement made.
 
  I/we understand that a copy of this certification is intended to be incorporated into the public report so that prospective purchasers may rely on it.
 

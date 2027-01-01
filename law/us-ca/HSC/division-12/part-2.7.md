@@ -285,11 +285,11 @@ Arguments shall not exceed 300 words. Based on the time reasonably necessary to 
 
 In selecting the arguments, the elections officials shall give preference and priority in the order named to the arguments of the following:
 
-<a id="sec-13825-b-1"></a>\(1\)  Chief petitioners, or the agency filing the resolution.
+\(1\)  Chief petitioners, or the agency filing the resolution.
 
-<a id="sec-13825-b-2"></a>\(2\)  The board of supervisors, or any member or members of the board authorized by the board.
+\(2\)  The board of supervisors, or any member or members of the board authorized by the board.
 
-<a id="sec-13825-b-3"></a>\(3\)  Individual voters, or bona fide associations of citizens or a combination of voters and associations.
+\(3\)  Individual voters, or bona fide associations of citizens or a combination of voters and associations.
 
 <p class="history">Amended by Stats. 1994, Ch. 923, Sec. 129.   Effective January 1, 1995.</p>
 

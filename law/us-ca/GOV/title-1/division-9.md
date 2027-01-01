@@ -33,11 +33,11 @@ A city or special district may choose to use the change in population within its
 
 A county may choose to use any one of the following:
 
-<a id="sec-7901-b-1"></a>(1) The change in population within its jurisdiction.
+(1) The change in population within its jurisdiction.
 
-<a id="sec-7901-b-2"></a>(2) The change in population within its jurisdiction, combined with the change in population within all counties having borders that are contiguous to that county.
+(2) The change in population within its jurisdiction, combined with the change in population within all counties having borders that are contiguous to that county.
 
-<a id="sec-7901-b-3"></a>(3) The change in population within the incorporated portion of the county.
+(3) The change in population within the incorporated portion of the county.
 
 <a id="sec-7901-c"></a>(c) “Change in population” for a school district means the change in average daily attendance between the year prior to that for which the appropriations limit is being computed and the year for which the appropriations limit is being computed, using the average daily attendance as defined in [Section 7906][GOV 7906].
 

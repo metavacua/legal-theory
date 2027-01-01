@@ -173,27 +173,27 @@ Except for evidence in proof of the offense or the prior prison term for murder 
 
 In determining the penalty, the trier of fact shall take into account any of the following factors if relevant:
 
-<a id="sec-190.05-h-1"></a>(1) The circumstances of the crime of which the defendant was convicted in the present proceeding and the existence of the prior prison term for murder.
+(1) The circumstances of the crime of which the defendant was convicted in the present proceeding and the existence of the prior prison term for murder.
 
-<a id="sec-190.05-h-2"></a>(2) The presence or absence of criminal activity by the defendant which involved the use or attempted use of force or violence or the express or implied threat to use force or violence.
+(2) The presence or absence of criminal activity by the defendant which involved the use or attempted use of force or violence or the express or implied threat to use force or violence.
 
-<a id="sec-190.05-h-3"></a>(3) The presence or absence of any prior felony conviction.
+(3) The presence or absence of any prior felony conviction.
 
-<a id="sec-190.05-h-4"></a>(4) Whether or not the offense was committed while the defendant was under the influence of extreme mental or emotional disturbance.
+(4) Whether or not the offense was committed while the defendant was under the influence of extreme mental or emotional disturbance.
 
-<a id="sec-190.05-h-5"></a>(5) Whether or not the victim was a participant in the defendant’s homicidal conduct or consented to the homicidal act.
+(5) Whether or not the victim was a participant in the defendant’s homicidal conduct or consented to the homicidal act.
 
-<a id="sec-190.05-h-6"></a>(6) Whether or not the offense was committed under circumstances which the defendant reasonably believed to be a moral justification or extenuation for his or her conduct.
+(6) Whether or not the offense was committed under circumstances which the defendant reasonably believed to be a moral justification or extenuation for his or her conduct.
 
-<a id="sec-190.05-h-7"></a>(7) Whether or not the defendant acted under extreme duress or under the substantial domination of another person.
+(7) Whether or not the defendant acted under extreme duress or under the substantial domination of another person.
 
-<a id="sec-190.05-h-8"></a>(8) Whether or not at the time of the offense the ability of the defendant to appreciate the criminality of his or her conduct or to conform his or her conduct to the requirements of law was impaired as a result of mental disease or defect, or the effects of intoxication.
+(8) Whether or not at the time of the offense the ability of the defendant to appreciate the criminality of his or her conduct or to conform his or her conduct to the requirements of law was impaired as a result of mental disease or defect, or the effects of intoxication.
 
-<a id="sec-190.05-h-9"></a>(9) The age of the defendant at the time of the crime.
+(9) The age of the defendant at the time of the crime.
 
-<a id="sec-190.05-h-10"></a>(10) Whether or not the defendant was an accomplice to the offense and his or her participation in the commission of the offense was relatively minor.
+(10) Whether or not the defendant was an accomplice to the offense and his or her participation in the commission of the offense was relatively minor.
 
-<a id="sec-190.05-h-11"></a>(11) Any other circumstance which extenuates the gravity of the crime even though it is not a legal excuse for the crime.
+(11) Any other circumstance which extenuates the gravity of the crime even though it is not a legal excuse for the crime.
 
 After having heard and received all of the evidence, and after having heard and considered the arguments of counsel, the trier of fact shall consider, take into account, and be guided by the aggravating and mitigating circumstances referred to in this section, and shall impose a sentence of life without the possibility of parole if the trier of fact concludes that the aggravating circumstances outweigh the mitigating circumstances. If the trier of fact determines that the mitigating circumstances outweigh the aggravating circumstances, the trier of fact shall impose a sentence of confinement in the state prison for 15 years to life.
 

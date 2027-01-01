@@ -363,21 +363,21 @@ The total amount for the four-year credit period of the housing credit dollars a
 
 The requirements of this section shall be set forth in a regulatory agreement between the California Tax Credit Allocation Committee and the housing sponsor, and the regulatory agreement shall be subordinated, when required, to any lien or encumbrance of any banks or other institutional lenders to the project. The regulatory agreement entered into pursuant to [subdivision (f) of Section 50199.14][HSC 50199.14(f)] of the Health and Safety Code shall apply, provided that the agreement includes all of the following provisions:
 
-<a id="sec-23610.5-i-1"></a>(1) A term not less than the compliance period.
+(1) A term not less than the compliance period.
 
-<a id="sec-23610.5-i-2"></a>(2) A requirement that the agreement be recorded in the official records of the county in which the qualified low-income housing project is located.
+(2) A requirement that the agreement be recorded in the official records of the county in which the qualified low-income housing project is located.
 
-<a id="sec-23610.5-i-3"></a>(3) A provision stating which state and local agencies can enforce the regulatory agreement in the event the housing sponsor fails to satisfy any of the requirements of this section.
+(3) A provision stating which state and local agencies can enforce the regulatory agreement in the event the housing sponsor fails to satisfy any of the requirements of this section.
 
-<a id="sec-23610.5-i-4"></a>(4) A provision that the regulatory agreement shall be deemed a contract enforceable by tenants as third-party beneficiaries thereto and that allows individuals, whether prospective, present, or former occupants of the building, who meet the income limitation applicable to the building, the right to enforce the regulatory agreement in any state court.
+(4) A provision that the regulatory agreement shall be deemed a contract enforceable by tenants as third-party beneficiaries thereto and that allows individuals, whether prospective, present, or former occupants of the building, who meet the income limitation applicable to the building, the right to enforce the regulatory agreement in any state court.
 
-<a id="sec-23610.5-i-5"></a>(5) A provision incorporating the requirements of Section 42 of the Internal Revenue Code, relating to low-income housing credit, as modified by this section.
+(5) A provision incorporating the requirements of Section 42 of the Internal Revenue Code, relating to low-income housing credit, as modified by this section.
 
-<a id="sec-23610.5-i-6"></a>(6) A requirement that the housing sponsor notify the California Tax Credit Allocation Committee or its designee if there is a determination by the Internal Revenue Service that the project is not in compliance with Section 42(g) of the Internal Revenue Code, relating to qualified low-income housing project.
+(6) A requirement that the housing sponsor notify the California Tax Credit Allocation Committee or its designee if there is a determination by the Internal Revenue Service that the project is not in compliance with Section 42(g) of the Internal Revenue Code, relating to qualified low-income housing project.
 
-<a id="sec-23610.5-i-7"></a>(7) A requirement that the housing sponsor, as security for the performance of the housing sponsor’s obligations under the regulatory agreement, assign the housing sponsor’s interest in rents that it receives from the project, provided that until there is a default under the regulatory agreement, the housing sponsor is entitled to collect and retain the rents.
+(7) A requirement that the housing sponsor, as security for the performance of the housing sponsor’s obligations under the regulatory agreement, assign the housing sponsor’s interest in rents that it receives from the project, provided that until there is a default under the regulatory agreement, the housing sponsor is entitled to collect and retain the rents.
 
-<a id="sec-23610.5-i-8"></a>(8) A provision that the remedies available in the event of a default under the regulatory agreement that is not cured within a reasonable cure period include, but are not limited to, allowing any of the parties designated to enforce the regulatory agreement to collect all rents with respect to the project; taking possession of the project and operating the project in accordance with the regulatory agreement until the enforcer determines the housing sponsor is in a position to operate the project in accordance with the regulatory agreement; applying to any court for specific performance; securing the appointment of a receiver to operate the project; or any other relief as may be appropriate.
+(8) A provision that the remedies available in the event of a default under the regulatory agreement that is not cured within a reasonable cure period include, but are not limited to, allowing any of the parties designated to enforce the regulatory agreement to collect all rents with respect to the project; taking possession of the project and operating the project in accordance with the regulatory agreement until the enforcer determines the housing sponsor is in a position to operate the project in accordance with the regulatory agreement; applying to any court for specific performance; securing the appointment of a receiver to operate the project; or any other relief as may be appropriate.
 
 <a id="sec-23610.5-j"></a><a id="sec-23610.5-j-1"></a>(j) (1) The committee shall allocate the housing credit on a regular basis consisting of two or more periods in each calendar year during which applications may be filed and considered. The committee shall establish application filing deadlines, the maximum percentage of federal and state low-income housing tax credit ceiling that may be allocated by the committee in that period, and the approximate date on which allocations shall be made. If the enactment of federal or state law, the adoption of rules or regulations, or other similar events prevent the use of two allocation periods, the committee may reduce the number of periods and adjust the filing deadlines, maximum percentage of credit allocated, and allocation dates.
 
@@ -487,9 +487,9 @@ The term “secretary” shall be replaced by the term “Franchise Tax Board.�
 
 The credit under this section shall not apply to an individual unless, on or before the day on which that individual begins work for the employer, the employer:
 
-<a id="sec-23621-a-1"></a>(1) Has received a certification from the Employment Development Department, or
+(1) Has received a certification from the Employment Development Department, or
 
-<a id="sec-23621-a-2"></a>(2) Has requested in writing that certification from the Employment Development Department.
+(2) Has requested in writing that certification from the Employment Development Department.
 
 For purposes of this subdivision, if on or before the day on which the individual begins work for the employer, the individual has received from the Employment Development Department a written preliminary determination that he or she is a member of a targeted group, then the requirement of paragraph (1) or (2) shall be applicable on or before the fifth day on which the individual begins work for the employer.
 

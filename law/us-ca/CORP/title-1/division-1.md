@@ -1863,11 +1863,11 @@ The original or a copy in writing or in any other form capable of being converte
 
 No indemnification shall be made under this subdivision for any of the following:
 
-<a id="sec-317-c-1"></a>(1) In respect of any claim, issue or matter as to which the person shall have been adjudged to be liable to the corporation in the performance of that person’s duty to the corporation and its shareholders, unless and only to the extent that the court in which the proceeding is or was pending shall determine upon application that, in view of all the circumstances of the case, the person is fairly and reasonably entitled to indemnity for expenses and then only to the extent that the court shall determine.
+(1) In respect of any claim, issue or matter as to which the person shall have been adjudged to be liable to the corporation in the performance of that person’s duty to the corporation and its shareholders, unless and only to the extent that the court in which the proceeding is or was pending shall determine upon application that, in view of all the circumstances of the case, the person is fairly and reasonably entitled to indemnity for expenses and then only to the extent that the court shall determine.
 
-<a id="sec-317-c-2"></a>(2) Of amounts paid in settling or otherwise disposing of a pending action without court approval.
+(2) Of amounts paid in settling or otherwise disposing of a pending action without court approval.
 
-<a id="sec-317-c-3"></a>(3) Of expenses incurred in defending a pending action which is settled or otherwise disposed of without court approval.
+(3) Of expenses incurred in defending a pending action which is settled or otherwise disposed of without court approval.
 
 <a id="sec-317-d"></a>(d) To the extent that an agent of a corporation has been successful on the merits in defense of any proceeding referred to in subdivision (b) or (c) or in defense of any claim, issue, or matter therein, the agent shall be indemnified against expenses actually and reasonably incurred by the agent in connection therewith.
 

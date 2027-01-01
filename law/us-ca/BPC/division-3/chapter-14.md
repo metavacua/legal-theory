@@ -125,11 +125,11 @@ Unless the text otherwise requires, the general provisions hereinafter set forth
 
 The following is a list of lethal fumigants:
 
-<a id="sec-8505.1-a-1"></a>(1) Methyl bromide.
+(1) Methyl bromide.
 
-<a id="sec-8505.1-a-2"></a>(2) Sulfuryl fluoride.
+(2) Sulfuryl fluoride.
 
-<a id="sec-8505.1-a-3"></a>(3) Aluminum phosphide.
+(3) Aluminum phosphide.
 
 The board may adopt, and may as necessary amend, by regulation, a list of fumigants.
 
@@ -145,9 +145,9 @@ The board may adopt, and may as necessary amend, by regulation, a list of warnin
 
 The following is a list of simple asphyxiants:
 
-<a id="sec-8505.1-c-1"></a>(1) Liquid nitrogen.
+(1) Liquid nitrogen.
 
-<a id="sec-8505.1-c-2"></a>(2) Carbon dioxide.
+(2) Carbon dioxide.
 
 The board may adopt, and may as necessary amend, by regulation, a list of simple asphyxiants.
 
@@ -445,33 +445,33 @@ A written inspection report conforming to this section and a form approved by th
 
 Reports shall be made available for inspection and reproduction to the executive officer of the board or their duly authorized representative during business hours. All inspection reports or copies thereof shall be submitted to the board upon demand within two business days. The following shall be set forth in the report:
 
-<a id="sec-8516-b-1"></a>(1) The start date of the inspection and the name of the licensed field representative or operator making the inspection.
+(1) The start date of the inspection and the name of the licensed field representative or operator making the inspection.
 
-<a id="sec-8516-b-2"></a>(2) The name and address of the person or firm ordering the report.
+(2) The name and address of the person or firm ordering the report.
 
-<a id="sec-8516-b-3"></a>(3) The name and address of the property owner and any person who is a party in interest.
+(3) The name and address of the property owner and any person who is a party in interest.
 
-<a id="sec-8516-b-4"></a>(4) The address or location of the property.
+(4) The address or location of the property.
 
-<a id="sec-8516-b-5"></a>(5) A general description of the building or premises inspected.
+(5) A general description of the building or premises inspected.
 
-<a id="sec-8516-b-6"></a>(6) A foundation diagram or sketch of the structure or structures or portions of the structure or structures inspected, including the approximate location of any infested or infected areas evident, and the parts of the structure where conditions that would ordinarily subject those parts to attack by wood destroying pests or organisms exist. Reporting of the infested or infected wood members, or parts of the structure identified, shall be listed in the inspection report to clearly identify them, as is typical in standard construction components, including, but not limited to, siding, studs, rafters, floor joists, fascia, subfloor, sheathing, and trim boards.
+(6) A foundation diagram or sketch of the structure or structures or portions of the structure or structures inspected, including the approximate location of any infested or infected areas evident, and the parts of the structure where conditions that would ordinarily subject those parts to attack by wood destroying pests or organisms exist. Reporting of the infested or infected wood members, or parts of the structure identified, shall be listed in the inspection report to clearly identify them, as is typical in standard construction components, including, but not limited to, siding, studs, rafters, floor joists, fascia, subfloor, sheathing, and trim boards.
 
-<a id="sec-8516-b-7"></a>(7) Information regarding the substructure, foundation walls and footings, porches, patios and steps, air vents, abutments, attic spaces, roof framing that includes the eaves, rafters, fascias, exposed timbers, exposed sheathing, ceiling joists, and attic walls, or other parts subject to attack by wood destroying pests or organisms. Conditions usually deemed likely to lead to infestation or infection, such as earth-wood contacts, excessive cellulose debris, faulty grade levels, excessive moisture conditions, evidence of roof leaks, and insufficient ventilation are to be reported.
+(7) Information regarding the substructure, foundation walls and footings, porches, patios and steps, air vents, abutments, attic spaces, roof framing that includes the eaves, rafters, fascias, exposed timbers, exposed sheathing, ceiling joists, and attic walls, or other parts subject to attack by wood destroying pests or organisms. Conditions usually deemed likely to lead to infestation or infection, such as earth-wood contacts, excessive cellulose debris, faulty grade levels, excessive moisture conditions, evidence of roof leaks, and insufficient ventilation are to be reported.
 
-<a id="sec-8516-b-8"></a>(8) One of the following statements, as appropriate, printed in bold type:
+(8) One of the following statements, as appropriate, printed in bold type:
 
-<a id="sec-8516-b-8-A"></a>(A) The exterior surface of the roof was not inspected. If you want the water tightness of the roof determined, you should contact a roofing contractor who is licensed by the Contractors State License Board.
+(A) The exterior surface of the roof was not inspected. If you want the water tightness of the roof determined, you should contact a roofing contractor who is licensed by the Contractors State License Board.
 
-<a id="sec-8516-b-8-B"></a>(B) The exterior surface of the roof was inspected to determine whether or not wood destroying pests or organisms are present.
+(B) The exterior surface of the roof was inspected to determine whether or not wood destroying pests or organisms are present.
 
-<a id="sec-8516-b-9"></a>(9) Indication or description of any areas that are inaccessible or not inspected with recommendation for further inspection if practicable. If, after the report has been made in compliance with this section, authority is given later to open inaccessible areas, a supplemental report on conditions in these areas shall be made.
+(9) Indication or description of any areas that are inaccessible or not inspected with recommendation for further inspection if practicable. If, after the report has been made in compliance with this section, authority is given later to open inaccessible areas, a supplemental report on conditions in these areas shall be made.
 
-<a id="sec-8516-b-10"></a>(10) Recommendations for corrective measures.
+(10) Recommendations for corrective measures.
 
-<a id="sec-8516-b-11"></a>(11) Information regarding the pesticide or pesticides to be used for their control or prevention as set forth in [subdivision (a) of Section 8538][BPC 8538(a)].
+(11) Information regarding the pesticide or pesticides to be used for their control or prevention as set forth in [subdivision (a) of Section 8538][BPC 8538(a)].
 
-<a id="sec-8516-b-12"></a>(12) The inspection report shall clearly disclose that if requested by the person ordering the original report, a reinspection of the structure will be performed if an estimate or bid for making repairs was given with the original inspection report, or thereafter.
+(12) The inspection report shall clearly disclose that if requested by the person ordering the original report, a reinspection of the structure will be performed if an estimate or bid for making repairs was given with the original inspection report, or thereafter.
 
 An estimate or bid shall be given separately allocating the costs to perform each and every recommendation for corrective measures as specified in subdivision (c) with the original inspection report if the person who ordered the original inspection report so requests, and if the registered company is regularly in the business of performing each corrective measure.
 
@@ -483,7 +483,7 @@ After four months from an original inspection, all inspections shall be original
 
 Any reinspection shall be performed for not more than the price of the registered company’s original inspection price and shall be completed within 10 business days after a reinspection has been ordered.
 
-<a id="sec-8516-b-13"></a>(13) The inspection report shall contain the following statement, printed in boldface type:
+(13) The inspection report shall contain the following statement, printed in boldface type:
 
 <br/>
 
@@ -873,11 +873,11 @@ In the case of Branch 2 or Branch 3 registered company applications, the notice 
 
 In either case, the notice shall be given to the owner, or owner’s agent, and tenant, if there is a tenant, in at least one of the following ways:
 
-<a id="sec-8538-b-1"></a>(1) First-class or electronic mail, if an electronic mail address has been provided.
+(1) First-class or electronic mail, if an electronic mail address has been provided.
 
-<a id="sec-8538-b-2"></a>(2) Posting in a conspicuous place on the real property.
+(2) Posting in a conspicuous place on the real property.
 
-<a id="sec-8538-b-3"></a>(3) Personal delivery.
+(3) Personal delivery.
 
 If the building is commercial or industrial, a notice shall be posted in a conspicuous place, unless the owner or owner’s agent objects, in addition to any other notification required by this section.
 

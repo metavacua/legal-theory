@@ -3471,11 +3471,11 @@ Proceedings for establishment of such zones or areas of benefit by resolution of
 
 The notice shall:
 
-<a id="sec-38745-b-1"></a>(1) Contain the text of the resolution.
+(1) Contain the text of the resolution.
 
-<a id="sec-38745-b-2"></a>(2) State the time and place for the hearing.
+(2) State the time and place for the hearing.
 
-<a id="sec-38745-b-3"></a>(3) State that at the hearing the testimony of all interested persons or taxpayers for or against the establishment of the area, the extent of the area or the furnishing of specified types of extended services will be heard.
+(3) State that at the hearing the testimony of all interested persons or taxpayers for or against the establishment of the area, the extent of the area or the furnishing of specified types of extended services will be heard.
 
 <a id="sec-38745-c"></a>(c) At the hearing protests against the establishment of the area, the extent of the area or the furnishing of specified types of services within the area may be made orally or in writing by any interested persons or taxpayers. Any protests pertaining to the regularity or sufficiency of the proceedings must be in writing and must clearly set forth the irregularities and defects to which objection is made. All written protests must be filed in the office of the city council on or before the time fixed for the hearing. The city council may waive any irregularities in the form or content of any written protest and at the hearing may correct minor defects in the proceedings.
 

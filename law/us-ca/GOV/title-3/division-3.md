@@ -107,25 +107,25 @@ For the adopted budget, the various forms, as prescribed by the Controller pursu
 
 For comparative purposes the amounts of financing sources shall be shown as follows:
 
-<a id="sec-29006-b-1"></a>(1) On an actual basis for the fiscal year two years prior to the budget year.
+(1) On an actual basis for the fiscal year two years prior to the budget year.
 
-<a id="sec-29006-b-2"></a>(2) On an actual basis, except for those sources that can only be estimated, for the fiscal year prior to the budget year.
+(2) On an actual basis, except for those sources that can only be estimated, for the fiscal year prior to the budget year.
 
-<a id="sec-29006-b-3"></a>(3) On an estimated basis for the budget year, as submitted by those officials or persons responsible, or as recommended by the administrative officer or auditor, as appropriate.
+(3) On an estimated basis for the budget year, as submitted by those officials or persons responsible, or as recommended by the administrative officer or auditor, as appropriate.
 
-<a id="sec-29006-b-4"></a>(4) On an estimated basis for the budget year, as approved, or as adopted, by the board.
+(4) On an estimated basis for the budget year, as approved, or as adopted, by the board.
 
 <a id="sec-29006-c"></a>(c) Financing uses for each budget unit, classified by the fund or funds from which financed, by the objects of expenditure, other financing uses, intrafund transfers, and transfers-out in accordance with the accounting procedures for counties and by such further classifications or requirements pertaining to county budget matters as prescribed by the Controller pursuant to [Section 30200][GOV 30200].
 
 For comparative purposes the amounts of financing uses shall be shown as follows:
 
-<a id="sec-29006-c-1"></a>(1) On an actual basis for the fiscal year two years prior to the budget year.
+(1) On an actual basis for the fiscal year two years prior to the budget year.
 
-<a id="sec-29006-c-2"></a>(2) On an actual basis, except for those uses that can only be estimated, for the fiscal year prior to the budget year.
+(2) On an actual basis, except for those uses that can only be estimated, for the fiscal year prior to the budget year.
 
-<a id="sec-29006-c-3"></a>(3) On an estimated basis for the budget year, as submitted by those officials or persons responsible, or as recommended by the administrative officer or auditor, as appropriate.
+(3) On an estimated basis for the budget year, as submitted by those officials or persons responsible, or as recommended by the administrative officer or auditor, as appropriate.
 
-<a id="sec-29006-c-4"></a>(4) On an estimated basis for the budget year, as approved, or as adopted, by the board.
+(4) On an estimated basis for the budget year, as approved, or as adopted, by the board.
 
 <a id="sec-29006-d"></a>(d) Appropriations for contingencies.
 

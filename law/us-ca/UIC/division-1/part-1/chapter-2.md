@@ -507,17 +507,17 @@ The department is authorized to enter into negotiations with the United States B
 
 The report shall include, but not be limited to, all of the following:
 
-<a id="sec-329-e-1"></a>(1) The number of cases of blatant violations and noncompliance with tax and cash-pay laws identified, audited, investigated, or prosecuted through civil action or referred for criminal prosecution.
+(1) The number of cases of blatant violations and noncompliance with tax and cash-pay laws identified, audited, investigated, or prosecuted through civil action or referred for criminal prosecution.
 
-<a id="sec-329-e-2"></a>(2) Actions taken by the strike force to publicize its activities.
+(2) Actions taken by the strike force to publicize its activities.
 
-<a id="sec-329-e-3"></a>(3) Efforts made by the strike force to establish an advertised telephone hotline for receiving referrals from the public.
+(3) Efforts made by the strike force to establish an advertised telephone hotline for receiving referrals from the public.
 
-<a id="sec-329-e-4"></a>(4) Procedures for improving information sharing among the agencies represented on the strike force.
+(4) Procedures for improving information sharing among the agencies represented on the strike force.
 
-<a id="sec-329-e-5"></a>(5) Steps taken by the strike force to improve cooperation among participating agencies, reduce duplication of effort, and improve voluntary compliance.
+(5) Steps taken by the strike force to improve cooperation among participating agencies, reduce duplication of effort, and improve voluntary compliance.
 
-<a id="sec-329-e-6"></a>(6) Recommendations for any statutory changes needed to accomplish the goals described in paragraph (8) of subdivision (c).
+(6) Recommendations for any statutory changes needed to accomplish the goals described in paragraph (8) of subdivision (c).
 
 <p class="history">Amended by Stats. 2019, Ch. 626, Sec. 2.   (AB 1296)   Effective January 1, 2020.</p>
 

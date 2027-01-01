@@ -807,9 +807,9 @@ Where the public administrator, public guardian, or public conservator, or an em
 
 The superior court may reduce or waive the fee established pursuant to this section under either of the following circumstances:
 
-<a id="sec-70660-b-1"></a>(1) The court has assumed jurisdiction under Article 11 (commencing with [Section 6180][BPC 6180]) of Chapter 4 of Division 3 of the Business and Professions Code over the law practice of the attorney with whom the document is deposited.
+(1) The court has assumed jurisdiction under Article 11 (commencing with [Section 6180][BPC 6180]) of Chapter 4 of Division 3 of the Business and Professions Code over the law practice of the attorney with whom the document is deposited.
 
-<a id="sec-70660-b-2"></a>(2) On a showing of hardship.
+(2) On a showing of hardship.
 
 <p class="history">Added by renumbering Section 26827.6 by Stats. 2005, Ch. 75, Sec. 66.   Effective July 19, 2005.   Operative January 1, 2006, by Sec. 156 of Ch. 75.</p>
 

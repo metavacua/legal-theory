@@ -2979,23 +2979,23 @@ The entry of a nolle prosequi is abolished, and neither the Attorney General nor
 
 However, if the previous termination was pursuant to [Section 859b][PEN 859b], 861, 871, or 995, the subsequent order terminating an action is not a bar to prosecution if:
 
-<a id="sec-1387-c-1"></a>(1) Good cause is shown why the preliminary examination was not held within 60 days from the date of arraignment or plea.
+(1) Good cause is shown why the preliminary examination was not held within 60 days from the date of arraignment or plea.
 
-<a id="sec-1387-c-2"></a>(2) The motion pursuant to [Section 995][PEN 995] was granted because of any of the following reasons:
+(2) The motion pursuant to [Section 995][PEN 995] was granted because of any of the following reasons:
 
-<a id="sec-1387-c-2-A"></a>(A) Present insanity of the defendant.
+(A) Present insanity of the defendant.
 
-<a id="sec-1387-c-2-B"></a>(B) A lack of counsel after the defendant elected to self-represent rather than being represented by appointed counsel.
+(B) A lack of counsel after the defendant elected to self-represent rather than being represented by appointed counsel.
 
-<a id="sec-1387-c-2-C"></a>(C) Ineffective assistance of counsel.
+(C) Ineffective assistance of counsel.
 
-<a id="sec-1387-c-2-D"></a>(D) Conflict of interest of defense counsel.
+(D) Conflict of interest of defense counsel.
 
-<a id="sec-1387-c-2-E"></a>(E) Violation of time deadlines based upon unavailability of defense counsel.
+(E) Violation of time deadlines based upon unavailability of defense counsel.
 
-<a id="sec-1387-c-2-F"></a>(F) Defendant’s motion to withdraw a waiver of the preliminary examination.
+(F) Defendant’s motion to withdraw a waiver of the preliminary examination.
 
-<a id="sec-1387-c-3"></a>(3) The motion pursuant to [Section 995][PEN 995] was granted after dismissal by the magistrate of the action pursuant to [Section 871][PEN 871] and was recharged pursuant to [Section 739][PEN 739].
+(3) The motion pursuant to [Section 995][PEN 995] was granted after dismissal by the magistrate of the action pursuant to [Section 871][PEN 871] and was recharged pursuant to [Section 739][PEN 739].
 
 <p class="history">Amended by Stats. 2022, Ch. 197, Sec. 27.   (SB 1493)   Effective January 1, 2023.</p>
 

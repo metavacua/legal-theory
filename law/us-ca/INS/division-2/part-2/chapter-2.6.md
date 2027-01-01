@@ -1657,13 +1657,13 @@ The premium for the converted policy shall be calculated on the insured’s age 
 
 Before issuing conversion coverage, the insurer may require, if adequate notice is provided to certificate holders in the certificate, that:
 
-<a id="sec-10236.5-c-1"></a>(1) The individual must have been continuously insured under the group policy, or any group policy which it replaced, for at least six months immediately prior to termination in order to be entitled to conversion coverage.
+(1) The individual must have been continuously insured under the group policy, or any group policy which it replaced, for at least six months immediately prior to termination in order to be entitled to conversion coverage.
 
-<a id="sec-10236.5-c-2"></a>(2) The insured must submit written application for a conversion policy within a reasonable period after termination of the group coverage, and the premium paid as directed by the insurer, in order that the conversion policy be issued effective on the day following termination of group coverage.
+(2) The insured must submit written application for a conversion policy within a reasonable period after termination of the group coverage, and the premium paid as directed by the insurer, in order that the conversion policy be issued effective on the day following termination of group coverage.
 
-<a id="sec-10236.5-c-3"></a>(3) The conversion policy contains a provision for a reduction of benefits if the insured has existing long-term care insurance, payable on an expense-incurred basis, which, together with the conversion policy, would result in payment of more than 100 percent of incurred expenses. This provision shall not be included in the conversion policy unless the reduction in benefits is reflected in a premium decrease or refund.
+(3) The conversion policy contains a provision for a reduction of benefits if the insured has existing long-term care insurance, payable on an expense-incurred basis, which, together with the conversion policy, would result in payment of more than 100 percent of incurred expenses. This provision shall not be included in the conversion policy unless the reduction in benefits is reflected in a premium decrease or refund.
 
-<a id="sec-10236.5-c-4"></a>(4) The conversion policy contains a provision limiting the payment for a single claim, spell of illness, or benefit period occurring at the time of conversion, to the amount that would have been payable had the group coverage remained in effect.
+(4) The conversion policy contains a provision limiting the payment for a single claim, spell of illness, or benefit period occurring at the time of conversion, to the amount that would have been payable had the group coverage remained in effect.
 
 <p class="history">Added by Stats. 1992, Ch. 1132, Sec. 35.   Effective January 1, 1993.</p>
 

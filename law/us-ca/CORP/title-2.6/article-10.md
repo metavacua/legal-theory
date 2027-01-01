@@ -73,15 +73,15 @@ For purposes of this article, the following definitions apply:
 
 The plan of conversion shall state all of the following:
 
-<a id="sec-17710.03-a-1"></a>(1) The terms and conditions of the conversion.
+(1) The terms and conditions of the conversion.
 
-<a id="sec-17710.03-a-2"></a>(2) The place of the organization of the converted entity and of the converting limited liability company and the name of the converted entity after conversion.
+(2) The place of the organization of the converted entity and of the converting limited liability company and the name of the converted entity after conversion.
 
-<a id="sec-17710.03-a-3"></a>(3) The manner of converting the membership interests of each of the members into shares of, securities of, or interests in, the converted entity.
+(3) The manner of converting the membership interests of each of the members into shares of, securities of, or interests in, the converted entity.
 
-<a id="sec-17710.03-a-4"></a>(4) The provisions of the governing documents for the converted entity, including the limited liability company articles of organization and operating agreement, or articles or certificate of incorporation if the converted entity is a corporation, to which the holders of interests in the converted entity are to be bound.
+(4) The provisions of the governing documents for the converted entity, including the limited liability company articles of organization and operating agreement, or articles or certificate of incorporation if the converted entity is a corporation, to which the holders of interests in the converted entity are to be bound.
 
-<a id="sec-17710.03-a-5"></a>(5) Any other details or provisions that are required by the laws under which the converted entity is organized, or that are desired by the parties.
+(5) Any other details or provisions that are required by the laws under which the converted entity is organized, or that are desired by the parties.
 
 <a id="sec-17710.03-b"></a><a id="sec-17710.03-b-1"></a>(b) (1) The plan of conversion shall be approved by all managers and a majority of the members of each class of membership interest or if there are no managers, a majority of the members of each class of membership of the converting limited liability company, unless a greater approval is required by the operating agreement of the converting limited liability company.
 
@@ -257,17 +257,17 @@ The following entities may be merged pursuant to this article:
 
 The agreement of merger shall be approved by all managers and a majority of the members of each class of membership interests of each constituent limited liability company, unless a greater approval is required by the operating agreement of the constituent limited liability company. Notwithstanding the previous sentence, if the members of any constituent limited liability company become personally liable for any obligations of a constituent limited liability company or constituent other business entity as a result of the merger, the principal terms of the agreement of merger shall be approved by all of the members of the constituent limited liability company, unless the agreement of merger provides that all members shall have the dissenters’ rights provided in Article 11 (commencing with [Section 17711.01][CORP 17711.01]). The agreement of merger shall be approved on behalf of each constituent other business entity by those persons required to approve the merger by the laws under which it is organized. Other persons, including a parent of a constituent limited liability company, may be parties to the agreement of merger. The agreement of merger shall state all of the following:
 
-<a id="sec-17710.12-a-1"></a>(1) The terms and conditions of the merger.
+(1) The terms and conditions of the merger.
 
-<a id="sec-17710.12-a-2"></a>(2) The name and place of the organization of the surviving limited liability company or surviving other business entity, and of each disappearing limited liability company and disappearing other business entity, and the agreement of merger may change the name of the surviving limited liability company, the new name may be the same as or similar to the name of a disappearing domestic or foreign limited liability company, subject to [Section 17701.08][CORP 17701.08].
+(2) The name and place of the organization of the surviving limited liability company or surviving other business entity, and of each disappearing limited liability company and disappearing other business entity, and the agreement of merger may change the name of the surviving limited liability company, the new name may be the same as or similar to the name of a disappearing domestic or foreign limited liability company, subject to [Section 17701.08][CORP 17701.08].
 
-<a id="sec-17710.12-a-3"></a>(3) The manner of converting the membership interests of each of the constituent limited liability companies into interests, shares, or other securities of the surviving limited liability company or surviving other business entity, and if limited liability company interests of any of the constituent limited liability companies are not to be converted solely into interests, shares, or other securities of the surviving limited liability company or surviving other business entity, the cash, property, rights, interests, or securities that the holders of the limited liability company interests are to receive in exchange for the membership interests, the cash, property, rights, interests, or securities that may be in addition to or in lieu of interests, shares, or other securities of the surviving limited liability company or surviving other business entity, or that the limited liability company interests are canceled without consideration.
+(3) The manner of converting the membership interests of each of the constituent limited liability companies into interests, shares, or other securities of the surviving limited liability company or surviving other business entity, and if limited liability company interests of any of the constituent limited liability companies are not to be converted solely into interests, shares, or other securities of the surviving limited liability company or surviving other business entity, the cash, property, rights, interests, or securities that the holders of the limited liability company interests are to receive in exchange for the membership interests, the cash, property, rights, interests, or securities that may be in addition to or in lieu of interests, shares, or other securities of the surviving limited liability company or surviving other business entity, or that the limited liability company interests are canceled without consideration.
 
-<a id="sec-17710.12-a-4"></a>(4) The amendments to the articles of organization of the surviving limited liability company, if applicable, to be effected by the merger, if any.
+(4) The amendments to the articles of organization of the surviving limited liability company, if applicable, to be effected by the merger, if any.
 
-<a id="sec-17710.12-a-5"></a>(5) Any other details or provisions that are required by the laws under which any constituent other business entity is organized, including, if a domestic corporation is a party to the merger, as provided in [subdivision (b) of Section 1113][CORP 1113(b)].
+(5) Any other details or provisions that are required by the laws under which any constituent other business entity is organized, including, if a domestic corporation is a party to the merger, as provided in [subdivision (b) of Section 1113][CORP 1113(b)].
 
-<a id="sec-17710.12-a-6"></a>(6) Any other details or provisions that are desired, including, without limitation, a provision for the treatment of fractional membership interests.
+(6) Any other details or provisions that are desired, including, without limitation, a provision for the treatment of fractional membership interests.
 
 <a id="sec-17710.12-b"></a><a id="sec-17710.12-b-1"></a>(b) (1) Each membership interest of the same class of any constituent limited liability company, other than a membership interest in another constituent limited liability company that is being canceled and that is held by a constituent limited liability company or its parent or a limited liability company of which the constituent limited liability company is a parent shall, unless all members of the class consent, be treated equally with respect to any distribution of cash, property, rights, interests, or securities.
 

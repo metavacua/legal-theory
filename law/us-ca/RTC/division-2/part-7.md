@@ -43,11 +43,11 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 The insurance is upon a customary ocean marine form and such hull and the risks mentioned in (b) above are covered for one who is in the business of:
 
-<a id="sec-12002-b-1"></a>(1) Renting or chartering boats;
+(1) Renting or chartering boats;
 
-<a id="sec-12002-b-2"></a>(2) Using boats himself for commercial purposes; or
+(2) Using boats himself for commercial purposes; or
 
-<a id="sec-12002-b-3"></a>(3) Building or repairing boats.
+(3) Building or repairing boats.
 
 Insurance not included in “ocean marine insurance” by this section shall be taxed in accordance with the other provisions of subdivision (g) of Section 28 of Article XIII of the Constitution.
 

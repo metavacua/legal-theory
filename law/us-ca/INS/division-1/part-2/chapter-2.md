@@ -629,13 +629,13 @@ Notwithstanding [Section 1100][INS 1100], a domestic insurer may make excess fun
 
 The grounds for finding an investment unsound or hazardous may include, but are not limited to, the following determinations:
 
-<a id="sec-1192.9-d-1"></a>(1) The investment company’s investment adviser or subadviser lacks sufficient investment experience to render reliable investment advice; or lacks good professional character or good standing with any securities licensing authorities having jurisdiction over them.
+(1) The investment company’s investment adviser or subadviser lacks sufficient investment experience to render reliable investment advice; or lacks good professional character or good standing with any securities licensing authorities having jurisdiction over them.
 
-<a id="sec-1192.9-d-2"></a>(2) The portfolio turnover rate of the investment company is excessive in relation to its investment goals.
+(2) The portfolio turnover rate of the investment company is excessive in relation to its investment goals.
 
-<a id="sec-1192.9-d-3"></a>(3) The investment company’s annual investment management fee, or other fees or charges incurred by the investment company or the insurer, are not reasonable when compared to charges or fees associated with similar investment companies.
+(3) The investment company’s annual investment management fee, or other fees or charges incurred by the investment company or the insurer, are not reasonable when compared to charges or fees associated with similar investment companies.
 
-<a id="sec-1192.9-d-4"></a>(4) An investment company fails to mirror substantially any security index upon which its stated investment policy is based.
+(4) An investment company fails to mirror substantially any security index upon which its stated investment policy is based.
 
 <p class="history">Amended by Stats. 2010, Ch. 400, Sec. 5.   (AB 2782)   Effective January 1, 2011.</p>
 
@@ -907,9 +907,9 @@ If, after a hearing, the commissioner is satisfied that an insurer is carrying u
 
 In the case of real estate, not of a character described in subdivision (a), (b), (h), or (i) of [Section 1194.86][INS 1194.86], which has been held by the insurer for more than five years, the commissioner may order the insurer to dispose of the real estate within six months if, after a hearing, the commissioner is satisfied that:
 
-<a id="sec-1194.87-b-1"></a>(1) The insurer has refused reasonable offers for the sale of the real estate, or
+(1) The insurer has refused reasonable offers for the sale of the real estate, or
 
-<a id="sec-1194.87-b-2"></a>(2) The real estate may be disposed of without undue hardship to the insurer.
+(2) The real estate may be disposed of without undue hardship to the insurer.
 
 For the purpose of enabling him or her to determine whether to issue an order pursuant to this section, the commissioner, if he or she is not satisfied with the appraisal furnished at his or her request by the insurer, may appraise the real estate at the expense of the insurer.
 

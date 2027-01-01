@@ -1059,9 +1059,9 @@ Utility services to which this section applies are natural gas or liquid propane
 
 Management shall disclose this information prior to the inception of the tenancy or upon discovery and shall complete either of the following:
 
-<a id="sec-798.43-a-1"></a>(1) Enter into a mutual written agreement with the homeowner for compensation by management for the cost of the portion of the service measured by the homeowner’s meter for the common area facilities or equipment to the extent that this cost accrues on or after January 1, 1991.
+(1) Enter into a mutual written agreement with the homeowner for compensation by management for the cost of the portion of the service measured by the homeowner’s meter for the common area facilities or equipment to the extent that this cost accrues on or after January 1, 1991.
 
-<a id="sec-798.43-a-2"></a>(2) Discontinue using the meter on the homeowner’s site for the utility service to the common area facilities and equipment.
+(2) Discontinue using the meter on the homeowner’s site for the utility service to the common area facilities and equipment.
 
 <a id="sec-798.43-b"></a>(b) On and after January 1, 1994, if the electric meter on the homeowner’s site measures electricity for lighting mandated by [Section 18602][HSC 18602] of the Health and Safety Code and this lighting provides lighting for the homeowner’s site, management shall be required to comply with subdivision (a).
 
@@ -2909,9 +2909,9 @@ This notice is given pursuant to [Section 800.36][CIV 800.36] of the Civil Code 
 
 The floating home will be deemed abandoned within the meaning of [Section 1951.2][CIV 1951.2] of the Civil Code and your lease will terminate on \_\_\_\_ (here insert a date not less than 15 days after this notice is served personally or, if mailed, not less than 18 days after this notice is deposited in the mail) unless before that date the undersigned receives at the address indicated below a written notice from you stating both of the following:
 
-<a id="sec-800.36-d-1"></a>(1) Your intent not to abandon the floating home.
+(1) Your intent not to abandon the floating home.
 
-<a id="sec-800.36-d-2"></a>(2) An address at which you may be served by certified mail in any action for unlawful detainer of the floating home marina.
+(2) An address at which you may be served by certified mail in any action for unlawful detainer of the floating home marina.
 
 You are required to pay the rent due and unpaid on this marina as required by the lease, and your failure to do so can lead to a court proceeding against you. <br/>Dated: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br/>
 
@@ -3657,15 +3657,15 @@ The following land burdens, or servitudes upon land, may be attached to other la
 
 As used in this section, “solar energy system” means either of the following that is designed to serve one utility retail customer on the same property, more than one utility retail customer on the same property, one utility retail customer on the same, adjacent, or contiguous properties, or more than one utility retail customer on the same, adjacent or contiguous properties, and is not designed for procurement of electricity by an electric utility:
 
-<a id="sec-801.5-a-1"></a>(1) Any solar collector or other solar energy device whose primary purpose is to provide for the collection, storage, and distribution of solar energy for space heating, space cooling, electric generation, or water heating.
+(1) Any solar collector or other solar energy device whose primary purpose is to provide for the collection, storage, and distribution of solar energy for space heating, space cooling, electric generation, or water heating.
 
-<a id="sec-801.5-a-2"></a>(2) A structural design feature, including the following:
+(2) A structural design feature, including the following:
 
-<a id="sec-801.5-a-2-A"></a>(A) Solar racking, solar mounting, and elevated solar support structures, including, but not limited to, solar carports, solar shade structures, solar awnings, solar canopies, and solar patio covers, regardless of whether the feature is on the ground or on a building. Elevated solar support structures include the aboveground superstructure and associated foundation elements that support the solar collectors or other solar energy devices described in paragraph (1).
+(A) Solar racking, solar mounting, and elevated solar support structures, including, but not limited to, solar carports, solar shade structures, solar awnings, solar canopies, and solar patio covers, regardless of whether the feature is on the ground or on a building. Elevated solar support structures include the aboveground superstructure and associated foundation elements that support the solar collectors or other solar energy devices described in paragraph (1).
 
-<a id="sec-801.5-a-2-B"></a>(B) Any design feature whose primary purpose is to provide for the collection, storage, and distribution of solar energy for electricity generation, space heating or cooling, or for water heating.
+(B) Any design feature whose primary purpose is to provide for the collection, storage, and distribution of solar energy for electricity generation, space heating or cooling, or for water heating.
 
-<a id="sec-801.5-a-2-C"></a>(C) Any photovoltaic device or technology that is integrated into a building, including, but not limited to, photovoltaic windows, siding, and roofing shingles or tiles.
+(C) Any photovoltaic device or technology that is integrated into a building, including, but not limited to, photovoltaic windows, siding, and roofing shingles or tiles.
 
 <a id="sec-801.5-b"></a>(b) Any instrument creating a solar easement shall include, at a minimum, all of the following:
 

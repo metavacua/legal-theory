@@ -1023,31 +1023,31 @@ If an employee of a school district, including a district having the merit syste
 
 The types of functions are:
 
-<a id="sec-44065-a-1"></a>(1) The work of instructors and the instructional program for pupils.
+(1) The work of instructors and the instructional program for pupils.
 
-<a id="sec-44065-a-2"></a>(2) Educational or vocational counseling, guidance and placement services.
+(2) Educational or vocational counseling, guidance and placement services.
 
-<a id="sec-44065-a-3"></a>(3) School extracurricular activities related to, and an outgrowth of, the instructional and guidance program of the school.
+(3) School extracurricular activities related to, and an outgrowth of, the instructional and guidance program of the school.
 
-<a id="sec-44065-a-4"></a>(4) Planning courses of study to be used in the public schools of the state.
+(4) Planning courses of study to be used in the public schools of the state.
 
-<a id="sec-44065-a-5"></a>(5) The selection, collection, preparation, classification or demonstration of instructional materials of any course of study for use in the development of the instructional program in the schools of the state.
+(5) The selection, collection, preparation, classification or demonstration of instructional materials of any course of study for use in the development of the instructional program in the schools of the state.
 
-<a id="sec-44065-a-6"></a>(6) Research connected with the evaluation and efficiency of the instructional program.
+(6) Research connected with the evaluation and efficiency of the instructional program.
 
-<a id="sec-44065-a-7"></a>(7) The school health program.
+(7) The school health program.
 
-<a id="sec-44065-a-8"></a>(8) Activities connected with the enforcement of the laws relating to compulsory education, coordination of child welfare activities involving the school and the home, and the school adjustment of pupils.
+(8) Activities connected with the enforcement of the laws relating to compulsory education, coordination of child welfare activities involving the school and the home, and the school adjustment of pupils.
 
-<a id="sec-44065-a-9"></a>(9) The school library services.
+(9) The school library services.
 
-<a id="sec-44065-a-10"></a>(10) The preparation and distribution of instructional materials.
+(10) The preparation and distribution of instructional materials.
 
-<a id="sec-44065-a-11"></a>(11) The in-service training of teachers, principals, or other certificated personnel.
+(11) The in-service training of teachers, principals, or other certificated personnel.
 
-<a id="sec-44065-a-12"></a>(12) The interpretation and evaluation of the school instructional program.
+(12) The interpretation and evaluation of the school instructional program.
 
-<a id="sec-44065-a-13"></a>(13) The examination, selection, or assignment of teachers, principals, or other certificated personnel involved in the instructional program.
+(13) The examination, selection, or assignment of teachers, principals, or other certificated personnel involved in the instructional program.
 
 <a id="sec-44065-b"></a>(b) Any person who was employed by a district or by a county superintendent of schools before July 1, 1963, to perform any of the services designated by the Commission on Teacher Credentialing to require a supervision or administration credential, may continue to perform such services without possessing the credential otherwise required as long as he remains continuously employed to perform the same services in that county superintendent’s office or in that district in which he was employed on that date, or is continuously employed to perform the same services in a district which results from a reorganization involving the same district.
 
@@ -1093,7 +1093,7 @@ Any person who, on June 30, 1965, was serving in a position requiring certificat
 
 ### [44068.5.](../../../../../../src/law/us-ca/EDC/44068.5.xml "EDC44068.5.19869163") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=44068.5.)
 
-Any person who, on July 1, 1986, was serving in a position requiring certification qualifications pursuant to the provisions of [paragraph (6) of subdivision (a) of Section 44065][EDC 44065(a)(6)] as amended by Chapter 905 of the Statutes of 1985, shall be deemed to be an employee in a position requiring certification qualifications for as long as he or she holds that position after January 1, 1987, and that position shall be deemed to be a certificated position for as long as this person holds that position.
+Any person who, on July 1, 1986, was serving in a position requiring certification qualifications pursuant to the provisions of [paragraph (6) of subdivision (a) of Section 44065][EDC 44065] as amended by Chapter 905 of the Statutes of 1985, shall be deemed to be an employee in a position requiring certification qualifications for as long as he or she holds that position after January 1, 1987, and that position shall be deemed to be a certificated position for as long as this person holds that position.
 
 <p class="history">Added by Stats. 1986, Ch. 916, Sec. 3.</p>
 
@@ -1292,7 +1292,6 @@ For the purposes of this article, the following terms have the following meaning
 [EDC 44053]: #sec-44053
 [EDC 44053(a)]: #sec-44053-a
 [EDC 44065]: #sec-44065
-[EDC 44065(a)(6)]: #sec-44065-a-6
 [EDC 44112(e)]: #sec-44112-e
 [EDC 44113]: #sec-44113
 [EDC 44200]: chapter-2.md#sec-44200

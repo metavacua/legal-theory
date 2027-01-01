@@ -171,21 +171,21 @@ The Office of Emergency Services may expend funds for local domestic violence pr
 
 The goals and functions of the program shall include all of the following:
 
-<a id="sec-13823.4-b-1"></a>(1) Promotion of community involvement through public education geared specifically toward reaching and educating the friends and neighbors of members of violent families.
+(1) Promotion of community involvement through public education geared specifically toward reaching and educating the friends and neighbors of members of violent families.
 
-<a id="sec-13823.4-b-2"></a>(2) Development and dissemination of model protocols for the training of criminal justice system personnel in domestic violence intervention and prevention.
+(2) Development and dissemination of model protocols for the training of criminal justice system personnel in domestic violence intervention and prevention.
 
-<a id="sec-13823.4-b-3"></a>(3) Increasing citizen involvement in family violence prevention.
+(3) Increasing citizen involvement in family violence prevention.
 
-<a id="sec-13823.4-b-4"></a>(4) Identification and testing of family violence prevention models.
+(4) Identification and testing of family violence prevention models.
 
-<a id="sec-13823.4-b-5"></a>(5) Replication of successful models, as appropriate, through the state.
+(5) Replication of successful models, as appropriate, through the state.
 
-<a id="sec-13823.4-b-6"></a>(6) Identification and testing of domestic violence model protocols and intervention systems in major service delivery institutions.
+(6) Identification and testing of domestic violence model protocols and intervention systems in major service delivery institutions.
 
-<a id="sec-13823.4-b-7"></a>(7) Development of informational materials and seminars to enable emulation or adaptation of the models by other communities.
+(7) Development of informational materials and seminars to enable emulation or adaptation of the models by other communities.
 
-<a id="sec-13823.4-b-8"></a>(8) Provision of domestic violence prevention education and skills to students in schools.
+(8) Provision of domestic violence prevention education and skills to students in schools.
 
 <a id="sec-13823.4-c"></a>(c) The Director of Emergency Services shall allocate funds to local centers meeting the criteria for funding that shall be established by the Office of Emergency Services in consultation with practitioners and experts in the field of family violence prevention. All centers receiving funds pursuant to this section shall have had an ongoing recognized program, supported by either public or private funds, dealing with an aspect of family violence, for at least two years prior to the date specified for submission of applications for funding pursuant to this section. All centers funded pursuant to this section shall utilize volunteers to the greatest extent possible.
 

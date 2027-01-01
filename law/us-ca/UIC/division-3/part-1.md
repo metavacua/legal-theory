@@ -1141,13 +1141,13 @@ The Legislature finds and declares the following:
 
 The purpose of this chapter is to establish a strategically designed employment training program to promote a healthy labor market in a growing, competitive economy that shall fund only projects that meet the following criteria:
 
-<a id="sec-10200-a-1"></a>(1) Foster creation of high-wage, high-skilled jobs, or foster retention of high-wage, high-skilled jobs in manufacturing and other industries that are threatened by out-of-state and global competition, including, but not limited to, those industries in which targeted training resources for California’s small- and medium-sized business suppliers will increase the state’s competitiveness to secure federal, private sector, and other nonstate funds, and, in addition, provide for retraining contracts in companies that make a monetary or in-kind contribution to the funded training enhancements.
+(1) Foster creation of high-wage, high-skilled jobs, or foster retention of high-wage, high-skilled jobs in manufacturing and other industries that are threatened by out-of-state and global competition, including, but not limited to, those industries in which targeted training resources for California’s small- and medium-sized business suppliers will increase the state’s competitiveness to secure federal, private sector, and other nonstate funds, and, in addition, provide for retraining contracts in companies that make a monetary or in-kind contribution to the funded training enhancements.
 
-<a id="sec-10200-a-2"></a>(2) Encourage industry-based investment in human resources development that promotes the competitiveness of California industry through productivity and product quality enhancements.
+(2) Encourage industry-based investment in human resources development that promotes the competitiveness of California industry through productivity and product quality enhancements.
 
-<a id="sec-10200-a-3"></a>(3) Result in secure jobs for those who successfully complete training. All training shall be customized to the specific requirements of one or more employers or a discrete industry and shall include general skills, including soft skills, that trainees can use in the future.
+(3) Result in secure jobs for those who successfully complete training. All training shall be customized to the specific requirements of one or more employers or a discrete industry and shall include general skills, including soft skills, that trainees can use in the future.
 
-<a id="sec-10200-a-4"></a>(4) Supplement, rather than displace, funds available through existing programs conducted by employers and government-funded training programs, such as the federal Workforce Innovation and Opportunity Act of 2014 (29 U.S.C. Sec. 3101 et seq.), the Carl D. Perkins Vocational Education Act (Public Law 98-524), CalWORKs (Chapter 2 (commencing with [Section 11200][WIC 11200]) of Part 3 of Division 9 of the Welfare and Institutions Code), the former Enterprise Zone Act (Chapter 12.8 (commencing with [Section 7070][GOV 7070]) of Division 7 of Title 1 of the Government Code), and the McKinney-Vento Homeless Assistance Act (42 U.S.C. Sec. 11301 et seq.), the California Community Colleges Economic Development Program, or apportionment funds allocated to the community colleges, regional occupational centers and programs, or other local educational agencies.
+(4) Supplement, rather than displace, funds available through existing programs conducted by employers and government-funded training programs, such as the federal Workforce Innovation and Opportunity Act of 2014 (29 U.S.C. Sec. 3101 et seq.), the Carl D. Perkins Vocational Education Act (Public Law 98-524), CalWORKs (Chapter 2 (commencing with [Section 11200][WIC 11200]) of Part 3 of Division 9 of the Welfare and Institutions Code), the former Enterprise Zone Act (Chapter 12.8 (commencing with [Section 7070][GOV 7070]) of Division 7 of Title 1 of the Government Code), and the McKinney-Vento Homeless Assistance Act (42 U.S.C. Sec. 11301 et seq.), the California Community Colleges Economic Development Program, or apportionment funds allocated to the community colleges, regional occupational centers and programs, or other local educational agencies.
 
 <a id="sec-10200-b"></a>(b) The Employment Training Panel, in funding projects that meet the requirements of subdivision (a), shall give funding priority to those projects that best meet the following goals:
 
@@ -1515,7 +1515,7 @@ To assist the panel and the Legislature in assessing the impact of this chapter 
 
 ### [10214.5.](../../../../src/law/us-ca/UIC/10214.5.xml "UIC10214.5.20182164") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&sectionNum=10214.5.)
 
-<a id="sec-10214.5-a"></a>(a) The panel may allocate up to 15 percent of the annually available training funds for the purpose of funding special employment training projects that improve the skills and employment security of frontline workers, as defined in [subdivision (a) of Section 10200][UIC 10200(a)]. Notwithstanding any other provision of this chapter, participants in these projects are not required to meet the eligibility criteria set forth in [paragraph (1) of subdivision (a) of Section 10200][UIC 10200(a)(1)] or [subdivision (c) of Section 10201][UIC 10201(c)].
+<a id="sec-10214.5-a"></a>(a) The panel may allocate up to 15 percent of the annually available training funds for the purpose of funding special employment training projects that improve the skills and employment security of frontline workers, as defined in [subdivision (a) of Section 10200][UIC 10200(a)]. Notwithstanding any other provision of this chapter, participants in these projects are not required to meet the eligibility criteria set forth in [paragraph (1) of subdivision (a) of Section 10200][UIC 10200] or [subdivision (c) of Section 10201][UIC 10201(c)].
 
 <a id="sec-10214.5-b"></a>(b) The panel shall, on an annual basis or as needed in response to a proclamation of a state of emergency issued by the Governor under the California Emergency Services Act (Chapter 7 (commencing with [Section 8550][GOV 8550]) of Division 1 of Title 2 of the Government Code), identify industries and occupations that shall be priorities for funding under this section. Training shall be targeted, but not limited, to frontline workers who earn at least the state average hourly wage.
 
@@ -1575,7 +1575,7 @@ The panel shall allocate funds available in the annual Budget Act for training p
 
 <a id="sec-10214.7-c"></a>(c) For purposes of this section, the panel may waive, if necessary, any of the following:
 
-<a id="sec-10214.7-c-1"></a>(1) The employer eligibility criteria outlined in [paragraph (1) of subdivision (a) of Section 10200][UIC 10200(a)(1)].
+<a id="sec-10214.7-c-1"></a>(1) The employer eligibility criteria outlined in [paragraph (1) of subdivision (a) of Section 10200][UIC 10200].
 
 <a id="sec-10214.7-c-2"></a>(2) The minimum training wage requirements pursuant to [subdivision (g) of Section 10201][UIC 10201(g)].
 
@@ -1605,7 +1605,7 @@ The panel shall allocate funds available in the annual Budget Act for training p
 
 <a id="sec-10214.9-c"></a>(c) Notwithstanding any other provisions of this chapter, the panel shall waive any limitation on the hourly length of training programs to allow approval and funding for up to 750 hours of a licensed nurse training program; provided, however, that those funds be used to pay for up to 750 training hours that remain in the licensed nurse training program after the employee has completed the first 800 hours of that program.
 
-<a id="sec-10214.9-d"></a>(d) Notwithstanding any other provision of this chapter, employers that participate in the nurse training programs funded pursuant to this section, are not required to meet the eligibility criteria set forth in [paragraph (1) of subdivision (a) of Section 10200][UIC 10200(a)(1)].
+<a id="sec-10214.9-d"></a>(d) Notwithstanding any other provision of this chapter, employers that participate in the nurse training programs funded pursuant to this section, are not required to meet the eligibility criteria set forth in [paragraph (1) of subdivision (a) of Section 10200][UIC 10200].
 
 <p class="history">Amended by Stats. 2008, Ch. 497, Sec. 11.   Effective January 1, 2009.</p>
 
@@ -2034,7 +2034,6 @@ The Employment Development Department shall not expend over 5 percent of the sum
 [UIC 100]: ../division-1/part-1/chapter-1.md#sec-100
 [UIC 10200]: #sec-10200
 [UIC 10200(a)]: #sec-10200-a
-[UIC 10200(a)(1)]: #sec-10200-a-1
 [UIC 10200(b)]: #sec-10200-b
 [UIC 10201(a)]: #sec-10201-a
 [UIC 10201(c)]: #sec-10201-c

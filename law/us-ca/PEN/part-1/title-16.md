@@ -245,7 +245,7 @@ Sections 663 and 664 do not protect a person who, in attempting unsuccessfully t
 
 <a id="sec-667-a-4"></a>(4) As used in this subdivision, “serious felony” means a serious felony listed in [subdivision (c) of Section 1192.7][PEN 1192.7(c)].
 
-<a id="sec-667-a-5"></a>(5) This subdivision does not apply to a person convicted of selling, furnishing, administering, or giving, or offering to sell, furnish, administer, or give to a minor any methamphetamine-related drug or any precursors of methamphetamine unless the prior conviction was for a serious felony described in subparagraph (24) of subdivision (c) of Section 1192.7.
+<a id="sec-667-a-5"></a>(5) This subdivision does not apply to a person convicted of selling, furnishing, administering, or giving, or offering to sell, furnish, administer, or give to a minor any methamphetamine-related drug or any precursors of methamphetamine unless the prior conviction was for a serious felony described in [subparagraph (24) of subdivision (c) of Section 1192.7][PEN 1192.7].
 
 <a id="sec-667-b"></a>(b) It is the intent of the Legislature in enacting subdivisions (b) to (i), inclusive, to ensure longer prison sentences and greater punishment for those who commit a felony and have been previously convicted of one or more serious or violent felony offenses.
 
@@ -934,6 +934,7 @@ Whenever in this code the character or grade of an offense, or its punishment, i
 [PEN 1170.12]: ../part-2/title-7.md#sec-1170.12
 [PEN 1170.125]: ../part-2/title-7.md#sec-1170.125
 [PEN 1170.126]: ../part-2/title-7.md#sec-1170.126
+[PEN 1192.7]: ../part-2/title-8.md#sec-1192.7
 [PEN 1192.7(b)]: ../part-2/title-8.md#sec-1192.7-b
 [PEN 1192.7(c)]: ../part-2/title-8.md#sec-1192.7-c
 [PEN 12022]: ../part-4/title-2.md#sec-12022

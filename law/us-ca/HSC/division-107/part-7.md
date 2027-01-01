@@ -513,9 +513,9 @@ The department shall include provisions for onsite field approvals by available 
 
 If the city or county indicates that its review will include this certification, it shall do all of the following:
 
-<a id="sec-129885-b-1"></a>(1) Apply the applicable clinic provisions of the latest edition of the California Building Standards Code.
+(1) Apply the applicable clinic provisions of the latest edition of the California Building Standards Code.
 
-<a id="sec-129885-b-2"></a>(2) Certify in writing to the applicant within 30 days of completion of construction whether or not the standards have been met.
+(2) Certify in writing to the applicant within 30 days of completion of construction whether or not the standards have been met.
 
 <a id="sec-129885-c"></a>(c) If, upon initial submission, the city or county indicates that its plan review will not include this certification, the governing authority or owner shall submit the plans to the Department of Health Care Access and Information and the department shall review the plans for certification to determine whether or not the clinic project meets the standards propounded by the department in the California Building Standards Code.
 

@@ -611,9 +611,9 @@ Notwithstanding any other provision in this chapter, a change of ownership shall
 
 For purposes of this subdivision, “affiliated group” means one or more chains of corporations connected through stock ownership with a common parent corporation if both of the following conditions are met:
 
-<a id="sec-64-b-1"></a>(1) One hundred percent of the voting stock, exclusive of any share owned by directors, of each of the corporations, except the parent corporation, is owned by one or more of the other corporations.
+(1) One hundred percent of the voting stock, exclusive of any share owned by directors, of each of the corporations, except the parent corporation, is owned by one or more of the other corporations.
 
-<a id="sec-64-b-2"></a>(2) The common parent corporation owns, directly, 100 percent of the voting stock, exclusive of any shares owned by directors, of at least one of the other corporations.
+(2) The common parent corporation owns, directly, 100 percent of the voting stock, exclusive of any shares owned by directors, of at least one of the other corporations.
 
 <a id="sec-64-c"></a><a id="sec-64-c-1"></a>(c) (1) When a corporation, partnership, limited liability company, other legal entity, or any other person obtains control through direct or indirect ownership or control of more than 50 percent of the voting stock of any corporation, or obtains a majority ownership interest in any partnership, limited liability company, or other legal entity through the purchase or transfer of corporate stock, partnership, or limited liability company interest, or ownership interests in other legal entities, including any purchase or transfer of 50 percent or less of the ownership interest through which control or a majority ownership interest is obtained, the purchase or transfer of that stock or other interest shall be a change of ownership of the real property owned by the corporation, partnership, limited liability company, or other legal entity in which the controlling interest is obtained.
 
@@ -723,9 +723,9 @@ As used in this section, the terms “employer,” “employee benefit plan,” 
 
 The adjusted base year value of the property acquired shall be the lower of the fair market value of the property acquired or the value which is the sum of the following:
 
-<a id="sec-68-a-1"></a>(1) The adjusted base year value of the property from which the person was displaced.
+(1) The adjusted base year value of the property from which the person was displaced.
 
-<a id="sec-68-a-2"></a>(2) The amount, if any, by which the full cash value of the property acquired exceeds 120 percent of the amount received by the person for the property from which the person was displaced.
+(2) The amount, if any, by which the full cash value of the property acquired exceeds 120 percent of the amount received by the person for the property from which the person was displaced.
 
 The provisions of this section shall apply to eminent domain proceedings, acquisitions, or judgments of inverse condemnation after March 1, 1975, and shall affect only those assessments of that property which occur after June 8, 1982.
 
@@ -751,13 +751,13 @@ The provisions of this section shall apply to eminent domain proceedings, acquis
 
 The assessor shall use the following procedure in determining the appropriate replacement base year value of comparable replacement property:
 
-<a id="sec-69-b-1"></a>(1) If the full cash value of the comparable replacement property does not exceed 120 percent of the full cash value of the property substantially damaged or destroyed, then the adjusted base year value of the property substantially damaged or destroyed shall be transferred to the comparable replacement property as its replacement base year value.
+(1) If the full cash value of the comparable replacement property does not exceed 120 percent of the full cash value of the property substantially damaged or destroyed, then the adjusted base year value of the property substantially damaged or destroyed shall be transferred to the comparable replacement property as its replacement base year value.
 
-<a id="sec-69-b-2"></a>(2) If the full cash value of the replacement property exceeds 120 percent of the full cash value of the property substantially damaged or destroyed, then the amount of the full cash value over 120 percent of the full cash value of the property substantially damaged or destroyed shall be added to the adjusted base year value of the property substantially damaged or destroyed. The sum of these amounts shall become the replacement property’s replacement base year value.
+(2) If the full cash value of the replacement property exceeds 120 percent of the full cash value of the property substantially damaged or destroyed, then the amount of the full cash value over 120 percent of the full cash value of the property substantially damaged or destroyed shall be added to the adjusted base year value of the property substantially damaged or destroyed. The sum of these amounts shall become the replacement property’s replacement base year value.
 
-<a id="sec-69-b-3"></a>(3) If the full cash value of the comparable replacement property is less than the adjusted base year value of the property substantially damaged or destroyed, then that lower value shall become the replacement property’s base year value.
+(3) If the full cash value of the comparable replacement property is less than the adjusted base year value of the property substantially damaged or destroyed, then that lower value shall become the replacement property’s base year value.
 
-<a id="sec-69-b-4"></a>(4) The full cash value of the property substantially damaged or destroyed shall be the amount of its full cash value immediately prior to its substantial damage or destruction, as determined by the county assessor of the county in which the property is located.
+(4) The full cash value of the property substantially damaged or destroyed shall be the amount of its full cash value immediately prior to its substantial damage or destruction, as determined by the county assessor of the county in which the property is located.
 
 <a id="sec-69-c"></a>(c) For purposes of this section:
 

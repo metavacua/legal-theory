@@ -707,11 +707,11 @@ Each licensed finance lender shall:
 
 For purposes of this subdivision, an optical image reproduction shall meet all of the following requirements:
 
-<a id="sec-22337-e-1"></a>(1) The optical image storage media used to store the document shall be nonerasable write once, read many (WORM) optical image media that does not allow changes to the stored document.
+(1) The optical image storage media used to store the document shall be nonerasable write once, read many (WORM) optical image media that does not allow changes to the stored document.
 
-<a id="sec-22337-e-2"></a>(2) The optical image reproduction shall be made consistent with the minimum standards of quality approved by either the National Institute of Standards and Technology or the Association for Information and Image Management.
+(2) The optical image reproduction shall be made consistent with the minimum standards of quality approved by either the National Institute of Standards and Technology or the Association for Information and Image Management.
 
-<a id="sec-22337-e-3"></a>(3) Written authentication identifying the optical image reproduction as an exact unaltered copy of the note, trust deed, mortgage, security agreement, assignment or order shall be stamped or printed on the optical image reproduction.
+(3) Written authentication identifying the optical image reproduction as an exact unaltered copy of the note, trust deed, mortgage, security agreement, assignment or order shall be stamped or printed on the optical image reproduction.
 
 <a id="sec-22337-f"></a>(f) Deliver or cause to be delivered to the potential borrower, or any one thereof, at the time the licensee first requires or accepts any signed instrument or the payment of any fee, a statement showing in clear and distinct terms the name, address, and license number of the finance lender and the broker, if any.
 

@@ -473,45 +473,45 @@ Secure - 5: 75 percent
 
 Vulnerable - 6: 100 percent
 
-<a id="sec-922.41-i-1"></a>(1) In order for a domestic ceding insurer to qualify for full financial statement credit for reinsurance ceded to a certified reinsurer, the certified reinsurer shall maintain security in a form acceptable to the commissioner and consistent with [Section 922.5][INS 922.5], or in a multibeneficiary trust in accordance with [subdivision (d) of Section 922.4][INS 922.4(d)], except as otherwise provided in this subdivision. In order for a domestic insurer to qualify for full financial statement credit, reinsurance contracts entered into or renewed under this section shall include a proper funding clause that requires the certified reinsurer to provide and maintain security in an amount sufficient to avoid the imposition of a financial statement penalty on the ceding insurer under this section for reinsurance ceded to the certified reinsurer.
+(1) In order for a domestic ceding insurer to qualify for full financial statement credit for reinsurance ceded to a certified reinsurer, the certified reinsurer shall maintain security in a form acceptable to the commissioner and consistent with [Section 922.5][INS 922.5], or in a multibeneficiary trust in accordance with [subdivision (d) of Section 922.4][INS 922.4(d)], except as otherwise provided in this subdivision. In order for a domestic insurer to qualify for full financial statement credit, reinsurance contracts entered into or renewed under this section shall include a proper funding clause that requires the certified reinsurer to provide and maintain security in an amount sufficient to avoid the imposition of a financial statement penalty on the ceding insurer under this section for reinsurance ceded to the certified reinsurer.
 
-<a id="sec-922.41-i-2"></a>(2) If a certified reinsurer maintains a trust to fully secure its obligations subject to [subdivision (d) of Section 922.4][INS 922.4(d)], and chooses to secure its obligations incurred as a certified reinsurer in the form of a multibeneficiary trust, the certified reinsurer shall maintain separate trust accounts for its obligations incurred under reinsurance agreements issued or renewed as a certified reinsurer with reduced security as permitted by this subdivision or comparable laws of other United States jurisdictions and for its obligations subject to subdivision (d) of Section 922.4. It shall be a condition to the grant of certification under this section that the certified reinsurer shall have bound itself, by the language of the trust and agreement with the commissioner with principal regulatory oversight of each of those trust accounts, to fund, upon termination of any of those trust accounts, out of the remaining surplus of those trusts any deficiency of any other of those trust accounts.
+(2) If a certified reinsurer maintains a trust to fully secure its obligations subject to [subdivision (d) of Section 922.4][INS 922.4(d)], and chooses to secure its obligations incurred as a certified reinsurer in the form of a multibeneficiary trust, the certified reinsurer shall maintain separate trust accounts for its obligations incurred under reinsurance agreements issued or renewed as a certified reinsurer with reduced security as permitted by this subdivision or comparable laws of other United States jurisdictions and for its obligations subject to subdivision (d) of Section 922.4. It shall be a condition to the grant of certification under this section that the certified reinsurer shall have bound itself, by the language of the trust and agreement with the commissioner with principal regulatory oversight of each of those trust accounts, to fund, upon termination of any of those trust accounts, out of the remaining surplus of those trusts any deficiency of any other of those trust accounts.
 
-<a id="sec-922.41-i-3"></a>(3) The minimum trusteed surplus requirements provided in [subdivision (d) of Section 922.4][INS 922.4(d)] are not applicable with respect to a multibeneficiary trust maintained by a certified reinsurer for the purpose of securing obligations incurred under this subdivision, except that the trust shall maintain a minimum trusteed surplus of ten million dollars (\$10,000,000).
+(3) The minimum trusteed surplus requirements provided in [subdivision (d) of Section 922.4][INS 922.4(d)] are not applicable with respect to a multibeneficiary trust maintained by a certified reinsurer for the purpose of securing obligations incurred under this subdivision, except that the trust shall maintain a minimum trusteed surplus of ten million dollars (\$10,000,000).
 
-<a id="sec-922.41-i-4"></a>(4) With respect to obligations incurred by a certified reinsurer under this subdivision, if the security is insufficient, the commissioner shall reduce the allowable credit by an amount proportionate to the deficiency, and have the discretion to impose further reductions in allowable credit upon finding that there is a material risk that the certified reinsurer’s obligations will not be paid in full when due.
+(4) With respect to obligations incurred by a certified reinsurer under this subdivision, if the security is insufficient, the commissioner shall reduce the allowable credit by an amount proportionate to the deficiency, and have the discretion to impose further reductions in allowable credit upon finding that there is a material risk that the certified reinsurer’s obligations will not be paid in full when due.
 
-<a id="sec-922.41-i-5"></a>(5) For purposes of this subdivision, a certified reinsurer whose certification has been terminated for any reason shall be treated as a certified reinsurer required to secure 100 percent of its obligations.
+(5) For purposes of this subdivision, a certified reinsurer whose certification has been terminated for any reason shall be treated as a certified reinsurer required to secure 100 percent of its obligations.
 
-<a id="sec-922.41-i-5-A"></a>(A) As used in this subdivision, the term “terminated” means revocation, suspension, voluntary surrender, and inactive status.
+(A) As used in this subdivision, the term “terminated” means revocation, suspension, voluntary surrender, and inactive status.
 
-<a id="sec-922.41-i-5-B"></a>(B) If the commissioner continues to assign a higher rating as permitted by other provisions of this section, this requirement shall not apply to a certified reinsurer in inactive status or to a reinsurer whose certification has been suspended.
+(B) If the commissioner continues to assign a higher rating as permitted by other provisions of this section, this requirement shall not apply to a certified reinsurer in inactive status or to a reinsurer whose certification has been suspended.
 
-<a id="sec-922.41-i-6"></a>(6) The commissioner shall require the certified reinsurer to post 100-percent security in accordance with [Section 922.5][INS 922.5], for the benefit of the ceding insurer or its estate, upon the entry of an order of rehabilitation, liquidation, or conservation against the ceding insurer.
+(6) The commissioner shall require the certified reinsurer to post 100-percent security in accordance with [Section 922.5][INS 922.5], for the benefit of the ceding insurer or its estate, upon the entry of an order of rehabilitation, liquidation, or conservation against the ceding insurer.
 
-<a id="sec-922.41-i-7"></a>(7) Affiliated reinsurance transactions shall receive the same opportunity for reduced security requirements as all other reinsurance transactions.
+(7) Affiliated reinsurance transactions shall receive the same opportunity for reduced security requirements as all other reinsurance transactions.
 
-<a id="sec-922.41-i-8"></a>(8) In order to facilitate the prompt payment of claims, a certified reinsurer shall not be required to post security for catastrophe recoverables for a period of one year from the date of the first instance of a liability reserve entry by the ceding company as a result of a loss from a catastrophic occurrence that is likely to result in significant insured losses, as recognized by the commissioner. The one-year deferral period is contingent upon the certified reinsurer continuing to pay claims in a timely manner, as determined by the commissioner, in writing. Reinsurance recoverables for only the following lines of business as reported on the NAIC annual financial statement related specifically to the catastrophic occurrence shall be included in the deferral:
+(8) In order to facilitate the prompt payment of claims, a certified reinsurer shall not be required to post security for catastrophe recoverables for a period of one year from the date of the first instance of a liability reserve entry by the ceding company as a result of a loss from a catastrophic occurrence that is likely to result in significant insured losses, as recognized by the commissioner. The one-year deferral period is contingent upon the certified reinsurer continuing to pay claims in a timely manner, as determined by the commissioner, in writing. Reinsurance recoverables for only the following lines of business as reported on the NAIC annual financial statement related specifically to the catastrophic occurrence shall be included in the deferral:
 
-<a id="sec-922.41-i-8-A"></a>(A) Line 1: Fire.
+(A) Line 1: Fire.
 
-<a id="sec-922.41-i-8-B"></a>(B) Line 2: Allied lines.
+(B) Line 2: Allied lines.
 
-<a id="sec-922.41-i-8-C"></a>(C) Line 3: Farmowners’ multiple peril.
+(C) Line 3: Farmowners’ multiple peril.
 
-<a id="sec-922.41-i-8-D"></a>(D) Line 4: Homeowners’ multiple peril.
+(D) Line 4: Homeowners’ multiple peril.
 
-<a id="sec-922.41-i-8-E"></a>(E) Line 5: Commercial multiple peril.
+(E) Line 5: Commercial multiple peril.
 
-<a id="sec-922.41-i-8-F"></a>(F) Line 9: Inland marine.
+(F) Line 9: Inland marine.
 
-<a id="sec-922.41-i-8-G"></a>(G) Line 12: Earthquake.
+(G) Line 12: Earthquake.
 
-<a id="sec-922.41-i-8-H"></a>(H) Line 21: Auto physical damage.
+(H) Line 21: Auto physical damage.
 
-<a id="sec-922.41-i-9"></a>(9) Credit for reinsurance under this section shall apply only to reinsurance contracts entered into or renewed on or after the effective date of the certification of the assuming insurer. A reinsurance contract entered into before the effective date of the certification of the assuming insurer that is subsequently amended by mutual agreement of the parties to the reinsurance contract after the effective date of the certification of the assuming insurer, or a new reinsurance contract, covering a risk for which collateral was provided previously, shall only be subject to this section with respect to losses incurred and reserves reported from and after the effective date of the amendment or new contract.
+(9) Credit for reinsurance under this section shall apply only to reinsurance contracts entered into or renewed on or after the effective date of the certification of the assuming insurer. A reinsurance contract entered into before the effective date of the certification of the assuming insurer that is subsequently amended by mutual agreement of the parties to the reinsurance contract after the effective date of the certification of the assuming insurer, or a new reinsurance contract, covering a risk for which collateral was provided previously, shall only be subject to this section with respect to losses incurred and reserves reported from and after the effective date of the amendment or new contract.
 
-<a id="sec-922.41-i-10"></a>(10) This section shall not be construed to prohibit the parties to a reinsurance agreement from agreeing to provisions establishing security requirements that exceed the minimum security requirements established for certified reinsurers under this section.
+(10) This section shall not be construed to prohibit the parties to a reinsurance agreement from agreeing to provisions establishing security requirements that exceed the minimum security requirements established for certified reinsurers under this section.
 
 <a id="sec-922.41-j"></a>(j) A certified reinsurer that ceases to assume new business in this state may request to maintain its certification in inactive status in order to continue to qualify for a reduction in security for its in-force business. An inactive certified reinsurer shall continue to comply with all applicable requirements of this section, and the commissioner shall assign a rating that takes into account, if relevant, the reasons why the reinsurer is not assuming new business.
 
@@ -589,7 +589,7 @@ Vulnerable - 6: 100 percent
 
 <a id="sec-922.425-a-4-D"></a>(D) Each reinsurance agreement shall include a provision requiring the assuming insurer to provide security in an amount equal to 100 percent of the assuming insurer’s liabilities attributable to reinsurance ceded pursuant to that agreement if the assuming insurer resists enforcement of a final judgment that is enforceable under the law of the jurisdiction in which it was obtained or a properly enforceable arbitration award, whether obtained by the ceding insurer or by its legal successor on behalf of its resolution estate.
 
-<a id="sec-922.425-a-4-E"></a>(E) The assuming insurer shall confirm that it is not presently participating in any solvent scheme of arrangement which involves this state’s ceding insurers, and shall agree to notify the ceding insurer and the commissioner and to provide security in an amount equal to 100 percent of the assuming insurer’s liabilities to the ceding insurer, consistent with the terms of the scheme, if the assuming insurer enters into such a solvent scheme of arrangement. Security shall be in a form consistent with the provisions of [paragraph (1) of subdivision (i) of Section 922.41][INS 922.41(i)(1)] and [Section 922.5][INS 922.5] and as specified by regulation. For purposes of this section, “solvent scheme of arrangement” means a foreign or alien statutory or regulatory compromise procedure subject to requisite majority creditor approval and judicial sanction in the assuming insurer’s home jurisdiction either to finally commute liabilities of duly noticed classed members or creditors of a solvent debtor, or to reorganize or restructure the debts and obligations of a solvent debtor on a final basis, and that may be subject to judicial recognition and enforcement of the arrangement by a governing authority outside the ceding insurer’s home jurisdiction.
+<a id="sec-922.425-a-4-E"></a>(E) The assuming insurer shall confirm that it is not presently participating in any solvent scheme of arrangement which involves this state’s ceding insurers, and shall agree to notify the ceding insurer and the commissioner and to provide security in an amount equal to 100 percent of the assuming insurer’s liabilities to the ceding insurer, consistent with the terms of the scheme, if the assuming insurer enters into such a solvent scheme of arrangement. Security shall be in a form consistent with the provisions of [paragraph (1) of subdivision (i) of Section 922.41][INS 922.41] and [Section 922.5][INS 922.5] and as specified by regulation. For purposes of this section, “solvent scheme of arrangement” means a foreign or alien statutory or regulatory compromise procedure subject to requisite majority creditor approval and judicial sanction in the assuming insurer’s home jurisdiction either to finally commute liabilities of duly noticed classed members or creditors of a solvent debtor, or to reorganize or restructure the debts and obligations of a solvent debtor on a final basis, and that may be subject to judicial recognition and enforcement of the arrangement by a governing authority outside the ceding insurer’s home jurisdiction.
 
 <a id="sec-922.425-a-4-F"></a>(F) The assuming insurer shall agree, in writing, to meet the applicable information filing requirements as set forth in paragraph (5).
 
@@ -929,7 +929,6 @@ Nothing contained herein shall be deemed in any manner to limit, restrict or abr
 [INS 922.41(b)]: #sec-922.41-b
 [INS 922.41(g)]: #sec-922.41-g
 [INS 922.41(i)]: #sec-922.41-i
-[INS 922.41(i)(1)]: #sec-922.41-i-1
 [INS 922.42]: #sec-922.42
 [INS 922.425]: #sec-922.425
 [INS 922.5]: #sec-922.5

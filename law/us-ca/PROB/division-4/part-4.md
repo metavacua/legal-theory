@@ -2363,17 +2363,17 @@ Except as otherwise provided by statute, a guardian or conservator may borrow mo
 
 The court in its order may do any one or more of the following:
 
-<a id="sec-2551-c-1"></a>(1) Order that the amount specified in the petition, or a lesser amount, be borrowed.
+(1) Order that the amount specified in the petition, or a lesser amount, be borrowed.
 
-<a id="sec-2551-c-2"></a>(2) Prescribe the maximum rate of interest and the period of the loan.
+(2) Prescribe the maximum rate of interest and the period of the loan.
 
-<a id="sec-2551-c-3"></a>(3) Require that the interest and the whole or any part of the principal be paid from time to time out of the estate or any part thereof.
+(3) Require that the interest and the whole or any part of the principal be paid from time to time out of the estate or any part thereof.
 
-<a id="sec-2551-c-4"></a>(4) Require that the personal property used as security or any buildings on real property to be mortgaged or subjected to the deed of trust be insured for the further security of the lender and that the premiums be paid out of the estate.
+(4) Require that the personal property used as security or any buildings on real property to be mortgaged or subjected to the deed of trust be insured for the further security of the lender and that the premiums be paid out of the estate.
 
-<a id="sec-2551-c-5"></a>(5) Specify the purpose for which the money to be borrowed is to be applied.
+(5) Specify the purpose for which the money to be borrowed is to be applied.
 
-<a id="sec-2551-c-6"></a>(6) Prescribe such other terms and conditions concerning the transaction as the court determines to be to the advantage of the estate.
+(6) Prescribe such other terms and conditions concerning the transaction as the court determines to be to the advantage of the estate.
 
 <a id="sec-2551-d"></a>(d) The note and the mortgage or deed of trust, if any, shall be signed by the guardian or conservator.
 

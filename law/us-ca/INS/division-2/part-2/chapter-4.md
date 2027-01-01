@@ -27,15 +27,15 @@ source: ../../../../../src/law/us-ca/SOURCE.txt
 
 The types of insurance that insure more than one person and that are hereby exempted from [subdivision (c) of Section 10320][INS 10320(c)] (but family expense disability insurance only to the extent therein provided), and [Section 10401][INS 10401] (but only to the extent in this chapter provided) are:
 
-<a id="sec-10270-c-1"></a>(1) Blanket insurance, as defined in [subdivision (a) of Section 10270.2][INS 10270.2(a)].
+(1) Blanket insurance, as defined in [subdivision (a) of Section 10270.2][INS 10270.2(a)].
 
-<a id="sec-10270-c-2"></a>(2) Tuition refund insurance, as defined in [Section 10270.1][INS 10270.1].
+(2) Tuition refund insurance, as defined in [Section 10270.1][INS 10270.1].
 
-<a id="sec-10270-c-3"></a>(3) Group disability insurance, as defined in Sections 10270.5, 10270.505, and 10270.57.
+(3) Group disability insurance, as defined in Sections 10270.5, 10270.505, and 10270.57.
 
-<a id="sec-10270-c-4"></a>(4) Family expense disability insurance, as defined in [Section 10270.7][INS 10270.7].
+(4) Family expense disability insurance, as defined in [Section 10270.7][INS 10270.7].
 
-<a id="sec-10270-c-5"></a>(5) Unemployment compensation disability insurance, as defined in [paragraph (6) of subdivision (a) of Section 10270.2][INS 10270.2(a)(6)].
+(5) Unemployment compensation disability insurance, as defined in [paragraph (6) of subdivision (a) of Section 10270.2][INS 10270.2(a)(6)].
 
 <p class="history">Amended by Stats. 2018, Ch. 231, Sec. 15.   (AB 2045)   Effective January 1, 2019.</p>
 
@@ -1417,11 +1417,11 @@ An insurer may not:
 
 An insurer shall also include in any advertisement or marketing materials for these insurance policies all of the following:
 
-<a id="sec-10295.11-a-1"></a>(1) A statement that the policy or certificate pays proceeds that are or are not intended to receive favorable tax treatment under Section 101(g) of the Internal Revenue Code (26 U.S.C. Sec. 101(g)).
+(1) A statement that the policy or certificate pays proceeds that are or are not intended to receive favorable tax treatment under Section 101(g) of the Internal Revenue Code (26 U.S.C. Sec. 101(g)).
 
-<a id="sec-10295.11-a-2"></a>(2) A description of the accelerated death benefits provided by the policy, including a description of the acceleration of the death benefit to pay an unrestricted cash benefit when the insured has become chronically ill or otherwise eligible for benefits from a qualified event.
+(2) A description of the accelerated death benefits provided by the policy, including a description of the acceleration of the death benefit to pay an unrestricted cash benefit when the insured has become chronically ill or otherwise eligible for benefits from a qualified event.
 
-<a id="sec-10295.11-a-3"></a>(3) A comparison between the benefits provided by life insurance policies, riders, or endorsements that contain accelerated death benefits and the benefits provided by long-term care insurance.
+(3) A comparison between the benefits provided by life insurance policies, riders, or endorsements that contain accelerated death benefits and the benefits provided by long-term care insurance.
 
 <a id="sec-10295.11-b"></a>(b) Advertising for term life insurance policies or certificates that contain an accelerated death benefit to be attached to an existing term life policy shall include a prominent statement that the accelerated death benefit will terminate with the policy.
 

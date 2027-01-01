@@ -1905,19 +1905,19 @@ Notwithstanding any other provision contained in this division, the El Dorado Ir
 
 In the application of the above-specified acts to proceedings under this subdivision, the terms used in those acts shall have the following meanings:
 
-<a id="sec-22975-e-1"></a>(1) “City council” and “council” shall mean the board of directors of the district.
+(1) “City council” and “council” shall mean the board of directors of the district.
 
-<a id="sec-22975-e-2"></a>(2) “City” and “municipality” shall mean the district.
+(2) “City” and “municipality” shall mean the district.
 
-<a id="sec-22975-e-3"></a>(3) “Clerk” and “city clerk” shall mean the secretary.
+(3) “Clerk” and “city clerk” shall mean the secretary.
 
-<a id="sec-22975-e-4"></a>(4) “Superintendent of streets” and “street superintendent” and “city engineer” shall mean the general manager of the district or any other person appointed to perform such duties.
+(4) “Superintendent of streets” and “street superintendent” and “city engineer” shall mean the general manager of the district or any other person appointed to perform such duties.
 
-<a id="sec-22975-e-5"></a>(5) “Tax collector” shall mean the district tax collector.
+(5) “Tax collector” shall mean the district tax collector.
 
-<a id="sec-22975-e-6"></a>(6) “Treasurer” and “city treasurer” shall mean the person or officer who has charge of and makes payment of the funds of the district.
+(6) “Treasurer” and “city treasurer” shall mean the person or officer who has charge of and makes payment of the funds of the district.
 
-<a id="sec-22975-e-7"></a>(7) “Right-of-way” shall mean any parcel of land through which a right-of-way has been granted to the district for the purpose of constructing or maintaining any work or improvements which the district is authorized to do.
+(7) “Right-of-way” shall mean any parcel of land through which a right-of-way has been granted to the district for the purpose of constructing or maintaining any work or improvements which the district is authorized to do.
 
 The powers and duties conferred by such acts upon boards, officers and agents of cities shall be exercised by the board, officers and agents of the district, respectively.
 

@@ -857,11 +857,11 @@ The services of such special counsel and special investigators shall be a county
 
 The special counsel shall be retained under a contract executed by the presiding judge in the name of the county. The contract shall contain the following terms:
 
-<a id="sec-936.7-a-1"></a>(1) The types of legal services to be rendered to the grand jury; provided, (i) that the special counsel’s duties shall not include any legal advisory, investigative, or prosecutorial service that by statute is vested within the powers of the district attorney, and (ii) that the special counsel may not perform any investigative or prosecutorial service whatsoever except upon advance written approval by the presiding judge, which specifies the number of hours of these services, the hourly rate therefor, and the subject matter of the inquiry.
+(1) The types of legal services to be rendered to the grand jury; provided, (i) that the special counsel’s duties shall not include any legal advisory, investigative, or prosecutorial service that by statute is vested within the powers of the district attorney, and (ii) that the special counsel may not perform any investigative or prosecutorial service whatsoever except upon advance written approval by the presiding judge, which specifies the number of hours of these services, the hourly rate therefor, and the subject matter of the inquiry.
 
-<a id="sec-936.7-a-2"></a>(2) The hourly rate of compensation of the special counsel for legal advisory services delivered, together with a maximum contract amount payable for all services rendered under the contract during the term thereof, and all service authorizations issued pursuant thereto.
+(2) The hourly rate of compensation of the special counsel for legal advisory services delivered, together with a maximum contract amount payable for all services rendered under the contract during the term thereof, and all service authorizations issued pursuant thereto.
 
-<a id="sec-936.7-a-3"></a>(3) That the contract may be canceled in advance of the expiration of its term by the presiding judge pursuant to service upon the special counsel of 10 days’ advance written notice.
+(3) That the contract may be canceled in advance of the expiration of its term by the presiding judge pursuant to service upon the special counsel of 10 days’ advance written notice.
 
 <a id="sec-936.7-b"></a>(b) The maximum contract amount shall be determined by the board of supervisors and included in the grand jury’s annual operational budget. The maximum amount shall be subject to increase by the presiding judge through contract amendment during the term thereof, subject to and in compliance with the procedure prescribed by [Section 914.5][PEN 914.5].
 
