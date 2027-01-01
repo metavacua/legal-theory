@@ -9,6 +9,7 @@ Which law it belongs to, in this order:
      "Section 1 of Article XIII A of the California Constitution", also through what stands between: "Section 7000)
      of Division 3 of the Business and Professions Code", "Section 300 or 400 of the Penal Code"
   2. named right before it: "Penal Code Section 187"
+     "Section 4 of Article XIII D" alone is linked only within the Constitution itself
   3. otherwise the code it stands in (Labor Code 10, and the like in other codes: "Section" means a section of this
      code unless some other statute is mentioned), but not if another law is named earlier in the sentence.
 Refused: any other "of ..." after it; "former Section", and a section "as it read" or "as added" at some other time; a name that covers two references, as in "Section 3 and
@@ -34,6 +35,8 @@ SHARED = re.compile(r',? (?:and|or|to)(?: by| in| under| of)? %s|(?:,|,? (?:and|
                     % (PLACE, LEVEL + '[s]?', NUM, SUBS))
 CONSTITUTION = re.compile(r' of Article (%s) of the (?:California Constitution|Constitution of (?:the State of )?California)'
                           % ROMAN)
+# Only the constitutions number their articles in Roman numerals.
+ROMAN_ARTICLE = re.compile(r',? of Article (%s)\b(?P<federal>,? (?:of|to|in) the (?:United States|U\.S\.|[Ff]ederal) Constitution)?' % ROMAN)
 LAW_BEFORE = re.compile(r'(?:\bCode|U\.S\.C\.?|C\.F\.R\.?|\bCFR|\bRegulations|\bAct|\bConstitution|\bStatutes(?: of \d{4})?'
                         r'|\bReg\.|\bStat\.|\bRules?|\bCharter|\bOrder|\bCompact|\bAgreement|\bOrdinance|%s),? \(?$' % PLACE)
 LAW_IN_SENTENCE = re.compile(r'\b(?:Act|Acts|Code of Federal Regulations|Code of Regulations|Regulations|Constitution|Statutes'
@@ -69,6 +72,11 @@ class Reader:
             m = CONSTITUTION.match(text, at)
             if m:
                 return (None, 'the law named covers two references') if shared else ('CONS ' + m.group(1).replace(' ', ''), None)
+            m = ROMAN_ARTICLE.match(text, at)
+            if m:
+                if code == 'CONS' and not shared and not m.group('federal'):
+                    return 'CONS ' + m.group(1).replace(' ', ''), None
+                return None, 'another law or part is named'
             for pattern in (GROUP, SHARED, SAME, UP):
                 m = pattern.match(text, at)
                 if m and m.end() > at:
@@ -94,7 +102,7 @@ class Reader:
     def resolve(self, line, m, section, survey=False):
         """survey: the section's text matches SURVEY. Returns (target Section, subdivision path or ()) or (None, reason)."""
         line = line.translate(SPACES)
-        before, after = (re.sub(r'<span>&#x200\d;</span>', ' ', t) for t in (line[:m.start()], line[m.end():]))
+        before, after = (re.sub(r' +', ' ', re.sub(r'<span>&#x200\d;</span>', ' ', t)) for t in (line[:m.start()], line[m.end():]))
         code = section.code
         if CUT_SHORT.match(after):
             return None, 'the number is broken'
