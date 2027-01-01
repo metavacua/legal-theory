@@ -1,0 +1,50 @@
+{
+ "citations": 826,
+ "files": 47,
+ "sections cited": 262,
+ "by status": {
+  "code not in the library": 799,
+  "found": 27
+ },
+ "sections by status": {
+  "code not in the library": 249,
+  "found": 13
+ },
+ "by code": {
+  "CONS": 7,
+  "CORP": 153,
+  "CIV": 131,
+  "INS": 19,
+  "UIC": 3,
+  "LAB": 27,
+  "BPC": 70,
+  "PEN": 212,
+  "EVID": 2,
+  "HSC": 32,
+  "FAM": 43,
+  "EDC": 16,
+  "FIN": 2,
+  "RTC": 22,
+  "VEH": 6,
+  "GOV": 26,
+  "FAC": 15,
+  "FGC": 4,
+  "PUC": 26,
+  "CCP": 5,
+  "SHC": 1,
+  "COM": 4
+ },
+ "by form": {
+  "constitution": 7,
+  "number only": 35,
+  "name first": 385,
+  "url": 101,
+  "abbreviation": 128,
+  "number first": 87,
+  "table row": 83
+ },
+ "quotes": {
+  "not": 112,
+  "in": 4
+ }
+}
