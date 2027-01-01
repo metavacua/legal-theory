@@ -71,19 +71,6 @@ class Vendored(unittest.TestCase):
         for r in lock_rows():
             self.assertEqual(r['history'], table[r['law_section_id']])
 
-    def test_only_markup_the_sections_use_is_accepted(self):
-        elements, attributes, classes = set(), {}, {}
-        for r in lock_rows():
-            for e in etree.parse(os.path.join(LAW, r['file'])).getroot().iterdescendants():
-                q = etree.QName(e)
-                elements.add((q.namespace, q.localname))
-                for k, v in e.attrib.items():
-                    attributes.setdefault(caml_md.name(e), set()).add(k)
-                    if k == 'class':
-                        classes.setdefault(caml_md.name(e), set()).add(v)
-        self.assertEqual((elements, attributes, classes),
-                         (caml_md.KNOWN, caml_md.KNOWN_ATTRS, caml_md.KNOWN_CLASSES))
-
     def test_the_labor_code_has_no_markup_outside_the_mapping(self):
         for r in lock_rows():
             caml_md.normalize(etree.parse(os.path.join(LAW, r['file'])).getroot())

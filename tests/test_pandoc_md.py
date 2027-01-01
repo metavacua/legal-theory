@@ -100,8 +100,61 @@ class Mapping(unittest.TestCase):
     def test_heading_inside_paragraph(self):
         roundtrip(self, '<p><h1>NOTICE</h1></p>')
 
+    def test_bold_underline_subscript_and_superscript(self):
+        roundtrip(self, '<p>a <b>b</b> <u>c</u> <b><u>d</u></b> H<sub>2</sub>O x<sup>2</sup></p>')
+
+    def test_emphasis_without_text(self):
+        roundtrip(self, '<p>a<b/>c</p>')
+        roundtrip(self, '<p>a <b> </b> c</p>')
+
+    def test_space_beside_a_line_break_is_kept(self):
+        for inner in ('bail). <br/>x', 'a<br/> b', 'a <br/> b', '<i>a <br/></i>b'):
+            roundtrip(self, '<p>%s</p>' % inner)
+
+    def test_fraction_with_line_breaks_inside(self):
+        lines = roundtrip(self, '<p><caml:Fraction><caml:Numerator>\n\t3</caml:Numerator>'
+                                '<caml:Denominator>4</caml:Denominator></caml:Fraction> mile</p>')
+        self.assertEqual(lines, ['<sup>3</sup>\u2044<sub>4</sub> mile'])
+
+    def test_entity_names_in_the_text_stay_text(self):
+        for name in ('Prime', 'minus', 'M', 'amp', '#8722'):
+            roundtrip(self, '<p>3&amp;%s; and 4 &amp; 5</p>' % name)
+            roundtrip(self, '<p class="Center10Point">3&amp;%s; and 4</p>' % name)
+
+    def test_thin_space_span_is_a_character_and_the_character_is_not(self):
+        self.assertEqual(roundtrip(self, '<p>a<span class="ThinSpace"/>b</p>'), ['a\u2009b'])
+        roundtrip(self, '<p>a\u2009b</p>')
+
+    def test_field_to_fill_in(self):
+        lines = roundtrip(self, '<p>By <caml:LabelledField><span class="SpacedLeaders"/>(Name)</caml:LabelledField> x</p>')
+        self.assertIn('<span class="LabelledField">', lines[0])
+        roundtrip(self, '<p class="Left10Point"><caml:LabelledField>(Name)</caml:LabelledField></p>')
+
+    def test_pages_missing_from_the_archive_are_marked(self):
+        for pages, inner in ((1, '<caml:TipIn numPages="1"><p/></caml:TipIn>'), (4, '<caml:TipIn numPages="4"/>'),
+                             (2, '<caml:TipIn numPages="2">PRINTER PLEASE NOTE</caml:TipIn>')):
+            for around in ('<p>a</p>%s<p>b</p>', '<p>a %s b</p>'):
+                text = ' '.join(roundtrip(self, around % inner))
+                self.assertIn('<ins>[%d page%s here in the printed statute, not in the Legislature\'s archive]</ins>'
+                              % (pages, 's' if pages > 1 else ''), text)
+
+    def test_text_outside_a_paragraph_is_put_in_one(self):
+        x = content('<p/><span class="EnSpace"/>An obligation <i>arises</i> from:<p>One</p>')
+        self.assertEqual(caml_md.canonical(x), caml_md.canonical(content(
+            '<p/><p><span class="EnSpace"/>An obligation <i>arises</i> from:</p><p>One</p>')))
+        roundtrip(self, '<p/><span class="EnSpace"/>An obligation <i>arises</i> from:<p>One</p>')
+        roundtrip(self, '<b><p class="Left10Point">x</p></b><p>y</p>')
+
+    def test_an_unused_namespace_makes_no_difference(self):
+        roundtrip(self, '<table id="t"><tbody xmlns:d="http://www.deltaxml.com/ns/x"><tr><td>a</td></tr></tbody></table>')
+
+    def test_table_with_head_and_style(self):
+        roundtrip(self, '<table id="t" align="center" style="x:y"><thead><tr class="Center8Point" style="a:b"><th align="left">'
+                        'H</th></tr></thead><tbody><tr><td rowspan="2" height="3" class="Normal">a<b>c</b></td></tr></tbody></table>')
+        roundtrip(self, '<p>a<span style="font-weight:bold">b</span></p>')
+
     def test_unknown_attribute_is_refused(self):
-        for inner in ('<p style="x">a</p>', '<p>a<span class="EnSpace" id="b"/>c</p>', '<p class="NewLayout">a</p>',
+        for inner in ('<p lang="x">a</p>', '<p>a<span class="EnSpace" id="b"/>c</p>', '<p class="NewLayout">a</p>',
                       '<p>a<span class="NewSpace"/>c</p>'):
             with self.assertRaises(caml_md.Unmapped, msg=inner):
                 caml_md.normalize(content(inner))
