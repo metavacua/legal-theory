@@ -17,11 +17,10 @@ import unittest
 
 from lxml import etree
 
-from tests.rendered import LAW, ROOT, TREE, committed, rendered
-from tools import caml_md, check_tree, pubinfo, render_md
+from tests.rendered import CODE, LAW, ROOT, TREE, committed, rendered
+from tools import caml_md, check_tree, pubinfo, render_md, vendor
 
-CODE = 'LAB'
-LINK = re.compile(r'\[([^\[\]]*Section [^\]]*)\]\[LAB [^\]]+\]')
+LINK = re.compile(r'\[([^\[\]]*Section [^\]]*)\]\[([A-Z]+) [^\]]+\]')
 
 
 def sha256(path):
@@ -31,25 +30,42 @@ def sha256(path):
 
 def lock_rows():
     with open(os.path.join(LAW, 'lock.tsv'), encoding='utf-8', newline='') as f:
-        return [r for r in csv.DictReader(f, delimiter='\t') if r['code'] == CODE]
+        return list(csv.DictReader(f, delimiter='\t'))
+
+
+def vendored_labor_code(law):
+    """Make law a folder with the Labor Code alone, in files that can be changed."""
+    os.makedirs(law)
+    for name in ('SOURCE.txt',) + pubinfo.TABLES:
+        shutil.copy(os.path.join(LAW, name), law)
+    shutil.copytree(os.path.join(LAW, CODE), os.path.join(law, CODE))
+    with open(os.path.join(law, 'lock.tsv'), 'w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, vendor.LOCK_FIELDS, delimiter='\t', lineterminator='\n')
+        w.writeheader()
+        w.writerows(r for r in lock_rows() if r['code'] == CODE)
 
 
 class Vendored(unittest.TestCase):
+    """Every code in the repository, not only the Labor Code."""
+
     def test_lock_and_files_are_one_to_one(self):
         rows = lock_rows()
-        files = sorted(os.listdir(os.path.join(LAW, CODE)))
-        self.assertEqual(sorted(os.path.basename(r['file']) for r in rows), files)
+        codes = sorted({r['code'] for r in rows})
+        self.assertEqual(sorted(d.name for d in os.scandir(LAW) if d.is_dir()), codes)
+        files = sorted('%s/%s' % (code, n) for code in codes for n in os.listdir(os.path.join(LAW, code)))
+        self.assertTrue(sorted(r['file'] for r in rows) == files)
         self.assertEqual(len({r['law_section_id'] for r in rows}), len(rows))
 
     def test_every_file_has_its_locked_sha256(self):
-        for r in lock_rows():
-            self.assertEqual(sha256(os.path.join(LAW, r['file'])), r['sha256'], r['file'])
+        self.assertEqual([r['file'] for r in lock_rows() if sha256(os.path.join(LAW, r['file'])) != r['sha256']], [])
 
     def test_lock_is_every_active_section_of_the_table(self):
+        rows = lock_rows()
+        codes = {r['code'] for r in rows}
         table = pubinfo.read_table(os.path.join(LAW, 'LAW_SECTION_TBL.dat'))
-        active = {r[pubinfo.S_ID] for r in table if r[pubinfo.S_CODE] == CODE and r[pubinfo.S_ACTIVE] == 'Y'}
-        self.assertEqual({r['law_section_id'] for r in lock_rows()}, active)
-        self.assertEqual(len(active), 2673)
+        active = {r[pubinfo.S_ID] for r in table if r[pubinfo.S_CODE] in codes and r[pubinfo.S_ACTIVE] == 'Y'}
+        self.assertTrue({r['law_section_id'] for r in rows} == active)
+        self.assertEqual(sum(r['code'] == CODE for r in rows), 2673)
 
     def test_source_names_the_archive_used(self):
         with open(os.path.join(LAW, 'SOURCE.txt'), encoding='utf-8') as f:
@@ -77,6 +93,8 @@ class Vendored(unittest.TestCase):
 
     def test_the_labor_code_has_no_markup_outside_the_mapping(self):
         for r in lock_rows():
+            if r['code'] != CODE:
+                continue
             caml_md.normalize(etree.parse(os.path.join(LAW, r['file'])).getroot())
 
 
@@ -85,10 +103,10 @@ class Tree(unittest.TestCase):
         self.assertEqual(sorted(committed()), sorted(rendered()))
         self.assertEqual([n for n, t in rendered().items() if committed()[n] != t], [])
 
-    def test_the_whole_tree_passes_the_long_check(self):
+    def test_the_pages_pass_the_long_check(self):
         out = io.StringIO()
         with contextlib.redirect_stdout(out):
-            result = check_tree.main(LAW, TREE)
+            result = check_tree.main(LAW, TREE, (CODE,))
         self.assertEqual(result, 0, out.getvalue())
 
     def test_the_long_check_finds_damage(self):
@@ -101,11 +119,28 @@ class Tree(unittest.TestCase):
                 os.makedirs(os.path.join(d, 'src', 'law'))
                 os.symlink(LAW, os.path.join(d, 'src', 'law', 'us-ca'))
                 tree = os.path.join(d, 'law', 'us-ca')
-                shutil.copytree(TREE, tree)
+                shutil.copytree(os.path.join(TREE, CODE), os.path.join(tree, CODE))
+                shutil.copy(os.path.join(TREE, 'README.md'), tree)
                 with open(os.path.join(tree, name), 'w', encoding='utf-8', newline='') as f:
                     f.write(whole.replace(before, after, 1))
                 with contextlib.redirect_stdout(io.StringIO()) as out:
-                    self.assertEqual(check_tree.main(LAW, tree), 1, (before, after))
+                    self.assertEqual(check_tree.main(LAW, tree, (CODE,)), 1, (before, after))
+
+    def test_the_long_check_finds_an_altered_section_file(self):
+        with tempfile.TemporaryDirectory() as d:
+            law = os.path.join(d, 'src', 'law', 'us-ca')
+            tree = os.path.join(d, 'law', 'us-ca')
+            vendored_labor_code(law)
+            shutil.copytree(os.path.join(TREE, CODE), os.path.join(tree, CODE))
+            shutil.copy(os.path.join(TREE, 'README.md'), tree)
+            with open(os.path.join(law, CODE, '1.xml'), 'a') as f:
+                f.write('\n')
+            open(os.path.join(law, CODE, 'extra.xml'), 'w').close()
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                self.assertEqual(check_tree.main(law, tree, (CODE,)), 1)
+            self.assertIn('LAB/1.xml: not the file lock.tsv names', out.getvalue())
+            self.assertIn('LAB/extra.xml: in only one', out.getvalue())
+            self.assertIn(': 2 problems', out.getvalue())
 
     def test_every_file_ends_with_the_notice_and_says_where_it_is(self):
         for name, text in committed().items():
@@ -148,7 +183,7 @@ class Tree(unittest.TestCase):
     def test_a_failed_conversion_stops_the_renderer(self):
         with tempfile.TemporaryDirectory() as d:
             law = os.path.join(d, 'src', 'law', 'us-ca')
-            shutil.copytree(LAW, law, ignore=lambda folder, names: [n for n in names if folder.endswith('LAB') and n == '1.xml'])
+            vendored_labor_code(law)
             with open(os.path.join(law, 'LAB', '1.xml'), 'w') as f:
                 f.write('<caml:Content xmlns:caml="%s"><blink>x</blink></caml:Content>' % caml_md.CAML)
             p = subprocess.run([sys.executable, '-E', '-s', '-m', 'tools.render_md', law, os.path.join(d, 'out')], cwd=ROOT,
@@ -203,6 +238,8 @@ class Tree(unittest.TestCase):
             seen += plain(text)
             for line in text.split('\n'):
                 for m in LINK.finditer(line):
+                    if m.group(2) != CODE:
+                        continue  # the references listed were wrong as links into the Labor Code
                     words, at = m.group(1), m.group(1).index('Section ')
                     linked.add((plain(line[:m.start()] + words[:at])[-40:], words[at:], plain(line[m.end():])[:60]))
         self.assertGreater(len(linked), 2000)

@@ -1,4 +1,5 @@
-"""What the conversion may change and what it may not, checked on every committed section.
+"""What the conversion may change and what it may not, checked on every section of the Labor Code and on hard
+cases of other codes (tests/rendered.py says what covers the rest).
 
 Run from the repository root: python3 -I -m unittest discover -s tests -t .
 """
@@ -9,13 +10,13 @@ import unittest
 
 from lxml import etree
 
-from tests.rendered import LAW, committed
-from tools import caml_md, md_inverse
+from tests.rendered import CODE, LAW, TREE, committed
+from tools import caml_md, layout, md_inverse
 
 
 def lock_rows():
     with open(os.path.join(LAW, 'lock.tsv'), encoding='utf-8', newline='') as f:
-        return list(csv.DictReader(f, delimiter='\t'))
+        return [r for r in csv.DictReader(f, delimiter='\t') if r['code'] == CODE]
 
 
 class NothingElseDiffers(unittest.TestCase):
@@ -127,6 +128,33 @@ class SubstanceIsKept(unittest.TestCase):
         self.assertGreater(len(found), 10000)
         i = [r['law_section_id'] for r in lock_rows() if r['section'] == '98'][0]
         self.assertIn('(h)\u25ae(1)\u25ae', labels(self.source[i]))
+
+
+# Found by converting the whole archive: what in them is unlike the Labor Code.
+HARD = {
+    'EDC/87162.xml': 'text outside a paragraph', 'PEN/2635.xml': 'a span outside a paragraph',
+    'PROB/6240.xml': 'pages missing from the archive', 'VEH/36005.xml': 'a fraction with line breaks inside',
+    'GOV/23110.xml': 'the name of an entity in the text', 'PEN/622\u00bd.xml': 'a fraction sign in the number',
+    'GOV/23136.xml': 'not in the form of Canonical XML', 'PROB/4701.xml': 'emphasis that begins with a space',
+    'BPC/22949.61.xml': 'empty emphasis', 'INS/1647.5.xml': 'an unused namespace', 'CONS/XIII_A-1.xml': 'the Constitution',
+    'WAT/31142.39.xml': 'a stray space in its id in the table of contents', 'CIV/802.xml': 'a number in brackets',
+}
+
+
+class HardCases(unittest.TestCase):
+    def test_each_comes_back_from_its_page(self):
+        law = layout.load(LAW)
+        if set(law.tops) == {CODE}:
+            self.skipTest('only the Labor Code is in the repository')
+        by_file = {s.file: s for s in law.sections.values()}
+        for file, why in HARD.items():
+            s = by_file[file]
+            with open(os.path.join(TREE, s.node.page), encoding='utf-8', newline='') as f:
+                found = [x for x in md_inverse.sections(f.read()) if x.id == s.id]
+            self.assertEqual([x.number for x in found], [s.title], (file, why))
+            source = etree.parse(os.path.join(LAW, file)).getroot()
+            self.assertEqual(substance(found[0].content), substance(source), (file, why))
+            self.assertEqual(caml_md.canonical(found[0].content), caml_md.canonical(source), (file, why))
 
 
 if __name__ == '__main__':
