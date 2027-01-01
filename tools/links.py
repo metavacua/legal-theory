@@ -47,7 +47,9 @@ CUT_SHORT = re.compile(r'\. \d')
 OTHER_TIME = re.compile(r'[^;]{0,90}?\bas (?:(?:that|this|the|those|such|these) (?:section|subdivision|paragraph|provision|article|chapter'
                         r'|part|division|law|act)s? (?:read|existed|provided|was|were)|(?:it|they) (?:read|existed|was|were)'
                         r'|(?:then )?in effect (?:on|prior|before|immediately|at)|(?:added|revised|enacted|operative|existing)\b)')
-LAND = re.compile(r'(?:,| of| in) (?:Township|T\.)')
+# A section that describes a boundary by the land survey, where "Section 1" to "Section 36" are square miles.
+SURVEY = re.compile(r'\b(?:Township|Meridian|quarter corner|section line|northwest corner|southwest corner|northeast corner'
+                    r'|southeast corner)\b')
 
 
 class Reader:
@@ -89,8 +91,8 @@ class Reader:
             return None, 'another law or part is named'
         return None, None
 
-    def resolve(self, line, m, section):
-        """(target Section, subdivision path or ()) or (None, reason)."""
+    def resolve(self, line, m, section, survey=False):
+        """survey: the section's text matches SURVEY. Returns (target Section, subdivision path or ()) or (None, reason)."""
         line = line.translate(SPACES)
         before, after = (re.sub(r'<span>&#x200\d;</span>', ' ', t) for t in (line[:m.start()], line[m.end():]))
         code = section.code
@@ -102,8 +104,6 @@ class Reader:
         if OTHER_TIME.match(sentence):
             return None, 'the law at another time is meant'
         number = m.group('number')
-        if LAND.match(after):
-            return None, 'another law or part is named'
         found, reason = self.law_after(after, code)
         if reason:
             return None, reason
@@ -119,6 +119,8 @@ class Reader:
                 return None, 'another law or part is named'
             elif LAW_IN_SENTENCE.search(re.split(r'[.;:] ', before)[-1]):
                 return None, 'another law is named in the sentence'
+            elif survey and number.isdigit() and int(number) <= 36:
+                return None, 'a square of the land survey is meant'
             elif number == '8':  # "Section 8" of the United States Housing Act, in many codes
                 return None, 'another law may be meant'
             elif re.search(r'\(commencing with $', before) and any(

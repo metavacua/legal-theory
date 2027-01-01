@@ -104,13 +104,13 @@ class Writer:
             path = path[:-1]
         return path, '%s#%s' % (section.node.page, anchor(section, path))
 
-    def link_line(self, line, section, page, found):
+    def link_line(self, line, section, page, found, survey):
         """line with a reference link for each reference that is settled; found collects {label: address}."""
         out, last = [], 0
         for m in links.REFERENCE.finditer(line.translate(links.SPACES)):
             if line.count('<', 0, m.start()) != line.count('>', 0, m.start()):
                 continue
-            to, path = self.reader.resolve(line, m, section)
+            to, path = self.reader.resolve(line, m, section, survey)
             if to is None:
                 self.refused[path] += 1
                 continue
@@ -163,9 +163,10 @@ class Writer:
         if s.code != 'CONS' and PLAIN_NUMBER.fullmatch(s.title):
             heading += ' \u00b7 [leginfo](%s)' % (LEGINFO % (s.code, s.title))
         out.extend(['<a id="%s"></a>' % anchor(s), '', heading, ''])
+        survey = any(links.SURVEY.search(line) for line in lines)
         for line, paths, plain in zip(lines, anchors, inline):
             if plain:
-                line = self.link_line(line, s, page, found)
+                line = self.link_line(line, s, page, found, survey)
             out.extend([''.join('<a id="%s"></a>' % anchor(s, p) for p in paths) + line, ''])
         out.extend(['<p class="history">%s</p>' % _xml_text(s.history), ''])
 

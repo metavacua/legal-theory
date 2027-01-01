@@ -28,7 +28,8 @@ def read(text, code='GOV'):
     """['GOV 6(a)' or None] for each reference in text, standing in a section of code."""
     out = []
     for m in links.REFERENCE.finditer(text.translate(links.SPACES)):
-        to, path = READER.resolve(text, m, LAW.numbers[code, '3'][0])
+        to, path = READER.resolve(text, m, LAW.numbers[code, '3'][0],
+                                  bool(links.SURVEY.search(text)))
         out.append(to and '%s %s%s' % (to.code, to.number, ''.join('(%s)' % p for p in path)))
     return out
 
@@ -77,6 +78,7 @@ class Links(unittest.TestCase):
         self.check('Section 3, and following, of the Penal Code', 'PEN 3')
         for text in ('Chapter 3.5 (commencing with Section 11340) as required by subdivision (c) of Section 6 of the Penal Code',
                      'Section 3-3801(d) of Chapter 2-38', 'Section 4-115 of the Building Standards', 'the Section 3, Township 8 South',
+                     'the eastern quarter corner of the aforesaid Section 3',
                      'Section 4, as that section read on June 1, 2001', 'Part 6 (commencing with Section 4) as added by Chapter 9'):
             self.assertIsNone((read(text) or [None])[0], text)
 
