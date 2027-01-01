@@ -1,13 +1,17 @@
 """Copy sections of California codes from the Legislature's pubinfo archive into src/law/us-ca/.
 
-usage: python3 -E -s -m tools.vendor ARCHIVE OUT_DIR CODE [CODE ...]
-  ARCHIVE  path to pubinfo_2027.zip, or its https URL (read by range requests)
-  OUT_DIR  src/law/us-ca
+usage: python3 -E -s -m tools.vendor ARCHIVE OUT_DIR DOWNLOADED CODE [CODE ...]
+  ARCHIVE     path to pubinfo_2027.zip, or its https URL (read by range requests)
+  OUT_DIR     src/law/us-ca
+  DOWNLOADED  the date the archive was downloaded, YYYY-MM-DD
+  CODE        LAW_CODE as in CODES_TBL, or ALL
 
 Writes, byte for byte from the archive: the tables CODES_TBL, LAW_SECTION_TBL, LAW_TOC_TBL and LAW_TOC_SECTIONS_TBL,
-and OUT_DIR/CODE/<section>.xml for each section the table marks active (ACTIVE_FLG = Y). A section with two active
-versions is filed once per version as <section>~<rest of its LAW_SECTION_TBL id>.xml. Rewrites the rows of lock.tsv
-for the codes given, and SOURCE.txt.
+and OUT_DIR/CODE/<section>.xml for each section the table marks active (ACTIVE_FLG = Y). A section with more than
+one active version is filed once per version as <section>~<rest of its LAW_SECTION_TBL id>.xml. A section of the
+Constitution is filed as <article>-<section>.xml, with _ for a space in the article: CONS/XIII_A-1.xml. Rewrites the
+rows of lock.tsv for the codes given, and SOURCE.txt. Refuses to add codes from an archive whose tables differ from
+those already in OUT_DIR, so one folder never holds two releases.
 """
 import csv
 import datetime
@@ -20,26 +24,42 @@ from tools import pubinfo
 LOCK_FIELDS = ('file', 'sha256', 'code', 'section', 'law_section_id', 'history', 'archive_member')
 
 
+def stem(r):
+    """The name a section is cited by: '515.5', or for the Constitution article and section, 'XIII_A-1'."""
+    if r[pubinfo.S_CODE] == 'CONS':
+        return '%s-%s' % (r[pubinfo.S_ARTICLE].replace(' ', '_'), pubinfo.section_number(r[pubinfo.S_SECTION].split()[-1]))
+    return pubinfo.section_number(r[pubinfo.S_SECTION])
+
+
 def file_names(rows):
     """{law_section_id: file name} for the active rows of one code."""
     count = {}
     for r in rows:
-        count[r[pubinfo.S_SECTION]] = count.get(r[pubinfo.S_SECTION], 0) + 1
+        count[stem(r)] = count.get(stem(r), 0) + 1
     names = {}
     for r in rows:
-        number = pubinfo.section_number(r[pubinfo.S_SECTION])
-        if count[r[pubinfo.S_SECTION]] == 1:
-            names[r[pubinfo.S_ID]] = number + '.xml'
-        else:
-            rest = r[pubinfo.S_ID][len(r[pubinfo.S_CODE]) + len(r[pubinfo.S_SECTION]):]
-            names[r[pubinfo.S_ID]] = '%s~%s.xml' % (number, rest)
-    if len(set(names.values())) != len(names):
+        rest = r[pubinfo.S_ID][len(r[pubinfo.S_CODE]) + len(r[pubinfo.S_SECTION]):].replace(' ', '_')
+        names[r[pubinfo.S_ID]] = stem(r) + ('.xml' if count[stem(r)] == 1 else '~%s.xml' % rest)
+    if len({n.lower() for n in names.values()}) != len(names):
         raise SystemExit('two sections would share a file name')
     return names
 
 
-def main(archive, out, codes, now=None):
+def main(archive, out, downloaded, codes):
+    datetime.date.fromisoformat(downloaded)
     z = pubinfo.open_archive(archive)
+    table = pubinfo.parse_table(z.read('LAW_SECTION_TBL.dat'))
+    if codes == ['ALL']:
+        codes = sorted({r[pubinfo.S_CODE] for r in table if r[pubinfo.S_ACTIVE] == 'Y'})
+    lock_path = os.path.join(out, 'lock.tsv')
+    kept = []
+    if os.path.exists(lock_path):
+        with open(lock_path, encoding='utf-8', newline='') as f:
+            kept = [r for r in csv.DictReader(f, delimiter='\t') if r['code'] not in codes]
+    for t in pubinfo.TABLES if kept else ():
+        with open(os.path.join(out, t), 'rb') as f:
+            if f.read() != z.read(t):
+                raise SystemExit('%s is from another archive: copy every code again, or none' % t)
     os.makedirs(out, exist_ok=True)
     digest = {}
     for t in pubinfo.TABLES:
@@ -47,12 +67,6 @@ def main(archive, out, codes, now=None):
         with open(os.path.join(out, t), 'wb') as f:
             f.write(data)
         digest[t] = (hashlib.sha256(data).hexdigest(), '%04d-%02d-%02d %02d:%02d' % z.getinfo(t).date_time[:5])
-    table = pubinfo.parse_table(z.read('LAW_SECTION_TBL.dat'))
-    lock_path = os.path.join(out, 'lock.tsv')
-    kept = []
-    if os.path.exists(lock_path):
-        with open(lock_path, encoding='utf-8', newline='') as f:
-            kept = [r for r in csv.DictReader(f, delimiter='\t') if r['code'] not in codes]
     new = []
     for code in codes:
         rows = [r for r in table if r[pubinfo.S_CODE] == code and r[pubinfo.S_ACTIVE] == 'Y']
@@ -69,11 +83,11 @@ def main(archive, out, codes, now=None):
             with open(os.path.join(out, name), 'wb') as f:
                 f.write(data)
             new.append({'file': name, 'sha256': hashlib.sha256(data).hexdigest(), 'code': code,
-                        'section': pubinfo.section_number(r[pubinfo.S_SECTION]), 'law_section_id': r[pubinfo.S_ID],
+                        'section': stem(r), 'law_section_id': r[pubinfo.S_ID],
                         'history': r[pubinfo.S_HISTORY], 'archive_member': r[pubinfo.S_LOB]})
     rows = sorted(kept + new, key=lambda r: r['file'])
     with open(lock_path, 'w', encoding='utf-8', newline='') as f:
-        w = csv.DictWriter(f, LOCK_FIELDS, delimiter='\t', lineterminator='\n', quoting=csv.QUOTE_NONE, escapechar='\\')
+        w = csv.DictWriter(f, LOCK_FIELDS, delimiter='\t', lineterminator='\n')
         w.writeheader()
         w.writerows(rows)
     if archive.startswith('https://'):
@@ -81,16 +95,16 @@ def main(archive, out, codes, now=None):
     else:
         with open(archive, 'rb') as f:
             whole = 'SHA-256 ' + hashlib.sha256(f.read()).hexdigest()
-    today = now or datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d')
     lines = [
         'Sections of California codes, copied byte for byte from the California Legislature\'s archive',
         pubinfo.URL + ' (Legislative Counsel of California).',
-        'Downloaded %s. The archive downloaded: %s.' % (today, whole),
+        'Downloaded %s. The archive downloaded: %s.' % (downloaded, whole),
         'The archive\'s address does not always serve the same file, so each section file is pinned in lock.tsv',
         '(SHA-256, the table\'s LAW_SECTION_TBL id, its history line, and the archive member it was copied from).',
         'Each CODE/<section>.xml is the section\'s text in the Legislature\'s CAML markup. Only sections the table marks',
-        'active (ACTIVE_FLG = Y) are copied. A section with two active versions is filed once per version as',
-        '<section>~<rest of its LAW_SECTION_TBL id>.xml.',
+        'active (ACTIVE_FLG = Y) are copied. A section with more than one active version is filed once per',
+        'version as <section>~<rest of its LAW_SECTION_TBL id>.xml; a section of the Constitution as',
+        'CONS/<article>-<section>.xml.',
         'Some sections take effect after the download: see EFFECTIVE_DATE in LAW_SECTION_TBL.dat, and README.md.',
         'Codes copied: %s.' % ', '.join(sorted({r['code'] for r in rows})),
         'Tables, as in the archive:',
@@ -100,6 +114,6 @@ def main(archive, out, codes, now=None):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) < 4:
+    if len(sys.argv) < 5:
         raise SystemExit(__doc__)
-    main(sys.argv[1], sys.argv[2], sys.argv[3:])
+    main(sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4:])

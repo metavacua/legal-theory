@@ -4,8 +4,9 @@ Downloaded 2026-12-30. The archive downloaded: SHA-256 6e46b75d06033d570226cb1ab
 The archive's address does not always serve the same file, so each section file is pinned in lock.tsv
 (SHA-256, the table's LAW_SECTION_TBL id, its history line, and the archive member it was copied from).
 Each CODE/<section>.xml is the section's text in the Legislature's CAML markup. Only sections the table marks
-active (ACTIVE_FLG = Y) are copied. A section with two active versions is filed once per version as
-<section>~<rest of its LAW_SECTION_TBL id>.xml.
+active (ACTIVE_FLG = Y) are copied. A section with more than one active version is filed once per
+version as <section>~<rest of its LAW_SECTION_TBL id>.xml; a section of the Constitution as
+CONS/<article>-<section>.xml.
 Some sections take effect after the download: see EFFECTIVE_DATE in LAW_SECTION_TBL.dat, and README.md.
 Codes copied: LAB.
 Tables, as in the archive:
