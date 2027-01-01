@@ -1,0 +1,2 @@
+src/law/** -text linguist-vendored
+law/** -text linguist-generated
