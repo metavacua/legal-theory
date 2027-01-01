@@ -14,6 +14,7 @@ import multiprocessing
 import os
 import re
 import sys
+import urllib.parse
 
 from lxml import etree
 
@@ -37,7 +38,7 @@ def check_page(path):
     anchors = tree.xpath('//a/@id')
     if len(set(anchors)) != len(anchors):
         bad.append('%s: an anchor is repeated' % path)
-    links = {h for h in tree.xpath('//a/@href') if not re.match(r'[a-z]+:', h)}  # not web addresses
+    links = {h for h in tree.xpath('//a/@href') if not re.match(r'(?i)[a-z]+:', h)}  # not web addresses
     unresolved = re.search(r'\]\[[A-Z]+ [^\]]*\]', ''.join(tree.itertext()))
     if unresolved:
         bad.append('%s: reference without a definition: %s' % (path, unresolved.group(0)))
@@ -83,7 +84,7 @@ def main(law_dir, out_dir, codes=()):
     for path, hrefs in links:
         for href in hrefs:
             count += 1
-            target, _, fragment = href.partition('#')
+            target, _, fragment = urllib.parse.unquote(href).partition('#')
             full = os.path.normpath(os.path.join(os.path.dirname(path), target)) if target else os.path.normpath(path)
             if full not in exists:
                 exists[full] = os.path.exists(full)

@@ -59,23 +59,38 @@ def substance(content):
     """What the conversion must keep, one string per block, read without the converter's own normal form.
 
     Kept: every character of the text in order, emphasis, line breaks, fractions, the blocks and table cells with the
-    cells they span, and the en and em spaces of the markup (shown as U+25AE and U+25AF, so that they stay distinct
+    cells they span, and the en, em and thin spaces of the markup (shown as U+25AE, U+25AF and U+25AD, so that they stay distinct
     from the same characters in the text). Not kept, because they are style: the length of a run of spaces, tabs and
-    line breaks, space at the edges of a block, and the attributes for layout (class, width, align, border and the like).
+    line breaks, space at the edges of a block or a fraction's parts, and the attributes for layout (class, width, align, border and the like).
+    Text and inline markup standing between the blocks is read as a paragraph of its own.
     """
     def walk(e):
         tag = etree.QName(e).localname
-        if tag == 'span' and e.get('class') in ('EnSpace', 'EmSpace'):
-            return '\u25ae' if e.get('class') == 'EnSpace' else '\u25af'
+        if tag == 'span' and e.get('class') in ('EnSpace', 'EmSpace', 'ThinSpace'):
+            return {'EnSpace': '\u25ae', 'EmSpace': '\u25af', 'ThinSpace': '\u25ad'}[e.get('class')]
         inner = (e.text or '') + ''.join(walk(c) + (c.tail or '') for c in e)
         if tag == 'span':
             return inner
         span = '*%s' % e.get('colspan') if e.get('colspan') else ''
         return '\u27e8%s%s\u27e9%s\u27e8/%s\u27e9' % (tag, span, inner, tag)
-    blocks = []
-    for b in content:
-        s = re.sub(r'[ \t\r\n]+', ' ', walk(b))
+    def shown(s):
+        s = re.sub(r'[ \t\r\n]+', ' ', s)
+        s = re.sub(r'(\u27e8(?:Numer|Denomin)ator\u27e9) | (\u27e8/(?:Numer|Denomin)ator\u27e9)', r'\1\2', s)
         blocks.append(re.sub(r'^((?:\u27e8[^\u27e9]*\u27e9)+) | ((?:\u27e8/[^\u27e9]*\u27e9)+)$', r'\1\2', s))
+
+    def end_loose():
+        if loose.strip(' \t\r\n'):
+            shown('\u27e8p\u27e9%s\u27e8/p\u27e9' % loose.strip(' \t\r\n'))
+    blocks, loose = [], content.text or ''
+    for b in content:
+        if etree.QName(b).localname in ('p', 'table', 'h1') or (etree.QName(b).localname == 'br'
+                                                               and not loose.strip(' \t\r\n')):
+            end_loose()
+            loose = b.tail or ''
+            shown(walk(b))
+        else:
+            loose += walk(b) + (b.tail or '')
+    end_loose()
     return blocks
 
 
@@ -86,6 +101,11 @@ def labels(blocks):
 
 
 class SubstanceIsKept(unittest.TestCase):
+    def test_text_between_blocks_is_read(self):
+        x = etree.fromstring('<c><p/><span class="EnSpace"/>An <i>act</i><p>One</p>two</c>')
+        self.assertEqual(substance(x), ['\u27e8p\u27e9\u27e8/p\u27e9', '\u27e8p\u27e9\u25aeAn \u27e8i\u27e9act\u27e8/i\u27e9\u27e8/p\u27e9',
+                                        '\u27e8p\u27e9One\u27e8/p\u27e9', '\u27e8p\u27e9two\u27e8/p\u27e9'])
+
     @classmethod
     def setUpClass(cls):
         cls.source = {r['law_section_id']: substance(etree.parse(os.path.join(LAW, r['file'])).getroot())
