@@ -1,0 +1,52 @@
+{
+ "citations": 826,
+ "files": 47,
+ "sections cited": 255,
+ "by status": {
+  "found": 808,
+  "found, after dropping a note number": 8,
+  "section not in the release": 7,
+  "found, or a shorter number with a note number": 2,
+  "subdivision has no anchor": 1
+ },
+ "sections by status": {
+  "found": 252,
+  "section not in the release": 3,
+  "found, or a shorter number with a note number": 1,
+  "found, after dropping a note number": 5,
+  "subdivision has no anchor": 1
+ },
+ "by code": {
+  "CONS": 7,
+  "CORP": 153,
+  "CIV": 131,
+  "INS": 19,
+  "UIC": 3,
+  "LAB": 27,
+  "BPC": 68,
+  "PEN": 212,
+  "EVID": 2,
+  "HSC": 32,
+  "FAM": 43,
+  "EDC": 16,
+  "FIN": 2,
+  "RTC": 22,
+  "VEH": 6,
+  "GOV": 28,
+  "FAC": 15,
+  "FGC": 4,
+  "PUC": 26,
+  "CCP": 5,
+  "SHC": 1,
+  "COM": 4
+ },
+ "by form": {
+  "constitution": 7,
+  "number only": 35,
+  "name first": 385,
+  "url": 101,
+  "abbreviation": 128,
+  "number first": 87,
+  "table row": 83
+ }
+}
