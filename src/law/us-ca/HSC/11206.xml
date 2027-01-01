@@ -1,0 +1,9 @@
+<caml:Content xmlns:caml="http://lc.ca.gov/legalservices/schemas/caml.1#"><p>Filed prescriptions shall constitute a transaction record that, together with information that is readily retrievable in the pharmacy pursuant to Section 11164 shall show or include the following:</p><p>(a)
+                  <span class="EnSpace"/>The name(s) and address of the patient(s).
+                </p><p>(b)
+                  <span class="EnSpace"/>The date.
+                </p><p>(c)
+                  <span class="EnSpace"/>The character, including the name and strength, quantity, and directions for use of the controlled substance involved.
+                </p><p>(d)
+                  <span class="EnSpace"/>The name, address, telephone number, category of professional licensure, and the federal controlled substance registration number of the prescriber.
+                </p></caml:Content>

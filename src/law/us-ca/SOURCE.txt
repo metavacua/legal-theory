@@ -8,7 +8,7 @@ active (ACTIVE_FLG = Y) are copied. A section with more than one active version 
 version as <section>~<rest of its LAW_SECTION_TBL id>.xml; a section of the Constitution as
 CONS/<article>-<section>.xml.
 Some sections take effect after the download: see EFFECTIVE_DATE in LAW_SECTION_TBL.dat, and README.md.
-Codes copied: LAB.
+Codes copied: BPC, CCP, CIV, COM, CONS, CORP, EDC, ELEC, EVID, FAC, FAM, FGC, FIN, GOV, HNC, HSC, INS, LAB, MVC, PCC, PEN, PRC, PROB, PUC, RTC, SHC, UIC, VEH, WAT, WIC.
 Tables, as in the archive:
   CODES_TBL.dat  SHA-256 138d6461e795fd2466e763e8146043db2cf78b1102a4232a983e8f3875134a30  zip entry time 2026-12-27 21:20
   LAW_SECTION_TBL.dat  SHA-256 1e52d18081ae2ed485198d7488fac822f64cf910a2176a5786f9dd735e06751c  zip entry time 2026-12-27 21:21
