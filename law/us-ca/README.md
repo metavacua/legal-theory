@@ -23,7 +23,10 @@ Their place in the section could not be settled by rule (`tools/subdivisions.py`
 - [LAB 200](LAB/division-2/part-1.md#sec-200): 1 of 1
 - [LAB 218.8](LAB/division-2/part-1.md#sec-218.8): 3 of 34
 - [LAB 218.9](LAB/division-2/part-1.md#sec-218.9): 3 of 44
+- [LAB 2675](LAB/division-2/part-11.md#sec-2675): 7 of 26
 - [LAB 1133](LAB/division-2/part-3.md#sec-1133): 4 of 6
+- [LAB 3722](LAB/division-4/part-1.md#sec-3722): 2 of 11
+- [LAB 4658](LAB/division-4/part-2.md#sec-4658): 2 of 17
 - [LAB 5432](LAB/division-4/part-4.md#sec-5432): 3 of 4
 - [LAB 5811](LAB/division-4/part-4.md#sec-5811): 4 of 9
 - [LAB 6380.5](LAB/division-5/part-1.md#sec-6380.5): 6 of 8

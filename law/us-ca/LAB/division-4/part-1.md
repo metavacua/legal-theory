@@ -2601,9 +2601,9 @@ The director shall provide the employer with a certificate of cancellation of li
 
 After the time for any appeal has expired and the adjudication of the claim has become final, the uninsured employer shall be assessed and pay as a penalty either of the following:
 
-<a id="sec-3722-d-1"></a>(1) In noncompensable cases, two thousand dollars (\$2,000) per each employee employed at the time of the claimed injury.
+(1) In noncompensable cases, two thousand dollars (\$2,000) per each employee employed at the time of the claimed injury.
 
-<a id="sec-3722-d-2"></a>(2) In compensable cases, ten thousand dollars (\$10,000) per each employee employed on the date of the injury.
+(2) In compensable cases, ten thousand dollars (\$10,000) per each employee employed on the date of the injury.
 
 <a id="sec-3722-e"></a>(e) In order to establish the number of employees the uninsured employer had on the date of the claimed injury in noncompensable cases and on the date of injury in compensable cases, the employer shall submit to the director within 10 days after service of findings, awards, and orders of the Workers’ Compensation Appeals Board a verified statement of the number of employees in his or her employ on the date of injury. If the employer fails to submit to the director this verified statement or if the director disputes the accuracy of the number of employees reported by the employer, the director shall use any information regarding the number of employees as the director may have or otherwise obtains.
 

@@ -176,7 +176,7 @@ def place(content):
             path = next(iter(paths[j]))
             if bar and not (len(path) > len(bar) and path[:len(bar)] == bar):
                 bar = None
-            if (not bar and before and found[i][1] == 0 and len(path) > len(before) >= (2 if opens is USUAL else 1)
+            if (not bar and before and found[i][1] == 0 and len(path) > len(before)
                     and found[i][0] - found[use[j - 1]][0] > 1):
                 bar = before
             result[i] = 'list after an unlabelled paragraph' if bar else path

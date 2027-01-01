@@ -2889,7 +2889,7 @@ Every person, agent, or officer thereof engaged in the businesses specified in [
 
 <a id="sec-273-b-1-C"></a>(C) Renewal or reinstatement of a farm labor contractor license or a garment manufacturer registration.
 
-<a id="sec-273-b-1-D"></a>(D) A change in the persons identified pursuant to [Section 1689][LAB 1689] or [subparagraph (B) of paragraph (1) of subdivision (a) of Section 2675][LAB 2675(a)(1)(B)].
+<a id="sec-273-b-1-D"></a>(D) A change in the persons identified pursuant to [Section 1689][LAB 1689] or [subparagraph (B) of paragraph (1) of subdivision (a) of Section 2675][LAB 2675].
 
 <a id="sec-273-b-2"></a>(2) A person who knowingly provides false information in the statement submitted pursuant to this subdivision shall be subject to a civil penalty of no less than one thousand dollars (\$1,000) and no more than twenty-five thousand dollars (\$25,000), in addition to any civil remedies available to the Labor Commissioner. The penalty shall be recovered by the Labor Commissioner as part of a hearing relating to a denial of an application for a license or registration, a hearing relating to a denial of a renewal or reinstatement of a license or registration, a hearing to contest the civil penalties assessed under this section by the Labor Commissioner, or in an independent civil action. The action shall be brought in the name of the people of the State of California and the Labor Commissioner and the attorneys thereof may proceed and act for and on behalf of the people in bringing these actions.
 
@@ -2915,7 +2915,7 @@ Every person, agent, or officer thereof engaged in the businesses specified in [
 
 <a id="sec-273-g"></a>(g) The failure of a licensee or registrant to maintain a bond required by this section or to abide by all requirements imposed on a licensee or registrant by an accord involving unpaid wages between the licensee or registrant and the other parties to the accord shall result in the automatic suspension of his or her license or registration.
 
-<a id="sec-273-h"></a><a id="sec-273-h-1"></a>(h) (1) A licensee or registrant shall not allow a person who is a judgment debtor in a final judgment issued by a court or in a final order issued by the Labor Commissioner involving unpaid wages that imposes requirements that have not been satisfied in their entirety to serve in a capacity described in [Section 1689][LAB 1689] or [subparagraph (B) of paragraph (1) of subdivision (a) of Section 2675][LAB 2675(a)(1)(B)].
+<a id="sec-273-h"></a><a id="sec-273-h-1"></a>(h) (1) A licensee or registrant shall not allow a person who is a judgment debtor in a final judgment issued by a court or in a final order issued by the Labor Commissioner involving unpaid wages that imposes requirements that have not been satisfied in their entirety to serve in a capacity described in [Section 1689][LAB 1689] or [subparagraph (B) of paragraph (1) of subdivision (a) of Section 2675][LAB 2675].
 
 <a id="sec-273-h-2"></a>(2) The Labor Commissioner shall suspend the license of a farm labor contractor or the registration of a garment manufacturer who violates the provisions of paragraph (1). The Labor Commissioner shall reinstate the license or registration upon the resignation of the person named as a judgment debtor or complete satisfaction of the unpaid wages requirements.
 
@@ -3557,7 +3557,7 @@ Nothing in this article shall prohibit an employer from prescribing the weight, 
 [LAB 2671]: part-11.md#sec-2671
 [LAB 2671(d)]: part-11.md#sec-2671-d
 [LAB 2673.1(f)]: part-11.md#sec-2673.1-f
-[LAB 2675(a)(1)(B)]: part-11.md#sec-2675-a-1-B
+[LAB 2675]: part-11.md#sec-2675
 [LAB 2698]: part-13.md#sec-2698
 [LAB 2699(a)]: part-13.md#sec-2699-a
 [LAB 2699.3]: part-13.md#sec-2699.3

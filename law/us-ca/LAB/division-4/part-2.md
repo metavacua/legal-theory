@@ -1979,13 +1979,13 @@ The numbers set forth in column 2 above are based upon the percentage of permane
 
 <table class="convertedTable" id="id_155ECFF3-DD70-4866-AD4C-191EFFB40E6A"><colgroup><col width="213.0"/><col width="179.0"/></colgroup><tbody><tr><td valign="bottom"><p class="Left10Point">Column 1—Range<br/> of percentage <br/> of permanent<br/> disability incurred:</p></td><td valign="bottom"><p class="Center10Point">Column 2—Number of weeks for which two-thirds of average weekly earnings allowed for each 1 percent<br/> of permanent disability <br/> within percentage range:</p></td></tr><tr><td><p class="Left10Point">  0.25–9.75<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 3</p></td></tr><tr><td><p class="Left10Point">  10–14.75<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 4</p></td></tr><tr><td><p class="Left10Point">  15–24.75<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 5</p></td></tr><tr><td><p class="Left10Point">  25–29.75<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 6</p></td></tr><tr><td><p class="Left10Point">  30–49.75<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 7</p></td></tr><tr><td><p class="Left10Point">  50–69.75<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="Left10Point">  70–99.75<span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr></tbody></table>
 
-<a id="sec-4658-e-1"></a>(1) The numbers set forth in column 2 above are based upon the percentage of permanent disability set forth in column 1 above and shall be cumulative, and shall increase with the severity of the disability in the manner illustrated in subdivision (a).
+(1) The numbers set forth in column 2 above are based upon the percentage of permanent disability set forth in column 1 above and shall be cumulative, and shall increase with the severity of the disability in the manner illustrated in subdivision (a).
 
 <p></p>
 
 <p></p>
 
-<a id="sec-4658-e-2"></a>(2) If the permanent disability directly caused by the industrial injury is total, payment shall be made as provided in [Section 4659][LAB 4659].
+(2) If the permanent disability directly caused by the industrial injury is total, payment shall be made as provided in [Section 4659][LAB 4659].
 
 <p class="history">Amended by Stats. 2012, Ch. 363, Sec. 55.   (SB 863)   Effective January 1, 2013.</p>
 
