@@ -6,6 +6,7 @@ import csv
 import os
 import re
 import shutil
+import subprocess
 import tempfile
 import unittest
 
@@ -115,8 +116,19 @@ class FrontMatter(unittest.TestCase):
         self.assertIn('Section operative January 1, 2027', by_id['226.7.'][pubinfo.S_HISTORY])
         with open(os.path.join(LAW, 'LAB', '1063.5.xml'), encoding='utf-8') as f:
             self.assertRegex(f.read(), r'December 31, 2014')
-        for words in ('Labor Code 226.7', 'Labor Code 2810.8', 'Labor Code 1063.5', 'U+2002', 'id="sec-', 'caml:Fraction'):
+        for words in ('Labor Code 226.7', 'Labor Code 2810.8', 'Labor Code 1063.5', 'U+2002', 'id="sec-', 'caml:Fraction',
+                      'pandoc -f markdown'):
             self.assertIn(words, self.text)
+
+    def test_the_pandoc_reader_it_names_keeps_the_text_the_other_drops(self):
+        page = os.path.join(ROOT, 'law', 'us-ca', 'LAB', 'division-2', 'part-6.md')
+        def plain(reader):
+            return subprocess.run(['pandoc', '-f', reader, '-t', 'plain', '--wrap=none', page], capture_output=True, text=True,
+                                  check=True).stdout
+        notice = 'You may cancel this contract and obtain a full refund'
+        with open(page, encoding='utf-8') as f:
+            self.assertEqual(f.read().count(notice), 1)
+        self.assertEqual([plain(r).count(notice) for r in ('gfm', 'markdown')], [0, 1])
 
     def test_does_not_depend_on_the_generated_files(self):
         with tempfile.TemporaryDirectory() as d:

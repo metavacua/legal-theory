@@ -83,6 +83,31 @@ class Vendor(unittest.TestCase):
         self.assertIn('another archive', str(refused.exception))
         vendor.main(self.zip, self.out, '2027-01-08', ['ALL'])
 
+    def files(self):
+        out = {}
+        for folder, _, names in os.walk(self.out):
+            for n in names:
+                with open(os.path.join(folder, n), 'rb') as f:
+                    out[os.path.relpath(os.path.join(folder, n), self.out)] = f.read()
+        return out
+
+    def test_a_run_that_cannot_finish_changes_nothing(self):
+        vendor.main(self.zip, self.out, '2026-12-30', ['CIV'])
+        before = self.files()
+        with self.assertRaises(SystemExit) as refused:
+            vendor.main(self.zip, self.out, '2026-12-30', ['GOV', 'XYZ'])
+        self.assertIn('no active sections for XYZ', str(refused.exception))
+        self.assertEqual(self.files(), before)
+        with zipfile.ZipFile(self.zip) as z:
+            kept = [(n, z.read(n)) for n in z.namelist()]
+        with zipfile.ZipFile(self.zip, 'w') as z:  # the last file of the Government Code is missing
+            for name, data in kept:
+                if name != ROWS[4][pubinfo.S_LOB]:
+                    z.writestr(name, data)
+        with self.assertRaises(KeyError):
+            vendor.main(self.zip, self.out, '2026-12-30', ['GOV'])
+        self.assertEqual(self.files(), before)
+
 
 if __name__ == '__main__':
     unittest.main()

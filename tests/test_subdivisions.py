@@ -42,6 +42,15 @@ class Place(unittest.TestCase):
         self.assertEqual(paths('(a) \u201cas follows:', '(1) x\u201d', '(b) x'), ['a', 'quoted', 'b'])
         self.assertEqual(paths('(a) x', '(1) x', 'Unlabelled:', '(A) x')[-1], 'list after an unlabelled paragraph')
 
+    def test_a_list_after_an_unlabelled_paragraph_is_refused_at_every_depth(self):
+        # Insurance Code 1320: items (1) and (2) hang from a sentence of the whole section, not from (d).
+        late = 'list after an unlabelled paragraph'
+        self.assertEqual(paths('(a) x', '(b) x', 'The commissioner may disapprove of any form if:', '(1) x', '(2) x'),
+                         ['a', 'b', late, late])
+        self.assertEqual(paths('(a) x', 'Unlabelled:', '(1) x', '(A) x', '(b) x', '(1) x'),
+                         ['a', late, late, 'b', 'b.1'])
+        self.assertEqual(paths('(a) x', 'Unlabelled.', '(b) x', '(1) x'), ['a', 'b', 'b.1'])
+
     def test_letter_in_italics_and_a_label_after_a_line_break(self):
         self.assertEqual(paths(*['(%s) x' % c for c in 'abcdefghijk'], '(<i> l </i>) x')[-1], 'l')
         found = subdivisions.place(content('<p>(a) x<br/>(b) y</p>'))
