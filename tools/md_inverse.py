@@ -10,8 +10,10 @@ tools/caml_html.raw_line:
   span.LabelledField, span.TipIn    -> caml:LabelledField, caml:TipIn
   <ins>                             -> nothing (the note on missing pages is this repository's)
   <a> in a section's text           -> its words (the links are generated; the source has none)
-sections(text) reads a file written by tools/render_md.py into (LAW_SECTION_TBL id, caml:Content) pairs.
+sections(text) reads a file written by tools/render_md.py into its sections: LAW_SECTION_TBL id, number as printed in
+the heading, caml:Content, history line.
 """
+import collections
 import re
 
 import cmarkgfm
@@ -21,6 +23,7 @@ from lxml import etree
 from tools.caml_md import CAML, FRAC, KNOWN, SPACES
 
 NAMES = {n.lower(): (ns, n) for ns, n in KNOWN}
+Section = collections.namedtuple('Section', 'id number content history')
 CLASS_OF = {ch: cls for cls, ch in SPACES.items()}
 
 
@@ -103,26 +106,27 @@ def read_body(lines):
     return content(list(render('\n\n'.join(lines))))
 
 
-def _strip_front_matter(text):
+def strip_front_matter(text):
     if text.startswith('---\n'):
         return text[text.index('\n---\n', 4) + 5:]
     return text
 
 
-def sections(text):
+def sections(text, tree=None):
+    """The sections of a page in order; tree: render(the page without its front matter), if the caller has it."""
     out, body, current = [], None, None
-    for e in render(_strip_front_matter(text)):
+    for e in render(strip_front_matter(text)) if tree is None else tree:
         if not isinstance(e.tag, str):
             continue
         if re.fullmatch('h[1-6]', e.tag):
             a = e.find('a')
             if a is not None and a.get('title'):
-                current, body = a.get('title'), []
+                current, body = (a.get('title'), ''.join(a.itertext())), []
                 continue
         if current is None:
             continue
         if e.tag == 'p' and e.get('class') == 'history':
-            out.append((current, content(body)))
+            out.append(Section(current[0], current[1], content(body), ''.join(e.itertext())))
             current = None
             continue
         body.append(e)

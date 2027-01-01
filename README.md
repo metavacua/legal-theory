@@ -9,7 +9,7 @@ The collection is organized around a jurisdictional hierarchy — federal consti
 See [docs/index.md](docs/index.md) for a full listing of matters, theory, and proposals.
 
 <!-- law-library -->
-Sections of the California codes, copied from the Legislature's archive `pubinfo_2027.zip` as downloaded on 2026-12-30, are in [src/law/us-ca/](src/law/us-ca/README.md); so far the Labor Code. Some of them take effect after that date. See the [table of contents](src/law/us-ca/README.md#table-of-contents) and the [front matter](src/law/us-ca/README.md): the source archive, its date and SHA-256, effective dates, and how the copy is arranged.
+Sections of the California codes, copied from the Legislature's archive `pubinfo_2027.zip` as downloaded on 2026-12-30, are in [src/law/us-ca/](src/law/us-ca/README.md); so far the Labor Code. Some of them take effect after that date. To read them as pages that follow the Legislature's own table of contents, start at [law/us-ca/](law/us-ca/README.md). See also the [table of contents](src/law/us-ca/README.md#table-of-contents) and the [front matter](src/law/us-ca/README.md): the source archive, its date and SHA-256, effective dates, and how the copy is arranged.
 <!-- /law-library -->
 
 The collection is presented before a candid world — published as a matter of public record, available for citation and public argument. All works are copyright Ian D.L.N. McLean and licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
