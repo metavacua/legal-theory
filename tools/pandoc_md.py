@@ -17,10 +17,14 @@ FILTER = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'caml.lua')
 MARK = '<!-- section %s -->'
 
 
+class Failed(Exception):
+    """A plain exception: SystemExit in a worker process would leave multiprocessing waiting for ever."""
+
+
 def check_version():
     out = subprocess.run(['pandoc', '--version'], capture_output=True, text=True, check=True).stdout
     if out.split('\n')[0].split()[-1] != PANDOC_VERSION:
-        raise SystemExit('pandoc %s is required; found: %s' % (PANDOC_VERSION, out.split('\n')[0]))
+        raise Failed('pandoc %s is required; found: %s' % (PANDOC_VERSION, out.split('\n')[0]))
 
 
 def pandoc(document):
@@ -28,7 +32,7 @@ def pandoc(document):
     p = subprocess.run(['pandoc', '-f', 'html', '-t', 'gfm', '--wrap=none', '--lua-filter', FILTER],
                        input=document, capture_output=True, text=True)
     if p.returncode:
-        raise SystemExit('pandoc failed: ' + p.stderr)
+        raise Failed('pandoc failed: ' + p.stderr)
     return p.stdout
 
 

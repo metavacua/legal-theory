@@ -16,12 +16,21 @@ This folder holds sections of the California codes and Constitution, copied byte
 
 The archive includes sections that take effect after the download date. By the EFFECTIVE_DATE column of `LAW_SECTION_TBL.dat`, 72 of the 2673 sections here do: 72 on 2027-01-01. For 70 of them the archive has no other version of the section, so any earlier text of it is not in this folder. For 1254 sections the column has no date.
 
+Neither being in this folder nor an effective date shows that a section is operative. Read the whole section and its history line. For example, Labor Code 226.7 took effect in 2020 but this version became operative on January 1, 2027; Labor Code 2810.8 took effect on January 1, 2027, and its history line says it became inoperative the same day; Labor Code 1063.5 says it remains in effect only until December 31, 2014, and is repealed as of that date, and the archive still marks it active.
+
 ## Source
 
 - Archive: <https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip>, downloaded 2026-12-30, SHA-256 `6e46b75d06033d570226cb1ab5cf4a1e5651ee5fe810bf467c466f070431025b`.
 - [SOURCE.txt](SOURCE.txt): the archive, the date, and the SHA-256 of each table.
 - [lock.tsv](lock.tsv): each section file with its SHA-256, its LAW_SECTION_TBL id, its history line and the archive member it was copied from.
 - The Legislature's tables, as in the archive: [CODES_TBL.dat](CODES_TBL.dat), [LAW_SECTION_TBL.dat](LAW_SECTION_TBL.dat), [LAW_TOC_TBL.dat](LAW_TOC_TBL.dat), [LAW_TOC_SECTIONS_TBL.dat](LAW_TOC_SECTIONS_TBL.dat).
+
+## Finding and quoting a section
+
+- To find a section's page, search `law/us-ca/<CODE>/` for `id="sec-<number>`, without a closing quote: a section with several versions has one address for each, such as `sec-1156~202374`. Read to the history line that ends the section, and read every version.
+- A search that finds nothing does not show that words are absent. In the pages a label such as (a) is followed by an en space (U+2002), quotation marks are curly, and links and fractions are markup inside the text.
+- In the XML files a fraction is a `caml:Fraction` element. Joining the text alone turns "1 1/2" into "112".
+- Section numbers are text, not numbers: 1308.1 and 1308.10 are different sections.
 
 ## Arrangement
 

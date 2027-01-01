@@ -69,7 +69,7 @@ def convert(batch):
     for i, x in content.items():
         blocks, labels = list(caml_md.normalize(x)), subdivisions.place(x)
         if len(markdown[i]) != len(blocks):
-            raise SystemExit('%s: %d blocks but %d Markdown lines' % (i, len(blocks), len(markdown[i])))
+            raise pandoc_md.Failed('%s: %d blocks but %d Markdown lines' % (i, len(blocks), len(markdown[i])))
         inline = [bool(caml_md.is_inline(b)) for b in blocks]
         anchors = [[] for _ in blocks]
         for label in labels:
@@ -83,6 +83,7 @@ class Writer:
     """Holds the whole law: a page of one code links to pages of the others."""
 
     def __init__(self, law_dir, processes=None):
+        pandoc_md.check_version()
         self.law = law = layout.load(law_dir)
         wanted = [(s.id, os.path.join(law_dir, s.file)) for s in sorted(law.sections.values(), key=lambda s: s.file)]
         self.text, self.refused = {}, collections.Counter()
@@ -268,7 +269,8 @@ def render_index(law_dir):
     with open(os.path.join(law_dir, 'SOURCE.txt'), encoding='utf-8') as f:
         source = f.read()
     url = re.search(r'https://\S+\.zip', source).group(0)
-    sha = re.search(r'SHA-256 ([0-9a-f]{64})', source).group(1)
+    sha = re.search(r'The archive downloaded: SHA-256 ([0-9a-f]{64})', source)
+    sha = sha and sha.group(1)
     downloaded = re.search(r'Downloaded (\d{4}-\d\d-\d\d)\.', source).group(1)
     with open(os.path.join(law_dir, 'lock.tsv'), encoding='utf-8', newline='') as f:
         rows = list(csv.DictReader(f, delimiter='\t'))
@@ -290,7 +292,7 @@ def render_index(law_dir):
     alone = sum(versions[(r[pubinfo.S_CODE], r[pubinfo.S_SECTION])] == 1 for r in later)
     out = ['---',
            'source: %s' % url,
-           'archive_sha256: %s' % sha,
+           'archive_sha256: %s' % (sha or 'null'),
            'downloaded: "%s"' % downloaded,
            'codes_committed: [%s]' % ', '.join(sorted(count)),
            'sections_committed: %d' % len(rows),
@@ -306,15 +308,28 @@ def render_index(law_dir):
            'The archive includes sections that take effect after the download date. By the EFFECTIVE_DATE column of '
            '`LAW_SECTION_TBL.dat`, %d of the %d sections here do: %s. For %d of them the archive has no other version '
            'of the section, so any earlier text of it is not in this folder. For %d sections the column '
-           'has no date.' % (len(later), len(rows), ', '.join('%d on %s' % (per_day[d], d) for d in sorted(per_day))
+           'has no date.\n\nNeither being in this folder nor an effective date shows that a section is operative. Read the whole '
+           'section and its history line. For example, Labor Code 226.7 took effect in 2020 but this version became '
+           'operative on January 1, 2027; Labor Code 2810.8 took effect on January 1, 2027, and its history line says it '
+           'became inoperative the same day; Labor Code 1063.5 says it remains in effect only until December 31, 2014, '
+           'and is repealed as of that date, and the archive still marks it active.' % (len(later), len(rows), ', '.join('%d on %s' % (per_day[d], d) for d in sorted(per_day))
                              or 'none', alone, len(undated)), '',
            '## Source', '',
-           '- Archive: <%s>, downloaded %s, SHA-256 `%s`.' % (url, downloaded, sha),
+           '- Archive: <%s>, downloaded %s, %s.' % (
+               url, downloaded, 'SHA-256 `%s`' % sha if sha else 'read by range requests; the whole archive was not hashed'),
            '- [SOURCE.txt](SOURCE.txt): the archive, the date, and the SHA-256 of each table.',
            '- [lock.tsv](lock.tsv): each section file with its SHA-256, its LAW_SECTION_TBL id, its history line and '
            'the archive member it was copied from.',
            '- The Legislature\'s tables, as in the archive: ' + ', '.join(
                '[%s](%s)' % (t, t) for t in pubinfo.TABLES) + '.', '',
+           '## Finding and quoting a section', '',
+           '- To find a section\'s page, search `law/us-ca/<CODE>/` for `id="sec-<number>`, without a closing quote: a section '
+           'with several versions has one address for each, such as `sec-1156~202374`. Read to the history line that ends '
+           'the section, and read every version.',
+           '- A search that finds nothing does not show that words are absent. In the pages a label such as (a) is followed '
+           'by an en space (U+2002), quotation marks are curly, and links and fractions are markup inside the text.',
+           '- In the XML files a fraction is a `caml:Fraction` element. Joining the text alone turns "1 1/2" into "112".',
+           '- Section numbers are text, not numbers: 1308.1 and 1308.10 are different sections.', '',
            '## Arrangement', '',
            '- `<CODE>/<section>.xml`: the text of one section in the Legislature\'s CAML markup, byte for byte '
            '(e.g. [LAB/515.5.xml](LAB/515.5.xml)).',
@@ -341,5 +356,8 @@ if __name__ == '__main__':
         raise SystemExit(0)
     if len(sys.argv) != 3:
         raise SystemExit(__doc__)
-    done = write(sys.argv[1], sys.argv[2])
+    try:
+        done = write(sys.argv[1], sys.argv[2])
+    except pandoc_md.Failed as e:
+        raise SystemExit(str(e))
     print('references:', ', '.join('%s %d' % (why, n) for why, n in done.refused.most_common()))
