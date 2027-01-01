@@ -51,6 +51,7 @@ class RootReadme(unittest.TestCase):
     def test_links_to_the_table_of_contents_and_the_front_matter(self):
         found = links(self.text)
         self.assertIn('src/law/us-ca/README.md', found)
+        self.assertIn('law/us-ca/README.md', found)
         self.assertIn('src/law/us-ca/README.md#table-of-contents', found)
 
     def test_relative_links_resolve(self):
@@ -104,7 +105,10 @@ class FrontMatter(unittest.TestCase):
             self.assertTrue(render_md.render_index(law) == self.text)
 
     def test_other_codes_are_said_to_be_absent_without_a_link(self):
-        self.assertEqual(self.text.count('| 0 | not in this repository |'), 29)
+        codes = len(pubinfo.read_table(os.path.join(LAW, 'CODES_TBL.dat')))
+        here = len(re.findall(r'\]\(\.\./\.\./\.\./law/us-ca/[A-Z]+/README\.md\)', self.text))
+        self.assertGreater(here, 0)
+        self.assertEqual(self.text.count('| 0 | not in this repository |'), codes - here)
         self.assertNotIn('/issues/', self.text)
 
     def test_table_of_contents_lists_every_code_once(self):

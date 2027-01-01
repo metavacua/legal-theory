@@ -2,20 +2,15 @@
 
 Run from the repository root: python3 -I -m unittest discover -s tests -t .
 """
-import collections
 import csv
-import html
 import os
 import re
 import unittest
 
 from lxml import etree
 
-from tools import caml_md, md_inverse, pubinfo
-
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LAW = os.path.join(ROOT, 'src', 'law', 'us-ca')
-PROTOTYPES = os.path.join(ROOT, 'prototype')
+from tests.rendered import LAW, committed
+from tools import caml_md, md_inverse
 
 
 def lock_rows():
@@ -55,55 +50,6 @@ class NothingElseDiffers(unittest.TestCase):
         for i, data in self.files.items():
             y = caml_md.normalize(etree.fromstring(data))
             self.assertEqual(caml_md.canonical(y), etree.tostring(y, method='c14n'), i)
-
-    def test_headings_numbers_and_history_lines_come_back_in_the_tables_order(self):
-        lock = {r['law_section_id']: r for r in lock_rows()}
-        nodes = [r for r in pubinfo.read_table(os.path.join(LAW, 'LAW_TOC_TBL.dat'))
-                 if r[pubinfo.T_CODE] == 'LAB' and r[pubinfo.T_ACTIVE] == 'Y']
-        placed = collections.defaultdict(list)
-        for r in pubinfo.read_table(os.path.join(LAW, 'LAW_TOC_SECTIONS_TBL.dat')):
-            if r[pubinfo.TS_ID] in lock:
-                placed[r[pubinfo.TS_TREEPATH]].append((int(r[pubinfo.TS_SEQUENCE]), r[pubinfo.TS_ID]))
-        want = collections.defaultdict(list)
-        for r in sorted(nodes, key=lambda r: int(r[pubinfo.T_SEQUENCE])):
-            path = r[pubinfo.T_TREEPATH]
-            top = want[path.split('.')[0]]
-            top.append(('heading', r[pubinfo.T_HEADING]))
-            history = (r[pubinfo.T_HISTORY] or '').strip()
-            if history and history != 'NULL':
-                top.append(('history', history))
-            for _, i in sorted(placed[path]):
-                top += [('section', lock[i]['section'] + '.', i), ('history', lock[i]['history'])]
-        for variant in ('h1-node-heading', 'filename-title'):
-            seen = {}
-            d = os.path.join(PROTOTYPES, variant, 'LAB')
-            for name in sorted(os.listdir(d)):
-                if name == 'README.md':
-                    continue
-                with open(os.path.join(d, name), encoding='utf-8') as f:
-                    text = f.read()
-                top = re.search(r'^treepath: "([^"]+)"', text, re.M).group(1)
-                got = []
-                m = re.search(r'^title: "(.*)"$', text, re.M)
-                if m:
-                    got.append(('heading', re.sub(r'\\(.)', r'\1', m.group(1))))
-                for line in text.split('\n'):
-                    s = re.match(r'#+ \[([^\]]+)\]\(\S+ "([^"]+)"\) ', line)
-                    h = re.match(r'<p class="history">(.*)</p>$', line)
-                    if s:
-                        got.append(('section', self.unescape(s.group(1)), s.group(2)))
-                    elif re.match(r'#+ ', line):
-                        got.append(('heading', self.unescape(line.split(' ', 1)[1])))
-                    elif h:
-                        got.append(('history', html.unescape(h.group(1))))
-                seen[top] = got
-            self.assertEqual(set(seen), set(want))
-            for top in want:
-                self.assertEqual(seen[top], want[top], (variant, top))
-
-    @staticmethod
-    def unescape(s):
-        return html.unescape(re.sub(r'\\([!-/:-@\[-`{-~])', r'\1', s))
 
 
 LABEL = re.compile(r'(?:\([A-Za-z0-9]{1,5}\)[ \u25ae]*)+')
@@ -145,28 +91,16 @@ class SubstanceIsKept(unittest.TestCase):
         cls.source = {r['law_section_id']: substance(etree.parse(os.path.join(LAW, r['file'])).getroot())
                       for r in lock_rows()}
 
-    def back(self, variant):
-        d = os.path.join(PROTOTYPES, variant, 'LAB')
-        for name in sorted(os.listdir(d)):
-            if name != 'README.md':
-                with open(os.path.join(d, name), encoding='utf-8', newline='') as f:
-                    yield from md_inverse.sections(f.read())
-
-    def check(self, variant):
+    def test_in_the_tree(self):
         seen = {}
-        for i, element in self.back(variant):
-            self.assertNotIn(i, seen)
-            seen[i] = substance(element)
+        for text in committed().values():
+            for s in md_inverse.sections(text):
+                self.assertNotIn(s.id, seen)
+                seen[s.id] = substance(s.content)
         self.assertEqual(set(seen), set(self.source))
         for i, blocks in self.source.items():
             self.assertEqual(labels(seen[i]), labels(blocks), i)
             self.assertEqual(seen[i], blocks, i)
-
-    def test_in_h1_node_heading(self):
-        self.check('h1-node-heading')
-
-    def test_in_filename_title(self):
-        self.check('filename-title')
 
     def test_the_labels_are_found(self):
         found = [l for blocks in self.source.values() for l in labels(blocks)]

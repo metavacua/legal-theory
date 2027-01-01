@@ -1,23 +1,25 @@
-"""The Labor Code in src/law/us-ca/ and its Markdown prototypes.
+"""The Labor Code in src/law/us-ca/ and its Markdown in law/us-ca/.
 
 Run from the repository root: python3 -I -m unittest discover -s tests -t .
 """
+import contextlib
 import csv
 import hashlib
+import html
+import io
 import os
 import re
+import shutil
 import tempfile
 import unittest
 
 from lxml import etree
 
-from tools import caml_md, md_inverse, pubinfo, render_md
+from tests.rendered import LAW, ROOT, TREE, committed, rendered
+from tools import caml_md, check_tree, pubinfo, render_md
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LAW = os.path.join(ROOT, 'src', 'law', 'us-ca')
 CODE = 'LAB'
-LINK = re.compile(r'\[(Section [^\]]*)\]\[LAB [^\]]+\]')
-PROTOTYPES = os.path.join(ROOT, 'prototype')
+LINK = re.compile(r'\[([^\[\]]*Section [^\]]*)\]\[LAB [^\]]+\]')
 
 
 def sha256(path):
@@ -76,26 +78,40 @@ class Vendored(unittest.TestCase):
             caml_md.normalize(etree.parse(os.path.join(LAW, r['file'])).getroot())
 
 
-class Prototype(unittest.TestCase):
-    def files(self, variant):
-        d = os.path.join(PROTOTYPES, variant, CODE)
-        out = {}
-        for name in sorted(os.listdir(d)):
-            with open(os.path.join(d, name), encoding='utf-8', newline='') as f:
-                out[name] = f.read()
-        return out
-
+class Tree(unittest.TestCase):
     def test_committed_files_are_exactly_what_the_renderer_writes(self):
-        for variant in render_md.VARIANTS:
-            self.assertTrue(self.files(variant) == render_md.render(LAW, CODE, variant), variant)
+        self.assertEqual(sorted(committed()), sorted(rendered()))
+        self.assertEqual([n for n, t in rendered().items() if committed()[n] != t], [])
 
-    def test_every_file_ends_with_the_notice(self):
-        for variant in render_md.VARIANTS:
-            for name, text in self.files(variant).items():
-                if name != 'README.md':
-                    self.assertEqual(text.count(render_md.NOTICE), 1, (variant, name))
+    def test_the_whole_tree_passes_the_long_check(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            result = check_tree.main(LAW, TREE)
+        self.assertEqual(result, 0, out.getvalue())
 
-    def test_the_renderer_refuses_to_write_beside_the_law(self):
+    def test_the_long_check_finds_damage(self):
+        name = 'LAB/division-2/part-2.md'
+        whole = committed()[name]
+        for before, after in (('(a)\u2002The Industrial', '(b)\u2002The Industrial'), ('the', 'teh'), ('#sec-511-g\n', '#sec-511-z\n'),
+                              ('## [515.]', '## [516.]'), ('by Stats. 2012', 'by Stats. 2013')):
+            self.assertTrue(before in whole, before)
+            with tempfile.TemporaryDirectory() as d:
+                os.makedirs(os.path.join(d, 'src', 'law'))
+                os.symlink(LAW, os.path.join(d, 'src', 'law', 'us-ca'))
+                tree = os.path.join(d, 'law', 'us-ca')
+                shutil.copytree(TREE, tree)
+                with open(os.path.join(tree, name), 'w', encoding='utf-8', newline='') as f:
+                    f.write(whole.replace(before, after, 1))
+                with contextlib.redirect_stdout(io.StringIO()) as out:
+                    self.assertEqual(check_tree.main(LAW, tree), 1, (before, after))
+
+    def test_every_file_ends_with_the_notice_and_says_where_it_is(self):
+        for name, text in committed().items():
+            self.assertEqual(text.count(render_md.NOTICE), 1, name)
+            if name != 'README.md':
+                self.assertEqual(text.count(render_md.ADDED + '[California codes]('), 1, name)
+
+    def test_the_renderer_refuses_to_write_beside_the_law_or_over_other_files(self):
         with tempfile.TemporaryDirectory() as d:
             law = os.path.join(d, 'src', 'law', 'us-ca')
             os.makedirs(os.path.join(law, CODE))
@@ -104,85 +120,44 @@ class Prototype(unittest.TestCase):
             os.symlink(law, os.path.join(d, 'link'))
             for out in (os.path.join(law, CODE), law, os.path.join(d, 'src', 'law', 'new'), os.path.join(d, 'link', CODE)):
                 with self.assertRaises(SystemExit) as refused:
-                    render_md.write(law, CODE, out, render_md.VARIANTS[0])
-                self.assertIn('law', str(refused.exception))
-            self.assertTrue(os.path.isfile(kept))
+                    render_md.write(law, out)
+                self.assertIn('own files', str(refused.exception))
+            other = os.path.join(d, 'other')
+            os.makedirs(other)
+            open(os.path.join(other, 'mine.md'), 'w').close()
+            with self.assertRaises(SystemExit) as refused:
+                render_md.write(law, other)
+            self.assertIn('not written by this tool', str(refused.exception))
+            self.assertTrue(os.path.isfile(kept) and os.path.isfile(os.path.join(other, 'mine.md')))
 
-    def test_each_file_gives_back_its_sections_up_to_whitespace(self):
-        source = {r['law_section_id']: r['file'] for r in lock_rows()}
-        for variant in render_md.VARIANTS:
-            seen = set()
-            for name, text in self.files(variant).items():
-                if name == 'README.md':
-                    continue
-                for law_section_id, element in md_inverse.sections(text):
-                    self.assertNotIn(law_section_id, seen)
-                    seen.add(law_section_id)
-                    x = etree.parse(os.path.join(LAW, source[law_section_id])).getroot()
-                    self.assertEqual(caml_md.canonical(element), caml_md.canonical(x), (variant, law_section_id))
-            self.assertEqual(seen, set(source), variant)
-
-    def test_the_fraction_in_section_515_stays_a_fraction(self):
-        text = self.files('h1-node-heading')['division-2.md']
+    def test_a_section_is_where_the_table_of_contents_puts_it(self):
+        text = committed()['LAB/division-2/part-2.md']
+        self.assertIn('\n# PART 2. WORKING HOURS', text)
+        self.assertIn('\n### [515.](../../../../src/law/us-ca/LAB/515.xml "LAB515.20128202") \u00b7 [leginfo](https://', text)
+        self.assertIn('> [DIVISION 2](README.md) > PART 2\n', text)
         self.assertIn('<sup>1</sup>\u2044<sub>40</sub>th of the employee', text)
-        self.assertNotIn('140th', text)
 
-    def test_headings(self):
-        for variant in render_md.VARIANTS:
-            for name, text in self.files(variant).items():
-                levels = [len(m.group(1)) for m in re.finditer(r'^(#{1,6}) ', text, re.M)]
-                self.assertTrue(levels, name)
-                self.assertTrue(all(b - a <= 1 for a, b in zip(levels, levels[1:])), (variant, name))
-                self.assertNotRegex(text, r'(?m)^#{7}', name)
-                h1 = levels.count(1)
-                if variant == 'h1-node-heading':
-                    self.assertEqual((levels[0], h1), (1, 1), name)
-                elif name != 'README.md':
-                    self.assertRegex(text, r'\A---\ntitle: ', name)
+    def test_headings_go_down_one_level_at_a_time(self):
+        for name, text in committed().items():
+            levels = [len(m.group(1)) for m in re.finditer(r'^(#+) ', text, re.M)]
+            self.assertEqual((levels[0], levels.count(1)), (1, 1), name)
+            self.assertTrue(all(b - a <= 1 for a, b in zip(levels, levels[1:])) and max(levels) <= 6, name)
 
-    def test_anchors_unique_and_links_resolve(self):
-        for variant in render_md.VARIANTS:
-            files = self.files(variant)
-            ids = {n: re.findall(r'<a id="([^"]+)"></a>', t) for n, t in files.items()}
-            for n, found in ids.items():
-                self.assertEqual(len(found), len(set(found)), (variant, n))
-            for n, t in files.items():
-                for target in re.findall(r'^\[[^\]]+\]: (\S+)', t, re.M) + re.findall(r'^(?:#+ |\s*- )\[.*?(?<!\\)\]\(([^) ]+)', t, re.M):
-                    if target.startswith('https://'):
-                        continue
-                    path, _, frag = target.partition('#')
-                    path = path or n
-                    if path.endswith('.xml'):
-                        full = os.path.normpath(os.path.join(PROTOTYPES, variant, CODE, path))
-                        self.assertTrue(os.path.isfile(full), (variant, n, target))
-                        continue
-                    self.assertTrue(path in files, (variant, n, target))
-                    if frag:
-                        self.assertTrue(frag in ids[path], (variant, n, target))
-
-    def test_cross_references_link_only_into_the_repository(self):
-        for variant in render_md.VARIANTS:
-            for n, t in self.files(variant).items():
-                for target in re.findall(r'^\[[^\]]+\]: (\S+)', t, re.M):
-                    self.assertNotRegex(target, r'^[a-z]+:', (variant, n, target))
-
-    def test_each_section_heading_links_its_file_and_its_leginfo_page(self):
-        rows = {r['law_section_id']: r for r in lock_rows()}
-        heading = re.compile(r'^#{1,6} \[([^\]]+)\]\((\S+\.xml) "([^"]+)"\) · \[leginfo\]\((\S+)\)$', re.M)
-        for variant in render_md.VARIANTS:
-            seen = []
-            for n, t in self.files(variant).items():
-                titled = re.findall(r'^#{1,6} \[.*"\)', t, re.M)
-                found = heading.findall(t)
-                self.assertEqual(len(found), len(titled), (variant, n))
-                for number, xml, law_section_id, url in found:
-                    r = rows[law_section_id]
-                    self.assertEqual(number, r['section'] + '.')
-                    self.assertTrue(xml.endswith('/src/law/us-ca/' + r['file']), xml)
-                    self.assertTrue(os.path.isfile(os.path.normpath(os.path.join(PROTOTYPES, variant, CODE, xml))))
-                    self.assertEqual(url, render_md.LEGINFO % (CODE, r['section']))
-                    seen.append(law_section_id)
-            self.assertEqual(sorted(seen), sorted(rows), variant)
+    def test_headings_and_history_lines_are_the_tables_in_its_order(self):
+        nodes = sorted((r for r in pubinfo.read_table(os.path.join(LAW, 'LAW_TOC_TBL.dat'))
+                        if r[pubinfo.T_CODE] == CODE and r[pubinfo.T_ACTIVE] == 'Y'), key=lambda r: int(r[pubinfo.T_SEQUENCE]))
+        table = [l.strip('- ') for l in committed()['LAB/README.md'].split('\n') if re.match(r' *- \[', l)]
+        read = [re.match(r'\[(.*)\]\(([^()]+)\)$', l).groups() for l in table]
+        unescape = lambda s: re.sub(r'\\([!-/:-@\[-`{-~])', r'\1', s)
+        self.assertEqual([unescape(h) for h, _ in read], [r[pubinfo.T_HEADING] for r in nodes])
+        for (heading, to), r in zip(read, nodes):
+            page, _, anchor = to.partition('#')
+            text = committed()[CODE + '/' + page]
+            at = text.index('<a id="%s"></a>\n\n' % anchor) if anchor else 0
+            m = re.compile(r'^#+ (.*)\n\n(?:<p class="history">(.*)</p>)?', re.M).search(text, at)
+            self.assertEqual(m.group(1), heading)
+            history = r[pubinfo.T_HISTORY].strip()
+            self.assertEqual(html.unescape(m.group(2) or ''), '' if history == 'NULL' else history)
 
     def test_references_found_by_reading_to_cite_another_law_are_unlinked(self):
         # The 2,434 bare "Section N" links of commit 3dcb0fa were read in context; these 67 were wrong, the rest right.
@@ -190,22 +165,17 @@ class Prototype(unittest.TestCase):
             refuse = list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
         self.assertEqual(len(refuse), 67)
         refuse = {(r['before'], r['reference'], r['after']) for r in refuse}
-        for variant in render_md.VARIANTS:
-            linked = []
-            for text in self.files(variant).values():
-                for line in text.split('\n'):
-                    for m in LINK.finditer(line):
-                        before, after = LINK.sub(r'\1', line[:m.start()]), LINK.sub(r'\1', line[m.end():])
-                        linked.append((before[-40:], m.group(1), after[:60]))
-            self.assertEqual(refuse & set(linked), set(), variant)
-            self.assertEqual(len(linked), 2464 - 67, variant)
-
-    def test_references_to_codes_not_in_the_repository_are_left_unlinked(self):
-        t = '\n'.join(self.files('h1-node-heading').values())
-        other = re.findall(r'(?<!\[)Section \d[\d.]*[a-z]?(?:\([A-Za-z0-9]+\))* of the (?!Labor)[A-Z][A-Za-z ]*? Code', t)
-        linked = re.findall(r'\[Section [^\]]* of the (?!Labor)[A-Z][A-Za-z ]*? Code\]\[', t)
-        self.assertEqual(linked, [])
-        print('\nreferences to other codes, unlinked until those codes are in the repository: %d' % len(other))
+        linked, seen = set(), ''
+        plain = lambda s: LINK.sub(r'\1', re.sub(r'<a id="[^"]*"></a>', '', s))
+        for text in committed().values():
+            seen += plain(text)
+            for line in text.split('\n'):
+                for m in LINK.finditer(line):
+                    words, at = m.group(1), m.group(1).index('Section ')
+                    linked.add((plain(line[:m.start()] + words[:at])[-40:], words[at:], plain(line[m.end():])[:60]))
+        self.assertGreater(len(linked), 2000)
+        self.assertEqual(refuse & linked, set())
+        self.assertEqual([r for r in refuse if ''.join(r) not in seen], [])
 
 
 if __name__ == '__main__':
