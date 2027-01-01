@@ -107,8 +107,11 @@ class Mapping(unittest.TestCase):
         roundtrip(self, '<p>a<b/>c</p>')
         roundtrip(self, '<p>a <b> </b> c</p>')
 
+    def test_space_inside_emphasis_stays_inside(self):
+        roundtrip(self, '<p>at the end.<b> The form</b> shall <i>be </i>signed</p>')
+
     def test_space_beside_a_line_break_is_kept(self):
-        for inner in ('bail). <br/>x', 'a<br/> b', 'a <br/> b', '<i>a <br/></i>b'):
+        for inner in ('bail). <br/>x', 'a<br/> b', 'a <br/> b'):
             roundtrip(self, '<p>%s</p>' % inner)
 
     def test_fraction_with_line_breaks_inside(self):

@@ -3,10 +3,12 @@
 The Markdown is rendered to HTML as GitHub's parser renders it (raw HTML kept: CMARK_OPT_UNSAFE; GitHub's
 sanitizer is not applied), and the HTML is mapped back to CAML by the inverse of tools/caml.lua and
 tools/caml_html.raw_line:
-  U+2002, U+2003 in text            -> the empty EnSpace, EmSpace spans
-  <span>X</span>, X one of those    -> X as text (the text's own en space, em space or fraction slash)
+  U+2002, U+2003, U+2009 in text    -> the empty EnSpace, EmSpace, ThinSpace spans
+  <span>X</span>, X one of those    -> X as text (the text's own space or fraction slash)
   <sup>n</sup>U+2044<sub>d</sub>    -> caml:Fraction
   <em>, <strong>                    -> <i>, <b> (pandoc writes *...* and **...**)
+  span.LabelledField, span.TipIn    -> caml:LabelledField, caml:TipIn
+  <ins>                             -> nothing (the note on missing pages is this repository's)
   <a> in a section's text           -> its words (the links are generated; the source has none)
 sections(text) reads a file written by tools/render_md.py into (LAW_SECTION_TBL id, caml:Content) pairs.
 """
@@ -16,10 +18,10 @@ import cmarkgfm
 from cmarkgfm.cmark import Options
 from lxml import etree
 
-from tools.caml_md import CAML, EM, EN, FRAC, KNOWN
+from tools.caml_md import CAML, FRAC, KNOWN, SPACES
 
 NAMES = {n.lower(): (ns, n) for ns, n in KNOWN}
-SPACES = {EN: 'EnSpace', EM: 'EmSpace'}
+CLASS_OF = {ch: cls for cls, ch in SPACES.items()}
 
 
 def render(markdown):
@@ -31,17 +33,21 @@ def render(markdown):
 def _make(tag, attrib):
     if tag in ('em', 'strong'):
         tag = {'em': 'i', 'strong': 'b'}[tag]
+    if tag == 'span' and attrib.get('class') == 'LabelledField':
+        return etree.Element('{%s}LabelledField' % CAML)
+    if tag == 'span' and attrib.get('class') == 'TipIn':
+        return etree.Element('{%s}TipIn' % CAML, {'numPages': attrib['data-pages']})
     ns, n = NAMES[tag.lower()]
     return etree.Element('{%s}%s' % (ns, n) if ns else n, attrib)
 
 
 def _put_text(parent, text):
-    """Append text to parent, turning U+2002 and U+2003 into the spans they stand for."""
-    for piece in re.split('([%s%s])' % (EN, EM), text or ''):
+    """Append text to parent, turning U+2002, U+2003 and U+2009 into the spans they stand for."""
+    for piece in re.split('([%s])' % ''.join(CLASS_OF), text or ''):
         if not piece:
             continue
-        if piece in SPACES:
-            parent.append(etree.Element('span', {'class': SPACES[piece]}))
+        if piece in CLASS_OF:
+            parent.append(etree.Element('span', {'class': CLASS_OF[piece]}))
         elif len(parent):
             parent[-1].tail = (parent[-1].tail or '') + piece
         else:
@@ -54,7 +60,7 @@ def _children(src, dst):
     i = 0
     while i < len(kids):
         c = kids[i]
-        if c.tag == 'span' and not c.attrib and len(c) == 0 and c.text in (EN, EM, FRAC):
+        if c.tag == 'span' and not c.attrib and len(c) == 0 and (c.text in CLASS_OF or c.text == FRAC):
             if len(dst):
                 dst[-1].tail = (dst[-1].tail or '') + c.text
             else:
@@ -66,6 +72,8 @@ def _children(src, dst):
             etree.SubElement(f, '{%s}Denominator' % CAML).text = kids[i + 1].text
             _put_text(dst, kids[i + 1].tail)
             i += 1
+        elif c.tag == 'ins':
+            _put_text(dst, c.tail)
         elif c.tag == 'a':
             sub = etree.Element('x')
             _children(c, sub)

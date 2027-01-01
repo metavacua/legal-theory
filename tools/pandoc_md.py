@@ -1,7 +1,7 @@
 """Write sections of CAML as Markdown with pandoc (HTML reader, gfm writer) and tools/caml.lua.
 
 Python only hands pandoc HTML it can read: each paragraph as it is, a Fraction as <span class="caml-fraction">
-with <sup>/<sub>, and each block Markdown cannot hold (tools/caml_html.raw_line) inside <pre class="caml-raw">,
+with <sup>/<sub>, a line break as <span class="caml-br"> (pandoc drops the spaces beside a <br/>), and each block Markdown cannot hold (tools/caml_html.raw_line) inside <pre class="caml-raw">,
 which the filter writes back as raw HTML. pandoc does the Markdown: escaping, emphasis, line starts.
 The pandoc version is pinned (PANDOC_VERSION): another version may escape differently, and the committed files
 must be what this one writes.
@@ -50,7 +50,11 @@ def inline_html(e):
         else:
             n = caml_md.name(c)
             inner = inline_html(c)
-            if not inner and caml_md.local(c) in caml_html.VOID:
+            if n == 'br':
+                out.append('<span class="caml-br"></span>')
+            elif n == 'caml:LabelledField':
+                out.append('<span class="LabelledField">%s</span>' % inner)
+            elif not inner and caml_md.local(c) in caml_html.VOID:
                 out.append('<%s%s/>' % (n, caml_html.attrs(c)))
             else:
                 out.append('<%s%s>%s</%s>' % (n, caml_html.attrs(c), inner, n))
