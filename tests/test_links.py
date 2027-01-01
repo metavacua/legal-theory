@@ -28,15 +28,15 @@ def read(text, code='GOV'):
     """['GOV 6(a)' or None] for each reference in text, standing in a section of code."""
     out = []
     for m in links.REFERENCE.finditer(text.translate(links.SPACES)):
-        to, path = READER.resolve(text, m, LAW.numbers[code, '3'][0],
+        to, path = READER.resolve(text, m, LAW.numbers[code, 'I-3' if code == 'CONS' else '3'][0],
                                   bool(links.SURVEY.search(text)))
         out.append(to and '%s %s%s' % (to.code, to.number, ''.join('(%s)' % p for p in path)))
     return out
 
 
 class Links(unittest.TestCase):
-    def check(self, text, *want):
-        self.assertEqual(read(text), list(want), text)
+    def check(self, text, *want, code='GOV'):
+        self.assertEqual(read(text, code), list(want), text)
 
     def test_the_law_named_after(self):
         self.check('under Section 4 of the Penal Code.', 'PEN 4')
@@ -65,6 +65,16 @@ class Links(unittest.TestCase):
         self.check('Section 4 of Article XIII<span>&#x2009;</span>D of the California Constitution', 'CONS XIII_D-4')
         self.check('Section 4 or 6 of Article XIII\u2009D of the California Constitution', 'CONS XIII_D-4')
         self.check('Section 3 of Article I of the United States Constitution', None)
+
+    def test_a_constitution_article_is_never_the_citing_code(self):
+        for gap in (' \u2009', '\u2009', ' <span>&#x2009;</span> ', '  '):
+            self.check('Section 4 of Article XIII%sD of the California Constitution' % gap, 'CONS XIII_D-4')
+        self.check('Section 4 of Article XIII\u2009D, a local jurisdiction', None)
+        self.check('Section 4 of Article VI may be adopted', None)
+        self.check('Section 6 of Article II or Section 4 of Article XIII D of the California Constitution', None, 'CONS XIII_D-4')
+        self.check('pursuant to Section 4 of Article XIII D.', 'CONS XIII_D-4', code='CONS')
+        self.check('Section 3 of Article I of the United States Constitution', None, code='CONS')
+        self.check('Section 4 of the Penal Code', 'PEN 4', code='CONS')
 
     def test_another_law_is_not_linked(self):
         for text in ('Section 6 of the Federal Act', 'Section 4 of Title 15 of the United States Code',
