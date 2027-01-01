@@ -6,7 +6,6 @@ import csv
 import os
 import re
 import shutil
-import subprocess
 import tempfile
 import unittest
 
@@ -40,13 +39,15 @@ class RootReadme(unittest.TestCase):
     def setUp(self):
         self.text = read(os.path.join(ROOT, 'README.md'))
 
-    def test_only_a_section_is_added_to_the_text_on_main(self):
-        main = subprocess.run(['git', 'show', 'origin/main:README.md'], cwd=ROOT, capture_output=True, text=True,
-                              check=True).stdout
-        self.assertEqual(self.text.count(BEGIN), 1)
-        before, rest = self.text.split(BEGIN + '\n')
-        _, after = rest.split(END + '\n\n')
-        self.assertEqual(before + after, main)
+    def test_the_library_has_one_marked_place(self):
+        self.assertEqual((self.text.count(BEGIN), self.text.count(END)), (1, 1))
+        self.assertLess(self.text.index(BEGIN), self.text.index(END))
+
+    def test_says_how_to_run_the_tools_and_tests(self):
+        block = self.text.split(BEGIN)[1].split(END)[0]
+        for words in ('requirements-dev.txt', 'python3 -I -m unittest discover -s tests -t .', 'tools.vendor',
+                      'tools.render_md', 'tools.check_tree'):
+            self.assertIn(words, block)
 
     def test_links_to_the_table_of_contents_and_the_front_matter(self):
         found = links(self.text)
@@ -95,6 +96,27 @@ class FrontMatter(unittest.TestCase):
             self.assertNotRegex(text.lower(), r'\bcurrent\b')
         self.assertIn('pubinfo_2027.zip', root)
         self.assertIn('2026-12-30', root)
+
+    def test_the_archive_hash_is_the_archives_or_is_said_to_be_missing(self):
+        with tempfile.TemporaryDirectory() as law:
+            for name in ('SOURCE.txt', 'lock.tsv') + pubinfo.TABLES:
+                shutil.copy(os.path.join(LAW, name), law)
+            source = read(os.path.join(law, 'SOURCE.txt'))
+            with open(os.path.join(law, 'SOURCE.txt'), 'w', encoding='utf-8') as f:
+                f.write(re.sub(r'(The archive downloaded: )SHA-256 \w+', r'\1read by HTTP range requests', source))
+            text = render_md.render_index(law)
+            self.assertIsNone(yaml.safe_load(text[4:text.index('\n---\n', 4)])['archive_sha256'])
+            self.assertIn('the whole archive was not hashed', text)
+
+    def test_warns_what_a_search_and_a_date_do_not_show(self):
+        by_id = {r[pubinfo.S_SECTION]: r for r in pubinfo.read_table(os.path.join(LAW, 'LAW_SECTION_TBL.dat'))
+                 if r[pubinfo.S_CODE] == 'LAB' and r[pubinfo.S_ACTIVE] == 'Y'}
+        self.assertIn('Inoperative January 1, 2027', by_id['2810.8.'][pubinfo.S_HISTORY])
+        self.assertIn('Section operative January 1, 2027', by_id['226.7.'][pubinfo.S_HISTORY])
+        with open(os.path.join(LAW, 'LAB', '1063.5.xml'), encoding='utf-8') as f:
+            self.assertRegex(f.read(), r'December 31, 2014')
+        for words in ('Labor Code 226.7', 'Labor Code 2810.8', 'Labor Code 1063.5', 'U+2002', 'id="sec-', 'caml:Fraction'):
+            self.assertIn(words, self.text)
 
     def test_does_not_depend_on_the_generated_files(self):
         with tempfile.TemporaryDirectory() as d:

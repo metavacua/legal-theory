@@ -10,6 +10,8 @@ import io
 import os
 import re
 import shutil
+import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -129,6 +131,36 @@ class Tree(unittest.TestCase):
                 render_md.write(law, other)
             self.assertIn('not written by this tool', str(refused.exception))
             self.assertTrue(os.path.isfile(kept) and os.path.isfile(os.path.join(other, 'mine.md')))
+
+    def test_another_pandoc_stops_the_renderer_with_a_message(self):
+        with tempfile.TemporaryDirectory() as d:
+            stub = os.path.join(d, 'pandoc')
+            with open(stub, 'w') as f:
+                f.write('#!/bin/sh\necho pandoc 3.2\n')
+            os.chmod(stub, 0o755)
+            p = subprocess.run([sys.executable, '-E', '-s', '-m', 'tools.render_md', LAW, os.path.join(d, 'out')], cwd=ROOT,
+                               env={**os.environ, 'PATH': d + os.pathsep + os.environ['PATH']}, capture_output=True,
+                               text=True, timeout=60)
+            self.assertEqual(p.returncode, 1)
+            self.assertIn('pandoc 3.1.3 is required', p.stderr)
+            self.assertFalse(os.path.exists(os.path.join(d, 'out')))
+
+    def test_a_failed_conversion_stops_the_renderer(self):
+        with tempfile.TemporaryDirectory() as d:
+            law = os.path.join(d, 'src', 'law', 'us-ca')
+            shutil.copytree(LAW, law, ignore=lambda folder, names: [n for n in names if folder.endswith('LAB') and n == '1.xml'])
+            with open(os.path.join(law, 'LAB', '1.xml'), 'w') as f:
+                f.write('<caml:Content xmlns:caml="%s"><blink>x</blink></caml:Content>' % caml_md.CAML)
+            p = subprocess.run([sys.executable, '-E', '-s', '-m', 'tools.render_md', law, os.path.join(d, 'out')], cwd=ROOT,
+                               capture_output=True, text=True, timeout=100)
+            self.assertEqual(p.returncode, 1)
+            self.assertIn('blink', p.stderr)
+
+    def test_git_keeps_the_line_ends_of_both_folders(self):
+        for name, generated in (('src/law/us-ca/LAB/1.xml', 'unspecified'), ('law/us-ca/README.md', 'set')):
+            out = subprocess.run(['git', 'check-attr', 'text', 'linguist-generated', '--', name], cwd=ROOT,
+                                 capture_output=True, text=True, check=True).stdout
+            self.assertEqual(re.findall(r': (\S+)$', out, re.M), ['unset', generated])
 
     def test_a_section_is_where_the_table_of_contents_puts_it(self):
         text = committed()['LAB/division-2/part-2.md']
