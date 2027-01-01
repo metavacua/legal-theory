@@ -11,10 +11,10 @@
  },
  "sections by status": {
   "found": 252,
-  "found, after dropping a note number": 5,
   "section not in the release": 3,
-  "subdivision has no anchor": 1,
-  "found, or a shorter number with a note number": 1
+  "found, or a shorter number with a note number": 1,
+  "found, after dropping a note number": 5,
+  "subdivision has no anchor": 1
  },
  "by code": {
   "CONS": 7,
@@ -48,9 +48,5 @@
   "abbreviation": 128,
   "number first": 87,
   "table row": 83
- },
- "quotes": {
-  "in": 85,
-  "not": 31
  }
 }

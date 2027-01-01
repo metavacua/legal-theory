@@ -3,14 +3,13 @@
 usage: python3 -I tools/corroborate.py REPO DOCS OUT_DIR
   REPO     a folder that holds src/law/us-ca and law/us-ca
   DOCS     the research: a folder of Markdown files
-  OUT_DIR  citations.tsv, quotes.tsv and summary.json are written here
+  OUT_DIR  citations.tsv and summary.json are written here
 
 Standard library only, and only what the library itself documents: lock.tsv, the section files, the pages and their
 anchors. It is written as an outside reader would write it, so that what is awkward here is awkward for any reader.
 
-It checks that a cited section and subdivision are in the release, and whether words quoted on the line of a citation
-are in the cited section. It does not judge whether the research reads the law correctly, and
-a section in the release is not always in force: see usability/README.md.
+The citations are a workload of realistic look-ups. The result says whether the library answers them, nothing about the
+research. A section in the release is not always in force: see usability/README.md.
 """
 import collections
 import csv
@@ -187,16 +186,9 @@ def citations(line, carried=None):
             yield 'url', {'EDU': 'EDC', 'BUS': 'BPC'}.get(code, code), (m.group('jn') or m.group('fn')).replace('-', '.'), (), m.group(0), False
 
 
-def quotations(line):
-    """The words between quotation marks. Straight marks are paired from the start of the line; an odd one ends the reading."""
-    line = re.sub(r'\\([^\w\s])', r'\1', line).replace('*', '')
-    yield from re.findall(r'“([^“”]+)”', line)
-    yield from re.split('"', line)[1:-1:2] if line.count('"') % 2 == 0 else ()
-
-
 def main(repo, docs, out):
     lib = Library(repo)
-    cited, quoted, named = [], [], collections.defaultdict(set)
+    cited, named = [], collections.defaultdict(set)
     for folder, _, names in os.walk(docs):
         for name in names:
             if name.endswith('.md'):
@@ -211,36 +203,22 @@ def main(repo, docs, out):
             rel = os.path.relpath(path, docs)
             with open(path, encoding='utf-8') as f:
                 for n, line in enumerate(f, 1):
-                    here = []
                     for form, code, section, subs, words_, last in citations(line, carried):
                         status, address, code, section = lib.look_up(code, section, subs, last)
                         kind = 'bibliography' if re.search(r'accessed [A-Z]|https?://', line) else 'text'
                         cited.append((rel, n, kind, form, code, section, ''.join('(%s)' % s for s in subs), status,
                                       address, words_))
-                        here.append((code, section))
-                    if not here or kind == 'bibliography':
-                        continue
-                    for q in quotations(line):
-                        parts = [p for p in map(words, re.split(r'\.\.\.|…|\[[^\]]*\]', q)) if len(p.split()) >= 4]
-                        if not parts:
-                            continue
-                        hit = [k for k in dict.fromkeys(here) if all(p in words(lib.text(*k)) for p in parts)]
-                        quoted.append((rel, n, ', '.join('%s %s' % k for k in dict.fromkeys(here)),
-                                       'in %s %s' % hit[0] if hit else 'not in the cited section', q))
     os.makedirs(out, exist_ok=True)
-    for name, head, rows in (('citations', 'file line kind form code section subdivision status address words', cited),
-                             ('quotes', 'file line cited result quote', quoted)):
-        with open(os.path.join(out, name + '.tsv'), 'w', encoding='utf-8', newline='') as f:
-            w = csv.writer(f, delimiter='\t', lineterminator='\n')
-            w.writerow(head.split())
-            w.writerows(rows)
+    with open(os.path.join(out, 'citations.tsv'), 'w', encoding='utf-8', newline='') as f:
+        w = csv.writer(f, delimiter='\t', lineterminator='\n')
+        w.writerow('file line kind form code section subdivision status address words'.split())
+        w.writerows(cited)
     summary = {'citations': len(cited), 'files': len({r[0] for r in cited}),
                'sections cited': len({(r[4], r[5]) for r in cited}),
                'by status': collections.Counter(r[7] for r in cited),
                'sections by status': collections.Counter(s for _, _, s in {(r[4], r[5], r[7]) for r in cited}),
                'by code': collections.Counter(r[4] for r in cited),
-               'by form': collections.Counter(r[3] for r in cited),
-               'quotes': collections.Counter(r[3].split()[0] for r in quoted)}
+               'by form': collections.Counter(r[3] for r in cited)}
     with open(os.path.join(out, 'summary.json'), 'w', encoding='utf-8') as f:
         json.dump(summary, f, indent=1)
     return summary

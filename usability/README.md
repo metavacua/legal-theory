@@ -1,97 +1,75 @@
-# Using the law library: what an agent found
+# Can Claude Code use the law library? Trial report
 
-A trial of the California law library of metavacua/legal-theory#39 (commit `d96bf46`). On 2027-01-01 a Claude Code session used it to check the California code citations in `docs/`. The findings are about the library's formats and tools. The legal results are a by-product, and nothing here is legal advice.
+A trial of the California codes and Constitution as implemented in metavacua/legal-theory#39 (commit `d96bf46`), made on 2027-01-01 by Claude Code. It reports; it changes nothing in the library. The citations in `docs/` served only as a workload of realistic look-ups, and nothing here judges them.
 
-- `tools/corroborate.py` looks up each citation. It uses the standard library only.
-- `tests/test_usability.py` asks each question below as a test. A missing behaviour is an `expectedFailure`; adding the behaviour makes that test report an unexpected success.
-- `results/` holds every citation and quotation with its result.
+The verdict and the findings, each on its file and line, are in the [review on metavacua/legal-theory#39](https://github.com/metavacua/legal-theory/pull/39#pullrequestreview-6583719436). This folder holds what can be run again, the faults of the first trial, and a method for a complete one.
 
-## Result
+- `tools/corroborate.py` looks up each citation with the standard library.
+- `tests/test_usability.py` has 14 tests. Ten are in the class `Missing`: each passes while the library lacks a behaviour and fails once it is there.
+- `results/` holds each look-up in the full build (all 29 codes and the Constitution), and a summary for the Labor Code alone. Most addresses in `citations.tsv` are therefore not in this repository.
 
-| | Labor Code, as committed | All 30 codes, built with the PR's tools |
+## Workload
+
+| | Labor Code, as committed | Full build |
 | --- | --- | --- |
-| Citations of California codes found in `docs/` | 826 | 826 |
-| Section found | 27 (3%) | 818 (99%) |
+| Look-ups (255 different sections) | 826 | 826 |
+| Section found | 27 | 818 |
 | Code not in the library | 799 | 0 |
 | Section not in the release | 0 | 7 |
 | Section found, subdivision without an address | 0 | 1 |
 
-The formats work. Coverage is what stops the library from serving this research: 47 of the 123 files in `docs/` cite a California code, and they cite mostly the Penal, Corporations and Civil Codes.
+826 is what the tool recognises, not a count of all citations; it is known to miss some forms.
 
-Not checked, because the library cannot hold it: cases, federal and other states' law, and the California Code of Regulations. "Found" means the section is there, not that the research reads it correctly.
+## Smaller findings not in the review
 
-## What worked
+- **GitHub's contents API lists only 1,000 entries of a folder**, with no sign of more. `src/law/us-ca/LAB` has 2,673 files. Use `lock.tsv`.
+- **No table gives a section's page.** `lock.tsv` names the XML file only.
+- **The effective date is not a column of `lock.tsv`**, but its history line states it wherever the archive has one.
+- **The XML breaks sentences across lines** in 707 Labor Code files. Search `law/`, not `src/law/`.
+- **GitHub removes `class="history"`**, so a history line looks like a paragraph of law. This answers D10 in metavacua/legal-theory#40.
+- **`tools.render_md` prints nothing** during the full build, which took 4 min 47 s.
+- **The tests need `requirements-dev.txt` and pandoc 3.1.3**, which no README says.
 
-- **Rebuilding.** The archive still had the SHA-256 in `SOURCE.txt`. `tools.vendor` copied all 30 codes in 9 seconds, and its Labor Code and tables equal the committed ones byte for byte. `tools.render_md` wrote 5,847 pages in 4 min 47 s on 4 cores. `tools.check_tree` found 0 problems in 163,461 sections in 22 s.
-- **Tests.** All 88 pass once `requirements-dev.txt` is installed.
-- **Reading by program.** `lock.tsv` is enough to go from a citation to its file. One regular expression splits every page into its sections, and the words equal the source's.
-- **Addresses.** Every bracketed subdivision the research cites has an anchor. GitHub keeps the anchors (as `user-content-sec-515-d-1`).
+## What was inadequate in the first trial
 
-## Defects and quirks
+| Class | Fault | Effect |
+| --- | --- | --- |
+| Scope | It judged the research as well as the library | Effort and report space went to a question nobody asked |
+| Completeness | No list of tasks was made first. Of 72 pairs of user and task, 9 were tested and 12 touched | "No defect" could not be told from "not tried" |
+| Completeness | Maintaining the library was hardly tried | The one blocker, a test that fails after the merge, was missed |
+| Soundness | Five "wanted behaviour" tests could turn green without the behaviour, for example with an empty column | They proved less than the report said. They are now corrected |
+| Soundness | `expectedFailure` accepts any exception | A broken test looked like a known defect. Now replaced |
+| Soundness | The tool read fractions specially, and the tests compared text without spaces | "1 1/2" turning into "112" was worked around and not reported |
+| Soundness | The tests use the same reading code as the tool | A citation the tool misses cannot fail a test. Still so |
+| Comprehensiveness | Claims were drawn from the Labor Code alone | "One regular expression splits every page" failed for 64 sections of other codes. The pattern is corrected |
+| Consistency | Terms such as "section" and "list" were not defined | Recounts differ slightly: 2,271 or 2,272 long lines; 190, 211 or 217 numbered lists |
+| Mechanization | Most numbers came from commands that were not kept | They cannot be repeated from this repository. Still so |
+| Mechanization | The limits of Claude Code and GitHub are constants in the tests | If a tool changes, the tests will not notice. Still so |
 
-Most costly first. "Test" names the test in `tests/test_usability.py`.
+The second trial, behind the review, removed the scope fault and filled much of the matrix. It still used one model and mostly one run per task, and its agents were told where the library was.
 
-### Can mislead
+## A complete and mechanical trial
 
-1. **Claude Code's Grep hides long paragraphs.** It prints `[Omitted long matching line]` for a line over 500 bytes, and a paragraph is one line. In the Labor Code 2,271 lines in 1,110 of 2,673 sections are affected; in all codes 105,715 lines in 59,198 sections. Labor Code 2775(b)(2) disappeared this way from the middle of the ABC test. The XML is worse, since a section is often a single line.
-   - Work-around: take the line number from Grep, then open that line with Read.
-   - Test: `test_every_line_of_the_law_is_shown_by_grep`.
-2. **Sections past their own end date look current.** The archive marks them active, and the pages do not mark them. Labor Code 1063.5 says it is repealed as of 2014-12-31. Not all can be settled by rule: Labor Code 1477 repeals itself and 1474 to 1476 as of 2024-01-01 only if a referendum was not withdrawn. Labor Code 2810.8 is operative "only until January 1, 2027", with an exception. "In the release" is therefore not "in force".
-   - Work-around: read the section for "only until", "inoperative" and "repealed".
-3. **A label is followed by U+2002, not a space.** A search for `(a) Eight hours of labor` finds nothing, though the page shows exactly that. There are 10,771 such places in the Labor Code. Curly apostrophes have the same effect.
-   - Work-around: search for words after the label, without apostrophes.
-   - Test: `test_a_label_and_its_words_are_found_with_a_plain_space`.
-4. **The XML breaks sentences across lines.** 707 Labor Code files do, so a phrase can be missed there and found in the Markdown: `without convening wage boards` misses `515.xml`.
-   - Work-around: search `law/`, not `src/law/`.
-5. **GitHub's API lists only 1,000 files of a folder, and does not say so.** For `src/law/us-ca/LAB` it stops at `2688.xml` of 2,673 files; the Government Code has 22,048.
-   - Work-around: read `lock.tsv`, or ask for a file by its name. The git trees API was complete here.
-   - Test: `test_every_folder_is_listed_whole_by_github`.
-6. **On GitHub a history line looks like law.** The sanitizer removes `class="history"`, so "Added by Stats. 1999, ..." is a plain paragraph after the text. This answers the open question on D10 in metavacua/legal-theory#40.
+Each step ends when every row of its input has a result, never because a sample looked clean.
 
-### Information that is missing
+| Step | Do | Keep | The check that can fail |
+| --- | --- | --- | --- |
+| 1. Freeze | Record the commit, archive hash, tool versions and git state | `env.tsv` | Hash again at the end; a difference voids the run |
+| 2. List the tasks | Cross each task (look up, quote, date, follow a link, parse, build, test, update, review) with each tool and with the Labor Code and the full build | `matrix.tsv` | Every promise in the PR and its issues is in a cell; an empty cell needs a reason |
+| 3. Fix the answers | Write expected answers from the archive with a second parser that uses nothing of `tools/` | `expected.tsv` | Its hash is recorded before step 7 |
+| 4. Plant faults | In a copy, change a word in two codes, misdirect a link, remove an anchor, stop a build half-way | `mutants.tsv` | Each fault is caught, or is listed as a gap |
+| 5. Check everything countable | Every section, label, link and version: equal text, one anchor, and a target that fits the link's words | One row per object | Totals equal the archive's tables |
+| 6. Sample the rest | Link meaning and nesting, by code and by kind, with a fixed seed | `sample.tsv` | Report the upper bound: 0 wrong in 60 still allows about 5% |
+| 7. Cold sessions | At least three fresh sessions per task and model, without hints | Transcripts and call counts | A script grades them against step 3; runs that disagree are "unstable" |
+| 8. Maintain | From a clean clone: set up, merge, add a code, update, interrupt, wrong input, each under a time limit | Exit codes and differences | The tree returns to byte equality; a time-out is a failure |
+| 9. Classify | Merge findings with one cause. Take the first that fits: shall not, cannot, should not, will not, detour | `findings.tsv` with command, output, file and line | A second session reproduces each from its command alone, or it is dropped |
+| 10. Report | One comment per cause, on its line | The review | Every matrix cell has a finding or a pass |
 
-7. **No table gives the page of a section.** `lock.tsv` has the XML file only. A program must read every page for its anchors, 282 MB for all codes. Test: `test_a_table_gives_the_page_of_a_section`.
-8. **No small table gives the effective date.** It is in `LAW_SECTION_TBL.dat` (43 MB, which GitHub's API returns empty) and in the words of the history line. 72 Labor Code sections took effect on the day of this trial. Test: `test_a_table_gives_the_effective_date_of_a_section`.
-9. **A section with two versions has no common address.** Nothing answers to `#sec-1156`, only `#sec-1156~202374` and `#sec-1156~202375`. All codes have 615 such numbers. The research cites none of them. Test: `test_a_section_number_with_two_versions_has_an_address`.
-10. **A repealed or renumbered section looks like a wrong citation.** The archive has active rows only. Government Code 6267 (now 7927.105) and Penal Code 653.22 (repealed) get the same answer as a number that never existed.
-11. **Items numbered `1.` have no address and are not reported.** Penal Code 314 is cited as 314(1). By a simple pattern, 190 sections have such lists, 2 of them in the Labor Code (220.2 and 2665). Test: `test_a_list_numbered_without_brackets_has_addresses_or_is_reported`.
-12. **Plural references are neither linked nor counted.** About 300 in the Labor Code read "Sections 510 and 511". `tools/links.py` says they are skipped; `law/us-ca/README.md`, which lists unlinked references, does not. Test: `test_the_report_of_unlinked_references_counts_the_plural`.
-
-### Friction
-
-13. **Five Labor Code pages are over 256 KB**, and 236 in all codes. Read refuses them unless given a range. Test: `test_every_page_is_small_enough_to_read_whole`.
-14. **The heading's leginfo link returned 403** to this session's requests. It is for people only.
-15. **`render_md` is silent for almost 5 minutes**, and looks stuck.
-16. **Without `requirements-dev.txt` the tests fail with import errors.** No page for readers names the file or the commands.
-17. **Searching the whole repository also hits the `.dat` tables**, which repeat section numbers and history lines. Search `law/` instead.
-18. **GitHub's code search found nothing** in the branch. It indexes the default branch only, so this should end with the merge.
-
-## What the check says about the research
-
-These need the author's reading.
-
-- **Wrong subdivision:** `securitizing-cooperative-membership-voting-rights.md` line 194 cites Corporations Code 25100(m) for the $1,000 exemption for cooperative shares. That is 25100(r); (m) is about Food and Agricultural Code associations. The citation resolves, so only reading the text shows it.
-- **Overstated:** `improving-ai-accountability-petition-arguments.md` line 261 says Corporations Code 1502(e) "requires" a new statement on any material change. The text says the corporation "may" file one; it "must" only to change its agent for service of process or the agent's address.
-- **Quotations that differ from the release:**
-  - Penal Code 261.6: three files have "pursuant to the exercise of free will"; the release has "an exercise".
-  - Penal Code 647(a): `legalizing-sexual-service-contracts.md` line 14 has "in any public place or in any place"; the release has "in a public place or in a place".
-  - "a sufficient cause or consideration" is Civil Code 1550, not 1605 (`really-tender-contract-california-validity.md` line 81).
-- **Not in the release:** Government Code 12100.101 (`ca-patronage-law.md` line 72), Government Code 6267 and Penal Code 653.22. The research itself says the last two were renumbered or repealed.
-- **A list called comprehensive is not.** `california-patron-law-section-analysis.md` lists the sections that use "patron". 102 sections in the release have "patron" or "patrons", and 13 of them are cited nowhere in `docs/`: BPC 23039.1, 23356.2, 23357, 23358, 23396, 24042, 25503.36 and 25631.5; CORP 12238; GOV 20423.3 and 65906.5; HSC 114093.5; LAB 1474.
-- **Held up:** every section the two "patron law" compilations cite does use "patron", "patrons", "patronage" or "patronize", apart from Government Code 12100.101.
-- **Quotations:** of 116 on lines that cite a code, 85 are in a cited section. Of the other 31, 7 are the cases above (5 misquoted or misplaced, 2 from sections not in the release). The rest are phrases such as "one member, one vote", terms from cases, and titles.
-
-**A quirk of the research files:** they lost their superscripts, so "§ 1502.30" is § 1502 and note 30. Eight citations were recovered because the longer number is not in the release. Two ("Penal Code 243.4") stay ambiguous to a program.
-
-## Suggested order of work
-
-1. Add `page` and `effective` columns to `lock.tsv`, or a small index beside it (7, 8).
-2. Add a page for programs and agents: which files to search, the spaces, the long lines, the commands (1, 3, 4, 5, 16, 17).
-3. List the sections whose text gives an end date that has passed, for a person to read (2).
-4. Add the other codes, starting with those cited most: Penal, Corporations, Civil (metavacua/legal-theory#26).
-5. Write the word "History:" into the history line, so that it survives GitHub (6).
+Four things cannot be made mechanical: whether the task list is complete, what an ambiguous reference means, whether a conditional repeal has happened, and how large a detour is "significant". The last is the owner's decision.
 
 ## To repeat
+
+pandoc 3.1.3 must be installed for the whole suite.
 
 ```bash
 python3 -m pip install -r requirements-dev.txt
@@ -105,4 +83,4 @@ python3 -E -s -m unittest tests.test_usability
 python3 -I tools/corroborate.py . docs build/corroboration
 ```
 
-For all codes, download the archive named in `src/law/us-ca/SOURCE.txt`, then run `tools.vendor` with `ALL` and `tools.render_md` into a folder outside the repository, and give that folder as the first argument of `tools/corroborate.py`.
+For the full build, download the archive named in `src/law/us-ca/SOURCE.txt`, run `tools.vendor` with `ALL` and then `tools.render_md` into a folder outside the repository, and give that folder as the first argument of `tools/corroborate.py`.

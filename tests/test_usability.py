@@ -1,11 +1,13 @@
 """Can a program, and an agent that has only Read, Grep and a folder listing, use the law library?
 
-Each test asks one question of the committed files, as an outside reader with the standard library would. A test marked
-expectedFailure states a wanted behaviour the library does not have yet: when it is added, the run reports an
-"unexpected success" and the mark is to be removed. usability/README.md has the numbers and the work-arounds.
+The class Missing holds behaviours the library does not have. Such a test passes while the behaviour is missing, fails
+when the behaviour is there (the mark is then to be removed), and, unlike expectedFailure, fails on any other exception.
+The tests need the packages of requirements-dev.txt. usability/README.md has the numbers and the work-arounds.
 """
 import collections
 import csv
+import datetime
+import functools
 import glob
 import os
 import re
@@ -17,6 +19,17 @@ from tools import corroborate
 GREP_LINE = 500  # Claude Code's Grep prints "[Omitted long matching line]" in place of a longer one
 READ_FILE = 256 * 1024  # Claude Code's Read refuses a larger file unless it is given a range
 LISTING = 1000  # GitHub's contents API returns this many entries of a folder, with no sign that there are more
+
+
+def missing(test):
+    @functools.wraps(test)
+    def run(self):
+        try:
+            test(self)
+        except AssertionError:
+            return
+        self.fail('the library has this behaviour now: remove the mark')
+    return run
 
 
 def setUpModule():
@@ -32,7 +45,7 @@ def setUpModule():
 
 def sections(page):
     """{LAW_SECTION_TBL id: body} of a page, read with one regular expression."""
-    heads = list(re.finditer(r'^#+ \[[^\]]*\]\([^ )]+ "([^"]+)"\).*$', page, re.M))
+    heads = list(re.finditer(r'^#+ \[(?:\\.|[^\]\\])*\]\([^ )]+ "([^"]+)"\).*$', page, re.M))
     return {h.group(1): page[h.end():page.index('<p class="history">', h.end())] for h in heads}
 
 
@@ -88,8 +101,8 @@ class Citations(unittest.TestCase):
         self.assertEqual(LIBRARY.look_up('LAB', '2775.47', ())[0], 'section not in the release')
 
 
-class Wanted(unittest.TestCase):
-    @unittest.expectedFailure
+class Missing(unittest.TestCase):
+    @missing
     def test_every_code_the_research_cites_is_in_the_library(self):
         cited = set()
         for path in glob.glob(os.path.join(ROOT, 'docs', '**', '*.md'), recursive=True):
@@ -97,50 +110,56 @@ class Wanted(unittest.TestCase):
                 cited.update(c[1].split('/')[0] for line in f for c in corroborate.citations(line))
         self.assertEqual(cited - LIBRARY.codes, set())
 
-    @unittest.expectedFailure
+    @missing
     def test_a_table_gives_the_page_of_a_section(self):
         """Else every page has to be searched for the anchor."""
-        self.assertIn('page', ROWS[0])
+        for r in ROWS:
+            page = PAGES.get(r.get('page'), '')
+            self.assertIn('<a id="sec-%s"></a>' % os.path.splitext(os.path.basename(r['file']))[0], page)
 
-    @unittest.expectedFailure
+    @missing
     def test_a_table_gives_the_effective_date_of_a_section(self):
         """It is a column of LAW_SECTION_TBL.dat (43 MB) and words in the history line."""
-        self.assertIn('effective', ROWS[0])
+        for r in ROWS:
+            words = re.search(r'Effective (\w+ \d+, \d{4})', r['history'])
+            if words:
+                day = datetime.datetime.strptime(words.group(1), '%B %d, %Y').date().isoformat()
+                self.assertEqual(r.get('effective'), day, r['file'])
 
-    @unittest.expectedFailure
+    @missing
     def test_a_section_number_with_two_versions_has_an_address(self):
         """A citation of Labor Code 1156 has no version, and #sec-1156 is not there."""
         anchors = {a for page in PAGES.values() for a in re.findall(r'<a id="(sec-[^"]+)"', page)}
         self.assertEqual({r['section'] for r in ROWS if 'sec-' + r['section'] not in anchors}, set())
 
-    @unittest.expectedFailure
+    @missing
     def test_a_label_and_its_words_are_found_with_a_plain_space(self):
         """U+2002 stands between them."""
-        self.assertTrue(any('(a) Eight hours of labor' in page for page in PAGES.values()))
+        self.assertEqual([n for n, page in PAGES.items() if re.search('\\)\u2002', page)], [])
 
-    @unittest.expectedFailure
+    @missing
     def test_every_line_of_the_law_is_shown_by_grep(self):
         hidden = [line for page in PAGES.values() for line in page.split('\n') if len(line.encode()) > GREP_LINE]
         self.assertEqual(len(hidden), 0)
 
-    @unittest.expectedFailure
+    @missing
     def test_every_page_is_small_enough_to_read_whole(self):
         self.assertEqual([n for n, page in PAGES.items() if len(page.encode()) > READ_FILE], [])
 
-    @unittest.expectedFailure
+    @missing
     def test_every_folder_is_listed_whole_by_github(self):
         self.assertEqual([c for c in LIBRARY.codes if len(os.listdir(os.path.join(LAW, c))) > LISTING], [])
 
-    @unittest.expectedFailure
+    @missing
     def test_the_report_of_unlinked_references_counts_the_plural(self):
         """"Sections 3 and 4" is never linked, and law/us-ca/README.md does not say so."""
-        self.assertIn('"Sections ', PAGES['README.md'])
+        self.assertRegex(PAGES['README.md'], r'(?m)^\|[^|]*plural[^|]*\| *\d+ *\|$')
 
-    @unittest.expectedFailure
+    @missing
     def test_a_list_numbered_without_brackets_has_addresses_or_is_reported(self):
         """Labor Code 220.2 has the items 1. and 2."""
         page = PAGES[LIBRARY.address['LAB', 'sec-220.2']]
-        self.assertTrue('id="sec-220.2-1"' in page or 'LAB 220.2' in PAGES['README.md'])
+        self.assertTrue('id="sec-220.2-1"' in page or '[LAB 220.2](' in PAGES['README.md'])
 
 
 if __name__ == '__main__':
