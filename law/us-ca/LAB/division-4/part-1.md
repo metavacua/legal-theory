@@ -27,7 +27,7 @@ The Legislature hereby declares its intent that the term “workmen’s compensa
 
 ### [3201.](../../../../src/law/us-ca/LAB/3201.xml "LAB3201.1986248157") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3201.)
 
-This division and Division 5 (commencing with [Section 6300][LAB 6300]) are an expression of the police power and are intended to make effective and apply to a complete system of workers’ compensation the provisions of Section 4 of Article XIV of the California Constitution.
+This division and Division 5 (commencing with [Section 6300][LAB 6300]) are an expression of the police power and are intended to make effective and apply to a complete system of workers’ compensation the provisions of [Section 4][CONS XIV-4] of Article XIV of the California Constitution.
 
 <p class="history">Amended by Stats. 1986, Ch. 248, Sec. 157.</p>
 
@@ -65,7 +65,7 @@ This division and Division 5 (commencing with [Section 6300][LAB 6300]) are an e
 
 <a id="sec-3201.5-d"></a>(d) Employers and labor representatives who meet the eligibility requirements of this section shall be issued a letter by the administrative director advising each employer and labor representative that, based upon the review of all documents and materials submitted as required by the administrative director, each has met the eligibility requirements of this section.
 
-<a id="sec-3201.5-e"></a>(e) The premium rate for a policy of insurance issued pursuant to this section shall not be subject to the requirements of Section 11732 or 11732.5 of the Insurance Code.
+<a id="sec-3201.5-e"></a>(e) The premium rate for a policy of insurance issued pursuant to this section shall not be subject to the requirements of [Section 11732][INS 11732] or 11732.5 of the Insurance Code.
 
 <a id="sec-3201.5-f"></a>(f) No employer may establish or continue a program established under this section until it has provided the administrative director with all of the following:
 
@@ -157,7 +157,7 @@ This division and Division 5 (commencing with [Section 6300][LAB 6300]) are an e
 
 ### [3201.81.](../../../../src/law/us-ca/LAB/3201.81.xml "LAB3201.81.2007130184") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3201.81.)
 
-In the horse racing industry, the organization certified by the California Horse Racing Board to represent the majority of licensed jockeys pursuant to subdivision (b) of Section 19612.9 of the Business and Professions Code is the labor organization authorized to negotiate the collective bargaining agreement establishing an alternative dispute resolution system for licensed jockeys pursuant to Section 3201.7.
+In the horse racing industry, the organization certified by the California Horse Racing Board to represent the majority of licensed jockeys pursuant to [subdivision (b) of Section 19612.9][BPC 19612.9(b)] of the Business and Professions Code is the labor organization authorized to negotiate the collective bargaining agreement establishing an alternative dispute resolution system for licensed jockeys pursuant to Section 3201.7.
 
 <p class="history">Amended by Stats. 2007, Ch. 130, Sec. 184.   Effective January 1, 2008.</p>
 
@@ -165,7 +165,7 @@ In the horse racing industry, the organization certified by the California Horse
 
 ### [3201.9.](../../../../src/law/us-ca/LAB/3201.9.xml "LAB3201.9.2004348") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3201.9.)
 
-<a id="sec-3201.9-a"></a>(a) On or before June 30, 2004, and biannually thereafter, the report required in [subdivision (i) of Section 3201.5][LAB 3201.5(i)] and [subdivision (h) of Section 3201.7][LAB 3201.7(h)] shall include updated loss experience for all employers and groups of employers participating in a program established under those sections. The report shall include updated data on each item set forth in [subdivision (i) of Section 3201.5][LAB 3201.5(i)] and [subdivision (h) of Section 3201.7][LAB 3201.7(h)] for the previous year for injuries in 2003 and beyond. Updates for each program shall be done for the original program year and for subsequent years. The insurers, the Department of Insurance, and the rating organization designated by the Insurance Commissioner pursuant to Article 3 (commencing with Section 11750) of Chapter 3 of Part 3 of Division 2 of the Insurance Code, shall provide the administrative director with any information that the administrative director determines is reasonably necessary to conduct the study.
+<a id="sec-3201.9-a"></a>(a) On or before June 30, 2004, and biannually thereafter, the report required in [subdivision (i) of Section 3201.5][LAB 3201.5(i)] and [subdivision (h) of Section 3201.7][LAB 3201.7(h)] shall include updated loss experience for all employers and groups of employers participating in a program established under those sections. The report shall include updated data on each item set forth in [subdivision (i) of Section 3201.5][LAB 3201.5(i)] and [subdivision (h) of Section 3201.7][LAB 3201.7(h)] for the previous year for injuries in 2003 and beyond. Updates for each program shall be done for the original program year and for subsequent years. The insurers, the Department of Insurance, and the rating organization designated by the Insurance Commissioner pursuant to Article 3 (commencing with [Section 11750][INS 11750]) of Chapter 3 of Part 3 of Division 2 of the Insurance Code, shall provide the administrative director with any information that the administrative director determines is reasonably necessary to conduct the study.
 
 <a id="sec-3201.9-b"></a>(b) Commencing on and after June 30, 2004, the Insurance Commissioner, or the commissioner’s designee, shall prepare for inclusion in the report required in [subdivision (i) of Section 3201.5][LAB 3201.5(i)] and [subdivision (h) of Section 3201.7][LAB 3201.7(h)] a review of both of the following:
 
@@ -239,7 +239,7 @@ Unless the context otherwise requires, the definitions hereinafter set forth in 
 
 ### [3206.5.](../../../../src/law/us-ca/LAB/3206.5.xml "LAB3206.5.20243922") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3206.5.)
 
-For the purpose of this division and subject to restrictions or requirements that may be adopted by the administrative director or the Workers’ Compensation Appeals Board, documents that require a signature, including the signature of a notary on an acknowledgment, may be filed with an “electronic signature,” defined as an electronic sound, symbol, or process attached to or logically associated with an electronic record and executed or adopted by a person with the intent to sign the electronic record, where the electronic signature is attributable to a person per the requirements of Title 2.5 (commencing with Section 1633.1) of Part 2 of Division 3 of the Civil Code or Section 16.5 of the Government Code.
+For the purpose of this division and subject to restrictions or requirements that may be adopted by the administrative director or the Workers’ Compensation Appeals Board, documents that require a signature, including the signature of a notary on an acknowledgment, may be filed with an “electronic signature,” defined as an electronic sound, symbol, or process attached to or logically associated with an electronic record and executed or adopted by a person with the intent to sign the electronic record, where the electronic signature is attributable to a person per the requirements of Title 2.5 (commencing with [Section 1633.1][CIV 1633.1]) of Part 2 of Division 3 of the Civil Code or [Section 16.5][GOV 16.5] of the Government Code.
 
 <p class="history">Added by Stats. 2024, Ch. 392, Sec. 2.   (AB 2337)   Effective January 1, 2025.</p>
 
@@ -267,7 +267,7 @@ For the purpose of this division and subject to restrictions or requirements tha
 
 <a id="sec-3208.05-b"></a>(b) The benefits of this section shall not be provided to a health care worker for a reaction to or side effect from health care intended to prevent the development of the human immunodeficiency virus if the worker claims a work-related exposure and if the worker tests positive within 48 hours of that exposure to a test to determine the presence of the human immunodeficiency virus.
 
-<a id="sec-3208.05-c"></a>(c) For purposes of this section, “health care worker” includes any person who is an employee of a provider of health care as defined in Section 56.05 of the Civil Code, and who is exposed to human blood or other bodily fluids contaminated with blood in the course of employment, including, but not limited to, a registered nurse, a licensed vocational nurse, a certified nurse aide, clinical laboratory technologist, dental hygienist, physician, janitor, and housekeeping worker. “Health care worker” does not include an employee who provides employee health services for an employer primarily engaged in a business other than providing health care.
+<a id="sec-3208.05-c"></a>(c) For purposes of this section, “health care worker” includes any person who is an employee of a provider of health care as defined in [Section 56.05][CIV 56.05] of the Civil Code, and who is exposed to human blood or other bodily fluids contaminated with blood in the course of employment, including, but not limited to, a registered nurse, a licensed vocational nurse, a certified nurse aide, clinical laboratory technologist, dental hygienist, physician, janitor, and housekeeping worker. “Health care worker” does not include an employee who provides employee health services for an employer primarily engaged in a business other than providing health care.
 
 <p class="history">Amended by Stats. 2013, Ch. 444, Sec. 19.   (SB 138)   Effective January 1, 2014.</p>
 
@@ -335,7 +335,7 @@ When disability, need for medical treatment, or death results from the combined 
 
 In any proceeding under this division involving an injury arising out of alleged conduct that constitutes sexual harassment, sexual assault, or sexual battery, any party seeking discovery concerning sexual conduct of the applicant with any person other than the defendant, whether consensual or nonconsensual or prior or subsequent to the alleged act complained of, shall establish specific facts showing good cause for that discovery on a noticed motion to the appeals board. The motion shall not be made or considered at an ex parte hearing.
 
-The procedures set forth in Section 783 of the Evidence Code shall be followed if evidence of sexual conduct of the applicant is offered to attack his or her credibility. Opinion evidence, evidence of reputation, and evidence of specific instances of sexual conduct of the applicant with any person other than the defendant, or any of such evidence, is not admissible by the defendant to prove consent by or the absence of injury to the applicant, unless the injury alleged by the applicant is in the nature of loss of consortium.
+The procedures set forth in [Section 783][EVID 783] of the Evidence Code shall be followed if evidence of sexual conduct of the applicant is offered to attack his or her credibility. Opinion evidence, evidence of reputation, and evidence of specific instances of sexual conduct of the applicant with any person other than the defendant, or any of such evidence, is not admissible by the defendant to prove consent by or the absence of injury to the applicant, unless the injury alleged by the applicant is in the nature of loss of consortium.
 
 <p class="history">Added by Stats. 1993, Ch. 121, Sec. 24.   Effective July 16, 1993.</p>
 
@@ -353,13 +353,13 @@ The procedures set forth in Section 783 of the Evidence Code shall be followed i
 
 <a id="sec-3209.3-a"></a>(a) “Physician” includes physicians and surgeons holding an M.D. or D.O. degree, psychologists, acupuncturists, optometrists, dentists, podiatrists, and chiropractic practitioners licensed by California state law and within the scope of their practice as defined by California state law.
 
-<a id="sec-3209.3-b"></a>(b) “Psychologist” means a licensed psychologist with a doctoral degree in psychology, or a doctoral degree deemed equivalent for licensure by the Board of Psychology pursuant to Section 2914 of the Business and Professions Code, and who either has at least two years of clinical experience in a recognized health setting or has met the standards of the National Register of the Health Service Providers in Psychology.
+<a id="sec-3209.3-b"></a>(b) “Psychologist” means a licensed psychologist with a doctoral degree in psychology, or a doctoral degree deemed equivalent for licensure by the Board of Psychology pursuant to [Section 2914][BPC 2914] of the Business and Professions Code, and who either has at least two years of clinical experience in a recognized health setting or has met the standards of the National Register of the Health Service Providers in Psychology.
 
 <a id="sec-3209.3-c"></a>(c) When treatment or evaluation for an injury is provided by a psychologist, provision shall be made for appropriate medical collaboration when requested by the employer or the insurer.
 
-<a id="sec-3209.3-d"></a>(d) “Acupuncturist” means a person who holds an acupuncturist’s certificate issued pursuant to Chapter 12 (commencing with Section 4925) of Division 2 of the Business and Professions Code.
+<a id="sec-3209.3-d"></a>(d) “Acupuncturist” means a person who holds an acupuncturist’s certificate issued pursuant to Chapter 12 (commencing with [Section 4925][BPC 4925]) of Division 2 of the Business and Professions Code.
 
-<a id="sec-3209.3-e"></a>(e) Nothing in this section shall be construed to authorize acupuncturists to determine disability for the purposes of Article 3 (commencing with Section 4650) of Chapter 2 of Part 2, or under Section 2708 of the Unemployment Insurance Code.
+<a id="sec-3209.3-e"></a>(e) Nothing in this section shall be construed to authorize acupuncturists to determine disability for the purposes of Article 3 (commencing with Section 4650) of Chapter 2 of Part 2, or under [Section 2708][UIC 2708] of the Unemployment Insurance Code.
 
 <p class="history">Amended (as amended by Stats. 1996, Ch. 26, Sec. 1) by Stats. 1997, Ch. 98, Sec. 1.   Effective January 1, 1998.</p>
 
@@ -437,9 +437,9 @@ The inclusion of acupuncturists in [Section 3209.3][LAB 3209.3] does not imply a
 
 <a id="sec-3209.11-b"></a>(b) Medical provider networks may add licensed clinical social workers to the physician providers listing in the networks established or modified pursuant to [Section 4616][LAB 4616].
 
-<a id="sec-3209.11-c"></a>(c) For purposes of this section, “licensed clinical social worker” means a licensed clinical social worker with a master’s degree in clinical social work, or a degree deemed equivalent for licensure by the Board of Behavioral Sciences pursuant to Article 4 (commencing with Section 4996) of Chapter 14 of Division 2 of the Business and Professions Code, and who either has at least two years of clinical experience in a recognized health setting or has met the standards of the Association of Social Work Boards.
+<a id="sec-3209.11-c"></a>(c) For purposes of this section, “licensed clinical social worker” means a licensed clinical social worker with a master’s degree in clinical social work, or a degree deemed equivalent for licensure by the Board of Behavioral Sciences pursuant to Article 4 (commencing with [Section 4996][BPC 4996]) of Chapter 14 of Division 2 of the Business and Professions Code, and who either has at least two years of clinical experience in a recognized health setting or has met the standards of the Association of Social Work Boards.
 
-<a id="sec-3209.11-d"></a>(d) This section does not authorize licensed clinical social workers to determine disability for the purposes of Article 3 (commencing with Section 4650) of Chapter 2 of Part 2, or under Section 2708 of the Unemployment Insurance Code.
+<a id="sec-3209.11-d"></a>(d) This section does not authorize licensed clinical social workers to determine disability for the purposes of Article 3 (commencing with Section 4650) of Chapter 2 of Part 2, or under [Section 2708][UIC 2708] of the Unemployment Insurance Code.
 
 <a id="sec-3209.11-e"></a>(e) This section authorizes a licensed clinical social worker to treat or evaluate an injured worker only upon referral from a physician as defined in [Section 3209.3][LAB 3209.3].
 
@@ -481,7 +481,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 ### [3211.91.](../../../../src/law/us-ca/LAB/3211.91.xml "LAB3211.91.2013352400") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3211.91.)
 
-“Accredited disaster council” means a disaster council that is certified by the Office of Emergency Services as conforming with the rules and regulations established by the office pursuant to Article 10 (commencing with Section 8610) of Chapter 7 of Division 1 of Title 2 of the Government Code. A disaster council remains accredited only while the certification of the Office of Emergency Services is in effect and is not revoked.
+“Accredited disaster council” means a disaster council that is certified by the Office of Emergency Services as conforming with the rules and regulations established by the office pursuant to Article 10 (commencing with [Section 8610][GOV 8610]) of Chapter 7 of Division 1 of Title 2 of the Government Code. A disaster council remains accredited only while the certification of the Office of Emergency Services is in effect and is not revoked.
 
 <p class="history">Amended by Stats. 2013, Ch. 352, Sec. 400.   (AB 1317)   Effective September 26, 2013.   Operative July 1, 2013, by Sec. 543 of Ch. 352.</p>
 
@@ -529,7 +529,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3212-b-1"></a>(1) Active firefighting members of a fire department that serves a United States Department of Defense installation and who are certified by the United States Department of Defense as meeting its standards for firefighters.
 
-<a id="sec-3212-b-2"></a>(2) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with Section 13155) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
+<a id="sec-3212-b-2"></a>(2) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with [Section 13155][HSC 13155]) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
 
 <a id="sec-3212-b-3"></a>(3) Active firefighting members of a fire department that provides fire protection to a commercial airport regulated by the Federal Aviation Administration (FAA) under Part 139 (commencing with Section 139.1) of Subchapter G of Chapter I of Title 14 of the Code of Federal Regulations and are trained in accordance with the standards of Section 139.319 of Title 14 of the Code of Federal Regulations.
 
@@ -553,11 +553,11 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3212.1-a-2"></a>(2) Active firefighting members of a fire department that serves a United States Department of Defense installation and who are certified by the Department of Defense as meeting its standards for firefighters.
 
-<a id="sec-3212.1-a-3"></a>(3) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with Section 13155) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
+<a id="sec-3212.1-a-3"></a>(3) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with [Section 13155][HSC 13155]) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
 
 <a id="sec-3212.1-a-4"></a>(4) Active firefighting members of a fire department that provides fire protection to a commercial airport regulated by the Federal Aviation Administration (FAA) under Part 139 (commencing with Section 139.1) of Subchapter G of Chapter I of Title 14 of the Code of Federal Regulations and are trained in accordance with the standards of Section 139.319 of Title 14 of the Code of Federal Regulations for injuries occurring on or after January 1, 2026.
 
-<a id="sec-3212.1-a-5"></a>(5) Peace officers, as defined in Section 830.1, subdivision (a) of Section 830.2, and subdivisions (a) and (b) of Section 830.37, of the Penal Code, who are primarily engaged in active law enforcement activities.
+<a id="sec-3212.1-a-5"></a>(5) Peace officers, as defined in Section 830.1, subdivision (a) of Section 830.2, and subdivisions (a) and (b) of [Section 830.37][PEN 830.37], of the Penal Code, who are primarily engaged in active law enforcement activities.
 
 <a id="sec-3212.1-a-6"></a><a id="sec-3212.1-a-6-A"></a>(6) (A) Fire and rescue services coordinators who work for the Office of Emergency Services.
 
@@ -593,7 +593,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3212.15-a-2"></a>(2) Active firefighting members of a fire department that serves a United States Department of Defense installation and who are certified by the Department of Defense as meeting its standards for firefighters.
 
-<a id="sec-3212.15-a-3"></a>(3) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with Section 13155) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
+<a id="sec-3212.15-a-3"></a>(3) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with [Section 13155][HSC 13155]) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
 
 <a id="sec-3212.15-a-4"></a>(4) Active firefighting members of a fire department that provides fire protection to a commercial airport regulated by the Federal Aviation Administration (FAA) under Part 139 (commencing with Section 139.1) of Subchapter G of Chapter I of Title 14 of the Code of Federal Regulations and are trained in accordance with the standards of Section 139.319 of Title 14 of the Code of Federal Regulations for injuries occurring on or after January 1, 2026.
 
@@ -619,7 +619,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 <a id="sec-3212.15-f-2"></a>(2) The Commission on Health and Safety and Workers’ Compensation shall submit a report to the Legislature analyzing claims filed for post-traumatic stress disorder injury for which compensation is claimed by public safety dispatchers, public safety telecommunicators, and emergency response communication employees, from January 1, 2020, through December 31, 2023. The study shall review data, including, but not limited to, the total number of claims, frequency of claim acceptance, frequency of claim denial, the initial claim determination, and the average time between the filing of a claim and the final determination of compensability. The report shall be provided to the Senate Committee on Labor, Public Employment and Retirement and the Assembly Committee on Insurance no later than January 1, 2025. For purposes of this subdivision, a “public safety dispatcher,” “public safety telecommunicator,” or “emergency response communication employee” means an individual employed by a public safety agency whose primary responsibility is to receive, process, transmit, or dispatch emergency and nonemergency calls for law enforcement, fire, emergency medical, and other public safety services by telephone, radio, or other communication device, and includes an individual who supervises other individuals who perform these functions.
 
-<a id="sec-3212.15-f-3"></a>(3) A report submitted pursuant to this subdivision shall be submitted in compliance with Section 9795 of the Government Code.
+<a id="sec-3212.15-f-3"></a>(3) A report submitted pursuant to this subdivision shall be submitted in compliance with [Section 9795][GOV 9795] of the Government Code.
 
 <a id="sec-3212.15-g"></a>(g) This section shall remain in effect only until January 1, 2029, and as of that date is repealed.
 
@@ -629,7 +629,7 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 ### [3212.2.](../../../../src/law/us-ca/LAB/3212.2.xml "LAB3212.2.20252911") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.2.)
 
-<a id="sec-3212.2-a"></a>(a) For an officer and employee in the Department of Corrections and Rehabilitation having custodial duties and for a peace officer, as defined in Section 830.38 of the Penal Code, employed by the State Department of State Hospitals, the term “injury” includes heart trouble that develops or manifests itself during a period while such officer or employee is in the service of such department or hospital.
+<a id="sec-3212.2-a"></a>(a) For an officer and employee in the Department of Corrections and Rehabilitation having custodial duties and for a peace officer, as defined in [Section 830.38][PEN 830.38] of the Penal Code, employed by the State Department of State Hospitals, the term “injury” includes heart trouble that develops or manifests itself during a period while such officer or employee is in the service of such department or hospital.
 
 <a id="sec-3212.2-b"></a>(b) The compensation that is awarded for heart trouble includes full hospital, surgical, medical treatment, disability indemnity, and death benefits, as provided by the workers’ compensation laws of this state.
 
@@ -641,13 +641,13 @@ For purposes of this division, whenever the term “firefighter,” “firefight
 
 ### [3212.3.](../../../../src/law/us-ca/LAB/3212.3.xml "LAB3212.3.199630541") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.3.)
 
-In the case of a peace officer who is designated under subdivision (a) of Section 2250.1 of the Vehicle Code and who has graduated from an academy certified by the Commission on Peace Officer Standards and Training, when that officer is employed upon a regular, full-time salary, the term “injury,” as used in this division, includes heart trouble and pneumonia which develops or manifests itself during a period while that officer is in the service of the Department of the California Highway Patrol. The compensation which is awarded for the heart trouble or pneumonia shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by this division.
+In the case of a peace officer who is designated under [subdivision (a) of Section 2250.1][VEH 2250.1(a)] of the Vehicle Code and who has graduated from an academy certified by the Commission on Peace Officer Standards and Training, when that officer is employed upon a regular, full-time salary, the term “injury,” as used in this division, includes heart trouble and pneumonia which develops or manifests itself during a period while that officer is in the service of the Department of the California Highway Patrol. The compensation which is awarded for the heart trouble or pneumonia shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by this division.
 
-The heart trouble or pneumonia so developing or manifesting itself shall be presumed to arise out of and in the course of the employment. However, a peace officer of the Department of the California Highway Patrol, as designated under subdivision (a) of Section 2250.1 of the Vehicle Code, shall have served five years or more in that capacity or as a peace officer with the former California State Police Division, or in both capacities, before the presumption shall arise as to the compensability of heart trouble so developing or manifesting itself. This presumption is disputable and may be controverted by other evidence, but unless so controverted, the appeals board is bound to find in accordance with it. This presumption shall be extended to a member following termination of service for a period of three calendar months for each full year of the requisite service, but not to exceed 60 months in any circumstance, commencing with the last date actually worked in the specified capacity.
+The heart trouble or pneumonia so developing or manifesting itself shall be presumed to arise out of and in the course of the employment. However, a peace officer of the Department of the California Highway Patrol, as designated under [subdivision (a) of Section 2250.1][VEH 2250.1(a)] of the Vehicle Code, shall have served five years or more in that capacity or as a peace officer with the former California State Police Division, or in both capacities, before the presumption shall arise as to the compensability of heart trouble so developing or manifesting itself. This presumption is disputable and may be controverted by other evidence, but unless so controverted, the appeals board is bound to find in accordance with it. This presumption shall be extended to a member following termination of service for a period of three calendar months for each full year of the requisite service, but not to exceed 60 months in any circumstance, commencing with the last date actually worked in the specified capacity.
 
 The heart trouble or pneumonia so developing or manifesting itself in these cases shall in no case be attributed to any disease existing prior to that development or manifestation.
 
-The term “peace officers” as used herein shall be limited to those employees of the Department of the California Highway Patrol who are designated as peace officers under subdivision (a) of Section 2250.1 of the Vehicle Code.
+The term “peace officers” as used herein shall be limited to those employees of the Department of the California Highway Patrol who are designated as peace officers under [subdivision (a) of Section 2250.1][VEH 2250.1(a)] of the Vehicle Code.
 
 <p class="history">Amended by Stats. 1996, Ch. 305, Sec. 41.   Effective January 1, 1997.</p>
 
@@ -675,7 +675,7 @@ Such heart trouble or pneumonia so developing or manifesting itself shall be pre
 
 Such heart trouble or pneumonia so developing or manifesting itself in such cases shall in no case be attributed to any disease existing prior to such development or manifestation.
 
-The term “members” as used herein shall be limited to those employees of police departments, the California Highway Patrol and sheriffs’ departments and inspectors and investigators of a district attorney’s office who are defined as peace officers in Section 830.1, 830.2, or 830.3 of the Penal Code.
+The term “members” as used herein shall be limited to those employees of police departments, the California Highway Patrol and sheriffs’ departments and inspectors and investigators of a district attorney’s office who are defined as peace officers in [Section 830.1][PEN 830.1], 830.2, or 830.3 of the Penal Code.
 
 <p class="history">Amended by Stats. 1976, Ch. 466.</p>
 
@@ -693,7 +693,7 @@ The term “members” as used herein shall be limited to those employees of pol
 
 <a id="sec-3212.6-b-1"></a>(1) Active firefighting members of a fire department that serves a United States Department of Defense installation and who are certified by the United States Department of Defense as meeting its standards for firefighters.
 
-<a id="sec-3212.6-b-2"></a>(2) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with Section 13155) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
+<a id="sec-3212.6-b-2"></a>(2) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with [Section 13155][HSC 13155]) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
 
 <a id="sec-3212.6-b-3"></a>(3) Active firefighting members of a fire department that provides fire protection to a commercial airport regulated by the Federal Aviation Administration (FAA) under Part 139 (commencing with Section 139.1) of Subchapter G of Chapter I of Title 14 of the Code of Federal Regulations and are trained in accordance with the standards of Section 139.319 of Title 14 of the Code of Federal Regulations.
 
@@ -715,7 +715,7 @@ Such heart trouble, hernia, pneumonia, or tuberculosis developing or manifesting
 
 ### [3212.8.](../../../../src/law/us-ca/LAB/3212.8.xml "LAB3212.8.20261629") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.8.)
 
-<a id="sec-3212.8-a"></a>(a) In the case of members of a sheriff’s office, of police or fire departments of cities, counties, cities and counties, districts, or other public or municipal corporations or political subdivisions, or individuals described in Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, whether those persons are volunteer, partly paid, or fully paid, and in the case of active firefighting members of the Department of Forestry and Fire Protection, or of any county forestry or firefighting department or unit, whether voluntary, fully paid, or partly paid, excepting those whose principal duties are clerical or otherwise do not clearly fall within the scope of active law enforcement service or active firefighting services, such as stenographers, telephone operators, and other officeworkers, the term “injury” as used in this division, includes a blood-borne infectious disease or methicillin-resistant Staphylococcus aureus skin infection when any part of the blood-borne infectious disease or methicillin-resistant Staphylococcus aureus skin infection develops or manifests itself during a period while that person is in the service of that office, staff, division, department, or unit. The compensation that is awarded for a blood-borne infectious disease or methicillin-resistant Staphylococcus aureus skin infection shall include, but not be limited to, full hospital, surgical, medical treatment, disability indemnity, and death benefits, as provided by the workers’ compensation laws of this state.
+<a id="sec-3212.8-a"></a>(a) In the case of members of a sheriff’s office, of police or fire departments of cities, counties, cities and counties, districts, or other public or municipal corporations or political subdivisions, or individuals described in Chapter 4.5 (commencing with [Section 830][PEN 830]) of Title 3 of Part 2 of the Penal Code, whether those persons are volunteer, partly paid, or fully paid, and in the case of active firefighting members of the Department of Forestry and Fire Protection, or of any county forestry or firefighting department or unit, whether voluntary, fully paid, or partly paid, excepting those whose principal duties are clerical or otherwise do not clearly fall within the scope of active law enforcement service or active firefighting services, such as stenographers, telephone operators, and other officeworkers, the term “injury” as used in this division, includes a blood-borne infectious disease or methicillin-resistant Staphylococcus aureus skin infection when any part of the blood-borne infectious disease or methicillin-resistant Staphylococcus aureus skin infection develops or manifests itself during a period while that person is in the service of that office, staff, division, department, or unit. The compensation that is awarded for a blood-borne infectious disease or methicillin-resistant Staphylococcus aureus skin infection shall include, but not be limited to, full hospital, surgical, medical treatment, disability indemnity, and death benefits, as provided by the workers’ compensation laws of this state.
 
 <a id="sec-3212.8-b"></a><a id="sec-3212.8-b-1"></a>(b) (1) The blood-borne infectious disease or methicillin-resistant Staphylococcus aureus skin infection so developing or manifesting itself in those cases shall be presumed to arise out of and in the course of the employment or service. This presumption is disputable and may be controverted by other evidence, but unless so controverted, the appeals board is bound to find in accordance with it.
 
@@ -731,7 +731,7 @@ Such heart trouble, hernia, pneumonia, or tuberculosis developing or manifesting
 
 <a id="sec-3212.8-e-1"></a>(1) Active firefighting members of a fire department that serves a United States Department of Defense installation and who are certified by the United States Department of Defense as meeting its standards for firefighters.
 
-<a id="sec-3212.8-e-2"></a>(2) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with Section 13155) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
+<a id="sec-3212.8-e-2"></a>(2) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with [Section 13155][HSC 13155]) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
 
 <a id="sec-3212.8-e-3"></a>(3) Active firefighting members of a fire department that provides fire protection to a commercial airport regulated by the Federal Aviation Administration (FAA) under Part 139 (commencing with Section 139.1) of Subchapter G of Chapter I of Title 14 of the Code of Federal Regulations and are trained in accordance with the standards of Section 139.319 of Title 14 of the Code of Federal Regulations.
 
@@ -751,7 +751,7 @@ Such heart trouble, hernia, pneumonia, or tuberculosis developing or manifesting
 
 <a id="sec-3212.85-e"></a>(e) For purposes of this section, the following definitions apply:
 
-<a id="sec-3212.85-e-1"></a>(1) “Biochemical substance” means any biological or chemical agent that may be used as a weapon of mass destruction, including, but not limited to, any chemical warfare agent, weaponized biological agent, or nuclear or radiological agent, as these terms are defined in Section 11417 of the Penal Code.
+<a id="sec-3212.85-e-1"></a>(1) “Biochemical substance” means any biological or chemical agent that may be used as a weapon of mass destruction, including, but not limited to, any chemical warfare agent, weaponized biological agent, or nuclear or radiological agent, as these terms are defined in [Section 11417][PEN 11417] of the Penal Code.
 
 <a id="sec-3212.85-e-2"></a>(2) “Members of a fire department” includes, but is not limited to, an apprentice, volunteer, partly paid, or fully paid member of any of the following:
 
@@ -765,7 +765,7 @@ Such heart trouble, hernia, pneumonia, or tuberculosis developing or manifesting
 
 <a id="sec-3212.85-e-2-E"></a>(E) Active firefighting members of a fire department that serves a United States Department of Defense installation and who are certified by the United States Department of Defense as meeting its standards for firefighters for injuries occurring on or after January 1, 2026.
 
-<a id="sec-3212.85-e-2-F"></a>(F) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with Section 13155) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code for injuries occurring on or after January 1, 2026.
+<a id="sec-3212.85-e-2-F"></a>(F) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with [Section 13155][HSC 13155]) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code for injuries occurring on or after January 1, 2026.
 
 <a id="sec-3212.85-e-2-G"></a>(G) Active firefighting members of a fire department that provides fire protection to a commercial airport regulated by the Federal Aviation Administration (FAA) under Part 139 (commencing with Section 139.1) of Subchapter G of Chapter I of Title 14 of the Code of Federal Regulations and are trained in accordance with the standards of Section 139.319 of Title 14 of the Code of Federal Regulations for injuries occurring on or after January 1, 2026.
 
@@ -783,7 +783,7 @@ Such heart trouble, hernia, pneumonia, or tuberculosis developing or manifesting
 
 <a id="sec-3212.9-b-1"></a>(1) Active firefighting members of a fire department that serves a United States Department of Defense installation and who are certified by the United States Department of Defense as meeting its standards for firefighters.
 
-<a id="sec-3212.9-b-2"></a>(2) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with Section 13155) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
+<a id="sec-3212.9-b-2"></a>(2) Active firefighting members of a fire department that serves a National Aeronautics and Space Administration installation and who adhere to training standards established in accordance with Article 4 (commencing with [Section 13155][HSC 13155]) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
 
 <a id="sec-3212.9-b-3"></a>(3) Active firefighting members of a fire department that provides fire protection to a commercial airport regulated by the Federal Aviation Administration (FAA) under Part 139 (commencing with Section 139.1) of Subchapter G of Chapter I of Title 14 of the Code of Federal Regulations and are trained in accordance with the standards of Section 139.319 of Title 14 of the Code of Federal Regulations.
 
@@ -793,7 +793,7 @@ Such heart trouble, hernia, pneumonia, or tuberculosis developing or manifesting
 
 ### [3212.10.](../../../../src/law/us-ca/LAB/3212.10.xml "LAB3212.10.2002664165") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.10.)
 
-In the case of a peace officer of the Department of Corrections who has custodial or supervisory duties of inmates or parolees, or a peace officer of the Department of the Youth Authority who has custodial or supervisory duties of wards or parolees, or a peace officer as defined in Section 830.5 of the Penal Code and employed by a local agency, the term “injury” as used in this division includes heart trouble, pneumonia, tuberculosis, and meningitis that develops or manifests itself during a period in which any peace officer covered under this section is in the service of the department or unit. The compensation that is awarded for that injury shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by the provisions of this division.
+In the case of a peace officer of the Department of Corrections who has custodial or supervisory duties of inmates or parolees, or a peace officer of the Department of the Youth Authority who has custodial or supervisory duties of wards or parolees, or a peace officer as defined in [Section 830.5][PEN 830.5] of the Penal Code and employed by a local agency, the term “injury” as used in this division includes heart trouble, pneumonia, tuberculosis, and meningitis that develops or manifests itself during a period in which any peace officer covered under this section is in the service of the department or unit. The compensation that is awarded for that injury shall include full hospital, surgical, medical treatment, disability indemnity, and death benefits as provided by the provisions of this division.
 
 The heart trouble, pneumonia, tuberculosis, and meningitis so developing or manifesting itself shall be presumed to arise out of and in the course of employment. This presumption is disputable and may be controverted by other evidence, but unless so controverted, the appeals board is bound to find in accordance with it. This presumption shall be extended to a member following termination of service for a period of three calendar months for each full year of requisite service, but not to exceed 60 months in any circumstance, commencing with the last date actually worked in the specified capacity.
 
@@ -817,7 +817,7 @@ This section shall only apply to lifeguards employed for more than three consecu
 
 ### [3212.12.](../../../../src/law/us-ca/LAB/3212.12.xml "LAB3212.12.20028761") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3212.12.)
 
-<a id="sec-3212.12-a"></a>(a) This section applies to peace officers, as defined in subdivision (b) of Section 830.1 of the Penal Code, subdivisions (e), (f), and (g) of Section 830.2 of the Penal Code, and corpsmembers, as defined by Section 14302 of the Public Resources Code, and other employees at the California Conservation Corps classified as any of the following:
+<a id="sec-3212.12-a"></a>(a) This section applies to peace officers, as defined in [subdivision (b) of Section 830.1][PEN 830.1(b)] of the Penal Code, subdivisions (e), (f), and (g) of [Section 830.2][PEN 830.2] of the Penal Code, and corpsmembers, as defined by [Section 14302][PRC 14302] of the Public Resources Code, and other employees at the California Conservation Corps classified as any of the following:
 
 <table class="convertedTable" id="id_8D781351-C1B9-4FE1-A81B-8C3FECDDA991"><colgroup><col width="311.0"/><col width="104.0"/></colgroup><tbody><tr><td valign="bottom"><p class="Left10Point">Title</p></td><td valign="bottom"><p class="Center10Point">Class</p></td></tr><tr><td><p class="Left10Point">Backcounty Trails Camp Supervisor,</p><p class="HangingIndent1">California Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 1030</p></td></tr><tr><td><p class="Left10Point">Conservationist I, California</p><p class="HangingIndent1">Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 1029</p></td></tr><tr><td><p class="Left10Point">Conservationist II, California</p><p class="HangingIndent1">Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 1003</p></td></tr><tr><td><p class="Left10Point">Conservationist II, Nursery</p><p class="HangingIndent1">California Conservation Corps<span class="DottedLeaders"></span></p></td><td><p class="Center10Point"><br/> 7370</p></td></tr></tbody></table>
 
@@ -841,7 +841,7 @@ Such heart trouble or pneumonia so developing or manifesting itself in such case
 
 As used in this section:
 
-<a id="sec-3213-a"></a>(a) “Members” shall be limited to those employees of the University of California Police Department who are defined as peace officers in Section 830.2 of the Penal Code.
+<a id="sec-3213-a"></a>(a) “Members” shall be limited to those employees of the University of California Police Department who are defined as peace officers in [Section 830.2][PEN 830.2] of the Penal Code.
 
 <a id="sec-3213-b"></a>(b) “Campus” shall include any campus or other installation maintained under the jurisdiction of the Regents of the University of California.
 
@@ -887,11 +887,11 @@ Except as otherwise permitted by law, any person acting individually or through 
 
 <a id="sec-3217-b"></a>(b) [Section 3215][LAB 3215] shall not be construed to prohibit a public defender or assigned counsel from making known his or her availability as a criminal defense attorney to persons unable to afford legal counsel, whether or not those persons are in custody.
 
-<a id="sec-3217-c"></a>(c) Any person who commits an act that violates both [Section 3215][LAB 3215] and either Section 650 of the Business and Professions Code or Section 750 of the Insurance Code shall, upon conviction, have judgment and sentence imposed for only one violation for any act.
+<a id="sec-3217-c"></a>(c) Any person who commits an act that violates both [Section 3215][LAB 3215] and either [Section 650][BPC 650] of the Business and Professions Code or [Section 750][INS 750] of the Insurance Code shall, upon conviction, have judgment and sentence imposed for only one violation for any act.
 
-<a id="sec-3217-d"></a>(d) [Section 3215][LAB 3215] shall not be construed to prohibit the payment or receipt of consideration or services that is lawful pursuant to Section 650 of the Business and Professions Code.
+<a id="sec-3217-d"></a>(d) [Section 3215][LAB 3215] shall not be construed to prohibit the payment or receipt of consideration or services that is lawful pursuant to [Section 650][BPC 650] of the Business and Professions Code.
 
-<a id="sec-3217-e"></a>(e) Notwithstanding Sections 3215 and 3219, and Section 750 of the Insurance Code, nothing shall prevent an attorney at law or a law firm from providing any person or entity with legal advice, information, or legal services, including the providing of printed, copied, or written documents, either without charge or for an otherwise lawfully agreed upon attorney fee.
+<a id="sec-3217-e"></a>(e) Notwithstanding Sections 3215 and 3219, and [Section 750][INS 750] of the Insurance Code, nothing shall prevent an attorney at law or a law firm from providing any person or entity with legal advice, information, or legal services, including the providing of printed, copied, or written documents, either without charge or for an otherwise lawfully agreed upon attorney fee.
 
 <a id="sec-3217-f"></a>(f) [Section 3215][LAB 3215] shall not be construed to prohibit a workers’ compensation insurer from offering, and an employer from accepting, a workers’ compensation insurance policy with rates that reflect premium discounts based upon the employer securing coverage for occupational or nonoccupational illnesses or injuries from a health care service plan or disability insurer that is owned by, affiliated with, or has a contractual relationship with, the workers’ compensation insurer.
 
@@ -913,7 +913,7 @@ A violation of [Section 3215][LAB 3215] is a public offense punishable upon a fi
 
 <a id="sec-3219-a-2"></a>(2) Except as otherwise permitted by law, any adjuster of claims for compensation, as defined in [Section 3207][LAB 3207], who accepts or receives any rebate, refund, commission, preference, patronage, dividend, discount, or other consideration, as compensation, inducement, or reward for the referral or settlement of any claim, is guilty of a felony.
 
-<a id="sec-3219-b"></a>(b) Any contract for professional services secured by any medical clinic, laboratory, physician or other health care provider in this state in violation of Section 550 of the Penal Code, Section 1871.4 of the Insurance Code, Section 650 or 651 of the Business and Professions Code, or [Section 3215][LAB 3215] or [subdivision (a) of Section 3219][LAB 3219(a)] of this code is void. In any action against any medical clinic, laboratory, physician, or other health care provider, or the owners or operators thereof, under Chapter 4 (commencing with Section 17000) or Chapter 5 (commencing with Section 17200) of Division 7 of the Business and Professions Code, any judgment shall include an order divesting the medical clinic, laboratory, physician, or other health care provider, and the owners and operators thereof, of any fees and other compensation received pursuant to any such void contract. Those fees and compensation shall be recoverable as additional civil penalties under Chapter 4 (commencing with Section 17000) or Chapter 5 (commencing with Section 17200) of Division 7 of the Business and Professions Code. The judgment may also include an order prohibiting the person from further participating in any manner in the entity in which that person directly or indirectly owned or operated for a time period that the court deems appropriate. For the purpose of this section, “operated” means participated in the management, direction, or control of the entity.
+<a id="sec-3219-b"></a>(b) Any contract for professional services secured by any medical clinic, laboratory, physician or other health care provider in this state in violation of [Section 550][PEN 550] of the Penal Code, [Section 1871.4][INS 1871.4] of the Insurance Code, [Section 650][BPC 650] or 651 of the Business and Professions Code, or [Section 3215][LAB 3215] or [subdivision (a) of Section 3219][LAB 3219(a)] of this code is void. In any action against any medical clinic, laboratory, physician, or other health care provider, or the owners or operators thereof, under Chapter 4 (commencing with Section 17000) or Chapter 5 (commencing with [Section 17200][BPC 17200]) of Division 7 of the Business and Professions Code, any judgment shall include an order divesting the medical clinic, laboratory, physician, or other health care provider, and the owners and operators thereof, of any fees and other compensation received pursuant to any such void contract. Those fees and compensation shall be recoverable as additional civil penalties under Chapter 4 (commencing with Section 17000) or Chapter 5 (commencing with [Section 17200][BPC 17200]) of Division 7 of the Business and Professions Code. The judgment may also include an order prohibiting the person from further participating in any manner in the entity in which that person directly or indirectly owned or operated for a time period that the court deems appropriate. For the purpose of this section, “operated” means participated in the management, direction, or control of the entity.
 
 <a id="sec-3219-c"></a>(c) Notwithstanding Section 17206 or any other provision of law, any fees recovered pursuant to subdivision (b) in an action involving professional services related to the provision of workers’ compensation shall be allocated as follows: if the action is brought by the Attorney General, one-half of the penalty collected shall be paid to the State General Fund, and one-half of the penalty collected shall be paid to the Workers’ Compensation Fraud Account in the Insurance Fund; if the action is brought by a district attorney, one-half of the penalty collected shall be paid to the treasurer of the county in which the judgment was entered, and one-half of the penalty collected shall be paid to the Workers’ Compensation Fraud Account in the Insurance Fund; if the action is brought by a city attorney or city prosecutor, one-half of the penalty collected shall be paid to the treasurer of the city in which the judgment was entered, and one-half of the penalty collected shall be paid to the Workers’ Compensation Fraud Account in the Insurance Fund. Moneys deposited into the Workers’ Compensation Fraud Account pursuant to this subdivision shall be used in the investigation and prosecution of workers’ compensation fraud, as appropriated by the Legislature.
 
@@ -965,7 +965,7 @@ The exclusions of this section do not exclude any person or organization from th
 
 #### [3302.](../../../../src/law/us-ca/LAB/3302.xml "LAB3302.200210981") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3302.)
 
-<a id="sec-3302-a"></a><a id="sec-3302-a-1"></a>(a) (1) When a licensed contractor enters an agreement with a temporary employment agency, employment referral service, labor contractor, or other similar entity for the entity to supply the contractor with an individual to perform acts or contracts for which the contractor’s license is required under Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code and the licensed contractor is responsible for supervising the employee’s work, the temporary employment agency, employment referral service, labor contractor, or other similar entity shall pay workers’ compensation premiums based on the contractor’s experience modification rating.
+<a id="sec-3302-a"></a><a id="sec-3302-a-1"></a>(a) (1) When a licensed contractor enters an agreement with a temporary employment agency, employment referral service, labor contractor, or other similar entity for the entity to supply the contractor with an individual to perform acts or contracts for which the contractor’s license is required under Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code and the licensed contractor is responsible for supervising the employee’s work, the temporary employment agency, employment referral service, labor contractor, or other similar entity shall pay workers’ compensation premiums based on the contractor’s experience modification rating.
 
 <a id="sec-3302-a-2"></a>(2) The temporary employment agency, employment referral service, labor contractor, or other similar entity described in paragraph (1) shall report to the insurer both of the following:
 
@@ -977,7 +977,7 @@ The exclusions of this section do not exclude any person or organization from th
 
 <a id="sec-3302-b"></a>(b) The temporary employment agency, employment referral service, labor contractor, or other similar entity supplying the individual under the conditions specified in subdivision (a) shall be solely responsible for the individual’s workers’ compensation, as specified in subdivision (a).
 
-<a id="sec-3302-c"></a>(c) Nothing in this section is intended to change existing law in effect on December 31, 2002, as it relates to the sole remedy provisions of this division and the special employer provisions of Section 11663 of the Insurance Code.
+<a id="sec-3302-c"></a>(c) Nothing in this section is intended to change existing law in effect on December 31, 2002, as it relates to the sole remedy provisions of this division and the special employer provisions of [Section 11663][INS 11663] of the Insurance Code.
 
 <a id="sec-3302-d"></a>(d) A licensed contractor that is using a temporary worker supplied pursuant to subdivision (a) shall notify the temporary employment agency, employment referral service, labor contractor, or other similar entity that supplied that temporary worker when either of the following occurs:
 
@@ -1023,7 +1023,7 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 <a id="sec-3351-g"></a>(g) A person who holds the power to revoke a trust, with respect to shares of a private corporation held in trust or general partnership or limited liability company interests held in trust. To the extent that this person is deemed to be an employee described in subdivision (c) or (f), as applicable, the person may also elect to be excluded from coverage as described in subdivision (c) or (f), as applicable, if that person otherwise meets the criteria for exclusion, as described in [Section 3352][LAB 3352].
 
-<a id="sec-3351-h"></a>(h) A person committed to a state hospital facility under the State Department of State Hospitals, as defined in Section 4100 of the Welfare and Institutions Code, while engaged in and assigned work in a vocation rehabilitation program, including a sheltered workshop.
+<a id="sec-3351-h"></a>(h) A person committed to a state hospital facility under the State Department of State Hospitals, as defined in [Section 4100][WIC 4100] of the Welfare and Institutions Code, while engaged in and assigned work in a vocation rehabilitation program, including a sheltered workshop.
 
 <a id="sec-3351-i"></a>(i) Beginning on July 1, 2020, any individual who is an employee pursuant to [Section 2775][LAB 2775]. This subdivision shall not apply retroactively.
 
@@ -1037,7 +1037,7 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 <a id="sec-3351.5-a"></a>(a) Any person whose employment training is arranged by the State Department of Rehabilitation with any employer. Such person shall be deemed an employee of such employer for workers’ compensation purposes; provided that, the department shall bear the full amount of any additional workers’ compensation insurance premium expense incurred by the employer due to the provisions of this section.
 
-<a id="sec-3351.5-b"></a>(b) Any person defined in [subdivision (d) of Section 3351][LAB 3351(d)] who performs domestic service comprising in-home supportive services under Article 7 (commencing with Section 12300), Chapter 3, Part 3, Division 9 of the Welfare and Institutions Code. For purposes of [Section 3352][LAB 3352], such person shall be deemed an employee of the recipient of such services for workers’ compensation purposes if the state or county makes or provides for direct payment to such person or to the recipient of in-home supportive services for the purchase of services, subject to the provisions of Section 12302.2 of the Welfare and Institutions Code.
+<a id="sec-3351.5-b"></a>(b) Any person defined in [subdivision (d) of Section 3351][LAB 3351(d)] who performs domestic service comprising in-home supportive services under Article 7 (commencing with [Section 12300][WIC 12300]), Chapter 3, Part 3, Division 9 of the Welfare and Institutions Code. For purposes of [Section 3352][LAB 3352], such person shall be deemed an employee of the recipient of such services for workers’ compensation purposes if the state or county makes or provides for direct payment to such person or to the recipient of in-home supportive services for the purchase of services, subject to the provisions of [Section 12302.2][WIC 12302.2] of the Welfare and Institutions Code.
 
 <a id="sec-3351.5-c"></a>(c) Any person while engaged by contract for the creation of a specially ordered or commissioned work of authorship in which the parties expressly agree in a written instrument signed by them that the work shall be considered a work made for hire, as defined in Section 101 of Title 17 of the United States Code, and the ordering or commissioning party obtains ownership of all the rights comprised in the copyright in the work.
 
@@ -1075,13 +1075,13 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 <a id="sec-3352-a-11"></a>(11) A student participating as an athlete in amateur sporting events sponsored by a public agency or public or private nonprofit college, university, or school, who does not receive remuneration for the participation, other than the use of athletic equipment, uniforms, transportation, travel, meals, lodgings, scholarships, grants-in-aid, or other expenses incidental thereto.
 
-<a id="sec-3352-a-12"></a>(12) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to paragraph (4) of subdivision (a) of Section 832.6 of the Penal Code.
+<a id="sec-3352-a-12"></a>(12) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to [paragraph (4) of subdivision (a) of Section 832.6][PEN 832.6(a)(4)] of the Penal Code.
 
-<a id="sec-3352-a-13"></a>(13) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to subdivision (a) of Section 830.39 of the Penal Code.
+<a id="sec-3352-a-13"></a>(13) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to [subdivision (a) of Section 830.39][PEN 830.39(a)] of the Penal Code.
 
 <a id="sec-3352-a-14"></a>(14) A person, other than a regular employee, performing services as a sports official for an entity sponsoring an intercollegiate or interscholastic sports event, or any person performing services as a sports official for a public agency, public entity, or a private nonprofit organization, which public agency, public entity, or private nonprofit organization sponsors an amateur sports event. For purposes of this subdivision, “sports official” includes an umpire, referee, judge, scorekeeper, timekeeper, or other person who is a neutral participant in a sports event.
 
-<a id="sec-3352-a-15"></a>(15) A person who is an owner-builder, as defined in subdivision (a) of Section 50692 of the Health and Safety Code, who is participating in a mutual self-help housing program, as defined in Section 50087 of the Health and Safety Code, sponsored by a nonprofit corporation.
+<a id="sec-3352-a-15"></a>(15) A person who is an owner-builder, as defined in [subdivision (a) of Section 50692][HSC 50692(a)] of the Health and Safety Code, who is participating in a mutual self-help housing program, as defined in [Section 50087][HSC 50087] of the Health and Safety Code, sponsored by a nonprofit corporation.
 
 <a id="sec-3352-a-16"></a><a id="sec-3352-a-16-A"></a><a id="sec-3352-a-16-A-i"></a>(16) (A) (i) An officer or member of the board of directors, as described in [subdivision (c) of Section 3351][LAB 3351(c)], if he or she owns at least 10 percent of the issued and outstanding stock of the corporation, or at least 1 percent of the issued and outstanding stock of the corporation if that officer’s or member’s parent, grandparent, sibling, spouse, or child owns at least 10 percent of the issued and outstanding stock of the corporation and that officer or member is covered by a health insurance policy or a health care service plan, and executes a written waiver of his or her rights under this chapter stating under penalty of perjury that the person is a qualifying officer or director. The waiver shall be effective upon the date of receipt and acceptance by the corporation’s insurance carrier. The insurance carrier, with the consent of the individual executing the waiver, may elect to backdate the acceptance of the waiver up to 15 days prior to the date of receipt of the waiver. The insurance carrier, insurance agent, or insurance broker is not required to investigate, verify, or confirm the accuracy of the facts contained in the waiver. There is a conclusive presumption that a person who executes a waiver pursuant to this subdivision is not covered by workers’ compensation benefits.
 
@@ -1093,13 +1093,13 @@ Unless the context otherwise requires, the definitions set forth in this article
 
 <a id="sec-3352-a-17-B"></a>(B) A written waiver that is executed pursuant to this paragraph, including, but not limited to, a written waiver that was executed prior to January 1, 2017, and is accepted by the insurance carrier on or before December 31, 2017, may be deemed to be accepted by the insurance carrier as of January 1, 2017. The written waiver shall remain in effect until the general partner provides the partnership’s insurance carrier or the managing member provides the limited liability company’s insurance carrier with a written withdrawal of the waiver.
 
-<a id="sec-3352-a-18"></a><a id="sec-3352-a-18-A"></a><a id="sec-3352-a-18-A-i"></a>(18) (A) (i) An owner of a professional corporation, as defined in Section 13401 of the Corporations Code, who is a practitioner rendering the professional services for which the professional corporation is organized and who executes a document, in writing and under penalty of perjury, both waiving his or her rights under this chapter and stating that he or she is covered by a health insurance policy or a health care service plan. The owner shall provide a copy of the waiver to all other owners of the professional corporation and the professional corporation shall keep a copy of the waiver on file. The waiver is effective upon the date of receipt and acceptance by the professional corporation’s insurance carrier. The insurance carrier, with the consent of the individual executing the waiver, may elect to backdate the acceptance of the waiver up to 15 days prior to the date of receipt of the waiver. The insurance carrier, insurance agent, or insurance broker is not required to investigate, verify, or confirm the accuracy of the facts contained in the waiver. There is a conclusive presumption that a person who executes a waiver pursuant to this subdivision is not covered by workers’ compensation benefits.
+<a id="sec-3352-a-18"></a><a id="sec-3352-a-18-A"></a><a id="sec-3352-a-18-A-i"></a>(18) (A) (i) An owner of a professional corporation, as defined in [Section 13401][CORP 13401] of the Corporations Code, who is a practitioner rendering the professional services for which the professional corporation is organized and who executes a document, in writing and under penalty of perjury, both waiving his or her rights under this chapter and stating that he or she is covered by a health insurance policy or a health care service plan. The owner shall provide a copy of the waiver to all other owners of the professional corporation and the professional corporation shall keep a copy of the waiver on file. The waiver is effective upon the date of receipt and acceptance by the professional corporation’s insurance carrier. The insurance carrier, with the consent of the individual executing the waiver, may elect to backdate the acceptance of the waiver up to 15 days prior to the date of receipt of the waiver. The insurance carrier, insurance agent, or insurance broker is not required to investigate, verify, or confirm the accuracy of the facts contained in the waiver. There is a conclusive presumption that a person who executes a waiver pursuant to this subdivision is not covered by workers’ compensation benefits.
 
 <a id="sec-3352-a-18-A-ii"></a>(ii) A written waiver that is executed pursuant to this subparagraph and is accepted by the insurance carrier on or before December 31, 2017, may be deemed to be accepted by the insurance carrier as of January 1, 2017. The written waiver shall remain in effect until the owner provides the professional corporation’s insurance carrier with a written withdrawal of the waiver.
 
 <a id="sec-3352-a-18-B"></a>(B) Notwithstanding subparagraph (A), an owner of a private professional corporation who is the sole shareholder of the private professional corporation, unless the owner or private professional corporation has elected to be subject to liability for workers’ compensation pursuant to [subdivision (a) of Section 4151][LAB 4151(a)].
 
-<a id="sec-3352-a-19"></a><a id="sec-3352-a-19-A"></a><a id="sec-3352-a-19-A-i"></a>(19) (A) (i) An officer or member of the board of directors of a cooperative corporation organized pursuant to the Cooperative Corporation Law, as set forth in Part 2 (commencing with Section 12200) of Division 3 of Title 1 of the Corporations Code, who executes a document, in writing and under penalty of perjury, both waiving his or her rights under this chapter and stating that he or she is covered by both a health care service plan or health insurance policy, and a disability insurance policy that is comparable in scope and coverage, as determined by the Insurance Commissioner, to a workers’ compensation policy. The officer or member of the board of directors shall provide a copy of the waiver to all other officers and members of the board of directors of the cooperative corporation, and the cooperative corporation shall keep a copy of the waiver on file. The waiver is effective upon the date of receipt and acceptance by the cooperative corporation’s insurance carrier. The insurance carrier, with the consent of the individual executing the waiver, may elect to backdate the acceptance of the waiver up to 15 days prior to the date of receipt of the waiver. The insurance carrier, insurance agent, or insurance broker is not required to investigate, verify, or confirm the accuracy of the facts contained in the waiver. There is a conclusive presumption that a person who executes a waiver pursuant to this subdivision is not covered by workers’ compensation benefits.
+<a id="sec-3352-a-19"></a><a id="sec-3352-a-19-A"></a><a id="sec-3352-a-19-A-i"></a>(19) (A) (i) An officer or member of the board of directors of a cooperative corporation organized pursuant to the Cooperative Corporation Law, as set forth in Part 2 (commencing with [Section 12200][CORP 12200]) of Division 3 of Title 1 of the Corporations Code, who executes a document, in writing and under penalty of perjury, both waiving his or her rights under this chapter and stating that he or she is covered by both a health care service plan or health insurance policy, and a disability insurance policy that is comparable in scope and coverage, as determined by the Insurance Commissioner, to a workers’ compensation policy. The officer or member of the board of directors shall provide a copy of the waiver to all other officers and members of the board of directors of the cooperative corporation, and the cooperative corporation shall keep a copy of the waiver on file. The waiver is effective upon the date of receipt and acceptance by the cooperative corporation’s insurance carrier. The insurance carrier, with the consent of the individual executing the waiver, may elect to backdate the acceptance of the waiver up to 15 days prior to the date of receipt of the waiver. The insurance carrier, insurance agent, or insurance broker is not required to investigate, verify, or confirm the accuracy of the facts contained in the waiver. There is a conclusive presumption that a person who executes a waiver pursuant to this subdivision is not covered by workers’ compensation benefits.
 
 <a id="sec-3352-a-19-A-ii"></a>(ii) A written waiver that is executed pursuant to this subparagraph and is accepted by the insurance carrier on or before December 31, 2017, may be deemed to be accepted by the insurance carrier as of January 1, 2017. The written waiver shall remain in effect until the officer or member of the board provides the cooperative corporation’s insurance carrier with a written withdrawal of the waiver.
 
@@ -1271,7 +1271,7 @@ A ward of the juvenile court engaged in rehabilitative work without pay, under a
 
 #### [3364.6.](../../../../src/law/us-ca/LAB/3364.6.xml "LAB3364.6.1976428") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3364.6.)
 
-Notwithstanding Sections 3351 and 3352, juvenile traffic offenders pursuant to Section 564 of the Welfare and Institutions Code, or juvenile probationers pursuant to subdivision (a) of Section 725 of the Welfare and Institutions Code, engaged in rehabilitative work without pay, under an assignment by order of the juvenile court to a work project on public property within the jurisdiction of any governmental entity, including the federal government, shall, upon the adoption of a resolution of the board of supervisors declaring that such traffic offenders or probationers, or both such groups, shall be deemed employees of the county for purposes of this division, be entitled to the workers’ compensation benefits provided by this division for injury sustained while in the performance of such assigned work project, provided:
+Notwithstanding Sections 3351 and 3352, juvenile traffic offenders pursuant to Section 564 of the Welfare and Institutions Code, or juvenile probationers pursuant to [subdivision (a) of Section 725][WIC 725(a)] of the Welfare and Institutions Code, engaged in rehabilitative work without pay, under an assignment by order of the juvenile court to a work project on public property within the jurisdiction of any governmental entity, including the federal government, shall, upon the adoption of a resolution of the board of supervisors declaring that such traffic offenders or probationers, or both such groups, shall be deemed employees of the county for purposes of this division, be entitled to the workers’ compensation benefits provided by this division for injury sustained while in the performance of such assigned work project, provided:
 
 <a id="sec-3364.6-a"></a>(a) That such traffic offender or probationer shall not be entitled to any temporary disability indemnity benefits.
 
@@ -1297,7 +1297,7 @@ Notwithstanding Sections 3351 and 3352, a ward of the juvenile court committed t
 
 For the purposes of this division:
 
-<a id="sec-3365-a"></a>(a) Except as provided in subdivisions (b) and (c), each person engaged in suppressing a fire pursuant to Section 4153 or 4436 of the Public Resources Code, and each person (other than an independent contractor or an employee of an independent contractor) engaged in suppressing a fire at the request of a public officer or employee charged with the duty of preventing or suppressing fires, is deemed, except when the entity is the United States or an agency thereof, to be an employee of the public entity that he is serving or assisting in the suppression of the fire, and is entitled to receive compensation from such public entity in accordance with the provisions of this division. When the entity being served is the United States or an agency thereof, the State Department of Corrections shall be deemed the employer and the cost of workers’ compensation may be considered in fixing the reimbursement paid by the United States for the service of prisoners. A person is engaged in suppressing a fire only during the period he (1) is actually fighting the fire, (2) is being transported to or from the fire, or (3) is engaged in training exercises for fire suppression.
+<a id="sec-3365-a"></a>(a) Except as provided in subdivisions (b) and (c), each person engaged in suppressing a fire pursuant to [Section 4153][PRC 4153] or 4436 of the Public Resources Code, and each person (other than an independent contractor or an employee of an independent contractor) engaged in suppressing a fire at the request of a public officer or employee charged with the duty of preventing or suppressing fires, is deemed, except when the entity is the United States or an agency thereof, to be an employee of the public entity that he is serving or assisting in the suppression of the fire, and is entitled to receive compensation from such public entity in accordance with the provisions of this division. When the entity being served is the United States or an agency thereof, the State Department of Corrections shall be deemed the employer and the cost of workers’ compensation may be considered in fixing the reimbursement paid by the United States for the service of prisoners. A person is engaged in suppressing a fire only during the period he (1) is actually fighting the fire, (2) is being transported to or from the fire, or (3) is engaged in training exercises for fire suppression.
 
 <a id="sec-3365-b"></a>(b) A member of the armed forces of the United States while serving under military command in suppressing a fire is not an employee of a public entity.
 
@@ -1313,9 +1313,9 @@ For the purposes of this division:
 
 <a id="sec-3366-b"></a>(b) Nothing in this section shall be construed to provide workers’ compensation benefits to a person who is any of the following:
 
-<a id="sec-3366-b-1"></a>(1) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to paragraph (4) of subdivision (a) of Section 832.6 of the Penal Code.
+<a id="sec-3366-b-1"></a>(1) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to [paragraph (4) of subdivision (a) of Section 832.6][PEN 832.6(a)(4)] of the Penal Code.
 
-<a id="sec-3366-b-2"></a>(2) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Motor Vehicles and Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to subdivision (a) of Section 830.32 of the Penal Code.
+<a id="sec-3366-b-2"></a>(2) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Motor Vehicles and Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to [subdivision (a) of Section 830.32][PEN 830.32(a)] of the Penal Code.
 
 <p class="history">Amended by Stats. 1989, Ch. 594, Sec. 3.</p>
 
@@ -1327,9 +1327,9 @@ For the purposes of this division:
 
 <a id="sec-3367-b"></a>(b) Nothing in this section shall be construed to provide workers’ compensation benefits to a person who is any of the following:
 
-<a id="sec-3367-b-1"></a>(1) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to paragraph (4) of subdivision (a) of Section 832.6 of the Penal Code.
+<a id="sec-3367-b-1"></a>(1) A law enforcement officer who is regularly employed by a local or state law enforcement agency in an adjoining state and who is deputized to work under the supervision of a California peace officer pursuant to [paragraph (4) of subdivision (a) of Section 832.6][PEN 832.6(a)(4)] of the Penal Code.
 
-<a id="sec-3367-b-2"></a>(2) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Motor Vehicles and Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to subdivision (a) of Section 830.32 of the Penal Code.
+<a id="sec-3367-b-2"></a>(2) A law enforcement officer who is regularly employed by the Oregon State Police, the Nevada Department of Motor Vehicles and Public Safety, or the Arizona Department of Public Safety and who is acting as a peace officer in this state pursuant to [subdivision (a) of Section 830.32][PEN 830.32(a)] of the Penal Code.
 
 <p class="history">Amended by Stats. 1989, Ch. 594, Sec. 4.</p>
 
@@ -1337,7 +1337,7 @@ For the purposes of this division:
 
 #### [3368.](../../../../src/law/us-ca/LAB/3368.xml "LAB3368.19985411") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3368.)
 
-Notwithstanding any provision of this code or the Education Code to the contrary, the school district, county superintendent of schools, or any school administered by the State Department of Education under whose supervision work experience education, cooperative vocational education, or community classrooms, as defined by regulations adopted by the Superintendent of Public Instruction, or student apprenticeship programs registered by the Division of Apprenticeship Standards for registered student apprentices, are provided, shall be considered the employer under Division 4 (commencing with Section 3200) of persons receiving this training unless the persons during the training are being paid a cash wage or salary by a private employer. However, in the case of students being paid a cash wage or salary by a private employer in supervised work experience education or cooperative vocational education, or in the case of registered student apprentices, the school district, county superintendent of schools, or any school administered by the State Department of Education may elect to provide workers’ compensation coverage, unless the person or firm under whom the persons are receiving work experience or occupational training elects to provide workers’ compensation coverage. If the school district or other educational agency elects to provide workers’ compensation coverage for students being paid a cash wage or salary by a private employer in supervised work experience education or cooperative vocational education, it may only be for a transitional period not to exceed three months. A registered student apprentice is a registered apprentice who is (1) at least 16 years of age, (2) a full-time high school student in the 10th, 11th, or 12th grade, and (3) in an apprenticeship program for registered student apprentices registered with the Division of Apprenticeship Standards. An apprentice, while attending related and supplemental instruction classes, shall be considered to be in the employ of the apprentice’s employer and not subject to this section, unless the apprentice is unemployed. Whenever this work experience education, cooperative vocational education, community classroom education, or student apprenticeship program registered by the Division of Apprenticeship Standards for registered student apprentices, is under the supervision of a regional occupational center or program operated by two or more school districts pursuant to Section 52301 of the Education Code, the district of residence of the persons receiving the training shall be deemed the employer for the purposes of this section.
+Notwithstanding any provision of this code or the Education Code to the contrary, the school district, county superintendent of schools, or any school administered by the State Department of Education under whose supervision work experience education, cooperative vocational education, or community classrooms, as defined by regulations adopted by the Superintendent of Public Instruction, or student apprenticeship programs registered by the Division of Apprenticeship Standards for registered student apprentices, are provided, shall be considered the employer under Division 4 (commencing with Section 3200) of persons receiving this training unless the persons during the training are being paid a cash wage or salary by a private employer. However, in the case of students being paid a cash wage or salary by a private employer in supervised work experience education or cooperative vocational education, or in the case of registered student apprentices, the school district, county superintendent of schools, or any school administered by the State Department of Education may elect to provide workers’ compensation coverage, unless the person or firm under whom the persons are receiving work experience or occupational training elects to provide workers’ compensation coverage. If the school district or other educational agency elects to provide workers’ compensation coverage for students being paid a cash wage or salary by a private employer in supervised work experience education or cooperative vocational education, it may only be for a transitional period not to exceed three months. A registered student apprentice is a registered apprentice who is (1) at least 16 years of age, (2) a full-time high school student in the 10th, 11th, or 12th grade, and (3) in an apprenticeship program for registered student apprentices registered with the Division of Apprenticeship Standards. An apprentice, while attending related and supplemental instruction classes, shall be considered to be in the employ of the apprentice’s employer and not subject to this section, unless the apprentice is unemployed. Whenever this work experience education, cooperative vocational education, community classroom education, or student apprenticeship program registered by the Division of Apprenticeship Standards for registered student apprentices, is under the supervision of a regional occupational center or program operated by two or more school districts pursuant to [Section 52301][EDC 52301] of the Education Code, the district of residence of the persons receiving the training shall be deemed the employer for the purposes of this section.
 
 <p class="history">Amended by Stats. 1998, Ch. 541, Sec. 1.   Effective January 1, 1999.</p>
 
@@ -1395,9 +1395,9 @@ For purposes of this subdivision, “dependents” means the inmate’s spouse o
 
 <a id="sec-3370.1-a-2"></a>(2) The patient shall not be entitled to any temporary disability indemnity benefits while committed in a state hospital facility or reincarcerated in a city or county jail or state penal or correctional institution.
 
-<a id="sec-3370.1-a-3"></a>(3) Benefits shall not be paid to a patient while the patient is committed in a state hospital facility. The period of benefit payment shall instead commence upon release from a state hospital. If a patient who has been released from a state hospital facility, and has been receiving benefits under this section, is recommitted to a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under Section 4100 of the Welfare and Institutions Code, or if the patient is reincarcerated in a city or county jail or state penal or correctional institution, the benefits shall cease immediately upon the patient’s recommitment or reincarceration and shall not be paid for the duration of the recommitment or reincarceration.
+<a id="sec-3370.1-a-3"></a>(3) Benefits shall not be paid to a patient while the patient is committed in a state hospital facility. The period of benefit payment shall instead commence upon release from a state hospital. If a patient who has been released from a state hospital facility, and has been receiving benefits under this section, is recommitted to a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under [Section 4100][WIC 4100] of the Welfare and Institutions Code, or if the patient is reincarcerated in a city or county jail or state penal or correctional institution, the benefits shall cease immediately upon the patient’s recommitment or reincarceration and shall not be paid for the duration of the recommitment or reincarceration.
 
-<a id="sec-3370.1-a-4"></a>(4) This section shall not be construed to provide for the payment to a patient, upon release from a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under Section 4100 of the Welfare and Institutions Code, or upon release from incarceration, of temporary disability benefits that were not paid due to the prohibition of paragraph (2).
+<a id="sec-3370.1-a-4"></a>(4) This section shall not be construed to provide for the payment to a patient, upon release from a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under [Section 4100][WIC 4100] of the Welfare and Institutions Code, or upon release from incarceration, of temporary disability benefits that were not paid due to the prohibition of paragraph (2).
 
 <a id="sec-3370.1-a-5"></a>(5) In determining temporary and permanent disability indemnity benefits for the patient, the average weekly earnings shall be taken at not more than the minimum amount set forth in [Section 4453][LAB 4453].
 
@@ -1413,7 +1413,7 @@ For purposes of this subdivision, “dependents” means the inmate’s spouse o
 
 <a id="sec-3370.1-c"></a>(c) Notwithstanding any other provision of this division, the State Department of State Hospitals shall provide medical care for its patients, which may include medical services at an outside facility.
 
-<a id="sec-3370.1-d"></a><a id="sec-3370.1-d-1"></a>(d) (1) Paragraphs (2), (3), and (4) of subdivision (a) shall also be applicable to a patient who would otherwise be entitled to receive workers’ compensation benefits based on an injury sustained prior to their commitment to a state hospital facility. However, temporary and permanent disability benefits which, except for this subdivision, would otherwise be payable to a patient based on an injury sustained prior to commitment to a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under Section 4100 of the Welfare and Institutions Code, shall be paid to the dependents of the patient. If the patient has no dependents, the temporary disability benefits which, except for this subdivision, would otherwise be payable during the patient’s commitment shall be paid to the State Treasury to the credit of the Uninsured Employers Benefits Trust Fund, and the permanent disability benefits that would otherwise be payable during the patient’s commitment shall be held in trust for the patient by the State Department of State Hospitals during the period of commitment.
+<a id="sec-3370.1-d"></a><a id="sec-3370.1-d-1"></a>(d) (1) Paragraphs (2), (3), and (4) of subdivision (a) shall also be applicable to a patient who would otherwise be entitled to receive workers’ compensation benefits based on an injury sustained prior to their commitment to a state hospital facility. However, temporary and permanent disability benefits which, except for this subdivision, would otherwise be payable to a patient based on an injury sustained prior to commitment to a state hospital facility, a jail-based competency treatment program, an Admission, Evaluation, and Stabilization (AES) Center, or any other program considered to be a facility of the State Department of State Hospitals under [Section 4100][WIC 4100] of the Welfare and Institutions Code, shall be paid to the dependents of the patient. If the patient has no dependents, the temporary disability benefits which, except for this subdivision, would otherwise be payable during the patient’s commitment shall be paid to the State Treasury to the credit of the Uninsured Employers Benefits Trust Fund, and the permanent disability benefits that would otherwise be payable during the patient’s commitment shall be held in trust for the patient by the State Department of State Hospitals during the period of commitment.
 
 <a id="sec-3370.1-d-2"></a>(2) For purposes of this subdivision, “dependents” means the patient’s spouse or children, including a patient’s former spouse due to divorce and the patient’s children from that marriage.
 
@@ -1557,7 +1557,7 @@ Every employer subject to the compensation provisions of this code shall give an
 
 <a id="sec-3600-a-3"></a>(3) Where the injury is proximately caused by the employment, either with or without negligence.
 
-<a id="sec-3600-a-4"></a>(4) Where the injury is not caused by the intoxication, by alcohol or the unlawful use of a controlled substance, of the injured employee. As used in this paragraph, “controlled substance” shall have the same meaning as prescribed in Section 11007 of the Health and Safety Code.
+<a id="sec-3600-a-4"></a>(4) Where the injury is not caused by the intoxication, by alcohol or the unlawful use of a controlled substance, of the injured employee. As used in this paragraph, “controlled substance” shall have the same meaning as prescribed in [Section 11007][HSC 11007] of the Health and Safety Code.
 
 <a id="sec-3600-a-5"></a>(5) Where the injury is not intentionally self-inflicted.
 
@@ -1565,7 +1565,7 @@ Every employer subject to the compensation provisions of this code shall give an
 
 <a id="sec-3600-a-7"></a>(7) Where the injury does not arise out of an altercation in which the injured employee is the initial physical aggressor.
 
-<a id="sec-3600-a-8"></a>(8) Where the injury is not caused by the commission of a felony, or a crime which is punishable as specified in subdivision (b) of Section 17 of the Penal Code, by the injured employee, for which he or she has been convicted.
+<a id="sec-3600-a-8"></a>(8) Where the injury is not caused by the commission of a felony, or a crime which is punishable as specified in [subdivision (b) of Section 17][PEN 17(b)] of the Penal Code, by the injured employee, for which he or she has been convicted.
 
 <a id="sec-3600-a-9"></a>(9) Where the injury does not arise out of voluntary participation in any off-duty recreational, social, or athletic activity not constituting part of the employee’s work-related duties, except where these activities are a reasonable expectancy of, or are expressly or impliedly required by, the employment. The administrative director shall promulgate reasonable rules and regulations requiring employers to post and keep posted in a conspicuous place or places a notice advising employees of the provisions of this subdivision. Failure of the employer to post the notice shall not constitute an expression of intent to waive the provisions of this subdivision.
 
@@ -1593,7 +1593,7 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 ### [3600.1.](../../../../src/law/us-ca/LAB/3600.1.xml "LAB3600.1.200522143") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3600.1.)
 
-<a id="sec-3600.1-a"></a>(a) Whenever any firefighter of the state, as defined in Section 19886 of the Government Code, is injured, dies, or is disabled from performing his or her duties as a firefighter by reason of his or her proceeding to or engaging in a fire-suppression or rescue operation, or the protection or preservation of life or property, anywhere in this state, including the jurisdiction in which he or she is employed, but is not at the time acting under the immediate direction of his or her employer, he or she or his or her dependents, as the case may be, shall be accorded by his or her employer all of the same benefits of this division that he, she, or they would have received had that firefighter been acting under the immediate direction of his or her employer. Any injury, disability, or death incurred under the circumstances described in this section shall be deemed to have arisen out of, and been sustained in, the course of employment for purposes of workers’ compensation and all other benefits.
+<a id="sec-3600.1-a"></a>(a) Whenever any firefighter of the state, as defined in [Section 19886][GOV 19886] of the Government Code, is injured, dies, or is disabled from performing his or her duties as a firefighter by reason of his or her proceeding to or engaging in a fire-suppression or rescue operation, or the protection or preservation of life or property, anywhere in this state, including the jurisdiction in which he or she is employed, but is not at the time acting under the immediate direction of his or her employer, he or she or his or her dependents, as the case may be, shall be accorded by his or her employer all of the same benefits of this division that he, she, or they would have received had that firefighter been acting under the immediate direction of his or her employer. Any injury, disability, or death incurred under the circumstances described in this section shall be deemed to have arisen out of, and been sustained in, the course of employment for purposes of workers’ compensation and all other benefits.
 
 <a id="sec-3600.1-b"></a>(b) Nothing in this section shall be deemed to do either of the following:
 
@@ -1601,7 +1601,7 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 <a id="sec-3600.1-b-2"></a>(2) Require the extension of any benefits to a firefighter employed by the state where by departmental regulation, whether now in force or hereafter enacted or promulgated, the activity giving rise to the injury, disability, or death is expressly prohibited.
 
-<a id="sec-3600.1-c"></a>(c) If the provisions of this section are in conflict with the provisions of a memorandum of understanding reached pursuant to Section 3517.5 of the Government Code, the memorandum of understanding shall be controlling without further legislative action, except that if the provisions of a memorandum of understanding require the expenditure of funds, the provisions shall not become effective unless approved by the Legislature in the annual Budget Act.
+<a id="sec-3600.1-c"></a>(c) If the provisions of this section are in conflict with the provisions of a memorandum of understanding reached pursuant to [Section 3517.5][GOV 3517.5] of the Government Code, the memorandum of understanding shall be controlling without further legislative action, except that if the provisions of a memorandum of understanding require the expenditure of funds, the provisions shall not become effective unless approved by the Legislature in the annual Budget Act.
 
 <p class="history">Amended by Stats. 2005, Ch. 22, Sec. 143.   Effective January 1, 2006.</p>
 
@@ -1609,7 +1609,7 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 ### [3600.2.](../../../../src/law/us-ca/LAB/3600.2.xml "LAB3600.2.20187071") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3600.2.)
 
-<a id="sec-3600.2-a"></a>(a) Whenever any peace officer, as defined in Section 50920 of the Government Code, is injured, dies, or is disabled from performing his or her duties as a peace officer by reason of engaging in the apprehension or attempted apprehension of law violators or suspected law violators, or protection or preservation of life or property, or the preservation of the peace, anywhere in this state, including the local jurisdiction in which he or she is employed, but is not at the time acting under the immediate direction of his or her employer, the peace officer or his or her dependents, as the case may be, shall be accorded by the peace officer’s employer all of the same benefits, including the benefits of this division, that the peace officer or his or her dependents would have received had that peace officer been acting under the immediate direction of his or her employer. Any injury, disability, or death incurred under the circumstances described in this section shall be deemed to have arisen out of and been sustained in the course of employment for purposes of workers’ compensation and all other benefits.
+<a id="sec-3600.2-a"></a>(a) Whenever any peace officer, as defined in [Section 50920][GOV 50920] of the Government Code, is injured, dies, or is disabled from performing his or her duties as a peace officer by reason of engaging in the apprehension or attempted apprehension of law violators or suspected law violators, or protection or preservation of life or property, or the preservation of the peace, anywhere in this state, including the local jurisdiction in which he or she is employed, but is not at the time acting under the immediate direction of his or her employer, the peace officer or his or her dependents, as the case may be, shall be accorded by the peace officer’s employer all of the same benefits, including the benefits of this division, that the peace officer or his or her dependents would have received had that peace officer been acting under the immediate direction of his or her employer. Any injury, disability, or death incurred under the circumstances described in this section shall be deemed to have arisen out of and been sustained in the course of employment for purposes of workers’ compensation and all other benefits.
 
 <a id="sec-3600.2-b"></a>(b) Nothing in this section shall be deemed to:
 
@@ -1619,7 +1619,7 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 <a id="sec-3600.2-b-3"></a>(3) Enlarge or extend the authority of any peace officer to make an arrest; provided, however, that illegality of the arrest shall not affect the extension of benefits by reason of this act if the peace officer reasonably believed that the arrest was not illegal.
 
-<a id="sec-3600.2-b-4"></a>(4) Preclude an employer, at its discretion or in accordance with written policies adopted by resolution of the employer’s governing body, from accepting liability for compensation under this division for an injury sustained by a peace officer, as defined in Section 50920 of the Government Code, by reason of engaging in the apprehension or attempted apprehension of law violators or suspected law violators, or protection or preservation of life or property, or the preservation of the peace, outside the state of California, but who was not at the time acting under the immediate direction of his or her employer, including any claims for injuries sustained by peace officers during the October 1, 2017, mass shooting in Las Vegas, Nevada, if the employer determines that providing compensation serves the public purposes of the employer. For claims filed pursuant to this paragraph by peace officers for injuries sustained during the October 1, 2017, mass shooting in Las Vegas, Nevada, the date of injury for purposes of [subdivision (a) of Section 5405][LAB 5405(a)] shall be deemed the operative date of the act adding this paragraph. Acceptance of liability under this subdivision shall not affect the determination of whether or not the peace officer acted within the scope of his or her employment for any other purpose.
+<a id="sec-3600.2-b-4"></a>(4) Preclude an employer, at its discretion or in accordance with written policies adopted by resolution of the employer’s governing body, from accepting liability for compensation under this division for an injury sustained by a peace officer, as defined in [Section 50920][GOV 50920] of the Government Code, by reason of engaging in the apprehension or attempted apprehension of law violators or suspected law violators, or protection or preservation of life or property, or the preservation of the peace, outside the state of California, but who was not at the time acting under the immediate direction of his or her employer, including any claims for injuries sustained by peace officers during the October 1, 2017, mass shooting in Las Vegas, Nevada, if the employer determines that providing compensation serves the public purposes of the employer. For claims filed pursuant to this paragraph by peace officers for injuries sustained during the October 1, 2017, mass shooting in Las Vegas, Nevada, the date of injury for purposes of [subdivision (a) of Section 5405][LAB 5405(a)] shall be deemed the operative date of the act adding this paragraph. Acceptance of liability under this subdivision shall not affect the determination of whether or not the peace officer acted within the scope of his or her employment for any other purpose.
 
 <p class="history">Amended by Stats. 2018, Ch. 707, Sec. 1.   (AB 1749)   Effective January 1, 2019.</p>
 
@@ -1629,7 +1629,7 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 <a id="sec-3600.3-a"></a>(a) For the purposes of [Section 3600][LAB 3600], an off-duty peace officer, as defined in subdivision (b), who is performing, within the jurisdiction of his or her employing agency, a service he or she would, in the course of his or her employment, have been required to perform if he or she were on duty, is performing a service growing out of and incidental to his or her employment and is acting within the course of his or her employment if, as a condition of his or her employment, he or she is required to be on call within the jurisdiction during off-duty hours.
 
-<a id="sec-3600.3-b"></a>(b) As used in subdivision (a), “peace officer” means those employees of the Department of Forestry and Fire Protection named as peace officers for purposes of subdivision (b) of Section 830.37 of the Penal Code.
+<a id="sec-3600.3-b"></a>(b) As used in subdivision (a), “peace officer” means those employees of the Department of Forestry and Fire Protection named as peace officers for purposes of [subdivision (b) of Section 830.37][PEN 830.37(b)] of the Penal Code.
 
 <a id="sec-3600.3-c"></a>(c) This section does not apply to any off-duty peace officer while he or she is engaged, either as an employee or as an independent contractor, in any capacity other than as a peace officer.
 
@@ -1645,7 +1645,7 @@ A notice of termination or layoff that is not followed within 60 days by that te
 
 <a id="sec-3600.4-b-1"></a>(1) Require the extension of any benefits to a firefighter who at the time of his or her injury, death, or disability is acting for compensation from one other than the city, county, city and county, district, or other public or municipal corporation or political subdivision, or private entity, of his or her primary employment or enrollment.
 
-<a id="sec-3600.4-b-2"></a>(2) Require the extension of any benefits to a firefighter employed by a city, county, city and county, district, or other public or municipal corporation or political subdivision, or private entity, which by charter, ordinance, departmental regulation, or private employer policy, whether now in force or hereafter enacted or promulgated, expressly prohibits the activity giving rise to the injury, disability, or death. However, this paragraph shall not apply to relieve the employer from liability for benefits for any injury, disability, or death of a firefighter when the firefighter is acting pursuant to Section 1799.107 of the Health and Safety Code.
+<a id="sec-3600.4-b-2"></a>(2) Require the extension of any benefits to a firefighter employed by a city, county, city and county, district, or other public or municipal corporation or political subdivision, or private entity, which by charter, ordinance, departmental regulation, or private employer policy, whether now in force or hereafter enacted or promulgated, expressly prohibits the activity giving rise to the injury, disability, or death. However, this paragraph shall not apply to relieve the employer from liability for benefits for any injury, disability, or death of a firefighter when the firefighter is acting pursuant to [Section 1799.107][HSC 1799.107] of the Health and Safety Code.
 
 <p class="history">Amended by Stats. 1998, Ch. 617, Sec. 2.   Effective January 1, 1999.</p>
 
@@ -1757,11 +1757,11 @@ Disaster service workers registered by a disaster council while performing servi
 
 <a id="sec-3602-c"></a>(c) In all cases where the conditions of compensation set forth in [Section 3600][LAB 3600] do not concur, the liability of the employer shall be the same as if this division had not been enacted.
 
-<a id="sec-3602-d"></a><a id="sec-3602-d-1"></a>(d) (1) For the purposes of this division, including Sections 3700 and 3706, an employer may secure the payment of compensation on employees provided to it by agreement by another employer by entering into a valid and enforceable agreement with that other employer under which the other employer agrees to obtain, and has, in fact, obtained workers’ compensation coverage for those employees. In those cases, both employers shall be considered to have secured the payment of compensation within the meaning of this section and Sections 3700 and 3706 if there is a valid and enforceable agreement between the employers to obtain that coverage, and that coverage, as specified in subdivision (a) or (b) of [Section 3700][LAB 3700], has been in fact obtained, and the coverage remains in effect for the duration of the employment providing legally sufficient coverage to the employee or employees who form the subject matter of the coverage. That agreement shall not be made for the purpose of avoiding an employer’s appropriate experience rating as defined in subdivision (c) of Section 11730 of the Insurance Code.
+<a id="sec-3602-d"></a><a id="sec-3602-d-1"></a>(d) (1) For the purposes of this division, including Sections 3700 and 3706, an employer may secure the payment of compensation on employees provided to it by agreement by another employer by entering into a valid and enforceable agreement with that other employer under which the other employer agrees to obtain, and has, in fact, obtained workers’ compensation coverage for those employees. In those cases, both employers shall be considered to have secured the payment of compensation within the meaning of this section and Sections 3700 and 3706 if there is a valid and enforceable agreement between the employers to obtain that coverage, and that coverage, as specified in subdivision (a) or (b) of [Section 3700][LAB 3700], has been in fact obtained, and the coverage remains in effect for the duration of the employment providing legally sufficient coverage to the employee or employees who form the subject matter of the coverage. That agreement shall not be made for the purpose of avoiding an employer’s appropriate experience rating as defined in [subdivision (c) of Section 11730][INS 11730(c)] of the Insurance Code.
 
 <a id="sec-3602-d-2"></a>(2) Employers who have complied with this subdivision shall not be subject to civil, criminal, or other penalties for failure to provide workers’ compensation coverage or tort liability in the event of employee injury, but may, in the absence of compliance, be subject to all three.
 
-<a id="sec-3602-e"></a>(e) As provided in paragraph (12) of subdivision (f) of Section 1202.4 of the Penal Code, in cases where an employer is convicted of a crime against an employee, a payment to the employee or the employee’s dependent that is paid by the employer’s workers’ compensation insurance carrier shall not be used to offset the amount of the restitution order unless the court finds that the defendant substantially met the obligation to pay premiums for that insurance coverage.
+<a id="sec-3602-e"></a>(e) As provided in [paragraph (12) of subdivision (f) of Section 1202.4][PEN 1202.4(f)(12)] of the Penal Code, in cases where an employer is convicted of a crime against an employee, a payment to the employee or the employee’s dependent that is paid by the employer’s workers’ compensation insurance carrier shall not be used to offset the amount of the restitution order unless the court finds that the defendant substantially met the obligation to pay premiums for that insurance coverage.
 
 <p class="history">Amended by Stats. 2012, Ch. 868, Sec. 1.   (SB 1177)   Effective January 1, 2013.</p>
 
@@ -1989,9 +1989,9 @@ The penalties to be paid to the Uninsured Employers Fund shall consist of a one-
 
 <a id="sec-3701.9-a-1"></a>(1) A professional employer organization.
 
-<a id="sec-3701.9-a-2"></a>(2) A leasing employer, as defined in Section 606.5 of the Unemployment Insurance Code.
+<a id="sec-3701.9-a-2"></a>(2) A leasing employer, as defined in [Section 606.5][UIC 606.5] of the Unemployment Insurance Code.
 
-<a id="sec-3701.9-a-3"></a>(3) A temporary services employer, as defined in Section 606.5 of the Unemployment Insurance Code.
+<a id="sec-3701.9-a-3"></a>(3) A temporary services employer, as defined in [Section 606.5][UIC 606.5] of the Unemployment Insurance Code.
 
 <a id="sec-3701.9-a-4"></a>(4) Any employer, regardless of name or form of organization, which the director determines to be in the business of providing employees to other employers.
 
@@ -2067,7 +2067,7 @@ Failure to submit reports or information as deemed necessary by the director to 
 
 <a id="sec-3702.5-b"></a>(b) All revenues from fees and penalties paid by private self-insured employers shall be deposited into the Self-Insurance Plans Fund, which is hereby created for the administration of the private self-insurance program. Any unencumbered balance in subdivision (a) of Item 8350-001-001 of the Budget Act of 1983 shall be transferred to the Self-Insurance Plans Fund. The director shall annually eliminate any unused surplus in the Self-Insurance Plans Fund by reducing certificate fee assessments by an appropriate amount in the subsequent year. Moneys paid into the Self-Insurance Plans Fund for administration of the private self-insured program shall not be used by any other department or agency or for any purpose other than administration of the private self-insurance program. Detailed accountability shall be maintained by the director for any security deposit or other funds held in trust for the Self-Insurer’s Security Fund in the Self-Insurance Plans Fund.
 
-Moneys held by the director shall be invested in the Surplus Money Investment Fund. Interest shall be paid on all moneys transferred to the General Fund in accordance with Section 16310 of the Government Code. The Treasurer’s and Controller’s administrative costs may be charged to the interest earnings upon approval of the director.
+Moneys held by the director shall be invested in the Surplus Money Investment Fund. Interest shall be paid on all moneys transferred to the General Fund in accordance with [Section 16310][GOV 16310] of the Government Code. The Treasurer’s and Controller’s administrative costs may be charged to the interest earnings upon approval of the director.
 
 <p class="history">Amended by Stats. 2012, Ch. 363, Sec. 20.   (SB 863)   Effective January 1, 2013.</p>
 
@@ -2111,7 +2111,7 @@ A certificate of consent to administer claims of self-insured employers may be r
 
 <a id="sec-3702.8-c-1"></a>(1) The special excess workers’ compensation insurance policy shall be issued by an insurer authorized to transact workers’ compensation insurance in this state.
 
-<a id="sec-3702.8-c-2"></a>(2) Each carrier’s special excess workers’ compensation policy shall be approved as to form and substance by the Insurance Commissioner, and rates for special excess workers’ compensation insurance shall be subject to the filing requirements set forth in Section 11735 of the Insurance Code.
+<a id="sec-3702.8-c-2"></a>(2) Each carrier’s special excess workers’ compensation policy shall be approved as to form and substance by the Insurance Commissioner, and rates for special excess workers’ compensation insurance shall be subject to the filing requirements set forth in [Section 11735][INS 11735] of the Insurance Code.
 
 <a id="sec-3702.8-c-3"></a>(3) Each special excess workers’ compensation insurance policy shall be submitted by the employer to the director. The director shall adopt and publish minimum insurer financial rating standards for companies issuing special excess workers’ compensation policies.
 
@@ -2155,7 +2155,7 @@ A certificate of consent to administer claims of self-insured employers may be r
 
 #### [3702.10.](../../../../src/law/us-ca/LAB/3702.10.xml "LAB3702.10.201236322") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3702.10.)
 
-The director, in accordance with Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code, may adopt, amend, and repeal rules and regulations reasonably necessary to carry out the purposes of Section 129 and Article 1 (commencing with Section 3700), Article 2 (commencing with Section 3710), and Article 2.5 (commencing with Section 3740). This authorization includes, but is not limited to, the adoption of regulations to do all of the following:
+The director, in accordance with Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code, may adopt, amend, and repeal rules and regulations reasonably necessary to carry out the purposes of Section 129 and Article 1 (commencing with Section 3700), Article 2 (commencing with Section 3710), and Article 2.5 (commencing with Section 3740). This authorization includes, but is not limited to, the adoption of regulations to do all of the following:
 
 <a id="sec-3702.10-a"></a>(a) Specifying what constitutes ability to self-insure and to pay any compensation which may become due under [Section 3700][LAB 3700].
 
@@ -2175,7 +2175,7 @@ The director, in accordance with Chapter 3.5 (commencing with Section 11340) of 
 
 <a id="sec-3702.10-i"></a>(i) Requiring an amount to be added to each security deposit to secure the cost of administration of claims and to pay all legal costs.
 
-<a id="sec-3702.10-j"></a>(j) Regulating the workers’ compensation self-insurance obligations of self-insurance groups and professional employer organizations, leasing employers as defined in Section 606.5 of the Unemployment Insurance Code, or temporary services employers, as defined in Section 606.5 of the Unemployment Insurance Code, holding certificates of consent to self-insure.
+<a id="sec-3702.10-j"></a>(j) Regulating the workers’ compensation self-insurance obligations of self-insurance groups and professional employer organizations, leasing employers as defined in [Section 606.5][UIC 606.5] of the Unemployment Insurance Code, or temporary services employers, as defined in [Section 606.5][UIC 606.5] of the Unemployment Insurance Code, holding certificates of consent to self-insure.
 
 <p class="history">Amended by Stats. 2012, Ch. 363, Sec. 22.   (SB 863)   Effective January 1, 2013.</p>
 
@@ -2273,7 +2273,7 @@ The appeals board shall allow as a credit to the employer and to the Uninsured E
 
 <a id="sec-3710-a"></a>(a) The Director of Industrial Relations shall enforce the provisions of this article. The director may employ necessary investigators, clerks, and other employees, and make use of the services of any employee of the department whom he may assign to assist him in the enforcement of this article. Prosecutions for criminal violations of this division may be conducted by the appropriate public official of the county in which the offense is committed, by the Attorney General, or by any attorney in the civil service of the Department of Industrial Relations designated by the director for such purpose.
 
-<a id="sec-3710-b"></a>(b) The director, in accordance with the provisions of Chapter 4 (commencing at Section 11370) of Part 1 of Division 3 of Title 2 of the Government Code, may adopt, amend and repeal such rules and regulations as are reasonably necessary for the purpose of enforcing and administering this article and as are not inconsistent with law.
+<a id="sec-3710-b"></a>(b) The director, in accordance with the provisions of Chapter 4 (commencing at [Section 11370][GOV 11370]) of Part 1 of Division 3 of Title 2 of the Government Code, may adopt, amend and repeal such rules and regulations as are reasonably necessary for the purpose of enforcing and administering this article and as are not inconsistent with law.
 
 <a id="sec-3710-c"></a>(c) As used in this article, “director” means the Director of Industrial Relations or the director’s designated agents.
 
@@ -2417,7 +2417,7 @@ Notwithstanding the precise elements of an award of compensation benefits, and n
 
 #### [3716.3.](../../../../src/law/us-ca/LAB/3716.3.xml "LAB3716.3.19907702") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3716.3.)
 
-<a id="sec-3716.3-a"></a>(a) Notwithstanding any other provision of law to the contrary, when the director obtains a judgment against an uninsured employer, the director may, in addition to any other remedies provided by law, enforce the judgment by nonjudicial foreclosure. This enforcement shall not be subject to Chapter 4 (commencing with Section 703.010) of Division 2 of Title 9 of Part 2 of the Code of Civil Procedure relating to claiming exemptions after levy.
+<a id="sec-3716.3-a"></a>(a) Notwithstanding any other provision of law to the contrary, when the director obtains a judgment against an uninsured employer, the director may, in addition to any other remedies provided by law, enforce the judgment by nonjudicial foreclosure. This enforcement shall not be subject to Chapter 4 (commencing with [Section 703.010][CCP 703.010]) of Division 2 of Title 9 of Part 2 of the Code of Civil Procedure relating to claiming exemptions after levy.
 
 <a id="sec-3716.3-b"></a>(b) To enforce the judgment by nonjudicial foreclosure, the director shall record with the county recorder of any county in which real property of the parties against whom the judgment is taken is located, a certified copy of the judgment together with the director’s notice of intent to foreclose. The notice of intent to foreclose shall set forth all of the following:
 
@@ -2431,13 +2431,13 @@ Notwithstanding the precise elements of an award of compensation benefits, and n
 
 <a id="sec-3716.3-b-3-B"></a>(B) All of the owners of the real property which is subject to the foreclosure at their last address as shown on the latest equalized assessment roll.
 
-<a id="sec-3716.3-c"></a>(c) Upon the expiration of 20 days following recording of the judgment and notice of intent to foreclose, the trustee may proceed to sell the real property. Any sale by the trustee shall be conducted in accordance with Article 1 (commencing with Section 2920) of Chapter 2 of Title 14 of Part 4 of Division 3 of the Civil Code applicable to the exercise of powers of sale of property under powers created by mortgages and deeds of trust.
+<a id="sec-3716.3-c"></a>(c) Upon the expiration of 20 days following recording of the judgment and notice of intent to foreclose, the trustee may proceed to sell the real property. Any sale by the trustee shall be conducted in accordance with Article 1 (commencing with [Section 2920][CIV 2920]) of Chapter 2 of Title 14 of Part 4 of Division 3 of the Civil Code applicable to the exercise of powers of sale of property under powers created by mortgages and deeds of trust.
 
 <a id="sec-3716.3-d"></a>(d) The director may authorize any person, including an attorney, corporation, or other business entity, to act as trustee pursuant to subdivision (b).
 
 <a id="sec-3716.3-e"></a>(e) Except as provided in subdivision (f), this section shall apply to all judgments which the director has obtained or may obtain pursuant to [Section 3717][LAB 3717], 3726, or 5806.
 
-<a id="sec-3716.3-f"></a>(f) This section shall not apply to the principal residence of an employer if the appeals board finds that the employer, on the date of injury, employed 10 or fewer employees. An employer seeking this exemption shall provide proof of payment of tax withholding required pursuant to Division 6 (commencing with Section 13000) of the Unemployment Insurance Code, to assist in determining the number of employees on the date of injury.
+<a id="sec-3716.3-f"></a>(f) This section shall not apply to the principal residence of an employer if the appeals board finds that the employer, on the date of injury, employed 10 or fewer employees. An employer seeking this exemption shall provide proof of payment of tax withholding required pursuant to Division 6 (commencing with [Section 13000][UIC 13000]) of the Unemployment Insurance Code, to assist in determining the number of employees on the date of injury.
 
 <p class="history">Added by Stats. 1990, Ch. 770, Sec. 2.   Applicable retroactively as prescribed by Sec. 4 of Ch. 770.</p>
 
@@ -2467,7 +2467,7 @@ In the payment of workers’ compensation benefits from the Uninsured Employers 
 
 <a id="sec-3717-a"></a>(a) A findings and award that is the subject of a demand on the Uninsured Employers Fund or an approved compromise and release or stipulated findings and award entered into by the director pursuant to [subdivision (e) of Section 3715][LAB 3715(e)], or a decision and order of the rehabilitation unit of the Division of Workers’ Compensation, that has become final, shall constitute a liquidated claim for damages against an employer in the amount so ascertained and fixed by the appeals board, and the appeals board shall certify the same to the director who may institute a civil action against the employer in the name of the director, as administrator of the Uninsured Employers Fund, for the collection of the award, or may obtain a judgment against the employer pursuant to [Section 5806][LAB 5806]. In the event that the appeals board finds that a corporation is the employer of an injured employee, and that the corporation has not secured the payment of compensation as required by this chapter, the following persons shall be jointly and severally liable with the corporation to the director in the action:
 
-<a id="sec-3717-a-1"></a>(1) All persons who are a parent, as defined in Section 175 of the Corporations Code, of the corporation.
+<a id="sec-3717-a-1"></a>(1) All persons who are a parent, as defined in [Section 175][CORP 175] of the Corporations Code, of the corporation.
 
 <a id="sec-3717-a-2"></a>(2) All persons who are substantial shareholders, as defined in subdivision (b), of the corporation or its parent. In the action it shall be sufficient for plaintiff to set forth a copy of the findings and award of the appeals board relative to the claims as certified by the appeals board to the director and to state that there is due to plaintiff on account of the finding and award of the appeals board a specified sum which plaintiff claims with interest. The director shall be further entitled to costs and reasonable attorney fees, and to his or her investigation and litigation expenses for the appeals board proceedings, and a reasonable attorney fee for litigating the appeals board proceedings. A certified copy of the findings and award in the claim shall be attached to the complaint. The contents of the findings and award shall be deemed proved. The answer or demurrer to the complaint shall be filed within 10 days, the reply or demurrer to the answer within 20 days, and the demurrer to the reply within 30 days after the return day of the summons or service by publication. All motions and demurrers shall be submitted to the court within 10 days after they are filed. At the time the civil action filed pursuant to this section is at issue, it shall be placed at the head of the trial docket and shall be first in order for trial.
 
@@ -2479,11 +2479,11 @@ Nothing in this chapter shall be construed to preclude informal adjustment by th
 
 <a id="sec-3717-d"></a>(d) For purposes of this section, “corporation” shall not include:
 
-<a id="sec-3717-d-1"></a>(1) Any corporation which is the issuer of any security which is exempted by Section 25101 of the Corporations Code from Section 25130 of the Corporations Code.
+<a id="sec-3717-d-1"></a>(1) Any corporation which is the issuer of any security which is exempted by [Section 25101][CORP 25101] of the Corporations Code from [Section 25130][CORP 25130] of the Corporations Code.
 
-<a id="sec-3717-d-2"></a>(2) Any corporation which is the issuer of any security exempted by subdivision (c), (d), or (i) of Section 25100 of the Corporations Code from Sections 25110, 25120, and 25130 of the Corporations Code.
+<a id="sec-3717-d-2"></a>(2) Any corporation which is the issuer of any security exempted by subdivision (c), (d), or (i) of [Section 25100][CORP 25100] of the Corporations Code from Sections 25110, 25120, and 25130 of the Corporations Code.
 
-<a id="sec-3717-d-3"></a>(3) Any corporation which is the issuer of any security which has qualified either by coordination, as provided by Section 25111 of the Corporations Code, or by notification, as provided by Section 25112 of the Corporations Code.
+<a id="sec-3717-d-3"></a>(3) Any corporation which is the issuer of any security which has qualified either by coordination, as provided by [Section 25111][CORP 25111] of the Corporations Code, or by notification, as provided by [Section 25112][CORP 25112] of the Corporations Code.
 
 <p class="history">Amended by Stats. 1994, Ch. 146, Sec. 148.   Effective January 1, 1995.</p>
 
@@ -2655,9 +2655,9 @@ The director may withdraw a stop order or a penalty assessment order where inves
 
 #### [3728.](../../../../src/law/us-ca/LAB/3728.xml "LAB3728.200322830") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3728.)
 
-<a id="sec-3728-a"></a>(a) The director may draw from the State Treasury out of the Uninsured Employers Benefits Trust Fund for the purposes of Sections 3716 and 3716.1, without at the time presenting vouchers and itemized statements, a sum not to exceed in the aggregate the level provided for pursuant to Section 16400 of the Government Code, to be used as a cash revolving fund. The revolving fund shall be deposited in any banks and under any conditions as the Department of General Services determines. The Controller shall draw his or her warrants in favor of the Director of Industrial Relations for the amounts so withdrawn and the Treasurer shall pay these warrants.
+<a id="sec-3728-a"></a>(a) The director may draw from the State Treasury out of the Uninsured Employers Benefits Trust Fund for the purposes of Sections 3716 and 3716.1, without at the time presenting vouchers and itemized statements, a sum not to exceed in the aggregate the level provided for pursuant to [Section 16400][GOV 16400] of the Government Code, to be used as a cash revolving fund. The revolving fund shall be deposited in any banks and under any conditions as the Department of General Services determines. The Controller shall draw his or her warrants in favor of the Director of Industrial Relations for the amounts so withdrawn and the Treasurer shall pay these warrants.
 
-<a id="sec-3728-b"></a>(b) Expenditures made from the revolving fund in payment of claims for compensation due from the Uninsured Employers Benefits Trust Fund and from the Workers’ Compensation Administration Revolving Fund for administrative and adjusting services rendered are exempted from the operation of Section 925.6 of the Government Code. Reimbursement of the revolving fund from the Uninsured Employers Benefits Trust Fund or the Workers’ Compensation Administration Revolving Fund for expenditures shall be made upon presentation to the Controller of an abstract or statement of the expenditures. The abstract or statement shall be in any form as the Controller requires.
+<a id="sec-3728-b"></a>(b) Expenditures made from the revolving fund in payment of claims for compensation due from the Uninsured Employers Benefits Trust Fund and from the Workers’ Compensation Administration Revolving Fund for administrative and adjusting services rendered are exempted from the operation of [Section 925.6][GOV 925.6] of the Government Code. Reimbursement of the revolving fund from the Uninsured Employers Benefits Trust Fund or the Workers’ Compensation Administration Revolving Fund for expenditures shall be made upon presentation to the Controller of an abstract or statement of the expenditures. The abstract or statement shall be in any form as the Controller requires.
 
 <p class="history">Amended by Stats. 2003, Ch. 228, Sec. 30.   Effective August 11, 2003.</p>
 
@@ -2731,7 +2731,7 @@ Any stop order or penalty assessment order may be personally served upon the emp
 
 #### [3740.](../../../../src/law/us-ca/LAB/3740.xml "LAB3740.1986112815") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3740.)
 
-It is the intent of the Legislature in enacting this article and Article 1 (commencing with [Section 3700][LAB 3700]) to provide for the continuation of workers’ compensation benefits delayed due to the failure of a private self-insured employer to meet its compensation obligations when the employers’ security deposit is either inadequate or not immediately accessible for the payment of benefits. With respect to the continued liability of a surety for claims that arose under a bond after termination of that bond and to a surety’s liability for the cost of administration of claims, it is the intent of the Legislature to clarify existing law. The Legislature finds and declares that the establishment of the Self-Insurers’ Security Fund is a necessary component of a complete system of workers’ compensation, required by Section 4 of Article XIV of the California Constitution, to have adequate provisions for the comfort, health and safety, and general welfare of any and all workers and their dependents to the extent of relieving the consequences of any industrial injury or death, and full provision for securing the payment of compensation.
+It is the intent of the Legislature in enacting this article and Article 1 (commencing with [Section 3700][LAB 3700]) to provide for the continuation of workers’ compensation benefits delayed due to the failure of a private self-insured employer to meet its compensation obligations when the employers’ security deposit is either inadequate or not immediately accessible for the payment of benefits. With respect to the continued liability of a surety for claims that arose under a bond after termination of that bond and to a surety’s liability for the cost of administration of claims, it is the intent of the Legislature to clarify existing law. The Legislature finds and declares that the establishment of the Self-Insurers’ Security Fund is a necessary component of a complete system of workers’ compensation, required by [Section 4][CONS XIV-4] of Article XIV of the California Constitution, to have adequate provisions for the comfort, health and safety, and general welfare of any and all workers and their dependents to the extent of relieving the consequences of any industrial injury or death, and full provision for securing the payment of compensation.
 
 <p class="history">Amended by Stats. 1986, Ch. 1128, Sec. 15.   Effective September 25, 1986.</p>
 
@@ -2759,7 +2759,7 @@ As used in this article:
 
 #### [3742.](../../../../src/law/us-ca/LAB/3742.xml "LAB3742.201236323") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3742.)
 
-<a id="sec-3742-a"></a>(a) The Self-Insurers’ Security Fund shall be established as a Nonprofit Mutual Benefit Corporation pursuant to Part 3 (commencing with Section 7110) of Division 2 of Title 1 of the Corporations Code and this article. If any provision of the Nonprofit Mutual Benefit Corporation Law conflicts with any provision of this article, the provisions of this article shall apply. Each private self-insurer shall participate as a member in the fund, unless its liabilities have been turned over to the fund pursuant to [Section 3701.5][LAB 3701.5], at which time its membership in the fund is relinquished.
+<a id="sec-3742-a"></a>(a) The Self-Insurers’ Security Fund shall be established as a Nonprofit Mutual Benefit Corporation pursuant to Part 3 (commencing with [Section 7110][CORP 7110]) of Division 2 of Title 1 of the Corporations Code and this article. If any provision of the Nonprofit Mutual Benefit Corporation Law conflicts with any provision of this article, the provisions of this article shall apply. Each private self-insurer shall participate as a member in the fund, unless its liabilities have been turned over to the fund pursuant to [Section 3701.5][LAB 3701.5], at which time its membership in the fund is relinquished.
 
 <a id="sec-3742-b"></a>(b) The fund shall be governed by a board of trustees with no more than eight members, as established by the bylaws of the Self-Insurers’ Security Fund. The director shall hold ex officio status, with full powers equal to those of a trustee, except that the director shall not have a vote. The director, or a delegate authorized in writing to act as the director’s representative on the board of trustees, shall carry out exclusively the responsibilities set forth in Division 1 (commencing with [Section 50][LAB 50]) through Division 4 (commencing with [Section 3200][LAB 3200]) and shall not have the obligations of a trustee under the Nonprofit Mutual Benefit Corporation Law. The fund shall adopt bylaws to segregate the director from all matters that may involve fund litigation against the department or fund participation in legal proceedings before the director. Although not voting, the director or a delegate authorized in writing to represent the director, shall be counted toward a quorum of trustees. The remaining trustees shall be representatives of private self-insurers. The self-insurer trustees shall be elected by the members of the fund, each member having one vote. Trustees shall be elected to four-year terms, and shall serve until their successors are elected and assume office pursuant to the bylaws of the fund.
 
@@ -2887,7 +2887,7 @@ The person entitled to compensation may, irrespective of any insurance or other 
 
 #### [3754.](../../../../src/law/us-ca/LAB/3754.xml "LAB3754.20128682") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3754.)
 
-Except as provided in paragraph (12) of subdivision (f) of Section 1202.4 of the Penal Code, payment, in whole or in part, of compensation by either the employer or the insurer shall, to the extent thereof, be a bar to recovery against each of them of the amount so paid.
+Except as provided in [paragraph (12) of subdivision (f) of Section 1202.4][PEN 1202.4(f)(12)] of the Penal Code, payment, in whole or in part, of compensation by either the employer or the insurer shall, to the extent thereof, be a bar to recovery against each of them of the amount so paid.
 
 <p class="history">Amended by Stats. 2012, Ch. 868, Sec. 2.   (SB 1177)   Effective January 1, 2013.</p>
 
@@ -2969,9 +2969,9 @@ Every employer who is insured against any liability imposed by this division sha
 
 <a id="sec-3762-a"></a>(a) Except as provided in subdivisions (b) and (c), the insurer shall discuss all elements of the claim file that affect the employer’s premium with the employer, and shall supply copies of the documents that affect the premium at the employer’s expense during reasonable business hours.
 
-<a id="sec-3762-b"></a>(b) The right provided by this section shall not extend to any document that the insurer is prohibited from disclosing to the employer under the attorney-client privilege, any other applicable privilege, or statutory prohibition upon disclosure, or under Section 1877.4 of the Insurance Code.
+<a id="sec-3762-b"></a>(b) The right provided by this section shall not extend to any document that the insurer is prohibited from disclosing to the employer under the attorney-client privilege, any other applicable privilege, or statutory prohibition upon disclosure, or under [Section 1877.4][INS 1877.4] of the Insurance Code.
 
-<a id="sec-3762-c"></a>(c) An insurer, third-party administrator retained by a self-insured employer pursuant to [Section 3702.1][LAB 3702.1] to administer the employer’s workers’ compensation claims, and those employees and agents specified by a self-insured employer to administer the employer’s workers’ compensation claims, are prohibited from disclosing or causing to be disclosed to an employer, any medical information, as defined in Section 56.05 of the Civil Code, about an employee who has filed a workers’ compensation claim, except as follows:
+<a id="sec-3762-c"></a>(c) An insurer, third-party administrator retained by a self-insured employer pursuant to [Section 3702.1][LAB 3702.1] to administer the employer’s workers’ compensation claims, and those employees and agents specified by a self-insured employer to administer the employer’s workers’ compensation claims, are prohibited from disclosing or causing to be disclosed to an employer, any medical information, as defined in [Section 56.05][CIV 56.05] of the Civil Code, about an employee who has filed a workers’ compensation claim, except as follows:
 
 <a id="sec-3762-c-1"></a>(1) Medical information limited to the diagnosis of the mental or physical condition for which workers’ compensation is claimed and the treatment provided for this condition.
 
@@ -2989,7 +2989,7 @@ Every employer who is insured against any liability imposed by this division sha
 
 #### [3800.](../../../../src/law/us-ca/LAB/3800.xml "LAB3800.19999828") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3800.)
 
-<a id="sec-3800-a"></a>(a) Every county or city which requires the issuance of a permit as a condition precedent to the construction, alteration, improvement, demolition, or repair of any building or structure shall require that each applicant for the permit sign a declaration under penalty of perjury verifying workers’ compensation coverage or exemption from coverage, as required by Section 19825 of the Health and Safety Code.
+<a id="sec-3800-a"></a>(a) Every county or city which requires the issuance of a permit as a condition precedent to the construction, alteration, improvement, demolition, or repair of any building or structure shall require that each applicant for the permit sign a declaration under penalty of perjury verifying workers’ compensation coverage or exemption from coverage, as required by [Section 19825][HSC 19825] of the Health and Safety Code.
 
 <a id="sec-3800-b"></a>(b) At the time of permit issuance, contractors shall show their valid workers’ compensation insurance certificate, or the city or county may verify the workers’ compensation coverage by electronic means.
 
@@ -3013,7 +3013,7 @@ Every employer who is insured against any liability imposed by this division sha
 
 <a id="sec-3820-b-2"></a>(2) Present or cause to be presented any knowingly false or fraudulent written or oral material statement in support of, or in opposition to, any claim for compensation for the purpose of obtaining or denying any compensation, as defined in [Section 3207][LAB 3207].
 
-<a id="sec-3820-b-3"></a>(3) Knowingly solicit, receive, offer, pay, or accept any rebate, refund, commission, preference, patronage, dividend, discount, or other consideration, whether in the form of money or otherwise, as compensation or inducement for soliciting or referring clients or patients to obtain services or benefits pursuant to Division 4 (commencing with [Section 3200][LAB 3200]) unless the payment or receipt of consideration for services other than the referral of clients or patients is lawful pursuant to Section 650 of the Business and Professions Code or expressly permitted by the Rules of Professional Conduct of the State Bar.
+<a id="sec-3820-b-3"></a>(3) Knowingly solicit, receive, offer, pay, or accept any rebate, refund, commission, preference, patronage, dividend, discount, or other consideration, whether in the form of money or otherwise, as compensation or inducement for soliciting or referring clients or patients to obtain services or benefits pursuant to Division 4 (commencing with [Section 3200][LAB 3200]) unless the payment or receipt of consideration for services other than the referral of clients or patients is lawful pursuant to [Section 650][BPC 650] of the Business and Professions Code or expressly permitted by the Rules of Professional Conduct of the State Bar.
 
 <a id="sec-3820-b-4"></a>(4) Knowingly operate or participate in a service that, for profit, refers or recommends clients or patients to obtain medical or medical-legal services or benefits pursuant to Division 4 (commencing with [Section 3200][LAB 3200]).
 
@@ -3023,13 +3023,13 @@ Every employer who is insured against any liability imposed by this division sha
 
 <a id="sec-3820-d"></a>(d) Any person who violates any provision of this section shall be subject, in addition to any other penalties that may be prescribed by law, to a civil penalty of not less than four thousand dollars (\$4,000) nor more than ten thousand dollars (\$10,000), plus an assessment of not more than three times the amount of the medical treatment expenses paid pursuant to Article 2 (commencing with [Section 4600][LAB 4600]) and medical-legal expenses paid pursuant to Article 2.5 (commencing with [Section 4620][LAB 4620]) for each claim for compensation submitted in violation of this section.
 
-<a id="sec-3820-e"></a>(e) Any person who violates subdivision (b) and who has a prior felony conviction of an offense set forth in Section 1871.1 or 1871.4 of the Insurance Code, or in Section 549 of the Penal Code, shall be subject, in addition to the penalties set forth in subdivision (d), to a civil penalty of four thousand dollars (\$4,000) for each item or service with respect to which a violation of subdivision (b) occurred.
+<a id="sec-3820-e"></a>(e) Any person who violates subdivision (b) and who has a prior felony conviction of an offense set forth in [Section 1871.1][INS 1871.1] or 1871.4 of the Insurance Code, or in [Section 549][PEN 549] of the Penal Code, shall be subject, in addition to the penalties set forth in subdivision (d), to a civil penalty of four thousand dollars (\$4,000) for each item or service with respect to which a violation of subdivision (b) occurred.
 
 <a id="sec-3820-f"></a>(f) The penalties provided for in subdivisions (d) and (e) shall be assessed and recovered in a civil action brought in the name of the people of the State of California by any district attorney.
 
 <a id="sec-3820-g"></a>(g) In assessing the amount of the civil penalty the court shall consider any one or more of the relevant circumstances presented by any of the parties to the case, including, but not limited to, the following: the nature and seriousness of the misconduct, the number of violations, the persistence of the misconduct, the length of time over which the misconduct occurred, the willfulness of the defendant’s misconduct, and the defendant’s assets, liabilities, and net worth.
 
-<a id="sec-3820-h"></a>(h) All penalties collected pursuant to this section shall be paid to the Workers’ Compensation Fraud Account in the Insurance Fund pursuant to Section 1872.83 of the Insurance Code. All costs incurred by district attorneys in carrying out this article shall be funded from the Workers’ Compensation Fraud Account. It is the intent of the Legislature that the program instituted by this article be supported entirely from funds produced by moneys deposited into the Workers’ Compensation Fraud Account from the imposition of civil money penalties for workers’ compensation fraud collected pursuant to this section. All moneys claimed by district attorneys as costs of carrying out this article shall be paid pursuant to a determination by the Fraud Assessment Commission established by Section 1872.83 of the Insurance Code and on appropriation by the Legislature.
+<a id="sec-3820-h"></a>(h) All penalties collected pursuant to this section shall be paid to the Workers’ Compensation Fraud Account in the Insurance Fund pursuant to [Section 1872.83][INS 1872.83] of the Insurance Code. All costs incurred by district attorneys in carrying out this article shall be funded from the Workers’ Compensation Fraud Account. It is the intent of the Legislature that the program instituted by this article be supported entirely from funds produced by moneys deposited into the Workers’ Compensation Fraud Account from the imposition of civil money penalties for workers’ compensation fraud collected pursuant to this section. All moneys claimed by district attorneys as costs of carrying out this article shall be paid pursuant to a determination by the Fraud Assessment Commission established by [Section 1872.83][INS 1872.83] of the Insurance Code and on appropriation by the Legislature.
 
 <p class="history">Amended by Stats. 2002, Ch. 6, Sec. 49.   Effective January 1, 2003.</p>
 
@@ -3037,7 +3037,7 @@ Every employer who is insured against any liability imposed by this division sha
 
 #### [3822.](../../../../src/law/us-ca/LAB/3822.xml "LAB3822.2002650") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3822.)
 
-The administrative director shall, on an annual basis, provide to every employer, claims adjuster, third party administrator, physician, and attorney who participates in the workers’ compensation system, a notice that warns the recipient against committing workers’ compensation fraud. The notice shall specify the penalties that are applied for committing workers’ compensation fraud. The Fraud Assessment Commission, established by Section 1872.83 of the Insurance Code, shall provide the administrative director with all funds necessary to carry out this section.
+The administrative director shall, on an annual basis, provide to every employer, claims adjuster, third party administrator, physician, and attorney who participates in the workers’ compensation system, a notice that warns the recipient against committing workers’ compensation fraud. The notice shall specify the penalties that are applied for committing workers’ compensation fraud. The Fraud Assessment Commission, established by [Section 1872.83][INS 1872.83] of the Insurance Code, shall provide the administrative director with all funds necessary to carry out this section.
 
 <p class="history">Added by Stats. 2002, Ch. 6, Sec. 50.   Effective January 1, 2003.</p>
 
@@ -3085,9 +3085,9 @@ The death of the employee or of any other person, does not abate any right of ac
 
 ### [3852.](../../../../src/law/us-ca/LAB/3852.xml "LAB3852.20257631") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3852.)
 
-<a id="sec-3852-a"></a>(a) The claim of an employee, including, but not limited to, any peace officer or firefighter, for compensation does not affect their claim or right of action for all damages proximately resulting from the injury or death against any person other than the employer. Except as provided in subdivision (b), an employer who pays, or becomes obligated to pay compensation, or who pays, or becomes obligated to pay salary in lieu of compensation, or who pays or becomes obligated to pay an amount to the Department of Industrial Relations pursuant to [Section 4706.5][LAB 4706.5], may likewise make a claim or bring an action against the third person. In the latter event the employer may recover in the same suit, in addition to the total amount of compensation, damages for which they were liable including all salary, wage, pension, or other emolument paid to the employee or to their dependents. The respective rights against the third person of the heirs of an employee claiming under Section 377.60 of the Code of Civil Procedure, and an employer claiming pursuant to this section, shall be determined by the court.
+<a id="sec-3852-a"></a>(a) The claim of an employee, including, but not limited to, any peace officer or firefighter, for compensation does not affect their claim or right of action for all damages proximately resulting from the injury or death against any person other than the employer. Except as provided in subdivision (b), an employer who pays, or becomes obligated to pay compensation, or who pays, or becomes obligated to pay salary in lieu of compensation, or who pays or becomes obligated to pay an amount to the Department of Industrial Relations pursuant to [Section 4706.5][LAB 4706.5], may likewise make a claim or bring an action against the third person. In the latter event the employer may recover in the same suit, in addition to the total amount of compensation, damages for which they were liable including all salary, wage, pension, or other emolument paid to the employee or to their dependents. The respective rights against the third person of the heirs of an employee claiming under [Section 377.60][CCP 377.60] of the Code of Civil Procedure, and an employer claiming pursuant to this section, shall be determined by the court.
 
-<a id="sec-3852-b"></a><a id="sec-3852-b-1"></a>(b) (1) This subdivision applies only to an employee who is a peace officer, as defined in Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, or a firefighter who is employed by any of the following:
+<a id="sec-3852-b"></a><a id="sec-3852-b-1"></a>(b) (1) This subdivision applies only to an employee who is a peace officer, as defined in Chapter 4.5 (commencing with [Section 830][PEN 830]) of Title 3 of Part 2 of the Penal Code, or a firefighter who is employed by any of the following:
 
 <a id="sec-3852-b-1-A"></a>(A) A city.
 
@@ -3187,7 +3187,7 @@ The court shall, upon further application at any time before the judgment is sat
 
 <a id="sec-3860-a"></a><a id="sec-3860-a-1"></a>(a) (1) Except as provided in paragraph (2), a release or settlement under this chapter, with or without suit, is not valid or binding as to any party thereto without notice to both the employer and the employee, with opportunity to the employer to recover the amount of compensation the employer has paid or become obligated to pay and any special damages to which the employer may be entitled under [Section 3852][LAB 3852], and opportunity to the employee to recover all damages the employee has suffered and with provision for determination of expenses and attorney’s fees as herein provided.
 
-<a id="sec-3860-a-2"></a>(2) If the employee is a peace officer, as defined in Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, or a firefighter, a release or settlement, with or without suit, subject to subdivision (b) of Section 3852, is not valid or binding unless it provides that the employer shall not receive more than one-third of the third-party insurance limits.
+<a id="sec-3860-a-2"></a>(2) If the employee is a peace officer, as defined in Chapter 4.5 (commencing with [Section 830][PEN 830]) of Title 3 of Part 2 of the Penal Code, or a firefighter, a release or settlement, with or without suit, subject to subdivision (b) of Section 3852, is not valid or binding unless it provides that the employer shall not receive more than one-third of the third-party insurance limits.
 
 <a id="sec-3860-b"></a><a id="sec-3860-b-1"></a>(b) (1) Except as provided in paragraph (2) and [Section 3859][LAB 3859], the entire amount of the settlement, with or without suit, is subject to the employer’s full claim for reimbursement for compensation the employer has paid or become obligated to pay and any special damages to which the employer may be entitled under [Section 3852][LAB 3852], together with expenses and attorney’s fees, if any, subject to the limitations in this section set forth.
 
@@ -3471,7 +3471,7 @@ The treating physician primarily responsible for managing the care of the injure
 
 <a id="sec-4062.4-b-2"></a>(2) This subdivision does not limit a party’s right to submit relevant information to a qualified medical evaluator pursuant to [Section 4062.3][LAB 4062.3].
 
-<a id="sec-4062.4-c"></a>(c) The Division of Workers’ Compensation, acting in accordance with the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), shall adopt regulations to implement this chapter with an effective date of no later than January 1, 2027.
+<a id="sec-4062.4-c"></a>(c) The Division of Workers’ Compensation, acting in accordance with the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), shall adopt regulations to implement this chapter with an effective date of no later than January 1, 2027.
 
 <p class="history">Added by Stats. 2025, Ch. 298, Sec. 1.   (AB 1293)   Effective January 1, 2026.</p>
 
@@ -4083,6 +4083,57 @@ The provisions of this chapter providing for the payment of workers’ compensat
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 17200]: ../../BPC/division-7/part-2.md#sec-17200
+[BPC 19612.9(b)]: ../../BPC/division-8/chapter-4.md#sec-19612.9-b
+[BPC 2914]: ../../BPC/division-2/chapter-6.6.md#sec-2914
+[BPC 4925]: ../../BPC/division-2/chapter-12.md#sec-4925
+[BPC 4996]: ../../BPC/division-2/chapter-14.md#sec-4996
+[BPC 650]: ../../BPC/division-2/chapter-1.md#sec-650
+[BPC 7000]: ../../BPC/division-3/chapter-9.md#sec-7000
+[CCP 377.60]: ../../CCP/part-2/title-3.md#sec-377.60
+[CCP 703.010]: ../../CCP/part-2/title-9.md#sec-703.010
+[CIV 1633.1]: ../../CIV/division-3/part-2.md#sec-1633.1
+[CIV 2920]: ../../CIV/division-3/part-4/title-14/chapter-2.md#sec-2920
+[CIV 56.05]: ../../CIV/division-1/part-2.6.md#sec-56.05
+[CONS XIV-4]: ../../CONS/article-xiv/README.md#sec-XIV-4
+[CORP 12200]: ../../CORP/title-1/division-3.md#sec-12200
+[CORP 13401]: ../../CORP/title-1/division-3.md#sec-13401
+[CORP 175]: ../../CORP/title-1/division-1.md#sec-175
+[CORP 25100]: ../../CORP/title-4/division-1.md#sec-25100
+[CORP 25101]: ../../CORP/title-4/division-1.md#sec-25101
+[CORP 25111]: ../../CORP/title-4/division-1.md#sec-25111
+[CORP 25112]: ../../CORP/title-4/division-1.md#sec-25112
+[CORP 25130]: ../../CORP/title-4/division-1.md#sec-25130
+[CORP 7110]: ../../CORP/title-1/division-2/part-3.md#sec-7110
+[EDC 52301]: ../../EDC/title-2/division-4/part-28/chapter-9.md#sec-52301
+[EVID 783]: ../../EVID/division-6/chapter-6.md#sec-783
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
+[GOV 11370]: ../../GOV/title-2/division-3/part-1/chapter-4.md#sec-11370
+[GOV 16.5]: ../../GOV/general-provisions/README.md#sec-16.5
+[GOV 16310]: ../../GOV/title-2/division-4/part-2.md#sec-16310
+[GOV 16400]: ../../GOV/title-2/division-4/part-2.md#sec-16400
+[GOV 19886]: ../../GOV/title-2/division-5/part-2.6.md#sec-19886
+[GOV 3517.5]: ../../GOV/title-1/division-4/chapter-10.3.md#sec-3517.5
+[GOV 50920]: ../../GOV/title-5/division-1/part-1/chapter-4.md#sec-50920
+[GOV 8610]: ../../GOV/title-2/division-1/chapter-7.md#sec-8610
+[GOV 925.6]: ../../GOV/title-1/division-3.6.md#sec-925.6
+[GOV 9795]: ../../GOV/title-2/division-2.md#sec-9795
+[HSC 11007]: ../../HSC/division-10/chapter-1.md#sec-11007
+[HSC 13155]: ../../HSC/division-12/part-2.md#sec-13155
+[HSC 1799.107]: ../../HSC/division-2.5/chapter-9.md#sec-1799.107
+[HSC 19825]: ../../HSC/division-13/part-3.md#sec-19825
+[HSC 50087]: ../../HSC/division-31/part-1.md#sec-50087
+[HSC 50692(a)]: ../../HSC/division-31/part-2/chapter-7.5.md#sec-50692-a
+[INS 11663]: ../../INS/division-2/part-3.md#sec-11663
+[INS 11730(c)]: ../../INS/division-2/part-3.md#sec-11730-c
+[INS 11732]: ../../INS/division-2/part-3.md#sec-11732
+[INS 11735]: ../../INS/division-2/part-3.md#sec-11735
+[INS 11750]: ../../INS/division-2/part-3.md#sec-11750
+[INS 1871.1]: ../../INS/division-1/part-2/chapter-12.md#sec-1871.1
+[INS 1871.4]: ../../INS/division-1/part-2/chapter-12.md#sec-1871.4
+[INS 1872.83]: ../../INS/division-1/part-2/chapter-12.md#sec-1872.83
+[INS 1877.4]: ../../INS/division-1/part-2/chapter-12.md#sec-1877.4
+[INS 750]: ../../INS/division-1/part-2/chapter-1/article-5.md#sec-750
 [LAB 132a]: ../division-1/chapter-5.md#sec-132a
 [LAB 138.4]: ../division-1/chapter-5.md#sec-138.4
 [LAB 139.2]: ../division-1/chapter-5.md#sec-139.2
@@ -4219,3 +4270,29 @@ The provisions of this chapter providing for the payment of workers’ compensat
 [LAB 6300]: ../division-5/part-1.md#sec-6300
 [LAB 6401.7]: ../division-5/part-1.md#sec-6401.7
 [LAB 6409.1]: ../division-5/part-1.md#sec-6409.1
+[PEN 11417]: ../../PEN/part-4/title-1.md#sec-11417
+[PEN 1202.4(f)(12)]: ../../PEN/part-2/title-8.md#sec-1202.4-f-12
+[PEN 17(b)]: ../../PEN/preliminary-provisions/README.md#sec-17-b
+[PEN 549]: ../../PEN/part-1/title-13.md#sec-549
+[PEN 550]: ../../PEN/part-1/title-13.md#sec-550
+[PEN 830]: ../../PEN/part-2/title-3.md#sec-830
+[PEN 830.1]: ../../PEN/part-2/title-3.md#sec-830.1
+[PEN 830.1(b)]: ../../PEN/part-2/title-3.md#sec-830.1-b
+[PEN 830.2]: ../../PEN/part-2/title-3.md#sec-830.2
+[PEN 830.32(a)]: ../../PEN/part-2/title-3.md#sec-830.32-a
+[PEN 830.37]: ../../PEN/part-2/title-3.md#sec-830.37
+[PEN 830.37(b)]: ../../PEN/part-2/title-3.md#sec-830.37-b
+[PEN 830.38]: ../../PEN/part-2/title-3.md#sec-830.38
+[PEN 830.39(a)]: ../../PEN/part-2/title-3.md#sec-830.39-a
+[PEN 830.5]: ../../PEN/part-2/title-3.md#sec-830.5
+[PEN 832.6(a)(4)]: ../../PEN/part-2/title-3.md#sec-832.6-a-4
+[PRC 14302]: ../../PRC/division-12/chapter-3.md#sec-14302
+[PRC 4153]: ../../PRC/division-4/part-2.md#sec-4153
+[UIC 13000]: ../../UIC/division-6/chapter-1.md#sec-13000
+[UIC 2708]: ../../UIC/division-1/part-2.md#sec-2708
+[UIC 606.5]: ../../UIC/division-1/part-1/chapter-3.md#sec-606.5
+[VEH 2250.1(a)]: ../../VEH/division-2/chapter-2.md#sec-2250.1-a
+[WIC 12300]: ../../WIC/division-9/part-3/chapter-3.md#sec-12300
+[WIC 12302.2]: ../../WIC/division-9/part-3/chapter-3.md#sec-12302.2
+[WIC 4100]: ../../WIC/division-4/part-2.md#sec-4100
+[WIC 725(a)]: ../../WIC/division-2/part-1/chapter-2/article-18.md#sec-725-a

@@ -41,7 +41,7 @@ As used in this article: (a) “Wages” includes all amounts for labor performe
 
 <a id="sec-200.3-a-2"></a>(2) Has substantially the same owners or managers that control the labor relations as the judgment debtor.
 
-<a id="sec-200.3-a-3"></a>(3) Employs as a managing agent any person who directly controlled the wages, hours, or working conditions of the affected workforce of the judgment debtor. The term managing agent has the same meaning as in subdivision (b) of Section 3294 of the Civil Code.
+<a id="sec-200.3-a-3"></a>(3) Employs as a managing agent any person who directly controlled the wages, hours, or working conditions of the affected workforce of the judgment debtor. The term managing agent has the same meaning as in [subdivision (b) of Section 3294][CIV 3294(b)] of the Civil Code.
 
 <a id="sec-200.3-a-4"></a>(4) Operates a business in the same industry and the business has an owner, partner, officer, or director who is an immediate family member of any owner, partner, officer, or director of the judgment debtor.
 
@@ -53,7 +53,7 @@ As used in this article: (a) “Wages” includes all amounts for labor performe
 
 #### [200.5.](../../../../src/law/us-ca/LAB/200.5.xml "LAB200.5.20116553") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=200.5.)
 
-<a id="sec-200.5-a"></a>(a) Notwithstanding any provision of this code or Section 340 of the Code of Civil Procedure, to collect a civil penalty, fee, or penalty fee under this division, the Division of Labor Standards Enforcement shall commence an action within three years from the date the penalty or fee became final. Upon commencement of an action, the clerk of the superior court shall enter judgment immediately in conformity therewith.
+<a id="sec-200.5-a"></a>(a) Notwithstanding any provision of this code or [Section 340][CCP 340] of the Code of Civil Procedure, to collect a civil penalty, fee, or penalty fee under this division, the Division of Labor Standards Enforcement shall commence an action within three years from the date the penalty or fee became final. Upon commencement of an action, the clerk of the superior court shall enter judgment immediately in conformity therewith.
 
 <a id="sec-200.5-b"></a>(b) This section applies only to penalty assessments or fees that became final on or after the effective date of the act adding this section.
 
@@ -131,13 +131,13 @@ As used in this article: (a) “Wages” includes all amounts for labor performe
 
 <a id="sec-201.3-a-2-C"></a>(C) A garment manufacturing employer, which, for purposes of this section, has the same meaning as “contractor,” as defined in [subdivision (d) of Section 2671][LAB 2671(d)].
 
-<a id="sec-201.3-a-3"></a>(3) “Employing unit” has the same meaning as defined in Section 135 of the Unemployment Insurance Code.
+<a id="sec-201.3-a-3"></a>(3) “Employing unit” has the same meaning as defined in [Section 135][UIC 135] of the Unemployment Insurance Code.
 
 <a id="sec-201.3-a-4"></a>(4) “Client” and “customer” mean the person with whom a temporary services employer has a contractual relationship to provide the services of one or more individuals employed by the temporary services employer.
 
 <a id="sec-201.3-b"></a><a id="sec-201.3-b-1"></a><a id="sec-201.3-b-1-A"></a>(b) (1) (A) Except as provided in paragraphs (2) to (5), inclusive, if an employee of a temporary services employer is assigned to work for a client, that employee’s wages are due and payable no less frequently than weekly, regardless of when the assignment ends, and wages for work performed during any calendar week shall be due and payable not later than the regular payday of the following calendar week. A temporary services employer shall be deemed to have timely paid wages upon completion of an assignment if wages are paid in compliance with this subdivision.
 
-<a id="sec-201.3-b-1-B"></a>(B) Except as provided in paragraphs (2) to (5), inclusive, if an employee of a temporary services employer in the security services industry is a security guard who is registered pursuant to Chapter 11.5 (commencing with Section 7580) of Division 3 of the Business and Professions Code, is employed by a private patrol operator licensed pursuant to that chapter, and is assigned to work for a client, that employee’s wages are due and payable no less frequently than weekly, regardless of when the assignment ends, and wages for work performed during any workweek, as defined under Section 500, shall be due and payable not later than the regular payday of the following workweek.
+<a id="sec-201.3-b-1-B"></a>(B) Except as provided in paragraphs (2) to (5), inclusive, if an employee of a temporary services employer in the security services industry is a security guard who is registered pursuant to Chapter 11.5 (commencing with [Section 7580][BPC 7580]) of Division 3 of the Business and Professions Code, is employed by a private patrol operator licensed pursuant to that chapter, and is assigned to work for a client, that employee’s wages are due and payable no less frequently than weekly, regardless of when the assignment ends, and wages for work performed during any workweek, as defined under Section 500, shall be due and payable not later than the regular payday of the following workweek.
 
 <a id="sec-201.3-b-2"></a>(2) If an employee of a temporary services employer is assigned to work for a client on a day-to-day basis, that employee’s wages are due and payable at the end of each day, regardless of when the assignment ends, if each of the following occurs:
 
@@ -241,7 +241,7 @@ The Legislature finds and determines that special provision must be made for the
 
 <a id="sec-201.8-e"></a>(e) Nothing in this section prohibits the parties to a valid collective bargaining agreement from establishing alternative provisions for payment of wages to events employees covered by this section if those provisions do not exceed the time limitation established in [Section 204][LAB 204].
 
-<a id="sec-201.8-f"></a>(f) Nothing in this section should be read to affect the interpretation or application of Article 1 (commencing with Section 1251) of Chapter 5 of Part 1 of Division 1 of the Unemployment Insurance Code, including Section 1253.8 of that article.
+<a id="sec-201.8-f"></a>(f) Nothing in this section should be read to affect the interpretation or application of Article 1 (commencing with [Section 1251][UIC 1251]) of Chapter 5 of Part 1 of Division 1 of the Unemployment Insurance Code, including Section 1253.8 of that article.
 
 <p class="history">Added by Stats. 2019, Ch. 700, Sec. 1.   (SB 286)   Effective January 1, 2020.</p>
 
@@ -305,7 +305,7 @@ Notwithstanding [subdivision (a) of Section 201][LAB 201(a)], if employees are e
 
 #### [203.1.](../../../../src/law/us-ca/LAB/203.1.xml "LAB203.1.20197003.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=203.1.)
 
-If an employer pays an employee in the regular course of employment or in accordance with [Section 201][LAB 201], 201.3, 201.5, 201.6, 201.7, 201.8, or 202 any wages or fringe benefits, or both, by check, draft or voucher, which check, draft or voucher is subsequently refused payment because the employer or maker has no account with the bank, institution, or person on which the instrument is drawn, or has insufficient funds in the account upon which the instrument is drawn at the time of its presentation, so long as the same is presented within 30 days of receipt by the employee of the check, draft or voucher, those wages or fringe benefits, or both, shall continue as a penalty from the due date thereof at the same rate until paid or until an action therefor is commenced. However, those wages and fringe benefits shall not continue for more than 30 days and this penalty shall not apply if the employer can establish to the satisfaction of the Labor Commissioner or an appropriate court of law that the violation of this section was unintentional. This penalty also shall not apply in any case in which an employee recovers the service charge authorized by Section 1719 of the Civil Code in an action brought by the employee thereunder.
+If an employer pays an employee in the regular course of employment or in accordance with [Section 201][LAB 201], 201.3, 201.5, 201.6, 201.7, 201.8, or 202 any wages or fringe benefits, or both, by check, draft or voucher, which check, draft or voucher is subsequently refused payment because the employer or maker has no account with the bank, institution, or person on which the instrument is drawn, or has insufficient funds in the account upon which the instrument is drawn at the time of its presentation, so long as the same is presented within 30 days of receipt by the employee of the check, draft or voucher, those wages or fringe benefits, or both, shall continue as a penalty from the due date thereof at the same rate until paid or until an action therefor is commenced. However, those wages and fringe benefits shall not continue for more than 30 days and this penalty shall not apply if the employer can establish to the satisfaction of the Labor Commissioner or an appropriate court of law that the violation of this section was unintentional. This penalty also shall not apply in any case in which an employee recovers the service charge authorized by [Section 1719][CIV 1719] of the Civil Code in an action brought by the employee thereunder.
 
 <p class="history">Amended by Stats. 2019, Ch. 700, Sec. 3.5.   (SB 286)   Effective January 1, 2020.</p>
 
@@ -315,7 +315,7 @@ If an employer pays an employee in the regular course of employment or in accord
 
 <a id="sec-203.5-a"></a>(a) If a bonding company issuing a bond which secures the payment of wages for labor or the surety on a bond willfully fails to pay, without abatement or reduction, any verified claim made for wages found to be due and payable, the claim for wages shall continue as a penalty against the bonding company or surety from the date on which demand for payment was made at the same rate until paid as the wages upon which the claim is based, except that the claim shall not continue as a penalty for more than 30 days.
 
-<a id="sec-203.5-b"></a>(b) This section shall not apply to contractor’s bonds required pursuant to Section 7071.6 of the Business and Professions Code.
+<a id="sec-203.5-b"></a>(b) This section shall not apply to contractor’s bonds required pursuant to [Section 7071.6][BPC 7071.6] of the Business and Professions Code.
 
 <p class="history">Amended by Stats. 1989, Ch. 1281, Sec. 1.</p>
 
@@ -381,7 +381,7 @@ The provisions of this section shall not apply if there exists a collective barg
 
 #### [204.11.](../../../../src/law/us-ca/LAB/204.11.xml "LAB204.11.20178311") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=204.11.)
 
-Commission wages paid to any employee who is licensed pursuant to the Barbering and Cosmetology Act (Chapter 10 (commencing with Section 7301) of Division 3 of the Business and Professions Code) are due and payable at least twice during each calendar month on a day designated in advance by the employer as the regular payday. For any employee who is licensed pursuant to the Barbering and Cosmetology Act (Chapter 10 (commencing with Section 7301) of Division 3 of the Business and Professions Code), wages that are paid to that employee for providing services for which such a license is required, when paid as a percentage or a flat sum portion of the sums paid to the employer by the client recipient of such service, and for selling goods, constitute commissions, provided that the employee is paid, in every pay period in which hours are worked, a regular base hourly rate of at least two times the state minimum wage rate for all hours worked in addition to commissions paid. The employee and employer may agree to a commission in addition to the base hourly rate. An employee may be compensated for rest and recovery periods at a rate of pay not less than the employee’s regular base hourly rate. Nothing in this section shall be interpreted to limit any rights or remedies otherwise available under state or federal law, including the right to overtime compensation.
+Commission wages paid to any employee who is licensed pursuant to the Barbering and Cosmetology Act (Chapter 10 (commencing with [Section 7301][BPC 7301]) of Division 3 of the Business and Professions Code) are due and payable at least twice during each calendar month on a day designated in advance by the employer as the regular payday. For any employee who is licensed pursuant to the Barbering and Cosmetology Act (Chapter 10 (commencing with [Section 7301][BPC 7301]) of Division 3 of the Business and Professions Code), wages that are paid to that employee for providing services for which such a license is required, when paid as a percentage or a flat sum portion of the sums paid to the employer by the client recipient of such service, and for selling goods, constitute commissions, provided that the employee is paid, in every pay period in which hours are worked, a regular base hourly rate of at least two times the state minimum wage rate for all hours worked in addition to commissions paid. The employee and employer may agree to a commission in addition to the base hourly rate. An employee may be compensated for rest and recovery periods at a rate of pay not less than the employee’s regular base hourly rate. Nothing in this section shall be interpreted to limit any rights or remedies otherwise available under state or federal law, including the right to overtime compensation.
 
 <p class="history">Added by Stats. 2017, Ch. 831, Sec. 1.   (SB 490)   Effective January 1, 2018.</p>
 
@@ -603,7 +603,7 @@ Nothing in this article shall limit the right of any wage claimant to sue direct
 
 #### [218.5.](../../../../src/law/us-ca/LAB/218.5.xml "LAB218.5.20131421") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=218.5.)
 
-<a id="sec-218.5-a"></a>(a) In any action brought for the nonpayment of wages, fringe benefits, or health and welfare or pension fund contributions, the court shall award reasonable attorney’s fees and costs to the prevailing party if any party to the action requests attorney’s fees and costs upon the initiation of the action. However, if the prevailing party in the court action is not an employee, attorney’s fees and costs shall be awarded pursuant to this section only if the court finds that the employee brought the court action in bad faith. This section shall not apply to an action brought by the Labor Commissioner. This section shall not apply to a surety issuing a bond pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code or to an action to enforce a mechanics lien brought under Chapter 4 (commencing with Section 8400) of Title 2 of Part 6 of Division 4 of the Civil Code.
+<a id="sec-218.5-a"></a>(a) In any action brought for the nonpayment of wages, fringe benefits, or health and welfare or pension fund contributions, the court shall award reasonable attorney’s fees and costs to the prevailing party if any party to the action requests attorney’s fees and costs upon the initiation of the action. However, if the prevailing party in the court action is not an employee, attorney’s fees and costs shall be awarded pursuant to this section only if the court finds that the employee brought the court action in bad faith. This section shall not apply to an action brought by the Labor Commissioner. This section shall not apply to a surety issuing a bond pursuant to Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code or to an action to enforce a mechanics lien brought under Chapter 4 (commencing with [Section 8400][CIV 8400]) of Title 2 of Part 6 of Division 4 of the Civil Code.
 
 <a id="sec-218.5-b"></a>(b) This section does not apply to any cause of action for which attorney’s fees are recoverable under [Section 1194][LAB 1194].
 
@@ -613,7 +613,7 @@ Nothing in this article shall limit the right of any wage claimant to sue direct
 
 #### [218.6.](../../../../src/law/us-ca/LAB/218.6.xml "LAB218.6.20008765") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=218.6.)
 
-In any action brought for the nonpayment of wages, the court shall award interest on all due and unpaid wages at the rate of interest specified in subdivision (b) of Section 3289 of the Civil Code, which shall accrue from the date that the wages were due and payable as provided in Part 1 (commencing with Section 200) of Division 2.
+In any action brought for the nonpayment of wages, the court shall award interest on all due and unpaid wages at the rate of interest specified in [subdivision (b) of Section 3289][CIV 3289(b)] of the Civil Code, which shall accrue from the date that the wages were due and payable as provided in Part 1 (commencing with Section 200) of Division 2.
 
 <p class="history">Added by Stats. 2000, Ch. 876, Sec. 5.   Effective January 1, 2001.</p>
 
@@ -639,9 +639,9 @@ In any action brought for the nonpayment of wages, the court shall award interes
 
 <a id="sec-218.7-d"></a>(d) An action brought pursuant to this section shall be filed within one year of the earliest of the following:
 
-<a id="sec-218.7-d-1"></a>(1) Recordation of the notice of completion of the direct contract, pursuant to Section 8182 of the Civil Code.
+<a id="sec-218.7-d-1"></a>(1) Recordation of the notice of completion of the direct contract, pursuant to [Section 8182][CIV 8182] of the Civil Code.
 
-<a id="sec-218.7-d-2"></a>(2) Recordation of a notice of cessation of the work covered by the direct contract, pursuant to Section 8188 of the Civil Code.
+<a id="sec-218.7-d-2"></a>(2) Recordation of a notice of cessation of the work covered by the direct contract, pursuant to [Section 8188][CIV 8188] of the Civil Code.
 
 <a id="sec-218.7-d-3"></a>(3) Actual completion of the work covered by the direct contract.
 
@@ -655,7 +655,7 @@ In any action brought for the nonpayment of wages, the court shall award interes
 
 <a id="sec-218.7-g"></a>(g) For purposes of this section, “direct contractor” and “subcontractor” have the same meanings as provided in Sections 8018 and 8046, respectively, of the Civil Code.
 
-<a id="sec-218.7-h"></a>(h) Nothing in this section shall alter the owner’s obligation to timely pay a direct contractor as set forth in Sections 8800 and 8812 of the Civil Code, or a direct contractor’s obligation to timely pay a subcontractor as set forth in Section 7108.5 of the Business and Professions Code and Section 8814 of the Civil Code, or the penalties for failing to do so as set forth in Sections 8800 and 8818 of the Civil Code and Section 7108.5 of the Business and Professions Code, except that the direct contractor may withhold as “disputed” all sums owed if a subcontractor does not timely provide the information requested under paragraphs (1) and (2) of subdivision (f), until that information is provided.
+<a id="sec-218.7-h"></a>(h) Nothing in this section shall alter the owner’s obligation to timely pay a direct contractor as set forth in Sections 8800 and 8812 of the Civil Code, or a direct contractor’s obligation to timely pay a subcontractor as set forth in [Section 7108.5][BPC 7108.5] of the Business and Professions Code and [Section 8814][CIV 8814] of the Civil Code, or the penalties for failing to do so as set forth in Sections 8800 and 8818 of the Civil Code and [Section 7108.5][BPC 7108.5] of the Business and Professions Code, except that the direct contractor may withhold as “disputed” all sums owed if a subcontractor does not timely provide the information requested under paragraphs (1) and (2) of subdivision (f), until that information is provided.
 
 <a id="sec-218.7-i"></a>(i) For any contract entered into on or after January 1, 2019, in order to withhold payments as disputed pursuant to subdivision (h), the direct contractor must specify, in its contract with the subcontractor, the specific documents and information that the direct contractor will require that the subcontractor provide under paragraphs (1) and (2) of subdivision (f). Subcontractors may include the same requirements in their contracts with lower tiered subcontractors and may withhold as disputed all sums owed if a lower tiered subcontractor does not provide the information requested under paragraphs (1) and (2) of subdivision (f), until that information is provided.
 
@@ -705,9 +705,9 @@ If a worker employed by a subcontractor on a private construction project is not
 
 <a id="sec-218.8-d"></a>(d) An action brought pursuant to this section shall be filed within one year of the earliest of the following:
 
-<a id="sec-218.8-d-1"></a>(1) Recordation of the notice of completion of the direct contract, pursuant to Section 8182 of the Civil Code.
+<a id="sec-218.8-d-1"></a>(1) Recordation of the notice of completion of the direct contract, pursuant to [Section 8182][CIV 8182] of the Civil Code.
 
-<a id="sec-218.8-d-2"></a>(2) Recordation of a notice of cessation of the work covered by the direct contract, pursuant to Section 8188 of the Civil Code.
+<a id="sec-218.8-d-2"></a>(2) Recordation of a notice of cessation of the work covered by the direct contract, pursuant to [Section 8188][CIV 8188] of the Civil Code.
 
 <a id="sec-218.8-d-3"></a>(3) Actual completion of the work covered by the direct contract.
 
@@ -721,7 +721,7 @@ If a worker employed by a subcontractor on a private construction project is not
 
 <a id="sec-218.8-g"></a>(g) For purposes of this section, “direct contractor” and “subcontractor” have the same meanings as provided in Sections 8018 and 8046, respectively, of the Civil Code.
 
-<a id="sec-218.8-h"></a>(h) Nothing in this section shall alter the owner’s obligation to timely pay a direct contractor as set forth in Sections 8800 and 8812 of the Civil Code, or a direct contractor’s obligation to timely pay a subcontractor as set forth in Section 7108.5 of the Business and Professions Code and Section 8814 of the Civil Code, or the penalties for failing to do so as set forth in Sections 8800 and 8818 of the Civil Code and Section 7108.5 of the Business and Professions Code, except that the direct contractor may withhold as “disputed” all sums owed if a subcontractor does not timely provide the information requested under paragraphs (1) and (2) of subdivision (f), until that information is provided.
+<a id="sec-218.8-h"></a>(h) Nothing in this section shall alter the owner’s obligation to timely pay a direct contractor as set forth in Sections 8800 and 8812 of the Civil Code, or a direct contractor’s obligation to timely pay a subcontractor as set forth in [Section 7108.5][BPC 7108.5] of the Business and Professions Code and [Section 8814][CIV 8814] of the Civil Code, or the penalties for failing to do so as set forth in Sections 8800 and 8818 of the Civil Code and [Section 7108.5][BPC 7108.5] of the Business and Professions Code, except that the direct contractor may withhold as “disputed” all sums owed if a subcontractor does not timely provide the information requested under paragraphs (1) and (2) of subdivision (f), until that information is provided.
 
 <a id="sec-218.8-i"></a>(i) For any contract entered into on or after January 1, 2022, and before January 1, 2026, in order to withhold payments as disputed pursuant to subdivision (h), the direct contractor must specify, in its contract with the subcontractor, the specific documents and information that the direct contractor will require that the subcontractor provide under paragraphs (1) and (2) of subdivision (f). Subcontractors may include the same requirements in their contracts with lower tiered subcontractors and may withhold as disputed all sums owed if a lower tiered subcontractor does not provide the information requested under paragraphs (1) and (2) of subdivision (f), until that information is provided.
 
@@ -733,7 +733,7 @@ If a worker employed by a subcontractor on a private construction project is not
 
 #### [218.9.](../../../../src/law/us-ca/LAB/218.9.xml "LAB218.9.20257745") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=218.9.)
 
-<a id="sec-218.9-a"></a><a id="sec-218.9-a-1"></a>(a) (1) For contracts entered into on or after January 1, 2026, a direct contractor making or taking a contract in the state for the erection, construction, alteration, or repair of a building, structure, or other private work, shall assume, and is liable for, any indebtedness for the performance of labor, including that described in subdivision (b) of Section 8024 of the Civil Code, incurred by a subcontractor at any tier acting under, by, or for the direct contractor included in the subject of the contract between the direct contractor and the owner. The direct contractor’s liability under this section shall be limited to payments for labor required by the subcontractor’s agreement with the laborer or the subcontractor’s collective bargaining agreement with the labor organization representing the laborer.
+<a id="sec-218.9-a"></a><a id="sec-218.9-a-1"></a>(a) (1) For contracts entered into on or after January 1, 2026, a direct contractor making or taking a contract in the state for the erection, construction, alteration, or repair of a building, structure, or other private work, shall assume, and is liable for, any indebtedness for the performance of labor, including that described in [subdivision (b) of Section 8024][CIV 8024(b)] of the Civil Code, incurred by a subcontractor at any tier acting under, by, or for the direct contractor included in the subject of the contract between the direct contractor and the owner. The direct contractor’s liability under this section shall be limited to payments for labor required by the subcontractor’s agreement with the laborer or the subcontractor’s collective bargaining agreement with the labor organization representing the laborer.
 
 <a id="sec-218.9-a-2"></a>(2) Subject to paragraph (3), the direct contractor’s liability under this section shall extend to any indebtedness for labor described in paragraph (1), penalties or liquidated damages, and interest owed by the subcontractor on account of the performance of the labor.
 
@@ -755,7 +755,7 @@ If a worker employed by a subcontractor on a private construction project is not
 
 <a id="sec-218.9-b-1-B"></a>(B) The Labor Commissioner shall notify the direct contractor and subcontractor at any tier on a private works project at least 30 days prior to a hearing held on an administrative complaint pursuant to [Section 98][LAB 98], prior to issuance of a citation pursuant to [Section 1197.1][LAB 1197.1], or prior to filing a civil action, for the failure of a subcontractor on that private works project to pay the specified wage, fringe, or other benefit due to workers. The notice need only describe the general nature of the claim, the project name or address, and the name of the employer. The notice shall not preclude subsequent amendments of an action to encompass additional contractors or wage claimants employed by the subcontractor.
 
-<a id="sec-218.9-b-2"></a>(2) A person or entity described in subdivision (c) of Section 8024 of the Civil Code may bring a civil action against a direct contractor to enforce the liability for any unpaid wage, fringe or other benefit payment or contribution, penalties or liquidated damages, and interest owed by the subcontractor on account of the performance of the labor pursuant to subdivision (a). The court shall award a prevailing plaintiff in such an action its reasonable attorney’s fees and costs, including expert witness fees.
+<a id="sec-218.9-b-2"></a>(2) A person or entity described in [subdivision (c) of Section 8024][CIV 8024(c)] of the Civil Code may bring a civil action against a direct contractor to enforce the liability for any unpaid wage, fringe or other benefit payment or contribution, penalties or liquidated damages, and interest owed by the subcontractor on account of the performance of the labor pursuant to subdivision (a). The court shall award a prevailing plaintiff in such an action its reasonable attorney’s fees and costs, including expert witness fees.
 
 <a id="sec-218.9-b-3"></a><a id="sec-218.9-b-3-A"></a>(3) (A) A joint labor-management cooperation committee established pursuant to the federal Labor Management Cooperation Act of 1978 (29 U.S.C. Sec. 175a) may bring an action in any court of competent jurisdiction against a direct contractor or subcontractor at any tier to enforce liability for any unpaid wage, fringe or other benefit payment or contribution, penalties or liquidated damages, and interest owed by the subcontractor on account of the performance of the labor on a private work pursuant to subdivision (a). Prior to commencement of an action against a direct contractor to enforce the liability created by subdivision (a), the committee shall provide the direct contractor and subcontractor that employed the wage claimant with at least 30 days’ notice by first-class mail. The notice need only describe the general nature of the claim, the project name, and the name of the employer, and shall not limit the liability of the direct contractor or preclude subsequent amendments of an action to encompass additional wage claimants employed by the subcontractor.
 
@@ -785,9 +785,9 @@ If a worker employed by a subcontractor on a private construction project is not
 
 <a id="sec-218.9-d"></a>(d) An action brought pursuant to this section shall be filed within one year of the earliest of the following:
 
-<a id="sec-218.9-d-1"></a>(1) Recordation of the notice of completion of the direct contract, pursuant to Section 8182 of the Civil Code.
+<a id="sec-218.9-d-1"></a>(1) Recordation of the notice of completion of the direct contract, pursuant to [Section 8182][CIV 8182] of the Civil Code.
 
-<a id="sec-218.9-d-2"></a>(2) Recordation of a notice of cessation of the work covered by the direct contract, pursuant to Section 8188 of the Civil Code.
+<a id="sec-218.9-d-2"></a>(2) Recordation of a notice of cessation of the work covered by the direct contract, pursuant to [Section 8188][CIV 8188] of the Civil Code.
 
 <a id="sec-218.9-d-3"></a>(3) Actual completion of the work covered by the direct contract.
 
@@ -803,9 +803,9 @@ If a worker employed by a subcontractor on a private construction project is not
 
 <a id="sec-218.9-g-1"></a>(1) “Direct contractor” means a contractor that has a direct contractual relationship with an owner or any other person or entity engaging contractors or subcontractors for the erection, construction, alteration, or repair of a building, structure, or other private work on behalf of the owner.
 
-<a id="sec-218.9-g-2"></a>(2) “Subcontractor” has the same meaning as provided in Section 8046 of the Civil Code.
+<a id="sec-218.9-g-2"></a>(2) “Subcontractor” has the same meaning as provided in [Section 8046][CIV 8046] of the Civil Code.
 
-<a id="sec-218.9-h"></a>(h) Nothing in this section shall alter the owner’s obligation to timely pay a direct contractor as set forth in Sections 8800 and 8812 of the Civil Code, or a direct contractor’s obligation to timely pay a subcontractor as set forth in Section 7108.5 of the Business and Professions Code and Section 8814 of the Civil Code, or the penalties for failing to do so as set forth in Sections 8800 and 8818 of the Civil Code and Section 7108.5 of the Business and Professions Code, except that the direct contractor may withhold as “disputed” all sums owed if a subcontractor does not timely provide the information requested under paragraphs (1) and (2) of subdivision (f), until that information is provided.
+<a id="sec-218.9-h"></a>(h) Nothing in this section shall alter the owner’s obligation to timely pay a direct contractor as set forth in Sections 8800 and 8812 of the Civil Code, or a direct contractor’s obligation to timely pay a subcontractor as set forth in [Section 7108.5][BPC 7108.5] of the Business and Professions Code and [Section 8814][CIV 8814] of the Civil Code, or the penalties for failing to do so as set forth in Sections 8800 and 8818 of the Civil Code and [Section 7108.5][BPC 7108.5] of the Business and Professions Code, except that the direct contractor may withhold as “disputed” all sums owed if a subcontractor does not timely provide the information requested under paragraphs (1) and (2) of subdivision (f), until that information is provided.
 
 <a id="sec-218.9-i"></a>(i) For any contract entered into on or after January 1, 2026, in order to withhold payments as disputed pursuant to subdivision (h), the direct contractor must specify, in its contract with the subcontractor, the specific documents and information that the direct contractor will require that the subcontractor provide under paragraphs (1) and (2) of subdivision (f). Subcontractors may include the same requirements in their contracts with lower tiered subcontractors and may withhold as disputed all sums owed if a lower tiered subcontractor does not provide the information requested under paragraphs (1) and (2) of subdivision (f), until that information is provided.
 
@@ -893,7 +893,7 @@ Where any statute or contract requires an employer to maintain the designated wa
 
 The provisions of Sections 221, 222 and 223 shall in no way make it unlawful for an employer to withhold or divert any portion of an employee’s wages when the employer is required or empowered so to do by state or federal law or when a deduction is expressly authorized in writing by the employee to cover insurance premiums, hospital or medical dues, or other deductions not amounting to a rebate or deduction from the standard wage arrived at by collective bargaining or pursuant to wage agreement or statute, or when a deduction to cover health and welfare or pension plan contributions is expressly authorized by a collective bargaining or wage agreement.
 
-Nothing in this section or any other provision of law shall be construed as authorizing an employer to withhold or divert any portion of an employee’s wages to pay any tax, fee or charge prohibited by Section 50026 of the Government Code, whether or not the employee authorizes such withholding or diversion.
+Nothing in this section or any other provision of law shall be construed as authorizing an employer to withhold or divert any portion of an employee’s wages to pay any tax, fee or charge prohibited by [Section 50026][GOV 50026] of the Government Code, whether or not the employee authorizes such withholding or diversion.
 
 <p class="history">Amended by Stats. 1968, Ch. 559.</p>
 
@@ -971,9 +971,9 @@ The penalty shall be recovered by the Labor Commissioner as part of a hearing he
 
 <a id="sec-226-j-2-D"></a>(D) The exemption for individuals who are the parent, spouse, child, or legally adopted child of the employer provided in any applicable order of the Industrial Welfare Commission.
 
-<a id="sec-226-j-2-E"></a>(E) The exemption for participants, director, and staff of a live-in alternative to an incarceration rehabilitation program with special focus on substance abusers provided in Section 8002 of the Penal Code.
+<a id="sec-226-j-2-E"></a>(E) The exemption for participants, director, and staff of a live-in alternative to an incarceration rehabilitation program with special focus on substance abusers provided in [Section 8002][PEN 8002] of the Penal Code.
 
-<a id="sec-226-j-2-F"></a>(F) The exemption for any crew member employed on a commercial passenger fishing boat licensed pursuant to Article 5 (commencing with Section 7920) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code provided in any applicable order of the Industrial Welfare Commission.
+<a id="sec-226-j-2-F"></a>(F) The exemption for any crew member employed on a commercial passenger fishing boat licensed pursuant to Article 5 (commencing with [Section 7920][FGC 7920]) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code provided in any applicable order of the Industrial Welfare Commission.
 
 <a id="sec-226-j-2-G"></a>(G) The exemption for any individual participating in a national service program provided in any applicable order of the Industrial Welfare Commission.
 
@@ -1041,7 +1041,7 @@ Any employer who violates [subdivision (a) of Section 226][LAB 226(a)] shall be 
 
 #### [226.4.](../../../../src/law/us-ca/LAB/226.4.xml "LAB226.4.20172810") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=226.4.)
 
-If, upon inspection or investigation, the Labor Commissioner determines that an employer is in violation of [subdivision (a) of Section 226][LAB 226(a)], the Labor Commissioner may issue a citation to the person in violation. The citation may be served personally, in the same manner as provided for service of a summons as described in Chapter 4 (commencing with Section 413.10) of Title 5 of Part 2 of the Code of Civil Procedure, by certified mail with return receipt requested, or by registered mail in accordance with subdivision (c) of Section 11505 of the Government Code. Each citation shall be in writing and shall describe the nature of the violation, including reference to the statutory provision alleged to have been violated.
+If, upon inspection or investigation, the Labor Commissioner determines that an employer is in violation of [subdivision (a) of Section 226][LAB 226(a)], the Labor Commissioner may issue a citation to the person in violation. The citation may be served personally, in the same manner as provided for service of a summons as described in Chapter 4 (commencing with [Section 413.10][CCP 413.10]) of Title 5 of Part 2 of the Code of Civil Procedure, by certified mail with return receipt requested, or by registered mail in accordance with [subdivision (c) of Section 11505][GOV 11505(c)] of the Government Code. Each citation shall be in writing and shall describe the nature of the violation, including reference to the statutory provision alleged to have been violated.
 
 <p class="history">Amended by Stats. 2017, Ch. 28, Sec. 10.   (SB 96)   Effective June 27, 2017.</p>
 
@@ -1049,7 +1049,7 @@ If, upon inspection or investigation, the Labor Commissioner determines that an 
 
 #### [226.5.](../../../../src/law/us-ca/LAB/226.5.xml "LAB226.5.1988964") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=226.5.)
 
-<a id="sec-226.5-a"></a>(a) If a person desires to contest a citation or the proposed assessment of a civil penalty therefor, he or she shall within 15 business days after service of the citation notify the office of the Labor Commissioner which appears on the citation of his or her request for an informal hearing. The Labor Commissioner or his or her deputy or agent shall, within 30 days, hold a hearing at the conclusion of which the citation or proposed assessment of a civil penalty shall be affirmed, modified, or dismissed. The decision of the Labor Commissioner shall consist of a notice of findings, findings, and order which shall be served on all parties to the hearing within 15 days after the hearing by regular first-class mail at the last known address of the party on file with the Labor Commissioner. Service shall be completed pursuant to Section 1013 of the Code of Civil Procedure. Any amount found due by the Labor Commissioner as a result of a hearing shall become due and payable 45 days after notice of the findings and written findings and order have been mailed to the party assessed. A writ of mandate may be taken from this finding to the appropriate superior court, as long as the party agrees to pay any judgment and costs ultimately rendered by the court against the party for the assessment. The writ shall be taken within 45 days of service of the notice of findings, findings, and order thereon.
+<a id="sec-226.5-a"></a>(a) If a person desires to contest a citation or the proposed assessment of a civil penalty therefor, he or she shall within 15 business days after service of the citation notify the office of the Labor Commissioner which appears on the citation of his or her request for an informal hearing. The Labor Commissioner or his or her deputy or agent shall, within 30 days, hold a hearing at the conclusion of which the citation or proposed assessment of a civil penalty shall be affirmed, modified, or dismissed. The decision of the Labor Commissioner shall consist of a notice of findings, findings, and order which shall be served on all parties to the hearing within 15 days after the hearing by regular first-class mail at the last known address of the party on file with the Labor Commissioner. Service shall be completed pursuant to [Section 1013][CCP 1013] of the Code of Civil Procedure. Any amount found due by the Labor Commissioner as a result of a hearing shall become due and payable 45 days after notice of the findings and written findings and order have been mailed to the party assessed. A writ of mandate may be taken from this finding to the appropriate superior court, as long as the party agrees to pay any judgment and costs ultimately rendered by the court against the party for the assessment. The writ shall be taken within 45 days of service of the notice of findings, findings, and order thereon.
 
 <a id="sec-226.5-b"></a>(b) A person to whom a citation has been issued shall, in lieu of contesting a citation pursuant to this section, transmit to the office of the Labor Commissioner designated on the citation the amount specified for the violation within 15 business days after issuance of the citation.
 
@@ -1181,7 +1181,7 @@ Any employer who knowingly and intentionally violates the provisions of [Section
 
 #### [227.](../../../../src/law/us-ca/LAB/227.xml "LAB227.20137181") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=227.)
 
-If an employer has made withholdings from an employee’s wages pursuant to state, local, or federal law, or has agreed with any employee to make payments to a health or welfare fund, pension fund, or vacation plan, or other similar plan for the benefit of the employees, or a negotiated industrial promotion fund, or has entered into a collective bargaining agreement providing for these payments, it shall be unlawful for that employer willfully or with intent to defraud to fail to remit the withholdings to the proper agency or to fail to make the payments required by the terms of that agreement. A violation of any provision of this section when the amount the employer failed to pay into the fund or funds exceeds five hundred dollars (\$500) shall be punishable by imprisonment pursuant to subdivision (h) of Section 1170 of the Penal Code, or in a county jail for a period of not more than one year, by a fine of not more than one thousand dollars (\$1,000), or by both that imprisonment and fine. All other violations shall be punishable as a misdemeanor. In a criminal proceeding under this section, any withholdings that are recovered from an employer shall be forwarded to the appropriate fund or plan and, if restitution is imposed, the court shall direct to which agency, entity, or person it shall be paid.
+If an employer has made withholdings from an employee’s wages pursuant to state, local, or federal law, or has agreed with any employee to make payments to a health or welfare fund, pension fund, or vacation plan, or other similar plan for the benefit of the employees, or a negotiated industrial promotion fund, or has entered into a collective bargaining agreement providing for these payments, it shall be unlawful for that employer willfully or with intent to defraud to fail to remit the withholdings to the proper agency or to fail to make the payments required by the terms of that agreement. A violation of any provision of this section when the amount the employer failed to pay into the fund or funds exceeds five hundred dollars (\$500) shall be punishable by imprisonment pursuant to [subdivision (h) of Section 1170][PEN 1170(h)] of the Penal Code, or in a county jail for a period of not more than one year, by a fine of not more than one thousand dollars (\$1,000), or by both that imprisonment and fine. All other violations shall be punishable as a misdemeanor. In a criminal proceeding under this section, any withholdings that are recovered from an employer shall be forwarded to the appropriate fund or plan and, if restitution is imposed, the court shall direct to which agency, entity, or person it shall be paid.
 
 <p class="history">Amended by Stats. 2013, Ch. 718, Sec. 1.   (SB 390)   Effective January 1, 2014.</p>
 
@@ -1237,7 +1237,7 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 <a id="sec-230-d-2-B"></a>(B) A court order protecting or separating the employee from the perpetrator of the crime or abuse, or other evidence from the court or prosecuting attorney that the employee has appeared in court.
 
-<a id="sec-230-d-2-C"></a>(C) Documentation from a licensed medical professional, domestic violence counselor, as defined in Section 1037.1 of the Evidence Code, a sexual assault counselor, as defined in Section 1035.2 of the Evidence Code, victim advocate, licensed health care provider, or counselor that the employee was undergoing treatment or receiving services for physical or mental injuries or abuse resulting in victimization from the crime or abuse.
+<a id="sec-230-d-2-C"></a>(C) Documentation from a licensed medical professional, domestic violence counselor, as defined in [Section 1037.1][EVID 1037.1] of the Evidence Code, a sexual assault counselor, as defined in [Section 1035.2][EVID 1035.2] of the Evidence Code, victim advocate, licensed health care provider, or counselor that the employee was undergoing treatment or receiving services for physical or mental injuries or abuse resulting in victimization from the crime or abuse.
 
 <a id="sec-230-d-2-D"></a>(D) Any other form of documentation that reasonably verifies that the crime or abuse occurred, including, but not limited to, a written statement signed by the employee, or an individual acting on the employee’s behalf, certifying that the absence is for a purpose authorized under this section or under [Section 230.1][LAB 230.1].
 
@@ -1255,7 +1255,7 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 <a id="sec-230-f-5"></a>(5) In determining whether the accommodation is reasonable, the employer shall consider an exigent circumstance or danger facing the employee.
 
-<a id="sec-230-f-6"></a>(6) This subdivision does not require the employer to undertake an action that constitutes an undue hardship on the employer’s business operations, as defined by Section 12926 of the Government Code. For the purposes of this subdivision, an undue hardship also includes an action that would violate an employer’s duty to furnish and maintain a place of employment that is safe and healthful for all employees as required by [Section 6400][LAB 6400] of the Labor Code.
+<a id="sec-230-f-6"></a>(6) This subdivision does not require the employer to undertake an action that constitutes an undue hardship on the employer’s business operations, as defined by [Section 12926][GOV 12926] of the Government Code. For the purposes of this subdivision, an undue hardship also includes an action that would violate an employer’s duty to furnish and maintain a place of employment that is safe and healthful for all employees as required by [Section 6400][LAB 6400] of the Labor Code.
 
 <a id="sec-230-f-7"></a><a id="sec-230-f-7-A"></a>(7) (A) Upon the request of an employer, an employee requesting a reasonable accommodation pursuant to this subdivision shall provide the employer a written statement signed by the employee or an individual acting on the employee’s behalf, certifying that the accommodation is for a purpose authorized under this subdivision.
 
@@ -1287,9 +1287,9 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 <a id="sec-230-j"></a>(j) For purposes of this section:
 
-<a id="sec-230-j-1"></a>(1) “Crime” means a crime or public offense as set forth in Section 13951 of the Government Code, and regardless of whether any person is arrested for, prosecuted for, or convicted of, committing the crime.
+<a id="sec-230-j-1"></a>(1) “Crime” means a crime or public offense as set forth in [Section 13951][GOV 13951] of the Government Code, and regardless of whether any person is arrested for, prosecuted for, or convicted of, committing the crime.
 
-<a id="sec-230-j-2"></a>(2) “Domestic violence” means any of the types of abuse set forth in Section 6211 of the Family Code, as amended.
+<a id="sec-230-j-2"></a>(2) “Domestic violence” means any of the types of abuse set forth in [Section 6211][FAM 6211] of the Family Code, as amended.
 
 <a id="sec-230-j-3"></a>(3) “Immediate family member” means a person who is any of the following:
 
@@ -1305,7 +1305,7 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 <a id="sec-230-j-4"></a>(4) “Sexual assault” means any of the crimes set forth in Section 261, 261.5, 262, 265, 266, 266a, 266b, 266c, 266g, 266j, 267, 269, 273.4, 285, 286, 287, 288, 288.5, 289, or 311.4 of, or former Section 288a of, the Penal Code, as amended.
 
-<a id="sec-230-j-5"></a>(5) “Stalking” means a crime set forth in Section 646.9 of the Penal Code or Section 1708.7 of the Civil Code.
+<a id="sec-230-j-5"></a>(5) “Stalking” means a crime set forth in [Section 646.9][PEN 646.9] of the Penal Code or [Section 1708.7][CIV 1708.7] of the Civil Code.
 
 <a id="sec-230-j-6"></a>(6) “Victim” includes any of the following:
 
@@ -1357,9 +1357,9 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 <a id="sec-230.1-g"></a>(g) For purposes of this section:
 
-<a id="sec-230.1-g-1"></a>(1) “Crime” means a crime or public offense as set forth in Section 13951 of the Government Code, and regardless of whether any person is arrested for, prosecuted for, or convicted of, committing the crime.
+<a id="sec-230.1-g-1"></a>(1) “Crime” means a crime or public offense as set forth in [Section 13951][GOV 13951] of the Government Code, and regardless of whether any person is arrested for, prosecuted for, or convicted of, committing the crime.
 
-<a id="sec-230.1-g-2"></a>(2) “Domestic violence” means any of the types of abuse set forth in Section 6211 of the Family Code, as amended.
+<a id="sec-230.1-g-2"></a>(2) “Domestic violence” means any of the types of abuse set forth in [Section 6211][FAM 6211] of the Family Code, as amended.
 
 <a id="sec-230.1-g-3"></a>(3) “Immediate family member” means a person who is any of the following:
 
@@ -1375,7 +1375,7 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 <a id="sec-230.1-g-4"></a>(4) “Sexual assault” means any of the crimes set forth in Section 261, 261.5, 262, 265, 266, 266a, 266b, 266c, 266g, 266j, 267, 269, 273.4, 285, 286, 287, 288, 288.5, 289, or 311.4 of, or former Section 288a of, the Penal Code, as amended.
 
-<a id="sec-230.1-g-5"></a>(5) “Stalking” means a crime set forth in Section 646.9 of the Penal Code or Section 1708.7 of the Civil Code.
+<a id="sec-230.1-g-5"></a>(5) “Stalking” means a crime set forth in [Section 646.9][PEN 646.9] of the Penal Code or [Section 1708.7][CIV 1708.7] of the Civil Code.
 
 <a id="sec-230.1-g-6"></a>(6) “Victim” includes any of the following:
 
@@ -1407,13 +1407,13 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 <a id="sec-230.2-a-1"></a>(1) “Immediate family member” means spouse, child, stepchild, brother, stepbrother, sister, stepsister, mother, stepmother, father, or stepfather.
 
-<a id="sec-230.2-a-2"></a>(2) “Registered domestic partner” means a domestic partner, as defined in Section 297 of the Family Code, and registered pursuant to Part 2 (commencing with Section 298) of Division 2.5 of the Family Code.
+<a id="sec-230.2-a-2"></a>(2) “Registered domestic partner” means a domestic partner, as defined in [Section 297][FAM 297] of the Family Code, and registered pursuant to Part 2 (commencing with [Section 298][FAM 298]) of Division 2.5 of the Family Code.
 
 <a id="sec-230.2-a-3"></a>(3) “Victim” means a person against whom one of the following crimes has been committed:
 
-<a id="sec-230.2-a-3-A"></a>(A) A violent felony, as defined in subdivision (c) of Section 667.5 of the Penal Code.
+<a id="sec-230.2-a-3-A"></a>(A) A violent felony, as defined in [subdivision (c) of Section 667.5][PEN 667.5(c)] of the Penal Code.
 
-<a id="sec-230.2-a-3-B"></a>(B) A serious felony, as defined in subdivision (c) of Section 1192.7 of the Penal Code.
+<a id="sec-230.2-a-3-B"></a>(B) A serious felony, as defined in [subdivision (c) of Section 1192.7][PEN 1192.7(c)] of the Penal Code.
 
 <a id="sec-230.2-a-3-C"></a>(C) A felony provision of law proscribing theft or embezzlement.
 
@@ -1457,11 +1457,11 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 <a id="sec-230.3-c-2"></a>(2) An employee who is a health care provider shall notify his or her employer at the time the employee becomes designated as emergency rescue personnel and when the employee is notified that he or she will be deployed as a result of that designation.
 
-<a id="sec-230.3-d"></a><a id="sec-230.3-d-1"></a>(d) (1) For purposes of this section, “volunteer firefighter” shall have the same meaning as the term “volunteer” in Section 50952 of the Government Code.
+<a id="sec-230.3-d"></a><a id="sec-230.3-d-1"></a>(d) (1) For purposes of this section, “volunteer firefighter” shall have the same meaning as the term “volunteer” in [Section 50952][GOV 50952] of the Government Code.
 
-<a id="sec-230.3-d-2"></a>(2) For purposes of this section, “emergency rescue personnel” means any person who is an officer, employee, or member of a fire department or fire protection or firefighting agency of the federal government, the State of California, a city, county, city and county, district, or other public or municipal corporation or political subdivision of this state, or of a sheriff’s department, police department, or a private fire department, or of a disaster medical response entity sponsored or requested by this state, whether that person is a volunteer or partly paid or fully paid, while he or she is actually engaged in providing emergency services as defined by Section 1799.107 of the Health and Safety Code.
+<a id="sec-230.3-d-2"></a>(2) For purposes of this section, “emergency rescue personnel” means any person who is an officer, employee, or member of a fire department or fire protection or firefighting agency of the federal government, the State of California, a city, county, city and county, district, or other public or municipal corporation or political subdivision of this state, or of a sheriff’s department, police department, or a private fire department, or of a disaster medical response entity sponsored or requested by this state, whether that person is a volunteer or partly paid or fully paid, while he or she is actually engaged in providing emergency services as defined by [Section 1799.107][HSC 1799.107] of the Health and Safety Code.
 
-<a id="sec-230.3-d-3"></a>(3) For purposes of this section, “health care provider” means any person licensed or certified pursuant to Division 2 (commencing with Section 500) of the Business and Professions Code, or licensed pursuant to the Osteopathic Initiative Act, or the Chiropractic Initiative Act.
+<a id="sec-230.3-d-3"></a>(3) For purposes of this section, “health care provider” means any person licensed or certified pursuant to Division 2 (commencing with [Section 500][BPC 500]) of the Business and Professions Code, or licensed pursuant to the Osteopathic Initiative Act, or the Chiropractic Initiative Act.
 
 <p class="history">Amended by Stats. 2014, Ch. 343, Sec. 1.   (AB 2536)   Effective January 1, 2015.</p>
 
@@ -1485,25 +1485,25 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 <a id="sec-230.5-a-2"></a>(2) The offenses include all of the following:
 
-<a id="sec-230.5-a-2-A"></a>(A) Vehicular manslaughter while intoxicated, as defined in subdivision (b) of Section 191.5 of the Penal Code.
+<a id="sec-230.5-a-2-A"></a>(A) Vehicular manslaughter while intoxicated, as defined in [subdivision (b) of Section 191.5][PEN 191.5(b)] of the Penal Code.
 
-<a id="sec-230.5-a-2-B"></a>(B) Felony child abuse likely to produce great bodily harm or a death, as defined in Section 273a of the Penal Code.
+<a id="sec-230.5-a-2-B"></a>(B) Felony child abuse likely to produce great bodily harm or a death, as defined in [Section 273a][PEN 273a] of the Penal Code.
 
-<a id="sec-230.5-a-2-C"></a>(C) Assault resulting in the death of a child under eight years of age, as defined in Section 273ab of the Penal Code.
+<a id="sec-230.5-a-2-C"></a>(C) Assault resulting in the death of a child under eight years of age, as defined in [Section 273ab][PEN 273ab] of the Penal Code.
 
-<a id="sec-230.5-a-2-D"></a>(D) Felony domestic violence, as defined in Section 273.5 of the Penal Code.
+<a id="sec-230.5-a-2-D"></a>(D) Felony domestic violence, as defined in [Section 273.5][PEN 273.5] of the Penal Code.
 
-<a id="sec-230.5-a-2-E"></a>(E) Felony physical abuse of an elder or dependent adult, as defined in subdivision (b) of Section 368 of the Penal Code.
+<a id="sec-230.5-a-2-E"></a>(E) Felony physical abuse of an elder or dependent adult, as defined in [subdivision (b) of Section 368][PEN 368(b)] of the Penal Code.
 
-<a id="sec-230.5-a-2-F"></a>(F) Felony stalking, as defined in Section 646.9 of the Penal Code.
+<a id="sec-230.5-a-2-F"></a>(F) Felony stalking, as defined in [Section 646.9][PEN 646.9] of the Penal Code.
 
-<a id="sec-230.5-a-2-G"></a>(G) Solicitation for murder, as defined in subdivision (b) of Section 653f of the Penal Code.
+<a id="sec-230.5-a-2-G"></a>(G) Solicitation for murder, as defined in [subdivision (b) of Section 653f][PEN 653f(b)] of the Penal Code.
 
-<a id="sec-230.5-a-2-H"></a>(H) A serious felony, as defined in subdivision (c) of Section 1192.7 of the Penal Code.
+<a id="sec-230.5-a-2-H"></a>(H) A serious felony, as defined in [subdivision (c) of Section 1192.7][PEN 1192.7(c)] of the Penal Code.
 
-<a id="sec-230.5-a-2-I"></a>(I) Hit-and-run causing death or injury, as defined in Section 20001 of the Vehicle Code.
+<a id="sec-230.5-a-2-I"></a>(I) Hit-and-run causing death or injury, as defined in [Section 20001][VEH 20001] of the Vehicle Code.
 
-<a id="sec-230.5-a-2-J"></a>(J) Felony driving under the influence causing injury, as defined in Section 23153 of the Vehicle Code.
+<a id="sec-230.5-a-2-J"></a>(J) Felony driving under the influence causing injury, as defined in [Section 23153][VEH 23153] of the Vehicle Code.
 
 <a id="sec-230.5-a-2-K"></a>(K) Sexual assault as set forth in Section 261, 261.5, 262, 265, 266, 266a, 266b, 266c, 266g, 266j, 267, 269, 273.4, 285, 286, 287, 288, 288.5, 289, or 311.4 of, or former Section 288a of, the Penal Code.
 
@@ -1539,9 +1539,9 @@ Actions to enforce the provisions of this article for the collection of due and 
 
 #### [230.7.](../../../../src/law/us-ca/LAB/230.7.xml "LAB230.7.19892132") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=230.7.)
 
-<a id="sec-230.7-a"></a>(a) No employer shall discharge or in any manner discriminate against an employee who is the parent or guardian of a pupil for taking time off to appear in the school of a pupil pursuant to a request made under Section 48900.1 of the Education Code, if the employee, prior to taking the time off, gives reasonable notice to the employer that he or she is requested to appear in the school.
+<a id="sec-230.7-a"></a>(a) No employer shall discharge or in any manner discriminate against an employee who is the parent or guardian of a pupil for taking time off to appear in the school of a pupil pursuant to a request made under [Section 48900.1][EDC 48900.1] of the Education Code, if the employee, prior to taking the time off, gives reasonable notice to the employer that he or she is requested to appear in the school.
 
-<a id="sec-230.7-b"></a>(b) Any employee who is discharged, threatened with discharge, demoted, suspended, or in any other manner discriminated against in the terms and conditions of employment by his or her employer because the employee has taken time off to appear in the school of a pupil pursuant to a request made under Section 48900.1 of the Education Code shall be entitled to reinstatement and reimbursement for lost wages and work benefits caused by those acts of the employer.
+<a id="sec-230.7-b"></a>(b) Any employee who is discharged, threatened with discharge, demoted, suspended, or in any other manner discriminated against in the terms and conditions of employment by his or her employer because the employee has taken time off to appear in the school of a pupil pursuant to a request made under [Section 48900.1][EDC 48900.1] of the Education Code shall be entitled to reinstatement and reimbursement for lost wages and work benefits caused by those acts of the employer.
 
 <p class="history">Added by Stats. 1989, Ch. 213, Sec. 2.</p>
 
@@ -1623,7 +1623,7 @@ No employer may do any of the following:
 
 #### [233.](../../../../src/law/us-ca/LAB/233.xml "LAB233.20202111") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=233.)
 
-<a id="sec-233-a"></a>(a) Any employer who provides sick leave for employees shall permit an employee to use in any calendar year the employee’s accrued and available sick leave entitlement, in an amount not less than the sick leave that would be accrued during six months at the employee’s then current rate of entitlement, for the reasons specified in [subdivision (a) of Section 246.5][LAB 246.5(a)]. The designation of sick leave taken for these reasons shall be made at the sole discretion of the employee. This section does not extend the maximum period of leave to which an employee is entitled under Section 12945.2 of the Government Code or under the federal Family and Medical Leave Act of 1993 (29 U.S.C. Sec. 2601 et seq.), regardless of whether the employee receives sick leave compensation during that leave.
+<a id="sec-233-a"></a>(a) Any employer who provides sick leave for employees shall permit an employee to use in any calendar year the employee’s accrued and available sick leave entitlement, in an amount not less than the sick leave that would be accrued during six months at the employee’s then current rate of entitlement, for the reasons specified in [subdivision (a) of Section 246.5][LAB 246.5(a)]. The designation of sick leave taken for these reasons shall be made at the sole discretion of the employee. This section does not extend the maximum period of leave to which an employee is entitled under [Section 12945.2][GOV 12945.2] of the Government Code or under the federal Family and Medical Leave Act of 1993 (29 U.S.C. Sec. 2601 et seq.), regardless of whether the employee receives sick leave compensation during that leave.
 
 <a id="sec-233-b"></a>(b) As used in this section:
 
@@ -1715,7 +1715,7 @@ The court shall award a prevailing plaintiff all reasonable attorney’s fees an
 
 <a id="sec-238.1-a"></a>(a) Where an employer is conducting business in violation of [Section 238][LAB 238], the Labor Commissioner may issue and serve on that employer a stop order prohibiting the use of employee labor by that employer until the employer’s compliance with [Section 238][LAB 238], provided that the stop order would not compromise or imperil public safety or the life, health, and care of vulnerable individuals. The stop order shall also prohibit the employer from continuing to provide services by conducting business using the labor of another business, contractor, or subcontractor. The stop order shall become effective immediately upon the service of the order. Any employee affected by the work stoppage shall be paid by the employer for such time lost, not exceeding 10 days, pending compliance by the employer. The employer may protest the stop order by making and filing with the Labor Commissioner a written request for a hearing within 20 days after service of the stop order. The hearing shall be held within five days from the date of filing the request. The Labor Commissioner shall notify the employer of the time and place of the hearing by mail. At the conclusion of the hearing, the stop order shall be immediately affirmed or dismissed, and within 24 hours thereafter, the Labor Commissioner shall issue and serve on all parties to the hearing by registered or certified mail a written notice of findings, accompanied by written findings. A writ of mandate may be taken from the findings to the appropriate superior court. The writ shall be taken within 45 days after the mailing of the notice of findings accompanied by written findings. The Labor Commissioner may file an action in superior court for injunctive and other appropriate relief to enforce the stop order and shall be entitled to recovery of costs and attorney’s fees if any relief is obtained by the Labor Commissioner.
 
-<a id="sec-238.1-b"></a>(b) Failure of an employer, owner, director, officer, or managing agent of the employer to observe a stop order issued and served upon him or her pursuant to this section is guilty of a misdemeanor punishable by imprisonment in county jail not exceeding 60 days or by a fine not exceeding ten thousand dollars (\$10,000), or both. For the purposes of this section, the term “managing agent” has the same meaning as in subdivision (b) of Section 3294 of the Civil Code.
+<a id="sec-238.1-b"></a>(b) Failure of an employer, owner, director, officer, or managing agent of the employer to observe a stop order issued and served upon him or her pursuant to this section is guilty of a misdemeanor punishable by imprisonment in county jail not exceeding 60 days or by a fine not exceeding ten thousand dollars (\$10,000), or both. For the purposes of this section, the term “managing agent” has the same meaning as in [subdivision (b) of Section 3294][CIV 3294(b)] of the Civil Code.
 
 <p class="history">Added by Stats. 2015, Ch. 803, Sec. 5.   (SB 588)   Effective January 1, 2016.</p>
 
@@ -1745,7 +1745,7 @@ The court shall award a prevailing plaintiff all reasonable attorney’s fees an
 
 <a id="sec-238.3-a"></a>(a) The Labor Commissioner may create a lien on any personal property in California of an employer that conducts business in violation of [Section 238][LAB 238] for the full amount of any wages, interest, and penalties claimed to be owed to any employee. To the extent attorney’s fees are specifically allowed to be recovered by this code, such as by, but not limited to, [subdivision (f) of Section 2673.1][LAB 2673.1(f)] and [Section 2802][LAB 2802], during a hearing pursuant to [Section 98][LAB 98], the Labor Commissioner may include that amount in the lien.
 
-<a id="sec-238.3-b"></a>(b) The Labor Commissioner may create the lien provided in this section by filing a notice of lien with the Secretary of State on the standard form of initial financing statement pursuant to Section 9521 of the Commercial Code. The standard form shall be completed in the following manner:
+<a id="sec-238.3-b"></a>(b) The Labor Commissioner may create the lien provided in this section by filing a notice of lien with the Secretary of State on the standard form of initial financing statement pursuant to [Section 9521][COM 9521] of the Commercial Code. The standard form shall be completed in the following manner:
 
 <a id="sec-238.3-b-1"></a>(1) The Labor Commissioner shall be identified as the secured party.
 
@@ -1757,13 +1757,13 @@ The court shall award a prevailing plaintiff all reasonable attorney’s fees an
 
 <a id="sec-238.3-b-3-B"></a>(B) A general statement of the kind of work furnished by the employee and the dates of employment.
 
-<a id="sec-238.3-c"></a>(c) For the purpose of the Secretary of State’s index pursuant to Sections 9515, 9516, and 9522 of the Commercial Code and for the purpose of the issuance of a certificate pursuant to Section 9519 or 9528 of the Commercial Code, the Secretary of State shall treat a notice of lien pursuant to this section as a financing statement.
+<a id="sec-238.3-c"></a>(c) For the purpose of the Secretary of State’s index pursuant to Sections 9515, 9516, and 9522 of the Commercial Code and for the purpose of the issuance of a certificate pursuant to [Section 9519][COM 9519] or 9528 of the Commercial Code, the Secretary of State shall treat a notice of lien pursuant to this section as a financing statement.
 
 <a id="sec-238.3-d"></a>(d) The lien attaches to all personal property that is owned by the employer at the time of the filing of the notice of lien, or that is subsequently acquired by the employer, that can be made subject to a security interest under the Commercial Code.
 
 <a id="sec-238.3-e"></a>(e) The Labor Commissioner shall file a termination statement, releasing the lien created under this section, upon final satisfaction of any judgment entered in favor of the employee, upon adjudication of the claim in favor of the employer, upon the filing of a surety bond in a form acceptable to the Labor Commissioner sufficient to secure the claim.
 
-<a id="sec-238.3-f"></a>(f) The notice of claim of lien to which the termination statement relates ceases to be effective upon the filing of a termination statement with the office of the Secretary of State. A termination statement for a notice of lien may be filed in the same manner as a termination statement for a financing statement filed pursuant to Section 9513 of the Commercial Code.
+<a id="sec-238.3-f"></a>(f) The notice of claim of lien to which the termination statement relates ceases to be effective upon the filing of a termination statement with the office of the Secretary of State. A termination statement for a notice of lien may be filed in the same manner as a termination statement for a financing statement filed pursuant to [Section 9513][COM 9513] of the Commercial Code.
 
 <a id="sec-238.3-g"></a>(g) Unless the lien is satisfied or released, a lien under this section shall continue until 10 years from the date of its creation.
 
@@ -1781,11 +1781,11 @@ The court shall award a prevailing plaintiff all reasonable attorney’s fees an
 
 #### [238.4.](../../../../src/law/us-ca/LAB/238.4.xml "LAB238.4.20158038") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=238.4.)
 
-<a id="sec-238.4-a"></a>(a) If an employer in the long-term care industry that is also required to obtain a license from the State Department of Public Health or the State Department of Social Services pursuant to Division 2 (commencing with Section 1200) of the Health and Safety Code, is found to be in violation of Section 238, the State Department of Public Health or the State Department of Social Services may deny a new license or the renewal of an existing license for that employer.
+<a id="sec-238.4-a"></a>(a) If an employer in the long-term care industry that is also required to obtain a license from the State Department of Public Health or the State Department of Social Services pursuant to Division 2 (commencing with [Section 1200][HSC 1200]) of the Health and Safety Code, is found to be in violation of Section 238, the State Department of Public Health or the State Department of Social Services may deny a new license or the renewal of an existing license for that employer.
 
 <a id="sec-238.4-b"></a>(b) If the Labor Commissioner finds that an employer in the long-term care industry is conducting business in violation of [Section 238][LAB 238], the Labor Commissioner shall notify the State Department of Public Health or the State Department of Social Services.
 
-<a id="sec-238.4-c"></a>(c) For purposes of this section “long-term care” means the operation of a skilled nursing facility, intermediate care facility, congregate living health facility, hospice facility, adult residential facility, residential care facility for persons with chronic life-threatening illness, residential care facility for the elderly, continuing care retirement community, home health agency, or home care organization, as those terms are used in Division 2 (commencing with Section 1200) of the Health and Safety Code.
+<a id="sec-238.4-c"></a>(c) For purposes of this section “long-term care” means the operation of a skilled nursing facility, intermediate care facility, congregate living health facility, hospice facility, adult residential facility, residential care facility for persons with chronic life-threatening illness, residential care facility for the elderly, continuing care retirement community, home health agency, or home care organization, as those terms are used in Division 2 (commencing with [Section 1200][HSC 1200]) of the Health and Safety Code.
 
 <p class="history">Added by Stats. 2015, Ch. 803, Sec. 8.   (SB 588)   Effective January 1, 2016.</p>
 
@@ -1883,11 +1883,11 @@ As used in this article:
 
 <a id="sec-245.5-a-1"></a>(1) Except as provided in [subdivision (d) of Section 246.5][LAB 246.5(d)], an employee covered by a valid collective bargaining agreement if the agreement expressly provides for the wages, hours of work, and working conditions of employees, and expressly provides for paid sick days or a paid leave or paid time off policy that permits the use of sick days for those employees, final and binding arbitration of disputes concerning the application of its paid sick days provisions, premium wage rates for all overtime hours worked, and regular hourly rate of pay of not less than 30 percent more than the state minimum wage rate.
 
-<a id="sec-245.5-a-2"></a>(2) An employee in the construction industry covered by a valid collective bargaining agreement if the agreement expressly provides for the wages, hours of work, and working conditions of employees, premium wage rates for all overtime hours worked, and regular hourly pay of not less than 30 percent more than the state minimum wage rate, and the agreement either (A) was entered into before January 1, 2015, or (B) expressly waives the requirements of this article in clear and unambiguous terms. For purposes of this subparagraph, “employee in the construction industry” means an employee performing work associated with construction, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, repair work, and any other work as described by Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, and other similar or related occupations or trades.
+<a id="sec-245.5-a-2"></a>(2) An employee in the construction industry covered by a valid collective bargaining agreement if the agreement expressly provides for the wages, hours of work, and working conditions of employees, premium wage rates for all overtime hours worked, and regular hourly pay of not less than 30 percent more than the state minimum wage rate, and the agreement either (A) was entered into before January 1, 2015, or (B) expressly waives the requirements of this article in clear and unambiguous terms. For purposes of this subparagraph, “employee in the construction industry” means an employee performing work associated with construction, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, repair work, and any other work as described by Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code, and other similar or related occupations or trades.
 
 <a id="sec-245.5-a-3"></a>(3) An individual employed by an air carrier as a flight deck or cabin crew member that is subject to Title II of the federal Railway Labor Act (45 U.S.C. Sec. 151 et seq.), provided that the individual is provided with compensated time off equal to or exceeding the amount established in [paragraph (1) of subdivision (b) of Section 246][LAB 246(b)(1)].
 
-<a id="sec-245.5-a-4"></a>(4) An employee of the state, city, county, city and county, district, or any other public entity who is a recipient of a retirement allowance and employed without reinstatement into the employee’s respective retirement system pursuant to either Article 8 (commencing with Section 21220) of Chapter 12 of Part 3 of Division 5 of Title 2 of the Government Code, or Article 8 (commencing with Section 31670) of Chapter 3 of Part 3 of Division 4 of Title 3 of the Government Code.
+<a id="sec-245.5-a-4"></a>(4) An employee of the state, city, county, city and county, district, or any other public entity who is a recipient of a retirement allowance and employed without reinstatement into the employee’s respective retirement system pursuant to either Article 8 (commencing with [Section 21220][GOV 21220]) of Chapter 12 of Part 3 of Division 5 of Title 2 of the Government Code, or Article 8 (commencing with [Section 31670][GOV 31670]) of Chapter 3 of Part 3 of Division 4 of Title 3 of the Government Code.
 
 <a id="sec-245.5-a-5"></a>(5) An employee as defined in Section 351(d) of Title 45 of the United States Code.
 
@@ -1913,7 +1913,7 @@ As used in this article:
 
 <a id="sec-245.5-c-8"></a>(8) A designated person, which, for purposes of this article, means a person identified by the employee at the time the employee requests paid sick days. An employer may limit an employee to one designated person per 12-month period for paid sick days.
 
-<a id="sec-245.5-d"></a>(d) “Health care provider” has the same meaning as defined in Section 12945.2 of the Government Code.
+<a id="sec-245.5-d"></a>(d) “Health care provider” has the same meaning as defined in [Section 12945.2][GOV 12945.2] of the Government Code.
 
 <a id="sec-245.5-e"></a>(e) “Paid sick days” means time that is compensated at the same wage as the employee normally earns during regular work hours and is provided by an employer to an employee for the purposes described in [Section 246.5][LAB 246.5].
 
@@ -1923,9 +1923,9 @@ As used in this article:
 
 #### [246.](../../../../src/law/us-ca/LAB/246.xml "LAB246.20233092") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=246.)
 
-<a id="sec-246-a"></a><a id="sec-246-a-1"></a>(a) (1) An employee who, on or after July 1, 2015, works in California for the same employer for 30 or more days within a year from the commencement of employment is entitled to paid sick days as specified in this section. For an individual provider of waiver personal care services under Section 14132.97 of the Welfare and Institutions Code who also provides in-home supportive services in an applicable month, eligibility shall be determined based on the aggregate number of monthly hours worked between in-home supportive services and waiver personal care services pursuant to subdivision (d) of Section 14132.971.
+<a id="sec-246-a"></a><a id="sec-246-a-1"></a>(a) (1) An employee who, on or after July 1, 2015, works in California for the same employer for 30 or more days within a year from the commencement of employment is entitled to paid sick days as specified in this section. For an individual provider of waiver personal care services under [Section 14132.97][WIC 14132.97] of the Welfare and Institutions Code who also provides in-home supportive services in an applicable month, eligibility shall be determined based on the aggregate number of monthly hours worked between in-home supportive services and waiver personal care services pursuant to subdivision (d) of Section 14132.971.
 
-<a id="sec-246-a-2"></a>(2) On and after July 1, 2018, a provider of in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, who works in California for 30 or more days within a year from the commencement of employment is entitled to paid sick days as specified in subdivision (e) and subject to the rate of accrual in paragraph (1) of subdivision (b). For an individual provider of waiver personal care services under Section 14132.97 of the Welfare and Institutions Code, entitlement to paid sick days begins on July 1, 2019.
+<a id="sec-246-a-2"></a>(2) On and after July 1, 2018, a provider of in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, who works in California for 30 or more days within a year from the commencement of employment is entitled to paid sick days as specified in subdivision (e) and subject to the rate of accrual in paragraph (1) of subdivision (b). For an individual provider of waiver personal care services under [Section 14132.97][WIC 14132.97] of the Welfare and Institutions Code, entitlement to paid sick days begins on July 1, 2019.
 
 <a id="sec-246-b"></a><a id="sec-246-b-1"></a>(b) (1) An employee shall accrue paid sick days at the rate of not less than one hour per every 30 hours worked, beginning at the commencement of employment or the operative date of this article, whichever is later, subject to the use and accrual limitations set forth in this section.
 
@@ -1985,7 +1985,7 @@ As used in this article:
 
 <a id="sec-246-p"></a>(p) No later than February 1, 2019, the State Department of Social Services, in consultation with the Department of Finance and stakeholders, shall reconvene the paid sick leave workgroup for in-home supportive services providers. The workgroup shall discuss how paid sick leave affects the provision of in-home supportive services. The workgroup shall consider the potential need for a process to cover an in-home supportive services recipient’s authorized hours when a provider needs to utilize their sick time. This workgroup shall finish its work by November 1, 2019.
 
-<a id="sec-246-q"></a>(q) Notwithstanding the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), the State Department of Social Services may implement, interpret, or make specific this section by means of an all-county letter, or similar instructions, without taking any regulatory action.
+<a id="sec-246-q"></a>(q) Notwithstanding the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), the State Department of Social Services may implement, interpret, or make specific this section by means of an all-county letter, or similar instructions, without taking any regulatory action.
 
 <a id="sec-246-r"></a>(r) Subdivisions (g), (h), (i), (l), (m), and (n) shall preempt any local ordinance to the contrary.
 
@@ -2001,13 +2001,13 @@ As used in this article:
 
 <a id="sec-246.5-a-2"></a><a id="sec-246.5-a-2-A"></a>(2) (A) For leave taken or requested on or before December 31, 2024, for a purpose described in [subdivision (c) of Section 230][LAB 230(c)] or [subdivision (a) of Section 230.1][LAB 230.1(a)].
 
-<a id="sec-246.5-a-2-B"></a>(B) For leave taken or requested on or after January 1, 2025, for a purpose described in paragraph (1), (2), or (3) of subdivision (a) of, or subdivision (b) of, Section 12945.8 of the Government Code.
+<a id="sec-246.5-a-2-B"></a>(B) For leave taken or requested on or after January 1, 2025, for a purpose described in paragraph (1), (2), or (3) of subdivision (a) of, or subdivision (b) of, [Section 12945.8][GOV 12945.8] of the Government Code.
 
-<a id="sec-246.5-a-2-C"></a>(C) For leave taken or requested on or after January 1, 2026, for a purpose described in paragraph (4) of subdivision (a) of Section 12945.8 of the Government Code.
+<a id="sec-246.5-a-2-C"></a>(C) For leave taken or requested on or after January 1, 2026, for a purpose described in [paragraph (4) of subdivision (a) of Section 12945.8][GOV 12945.8(a)(4)] of the Government Code.
 
 <a id="sec-246.5-a-3"></a><a id="sec-246.5-a-3-A"></a>(3) (A) For an employee who is an agricultural employee, as defined in [Section 9110][LAB 9110], who works outside and who is entitled to paid sick days under this article, to avoid smoke, heat, or flooding conditions created by a local or state emergency, including, but not limited to, when the employee’s worksite is closed due to the smoke, heat, or flooding conditions.
 
-<a id="sec-246.5-a-3-B"></a>(B)  For purposes of this paragraph, there are smoke, heat, or flood conditions created by a local or state emergency if the Governor proclaims a state of emergency pursuant to Section 8625 of the Government Code, or a local emergency is proclaimed pursuant to Section 8630 of the Government Code, due to smoke, heat, or flooding conditions that prevent agricultural employees from working.
+<a id="sec-246.5-a-3-B"></a>(B)  For purposes of this paragraph, there are smoke, heat, or flood conditions created by a local or state emergency if the Governor proclaims a state of emergency pursuant to [Section 8625][GOV 8625] of the Government Code, or a local emergency is proclaimed pursuant to [Section 8630][GOV 8630] of the Government Code, due to smoke, heat, or flooding conditions that prevent agricultural employees from working.
 
 <a id="sec-246.5-b"></a>(b) An employer shall not require as a condition of using paid sick days that the employee search for or find a replacement worker to cover the days during which the employee uses paid sick days.
 
@@ -2069,13 +2069,13 @@ As used in this article:
 
 <a id="sec-248-a-2-A-i"></a>(i) The person works in an industry or occupation defined in paragraph (B) of Section 2 of IWC Wage Order 3-2001, paragraph (H) of Section 2 of IWC Wage Order 8-2001, paragraph (H) of Section 2 of IWC Wage Order 13-2001, or paragraph (D) of Section 2 of IWC Wage Order 14-2001.
 
-<a id="sec-248-a-2-A-ii"></a>(ii) The person works for a hiring entity that operates a food facility, as defined in Section 113789 of the Health and Safety Code.
+<a id="sec-248-a-2-A-ii"></a>(ii) The person works for a hiring entity that operates a food facility, as defined in [Section 113789][HSC 113789] of the Health and Safety Code.
 
-<a id="sec-248-a-2-A-iii"></a>(iii) The person delivers food from a food facility, as defined in Section 113789 of the Health and Safety Code, for or through a hiring entity.
+<a id="sec-248-a-2-A-iii"></a>(iii) The person delivers food from a food facility, as defined in [Section 113789][HSC 113789] of the Health and Safety Code, for or through a hiring entity.
 
 <a id="sec-248-a-2-B"></a>(B) The person leaves the person’s home or other place of residence to perform work for or through the person’s hiring entity.
 
-<a id="sec-248-a-3"></a>(3) “Hiring entity” means a private sole proprietorship or any kind of private entity whatsoever, including, but not limited to, any kind of corporation, partnership, limited liability company, limited liability partnership, or any other kind of business enterprise, and specifically including, but not limited to, any delivery network company, as defined in subdivision (b) of Section 6041.5 of the Revenue and Taxation Code, and any transportation network company, as defined in subdivision (c) of Section 5431 of the Public Utilities Code, that has 500 or more employees in the United States. For purposes of this paragraph, Section 826.40(a)(1) and (2) of Title 29 of the Code of Federal Regulations shall be used to determine the number of employees that the hiring entity employs.
+<a id="sec-248-a-3"></a>(3) “Hiring entity” means a private sole proprietorship or any kind of private entity whatsoever, including, but not limited to, any kind of corporation, partnership, limited liability company, limited liability partnership, or any other kind of business enterprise, and specifically including, but not limited to, any delivery network company, as defined in [subdivision (b) of Section 6041.5][RTC 6041.5(b)] of the Revenue and Taxation Code, and any transportation network company, as defined in [subdivision (c) of Section 5431][PUC 5431(c)] of the Public Utilities Code, that has 500 or more employees in the United States. For purposes of this paragraph, Section 826.40(a)(1) and (2) of Title 29 of the Code of Federal Regulations shall be used to determine the number of employees that the hiring entity employs.
 
 <a id="sec-248-a-4"></a>(4) “IWC Wage Order” means a wage order of the Industrial Welfare Commission.
 
@@ -2123,7 +2123,7 @@ As used in this article:
 
 <a id="sec-248-c"></a>(c) Notwithstanding subdivision (b), if a hiring entity already provides the relevant food sector worker with a supplemental benefit, such as supplemental paid leave, that is payable for the reasons listed in paragraph (1) of subdivision (b) and that would compensate the food sector worker in an amount equal to or greater than the amount of compensation for taking COVID-19 food sector supplemental paid sick leave to which the food sector worker would otherwise be entitled as set forth under paragraph (3) of subdivision (b), then the hiring entity may count the hours of the other paid benefit or leave towards the total number of hours of COVID-19 food sector supplemental paid sick leave that the hiring entity is required to provide to the food sector worker under paragraph (2) of subdivision (b). For purposes of the foregoing, the other supplemental paid benefit or leave that may be counted does not include paid sick leave to which the food sector worker is entitled under [Section 246][LAB 246], but may include paid leave already provided by the hiring entity pursuant to Executive Order N-51-20 or supplemental paid leave provided pursuant to federal or local law for the same reasons set forth in paragraph (1) of subdivision (b).
 
-<a id="sec-248-d"></a><a id="sec-248-d-1"></a>(d) (1) In addition to other remedies as may be provided by the laws of this state or its subdivisions, including, but not limited to, the remedies available to redress any unlawful business practice under Chapter 5 (commencing with Section 17200) of Part 2 of Division 7 of the Business and Professions Code, the Labor Commissioner shall enforce this section. For purposes of such enforcement and to implement COVID-19 food sector supplemental paid sick leave, this section shall apply as follows:
+<a id="sec-248-d"></a><a id="sec-248-d-1"></a>(d) (1) In addition to other remedies as may be provided by the laws of this state or its subdivisions, including, but not limited to, the remedies available to redress any unlawful business practice under Chapter 5 (commencing with [Section 17200][BPC 17200]) of Part 2 of Division 7 of the Business and Professions Code, the Labor Commissioner shall enforce this section. For purposes of such enforcement and to implement COVID-19 food sector supplemental paid sick leave, this section shall apply as follows:
 
 <a id="sec-248-d-1-A"></a>(A) The Labor Commissioner shall enforce this section as if COVID-19 food sector supplemental paid sick leave constitutes “paid sick days,” “paid sick leave,” or “sick leave” under [subdivision (n) of Section 246][LAB 246(n)], subdivisions (b) and (c) of [Section 246.5][LAB 246.5], [Section 247][LAB 247], [Section 247.5][LAB 247.5], and [Section 248.5][LAB 248.5]. Any claim by a covered worker that is enforceable by the Labor Commissioner for supplemental paid sick leave pursuant to Executive Order N-51-20 shall also be enforceable through this section.
 
@@ -2157,9 +2157,9 @@ As used in this article:
 
 <a id="sec-248.1-a-2-C-i"></a>(i) A person who works in an industry or occupation defined in paragraph (B) of Section 2 of IWC Wage Order 3-2001, paragraph (H) of Section 2 of IWC Wage Order 8-2001, paragraph (H) of Section 2 of IWC Wage Order 13-2001, or paragraph (D) of Section 2 of IWC Wage Order 14-2001.
 
-<a id="sec-248.1-a-2-C-ii"></a>(ii) A person who works for a hiring entity that operates a food facility, as defined in Section 113789 of the Health and Safety Code.
+<a id="sec-248.1-a-2-C-ii"></a>(ii) A person who works for a hiring entity that operates a food facility, as defined in [Section 113789][HSC 113789] of the Health and Safety Code.
 
-<a id="sec-248.1-a-2-C-iii"></a>(iii) A person who delivers food from a food facility, as defined in Section 113789 of the Health and Safety Code, for or through a hiring entity.
+<a id="sec-248.1-a-2-C-iii"></a>(iii) A person who delivers food from a food facility, as defined in [Section 113789][HSC 113789] of the Health and Safety Code, for or through a hiring entity.
 
 <a id="sec-248.1-a-3"></a>(3) “Hiring entity” means either of the following:
 
@@ -2199,7 +2199,7 @@ As used in this article:
 
 <a id="sec-248.1-b-2-B-v"></a>(v) A fire department that serves a United States Department of Defense installation and whose firefighters are certified by the United States Department of Defense as meeting its standards for firefighters.
 
-<a id="sec-248.1-b-2-B-vi"></a>(vi) A fire department that serves a National Aeronautics and Space Administration installation and that adheres to training standards established in accordance with Article 4 (commencing with Section 13155) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
+<a id="sec-248.1-b-2-B-vi"></a>(vi) A fire department that serves a National Aeronautics and Space Administration installation and that adheres to training standards established in accordance with Article 4 (commencing with [Section 13155][HSC 13155]) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
 
 <a id="sec-248.1-b-2-B-vii"></a>(vii) A fire department that provides fire protection to a commercial airport regulated by the Federal Aviation Administration (FAA) under Part 139 (commencing with Section 139.1) of Subchapter G of Chapter 1 of Title 14 of the Federal Code of Regulations whose firefighters are trained and certified by the State Fire Marshal as meeting the standards of Fire Control 5 and Section 139.319 of Title 14 of the Federal Code of Regulations.
 
@@ -2235,7 +2235,7 @@ As used in this article:
 
 <a id="sec-248.1-c"></a>(c) Notwithstanding subdivision (b), if a hiring entity already provides a covered worker with a supplemental benefit, such as supplemental paid leave, that is payable for the reasons listed in paragraph (1) of subdivision (b) and that would compensate the covered worker in an amount equal to or greater than the amount of compensation for COVID-19 supplemental paid sick leave to which the covered worker is entitled as set forth under paragraph (3) of subdivision (b), then the hiring entity may count the hours of the other paid benefit or leave towards the total number of hours of COVID-19 supplemental paid sick leave that the hiring entity is required to provide to the covered worker under paragraph (2) of subdivision (b). For purposes of the foregoing, the other supplemental paid benefit or leave that may be counted does not include paid sick leave to which the covered worker is entitled under [Section 246][LAB 246], but may include paid leave already provided by the hiring entity pursuant to Executive Order N-51-20 or [Section 248][LAB 248], or supplemental paid leave provided pursuant to federal or local law for the same reasons set forth in paragraph (1) of subdivision (b). Additionally, if a hiring entity already provided supplemental paid leave between March 4, 2020, and the effective date of this section for the reasons listed in paragraph (1) of subdivision (b) but did not compensate the covered worker in an amount equal to or greater than the amount of compensation for COVID-19 supplemental paid sick leave to which the covered worker is entitled as set forth under paragraph (3) of subdivision (b), the employer may retroactively provide supplemental pay to the covered worker to satisfy the compensation requirements under paragraph (3) of subdivision (b), in which case those hours may count towards the total number of hours of COVID-19 supplemental paid sick leave required under paragraph (2) of subdivision (b).
 
-<a id="sec-248.1-d"></a><a id="sec-248.1-d-1"></a>(d) (1) In addition to other remedies as may be provided by the laws of this state or its subdivisions, including, but not limited to, the remedies available to redress any unlawful business practice under Chapter 5 (commencing with Section 17200) of Part 2 of Division 7 of the Business and Professions Code, the Labor Commissioner shall enforce this section. For purposes of such enforcement and to implement COVID-19 supplemental paid sick leave, this section shall apply as follows:
+<a id="sec-248.1-d"></a><a id="sec-248.1-d-1"></a>(d) (1) In addition to other remedies as may be provided by the laws of this state or its subdivisions, including, but not limited to, the remedies available to redress any unlawful business practice under Chapter 5 (commencing with [Section 17200][BPC 17200]) of Part 2 of Division 7 of the Business and Professions Code, the Labor Commissioner shall enforce this section. For purposes of such enforcement and to implement COVID-19 supplemental paid sick leave, this section shall apply as follows:
 
 <a id="sec-248.1-d-1-A"></a>(A) The Labor Commissioner shall enforce this section as if COVID-19 supplemental paid sick leave constitutes “paid sick days,” “paid sick leave,” or “sick leave” under subdivisions (i) and (n) of [Section 246][LAB 246], subdivisions (b) and (c) of [Section 246.5][LAB 246.5], [Section 247][LAB 247], [Section 247.5][LAB 247.5], and [Section 248.5][LAB 248.5]. However, the requirement in [subdivision (i) of Section 246][LAB 246(i)] is not enforceable until the next full pay period following the date of enactment of this section.
 
@@ -2275,7 +2275,7 @@ As used in this article:
 
 <a id="sec-248.2-a-4-E"></a>(E) A fire department that serves a United States Department of Defense installation and whose firefighters are certified by the United States Department of Defense as meeting its standards for firefighters.
 
-<a id="sec-248.2-a-4-F"></a>(F) A fire department that serves a National Aeronautics and Space Administration installation and that adheres to training standards established in accordance with Article 4 (commencing with Section 13155) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
+<a id="sec-248.2-a-4-F"></a>(F) A fire department that serves a National Aeronautics and Space Administration installation and that adheres to training standards established in accordance with Article 4 (commencing with [Section 13155][HSC 13155]) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
 
 <a id="sec-248.2-a-4-G"></a>(G) A fire department that provides fire protection to a commercial airport regulated by the Federal Aviation Administration (FAA) under Part 139 (commencing with Section 139.1) of Subchapter G of Chapter 1 of Title 14 of the Federal Code of Regulations whose firefighters are trained and certified by the State Fire Marshal as meeting the standards of Fire Control 5 and Section 139.319 of Title 14 of the Federal Code of Regulations.
 
@@ -2347,7 +2347,7 @@ As used in this article:
 
 <a id="sec-248.2-c"></a>(c) Notwithstanding subdivision (b), if an employer pays a covered employee another supplemental benefit for leave taken on or after January 1, 2021, that is payable for the reasons listed in paragraph (1) of subdivision (b) and that compensates the covered employee in an amount equal to or greater than the amount of compensation for COVID-19 supplemental paid sick leave to which the covered employee is entitled as set forth under paragraph (3) of subdivision (b), then the employer may count the hours of the other paid benefit or leave towards the total number of hours of COVID-19 supplemental paid sick leave that the employer is required to provide to the covered employee under paragraph (2) of subdivision (b). For purposes of the foregoing, the other supplemental benefit for leave taken that may be counted does not include paid sick leave to which the covered employee is entitled under [Section 246][LAB 246], [subdivision (e) of Section 248][LAB 248(e)], or [subdivision (f) of Section 248.1][LAB 248.1(f)] but may include paid leave provided by the employer pursuant to any federal or local law in effect or that became effective on or after January 1, 2021, if the paid leave is provided to the covered employee under that law for any of the same reasons set forth in paragraph (1) of subdivision (b).
 
-<a id="sec-248.2-d"></a>(d) In addition to other remedies as may be provided by the laws of this state or its subdivisions, including, but not limited to, the remedies available to redress any unlawful business practice under Chapter 5 (commencing with Section 17200) of Part 2 of Division 7 of the Business and Professions Code, the Labor Commissioner shall enforce this section. For purposes of enforcement and to implement COVID-19 supplemental paid sick leave, this section shall apply as follows:
+<a id="sec-248.2-d"></a>(d) In addition to other remedies as may be provided by the laws of this state or its subdivisions, including, but not limited to, the remedies available to redress any unlawful business practice under Chapter 5 (commencing with [Section 17200][BPC 17200]) of Part 2 of Division 7 of the Business and Professions Code, the Labor Commissioner shall enforce this section. For purposes of enforcement and to implement COVID-19 supplemental paid sick leave, this section shall apply as follows:
 
 <a id="sec-248.2-d-1"></a>(1) The Labor Commissioner shall enforce this section as if COVID-19 supplemental paid sick leave constitutes “paid sick days,” “paid sick leave,” or “sick leave” under subdivisions (i) and (n) of [Section 246][LAB 246], subdivisions (b) and (c) of [Section 246.5][LAB 246.5], [Section 247][LAB 247], [Section 247.5][LAB 247.5], and [Section 248.5][LAB 248.5].
 
@@ -2379,7 +2379,7 @@ As used in this article:
 
 <a id="sec-248.2-g"></a>(g) The provisions of this section are severable. If any provision of this section or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
 
-<a id="sec-248.2-h"></a>(h) The provisions of this section shall not apply to providers of in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to Section 14132.97 of the Welfare and Institutions Code.
+<a id="sec-248.2-h"></a>(h) The provisions of this section shall not apply to providers of in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to [Section 14132.97][WIC 14132.97] of the Welfare and Institutions Code.
 
 <p class="history">Added by Stats. 2021, Ch. 13, Sec. 1.   (SB 95)   Effective March 19, 2021.</p>
 
@@ -2391,9 +2391,9 @@ As used in this article:
 
 <a id="sec-248.3-a-1"></a>(1) “COVID-19 supplemental paid sick leave” means supplemental paid sick leave provided pursuant to this section.
 
-<a id="sec-248.3-a-2"></a>(2) “Provider” or “providers” means a provider of in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to Section 14132.97 of the Welfare and Institutions Code.
+<a id="sec-248.3-a-2"></a>(2) “Provider” or “providers” means a provider of in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to [Section 14132.97][WIC 14132.97] of the Welfare and Institutions Code.
 
-<a id="sec-248.3-a-3"></a>(3) “Work” or “worked” means providing authorized in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to Section 14132.97 of the Welfare and Institutions Code, to an eligible recipient.
+<a id="sec-248.3-a-3"></a>(3) “Work” or “worked” means providing authorized in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to [Section 14132.97][WIC 14132.97] of the Welfare and Institutions Code, to an eligible recipient.
 
 <a id="sec-248.3-b"></a>(b) A provider shall be entitled to COVID-19 supplemental paid sick leave as follows:
 
@@ -2451,7 +2451,7 @@ As used in this article:
 
 <a id="sec-248.3-f"></a>(f) The provisions of this section are severable. If any provision of this section or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
 
-<a id="sec-248.3-g"></a>(g) Notwithstanding the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), the State Department of Social Services and the State Department of Health Care Services may implement, interpret, or make specific this section by means of all-county letters or similar instructions, without taking any regulatory action.
+<a id="sec-248.3-g"></a>(g) Notwithstanding the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), the State Department of Social Services and the State Department of Health Care Services may implement, interpret, or make specific this section by means of all-county letters or similar instructions, without taking any regulatory action.
 
 <p class="history">Added by Stats. 2021, Ch. 13, Sec. 2.   (SB 95)   Effective March 19, 2021.</p>
 
@@ -2473,7 +2473,7 @@ As used in this article:
 
 <a id="sec-248.5-e"></a>(e) The Labor Commissioner or the Attorney General may bring a civil action in a court of competent jurisdiction against the employer or other person violating this article and, upon prevailing, shall be entitled to collect legal or equitable relief on behalf of the aggrieved as may be appropriate to remedy the violation, including reinstatement, backpay, the payment of sick days unlawfully withheld, the payment of an additional sum, not to exceed an aggregate penalty of four thousand dollars (\$4,000), as liquidated damages in the amount of fifty dollars (\$50) to each employee or person whose rights under this article were violated for each day or portion thereof that the violation occurred or continued, plus, if the employer has unlawfully withheld paid sick days to an employee, the dollar amount of paid sick days withheld from the employee multiplied by three; or two hundred fifty dollars (\$250), whichever amount is greater; and reinstatement in employment or injunctive relief; and further shall be awarded reasonable attorney’s fees and costs, provided, however, that any person or entity enforcing this article on behalf of the public as provided for under applicable state law shall, upon prevailing, be entitled only to equitable, injunctive, or restitutionary relief, and reasonable attorney’s fees and costs.
 
-<a id="sec-248.5-f"></a>(f) In an administrative or civil action brought under this article, the Labor Commissioner or court, as the case may be, shall award interest on all amounts due and unpaid at the rate of interest specified in subdivision (b) of Section 3289 of the Civil Code.
+<a id="sec-248.5-f"></a>(f) In an administrative or civil action brought under this article, the Labor Commissioner or court, as the case may be, shall award interest on all amounts due and unpaid at the rate of interest specified in [subdivision (b) of Section 3289][CIV 3289(b)] of the Civil Code.
 
 <a id="sec-248.5-g"></a>(g) The remedies, penalties, and procedures provided under this article are cumulative.
 
@@ -2507,7 +2507,7 @@ As used in this article:
 
 <a id="sec-248.6-a-5-E"></a>(E) A fire department that serves a United States Department of Defense installation and whose firefighters are certified by the United States Department of Defense as meeting its standards for firefighters.
 
-<a id="sec-248.6-a-5-F"></a>(F) A fire department that serves a National Aeronautics and Space Administration installation and that adheres to training standards established in accordance with Article 4 (commencing with Section 13155) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
+<a id="sec-248.6-a-5-F"></a>(F) A fire department that serves a National Aeronautics and Space Administration installation and that adheres to training standards established in accordance with Article 4 (commencing with [Section 13155][HSC 13155]) of Chapter 1 of Part 2 of Division 12 of the Health and Safety Code.
 
 <a id="sec-248.6-a-5-G"></a>(G) A fire department that provides fire protection to a commercial airport regulated by the Federal Aviation Administration (FAA) under Part 139 (commencing with Section 139.1) of Subchapter G of Chapter 1 of Title 14 of the Federal Code of Regulations whose firefighters are trained and certified by the State Fire Marshal as meeting the standards of Fire Control 5 and Section 139.319 of Title 14 of the Federal Code of Regulations.
 
@@ -2591,7 +2591,7 @@ As used in this article:
 
 <a id="sec-248.6-c"></a>(c) Notwithstanding subdivision (b), if an employer pays a covered employee another supplemental benefit for leave taken on or after January 1, 2022, that is payable for the reasons listed in paragraph (1) of subdivision (b) and that compensates the covered employee in an amount equal to or greater than the amount of compensation for COVID-19 supplemental paid sick leave to which the covered employee is entitled as set forth under paragraph (3) of subdivision (b), then the employer may count the hours of the other paid benefit or leave towards the total number of hours of COVID-19 supplemental paid sick leave that the employer is required to provide to the covered employee under paragraph (2) of subdivision (b). For purposes of the foregoing, the other supplemental benefit for leave taken that may be counted does not include paid sick leave to which the covered employee is entitled under [Section 246][LAB 246], [subdivision (e) of Section 248][LAB 248(e)], [subdivision (f) of Section 248.1][LAB 248.1(f)], or [subdivision (f) of Section 248.2][LAB 248.2(f)] but may include paid leave provided by the employer pursuant to any federal or local law in effect or that became effective on or after January 1, 2022, if the paid leave is provided to the covered employee under that law for any of the same reasons set forth in paragraph (1) of subdivision (b).
 
-<a id="sec-248.6-d"></a>(d) In addition to other remedies as may be provided by the laws of this state or its subdivisions, including, but not limited to, the remedies available to redress any unlawful business practice under Chapter 5 (commencing with Section 17200) of Part 2 of Division 7 of the Business and Professions Code, the Labor Commissioner shall enforce this section. For purposes of enforcement and to implement COVID-19 supplemental paid sick leave, this section shall apply as follows:
+<a id="sec-248.6-d"></a>(d) In addition to other remedies as may be provided by the laws of this state or its subdivisions, including, but not limited to, the remedies available to redress any unlawful business practice under Chapter 5 (commencing with [Section 17200][BPC 17200]) of Part 2 of Division 7 of the Business and Professions Code, the Labor Commissioner shall enforce this section. For purposes of enforcement and to implement COVID-19 supplemental paid sick leave, this section shall apply as follows:
 
 <a id="sec-248.6-d-1"></a>(1) The Labor Commissioner shall enforce this section as if COVID-19 supplemental paid sick leave constitutes “paid sick days,” “paid sick leave,” or “sick leave” under subdivisions (i) and (n) of [Section 246][LAB 246], subdivisions (b) and (c) of [Section 246.5][LAB 246.5], [Section 247][LAB 247], [Section 247.5][LAB 247.5], and [Section 248.5][LAB 248.5].
 
@@ -2619,7 +2619,7 @@ As used in this article:
 
 <a id="sec-248.6-g"></a>(g) The provisions of this section are severable. If any provision of this section or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
 
-<a id="sec-248.6-h"></a>(h) The provisions of this section shall not apply to providers of in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to Section 14132.97 of the Welfare and Institutions Code.
+<a id="sec-248.6-h"></a>(h) The provisions of this section shall not apply to providers of in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to [Section 14132.97][WIC 14132.97] of the Welfare and Institutions Code.
 
 <p class="history">Amended by Stats. 2022, Ch. 736, Sec. 2.   (AB 152)   Effective September 29, 2022.</p>
 
@@ -2633,9 +2633,9 @@ As used in this article:
 
 <a id="sec-248.7-a-2"></a>(2) “Family member” has the same meaning as in [subdivision (c) of Section 245.5][LAB 245.5(c)].
 
-<a id="sec-248.7-a-3"></a>(3) “Provider” or “providers” means a provider of in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to Section 14132.97 of the Welfare and Institutions Code.
+<a id="sec-248.7-a-3"></a>(3) “Provider” or “providers” means a provider of in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to [Section 14132.97][WIC 14132.97] of the Welfare and Institutions Code.
 
-<a id="sec-248.7-a-4"></a>(4) “Work” or “worked” means providing authorized in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to Section 14132.97 of the Welfare and Institutions Code, to an eligible recipient.
+<a id="sec-248.7-a-4"></a>(4) “Work” or “worked” means providing authorized in-home supportive services under Section 14132.95, 14132.952, or 14132.956 of, or Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of, the Welfare and Institutions Code, or waiver personal care services pursuant to [Section 14132.97][WIC 14132.97] of the Welfare and Institutions Code, to an eligible recipient.
 
 <a id="sec-248.7-b"></a>(b) A provider shall be entitled to COVID-19 supplemental paid sick leave as follows:
 
@@ -2695,7 +2695,7 @@ As used in this article:
 
 <a id="sec-248.7-f"></a>(f) The provisions of this section are severable. If any provision of this section or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
 
-<a id="sec-248.7-g"></a>(g) Notwithstanding the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), the State Department of Social Services and the State Department of Health Care Services may implement, interpret, or make specific this section by means of all-county letters or similar instructions, without taking any regulatory action.
+<a id="sec-248.7-g"></a>(g) Notwithstanding the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), the State Department of Social Services and the State Department of Health Care Services may implement, interpret, or make specific this section by means of all-county letters or similar instructions, without taking any regulatory action.
 
 <p class="history">Amended by Stats. 2022, Ch. 736, Sec. 3.   (AB 152)   Effective September 29, 2022.</p>
 
@@ -2871,7 +2871,7 @@ Every person, agent, or officer thereof engaged in the businesses specified in [
 
 <a id="sec-273-a-2"></a>(2) “Farm labor contractor” has the same meaning as set forth in [Section 1682][LAB 1682].
 
-<a id="sec-273-a-3"></a>(3) “Final judgment issued by a court” means a judgment with respect to which all possibility of a direct attack, by way of appeal, motion for a new trial, or motion pursuant to Section 663 of the Code of Civil Procedure to vacate the judgment, has been exhausted and also includes any final arbitration award where the time to file a petition for a trial de novo or a petition to vacate or correct the arbitration award has expired, and no petition is pending.
+<a id="sec-273-a-3"></a>(3) “Final judgment issued by a court” means a judgment with respect to which all possibility of a direct attack, by way of appeal, motion for a new trial, or motion pursuant to [Section 663][CCP 663] of the Code of Civil Procedure to vacate the judgment, has been exhausted and also includes any final arbitration award where the time to file a petition for a trial de novo or a petition to vacate or correct the arbitration award has expired, and no petition is pending.
 
 <a id="sec-273-a-4"></a>(4) “Garment manufacturer” means a person engaged in garment manufacturing as described in [Section 2671][LAB 2671].
 
@@ -2995,7 +2995,7 @@ It is the intent of the Legislature to do all of the following:
 
 ### [300.](../../../../src/law/us-ca/LAB/300.xml "LAB300.199216399") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=300.)
 
-<a id="sec-300-a"></a>(a) As used in this section, the phrase “assignment of wages” includes the sale or assignment of, or giving of an order for, wages or salary but does not include an order or assignment made pursuant to Chapter 8 (commencing with Section 5200) of Part 5 of Division 9 of the Family Code or Section 3088 of the Probate Code.
+<a id="sec-300-a"></a>(a) As used in this section, the phrase “assignment of wages” includes the sale or assignment of, or giving of an order for, wages or salary but does not include an order or assignment made pursuant to Chapter 8 (commencing with [Section 5200][FAM 5200]) of Part 5 of Division 9 of the Family Code or [Section 3088][PROB 3088] of the Probate Code.
 
 <a id="sec-300-b"></a>(b) No assignment of wages, earned or to be earned, is valid unless all of the following conditions are satisfied:
 
@@ -3267,7 +3267,7 @@ If an employee or applicant signs any instrument relating to the obtaining or ho
 
 <a id="sec-432.3-e"></a>(e) [Section 433][LAB 433] does not apply to this section.
 
-<a id="sec-432.3-f"></a>(f) This section does not apply to salary history information disclosable to the public pursuant to federal or state law, including the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code) or the federal Freedom of Information Act (Section 552 of Title 5 of the United States Code).
+<a id="sec-432.3-f"></a>(f) This section does not apply to salary history information disclosable to the public pursuant to federal or state law, including the California Public Records Act (Division 10 (commencing with [Section 7920.000][GOV 7920.000]) of Title 1 of the Government Code) or the federal Freedom of Information Act (Section 552 of Title 5 of the United States Code).
 
 <a id="sec-432.3-g"></a>(g) This section applies to all employers, including state and local government employers and the Legislature.
 
@@ -3301,7 +3301,7 @@ No employer, or agent, manager, superintendent, or officer thereof, shall requir
 
 #### [432.6.](../../../../src/law/us-ca/LAB/432.6.xml "LAB432.6.20197113") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=432.6.)
 
-<a id="sec-432.6-a"></a>(a) A person shall not, as a condition of employment, continued employment, or the receipt of any employment-related benefit, require any applicant for employment or any employee to waive any right, forum, or procedure for a violation of any provision of the California Fair Employment and Housing Act (Part 2.8 (commencing with Section 12900) of Division 3 of Title 2 of the Government Code) or this code, including the right to file and pursue a civil action or a complaint with, or otherwise notify, any state agency, other public prosecutor, law enforcement agency, or any court or other governmental entity of any alleged violation.
+<a id="sec-432.6-a"></a>(a) A person shall not, as a condition of employment, continued employment, or the receipt of any employment-related benefit, require any applicant for employment or any employee to waive any right, forum, or procedure for a violation of any provision of the California Fair Employment and Housing Act (Part 2.8 (commencing with [Section 12900][GOV 12900]) of Division 3 of Title 2 of the Government Code) or this code, including the right to file and pursue a civil action or a complaint with, or otherwise notify, any state agency, other public prosecutor, law enforcement agency, or any court or other governmental entity of any alleged violation.
 
 <a id="sec-432.6-b"></a>(b) An employer shall not threaten, retaliate or discriminate against, or terminate any applicant for employment or any employee because of the refusal to consent to the waiver of any right, forum, or procedure for a violation of the California Fair Employment and Housing Act or this code, including the right to file and pursue a civil action or a complaint with, or otherwise notify, any state agency, other public prosecutor, law enforcement agency, or any court or other governmental entity of any alleged violation.
 
@@ -3335,19 +3335,19 @@ No employer, or agent, manager, superintendent, or officer thereof, shall requir
 
 <a id="sec-432.7-a-3-B"></a>(B) “Conviction” does not include, and shall not be construed to include, any adjudication by a juvenile court or any other court order or action taken with respect to a person who is under the process and jurisdiction of the juvenile court.
 
-<a id="sec-432.7-b"></a>(b) This section does not prohibit the disclosure of the information authorized for release under Sections 13203 and 13300 of the Penal Code, to a government agency employing a peace officer. However, the employer shall not determine any condition of employment other than paid administrative leave based solely on an arrest report. The information contained in an arrest report may be used as the starting point for an independent, internal investigation of a peace officer in accordance with Chapter 9.7 (commencing with Section 3300) of Division 4 of Title 1 of the Government Code.
+<a id="sec-432.7-b"></a>(b) This section does not prohibit the disclosure of the information authorized for release under Sections 13203 and 13300 of the Penal Code, to a government agency employing a peace officer. However, the employer shall not determine any condition of employment other than paid administrative leave based solely on an arrest report. The information contained in an arrest report may be used as the starting point for an independent, internal investigation of a peace officer in accordance with Chapter 9.7 (commencing with [Section 3300][GOV 3300]) of Division 4 of Title 1 of the Government Code.
 
-<a id="sec-432.7-c"></a>(c) If a person violates this section, or Article 6 (commencing with Section 11140) of Chapter 1 of Title 1 of Part 4 of the Penal Code, the applicant may bring an action to recover from that person actual damages or two hundred dollars (\$200), whichever is greater, plus costs, and reasonable attorney’s fees. An intentional violation of this section shall entitle the applicant to treble actual damages, or five hundred dollars (\$500), whichever is greater, plus costs, and reasonable attorney’s fees. An intentional violation of this section is a misdemeanor punishable by a fine not to exceed five hundred dollars (\$500).
+<a id="sec-432.7-c"></a>(c) If a person violates this section, or Article 6 (commencing with [Section 11140][PEN 11140]) of Chapter 1 of Title 1 of Part 4 of the Penal Code, the applicant may bring an action to recover from that person actual damages or two hundred dollars (\$200), whichever is greater, plus costs, and reasonable attorney’s fees. An intentional violation of this section shall entitle the applicant to treble actual damages, or five hundred dollars (\$500), whichever is greater, plus costs, and reasonable attorney’s fees. An intentional violation of this section is a misdemeanor punishable by a fine not to exceed five hundred dollars (\$500).
 
 <a id="sec-432.7-d"></a>(d) The remedies under this section shall be in addition to and not in derogation of all other rights and remedies that an applicant may have under any other law.
 
-<a id="sec-432.7-e"></a><a id="sec-432.7-e-1"></a>(e) (1) Persons seeking employment or persons already employed as peace officers, or persons seeking employment in positions in the Department of Justice or other criminal justice agencies as defined in Section 13101 of the Penal Code are not covered by this section.
+<a id="sec-432.7-e"></a><a id="sec-432.7-e-1"></a>(e) (1) Persons seeking employment or persons already employed as peace officers, or persons seeking employment in positions in the Department of Justice or other criminal justice agencies as defined in [Section 13101][PEN 13101] of the Penal Code are not covered by this section.
 
-<a id="sec-432.7-e-2"></a>(2) For persons already employed as nonsworn members of a criminal justice agency, as defined in Section 13101 of the Penal Code, but only for those positions for which the specific duties relate to the collection or analysis of evidence or property or directly relate to the activities described in subdivisions (a) and (b) of Section 13101 of the Penal Code, the offenses for which arrests or detentions shall be subject to disclosure shall be limited to violent felonies, as defined in subdivision (c) of Section 667.5 of the Penal Code, serious felonies, as defined in subdivision (c) of Section 1192.7 of the Penal Code, and crimes involving dishonesty or obstruction of legal processes, including, but not limited to, theft, embezzlement, fraud, extortion, falsifying evidence, falsifying or forging official documents, perjury, bribery, and influencing, intimidating, or threatening witnesses.
+<a id="sec-432.7-e-2"></a>(2) For persons already employed as nonsworn members of a criminal justice agency, as defined in [Section 13101][PEN 13101] of the Penal Code, but only for those positions for which the specific duties relate to the collection or analysis of evidence or property or directly relate to the activities described in subdivisions (a) and (b) of [Section 13101][PEN 13101] of the Penal Code, the offenses for which arrests or detentions shall be subject to disclosure shall be limited to violent felonies, as defined in [subdivision (c) of Section 667.5][PEN 667.5(c)] of the Penal Code, serious felonies, as defined in [subdivision (c) of Section 1192.7][PEN 1192.7(c)] of the Penal Code, and crimes involving dishonesty or obstruction of legal processes, including, but not limited to, theft, embezzlement, fraud, extortion, falsifying evidence, falsifying or forging official documents, perjury, bribery, and influencing, intimidating, or threatening witnesses.
 
-<a id="sec-432.7-f"></a><a id="sec-432.7-f-1"></a>(f) (1) Except as provided in paragraph (2), this section does not prohibit an employer at a health facility, as defined in Section 1250 of the Health and Safety Code, from asking an applicant for employment either of the following:
+<a id="sec-432.7-f"></a><a id="sec-432.7-f-1"></a>(f) (1) Except as provided in paragraph (2), this section does not prohibit an employer at a health facility, as defined in [Section 1250][HSC 1250] of the Health and Safety Code, from asking an applicant for employment either of the following:
 
-<a id="sec-432.7-f-1-A"></a>(A) With regard to an applicant for a position with regular access to patients, to disclose an arrest under any section specified in Section 290 of the Penal Code.
+<a id="sec-432.7-f-1-A"></a>(A) With regard to an applicant for a position with regular access to patients, to disclose an arrest under any section specified in [Section 290][PEN 290] of the Penal Code.
 
 <a id="sec-432.7-f-1-B"></a>(B) With regard to an applicant for a position with access to drugs and medication, to disclose an arrest under any section specified in former Section 11590 of the Health and Safety Code, as it read on January 1, 2019.
 
@@ -3355,19 +3355,19 @@ No employer, or agent, manager, superintendent, or officer thereof, shall requir
 
 <a id="sec-432.7-f-2-B"></a>(B) Notwithstanding any other provision of this subdivision, an employer specified in paragraph (1) shall not inquire into information concerning or related to an applicant’s juvenile offense history that has been sealed by the juvenile court.
 
-<a id="sec-432.7-f-3"></a>(3) An employer seeking disclosure of offense history under paragraph (2) shall provide the applicant with a list describing the specific offenses under former Section 11590 of the Health and Safety Code, as it read on January 1, 2019, or Section 290 of the Penal Code for which disclosure is sought.
+<a id="sec-432.7-f-3"></a>(3) An employer seeking disclosure of offense history under paragraph (2) shall provide the applicant with a list describing the specific offenses under former Section 11590 of the Health and Safety Code, as it read on January 1, 2019, or [Section 290][PEN 290] of the Penal Code for which disclosure is sought.
 
 <a id="sec-432.7-g"></a><a id="sec-432.7-g-1"></a>(g) (1) A peace officer or employee of a law enforcement agency with access to criminal or juvenile offender record information maintained by a local law enforcement criminal or juvenile justice agency shall not knowingly disclose, with intent to affect a person’s employment, any information pertaining to an arrest or detention or proceeding that did not result in a conviction, including information pertaining to a referral to, and participation in, any pretrial or posttrial diversion program, to any person not authorized by law to receive that information.
 
 <a id="sec-432.7-g-2"></a>(2) Any other person authorized by law to receive criminal or juvenile offender record information maintained by a local law enforcement criminal or juvenile justice agency shall not knowingly disclose any information received pertaining to an arrest or detention or proceeding that did not result in a conviction, including information pertaining to a referral to, and participation in, any pretrial or posttrial diversion program, to any person not authorized by law to receive that information.
 
-<a id="sec-432.7-g-3"></a>(3) Except for those specifically referred to in Section 1070 of the Evidence Code, a person who is not authorized by law to receive or possess criminal or juvenile justice records information maintained by a local law enforcement criminal or juvenile justice agency, pertaining to an arrest or other proceeding that did not result in a conviction, including information pertaining to a referral to, and participation in, any pretrial or posttrial diversion program, shall not knowingly receive or possess that information.
+<a id="sec-432.7-g-3"></a>(3) Except for those specifically referred to in [Section 1070][EVID 1070] of the Evidence Code, a person who is not authorized by law to receive or possess criminal or juvenile justice records information maintained by a local law enforcement criminal or juvenile justice agency, pertaining to an arrest or other proceeding that did not result in a conviction, including information pertaining to a referral to, and participation in, any pretrial or posttrial diversion program, shall not knowingly receive or possess that information.
 
-<a id="sec-432.7-h"></a>(h) “A person authorized by law to receive that information,” for purposes of this section, means any person or public agency authorized by a court, statute, or decisional law to receive information contained in criminal or juvenile offender records maintained by a local law enforcement criminal or juvenile justice agency, and includes, but is not limited to, those persons set forth in Section 11105 of the Penal Code, and any person employed by a law enforcement criminal or juvenile justice agency who is required by that employment to receive, analyze, or process criminal or juvenile offender record information.
+<a id="sec-432.7-h"></a>(h) “A person authorized by law to receive that information,” for purposes of this section, means any person or public agency authorized by a court, statute, or decisional law to receive information contained in criminal or juvenile offender records maintained by a local law enforcement criminal or juvenile justice agency, and includes, but is not limited to, those persons set forth in [Section 11105][PEN 11105] of the Penal Code, and any person employed by a law enforcement criminal or juvenile justice agency who is required by that employment to receive, analyze, or process criminal or juvenile offender record information.
 
 <a id="sec-432.7-i"></a>(i) This section does not require the Department of Justice to remove entries relating to an arrest or detention not resulting in conviction from summary criminal history records forwarded to an employer pursuant to law.
 
-<a id="sec-432.7-j"></a>(j) As used in this section, “pretrial or posttrial diversion program” means any program under Chapter 2.5 (commencing with Section 1000) or Chapter 2.7 (commencing with Section 1001) of Title 6 of Part 2 of the Penal Code, Section 13201 or 13352.5 of the Vehicle Code, Sections 626, 626.5, 654, or 725 of, or Article 20.5 (commencing with Section 790) of Chapter 2 of Part 1 of Division 2 of, the Welfare and Institutions Code, or any other program expressly authorized and described by statute as a diversion program.
+<a id="sec-432.7-j"></a>(j) As used in this section, “pretrial or posttrial diversion program” means any program under Chapter 2.5 (commencing with Section 1000) or Chapter 2.7 (commencing with [Section 1001][PEN 1001]) of Title 6 of Part 2 of the Penal Code, [Section 13201][VEH 13201] or 13352.5 of the Vehicle Code, Sections 626, 626.5, 654, or 725 of, or Article 20.5 (commencing with Section 790) of Chapter 2 of Part 1 of Division 2 of, the Welfare and Institutions Code, or any other program expressly authorized and described by statute as a diversion program.
 
 <a id="sec-432.7-k"></a><a id="sec-432.7-k-1"></a>(k) (1) Subdivision (a) does not apply to any city, city and county, county, or district, or any officer or official thereof, in screening a prospective concessionaire, or the affiliates and associates of a prospective concessionaire for purposes of consenting to, or approving of, the prospective concessionaire’s application for, or acquisition of, any beneficial interest in a concession, lease, or other property interest.
 
@@ -3387,7 +3387,7 @@ No employer, or agent, manager, superintendent, or officer thereof, shall requir
 
 <a id="sec-432.7-k-2-E"></a>(E) “Control” means the possession, direct or indirect, of the power to direct, or cause the direction of, the management or policies of the controlled individual or entity.
 
-<a id="sec-432.7-l"></a><a id="sec-432.7-l-1"></a>(*l*) (1) Subdivision (a) does not prohibit a public agency, or any officer or official thereof, from denying consent to, or approval of, a prospective concessionaire’s application for, or acquisition of, any beneficial interest in a concession, lease, or other property interest based on the criminal history information of the prospective concessionaire or the affiliates or associates of the prospective concessionaire that show any criminal conviction for offenses involving moral turpitude. Criminal history information for purposes of this subdivision includes any criminal history information obtained pursuant to Section 11105 or 13300 of the Penal Code.
+<a id="sec-432.7-l"></a><a id="sec-432.7-l-1"></a>(*l*) (1) Subdivision (a) does not prohibit a public agency, or any officer or official thereof, from denying consent to, or approval of, a prospective concessionaire’s application for, or acquisition of, any beneficial interest in a concession, lease, or other property interest based on the criminal history information of the prospective concessionaire or the affiliates or associates of the prospective concessionaire that show any criminal conviction for offenses involving moral turpitude. Criminal history information for purposes of this subdivision includes any criminal history information obtained pursuant to [Section 11105][PEN 11105] or 13300 of the Penal Code.
 
 <a id="sec-432.7-l-2"></a>(2) In considering criminal history information, a public agency shall consider the crime for which the prospective concessionaire or the affiliates or associates of the prospective concessionaire was convicted only if that crime relates to the specific business that is proposed to be conducted by the prospective concessionaire.
 
@@ -3417,7 +3417,7 @@ No employer, or agent, manager, superintendent, or officer thereof, shall requir
 
 #### [432.8.](../../../../src/law/us-ca/LAB/432.8.xml "LAB432.8.1976952") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=432.8.)
 
-The limitations on employers and the penalties provided for in [Section 432.7][LAB 432.7] shall apply to a conviction for violation of subdivision (b) or (c) of Section 11357 of the Health and Safety Code or a statutory predecessor thereof, or subdivision (c) of Section 11360 of the Health and Safety Code, or Section 11364, 11365, or 11550 of the Health and Safety Code as they related to marijuana prior to January 1, 1976, or a statutory predecessor thereof, two years from the date of such a conviction.
+The limitations on employers and the penalties provided for in [Section 432.7][LAB 432.7] shall apply to a conviction for violation of subdivision (b) or (c) of [Section 11357][HSC 11357] of the Health and Safety Code or a statutory predecessor thereof, or [subdivision (c) of Section 11360][HSC 11360(c)] of the Health and Safety Code, or [Section 11364][HSC 11364], 11365, or 11550 of the Health and Safety Code as they related to marijuana prior to January 1, 1976, or a statutory predecessor thereof, two years from the date of such a conviction.
 
 <p class="history">Added by Stats. 1976, Ch. 952.</p>
 
@@ -3489,6 +3489,64 @@ Nothing in this article shall prohibit an employer from prescribing the weight, 
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 17200]: ../../BPC/division-7/part-2.md#sec-17200
+[BPC 500]: ../../BPC/division-2/chapter-1.md#sec-500
+[BPC 7000]: ../../BPC/division-3/chapter-9.md#sec-7000
+[BPC 7071.6]: ../../BPC/division-3/chapter-9.md#sec-7071.6
+[BPC 7108.5]: ../../BPC/division-3/chapter-9.md#sec-7108.5
+[BPC 7301]: ../../BPC/division-3/chapter-10.md#sec-7301
+[BPC 7580]: ../../BPC/division-3/chapter-11.5.md#sec-7580
+[CCP 1013]: ../../CCP/part-2/title-14.md#sec-1013
+[CCP 340]: ../../CCP/part-2/title-2.md#sec-340
+[CCP 413.10]: ../../CCP/part-2/title-5.md#sec-413.10
+[CCP 663]: ../../CCP/part-2/title-8.md#sec-663
+[CIV 1708.7]: ../../CIV/division-3/part-3.md#sec-1708.7
+[CIV 1719]: ../../CIV/division-3/part-3.md#sec-1719
+[CIV 3289(b)]: ../../CIV/division-4/part-1.md#sec-3289-b
+[CIV 3294(b)]: ../../CIV/division-4/part-1.md#sec-3294-b
+[CIV 8024(b)]: ../../CIV/division-4/part-6.md#sec-8024-b
+[CIV 8024(c)]: ../../CIV/division-4/part-6.md#sec-8024-c
+[CIV 8046]: ../../CIV/division-4/part-6.md#sec-8046
+[CIV 8182]: ../../CIV/division-4/part-6.md#sec-8182
+[CIV 8188]: ../../CIV/division-4/part-6.md#sec-8188
+[CIV 8400]: ../../CIV/division-4/part-6.md#sec-8400
+[CIV 8814]: ../../CIV/division-4/part-6.md#sec-8814
+[COM 9513]: ../../COM/division-9/chapter-5.md#sec-9513
+[COM 9519]: ../../COM/division-9/chapter-5.md#sec-9519
+[COM 9521]: ../../COM/division-9/chapter-5.md#sec-9521
+[EDC 48900.1]: ../../EDC/title-2/division-4/part-27/chapter-6.md#sec-48900.1
+[EVID 1035.2]: ../../EVID/division-8/chapter-4.md#sec-1035.2
+[EVID 1037.1]: ../../EVID/division-8/chapter-4.md#sec-1037.1
+[EVID 1070]: ../../EVID/division-8/chapter-5.md#sec-1070
+[FAM 297]: ../../FAM/division-2.5/part-1.md#sec-297
+[FAM 298]: ../../FAM/division-2.5/part-2.md#sec-298
+[FAM 5200]: ../../FAM/division-9/part-5.md#sec-5200
+[FAM 6211]: ../../FAM/division-10/part-1.md#sec-6211
+[FGC 7920]: ../../FGC/division-6/part-3.md#sec-7920
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
+[GOV 11505(c)]: ../../GOV/title-2/division-3/part-1/chapter-5.md#sec-11505-c
+[GOV 12900]: ../../GOV/title-2/division-3/part-2.8.md#sec-12900
+[GOV 12926]: ../../GOV/title-2/division-3/part-2.8.md#sec-12926
+[GOV 12945.2]: ../../GOV/title-2/division-3/part-2.8.md#sec-12945.2
+[GOV 12945.8]: ../../GOV/title-2/division-3/part-2.8.md#sec-12945.8
+[GOV 12945.8(a)(4)]: ../../GOV/title-2/division-3/part-2.8.md#sec-12945.8-a-4
+[GOV 13951]: ../../GOV/title-2/division-3/part-4.md#sec-13951
+[GOV 21220]: ../../GOV/title-2/division-5/part-3/chapter-12.md#sec-21220
+[GOV 31670]: ../../GOV/title-3/division-4/part-3/chapter-3/article-8.md#sec-31670
+[GOV 3300]: ../../GOV/title-1/division-4/chapter-9.7.md#sec-3300
+[GOV 50026]: ../../GOV/title-5/division-1/part-1/chapter-1.md#sec-50026
+[GOV 50952]: ../../GOV/title-5/division-1/part-1/chapter-4.5.md#sec-50952
+[GOV 7920.000]: ../../GOV/title-1/division-10.md#sec-7920.000
+[GOV 8625]: ../../GOV/title-2/division-1/chapter-7.md#sec-8625
+[GOV 8630]: ../../GOV/title-2/division-1/chapter-7.md#sec-8630
+[HSC 11357]: ../../HSC/division-10/chapter-6.md#sec-11357
+[HSC 11360(c)]: ../../HSC/division-10/chapter-6.md#sec-11360-c
+[HSC 11364]: ../../HSC/division-10/chapter-6.md#sec-11364
+[HSC 113789]: ../../HSC/division-104/part-7.md#sec-113789
+[HSC 1200]: ../../HSC/division-2/chapter-1.md#sec-1200
+[HSC 1250]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250
+[HSC 13155]: ../../HSC/division-12/part-2.md#sec-13155
+[HSC 1799.107]: ../../HSC/division-2.5/chapter-9.md#sec-1799.107
 [LAB 1060]: part-3.md#sec-1060
 [LAB 1140.4]: part-3.5.md#sec-1140.4
 [LAB 1174]: part-4.md#sec-1174
@@ -3581,3 +3639,28 @@ Nothing in this article shall prohibit an employer from prescribing the weight, 
 [LAB 98.3]: ../division-1/chapter-4.md#sec-98.3
 [LAB 98.7]: ../division-1/chapter-4.md#sec-98.7
 [LAB 98.74]: ../division-1/chapter-4.md#sec-98.74
+[PEN 1001]: ../../PEN/part-2/title-6.md#sec-1001
+[PEN 11105]: ../../PEN/part-4/title-1.md#sec-11105
+[PEN 11140]: ../../PEN/part-4/title-1.md#sec-11140
+[PEN 1170(h)]: ../../PEN/part-2/title-7.md#sec-1170-h
+[PEN 1192.7(c)]: ../../PEN/part-2/title-8.md#sec-1192.7-c
+[PEN 13101]: ../../PEN/part-4/title-3.md#sec-13101
+[PEN 191.5(b)]: ../../PEN/part-1/title-8.md#sec-191.5-b
+[PEN 273.5]: ../../PEN/part-1/title-9.md#sec-273.5
+[PEN 273a]: ../../PEN/part-1/title-9.md#sec-273a
+[PEN 273ab]: ../../PEN/part-1/title-9.md#sec-273ab
+[PEN 290]: ../../PEN/part-1/title-9.md#sec-290
+[PEN 368(b)]: ../../PEN/part-1/title-9.md#sec-368-b
+[PEN 646.9]: ../../PEN/part-1/title-15.md#sec-646.9
+[PEN 653f(b)]: ../../PEN/part-1/title-15.md#sec-653f-b
+[PEN 667.5(c)]: ../../PEN/part-1/title-16.md#sec-667.5-c
+[PEN 8002]: ../../PEN/part-3/title-9.md#sec-8002
+[PROB 3088]: ../../PROB/division-4/part-6.md#sec-3088
+[PUC 5431(c)]: ../../PUC/division-2/chapter-8.md#sec-5431-c
+[RTC 6041.5(b)]: ../../RTC/division-2/part-1/chapter-1.7.md#sec-6041.5-b
+[UIC 1251]: ../../UIC/division-1/part-1/chapter-5.md#sec-1251
+[UIC 135]: ../../UIC/division-1/part-1/chapter-1.md#sec-135
+[VEH 13201]: ../../VEH/division-6/chapter-2.md#sec-13201
+[VEH 20001]: ../../VEH/division-10/chapter-1.md#sec-20001
+[VEH 23153]: ../../VEH/division-11/chapter-12.md#sec-23153
+[WIC 14132.97]: ../../WIC/division-9/part-3/chapter-7/article-4.md#sec-14132.97

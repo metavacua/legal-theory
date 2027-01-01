@@ -1,0 +1,84 @@
+---
+code: GOV
+source: ../../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../../README.md) > [Government Code](../../README.md) > [TITLE 1](../README.md) > [DIVISION 7](README.md) > CHAPTER 6
+
+# CHAPTER 6. Benefit Funds \[6600. - 6608.\]
+
+<p class="history">Chapter 6 added by Stats. 1951, Ch. 587.</p>
+
+<a id="sec-6600"></a>
+
+## [6600.](../../../../../src/law/us-ca/GOV/6600.xml "GOV6600.1951587") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6600.)
+
+This chapter applies only to property and funds, and the disposition thereof, of inmates of any state home, reformatory, hospital, state prison, or other institution where the custody, management, and disposition of property and funds of inmates are not otherwise provided for by statute.
+
+<p class="history">Added by Stats. 1951, Ch. 587.</p>
+
+<a id="sec-6601"></a>
+
+## [6601.](../../../../../src/law/us-ca/GOV/6601.xml "GOV6601.1951587") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6601.)
+
+When any person confined in any state home, reformatory, hospital, state prison, or other institution dies, escapes, or is discharged or paroled from the home, reformatory, hospital, state prison, or other institution, and any of his personal funds or property remains in the hands of the superintendent of the home, reformatory, hospital, or other institution, or the warden of the prison, the superintendent or warden may make a monthly charge for the safekeeping of the funds or property.
+
+<p class="history">Added by Stats. 1951, Ch. 587.</p>
+
+<a id="sec-6602"></a>
+
+## [6602.](../../../../../src/law/us-ca/GOV/6602.xml "GOV6602.1951587") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6602.)
+
+If the charge is not paid, a lien to secure the payment of the charge accrues to the State. The lien may be foreclosed pursuant to this chapter.
+
+<p class="history">Added by Stats. 1951, Ch. 587.</p>
+
+<a id="sec-6603"></a>
+
+## [6603.](../../../../../src/law/us-ca/GOV/6603.xml "GOV6603.1951587") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6603.)
+
+If the charge is not paid within three years, the lien may be foreclosed, and the superintendent or warden may sell the property, or such part as is necessary, to satisfy the lien and costs of sale. The property may be sold at public or private sale.
+
+<p class="history">Added by Stats. 1951, Ch. 587.</p>
+
+<a id="sec-6604"></a>
+
+## [6604.](../../../../../src/law/us-ca/GOV/6604.xml "GOV6604.1951587") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6604.)
+
+At least 10 days before the sale notice of sale shall be posted in a public place at the state home, reformatory, hospital, institution, or state prison where it is to take place.
+
+<p class="history">Added by Stats. 1951, Ch. 587.</p>
+
+<a id="sec-6605"></a>
+
+## [6605.](../../../../../src/law/us-ca/GOV/6605.xml "GOV6605.1951587") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6605.)
+
+The proceeds of the sale shall be turned over immediately to the State Treasurer to be credited to the General Fund, except that the proceeds of the sale of property of a member of the Veterans’ Home or the Woman’s Relief Corps Home shall be deposited immediately in the post fund of the home at which the sale is had.
+
+<p class="history">Added by Stats. 1951, Ch. 587.</p>
+
+<a id="sec-6606"></a>
+
+## [6606.](../../../../../src/law/us-ca/GOV/6606.xml "GOV6606.1979730") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6606.)
+
+The superintendent or warden may deposit any funds of inmates in his possession in any bank in the state. With the consent of the owners of the funds or their guardians or conservators, he may deposit the interest accruing on the funds in a special fund designated the “benefit fund” or “post fund.”
+
+<p class="history">Amended by Stats. 1979, Ch. 730.</p>
+
+<a id="sec-6607"></a>
+
+## [6607.](../../../../../src/law/us-ca/GOV/6607.xml "GOV6607.1951587") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6607.)
+
+The superintendent or warden is the trustee of the benefit fund.
+
+<p class="history">Added by Stats. 1951, Ch. 587.</p>
+
+<a id="sec-6608"></a>
+
+## [6608.](../../../../../src/law/us-ca/GOV/6608.xml "GOV6608.1951587") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6608.)
+
+He may expend the money in the benefit fund or post fund for the education or entertainment of the inmates of the institution or prison under his supervision.
+
+<p class="history">Added by Stats. 1951, Ch. 587.</p>
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->

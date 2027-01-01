@@ -1,0 +1,181 @@
+---
+code: WAT
+source: ../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../README.md) > [Water Code](../README.md) > [DIVISION 6](README.md) > PART 2.3
+
+# PART 2.3. STORMWATER RESOURCE PLANNING  \[10560. - 10565.\]
+
+<p class="history">Part 2.3 added by Stats. 2009, Ch. 620, Sec. 3.</p>
+
+<a id="sec-10560"></a>
+
+## [10560.](../../../../src/law/us-ca/WAT/10560.xml "WAT10560.20096203") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=10560.)
+
+This part shall be known and may be cited as “The Stormwater Resource Planning Act.”
+
+<p class="history">Added by Stats. 2009, Ch. 620, Sec. 3.   (SB 790)   Effective January 1, 2010.</p>
+
+<a id="sec-10561"></a>
+
+## [10561.](../../../../src/law/us-ca/WAT/10561.xml "WAT10561.20145551") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=10561.)
+
+The Legislature hereby finds and declares all of the following:
+
+<a id="sec-10561-a"></a>(a) In many parts of the state stormwater and dry weather runoff are underutilized sources of surface water and groundwater supplies. Instead of being viewed as a resource, they are often seen as a problem that must be moved to the ocean as quickly as possible or as a source of contamination, contributing to a loss of usable water supplies and the pollution and impairment of rivers, lakes, streams, and coastal waters.
+
+<a id="sec-10561-b"></a>(b) Improved management of stormwater and dry weather runoff, including capture, treatment, and reuse by using the natural functions of soils and plants, can improve water quality, reduce localized flooding, and increase water supplies for beneficial uses and the environment.
+
+<a id="sec-10561-c"></a>(c) Most of California’s current stormwater drainage systems are designed to capture and convey water away from people and property rather than capturing that water for beneficial uses.
+
+<a id="sec-10561-d"></a>(d) Historical patterns of precipitation are predicted to change and an increasing amount of California’s water is predicted to fall not as snow in the mountains, but as rain in other areas of the state. This will likely have a profound and transforming effect on California’s hydrologic cycle and much of that water will no longer be captured by California’s reservoirs, many of which are located to capture snow melt.
+
+<a id="sec-10561-e"></a>(e) When properly designed and managed, the capture and use of stormwater and dry weather runoff can contribute significantly to local water supplies through onsite storage and use, or letting it infiltrate into the ground to recharge groundwater, either onsite or at regional facilities, thereby increasing available supplies of drinking water.
+
+<a id="sec-10561-f"></a>(f) New developments and redevelopments should be designed to be consistent with low-impact development principles to improve the retention, use, and infiltration of stormwater and dry weather runoff onsite or at regional facilities.
+
+<a id="sec-10561-g"></a>(g) Stormwater and dry weather runoff can be managed to achieve environmental and societal benefits such as wetland creation and restoration, riverside habitats, instream flows, and an increase in park and recreation lands, and urban green space.
+
+<a id="sec-10561-h"></a>(h) Stormwater and dry weather runoff management through multiobjective projects can achieve additional benefits, including augmenting recreation opportunities for communities, increased tree canopy, reduced urban heat island effect, and improved air quality.
+
+<a id="sec-10561-i"></a>(i) Proper planning and implementation is vital to ensure that the water supply and other benefits potentially available through better management of stormwater and dry weather runoff do not come at the expense of diminished water quality.
+
+<a id="sec-10561-j"></a>(j) The capture and use of stormwater and dry weather runoff is not only one of the most cost-effective sources of new water supplies, it is a supply that can often be provided using significantly less energy than other sources of new water supplies.
+
+<p class="history">Amended by Stats. 2014, Ch. 555, Sec. 1.   (SB 985)   Effective January 1, 2015.</p>
+
+<a id="sec-10561.5"></a>
+
+## [10561.5.](../../../../src/law/us-ca/WAT/10561.5.xml "WAT10561.5.20145552") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=10561.5.)
+
+Solely for the purposes of this part, and unless the context otherwise requires, the following definitions govern the construction of this part:
+
+<a id="sec-10561.5-a"></a>(a) “Dry weather runoff” means surface waterflow and waterflow in storm drains, flood control channels, or other means of runoff conveyance produced by nonstormwater resulting from irrigation, residential, commercial, and industrial activities.
+
+<a id="sec-10561.5-b"></a>(b) “Stormwater” means temporary surface water runoff and drainage generated by immediately preceding storms. This definition shall be interpreted consistent with the definition of “stormwater” in Section 122.26 of Title 40 of the Code of Federal Regulations.
+
+<p class="history">Added by Stats. 2014, Ch. 555, Sec. 2.   (SB 985)   Effective January 1, 2015.</p>
+
+<a id="sec-10561.7"></a>
+
+## [10561.7.](../../../../src/law/us-ca/WAT/10561.7.xml "WAT10561.7.20165261") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=10561.7.)
+
+<a id="sec-10561.7-a"></a>(a) A public entity that captures stormwater from urban areas, in accordance with a stormwater resource plan, before the water reaches a natural channel shall be entitled to use the captured water to the extent that the water augments existing water supplies.
+
+<a id="sec-10561.7-b"></a>(b) Nothing in this section shall be construed to do any of the following:
+
+<a id="sec-10561.7-b-1"></a>(1) Alter or impair any existing rights.
+
+<a id="sec-10561.7-b-2"></a>(2) Change existing water rights law.
+
+<a id="sec-10561.7-b-3"></a>(3) Interfere with, amend, or supersede any existing water rights adjudication or other legally mandated water management plan.
+
+<a id="sec-10561.7-b-4"></a>(4) Create a groundwater pumping right where a pumping right does not already exist.
+
+<p class="history">Added by Stats. 2016, Ch. 526, Sec. 1.   (AB 2594)   Effective January 1, 2017.</p>
+
+<a id="sec-10562"></a>
+
+## [10562.](../../../../src/law/us-ca/WAT/10562.xml "WAT10562.20145553") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=10562.)
+
+<a id="sec-10562-a"></a>(a) One or more public agencies may develop a stormwater resource plan pursuant to this part.
+
+<a id="sec-10562-b"></a>(b)  A stormwater resource plan shall:
+
+<a id="sec-10562-b-1"></a>(1) Be developed on a watershed basis.
+
+<a id="sec-10562-b-2"></a>(2) Identify and prioritize stormwater and dry weather runoff capture projects for implementation in a quantitative manner, using a metrics-based and integrated evaluation and analysis of multiple benefits to maximize water supply, water quality, flood management, environmental, and other community benefits within the watershed.
+
+<a id="sec-10562-b-3"></a>(3) Provide for multiple benefit project design to maximize water supply, water quality, and environmental and other community benefits.
+
+<a id="sec-10562-b-4"></a>(4) Provide for community participation in plan development and implementation.
+
+<a id="sec-10562-b-5"></a>(5) Be consistent with, and assist in, compliance with total maximum daily load (TMDL) implementation plans and applicable national pollutant discharge elimination system (NPDES) permits.
+
+<a id="sec-10562-b-6"></a>(6) Be consistent with all applicable waste discharge permits.
+
+<a id="sec-10562-b-7"></a>(7) Upon development, be submitted to any applicable integrated regional water management group. Upon receipt, the integrated regional water management group shall incorporate the stormwater resource plan into its integrated regional water management plan.
+
+<a id="sec-10562-b-8"></a>(8) Prioritize the use of lands or easements in public ownership for stormwater and dry weather runoff projects.
+
+<a id="sec-10562-c"></a>(c) The proposed or adopted plan shall meet the standards outlined in this section. The plan need not be referred to as a “stormwater resource plan.” Existing planning documents may be utilized as a functionally equivalent plan, including, but not limited to, watershed management plans, integrated resource plans, urban water management plans, or similar plans. If a planning document does not meet the standards of this section, a collection of local and regional plans may constitute a functional equivalent, if the plans collectively meet all of the requirements of this part.
+
+<a id="sec-10562-d"></a>(d) An entity developing a stormwater resource plan shall identify in the plan all of the following:
+
+<a id="sec-10562-d-1"></a>(1) Opportunities to augment local water supply through groundwater recharge or storage for beneficial use of stormwater and dry weather runoff.
+
+<a id="sec-10562-d-2"></a>(2) Opportunities for source control for both pollution and stormwater and dry weather runoff volume, onsite and local infiltration, and use of stormwater and dry weather runoff.
+
+<a id="sec-10562-d-3"></a>(3) Projects to reestablish natural water drainage treatment and infiltration systems, or mimic natural system functions to the maximum extent feasible.
+
+<a id="sec-10562-d-4"></a>(4) Opportunities to develop, restore, or enhance habitat and open space through stormwater and dry weather runoff management, including wetlands, riverside habitats, parkways, and parks.
+
+<a id="sec-10562-d-5"></a>(5) Opportunities to use existing publicly owned lands and easements, including, but not limited to, parks, public open space, community gardens, farm and agricultural preserves, schoolsites, and government office buildings and complexes, to capture, clean, store, and use stormwater and dry weather runoff either onsite or offsite.
+
+<a id="sec-10562-d-6"></a>(6) Design criteria and best management practices to prevent stormwater and dry weather runoff pollution and increase effective stormwater and dry weather runoff management for new and upgraded infrastructure and residential, commercial, industrial, and public development. These design criteria and best management practices shall accomplish all of the following:
+
+<a id="sec-10562-d-6-A"></a>(A) Reduce effective impermeability within a watershed by creating permeable surfaces and directing stormwater and dry weather runoff to permeable surfaces, retention basins, cisterns, and other storage for beneficial use.
+
+<a id="sec-10562-d-6-B"></a>(B) Increase water storage for beneficial use through a variety of onsite storage techniques.
+
+<a id="sec-10562-d-6-C"></a>(C) Increase groundwater supplies through infiltration, where appropriate and feasible.
+
+<a id="sec-10562-d-6-D"></a>(D) Support low-impact development for new and upgraded infrastructure and development using low-impact techniques.
+
+<a id="sec-10562-d-7"></a>(7) Activities that generate or contribute to the pollution of stormwater or dry weather runoff, or that impair the effective beneficial use of stormwater or dry weather runoff.
+
+<a id="sec-10562-d-8"></a>(8) Projects and programs to ensure the effective implementation of the stormwater resource plan pursuant to this part and achieve multiple benefits. These projects and programs shall include the development of appropriate decision support tools and the data necessary to use the decision support tools.
+
+<a id="sec-10562-d-9"></a>(9) Ordinances or other mechanisms necessary to ensure the effective implementation of the stormwater resource plan pursuant to this part.
+
+<a id="sec-10562-e"></a>(e) A stormwater resource plan shall use measurable factors to identify, quantify, and prioritize potential stormwater and dry weather runoff capture projects.
+
+<p class="history">Amended by Stats. 2014, Ch. 555, Sec. 3.   (SB 985)   Effective January 1, 2015.</p>
+
+<a id="sec-10563"></a>
+
+## [10563.](../../../../src/law/us-ca/WAT/10563.xml "WAT10563.20145554") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=10563.)
+
+<a id="sec-10563-a"></a>(a) This part does not interfere with or prevent the exercise of authority by a public agency to carry out its programs, projects, or responsibilities.
+
+<a id="sec-10563-b"></a>(b) This part does not affect requirements imposed under any other law.
+
+<a id="sec-10563-c"></a><a id="sec-10563-c-1"></a>(c) (1) The development of a stormwater resource plan and compliance with this part in accordance with [Section 10565][WAT 10565] shall be required to receive grants for stormwater and dry weather runoff capture projects from a bond act approved by the voters after January 1, 2014.
+
+<a id="sec-10563-c-2"></a>(2) This subdivision does not apply to either of the following:
+
+<a id="sec-10563-c-2-A"></a>(A) Funds provided for the purpose of developing a stormwater resource plan.
+
+<a id="sec-10563-c-2-B"></a>(B) A grant for a disadvantaged community, as defined in [Section 79505.5][WAT 79505.5], with a population of 20,000 or less, and that is not a copermittee for a municipal separate stormwater system national pollutant discharge elimination system (NPDES) permit issued to a municipality with a population greater than 20,000.
+
+<p class="history">Amended by Stats. 2014, Ch. 555, Sec. 4.   (SB 985)   Effective January 1, 2015.</p>
+
+<a id="sec-10564"></a>
+
+## [10564.](../../../../src/law/us-ca/WAT/10564.xml "WAT10564.20096203") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=10564.)
+
+For purposes of this part, “low-impact development” means new development or redevelopment projects that employ natural and constructed features that reduce the rate of stormwater runoff, filter out pollutants, facilitate stormwater storage onsite, infiltrate stormwater into the ground to replenish groundwater supplies, or improve the quality of receiving groundwater and surface water.
+
+<p class="history">Added by Stats. 2009, Ch. 620, Sec. 3.   (SB 790)   Effective January 1, 2010.</p>
+
+<a id="sec-10565"></a>
+
+## [10565.](../../../../src/law/us-ca/WAT/10565.xml "WAT10565.20145555") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WAT&sectionNum=10565.)
+
+By July 1, 2016, the board shall establish guidance for this part that shall include, but is not limited to, the following:
+
+<a id="sec-10565-a"></a>(a) Identifying types of local agencies and nongovernmental organizations that need to be consulted in developing a stormwater resource plan.
+
+<a id="sec-10565-b"></a>(b) Defining appropriate quantitative methods for identifying and prioritizing opportunities for stormwater and dry weather runoff capture projects.
+
+<a id="sec-10565-c"></a>(c) Defining the appropriate geographic scale of watersheds for stormwater resource planning.
+
+<a id="sec-10565-d"></a>(d) Other guidance the board deems appropriate to achieve the objectives of this part.
+
+<p class="history">Added by Stats. 2014, Ch. 555, Sec. 5.   (SB 985)   Effective January 1, 2015.</p>
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
+
+[WAT 10565]: #sec-10565
+[WAT 79505.5]: ../division-26.5/chapter-1.md#sec-79505.5

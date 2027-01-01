@@ -1,0 +1,71 @@
+---
+code: INS
+source: ../../../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../../../README.md) > [Insurance Code](../../../README.md) > [DIVISION 1](../../README.md) > [PART 2](../README.md) > CHAPTER 1
+
+# CHAPTER 1. General Regulations \[680. - 1113.\]
+
+<p class="history">Chapter 1 enacted by Stats. 1935, Ch. 145.</p>
+
+- [ARTICLE 1. Charter Requirements \[680. - 680.\]](article-1.md)
+- [ARTICLE 1.5. Retaliation \[685. - 685.5.\]](article-1.5.md)
+- [ARTICLE 1.7. Continuity of Management \[688. - 688.5.\]](article-1.7.md)
+- [ARTICLE 2. Capital Structure \[690. - 690.\]](article-2.md)
+- [ARTICLE 3. Certificate of Authority \[699. - 728.\]](article-3.md)
+- [ARTICLE 4. Examination by Commissioner \[729. - 738.\]](article-4.md)
+- [ARTICLE 4.1. Risk-Based Capital for Insurers \[739. - 739.12.\]](article-4.1.md)
+- [ARTICLE 4.5. Special Provisions Regarding Health Coverage \[740. - 742.1.\]](article-4.5.md)
+- [ARTICLE 4.7. Multiple Employer Welfare Arrangements \[742.20. - 742.43.\]](article-4.7.md)
+- [ARTICLE 5. Unlawful Referrals \[750. - 754.\]](article-5.md)
+- [ARTICLE 5.1. Unlawful Practices \[755. - 758.7.\]](article-5.1.md)
+- [ARTICLE 5.2. Consumer Protection in Sales of Insurance by or Through Depository Institutions \[759. - 765.\]](article-5.2.md)
+- [ARTICLE 5.3. Agents and Brokers \[769. - 769.56.\]](article-5.3.md)
+- [ARTICLE 5.4. Managing General Agents \[769.80. - 769.87.\]](article-5.4.md)
+- [ARTICLE 5.5. Insurance in Connection With Sales and Loans \[770. - 776.\]](article-5.5.md)
+- [ARTICLE 5.7. Free Insurance \[777.1. - 777.3.\]](article-5.7.md)
+- [ARTICLE 5.8. Premium Financing \[778. - 778.4.\]](article-5.8.md)
+- [ARTICLE 5.9. Credit Life and Disability Insurance \[779.1. - 779.36.\]](article-5.9.md)
+- [ARTICLE 6. Misrepresentation of Policies \[780. - 784.\]](article-6.md)
+- [ARTICLE 6.3. Senior Insurance \[785. - 789.10.\]](article-6.3.md)
+- [ARTICLE 6.5. Unfair Practices \[790. - 790.15.\]](article-6.5.md)
+- [ARTICLE 6.6. Insurance Information and Privacy Protection Act \[791. - 791.30.\]](article-6.6-from-791~198012141.md)
+- [ARTICLE 6.6. Insurance Information and Privacy Protection Act \[791. - 791.41.\]](article-6.6-from-791~20264812.md)
+- [ARTICLE 6.7. Joint Activities \[795. - 795.7.\]](article-6.7.md)
+- [ARTICLE 6.8. Claims Reviewers \[796.01. - 796.04.\]](article-6.8.md)
+- [ARTICLE 6.9. The Equal Insurance HIV Act \[799. - 799.11.\]](article-6.9.md)
+- [ARTICLE 7. Restrictions on Underwriting \[800. - 805.\]](article-7.md)
+- [ARTICLE 7.3. Servicing of Insurance Contracts \[810. - 810.\]](article-7.3.md)
+- [ARTICLE 7.5. Restrictions on Compensation of Adjusters \[815. - 816.\]](article-7.5.md)
+- [ARTICLE 8. Issue of Securities \[820. - 860.\]](article-8.md)
+- [ARTICLE 9. Registration of Insurers’ Names \[880. - 886.\]](article-9.md)
+- [ARTICLE 10. Financial Statements of Insurers \[900. - 925.4.\]](article-10.md)
+- [ARTICLE 10.1. California Insurance Community Investment \[926. - 926.3.\]](article-10.1.md)
+- [ARTICLE 10.2. Minority, Women, LGBT, Veteran, and Disabled Veteran Business Enterprises  \[927. - 927.5.\]](article-10.2.md)
+- [ARTICLE 10.3. Single Risk Limitation \[928. - 928.\]](article-10.3.md)
+- [ARTICLE 10.4. Wildfire Risk Information Reporting \[929. - 929.4.\]](article-10.4.md)
+- [ARTICLE 10.5. National Association of Insurance Commissioners \[930. - 934.\]](article-10.5.md)
+- [ARTICLE 10.6. Own Risk and Solvency Assessment \[935.1. - 935.11.\]](article-10.6.md)
+- [ARTICLE 10.8. Corporate Governance Disclosure Act \[936.1. - 936.9.\]](article-10.8.md)
+- [ARTICLE 10.85. Insurance and Climate Risk Market Intelligence Act \[937. - 937.5.\]](article-10.85.md)
+- [ARTICLE 10.9. Zero-Emission Heavy-Duty Truck Data Reporting \[938. - 938.1.\]](article-10.9.md)
+- [ARTICLE 11. Deposit of Securities \[939. - 956.\]](article-11.md)
+- [ARTICLE 12. Wildfire Safety and Risk Mitigation Program \[970. - 978.\]](article-12.md)
+- [ARTICLE 13. Insolvency \[980. - 989.\]](article-13.md)
+- [ARTICLE 13.3. Obligations of Automobile Insurers and Their Agents Under Contingent and Retrospective Compensation Arrangements \[995. - 995.7.\]](article-13.3.md)
+- [ARTICLE 13.5. Disability Insurance Reserves \[997. - 997.\]](article-13.5.md)
+- [ARTICLE 14. Proceedings in Cases of Insolvency and Delinquency \[1010. - 1062.\]](article-14.md)
+- [ARTICLE 14.2. California Insurance Guarantee Association \[1063. - 1063.19.\]](article-14.2.md)
+- [ARTICLE 14.26. California Insurance Guarantee Association Bond Funds \[1063.70. - 1063.78.\]](article-14.26.md)
+- [ARTICLE 14.3. Uniform Liquidation Act \[1064.1. - 1064.13.\]](article-14.3.md)
+- [ARTICLE 14.5. Stop Order Power of the Commissioner \[1065.1. - 1065.7.\]](article-14.5.md)
+- [ARTICLE 14.7. California Life and Health Insurance Guarantee Association \[1067. - 1067.19.\]](article-14.7.md)
+- [ARTICLE 14.8. Group Enrollment from Health Care Service Plans \[1068. - 1068.2.\]](article-14.8.md)
+- [ARTICLE 15. Withdrawal of Insurers \[1070. - 1076.\]](article-15.md)
+- [ARTICLE 15.5. Administrative Supervision \[1077. - 1077.95.\]](article-15.5.md)
+- [ARTICLE 16. Approval of Reinsurance Plans \[1080. - 1091.\]](article-16.md)
+- [ARTICLE 17. Loans and Investments \[1100. - 1107.1.\]](article-17.md)
+- [ARTICLE 18. Multiple Insurer Operations \[1110. - 1113.\]](article-18.md)
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->

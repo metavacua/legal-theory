@@ -1,0 +1,84 @@
+---
+code: FAC
+source: ../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../README.md) > [Food and Agricultural Code](../README.md) > [DIVISION 14](README.md) > CHAPTER 8
+
+# CHAPTER 8. Civil Liability \[31501. - 31508.\]
+
+<p class="history">Chapter 8 enacted by Stats. 1967, Ch. 15.</p>
+
+<a id="sec-31501"></a>
+
+## [31501.](../../../../src/law/us-ca/FAC/31501.xml "FAC31501.196715") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAC&sectionNum=31501.)
+
+The owner of any livestock or poultry which is injured or killed by any dog may recover as liquidated damages from the owner of the dog twice the actual value of the animals killed or twice the value of the damages sustained by reason of the injuries, as the case may be.
+
+<p class="history">Enacted by Stats. 1967, Ch. 15.</p>
+
+<a id="sec-31502"></a>
+
+## [31502.](../../../../src/law/us-ca/FAC/31502.xml "FAC31502.196715") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAC&sectionNum=31502.)
+
+If two or more dogs kept by two or more owners or keepers injure or kill any livestock or poultry at the same time, the owners or keepers of the dogs are jointly and severally liable for the damage.
+
+<p class="history">Enacted by Stats. 1967, Ch. 15.</p>
+
+<a id="sec-31503"></a>
+
+## [31503.](../../../../src/law/us-ca/FAC/31503.xml "FAC31503.2002784118") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAC&sectionNum=31503.)
+
+If any person sustains any loss or damage to any livestock or poultry which is caused by a dog, or if any livestock of any person is necessarily destroyed because of having been bitten by a dog, the person may file a complaint in the superior court of the county within which the damage occurred. A proceeding under this section is a limited civil case.
+
+<p class="history">Amended by Stats. 2002, Ch. 784, Sec. 118.   Effective January 1, 2003.</p>
+
+<a id="sec-31504"></a>
+
+## [31504.](../../../../src/law/us-ca/FAC/31504.xml "FAC31504.196715") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAC&sectionNum=31504.)
+
+The complaint shall satisfy all of the following requirements:
+
+<a id="sec-31504-a"></a>(a) Be in writing.
+
+<a id="sec-31504-b"></a>(b) Signed by the person that makes it.
+
+<a id="sec-31504-c"></a>(c) State when, where, what, and how much damage was done.
+
+<a id="sec-31504-d"></a>(d) State, if known, the name of the person that owns the dog or was in charge of it when the loss or damage was sustained.
+
+<p class="history">Enacted by Stats. 1967, Ch. 15.</p>
+
+<a id="sec-31505"></a>
+
+## [31505.](../../../../src/law/us-ca/FAC/31505.xml "FAC31505.196715") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAC&sectionNum=31505.)
+
+If the person that owns the dog or was in charge of it when the damage or loss was sustained appears from the complaint, the judge shall forthwith issue a summons against such person commanding him to appear before the judge and show cause why the dog should not be killed.
+
+<p class="history">Enacted by Stats. 1967, Ch. 15.</p>
+
+<a id="sec-31506"></a>
+
+## [31506.](../../../../src/law/us-ca/FAC/31506.xml "FAC31506.196715") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAC&sectionNum=31506.)
+
+The summons shall be made returnable not less than two nor more than six days from the date of issue and shall be served at least two days before the time of appearance ordered.
+
+<p class="history">Enacted by Stats. 1967, Ch. 15.</p>
+
+<a id="sec-31507"></a>
+
+## [31507.](../../../../src/law/us-ca/FAC/31507.xml "FAC31507.196715") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAC&sectionNum=31507.)
+
+The service of the summons may be made by any person over the age of 18 years or by registered mail to the last known address of the owner or person in charge. Any expense connected with the summons shall be borne by the owner of the livestock or poultry which was injured or the party that makes the complaint.
+
+<p class="history">Enacted by Stats. 1967, Ch. 15.</p>
+
+<a id="sec-31508"></a>
+
+## [31508.](../../../../src/law/us-ca/FAC/31508.xml "FAC31508.196715") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAC&sectionNum=31508.)
+
+Upon the return day fixed in the summons, the judge shall proceed to determine whether the loss or damage to the livestock was caused by the dog. If he finds that it was caused by the dog, he shall notify the person that owns the dog or was in charge of it when the loss or damage was sustained to kill the dog. Failure of such person to kill the dog as directed renders the owner subject to the penalties which are prescribed in this division.
+
+<p class="history">Enacted by Stats. 1967, Ch. 15.</p>
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->

@@ -15,7 +15,7 @@ source: ../../../../src/law/us-ca/SOURCE.txt
 
 <a id="sec-148-a"></a>(a) There is in the Department of Industrial Relations the Occupational Safety and Health Appeals Board, consisting of three members appointed by the Governor, subject to the approval of the Senate. One member shall be from the field of management, one shall be from the field of labor and one member shall be from the general public. The public member shall be chosen from other than the fields of management and labor. Each member of the appeals board shall devote his full time to the performance of his duties.
 
-<a id="sec-148-b"></a>(b) The chairman and each member of the appeals board shall receive the annual salary provided for by Chapter 6 (commencing with Section 11550) of Part 1 of Division 3 of Title 2 of the Government Code.
+<a id="sec-148-b"></a>(b) The chairman and each member of the appeals board shall receive the annual salary provided for by Chapter 6 (commencing with [Section 11550][GOV 11550]) of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <a id="sec-148-c"></a>(c) The Governor shall designate the chairman of the appeals board from the membership of the appeals board. The person so designated shall hold the office of chairman at the pleasure of the Governor. The chairman shall designate a member of the appeals board to act as chairman in his absence.
 
@@ -33,7 +33,7 @@ Each member of the appeals board shall serve for a term of four years and until 
 
 ## [148.2.](../../../../src/law/us-ca/LAB/148.2.xml "LAB148.2.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.2.)
 
-The appeals board may employ necessary assistants, officers, experts, hearing officers, and such other employees as it deems necessary. All such personnel of the appeals board shall be under the supervision of the chairman of the appeals board or an executive officer to whom the chairman delegates such responsibility. All such personnel shall be appointed pursuant to the State Civil Service Act (Part 2 (commencing with Section 18500) of Division 5 of Title 2 of the Government Code), except for the one exempt deputy or employee allowed by subdivision (e) of Section 4 of Article XXIV of the California Constitution. The salaries of the hearing officers shall be fixed by the State Personnel Board at a rate comparable to that of other referees or hearing officers in state service whose duties and responsibilities are comparable, without regard to whether such other positions have membership in the State Bar of California as a prerequisite to appointment.
+The appeals board may employ necessary assistants, officers, experts, hearing officers, and such other employees as it deems necessary. All such personnel of the appeals board shall be under the supervision of the chairman of the appeals board or an executive officer to whom the chairman delegates such responsibility. All such personnel shall be appointed pursuant to the State Civil Service Act (Part 2 (commencing with [Section 18500][GOV 18500]) of Division 5 of Title 2 of the Government Code), except for the one exempt deputy or employee allowed by subdivision (e) of Section 4 of Article XXIV of the California Constitution. The salaries of the hearing officers shall be fixed by the State Personnel Board at a rate comparable to that of other referees or hearing officers in state service whose duties and responsibilities are comparable, without regard to whether such other positions have membership in the State Bar of California as a prerequisite to appointment.
 
 <p class="history">Added by Stats. 1973, Ch. 993.</p>
 
@@ -65,7 +65,7 @@ A decision of the appeals board is binding on the director and the Division of O
 
 ## [148.7.](../../../../src/law/us-ca/LAB/148.7.xml "LAB148.7.1982454130") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.7.)
 
-The appeals board, acting as a whole, may adopt, amend, or repeal rules of practice and procedure pertaining to hearing appeals and other matters falling within its jurisdiction. All such rules, amendments thereto, or repeals thereof shall be made in accordance with the provisions of Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code.
+The appeals board, acting as a whole, may adopt, amend, or repeal rules of practice and procedure pertaining to hearing appeals and other matters falling within its jurisdiction. All such rules, amendments thereto, or repeals thereof shall be made in accordance with the provisions of Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <p class="history">Amended by Stats. 1982, Ch. 454, Sec. 130.</p>
 
@@ -73,7 +73,7 @@ The appeals board, acting as a whole, may adopt, amend, or repeal rules of pract
 
 ## [148.8.](../../../../src/law/us-ca/LAB/148.8.xml "LAB148.8.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=148.8.)
 
-The appeals board and its duly authorized representatives in the performance of its duties shall have the powers of a head of a department as set forth in Article 2 (commencing with Section 11180) of Chapter 2 of Part 1 of Division 3 of Title 2 of the Government Code, except for Section 11185 of the Government Code.
+The appeals board and its duly authorized representatives in the performance of its duties shall have the powers of a head of a department as set forth in Article 2 (commencing with [Section 11180][GOV 11180]) of Chapter 2 of Part 1 of Division 3 of Title 2 of the Government Code, except for [Section 11185][GOV 11185] of the Government Code.
 
 <p class="history">Added by Stats. 1973, Ch. 993.</p>
 
@@ -111,5 +111,10 @@ The payment of costs pursuant to this section shall be from funds in the regular
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[GOV 11180]: ../../GOV/title-2/division-3/part-1/chapter-2.md#sec-11180
+[GOV 11185]: ../../GOV/title-2/division-3/part-1/chapter-2.md#sec-11185
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
+[GOV 11550]: ../../GOV/title-2/division-3/part-1/chapter-6.md#sec-11550
+[GOV 18500]: ../../GOV/title-2/division-5/part-2.md#sec-18500
 [LAB 140]: chapter-6.md#sec-140
 [LAB 6600]: ../division-5/part-1.md#sec-6600

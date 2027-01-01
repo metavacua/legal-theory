@@ -139,7 +139,7 @@ Negotiation of terms and conditions of labor should result from voluntary agreem
 
 <a id="sec-923.1-d-3"></a>(3) The Public Employment Relations Board shall hold the supporting documentation and evidence confidential and maintain it as part of its investigatory file.
 
-<a id="sec-923.1-d-4"></a>(4) Documentation and evidence under paragraph (1) shall not be deemed to be public records for purposes of the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code).
+<a id="sec-923.1-d-4"></a>(4) Documentation and evidence under paragraph (1) shall not be deemed to be public records for purposes of the California Public Records Act (Division 10 (commencing with [Section 7920.000][GOV 7920.000]) of Title 1 of the Government Code).
 
 <a id="sec-923.1-e"></a><a id="sec-923.1-e-1"></a>(e) (1) In implementing this section, the Public Employment Relations Board may do all of the following pursuant to its own procedures:
 
@@ -199,13 +199,13 @@ Negotiation of terms and conditions of labor should result from voluntary agreem
 
 ### [926.](../../../../src/law/us-ca/LAB/926.xml "LAB926.20268893") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=926.)
 
-<a id="sec-926-a"></a>(a) A contract or contract term that violates Section 16608 of the Business and Professions Code is void as contrary to public policy only if entered into on or after January 1, 2027.
+<a id="sec-926-a"></a>(a) A contract or contract term that violates [Section 16608][BPC 16608] of the Business and Professions Code is void as contrary to public policy only if entered into on or after January 1, 2027.
 
-<a id="sec-926-b"></a>(b) A worker who has been subjected to the conduct prohibited by subdivision (b) of Section 16608 of the Business and Professions Code or a worker representative may bring a civil action on behalf of that worker, other persons similarly situated, or both, in any court of competent jurisdiction.
+<a id="sec-926-b"></a>(b) A worker who has been subjected to the conduct prohibited by [subdivision (b) of Section 16608][BPC 16608(b)] of the Business and Professions Code or a worker representative may bring a civil action on behalf of that worker, other persons similarly situated, or both, in any court of competent jurisdiction.
 
 <a id="sec-926-c"></a>(c) Any person found liable for a violation of this section shall be liable for actual damages sustained by the worker or workers on whose behalf the case is brought, or five thousand dollars (\$5,000) per worker, whichever is greater, in addition to injunctive relief, and reasonable attorney’s fees and costs.
 
-<a id="sec-926-d"></a>(d) This section does not limit the remedies available to a worker or other natural person specified in Section 16608 of the Business and Professions Code.
+<a id="sec-926-d"></a>(d) This section does not limit the remedies available to a worker or other natural person specified in [Section 16608][BPC 16608] of the Business and Professions Code.
 
 <a id="sec-926-e"></a>(e) The provisions of this section, as they existed on January 1, 2026, shall be inoperative from January 1, 2026, to December 31, 2026, inclusive.
 
@@ -565,7 +565,7 @@ It is the intent of the Legislature in enacting this chapter to establish a cita
 
 ### [1021.](../../../../src/law/us-ca/LAB/1021.xml "LAB1021.20033296") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1021.)
 
-Any person who does not hold a valid state contractor’s license issued pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, and who employs any worker to perform services for which a license is required, shall be subject to a civil penalty in the amount of two hundred dollars (\$200) per employee for each day of employment. The civil penalties provided for by this section are in addition to any other penalty provided by law.
+Any person who does not hold a valid state contractor’s license issued pursuant to Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code, and who employs any worker to perform services for which a license is required, shall be subject to a civil penalty in the amount of two hundred dollars (\$200) per employee for each day of employment. The civil penalties provided for by this section are in addition to any other penalty provided by law.
 
 <p class="history">Amended by Stats. 2003, Ch. 329, Sec. 6.   Effective January 1, 2004.</p>
 
@@ -573,7 +573,7 @@ Any person who does not hold a valid state contractor’s license issued pursuan
 
 ### [1021.5.](../../../../src/law/us-ca/LAB/1021.5.xml "LAB1021.5.20033297") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1021.5.)
 
-Any person who holds a valid state contractor’s license issued pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, and who willingly and knowingly enters into a contract with any person to perform services for which a license is required as an independent contractor, and that person does not meet the burden of proof of independent contractor status pursuant to Section 2750.5 or hold a valid state contractor’s license, shall be subject to a civil penalty in the amount of two hundred dollars (\$200) per person so contracted with for each day of the contract. The civil penalties provided for by this section are in addition to any other penalty provided by law.
+Any person who holds a valid state contractor’s license issued pursuant to Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code, and who willingly and knowingly enters into a contract with any person to perform services for which a license is required as an independent contractor, and that person does not meet the burden of proof of independent contractor status pursuant to Section 2750.5 or hold a valid state contractor’s license, shall be subject to a civil penalty in the amount of two hundred dollars (\$200) per person so contracted with for each day of the contract. The civil penalties provided for by this section are in addition to any other penalty provided by law.
 
 <p class="history">Amended by Stats. 2003, Ch. 329, Sec. 7.   Effective January 1, 2004.</p>
 
@@ -581,7 +581,7 @@ Any person who holds a valid state contractor’s license issued pursuant to Cha
 
 ### [1022.](../../../../src/law/us-ca/LAB/1022.xml "LAB1022.19827613") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1022.)
 
-If upon inspection or investigation the Labor Commissioner determines that any person is employing workers in violation of [Section 1021][LAB 1021] or 1021.5, he or she may issue a citation to the person in violation. The citation may be served personally or by registered mail in accordance with subdivision (c) of Section 11505 of the Government Code. Each citation shall be in writing and shall describe the nature of the violation, including reference to the statutory provision alleged to have been violated.
+If upon inspection or investigation the Labor Commissioner determines that any person is employing workers in violation of [Section 1021][LAB 1021] or 1021.5, he or she may issue a citation to the person in violation. The citation may be served personally or by registered mail in accordance with [subdivision (c) of Section 11505][GOV 11505(c)] of the Government Code. Each citation shall be in writing and shall describe the nature of the violation, including reference to the statutory provision alleged to have been violated.
 
 <p class="history">Amended by Stats. 1982, Ch. 761, Sec. 3.</p>
 
@@ -589,7 +589,7 @@ If upon inspection or investigation the Labor Commissioner determines that any p
 
 ### [1023.](../../../../src/law/us-ca/LAB/1023.xml "LAB1023.1988965") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1023.)
 
-<a id="sec-1023-a"></a>(a) If a person desires to contest a citation or the proposed assessment of a civil penalty therefor, he or she shall within 15 business days after service of the citation notify the office of the Labor Commissioner which appears on the citation of his or her request for an informal hearing. The Labor Commissioner or his or her deputy or agent shall, within 30 days, hold a hearing at the conclusion of which the citation or proposed assessment of a civil penalty shall be affirmed, modified, or dismissed. The decision of the Labor Commissioner shall consist of a notice of findings, findings, and order which shall be served on all parties to the hearing within 15 days after the hearing by regular first-class mail at the last known address of the party on file with the Labor Commissioner. Service shall be completed pursuant to Section 1013 of the Code of Civil Procedure. Any amount found due by the Labor Commissioner as a result of a hearing shall become due and payable 45 days after notice of the findings and written findings and order have been mailed to the party assessed. A writ of mandate may be taken from that finding to the appropriate superior court, as long as the party agrees to pay any judgment and costs ultimately rendered by the court against the party for the assessment. The writ shall be taken within 45 days of service of the notice of findings, findings, and order thereon.
+<a id="sec-1023-a"></a>(a) If a person desires to contest a citation or the proposed assessment of a civil penalty therefor, he or she shall within 15 business days after service of the citation notify the office of the Labor Commissioner which appears on the citation of his or her request for an informal hearing. The Labor Commissioner or his or her deputy or agent shall, within 30 days, hold a hearing at the conclusion of which the citation or proposed assessment of a civil penalty shall be affirmed, modified, or dismissed. The decision of the Labor Commissioner shall consist of a notice of findings, findings, and order which shall be served on all parties to the hearing within 15 days after the hearing by regular first-class mail at the last known address of the party on file with the Labor Commissioner. Service shall be completed pursuant to [Section 1013][CCP 1013] of the Code of Civil Procedure. Any amount found due by the Labor Commissioner as a result of a hearing shall become due and payable 45 days after notice of the findings and written findings and order have been mailed to the party assessed. A writ of mandate may be taken from that finding to the appropriate superior court, as long as the party agrees to pay any judgment and costs ultimately rendered by the court against the party for the assessment. The writ shall be taken within 45 days of service of the notice of findings, findings, and order thereon.
 
 <a id="sec-1023-b"></a>(b) A person to whom a citation has been issued, shall, in lieu of contesting a citation pursuant to this section, transmit to the office of the Labor Commissioner designated on the citation the amount specified for the violation within 15 business days after issuance of the citation.
 
@@ -657,7 +657,7 @@ If upon inspection or investigation the Labor Commissioner determines that any p
 
 <a id="sec-1024.5-c"></a>(c) The following definitions apply to this section:
 
-<a id="sec-1024.5-c-1"></a>(1) “Consumer credit report” has the same meaning as defined in subdivision (c) of Section 1785.3 of the Civil Code, but does not include a report that (A) verifies income or employment, and (B) does not include credit-related information, such as credit history, credit score, or credit record.
+<a id="sec-1024.5-c-1"></a>(1) “Consumer credit report” has the same meaning as defined in [subdivision (c) of Section 1785.3][CIV 1785.3(c)] of the Civil Code, but does not include a report that (A) verifies income or employment, and (B) does not include credit-related information, such as credit history, credit score, or credit record.
 
 <a id="sec-1024.5-c-2"></a>(2) “Managerial position” means an employee covered by the executive exemption set forth in subparagraph (1) of paragraph (A) of Section 1 of Wage Order 4 of the Industrial Welfare Commission (8 Cal. Code Regs. 11040).
 
@@ -1025,7 +1025,7 @@ The following definitions shall apply throughout this chapter:
 
 <a id="sec-1063.5-b-4-A"></a>(A) Has been in operation for 15 years or more.
 
-<a id="sec-1063.5-b-4-B"></a>(B) Is located in a zone designated under Chapter 12.8 (commencing with Section 7070) of Division 7 of Title 1 of the Government Code.
+<a id="sec-1063.5-b-4-B"></a>(B) Is located in a zone designated under Chapter 12.8 (commencing with [Section 7070][GOV 7070]) of Division 7 of Title 1 of the Government Code.
 
 <a id="sec-1063.5-b-4-C"></a>(C) Hosts concerts, shows, or sporting events on a noncontinuous basis.
 
@@ -1089,7 +1089,7 @@ The following definitions apply to this chapter:
 
 <a id="sec-1071-g"></a>(g) “Service contract” means any contract the principal purpose of which is to provide public transit services or the exclusive right to provide collection and transportation of solid waste through the use of employees.
 
-<a id="sec-1071-h"></a>(h) “Solid waste” has the same meaning as defined in Section 40191 of the Public Resources Code.
+<a id="sec-1071-h"></a>(h) “Solid waste” has the same meaning as defined in [Section 40191][PRC 40191] of the Public Resources Code.
 
 <a id="sec-1071-i"></a>(i) “Subcontractor” means any person who is not an employee who enters into a contract with a contractor to perform a portion of the contractor’s express obligations under a service contract. “Subcontractor” does not include a contractor’s vendors, suppliers, insurers, or other service providers.
 
@@ -1157,7 +1157,7 @@ Notwithstanding any other provision of this chapter, the following shall apply t
 
 <a id="sec-1075-c"></a>(c) An employee or his or her agent shall not bring an action against a successor contractor or subcontractor under [subdivision (a) of Section 1073][LAB 1073(a)] without first giving the successor contractor or subcontractor written notice of the violation or breach and 30 days to cure the violation or breach. An awarding authority shall not terminate a service contract under [subdivision (a) of Section 1074][LAB 1074(a)] without first giving the successor contractor or subcontractor written notice of the violation or breach and 30 days to cure the violation or breach.
 
-<a id="sec-1075-d"></a>(d) This chapter shall only apply to service contracts for the collection and transportation of solid waste when an awarding agency decides to let an exclusive solid waste collection and transportation contract out to bid. It is not intended to determine whether or not a local agency should procure a service contract by inviting bids, extend an existing service contract, renegotiate its service contract with the prior contractor, or exercise any other right it possesses pursuant to Section 40059 of the Public Resources Code to determine aspects of solid waste handling that are of local concern.
+<a id="sec-1075-d"></a>(d) This chapter shall only apply to service contracts for the collection and transportation of solid waste when an awarding agency decides to let an exclusive solid waste collection and transportation contract out to bid. It is not intended to determine whether or not a local agency should procure a service contract by inviting bids, extend an existing service contract, renegotiate its service contract with the prior contractor, or exercise any other right it possesses pursuant to [Section 40059][PRC 40059] of the Public Resources Code to determine aspects of solid waste handling that are of local concern.
 
 <a id="sec-1075-e"></a>(e) This chapter does not modify, limit, or abrogate in any manner any franchise, contract, license, or permit granted or extended by a city, county, or other local government agency before January 1, 2017.
 
@@ -1253,7 +1253,7 @@ In any civil action or administrative proceeding brought pursuant to [Section 11
 
 <a id="sec-1102.62-d"></a>(d) The order authorizing temporary injunctive relief shall remain in effect until an administrative or judicial determination or citation has been issued or until the completion of a review pursuant to [subdivision (b) of Section 98.74][LAB 98.74(b)], whichever is longer, or at a time certain set by the court. Thereafter, a preliminary or permanent injunction may be issued if it is shown to be just and proper. Any temporary injunctive relief shall not prohibit an employer from disciplining or terminating an employee for conduct that is unrelated to the claim of the retaliation.
 
-<a id="sec-1102.62-e"></a>(e) Notwithstanding Section 916 of the Code of Civil Procedure, injunctive relief granted pursuant to this section shall not be stayed pending appeal.
+<a id="sec-1102.62-e"></a>(e) Notwithstanding [Section 916][CCP 916] of the Code of Civil Procedure, injunctive relief granted pursuant to this section shall not be stayed pending appeal.
 
 <p class="history">Added by Stats. 2017, Ch. 460, Sec. 4.   (SB 306)   Effective January 1, 2018.</p>
 
@@ -1279,7 +1279,7 @@ In any civil action or administrative proceeding brought pursuant to [Section 11
 
 <a id="sec-1102.8-b"></a>(b) An employer shall be deemed in compliance with the posting requirement set forth in subdivision (a) if the employer posts the model list described in [Section 98.11][LAB 98.11].
 
-<a id="sec-1102.8-c"></a>(c) A state agency required to post a notice pursuant to Section 8548.2 of the Government Code or subdivision (b) of Section 6128 of the Penal Code shall be deemed in compliance with the posting requirement set forth in subdivision (a) if the notice posted pursuant to Section 8548.2 of the Government Code or subdivision (b) of Section 6128 of the Penal Code also contains the whistleblower hotline number described in Section 1102.7.
+<a id="sec-1102.8-c"></a>(c) A state agency required to post a notice pursuant to [Section 8548.2][GOV 8548.2] of the Government Code or [subdivision (b) of Section 6128][PEN 6128(b)] of the Penal Code shall be deemed in compliance with the posting requirement set forth in subdivision (a) if the notice posted pursuant to [Section 8548.2][GOV 8548.2] of the Government Code or [subdivision (b) of Section 6128][PEN 6128(b)] of the Penal Code also contains the whistleblower hotline number described in Section 1102.7.
 
 <p class="history">Amended by Stats. 2024, Ch. 105, Sec. 2.   (AB 2299)   Effective January 1, 2025.</p>
 
@@ -1355,11 +1355,11 @@ For purposes of this chapter:
 
 <a id="sec-1107-c-4"></a>(4) A foundation model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of its frontier developer outside of the context of an evaluation designed to elicit this behavior and in a manner that demonstrates materially increased catastrophic risk.
 
-<a id="sec-1107-d"></a>(d) “Foundation model” has the meaning defined in Section 22757.11 of the Business and Professions Code.
+<a id="sec-1107-d"></a>(d) “Foundation model” has the meaning defined in [Section 22757.11][BPC 22757.11] of the Business and Professions Code.
 
-<a id="sec-1107-e"></a>(e) “Frontier developer” has the meaning defined in Section 22757.11 of the Business and Professions Code.
+<a id="sec-1107-e"></a>(e) “Frontier developer” has the meaning defined in [Section 22757.11][BPC 22757.11] of the Business and Professions Code.
 
-<a id="sec-1107-f"></a>(f) “Large frontier developer” has the meaning defined in Section 22757.11 of the Business and Professions Code.
+<a id="sec-1107-f"></a>(f) “Large frontier developer” has the meaning defined in [Section 22757.11][BPC 22757.11] of the Business and Professions Code.
 
 <p class="history">Added by Stats. 2025, Ch. 138, Sec. 4.   (SB 53)   Effective January 1, 2026.</p>
 
@@ -1371,7 +1371,7 @@ For purposes of this chapter:
 
 <a id="sec-1107.1-a-1"></a>(1) The frontier developer’s activities pose a specific and substantial danger to the public health or safety resulting from a catastrophic risk.
 
-<a id="sec-1107.1-a-2"></a>(2) The frontier developer has violated Chapter 25.1 (commencing with Section 22757.10) of Division 8 of the Business and Professions Code.
+<a id="sec-1107.1-a-2"></a>(2) The frontier developer has violated Chapter 25.1 (commencing with [Section 22757.10][BPC 22757.10]) of Division 8 of the Business and Professions Code.
 
 <a id="sec-1107.1-b"></a>(b) A frontier developer shall not enter into a contract that prevents a covered employee from making a disclosure protected under [Section 1102.5][LAB 1102.5].
 
@@ -1383,7 +1383,7 @@ For purposes of this chapter:
 
 <a id="sec-1107.1-d-2"></a>(2) At least once each year, providing written notice to each covered employee of the covered employee’s rights under this section and ensuring that the notice is received and acknowledged by all of those covered employees.
 
-<a id="sec-1107.1-e"></a><a id="sec-1107.1-e-1"></a>(e) (1) A large frontier developer shall provide a reasonable internal process through which a covered employee may anonymously disclose information to the large frontier developer if the covered employee believes in good faith that the information indicates that the large frontier developer’s activities present a specific and substantial danger to the public health or safety resulting from a catastrophic risk or that the large frontier developer violated Chapter 25.1 (commencing with Section 22757.10) of Division 8 of the Business and Professions Code, including a monthly update to the person who made the disclosure regarding the status of the large frontier developer’s investigation of the disclosure and the actions taken by the large frontier developer in response to the disclosure.
+<a id="sec-1107.1-e"></a><a id="sec-1107.1-e-1"></a>(e) (1) A large frontier developer shall provide a reasonable internal process through which a covered employee may anonymously disclose information to the large frontier developer if the covered employee believes in good faith that the information indicates that the large frontier developer’s activities present a specific and substantial danger to the public health or safety resulting from a catastrophic risk or that the large frontier developer violated Chapter 25.1 (commencing with [Section 22757.10][BPC 22757.10]) of Division 8 of the Business and Professions Code, including a monthly update to the person who made the disclosure regarding the status of the large frontier developer’s investigation of the disclosure and the actions taken by the large frontier developer in response to the disclosure.
 
 <a id="sec-1107.1-e-2"></a><a id="sec-1107.1-e-2-A"></a>(2) (A) Except as provided in subparagraph (B), the disclosures and responses of the process required by this subdivision shall be shared with officers and directors of the large frontier developer at least once each quarter.
 
@@ -1403,9 +1403,9 @@ For purposes of this chapter:
 
 <a id="sec-1107.1-h-5"></a>(5) An order authorizing temporary injunctive relief shall remain in effect until an administrative or judicial determination or citation has been issued, or until the completion of a review pursuant to [subdivision (b) of Section 98.74][LAB 98.74(b)], whichever is longer, or at a certain time set by the court. Thereafter, a preliminary or permanent injunction may be issued if it is shown to be just and proper. Any temporary injunctive relief shall not prohibit a frontier developer from disciplining or terminating a covered employee for conduct that is unrelated to the claim of the retaliation.
 
-<a id="sec-1107.1-i"></a>(i) Notwithstanding Section 916 of the Code of Civil Procedure, injunctive relief granted pursuant to this section shall not be stayed pending appeal.
+<a id="sec-1107.1-i"></a>(i) Notwithstanding [Section 916][CCP 916] of the Code of Civil Procedure, injunctive relief granted pursuant to this section shall not be stayed pending appeal.
 
-<a id="sec-1107.1-j"></a><a id="sec-1107.1-j-1"></a>(j) (1) This section does not impair or limit the applicability of [Section 1102.5][LAB 1102.5], including with respect to the rights of employees who are not covered employees to report violations of this chapter or Chapter 25.1 (commencing with Section 22757.10) of Division 8 of the Business and Professions Code.
+<a id="sec-1107.1-j"></a><a id="sec-1107.1-j-1"></a>(j) (1) This section does not impair or limit the applicability of [Section 1102.5][LAB 1102.5], including with respect to the rights of employees who are not covered employees to report violations of this chapter or Chapter 25.1 (commencing with [Section 22757.10][BPC 22757.10]) of Division 8 of the Business and Professions Code.
 
 <a id="sec-1107.1-j-2"></a>(2) The remedies provided by this section are cumulative to each other and the remedies or penalties available under all other laws of this state.
 
@@ -1723,7 +1723,7 @@ If any part of the provisions of this chapter, or the application thereof, to an
 
 <a id="sec-1137-h"></a>(h) This section does not apply to any of the following:
 
-<a id="sec-1137-h-1"></a>(1) A religious corporation, entity, association, educational institution, or society that is exempt from the requirements of Title VII of the Civil Rights Act of 1964 (Public Law 88-352) pursuant to 42 U.S.C. 2000e-1(a) or is exempt from employment discrimination protections of state law, including, but not limited to, subdivision (d) of Section 12926 of the Government Code, except as provided in Section 12926.2 of the Government Code, and [subdivision (d) of Section 98.6][LAB 98.6(d)] of the Labor Code, with respect to speech on religious matters to employees who perform work connected with the activities undertaken by that religious corporation, entity, association, educational institution, or society.
+<a id="sec-1137-h-1"></a>(1) A religious corporation, entity, association, educational institution, or society that is exempt from the requirements of Title VII of the Civil Rights Act of 1964 (Public Law 88-352) pursuant to 42 U.S.C. 2000e-1(a) or is exempt from employment discrimination protections of state law, including, but not limited to, [subdivision (d) of Section 12926][GOV 12926(d)] of the Government Code, except as provided in [Section 12926.2][GOV 12926.2] of the Government Code, and [subdivision (d) of Section 98.6][LAB 98.6(d)] of the Labor Code, with respect to speech on religious matters to employees who perform work connected with the activities undertaken by that religious corporation, entity, association, educational institution, or society.
 
 <a id="sec-1137-h-2"></a>(2) A political organization or party requiring its employees to attend an employer-sponsored meeting or to participate in any communications with the employer or its agents or representatives, the purpose of which is to communicate the employer’s political tenets or purposes.
 
@@ -1733,7 +1733,7 @@ If any part of the provisions of this chapter, or the application thereof, to an
 
 <a id="sec-1137-h-5"></a>(5) An employer requiring employees to undergo training to comply with the employer’s legal obligations, including obligations under civil rights laws and occupational safety and health laws.
 
-<a id="sec-1137-h-6"></a>(6) A public employer holding a new employee orientation, as defined in Section 3555.5 of the Government Code, or a provider holding an orientation as described in Section 12301.24 of the Welfare and Institutions Code.
+<a id="sec-1137-h-6"></a>(6) A public employer holding a new employee orientation, as defined in [Section 3555.5][GOV 3555.5] of the Government Code, or a provider holding an orientation as described in [Section 12301.24][WIC 12301.24] of the Welfare and Institutions Code.
 
 <a id="sec-1137-i"></a>(i) The provisions of this section are severable. If any provision of this section or its application is held invalid, that invalidity shall not affect other provisions or applications that can be given effect without the invalid provision or application.
 
@@ -1769,7 +1769,7 @@ No officer or member of any association or organization, and no association or o
 
 <a id="sec-1138.1-a-5"></a>(5) That the public officers charged with the duty to protect complainant’s property are unable or unwilling to furnish adequate protection.
 
-<a id="sec-1138.1-b"></a>(b) The hearing shall be held after due and personal notice thereof has been given, in the manner that the court shall direct, to all known persons against whom relief is sought, and also to the chief of those public officials of the county and city within which the unlawful acts have been threatened or committed charged with the duty to protect complainant’s property. However, if a complainant also alleges that, unless a temporary restraining order is issued without notice, a substantial and irreparable injury to complainant’s property will be unavoidable, such a temporary restraining order may be issued upon testimony under oath, sufficient, if sustained, to justify the court in issuing a temporary injunction upon a hearing after notice. Such a temporary restraining order shall be effective for no longer than five days and shall become void at the expiration of those five days. No temporary restraining order shall be issued unless the judicial officer issuing the temporary restraining order first hears oral argument from the opposing party or opposing party’s attorney, except in the instances specified in subparagraphs (B) and (C) of paragraph (2) of subdivision (c) of Section 527 of the Code of Civil Procedure. No temporary restraining order or temporary injunction shall be issued except on the condition that the complainant first files an undertaking with adequate security in an amount to be fixed by the court sufficient to recompense those enjoined for any loss, expense, or damage caused by the improvident or erroneous issuance of the order or injunction, including all reasonable costs, together with a reasonable attorney’s fee, and expense of defense against the order or against the granting of any injunctive relief sought in the same proceeding and subsequently denied by the court.
+<a id="sec-1138.1-b"></a>(b) The hearing shall be held after due and personal notice thereof has been given, in the manner that the court shall direct, to all known persons against whom relief is sought, and also to the chief of those public officials of the county and city within which the unlawful acts have been threatened or committed charged with the duty to protect complainant’s property. However, if a complainant also alleges that, unless a temporary restraining order is issued without notice, a substantial and irreparable injury to complainant’s property will be unavoidable, such a temporary restraining order may be issued upon testimony under oath, sufficient, if sustained, to justify the court in issuing a temporary injunction upon a hearing after notice. Such a temporary restraining order shall be effective for no longer than five days and shall become void at the expiration of those five days. No temporary restraining order shall be issued unless the judicial officer issuing the temporary restraining order first hears oral argument from the opposing party or opposing party’s attorney, except in the instances specified in subparagraphs (B) and (C) of [paragraph (2) of subdivision (c) of Section 527][CCP 527(c)(2)] of the Code of Civil Procedure. No temporary restraining order or temporary injunction shall be issued except on the condition that the complainant first files an undertaking with adequate security in an amount to be fixed by the court sufficient to recompense those enjoined for any loss, expense, or damage caused by the improvident or erroneous issuance of the order or injunction, including all reasonable costs, together with a reasonable attorney’s fee, and expense of defense against the order or against the granting of any injunctive relief sought in the same proceeding and subsequently denied by the court.
 
 <a id="sec-1138.1-c"></a>(c) The undertaking shall be an agreement entered into by the complainant and the surety upon which a decree may be rendered in the same suit or proceeding against the complainant and surety, upon a hearing to assess damages of which hearing the complainant and surety shall have reasonable notice, the complainant and surety submitting themselves to the jurisdiction of the court for that purpose. Nothing contained in this section shall deprive any party having a claim or cause of action under or upon such undertaking from electing to pursue his or her ordinary remedy by suit at law or in equity.
 
@@ -1795,7 +1795,7 @@ No restraining order or temporary or permanent injunction shall be granted in a 
 
 ### [1138.4.](../../../../src/law/us-ca/LAB/1138.4.xml "LAB1138.4.19996161") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1138.4.)
 
-The term “labor dispute” as used in this chapter has the same meaning as set forth in clauses (i), (ii), and (iii) of paragraph (4) of subdivision (b) of Section 527.3 of the Code of Civil Procedure.
+The term “labor dispute” as used in this chapter has the same meaning as set forth in clauses (i), (ii), and (iii) of [paragraph (4) of subdivision (b) of Section 527.3][CCP 527.3(b)(4)] of the Code of Civil Procedure.
 
 <p class="history">Added by Stats. 1999, Ch. 616, Sec. 1.   Effective January 1, 2000.</p>
 
@@ -1803,7 +1803,7 @@ The term “labor dispute” as used in this chapter has the same meaning as set
 
 ### [1138.5.](../../../../src/law/us-ca/LAB/1138.5.xml "LAB1138.5.19996161") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1138.5.)
 
-Sections 1138.1, 1138.2, and 1138.3 shall not apply to any peace officer as defined in Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code.
+Sections 1138.1, 1138.2, and 1138.3 shall not apply to any peace officer as defined in Chapter 4.5 (commencing with [Section 830][PEN 830]) of Title 3 of Part 2 of the Penal Code.
 
 <p class="history">Added by Stats. 1999, Ch. 616, Sec. 1.   Effective January 1, 2000.</p>
 
@@ -1833,9 +1833,9 @@ Sections 1138.1, 1138.2, and 1138.3 shall not apply to any peace officer as defi
 
 <a id="sec-1139-b-1"></a>(1) Take or threaten adverse action against any employee for refusing to report to, or leaving, a workplace or worksite within the affected area because the employee has a reasonable belief that the workplace or worksite is unsafe. This paragraph does not apply to the following:
 
-<a id="sec-1139-b-1-A"></a>(A) A first responder, as defined in Section 8562 of the Government Code.
+<a id="sec-1139-b-1-A"></a>(A) A first responder, as defined in [Section 8562][GOV 8562] of the Government Code.
 
-<a id="sec-1139-b-1-B"></a>(B) A disaster service worker, as defined in Section 3101 of the Government Code.
+<a id="sec-1139-b-1-B"></a>(B) A disaster service worker, as defined in [Section 3101][GOV 3101] of the Government Code.
 
 <a id="sec-1139-b-1-C"></a>(C) An employee required by law to render aid or remain on the premises in case of an emergency.
 
@@ -1851,11 +1851,11 @@ Sections 1138.1, 1138.2, and 1138.3 shall not apply to any peace officer as defi
 
 <a id="sec-1139-b-1-I"></a>(I) An employee of a licensed residential care facility.
 
-<a id="sec-1139-b-1-J"></a>(J) An employee of a depository institution, as defined in Section 1420 of the Financial Code.
+<a id="sec-1139-b-1-J"></a>(J) An employee of a depository institution, as defined in [Section 1420][FIN 1420] of the Financial Code.
 
 <a id="sec-1139-b-1-K"></a>(K) A transportation employee participating directly in emergency evacuations during an active evacuation.
 
-<a id="sec-1139-b-1-L"></a>(L) An employee of a privately contracted private fire prevention resource, that is subject to the regulations developed pursuant to Part 4.5 (commencing with Section 14865) of Division 12 of the Health and Safety Code and operating as a qualified insurance resource. “Qualified insurance resource” means personnel and equipment working for, or contracted by, an insurance company with a mission to mitigate risk to insured structures and operating in compliance with instruction and oversight of the incident management team of the authority having jurisdiction.
+<a id="sec-1139-b-1-L"></a>(L) An employee of a privately contracted private fire prevention resource, that is subject to the regulations developed pursuant to Part 4.5 (commencing with [Section 14865][HSC 14865]) of Division 12 of the Health and Safety Code and operating as a qualified insurance resource. “Qualified insurance resource” means personnel and equipment working for, or contracted by, an insurance company with a mission to mitigate risk to insured structures and operating in compliance with instruction and oversight of the incident management team of the authority having jurisdiction.
 
 <a id="sec-1139-b-1-M"></a>(M) An employee whose primary duties include assisting members of the public to evacuate in case of an emergency.
 
@@ -1865,7 +1865,7 @@ Sections 1138.1, 1138.2, and 1138.3 shall not apply to any peace officer as defi
 
 <a id="sec-1139-b-2-C"></a>(C) This paragraph shall not apply to the following:
 
-<a id="sec-1139-b-2-C-i"></a>(i) An employee of a depository institution as defined in Section 1420 of the Financial Code.
+<a id="sec-1139-b-2-C-i"></a>(i) An employee of a depository institution as defined in [Section 1420][FIN 1420] of the Financial Code.
 
 <a id="sec-1139-b-2-C-ii"></a>(ii) An employee of any correctional facility.
 
@@ -1883,6 +1883,27 @@ Sections 1138.1, 1138.2, and 1138.3 shall not apply to any peace officer as defi
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 16608]: ../../BPC/division-7/part-2.md#sec-16608
+[BPC 16608(b)]: ../../BPC/division-7/part-2.md#sec-16608-b
+[BPC 22757.10]: ../../BPC/division-8/chapter-25.1.md#sec-22757.10
+[BPC 22757.11]: ../../BPC/division-8/chapter-25.1.md#sec-22757.11
+[BPC 7000]: ../../BPC/division-3/chapter-9.md#sec-7000
+[CCP 1013]: ../../CCP/part-2/title-14.md#sec-1013
+[CCP 527(c)(2)]: ../../CCP/part-2/title-7.md#sec-527-c-2
+[CCP 527.3(b)(4)]: ../../CCP/part-2/title-7.md#sec-527.3-b-4
+[CCP 916]: ../../CCP/part-2/title-13.md#sec-916
+[CIV 1785.3(c)]: ../../CIV/division-3/part-4/title-1.6.md#sec-1785.3-c
+[FIN 1420]: ../../FIN/division-1.1/chapter-12.md#sec-1420
+[GOV 11505(c)]: ../../GOV/title-2/division-3/part-1/chapter-5.md#sec-11505-c
+[GOV 12926(d)]: ../../GOV/title-2/division-3/part-2.8.md#sec-12926-d
+[GOV 12926.2]: ../../GOV/title-2/division-3/part-2.8.md#sec-12926.2
+[GOV 3101]: ../../GOV/title-1/division-4/chapter-8.md#sec-3101
+[GOV 3555.5]: ../../GOV/title-1/division-4/chapter-11.5.md#sec-3555.5
+[GOV 7070]: ../../GOV/title-1/division-7/chapter-12.8.md#sec-7070
+[GOV 7920.000]: ../../GOV/title-1/division-10.md#sec-7920.000
+[GOV 8548.2]: ../../GOV/title-2/division-1/chapter-6.5.md#sec-8548.2
+[GOV 8562]: ../../GOV/title-2/division-1/chapter-7.md#sec-8562
+[HSC 14865]: ../../HSC/division-12/part-4.5.md#sec-14865
 [LAB 1019.1]: #sec-1019.1
 [LAB 1021]: #sec-1021
 [LAB 1051]: #sec-1051
@@ -1919,3 +1940,8 @@ Sections 1138.1, 1138.2, and 1138.3 shall not apply to any peace officer as defi
 [LAB 98.7]: ../division-1/chapter-4.md#sec-98.7
 [LAB 98.74]: ../division-1/chapter-4.md#sec-98.74
 [LAB 98.74(b)]: ../division-1/chapter-4.md#sec-98.74-b
+[PEN 6128(b)]: ../../PEN/part-3/title-7.md#sec-6128-b
+[PEN 830]: ../../PEN/part-2/title-3.md#sec-830
+[PRC 40059]: ../../PRC/division-30/part-1.md#sec-40059
+[PRC 40191]: ../../PRC/division-30/part-1.md#sec-40191
+[WIC 12301.24]: ../../WIC/division-9/part-3/chapter-3.md#sec-12301.24

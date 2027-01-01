@@ -1,0 +1,62 @@
+---
+code: ELEC
+source: ../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../README.md) > [Elections Code](../README.md) > [DIVISION 18](README.md) > CHAPTER 3
+
+# CHAPTER 3. Nomination of Candidates \[18200. - 18205.\]
+
+<p class="history">Chapter 3 enacted by Stats. 1994, Ch. 920, Sec. 2.</p>
+
+<a id="sec-18200"></a>
+
+## [18200.](../../../../src/law/us-ca/ELEC/18200.xml "ELEC18200.20111562") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=18200.)
+
+Every person who subscribes to any nomination petition a fictitious name, or who intentionally subscribes thereto the name of another, or who causes another to subscribe a fictitious name to a nomination petition, is guilty of a felony and is punishable by imprisonment pursuant to [subdivision (h) of Section 1170][PEN 1170(h)] of the Penal Code for 16 months or two or three years.
+
+<p class="history">Amended by Stats. 2011, Ch. 15, Sec. 62.   (AB 109)   Effective April 4, 2011.   Operative October 1, 2011, by Sec. 636 of Ch. 15, as amended by Stats. 2011, Ch. 39, Sec. 68.</p>
+
+<a id="sec-18201"></a>
+
+## [18201.](../../../../src/law/us-ca/ELEC/18201.xml "ELEC18201.20111563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=18201.)
+
+Any person who falsely makes or fraudulently defaces or destroys all or any part of a nomination paper, is punishable by a fine not exceeding one thousand dollars (\$1,000) or by imprisonment pursuant to [subdivision (h) of Section 1170][PEN 1170(h)] of the Penal Code for 16 months or two or three years or by both that fine and imprisonment.
+
+<p class="history">Amended by Stats. 2011, Ch. 15, Sec. 63.   (AB 109)   Effective April 4, 2011.   Operative October 1, 2011, by Sec. 636 of Ch. 15, as amended by Stats. 2011, Ch. 39, Sec. 68.</p>
+
+<a id="sec-18202"></a>
+
+## [18202.](../../../../src/law/us-ca/ELEC/18202.xml "ELEC18202.19949202") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=18202.)
+
+Every person acting on behalf of a candidate is guilty of a misdemeanor who deliberately fails to file at the proper time and in the proper place any nomination paper or declaration of candidacy in his or her possession that is entitled to be filed under this code.
+
+<p class="history">Enacted by Stats. 1994, Ch. 920, Sec. 2.</p>
+
+<a id="sec-18203"></a>
+
+## [18203.](../../../../src/law/us-ca/ELEC/18203.xml "ELEC18203.20111564") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=18203.)
+
+Any person who files or submits for filing a nomination paper or declaration of candidacy knowing that it or any part of it has been made falsely is punishable by a fine not exceeding one thousand dollars (\$1,000) or by imprisonment pursuant to [subdivision (h) of Section 1170][PEN 1170(h)] of the Penal Code for 16 months or two or three years or by both that fine and imprisonment.
+
+<p class="history">Amended by Stats. 2011, Ch. 15, Sec. 64.   (AB 109)   Effective April 4, 2011.   Operative October 1, 2011, by Sec. 636 of Ch. 15, as amended by Stats. 2011, Ch. 39, Sec. 68.</p>
+
+<a id="sec-18204"></a>
+
+## [18204.](../../../../src/law/us-ca/ELEC/18204.xml "ELEC18204.20111565") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=18204.)
+
+Any person who willfully suppresses all or any part of a nomination paper or declaration of candidacy either before or after filing is punishable by a fine not exceeding one thousand dollars (\$1,000) or by imprisonment pursuant to [subdivision (h) of Section 1170][PEN 1170(h)] of the Penal Code for 16 months or two or three years or by both that fine and imprisonment.
+
+<p class="history">Amended by Stats. 2011, Ch. 15, Sec. 65.   (AB 109)   Effective April 4, 2011.   Operative October 1, 2011, by Sec. 636 of Ch. 15, as amended by Stats. 2011, Ch. 39, Sec. 68.</p>
+
+<a id="sec-18205"></a>
+
+## [18205.](../../../../src/law/us-ca/ELEC/18205.xml "ELEC18205.20111566") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=18205.)
+
+A person shall not directly or through any other person advance, pay, solicit, or receive or cause to be advanced, paid, solicited, or received, any money or other valuable consideration to or for the use of any person in order to induce a person not to become or to withdraw as a candidate for public office. Violation of this section shall be punishable by imprisonment pursuant to [subdivision (h) of Section 1170][PEN 1170(h)] of the Penal Code for 16 months or two or three years.
+
+<p class="history">Amended by Stats. 2011, Ch. 15, Sec. 66.   (AB 109)   Effective April 4, 2011.   Operative October 1, 2011, by Sec. 636 of Ch. 15, as amended by Stats. 2011, Ch. 39, Sec. 68.</p>
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
+
+[PEN 1170(h)]: ../../PEN/part-2/title-7.md#sec-1170-h

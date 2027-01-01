@@ -1,0 +1,1017 @@
+---
+code: PEN
+source: ../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../README.md) > [Penal Code](../README.md) > [PART 2](README.md) > TITLE 11
+
+# TITLE 11. PROCEEDINGS IN MISDEMEANOR AND INFRACTION CASES AND APPEALS FROM SUCH CASES \[1427. - 1471.\]
+
+<p class="history">Heading of Title 11 amended by Stats. 1998, Ch. 931, Sec. 407.</p>
+
+<a id="toc-part-2-title-11-chapter-1"></a>
+
+## CHAPTER 1. Proceedings in Misdemeanor and Infraction Cases \[1427. - 1465.9.\]
+
+<p class="history">Heading of Chapter 1 amended by Stats. 1998, Ch. 931, Sec. 408.</p>
+
+<a id="sec-1427"></a>
+
+### [1427.](../../../../src/law/us-ca/PEN/1427.xml "PEN1427.1998931409") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1427.)
+
+<a id="sec-1427-a"></a>(a) When a complaint is presented to a judge in a misdemeanor or infraction case appearing to be triable in the judge’s court, the judge must, if satisfied therefrom that the offense complained of has been committed and that there is reasonable ground to believe that the defendant has committed it, issue a warrant, for the arrest of the defendant.
+
+<a id="sec-1427-b"></a>(b) Such warrant of arrest and proceedings upon it shall be in conformity to the provisions of this code regarding warrants of arrest, and it may be in the following form:
+
+<p class="Boundary00"> </p>
+
+County of \_\_\_\_
+
+The people of the State of California, to any peace officer in this state:
+
+Complaint upon oath having been this day made before me that the offense of \_\_\_\_ (designating it generally) has been committed and accusing \_\_\_\_ (name of defendant) thereof you are therefore commanded forthwith to arrest the above-named defendant and bring the defendant forthwith before the \_\_\_\_ Court of \_\_\_\_ (stating full title of court) at \_\_\_\_ (naming place).
+
+Witness my hand and the seal of said court this \_\_\_\_ day of \_\_\_\_, 19\_\_.
+
+<table id="id_0F6985BC-CA3E-4FF5-9351-725A4601F640"><tbody><tr><td valign="bottom" width="414"><p class="Left10Point"><span class="SpacedLeaders" style="leader-length:0.9685905in;"></span>(Signed).<span class="SpacedLeaders" style="leader-length:0.7in;"></span><span class="LabelledField"><span class="SpacedLeaders"></span>Judge of said court<span class="SpacedLeaders"></span></span></p></td></tr></tbody></table>
+
+If it appears that the offense complained of has been committed by a corporation, no warrant of arrest shall issue, but the judge must issue a summons substantially in the form prescribed in [Section 1391][PEN 1391]. Such summons must be served at the time and in the manner designated in [Section 1392][PEN 1392] except that if the offense complained of is a violation of the Vehicle Code or a local ordinance adopted pursuant to the Vehicle Code, such summons may be served by deposit by the clerk of the court in the United States mail of an envelope enclosing the summons, which envelope shall be addressed to a person authorized to accept service of legal process on behalf of the defendant, and which envelope shall be mailed by registered mail or certified mail with a return receipt requested. Promptly upon such mailing, the clerk of the court shall execute a certificate of such mailing and place it in the file of the court for that case. At the time stated in the summons the corporation may appear by counsel and answer the complaint, except that in the case of misdemeanors arising from operation of motor vehicles, or of infractions arising from operation of motor vehicles, a corporation may appear by its president, vice president, secretary or managing agent for the purpose of entering a plea of guilty. If it does not appear, a plea of not guilty shall be entered, and the same proceedings had therein as in other cases.
+
+<p class="history">Amended by Stats. 1998, Ch. 931, Sec. 409.   Effective September 28, 1998.</p>
+
+<a id="sec-1428"></a>
+
+### [1428.](../../../../src/law/us-ca/PEN/1428.xml "PEN1428.2002784553") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1428.)
+
+In misdemeanor and infraction cases, the clerk of the superior court may keep a docket, instead of minutes pursuant to [Section 69844][GOV 69844] of the Government Code and a register of actions pursuant to [Section 69845][GOV 69845] or 69845.5 of the Government Code. In the docket, the clerk shall enter the title of each criminal action or proceeding and under each title all the orders and proceedings in such action or proceeding. Wherever by any other section of this code made applicable to such court an entry of any judgment, order or other proceeding in the minutes or register of actions is required, an entry thereof in the docket shall be made and shall be deemed a sufficient entry in the minutes or register of actions for all purposes.
+
+<p class="history">Amended by Stats. 2002, Ch. 784, Sec. 553.   Effective January 1, 2003.</p>
+
+<a id="sec-1428.5"></a>
+
+### [1428.5.](../../../../src/law/us-ca/PEN/1428.5.xml "PEN1428.5.20217935") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1428.5.)
+
+<a id="sec-1428.5-a"></a>(a) Notwithstanding any other law, courts may conduct proceedings, including arraignments and trials, remotely for all infractions.
+
+<a id="sec-1428.5-a-1"></a>(1) Courts shall obtain the defendant’s consent to conduct proceedings remotely.
+
+<a id="sec-1428.5-a-2"></a>(2) The court may require the physical presence of any witness or party in court for a particular proceeding.
+
+<a id="sec-1428.5-a-3"></a>(3) This subdivision does not apply to misdemeanor or felony proceedings.
+
+<a id="sec-1428.5-b"></a>(b) Remote proceedings include use of technology for remote appearances.
+
+<a id="sec-1428.5-c"></a>(c) The Judicial Council may adopt rules of court to implement this section.
+
+<p class="history">Added by Stats. 2021, Ch. 79, Sec. 35.   (AB 143)   Effective July 16, 2021.</p>
+
+<a id="sec-1429"></a>
+
+### [1429.](../../../../src/law/us-ca/PEN/1429.xml "PEN1429.1998931411") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1429.)
+
+In a misdemeanor case the plea of the defendant may be made by the defendant or by the defendant’s counsel. If such defendant pleads guilty, the court may, before entering such plea or pronouncing judgment, examine witnesses to ascertain the gravity of the offense committed; and if it appears to the court that a higher offense has been committed than the offense charged in the complaint, the court may order the defendant to be committed or admitted to bail, to answer any indictment which may be found against the defendant by the grand jury, or any complaint which may be filed charging the defendant with such higher offense.
+
+<p class="history">Amended by Stats. 1998, Ch. 931, Sec. 411.   Effective September 28, 1998.</p>
+
+<a id="sec-1445"></a>
+
+### [1445.](../../../../src/law/us-ca/PEN/1445.xml "PEN1445.19891360117") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1445.)
+
+When the defendant pleads guilty, or is convicted, either by the court, or by a jury, the court shall render judgment thereon of fine or imprisonment, or both, as the case may be.
+
+<p class="history">Amended by Stats. 1989, Ch. 1360, Sec. 117.</p>
+
+<a id="sec-1447"></a>
+
+### [1447.](../../../../src/law/us-ca/PEN/1447.xml "PEN1447.1998931413") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1447.)
+
+When the defendant is acquitted in a misdemeanor or infraction case, if the court certifies in the minutes that the prosecution was malicious and without probable cause, the court may order the complainant to pay the costs of the action, or to give an undertaking to pay the costs within 30 days after the trial.
+
+<p class="history">Amended by Stats. 1998, Ch. 931, Sec. 413.   Effective September 28, 1998.</p>
+
+<a id="sec-1448"></a>
+
+### [1448.](../../../../src/law/us-ca/PEN/1448.xml "PEN1448.19831825") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1448.)
+
+ If the complainant does not pay the costs, or give an undertaking therefor, the court may enter judgment against the complainant for the amount of the costs, which may be enforced in the manner provided for enforcement of money judgments generally.
+
+<p class="history">Amended by Stats. 1983, Ch. 18, Sec. 25.   Effective April 21, 1983.</p>
+
+<a id="sec-1449"></a>
+
+### [1449.](../../../../src/law/us-ca/PEN/1449.xml "PEN1449.1998931414") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1449.)
+
+In a misdemeanor or infraction case, after a plea, finding, or verdict of guilty, or after a finding or verdict against the defendant on a plea of former conviction or acquittal, or once in jeopardy, the court shall appoint a time for pronouncing judgment which shall be not less than six hours, nor more than five days, after the verdict or plea of guilty, unless the defendant waives the postponement. The court may extend the time for not more than 10 days for the purpose of hearing or determining any motion for a new trial, or in arrest of judgment. The court also may extend the time for not more than 20 judicial days if probation is considered. Upon request of the defendant or the probation officer, that time may be further extended for not more than 90 additional days. In case of postponement, the court may hold the defendant to bail to appear for judgment. If, in the opinion of the court there is a reasonable ground for believing a defendant insane, the court may extend the time of pronouncing judgment and may commit the defendant to custody until the question of insanity has been heard and determined.
+
+If the defendant is a veteran who was discharged from service for mental disability, upon his or her request, his or her case shall be referred to the probation officer, who shall secure a military medical history of the defendant and present it to the court together with a recommendation for or against probation.
+
+<p class="history">Amended by Stats. 1998, Ch. 931, Sec. 414.   Effective September 28, 1998.</p>
+
+<a id="sec-1457"></a>
+
+### [1457.](../../../../src/law/us-ca/PEN/1457.xml "PEN1457.19491517") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1457.)
+
+Upon payment of the fine, the officer must discharge the defendant, if he is not detained for any other legal cause, and pay over the fine to the court which rendered the judgment.
+
+<p class="history">Amended by Stats. 1949, Ch. 1517.   Note: The condition in Sec. 5 of Ch. 1517 was satisfied by adoption of Prop. 3 on Nov. 7, 1950.</p>
+
+<a id="sec-1458"></a>
+
+### [1458.](../../../../src/law/us-ca/PEN/1458.xml "PEN1458.1998931415") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1458.)
+
+The provisions of this code relative to bail are applicable to bail in misdemeanor or infraction cases. The defendant, at any time after arrest and before conviction, may be admitted to bail. The undertaking of bail in such a case shall be in substantially the following form:<br/>
+
+A complaint having been filed on the \_\_\_\_ day of \_\_\_\_, 19\_\_, in the \_\_\_\_ Court of \_\_\_\_ County of \_\_\_\_ (stating title and location of court) charging \_\_\_\_ (naming defendant) as defendant with the crime of \_\_\_\_ (designating it generally) and the defendant having been admitted to bail in the sum of \_\_\_\_ dollars (\$\_\_\_\_) (stating amount);
+
+We, \_\_\_\_ and \_\_\_\_, of \_\_\_\_ (stating their places of residence and occupation), hereby undertake that the above-named defendant will appear and answer any charge in any accusatory pleading based upon the acts supporting the complaint above mentioned and all duly authorized amendments thereof, in whatever court it may be prosecuted, and will at all times hold himself or herself amenable to the orders and process of the court, and, if convicted, will appear for pronouncement of judgment or grant of probation or if the defendant fails to perform either of these conditions, that we will pay to the people of the State of California the sum of \_\_\_\_ dollars (\$\_\_\_\_) (inserting the sum in which the defendant is admitted to bail). If the forfeiture of this bond is ordered by the court, judgment may be summarily made and entered forthwith against the said \_\_\_\_ (naming the sureties and the defendant if the defendant is a party to the bond) for the amount of their respective undertakings herein, as provided by Sections 1305 and 1306 of the California Penal Code.<br/>
+
+<p class="history">Amended by Stats. 1998, Ch. 931, Sec. 415.   Effective September 28, 1998.</p>
+
+<a id="sec-1459"></a>
+
+### [1459.](../../../../src/law/us-ca/PEN/1459.xml "PEN1459.1998931416") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1459.)
+
+Undertakings of bail filed by admitted surety insurers shall meet all other requirements of law and the obligation of the insurer shall be in the following form except to the extent a different form is otherwise provided by statute: <br/>
+
+\_\_\_\_ (stating the title and the location of the court).
+
+Defendant \_\_\_\_ (stating the name of the defendant) having been admitted to bail in the sum of \_\_\_\_ dollars (\$\_\_\_\_) (stating the amount of bail fixed) and ordered to appear in the above-entitled court on \_\_\_\_, 19\_\_ (stating the date for appearance in court), on \_\_\_\_ (stating only the word “misdemeanor” or the word “felony”) charge/s;
+
+Now, the \_\_\_\_ (stating the name of admitted surety insurer and state of incorporation) hereby undertakes that the above-named defendant will appear in the above-named court on the date above set forth to answer any charge in any accusatory pleading based upon the acts supporting the complaint filed against him/her and all duly authorized amendments thereof, in whatever court it may be prosecuted, and will at all times hold him/herself amenable to the orders and process of the court and, if convicted, will appear for pronouncement of judgment or grant of probation or if he/she fails to perform either of these conditions, that the \_\_\_\_ (stating the name of admitted surety insurer and state of incorporation) will pay to the people of the State of California the sum of \_\_\_\_ dollars (\$\_\_\_\_) (stating the amount of the undertaking of the admitted surety insurer).
+
+If the forfeiture of this bond be ordered by the court, judgment may be summarily made and entered forthwith against the said \_\_\_\_ (stating the name of admitted surety insurer and state of incorporation) for the amount of its undertaking herein, as provided by Sections 1305 and 1306 of the California Penal Code.
+
+<table id="id_61B1516B-A36F-404C-ADA3-E0D04B5CE9CC"><colgroup><col width="96.0"/><col width="320.0"/></colgroup><tbody><tr><td><p class="Left10Point"></p></td><td><p class="Center10Point"><span class="UnderlinedLeaders"></span></p><p class="Center10Point">(Stating the name of admitted surety insurer and <br/>state of incorporation),</p></td></tr><tr><td><p class="Left10Point"></p></td><td><p class="Center10Point">(Signature)</p></td></tr><tr><td><p class="Left10Point"></p></td><td><p class="Left10Point">By <span class="UnderlinedLeaders"></span></p><p class="Center10Point">Attorney-in-fact<br/> (Corporate seal)</p></td></tr><tr><td colspan="2"><p class="Left10Point">(Jurat of notary public or<br/> other officer authorized <br/> to administer oaths.)</p></td></tr></tbody></table>
+
+<p class="history">Amended by Stats. 1998, Ch. 931, Sec. 416.   Effective September 28, 1998.</p>
+
+<a id="sec-1462.2"></a>
+
+### [1462.2.](../../../../src/law/us-ca/PEN/1462.2.xml "PEN1462.2.200344935") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1462.2.)
+
+Except as otherwise provided in the Vehicle Code, the proper court for the trial of criminal cases amounting to misdemeanor shall be the superior court of the county within which the offense charged was committed.
+
+If an action or proceeding is commenced in a court other than the court herein designated as the proper court for the trial, the action may, notwithstanding, be tried in the court where commenced, unless the defendant, at the time of pleading, requests an order transferring the action or proceeding to the proper court. If after that request it appears that the action or proceeding was not commenced in the proper court, the court shall order the action or proceeding transferred to the proper court. The judge shall, at the time of arraignment, inform the defendant of the right to be tried in the county where the offense was committed.
+
+<p class="history">Amended by Stats. 2003, Ch. 449, Sec. 35.   Effective January 1, 2004.</p>
+
+<a id="sec-1462.25"></a>
+
+### [1462.25.](../../../../src/law/us-ca/PEN/1462.25.xml "PEN1462.25.199438920") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1462.25.)
+
+<a id="sec-1462.25-a"></a>(a) A defendant formally charged with a violation of Vehicle Code [Section 14601][VEH 14601] in one court (“the first court”), against whom a formal charge of a violation of Vehicle Code [Section 14601][VEH 14601] is pending in one or more other courts, may state in writing his or her agreement to plead guilty or nolo contendere to some or all of the charges pending in the other courts, to waive trial or hearing in the other courts, and to consent to disposition of the case in the first court. The defendant’s agreement is ineffective unless the district attorney for the other county approves in writing. Upon receipt of the defendant’s agreement and the district attorney’s approval, the clerk of court in the other court shall transfer the pending matter to the first court, and transmit the papers or certified copies. The prosecution of each transferred matter shall proceed in the first court as part of the case pending against the defendant there, but shall be limited to proceedings upon the defendant’s plea of guilty or nolo contendere, and sentencing or probation. If the defendant pleads not guilty, the clerk shall retransfer the transferred case to the court of origin, and the prosecution shall be resumed in that court. The defendant’s statement that the defendant agreed to plead guilty or nolo contendere shall not be used against the defendant.
+
+<a id="sec-1462.25-b"></a>(b) The procedure specified in subdivision (a) may be used only if the defendant is represented by counsel in the other courts, or the defendant has expressly waived his or her right to counsel in the other courts.
+
+<a id="sec-1462.25-c"></a>(c) A defendant may request appointment of counsel in the other courts by a written request. Upon receiving the defendant’s written request, the other court shall appoint counsel to represent the defendant if he or she otherwise qualifies for appointed counsel.
+
+<a id="sec-1462.25-d"></a>(d) The appearance of the defendant in proceedings transferred pursuant to subdivision (a) shall not commence the running of time limits under [Section 859b][PEN 859b], 860, 861, or 1382.
+
+<p class="history">Added by Stats. 1994, Ch. 389, Sec. 20.   Effective September 1, 1994.</p>
+
+<a id="sec-1462.5"></a>
+
+### [1462.5.](../../../../src/law/us-ca/PEN/1462.5.xml "PEN1462.5.201670318") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1462.5.)
+
+Each installment or partial payment of a fine, penalty, forfeiture, or fee shall be prorated among the state and local shares according to the trial court revenue distribution guidelines established by the Controller pursuant to [Section 71380][GOV 71380] of the Government Code. In cases subject to [Section 1463.18][PEN 1463.18] of the Penal Code, proration shall not occur until the minimum amounts have been transferred to the Restitution Fund as provided in that section.
+
+<p class="history">Amended by Stats. 2016, Ch. 703, Sec. 18.   (AB 2881)   Effective January 1, 2017.</p>
+
+<a id="sec-1463"></a>
+
+### [1463.](../../../../src/law/us-ca/PEN/1463.xml "PEN1463.20225719") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.)
+
+All fines and forfeitures imposed and collected for crimes shall be distributed in accordance with [Section 1463.001][PEN 1463.001].
+
+The following definitions shall apply to terms used in this chapter:
+
+<a id="sec-1463-a"></a>(a) “Arrest” means any law enforcement action, including issuance of a notice to appear or notice of violation, which results in a criminal charge.
+
+<a id="sec-1463-b"></a>(b) “City” includes any city, city and county, district, including any enterprise special district, community service district, or community service area engaged in police protection activities as reported to the Controller for inclusion in the 1989–90 edition of the Financial Transactions Report Concerning Special Districts under the heading of Police Protection and Public Safety, authority, or other local agency (other than a county) which employs persons authorized to make arrests or to issue notices to appear or notices of violation which may be filed in court.
+
+<a id="sec-1463-c"></a>(c) “City arrest” means an arrest by an employee of a city, or by a California Highway Patrol officer within the limits of a city.
+
+<a id="sec-1463-d"></a>(d) “County” means the county in which the arrest took place.
+
+<a id="sec-1463-e"></a>(e) “County arrest” means an arrest by a California Highway Patrol officer outside the limits of a city, or any arrest by a county officer or by any other state officer.
+
+<a id="sec-1463-f"></a>(f) “Court” means the superior court or a juvenile forum established under [Section 257][WIC 257] of the Welfare and Institutions Code, in which the case arising from the arrest is filed.
+
+<a id="sec-1463-g"></a>(g) “Division of moneys” means an allocation of base fine proceeds between agencies as required by statute, including, but not limited to, Sections 1463.003, 1463.9, 1463.23, and 1463.26 of this code, Sections 13001, 13002, and 13003 of the Fish and Game Code, and [Section 11502][HSC 11502] of the Health and Safety Code.
+
+<a id="sec-1463-h"></a>(h) “Offense” means any infraction, misdemeanor, or felony, and any act by a juvenile leading to an order to pay a financial sanction by reason of the act being defined as an infraction, misdemeanor, or felony, whether defined in this or any other code, except any parking offense as defined in subdivision (i).
+
+<a id="sec-1463-i"></a>(i) “Parking offense” means any offense charged pursuant to Article 3 (commencing with [Section 40200][VEH 40200]) of Chapter 1 of Division 17 of the Vehicle Code, including registration and equipment offenses included on a notice of parking violation.
+
+<a id="sec-1463-j"></a>(j) “Penalty allocation” means the deposit of a specified part of moneys to offset designated processing costs, as provided by [Section 1463.16][PEN 1463.16] of this code and by [Section 68090.8][GOV 68090.8] of the Government Code.
+
+<a id="sec-1463-k"></a>(k) “Total parking penalty” means the total sum to be collected for a parking offense, whether as fine, forfeiture of bail, or payment of penalty to the Department of Motor Vehicles (DMV). It may include the following components:
+
+<a id="sec-1463-k-1"></a>(1) The base parking penalty as established pursuant to [Section 40203.5][VEH 40203.5] of the Vehicle Code.
+
+<a id="sec-1463-k-2"></a>(2) The DMV fees added upon the placement of a hold pursuant to [Section 40220][VEH 40220] of the Vehicle Code.
+
+<a id="sec-1463-k-3"></a>(3) The surcharges required by [Section 76000][GOV 76000] of the Government Code.
+
+<a id="sec-1463-k-4"></a>(4) The notice penalty added to the base parking penalty when a notice of delinquent parking violations is given.
+
+<a id="sec-1463-l"></a>(l) “Total fine or forfeiture” means the total sum to be collected upon a conviction, or the total amount of bail forfeited or deposited as cash bail subject to forfeiture. It may include, but is not limited to, the following components as specified for the particular offense:
+
+<a id="sec-1463-l-1"></a>(1) The “base fine” upon which the state penalty and additional county penalty is calculated.
+
+<a id="sec-1463-l-2"></a>(2) The “county penalty” required by [Section 76000][GOV 76000] of the Government Code.
+
+<a id="sec-1463-l-3"></a>(3) The “DNA penalty” required by Sections 76104.6 and 76104.7 of the Government Code.
+
+<a id="sec-1463-l-4"></a>(4) The “emergency medical services penalty” authorized by [Section 76000.5][GOV 76000.5] of the Government Code.
+
+<a id="sec-1463-l-5"></a>(5) The “service charge” permitted by [Section 853.7][PEN 853.7] of the Penal Code.
+
+<a id="sec-1463-l-6"></a>(6) The “special penalty” dedicated for blood alcohol analysis, alcohol program services, traumatic brain injury research, and similar purposes.
+
+<a id="sec-1463-l-7"></a>(7) The “state penalty” required by [Section 1464][PEN 1464].
+
+<p class="history">Amended by Stats. 2022, Ch. 57, Sec. 19.   (AB 199)   Effective June 30, 2022.</p>
+
+<a id="sec-1463.001"></a>
+
+### [1463.001.](../../../../src/law/us-ca/PEN/1463.001.xml "PEN1463.001.202277117") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.001.)
+
+Except as otherwise provided in this section, all fines and forfeitures imposed and collected for crimes other than parking offenses resulting from a filing in a court, including civil assessments imposed under [Section 1214.1][PEN 1214.1], shall as soon as practicable after receipt thereof, be deposited with the county treasurer, and each month the total fines and forfeitures which have accumulated within the past month shall be distributed, as follows:
+
+<a id="sec-1463.001-a"></a>(a) The state penalties, county penalties, special penalties, service charges, penalty allocations, and civil assessments imposed under [Section 1214.1][PEN 1214.1], shall be transferred to the proper funds as required by law.
+
+<a id="sec-1463.001-b"></a>(b) The base fines shall be distributed, as follows:
+
+<a id="sec-1463.001-b-1"></a>(1) Any base fines which are subject to specific distribution under any other section shall be distributed to the specified funds of the state or local agency.
+
+<a id="sec-1463.001-b-2"></a>(2) Base fines resulting from county arrest not included in paragraph (1), shall be transferred into the proper funds of the county.
+
+<a id="sec-1463.001-b-3"></a>(3) Base fines resulting from city arrests not included in paragraph (1), an amount equal to the applicable county percentages set forth in [Section 1463.002][PEN 1463.002], as modified by [Section 1463.28][PEN 1463.28], shall be transferred into the proper funds of the county. Until July 1, 1998, the remainder of base fines resulting from city arrests shall be divided between each city and county, with 50 percent deposited to the county’s general fund, and 50 percent deposited to the treasury of the appropriate city, and thereafter the remainder of base fines resulting from city arrests shall be deposited to the treasury of the appropriate city.
+
+<a id="sec-1463.001-b-4"></a>(4) In a county that had an agreement as of March 22, 1977, that provides for city fines and forfeitures to accrue to the county in exchange for sales tax receipts, base fines resulting from city arrests not included in paragraph (1) shall be deposited into the proper funds of the county.
+
+<a id="sec-1463.001-c"></a>(c) Each county shall keep a record of its deposits to its treasury and its transmittal to each city treasury pursuant to this section.
+
+<a id="sec-1463.001-d"></a>(d) The distribution specified in subdivision (b) applies to all funds subject thereto distributed on or after July 1, 1992, regardless of whether the court has elected to allocate and distribute funds pursuant to [Section 1464.8][PEN 1464.8].
+
+<a id="sec-1463.001-e"></a>(e) Any amounts remitted to the county from amounts collected by the Franchise Tax Board upon referral by a county pursuant to Article 6 (commencing with [Section 19280][RTC 19280]) of Chapter 5 of Part 10.2 of Division 2 of the Revenue and Taxation Code shall be allocated pursuant to this section.
+
+<p class="history">Amended by Stats. 2022, Ch. 771, Sec. 17.   (AB 160)   Effective September 29, 2022.</p>
+
+<a id="sec-1463.002"></a>
+
+### [1463.002.](../../../../src/law/us-ca/PEN/1463.002.xml "PEN1463.002.199118920") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.002.)
+
+The base fine amounts from city arrests shall be subject to distribution according to the following schedule:
+
+<table id="id_73659B3E-E417-462D-BCBB-49F1FC9DB6FB"><colgroup><col width="336.0"/><col width="80.0"/></colgroup><tbody><tr><td valign="bottom"><p class="Left10Point">County and city</p></td><td valign="bottom"><p class="Center10Point">Percentage</p></td></tr><tr><td><p class="Left10Point">Alameda</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Alameda <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent1">Albany <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">29</p></td></tr><tr><td><p class="HangingIndent1">Berkeley <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="HangingIndent1">Emeryville <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">Hayward <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent1">Livermore <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 7</p></td></tr><tr><td><p class="HangingIndent1">Oakland <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">22</p></td></tr><tr><td><p class="HangingIndent1">Piedmont <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">44</p></td></tr><tr><td><p class="HangingIndent1">Pleasanton <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent1">San Leandro <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 9</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="Left10Point">Amador</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Amador <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="HangingIndent1">Ione <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="HangingIndent1">Jackson <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="HangingIndent1">Plymouth <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="HangingIndent1">Sutter Creek <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">29</p></td></tr><tr><td><p class="Left10Point">Butte</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Biggs <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">75</p></td></tr><tr><td><p class="HangingIndent1">Chico <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">22</p></td></tr><tr><td><p class="HangingIndent1">Gridley <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">49</p></td></tr><tr><td><p class="HangingIndent1">Oroville <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 9</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">20</p></td></tr><tr><td><p class="Left10Point">Calaveras</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Angels <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">62</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">62</p></td></tr><tr><td><p class="Left10Point">Colusa</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Colusa <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">Williams <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="Left10Point">Contra Costa</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Antioch <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Brentwood <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">24</p></td></tr><tr><td><p class="HangingIndent1">Concord <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent1">El Cerrito <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="HangingIndent1">Hercules <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Martinez <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">22</p></td></tr><tr><td><p class="HangingIndent1">Pinole <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">22</p></td></tr><tr><td><p class="HangingIndent1">Pittsburg <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 5</p></td></tr><tr><td><p class="HangingIndent1">Richmond <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">San Pablo <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent1">Walnut Creek <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">24</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="Left10Point">Del Norte</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Crescent City <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="Left10Point">El Dorado</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Placerville <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="Left10Point">Fresno</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Clovis <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">23</p></td></tr><tr><td><p class="HangingIndent1">Coalinga <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent1">Firebaugh <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Fowler <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">34</p></td></tr><tr><td><p class="HangingIndent1">Fresno <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">26</p></td></tr><tr><td><p class="HangingIndent1">Huron <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">24</p></td></tr><tr><td><p class="HangingIndent1">Kerman <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Kingsburg <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">34</p></td></tr><tr><td><p class="HangingIndent1">Mendota <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Orange Cove <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">24</p></td></tr><tr><td><p class="HangingIndent1">Parlier <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent1">Reedley <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">30</p></td></tr><tr><td><p class="HangingIndent1">Sanger <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">29</p></td></tr><tr><td><p class="HangingIndent1">San Joaquin <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">Selma <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">24</p></td></tr><tr><td><p class="Left10Point">Glenn</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Orland <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">27</p></td></tr><tr><td><p class="HangingIndent1">Willows <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">36</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">32</p></td></tr><tr><td><p class="Left10Point">Humboldt</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Arcata <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 9</p></td></tr><tr><td><p class="HangingIndent1">Blue Lake <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">26</p></td></tr><tr><td><p class="HangingIndent1">Eureka <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Ferndale <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">30</p></td></tr><tr><td><p class="HangingIndent1">Fortuna <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent1">Trinidad <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="Left10Point">Imperial</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Brawley <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="HangingIndent1">Calexico <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent1">Calipatria <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">30</p></td></tr><tr><td><p class="HangingIndent1">El Centro <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 5</p></td></tr><tr><td><p class="HangingIndent1">Holtville <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Imperial <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 6</p></td></tr><tr><td><p class="HangingIndent1">Westmorland <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="Left10Point">Inyo</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Bishop <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="Left10Point">Kern</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Bakersfield <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent1">Delano <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">Maricopa <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">36</p></td></tr><tr><td><p class="HangingIndent1">Shafter <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">Taft <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="HangingIndent1">Tehachapi <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent1">Wasco <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">28</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="Left10Point">Kings</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Corcoran <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">31</p></td></tr><tr><td><p class="HangingIndent1">Hanford <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent1">Lemoore <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="Left10Point">Lake</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Lakeport <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">33</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">33</p></td></tr><tr><td><p class="Left10Point">Lassen</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Susanville <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="Left10Point">Los Angeles</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Alhambra <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">Arcadia <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Avalon <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">54</p></td></tr><tr><td><p class="HangingIndent1">Azusa <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Bell <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Beverly Hills <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Burbank <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Claremont <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 5</p></td></tr><tr><td><p class="HangingIndent1">Compton <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Covina <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Culver City <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent1">El Monte <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">El Segundo <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Gardena <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">22</p></td></tr><tr><td><p class="HangingIndent1">Glendale <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Glendora <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent1">Hawthorne <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 7</p></td></tr><tr><td><p class="HangingIndent1">Hermosa Beach <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Huntington Park <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent1">Inglewood <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">La Verne <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Long Beach <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Los Angeles <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="HangingIndent1">Lynwood <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 9</p></td></tr><tr><td><p class="HangingIndent1">Manhattan Beach <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">Maywood <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">Monrovia <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Montebello <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Monterey Park <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Palos Verdes Estates <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent1">Pasadena <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 9</p></td></tr><tr><td><p class="HangingIndent1">Pomona <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent1">Redondo Beach <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">San Fernando <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent1">San Gabriel <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">San Marino <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">5</p></td></tr><tr><td><p class="HangingIndent1">Santa Monica <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Sierra Madre <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Signal Hill <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">24</p></td></tr><tr><td><p class="HangingIndent1">South Gate <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">South Pasadena <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">9</p></td></tr><tr><td><p class="HangingIndent1">Torrance <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Vernon <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="HangingIndent1">West Covina <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Whittier <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="Left10Point">Madera</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Chowchilla <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent1">Madera <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="Left10Point">Marin</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Belvedere <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Corte Madera <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent1">Fairfax <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">30</p></td></tr><tr><td><p class="HangingIndent1">Larkspur <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">30</p></td></tr><tr><td><p class="HangingIndent1">Mill Valley <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">Ross <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent1">San Anselmo <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">San Rafael <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">Sausalito <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="Left10Point">Mendocino</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Fort Bragg <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="HangingIndent1">Point Arena <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">40</p></td></tr><tr><td><p class="HangingIndent1">Ukiah <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent1">Willits <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">24</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="Left10Point">Merced</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Atwater <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">23</p></td></tr><tr><td><p class="HangingIndent1">Dos Palos <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent1">Gustine <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">23</p></td></tr><tr><td><p class="HangingIndent1">Livingston <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Los Banos <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">Merced <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="Left10Point">Modoc</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Alturas <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">42</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">42</p></td></tr><tr><td><p class="Left10Point">Monterey</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Carmel <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent1">Gonzales <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent1">Greenfield <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">King City <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">36</p></td></tr><tr><td><p class="HangingIndent1">Monterey <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">Pacific Grove <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">22</p></td></tr><tr><td><p class="HangingIndent1">Salinas <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">36</p></td></tr><tr><td><p class="HangingIndent1">Soledad <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">23</p></td></tr><tr><td><p class="Left10Point">Napa</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Calistoga <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">37</p></td></tr><tr><td><p class="HangingIndent1">Napa <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">St. Helena <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="Left10Point">Nevada</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Grass Valley <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 7</p></td></tr><tr><td><p class="HangingIndent1">Nevada City <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 9</p></td></tr><tr><td><p class="Left10Point">Orange</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="Left10Point">Placer</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Auburn <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent1">Colfax <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="HangingIndent1">Lincoln <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">26</p></td></tr><tr><td><p class="HangingIndent1">Rocklin <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Roseville <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="Left10Point">Plumas</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Portola <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="Left10Point">Riverside</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Banning <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">35</p></td></tr><tr><td><p class="HangingIndent1">Beaumont <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">Blythe <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 9</p></td></tr><tr><td><p class="HangingIndent1">Coachella <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent1">Corona <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent1">Elsinore <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent1">Hemet <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">35</p></td></tr><tr><td><p class="HangingIndent1">Indio <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Palm Springs <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">35</p></td></tr><tr><td><p class="HangingIndent1">Perris <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Riverside <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">San Jacinto <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">41</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">35</p></td></tr><tr><td><p class="Left10Point">Sacramento</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Folsom <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">31</p></td></tr><tr><td><p class="HangingIndent1">Galt <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="HangingIndent1">Isleton <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">North Sacramento <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent1">Sacramento <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">26</p></td></tr><tr><td><p class="Left10Point">San Benito</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Hollister <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 9</p></td></tr><tr><td><p class="HangingIndent1">San Juan Bautista <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">28</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="Left10Point">San Bernardino</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Barstow <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">23</p></td></tr><tr><td><p class="HangingIndent1">Chino <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Colton <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent1">Fontana <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">Needles <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">33</p></td></tr><tr><td><p class="HangingIndent1">Ontario <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">20</p></td></tr><tr><td><p class="HangingIndent1">Redlands <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">28</p></td></tr><tr><td><p class="HangingIndent1">Rialto <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">San Bernardino <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">20</p></td></tr><tr><td><p class="HangingIndent1">Upland <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">20</p></td></tr><tr><td><p class="Left10Point">San Diego</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Carlsbad <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="HangingIndent1">Chula Vista <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">23</p></td></tr><tr><td><p class="HangingIndent1">Coronado <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="HangingIndent1">Del Mar <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="HangingIndent1">El Cajon <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent1">Escondido <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Imperial Beach <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">8</p></td></tr><tr><td><p class="HangingIndent1">La Mesa <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">23</p></td></tr><tr><td><p class="HangingIndent1">Lemon Grove <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="HangingIndent1">National City <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Oceanside <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">San Marcos <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="HangingIndent1">Vista <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="HangingIndent1">San Diego <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 6</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">25</p></td></tr><tr><td><p class="Left10Point">San Joaquin</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Lodi <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent1">Manteca <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="HangingIndent1">Ripon <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Stockton <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Tracy <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="Left10Point">San Luis Obispo</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Arroyo Grande <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 9</p></td></tr><tr><td><p class="HangingIndent1">Paso Robles <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">26</p></td></tr><tr><td><p class="HangingIndent1">Pismo Beach <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="HangingIndent1">San Luis Obispo <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="Left10Point">San Mateo</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Atherton <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">27</p></td></tr><tr><td><p class="HangingIndent1">Belmont <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 7</p></td></tr><tr><td><p class="HangingIndent1">Burlingame <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">38</p></td></tr><tr><td><p class="HangingIndent1">Colma <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">40</p></td></tr><tr><td><p class="HangingIndent1">Daly City <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">24</p></td></tr><tr><td><p class="HangingIndent1">Hillsborough <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">75</p></td></tr><tr><td><p class="HangingIndent1">Menlo Park <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent1">Millbrae <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Redwood City <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">27</p></td></tr><tr><td><p class="HangingIndent1">San Bruno <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">San Carlos <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 8</p></td></tr><tr><td><p class="HangingIndent1">San Mateo <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">42</p></td></tr><tr><td><p class="HangingIndent1">South San Francisco <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="Left10Point">Santa Barbara</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Guadalupe <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">28</p></td></tr><tr><td><p class="HangingIndent1">Lompoc <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Santa Barbara <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Santa Maria <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">12</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="Left10Point">Santa Clara</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Alviso <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">75</p></td></tr><tr><td><p class="HangingIndent1">Campbell <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Gilroy <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">28</p></td></tr><tr><td><p class="HangingIndent1">Los Altos <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Los Gatos <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">30</p></td></tr><tr><td><p class="HangingIndent1">Morgan Hill <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">11</p></td></tr><tr><td><p class="HangingIndent1">Mountain View <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">Palo Alto <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent1">San Jose <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">13</p></td></tr><tr><td><p class="HangingIndent1">Santa Clara <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Sunnyvale <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">26</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="Left10Point">Santa Cruz</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Capitola <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent1">Santa Cruz <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">23</p></td></tr><tr><td><p class="HangingIndent1">Watsonville <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">22</p></td></tr><tr><td><p class="Left10Point">Shasta</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Redding <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">22</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">22</p></td></tr><tr><td><p class="Left10Point">Sierra</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Loyalton <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">75</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">75</p></td></tr><tr><td><p class="Left10Point">Siskiyou</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Dorris <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent1">Dunsmuir <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">29</p></td></tr><tr><td><p class="HangingIndent1">Etna <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent1">Fort Jones <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">46</p></td></tr><tr><td><p class="HangingIndent1">Montague <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">75</p></td></tr><tr><td><p class="HangingIndent1">Mount Shasta <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">37</p></td></tr><tr><td><p class="HangingIndent1">Tulelake <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">33</p></td></tr><tr><td><p class="HangingIndent1">Yreka <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">30</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">29</p></td></tr><tr><td><p class="Left10Point">Solano</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Benicia <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent1">Dixon <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent1">Fairfield <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent1">Rio Vista <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="HangingIndent1">Suisun <span class="DottedLeaders"></span></p></td><td><p class="Center10Point"> 7</p></td></tr><tr><td><p class="HangingIndent1">Vacaville <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">Vallejo <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="Left10Point">Sonoma</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Cloverdale <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">40</p></td></tr><tr><td><p class="HangingIndent1">Cotati <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">40</p></td></tr><tr><td><p class="HangingIndent1">Healdsburg <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">40</p></td></tr><tr><td><p class="HangingIndent1">Petaluma <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">24</p></td></tr><tr><td><p class="HangingIndent1">Rohnert Park <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">40</p></td></tr><tr><td><p class="HangingIndent1">Santa Rosa <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">40</p></td></tr><tr><td><p class="HangingIndent1">Sebastopol <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">40</p></td></tr><tr><td><p class="HangingIndent1">Sonoma <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">40</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">40</p></td></tr><tr><td><p class="Left10Point">Stanislaus</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Ceres <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">14</p></td></tr><tr><td><p class="HangingIndent1">Modesto <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">Newman <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent1">Oakdale <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">Patterson <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">20</p></td></tr><tr><td><p class="HangingIndent1">Riverbank <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">18</p></td></tr><tr><td><p class="HangingIndent1">Turlock <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="Left10Point">Sutter</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Live Oak <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent1">Yuba City <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="Left10Point">Tehama</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Corning <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">26</p></td></tr><tr><td><p class="HangingIndent1">Red Bluff <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">39</p></td></tr><tr><td><p class="HangingIndent1">Tehama <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">10</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">31</p></td></tr><tr><td><p class="Left10Point">Tulare</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Dinuba <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="HangingIndent1">Exeter <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">23</p></td></tr><tr><td><p class="HangingIndent1">Lindsay <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">24</p></td></tr><tr><td><p class="HangingIndent1">Porterville <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">26</p></td></tr><tr><td><p class="HangingIndent1">Tulare <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">20</p></td></tr><tr><td><p class="HangingIndent1">Visalia <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">17</p></td></tr><tr><td><p class="HangingIndent1">Woodlake <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">21</p></td></tr><tr><td><p class="Left10Point">Tuolumne</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Sonora <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">23</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">23</p></td></tr><tr><td><p class="Left10Point">Ventura</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Fillmore <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Ojai <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Oxnard <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Port Hueneme <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Santa Paula <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent1">Ventura <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">16</p></td></tr><tr><td><p class="Left10Point">Yolo</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Davis <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">22</p></td></tr><tr><td><p class="HangingIndent1">Winters <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">19</p></td></tr><tr><td><p class="HangingIndent1">Woodland <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">20</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">20</p></td></tr><tr><td><p class="Left10Point">Yuba</p></td><td><p class="Center10Point"></p></td></tr><tr><td><p class="HangingIndent1">Marysville <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr><tr><td><p class="HangingIndent1">Wheatland <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">38</p></td></tr><tr><td><p class="HangingIndent2">County percentage <span class="DottedLeaders"></span></p></td><td><p class="Center10Point">15</p></td></tr></tbody></table>
+
+With respect to any city arrest from a city which is not set forth in the above schedule, the county percentage shall apply. A county and city therein may, by mutual agreement, adjust these percentages. Where a county and a city have, prior to June 1, 1991, entered into an agreement to adjust the percentage specified in this section, or where a county and a city have entered into an agreement governing the distribution of revenue from parking penalties, those agreements shall remain in full force and effect until changed by mutual agreement.
+
+<p class="history">Added by Stats. 1991, Ch. 189, Sec. 20.   Effective July 29, 1991.</p>
+
+<a id="sec-1463.004"></a>
+
+### [1463.004.](../../../../src/law/us-ca/PEN/1463.004.xml "PEN1463.004.199118922") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.004.)
+
+<a id="sec-1463.004-a"></a>(a) If a sentencing judge specifies only the total fine or forfeiture, or if an automated case-processing system requires it, percentage calculations may be employed to establish the components of total fines or forfeitures, provided that the aggregate monthly distributions resulting from the calculations are the same as would be produced by strict observance of the statutory distributions.
+
+<a id="sec-1463.004-b"></a>(b) If a fund would receive less than one hundred dollars (\$100) in monthly distributions of total fines and forfeitures by a particular court for at least 11 months of each year, the court may omit that fund from the system for calculating distributions, and shall instead apply the distribution provided for by [Section 1463.001][PEN 1463.001].
+
+<p class="history">Added by Stats. 1991, Ch. 189, Sec. 22.   Effective July 29, 1991.</p>
+
+<a id="sec-1463.005"></a>
+
+### [1463.005.](../../../../src/law/us-ca/PEN/1463.005.xml "PEN1463.005.199785051") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.005.)
+
+Notwithstanding [Section 1463.001][PEN 1463.001], in a county subject to [Section 77202.5][GOV 77202.5] of the Government Code, of base fines resulting from arrests not subject to allocation under paragraph (1) of subdivision (b) of Section 1463.001, by a California Highway Patrol Officer on state highways constructed as freeways within the city whereon city police officers enforced the provisions of the Vehicle Code on April 1, 1965, 25 percent shall be deposited in the treasury of the appropriate city, 75 percent shall be deposited in the proper funds of the county.
+
+<p class="history">Amended by Stats. 1997, Ch. 850, Sec. 51.   Effective January 1, 1998.</p>
+
+<a id="sec-1463.006"></a>
+
+### [1463.006.](../../../../src/law/us-ca/PEN/1463.006.xml "PEN1463.006.199118923") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.006.)
+
+Any money deposited with the court or with the clerk thereof which, by order of the court or for any other reason, should be returned, in whole or in part, to any person, or which is by law payable to the state or to any other public agency, shall be paid to that person or to the state or to the other public agency by warrant of the county auditor, which shall be drawn upon the requisition of the clerk of the court.
+
+All money deposited as bail which has not been claimed within one year after the final disposition of the case in which the money was deposited, or within one year after an order made by the court for the return or delivery of the money to any person, shall be apportioned between the city and the county and paid or transferred in the manner provided by statute for the apportionment and payment of fines and forfeitures. This paragraph controls over any conflicting provisions of law.
+
+<p class="history">Added by Stats. 1991, Ch. 189, Sec. 23.   Effective July 29, 1991.</p>
+
+<a id="sec-1463.007"></a>
+
+### [1463.007.](../../../../src/law/us-ca/PEN/1463.007.xml "PEN1463.007.20261605") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.007.)
+
+<a id="sec-1463.007-a"></a>(a) Notwithstanding any other law, a county or court that operates a comprehensive collection program may deduct the costs of operating that program, excluding capital expenditures, from any revenues collected under that program. The costs shall be deducted before any distribution of revenues to other governmental entities required by any other law. A county or court operating a comprehensive collection program may establish a minimum base fee, fine, forfeiture, penalty, or assessment amount for inclusion in the program.
+
+<a id="sec-1463.007-b"></a>(b) Once debt becomes delinquent, it continues to be delinquent and may be subject to collection by a comprehensive collection program. Debt is delinquent and subject to collection by a comprehensive collection program if any of the following conditions is met:
+
+<a id="sec-1463.007-b-1"></a>(1) A defendant does not post bail or appear on or before the date on which the defendant promised to appear, or any lawful continuance of that date, if that defendant was eligible to post and forfeit bail.
+
+<a id="sec-1463.007-b-2"></a>(2) A defendant does not pay the amount imposed by the court on or before the date ordered by the court, or any lawful continuance of that date.
+
+<a id="sec-1463.007-b-3"></a>(3) A defendant has failed to make an installment payment on the date specified by the court.
+
+<a id="sec-1463.007-c"></a>(c) For the purposes of this section, a “comprehensive collection program” is a separate and distinct revenue collection activity that meets each of the following criteria:
+
+<a id="sec-1463.007-c-1"></a>(1) The program identifies and collects amounts arising from delinquent court-ordered debt, whether or not a warrant has been issued against the alleged violator.
+
+<a id="sec-1463.007-c-2"></a>(2) The program complies with the requirements of [subdivision (b) of Section 1463.010][PEN 1463.010(b)].
+
+<a id="sec-1463.007-c-3"></a>(3) The program is administered by a county and superior court working in cooperation, although, by mutual agreement, one or the other may serve as the primary administrator of the program. The program may contract with one or more of the following entities to collect delinquent debt:
+
+<a id="sec-1463.007-c-3-A"></a>(A) The Franchise Tax Board’s Court-Ordered Debt Collections Program.
+
+<a id="sec-1463.007-c-3-B"></a>(B) The Franchise Tax Board’s Interagency Intercept Collections Program.
+
+<a id="sec-1463.007-c-3-C"></a>(C) One or more private debt collectors.
+
+<a id="sec-1463.007-c-3-D"></a>(D) Other government entities, when approved by the program and after the Judicial Council has been notified.
+
+<a id="sec-1463.007-c-4"></a>(4) The program, or at least one of its contracted entities, engages in each of the following activities:
+
+<a id="sec-1463.007-c-4-A"></a>(A) Notifies delinquent debtors for whom the program has an address in writing of their outstanding obligation within 95 days of delinquency.
+
+<a id="sec-1463.007-c-4-B"></a>(B) Attempts technological or telephonic contact with delinquent debtors to inform them of their delinquent status and payment options.
+
+<a id="sec-1463.007-c-4-C"></a>(C) Generates internal monthly reports to track collections data, such as age of debt and delinquent amounts outstanding.
+
+<a id="sec-1463.007-c-4-D"></a>(D) Uses Department of Motor Vehicles information to locate delinquent debtors.
+
+<a id="sec-1463.007-c-4-E"></a>(E) Accepts electronic payment of delinquent debt by credit or debit card, electronic funds transfer, or other online payment methods, as accepted by the program.
+
+<a id="sec-1463.007-c-5"></a>(5) The program, or at least one of its contracted entities, engages in at least three of the following activities:
+
+<a id="sec-1463.007-c-5-A"></a>(A) Sends payment reminders or account statements to delinquent debtors.
+
+<a id="sec-1463.007-c-5-B"></a>(B) Contracts with local, regional, state, or national skip tracing or locator resources or services to locate delinquent debtors.
+
+<a id="sec-1463.007-c-5-C"></a>(C) Coordinates with the probation department to locate debtors who may be on formal or informal probation.
+
+<a id="sec-1463.007-c-5-D"></a>(D) Uses Employment Development Department employment and wage information to collect delinquent debt.
+
+<a id="sec-1463.007-c-5-E"></a>(E) Establishes wage and bank account garnishments where appropriate.
+
+<a id="sec-1463.007-c-5-F"></a>(F) Uses administrative offsets to collect delinquent debt, including, but not limited to, the withholding of funds as authorized by statute.
+
+<a id="sec-1463.007-c-5-G"></a>(G) Places liens on real property owned by delinquent debtors when appropriate.
+
+<a id="sec-1463.007-c-5-H"></a>(H) Uses an automated message distribution system to manage technological or telephonic contacts.
+
+<a id="sec-1463.007-d"></a>(d) A comprehensive collection program shall also administer nondelinquent installment payment plans ordered pursuant to [Section 68645.2][GOV 68645.2] of the Government Code, and may recover up to and including thirty-five dollars (\$35) per nondelinquent installment plan.
+
+<p class="history">Amended by Stats. 2026, Ch. 160, Sec. 5.   (SB 1427)   Effective January 1, 2027.</p>
+
+<a id="sec-1463.009"></a>
+
+### [1463.009.](../../../../src/law/us-ca/PEN/1463.009.xml "PEN1463.009.201842399") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.009.)
+
+Notwithstanding [Section 1463][PEN 1463], all bail forfeitures that are collected from any source in a case in which a defendant is charged and convicted of a violation of [Section 261][PEN 261], 264.1, 286, 287, 288, 288.5, or 289, or former Section 288a, or of a violent felony as defined in [subdivision (c) of Section 667.5][PEN 667.5(c)] or a serious felony as defined in [subdivision (c) of Section 1192.7][PEN 1192.7(c)], and that are required to be deposited with the county treasurer shall be allocated according to the following priority:
+
+<a id="sec-1463.009-a"></a>(a) The county shall be reimbursed for reasonable administrative costs for the collection of the forfeited property, the maintenance and preservation of the property, and the distribution of the property pursuant to this section.
+
+<a id="sec-1463.009-b"></a>(b) Out of the remainder of the forfeited bail money, a total of up to 50 percent shall be distributed in the amount necessary to satisfy any civil court judgment in favor of a victim as a result of the offense or a restitution order due to a criminal conviction to a victim who was under 18 years of age at the time of the commission of the offense if the defendant is convicted under [Section 261][PEN 261], 264.1, 286, 287, 288, 288.5, or 289, or former Section 288a, and to a victim of any age if the defendant has been convicted of a violent felony as defined in [subdivision (c) of Section 667.5][PEN 667.5(c)] or a serious felony as defined in [subdivision (c) of Section 1192.7][PEN 1192.7(c)].
+
+<a id="sec-1463.009-c"></a>(c) The balance of the amount collected shall be deposited pursuant to [Section 1463][PEN 1463].
+
+<p class="history">Amended by Stats. 2018, Ch. 423, Sec. 99.   (SB 1494)   Effective January 1, 2019.</p>
+
+<a id="sec-1463.010"></a>
+
+### [1463.010.](../../../../src/law/us-ca/PEN/1463.010.xml "PEN1463.010.201963710") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.010.)
+
+The uniform imposition and enforcement of court-ordered debts are recognized as an important element of California’s judicial system. Prompt, efficient, and effective imposition and collection of court-ordered fees, fines, forfeitures, penalties, restitution, and assessments ensure the appropriate respect for court orders. The California State Association of Counties and the Judicial Council are jointly committed to identifying, improving, and seeking to expand access to mechanisms and tools that will enhance efforts to collect court-ordered debt. To provide for this prompt, efficient, and effective collection:
+
+<a id="sec-1463.010-a"></a>(a) The Judicial Council shall adopt guidelines for a comprehensive program concerning the collection of moneys owed for fees, fines, forfeitures, penalties, and assessments imposed by court order. As part of its guidelines, the Judicial Council may establish standard agreements for entities to provide collection services. As part of its guidelines, the Judicial Council shall include provisions that promote competition by and between entities in providing collection services to courts and counties. The Judicial Council may delegate to the Administrative Director of the Courts the implementation of the aspects of this program to be carried out at the state level.
+
+<a id="sec-1463.010-b"></a>(b) The courts and counties shall maintain the collection program that was in place on January 1, 1996, unless otherwise agreed to in writing by the court and county. The program may wholly or partially be staffed and operated within the court itself, may be wholly or partially staffed and operated by the county, or may be wholly or partially contracted with a third party. In carrying out this collection program, each superior court and county shall develop a cooperative plan to implement the Judicial Council guidelines. In the event that a court and a county are unwilling or unable to enter into a cooperative plan pursuant to this section, prior to the arbitration procedures required by [subdivision (e) of Section 1214.1][PEN 1214.1(e)], the court or the county may request the continuation of negotiations with mediation assistance as mutually agreed upon and provided by the Administrative Director of the Courts and the California State Association of Counties.
+
+<a id="sec-1463.010-c"></a>(c) The Judicial Council shall develop performance measures and benchmarks to review the effectiveness of the cooperative superior court and county collection programs operating pursuant to this section. Each superior court and county shall jointly report to the Judicial Council, as provided by the Judicial Council, information requested in a reporting template on or before September 1, 2009, and annually thereafter. The Judicial Council shall report annually, on or before December 31, to the Legislature, the Joint Legislative Budget Committee, and the Department of Finance all of the information required to be collected and reported pursuant to [subdivision (a) of Section 68514][GOV 68514(a)] of the Government Code.
+
+<a id="sec-1463.010-d"></a>(d) The Judicial Council may, when the efficiency and effectiveness of the collection process may be improved, facilitate a joint collection program between superior courts, between counties, or between superior courts and counties.
+
+<a id="sec-1463.010-e"></a>(e) The Judicial Council may establish, by court rule, a program providing for the suspension and nonrenewal of a business and professional license if the holder of the license has unpaid fees, fines, forfeitures, penalties, and assessments imposed upon them under a court order. The Judicial Council may provide that some or all of the superior courts or counties participate in the program. Any program established by the Judicial Council shall ensure that the licensee receives adequate and appropriate notice of the proposed suspension or nonrenewal of the licensee’s license and has an opportunity to contest the suspension or nonrenewal. The opportunity to contest may not require a court hearing.
+
+<a id="sec-1463.010-f"></a>(f) Notwithstanding any other provision of law, the Judicial Council, after consultation with the Franchise Tax Board with respect to collections under [Section 19280][RTC 19280] of the Revenue and Taxation Code, may provide for an amnesty program involving the collection of outstanding fees, fines, forfeitures, penalties, and assessments, applicable either statewide or within one or more counties. The amnesty program shall provide that some or all of the interest or collections costs imposed on outstanding fees, fines, forfeitures, penalties, and assessments may be waived if the remaining amounts due are paid within the amnesty period.
+
+<p class="history">Amended by Stats. 2019, Ch. 637, Sec. 10.   (AB 1818)   Effective January 1, 2020.</p>
+
+<a id="sec-1463.011"></a>
+
+### [1463.011.](../../../../src/law/us-ca/PEN/1463.011.xml "PEN1463.011.20114662") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.011.)
+
+<a id="sec-1463.011-a"></a>(a) Notwithstanding any other provision of law, if a court, during the course of its routine process to collect fees, fines, forfeitures, or other penalties imposed by a court due to a citation issued for the violation of a state or local law, obtains information indicating that a person under 25 years of age, who has been issued a citation for truancy, loitering, curfew violations, or illegal lodging that is outstanding or unpaid, is homeless or has no permanent address, the court shall not garnish the wages or levy against bank accounts of that person until that person is 25 years of age or older, as that age is recorded by that person’s credit report or other document already in the possession of, or previously provided to, the court.
+
+<a id="sec-1463.011-b"></a>(b) For purposes of this section a person is considered to be “homeless” or as having “no permanent address” if that person does not have a fixed, regular, adequate nighttime residence, or has a primary nighttime residence that is one of the following:
+
+<a id="sec-1463.011-b-1"></a>(1) A supervised publicly or privately operated shelter designed to provide temporary living accommodations, including, but not limited to, welfare hotels, congregate shelters, and transitional housing for the mentally ill.
+
+<a id="sec-1463.011-b-2"></a>(2) An institution that provides a temporary residence for individuals intended to be institutionalized.
+
+<a id="sec-1463.011-b-3"></a>(3) A public or private place not designed for, or ordinarily used as, a regular sleeping accommodation for human beings.
+
+<a id="sec-1463.011-c"></a>(c) Nothing in this section shall be construed to prevent a court from engaging in any other lawful debt collection activities.
+
+<a id="sec-1463.011-d"></a>(d) Nothing in this section shall be construed to require a court to perform any further investigation or financial screening into any matter beyond the scope of its regular duties.
+
+<a id="sec-1463.011-e"></a>(e) Nothing in this section shall be construed to prevent the Judicial Council from altering any best practices or recommendations for collection programs pursuant to [Section 1463.010][PEN 1463.010].
+
+<a id="sec-1463.011-f"></a>(f) Nothing in this section shall be construed to prevent a court from garnishing a person’s wages or levying against a person’s bank accounts if the court, subsequent to its initial determination that the person was a homeless youth exempt from wage garnishment or levy under this section, obtains evidence that the individual is no longer homeless.
+
+<p class="history">Added by Stats. 2011, Ch. 466, Sec. 2.   (AB 1111)   Effective January 1, 2012.</p>
+
+<a id="sec-1463.012"></a>
+
+### [1463.012.](../../../../src/law/us-ca/PEN/1463.012.xml "PEN1463.012.20132342") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.012.)
+
+<a id="sec-1463.012-a"></a>(a) Notwithstanding any other law, if a court, during the course of its routine process to collect fees, fines, forfeitures, or other penalties imposed by a court due to a citation issued for the violation of a state or local law, obtains information indicating that a person who has been issued a citation for loitering, curfew violations, or illegal lodging that is outstanding or unpaid served in the military within the last eight years and is homeless or has no permanent address, the court shall not garnish the wages or levy against bank accounts of that person for five years from the date that the court obtained that information.
+
+<a id="sec-1463.012-b"></a>(b) For purposes of this section, a person is considered to be “homeless” or as having “no permanent address” if that person does not have a fixed, regular, adequate nighttime residence, or has a primary nighttime residence that is one of the following:
+
+<a id="sec-1463.012-b-1"></a>(1) A supervised publicly or privately operated shelter designed to provide temporary living accommodations, including, but not limited to, welfare hotels, congregate shelters, and transitional housing for the mentally ill.
+
+<a id="sec-1463.012-b-2"></a>(2) An institution that provides a temporary residence for individuals intended to be institutionalized.
+
+<a id="sec-1463.012-b-3"></a>(3) A public or private place not designed for, or ordinarily used as, a regular sleeping accommodation for human beings.
+
+<a id="sec-1463.012-c"></a>(c) Nothing in this section shall be construed to prevent a court from engaging in any other lawful debt collection activities.
+
+<a id="sec-1463.012-d"></a>(d) Nothing in this section shall be construed to require a court to perform any further investigation or financial screening into any matter beyond the scope of its regular duties.
+
+<a id="sec-1463.012-e"></a>(e) Nothing in this section shall be construed to prevent the Judicial Council from altering any best practices or recommendations for collection programs pursuant to [Section 1463.010][PEN 1463.010].
+
+<a id="sec-1463.012-f"></a>(f) Nothing in this section shall be construed to prevent a court from garnishing a person’s wages or levying against a person’s bank accounts if the court, subsequent to its initial determination that the person was a homeless veteran exempt from wage garnishment or levy under this section, obtains evidence that the individual is no longer homeless, or that the court had, on a previous occasion, suspended garnishment of that person’s wages or levying against that person’s bank accounts pursuant to subdivision (a).
+
+<p class="history">Added by Stats. 2013, Ch. 234, Sec. 2.   (AB 508)   Effective January 1, 2014.</p>
+
+<a id="sec-1463.02"></a>
+
+### [1463.02.](../../../../src/law/us-ca/PEN/1463.02.xml "PEN1463.02.201631243") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.02.)
+
+<a id="sec-1463.02-a"></a>(a) On or before June 30, 2011, the Judicial Council shall establish a task force to evaluate criminal and traffic-related court-ordered debts imposed against adult and juvenile offenders. The task force shall be comprised of the following members:
+
+<a id="sec-1463.02-a-1"></a>(1) Two members appointed by the California State Association of Counties.
+
+<a id="sec-1463.02-a-2"></a>(2) Two members appointed by the League of California Cities.
+
+<a id="sec-1463.02-a-3"></a>(3) Two court executives, two judges, and two Administrative Office of the Courts employees appointed by the Judicial Council.
+
+<a id="sec-1463.02-a-4"></a>(4) One member appointed by the Controller.
+
+<a id="sec-1463.02-a-5"></a>(5) One member appointed by the Franchise Tax Board.
+
+<a id="sec-1463.02-a-6"></a>(6) One member appointed by the California Victim Compensation Board.
+
+<a id="sec-1463.02-a-7"></a>(7) One member appointed by the Department of Corrections and Rehabilitation.
+
+<a id="sec-1463.02-a-8"></a>(8) One member appointed by the Department of Finance.
+
+<a id="sec-1463.02-a-9"></a>(9) One member appointed by each house of the Legislature.
+
+<a id="sec-1463.02-a-10"></a>(10) A county public defender and a city attorney appointed by the Speaker of the Assembly.
+
+<a id="sec-1463.02-a-11"></a>(11) A defense attorney in private practice and a district attorney appointed by the Senate Committee on Rules.
+
+<a id="sec-1463.02-b"></a>(b) The Judicial Council shall designate a chairperson for the task force. The task force shall, among other duties, do all of the following:
+
+<a id="sec-1463.02-b-1"></a>(1) Identify all criminal and traffic-related court-ordered fees, fines, forfeitures, penalties, and assessments imposed under law.
+
+<a id="sec-1463.02-b-2"></a>(2) Identify the distribution of revenue derived from those debts and the expenditures made by those entities that benefit from the revenues.
+
+<a id="sec-1463.02-b-3"></a>(3) Consult with state and local entities that would be affected by a simplification and consolidation of criminal and traffic-related court-ordered debts.
+
+<a id="sec-1463.02-b-4"></a>(4) Evaluate and make recommendations to the Judicial Council and the Legislature for consolidating and simplifying the imposition of criminal and traffic-related court-ordered debts and the distribution of the revenue derived from those debts with the goal of improving the process for those entities that benefit from the revenues, and recommendations, if any, for adjustment to the court-ordered debts.
+
+<a id="sec-1463.02-c"></a>(c) The task force also shall document recent annual revenues from the various penalty assessments and surcharges and, to the extent feasible, evaluate the extent to which the amount of each penalty assessment and surcharge impacts total annual revenues, imposition of criminal sentences, and the actual amounts assessed.
+
+<a id="sec-1463.02-d"></a>(d) The task force also shall evaluate and make recommendations to the Judicial Council and the Legislature on or before June 30, 2011, regarding the priority in which court-ordered debts should be satisfied and the use of comprehensive collection programs authorized pursuant to [Section 1463.007][PEN 1463.007], including associated cost-recovery practices.
+
+<p class="history">Amended by Stats. 2016, Ch. 31, Sec. 243.   (SB 836)   Effective June 27, 2016.</p>
+
+<a id="sec-1463.04"></a>
+
+### [1463.04.](../../../../src/law/us-ca/PEN/1463.04.xml "PEN1463.04.199118925") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.04.)
+
+Notwithstanding [Section 1463][PEN 1463], out of the moneys deposited with the county treasurer pursuant to [Section 1463][PEN 1463], there shall be transferred once a month into the State Treasury to the credit of the Winter Recreation Fund an amount equal to 50 percent of all fines and forfeitures collected during the preceding month upon conviction or upon the forfeiture of bail from any person of any violation of [Section 5091.15][PRC 5091.15] of the Public Resources Code, and an amount equal to the remaining 50 percent shall be transferred to the county general fund and deposited in a special account which shall be used exclusively to pay for the cost of furthering the purposes of the California SNO-PARK Permit Program, including, but not limited to, the snow removal, maintenance, and development of designated parking areas.
+
+<p class="history">Added by Stats. 1991, Ch. 189, Sec. 25.   Effective July 29, 1991.</p>
+
+<a id="sec-1463.1"></a>
+
+### [1463.1.](../../../../src/law/us-ca/PEN/1463.1.xml "PEN1463.1.200181225") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.1.)
+
+Notwithstanding any other provisions of law except [Section 77009][GOV 77009] of the Government Code, any trial court may elect, with prior approval of the Administrative Director of the Courts, to deposit in a bank account pursuant to [Section 53679][GOV 53679] of the Government Code, all moneys deposited as bail with the court, or with the clerk thereof.
+
+All moneys received and disbursed through the bank account shall be properly and uniformly accounted for under any procedures the Controller may deem necessary. The Judicial Council may regulate the bank accounts, provided that its regulations are not inconsistent with those of the Controller.
+
+<p class="history">Amended by Stats. 2001, Ch. 812, Sec. 25.   Effective January 1, 2002.</p>
+
+<a id="sec-1463.7"></a>
+
+### [1463.7.](../../../../src/law/us-ca/PEN/1463.7.xml "PEN1463.7.199118926") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.7.)
+
+Funds transferred to the Regents of the University of California pursuant to Section 1462.3 may not be utilized to purchase land or to construct any parking facility. These funds shall be utilized for the development, enhancement, and operation of alternate methods of transportation of students and employees of the University of California and for the mitigation of the impact of off-campus student and employee parking in university communities.
+
+<p class="history">Added by Stats. 1991, Ch. 189, Sec. 26.   Effective July 29, 1991.</p>
+
+<a id="sec-1463.9"></a>
+
+### [1463.9.](../../../../src/law/us-ca/PEN/1463.9.xml "PEN1463.9.199118927") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.9.)
+
+Notwithstanding the provisions of [Section 1463][PEN 1463], 50 percent of all fines and forfeitures collected upon conviction, or upon forfeiture of bail, for violations of [Section 13002][HSC 13002] of the Health and Safety Code, Sections 23111 and 23112, and [subdivision (a) of Section 23113][VEH 23113(a)] of the Vehicle Code, and [Section 374.3][PEN 374.3] of this code shall be kept separate and apart from any other fines and forfeitures. These fines and forfeitures shall, as soon as practicable after their receipt, be deposited with the county treasurer of the county in which the court is situated and shall be distributed as prescribed in [Section 1463][PEN 1463], except that the money distributed to any county or city shall be expended only for litter cleanup activities within that city or county.
+
+<p class="history">Added by Stats. 1991, Ch. 189, Sec. 27.   Effective July 29, 1991.</p>
+
+<a id="sec-1463.10"></a>
+
+### [1463.10.](../../../../src/law/us-ca/PEN/1463.10.xml "PEN1463.10.19949794") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.10.)
+
+Notwithstanding [Section 1463][PEN 1463], fines and forfeitures which are collected for a conviction of a violation of [Section 11366.7][HSC 11366.7] of the Health and Safety Code and which are required to be deposited with the county treasurer pursuant to Section 1463 shall be allocated as follows:
+
+<a id="sec-1463.10-a"></a>(a) To reimburse any local agency for the reasonable costs of the removal and disposal, or storage, of any chemical or drug, or any laboratory apparatus or device, sold by a person convicted under [Section 11366.7][HSC 11366.7] of the Health and Safety Code.
+
+<a id="sec-1463.10-b"></a>(b) The balance of the amount collected, if any, shall be deposited by the county treasurer pursuant to [Section 1463][PEN 1463].
+
+<p class="history">Added by Stats. 1994, Ch. 979, Sec. 4.   Effective January 1, 1995.</p>
+
+<a id="sec-1463.11"></a>
+
+### [1463.11.](../../../../src/law/us-ca/PEN/1463.11.xml "PEN1463.11.19978522") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.11.)
+
+Notwithstanding Sections 1463 and 1464 of this code and [Section 76000][GOV 76000] of the Government Code, moneys that are collected for a violation of subdivision (a) or (c) of Section 21453 of, subdivision (c) of Section 21454 of, or subdivision (a) of Section 21457 of, the Vehicle Code, and which are required to be deposited with the county treasurer pursuant to [Section 1463][PEN 1463] of this code shall be allocated as follows:
+
+<a id="sec-1463.11-a"></a>(a) The first 30 percent of the amount collected shall be allocated to the general fund of the city or county in which the offense occurred.
+
+<a id="sec-1463.11-b"></a>(b) The balance of the amount collected shall be deposited by the county treasurer under Sections 1463 and 1464.
+
+<p class="history">Added by Stats. 1997, Ch. 852, Sec. 2.   Effective January 1, 1998.</p>
+
+<a id="sec-1463.12"></a>
+
+### [1463.12.](../../../../src/law/us-ca/PEN/1463.12.xml "PEN1463.12.20057164") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.12.)
+
+Notwithstanding Sections 1463 and 1464 of this code and [Section 76000][GOV 76000] of the Government Code, moneys that are collected for a violation of subdivision (c) of Section 21752 or [Section 22450][VEH 22450] of the Vehicle Code, involving railroad grade crossings, or Section 22451, 22452, or [subdivision (c) of Section 22526][VEH 22526(c)] of the Vehicle Code, and that are required to be deposited with the county treasurer pursuant to [Section 1463][PEN 1463] of this code shall be allocated as follows:
+
+<a id="sec-1463.12-a"></a>(a) If the offense occurred in an area where a transit district or transportation commission or authority established under Division 12 (commencing with [Section 130000][PUC 130000]) of the Public Utilities Code provides rail transportation, the first 30 percent of the amount collected shall be allocated to the general fund of that transit district or transportation commission or authority to be used only for public safety and public education purposes relating to railroad grade crossings.
+
+<a id="sec-1463.12-b"></a>(b) If there is no transit district or transportation commission or authority providing rail transportation in the area where the offense occurred, the first 30 percent of the amount collected shall be allocated to the general fund of the county in which the offense occurred, to be used only for public safety and public education purposes relating to railroad grade crossings.
+
+<a id="sec-1463.12-c"></a>(c) The balance of the amount collected shall be deposited by the county treasurer under [Section 1463][PEN 1463].
+
+<a id="sec-1463.12-d"></a>(d) A transit district, transportation commission or authority, or a county that is allocated funds pursuant to subdivision (a) or (b) shall provide public safety and public education relating to railroad grade crossings only to the extent that those purposes are funded by the allocations provided pursuant to subdivision (a) or (b).
+
+<p class="history">Amended by Stats. 2005, Ch. 716, Sec. 4.   Effective January 1, 2006.</p>
+
+<a id="sec-1463.13"></a>
+
+### [1463.13.](../../../../src/law/us-ca/PEN/1463.13.xml "PEN1463.13.20001651") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.13.)
+
+<a id="sec-1463.13-a"></a>(a) Each county may develop, implement, operate, and administer an alcohol and drug problem assessment program for persons convicted of a crime in which the court finds that alcohol or substance abuse was substantially involved in the commission of the crime. This program may be operated in coordination with the program developed under Article 6 (commencing with [Section 23645][VEH 23645]) of Chapter 4 of Division 11.5 of the Vehicle Code.
+
+<a id="sec-1463.13-a-1"></a>(1) A portion of any program established pursuant to this section shall include a face-to-face interview with each program participant.
+
+<a id="sec-1463.13-a-2"></a>(2) No person convicted of driving under the influence of alcohol or a controlled substance or a related offense shall participate in any program established pursuant to this section.
+
+<a id="sec-1463.13-b"></a>(b) An alcohol and drug problem assessment report shall be made on each person who participates in the program. The report may be used to determine the appropriate sentence for the person. The report shall be submitted to the court within 14 days of the completion of the assessment.
+
+<a id="sec-1463.13-c"></a>(c) In any county in which the county operates an alcohol and drug problem assessment program under this section, a court may order any person convicted of a crime that involved the use of drugs or alcohol, including any person who is found to have been under the influence of drugs or alcohol during the commission of the crime, to participate in the assessment program.
+
+<a id="sec-1463.13-d"></a>(d) Notwithstanding any other provision of law, in addition to any other fine or penalty assessment, there shall be levied an assessment of not more than one hundred fifty dollars (\$150) upon every fine, penalty, or forfeiture imposed and collected by the courts for a public offense wherein the court orders the offender to participate in a county alcohol and drug problem assessment program. The assessment shall only be levied in a county upon the adoption of a resolution by the board of supervisors of the county making that county subject to this section.
+
+<a id="sec-1463.13-e"></a>(e) The court shall determine if the defendant has the ability to pay the assessment. If the court determines that the defendant has the ability to pay the assessment then the court may set the amount to be reimbursed and order the defendant to pay that sum to the county in the manner which the court determines is reasonable and compatible with the defendant’s financial ability. In making a determination of whether a defendant has the ability to pay, the court shall take into account the amount of any fine imposed upon the defendant and any amount the defendant has been ordered to pay in victim restitution.
+
+<a id="sec-1463.13-f"></a>(f) Notwithstanding [Section 1463][PEN 1463] or 1464 of the Penal Code or any other provision of law, all moneys collected pursuant to this section shall be deposited in a special account in the county treasury and shall be used exclusively to pay for the costs of developing, implementing, operating, maintaining, and evaluating alcohol and drug problem assessment and monitoring programs.
+
+<a id="sec-1463.13-g"></a>(g) On January 15 of each year, the treasurer of each county that administers an alcohol and drug problem assessment and monitoring program shall determine those moneys in the special account which were not expended during the preceding fiscal year, and shall transfer those moneys to the general fund of the county.
+
+<p class="history">Added by Stats. 2000, Ch. 165, Sec. 1.   Effective January 1, 2001.</p>
+
+<a id="sec-1463.14"></a>
+
+### [1463.14.](../../../../src/law/us-ca/PEN/1463.14.xml "PEN1463.14.20076825") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.14.)
+
+<a id="sec-1463.14-a"></a>(a) Notwithstanding the provisions of Section 1463, of the moneys deposited with the county treasurer pursuant to [Section 1463][PEN 1463], fifty dollars (\$50) of each fine collected for each conviction of a violation of [Section 23103][VEH 23103], 23104, 23105, 23152, or 23153 of the Vehicle Code shall be deposited in a special account that shall be used exclusively to pay for the cost of performing for the county, or a city or special district within the county, analysis of blood, breath or urine for alcohol content or for the presence of drugs, or for services related to that testing. The sum shall not exceed the reasonable cost of providing the services for which the sum is intended.
+
+On November 1 of each year, the treasurer of each county shall determine those moneys in the special account that were not expended during the preceding fiscal year, and shall transfer those moneys into the general fund of the county. The board of supervisors may, by resolution, assign the treasurer’s duty to determine the amount of money that was not expended to the auditor or another county officer. The county may retain an amount of that money equal to its administrative cost incurred pursuant to this section, and shall distribute the remainder pursuant to [Section 1463][PEN 1463]. If the account becomes exhausted, the public entity ordering a test performed pursuant to this subdivision shall bear the costs of the test.
+
+<a id="sec-1463.14-b"></a>(b) The board of supervisors of a county may, by resolution, authorize an additional penalty upon each defendant convicted of a violation of [Section 23152][VEH 23152] or 23153 of the Vehicle Code, of an amount equal to the cost of testing for alcohol content, less the fifty dollars (\$50) deposited as provided in subdivision (a). The additional penalty authorized by this subdivision shall be imposed only in those instances where the defendant has the ability to pay, but in no case shall the defendant be ordered to pay a penalty in excess of fifty dollars (\$50). The penalty authorized shall be deposited directly with the county, or city or special district within the county, that performed the test, in the special account described in subdivision (a), and shall not be the basis for an additional assessment pursuant to Section 1464, or Chapter 12 (commencing with Section 76010) of Title 8 of the Government Code.
+
+For purposes of this subdivision, “ability to pay” means the overall capability of the defendant to pay the additional penalty authorized by this subdivision, taking into consideration all of the following:
+
+<a id="sec-1463.14-b-1"></a>(1) Present financial obligations, including family support obligations, and fines, penalties, and other obligations to the court.
+
+<a id="sec-1463.14-b-2"></a>(2) Reasonably discernible future financial position over the next 12 months.
+
+<a id="sec-1463.14-b-3"></a>(3) Any other factor or factors that may bear upon the defendant’s financial ability to pay the additional penalty.
+
+<a id="sec-1463.14-c"></a>(c) The Department of Justice shall promulgate rules and regulations to implement the provisions of this section.
+
+<p class="history">Amended by Stats. 2007, Ch. 682, Sec. 5.   Effective January 1, 2008.</p>
+
+<a id="sec-1463.15"></a>
+
+### [1463.15.](../../../../src/law/us-ca/PEN/1463.15.xml "PEN1463.15.20034822") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.15.)
+
+Notwithstanding [Section 1463][PEN 1463], if a county board of supervisors establishes a combined vehicle inspection and sobriety checkpoint program under [Section 2814.1][VEH 2814.1] of the Vehicle Code, thirty-five dollars (\$35) of the money deposited with the county treasurer under Section 1463.001 and collected from each fine and forfeiture imposed under [subdivision (b) of Section 42001.2][VEH 42001.2(b)] of the Vehicle Code shall be deposited in a special account to be used exclusively to pay the cost incurred by the county for establishing and conducting the combined vehicle inspection and sobriety checkpoint program. The money allocated to pay the cost incurred by the county for establishing and conducting the combined checkpoint program pursuant to this section may only be deposited in the special account after a fine imposed pursuant to subdivision (b) of Section 42001.2, and any penalty assessment thereon, has been collected.
+
+<p class="history">Added by Stats. 2003, Ch. 482, Sec. 2.   Effective January 1, 2004.</p>
+
+<a id="sec-1463.16"></a>
+
+### [1463.16.](../../../../src/law/us-ca/PEN/1463.16.xml "PEN1463.16.20132278") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.16.)
+
+<a id="sec-1463.16-a"></a>(a) Notwithstanding [Section 1203.1][PEN 1203.1] or 1463, fifty dollars (\$50) of each fine collected for each conviction of a violation of [Section 23103][VEH 23103], 23104, 23105, 23152, or 23153 of the Vehicle Code shall be deposited with the county treasurer in a special account for exclusive allocation by the county for the county’s alcoholism program, with approval of the board of supervisors, for alcohol programs and services for the general population. These funds shall be allocated through the local planning process and expenditures reported to the State Department of Health Care Services pursuant to subdivision (c) of Section 11798.2 and [subdivision (a) of Section 11818.5][HSC 11818.5(a)] of the Health and Safety Code. Programs shall be certified by the State Department of Health Care Services or have made application for certification to be eligible for funding under this section. The county shall implement the intent and procedures of [subdivision (b) of Section 11812][HSC 11812(b)] of the Health and Safety Code while distributing funds under this section.
+
+<a id="sec-1463.16-b"></a>(b) In a county of the 1st, 2nd, 3rd, 15th, 19th, 20th, or 24th class, notwithstanding Section 1463, of the moneys deposited with the county treasurer pursuant to [Section 1463][PEN 1463], fifty dollars (\$50) for each conviction of a violation of [Section 23103][VEH 23103], 23104, 23105, 23152, or 23153 of the Vehicle Code shall be deposited in a special account for exclusive allocation by the administrator of the county’s alcoholism program, with approval of the board of supervisors, for alcohol programs and services for the general population. These funds shall be allocated through the local planning process and expenditures reported to the State Department of Health Care Services pursuant to subdivision (c) of Section 11798.2 and [subdivision (a) of Section 11818.5][HSC 11818.5(a)] of the Health and Safety Code. For those services for which standards have been developed and certification is available, programs shall be certified by the State Department of Health Care Services or shall apply for certification to be eligible for funding under this section. The county alcohol administrator shall implement the intent and procedures of [subdivision (b) of Section 11812][HSC 11812(b)] of the Health and Safety Code while distributing funds under this section.
+
+<a id="sec-1463.16-c"></a>(c) The Board of Supervisors of Contra Costa County may, by resolution, authorize the imposition of a fifty dollar (\$50) assessment by the court upon each defendant convicted of a violation of [Section 23152][VEH 23152] or 23153 of the Vehicle Code for deposit in the account from which the fifty dollar (\$50) distribution specified in subdivision (a) is deducted.
+
+<a id="sec-1463.16-d"></a>(d) It is the specific intent of the Legislature that funds expended under this part shall be used for ongoing alcoholism program services as well as for contracts with private nonprofit organizations to upgrade facilities to meet state certification and state licensing standards and federal nondiscrimination regulations relating to accessibility for handicapped persons.
+
+<a id="sec-1463.16-e"></a>(e) Counties may retain up to 5 percent of the funds collected to offset administrative costs of collection and disbursement.
+
+<p class="history">Amended by Stats. 2013, Ch. 22, Sec. 78.   (AB 75)   Effective June 27, 2013.   Operative July 1, 2013, by Sec. 110 of Ch. 22.</p>
+
+<a id="sec-1463.17"></a>
+
+### [1463.17.](../../../../src/law/us-ca/PEN/1463.17.xml "PEN1463.17.20076827.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.17.)
+
+<a id="sec-1463.17-a"></a>(a) In a county of the 19th class, notwithstanding any other provision of this chapter, of the moneys deposited with the county treasurer pursuant to [Section 1463][PEN 1463], fifty dollars (\$50) for each conviction of a violation of [Section 23103][VEH 23103], 23104, 23105, 23152, or 23153 of the Vehicle Code shall be deposited in a special account to be used exclusively to pay the cost incurred by the county or a city or special district within the county, with approval of the board of supervisors, for performing analysis of blood, breath, or urine for alcohol content or for the presence of drugs, or for services related to the testing.
+
+<a id="sec-1463.17-b"></a>(b) The application of this section shall not reduce the county’s remittance to the state specified in paragraph (2) of subdivision (b) of Section 77201, paragraph (2) of subdivision (b) of Section 77201.1, and [paragraph (2) of subdivision (a) of Section 77201.3][GOV 77201.3(a)(2)] of the Government Code.
+
+<p class="history">Amended by Stats. 2007, Ch. 682, Sec. 7.5.   Effective January 1, 2008.</p>
+
+<a id="sec-1463.18"></a>
+
+### [1463.18.](../../../../src/law/us-ca/PEN/1463.18.xml "PEN1463.18.1996107726") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.18.)
+
+<a id="sec-1463.18-a"></a>(a) Notwithstanding the provisions of [Section 1463][PEN 1463], moneys which are collected for a conviction of a violation of [Section 23152][VEH 23152] or 23153 of the Vehicle Code and which are required to be deposited with the county treasurer pursuant to Section 1463 shall be allocated as follows:
+
+<a id="sec-1463.18-a-1"></a>(1) The first twenty dollars (\$20) of any amount collected for a conviction shall be transferred to the Restitution Fund. This amount shall be aggregated by the county treasurer and transferred to the State Treasury once per month for deposit in the Restitution Fund.
+
+<a id="sec-1463.18-a-2"></a>(2) The balance of the amount collected, if any, shall be deposited by the county treasurer pursuant to [Section 1463][PEN 1463].
+
+<a id="sec-1463.18-b"></a>(b) The amount transferred to the Restitution Fund pursuant to this section shall be in addition to any amount of any additional fine or assessment imposed pursuant to Sections 1202.4 and 1203.04, as operative on or before August 3, 1995, or Section 13967, as operative on or before September 28, 1994, of the Government Code. The amount deposited to the Restitution Fund pursuant to this section shall be used for the purpose of indemnification of victims pursuant to [Section 13965][GOV 13965] of the Government Code, with priority given to victims of alcohol-related traffic offenses.
+
+<p class="history">Amended by Stats. 1996, Ch. 1077, Sec. 26.   Effective January 1, 1997.</p>
+
+<a id="sec-1463.20"></a>
+
+### [1463.20.](../../../../src/law/us-ca/PEN/1463.20.xml "PEN1463.20.19931371") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.20.)
+
+Notwithstanding any other law, fifty dollars (\$50) of every parking penalty received by a local entity pursuant to [Section 42001.5][VEH 42001.5] of the Vehicle Code may be deposited by the treasurer of the local entity in a special account to be used by the local entity for the sole purposes of altering existing public facilities to make them accessible to persons with disabilities in compliance with the Americans with Disabilities Act of 1990 (42 U.S.C. Sec. 12101, et seq.), and federal regulations adopted pursuant to that act, and covering the actual administrative cost of setting aside fifty dollars (\$50) of every parking penalty received pursuant to [Section 42001.5][VEH 42001.5] of the Vehicle Code for that purpose.
+
+<p class="history">Added by Stats. 1993, Ch. 137, Sec. 1.   Effective January 1, 1994.</p>
+
+<a id="sec-1463.22"></a>
+
+### [1463.22.](../../../../src/law/us-ca/PEN/1463.22.xml "PEN1463.22.1998931422") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.22.)
+
+<a id="sec-1463.22-a"></a>(a) Notwithstanding Section 1463, of the moneys deposited with the county treasurer pursuant to [Section 1463][PEN 1463], seventeen dollars and fifty cents (\$17.50) for each conviction of a violation of [Section 16028][VEH 16028] of the Vehicle Code shall be deposited by the county treasurer in a special account and allocated to defray costs of municipal and superior courts incurred in administering Sections 16028, 16030, and 16031 of the Vehicle Code. Any moneys in the special account in excess of the amount required to defray those costs shall be redeposited and distributed by the county treasurer pursuant to [Section 1463][PEN 1463].
+
+<a id="sec-1463.22-b"></a>(b) Notwithstanding Section 1463, of the moneys deposited with the county treasurer pursuant to [Section 1463][PEN 1463], three dollars (\$3) for each conviction for a violation of [Section 16028][VEH 16028] of the Vehicle Code shall be initially deposited by the county treasurer in a special account, and shall be transmitted once per month to the Controller for deposit in the Motor Vehicle Account in the State Transportation Fund. These moneys shall be available, when appropriated, to defray the administrative costs incurred by the Department of Motor Vehicles pursuant to Sections 16031, 16032, 16034, and 16035 of the Vehicle Code. It is the intent of this subdivision to provide sufficient revenues to pay for all of the department’s costs in administering those sections of the Vehicle Code.
+
+<a id="sec-1463.22-c"></a>(c) Notwithstanding Section 1463, of the moneys deposited with the county treasurer pursuant to [Section 1463][PEN 1463], ten dollars (\$10) upon the conviction of, or upon the forfeiture of bail from, any person arrested or notified for a violation of [Section 16028][VEH 16028] of the Vehicle Code shall be deposited by the county treasurer in a special account and shall be transmitted monthly to the Controller for deposit in the General Fund.
+
+<p class="history">Amended by Stats. 1998, Ch. 931, Sec. 422.   Effective September 28, 1998.</p>
+
+<a id="sec-1463.25"></a>
+
+### [1463.25.](../../../../src/law/us-ca/PEN/1463.25.xml "PEN1463.25.199118933") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.25.)
+
+Notwithstanding [Section 1203.1][PEN 1203.1] or 1463, and in addition to any allocation under [Section 1463.16][PEN 1463.16], the moneys from alcohol abuse education and prevention penalty assessments collected pursuant to Section 23196 of the Vehicle Code shall be initially deposited by the county treasurer in a special county alcohol abuse and prevention fund for exclusive allocation by the county alcohol program administrator, subject to the approval of the board of supervisors, for the county’s alcohol abuse education and prevention program pursuant to [Section 11802][HSC 11802] of the Health and Safety Code.
+
+A county shall not use more than 5 percent of the funds deposited in the special account for administrative costs.
+
+<p class="history">Added by Stats. 1991, Ch. 189, Sec. 33.   Effective July 29, 1991.</p>
+
+<a id="sec-1463.26"></a>
+
+### [1463.26.](../../../../src/law/us-ca/PEN/1463.26.xml "PEN1463.26.199118934") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.26.)
+
+Notwithstanding [Section 1463][PEN 1463], out of moneys deposited with the county treasurer pursuant to [Section 1463][PEN 1463], there shall be transferred, once a month, to the traffic fund of the city, an amount equal to one-third of all fines and forfeitures collected during the preceding month upon the conviction of, or upon the forfeiture of bail by, any person charged with a violation of [Section 21655.5][VEH 21655.5] or 21655.8 of the Vehicle Code within that city, and an amount equal to one-third of those fines and forfeitures shall be transferred into the general fund of the county, and an amount equal to one-third of those fines and forfeitures shall be transferred to the agency whose approval is required for high-occupancy vehicle lanes on state highways pursuant to [Section 21655.6][VEH 21655.6] of the Vehicle Code. If the arrest for a violation of either [Section 21655.5][VEH 21655.5] or 21655.8 of the Vehicle Code was not within a city, then 50 percent of the fines and forfeitures shall be transferred to the general fund of the county and 50 percent shall be transferred to the agency having authority to approve high-occupancy vehicle lanes pursuant to [Section 21655.6][VEH 21655.6] of the Vehicle Code. Money received by the agency having the authority to approve high-occupancy vehicle lanes pursuant to [Section 21655.6][VEH 21655.6] of the Vehicle Code shall be used by that agency for the purposes of improving traffic flow and traffic operations upon the state highway system within the jurisdiction of that agency. In counties where there exists a county transportation commission created pursuant to Division 12 (commencing with [Section 130000][PUC 130000]) of the Public Utilities Code, that commission is the agency for purposes of this section.
+
+<p class="history">Added by Stats. 1991, Ch. 189, Sec. 34.   Effective July 29, 1991.</p>
+
+<a id="sec-1463.27"></a>
+
+### [1463.27.](../../../../src/law/us-ca/PEN/1463.27.xml "PEN1463.27.20082412") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.27.)
+
+<a id="sec-1463.27-a"></a>(a) Notwithstanding any other provision of law, in addition to any other fine or penalty assessment, the board of supervisors of a county may, by resolution, authorize a fee of not more than two hundred fifty dollars (\$250) upon every fine, penalty, or forfeiture imposed and collected by the courts for a crime of domestic violence specified in [paragraph (1) of subdivision (e) of Section 243][PEN 243(e)(1)] and in [Section 273.5][PEN 273.5]. Notwithstanding [Section 1463][PEN 1463] or 1464, money collected pursuant to this section shall be used to fund domestic violence prevention programs that focus on assisting immigrants, refugees, or persons who live in a rural community. Counties with existing domestic violence prevention programs that assist those persons may direct funds to those programs.
+
+<a id="sec-1463.27-b"></a>(b) The court shall determine if the defendant has the ability to pay the fee imposed under this section. In making that determination, the court shall take into account the total amount of fines and restitution that the defendant is subject to, and may waive payment of this additional fee.
+
+<a id="sec-1463.27-c"></a>(c) The court shall deposit the moneys collected pursuant to this section in a fund designated by the board of supervisors, to be used as specified in subdivision (a).
+
+<p class="history">Added by Stats. 2008, Ch. 241, Sec. 2.   Effective January 1, 2009.</p>
+
+<a id="sec-1463.28"></a>
+
+### [1463.28.](../../../../src/law/us-ca/PEN/1463.28.xml "PEN1463.28.200314976.5") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1463.28.)
+
+<a id="sec-1463.28-a"></a>(a) Notwithstanding any other provision of law, for each option county, as defined by [Section 77004][GOV 77004] of the Government Code, which has adopted the resolution specified in subdivision (b), that portion of fines and forfeitures, whether collected by the courts or by other processing agencies, which are attributable to an increase in the bail amounts adopted subsequent to the resolution pursuant to subdivision (c) of Section 1269b which would otherwise be divided between the county and cities within the county shall be deposited into the county general fund up to the annual limit listed in subdivision (b) for that county. Fine and forfeiture increments which exceed the specified annual limit shall be divided between the county and the cities within the county as otherwise provided by law. The scheduled bail amounts in such a county may exceed the bail amounts established by the Judicial Council pursuant to [subdivision (c) of Section 1269b][PEN 1269b(c)].
+
+<a id="sec-1463.28-b"></a>(b) The counties which may adopt a resolution directing that future increments in fines and forfeitures as specified in subdivision (a) be deposited in the county general fund and the annual limit applicable to those counties is as follows:
+
+<table id="id_769A33FF-3126-4CAB-9FD6-45131F712840"><colgroup><col width="327.0"/><col width="88.0"/></colgroup><tbody><tr><td valign="bottom"><p class="Left10Point">County</p></td><td valign="bottom"><p class="Right10Point">Annual Limit</p></td></tr><tr><td><p class="Left10Point">Alpine <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">$   300,000</p></td></tr><tr><td><p class="Left10Point">Amador <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">200,000</p></td></tr><tr><td><p class="Left10Point">Butte <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">900,000</p></td></tr><tr><td><p class="Left10Point">Calaveras <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">300,000</p></td></tr><tr><td><p class="Left10Point">Contra Costa <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">100,000</p></td></tr><tr><td><p class="Left10Point">Del Norte <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">200,000</p></td></tr><tr><td><p class="Left10Point">Fresno <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">700,000</p></td></tr><tr><td><p class="Left10Point">Humboldt <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">200,000</p></td></tr><tr><td><p class="Left10Point">Kings <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">300,000</p></td></tr><tr><td><p class="Left10Point">Lake <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">400,000</p></td></tr><tr><td><p class="Left10Point">Lassen <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">200,000</p></td></tr><tr><td><p class="Left10Point">Los Angeles <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">15,000,000</p></td></tr><tr><td><p class="Left10Point">Madera <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">600,000</p></td></tr><tr><td><p class="Left10Point">Mariposa <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">200,000</p></td></tr><tr><td><p class="Left10Point">Mendocino <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">600,000</p></td></tr><tr><td><p class="Left10Point">Modoc <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">200,000</p></td></tr><tr><td><p class="Left10Point">Mono <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">200,000</p></td></tr><tr><td><p class="Left10Point">Plumas <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">200,000</p></td></tr><tr><td><p class="Left10Point">San Benito <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">300,000</p></td></tr><tr><td><p class="Left10Point">San Diego <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">5,200,000</p></td></tr><tr><td><p class="Left10Point">San Joaquin <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">1,000,000</p></td></tr><tr><td><p class="Left10Point">Santa Clara <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">3,200,000</p></td></tr><tr><td><p class="Left10Point">Sierra <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">300,000</p></td></tr><tr><td><p class="Left10Point">Stanislaus <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">1,900,000</p></td></tr><tr><td><p class="Left10Point">Sutter <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">800,000</p></td></tr><tr><td><p class="Left10Point">Trinity <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">200,000</p></td></tr><tr><td><p class="Left10Point">Tulare <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">2,000,000</p></td></tr><tr><td><p class="Left10Point">Tuolumne <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">400,000</p></td></tr><tr><td><p class="Left10Point">Yolo <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">700,000</p></td></tr><tr><td><p class="Left10Point">Yuba <span class="DottedLeaders"></span></p></td><td><p class="Right10Point">900,000</p></td></tr></tbody></table>
+
+<a id="sec-1463.28-c"></a>(c) Except as provided in Sections 40200.3 and 40200.4 of the Vehicle Code, this section does not apply to the collection of parking penalties.
+
+<p class="history">Amended by Stats. 2003, Ch. 149, Sec. 76.5.   Effective January 1, 2004.</p>
+
+<a id="sec-1464"></a>
+
+### [1464.](../../../../src/law/us-ca/PEN/1464.xml "PEN1464.20171734") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1464.)
+
+<a id="sec-1464-a"></a><a id="sec-1464-a-1"></a>(a) (1) Subject to Chapter 12 (commencing with [Section 76000][GOV 76000]) of Title 8 of the Government Code, and except as otherwise provided in this section, there shall be levied a state penalty in the amount of ten dollars (\$10) for every ten dollars (\$10), or part of ten dollars (\$10), upon every fine, penalty, or forfeiture imposed and collected by the courts for all criminal offenses, including all offenses, except parking offenses as defined in subdivision (i) of Section 1463, involving a violation of a section of the Vehicle Code or any local ordinance adopted pursuant to the Vehicle Code.
+
+<a id="sec-1464-a-2"></a>(2) Any bail schedule adopted pursuant to [Section 1269b][PEN 1269b] or bail schedule adopted by the Judicial Council pursuant to [Section 40310][VEH 40310] of the Vehicle Code may include the necessary amount to pay the penalties established by this section and Chapter 12 (commencing with [Section 76000][GOV 76000]) of Title 8 of the Government Code, and the surcharge authorized by Section 1465.7, for all matters where a personal appearance is not mandatory and the bail is posted primarily to guarantee payment of the fine.
+
+<a id="sec-1464-a-3"></a>(3) The penalty imposed by this section does not apply to the following:
+
+<a id="sec-1464-a-3-A"></a>(A) Any restitution fine.
+
+<a id="sec-1464-a-3-B"></a>(B) Any penalty authorized by Chapter 12 (commencing with [Section 76000][GOV 76000]) of Title 8 of the Government Code.
+
+<a id="sec-1464-a-3-C"></a>(C) Any parking offense subject to Article 3 (commencing with [Section 40200][VEH 40200]) of Chapter 1 of Division 17 of the Vehicle Code.
+
+<a id="sec-1464-a-3-D"></a>(D) The state surcharge authorized by [Section 1465.7][PEN 1465.7].
+
+<a id="sec-1464-b"></a>(b) Where multiple offenses are involved, the state penalty shall be based upon the total fine or bail for each case. When a fine is suspended, in whole or in part, the state penalty shall be reduced in proportion to the suspension.
+
+<a id="sec-1464-c"></a>(c) When any deposited bail is made for an offense to which this section applies, and for which a court appearance is not mandatory, the person making the deposit shall also deposit a sufficient amount to include the state penalty prescribed by this section for forfeited bail. If bail is returned, the state penalty paid thereon pursuant to this section shall also be returned.
+
+<a id="sec-1464-d"></a>(d) In any case where a person convicted of any offense, to which this section applies, is in prison until the fine is satisfied, the judge may waive all or any part of the state penalty, the payment of which would work a hardship on the person convicted or his or her immediate family.
+
+<a id="sec-1464-e"></a>(e) After a determination by the court of the amount due, the clerk of the court shall collect the penalty and transmit it to the county treasury. The portion thereof attributable to Chapter 12 (commencing with [Section 76000][GOV 76000]) of Title 8 of the Government Code shall be deposited in the appropriate county fund and 70 percent of the balance shall then be transmitted to the State Treasury, to be deposited in the State Penalty Fund, which is hereby created, and 30 percent to remain on deposit in the county general fund. The transmission to the State Treasury shall be carried out in the same manner as fines collected for the state by a county.
+
+<a id="sec-1464-f"></a>(f) Notwithstanding any other law, the Director of Finance shall provide a schedule to the Controller for all transfers of funds made available by the Budget Act from the State Penalty Fund in the current fiscal year.
+
+<a id="sec-1464-g"></a>(g) Upon the order of the Department of Finance, sufficient funds may be transferred by the Controller from the General Fund for cashflow needs of the State Penalty Fund. A cashflow loan made pursuant to this provision shall be short term and does not constitute a General Fund expenditure. A cashflow loan and the repayment of a cashflow loan does not affect the General Fund reserve.
+
+<p class="history">Amended by Stats. 2017, Ch. 17, Sec. 34.   (AB 103)   Effective June 27, 2017.</p>
+
+<a id="sec-1464.05"></a>
+
+### [1464.05.](../../../../src/law/us-ca/PEN/1464.05.xml "PEN1464.05.199012933") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1464.05.)
+
+Wherever the word “assessment” appears in any reference to [Section 1464][PEN 1464] in any law or regulation with regard to a fine, penalty, or bail forfeiture, it shall be deemed to refer to the penalty, state penalty, or additional penalty required by [Section 1464][PEN 1464].
+
+<p class="history">Added by Stats. 1990, Ch. 1293, Sec. 3.</p>
+
+<a id="sec-1464.8"></a>
+
+### [1464.8.](../../../../src/law/us-ca/PEN/1464.8.xml "PEN1464.8.199118937") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1464.8.)
+
+Notwithstanding any other provision of law, when an allocation and distribution of any fine, forfeiture, penalty, fee, or assessment collected in any criminal case is made, including, but not limited to, moneys collected pursuant to this chapter, [Section 13003][FGC 13003] of the Fish and Game Code, Chapter 12 (commencing with [Section 76000][GOV 76000]) of Title 8 of the Government Code, and Sections 11372.5 and 11502 of the Health and Safety Code, the allocation and distribution of any payment may be based upon the law in effect during the accounting period when the payment is made.
+
+<p class="history">Amended by Stats. 1991, Ch. 189, Sec. 37.   Effective July 29, 1991.</p>
+
+<a id="sec-1465.5"></a>
+
+### [1465.5.](../../../../src/law/us-ca/PEN/1465.5.xml "PEN1465.5.20035552") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1465.5.)
+
+An assessment of two dollars (\$2) for every ten dollars (\$10) or fraction thereof, for every fine, forfeiture, or parking penalty imposed and collected pursuant to [Section 42001.13][VEH 42001.13] of the Vehicle Code for violation of [Section 22507.8][VEH 22507.8] of the Vehicle Code, may be imposed by each county upon the adoption of a resolution by the board of supervisors. An assessment imposed by this section shall be collected and disbursed as provided in [Section 9545][WIC 9545] of the Welfare and Institutions Code.
+
+<p class="history">Amended by Stats. 2003, Ch. 555, Sec. 2.   Effective January 1, 2004.</p>
+
+<a id="sec-1465.6"></a>
+
+### [1465.6.](../../../../src/law/us-ca/PEN/1465.6.xml "PEN1465.6.20094151") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1465.6.)
+
+<a id="sec-1465.6-a"></a>(a) In addition to an assessment levied pursuant to [Section 1465.5][PEN 1465.5] of this code, or any other law, an additional assessment equal to 10 percent of the fine imposed under [Section 42001.5][VEH 42001.5], 42001.13, or 42002 of the Vehicle Code shall be imposed by each county for a criminal violation of the following:
+
+<a id="sec-1465.6-a-1"></a>(1) Subdivisions (b), (c), and (d) of [Section 4461][VEH 4461] of the Vehicle Code.
+
+<a id="sec-1465.6-a-2"></a>(2) Subdivision (c) of [Section 4463][VEH 4463] of the Vehicle Code.
+
+<a id="sec-1465.6-a-3"></a>(3) [Section 22507.8][VEH 22507.8] of the Vehicle Code.
+
+<a id="sec-1465.6-a-4"></a>(4) [Section 22522][VEH 22522] of the Vehicle Code.
+
+<a id="sec-1465.6-b"></a>(b) An assessment imposed pursuant to this section shall be deposited with the city or county where the violation occurred.
+
+<p class="history">Amended by Stats. 2009, Ch. 415, Sec. 1.   (AB 144)   Effective January 1, 2010.</p>
+
+<a id="sec-1465.7"></a>
+
+### [1465.7.](../../../../src/law/us-ca/PEN/1465.7.xml "PEN1465.7.200717663") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1465.7.)
+
+<a id="sec-1465.7-a"></a>(a) A state surcharge of 20 percent shall be levied on the base fine used to calculate the state penalty assessment as specified in [subdivision (a) of Section 1464][PEN 1464(a)].
+
+<a id="sec-1465.7-b"></a>(b) This surcharge shall be in addition to the state penalty assessed pursuant to [Section 1464][PEN 1464] of the Penal Code and may not be included in the base fine used to calculate the state penalty assessment as specified in subdivision (a) of Section 1464.
+
+<a id="sec-1465.7-c"></a>(c) After a determination by the court of the amount due, the clerk of the court shall cause the amount of the state surcharge collected to be transmitted to the General Fund.
+
+<a id="sec-1465.7-d"></a>(d) Notwithstanding Chapter 12 (commencing with [Section 76000][GOV 76000]) of Title 8 of the Government Code and [subdivision (b) of Section 68090.8][GOV 68090.8(b)] of the Government Code, the full amount of the surcharge shall be transmitted to the State Treasury to be deposited in the General Fund. Of the amount collected from the total amount of the fines, penalties, and surcharges imposed, the amount of the surcharge established by this section shall be transmitted to the State Treasury to be deposited in the General Fund.
+
+<a id="sec-1465.7-e"></a>(e) When any deposited bail is made for an offense to which this section applies, and for which a court appearance is not mandatory, the person making the deposit shall also deposit a sufficient amount to include the surcharge prescribed by this section.
+
+<a id="sec-1465.7-f"></a>(f) When amounts owed by an offender as a result of a conviction are paid in installment payments, payments shall be credited pursuant to [Section 1203.1d][PEN 1203.1d]. The amount of the surcharge established by this section shall be transmitted to the State Treasury prior to the county retaining or disbursing the remaining amount of the fines, penalties, and forfeitures imposed.
+
+<a id="sec-1465.7-g"></a>(g) Notwithstanding Sections 40512.6 and 42007 of the Vehicle Code, the term “total bail” as used in [subdivision (a) of Section 42007][VEH 42007(a)] of the Vehicle Code does not include the surcharge set forth in this section. The surcharge set forth in this section shall be levied on what would have been the base fine had the provisions of Section 42007 not been invoked and the proceeds from the imposition of the surcharge shall be treated as otherwise set forth in this section.
+
+<p class="history">Amended by Stats. 2007, Ch. 176, Sec. 63.   Effective August 24, 2007.</p>
+
+<a id="sec-1465.8"></a>
+
+### [1465.8.](../../../../src/law/us-ca/PEN/1465.8.xml "PEN1465.8.20124167") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1465.8.)
+
+<a id="sec-1465.8-a"></a><a id="sec-1465.8-a-1"></a>(a) (1) To assist in funding court operations, an assessment of forty dollars (\$40) shall be imposed on every conviction for a criminal offense, including a traffic offense, except parking offenses as defined in [subdivision (i) of Section 1463][PEN 1463(i)], involving a violation of a section of the Vehicle Code or any local ordinance adopted pursuant to the Vehicle Code.
+
+<a id="sec-1465.8-a-2"></a>(2) For the purposes of this section, “conviction” includes the dismissal of a traffic violation on the condition that the defendant attend a court-ordered traffic violator school, as authorized by Sections 41501 and 42005 of the Vehicle Code. This court operations assessment shall be deposited in accordance with subdivision (d), and may not be included with the fee calculated and distributed pursuant to [Section 42007][VEH 42007] of the Vehicle Code.
+
+<a id="sec-1465.8-b"></a>(b) This assessment shall be in addition to the state penalty assessed pursuant to [Section 1464][PEN 1464] and may not be included in the base fine to calculate the state penalty assessment as specified in [subdivision (a) of Section 1464][PEN 1464(a)]. The penalties authorized by Chapter 12 (commencing with [Section 76000][GOV 76000]) of Title 8 of the Government Code, and the state surcharge authorized by Section 1465.7, do not apply to this assessment.
+
+<a id="sec-1465.8-c"></a>(c) When bail is deposited for an offense to which this section applies, and for which a court appearance is not necessary, the person making the deposit shall also deposit a sufficient amount to include the assessment prescribed by this section.
+
+<a id="sec-1465.8-d"></a>(d) Notwithstanding any other law, the assessments collected pursuant to subdivision (a) shall all be deposited in a special account in the county treasury and transmitted therefrom monthly to the Controller for deposit in the Trial Court Trust Fund. The assessments collected pursuant to this section shall not be subject to [subdivision (e) of Section 1203.1d][PEN 1203.1d(e)], but shall be disbursed under [subdivision (b) of Section 1203.1d][PEN 1203.1d(b)].
+
+<a id="sec-1465.8-e"></a>(e) The Judicial Council shall provide for the administration of this section.
+
+<p class="history">Amended (as amended by Stats. 2011, Ch. 40, Sec. 6) by Stats. 2012, Ch. 41, Sec. 67.   (SB 1021)   Effective June 27, 2012.</p>
+
+<a id="sec-1465.9"></a>
+
+### [1465.9.](../../../../src/law/us-ca/PEN/1465.9.xml "PEN1465.9.20248051") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1465.9.)
+
+<a id="sec-1465.9-a"></a>(a) The balance of any court-imposed costs pursuant to Section 987.4, subdivision (a) of Section 987.5, Sections 987.8, 1203, 1203.1e, 1203.016, 1203.018, 1203.1b, 1208.2, 1210.15, 1463.07, 3010.8, 4024.2, and 6266, as those sections read on June 30, 2021, shall be unenforceable and uncollectible and any portion of a judgment imposing those costs shall be vacated.
+
+<a id="sec-1465.9-b"></a>(b) On and after January 1, 2022, the balance of any court-imposed costs pursuant to Section 1001.15, 1001.16, 1001.90, 1202.4, 1203.1, 1203.1ab, 1203.1c, 1203.1m, 1203.4a, 1203.9, 1205, 1214.5, 2085.5, 2085.6, or 2085.7, as those sections read on December 31, 2021, shall be unenforceable and uncollectible and any portion of a judgment imposing those costs shall be vacated.
+
+<a id="sec-1465.9-c"></a>(c) On and after July 1, 2022, the balance of any court-imposed civil assessments pursuant to [Section 1214.1][PEN 1214.1] imposed prior to that date shall be unenforceable and uncollectible and any portion of a judgment imposing those assessments shall be vacated.
+
+<a id="sec-1465.9-d"></a>(d) Upon the expiration of 10 years after the date of imposition of a restitution fine pursuant to [Section 1202.4][PEN 1202.4], the balance, including any collection fees, shall be unenforceable and uncollectible and any portion of a judgment imposing those fines shall be vacated.
+
+<p class="history">Amended by Stats. 2024, Ch. 805, Sec. 1.   (AB 1186)   Effective January 1, 2025.</p>
+
+<a id="toc-part-2-title-11-chapter-2"></a>
+
+## CHAPTER 2. Appeals In Misdemeanor and Infraction Cases \[1466. - 1469.\]
+
+<p class="history">Heading of Chapter 2 amended by Stats. 1998, Ch. 931, Sec. 423.</p>
+
+<a id="sec-1466"></a>
+
+### [1466.](../../../../src/law/us-ca/PEN/1466.xml "PEN1466.201130411") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1466.)
+
+An appeal may be taken from a judgment or order, in an infraction or misdemeanor case, to the appellate division of the superior court of the county in which the court from which the appeal is taken is located, in the following cases:
+
+<a id="sec-1466-a"></a>(a) By the people:
+
+<a id="sec-1466-a-1"></a>(1) From an order recusing the district attorney or city attorney pursuant to [Section 1424][PEN 1424].
+
+<a id="sec-1466-a-2"></a>(2) From an order or judgment dismissing or otherwise terminating all or any portion of the action, including such an order or judgment, entered after a verdict or finding of guilty or a verdict or judgment entered before the defendant has been placed in jeopardy or where the defendant has waived jeopardy.
+
+<a id="sec-1466-a-3"></a>(3) From sustaining a demurrer to any portion of the complaint or pleading.
+
+<a id="sec-1466-a-4"></a>(4) From an order granting a new trial.
+
+<a id="sec-1466-a-5"></a>(5) From an order arresting judgment.
+
+<a id="sec-1466-a-6"></a>(6) From any order made after judgment affecting the substantial rights of the people.
+
+<a id="sec-1466-a-7"></a>(7) From the imposition of an unlawful sentence, whether or not the court suspends the execution of sentence. As used in this paragraph, “unlawful sentence” means the imposition of a sentence not authorized by law or the imposition of a sentence based upon an unlawful order of the court that strikes or otherwise modifies the effect of an enhancement or prior conviction. A defendant shall have the right to counsel in the people’s appeal of an unlawful sentence under the same circumstances that he or she would have a right to counsel under [subdivision (a) of Section 1238][PEN 1238(a)].
+
+<a id="sec-1466-a-8"></a>(8) Nothing in this section shall be construed to authorize an appeal from an order granting probation. Instead, the people may seek appellate review of any grant of probation, whether or not the court imposes sentence, by means of a petition for a writ of mandate or prohibition that is filed within 60 days after probation is granted. The review of any grant of probation shall include review of any order underlying the grant of probation.
+
+<a id="sec-1466-b"></a>(b) By the defendant:
+
+<a id="sec-1466-b-1"></a>(1) From a final judgment of conviction. A sentence, an order granting probation, a conviction in a case in which before final judgment the defendant is committed for insanity or is given an indeterminate commitment as a mentally disordered sex offender, or the conviction of a defendant committed for controlled substance addiction shall be deemed to be a final judgment within the meaning of this section. Upon appeal from a final judgment or an order granting probation the court may review any order denying a motion for a new trial.
+
+<a id="sec-1466-b-2"></a>(2) From any order made after judgment affecting his or her substantial rights.
+
+<p class="history">Amended by Stats. 2011, Ch. 304, Sec. 11.   (SB 428)   Effective January 1, 2012.</p>
+
+<a id="sec-1467"></a>
+
+### [1467.](../../../../src/law/us-ca/PEN/1467.xml "PEN1467.19989606") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1467.)
+
+An appeal from a judgment of conviction does not stay the execution of the judgment in any case unless the trial or a reviewing court shall so order. The granting or refusal of such an order shall rest in the discretion of the court, except that a court shall not stay any duty to register as a sex offender pursuant to [Section 290][PEN 290].
+
+<p class="history">Amended by Stats. 1998, Ch. 960, Sec. 6.   Effective January 1, 1999.</p>
+
+<a id="sec-1468"></a>
+
+### [1468.](../../../../src/law/us-ca/PEN/1468.xml "PEN1468.1998931425") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1468.)
+
+Appeals to the appellate divisions of superior courts shall be taken, heard and determined, the decisions thereon shall be remitted to the courts from which the appeals are taken, and the records on such appeals shall be made up and filed in such time and manner as shall be prescribed in rules adopted by the Judicial Council.
+
+<p class="history">Amended by Stats. 1998, Ch. 931, Sec. 425.   Effective September 28, 1998.</p>
+
+<a id="sec-1469"></a>
+
+### [1469.](../../../../src/law/us-ca/PEN/1469.xml "PEN1469.19771257") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1469.)
+
+Upon appeal by the people the reviewing court may review any question of law involved in any ruling affecting the judgment or order appealed from, without exception having been taken in the trial court. Upon an appeal by a defendant the court may, without exception having been taken in the trial court, review any question of law involved in any ruling, order, instruction, or thing whatsoever said or done at the trial or prior to or after judgment, which thing was said or done after objection made in and considered by the trial court and which affected the substantial rights of the defendant. The court may also review any instruction given, refused or modified, even though no objection was made thereto in the trial court if the substantial rights of the defendant were affected thereby. The reviewing court may reverse, affirm or modify the judgment or order appealed from, and may set aside, affirm or modify any or all of the proceedings subsequent to, or dependent upon, such judgment or order, and may, if proper, order a new trial. If a new trial is ordered upon appeal, it must be had in the court from which the appeal is taken.
+
+<p class="history">Amended by Stats. 1977, Ch. 1257.</p>
+
+<a id="toc-part-2-title-11-chapter-3"></a>
+
+## CHAPTER 3. Transfer of Misdemeanor and Infraction Appeals \[1471. - 1471.\]
+
+<p class="history">Heading of Chapter 3 amended by Stats. 1998, Ch. 931, Sec. 426.</p>
+
+<a id="sec-1471"></a>
+
+### [1471.](../../../../src/law/us-ca/PEN/1471.xml "PEN1471.1998931427") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1471.)
+
+A court of appeal may order any case on appeal to a superior court in its district transferred to it for hearing and decision as provided by rules of the Judicial Council when the superior court certifies, or the court of appeal determines, that such transfer appears necessary to secure uniformity of decision or to settle important questions of law.
+
+A court to which any such case is transferred shall have similar power to review any matter and make orders and judgments as the appellate division of the superior court by statute would have in such case, except as otherwise expressly provided.
+
+<p class="history">Amended by Stats. 1998, Ch. 931, Sec. 427.   Effective September 28, 1998.</p>
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
+
+[FGC 13003]: ../../FGC/division-10/chapter-1.md#sec-13003
+[GOV 13965]: ../../GOV/title-2/division-3/part-4.md#sec-13965
+[GOV 53679]: ../../GOV/title-5/division-2/part-1/chapter-4.md#sec-53679
+[GOV 68090.8]: ../../GOV/title-8/chapter-1.md#sec-68090.8
+[GOV 68090.8(b)]: ../../GOV/title-8/chapter-1.md#sec-68090.8-b
+[GOV 68514(a)]: ../../GOV/title-8/chapter-2.md#sec-68514-a
+[GOV 68645.2]: ../../GOV/title-8/chapter-2.md#sec-68645.2
+[GOV 69844]: ../../GOV/title-8/chapter-5.md#sec-69844
+[GOV 69845]: ../../GOV/title-8/chapter-5.md#sec-69845
+[GOV 71380]: ../../GOV/title-8/chapter-6.md#sec-71380
+[GOV 76000]: ../../GOV/title-8/chapter-12.md#sec-76000
+[GOV 76000.5]: ../../GOV/title-8/chapter-12.md#sec-76000.5
+[GOV 77004]: ../../GOV/title-8/chapter-13.md#sec-77004
+[GOV 77009]: ../../GOV/title-8/chapter-13.md#sec-77009
+[GOV 77201.3(a)(2)]: ../../GOV/title-8/chapter-13.md#sec-77201.3-a-2
+[GOV 77202.5]: ../../GOV/title-8/chapter-13.md#sec-77202.5
+[HSC 11366.7]: ../../HSC/division-10/chapter-6.md#sec-11366.7
+[HSC 11502]: ../../HSC/division-10/chapter-9.md#sec-11502
+[HSC 11802]: ../../HSC/division-10.5/part-2.md#sec-11802
+[HSC 11812(b)]: ../../HSC/division-10.5/part-2.md#sec-11812-b
+[HSC 11818.5(a)]: ../../HSC/division-10.5/part-2.md#sec-11818.5-a
+[HSC 13002]: ../../HSC/division-12/part-1.md#sec-13002
+[PEN 1192.7(c)]: title-8.md#sec-1192.7-c
+[PEN 1202.4]: title-8.md#sec-1202.4
+[PEN 1203.1]: title-8.md#sec-1203.1
+[PEN 1203.1d]: title-8.md#sec-1203.1d
+[PEN 1203.1d(b)]: title-8.md#sec-1203.1d-b
+[PEN 1203.1d(e)]: title-8.md#sec-1203.1d-e
+[PEN 1214.1]: title-8.md#sec-1214.1
+[PEN 1214.1(e)]: title-8.md#sec-1214.1-e
+[PEN 1238(a)]: title-9.md#sec-1238-a
+[PEN 1269b]: title-10.md#sec-1269b
+[PEN 1269b(c)]: title-10.md#sec-1269b-c
+[PEN 1391]: title-10.md#sec-1391
+[PEN 1392]: title-10.md#sec-1392
+[PEN 1424]: title-10.md#sec-1424
+[PEN 1463]: #sec-1463
+[PEN 1463(i)]: #sec-1463-i
+[PEN 1463.001]: #sec-1463.001
+[PEN 1463.002]: #sec-1463.002
+[PEN 1463.007]: #sec-1463.007
+[PEN 1463.010]: #sec-1463.010
+[PEN 1463.010(b)]: #sec-1463.010-b
+[PEN 1463.16]: #sec-1463.16
+[PEN 1463.18]: #sec-1463.18
+[PEN 1463.28]: #sec-1463.28
+[PEN 1464]: #sec-1464
+[PEN 1464(a)]: #sec-1464-a
+[PEN 1464.8]: #sec-1464.8
+[PEN 1465.5]: #sec-1465.5
+[PEN 1465.7]: #sec-1465.7
+[PEN 243(e)(1)]: ../part-1/title-8.md#sec-243-e-1
+[PEN 261]: ../part-1/title-9.md#sec-261
+[PEN 273.5]: ../part-1/title-9.md#sec-273.5
+[PEN 290]: ../part-1/title-9.md#sec-290
+[PEN 374.3]: ../part-1/title-10.md#sec-374.3
+[PEN 667.5(c)]: ../part-1/title-16.md#sec-667.5-c
+[PEN 853.7]: title-3.md#sec-853.7
+[PEN 859b]: title-3.md#sec-859b
+[PRC 5091.15]: ../../PRC/division-5/chapter-1.27.md#sec-5091.15
+[PUC 130000]: ../../PUC/division-12/chapter-1.md#sec-130000
+[RTC 19280]: ../../RTC/division-2/part-10.2/chapter-5.md#sec-19280
+[VEH 14601]: ../../VEH/division-6/chapter-4.md#sec-14601
+[VEH 16028]: ../../VEH/division-7/chapter-1.md#sec-16028
+[VEH 21655.5]: ../../VEH/division-11/chapter-3.md#sec-21655.5
+[VEH 21655.6]: ../../VEH/division-11/chapter-3.md#sec-21655.6
+[VEH 22450]: ../../VEH/division-11/chapter-8.md#sec-22450
+[VEH 22507.8]: ../../VEH/division-11/chapter-9.md#sec-22507.8
+[VEH 22522]: ../../VEH/division-11/chapter-9.md#sec-22522
+[VEH 22526(c)]: ../../VEH/division-11/chapter-9.md#sec-22526-c
+[VEH 23103]: ../../VEH/division-11/chapter-12.md#sec-23103
+[VEH 23113(a)]: ../../VEH/division-11/chapter-12.md#sec-23113-a
+[VEH 23152]: ../../VEH/division-11/chapter-12.md#sec-23152
+[VEH 23645]: ../../VEH/division-11.5/chapter-4.md#sec-23645
+[VEH 2814.1]: ../../VEH/division-2/chapter-4.md#sec-2814.1
+[VEH 40200]: ../../VEH/division-17/chapter-1.md#sec-40200
+[VEH 40203.5]: ../../VEH/division-17/chapter-1.md#sec-40203.5
+[VEH 40220]: ../../VEH/division-17/chapter-1.md#sec-40220
+[VEH 40310]: ../../VEH/division-17/chapter-2.md#sec-40310
+[VEH 42001.13]: ../../VEH/division-18/chapter-1.md#sec-42001.13
+[VEH 42001.2(b)]: ../../VEH/division-18/chapter-1.md#sec-42001.2-b
+[VEH 42001.5]: ../../VEH/division-18/chapter-1.md#sec-42001.5
+[VEH 42007]: ../../VEH/division-18/chapter-1.md#sec-42007
+[VEH 42007(a)]: ../../VEH/division-18/chapter-1.md#sec-42007-a
+[VEH 4461]: ../../VEH/division-3/chapter-1.md#sec-4461
+[VEH 4463]: ../../VEH/division-3/chapter-1.md#sec-4463
+[WIC 257]: ../../WIC/division-2/part-1/chapter-2/article-4.md#sec-257
+[WIC 9545]: ../../WIC/division-8.5/chapter-7.5.md#sec-9545

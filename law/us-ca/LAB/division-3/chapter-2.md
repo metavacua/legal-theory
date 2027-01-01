@@ -27,7 +27,7 @@ The contract of employment is a contract by which one, who is called the employe
 
 ### [2750.5.](../../../../src/law/us-ca/LAB/2750.5.xml "LAB2750.5.1979605") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2750.5.)
 
-There is a rebuttable presumption affecting the burden of proof that a worker performing services for which a license is required pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, or who is performing such services for a person who is required to obtain such a license is an employee rather than an independent contractor. Proof of independent contractor status includes satisfactory proof of these factors:
+There is a rebuttable presumption affecting the burden of proof that a worker performing services for which a license is required pursuant to Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code, or who is performing such services for a person who is required to obtain such a license is an employee rather than an independent contractor. Proof of independent contractor status includes satisfactory proof of these factors:
 
 <a id="sec-2750.5-a"></a>(a) That the individual has the right to control and discretion as to the manner of performance of the contract for services in that the result of the work and not the means by which it is accomplished is the primary factor bargained for.
 
@@ -35,7 +35,7 @@ There is a rebuttable presumption affecting the burden of proof that a worker pe
 
 <a id="sec-2750.5-c"></a>(c) That the individual’s independent contractor status is bona fide and not a subterfuge to avoid employee status. A bona fide independent contractor status is further evidenced by the presence of cumulative factors such as substantial investment other than personal services in the business, holding out to be in business for oneself, bargaining for a contract to complete a specific project for compensation by project rather than by time, control over the time and place the work is performed, supplying the tools or instrumentalities used in the work other than tools and instrumentalities normally and customarily provided by employees, hiring employees, performing work that is not ordinarily in the course of the principal’s work, performing work that requires a particular skill, holding a license pursuant to the Business and Professions Code, the intent by the parties that the work relationship is of an independent contractor status, or that the relationship is not severable or terminable at will by the principal but gives rise to an action for breach of contract.
 
-In addition to the factors contained in subdivisions (a), (b), and (c), any person performing any function or activity for which a license is required pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code shall hold a valid contractors’ license as a condition of having independent contractor status.
+In addition to the factors contained in subdivisions (a), (b), and (c), any person performing any function or activity for which a license is required pursuant to Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code shall hold a valid contractors’ license as a condition of having independent contractor status.
 
 For purposes of workers’ compensation law, this presumption is a supplement to the existing statutory definitions of employee and independent contractor, and is not intended to lessen the coverage of employees under Division 4 and Division 5.
 
@@ -45,7 +45,7 @@ For purposes of workers’ compensation law, this presumption is a supplement to
 
 ### [2750.6.](../../../../src/law/us-ca/LAB/2750.6.xml "LAB2750.6.19847831") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2750.6.)
 
-There is a rebuttable presumption affecting the burden of proof that a physician and surgeon, licensed pursuant to Division 2 (commencing with Section 500) of the Business and Professions Code, who enters into a contract for the performance of health services on behalf of a licensed primary care clinic, as defined in paragraph (1) of subdivision (a) of Section 1204 of the Health and Safety Code, is an independent contractor rather than an employee. Nothing in this section shall authorize the employment of a physician and surgeon to provide professional services when the employment would violate any other provision of law.
+There is a rebuttable presumption affecting the burden of proof that a physician and surgeon, licensed pursuant to Division 2 (commencing with [Section 500][BPC 500]) of the Business and Professions Code, who enters into a contract for the performance of health services on behalf of a licensed primary care clinic, as defined in [paragraph (1) of subdivision (a) of Section 1204][HSC 1204(a)(1)] of the Health and Safety Code, is an independent contractor rather than an employee. Nothing in this section shall authorize the employment of a physician and surgeon to provide professional services when the employment would violate any other provision of law.
 
 <p class="history">Added by Stats. 1984, Ch. 783, Sec. 1.</p>
 
@@ -65,13 +65,13 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2750.8-b-3-A"></a>(A) A civil lawsuit that was filed on or before December 31, 2015, pending against it in a state or federal court that alleges or involves a misclassification of a commercial driver.
 
-<a id="sec-2750.8-b-3-B"></a>(B) A penalty assessed by the department pursuant to Section 1128 of the Unemployment Insurance Code that is final imposition of that penalty.
+<a id="sec-2750.8-b-3-B"></a>(B) A penalty assessed by the department pursuant to [Section 1128][UIC 1128] of the Unemployment Insurance Code that is final imposition of that penalty.
 
-<a id="sec-2750.8-b-4"></a>(4) “Motor carrier” means a registered owner, lessee, licensee, or bailee of a commercial motor vehicle, as set forth in subdivision (b) of Section 15210 of the Vehicle Code, that operates or directs the operation of a commercial motor vehicle on a for-hire or not-for-hire basis to perform port drayage services.
+<a id="sec-2750.8-b-4"></a>(4) “Motor carrier” means a registered owner, lessee, licensee, or bailee of a commercial motor vehicle, as set forth in [subdivision (b) of Section 15210][VEH 15210(b)] of the Vehicle Code, that operates or directs the operation of a commercial motor vehicle on a for-hire or not-for-hire basis to perform port drayage services.
 
 <a id="sec-2750.8-b-5"></a>(5) “Port” means any sea or river port located in this state.
 
-<a id="sec-2750.8-b-6"></a>(6) “Program” means the Motor Carrier Employer Amnesty Program established by this section and as provided by Article 8.6 (commencing with Section 1160) of Chapter 4 of Part 1 of Division 1 of the Unemployment Insurance Code.
+<a id="sec-2750.8-b-6"></a>(6) “Program” means the Motor Carrier Employer Amnesty Program established by this section and as provided by Article 8.6 (commencing with [Section 1160][UIC 1160]) of Chapter 4 of Part 1 of Division 1 of the Unemployment Insurance Code.
 
 <a id="sec-2750.8-c"></a><a id="sec-2750.8-c-1"></a>(c) (1) A motor carrier shall only apply to participate in the program by doing all of the following:
 
@@ -121,11 +121,11 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2750.8-k"></a><a id="sec-2750.8-k-1"></a>(k) (1) Notwithstanding any other law and pursuant to the program, an eligible motor carrier that executed and performed its obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any civil or statutory penalties, including, but not limited to, remedies available under [subdivision (e) of Section 226][LAB 226(e)], that might have become due and payable for the time period covered by the settlement agreement, except for the following penalties:
 
-<a id="sec-2750.8-k-1-A"></a>(A) A penalty charged under Section 1128 of the Unemployment Insurance Code that is final on the date of the settlement agreement is executed, unless the penalty is reversed by the California Unemployment Insurance Appeals Board.
+<a id="sec-2750.8-k-1-A"></a>(A) A penalty charged under [Section 1128][UIC 1128] of the Unemployment Insurance Code that is final on the date of the settlement agreement is executed, unless the penalty is reversed by the California Unemployment Insurance Appeals Board.
 
 <a id="sec-2750.8-k-1-B"></a>(B) A penalty for an amount an eligible motor carrier admitted was based on fraud or made with the intent to evade the reporting requirements set forth in this division or authorized regulations.
 
-<a id="sec-2750.8-k-1-C"></a>(C) A penalty based on a violation of this division or Division 6 (commencing with Section 13000) of the Unemployment Insurance Code and either of the following:
+<a id="sec-2750.8-k-1-C"></a>(C) A penalty based on a violation of this division or Division 6 (commencing with [Section 13000][UIC 13000]) of the Unemployment Insurance Code and either of the following:
 
 <a id="sec-2750.8-k-1-C-i"></a>(i) The eligible motor carrier was on notice of a criminal investigation due to a complaint having been filed or by written notice having been mailed to the eligible motor carrier informing the motor carrier that it is under criminal investigation.
 
@@ -133,11 +133,11 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2750.8-k-2"></a><a id="sec-2750.8-k-2-A"></a>(2) (A) Notwithstanding any other law and pursuant to the program, an eligible motor carrier that executed and performed its obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any unpaid penalties, and interest owed on unpaid penalties, on or before the date the settlement agreement was executed, pursuant to Sections 1112.5, 1126, and 1127 of the Unemployment Insurance Code for the tax reporting periods for which the settlement agreement is applicable, that are owed as a result of the nonpayment of tax liabilities due to the misclassification of one or more commercial drivers as independent contractors and the reclassification of these commercial drivers as employees, except that penalties, and interest owed on penalties, established as a result of an assessment issued by the department before the date the settlement agreement was executed shall not be waived pursuant to the program.
 
-<a id="sec-2750.8-k-2-B"></a>(B) For purposes of paragraph (1), state personal income taxes required to be withheld by Section 13020 of the Unemployment Insurance Code and owed by the motor carrier pursuant to Section 13070 of the Unemployment Insurance Code shall not be collected, if the eligible motor carrier issued an information return pursuant to Section 6041A of the Internal Revenue Code reporting payment or if the commercial driver certifies that the state personal tax has been paid or that he or she has reported to the Franchise Tax Board the payment against which the state personal income tax would have been imposed.
+<a id="sec-2750.8-k-2-B"></a>(B) For purposes of paragraph (1), state personal income taxes required to be withheld by [Section 13020][UIC 13020] of the Unemployment Insurance Code and owed by the motor carrier pursuant to [Section 13070][UIC 13070] of the Unemployment Insurance Code shall not be collected, if the eligible motor carrier issued an information return pursuant to Section 6041A of the Internal Revenue Code reporting payment or if the commercial driver certifies that the state personal tax has been paid or that he or she has reported to the Franchise Tax Board the payment against which the state personal income tax would have been imposed.
 
 <a id="sec-2750.8-k-3"></a>(3) A refund or credit for any penalty or interest paid prior to the date an eligible motor carrier applied to participate in the program shall not be granted.
 
-<a id="sec-2750.8-k-4"></a>(4) Except for violations described in Section 2119 of the Unemployment Insurance Code, the department shall not bring a criminal action for failing to report tax liabilities against an eligible motor carrier that executed and performed its obligations pursuant to a settlement agreement for the tax reporting periods subject to the settlement agreement.
+<a id="sec-2750.8-k-4"></a>(4) Except for violations described in [Section 2119][UIC 2119] of the Unemployment Insurance Code, the department shall not bring a criminal action for failing to report tax liabilities against an eligible motor carrier that executed and performed its obligations pursuant to a settlement agreement for the tax reporting periods subject to the settlement agreement.
 
 <a id="sec-2750.8-l"></a>(l) The statute of limitations on any claim or liability that might have been asserted against a motor carrier based on the motor carrier having misclassified a commercial driver as an independent contractor shall be tolled from the date a motor carrier applies for participation in the program through the date the Labor Commissioner either denies the motor carrier participation in the program or the motor carrier, as an eligible motor carrier, has failed to perform an obligation under the settlement agreement, whichever is later.
 
@@ -177,7 +177,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2750.9-b-1-B-ii"></a>(ii) The furnishing of tangible personal property under what is otherwise a construction contract if the person furnishing the property is not responsible under the construction contract for the final affixation or installation of the property furnished.
 
-<a id="sec-2750.9-b-2"></a>(2) “Construction contractor” means a person who agrees to perform and does perform a construction contract. Construction contractor includes subcontractors and specialty contractors and those engaged in building trades, including carpentry, bricklaying, cement work, steel work, plastering, drywall installation, sheet metal work, roofing, tile and terrazzo work, electrical work, plumbing, heating, air-conditioning, elevator installation and construction, painting, and persons installing floor coverings, including linoleum, floor tile, and wall-to-wall carpeting, by permanently affixing those coverings to a floor. Construction contractor includes any person required to be licensed under the Contractors’ State License Law (Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code) and any person contracting with the federal government to perform a construction contract.
+<a id="sec-2750.9-b-2"></a>(2) “Construction contractor” means a person who agrees to perform and does perform a construction contract. Construction contractor includes subcontractors and specialty contractors and those engaged in building trades, including carpentry, bricklaying, cement work, steel work, plastering, drywall installation, sheet metal work, roofing, tile and terrazzo work, electrical work, plumbing, heating, air-conditioning, elevator installation and construction, painting, and persons installing floor coverings, including linoleum, floor tile, and wall-to-wall carpeting, by permanently affixing those coverings to a floor. Construction contractor includes any person required to be licensed under the Contractors’ State License Law (Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code) and any person contracting with the federal government to perform a construction contract.
 
 <a id="sec-2750.9-b-3"></a>(3) “Construction driver” means a person who operates a motor vehicle to perform construction work on behalf of a construction contractor, utilizing a vehicle owned by the driver or a vehicle supplied by the construction contractor.
 
@@ -187,7 +187,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2750.9-b-5-A"></a>(A) A civil lawsuit that was filed on or before December 31, 2025, pending against it in a state or federal court that alleges or involves a misclassification of a construction driver.
 
-<a id="sec-2750.9-b-5-B"></a>(B) A penalty assessed by the department pursuant to Section 1128 of the Unemployment Insurance Code that is final imposition of that penalty.
+<a id="sec-2750.9-b-5-B"></a>(B) A penalty assessed by the department pursuant to [Section 1128][UIC 1128] of the Unemployment Insurance Code that is final imposition of that penalty.
 
 <a id="sec-2750.9-b-6"></a>(6) “Program” means the Construction Trucking Employer Amnesty Program established by this section.
 
@@ -219,7 +219,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2750.9-f"></a>(f) A settlement agreement executed or approved by the Labor Commissioner involving an eligible construction contractor pursuant to the program shall require an eligible construction contractor to do all of the following:
 
-<a id="sec-2750.9-f-1"></a>(1) Pay all wages, benefits, and taxes owed, if any, to or in relation to all of its construction drivers reclassified from independent contractors to employees for the period of time from the first date of misclassification to the date the settlement agreement is executed, but not exceeding the applicable statute of limitations. The settlement shall include interest on unpaid taxes at the adjusted annual rate and by the method established pursuant to Section 19521 of the Revenue and Taxation Code and interest for unpaid wages at the rate of interest specified in subdivision (b) of Section 3289 of the Civil Code.
+<a id="sec-2750.9-f-1"></a>(1) Pay all wages, benefits, and taxes owed, if any, to or in relation to all of its construction drivers reclassified from independent contractors to employees for the period of time from the first date of misclassification to the date the settlement agreement is executed, but not exceeding the applicable statute of limitations. The settlement shall include interest on unpaid taxes at the adjusted annual rate and by the method established pursuant to [Section 19521][RTC 19521] of the Revenue and Taxation Code and interest for unpaid wages at the rate of interest specified in [subdivision (b) of Section 3289][CIV 3289(b)] of the Civil Code.
 
 <a id="sec-2750.9-f-2"></a>(2) Maintain any converted construction driver positions as employee positions.
 
@@ -235,17 +235,17 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2750.9-g"></a>(g) A settlement agreement may require an eligible construction contractor to pay the reasonable, actual costs of the Labor Commissioner and the department for their respective review, approval, and compliance monitoring of the settlement agreement. The costs shall be deposited into the Labor Enforcement and Compliance Fund. The portion of the costs attributable to the department shall be transferred to the department upon appropriation by the Legislature.
 
-<a id="sec-2750.9-h"></a>(h) The settlement agreement may include provisions for an eligible construction contractor to make installment payments of amounts due pursuant to paragraphs (1) and (6) of subdivision (f) in lieu of a full payment. The period of installment payments shall not exceed 24 months from the date the settlement agreement is signed. An installment payment agreement shall be included within the settlement agreement and charge interest on the outstanding amounts due for unpaid taxes at the adjusted annual rate and by the method established pursuant to Section 19521 of the Revenue and Taxation Code and due for unpaid wages at the rate of interest specified in subdivision (b) of Section 3289 of the Civil Code. Interest on amounts due shall be charged from the day after the date the settlement agreement is executed, which will be the new date of delinquency, until paid. The settlement agreement shall contain a provision that if a construction contractor fails, without good cause, to fully comply with terms of the settlement agreement authorizing installment payments, the settlement agreement shall be null and void and the total amount of tax, interest, and penalties for the time period covered by the settlement agreement shall be immediately due and payable.
+<a id="sec-2750.9-h"></a>(h) The settlement agreement may include provisions for an eligible construction contractor to make installment payments of amounts due pursuant to paragraphs (1) and (6) of subdivision (f) in lieu of a full payment. The period of installment payments shall not exceed 24 months from the date the settlement agreement is signed. An installment payment agreement shall be included within the settlement agreement and charge interest on the outstanding amounts due for unpaid taxes at the adjusted annual rate and by the method established pursuant to [Section 19521][RTC 19521] of the Revenue and Taxation Code and due for unpaid wages at the rate of interest specified in [subdivision (b) of Section 3289][CIV 3289(b)] of the Civil Code. Interest on amounts due shall be charged from the day after the date the settlement agreement is executed, which will be the new date of delinquency, until paid. The settlement agreement shall contain a provision that if a construction contractor fails, without good cause, to fully comply with terms of the settlement agreement authorizing installment payments, the settlement agreement shall be null and void and the total amount of tax, interest, and penalties for the time period covered by the settlement agreement shall be immediately due and payable.
 
 <a id="sec-2750.9-i"></a>(i) The Labor Commissioner and the department may share any information necessary to carry out the program. Sharing information pursuant to this subdivision shall not constitute a waiver of any applicable confidentiality requirements and the party receiving the information shall be subject to any existing confidentiality requirements for that information.
 
 <a id="sec-2750.9-j"></a><a id="sec-2750.9-j-1"></a>(j) (1)<span>&#x2002;</span>Notwithstanding any other law and pursuant to the program, an eligible construction contractor that executed and performed its obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any civil or statutory penalties under this code or the Unemployment Insurance Code resulting from the misclassification of employees, including, but not limited to, remedies available under subdivision (e) of Section 226, that might have become due and payable for the time period covered by the settlement agreement, except for the following penalties:
 
-<a id="sec-2750.9-j-1-A"></a>(A) A penalty assessed by the department under Section 1128 of the Unemployment Insurance Code that is final on the date of the settlement agreement is executed, unless the penalty is reversed by the California Unemployment Insurance Appeals Board.
+<a id="sec-2750.9-j-1-A"></a>(A) A penalty assessed by the department under [Section 1128][UIC 1128] of the Unemployment Insurance Code that is final on the date of the settlement agreement is executed, unless the penalty is reversed by the California Unemployment Insurance Appeals Board.
 
-<a id="sec-2750.9-j-1-B"></a>(B) A penalty for an amount an eligible construction contractor admitted was based on fraud or made with the intent to evade the reporting requirements set forth in this division, Division 1 (commencing with Section 100) of the Unemployment Insurance Code, or authorized regulations.
+<a id="sec-2750.9-j-1-B"></a>(B) A penalty for an amount an eligible construction contractor admitted was based on fraud or made with the intent to evade the reporting requirements set forth in this division, Division 1 (commencing with [Section 100][UIC 100]) of the Unemployment Insurance Code, or authorized regulations.
 
-<a id="sec-2750.9-j-1-C"></a>(C) A penalty based on a violation of this division or Division 6 (commencing with Section 13000) of the Unemployment Insurance Code and either of the following:
+<a id="sec-2750.9-j-1-C"></a>(C) A penalty based on a violation of this division or Division 6 (commencing with [Section 13000][UIC 13000]) of the Unemployment Insurance Code and either of the following:
 
 <a id="sec-2750.9-j-1-C-i"></a>(i) The eligible construction contractor was on notice of a criminal investigation due to a complaint having been filed or by written notice having been mailed to the eligible construction contractor informing the construction contractor that they are under criminal investigation.
 
@@ -253,11 +253,11 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2750.9-j-2"></a><a id="sec-2750.9-j-2-A"></a>(2) (A)<span>&#x2002;</span>Notwithstanding any other law and pursuant to the program, an eligible construction contractor that executed and performed their obligations pursuant to a settlement agreement shall not be liable, and the Labor Commissioner or the department shall not enforce, any unpaid penalties or interest owed on unpaid penalties for which an eligible construction contractor may have been liable but that were not yet assessed by the department or by a court of competent jurisdiction on or before the date the settlement agreement was executed, pursuant to Sections 1112, 1112.5, 1126, and 1127 of the Unemployment Insurance Code for the tax reporting periods for which the settlement agreement is applicable, that may be owed as a result of the nonpayment of tax liabilities due to the misclassification of one or more construction drivers as independent contractors and the reclassification of these construction drivers as employees. Any penalties, and interest owed on penalties, established as a result of an assessment issued by the department or by a court of competent jurisdiction before the date the settlement agreement was executed shall not be waived pursuant to the program.
 
-<a id="sec-2750.9-j-2-B"></a>(B) For purposes of paragraph (1), state personal income taxes required to be withheld by Section 13020 of the Unemployment Insurance Code and owed by the construction contractor pursuant to Section 13070 of the Unemployment Insurance Code shall not be collected, if the eligible construction contractor issued an information return pursuant to Section 6041A of the Internal Revenue Code reporting payment or if the construction driver certifies that the state personal income tax has been paid or that the construction driver has reported to the Franchise Tax Board the payment against which the state personal income tax would have been imposed.
+<a id="sec-2750.9-j-2-B"></a>(B) For purposes of paragraph (1), state personal income taxes required to be withheld by [Section 13020][UIC 13020] of the Unemployment Insurance Code and owed by the construction contractor pursuant to [Section 13070][UIC 13070] of the Unemployment Insurance Code shall not be collected, if the eligible construction contractor issued an information return pursuant to Section 6041A of the Internal Revenue Code reporting payment or if the construction driver certifies that the state personal income tax has been paid or that the construction driver has reported to the Franchise Tax Board the payment against which the state personal income tax would have been imposed.
 
 <a id="sec-2750.9-j-3"></a>(3) A refund or credit for any penalty or interest paid prior to the date an eligible construction contractor applied to participate in the program shall not be granted.
 
-<a id="sec-2750.9-j-4"></a>(4) Except for violations described in Section 2119 of the Unemployment Insurance Code, the department shall not bring a criminal action for failing to report tax liabilities against an eligible construction contractor that executed and performed their obligations pursuant to a settlement agreement for the tax reporting periods subject to the settlement agreement.
+<a id="sec-2750.9-j-4"></a>(4) Except for violations described in [Section 2119][UIC 2119] of the Unemployment Insurance Code, the department shall not bring a criminal action for failing to report tax liabilities against an eligible construction contractor that executed and performed their obligations pursuant to a settlement agreement for the tax reporting periods subject to the settlement agreement.
 
 <a id="sec-2750.9-k"></a>(k) The statute of limitations on any claim or liability that might have been asserted against a construction contractor based on the construction contractor having misclassified a construction driver as an independent contractor shall be tolled from the date a construction contractor applies for participation in the program through the date the Labor Commissioner either denies the construction contractor participation in the program or the construction contractor, as an eligible construction contractor, has failed to perform an obligation under the settlement agreement, whichever is later.
 
@@ -323,7 +323,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2754-a-3"></a>(3) “Professional sports team” means a team at either a minor or major league level in the sport of baseball, basketball, football, ice hockey, or soccer.
 
-<a id="sec-2754-b"></a>(b) Notwithstanding any other law, for purposes of all of the provisions of state law that govern employment, including this code, the Unemployment Insurance Code, and the California Fair Employment and Housing Act (Part 2.8 (commencing with Section 12900) of Division 3 of Title 2 of the Government Code), a cheerleader who is utilized by a California-based professional sports team directly or through a labor contractor during its exhibitions, events, or games, shall be deemed to be an employee.
+<a id="sec-2754-b"></a>(b) Notwithstanding any other law, for purposes of all of the provisions of state law that govern employment, including this code, the Unemployment Insurance Code, and the California Fair Employment and Housing Act (Part 2.8 (commencing with [Section 12900][GOV 12900]) of Division 3 of Title 2 of the Government Code), a cheerleader who is utilized by a California-based professional sports team directly or through a labor contractor during its exhibitions, events, or games, shall be deemed to be an employee.
 
 <a id="sec-2754-c"></a>(c) The professional sports team shall ensure that the cheerleader is classified as an employee.
 
@@ -333,7 +333,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 ### [2755.](../../../../src/law/us-ca/LAB/2755.xml "LAB2755.202169617") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2755.)
 
-<a id="sec-2755-a"></a>(a) For purposes of implementing Section 12316.1 of the Welfare and Institutions Code, the state, counties, and public authorities are not the employer or joint employer of any In-Home Supportive Services provider, except as explicitly set forth under state law.
+<a id="sec-2755-a"></a>(a) For purposes of implementing [Section 12316.1][WIC 12316.1] of the Welfare and Institutions Code, the state, counties, and public authorities are not the employer or joint employer of any In-Home Supportive Services provider, except as explicitly set forth under state law.
 
 <a id="sec-2755-b"></a>(b) It is the intent of the Legislature that, to the extent allowable under state and federal law, the Career Pathways Program shall be a separate and voluntary benefit and shall not produce an adverse effect to recipients or providers.
 
@@ -409,7 +409,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2776-a-11"></a>(11) Consistent with the nature of the work, the business service provider can set its own hours and location of work.
 
-<a id="sec-2776-a-12"></a>(12) The business service provider is not performing the type of work for which a license from the Contractors’ State License Board is required, pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code.
+<a id="sec-2776-a-12"></a>(12) The business service provider is not performing the type of work for which a license from the Contractors’ State License Board is required, pursuant to Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code.
 
 <a id="sec-2776-b"></a>(b) When two bona fide businesses are contracting with one another under the conditions set forth in subdivision (a), the determination of whether an individual worker who is not acting as a sole proprietor or formed as a business entity, is an employee or independent contractor of the business service provider or contracting business is governed by [Section 2775][LAB 2775].
 
@@ -433,7 +433,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2777-a-2-B"></a>(B) “Local jurisdiction” means a city, county, or city and county, including charter cities.
 
-<a id="sec-2777-a-3"></a>(3) If the work for the client requires the service provider to hold a state contractor’s license pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, the service provider has the required contractor’s license.
+<a id="sec-2777-a-3"></a>(3) If the work for the client requires the service provider to hold a state contractor’s license pursuant to Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code, the service provider has the required contractor’s license.
 
 <a id="sec-2777-a-4"></a>(4) If there is an applicable professional licensure, permit, certification, or registration administered or recognized by the state available for the type of work being performed for the client, the service provider shall certify to the referral agency that they have the appropriate professional licensure, permit, certification, or registration. The referral agency shall keep the certifications for a period of at least three years.
 
@@ -483,7 +483,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2777-b-8"></a>(8) “Consulting” means providing substantive insight, information, advice, opinions, or analysis that requires the exercise of discretion and independent judgment and is based on an individual’s knowledge or expertise of a particular subject matter or field of study.
 
-<a id="sec-2777-b-9"></a>(9) “Animal services” means services related to daytime and nighttime pet care including pet boarding under Section 122380 of the Health and Safety Code.
+<a id="sec-2777-b-9"></a>(9) “Animal services” means services related to daytime and nighttime pet care including pet boarding under [Section 122380][HSC 122380] of the Health and Safety Code.
 
 <a id="sec-2777-c"></a>(c) The determination of whether an individual worker is an employee of a service provider or whether an individual worker is an employee of a client is governed by [Section 2775][LAB 2775].
 
@@ -519,9 +519,9 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2778-b-2-C"></a>(C) Travel agent services provided by either of the following:
 
-<a id="sec-2778-b-2-C-i"></a>(i) A person regulated by the Attorney General under Article 2.6 (commencing with Section 17550) of Chapter 1 of Part 3 of Division 7 of the Business and Professions Code.
+<a id="sec-2778-b-2-C-i"></a>(i) A person regulated by the Attorney General under Article 2.6 (commencing with [Section 17550][BPC 17550]) of Chapter 1 of Part 3 of Division 7 of the Business and Professions Code.
 
-<a id="sec-2778-b-2-C-ii"></a>(ii) An individual who is a seller of travel within the meaning of subdivision (a) of Section 17550.1 of the Business and Professions Code and who is exempt from the registration under subdivision (g) of Section 17550.20 of the Business and Professions Code.
+<a id="sec-2778-b-2-C-ii"></a>(ii) An individual who is a seller of travel within the meaning of [subdivision (a) of Section 17550.1][BPC 17550.1(a)] of the Business and Professions Code and who is exempt from the registration under [subdivision (g) of Section 17550.20][BPC 17550.20(g)] of the Business and Professions Code.
 
 <a id="sec-2778-b-2-D"></a>(D) Graphic design.
 
@@ -563,29 +563,29 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2778-b-2-L-i-V"></a>(V) If the individual is performing services at the location of the hiring entity, then the individual issues a Form 1099 to the salon or business owner from which they rent their business space.
 
-<a id="sec-2778-b-2-L-ii"></a>(ii) The Employment Development Department and the Division of Labor Standards Enforcement shall report to the Legislature by June 1, 2026, in compliance with Section 9795 of the Government Code, the annual number of allegations of misclassification or other violations of this code involving licensed manicurists since January 1, 2020, including the number of investigations undertaken, the number of workers impacted, and the number and outcomes of enforcement actions initiated.
+<a id="sec-2778-b-2-L-ii"></a>(ii) The Employment Development Department and the Division of Labor Standards Enforcement shall report to the Legislature by June 1, 2026, in compliance with [Section 9795][GOV 9795] of the Government Code, the annual number of allegations of misclassification or other violations of this code involving licensed manicurists since January 1, 2020, including the number of investigations undertaken, the number of workers impacted, and the number and outcomes of enforcement actions initiated.
 
 <a id="sec-2778-b-2-L-iii"></a>(iii) This subparagraph shall become inoperative, with respect to licensed manicurists, on January 1, 2029.
 
 <a id="sec-2778-b-2-M"></a>(M) A specialized performer hired by a performing arts company or organization to teach a master class for no more than one week. “Master class” means a specialized course for limited duration that is not regularly offered by the hiring entity and is taught by an expert in a recognized field of artistic endeavor who does not work for the hiring entity to teach on a regular basis.
 
-<a id="sec-2778-b-2-N"></a>(N) Services provided by an appraiser, as defined in Part 3 (commencing with Section 11300) of Division 4 of the Business and Professions Code.
+<a id="sec-2778-b-2-N"></a>(N) Services provided by an appraiser, as defined in Part 3 (commencing with [Section 11300][BPC 11300]) of Division 4 of the Business and Professions Code.
 
-<a id="sec-2778-b-2-O"></a>(O) Registered professional foresters licensed pursuant to Article 3 (commencing with Section 750) of Chapter 2.5 of Division 1 of the Public Resources Code.
+<a id="sec-2778-b-2-O"></a>(O) Registered professional foresters licensed pursuant to Article 3 (commencing with [Section 750][PRC 750]) of Chapter 2.5 of Division 1 of the Public Resources Code.
 
 <a id="sec-2778-c"></a>(c) [Section 2775][LAB 2775] and the holding in Dynamex do not apply to the following, which are subject to the Business and Professions Code:
 
-<a id="sec-2778-c-1"></a>(1) A real estate licensee licensed by the State of California pursuant to Division 4 (commencing with Section 10000) of the Business and Professions Code, for whom the determination of employee or independent contractor status shall be governed by subdivision (b) of Section 10032 of the Business and Professions Code. If that section is not applicable, then this determination shall be governed as follows:
+<a id="sec-2778-c-1"></a>(1) A real estate licensee licensed by the State of California pursuant to Division 4 (commencing with [Section 10000][BPC 10000]) of the Business and Professions Code, for whom the determination of employee or independent contractor status shall be governed by [subdivision (b) of Section 10032][BPC 10032(b)] of the Business and Professions Code. If that section is not applicable, then this determination shall be governed as follows:
 
-<a id="sec-2778-c-1-A"></a>(A) For purposes of unemployment insurance by Section 650 of the Unemployment Insurance Code.
+<a id="sec-2778-c-1-A"></a>(A) For purposes of unemployment insurance by [Section 650][UIC 650] of the Unemployment Insurance Code.
 
 <a id="sec-2778-c-1-B"></a>(B) For purposes of workers’ compensation by [Section 3200][LAB 3200] et seq.
 
-<a id="sec-2778-c-1-C"></a>(C) For all other purposes in the Labor Code by Borello. The statutorily imposed duties of a responsible broker under Section 10015.1 of the Business and Professions Code are not factors to be considered under the Borello test.
+<a id="sec-2778-c-1-C"></a>(C) For all other purposes in the Labor Code by Borello. The statutorily imposed duties of a responsible broker under [Section 10015.1][BPC 10015.1] of the Business and Professions Code are not factors to be considered under the Borello test.
 
-<a id="sec-2778-c-2"></a>(2) A home inspector, as defined in Section 7195 of the Business and Professions Code, and subject to the provisions of Chapter 9.3 (commencing with Section 7195) of Division 3 of that code.
+<a id="sec-2778-c-2"></a>(2) A home inspector, as defined in [Section 7195][BPC 7195] of the Business and Professions Code, and subject to the provisions of Chapter 9.3 (commencing with Section 7195) of Division 3 of that code.
 
-<a id="sec-2778-c-3"></a>(3) A repossession agency licensed pursuant to Section 7500.2 of the Business and Professions Code, for whom the determination of employee or independent contractor status shall be governed by Section 7500.2 of the Business and Professions Code, if the repossession agency is free from the control and direction of the hiring person or entity in connection with the performance of the work, both under the contract for the performance of the work and in fact.
+<a id="sec-2778-c-3"></a>(3) A repossession agency licensed pursuant to [Section 7500.2][BPC 7500.2] of the Business and Professions Code, for whom the determination of employee or independent contractor status shall be governed by [Section 7500.2][BPC 7500.2] of the Business and Professions Code, if the repossession agency is free from the control and direction of the hiring person or entity in connection with the performance of the work, both under the contract for the performance of the work and in fact.
 
 <p class="history">Amended by Stats. 2025, Ch. 305, Sec. 1.   (AB 1514)   Effective January 1, 2026.</p>
 
@@ -727,7 +727,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2781-g"></a>(g) The subcontractor is customarily engaged in an independently established business of the same nature as that involved in the work performed.
 
-<a id="sec-2781-h"></a><a id="sec-2781-h-1"></a>(h) (1) Subdivision (b) shall not apply to a subcontractor providing construction trucking services for which a contractor’s license is not required by Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code, provided that all of the following criteria are satisfied:
+<a id="sec-2781-h"></a><a id="sec-2781-h-1"></a>(h) (1) Subdivision (b) shall not apply to a subcontractor providing construction trucking services for which a contractor’s license is not required by Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code, provided that all of the following criteria are satisfied:
 
 <a id="sec-2781-h-1-A"></a>(A) The subcontractor is a business entity formed as a sole proprietorship, partnership, limited liability company, limited liability partnership, or corporation.
 
@@ -773,9 +773,9 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 [Section 2775][LAB 2775] and the holding in Dynamex do not apply to the following occupations as defined in the paragraphs below, and instead, the determination of employee or independent contractor status for individuals in those occupations shall be governed by Borello:
 
-<a id="sec-2783-a"></a>(a) A person or organization that is licensed by the Department of Insurance pursuant to Chapter 5 (commencing with Section 1621), Chapter 6 (commencing with Section 1760), or Chapter 8 (commencing with Section 1831) of Part 2 of Division 1 of the Insurance Code or a person who provides underwriting inspections, premium audits, risk management, claims adjusting, third-party administration consistent with use of the term “third-party administrator,” as defined in subdivision (cc) of Section 10112.1 of Title 8 of the California Code of Regulations, or loss control work for the insurance and financial service industries.
+<a id="sec-2783-a"></a>(a) A person or organization that is licensed by the Department of Insurance pursuant to Chapter 5 (commencing with Section 1621), Chapter 6 (commencing with Section 1760), or Chapter 8 (commencing with [Section 1831][INS 1831]) of Part 2 of Division 1 of the Insurance Code or a person who provides underwriting inspections, premium audits, risk management, claims adjusting, third-party administration consistent with use of the term “third-party administrator,” as defined in subdivision (cc) of Section 10112.1 of Title 8 of the California Code of Regulations, or loss control work for the insurance and financial service industries.
 
-<a id="sec-2783-b"></a>(b) A physician and surgeon, dentist, podiatrist, psychologist, or veterinarian licensed by the State of California pursuant to Division 2 (commencing with Section 500) of the Business and Professions Code, performing professional or medical services provided to or by a health care entity, including an entity organized as a sole proprietorship, partnership, or professional corporation as defined in Section 13401 of the Corporations Code. Nothing in this subdivision shall circumvent, undermine, or restrict the rights under federal law to organize and collectively bargain.
+<a id="sec-2783-b"></a>(b) A physician and surgeon, dentist, podiatrist, psychologist, or veterinarian licensed by the State of California pursuant to Division 2 (commencing with [Section 500][BPC 500]) of the Business and Professions Code, performing professional or medical services provided to or by a health care entity, including an entity organized as a sole proprietorship, partnership, or professional corporation as defined in [Section 13401][CORP 13401] of the Corporations Code. Nothing in this subdivision shall circumvent, undermine, or restrict the rights under federal law to organize and collectively bargain.
 
 <a id="sec-2783-c"></a>(c) An individual who holds an active license from the State of California and is practicing one of the following recognized professions: lawyer, architect, landscape architect, engineer, private investigator, or accountant.
 
@@ -783,25 +783,25 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2783-d-1"></a>(1) Registered with the Securities and Exchange Commission or the Financial Industry Regulatory Authority.
 
-<a id="sec-2783-d-2"></a>(2) Licensed by the State of California under Chapter 2 (commencing with Section 25210) or Chapter 3 (commencing with Section 25230) of Division 1 of Part 3 of Title 4 of the Corporations Code.
+<a id="sec-2783-d-2"></a>(2) Licensed by the State of California under Chapter 2 (commencing with Section 25210) or Chapter 3 (commencing with [Section 25230][CORP 25230]) of Division 1 of Part 3 of Title 4 of the Corporations Code.
 
-<a id="sec-2783-e"></a>(e) A direct sales salesperson as described in Section 650 of the Unemployment Insurance Code, so long as the conditions for exclusion from employment under that section are met.
+<a id="sec-2783-e"></a>(e) A direct sales salesperson as described in [Section 650][UIC 650] of the Unemployment Insurance Code, so long as the conditions for exclusion from employment under that section are met.
 
-<a id="sec-2783-f"></a>(f) A manufactured housing salesperson, subject to all obligations under Part 2 (commencing with Section 18000) of Division 13 of the Health and Safety Code, including all regulations promulgated by the Department of Housing and Community Development relating to manufactured home salespersons and all other obligations of manufactured housing salespersons to members of the public. The statutorily imposed duties of a manufactured housing dealer under Section 18060.5 of the Health and Safety Code are not factors to be considered under the Borello test.
+<a id="sec-2783-f"></a>(f) A manufactured housing salesperson, subject to all obligations under Part 2 (commencing with [Section 18000][HSC 18000]) of Division 13 of the Health and Safety Code, including all regulations promulgated by the Department of Housing and Community Development relating to manufactured home salespersons and all other obligations of manufactured housing salespersons to members of the public. The statutorily imposed duties of a manufactured housing dealer under [Section 18060.5][HSC 18060.5] of the Health and Safety Code are not factors to be considered under the Borello test.
 
 <a id="sec-2783-g"></a>(g) A commercial fisher working on an American vessel.
 
 <a id="sec-2783-g-1"></a>(1) For the purposes of this subdivision:
 
-<a id="sec-2783-g-1-A"></a>(A) “American vessel” has the same meaning as defined in Section 125.5 of the Unemployment Insurance Code.
+<a id="sec-2783-g-1-A"></a>(A) “American vessel” has the same meaning as defined in [Section 125.5][UIC 125.5] of the Unemployment Insurance Code.
 
-<a id="sec-2783-g-1-B"></a>(B) “Commercial fisher” means a person who has a valid, unrevoked commercial fishing license issued pursuant to Article 3 (commencing with Section 7850) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code.
+<a id="sec-2783-g-1-B"></a>(B) “Commercial fisher” means a person who has a valid, unrevoked commercial fishing license issued pursuant to Article 3 (commencing with [Section 7850][FGC 7850]) of Chapter 1 of Part 3 of Division 6 of the Fish and Game Code.
 
 <a id="sec-2783-g-1-C"></a>(C) “Working on an American vessel” means the taking or the attempt to take fish, shellfish, or other fishery resources of the state by any means, and includes each individual aboard an American vessel operated for fishing purposes who participates directly or indirectly in the taking of these raw fishery products, including maintaining the vessel or equipment used aboard the vessel. However, “working on an American vessel” does not apply to anyone aboard a licensed commercial fishing vessel as a visitor or guest who does not directly or indirectly participate in the taking.
 
-<a id="sec-2783-g-2"></a>(2) For the purposes of this subdivision, a commercial fisher working on an American vessel is eligible for unemployment insurance benefits if they meet the definition of “employment” in Section 609 of the Unemployment Insurance Code and are otherwise eligible for those benefits pursuant to the provisions of the Unemployment Insurance Code.
+<a id="sec-2783-g-2"></a>(2) For the purposes of this subdivision, a commercial fisher working on an American vessel is eligible for unemployment insurance benefits if they meet the definition of “employment” in [Section 609][UIC 609] of the Unemployment Insurance Code and are otherwise eligible for those benefits pursuant to the provisions of the Unemployment Insurance Code.
 
-<a id="sec-2783-g-3"></a><a id="sec-2783-g-3-A"></a>(3) (A) Notwithstanding Section 10231.5 of the Government Code, on or before March 1, 2021, and each June 30 thereafter, the Employment Development Department shall issue an annual report to the Legislature on the use of unemployment insurance in the commercial fishing industry. This report shall include, but not be limited to, all of the following:
+<a id="sec-2783-g-3"></a><a id="sec-2783-g-3-A"></a>(3) (A) Notwithstanding [Section 10231.5][GOV 10231.5] of the Government Code, on or before March 1, 2021, and each June 30 thereafter, the Employment Development Department shall issue an annual report to the Legislature on the use of unemployment insurance in the commercial fishing industry. This report shall include, but not be limited to, all of the following:
 
 <a id="sec-2783-g-3-A-i"></a>(i) Reporting the number of commercial fishers who apply for unemployment insurance benefits.
 
@@ -811,7 +811,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2783-g-3-A-iv"></a>(iv) The number of commercial fishers who receive unemployment insurance benefits.
 
-<a id="sec-2783-g-3-B"></a>(B) The report required by this subparagraph shall be submitted in compliance with Section 9795 of the Government Code.
+<a id="sec-2783-g-3-B"></a>(B) The report required by this subparagraph shall be submitted in compliance with [Section 9795][GOV 9795] of the Government Code.
 
 <a id="sec-2783-g-4"></a>(4) This subdivision shall become inoperative on January 1, 2031, unless extended by the Legislature.
 
@@ -819,13 +819,13 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2783-h-2"></a>(2) For purposes of this subdivision:
 
-<a id="sec-2783-h-2-A"></a>(A) “Newspaper” means a newspaper of general circulation, as defined in Section 6000 or 6008 of the Government Code, and any other publication circulated to the community in general as an extension of or substitute for that newspaper’s own publication, whether that publication be designated a “shoppers’ guide,” as a zoned edition, or otherwise. “Newspaper” may also be a publication that is published in print and that may be posted in a digital format, and distributed periodically at daily, weekly, or other short intervals, for the dissemination of news of a general or local character and of a general or local interest.
+<a id="sec-2783-h-2-A"></a>(A) “Newspaper” means a newspaper of general circulation, as defined in [Section 6000][GOV 6000] or 6008 of the Government Code, and any other publication circulated to the community in general as an extension of or substitute for that newspaper’s own publication, whether that publication be designated a “shoppers’ guide,” as a zoned edition, or otherwise. “Newspaper” may also be a publication that is published in print and that may be posted in a digital format, and distributed periodically at daily, weekly, or other short intervals, for the dissemination of news of a general or local character and of a general or local interest.
 
 <a id="sec-2783-h-2-B"></a>(B) “Publisher” means the natural or corporate person that manages the newspaper’s business operations, including circulation.
 
 <a id="sec-2783-h-2-C"></a>(C) “Newspaper distributor” means a person or entity that contracts with a publisher to distribute newspapers to the community.
 
-<a id="sec-2783-h-2-D"></a>(D) “Newspaper carrier” means a person who effects physical delivery of the newspaper to the customer or reader, who is not working as an app-based driver, as defined in Chapter 10.5 (commencing with Section 7448) of Division 3 of the Business and Professions Code, during the time when the newspaper carrier is performing the newspaper delivery services.
+<a id="sec-2783-h-2-D"></a>(D) “Newspaper carrier” means a person who effects physical delivery of the newspaper to the customer or reader, who is not working as an app-based driver, as defined in Chapter 10.5 (commencing with [Section 7448][BPC 7448]) of Division 3 of the Business and Professions Code, during the time when the newspaper carrier is performing the newspaper delivery services.
 
 <a id="sec-2783-h-3"></a><a id="sec-2783-h-3-A"></a>(3) (A) On or before March 1, 2025, March 1, 2026, March 1, 2027, March 1, 2028, and March 1, 2029, every newspaper publisher or distributor that hires or directly contracts with newspaper carriers shall submit to the Labor and Workforce Development Agency, in a manner prescribed by the agency and in conformity with existing law, the following information related to their workforce for the current year:
 
@@ -837,7 +837,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 <a id="sec-2783-h-3-B"></a>(B) For the March 1, 2025, reporting date only, every newspaper publisher and distributor shall also report the number of carrier wage claims filed with the Labor Commissioner or in a court of law for the preceding three years.
 
-<a id="sec-2783-h-3-C"></a>(C) Information that is submitted shall only be disclosed in accordance with Section 7927.705 of the Government Code, relating to trade secrets or other proprietary business information.
+<a id="sec-2783-h-3-C"></a>(C) Information that is submitted shall only be disclosed in accordance with [Section 7927.705][GOV 7927.705] of the Government Code, relating to trade secrets or other proprietary business information.
 
 <a id="sec-2783-h-4"></a>(4) This subdivision shall become inoperative on January 1, 2030, unless extended by the Legislature.
 
@@ -851,7 +851,7 @@ There is a rebuttable presumption affecting the burden of proof that a physician
 
 ### [2784.](../../../../src/law/us-ca/LAB/2784.xml "LAB2784.2020382") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2784.)
 
-[Section 2775][LAB 2775] and the holding in Dynamex do not apply to the relationship between a motor club holding a certificate of authority issued pursuant to Chapter 2 (commencing with Section 12160) of Part 5 of Division 2 of the Insurance Code and an individual performing services pursuant to a contract between the motor club and a third party to provide motor club services utilizing the employees and vehicles of the third party and, instead, the determination of whether such an individual is an employee of the motor club shall be governed by Borello, if the motor club demonstrates that the third party is a separate and independent business from the motor club.
+[Section 2775][LAB 2775] and the holding in Dynamex do not apply to the relationship between a motor club holding a certificate of authority issued pursuant to Chapter 2 (commencing with [Section 12160][INS 12160]) of Part 5 of Division 2 of the Insurance Code and an individual performing services pursuant to a contract between the motor club and a third party to provide motor club services utilizing the employees and vehicles of the third party and, instead, the determination of whether such an individual is an employee of the motor club shall be governed by Borello, if the motor club demonstrates that the third party is a separate and independent business from the motor club.
 
 <p class="history">Added by Stats. 2020, Ch. 38, Sec. 2.   (AB 2257)   Effective September 4, 2020.</p>
 
@@ -913,9 +913,9 @@ For the purposes of this section: (a) “employer” includes a purchaser of ser
 
 ### [2800.2.](../../../../src/law/us-ca/LAB/2800.2.xml "LAB2800.2.20055268") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2800.2.)
 
-<a id="sec-2800.2-a"></a>(a) Any employer, employee association, or other entity otherwise providing hospital, surgical, or major medical benefits to its employees or members is solely responsible for notification of its employees or members of the conversion coverage made available pursuant to Part 6.1 (commencing with Section 12670) of Division 2 of the Insurance Code or Section 1373.6 of the Health and Safety Code.
+<a id="sec-2800.2-a"></a>(a) Any employer, employee association, or other entity otherwise providing hospital, surgical, or major medical benefits to its employees or members is solely responsible for notification of its employees or members of the conversion coverage made available pursuant to Part 6.1 (commencing with [Section 12670][INS 12670]) of Division 2 of the Insurance Code or [Section 1373.6][HSC 1373.6] of the Health and Safety Code.
 
-<a id="sec-2800.2-b"></a>(b) Any employer, employee association, or other entity, whether private or public, that provides hospital, medical, or surgical expense coverage that a former employee may continue under Section 4980B of Title 26 of the United States Code, Section 1161 et seq. of Title 29 of the United States Code, or Section 300bb of Title 42 of the United States Code, as added by the Consolidated Omnibus Budget Reconciliation Act of 1985 (Public Law 99-272), and as may be later amended (hereafter “COBRA”), shall, in conjunction with the notification required by COBRA that COBRA continuation coverage will cease and conversion coverage is available, and as a part of the notification required by subdivision (a), also notify the former employee, spouse, or former spouse of the availability of the continuation coverage under Section 1373.621 of the Health and Safety Code, and Sections 10116.5 and 11512.03 of the Insurance Code.
+<a id="sec-2800.2-b"></a>(b) Any employer, employee association, or other entity, whether private or public, that provides hospital, medical, or surgical expense coverage that a former employee may continue under Section 4980B of Title 26 of the United States Code, Section 1161 et seq. of Title 29 of the United States Code, or Section 300bb of Title 42 of the United States Code, as added by the Consolidated Omnibus Budget Reconciliation Act of 1985 (Public Law 99-272), and as may be later amended (hereafter “COBRA”), shall, in conjunction with the notification required by COBRA that COBRA continuation coverage will cease and conversion coverage is available, and as a part of the notification required by subdivision (a), also notify the former employee, spouse, or former spouse of the availability of the continuation coverage under [Section 1373.621][HSC 1373.621] of the Health and Safety Code, and Sections 10116.5 and 11512.03 of the Insurance Code.
 
 <a id="sec-2800.2-c"></a>(c) On or after July 1, 2006, notification provided to employees, members, former employees, spouses, or former spouses under subdivisions (a) and (b) shall also include the following notification:
 
@@ -927,7 +927,7 @@ For the purposes of this section: (a) “employer” includes a purchaser of ser
 
 ### [2800.3.](../../../../src/law/us-ca/LAB/2800.3.xml "LAB2800.3.198110964") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2800.3.)
 
-Any employer, other than a self-insurer, employee association or other entity otherwise providing hospital, surgical or major medical benefits to its employees or members shall also make available conversion coverage which complies with the provisions of Part 6.1 (commencing with Section 12670) of Division 2 of the Insurance Code and Section 1373.6 of the Health and Safety Code.
+Any employer, other than a self-insurer, employee association or other entity otherwise providing hospital, surgical or major medical benefits to its employees or members shall also make available conversion coverage which complies with the provisions of Part 6.1 (commencing with [Section 12670][INS 12670]) of Division 2 of the Insurance Code and [Section 1373.6][HSC 1373.6] of the Health and Safety Code.
 
 <p class="history">Added by Stats. 1981, Ch. 1096, Sec. 4.   Operative January 1, 1983, by Sec. 5 of Ch. 1096.</p>
 
@@ -977,7 +977,7 @@ No contract, or regulation, shall exempt the employer from any provisions of thi
 
 <a id="sec-2802.1-b"></a>(b) An employer, or any person acting on behalf of the employer, shall not retaliate against an applicant for employment or employee for refusing to enter into a contract or agreement that violates subdivision (a).
 
-<a id="sec-2802.1-c"></a>(c) This section shall only apply to applicants for employment and employees providing direct patient care for an employer for a “general acute care hospital,” as defined in subdivision (a) of Section 1250 of the Health and Safety Code.
+<a id="sec-2802.1-c"></a>(c) This section shall only apply to applicants for employment and employees providing direct patient care for an employer for a “general acute care hospital,” as defined in [subdivision (a) of Section 1250][HSC 1250(a)] of the Health and Safety Code.
 
 <a id="sec-2802.1-d"></a>(d) In addition to injunctive relief and any other remedies available, a court shall award, in any action brought pursuant to this section, a prevailing plaintiff reasonable attorney’s fees and costs.
 
@@ -1011,13 +1011,13 @@ When death, whether instantaneously or otherwise, results from an injury to an e
 
 ### [2803.4.](../../../../src/law/us-ca/LAB/2803.4.xml "LAB2803.4.199414716") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2803.4.)
 
-<a id="sec-2803.4-a"></a>(a) Any employer providing health benefits under the Employee Retirement Income Security Act of 1974 (29 U.S.C. Sec. 1001, et seq.) shall not provide an exception for other coverage where the other coverage is entitlement to Medi-Cal benefits under Chapter 7 (commencing with Section 14000) or Chapter 8 (commencing with Section 14200) of Part 3 of Division 9 of the Welfare and Institutions Code, or medicaid benefits under Subchapter 19 (commencing with Section 1396) of Chapter 7 of Title 42 of the United States Code. Any employer providing health benefits under the Employee Retirement Income Security Act of 1974 shall not provide an exception for the Medi-Cal or medicaid benefits.
+<a id="sec-2803.4-a"></a>(a) Any employer providing health benefits under the Employee Retirement Income Security Act of 1974 (29 U.S.C. Sec. 1001, et seq.) shall not provide an exception for other coverage where the other coverage is entitlement to Medi-Cal benefits under Chapter 7 (commencing with Section 14000) or Chapter 8 (commencing with [Section 14200][WIC 14200]) of Part 3 of Division 9 of the Welfare and Institutions Code, or medicaid benefits under Subchapter 19 (commencing with Section 1396) of Chapter 7 of Title 42 of the United States Code. Any employer providing health benefits under the Employee Retirement Income Security Act of 1974 shall not provide an exception for the Medi-Cal or medicaid benefits.
 
 <a id="sec-2803.4-b"></a>(b) Any employer providing health benefits under the Employee Retirement Income Security Act of 1974 shall not provide that the benefits payable are subject to reduction if the individual insured has entitlement to Medi-Cal or medicaid benefits.
 
-<a id="sec-2803.4-c"></a>(c) Any employer providing health benefits under the Employee Retirement Income Security Act of 1974 shall not provide an exception for enrollment for benefits because of an applicant’s entitlement to Medi-Cal benefits under Chapter 7 (commencing with Section 14000) or Chapter 8 (commencing with Section 14200) of Part 3 of Division 9 of the Welfare and Institutions Code, or medicaid benefits under Subchapter 19 (commencing with Section 1396) of Chapter 7 of Title 42 of the United States Code.
+<a id="sec-2803.4-c"></a>(c) Any employer providing health benefits under the Employee Retirement Income Security Act of 1974 shall not provide an exception for enrollment for benefits because of an applicant’s entitlement to Medi-Cal benefits under Chapter 7 (commencing with Section 14000) or Chapter 8 (commencing with [Section 14200][WIC 14200]) of Part 3 of Division 9 of the Welfare and Institutions Code, or medicaid benefits under Subchapter 19 (commencing with Section 1396) of Chapter 7 of Title 42 of the United States Code.
 
-<a id="sec-2803.4-d"></a>(d) The State Department of Health Services shall consider health benefits available under the Employee Retirement Income Security Act of 1974 in determining legal liability of any third party for medical expenses incurred by a Medi-Cal or medicaid recipient under Section 14124.90 of the Welfare and Institutions Code and Subchapter 19 (commencing with Section 1396) of Chapter 7 of Title 42 of the United States Code.
+<a id="sec-2803.4-d"></a>(d) The State Department of Health Services shall consider health benefits available under the Employee Retirement Income Security Act of 1974 in determining legal liability of any third party for medical expenses incurred by a Medi-Cal or medicaid recipient under [Section 14124.90][WIC 14124.90] of the Welfare and Institutions Code and Subchapter 19 (commencing with Section 1396) of Chapter 7 of Title 42 of the United States Code.
 
 <p class="history">Added by Stats. 1994, Ch. 147, Sec. 16.   Effective July 11, 1994.</p>
 
@@ -1025,7 +1025,7 @@ When death, whether instantaneously or otherwise, results from an injury to an e
 
 ### [2803.5.](../../../../src/law/us-ca/LAB/2803.5.xml "LAB2803.5.1996106228") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2803.5.)
 
-Any employer who offers health care coverage, including employers and insurers, shall comply with the standards set forth in Chapter 7 (commencing with Section 3750) of Part 1 of Division 9 of the Family Code and Section 14124.94 of the Welfare and Institutions Code.
+Any employer who offers health care coverage, including employers and insurers, shall comply with the standards set forth in Chapter 7 (commencing with [Section 3750][FAM 3750]) of Part 1 of Division 9 of the Family Code and [Section 14124.94][WIC 14124.94] of the Welfare and Institutions Code.
 
 <p class="history">Amended by Stats. 1996, Ch. 1062, Sec. 28.   Effective January 1, 1997.</p>
 
@@ -1053,7 +1053,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 ### [2807.](../../../../src/law/us-ca/LAB/2807.xml "LAB2807.19961023381") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2807.)
 
-<a id="sec-2807-a"></a>(a) All employers, whether private or public, shall provide notification to former employees, along with the notification required by federal law pursuant to the Consolidated Omnibus Budget Reconciliation Act of 1985 (Public Law 99-272), of the availability of continued coverage for medical, surgical, or hospital benefits, a standardized written description of the Health Insurance Premium Program established by the State Department of Health Services pursuant to Section 120835 of the Health and Safety Code and Section 14124.91 of the Welfare and Institutions Code. The employer shall utilize the standardized written description prepared by the State Department of Health Services pursuant to subdivision (b).
+<a id="sec-2807-a"></a>(a) All employers, whether private or public, shall provide notification to former employees, along with the notification required by federal law pursuant to the Consolidated Omnibus Budget Reconciliation Act of 1985 (Public Law 99-272), of the availability of continued coverage for medical, surgical, or hospital benefits, a standardized written description of the Health Insurance Premium Program established by the State Department of Health Services pursuant to [Section 120835][HSC 120835] of the Health and Safety Code and [Section 14124.91][WIC 14124.91] of the Welfare and Institutions Code. The employer shall utilize the standardized written description prepared by the State Department of Health Services pursuant to subdivision (b).
 
 <a id="sec-2807-b"></a>(b) The State Department of Health Services shall prepare and make available, on request, a standardized written description of the Health Insurance Premium Program, at cost.
 
@@ -1077,11 +1077,11 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2808.1-b"></a>(b) For purposes of this section:
 
-<a id="sec-2808.1-b-1"></a>(1) “Abortion” has the same meaning as defined in Section 123464 of the Health and Safety Code.
+<a id="sec-2808.1-b-1"></a>(1) “Abortion” has the same meaning as defined in [Section 123464][HSC 123464] of the Health and Safety Code.
 
-<a id="sec-2808.1-b-2"></a>(2) “California Reproductive Health Equity Program” means the program established pursuant to Section 127632 of the Health and Safety Code.
+<a id="sec-2808.1-b-2"></a>(2) “California Reproductive Health Equity Program” means the program established pursuant to [Section 127632][HSC 127632] of the Health and Safety Code.
 
-<a id="sec-2808.1-b-3"></a>(3) “Contraception” means the services and contraceptive methods described in paragraph (1) of subdivision (b) of Section 1367.25 of the Health and Safety Code.
+<a id="sec-2808.1-b-3"></a>(3) “Contraception” means the services and contraceptive methods described in [paragraph (1) of subdivision (b) of Section 1367.25][HSC 1367.25(b)(1)] of the Health and Safety Code.
 
 <p class="history">Added by Stats. 2022, Ch. 562, Sec. 4.   (AB 2134)   Effective January 1, 2023.</p>
 
@@ -1145,7 +1145,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2810-e-2"></a>(2) If a provision required to be contained in a contract or agreement pursuant to paragraph (7) or (9) of subdivision (d) is unknown at the time the contract or agreement is executed, the best estimate available at that time is sufficient to satisfy the requirements of subdivision (d). If an estimate is used in place of actual figures in accordance with this paragraph, the parties to the contract or agreement have a continuing duty to ascertain the information required pursuant to paragraph (7) or (9) of subdivision (d) and to reduce that information to writing in accordance with the requirements of paragraph (1) once that information becomes known.
 
-<a id="sec-2810-f"></a>(f) A person or entity who enters into a contract or agreement referred to in subdivisions (d) or (e) shall keep a copy of the written contract or agreement for a period of not less than four years following the termination of the contract or agreement. Upon the request of the Labor Commissioner, any person or entity who enters into the contract or agreement shall provide to the Labor Commissioner a copy of the provisions of the contract or agreement, and any other documentation, related to paragraphs (1) to (10), inclusive, of subdivision (d). Documents obtained pursuant to this section are exempt from disclosure under the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code).
+<a id="sec-2810-f"></a>(f) A person or entity who enters into a contract or agreement referred to in subdivisions (d) or (e) shall keep a copy of the written contract or agreement for a period of not less than four years following the termination of the contract or agreement. Upon the request of the Labor Commissioner, any person or entity who enters into the contract or agreement shall provide to the Labor Commissioner a copy of the provisions of the contract or agreement, and any other documentation, related to paragraphs (1) to (10), inclusive, of subdivision (d). Documents obtained pursuant to this section are exempt from disclosure under the California Public Records Act (Division 10 (commencing with [Section 7920.000][GOV 7920.000]) of Title 1 of the Government Code).
 
 <a id="sec-2810-g"></a><a id="sec-2810-g-1"></a>(g) (1) An employee aggrieved by a violation of subdivision (a) may file an action for damages to recover the greater of all of the employee’s actual damages or two hundred fifty dollars (\$250) per employee per violation for an initial violation and one thousand dollars (\$1,000) per employee for each subsequent violation, and, upon prevailing in an action brought pursuant to this section, may recover costs and reasonable attorney’s fees. An action under this section shall not be maintained unless it is pleaded and proved that an employee was injured as a result of a violation of a labor law or regulation in connection with the performance of the contract or agreement.
 
@@ -1189,7 +1189,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2810.3-a-3-B"></a>(B) A bona fide labor organization or apprenticeship program or hiring hall operated pursuant to a collective bargaining agreement.
 
-<a id="sec-2810.3-a-3-C"></a>(C) A motion picture payroll services company, as defined in subparagraph (A) of paragraph (4) of subdivision (f) of Section 679 of the Unemployment Insurance Code.
+<a id="sec-2810.3-a-3-C"></a>(C) A motion picture payroll services company, as defined in [subparagraph (A) of paragraph (4) of subdivision (f) of Section 679][UIC 679] of the Unemployment Insurance Code.
 
 <a id="sec-2810.3-a-3-D"></a>(D) A third party who is a party to an employee leasing arrangement, as defined by Rule 4 of Section V of the California Workers’ Compensation Experience Rating Plan-1995 (Section 2353.1 of Title 10 of the California Code of Regulations), as it read on January 1, 2014, except those arrangements described in subrule d of Rule 4 of Section V, if the employee leasing arrangement contractually obligates the client employer to assume all civil legal responsibility and civil liability under this act.
 
@@ -1235,15 +1235,15 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2810.3-p-1"></a>(1) A client employer that is not a motor carrier of property based solely on the employer’s use of a third-party motor carrier of property with interstate or intrastate operating authority to ship or receive freight.
 
-<a id="sec-2810.3-p-2"></a>(2) A client employer that is a motor carrier of property subcontracting with, or otherwise engaging, another motor carrier of property to provide transportation services using its own employees and commercial motor vehicles, as defined in Section 34601 of the Vehicle Code.
+<a id="sec-2810.3-p-2"></a>(2) A client employer that is a motor carrier of property subcontracting with, or otherwise engaging, another motor carrier of property to provide transportation services using its own employees and commercial motor vehicles, as defined in [Section 34601][VEH 34601] of the Vehicle Code.
 
-<a id="sec-2810.3-p-3"></a>(3) A client employer that is not a household mover based solely on the employer’s use of a third-party household mover permitted by the Bureau of Household Goods and Services pursuant to Chapter 3.1 (commencing with Section 19225) of Division 8 of the Business and Professions Code to move household goods.
+<a id="sec-2810.3-p-3"></a>(3) A client employer that is not a household mover based solely on the employer’s use of a third-party household mover permitted by the Bureau of Household Goods and Services pursuant to Chapter 3.1 (commencing with [Section 19225][BPC 19225]) of Division 8 of the Business and Professions Code to move household goods.
 
-<a id="sec-2810.3-p-4"></a>(4) A client employer that is a household mover permitted by the Bureau of Household Goods and Services pursuant to Chapter 3.1 (commencing with Section 19225) of Division 8 of the Business and Professions Code subcontracting with, or otherwise engaging, another permitted household mover to provide transportation of household goods using its own employees and motor vehicles, as defined in former Section 5108 of the Public Utilities Code.
+<a id="sec-2810.3-p-4"></a>(4) A client employer that is a household mover permitted by the Bureau of Household Goods and Services pursuant to Chapter 3.1 (commencing with [Section 19225][BPC 19225]) of Division 8 of the Business and Professions Code subcontracting with, or otherwise engaging, another permitted household mover to provide transportation of household goods using its own employees and motor vehicles, as defined in former Section 5108 of the Public Utilities Code.
 
-<a id="sec-2810.3-p-5"></a>(5) A client employer that is a cable operator, as defined by Section 5830 of the Public Utilities Code, a direct-to-home satellite service provider, or a telephone corporation, as defined by Section 234 of the Public Utilities Code, based upon its contracting with a company to build, install, maintain, or perform repair work utilizing the employees and vehicles of the contractor if the name of the contractor is visible on employee uniforms and vehicles.
+<a id="sec-2810.3-p-5"></a>(5) A client employer that is a cable operator, as defined by [Section 5830][PUC 5830] of the Public Utilities Code, a direct-to-home satellite service provider, or a telephone corporation, as defined by [Section 234][PUC 234] of the Public Utilities Code, based upon its contracting with a company to build, install, maintain, or perform repair work utilizing the employees and vehicles of the contractor if the name of the contractor is visible on employee uniforms and vehicles.
 
-<a id="sec-2810.3-p-6"></a>(6) A motor club holding a certificate of authority issued pursuant to Chapter 2 (commencing with Section 12160) of Part 5 of Division 2 of the Insurance Code when it contracts with third parties to provide motor club services utilizing the employees and vehicles of the third-party contractor if the name of the contractor is visible on the contractor’s vehicles.
+<a id="sec-2810.3-p-6"></a>(6) A motor club holding a certificate of authority issued pursuant to Chapter 2 (commencing with [Section 12160][INS 12160]) of Part 5 of Division 2 of the Insurance Code when it contracts with third parties to provide motor club services utilizing the employees and vehicles of the third-party contractor if the name of the contractor is visible on the contractor’s vehicles.
 
 <p class="history">Amended by Stats. 2019, Ch. 643, Sec. 1.   (SB 358)   Effective January 1, 2020.</p>
 
@@ -1271,7 +1271,7 @@ Any contract or agreement, express or implied, made by any employee to waive the
 
 <a id="sec-2810.4-a-5"></a><a id="sec-2810.4-a-5-A"></a>(5) (A) “Port drayage motor carrier” means an individual or entity that hires or engages commercial drivers in the port drayage industry.
 
-<a id="sec-2810.4-a-5-B"></a>(B) “Port drayage motor carrier” also means a registered owner, lessee, licensee, or bailee of a commercial motor vehicle, as defined in subdivision (b) of Section 15210 of the Vehicle Code, that operates or directs the operation of a commercial motor vehicle by a commercial driver on a for-hire or not-for-hire basis to perform port drayage services in the port drayage industry.
+<a id="sec-2810.4-a-5-B"></a>(B) “Port drayage motor carrier” also means a registered owner, lessee, licensee, or bailee of a commercial motor vehicle, as defined in [subdivision (b) of Section 15210][VEH 15210(b)] of the Vehicle Code, that operates or directs the operation of a commercial motor vehicle by a commercial driver on a for-hire or not-for-hire basis to perform port drayage services in the port drayage industry.
 
 <a id="sec-2810.4-a-5-C"></a>(C) “Port drayage motor carrier” also means an entity or individual who succeeds in the interest and operation of a predecessor port drayage motor carrier consistent with the provisions of [Section 2684][LAB 2684].
 
@@ -1535,7 +1535,7 @@ occurred on or after March 4, 2020, and was due to a reason related to the COVID
 
 <a id="sec-2810.8-d-5"></a>(5) In an action brought by the Labor Commissioner for enforcement of this section, the court may issue preliminary and permanent injunctive relief to vindicate the rights of employees.
 
-<a id="sec-2810.8-d-6"></a>(6) In an administrative or civil action brought under this section, the Labor Commissioner or court, as the case may be, shall award interest on all amounts due and unpaid at the rate of interest specified in subdivision (b) of Section 3289 of the Civil Code.
+<a id="sec-2810.8-d-6"></a>(6) In an administrative or civil action brought under this section, the Labor Commissioner or court, as the case may be, shall award interest on all amounts due and unpaid at the rate of interest specified in [subdivision (b) of Section 3289][CIV 3289(b)] of the Civil Code.
 
 <a id="sec-2810.8-d-7"></a>(7) The remedies, penalties, and procedures provided under this section are cumulative.
 
@@ -1663,7 +1663,7 @@ One who, for a good consideration, agrees to serve another, shall perform the se
 
 <a id="sec-2855-b"></a>(b) Notwithstanding subdivision (a):
 
-<a id="sec-2855-b-1"></a>(1) Any employee who is a party to a contract to render personal service in the production of phonorecords in which sounds are first fixed, as defined in Section 101 of Title 17 of the United States Code, may not invoke the provisions of subdivision (a) without first giving written notice to the employer in accordance with Section 1020 of the Code of Civil Procedure, specifying that the employee from and after a future date certain specified in the notice will no longer render service under the contract by reason of subdivision (a).
+<a id="sec-2855-b-1"></a>(1) Any employee who is a party to a contract to render personal service in the production of phonorecords in which sounds are first fixed, as defined in Section 101 of Title 17 of the United States Code, may not invoke the provisions of subdivision (a) without first giving written notice to the employer in accordance with [Section 1020][CCP 1020] of the Code of Civil Procedure, specifying that the employee from and after a future date certain specified in the notice will no longer render service under the contract by reason of subdivision (a).
 
 <a id="sec-2855-b-2"></a>(2) Any party to a contract described in paragraph (1) shall have the right to recover damages for a breach of the contract occurring during its term in an action commenced during or after its term, but within the applicable period prescribed by law.
 
@@ -1915,7 +1915,7 @@ No deduction from the wages of an employee on account of his coming late to work
 
 ### [2930.](../../../../src/law/us-ca/LAB/2930.xml "LAB2930.1980370") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2930.)
 
-<a id="sec-2930-a"></a>(a) Any employer who disciplines or discharges an employee on the basis of a shopping investigator’s report of the employee’s conduct, performance, or honesty performed by a person licensed pursuant to Chapter 11 (commencing with Section 7500) of Division 3 of the Business and Professions Code shall provide the employee with a copy of the investigation report prior to discharging or disciplining the employee. Where an interview occurs which might result in the termination of an employee for dishonesty, the employee shall be handed a copy of the latest investigation report on which the interview was based during the course of the interview prior to its conclusion. This section shall not be applicable if the licensee conducting the investigation is employed exclusively and regularly by one employer in connection with the affairs of only that employer and where there exists an employer-employee relationship and the entire investigation is conducted solely for such employer by such licensee.
+<a id="sec-2930-a"></a>(a) Any employer who disciplines or discharges an employee on the basis of a shopping investigator’s report of the employee’s conduct, performance, or honesty performed by a person licensed pursuant to Chapter 11 (commencing with [Section 7500][BPC 7500]) of Division 3 of the Business and Professions Code shall provide the employee with a copy of the investigation report prior to discharging or disciplining the employee. Where an interview occurs which might result in the termination of an employee for dishonesty, the employee shall be handed a copy of the latest investigation report on which the interview was based during the course of the interview prior to its conclusion. This section shall not be applicable if the licensee conducting the investigation is employed exclusively and regularly by one employer in connection with the affairs of only that employer and where there exists an employer-employee relationship and the entire investigation is conducted solely for such employer by such licensee.
 
 <a id="sec-2930-b"></a>(b) For purposes of this section, a “shopping investigator” is a person who: shops in commercial, retail, and service establishments to test integrity of sales, warehouse, stockroom, and service personnel, and evaluates sales techniques and services rendered customers; reviews an establishment’s policies and standards to ascertain employee performance requirements; buys merchandise, orders food, or utilizes services to evaluate sales technique and courtesy of employees, carries merchandise to check stand or sales counter and observes employees during sales transaction to detect irregularities in listing or calling prices, itemizing merchandise, or handling cash; or delivers purchases to an agency conducting shopping investigation service; and, following any one or more of the above activities, writes a report of investigations for each establishment visited.
 
@@ -1923,6 +1923,46 @@ No deduction from the wages of an employee on account of his coming late to work
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 10000]: ../../BPC/division-4/part-1.md#sec-10000
+[BPC 10015.1]: ../../BPC/division-4/part-1.md#sec-10015.1
+[BPC 10032(b)]: ../../BPC/division-4/part-1.md#sec-10032-b
+[BPC 11300]: ../../BPC/division-4/part-3.md#sec-11300
+[BPC 17550]: ../../BPC/division-7/part-3.md#sec-17550
+[BPC 17550.1(a)]: ../../BPC/division-7/part-3.md#sec-17550.1-a
+[BPC 17550.20(g)]: ../../BPC/division-7/part-3.md#sec-17550.20-g
+[BPC 19225]: ../../BPC/division-8/chapter-3.1.md#sec-19225
+[BPC 500]: ../../BPC/division-2/chapter-1.md#sec-500
+[BPC 7000]: ../../BPC/division-3/chapter-9.md#sec-7000
+[BPC 7195]: ../../BPC/division-3/chapter-9.3.md#sec-7195
+[BPC 7448]: ../../BPC/division-3/chapter-10.5.md#sec-7448
+[BPC 7500]: ../../BPC/division-3/chapter-11.md#sec-7500
+[BPC 7500.2]: ../../BPC/division-3/chapter-11.md#sec-7500.2
+[CCP 1020]: ../../CCP/part-2/title-14.md#sec-1020
+[CIV 3289(b)]: ../../CIV/division-4/part-1.md#sec-3289-b
+[CORP 13401]: ../../CORP/title-1/division-3.md#sec-13401
+[CORP 25230]: ../../CORP/title-4/division-1.md#sec-25230
+[FAM 3750]: ../../FAM/division-9/part-1.md#sec-3750
+[FGC 7850]: ../../FGC/division-6/part-3.md#sec-7850
+[GOV 10231.5]: ../../GOV/title-2/division-2.md#sec-10231.5
+[GOV 12900]: ../../GOV/title-2/division-3/part-2.8.md#sec-12900
+[GOV 6000]: ../../GOV/title-1/division-7/chapter-1.md#sec-6000
+[GOV 7920.000]: ../../GOV/title-1/division-10.md#sec-7920.000
+[GOV 7927.705]: ../../GOV/title-1/division-10.md#sec-7927.705
+[GOV 9795]: ../../GOV/title-2/division-2.md#sec-9795
+[HSC 1204(a)(1)]: ../../HSC/division-2/chapter-1.md#sec-1204-a-1
+[HSC 120835]: ../../HSC/division-105/part-4.md#sec-120835
+[HSC 122380]: ../../HSC/division-105/part-6.md#sec-122380
+[HSC 123464]: ../../HSC/division-106/part-2.md#sec-123464
+[HSC 1250(a)]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250-a
+[HSC 127632]: ../../HSC/division-107/part-2.md#sec-127632
+[HSC 1367.25(b)(1)]: ../../HSC/division-2/chapter-2.2/article-5.md#sec-1367.25-b-1
+[HSC 1373.6]: ../../HSC/division-2/chapter-2.2/article-5.md#sec-1373.6
+[HSC 1373.621]: ../../HSC/division-2/chapter-2.2/article-5.md#sec-1373.621
+[HSC 18000]: ../../HSC/division-13/part-2.md#sec-18000
+[HSC 18060.5]: ../../HSC/division-13/part-2.md#sec-18060.5
+[INS 12160]: ../../INS/division-2/part-5.md#sec-12160
+[INS 12670]: ../../INS/division-2/part-6.1.md#sec-12670
+[INS 1831]: ../../INS/division-1/part-2/chapter-8.md#sec-1831
 [LAB 1197.1]: ../division-2/part-4.md#sec-1197.1
 [LAB 1725.5]: ../division-2/part-7.md#sec-1725.5
 [LAB 200]: ../division-2/part-1.md#sec-200
@@ -1952,3 +1992,25 @@ No deduction from the wages of an employee on account of his coming late to work
 [LAB 98.2]: ../division-1/chapter-4.md#sec-98.2
 [LAB 98.3]: ../division-1/chapter-4.md#sec-98.3
 [LAB 98.74]: ../division-1/chapter-4.md#sec-98.74
+[PRC 750]: ../../PRC/division-1/chapter-2.5.md#sec-750
+[PUC 234]: ../../PUC/division-1/part-1/chapter-1.md#sec-234
+[PUC 5830]: ../../PUC/division-2.5/README.md#sec-5830
+[RTC 19521]: ../../RTC/division-2/part-10.2/chapter-7.md#sec-19521
+[UIC 100]: ../../UIC/division-1/part-1/chapter-1.md#sec-100
+[UIC 1128]: ../../UIC/division-1/part-1/chapter-4.md#sec-1128
+[UIC 1160]: ../../UIC/division-1/part-1/chapter-4.md#sec-1160
+[UIC 125.5]: ../../UIC/division-1/part-1/chapter-1.md#sec-125.5
+[UIC 13000]: ../../UIC/division-6/chapter-1.md#sec-13000
+[UIC 13020]: ../../UIC/division-6/chapter-2.md#sec-13020
+[UIC 13070]: ../../UIC/division-6/chapter-5.md#sec-13070
+[UIC 2119]: ../../UIC/division-1/part-1/chapter-10.md#sec-2119
+[UIC 609]: ../../UIC/division-1/part-1/chapter-3.md#sec-609
+[UIC 650]: ../../UIC/division-1/part-1/chapter-3.md#sec-650
+[UIC 679]: ../../UIC/division-1/part-1/chapter-3.md#sec-679
+[VEH 15210(b)]: ../../VEH/division-6/chapter-7.md#sec-15210-b
+[VEH 34601]: ../../VEH/division-14.85/chapter-1.md#sec-34601
+[WIC 12316.1]: ../../WIC/division-9/part-3/chapter-3.md#sec-12316.1
+[WIC 14124.90]: ../../WIC/division-9/part-3/chapter-7/article-3.5.md#sec-14124.90
+[WIC 14124.91]: ../../WIC/division-9/part-3/chapter-7/article-3.5.md#sec-14124.91
+[WIC 14124.94]: ../../WIC/division-9/part-3/chapter-7/article-3.5.md#sec-14124.94
+[WIC 14200]: ../../WIC/division-9/part-3/chapter-8.md#sec-14200

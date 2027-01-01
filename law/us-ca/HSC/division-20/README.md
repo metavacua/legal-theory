@@ -1,0 +1,70 @@
+---
+code: HSC
+source: ../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../README.md) > [Health and Safety Code](../README.md) > DIVISION 20
+
+# DIVISION 20. MISCELLANEOUS HEALTH AND SAFETY PROVISIONS \[24000. - 28002.\]
+
+<p class="history">Division 20 enacted by Stats. 1939, Ch. 60.</p>
+
+- [CHAPTER 1. Enforcement Actions \[24000. - 24000.\]](chapter-1.md)
+- [CHAPTER 1.1. Employer Duties \[24100. - 24100.\]](chapter-1.1.md)
+- [CHAPTER 1.2. Drug Masking Products \[24135. - 24135.\]](chapter-1.2.md)
+- [CHAPTER 1.3. Human Experimentation \[24170. - 24179.5.\]](chapter-1.3.md)
+- [CHAPTER 1.4. Human Cloning \[24185. - 24187.\]](chapter-1.4.md)
+- [CHAPTER 1.5. Gene Synthesis Screening \[24200. - 24204.\]](chapter-1.5.md)
+- [CHAPTER 2. Patient Access and Protection \[24250. - 24257.\]](chapter-2.md)
+- [CHAPTER 2.5. Asbestos Safety \[24275. - 24275.\]](chapter-2.5.md)
+- [CHAPTER 3.5. Excited Delirium \[24400. - 24403.\]](chapter-3.5.md)
+- [CHAPTER 4.7. Infant Safety \[24500. - 24522.\]](chapter-4.7.md)
+- [CHAPTER 4.8. Bunk Beds \[24530. - 24538.\]](chapter-4.8.md)
+- [CHAPTER 5. Product Sales to Minors \[24600. - 24600.\]](chapter-5.md)
+- [CHAPTER 6.4. Metal Shredding Facilities \[25095. - 25095.62.\]](chapter-6.4.md)
+- [CHAPTER 6.5. Hazardous Waste Control \[25100. - 25259.\]](chapter-6.5/README.md)
+- [CHAPTER 6.6. Safe Drinking Water and Toxic Enforcement Act of 1986 \[25249.5. - 25249.14.\]](chapter-6.6.md)
+- [CHAPTER 6.65. Unified Agency Review of Hazardous Materials Release Sites \[25260. - 25268.\]](chapter-6.65.md)
+- [CHAPTER 6.66. Oversight Costs \[25269. - 25269.8.\]](chapter-6.66.md)
+- [CHAPTER 6.67. Aboveground Storage of Petroleum \[25270. - 25270.13.\]](chapter-6.67.md)
+- [CHAPTER 6.7. Underground Storage of Hazardous Substances \[25280. - 25299.9.\]](chapter-6.7.md)
+- [CHAPTER 6.75. Petroleum Underground Storage Tank Cleanup \[25299.10. - 25299.97.\]](chapter-6.75.md)
+- [CHAPTER 6.76. Loans for Replacing, Removing, or Upgrading Underground Storage Tanks \[25299.100. - 25299.117.\]](chapter-6.76.md)
+- [CHAPTER 6.77. Grants for Installing Underground Storage Tanks \[25299.200. - 25299.206.\]](chapter-6.77.md)
+- [CHAPTER 6.82. California Land Reuse and Revitalization Act of 2004 \[25395.60. - 25395.109.\]](chapter-6.82.md)
+- [CHAPTER 6.83. Land Use and Revitalization \[25395.110. - 25395.119.\]](chapter-6.83.md)
+- [CHAPTER 6.86. Expedited Remediation \[25396. - 25396.\]](chapter-6.86.md)
+- [CHAPTER 6.9. Liability for Abatement of Hazards \[25400. - 25400.\]](chapter-6.9.md)
+- [CHAPTER 6.9.1. Methamphetamine or Fentanyl Contaminated Property Cleanup Act \[25400.10. - 25400.47.\]](chapter-6.9.1.md)
+- [CHAPTER 6.9.2. Wildfire Contamination \[25402.1. - 25402.7.\]](chapter-6.9.2.md)
+- [CHAPTER 6.10. Hazardous Material Release Cleanup  \[25403. - 25403.8.\]](chapter-6.10.md)
+- [CHAPTER 6.11. Unified Hazardous Waste and Hazardous Materials Management Regulatory Program \[25404. - 25404.9.\]](chapter-6.11.md)
+- [CHAPTER 6.91. Hazardous Materials Data \[25410. - 25417.2.\]](chapter-6.91.md)
+- [CHAPTER 6.92. Landfill Gas \[25420. - 25422.\]](chapter-6.92.md)
+- [CHAPTER 6.95. Hazardous Materials Release Response Plans and Inventory \[25500. - 25547.8.\]](chapter-6.95.md)
+- [CHAPTER 6.96. Hazardous Materials Liability of Lenders and Fiduciaries \[25548. - 25548.7.\]](chapter-6.96.md)
+- [CHAPTER 6.97. Hazardous Materials Information and Consulting Services \[25550. - 25553.\]](chapter-6.97.md)
+- [CHAPTER 10.3. Spraying of Asbestos \[25910. - 25913.\]](chapter-10.3.md)
+- [CHAPTER 10.35. Asbestos and Hazardous Substance Removal Contracts \[25914. - 25914.3.\]](chapter-10.35.md)
+- [CHAPTER 10.4. Asbestos Notification \[25915. - 25919.7.\]](chapter-10.4.md)
+- [CHAPTER 10.6. Asbestos Abatement and Control \[25925. - 25929.\]](chapter-10.6.md)
+- [CHAPTER 12.5. Water Heaters \[25965. - 25965.\]](chapter-12.5.md)
+- [CHAPTER 12.8. Condom Manufacturers \[25968. - 25968.\]](chapter-12.8.md)
+- [CHAPTER 13.4. Force Fed Birds \[25980. - 25984.\]](chapter-13.4.md)
+- [CHAPTER 13.5. Horses and Other Equine Animals \[25988. - 25988.5.\]](chapter-13.5.md)
+- [CHAPTER 13.6. Wild or Domestic Animals in Traveling Circuses and Carnivals \[25989.1. - 25989.1.\]](chapter-13.6.md)
+- [CHAPTER 13.8. Farm Animal Cruelty \[25990. - 25994.\]](chapter-13.8.md)
+- [CHAPTER 14. Shelled Eggs \[25995. - 25996.3.\]](chapter-14.md)
+- [CHAPTER 15. Safety Glazing Materials \[25997. - 25998.2.\]](chapter-15.md)
+- [CHAPTER 17. Air Duct Systems \[25999. - 25999.\]](chapter-17.md)
+- [CHAPTER 18. Toxic Mold \[26100. - 26157.\]](chapter-18.md)
+- [CHAPTER 19. Fungal Contamination Review Panel and Research Program \[26200. - 26204.\]](chapter-19.md)
+- [CHAPTER 20. Certified Code Enforcement Officers \[26205. - 26217.\]](chapter-20.md)
+- [CHAPTER 20.5. Animal Control Officer Standards Act \[26220. - 26230.\]](chapter-20.5.md)
+- [CHAPTER 21. Prohibition on Financially Interested Individuals in Local Inspections \[26250. - 26250.\]](chapter-21.md)
+- [CHAPTER 22. Trash Receptacles and Storage Containers \[26275. - 26275.\]](chapter-22.md)
+- [CHAPTER 23. Battery Standards for Electric Bicycles, Powered Mobility Devices, and Storage Batteries \[26300. - 26305.\]](chapter-23.md)
+- [CHAPTER 24. Protecting Our Kids from Social Media Addiction Act \[27000. - 27007.\]](chapter-24.md)
+- [CHAPTER 25. Social Media Warning Law \[28000. - 28002.\]](chapter-25.md)
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->

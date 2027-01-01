@@ -25,7 +25,7 @@ source: ../../../../src/law/us-ca/SOURCE.txt
 
 <a id="sec-1171-a-2"></a>(2) An individual participating in a national service program carried out using assistance provided under Section 12571 of Title 42 of the United States Code.
 
-<a id="sec-1171-a-3"></a>(3) An individual participating in the California Conservation Corps or community conservation corps certified by the California Conservation Corps pursuant to Section 14507.5 of the Public Resources Code.
+<a id="sec-1171-a-3"></a>(3) An individual participating in the California Conservation Corps or community conservation corps certified by the California Conservation Corps pursuant to [Section 14507.5][PRC 14507.5] of the Public Resources Code.
 
 <a id="sec-1171-b"></a>(b) Any individual participating in a program described in paragraphs (2) and (3) of subdivision (a) shall be informed by the program before the commencement of service of the requirement, if any, to work hours in excess of eight hours per day, or 40 hours per week, or both, and shall have the opportunity to opt out of that national service program at that time. Individuals participating in a program described in paragraphs (2) and (3) of subdivision (a) shall not be discriminated against or be denied continued participation in the program for refusing to work overtime for a legitimate reason.
 
@@ -97,7 +97,7 @@ Every person employing labor in this state shall:
 
 <a id="sec-1174.1-e-2"></a>(2) The person or entity made good faith efforts to comply with the request, including discovery of the late-produced books, documents, or records.
 
-<a id="sec-1174.1-f"></a>(f) Service of a written request for books, documents, or records on a corporation or limited liability company shall be in the same manner as provided for service of a summons as described in Chapter 4 (commencing with Section 413.10) of Title 5 of Part 2 of the Code of Civil Procedure.
+<a id="sec-1174.1-f"></a>(f) Service of a written request for books, documents, or records on a corporation or limited liability company shall be in the same manner as provided for service of a summons as described in Chapter 4 (commencing with [Section 413.10][CCP 413.10]) of Title 5 of Part 2 of the Code of Civil Procedure.
 
 <a id="sec-1174.1-g"></a>(g) For purposes of paragraph (1) of subdivision (a) and notwithstanding subdivision (e), a person or entity that provides a timely good faith response to the Labor Commissioner that additional time is needed to gather requested books, documents, or records, shall be provided an automatic extension of 15 days.
 
@@ -251,7 +251,7 @@ Any action taken by the commission pursuant to Sections 517 and 1182 shall be pu
 
 <a id="sec-1182.4-b"></a>(b) An organized camp may deduct the value of meals and lodging from the salary of a student employee, camp counselor, or program counselor pursuant to appropriate orders of the commission.
 
-<a id="sec-1182.4-c"></a>(c) As used in this section, “organized camp” means an organized camp, as defined in Section 18897 of the Health and Safety Code, which meets the standards of the American Camping Association.
+<a id="sec-1182.4-c"></a>(c) As used in this section, “organized camp” means an organized camp, as defined in [Section 18897][HSC 18897] of the Health and Safety Code, which meets the standards of the American Camping Association.
 
 <p class="history">Amended by Stats. 1980, Ch. 379.</p>
 
@@ -403,7 +403,7 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.12-d-2"></a><a id="sec-1182.12-d-2-A"></a>(2) (A) On or before July 28, 2017, and on or before every July 28 thereafter until the minimum wage is fifteen dollars (\$15) per hour pursuant to paragraph (1) of subdivision (b), to ensure that the state General Fund fiscal condition can support the next scheduled minimum wage increase, the Director of Finance shall annually make a determination and certify to the Governor and the Legislature whether the state General Fund would be in a deficit in the current fiscal year, or in either of the following two fiscal years.
 
-<a id="sec-1182.12-d-2-B"></a>(B) For purposes of this subdivision, deficit is defined as a negative balance in the Special Fund for Economic Uncertainties, as provided for in Section 16418 of the Government Code, that exceeds, in absolute value, 1 percent of total state General Fund revenue and transfers, based on the most recent Department of Finance estimates required by Section 12.5 of Article IV of the California Constitution. For purposes of this subdivision, the estimates shall include the assumption that only the minimum wage increases scheduled for the following calendar year pursuant to subdivision (b) will be implemented.
+<a id="sec-1182.12-d-2-B"></a>(B) For purposes of this subdivision, deficit is defined as a negative balance in the Special Fund for Economic Uncertainties, as provided for in [Section 16418][GOV 16418] of the Government Code, that exceeds, in absolute value, 1 percent of total state General Fund revenue and transfers, based on the most recent Department of Finance estimates required by [Section 12.5][CONS IV-12.5] of Article IV of the California Constitution. For purposes of this subdivision, the estimates shall include the assumption that only the minimum wage increases scheduled for the following calendar year pursuant to subdivision (b) will be implemented.
 
 <a id="sec-1182.12-d-3"></a><a id="sec-1182.12-d-3-A"></a><a id="sec-1182.12-d-3-A-i"></a>(3) (A)  (i) If, for any year, the condition in either subparagraph (A) or (B) of paragraph (1) is met, and if the condition in subparagraph (C) of paragraph (1) is met, the Governor may, on or before August 1 of that year, notify the Legislature of an initial determination to temporarily suspend the minimum wage increases scheduled pursuant to subdivision (b) for the following year.
 
@@ -427,7 +427,7 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.13-c"></a>(c) Every employer that is subject to an amended republished order under this section shall post a copy of the order and keep it posted in a conspicuous location frequented by employees during the hours of the workday as required by [Section 1183][LAB 1183].
 
-<a id="sec-1182.13-d"></a>(d) Wage orders that are amended and republished as required under this section shall be final and conclusive for all purposes and dispositive of all pending petitions before the Industrial Welfare Commission as of the effective date of the act adding this section. Any amendment and republication pursuant to this section shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), and from the procedures set forth in Sections 1177, 1178.5, 1181, 1182, and 1182.1.
+<a id="sec-1182.13-d"></a>(d) Wage orders that are amended and republished as required under this section shall be final and conclusive for all purposes and dispositive of all pending petitions before the Industrial Welfare Commission as of the effective date of the act adding this section. Any amendment and republication pursuant to this section shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), and from the procedures set forth in Sections 1177, 1178.5, 1181, 1182, and 1182.1.
 
 <p class="history">Added by Stats. 2006, Ch. 230, Sec. 2.   Effective January 1, 2007.</p>
 
@@ -447,7 +447,7 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.14-a-5"></a>(5) Even before the COVID-19 pandemic, California was facing an urgent and immediate shortage of health care workers, adversely impacting the health and well-being of Californians, especially economically disadvantaged Californians. The pandemic has worsened these shortages. Higher wages are needed to attract and retain health care workers to treat patients, including being prepared to provide necessary care in an emergency.
 
-<a id="sec-1182.14-a-6"></a>(6) The Legislature finds and declares that laws that establish, require, impose, limit or otherwise relate to wages, salary, or compensation affect access to quality health care for all residents of, and visitors to, the state provided by licensed health care facilities, which serve as a critical part of the state’s ability to respond to catastrophic emergencies. The Legislature also finds and declares that the time limitations and other provisions established by this section are necessary to stabilize the health care system following the state and federal public health emergencies related to COVID-19, the closure and bankruptcy of licensed health care facilities, and the reduction in vital services by licensed health care facilities due to financial distress and the health care workforce crisis that has resulted in staffing shortages and strain for health care workers. The Legislature further finds and declares that access to quality health care and the stability of the health care system is a matter of statewide concern and is not a municipal affair as that term is used in Section 5 of Article XI of the California Constitution. Therefore, this section occupies the whole field of wages, salary, or compensation for covered health care facility employees, and applies to all cities and counties, including charter cities, charter counties, and charter cities and counties during the stabilization period provided by this section.
+<a id="sec-1182.14-a-6"></a>(6) The Legislature finds and declares that laws that establish, require, impose, limit or otherwise relate to wages, salary, or compensation affect access to quality health care for all residents of, and visitors to, the state provided by licensed health care facilities, which serve as a critical part of the state’s ability to respond to catastrophic emergencies. The Legislature also finds and declares that the time limitations and other provisions established by this section are necessary to stabilize the health care system following the state and federal public health emergencies related to COVID-19, the closure and bankruptcy of licensed health care facilities, and the reduction in vital services by licensed health care facilities due to financial distress and the health care workforce crisis that has resulted in staffing shortages and strain for health care workers. The Legislature further finds and declares that access to quality health care and the stability of the health care system is a matter of statewide concern and is not a municipal affair as that term is used in [Section 5][CONS XI-5] of Article XI of the California Constitution. Therefore, this section occupies the whole field of wages, salary, or compensation for covered health care facility employees, and applies to all cities and counties, including charter cities, charter counties, and charter cities and counties during the stabilization period provided by this section.
 
 <a id="sec-1182.14-a-7"></a>(7) The Legislature finds and declares that it is the intent of the Legislature that subclause (I) of clause (ii) of subparagraph (B) of paragraph (2) of subdivision (b) is declarative of existing law.
 
@@ -485,31 +485,31 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.14-b-3-A-i"></a>(i) A facility or other work site that is part of an integrated health care delivery system.
 
-<a id="sec-1182.14-b-3-A-ii"></a>(ii) A licensed general acute care hospital, as defined in subdivision (a) of Section 1250 of the Health and Safety Code, including a distinct part of any such hospital.
+<a id="sec-1182.14-b-3-A-ii"></a>(ii) A licensed general acute care hospital, as defined in [subdivision (a) of Section 1250][HSC 1250(a)] of the Health and Safety Code, including a distinct part of any such hospital.
 
-<a id="sec-1182.14-b-3-A-iii"></a>(iii) A licensed acute psychiatric hospital, as defined in subdivision (b) of Section 1250 of the Health and Safety Code, including a distinct part of any such hospital.
+<a id="sec-1182.14-b-3-A-iii"></a>(iii) A licensed acute psychiatric hospital, as defined in [subdivision (b) of Section 1250][HSC 1250(b)] of the Health and Safety Code, including a distinct part of any such hospital.
 
-<a id="sec-1182.14-b-3-A-iv"></a>(iv) A special hospital, as defined in subdivision (f) of Section 1250 of the Health and Safety Code.
+<a id="sec-1182.14-b-3-A-iv"></a>(iv) A special hospital, as defined in [subdivision (f) of Section 1250][HSC 1250(f)] of the Health and Safety Code.
 
-<a id="sec-1182.14-b-3-A-v"></a>(v) A licensed skilled nursing facility, as defined in subdivision (c) of Section 1250 of the Health and Safety Code, if owned, operated, or controlled by a hospital or integrated health care delivery system or health care system.
+<a id="sec-1182.14-b-3-A-v"></a>(v) A licensed skilled nursing facility, as defined in [subdivision (c) of Section 1250][HSC 1250(c)] of the Health and Safety Code, if owned, operated, or controlled by a hospital or integrated health care delivery system or health care system.
 
 <a id="sec-1182.14-b-3-A-vi"></a>(vi) A patient’s home when health care services are delivered by an entity owned or operated by a general acute care hospital or acute psychiatric hospital.
 
-<a id="sec-1182.14-b-3-A-vii"></a>(vii) A licensed home health agency, as defined in subdivision (a) of Section 1727 of the Health and Safety Code.
+<a id="sec-1182.14-b-3-A-vii"></a>(vii) A licensed home health agency, as defined in [subdivision (a) of Section 1727][HSC 1727(a)] of the Health and Safety Code.
 
-<a id="sec-1182.14-b-3-A-viii"></a>(viii) A clinic, as defined in subdivision (b) of Section 1204 of the Health and Safety Code, including a specialty care clinic, or a dialysis clinic.
+<a id="sec-1182.14-b-3-A-viii"></a>(viii) A clinic, as defined in [subdivision (b) of Section 1204][HSC 1204(b)] of the Health and Safety Code, including a specialty care clinic, or a dialysis clinic.
 
-<a id="sec-1182.14-b-3-A-ix"></a>(ix) A psychology clinic, as defined in Section 1204.1 of the Health and Safety Code.
+<a id="sec-1182.14-b-3-A-ix"></a>(ix) A psychology clinic, as defined in [Section 1204.1][HSC 1204.1] of the Health and Safety Code.
 
-<a id="sec-1182.14-b-3-A-x"></a>(x) A clinic as defined in subdivision (d), (g), or (l) of Section 1206 of the Health and Safety Code.
+<a id="sec-1182.14-b-3-A-x"></a>(x) A clinic as defined in subdivision (d), (g), or (l) of [Section 1206][HSC 1206] of the Health and Safety Code.
 
-<a id="sec-1182.14-b-3-A-xi"></a>(xi) A licensed residential care facility for the elderly, as defined in Section 1569.2 of the Health and Safety Code, if affiliated with an acute care provider or owned, operated, or controlled by a general acute care hospital, acute psychiatric hospital, or the parent entity of a general acute care hospital or acute psychiatric hospital.
+<a id="sec-1182.14-b-3-A-xi"></a>(xi) A licensed residential care facility for the elderly, as defined in [Section 1569.2][HSC 1569.2] of the Health and Safety Code, if affiliated with an acute care provider or owned, operated, or controlled by a general acute care hospital, acute psychiatric hospital, or the parent entity of a general acute care hospital or acute psychiatric hospital.
 
-<a id="sec-1182.14-b-3-A-xii"></a>(xii) A psychiatric health facility, as defined in Section 1250.2 of the Health and Safety Code.
+<a id="sec-1182.14-b-3-A-xii"></a>(xii) A psychiatric health facility, as defined in [Section 1250.2][HSC 1250.2] of the Health and Safety Code.
 
-<a id="sec-1182.14-b-3-A-xiii"></a>(xiii) A mental health rehabilitation center, as defined in Section 5675 of the Welfare and Institutions Code.
+<a id="sec-1182.14-b-3-A-xiii"></a>(xiii) A mental health rehabilitation center, as defined in [Section 5675][WIC 5675] of the Welfare and Institutions Code.
 
-<a id="sec-1182.14-b-3-A-xiv"></a>(xiv) A community clinic licensed under subdivision (a) of Section 1204 of the Health and Safety Code, an intermittent clinic exempt from licensure under subdivision (h) of Section 1206 of the Health and Safety Code, or a clinic operated by any political subdivisions of the state, including the University of California or a city or county that is exempt from licensure under subdivision (b) of Section 1206 of the Health and Safety Code.
+<a id="sec-1182.14-b-3-A-xiv"></a>(xiv) A community clinic licensed under [subdivision (a) of Section 1204][HSC 1204(a)] of the Health and Safety Code, an intermittent clinic exempt from licensure under [subdivision (h) of Section 1206][HSC 1206(h)] of the Health and Safety Code, or a clinic operated by any political subdivisions of the state, including the University of California or a city or county that is exempt from licensure under [subdivision (b) of Section 1206][HSC 1206(b)] of the Health and Safety Code.
 
 <a id="sec-1182.14-b-3-A-xv"></a>(xv) A rural health clinic, as defined in paragraph (1) of subdivision (l) of Section 1396d of Title 42 of the United States Code, that is not license exempt.
 
@@ -527,7 +527,7 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.14-b-3-B-i"></a>(i) Any health care facility described in subparagraph (A) that is owned, controlled, or operated by the state or any state agency of the executive branch. As used in this subparagraph, “state agency” includes every state office, officer, department, division, bureau, board, and commission under the executive branch, including any constitutional offices or officers, California State University, or California Community College, but does not include a health care district or the University of California.
 
-<a id="sec-1182.14-b-3-B-ii"></a>(ii) A tribal clinic exempt from licensure under subdivision (c) of Section 1206 of the Health and Safety Code, or an outpatient setting conducted, maintained, or operated by a federally recognized Indian tribe, tribal organization, or urban Indian organization, as defined in Section 1603 of Title 25 of the United States Code.
+<a id="sec-1182.14-b-3-B-ii"></a>(ii) A tribal clinic exempt from licensure under [subdivision (c) of Section 1206][HSC 1206(c)] of the Health and Safety Code, or an outpatient setting conducted, maintained, or operated by a federally recognized Indian tribe, tribal organization, or urban Indian organization, as defined in Section 1603 of Title 25 of the United States Code.
 
 <a id="sec-1182.14-b-4"></a>(4) “Employ” means to engage, suffer, or permit to work.
 
@@ -547,11 +547,11 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.14-b-10"></a>(10) “Health care system” means a parent entity that owns, controls, or operates two or more separately licensed hospitals.
 
-<a id="sec-1182.14-b-11"></a>(11) “Hospital with a high governmental payor mix” means a licensed acute care hospital, as defined in subdivision (a) or (b) of Section 1250 of the Health and Safety Code, where the combined Medicare and Medi-Cal payor mix is 90 percent or greater, as determined by using the adjusted patient days from the Department of Health Care Access and Information annual financial disclosure report, as recorded and calculated as of January 1, 2022, as per the Department of Health Care Access and Information guidance. A hospital shall qualify pursuant to this paragraph only if the combined payor mix of both the hospital and the health care system to which it belongs, if any, is 90 percent or greater.
+<a id="sec-1182.14-b-11"></a>(11) “Hospital with a high governmental payor mix” means a licensed acute care hospital, as defined in subdivision (a) or (b) of [Section 1250][HSC 1250] of the Health and Safety Code, where the combined Medicare and Medi-Cal payor mix is 90 percent or greater, as determined by using the adjusted patient days from the Department of Health Care Access and Information annual financial disclosure report, as recorded and calculated as of January 1, 2022, as per the Department of Health Care Access and Information guidance. A hospital shall qualify pursuant to this paragraph only if the combined payor mix of both the hospital and the health care system to which it belongs, if any, is 90 percent or greater.
 
 <a id="sec-1182.14-b-12"></a>(12) “Independent hospital with an elevated governmental payor mix” means all of the following:
 
-<a id="sec-1182.14-b-12-A"></a>(A) A hospital, as defined in subdivision (a) or (b) of Section 1250 of the Health and Safety Code, where the combined Medicare and Medi-Cal payor mix is 75 percent or greater, as determined by using the adjusted patient days from the Department of Health Care Access and Information annual financial disclosure report, as recorded and calculated as of January 1, 2022, as per the Department of Health Care Access and Information guidance.
+<a id="sec-1182.14-b-12-A"></a>(A) A hospital, as defined in subdivision (a) or (b) of [Section 1250][HSC 1250] of the Health and Safety Code, where the combined Medicare and Medi-Cal payor mix is 75 percent or greater, as determined by using the adjusted patient days from the Department of Health Care Access and Information annual financial disclosure report, as recorded and calculated as of January 1, 2022, as per the Department of Health Care Access and Information guidance.
 
 <a id="sec-1182.14-b-12-B"></a>(B) The hospital is not owned, controlled, or operated by any parent entity with two or more separately licensed hospitals.
 
@@ -563,19 +563,19 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.14-b-13-C"></a>(C) A contractual relationship in which a nonprofit health care service plan provides medical services to enrollees in a specific geographic region of the state through an affiliated hospital system, and contracts with a single covered physician group in each geographic region of the state to provide medical services to a majority of the plan’s enrollees in that region.
 
-<a id="sec-1182.14-b-14"></a>(14) “Physician group” means a medical group practice, including a professional medical corporation, as defined in Section 2406 of the Business and Professions Code, another form of corporation controlled by physicians and surgeons, or a medical partnership, provided that the group includes a total of 25 or more physicians.
+<a id="sec-1182.14-b-14"></a>(14) “Physician group” means a medical group practice, including a professional medical corporation, as defined in [Section 2406][BPC 2406] of the Business and Professions Code, another form of corporation controlled by physicians and surgeons, or a medical partnership, provided that the group includes a total of 25 or more physicians.
 
 <a id="sec-1182.14-b-15"></a>(15) “Rural independent covered health care facility” means a hospital that is not part of an integrated health care delivery system and is not owned, controlled, or operated by any parent entity with two or more separately licensed hospitals and any of the following:
 
 <a id="sec-1182.14-b-15-A"></a>(A) A hospital that is located in a county that is not designated as a metropolitan core-based statistical area as of March 2020.
 
-<a id="sec-1182.14-b-15-B"></a>(B) A small and rural hospital, as defined in Section 124840 of the Health and Safety Code.
+<a id="sec-1182.14-b-15-B"></a>(B) A small and rural hospital, as defined in [Section 124840][HSC 124840] of the Health and Safety Code.
 
-<a id="sec-1182.14-b-15-C"></a>(C) A rural general acute care hospital, as described in Section 1250 of the Health and Safety Code.
+<a id="sec-1182.14-b-15-C"></a>(C) A rural general acute care hospital, as described in [Section 1250][HSC 1250] of the Health and Safety Code.
 
 <a id="sec-1182.14-b-16"></a>(16) “Urgent care clinic” means a facility or clinic that provides immediate, nonemergent ambulatory medical care to patients, including, but not limited to, facilities known as walk-in clinics or centers or urgent care centers.
 
-<a id="sec-1182.14-c"></a><a id="sec-1182.14-c-1"></a>(c) (1) For any covered health care facility employer with 10,000 or more full-time equivalent employees, any covered health care facility employer that is a part of an integrated health care delivery system or health care system with 10,000 or more full-time equivalent employees, any covered health care facility employer that is a dialysis clinic as defined in subdivision (b) of Section 1204 of the Health and Safety Code or that is a person that owns, controls, or operates a dialysis clinic, or a covered health facility owned, affiliated, or operated by a county with a population of more than 5,000,000 as of January 1, 2023, the minimum wage for all covered health care employees shall be as follows:
+<a id="sec-1182.14-c"></a><a id="sec-1182.14-c-1"></a>(c) (1) For any covered health care facility employer with 10,000 or more full-time equivalent employees, any covered health care facility employer that is a part of an integrated health care delivery system or health care system with 10,000 or more full-time equivalent employees, any covered health care facility employer that is a dialysis clinic as defined in [subdivision (b) of Section 1204][HSC 1204(b)] of the Health and Safety Code or that is a person that owns, controls, or operates a dialysis clinic, or a covered health facility owned, affiliated, or operated by a county with a population of more than 5,000,000 as of January 1, 2023, the minimum wage for all covered health care employees shall be as follows:
 
 <a id="sec-1182.14-c-1-A"></a>(A) From July 1, 2024, to June 30, 2025, inclusive, twenty-three dollars (\$23) per hour.
 
@@ -591,9 +591,9 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.14-c-3"></a><a id="sec-1182.14-c-3-A"></a>(3) (A) For any health care facility specified in clauses (i) to (iv), inclusive, the minimum wage for all covered health care employees shall be as set forth in subparagraph (B).
 
-<a id="sec-1182.14-c-3-A-i"></a>(i) A clinic as defined in subdivision (h) of Section 1206 of the Health and Safety Code, that is not operated by or affiliated with a clinic described in subdivision (b) of Section 1206 of the Health and Safety Code.
+<a id="sec-1182.14-c-3-A-i"></a>(i) A clinic as defined in [subdivision (h) of Section 1206][HSC 1206(h)] of the Health and Safety Code, that is not operated by or affiliated with a clinic described in [subdivision (b) of Section 1206][HSC 1206(b)] of the Health and Safety Code.
 
-<a id="sec-1182.14-c-3-A-ii"></a>(ii) A community clinic licensed under subdivision (a) of Section 1204 of the Health and Safety Code, and any associated intermittent clinic exempt from licensure under subdivision (h) of Section 1206 of the Health and Safety Code.
+<a id="sec-1182.14-c-3-A-ii"></a>(ii) A community clinic licensed under [subdivision (a) of Section 1204][HSC 1204(a)] of the Health and Safety Code, and any associated intermittent clinic exempt from licensure under [subdivision (h) of Section 1206][HSC 1206(h)] of the Health and Safety Code.
 
 <a id="sec-1182.14-c-3-A-iii"></a>(iii) A rural health clinic, as defined in paragraph (1) of subdivision (l) of Section 1396d of Title 42 of the United States Code, that is not license-exempt.
 
@@ -631,7 +631,7 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.14-f-2-B-ii"></a>(ii) Provide to each employee on the effective date of the earliest minimum wage increase pursuant to subdivision (c), a written notice, in the language the employer normally uses to communicate employment-related information to the employee, indicating the paragraph of subdivision (c) that applies to the employer and the health care worker minimum wage schedule applicable to the employee.
 
-<a id="sec-1182.14-f-2-C"></a>(C) Notwithstanding paragraph (6) of subdivision (h), any amendment, supplement, and republication pursuant to this section shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), and from the procedures set forth in Sections 1177, 1178.5, 1181, 1182, and 1182.1.
+<a id="sec-1182.14-f-2-C"></a>(C) Notwithstanding paragraph (6) of subdivision (h), any amendment, supplement, and republication pursuant to this section shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), and from the procedures set forth in Sections 1177, 1178.5, 1181, 1182, and 1182.1.
 
 <a id="sec-1182.14-g"></a>(g) For covered health care employment where the compensation of the employee is on a salary basis, the employee shall earn a monthly salary equivalent to no less than 150 percent of the health care worker minimum wage or 200 percent of the minimum wage, as described in [Section 1182.12][LAB 1182.12], whichever is greater, for full-time employment in order to qualify as exempt from the payment of minimum wage and overtime under the law of this state, including where the employer is a political subdivision of the state, a health care district, the University of California, or a municipality.
 
@@ -645,7 +645,7 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.14-h-2-A"></a>(A) The physical location of the requesting hospital.
 
-<a id="sec-1182.14-h-2-B"></a>(B) The revised Annual Disclosure Report pursuant to Section 128755 of the Health and Safety Code that reflects the payor mix of the requesting hospital, including the percent of uninsured patients and patients covered by Medi-Cal and Medicare.
+<a id="sec-1182.14-h-2-B"></a>(B) The revised Annual Disclosure Report pursuant to [Section 128755][HSC 128755] of the Health and Safety Code that reflects the payor mix of the requesting hospital, including the percent of uninsured patients and patients covered by Medi-Cal and Medicare.
 
 <a id="sec-1182.14-h-2-C"></a>(C) Any other information as determined necessary by the Department of Health Care Access and Information.
 
@@ -655,7 +655,7 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.14-h-5"></a>(5) The Department of Health Care Access and Information shall not accept any requests for classification as a hospital with a high governmental payor mix, independent hospital with an elevated governmental payor mix, or a rural independent covered health care facility after January 31, 2025.
 
-<a id="sec-1182.14-h-6"></a>(6) Until January 1, 2025, any necessary rules and regulations for the purpose of implementing this section may be adopted as emergency regulations in accordance with the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code). The adoption of emergency regulations pursuant to this section shall be deemed to be an emergency and necessary for the immediate preservation of the public peace, health and safety, or general welfare.
+<a id="sec-1182.14-h-6"></a>(6) Until January 1, 2025, any necessary rules and regulations for the purpose of implementing this section may be adopted as emergency regulations in accordance with the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code). The adoption of emergency regulations pursuant to this section shall be deemed to be an emergency and necessary for the immediate preservation of the public peace, health and safety, or general welfare.
 
 <a id="sec-1182.14-i"></a><a id="sec-1182.14-i-1"></a>(i) (1) The Department of Industrial Relations shall, in collaboration with the Department of Health Care Access and Information, administer a waiver program for covered health care facilities described in clauses (i) to (iv), inclusive, of subparagraph (A) of paragraph (3) of subdivision (c), which will allow a covered health care facility to apply for a 12-month delay in schedule of the health care minimum wage requirements in this section. The issuance of waivers pursuant to this subdivision shall be solely and exclusively within the authority of the Department of Industrial Relations pursuant to paragraph (3). The authority regarding whether the covered health care facility demonstrates that it meets the requirements to obtain a waiver, set forth in paragraphs (2) and (3) shall be solely and exclusively within the authority of the Department of Health Care Access and Information.
 
@@ -669,7 +669,7 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.14-i-3"></a>(3) If, following review of the documentation submitted pursuant to subparagraphs (A) and (B) of paragraph (2), the Department of Health Care Access and Information determines that the covered health care facility has demonstrated that it meets the criteria for a waiver set forth in subdivision (i), the Department of Industrial Relations shall issue a waiver for the covered health care facility. If a covered health care facility is issued a waiver, all dates in clauses (i) to (iii), inclusive, of subparagraph (B) of paragraph (3) of subdivision (c), or any superseding dates pursuant to a previously issued waiver that are on or after the effective date of the issued waiver, are postponed by 12 months for that covered health care facility.
 
-<a id="sec-1182.14-i-4"></a>(4) Notwithstanding the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), the Department of Industrial Relations and the Department of Health Care Access and Information may implement, interpret, or make specific this subdivision, in whole or in part, by means of information notices or other similar instructions, without taking any further regulatory action.
+<a id="sec-1182.14-i-4"></a>(4) Notwithstanding the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), the Department of Industrial Relations and the Department of Health Care Access and Information may implement, interpret, or make specific this subdivision, in whole or in part, by means of information notices or other similar instructions, without taking any further regulatory action.
 
 <a id="sec-1182.14-i-5"></a>(5) If a waiver is issued, any covered health care facility affected by the waiver shall within 10 days of notice from the Department of Industrial Relations:
 
@@ -697,7 +697,7 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.14-j-7"></a>(7) This subdivision shall be effective only if the provisions of this section that require health care worker minimum wages take effect.
 
-<a id="sec-1182.14-k"></a>(k) For purposes of implementing this section, the Department of Industrial Relations and the Department of Health Care Access and Information may enter into exclusive or nonexclusive contracts, or amend existing contracts, on a bid or negotiated basis. Contracts entered into or amended pursuant to this subdivision shall be exempt from Chapter 6 (commencing with Section 14825) of Part 5.5 of Division 3 of Title 2 of the Government Code, Section 19130 of the Government Code, Part 2 (commencing with Section 10100) of Division 2 of the Public Contract Code, and the State Administrative Manual, and shall be exempt from the review or approval of any division of the Department of General Services.
+<a id="sec-1182.14-k"></a>(k) For purposes of implementing this section, the Department of Industrial Relations and the Department of Health Care Access and Information may enter into exclusive or nonexclusive contracts, or amend existing contracts, on a bid or negotiated basis. Contracts entered into or amended pursuant to this subdivision shall be exempt from Chapter 6 (commencing with [Section 14825][GOV 14825]) of Part 5.5 of Division 3 of Title 2 of the Government Code, [Section 19130][GOV 19130] of the Government Code, Part 2 (commencing with [Section 10100][PCC 10100]) of Division 2 of the Public Contract Code, and the State Administrative Manual, and shall be exempt from the review or approval of any division of the Department of General Services.
 
 <p class="history">Amended by Stats. 2024, Ch. 40, Sec. 27.   (SB 159)   Effective June 29, 2024.</p>
 
@@ -717,7 +717,7 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.15-a-5"></a>(5) Even before the COVID-19 pandemic, California was facing an urgent and immediate shortage of health care workers, adversely impacting the health and well-being of Californians, especially economically disadvantaged Californians. The pandemic has worsened these shortages. Higher wages are needed to attract and retain health care workers to treat patients, including being prepared to provide necessary care in an emergency.
 
-<a id="sec-1182.15-a-6"></a>(6) The Legislature finds and declares that laws that establish, require, impose, limit or otherwise relate to wages, salary, or compensation affect access to quality health care for all residents of, and visitors to, the state provided by licensed health care facilities, which serve as a critical part of the state’s ability to respond to catastrophic emergencies. The Legislature also finds and declares that the time limitations and other provisions established by this section are necessary to stabilize the health care system following the state and federal public health emergencies related to COVID-19, the closure and bankruptcy of licensed health care facilities, and the reduction in vital services by licensed health care facilities due to financial distress and the health care workforce crisis that has resulted in staffing shortages and strain for health care workers. The Legislature further finds and declares that access to quality health care and the stability of the health care system is a matter of statewide concern and is not a municipal affair as that term is used in Section 5 of Article XI of the California Constitution. Therefore, this section occupies the whole field of wages, salary, or compensation for covered health care facility employees, and applies to all cities and counties, including charter cities, charter counties, and charter cities and counties during the stabilization period provided by this section.
+<a id="sec-1182.15-a-6"></a>(6) The Legislature finds and declares that laws that establish, require, impose, limit or otherwise relate to wages, salary, or compensation affect access to quality health care for all residents of, and visitors to, the state provided by licensed health care facilities, which serve as a critical part of the state’s ability to respond to catastrophic emergencies. The Legislature also finds and declares that the time limitations and other provisions established by this section are necessary to stabilize the health care system following the state and federal public health emergencies related to COVID-19, the closure and bankruptcy of licensed health care facilities, and the reduction in vital services by licensed health care facilities due to financial distress and the health care workforce crisis that has resulted in staffing shortages and strain for health care workers. The Legislature further finds and declares that access to quality health care and the stability of the health care system is a matter of statewide concern and is not a municipal affair as that term is used in [Section 5][CONS XI-5] of Article XI of the California Constitution. Therefore, this section occupies the whole field of wages, salary, or compensation for covered health care facility employees, and applies to all cities and counties, including charter cities, charter counties, and charter cities and counties during the stabilization period provided by this section.
 
 <a id="sec-1182.15-a-7"></a>(7) The Legislature finds and declares that it is the intent of the Legislature that subclause (I) of clause (ii) of subparagraph (B) of paragraph (2) of subdivision (b) of this section is declarative of existing law.
 
@@ -749,13 +749,13 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.15-b-1-C-iv"></a>(iv) Medical transportation services in or out of a covered health care facility, provided that the medical transportation services worker is not an employee of any person that owns, controls, or operates a covered health care facility.
 
-<a id="sec-1182.15-b-2"></a><a id="sec-1182.15-b-2-A"></a>(2) (A) “Covered health care facility” means a licensed skilled nursing facility, as defined in subdivision (c) of Section 1250 of the Health and Safety Code, that is not covered by Section 1182.14.
+<a id="sec-1182.15-b-2"></a><a id="sec-1182.15-b-2-A"></a>(2) (A) “Covered health care facility” means a licensed skilled nursing facility, as defined in [subdivision (c) of Section 1250][HSC 1250(c)] of the Health and Safety Code, that is not covered by Section 1182.14.
 
 <a id="sec-1182.15-b-2-B"></a>(B) “Covered health care facility” does not include either of the following:
 
 <a id="sec-1182.15-b-2-B-i"></a>(i) A health care facility, as described in subparagraph (A), that is owned, controlled, or operated by the state or any state agency of the executive branch. As used in this subparagraph, “state agency” includes every state office, officer, department, division, bureau, board, and commission under the executive branch, including any constitutional offices or officers, California State University, or California Community College, but does not include a health care district or the University of California.
 
-<a id="sec-1182.15-b-2-B-ii"></a>(ii) A tribal clinic exempt from licensure under subdivision (c) of Section 1206 of the Health and Safety Code, or an outpatient setting conducted, maintained, or operated by a federally recognized Indian tribe, tribal organization, or urban Indian organization, as defined in Section 1603 of Title 25 of the United States Code.
+<a id="sec-1182.15-b-2-B-ii"></a>(ii) A tribal clinic exempt from licensure under [subdivision (c) of Section 1206][HSC 1206(c)] of the Health and Safety Code, or an outpatient setting conducted, maintained, or operated by a federally recognized Indian tribe, tribal organization, or urban Indian organization, as defined in Section 1603 of Title 25 of the United States Code.
 
 <a id="sec-1182.15-b-3"></a>(3) “Employ” means to engage, suffer, or permit to work.
 
@@ -791,7 +791,7 @@ Notwithstanding any other provision of this part, on and after March 1, 1997, th
 
 <a id="sec-1182.15-f-2-B-ii"></a>(ii) Provide to each employee on the effective date of the earliest minimum wage increase pursuant to subdivision (c), a written notice, in the language the employer normally uses to communicate employment-related information to the employee, indicating the paragraph of subdivision (c) that applies to the employer and the health care worker minimum wage schedule applicable to the employee.
 
-<a id="sec-1182.15-f-2-C"></a>(C) Any amendment, supplement, and republication pursuant to this section shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), and from the procedures set forth in Sections 1177, 1178.5, 1181, 1182, and 1182.1.
+<a id="sec-1182.15-f-2-C"></a>(C) Any amendment, supplement, and republication pursuant to this section shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), and from the procedures set forth in Sections 1177, 1178.5, 1181, 1182, and 1182.1.
 
 <a id="sec-1182.15-g"></a>(g) For covered health care employment where the compensation of the employee is on a salary basis, the employee shall earn a monthly salary equivalent to no less than 150 percent of the health care worker minimum wage or 200 percent of the minimum wage, as described in [Section 1182.12][LAB 1182.12], whichever is greater, for full-time employment in order to qualify as exempt from the payment of minimum wage and overtime under the law of this state, including where the employer is a political subdivision of the state, a health care district, the University of California, or a municipality.
 
@@ -827,7 +827,7 @@ Notwithstanding [subdivision (c) of Section 1182.14][LAB 1182.14(c)] and [subdiv
 
 <a id="sec-1182.16-a-2-B"></a>(B) Sales and use tax net cash receipts, as reported by the California Department of Tax and Fee Administration.
 
-<a id="sec-1182.16-b"></a>(b) If the State Department of Health Care Services notifies the Joint Legislative Budget Committee that it has initiated the data retrieval required in accordance with subdivision (b) of Section 14169.59 of the Welfare and Institutions Code necessary to implement an increase to hospital quality assurance fee revenues for the program period beginning on January 1, 2025, in accordance with Article 5.230 (commencing with Section 14169.50) of Chapter 7 of Part 3 of Division 9 of the Welfare and Institutions Code, which would fund increases to supplemental Medi-Cal program payments to hospitals that will provide significant new revenues to hospitals and could support hospitals in complying with, and partially mitigate Medi-Cal program costs of, Sections 1182.14 and 1182.15, the minimum wage increases set forth in subparagraph (A) of paragraph (1) of subdivision (c), subparagraph (A) of paragraph (2) of subdivision (c), clause (i) of subparagraph (B) of paragraph (3) of subdivision (c), and subparagraph (A) of paragraph (4) of subdivision (c) of Section 1182.14 and paragraph (1) of subdivision (c) of Section 1182.15 shall be effective the earlier of January 1, 2025, or 15 days after the date of the State Department of Health Care Service’s notification to the Joint Legislative Budget Committee.
+<a id="sec-1182.16-b"></a>(b) If the State Department of Health Care Services notifies the Joint Legislative Budget Committee that it has initiated the data retrieval required in accordance with [subdivision (b) of Section 14169.59][WIC 14169.59(b)] of the Welfare and Institutions Code necessary to implement an increase to hospital quality assurance fee revenues for the program period beginning on January 1, 2025, in accordance with Article 5.230 (commencing with [Section 14169.50][WIC 14169.50]) of Chapter 7 of Part 3 of Division 9 of the Welfare and Institutions Code, which would fund increases to supplemental Medi-Cal program payments to hospitals that will provide significant new revenues to hospitals and could support hospitals in complying with, and partially mitigate Medi-Cal program costs of, Sections 1182.14 and 1182.15, the minimum wage increases set forth in subparagraph (A) of paragraph (1) of subdivision (c), subparagraph (A) of paragraph (2) of subdivision (c), clause (i) of subparagraph (B) of paragraph (3) of subdivision (c), and subparagraph (A) of paragraph (4) of subdivision (c) of Section 1182.14 and paragraph (1) of subdivision (c) of Section 1182.15 shall be effective the earlier of January 1, 2025, or 15 days after the date of the State Department of Health Care Service’s notification to the Joint Legislative Budget Committee.
 
 <p class="history">Added by Stats. 2024, Ch. 40, Sec. 29.   (SB 159)   Effective June 29, 2024.</p>
 
@@ -857,7 +857,7 @@ Any action taken by the commission pursuant to [Section 1182][LAB 1182] shall be
 
 ### [1185.](../../../../src/law/us-ca/LAB/1185.xml "LAB1185.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1185.)
 
-The orders of the commission fixing minimum wages, maximum hours, and standard conditions of labor for all employees, when promulgated in accordance with the provisions of this chapter, shall be valid and operative and such orders are hereby expressly exempted from the provisions of Article 5 (commencing with Section 11346) of Chapter 3.5 of Part 1 of Division 3 of Title 2 of the Government Code.
+The orders of the commission fixing minimum wages, maximum hours, and standard conditions of labor for all employees, when promulgated in accordance with the provisions of this chapter, shall be valid and operative and such orders are hereby expressly exempted from the provisions of Article 5 (commencing with [Section 11346][GOV 11346]) of Chapter 3.5 of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <p class="history">Amended by Stats. 1980, Ch. 676.</p>
 
@@ -953,9 +953,9 @@ Nothing in this chapter shall prevent a review or other action permitted by the 
 
 <a id="sec-1191-f-1-C"></a>(C) Outreach and follow up for each employee with a disability who is being paid less than the minimum wage to ensure that the employee’s wages are brought up to the minimum wage. This outreach and followup may include consultation with members of the employee’s hiring or service coordination team, as appropriate.
 
-<a id="sec-1191-f-2"></a>(2) The requirement for submitting a report imposed under paragraph (1) is inoperative on January 1, 2027, pursuant to Section 10231.5 of the Government Code.
+<a id="sec-1191-f-2"></a>(2) The requirement for submitting a report imposed under paragraph (1) is inoperative on January 1, 2027, pursuant to [Section 10231.5][GOV 10231.5] of the Government Code.
 
-<a id="sec-1191-f-3"></a>(3) A report to be submitted pursuant to paragraph (2) shall be submitted in compliance with Section 9795 of the Government Code.
+<a id="sec-1191-f-3"></a>(3) A report to be submitted pursuant to paragraph (2) shall be submitted in compliance with [Section 9795][GOV 9795] of the Government Code.
 
 <a id="sec-1191-g"></a><a id="sec-1191-g-1"></a>(g) (1) The State Council on Developmental Disabilities shall publicly post on its internet website and submit to the Legislature an annual report beginning on January 1, 2024, and continuing for each year of the multiyear phaseout plan, detailing at least, but not limited to, all of the following:
 
@@ -965,9 +965,9 @@ Nothing in this chapter shall prevent a review or other action permitted by the 
 
 <a id="sec-1191-g-1-C"></a>(C) The data collected in accordance with paragraphs (4) and (5) of subdivision (d).
 
-<a id="sec-1191-g-2"></a>(2) A report to be submitted pursuant to paragraph (1) shall be submitted in compliance with Section 9795 of the Government Code.
+<a id="sec-1191-g-2"></a>(2) A report to be submitted pursuant to paragraph (1) shall be submitted in compliance with [Section 9795][GOV 9795] of the Government Code.
 
-<a id="sec-1191-h"></a>(h) For purposes of this section, “employee with a disability” means an employee who has a “physical disability” or “mental disability” as defined in Section 12926 of the Government Code.
+<a id="sec-1191-h"></a>(h) For purposes of this section, “employee with a disability” means an employee who has a “physical disability” or “mental disability” as defined in [Section 12926][GOV 12926] of the Government Code.
 
 <p class="history">Amended by Stats. 2021, Ch. 339, Sec. 2.   (SB 639)   Effective January 1, 2022.</p>
 
@@ -1085,11 +1085,11 @@ The minimum wage for employees fixed by the commission or by any applicable stat
 
 <a id="sec-1197.1-a-3"></a>(3) Wages, liquidated damages, and any applicable penalties imposed pursuant to [Section 203][LAB 203], recovered pursuant to this section shall be paid to the affected employee.
 
-<a id="sec-1197.1-b"></a>(b) If, upon inspection or investigation, the Labor Commissioner determines that a person has paid or caused to be paid a wage less than the minimum under applicable law, the Labor Commissioner may issue a citation to the person in violation. In addition, if, upon inspection or investigation, the Labor Commissioner determines that an employer has paid or caused to be paid a wage less than the wage set by contract in excess of the applicable minimum wage, the Labor Commissioner may issue a citation to the employer in violation to recover restitution of those amounts owed. The citation may be served personally, in the same manner as provided for service of a summons as described in Chapter 4 (commencing with Section 413.10) of Title 5 of Part 2 of the Code of Civil Procedure, by certified mail with return receipt requested, or by registered mail in accordance with subdivision (c) of Section 11505 of the Government Code. Each citation shall be in writing and shall describe the nature of the violation, including reference to the statutory provision alleged to have been violated, if contract wages are unpaid, or both. The Labor Commissioner shall promptly take all appropriate action, in accordance with this section, to enforce the citation and to recover the civil penalty assessed, wages, liquidated damages, and any applicable penalties imposed pursuant to [Section 203][LAB 203] in connection with the citation.
+<a id="sec-1197.1-b"></a>(b) If, upon inspection or investigation, the Labor Commissioner determines that a person has paid or caused to be paid a wage less than the minimum under applicable law, the Labor Commissioner may issue a citation to the person in violation. In addition, if, upon inspection or investigation, the Labor Commissioner determines that an employer has paid or caused to be paid a wage less than the wage set by contract in excess of the applicable minimum wage, the Labor Commissioner may issue a citation to the employer in violation to recover restitution of those amounts owed. The citation may be served personally, in the same manner as provided for service of a summons as described in Chapter 4 (commencing with [Section 413.10][CCP 413.10]) of Title 5 of Part 2 of the Code of Civil Procedure, by certified mail with return receipt requested, or by registered mail in accordance with [subdivision (c) of Section 11505][GOV 11505(c)] of the Government Code. Each citation shall be in writing and shall describe the nature of the violation, including reference to the statutory provision alleged to have been violated, if contract wages are unpaid, or both. The Labor Commissioner shall promptly take all appropriate action, in accordance with this section, to enforce the citation and to recover the civil penalty assessed, wages, liquidated damages, and any applicable penalties imposed pursuant to [Section 203][LAB 203] in connection with the citation.
 
 <a id="sec-1197.1-c"></a><a id="sec-1197.1-c-1"></a>(c) (1) If a person desires to contest a citation or the proposed assessment of a civil penalty, wages, liquidated damages, and any applicable penalties imposed pursuant to [Section 203][LAB 203] therefor, the person shall, within 15 business days after service of the citation, notify the office of the Labor Commissioner that appears on the citation of their appeal by a request for an informal hearing. The Labor Commissioner or their deputy or agent shall, within 30 days, hold a hearing at the conclusion of which the citation or proposed assessment of a civil penalty, wages, liquidated damages, and any applicable penalties imposed pursuant to [Section 203][LAB 203] shall be affirmed, modified, or dismissed.
 
-<a id="sec-1197.1-c-2"></a>(2) The decision of the Labor Commissioner shall consist of a notice of findings, findings, and an order, all of which shall be served on all parties to the hearing within 15 days after the hearing by regular first-class mail at the last known address of the party on file with the Labor Commissioner. Service shall be completed pursuant to Section 1013 of the Code of Civil Procedure. Any amount found due by the Labor Commissioner as a result of a hearing shall become due and payable 45 days after notice of the findings, written findings, and order have been mailed to the party assessed. A writ of mandate may be taken from this finding to the appropriate superior court. The party shall pay any judgment and costs ultimately rendered by the court against the party for the assessment. The writ shall be taken within 45 days of service of the notice of findings, findings, and order thereon.
+<a id="sec-1197.1-c-2"></a>(2) The decision of the Labor Commissioner shall consist of a notice of findings, findings, and an order, all of which shall be served on all parties to the hearing within 15 days after the hearing by regular first-class mail at the last known address of the party on file with the Labor Commissioner. Service shall be completed pursuant to [Section 1013][CCP 1013] of the Code of Civil Procedure. Any amount found due by the Labor Commissioner as a result of a hearing shall become due and payable 45 days after notice of the findings, written findings, and order have been mailed to the party assessed. A writ of mandate may be taken from this finding to the appropriate superior court. The party shall pay any judgment and costs ultimately rendered by the court against the party for the assessment. The writ shall be taken within 45 days of service of the notice of findings, findings, and order thereon.
 
 <a id="sec-1197.1-c-3"></a>(3) As a condition to filing a petition for a writ of mandate, the petitioner seeking the writ shall first post a bond with the Labor Commissioner equal to the total amount of any minimum wages, contract wages, liquidated damages, and overtime compensation that are due and owing as determined pursuant to [subdivision (b) of Section 558][LAB 558(b)], as specified in the citation being challenged. The bond amount shall not include amounts for penalties. The bond shall be issued by a surety duly authorized to do business in this state, shall be issued in favor of unpaid employees, and shall ensure that the petitioner makes payments as set forth in this paragraph. If a decision is entered which affirms or modifies the amounts for minimum wages, contract wages, liquidated damages, or overtime compensation, the petitioner shall pay the amounts owed for the specified items included in a clerk’s judgment entered under subdivision (f) based on the decision, or pursuant to a court judgment in a writ of mandate proceeding under paragraph (2). If the request for a writ is withdrawn or dismissed without entry of judgment, the petitioner shall pay the amounts owed for the specified items pursuant to the citation, or the administrative decision if a pending writ of mandate is dismissed prior to a court decision, unless the parties have executed a settlement agreement for payment of some other amount. In the case of a settlement agreement, the petitioner shall pay the amount they are obligated to pay under the terms of the settlement.
 
@@ -1121,7 +1121,7 @@ The minimum wage for employees fixed by the commission or by any applicable stat
 
 <a id="sec-1197.2-a"></a>(a) In addition to any other penalty imposed by law, an employer who willfully fails to pay and has the ability to pay a final court judgment or final order issued by the Labor Commissioner for all wages due to an employee who has been discharged or who has quit within 90 days of the date that the judgment was entered or the order became final is guilty of a misdemeanor. For purposes of this section, “final court judgment or final order” means a court judgment or order as to which the time to appeal has expired and there is no appeal pending. If the total amount of wages due is one thousand dollars (\$1,000) or less, upon conviction therefor, the employer shall be fined not less than one thousand dollars (\$1,000) nor more than ten thousand dollars (\$10,000) or imprisoned in a county jail for not more than six months, for each offense. If the total amount of wages due is more than one thousand dollars (\$1,000) upon conviction therefor, the employer shall be fined not less than ten thousand dollars (\$10,000) nor more than twenty thousand dollars (\$20,000), or imprisoned in a county jail for not less than six months, nor more than one year, or both the fine and imprisonment, for each offense. If there are multiple failures to pay wages involving more than one employee, the total amount of wages due to all employees shall be aggregated together for purposes of determining the level of fine and the term of imprisonment.
 
-<a id="sec-1197.2-b"></a>(b) As used in this section, “willfully” has the same meaning as provided in Section 7 of the Penal Code.
+<a id="sec-1197.2-b"></a>(b) As used in this section, “willfully” has the same meaning as provided in [Section 7][PEN 7] of the Penal Code.
 
 <a id="sec-1197.2-c"></a>(c) Nothing in this section precludes prosecution under any other provision of law.
 
@@ -1205,7 +1205,7 @@ The minimum wage for employees fixed by the commission or by any applicable stat
 
 <a id="sec-1197.5-l-1"></a>(1) “Employer” includes public and private employers. [Section 1199.5][LAB 1199.5] does not apply to a public employer.
 
-<a id="sec-1197.5-l-2"></a>(2) “Sex” has the same meaning as defined in Section 12926 of the Government Code.
+<a id="sec-1197.5-l-2"></a>(2) “Sex” has the same meaning as defined in [Section 12926][GOV 12926] of the Government Code.
 
 <a id="sec-1197.5-l-3"></a>(3) “Wages” and “wage rates” include all forms of pay, including, but not limited to, salary, overtime pay, bonuses, stock, stock options, profit sharing and bonus plans, life insurance, vacation and holiday pay, cleaning or gasoline allowances, hotel accommodations, reimbursement for travel expenses, and benefits. Nothing in this paragraph shall be construed to define “wages” or “wage rates” for purposes of any other section of this code.
 
@@ -1303,9 +1303,9 @@ Upon request, the Chief of the Division of Labor Standards Enforcement shall mak
 
 <a id="sec-1198.5-h-3-C"></a>(C) Obtained in connection with a promotional examination.
 
-<a id="sec-1198.5-h-4"></a>(4) Employees who are subject to the Public Safety Officers Procedural Bill of Rights (Chapter 9.7 (commencing with Section 3300) of Division 4 of Title 1 of the Government Code).
+<a id="sec-1198.5-h-4"></a>(4) Employees who are subject to the Public Safety Officers Procedural Bill of Rights (Chapter 9.7 (commencing with [Section 3300][GOV 3300]) of Division 4 of Title 1 of the Government Code).
 
-<a id="sec-1198.5-h-5"></a>(5) Employees of agencies subject to the Information Practices Act of 1977 (Title 1.8 (commencing with Section 1798) of Part 4 of Division 3 of the Civil Code).
+<a id="sec-1198.5-h-5"></a>(5) Employees of agencies subject to the Information Practices Act of 1977 (Title 1.8 (commencing with [Section 1798][CIV 1798]) of Part 4 of Division 3 of the Civil Code).
 
 <a id="sec-1198.5-i"></a>(i) If a public agency has established an independent employee relations board or commission, an employee shall first seek relief regarding any matter or dispute relating to this section from that board or commission before pursuing any available judicial remedy.
 
@@ -1529,11 +1529,11 @@ As used in this chapter:
 
 <a id="sec-1286-b"></a>(b) “Department” means the Department of Industrial Relations.
 
-<a id="sec-1286-c"></a>(c) “Minor” means any person under the age of 18 years who is required to attend school under Chapter 2 (commencing with Section 48200) and Chapter 3 (commencing with Section 48400) of Part 27 of Division 4 of Title 2 of the Education Code and any person under the age of six years. A person under the age of 18 years who is not required to attend school under Chapter 2 (commencing with Section 48200) and Chapter 3 (commencing with Section 48400) of Part 27 of Division 4 of Title 2 of the Education Code solely because that person is a nonresident of California shall still be considered a minor.
+<a id="sec-1286-c"></a>(c) “Minor” means any person under the age of 18 years who is required to attend school under Chapter 2 (commencing with Section 48200) and Chapter 3 (commencing with [Section 48400][EDC 48400]) of Part 27 of Division 4 of Title 2 of the Education Code and any person under the age of six years. A person under the age of 18 years who is not required to attend school under Chapter 2 (commencing with Section 48200) and Chapter 3 (commencing with [Section 48400][EDC 48400]) of Part 27 of Division 4 of Title 2 of the Education Code solely because that person is a nonresident of California shall still be considered a minor.
 
 <a id="sec-1286-d"></a>(d) “Labor Commissioner” means the Chief of the Division of Labor Standards Enforcement, or the chief’s deputies or agents, who shall have the authority to conduct informal hearings and determine the amount of civil penalties in accordance with this chapter.
 
-<a id="sec-1286-e"></a>(e) “Door-to-door sales” has the same meaning as “home solicitation contract or offer,” as defined in subdivision (a) of Section 1689.5 of the Civil Code, except that “door-to-door sales” is not subject to the minimum monetary limitation set forth in that subdivision.
+<a id="sec-1286-e"></a>(e) “Door-to-door sales” has the same meaning as “home solicitation contract or offer,” as defined in [subdivision (a) of Section 1689.5][CIV 1689.5(a)] of the Civil Code, except that “door-to-door sales” is not subject to the minimum monetary limitation set forth in that subdivision.
 
 <a id="sec-1286-f"></a>(f) “Entertainment industry” means motion pictures of any type, including, but not limited to, film or videotape, using any format, including, but not limited to, theatrical film, commercial, documentary, or television program, by any medium, including, but not limited to, theater, television, or videocassette; photography; recording; modeling; theatrical productions; publicity; rodeos; circuses; musical performances; advertising; and any other performances where a minor performs to entertain the public.
 
@@ -1543,7 +1543,7 @@ As used in this chapter:
 
 ### [1287.](../../../../src/law/us-ca/LAB/1287.xml "LAB1287.20172813") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1287.)
 
-If upon inspection or investigation the director determines that a person is in violation of any statutory provision or rule or regulation relating to the employment of minors, he or she may issue a citation to the person in violation. The citation may be served personally, in the same manner as provided for service of a summons as described in Chapter 4 (commencing with Section 413.10) of Title 5 of Part 2 of the Code of Civil Procedure, by certified mail with return receipt requested, or by registered mail in accordance with subdivision (c) of Section 11505 of the Government Code. Each citation shall be in writing and shall describe the nature of the violation, including reference to the statutory provisions, rule, or regulation alleged to have been violated.
+If upon inspection or investigation the director determines that a person is in violation of any statutory provision or rule or regulation relating to the employment of minors, he or she may issue a citation to the person in violation. The citation may be served personally, in the same manner as provided for service of a summons as described in Chapter 4 (commencing with [Section 413.10][CCP 413.10]) of Title 5 of Part 2 of the Code of Civil Procedure, by certified mail with return receipt requested, or by registered mail in accordance with [subdivision (c) of Section 11505][GOV 11505(c)] of the Government Code. Each citation shall be in writing and shall describe the nature of the violation, including reference to the statutory provisions, rule, or regulation alleged to have been violated.
 
 <p class="history">Amended by Stats. 2017, Ch. 28, Sec. 13.   (SB 96)   Effective June 27, 2017.</p>
 
@@ -1565,7 +1565,7 @@ Citations issued pursuant to this chapter shall be classified according to the n
 
 ### [1289.](../../../../src/law/us-ca/LAB/1289.xml "LAB1289.2006538483") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1289.)
 
-<a id="sec-1289-a"></a>(a) If a person desires to contest a citation or the proposed assessment of a civil penalty therefor, he or she shall within 15 business days after service of the citation notify the office of the Labor Commissioner that appears on the citation of his or her request for an informal hearing. The Labor Commissioner or the commissioner’s deputy or agent shall, within 30 days, hold a hearing at the conclusion of which the citation or proposed assessment of a civil penalty shall be affirmed, modified, or dismissed. The decision of the Labor Commissioner shall consist of a notice of findings, findings, and order that shall be served on all parties to the hearing within 15 days after the hearing by regular first-class mail at the last known address of the party on file with the Labor Commissioner. Service shall be completed pursuant to Section 1013 of the Code of Civil Procedure. Any amount found due by the Labor Commissioner as a result of a hearing shall become due and payable 45 days after notice of the findings and written findings and order have been mailed to the party assessed. A writ of mandate may be taken from that finding to the appropriate superior court, as long as the party agrees to pay any judgment and costs ultimately rendered by the court against the party for the assessment. The writ shall be taken within 45 days of service of the notice of findings, findings, and order thereon.
+<a id="sec-1289-a"></a>(a) If a person desires to contest a citation or the proposed assessment of a civil penalty therefor, he or she shall within 15 business days after service of the citation notify the office of the Labor Commissioner that appears on the citation of his or her request for an informal hearing. The Labor Commissioner or the commissioner’s deputy or agent shall, within 30 days, hold a hearing at the conclusion of which the citation or proposed assessment of a civil penalty shall be affirmed, modified, or dismissed. The decision of the Labor Commissioner shall consist of a notice of findings, findings, and order that shall be served on all parties to the hearing within 15 days after the hearing by regular first-class mail at the last known address of the party on file with the Labor Commissioner. Service shall be completed pursuant to [Section 1013][CCP 1013] of the Code of Civil Procedure. Any amount found due by the Labor Commissioner as a result of a hearing shall become due and payable 45 days after notice of the findings and written findings and order have been mailed to the party assessed. A writ of mandate may be taken from that finding to the appropriate superior court, as long as the party agrees to pay any judgment and costs ultimately rendered by the court against the party for the assessment. The writ shall be taken within 45 days of service of the notice of findings, findings, and order thereon.
 
 <a id="sec-1289-b"></a>(b) A person to whom a citation has been issued, shall, in lieu of contesting a citation pursuant to this section, transmit to the office of the Labor Commissioner designated on the citation the amount specified for the violation within 15 business days after issuance of the citation.
 
@@ -1581,7 +1581,7 @@ Citations issued pursuant to this chapter shall be classified according to the n
 
 ### [1290.](../../../../src/law/us-ca/LAB/1290.xml "LAB1290.2017561148") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1290.)
 
-A minor under the age of 16 years shall not be employed, permitted, or suffered to work in or in connection with any manufacturing establishment or other place of labor or employment at any time except as may be provided in this chapter or by the provisions of Part 27 (commencing with Section 48000) of the Education Code.
+A minor under the age of 16 years shall not be employed, permitted, or suffered to work in or in connection with any manufacturing establishment or other place of labor or employment at any time except as may be provided in this chapter or by the provisions of Part 27 (commencing with [Section 48000][EDC 48000]) of the Education Code.
 
 <p class="history">Amended by Stats. 2017, Ch. 561, Sec. 148.   (AB 1516)   Effective January 1, 2018.</p>
 
@@ -1771,7 +1771,7 @@ Nothing in this chapter shall be construed to prohibit a minor engaged in the de
 
 ### [1295.5.](../../../../src/law/us-ca/LAB/1295.5.xml "LAB1295.5.1998485120") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1295.5.)
 
-<a id="sec-1295.5-a"></a>(a) Notwithstanding [Section 1391][LAB 1391] of this code or Section 49116 of the Education Code, minors 14 years of age and older may be employed during the hours permitted by subdivision (b) to perform sports-attending services in professional baseball as enumerated in subsection (b) of Section 570.35 of Title 29 of the Code of Federal Regulations. No employer may employ a minor 14 or 15 years of age to perform sports-attending services in professional baseball without the prior written approval of either the school district of the school in which the minor is enrolled or the county board of education of the county in which that school district is located.
+<a id="sec-1295.5-a"></a>(a) Notwithstanding [Section 1391][LAB 1391] of this code or [Section 49116][EDC 49116] of the Education Code, minors 14 years of age and older may be employed during the hours permitted by subdivision (b) to perform sports-attending services in professional baseball as enumerated in subsection (b) of Section 570.35 of Title 29 of the Code of Federal Regulations. No employer may employ a minor 14 or 15 years of age to perform sports-attending services in professional baseball without the prior written approval of either the school district of the school in which the minor is enrolled or the county board of education of the county in which that school district is located.
 
 <a id="sec-1295.5-b"></a>(b) Any minor 14 or 15 years of age who performs sports-attending services in professional baseball pursuant to subdivision (a) may be employed outside of school hours until 12:30 a.m. during any evening preceding a nonschoolday and until 10 p.m. during any evening preceding a schoolday. No employer may employ a minor 14 or 15 years of age to perform sports-attending services in professional baseball pursuant to subdivision (a) for more than five hours in any schoolday, for more than 18 hours in any week while school is in session, for more than eight hours in any nonschoolday, or for more than 40 hours in any week that school is not in session. An employer may employ a minor 16 or 17 years of age outside of school hours to perform sports-attending services in professional baseball pursuant to subdivision (a) for up to five hours in any schoolday.
 
@@ -1809,7 +1809,7 @@ No minor under the age of 16 years shall be employed or permitted to work as a m
 
 ### [1299.](../../../../src/law/us-ca/LAB/1299.xml "LAB1299.2017561150") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1299.)
 
-Every person, or agent or officer thereof, employing minors, either directly or indirectly through third persons, shall keep on file all permits and certificates, either to work or to employ, issued under this chapter or Part 27 (commencing with Section 48000) of the Education Code. The files shall be open at all times to the inspection of the school attendance and probation officers, the State Board of Education, and the officers of the Division of Labor Standards Enforcement.
+Every person, or agent or officer thereof, employing minors, either directly or indirectly through third persons, shall keep on file all permits and certificates, either to work or to employ, issued under this chapter or Part 27 (commencing with [Section 48000][EDC 48000]) of the Education Code. The files shall be open at all times to the inspection of the school attendance and probation officers, the State Board of Education, and the officers of the Division of Labor Standards Enforcement.
 
 <p class="history">Amended by Stats. 2017, Ch. 561, Sec. 150.   (AB 1516)   Effective January 1, 2018.</p>
 
@@ -1827,7 +1827,7 @@ All certificates and permits to work or to employ shall be subject to cancellati
 
 <a id="sec-1301-a"></a>(a) The provisions of this chapter concerning the employment of minors, and the civil penalties for violations of those provisions, are fully applicable to every person who owns or controls the real property upon which a minor is employed, whether or not that person is the minor’s employer, if the minor’s employment is for the benefit of the person, and the person has knowingly permitted the violation or continuation of violations.
 
-<a id="sec-1301-b"></a>(b) The posting of a notice pursuant to Section 49140 of the Education Code does not exempt any person from this chapter.
+<a id="sec-1301-b"></a>(b) The posting of a notice pursuant to [Section 49140][EDC 49140] of the Education Code does not exempt any person from this chapter.
 
 <p class="history">Amended by Stats. 2017, Ch. 561, Sec. 151.   (AB 1516)   Effective January 1, 2018.</p>
 
@@ -1835,7 +1835,7 @@ All certificates and permits to work or to employ shall be subject to cancellati
 
 ### [1302.](../../../../src/law/us-ca/LAB/1302.xml "LAB1302.2017561152") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1302.)
 
-The attendance supervisor, who is a full-time attendance supervisor performing no other duties, of any county, city and county, or school district in which any place of employment is situated, or the probation officer of the county, may at any time, enter the place of employment for the purpose of examining permits to work or to employ of all minors employed in the place of employment, or for the purpose of investigating violations of this chapter or of Chapter 2 (commencing with Section 48200), 3 (commencing with Section 48400), or 7 (commencing with Section 49100) of Part 27 of the Education Code. If an attendance supervisor or probation officer is denied entrance to the place of employment, or if any violations of laws relating to the employment of minors are found to exist, the attendance supervisor or probation officer shall report the denial of entrance or the violation to the Labor Commissioner. The report shall be made within 48 hours and shall be in writing, setting forth the fact that he or she has good cause to believe that these laws are being violated in the place of employment, and describing the nature of the violation.
+The attendance supervisor, who is a full-time attendance supervisor performing no other duties, of any county, city and county, or school district in which any place of employment is situated, or the probation officer of the county, may at any time, enter the place of employment for the purpose of examining permits to work or to employ of all minors employed in the place of employment, or for the purpose of investigating violations of this chapter or of Chapter 2 (commencing with [Section 48200][EDC 48200]), 3 (commencing with [Section 48400][EDC 48400]), or 7 (commencing with [Section 49100][EDC 49100]) of Part 27 of the Education Code. If an attendance supervisor or probation officer is denied entrance to the place of employment, or if any violations of laws relating to the employment of minors are found to exist, the attendance supervisor or probation officer shall report the denial of entrance or the violation to the Labor Commissioner. The report shall be made within 48 hours and shall be in writing, setting forth the fact that he or she has good cause to believe that these laws are being violated in the place of employment, and describing the nature of the violation.
 
 <p class="history">Amended by Stats. 2017, Ch. 561, Sec. 152.   (AB 1516)   Effective January 1, 2018.</p>
 
@@ -1861,7 +1861,7 @@ Failure to produce any permit or certificate either to work or to employ is prim
 
 <a id="sec-1305-a"></a>(a) All fines and penalties collected under this chapter, other than as the result of a judicial proceeding to enforce collection, shall be paid to the department in the form of remittances payable to the Department of Industrial Relations. The department shall transmit the payments to the State Treasury and the payments shall be credited to the General Fund.
 
-<a id="sec-1305-b"></a>(b) Notwithstanding Section 1463 of the Penal Code, all fines and penalties collected in judicial proceedings to enforce their collection, except for the civil penalties that are assessed and collected pursuant to Sections 1287, 1288, and 1289, shall be allocated pursuant to court order. The court shall direct that 50 percent of the fines and penalties assessed shall be transmitted to the county treasury, if prosecuted by the district attorney or the county counsel, or to the city treasury, if prosecuted by the city attorney, 25 percent of the fines and penalties assessed shall be transmitted to the Department of Industrial Relations to be available, upon appropriation by the Legislature, for the purpose of recovering costs incurred by the department pursuant to this chapter, and 25 percent of the fines and penalties assessed be transmitted to the Treasurer for deposit in the State Treasury to the credit of the General Fund.
+<a id="sec-1305-b"></a>(b) Notwithstanding [Section 1463][PEN 1463] of the Penal Code, all fines and penalties collected in judicial proceedings to enforce their collection, except for the civil penalties that are assessed and collected pursuant to Sections 1287, 1288, and 1289, shall be allocated pursuant to court order. The court shall direct that 50 percent of the fines and penalties assessed shall be transmitted to the county treasury, if prosecuted by the district attorney or the county counsel, or to the city treasury, if prosecuted by the city attorney, 25 percent of the fines and penalties assessed shall be transmitted to the Department of Industrial Relations to be available, upon appropriation by the Legislature, for the purpose of recovering costs incurred by the department pursuant to this chapter, and 25 percent of the fines and penalties assessed be transmitted to the Treasurer for deposit in the State Treasury to the credit of the General Fund.
 
 <p class="history">Amended by Stats. 2017, Ch. 561, Sec. 155.   (AB 1516)   Effective January 1, 2018.</p>
 
@@ -1869,7 +1869,7 @@ Failure to produce any permit or certificate either to work or to employ is prim
 
 ### [1307.](../../../../src/law/us-ca/LAB/1307.xml "LAB1307.1965157") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1307.)
 
-All minors coming within the provisions of Division 9 (commencing with Section 10501) of the Education Code shall be placed or delivered into the custody of the school district authorities of the county or city in which they are found illegally at work.
+All minors coming within the provisions of Division 9 (commencing with [Section 10501][EDC 10501]) of the Education Code shall be placed or delivered into the custody of the school district authorities of the county or city in which they are found illegally at work.
 
 <p class="history">Amended by Stats. 1965, Ch. 157.</p>
 
@@ -1941,7 +1941,7 @@ Any person who willfully violates this section shall, upon conviction, be subjec
 
 <a id="sec-1308.2-f-2"></a>(2) A person solely providing transportation for hire, who is not otherwise subject to the registration requirements of subdivision (a).
 
-<a id="sec-1308.2-f-3"></a>(3) A person acting on behalf of a trustee or charitable corporation, as defined in Sections 12582 and 12582.1, respectively, of the Government Code, or of any entity described in Section 12583 of the Government Code.
+<a id="sec-1308.2-f-3"></a>(3) A person acting on behalf of a trustee or charitable corporation, as defined in Sections 12582 and 12582.1, respectively, of the Government Code, or of any entity described in [Section 12583][GOV 12583] of the Government Code.
 
 <p class="history">Added by Stats. 1994, Ch. 1175, Sec. 20.   Effective January 1, 1995.</p>
 
@@ -1973,7 +1973,7 @@ Any person who willfully violates this section shall, upon conviction, be subjec
 
 <a id="sec-1308.3-f"></a>(f) Any person or entity, or any agent or officer thereof, who violates subdivision (a) or (d), and any parent or guardian who knowingly permits a minor in his or her custody to be employed in door-to-door sales specified in subdivision (a) by an unregistered person or entity, or permits any minor to be employed in violation hereof, is guilty of a misdemeanor, punishable by a fine of one thousand dollars (\$1,000) per affected minor for the first conviction for a violation, two thousand five hundred dollars (\$2,500) per affected minor for the second conviction for a violation, and ten thousand dollars (\$10,000) per affected minor for a third or subsequent conviction for a violation.
 
-<a id="sec-1308.3-g"></a>(g) This section does not apply to any trustee or charitable corporation, as defined in Sections 12582 and 12582.1, respectively, of the Government Code, or to any entity described in Section 12583 of the Government Code.
+<a id="sec-1308.3-g"></a>(g) This section does not apply to any trustee or charitable corporation, as defined in Sections 12582 and 12582.1, respectively, of the Government Code, or to any entity described in [Section 12583][GOV 12583] of the Government Code.
 
 <p class="history">Amended by Stats. 2017, Ch. 561, Sec. 157.   (AB 1516)   Effective January 1, 2018.</p>
 
@@ -2015,7 +2015,7 @@ The Labor Commissioner may revoke, suspend, or refuse to renew any registration 
 
 <a id="sec-1308.5-a-7"></a>(7) The employment of any minor as an advertising or photographic model.
 
-<a id="sec-1308.5-a-8"></a>(8) The employment or appearance of any minor pursuant to a contract approved by the superior court under Chapter 3 (commencing with Section 6750) of Part 3 of Division 11 of the Family Code.
+<a id="sec-1308.5-a-8"></a>(8) The employment or appearance of any minor pursuant to a contract approved by the superior court under Chapter 3 (commencing with [Section 6750][FAM 6750]) of Part 3 of Division 11 of the Family Code.
 
 <a id="sec-1308.5-b"></a>(b) Any person, or the agent, manager, superintendent, or officer thereof, employing either directly or indirectly through third persons, or any parent or guardian of a minor who employs, or permits any minor to be employed in violation of any of the provisions of this section is guilty of a misdemeanor. Failure to produce the written consent from the Labor Commissioner is prima facie evidence of the illegal employment of any minor whose written consent is not produced.
 
@@ -2063,9 +2063,9 @@ The Labor Commissioner may require the authority charged with the issuance of ag
 
 ### [1308.9.](../../../../src/law/us-ca/LAB/1308.9.xml "LAB1308.9.20036674") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1308.9.)
 
-<a id="sec-1308.9-a"></a>(a) If the Labor Commissioner provides written consent pursuant to [Section 1308.5][LAB 1308.5] for the employment of a minor under a contract described in Section 6750 of the Family Code, that consent shall be void after the expiration of 10 business days from the date written consent was granted, unless it is attached to a true and correct copy of the trustee’s statement evidencing the establishment on behalf of the minor of a “Coogan Trust Account” pursuant to Chapter 3 (commencing with Section 6750) of Part 3 of Division 11 of the Family Code. If the written consent is attached to a true and correct copy of that trustee’s statement, the written consent shall be valid for a six-month period.
+<a id="sec-1308.9-a"></a>(a) If the Labor Commissioner provides written consent pursuant to [Section 1308.5][LAB 1308.5] for the employment of a minor under a contract described in [Section 6750][FAM 6750] of the Family Code, that consent shall be void after the expiration of 10 business days from the date written consent was granted, unless it is attached to a true and correct copy of the trustee’s statement evidencing the establishment on behalf of the minor of a “Coogan Trust Account” pursuant to Chapter 3 (commencing with [Section 6750][FAM 6750]) of Part 3 of Division 11 of the Family Code. If the written consent is attached to a true and correct copy of that trustee’s statement, the written consent shall be valid for a six-month period.
 
-<a id="sec-1308.9-b"></a>(b) A person may not apply for the written consent of the Labor Commissioner to employ the same minor under a contract described in Section 6750 of the Family Code more than once in any six-month period. If written consent is issued by the Labor Commissioner for the employment of the same minor more than once within any six-month period, the earliest dated written consent shall be valid and any other written consent issued during that six-month period shall be void.
+<a id="sec-1308.9-b"></a>(b) A person may not apply for the written consent of the Labor Commissioner to employ the same minor under a contract described in [Section 6750][FAM 6750] of the Family Code more than once in any six-month period. If written consent is issued by the Labor Commissioner for the employment of the same minor more than once within any six-month period, the earliest dated written consent shall be valid and any other written consent issued during that six-month period shall be void.
 
 <p class="history">Added by Stats. 2003, Ch. 667, Sec. 4.   Effective January 1, 2004.</p>
 
@@ -2111,9 +2111,9 @@ Any person who willfully violates this section shall, upon conviction, be subjec
 
 ### [1309.5.](../../../../src/law/us-ca/LAB/1309.5.xml "LAB1309.5.19898065") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1309.5.)
 
-<a id="sec-1309.5-a"></a>(a) Every person who, with knowledge that a person is a minor under 18 years of age, or who, while in possession of these facts that he or she should reasonably know that the person is a minor under 18 years of age, knowingly sells or distributes for resale films, photographs, slides, or magazines which depict a minor under 18 years of age engaged in sexual conduct as defined in Section 311.4 of the Penal Code, shall determine the names and addresses of persons from whom this material is obtained, and shall keep a record of these names and addresses. These records shall be kept for a period of three years after the material is obtained, and shall be kept confidential except that they shall be available to law enforcement officers as described in Section 830.1 and subdivision (h) of Section 830.3 of the Penal Code upon request.
+<a id="sec-1309.5-a"></a>(a) Every person who, with knowledge that a person is a minor under 18 years of age, or who, while in possession of these facts that he or she should reasonably know that the person is a minor under 18 years of age, knowingly sells or distributes for resale films, photographs, slides, or magazines which depict a minor under 18 years of age engaged in sexual conduct as defined in [Section 311.4][PEN 311.4] of the Penal Code, shall determine the names and addresses of persons from whom this material is obtained, and shall keep a record of these names and addresses. These records shall be kept for a period of three years after the material is obtained, and shall be kept confidential except that they shall be available to law enforcement officers as described in Section 830.1 and [subdivision (h) of Section 830.3][PEN 830.3(h)] of the Penal Code upon request.
 
-<a id="sec-1309.5-b"></a>(b) Every retailer who knows or reasonably should know that films, photographs, slides, or magazines depict a minor under the age of 18 years engaged in sexual conduct as defined in Section 311.4 of the Penal Code, shall keep a record of the names and addresses of persons from whom this material is acquired. These records shall be kept for a period of three years after the material is acquired, and shall be kept confidential except that they shall be available to law enforcement officers as described in Section 830.1 and subdivision (h) of Section 830.3 of the Penal Code upon request.
+<a id="sec-1309.5-b"></a>(b) Every retailer who knows or reasonably should know that films, photographs, slides, or magazines depict a minor under the age of 18 years engaged in sexual conduct as defined in [Section 311.4][PEN 311.4] of the Penal Code, shall keep a record of the names and addresses of persons from whom this material is acquired. These records shall be kept for a period of three years after the material is acquired, and shall be kept confidential except that they shall be available to law enforcement officers as described in Section 830.1 and [subdivision (h) of Section 830.3][PEN 830.3(h)] of the Penal Code upon request.
 
 <a id="sec-1309.5-c"></a>(c) The failure to keep and maintain the records described in subdivisions (a) and (b) for a period of three years after the obtaining or acquisition of this material is a misdemeanor. Disclosure of these records by law enforcement officers, except in the performance of their duties, is a misdemeanor.
 
@@ -2209,7 +2209,7 @@ As used in this chapter, unless the context otherwise indicates:
 
 <a id="sec-1391-a-4-A"></a>(A) The minor is employed in personal attendant occupations, as defined in the Industrial Welfare Commission Minimum Wage Order No. 15 (8 Cal. Code Regs. Sec. 11150), school-approved work experience, or cooperative vocational education programs.
 
-<a id="sec-1391-a-4-B"></a>(B) The minor has been issued a permit to work pursuant to subdivision (c) of Section 49112 of the Education Code and is employed in accordance with the provisions of that permit.
+<a id="sec-1391-a-4-B"></a>(B) The minor has been issued a permit to work pursuant to [subdivision (c) of Section 49112][EDC 49112(c)] of the Education Code and is employed in accordance with the provisions of that permit.
 
 <a id="sec-1391-b"></a>(b) For purposes of this section, “schoolday” means any day in which a minor is required to attend school for 240 minutes or more.
 
@@ -2231,7 +2231,7 @@ Minors 16 years of age or older and under the age of 18 years enrolled in work e
 
 ### [1391.2.](../../../../src/law/us-ca/LAB/1391.2.xml "LAB1391.2.1977765") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1391.2.)
 
-<a id="sec-1391.2-a"></a>(a) Notwithstanding Sections 1391 and 1391.1, any minor under 18 years of age who has been graduated from a high school maintaining a four-year course above the eighth grade of the elementary schools, or who has had an equal amount of education in a private school or by private tuition, or who has been awarded a certificate of proficiency pursuant to Section 48412 of the Education Code, may be employed for the same hours as an adult may be employed in performing the same work.
+<a id="sec-1391.2-a"></a>(a) Notwithstanding Sections 1391 and 1391.1, any minor under 18 years of age who has been graduated from a high school maintaining a four-year course above the eighth grade of the elementary schools, or who has had an equal amount of education in a private school or by private tuition, or who has been awarded a certificate of proficiency pursuant to [Section 48412][EDC 48412] of the Education Code, may be employed for the same hours as an adult may be employed in performing the same work.
 
 <a id="sec-1391.2-b"></a>(b) Notwithstanding the provisions of the orders of the Industrial Welfare Commission, no employer shall pay any minor described in this section in his employ at wage rates less than the rates paid to adult employees in the same establishment for the same quantity and quality of the same classification of work; provided, however, that nothing herein shall prohibit a variation of rates of pay for such minors and adult employees engaged in the same classification of work based upon a difference in seniority, length of service, ability, skill, difference in duties or services performed, whether regularly or occasionally, difference in the shift or time of day worked, hours of work, or other reasonable differentiation, when exercised in good faith.
 
@@ -2249,7 +2249,7 @@ Every person who has a minor under his or her control, as a ward or an apprentic
 
 ### [1393.](../../../../src/law/us-ca/LAB/1393.xml "LAB1393.2017561166") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1393.)
 
-<a id="sec-1393-a"></a>(a) Notwithstanding any other provision of this chapter and Article 2 (commencing with Section 49110) of Chapter 7 of Part 27 of Division 4 of Title 2 of the Education Code, the Labor Commissioner may issue an exemption from laws regulating the employment of minors to employers operating agricultural packing plants that employ minors 16 and 17 years of age during any day during which school is not in session, for up to 10 hours per day during the peak harvest season. These exemptions shall only be granted if they do not materially affect the safety and welfare of minor employees and will prevent undue hardship on the employer. The Labor Commissioner may require an inspection of an agricultural packing plant prior to issuing an exemption.
+<a id="sec-1393-a"></a>(a) Notwithstanding any other provision of this chapter and Article 2 (commencing with [Section 49110][EDC 49110]) of Chapter 7 of Part 27 of Division 4 of Title 2 of the Education Code, the Labor Commissioner may issue an exemption from laws regulating the employment of minors to employers operating agricultural packing plants that employ minors 16 and 17 years of age during any day during which school is not in session, for up to 10 hours per day during the peak harvest season. These exemptions shall only be granted if they do not materially affect the safety and welfare of minor employees and will prevent undue hardship on the employer. The Labor Commissioner may require an inspection of an agricultural packing plant prior to issuing an exemption.
 
 <a id="sec-1393-b"></a>(b) Any exemption granted pursuant to subdivision (a) shall be in writing to be effective, and may be revoked after reasonable notice is given, in writing, by the Labor Commissioner. Any notice of revocation shall include the reason for the revocation.
 
@@ -2265,7 +2265,7 @@ This chapter and Chapter 2 (commencing with [Section 1285][LAB 1285]) do not pro
 
 <a id="sec-1394-a"></a>(a) The employment of any minor at agricultural, horticultural, viticultural, or domestic labor during the time the public schools are not in session, or during other than school hours, when the work performed is for or under the control of his parent or guardian and is performed upon or in connection with premises owned, operated or controlled by the parent or guardian. However, nothing herein shall permit children under schoolage to work at these occupations while the public schools are in session.
 
-<a id="sec-1394-b"></a>(b) The full-time employment of minors who meet all other legal employment requirements, if they are exempt from compulsory school attendance under Section 48231 of the Education Code.
+<a id="sec-1394-b"></a>(b) The full-time employment of minors who meet all other legal employment requirements, if they are exempt from compulsory school attendance under [Section 48231][EDC 48231] of the Education Code.
 
 <p class="history">Amended by Stats. 2017, Ch. 561, Sec. 168.   (AB 1516)   Effective January 1, 2018.</p>
 
@@ -2365,7 +2365,7 @@ The definitions set forth in this section shall govern the construction and mean
 
 <a id="sec-1401-d-2"></a>(2) As part of its regular data reporting of the Cal-WARN Act, the Employment Development Department shall publish a summary of the notices received pursuant to this subdivision on its internet website. The department shall also post a quarterly statewide summary of technology displacements reported pursuant to this article.
 
-<a id="sec-1401-e"></a>(e) An employer required to give notice of any mass layoff, relocation, or termination under this chapter shall include in the notice a description of the statewide food assistance program known as CalFresh (Chapter 10 (commencing with Section 18900) of Part 6 of Division 9 of the Welfare and Institutions Code), the CalFresh benefits helpline, and a link to the CalFresh internet website.
+<a id="sec-1401-e"></a>(e) An employer required to give notice of any mass layoff, relocation, or termination under this chapter shall include in the notice a description of the statewide food assistance program known as CalFresh (Chapter 10 (commencing with [Section 18900][WIC 18900]) of Part 6 of Division 9 of the Welfare and Institutions Code), the CalFresh benefits helpline, and a link to the CalFresh internet website.
 
 <a id="sec-1401-f"></a>(f) An employer required to give notice of any mass layoff, relocation, or termination under this chapter shall include in the notice a functioning email and telephone number of the employer for contact.
 
@@ -2453,7 +2453,7 @@ The definitions set forth in this section shall govern the construction and mean
 
 <a id="sec-1402.7-c-4"></a>(4) A summary of existing research regarding the effects of artificial intelligence on businesses’ hiring needs and practices.
 
-<a id="sec-1402.7-d"></a>(d) The report specified in subdivision (b) shall be submitted to the Legislature pursuant to Section 9795 of the Government Code.
+<a id="sec-1402.7-d"></a>(d) The report specified in subdivision (b) shall be submitted to the Legislature pursuant to [Section 9795][GOV 9795] of the Government Code.
 
 <a id="sec-1402.7-e"></a>(e) This section shall remain in effect only until January 1, 2029, and as of that date is repealed.
 
@@ -2497,9 +2497,9 @@ If the court determines that an employer conducted a reasonable investigation in
 
 #### [1407.](../../../../src/law/us-ca/LAB/1407.xml "LAB1407.20027801") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1407.)
 
-<a id="sec-1407-a"></a>(a) Payments to a person under [subdivision (a) of Section 1402][LAB 1402(a)] by an employer who has failed to provide the advance notice of facility closure required by this chapter or the federal Worker Adjustment and Retraining Notification Act (29 U.S.C. Sec. 2101 et seq.) may not be construed as wages or compensation for personal services under Article 2 (commencing with Section 926) of Chapter 4 of Part 1 of Division 1 of the Unemployment Insurance Code.
+<a id="sec-1407-a"></a>(a) Payments to a person under [subdivision (a) of Section 1402][LAB 1402(a)] by an employer who has failed to provide the advance notice of facility closure required by this chapter or the federal Worker Adjustment and Retraining Notification Act (29 U.S.C. Sec. 2101 et seq.) may not be construed as wages or compensation for personal services under Article 2 (commencing with [Section 926][UIC 926]) of Chapter 4 of Part 1 of Division 1 of the Unemployment Insurance Code.
 
-<a id="sec-1407-b"></a>(b) Benefits payable under Chapter 5 (commencing with Section 1251) of Part 1 of Division 1 of the Unemployment Insurance Code may not be denied or reduced because of the receipt of payments related to an employer’s violation of this chapter or the federal Worker Adjustment and Retraining Notification Act (29 U.S.C. Sec. 2101 et seq.).
+<a id="sec-1407-b"></a>(b) Benefits payable under Chapter 5 (commencing with [Section 1251][UIC 1251]) of Part 1 of Division 1 of the Unemployment Insurance Code may not be denied or reduced because of the receipt of payments related to an employer’s violation of this chapter or the federal Worker Adjustment and Retraining Notification Act (29 U.S.C. Sec. 2101 et seq.).
 
 <p class="history">Added by Stats. 2002, Ch. 780, Sec. 1.   Effective January 1, 2003.</p>
 
@@ -2579,12 +2579,60 @@ This article shall not be construed to permit withholding or denial of payments,
 
 #### [1413.](../../../../src/law/us-ca/LAB/1413.xml "LAB1413.20227524") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1413.)
 
-The Labor Commissioner and the Employment Development Department may adopt rules and regulations as necessary and proper to effectuate the purposes of this article, in accordance with Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code.
+The Labor Commissioner and the Employment Development Department may adopt rules and regulations as necessary and proper to effectuate the purposes of this article, in accordance with Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <p class="history">Added by Stats. 2022, Ch. 752, Sec. 4.   (AB 1601)   Effective January 1, 2023.</p>
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 2406]: ../../BPC/division-2/chapter-5.md#sec-2406
+[CCP 1013]: ../../CCP/part-2/title-14.md#sec-1013
+[CCP 413.10]: ../../CCP/part-2/title-5.md#sec-413.10
+[CIV 1689.5(a)]: ../../CIV/division-3/part-2.md#sec-1689.5-a
+[CIV 1798]: ../../CIV/division-3/part-4/title-1.8.md#sec-1798
+[CONS IV-12.5]: ../../CONS/article-iv/README.md#sec-IV-12.5
+[CONS XI-5]: ../../CONS/article-xi/README.md#sec-XI-5
+[EDC 10501]: ../../EDC/title-1/division-1/part-7.md#sec-10501
+[EDC 48000]: ../../EDC/title-2/division-4/part-27/chapter-1.md#sec-48000
+[EDC 48200]: ../../EDC/title-2/division-4/part-27/chapter-2.md#sec-48200
+[EDC 48231]: ../../EDC/title-2/division-4/part-27/chapter-2.md#sec-48231
+[EDC 48400]: ../../EDC/title-2/division-4/part-27/chapter-3.md#sec-48400
+[EDC 48412]: ../../EDC/title-2/division-4/part-27/chapter-3.md#sec-48412
+[EDC 49100]: ../../EDC/title-2/division-4/part-27/chapter-7.md#sec-49100
+[EDC 49110]: ../../EDC/title-2/division-4/part-27/chapter-7.md#sec-49110
+[EDC 49112(c)]: ../../EDC/title-2/division-4/part-27/chapter-7.md#sec-49112-c
+[EDC 49116]: ../../EDC/title-2/division-4/part-27/chapter-7.md#sec-49116
+[EDC 49140]: ../../EDC/title-2/division-4/part-27/chapter-7.md#sec-49140
+[FAM 6750]: ../../FAM/division-11/part-3.md#sec-6750
+[GOV 10231.5]: ../../GOV/title-2/division-2.md#sec-10231.5
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
+[GOV 11346]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11346
+[GOV 11505(c)]: ../../GOV/title-2/division-3/part-1/chapter-5.md#sec-11505-c
+[GOV 12583]: ../../GOV/title-2/division-3/part-2/chapter-6.md#sec-12583
+[GOV 12926]: ../../GOV/title-2/division-3/part-2.8.md#sec-12926
+[GOV 14825]: ../../GOV/title-2/division-3/part-5.5.md#sec-14825
+[GOV 16418]: ../../GOV/title-2/division-4/part-2.md#sec-16418
+[GOV 19130]: ../../GOV/title-2/division-5/part-2.md#sec-19130
+[GOV 3300]: ../../GOV/title-1/division-4/chapter-9.7.md#sec-3300
+[GOV 9795]: ../../GOV/title-2/division-2.md#sec-9795
+[HSC 1204(a)]: ../../HSC/division-2/chapter-1.md#sec-1204-a
+[HSC 1204(b)]: ../../HSC/division-2/chapter-1.md#sec-1204-b
+[HSC 1204.1]: ../../HSC/division-2/chapter-1.md#sec-1204.1
+[HSC 1206]: ../../HSC/division-2/chapter-1.md#sec-1206
+[HSC 1206(b)]: ../../HSC/division-2/chapter-1.md#sec-1206-b
+[HSC 1206(c)]: ../../HSC/division-2/chapter-1.md#sec-1206-c
+[HSC 1206(h)]: ../../HSC/division-2/chapter-1.md#sec-1206-h
+[HSC 124840]: ../../HSC/division-106/part-4.md#sec-124840
+[HSC 1250]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250
+[HSC 1250(a)]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250-a
+[HSC 1250(b)]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250-b
+[HSC 1250(c)]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250-c
+[HSC 1250(f)]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250-f
+[HSC 1250.2]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250.2
+[HSC 128755]: ../../HSC/division-107/part-5.md#sec-128755
+[HSC 1569.2]: ../../HSC/division-2/chapter-3.2.md#sec-1569.2
+[HSC 1727(a)]: ../../HSC/division-2/chapter-8.md#sec-1727-a
+[HSC 18897]: ../../HSC/division-13/part-2.4.md#sec-18897
 [LAB 1140.4(a)]: part-3.5.md#sec-1140.4-a
 [LAB 1140.4(c)]: part-3.5.md#sec-1140.4-c
 [LAB 1174]: #sec-1174
@@ -2649,3 +2697,15 @@ The Labor Commissioner and the Employment Development Department may adopt rules
 [LAB 98.3]: ../division-1/chapter-4.md#sec-98.3
 [LAB 98.7(b)]: ../division-1/chapter-4.md#sec-98.7-b
 [LAB 98.74]: ../division-1/chapter-4.md#sec-98.74
+[PCC 10100]: ../../PCC/division-2/part-2.md#sec-10100
+[PEN 1463]: ../../PEN/part-2/title-11.md#sec-1463
+[PEN 311.4]: ../../PEN/part-1/title-9.md#sec-311.4
+[PEN 7]: ../../PEN/preliminary-provisions/README.md#sec-7
+[PEN 830.3(h)]: ../../PEN/part-2/title-3.md#sec-830.3-h
+[PRC 14507.5]: ../../PRC/division-12.1/chapter-2.md#sec-14507.5
+[UIC 1251]: ../../UIC/division-1/part-1/chapter-5.md#sec-1251
+[UIC 926]: ../../UIC/division-1/part-1/chapter-4.md#sec-926
+[WIC 14169.50]: ../../WIC/division-9/part-3/chapter-7/article-5.230.md#sec-14169.50
+[WIC 14169.59(b)]: ../../WIC/division-9/part-3/chapter-7/article-5.230.md#sec-14169.59-b
+[WIC 18900]: ../../WIC/division-9/part-6/chapter-10.md#sec-18900
+[WIC 5675]: ../../WIC/division-5/part-2.md#sec-5675

@@ -2,10 +2,10 @@
 source: https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip
 archive_sha256: 6e46b75d06033d570226cb1ab5cf4a1e5651ee5fe810bf467c466f070431025b
 downloaded: "2026-12-30"
-codes_committed: [LAB]
-sections_committed: 2673
-sections_effective_after_download: 72
-sections_without_effective_date: 1254
+codes_committed: [BPC, CCP, CIV, COM, CONS, CORP, EDC, ELEC, EVID, FAC, FAM, FGC, FIN, GOV, HNC, HSC, INS, LAB, MVC, PCC, PEN, PRC, PROB, PUC, RTC, SHC, UIC, VEH, WAT, WIC]
+sections_committed: 163461
+sections_effective_after_download: 3920
+sections_without_effective_date: 67439
 ---
 
 # California codes and Constitution
@@ -14,7 +14,7 @@ This folder holds sections of the California codes and Constitution, copied byte
 
 ## Effective dates
 
-The archive includes sections that take effect after the download date. By the EFFECTIVE_DATE column of `LAW_SECTION_TBL.dat`, 72 of the 2673 sections here do: 72 on 2027-01-01. For 70 of them the archive has no other version of the section, so any earlier text of it is not in this folder. For 1254 sections the column has no date.
+The archive includes sections that take effect after the download date. By the EFFECTIVE_DATE column of `LAW_SECTION_TBL.dat`, 3920 of the 163461 sections here do: 3920 on 2027-01-01. For 3656 of them the archive has no other version of the section, so any earlier text of it is not in this folder. For 67439 sections the column has no date.
 
 Neither being in this folder nor an effective date shows that a section is operative. Read the whole section and its history line. For example, Labor Code 226.7 took effect in 2020 but this version became operative on January 1, 2027; Labor Code 2810.8 took effect on January 1, 2027, and its history line says it became inoperative the same day; Labor Code 1063.5 says it remains in effect only until December 31, 2014, and is repealed as of that date, and the archive still marks it active.
 
@@ -43,33 +43,33 @@ Neither being in this folder nor an effective date shows that a section is opera
 
 | Code | Abbreviation | Sections in this repository | Table of contents |
 | --- | --- | --- | --- |
-| Business and Professions Code | BPC | 0 | not in this repository |
-| Code of Civil Procedure | CCP | 0 | not in this repository |
-| Civil Code | CIV | 0 | not in this repository |
-| Commercial Code | COM | 0 | not in this repository |
-| Corporations Code | CORP | 0 | not in this repository |
-| Education Code | EDC | 0 | not in this repository |
-| Elections Code | ELEC | 0 | not in this repository |
-| Evidence Code | EVID | 0 | not in this repository |
-| Family Code | FAM | 0 | not in this repository |
-| Financial Code | FIN | 0 | not in this repository |
-| Fish and Game Code | FGC | 0 | not in this repository |
-| Food and Agricultural Code | FAC | 0 | not in this repository |
-| Government Code | GOV | 0 | not in this repository |
-| Harbors and Navigation Code | HNC | 0 | not in this repository |
-| Health and Safety Code | HSC | 0 | not in this repository |
-| Insurance Code | INS | 0 | not in this repository |
+| Business and Professions Code | BPC | 10630 | [Business and Professions Code](../../../law/us-ca/BPC/README.md) |
+| Code of Civil Procedure | CCP | 3431 | [Code of Civil Procedure](../../../law/us-ca/CCP/README.md) |
+| Civil Code | CIV | 4139 | [Civil Code](../../../law/us-ca/CIV/README.md) |
+| Commercial Code | COM | 672 | [Commercial Code](../../../law/us-ca/COM/README.md) |
+| Corporations Code | CORP | 2435 | [Corporations Code](../../../law/us-ca/CORP/README.md) |
+| Education Code | EDC | 11704 | [Education Code](../../../law/us-ca/EDC/README.md) |
+| Elections Code | ELEC | 2393 | [Elections Code](../../../law/us-ca/ELEC/README.md) |
+| Evidence Code | EVID | 507 | [Evidence Code](../../../law/us-ca/EVID/README.md) |
+| Family Code | FAM | 1633 | [Family Code](../../../law/us-ca/FAM/README.md) |
+| Financial Code | FIN | 3305 | [Financial Code](../../../law/us-ca/FIN/README.md) |
+| Fish and Game Code | FGC | 2318 | [Fish and Game Code](../../../law/us-ca/FGC/README.md) |
+| Food and Agricultural Code | FAC | 9684 | [Food and Agricultural Code](../../../law/us-ca/FAC/README.md) |
+| Government Code | GOV | 22048 | [Government Code](../../../law/us-ca/GOV/README.md) |
+| Harbors and Navigation Code | HNC | 1334 | [Harbors and Navigation Code](../../../law/us-ca/HNC/README.md) |
+| Health and Safety Code | HSC | 17876 | [Health and Safety Code](../../../law/us-ca/HSC/README.md) |
+| Insurance Code | INS | 4611 | [Insurance Code](../../../law/us-ca/INS/README.md) |
 | Labor Code | LAB | 2673 | [Labor Code](../../../law/us-ca/LAB/README.md) |
-| Military and Veterans Code | MVC | 0 | not in this repository |
-| Penal Code | PEN | 0 | not in this repository |
-| Probate Code | PROB | 0 | not in this repository |
-| Public Contract Code | PCC | 0 | not in this repository |
-| Public Resources Code | PRC | 0 | not in this repository |
-| Public Utilities Code | PUC | 0 | not in this repository |
-| Revenue and Taxation Code | RTC | 0 | not in this repository |
-| Streets and Highways Code | SHC | 0 | not in this repository |
-| Unemployment Insurance Code | UIC | 0 | not in this repository |
-| Vehicle Code | VEH | 0 | not in this repository |
-| Water Code | WAT | 0 | not in this repository |
-| Welfare and Institutions Code | WIC | 0 | not in this repository |
-| California Constitution | CONS | 0 | not in this repository |
+| Military and Veterans Code | MVC | 1265 | [Military and Veterans Code](../../../law/us-ca/MVC/README.md) |
+| Penal Code | PEN | 5812 | [Penal Code](../../../law/us-ca/PEN/README.md) |
+| Probate Code | PROB | 2718 | [Probate Code](../../../law/us-ca/PROB/README.md) |
+| Public Contract Code | PCC | 1691 | [Public Contract Code](../../../law/us-ca/PCC/README.md) |
+| Public Resources Code | PRC | 8269 | [Public Resources Code](../../../law/us-ca/PRC/README.md) |
+| Public Utilities Code | PUC | 7620 | [Public Utilities Code](../../../law/us-ca/PUC/README.md) |
+| Revenue and Taxation Code | RTC | 7367 | [Revenue and Taxation Code](../../../law/us-ca/RTC/README.md) |
+| Streets and Highways Code | SHC | 4643 | [Streets and Highways Code](../../../law/us-ca/SHC/README.md) |
+| Unemployment Insurance Code | UIC | 1126 | [Unemployment Insurance Code](../../../law/us-ca/UIC/README.md) |
+| Vehicle Code | VEH | 3840 | [Vehicle Code](../../../law/us-ca/VEH/README.md) |
+| Water Code | WAT | 10142 | [Water Code](../../../law/us-ca/WAT/README.md) |
+| Welfare and Institutions Code | WIC | 7199 | [Welfare and Institutions Code](../../../law/us-ca/WIC/README.md) |
+| California Constitution | CONS | 376 | [California Constitution](../../../law/us-ca/CONS/README.md) |

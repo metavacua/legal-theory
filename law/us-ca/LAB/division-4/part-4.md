@@ -105,7 +105,7 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 ### [5307.1.](../../../../src/law/us-ca/LAB/5307.1.xml "LAB5307.1.201236374") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.1.)
 
-<a id="sec-5307.1-a"></a><a id="sec-5307.1-a-1"></a>(a) (1) The administrative director, after public hearings, shall adopt and revise periodically an official medical fee schedule that shall establish reasonable maximum fees paid for medical services other than physician services, drugs and pharmacy services, health care facility fees, home health care, and all other treatment, care, services, and goods described in [Section 4600][LAB 4600] and provided pursuant to this section. Except for physician services, all fees shall be in accordance with the fee-related structure and rules of the relevant Medicare and Medi-Cal payment systems, provided that employer liability for medical treatment, including issues of reasonableness, necessity, frequency, and duration, shall be determined in accordance with [Section 4600][LAB 4600]. Commencing January 1, 2004, and continuing until the time the administrative director has adopted an official medical fee schedule in accordance with the fee-related structure and rules of the relevant Medicare payment systems, except for the components listed in subdivision (j), maximum reasonable fees shall be 120 percent of the estimated aggregate fees prescribed in the relevant Medicare payment system for the same class of services before application of the inflation factors provided in subdivision (g), except that for pharmacy services and drugs that are not otherwise covered by a Medicare fee schedule payment for facility services, the maximum reasonable fees shall be 100 percent of fees prescribed in the relevant Medi-Cal payment system. Upon adoption by the administrative director of an official medical fee schedule pursuant to this section, the maximum reasonable fees paid shall not exceed 120 percent of estimated aggregate fees prescribed in the Medicare payment system for the same class of services before application of the inflation factors provided in subdivision (g). Pharmacy services and drugs shall be subject to the requirements of this section, whether furnished through a pharmacy or dispensed directly by the practitioner pursuant to subdivision (b) of Section 4024 of the Business and Professions Code.
+<a id="sec-5307.1-a"></a><a id="sec-5307.1-a-1"></a>(a) (1) The administrative director, after public hearings, shall adopt and revise periodically an official medical fee schedule that shall establish reasonable maximum fees paid for medical services other than physician services, drugs and pharmacy services, health care facility fees, home health care, and all other treatment, care, services, and goods described in [Section 4600][LAB 4600] and provided pursuant to this section. Except for physician services, all fees shall be in accordance with the fee-related structure and rules of the relevant Medicare and Medi-Cal payment systems, provided that employer liability for medical treatment, including issues of reasonableness, necessity, frequency, and duration, shall be determined in accordance with [Section 4600][LAB 4600]. Commencing January 1, 2004, and continuing until the time the administrative director has adopted an official medical fee schedule in accordance with the fee-related structure and rules of the relevant Medicare payment systems, except for the components listed in subdivision (j), maximum reasonable fees shall be 120 percent of the estimated aggregate fees prescribed in the relevant Medicare payment system for the same class of services before application of the inflation factors provided in subdivision (g), except that for pharmacy services and drugs that are not otherwise covered by a Medicare fee schedule payment for facility services, the maximum reasonable fees shall be 100 percent of fees prescribed in the relevant Medi-Cal payment system. Upon adoption by the administrative director of an official medical fee schedule pursuant to this section, the maximum reasonable fees paid shall not exceed 120 percent of estimated aggregate fees prescribed in the Medicare payment system for the same class of services before application of the inflation factors provided in subdivision (g). Pharmacy services and drugs shall be subject to the requirements of this section, whether furnished through a pharmacy or dispensed directly by the practitioner pursuant to [subdivision (b) of Section 4024][BPC 4024(b)] of the Business and Professions Code.
 
 <a id="sec-5307.1-a-2"></a><a id="sec-5307.1-a-2-A"></a>(2) (A) The administrative director, after public hearings, shall adopt and review periodically an official medical fee schedule based on the resource-based relative value scale for physician services and nonphysician practitioner services, as defined by the administrative director, provided that all of the following apply:
 
@@ -159,13 +159,13 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 <a id="sec-5307.1-e-6"></a>(6) For the purposes of this subdivision, the following definitions apply:
 
-<a id="sec-5307.1-e-6-A"></a>(A) “Administer” or “administered” has the meaning defined by Section 4016 of the Business and Professions Code.
+<a id="sec-5307.1-e-6-A"></a>(A) “Administer” or “administered” has the meaning defined by [Section 4016][BPC 4016] of the Business and Professions Code.
 
 <a id="sec-5307.1-e-6-B"></a>(B) “Compounded drug product” means any drug product subject to Article 4.5 (commencing with Section 1735) of Division 17 of Title 16 of the California Code of Regulations or other regulation adopted by the State Board of Pharmacy to govern the practice of compounding.
 
-<a id="sec-5307.1-e-6-C"></a>(C) “Dispensed” means furnished to or for a patient as contemplated by Section 4024 of the Business and Professions Code and does not include “administered.”
+<a id="sec-5307.1-e-6-C"></a>(C) “Dispensed” means furnished to or for a patient as contemplated by [Section 4024][BPC 4024] of the Business and Professions Code and does not include “administered.”
 
-<a id="sec-5307.1-e-6-D"></a>(D) “Dangerous drug” and “dangerous device” have the meanings defined by Section 4022 of the Business and Professions Code.
+<a id="sec-5307.1-e-6-D"></a>(D) “Dangerous drug” and “dangerous device” have the meanings defined by [Section 4022][BPC 4022] of the Business and Professions Code.
 
 <a id="sec-5307.1-e-6-E"></a>(E) “Documented paid cost” means the unit price paid for the specific product or for each component used in the product as documented by invoices, proof of payment, and inventory records as applicable, or as documented in accordance with regulations that may be adopted by the administrative director, net of rebates, discounts, and any other immediate or anticipated cost adjustments.
 
@@ -187,9 +187,9 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 <a id="sec-5307.1-g-1-B"></a>(B) The update factors contained in clauses (i) and (ii) of subparagraph (A) shall be applied beginning with the first update in the Medicare fee schedule payment amounts after December 31, 2003, and the adjustment factor in clause (iii) of subparagraph (A) shall be applied beginning with the first update in the Medicare fee schedule payment amounts after December 31, 2012.
 
-<a id="sec-5307.1-g-1-C"></a>(C) The maximum reasonable fees paid for pharmacy services and drugs shall not include any reductions in the relevant Medi-Cal payment system implemented pursuant to Section 14105.192 of the Welfare and Institutions Code.
+<a id="sec-5307.1-g-1-C"></a>(C) The maximum reasonable fees paid for pharmacy services and drugs shall not include any reductions in the relevant Medi-Cal payment system implemented pursuant to [Section 14105.192][WIC 14105.192] of the Welfare and Institutions Code.
 
-<a id="sec-5307.1-g-2"></a>(2) The administrative director shall determine the effective date of the changes, and shall issue an order, exempt from Sections 5307.3 and 5307.4 and the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), informing the public of the changes and their effective date. All orders issued pursuant to this paragraph shall be published on the Internet Web site of the Division of Workers’ Compensation.
+<a id="sec-5307.1-g-2"></a>(2) The administrative director shall determine the effective date of the changes, and shall issue an order, exempt from Sections 5307.3 and 5307.4 and the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), informing the public of the changes and their effective date. All orders issued pursuant to this paragraph shall be published on the Internet Web site of the Division of Workers’ Compensation.
 
 <a id="sec-5307.1-g-3"></a>(3) For the purposes of this subdivision, the following definitions apply:
 
@@ -217,7 +217,7 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 <a id="sec-5307.1-k"></a>(k) Except as revised by the administrative director, the official medical fee schedule rates for physician services in effect on December 31, 2012, shall remain in effect until January 1, 2014.
 
-<a id="sec-5307.1-l"></a>(l) Notwithstanding subdivision (a), any explicit reductions in the Medi-Cal fee schedule for pharmacy services and drugs to meet the budgetary targets provided in Section 14105.192 of the Welfare and Institutions Code shall not be reflected in the official medical fee schedule.
+<a id="sec-5307.1-l"></a>(l) Notwithstanding subdivision (a), any explicit reductions in the Medi-Cal fee schedule for pharmacy services and drugs to meet the budgetary targets provided in [Section 14105.192][WIC 14105.192] of the Welfare and Institutions Code shall not be reflected in the official medical fee schedule.
 
 <a id="sec-5307.1-m"></a>(m) On or before July 1, 2013, the administrative director shall adopt a regulation specifying an additional reimbursement for MS-DRGs Medicare Severity Diagnostic Related Groups (MS-DRGs) 028, 029, 030, 453, 454, 455, and 456 to ensure that the aggregate reimbursement is sufficient to cover costs, including the implantable medical device, hardware, and instrumentation. This regulation shall be repealed as of January 1, 2014, unless extended by the administrative director.
 
@@ -227,7 +227,7 @@ The death of an employer subsequent to the sustaining of an injury by an employe
 
 ### [5307.11.](../../../../src/law/us-ca/LAB/5307.11.xml "LAB5307.11.20012521") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.11.)
 
-A health care provider or health facility licensed pursuant to Section 1250 of the Health and Safety Code, and a contracting agent, employer, or carrier may contract for reimbursement rates different from those in the fee schedule adopted and revised pursuant to Section 5307.1. When a health care provider or health facility licensed pursuant to Section 1250 of the Health and Safety Code, and a contracting agent, employer, or carrier contract for reimbursement rates different from those in the fee schedule, the medical fee schedule for that health care provider or health facility licensed pursuant to Section 1250 of the Health and Safety Code shall not apply to the contracted reimbursement rates. Except as provided in [subdivision (b) of Section 5307.1][LAB 5307.1(b)], the official medical fee schedule shall establish maximum reimbursement rates for all medical services for injuries subject to this division provided by a health care provider or health care facility licensed pursuant to Section 1250 of the Health and Safety Code other than those specified in contracts subject to this section.
+A health care provider or health facility licensed pursuant to [Section 1250][HSC 1250] of the Health and Safety Code, and a contracting agent, employer, or carrier may contract for reimbursement rates different from those in the fee schedule adopted and revised pursuant to Section 5307.1. When a health care provider or health facility licensed pursuant to [Section 1250][HSC 1250] of the Health and Safety Code, and a contracting agent, employer, or carrier contract for reimbursement rates different from those in the fee schedule, the medical fee schedule for that health care provider or health facility licensed pursuant to [Section 1250][HSC 1250] of the Health and Safety Code shall not apply to the contracted reimbursement rates. Except as provided in [subdivision (b) of Section 5307.1][LAB 5307.1(b)], the official medical fee schedule shall establish maximum reimbursement rates for all medical services for injuries subject to this division provided by a health care provider or health care facility licensed pursuant to [Section 1250][HSC 1250] of the Health and Safety Code other than those specified in contracts subject to this section.
 
 <p class="history">Added by Stats. 2001, Ch. 252, Sec. 1.   Effective January 1, 2002.</p>
 
@@ -235,7 +235,7 @@ A health care provider or health facility licensed pursuant to Section 1250 of t
 
 ### [5307.12.](../../../../src/law/us-ca/LAB/5307.12.xml "LAB5307.12.20196479") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.12.)
 
-<a id="sec-5307.12-a"></a>(a) If a health care provider or health facility, licensed pursuant to Section 1250 of the Health and Safety Code, and an entity that provides physician network services, as defined in subdivision (b) of Section 4616.5, or an entity that provides ancillary network services, as defined in subdivision (c) of Section 4616.5, contract for a reimbursement rate that is more than 20 percent below the official medical fee schedule, excluding goods and pharmaceuticals, the entity that provides physician or ancillary network services shall provide the payor with a written disclosure, on a form promulgated by the administrative director, of the reimbursement amount paid to the provider.
+<a id="sec-5307.12-a"></a>(a) If a health care provider or health facility, licensed pursuant to [Section 1250][HSC 1250] of the Health and Safety Code, and an entity that provides physician network services, as defined in subdivision (b) of Section 4616.5, or an entity that provides ancillary network services, as defined in subdivision (c) of Section 4616.5, contract for a reimbursement rate that is more than 20 percent below the official medical fee schedule, excluding goods and pharmaceuticals, the entity that provides physician or ancillary network services shall provide the payor with a written disclosure, on a form promulgated by the administrative director, of the reimbursement amount paid to the provider.
 
 <a id="sec-5307.12-b"></a>(b) Before providing the disclosure required pursuant to subdivision (a), the entity that provides physician or ancillary network services may require the payor to sign a nondisclosure agreement with the entity that provides physician or ancillary network services agreeing to maintain the confidentiality of the disclosed information.
 
@@ -259,7 +259,7 @@ The administrative director shall contract with an independent consulting firm, 
 
 ### [5307.27.](../../../../src/law/us-ca/LAB/5307.27.xml "LAB5307.27.201686810") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5307.27.)
 
-<a id="sec-5307.27-a"></a>(a) The administrative director, in consultation with the Commission on Health and Safety and Workers’ Compensation, shall adopt, after public hearings, a medical treatment utilization schedule, that shall incorporate the evidence-based, peer-reviewed, nationally recognized standards of care recommended by the commission pursuant to [Section 77.5][LAB 77.5], and that shall address, at a minimum, the frequency, duration, intensity, and appropriateness of all treatment procedures and modalities commonly performed in workers’ compensation cases. Evidence-based updates to the utilization schedule shall be made through an order exempt from Sections 5307.3 and 5307.4, and the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), but the administrative director shall allow at least a 30-day period for public comment and a public hearing. The administrative director shall provide responses to submitted comments prior to the effective date of the updates. All orders issued pursuant to this subdivision shall be published on the Internet Web site of the Division of Workers’ Compensation.
+<a id="sec-5307.27-a"></a>(a) The administrative director, in consultation with the Commission on Health and Safety and Workers’ Compensation, shall adopt, after public hearings, a medical treatment utilization schedule, that shall incorporate the evidence-based, peer-reviewed, nationally recognized standards of care recommended by the commission pursuant to [Section 77.5][LAB 77.5], and that shall address, at a minimum, the frequency, duration, intensity, and appropriateness of all treatment procedures and modalities commonly performed in workers’ compensation cases. Evidence-based updates to the utilization schedule shall be made through an order exempt from Sections 5307.3 and 5307.4, and the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), but the administrative director shall allow at least a 30-day period for public comment and a public hearing. The administrative director shall provide responses to submitted comments prior to the effective date of the updates. All orders issued pursuant to this subdivision shall be published on the Internet Web site of the Division of Workers’ Compensation.
 
 <a id="sec-5307.27-b"></a>(b) On or before July 1, 2017, the medical treatment utilization schedule adopted by the administrative director shall include a drug formulary using evidence-based medicine. Nothing in this section shall prohibit the authorization of medications that are not in the formulary when the variance is demonstrated, consistent with [subdivision (a) of Section 4604.5][LAB 4604.5(a)].
 
@@ -285,11 +285,11 @@ The administrative director shall contract with an independent consulting firm, 
 
 <a id="sec-5307.29-a"></a>(a) The administrative director shall make provision for no less than quarterly updates to the drug formulary to allow for the provision of all appropriate medications, including those new to the market.
 
-<a id="sec-5307.29-b"></a>(b) Changes made to the list of drugs in the drug formulary described in [Section 5307.27][LAB 5307.27] shall be made through an order exempt from Sections 5307.3 and 5307.4, and the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), informing the public of the changes and their effective date. All orders issued pursuant to this subdivision shall be published on the Internet Web site of the Division of Workers’ Compensation.
+<a id="sec-5307.29-b"></a>(b) Changes made to the list of drugs in the drug formulary described in [Section 5307.27][LAB 5307.27] shall be made through an order exempt from Sections 5307.3 and 5307.4, and the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), informing the public of the changes and their effective date. All orders issued pursuant to this subdivision shall be published on the Internet Web site of the Division of Workers’ Compensation.
 
 <a id="sec-5307.29-c"></a>(c) The administrative director shall establish an independent pharmacy and therapeutics committee to review and consult with the administrative director on available evidence of the relative safety, efficacy, and effectiveness of drugs within a class of drugs in the updating of an evidence-based drug formulary, as required by [Section 5307.27][LAB 5307.27].
 
-<a id="sec-5307.29-c-1"></a>(1) The committee shall consist of six members and the Executive Medical Director of the Division of Workers’ Compensation. The committee shall consist of medical doctors or doctors of osteopathy holding a physician and surgeon license pursuant to Chapter 5 (commencing with Section 2000) of Division 2 of the Business and Professions Code, and pharmacists licensed pursuant to Chapter 9 (commencing with Section 4000) of Division 2 of the Business and Professions Code. A committee member shall have knowledge or expertise in one or more of the following:
+<a id="sec-5307.29-c-1"></a>(1) The committee shall consist of six members and the Executive Medical Director of the Division of Workers’ Compensation. The committee shall consist of medical doctors or doctors of osteopathy holding a physician and surgeon license pursuant to Chapter 5 (commencing with [Section 2000][BPC 2000]) of Division 2 of the Business and Professions Code, and pharmacists licensed pursuant to Chapter 9 (commencing with [Section 4000][BPC 4000]) of Division 2 of the Business and Professions Code. A committee member shall have knowledge or expertise in one or more of the following:
 
 <a id="sec-5307.29-c-1-A"></a>(A) Clinically appropriate prescribing of covered drugs.
 
@@ -385,7 +385,7 @@ The schedule shall consist of a series of procedure codes, relative values, and 
 
 <a id="sec-5307.8-a"></a>(a) Notwithstanding [Section 5307.1][LAB 5307.1], the administrative director shall adopt, after public hearings, a schedule for payment of home health care services provided in accordance with [Section 4600][LAB 4600] that are not covered by a Medicare fee schedule and are not otherwise covered by the official medical fee schedule adopted pursuant to [Section 5307.1][LAB 5307.1]. The schedule shall set forth fees and requirements for service providers, and may be based upon, but is not limited to, being based upon, either of the following:
 
-<a id="sec-5307.8-a-1"></a>(1) The maximum service hours and fees as set forth in regulations adopted pursuant to Article 7 (commencing with Section 12300) of Chapter 3 of Part 3 of Division 9 of the Welfare and Institutions Code.
+<a id="sec-5307.8-a-1"></a>(1) The maximum service hours and fees as set forth in regulations adopted pursuant to Article 7 (commencing with [Section 12300][WIC 12300]) of Chapter 3 of Part 3 of Division 9 of the Welfare and Institutions Code.
 
 <a id="sec-5307.8-a-2"></a>(2) A state or federal home health care services fee schedule other than the schedule described in paragraph (1), including a fee schedule authorized for purposes of the Medi-Cal program or a fee schedule administered by the federal Office of Workers’ Compensation Programs.
 
@@ -407,7 +407,7 @@ On or before December 31, 2013, the administrative director, in consultation wit
 
 The appeals board has jurisdiction to determine controversies arising out of insurance policies issued to self-employing persons, conferring benefits identical with those prescribed by this division.
 
-The appeals board may try and determine matters referred to it by the parties under the provisions of Title 9 (commencing with Section 1280) of Part 3 of the Code of Civil Procedure, with respect to controversies arising out of insurance issued to self-employing persons under the provisions of this division. Such controversies may be submitted to it by the signed agreement of the parties, or by the application of one party and the submission of the other to its jurisdiction, with or without an express request for arbitration.
+The appeals board may try and determine matters referred to it by the parties under the provisions of Title 9 (commencing with [Section 1280][CCP 1280]) of Part 3 of the Code of Civil Procedure, with respect to controversies arising out of insurance issued to self-employing persons under the provisions of this division. Such controversies may be submitted to it by the signed agreement of the parties, or by the application of one party and the submission of the other to its jurisdiction, with or without an express request for arbitration.
 
 The State Compensation Insurance Fund, when the consent of the other party is obtained, shall submit to the appeals board all controversies susceptible of being arbitrated under this section.
 
@@ -441,7 +441,7 @@ The appeals board may appoint one or more workers’ compensation administrative
 
 ### [5311.](../../../../src/law/us-ca/LAB/5311.xml "LAB5311.198532616") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5311.)
 
-Any party to the proceeding may object to the reference of the proceeding to a particular workers’ compensation judge upon any one or more of the grounds specified in Section 641 of the Code of Civil Procedure and the objection shall be heard and disposed of by the appeals board. Affidavits may be read and witnesses examined as to the objections.
+Any party to the proceeding may object to the reference of the proceeding to a particular workers’ compensation judge upon any one or more of the grounds specified in [Section 641][CCP 641] of the Code of Civil Procedure and the objection shall be heard and disposed of by the appeals board. Affidavits may be read and witnesses examined as to the objections.
 
 <p class="history">Amended by Stats. 1985, Ch. 326, Sec. 16.</p>
 
@@ -553,7 +553,7 @@ The claim form shall contain, prominently stated, the following statement:
 
 “Any person who makes or causes to be made any knowingly false or fraudulent material statement or material representation for the purpose of obtaining or denying workers’ compensation benefits or payments is guilty of a felony.”
 
-The statements required to be printed or displayed pursuant to Section 1871.2 of the Insurance Code may, but are not required to, appear on the claim form.
+The statements required to be printed or displayed pursuant to [Section 1871.2][INS 1871.2] of the Insurance Code may, but are not required to, appear on the claim form.
 
 <p class="history">Amended by Stats. 2022, Ch. 424, Sec. 30.   (SB 1242)   Effective January 1, 2023.</p>
 
@@ -595,9 +595,9 @@ Unless compensation is paid within the time limited in this chapter for the inst
 
 ### [5404.5.](../../../../src/law/us-ca/LAB/5404.5.xml "LAB5404.5.1993124240") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5404.5.)
 
-<a id="sec-5404.5-a"></a>(a) Where a claim form has been filed prior to January 1, 1994, and where the claim is denied by the employer, the claim may be dismissed if there has been no activity for the previous 180 days and if the claims adjuster has served notice pursuant to Article 3 (commencing with Section 415.10) of Chapter 4 of Title 5 of the Code of Civil Procedure. The notice shall specify that the claim will be dismissed by operation of law unless an application for adjudication of the claim is filed within 180 days of service of the notice.
+<a id="sec-5404.5-a"></a>(a) Where a claim form has been filed prior to January 1, 1994, and where the claim is denied by the employer, the claim may be dismissed if there has been no activity for the previous 180 days and if the claims adjuster has served notice pursuant to Article 3 (commencing with [Section 415.10][CCP 415.10]) of Chapter 4 of Title 5 of the Code of Civil Procedure. The notice shall specify that the claim will be dismissed by operation of law unless an application for adjudication of the claim is filed within 180 days of service of the notice.
 
-<a id="sec-5404.5-b"></a>(b) Where a claim form has been filed prior to January 1, 1994, and where benefits have been furnished by the employer, the claim may be dismissed if there has been no activity for the previous 180 days and if the claims adjuster has served notice pursuant to Article 3 (commencing with Section 415.10) of Chapter 4 of Title 5 of the Code of Civil Procedure. The notice shall specify that the claim will be dismissed by operation of law unless an application for adjudication of the claim is filed within five years of the date of injury or within one year of the last furnishing of benefits, whichever is later.
+<a id="sec-5404.5-b"></a>(b) Where a claim form has been filed prior to January 1, 1994, and where benefits have been furnished by the employer, the claim may be dismissed if there has been no activity for the previous 180 days and if the claims adjuster has served notice pursuant to Article 3 (commencing with [Section 415.10][CCP 415.10]) of Chapter 4 of Title 5 of the Code of Civil Procedure. The notice shall specify that the claim will be dismissed by operation of law unless an application for adjudication of the claim is filed within five years of the date of injury or within one year of the last furnishing of benefits, whichever is later.
 
 <a id="sec-5404.5-c"></a>(c) The administrative director may adopt rules of practice and procedure consistent with this section.
 
@@ -649,7 +649,7 @@ In the case of the death of an asbestos worker or firefighter from asbestosis, t
 
 ### [5406.6.](../../../../src/law/us-ca/LAB/5406.6.xml "LAB5406.6.201344421") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5406.6.)
 
-<a id="sec-5406.6-a"></a>(a) In the case of the death of a health care worker, a worker described in [Section 3212][LAB 3212], or a worker described in Section 830.5 of the Penal Code from an HIV-related disease, the period within which proceedings may be commenced for the collection of benefits provided by Article 4 (commencing with Section 4700) of Chapter 2 of Part 2 is one year from the date of death, providing that one or more of the following events has occurred:
+<a id="sec-5406.6-a"></a>(a) In the case of the death of a health care worker, a worker described in [Section 3212][LAB 3212], or a worker described in [Section 830.5][PEN 830.5] of the Penal Code from an HIV-related disease, the period within which proceedings may be commenced for the collection of benefits provided by Article 4 (commencing with Section 4700) of Chapter 2 of Part 2 is one year from the date of death, providing that one or more of the following events has occurred:
 
 <a id="sec-5406.6-a-1"></a>(1) A report of the injury or exposure was made to the employer or to a governmental agency authorized to administer industrial injury claims, within one year of the date of the injury.
 
@@ -657,7 +657,7 @@ In the case of the death of an asbestos worker or firefighter from asbestosis, t
 
 <a id="sec-5406.6-a-3"></a>(3) The employer provided, or was ordered to provide, workers’ compensation benefits for the injury prior to the date of death.
 
-<a id="sec-5406.6-b"></a>(b) For the purposes of this section, “health care worker” means an employee who has direct contact, in the course of his or her employment, with blood or other bodily fluids contaminated with blood, or with other bodily fluids identified by the Division of Occupational Safety and Health as capable of transmitting HIV, who is either (1) any person who is an employee of a provider of health care, as defined in Section 56.05 of the Civil Code, including, but not limited to, a registered nurse, licensed vocational nurse, certified nurse aide, clinical laboratory technologist, dental hygienist, physician, janitor, or housekeeping worker, or (2) an employee who provides direct patient care.
+<a id="sec-5406.6-b"></a>(b) For the purposes of this section, “health care worker” means an employee who has direct contact, in the course of his or her employment, with blood or other bodily fluids contaminated with blood, or with other bodily fluids identified by the Division of Occupational Safety and Health as capable of transmitting HIV, who is either (1) any person who is an employee of a provider of health care, as defined in [Section 56.05][CIV 56.05] of the Civil Code, including, but not limited to, a registered nurse, licensed vocational nurse, certified nurse aide, clinical laboratory technologist, dental hygienist, physician, janitor, or housekeeping worker, or (2) an employee who provides direct patient care.
 
 <p class="history">Amended by Stats. 2013, Ch. 444, Sec. 21.   (SB 138)   Effective January 1, 2014.</p>
 
@@ -1081,7 +1081,7 @@ If any defendant desires to disclaim any interest in the subject matter of the c
 
 ### [5506.](../../../../src/law/us-ca/LAB/5506.xml "LAB5506.19651513") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5506.)
 
-If the defendant fails to appear or answer, no default shall be taken against him, but the appeals board shall proceed to the hearing of the matter upon the terms and conditions which it deems proper. A defendant failing to appear or answer, or subsequently contending that no service was made upon him, or claiming to be aggrieved in any other manner by want of notice of the pendency of the proceedings, may apply to the appeals board for relief substantially in accordance with the provisions of Section 473 of the Code of Civil Procedure. The appeals board may afford such relief. No right to relief, including the claim that the findings and award of the appeals board or judgment entered thereon are void upon their face, shall accrue to such defendant in any court unless prior application is made to the appeals board in accordance with this section. In no event shall any petition to any court be allowed except as prescribed in Sections 5950 and 5951.
+If the defendant fails to appear or answer, no default shall be taken against him, but the appeals board shall proceed to the hearing of the matter upon the terms and conditions which it deems proper. A defendant failing to appear or answer, or subsequently contending that no service was made upon him, or claiming to be aggrieved in any other manner by want of notice of the pendency of the proceedings, may apply to the appeals board for relief substantially in accordance with the provisions of [Section 473][CCP 473] of the Code of Civil Procedure. The appeals board may afford such relief. No right to relief, including the claim that the findings and award of the appeals board or judgment entered thereon are void upon their face, shall accrue to such defendant in any court unless prior application is made to the appeals board in accordance with this section. In no event shall any petition to any court be allowed except as prescribed in Sections 5950 and 5951.
 
 <p class="history">Amended by Stats. 1965, Ch. 1513.</p>
 
@@ -1105,7 +1105,7 @@ If an application shows upon its face that the applicant is not entitled to comp
 
 The appeals board may, upon the filing of an application by or on behalf of an injured employee, the employee’s dependents, or any other party in interest, direct the clerk of the superior court of any county to issue writs of attachment authorizing the sheriff to attach the property of the defendant as security for the payment of any compensation which may be awarded in any of the following cases:
 
-<a id="sec-5600-a"></a>(a) In any case mentioned in Section 415.50 of the Code of Civil Procedure.
+<a id="sec-5600-a"></a>(a) In any case mentioned in [Section 415.50][CCP 415.50] of the Code of Civil Procedure.
 
 <a id="sec-5600-b"></a>(b) Where the employer has failed to secure the payment of compensation as required by Article 1 (commencing with [Section 3700][LAB 3700]) of Chapter 4 of Part 1.
 
@@ -1117,7 +1117,7 @@ The attachment shall be in an amount fixed by the appeals board, not exceeding t
 
 ### [5601.](../../../../src/law/us-ca/LAB/5601.xml "LAB5601.19741516") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5601.)
 
-The provisions of Title 6.5 (commencing with Section 481.010) of Part 2 of the Code of Civil Procedure, as far as applicable, shall govern the proceedings upon attachment, the appeals board being substituted therein for the proper court.
+The provisions of Title 6.5 (commencing with [Section 481.010][CCP 481.010]) of Part 2 of the Code of Civil Procedure, as far as applicable, shall govern the proceedings upon attachment, the appeals board being substituted therein for the proper court.
 
 <p class="history">Amended by Stats. 1974, Ch. 1516.</p>
 
@@ -1277,7 +1277,7 @@ No informality in any proceeding or in the manner of taking testimony shall inva
 
 ### [5710.](../../../../src/law/us-ca/LAB/5710.xml "LAB5710.201686811") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5710.)
 
-<a id="sec-5710-a"></a>(a) The appeals board, a workers’ compensation judge, or any party to the action or proceeding, may, in any investigation or hearing before the appeals board, cause the deposition of witnesses residing within or without the state to be taken in the manner prescribed by law for like depositions in civil actions in the superior courts of this state under Title 4 (commencing with Section 2016.010) of Part 4 of the Code of Civil Procedure. To that end the attendance of witnesses and the production of records may be required. Depositions may be taken outside the state before any officer authorized to administer oaths. The appeals board or a workers’ compensation judge in any proceeding before the appeals board may cause evidence to be taken in other jurisdictions before the agency authorized to hear workers’ compensation matters in those other jurisdictions.
+<a id="sec-5710-a"></a>(a) The appeals board, a workers’ compensation judge, or any party to the action or proceeding, may, in any investigation or hearing before the appeals board, cause the deposition of witnesses residing within or without the state to be taken in the manner prescribed by law for like depositions in civil actions in the superior courts of this state under Title 4 (commencing with [Section 2016.010][CCP 2016.010]) of Part 4 of the Code of Civil Procedure. To that end the attendance of witnesses and the production of records may be required. Depositions may be taken outside the state before any officer authorized to administer oaths. The appeals board or a workers’ compensation judge in any proceeding before the appeals board may cause evidence to be taken in other jurisdictions before the agency authorized to hear workers’ compensation matters in those other jurisdictions.
 
 <a id="sec-5710-b"></a>(b) If the employer or insurance carrier requests a deposition to be taken of an injured employee, or any person claiming benefits as a dependent of an injured employee, the deponent is entitled to receive in addition to all other benefits:
 
@@ -1347,7 +1347,7 @@ This power includes the right to review, grant or regrant, diminish, increase, o
 
 ### [5803.5.](../../../../src/law/us-ca/LAB/5803.5.xml "LAB5803.5.199111633") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=5803.5.)
 
-Any conviction pursuant to Section 1871.4 of the Insurance Code that materially affects the basis of any order, decision, or award of the appeals board shall be sufficient grounds for a reconsideration of that order, decision, or award.
+Any conviction pursuant to [Section 1871.4][INS 1871.4] of the Insurance Code that materially affects the basis of any order, decision, or award of the appeals board shall be sufficient grounds for a reconsideration of that order, decision, or award.
 
 <p class="history">Added by Stats. 1991, Ch. 116, Sec. 33.</p>
 
@@ -1621,7 +1621,7 @@ If, at the time of granting reconsideration, it appears to the satisfaction of t
 
 <a id="sec-5908-a"></a>(a) After the taking of additional evidence and a consideration of all of the facts the appeals board may affirm, rescind, alter, or amend the original order, decision, or award. An order, decision, or award made following reconsideration which affirms, rescinds, alters, or amends the original order, decision, or award shall be made by the appeals board but shall not affect any right or the enforcement of any right arising from or by virtue of the original order, decision, or award, unless so ordered by the appeals board.
 
-<a id="sec-5908-b"></a>(b) In any case where the appeals board rescinds or reduces an order, decision, or award on the grounds specified in [paragraph (b) of Section 5903][LAB 5903(b)], the appeals board shall refer the case to the Bureau of Fraudulent Claims pursuant to Article 4 (commencing with Section 12990) of Chapter 2 of Division 3 of the Insurance Code, if the employer is insured, or to the district attorney of the county in which the fraud occurred if the employer is self-insured.
+<a id="sec-5908-b"></a>(b) In any case where the appeals board rescinds or reduces an order, decision, or award on the grounds specified in [paragraph (b) of Section 5903][LAB 5903(b)], the appeals board shall refer the case to the Bureau of Fraudulent Claims pursuant to Article 4 (commencing with [Section 12990][INS 12990]) of Chapter 2 of Division 3 of the Insurance Code, if the employer is insured, or to the district attorney of the county in which the fraud occurred if the employer is self-insured.
 
 <p class="history">Amended by Stats. 1989, Ch. 892, Sec. 54.</p>
 
@@ -1775,6 +1775,25 @@ The undertaking shall be filed with the appeals board. The certificate of the ap
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 2000]: ../../BPC/division-2/chapter-5.md#sec-2000
+[BPC 4000]: ../../BPC/division-2/chapter-9.md#sec-4000
+[BPC 4016]: ../../BPC/division-2/chapter-9.md#sec-4016
+[BPC 4022]: ../../BPC/division-2/chapter-9.md#sec-4022
+[BPC 4024]: ../../BPC/division-2/chapter-9.md#sec-4024
+[BPC 4024(b)]: ../../BPC/division-2/chapter-9.md#sec-4024-b
+[CCP 1280]: ../../CCP/part-3/title-9.md#sec-1280
+[CCP 2016.010]: ../../CCP/part-4/title-4.md#sec-2016.010
+[CCP 415.10]: ../../CCP/part-2/title-5.md#sec-415.10
+[CCP 415.50]: ../../CCP/part-2/title-5.md#sec-415.50
+[CCP 473]: ../../CCP/part-2/title-6.md#sec-473
+[CCP 481.010]: ../../CCP/part-2/title-6.5.md#sec-481.010
+[CCP 641]: ../../CCP/part-2/title-8.md#sec-641
+[CIV 56.05]: ../../CIV/division-1/part-2.6.md#sec-56.05
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
+[HSC 1250]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250
+[INS 12990]: ../../INS/division-3/chapter-2.md#sec-12990
+[INS 1871.2]: ../../INS/division-1/part-2/chapter-12.md#sec-1871.2
+[INS 1871.4]: ../../INS/division-1/part-2/chapter-12.md#sec-1871.4
 [LAB 129.5(e)]: ../division-1/chapter-5.md#sec-129.5-e
 [LAB 132a]: ../division-1/chapter-5.md#sec-132a
 [LAB 139.2(k)]: ../division-1/chapter-5.md#sec-139.2-k
@@ -1832,3 +1851,6 @@ The undertaking shall be filed with the appeals board. The certificate of the ap
 [LAB 5950]: #sec-5950
 [LAB 6302(i)]: ../division-5/part-1.md#sec-6302-i
 [LAB 77.5]: ../division-1/chapter-3.md#sec-77.5
+[PEN 830.5]: ../../PEN/part-2/title-3.md#sec-830.5
+[WIC 12300]: ../../WIC/division-9/part-3/chapter-3.md#sec-12300
+[WIC 14105.192]: ../../WIC/division-9/part-3/chapter-7/article-3.md#sec-14105.192

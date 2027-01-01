@@ -33,7 +33,7 @@ source: ../../../../src/law/us-ca/SOURCE.txt
 
 <a id="sec-108-a-4-E"></a>(E) References to former Section 3099.5 refer to current [Section 108.5][LAB 108.5].
 
-<a id="sec-108-a-5"></a>(5) Issue certification cards to electricians who have been certified pursuant to this section. Notwithstanding Section 13340 of the Government Code, fees collected pursuant to paragraph (3) are continuously appropriated in an amount sufficient to pay the costs of issuing certification cards, and that amount may be expended for that purpose by the division.
+<a id="sec-108-a-5"></a>(5) Issue certification cards to electricians who have been certified pursuant to this section. Notwithstanding [Section 13340][GOV 13340] of the Government Code, fees collected pursuant to paragraph (3) are continuously appropriated in an amount sufficient to pay the costs of issuing certification cards, and that amount may be expended for that purpose by the division.
 
 <a id="sec-108-a-6"></a>(6) Maintain an electrical certification curriculum committee comprised of representatives of the State Department of Education, the California Community Colleges, and the division. The electrical certification curriculum committee shall do all of the following:
 
@@ -47,7 +47,7 @@ source: ../../../../src/law/us-ca/SOURCE.txt
 
 <a id="sec-108-b"></a>(b) There shall be no discrimination for or against any person based on membership or nonmembership in a union.
 
-<a id="sec-108-c"></a>(c) As used in this section, “electricians” includes all persons who engage in the connection of electrical devices for electrical contractors licensed pursuant to Section 7058 of the Business and Professions Code, specifically, contractors classified as electrical contractors in the Contractors’ State License Board Rules and Regulations. This section does not apply to electrical connections under 100 volt-amperes. This section does not apply to persons performing work to which Section 7042.5 of the Business and Professions Code is applicable, or to electrical work ordinarily and customarily performed by stationary engineers. This section does not apply to electrical work in connection with the installation, operation, or maintenance of temporary or portable electrical equipment performed by technicians in the theatrical, motion picture production, television, hotel, exhibition, or trade show industries.
+<a id="sec-108-c"></a>(c) As used in this section, “electricians” includes all persons who engage in the connection of electrical devices for electrical contractors licensed pursuant to [Section 7058][BPC 7058] of the Business and Professions Code, specifically, contractors classified as electrical contractors in the Contractors’ State License Board Rules and Regulations. This section does not apply to electrical connections under 100 volt-amperes. This section does not apply to persons performing work to which [Section 7042.5][BPC 7042.5] of the Business and Professions Code is applicable, or to electrical work ordinarily and customarily performed by stationary engineers. This section does not apply to electrical work in connection with the installation, operation, or maintenance of temporary or portable electrical equipment performed by technicians in the theatrical, motion picture production, television, hotel, exhibition, or trade show industries.
 
 <p class="history">Added by Stats. 2012, Ch. 46, Sec. 79.   (SB 1038)   Effective June 27, 2012.   Conditionally repealed as of July 1, 2029, pursuant to Section 108.6.</p>
 
@@ -59,9 +59,9 @@ source: ../../../../src/law/us-ca/SOURCE.txt
 
 <a id="sec-108.2-b"></a><a id="sec-108.2-b-1"></a>(b) (1) Certification is required only for those persons who perform work as electricians for contractors licensed as class C-10 electrical contractors under the Contractors’ State License Board Rules and Regulations.
 
-<a id="sec-108.2-b-2"></a>(2) Certification is not required for persons performing work for contractors licensed as class C-7 low voltage systems or class C-45 electric sign contractors as long as the work performed is within the scope of the class C-7 or class C-45 license, including incidental and supplemental work as defined in Section 7059 of the Business and Professions Code, and regardless of whether the same contractor is also licensed as a class C-10 contractor.
+<a id="sec-108.2-b-2"></a>(2) Certification is not required for persons performing work for contractors licensed as class C-7 low voltage systems or class C-45 electric sign contractors as long as the work performed is within the scope of the class C-7 or class C-45 license, including incidental and supplemental work as defined in [Section 7059][BPC 7059] of the Business and Professions Code, and regardless of whether the same contractor is also licensed as a class C-10 contractor.
 
-<a id="sec-108.2-b-3"></a>(3) Certification is not required for work performed by a worker on a high-voltage electrical transmission or distribution system owned by a local publicly owned electric utility, as defined in Section 224.3 of the Public Utilities Code; an electrical corporation, as defined in Section 218 of the Public Utilities Code; a person, as defined in Section 205 of the Public Utilities Code; or a corporation, as defined in Section 204 of the Public Utilities Code; when the worker is employed by the utility or a licensed contractor principally engaged in installing or maintaining transmission or distribution systems.
+<a id="sec-108.2-b-3"></a>(3) Certification is not required for work performed by a worker on a high-voltage electrical transmission or distribution system owned by a local publicly owned electric utility, as defined in [Section 224.3][PUC 224.3] of the Public Utilities Code; an electrical corporation, as defined in [Section 218][PUC 218] of the Public Utilities Code; a person, as defined in [Section 205][PUC 205] of the Public Utilities Code; or a corporation, as defined in [Section 204][PUC 204] of the Public Utilities Code; when the worker is employed by the utility or a licensed contractor principally engaged in installing or maintaining transmission or distribution systems.
 
 <a id="sec-108.2-b-4"></a>(4) An individual desiring to be certified shall submit an application for certification and examination that includes an employment history report from the Social Security Administration. The individual may redact their social security number from the employment history report before it is submitted.
 
@@ -77,7 +77,7 @@ source: ../../../../src/law/us-ca/SOURCE.txt
 
 <a id="sec-108.2-g"></a>(g) Notwithstanding subdivision (a), the qualifying person for a class C-10 electrical contractor license issued by the Contractors’ State License Board need not also be certified pursuant to [Section 108][LAB 108] to perform electrical work for that licensed contractor or to supervise an uncertified person employed by that licensed contractor pursuant to [Section 108.4][LAB 108.4].
 
-<a id="sec-108.2-h"></a>(h) The following shall constitute additional grounds for disciplinary proceedings, including suspension or revocation of the license of a class C-10 electrical contractor pursuant to Article 7 (commencing with Section 7090) of Chapter 9 of Division 3 of the Business and Professions Code:
+<a id="sec-108.2-h"></a>(h) The following shall constitute additional grounds for disciplinary proceedings, including suspension or revocation of the license of a class C-10 electrical contractor pursuant to Article 7 (commencing with [Section 7090][BPC 7090]) of Chapter 9 of Division 3 of the Business and Professions Code:
 
 <a id="sec-108.2-h-1"></a>(1) The contractor willfully employs one or more uncertified persons to perform work as electricians in violation of this section.
 
@@ -99,9 +99,9 @@ source: ../../../../src/law/us-ca/SOURCE.txt
 
 The Division of Labor Standards Enforcement shall do all of the following:
 
-<a id="sec-108.3-a"></a>(a) Make information about electrician certification available in non-English languages spoken by a substantial number of construction workers, as defined in Section 7296.2 of the Government Code.
+<a id="sec-108.3-a"></a>(a) Make information about electrician certification available in non-English languages spoken by a substantial number of construction workers, as defined in [Section 7296.2][GOV 7296.2] of the Government Code.
 
-<a id="sec-108.3-b"></a>(b) Provide for the administration of certification tests in Spanish and, to the extent practicable, other non-English languages spoken by a substantial number of applicants, as defined in Section 7296.2 of the Government Code, except insofar as the ability to understand warning signs, instructions, and certain other information in English is necessary for safety reasons.
+<a id="sec-108.3-b"></a>(b) Provide for the administration of certification tests in Spanish and, to the extent practicable, other non-English languages spoken by a substantial number of applicants, as defined in [Section 7296.2][GOV 7296.2] of the Government Code, except insofar as the ability to understand warning signs, instructions, and certain other information in English is necessary for safety reasons.
 
 <a id="sec-108.3-c"></a>(c) Ensure, in conjunction with the California Apprenticeship Council, that all electrician apprenticeship programs approved under Chapter 4 (commencing with [Section 3070][LAB 3070]) of Division 3 that impose minimum formal education requirements as a condition of entry provide for reasonable alternative means of satisfying those requirements.
 
@@ -133,7 +133,7 @@ The Division of Labor Standards Enforcement shall do all of the following:
 
 <a id="sec-108.4-g"></a>(g) For purposes of verifying the information provided by a person registered with the division, an educational provider of an approved curriculum of classroom instruction shall, upon the division’s request, provide the division with information regarding the enrollment status and instruction completed by a person registered. By registering with the division in accordance with this section, a person consents to the release of this information.
 
-<a id="sec-108.4-h"></a>(h) The division shall establish registration fees necessary to implement this section, not to exceed twenty-five dollars (\$25) for the initial registration. There shall be no fee for annual renewal of registration. Notwithstanding Section 13340 of the Government Code, fees collected are continuously appropriated in an amount sufficient to administer this section and that amount may be expended by the division for this purpose.
+<a id="sec-108.4-h"></a>(h) The division shall establish registration fees necessary to implement this section, not to exceed twenty-five dollars (\$25) for the initial registration. There shall be no fee for annual renewal of registration. Notwithstanding [Section 13340][GOV 13340] of the Government Code, fees collected are continuously appropriated in an amount sufficient to administer this section and that amount may be expended by the division for this purpose.
 
 <a id="sec-108.4-i"></a>(i) The division shall issue regulations to implement this section.
 
@@ -165,6 +165,12 @@ The Division of Labor Standards Enforcement shall do all of the following:
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 7042.5]: ../../BPC/division-3/chapter-9.md#sec-7042.5
+[BPC 7058]: ../../BPC/division-3/chapter-9.md#sec-7058
+[BPC 7059]: ../../BPC/division-3/chapter-9.md#sec-7059
+[BPC 7090]: ../../BPC/division-3/chapter-9.md#sec-7090
+[GOV 13340]: ../../GOV/title-2/division-3/part-3.md#sec-13340
+[GOV 7296.2]: ../../GOV/title-1/division-7/chapter-17.5.md#sec-7296.2
 [LAB 108]: #sec-108
 [LAB 108(a)(6)]: #sec-108-a-6
 [LAB 108(a)(6)(A)]: #sec-108-a-6-A
@@ -177,3 +183,7 @@ The Division of Labor Standards Enforcement shall do all of the following:
 [LAB 1773]: ../division-2/part-7.md#sec-1773
 [LAB 3070]: ../division-3/chapter-4.md#sec-3070
 [LAB 3090]: ../division-3/chapter-4.md#sec-3090
+[PUC 204]: ../../PUC/division-1/part-1/chapter-1.md#sec-204
+[PUC 205]: ../../PUC/division-1/part-1/chapter-1.md#sec-205
+[PUC 218]: ../../PUC/division-1/part-1/chapter-1.md#sec-218
+[PUC 224.3]: ../../PUC/division-1/part-1/chapter-1.md#sec-224.3

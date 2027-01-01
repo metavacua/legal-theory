@@ -31,7 +31,7 @@ As used in this chapter:
 
 ## [110.5.](../../../../src/law/us-ca/LAB/110.5.xml "LAB110.5.20243921") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=110.5.)
 
-For the purpose of this chapter and subject to restrictions or requirements that may be adopted by the administrative director or the Workers’ Compensation Appeals Board, documents that require a signature, including the signature of a notary on an acknowledgment, may be filed with an “electronic signature,” defined as an electronic sound, symbol, or process attached to or logically associated with an electronic record and executed or adopted by a person with the intent to sign the electronic record, where the electronic signature is attributable to a person per the requirements of Title 2.5 (commencing with Section 1633.1) of Part 2 of Division 3 of the Civil Code or Section 16.5 of the Government Code.
+For the purpose of this chapter and subject to restrictions or requirements that may be adopted by the administrative director or the Workers’ Compensation Appeals Board, documents that require a signature, including the signature of a notary on an acknowledgment, may be filed with an “electronic signature,” defined as an electronic sound, symbol, or process attached to or logically associated with an electronic record and executed or adopted by a person with the intent to sign the electronic record, where the electronic signature is attributable to a person per the requirements of Title 2.5 (commencing with [Section 1633.1][CIV 1633.1]) of Part 2 of Division 3 of the Civil Code or [Section 16.5][GOV 16.5] of the Government Code.
 
 <p class="history">Added by Stats. 2024, Ch. 392, Sec. 1.   (AB 2337)   Effective January 1, 2025.</p>
 
@@ -39,7 +39,7 @@ For the purpose of this chapter and subject to restrictions or requirements that
 
 ## [111.](../../../../src/law/us-ca/LAB/111.xml "LAB111.2012728117") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=111.)
 
-The Workers’ Compensation Appeals Board, consisting of seven members, shall exercise all judicial powers vested in it under this code. In all other respects, the Division of Workers’ Compensation is under the control of the administrative director and, except as to those duties, powers, jurisdiction, responsibilities, and purposes as are specifically vested in the appeals board, the administrative director shall exercise the powers of the head of a department within the meaning of Article 1 (commencing with Section 11150) of Chapter 2 of Part 1 of Division 3 of Title 2 of the Government Code with respect to the Division of Workers’ Compensation which shall include supervision of, and responsibility for, personnel, and the coordination of the work of the division, except personnel of the appeals board.
+The Workers’ Compensation Appeals Board, consisting of seven members, shall exercise all judicial powers vested in it under this code. In all other respects, the Division of Workers’ Compensation is under the control of the administrative director and, except as to those duties, powers, jurisdiction, responsibilities, and purposes as are specifically vested in the appeals board, the administrative director shall exercise the powers of the head of a department within the meaning of Article 1 (commencing with [Section 11150][GOV 11150]) of Chapter 2 of Part 1 of Division 3 of Title 2 of the Government Code with respect to the Division of Workers’ Compensation which shall include supervision of, and responsibility for, personnel, and the coordination of the work of the division, except personnel of the appeals board.
 
 <p class="history">Amended by Stats. 2012, Ch. 728, Sec. 117.   (SB 71)   Effective January 1, 2013.</p>
 
@@ -49,7 +49,7 @@ The Workers’ Compensation Appeals Board, consisting of seven members, shall ex
 
 The members of the appeals board shall be appointed by the Governor with the advice and consent of the Senate. The term of office of the members appointed prior to January 1, 1990, shall be four years, and the term of office of members appointed on or after January 1, 1990, shall be six years and they shall hold office until the appointment and qualification of their successors.
 
-Five of the members of the appeals board shall be experienced attorneys at law admitted to practice in the State of California. The other two members need not be attorneys at law. All members shall be selected with due consideration of their judicial temperament and abilities. Each member shall receive the salary provided for by Chapter 6 (commencing with Section 11550) of Part 1 of Division 3 of Title 2 of the Government Code.
+Five of the members of the appeals board shall be experienced attorneys at law admitted to practice in the State of California. The other two members need not be attorneys at law. All members shall be selected with due consideration of their judicial temperament and abilities. Each member shall receive the salary provided for by Chapter 6 (commencing with [Section 11550][GOV 11550]) of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <p class="history">Amended by Stats. 1990, Ch. 1550, Sec. 8.5.</p>
 
@@ -125,7 +125,7 @@ The chairman of the appeals board may authorize its secretary and any two assist
 
 ## [122.](../../../../src/law/us-ca/LAB/122.xml "LAB122.2012665176") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=122.)
 
-The administrative director shall appoint a medical director who shall possess a physician’s and surgeon’s certificate granted under Chapter 5 (commencing with Section 2000) of Division 2 of the Business and Professions Code. The medical director shall employ medical assistants who shall also possess physicians’ and surgeons’ certificates and other staff necessary to the performance of his or her duties. The salaries for the medical director and his or her assistants shall be fixed by the Department of Human Resources, commensurate with the salaries paid by private industry to medical directors and assistant medical directors.
+The administrative director shall appoint a medical director who shall possess a physician’s and surgeon’s certificate granted under Chapter 5 (commencing with [Section 2000][BPC 2000]) of Division 2 of the Business and Professions Code. The medical director shall employ medical assistants who shall also possess physicians’ and surgeons’ certificates and other staff necessary to the performance of his or her duties. The salaries for the medical director and his or her assistants shall be fixed by the Department of Human Resources, commensurate with the salaries paid by private industry to medical directors and assistant medical directors.
 
 <p class="history">Amended by Stats. 2012, Ch. 665, Sec. 176.   (SB 1308)   Effective January 1, 2013.</p>
 
@@ -149,7 +149,7 @@ Any official reporter employed by the administrative director shall render steno
 
 ## [123.5.](../../../../src/law/us-ca/LAB/123.5.xml "LAB123.5.20115593") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=123.5.)
 
-<a id="sec-123.5-a"></a>(a) Workers’ compensation administrative law judges employed by the administrative director shall be taken from an eligible list of attorneys licensed to practice law in this state, who have the qualifications prescribed by the State Personnel Board. In establishing eligible lists for this purpose, state civil service examinations shall be conducted in accordance with the State Civil Service Act (Part 2 (commencing with Section 18500) of Division 5 of Title 2 of the Government Code). Every workers’ compensation judge shall maintain membership in the State Bar of California during his or her tenure.
+<a id="sec-123.5-a"></a>(a) Workers’ compensation administrative law judges employed by the administrative director shall be taken from an eligible list of attorneys licensed to practice law in this state, who have the qualifications prescribed by the State Personnel Board. In establishing eligible lists for this purpose, state civil service examinations shall be conducted in accordance with the State Civil Service Act (Part 2 (commencing with [Section 18500][GOV 18500]) of Division 5 of Title 2 of the Government Code). Every workers’ compensation judge shall maintain membership in the State Bar of California during his or her tenure.
 
 A workers’ compensation administrative law judge may not receive his or her salary as a workers’ compensation administrative law judge while any cause before the workers’ compensation administrative law judge remains pending and undetermined for 90 days after it has been submitted for decision.
 
@@ -161,9 +161,9 @@ A workers’ compensation administrative law judge may not receive his or her sa
 
 ## [123.6.](../../../../src/law/us-ca/LAB/123.6.xml "LAB123.6.20115594") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=123.6.)
 
-<a id="sec-123.6-a"></a>(a) All workers’ compensation administrative law judges employed by the administrative director shall subscribe to the Code of Judicial Ethics adopted by the Supreme Court pursuant to subdivision (m) of Section 18 of Article VI of the California Constitution for the conduct of judges and shall not otherwise, directly or indirectly, engage in conduct contrary to that code or to the commentary to the Code of Judicial Ethics.
+<a id="sec-123.6-a"></a>(a) All workers’ compensation administrative law judges employed by the administrative director shall subscribe to the Code of Judicial Ethics adopted by the Supreme Court pursuant to [subdivision (m) of Section 18][CONS VI-18(m)] of Article VI of the California Constitution for the conduct of judges and shall not otherwise, directly or indirectly, engage in conduct contrary to that code or to the commentary to the Code of Judicial Ethics.
 
-In consultation with the Commission on Judicial Performance, the administrative director shall adopt regulations to enforce this section. To the extent possible, the rules shall be consistent with the procedures established by the Commission on Judicial Performance for regulating the activities of state judges, and, to the extent possible, with the gift, honoraria, and travel restrictions on legislators contained in the Political Reform Act of 1974 (Title 9 (commencing with Section 81000) of the Government Code).
+In consultation with the Commission on Judicial Performance, the administrative director shall adopt regulations to enforce this section. To the extent possible, the rules shall be consistent with the procedures established by the Commission on Judicial Performance for regulating the activities of state judges, and, to the extent possible, with the gift, honoraria, and travel restrictions on legislators contained in the Political Reform Act of 1974 (Title 9 (commencing with [Section 81000][GOV 81000]) of the Government Code).
 
 <a id="sec-123.6-b"></a>(b) Honoraria or travel allowed by the administrative director, and not otherwise prohibited by this section in connection with any public or private conference, convention, meeting, social event, or like gathering, the cost of which is significantly paid for by attorneys who practice before the board, may not be accepted unless the administrative director has provided prior approval in writing to the workers’ compensation administrative law judge allowing him or her to accept those payments.
 
@@ -255,7 +255,7 @@ The administrative director may do all of the following:
 
 <a id="sec-127.1-b"></a>(b) The report shall address advantages and disadvantages of each alternative payment system to the official medical fee schedule and make recommendations to the Legislature on alternative payment pilot programs.
 
-<a id="sec-127.1-c"></a>(c) The report shall be submitted in compliance with Section 9795 of the Government Code. The requirement for submitting a report imposed by this section shall be inoperative on January 1, 2024, pursuant to Section 10231.5 of the Government Code.
+<a id="sec-127.1-c"></a>(c) The report shall be submitted in compliance with [Section 9795][GOV 9795] of the Government Code. The requirement for submitting a report imposed by this section shall be inoperative on January 1, 2024, pursuant to [Section 10231.5][GOV 10231.5] of the Government Code.
 
 <p class="history">Added by Stats. 2019, Ch. 647, Sec. 1.   (SB 537)   Effective January 1, 2020.</p>
 
@@ -281,7 +281,7 @@ The appeals board may accept appointment as deputy commissioner under, or any de
 
 <a id="sec-129-b-3"></a>(3) A targeted profile audit review or a full compliance audit may be conducted at any time in accordance with target audit criteria adopted by the administrative director. The target audit criteria shall be based on information obtained from benefit notices, from information and assistance officers, and from other reliable sources providing factual information that indicates an insurer, self-insured employer, or third-party administrator is failing to meet its obligations under this division or Division 4 (commencing with [Section 3200][LAB 3200]) or the regulations of the administrative director.
 
-<a id="sec-129-c"></a>(c) If, as a result of a profile audit review or a full compliance audit, the administrative director determines that any compensation, interest, or penalty is due and unpaid to an employee or dependent, the administrative director shall issue and cause to be served upon the insurer, self-insured employer, or third-party administrator a notice of assessment detailing the amounts due and unpaid in each case, and shall order the amounts paid to the person entitled thereto. The notice of assessment shall be served personally or by registered mail in accordance with subdivision (c) of Section 11505 of the Government Code. A copy of the notice of assessment shall also be sent to the affected employee or dependent.
+<a id="sec-129-c"></a>(c) If, as a result of a profile audit review or a full compliance audit, the administrative director determines that any compensation, interest, or penalty is due and unpaid to an employee or dependent, the administrative director shall issue and cause to be served upon the insurer, self-insured employer, or third-party administrator a notice of assessment detailing the amounts due and unpaid in each case, and shall order the amounts paid to the person entitled thereto. The notice of assessment shall be served personally or by registered mail in accordance with [subdivision (c) of Section 11505][GOV 11505(c)] of the Government Code. A copy of the notice of assessment shall also be sent to the affected employee or dependent.
 
 If the amounts are not paid within 30 days after service of the notice of assessment, the employer shall also be liable for reasonable attorney’s fees necessarily incurred by the employee or dependent to obtain amounts due. The administrative director shall advise each employee or dependent still owed compensation after this 30-day period of his or her rights with respect to the commencement of proceedings to collect the compensation owed. Amounts unpaid because the person entitled thereto cannot be located shall be paid to the Workers’ Compensation Administration Revolving Fund. The Director of Industrial Relations shall promulgate rules and regulations establishing standards and procedures for the payment of compensation from moneys deposited in the Workers’ Compensation Administration Revolving Fund whenever the person entitled thereto applies for compensation.
 
@@ -331,7 +331,7 @@ These reports shall not identify the particular claim file that resulted in a pa
 
 <a id="sec-129.5-c-3"></a>(3) If, after a full compliance audit, the administrative director determines that the audit subject failed to meet the full compliance audit performance standards, penalties shall be assessed as provided in a full compliance audit failure penalty schedule to be adopted by the administrative director. The full compliance audit failure penalty schedule shall adjust penalty levels relative to the size of the audit location to mitigate inequality between total penalties assessed against small and large audit subjects. The penalty amounts provided in the full compliance audit failure penalty schedule for the most serious type of violations shall not be limited by subdivision (b), but in no event shall the penalty for a single violation exceed forty thousand dollars (\$40,000).
 
-<a id="sec-129.5-d"></a>(d) The notice of penalty assessment shall be served personally or by registered mail in accordance with subdivision (c) of Section 11505 of the Government Code. The notice shall be in writing and shall describe the nature of the violation, including reference to the statutory provision or rule or regulation alleged to have been violated. The notice shall become final and the assessment shall be paid unless contested within 15 days of receipt by the insurer, self-insured employer, or third-party administrator.
+<a id="sec-129.5-d"></a>(d) The notice of penalty assessment shall be served personally or by registered mail in accordance with [subdivision (c) of Section 11505][GOV 11505(c)] of the Government Code. The notice shall be in writing and shall describe the nature of the violation, including reference to the statutory provision or rule or regulation alleged to have been violated. The notice shall become final and the assessment shall be paid unless contested within 15 days of receipt by the insurer, self-insured employer, or third-party administrator.
 
 <a id="sec-129.5-e"></a>(e) In addition to the penalty assessments permitted by subdivisions (a), (b), and (c), the administrative director may assess a civil penalty, not to exceed one hundred thousand dollars (\$100,000), upon finding, after hearing, that an employer, insurer, or third-party administrator for an employer has knowingly committed or performed with sufficient frequency so as to indicate a general business practice any of the following:
 
@@ -493,7 +493,7 @@ The administrative director shall, with respect to all injuries, prescribe, purs
 
 ## [138.5.](../../../../src/law/us-ca/LAB/138.5.xml "LAB138.5.2000808110") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=138.5.)
 
-The Division of Workers’ Compensation shall cooperate in the enforcement of child support obligations. At the request of the Department of Child Support Services, the administrative director shall assist in providing to the State Department of Child Support Services information concerning persons who are receiving permanent disability benefits or who have filed an application for adjudication of a claim which the Department of Child Support Services determines is necessary to carry out its responsibilities pursuant to Section 17510 of the Family Code.
+The Division of Workers’ Compensation shall cooperate in the enforcement of child support obligations. At the request of the Department of Child Support Services, the administrative director shall assist in providing to the State Department of Child Support Services information concerning persons who are receiving permanent disability benefits or who have filed an application for adjudication of a claim which the Department of Child Support Services determines is necessary to carry out its responsibilities pursuant to [Section 17510][FAM 17510] of the Family Code.
 
 The process of sharing information with regard to applicants for and recipients of permanent disability benefits required by this section shall be known as the Workers’ Compensation Notification Project.
 
@@ -557,9 +557,9 @@ The process of sharing information with regard to applicants for and recipients 
 
 <a id="sec-138.7-b-1-C"></a>(C) The administrative director shall use individually identifiable information for purposes of creating provider medical utilization data as specified in [Section 138.8][LAB 138.8].
 
-<a id="sec-138.7-b-2"></a><a id="sec-138.7-b-2-A"></a>(2) (A) The State Department of Public Health may use individually identifiable information for purposes of establishing and maintaining a program on occupational health and occupational disease prevention as specified in Section 105175 of the Health and Safety Code.
+<a id="sec-138.7-b-2"></a><a id="sec-138.7-b-2-A"></a>(2) (A) The State Department of Public Health may use individually identifiable information for purposes of establishing and maintaining a program on occupational health and occupational disease prevention as specified in [Section 105175][HSC 105175] of the Health and Safety Code.
 
-<a id="sec-138.7-b-2-B"></a><a id="sec-138.7-b-2-B-i"></a>(B) (i) The State Department of Health Care Services may use individually identifiable information for purposes of seeking recovery of Medi-Cal costs incurred by the state for treatment provided to injured workers that should have been incurred by employers and insurance carriers pursuant to Article 3.5 (commencing with Section 14124.70) of Chapter 7 of Part 3 of Division 9 of the Welfare and Institutions Code.
+<a id="sec-138.7-b-2-B"></a><a id="sec-138.7-b-2-B-i"></a>(B) (i) The State Department of Health Care Services may use individually identifiable information for purposes of seeking recovery of Medi-Cal costs incurred by the state for treatment provided to injured workers that should have been incurred by employers and insurance carriers pursuant to Article 3.5 (commencing with [Section 14124.70][WIC 14124.70]) of Chapter 7 of Part 3 of Division 9 of the Welfare and Institutions Code.
 
 <a id="sec-138.7-b-2-B-ii"></a>(ii) The Department of Industrial Relations shall furnish individually identifiable information to the State Department of Health Care Services, and the State Department of Health Care Services may furnish the information to its designated agent, provided that the individually identifiable information shall not be disclosed for use other than the purposes described in clause (i). The administrative director may adopt regulations solely for the purpose of governing access by the State Department of Health Care Services or its designated agents to the individually identifiable information as defined in subdivision (a).
 
@@ -571,7 +571,7 @@ The process of sharing information with regard to applicants for and recipients 
 
 <a id="sec-138.7-b-4"></a>(4) The administrative director shall adopt regulations allowing reasonable access to individually identifiable information by other persons or public or private entities for the purpose of bona fide statistical research. This research shall not divulge individually identifiable information concerning a particular employee, employer, claims administrator, or any other person or entity. The regulations adopted pursuant to this paragraph shall include provisions guaranteeing the confidentiality of individually identifiable information. Within a reasonable period of time after the research for which the information was obtained has been completed, the data collected shall be modified in a manner so that the subjects cannot be identified, directly or through identifiers linked to the subjects.
 
-<a id="sec-138.7-b-5"></a><a id="sec-138.7-b-5-A"></a>(5) (A) This section does not exempt from disclosure any information that is considered to be a public record pursuant to the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code) contained in an individual’s file once an application for adjudication has been filed pursuant to Section 5501.5.
+<a id="sec-138.7-b-5"></a><a id="sec-138.7-b-5-A"></a>(5) (A) This section does not exempt from disclosure any information that is considered to be a public record pursuant to the California Public Records Act (Division 10 (commencing with [Section 7920.000][GOV 7920.000]) of Title 1 of the Government Code) contained in an individual’s file once an application for adjudication has been filed pursuant to Section 5501.5.
 
 <a id="sec-138.7-b-5-B"></a>(B) Individually identifiable information shall not be provided to any person or public or private entity who is not a party to the claim unless that person self-identifies or that public or private entity identifies itself and states the reason for making the request. The administrative director may require the person or public or private entity making the request to produce information to verify that the name and address of the requester is valid and correct. If the purpose of the request is related to preemployment screening, the administrative director shall notify the person about whom the information is requested that the information was provided and shall include the following in 12-point type:
 
@@ -649,7 +649,7 @@ The process of sharing information with regard to applicants for and recipients 
 
 <a id="sec-139.2-b-5-A"></a>(A) Is board certified in clinical psychology by a board recognized by the administrative director.
 
-<a id="sec-139.2-b-5-B"></a>(B) Holds a doctoral degree in psychology, or a doctoral degree deemed equivalent for licensure by the Board of Psychology pursuant to Section 2914 of the Business and Professions Code, from a university or professional school recognized by the administrative director and has not less than five years’ postdoctoral experience in the diagnosis and treatment of emotional and mental disorders.
+<a id="sec-139.2-b-5-B"></a>(B) Holds a doctoral degree in psychology, or a doctoral degree deemed equivalent for licensure by the Board of Psychology pursuant to [Section 2914][BPC 2914] of the Business and Professions Code, from a university or professional school recognized by the administrative director and has not less than five years’ postdoctoral experience in the diagnosis and treatment of emotional and mental disorders.
 
 <a id="sec-139.2-b-5-C"></a>(C) Has not less than five years’ postdoctoral experience in the diagnosis and treatment of emotional and mental disorders, and has served as an agreed medical evaluator on eight or more occasions prior to January 1, 1990.
 
@@ -805,7 +805,7 @@ A hearing shall not be required prior to the suspension or termination of a phys
 
 <a id="sec-139.21-b-2"></a>(2) The administrative director shall furnish to the physician, practitioner, or provider written notice of the right to a hearing regarding the suspension and the procedure to follow to request a hearing. The notice shall state that the administrative director is required to suspend the physician, practitioner, or provider pursuant to subdivision (a) after 30 days from the date the notice is mailed unless the physician, practitioner, or provider requests a hearing and, in that hearing, the physician, practitioner, or provider provides proof that paragraph (1) of subdivision (a) is not applicable. The physician, practitioner, or provider may request a hearing within 10 days from the date the notice is sent by the administrative director. The request for the hearing shall stay the suspension. The hearing shall be held within 30 days of the receipt of the request. Upon the completion of the hearing, if the administrative director finds that paragraph (1) of subdivision (a) is applicable, the administrative director shall immediately suspend the physician, practitioner, or provider.
 
-<a id="sec-139.21-b-3"></a>(3) The administrative director shall have power and jurisdiction to do all things necessary or convenient to conduct the hearings provided for in paragraph (2). The hearings and investigations may be conducted by any designated hearing officer appointed by the administrative director. Any authorized person conducting that hearing or investigation may administer oaths, subpoena and require the attendance of witnesses and the production of books or papers, and cause the depositions of witnesses residing within or without the state to be taken in the manner prescribed by law for like depositions in civil cases in the superior court of this state under Title 4 (commencing with Section 2016.010) of Part 4 of the Code of Civil Procedure.
+<a id="sec-139.21-b-3"></a>(3) The administrative director shall have power and jurisdiction to do all things necessary or convenient to conduct the hearings provided for in paragraph (2). The hearings and investigations may be conducted by any designated hearing officer appointed by the administrative director. Any authorized person conducting that hearing or investigation may administer oaths, subpoena and require the attendance of witnesses and the production of books or papers, and cause the depositions of witnesses residing within or without the state to be taken in the manner prescribed by law for like depositions in civil cases in the superior court of this state under Title 4 (commencing with [Section 2016.010][CCP 2016.010]) of Part 4 of the Code of Civil Procedure.
 
 <a id="sec-139.21-c"></a>(c) The administrative director shall promptly notify the physician’s, practitioner’s, or provider’s state licensing, certifying, or registering authority of a suspension imposed pursuant to this section and shall update the division’s qualified medical evaluator and medical provider network databases, as appropriate.
 
@@ -853,21 +853,21 @@ A hearing shall not be required prior to the suspension or termination of a phys
 
 <a id="sec-139.3-b-5-B"></a>(B) An office in which the services or goods are personally provided by the physician or by employees in that office, or personally by independent contractors in that office, in accordance with other provisions of law. Employees and independent contractors shall be licensed or certified when that licensure or certification is required by law.
 
-<a id="sec-139.3-b-6"></a>(6) The “office of a group practice” is an office or offices in which two or more physicians are legally organized as a partnership, professional corporation, or not-for-profit corporation licensed according to subdivision (a) of Section 1204 of the Health and Safety Code for which all of the following are applicable:
+<a id="sec-139.3-b-6"></a>(6) The “office of a group practice” is an office or offices in which two or more physicians are legally organized as a partnership, professional corporation, or not-for-profit corporation licensed according to [subdivision (a) of Section 1204][HSC 1204(a)] of the Health and Safety Code for which all of the following are applicable:
 
 <a id="sec-139.3-b-6-A"></a>(A) Each physician who is a member of the group provides substantially the full range of services that the physician routinely provides, including medical care, consultation, diagnosis, or treatment, through the joint use of shared office space, facilities, equipment, and personnel.
 
-<a id="sec-139.3-b-6-B"></a>(B) Substantially all of the services of the physicians who are members of the group are provided through the group and are billed in the name of the group and amounts so received are treated as receipts of the group, and except that in the case of multispecialty clinics, as defined in subdivision (*l*) of Section 1206 of the Health and Safety Code, physician services are billed in the name of the multispecialty clinic and amounts so received are treated as receipts of the multispecialty clinic.
+<a id="sec-139.3-b-6-B"></a>(B) Substantially all of the services of the physicians who are members of the group are provided through the group and are billed in the name of the group and amounts so received are treated as receipts of the group, and except that in the case of multispecialty clinics, as defined in subdivision (*l*) of [Section 1206][HSC 1206] of the Health and Safety Code, physician services are billed in the name of the multispecialty clinic and amounts so received are treated as receipts of the multispecialty clinic.
 
 <a id="sec-139.3-b-6-C"></a>(C) The overhead expenses of, and the income from, the practice are distributed in accordance with methods previously determined by members of the group.
 
 <a id="sec-139.3-b-7"></a>(7) Outpatient surgery includes both of the following:
 
-<a id="sec-139.3-b-7-A"></a>(A) Any procedure performed on an outpatient basis in the operating rooms, ambulatory surgery rooms, endoscopy units, cardiac catheterization laboratories, or other sections of a freestanding ambulatory surgery clinic, whether or not licensed under paragraph (1) of subdivision (b) of Section 1204 of the Health and Safety Code.
+<a id="sec-139.3-b-7-A"></a>(A) Any procedure performed on an outpatient basis in the operating rooms, ambulatory surgery rooms, endoscopy units, cardiac catheterization laboratories, or other sections of a freestanding ambulatory surgery clinic, whether or not licensed under [paragraph (1) of subdivision (b) of Section 1204][HSC 1204(b)(1)] of the Health and Safety Code.
 
 <a id="sec-139.3-b-7-B"></a>(B) The ambulatory surgery itself.
 
-<a id="sec-139.3-b-8"></a>(8) “Pharmacy goods” means any dangerous drug or dangerous device as defined by Section 4022 of the Business and Professions Code, any medical food as defined by Section 109971 of the Health and Safety Code, and any over-the-counter drug as classified by the federal Food and Drug Administration, except over-the-counter drugs sold at commercially reasonable rates in physical retail outlets commonly accessed by the public.
+<a id="sec-139.3-b-8"></a>(8) “Pharmacy goods” means any dangerous drug or dangerous device as defined by [Section 4022][BPC 4022] of the Business and Professions Code, any medical food as defined by [Section 109971][HSC 109971] of the Health and Safety Code, and any over-the-counter drug as classified by the federal Food and Drug Administration, except over-the-counter drugs sold at commercially reasonable rates in physical retail outlets commonly accessed by the public.
 
 <a id="sec-139.3-c"></a><a id="sec-139.3-c-1"></a>(c) (1) It is unlawful for a licensee to enter into an arrangement or scheme, such as a cross-referral arrangement, that the licensee knows, or should know, has a principal purpose of ensuring referrals by the licensee to a particular entity that, if the licensee directly made referrals to that entity, would be in violation of this section.
 
@@ -923,21 +923,21 @@ The prohibition of [Section 139.3][LAB 139.3] shall not apply to or restrict any
 
 <a id="sec-139.31-b-4-G"></a>(G) The services to be performed under the arrangement do not involve the counseling or promotion of a business arrangement or other activity that violates any state or federal law.
 
-<a id="sec-139.31-c"></a><a id="sec-139.31-c-1"></a>(c) (1) A physician may refer a person to a health facility as defined in Section 1250 of the Health and Safety Code, to any facility owned or leased by a health facility, or to an outpatient surgical center, if the recipient of the referral does not compensate the physician for the patient referral, and any equipment lease arrangement between the physician and the referral recipient complies with the requirements of paragraph (2) of subdivision (b).
+<a id="sec-139.31-c"></a><a id="sec-139.31-c-1"></a>(c) (1) A physician may refer a person to a health facility as defined in [Section 1250][HSC 1250] of the Health and Safety Code, to any facility owned or leased by a health facility, or to an outpatient surgical center, if the recipient of the referral does not compensate the physician for the patient referral, and any equipment lease arrangement between the physician and the referral recipient complies with the requirements of paragraph (2) of subdivision (b).
 
 <a id="sec-139.31-c-2"></a>(2) Nothing shall preclude this subdivision from applying to a physician solely because the physician has an ownership or leasehold interest in an entire health facility or an entity that owns or leases an entire health facility.
 
-<a id="sec-139.31-c-3"></a>(3) A physician may refer a person to a health facility for any service classified as an emergency under subdivision (a) or (b) of Section 1317.1 of the Health and Safety Code. For nonemergency outpatient diagnostic imaging services performed with equipment for which, when new, has a commercial retail price of four hundred thousand dollars (\$400,000) or more, the referring physician shall obtain a service preauthorization from the insurer, or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
+<a id="sec-139.31-c-3"></a>(3) A physician may refer a person to a health facility for any service classified as an emergency under subdivision (a) or (b) of [Section 1317.1][HSC 1317.1] of the Health and Safety Code. For nonemergency outpatient diagnostic imaging services performed with equipment for which, when new, has a commercial retail price of four hundred thousand dollars (\$400,000) or more, the referring physician shall obtain a service preauthorization from the insurer, or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
 
 <a id="sec-139.31-d"></a>(d) A physician compensated or employed by a university may refer a person to any facility owned or operated by the university, or for a physician service, to another physician employed by the university, provided that the facility or university does not compensate the referring physician for the patient referral. For nonemergency diagnostic imaging services performed with equipment that, when new, has a commercial retail price of four hundred thousand dollars (\$400,000) or more, the referring physician shall obtain a service preauthorization from the insurer or self-insured employer. An oral authorization shall be memorialized in writing within five business days. In the case of a facility which is totally or partially owned by an entity other than the university, but which is staffed by university physicians, those physicians may not refer patients to the facility if the facility compensates the referring physician for those referrals.
 
 <a id="sec-139.31-e"></a>(e) The prohibition of [Section 139.3][LAB 139.3] shall not apply to any service for a specific patient that is performed within, or goods that are supplied by, a physician’s office, or the office of a group practice. Further, the provisions of [Section 139.3][LAB 139.3] shall not alter, limit, or expand a physician’s ability to deliver, or to direct or supervise the delivery of, in-office goods or services according to the laws, rules, and regulations governing his or her scope of practice. With respect to diagnostic imaging services performed with equipment that, when new, had a commercial retail price of four hundred thousand dollars (\$400,000) or more, or for physical therapy services, or for psychometric testing that exceeds the routine screening battery protocols, with a time limit of two to five hours, established by the administrative director, the referring physician obtains a service preauthorization from the insurer or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
 
-<a id="sec-139.31-f"></a>(f) The prohibition of [Section 139.3][LAB 139.3] shall not apply where the physician is in a group practice as defined in [Section 139.3][LAB 139.3] and refers a person for services specified in [Section 139.3][LAB 139.3] to a multispecialty clinic, as defined in subdivision (*l*) of Section 1206 of the Health and Safety Code. For diagnostic imaging services performed with equipment that, when new, had a commercial retail price of four hundred thousand dollars (\$400,000) or more, or physical therapy services, or psychometric testing that exceeds the routine screening battery protocols, with a time limit of two to five hours, established by the administrative director, performed at the multispecialty facility, the referring physician shall obtain a service preauthorization from the insurer or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
+<a id="sec-139.31-f"></a>(f) The prohibition of [Section 139.3][LAB 139.3] shall not apply where the physician is in a group practice as defined in [Section 139.3][LAB 139.3] and refers a person for services specified in [Section 139.3][LAB 139.3] to a multispecialty clinic, as defined in subdivision (*l*) of [Section 1206][HSC 1206] of the Health and Safety Code. For diagnostic imaging services performed with equipment that, when new, had a commercial retail price of four hundred thousand dollars (\$400,000) or more, or physical therapy services, or psychometric testing that exceeds the routine screening battery protocols, with a time limit of two to five hours, established by the administrative director, performed at the multispecialty facility, the referring physician shall obtain a service preauthorization from the insurer or self-insured employer. Any oral authorization shall be memorialized in writing within five business days.
 
 <a id="sec-139.31-g"></a>(g) The requirement for preauthorization in Sections (c), (e), and (f) shall not apply to a patient for whom the physician or group accepts payment on a capitated risk basis.
 
-<a id="sec-139.31-h"></a>(h) The prohibition of [Section 139.3][LAB 139.3] shall not apply to any facility when used to provide health care services to an enrollee of a health care service plan licensed pursuant to the Knox-Keene Health Care Service Plan Act of 1975 (Chapter 2.2 (commencing with Section 1340) of Division 2 of the Health and Safety Code).
+<a id="sec-139.31-h"></a>(h) The prohibition of [Section 139.3][LAB 139.3] shall not apply to any facility when used to provide health care services to an enrollee of a health care service plan licensed pursuant to the Knox-Keene Health Care Service Plan Act of 1975 (Chapter 2.2 (commencing with [Section 1340][HSC 1340]) of Division 2 of the Health and Safety Code).
 
 <a id="sec-139.31-i"></a>(i) The prohibition of [Section 139.3][LAB 139.3] shall not apply to an outpatient surgical center, as defined in [paragraph (7) of subdivision (b) of Section 139.3][LAB 139.3(b)(7)], where the referring physician obtains a service preauthorization from the insurer or self-insured employer after disclosure of the financial relationship.
 
@@ -1041,17 +1041,17 @@ The prohibition of [Section 139.3][LAB 139.3] shall not apply to or restrict any
 
 ## [139.4.](../../../../src/law/us-ca/LAB/139.4.xml "LAB139.4.200363913") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=139.4.)
 
-<a id="sec-139.4-a"></a>(a) The administrative director may review advertising copy to ensure compliance with Section 651 of the Business and Professions Code and may require qualified medical evaluators to maintain a file of all advertising copy for a period of 90 days from the date of its use. Any file so required to be maintained shall be available to the administrative director upon the administrative director’s request for review.
+<a id="sec-139.4-a"></a>(a) The administrative director may review advertising copy to ensure compliance with [Section 651][BPC 651] of the Business and Professions Code and may require qualified medical evaluators to maintain a file of all advertising copy for a period of 90 days from the date of its use. Any file so required to be maintained shall be available to the administrative director upon the administrative director’s request for review.
 
 <a id="sec-139.4-b"></a>(b) No advertising copy shall be used after its use has been disapproved by the administrative director and the qualified medical evaluator has been notified in writing of the disapproval.
 
 <a id="sec-139.4-c"></a>(c) A qualified medical evaluator who is found by the administrative director to have violated any provision of this section may be terminated, suspended, or placed on probation.
 
-<a id="sec-139.4-d"></a>(d) Proceedings to determine whether a violation of this section has occurred shall be conducted pursuant to Chapter 4 (commencing with Section 11370) of Part 1 of Division 3 of Title 2 of the Government Code.
+<a id="sec-139.4-d"></a>(d) Proceedings to determine whether a violation of this section has occurred shall be conducted pursuant to Chapter 4 (commencing with [Section 11370][GOV 11370]) of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <a id="sec-139.4-e"></a>(e) The administrative director shall adopt regulations governing advertising by physicians with respect to industrial injuries or illnesses.
 
-<a id="sec-139.4-f"></a>(f) Subdivision (a) shall not be construed to alter the application of Section 651 of the Business and Professions Code.
+<a id="sec-139.4-f"></a>(f) Subdivision (a) shall not be construed to alter the application of [Section 651][BPC 651] of the Business and Professions Code.
 
 <p class="history">Amended by Stats. 2003, Ch. 639, Sec. 13.   Effective January 1, 2004.</p>
 
@@ -1119,7 +1119,7 @@ The Director of Industrial Relations shall establish and maintain a program to e
 
 <a id="sec-139.5-a"></a><a id="sec-139.5-a-1"></a>(a) (1) The administrative director shall contract with one or more independent medical review organizations and one or more independent bill review organizations to conduct reviews pursuant to Article 2 (commencing with [Section 4600][LAB 4600]) of Chapter 2 of Part 2 of Division 4. The independent review organizations shall be independent of any workers’ compensation insurer or workers’ compensation claims administrator doing business in this state. The administrative director may establish additional requirements, including conflict-of-interest standards, consistent with the purposes of Article 2 (commencing with [Section 4600][LAB 4600]) of Chapter 2 of Part 2 of Division 4, that an organization shall be required to meet in order to qualify as an independent review organization and to assist the division in carrying out its responsibilities.
 
-<a id="sec-139.5-a-2"></a>(2) To enable the independent review program to go into effect for injuries occurring on or after January 1, 2013, and until the administrative director establishes contracts as otherwise specified by this section, independent review organizations under contract with the Department of Managed Health Care pursuant to Section 1374.32 of the Health and Safety Code may be designated by the administrative director to conduct reviews pursuant to Article 2 (commencing with Section 4600) of Chapter 2 of Part 2 of Division 4. The administrative director may use an interagency agreement to implement the independent review process beginning January 1, 2013. The administrative director may initially contract directly with the same organizations that are under contract with the Department of Managed Health Care on substantially the same terms without competitive bidding until January 1, 2015.
+<a id="sec-139.5-a-2"></a>(2) To enable the independent review program to go into effect for injuries occurring on or after January 1, 2013, and until the administrative director establishes contracts as otherwise specified by this section, independent review organizations under contract with the Department of Managed Health Care pursuant to [Section 1374.32][HSC 1374.32] of the Health and Safety Code may be designated by the administrative director to conduct reviews pursuant to Article 2 (commencing with Section 4600) of Chapter 2 of Part 2 of Division 4. The administrative director may use an interagency agreement to implement the independent review process beginning January 1, 2013. The administrative director may initially contract directly with the same organizations that are under contract with the Department of Managed Health Care on substantially the same terms without competitive bidding until January 1, 2015.
 
 <a id="sec-139.5-b"></a><a id="sec-139.5-b-1"></a>(b) (1) The independent medical review organizations and the medical professionals retained to conduct reviews shall be deemed to be consultants for purposes of this section.
 
@@ -1219,7 +1219,7 @@ The Director of Industrial Relations shall establish and maintain a program to e
 
 <a id="sec-139.5-e"></a>(e) The division shall provide, upon the request of any interested person, a copy of all nonproprietary information, as determined by the administrative director, filed with it by an independent review organization under contract pursuant to this section. The division may charge a fee to the interested person for copying the requested information.
 
-<a id="sec-139.5-f"></a>(f) The Legislature finds and declares that the services described in this section are of such a special and unique nature that they must be contracted out pursuant to paragraph (3) of subdivision (b) of Section 19130 of the Government Code. The Legislature further finds and declares that the services described in this section are a new state function pursuant to paragraph (2) of subdivision (b) of Section 19130 of the Government Code.
+<a id="sec-139.5-f"></a>(f) The Legislature finds and declares that the services described in this section are of such a special and unique nature that they must be contracted out pursuant to [paragraph (3) of subdivision (b) of Section 19130][GOV 19130(b)(3)] of the Government Code. The Legislature further finds and declares that the services described in this section are a new state function pursuant to [paragraph (2) of subdivision (b) of Section 19130][GOV 19130(b)(2)] of the Government Code.
 
 <p class="history">Amended by Stats. 2014, Ch. 71, Sec. 107.   (SB 1304)   Effective January 1, 2015.</p>
 
@@ -1249,6 +1249,35 @@ The Director of Industrial Relations shall establish and maintain a program to e
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 2000]: ../../BPC/division-2/chapter-5.md#sec-2000
+[BPC 2914]: ../../BPC/division-2/chapter-6.6.md#sec-2914
+[BPC 4022]: ../../BPC/division-2/chapter-9.md#sec-4022
+[BPC 651]: ../../BPC/division-2/chapter-1.md#sec-651
+[CCP 2016.010]: ../../CCP/part-4/title-4.md#sec-2016.010
+[CIV 1633.1]: ../../CIV/division-3/part-2.md#sec-1633.1
+[CONS VI-18(m)]: ../../CONS/article-vi/README.md#sec-VI-18-m
+[FAM 17510]: ../../FAM/division-17/chapter-2.md#sec-17510
+[GOV 10231.5]: ../../GOV/title-2/division-2.md#sec-10231.5
+[GOV 11150]: ../../GOV/title-2/division-3/part-1/chapter-2.md#sec-11150
+[GOV 11370]: ../../GOV/title-2/division-3/part-1/chapter-4.md#sec-11370
+[GOV 11505(c)]: ../../GOV/title-2/division-3/part-1/chapter-5.md#sec-11505-c
+[GOV 11550]: ../../GOV/title-2/division-3/part-1/chapter-6.md#sec-11550
+[GOV 16.5]: ../../GOV/general-provisions/README.md#sec-16.5
+[GOV 18500]: ../../GOV/title-2/division-5/part-2.md#sec-18500
+[GOV 19130(b)(2)]: ../../GOV/title-2/division-5/part-2.md#sec-19130-b-2
+[GOV 19130(b)(3)]: ../../GOV/title-2/division-5/part-2.md#sec-19130-b-3
+[GOV 7920.000]: ../../GOV/title-1/division-10.md#sec-7920.000
+[GOV 81000]: ../../GOV/title-9/chapter-1.md#sec-81000
+[GOV 9795]: ../../GOV/title-2/division-2.md#sec-9795
+[HSC 105175]: ../../HSC/division-103/part-5.md#sec-105175
+[HSC 109971]: ../../HSC/division-104/part-5.md#sec-109971
+[HSC 1204(a)]: ../../HSC/division-2/chapter-1.md#sec-1204-a
+[HSC 1204(b)(1)]: ../../HSC/division-2/chapter-1.md#sec-1204-b-1
+[HSC 1206]: ../../HSC/division-2/chapter-1.md#sec-1206
+[HSC 1250]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250
+[HSC 1317.1]: ../../HSC/division-2/chapter-2/article-7.md#sec-1317.1
+[HSC 1340]: ../../HSC/division-2/chapter-2.2/article-1.md#sec-1340
+[HSC 1374.32]: ../../HSC/division-2/chapter-2.2/article-5.55.md#sec-1374.32
 [LAB 122]: #sec-122
 [LAB 129(c)]: #sec-129-c
 [LAB 129.5]: #sec-129.5
@@ -1282,3 +1311,4 @@ The Director of Industrial Relations shall establish and maintain a program to e
 [LAB 5900]: ../division-4/part-4.md#sec-5900
 [LAB 5950]: ../division-4/part-4.md#sec-5950
 [LAB 6100]: ../division-4.5/chapter-1.md#sec-6100
+[WIC 14124.70]: ../../WIC/division-9/part-3/chapter-7/article-3.5.md#sec-14124.70

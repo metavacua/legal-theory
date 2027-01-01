@@ -303,19 +303,19 @@ def render_index(law_dir):
     count = {}
     for r in rows:
         count[r['code']] = count.get(r['code'], 0) + 1
-    ids = {r['law_section_id'] for r in rows}
+    ids = {r['law_section_id']: (r['code'], r['section']) for r in rows}
     table = [r for r in pubinfo.read_table(os.path.join(law_dir, 'LAW_SECTION_TBL.dat')) if r[pubinfo.S_ID] in ids]
     dates = {r[pubinfo.S_ID]: r[pubinfo.S_EFFECTIVE][:10] for r in table}
     versions = {}
     for r in table:
-        key = (r[pubinfo.S_CODE], r[pubinfo.S_SECTION])
+        key = ids[r[pubinfo.S_ID]]
         versions[key] = versions.get(key, 0) + 1
     undated = [i for i in dates if dates[i] == 'NULL']
     later = [r for r in table if dates[r[pubinfo.S_ID]] != 'NULL' and dates[r[pubinfo.S_ID]] > downloaded]
     per_day = {}
     for r in later:
         per_day[dates[r[pubinfo.S_ID]]] = per_day.get(dates[r[pubinfo.S_ID]], 0) + 1
-    alone = sum(versions[(r[pubinfo.S_CODE], r[pubinfo.S_SECTION])] == 1 for r in later)
+    alone = sum(versions[ids[r[pubinfo.S_ID]]] == 1 for r in later)
     out = ['---',
            'source: %s' % url,
            'archive_sha256: %s' % (sha or 'null'),
