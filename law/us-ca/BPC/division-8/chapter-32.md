@@ -1,0 +1,176 @@
+---
+code: BPC
+source: ../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../README.md) > [Business and Professions Code](../README.md) > [DIVISION 8](README.md) > CHAPTER 32
+
+# CHAPTER 32. Consumer Protection Against Computer Spyware Act \[22947. - 22947.6.\]
+
+<p class="history">Chapter 32 added by Stats. 2004, Ch. 843, Sec. 2.</p>
+
+<a id="sec-22947"></a>
+
+## [22947.](../../../../src/law/us-ca/BPC/22947.xml "BPC22947.20048432") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22947.)
+
+This chapter shall be known as and may be cited as the Consumer Protection Against Computer Spyware Act.
+
+<p class="history">Added by Stats. 2004, Ch. 843, Sec. 2.   Effective January 1, 2005.</p>
+
+<a id="sec-22947.1"></a>
+
+## [22947.1.](../../../../src/law/us-ca/BPC/22947.1.xml "BPC22947.1.20048432") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22947.1.)
+
+For purposes of this chapter, the following terms have the following meanings:
+
+<a id="sec-22947.1-a"></a>(a) “Advertisement” means a communication, the primary purpose of which is the commercial promotion of a commercial product or service, including content on an Internet Web site operated for a commercial purpose.
+
+<a id="sec-22947.1-b"></a>(b) “Authorized user,” with respect to a computer, means a person who owns or is authorized by the owner or lessee to use the computer. An “authorized user” does not include a person or entity that has obtained authorization to use the computer solely through the use of an end user license agreement.
+
+<a id="sec-22947.1-c"></a>(c) “Computer software” means a sequence of instructions written in any programming language that is executed on a computer.
+
+<a id="sec-22947.1-d"></a>(d) “Computer virus” means a computer program or other set of instructions that is designed to degrade the performance of or disable a computer or computer network and is designed to have the ability to replicate itself on other computers or computer networks without the authorization of the owners of those computers or computer networks.
+
+<a id="sec-22947.1-e"></a>(e) “Consumer” means an individual who resides in this state and who uses the computer in question primarily for personal, family, or household purposes.
+
+<a id="sec-22947.1-f"></a>(f) “Damage” means any significant impairment to the integrity or availability of data, software, a system, or information.
+
+<a id="sec-22947.1-g"></a>(g) “Execute,” when used with respect to computer software, means the performance of the functions or the carrying out of the instructions of the computer software.
+
+<a id="sec-22947.1-h"></a>(h) “Intentionally deceptive” means any of the following:
+
+<a id="sec-22947.1-h-1"></a>(1) By means of an intentionally and materially false or fraudulent statement.
+
+<a id="sec-22947.1-h-2"></a>(2) By means of a statement or description that intentionally omits or misrepresents material information in order to deceive the consumer.
+
+<a id="sec-22947.1-h-3"></a>(3) By means of an intentional and material failure to provide any notice to an authorized user regarding the download or installation of software in order to deceive the consumer.
+
+<a id="sec-22947.1-i"></a>(i) “Internet” means the global information system that is logically linked together by a globally unique address space based on the Internet Protocol (IP), or its subsequent extensions, and that is able to support communications using the Transmission Control Protocol/Internet Protocol (TCP/IP) suite, or its subsequent extensions, or other IP-compatible protocols, and that provides, uses, or makes accessible, either publicly or privately, high level services layered on the communications and related infrastructure described in this subdivision.
+
+<a id="sec-22947.1-j"></a>(j) “Person” means any individual, partnership, corporation, limited liability company, or other organization, or any combination thereof.
+
+<a id="sec-22947.1-k"></a>(k) “Personally identifiable information” means any of the following:
+
+<a id="sec-22947.1-k-1"></a>(1) First name or first initial in combination with last name.
+
+<a id="sec-22947.1-k-2"></a>(2) Credit or debit card numbers or other financial account numbers.
+
+<a id="sec-22947.1-k-3"></a>(3) A password or personal identification number required to access an identified financial account.
+
+<a id="sec-22947.1-k-4"></a>(4) Social Security number.
+
+<a id="sec-22947.1-k-5"></a>(5) Any of the following information in a form that personally identifies an authorized user:
+
+<a id="sec-22947.1-k-5-A"></a>(A) Account balances.
+
+<a id="sec-22947.1-k-5-B"></a>(B) Overdraft history.
+
+<a id="sec-22947.1-k-5-C"></a>(C) Payment history.
+
+<a id="sec-22947.1-k-5-D"></a>(D) A history of Web sites visited.
+
+<a id="sec-22947.1-k-5-E"></a>(E) Home address.
+
+<a id="sec-22947.1-k-5-F"></a>(F) Work address.
+
+<a id="sec-22947.1-k-5-G"></a>(G) A record of a purchase or purchases.
+
+<p class="history">Added by Stats. 2004, Ch. 843, Sec. 2.   Effective January 1, 2005.</p>
+
+<a id="sec-22947.2"></a>
+
+## [22947.2.](../../../../src/law/us-ca/BPC/22947.2.xml "BPC22947.2.20048432") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22947.2.)
+
+A person or entity that is not an authorized user, as defined in [Section 22947.1][BPC 22947.1], shall not, with actual knowledge, with conscious avoidance of actual knowledge, or willfully, cause computer software to be copied onto the computer of a consumer in this state and use the software to do any of the following:
+
+<a id="sec-22947.2-a"></a>(a) Modify, through intentionally deceptive means, any of the following settings related to the computer’s access to, or use of, the Internet:
+
+<a id="sec-22947.2-a-1"></a>(1) The page that appears when an authorized user launches an Internet browser or similar software program used to access and navigate the Internet.
+
+<a id="sec-22947.2-a-2"></a>(2) The default provider or Web proxy the authorized user uses to access or search the Internet.
+
+<a id="sec-22947.2-a-3"></a>(3) The authorized user’s list of bookmarks used to access Web pages.
+
+<a id="sec-22947.2-b"></a>(b) Collect, through intentionally deceptive means, personally identifiable information that meets any of the following criteria:
+
+<a id="sec-22947.2-b-1"></a>(1) It is collected through the use of a keystroke-logging function that records all keystrokes made by an authorized user who uses the computer and transfers that information from the computer to another person.
+
+<a id="sec-22947.2-b-2"></a>(2) It includes all or substantially all of the Web sites visited by an authorized user, other than Web sites of the provider of the software, if the computer software was installed in a manner designed to conceal from all authorized users of the computer the fact that the software is being installed.
+
+<a id="sec-22947.2-b-3"></a>(3) It is a data element described in paragraph (2), (3), or (4) of [subdivision (k) of Section 22947.1][BPC 22947.1(k)], or in subparagraph (A) or (B) of [paragraph (5) of subdivision (k) of Section 22947.1][BPC 22947.1(k)(5)], that is extracted from the consumer’s computer hard drive for a purpose wholly unrelated to any of the purposes of the software or service described to an authorized user.
+
+<a id="sec-22947.2-c"></a>(c) Prevent, without the authorization of an authorized user, through intentionally deceptive means, an authorized user’s reasonable efforts to block the installation of, or to disable, software, by causing software that the authorized user has properly removed or disabled to automatically reinstall or reactivate on the computer without the authorization of an authorized user.
+
+<a id="sec-22947.2-d"></a>(d) Intentionally misrepresent that software will be uninstalled or disabled by an authorized user’s action, with knowledge that the software will not be so uninstalled or disabled.
+
+<a id="sec-22947.2-e"></a>(e) Through intentionally deceptive means, remove, disable, or render inoperative security, antispyware, or antivirus software installed on the computer.
+
+<p class="history">Added by Stats. 2004, Ch. 843, Sec. 2.   Effective January 1, 2005.</p>
+
+<a id="sec-22947.3"></a>
+
+## [22947.3.](../../../../src/law/us-ca/BPC/22947.3.xml "BPC22947.3.20048432") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22947.3.)
+
+A person or entity that is not an authorized user, as defined in [Section 22947.1][BPC 22947.1], shall not, with actual knowledge, with conscious avoidance of actual knowledge, or willfully, cause computer software to be copied onto the computer of a consumer in this state and use the software to do any of the following:
+
+<a id="sec-22947.3-a"></a>(a) Take control of the consumer’s computer by doing any of the following:
+
+<a id="sec-22947.3-a-1"></a>(1) Transmitting or relaying commercial electronic mail or a computer virus from the consumer’s computer, where the transmission or relaying is initiated by a person other than the authorized user and without the authorization of an authorized user.
+
+<a id="sec-22947.3-a-2"></a>(2) Accessing or using the consumer’s modem or Internet service for the purpose of causing damage to the consumer’s computer or of causing an authorized user to incur financial charges for a service that is not authorized by an authorized user.
+
+<a id="sec-22947.3-a-3"></a>(3) Using the consumer’s computer as part of an activity performed by a group of computers for the purpose of causing damage to another computer, including, but not limited to, launching a denial of service attack.
+
+<a id="sec-22947.3-a-4"></a>(4) Opening multiple, sequential, stand-alone advertisements in the consumer’s Internet browser without the authorization of an authorized user and with knowledge that a reasonable computer user cannot close the advertisements without turning off the computer or closing the consumer’s Internet browser.
+
+<a id="sec-22947.3-b"></a>(b) Modify any of the following settings related to the computer’s access to, or use of, the Internet:
+
+<a id="sec-22947.3-b-1"></a>(1) An authorized user’s security or other settings that protect information about the authorized user for the purpose of stealing personal information of an authorized user.
+
+<a id="sec-22947.3-b-2"></a>(2) The security settings of the computer for the purpose of causing damage to one or more computers.
+
+<a id="sec-22947.3-c"></a>(c) Prevent, without the authorization of an authorized user, an authorized user’s reasonable efforts to block the installation of, or to disable, software, by doing any of the following:
+
+<a id="sec-22947.3-c-1"></a>(1) Presenting the authorized user with an option to decline installation of software with knowledge that, when the option is selected by the authorized user, the installation nevertheless proceeds.
+
+<a id="sec-22947.3-c-2"></a>(2) Falsely representing that software has been disabled.
+
+<a id="sec-22947.3-d"></a>(d) Nothing in this section shall apply to any monitoring of, or interaction with, a subscriber’s Internet or other network connection or service, or a protected computer, by a telecommunications carrier, cable operator, computer hardware or software provider, or provider of information service or interactive computer service for network or computer security purposes, diagnostics, technical support, repair, authorized updates of software or system firmware, authorized remote system management, or detection or prevention of the unauthorized use of or fraudulent or other illegal activities in connection with a network, service, or computer software, including scanning for and removing software proscribed under this chapter.
+
+<p class="history">Added by Stats. 2004, Ch. 843, Sec. 2.   Effective January 1, 2005.</p>
+
+<a id="sec-22947.4"></a>
+
+## [22947.4.](../../../../src/law/us-ca/BPC/22947.4.xml "BPC22947.4.20048432") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22947.4.)
+
+<a id="sec-22947.4-a"></a>(a) A person or entity, who is not an authorized user, as defined in [Section 22947.1][BPC 22947.1], shall not do any of the following with regard to the computer of a consumer in this state:
+
+<a id="sec-22947.4-a-1"></a>(1) Induce an authorized user to install a software component onto the computer by intentionally misrepresenting that installing software is necessary for security or privacy reasons or in order to open, view, or play a particular type of content.
+
+<a id="sec-22947.4-a-2"></a>(2) Deceptively causing the copying and execution on the computer of a computer software component with the intent of causing an authorized user to use the component in a way that violates any other provision of this section.
+
+<a id="sec-22947.4-b"></a>(b) Nothing in this section shall apply to any monitoring of, or interaction with, a subscriber’s Internet or other network connection or service, or a protected computer, by a telecommunications carrier, cable operator, computer hardware or software provider, or provider of information service or interactive computer service for network or computer security purposes, diagnostics, technical support, repair, authorized updates of software or system firmware, authorized remote system management, or detection or prevention of the unauthorized use of or fraudulent or other illegal activities in connection with a network, service, or computer software, including scanning for and removing software proscribed under this chapter.
+
+<p class="history">Added by Stats. 2004, Ch. 843, Sec. 2.   Effective January 1, 2005.</p>
+
+<a id="sec-22947.5"></a>
+
+## [22947.5.](../../../../src/law/us-ca/BPC/22947.5.xml "BPC22947.5.20048432") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22947.5.)
+
+ It is the intent of the Legislature that this chapter is a matter of statewide concern. This chapter supersedes and preempts all rules, regulations, codes, ordinances, and other laws adopted by a city, county, city and county, municipality, or local agency regarding spyware and notices to consumers from computer software providers regarding information collection.
+
+<p class="history">Added by Stats. 2004, Ch. 843, Sec. 2.   Effective January 1, 2005.</p>
+
+<a id="sec-22947.6"></a>
+
+## [22947.6.](../../../../src/law/us-ca/BPC/22947.6.xml "BPC22947.6.20048432") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22947.6.)
+
+The provisions of this chapter are severable. If any provision of this chapter or its application is held invalid, that invalidity shall not affect any other provision or application that can be given effect without the invalid provision or application.
+
+<p class="history">Added by Stats. 2004, Ch. 843, Sec. 2.   Effective January 1, 2005.</p>
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
+
+[BPC 22947.1]: #sec-22947.1
+[BPC 22947.1(k)]: #sec-22947.1-k
+[BPC 22947.1(k)(5)]: #sec-22947.1-k-5

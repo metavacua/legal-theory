@@ -447,7 +447,7 @@ As used in this chapter:
 
 <a id="sec-7300.1-f"></a>(f) “Board” or “standards board” means the Occupational Safety and Health Standards Board.
 
-<a id="sec-7300.1-g"></a>(g) “Certified qualified conveyance company” means any person, firm, or corporation that (1) possesses a valid contractor’s license if required by Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code and (2) is certified as a qualified conveyance company by the division in accordance with this chapter.
+<a id="sec-7300.1-g"></a>(g) “Certified qualified conveyance company” means any person, firm, or corporation that (1) possesses a valid contractor’s license if required by Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code and (2) is certified as a qualified conveyance company by the division in accordance with this chapter.
 
 <a id="sec-7300.1-h"></a>(h) “Certified competent conveyance mechanic” means any person who has been determined by the division to have the qualifications and ability of a competent journey-level conveyance mechanic and is so certified by the division in accordance with this chapter.
 
@@ -569,7 +569,7 @@ No conveyance shall be operated in this state unless a permit for its operation 
 
 <a id="sec-7301.1-b-1"></a>(1) At a minimum, the applicant for a permit under this section shall meet all of the following requirements:
 
-<a id="sec-7301.1-b-1-A"></a>(A) The applicant shall hold a current elevator contractor’s license issued pursuant to Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code.
+<a id="sec-7301.1-b-1-A"></a>(A) The applicant shall hold a current elevator contractor’s license issued pursuant to Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code.
 
 <a id="sec-7301.1-b-1-B"></a>(B) The applicant shall be a certified qualified conveyance company.
 
@@ -883,11 +883,11 @@ Each conveyance inspector shall, within 21 days after he or she makes an inspect
 
 <a id="sec-7314-a"></a>(a) The division shall, subject to subdivision (f), fix and collect fees for the inspection of conveyances as it determines to be necessary to cover the costs to the division of administering the inspection and permitting programs in this chapter, including fees for necessary subsequent inspections to determine if applicable safety orders have been complied with and for field consultations. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this chapter, including the costs related to regulatory development as required by [Section 7323][LAB 7323].
 
-<a id="sec-7314-b"></a>(b) Notwithstanding Section 6103 of the Government Code, the division may collect the fees authorized by subdivision (a) from the state or any county, city, district, or other political subdivision.
+<a id="sec-7314-b"></a>(b) Notwithstanding [Section 6103][GOV 6103] of the Government Code, the division may collect the fees authorized by subdivision (a) from the state or any county, city, district, or other political subdivision.
 
 <a id="sec-7314-c"></a>(c) Whenever a person owning or having the custody, management, or operation of a conveyance fails to pay the fees required under this chapter within 60 days after the date of notification, he or she shall pay, in addition to the fees required under this chapter, a penalty fee equal to 100 percent of the fee. Failure to pay fees within 60 days after the date of notification constitutes cause for the division to prohibit use of the conveyance.
 
-<a id="sec-7314-d"></a><a id="sec-7314-d-1"></a>(d) (1) Any fees required pursuant to this section shall, except as otherwise provided in paragraph (2), be set forth in regulations that shall be adopted as emergency regulations. These emergency regulations shall not be subject to the review and approval of the Office of Administrative Law pursuant to the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code). These regulations shall become effective immediately upon filing with the Secretary of State.
+<a id="sec-7314-d"></a><a id="sec-7314-d-1"></a>(d) (1) Any fees required pursuant to this section shall, except as otherwise provided in paragraph (2), be set forth in regulations that shall be adopted as emergency regulations. These emergency regulations shall not be subject to the review and approval of the Office of Administrative Law pursuant to the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code). These regulations shall become effective immediately upon filing with the Secretary of State.
 
 <a id="sec-7314-d-2"></a>(2) A suspension or reduction of fees pursuant to subdivision (f) is not required to be set forth in a regulation.
 
@@ -989,7 +989,7 @@ The division shall enforce Sections 7320 and 7321 by issuance of a citation and 
 
 ### [7323.](../../../../src/law/us-ca/LAB/7323.xml "LAB7323.2002114939") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7323.)
 
-The division shall propose to the standards board for review, and the standards board shall adopt, regulations for the equipment covered by this chapter. Not later than December 31, 2003, the division shall propose final rulemaking proposals to the standards board for review and adoption, which shall include provisions at least as effective as ASME A17.1, ASME A17.3, ASME A18.1, and ASCE 21, as in effect prior to September 30, 2002. Not later than nine months after the effective date of any revision or any substantive revision to any addendum to these codes, the division shall propose additional final rulemaking proposals to the standards board for review and adoption at least as effective as those in the revised code or addendum. The standards board shall notice the division’s final rulemaking proposals for public hearing within three months of their receipt and shall adopt the proposed regulations promptly and in accordance with subdivision (b) of Section 11346.4 of the Government Code.
+The division shall propose to the standards board for review, and the standards board shall adopt, regulations for the equipment covered by this chapter. Not later than December 31, 2003, the division shall propose final rulemaking proposals to the standards board for review and adoption, which shall include provisions at least as effective as ASME A17.1, ASME A17.3, ASME A18.1, and ASCE 21, as in effect prior to September 30, 2002. Not later than nine months after the effective date of any revision or any substantive revision to any addendum to these codes, the division shall propose additional final rulemaking proposals to the standards board for review and adoption at least as effective as those in the revised code or addendum. The standards board shall notice the division’s final rulemaking proposals for public hearing within three months of their receipt and shall adopt the proposed regulations promptly and in accordance with [subdivision (b) of Section 11346.4][GOV 11346.4(b)] of the Government Code.
 
 <p class="history">Added by Stats. 2002, Ch. 1149, Sec. 39.   Effective January 1, 2003.</p>
 
@@ -1035,7 +1035,7 @@ The provisions of this chapter added or amended by the act enacting this section
 
 ### [7326.](../../../../src/law/us-ca/LAB/7326.xml "LAB7326.19791152") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7326.)
 
-There shall be securely attached to the outside window sills or frames of the window of any building, rings, bolts, lugs, fittings, or other devices to which may be fastened safety belts or other devices to be used, or which may hereafter be used by persons engaged in cleaning windows. The division shall, prior to the installation of any such bolts, lugs, rings, fittings, or other devices, approve such bolts, lugs, rings, fittings, or other devices as to their design, durability, and safety. Except as provided in Section 18930 of the Health and Safety Code, the division shall by appropriate rules and orders designate the manner in which said safety devices are to be attached, installed, and used.
+There shall be securely attached to the outside window sills or frames of the window of any building, rings, bolts, lugs, fittings, or other devices to which may be fastened safety belts or other devices to be used, or which may hereafter be used by persons engaged in cleaning windows. The division shall, prior to the installation of any such bolts, lugs, rings, fittings, or other devices, approve such bolts, lugs, rings, fittings, or other devices as to their design, durability, and safety. Except as provided in [Section 18930][HSC 18930] of the Health and Safety Code, the division shall by appropriate rules and orders designate the manner in which said safety devices are to be attached, installed, and used.
 
 <p class="history">Amended by Stats. 1979, Ch. 1152.</p>
 
@@ -1187,7 +1187,7 @@ The inspection herein provided for shall be made by a division safety engineer o
 
 ### [7350.](../../../../src/law/us-ca/LAB/7350.xml "LAB7350.201631209") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7350.)
 
-<a id="sec-7350-a"></a>(a) The division shall fix and collect fees for the inspection of passenger tramways as it deems necessary to cover the costs of the division in administering this chapter. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this chapter. The division shall not charge an inspection fee for inspections performed by certified insurance inspectors, but may charge a fee for processing the permit when issued by the division as a result of the inspection. Notwithstanding Section 6103 of the Government Code, the division may collect the fees authorized by this section from the state or any county, city, district, or other political subdivision.
+<a id="sec-7350-a"></a>(a) The division shall fix and collect fees for the inspection of passenger tramways as it deems necessary to cover the costs of the division in administering this chapter. In fixing the amount of these fees, the division may include direct costs and a reasonable percentage attributable to the indirect costs of the division for administering this chapter. The division shall not charge an inspection fee for inspections performed by certified insurance inspectors, but may charge a fee for processing the permit when issued by the division as a result of the inspection. Notwithstanding [Section 6103][GOV 6103] of the Government Code, the division may collect the fees authorized by this section from the state or any county, city, district, or other political subdivision.
 
 <a id="sec-7350-b"></a>(b) Whenever a person owning or having custody, management, or operation of a passenger tramway fails to pay any fee required under this chapter within 60 days after the date of notification by the division, the division shall assess a penalty fee equal to 100 percent of the initial fee. For purposes of this section, the date of the invoice fixing the fee shall be considered the date of notification.
 
@@ -1215,7 +1215,7 @@ Fees shall be paid before issuance of a permit to operate a passenger tramway, e
 
 ### [7353.](../../../../src/law/us-ca/LAB/7353.xml "LAB7353.201631212") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7353.)
 
-<a id="sec-7353-a"></a>(a) A passenger tramway shall not be constructed or altered until the plans and design information have been properly certified to the division by an engineer qualified under the Professional Engineers Act (Chapter 7 (commencing with Section 6700) of Division 3 of the Business and Professions Code).
+<a id="sec-7353-a"></a>(a) A passenger tramway shall not be constructed or altered until the plans and design information have been properly certified to the division by an engineer qualified under the Professional Engineers Act (Chapter 7 (commencing with [Section 6700][BPC 6700]) of Division 3 of the Business and Professions Code).
 
 <a id="sec-7353-b"></a>(b) Any person who owns, has custody of, manages, or operates a passenger tramway shall notify the division prior to any major repair of the tramway.
 
@@ -1225,7 +1225,7 @@ Fees shall be paid before issuance of a permit to operate a passenger tramway, e
 
 ### [7354.](../../../../src/law/us-ca/LAB/7354.xml "LAB7354.201631213") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7354.)
 
-The division shall not issue an operating permit to operate a passenger tramway until it receives certification in writing by an engineer qualified under the Professional Engineers Act (Chapter 7 (commencing with Section 6700) of Division 3 of the Business and Professions Code) that the erection work on the tramway has been completed in accordance with the design and erection plans for the tramway.
+The division shall not issue an operating permit to operate a passenger tramway until it receives certification in writing by an engineer qualified under the Professional Engineers Act (Chapter 7 (commencing with [Section 6700][BPC 6700]) of Division 3 of the Business and Professions Code) that the erection work on the tramway has been completed in accordance with the design and erection plans for the tramway.
 
 <p class="history">Amended by Stats. 2016, Ch. 31, Sec. 213.   (SB 836)   Effective June 27, 2016.</p>
 
@@ -1233,7 +1233,7 @@ The division shall not issue an operating permit to operate a passenger tramway 
 
 ### [7354.5.](../../../../src/law/us-ca/LAB/7354.5.xml "LAB7354.5.201631214") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=7354.5.)
 
-<a id="sec-7354.5-a"></a>(a) Notwithstanding any other provision of this chapter, in any case in which an insurer admitted to transact insurance in this state has inspected or caused to be inspected, by a qualified, licensed professional engineer registered in California pursuant to Chapter 7 (commencing with Section 6700) of Division 3 of the Business and Professions Code, any passenger tramway used as a ski lift, the division may, if it finds those inspections were made according to subdivisions (a) and (b) of Section 7344, accept the inspections in lieu of any other inspections for that year, except that the initial inspection of a new ski lift or of a major alteration to an existing ski lift shall be performed by a division safety engineer. A private inspector shall, before commencing his or her duties therein, secure from the division a certificate of competency to make inspections. The division may determine the competency of any applicant for a certificate, either by examination or by other satisfactory proof of qualification.
+<a id="sec-7354.5-a"></a>(a) Notwithstanding any other provision of this chapter, in any case in which an insurer admitted to transact insurance in this state has inspected or caused to be inspected, by a qualified, licensed professional engineer registered in California pursuant to Chapter 7 (commencing with [Section 6700][BPC 6700]) of Division 3 of the Business and Professions Code, any passenger tramway used as a ski lift, the division may, if it finds those inspections were made according to subdivisions (a) and (b) of Section 7344, accept the inspections in lieu of any other inspections for that year, except that the initial inspection of a new ski lift or of a major alteration to an existing ski lift shall be performed by a division safety engineer. A private inspector shall, before commencing his or her duties therein, secure from the division a certificate of competency to make inspections. The division may determine the competency of any applicant for a certificate, either by examination or by other satisfactory proof of qualification.
 
 <a id="sec-7354.5-b"></a>(b) The division may rescind at any time, upon good cause being shown therefor, and after hearing, if requested, any certificate of competency issued by it to a ski lift inspector. The inspection reports made to the division shall be in a form and content as the division finds necessary for acceptance as a proper inspection made by a private inspector.
 
@@ -1373,7 +1373,7 @@ As used in this chapter, the following definitions shall apply:
 
 <a id="sec-7375-c-1"></a>(1) The licensure of certifiers who are employed by insurance carriers that insure the specific crane.
 
-<a id="sec-7375-c-2"></a>(2) Except with respect to certification of tower cranes, the licensure of certifiers who are employed by an electrical, gas, or telephone corporation, as defined in Sections 218, 222, and 234, respectively, of the Public Utilities Code, or a municipal utility serving a city having a population of 3,000,000 or more, that is issued a certificate of self-insurance pursuant to Article 3 (commencing with Section 16050) of Chapter 1 of Division 7 of the Vehicle Code and that is a self-insured employer under Article 1 (commencing with [Section 3700][LAB 3700]) of Chapter 4 of Division 4 of this code.
+<a id="sec-7375-c-2"></a>(2) Except with respect to certification of tower cranes, the licensure of certifiers who are employed by an electrical, gas, or telephone corporation, as defined in Sections 218, 222, and 234, respectively, of the Public Utilities Code, or a municipal utility serving a city having a population of 3,000,000 or more, that is issued a certificate of self-insurance pursuant to Article 3 (commencing with [Section 16050][VEH 16050]) of Chapter 1 of Division 7 of the Vehicle Code and that is a self-insured employer under Article 1 (commencing with [Section 3700][LAB 3700]) of Chapter 4 of Division 4 of this code.
 
 <a id="sec-7375-d"></a>(d) The certificating agency shall attest that it tested or examined the device or equipment and found it to meet the requirements of the division.
 
@@ -1475,6 +1475,12 @@ The division shall prepare an annual report concerning revenues obtained from al
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 6700]: ../../BPC/division-3/chapter-7.md#sec-6700
+[BPC 7000]: ../../BPC/division-3/chapter-9.md#sec-7000
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
+[GOV 11346.4(b)]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11346.4-b
+[GOV 6103]: ../../GOV/title-1/division-7/chapter-2.md#sec-6103
+[HSC 18930]: ../../HSC/division-13/part-2.5.md#sec-18930
 [LAB 3700]: ../division-4/part-1.md#sec-3700
 [LAB 6300]: part-1.md#sec-6300
 [LAB 6319]: part-1.md#sec-6319
@@ -1501,3 +1507,4 @@ The division shall prepare an annual report concerning revenues obtained from al
 [LAB 7904(a)]: part-8.md#sec-7904-a
 [LAB 7920]: part-8.1.md#sec-7920
 [LAB 7929(b)]: part-8.1.md#sec-7929-b
+[VEH 16050]: ../../VEH/division-7/chapter-1.md#sec-16050

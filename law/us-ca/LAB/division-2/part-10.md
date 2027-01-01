@@ -53,7 +53,7 @@ The division shall have the power to make an investigation of any industry not s
 
 ## [2653.](../../../../src/law/us-ca/LAB/2653.xml "LAB2653.1957420") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2653.)
 
-To effectuate the provisions of this part, the division shall have the powers given by Article 2 (commencing with Section 11180) of Chapter 2, Part 1, Division 3, Title 2 of the Government Code to a head of a department.
+To effectuate the provisions of this part, the division shall have the powers given by Article 2 (commencing with [Section 11180][GOV 11180]) of Chapter 2, Part 1, Division 3, Title 2 of the Government Code to a head of a department.
 
 <p class="history">Amended by Stats. 1957, Ch. 420.</p>
 
@@ -77,7 +77,7 @@ After making such order the division shall hold a public hearing or hearings at 
 
 ## [2656.](../../../../src/law/us-ca/LAB/2656.xml "LAB2656.1975735") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2656.)
 
-The division may seek a search warrant pursuant to the procedures set forth in Chapter 3 (commencing with Section 1523) of Title 12 of Part 2 of the Penal Code to enable it to have access to, and to inspect, the premises of any industrial homeworker or distributor in this state.
+The division may seek a search warrant pursuant to the procedures set forth in Chapter 3 (commencing with [Section 1523][PEN 1523]) of Title 12 of Part 2 of the Penal Code to enable it to have access to, and to inspect, the premises of any industrial homeworker or distributor in this state.
 
 <p class="history">Repealed and added by Stats. 1975, Ch. 735.</p>
 
@@ -187,7 +187,7 @@ No person shall tolerate, suffer or permit any materials or articles to be manuf
 
 <a id="sec-2664-a"></a>(a) Any article or material which is being manufactured in a home in violation of any provision of this part may be confiscated by the division. Articles or material confiscated pursuant to this section shall be placed in the custody of the division, which shall be responsible for destroying or disposing of them pursuant to regulations adopted under [Section 2666][LAB 2666], provided that the articles or material shall not enter the mainstream of commerce and shall not be offered for sale. The division shall, by certified mail, give notice of the confiscation and the procedure for appealing the confiscation to the person whose name and address are affixed to the article or material as provided in this part. The notice shall state that failure to file a written notice of appeal with the Labor Commissioner within 15 days after service of the notice of confiscation shall result in the destruction or disposition of the confiscated article or material.
 
-<a id="sec-2664-b"></a>(b) To contest the confiscation of articles or material, a person shall, within 15 days after service of the notice of confiscation, file a written notice of appeal with the Office of the Labor Commissioner at the address that appears on the notice of confiscation. Within 30 days after the timely filing of a notice of appeal, the Labor Commissioner shall hold a hearing on the appeal. The hearing shall be recorded. Based on the evidence presented at the hearing, the Labor Commissioner may affirm, modify, or dismiss the confiscation, and may order the return of none, some, or all of the confiscated articles or material, under terms that the Labor Commissioner may specify. The decision of the Labor Commissioner shall consist of findings of fact, legal analysis, and an order. The decision shall be served by first-class mail on all parties to the hearing, to the last known address of the parties on file with the Labor Commissioner, within 15 days of the conclusion of the hearing. Service shall be complete pursuant to Section 1013 of the Code of Civil Procedure. Judicial review shall be by petition for writ of mandate, filed with the appropriate court, within 45 days of service of the decision.
+<a id="sec-2664-b"></a>(b) To contest the confiscation of articles or material, a person shall, within 15 days after service of the notice of confiscation, file a written notice of appeal with the Office of the Labor Commissioner at the address that appears on the notice of confiscation. Within 30 days after the timely filing of a notice of appeal, the Labor Commissioner shall hold a hearing on the appeal. The hearing shall be recorded. Based on the evidence presented at the hearing, the Labor Commissioner may affirm, modify, or dismiss the confiscation, and may order the return of none, some, or all of the confiscated articles or material, under terms that the Labor Commissioner may specify. The decision of the Labor Commissioner shall consist of findings of fact, legal analysis, and an order. The decision shall be served by first-class mail on all parties to the hearing, to the last known address of the parties on file with the Labor Commissioner, within 15 days of the conclusion of the hearing. Service shall be complete pursuant to [Section 1013][CCP 1013] of the Code of Civil Procedure. Judicial review shall be by petition for writ of mandate, filed with the appropriate court, within 45 days of service of the decision.
 
 <p class="history">Amended by Stats. 2003, Ch. 214, Sec. 1.   Effective January 1, 2004.</p>
 
@@ -219,7 +219,7 @@ Every person who employs or otherwise avails himself of the services of industri
 
 ## [2666.](../../../../src/law/us-ca/LAB/2666.xml "LAB2666.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2666.)
 
-The Division of Labor Standards Enforcement shall enforce the provisions of this part. The division and the authorized representatives of the Department of Industrial Relations are authorized and directed to make all inspections and investigations necessary for the enforcement of this part. Every employer shall permit authorized employees of the division free access to his place of business for the purpose of making investigations authorized by this part or necessary to carry out its provisions and permit them to inspect and copy his payroll or other records or documents relating to the enforcement of this part, or interview his employees or agents. The division may make, in accordance with the provisions of Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code, such rules and regulations as are reasonably necessary to carry out the provisions of this part. The violation of any such rule or regulation shall be deemed a violation of this part.
+The Division of Labor Standards Enforcement shall enforce the provisions of this part. The division and the authorized representatives of the Department of Industrial Relations are authorized and directed to make all inspections and investigations necessary for the enforcement of this part. Every employer shall permit authorized employees of the division free access to his place of business for the purpose of making investigations authorized by this part or necessary to carry out its provisions and permit them to inspect and copy his payroll or other records or documents relating to the enforcement of this part, or interview his employees or agents. The division may make, in accordance with the provisions of Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code, such rules and regulations as are reasonably necessary to carry out the provisions of this part. The violation of any such rule or regulation shall be deemed a violation of this part.
 
 Every law enforcement officer of the state, any county, municipality, or other government entity who has reason to suspect any violation of this part shall have all the powers of an authorized representative of the Department of Industrial Relations, in the investigation of such suspected violation.
 
@@ -239,7 +239,11 @@ The Attorney General may seek appropriate injunctive relief consistent with, and
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[CCP 1013]: ../../CCP/part-2/title-14.md#sec-1013
+[GOV 11180]: ../../GOV/title-2/division-3/part-1/chapter-2.md#sec-11180
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
 [LAB 1171]: part-4.md#sec-1171
 [LAB 2651]: #sec-2651
 [LAB 2656]: #sec-2656
 [LAB 2666]: #sec-2666
+[PEN 1523]: ../../PEN/part-2/title-12.md#sec-1523

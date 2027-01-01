@@ -79,7 +79,7 @@ There is also in the Division of Apprenticeship Standards the Interagency Adviso
 
 <a id="sec-3071.7-a"></a>(a) For purposes of this section:
 
-<a id="sec-3071.7-a-1"></a>(1) “Current foster youth” means a child or nonminor dependent, as defined by Section 675(8) of Title 42 of the United States Code and subdivision (v) of Section 11400 of the Welfare and Institutions Code, who is between the ages of 13 and 21 years, has been removed from the custody of their parent, legal guardian, or Indian custodian, pursuant to Section 361 or Section 726 of the Welfare and Institutions Code, and is under an order of foster care placement by the juvenile court.
+<a id="sec-3071.7-a-1"></a>(1) “Current foster youth” means a child or nonminor dependent, as defined by Section 675(8) of Title 42 of the United States Code and [subdivision (v) of Section 11400][WIC 11400(v)] of the Welfare and Institutions Code, who is between the ages of 13 and 21 years, has been removed from the custody of their parent, legal guardian, or Indian custodian, pursuant to Section 361 or [Section 726][WIC 726] of the Welfare and Institutions Code, and is under an order of foster care placement by the juvenile court.
 
 <a id="sec-3071.7-a-2"></a>(2) “Former foster youth” means a person between the ages of 18 and 26 years who previously met the definition of “current foster youth.” “Former foster youth” does not include a child or nonminor dependent whose placement was terminated by reunification with a parent, legal guardian, Indian custodian, appointment of a legal guardian, or adoption.
 
@@ -161,7 +161,7 @@ The Director of Industrial Relations is ex officio the Administrator of Apprenti
 
 ### [3073.2.](../../../../src/law/us-ca/LAB/3073.2.xml "LAB3073.2.20226713") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3073.2.)
 
-<a id="sec-3073.2-a"></a>(a) The division may fund the programs established pursuant to this chapter by means of grants, reimbursements, or other appropriate funding mechanisms rather than contracts. The grants shall not be subject to the review or approval specified in Section 10295 of the Public Contract Code. The division may provide grants, reimbursements, or funding through other appropriate funding mechanisms for any purpose consistent with this chapter, including for training of apprentices or the establishment or ongoing support of an apprenticeship program. The division may enter into contracts or interagency agreements to carry out this function.
+<a id="sec-3073.2-a"></a>(a) The division may fund the programs established pursuant to this chapter by means of grants, reimbursements, or other appropriate funding mechanisms rather than contracts. The grants shall not be subject to the review or approval specified in [Section 10295][PCC 10295] of the Public Contract Code. The division may provide grants, reimbursements, or funding through other appropriate funding mechanisms for any purpose consistent with this chapter, including for training of apprentices or the establishment or ongoing support of an apprenticeship program. The division may enter into contracts or interagency agreements to carry out this function.
 
 <a id="sec-3073.2-b"></a>(b) The division may apply for, receive, and use federal funding for the administration of its functions under this chapter.
 
@@ -195,9 +195,9 @@ The Chief of the Division of Apprenticeship Standards, the California Apprentice
 
 <a id="sec-3073.5-f"></a>(f) The number of apprenticeship programs, approved by the Division of Apprenticeship Standards, that are disapproved by the California Apprenticeship Council, and the reasons for those disapprovals.
 
-<a id="sec-3073.5-g"></a>(g) The number of apprenticeship programs receiving reimbursement for related and supplemental instruction pursuant to Section 8152 or 79149.3 of the Education Code including the amounts reimbursed to each program, as reported to the Division of Apprenticeship Standards by the Chancellor’s Office of the California Community Colleges.
+<a id="sec-3073.5-g"></a>(g) The number of apprenticeship programs receiving reimbursement for related and supplemental instruction pursuant to [Section 8152][EDC 8152] or 79149.3 of the Education Code including the amounts reimbursed to each program, as reported to the Division of Apprenticeship Standards by the Chancellor’s Office of the California Community Colleges.
 
-<a id="sec-3073.5-h"></a>(h) The number of apprenticeship programs receiving reimbursement as part of the budget formula developed pursuant to paragraph (2) of subdivision (d) of Section 84750.5 of the Education Code or its successor section, as described in Section 79149.1 of the Education Code including the amounts reimbursed to each program, as reported to the Division of Apprenticeship Standards by the Chancellor’s Office of the California Community Colleges.
+<a id="sec-3073.5-h"></a>(h) The number of apprenticeship programs receiving reimbursement as part of the budget formula developed pursuant to [paragraph (2) of subdivision (d) of Section 84750.5][EDC 84750.5(d)(2)] of the Education Code or its successor section, as described in [Section 79149.1][EDC 79149.1] of the Education Code including the amounts reimbursed to each program, as reported to the Division of Apprenticeship Standards by the Chancellor’s Office of the California Community Colleges.
 
 <a id="sec-3073.5-i"></a>(i) The activities of the division in expanding youth apprenticeships and outcomes related to the Youth Apprenticeships Grant Program, including:
 
@@ -213,7 +213,7 @@ The Chief of the Division of Apprenticeship Standards, the California Apprentice
 
 <a id="sec-3073.5-k"></a>(k) For purposes of this section:
 
-<a id="sec-3073.5-k-1"></a>(1) “Current foster youth” means a child or nonminor dependent, as defined by Section 675(8) of Title 42 of the United States Code and subdivision (v) of Section 11400 of the Welfare and Institutions Code, who is between the ages of 13 and 21 years, has been removed from the custody of their parent, legal guardian, or Indian custodian, pursuant to Section 361 or Section 726 of the Welfare and Institutions Code, and is under an order of foster care placement by the juvenile court.
+<a id="sec-3073.5-k-1"></a>(1) “Current foster youth” means a child or nonminor dependent, as defined by Section 675(8) of Title 42 of the United States Code and [subdivision (v) of Section 11400][WIC 11400(v)] of the Welfare and Institutions Code, who is between the ages of 13 and 21 years, has been removed from the custody of their parent, legal guardian, or Indian custodian, pursuant to Section 361 or [Section 726][WIC 726] of the Welfare and Institutions Code, and is under an order of foster care placement by the juvenile court.
 
 <a id="sec-3073.5-k-2"></a>(2) “Former foster youth” means a person between the ages of 18 and 26 years who previously met the definition of “current foster youth.” “Former foster youth” does not include a child or nonminor dependent whose placement was terminated by reunification with a parent, legal guardian, Indian custodian, appointment of a legal guardian, or adoption.
 
@@ -231,7 +231,7 @@ The Chief of the Division of Apprenticeship Standards, the California Apprentice
 
 ### [3073.6.](../../../../src/law/us-ca/LAB/3073.6.xml "LAB3073.6.201870428") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3073.6.)
 
-Every person who willfully discriminates in any recruitment or apprenticeship program on any basis listed in subdivision (a) of Section 12940 of the Government Code, as those bases are defined in Sections 12926 and 12926.1 of the Government Code, except as otherwise provided in Section 12940 of the Government Code, is guilty of a misdemeanor punishable by a fine of not more than one thousand dollars (\$1,000) or by imprisonment for not more than six months, or both.
+Every person who willfully discriminates in any recruitment or apprenticeship program on any basis listed in [subdivision (a) of Section 12940][GOV 12940(a)] of the Government Code, as those bases are defined in Sections 12926 and 12926.1 of the Government Code, except as otherwise provided in [Section 12940][GOV 12940] of the Government Code, is guilty of a misdemeanor punishable by a fine of not more than one thousand dollars (\$1,000) or by imprisonment for not more than six months, or both.
 
 <p class="history">Added by Stats. 2018, Ch. 704, Sec. 28.   (AB 235)   Effective September 22, 2018.</p>
 
@@ -239,9 +239,9 @@ Every person who willfully discriminates in any recruitment or apprenticeship pr
 
 ### [3073.7.](../../../../src/law/us-ca/LAB/3073.7.xml "LAB3073.7.201870429") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3073.7.)
 
-<a id="sec-3073.7-a"></a>(a) The Division of Apprenticeship Standards may cooperate in the provision of, or provide, services to the Employment Development Department, and to service delivery areas, as designated pursuant to the federal Workforce Innovation and Opportunity Act (Public Law 113-128), and Division 7 (commencing with Section 14000) of the Unemployment Insurance Code. The Division of Apprenticeship Standards may enter into any agreements as may be necessary for this purpose.
+<a id="sec-3073.7-a"></a>(a) The Division of Apprenticeship Standards may cooperate in the provision of, or provide, services to the Employment Development Department, and to service delivery areas, as designated pursuant to the federal Workforce Innovation and Opportunity Act (Public Law 113-128), and Division 7 (commencing with [Section 14000][UIC 14000]) of the Unemployment Insurance Code. The Division of Apprenticeship Standards may enter into any agreements as may be necessary for this purpose.
 
-<a id="sec-3073.7-b"></a>(b) The Division of Apprenticeship Standards shall exert maximum effort to persuade sponsors of its registered, nonfederally funded, voluntary apprenticeship and on-the-job training programs to accept to the maximum possible extent the eligible persons as described in the federal Workforce and Opportunity Act (Public Law 113-128), and Division 7 (commencing with Section 14000) of the Unemployment Insurance Code.
+<a id="sec-3073.7-b"></a>(b) The Division of Apprenticeship Standards shall exert maximum effort to persuade sponsors of its registered, nonfederally funded, voluntary apprenticeship and on-the-job training programs to accept to the maximum possible extent the eligible persons as described in the federal Workforce and Opportunity Act (Public Law 113-128), and Division 7 (commencing with [Section 14000][UIC 14000]) of the Unemployment Insurance Code.
 
 <p class="history">Added by Stats. 2018, Ch. 704, Sec. 29.   (AB 235)   Effective September 22, 2018.</p>
 
@@ -333,7 +333,7 @@ Every person who willfully discriminates in any recruitment or apprenticeship pr
 
 <a id="sec-3073.9-f"></a>(f) An apprenticeship program shall maintain records reflecting the prevention of harassment training provided, dates of training, and apprentice or journey-level worker attendance, and shall issue a certificate of completion to the apprentice or journey-level worker.
 
-<a id="sec-3073.9-g"></a>(g) The California Apprenticeship Council may issue rules and regulations as necessary to implement this section, including about what records apprenticeship programs shall maintain to demonstrate compliance with the requirements of this section. The division shall comply with the requirements of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code).
+<a id="sec-3073.9-g"></a>(g) The California Apprenticeship Council may issue rules and regulations as necessary to implement this section, including about what records apprenticeship programs shall maintain to demonstrate compliance with the requirements of this section. The division shall comply with the requirements of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code).
 
 <a id="sec-3073.9-h"></a><a id="sec-3073.9-h-1"></a>(h) (1) Existing registered building and construction trades apprenticeship programs shall comply with all obligations of this section within 180 days of the effective date of this act.
 
@@ -471,15 +471,15 @@ It is the public policy of this state to encourage the utilization of apprentice
 
 <a id="sec-3075.4-a-1"></a>(1) The applicant is, or is partnering with, an educator professional preparation program and, if applicable, an induction program, accredited by the commission to offer the program or programs with no major or probationary stipulations that it is proposing to offer educator apprentices.
 
-<a id="sec-3075.4-a-2"></a>(2) The proposed credentialed educator apprenticeship program includes at least 300 hours of paid on-the-job training before the educator apprentices may serve as educators of record, in compliance with standards set by the commission and as required by Section 44377 of the Education Code.
+<a id="sec-3075.4-a-2"></a>(2) The proposed credentialed educator apprenticeship program includes at least 300 hours of paid on-the-job training before the educator apprentices may serve as educators of record, in compliance with standards set by the commission and as required by [Section 44377][EDC 44377] of the Education Code.
 
 <a id="sec-3075.4-a-3"></a>(3) The proposed credentialed educator apprenticeship program requires educator apprentices to earn their baccalaureate degree from a regionally accredited institution of higher education before serving as educators of record.
 
-<a id="sec-3075.4-a-4"></a>(4) The proposed credentialed educator apprenticeship program provides mentorship to apprentices throughout their apprenticeship, as required by Section 44377 of the Education Code.
+<a id="sec-3075.4-a-4"></a>(4) The proposed credentialed educator apprenticeship program provides mentorship to apprentices throughout their apprenticeship, as required by [Section 44377][EDC 44377] of the Education Code.
 
-<a id="sec-3075.4-b"></a><a id="sec-3075.4-b-1"></a>(b) (1) Before approving an application for a credentialed educator apprenticeship program, the division shall present the apprenticeship program application to the commission for its review pursuant to Section 44377 of the Education Code.
+<a id="sec-3075.4-b"></a><a id="sec-3075.4-b-1"></a>(b) (1) Before approving an application for a credentialed educator apprenticeship program, the division shall present the apprenticeship program application to the commission for its review pursuant to [Section 44377][EDC 44377] of the Education Code.
 
-<a id="sec-3075.4-b-2"></a>(2) If the commission confirms that the requirements of Section 44377 of the Education Code have been met, it shall provide written notice of that fact to the chief.
+<a id="sec-3075.4-b-2"></a>(2) If the commission confirms that the requirements of [Section 44377][EDC 44377] of the Education Code have been met, it shall provide written notice of that fact to the chief.
 
 <a id="sec-3075.4-b-3"></a>(3) If the commission does not provide written notice pursuant to paragraph (2), the chief shall not approve the credentialed educator apprenticeship program.
 
@@ -513,7 +513,7 @@ It is the public policy of this state to encourage the utilization of apprentice
 
 <a id="sec-3075.4-f"></a>(f) The requirements of this section are in addition to other requirements that may be imposed by statute or by regulation.
 
-<a id="sec-3075.4-g"></a>(g) This section does not apply to existing or future apprenticeship programs in the education field that do not result in a credential issued by the commission, including, but not limited to, permits issued pursuant to Section 8301 of the Education Code.
+<a id="sec-3075.4-g"></a>(g) This section does not apply to existing or future apprenticeship programs in the education field that do not result in a credential issued by the commission, including, but not limited to, permits issued pursuant to [Section 8301][EDC 8301] of the Education Code.
 
 <p class="history">Added by Stats. 2026, Ch. 906, Sec. 4.   (AB 1904)   Effective January 1, 2027.</p>
 
@@ -523,13 +523,13 @@ It is the public policy of this state to encourage the utilization of apprentice
 
 <a id="sec-3075.45-a"></a>(a) The division may initiate deregistration proceedings to withdraw state approval of a credentialed educator apprenticeship program if its associated educator preparation program or induction program fails to maintain accreditation from the Commission on Teacher Credentialing.
 
-<a id="sec-3075.45-b"></a>(b) The division shall partner with the Commission on Teacher Credentialing in the dissemination, approval, and monitoring of credentialed educator apprenticeship programs in California, as described in Section 44377 of the Education Code.
+<a id="sec-3075.45-b"></a>(b) The division shall partner with the Commission on Teacher Credentialing in the dissemination, approval, and monitoring of credentialed educator apprenticeship programs in California, as described in [Section 44377][EDC 44377] of the Education Code.
 
 <a id="sec-3075.45-c"></a>(c) The division may enter into a memorandum of understanding with the Commission on Teacher Credentialing to establish processes and procedures for information sharing, application review, and data collection and reporting.
 
 <a id="sec-3075.45-d"></a><a id="sec-3075.45-d-1"></a>(d) (1) The chief, in consultation with the Commission on Teacher Credentialing, may issue rules and regulations that govern credentialed educator apprenticeship programs, including the approval and denial of programs, registration of agreements, program administration and procedures, evaluations, working conditions, and minimum standards.
 
-<a id="sec-3075.45-d-2"></a>(2) All rules and regulations adopted pursuant to paragraph (1) shall be consistent with Section 44377 of the Education Code and the rules and regulations adopted by the Commission on Teacher Credentialing.
+<a id="sec-3075.45-d-2"></a>(2) All rules and regulations adopted pursuant to paragraph (1) shall be consistent with [Section 44377][EDC 44377] of the Education Code and the rules and regulations adopted by the Commission on Teacher Credentialing.
 
 <p class="history">Added by Stats. 2026, Ch. 906, Sec. 5.   (AB 1904)   Effective January 1, 2027.</p>
 
@@ -779,7 +779,7 @@ Acceptance of an application for entrance into an apprenticeship training progra
 
 ### [3091.5.](../../../../src/law/us-ca/LAB/3091.5.xml "LAB3091.5.1985154619") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3091.5.)
 
-Pursuant to Section 16370 of the Government Code, there is hereby authorized in the State Treasury a Special Deposit Fund Account, which shall consist of moneys collected from the sale of instructional material to persons enrolled in any apprenticeship training program under this chapter. All of the moneys collected are hereby appropriated without regard to fiscal year for the support of the Department of Education to be used for the development and production of apprenticeship instructional material.
+Pursuant to [Section 16370][GOV 16370] of the Government Code, there is hereby authorized in the State Treasury a Special Deposit Fund Account, which shall consist of moneys collected from the sale of instructional material to persons enrolled in any apprenticeship training program under this chapter. All of the moneys collected are hereby appropriated without regard to fiscal year for the support of the Department of Education to be used for the development and production of apprenticeship instructional material.
 
 <p class="history">Added by Stats. 1985, Ch. 1546, Sec. 19.</p>
 
@@ -891,7 +891,7 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 <a id="sec-3100-f-1"></a>(1) “Local building and construction trades council” means a multicraft labor council affiliated with the State Building and Construction Trades Council of California.
 
-<a id="sec-3100-f-2"></a>(2) “Multicraft core curriculum” means the multicraft core curriculum implemented by the State Department of Education for a pilot project with partnership academies established pursuant to Article 5 (commencing with Section 54690) of Chapter 9 of Part 29 of Division 4 of Title 2 of the Education Code and by the California Workforce Development Board and local workforce development boards.
+<a id="sec-3100-f-2"></a>(2) “Multicraft core curriculum” means the multicraft core curriculum implemented by the State Department of Education for a pilot project with partnership academies established pursuant to Article 5 (commencing with [Section 54690][EDC 54690]) of Chapter 9 of Part 29 of Division 4 of Title 2 of the Education Code and by the California Workforce Development Board and local workforce development boards.
 
 <p class="history">Amended by Stats. 2026, Ch. 653, Sec. 26.   (SB 845)   Effective January 1, 2027.</p>
 
@@ -899,7 +899,7 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 ### [3100.5.](../../../../src/law/us-ca/LAB/3100.5.xml "LAB3100.5.202665327") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=3100.5.)
 
-<a id="sec-3100.5-a"></a>(a) Preapprenticeship programs approved pursuant to [Section 3100][LAB 3100] may coordinate with and be offered in conjunction with work-based learning activities, work experience education programs, career technical education courses, cooperative career technical education programs, community classrooms, dual enrollment, and other educational pathway programs consistent with Article 7 (commencing with Section 51759) of Chapter 5 of Part 28 of Division 4 of Title 2 of the Education Code.
+<a id="sec-3100.5-a"></a>(a) Preapprenticeship programs approved pursuant to [Section 3100][LAB 3100] may coordinate with and be offered in conjunction with work-based learning activities, work experience education programs, career technical education courses, cooperative career technical education programs, community classrooms, dual enrollment, and other educational pathway programs consistent with Article 7 (commencing with [Section 51759][EDC 51759]) of Chapter 5 of Part 28 of Division 4 of Title 2 of the Education Code.
 
 <a id="sec-3100.5-b"></a>(b) A local educational agency may participate in a preapprenticeship program approved pursuant to [Section 3100][LAB 3100] as an educational partner and may provide related and supplemental instruction, career technical education coursework, and academic course credit that supports the preapprenticeship program’s curriculum and competencies, consistent with the requirements of [Section 3100][LAB 3100] and the applicable provisions of the Education Code.
 
@@ -921,7 +921,7 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 <a id="sec-3110-b"></a>(b) The division shall establish and administer the Apprenticeship Innovation Funding Program to provide grants, reimbursements, or funding through other appropriate funding mechanisms to an apprenticeship program for the support of apprenticeship programs or for the training of apprentices. Grants, reimbursements, or funding from other appropriate funding mechanisms pursuant to the Apprenticeship Innovation Funding Program shall be awarded using funding appropriated by the Legislature for this purpose.
 
-<a id="sec-3110-c"></a>(c) An apprenticeship program or eligible entity may submit an application to the division to request funds under this article in a manner specified by the division. An “eligible entity” is an entity that has registered apprentices with the division, including, but not limited to, public educational institutions, public and private nonprofit organizations, local workforce development boards specified in Section 14200 of the Unemployment Insurance Code, labor organizations, as defined in Section 1117, private for-profit organizations, education and training providers, tribal organizations, faith-based organizations, community-based organizations, industry associations, and parties to a collective bargaining agreement.
+<a id="sec-3110-c"></a>(c) An apprenticeship program or eligible entity may submit an application to the division to request funds under this article in a manner specified by the division. An “eligible entity” is an entity that has registered apprentices with the division, including, but not limited to, public educational institutions, public and private nonprofit organizations, local workforce development boards specified in [Section 14200][UIC 14200] of the Unemployment Insurance Code, labor organizations, as defined in Section 1117, private for-profit organizations, education and training providers, tribal organizations, faith-based organizations, community-based organizations, industry associations, and parties to a collective bargaining agreement.
 
 <a id="sec-3110-d"></a>(d) Funding provided to the entities in subdivision (c) can be passed on to whichever entity is performing eligible activities pursuant to the funding that are consistent with this article, including the eligible activities described in Sections 3111.1 and 3112.1, provided that the entities are associated with an approved apprenticeship program.
 
@@ -931,7 +931,7 @@ A successful graduate of a training program in a particular apprenticeable occup
 
 <a id="sec-3110-g"></a>(g) If a program or other entity is found to be using apprenticeship innovation funding for purposes other than those for which the funds were granted or is found to have obtained the funds improperly, then the program or other entity shall not be eligible to receive any apprenticeship innovation funding and the division or entity authorized to provide funding shall cease providing funds.
 
-<a id="sec-3110-h"></a>(h) The division shall require that recipients of apprenticeship innovation funding demonstrate a commitment to high road principles, as described in subdivision (s) of Section 14005 of the Unemployment Insurance Code, and shall evaluate the performance of recipients based on those principles.
+<a id="sec-3110-h"></a>(h) The division shall require that recipients of apprenticeship innovation funding demonstrate a commitment to high road principles, as described in [subdivision (s) of Section 14005][UIC 14005(s)] of the Unemployment Insurance Code, and shall evaluate the performance of recipients based on those principles.
 
 <p class="history">Added by Stats. 2022, Ch. 67, Sec. 17.   (SB 191)   Effective June 30, 2022.</p>
 
@@ -975,7 +975,7 @@ Eligible activities for support funds shall include, but are not limited to, all
 
 <a id="sec-3112-a"></a>(a) The division may provide apprenticeship innovation funding training funds either directly to public educational institutions for the training of apprentices, provided that an apprenticeship program is providing the training pursuant to a contract with the public educational institution, or to apprenticeship programs. The funds shall be provided for each apprentice training hour at the rate described in subdivision (c).
 
-<a id="sec-3112-b"></a>(b) If apprentice training costs are already being reimbursed pursuant to Section 8152, 79149.1, or 79149.3 of the Education Code, then those training costs shall be ineligible for reimbursement under this section.
+<a id="sec-3112-b"></a>(b) If apprentice training costs are already being reimbursed pursuant to [Section 8152][EDC 8152], 79149.1, or 79149.3 of the Education Code, then those training costs shall be ineligible for reimbursement under this section.
 
 <a id="sec-3112-c"></a>(c) The reimbursement rate for training reimbursed pursuant to this section shall be equivalent to the reimbursement rate established under Sections 8152 and 79149.3 of the Education Code.
 
@@ -1067,7 +1067,7 @@ Youth apprenticeship shall be a key priority for the Division of Apprenticeship 
 
 <a id="sec-3122-d"></a>(d) The division shall solicit proposals and select grant recipients from eligible applicants, including local educational agencies, county offices of education, regional consortia of community college districts, local intermediaries, regional and local workforce development boards, apprenticeship program sponsors, and organizations who contract with employers, local educational agencies, community-based organizations, labor, and other workforce development stakeholders.
 
-<a id="sec-3122-e"></a>(e) The division shall require that grant recipients demonstrate a commitment to high road principles, as described in subdivision (r) of Section 14005 of the Unemployment Insurance Code, and shall evaluate the performance of recipients based on those principles.
+<a id="sec-3122-e"></a>(e) The division shall require that grant recipients demonstrate a commitment to high road principles, as described in [subdivision (r) of Section 14005][UIC 14005(r)] of the Unemployment Insurance Code, and shall evaluate the performance of recipients based on those principles.
 
 <a id="sec-3122-f"></a>(f) The division shall complete the planning process to implement the program by October 31, 2023, and shall begin soliciting grant proposals no later than March 31, 2024.
 
@@ -1155,6 +1155,17 @@ The Youth Apprenticeship Grant Program shall have an explicit focus on equity an
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[EDC 44377]: ../../EDC/title-2/division-3/part-25/chapter-2.md#sec-44377
+[EDC 51759]: ../../EDC/title-2/division-4/part-28/chapter-5.md#sec-51759
+[EDC 54690]: ../../EDC/title-2/division-4/part-29.md#sec-54690
+[EDC 79149.1]: ../../EDC/title-3/division-7/part-48.md#sec-79149.1
+[EDC 8152]: ../../EDC/title-1/division-1/part-6/chapter-1.md#sec-8152
+[EDC 8301]: ../../EDC/title-1/division-1/part-6/chapter-2.md#sec-8301
+[EDC 84750.5(d)(2)]: ../../EDC/title-3/division-7/part-50.md#sec-84750.5-d-2
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
+[GOV 12940]: ../../GOV/title-2/division-3/part-2.8.md#sec-12940
+[GOV 12940(a)]: ../../GOV/title-2/division-3/part-2.8.md#sec-12940-a
+[GOV 16370]: ../../GOV/title-2/division-4/part-2.md#sec-16370
 [LAB 3070]: #sec-3070
 [LAB 3071]: #sec-3071
 [LAB 3073.1]: #sec-3073.1
@@ -1171,3 +1182,10 @@ The Youth Apprenticeship Grant Program shall have an explicit focus on equity an
 [LAB 3100]: #sec-3100
 [LAB 3122]: #sec-3122
 [LAB 3122(g)]: #sec-3122-g
+[PCC 10295]: ../../PCC/division-2/part-2.md#sec-10295
+[UIC 14000]: ../../UIC/division-7/chapter-1.md#sec-14000
+[UIC 14005(r)]: ../../UIC/division-7/chapter-2.md#sec-14005-r
+[UIC 14005(s)]: ../../UIC/division-7/chapter-2.md#sec-14005-s
+[UIC 14200]: ../../UIC/division-7/chapter-4.md#sec-14200
+[WIC 11400(v)]: ../../WIC/division-9/part-3/chapter-2/article-5.md#sec-11400-v
+[WIC 726]: ../../WIC/division-2/part-1/chapter-2/article-18.md#sec-726

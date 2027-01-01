@@ -49,7 +49,7 @@ As used in this division:
 
 <a id="sec-6302-f"></a>(f) “Appeals board” means the Occupational Safety and Health Appeals Board, within the department.
 
-<a id="sec-6302-g"></a>(g) “Aquaculture” means a form of agriculture as defined in Section 17 of the Fish and Game Code.
+<a id="sec-6302-g"></a>(g) “Aquaculture” means a form of agriculture as defined in [Section 17][FGC 17] of the Fish and Game Code.
 
 <a id="sec-6302-h"></a>(h) “Serious injury or illness” means any injury or illness occurring in a place of employment or in connection with any employment that requires inpatient hospitalization, for other than medical observation or diagnostic testing, or in which an employee suffers an amputation, the loss of an eye, or any serious degree of permanent disfigurement, but does not include any injury or illness or death caused by an accident on a public street or highway, unless the accident occurred in a construction zone. “Serious injury or illness” includes silicosis and silica-related lung cancer.
 
@@ -67,7 +67,7 @@ As used in this division:
 
 <a id="sec-6303-b-1"></a>(1) Household domestic service that is publicly funded, including publicly funded household domestic service provided to a recipient, client, or beneficiary with a share of cost in that service.
 
-<a id="sec-6303-b-2"></a>(2) Employment in family daycare homes, as defined in subdivision (a) of Section 1596.78 of the Health and Safety Code.
+<a id="sec-6303-b-2"></a>(2) Employment in family daycare homes, as defined in [subdivision (a) of Section 1596.78][HSC 1596.78(a)] of the Health and Safety Code.
 
 <a id="sec-6303-b-3"></a>(3) Individuals who, in their own residences, privately employ persons to perform for the benefit of such individuals what are commonly regarded as ordinary domestic household tasks, including housecleaning, cooking, and caregiving.
 
@@ -173,7 +173,7 @@ Neither the issuance of, or failure to issue, a citation by the division shall h
 
 <a id="sec-6305.1-a-2-A"></a>(A) Household domestic service that is publicly funded, including publicly funded household domestic service provided to a recipient, client, or beneficiary with a share of cost in that service, unless subject to Section 3342 or 5199 of Title 8 of the California Code of Regulations.
 
-<a id="sec-6305.1-a-2-B"></a>(B) Family daycare homes as defined in subdivision (a) of Section 1596.78 of the Health and Safety Code and subdivisions (d) and (f) of Section 1596.792 of the Health and Safety Code.
+<a id="sec-6305.1-a-2-B"></a>(B) Family daycare homes as defined in [subdivision (a) of Section 1596.78][HSC 1596.78(a)] of the Health and Safety Code and subdivisions (d) and (f) of [Section 1596.792][HSC 1596.792] of the Health and Safety Code.
 
 <a id="sec-6305.1-b"></a>(b) The advisory committee shall be geographically and demographically diverse, shall include an equal number of representatives of domestic workers and employers, and shall be comprised of no fewer than 13 and no more than 18 individuals.
 
@@ -223,7 +223,7 @@ Neither the issuance of, or failure to issue, a citation by the division shall h
 
 <a id="sec-6305.1-g-5"></a>(5) How to conduct training and outreach to employers and employees in the industry.
 
-<a id="sec-6305.1-h"></a>(h) The Division of Occupational Safety and Health shall release and publicly post the report of the advisory committee on its internet website and submit, in compliance with Section 9795 of the Government Code, a copy of the report to the appropriate policy committees of the Legislature no later than January 1, 2023.
+<a id="sec-6305.1-h"></a>(h) The Division of Occupational Safety and Health shall release and publicly post the report of the advisory committee on its internet website and submit, in compliance with [Section 9795][GOV 9795] of the Government Code, a copy of the report to the appropriate policy committees of the Legislature no later than January 1, 2023.
 
 <p class="history">Added by Stats. 2021, Ch. 332, Sec. 1.   (SB 321)   Effective January 1, 2022.</p>
 
@@ -249,7 +249,7 @@ The division has the power, jurisdiction, and supervision over every employment 
 
 ### [6307.1.](../../../../src/law/us-ca/LAB/6307.1.xml "LAB6307.1.1980676") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6307.1.)
 
-The State Department of Health Services shall assist the division in the enforcement of Section 25910 of the Health and Safety Code in the manner prescribed by a written agreement between the State Department of Health Services and the Department of Industrial Relations, pursuant to Section 144.
+The State Department of Health Services shall assist the division in the enforcement of [Section 25910][HSC 25910] of the Health and Safety Code in the manner prescribed by a written agreement between the State Department of Health Services and the Department of Industrial Relations, pursuant to Section 144.
 
 <p class="history">Amended by Stats. 1980, Ch. 676.</p>
 
@@ -261,7 +261,7 @@ The division, in enforcing occupational safety and health standards and orders a
 
 <a id="sec-6308-a"></a>(a) Declare and prescribe what safety devices, safeguards, or other means or methods of protection are well adapted to render the employees of every employment and place of employment safe as required by law or lawful order.
 
-<a id="sec-6308-b"></a>(b) Enforce Section 25910 of the Health and Safety Code and standards and orders adopted by the standards board pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1 of the Labor Code, for the installation, use, maintenance, and operation of reasonable uniform safety devices, safeguards, and other means or methods of protection, which are necessary to carry out all laws and lawful standards or special orders relative to the protection of the life and safety of employees in employments and places of employment.
+<a id="sec-6308-b"></a>(b) Enforce [Section 25910][HSC 25910] of the Health and Safety Code and standards and orders adopted by the standards board pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1 of the Labor Code, for the installation, use, maintenance, and operation of reasonable uniform safety devices, safeguards, and other means or methods of protection, which are necessary to carry out all laws and lawful standards or special orders relative to the protection of the life and safety of employees in employments and places of employment.
 
 <a id="sec-6308-c"></a>(c) Require the performance of any other act which the protection of the life and safety of the employees in employments and places of employment reasonably demands.
 
@@ -331,9 +331,9 @@ No employee shall be laid off or discharged for refusing to perform work in the 
 
 ### [6311.5.](../../../../src/law/us-ca/LAB/6311.5.xml "LAB6311.5.20202883") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6311.5.)
 
-<a id="sec-6311.5-a"></a><a id="sec-6311.5-a-1"></a>(a) (1) Except as noted in paragraph (2), a person who, after receiving notice to evacuate or leave, willfully and knowingly directs an employee to remain in, or enter, an area closed due to a menace to the public health or safety as set forth in Section 409.5 of the Penal Code shall be guilty of a misdemeanor.
+<a id="sec-6311.5-a"></a><a id="sec-6311.5-a-1"></a>(a) (1) Except as noted in paragraph (2), a person who, after receiving notice to evacuate or leave, willfully and knowingly directs an employee to remain in, or enter, an area closed due to a menace to the public health or safety as set forth in [Section 409.5][PEN 409.5] of the Penal Code shall be guilty of a misdemeanor.
 
-<a id="sec-6311.5-a-2"></a>(2) This section shall not apply to persons authorized to close an area, or to enter an area that has been closed, pursuant to subdivision (a) or (b) of Section 409.5 of the Penal Code. This exemption includes persons listed in subdivision (d) of Section 409.5 of the Penal Code.
+<a id="sec-6311.5-a-2"></a>(2) This section shall not apply to persons authorized to close an area, or to enter an area that has been closed, pursuant to subdivision (a) or (b) of [Section 409.5][PEN 409.5] of the Penal Code. This exemption includes persons listed in [subdivision (d) of Section 409.5][PEN 409.5(d)] of the Penal Code.
 
 <a id="sec-6311.5-b"></a>(b) Notwithstanding [Section 6303][LAB 6303] or other law, as used in this section, the term “employee” includes a person employed for household domestic service, including a person who performs household domestic service that is publicly funded, including publicly funded household domestic service provided to a recipient, client, or other beneficiary with a share of cost in that service.
 
@@ -361,7 +361,7 @@ Any employee who believes that he or she has been discharged or otherwise discri
 
 ### [6313.5.](../../../../src/law/us-ca/LAB/6313.5.xml "LAB6313.5.20163724") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6313.5.)
 
-The division, after consultation with the Contractors’ State License Board, shall transmit to the Contractors’ State License Board copies of any citations or other actions taken by the division against a contractor as defined in the Contractors’ State License Law (Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code).
+The division, after consultation with the Contractors’ State License Board, shall transmit to the Contractors’ State License Board copies of any citations or other actions taken by the division against a contractor as defined in the Contractors’ State License Law (Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code).
 
 <p class="history">Amended by Stats. 2016, Ch. 372, Sec. 4.   (SB 465)   Effective January 1, 2017.</p>
 
@@ -371,7 +371,7 @@ The division, after consultation with the Contractors’ State License Board, sh
 
 <a id="sec-6314-a"></a>(a) To make an investigation or inspection, the chief of the division and all qualified divisional inspectors and investigators authorized by the chief shall, upon presenting appropriate credentials to the employer, have free access to any place of employment to investigate and inspect during regular working hours, and at other reasonable times when necessary for the protection of safety and health, and within reasonable limits and in a reasonable manner. The chief or their authorized representative may, during the course of any investigation or inspection, obtain any statistics, information, or any physical materials in the possession of the employer that are directly related to the purpose of the investigation or inspection, conduct any tests necessary to the investigation or inspection, and take photographs. Photographs taken by the division during the course of any investigation or inspection shall be considered to be confidential information pursuant to the provisions of [Section 6322][LAB 6322], and shall not be deemed to be public records for purposes of the California Public Records Act.
 
-<a id="sec-6314-b"></a>(b) If permission to investigate or inspect the place of employment is refused, or the facts or circumstances reasonably justify the failure to seek permission, the chief or their authorized representative may obtain an inspection warrant pursuant to the provisions of Title 13 (commencing with Section 1822.50) of Part 3 of the Code of Civil Procedure. Cause for the issuance of a warrant shall be deemed to exist if there has been an industrial accident, injury, or illness reported, if any complaint that violations of occupational safety and health standards exist at the place of employment has been received by the division, or if the place of employment to be inspected has been chosen on the basis of specific neutral criteria contained in a general administrative plan for the enforcement of this division.
+<a id="sec-6314-b"></a>(b) If permission to investigate or inspect the place of employment is refused, or the facts or circumstances reasonably justify the failure to seek permission, the chief or their authorized representative may obtain an inspection warrant pursuant to the provisions of Title 13 (commencing with [Section 1822.50][CCP 1822.50]) of Part 3 of the Code of Civil Procedure. Cause for the issuance of a warrant shall be deemed to exist if there has been an industrial accident, injury, or illness reported, if any complaint that violations of occupational safety and health standards exist at the place of employment has been received by the division, or if the place of employment to be inspected has been chosen on the basis of specific neutral criteria contained in a general administrative plan for the enforcement of this division.
 
 <a id="sec-6314-c"></a>(c) The chief and their authorized representatives may issue subpoenas to compel the attendance of witnesses and the production of books, papers, records, and physical materials, administer oaths, examine witnesses under oath, take verification or proof of written materials, and take depositions and affidavits for the purpose of carrying out the duties of the division.
 
@@ -391,7 +391,7 @@ The division, after consultation with the Contractors’ State License Board, sh
 
 ### [6314.1.](../../../../src/law/us-ca/LAB/6314.1.xml "LAB6314.1.199312168") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6314.1.)
 
-<a id="sec-6314.1-a"></a>(a) The division shall establish a program for targeting employers in high hazardous industries with the highest incidence of preventable occupational injuries and illnesses and workers’ compensation losses. The employers shall be identified from any or all of the following data sources: the California Work Injury and Illness program, the Occupational Injuries and Illness Survey, the federal hazardous employers’ list, experience modification and other relevant data maintained and furnished by all rating organizations as defined in Section 11750.1 of the Insurance Code, histories of violations of Occupational Safety and Health Act standards, and any other source deemed to be appropriate that identifies injury and illness rates.
+<a id="sec-6314.1-a"></a>(a) The division shall establish a program for targeting employers in high hazardous industries with the highest incidence of preventable occupational injuries and illnesses and workers’ compensation losses. The employers shall be identified from any or all of the following data sources: the California Work Injury and Illness program, the Occupational Injuries and Illness Survey, the federal hazardous employers’ list, experience modification and other relevant data maintained and furnished by all rating organizations as defined in [Section 11750.1][INS 11750.1] of the Insurance Code, histories of violations of Occupational Safety and Health Act standards, and any other source deemed to be appropriate that identifies injury and illness rates.
 
 <a id="sec-6314.1-b"></a>(b) The division shall establish procedures for ensuring that the highest hazardous employers in the most hazardous industries are inspected on a priority basis. The division may send a letter to the high hazard employers who are identified pursuant to this section informing them of their status and directing them to submit a plan, including the establishment of joint labor-management health and safety committees, within a time determined by the division for reducing their occupational injury and illness rates. Employers who submit plans that meet the requirements of the division may be placed on a secondary inspection schedule. Employers on that schedule shall be inspected on a random basis as determined by the division. Employers who do not submit plans meeting the requirements of the division within the time specified by the division shall be placed on the primary inspection list. Every employer on the primary inspection list shall be subject to an inspection. The division shall employ sufficient personnel to meet minimum federal targeted inspection standards.
 
@@ -429,7 +429,7 @@ The division, after consultation with the Contractors’ State License Board, sh
 
 <a id="sec-6315-a"></a>(a) There is within the division a Bureau of Investigations.
 
-<a id="sec-6315-a-1"></a>(1) The bureau shall promptly investigate violations of standards, orders, special orders, or Section 25910 of the Health and Safety Code, in which there is a serious injury or illness or a serious exposure to five or more employees, death, or request for prosecution by a division representative.
+<a id="sec-6315-a-1"></a>(1) The bureau shall promptly investigate violations of standards, orders, special orders, or [Section 25910][HSC 25910] of the Health and Safety Code, in which there is a serious injury or illness or a serious exposure to five or more employees, death, or request for prosecution by a division representative.
 
 <a id="sec-6315-a-2"></a>(2) The bureau shall investigate any accident in which there is a serious injury or illness or a serious exposure for which the division issues a citation of a willful violation.
 
@@ -469,7 +469,7 @@ The division, after consultation with the Contractors’ State License Board, sh
 
 ### [6315.3.](../../../../src/law/us-ca/LAB/6315.3.xml "LAB6315.3.20269363") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6315.3.)
 
-The bureau shall, not later than February 15, annually submit to the division for submission to the director, and to the Legislature pursuant to Section 9795 of the Government Code, a report on the activities of the bureau, including, but not limited to, the following:
+The bureau shall, not later than February 15, annually submit to the division for submission to the director, and to the Legislature pursuant to [Section 9795][GOV 9795] of the Government Code, a report on the activities of the bureau, including, but not limited to, the following:
 
 <a id="sec-6315.3-a"></a>(a) Totals of each type of report provided the bureau under each category in [subdivision (b) of Section 6315][LAB 6315(b)].
 
@@ -509,11 +509,11 @@ Except as limited by Chapter 6 (commencing with [Section 140][LAB 140]) of Divis
 
 ### [6317.](../../../../src/law/us-ca/LAB/6317.xml "LAB6317.20213361") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6317.)
 
-<a id="sec-6317-a"></a>(a) If, upon inspection or investigation, the division believes that an employer has violated Section 25910 of the Health and Safety Code, any standard, rule, order, or regulation established pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1 of the Labor Code, or any standard, rule, order, or regulation established pursuant to this part, it shall with reasonable promptness issue a citation to the employer. Each citation shall be in writing and shall describe with particularity the nature of the violation, including a reference to the provision of the code, standard, rule, regulation, or order alleged to have been violated. In addition, the citation shall fix a reasonable time for the abatement of the alleged violation. The period specified for abatement shall not commence running until the date the citation or notice is received by certified mail and the certified mail receipt is signed, or if not signed, the date the return is made to the post office. If the division officially and directly delivers the citation or notice to the employer, the period specified for abatement shall commence running on the date of the delivery.
+<a id="sec-6317-a"></a>(a) If, upon inspection or investigation, the division believes that an employer has violated [Section 25910][HSC 25910] of the Health and Safety Code, any standard, rule, order, or regulation established pursuant to Chapter 6 (commencing with [Section 140][LAB 140]) of Division 1 of the Labor Code, or any standard, rule, order, or regulation established pursuant to this part, it shall with reasonable promptness issue a citation to the employer. Each citation shall be in writing and shall describe with particularity the nature of the violation, including a reference to the provision of the code, standard, rule, regulation, or order alleged to have been violated. In addition, the citation shall fix a reasonable time for the abatement of the alleged violation. The period specified for abatement shall not commence running until the date the citation or notice is received by certified mail and the certified mail receipt is signed, or if not signed, the date the return is made to the post office. If the division officially and directly delivers the citation or notice to the employer, the period specified for abatement shall commence running on the date of the delivery.
 
 <a id="sec-6317-b"></a><a id="sec-6317-b-1"></a>(b) (1) If an employer has multiple worksites and either of the following is true, there shall be a rebuttable presumption that a violation is enterprise-wide:
 
-<a id="sec-6317-b-1-A"></a>(A) The employer has a written policy or procedure that violates Section 25910 of the Health and Safety Code, any standard, rule, order, or regulation established pursuant to Chapter 6 (commencing with Section 140) of Division 1, or any standard, rule, order, or regulation established pursuant to this division. Such a written policy or procedure shall not form the basis for an enterprise-wide citation if it violates an emergency regulation adopted or amended within the last 30 days, commencing from the date of the vote of the standards board to adopt or amend the emergency regulation.
+<a id="sec-6317-b-1-A"></a>(A) The employer has a written policy or procedure that violates [Section 25910][HSC 25910] of the Health and Safety Code, any standard, rule, order, or regulation established pursuant to Chapter 6 (commencing with Section 140) of Division 1, or any standard, rule, order, or regulation established pursuant to this division. Such a written policy or procedure shall not form the basis for an enterprise-wide citation if it violates an emergency regulation adopted or amended within the last 30 days, commencing from the date of the vote of the standards board to adopt or amend the emergency regulation.
 
 <a id="sec-6317-b-1-B"></a>(B) The division has evidence of a pattern or practice of the same violation or violations committed by that employer involving more than one of the employer’s worksites.
 
@@ -595,7 +595,7 @@ The director shall prescribe procedures for the issuance of this notice.
 
 <a id="sec-6317.8-c"></a>(c) The conduct underlying a violation determined to be egregious shall have occurred within the five years preceding a citation for an egregious violation. Once a violation is determined to be egregious, that determination shall remain in effect for only five years. After that five-year period has elapsed, additional evidence as described in subdivision (b) shall be required to support any subsequent citation for an egregious violation.
 
-<a id="sec-6317.8-d"></a>(d) Notwithstanding subdivision (a), each employee exposed to a violation described in subdivision (a) shall not be considered a separate violation for purposes of a questionnaire described by Section 20101 of the Public Contract Code.
+<a id="sec-6317.8-d"></a>(d) Notwithstanding subdivision (a), each employee exposed to a violation described in subdivision (a) shall not be considered a separate violation for purposes of a questionnaire described by [Section 20101][PCC 20101] of the Public Contract Code.
 
 <a id="sec-6317.8-e"></a>(e) This section shall not apply to the Department of Corrections and Rehabilitation, the California Correctional Health Care Services, or the State Department of State Hospitals.
 
@@ -719,7 +719,7 @@ Any person who gives advance notice of any inspection to be conducted, without a
 
 ### [6322.](../../../../src/law/us-ca/LAB/6322.xml "LAB6322.20269364") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6322.)
 
-All information reported to or otherwise obtained by the chief or representatives of the chief in connection with any inspection or proceeding of the division that contains or that might reveal a trade secret referred to in Section 1905 of Title 18 of the United States Code, or other information that is confidential pursuant to Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code, shall be considered confidential, except that this information may be disclosed to other officers or employees of the division concerned with carrying out the purposes of the division or when relevant in any proceeding of the division, or to law enforcement officers or prosecutors in any law enforcement investigation or prosecution. The appeals board, standards board, the courts, or the director shall in that type of proceeding issue orders as may be appropriate to protect the confidentiality of trade secrets. Violation of this section is a misdemeanor.
+All information reported to or otherwise obtained by the chief or representatives of the chief in connection with any inspection or proceeding of the division that contains or that might reveal a trade secret referred to in Section 1905 of Title 18 of the United States Code, or other information that is confidential pursuant to Division 10 (commencing with [Section 7920.000][GOV 7920.000]) of Title 1 of the Government Code, shall be considered confidential, except that this information may be disclosed to other officers or employees of the division concerned with carrying out the purposes of the division or when relevant in any proceeding of the division, or to law enforcement officers or prosecutors in any law enforcement investigation or prosecution. The appeals board, standards board, the courts, or the director shall in that type of proceeding issue orders as may be appropriate to protect the confidentiality of trade secrets. Violation of this section is a misdemeanor.
 
 <p class="history">Amended by Stats. 2026, Ch. 936, Sec. 4.   (AB 2321)   Effective January 1, 2027.</p>
 
@@ -735,7 +735,7 @@ If the division has grounds to issue a citation pursuant to [Section 6317][LAB 6
 
 ### [6324.](../../../../src/law/us-ca/LAB/6324.xml "LAB6324.20213365") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6324.)
 
-The application to the superior court accompanied by affidavit showing that the division has grounds to issue a citation pursuant to [Section 6317][LAB 6317] or a place of employment, machine, device, apparatus, or equipment is being operated in violation of a safety order or standard or in violation of Section 25910 of the Health and Safety Code, that the use or operation constitutes a menace to the life or safety of any person employed thereabout, and accompanied by a copy of the statute, order, or standard applicable thereto is a sufficient prima facie showing to warrant, in the discretion of the court, the immediate granting of a temporary restraining order. A bond shall not be required from the division as a prerequisite to the granting of any restraining order.
+The application to the superior court accompanied by affidavit showing that the division has grounds to issue a citation pursuant to [Section 6317][LAB 6317] or a place of employment, machine, device, apparatus, or equipment is being operated in violation of a safety order or standard or in violation of [Section 25910][HSC 25910] of the Health and Safety Code, that the use or operation constitutes a menace to the life or safety of any person employed thereabout, and accompanied by a copy of the statute, order, or standard applicable thereto is a sufficient prima facie showing to warrant, in the discretion of the court, the immediate granting of a temporary restraining order. A bond shall not be required from the division as a prerequisite to the granting of any restraining order.
 
 <p class="history">Amended by Stats. 2021, Ch. 336, Sec. 5.   (SB 606)   Effective January 1, 2022.</p>
 
@@ -811,7 +811,7 @@ The director shall prepare and submit to the Legislature, not later than March 1
 
 <a id="sec-6330-c"></a>(c) The number of civil penalties assessed, total amount of fines collected and the number of appeals heard.
 
-<a id="sec-6330-d"></a>(d) The number of contractors referred to the Contractor’s State License Board for hearing, pursuant to Section 7109.5 of the Business and Professions Code, and the total number of these cases resulting in suspension or revocation of a license.
+<a id="sec-6330-d"></a>(d) The number of contractors referred to the Contractor’s State License Board for hearing, pursuant to [Section 7109.5][BPC 7109.5] of the Business and Professions Code, and the total number of these cases resulting in suspension or revocation of a license.
 
 <a id="sec-6330-e"></a>(e) The report from the division prepared by the Bureau of Investigations for submission to the director pursuant to [Section 6315.3][LAB 6315.3].
 
@@ -929,7 +929,7 @@ The division shall establish model injury and illness prevention training progra
 
 ### [6354.7.](../../../../src/law/us-ca/LAB/6354.7.xml "LAB6354.7.200286615") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6354.7.)
 
-<a id="sec-6354.7-a"></a>(a) The Workers’ Occupational Safety and Health Education Fund is hereby created as a special account in the State Treasury. Proceeds of the fund may be expended, upon appropriation by the Legislature, by the Commission on Health and Safety and Workers’ Compensation for the purpose of establishing and maintaining a worker occupational safety and health training and education program and an insurance loss control services coordinator. The director shall levy and collect fees to fund these purposes from insurers subject to [Section 6354.5][LAB 6354.5]. However, the fee assessed against any insurer shall not exceed the greater of one hundred dollars (\$100) or 0.0286 percent of paid workers’ compensation indemnity amounts for claims as reported for the previous calendar year to the designated rating organization for the analysis required under subdivisions (b) and (c) of Section 11759.1 of the Insurance Code. All fees shall be deposited in the fund.
+<a id="sec-6354.7-a"></a>(a) The Workers’ Occupational Safety and Health Education Fund is hereby created as a special account in the State Treasury. Proceeds of the fund may be expended, upon appropriation by the Legislature, by the Commission on Health and Safety and Workers’ Compensation for the purpose of establishing and maintaining a worker occupational safety and health training and education program and an insurance loss control services coordinator. The director shall levy and collect fees to fund these purposes from insurers subject to [Section 6354.5][LAB 6354.5]. However, the fee assessed against any insurer shall not exceed the greater of one hundred dollars (\$100) or 0.0286 percent of paid workers’ compensation indemnity amounts for claims as reported for the previous calendar year to the designated rating organization for the analysis required under subdivisions (b) and (c) of [Section 11759.1][INS 11759.1] of the Insurance Code. All fees shall be deposited in the fund.
 
 <a id="sec-6354.7-b"></a>(b) The commission shall establish and maintain a worker safety and health training and education program. The purpose of the worker occupational safety and health training and education program shall be to promote awareness of the need for prevention education programs, to develop and provide injury and illness prevention education programs for employees and their representatives, and to deliver those awareness and training programs through a network of providers throughout the state. The commission may conduct the program directly or by means of contracts or interagency agreements.
 
@@ -1111,7 +1111,7 @@ This part, or any related health and safety standard, does not prevent or limit 
 
 <a id="sec-6359.4-c"></a>(c) The division shall notify the State Department of Public Health of any cases of silicosis related to artificial stone identified through enforcement activities within five business days of case identification. The notification shall include, if available, the name and contact information for the worker with silicosis and the name and address of their workplace or workplaces. The division shall also share results of silica exposure assessments performed as part of its enforcement activities and the names and addresses of fabrication shops where the assessments were conducted and associated silica sampling data, including information about the composition of the slabs that were being fabricated during sampling. Silica exposure assessment results shall be shared by the division with the State Department of Public Health within 30 days of receipt of the results by the division.
 
-<a id="sec-6359.4-d"></a>(d) Information shared pursuant to this section regarding individual cases of silicosis, including personal information contained in assessment results, is confidential, shall be exempt from disclosure pursuant to the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code), and shall be used by the receiving party only for surveillance, investigation, or case management. The State Department of Public Health may share confidential information with the appropriate local health officer only for the purposes of surveillance, investigation, or case management.
+<a id="sec-6359.4-d"></a>(d) Information shared pursuant to this section regarding individual cases of silicosis, including personal information contained in assessment results, is confidential, shall be exempt from disclosure pursuant to the California Public Records Act (Division 10 (commencing with [Section 7920.000][GOV 7920.000]) of Title 1 of the Government Code), and shall be used by the receiving party only for surveillance, investigation, or case management. The State Department of Public Health may share confidential information with the appropriate local health officer only for the purposes of surveillance, investigation, or case management.
 
 <a id="sec-6359.4-e"></a>(e) The State Department of Public Health may share the deidentified confidential information to entities conducting scientific research, if the request for information is approved by the Committee for the Protection of Human Subjects (CPHS) for the California Health and Human Services Agency, the requesting entity provides documentation to the department that demonstrates, to the department’s satisfaction, that the entity has established the procedures and ability to maintain the confidentiality of the information, and the requesting entity has agreed, in writing, to maintain the confidentiality of the information.
 
@@ -1273,7 +1273,7 @@ Unless the context otherwise requires, the definitions in this article and the p
 
 #### [6380.](../../../../src/law/us-ca/LAB/6380.xml "LAB6380.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6380.)
 
-For the purposes of this chapter, the director, pursuant to [Section 6382][LAB 6382], shall establish a list of hazardous substances and shall make the list available to manufacturers, employers, and the public. Substances on the list shall be designated by their chemical and common name or names. The director shall adopt, amend, and repeal regulations for the establishment of the list of hazardous substances pursuant to the provisions of Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code.
+For the purposes of this chapter, the director, pursuant to [Section 6382][LAB 6382], shall establish a list of hazardous substances and shall make the list available to manufacturers, employers, and the public. Substances on the list shall be designated by their chemical and common name or names. The director shall adopt, amend, and repeal regulations for the establishment of the list of hazardous substances pursuant to the provisions of Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <p class="history">Added by Stats. 1980, Ch. 874.</p>
 
@@ -1327,7 +1327,7 @@ The director shall prepare and amend the list of hazardous substances according 
 
 <a id="sec-6382-b-3"></a>(3) Substances listed by the Occupational Safety and Health Standards Board as an airborne chemical contaminant pursuant to [Section 142.3][LAB 142.3].
 
-<a id="sec-6382-b-4"></a>(4) Those substances designated by the Director of Food and Agriculture as restricted materials pursuant to Section 14004.5 of the Food and Agricultural Code which have known, adverse human health risks.
+<a id="sec-6382-b-4"></a>(4) Those substances designated by the Director of Food and Agriculture as restricted materials pursuant to [Section 14004.5][FAC 14004.5] of the Food and Agricultural Code which have known, adverse human health risks.
 
 <a id="sec-6382-b-5"></a>(5) Substances for which an information alert has been issued by the repository of current data established pursuant to [Section 147.2][LAB 147.2].
 
@@ -1411,7 +1411,7 @@ The manufacturer of any hazardous substance listed pursuant to the provisions of
 
 #### [6390.2.](../../../../src/law/us-ca/LAB/6390.2.xml "LAB6390.2.20193051") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6390.2.)
 
-<a id="sec-6390.2-a"></a>(a) An entity that manufactures or imports a hazardous substance or mixture of substances that constitutes a cosmetic, as defined in Section 109900 of the Health and Safety Code, not excluded by Section 6385, or any substance or mixture of substances that constitutes a disinfectant, as defined in Section 977 of Article 12 of Division 9 of Title 16 of the California Code of Regulations, that is required to develop or obtain an SDS in accordance with this chapter and Section 5194 of Title 8 of the California Code of Regulations, shall post and maintain the SDS in accordance with Section 6390 on the entity’s internet website by its brand name or other commonly known name in a manner generally accessible to the public. If a separate SDS based on color or tint exists, the entity shall post and translate each SDS. The entity shall translate the SDS into Spanish, Vietnamese, Chinese, and Korean, and other languages that the director may determine to be common for the beauty care industry. These translations shall also be publicly available on the entity’s internet website.
+<a id="sec-6390.2-a"></a>(a) An entity that manufactures or imports a hazardous substance or mixture of substances that constitutes a cosmetic, as defined in [Section 109900][HSC 109900] of the Health and Safety Code, not excluded by Section 6385, or any substance or mixture of substances that constitutes a disinfectant, as defined in Section 977 of Article 12 of Division 9 of Title 16 of the California Code of Regulations, that is required to develop or obtain an SDS in accordance with this chapter and Section 5194 of Title 8 of the California Code of Regulations, shall post and maintain the SDS in accordance with Section 6390 on the entity’s internet website by its brand name or other commonly known name in a manner generally accessible to the public. If a separate SDS based on color or tint exists, the entity shall post and translate each SDS. The entity shall translate the SDS into Spanish, Vietnamese, Chinese, and Korean, and other languages that the director may determine to be common for the beauty care industry. These translations shall also be publicly available on the entity’s internet website.
 
 <a id="sec-6390.2-b"></a>(b) This section shall become operative on July 1, 2020.
 
@@ -1497,7 +1497,7 @@ The preparer of an MSDS shall provide the department with a copy of the MSDS on 
 
 #### [6396.](../../../../src/law/us-ca/LAB/6396.xml "LAB6396.2021615326") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6396.)
 
-<a id="sec-6396-a"></a>(a) The Director of Industrial Relations shall protect from disclosure any and all trade secrets coming into the director’s possession, as defined in subdivision (f) of Section 7924.510 of the Government Code, when requested in writing or by appropriate stamping or marking of documents by the manufacturer or producer of a mixture.
+<a id="sec-6396-a"></a>(a) The Director of Industrial Relations shall protect from disclosure any and all trade secrets coming into the director’s possession, as defined in [subdivision (f) of Section 7924.510][GOV 7924.510(f)] of the Government Code, when requested in writing or by appropriate stamping or marking of documents by the manufacturer or producer of a mixture.
 
 <a id="sec-6396-b"></a>(b) Any information reported to or otherwise obtained by the Director of Industrial Relations, or any of the director’s representatives or employees, which is exempt from disclosure under subdivision (a), shall not be disclosed to anyone except an officer or employee of the state or of the United States of America, in connection with the official duties of that officer or employee under any law for the protection of health, or to contractors with the state and their employees if in the opinion of the director the disclosure is necessary and required for the satisfactory performance of a contract for performance of work in connection with this act.
 
@@ -1505,7 +1505,7 @@ The preparer of an MSDS shall provide the department with a copy of the MSDS on 
 
 <a id="sec-6396-d"></a>(d) Information certified to by appropriate officials of the United States, as necessarily kept secret for national defense purposes, shall be accorded the full protections against disclosure as specified by that official or in accordance with the laws of the United States.
 
-<a id="sec-6396-e"></a><a id="sec-6396-e-1"></a>(e) (1) The director, upon the director’s own initiative, or upon receipt of a request pursuant to the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code), for the release of data submitted and designated as a trade secret by an employer, manufacturer, or producer of a mixture, shall determine whether any or all of the data so submitted are a properly designated trade secret.
+<a id="sec-6396-e"></a><a id="sec-6396-e-1"></a>(e) (1) The director, upon the director’s own initiative, or upon receipt of a request pursuant to the California Public Records Act (Division 10 (commencing with [Section 7920.000][GOV 7920.000]) of Title 1 of the Government Code), for the release of data submitted and designated as a trade secret by an employer, manufacturer, or producer of a mixture, shall determine whether any or all of the data so submitted are a properly designated trade secret.
 
 <a id="sec-6396-e-2"></a>(2) If the director determines that the data is not a trade secret, the director shall notify the employer, manufacturer, or producer of a mixture by certified mail.
 
@@ -1549,7 +1549,7 @@ The Occupational Safety and Health Standards Board shall adopt a standard settin
 
 #### [6398.5.](../../../../src/law/us-ca/LAB/6398.5.xml "LAB6398.5.20178302") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6398.5.)
 
-An employer that is required to maintain safety data sheets and ensure that those safety data sheets are readily accessible in accordance with this chapter and Section 5194 of Title 8 of the California Code of Regulations shall, in the same manner and to the same persons, make readily available the printable information described in subdivision (c) of Section 108954.5 of the Health and Safety Code for designated products, as defined in subdivision (f) of Section 108952 of the Health and Safety Code, in the workplace.
+An employer that is required to maintain safety data sheets and ensure that those safety data sheets are readily accessible in accordance with this chapter and Section 5194 of Title 8 of the California Code of Regulations shall, in the same manner and to the same persons, make readily available the printable information described in [subdivision (c) of Section 108954.5][HSC 108954.5(c)] of the Health and Safety Code for designated products, as defined in [subdivision (f) of Section 108952][HSC 108952(f)] of the Health and Safety Code, in the workplace.
 
 <p class="history">Added by Stats. 2017, Ch. 830, Sec. 2.   (SB 258)   Effective January 1, 2018.</p>
 
@@ -1565,7 +1565,7 @@ Upon request, the manufacturer of a hazardous substance or the producer of a mix
 
 #### [6399.1.](../../../../src/law/us-ca/LAB/6399.1.xml "LAB6399.1.1980874") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6399.1.)
 
-Compliance with regulations of the Director of Food and Agriculture issued pursuant to Section 12981 of the Food and Agricultural Code shall be deemed compliance with the obligations of an employer toward his or her employees under this chapter.
+Compliance with regulations of the Director of Food and Agriculture issued pursuant to [Section 12981][FAC 12981] of the Food and Agricultural Code shall be deemed compliance with the obligations of an employer toward his or her employees under this chapter.
 
 <p class="history">Added by Stats. 1980, Ch. 874.   Became operative on date prescribed in Section 6399.2.   Note: See this section as modified on July 17, 1991, in Governor's Reorganization Plan No. 1 of 1991.</p>
 
@@ -1675,9 +1675,9 @@ For this purpose salvage does not include removal of material from premises sole
 
 <a id="sec-6401.7-b"></a>(b) The employer shall correct unsafe and unhealthy conditions and work practices in a timely manner based on the severity of the hazard.
 
-<a id="sec-6401.7-c"></a>(c) The employer shall train all employees when the training program is first established, all new employees, and all employees given a new job assignment, and shall train employees whenever new substances, processes, procedures, or equipment are introduced to the workplace and represent a new hazard, and whenever the employer receives notification of a new or previously unrecognized hazard. An employer in the construction industry who is required to be licensed under Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code may use employee training provided to the employer’s employees under a construction industry occupational safety and health training program approved by the division to comply with the requirements of subdivision (a) relating to employee training, and shall only be required to provide training on hazards specific to an employee’s job duties.
+<a id="sec-6401.7-c"></a>(c) The employer shall train all employees when the training program is first established, all new employees, and all employees given a new job assignment, and shall train employees whenever new substances, processes, procedures, or equipment are introduced to the workplace and represent a new hazard, and whenever the employer receives notification of a new or previously unrecognized hazard. An employer in the construction industry who is required to be licensed under Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code may use employee training provided to the employer’s employees under a construction industry occupational safety and health training program approved by the division to comply with the requirements of subdivision (a) relating to employee training, and shall only be required to provide training on hazards specific to an employee’s job duties.
 
-<a id="sec-6401.7-d"></a>(d) The employer shall keep appropriate records of steps taken to implement and maintain the program. An employer in the construction industry who is required to be licensed under Chapter 9 (commencing with Section 7000) of Division 3 of the Business and Professions Code may use records relating to employee training provided to the employer in connection with an occupational safety and health training program approved by the division to comply with this subdivision, and shall only be required to keep records of those steps taken to implement and maintain the program with respect to hazards specific to an employee’s job duties.
+<a id="sec-6401.7-d"></a>(d) The employer shall keep appropriate records of steps taken to implement and maintain the program. An employer in the construction industry who is required to be licensed under Chapter 9 (commencing with [Section 7000][BPC 7000]) of Division 3 of the Business and Professions Code may use records relating to employee training provided to the employer in connection with an occupational safety and health training program approved by the division to comply with this subdivision, and shall only be required to keep records of those steps taken to implement and maintain the program with respect to hazards specific to an employee’s job duties.
 
 <a id="sec-6401.7-e"></a><a id="sec-6401.7-e-1"></a>(e) (1) The standards board shall adopt a standard setting forth the employer’s duties under this section, on or before January 1, 1991, consistent with the requirements specified in subdivisions (a), (b), (c), and (d). The standards board, in adopting the standard, shall include substantial compliance criteria for use in evaluating an employer’s injury prevention program. The board may adopt less stringent criteria for employers with few employees and for employers in industries with insignificant occupational safety or health hazards.
 
@@ -1705,7 +1705,7 @@ For this purpose salvage does not include removal of material from premises sole
 
 <a id="sec-6401.7-j"></a><a id="sec-6401.7-j-1"></a>(j) (1) The division shall prepare a Model Injury and Illness Prevention Program for Non-High-Hazard Employment, and shall make copies of the model program prepared pursuant to this subdivision available to employers, upon request, for posting in the workplace. An employer who adopts and implements the model program prepared by the division pursuant to this paragraph in good faith shall not be assessed a civil penalty for the first citation for a violation of this section issued after the employer’s adoption and implementation of the model program.
 
-<a id="sec-6401.7-j-2"></a>(2) For purposes of this subdivision, the division shall establish a list of non-high-hazard industries in California. These industries, identified by their Standard Industrial Classification Codes, as published by the United States Office of Management and Budget in the Manual of Standard Industrial Classification Codes, 1987 Edition, are apparel and accessory stores (Code 56), eating and drinking places (Code 58), miscellaneous retail (Code 59), finance, insurance, and real estate (Codes 60–67), personal services (Code 72), business services (Code 73), motion pictures (Code 78) except motion picture production and allied services (Code 781), legal services (Code 81), educational services (Code 82), social services (Code 83), museums, art galleries, and botanical and zoological gardens (Code 84), membership organizations (Code 86), engineering, accounting, research, management, and related services (Code 87), private households (Code 88), and miscellaneous services (Code 89). To further identify industries that may be included on the list, the division shall also consider data from a rating organization, as defined in Section 11750.1 of the Insurance Code, and all other appropriate information. The list shall be established by June 30, 1994, and shall be reviewed, and as necessary revised, biennially.
+<a id="sec-6401.7-j-2"></a>(2) For purposes of this subdivision, the division shall establish a list of non-high-hazard industries in California. These industries, identified by their Standard Industrial Classification Codes, as published by the United States Office of Management and Budget in the Manual of Standard Industrial Classification Codes, 1987 Edition, are apparel and accessory stores (Code 56), eating and drinking places (Code 58), miscellaneous retail (Code 59), finance, insurance, and real estate (Codes 60–67), personal services (Code 72), business services (Code 73), motion pictures (Code 78) except motion picture production and allied services (Code 781), legal services (Code 81), educational services (Code 82), social services (Code 83), museums, art galleries, and botanical and zoological gardens (Code 84), membership organizations (Code 86), engineering, accounting, research, management, and related services (Code 87), private households (Code 88), and miscellaneous services (Code 89). To further identify industries that may be included on the list, the division shall also consider data from a rating organization, as defined in [Section 11750.1][INS 11750.1] of the Insurance Code, and all other appropriate information. The list shall be established by June 30, 1994, and shall be reviewed, and as necessary revised, biennially.
 
 <a id="sec-6401.7-j-3"></a>(3) The division shall prepare a Model Injury and Illness Prevention Program for Employers with Seasonal or Intermittent Workers, and shall determine which industries have historically utilized seasonal or intermittent employees. An employer in an industry determined by the division to have historically utilized seasonal or intermittent employees shall be deemed to have complied with the requirements of subdivision (a) with respect to a written injury prevention program if the employer adopts the model program prepared by the division pursuant to this paragraph and complies with any instructions relating thereto.
 
@@ -1719,7 +1719,7 @@ For this purpose salvage does not include removal of material from premises sole
 
 ### [6401.8.](../../../../src/law/us-ca/LAB/6401.8.xml "LAB6401.8.202524122") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6401.8.)
 
-<a id="sec-6401.8-a"></a>(a) The standards board, no later than July 1, 2016, shall adopt standards developed by the division that require a hospital licensed pursuant to subdivision (a), (b), or (f) of Section 1250 of the Health and Safety Code, except as exempted by subdivision (e), to adopt a workplace violence prevention plan as a part of its injury and illness prevention plan to protect health care workers and other facility personnel from aggressive and violent behavior.
+<a id="sec-6401.8-a"></a>(a) The standards board, no later than July 1, 2016, shall adopt standards developed by the division that require a hospital licensed pursuant to subdivision (a), (b), or (f) of [Section 1250][HSC 1250] of the Health and Safety Code, except as exempted by subdivision (e), to adopt a workplace violence prevention plan as a part of its injury and illness prevention plan to protect health care workers and other facility personnel from aggressive and violent behavior.
 
 <a id="sec-6401.8-b"></a>(b) The standards adopted pursuant to subdivision (a) shall include all of the following:
 
@@ -1783,13 +1783,13 @@ For this purpose salvage does not include removal of material from premises sole
 
 <a id="sec-6401.8-c-1-B-i"></a>(i) “Main public entrance” means a singular entrance, as designated by the hospital, that serves as the primary point of access that patients and visitors use to enter the main hospital building.
 
-<a id="sec-6401.8-c-1-B-ii"></a>(ii) “Small and rural hospital” has the same meaning as in subdivision (d) of Section 130076 of the Health and Safety Code for purposes of the Small and Rural Hospital Relief Program.
+<a id="sec-6401.8-c-1-B-ii"></a>(ii) “Small and rural hospital” has the same meaning as in [subdivision (d) of Section 130076][HSC 130076(d)] of the Health and Safety Code for purposes of the Small and Rural Hospital Relief Program.
 
 <a id="sec-6401.8-c-1-C"></a>(C) The requirement described in this paragraph may not apply to the ambulance entrance.
 
 <a id="sec-6401.8-c-2"></a><a id="sec-6401.8-c-2-A"></a>(2) (A) A requirement that a hospital assign appropriate personnel, other than a health care provider, who meet training standards described in subparagraph (C), to implement the weapon detection screening policy, including the monitoring and operation of the weapons detection devices at each specified public entrance at all times the entrance is open to the public.
 
-<a id="sec-6401.8-c-2-B"></a>(B) A “health care provider” includes any health care professional licensed under Division 2 (commencing with Section 500) of the Business and Professions Code.
+<a id="sec-6401.8-c-2-B"></a>(B) A “health care provider” includes any health care professional licensed under Division 2 (commencing with [Section 500][BPC 500]) of the Business and Professions Code.
 
 <a id="sec-6401.8-c-2-C"></a><a id="sec-6401.8-c-2-C-i"></a>(C) (i) A hospital shall implement training for personnel responsible for implementing the weapons detection screening policy that includes a minimum of eight hours of training on all of the following:
 
@@ -1987,7 +1987,7 @@ For this purpose salvage does not include removal of material from premises sole
 
 <a id="sec-6401.9-f-3"></a>(3) Violent incident logs required by subdivision (d) shall be maintained for a minimum of five years.
 
-<a id="sec-6401.9-f-4"></a>(4) Records of workplace violence incident investigations conducted pursuant to subparagraph (K) of paragraph (2) of subdivision (c) shall be maintained for a minimum of five years. These records shall not contain “medical information,” as defined in subdivision (j) of Section 56.05 of the Civil Code.
+<a id="sec-6401.9-f-4"></a>(4) Records of workplace violence incident investigations conducted pursuant to subparagraph (K) of paragraph (2) of subdivision (c) shall be maintained for a minimum of five years. These records shall not contain “medical information,” as defined in [subdivision (j) of Section 56.05][CIV 56.05(j)] of the Civil Code.
 
 <a id="sec-6401.9-f-5"></a>(5) All records required by this subdivision shall be made available to the division upon request for examination and copying.
 
@@ -2033,11 +2033,11 @@ No employer shall fail or neglect to do any of the following:
 
 <a id="sec-6403.1-b-1"></a>(1) “Department” means the Department of Industrial Relations.
 
-<a id="sec-6403.1-b-2"></a><a id="sec-6403.1-b-2-A"></a>(2) (A) “Health care employer” means a person or organization that employs workers in the public or private sector to provide direct patient care in a general acute care hospital setting as defined in subdivision (a) of Section 1250 of the Health and Safety Code, a health facility as defined in paragraphs (1) and (2) of subdivision (c) of Section 1250 of the Health and Safety Code, a medical practice that is operated or maintained as part of an integrated health system or health facility, or a dialysis clinic licensed in accordance with paragraph (2) of subdivision (b) of Section 1204 of the Health and Safety Code.
+<a id="sec-6403.1-b-2"></a><a id="sec-6403.1-b-2-A"></a>(2) (A) “Health care employer” means a person or organization that employs workers in the public or private sector to provide direct patient care in a general acute care hospital setting as defined in [subdivision (a) of Section 1250][HSC 1250(a)] of the Health and Safety Code, a health facility as defined in paragraphs (1) and (2) of [subdivision (c) of Section 1250][HSC 1250(c)] of the Health and Safety Code, a medical practice that is operated or maintained as part of an integrated health system or health facility, or a dialysis clinic licensed in accordance with [paragraph (2) of subdivision (b) of Section 1204][HSC 1204(b)(2)] of the Health and Safety Code.
 
-<a id="sec-6403.1-b-2-B"></a>(B) “Health care employer” does not include an independent medical practice that is owned and operated, or maintained as a clinic or office, by one or more licensed physicians and used as an office for the practice of their profession, within the scope of their license, regardless of the name used publicly to identify the place or establishment unless the medical practice is operated or maintained exclusively as part of an integrated health system or health facility or is an entity described in subdivision (*l*) of Section 1206 of the Health and Safety Code.
+<a id="sec-6403.1-b-2-B"></a>(B) “Health care employer” does not include an independent medical practice that is owned and operated, or maintained as a clinic or office, by one or more licensed physicians and used as an office for the practice of their profession, within the scope of their license, regardless of the name used publicly to identify the place or establishment unless the medical practice is operated or maintained exclusively as part of an integrated health system or health facility or is an entity described in subdivision (*l*) of [Section 1206][HSC 1206] of the Health and Safety Code.
 
-<a id="sec-6403.1-b-3"></a>(3) “PPE” and “health care worker” have the same meanings as defined in subdivision (c) of Section 131021 of the Health and Safety Code.
+<a id="sec-6403.1-b-3"></a>(3) “PPE” and “health care worker” have the same meanings as defined in [subdivision (c) of Section 131021][HSC 131021(c)] of the Health and Safety Code.
 
 <a id="sec-6403.1-c"></a>(c) Except as provided in paragraphs (1) and (2) of subdivision (h), a health care employer shall maintain an inventory of unexpired PPE, as specified in this section, for use in the event of a state of emergency declaration by the Governor, or a local emergency for a pandemic or other health emergency. Personal protective equipment in the inventory shall be new and not previously worn or used. A health care employer who violates the requirement to maintain an inventory of unexpired personal protective equipment prescribed by this section shall be assessed a civil penalty of up to twenty-five thousand dollars (\$25,000) for each violation, as specified in [Section 6428][LAB 6428].
 
@@ -2047,7 +2047,7 @@ No employer shall fail or neglect to do any of the following:
 
 <a id="sec-6403.1-e"></a><a id="sec-6403.1-e-1"></a>(e) (1) If a health care employer provides services in a facility or other setting controlled or owned by another health care employer who is obligated to maintain a PPE inventory, the health care employer who controls or owns the facility or other setting shall be required to maintain the required PPE for the health care employer providing services in that facility or setting.
 
-<a id="sec-6403.1-e-2"></a>(2) A health care employer may apply for a waiver of some or all of the PPE inventory requirements of subdivision (d) by writing to the department, which may approve the waiver if the facility has 25 or fewer employees and the employer agrees to close in-person operations during a public health emergency in which increased use of PPE is recommended by the public health officer until sufficient PPE becomes available to return to in-person operations. This provision does not apply to health facilities as described in subdivisions (a), (b), and (c) of Section 1250 of the Health and Safety Code.
+<a id="sec-6403.1-e-2"></a>(2) A health care employer may apply for a waiver of some or all of the PPE inventory requirements of subdivision (d) by writing to the department, which may approve the waiver if the facility has 25 or fewer employees and the employer agrees to close in-person operations during a public health emergency in which increased use of PPE is recommended by the public health officer until sufficient PPE becomes available to return to in-person operations. This provision does not apply to health facilities as described in subdivisions (a), (b), and (c) of [Section 1250][HSC 1250] of the Health and Safety Code.
 
 <a id="sec-6403.1-e-3"></a>(3) If a health care employer’s inventory of a type of PPE dips below the mandated level of supplies as a result of the health care employer’s distribution of that type of PPE to its health care workers or another health care employer’s workers during a state of emergency declared by the Governor or a declared local emergency for a pandemic or other health emergency, the health care employer shall not be subject to the civil penalty established by subdivision (c) for 30 days, provided the health care employer replenishes its inventory to the mandated level within 30 days if the department has determined there is not a supply limitation.
 
@@ -2055,7 +2055,7 @@ No employer shall fail or neglect to do any of the following:
 
 <a id="sec-6403.1-g"></a>(g) Consistent with existing law, a designated health care employer shall supply appropriate PPE to its health care workers, ensure that its health care workers use the PPE supplied to them, and provide appropriate PPE to its health care workers upon their request. This paragraph is declaratory of existing law.
 
-<a id="sec-6403.1-h"></a>(h) The department, by regulation and in consultation with the State Department of Public Health, shall set forth requirements for determining 45-day surge capacity levels for health care employer inventory as required by paragraph (1) of subdivision (d), including, but not limited to, the types and amount of PPE to be maintained by the health care employer based on the type and size of each health care employer, as well as the composition of health care workers in its workforce. The regulations shall require each health care employer to maintain sufficient PPE for all health care workers. The regulations shall consider the recommendations of the Personal Protective Equipment Advisory Committee established pursuant to Section 131021 of the Health and Safety Code.
+<a id="sec-6403.1-h"></a>(h) The department, by regulation and in consultation with the State Department of Public Health, shall set forth requirements for determining 45-day surge capacity levels for health care employer inventory as required by paragraph (1) of subdivision (d), including, but not limited to, the types and amount of PPE to be maintained by the health care employer based on the type and size of each health care employer, as well as the composition of health care workers in its workforce. The regulations shall require each health care employer to maintain sufficient PPE for all health care workers. The regulations shall consider the recommendations of the Personal Protective Equipment Advisory Committee established pursuant to [Section 131021][HSC 131021] of the Health and Safety Code.
 
 <p class="history">Amended by Stats. 2022, Ch. 28, Sec. 122.   (SB 1380)   Effective January 1, 2023.</p>
 
@@ -2065,7 +2065,7 @@ No employer shall fail or neglect to do any of the following:
 
 <a id="sec-6403.3-a"></a>(a) For purposes of this section:
 
-<a id="sec-6403.3-a-1"></a>(1) “Employer” means a person or organization that employs workers in the public or private sector to provide direct patient care in a general acute care hospital, as defined in subdivision (a) of Section 1250 of the Health and Safety Code.
+<a id="sec-6403.3-a-1"></a>(1) “Employer” means a person or organization that employs workers in the public or private sector to provide direct patient care in a general acute care hospital, as defined in [subdivision (a) of Section 1250][HSC 1250(a)] of the Health and Safety Code.
 
 <a id="sec-6403.3-a-2"></a>(2) “Personal protective equipment” means the equipment and devices necessary to comply with Sections 3380 and 5199 of Title 8 of the California Code of Regulations, provided that those requirements are at least as protective as those sections read on May 4, 2020.
 
@@ -2091,7 +2091,7 @@ No employer shall fail or neglect to do any of the following:
 
 <a id="sec-6403.3-d"></a>(d) If an employer provides health care services in a facility or other setting controlled by another employer who is obligated to maintain a stockpile pursuant to subdivision (c), the employer who controls the facility or other setting shall maintain the required equipment for the employer providing health care services in that facility or setting.
 
-<a id="sec-6403.3-e"></a>(e) On or before January 15, 2021, an employer licensed under subdivision (a) of Section 1250 of the Health and Safety Code shall be prepared to report to the department, under penalty of perjury, its highest seven-day consecutive daily average consumption of personal protective equipment during the 2019 calendar year, upon request by the department. General acute care hospitals under the jurisdiction of the State Department of State Hospitals are exempt from this requirement. State hospitals shall make their highest seven-day consecutive daily average consumption of personal protective equipment during the 2019 calendar year available upon request to the Division of Occupational Safety and Health.
+<a id="sec-6403.3-e"></a>(e) On or before January 15, 2021, an employer licensed under [subdivision (a) of Section 1250][HSC 1250(a)] of the Health and Safety Code shall be prepared to report to the department, under penalty of perjury, its highest seven-day consecutive daily average consumption of personal protective equipment during the 2019 calendar year, upon request by the department. General acute care hospitals under the jurisdiction of the State Department of State Hospitals are exempt from this requirement. State hospitals shall make their highest seven-day consecutive daily average consumption of personal protective equipment during the 2019 calendar year available upon request to the Division of Occupational Safety and Health.
 
 <a id="sec-6403.3-f"></a>(f) An employer shall establish and implement effective written procedures for periodically determining the quantity and types of equipment used in its normal consumption.
 
@@ -2167,15 +2167,15 @@ For purposes of this subdivision, “reasonable steps” does not include (A) th
 
 <a id="sec-6404.5-e-1-B"></a>(B) “Retail or wholesale tobacco shop” means any business establishment, the main purpose of which is the sale of tobacco products, including, but not limited to, cigars, pipe tobacco, and smoking accessories.
 
-<a id="sec-6404.5-e-2"></a>(2) Cabs of motortrucks, as defined in Section 410 of the Vehicle Code, or truck tractors, as defined in Section 655 of the Vehicle Code, if nonsmoking employees are not present.
+<a id="sec-6404.5-e-2"></a>(2) Cabs of motortrucks, as defined in [Section 410][VEH 410] of the Vehicle Code, or truck tractors, as defined in [Section 655][VEH 655] of the Vehicle Code, if nonsmoking employees are not present.
 
 <a id="sec-6404.5-e-3"></a>(3) Theatrical production sites, if smoking is an integral part of the story in the theatrical production.
 
 <a id="sec-6404.5-e-4"></a>(4) Medical research or treatment sites, if smoking is integral to the research and treatment being conducted.
 
-<a id="sec-6404.5-e-5"></a>(5) Private residences, except for private residences licensed as family day care homes where smoking is prohibited pursuant to Section 1596.795 of the Health and Safety Code.
+<a id="sec-6404.5-e-5"></a>(5) Private residences, except for private residences licensed as family day care homes where smoking is prohibited pursuant to [Section 1596.795][HSC 1596.795] of the Health and Safety Code.
 
-<a id="sec-6404.5-e-6"></a>(6) Patient smoking areas in long-term health care facilities, as defined in Section 1418 of the Health and Safety Code.
+<a id="sec-6404.5-e-6"></a>(6) Patient smoking areas in long-term health care facilities, as defined in [Section 1418][HSC 1418] of the Health and Safety Code.
 
 <a id="sec-6404.5-f"></a>(f) The smoking prohibition set forth in this section constitutes a uniform statewide standard for regulating the smoking of tobacco products in enclosed places of employment and owner-operated businesses and supersedes and renders unnecessary the local enactment or enforcement of local ordinances regulating the smoking of tobacco products in enclosed places of employment and owner-operated businesses. Insofar as the smoking prohibition set forth in this section is applicable to all (100 percent) places of employment and owner-operated businesses within this state and, therefore, provides the maximum degree of coverage, the practical effect of this section is to eliminate the need of local governments to enact enclosed workplace smoking restrictions within their respective jurisdictions.
 
@@ -2189,9 +2189,9 @@ For purposes of this subdivision, “reasonable steps” does not include (A) th
 
 <a id="sec-6404.5-k"></a>(k) If a provision of this section or the application thereof to any person or circumstances is held invalid, that invalidity shall not affect other provisions or applications of the section that can be given effect without the invalid provision or application, and to this end the provisions of this section are severable.
 
-<a id="sec-6404.5-l"></a>(l) For purposes of this section, “smoking” has the same meaning as in subdivision (c) of Section 22950.5 of the Business and Professions Code.
+<a id="sec-6404.5-l"></a>(l) For purposes of this section, “smoking” has the same meaning as in [subdivision (c) of Section 22950.5][BPC 22950.5(c)] of the Business and Professions Code.
 
-<a id="sec-6404.5-m"></a>(m) For purposes of this section, “tobacco product” means a product or device as defined in subdivision (d) of Section 22950.5 of the Business and Professions Code.
+<a id="sec-6404.5-m"></a>(m) For purposes of this section, “tobacco product” means a product or device as defined in [subdivision (d) of Section 22950.5][BPC 22950.5(d)] of the Business and Professions Code.
 
 <p class="history">Amended by Stats. 2023, Ch. 182, Sec. 3.   (SB 626)   Effective January 1, 2024.</p>
 
@@ -2223,7 +2223,7 @@ No person shall do any of the following:
 
 ### [6407.](../../../../src/law/us-ca/LAB/6407.xml "LAB6407.197762") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6407.)
 
-Every employer and every employee shall comply with occupational safety and health standards, with Section 25910 of the Health and Safety Code, and with all rules, regulations, and orders pursuant to this division which are applicable to his own actions and conduct.
+Every employer and every employee shall comply with occupational safety and health standards, with [Section 25910][HSC 25910] of the Health and Safety Code, and with all rules, regulations, and orders pursuant to this division which are applicable to his own actions and conduct.
 
 <p class="history">Amended by Stats. 1977, Ch. 62.</p>
 
@@ -2307,7 +2307,7 @@ In no case shall the treatment administered for pesticide poisoning or a conditi
 
 ### [6410.](../../../../src/law/us-ca/LAB/6410.xml "LAB6410.201246111") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6410.)
 
-<a id="sec-6410-a"></a>(a) The reports required by [subdivision (a) of Section 6409][LAB 6409(a)] and [Section 6413][LAB 6413] shall be made in the form and detail and within the time limits prescribed by reasonable rules and regulations adopted by the Department of Industrial Relations in accordance with Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code.
+<a id="sec-6410-a"></a>(a) The reports required by [subdivision (a) of Section 6409][LAB 6409(a)] and [Section 6413][LAB 6413] shall be made in the form and detail and within the time limits prescribed by reasonable rules and regulations adopted by the Department of Industrial Relations in accordance with Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <a id="sec-6410-b"></a>(b) Nothing in this chapter requiring recordkeeping and reporting by employers shall relieve the employer of maintaining records and making reports to the assistant secretary, United States Department of Labor, as required under the federal Occupational Safety and Health Act of 1970 (P.L. 91-596). The Division of Occupational Safety and Health shall prescribe and provide the forms necessary for maintenance of the required records, and shall enforce by citation and penalty assessment any violation of the recordkeeping requirements of this chapter.
 
@@ -2427,17 +2427,17 @@ Any employer or physician who fails to comply with any provision of [subdivision
 
 ### [6425.](../../../../src/law/us-ca/LAB/6425.xml "LAB6425.20269366") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6425.)
 
-<a id="sec-6425-a"></a>(a) Any employer and any employee having direction, management, control, or custody of any employment, place of employment, or of any other employee, who willfully violates any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, and that violation caused death to any employee, caused permanent or prolonged impairment of the body of any employee, or caused serious injury or illness or serious exposure, is guilty of a public offense punishable by imprisonment in a county jail for a term not exceeding one year, or by a fine not exceeding one hundred thousand dollars (\$100,000), or by both that imprisonment and fine; or by imprisonment in the state prison for 16 months, or two or three years, or by a fine of not more than two hundred fifty thousand dollars (\$250,000), or by both that imprisonment and fine; and in either case, if the defendant is a corporation or a limited liability company, the fine may not exceed one million five hundred thousand dollars (\$1,500,000).
+<a id="sec-6425-a"></a>(a) Any employer and any employee having direction, management, control, or custody of any employment, place of employment, or of any other employee, who willfully violates any occupational safety or health standard, order, or special order, or [Section 25910][HSC 25910] of the Health and Safety Code, and that violation caused death to any employee, caused permanent or prolonged impairment of the body of any employee, or caused serious injury or illness or serious exposure, is guilty of a public offense punishable by imprisonment in a county jail for a term not exceeding one year, or by a fine not exceeding one hundred thousand dollars (\$100,000), or by both that imprisonment and fine; or by imprisonment in the state prison for 16 months, or two or three years, or by a fine of not more than two hundred fifty thousand dollars (\$250,000), or by both that imprisonment and fine; and in either case, if the defendant is a corporation or a limited liability company, the fine may not exceed one million five hundred thousand dollars (\$1,500,000).
 
 <a id="sec-6425-b"></a>(b) If the conviction is for a violation committed within seven years after a conviction under subdivision (b), (c), or (d) of [Section 6423][LAB 6423] or [subdivision (c) of Section 6430][LAB 6430(c)], punishment shall be by imprisonment in state prison for a term of 16 months, two, or three years, or by a fine not exceeding two hundred fifty thousand dollars (\$250,000), or by both that fine and imprisonment, but if the defendant is a corporation or limited liability company, the fine may not be less than five hundred thousand dollars (\$500,000) or more than two million five hundred thousand dollars (\$2,500,000).
 
-<a id="sec-6425-c"></a>(c) If the conviction is for a violation committed within seven years after a first conviction of the defendant for any crime involving a violation of subdivision (a), punishment shall be by imprisonment pursuant to subdivision (h) of Section 1170 of the Penal Code for two, three, or four years, or by a fine not exceeding two hundred fifty thousand dollars (\$250,000), or by both that fine and imprisonment, but if the defendant is a corporation or a limited liability company, the fine shall not be less than one million dollars (\$1,000,000) but may not exceed three million five hundred thousand dollars (\$3,500,000).
+<a id="sec-6425-c"></a>(c) If the conviction is for a violation committed within seven years after a first conviction of the defendant for any crime involving a violation of subdivision (a), punishment shall be by imprisonment pursuant to [subdivision (h) of Section 1170][PEN 1170(h)] of the Penal Code for two, three, or four years, or by a fine not exceeding two hundred fifty thousand dollars (\$250,000), or by both that fine and imprisonment, but if the defendant is a corporation or a limited liability company, the fine shall not be less than one million dollars (\$1,000,000) but may not exceed three million five hundred thousand dollars (\$3,500,000).
 
 <a id="sec-6425-d"></a>(d) In determining the amount of fine to be imposed under this section, the court shall consider all relevant circumstances, including, but not limited to, the nature, circumstance, extent, and gravity of the violation, any prior history of violations by the defendant, the ability of the defendant to pay, and any other matters the court determines the interests of justice require.
 
-<a id="sec-6425-e"></a>(e) As used in this section, “willfully” has the same definition as it has in Section 7 of the Penal Code. This subdivision is intended to be a codification of existing law.
+<a id="sec-6425-e"></a>(e) As used in this section, “willfully” has the same definition as it has in [Section 7][PEN 7] of the Penal Code. This subdivision is intended to be a codification of existing law.
 
-<a id="sec-6425-f"></a>(f) This section does not prohibit a prosecution under Section 192 of the Penal Code.
+<a id="sec-6425-f"></a>(f) This section does not prohibit a prosecution under [Section 192][PEN 192] of the Penal Code.
 
 <p class="history">Amended by Stats. 2026, Ch. 936, Sec. 6.   (AB 2321)   Effective January 1, 2027.</p>
 
@@ -2453,9 +2453,9 @@ Whoever knowingly makes any false statement, representation, or certification in
 
 ### [6427.](../../../../src/law/us-ca/LAB/6427.xml "LAB6427.20172830") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6427.)
 
-<a id="sec-6427-a"></a>(a) Any employer who violates any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, and the violation is specifically determined not to be of a serious nature, may be assessed a civil penalty of up to twelve thousand four hundred seventy-one dollars (\$12,471) for each violation.
+<a id="sec-6427-a"></a>(a) Any employer who violates any occupational safety or health standard, order, or special order, or [Section 25910][HSC 25910] of the Health and Safety Code, and the violation is specifically determined not to be of a serious nature, may be assessed a civil penalty of up to twelve thousand four hundred seventy-one dollars (\$12,471) for each violation.
 
-<a id="sec-6427-b"></a>(b) Commencing on January 1, 2018, and each January 1 thereafter, the maximum penalty amount specified in this section shall be increased based on the percentage increase in the Consumer Price Index for All Urban Consumers (CPI-U), not seasonally adjusted, for the month of October immediately preceding the date of the adjustment, as compared to the prior year’s October CPI-U. Any regulation issued pursuant to this section increasing penalty amounts based on the annual increase in the CPI-U shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), except that the regulation shall be filed with the Office of Administrative Law for publication in the California Code of Regulations. Any penalty shall be calculated using the penalty amounts in effect during the calendar year in which the citation was issued.
+<a id="sec-6427-b"></a>(b) Commencing on January 1, 2018, and each January 1 thereafter, the maximum penalty amount specified in this section shall be increased based on the percentage increase in the Consumer Price Index for All Urban Consumers (CPI-U), not seasonally adjusted, for the month of October immediately preceding the date of the adjustment, as compared to the prior year’s October CPI-U. Any regulation issued pursuant to this section increasing penalty amounts based on the annual increase in the CPI-U shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), except that the regulation shall be filed with the Office of Administrative Law for publication in the California Code of Regulations. Any penalty shall be calculated using the penalty amounts in effect during the calendar year in which the citation was issued.
 
 <p class="history">Amended by Stats. 2017, Ch. 28, Sec. 30.   (SB 96)   Effective June 27, 2017.</p>
 
@@ -2463,7 +2463,7 @@ Whoever knowingly makes any false statement, representation, or certification in
 
 ### [6428.](../../../../src/law/us-ca/LAB/6428.xml "LAB6428.19996157") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6428.)
 
-Any employer who violates any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, if that violation is a serious violation, shall be assessed a civil penalty of up to twenty-five thousand dollars (\$25,000) for each violation. Employers who do not have an operative injury prevention program shall receive no adjustment for good faith of the employer or history of previous violations as provided in paragraphs (3) and (4) of [subdivision (c) of Section 6319][LAB 6319(c)].
+Any employer who violates any occupational safety or health standard, order, or special order, or [Section 25910][HSC 25910] of the Health and Safety Code, if that violation is a serious violation, shall be assessed a civil penalty of up to twenty-five thousand dollars (\$25,000) for each violation. Employers who do not have an operative injury prevention program shall receive no adjustment for good faith of the employer or history of previous violations as provided in paragraphs (3) and (4) of [subdivision (c) of Section 6319][LAB 6319(c)].
 
 <p class="history">Amended by Stats. 1999, Ch. 615, Sec. 7.   Effective January 1, 2000.</p>
 
@@ -2479,11 +2479,11 @@ An employer’s injury prevention program shall be deemed to be operative for th
 
 ### [6429.](../../../../src/law/us-ca/LAB/6429.xml "LAB6429.20213366") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6429.)
 
-<a id="sec-6429-a"></a><a id="sec-6429-a-1"></a>(a) (1) Any employer who willfully or repeatedly violates any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, or any employer who commits an enterprise-wide violation as specified in Section 6317, may be assessed a civil penalty of not more than one hundred twenty-four thousand seven hundred nine dollars (\$124,709) for each violation, but in no case less than eight thousand nine hundred eight dollars (\$8,908) for each willful violation.
+<a id="sec-6429-a"></a><a id="sec-6429-a-1"></a>(a) (1) Any employer who willfully or repeatedly violates any occupational safety or health standard, order, or special order, or [Section 25910][HSC 25910] of the Health and Safety Code, or any employer who commits an enterprise-wide violation as specified in Section 6317, may be assessed a civil penalty of not more than one hundred twenty-four thousand seven hundred nine dollars (\$124,709) for each violation, but in no case less than eight thousand nine hundred eight dollars (\$8,908) for each willful violation.
 
-<a id="sec-6429-a-2"></a>(2) Commencing on January 1, 2018, and each January 1 thereafter, the penalty amounts specified in this section shall be increased based on the percentage increase in the Consumer Price Index for All Urban Consumers (CPI-U), not seasonally adjusted, for the month of October immediately preceding the date of the adjustment, as compared to the prior year’s October CPI-U. Any regulation issued pursuant to this section increasing penalty amounts based on the annual increase in the CPI-U shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), except that the regulation shall be filed with the Office of Administrative Law for publication in the California Code of Regulations. Any penalty shall be calculated using the penalty amounts in effect during the calendar year in which the citation was issued.
+<a id="sec-6429-a-2"></a>(2) Commencing on January 1, 2018, and each January 1 thereafter, the penalty amounts specified in this section shall be increased based on the percentage increase in the Consumer Price Index for All Urban Consumers (CPI-U), not seasonally adjusted, for the month of October immediately preceding the date of the adjustment, as compared to the prior year’s October CPI-U. Any regulation issued pursuant to this section increasing penalty amounts based on the annual increase in the CPI-U shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), except that the regulation shall be filed with the Office of Administrative Law for publication in the California Code of Regulations. Any penalty shall be calculated using the penalty amounts in effect during the calendar year in which the citation was issued.
 
-<a id="sec-6429-b"></a>(b) Any employer who repeatedly violates any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, shall not receive any adjustment of a penalty assessed pursuant to this section on the basis of the regulations promulgated pursuant to subdivision (c) of Section 6319 pertaining to the good faith of the employer or the history of previous violations of the employer.
+<a id="sec-6429-b"></a>(b) Any employer who repeatedly violates any occupational safety or health standard, order, or special order, or [Section 25910][HSC 25910] of the Health and Safety Code, shall not receive any adjustment of a penalty assessed pursuant to this section on the basis of the regulations promulgated pursuant to subdivision (c) of Section 6319 pertaining to the good faith of the employer or the history of previous violations of the employer.
 
 <a id="sec-6429-c"></a>(c) The division shall preserve and maintain records of its investigations and inspections and citations for a period of not less than seven years.
 
@@ -2493,7 +2493,7 @@ An employer’s injury prevention program shall be deemed to be operative for th
 
 ### [6430.](../../../../src/law/us-ca/LAB/6430.xml "LAB6430.19996159") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6430.)
 
-<a id="sec-6430-a"></a>(a) Any employer who fails to correct a violation of any occupational safety or health standard, order, or special order, or Section 25910 of the Health and Safety Code, within the period permitted for its correction shall be assessed a civil penalty of not more than fifteen thousand dollars (\$15,000) for each day during which the failure or violation continues.
+<a id="sec-6430-a"></a>(a) Any employer who fails to correct a violation of any occupational safety or health standard, order, or special order, or [Section 25910][HSC 25910] of the Health and Safety Code, within the period permitted for its correction shall be assessed a civil penalty of not more than fifteen thousand dollars (\$15,000) for each day during which the failure or violation continues.
 
 <a id="sec-6430-b"></a>(b) Notwithstanding subdivision (a), for any employer who submits a signed statement affirming compliance with the abatement terms pursuant to [Section 6320][LAB 6320], and is found upon a reinspection not to have abated the violation, any adjustment to the civil penalty based on abatement shall be rescinded and the additional civil penalty assessed for failure to abate shall not be adjusted for good faith of the employer or history of previous violations as provided in paragraphs (3) and (4) of [subdivision (c) of Section 6319][LAB 6319(c)].
 
@@ -2507,7 +2507,7 @@ An employer’s injury prevention program shall be deemed to be operative for th
 
 <a id="sec-6431-a"></a>(a) Any employer who violates any of the posting or recordkeeping requirements as prescribed by regulations adopted pursuant to Sections 6408 and 6410, or who fails to post any notice required by [Section 3550][LAB 3550] or 6318, shall be assessed a civil penalty of up to twelve thousand four hundred seventy-one dollars (\$12,471) for each violation.
 
-<a id="sec-6431-b"></a>(b) Commencing on January 1, 2018, and each January 1 thereafter, the maximum penalty amount specified in this section shall be increased based on the percentage increase in the Consumer Price Index for All Urban Consumers (CPI-U), not seasonally adjusted, for the month of October immediately preceding the date of the adjustment, as compared to the prior year’s October CPI-U. Any regulation issued pursuant to this section increasing maximum penalty amounts based on the annual increase in the CPI-U shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), except that the regulation shall be filed with the Office of Administrative Law for publication in the California Code of Regulations. Any penalty shall be calculated using the penalty amounts in effect during the calendar year in which the citation was issued.
+<a id="sec-6431-b"></a>(b) Commencing on January 1, 2018, and each January 1 thereafter, the maximum penalty amount specified in this section shall be increased based on the percentage increase in the Consumer Price Index for All Urban Consumers (CPI-U), not seasonally adjusted, for the month of October immediately preceding the date of the adjustment, as compared to the prior year’s October CPI-U. Any regulation issued pursuant to this section increasing maximum penalty amounts based on the annual increase in the CPI-U shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), except that the regulation shall be filed with the Office of Administrative Law for publication in the California Code of Regulations. Any penalty shall be calculated using the penalty amounts in effect during the calendar year in which the citation was issued.
 
 <p class="history">Amended by Stats. 2022, Ch. 485, Sec. 3.   (AB 2068)   Effective January 1, 2023.</p>
 
@@ -2541,7 +2541,7 @@ An employer’s injury prevention program shall be deemed to be operative for th
 
 <a id="sec-6432-b-1-E-iv"></a>(iv) Any other information that the employer wishes to provide.
 
-<a id="sec-6432-b-2"></a>(2) The division shall satisfy its requirement to determine and consider the facts specified in paragraph (1) if, not less than 15 days prior to issuing a citation for a serious violation, the division delivers to the employer a standardized form containing the alleged violation descriptions (“AVD”) it intends to cite as serious and clearly soliciting the information specified in this subdivision. The director shall prescribe the form for the alleged violation descriptions and solicitation of information. Any forms issued pursuant to this section shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code).
+<a id="sec-6432-b-2"></a>(2) The division shall satisfy its requirement to determine and consider the facts specified in paragraph (1) if, not less than 15 days prior to issuing a citation for a serious violation, the division delivers to the employer a standardized form containing the alleged violation descriptions (“AVD”) it intends to cite as serious and clearly soliciting the information specified in this subdivision. The director shall prescribe the form for the alleged violation descriptions and solicitation of information. Any forms issued pursuant to this section shall be exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code).
 
 <a id="sec-6432-c"></a>(c) If the division establishes a presumption pursuant to subdivision (a) that a violation is serious, the employer may rebut the presumption and establish that a violation is not serious by demonstrating that the employer did not know and could not, with the exercise of reasonable diligence, have known of the presence of the violation. The employer may accomplish this by demonstrating both of the following:
 
@@ -2669,7 +2669,7 @@ The division is authorized to grant a temporary variance from any standard or po
 
 ### [6454.](../../../../src/law/us-ca/LAB/6454.xml "LAB6454.1983142116") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6454.)
 
-The division may, in accordance with Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code, make such rules and regulations as are reasonably necessary to carry out the provisions of this chapter and to establish rules and regulations relating to the granting or denial of temporary variances.
+The division may, in accordance with Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code, make such rules and regulations as are reasonably necessary to carry out the provisions of this chapter and to establish rules and regulations relating to the granting or denial of temporary variances.
 
 <p class="history">Amended by Stats. 1983, Ch. 142, Sec. 116.</p>
 
@@ -2747,7 +2747,7 @@ An application for registration shall contain such information and attachments, 
 
 <a id="sec-6501.5-a"></a>(a) Every employer shall meet each of the following criteria:
 
-<a id="sec-6501.5-a-1"></a>(1) If the employer is a contractor, the contractor shall be certified pursuant to Section 7058.5 of the Business and Professions Code.
+<a id="sec-6501.5-a-1"></a>(1) If the employer is a contractor, the contractor shall be certified pursuant to [Section 7058.5][BPC 7058.5] of the Business and Professions Code.
 
 <a id="sec-6501.5-a-2"></a>(2) Provide health insurance coverage to cover the entire cost of medical examinations and monitoring required by law and be insured for workers’ compensation, or provide a five hundred dollar (\$500) trust account for each employee engaged in asbestos-related work. The health insurance coverage may be provided through a union, association, or employer.
 
@@ -2991,7 +2991,7 @@ If an employer notifies the appeals board that they intend to contest a citation
 
 <a id="sec-6603-a"></a>(a) The rules of practice and procedure adopted by the appeals board shall be consistent with Article 8 (commencing with Section 11435.05) of Chapter 4.5 of Part 1 of Division 3 of Title 2 of, and Sections 11507, 11507.6, 11507.7, 11513, 11514, 11515, and 11516 of, the Government Code, and shall provide affected employees or representatives of affected employees an opportunity to participate as parties to a hearing under Section 6602.
 
-<a id="sec-6603-b"></a>(b) The superior courts shall have jurisdiction over contempt proceedings, as provided in Article 12 (commencing with Section 11455.10) of Chapter 4.5 of Part 1 of Division 3 of Title 2 of the Government Code.
+<a id="sec-6603-b"></a>(b) The superior courts shall have jurisdiction over contempt proceedings, as provided in Article 12 (commencing with [Section 11455.10][GOV 11455.10]) of Chapter 4.5 of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <p class="history">Amended by Stats. 1995, Ch. 938, Sec. 78.5.   Effective January 1, 1996.   Operative July 1, 1997, by Sec. 98 of Ch. 938.</p>
 
@@ -3019,7 +3019,7 @@ The appeals board may appoint one or more hearing officers in any proceeding, as
 
 ### [6606.](../../../../src/law/us-ca/LAB/6606.xml "LAB6606.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6606.)
 
-Any party to the proceeding may object to the reference of the proceeding to a particular hearing officer upon any one or more of the grounds specified in Section 641 of the Code of Civil Procedure and such objection shall be heard and disposed of by the appeals board. Affidavits may be read and witnesses examined as to such objections.
+Any party to the proceeding may object to the reference of the proceeding to a particular hearing officer upon any one or more of the grounds specified in [Section 641][CCP 641] of the Code of Civil Procedure and such objection shall be heard and disposed of by the appeals board. Affidavits may be read and witnesses examined as to such objections.
 
 <p class="history">Added by Stats. 1973, Ch. 993.</p>
 
@@ -3051,7 +3051,7 @@ Within 30 days after the filing of the findings, decision, or order, the appeals
 
 ### [6610.](../../../../src/law/us-ca/LAB/6610.xml "LAB6610.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6610.)
 
-Any notice, order, or decision required by this part to be served upon any person either before, during, or after the institution of any proceeding before the appeals board, shall be served in the manner provided by Chapter 5 (commencing with Section 1010) of Title 14 of Part 2 of the Code of Civil Procedure, unless otherwise directed by the appeals board. In the latter event the document shall be served in accordance with the order or direction of the appeals board. The appeals board may, in the cases mentioned in the Code of Civil Procedure, order service to be made by publication of notice of time and place of hearing. Where service is ordered to be made by publication the date of the hearing shall be fixed at more than 30 days from the date of filing the application.
+Any notice, order, or decision required by this part to be served upon any person either before, during, or after the institution of any proceeding before the appeals board, shall be served in the manner provided by Chapter 5 (commencing with [Section 1010][CCP 1010]) of Title 14 of Part 2 of the Code of Civil Procedure, unless otherwise directed by the appeals board. In the latter event the document shall be served in accordance with the order or direction of the appeals board. The appeals board may, in the cases mentioned in the Code of Civil Procedure, order service to be made by publication of notice of time and place of hearing. Where service is ordered to be made by publication the date of the hearing shall be fixed at more than 30 days from the date of filing the application.
 
 <p class="history">Added by Stats. 1973, Ch. 993.</p>
 
@@ -3077,7 +3077,7 @@ No informality in any proceeding or in the manner of taking testimony shall inva
 
 ### [6613.](../../../../src/law/us-ca/LAB/6613.xml "LAB6613.200418248") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6613.)
 
-The appeals board, a hearing officer, or any party to the action or proceeding, may, in any investigation or hearing before the appeals board, cause the deposition of witnesses residing within or without the state to be taken in the manner prescribed by law for like depositions in civil actions in the superior courts of this state under Title 4 (commencing with Section 2016.010) of Part 4 of the Code of Civil Procedure. To that end the attendance of witnesses and the production of records may be required. Depositions may be taken outside the state before any officer authorized to administer oaths. The appeals board or a hearing officer in any proceeding before the appeals board may cause evidence to be taken in other jurisdictions before the agency authorized to hear similar matters in such other jurisdictions.
+The appeals board, a hearing officer, or any party to the action or proceeding, may, in any investigation or hearing before the appeals board, cause the deposition of witnesses residing within or without the state to be taken in the manner prescribed by law for like depositions in civil actions in the superior courts of this state under Title 4 (commencing with [Section 2016.010][CCP 2016.010]) of Part 4 of the Code of Civil Procedure. To that end the attendance of witnesses and the production of records may be required. Depositions may be taken outside the state before any officer authorized to administer oaths. The appeals board or a hearing officer in any proceeding before the appeals board may cause evidence to be taken in other jurisdictions before the agency authorized to hear similar matters in such other jurisdictions.
 
 <p class="history">Amended by Stats. 2004, Ch. 182, Sec. 48.   Effective January 1, 2005.   Operative July 1, 2005, by Sec. 64 of Ch. 182.</p>
 
@@ -3285,9 +3285,9 @@ The filing of a petition for, or the pendency of, a writ of mandate shall not of
 
 <a id="sec-6650-c"></a>(c) The clerk, immediately upon the filing of a notice of civil penalty by the department pursuant to subdivision (a) or (b), shall enter judgment for the state against the person assessed the civil penalty in the amount of the penalty, plus interest due for each day from the date of issuance of the notice of civil penalty that the penalty remains unpaid.
 
-<a id="sec-6650-d"></a>(d) The department shall serve the notice of entry of judgment provided by Section 664.5 of the Code of Civil Procedure on the employer.
+<a id="sec-6650-d"></a>(d) The department shall serve the notice of entry of judgment provided by [Section 664.5][CCP 664.5] of the Code of Civil Procedure on the employer.
 
-<a id="sec-6650-e"></a>(e) A judgment entered pursuant to this section shall bear the same rate of interest, have the same effect as other judgments, and be given the same preference allowed by law on other judgments rendered for claims for taxes pursuant to Section 7170 of the Government Code.
+<a id="sec-6650-e"></a>(e) A judgment entered pursuant to this section shall bear the same rate of interest, have the same effect as other judgments, and be given the same preference allowed by law on other judgments rendered for claims for taxes pursuant to [Section 7170][GOV 7170] of the Government Code.
 
 <a id="sec-6650-f"></a>(f) No fees shall be charged by the clerk of any court for the performance of any official service required by this chapter.
 
@@ -3297,7 +3297,7 @@ The filing of a petition for, or the pendency of, a writ of mandate shall not of
 
 ### [6651.](../../../../src/law/us-ca/LAB/6651.xml "LAB6651.19939982") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6651.)
 
-<a id="sec-6651-a"></a>(a) Notwithstanding Section 340 of the Code of Civil Procedure, an action to collect any civil penalty, fee, or penalty fee under this division shall be commenced within three years from the date the penalty or fee became final.
+<a id="sec-6651-a"></a>(a) Notwithstanding [Section 340][CCP 340] of the Code of Civil Procedure, an action to collect any civil penalty, fee, or penalty fee under this division shall be commenced within three years from the date the penalty or fee became final.
 
 <a id="sec-6651-b"></a>(b) The amendments made to this section by the act adding this subdivision shall only apply to penalty assessments or fees for which the three-year period prescribed in this section for the commencement of an action to collect a civil penalty or fee has not expired on the effective date of the act adding this subdivision.
 
@@ -3393,7 +3393,7 @@ Regulations of the department requiring the shoring, bracing, or sloping of exca
 
 ### [6706.](../../../../src/law/us-ca/LAB/6706.xml "LAB6706.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=6706.)
 
-For the purposes of [subdivision (a) of Section 6500][LAB 6500(a)], only one permit shall be required for a project involving several trenches or excavations. The provisions of [Section 6500][LAB 6500] shall not apply to the construction of trenches or excavations for the purpose of performing emergency repair work to underground facilities, or the construction of swimming pools, or the construction of “graves” as defined in Section 7014 of the Health and Safety Code or to the construction or final use of excavations or trenches where the construction or final use does not require a person to descend into the excavations or trenches.
+For the purposes of [subdivision (a) of Section 6500][LAB 6500(a)], only one permit shall be required for a project involving several trenches or excavations. The provisions of [Section 6500][LAB 6500] shall not apply to the construction of trenches or excavations for the purpose of performing emergency repair work to underground facilities, or the construction of swimming pools, or the construction of “graves” as defined in [Section 7014][HSC 7014] of the Health and Safety Code or to the construction or final use of excavations or trenches where the construction or final use does not require a person to descend into the excavations or trenches.
 
 <p class="history">Added by Stats. 1973, Ch. 993.</p>
 
@@ -3455,7 +3455,7 @@ Every contractor on a construction project, including but not limited to any pub
 
 <a id="sec-6710-b"></a>(b) For the purposes of this section, “explosives” shall include, but not be limited to, class A and B explosives, blasting caps, detonating cord, and charges or projectiles used in the control of avalanches. For the purposes of this section, “explosives” shall not include small arms ammunition or class C explosives such as explosive powerpacks in the form of explosive cartridges or explosive-charged construction devices, explosive rivets, bolts, and charges for driving pins and studs, and cartridges for explosive-actuated power devices.
 
-<a id="sec-6710-c"></a>(c) This section shall not apply to persons, firms, or corporations licensed pursuant to Part 2 (commencing with Section 12500) of Division 11 of the Health and Safety Code.
+<a id="sec-6710-c"></a>(c) This section shall not apply to persons, firms, or corporations licensed pursuant to Part 2 (commencing with [Section 12500][HSC 12500]) of Division 11 of the Health and Safety Code.
 
 <p class="history">Amended by Stats. 1985, Ch. 958, Sec. 1.</p>
 
@@ -3477,7 +3477,7 @@ Every contractor on a construction project, including but not limited to any pub
 
 <a id="sec-6712-a-1"></a>(1) The standard shall be at least as effective as the federal field sanitation standard contained in Section 1928.110 of Title 29 of the Code of Federal Regulations.
 
-<a id="sec-6712-a-2"></a>(2) The standard shall be at least as effective as California field sanitation requirements in effect as of July 1, 1990, pursuant to Article 4 (commencing with Section 113310) of Chapter 11 of Part 6 of Division 104 of the Health and Safety Code, Article 1 (commencing with Section 118375) of Chapter 1 of Part 15 of Division 104 of the Health and Safety Code, and [Section 2441][LAB 2441] of this code.
+<a id="sec-6712-a-2"></a>(2) The standard shall be at least as effective as California field sanitation requirements in effect as of July 1, 1990, pursuant to Article 4 (commencing with [Section 113310][HSC 113310]) of Chapter 11 of Part 6 of Division 104 of the Health and Safety Code, Article 1 (commencing with [Section 118375][HSC 118375]) of Chapter 1 of Part 15 of Division 104 of the Health and Safety Code, and [Section 2441][LAB 2441] of this code.
 
 <a id="sec-6712-a-3"></a>(3) The standard shall apply to all agricultural places of employment.
 
@@ -3487,7 +3487,7 @@ Every contractor on a construction project, including but not limited to any pub
 
 <a id="sec-6712-c"></a><a id="sec-6712-c-1"></a>(c) (1) Past violations by a fixed-site or nonfixed-site employer, occurring anywhere in the state within the previous five years, of one or more field sanitation regulations established pursuant to this section, or of Section 1928.110 of Title 29 of the Code of Federal Regulations, shall be considered for purposes of establishing whether a current violation is a repeat violation under Section 6429.
 
-<a id="sec-6712-c-2"></a>(2) Past violations by a fixed-site or nonfixed-site employer, occurring anywhere in the state within the previous five years, of one or more field sanitation regulations established pursuant to this section, Article 4 (commencing with Section 113310) of Chapter 11 of Part 6 of Division 104 of the Health and Safety Code, Article 1 (commencing with Section 118375) of Part 15 of Division 104 of the Health and Safety Code, or [Section 2441][LAB 2441] of this code, or of Section 1928.110 of Title 29 of the Code of Federal Regulations, shall constitute evidence of willfulness for purposes of Section 6429.
+<a id="sec-6712-c-2"></a>(2) Past violations by a fixed-site or nonfixed-site employer, occurring anywhere in the state within the previous five years, of one or more field sanitation regulations established pursuant to this section, Article 4 (commencing with [Section 113310][HSC 113310]) of Chapter 11 of Part 6 of Division 104 of the Health and Safety Code, Article 1 (commencing with [Section 118375][HSC 118375]) of Part 15 of Division 104 of the Health and Safety Code, or [Section 2441][LAB 2441] of this code, or of Section 1928.110 of Title 29 of the Code of Federal Regulations, shall constitute evidence of willfulness for purposes of Section 6429.
 
 <a id="sec-6712-d"></a><a id="sec-6712-d-1"></a>(d) (1) Notwithstanding Sections 6317 and 6434, any employer who fails to provide the facilities required by the field sanitation standard shall be assessed a civil penalty under the appropriate provisions of Sections 6427 to 6430, inclusive, except that in no case shall the penalty be less than seven hundred fifty dollars (\$750) for each violation.
 
@@ -3495,7 +3495,7 @@ Every contractor on a construction project, including but not limited to any pub
 
 <a id="sec-6712-d-3"></a>(3) An employer cited pursuant to paragraph (1) of this subdivision shall be required to annually complete a field sanitation compliance form which shall list the estimated peak number of employees, the toilets, washing, and drinking water facilities to be provided by the employer, any rental and maintenance agreements, and any other information considered relevant by the division for a period of five years following the citation. The employer shall be required to annually submit the completed form, subscribed under penalty of perjury, to the division, or to an agency designated by the division.
 
-<a id="sec-6712-e"></a>(e) The division shall notify the State Department of Health Services and the appropriate local health officers whenever a violation of the standard adopted pursuant to this section may result in the adulteration of food with harmful bacteria or other deleterious substances within the meaning of Article 5 (commencing with Section 110545) of Chapter 5 of Part 5 of Division 104 of the Health and Safety Code.
+<a id="sec-6712-e"></a>(e) The division shall notify the State Department of Health Services and the appropriate local health officers whenever a violation of the standard adopted pursuant to this section may result in the adulteration of food with harmful bacteria or other deleterious substances within the meaning of Article 5 (commencing with [Section 110545][HSC 110545]) of Chapter 5 of Part 5 of Division 104 of the Health and Safety Code.
 
 <a id="sec-6712-f"></a>(f) Pending final adoption and approval of the standard required by subdivision (a), the division may enforce the field sanitation standards prescribed by Section 1928.110 of Title 29 of the Code of Federal Regulations, except subdivision (a) of Section 1928.110, in the same manner as other standards contained in this division.
 
@@ -3515,7 +3515,7 @@ Every contractor on a construction project, including but not limited to any pub
 
 <a id="sec-6713-c-1"></a>(1) “Smoke damage” means exposure of residential property or its contents including structural elements, building systems, contents, and indoor environment, but excluding exterior elements such as vegetation and soil, to wildfire smoke, ash, soot, char, combustion byproducts, and the chemicals and contaminants contained within the wildfire smoke. Wildfire smoke damage does not include smoke, soot, ash, char, fumes, or particulate matter resulting from agricultural, industrial, or commercial operations or routine residential activities unrelated to a covered wildfire.
 
-<a id="sec-6713-c-2"></a>(2) “Wildfire” means a wildland-urban interface fire, an urban conflagration, or a forest fire as defined in Section 4103 of the Public Resources Code.
+<a id="sec-6713-c-2"></a>(2) “Wildfire” means a wildland-urban interface fire, an urban conflagration, or a forest fire as defined in [Section 4103][PRC 4103] of the Public Resources Code.
 
 <p class="history">Added by Stats. 2026, Ch. 240, Sec. 8.   (AB 1795)   Effective January 1, 2027.</p>
 
@@ -3551,7 +3551,7 @@ For the purposes of this division, “lead-related construction work” means an
 
 <a id="sec-6717-a-7"></a>(7) Recordkeeping.
 
-<a id="sec-6717-a-8"></a>(8) Training of employees engaged in lead-related construction work and their supervisors, that shall consist of current certification as required by regulations adopted under subdivision (c) of Section 105250 of the Health and Safety Code and include training with respect to at least the following:
+<a id="sec-6717-a-8"></a>(8) Training of employees engaged in lead-related construction work and their supervisors, that shall consist of current certification as required by regulations adopted under [subdivision (c) of Section 105250][HSC 105250(c)] of the Health and Safety Code and include training with respect to at least the following:
 
 <a id="sec-6717-a-8-A"></a>(A) Health effects of lead exposure, including symptoms of overexposure.
 
@@ -3641,7 +3641,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 <a id="sec-6722-a-2"></a>(2) The standards board shall consider adopting revised standards for the standards described in paragraph (1) on or before December 31, 2025.
 
-<a id="sec-6722-b"></a>(b) A construction jobsite described in paragraph (1) of subdivision (a) shall not be subject to the requirements set forth in Section 118600 of the Health and Safety Code.
+<a id="sec-6722-b"></a>(b) A construction jobsite described in paragraph (1) of subdivision (a) shall not be subject to the requirements set forth in [Section 118600][HSC 118600] of the Health and Safety Code.
 
 <p class="history">Added by Stats. 2023, Ch. 529, Sec. 3.   (AB 521)   Effective January 1, 2024.</p>
 
@@ -3655,7 +3655,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 <a id="sec-6723-c"></a>(c) The standards board shall consider for adoption revised standards for the standards described in this section on or before December 1, 2028.
 
-<a id="sec-6723-d"></a><a id="sec-6723-d-1"></a>(d) (1) An individual who administers naloxone hydrochloride or another opioid antagonist approved by the United States Food and Drug Administration to reverse opioid overdose in a suspected opioid overdose emergency shall not be liable for civil damages as provided in Section 1799.113 of the Health and Safety Code if the conditions in that section are met.
+<a id="sec-6723-d"></a><a id="sec-6723-d-1"></a>(d) (1) An individual who administers naloxone hydrochloride or another opioid antagonist approved by the United States Food and Drug Administration to reverse opioid overdose in a suspected opioid overdose emergency shall not be liable for civil damages as provided in [Section 1799.113][HSC 1799.113] of the Health and Safety Code if the conditions in that section are met.
 
 <a id="sec-6723-d-2"></a>(2) In accordance with paragraph (1), an individual who is licensed as part of a local emergency medical services agency shall not be held responsible for administering nasal naloxone hydrochloride or another opioid antagonist approved by the United States Food and Drug Administration to reverse opioid overdose, regardless of whether the individual was certified for that activity, unless the individual was acting as a paid first responder at the time of the action.
 
@@ -3699,7 +3699,7 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 <a id="sec-6725-d-3"></a>(3) For each investigation, a description of the division’s response, including, but not limited to, whether the response involved an onsite inspection of the facility, a virtual or remote inspection, a letter to the employer, or any other type of action by the division.
 
-<a id="sec-6725-e"></a>(e) This section shall remain in effect until the state of emergency has been terminated by proclamation of the Governor or by concurrent resolution of the Legislature declaring it at an end, pursuant to Section 8629 of the Government Code, and as of that date is repealed.
+<a id="sec-6725-e"></a>(e) This section shall remain in effect until the state of emergency has been terminated by proclamation of the Governor or by concurrent resolution of the Legislature declaring it at an end, pursuant to [Section 8629][GOV 8629] of the Government Code, and as of that date is repealed.
 
 <p class="history">Added by Stats. 2020, Ch. 212, Sec. 2.   (AB 2043)   Effective September 28, 2020.   Conditionally repealed by its own provisions.</p>
 
@@ -3755,12 +3755,62 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 
 <a id="sec-6726-f"></a>(f) The division may develop the standard described in subdivision (b) in consultation with lifeguards, park rangers, trade and labor unions, cities, counties, private and public sector employers, air districts, local environmental and public health agencies, universities and academic institutions, the Department of Parks and Recreation, the State Air Resources Board, the State Water Resources Control Board, regional water quality control boards, and the Office of Environmental Health Hazard Assessment.
 
-<a id="sec-6726-g"></a>(g) The standards board may adopt emergency regulations to implement this section. Any emergency regulation adopted pursuant to this section shall be adopted in accordance with the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), and, for purposes of that chapter, including Section 11349.6 of the Government Code, the adoption of the regulation is an emergency and shall be considered by the Office of Administrative Law as necessary for the immediate preservation of public peace, health, safety, or general welfare.
+<a id="sec-6726-g"></a>(g) The standards board may adopt emergency regulations to implement this section. Any emergency regulation adopted pursuant to this section shall be adopted in accordance with the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), and, for purposes of that chapter, including [Section 11349.6][GOV 11349.6] of the Government Code, the adoption of the regulation is an emergency and shall be considered by the Office of Administrative Law as necessary for the immediate preservation of public peace, health, safety, or general welfare.
 
 <p class="history">Added by Stats. 2026, Ch. 672, Sec. 2.   (SB 1046)   Effective January 1, 2027.</p>
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 22950.5(c)]: ../../BPC/division-8.5/README.md#sec-22950.5-c
+[BPC 22950.5(d)]: ../../BPC/division-8.5/README.md#sec-22950.5-d
+[BPC 500]: ../../BPC/division-2/chapter-1.md#sec-500
+[BPC 7000]: ../../BPC/division-3/chapter-9.md#sec-7000
+[BPC 7058.5]: ../../BPC/division-3/chapter-9.md#sec-7058.5
+[BPC 7109.5]: ../../BPC/division-3/chapter-9.md#sec-7109.5
+[CCP 1010]: ../../CCP/part-2/title-14.md#sec-1010
+[CCP 1822.50]: ../../CCP/part-3/title-13.md#sec-1822.50
+[CCP 2016.010]: ../../CCP/part-4/title-4.md#sec-2016.010
+[CCP 340]: ../../CCP/part-2/title-2.md#sec-340
+[CCP 641]: ../../CCP/part-2/title-8.md#sec-641
+[CCP 664.5]: ../../CCP/part-2/title-8.md#sec-664.5
+[CIV 56.05(j)]: ../../CIV/division-1/part-2.6.md#sec-56.05-j
+[FAC 12981]: ../../FAC/division-7/chapter-2.md#sec-12981
+[FAC 14004.5]: ../../FAC/division-7/chapter-3.md#sec-14004.5
+[FGC 17]: ../../FGC/division-0.5/chapter-1.md#sec-17
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
+[GOV 11349.6]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11349.6
+[GOV 11455.10]: ../../GOV/title-2/division-3/part-1/chapter-4.5.md#sec-11455.10
+[GOV 7170]: ../../GOV/title-1/division-7/chapter-14.md#sec-7170
+[GOV 7920.000]: ../../GOV/title-1/division-10.md#sec-7920.000
+[GOV 7924.510(f)]: ../../GOV/title-1/division-10.md#sec-7924.510-f
+[GOV 8629]: ../../GOV/title-2/division-1/chapter-7.md#sec-8629
+[GOV 9795]: ../../GOV/title-2/division-2.md#sec-9795
+[HSC 105250(c)]: ../../HSC/division-103/part-5.md#sec-105250-c
+[HSC 108952(f)]: ../../HSC/division-104/part-3.md#sec-108952-f
+[HSC 108954.5(c)]: ../../HSC/division-104/part-3.md#sec-108954.5-c
+[HSC 109900]: ../../HSC/division-104/part-5.md#sec-109900
+[HSC 110545]: ../../HSC/division-104/part-5.md#sec-110545
+[HSC 113310]: ../../HSC/division-104/part-6.md#sec-113310
+[HSC 118375]: ../../HSC/division-104/part-15.md#sec-118375
+[HSC 118600]: ../../HSC/division-104/part-15.md#sec-118600
+[HSC 1204(b)(2)]: ../../HSC/division-2/chapter-1.md#sec-1204-b-2
+[HSC 1206]: ../../HSC/division-2/chapter-1.md#sec-1206
+[HSC 1250]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250
+[HSC 1250(a)]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250-a
+[HSC 1250(c)]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250-c
+[HSC 12500]: ../../HSC/division-11/part-2.md#sec-12500
+[HSC 130076(d)]: ../../HSC/division-107/part-7.md#sec-130076-d
+[HSC 131021]: ../../HSC/division-112-from-131000/part-1.md#sec-131021
+[HSC 131021(c)]: ../../HSC/division-112-from-131000/part-1.md#sec-131021-c
+[HSC 1418]: ../../HSC/division-2/chapter-2.4.md#sec-1418
+[HSC 1596.78(a)]: ../../HSC/division-2/chapter-3.4.md#sec-1596.78-a
+[HSC 1596.792]: ../../HSC/division-2/chapter-3.4.md#sec-1596.792
+[HSC 1596.795]: ../../HSC/division-2/chapter-3.4.md#sec-1596.795
+[HSC 1799.113]: ../../HSC/division-2.5/chapter-9.md#sec-1799.113
+[HSC 25910]: ../../HSC/division-20/chapter-10.3.md#sec-25910
+[HSC 7014]: ../../HSC/division-7/part-1.md#sec-7014
+[INS 11750.1]: ../../INS/division-2/part-3.md#sec-11750.1
+[INS 11759.1]: ../../INS/division-2/part-3.md#sec-11759.1
 [LAB 132a]: ../division-1/chapter-5.md#sec-132a
 [LAB 140]: ../division-1/chapter-6.md#sec-140
 [LAB 142.3]: ../division-1/chapter-6.md#sec-142.3
@@ -3855,3 +3905,12 @@ By January 1, 2019, the division shall propose to the standards board for the bo
 [LAB 7990]: part-9.md#sec-7990
 [LAB 9030]: part-10.md#sec-9030
 [LAB 98.7]: ../division-1/chapter-4.md#sec-98.7
+[PCC 20101]: ../../PCC/division-2/part-3/chapter-1.md#sec-20101
+[PEN 1170(h)]: ../../PEN/part-2/title-7.md#sec-1170-h
+[PEN 192]: ../../PEN/part-1/title-8.md#sec-192
+[PEN 409.5]: ../../PEN/part-1/title-11.md#sec-409.5
+[PEN 409.5(d)]: ../../PEN/part-1/title-11.md#sec-409.5-d
+[PEN 7]: ../../PEN/preliminary-provisions/README.md#sec-7
+[PRC 4103]: ../../PRC/division-4/part-2.md#sec-4103
+[VEH 410]: ../../VEH/division-1/README.md#sec-410
+[VEH 655]: ../../VEH/division-1/README.md#sec-655

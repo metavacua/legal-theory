@@ -1,0 +1,65 @@
+---
+code: FAM
+source: ../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../README.md) > [Family Code](../README.md) > [DIVISION 2](README.md) > PART 6
+
+# PART 6. ENFORCEMENT OF JUDGMENTS AND ORDERS \[290. - 292.\]
+
+<p class="history">Part 6 enacted by Stats. 1992, Ch. 162, Sec. 10.</p>
+
+<a id="sec-290"></a>
+
+## [290.](../../../../src/law/us-ca/FAM/290.xml "FAM290.2006862") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=290.)
+
+A judgment or order made or entered pursuant to this code may be enforced by the court by execution, the appointment of a receiver, or contempt, or by any other order as the court in its discretion determines from time to time to be necessary.
+
+<p class="history">Amended by Stats. 2006, Ch. 86, Sec. 2.   Effective January 1, 2007.</p>
+
+<a id="sec-291"></a>
+
+## [291.](../../../../src/law/us-ca/FAM/291.xml "FAM291.200713087") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=291.)
+
+<a id="sec-291-a"></a>(a) A money judgment or judgment for possession or sale of property that is made or entered under this code, including a judgment for child, family, or spousal support, is enforceable until paid in full or otherwise satisfied.
+
+<a id="sec-291-b"></a>(b) A judgment described in this section is exempt from any requirement that a judgment be renewed. Failure to renew a judgment described in this section has no effect on the enforceability of the judgment.
+
+<a id="sec-291-c"></a>(c) A judgment described in this section may be renewed pursuant to Article 2 (commencing with [Section 683.110][CCP 683.110]) of Chapter 3 of Division 1 of Title 9 of Part 2 of the Code of Civil Procedure. An application for renewal of a judgment described in this section, whether or not payable in installments, may be filed:
+
+<a id="sec-291-c-1"></a>(1) If the judgment has not previously been renewed as to past due amounts, at any time.
+
+<a id="sec-291-c-2"></a>(2) If the judgment has previously been renewed, the amount of the judgment as previously renewed and any past due amount that became due and payable after the previous renewal may be renewed at any time after a period of at least five years has elapsed from the time the judgment was previously renewed.
+
+<a id="sec-291-d"></a>(d) In an action to enforce a judgment for child, family, or spousal support, the defendant may raise, and the court may consider, the defense of laches only with respect to any portion of the judgment that is owed to the state.
+
+<a id="sec-291-e"></a>(e) Nothing in this section supersedes the law governing enforcement of a judgment after the death of the judgment creditor or judgment debtor.
+
+<a id="sec-291-f"></a>(f) On or before January 1, 2008, the Judicial Council shall develop self-help materials that include: (1) a description of the remedies available for enforcement of a judgment under this code, and (2) practical advice on how to avoid disputes relating to the enforcement of a support obligation. The self-help materials shall be made available to the public through the Judicial Council self-help Internet Web site.
+
+<a id="sec-291-g"></a>(g) As used in this section, “judgment” includes an order.
+
+<p class="history">Amended by Stats. 2007, Ch. 130, Sec. 87.   Effective January 1, 2008.</p>
+
+<a id="sec-292"></a>
+
+## [292.](../../../../src/law/us-ca/FAM/292.xml "FAM292.19959042") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=292.)
+
+<a id="sec-292-a"></a>(a) The Judicial Council shall modify the title of its existing form, “Order to Show Cause and Declaration for Contempt (Family Law),” to “Order to Show Cause and Affidavit for Contempt (Family Law).”
+
+<a id="sec-292-b"></a>(b) The Judicial Council shall prescribe a form entitled “Affidavit of Facts Constituting Contempt” that a party seeking to enforce a judgment or order made or entered pursuant to this code by contempt may use as an attachment to the Judicial Council form entitled “Order to Show Cause and Affidavit for Contempt (Family Law).” The form shall provide in the simplest language possible:
+
+<a id="sec-292-b-1"></a>(1) The basic information needed to sustain a cause of action for contempt, including, but not limited to, the elements of a cause of action for contempt.
+
+<a id="sec-292-b-2"></a>(2) Instructions on how to prepare and submit the Order to Show Cause and Affidavit for Contempt (Family Law) and the Affidavit of Facts Constituting Contempt.
+
+<a id="sec-292-b-3"></a>(3) Lines for the date and a signature made under penalty of perjury.
+
+<a id="sec-292-c"></a>(c) [Section 1211.5][CCP 1211.5] of the Code of Civil Procedure shall apply to the Order to Show Cause and Affidavit for Contempt (Family Law) and the Affidavit of Facts Constituting Contempt.
+
+<p class="history">Added by Stats. 1995, Ch. 904, Sec. 2.   Effective January 1, 1996.</p>
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
+
+[CCP 1211.5]: ../../CCP/part-3/title-5.md#sec-1211.5
+[CCP 683.110]: ../../CCP/part-2/title-9.md#sec-683.110

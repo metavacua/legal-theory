@@ -1,0 +1,77 @@
+---
+code: CONS
+source: ../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../README.md) > [California Constitution](../README.md) > ARTICLE VIII
+
+# ARTICLE VIII \[Retirement and Personal Savings Protection Act of 2026\] \[SECTION 1. - SEC. 4.\]
+
+<p class="history">Article 8 added Nov. 3, 2026, by initiative Proposition 42.</p>
+
+<a id="sec-VIII-1"></a>
+
+## [SECTION 1.](../../../../src/law/us-ca/CONS/VIII-1.xml "CONSSECTION 1.2026.VIII")
+
+Prohibition on Taxing Retirement Holdings, Individually Owned Assets, and Other Forms of Personal Savings
+
+<a id="sec-VIII-1-a"></a>(a) No state law and no provision of this Constitution enacted on or after January 1, 2026, may enact, create, impose, or authorize collection of a tax on the ownership or control of retirement holdings, individually owned assets, and other forms of personal savings, whether held directly or indirectly.
+
+<a id="sec-VIII-1-b"></a>(b) Nothing in this section shall alter or limit the imposition or collection of any tax that was in effect, imposed, and first collected on or before December 31, 2025.
+
+<a id="sec-VIII-1-c"></a>(c) Nothing in this section shall alter or affect the taxation of real property as provided in other provisions of this Constitution.
+
+<p class="history">Article 8 added Nov. 3, 2026, by initiative Proposition 42.   Approved at the Nov. 3, 2026, election.</p>
+
+<a id="sec-VIII-2"></a>
+
+## [SEC. 2.](../../../../src/law/us-ca/CONS/VIII-2.xml "CONSSEC. 2.2026.VIII")
+
+Prohibition on Retroactive Taxes
+
+<a id="sec-VIII-2-a"></a><a id="sec-VIII-2-a-1"></a>(a) (1) No state law and no provision of this Constitution enacted on or after January 1, 2026, may enact, create, impose, or authorize collection of a tax that operates retroactively to result in tax liability based on conduct, activities, or a status that occurred or was present prior to the effective date of the state law or constitutional provision.
+
+<a id="sec-VIII-2-a-2"></a>(2) This subdivision also applies to a tax that is imposed on a taxpayer based upon their residency status on a date prior to the effective date of the tax.
+
+<a id="sec-VIII-2-b"></a>(b) Nothing in subdivision (a) shall alter or limit the imposition or collection of any tax that was in effect, imposed, and first collected on or before December 31, 2025.
+
+<a id="sec-VIII-2-c"></a>(c) Subdivision (a) shall not apply to a tax imposed by a statute passed by the Legislature on or after January 1, 2026, where both of the following apply:
+
+<a id="sec-VIII-2-c-1"></a>(1) The tax does not apply retroactively for more than 365 days prior to the date the statute takes effect.
+
+<a id="sec-VIII-2-c-2"></a>(2) At least one of the following conditions exists:
+
+<a id="sec-VIII-2-c-2-A"></a>(A) The Governor declares an emergency as a result of a fire, flood, storm, civil disorder, earthquake, volcanic eruption, or actual or imminent attack by a foreign enemy, and the use of the revenues from the tax are expressly limited by the statute to responding to the emergency.
+
+<a id="sec-VIII-2-c-2-B"></a>(B) The Governor declares a fiscal emergency pursuant to [subdivision (f) of Section 10][CONS IV-10(f)] of Article IV and the use of the revenues from the tax are expressly limited by the statute to responding to the fiscal emergency.
+
+<p class="history">Article 8 added Nov. 3, 2026, by initiative Proposition 42.   Approved at the Nov. 3, 2026, election.</p>
+
+<a id="sec-VIII-3"></a>
+
+## [SEC. 3.](../../../../src/law/us-ca/CONS/VIII-3.xml "CONSSEC. 3.2026.VIII")
+
+Definitions
+
+For purposes of this article, the following definitions shall apply:
+
+<a id="sec-VIII-3-a"></a>(a) “Retirement holdings, individually owned assets, and other forms of personal savings” means pensions; retirement accounts including, but not limited to, 401(k) accounts, 403(b) accounts, and all other individual retirement accounts; mutual funds; and all personal property, whether tangible or intangible, including, but not limited to, financial assets, investment accounts, business interests, digital assets, intellectual property, personal belongings, and other assets used to produce or collect income or savings for retirement or financial planning.
+
+<a id="sec-VIII-3-b"></a>(b) “Tax” means a tax as defined in [subdivision (b) of Section 3][CONS XIII_A-3(b)] of Article XIII A.
+
+<p class="history">Article 8 added Nov. 3, 2026, by initiative Proposition 42.   Approved at the Nov. 3, 2026, election.</p>
+
+<a id="sec-VIII-4"></a>
+
+## [SEC. 4.](../../../../src/law/us-ca/CONS/VIII-4.xml "CONSSEC. 4.2026.VIII")
+
+Application of Article
+
+This article applies to all statewide initiative measures submitted to the electors on or after January 1, 2026, including measures that appear on the ballot at the same election at which the measure adding this article is approved by the electors.
+
+<p class="history">Article 8 added Nov. 3, 2026, by initiative Proposition 42.   Approved at the Nov. 3, 2026, election.</p>
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
+
+[CONS IV-10(f)]: ../article-iv/README.md#sec-IV-10-f
+[CONS XIII_A-3(b)]: ../article-xiii-a/README.md#sec-XIII_A-3-b

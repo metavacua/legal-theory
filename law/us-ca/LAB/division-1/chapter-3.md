@@ -27,7 +27,7 @@ source: ../../../../src/law/us-ca/SOURCE.txt
 
 ## [76.](../../../../src/law/us-ca/LAB/76.xml "LAB76.19932272") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=76.)
 
-The commission may employ officers, assistants, experts, and other employees it deems necessary. All personnel of the commission shall be under the supervision of the chair or an executive officer to whom he or she delegates this responsibility. All personnel shall be appointed pursuant to the State Civil Service Act (Part 2 (commencing with Section 18500) of Division 5 of Title 2 of the Government Code), except for the one exemption allowed by subdivision (e) of Section 4 of Article VII of the California Constitution.
+The commission may employ officers, assistants, experts, and other employees it deems necessary. All personnel of the commission shall be under the supervision of the chair or an executive officer to whom he or she delegates this responsibility. All personnel shall be appointed pursuant to the State Civil Service Act (Part 2 (commencing with [Section 18500][GOV 18500]) of Division 5 of Title 2 of the Government Code), except for the one exemption allowed by [subdivision (e) of Section 4][CONS VII-4(e)] of Article VII of the California Constitution.
 
 <p class="history">Added by Stats. 1993, Ch. 227, Sec. 2.   Effective January 1, 1994.</p>
 
@@ -35,7 +35,7 @@ The commission may employ officers, assistants, experts, and other employees it 
 
 ## [77.](../../../../src/law/us-ca/LAB/77.xml "LAB77.2002620") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=77.)
 
-<a id="sec-77-a"></a>(a) The commission shall conduct a continuing examination of the workers’ compensation system, as defined in Section 4 of Article XIV of the California Constitution, and of the state’s activities to prevent industrial injuries and occupational diseases. The commission may conduct or contract for studies it deems necessary to carry out its responsibilities. In carrying out its duties, the commission shall examine other states’ workers’ compensation programs and activities to prevent industrial injuries and occupational diseases. All state departments and agencies, and any rating organization licensed by the Insurance Commissioner pursuant to Article 3 (commencing with Section 11750) of Chapter 3 of Part 3 of Division 2 of the Insurance Code, shall cooperate with the commission and upon reasonable request provide information and data in their possession that the commission deems necessary for the purpose of carrying out its responsibilities. The commission shall issue an annual report on the state of the workers’ compensation system, including recommendations for administrative or legislative modifications which would improve the operation of the system. The report shall be made available to the Governor, the Legislature, and the public on request.
+<a id="sec-77-a"></a>(a) The commission shall conduct a continuing examination of the workers’ compensation system, as defined in [Section 4][CONS XIV-4] of Article XIV of the California Constitution, and of the state’s activities to prevent industrial injuries and occupational diseases. The commission may conduct or contract for studies it deems necessary to carry out its responsibilities. In carrying out its duties, the commission shall examine other states’ workers’ compensation programs and activities to prevent industrial injuries and occupational diseases. All state departments and agencies, and any rating organization licensed by the Insurance Commissioner pursuant to Article 3 (commencing with [Section 11750][INS 11750]) of Chapter 3 of Part 3 of Division 2 of the Insurance Code, shall cooperate with the commission and upon reasonable request provide information and data in their possession that the commission deems necessary for the purpose of carrying out its responsibilities. The commission shall issue an annual report on the state of the workers’ compensation system, including recommendations for administrative or legislative modifications which would improve the operation of the system. The report shall be made available to the Governor, the Legislature, and the public on request.
 
 <a id="sec-77-b"></a>(b) On or before July 1, 2003, and periodically thereafter as it deems necessary, the commission shall issue a report and recommendations on the improvement and simplification of the notices required to be provided by insurers and self-insured employers.
 
@@ -57,7 +57,7 @@ The commission may employ officers, assistants, experts, and other employees it 
 
 ## [77.8.](../../../../src/law/us-ca/LAB/77.8.xml "LAB77.8.2020851") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=77.8.)
 
-The Commission on Health and Safety and Workers’ Compensation shall conduct a study of the impacts claims of COVID-19 have had on the workers’ compensation system, including overall impacts on indemnity benefits, medical benefits, and death benefits, including differences in the impacts across differing occupational groups, and including the effect of Sections 3212.87 and 3212.88. A preliminary report or a final report shall be delivered to the Legislature, pursuant to Section 9795 of the Government Code, and the Governor by December 31, 2021, and the final report shall be delivered to the Legislature, pursuant to Section 9795 of the Government Code, and the Governor no later than April 30, 2022.
+The Commission on Health and Safety and Workers’ Compensation shall conduct a study of the impacts claims of COVID-19 have had on the workers’ compensation system, including overall impacts on indemnity benefits, medical benefits, and death benefits, including differences in the impacts across differing occupational groups, and including the effect of Sections 3212.87 and 3212.88. A preliminary report or a final report shall be delivered to the Legislature, pursuant to [Section 9795][GOV 9795] of the Government Code, and the Governor by December 31, 2021, and the final report shall be delivered to the Legislature, pursuant to [Section 9795][GOV 9795] of the Government Code, and the Governor no later than April 30, 2022.
 
 <p class="history">Added by Stats. 2020, Ch. 85, Sec. 1.   (SB 1159)   Effective September 17, 2020.</p>
 
@@ -72,3 +72,9 @@ The Commission on Health and Safety and Workers’ Compensation shall conduct a 
 <p class="history">Amended by Stats. 2002, Ch. 866, Sec. 1.   Effective January 1, 2003.</p>
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
+
+[CONS VII-4(e)]: ../../CONS/article-vii/README.md#sec-VII-4-e
+[CONS XIV-4]: ../../CONS/article-xiv/README.md#sec-XIV-4
+[GOV 18500]: ../../GOV/title-2/division-5/part-2.md#sec-18500
+[GOV 9795]: ../../GOV/title-2/division-2.md#sec-9795
+[INS 11750]: ../../INS/division-2/part-3.md#sec-11750

@@ -141,7 +141,7 @@ The board shall, at the close of each fiscal year, make a report in writing to t
 
 #### [1144.](../../../../src/law/us-ca/LAB/1144.xml "LAB1144.198314299") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1144.)
 
-The board may from time to time make, amend, and rescind, in the manner prescribed in Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code, such rules and regulations as may be necessary to carry out this part.
+The board may from time to time make, amend, and rescind, in the manner prescribed in Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code, such rules and regulations as may be necessary to carry out this part.
 
 <p class="history">Amended by Stats. 1983, Ch. 142, Sec. 99.</p>
 
@@ -149,7 +149,7 @@ The board may from time to time make, amend, and rescind, in the manner prescrib
 
 #### [1144.5.](../../../../src/law/us-ca/LAB/1144.5.xml "LAB1144.5.199593873") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1144.5.)
 
-<a id="sec-1144.5-a"></a>(a) Notwithstanding Section 11425.10 of the Government Code, Chapter 4.5 (commencing with Section 11400) of Part 1 of Division 3 of Title 2 of the Government Code does not apply to a hearing by the board under this part, except a hearing to determine an unfair labor practice charge.
+<a id="sec-1144.5-a"></a>(a) Notwithstanding [Section 11425.10][GOV 11425.10] of the Government Code, Chapter 4.5 (commencing with [Section 11400][GOV 11400]) of Part 1 of Division 3 of Title 2 of the Government Code does not apply to a hearing by the board under this part, except a hearing to determine an unfair labor practice charge.
 
 <a id="sec-1144.5-b"></a>(b) Notwithstanding Sections 11425.30 and 11430.10 of the Government Code, in a hearing to determine an unfair labor practice charge, a person who has participated in a determination of probable cause, injunctive or other pre-hearing relief, or other equivalent preliminary determination in an adjudicative proceeding may serve as presiding officer or as a supervisor of the presiding officer or may assist or advise the presiding officer in the same proceeding.
 
@@ -175,7 +175,7 @@ The board is authorized to delegate to any group of three or more board members 
 
 #### [1147.](../../../../src/law/us-ca/LAB/1147.xml "LAB1147.198380340") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1147.)
 
-Each member of the board shall receive the salary provided for by Chapter 6 (commencing with Section 11550) of Part 1 of Division 3 of Title 2 of the Government Code.
+Each member of the board shall receive the salary provided for by Chapter 6 (commencing with [Section 11550][GOV 11550]) of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <p class="history">Amended by Stats. 1983, Ch. 803, Sec. 40.</p>
 
@@ -535,7 +535,7 @@ The bargaining unit shall be all the agricultural employees of an employer. If t
 
 <a id="sec-1156.3-h"></a>(h) The board shall decertify a labor organization if either of the following occur:
 
-<a id="sec-1156.3-h-1"></a>(1) The Civil Rights Department finds that the labor organization engaged in discrimination on any basis listed in subdivision (a) of Section 12940 of the Government Code, as those bases are defined in Sections 12926 and 12926.1 of the Government Code, except as otherwise provided in Section 12940 of the Government Code.
+<a id="sec-1156.3-h-1"></a>(1) The Civil Rights Department finds that the labor organization engaged in discrimination on any basis listed in [subdivision (a) of Section 12940][GOV 12940(a)] of the Government Code, as those bases are defined in Sections 12926 and 12926.1 of the Government Code, except as otherwise provided in [Section 12940][GOV 12940] of the Government Code.
 
 <a id="sec-1156.3-h-2"></a>(2) The United States Equal Employment Opportunity Commission finds, pursuant to Section 2000e-5 of Title 42 of the United States Code, that the labor organization engaged in discrimination on the basis of race, color, national origin, religion, sex, or any other arbitrary or invidious classification in violation of Subchapter VI of Chapter 21 of Title 42 of the United States Code during the period of the labor organization’s present certification.
 
@@ -597,7 +597,7 @@ The bargaining unit shall be all the agricultural employees of an employer. If t
 
 <a id="sec-1156.37-g"></a>(g) The board shall not permit the filing of any other election petition once a Majority Support Petition is filed until the board determines whether the labor organization filing the Majority Support Petition should be certified.
 
-<a id="sec-1156.37-h"></a>(h) Once a labor organization has filed a Majority Support Petition, no other Majority Support Petition shall be considered by the board with the same agricultural employer until the board determines whether the labor organization that filed the pending Majority Support Petition should be certified. However, the board may consider a second Majority Support Petition if the second petition alleges that the first petition was filed because of the employer’s unlawful assistance, support, creation, or domination of the labor organization that filed the first petition. In those cases, the board shall expedite its investigation of the matter and render a decision on certification within three months of the filing of the first petition. If the board finds that a labor organization was unlawfully assisted, supported, created, or dominated by an employer, that labor organization’s petition shall be dismissed and the second petition shall be considered. A labor peace agreement shall not be deemed unlawful by virtue of the fact that it was entered into pursuant to Section 26051.5 of the Business and Professions Code. Any labor organization that has been illegally assisted, supported, or dominated by an employer shall be disqualified from filing any further petitions with the board for a period of one year. That labor organization’s representatives, agents, or officers shall similarly be disqualified from filing any further petitions with the board for a period of one year. A labor organization assisted, supported, created, or dominated by an employer, along with its representatives, agents, or officers, shall be permanently barred from filing any further petitions.
+<a id="sec-1156.37-h"></a>(h) Once a labor organization has filed a Majority Support Petition, no other Majority Support Petition shall be considered by the board with the same agricultural employer until the board determines whether the labor organization that filed the pending Majority Support Petition should be certified. However, the board may consider a second Majority Support Petition if the second petition alleges that the first petition was filed because of the employer’s unlawful assistance, support, creation, or domination of the labor organization that filed the first petition. In those cases, the board shall expedite its investigation of the matter and render a decision on certification within three months of the filing of the first petition. If the board finds that a labor organization was unlawfully assisted, supported, created, or dominated by an employer, that labor organization’s petition shall be dismissed and the second petition shall be considered. A labor peace agreement shall not be deemed unlawful by virtue of the fact that it was entered into pursuant to [Section 26051.5][BPC 26051.5] of the Business and Professions Code. Any labor organization that has been illegally assisted, supported, or dominated by an employer shall be disqualified from filing any further petitions with the board for a period of one year. That labor organization’s representatives, agents, or officers shall similarly be disqualified from filing any further petitions with the board for a period of one year. A labor organization assisted, supported, created, or dominated by an employer, along with its representatives, agents, or officers, shall be permanently barred from filing any further petitions.
 
 <a id="sec-1156.37-i"></a>(i) In any case where two or more labor organizations are seeking to represent the same bargaining unit through a Majority Support Petition, the most recent proof of support shall prevail.
 
@@ -775,7 +775,7 @@ Until the record in a case shall have been filed in a court, as provided in this
 
 <a id="sec-1160.4-b-2"></a>(2) When the alleged unfair labor practice is such that, by its nature, it would interfere with the free choice of employees to choose or not choose an exclusive bargaining representative, appropriate temporary relief or a restraining order shall issue on a showing that reasonable cause exists to believe that the unfair labor practice has occurred. The order shall remain in effect until an election has been held or for 30 days, whichever occurs first. Thereafter, a preliminary injunction may issue if it is shown to be just and proper.
 
-<a id="sec-1160.4-c"></a>(c) Notwithstanding Section 916 of the Code of Civil Procedure, temporary relief or restraining orders granted pursuant to this section shall not be stayed pending appeal.
+<a id="sec-1160.4-c"></a>(c) Notwithstanding [Section 916][CCP 916] of the Code of Civil Procedure, temporary relief or restraining orders granted pursuant to this section shall not be stayed pending appeal.
 
 <p class="history">Amended by Stats. 2011, Ch. 697, Sec. 3.   (SB 126)   Effective January 1, 2012.</p>
 
@@ -861,7 +861,7 @@ The procedures set forth in this chapter shall be the exclusive method of redres
 
 <a id="sec-1161-b"></a>(b) Any monetary relief ordered by the board pursuant to this part to be paid by an employer to an employee shall be collected by the board on behalf of the employee. All monetary relief so collected by the board shall be remitted to the employee for whom the board collected the money.
 
-<a id="sec-1161-c"></a><a id="sec-1161-c-1"></a>(c) (1) Notwithstanding Section 1519 of the Code of Civil Procedure, if the board has made a diligent effort to locate an employee on whose behalf the board has collected monetary relief pursuant to this part, and is unable to locate the employee or the lawful representative of the employee for a period of two years after the date the board collected the monetary relief, the board shall deposit those moneys in the fund.
+<a id="sec-1161-c"></a><a id="sec-1161-c-1"></a>(c) (1) Notwithstanding [Section 1519][CCP 1519] of the Code of Civil Procedure, if the board has made a diligent effort to locate an employee on whose behalf the board has collected monetary relief pursuant to this part, and is unable to locate the employee or the lawful representative of the employee for a period of two years after the date the board collected the monetary relief, the board shall deposit those moneys in the fund.
 
 <a id="sec-1161-c-2"></a>(2) Moneys in the fund shall be used by the board to pay employees the unpaid balance of any monetary relief ordered by the board to be paid by an employer to an employee. Prior to making any payment from the fund, the board first shall make a finding that, in an individual case, the collection of the full amount of the monetary relief ordered is not possible after reasonable efforts have been made to collect the balance from the employer.
 
@@ -925,7 +925,7 @@ The procedures set forth in this chapter shall be the exclusive method of redres
 
 <a id="sec-1164.3-d"></a>(d) Either party, within seven days of the filing of the mediator’s second report, may petition the board for a review of the mediator’s second report pursuant to the procedures specified in subdivision (a). If no petition is filed, the mediator’s report shall take immediate effect as a final order of the board. If a petition is filed, the board shall issue an order confirming the mediator’s report and order it into immediate effect, unless it finds that the report is subject to review for any of the grounds specified in subdivision (a), in which case the board shall determine the issues and shall issue a final order of the board.
 
-<a id="sec-1164.3-e"></a>(e) Either party, within seven days of the filing of the report by the mediator, may petition the board to set aside the report if a prima facie case is established that any of the following have occurred: (1) the mediator’s report was procured by corruption, fraud, or other undue means, (2) there was corruption in the mediator, or (3) the rights of the petitioning party were substantially prejudiced by the misconduct of the mediator. For the sole purpose of interpreting the terms of paragraphs (1), (2), and (3), case law that interprets similar terms used in Section 1286.2 of the Code of Civil Procedure shall apply. If the board finds that any of these grounds exist, the board shall within 10 days vacate the report of the mediator and shall order the selection and appointment of a new mediator, and an additional mediation period of 30 days, pursuant to [Section 1164][LAB 1164].
+<a id="sec-1164.3-e"></a>(e) Either party, within seven days of the filing of the report by the mediator, may petition the board to set aside the report if a prima facie case is established that any of the following have occurred: (1) the mediator’s report was procured by corruption, fraud, or other undue means, (2) there was corruption in the mediator, or (3) the rights of the petitioning party were substantially prejudiced by the misconduct of the mediator. For the sole purpose of interpreting the terms of paragraphs (1), (2), and (3), case law that interprets similar terms used in [Section 1286.2][CCP 1286.2] of the Code of Civil Procedure shall apply. If the board finds that any of these grounds exist, the board shall within 10 days vacate the report of the mediator and shall order the selection and appointment of a new mediator, and an additional mediation period of 30 days, pursuant to [Section 1164][LAB 1164].
 
 <a id="sec-1164.3-f"></a><a id="sec-1164.3-f-1"></a>(f) (1) Notwithstanding [Section 1164.9][LAB 1164.9], within 60 days after the order of the board takes effect, even if a party seeks to challenge, appeal, overturn, modify, or stay in any manner any order of the board under these provisions, either party or the board may file an action to enforce the order of the board, in the superior court for the County of Sacramento or in the county where either party’s principal place of business is located.
 
@@ -1087,6 +1087,16 @@ Nothing in this part shall prohibit any individual employed as a supervisor from
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 26051.5]: ../../BPC/division-10/chapter-5.md#sec-26051.5
+[CCP 1286.2]: ../../CCP/part-3/title-9.md#sec-1286.2
+[CCP 1519]: ../../CCP/part-3/title-10.md#sec-1519
+[CCP 916]: ../../CCP/part-2/title-13.md#sec-916
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
+[GOV 11400]: ../../GOV/title-2/division-3/part-1/chapter-4.5.md#sec-11400
+[GOV 11425.10]: ../../GOV/title-2/division-3/part-1/chapter-4.5.md#sec-11425.10
+[GOV 11550]: ../../GOV/title-2/division-3/part-1/chapter-6.md#sec-11550
+[GOV 12940]: ../../GOV/title-2/division-3/part-2.8.md#sec-12940
+[GOV 12940(a)]: ../../GOV/title-2/division-3/part-2.8.md#sec-12940-a
 [LAB 1140.4]: #sec-1140.4
 [LAB 1140.4(c)]: #sec-1140.4-c
 [LAB 1144]: #sec-1144

@@ -67,19 +67,19 @@ At each of its meetings, the board shall make time available to interested perso
 
 <a id="sec-142.3-a-2"></a>(2) The board shall adopt standards at least as effective as the federal standards for all issues for which federal standards have been promulgated under Section 6 of the Occupational Safety and Health Act of 1970 (P.L. 91-596) within six months of the promulgation date of the federal standards and which, when applicable to products which are distributed or used in interstate commerce, are required by compelling local conditions and do not unduly burden interstate commerce.
 
-<a id="sec-142.3-a-3"></a>(3) No standard or amendment to any standard adopted by the board that is substantially the same as a federal standard shall be subject to Article 5 (commencing with Section 11346) and Article 6 (commencing with Section 11349) of Chapter 3.5 of Part 1 of Division 3 of Title 2 of the Government Code. For purposes of this subdivision, “substantially the same” means identical to the federal standard with the exception of editorial and format differences needed to conform to other state laws and standards.
+<a id="sec-142.3-a-3"></a>(3) No standard or amendment to any standard adopted by the board that is substantially the same as a federal standard shall be subject to Article 5 (commencing with Section 11346) and Article 6 (commencing with [Section 11349][GOV 11349]) of Chapter 3.5 of Part 1 of Division 3 of Title 2 of the Government Code. For purposes of this subdivision, “substantially the same” means identical to the federal standard with the exception of editorial and format differences needed to conform to other state laws and standards.
 
 <a id="sec-142.3-a-4"></a>(4) If a federal standard is promulgated and no state standard that is at least as effective as the federal standard is adopted by the board within six months of the date of promulgation of the federal standard, the following provisions shall apply unless adoption of the state standard is imminent:
 
-<a id="sec-142.3-a-4-A"></a>(A) If there is no existing state standard covering the same issues, the federal standard shall be deemed to be a standard adopted by the board and enforceable by the division pursuant to Section 6317. This standard shall not be subject to Article 5 (commencing with Section 11346) and Article 6 (commencing with Section 11349) of Chapter 3.5 of Part 1 of Division 3 of Title 2 of the Government Code.
+<a id="sec-142.3-a-4-A"></a>(A) If there is no existing state standard covering the same issues, the federal standard shall be deemed to be a standard adopted by the board and enforceable by the division pursuant to Section 6317. This standard shall not be subject to Article 5 (commencing with Section 11346) and Article 6 (commencing with [Section 11349][GOV 11349]) of Chapter 3.5 of Part 1 of Division 3 of Title 2 of the Government Code.
 
-<a id="sec-142.3-a-4-B"></a>(B) If a state standard is in effect at the time a federal standard is promulgated covering the same issue or issues, the board may adopt the federal standard, or a portion thereof, as a standard enforceable by the division pursuant to Section 6317; provided, however, if a federal standard or portion thereof is adopted which replaces an existing state standard or portion thereof, the federal standard shall be as effective as the state standard or portion thereof. No adoption of or amendment to any federal standard, or portion thereof shall be subject to Article 5 (commencing with Section 11346) and Article 6 (commencing with Section 11349) of Chapter 3.5 of Part 1 of Division 3 of Title 2 of the Government Code.
+<a id="sec-142.3-a-4-B"></a>(B) If a state standard is in effect at the time a federal standard is promulgated covering the same issue or issues, the board may adopt the federal standard, or a portion thereof, as a standard enforceable by the division pursuant to Section 6317; provided, however, if a federal standard or portion thereof is adopted which replaces an existing state standard or portion thereof, the federal standard shall be as effective as the state standard or portion thereof. No adoption of or amendment to any federal standard, or portion thereof shall be subject to Article 5 (commencing with Section 11346) and Article 6 (commencing with [Section 11349][GOV 11349]) of Chapter 3.5 of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <a id="sec-142.3-a-4-C"></a>(C) Any state standard adopted pursuant to subparagraph (A) or (B) shall become effective at the time the standard is filed with the Secretary of State, unless otherwise provided, but shall not take effect before the effective date of the equivalent federal standard and shall remain in effect for six months unless readopted by the board for an additional six months or superseded by a standard adopted by the board pursuant to paragraph (2) of subdivision (a).
 
 <a id="sec-142.3-a-4-D"></a>(D) Any standard adopted pursuant to subparagraph (A), (B), or (C), shall be published in Title 8 of the California Code of Regulations in a manner similar to any other standards adopted pursuant to paragraphs (1) and (2) of subdivision (a) of this section.
 
-<a id="sec-142.3-b"></a>(b) The State Building Standards Commission shall codify and publish in a semiannual supplement to the California Building Standards Code, or in a more frequent supplement if required by federal law, all occupational safety and health standards that would otherwise meet the definition of a building standard described in Section 18909 of the Health and Safety Code adopted by the board in the State Building Standards Code without reimbursement from the board. These occupational safety and health standards may also be published by the Occupational Safety and Health Standards Board in other provisions in Title 8 of the California Code of Regulations prior to publication in the California Building Standards Code if that other publication includes an appropriate identification of occupational safety and health standards contained in the other publication.
+<a id="sec-142.3-b"></a>(b) The State Building Standards Commission shall codify and publish in a semiannual supplement to the California Building Standards Code, or in a more frequent supplement if required by federal law, all occupational safety and health standards that would otherwise meet the definition of a building standard described in [Section 18909][HSC 18909] of the Health and Safety Code adopted by the board in the State Building Standards Code without reimbursement from the board. These occupational safety and health standards may also be published by the Occupational Safety and Health Standards Board in other provisions in Title 8 of the California Code of Regulations prior to publication in the California Building Standards Code if that other publication includes an appropriate identification of occupational safety and health standards contained in the other publication.
 
 <a id="sec-142.3-c"></a>(c) Any occupational safety or health standard or order promulgated under this section shall prescribe the use of labels or other appropriate forms of warning as are necessary to ensure that employees are apprised of all hazards to which they are exposed, relevant symptoms and appropriate emergency treatment, and proper conditions and precautions for safe use or exposure. Where appropriate, these standards or orders shall also prescribe suitable protective equipment and control or technological procedures to be used in connection with these hazards and shall provide for monitoring or measuring employee exposure at such locations and intervals and in a manner as may be necessary for the protection of employees. In addition, where appropriate, the occupational safety or health standard or order shall prescribe the type and frequency of medical examinations or other tests which shall be made available, by the employer or at his or her cost, to employees exposed to such hazards in order to most effectively determine whether the health of such employee is adversely affected by this exposure.
 
@@ -91,9 +91,9 @@ At each of its meetings, the board shall make time available to interested perso
 
 ## [142.4.](../../../../src/law/us-ca/LAB/142.4.xml "LAB142.4.2006538478") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=142.4.)
 
-<a id="sec-142.4-a"></a>(a) Occupational safety and health standards and orders shall be adopted, amended, or repealed as provided in Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code, except as modified by this chapter.
+<a id="sec-142.4-a"></a>(a) Occupational safety and health standards and orders shall be adopted, amended, or repealed as provided in Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code, except as modified by this chapter.
 
-<a id="sec-142.4-b"></a>(b) If an emergency regulation is based upon an emergency temporary standard published in the Federal Register by the Secretary of Labor pursuant to Section 6(c)(1) of the Federal Occupational Safety and Health Act of 1970 (P.L. 91-596; 29 U.S.C. Sec. 655(c)(1)), the 120-day period specified in Section 11346.1 of the Government Code shall be deemed not to expire until 120 days after a permanent standard is promulgated by the Secretary of Labor pursuant to Section 6(c)(3) of the Federal Occupational Safety and Health Act of 1970 (29 U.S.C. Sec. 655(c)(3)).
+<a id="sec-142.4-b"></a>(b) If an emergency regulation is based upon an emergency temporary standard published in the Federal Register by the Secretary of Labor pursuant to Section 6(c)(1) of the Federal Occupational Safety and Health Act of 1970 (P.L. 91-596; 29 U.S.C. Sec. 655(c)(1)), the 120-day period specified in [Section 11346.1][GOV 11346.1] of the Government Code shall be deemed not to expire until 120 days after a permanent standard is promulgated by the Secretary of Labor pursuant to Section 6(c)(3) of the Federal Occupational Safety and Health Act of 1970 (29 U.S.C. Sec. 655(c)(3)).
 
 <p class="history">Amended by Stats. 2006, Ch. 538, Sec. 478.   Effective January 1, 2007.</p>
 
@@ -117,15 +117,15 @@ At each of its meetings, the board shall make time available to interested perso
 
 <a id="sec-142.7-b-1"></a>(1) A site where removal or remedial action is taken pursuant to either of the following:
 
-<a id="sec-142.7-b-1-A"></a>(A) Part 2 (commencing with Section 78000) of Division 45 of the Health and Safety Code, regardless of whether the site is listed pursuant to Article 5 (commencing with Section 78760) of Chapter 4 of Part 2 of Division 45 of the Health and Safety Code.
+<a id="sec-142.7-b-1-A"></a>(A) Part 2 (commencing with [Section 78000][HSC 78000]) of Division 45 of the Health and Safety Code, regardless of whether the site is listed pursuant to Article 5 (commencing with [Section 78760][HSC 78760]) of Chapter 4 of Part 2 of Division 45 of the Health and Safety Code.
 
 <a id="sec-142.7-b-1-B"></a>(B) The federal Comprehensive Environmental Response, Compensation, and Liability Act of 1980 (42 U.S.C. Sec. 9601 et seq.).
 
-<a id="sec-142.7-b-2"></a>(2) A site where corrective action is taken pursuant to Section 25187 or 25200.10 of the Health and Safety Code or the federal Resource Conservation and Recovery Act of 1976 (42 U.S.C. Sec. 6901 et seq.).
+<a id="sec-142.7-b-2"></a>(2) A site where corrective action is taken pursuant to [Section 25187][HSC 25187] or 25200.10 of the Health and Safety Code or the federal Resource Conservation and Recovery Act of 1976 (42 U.S.C. Sec. 6901 et seq.).
 
-<a id="sec-142.7-b-3"></a>(3) A site where cleanup of a discharge of a hazardous substance is required pursuant to Division 7 (commencing with Section 13000) of the Water Code.
+<a id="sec-142.7-b-3"></a>(3) A site where cleanup of a discharge of a hazardous substance is required pursuant to Division 7 (commencing with [Section 13000][WAT 13000]) of the Water Code.
 
-<a id="sec-142.7-b-4"></a>(4) A site where removal or remedial action is taken because a hazardous substance has been discharged or released in an amount that is reportable pursuant to Section 13271 of the Water Code or the federal Comprehensive Environmental Response, Compensation, and Liability Act of 1980 (42 U.S.C. Sec. 9601 et seq.). “Hazardous substance removal work” does not include work related to a hazardous substance spill on a highway.
+<a id="sec-142.7-b-4"></a>(4) A site where removal or remedial action is taken because a hazardous substance has been discharged or released in an amount that is reportable pursuant to [Section 13271][WAT 13271] of the Water Code or the federal Comprehensive Environmental Response, Compensation, and Liability Act of 1980 (42 U.S.C. Sec. 9601 et seq.). “Hazardous substance removal work” does not include work related to a hazardous substance spill on a highway.
 
 <a id="sec-142.7-c"></a>(c) Until the occupational safety and health standard required by subdivision (a) is adopted by the board and becomes effective, the occupational safety and health standard concerning hazardous substance removal work shall be the standard adopted by the federal government and codified in Section 1910.120 of Title 29 of the Code of Federal Regulations. In addition, before actual work is started on a hazardous substance removal job, a safety and health conference shall be held that shall include the participants and involve a discussion of the subjects described in paragraph (5) of subdivision (a).
 
@@ -157,7 +157,7 @@ The board shall conduct hearings on such requests for a permanent variance after
 
 ## [143.2.](../../../../src/law/us-ca/LAB/143.2.xml "LAB143.2.2004183255") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=143.2.)
 
-The board, acting as a whole, may adopt, amend, or repeal rules of practice and procedure pertaining to hearings on applications for permanent variances, variance appeals, and other matters within its jurisdiction. All rules of practice and procedure amendments thereto, or repeal thereof, shall be made in accordance with the provisions of Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code.
+The board, acting as a whole, may adopt, amend, or repeal rules of practice and procedure pertaining to hearings on applications for permanent variances, variance appeals, and other matters within its jurisdiction. All rules of practice and procedure amendments thereto, or repeal thereof, shall be made in accordance with the provisions of Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <p class="history">Amended by Stats. 2004, Ch. 183, Sec. 255.   Effective January 1, 2005.</p>
 
@@ -213,7 +213,7 @@ In promulgating standards dealing with toxic materials or harmful physical agent
 
 ## [144.7.](../../../../src/law/us-ca/LAB/144.7.xml "LAB144.7.20013702") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=144.7.)
 
-<a id="sec-144.7-a"></a>(a) The board shall, no later than January 15, 1999, adopt an emergency regulation revising the bloodborne pathogen standard currently set forth in Section 5193 of Title 8 of the California Code of Regulations in accordance with subdivision (b). Following adoption of the emergency regulation, the board shall complete the regulation adoption process and shall formally adopt a regulation embodying a bloodborne pathogen standard meeting the requirements of subdivision (b), which regulation shall become operative no later than August 1, 1999. Notwithstanding Section 11346.1 of the Government Code, the emergency regulation adopted pursuant to this subdivision shall remain in effect until the nonemergency regulation becomes operative or until August 1, 1999, whichever first occurs.
+<a id="sec-144.7-a"></a>(a) The board shall, no later than January 15, 1999, adopt an emergency regulation revising the bloodborne pathogen standard currently set forth in Section 5193 of Title 8 of the California Code of Regulations in accordance with subdivision (b). Following adoption of the emergency regulation, the board shall complete the regulation adoption process and shall formally adopt a regulation embodying a bloodborne pathogen standard meeting the requirements of subdivision (b), which regulation shall become operative no later than August 1, 1999. Notwithstanding [Section 11346.1][GOV 11346.1] of the Government Code, the emergency regulation adopted pursuant to this subdivision shall remain in effect until the nonemergency regulation becomes operative or until August 1, 1999, whichever first occurs.
 
 <a id="sec-144.7-b"></a>(b) The board shall adopt a standard, as described in subdivision (a), to be developed by the Division of Occupational Safety and Health. The standard shall include, but not be limited to, the following:
 
@@ -263,7 +263,7 @@ In promulgating standards dealing with toxic materials or harmful physical agent
 
 <a id="sec-144.9-a-5"></a>(5) “Energy-based device” means a device that uses energy to ablate, cauterize, or mechanically manipulate target human tissue including lasers, electrosurgical generators, broadband light sources, ultrasonic instruments, plasma generators, bone saws, and drills.
 
-<a id="sec-144.9-a-6"></a>(6) “Health facility” means a health facility as defined in subdivision (a) of Section 1250 of the Health and Safety Code.
+<a id="sec-144.9-a-6"></a>(6) “Health facility” means a health facility as defined in [subdivision (a) of Section 1250][HSC 1250(a)] of the Health and Safety Code.
 
 <a id="sec-144.9-a-7"></a>(7) “Plume” means noxious airborne contaminants generated as byproducts of the use of energy-based devices, electrosurgical devices, electrocautery devices, or mechanical tools during surgical, diagnostic, or therapeutic procedures.
 
@@ -303,7 +303,7 @@ In promulgating standards dealing with toxic materials or harmful physical agent
 
 ## [145.](../../../../src/law/us-ca/LAB/145.xml "LAB145.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=145.)
 
-The board may employ necessary assistants, officers, experts, and such other employees as it deems necessary. All such personnel of the board shall be under the supervision of the chairman of the board or an executive officer to whom he delegates such responsibility. All such personnel shall be appointed pursuant to the State Civil Service Act (Part 1 (commencing with Section 18000) of Division 5 of Title 2 of the Government Code), except for the one exempt deputy or employee allowed by subdivision (e) of Section 4 of Article XXIV of the California Constitution.
+The board may employ necessary assistants, officers, experts, and such other employees as it deems necessary. All such personnel of the board shall be under the supervision of the chairman of the board or an executive officer to whom he delegates such responsibility. All such personnel shall be appointed pursuant to the State Civil Service Act (Part 1 (commencing with [Section 18000][GOV 18000]) of Division 5 of Title 2 of the Government Code), except for the one exempt deputy or employee allowed by subdivision (e) of Section 4 of Article XXIV of the California Constitution.
 
 <p class="history">Repealed and added by Stats. 1973, Ch. 993.</p>
 
@@ -311,7 +311,7 @@ The board may employ necessary assistants, officers, experts, and such other emp
 
 ## [145.1.](../../../../src/law/us-ca/LAB/145.1.xml "LAB145.1.1973993") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=145.1.)
 
-The board and its duly authorized representatives in the performance of its duties shall have the powers of a head of a department as set forth in Article 2 (commencing with Section 11180) of Chapter 2 of Part 1 of Division 3 of Title 2 of the Government Code.
+The board and its duly authorized representatives in the performance of its duties shall have the powers of a head of a department as set forth in Article 2 (commencing with [Section 11180][GOV 11180]) of Chapter 2 of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <p class="history">Added by Stats. 1973, Ch. 993.</p>
 
@@ -355,7 +355,7 @@ In connection with the development and promulgation of occupational health stand
 
 <a id="sec-147.2-a"></a>(a) As used in this section, “Hazard Evaluation System and Information Service” or “HESIS” means the repository established pursuant to subdivision (b).
 
-<a id="sec-147.2-b"></a>(b) In accordance with Chapter 2 (commencing with [Section 6350][LAB 6350]) of Part 1 of Division 5 of this code and Section 105175 of the Health and Safety Code, the Department of Industrial Relations, by interagency agreement with the State Department of Public Health, shall establish a repository of current data on toxic materials and harmful physical agents in use or potentially in use in places of employment in the state, known as the Hazard Evaluation System and Information Service, or HESIS.
+<a id="sec-147.2-b"></a>(b) In accordance with Chapter 2 (commencing with [Section 6350][LAB 6350]) of Part 1 of Division 5 of this code and [Section 105175][HSC 105175] of the Health and Safety Code, the Department of Industrial Relations, by interagency agreement with the State Department of Public Health, shall establish a repository of current data on toxic materials and harmful physical agents in use or potentially in use in places of employment in the state, known as the Hazard Evaluation System and Information Service, or HESIS.
 
 <a id="sec-147.2-c"></a>(c) HESIS shall fulfill all of the following functions:
 
@@ -367,13 +367,13 @@ In connection with the development and promulgation of occupational health stand
 
 <a id="sec-147.2-c-3-A"></a>(A) On or after January 1, 2016, the information requested shall include current and past customers for not more than a one-year period prior to the date the request is issued. The information shall be provided within a reasonable timeframe, not to exceed 30 calendar days from the date the request is issued. The information shall be provided in a format specified by the State Department of Public Health but consistent with the responding entity’s current data system.
 
-<a id="sec-147.2-c-3-B"></a>(B) Unless, pursuant to other law or regulation the following persons, any other person, or any governmental entity is required to publicly disclose the following information, the names and addresses of customers, the quantities and dates of shipments, and the proportion of a specified chemical within a mixture provided by chemical manufacturers, formulators, suppliers, distributors, importers, and their agents pursuant to this paragraph shall be considered confidential and, except as specified in this subparagraph, exempt from public disclosure under the California Public Records Act (Division 10 (commencing with Section 7920.000) of Title 1 of the Government Code). HESIS may disclose that information to officers or employees of the State Department of Public Health, to officers or employees of the state who are responsible for carrying out the purposes of Division 5 (commencing with [Section 6300][LAB 6300]), or to the state agencies of the state officers specified in paragraphs (5) and (6). Any officer, employee, or agency to which the information is disclosed shall be subject to this subparagraph.
+<a id="sec-147.2-c-3-B"></a>(B) Unless, pursuant to other law or regulation the following persons, any other person, or any governmental entity is required to publicly disclose the following information, the names and addresses of customers, the quantities and dates of shipments, and the proportion of a specified chemical within a mixture provided by chemical manufacturers, formulators, suppliers, distributors, importers, and their agents pursuant to this paragraph shall be considered confidential and, except as specified in this subparagraph, exempt from public disclosure under the California Public Records Act (Division 10 (commencing with [Section 7920.000][GOV 7920.000]) of Title 1 of the Government Code). HESIS may disclose that information to officers or employees of the State Department of Public Health, to officers or employees of the state who are responsible for carrying out the purposes of Division 5 (commencing with [Section 6300][LAB 6300]), or to the state agencies of the state officers specified in paragraphs (5) and (6). Any officer, employee, or agency to which the information is disclosed shall be subject to this subparagraph.
 
 <a id="sec-147.2-c-3-C"></a>(C) The State Department of Public Health shall be entitled to reimbursement of attorney’s fees and costs incurred in seeking an injunction to enforce this paragraph.
 
 <a id="sec-147.2-c-4"></a>(4) Recommend to the Chief of the Division of Occupational Safety and Health Administration that an occupational safety and health standard be developed whenever it has been determined that a substance in use or potentially in use in places of employment is potentially toxic at the concentrations or under the conditions used.
 
-<a id="sec-147.2-c-5"></a>(5) Notify the Director of Pesticide Regulation of any information developed by HESIS that is relevant to carrying out the director’s responsibilities under Chapters 2 (commencing with Section 12751) and 3 (commencing with Section 14001) of Division 7 of the Food and Agricultural Code.
+<a id="sec-147.2-c-5"></a>(5) Notify the Director of Pesticide Regulation of any information developed by HESIS that is relevant to carrying out the director’s responsibilities under Chapters 2 (commencing with [Section 12751][FAC 12751]) and 3 (commencing with [Section 14001][FAC 14001]) of Division 7 of the Food and Agricultural Code.
 
 <a id="sec-147.2-c-6"></a>(6) Notify the Secretary for Environmental Protection of any information developed by HESIS that is relevant to carrying out the secretary’s responsibilities.
 
@@ -391,9 +391,9 @@ In connection with the development and promulgation of occupational health stand
 
 ## [147.3.](../../../../src/law/us-ca/LAB/147.3.xml "LAB147.3.20197102") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=147.3.)
 
-<a id="sec-147.3-a"></a>(a) When the Division of Occupational Safety and Health receives a report from the State Department of Public Health pursuant to subdivision (c) of Section 105185 of the Health and Safety Code, the report shall constitute a complaint from a government agency representative charging a serious violation and shall subject the employer or place of employment to the requirements of subdivision (a) of Section 6309 for the Division of Occupational Safety and Health to initiate an investigation within three working days. Upon the completion of the investigation, any citations and fines imposed by the division shall be made publicly available on an annual basis pursuant to [subdivision (d) of Section 6309][LAB 6309(d)].
+<a id="sec-147.3-a"></a>(a) When the Division of Occupational Safety and Health receives a report from the State Department of Public Health pursuant to [subdivision (c) of Section 105185][HSC 105185(c)] of the Health and Safety Code, the report shall constitute a complaint from a government agency representative charging a serious violation and shall subject the employer or place of employment to the requirements of subdivision (a) of Section 6309 for the Division of Occupational Safety and Health to initiate an investigation within three working days. Upon the completion of the investigation, any citations and fines imposed by the division shall be made publicly available on an annual basis pursuant to [subdivision (d) of Section 6309][LAB 6309(d)].
 
-<a id="sec-147.3-b"></a>(b) The blood lead level established in subdivision (c) of Section 105185 of the Health and Safety Code is not intended to supersede any lower blood lead level that may be actionable under the Division of Occupational Safety and Health’s lead standards in its general industry safety order (Section 5198 of Title 8 of the California Code of Regulations) or construction safety order (Section 1532.1 of Title 8 of the California Code of Regulations). For purposes of this section, an actionable employee blood lead level means a level that triggers an employer obligation to reduce lead exposure in the workplace or an investigation by the division.
+<a id="sec-147.3-b"></a>(b) The blood lead level established in [subdivision (c) of Section 105185][HSC 105185(c)] of the Health and Safety Code is not intended to supersede any lower blood lead level that may be actionable under the Division of Occupational Safety and Health’s lead standards in its general industry safety order (Section 5198 of Title 8 of the California Code of Regulations) or construction safety order (Section 1532.1 of Title 8 of the California Code of Regulations). For purposes of this section, an actionable employee blood lead level means a level that triggers an employer obligation to reduce lead exposure in the workplace or an investigation by the division.
 
 <p class="history">Added by Stats. 2019, Ch. 710, Sec. 2.   (AB 35)   Effective January 1, 2020.</p>
 
@@ -419,9 +419,9 @@ In connection with the development and promulgation of occupational health stand
 
 <a id="sec-147.4-e"></a><a id="sec-147.4-e-1"></a>(e) (1) By July 1, 2026, the Division of Occupational Safety and Health shall provide a report to the Governor and Legislature on progress toward implementation of the modified PPE safety standards.
 
-<a id="sec-147.4-e-2"></a>(2) The requirement for submitting a report imposed under this subdivision is inoperative on July 1, 2030, pursuant to Section 10231.5 of the Government Code.
+<a id="sec-147.4-e-2"></a>(2) The requirement for submitting a report imposed under this subdivision is inoperative on July 1, 2030, pursuant to [Section 10231.5][GOV 10231.5] of the Government Code.
 
-<a id="sec-147.4-e-3"></a>(3) A report to be submitted pursuant to this subdivision shall be submitted in compliance with Section 9795 of the Government Code.
+<a id="sec-147.4-e-3"></a>(3) A report to be submitted pursuant to this subdivision shall be submitted in compliance with [Section 9795][GOV 9795] of the Government Code.
 
 <a id="sec-147.4-f"></a>(f) For purposes of this section, the following definitions apply:
 
@@ -445,7 +445,7 @@ In connection with the development and promulgation of occupational health stand
 
 ## [147.6.](../../../../src/law/us-ca/LAB/147.6.xml "LAB147.6.20166.2") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=147.6.)
 
-<a id="sec-147.6-a"></a>(a) By March 1, 2018, the Division of Occupational Safety and Health shall convene an advisory committee to evaluate whether there is a need to develop industry-specific regulations related to the activities of licensees under Division 10 (commencing with Section 26000) of the Business and Professions Code, including but not limited to, whether specific requirements are needed to address exposure to second-hand marijuana smoke by employees at facilities where on-site consumption of marijuana is permitted under subdivision (d) of Section 26200 of the Business and Professions Code, and whether specific requirements are needed to address the potential risks of combustion, inhalation, armed robberies or repetitive strain injuries.
+<a id="sec-147.6-a"></a>(a) By March 1, 2018, the Division of Occupational Safety and Health shall convene an advisory committee to evaluate whether there is a need to develop industry-specific regulations related to the activities of licensees under Division 10 (commencing with [Section 26000][BPC 26000]) of the Business and Professions Code, including but not limited to, whether specific requirements are needed to address exposure to second-hand marijuana smoke by employees at facilities where on-site consumption of marijuana is permitted under [subdivision (d) of Section 26200][BPC 26200(d)] of the Business and Professions Code, and whether specific requirements are needed to address the potential risks of combustion, inhalation, armed robberies or repetitive strain injuries.
 
 <a id="sec-147.6-b"></a>(b) By October 1, 2018, the advisory committee shall present to the board its findings and recommendations for consideration by the board. By October 1, 2018, the board shall render a decision regarding the adoption of industry-specific regulations pursuant to this section.
 
@@ -455,7 +455,7 @@ In connection with the development and promulgation of occupational health stand
 
 ## [147.7.](../../../../src/law/us-ca/LAB/147.7.xml "LAB147.7.20263455") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=147.7.)
 
-<a id="sec-147.7-a"></a>(a) Notwithstanding any requirement of this chapter, any device used for dispensing flammable liquids with an ethanol content of up to 10 percent, for which a manufacturer of the equipment has submitted a statement of compatibility pursuant to subdivision (a) of Section 41954.1 of the Health and Safety Code, shall be deemed approved for purposes of this chapter for use with gasoline and ethanol blends containing more than 10 percent and up to 15 percent ethanol.
+<a id="sec-147.7-a"></a>(a) Notwithstanding any requirement of this chapter, any device used for dispensing flammable liquids with an ethanol content of up to 10 percent, for which a manufacturer of the equipment has submitted a statement of compatibility pursuant to [subdivision (a) of Section 41954.1][HSC 41954.1(a)] of the Health and Safety Code, shall be deemed approved for purposes of this chapter for use with gasoline and ethanol blends containing more than 10 percent and up to 15 percent ethanol.
 
 <a id="sec-147.7-b"></a>(b) This section shall remain in effect only until January 1, 2029, and as of that date is repealed.
 
@@ -463,7 +463,29 @@ In connection with the development and promulgation of occupational health stand
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 26000]: ../../BPC/division-10/chapter-1.md#sec-26000
+[BPC 26200(d)]: ../../BPC/division-10/chapter-20.md#sec-26200-d
+[FAC 12751]: ../../FAC/division-7/chapter-2.md#sec-12751
+[FAC 14001]: ../../FAC/division-7/chapter-3.md#sec-14001
+[GOV 10231.5]: ../../GOV/title-2/division-2.md#sec-10231.5
+[GOV 11180]: ../../GOV/title-2/division-3/part-1/chapter-2.md#sec-11180
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
+[GOV 11346.1]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11346.1
+[GOV 11349]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11349
+[GOV 18000]: ../../GOV/title-2/division-5/part-1.md#sec-18000
+[GOV 7920.000]: ../../GOV/title-1/division-10.md#sec-7920.000
+[GOV 9795]: ../../GOV/title-2/division-2.md#sec-9795
+[HSC 105175]: ../../HSC/division-103/part-5.md#sec-105175
+[HSC 105185(c)]: ../../HSC/division-103/part-5.md#sec-105185-c
+[HSC 1250(a)]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250-a
+[HSC 18909]: ../../HSC/division-13/part-2.5.md#sec-18909
+[HSC 25187]: ../../HSC/division-20/chapter-6.5/article-8.md#sec-25187
+[HSC 41954.1(a)]: ../../HSC/division-26/part-4.md#sec-41954.1-a
+[HSC 78000]: ../../HSC/division-45/part-2.md#sec-78000
+[HSC 78760]: ../../HSC/division-45/part-2.md#sec-78760
 [LAB 144]: #sec-144
 [LAB 6300]: ../division-5/part-1.md#sec-6300
 [LAB 6309(d)]: ../division-5/part-1.md#sec-6309-d
 [LAB 6350]: ../division-5/part-1.md#sec-6350
+[WAT 13000]: ../../WAT/division-7/chapter-1.md#sec-13000
+[WAT 13271]: ../../WAT/division-7/chapter-4.md#sec-13271

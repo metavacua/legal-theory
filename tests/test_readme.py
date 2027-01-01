@@ -2,6 +2,7 @@
 
 Run from the repository root: python3 -I -m unittest discover -s tests -t .
 """
+import collections
 import csv
 import os
 import re
@@ -88,6 +89,15 @@ class FrontMatter(unittest.TestCase):
         later = [d for d in dates if d != 'NULL' and d > meta['downloaded']]
         self.assertEqual(meta['sections_effective_after_download'], len(later))
         self.assertEqual(meta['sections_without_effective_date'], dates.count('NULL'))
+        # Counted by lock.tsv's section: the Constitution repeats its numbers from article to article.
+        with open(os.path.join(LAW, 'lock.tsv'), encoding='utf-8', newline='') as f:
+            rows = list(csv.DictReader(f, delimiter='\t'))
+        versions = collections.Counter((r['code'], r['section']) for r in rows)
+        number = {r['law_section_id']: (r['code'], r['section']) for r in rows}
+        alone = sum(versions[number[r[pubinfo.S_ID]]] == 1 for r in pubinfo.read_table(os.path.join(LAW, 'LAW_SECTION_TBL.dat'))
+                    if r[pubinfo.S_ID] in ids and r[pubinfo.S_EFFECTIVE] != 'NULL'
+                    and r[pubinfo.S_EFFECTIVE][:10] > meta['downloaded'])
+        self.assertIn('For %d of them the archive has no other version' % alone, self.text)
         for d in sorted(set(later)):
             self.assertIn('%d on %s' % (later.count(d), d), self.text)
 

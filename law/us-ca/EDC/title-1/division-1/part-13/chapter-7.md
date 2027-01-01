@@ -1,0 +1,67 @@
+---
+code: EDC
+source: ../../../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../../../README.md) > [Education Code](../../../README.md) > [TITLE 1](../../README.md) > [DIVISION 1](../README.md) > [PART 13](README.md) > CHAPTER 7
+
+# CHAPTER 7. System Headquarters \[22375. - 22380.\]
+
+<p class="history">Chapter 7 added by Stats. 1993, Ch. 893, Sec. 2.</p>
+
+<a id="sec-22375"></a>
+
+## [22375.](../../../../../../src/law/us-ca/EDC/22375.xml "EDC22375.20043781") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=22375.)
+
+Notwithstanding Part 11 (commencing with [Section 15850][GOV 15850]) of Division 3 of Title 2 of the Government Code, the board may select, purchase, or acquire in the name of the plan, the fee or any lesser interest in real property, improved or unimproved, and may remodel and equip, or construct an office building in the greater metropolitan Sacramento area, including the City of Sacramento, the County of Sacramento, and the eastern part of Yolo County, for the purposes of establishing a permanent headquarters facility for the system.
+
+<p class="history">Amended by Stats. 2004, Ch. 378, Sec. 1.   Effective January 1, 2005.</p>
+
+<a id="sec-22376"></a>
+
+## [22376.](../../../../../../src/law/us-ca/EDC/22376.xml "EDC22376.19938932") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=22376.)
+
+All buildings acquired or improvements constructed by the board under the provisions of this chapter may contain space in excess of immediate requirements. The board may contract with the Department of General Services to handle the rentals of any excess space over and above that required by the board and to furnish general supervision and maintenance of buildings and improvements constructed under the provisions of this chapter.
+
+<p class="history">Added by Stats. 1993, Ch. 893, Sec. 2.   Effective January 1, 1994.</p>
+
+<a id="sec-22377"></a>
+
+## [22377.](../../../../../../src/law/us-ca/EDC/22377.xml "EDC22377.19938932") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=22377.)
+
+The board may contract with the Department of General Services or any other state agency for assistance in the acquisition of real property and any construction thereon of buildings or improvements authorized by this chapter.
+
+<p class="history">Added by Stats. 1993, Ch. 893, Sec. 2.   Effective January 1, 1994.</p>
+
+<a id="sec-22378"></a>
+
+## [22378.](../../../../../../src/law/us-ca/EDC/22378.xml "EDC22378.19938932") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=22378.)
+
+In the event that condemnation of the property selected is necessary, the board may elect to deposit with the treasurer funds it deems necessary, and that are appropriated, for purchase of the selected property subject to the Property Acquisition Law (Part 11 (commencing with [Section 15850][GOV 15850]) of Division 3 of Title 2 of the Government Code).
+
+<p class="history">Added by Stats. 1993, Ch. 893, Sec. 2.   Effective January 1, 1994.</p>
+
+<a id="sec-22379"></a>
+
+## [22379.](../../../../../../src/law/us-ca/EDC/22379.xml "EDC22379.19938932") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=22379.)
+
+Work on all projects shall be done under contract awarded to the lowest responsible bidder pursuant to bidding procedures set forth in the State Contract Act (Chapter 1 (commencing with [Section 10100][PCC 10100]) of Division 2 of the Public Contract Code).
+
+<p class="history">Added by Stats. 1993, Ch. 893, Sec. 2.   Effective January 1, 1994.</p>
+
+<a id="sec-22380"></a>
+
+## [22380.](../../../../../../src/law/us-ca/EDC/22380.xml "EDC22380.20102076") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=22380.)
+
+<a id="sec-22380-a"></a>(a) The board shall establish a building account for the transfer of money appropriated for that purpose from the retirement fund for the construction or remodeling of buildings and improvements thereon, maintenance, repair, and improvement thereof.
+
+<a id="sec-22380-b"></a>(b) The board may contract with the Department of General Services for the purchase of insurance against loss of, or damage to, the property or the loss of use or occupancy of the building, liability insurance, and other insurance that is customarily carried on state office buildings. Premiums for this insurance shall be paid from the building account.
+
+<a id="sec-22380-c"></a>(c) The land, building, equipment, and improvements thereon, shall constitute an investment of the system and shall be carried on the books thereof in accordance with generally accepted accounting principles.
+
+<p class="history">Amended by Stats. 2010, Ch. 207, Sec. 6.   (AB 2260)   Effective January 1, 2011.</p>
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
+
+[GOV 15850]: ../../../../GOV/title-2/division-3/part-11.md#sec-15850
+[PCC 10100]: ../../../../PCC/division-2/part-2.md#sec-10100

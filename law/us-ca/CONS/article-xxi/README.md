@@ -1,0 +1,101 @@
+---
+code: CONS
+source: ../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../README.md) > [California Constitution](../README.md) > ARTICLE XXI
+
+# ARTICLE XXI REDISTRICTING OF SENATE, ASSEMBLY, CONGRESSIONAL AND BOARD OF EQUALIZATION DISTRICTS \[SECTION 1. - SEC. 4.\]
+
+<p class="history">Heading of Article 21 amended Nov. 4, 2008, by Prop. 11. Initiative measure.</p>
+
+<a id="sec-XXI-1"></a>
+
+## [SECTION 1.](../../../../src/law/us-ca/CONS/XXI-1.xml "CONSSECTION 1.20101.XXI")
+
+In the year following the year in which the national census is taken under the direction of Congress at the beginning of each decade, the Citizens Redistricting Commission described in Section 2 shall adjust the boundary lines of the congressional, State Senatorial, Assembly, and Board of Equalization districts (also known as “redistricting”) in conformance with the standards and process set forth in Section 2.
+
+<p class="history">Sec. 1 amended Nov. 2, 2010, by Prop. 20. Initiative measure.</p>
+
+<a id="sec-XXI-2"></a>
+
+## [SEC. 2.](../../../../src/law/us-ca/CONS/XXI-2.xml "CONSSEC. 2.20102.XXI")
+
+<a id="sec-XXI-2-a"></a>(a) The Citizens Redistricting Commission shall be created no later than December 31 in 2010, and in each year ending in the number zero thereafter.
+
+<a id="sec-XXI-2-b"></a>(b) The commission shall: (1) conduct an open and transparent process enabling full public consideration of and comment on the drawing of district lines; (2) draw district lines according to the redistricting criteria specified in this article; and (3) conduct themselves with integrity and fairness.
+
+<a id="sec-XXI-2-c"></a><a id="sec-XXI-2-c-1"></a>(c) (1) The selection process is designed to produce a commission that is independent from legislative influence and reasonably representative of this State’s diversity.
+
+<a id="sec-XXI-2-c-2"></a>(2) The commission shall consist of 14 members, as follows: five who are registered with the largest political party in California based on registration, five who are registered with the second largest political party in California based on registration, and four who are not registered with either of the two largest political parties in California based on registration.
+
+<a id="sec-XXI-2-c-3"></a>(3) Each commission member shall be a voter who has been continuously registered in California with the same political party or unaffiliated with a political party and who has not changed political party affiliation for five or more years immediately preceding the date of his or her appointment. Each commission member shall have voted in two of the last three statewide general elections immediately preceding his or her application.
+
+<a id="sec-XXI-2-c-4"></a>(4) The term of office of each member of the commission expires upon the appointment of the first member of the succeeding commission.
+
+<a id="sec-XXI-2-c-5"></a>(5) Nine members of the commission shall constitute a quorum. Nine or more affirmative votes shall be required for any official action. The four final redistricting maps must be approved by at least nine affirmative votes which must include at least three votes of members registered from each of the two largest political parties in California based on registration and three votes from members who are not registered with either of these two political parties.
+
+<a id="sec-XXI-2-c-6"></a>(6) Each commission member shall apply this article in a manner that is impartial and that reinforces public confidence in the integrity of the redistricting process. A commission member shall be ineligible for a period of 10 years beginning from the date of appointment to hold elective public office at the federal, state, county, or city level in this State. A member of the commission shall be ineligible for a period of five years beginning from the date of appointment to hold appointive federal, state, or local public office, to serve as paid staff for, or as a paid consultant to, the Board of Equalization, the Congress, the Legislature, or any individual legislator, or to register as a federal, state or local lobbyist in this State.
+
+<a id="sec-XXI-2-d"></a>(d) The commission shall establish single-member districts for the Senate, Assembly, Congress, and State Board of Equalization pursuant to a mapping process using the following criteria as set forth in the following order of priority:
+
+<a id="sec-XXI-2-d-1"></a>(1) Districts shall comply with the United States Constitution. Congressional districts shall achieve population equality as nearly as is practicable, and Senatorial, Assembly, and State Board of Equalization districts shall have reasonably equal population with other districts for the same office, except where deviation is required to comply with the federal Voting Rights Act or allowable by law.
+
+<a id="sec-XXI-2-d-2"></a>(2) Districts shall comply with the federal Voting Rights Act (42 U.S.C. Sec. 1971 and following).
+
+<a id="sec-XXI-2-d-3"></a>(3) Districts shall be geographically contiguous.
+
+<a id="sec-XXI-2-d-4"></a>(4) The geographic integrity of any city, county, city and county, local neighborhood, or local community of interest shall be respected in a manner that minimizes their division to the extent possible without violating the requirements of any of the preceding subdivisions. A community of interest is a contiguous population which shares common social and economic interests that should be included within a single district for purposes of its effective and fair representation. Examples of such shared interests are those common to an urban area, a rural area, an industrial area, or an agricultural area, and those common to areas in which the people share similar living standards, use the same transportation facilities, have similar work opportunities, or have access to the same media of communication relevant to the election process. Communities of interest shall not include relationships with political parties, incumbents, or political candidates.
+
+<a id="sec-XXI-2-d-5"></a>(5) To the extent practicable, and where this does not conflict with the criteria above, districts shall be drawn to encourage geographical compactness such that nearby areas of population are not bypassed for more distant population.
+
+<a id="sec-XXI-2-d-6"></a>(6) To the extent practicable, and where this does not conflict with the criteria above, each Senate district shall be comprised of two whole, complete, and adjacent Assembly districts, and each Board of Equalization district shall be comprised of 10 whole, complete, and adjacent Senate districts.
+
+<a id="sec-XXI-2-e"></a>(e) The place of residence of any incumbent or political candidate shall not be considered in the creation of a map. Districts shall not be drawn for the purpose of favoring or discriminating against an incumbent, political candidate, or political party.
+
+<a id="sec-XXI-2-f"></a>(f) Districts for the Congress, Senate, Assembly, and State Board of Equalization shall be numbered consecutively commencing at the northern boundary of the State and ending at the southern boundary.
+
+<a id="sec-XXI-2-g"></a>(g) By August 15 in 2011, and in each year ending in the number one thereafter, the commission shall approve four final maps that separately set forth the district boundary lines for the congressional, Senatorial, Assembly, and State Board of Equalization districts. Upon approval, the commission shall certify the four final maps to the Secretary of State.
+
+<a id="sec-XXI-2-h"></a>(h) The commission shall issue, with each of the four final maps, a report that explains the basis on which the commission made its decisions in achieving compliance with the criteria listed in subdivision (d) and shall include definitions of the terms and standards used in drawing each final map.
+
+<a id="sec-XXI-2-i"></a>(i) Each certified final map shall be subject to referendum in the same manner that a statute is subject to referendum pursuant to [Section 9][CONS II-9] of Article II. The date of certification of a final map to the Secretary of State shall be deemed the enactment date for purposes of [Section 9][CONS II-9] of Article II.
+
+<a id="sec-XXI-2-j"></a>(j) If the commission does not approve a final map by at least the requisite votes or if voters disapprove a certified final map in a referendum, the Secretary of State shall immediately petition the California Supreme Court for an order directing the appointment of special masters to adjust the boundary lines of that map in accordance with the redistricting criteria and requirements set forth in subdivisions (d), (e), and (f). Upon its approval of the masters’ map, the court shall certify the resulting map to the Secretary of State, which map shall constitute the certified final map for the subject type of district.
+
+<p class="history">Sec. 2 amended Nov. 2, 2010, by Prop. 20. Initiative measure.</p>
+
+<a id="sec-XXI-3"></a>
+
+## [SEC. 3.](../../../../src/law/us-ca/CONS/XXI-3.xml "CONSSEC. 3.20103.XXI")
+
+<a id="sec-XXI-3-a"></a>(a) The commission has the sole legal standing to defend any action regarding a certified final map, and shall inform the Legislature if it determines that funds or other resources provided for the operation of the commission are not adequate. The Legislature shall provide adequate funding to defend any action regarding a certified map. The commission has sole authority to determine whether the Attorney General or other legal counsel retained by the commission shall assist in the defense of a certified final map.
+
+<a id="sec-XXI-3-b"></a><a id="sec-XXI-3-b-1"></a>(b) (1) The California Supreme Court has original and exclusive jurisdiction in all proceedings in which a certified final map is challenged or is claimed not to have taken timely effect.
+
+<a id="sec-XXI-3-b-2"></a>(2) Any registered voter in this state may file a petition for a writ of mandate or writ of prohibition, within 45 days after the commission has certified a final map to the Secretary of State, to bar the Secretary of State from implementing the plan on the grounds that the filed plan violates this Constitution, the United States Constitution, or any federal or state statute. Any registered voter in this state may also file a petition for a writ of mandate or writ of prohibition to seek relief where a certified final map is subject to a referendum measure that is likely to qualify and stay the timely implementation of the map.
+
+<a id="sec-XXI-3-b-3"></a>(3) The California Supreme Court shall give priority to ruling on a petition for a writ of mandate or a writ of prohibition filed pursuant to paragraph (2). If the court determines that a final certified map violates this Constitution, the United States Constitution, or any federal or state statute, the court shall fashion the relief that it deems appropriate, including, but not limited to, the relief set forth in subdivision (j) of Section 2.
+
+<p class="history">Sec. 3 amended Nov. 2, 2010, by Prop. 20. Initiative measure.</p>
+
+<a id="sec-XXI-4"></a>
+
+## [SEC. 4.](../../../../src/law/us-ca/CONS/XXI-4.xml "CONSSEC. 4.20251564.XXI")
+
+<a id="sec-XXI-4-a"></a>(a) It is the policy of the State of California to support the use of fair, independent, and nonpartisan redistricting commissions nationwide. The people of the State of California call on the Congress of the United States to pass federal legislation and propose an amendment of the United States Constitution to require the use of fair, independent, and nonpartisan redistricting commissions nationwide.
+
+<a id="sec-XXI-4-b"></a>(b) In response to the congressional redistricting in Texas in 2025, and notwithstanding any other provision of this Constitution or existing law, the single-member districts for Congress reflected in Assembly Bill 604 of the 2025–26 Regular Session pursuant to the requirements of Chapter 5 (commencing with [Section 21400][ELEC 21400]) of Division 21 of the Elections Code shall temporarily be used for every congressional election for a term of office commencing on or after the date this subdivision becomes operative and before the certification of new congressional boundary lines drawn by the Citizens Redistricting Commission pursuant to subdivision (d).
+
+<a id="sec-XXI-4-c"></a><a id="sec-XXI-4-c-1"></a>(c) (1) The Attorney General has the sole legal standing to defend any action regarding a congressional district map adopted pursuant to subdivision (b).
+
+<a id="sec-XXI-4-c-2"></a>(2) The California Supreme Court has original and exclusive jurisdiction in all proceedings in which a congressional district map adopted pursuant to subdivision (b) is challenged.
+
+<a id="sec-XXI-4-d"></a>(d) The Citizens Redistricting Commission established pursuant to Section 1 shall continue to adjust the boundary lines of the congressional, State Senatorial, Assembly, and Board of Equalization districts in conformance with the standards and process set forth in Section 2 in 2031, and every 10 years thereafter as provided in Section 1.
+
+<p class="history">Sec. 4 added Nov. 5, 2025, by Prop. 50. Res.Ch. 156, 2025.   Effective December 17, 2025.</p>
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
+
+[CONS II-9]: ../article-ii/README.md#sec-II-9
+[ELEC 21400]: ../../ELEC/division-21/chapter-5.md#sec-21400

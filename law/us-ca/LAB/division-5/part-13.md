@@ -89,7 +89,7 @@ As used in this part:
 
 ## [9152.](../../../../src/law/us-ca/LAB/9152.xml "LAB9152.2023563") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=9152.)
 
-<a id="sec-9152-a"></a>(a) The Safety on Productions Pilot Program is hereby established. Commencing July 1, 2025, until June 30, 2030, inclusive, an employer for a motion picture production that receives a motion picture tax credit pursuant to a tax credit program that succeeds, on or after July 1, 2025, the tax credit program established in Section 17053.98 or 23698 of the Revenue and Taxation Code shall, for that motion picture production, hire or assign a safety advisor for California filming activities by the time the department heads start the preproduction process of planning for construction or high-risk activities to perform a risk assessment and, if required under this part, a specific risk assessment, to be completed in collaboration and consultation with appropriate production personnel, including, but not limited to, department heads and those with specialized knowledge. There shall be a dedicated safety advisor present on every motion picture production in the pilot program who is assigned exclusively to that motion picture production. The safety advisor shall have the authority to determine which worksite is most appropriate to have a physical presence on when multiple production-related activities are taking place in multiple locations.
+<a id="sec-9152-a"></a>(a) The Safety on Productions Pilot Program is hereby established. Commencing July 1, 2025, until June 30, 2030, inclusive, an employer for a motion picture production that receives a motion picture tax credit pursuant to a tax credit program that succeeds, on or after July 1, 2025, the tax credit program established in [Section 17053.98][RTC 17053.98] or 23698 of the Revenue and Taxation Code shall, for that motion picture production, hire or assign a safety advisor for California filming activities by the time the department heads start the preproduction process of planning for construction or high-risk activities to perform a risk assessment and, if required under this part, a specific risk assessment, to be completed in collaboration and consultation with appropriate production personnel, including, but not limited to, department heads and those with specialized knowledge. There shall be a dedicated safety advisor present on every motion picture production in the pilot program who is assigned exclusively to that motion picture production. The safety advisor shall have the authority to determine which worksite is most appropriate to have a physical presence on when multiple production-related activities are taking place in multiple locations.
 
 <a id="sec-9152-b"></a>(b) Any specific risk assessment shall be revised if there are meaningful changes to the proposed activity or location that would change the specific risk assessment or mitigation plan.
 
@@ -107,7 +107,7 @@ As used in this part:
 
 <a id="sec-9152-i"></a><a id="sec-9152-i-1"></a>(i) (1) The Industry-Wide Labor-Management Safety Committee and the California Film Commission shall jointly select an organization or firm to perform a written evaluation of the pilot program. The selected organization or firm shall review and assess the final safety evaluation reports on or before June 30, 2029, and make a nonbinding set of recommendations to the Legislature as to whether the pilot program should be implemented on a permanent basis and to what other motion pictures productions in this state it should, or should not, be extended. The California Film Commission shall not be responsible for the cost of the written evaluation.
 
-<a id="sec-9152-i-2"></a>(2) The report submitted pursuant to paragraph (1) shall be submitted in compliance with Section 9795 of the Government Code.
+<a id="sec-9152-i-2"></a>(2) The report submitted pursuant to paragraph (1) shall be submitted in compliance with [Section 9795][GOV 9795] of the Government Code.
 
 <a id="sec-9152-j"></a>(j)  This section shall remain in effect only until January 1, 2031, and as of that date is repealed.
 
@@ -253,7 +253,7 @@ This part does not apply to the following persons when they are on the perimeter
 
 <a id="sec-9158-a"></a>(a) A registered security guard carrying a firearm in compliance with security guard firearms qualifications established in Sections 7583.2 to 7583.5, inclusive, of the Business and Professions Code, who is employed to provide security to the motion picture production and who, in the scope and the course of that employment, is at all times in possession and control of the firearm.
 
-<a id="sec-9158-b"></a>(b) A sworn peace officer, as defined in Chapter 4.5 (commencing with Section 830) of Title 3 of Part 2 of the Penal Code, or sworn federal law enforcement officer, who is authorized to carry a firearm in the course and scope of the officer’s duties and who, in the scope and the course of their duties, is at all times in possession and control of the firearm.
+<a id="sec-9158-b"></a>(b) A sworn peace officer, as defined in Chapter 4.5 (commencing with [Section 830][PEN 830]) of Title 3 of Part 2 of the Penal Code, or sworn federal law enforcement officer, who is authorized to carry a firearm in the course and scope of the officer’s duties and who, in the scope and the course of their duties, is at all times in possession and control of the firearm.
 
 <p class="history">Added by Stats. 2023, Ch. 56, Sec. 3.   (SB 132)   Effective July 10, 2023.   Operative January 1, 2025, pursuant to Section 9161.</p>
 
@@ -283,7 +283,10 @@ This part shall become operative on January 1, 2025.
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[GOV 9795]: ../../GOV/title-2/division-2.md#sec-9795
 [LAB 6309]: part-1.md#sec-6309
 [LAB 6401.7]: part-1.md#sec-6401.7
 [LAB 9152.5]: #sec-9152.5
 [LAB 9153(a)(4)]: #sec-9153-a-4
+[PEN 830]: ../../PEN/part-2/title-3.md#sec-830
+[RTC 17053.98]: ../../RTC/division-2/part-10/chapter-2.md#sec-17053.98

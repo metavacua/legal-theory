@@ -61,42 +61,67 @@ def _relative(target, page):
     return posixpath.relpath(path, posixpath.dirname(page)) + ('#' + fragment if fragment else '')
 
 
+def _place(x):
+    """(blocks, [whether each is a Markdown line], [subdivision paths that start each], [Label]) of a caml:Content."""
+    blocks, labels = list(caml_md.normalize(x)), subdivisions.place(x)
+    inline = [bool(caml_md.is_inline(b)) for b in blocks]
+    anchors = [[] for _ in blocks]
+    for label in labels:
+        if label.path and label.block is not None and inline[label.block]:
+            anchors[label.block].append(label.path)
+    return blocks, inline, anchors, labels
+
+
+def _paths(anchors, labels):
+    """What tools/links.Reader needs of a section: placed paths, those with an address, whether all are placed."""
+    return {l.path for l in labels if l.path}, {p for a in anchors for p in a}, all(l.path for l in labels)
+
+
 def convert(batch):
-    """[(id, path of the section file)] -> {id: (Markdown lines, [anchors before each line], [Label])}."""
+    """[(id, path of the section file)] -> {id: (Markdown lines, [anchors before each line], [inline], [Label])}."""
     content = {i: etree.parse(path).getroot() for i, path in batch}
     markdown = pandoc_md.to_markdown(content)
     out = {}
     for i, x in content.items():
-        blocks, labels = list(caml_md.normalize(x)), subdivisions.place(x)
+        blocks, inline, anchors, labels = _place(x)
         if len(markdown[i]) != len(blocks):
             raise pandoc_md.Failed('%s: %d blocks but %d Markdown lines' % (i, len(blocks), len(markdown[i])))
-        inline = [bool(caml_md.is_inline(b)) for b in blocks]
-        anchors = [[] for _ in blocks]
-        for label in labels:
-            if label.path and label.block is not None and inline[label.block]:
-                anchors[label.block].append(label.path)
         out[i] = markdown[i], anchors, inline, labels
+    return out
+
+
+def addresses(batch):
+    """[(id, path of the section file)] -> {id: _paths} for the sections with labels, without converting the text."""
+    out = {}
+    for i, path in batch:
+        _, _, anchors, labels = _place(etree.parse(path).getroot())
+        if labels:
+            out[i] = _paths(anchors, labels)
     return out
 
 
 class Writer:
     """Holds the whole law: a page of one code links to pages of the others."""
 
-    def __init__(self, law_dir, processes=None):
+    def __init__(self, law_dir, codes=None, processes=None):
+        """codes: the codes to write, or None for all and the tree's README.md. Their pages are the same either way:
+        of the other codes only the addresses are worked out, which links need."""
         pandoc_md.check_version()
         self.law = law = layout.load(law_dir)
-        wanted = [(s.id, os.path.join(law_dir, s.file)) for s in sorted(law.sections.values(), key=lambda s: s.file)]
-        self.text, self.refused = {}, collections.Counter()
-        batches = [wanted[i:i + BATCH] for i in range(0, len(wanted), BATCH)]
+        self.whole, self.codes = codes is None, sorted(law.tops if codes is None else codes)
+        here, there = [], []
+        for s in sorted(law.sections.values(), key=lambda s: s.file):
+            (here if s.code in self.codes else there).append((s.id, os.path.join(law_dir, s.file)))
+        self.text, self.paths, self.refused = {}, {}, collections.Counter()
         with multiprocessing.Pool(processes) as pool:
-            for converted in pool.imap_unordered(convert, batches):
+            for converted in pool.imap_unordered(convert, [here[i:i + BATCH] for i in range(0, len(here), BATCH)]):
                 self.text.update(converted)
-        paths = {}
+            for found in pool.imap_unordered(addresses, [there[i:i + BATCH] for i in range(0, len(there), BATCH)]):
+                self.paths.update(found)
         for i, (_, anchors, _, labels) in self.text.items():
             if labels:
-                paths[i] = ({l.path for l in labels if l.path}, {p for a in anchors for p in a}, all(l.path for l in labels))
-        self.reader = links.Reader(law, paths)
-        self.paths = paths
+                self.paths[i] = _paths(anchors, labels)
+        self.reader = links.Reader(law, self.paths)
 
     def target(self, section, path):
         """The address of a section, or of the nearest subdivision of it, down to path, that has an anchor."""
@@ -182,14 +207,15 @@ class Writer:
         return '\n'.join(out + ['', NOTICE, ''])
 
     def pages(self):
-        """(name, text) of every file, README.md last."""
+        """(name, text) of every file, README.md last if all codes are written."""
         self.refused.clear()
-        for code in sorted(self.law.tops):
+        for code in self.codes:
             yield code + '/README.md', self.contents(code)
             for n in self.law.nodes[code]:
                 if n.owns_page:
                     yield n.page, self.page(n)
-        yield ROOT_PAGE, self.root()
+        if self.whole:
+            yield ROOT_PAGE, self.root()
 
     def root(self):
         law = self.law
@@ -277,19 +303,19 @@ def render_index(law_dir):
     count = {}
     for r in rows:
         count[r['code']] = count.get(r['code'], 0) + 1
-    ids = {r['law_section_id'] for r in rows}
+    ids = {r['law_section_id']: (r['code'], r['section']) for r in rows}
     table = [r for r in pubinfo.read_table(os.path.join(law_dir, 'LAW_SECTION_TBL.dat')) if r[pubinfo.S_ID] in ids]
     dates = {r[pubinfo.S_ID]: r[pubinfo.S_EFFECTIVE][:10] for r in table}
     versions = {}
     for r in table:
-        key = (r[pubinfo.S_CODE], r[pubinfo.S_SECTION])
+        key = ids[r[pubinfo.S_ID]]
         versions[key] = versions.get(key, 0) + 1
     undated = [i for i in dates if dates[i] == 'NULL']
     later = [r for r in table if dates[r[pubinfo.S_ID]] != 'NULL' and dates[r[pubinfo.S_ID]] > downloaded]
     per_day = {}
     for r in later:
         per_day[dates[r[pubinfo.S_ID]]] = per_day.get(dates[r[pubinfo.S_ID]], 0) + 1
-    alone = sum(versions[(r[pubinfo.S_CODE], r[pubinfo.S_SECTION])] == 1 for r in later)
+    alone = sum(versions[ids[r[pubinfo.S_ID]]] == 1 for r in later)
     out = ['---',
            'source: %s' % url,
            'archive_sha256: %s' % (sha or 'null'),

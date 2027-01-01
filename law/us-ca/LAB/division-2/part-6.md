@@ -165,7 +165,7 @@ The Labor Commissioner may establish and maintain a Farm Labor Contractor Specia
 
 <a id="sec-1684-a-8-B"></a>(B) Sexual harassment prevention training shall consist of training administered by a licensee or appropriate designee of the licensee. Sexual harassment training for each agricultural employee shall be in the language understood by that employee. The person may comply with this language requirement either by providing the training in that language or by having the training interpreted for the employee in the language that they understand.
 
-<a id="sec-1684-a-8-C"></a>(C) Sexual harassment prevention training shall include, at a minimum, components of the following as consistent with Section 12950 of the Government Code:
+<a id="sec-1684-a-8-C"></a>(C) Sexual harassment prevention training shall include, at a minimum, components of the following as consistent with [Section 12950][GOV 12950] of the Government Code:
 
 <a id="sec-1684-a-8-C-i"></a>(i) The illegality of sexual harassment.
 
@@ -201,7 +201,7 @@ The Labor Commissioner may establish and maintain a Farm Labor Contractor Specia
 
 <a id="sec-1684-d-1"></a>(1) Has satisfactorily completed the examination during the immediately preceding two years.
 
-<a id="sec-1684-d-2"></a>(2) Has not during the preceding year been found to be in violation of any applicable laws or regulations, including, but not limited to, Division 7 (commencing with Section 12500) of the Food and Agricultural Code, subdivisions (j) and (k) of Section 12940 of, and Section 12950 or 12950.1 of, the Government Code, Part 1 (commencing with Section 17000) of Division 13 of the Health and Safety Code, Division 2 (commencing with [Section 200][LAB 200]), Division 4 (commencing with [Section 3200][LAB 3200]), and Division 5 (commencing with [Section 6300][LAB 6300]) of this code, and Chapter 1 (commencing with Section 12500) of Division 6 of the Vehicle Code.
+<a id="sec-1684-d-2"></a>(2) Has not during the preceding year been found to be in violation of any applicable laws or regulations, including, but not limited to, Division 7 (commencing with [Section 12500][FAC 12500]) of the Food and Agricultural Code, subdivisions (j) and (k) of Section 12940 of, and Section 12950 or 12950.1 of, the Government Code, Part 1 (commencing with [Section 17000][HSC 17000]) of Division 13 of the Health and Safety Code, Division 2 (commencing with [Section 200][LAB 200]), Division 4 (commencing with [Section 3200][LAB 3200]), and Division 5 (commencing with [Section 6300][LAB 6300]) of this code, and Chapter 1 (commencing with [Section 12500][VEH 12500]) of Division 6 of the Vehicle Code.
 
 <a id="sec-1684-d-3"></a>(3) Has, for each year since the license was obtained, enrolled and participated in at least eight hours of relevant, educational classes, chosen from a list of approved classes prepared by the Labor Commissioner.
 
@@ -299,7 +299,7 @@ The Labor Commissioner may revoke, suspend, or refuse to renew any license if it
 
 <a id="sec-1690-d"></a>(d) The licensee, or any agent of the licensee, has violated, or has willfully aided or abetted any person in the violation of, or failed to comply with, any law of the State of California regulating the employment of employees in agriculture, the payment of wages to farm employees, or the conditions, terms, or places of employment affecting the health and safety of farm employees, which is applicable to the business, activities, or operations of the licensee in his or her capacity as a farm labor contractor.
 
-<a id="sec-1690-e"></a>(e) The licensee, or any agent of the licensee, has failed to comply with any provisions of the Vehicle Code pertaining to a farm labor vehicle, as described in Section 322 of the Vehicle Code, under the licensee’s control, or has allowed a farm labor vehicle under his or her control to be operated by a driver without a valid driver’s license and certificate required pursuant to Section 12519 of the Vehicle Code.
+<a id="sec-1690-e"></a>(e) The licensee, or any agent of the licensee, has failed to comply with any provisions of the Vehicle Code pertaining to a farm labor vehicle, as described in [Section 322][VEH 322] of the Vehicle Code, under the licensee’s control, or has allowed a farm labor vehicle under his or her control to be operated by a driver without a valid driver’s license and certificate required pursuant to [Section 12519][VEH 12519] of the Vehicle Code.
 
 <a id="sec-1690-f"></a>(f) The licensee has been found, by a court or the Secretary of Labor, to have violated any provision of the federal Migrant and Seasonal Agricultural Worker Protection Act (29 U.S.C. Sec. 1801 et seq.), provided that the licensee is required to register as a farm labor contractor pursuant to federal law.
 
@@ -311,9 +311,9 @@ The Labor Commissioner may revoke, suspend, or refuse to renew any license if it
 
 ### [1690.1.](../../../../src/law/us-ca/LAB/1690.1.xml "LAB1690.1.20147504") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1690.1.)
 
-<a id="sec-1690.1-a"></a><a id="sec-1690.1-a-1"></a>(a) (1) If a licensee fails to remit the proper amount of worker contributions required by Chapter 4 (commencing with Section 901) of Part 1 of Division 1 of the Unemployment Insurance Code, or the Employment Development Department has made an assessment for unpaid worker contributions against the licensee that is final, the Labor Commissioner shall, upon written notice by the Employment Development Department, refuse to issue or renew the license of that licensee until the licensee has fully paid the amount of delinquency for the unpaid worker contributions.
+<a id="sec-1690.1-a"></a><a id="sec-1690.1-a-1"></a>(a) (1) If a licensee fails to remit the proper amount of worker contributions required by Chapter 4 (commencing with [Section 901][UIC 901]) of Part 1 of Division 1 of the Unemployment Insurance Code, or the Employment Development Department has made an assessment for unpaid worker contributions against the licensee that is final, the Labor Commissioner shall, upon written notice by the Employment Development Department, refuse to issue or renew the license of that licensee until the licensee has fully paid the amount of delinquency for the unpaid worker contributions.
 
-<a id="sec-1690.1-a-2"></a>(2) The Labor Commissioner shall not, however, refuse to renew the license of a licensee under this section until the assessment for unpaid worker contributions is final and unpaid, and the licensee has exhausted, or failed to seek, his or her right of administrative review of that final assessment, pursuant to Chapter 4 (commencing with Section 901) of Part 1 of Division 1 of the Unemployment Insurance Code.
+<a id="sec-1690.1-a-2"></a>(2) The Labor Commissioner shall not, however, refuse to renew the license of a licensee under this section until the assessment for unpaid worker contributions is final and unpaid, and the licensee has exhausted, or failed to seek, his or her right of administrative review of that final assessment, pursuant to Chapter 4 (commencing with [Section 901][UIC 901]) of Part 1 of Division 1 of the Unemployment Insurance Code.
 
 <a id="sec-1690.1-b"></a>(b) If any licensee fails to remit the amounts required by [Section 227][LAB 227], the Labor Commissioner shall refuse to issue or renew the license of the licensee until the delinquent amount has been paid in full.
 
@@ -383,7 +383,7 @@ If a licensee has departed from the state or has left the jurisdiction in which 
 
 <a id="sec-1695-a-8"></a>(8) Register annually with the agricultural commissioner of the county or counties in which the labor contractor has contracted with a grower.
 
-<a id="sec-1695-a-9"></a>(9) Provide information and training on applicable laws and regulations governing worker safety, including the requirements of Article 10.5 (commencing with Section 12980) of Chapter 2 of Division 7 of the Food and Agricultural Code, sexual harassment, or regulating the terms and conditions of agricultural employment, to each crewleader, foreperson, or other employee whose duties include the supervision, direction, or control of any agricultural worker on behalf of a licensee, or pursuant to, a contract or agreement for agricultural services entered into with a licensee.
+<a id="sec-1695-a-9"></a>(9) Provide information and training on applicable laws and regulations governing worker safety, including the requirements of Article 10.5 (commencing with [Section 12980][FAC 12980]) of Chapter 2 of Division 7 of the Food and Agricultural Code, sexual harassment, or regulating the terms and conditions of agricultural employment, to each crewleader, foreperson, or other employee whose duties include the supervision, direction, or control of any agricultural worker on behalf of a licensee, or pursuant to, a contract or agreement for agricultural services entered into with a licensee.
 
 <a id="sec-1695-b"></a>(b) The board of supervisors of a county may establish fees to be charged each licensee for the recovery of the actual costs incurred by commissioners in the administration of registrations and change of address and the issuance of proofs of registration.
 
@@ -521,7 +521,7 @@ All vehicles used by a licensee or his or her employees or agents for the transp
 
 ### [1696.3.](../../../../src/law/us-ca/LAB/1696.3.xml "LAB1696.3.1963209") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1696.3.)
 
-Any farm labor contractor or person employed by a farm labor contractor who operates a bus or truck in the transportation of individuals in connection with the business, activities, or operations of a farm labor contractor shall be licensed as required by Section 12519 of the Vehicle Code.
+Any farm labor contractor or person employed by a farm labor contractor who operates a bus or truck in the transportation of individuals in connection with the business, activities, or operations of a farm labor contractor shall be licensed as required by [Section 12519][VEH 12519] of the Vehicle Code.
 
 <p class="history">Amended by Stats. 1963, Ch. 209.</p>
 
@@ -529,7 +529,7 @@ Any farm labor contractor or person employed by a farm labor contractor who oper
 
 ### [1696.4.](../../../../src/law/us-ca/LAB/1696.4.xml "LAB1696.4.19995561") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1696.4.)
 
-<a id="sec-1696.4-a"></a>(a) All vehicles defined in Section 322 of the Vehicle Code, including those described in Section 1696.3, used by a farm labor contractor for the transportation of individuals in his or her operations as a farm labor contractor, including, but not limited to, vehicles not owned by that contractor, shall be registered with the Labor Commissioner. The registration shall include the name of the owner and driver of the vehicle, and the license number and description of the vehicle. The Labor Commissioner shall require, as a condition of registration, that the farm labor contractor submit evidence showing that the contractor has in effect an insurance policy applicable to the vehicle, as required by [Section 1695][LAB 1695].
+<a id="sec-1696.4-a"></a>(a) All vehicles defined in [Section 322][VEH 322] of the Vehicle Code, including those described in Section 1696.3, used by a farm labor contractor for the transportation of individuals in his or her operations as a farm labor contractor, including, but not limited to, vehicles not owned by that contractor, shall be registered with the Labor Commissioner. The registration shall include the name of the owner and driver of the vehicle, and the license number and description of the vehicle. The Labor Commissioner shall require, as a condition of registration, that the farm labor contractor submit evidence showing that the contractor has in effect an insurance policy applicable to the vehicle, as required by [Section 1695][LAB 1695].
 
 <a id="sec-1696.4-b"></a>(b) Commencing on April 1, 2000, and quarterly thereafter, the Labor Commissioner shall provide the Commissioner of the California Highway Patrol with a list of all vehicles registered pursuant to subdivision (a).
 
@@ -557,7 +557,7 @@ Every licensee shall, at the time of each payment of wages, which shall be not l
 
 ### [1696.8.](../../../../src/law/us-ca/LAB/1696.8.xml "LAB1696.8.20011574") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1696.8.)
 
-<a id="sec-1696.8-a"></a>(a) The director shall establish a Farm Labor Contractor Enforcement Unit. The unit shall develop a program to provide technical assistance to a district attorney’s office that establishes a local farm labor contractor enforcement unit. A local farm labor contractor enforcement unit established pursuant to this section shall, whenever possible, coordinate its enforcement efforts with the Rural Crime Prevention Program in its jurisdiction, if any, established pursuant to Section 14171 of the Penal Code. Any funds appropriated to the department for purposes of this section shall be administered and allocated by the director.
+<a id="sec-1696.8-a"></a>(a) The director shall establish a Farm Labor Contractor Enforcement Unit. The unit shall develop a program to provide technical assistance to a district attorney’s office that establishes a local farm labor contractor enforcement unit. A local farm labor contractor enforcement unit established pursuant to this section shall, whenever possible, coordinate its enforcement efforts with the Rural Crime Prevention Program in its jurisdiction, if any, established pursuant to [Section 14171][PEN 14171] of the Penal Code. Any funds appropriated to the department for purposes of this section shall be administered and allocated by the director.
 
 <a id="sec-1696.8-b"></a>(b) A local farm labor contractor enforcement unit that receives technical assistance pursuant to this section shall concentrate enhanced prosecution efforts and resources on the prosecution of farm labor contractors who violate a state law regulating wages. For purposes of this subdivision, “enhanced prosecution efforts and resources” include, but are not limited to, all of the following:
 
@@ -737,7 +737,7 @@ A farm labor contractor successor to any predecessor farm labor contractor that 
 
 ### [1699.](../../../../src/law/us-ca/LAB/1699.xml "LAB1699.1967125") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1699.)
 
-The Labor Commissioner may, in accordance with the provisions of Chapter 4.5 (commencing with Section 11371), Part 1, Division 3, Title 2 of the Government Code, adopt, amend, and repeal such rules and regulations as are reasonably necessary for the purpose of enforcing and administering this chapter and as are not inconsistent with this chapter.
+The Labor Commissioner may, in accordance with the provisions of Chapter 4.5 (commencing with [Section 11371][GOV 11371]), Part 1, Division 3, Title 2 of the Government Code, adopt, amend, and repeal such rules and regulations as are reasonably necessary for the purpose of enforcing and administering this chapter and as are not inconsistent with this chapter.
 
 <p class="history">Amended by Stats. 1967, Ch. 125.</p>
 
@@ -871,7 +871,7 @@ Upon receipt of an application for a license the Labor Commissioner may cause an
 
 #### [1700.8.](../../../../src/law/us-ca/LAB/1700.8.xml "LAB1700.8.1959888") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1700.8.)
 
-The commissioner upon proper notice and hearing may refuse to grant a license. The proceedings shall be conducted in accordance with Chapter 5 (commencing at Section 11500) of Part 1 of Division 3 of Title 2 of the Government Code and the commissioner shall have all the power granted therein.
+The commissioner upon proper notice and hearing may refuse to grant a license. The proceedings shall be conducted in accordance with Chapter 5 (commencing at [Section 11500][GOV 11500]) of Part 1 of Division 3 of Title 2 of the Government Code and the commissioner shall have all the power granted therein.
 
 <p class="history">Added by Stats. 1959, Ch. 888.</p>
 
@@ -1029,7 +1029,7 @@ The Labor Commissioner may revoke or suspend any license when it is shown that a
 
 #### [1700.22.](../../../../src/law/us-ca/LAB/1700.22.xml "LAB1700.22.1959888") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1700.22.)
 
-Before revoking or suspending any license, the Labor Commissioner shall afford the holder of such license an opportunity to be heard in person or by counsel. The proceedings shall be conducted in accordance with Chapter 5 (commencing at Section 11500) of Part 1 of Division 3 of Title 2 of the Government Code, and the commissioner shall have all the powers granted therein.
+Before revoking or suspending any license, the Labor Commissioner shall afford the holder of such license an opportunity to be heard in person or by counsel. The proceedings shall be conducted in accordance with Chapter 5 (commencing at [Section 11500][GOV 11500]) of Part 1 of Division 3 of Title 2 of the Government Code, and the commissioner shall have all the powers granted therein.
 
 <p class="history">Added by Stats. 1959, Ch. 888.</p>
 
@@ -1119,7 +1119,7 @@ Every talent agency shall post in a conspicuous place in the office of such tale
 
 #### [1700.29.](../../../../src/law/us-ca/LAB/1700.29.xml "LAB1700.29.1959888") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1700.29.)
 
-The Labor Commissioner may, in accordance with the provisions of Chapter 4 (commencing at Section 11370), Part 1, Division 3, Title 2 of the Government Code, adopt, amend, and repeal such rules and regulations as are reasonably necessary for the purpose of enforcing and administering this chapter and as are not inconsistent with this chapter.
+The Labor Commissioner may, in accordance with the provisions of Chapter 4 (commencing at [Section 11370][GOV 11370]), Part 1, Division 3, Title 2 of the Government Code, adopt, amend, and repeal such rules and regulations as are reasonably necessary for the purpose of enforcing and administering this chapter and as are not inconsistent with this chapter.
 
 <p class="history">Added by Stats. 1959, Ch. 888.</p>
 
@@ -1255,11 +1255,11 @@ Notwithstanding [Section 1700.44][LAB 1700.44], a provision in a contract provid
 
 <a id="sec-1700.45-d"></a>(d) If the contract provides that the Labor Commissioner or his or her authorized representative has the right to attend all arbitration hearings.
 
-Except as otherwise provided in this section, any arbitration shall be governed by the provisions of Title 9 (commencing with Section 1280) of Part 3 of the Code of Civil Procedure.
+Except as otherwise provided in this section, any arbitration shall be governed by the provisions of Title 9 (commencing with [Section 1280][CCP 1280]) of Part 3 of the Code of Civil Procedure.
 
 If there is an arbitration provision in a contract, the contract need not provide that the talent agency agrees to refer any controversy between the applicant and the talent agency regarding the terms of the contract to the Labor Commissioner for adjustment, and [Section 1700.44][LAB 1700.44] shall not apply to controversies pertaining to the contract.
 
-A provision in a contract providing for the decision by arbitration of any controversy arising under this chapter which does not meet the requirements of this section is not made valid by Section 1281 of the Code of Civil Procedure.
+A provision in a contract providing for the decision by arbitration of any controversy arising under this chapter which does not meet the requirements of this section is not made valid by [Section 1281][CCP 1281] of the Code of Civil Procedure.
 
 <p class="history">Amended by Stats. 1986, Ch. 488, Sec. 16.</p>
 
@@ -1311,7 +1311,7 @@ It shall be unlawful for any licensee to refuse to represent any artist on accou
 
 <a id="sec-1700.52-a"></a>(a) Prior to the issuance of an entertainment work permit to a minor pursuant to [Section 1308.5][LAB 1308.5], the parent or legal guardian of a minor between 14 to 17 years of age, inclusive, hereafter “age-eligible minor,” shall do all of the following:
 
-<a id="sec-1700.52-a-1"></a>(1) Ensure that the minor completes training in sexual harassment prevention, retaliation, and reporting resources using the online training course made available on the internet website of the Civil Rights Department pursuant to Section 12950.1 of the Government Code. The minor shall be accompanied by a parent or legal guardian for the training.
+<a id="sec-1700.52-a-1"></a>(1) Ensure that the minor completes training in sexual harassment prevention, retaliation, and reporting resources using the online training course made available on the internet website of the Civil Rights Department pursuant to [Section 12950.1][GOV 12950.1] of the Government Code. The minor shall be accompanied by a parent or legal guardian for the training.
 
 <a id="sec-1700.52-a-2"></a>(2) Certify to the Labor Commissioner that the training has been completed.
 
@@ -1563,7 +1563,7 @@ A written or verbal solicitation or advertisement for an artist to perform or de
 
 #### [1703.3.](../../../../src/law/us-ca/LAB/1703.3.xml "LAB1703.3.20092863") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1703.3.)
 
-<a id="sec-1703.3-a"></a>(a) Prior to advertising or engaging in business, a talent service shall file with the Labor Commissioner a bond in the amount of fifty thousand dollars (\$50,000) or a deposit in lieu of the bond pursuant to Section 995.710 of the Code of Civil Procedure. The bond shall be executed by a corporate surety qualified to do business in this state and conditioned upon compliance with this chapter. The total aggregate liability on the bond shall be limited to fifty thousand dollars (\$50,000). The bond may be terminated pursuant to Section 995.440 of, or Article 13 (commencing with Section 996.310) of Chapter 2 of Title 14 of Part 2 of, the Code of Civil Procedure.
+<a id="sec-1703.3-a"></a>(a) Prior to advertising or engaging in business, a talent service shall file with the Labor Commissioner a bond in the amount of fifty thousand dollars (\$50,000) or a deposit in lieu of the bond pursuant to [Section 995.710][CCP 995.710] of the Code of Civil Procedure. The bond shall be executed by a corporate surety qualified to do business in this state and conditioned upon compliance with this chapter. The total aggregate liability on the bond shall be limited to fifty thousand dollars (\$50,000). The bond may be terminated pursuant to Section 995.440 of, or Article 13 (commencing with Section 996.310) of Chapter 2 of Title 14 of Part 2 of, the Code of Civil Procedure.
 
 <a id="sec-1703.3-b"></a>(b) The bond required by this section shall be in favor of, and payable to, the people of the State of California and shall be for the benefit of any person injured by any unlawful act, omission, or failure to provide the services of the talent service.
 
@@ -1595,7 +1595,7 @@ A written or verbal solicitation or advertisement for an artist to perform or de
 
 <a id="sec-1703.3-d-9"></a>(9) This subdivision applies to all deposits retained by the Labor Commissioner. The Labor Commissioner shall notify each assignor of a deposit it retains and of the applicability of this section.
 
-<a id="sec-1703.3-d-10"></a>(10) Compliance with Sections 1700.15 and 1700.16 of this code or Section 1812.503, 1812.510, or 1812.515 of the Civil Code shall not satisfy the requirements of this section.
+<a id="sec-1703.3-d-10"></a>(10) Compliance with Sections 1700.15 and 1700.16 of this code or [Section 1812.503][CIV 1812.503], 1812.510, or 1812.515 of the Civil Code shall not satisfy the requirements of this section.
 
 <p class="history">Added by Stats. 2009, Ch. 286, Sec. 3.   (AB 1319)   Effective January 1, 2010.</p>
 
@@ -1653,15 +1653,15 @@ This article does not apply to any of the following:
 
 <a id="sec-1703.6-b"></a><a id="sec-1703.6-b-1"></a>(b) (1) A private educational institution established solely for educational purposes which, as a part of its curriculum, offers employment counseling to its student body and satisfies either of the following:
 
-<a id="sec-1703.6-b-1-A"></a>(A) The institution conforms to the requirements of Article 5 (commencing with Section 33190) of Chapter 2 of Part 20 of Division 2 of Title 2 of the Education Code.
+<a id="sec-1703.6-b-1-A"></a>(A) The institution conforms to the requirements of Article 5 (commencing with [Section 33190][EDC 33190]) of Chapter 2 of Part 20 of Division 2 of Title 2 of the Education Code.
 
 <a id="sec-1703.6-b-1-B"></a>(B) More than 90 percent of the students to whom instruction, training, or education is provided during any semester or other term of instruction have completed or terminated their secondary education or are beyond the age of compulsory high school attendance. A person claiming exemption under this subparagraph shall maintain adequate records to establish the age of its students, including the name, date of birth, principal residence address, principal telephone number, driver’s license number and state of issuance thereof, and dates of attendance, and shall make them available for inspection and copying within 24 hours of a written request by the Labor Commissioner, the Attorney General, a district attorney, a city attorney, or a state or local law enforcement agency. The inspecting party shall maintain the confidentiality of any personal identifying information contained in the records maintained pursuant to this section, and shall not share, sell, or transfer the information to any third party unless it is otherwise authorized by state or federal law.
 
 <a id="sec-1703.6-b-2"></a>(2) A person claiming an exemption under this subdivision has the burden of producing evidence to establish the exemption.
 
-<a id="sec-1703.6-c"></a>(c) A psychologist or psychological corporation, licensed pursuant to Chapter 6.6 (commencing with Section 2900) of Division 2 of the Business and Professions Code, that provides psychological assessment, career or occupational counseling, or consultation and related professional services within the scope of its practice.
+<a id="sec-1703.6-c"></a>(c) A psychologist or psychological corporation, licensed pursuant to Chapter 6.6 (commencing with [Section 2900][BPC 2900]) of Division 2 of the Business and Professions Code, that provides psychological assessment, career or occupational counseling, or consultation and related professional services within the scope of its practice.
 
-<a id="sec-1703.6-d"></a>(d) An educational psychologist, licensed pursuant to Article 1 (commencing with Section 4980) of Chapter 13 of Division 2 of the Business and Professions Code, who provides counseling services within the scope of his or her practice.
+<a id="sec-1703.6-d"></a>(d) An educational psychologist, licensed pursuant to Article 1 (commencing with [Section 4980][BPC 4980]) of Chapter 13 of Division 2 of the Business and Professions Code, who provides counseling services within the scope of his or her practice.
 
 <a id="sec-1703.6-e"></a>(e) A talent listing service, if all of the following apply:
 
@@ -1733,7 +1733,7 @@ The provisions of this chapter are not exclusive and do not relieve a person sub
 
 #### [1705.1.](../../../../src/law/us-ca/LAB/1705.1.xml "LAB1705.1.20092863") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1705.1.)
 
-The remedies provided in this chapter are not exclusive and shall be in addition to any other remedies or procedures provided in any other law, including Section 17500 of the Business and Professions Code.
+The remedies provided in this chapter are not exclusive and shall be in addition to any other remedies or procedures provided in any other law, including [Section 17500][BPC 17500] of the Business and Professions Code.
 
 <p class="history">Added by Stats. 2009, Ch. 286, Sec. 3.   (AB 1319)   Effective January 1, 2010.</p>
 
@@ -1795,7 +1795,7 @@ Compliance with this chapter does not satisfy and is not a substitute for the re
 
 <a id="sec-1706-c-2-B"></a><a id="sec-1706-c-2-B-i"></a>(B) (i) The Department of Justice shall review the information returned from the Federal Bureau of Investigation and compile and disseminate a response to the Labor Commissioner.
 
-<a id="sec-1706-c-2-B-ii"></a>(ii) The Department of Justice’s response shall provide both state and federal criminal history information pursuant to paragraph (1) of subdivision (p) of Section 11105 of the Penal Code.
+<a id="sec-1706-c-2-B-ii"></a>(ii) The Department of Justice’s response shall provide both state and federal criminal history information pursuant to [paragraph (1) of subdivision (p) of Section 11105][PEN 11105(p)(1)] of the Penal Code.
 
 <a id="sec-1706-c-2-C"></a>(C) The Labor Commissioner shall request from the Department of Justice subsequent arrest notification service, as provided pursuant to Section 11105.2 of the Penal Code, for each person who submitted fingerprint images and the related information pursuant to paragraph (1).
 
@@ -1883,6 +1883,22 @@ The remedies provided in this chapter are not exclusive and are in addition to a
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 17500]: ../../BPC/division-7/part-3.md#sec-17500
+[BPC 2900]: ../../BPC/division-2/chapter-6.6.md#sec-2900
+[BPC 4980]: ../../BPC/division-2/chapter-13.md#sec-4980
+[CCP 1280]: ../../CCP/part-3/title-9.md#sec-1280
+[CCP 1281]: ../../CCP/part-3/title-9.md#sec-1281
+[CCP 995.710]: ../../CCP/part-2/title-14.md#sec-995.710
+[CIV 1812.503]: ../../CIV/division-3/part-4/title-2.91.md#sec-1812.503
+[EDC 33190]: ../../EDC/title-2/division-2.md#sec-33190
+[FAC 12500]: ../../FAC/division-7/chapter-1.md#sec-12500
+[FAC 12980]: ../../FAC/division-7/chapter-2.md#sec-12980
+[GOV 11370]: ../../GOV/title-2/division-3/part-1/chapter-4.md#sec-11370
+[GOV 11371]: ../../GOV/title-2/division-3/part-1/chapter-4.md#sec-11371
+[GOV 11500]: ../../GOV/title-2/division-3/part-1/chapter-5.md#sec-11500
+[GOV 12950]: ../../GOV/title-2/division-3/part-2.8.md#sec-12950
+[GOV 12950.1]: ../../GOV/title-2/division-3/part-2.8.md#sec-12950.1
+[HSC 17000]: ../../HSC/division-13/part-1.md#sec-17000
 [LAB 1117]: part-3.md#sec-1117
 [LAB 1171]: part-4.md#sec-1171
 [LAB 1197.1]: part-4.md#sec-1197.1
@@ -1933,3 +1949,9 @@ The remedies provided in this chapter are not exclusive and are in addition to a
 [LAB 6300]: ../division-5/part-1.md#sec-6300
 [LAB 98]: ../division-1/chapter-4.md#sec-98
 [LAB 98.6]: ../division-1/chapter-4.md#sec-98.6
+[PEN 11105(p)(1)]: ../../PEN/part-4/title-1.md#sec-11105-p-1
+[PEN 14171]: ../../PEN/part-4/title-11.5.md#sec-14171
+[UIC 901]: ../../UIC/division-1/part-1/chapter-4.md#sec-901
+[VEH 12500]: ../../VEH/division-6/chapter-1.md#sec-12500
+[VEH 12519]: ../../VEH/division-6/chapter-1.md#sec-12519
+[VEH 322]: ../../VEH/division-1/README.md#sec-322

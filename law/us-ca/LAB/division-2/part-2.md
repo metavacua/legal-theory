@@ -41,7 +41,7 @@ For purposes of this chapter, the following terms shall have the following meani
 
 <a id="sec-510-a-3"></a>(3) An alternative workweek schedule to which this chapter is inapplicable pursuant to [Section 554][LAB 554].
 
-<a id="sec-510-b"></a>(b) Time spent commuting to and from the first place at which an employee’s presence is required by the employer shall not be considered to be a part of a day’s work, when the employee commutes in a vehicle that is owned, leased, or subsidized by the employer and is used for the purpose of ridesharing, as defined in Section 522 of the Vehicle Code.
+<a id="sec-510-b"></a>(b) Time spent commuting to and from the first place at which an employee’s presence is required by the employer shall not be considered to be a part of a day’s work, when the employee commutes in a vehicle that is owned, leased, or subsidized by the employer and is used for the purpose of ridesharing, as defined in [Section 522][VEH 522] of the Vehicle Code.
 
 <a id="sec-510-c"></a>(c) This section does not affect, change, or limit an employer’s liability under the workers’ compensation law.
 
@@ -57,7 +57,7 @@ For purposes of this chapter, the following terms shall have the following meani
 
 <a id="sec-511-c"></a>(c) An employer shall not reduce an employee’s regular rate of hourly pay as a result of the adoption, repeal, or nullification of an alternative workweek schedule.
 
-<a id="sec-511-d"></a>(d) An employer shall make a reasonable effort to find a work schedule not to exceed eight hours in a workday, in order to accommodate any affected employee who was eligible to vote in an election authorized by this section and who is unable to work the alternative schedule hours established as the result of that election. An employer shall be permitted to provide a work schedule not to exceed eight hours in a workday to accommodate any employee who was hired after the date of the election and who is unable to work the alternative schedule established as the result of that election. An employer shall explore any available reasonable alternative means of accommodating the religious belief or observance of an affected employee that conflicts with an adopted alternative workweek schedule, in the manner provided by subdivision (j) of Section 12940 of the Government Code.
+<a id="sec-511-d"></a>(d) An employer shall make a reasonable effort to find a work schedule not to exceed eight hours in a workday, in order to accommodate any affected employee who was eligible to vote in an election authorized by this section and who is unable to work the alternative schedule hours established as the result of that election. An employer shall be permitted to provide a work schedule not to exceed eight hours in a workday to accommodate any employee who was hired after the date of the election and who is unable to work the alternative schedule established as the result of that election. An employer shall explore any available reasonable alternative means of accommodating the religious belief or observance of an affected employee that conflicts with an adopted alternative workweek schedule, in the manner provided by [subdivision (j) of Section 12940][GOV 12940(j)] of the Government Code.
 
 <a id="sec-511-e"></a>(e) The results of any election conducted pursuant to this section shall be reported by an employer to the Division of Labor Standards Enforcement within 30 days after the results are final.
 
@@ -79,7 +79,7 @@ For purposes of this chapter, the following terms shall have the following meani
 
 <a id="sec-512-b"></a><a id="sec-512-b-1"></a>(b) (1) Notwithstanding subdivision (a), the Industrial Welfare Commission may adopt a working condition order permitting a meal period to commence after six hours of work if the commission determines that the order is consistent with the health and welfare of the affected employees.
 
-<a id="sec-512-b-2"></a>(2) Notwithstanding paragraph (1), a commercial driver employed by a motor carrier transporting nutrients and byproducts from a commercial feed manufacturer subject to Section 15051 of the Food and Agricultural Code to a customer located in a remote rural location may commence a meal period after six hours of work, if the regular rate of pay of the driver is no less than one and one-half times the state minimum wage and the driver receives overtime compensation in accordance with Section 510.
+<a id="sec-512-b-2"></a>(2) Notwithstanding paragraph (1), a commercial driver employed by a motor carrier transporting nutrients and byproducts from a commercial feed manufacturer subject to [Section 15051][FAC 15051] of the Food and Agricultural Code to a customer located in a remote rural location may commence a meal period after six hours of work, if the regular rate of pay of the driver is no less than one and one-half times the state minimum wage and the driver receives overtime compensation in accordance with Section 510.
 
 <a id="sec-512-c"></a>(c) Subdivision (a) does not apply to an employee in the wholesale baking industry who is subject to an Industrial Welfare Commission wage order and who is covered by a valid collective bargaining agreement that provides for a 35-hour workweek consisting of five 7-hour days, payment of one and one-half times the regular rate of pay for time worked in excess of seven hours per day, and a rest period of not less than 10 minutes every two hours.
 
@@ -97,7 +97,7 @@ For purposes of this chapter, the following terms shall have the following meani
 
 <a id="sec-512-f-2"></a>(2) An employee employed as a commercial driver.
 
-<a id="sec-512-f-3"></a>(3) An employee employed in the security services industry as a security officer who is registered pursuant to Chapter 11.5 (commencing with Section 7580) of Division 3 of the Business and Professions Code, and who is employed by a private patrol operator registered pursuant to that chapter.
+<a id="sec-512-f-3"></a>(3) An employee employed in the security services industry as a security officer who is registered pursuant to Chapter 11.5 (commencing with [Section 7580][BPC 7580]) of Division 3 of the Business and Professions Code, and who is employed by a private patrol operator registered pursuant to that chapter.
 
 <a id="sec-512-f-4"></a>(4) An employee employed by an electrical corporation, a gas corporation, a water corporation, or a local publicly owned electric utility.
 
@@ -107,17 +107,17 @@ For purposes of this chapter, the following terms shall have the following meani
 
 <a id="sec-512-g-1"></a>(1) “Commercial driver” means an employee who operates a vehicle described in Section 260 or 462 of, or subdivision (b) of Section 15210 of, the Vehicle Code.
 
-<a id="sec-512-g-2"></a>(2) “Construction occupation” means all job classifications associated with construction by Article 2 (commencing with Section 7025) of Chapter 9 of Division 3 of the Business and Professions Code, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, and repair, and any other similar or related occupation or trade.
+<a id="sec-512-g-2"></a>(2) “Construction occupation” means all job classifications associated with construction by Article 2 (commencing with [Section 7025][BPC 7025]) of Chapter 9 of Division 3 of the Business and Professions Code, including work involving alteration, demolition, building, excavation, renovation, remodeling, maintenance, improvement, and repair, and any other similar or related occupation or trade.
 
-<a id="sec-512-g-3"></a>(3) “Electrical corporation” has the same meaning as provided in Section 218 of the Public Utilities Code.
+<a id="sec-512-g-3"></a>(3) “Electrical corporation” has the same meaning as provided in [Section 218][PUC 218] of the Public Utilities Code.
 
-<a id="sec-512-g-4"></a>(4) “Gas corporation” has the same meaning as provided in Section 222 of the Public Utilities Code.
+<a id="sec-512-g-4"></a>(4) “Gas corporation” has the same meaning as provided in [Section 222][PUC 222] of the Public Utilities Code.
 
-<a id="sec-512-g-5"></a>(5) “Local publicly owned electric utility” has the same meaning as provided in Section 224.3 of the Public Utilities Code.
+<a id="sec-512-g-5"></a>(5) “Local publicly owned electric utility” has the same meaning as provided in [Section 224.3][PUC 224.3] of the Public Utilities Code.
 
 <a id="sec-512-g-6"></a>(6) “Stationary engineer” means a skilled tradesperson located in a fixed facility who operates, maintains, monitors, and repairs stationary mechanical equipment and building systems, including those involving boilers, chillers, heating, ventilation, and air conditioning systems, pumps, compressors, power generation equipment, and other critical plant machinery and whose occupation has a state-registered apprenticeship program that was established on or before December 31, 1964, and includes the name “Stationary Engineer” in the program’s occupation.
 
-<a id="sec-512-g-7"></a>(7) “Water corporation” has the same meaning as provided in Section 241 of the Public Utilities Code.
+<a id="sec-512-g-7"></a>(7) “Water corporation” has the same meaning as provided in [Section 241][PUC 241] of the Public Utilities Code.
 
 <p class="history">Amended by Stats. 2026, Ch. 287, Sec. 1.   (AB 2078)   Effective January 1, 2027.</p>
 
@@ -143,7 +143,7 @@ For purposes of this chapter, the following terms shall have the following meani
 
 <a id="sec-512.1-e-2"></a>(2) “Employer” means the state, political subdivisions of the state, counties, municipalities, and the Regents of the University of California.
 
-<a id="sec-512.1-e-3"></a>(3) “General acute care hospital” means a health facility as defined in subdivision (a) of Section 1250 of the Health and Safety Code.
+<a id="sec-512.1-e-3"></a>(3) “General acute care hospital” means a health facility as defined in [subdivision (a) of Section 1250][HSC 1250(a)] of the Health and Safety Code.
 
 <p class="history">Added by Stats. 2022, Ch. 845, Sec. 2.   (SB 1334)   Effective January 1, 2023.</p>
 
@@ -171,7 +171,7 @@ For purposes of this chapter, the following terms shall have the following meani
 
 <a id="sec-512.5-a"></a>(a) Notwithstanding any provision of this chapter, if the Industrial Welfare Commission adopts or amends an order that applies to an employee of a public agency who operates a commercial motor vehicle, it may exempt that employee from the application of the provisions of that order which relate to meal periods or rest periods, consistent with the health and welfare of that employee, if he or she is covered by a valid collective bargaining agreement.
 
-<a id="sec-512.5-b"></a>(b) “Commercial motor vehicle” for the purposes of this section has the same meaning as provided in subdivision (b) of Section 15210 of the Vehicle Code.
+<a id="sec-512.5-b"></a>(b) “Commercial motor vehicle” for the purposes of this section has the same meaning as provided in [subdivision (b) of Section 15210][VEH 15210(b)] of the Vehicle Code.
 
 <a id="sec-512.5-c"></a>(c) “Public agency” for the purposes of this section means the state and any political subdivision of the state, including any city, county, city and county, or special district.
 
@@ -201,7 +201,7 @@ Sections 510 and 511 do not apply to an employee covered by a valid collective b
 
 <a id="sec-514.5-b"></a><a id="sec-514.5-b-1"></a>(b) (1) By three months after the effective date of this section, the Department of Industrial Relations shall amend and republish Wage Order No. 10-2001 to provide that Sections 3 to 7, inclusive, and Sections 9 to 12, inclusive, of the wage order do not apply to a person subject to this section.
 
-<a id="sec-514.5-b-2"></a>(2) An amendment and republication pursuant to this section are exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the Government Code), and from the procedures described in Sections 1177, 1178.5, 1181, 1182, and 1182.1.
+<a id="sec-514.5-b-2"></a>(2) An amendment and republication pursuant to this section are exempt from the rulemaking provisions of the Administrative Procedure Act (Chapter 3.5 (commencing with [Section 11340][GOV 11340]) of Part 1 of Division 3 of Title 2 of the Government Code), and from the procedures described in Sections 1177, 1178.5, 1181, 1182, and 1182.1.
 
 <p class="history">Added by Stats. 2023, Ch. 866, Sec. 2.   (SB 332)   Effective October 13, 2023.</p>
 
@@ -225,11 +225,11 @@ Sections 510 and 511 do not apply to an employee covered by a valid collective b
 
 <a id="sec-515-f-2"></a>(2) This subdivision does not apply to any of the following:
 
-<a id="sec-515-f-2-A"></a>(A) A certified nurse midwife who is primarily engaged in performing duties for which certification is required pursuant to Article 2.5 (commencing with Section 2746) of Chapter 6 of Division 2 of the Business and Professions Code.
+<a id="sec-515-f-2-A"></a>(A) A certified nurse midwife who is primarily engaged in performing duties for which certification is required pursuant to Article 2.5 (commencing with [Section 2746][BPC 2746]) of Chapter 6 of Division 2 of the Business and Professions Code.
 
-<a id="sec-515-f-2-B"></a>(B) A certified nurse anesthetist who is primarily engaged in performing duties for which certification is required pursuant to Article 7 (commencing with Section 2825) of Chapter 6 of Division 2 of the Business and Professions Code.
+<a id="sec-515-f-2-B"></a>(B) A certified nurse anesthetist who is primarily engaged in performing duties for which certification is required pursuant to Article 7 (commencing with [Section 2825][BPC 2825]) of Chapter 6 of Division 2 of the Business and Professions Code.
 
-<a id="sec-515-f-2-C"></a>(C) A certified nurse practitioner who is primarily engaged in performing duties for which certification is required pursuant to Article 8 (commencing with Section 2834) of Chapter 6 of Division 2 of the Business and Professions Code.
+<a id="sec-515-f-2-C"></a>(C) A certified nurse practitioner who is primarily engaged in performing duties for which certification is required pursuant to Article 8 (commencing with [Section 2834][BPC 2834]) of Chapter 6 of Division 2 of the Business and Professions Code.
 
 <a id="sec-515-f-2-D"></a>(D) Nothing in this paragraph shall exempt the occupations set forth in subparagraphs (A), (B), and (C) from meeting the requirements of subdivision (a).
 
@@ -275,7 +275,7 @@ Sections 510 and 511 do not apply to an employee covered by a valid collective b
 
 ### [515.6.](../../../../src/law/us-ca/LAB/515.6.xml "LAB515.6.20124690") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=515.6.)
 
-<a id="sec-515.6-a"></a>(a) [Section 510][LAB 510] shall not apply to any employee who is a licensed physician or surgeon, who is primarily engaged in duties that require licensure pursuant to Chapter 5 (commencing with Section 2000) of Division 2 of the Business and Professions Code, and whose hourly rate of pay is equal to or greater than fifty-five dollars (\$55.00). The department shall adjust this threshold rate of pay each October 1, to be effective the following January 1, by an amount equal to the percentage increase in the California Consumer Price Index for Urban Wage Earners and Clerical Workers.
+<a id="sec-515.6-a"></a>(a) [Section 510][LAB 510] shall not apply to any employee who is a licensed physician or surgeon, who is primarily engaged in duties that require licensure pursuant to Chapter 5 (commencing with [Section 2000][BPC 2000]) of Division 2 of the Business and Professions Code, and whose hourly rate of pay is equal to or greater than fifty-five dollars (\$55.00). The department shall adjust this threshold rate of pay each October 1, to be effective the following January 1, by an amount equal to the percentage increase in the California Consumer Price Index for Urban Wage Earners and Clerical Workers.
 
 <a id="sec-515.6-b"></a>(b) The exemption provided in subdivision (a) shall not apply to an employee employed in a medical internship or resident program or to a physician employee covered by a valid collective bargaining agreement pursuant to [Section 514][LAB 514].
 
@@ -393,7 +393,7 @@ Sections 510 and 511 do not apply to an employee covered by a valid collective b
 
 <a id="sec-517-e"></a>(e) Nothing in this section is intended to restrict the Industrial Welfare Commission in its continuing duties pursuant to [Section 1173][LAB 1173].
 
-<a id="sec-517-f"></a>(f) No action taken by the Industrial Welfare Commission pursuant to this section is subject to the requirements of Article 5 (commencing with Section 11346) of Chapter 3.5 of Part 1 of Division 3 of Title 2 of the Government Code.
+<a id="sec-517-f"></a>(f) No action taken by the Industrial Welfare Commission pursuant to this section is subject to the requirements of Article 5 (commencing with [Section 11346][GOV 11346]) of Chapter 3.5 of Part 1 of Division 3 of Title 2 of the Government Code.
 
 <a id="sec-517-g"></a>(g) All wage orders and other regulations issued or adopted pursuant to this section shall be published in accordance with [Section 1182.1][LAB 1182.1].
 
@@ -485,7 +485,7 @@ Sections 551 and 552 shall not apply to any employer or employee when the total 
 
 <a id="sec-558.1-a"></a>(a) Any employer or other person acting on behalf of an employer, who violates, or causes to be violated, any provision regulating minimum wages or hours and days of work in any order of the Industrial Welfare Commission, or violates, or causes to be violated, Sections 203, 226, 226.7, 1193.6, 1194, or 2802, may be held liable as the employer for such violation.
 
-<a id="sec-558.1-b"></a>(b) For purposes of this section, the term “other person acting on behalf of an employer” is limited to a natural person who is an owner, director, officer, or managing agent of the employer, and the term “managing agent” has the same meaning as in subdivision (b) of Section 3294 of the Civil Code.
+<a id="sec-558.1-b"></a>(b) For purposes of this section, the term “other person acting on behalf of an employer” is limited to a natural person who is an owner, director, officer, or managing agent of the employer, and the term “managing agent” has the same meaning as in [subdivision (b) of Section 3294][CIV 3294(b)] of the Civil Code.
 
 <a id="sec-558.1-c"></a>(c) Nothing in this section shall be construed to limit the definition of employer under existing law.
 
@@ -1057,6 +1057,18 @@ The Legislature may amend this chapter by a statute passed in each house of the 
 
 <!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
 
+[BPC 2000]: ../../BPC/division-2/chapter-5.md#sec-2000
+[BPC 2746]: ../../BPC/division-2/chapter-6.md#sec-2746
+[BPC 2825]: ../../BPC/division-2/chapter-6.md#sec-2825
+[BPC 2834]: ../../BPC/division-2/chapter-6.md#sec-2834
+[BPC 7025]: ../../BPC/division-3/chapter-9.md#sec-7025
+[BPC 7580]: ../../BPC/division-3/chapter-11.5.md#sec-7580
+[CIV 3294(b)]: ../../CIV/division-4/part-1.md#sec-3294-b
+[FAC 15051]: ../../FAC/division-7/chapter-6.md#sec-15051
+[GOV 11340]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11340
+[GOV 11346]: ../../GOV/title-2/division-3/part-1/chapter-3.5.md#sec-11346
+[GOV 12940(j)]: ../../GOV/title-2/division-3/part-2.8.md#sec-12940-j
+[HSC 1250(a)]: ../../HSC/division-2/chapter-2/article-1.md#sec-1250-a
 [LAB 1173]: part-4.md#sec-1173
 [LAB 1182.1]: part-4.md#sec-1182.1
 [LAB 1182.12(c)]: part-4.md#sec-1182.12-c
@@ -1085,3 +1097,9 @@ The Legislature may amend this chapter by a statute passed in each house of the 
 [LAB 862(a)]: #sec-862-a
 [LAB 862(c)]: #sec-862-c
 [LAB 863]: #sec-863
+[PUC 218]: ../../PUC/division-1/part-1/chapter-1.md#sec-218
+[PUC 222]: ../../PUC/division-1/part-1/chapter-1.md#sec-222
+[PUC 224.3]: ../../PUC/division-1/part-1/chapter-1.md#sec-224.3
+[PUC 241]: ../../PUC/division-1/part-1/chapter-1.md#sec-241
+[VEH 15210(b)]: ../../VEH/division-6/chapter-7.md#sec-15210-b
+[VEH 522]: ../../VEH/division-1/README.md#sec-522

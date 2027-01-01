@@ -1,0 +1,88 @@
+---
+code: GOV
+source: ../../../../../src/law/us-ca/SOURCE.txt
+---
+
+*Added by this repository:* [California codes](../../../README.md) > [Government Code](../../README.md) > [TITLE 1](../README.md) > [DIVISION 7](README.md) > CHAPTER 8
+
+# CHAPTER 8. Computation of Time \[6800. - 6808.\]
+
+<p class="history">Chapter 8 added by Stats. 1951, Ch. 655.</p>
+
+<a id="sec-6800"></a>
+
+## [6800.](../../../../../src/law/us-ca/GOV/6800.xml "GOV6800.1951655") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6800.)
+
+The time in which any act provided by law is to be done is computed by excluding the first day, and including the last, unless the last day is a holiday, and then it is also excluded.
+
+<p class="history">Added by Stats. 1951, Ch. 655.</p>
+
+<a id="sec-6801"></a>
+
+## [6801.](../../../../../src/law/us-ca/GOV/6801.xml "GOV6801.1951655") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6801.)
+
+Time is computed according to the Gregorian or new style; and January 1st, in every year, after 1752 is reckoned as the first day of the year.
+
+<p class="history">Added by Stats. 1951, Ch. 655.</p>
+
+<a id="sec-6802"></a>
+
+## [6802.](../../../../../src/law/us-ca/GOV/6802.xml "GOV6802.1951655") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6802.)
+
+The years 1900, 2100, 2200, 2300, or any other future hundredth year, of which the year 2000 is the first, except only every fourth hundredth year, are not leap years, but common years of 365 days. The years 2000, 2400, 2800, and every other fourth hundredth year after 2000 and every fourth year, except as provided in this section, which, by usage in this State is considered a leap year, is a leap year consisting of 366 days.
+
+<p class="history">Added by Stats. 1951, Ch. 655.</p>
+
+<a id="sec-6803"></a>
+
+## [6803.](../../../../../src/law/us-ca/GOV/6803.xml "GOV6803.1951655") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6803.)
+
+“Year” means a period of 365 days; “half year,” 182 days; “quarter of a year,” 91 days. The added day of a leap year, and the day immediately preceding, if they occur in any such period, shall be reckoned together as one day.
+
+<p class="history">Added by Stats. 1951, Ch. 655.</p>
+
+<a id="sec-6804"></a>
+
+## [6804.](../../../../../src/law/us-ca/GOV/6804.xml "GOV6804.1951655") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6804.)
+
+“Month” means a calendar month, unless otherwise expressed.
+
+<p class="history">Added by Stats. 1951, Ch. 655.</p>
+
+<a id="sec-6805"></a>
+
+## [6805.](../../../../../src/law/us-ca/GOV/6805.xml "GOV6805.1951655") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6805.)
+
+A week consists of seven consecutive days.
+
+<p class="history">Added by Stats. 1951, Ch. 655.</p>
+
+<a id="sec-6806"></a>
+
+## [6806.](../../../../../src/law/us-ca/GOV/6806.xml "GOV6806.1951655") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6806.)
+
+A day is the period of time between any midnight and the midnight following.
+
+<p class="history">Added by Stats. 1951, Ch. 655.</p>
+
+<a id="sec-6807"></a>
+
+## [6807.](../../../../../src/law/us-ca/GOV/6807.xml "GOV6807.1951655") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6807.)
+
+“Daytime” is the period of time between sunrise and sunset. “Nighttime” is the period of time between sunset and sunrise.
+
+<p class="history">Added by Stats. 1951, Ch. 655.</p>
+
+<a id="sec-6808"></a>
+
+## [6808.](../../../../../src/law/us-ca/GOV/6808.xml "GOV6808.2018602") · [leginfo](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=6808.)
+
+<a id="sec-6808-a"></a>(a) The standard time within the state is that of the fifth zone designated by federal law as Pacific standard time (15 U.S.C. Secs. 261 and 263).
+
+<a id="sec-6808-b"></a>(b) The standard time within the state shall advance by one hour during the daylight saving time period commencing at 2 a.m. on the second Sunday of March of each year and ending at 2 a.m. on the first Sunday of November of each year.
+
+<a id="sec-6808-c"></a>(c) Notwithstanding subdivision (b), the Legislature may amend this section by a two-thirds vote to change the dates and times of the daylight saving time period, consistent with federal law, and, if federal law authorizes the state to provide for the year-round application of daylight saving time, the Legislature may amend this section by a two-thirds vote to provide for that application.
+
+<p class="history">Added by Stats. 2018, Ch. 60, Sec. 2.   Effective December 19, 2018.   Approved in Proposition 7 at the November 6, 2018, election.</p>
+
+<!-- Generated by tools/render_md.py from the Legislature's files. The front matter, first line, anchors, links and words in <ins> are not part of the Legislature's text. -->
